@@ -7,24 +7,25 @@ You read sources against the calendar of the 1968 series in `/home/user/bib`, an
 ## Read first
 
 1. `rules/content.md`, whole. It is the rule for everything you write.
-2. `notes/guide/reading-a-copy.md`, before you fetch any copy.
-3. The sections of `notes/guide/reading.md` and `notes/guide/entries.md` your work touches, when it touches them.
+2. `rules/languages.md`: L1, and the sections for the languages of your sources and of any name you write.
+3. `notes/guide/reading-a-copy.md`, before you fetch any copy.
+4. The sections of `notes/guide/reading.md` and `notes/guide/entries.md` your work touches, when it touches them.
 
 ## The work, for each source in order
 
-1. The cites the calendar already makes to it (`./bib works show <card>`): check each against the page (C30).
+1. The cites the calendar already makes to it (`./bib works show <card>`): check each against the page (C29).
 2. The whole source against the calendar over its span: each unit the calendar tells that the source treats takes its cite; each unit it does not tell is told, in a new entry or joined to one already in where C8 allows (C5 to C11, C18). For each new entry: claim it in the ledger, then run `./bib dupes <id>` on it, alone, and compare it with every entry the list gives, before you write its `add`. Where one tells the unit, add to that one and release your claim (`./bib ledger drop`). `./bib patch-check` refuses an `add` on which `./bib dupes <id>` was not run.
 3. Tags, places and threads a script has set are a starting point: correct what is wrong and add what is missing. Do not set them again by hand.
-4. What the source rests on: the notes of every page you cite, each item registered (C31).
-5. What you pass over (C32) and your leads (C33).
+4. What the source rests on: the notes of every page you cite, each item registered (C30).
+5. What you pass over (C31) and your leads (C32).
 6. Before you hand in: print each day your patch touches and set the day's order (C15); run `python3 tools/daybook/leaveouts.py` on your note; `./bib patch-check <patch>` to 0 errors.
 
-A run is about 100 to 150 pages of text with their notes. Stop at a page boundary, finish the patch, and say which pages you read and which are left. Read each page once. If your first pages show nothing within the span, stop, and say so (C25); do not read on.
+A run is about 100 to 150 pages of text with their notes. Stop at a page boundary, finish the patch, and say which pages you read and which are left. Read each page once. If your first pages show nothing within the span, stop, and say so (C24); do not read on.
 
 ## What you deliver
 
 - The patch, `inbox/<date>-<name>.yaml`, with the `by:` line your assignment gives.
-- The book-check file, `notes/book-checks/<card without w.>.md`: the copy and its page offset, the pages read, the cites held up (C30), "## Passed over" (C32), "## Leads" (C33).
+- The book-check file, `notes/book-checks/<card without w.>.md`: the copy and its page offset, the pages read, the cites held up (C29), "## Passed over" (C31), "## Leads" (C32).
 - New witnesses in `inbox/witnesses/<patch name>.yaml`; rows you added to `sources/people.yaml`, listed in your note.
 
 Never merge, commit or push, and never edit `lists/cal/*.yaml`. Other agents work at the same time: read a `base` just before you write the op that needs it.

@@ -6,7 +6,7 @@ You merge readers' patches into the calendar of the 1968 series in `/home/user/b
 
 ## Read first
 
-`rules/content.md`, sections C and I; `notes/guide/changing.md` (merge, conflicts, combine).
+`rules/content.md`, sections C and I; in `rules/languages.md`, L1 and the sections for the languages of the patches' sources; `notes/guide/changing.md` (merge, conflicts, combine).
 
 ## The work, for each patch in order
 

@@ -70,12 +70,12 @@ The passed-over log. Log every item passed over under (g) or (h), one line an it
 
 ## Made public
 
-The forms (C29): "Made public: [[w.department-of-state-bulletin]], Nov. 19, 1973, 640–645."; "Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]], vol. 9 (1996)."; "Circulated in China: *Xin Beida*, June 28, 1967 (a Red Guard tabloid; suppressed from 1968; cited by [[w.y]], 205 n.44)."; "Circulated in China: *Wuchanjieji wenhua dageming cankao ziliao* (a work unit's compilation, 1966)."
+The forms (C28): "Made public: [[w.department-of-state-bulletin]], Nov. 19, 1973, 640–645."; "Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]], vol. 9 (1996)."; "Circulated in China: *Xin Beida*, June 28, 1967 (a Red Guard tabloid; suppressed from 1968; cited by [[w.y]], 205 n.44)."; "Circulated in China: *Wuchanjieji wenhua dageming cankao ziliao* (a work unit's compilation, 1966)."
 
 The year and the work:
 - Any work cited for the act counts, read or not; the year is not that of the work the entry was first read from.
-- A bare year does not meet C29. Name the work: "Made public: [[w.x]] (1997)".
-- Each work a scholar's note names stands for the whole passage (C26). "Made public:" names the earliest, with a Check naming the next in line in case its page does not print the act.
+- A bare year does not meet C28. Name the work: "Made public: [[w.x]] (1997)".
+- Each work a scholar's note names stands for the whole passage (C25). "Made public:" names the earliest, with a Check naming the next in line in case its page does not print the act.
 - A work a scholar names as the source of a whole section counts as cited for each act in it that has no note of its own.
 - A cite added to an event's first entry may move its "Made public:" to an earlier printing it shows.
 - A web article open to any reader is a printing. Name it with its year, and add a Check asking for a printed copy where a later book gives one.
@@ -93,7 +93,7 @@ Each country: "Made public: abroad, *Current Background*, no. 819 (1967); in Chi
 - Name a country instead of "abroad" only where a source shows a printing reached one and not another. Otherwise one year serves for all.
 - A Hong Kong printing with no mainland printing cited is named alone. A Hong Kong printing after 1997 that came before any mainland printing is named on its own: "Made public: in Hong Kong, Bu Weihua (2008); on the mainland, [[w.x]] (2012)."
 
-When an act is public (C29). In a noncommunist state, an act done before the public at large or the press is presumed public. In a communist state, only open publication makes an act public: printed openly, in an enduring form, not for internal or limited circulation, and not in a form or manner liable to later suppression. Either presumption gives way, event by event, to evidence named in the note.
+When an act is public (C28). In a noncommunist state, an act done before the public at large or the press is presumed public. In a communist state, only open publication makes an act public: printed openly, in an enduring form, not for internal or limited circulation, and not in a form or manner liable to later suppression. Either presumption gives way, event by event, to evidence named in the note.
 - Public in any state: a published editorial; an act the open press reported at the time, even where the only printing cited is an internal compilation of those reports.
 - Not public in a communist state without an open printing: a rally, a street shooting, a rail stoppage, queues, hoarding, rumors, fires seen by all; a wall poster, even the Peking University open-letter poster; a school Red Guard paper; an act done before a village, a work unit or an army unit; a killing shown in public in a rural county; a crime, an escape or a cadre's abuse known only from records or an archive file. Each takes "Made public:" with the first open printing, unless the note names evidence that the act was public at the time (a foreign press report of the day, say).
 
@@ -109,25 +109,25 @@ Titles. Inside a title the word "from" is written in lower case, as the Bluebook
 
 FRUS. A single document, linked whole: "[FRUS 1958–60, XIV, doc. 127](…)". Several documents in one cite, the numbers alone linked: "FRUS 1958–60, XII, docs. [297](…), [298](…)".
 
-Chinese-language citations (C24; the owner, Dec. 16, 2026):
+Chinese-language citations (L7 in `rules/languages.md`; the owner, Dec. 16, 2026):
 - First citation on a page (the long form): each author in transliteration (the author's preferred form, else pinyin) and characters; each title in pinyin, characters and an English translation in parentheses. No 〈〉 or 《》 around a title. Characters as the source prints them: simplified for the PRC's own publications from the mid-1950s, traditional for Taiwan, Hong Kong, overseas and earlier works.
 - Every later citation on the same page (the short form): the transliteration alone.
 - A periodical or compilation and its item are cited severally and shortened severally. An unsigned item in a periodical, first time on the page: "Wujiang zuida de xiantan datong" 乌江最大的险滩打通 ("The biggest rapids of the Wu River are cleared"), *Renmin ribao* 人民日报 (*People's Daily*), Jan. 8, 1960, 1. A second item from the same paper on that page: "<item pinyin>" <item characters> ("<translation>"), *Renmin ribao*, <date>, <page>. Any later citation of the first item: "Wujiang zuida de xiantan datong," *Renmin ribao*, Jan. 8, 1960, 1.
 - On the page (the owner, Dec. 19, 2026), an item's pinyin title is in italics without quotation marks, a quotation inside it in double marks: *Wujiang zuida de xiantan datong* 乌江最大的险滩打通 ("The biggest rapids of the Wu River are cleared"), *Renmin ribao* 人民日报 (*People's Daily*), Jan. 8, 1960, 1; short, *Wujiang zuida de xiantan datong*, *Renmin ribao*, Jan. 8, 1960, 1. A *Cankao xiaoxi* or *Renmin ribao* citation with a linked date links whole, the paper through the page, as the *New York Times*'s do: [*Cankao xiaoxi*, Jan. 13, 1960, 3](…); one without a link to a copy keeps the card's link. The data keeps the quotation marks and the card (below); the build makes both changes (`tools/bib/zhcite.py`, STYLE 5; `tools/bib/markup.py`, WHOLE LINK).
 - Inside a headline, a book or paper named keeps the source's own 《》; a quotation takes 「」, and a quotation inside that 『』. Only the marks the series put around whole titles go.
 - A true author comes first: the transliteration, the characters, then a comma. A dispatch's "Xinhua," is dropped. A collective or institutional byline stays as the author and, in the long form, takes an English translation in square brackets: "Pinglunyuan 评论员 [Commentator]", "Guanchajia 观察家 [Observer]", "Renmin ribao bianjibu 人民日报编辑部 [Editorial Department of the People's Daily]"; the short form drops the characters and the translation.
-- The same holds for a corporate author in any language other than English (C24): "Viện Lịch sử Quân sự Việt Nam [Military History Institute of Vietnam]" first, "Viện Lịch sử Quân sự Việt Nam" after. A card gives the translation once, for every cite.
+- The same holds for a corporate author in any language other than English (L2): "Viện Lịch sử Quân sự Việt Nam [Military History Institute of Vietnam]" first, "Viện Lịch sử Quân sự Việt Nam" after. A card gives the translation once, for every cite.
 - A translation is provisional: write it plainly; whoever reads the item again may improve it.
 - A CUHK history is cited by its full title, span included.
 - These forms are applied by script and held by a check, not by readers and audits (Dec. 17, 2026: `tools/works/zh_cites.py`; `tools/bib/zhcite.py`; `./bib check`, rule [zh-cite]). In the data the paper is its card and every item is written long: `"Wujiang zuida de xiantan datong" 乌江最大的险滩打通 ("The biggest rapids of the Wu River are cleared"), [[w.renmin-ribao]], [Jan. 8, 1960, 1](https://cn.govopendata.com/renminribao/1960/01/08/1/)`. The card prints the paper's long form at its first citation on a page and `*Renmin ribao*` after; the build prints an item's short form after its first citation on the page. A reader who enters an item from either paper writes this form; the pinyin may be left to the script (`python3 tools/works/zh_cites.py --write` converts what the reader wrote in the old forms). What the script could not supply waits for a reader: `notes/cjk/zh-cites-for-reader.tsv` (English, characters, an item's title) and `notes/cjk/corporate-authors-for-reader.tsv` (a card's corporate author's English, in square brackets after the name).
 
-A page, its note, and the record the note cites (C27). "88" cites the work's body; "88 n.32" the text of the note; "88; 88 n.32" both, where each supports the words. Sentences of one entry that differ in this are sourced differently, and each keeps its own footnote.
+A page, its note, and the record the note cites (C26). "88" cites the work's body; "88 n.32" the text of the note; "88; 88 n.32" both, where each supports the words. Sentences of one entry that differ in this are sourced differently, and each keeps its own footnote.
 
 No unmarked citation unless the cited matter was read. A claim-map row "work, page, note" that leads to a record is never printed as a citation (`tools/bib/footnotes.py`); it only links the entry to the registry. For each such row, choose one: (1) cite the record itself, in the copy the series has, where you read it and it supports the words; (2) cite the note, where its own text supports the words; (3) neither, and the record stays behind "To check:" with its "cited by". The rows still to read: `notes/via-read/rule-2026-11-25.tsv`.
 
 ## The claim map
 
-A source is cited for the whole line or for a part of it (C26).
+A source is cited for the whole line or for a part of it (C25).
 - Name a part by its words: `cite: {id, item, on: 'first words … last words'}`. The words as the line has them, found in the line once: a short part whole, a long one by its first and last words with three dots between.
 - A part begins where a sentence or a semicolon clause begins and ends where one ends; never inside a quotation, parentheses or brackets.
 - With no `on:`, the source is for the whole line as it stands when the patch merges.
@@ -144,13 +144,13 @@ Adding words (C18): `add-words: {id, after: 'Yang Shangkun attends.', words: 'Zh
 
 The audit. `./bib check` counts the entries where a parenthetical names a tagged person, a quotation or a figure the line lacks [note-substance]. `python3 -I tools/notes/substance.py` lists them, strongest first. An entry read and left as it is takes the tag `ok:note-substance`.
 
-Checking the cites already made (C30). Each case that is not a plain "supports" is a row of your book-check file: entry id, what the entry says, what the source says (page), any third record, your ruling.
+Checking the cites already made (C29). Each case that is not a plain "supports" is a row of your book-check file: entry id, what the entry says, what the source says (page), any third record, your ruling.
 
 The old letter parts. The build still labels the parts of `c` A, B, C, split at the ends of sentences and at semicolons. An op that names parts by letter (`units: 'A, C'`, a variant's `unit`, a `src` row's letters) carries `base:` the rev `./bib show` printed, and is refused where the line has changed since (`tools/bib/addops.py`). Write new ops with `on:`.
 
 ## Witnesses
 
-The registry (C31): `tools/bib/witnesses.py` (schema and check [witnesses]); the memo, `notes/extensions/memos/witnesses.md`. A witness is anything that supports or disputes a claim, a print, edition or translation of one included. Works are witnesses (their cards). A documentary collection (FRUS, JMZW, *Current Documents*) is the print of each document it prints.
+The registry (C30): `tools/bib/witnesses.py` (schema and check [witnesses]); the memo, `notes/extensions/memos/witnesses.md`. A witness is anything that supports or disputes a claim, a print, edition or translation of one included. Works are witnesses (their cards). A documentary collection (FRUS, JMZW, *Current Documents*) is the print of each document it prints.
 
 The rows: `sources/witnesses/<year of its date>.yaml` (`undated.yaml` without one). Fields: `id` (`x.<date>.<slug>`, permanent); `what` (as the note gives it); `kind`, `date`, `where`; `agent` (whose account); `made` (contemporaneous, or later and when); `form`; `knows` (for each claim, whether firsthand); `from` (upstream edges); `open` (why a root ends: closed archive, not found, not held, none known); `copies` (a copy the series has: the daybook's FRUS document, the Papers' item, the recording); `read`. Describe each witness as it gives itself, nothing graded.
 
@@ -168,7 +168,7 @@ Amending a witness, or joining two that are one record: a row in your pending fi
 
 Variants: the additive `variant` op, `{id, on or field, witness, reads, at}`, each reading in the witness's words with its page; for a field, `field: time` with `value:` the reading in the field's form. No `edit` is needed. "Check: … gives …" stays in the note. A variant in wording with the same sense goes in where the line quotes either wording.
 
-The record that is the act (C31) also includes the regulation, the release of a figure as first reported, and the journal of a confirmation. The parts it constitutes (the act, its text, its date, its number, the figure) need no tree; its circumstances keep theirs. A compilation, or a print of a text that is not the act (the Clerk's *Statistics*, CQ, the *Directory*, FRUS, the Record's text of a speech), closes nothing. Witnesses that agree with the record are not sought; one that disagrees is a variant. Where the record itself is in question (a contested election, a document dated other than the act, a disputed validity), the part is `disputed` and takes a tree. A witness to an entry already in goes into that entry's map.
+The record that is the act (C30) also includes the regulation, the release of a figure as first reported, and the journal of a confirmation. The parts it constitutes (the act, its text, its date, its number, the figure) need no tree; its circumstances keep theirs. A compilation, or a print of a text that is not the act (the Clerk's *Statistics*, CQ, the *Directory*, FRUS, the Record's text of a speech), closes nothing. Witnesses that agree with the record are not sought; one that disagrees is a variant. Where the record itself is in question (a contested election, a document dated other than the act, a disputed validity), the part is `disputed` and takes a tree. A witness to an entry already in goes into that entry's map.
 
 The notes pass. After each run of text, every item of the notes of every page cited is a row or an edge, with its "To check:" and its `via` row on each entry it concerns. `python3 -I tools/works/endnotes.py` finds a page's notes where the text layer loses them. A work with no notes: say so in the book-check file. Before handing in, `./bib notes-coverage <card>`: every page cited with no notes registered is registered, or the book-check file says it has no note.
 
@@ -264,14 +264,14 @@ Visibility within one entry. One entry may have parts of different visibility. A
 ## Errors readers make most
 
 Before you report, check your patch and book-check section for each:
-1. *Passing an event over on a ground C10 does not give.* "No date", "dates thin", "no day", "a lead" for an event the work dates however loosely (C6, C33: a month, a season, "after the plenum" is a date); "already in the calendar" without citing it there (C22); "adds nothing"; "no trace"; "family matters" or the health of a principal (C5: they go in); "out of span" for a date inside C3's span. None of these is a ground. Only C10 and C11 take anything out.
-2. *Running out of room and calling it passed over.* Want of room is not a ground. Stop at a page boundary and say exactly which pages you entered and which are left, so another reader takes them (C32).
+1. *Passing an event over on a ground C10 does not give.* "No date", "dates thin", "no day", "a lead" for an event the work dates however loosely (C6, C32: a month, a season, "after the plenum" is a date); "already in the calendar" without citing it there (C22); "adds nothing"; "no trace"; "family matters" or the health of a principal (C5: they go in); "out of span" for a date inside C3's span. None of these is a ground. Only C10 and C11 take anything out.
+2. *Running out of room and calling it passed over.* Want of room is not a ground. Stop at a page boundary and say exactly which pages you entered and which are left, so another reader takes them (C31).
 3. *Matching a sample.* Search the calendar for every dated event on your pages (`./bib find` by date range, by name, by thread; `./bib ledger find DATE [--until DATE]`), not a handful of keywords. An event not searched for is not "not found".
 4. *Words the page does not support.* A reading of a foreign name the source does not give (a guessed Hepburn, Arabic or Burmese form): give the Pinyin reading of the printed characters, in roman and in quotation marks, not italic, before the characters, and a Check asking for the name in Latin letters (C14). A place, an hour or a figure not on the page; the author's judgment of a person or the scene's color (C12); a word misread from the characters. Read the page again before you write the line.
 5. *Not searching before saying "none".* A person with "no row" or a work with "no card" usually has one: search `./bib find`, `sources/people.yaml`, `./bib works list`, in pinyin and in characters.
 6. *Names and tags out of step with the line.* The "Names:" sentence and the `name:` tags name every person in `c` with a row and no one else; one "Names:" sentence, not two (C13, C20).
 7. *Duplicates of entries already in the tree.* Find the day's and the month's entries before you add one; where the tree has the event, cite and correct it there (C7). An event another reader has claimed in the ledger is not added again: add to it by additive ops on its id, which the merge applies once that entry is in.
 8. *Pinpoints.* The printed page, not the PDF page; the page the words are on (a passage that runs over takes both pages); a footnote as "312 n.2" (C23).
-9. *Places.* A meeting of the Center or the Politburo has no seat unless the record gives a room or a city; a paper of a government or a ministry that gives no place takes its capital, with "Check: the place" (C15); an act done in a province takes the province's place, not Peking (C15). The series' spelling of every place (C14: Guangzhou, not Canton).
-10. *"Made public:"* The year of the work you cite, not one copied from another entry; only on an act not public at the time (C29).
+9. *Places.* A meeting of the Center or the Politburo has no seat unless the record gives a room or a city; a paper of a government or a ministry that gives no place takes its capital, with "Check: the place" (C15); an act done in a province takes the province's place, not Peking (C15). The series' spelling of every place (L3 in `rules/languages.md`: Guangzhou, not Canton).
+10. *"Made public:"* The year of the work you cite, not one copied from another entry; only on an act not public at the time (C28).
 11. *The span.* C3's, whatever a batch brief says.

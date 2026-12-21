@@ -6,6 +6,7 @@ Eight linked bibliographies and a calendar for 1961-1974, and a ninth on Vietnam
 
 - `rules/README.md`: the map of every governing document, the order of authority, and how each document is changed. The session reads it at the start of every session, with `rules/running.md`, `work/queue.md` and `work/questions.md`.
 - `rules/content.md`: what goes into the series and how it is written and cited (rules C1, C2 ...). Anyone who writes an entry, card or note reads it whole first.
+- `rules/languages.md`: how names, places and titles in other languages and scripts are written and cited (rules L1, L2 ...). Read L1 and the sections for your sources' languages.
 - `rules/running.md`: how the work is run: the owner, working hours, the queue, agents and models, merging, publishing (rules S1, S2 ...).
 - `rules/briefs/`: the four role briefs (reader, auditor, merger, job). Every agent gets one, with an assignment in its fixed form.
 - `work/`: the queue, the questions for the owner, proposals.
