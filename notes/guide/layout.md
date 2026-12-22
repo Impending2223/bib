@@ -49,6 +49,7 @@ notes/runs.tsv            the run log: one row an agent run (tokens, calls, page
 notes/proposals/most-cited-unprocured.csv  the works the calendar cites that no record shows on hand, most cited
                           under "To check" first; rewritten by every full build, `build cal` and `build works`, and by
                           ./bib works unprocured (tools/bib/unprocured.py); never edit; not on the site
+sources/page-copies.yaml  kept by hand: periodicals' pages in copies whose addresses the cite does not give; the build links them (tools/bib/copies.py)
 sources/on-hand.yaml      kept by hand: the cards read from an open copy online (Renmin ribao ...), on hand for that list
 congress/changes.yaml     departures and successors during each Congress (generated)
 congress/specials.yaml    special elections during each Congress, 87th–93rd, with candidates (generated)
