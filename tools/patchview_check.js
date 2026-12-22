@@ -4,7 +4,7 @@
 // STYLE
 //  1. The engine and its YAML parser are read out of the page's own scripts, so what runs here is what the page runs.
 //  2. A source reads files and commits from git, in place of the page's GitHub one.
-//  3. Arguments: patch file names (each printed with its counts), or none for every patch (a few minutes on one core).
+//  3. Arguments: patch file names (each printed with its counts), or none for every patch (about half an hour: git runs several times for each).
 //     Exit 1 on any error.
 'use strict';
 const fs = require('fs'), path = require('path'), {execFileSync} = require('child_process');
