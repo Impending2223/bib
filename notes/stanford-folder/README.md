@@ -6,6 +6,6 @@
 - `keesings-fbis-1960-70.tsv`: the 212 and the 35, each opened: its pages, whether it has a text layer, numbers that may be its printed pages, its first words.
 - `keesings-articles.tsv`: the *Keesing's* files that name their article (a later digital print, with the volume, month, subject and first page).
 
-Not opened: the newspapers, *Facts on File* and the books' pages. Of the other *Keesing's* files, 51 (87 pages) are scans with no text layer and about 65 are scans of the printed page; their subjects are not listed yet. The 35 of FBIS (51 pages) are scans with no text layer.
+Not opened, but for the sample below: the newspapers, *Facts on File* and the books' pages. A ProQuest file's name does not say which paper it is from. Of 30 drawn at random, all scans, 15 were the *New York Times*, 7 the *Washington Post*, 4 the *Los Angeles Times*, 3 the *Chicago Tribune* and 1 the *Guardian* or *Observer*. Of the other *Keesing's* files, 51 (87 pages) are scans with no text layer and about 65 are scans of the printed page; their subjects are not listed yet. The 35 of FBIS (51 pages) are scans with no text layer.
 
 Fetch politely: one file at a time, a pause between two, no crawling (the folder lists itself). Pages read from a file here are cited as usual; the build links them once the file has its row in `sources/page-copies.yaml`.
