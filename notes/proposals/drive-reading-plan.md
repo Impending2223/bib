@@ -162,6 +162,7 @@ The order in every batch follows one rule. The record and the chronologies come 
 
 - 1 work, 1 file, 1,476 pages in the files (1,476 to read), 10 readers. Keesing's Contemporary Archives for 1963 and 1964: a British weekly digest of world events, compiled from the press, broadcasts and official statements; each article ends with a list of the papers and agencies it drew on, with no date or page (the owner, Nov. 26). It is not an authority the calendar's books rest on, and it is not read first (ruling 64). It is read by date with the press (P1), after the subject batches. An entry it gives cites it as a newspaper is cited (R26a), with the record it reports and the papers its list names behind "To check:"; where the list names the *New York Times*, the reader looks up that day's *Times*. It would add 1963 to 1964; every thread with entries of those years.
 - Stage 1, chronologies and reference, readers 1 to 10: KEESING'S Contemporary archives: Vol: 14: (1 to 10).
+- Added Dec. 21: the Stanford folder's 212 *Keesing's* files of 1960-70, read by date with the volume (the owner, Dec. 21, 2026: "We might file the bulk of them in with our other periodical/FBIS reading batches"): the 85 articles of `notes/stanford-folder/keesings-articles.tsv`, then the other 118 files (51 of them scans without text). Zips in the Drive, by id: `notes/stanford-folder/README.md`. Each file read gets its row in `sources/page-copies.yaml`. The counts above do not include them.
 
 ### A1. Soviet leadership and the Kremlin
 
@@ -433,10 +434,12 @@ For Japan: the Foreign Ministry's *Diplomatic Bluebook* (*Waga gaikō no kinkyō
 - Stage 1, the record (documents, hearings, reports, periodicals), readers 1 to 6: The New Yorker 1960-11-05: Vol 36 Iss 38 -- (1 to 2); Newsweek 1968-01-01 (3); Newsweek 1968-01-08 (3); Newsweek 1968-01-15 (4); Newsweek 1968-01-22 (5); Newsweek 1968-01-29 (6).
 - Stage 2, histories and studies, readers 7 to 31: The Powers That Be (7 to 18); The Place to Be: Washington, CBS, and the (19 to 25); Heather Hendershot - When the News Broke: (26 to 31).
 - Stage 3, lives, memoirs and diaries, readers 32 to 37: Confessions of a muckraker : the inside story (32 to 37).
+- Added Dec. 21: the Stanford folder's newspapers and *Facts on File* of 1960-70 (3,281 files, scans; ProQuest's papers, the London *Times*), read by date, once they are downloaded and listed by paper (`notes/stanford-folder/README.md`). The counts above do not include them.
 
 ### P2. Daily translations and bulletins (proposed Dec. 17; read by date, beside P1)
 
 This batch is proposed in `notes/proposals/drive-additions-2026-12-17.md` and is in the Drive reading plan's data file (`drive-reading-plan.tsv`, 96 rows) but not in the table above, which was last counted before it. It holds two things from the Drive, each read by date, as P1 is: 76 rows of the *FBIS Daily Report* (81 ZIPs, 1960 to 1962; card `w.fbis-daily-report`), each ZIP a few days' issues in page texts (46 to 962 page files a ZIP), eight of the 1961 ones the supplement on the 22d Congress of the CPSU; and 20 daily issues of the CIA's *Central Intelligence Bulletin* of January 1960 (20 rows, one PDF each; no card yet). It would add the foreign governments' public word by the day (Hanoi, Peking, Moscow and others) for 1960 to 1962.
+- Added Dec. 21: the Stanford folder's 35 FBIS files of 1960-70 (51 pages, scans without text), read by date with the bulletins; zip in the Drive (`notes/stanford-folder/README.md`).
 
 #### To procure (the owner's)
 
