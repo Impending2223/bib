@@ -39,7 +39,11 @@ STYLE
    the same man ("Nosaka Sanzō" for "Nosaka"; never "Mao Yuanxin" for "Mao"); never a given name's ("Xiaoping"), a
    term's or title's holding his name ("Mao Zedong Thought", "Learn from Comrade Lei Feng"). Failing those, his name
    entry's where its subject line records them ("Huang Hua 黄华"), never another's of his surname. Not given again
-   later on the page, nor where a card's full cite prints them in the same block (works.py FIRST CITE).
+   later on the page, nor where a card's full cite prints them in the same block (works.py FIRST CITE). A foreign
+   name the Chinese source only transcribes is given in Latin letters alone, its characters shown nowhere ("Names:
+   Badr." where the line has "Badr 巴德尔"; the owner, Dec. 16, 2026: "other names should display Latin alone or Latin
+   and their primary script"); a true Chinese, Japanese, Korean or Vietnamese name keeps them; the names table says
+   which is which (nameforms.transcribed, its STYLE 5).
 4. The note (`n`, its footnotes too) keeps all its own characters, as written, every time: the documents and titles
    it cites, "To check:", the witnesses, "The words:" (nothing of the note is dropped).
 5. A work's characters are its card's (`script`), given at its first cite (works.py FIRST CITE), not here.
@@ -478,8 +482,12 @@ def plan(series, e):
                 take(k, i)                   # ('Nosaka Sanzō' for 'Nosaka', neither with a name entry: the one
                 break                        # such label the line has)
     names, seen = [], set()
+    from . import nameforms
     for k, t in enumerate(toks):
         ch = pairs[pick[k]][1] if pick[k] is not None else own[k]
+        if ch and nameforms.transcribed(ch, who[k], t):
+            seen.add(ch)                     # 巴德尔 for Badr: the Latin alone
+            continue
         if ch and ch not in seen:
             seen.add(ch)
             names.append((t, ch))

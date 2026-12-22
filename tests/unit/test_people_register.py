@@ -82,7 +82,7 @@ def test_a_good_register_passes(register):
     ("kong-yuan: {name: 'Kong, Yuan'}\n", "kong-yuan: the name as the calendar writes it, in its own order"),
     ("kong-yuan: {name: Kong Yuan, chars: Kong 孔原}\n", "kong-yuan: chars: his characters alone"),
     ("kong-yuan: {name: Kong Yuan, polity: nowhere}\n", "kong-yuan: polity 'nowhere' is not in sources/polities.yaml"),
-    ("kong-yuan: {name: Kong Yuan, born: 1906}\n", "kong-yuan: only name, chars, polity, apart (born)"),
+    ("kong-yuan: {name: Kong Yuan, born: 1906}\n", "kong-yuan: only name, chars, polity, apart, authority (born)"),
     ("kong-yuan: {name: Kong Yuan}\nkong-yuan-2: {name: Kong Yuan}\n", "kong-yuan-2: the same man as kong-yuan"),
     ("rusk: {name: Rusk}\n", "rusk: 'Rusk' is a form of rusk-dean"),        # a surname another source holds
     ("pham-van-dong: {name: Pham Van Dong}\n", "pham-van-dong: 'Pham Van Dong' is a form of pham-van-dong"),
@@ -146,3 +146,33 @@ def test_the_shared_characters_pick_neither(register):
     assert not nametags.hits("Zhang Wei 张维 attends.", nametags.table(series)[0])
     known = cjk._name_chars(series)
     assert known["zhang-wei"] == known["zhang-wei-2"] == "张维"
+
+
+# ---- the authority of a Latin form (rules/languages.md, L5; the owner, Dec. 19, 2026): lives.py, the register's STYLE
+@pytest.mark.parametrize("a, ok", [
+    ("wikidata:Q11626638", True), ("wikipedia:ja:野坂参三", True), ("https://www.ndl.go.jp/portrait/", True),
+    ("wikidata:11626638", False), ("Wikidata", False), ("wikipedia:野坂参三", False), ("w.no-such-card, 12", False),
+    ("w.no-such-card", False), ("'12'", False),
+])
+def test_the_form_of_an_authority(register, a, ok):
+    got = problems(register(f"nosaka: {{name: Nosaka Sanzō, chars: 野坂参三, authority: '{a.strip(chr(39))}'}}\n"))
+    assert (got == []) is ok, got
+    assert ok or all(m.startswith("nosaka: authority") for m in got)
+
+
+def test_an_authority_from_a_card(register):
+    series = register(ROWS)
+    cid = next(iter(series.works.cards))
+    assert problems(register(f"kong-yuan: {{name: Kong Yuan, authority: '{cid}, 12'}}\n")) == []
+
+
+def test_pinyin_in_quotation_marks_has_no_authority(register):
+    row = "hakamada-satomi: {{name: {}, chars: 袴田里见, authority: 'wikidata:Q11626638'}}\n"
+    assert any("quotation marks" in m for m in problems(register(row.format("'\"Kutian Lijian\"'"))))
+    assert problems(register(row.format("Hakamada Satomi"))) == []
+
+
+def test_a_key_older_than_the_name_needs_an_authority(register):
+    row = "shukuya-eiichi: {name: Shukutani Eiichi, chars: 宿谷荣一}\n"
+    assert any("the key is the name's own" in m for m in problems(register(row)))
+    assert problems(register(row.replace("}", ", authority: 'wikidata:Q100454061'}"))) == []

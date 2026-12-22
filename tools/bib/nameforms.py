@@ -33,6 +33,12 @@ STYLE
    form the table gives as another spelling of a person the entry tags (the table's `fix` column: Qasim, Kassem for
    Qassim; Chou En-lai for Zhou Enlai), outside quotation marks and italics; the forms the series keeps by the
    owner's word (C13: Chiang Kai-shek, and the forms of Taiwan and Hong Kong) are never fixes.
+5. A foreign name a Chinese source only transcribes (`transcribed`: 巴德尔 for Badr), which the note's "Names:" shows in
+   Latin letters alone (cjk.py, STYLE 3; the owner, Dec. 16, 2026: "other names should display Latin alone"). The names
+   table says which: the run's row for the person (his key), its `true_cjk` "no"; a run of his the table leaves to a
+   reader ("?": 西哈努克), where another run of his is "no" (诺罗敦·西哈努克) and none is "yes"; failing a row of his, the
+   run's rows under any key, all "no". A run the table has not (a line newer than it) is judged by STYLE 3 on the
+   name's form and the register row's polity, "no" alone counting. A "?" with nothing more keeps its characters.
 """
 import csv
 import os
@@ -432,7 +438,7 @@ def _table(_stamp):
     p = table_path()
     with open(p, encoding="utf-8") as f:
         lines = [l for l in f if not l.startswith("#")]
-    return list(csv.DictReader(lines, delimiter="\t"))
+    return list(csv.DictReader(lines, delimiter="\t", quoting=csv.QUOTE_NONE))    # written raw: '"Benle"' keeps its marks
 
 
 def table():
@@ -440,6 +446,39 @@ def table():
     if not os.path.exists(p):
         return []
     return _table(os.stat(p).st_mtime_ns)
+
+
+_VERDICTS = {}
+
+
+def verdicts():
+    """({(person key, run): its verdicts}, {person key: the verdicts of all his runs}, {run: the verdicts of its rows})
+    of the table's rows in characters."""
+    rows = table()
+    if _VERDICTS.get("rows") is not rows:
+        own, his, runs = {}, {}, {}
+        for r in rows:
+            if r.get("true_cjk"):
+                if r["key"]:
+                    own.setdefault((r["key"], r["form"]), set()).add(r["true_cjk"])
+                    his.setdefault(r["key"], set()).add(r["true_cjk"])
+                runs.setdefault(r["form"], set()).add(r["true_cjk"])
+        _VERDICTS.update(rows=rows, got=(own, his, runs))
+    return _VERDICTS["got"]
+
+
+def transcribed(chars, key=None, name=""):
+    """Whether a run of characters only transcribes a foreign name (STYLE 5). key: the person's; name: his Latin form."""
+    own, his, runs = verdicts()
+    v = own.get((key, chars)) if key else None
+    if v:
+        return v == {"no"} or (v == {"?"} and "no" in his[key] and "yes" not in his[key])
+    if chars in runs:
+        return runs[chars] == {"no"}
+    from . import lives
+    row = lives.register().get(key) if key else None
+    row = row if isinstance(row, dict) else {}
+    return true_cjk(row.get("name") or name, chars, row.get("polity"))[0] == "no"
 
 
 def fixes():

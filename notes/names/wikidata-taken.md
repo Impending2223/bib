@@ -1,0 +1,243 @@
+# The Wikidata matches taken
+
+Written by `python3 -I tools/names/take_wikidata.py --report`, before `--write`. The evidence for each: `notes/names/wikidata-evidence.tsv`. The matches not taken: `notes/names/wikidata-for-reader.tsv`.
+
+46 matches taken; 156 entries changed. After each entry, what changes in it: "words" (the name in the line, the note or the gloss), "Names:" (the name in that sentence), "tag" (his `name:` tag, new), "Check answered" (the Check on his name goes, or he goes out of a Check that asks for others too).
+
+- 平塚雷鸟: now "Pingzhong Leiniao"; new **Hiratsuka Raichō**; [Q508522](https://www.wikidata.org/wiki/Q508522) (Raicho Hiratsuka); `hiratsuka-raicho`, a new row.
+  - `cal.1960-01-01.japan-and-korea-treaty`: Check answered, words, tag
+- 藤原道子: now "Tengyuan Daozi"; new **Fujiwara Michiko**; [Q11623590](https://www.wikidata.org/wiki/Q11623590) (Michiko Fujiwara); `fujiwara-michiko`, a new row.
+  - `cal.1960-01-01.japan-and-korea-treaty`: Check answered, words, tag
+- 卡米勒·胡斯曼: now Camille Huysmans; new **Camille Huysmans**; [Q14998](https://www.wikidata.org/wiki/Q14998) (Camille Huysmans); `camille-huysmans`, a new row.
+  - `cal.1960-01-02.china-foreign`: Check answered, tag
+- 平塚常次郎: now "Pingzhong Changcilang"; new **Hiratsuka Tsunejirō**; [Q11482350](https://www.wikidata.org/wiki/Q11482350) (Hiratsuka Tsunejirō); `hiratsuka-tsunejiro`, its row changed.
+  - `cal.1960-01-05.japan`: Check answered, words, tag
+  - `cal.1963-01-21.china-leadership-6`: words, tag
+  - `cal.1963-01-23.china-leadership`: Check answered, words, Names:
+  - `cal.1963-10-04.china-16`: Check answered, words, Names:
+- 保罗·维尔纳: now Paul Verner; new **Paul Verner**; [Q75186](https://www.wikidata.org/wiki/Q75186) (Paul Verner); `paul-verner`, a new row.
+  - `cal.1960-01-10.china-foreign`: tag
+  - `cal.1960-01-11.china-foreign-2`: tag
+- 保罗·汪戴尔: now Paul Wandel; new **Paul Wandel**; [Q215555](https://www.wikidata.org/wiki/Q215555) (Paul Wandel); `paul-wandel`, a new row.
+  - `cal.1960-01-10.china-foreign`: tag
+  - `cal.1960-01-11.china-foreign-2`: tag
+- 高野实: now "Gaoye Shi"; new **Takano Minoru**; [Q11673043](https://www.wikidata.org/wiki/Q11673043) (Minoru Takano); `takano-minoru`, its row changed.
+  - `cal.1960-05-14.china-leadership`: Check answered, words
+  - `cal.1967-06-26.china-leadership-2`: Check answered, words
+- 中岛健藏: now "Zhongdao Jiancang"; new **Nakajima Kenzō**; [Q1322994](https://www.wikidata.org/wiki/Q1322994) (Kenzō Nakajima); `nakajima-kenzo`, its row changed.
+  - `cal.1960-08-12.china-leadership-7`: Check answered, words, tag
+  - `cal.1960-08-16.china-leadership-2`: Check answered, words, tag
+  - `cal.1962-09-30.china-leadership-10`: Check answered, words
+  - `cal.1963-10-01.china-foreign-28`: Check answered, words
+  - `cal.1963-10-04.china-14`: Check answered, words
+  - `cal.1963-10-04.japan-6`: Check answered, words
+  - `cal.1963-12-26.china-leadership-9`: Check answered, words, tag
+  - `cal.1964-10-08.china-leadership-5`: Check answered, words, tag
+  - `cal.1966-07-05.china`: Check answered, words, tag
+- 吉田法晴: now "Jitian Faqing"; new **Yoshida Hōsei**; [Q21702996](https://www.wikidata.org/wiki/Q21702996) (Hōsei Yoshida); `yoshida-hosei`, its row changed.
+  - `cal.1960-09-10.china-leadership-3`: Check answered, words, tag
+  - `cal.1963-10-04.china-19`: Check answered, words
+  - `cal.1963-10-07.china-foreign-6`: words, Names:
+  - `cal.1967-10-29.china-leadership-4`: Check answered, words, tag
+- 袴田里见: now "Kutian Lijian"; new **Hakamada Satomi**; [Q11626638](https://www.wikidata.org/wiki/Q11626638) (Satomi Hakamada); `hakamada-satomi`, its row changed.
+  - `cal.1960-10-22.china-leadership-5`: Check answered, words
+  - `cal.1960-11-10.china-leadership-5`: Check answered, words
+  - `cal.1960-11-22.soviet-union`: Check answered, words
+  - `cal.1960-11-27.soviet-union`: Check answered, words
+  - `cal.1960-12-13.china-leadership-8`: Check answered, words
+  - `cal.1963-01-04.china-leadership-5`: Check answered, words
+  - `cal.1963-01-06.china-leadership`: Check answered, words
+  - `cal.1963-09-30.china-foreign-7`: Check answered, words
+  - `cal.1964-03-13.china-leadership-2`: Check answered, words
+  - `cal.1964-03-21.china-leadership`: Check answered, words
+  - `cal.1964-03-21.china-leadership-3`: Check answered, words
+  - `cal.1964-03-23.china-leadership`: Check answered, words
+  - `cal.1964-03-23.china-mao-foreign`: Check answered, words
+  - `cal.1964-03-27.china-leadership-6`: Check answered, words
+  - `cal.1964-04-08.china-leadership-4`: Check answered, words
+  - `cal.1964-04-09.china-leadership-2`: Check answered, words
+  - `cal.1964-04-09.china-leadership-5`: Check answered, words
+  - `cal.1964-04-10.china-leadership-4`: Check answered, words
+  - `cal.1965-05-22.china-leadership-7`: Check answered, words
+  - `cal.1965-08-14.china-leadership-10`: Check answered, words
+  - `cal.1965-08-28.china-leadership-3`: Check answered, words
+  - `cal.1965-09-13.china-leadership`: Check answered, words
+  - `cal.1965-09-17.china-leadership-2`: Check answered, words
+  - `cal.1965-10-02.china-leadership-5`: Check answered, words
+- 黑田寿男: now "Heitian Shounan"; new **Kuroda Hisao**; [Q11179318](https://www.wikidata.org/wiki/Q11179318) (Kuroda Hisao); `kuroda-hisao`, its row changed.
+  - `cal.1961-01-24.china-leadership`: Check answered, words
+  - `cal.1961-01-26.china-leadership`: Check answered, words
+  - `cal.1961-10-04.china-leadership`: Check answered, words
+  - `cal.1963-10-01.china-foreign-28`: Check answered, words
+  - `cal.1964-07-19.china-leadership-3`: Check answered, words
+  - `cal.1964-11-25.china-leadership-3`: Check answered, words
+  - `cal.1966-10-09.china-leadership-4`: Check answered, words
+  - `cal.1968-09-29.china-leadership-4`: Check answered, words
+  - `cal.1968-10-08.china-leadership-2`: Check answered, words
+  - `cal.1969-11-21.china-leadership-2`: Check answered, words
+- 安斋库治: now "Anzhai Kuzhi", Ansai Kuraji; new **Anzai Kuraji**; [Q106915048](https://www.wikidata.org/wiki/Q106915048) (Kuraji Anzai); `anzai-kuji`, its row changed.
+  - `cal.1961-10-28.china-leadership`: Check answered, words
+  - `cal.1961-11-04.china-leadership-2`: Check answered, words
+  - `cal.1961-11-22.china-leadership`: Check answered, words, Names:
+  - `cal.1961-11-23.china-leadership`: Check answered, words, Names:
+  - `cal.1963-10-01.china-foreign-28`: Check answered, words, Names:
+  - `cal.1965-09-29.china-leadership-7`: Check answered, words
+  - `cal.1967-11-27.china-leadership`: Check answered, words, Names:
+  - `cal.1967-12-01.china-leadership-3`: Check answered, words, Names:
+- 铃木茂三郎: now "Lingmu Maosanlang"; new **Suzuki Mosaburō**; [Q3652649](https://www.wikidata.org/wiki/Q3652649) (Mosaburō Suzuki); `suzuki-mosaburo`, its row changed.
+  - `cal.1962-01-11.china-leadership-3`: Check answered, words, Names:
+  - `cal.1962-01-12.china-leadership`: Check answered, words, Names:
+  - `cal.1962-01-13.china-leadership-6`: Check answered, words, Names:
+- 野坂参三: now "Yeban Cansan"; new **Nosaka Sanzō**; [Q337436](https://www.wikidata.org/wiki/Q337436) (Sanzo Nosaka); `nosaka`, its row changed.
+  - `cal.1962-03-22.china-leadership-7`: Check answered, words, tag
+  - `cal.1962-03-23.china-leadership-7`: Check answered, words, tag
+  - `cal.1962-03-28.china-leadership-3`: Check answered, words
+  - `cal.1962-03-30.china-leadership-6`: Check answered, words, tag
+  - `cal.1963-09-09.korea-5`: Check answered, words, Names:
+  - `cal.1963-09-09.korea-7`: Check answered, words, Names:
+  - `cal.1963-09-26.japan`: words
+  - `cal.1963-09-27.japan`: words
+  - `cal.1963-10-04.china-13`: Check answered, words
+  - `cal.1963-10-04.japan-3`: Check answered, words
+  - `cal.1963-12-17.china-leadership-9`: Check answered, words
+- 小宫市太郎: now Komiya Taro; new **Komiya Ichitarō**; [Q98141453](https://www.wikidata.org/wiki/Q98141453) (Ichitarō Komiya); `komiya-ichitaro`, a new row.
+  - `cal.1962-04-16.china-leadership-3`: words, tag
+- 宫崎世民: now "Gongqi Shimin"; new **Miyazaki Seimin**; [Q21655821](https://www.wikidata.org/wiki/Q21655821) (Seimin Miyazaki); `miyazaki-seimin`, its row changed.
+  - `cal.1962-05-18.china-leadership-8`: Check answered, words, tag
+  - `cal.1963-10-04.china-7`: Check answered, words
+  - `cal.1963-10-05.china-foreign`: Check answered, words
+  - `cal.1966-10-09.china-leadership-4`: Check answered, words, tag
+  - `cal.1966-11-17.china-leadership-6`: Check answered, words, tag
+  - `cal.1966-11-18.china-leadership-7`: Check answered, words, tag
+  - `cal.1968-04-04.china-leadership-5`: Check answered, words, tag
+  - `cal.1968-04-08.china-leadership`: Check answered, words, tag
+  - `cal.1969-11-19.china-leadership-2`: Check answered, words, tag
+- 宿谷荣一: now "Sugu Rongyi"; new **Shukutani Eiichi**; [Q100454061](https://www.wikidata.org/wiki/Q100454061) (Eiichi Shukutani); `shukuya-eiichi`, its row changed.
+  - `cal.1962-12-17.china-leadership`: Check answered, words, tag
+  - `cal.1962-12-27.china-leadership`: Check answered, words, tag
+  - `cal.1962-12-29.china-leadership`: Check answered, words, tag
+  - `cal.1963-04.japan`: Check answered, words, Names:
+  - `cal.1963-05.japan-2`: words, Names:
+  - `cal.1963-09-28.china-economy`: Check answered, words, Names:
+  - `cal.1963-09-28.china-economy-2`: Check answered, words, Names:
+  - `cal.1963-09-28.china-economy-3`: words
+  - `cal.1963-09-28.japan`: words
+  - `cal.1963-09-30.china-economy`: Check answered, words, tag
+  - `cal.1963-10-05.china-economy-6`: Check answered, words, Names:
+  - `cal.1963-10-05.china-economy-9`: Check answered, words, Names:
+  - `cal.1963-10-06.china-leadership`: Check answered, words, Names:
+  - `cal.1963-10-06.china-economy`: Check answered, words, Names:
+  - `cal.1964-10-30.china-economy`: Check answered, words, tag
+  - `cal.1964-10-31.china-economy`: Check answered, words, tag
+- 萨拉赫丁·比塔尔: now Salah al-Din Bitar; new **Salah al-Din Bitar**; [Q500447](https://www.wikidata.org/wiki/Q500447) (Salah ad-Din al-Bitar); `bitar-salah-al-din`, held by another source, no row.
+  - `cal.1963-03-15.china`: Check answered
+- 德钦巴登顶: now Thakin Ba Thein Tin; new **Thakin Ba Thein Tin**; [Q24705729](https://www.wikidata.org/wiki/Q24705729) (Thakin Ba Thein Tin); `thakin-ba-thein-tin`, its row changed.
+  - `cal.1963-12-01.china-leadership`: Check answered
+- 古屋贞雄: now "Guwu Zhenxiong"; new **Furuya Sadao**; [Q10913270](https://www.wikidata.org/wiki/Q10913270) (Sadao Furuya); `furuya-sadao`, a new row.
+  - `cal.1963-08-01.china-leadership-3`: Check answered, words
+  - `cal.1963-09-01.china-foreign`: Check answered, words, tag
+- 西园寺公一: now "Xiyuansi Gongyi"; new **Saionji Kinkazu**; [Q7223104](https://www.wikidata.org/wiki/Q7223104) (Saionji Kinkazu); `saionji-kinkazu`, its row changed.
+  - `cal.1963-08-10.china-leadership-6`: Check answered, words, tag
+  - `cal.1963-09-28.japan-2`: words
+  - `cal.1963-09-28.japan-4`: words
+  - `cal.1963-10-03.china-leadership-7`: Check answered, words, tag
+  - `cal.1963-10-03.china-united-front-3`: Check answered, words, tag
+  - `cal.1963-10-04.china-foreign-3`: Check answered, words
+  - `cal.1963-10-04.china-9`: Check answered, words
+  - `cal.1963-10-05.china-economy-8`: Check answered, words
+  - `cal.1963-10-05.china-foreign-14`: Check answered, words
+  - `cal.1963-10-06.china-foreign-20`: Check answered, words
+  - `cal.1964-01-02.china-leadership-9`: Check answered, words, tag
+  - `cal.1964-01-27.china-leadership`: Check answered, words, tag
+  - `cal.1964-10-31.china-economy`: Check answered, words, tag
+  - `cal.1965-11-18.china-leadership-2`: Check answered, words
+  - `cal.1966-09.china-leadership-30`: Check answered, words, tag
+  - `cal.1968-10-08.china-leadership-2`: Check answered, words, tag
+- 畑田重夫: now "Tiantian Zhongfu"; new **Hatada Shigeo**; [Q11578491](https://www.wikidata.org/wiki/Q11578491) (Shigeo Hatada); `hatada-shigeo`, a new row.
+  - `cal.1963-09-01.china-foreign`: Check answered, words, tag
+- 赤松勇: now "Chisong Yong"; new **Akamatsu Isamu**; [Q11635671](https://www.wikidata.org/wiki/Q11635671) (Isamu Akamatsu); `akamatsu-isamu`, its row changed.
+  - `cal.1963-09-09.korea-5`: Check answered, words, Names:
+- 韩德铢: now "Han Dezhu"; new **Han Duk-su**; [Q3126635](https://www.wikidata.org/wiki/Q3126635) (Han Duk-su); `han-dezhu`, its row changed.
+  - `cal.1963-09-09.korea-6`: Check answered, words, Names:
+  - `cal.1963-10-01.china-foreign-28`: words, tag
+- 不破哲三: now "Bupo Zhesan"; new **Fuwa Tetsuzō**; [Q9086555](https://www.wikidata.org/wiki/Q9086555) (Tetsuzō Fuwa); `fuwa-tetsuzo`, its row changed.
+  - `cal.1963-09-10.japan-3`: Check answered, words, Names:
+- 优素福·西巴伊: now "Yousufu Xibayi"; new **Yusuf al-Sibai**; [Q2919027](https://www.wikidata.org/wiki/Q2919027) (Youssef El Sebai); `yusuf-al-sibai`, a new row.
+  - `cal.1963-10-01.china-foreign-14`: Check answered, words, tag
+- 亚历山德鲁·德勒吉奇: now "Yalishandelu Delejiqi"; new **Alexandru Drăghici**; [Q4721131](https://www.wikidata.org/wiki/Q4721131) (Alexandru Drăghici); `alexandru-draghici`, a new row.
+  - `cal.1963-10-01.china-foreign-19`: Check answered, words, tag
+- 崔科·顿珠才仁: now "Cuike Dunzhucairen"; new **Tsogo Dondrup Tsering**; [Q11054005](https://www.wikidata.org/wiki/Q11054005) (Tsogo Dondrup Tsering); `tsogo-dondrup-tsering`, a new row.
+  - `cal.1963-10-01.china-leadership-24`: words, tag
+- 柘植秀臣: now "Zhezhi Xiuchen"; new **Tsuge Hideomi**; [Q11533970](https://www.wikidata.org/wiki/Q11533970) (Hideomi Tsuge); `tsuge-hideomi`, a new row.
+  - `cal.1963-10-02.china-foreign-26`: Check answered, words, tag
+- 野原正胜: now "Yeyuan Zhengsheng"; new **Nohara Masakatsu**; [Q11645088](https://www.wikidata.org/wiki/Q11645088) (Masakatsu Nohara); `nohara-masakatsu`, a new row.
+  - `cal.1963-10-02.china-foreign-16`: Check answered, words, tag
+- 井上靖: now "Jingshang Jing"; new **Inoue Yasushi**; [Q712734](https://www.wikidata.org/wiki/Q712734) (Yasushi Inoue); `inoue-yasushi`, a new row.
+  - `cal.1963-10-03.china-united-front-3`: Check answered, words, tag
+- 大西良庆: now "Daxi Liangqing"; new **Ōnishi Ryōkei**; [Q13099337](https://www.wikidata.org/wiki/Q13099337) (Ōnishi Ryōkei); `onishi-ryokei`, a new row.
+  - `cal.1963-10-03.china-united-front-3`: Check answered, words, tag
+  - `cal.1963-10-04.china-8`: Check answered, words, tag
+- 安藤更生: now "Andeng Gengsheng"; new **Andō Kōsei**; [Q11451330](https://www.wikidata.org/wiki/Q11451330) (Kōsei Andō); `ando-kosei`, a new row.
+  - `cal.1963-10-03.china-united-front-3`: Check answered, words, tag
+  - `cal.1963-10-03.china-united-front-6`: Check answered, words, tag
+  - `cal.1963-10-04.china-foreign-3`: words, tag
+  - `cal.1963-10-04.china-united-front-4`: Check answered, words, tag
+- 中西功: now "Zhongxi Gong"; new **Nakanishi Kō**; [Q11367024](https://www.wikidata.org/wiki/Q11367024) (Kō Nakanishi); `nakanishi-ko`, a new row.
+  - `cal.1963-10-03.japan`: Check answered, words, tag
+- 河上丈太郎: now "Heshang Zhangtailang"; new **Kawakami Jōtarō**; [Q11553316](https://www.wikidata.org/wiki/Q11553316) (Jōtarō Kawakami); `kawakami-jotaro`, a new row.
+  - `cal.1963-10-04.china-15`: Check answered, words, tag
+  - `cal.1963-10-04.japan-4`: Check answered, words, tag
+- 鹈崎多一: now "Tiqi Duoyi"; new **Uzaki Taichi**; [Q11675709](https://www.wikidata.org/wiki/Q11675709) (Taichi Uzaki); `uzaki-taichi`, a new row.
+  - `cal.1961-09-11.china-leadership-7`: words, tag
+  - `cal.1963-10-04.china-18`: Check answered, words, tag
+- 松本治一郎: now "Songben Zhiyilang"; new **Matsumoto Jiichirō**; [Q866147](https://www.wikidata.org/wiki/Q866147) (Jiichirō Matsumoto); `matsumoto-jiichiro`, its row changed.
+  - `cal.1963-10-04.japan-2`: Check answered, words
+  - `cal.1964-09-30.china-leadership`: Check answered, words, tag
+  - `cal.1964-10-08.china-leadership-4`: Check answered, words, tag
+- 原太郎: now "Yuantailang"; new **Hara Tarō**; [Q47515664](https://www.wikidata.org/wiki/Q47515664) (Tarō Hara); `hara-taro`, a new row.
+  - `cal.1963-10-05.china-propaganda-9`: Check answered, words, tag
+  - `cal.1963-10-05.china-foreign-14`: Check answered, words, tag
+  - `cal.1963-10-06.china-leadership-2`: Check answered, words, tag
+  - `cal.1963-10-06.china-zhou-foreign-2`: Check answered, words, tag
+  - `cal.1963-10-06.china-zhou-foreign-5`: Check answered, words, tag
+  - `cal.1963-10-07.china-propaganda-5`: Check answered, words, tag
+- 崔元泽: now "Cui Yuanze"; new **Choe Won-thaek**; [Q15926020](https://www.wikidata.org/wiki/Q15926020) (Choe Won-thaek); `choe-won-thaek`, a new row.
+  - `cal.1964-05-11.china-leadership-9`: Check answered, words, tag
+  - `cal.1964-05-13.china-leadership-4`: Check answered, words, tag
+- 康良煜: now "Kang Liangyu"; new **Kang Ryang-uk**; [Q444047](https://www.wikidata.org/wiki/Q444047) (Kang Ryang-uk); `kang-ryang-uk`, a new row.
+  - `cal.1964-05-11.china-leadership-9`: Check answered, words, tag
+  - `cal.1964-05-13.china-leadership-4`: Check answered, words, tag
+  - `cal.1965-06-25.china-leadership-3`: Check answered, words, tag
+  - `cal.1965-06-28.china-leadership-4`: Check answered, words, tag
+- 雅克·格里巴: now Jacques Grippa; new **Jacques Grippa**; [Q535680](https://www.wikidata.org/wiki/Q535680) (Jacques Grippa); `grippa`, its row changed.
+  - `cal.1964-05-22.china-leadership`: Check answered, tag
+  - `cal.1966-08-17.china-leadership-2`: tag
+- 冈正芳: now "Gang Zhengfang"; new **Oka Masayoshi**; [Q17223756](https://www.wikidata.org/wiki/Q17223756) (Masayoshi Oka); `oka-masayoshi`, a new row.
+  - `cal.1963-01-04.china-leadership-5`: tag
+  - `cal.1964-08-21.china-leadership-6`: Check answered, words, tag
+  - `cal.1965-07-18.china-leadership-7`: Check answered, words, tag
+  - `cal.1965-07-24.china-leadership-9`: Check answered, words, tag
+  - `cal.1966-02-28.china-leadership-3`: Check answered, words
+- 杨森安: now "Yangsen'an"; new **Duong Sam Ol**; [Q63218777](https://www.wikidata.org/wiki/Q63218777) (Duong Sam Ol); `duong-sam-ol`, a new row.
+  - `cal.1964-09-28.china-army-2`: words, tag
+  - `cal.1964-09-29.china-army-2`: Check answered, words, tag
+- 萧玉灿: now "Xiao Yucan"; new **Siauw Giok Tjhan**; [Q12514232](https://www.wikidata.org/wiki/Q12514232) (Siauw Giok Tjhan); `siauw-giok-tjhan`, a new row.
+  - `cal.1965-06-01.china-leadership-11`: Check answered, words, tag
+- 砂间一良: now "Shajian Yiliang", Sunama Ichiryō; new **Sunama Ichirō**; [Q11587511](https://www.wikidata.org/wiki/Q11587511) (Ichirō Sunama); `sunama-ichiro`, a new row.
+  - `cal.1965-08-14.china-leadership-10`: words, tag
+  - `cal.1965-08-28.china-leadership-3`: Check answered, words, tag
+  - `cal.1965-09-13.china-leadership`: Check answered, words, tag
+  - `cal.1965-09-17.china-leadership-2`: Check answered, words
+  - `cal.1965-11-18.china-leadership-2`: Check answered, words
+- 谢氏娇: now Tạ Thị Kiều; new **Tạ Thị Kiều**; [Q30919910](https://www.wikidata.org/wiki/Q30919910) (Tạ Thị Kiều); `ta-thi-kieu`, its row changed.
+
+## Checks that stay
+
+They name a person taken, and ask more than the match answers, or ask it in words the script does not read. For a reader.
+
+- `cal.1960-01-10.china-foreign`: Check: the Latin spellings of the GDR delegation's names, which the page gives in Chinese (保罗·维尔纳, 奥托·文策尔, 保罗·汪戴尔).
+- `cal.1962-04-16.china-leadership-3`: Check: the delegation's heads are 小宫市太郎 and 松田光男 in the book; the Latin forms are back-converted.
+- `cal.1963-01-04.china-leadership-5`: Check: the Japanese names are the Chinese (袴田里见, 伊井弥四郎, 冈正芳) read back.
+- `cal.1963-10-01.china-leadership-24`: Check: the Tibetan names, printed 帕巴拉·卓列朗杰 and 崔科·顿珠才仁, and the consul general's, in Latin letters.
+- `cal.1963-10-01.china-foreign-28`: Check: the names printed 稻积七郎 and 韩德铢 in Latin letters; 稻积七郎 may be a misprint of 穗积七郎, whom the paper names among the guests of Sept.
+- `cal.1966-09-30.china-leadership-4`: Check: the hero, 谢氏娇 on the page (505), taken for the Tạ Thị Kiều of [[cal.1962-11.vietnam-hanoi]] by the characters' Sino-Vietnamese reading; no Vietnamese record of the visit read.
