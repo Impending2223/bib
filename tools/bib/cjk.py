@@ -313,8 +313,13 @@ def core(run):
     return r.strip(' "').rstrip(".,;:")
 
 
+def key(run):
+    """A run's row in the table: its core, a wide space (U+3000) in it as a plain one."""
+    return re.sub(r"\s+", " ", core(run))
+
+
 def pinyin(run):
-    return table().get(core(run), ("", ""))[0]
+    return table().get(key(run), ("", ""))[0]
 
 
 def _letters(s):
