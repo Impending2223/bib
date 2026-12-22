@@ -19,7 +19,7 @@ The checks:
 - `./bib check` ends at 0 errors. The 13 errors reported below are gone, with the patches they came from.
 - The pages were not built. By the entries counted for them, the United Kingdom's page goes from 2,504 to 2,519 entries, Japan's from 1,365 to 1,315, Panama's from 228 to 188 and Cuba's from 2,649 to 2,618.
 
-Entries that may need a tag. Their lines name Cuba, Panama or Japan only by a word such as "Cuban". The nation came from the place alone, and is now gone from the "Places:" line. A reader should add the tag where the entry concerns that nation:
+Entries tagged. Their lines name Cuba, Panama or Japan only by a word such as "Cuban"; the nation had come from the place alone. All sixteen were read and concern it, and have the tag (Dec. 21):
 
 - Cuba (`a:polity:cu`): `cal.1960-02-18.cuba-8`, `cal.1960-03-25.cuba-5`, `cal.1960-09-26.cuba`, `cal.1960-10-03.cuba-2`, `cal.1960-10-25.cuba-5`, `cal.1960-10-28.cuba-9`, `cal.1960-11.cuba-2`, `cal.1961-01-03.cuba-7`, `cal.1964-02-06.press-and-broadcasting`, `cal.1964-02-07.cuba-5`.
 - Panama (`a:polity:pa`): `cal.1960-02-28.latin-america-panama`, `cal.1960-07.latin-america-panama`, `cal.1960-09.latin-america-panama`, `cal.1963-10.latin-america-panama`, `cal.1964-01-12.china-leadership`.
