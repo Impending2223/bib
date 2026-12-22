@@ -1979,6 +1979,52 @@ def series_lines(subs, cal):
     return out
 
 
+def shown_day(e):
+    """What a calendar entry is keyed by in a Life: the day it is shown at (loose.place_day), so that the Life keeps
+    the calendar's order (chron.py)."""
+    from . import loose
+    day = loose.place_day(e)
+    return day.isoformat() if day else str(e["date"])
+
+
+def shown_year(e):
+    """The year of a Life a calendar entry is shown in, or None."""
+    m = re.match(r"\d{4}", shown_day(e)) if e.get("date") else None
+    return int(m.group()) if m else None
+
+
+def life_years(series, linker=None):
+    """{key: (his years' parts, {entry id: the year his Life shows it in})} for each person whose name entry is split
+    by years (pages.py, STYLE 6), found without rendering the Lives: the calendar's pages, built before the Names,
+    link to an entry's place in them (namelinks.at_entry). Made once a plan (pages.reset)."""
+    from . import pages as PG
+    if "lives" not in PG.NAMES:
+        split = {str(part["only"]): years for part, years in PG.person_pages().values()}
+        out = {}
+        if split:
+            from . import cjk
+            from .congress import Pointers
+            ptrs = Pointers(series, linker or cjk._linker(series))
+            for p in everyone(series):
+                k = key_of(p["name"])
+                if k in split:
+                    out[k] = (split[k], {e["id"]: shown_year(e) for e in page_entries(series, ptrs, p)[1]})
+        PG.NAMES["lives"] = out
+    return PG.NAMES["lives"]
+
+
+def life_exceptions(series):
+    """{anchor: page} for the entries a Life split by years shows in another year than their id's (pages.year_page)."""
+    from . import pages as PG
+    out = {}
+    for k, (years, shown) in life_years(series).items():
+        for eid, y in shown.items():
+            a, pg = f"{k}~{eid}", years[PG.year_index(years, y)]["page"]
+            if PG.ENTRY_ANCHOR.match(a) and PG.year_page(years, a) != pg:
+                out[a] = pg
+    return out
+
+
 def calendar_sentences(ptrs, cal, key=""):
     """Each calendar entry of the person as the calendar renders it (STYLE 9): build.entry_html, the calendar's own,
     with its footnotes (footnotes.py), its note and 'Names:' line linked (build.list_text_html), its place and time at
@@ -1986,7 +2032,7 @@ def calendar_sentences(ptrs, cal, key=""):
     spans. Each carries the heading of its day block (life_html): the day's, as the calendar's (daybook.day_open), or
     for a span, a month or a loose date its `when` with its year (daybook.block_open). key: the person's, so that an
     entry two persons of one page give has its anchors twice, each its own."""
-    from . import build, daybook, dateline, loose
+    from . import build, daybook, dateline
     out, renderers = [], {}
     own = "|".join(re.escape(k) for k in dict.fromkeys([key] + frus_keys_of(key))) if key else ""
     for e in cal:
@@ -2005,7 +2051,7 @@ def calendar_sentences(ptrs, cal, key=""):
         # footnotes' own anchors stay on this page
         li = re.sub(r'href="#(?!f[nr]-)([^"]+)"', lambda m: f'href="{esc(SITE + lst.key)}.html#{m.group(1)}"', li)
         if own:                          # not a name in its own entry (namelinks): his own in the Names: line plain
-            li = re.sub(r'<a class="nm" href="[^"#]*#(' + own + r')">(.*?)</a>', r"\2", li)
+            li = re.sub(r'<a class="nm" href="[^"#]*#(' + own + r')(?:~[^"]*|-y\d+)?">(.*?)</a>', r"\2", li)
         d = str(e.get("date") or "")
         if len(d) == 10 and daybook.end_of(e) == datetime.date.fromisoformat(d):
             head = daybook.day_open(datetime.date.fromisoformat(d), None, True, None) + "</div>"
@@ -2013,9 +2059,7 @@ def calendar_sentences(ptrs, cal, key=""):
             head = daybook.block_open(f"{FULL_NAME[int(d[5:])]} {d[:4]}")
         else:
             head = daybook.block_open(build.date_label(e))
-        # keyed by the day it is shown at (loose.place_day), so the life keeps the calendar's order (chron.py)
-        day = loose.place_day(e)
-        s_ = sent(day.isoformat() if day else e["date"], li, para=True, kind="cal")
+        s_ = sent(shown_day(e), li, para=True, kind="cal")
         s_["head"] = head
         out.append(s_)
     return out

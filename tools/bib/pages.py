@@ -89,6 +89,8 @@ def reset():
 
 
 NAMES = {}        # "fn": the maker of {anchor: page} for the names in ranges (lives.anchors), set by prepare; "map"
+#                   it; "x": the entries a Life in years shows in another year than their id's, "xfn" its maker
+#                   (names_exact); "lives": the entries each such Life shows, by year (lives.life_years)
 
 
 def names_anchors():
@@ -97,6 +99,17 @@ def names_anchors():
     if "map" not in NAMES:
         NAMES["map"] = NAMES["fn"]() if NAMES.get("fn") else {}
     return NAMES["map"]
+
+
+def names_exact(anchor):
+    """The exceptions year_page reads for an entry's anchor (NAMES["x"]): found from the data before the Names pages are
+    built (lives.life_exceptions), so that a page built before them is routed right; the Names build adds its own."""
+    if not ENTRY_ANCHOR.match(anchor):
+        return None
+    if "xfn" in NAMES:
+        found = NAMES.pop("xfn")()
+        NAMES["x"] = {**found, **NAMES.get("x", {})}
+    return NAMES.get("x")
 
 
 def family(name):
@@ -143,7 +156,7 @@ def names_page(letter, key):
     if ps[i].get("only") and who != str(ps[i]["only"]) and i + 1 < len(ps):    # a page of one person: his alone
         i += 1
     if ps[i].get("years") and who == str(ps[i].get("only")):                   # his entry in years (STYLE 6)
-        return year_page(ps[i]["years"], key, NAMES.get("x"))
+        return year_page(ps[i]["years"], key, names_exact(key))
     return ps[i]["page"]
 
 
@@ -423,6 +436,7 @@ def prepare(series):
     if conf().get("names") and series is not None:
         from . import lives
         NAMES["fn"] = lambda: lives.anchors(series)
+        NAMES["xfn"] = lambda: lives.life_exceptions(series)
     if works_split() and series is not None:
         from . import bibliography
         for cid, L in bibliography.letters(series).items():
@@ -705,7 +719,7 @@ def _home(base, anchor):
         if h:
             return h
         if ENTRY_ANCHOR.match(anchor) or base[:-5] == part["page"]:
-            return year_page(years, anchor, NAMES.get("x"))
+            return year_page(years, anchor, names_exact(anchor))
         return None
     if base == "works.html":
         return WORKS.get(anchor) if WORKS else None
