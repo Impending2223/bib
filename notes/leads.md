@@ -2376,6 +2376,10 @@ CQ Weekly Report, 1968-08-16:
 ### Qian Xiangli, *Lishi de bianju* (CUHK vol. 5, run v5-1964-65f, Dec. 9, 2026; notes/book-checks/qian-xiangli-lishi-de-bianju.md; notes/leftovers/cuhk-v5-1964-65f-audit.md)
 
 - Mao to his nurse Wu Xujun 吴旭君, on the resistance to him and on whom he can trust with the handover. Qian (408) prints it with no date, not even the year. Where to look: Pang and Jin, *Mao Zedong zhuan, 1949–1976*, II, 1389–90 (cited by Qian 408).
+- Pages the dec17-left readers left (patches `2026-12-21-dec17-pages-a`, `-b`, Dec. 21, 2026; merger's copy). From the run's notes in `notes/book-checks/` (`survey-of-international-affairs.md`, `keesings-contemporary-archives.md`, `watt-survey-of-international-affairs.md`):
+  - Survey 1961, 257-58: Teller's showing that a large underground cavern could muffle explosions is given no date (`cal.1961.testing-3` and after). The Joint Chiefs' testimony (`cal.1961-02.testing`): the House subcommittee's printed hearing. N.Y. Times, May 21, 1961, and Documents on International Affairs, 1961, 465-73: not read.
+  - Watt, Survey 1962, 279-80: the text of Gheorghiu-Dej's report (Dallin, *Diversity*, 370-77) gives its day (`cal.1961.comecon`); J. F. Brown, "Romania and Bulgaria", 108-11 (279 n.1): no card. Khrushchev's "division of labour" plans for Eastern Europe are given no date. A thread for Romania to propose.
+  - Keesing's XIV, 19659: Youlou's suspension from priestly office is given no date (18149 B, `cal.1963-08-15.africa-4`); the calls to de Gaulle by unnamed eye-witness accounts (`cal.1963-08-15.africa-2`); a thread for Congo (Brazzaville) to propose (`congo-brazzaville`). 19644: the Defence Minister's name as the scan reads it, "Sung Un Kim" (`cal.1963-03-22.korea-leadership`). 19644 above the sub-item: the -a reader did not read it for units (the -b reader did). Vol. XIII, 19008 B (the Persian earthquake, Sept. 1962): not in the copy.
 
 ## The Executive roster
 

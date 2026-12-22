@@ -6,7 +6,6 @@ Off the queue: `work/shelf.md`, items shelved on the owner's word. Copies for th
 
 ## Running
 
-- **Pages the Dec. 17 runs left unread**: what dec17-left's two readers left: Watt, *Survey 1962*, 279; Keesing's XIV, 19644 (foot) and 19659; *Survey 1961*, 256-59. From: the session, 2026-12-19. Last worked: 2026-12-21. Status: read by two (no audit); patches committed, a Sonnet merger at work.
 
 Reading is by two readers, one Sonnet and one Haiku, set up and merged with `./bib readers` (S11; `notes/guide/changing.md`); an item of `work/proposals/reading-queue-recovered.md` or the Drive plan is queued once the owner approves it.
 
@@ -42,4 +41,5 @@ Reading is by two readers, one Sonnet and one Haiku, set up and merged with `./b
 - **Speeches as parts**: list by script the old sitting entries whose line runs past about 100 words; split each discussed item and each speech of substance into a part, leaving the rest in the sitting's line (C7, as the owner amended it on Dec. 16). Old parts of a short sitting stay as they are unless a reader is in the entry anyway. From: the owner, 2026-12-10. Last worked: 2026-12-16. Status: 15 of 609 split Dec. 17 (`tools/sittings/parts.py`); 594 for readers, `notes/sittings/long-sittings-for-reader.tsv`.
 - **The Drive reading plan**: `notes/proposals/drive-reading-plan.md`, 33 subject batches (the China order, Pollack, King and the FBI, surveillance, the pilots), and S1-S2 (`drive-additions*.md`). From: the owner. Last worked: 2026-12-16. Status: approved (ruling 69; the owner, Dec. 16); each batch to the owner before it is queued.
 - **Chertok, *Rockets and People*, vols. 2-4**: card them (NASA SP-4110, free at nasa.gov), then readers (S11): vol. 2 chs. 24-32 (1958-61), vol. 3 whole, vol. 4 to 1974; names to L9 [990a]. With batch D1. From: the owner, 2026-12-20. Last worked: 2026-12-20. Status: not started.
+- **Two leftovers of the Dec. 17 pages' merge**: a thread for Congo (Brazzaville) under C4 [3d69], its entries now in `africa` refiled (search Brazzaville, Youlou, Massamba-Débat); Sékou Touré's two name keys, `sekou-toure` (47 tags) and `toure-ahmed-sekou` (100), folded into one. From: the session, 2026-12-21. Last worked: 2026-12-21. Status: not started.
 - **Bibliography reading of the FRUS 1960 entries**: 10,606 entries. From: the owner, 2026-12-09. Last worked: 2026-12-09. Status: at the bottom by the owner's word.
