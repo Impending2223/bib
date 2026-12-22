@@ -136,7 +136,13 @@ def split_name(name):
 # going?"): a person the calendar's 'Names:' lines name whom Part III, the Executive roster and the Congress rosters
 # do not hold. A key a person; `name` as the calendar writes it, in its own order; `chars`, his characters where the
 # entries give them; `polity` (sources/polities.yaml) where the threads make it plain; `apart`, the keys of persons
-# of the series whose form the name shares and who are other men (the characters differ). Nothing else.
+# of the series whose form the name shares and who are other men. Nothing else.
+# STYLE, two men whose names are written with the same characters (Zhang Wei 张维, Mao's old acquaintance, and Zhang Wei
+# 张维, the scientist; Dec. 21, 2026): each row has the characters where one of the two rows names the other in `apart`
+# (either row's word is enough); two such rows with no `apart` are one man twice, and check fails. Each is filed under
+# the name, the characters and a number in the order of the keys ('Zhang Wei 张维 (1)', '(2)'), so that no name as
+# written is both; the name and the characters without the number are neither's, and a line that writes them is
+# settled by its name: tag, or not at all.
 _REG = {}
 REG_KEY = re.compile(r"^[a-z]+(?:-[a-z]+)*(?:-[2-9])?$")
 
@@ -156,16 +162,42 @@ def register():
     return _REG["rows"]
 
 
-def register_name(row):
+def same_characters(key):
+    """The keys of the register's other rows with this row's name and its characters, in the file's order; [] for a
+    row with no characters."""
+    rows = register()
+    if "same" not in _REG:
+        same = defaultdict(list)
+        for k, r in rows.items():
+            if isinstance(r, dict) and r.get("chars"):
+                same[(str(r.get("name")), str(r["chars"]))].append(k)
+        _REG["same"] = {k: [o for o in ks if o != k] for ks in same.values() if len(ks) > 1 for k in ks}
+    return _REG["same"].get(key, [])
+
+
+def rows_apart(a, b):
+    """Whether one of two register rows names the other in `apart`: two men."""
+    rows = register()
+    return b in store.as_list(rows[a].get("apart")) or a in store.as_list(rows[b].get("apart"))
+
+
+def register_name(row, key=None):
     """The name a register person's entry is filed under: his name, his characters after it ('Huang Hua 黄华', as Part
-    III writes them), so that two men of one name are two names."""
-    return f"{row['name']} {row['chars']}" if row.get("chars") else str(row.get("name") or "")
+    III writes them), so that two men of one name are two names; and, given his key, his number among the men marked
+    `apart` whose characters are the same too ('Zhang Wei 张维 (2)')."""
+    if not row.get("chars"):
+        return str(row.get("name") or "")
+    name = f"{row['name']} {row['chars']}"
+    same = same_characters(key) if key is not None else []
+    if any(rows_apart(key, o) for o in same):
+        name += f" ({sorted([key, *same]).index(key) + 1})"
+    return name
 
 
 def _register_keys():
     """{name filed under: key} for the rows whose key is not their name's own."""
     rows = register()
-    _REG["keys"] = {register_name(r): k for k, r in rows.items()
+    _REG["keys"] = {register_name(r, k): k for k, r in rows.items()
                     if isinstance(r, dict) and r.get("name") and _plain_key(register_name(r)) != k}
     return _REG["keys"]
 
@@ -174,7 +206,8 @@ def register_problems(series):
     """check: each row a key of the key form (the name's own, or it and -2 ... for a second man), a name in its own
     order, its characters alone in `chars`, a polity sources/polities.yaml holds, each key once; and the name (or a
     form sources/name-forms.yaml gives it) no form of a person another source holds, unless the rules of `people`
-    join them (one man) or `apart` names him (another man, the characters differ)."""
+    join them (one man) or `apart` names him (another man). Two rows of one name and the same characters, or of one
+    name and none, are one man, unless they have characters and one names the other in `apart` (rows_apart)."""
     where = "sources/people.yaml"
     p = register_path()
     if not os.path.exists(p):
@@ -211,9 +244,12 @@ def register_problems(series):
             yield where, f"{k}: chars: his characters alone"
         if r.get("polity") is not None and r["polity"] not in pols:
             yield where, f"{k}: polity {r['polity']!r} is not in sources/polities.yaml"
-        if register_name(r) in shown:
-            yield where, f"{k}: the same man as {shown[register_name(r)]} (one name, the same characters or none)"
-        shown.setdefault(register_name(r), k)
+        before = shown.setdefault(register_name(r), [])
+        one = next((o for o in before if not (r.get("chars") and rows_apart(k, o))), None)
+        if one:
+            yield where, (f"{k}: the same man as {one} (one name, the same characters or none)"
+                          + ("; another man: apart" if r.get("chars") else ""))
+        before.append(k)
     # the collisions: a form of a person another source holds
     from .build import Linker
     ev = everyone(series)
@@ -236,7 +272,7 @@ def register_problems(series):
     for k, r in rows.items():
         if not isinstance(r, dict) or not isinstance(r.get("name"), str):
             continue
-        p_ = mine.get(register_name(r))
+        p_ = mine.get(register_name(r, k))
         if p_ is None:
             continue                                 # joined by the rules of people: one man
         if k in listed or k in held:
@@ -3679,8 +3715,8 @@ def people(series):
     reg = {}                             # the register (sources/people.yaml): its name filed under -> its row
     for k, r in register().items():
         if isinstance(r, dict) and isinstance(r.get("name"), str) and r["name"].strip():
-            reg[register_name(r)] = r
-            cands.append((register_name(r), 4))
+            reg[register_name(r, k)] = r
+            cands.append((register_name(r, k), 4))
     mp = os.path.join(store.ROOT, "sources", "app-matches.yaml")
     strict_sons = {n for n, v in ((store.load_yaml(mp) or {}) if os.path.exists(mp) else {}).items()
                    if isinstance(v, dict) and v.get("strict")}

@@ -26,7 +26,8 @@ STYLE
    the name being up to five capitalized words before it, a possessive off. The run is a person's where a final run
    of those words is a form of a person the entry tags (`name:` key; his name entry's forms, a natural name's
    family name, a comma name's surname), else where the words are, whole, a form of exactly one person of the series
-   (seen "untagged"); otherwise the row has no key. Both the characters and the Latin words are rows.
+   (seen "untagged"); otherwise the row has no key. Both the characters and the Latin words are rows. Two men of one
+   name and the same characters (lives.py, the register's STYLE), both tagged by the entry: neither has the run.
 4. Spellings of a name (`spelling`), in an entry's `c`, of a person the entry tags: a capitalized word of four letters
    or more whose transliteration skeleton (`skeleton`: q and hard c as k, kh as h, ph as f, w as v, y as i, ou as
    u, e as i, doubled letters single, marks off) is that of a word of his surname and whose letters are not; or, where
@@ -39,7 +40,8 @@ STYLE
    registration drive"), and no form is taken from fewer than two entries. The entries that
    write such a form and do not tag him are counted in `where` ("untagged"), not fixed: a reader tags them.
 5. The cards (works/*.yaml): an author's or editor's name with characters ("Wang Dongxing 汪东兴"): both forms, by
-   the key of the name (blank where no person of the series has it), where the card's id.
+   the key of the name (blank where no person of the series has it, or two men have the name and the characters),
+   where the card's id.
 7. A row with a `fix` in the table as it stood is kept (where: "fixed"), so that check [name-table] holds a line
    apply.py has fixed, and a join apply.py made (the dropped name, fixed to the kept one).
 6. The Check notes (notes/names/check-notes-names.tsv): a calendar entry whose `n` has a "Check:" sentence holding
@@ -204,7 +206,7 @@ def build():
             hit = None
             for k in keys:
                 p = bykey.get(k)
-                if not p:
+                if not p or any(o in keys and run == str(reg[o]["chars"]) for o in lives.same_characters(k)):
                     continue
                 fs = forms_of(p)
                 for i in range(len(words)):
@@ -327,7 +329,7 @@ def build():
                         continue
                     lat, run = m.group(1).strip(), m.group(2)
                     k = lives.key_of(lat)
-                    k = k if k in bykey else ""
+                    k = k if k in bykey and not (lives.same_characters(k) and run == str(reg[k]["chars"])) else ""
                     T.add(k, run, "characters", card.get("id", path))
                     T.add(k, lat, "", card.get("id", path))
                     if k:

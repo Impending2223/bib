@@ -103,3 +103,46 @@ def test_apart_names_another_man(register):
     assert problems(register("pham-van-dong-2: {name: Pham Van Dong, apart: [pham-van-dong]}\n")) == []
     assert problems(register("pham-van-dong-2: {name: Pham Van Dong, apart: [pham-van-dong, nobody-zz]}\n")) == [
         "pham-van-dong-2: apart: nobody-zz names no person"]
+
+
+# two men whose names are written with the same characters (Dec. 21, 2026: Zhang Wei 张维, Mao's old acquaintance, and
+# Zhang Wei 张维, the scientist): lives.py, the register's STYLE
+SAME = """zhang-wei: {name: Zhang Wei, chars: 张维}
+zhang-wei-2: {name: Zhang Wei, chars: 张维, apart: [zhang-wei]}
+"""
+
+
+def test_same_characters_pass_only_marked_apart(register):
+    assert problems(register(SAME)) == []
+    assert problems(register(SAME.replace(", apart: [zhang-wei]", "").replace("张维}", "张维, apart: [zhang-wei-2]}", 1))) == []
+    unmarked = problems(register(SAME.replace(", apart: [zhang-wei]", "")))
+    assert [m.split(" (")[0] for m in unmarked] == ["zhang-wei-2: the same man as zhang-wei"]
+    # a third man apart from the first alone is still the second
+    third = problems(register(SAME + "zhang-wei-3: {name: Zhang Wei, chars: 张维, apart: [zhang-wei]}\n"))
+    assert [m.split(" (")[0] for m in third] == ["zhang-wei-3: the same man as zhang-wei-2"]
+    # no characters: one name is one man, `apart` or not, as before
+    assert any(m.startswith("zhang-wei-2: the same man as zhang-wei") for m in
+               problems(register(SAME.replace(", chars: 张维", ""))))
+
+
+def test_same_characters_are_two_people(register):
+    ps = by_key(register(SAME))
+    assert ps["zhang-wei"]["names"] == {"Zhang Wei 张维 (1)"}
+    assert ps["zhang-wei-2"]["names"] == {"Zhang Wei 张维 (2)"}
+    assert lives.key_of("Zhang Wei 张维 (2)") == "zhang-wei-2"
+
+
+def test_the_shared_characters_pick_neither(register):
+    from bib import cjk, namelinks, nametags
+    series = register(SAME)
+    for name in ("Zhang Wei 张维", "Zhang Wei"):
+        assert namelinks.url(series, name) is None
+        assert Linker(series).names_resolved([name], set()) == [None]
+        assert Linker(series).names_resolved([name], {"zhang-wei", "zhang-wei-2"}) == [None]
+        for k in ("zhang-wei", "zhang-wei-2"):                  # his tag alone settles it
+            assert Linker(series).names_resolved([name], {k})[0][1].endswith("#" + k)
+    for n, k in (("Zhang Wei 张维 (1)", "zhang-wei"), ("Zhang Wei 张维 (2)", "zhang-wei-2")):
+        assert namelinks.url(series, n).endswith("#" + k)       # the entry's own name, its own address
+    assert not nametags.hits("Zhang Wei 张维 attends.", nametags.table(series)[0])
+    known = cjk._name_chars(series)
+    assert known["zhang-wei"] == known["zhang-wei-2"] == "张维"
