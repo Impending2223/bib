@@ -17,6 +17,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # the whole history: the patch pages read each patch's commits (tools/bib/patchpages.py)
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -26,16 +28,20 @@ jobs:
       - run: python -m pytest -q -m "not slow"
         timeout-minutes: 5
       - run: ./bib check
-      # check has passed (the step above stops the job on an error): the build need not run it again
-      - run: ./bib build --force
+      # check has passed (the step above stops the job on an error): the build need not run it again. patches.html
+      # (the calendar patches, tools/bib/patchpages.py) is made beside the build; if it fails, the site goes up without it
+      - run: |
+          PYTHONPATH=tools python3 -m bib.patchpages "$RUNNER_TEMP/patches" --jobs 2 > "$RUNNER_TEMP/patches.log" 2>&1 &
+          patches=$!
+          ./bib build --force
+          if wait $patches; then cp -r "$RUNNER_TEMP/patches/." build/; else echo "::warning::patches.html was not made"; fi
+          cat "$RUNNER_TEMP/patches.log"
       # warnings only (S17): a stale README or a page over budget shows in the run's log; the deploy goes on
       - run: ./bib readme --check
         continue-on-error: true
       - run: ./bib pages
         continue-on-error: true
       - run: cp build/series.html build/index.html
-      # the calendar patches, each shown with what it changed (tools/patchview.html, its STYLE)
-      - run: cp tools/patchview.html build/patches.html
       - uses: actions/upload-pages-artifact@v3
         with:
           path: build
