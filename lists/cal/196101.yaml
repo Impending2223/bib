@@ -1612,17 +1612,18 @@ entries:
     thread: laos
     c: Seven U-2 missions photograph North Vietnamese and Chinese lines of communication into Laos for Communist units; the pictures do not substantiate the Lao claims of invasion.
     n: '[[w.rust-before-the-quagmire]], 253. Made public: [[w.rust-before-the-quagmire]] (2012). To check: Pedlow and Welzenbach, "Central Intelligence Agency", 221 (cited by [[w.rust-before-the-quagmire]], 253 n.69). Check: the day each flew.'
-  - id: cal.1961-01.laos-20
-    when: Jan. 3–18
-    date: '1961-01-03'
-    thread: laos
-    c: Seven U-2 reconnaissance missions, Jan. 3–18, photograph North Vietnamese and Chinese lines of communication into Laos, searching for communist units. The photography "did not substantiate the Laotian claims" of foreign intervention, a CIA history says.
-    n: '[[w.rust-before-the-quagmire]], 253 (the words, quoted from a CIA history of reconnaissance). Check: the history''s title and page (Rust gives no note number for the sentence; his note 69 cites Pedlow and Welzenbach, "Central Intelligence Agency," p. 221, for the preceding paragraph).'
+    aliases: [cal.1961-01.laos-20]
     conflict:
-      - kind: duplicate
-        of:
-          - cal.1961-01-03.laos-11
-        from: 2026-12-21-laos-1959-60-l
+      - field: c
+        ours: Seven U-2 missions photograph North Vietnamese and Chinese lines of communication into Laos for Communist units; the pictures do not substantiate the Lao claims of invasion.
+        theirs: Seven U-2 reconnaissance missions, Jan. 3–18, photograph North Vietnamese and Chinese lines of communication into Laos, searching for communist units. The photography "did not substantiate the Laotian claims" of foreign intervention, a CIA history says.
+        base: null
+        from: 'combine: combined cal.1961-01.laos-20'
+      - field: n
+        ours: '[[w.rust-before-the-quagmire]], 253. Made public: [[w.rust-before-the-quagmire]] (2012). To check: Pedlow and Welzenbach, "Central Intelligence Agency", 221 (cited by [[w.rust-before-the-quagmire]], 253 n.69). Check: the day each flew.'
+        theirs: '[[w.rust-before-the-quagmire]], 253 (the words, quoted from a CIA history of reconnaissance). Check: the history''s title and page (Rust gives no note number for the sentence; his note 69 cites Pedlow and Welzenbach, "Central Intelligence Agency," p. 221, for the preceding paragraph).'
+        base: null
+        from: 'combine: combined cal.1961-01.laos-20'
   - id: cal.1961-01-04.cuba-bay-of-pigs
     when: Jan. 4
     date: '1961-01-04'
@@ -2196,28 +2197,39 @@ entries:
       - cal.1960-12-31.laos
     c: 'Thompson delivers to Kuznetsov an unpublicized protest against the Soviet airlift, asking Moscow to curb North Vietnamese interference and stating U.S. resolve to honor SEATO. Kuznetsov calls the SEATO remark an attempt "to frighten" the Soviet Union; Thompson: it is to show how serious the matter is. The Soviets answer that threats have "never proved successful in relations with the Soviet Union. Force can always be met by force."'
     n: '[[w.rust-before-the-quagmire]], 253. Made public: [[w.rust-before-the-quagmire]] (2012). To check: Moscow to State, Jan. 4, and memorandum, Jan. 10 (Eisenhower Library) (cited by [[w.rust-before-the-quagmire]], 253 n.68). Names: Kuznetsov, Thompson.'
-    tags: [name:thompson-llewellyn-e, name:kuznetsov-vasily-v]
-  - id: cal.1961-01-04.laos-6
-    when: Jan. 4
-    date: '1961-01-04'
-    place: moscow
-    thread: laos
-    c: 'Thompson, at Moscow, delivers the unpublicized US message to Vasili Kuznetsov, first deputy foreign minister, who agrees to pass it to Khrushchev: the US views the situation "with grave concern," asks the USSR to stop North Vietnamese interference in Laos, and will honor its SEATO commitments. Kuznetsov calls the SEATO statement an attempt "to frighten" the Soviet Union. Thompson: it was included so that the government "would understand the seriousness of [the] situation."{1} Eisenhower has approved a State proposal for "a sober warning" to Khrushchev: Thompson is to say the US views the situation with "grave concern," is moving its forces so that the legitimate government will not be destroyed, and will not be "caught napping" in a major war.{2}'
-    n: '[[w.rust-before-the-quagmire]], 252–53 (the words, quoted; Rust gives the day, Jan. 4, 1961, and its note 68 cites the Moscow telegram of that day, DDEL, International File, box 9); [[w.rust-before-the-quagmire]], 252. Made public: [[w.rust-before-the-quagmire]] (2012), 253. Names: Thompson, Kuznetsov, Khrushchev, Eisenhower.'
-    src:
-      c: a9f42174
-      rows:
-        - 'w.rust-before-the-quagmire 252–53: ?'
-        - 'w.rust-before-the-quagmire 252: 2'
     tags: [name:thompson-llewellyn-e, name:kuznetsov-vasily-v, name:khrushchev-nikita-s, name:eisenhower-dwight-d]
+    aliases: [cal.1961-01-04.laos-6]
     conflict:
-      - kind: duplicate
-        of:
-          - cal.1961-01-04.laos-2
-          - cal.1961-01-04.laos-3
-          - cal.1961-01-04.berlin-and-vienna-2
-          - cal.1961-01-04.laos-5
-        from: 2026-12-21-laos-1959-60-l
+      - field: c
+        ours: 'Thompson delivers to Kuznetsov an unpublicized protest against the Soviet airlift, asking Moscow to curb North Vietnamese interference and stating U.S. resolve to honor SEATO. Kuznetsov calls the SEATO remark an attempt "to frighten" the Soviet Union; Thompson: it is to show how serious the matter is. The Soviets answer that threats have "never proved successful in relations with the Soviet Union. Force can always be met by force."'
+        theirs: 'Thompson, at Moscow, delivers the unpublicized US message to Vasili Kuznetsov, first deputy foreign minister, who agrees to pass it to Khrushchev: the US views the situation "with grave concern," asks the USSR to stop North Vietnamese interference in Laos, and will honor its SEATO commitments. Kuznetsov calls the SEATO statement an attempt "to frighten" the Soviet Union. Thompson: it was included so that the government "would understand the seriousness of [the] situation." Eisenhower has approved a State proposal for "a sober warning" to Khrushchev: Thompson is to say the US views the situation with "grave concern," is moving its forces so that the legitimate government will not be destroyed, and will not be "caught napping" in a major war.'
+        base: null
+        from: 'combine: combined cal.1961-01-04.laos-6'
+      - field: cuts
+        ours: null
+        theirs:
+          -
+            - 477
+            - '1'
+          -
+            - 750
+            - '2'
+        base: null
+        from: 'combine: combined cal.1961-01-04.laos-6'
+      - field: src
+        ours: null
+        theirs:
+          c: a9f42174
+          rows:
+            - 'w.rust-before-the-quagmire 252–53: ?'
+            - 'w.rust-before-the-quagmire 252: 2'
+        base: null
+        from: 'combine: combined cal.1961-01-04.laos-6'
+      - field: n
+        ours: '[[w.rust-before-the-quagmire]], 253. Made public: [[w.rust-before-the-quagmire]] (2012). To check: Moscow to State, Jan. 4, and memorandum, Jan. 10 (Eisenhower Library) (cited by [[w.rust-before-the-quagmire]], 253 n.68). Names: Kuznetsov, Thompson.'
+        theirs: '[[w.rust-before-the-quagmire]], 252–53 (the words, quoted; Rust gives the day, Jan. 4, 1961, and its note 68 cites the Moscow telegram of that day, DDEL, International File, box 9); [[w.rust-before-the-quagmire]], 252. Made public: [[w.rust-before-the-quagmire]] (2012), 253. Names: Thompson, Kuznetsov, Khrushchev, Eisenhower.'
+        base: null
+        from: 'combine: combined cal.1961-01-04.laos-6'
   - id: cal.1961-01-05.economy
     when: Jan. 5
     date: '1961-01-05'

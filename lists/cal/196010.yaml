@@ -601,20 +601,18 @@ entries:
     c: Souvanna Phouma announces that he is sending two ministers to Sam Neua to assert the Government's control of the town, and that a battalion of Government troops is moving into the province.
     n: '[[w.keesings-contemporary-archives]], 17719. Names: Souvanna Phouma.'
     tags: [name:souvanna-phouma]
-  - id: cal.1960-10-01.laos-8
-    when: Oct. 1
-    date: '1960-10-01'
-    thread: laos
-    c: Souvanna Phouma announces that he is sending two ministers to Sam Neua to assert government control over the town, and that a battalion of government troops is being moved into the province.
-    n: '[[w.keesings-contemporary-archives]], 17719 (the announcement, Oct. 1; the ministers are not named). Names: Souvanna Phouma.'
-    tags: [name:souvanna-phouma]
+    aliases: [cal.1960-10-01.laos-8]
     conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-10-01.laos-2
-          - cal.1960-10-01.laos-3
-          - cal.1960-10-01.laos-7
-        from: 2026-12-21-laos-1959-60-o
+      - field: c
+        ours: Souvanna Phouma announces that he is sending two ministers to Sam Neua to assert the Government's control of the town, and that a battalion of Government troops is moving into the province.
+        theirs: Souvanna Phouma announces that he is sending two ministers to Sam Neua to assert government control over the town, and that a battalion of government troops is being moved into the province.
+        base: null
+        from: 'combine: combined cal.1960-10-01.laos-8'
+      - field: n
+        ours: '[[w.keesings-contemporary-archives]], 17719. Names: Souvanna Phouma.'
+        theirs: '[[w.keesings-contemporary-archives]], 17719 (the announcement, Oct. 1; the ministers are not named). Names: Souvanna Phouma.'
+        base: null
+        from: 'combine: combined cal.1960-10-01.laos-8'
   - id: cal.1960-10-02.soviet-union-un
     when: Oct. 2
     date: '1960-10-02'
@@ -1034,6 +1032,18 @@ entries:
     c: Army headquarters at Vientiane states that the last troops in the Sam Neua area loyal to Phoumi Nosavan have come over to the Government.
     n: '[[w.keesings-contemporary-archives]], 17719. Names: Phoumi Nosavan.'
     tags: [name:phoumi-nosavan]
+    aliases: [cal.1960-10-02.laos-7]
+    conflict:
+      - field: c
+        ours: Army headquarters at Vientiane states that the last troops in the Sam Neua area loyal to Phoumi Nosavan have come over to the Government.
+        theirs: The army's headquarters at Vientiane states that the last of the troops in the Sam Neua area who were loyal to Phoumi have come over to the Government side.
+        base: null
+        from: 'combine: combined cal.1960-10-02.laos-7'
+      - field: n
+        ours: '[[w.keesings-contemporary-archives]], 17719. Names: Phoumi Nosavan.'
+        theirs: '[[w.keesings-contemporary-archives]], 17719 (the statement, "the following day," so Oct. 2). Check: the day.'
+        base: null
+        from: 'combine: combined cal.1960-10-02.laos-7'
   - id: cal.1960-10-02.laos-8
     when: Oct. 2
     date: '1960-10-02'
@@ -1050,19 +1060,6 @@ entries:
     c: Six Catholic missionaries, three Frenchmen, two Canadians and an American, the last Father Lucien Bouchard of South Attleboro, Massachusetts, avoid capture at Sam Neua and walk back to Vientiane in five days.
     n: '[[w.dommen-conflict-in-laos-1964]], 153 (the six missionaries; five days of walking, in a parenthesis). Check: the arrival day in Vientiane; Dommen gives the five days only. Names: Lucien Bouchard.'
     tags: [a:polity:la, name:father-lucien-bouchard]
-  - id: cal.1960-10-02.laos-7
-    when: Oct. 2
-    date: '1960-10-02'
-    place: vientiane
-    thread: laos
-    c: The army's headquarters at Vientiane states that the last of the troops in the Sam Neua area who were loyal to Phoumi have come over to the Government side.
-    n: '[[w.keesings-contemporary-archives]], 17719 (the statement, "the following day," so Oct. 2). Check: the day.'
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-10-02.laos-5
-          - cal.1960-10-02.laos-6
-        from: 2026-12-21-laos-1959-60-o
   - id: cal.1960-10-03.court
     when: Oct. 3
     date: '1960-10-03'
@@ -1974,6 +1971,18 @@ entries:
     c: Brown agrees it is "imperative" that the King "force unity" among the Lao leaders, though Washington sees Souvanna too darkly and Phoumi too brightly; it is "preferable" that the King have all the principals agree on a government and prime minister, and Phoumi's revolutionary committee "must be dissolved."
     n: '[[w.rust-before-the-quagmire]], 212. Made public: FRUS 1958–60, XVI (1992). To check: Brown to State, Oct. 3 (FRUS 1958–60, XVI, microfiche supplement) (cited by [[w.rust-before-the-quagmire]], 212 n.32). Names: Brown, Phoumi Nosavan, Savang Vatthana, Souvanna Phouma.'
     tags: [name:brown-winthrop-g, name:savang-vatthana, name:souvanna-phouma, name:phoumi-nosavan]
+    aliases: [cal.1960-10-03.laos-6]
+    conflict:
+      - field: c
+        ours: Brown agrees it is "imperative" that the King "force unity" among the Lao leaders, though Washington sees Souvanna too darkly and Phoumi too brightly; it is "preferable" that the King have all the principals agree on a government and prime minister, and Phoumi's revolutionary committee "must be dissolved."
+        theirs: 'Brown, from Vientiane: the king must be brought to "force unity" among the Lao leaders. He asks whether the US should insist on the "removal of Souvanna at all costs"; it is "preferable" that the king meet all the principals and agree on a government. Phoumi''s revolutionary committee "must be dissolved."'
+        base: null
+        from: 'combine: combined cal.1960-10-03.laos-6'
+      - field: n
+        ours: '[[w.rust-before-the-quagmire]], 212. Made public: FRUS 1958–60, XVI (1992). To check: Brown to State, Oct. 3 (FRUS 1958–60, XVI, microfiche supplement) (cited by [[w.rust-before-the-quagmire]], 212 n.32). Names: Brown, Phoumi Nosavan, Savang Vatthana, Souvanna Phouma.'
+        theirs: '[[w.rust-before-the-quagmire]], 212 and n.32 (the words, quoted; n.32 gives the record: Brown to State Dept., Oct. 3, 1960, FRUS, XVI, MFS). Made public: [[w.rust-before-the-quagmire]] (2012), 212 n.32. To check: Brown to State Dept., Oct. 3, 1960, FRUS 1958–60, XVI (microfiche supplement) (cited by [[w.rust-before-the-quagmire]], 212 n.32). See [[cal.1960-10-01.laos-2]]. Names: Brown, Phoumi, Souvanna.'
+        base: null
+        from: 'combine: combined cal.1960-10-03.laos-6'
   - id: cal.1960-10-03.laos-7
     when: Oct. 3
     date: '1960-10-03'
@@ -1982,23 +1991,6 @@ entries:
     c: 'An Embassy spokesman at Vientiane, on Brown''s order, denies Palmer''s statement, made "without instructions from or knowledge of" the Washington agencies: military aid has not been suspended. Deliveries to Kong Le''s paratroopers have virtually ceased since the coup.'
     n: '[[w.dommen-conflict-in-laos-1964]], 159 (the spokesman''s words, quoted; "two days later" than Palmer''s statement). See [[cal.1960-10-01.laos-4]]. Names: Palmer, Brown, Kong Le. Check: the spokesman''s name.'
     tags: [name:palmer-williston-b, name:brown-winthrop-g, name:kong-le, a:polity:la]
-  - id: cal.1960-10-03.laos-6
-    when: Oct. 3
-    date: '1960-10-03'
-    place: vientiane
-    thread: laos
-    follows:
-      - cal.1960-10-01.laos-2
-    c: 'Brown, from Vientiane: the king must be brought to "force unity" among the Lao leaders. He asks whether the US should insist on the "removal of Souvanna at all costs"; it is "preferable" that the king meet all the principals and agree on a government. Phoumi''s revolutionary committee "must be dissolved."'
-    n: '[[w.rust-before-the-quagmire]], 212 and n.32 (the words, quoted; n.32 gives the record: Brown to State Dept., Oct. 3, 1960, FRUS, XVI, MFS). Made public: [[w.rust-before-the-quagmire]] (2012), 212 n.32. To check: Brown to State Dept., Oct. 3, 1960, FRUS 1958–60, XVI (microfiche supplement) (cited by [[w.rust-before-the-quagmire]], 212 n.32). See [[cal.1960-10-01.laos-2]]. Names: Brown, Phoumi, Souvanna.'
-    tags: [name:brown-winthrop-g, name:phoumi-nosavan, name:souvanna-phouma]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-10-03.laos
-          - cal.1960-10-03.laos-3
-          - cal.1960-10-03.laos-5
-        from: 2026-12-21-laos-1959-60-k
   - id: cal.1960-10-04.elections-1960-kennedy
     when: Oct. 4
     date: '1960-10-04'
@@ -2767,6 +2759,18 @@ entries:
     c: At a mass meeting at Vientiane organized by Kong Le's supporters, Souvanna Phouma announces that the Soviet Government has agreed to open relations at the level of ambassadors, says he expects to open talks with the Pathet Lao leaders within a week, and says he is not negotiating with the Savannakhet committee; the King is widely believed to be going on with efforts at reconciliation.
     n: '[[w.keesings-contemporary-archives]], 17719. Names: Souvanna Phouma, Kong Le.'
     tags: [name:souvanna-phouma, name:kong-le]
+    aliases: [cal.1960-10-04.laos-6]
+    conflict:
+      - field: c
+        ours: At a mass meeting at Vientiane organized by Kong Le's supporters, Souvanna Phouma announces that the Soviet Government has agreed to open relations at the level of ambassadors, says he expects to open talks with the Pathet Lao leaders within a week, and says he is not negotiating with the Savannakhet committee; the King is widely believed to be going on with efforts at reconciliation.
+        theirs: At a mass meeting in Vientiane organized by Kong Le's supporters, Souvanna Phouma announces that the Soviet Government has agreed to diplomatic relations at ambassadorial level, and that he expects to open negotiations with the Pathet Lao leaders within a week. He is not negotiating with the Savannakhet "revolutionary committee."
+        base: null
+        from: 'combine: combined cal.1960-10-04.laos-6'
+      - field: n
+        ours: '[[w.keesings-contemporary-archives]], 17719. Names: Souvanna Phouma, Kong Le.'
+        theirs: '[[w.keesings-contemporary-archives]], 17719 (the words, Oct. 4). See [[cal.1960-10-06.laos]] (the opening of relations, announced Oct. 6). Names: Souvanna Phouma, Kong Le. Check: the day of the Soviet agreement (Keesing gives Oct. 4 for it).'
+        base: null
+        from: 'combine: combined cal.1960-10-04.laos-6'
   - id: cal.1960-10-04.laos-3
     when: Oct. 4–13
     date: '1960-10-04'
@@ -2777,44 +2781,23 @@ entries:
     c: 'CINCPAC and the PEO request, and later get, for Phoumi over ten days: 4,000 carbines, 1,000 .45 submachine guns, 300 M7 grenade launchers, 25 60 mm mortars, 13 57 mm recoilless rifles, 10 81 mm mortars, $300,000 for rice and supplies and $250,000 for airlift inside Laos.'
     n: '[[w.rust-before-the-quagmire]], 213. Made public: [[w.rust-before-the-quagmire]] (2012). To check: Joint Staff, Operations Directorate, to the Joint Chiefs, Jan. 10, 1961 (cited by [[w.rust-before-the-quagmire]], 213 n.35). Names: Phoumi Nosavan.'
     tags: [name:phoumi-nosavan]
+    aliases: [cal.1960-10-04.laos-5]
     conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-10-04.china-leadership-7
-          - cal.1960-10-04.china-leadership-9
-          - cal.1960-10-04.china-economy-10
-        from: laos-1959-60-h
-  - id: cal.1960-10-04.laos-5
-    when: Oct. 4–13
-    date: '1960-10-04'
-    place: washington
-    thread: laos
-    follows:
-      - cal.1960-10-03.laos-2
-    c: 'Over a ten-day period from Oct. 4, CINCPAC and the PEO request, and later receive, arms and money for Phoumi''s forces: 4,000 carbines, 1,000 .45-caliber submachine guns, 300 M7 grenade launchers, 25 60-mm light mortars, 13 57-mm recoilless rifles, 10 81-mm heavy mortars. Military cash requests: $300,000 for rice and supplies, $250,000 for airlift inside Laos.'
-    n: '[[w.rust-before-the-quagmire]], 213 and n.35 (the figures, from a Pentagon summary; n.35 gives the record: Operations Directorate, Joint Staff, to JCS, Jan. 10, 1961, DDEL, International File, box 11: Laos). Made public: [[w.rust-before-the-quagmire]] (2012), 213 n.35. To check: Operations Directorate, Joint Staff, to JCS, Jan. 10, 1961 (cited by [[w.rust-before-the-quagmire]], 213 n.35). Check: the place (a Pentagon summary gives none; Washington taken); the day of each delivery. The authority: see [[cal.1960-10-03.laos-2]]. Names: Phoumi.'
-    tags: [name:phoumi-nosavan]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-10-04.china-leadership-7
-          - cal.1960-10-04.china-leadership-9
-          - cal.1960-10-04.china-economy-10
-          - cal.1960-10-04.laos-3
-        from: 2026-12-21-laos-1959-60-k
-  - id: cal.1960-10-04.laos-6
-    when: Oct. 4
-    date: '1960-10-04'
-    place: vientiane
-    thread: laos
-    c: At a mass meeting in Vientiane organized by Kong Le's supporters, Souvanna Phouma announces that the Soviet Government has agreed to diplomatic relations at ambassadorial level, and that he expects to open negotiations with the Pathet Lao leaders within a week. He is not negotiating with the Savannakhet "revolutionary committee."
-    n: '[[w.keesings-contemporary-archives]], 17719 (the words, Oct. 4). See [[cal.1960-10-06.laos]] (the opening of relations, announced Oct. 6). Names: Souvanna Phouma, Kong Le. Check: the day of the Soviet agreement (Keesing gives Oct. 4 for it).'
-    tags: [name:souvanna-phouma, name:kong-le]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-10-04.laos-4
-        from: 2026-12-21-laos-1959-60-o
+      - field: c
+        ours: 'CINCPAC and the PEO request, and later get, for Phoumi over ten days: 4,000 carbines, 1,000 .45 submachine guns, 300 M7 grenade launchers, 25 60 mm mortars, 13 57 mm recoilless rifles, 10 81 mm mortars, $300,000 for rice and supplies and $250,000 for airlift inside Laos.'
+        theirs: 'Over a ten-day period from Oct. 4, CINCPAC and the PEO request, and later receive, arms and money for Phoumi''s forces: 4,000 carbines, 1,000 .45-caliber submachine guns, 300 M7 grenade launchers, 25 60-mm light mortars, 13 57-mm recoilless rifles, 10 81-mm heavy mortars. Military cash requests: $300,000 for rice and supplies, $250,000 for airlift inside Laos.'
+        base: null
+        from: 'combine: combined cal.1960-10-04.laos-5'
+      - field: place
+        ours: honolulu
+        theirs: washington
+        base: null
+        from: 'combine: combined cal.1960-10-04.laos-5'
+      - field: n
+        ours: '[[w.rust-before-the-quagmire]], 213. Made public: [[w.rust-before-the-quagmire]] (2012). To check: Joint Staff, Operations Directorate, to the Joint Chiefs, Jan. 10, 1961 (cited by [[w.rust-before-the-quagmire]], 213 n.35). Names: Phoumi Nosavan.'
+        theirs: '[[w.rust-before-the-quagmire]], 213 and n.35 (the figures, from a Pentagon summary; n.35 gives the record: Operations Directorate, Joint Staff, to JCS, Jan. 10, 1961, DDEL, International File, box 11: Laos). Made public: [[w.rust-before-the-quagmire]] (2012), 213 n.35. To check: Operations Directorate, Joint Staff, to JCS, Jan. 10, 1961 (cited by [[w.rust-before-the-quagmire]], 213 n.35). Check: the place (a Pentagon summary gives none; Washington taken); the day of each delivery. The authority: see [[cal.1960-10-03.laos-2]]. Names: Phoumi.'
+        base: null
+        from: 'combine: combined cal.1960-10-04.laos-5'
   - id: cal.1960-10-05.soviet-union-un
     when: Oct. 5
     date: '1960-10-05'
@@ -3972,7 +3955,7 @@ entries:
     thread: laos
     also: [soviet-union]
     c: Laos and the Soviet Union open diplomatic relations, it is announced; A. N. Abramov, the Soviet Ambassador to Cambodia, to serve also in Laos.
-    n: 'Zellweger to Hammarskjöld, Vientiane, Oct. 7, 1960, [para. 2](https://weburn.kb.se/handskrifter/555/004351555,7000050.pdf#page=3) (file p. 3; Hammarskjöld papers, Royal Library, Stockholm). [[w.guan-vietnamese-communists-relations-with]], 165; [[w.keesings-contemporary-archives]], 17719 (relations at ambassadorial level); [[w.toye-laos]], 152 (the establishment of diplomatic relations with the Soviet Union, announced at the beginning of October); [[w.keesings-contemporary-archives]], 17719. Check: the King told Parsons on Oct. 13 that, contrary to Radio Vientiane''s announcement, no royal ordinance approving diplomatic relations with the Soviet Union had been signed or even prepared ([FRUS 1958–60, XVI, doc. 427](https://history.state.gov/historicaldocuments/frus1958-60v16/d427)). Check: Keesing (17719) has Souvanna Phouma announce the Soviet agreement at a mass meeting on Oct. 4; see [[cal.1960-10-04.laos-6]]. Names: Abramov. Check: the day: [[w.fursenko-khrushchevs-cold-war]], 330 ([[cal.1960-10-13.laos-3]]), has Abramov named to Laos Oct. 8.'
+    n: 'Zellweger to Hammarskjöld, Vientiane, Oct. 7, 1960, [para. 2](https://weburn.kb.se/handskrifter/555/004351555,7000050.pdf#page=3) (file p. 3; Hammarskjöld papers, Royal Library, Stockholm). [[w.guan-vietnamese-communists-relations-with]], 165; [[w.keesings-contemporary-archives]], 17719 (relations at ambassadorial level); [[w.toye-laos]], 152 (the establishment of diplomatic relations with the Soviet Union, announced at the beginning of October); [[w.keesings-contemporary-archives]], 17719. Check: the King told Parsons on Oct. 13 that, contrary to Radio Vientiane''s announcement, no royal ordinance approving diplomatic relations with the Soviet Union had been signed or even prepared ([FRUS 1958–60, XVI, doc. 427](https://history.state.gov/historicaldocuments/frus1958-60v16/d427)). Check: Keesing (17719) has Souvanna Phouma announce the Soviet agreement at a mass meeting on Oct. 4; see [[cal.1960-10-04.laos-4]]. Names: Abramov. Check: the day: [[w.fursenko-khrushchevs-cold-war]], 330 ([[cal.1960-10-13.laos-3]]), has Abramov named to Laos Oct. 8.'
     tags: [polity:la, polity:ussr, name:abramov-aleksandr-n, ok:fields-place, a:polity:la, a:polity:ussr, a:polity:kh]
   - id: cal.1960-10-06.elections-1960-3
     when: Oct. 6
@@ -5725,19 +5708,18 @@ entries:
     c: 'Kent, chief of the CIA''s Office of National Estimates, sends Allen Dulles an estimate of Laos nearer the Embassy''s view than the operations side''s: "Phoumi''s continuance as a political and military factor is likely to be more disruptive than constructive in the present situation."'
     n: '[[w.rust-before-the-quagmire]], 219. Made public: [[w.rust-before-the-quagmire]] (2012). To check: Kent to Dulles, Oct. 7 (CREST) (cited by [[w.rust-before-the-quagmire]], 219 n.55). Names: Dulles, Kent, Phoumi Nosavan.'
     tags: [name:kent-sherman, name:dulles-allen-w, name:phoumi-nosavan]
-  - id: cal.1960-10-07.laos-16
-    when: Oct. 7
-    date: '1960-10-07'
-    place: washington
-    thread: laos
-    c: 'Sherman Kent, chief of the CIA''s Office of National Estimates, to Allen Dulles: "Phoumi''s continuance as a political and military factor is likely to be more disruptive than constructive in the present situation."'
-    n: '[[w.rust-before-the-quagmire]], 219 and n.55 (the words, quoted; n.55 gives the record: Kent to Dulles, Oct. 7, 1960, NARA, CREST). Made public: [[w.rust-before-the-quagmire]] (2012), 219 n.55. To check: Kent to Dulles, Oct. 7, 1960, NARA, CREST (cited by [[w.rust-before-the-quagmire]], 219 n.55). Check: the place (a CIA paper; Washington taken). See [[cal.1960-10-08.laos]]. Names: Dulles, Kent, Phoumi.'
-    tags: [name:dulles-allen-w, name:kent-sherman, name:phoumi-nosavan]
+    aliases: [cal.1960-10-07.laos-16]
     conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-10-07.laos-15
-        from: 2026-12-21-laos-1959-60-k
+      - field: c
+        ours: 'Kent, chief of the CIA''s Office of National Estimates, sends Allen Dulles an estimate of Laos nearer the Embassy''s view than the operations side''s: "Phoumi''s continuance as a political and military factor is likely to be more disruptive than constructive in the present situation."'
+        theirs: 'Sherman Kent, chief of the CIA''s Office of National Estimates, to Allen Dulles: "Phoumi''s continuance as a political and military factor is likely to be more disruptive than constructive in the present situation."'
+        base: null
+        from: 'combine: combined cal.1960-10-07.laos-16'
+      - field: n
+        ours: '[[w.rust-before-the-quagmire]], 219. Made public: [[w.rust-before-the-quagmire]] (2012). To check: Kent to Dulles, Oct. 7 (CREST) (cited by [[w.rust-before-the-quagmire]], 219 n.55). Names: Dulles, Kent, Phoumi Nosavan.'
+        theirs: '[[w.rust-before-the-quagmire]], 219 and n.55 (the words, quoted; n.55 gives the record: Kent to Dulles, Oct. 7, 1960, NARA, CREST). Made public: [[w.rust-before-the-quagmire]] (2012), 219 n.55. To check: Kent to Dulles, Oct. 7, 1960, NARA, CREST (cited by [[w.rust-before-the-quagmire]], 219 n.55). Check: the place (a CIA paper; Washington taken). See [[cal.1960-10-08.laos]]. Names: Dulles, Kent, Phoumi.'
+        base: null
+        from: 'combine: combined cal.1960-10-07.laos-16'
   - id: cal.1960-10-08.laos
     when: Oct. 8
     date: '1960-10-08'
@@ -6327,19 +6309,18 @@ entries:
     c: 'Souvanna writes Brown against the U.S. condition that further aid go to all provinces, Phoumi''s included: no legal government "could finance [a] rebellion", and the condition infringes "Lao sovereignty", the first time, the CIA station notes, Souvanna has formally raised U.S. interference.'
     n: '[[w.rust-before-the-quagmire]], 215. Made public: [[w.rust-before-the-quagmire]] (2012). To check: situation report, Oct. 9 (Eisenhower Library) (cited by [[w.rust-before-the-quagmire]], 215 n.43). Names: Brown, Phoumi Nosavan, Souvanna Phouma.'
     tags: [name:souvanna-phouma, name:brown-winthrop-g, name:phoumi-nosavan]
-  - id: cal.1960-10-08.laos-6
-    when: Oct. 8
-    date: '1960-10-08'
-    place: vientiane
-    thread: laos
-    c: 'Souvanna Phouma to Brown, by letter: he objects to the US condition that any further aid be distributed to all provinces, including those held by Boun Oum and Phoumi. "No legal government could finance [a] rebellion"; the condition would infringe "Lao sovereignty." The Vientiane CIA station calls it the first time Souvanna has formally raised US interference in Lao affairs.'
-    n: '[[w.rust-before-the-quagmire]], 215–16 and n.43 (the letter and the station''s remark, from Rust''s text; n.43 gives the record: situation report, Oct. 9, 1960, DDEL, International File, box 10: Laos). Made public: [[w.rust-before-the-quagmire]] (2012), 215 n.43. To check: Souvanna Phouma to Brown, Oct. 8, 1960 (cited by [[w.rust-before-the-quagmire]], 215); situation report, Oct. 9, 1960, DDEL (cited by [[w.rust-before-the-quagmire]], 215 n.43). See [[cal.1960-10-09.laos-4]]. Names: Brown, Souvanna.'
-    tags: [name:brown-winthrop-g, name:souvanna-phouma]
+    aliases: [cal.1960-10-08.laos-6]
     conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-10-08.laos-5
-        from: 2026-12-21-laos-1959-60-k
+      - field: c
+        ours: 'Souvanna writes Brown against the U.S. condition that further aid go to all provinces, Phoumi''s included: no legal government "could finance [a] rebellion", and the condition infringes "Lao sovereignty", the first time, the CIA station notes, Souvanna has formally raised U.S. interference.'
+        theirs: 'Souvanna Phouma to Brown, by letter: he objects to the US condition that any further aid be distributed to all provinces, including those held by Boun Oum and Phoumi. "No legal government could finance [a] rebellion"; the condition would infringe "Lao sovereignty." The Vientiane CIA station calls it the first time Souvanna has formally raised US interference in Lao affairs.'
+        base: null
+        from: 'combine: combined cal.1960-10-08.laos-6'
+      - field: n
+        ours: '[[w.rust-before-the-quagmire]], 215. Made public: [[w.rust-before-the-quagmire]] (2012). To check: situation report, Oct. 9 (Eisenhower Library) (cited by [[w.rust-before-the-quagmire]], 215 n.43). Names: Brown, Phoumi Nosavan, Souvanna Phouma.'
+        theirs: '[[w.rust-before-the-quagmire]], 215–16 and n.43 (the letter and the station''s remark, from Rust''s text; n.43 gives the record: situation report, Oct. 9, 1960, DDEL, International File, box 10: Laos). Made public: [[w.rust-before-the-quagmire]] (2012), 215 n.43. To check: Souvanna Phouma to Brown, Oct. 8, 1960 (cited by [[w.rust-before-the-quagmire]], 215); situation report, Oct. 9, 1960, DDEL (cited by [[w.rust-before-the-quagmire]], 215 n.43). See [[cal.1960-10-09.laos-4]]. Names: Brown, Souvanna.'
+        base: null
+        from: 'combine: combined cal.1960-10-08.laos-6'
   - id: cal.1960-10-09.elections-1960
     when: Oct. 9
     date: '1960-10-09'
@@ -6738,27 +6719,25 @@ entries:
     c: 'Brown puts the U.S. conditions to Souvanna: control of Kong Le and safekeeping of the treasury pose no difficulty, the move to Luang Prabang could be arranged, but stopping talks with the Pathet Lao would be "very difficult", arrangements being made and a quick settlement "important". Souvanna is annoyed and hurt by reports of paratroopers flown from Thailand to Phoumi.'
     n: '[[w.rust-before-the-quagmire]], 215. Made public: FRUS 1958–60, XVI (1992). To check: Brown to State, Oct. 9 (FRUS 1958–60, XVI, microfiche supplement) (cited by [[w.rust-before-the-quagmire]], 215 nn.42–43). Names: Brown, Kong Le, Phoumi Nosavan, Souvanna Phouma.'
     tags: [name:brown-winthrop-g, name:souvanna-phouma, name:kong-le, name:phoumi-nosavan]
+    aliases: [cal.1960-10-09.laos-4]
     conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-10-09.laos
-        from: laos-1959-60-h
-  - id: cal.1960-10-09.laos-4
-    when: Oct. 9
-    date: '1960-10-09'
-    place: vientiane
-    thread: laos
-    follows:
-      - cal.1960-10-08.laos-6
-    c: 'Brown gives Souvanna the US conditions for aid. Souvanna has no problem with controlling Kong Le or preserving the treasury''s assets, and says the government could move to Luang Prabang; a bar on talks with the Pathet Lao "would be very difficult." Souvanna is "obviously deeply annoyed" by reports that FAL paratroopers sent from Thailand went to Phoumi''s base: the US "followed [the] wishes [of the] rebels." Brown does not press him for a reply.'
-    n: '[[w.rust-before-the-quagmire]], 215 and nn.42–43 (the talk, from Brown''s report; n.42 gives the record: Brown to State Dept., Oct. 9, 1960, FRUS, XVI, MFS; n.43, the annoyance: situation report, Oct. 9, 1960, DDEL, International File, box 10: Laos). Made public: [[w.rust-before-the-quagmire]] (2012), 215 n.42. To check: Brown to State Dept., Oct. 9, 1960 (cited by [[w.rust-before-the-quagmire]], 215 n.42). Check: the paratroopers'' transport (see [[cal.1960-10-15.laos-6]]). Names: Brown, Kong Le, Phoumi, Souvanna.'
-    tags: [name:brown-winthrop-g, name:kong-le, name:phoumi-nosavan, name:souvanna-phouma]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-10-09.laos
-          - cal.1960-10-09.laos-2
-        from: 2026-12-21-laos-1959-60-k
+      - field: c
+        ours: 'Brown puts the U.S. conditions to Souvanna: control of Kong Le and safekeeping of the treasury pose no difficulty, the move to Luang Prabang could be arranged, but stopping talks with the Pathet Lao would be "very difficult", arrangements being made and a quick settlement "important". Souvanna is annoyed and hurt by reports of paratroopers flown from Thailand to Phoumi.'
+        theirs: 'Brown gives Souvanna the US conditions for aid. Souvanna has no problem with controlling Kong Le or preserving the treasury''s assets, and says the government could move to Luang Prabang; a bar on talks with the Pathet Lao "would be very difficult." Souvanna is "obviously deeply annoyed" by reports that FAL paratroopers sent from Thailand went to Phoumi''s base: the US "followed [the] wishes [of the] rebels." Brown does not press him for a reply.'
+        base: null
+        from: 'combine: combined cal.1960-10-09.laos-4'
+      - field: follows
+        ours:
+          - cal.1960-10-08.laos
+        theirs:
+          - cal.1960-10-08.laos-6
+        base: null
+        from: 'combine: combined cal.1960-10-09.laos-4'
+      - field: n
+        ours: '[[w.rust-before-the-quagmire]], 215. Made public: FRUS 1958–60, XVI (1992). To check: Brown to State, Oct. 9 (FRUS 1958–60, XVI, microfiche supplement) (cited by [[w.rust-before-the-quagmire]], 215 nn.42–43). Names: Brown, Kong Le, Phoumi Nosavan, Souvanna Phouma.'
+        theirs: '[[w.rust-before-the-quagmire]], 215 and nn.42–43 (the talk, from Brown''s report; n.42 gives the record: Brown to State Dept., Oct. 9, 1960, FRUS, XVI, MFS; n.43, the annoyance: situation report, Oct. 9, 1960, DDEL, International File, box 10: Laos). Made public: [[w.rust-before-the-quagmire]] (2012), 215 n.42. To check: Brown to State Dept., Oct. 9, 1960 (cited by [[w.rust-before-the-quagmire]], 215 n.42). Check: the paratroopers'' transport (see [[cal.1960-10-15.laos-6]]). Names: Brown, Kong Le, Phoumi, Souvanna.'
+        base: null
+        from: 'combine: combined cal.1960-10-09.laos-4'
   - id: cal.1960-10-10.elections-1960
     when: Oct. 10–13
     date: '1960-10-10'
@@ -7399,19 +7378,18 @@ entries:
     c: 'Steeves to Dillon: State fears that Souvanna, pressed too far over U.S. supply and pay of Phoumi''s forces while they are in revolt, may complain to the UN that U.S. acts violate the legal government''s sovereignty.'
     n: '[[w.rust-before-the-quagmire]], 215–216. Made public: FRUS 1958–60, XVI (1992). To check: Steeves to Dillon, Oct. 10 (FRUS 1958–60, XVI, microfiche supplement) (cited by [[w.rust-before-the-quagmire]], 216 n.44). Names: Dillon, Phoumi Nosavan, Souvanna Phouma, Steeves.'
     tags: [name:steeves-john-m, name:dillon-c-douglas, name:souvanna-phouma, name:phoumi-nosavan]
-  - id: cal.1960-10-10.laos-3
-    when: Oct. 10
-    date: '1960-10-10'
-    place: washington
-    thread: laos
-    c: 'Steeves to Dillon: "A basic concern of the Department has been the possibility that Souvanna, if pressed too far" may "lodge a complaint in the UN against US activities in Laos violating the sovereign wishes of the legal government."'
-    n: '[[w.rust-before-the-quagmire]], 216 and n.44 (the words, quoted; n.44 gives the record: Steeves to Dillon, Oct. 10, 1960, FRUS, XVI, MFS). Made public: [[w.rust-before-the-quagmire]] (2012), 216 n.44. To check: Steeves to Dillon, Oct. 10, 1960, FRUS 1958–60, XVI (microfiche supplement) (cited by [[w.rust-before-the-quagmire]], 216 n.44). Check: the place (a summary to the Under Secretary; Washington taken). See [[cal.1960-10-11.laos]]. Names: Dillon, Souvanna, Steeves.'
-    tags: [name:dillon-c-douglas, name:souvanna-phouma, name:steeves-john-m]
+    aliases: [cal.1960-10-10.laos-3]
     conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-10-10.laos-2
-        from: 2026-12-21-laos-1959-60-k
+      - field: c
+        ours: 'Steeves to Dillon: State fears that Souvanna, pressed too far over U.S. supply and pay of Phoumi''s forces while they are in revolt, may complain to the UN that U.S. acts violate the legal government''s sovereignty.'
+        theirs: 'Steeves to Dillon: "A basic concern of the Department has been the possibility that Souvanna, if pressed too far" may "lodge a complaint in the UN against US activities in Laos violating the sovereign wishes of the legal government."'
+        base: null
+        from: 'combine: combined cal.1960-10-10.laos-3'
+      - field: n
+        ours: '[[w.rust-before-the-quagmire]], 215–216. Made public: FRUS 1958–60, XVI (1992). To check: Steeves to Dillon, Oct. 10 (FRUS 1958–60, XVI, microfiche supplement) (cited by [[w.rust-before-the-quagmire]], 216 n.44). Names: Dillon, Phoumi Nosavan, Souvanna Phouma, Steeves.'
+        theirs: '[[w.rust-before-the-quagmire]], 216 and n.44 (the words, quoted; n.44 gives the record: Steeves to Dillon, Oct. 10, 1960, FRUS, XVI, MFS). Made public: [[w.rust-before-the-quagmire]] (2012), 216 n.44. To check: Steeves to Dillon, Oct. 10, 1960, FRUS 1958–60, XVI (microfiche supplement) (cited by [[w.rust-before-the-quagmire]], 216 n.44). Check: the place (a summary to the Under Secretary; Washington taken). See [[cal.1960-10-11.laos]]. Names: Dillon, Souvanna, Steeves.'
+        base: null
+        from: 'combine: combined cal.1960-10-10.laos-3'
   - id: cal.1960-10-11.conservative-movement
     when: Oct. 11
     date: '1960-10-11'
@@ -9121,11 +9099,6 @@ entries:
     c: Parsons, on arrival at the Vientiane airport, makes clear that resumption of American cash-grant aid depends on Souvanna's attitude to the talks with the Pathet Lao, begun the day before.
     n: '[[w.dommen-conflict-in-laos-1964]], 159 (the words on disembarking; "the negotiations with the Pathet Lao that had commenced the previous day"). See [[cal.1960-10-12.laos]]. Names: Parsons, Souvanna Phouma. Check: the day; Dommen has Parsons arrive on Oct. 12, the entry has him with Souvanna late on Oct. 11.'
     tags: [name:parsons-j-graham, name:souvanna-phouma, a:polity:la]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-10-12.laos-2
-        from: 2026-12-21-laos-1959-60-e
   - id: cal.1960-10-13.elections-1960
     when: Oct. 13
     date: '1960-10-13'
@@ -12500,12 +12473,6 @@ entries:
     c: The State Department announces the resumption of cash-grant aid to Souvanna Phouma's government.
     n: '[[w.dommen-conflict-in-laos-1964]], 160. See [[cal.1960-10-18.laos-8]] (the military aid). Names: Souvanna Phouma.'
     tags: [name:souvanna-phouma, a:polity:la]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-10-17.laos
-          - cal.1960-10-17.laos-4
-        from: 2026-12-21-laos-1959-60-e
   - id: cal.1960-10-18.court
     when: Oct. 18–19
     date: '1960-10-18'
@@ -14994,27 +14961,25 @@ entries:
     c: 'Seymour Weiss, to colleagues in Dillon''s office, finds the messages of Parsons, Irwin and Riley contradictory: Irwin''s report of Ubon shows no request that Phoumi cooperate with Souvanna or dissolve the revolutionary committee, and Phoumi means to retake control and displace Souvanna, "precisely what Defense and CIA have consistently advocated". "Heaven only knows where this leaves us."'
     n: '[[w.rust-before-the-quagmire]], 224–225. Made public: FRUS 1958–60, XVI (1992). To check: Weiss to Bell, Oct. 19 (FRUS 1958–60, XVI, microfiche supplement) (cited by [[w.rust-before-the-quagmire]], 224 n.63, 225 n.69). Names: Dillon, Irwin, Parsons, Phoumi Nosavan, Riley, Souvanna Phouma, Weiss.'
     tags: [name:weiss-seymour, name:dillon-c-douglas, name:parsons-j-graham, name:irwin-john-n-ii, name:riley-herbert-d, name:phoumi-nosavan, name:souvanna-phouma]
+    aliases: [cal.1960-10-19.laos-6]
     conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-10-19.thailand-3
-        from: laos-1959-60-h
-  - id: cal.1960-10-19.laos-6
-    when: Oct. 19
-    date: '1960-10-19'
-    place: washington
-    thread: laos
-    follows:
-      - cal.1960-10-18.laos
-    c: 'Seymour Weiss, a State Department officer, to colleagues in Dillon''s office: the messages of Parsons, Irwin and Riley contradict each other. Irwin''s telegram from Ubon does not show that Phoumi was asked to cooperate with Souvanna or to dissolve his committee. "Phoumi intends to try and recapture control of the government displacing Souvanna"; "Heaven only knows where this leaves us."'
-    n: '[[w.rust-before-the-quagmire]], 224–25 and n.69 (the words, quoted; n.69 gives the record: Weiss to Bell, Oct. 19, 1960, FRUS, XVI, MFS). Made public: [[w.rust-before-the-quagmire]] (2012), 224–25 n.69. To check: Weiss to Bell, Oct. 19, 1960, FRUS 1958–60, XVI (microfiche supplement) (cited by [[w.rust-before-the-quagmire]], 224–25 n.69). See [[cal.1960-10-17.laos-2]], [[cal.1960-10-18.laos-2]]. Names: Dillon, Irwin, Parsons, Phoumi, Riley, Souvanna, Weiss.'
-    tags: [name:dillon-c-douglas, name:irwin-john-n-ii, name:parsons-j-graham, name:phoumi-nosavan, name:riley-herbert-d, name:souvanna-phouma, name:weiss-seymour]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-10-19.thailand-2
-          - cal.1960-10-19.laos-5
-        from: 2026-12-21-laos-1959-60-k
+      - field: c
+        ours: 'Seymour Weiss, to colleagues in Dillon''s office, finds the messages of Parsons, Irwin and Riley contradictory: Irwin''s report of Ubon shows no request that Phoumi cooperate with Souvanna or dissolve the revolutionary committee, and Phoumi means to retake control and displace Souvanna, "precisely what Defense and CIA have consistently advocated". "Heaven only knows where this leaves us."'
+        theirs: 'Seymour Weiss, a State Department officer, to colleagues in Dillon''s office: the messages of Parsons, Irwin and Riley contradict each other. Irwin''s telegram from Ubon does not show that Phoumi was asked to cooperate with Souvanna or to dissolve his committee. "Phoumi intends to try and recapture control of the government displacing Souvanna"; "Heaven only knows where this leaves us."'
+        base: null
+        from: 'combine: combined cal.1960-10-19.laos-6'
+      - field: follows
+        ours:
+          - cal.1960-10-17.laos-2
+        theirs:
+          - cal.1960-10-18.laos
+        base: null
+        from: 'combine: combined cal.1960-10-19.laos-6'
+      - field: n
+        ours: '[[w.rust-before-the-quagmire]], 224–225. Made public: FRUS 1958–60, XVI (1992). To check: Weiss to Bell, Oct. 19 (FRUS 1958–60, XVI, microfiche supplement) (cited by [[w.rust-before-the-quagmire]], 224 n.63, 225 n.69). Names: Dillon, Irwin, Parsons, Phoumi Nosavan, Riley, Souvanna Phouma, Weiss.'
+        theirs: '[[w.rust-before-the-quagmire]], 224–25 and n.69 (the words, quoted; n.69 gives the record: Weiss to Bell, Oct. 19, 1960, FRUS, XVI, MFS). Made public: [[w.rust-before-the-quagmire]] (2012), 224–25 n.69. To check: Weiss to Bell, Oct. 19, 1960, FRUS 1958–60, XVI (microfiche supplement) (cited by [[w.rust-before-the-quagmire]], 224–25 n.69). See [[cal.1960-10-17.laos-2]], [[cal.1960-10-18.laos-2]]. Names: Dillon, Irwin, Parsons, Phoumi, Riley, Souvanna, Weiss.'
+        base: null
+        from: 'combine: combined cal.1960-10-19.laos-6'
   - id: cal.1960-10-20.cuba
     when: Oct. 20
     date: '1960-10-20'
@@ -17917,19 +17882,18 @@ entries:
     c: The CIA station's situation report finds it "obvious" that Phoumi is "employing the 'communist behind every bush' technique in presenting [the] situation to U.S. representatives", doubting the threat of a Pathet Lao attack on Thakhek.
     n: '[[w.rust-before-the-quagmire]], 227. Made public: [[w.rust-before-the-quagmire]] (2012). To check: situation report, Oct. 23 (Eisenhower Library) (cited by [[w.rust-before-the-quagmire]], 227 n.76). Names: Phoumi Nosavan.'
     tags: [name:phoumi-nosavan]
-  - id: cal.1960-10-23.laos-2
-    when: Oct. 23
-    date: '1960-10-23'
-    place: vientiane
-    thread: laos
-    c: 'CIA situation report from Vientiane: Phoumi''s account of the Thakhek threat is "obvious" use of the "communist behind every bush" technique in presenting the situation to US representatives.'
-    n: '[[w.rust-before-the-quagmire]], 227 and n.76 (the words, quoted; n.76 gives the record: situation report, Oct. 23, 1960, DDEL, International File, box 10: Laos). Made public: [[w.rust-before-the-quagmire]] (2012), 227 n.76. To check: situation report, Oct. 23, 1960, DDEL, International File, box 10: Laos (cited by [[w.rust-before-the-quagmire]], 227 n.76). See [[cal.1960-10-24.laos]]. Names: Phoumi.'
-    tags: [name:phoumi-nosavan]
+    aliases: [cal.1960-10-23.laos-2]
     conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-10-23.laos
-        from: 2026-12-21-laos-1959-60-k
+      - field: c
+        ours: The CIA station's situation report finds it "obvious" that Phoumi is "employing the 'communist behind every bush' technique in presenting [the] situation to U.S. representatives", doubting the threat of a Pathet Lao attack on Thakhek.
+        theirs: 'CIA situation report from Vientiane: Phoumi''s account of the Thakhek threat is "obvious" use of the "communist behind every bush" technique in presenting the situation to US representatives.'
+        base: null
+        from: 'combine: combined cal.1960-10-23.laos-2'
+      - field: n
+        ours: '[[w.rust-before-the-quagmire]], 227. Made public: [[w.rust-before-the-quagmire]] (2012). To check: situation report, Oct. 23 (Eisenhower Library) (cited by [[w.rust-before-the-quagmire]], 227 n.76). Names: Phoumi Nosavan.'
+        theirs: '[[w.rust-before-the-quagmire]], 227 and n.76 (the words, quoted; n.76 gives the record: situation report, Oct. 23, 1960, DDEL, International File, box 10: Laos). Made public: [[w.rust-before-the-quagmire]] (2012), 227 n.76. To check: situation report, Oct. 23, 1960, DDEL, International File, box 10: Laos (cited by [[w.rust-before-the-quagmire]], 227 n.76). See [[cal.1960-10-24.laos]]. Names: Phoumi.'
+        base: null
+        from: 'combine: combined cal.1960-10-23.laos-2'
   - id: cal.1960-10-24.cuba
     when: Oct. 24
     date: '1960-10-24'
@@ -19954,11 +19918,23 @@ entries:
     c: Fighting is reported again between Government forces and the Pathet Lao in Phong Saly province, after the Neo Lao Hak Xat central committee's charges that Government troops have shelled pro-Pathet Lao villages; the army commander there, nominally loyal to Souvanna Phouma, is strongly opposed to the Pathet Lao and regarded on the left as a virtual supporter of Phoumi Nosavan.
     n: '[[w.keesings-contemporary-archives]], 17719. Names: Souvanna Phouma, Phoumi Nosavan. Check: the day.'
     tags: [name:souvanna-phouma, name:phoumi-nosavan]
+    aliases: [cal.1960-10-26.laos-5]
     conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-10-26.laos
-        from: laos-1959-60-m
+      - field: c
+        ours: Fighting is reported again between Government forces and the Pathet Lao in Phong Saly province, after the Neo Lao Hak Xat central committee's charges that Government troops have shelled pro-Pathet Lao villages; the army commander there, nominally loyal to Souvanna Phouma, is strongly opposed to the Pathet Lao and regarded on the left as a virtual supporter of Phoumi Nosavan.
+        theirs: Fighting breaks out again between government forces and Pathet Lao in Phong Saly province, after the NLHX Central Committee accuses government troops of shelling pro-Pathet Lao villages on a number of occasions. The Army commander in the province, nominally loyal to Souvanna Phouma's Government, is regarded by left-wing opinion as a virtual supporter of Phoumi.
+        base: null
+        from: 'combine: combined cal.1960-10-26.laos-5'
+      - field: when
+        ours: By Oct. 26
+        theirs: Oct. 26
+        base: null
+        from: 'combine: combined cal.1960-10-26.laos-5'
+      - field: n
+        ours: '[[w.keesings-contemporary-archives]], 17719. Names: Souvanna Phouma, Phoumi Nosavan. Check: the day.'
+        theirs: '[[w.keesings-contemporary-archives]], 17719 (reported Oct. 26). Names: Souvanna Phouma. Check: the day of the fighting (Keesing gives the reports day).'
+        base: null
+        from: 'combine: combined cal.1960-10-26.laos-5'
   - id: cal.1960-10-26.laos-2
     when: Oct. 26
     date: '1960-10-26'
@@ -19969,39 +19945,18 @@ entries:
     c: 'Corcoran meets the whole revolutionary committee, friendly "in typical Lao fashion" but with "flashes of irritation and frustration": they find U.S. policy "equivocal", are angered by Souvanna''s request that they dissolve in exchange for a diplomatic post abroad for Phoumi, suspect supply to northern units is meant to play anticommunists against one another, are "in no mood to heed" Corcoran''s call to dissolve or to send paymasters to Vientiane, and believe Washington means to "make them knuckle under to Souvanna Phouma whom they consider at best [a] commie prisoner and at worst [a] commie collaborator", and that he is after their scalps; they wonder what would become of the Seno airfield if France and the United States fell out.'
     n: '[[w.rust-before-the-quagmire]], 227. Made public: FRUS 1958–60, XVI (1992). To check: Corcoran to State, Oct. 26 (FRUS 1958–60, XVI, microfiche supplement) (cited by [[w.rust-before-the-quagmire]], 227 nn.77–78). Names: Corcoran, Phoumi Nosavan, Souvanna Phouma.'
     tags: [name:corcoran-thomas-j, name:phoumi-nosavan, name:souvanna-phouma]
+    aliases: [cal.1960-10-26.laos-4]
     conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-10-26.laos
-        from: laos-1959-60-h
-  - id: cal.1960-10-26.laos-4
-    when: Oct. 26
-    date: '1960-10-26'
-    place: savannakhet
-    thread: laos
-    follows:
-      - cal.1960-10-24.laos
-    c: Corcoran meets the whole Revolutionary Committee at Savannakhet. The atmosphere is friendly, with "flashes of irritation." The members find the US attitude "equivocal," resent Souvanna's offer of an overseas post to Phoumi for dissolving the committee, and are "highly suspicious" of US military support to the forces in the north. They are "in no mood to heed" Corcoran's suggestion to dissolve it, reject sending their paymasters to Vientiane, and believe the US means to "make them knuckle under to Souvanna Phouma."
-    n: '[[w.rust-before-the-quagmire]], 227 and nn.77–78 (the words, quoted; n.77 gives the record: Corcoran to State Dept., Oct. 26, 1960, FRUS, XVI, MFS; n.78, Ibid.). Made public: [[w.rust-before-the-quagmire]] (2012), 227 n.77. To check: Corcoran to State Dept., Oct. 26, 1960 (cited by [[w.rust-before-the-quagmire]], 227 n.77). See [[cal.1960-10-24.laos]]. Names: Corcoran, Phoumi, Souvanna.'
-    tags: [name:corcoran-thomas-j, name:phoumi-nosavan, name:souvanna-phouma]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-10-26.laos
-          - cal.1960-10-26.laos-2
-        from: 2026-12-21-laos-1959-60-k
-  - id: cal.1960-10-26.laos-5
-    when: Oct. 26
-    date: '1960-10-26'
-    thread: laos
-    c: Fighting breaks out again between government forces and Pathet Lao in Phong Saly province, after the NLHX Central Committee accuses government troops of shelling pro-Pathet Lao villages on a number of occasions. The Army commander in the province, nominally loyal to Souvanna Phouma's Government, is regarded by left-wing opinion as a virtual supporter of Phoumi.
-    n: '[[w.keesings-contemporary-archives]], 17719 (reported Oct. 26). Names: Souvanna Phouma. Check: the day of the fighting (Keesing gives the reports day).'
-    tags: [name:souvanna-phouma]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-10-26.laos-3
-        from: 2026-12-21-laos-1959-60-o
+      - field: c
+        ours: 'Corcoran meets the whole revolutionary committee, friendly "in typical Lao fashion" but with "flashes of irritation and frustration": they find U.S. policy "equivocal", are angered by Souvanna''s request that they dissolve in exchange for a diplomatic post abroad for Phoumi, suspect supply to northern units is meant to play anticommunists against one another, are "in no mood to heed" Corcoran''s call to dissolve or to send paymasters to Vientiane, and believe Washington means to "make them knuckle under to Souvanna Phouma whom they consider at best [a] commie prisoner and at worst [a] commie collaborator", and that he is after their scalps; they wonder what would become of the Seno airfield if France and the United States fell out.'
+        theirs: Corcoran meets the whole Revolutionary Committee at Savannakhet. The atmosphere is friendly, with "flashes of irritation." The members find the US attitude "equivocal," resent Souvanna's offer of an overseas post to Phoumi for dissolving the committee, and are "highly suspicious" of US military support to the forces in the north. They are "in no mood to heed" Corcoran's suggestion to dissolve it, reject sending their paymasters to Vientiane, and believe the US means to "make them knuckle under to Souvanna Phouma."
+        base: null
+        from: 'combine: combined cal.1960-10-26.laos-4'
+      - field: n
+        ours: '[[w.rust-before-the-quagmire]], 227. Made public: FRUS 1958–60, XVI (1992). To check: Corcoran to State, Oct. 26 (FRUS 1958–60, XVI, microfiche supplement) (cited by [[w.rust-before-the-quagmire]], 227 nn.77–78). Names: Corcoran, Phoumi Nosavan, Souvanna Phouma.'
+        theirs: '[[w.rust-before-the-quagmire]], 227 and nn.77–78 (the words, quoted; n.77 gives the record: Corcoran to State Dept., Oct. 26, 1960, FRUS, XVI, MFS; n.78, Ibid.). Made public: [[w.rust-before-the-quagmire]] (2012), 227 n.77. To check: Corcoran to State Dept., Oct. 26, 1960 (cited by [[w.rust-before-the-quagmire]], 227 n.77). See [[cal.1960-10-24.laos]]. Names: Corcoran, Phoumi, Souvanna.'
+        base: null
+        from: 'combine: combined cal.1960-10-26.laos-4'
   - id: cal.1960-10-27.laos
     when: Oct. 27
     date: '1960-10-27'
@@ -24756,19 +24711,6 @@ entries:
       text:
         - 'Survey (1965), 259: the Conservative cabinet could hardly afford to ignore the movement as a matter purely for its Labour opponents; the Kennedy administration judged a united Anglo-American front essential ([[w.survey-of-international-affairs]], 259).'
     aliases: [cal.1960-10.britain-2]
-  - id: cal.1960-10.laos-4
-    when: Oct.
-    date: 1960-10
-    at: after 1960-10-02
-    thread: laos
-    c: After the Pathet Lao victories at Sam Neua and Muong Peun, Souvanna Phouma sends Quinim Pholsena to make contact with the Pathet Lao commanders in the area and reassert Vientiane's authority, and bitterly blames the fighting on the Phoumists.
-    n: '[[w.dommen-conflict-in-laos-1964]], 153. Names: Souvanna Phouma, Quinim Pholsena.'
-    tags: [name:souvanna-phouma, name:quinim-pholsena, ok:fields-place]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-10.laos-3
-        from: laos-1959-60-a
   - id: cal.1960-10.laos-5
     when: Oct., about the middle
     date: 1960-10
@@ -24777,7 +24719,29 @@ entries:
     thread: laos
     c: The Xieng Khouang garrison, loyal to Souvanna since Sam Neua fell, goes over to Phoumi, largely by the influence of the Meo leader Touby Lyfoung, who has flown up from Vientiane.
     n: '[[w.dommen-conflict-in-laos-1964]], 155. Names: Phoumi Nosavan, Touby Lyfoung, Souvanna Phouma.'
-    tags: [name:phoumi-nosavan, name:touby-lyfoung, name:souvanna-phouma]
+    tags: [name:phoumi-nosavan, name:touby-lyfoung, name:souvanna-phouma, a:polity:la]
+    aliases: [cal.1960-10.laos-11]
+    conflict:
+      - field: c
+        ours: The Xieng Khouang garrison, loyal to Souvanna since Sam Neua fell, goes over to Phoumi, largely by the influence of the Meo leader Touby Lyfoung, who has flown up from Vientiane.
+        theirs: The Xieng Khouang garrison, which had proclaimed its loyalty to Souvanna Phouma after the fall of Sam Neua, switches to General Phoumi, largely through the influence of Touby Lyfoung.
+        base: null
+        from: 'combine: combined cal.1960-10.laos-11'
+      - field: when
+        ours: Oct., about the middle
+        theirs: Oct., mid-
+        base: null
+        from: 'combine: combined cal.1960-10.laos-11'
+      - field: at
+        ours: before 1960-10-17
+        theirs: before 1960-10-21
+        base: null
+        from: 'combine: combined cal.1960-10.laos-11'
+      - field: n
+        ours: '[[w.dommen-conflict-in-laos-1964]], 155. Names: Phoumi Nosavan, Touby Lyfoung, Souvanna Phouma.'
+        theirs: '[[w.dommen-conflict-in-laos-1964]], 155 ("in mid-October"). Check: the day; Dommen gives the month. See [[cal.1960-10.laos-10]]. Names: Touby Lyfoung, Phoumi Nosavan.'
+        base: null
+        from: 'combine: combined cal.1960-10.laos-11'
   - id: cal.1960-10.laos-6
     when: Oct.
     date: 1960-10
@@ -24793,11 +24757,6 @@ entries:
     thread: laos
     c: A slow trickle of soldiers and civil servants deserts Vientiane for Savannakhet as Phoumi shows that the Americans are effectively on his side. Many American military advisers move to Savannakhet; though the Siamese declare the border with Vientiane open, military aid and even normal supplies do not resume, and petrol, oil and electricity are rationed there.
     n: '[[w.toye-laos]], 154.'
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-10.laos-6
-        from: laos-1959-60-a
   - id: cal.1960-10.laos-9
     when: Oct., after Oct. 2
     date: 1960-10
@@ -24806,13 +24765,23 @@ entries:
     c: Souvanna Phouma dispatches Quinim Pholsena to make contact with the Pathet Lao commanders in the area and reassert Vientiane's authority. Quinim blames the fighting at Sam Neua and Muong Peun on the Phoumists, and tells the military to "go back to their tents instead of seeking high positions for the advancement of their personal ambitions," a remark aimed at Phoumi. After a final failed attempt to meet Phoumi, Quinim formally drops him from the Cabinet.
     n: '[[w.dommen-conflict-in-laos-1964]], 153 (the mission; the remark; the dropping). Check: the day of the dropping; see the check on [[cal.1960-10-01.laos-3]]. Names: Quinim Pholsena, Phoumi Nosavan.'
     tags: [a:polity:la, name:quinim-pholsena, name:phoumi-nosavan, name:souvanna-phouma, ok:fields-place]
+    aliases: [cal.1960-10.laos-4]
     conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-10.laos-3
-          - cal.1960-10.laos-4
-          - cal.1960-10.laos-5
-        from: 2026-12-21-laos-1959-60-d
+      - field: c
+        ours: Souvanna Phouma dispatches Quinim Pholsena to make contact with the Pathet Lao commanders in the area and reassert Vientiane's authority. Quinim blames the fighting at Sam Neua and Muong Peun on the Phoumists, and tells the military to "go back to their tents instead of seeking high positions for the advancement of their personal ambitions," a remark aimed at Phoumi. After a final failed attempt to meet Phoumi, Quinim formally drops him from the Cabinet.
+        theirs: After the Pathet Lao victories at Sam Neua and Muong Peun, Souvanna Phouma sends Quinim Pholsena to make contact with the Pathet Lao commanders in the area and reassert Vientiane's authority, and bitterly blames the fighting on the Phoumists.
+        base: null
+        from: 'combine: combined cal.1960-10.laos-4'
+      - field: when
+        ours: Oct., after Oct. 2
+        theirs: Oct.
+        base: null
+        from: 'combine: combined cal.1960-10.laos-4'
+      - field: n
+        ours: '[[w.dommen-conflict-in-laos-1964]], 153 (the mission; the remark; the dropping). Check: the day of the dropping; see the check on [[cal.1960-10-01.laos-3]]. Names: Quinim Pholsena, Phoumi Nosavan.'
+        theirs: '[[w.dommen-conflict-in-laos-1964]], 153. Names: Souvanna Phouma, Quinim Pholsena.'
+        base: null
+        from: 'combine: combined cal.1960-10.laos-4'
   - id: cal.1960-10.laos-10
     when: Oct., before Oct. 11
     date: 1960-10
@@ -24822,28 +24791,6 @@ entries:
     c: Touby Lyfoung, the Meo leader, flies from Vientiane to Xieng Khouang a few days before the Vientiane talks are to begin, and opposes them.
     n: '[[w.dommen-conflict-in-laos-1964]], 155 (the flight; the opposition to the talks); [[w.keesings-contemporary-archives]], 17719. Check: the day of the flight. Check: Keesing (17719) dates Touby Lyfoung''s announcement that Xieng Khouang supports the Savannakhet committee, and his readiness to visit Vientiane, Oct. 9. Names: Touby Lyfoung.'
     tags: [a:polity:la, name:touby-lyfoung]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-10.laos-5
-        from: 2026-12-21-laos-1959-60-d
-  - id: cal.1960-10.laos-11
-    when: Oct., mid-
-    date: 1960-10
-    at: before 1960-10-21
-    place: xieng-khouang
-    thread: laos
-    c: The Xieng Khouang garrison, which had proclaimed its loyalty to Souvanna Phouma after the fall of Sam Neua, switches to General Phoumi, largely through the influence of Touby Lyfoung.
-    n: '[[w.dommen-conflict-in-laos-1964]], 155 ("in mid-October"). Check: the day; Dommen gives the month. See [[cal.1960-10.laos-10]]. Names: Touby Lyfoung, Phoumi Nosavan.'
-    tags: [a:polity:la, name:touby-lyfoung, name:phoumi-nosavan, name:souvanna-phouma]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-10.laos-3
-          - cal.1960-10.laos-5
-          - cal.1960-10.laos-9
-          - cal.1960-10.laos-10
-        from: 2026-12-21-laos-1959-60-d
   - id: cal.1960-10.laos-8
     when: Oct.
     date: 1960-10

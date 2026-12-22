@@ -1968,25 +1968,19 @@ entries:
       - cal.1962-05-06.laos
     c: 'Kennedy at his press conference: the Nam Tha attack is a "clear breach of the cease-fire" and the state of things in Laos "not a satisfactory situation"; the powers and the three princes should press on with talks. A settlement is "a very hazardous course", and so is "introducing American forces which is the other one".'
     n: '[[w.rust-before-the-quagmire]], 262. To check: Kennedy, news conference, May 9, 1962 (Public Papers) (cited by [[w.rust-before-the-quagmire]], 262 n.18). Names: Kennedy.'
-    tags: [name:kennedy-john-f]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1962-05-09.laos
-        from: laos-1959-60-h
-  - id: cal.1962-05-09.laos-3
-    when: May 9
-    date: '1962-05-09'
-    thread: laos
-    c: 'Kennedy, at a press conference: the Nam Tha attack a "clear breach of the cease-fire." The situation in Laos "not a satisfactory situation." Negotiation "a very hazardous course," but introducing American forces, "which is the other one," also hazardous. He urges the major powers and the three princes to move forward.'
-    n: '[[w.rust-before-the-quagmire]], 262 (the words, quoted; Rust gives no note for them). Names: Kennedy.'
     tags: [name:kennedy-john-f, ok:fields-place]
+    aliases: [cal.1962-05-09.laos-3]
     conflict:
-      - kind: duplicate
-        of:
-          - cal.1962-05-09.laos
-          - cal.1962-05-09.laos-2
-        from: 2026-12-21-laos-1959-60-l
+      - field: c
+        ours: 'Kennedy at his press conference: the Nam Tha attack is a "clear breach of the cease-fire" and the state of things in Laos "not a satisfactory situation"; the powers and the three princes should press on with talks. A settlement is "a very hazardous course", and so is "introducing American forces which is the other one".'
+        theirs: 'Kennedy, at a press conference: the Nam Tha attack a "clear breach of the cease-fire." The situation in Laos "not a satisfactory situation." Negotiation "a very hazardous course," but introducing American forces, "which is the other one," also hazardous. He urges the major powers and the three princes to move forward.'
+        base: null
+        from: 'combine: combined cal.1962-05-09.laos-3'
+      - field: n
+        ours: '[[w.rust-before-the-quagmire]], 262. To check: Kennedy, news conference, May 9, 1962 (Public Papers) (cited by [[w.rust-before-the-quagmire]], 262 n.18). Names: Kennedy.'
+        theirs: '[[w.rust-before-the-quagmire]], 262 (the words, quoted; Rust gives no note for them). Names: Kennedy.'
+        base: null
+        from: 'combine: combined cal.1962-05-09.laos-3'
   - id: cal.1962-05-10.king
     when: May 10
     date: '1962-05-10'

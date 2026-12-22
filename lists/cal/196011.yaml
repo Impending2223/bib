@@ -5489,11 +5489,6 @@ entries:
     c: Souphanouvong reaches Sam Neua after five months on foot through Pathet Lao strongholds, some 300 miles by his own account, tired and weakened by illness.
     n: '[[w.dommen-conflict-in-laos-1964]], 138. [[w.toye-laos]], 136 (more than four months after the escape). Names: Souphanouvong.'
     tags: [name:souphanouvong]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-11-07.laos-8
-        from: laos-1959-60-a
   - id: cal.1960-11-08.elections-1960
     when: Nov. 8
     date: '1960-11-08'
@@ -6745,11 +6740,6 @@ entries:
     c: 'Col. Edwin Black, military assistant to the Secretary of Defense, to Deputy Secretary Douglas: Gates should tell Herter he means to ask to see the President with Herter and Allen Dulles for a clear-cut national policy on Laos, with command supervision to see the President''s decisions carried out.'
     n: '[[w.rust-before-the-quagmire]], 231. Made public: [[w.rust-before-the-quagmire]] (2012). To check: Black to Douglas, Nov. 8, in Defense Department, "Summary and Historical Analysis", 155 (cited by [[w.rust-before-the-quagmire]], 231 n.7). Names: Black, Douglas, Dulles, Eisenhower, Gates, Herter.'
     tags: [name:black-edwin-f, name:gates-thomas-s-jr, name:herter-christian-a, name:dulles-allen-w, name:eisenhower-dwight-d, name:douglas-james-h-jr]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-11-08.transition-and-staff
-        from: laos-1959-60-h
   - id: cal.1960-11-09.transition-and-staff
     when: Nov. 9–10
     date: '1960-11-09'
@@ -8169,38 +8159,18 @@ entries:
     c: 'Eisenhower, the day after the election, tells his son: "All I''ve been trying to do for eight years has gone down the drain."'
     n: '[[w.rust-before-the-quagmire]], 218. Made public: [[w.rust-before-the-quagmire]] (2012). To check: John Eisenhower, *Strictly Personal*, 285 (cited by [[w.rust-before-the-quagmire]], 218 n.52). Names: Eisenhower, Eisenhower, John.'
     tags: [name:eisenhower-dwight-d, name:eisenhower-john-s-d]
+    aliases: [cal.1960-11-09.elections-1960-14]
     conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-11-09.transition-and-staff
-          - cal.1960-11-09.elections-1960-3
-          - cal.1960-11-09.elections-1960-4
-          - cal.1960-11-09.elections-1960-7
-          - cal.1960-11-09.elections-1960-12
-          - cal.1960-11-09.economy
-          - cal.1960-11-09.elections-1960-count-5
-          - cal.1960-11-09.elections-1960-count-6
-          - cal.1960-11-09.elections-1960-count-7
-          - cal.1960-11-09.latin-america
-          - cal.1960-11-09.desegregation-public-places
-          - cal.1960-11-09.africa
-          - cal.1960-11-09.africa-2
-          - cal.1960-11-09.africa-3
-          - cal.1960-11-09.europe-and-the-alliance-britain
-        from: laos-1959-60-h
-  - id: cal.1960-11-09.elections-1960-14
-    when: Nov. 9
-    date: '1960-11-09'
-    thread: elections-1960
-    c: 'Eisenhower, depressed, to his son John: "All I''ve been trying to do for eight years has gone down the drain."'
-    n: '[[w.rust-before-the-quagmire]], 218 and n.52 (the words, quoted; n.52 gives the records: Ambrose, Eisenhower, 581; John Eisenhower, Strictly Personal, 285). Made public: Check: the earliest printing of the words (cited by [[w.rust-before-the-quagmire]], 218 n.52: John S. D. Eisenhower, Strictly Personal, 285). To check: John S. D. Eisenhower, Strictly Personal, 285 (cited by [[w.rust-before-the-quagmire]], 218 n.52). Check: the place. Names: Eisenhower, John S. D. Eisenhower.'
-    tags: [name:eisenhower-dwight-d, name:eisenhower-john-s-d]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-11-09.elections-1960-12
-          - cal.1960-11-09.elections-1960-13
-        from: 2026-12-21-laos-1959-60-k
+      - field: c
+        ours: 'Eisenhower, the day after the election, tells his son: "All I''ve been trying to do for eight years has gone down the drain."'
+        theirs: 'Eisenhower, depressed, to his son John: "All I''ve been trying to do for eight years has gone down the drain."'
+        base: null
+        from: 'combine: combined cal.1960-11-09.elections-1960-14'
+      - field: n
+        ours: '[[w.rust-before-the-quagmire]], 218. Made public: [[w.rust-before-the-quagmire]] (2012). To check: John Eisenhower, *Strictly Personal*, 285 (cited by [[w.rust-before-the-quagmire]], 218 n.52). Names: Eisenhower, Eisenhower, John.'
+        theirs: '[[w.rust-before-the-quagmire]], 218 and n.52 (the words, quoted; n.52 gives the records: Ambrose, Eisenhower, 581; John Eisenhower, Strictly Personal, 285). Made public: Check: the earliest printing of the words (cited by [[w.rust-before-the-quagmire]], 218 n.52: John S. D. Eisenhower, Strictly Personal, 285). To check: John S. D. Eisenhower, Strictly Personal, 285 (cited by [[w.rust-before-the-quagmire]], 218 n.52). Check: the place. Names: Eisenhower, John S. D. Eisenhower.'
+        base: null
+        from: 'combine: combined cal.1960-11-09.elections-1960-14'
   - id: cal.1960-11-10.elections-1960
     when: Nov. 10–11
     date: '1960-11-10'
@@ -17023,26 +16993,18 @@ entries:
     c: At the NSC Merchant, the failed coup by paratroops against Diệm in mind, asks facetiously "whether the U.S. should stop training paratroopers."
     n: '[[w.rust-before-the-quagmire]], 218. Made public: [[w.rust-before-the-quagmire]] (2012). To check: memorandum, Nov. 21 (Eisenhower Library, NSC Series) (cited by [[w.rust-before-the-quagmire]], 218 n.51). Names: Diệm, Merchant.'
     tags: [name:merchant-livingston-t, name:ngo-dinh-diem]
+    aliases: [cal.1960-11-21.vietnam-7]
     conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-11-21.yugoslavia-2
-          - cal.1960-11-21.vietnam-5
-        from: laos-1959-60-h
-  - id: cal.1960-11-21.vietnam-7
-    when: Nov. 21
-    date: '1960-11-21'
-    place: washington
-    thread: vietnam
-    c: Merchant, after the attempted coup against Diem, asks "whether the U.S. should stop training paratroopers."
-    n: '[[w.rust-before-the-quagmire]], 218 and n.51 (the words, quoted; n.51 gives the record: memorandum, Nov. 21, 1960, DDEL, Ann Whitman File, NSC Series, box 13). Made public: [[w.rust-before-the-quagmire]] (2012), 218 n.51. To check: memorandum, Nov. 21, 1960, DDEL, Ann Whitman File, NSC Series, box 13 (cited by [[w.rust-before-the-quagmire]], 218 n.51). Check: the place (a memorandum; Washington taken). See [[cal.1960-11-11.vietnam]]. Names: Diem, Merchant.'
-    tags: [name:merchant-livingston-t, name:ngo-dinh-diem]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-11-21.vietnam-5
-          - cal.1960-11-21.vietnam-6
-        from: 2026-12-21-laos-1959-60-k
+      - field: c
+        ours: At the NSC Merchant, the failed coup by paratroops against Diệm in mind, asks facetiously "whether the U.S. should stop training paratroopers."
+        theirs: Merchant, after the attempted coup against Diem, asks "whether the U.S. should stop training paratroopers."
+        base: null
+        from: 'combine: combined cal.1960-11-21.vietnam-7'
+      - field: n
+        ours: '[[w.rust-before-the-quagmire]], 218. Made public: [[w.rust-before-the-quagmire]] (2012). To check: memorandum, Nov. 21 (Eisenhower Library, NSC Series) (cited by [[w.rust-before-the-quagmire]], 218 n.51). Names: Diệm, Merchant.'
+        theirs: '[[w.rust-before-the-quagmire]], 218 and n.51 (the words, quoted; n.51 gives the record: memorandum, Nov. 21, 1960, DDEL, Ann Whitman File, NSC Series, box 13). Made public: [[w.rust-before-the-quagmire]] (2012), 218 n.51. To check: memorandum, Nov. 21, 1960, DDEL, Ann Whitman File, NSC Series, box 13 (cited by [[w.rust-before-the-quagmire]], 218 n.51). Check: the place (a memorandum; Washington taken). See [[cal.1960-11-11.vietnam]]. Names: Diem, Merchant.'
+        base: null
+        from: 'combine: combined cal.1960-11-21.vietnam-7'
   - id: cal.1960-11-21.laos-11
     when: Nov. 21
     date: '1960-11-21'
@@ -17051,16 +17013,6 @@ entries:
     c: 'Brown, at Vientiane, finds Souvanna relaxed and cheerful over his agreement with Souphanouvong, which he will put to the King, asking him to call a meeting at Luang Prabang of Vientiane, the Pathet Lao and Savannakhet. Brown calls the coalition a "pipe dream" and repeats US reservations about NLHS ministers and communist aid. Asked whether he still insists that Phoumi''s paymasters go to Vientiane, Souvanna replies: "I am going to have to ask you to stop all aid to Savannakhet."'
     n: '[[w.rust-before-the-quagmire]], 234 and n.17 (the words, quoted; n.17 gives the record: Brown to State Dept., Nov. 21, 1960). Names: Brown, Souvanna Phouma, Souphanouvong.'
     tags: [name:brown-winthrop-g, name:souvanna-phouma, name:souphanouvong]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-11-21.laos-3
-          - cal.1960-11-21.laos-4
-          - cal.1960-11-21.laos-6
-          - cal.1960-11-21.laos-7
-          - cal.1960-11-21.laos-8
-          - cal.1960-11-21.laos-10
-        from: 2026-12-21-laos-1959-60-l
   - id: cal.1960-11-22.congo
     when: Nov. 22
     date: '1960-11-22'
@@ -18333,16 +18285,6 @@ entries:
     c: Phoumi's forces begin their drive on Vientiane.
     n: '[[w.urquhart-hammarskjold]], 364 (the drive began on November 23). Names: Phoumi.'
     tags: [name:phoumi-nosavan, polity:la]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-11-23.laos
-          - cal.1960-11-23.laos-4
-          - cal.1960-11-23.laos-5
-          - cal.1960-11-23.laos-6
-          - cal.1960-11-23.laos-7
-          - cal.1960-11-26.laos-3
-        from: 2026-12-21-laos-1959-60-g
   - id: cal.1960-11-24.white-house
     when: Nov. 24
     date: '1960-11-24'
@@ -23629,7 +23571,20 @@ entries:
     at: before 1960-11-10
     thread: laos
     c: The Pathet Lao take Ban Ban, one of the districts along the North Vietnamese border they are recovering; by October intelligence had found North Vietnamese soldiers in their ranks as "stiffeners," whose numbers grow through the winter.
-    n: '[[w.dommen-conflict-in-laos-1964]], 163.'
+    n: '[[w.dommen-conflict-in-laos-1964]], 163 ("at the beginning of November"). Names: Souvanna Phouma. Check: the day; the place of Ban Ban.'
+    tags: [name:souvanna-phouma, a:polity:la]
+    aliases: [cal.1960-11.laos-7]
+    conflict:
+      - field: c
+        ours: The Pathet Lao take Ban Ban, one of the districts along the North Vietnamese border they are recovering; by October intelligence had found North Vietnamese soldiers in their ranks as "stiffeners," whose numbers grow through the winter.
+        theirs: The Pathet Lao capture Ban Ban, as part of re-establishing their control over the districts along the North Vietnam border. Under their unofficial cease-fire with Souvanna they have greatly strengthened their ground position.
+        base: null
+        from: 'combine: combined cal.1960-11.laos-7'
+      - field: when
+        ours: Nov., early
+        theirs: Nov.
+        base: null
+        from: 'combine: combined cal.1960-11.laos-7'
   - id: cal.1960-11.laos-4
     when: Nov.
     date: 1960-11
@@ -23641,15 +23596,28 @@ entries:
     when: Nov., by the middle
     date: 1960-11
     at: before 1960-11-15
+    place: xieng-khouang
     thread: laos
     c: 'Three of Laos''s five generals are with Phoumi: Ouan Rattikone, who stays in Luang Prabang, and Sing Ratanasamay, home from Paris, have gone over. Phoumist agents kidnap Gen. Amkha Soukhavong on a mission for Souvanna in Xieng Khouang and fly him to prison at Savannakhet until May 1963. Souvanna names Gen. Sounthone Pathammavong, the only general left in Vientiane, to succeed Ouan.'
     n: '[[w.dommen-conflict-in-laos-1964]], 161. Names: Phoumi Nosavan, Amkha Soukhavong, Souvanna Phouma, Sounthone.'
-    tags: [name:phoumi-nosavan, name:amkha-soukhavong, name:souvanna-phouma, ok:fields-place, name:sounthone]
+    tags: [name:phoumi-nosavan, name:amkha-soukhavong, name:souvanna-phouma, ok:fields-place, name:sounthone, a:polity:la]
+    aliases: [cal.1960-11.laos-10]
     conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-11.laos-2
-        from: laos-1959-60-a
+      - field: c
+        ours: 'Three of Laos''s five generals are with Phoumi: Ouan Rattikone, who stays in Luang Prabang, and Sing Ratanasamay, home from Paris, have gone over. Phoumist agents kidnap Gen. Amkha Soukhavong on a mission for Souvanna in Xieng Khouang and fly him to prison at Savannakhet until May 1963. Souvanna names Gen. Sounthone Pathammavong, the only general left in Vientiane, to succeed Ouan.'
+        theirs: Phoumist agents kidnap Gen. Amkha Soukhavong, on a mission for Souvanna in Xieng Khouang. He is flown to prison at Savannakhet and is not released until May 1963.
+        base: null
+        from: 'combine: combined cal.1960-11.laos-10'
+      - field: when
+        ours: Nov., by the middle
+        theirs: Nov.
+        base: null
+        from: 'combine: combined cal.1960-11.laos-10'
+      - field: n
+        ours: '[[w.dommen-conflict-in-laos-1964]], 161. Names: Phoumi Nosavan, Amkha Soukhavong, Souvanna Phouma, Sounthone.'
+        theirs: '[[w.dommen-conflict-in-laos-1964]], 161 (the kidnapping; the flight to prison; the release in May, 1963). Names: Amkha Soukhavong, Souvanna Phouma. Check: the day; Dommen gives only "by mid-November" for the count of the generals.'
+        base: null
+        from: 'combine: combined cal.1960-11.laos-10'
   - id: cal.1960-11.laos-6
     when: Nov.
     date: 1960-11
@@ -23657,7 +23625,29 @@ entries:
     thread: laos
     c: Souvanna Phouma tours villages in northern Vientiane Province, where the Pathet Lao committee network is strong, urging farmers to grow vegetables to beat the blockade, and turns at least one hostile crowd with shouts of peace, neutrality and reconciliation. Reports say thousands of rifles have gone on Kong Le's orders from the warehouses to a "people's militia," much of it Pathet Lao.
     n: '[[w.dommen-conflict-in-laos-1964]], 162. Names: Souvanna Phouma, Kong Le.'
-    tags: [name:souvanna-phouma, name:kong-le]
+    tags: [name:souvanna-phouma, name:kong-le, a:polity:la]
+    aliases: [cal.1960-11.laos-8, cal.1960-11.laos-9]
+    conflict:
+      - field: c
+        ours: Souvanna Phouma tours villages in northern Vientiane Province, where the Pathet Lao committee network is strong, urging farmers to grow vegetables to beat the blockade, and turns at least one hostile crowd with shouts of peace, neutrality and reconciliation. Reports say thousands of rifles have gone on Kong Le's orders from the warehouses to a "people's militia," much of it Pathet Lao.
+        theirs: Souvanna Phouma, in the blockade of Vientiane, exhorts villagers in northern Vientiane Province to grow vegetables, not to attend Pathet Lao meetings. He is cheered. On more than one occasion he turns a hostile crowd into one calling "Peace and Neutrality!" His position in Vientiane grows isolated; in the countryside his authority is eroded from left and right.
+        base: null
+        from: 'combine: combined cal.1960-11.laos-8'
+      - field: n
+        ours: '[[w.dommen-conflict-in-laos-1964]], 162. Names: Souvanna Phouma, Kong Le.'
+        theirs: '[[w.dommen-conflict-in-laos-1964]], 162–63 (undated; placed in the blockade after the Nov. 11 mutiny at Luang Prabang). Names: Souvanna Phouma. Check: the day; Dommen gives none.'
+        base: null
+        from: 'combine: combined cal.1960-11.laos-8'
+      - field: c
+        ours: Souvanna Phouma tours villages in northern Vientiane Province, where the Pathet Lao committee network is strong, urging farmers to grow vegetables to beat the blockade, and turns at least one hostile crowd with shouts of peace, neutrality and reconciliation. Reports say thousands of rifles have gone on Kong Le's orders from the warehouses to a "people's militia," much of it Pathet Lao.
+        theirs: Reports say thousands of rifles and carbines from the Vientiane warehouses are given out, on Kong Le's orders, to a "people's militia", a large proportion of whose members are Pathet Lao agents.
+        base: null
+        from: 'combine: combined cal.1960-11.laos-9'
+      - field: n
+        ours: '[[w.dommen-conflict-in-laos-1964]], 162. Names: Souvanna Phouma, Kong Le.'
+        theirs: '[[w.dommen-conflict-in-laos-1964]], 162 (the reports, undated, as Dommen gives them). Names: Kong Le. Check: the day, and the source of the reports; Dommen gives neither.'
+        base: null
+        from: 'combine: combined cal.1960-11.laos-9'
   - id: cal.1960-11-30.laos-10
     when: Nov. 30
     date: '1960-11-30'
@@ -23671,54 +23661,19 @@ entries:
     thread: laos
     c: Phoumi Vongvichit, negotiating with the government, tells Dommen that the Pathet Lao use only arms received from the people or taken from their enemy, and that a new coalition must rest on the past accords, adapted to the present.
     n: '[[w.dommen-conflict-in-laos-1964]], 162–163. Names: Phoumi Vongvichit.'
-    tags: [name:phoumi-vongvichit]
+    tags: [name:phoumi-vongvichit, a:polity:la]
+    aliases: [cal.1960-11-30.laos-13]
     conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-11-30.laos-7
-          - cal.1960-11-30.laos-9
-        from: laos-1959-60-a
-  - id: cal.1960-11.laos-7
-    when: Nov.
-    date: 1960-11
-    thread: laos
-    c: The Pathet Lao capture Ban Ban, as part of re-establishing their control over the districts along the North Vietnam border. Under their unofficial cease-fire with Souvanna they have greatly strengthened their ground position.
-    n: '[[w.dommen-conflict-in-laos-1964]], 163 ("at the beginning of November"). Names: Souvanna Phouma. Check: the day; the place of Ban Ban.'
-    tags: [name:souvanna-phouma, a:polity:la]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-11.laos-3
-          - cal.1960-11.laos-6
-        from: 2026-12-21-laos-1959-60-e
-  - id: cal.1960-11.laos-8
-    when: Nov.
-    date: 1960-11
-    place: vientiane
-    thread: laos
-    c: Souvanna Phouma, in the blockade of Vientiane, exhorts villagers in northern Vientiane Province to grow vegetables, not to attend Pathet Lao meetings. He is cheered. On more than one occasion he turns a hostile crowd into one calling "Peace and Neutrality!" His position in Vientiane grows isolated; in the countryside his authority is eroded from left and right.
-    n: '[[w.dommen-conflict-in-laos-1964]], 162–63 (undated; placed in the blockade after the Nov. 11 mutiny at Luang Prabang). Names: Souvanna Phouma. Check: the day; Dommen gives none.'
-    tags: [name:souvanna-phouma, a:polity:la]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-11.laos-6
-          - cal.1960-11.laos-7
-        from: 2026-12-21-laos-1959-60-e
-  - id: cal.1960-11.laos-9
-    when: Nov.
-    date: 1960-11
-    place: vientiane
-    thread: laos
-    c: Reports say thousands of rifles and carbines from the Vientiane warehouses are given out, on Kong Le's orders, to a "people's militia", a large proportion of whose members are Pathet Lao agents.
-    n: '[[w.dommen-conflict-in-laos-1964]], 162 (the reports, undated, as Dommen gives them). Names: Kong Le. Check: the day, and the source of the reports; Dommen gives neither.'
-    tags: [name:kong-le, a:polity:la]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-11.laos-6
-          - cal.1960-11.laos-8
-        from: 2026-12-21-laos-1959-60-e
+      - field: c
+        ours: Phoumi Vongvichit, negotiating with the government, tells Dommen that the Pathet Lao use only arms received from the people or taken from their enemy, and that a new coalition must rest on the past accords, adapted to the present.
+        theirs: Phoumi Vongvichit tells the author that Pathet Lao fighting units use only arms received from the people or seized from the enemy. The Pathet Lao command regards its position as much more advantageous than in 1957; any new coalition must rest on the past agreements, adapted to the present situation.
+        base: null
+        from: 'combine: combined cal.1960-11-30.laos-13'
+      - field: n
+        ours: '[[w.dommen-conflict-in-laos-1964]], 162–163. Names: Phoumi Vongvichit.'
+        theirs: '[[w.dommen-conflict-in-laos-1964]], 162–63 (the words, quoted; said to Dommen). Names: Phoumi Vongvichit.'
+        base: null
+        from: 'combine: combined cal.1960-11-30.laos-13'
   - id: cal.1960-11-30.laos-12
     when: Nov. 30
     date: '1960-11-30'
@@ -23727,31 +23682,3 @@ entries:
     c: 'Radio Savannakhet broadcasts accusations in Phone Hong district: village committees set up by Thao Chan with five armed men take no recognition of the elected headmen. At Ban Liang San more than 200 soldiers train villagers for a "people''s militia", fed by the headmen.'
     n: '[[w.dommen-conflict-in-laos-1964]], 163 (the broadcast, quoted; the messenger of Nov. 19 is [[cal.1960-11-19.laos-2]]). Names: Thao Chan.'
     tags: [name:thao-chan, a:polity:la]
-  - id: cal.1960-11-30.laos-13
-    when: Nov. 30
-    date: '1960-11-30'
-    thread: laos
-    c: Phoumi Vongvichit tells the author that Pathet Lao fighting units use only arms received from the people or seized from the enemy. The Pathet Lao command regards its position as much more advantageous than in 1957; any new coalition must rest on the past agreements, adapted to the present situation.
-    n: '[[w.dommen-conflict-in-laos-1964]], 162–63 (the words, quoted; said to Dommen). Names: Phoumi Vongvichit.'
-    tags: [name:phoumi-vongvichit, a:polity:la]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-11-30.laos-2
-          - cal.1960-11-30.laos-7
-          - cal.1960-11-30.laos-9
-          - cal.1960-11-30.laos-11
-        from: 2026-12-21-laos-1959-60-e
-  - id: cal.1960-11.laos-10
-    when: Nov.
-    date: 1960-11
-    place: xieng-khouang
-    thread: laos
-    c: Phoumist agents kidnap Gen. Amkha Soukhavong, on a mission for Souvanna in Xieng Khouang. He is flown to prison at Savannakhet and is not released until May 1963.
-    n: '[[w.dommen-conflict-in-laos-1964]], 161 (the kidnapping; the flight to prison; the release in May, 1963). Names: Amkha Soukhavong, Souvanna Phouma. Check: the day; Dommen gives only "by mid-November" for the count of the generals.'
-    tags: [name:amkha-soukhavong, name:souvanna-phouma, a:polity:la]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-11.laos-5
-        from: 2026-12-21-laos-1959-60-e
