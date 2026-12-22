@@ -23,6 +23,7 @@ The first version said that footnotes cannot be kept with an entry because a cit
 5. Make each entry once a build, and place that copy on every page.
 6. Look up a date's page once, and use all four processors.
 7. Mend the other repeated searches the timing shows: the tables put into calendar pages, about 6 seconds a page.
+8. Take out the bar of marks (below). It saves no build time.
 
 ## What it would save
 
@@ -37,13 +38,11 @@ Keeping finished entries from one build to the next also becomes sound once an e
 - The ebooks run no scripts, so the build goes on settling the firsts for them.
 - `patches.html` could use the same script for its long and short forms.
 
-## The highlights
+## The bar of marks for highlights
 
-No feature is called "fixed-length highlights" in the code, the guides or the owner's recorded words. Two may be meant.
-- **The thread highlights** (a tap on a thread's name lights its entries). They cost almost nothing at the build. Dropping them would save no time worth having.
-- **The Visibility panel** (whose record each claim is, greyed or shown). It takes 45 to 70 seconds once a build, and a little for each entry.
+The owner has said to retire it (Dec. 22): the marks at the right of a calendar page that show where the highlighted entries stand. It is not what makes the build slow. The build works out no positions and no page length: the reader's browser measures the page as it stands, and draws the marks when a thread is lit (`tools/bib/calsplit.py`, STYLE 8 and the end of `SCRIPT`). It does not stand in the way of step 4 either, since the browser would measure the page with the long forms in.
 
-Neither is the cause of the slowness.
+To take out: the marks and the clicks on them. To keep: the thread highlight, the arrow keys, and the scroll thumb with its headings.
 
 ## Cost and risk
 
