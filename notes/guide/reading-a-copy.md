@@ -89,7 +89,7 @@ grep -n "Kharlamov\|Minow" book.txt
 sed -n '4120,4160p' book.txt
 ```
 
-Running heads in the text give the printed page ("212 WITH KENNEDY"). Some text layers come out garbled (old Vietnamese font encodings; broken CJK fonts). They are often still good enough to find a date or an hour; then read the page as an image (recipe 5).
+A page may be read in its text layer. The dates, figures, names and quotations you take from it are then checked on the page image (C2; recipe 5). Running heads in the text give the printed page ("212 WITH KENNEDY"). Some text layers come out garbled (old Vietnamese font encodings; broken CJK fonts). They are often still good enough to find a date or an hour; then read the page as an image (recipe 5).
 
 A scan with no text layer, when you need to find where a passage is: OCR the few pages you suspect, only to locate it, and then read the image.
 
