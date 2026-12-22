@@ -25,11 +25,16 @@ STYLE
    越 (the more), 朝 (toward), 法 (law), 老 (old) and the like, which need a nation's context (ALONE, WITH_VERB).
 3. The rest is jieba's division. A word it makes up (not in its dictionary) that begins or ends with a nation's
    character is divided again without the making-up (印驻苏 "Yin zhu Su"). A word of four or more characters is
-   divided again into the dictionary's words. What jieba tags a place or a body is capitalized; what it tags a
-   person is written as one where its first character is a common surname, unless its other characters are those
-   that spell foreign names (FOREIGN: 杜伯曼 "Duboman"), when it is one word.
+   divided again into the dictionary's words, each by its own tag. What jieba tags a place is capitalized; a body is
+   not ("renmin gongshe", "zhongyang", "shengwei"), but for the states, parties and organs the hand's list names
+   ("Guowuyuan"; the coordinator, Dec. 22, 2026: capitals for proper names only); what it tags a person is written as one where its first character is a common surname, unless its other characters are those
+   that spell foreign names (FOREIGN: 杜伯曼 "Duboman"), when it is one word. A person jieba makes up with a
+   preposition before a given name (由少奇, 同伯钊: BEFORE_NAME) is divided there. 时 after a numeral is the hour, 半
+   after it the half (8时半去 "8 shi ban qu", never "Shi Banqu"); so 年, 月, 日, 分. 地 after an adverb is "de". A noun's
+   suffix of one character joins the word before it (战斗组 "zhandouzu", 贸易局 "maoyiju": SUFFIX).
 4. Each word's syllables from pypinyin, joined; an apostrophe before a, o or e inside a word ("Xi'an"); ü written ü.
-   The first word capitalized, and the first of a title inside the title (《》, 〈〉) or of a
+   The first word capitalized, but in a term (`title` "term": 马帮 "mabang", 六十条 "liushitiao"; a term of three
+   characters with no name in it is one word), and the first of a title inside the title (《》, 〈〉) or of a
    newspaper's name in quotation marks (“新闻纪事报” "'Xinwen jishibao'"); a text that opens with a figure
    takes no capital. A year in four numerals is one word before "nian" (一九六一年 "yijiuliuyi nian"). Half-width
    marks are read as full-width ones. The dot after a tune's name (TUNES) is a colon. Marks: 「」『』 《》 “” become single quotation marks, ，、 a comma, ：a colon, ；a
@@ -77,6 +82,13 @@ _LONGER = (r"(?!国|度|尼西|尼(?!边|两|友|关)|本|洲|共(?!同)|帝|联
 PAIR = re.compile(rf"(?:中[{_ALL}]+|[{CORE}][{_ALL}]*(?:中|美|苏|英|印|日|法|越|加|巴)){_LONGER}")
 NOT_PAIR = re.compile(r"^(?:中古|中老|中非|中波|中加|老中)$")       # words of their own: settled by a list row, or jieba
 ALONE = set("美苏英印缅柬匈捷葡澳渥")                   # capitalized whatever the tag
+BEFORE_NAME = "由同与和约向对到在跟给请陪听从后了"      # 由少奇, 同伯钊: a preposition, or a verb, and a given name
+SUFFIX = set("组局厅厂场团社院科队兵病派粮者员们室馆站校树塔")           # joins the noun before it (STYLE 3)
+CLOCK = re.compile("(?<=[0-9一二三四五六七八九十])(?:时半|时|點半|点半|分|刻|月|年|日)(?!间|期|苦|薄|代|本|候|常|光|析|配|别|子|轻|度|共|内|钟|鐘|为|清|散|别|校|局|组|队|工|析|裂|歧|田)")
+ORDINAL = re.compile("第([一二三四五六七八九十百]+)")           # 第二 "di'er", 第一百三十五 "di yibai sanshiwu"
+SUGONG = re.compile("苏共(?!同)")              # the Soviet party, but not in 美苏共同
+CLOCKPY = {"时半": "shi ban", "时": "shi", "点半": "dian ban", "點半": "dian ban", "分": "fen", "刻": "ke", "月": "yue", "年": "nian", "日": "ri"}
+SURNAME_READ = {"曾": "zeng", "单": "shan", "仇": "qiu", "查": "zha", "薄": "bo", "盖": "ge", "解": "xie", "区": "ou"}
 TAGGED = ("ns", "j", "nr", "nrt")                       # capitalized where jieba tags it so
 WITH_VERB = "访訪反对援驻来侵排旅抵赴离亲抗在向联拉帮"     # 访美, 反华, 援越: a verb and a nation
 VERB_NATION = re.compile(rf"^[{WITH_VERB}][{''.join(NATION)}]$")
@@ -137,7 +149,7 @@ def person(zh, k=None):
     """A personal name in pinyin: surname (k characters) apart, given name joined ("Mao Zedong", "Ouyang Hai")."""
     zh = zh.strip()
     k = k or (2 if zh[:2] in COMPOUND else 1)
-    sur, given = join(syllables(zh[:k])), join(syllables(zh[k:]))
+    sur, given = SURNAME_READ.get(zh[:k]) or join(syllables(zh[:k])), join(syllables(zh[k:]))
     return (_cap(sur) + (" " + _cap(given) if given else "")).strip()
 
 
@@ -249,6 +261,16 @@ def _pieces(text):
         if text[max(0, m.start() - 1):m.start()] in ("集", "其", "空"):
             continue
         spans.append((m.start(), m.end(), "-".join(NATION[ch] for ch in m.group(0))))
+    for m in CLOCK.finditer(text):
+        if not any(a < m.end() and m.start() < b for a, b, _ in spans):
+            spans.append((m.start(), m.end(), CLOCKPY[m.group(0)]))
+    spans += [(m.start(), m.end(), "Sugong") for m in SUGONG.finditer(text)
+              if not any(a < m.end() and m.start() < b for a, b, _ in spans)]
+    for m in ORDINAL.finditer(text):
+        if not any(a < m.end() and m.start() < b for a, b, _ in spans):
+            hundreds, _, rest = m.group(1).rpartition("百")
+            parts = ([join(syllables(hundreds + "百"))] if hundreds else []) + ([join(syllables(rest))] if rest else [])
+            spans.append((m.start(), m.end(), " ".join(["di"] + parts) if hundreds else join(["di"] + parts)))
     for a, b, py in sorted(spans):
         if a < k:
             continue
@@ -269,6 +291,9 @@ def _words(text):
         if len(word) == 2 and VERB_NATION.match(word) and word not in lists().common:
             yield word[0], "v"
             yield word[1], "ns"
+        elif len(word) == 3 and flag in ("nr", "nrt") and word[0] in BEFORE_NAME and not freq.get(word):
+            yield word[0], "p"
+            yield word[1:], "nr0"                    # a given name
         elif len(word) > 1 and HAN.search(word) and not freq.get(word) and (word[0] in ALONE or word[-1] in ALONE):
             for x in seg().cut(word, HMM=False):
                 yield x.word, x.flag
@@ -288,6 +313,8 @@ def _one(word, flag, before, last=False):
     if len(word) == 1:
         if word == "日":                          # the day, but where a nation can stand
             return NATION[word] if before == "" or before in OPENS else py
+        if word == "段" and before[-1:].isdigit():
+            return py
         if word == "法" and (last or before in ("爆破", "深翻")):        # a way of doing it, not France
             return py
         if word in ALONE or word in NATION and flag in TAGGED:
@@ -297,9 +324,9 @@ def _one(word, flag, before, last=False):
         if len(word) >= 3 and all(ch in FOREIGN for ch in word[1:]) or flag == "nrt" or not _is_person(word):
             return _cap(py) if flag != "nr" or len(word) > 1 else py
         return person(word)
-    if flag in ("ns", "nt"):
+    if flag in ("ns", "nr0"):
         return _cap(py)
-    return py
+    return "de" if word == "地" and flag == "uv" else py
 
 
 def _tokens(part):
@@ -328,19 +355,32 @@ def _tokens(part):
                         f2 = "n"
                     else:
                         f2 = tags.get(sw, "")
-                        if flag in ("ns", "nt") and f2 not in ("nr", "nrt"):
-                            f2 = flag if word not in lists().common else f2
                     if len(sw) == 2 and VERB_NATION.match(sw) and sw not in lists().common:
                         toks += [("word", join(syllables(sw[0]))), ("word", NATION[sw[1]])]
                     else:
-                        toks.append(("word", _one(sw, f2, before, last)))
+                        toks.append(("word", _one(sw, f2, before, last), sw))
                     before = sw
             before = word
     return toks
 
 
-def pinyin(zh):
-    """A title in pinyin (STYLE 4)."""
+def _suffixes(toks):
+    """The tokens with a noun's suffix joined to the word before it (STYLE 3). Each word token carries its own
+    characters as its third part."""
+    out = []
+    for t in toks:
+        if (out and len(t) > 2 and t[2] in SUFFIX and out[-1][0] == "word" and len(out[-1]) > 2 and len(out[-1][2]) > 1
+                and out[-1][1].islower() and HAN.search(out[-1][2])):
+            out[-1] = ("word", join([out[-1][1], t[1]]), out[-1][2] + t[2])
+        else:
+            out.append(t)
+    return out
+
+
+def pinyin(zh, title=True):
+    """A title in pinyin (STYLE 4); `title` "term": a term, or False: words from a sentence, with no capital but a name's."""
+    capital = title is True
+    term = title == "term"
     text = "".join(FULLWIDTH.get(ch, ch) for ch in zh.strip())
     text = re.sub(r"(?<=\d) (?=[\d%])", "", text)
     text = re.sub(r"(?<!\d)[,:]|[;!?()\"]|[,:](?!\d)", lambda m: HALFWIDTH[m.group(0)], text)
@@ -348,7 +388,7 @@ def pinyin(zh):
     out = []
     for part in re.split(r"[\u3000 ]+", text):
         s, quote_open, title = "", False, False
-        for kind, t in _tokens(part):
+        for kind, t in ((x[0], x[1]) for x in _suffixes(_tokens(part))):
             if kind in ("mark", "open"):
                 title = kind == "open"
                 if t == "'":
@@ -374,6 +414,11 @@ def pinyin(zh):
     s = "; ".join(x for x in out if x)
     s = re.sub(r"\s+", " ", s)
     s = re.sub(r"—+", "—", s)
+    s = re.sub(r"(?<=[^\W\d_]\. )[a-zü]", lambda m: m.group(0).upper(), s)          # a new sentence
+    if not capital:
+        if term and not re.search("[的了过過]", zh) and len(zh.strip()) == 3 and HAN.fullmatch(zh.strip()[0]) and s.islower() and re.fullmatch("[a-zü' ]+", s):
+            return join(s.split())
+        return s
     for i, ch in enumerate(s):                 # the first letter capitalized
         if ch.isalnum():
             return s[:i] + ch.upper() + s[i + 1:]

@@ -41,3 +41,16 @@ def test_the_hand_list_is_whole():
     assert all(len(r) == 3 and r[1] in ("name", "common") and bool(r[2]) == (r[1] == "name") for r in rows)
     assert len({r[0] for r in rows}) == len(rows)
     assert all(zp.simplified(r[0]) == r[0] for r in rows)
+
+
+@pytest.mark.parametrize("zh, title, py", [
+    ("马帮", "term", "mabang"), ("死角粮", "term", "sijiaoliang"), ("过头粮", "term", "guotouliang"),
+    ("省委", "term", "shengwei"), ("农业六十条", True, "Nongye liushitiao"), ("红卫兵战斗组", "term", "hongweibing zhandouzu"),
+    ("中共中央关于农村人民公社当前政策问题的紧急指示信", True,
+     "Zhonggong zhongyang guanyu nongcun renmin gongshe dangqian zhengce wenti de jinji zhishixin"),
+    ("下午8时半去北京医院", False, "xiawu 8 shi ban qu Beijing yiyuan"), ("去游泳", False, "qu youyong"),
+    ("第五次全国检察工作会议", "term", "diwu ci quanguo jiancha gongzuo huiyi"),
+    ("由少奇同志主持", False, "you Shaoqi tongzhi zhuchi")])
+def test_a_term_has_no_capital_but_a_names(zh, title, py):
+    """The coordinator, Dec. 22, 2026: a term lower case and joined, a title in sentence case (L7)."""
+    assert zp.pinyin(zh, title) == py
