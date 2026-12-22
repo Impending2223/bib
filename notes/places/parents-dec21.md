@@ -2,7 +2,50 @@
 
 The queue item "Places' dated parents". The rule is C15 in `rules/content.md`. The owner's words are in `rules/owner-words/2026-12.md`, Dec. 20 and 21.
 
+## The owner's answers, Dec. 21, about 6:35 p.m.
+
+"I take your recommendations on all the place changes." Questions 1, 3, 4 and 7 below are carried out here, and the "Places:" line is divided anew. Questions 2, 5, 6, 8, 9 and 10 change nothing now.
+
+- The line. A nation under another now has its own part, with its parents after it. The parent's own places have another.
+- Portugal's colonies (question 1). No row was added. No entry has its place in a town there, and the gazetteer has none of those towns. The guide now says what a reader does when one is needed. Two towns are named in lines, and neither is settled as Portugal's alone. Luanda was attacked on Feb. 4, 1961 (FRUS 1961-63, XXI, doc. 347), so the war reached it. Beira is not settled. The State Department's report of Aug. 9, 1968 (FRUS 1964-68, XXIV, doc. 453) puts the fighting in the north and the west of Mozambique, but does not name Beira, and says nothing of later years.
+- Protected states (question 3). Kuwait, Bahrain, Qatar, the Trucial States, Brunei, Tonga and the Maldives have rows. Each is the United Kingdom's until the day it became independent. Every date has a source.
+- Okinawa, the Canal Zone and Guantánamo (question 4). Each has a row, the United States alone. Okinawa is Japan's from May 15, 1972. Kadena is on Okinawa and was listed under Japan, so it has the same row as Okinawa. The gazetteer still lists the other three under two nations, because the visibility rules read it.
+- East Pakistan (question 7). The name shows before Mar. 26, 1971, and Bangladesh from that day.
+
+The checks:
+
+- Visibility is the same for all 83,816 entries before and after. No calendar entry was written to.
+- The "Places:" line changed on 380 entries. On 111 of them only the order changed.
+- `./bib check` ends at 0 errors. The 13 errors reported below are gone, with the patches they came from.
+- The pages were not built. By the entries counted for them, the United Kingdom's page goes from 2,504 to 2,519 entries, Japan's from 1,365 to 1,315, Panama's from 228 to 188 and Cuba's from 2,649 to 2,618.
+
+Entries that may need a tag. Their lines name Cuba, Panama or Japan only by a word such as "Cuban". The nation came from the place alone, and is now gone from the "Places:" line. A reader should add the tag where the entry concerns that nation:
+
+- Cuba (`a:polity:cu`): `cal.1960-02-18.cuba-8`, `cal.1960-03-25.cuba-5`, `cal.1960-09-26.cuba`, `cal.1960-10-03.cuba-2`, `cal.1960-10-25.cuba-5`, `cal.1960-10-28.cuba-9`, `cal.1960-11.cuba-2`, `cal.1961-01-03.cuba-7`, `cal.1964-02-06.press-and-broadcasting`, `cal.1964-02-07.cuba-5`.
+- Panama (`a:polity:pa`): `cal.1960-02-28.latin-america-panama`, `cal.1960-07.latin-america-panama`, `cal.1960-09.latin-america-panama`, `cal.1963-10.latin-america-panama`, `cal.1964-01-12.china-leadership`.
+- Japan (`a:polity:jp`): `cal.1963-11.japan`.
+
+Fifteen lines, before and after:
+
+- `cal.1960-01-10.africa-4`. Before: Nairobi, Kenya, London, United Kingdom; United States. After: Nairobi, Kenya, United Kingdom; United States; London, United Kingdom.
+- `cal.1960-01-13.cyprus-2`. Before: Nicosia, Cyprus, London, United Kingdom. After: Nicosia, Cyprus, United Kingdom; London, United Kingdom.
+- `cal.1960-02-12.congo`. Before: D.C., United States; Léopoldville, Congo, Brussels, Belgium. After: D.C., United States; Brussels, Belgium; Léopoldville, Congo, Belgium.
+- `cal.1960-01-02.middle-east-syria`. Before: Syria, Cairo, Egypt. After: Cairo, Egypt; Syria, Egypt.
+- `cal.1961-02-02.trade`. Before: D.C., United States; Paris, France; Bonn, North Rhine-Westphalia, West Germany; Salisbury, Southern Rhodesia, Rhodesia and Nyasaland, London, United Kingdom; Buenos Aires, Argentina; New Delhi, India; Tokyo, Japan; Beirut, Lebanon; Mexico City, Mexico; Bangkok, Thailand. After: D.C., United States; Paris, France; Bonn, North Rhine-Westphalia, West Germany; London, United Kingdom; Buenos Aires, Argentina; New Delhi, India; Tokyo, Japan; Beirut, Lebanon; Mexico City, Mexico; Salisbury, Southern Rhodesia, Rhodesia and Nyasaland, United Kingdom; Bangkok, Thailand.
+- `cal.1960-04-15.africa-5`. Before: D.C., United States; Soviet Union; Peking, Mainland China; Togo, Paris, France; Taipei, Taiwan; Guinea. After: D.C., United States; Soviet Union; Peking, Mainland China; Paris, France; Taipei, Taiwan; Guinea; Togo, France.
+- `cal.1960-07-02.africa-6`. Before: Dar es Salaam, Tanganyika, Zanzibar, United Kingdom. After: Dar es Salaam, Tanganyika, United Kingdom; Zanzibar, United Kingdom.
+- `cal.1960-04-15.africa-6`. Before: D.C., United States; France; Kenya, Southern Rhodesia, Rhodesia and Nyasaland, United Kingdom; Congo, Belgium; Ethiopia; Somalia, Italy; South Africa. After: D.C., United States; France; Congo, Belgium; Ethiopia; Kenya, United Kingdom; Southern Rhodesia, Rhodesia and Nyasaland, United Kingdom; Somalia, Italy; South Africa.
+- `cal.1963-09-22.indonesia`. Before: Jakarta, Indonesia; Singapore, Kuala Lumpur, Malaysia. After: Jakarta, Indonesia; Kuala Lumpur, Malaysia; Singapore, Malaysia.
+- `cal.1960-01-22.south-asia-2`. Before: Dacca, Pakistan; India. After: Dacca, East Pakistan, Pakistan; India.
+- `cal.1961-02-15.south-asia`. Before: Dacca, Karachi, Pakistan; United States. After: Dacca, East Pakistan, Karachi, Pakistan; United States.
+- `cal.1960-01-14.middle-east-3`. Before: London, Great Britain; Cairo, Suez, Egypt; Kuwait; Saudi Arabia; Yemen. After: London, Great Britain; Cairo, Suez, Egypt; Kuwait, United Kingdom; Saudi Arabia; Yemen.
+- `cal.1960-01-12.china-foreign-6`. Before: Taipei, Taiwan; Okinawa, United States; Japan. After: Taipei, Taiwan; Okinawa, United States.
+- `cal.1960-01-21.cuba-bay-of-pigs`. Before: the Canal Zone, United States; Cuba; Panama; Venezuela. After: the Canal Zone, United States; Cuba; Venezuela.
+- `cal.1966-09-10.vietnam-air-war`. Before: Okinawa, United States; Kadena, Japan; Bangkok, Thailand. After: Kadena, Okinawa, United States; Bangkok, Thailand.
+
 ## What was done
+
+This part and the parts after it, down to the twenty lines, give the rows as they stood before the owner's answers.
 
 - The list in `notes/guide/places.md`, "Parents", is now 125 rows in `sources/polities.yaml`, under `places:`. The other colonies of the period are there too. 89 rows have dates. 36 have one parent throughout, and so no date.
 - `tools/bib/parents.py` is new. It reads the rows for a date, and checks their form for `./bib check`.
@@ -48,7 +91,7 @@ Two more points on the sources:
 
 They agree on every case. One point where the rows go further than the guide is question 1.
 
-## Questions, each with a recommendation
+## The questions, each with a recommendation
 
 1. Portugal's colonies. The guide has them contested "where and while" the wars were fought on the ground. The rows give both parents for the whole colony for the whole war, because a row cannot say which districts. Should a place the war did not reach, such as Lourenço Marques, be Portugal's alone? Recommended: yes, by a row for that town when an entry first needs it.
 2. How a contested place reads. It now reads "Algiers, Algeria; France", as it did before for Algeria. Recommended: keep it.
@@ -126,7 +169,7 @@ They agree on every case. One point where the rows go further than the guide is 
 - **Guinea-Bissau (first named Portuguese Guinea)**, `guinea-bissau`. Portugal; contested, itself and Portugal, from Jan. 23, 1963 (**no source for the day**: the start of the war; not found in FRUS 1961-63, XXI, or FRUS 1964-68, XXIV); itself, from Sept. 10, 1974, named Guinea-Bissau (source: Office of the Historian, State Department, Guinea-Bissau (https://history.state.gov/countries/guinea-bissau): recognized Sept. 10, 1974 (the PAIGC had declared it on Sept. 24, 1973: FRUS 1969-76, E-6, doc. 71, https://history.state.gov/historicaldocuments/frus1969-76ve06/d71)).
 - **Katanga**, `katanga`. Congo; contested, itself and Congo, from July 11, 1960 (source: cal.1960-07-11.congo (FRUS 1958-60, XIV, doc. 126, n. 4)); Congo, from Jan. 14, 1963 (source: cal.1963-01-14.congo (FRUS 1961-63, XX, doc. 411): Tshombe writes that the secession is ended).
 - **Biafra**, `biafra`. Nigeria; contested, itself and Nigeria, from May 30, 1967 (source: cal.1967-05-30.africa (FRUS 1964-68, XXIV, doc. 386)); Nigeria, from Jan. 15, 1970 (source: FRUS 1969-76, E-5, pt. 1, doc. 163: Effiong, Jan. 15, 1970, that the Republic of Biafra no longer exists (https://history.state.gov/historicaldocuments/frus1969-76ve05p1/d163)).
-- **Bangladesh**, `bangladesh`. Pakistan; contested, itself and Pakistan, from Mar. 26, 1971 (source: FRUS 1969-76, XI, doc. 10, Mar. 26, 1971 (https://history.state.gov/historicaldocuments/frus1969-76v11/d10); the day kept as its independence: E-7, doc. 411 (https://history.state.gov/historicaldocuments/frus1969-76ve07/d411)); itself, from Dec. 16, 1971 (source: FRUS 1917-72, Public Diplomacy, VIII, doc. 155, note 3: the Pakistani forces surrendered on Dec. 16 (https://history.state.gov/historicaldocuments/frus1917-72PubDipv08/d155)).
+- **Bangladesh (first named East Pakistan)**, `bangladesh`. Pakistan; contested, itself and Pakistan, from Mar. 26, 1971, named Bangladesh (source: FRUS 1969-76, XI, doc. 10, Mar. 26, 1971 (https://history.state.gov/historicaldocuments/frus1969-76v11/d10); the day kept as its independence: E-7, doc. 411 (https://history.state.gov/historicaldocuments/frus1969-76ve07/d411)); itself, from Dec. 16, 1971 (source: FRUS 1917-72, Public Diplomacy, VIII, doc. 155, note 3: the Pakistani forces surrendered on Dec. 16 (https://history.state.gov/historicaldocuments/frus1917-72PubDipv08/d155)).
 - **West New Guinea**, `west-new-guinea`. Netherlands; no parent, from Oct. 1, 1962 (source: UN Yearbook 1962, p. 126: authority transferred to the UNTEA on Oct. 1, 1962 (https://cdn.un.org/unyearbook/yun/pdf/1962/1962_137.pdf)); Indonesia, from May 1, 1963 (source: Department of State Bulletin, vol. 48 (June 3, 1963), pp. 874-75: transferred on May 1 (https://archive.org/details/departmentofstat4863unit); UNTS 437, no. 6311, arts. 9, 12).
 - **Goa**, `goa`. Portugal; contested, Portugal and India, from Dec. 18, 1961 (source: cal.1961-12-18.india-and-china; HC Deb. 18 Dec. 1961, vol. 651, c. 947: Indian forces entered during the night (https://api.parliament.uk/historic-hansard/commons/1961/dec/18/goa-diu-and-daman-entry-of-indian-forces)); India, from Dec. 19, 1961 (source: FRUS 1961-63, XIX, doc. 76: the Portuguese forces surrendered in all three territories on Dec. 19 (https://history.state.gov/historicaldocuments/frus1961-63v19/d76)).
 - **Daman**, `daman`. Portugal; contested, Portugal and India, from Dec. 18, 1961 (source: cal.1961-12-18.india-and-china; HC Deb. 18 Dec. 1961, vol. 651, c. 947: Indian forces entered during the night (https://api.parliament.uk/historic-hansard/commons/1961/dec/18/goa-diu-and-daman-entry-of-indian-forces)); India, from Dec. 19, 1961 (source: FRUS 1961-63, XIX, doc. 76: the Portuguese forces surrendered in all three territories on Dec. 19 (https://history.state.gov/historicaldocuments/frus1961-63v19/d76)).
@@ -182,10 +225,20 @@ They agree on every case. One point where the rows go further than the guide is 
 - **Nauru**, `nauru`. Australia; itself, from Jan. 31, 1968 (source: FRUS 1964-68, XXXIII, doc. 424: the trusteeship ends on Jan. 31, 1968 (https://history.state.gov/historicaldocuments/frus1964-68v33/d424); Office of the Historian, State Department, Naoero (https://history.state.gov/countries/naoero): independent in 1968).
 - **Equatorial Guinea**, `gq`. Spain; itself, from Oct. 12, 1968 (source: UN Yearbook 1968, p. 742 (https://cdn.un.org/unyearbook/yun/pdf/1968/1968_751.pdf)).
 - **Ifni**, `ifni`. Spain; Morocco, from June 30, 1969 (source: UN Yearbook 1969, p. 661 (https://cdn.un.org/unyearbook/yun/pdf/1969/1969_670.pdf)).
+- **Kuwait**, `kw`. United Kingdom; itself, from June 19, 1961 (source: Office of the Historian, State Department, Kuwait (https://history.state.gov/countries/kuwait)).
+- **Bahrain**, `bahrain`. United Kingdom; itself, from Aug. 15, 1971 (source: Office of the Historian, State Department, Bahrain (https://history.state.gov/countries/bahrain)).
+- **Qatar**, `qatar`. United Kingdom; itself, from Sept. 3, 1971 (source: Office of the Historian, State Department, Qatar (https://history.state.gov/countries/qatar)).
+- **the United Arab Emirates (first named the Trucial States)**, `trucial-states`. United Kingdom; itself, from Dec. 2, 1971, named the United Arab Emirates (source: Office of the Historian, State Department, the United Arab Emirates (https://history.state.gov/countries/united-arab-emirates)).
+- **Tonga**, `tonga`. United Kingdom; itself, from June 4, 1970 (source: Office of the Historian, State Department, Tonga (https://history.state.gov/countries/tonga)).
+- **Brunei**, `brunei`. United Kingdom; itself, from Jan. 1, 1984 (source: Office of the Historian, State Department, Brunei (https://history.state.gov/countries/brunei)).
+- **the Maldives**, `maldives`. United Kingdom; itself, from July 26, 1965 (source: Department of State Bulletin, vol. 53 (Aug. 23, 1965), p. 357, note: the Maldive Islands and the United Kingdom signed an independence agreement on July 26 (https://archive.org/details/departmentofstat531965unit)).
+- **Okinawa**, `okinawa`. United States; Japan, from May 15, 1972 (source: National Archives, Guide to Federal Records, RG 260, 260.12: the agreement returning the Ryukyu Islands, Okinawa among them, to Japan entered into force on May 15, 1972 (https://www.archives.gov/research/guide-fed-records/groups/260.html)).
+- **Kadena**, `kadena`. United States; Japan, from May 15, 1972 (source: National Archives, Guide to Federal Records, RG 260, 260.12: the agreement returning the Ryukyu Islands, Okinawa among them, to Japan entered into force on May 15, 1972 (https://www.archives.gov/research/guide-fed-records/groups/260.html)).
 
 ## The places of one parent throughout
 
 - China (the People's Republic): Aksai Chin.
+- United States: the Canal Zone, Guantánamo, American Samoa, the U.S. Virgin Islands, the Trust Territory of the Pacific Islands, Guam.
 - Portugal: Cape Verde, São Tomé and Príncipe, Portuguese Timor, Macao.
 - United Kingdom: Hong Kong, Bermuda, British Honduras, the British Virgin Islands, the Falkland Islands, Gibraltar, the Gilbert and Ellice Islands, Pitcairn Island, St. Helena, the Seychelles, the Solomon Islands.
 - United Kingdom and France: the New Hebrides.
@@ -195,4 +248,3 @@ They agree on every case. One point where the rows go further than the guide is 
 - South Africa: South West Africa.
 - Australia: Papua and New Guinea, the Cocos (Keeling) Islands.
 - New Zealand: the Cook Islands, Niue, the Tokelau Islands.
-- United States: American Samoa, the U.S. Virgin Islands, the Trust Territory of the Pacific Islands, Guam.

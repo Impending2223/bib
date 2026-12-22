@@ -154,3 +154,47 @@ def test_the_place_of_the_act_before_a_contestant_s_own(real):
     pos = {("nation", "fr"): 0, ("nation", "dz"): 1}
     here = {("city", "algiers"), ("nation", "dz"), ("nation", "fr")}
     assert [b[0]["name"] for b in pp._bundles(allp, {}, pos, here, "1960-01-25")] == ["Algiers", "Paris"]
+
+
+# ---------------------------------------------------------------- the owner's answers of Dec. 21, 2026
+
+def bundles_of(date, names, here=()):
+    allp = {k: {"kind": k[0], "slug": k[1], "name": n, "page": None} for k, n in names.items()}
+    pos = {k: i for i, k in enumerate(k for k in allp if k[0] == "nation")}
+    return [[pp.line_name(pl, date) for pl in b] for b in pp._bundles(allp, {}, pos, set(here), date)]
+
+
+UK, KE, TZ = ("nation", "uk"), ("nation", "ke"), ("nation", "tz")
+
+
+def test_a_dependent_nation_has_a_bundle_of_its_own(real):
+    names = {UK: "United Kingdom", KE: "Kenya", ("city", "nairobi"): "Nairobi", ("city", "london"): "London"}
+    here = {("city", "nairobi"), KE, UK}
+    assert bundles_of("1960-01-10", names, here) == [["Nairobi", "Kenya", "United Kingdom"], ["London", "United Kingdom"]]
+    assert bundles_of("1960-01-10", names, {("city", "london"), UK})[0] == ["London", "United Kingdom"]
+    assert bundles_of("1964-01-10", names, here - {UK})[0] == ["Nairobi", "Kenya"]
+
+
+def test_one_chain_of_parents_one_bundle(real):
+    names = {UK: "United Kingdom", KE: "Kenya", TZ: "Tanzania", ("city", "nairobi"): "Nairobi",
+             ("city", "dar-es-salaam"): "Dar es Salaam", ("city", "moshi"): "Moshi"}
+    assert bundles_of("1960-01-10", names) == [["Nairobi", "Kenya", "United Kingdom"],
+                                               ["Dar es Salaam", "Moshi", "Tanganyika", "United Kingdom"]]
+    assert bundles_of("1960-01-10", {UK: "United Kingdom", KE: "Kenya"}) == [["Kenya", "United Kingdom"]]
+
+
+@pytest.mark.parametrize("key, date, want", [
+    ("kw", "1961-06-18", ["uk"]), ("kw", "1961-06-19", []), ("bahrain", "1971-08-14", ["uk"]), ("bahrain", "1971-08-15", []),
+    ("qatar", "1971-09-03", []), ("trucial-states", "1971-12-01", ["uk"]), ("tonga", "1970-06-04", []),
+    ("maldives", "1965-07-25", ["uk"]), ("maldives", "1965-07-26", []), ("brunei", "1974-12-31", ["uk"]),
+    ("okinawa", "1972-05-14", ["us"]), ("okinawa", "1972-05-15", ["jp"]), ("canal-zone", "1964-01-09", ["us"]),
+    ("guantanamo", "1962-10-22", ["us"]),
+])
+def test_protected_states_and_places_governed_alone(real, key, date, want):
+    assert parents.of(key, date) == want
+
+
+def test_east_pakistan_by_its_name_of_the_date(real):
+    assert line_of("1960-01-22", "city:dacca") == [["Dacca", "East Pakistan", "Pakistan"]]
+    assert line_of("1971-04-01", "city:dacca") == [["Dacca", "Bangladesh"], ["Pakistan"]]
+    assert line_of("1972-04-01", "city:dacca") == [["Dacca", "Bangladesh"]]
