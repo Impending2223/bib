@@ -32,7 +32,9 @@ POLITIES = {"polities": {"zr": {"name": "Congo"}, "gn": {"name": "Guinea"},
     "prc": {"name": "China (the People's Republic)"}, "roc": {"name": "Republic of China"},
     "de": {"name": "Germany (the Federal Republic)"}, "uar": {"name": "United Arab Republic (Egypt)"},
     "sy": {"name": "Syria"}, "un": {"name": "United Nations", "org": True}},
-    "names": {}, "places": {}, "threads": {}}
+    "names": {}, "threads": {},
+    "places": {"sy": [{"polity": "sy"}, {"polity": "uar", "from": "1958-02-22", "src": "x"},
+                      {"polity": "sy", "from": "1961-09-28", "src": "x"}]}}
 
 
 @pytest.fixture

@@ -67,6 +67,7 @@ CAPITAL = {"peking", "shanghai", "tianjin", "taiyuan", "hohhot", "shenyang", "ch
            "wuhan", "changsha", "canton", "nanning", "chengdu", "guiyang", "kunming", "lhasa", "hong-kong", "taipei"}
 # settled by hand from the entries' own words: key -> (Wikidata item, the ground), or (None, why it has no point)
 HAND = {
+    "aksai-chin": (None, "a region on the border, not a place with one point"),
     "peking": ("Q956", "the capital"),
     "anning": ("Q567193", "the entries: the hot springs 40 km from Kunming"),
     "changan-county": ("Q1061858", "the entries: Chang'an county, by Xi'an (Yang Shangkun's stay in Shaanxi)"),
