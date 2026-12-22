@@ -417,13 +417,12 @@ def test_characters_after_a_verb_of_meeting_stay():
 # --- a title in its long form (STYLE 2c; the calendar's lines since Dec. 22, 2026) ---------------------------------
 
 @pytest.mark.parametrize("line, shown", [
-    ('a picture, "Kailu" 开路 ("Opening the Road").', 'a picture, "Kailu" ("Opening the Road").'),
-    ('"Cong Hai Rui tandao \'qingguan\' xi" 从海瑞谈到"清官"戏 ("From Hai Rui").',
-     '"Cong Hai Rui tandao \'qingguan\' xi" ("From Hai Rui").'),
-    ('"Ta jiushi women de \'Lei Feng\'" 他就是我们的“雷锋” ("He is our Lei Feng") on X.',
-     '"Ta jiushi women de \'Lei Feng\'" ("He is our Lei Feng") on X.'),
-    ('"Guanyu X de jueding (cao\'an)" 关于某的决定(草案) ("Decision on X (draft)") is out.',
-     '"Guanyu X de jueding (cao\'an)" ("Decision on X (draft)") is out.'),
+    ('a picture, "Kailu" 开路 ("Opening the Road").', 'a picture, "Opening the Road".'),
+    ('"Cong Hai Rui tandao \'qingguan\' xi" 从海瑞谈到"清官"戏 ("From Hai Rui").', '"From Hai Rui".'),
+    ('"Ta jiushi women de \'Lei Feng\'" 他就是我们的“雷锋” ("He is our Lei Feng") on X.', '"He is our Lei Feng" on X.'),
+    ('"Guanyu X de jueding (cao\'an)" 关于某的决定(草案) ("Decision on X (draft)") is out.', '"Decision on X (draft)" is out.'),
+    ('"Mougong sanku" 某公三哭 ("A gentleman weeps": Khrushchev, for Kennedy), read out.',
+     '"Mougong sanku" ("A gentleman weeps": Khrushchev, for Kennedy), read out.'),
 ])
 def test_title_in_its_long_form(line, shown):
     assert cjk.drop(line) == shown
