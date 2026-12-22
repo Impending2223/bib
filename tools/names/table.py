@@ -4,6 +4,8 @@ Characters (Chinese, Japanese, Korean, Vietnamese) first, then the Latin forms, 
 names among them (Qasim, Qassim, Kassem). It reads the tree; it changes nothing but the files below.
 
     python3 -I tools/names/table.py          writes the two files below and prints the counts
+    python3 -I tools/names/table.py --check  writes nothing: says whether the table is out of date (the rows the tree
+                                             would add, drop or change), and ends 1 where it is (STYLE 9)
 
     sources/name-table.tsv                   the table (check [name-table] and tools/names/apply.py read it)
     notes/names/check-notes-names.tsv        the calendar's "Check:" notes on a name, in entries that give
@@ -16,8 +18,9 @@ Vietnamese, Korean; "spelling" for another spelling of a word of his name, STYLE
 sources/name-forms.yaml keeps); `lang` (the language, by the system, else by his register row's polity; characters also by
 the threads of the entries that tag him, four in five of them of one state); `true_cjk` (characters: nameforms.true_cjk, yes/no/?); the readings by script (`pinyin`,
 `wade_giles`, `hepburn`, `mr`, `vietnamese`; nameforms STYLE 1: a guide, never an authority); `fix` (the series' form
-a line is to write for this one, apply.py and check [name-table]); `seen` (how many times); `where` (the files, and
-up to five entry ids or cards).
+a line is to write for this one, apply.py and check [name-table]); `authority` (what the person's Latin form rests on,
+on the row of that form: his register row's `authority`, STYLE 8); `seen` (how many times); `where` (the files, and up
+to five entry ids or cards).
 
 STYLE
 1. The register (sources/people.yaml): each row's name ("series") and characters ("characters", where: people.yaml).
@@ -49,7 +52,17 @@ STYLE
    transcription", "as the page prints them", "as printed", "transliterat", "romaniz", "reading") and whose `c` or
    `n` gives characters: the id, the sentence, the entry's runs of characters, its `name:` tags, a blank column
    for the reader's language and nation.
+8. The authority (`authority`; rules/languages.md, L5; the owner, Dec. 19, 2026: "I would like to mark what
+   "source/authority" we're relying on, in case we have to clean it up later"): kept in the register's row
+   (sources/people.yaml; its form, lives.py's STYLE on the register) and only shown here. A better authority is written
+   there, in the old one's place, and this script run again; a form it replaces stays as a row with a `fix` (STYLE 7).
+   A run of characters of a person whose row has an authority and no characters is a transcription: `true_cjk` "no"
+   where STYLE 3 of nameforms leaves "?" (杨森安 for Duong Sam Ol; the register gives characters only to a true name).
+9. Out of date (`stale`): the table is built from the whole tree, so any reading makes it older than the tree. The rows
+   built now are compared with the rows of the file, `seen` and `where` aside (`changes`). The scripts that read the
+   table (apply.py, take_wikidata.py) are right only for a table of today's tree: run --check, or this script, first.
 """
+import argparse
 import glob
 import os
 import re
@@ -63,7 +76,7 @@ from bib import cjk, lives, nameforms as N, store  # noqa: E402
 OUT = os.path.join(ROOT, "sources", "name-table.tsv")
 CHECKS = os.path.join(ROOT, "notes", "names", "check-notes-names.tsv")
 COLS = ["key", "form", "script", "system", "lang", "true_cjk", "pinyin", "wade_giles", "hepburn", "mr", "vietnamese",
-        "fix", "seen", "where"]
+        "fix", "authority", "seen", "where"]
 CAP = r"[A-ZÀ-ÞĀ-ſƠƯẠ-ỹ][\w'’À-ž\u0300-\u036fƠ-ưẠ-ỹ-]*"
 RUN = re.compile(r"(?P<lat>(?:[\"“]?" + CAP + r"[\"”]?,? ){1,5})(?P<run>" + cjk.CJK_RUN + ")")
 WORDS = re.compile(r"\b[A-ZÀ-Þ][a-zà-ÿ'’]+(?:[ -][A-Z]?[a-zà-ÿ'’]+){1,2}\b")
@@ -312,7 +325,7 @@ def build():
     if os.path.exists(OUT):
         with open(OUT, encoding="utf-8") as f:
             import csv
-            for r in csv.DictReader([l for l in f if not l.startswith("#")], delimiter="\t"):
+            for r in csv.DictReader([l for l in f if not l.startswith("#")], delimiter="\t", quoting=csv.QUOTE_NONE):
                 if r.get("fix") and r.get("key") in bykey:
                     T.add(r["key"], r["form"], r["system"], "fixed", fix=r["fix"])
 
@@ -375,6 +388,8 @@ def finish(T, bykey, chars_of, reg, entries):
             if k in reg and isinstance(reg[k], dict):
                 name = str(reg[k].get("name") or name)
             v, s = N.true_cjk(name, r["form"], polity)
+            if v == "?" and k in reg and reg[k].get("authority") and not reg[k].get("chars"):
+                v = "no"                             # STYLE 8
             row["true_cjk"] = v
             row["lang"] = LANG.get(s, "") or ("Japanese" if polity == "jp" or N.KANA.search(r["form"]) else
                                               POL_LANG.get(polity, "") if v != "no" else "")
@@ -386,6 +401,8 @@ def finish(T, bykey, chars_of, reg, entries):
                 if s and r["system"] in ("", "untagged"):
                     row["system"] = s if r["system"] == "" else f"{s}, untagged"
             row["lang"] = LANG.get(row["system"].split(",")[0], "") or POL_LANG.get(rp, "")
+        if isinstance(reg.get(k), dict) and r["form"] == str(reg[k].get("name")):
+            row["authority"] = str(reg[k].get("authority") or "")
         where = [f"{n} {w}" if n > 1 else w for w, n in sorted(r["where"].items())]
         row["where"] = "; ".join(where + r["ids"])
         out.append(row)
@@ -426,9 +443,37 @@ def write(rows, checks):
             f.write("\t".join(r) + "\n")
 
 
-def main():
+def changes(old, new):
+    """(rows to add, to drop, changed) between two lists of the table's rows, `seen` and `where` aside (STYLE 9)."""
+    def by(rows):
+        return {(r["key"], r["form"]): tuple(str(r.get(c) or "") for c in COLS if c not in ("seen", "where"))
+                for r in rows}
+    a, b = by(old), by(new)
+    return ([k for k in b if k not in a], [k for k in a if k not in b], [k for k in b if k in a and a[k] != b[k]])
+
+
+def stale(rows):
+    """The sentence that says the table is out of date, or '' (STYLE 9)."""
+    if not os.path.exists(OUT):
+        return "the names table is not there: run python3 -I tools/names/table.py"
+    add, drop, ch = changes(N.table(), rows)
+    if not (add or drop or ch):
+        return ""
+    some = "; ".join(f"{f} ({k or 'no key'})" for k, f in (add + ch + drop)[:5])
+    return (f"the names table is out of date: {len(add)} rows to add, {len(drop)} to drop, {len(ch)} changed "
+            f"({some}): run python3 -I tools/names/table.py")
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--check", action="store_true", help="say whether the table is out of date; write nothing")
+    a = ap.parse_args(argv)
     series, T, bykey, chars_of, reg, entries = build()
     rows = finish(T, bykey, chars_of, reg, entries)
+    if a.check:
+        said = stale(rows)
+        print(said or "the names table is up to date")
+        return 1 if said else 0
     checks = check_notes(entries)
     write(rows, checks)
     c = Counter(r["script"] for r in rows)
@@ -436,7 +481,8 @@ def main():
           f"{len({r['key'] for r in rows if r['key']})} persons; {sum(1 for r in rows if r['fix'])} forms to fix; "
           f"true CJK: {Counter(r['true_cjk'] for r in rows if r['true_cjk'])}; "
           f"{len(checks)} Check notes -> {os.path.relpath(CHECKS, ROOT)}")
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
