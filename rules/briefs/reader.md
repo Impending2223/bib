@@ -28,6 +28,8 @@ A run is about 100 to 150 pages of text with their notes. Stop at a page boundar
 - The book-check file, `notes/book-checks/<card without w.>.md`: the copy and its page offset, the pages read, the cites held up (C29), "## Passed over" (C31), "## Leads" (C32).
 - New witnesses in `inbox/witnesses/<patch name>.yaml`; rows you added to `sources/people.yaml`, listed in your note.
 
+You may write a small script to set out your patch, but the words of each entry are your own.
+
 Never merge, commit or push, and never edit `lists/cal/*.yaml`. Other agents work at the same time: read a `base` just before you write the op that needs it.
 
 ## Your report
