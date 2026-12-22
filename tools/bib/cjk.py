@@ -32,7 +32,7 @@ STYLE
    taken before any other rule. The line shows its English alone, in its quotation marks ('"Opening the Road"'), as it
    showed a title before the lines took the long form: L7's three parts are for a citation. Where the parenthesis
    holds more than the English ('("A certain gentleman weeps three times": Khrushchev ...)'), the pinyin and the
-   parenthesis stay and the characters go, whatever marks they hold. It is a title, not a name of STYLE 2a or an
+   parenthesis stay, and the characters are a term's (8b). It is a title, not a name of STYLE 2a or an
    original of STYLE 7.
 3. A dropped run's characters are not collected (no "Characters:" sentence: the owner, above); a person's in the
    note's "Names:" sentence are given after his name at their first appearance on the page (a calendar half, as
@@ -62,8 +62,41 @@ STYLE
    ('"the Center has decided on a counterattack"'); the original goes to the entry's own citation block, as
    written, in the note's form, "The words: 中央决定进行反击战役." before "Names:", in every entry (not at a first
    appearance only); not where the note already gives it. A quotation with no English beside it stays on the line.
+8. Chinese in the line (L4 [5232]; the owner, Dec. 21, 2026: "If we have translations from Chinese in the line, we
+   should give the Pinyin and CJK in the citation. If we have Chinese itself in the line, we should give the Pinyin
+   and CJK with it."). Each run of characters that words of the line go with is one of four kinds (_kind):
+   a. `cite`, a translation: the line shows its English alone, and the citation block gives the pinyin and the
+      characters in "The words:" (STYLE 7's sentence, the one the notes use; joined to the note's own where it has
+      one): "The words: Yinshua gongren zhi ge 印刷工人之歌." Where there are several, each names its English:
+      '... 印刷工人之歌 ("Printing Workers' Songs"); ...'. In every entry; not where the note gives both already
+      (given), or a card's full cite in the block the characters. So: a title in its long form (2c), a quoted
+      original (7), a quoted or italic English phrase, a document in 《》, a word in lower case ("the sentry 哨兵"), a
+      capitalized term or document by its last characters (TERM).
+   b. `term`, Chinese the line keeps as Chinese ("fentian dangan 分田单干"; a quoted slogan or article's title in
+      pinyin): its characters stay after it, at its first appearance on the page (term_firsts; FIRST_ON_PAGE).
+   c. None, a name (a person, a place, an organ, a periodical, a book in pinyin): its characters go, as before (2, 3).
+      An organ's English name ("the State Council 国务院") is one of these; CITE_BODIES would send it to the citation.
+   d. `?`, what the code cannot tell: as before, and listed for a reader (tools/works/zh_line.py), who settles it by a
+      `kind` in the table.
+   A word is Chinese where the words before the characters are the characters' own pinyin (_says), by the table: never
+   by the look of the letters ("sale" and "meeting" can be read as pinyin). An English phrase in quotation marks was
+   once taken for a name's reading ('"Double Ten Points" 双十条', 2a): it is a translation now.
+9. Characters standing alone in the line, a quotation, a title in 《》 or words after "the slogan" and the like (INTRO),
+   take their pinyin before them: '"Bixu you po you li 必须有破有立"'. A name in characters alone does not.
+10. The table: sources/zh-line-pinyin.tsv, characters, pinyin, kind, by; written by tools/works/zh_line.py with
+   tools/works/zh_pinyin.py, so that the build needs neither jieba nor pypinyin; a reader's row is never overwritten.
+   A term is in lower case and a title in sentence case, capitals for proper names only (zh_line.py, STYLE 2a).
+   Characters with no row are shown without pinyin.
+11. No line is changed for its length here: those the characters take past about 100 words (C9) are listed for a
+   reader (tools/works/zh_line.py), who gives the term in translation (L4 [5232]).
+12. The note's own "The words:" (L4; of any length: the owner, Dec. 21, 2026): a run a reader wrote there in characters alone
+   takes its pinyin before them, from the table, the data unchanged: "The words: xiawu 下午 (IV, 94)." Not a run
+   with English words in it. Characters elsewhere in a note stay as written.
+13. Chinese only: a run with kana or hangul is treated as before.
 """
 import contextlib
+import functools
+import os
 import re
 
 CH = "㐀-䶿一-鿿豈-﫿々〇぀-ヿ가-힯"
@@ -224,24 +257,188 @@ TITLE = re.compile(rf"(?P<py>\"(?![{CH}])[^\"]+\") (?P<zh>(?=[^A-Za-z]*[{CH}])(?
 ENGLISH = re.compile(r" \((\"[^\"]*[A-Za-z][^\"]*\")\)")
 
 
-def titles(text):
+def titles(text, long=None):
     """(the text with each title in the long form given as the line shows it, [(what is shown, the characters)])
-    (STYLE 2c)."""
+    (STYLE 2c). `long`: a list that takes (the English, its pinyin as the line has it, the characters)."""
     out, pairs, pos = [], [], 0
     for m in TITLE.finditer(text):
         if m.start() < pos:
             continue
         en = ENGLISH.match(text, m.end())
-        shown = en.group(1) if en else m.group("py")
+        if not en:
+            continue                                 # the pinyin stays in the line: a run as any other (STYLE 8b)
+        shown = en.group(1)
         out += [text[pos:m.start()], shown]
         pairs.append((shown, m.group("zh")))
-        pos = en.end() if en else m.end()
+        if long is not None:
+            long.append((shown, m.group("py").strip('"'), m.group("zh")))
+        pos = en.end()
     return "".join(out) + text[pos:], pairs
+
+
+# ---------------------------------------------------------------- Chinese in the line (STYLE 8-13)
+
+FIRST_ON_PAGE = True      # a term's characters at its first on the page only (STYLE 8b); False: every time
+CITE_BODIES = False       # an organ's English name takes its pinyin and characters in the citation (STYLE 8c)
+TABLE = os.path.join("sources", "zh-line-pinyin.tsv")
+# a capitalized English label's run, by its last characters: a term or a document; an organ
+TERM = re.compile("(?:条|條|条例|條例|运动|運動|革命|思想|主义|主義|跃进|躍進|战役|戰役|报告|報告|指示|决定|決定|通知|规定|規定|方案|纲要|綱要"
+                  "|计划|計劃|草案|公报|公報|宣言|声明|聲明|社论|社論|路线|路線|政策|方针|方針)$")
+BODY = re.compile("(?:委员会|委員會|委|部|局|处|處|司|科|组|組|室|院|校|学|學|会|會|社|团|團|队|隊|军|軍|师|師|党|黨|厂|廠|矿|礦|公司|所|站|中央"
+                  "|政府|厅|廳|人大|政协|政協|会议|會議|书记处|書記處|文革|联|聯|法院|银行|銀行|班|营|營|连|連|总部|總部)$")
+PERIODICAL = re.compile("(?:[报報刊]|周刊|月刊|杂志|雜誌|新闻|新聞)$")
+
+
+@functools.lru_cache(None)
+def table():
+    """{characters, their outer marks off: (pinyin, kind)} (STYLE 10); empty where the file is not there."""
+    from . import store
+    path = os.path.join(store.ROOT, TABLE)
+    if not os.path.exists(path):
+        return {}
+    out = {}
+    with open(path, encoding="utf-8") as fh:
+        for ln in fh:
+            r = ln.rstrip("\n").split("\t")
+            if len(r) >= 3 and HAS.search(r[0]):
+                out[r[0]] = (r[1], r[2])
+    return out
+
+
+def core(run):
+    """A run without the marks that enclose it: the table's key."""
+    r = run.strip()
+    while len(r) > 1 and r[0] in "《〈「『" and r[-1] == "》〉」』"["《〈「『".index(r[0])] and r[0] not in r[1:-1]:
+        r = r[1:-1]
+    return r.strip(' "').rstrip(".,;:")
+
+
+def pinyin(run):
+    return table().get(core(run), ("", ""))[0]
+
+
+def _letters(s):
+    from . import store
+    return re.sub(r"[^a-z0-9]", "", store.fold(s))
+
+
+def _says(before, run):
+    """The words `before` ends with where they are the run's own pinyin (its marks and spaces aside), else None."""
+    want = _letters(pinyin(run))
+    if not want:
+        return None
+    toks, got, n = before.split(" "), "", 0
+    while n < len(toks) and len(got) < len(want):
+        n += 1
+        got = _letters(toks[-n]) + got
+    return " ".join(toks[-n:]) if got == want else None
+
+
+def _like(a, b):
+    """Whether two spellings are near enough that one may be the other's pinyin, written otherwise."""
+    import difflib
+    a, b = _letters(a), _letters(b)
+    return bool(a and b) and (a in b or b in a and len(b) > 3 or difflib.SequenceMatcher(None, a, b).ratio() >= 0.6)
+
+
+def _english(label):
+    """Whether a label has a word in plain Latin letters that cannot be pinyin."""
+    return label.isascii() and any(not PINYIN.match(w) for w in re.findall(r"[A-Za-z']+", label))
+
+
+def _locate(before, label, run):
+    """The English a translation is found by in "The words:": its label; for a long title glossed after words of the
+    line, the words before it ("rural mess halls", not "halls")."""
+    if label[0] in "*\"“'‘" or len(core(run)) < 8 or len(label.split()) > 2:
+        return label
+    tail = re.split(r"[,;:.()\"“”] ?", before)[-1].split()[-5:]
+    while len(tail) > 1 and tail[0].lower() in STOP:
+        tail.pop(0)
+    t = " ".join(tail)
+    return t if t and not HAS.search(t) else label
+
+
+def _alone_at(before, said):
+    """Whether pinyin stands where STYLE 9 writes it: at a quotation's opening, or after a noun of INTRO."""
+    rest = before[:len(before) - len(said)].split()
+    return said[:1] in "\"“" or bool(rest) and rest[-1].lower() in INTRO
+
+
+def _kind(before, label, run):
+    """A glossing run's kind (STYLE 8): "cite", "term", None (a name) or "?" (the code cannot tell)."""
+    k = core(run)
+    if _script(k) != "han" or "·" in k:
+        return None
+    row = table().get(k)
+    if row and row[1]:
+        return None if row[1] == "name" else row[1]
+    label = label.replace("’", "'").replace("–", "-").replace("“", '"').replace("”", '"').replace("‘", "'")
+    inner, quoted = label.strip("*\"'"), label[0] in "\"'"
+    if inner == "nianpu":                            # "(the nianpu: 黄文旦)": a name as the book prints it
+        return None
+    said = _says(before, run)
+    if said:
+        start = said.lstrip(OPEN + "*")[:1]
+        if start.islower():
+            return "term"
+        if label[0] == "*":
+            return None                              # a periodical or a book in pinyin
+        if quoted:
+            return "term" if len(k) > 5 else "?"     # a slogan or an article; a short one may be an organ's name
+        # as STYLE 9 writes it: a second pass changes nothing (STYLE 6)
+        return "term" if len(k) > 3 and (run[0] in "《〈" or _alone_at(before, said)) else None
+    if not inner.isascii():
+        return None                                  # "Lê Duẩn", "Zëri i Popullit": not English
+    if label[0] == "*":
+        return "cite" if _english(inner) and not PERIODICAL.search(k) else None
+    if not _english(inner):                          # it may be pinyin by its letters: "sale", "dang de zuofeng"
+        if inner[:1].isupper() and not quoted:
+            return None
+        return "cite" if row and not _like(inner, row[0]) else "?"
+    if quoted or label[0].islower() or run[0] in "《〈" or TERM.search(k):
+        return "cite"
+    return "cite" if CITE_BODIES and BODY.search(k) else None
+
+
+ALONE_Q = re.compile(rf"(?P<q>[\"“])(?P<run>[^\"“”A-Za-z]*[{CH}][^\"“”A-Za-z]*)(?=[\"”])")
+ALONE_T = re.compile(rf"(?:[,;:]|\b(?:{'|'.join(sorted(INTRO))}|in|a)) (?P<run>《[^》\n]+》|〈[^〉\n]+〉)")
+ALONE_I = re.compile(rf"\b(?:{'|'.join(sorted(INTRO))}) (?P<run>{CJK_RUN})")
+
+
+def alone(text):
+    """The characters that stand alone in a line as shown: [(the run, where it starts)] (STYLE 9)."""
+    if not HAS.search(text):
+        return []
+    out = {}
+    for rx in (ALONE_Q, ALONE_T, ALONE_I):
+        for m in rx.finditer(text):
+            run = m.group("run")
+            if rx is ALONE_Q and _inside_quote(text[:m.start()]):
+                continue                             # the mark closes a quotation
+            if "·" in run or run[0] == " " or _script(run) != "han" or len(re.findall(f"[{CH}]", run)) < 4:
+                continue
+            out.setdefault(m.start("run"), run)
+    return sorted(((run, at) for at, run in out.items()), key=lambda x: x[1])
+
+
+def _with_pinyin(text):
+    """The line with the pinyin before the characters that stand alone in it (STYLE 9)."""
+    for run, at in reversed(alone(text)):
+        py = pinyin(run).rstrip(" .,;")
+        if py:
+            text = text[:at] + py + " " + text[at:]
+    return text
 
 
 def quotes(text):
     """(the line with each quoted original that has its English beside it out, the English in its quotation marks;
     [the originals, as written]) (STYLE 7)."""
+    text, words = _quotes(text)
+    return text, [w for _, w in words]
+
+
+def _quotes(text):
+    """quotes(), each original with its English: [(English, original)]."""
     if not text or not HAS.search(text):
         return text, []
     words = []
@@ -250,30 +447,59 @@ def quotes(text):
         eng = m.group("eng").strip()
         if not re.search("[A-Za-z]", eng) or HAS.search(eng) or NOT_EN.match(eng):
             return m.group(0)
-        words.append(m.group("orig"))
         eng = eng[1:-1] if len(eng) > 1 and eng[0] in "\"“" and eng[-1] in "\"”" else eng
+        words.append((eng, m.group("orig")))
         return f'{m.group("q")}{eng}{"”" if m.group("q") == "“" else chr(34)}'
 
     def before(m):
         b = text[:m.start()].rstrip()
         if not b or not re.search(r"[A-Za-z][\"”']?$", b):
             return m.group(0)
-        words.append(m.group("orig"))
+        words.append((_label(b) or "", m.group("orig")))
         return ""
     text = Q_AFTER.sub(after, text)
     text = Q_BEFORE.sub(before, text)
     return text, words
 
 
-def split(text):
+def split(text, later=frozenset()):
     """(the line without its glossing runs, [(label, characters)]) (STYLE 2); its quoted originals out first
-    (quotes, STYLE 7)."""
+    (quotes, STYLE 7). `later`: the terms' characters not shown, given earlier on the page (STYLE 8b)."""
+    w = walk(text, later)
+    return w.line, list(w.pairs)
+
+
+class Walk:
+    """A line read once: `line` as shown, `pairs` the glossing runs taken out, `cites` the translations [(English,
+    pinyin, characters)] (STYLE 8a), `terms` the runs of STYLE 8b, `unsure` [(label, run)] (8d)."""
+
+    def __init__(self, line, pairs=(), cites=(), terms=(), unsure=()):
+        self.line, self.pairs, self.cites = line, tuple(pairs), tuple(cites)
+        self.terms, self.unsure = tuple(terms), tuple(unsure)
+
+
+@functools.lru_cache(4096)
+def walk(text, later=frozenset()):
     if not text or not HAS.search(text):
-        return text, []
-    text, named = titles(text)
-    text = quotes(text)[0]
+        return Walk(text)
+    cites, terms, unsure = [], [], []
+    text, named = titles(text, cites)
+    text, words = _quotes(text)
+    cites += [(eng, pinyin(w), w) for eng, w in words]
     if not HAS.search(text):
-        return text, named
+        return Walk(text, named, cites)
+
+    def sort_out(before, label, run):
+        """The run by its kind; True where it stays in the line."""
+        kind = _kind(before, label, run)
+        if kind == "cite":
+            cites.append((_locate(before, label, run), pinyin(run), core(run)))
+        elif kind == "term":
+            terms.append(core(run))
+            return core(run) not in later
+        elif kind == "?":
+            unsure.append((label, run))
+        return False
     out, pairs, pos = [], [], 0
     for m in LINE.finditer(text):
         if m.start() < pos:
@@ -294,6 +520,8 @@ def split(text):
                 lab = _label(before, joined=len(chars) > 1)
             if lab is None:
                 continue
+            if len(chars) == 1 and sort_out(before, lab, m.group("pin")):
+                continue
             out.append(text[pos:m.start()])
             labs = [re.sub(r"^\S+['’]s ", "", x) for x in re.split(r",? and |, ", lab)]
             if len(chars) > 1 and len(labs) == len(chars):     # "Phạm Hùng and Lê Trọng Tấn (范雄, 黎仲迅)": each its own
@@ -310,9 +538,11 @@ def split(text):
                 continue
             b = b[:comma.start()] + comma.group(1)
         lab = _label(b) if b else None
+        if lab is None and m.group("run")[0] in "《〈" and re.search(r"\d$", b):
+            lab = " ".join(b.split()[-4:])           # "the draft budget for 1960 《关于...》": a document's title
         if lab is None or (m.group("run")[0] in "「『" and lab[0] not in "\"“'‘"):
             continue                                 # words quoted in corner brackets gloss only a quotation
-        if not comma and READING.match(lab) and len(m.group("run")) <= 6:
+        if not comma and READING.match(lab) and len(m.group("run")) <= 6 and _kind(before, lab, m.group("run")) != "cite":
             continue                                 # a non-Chinese name read in Pinyin, quoted: its characters stay (STYLE 2a)
         if not comma and "·" in m.group("run") and READING_DOT.match(lab):
             continue                                 # the same, a name with its dot (STYLE 2b)
@@ -327,8 +557,12 @@ def split(text):
             if not inner or re.sub(r"^(?:the|a|an) ", "", inner.group(1)).rstrip("\"”'’").lstrip("\"“'‘") \
                     != lab.strip("\"”'’“‘"):
                 continue
+            if sort_out(b, lab, m.group("run")):
+                continue
             out.append(text[pos:comma.start()] + comma.group(1))
         else:
+            if sort_out(before, lab, m.group("run")):
+                continue
             out.append(text[pos:cut])
         run, pos = m.group("run"), m.end()
         s2 = SECOND.match(text, pos)                 # "Kim Il Sung 김일성 (金日成)": a second script with the first
@@ -336,12 +570,39 @@ def split(text):
             run, pos = f"{run} ({s2.group(1)})", s2.end()
         pairs.append((lab, run))
     out.append(text[pos:])
-    return "".join(out), named + pairs
+    return Walk(_with_pinyin("".join(out)), named + pairs, cites, terms, unsure)
 
 
-def drop(text):
-    """The line as shown: its glossing runs dropped (STYLE 2)."""
-    return split(text)[0]
+def drop(text, later=frozenset()):
+    """The line as shown: its glossing runs dropped (STYLE 2), a term's kept but for those of `later` (STYLE 8b)."""
+    return walk(text, later).line
+
+
+def term_firsts(series):
+    """{(entry id, characters)}: a term's characters at their first appearance on each page (STYLE 8b)."""
+    if getattr(series, "_first_terms", None) is None:
+        out = set()
+        for lst in series.lists.values():
+            if lst.kind != "calendar":
+                continue
+            seen = set()
+            for h, e in page_rows(series, lst):
+                for c in store_list(e.get("c")):
+                    for t in walk(str(c or "")).terms:
+                        if (h, t) not in seen:
+                            seen.add((h, t))
+                            out.add((e["id"], t))
+        series._first_terms = out
+    return series._first_terms
+
+
+def later(series, e):
+    """The entry's terms whose characters an earlier entry of the page has given: drop()'s `later`."""
+    terms = {t for c in store_list(e.get("c")) for t in walk(str(c or "")).terms}
+    if not terms or not FIRST_ON_PAGE:
+        return frozenset()
+    first = term_firsts(series)
+    return frozenset(t for t in terms if (e["id"], t) not in first)
 
 
 # ---------------------------------------------------------------- pinyin
@@ -563,7 +824,7 @@ def page_rows(series, lst):
     return cache[lst.key]
 
 
-_FIRSTS = ("_page_rows", "_first_cites", "_stat_firsts", "_first_cjk", "_first_zh")
+_FIRSTS = ("_page_rows", "_first_cites", "_stat_firsts", "_first_cjk", "_first_zh", "_first_terms")
 
 
 @contextlib.contextmanager
@@ -591,7 +852,7 @@ class Entry:
     def __init__(self, series, e):
         self.series, self.e = series, e
         self.names = plan(series, e)[0]
-        self.words = [w for c in store_list(e.get("c")) for w in quotes(str(c or ""))[1]]
+        self.words = [w for c in store_list(e.get("c")) for w in walk(str(c or "")).cites]
 
     def claim(self, done):
         first = firsts(self.series)
@@ -607,23 +868,102 @@ class Entry:
 
     def tail(self, n, printed=frozenset()):
         """The note with its 'Names:' persons' characters after the names (STYLE 3), those a card's full cite in the
-        same block prints not given again (`printed`: printed_by, works.py FIRST CITE); and the line's quoted
-        originals, as written, in a sentence "The words: ..." before "Names:" (STYLE 7). Nothing of the note's own is
-        dropped (STYLE 4)."""
-        n = n or ""
+        same block prints not given again (`printed`: printed_by, works.py FIRST CITE); and the pinyin and characters
+        of what the line gives in translation in "The words: ..." before "Names:" (STYLE 7, 8a). Nothing of the note's
+        own is dropped (STYLE 4)."""
+        n = words_pinyin(n or "")
         names = [(t, ch) for t, ch in self.names if ch not in printed]
         if names and "Names:" in n:
             n = with_names(n, dict(names))
-        own = str(self.e.get("n") or "")             # the note as written, its footnotes' text too
-        words = [w for w in self.words if w not in n and w not in own]
-        if words:
-            sent = "The words: " + "; ".join(words) + "."
+        own = f'{n} {words_pinyin(str(self.e.get("n") or ""))}'         # the note as written, its footnotes' text too
+        sent = words_sentence([w for w in self.words if not given(w, own) and not any(core(w[2]) in p for p in printed)])
+        if sent:
+            m = re.search(r"(?:^|(?<=[.;)] ))The words: ", n)
             k = n.rfind("Names:")
-            if k >= 0:
-                n = n[:k] + sent + " " + n[k:]
+            if k < 0:                                # before a last "Check: ...", so as not to be read as part of it
+                k = next((x.start() for x in re.finditer(r"(?:^|(?<=[.;)] ))Check: ", n)), -1)
+            if m:                                    # the note's own sentence takes them first
+                n = f"{n[:m.end()]}{sent}; {n[m.end():]}"
+            elif k >= 0:
+                n = f"{n[:k]}The words: {sent}. {n[k:]}"
             else:
-                n = f"{n.rstrip()} {sent}" if n.strip() else sent
+                n = f"{n.rstrip()} The words: {sent}." if n.strip() else f"The words: {sent}."
         return n
+
+
+WORDS = re.compile(r"(?:^|(?<=[.;)\]] ))The words: ")
+WORDS_END = re.compile(r"\.(?: [A-Z\[*\"“(]|\s*$)")
+
+
+def words_runs(n):
+    """The runs of characters in a note's "The words:" sentences: [(start, end, run)], what stands in parentheses
+    aside, the runs divided by the parentheses and the semicolons."""
+    out = []
+    for m in WORDS.finditer(n or ""):
+        depth, at, i = 0, m.end(), m.end()
+
+        def close(j):
+            run = n[at:j]
+            a = at + len(run) - len(run.lstrip(" ,，、。；"))
+            run = run.strip(" ,，、。；")
+            if HAS.search(run) and _script(run) == "han" and not re.search("[A-Za-z]{2}", run.replace("CC", "")):
+                out.append((a, a + len(run), run))
+        while i < len(n):
+            ch = n[i]
+            if depth == 0 and (ch in "(;" or ch == "." and WORDS_END.match(n, i)):
+                close(i)
+                at = i + 1
+                if ch == ".":
+                    break
+            depth += (ch == "(") - (ch == ")" and depth > 0)
+            if ch == ")" and depth == 0:
+                at = i + 1
+            i += 1
+        else:
+            if depth == 0:
+                close(len(n))
+    return out
+
+
+def size(run):
+    """How many characters a run has, its marks and figures aside."""
+    return len(re.findall(f"[{CH}]", run))
+
+
+def words_pinyin(n):
+    """The note with the pinyin before the characters of its own "The words:" (STYLE 12)."""
+    if not n or "The words: " not in n:
+        return n
+    for a, _, run in reversed(words_runs(n)):
+        py = pinyin(run).rstrip(" .,;")
+        if py:
+            n = f"{n[:a]}{py} {n[a:]}"
+    return n
+
+
+def given(word, note):
+    """Whether a note gives a translation's characters and, somewhere, its pinyin: the characters alone, or within a
+    longer passage ("The words: 上午参观子弹厂"), do not say how they read."""
+    _, py, zh = word
+    return core(zh) in note and _letters(py) in _letters(note)
+
+
+def words_sentence(words):
+    """What "The words:" gives: each translation's pinyin and characters, each once; its English after it where there
+    are several (STYLE 8a)."""
+    once = {}
+    for eng, py, zh in words:
+        once.setdefault(core(zh), (eng, py))
+    out = []
+    for zh, (eng, py) in once.items():
+        t = f"{py} {zh}" if py else zh
+        eng = eng.strip("\"“”'‘’ ")
+        if len(once) > 1 and eng:
+            if not (eng[0] == "*" == eng[-1]):
+                eng = '"' + eng.replace('"', "'") + '"'
+            t += f" ({eng})"
+        out.append(t)
+    return "; ".join(out)
 
 
 def store_list(v):
