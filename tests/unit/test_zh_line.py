@@ -1,4 +1,4 @@
-"""The Chinese in the calendar's lines (L4 [5232]): cjk.py, STYLE 8 to 12, on a table of the test's own; and
+"""The Chinese in the calendar's lines (L4 [5232]): cjk.py, STYLE 8 to 13, on a table of the test's own; and
 tools/works/zh_line.py, which writes the table (its STYLE 3, 4): a reader's row kept, a second run the same."""
 import os
 import sys
@@ -11,12 +11,13 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 
 TABLE = {
-    "分田单干": ("Fentian dangan", ""), "散曲": ("Sanqu", ""), "双十条": ("Shuangshi tiao", ""), "哨兵": ("Shaobing", ""),
-    "脱销": ("Tuoxiao", ""), "国务院": ("Guowuyuan", ""), "六十条": ("Liushi tiao", ""), "不夜城": ("Bu ye cheng", ""),
+    "分田单干": ("fentian dangan", ""), "散曲": ("sanqu", ""), "双十条": ("Shuangshi tiao", ""), "哨兵": ("shaobing", ""),
+    "脱销": ("tuoxiao", ""), "国务院": ("Guowuyuan", ""), "六十条": ("Liushi tiao", ""), "不夜城": ("Bu ye cheng", ""),
     "必须有破有立": ("Bixu you po you li", ""), "三面红旗": ("Sanmian hongqi", ""), "红革会": ("Hongge hui", ""),
     "中央决定进行反击战役": ("Zhongyang jueding jinxing fanji zhanyi", ""), "当前形势怀感": ("Dangqian xingshi huaigan", ""),
     "关于紧急调运粮食的几项措施的报告": ("Guanyu jinji diaoyun liangshi de ji xiang cuoshi de baogao", ""),
     "安特威": ("Anteway", "name"), "上邪": ("Shang ye", "term"), "人民日报": ("Renmin ribao", ""), "某公三哭": ("Mougong sanku", "term"),
+    "下午": ("xiawu", ""), "上午9时到12时": ("shangwu 9 shi dao 12 shi", ""), "长" * 41: ("chang", ""),
 }
 
 
@@ -35,8 +36,8 @@ LINES = [  # (the line in the data, as shown, "The words:" of the citation block
     ('his "Dangqian xingshi huaigan" 当前形势怀感 is read.', 'his "Dangqian xingshi huaigan" 当前形势怀感 is read.', ""),
     # a translation: the English alone, the rest to the citation
     ('studies the "Double Ten Points" 双十条.', 'studies the "Double Ten Points".', "Shuangshi tiao 双十条"),
-    ("the sentry 哨兵 calls.", "the sentry calls.", "Shaobing 哨兵"),
-    ("goods off sale 脱销 there.", "goods off sale there.", "Tuoxiao 脱销"),
+    ("the sentry 哨兵 calls.", "the sentry calls.", "shaobing 哨兵"),
+    ("goods off sale 脱销 there.", "goods off sale there.", "tuoxiao 脱销"),
     ("sees *City Without Night* 《不夜城》.", "sees *City Without Night*.", "Bu ye cheng 不夜城"),
     ("revises the Sixty Articles 六十条.", "revises the Sixty Articles.", "Liushi tiao 六十条"),
     ('a song, "Yinshua gongren zhi ge" 印刷工人之歌 ("Printing Workers\' Songs").', 'a song, "Printing Workers\' Songs".',
@@ -66,7 +67,7 @@ def test_line_and_citation(line, shown, words):
 
 def test_several_translations_name_their_english():
     w = cjk.walk('the "Double Ten Points" 双十条, the sentry 哨兵 and *City Without Night* 《不夜城》.')
-    assert cjk.words_sentence(w.cites) == ('Shuangshi tiao 双十条 ("Double Ten Points"); Shaobing 哨兵 ("sentry"); '
+    assert cjk.words_sentence(w.cites) == ('Shuangshi tiao 双十条 ("Double Ten Points"); shaobing 哨兵 ("sentry"); '
                                            'Bu ye cheng 不夜城 (*City Without Night*)')
 
 
@@ -103,11 +104,30 @@ def test_the_words_in_the_block():
     x = cjk.Entry(_S([(1, e)]), e).claim(set())
     assert x.tail("[[w.x]], 3. Names: Mao Zedong.") == "[[w.x]], 3. The words: Shuangshi tiao 双十条. Names: Mao Zedong."
     # joined to the note's own; not where the note, or a card's full cite, gives them
-    assert x.tail("[[w.x]], 3. The words: 下午 (IV, 94).") == "[[w.x]], 3. The words: Shuangshi tiao 双十条; 下午 (IV, 94)."
+    assert x.tail("[[w.x]], 3. The words: 下午 (IV, 94).") == "[[w.x]], 3. The words: Shuangshi tiao 双十条; xiawu 下午 (IV, 94)."
     assert x.tail("[[w.x]], 3 (Shuangshi tiao 双十条).") == "[[w.x]], 3 (Shuangshi tiao 双十条)."
     assert x.tail("[[w.x]], 3. The words: 晚讲双十条 (3).") == \
         "[[w.x]], 3. The words: Shuangshi tiao 双十条; 晚讲双十条 (3)."          # the characters alone: no pinyin
     assert x.tail("[[w.x]], 3.", frozenset({"双十条"})) == "[[w.x]], 3."
+
+
+WORDS = [  # a note, and the note as the page has it (STYLE 12)
+    ("[[w.x]], 3. The words: 下午 (IV, 94).", "[[w.x]], 3. The words: xiawu 下午 (IV, 94)."),
+    ("The words: 上午9时到12时 (1); 下午. Names: Mao Zedong 毛泽东.",
+     "The words: shangwu 9 shi dao 12 shi 上午9时到12时 (1); xiawu 下午. Names: Mao Zedong 毛泽东."),
+    ("The words: xiawu 下午 (3).", "The words: xiawu 下午 (3)."),                     # a reader's pinyin is there
+    ("The words: 夜间 (3).", "The words: 夜间 (3)."),                                 # no row: never made up
+    (f"The words: {'长' * 41} (3).", f"The words: {'长' * 41} (3)."),                 # a long quotation
+    ("The words: (下午) 双十条.", "The words: (下午) Shuangshi tiao 双十条."),
+    ("He notes 下午 there. The words: 下午.", "He notes 下午 there. The words: xiawu 下午."),
+    ("The words: 午後 (3).", "The words: 午後 (3)."),
+]
+
+
+@pytest.mark.parametrize("note, shown", WORDS)
+def test_the_notes_own_words(note, shown):
+    assert cjk.words_pinyin(note) == shown
+    assert cjk.words_pinyin(shown) == shown                         # a second pass changes nothing
 
 
 def test_the_table_is_made_once(tmp_path, monkeypatch):
@@ -129,8 +149,8 @@ def test_the_table_is_made_once(tmp_path, monkeypatch):
     path = tmp_path / cjk.TABLE
     z.write_tsv(path, z.HEAD, [("哨兵", "Shao bing", "", "a reader")], z.NOTE)
     monkeypatch.setattr(cjk, "table", cjk.table)                    # put back after z.use
-    rows = z.build_table(s, str(tmp_path), lambda k: make(k) or "X")
+    rows = z.build_table(s, str(tmp_path), lambda k, title=True: make(k) or "X")
     assert rows["哨兵"] == ("Shao bing", "", "a reader")
     assert rows["不夜城"] == ("Bu ye cheng", "", "entry") and rows["双十条"] == ("Shuangshi tiao", "", "script")
     z.write_tsv(path, z.HEAD, [(k, *r) for k, r in sorted(rows.items())], z.NOTE)
-    assert z.build_table(s, str(tmp_path), lambda k: make(k) or "X") == rows == z.read_table(path)
+    assert z.build_table(s, str(tmp_path), lambda k, title=True: make(k) or "X") == rows == z.read_table(path)

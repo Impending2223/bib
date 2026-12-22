@@ -81,10 +81,14 @@ STYLE
    take their pinyin before them: '"Bixu you po you li 必须有破有立"'. A name in characters alone does not.
 10. The table: sources/zh-line-pinyin.tsv, characters, pinyin, kind, by; written by tools/works/zh_line.py with
    tools/works/zh_pinyin.py, so that the build needs neither jieba nor pypinyin; a reader's row is never overwritten.
+   A term is in lower case and a title in sentence case, capitals for proper names only (zh_line.py, STYLE 2a).
    Characters with no row are shown without pinyin.
 11. No line is changed for its length here: those the characters take past about 100 words (C9) are listed for a
    reader (tools/works/zh_line.py), who gives the term in translation (L4 [5232]).
-12. Chinese only: a run with kana or hangul is treated as before.
+12. The note's own "The words:" (the coordinator, Dec. 22, 2026; L4): a run a reader wrote there in characters alone
+   takes its pinyin before them, from the table, the data unchanged: "The words: xiawu 下午 (IV, 94)." Not a run of
+   more than LONG_RUN characters, nor one with English words in it. Characters elsewhere in a note stay as written.
+13. Chinese only: a run with kana or hangul is treated as before.
 """
 import contextlib
 import functools
@@ -268,7 +272,7 @@ def titles(text, long=None):
     return "".join(out) + text[pos:], pairs
 
 
-# ---------------------------------------------------------------- Chinese in the line (STYLE 8-12)
+# ---------------------------------------------------------------- Chinese in the line (STYLE 8-13)
 
 FIRST_ON_PAGE = True      # a term's characters at its first on the page only (STYLE 8b); False: every time
 CITE_BODIES = False       # an organ's English name takes its pinyin and characters in the citation (STYLE 8c)
@@ -859,11 +863,11 @@ class Entry:
         same block prints not given again (`printed`: printed_by, works.py FIRST CITE); and the pinyin and characters
         of what the line gives in translation in "The words: ..." before "Names:" (STYLE 7, 8a). Nothing of the note's
         own is dropped (STYLE 4)."""
-        n = n or ""
+        n = words_pinyin(n or "")
         names = [(t, ch) for t, ch in self.names if ch not in printed]
         if names and "Names:" in n:
             n = with_names(n, dict(names))
-        own = f'{n} {self.e.get("n") or ""}'         # the note as written, its footnotes' text too
+        own = f'{n} {words_pinyin(str(self.e.get("n") or ""))}'         # the note as written, its footnotes' text too
         sent = words_sentence([w for w in self.words if not given(w, own) and not any(core(w[2]) in p for p in printed)])
         if sent:
             m = re.search(r"(?:^|(?<=[.;)] ))The words: ", n)
@@ -877,6 +881,57 @@ class Entry:
             else:
                 n = f"{n.rstrip()} The words: {sent}." if n.strip() else f"The words: {sent}."
         return n
+
+
+LONG_RUN = 40             # a longer run of "The words:" stays in characters alone (STYLE 12)
+WORDS = re.compile(r"(?:^|(?<=[.;)\]] ))The words: ")
+WORDS_END = re.compile(r"\.(?: [A-Z\[*\"“(]|\s*$)")
+
+
+def words_runs(n):
+    """The runs of characters in a note's "The words:" sentences: [(start, end, run)], what stands in parentheses
+    aside, the runs divided by the parentheses and the semicolons."""
+    out = []
+    for m in WORDS.finditer(n or ""):
+        depth, at, i = 0, m.end(), m.end()
+
+        def close(j):
+            run = n[at:j]
+            a = at + len(run) - len(run.lstrip(" ,，、。；"))
+            run = run.strip(" ,，、。；")
+            if HAS.search(run) and _script(run) == "han" and not re.search("[A-Za-z]{2}", run.replace("CC", "")):
+                out.append((a, a + len(run), run))
+        while i < len(n):
+            ch = n[i]
+            if depth == 0 and (ch in "(;" or ch == "." and WORDS_END.match(n, i)):
+                close(i)
+                at = i + 1
+                if ch == ".":
+                    break
+            depth += (ch == "(") - (ch == ")" and depth > 0)
+            if ch == ")" and depth == 0:
+                at = i + 1
+            i += 1
+        else:
+            if depth == 0:
+                close(len(n))
+    return out
+
+
+def size(run):
+    """How many characters a run has, its marks and figures aside."""
+    return len(re.findall(f"[{CH}]", run))
+
+
+def words_pinyin(n):
+    """The note with the pinyin before the characters of its own "The words:" (STYLE 12)."""
+    if not n or "The words: " not in n:
+        return n
+    for a, _, run in reversed(words_runs(n)):
+        py = pinyin(run).rstrip(" .,;") if size(run) <= LONG_RUN else ""
+        if py:
+            n = f"{n[:a]}{py} {n[a:]}"
+    return n
 
 
 def given(word, note):

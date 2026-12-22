@@ -1,4 +1,4 @@
-"""The Chinese in the calendar's lines (L4 [5232]; tools/bib/cjk.py, STYLE 8 to 12): the table of its pinyin, which the
+"""The Chinese in the calendar's lines (L4 [5232]; tools/bib/cjk.py, STYLE 8 to 13): the table of its pinyin, which the
 build reads, and the lists of what a reader has to settle.
 
     python3 tools/works/zh_line.py              the counts alone; nothing written (dry)
@@ -13,6 +13,10 @@ STYLE
 2. Which runs: those of a line the page may show or give in the citation with pinyin: a translation's, a term's, a
    quoted original's, characters standing alone (cjk.py, STYLE 8, 9); not a name's (a capitalized word in pinyin; an
    English name but for a document's or a term's, cjk.TERM; a name's reading in quotation marks; a run with the dot).
+   And those of a note's own "The words:" (cjk.py, STYLE 12), of 40 characters or fewer.
+2a. Lower case or a capital (_titled): a title, a quoted sentence, and a name the English gives with a capital (a
+   document, a campaign, an organ) take a capital at the first word; a term, and a few words from a sentence, none
+   but a proper name's ("mabang", "xiawu", "Beijing yiyuan"). Where a run is both, the title's.
 3. The pinyin, in this order: the table's own row where its `by` is not `script` (a reader's: never changed, never
    dropped); the pinyin the entries themselves give before the same characters, where a reader wrote it (`by` entry:
    '"Yinshua gongren zhi ge" 印刷工人之歌'; what the scripts made is known by notes/cjk/machine-pinyin-2026-12.tsv);
@@ -55,6 +59,7 @@ NOTE = ("# The pinyin of the Chinese in the calendar's lines (L4 [5232]; tools/b
 MACHINE = os.path.join("notes", "cjk", "machine-pinyin-2026-12.tsv")
 QUOTED = re.compile(rf"(?P<lab>[\"“][^\"“”]+[\"”]) (?P<run>{cjk.CJK_RUN})")
 PY_BEFORE = re.compile(rf"(?P<m>[\"*])(?P<py>[A-Za-zü'’ ,:;!?()—-]+)(?P=m) (?P<run>[《〈]?{cjk.CJK_RUN})")
+TITLE_END = re.compile("(?:意见|意見|简报|簡報|总结|總結|纪要|紀要|汇编|讲话|講話|协定|协议|協議|情况|情況|问题|問題|材料|彙報|汇报)$")
 PHRASE = re.compile(r"(?<![A-Za-z])(?:\"(?P<q>[^\"]+)\"|\*(?P<i>[^*]+)\*)")
 DATE = re.compile(r"^(?:Jan|Feb|Mar|Apr|May|June|July|Aug|Sept|Oct|Nov|Dec)\.? \d+[,.;]?$")
 TITLED = re.compile(r"(?:article|editorial|commentary|poem|poems|report|notice|directive|book|play|film|essay|song|letter|"
@@ -66,12 +71,20 @@ def maker():
     from zh_pinyin import pinyin
     cache = {}
 
-    def make(k):
-        if k not in cache:
-            zh = re.sub("['‘]([^'‘’]*)['’]", "“\\1”", k)      # inner quotation marks as zh_pinyin reads them
-            cache[k] = re.sub(" +", " ", pinyin(zh).replace("〇", "ling"))
-        return cache[k]
+    def make(k, title=True):
+        if (k, title) not in cache:
+            zh = re.sub("['‘]([^'‘’]*)['’]", "“\\1”", re.sub(" *(?:…|[.]{3}) *", "…", re.sub(r"(?<=\d) +(?=[㐀-鿿])|(?<=[㐀-鿿]) +(?=\d)", "", k)))      # inner quotation marks as zh_pinyin reads them
+            zh = re.sub("(?<=[:：,，;；。、]) +", "", zh)
+            cache[k, title] = re.sub(" +", " ", pinyin(zh, title).replace("〇", "ling"))
+        return cache[k, title]
     return make
+
+
+def entries(series):
+    for lst in series.lists.values():
+        if lst.kind == "calendar":
+            for _, e in lst.entries():
+                yield e
 
 
 def lines(series):
@@ -98,28 +111,53 @@ def use(rows):
     cjk.walk.cache_clear()
 
 
-def wanted(series, make):
-    """The runs that need pinyin (STYLE 2). make: a run's pinyin, to tell a reading or a name from English."""
-    out = set()
+def _sentence(k):
+    return cjk.size(k) >= 8 or bool(re.search("[，。！？；：]", k))
 
-    def add(run):
+
+def _titled(k, label, before=""):
+    """Whether a translation's pinyin takes a capital (STYLE 2a), by its label in the line and the words before it."""
+    if cjk.size(k) >= 6 and re.match("关于|關於|对于|對於", k):
+        return True
+    inner = label.strip("*\"“”'‘’")
+    if label[:1] == "*":
+        return inner[:1].isupper()
+    if label[:1] in "\"“'‘":
+        return inner[:1].isupper() and (cjk.size(k) > 4 or bool(cjk.BODY.search(k)) or k.endswith(("条", "條"))
+                                        or bool(TITLED.search(before)))
+    if inner[:1].isupper():
+        return True
+    return cjk.size(k) >= 8 and bool(cjk.TERM.search(k) or TITLE_END.search(k))
+
+
+def wanted(series, make):
+    """{a run that needs pinyin: True, it takes a capital; "term"; or False, words from a sentence} (STYLE 2, 2a). make: a run's pinyin, to tell a reading
+    or a name from English."""
+    out = {}
+
+    def add(run, title):
         k = cjk.core(run)
         if cjk._script(k) == "han" and "·" not in k and re.search(r"[㐀-鿿]", k):
-            out.add(k)
+            was = out.get(k, False)
+            out[k] = True if True in (was, title) else was or title
+    for e in entries(series):
+        for _, _, run in cjk.words_runs(str(e.get("n") or "")):
+            if cjk.size(run) <= cjk.LONG_RUN:
+                add(run, _sentence(run))
     for e, c in lines(series):
         if not cjk.HAS.search(c):
             continue
         long = []
         rest, _ = cjk.titles(c, long)
         for _, orig in cjk._quotes(rest)[1]:
-            add(orig)
+            add(orig, _sentence(orig))
         for m in QUOTED.finditer(c):                     # split() keeps a reading of 2a in the line, with no pair
             lab, run = m.group("lab"), m.group("run")
-            if "·" not in run and (cjk._english(lab) or not cjk._like(lab, make(cjk.core(run)))):
-                add(run)
+            if "·" not in run and (cjk._english(lab) or not cjk._like(lab, make(cjk.core(run), True))):
+                add(run, _titled(cjk.core(run), lab, c[:m.start()]) or "term")
         w = cjk.walk(c)
         for run, _ in cjk.alone(w.line):
-            add(run)
+            add(run, run[0] in "《〈" or _sentence(run) or "term")
         for lab, run in w.pairs[len(long):]:             # the titles of 2c have their pinyin in the line
             inner = lab.strip("*\"“”'‘’")
             if lab[0] == "*":
@@ -130,7 +168,7 @@ def wanted(series, make):
                 ok = cjk._english(lab) and (cjk.TERM.search(run) or cjk.CITE_BODIES and cjk.BODY.search(run))
             if ok:
                 for r in re.split(", ", run):
-                    add(r)
+                    add(r, r[0] in "《〈" or _titled(cjk.core(r), lab, c[:max(0, c.find(lab))]) or "term")
     return out
 
 
@@ -162,8 +200,8 @@ def build_table(series, root, make):
     use(keep)
     given = readers_pinyin(series, root)
     out = {}
-    for k in wanted(series, make):
-        mine = make(k)
+    for k, title in wanted(series, make).items():
+        mine = make(k, title)
         best = next((py for py, _ in sorted(given.get(k, {}).items(), key=lambda x: (-x[1], x[0]))
                      if cjk._letters(py) == cjk._letters(mine) or len(k) > 3 and cjk._like(py, mine)
                      and abs(len(cjk._letters(py)) - len(cjk._letters(mine))) <= 3), None)
@@ -221,6 +259,21 @@ def differ(rows, make):
 def lists(series):
     """(the unsure, the long lines, the counts), as the page would show the lines (STYLE 5)."""
     unsure, long, n = {}, [], collections.Counter()
+    for e in entries(series):
+        note = str(e.get("n") or "")
+        runs = [r for _, _, r in cjk.words_runs(note)]
+        few = [r for r in runs if cjk.size(r) <= cjk.LONG_RUN]
+        n["entries whose \"The words:\" takes pinyin"] += bool(few)
+        n["runs of characters there given pinyin"] += len(few)
+        n["runs there over 40 characters, left"] += len(runs) - len(few)
+        rest = note.split("Names:")[0]
+        for a, b, _ in reversed(cjk.words_runs(rest)):
+            rest = rest[:a] + rest[b:]
+        els = [m for m in cjk.RUNS.finditer(rest)]
+        n["entries with characters elsewhere in the note, left as written"] += bool(els)
+        n["runs of characters there"] += len(els)
+        n["of them without pinyin or other Latin words just before"] += sum(
+            1 for m in els if not re.search(r"[A-Za-zÀ-ỹ][\"*'”’)]*,? [\"“(]?$", rest[:m.start()]))
     for e, c in lines(series):
         if not cjk.HAS.search(c):
             continue

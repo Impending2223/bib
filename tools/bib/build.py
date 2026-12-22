@@ -333,7 +333,7 @@ def entry_html(series, lst, sec, e, text_html, extra_attrs="", extra_spans="", r
     printed = frozenset()               # the characters the block's full cites print (cjk.py, STYLE 3)
     if fns:                             # the footnotes, then the note's other sentences (footnotes.py, STYLE 1, 5)
         from . import cjk, works, footnotes
-        bare = year_qualified(series, footnotes.SEP.join(fns[1]), year)    # the note's own characters as written
+        bare = year_qualified(series, footnotes.SEP.join(map(cjk.words_pinyin, fns[1])), year)    # (cjk.py, STYLE 12)
         if lst.kind == "calendar":      # a Chinese paper's item or the paper cited again: the short form (zhcite.py)
             from . import zhcite
             bare = zhcite.page_form(series, e, bare, zh_done)
