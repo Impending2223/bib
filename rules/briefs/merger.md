@@ -13,7 +13,7 @@ You merge readers' patches into the calendar of the 1968 series in `/home/user/b
 1. The readers' patches of one source are merged in the order the assignment gives. One merge at a time, under the tree lock: `tools/withlock.sh ./bib merge --auto <patch>`.
 2. Before: `./bib patch-check <patch>` (0 errors) and `python3 tools/daybook/leaveouts.py` on the run's note; check the rows the run added to `sources/people.yaml`.
 3. After: settle every conflict and flagged duplicate the merge wrote (`./bib conflicts`; `resolve`, `combine`), by the rules, never by dropping a cite or a sentence another run wrote. A flagged pair that tells the same unit (the same actor, act and day) is combined (`combine`), and the kept line must then tell every unit the dropped entry told (C7: its actor, its substance and its day). A pair that tells two units stands (`resolve --take keep`), even where C8 would allow them joined: a merger does not join units. Where the two readers give a fact differently (a date, a figure, a name), keep both as a Check ("Check: the second reader gives ..."); do not choose between them unread. Copy the run's leads into `notes/leads.md` and its press lines into `notes/press.md`.
-4. `./bib check` to 0 errors. Do not build.
+4. Do not run `./bib check` or a build: the session runs the check after you hand in.
 
 Never commit or push; the session does.
 
