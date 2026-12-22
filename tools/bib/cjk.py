@@ -28,6 +28,12 @@ STYLE
    wrote them ("*Abudule Aini Yibulaxin* 阿卜杜勒·埃尼·易卜拉欣"), it is shown in roman in quotation marks with its
    characters (the data is not changed). A transliterated name with no dot in its characters cannot be told from
    an italic title (*Hongqi* 红旗) by rule: it is quoted in the data (STYLE 2a).
+2c. A title in its long form, '"Kailu" 开路 ("Opening the Road")' (L7; in the calendar's lines since Dec. 22, 2026), is
+   taken before any other rule. The line shows its English alone, in its quotation marks ('"Opening the Road"'), as it
+   showed a title before the lines took the long form: L7's three parts are for a citation. Where the parenthesis
+   holds more than the English ('("A certain gentleman weeps three times": Khrushchev ...)'), the pinyin and the
+   parenthesis stay and the characters go, whatever marks they hold. It is a title, not a name of STYLE 2a or an
+   original of STYLE 7.
 3. A dropped run's characters are not collected (no "Characters:" sentence: the owner, above); a person's in the
    note's "Names:" sentence are given after his name at their first appearance on the page (a calendar half, as
    tools/bib/works.py FIRST CITE counts pages; the entries in the page's order, a day's as the day lays them out:
@@ -207,6 +213,28 @@ Q_BEFORE = re.compile(rf" \([\"“](?P<orig>{_ORIG})[\"”]\)")
 NOT_EN = re.compile(r"^(?:so printed|sic|as printed|the (?:nianpu|book|diary|editors?)|in the |p\. |\d)", re.I)
 
 
+TITLE = re.compile(rf"(?P<py>\"(?![{CH}])[^\"]+\") (?P<zh>(?=[^A-Za-z]*[{CH}])(?:[^\"()A-Za-z]|\"[^\"A-Za-z]*\"|\([^()A-Za-z]*\))+)"
+                   rf"(?= \(\"(?=[^\"]*[A-Za-z]))")
+
+
+ENGLISH = re.compile(r" \((\"[^\"]*[A-Za-z][^\"]*\")\)")
+
+
+def titles(text):
+    """(the text with each title in the long form given as the line shows it, [(what is shown, the characters)])
+    (STYLE 2c)."""
+    out, pairs, pos = [], [], 0
+    for m in TITLE.finditer(text):
+        if m.start() < pos:
+            continue
+        en = ENGLISH.match(text, m.end())
+        shown = en.group(1) if en else m.group("py")
+        out += [text[pos:m.start()], shown]
+        pairs.append((shown, m.group("zh")))
+        pos = en.end() if en else m.end()
+    return "".join(out) + text[pos:], pairs
+
+
 def quotes(text):
     """(the line with each quoted original that has its English beside it out, the English in its quotation marks;
     [the originals, as written]) (STYLE 7)."""
@@ -238,9 +266,10 @@ def split(text):
     (quotes, STYLE 7)."""
     if not text or not HAS.search(text):
         return text, []
+    text, named = titles(text)
     text = quotes(text)[0]
     if not HAS.search(text):
-        return text, []
+        return text, named
     out, pairs, pos = [], [], 0
     for m in LINE.finditer(text):
         if m.start() < pos:
@@ -303,7 +332,7 @@ def split(text):
             run, pos = f"{run} ({s2.group(1)})", s2.end()
         pairs.append((lab, run))
     out.append(text[pos:])
-    return "".join(out), pairs
+    return "".join(out), named + pairs
 
 
 def drop(text):

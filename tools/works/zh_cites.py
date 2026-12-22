@@ -9,7 +9,8 @@ the pinyin is made from the characters by script.
     --root DIR                                      another checkout, or a copy
 
 Needs pypinyin (requirements-dev.txt) and jieba 0.42.1 (word division; `pip install jieba==0.42.1`, or an unpacked
-copy on PYTHONPATH); zhconv 1.4.3, if installed, lets jieba divide traditional characters as well. Scope: every entry's `n` and every gloss's text in lists/<key>/*.yaml; never `c`.
+copy on PYTHONPATH); zhconv 1.4.3, if installed, lets jieba divide traditional characters as well. Scope: every
+entry's `n` and every gloss's text in lists/<key>/*.yaml, and the titles in the calendar's lines (STYLE 10).
 
 STYLE
 1. A citation is found by its paper (zhcite.PAPERS: the *Renmin ribao*, the *Cankao xiaoxi*), named or by its card:
@@ -20,12 +21,16 @@ STYLE
    without "at" or "p.": '[[w.renmin-ribao]], [Jan. 7, 1960, 1](url)'. A paper named with no date after it (the
    "*Renmin ribao* editorial") is left alone. A citation of the paper with no item before it is listed for a reader
    (the item's title, STYLE 5).
+   a. The *Hongqi* and the *Guangming ribao* too, since Dec. 22, 2026: '*Hongqi* 1966, no. 14 (Nov. 1, 1966), 1–3',
+      '*Hongqi* no. 14, Nov. 1, 1966' become '[[w.hongqi]], no. 14 (Nov. 1, 1966), 1–3'; with the year alone, 'no. 24
+      (1960)' (zhcite.py, STYLE 7). `--write` adds the *Guangming ribao*'s card and the *Hongqi*'s English and short
+      form, once (`cards`).
 2. The item before it, read back from the paper, in any of the forms the readers wrote:
        "English" 《字》,              "字" ("English"),            "English" (字),
        "pinyin" 〈字〉 ("English"),    "字,"                        and an author or byline before any of them;
    its characters are the 字 (the outer 《》 or 〈〉 dropped; marks inside a headline kept as written), its English
-   the reader's, its pinyin made afresh from the characters (STYLE 4), the pinyin a reader wrote set aside so that
-   every title is divided the same way. Written: '"pinyin" 字 ("English"), '. English inside a title's quotation
+   the reader's, its pinyin the reader's where a reader wrote one (most of its letters those of the script's), else made
+   from the characters (STYLE 4). Written: '"pinyin" 字 ("English"), '. English inside a title's quotation
    marks loses its own double marks for single ones ("The 'Cyprus Question' Conference Opens"), as American usage
    nests them; English in parentheses that is not one quoted title ("A Successful On-the-Spot Conference,"
    editorial) is kept as it stands.
@@ -35,16 +40,8 @@ STYLE
    roman keeps the reader's form (the author's preferred form, else pinyin). A collective byline: "*Renmin ribao*
    observer 观察家" becomes "Guanchajia 观察家 [Observer]" (BYLINES: the English the tree gives; one with none
    goes to the list for a reader).
-4. Pinyin by script: the words divided by jieba's dictionary (GB/T 16159's word division as near as a dictionary
-   comes: "Wujiang zuida de xiantan datong"), each word's syllables from pypinyin, joined, an apostrophe before a
-   syllable that opens with a, o or e inside a word ("Xi'an"), ü written ü, no tones (works.py STYLE 10); a word of
-   four or more characters divided again into the dictionary's words ("gangtie gongren", not "gangtiegongren"). The
-   first word capitalized, and a word jieba tags a place or a body (ns, nrt, nt); a person (the register's
-   characters, sources/people.yaml, or a word jieba tags a name) of two or three characters whose first is a common
-   surname written surname apart ("Mao Zedong"). Marks: 「」
-   『』 《》 “” become single quotation marks, ，、 a comma, ：a colon, ；a semicolon, ！？ themselves, （） round
-   brackets, the name dot a space, a dash an em dash, the space between a headline's parts a semicolon. Provisional
-   (L2): a reader may better it.
+4. Pinyin by script: tools/works/zh_pinyin.py, its STYLE. Provisional (L2): a reader may better it, and what a
+   reader wrote is never remade.
 5. What the script cannot do goes to notes/cjk/zh-cites-for-reader.tsv, a row each (entry, field, what is wanting,
    the citation): an item with no English (the reader translates; nothing is translated by eye here), an item with
    English and no characters, an author in roman with no characters, a byline with no English, an item the parser
@@ -59,10 +56,24 @@ STYLE
    translation from the short form and the heading.
 8. Any other Chinese title in a note glossed the old way, the characters in 《》 or 〈〉 after a quoted title, a
    document's or a book's ('"Notice on ..." 《中共中央关于...的通知》'), is written as the items are (STYLE 2):
-   '"pinyin" 字 ("English")', the reader's pinyin set aside where it is one (most of its letters those of the
-   script's pinyin). Marks a headline holds inside, and 《》 standing in prose alone ("the book 《毛选》"), are kept.
+   '"pinyin" 字 ("English")', the reader's pinyin kept where it is one. Marks a headline holds inside, and 《》 standing in prose alone ("the book 《毛选》"), are kept.
    A title with brackets of its own inside a parenthetical is listed for a hand: a third level of brackets hides
-   the pinpoint after it from the notes' parser (cal.1961-06-15.china-leadership-2).
+   the pinpoint after it from the notes' parser (cal.1961-06-15.china-leadership-2). So is one whose quoted words
+   are not the title's English: they hold characters, or give a part of the title alone ("five winds"), or the
+   closing mark is followed by more characters.
+9. The script's own pinyin is told from a reader's by a ledger, notes/cjk/machine-pinyin-2026-12.tsv: the characters
+   and the pinyin of each title the script made. When the rule is mended (zh_pinyin.py and its lists), the next run
+   makes those again and renews the ledger; a pair not in the ledger is a reader's and is left. The ledger's first
+   rows, 847, are the titles of the run of Dec. 17, 2026: the pinyin in the tree on Dec. 22 that equalled the old
+   rule's output for its characters and that stood in no reader's patch in inbox/.
+10. The calendar's lines (`c`): a title in 《》 or 〈〉 after a quoted title takes the form of STYLE 8. Nothing else in a
+   line is touched. The cuts' marks stay with their words; the claim map's hash of the line (`src`, `c`) is renewed
+   with it; a line whose units would change in number is listed, not changed.
+11. The Xinhua credit goes from *Renmin ribao* items (zhcite.py, STYLE 8). Its dateline's place becomes the entry's
+   `place` where the entry has none, is not tagged ok:fields-place, and its line names no place of its own
+   (place_of); else the entry is listed. The dateline goes to the dating record (DATING), unless a dating record has
+   the entry's dateline's day already. What the parser does not read whole goes, unchanged, to
+   notes/cjk/xinhua-credits-unsure.tsv (`--unsure` writes that list alone).
 """
 import argparse
 import collections
@@ -78,185 +89,21 @@ REPO = os.path.abspath(os.path.join(HERE, "..", ".."))
 sys.path.insert(0, os.path.join(REPO, "tools"))
 sys.path.insert(0, HERE)
 
-from bib import zhcite  # noqa: E402
+from bib import claims, cuts, zhcite  # noqa: E402
 from newspaper_cites import emit, values  # noqa: E402
+from zh_pinyin import COMPOUND, HAN, SURNAMES, person, pinyin  # noqa: E402
 
 CJK_CH = zhcite.CJK_CH
 CJK = zhcite.CJK
-HAN = re.compile(f"[{CJK_CH}]")
 
 # Collective bylines and their English, as the tree gives them (notes/guide/reading.md, "Citation forms").
 BYLINES = {
     "观察家": "Observer", "評論員": "Commentator", "评论员": "Commentator",
     "人民日报编辑部": "Editorial Department of the People's Daily",
 }
-SURNAMES = set("王李张刘陈杨黄赵吴周徐孙马朱胡郭何高林罗郑梁谢宋唐许韩冯邓曹彭曾肖田董袁潘于蒋蔡余杜叶程苏魏吕丁任沈姚卢姜崔钟谭陆汪范金石廖贾夏韦付方白邹孟熊秦邱江尹薛闫段雷侯龙史陶黎贺顾毛郝龚邵万钱严覃武戴莫孔向汤"
-               "張劉陳楊黃趙吳孫馬羅鄭謝韓馮鄧蕭葉蘇呂盧鍾譚陸閻賀顧龔萬錢嚴湯康聂聶粟乔喬廖荣榮伍柯柳"
-               "焦包左文庞樊兰殷施翟安颜倪牛温芦季俞章鲁葛申尤毕丛邢岳齐梅庄辛管祝涂谷祁时舒耿牟卜詹关苗凌费纪靳盛童"
-               "甄项曲成游阳裴席卫查屈鲍位霍翁隋甘景薄单司柏宁阮桂闵解强柴华车冉房边胥饶虞巩聂黎鄢易蒙应宫杭洪")
-COMPOUND = {"欧阳", "司马", "诸葛", "上官", "东方", "皇甫", "司徒", "夏侯", "令狐", "端木", "歐陽", "司馬", "諸葛", "東方"}
-
-_jieba = None
-
-
-def _seg():
-    global _jieba
-    if _jieba is None:
-        import logging
-        import warnings
-        warnings.filterwarnings("ignore", category=SyntaxWarning)
-        import jieba
-        import jieba.posseg
-        jieba.setLogLevel(logging.ERROR)
-        _jieba = jieba.posseg
-        path = os.path.join(REPO, "sources", "people.yaml")      # the register's persons, known as names
-        try:
-            reg = yaml.safe_load(open(path, encoding="utf-8")) or {}
-        except OSError:
-            reg = {}
-        for row in reg.values():
-            ch = str((row or {}).get("chars") or "") if isinstance(row, dict) else ""
-            if re.fullmatch(f"[{CJK_CH}]{{2,4}}", ch):
-                NAMES.add(ch)
-                jieba.add_word(ch, tag="nr")
-    return _jieba
-
-
-NAMES = set()
-
-
-def _simplified(t):
-    """Traditional characters read as simplified, for the word division alone (zhconv 1.4.3, where installed; the
-    pinyin is the same): jieba's dictionary is simplified. Where the conversion changes the length, as written."""
-    try:
-        import zhconv
-    except ImportError:
-        return t
-    s = zhconv.convert(t, "zh-hans")
-    return s if len(s) == len(t) else t
-
-
-def _is_person(w):
-    return 2 <= len(w) <= 3 and (w[0] in SURNAMES or w[:2] in COMPOUND) or len(w) == 4 and w[:2] in COMPOUND
-
-
-def _syllables(word):
-    from pypinyin import lazy_pinyin
-    return lazy_pinyin(word, v_to_u=True, errors=lambda x: list(x))
-
-
-def _join(sylls):
-    out = ""
-    for s in sylls:
-        if out and s[:1] in "aoeāáǎàōóǒòēéěè" and HAN.search(s) is None and out[-1].isalpha():
-            out += "'"
-        out += s
-    return out
-
-
-def person(zh):
-    """A Chinese personal name in pinyin: surname apart, given name joined ("Mao Zedong", "Ouyang Hai")."""
-    zh = zh.strip()
-    k = 2 if zh[:2] in COMPOUND else 1
-    sur, given = _join(_syllables(zh[:k])), _join(_syllables(zh[k:]))
-    return (sur.capitalize() + (" " + given.capitalize() if given else "")).strip()
-
-
-MARKS = {"「": "'", "」": "'", "『": "'", "』": "'", "《": "'", "》": "'", "〈": "'", "〉": "'", "“": "'", "”": "'",
-         "‘": "'", "’": "'", "，": ",", "、": ",", "：": ":", "；": ";", "！": "!", "？": "?", "（": "(", "）": ")",
-         "·": " ", "・": " ", "%": "%", "─": "—", "—": "—", "——": "—", "。": ".", "…": "…"}
-
-
-FULLWIDTH = {chr(0xFF10 + i): str(i) for i in range(10)} | {"％": "%", "Ａ": "A", "Ｂ": "B", "Ｃ": "C"}
-
-
-def split_long(word):
-    """A word of four or more characters divided into dictionary words of two or more, the fewest (STYLE 4):
-    钢铁工人 into 钢铁 工人, 毛泽东思想 into 毛泽东 思想; kept whole where no such division is found."""
-    if len(word) < 4:
-        return [word]
-    freq = _seg().dt.tokenizer.FREQ
-    best = {0: (0, 0.0, [])}
-    for i in range(len(word)):
-        if i not in best:
-            continue
-        n, f, parts = best[i]
-        for j in range(i + 2, len(word) + 1):
-            w = word[i:j]
-            if (i, j) == (0, len(word)) or not freq.get(w):
-                continue
-            cand = (n + 1, f + __import__("math").log(freq[w]), parts + [w])
-            if j not in best or (cand[0], -cand[1]) < (best[j][0], -best[j][1]):
-                best[j] = cand
-    if len(word) not in best:
-        return [word]
-    return [x for part in best[len(word)][2] for x in split_long(part)]
-
-
-def pinyin(zh):
-    """A title in pinyin (STYLE 4)."""
-    text = "".join(FULLWIDTH.get(ch, ch) for ch in zh.strip())
-    text = re.sub(r"(?<=\d) (?=[\d%])", "", text)
-    parts = re.split(r"[\u3000 ]+", text)
-    tags = _seg().dt.word_tag_tab
-    out = []
-    for pi, part in enumerate(parts):
-        toks = []
-        for w in _seg().cut(_simplified(part)):
-            word, flag = w.word, w.flag
-            if word in MARKS or all(ch in MARKS for ch in word):
-                toks.append(("mark", "".join(MARKS.get(ch, ch) for ch in word)))
-                continue
-            if not HAN.search(word):
-                toks.append(("word", word))
-                continue
-            if word in NAMES or flag in ("nr", "nrfg") and _is_person(word) or flag in ("t", "nz") and len(word) == 3 \
-                    and _is_person(word):
-                toks.append(("word", person(word) if _is_person(word) else _join(_syllables(word)).capitalize()))
-                continue
-            subs = [word] if flag in ("nrt", "nrfg") or flag == "nr" and len(word) <= 3 else split_long(word)
-            for sw in subs:
-                f2 = flag if len(subs) == 1 else tags.get(sw, "")
-                if sw in NAMES or f2 == "nr" and _is_person(sw):
-                    toks.append(("word", person(sw) if _is_person(sw) else _join(_syllables(sw)).capitalize()))
-                    continue
-                py = _join(_syllables(sw))
-                if f2 in ("ns", "nrt", "nt") or (len(subs) > 1 and flag in ("ns", "nt")):
-                    py = py[:1].upper() + py[1:]
-                toks.append(("word", py))
-        s = ""
-        quote_open = False
-        for kind, t in toks:
-            if kind == "mark":
-                if t == "'":
-                    if quote_open:
-                        s = s.rstrip() + "'"
-                    else:
-                        s += (" " if s and not s.endswith(("(", " ")) else "") + "'"
-                    quote_open = not quote_open
-                elif t in ",:;!?.)…%":
-                    s = s.rstrip() + t
-                elif t == "(":
-                    s += (" " if s and not s.endswith(" ") else "") + "("
-                elif t == "—":
-                    s = s.rstrip() + "—"
-                else:
-                    s += t
-            else:
-                if s and not s.endswith((" ", "(", "—")) and not (s.endswith("'") and quote_open):
-                    s += " "
-                s += t
-        out.append(s.strip())
-    s = "; ".join(x for x in out if x)
-    s = re.sub(r"\s+", " ", s)
-    s = re.sub(r"—+", "—", s)
-    for i, ch in enumerate(s):                 # the first letter capitalized
-        if ch.isalpha():
-            s = s[:i] + ch.upper() + s[i + 1:]
-            break
-    return s
-
-
+MADE = os.path.join("notes", "cjk", "machine-pinyin-2026-12.tsv")                  # STYLE 9
+UNSURE = os.path.join("notes", "cjk", "xinhua-credits-unsure.tsv")                 # STYLE 11
+DATING = os.path.join("notes", "nyt", "dating-2026-12-22-xinhua-credits.tsv")      # STYLE 11
 # --- reading a note ------------------------------------------------------------------------------------------------
 
 PNAME = r"(?P<paper>" + zhcite.PNAMES + r")"
@@ -266,9 +113,9 @@ END = r"(?=[.;:)]|,? and |, |\s\(|\s|$)"
 # the paper and its citation, old or new
 CITE = re.compile(
     r"(?:(?P<the>the )?(?P<open>\[)?\*" + PNAME + r"\*(?: 《?(?P<pz>" + PZS + r")》?)?"
-    r"(?: \(\*(?:People's Daily|Reference News)\*\))?"
+    r"(?: \(\*(?:People's Daily|Reference News|Red Flag|Guangming Daily)\*\))?"
     r"|" + zhcite.CARD_RE + ")"
-    r"(?:,? (?P<lopen>\[)?(?P<date>" + zhcite.DATE + r")(?:, (?P<pin_in>" + zhcite.PIN + r"))?)"
+    r"(?:,? (?P<lopen>\[)?(?P<date>" + zhcite.WHEN + r")(?:, (?P<pin_in>" + zhcite.PIN + r"))?)"
     r"(?:(?(open)\]\((?P<url>[^)\s]+)\)|(?(lopen)\]\((?P<url2>[^)\s]+)\))))"
     r"(?:(?:,? " + PIN + ")" + END + ")?")
 
@@ -311,6 +158,14 @@ def _is_zh(t):
     han = len(HAN.findall(t))
     lat = len(re.findall(r"[A-Za-z]", t))
     return han > 0 and han >= lat
+
+
+MADE_NOW = set()                   # (characters, pinyin) the script has made since it was last cleared (STYLE 9)
+
+
+def _made(zh, py):
+    MADE_NOW.add((zh, _nest(py)))
+    return py
 
 
 def _nest(t):
@@ -383,7 +238,7 @@ def author_text(au, want):
 
 class Item:
     def __init__(self):
-        self.zh = self.tr = self.tr_raw = None
+        self.zh = self.tr = self.tr_raw = self.py = None
         self.author = ""
         self.want = []
 
@@ -437,7 +292,8 @@ def _title(t):
         it.zh = inner
     elif it.tr is None and it.tr_raw is None:
         it.tr = inner                                       # the English, or a pinyin title (item_text tells)
-    # else: a pinyin title a reader wrote before 〈字〉 ("English"): set aside (STYLE 2)
+    else:
+        it.py = inner                                       # a pinyin title before 〈字〉 ("English"), a reader's
     if it.zh is None and it.tr is None and it.tr_raw is None:
         return None
     return q0, it
@@ -490,8 +346,12 @@ def item_text(it):
         return None
     zh = it.zh.strip()
     py = pinyin(zh)
-    if it.tr is not None and re.sub(r"[^a-z]", "", it.tr.lower()) == re.sub(r"[^a-z]", "", py.lower()):
-        it.tr = None                       # a pinyin title the reader gave as its English: no English
+    if it.tr is not None and _like(it.tr, py):
+        it.py, it.tr = it.tr, None         # a pinyin title the reader gave in the English's place: no English
+    if it.py is not None and _like(it.py, py):
+        py = it.py.rstrip(",")             # the reader's pinyin, kept (STYLE 2)
+    else:
+        _made(zh, py)
     out += f'"{_nest(py)}" {zh}'
     if it.tr is not None:
         out += f' ("{_nest(it.tr.rstrip(","))}")'
@@ -519,6 +379,7 @@ def paper_text(m):
 def transform(v):
     """(the text rewritten, [(kind, detail)], [wants]) (STYLE 1-3)."""
     log, wants = [], []
+    v = zhcite.HQ_CITE.sub(zhcite.hongqi, zhcite.GM_CITE.sub("*Guangming ribao*, ", v))      # STYLE 1a
     out, k = [], 0
     for m in CITE.finditer(v):
         if m.start() < k:
@@ -579,9 +440,28 @@ def _close(s, i):
 
 
 def _like(a, b):
+    """True where `a` is the pinyin `b`, or nearly: not where it has a word no pinyin has ("On Hai Rui")."""
+    if re.search(r"\b(?:on|to|the|of|and|in|for|at|with)\b", a.lower()):
+        return False
     import difflib
     f = lambda t: re.sub(r"[^a-z]", "", t.lower().replace("ü", "u").replace("v", "u"))
     return difflib.SequenceMatcher(None, f(a), f(b)).ratio() >= 0.8
+
+
+def _letters(t):
+    return re.sub(r"[^a-z]", "", t.lower().replace("ü", "u").replace("v", "u"))
+
+
+def _not_the_title(tr, zh, after):
+    """Why the words quoted before a title in 《》 are not its English, or None."""
+    n = len(HAN.findall(zh))
+    if HAN.match(after):
+        return "the title in 《》 is part of a longer quotation in characters: by hand"
+    if HAN.search(tr):
+        return "characters inside the English of a title in 《》: by hand"
+    if tr[:1].islower() and len(re.findall(r"[\w']+", tr)) < 0.38 * n:
+        return "the words before a title in 《》 give only a part of it: by hand"
+    return None
 
 
 def titles(v):
@@ -601,15 +481,29 @@ def titles(v):
         q, zh = v[q0 + 1:m.start()], v[b0 + 1:b1]
         if _is_zh(q) or not HAN.search(zh):
             continue
+        run = re.match(r"[^\"()\[\]]*", v[b0:]).group(0)
+        if HAN.match(v[b1 + 1:b1 + 2]) and _like(q, pinyin(run)):
+            continue                                          # in the form already: the title opens with a title
         end = b1 + 1
+        more = re.match(f"（[{CJK_CH}]+）", v[end:])            # 《...的决定》（草案）: the draft's mark is the title's
+        if more:
+            zh, end = zh + more.group(0), end + more.end()
         tr = None
         py = pinyin(zh)
         pm = re.match(r' \("(?P<e>[^"]*(?:"[^"]*"[^"]*)*)"\)', v[end:])
-        if _like(q, py):                                      # the reader's pinyin: set aside
+        if _like(q, py):                                      # the reader's pinyin: kept
+            py = q.rstrip(",")
             if pm:
                 tr, end = pm.group("e"), end + pm.end()
+        elif not pm and len(_letters(q)) > 7 and _letters(q) in _letters(py):
+            _made(zh, py)                                     # a part of the title in pinyin: no English
         else:
             tr = q
+            why = _not_the_title(tr, zh, v[end:end + 1])
+            if why:
+                wants.append((why, v[q0:end + 12]))
+                continue
+            _made(zh, py)
         new = f'"{_nest(py)}" {zh}' + (f' ("{_nest(tr.rstrip(","))}")' if tr else "")
         if v[:q0].count("(") > v[:q0].count(")") and "(" in (py + (tr or "")):
             wants.append(("a title in 《》 inside a parenthetical, with brackets of its own: by hand", v[q0:end]))
@@ -624,8 +518,335 @@ def titles(v):
     return "".join(out), wants, n
 
 
+# --- the pinyin the script made (STYLE 9) --------------------------------------------------------------------------
+
+def load_made(root):
+    """{(characters, pinyin)}: each title's pinyin the script wrote, from the ledger."""
+    try:
+        with open(os.path.join(root, MADE), encoding="utf-8") as fh:
+            return {tuple(ln.rstrip("\n").split("\t")[:2]) for ln in fh if not ln.startswith(("#", "characters\t"))}
+    except OSError:
+        return set()
+
+
+def write_made(root, pairs):
+    path = os.path.join(root, MADE)
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8") as fh:
+        fh.write("# The pinyin tools/works/zh_cites.py made for a title from its characters (its STYLE 9), so that a later run can\n"
+                 "# mend it, and never a reader's. Written by the script; do not edit.\ncharacters\tpinyin\n")
+        for zh, py in sorted(pairs):
+            fh.write(f"{zh}\t{py}\n")
+
+
+PAIR = re.compile(r'"(?P<py>[^"\n]+)" (?=(?P<zh>[^"()\[\]\n]*[' + CJK_CH + r"]))")
+
+
+def repin(v, by):
+    """(the text with the script's own pinyin made afresh, [(characters, was, is)]). `by`: {pinyin: [characters]}."""
+    done = []
+
+    def one(m):
+        rest = v[m.end():]
+        for zh in by.get(m.group("py"), ()):
+            if rest.startswith(zh) and not HAN.match(rest[len(zh):len(zh) + 1]):
+                new = _nest(pinyin(zh))
+                if new != m.group("py"):
+                    done.append((zh, m.group("py"), new))
+                    return f'"{new}" '
+        return m.group(0)
+    return PAIR.sub(one, v), done
+
+
+# --- the credits (STYLE 11) ----------------------------------------------------------------------------------------
+
+_MONTHS = "Jan. Feb. Mar. Apr. May June July Aug. Sept. Oct. Nov. Dec.".split()
+
+
+def dateline_day(day, text):
+    """The dateline's day as the dating record writes it ("Sept. 7"), a bare number read against the paper's day."""
+    if day is None or isinstance(day, str):
+        return day or ""
+    m = re.search(r"\[\[w\.renmin-ribao\]\], \[?(?P<m>" + zhcite.MON + r") (?P<d>\d+), \d{4}", text)
+    k = _MONTHS.index(m.group("m"))
+    return f"{_MONTHS[k if day <= int(m.group('d')) else k - 1]} {day}"
+
+
+def uncredit(v):
+    """(the note without its Xinhua credits, the credits: zhcite.credits)."""
+    found = zhcite.credits(v)
+    for a, b, new, *_ in reversed(found):
+        v = v[:a] + new + v[b:]
+    return v, found
+
+
+def gazetteer(root):
+    """{name: key} of the places whose name one place has."""
+    out = collections.defaultdict(set)
+    for r in yaml.load(open(os.path.join(root, "sources", "places.yaml"), encoding="utf-8"), Loader=LOADER) or []:
+        out[r["name"]].add(r["key"])
+    return {n: next(iter(k)) for n, k in out.items() if len(k) == 1}
+
+
+def place_of(e, name, places):
+    """(the key to set as the entry's place, or None; why not, or None): the dateline's place, where the entry has no
+    place and nothing in it names another (STYLE 11)."""
+    if name is None or e.get("place"):
+        return None, None
+    tags = e.get("tags") or []
+    if "ok:fields-place" in tags:
+        return None, "the entry is tagged ok:fields-place: a reader left the place out"
+    key = places.get(name)
+    if key is None:
+        return None, "the gazetteer has no one place of that name"
+    c = str(e.get("c") or "")
+    if any(t.startswith("a:place:") and t != "a:place:" + key for t in tags) or \
+            re.match(r"(?:In |Off |Over )|[A-Z][\w'’-]*(?: [A-Z][\w'’-]*){0,3}(?: [" + CJK_CH + r"]+)?(?:\.|,) ", c):
+        return None, "the line names a place of its own"
+    return key, None
+
+
+# --- the data ------------------------------------------------------------------------------------------------------
+
+LOADER = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
+CARD_GM = """  - id: w.guangming-ribao
+    kind: periodical
+    script: 光明日报
+    trans: Guangming Daily
+    c: '*Guangming ribao* 光明日报 (*Guangming Daily*)'
+    short: '*Guangming ribao*'
+    n: Cited by date and page.
+"""
+
+
+def cards(root, write):
+    """The two later papers' cards in the papers' form (STYLE 10): [what changes]."""
+    done = []
+    path = os.path.join(root, "works", "h.yaml")
+    t = open(path, encoding="utf-8").read()
+    new = t.replace("    c: '*Hongqi* 红旗'\n", "    c: '*Hongqi* 红旗 (*Red Flag*)'\n    short: '*Hongqi*'\n", 1)
+    if new != t:
+        done.append("w.hongqi: its English and its short form")
+        if write:
+            open(path, "w", encoding="utf-8").write(new)
+    path = os.path.join(root, "works", "g.yaml")
+    t = open(path, encoding="utf-8").read()
+    if "  - id: w.guangming-ribao\n" not in t:
+        done.append("w.guangming-ribao: a new card")
+        at = next((m.start() for m in re.finditer(r"^  - id: (\S+)$", t, re.M) if m.group(1) > "w.guangming-ribao"), len(t))
+        if write:
+            open(path, "w", encoding="utf-8").write(t[:at] + CARD_GM + t[at:])
+    return done
+
+
 def relevant(t):
     return any(p in t for p in list(zhcite.PAPERS) + list(zhcite.PAPER_ALT) + list(zhcite.CARDS))
+
+
+def add_rows(path, header, rows):
+    """The rows added to a list; a row it has already (its first three columns) is not added twice, and none is
+    dropped (STYLE 5)."""
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    rows = [tuple(str(x).replace("\t", " ").replace("\n", " ") for x in r) for r in rows]
+    old = []
+    if os.path.exists(path):
+        old = [tuple(ln.rstrip("\n").split("\t")) for ln in open(path, encoding="utf-8")][1:]
+    have = collections.Counter(tuple(r[:3]) for r in old)
+    more = []
+    for r in rows:
+        if have[tuple(r[:3])] > 0:
+            have[tuple(r[:3])] -= 1
+        else:
+            more.append(r)
+    with open(path, "w", encoding="utf-8") as fh:
+        fh.write("\t".join(header) + "\n")
+        for r in old + more:
+            fh.write("\t".join(r) + "\n")
+    return len(more)
+
+
+class File:
+    """One list file: its lines, and each entry's data as it stands."""
+
+    def __init__(self, path):
+        self.path = path
+        self.text = open(path, encoding="utf-8").read()
+        self.lines = self.text.split("\n")
+        self.changed = False
+        self._ents = None
+        self.after = {}                        # line index -> a line to put before it
+
+    @property
+    def ents(self):
+        if self._ents is None:
+            d = yaml.load(self.text, Loader=LOADER)
+            self._ents = {e.get("id"): e for e in (d.get("entries") or [])} if isinstance(d, dict) else {}
+        return self._ents
+
+    def span(self, eid):
+        """(first, end) of the entry's lines."""
+        a = self.lines.index(f"  - id: {eid}")
+        b = next((j for j in range(a + 1, len(self.lines)) if re.match(r"  - |\S", self.lines[j])), len(self.lines))
+        return a, b
+
+    def set(self, i, prefix, raw, new):
+        line = emit(prefix, raw, new)
+        assert yaml.safe_load(line[len(prefix):]) == new, (self.path, i)
+        self.lines[i] = line
+        self.changed = True
+
+    def write(self):
+        out = []
+        for i, ln in enumerate(self.lines):
+            if i in self.after:
+                out.append(self.after[i])
+            out.append(ln)
+        open(self.path, "w", encoding="utf-8").write("\n".join(out))
+
+
+def _resolves(e):
+    return {r for r, kind, *_, item in claims.resolve(e) if kind and item is not None}
+
+
+def the_note(v, by, note):
+    """A note's or a gloss's text rewritten: (the text, [kinds], [wants], [credits], [(characters, was, is)])."""
+    new1, log, wants = transform(v)
+    new, w2, nt = titles(new1) if ("《" in new1 or "〈" in new1) else (new1, [], 0)
+    kinds = [k for k, _ in log] + ["title"] * nt
+    new, repinned = repin(new, by)
+    new, found = uncredit(new) if note else (new, [])
+    kinds += ["pinyin made afresh"] * len(repinned) + ["Xinhua credit"] * len(found)
+    return new, kinds, wants + w2, found, repinned
+
+
+def run(root, write, show=None):
+    """The whole of it: the counts and the rows for the lists (STYLE 1-11). `show`(id, field, was, is, [kinds])."""
+    made = load_made(root)
+    by = collections.defaultdict(list)
+    for zh, py in made:
+        by[py].append(zh)
+    places = gazetteer(root)
+    res = {"kinds": collections.Counter(), "rows": [], "unsure": [], "dating": [], "values": 0, "files": 0,
+           "made": set(made), "cards": cards(root, write)}
+    dated = set()
+    for f in glob.glob(os.path.join(root, "notes", "nyt", "dating-*.tsv")):
+        head, *more = [ln.rstrip("\n").split("\t") for ln in open(f, encoding="utf-8")] or [[]]
+        k = next((i for i, h in enumerate(head) if h.lower().replace("_", " ") == "dateline day"), None)
+        dated |= {r[0] for r in more if k is not None and len(r) > k and r[k].strip()}
+    for path in sorted(glob.glob(os.path.join(root, "lists", "*", "*.yaml"))):
+        text = open(path, encoding="utf-8").read()
+        if not relevant(text) and "《" not in text and "〈" not in text:
+            continue
+        f = File(path)
+        cal = os.path.basename(os.path.dirname(path)) == "cal"
+        for i, pre, raw, eid, fld in list(values(f.lines)):
+            if not relevant(raw) and "《" not in raw and "〈" not in raw and not CJK.search(raw):
+                continue
+            try:
+                v = yaml.safe_load(raw)
+            except yaml.YAMLError:
+                continue
+            if not isinstance(v, str):
+                continue
+            MADE_NOW.clear()
+            new, kinds, wants, found, repinned = the_note(v, by, fld == "n")
+            e = f.ents.get(eid) if fld == "n" else None
+            if new != v and e is not None and e.get("src"):
+                was = _resolves(dict(e, n=v))
+                if not was <= _resolves(dict(e, n=new)):
+                    steps = [("the claim map would break: the titles in 《》 by hand", transform(v)[0]), (None, v)]
+                    for why, t in steps:
+                        t, rp = repin(t, by)
+                        t, fd = uncredit(t)
+                        if was <= _resolves(dict(e, n=t)):
+                            break
+                    else:
+                        why, t, fd, rp = None, v, [], []
+                    wants = [w for w in wants if t != v] + [(why or "the claim map would break: rewrite by hand", v[:300])]
+                    new, found, repinned = t, fd, rp
+                    kinds = ["pinyin made afresh"] * len(rp) + ["Xinhua credit"] * len(fd) + (["cites"] if why else [])
+                    MADE_NOW.clear()
+            res["kinds"].update(kinds)
+            res["rows"] += [(eid, fld, w, cite) for w, cite in wants]
+            for zh, was_py, is_py in repinned:
+                res["made"].discard((zh, was_py))
+                res["made"].add((zh, is_py))
+            res["made"] |= {(zh, py) for zh, py in MADE_NOW if f'"{py}" {zh}' in new}
+            if fld == "n" and cal:
+                res["unsure"] += [(eid, why, words, "") for words, why in zhcite.mentions(v)]
+            for a, b, _, name, day, words in found:
+                dd = dateline_day(day, v)
+                if (name or dd) and eid not in dated:
+                    m = re.search(zhcite.RMRB, v)
+                    w = re.search(r"The words: ([^()]{1,60}?) \(", v)
+                    res["dating"].append((eid, name or "", dd, w.group(1) if w else "", "yes" if re.search(r", \d{4}, \d", m.group(0)) else "no"))
+                key, why = place_of(e, name, places)
+                if key:
+                    res["kinds"]["place set"] += 1
+                    a0, b0 = f.span(eid)
+                    at = next(j for j in range(a0, b0) if f.lines[j].startswith("    thread: "))
+                    f.after[at] = f"    place: {key}"
+                elif why:
+                    res["unsure"].append((eid, "the place: " + why, words, str(e.get("c") or "")[:200]))
+            if new != v:
+                f.set(i, pre, raw, new)
+                res["values"] += 1
+                if show:
+                    show(eid, fld, v, new, kinds)
+        if cal:
+            the_lines(f, res, show)
+        if f.changed:
+            res["files"] += 1
+            if write:
+                f.write()
+    if write:
+        write_made(root, res["made"])
+        add_rows(os.path.join(root, "notes", "cjk", "zh-cites-for-reader.tsv"), ("entry", "field", "wanting", "citation"),
+                 res["rows"])
+        add_rows(os.path.join(root, UNSURE), UNSURE_HEAD, res["unsure"])
+        if res["dating"]:
+            add_rows(os.path.join(root, DATING), ("id", "dateline place", "dateline day", "paper time words", "page shown"),
+                     res["dating"])
+    return res
+
+
+UNSURE_HEAD = ("entry", "what is unsure", "the credit, in its place", "the line's opening")
+
+
+def the_lines(f, res, show):
+    """The calendar's lines (`c`) of a file: a title glossed in 《》 or 〈〉 after a quoted title, in the form of the
+    items (STYLE 8, 10)."""
+    eid = None
+    for i, ln in enumerate(f.lines):
+        m = re.match(r"^  - id: (\S+)", ln)
+        if m:
+            eid = m.group(1)
+            continue
+        if not ln.startswith("    c: ") or not zhcite.GLOSSED.search(ln):
+            continue
+        raw = ln[len("    c: "):]
+        v = yaml.safe_load(raw)
+        MADE_NOW.clear()
+        new, wants, n = titles(v)
+        res["rows"] += [(eid, "c", w, cite) for w, cite in wants]
+        if new == v:
+            continue
+        old_c, new_c = cuts.strip(v)[0], cuts.strip(new)[0]
+        e = f.ents[eid]
+        if len(claims.units(old_c)) != len(claims.units(new_c)) or \
+                e.get("src") and not _resolves(dict(e, c=old_c)) <= _resolves(dict(e, c=new_c)):
+            res["rows"].append((eid, "c", "the claim map would break: rewrite by hand", v[:300]))
+            continue
+        f.set(i, "    c: ", raw, new)
+        a, b = f.span(eid)
+        for j in range(a, b):                  # the map was made against this line: its hash goes with it (claims, STYLE 4)
+            if f.lines[j] == "    src:" and f.lines[j + 1].strip().strip("'").endswith(claims.chash(old_c)):
+                f.lines[j + 1] = f.lines[j + 1].replace(claims.chash(old_c), claims.chash(new_c))
+        res["made"] |= {(zh, py) for zh, py in MADE_NOW if f'"{py}" {zh}' in new}
+        res["kinds"]["title in a line"] += n
+        res["values"] += 1
+        if show:
+            show(eid, "c", v, new, ["title in a line"])
 
 
 def main():
@@ -633,7 +854,7 @@ def main():
     ap.add_argument("--write", action="store_true")
     ap.add_argument("--root", default=REPO)
     ap.add_argument("--quiet", action="store_true")
-    ap.add_argument("--list", default="notes/cjk/zh-cites-for-reader.tsv")
+    ap.add_argument("--unsure", action="store_true", help="write the list of unsure credits alone (STYLE 11)")
     ap.add_argument("--corporate", action="store_true", help="write the cards' corporate authors list alone (STYLE 7)")
     a = ap.parse_args()
     if a.corporate:
@@ -646,90 +867,23 @@ def main():
                 fh.write(f"{cid}\t{name}\tthe English, in square brackets after the name\n")
         print(f"{len(rows)} cards' corporate authors without their English: {os.path.relpath(path, a.root)}")
         return
-    from bib import claims
-    kinds, wants_n = collections.Counter(), collections.Counter()
-    rows, nvals, nfiles = [], 0, 0
-    for f in sorted(glob.glob(os.path.join(a.root, "lists", "*", "*.yaml"))):
-        text = open(f, encoding="utf-8").read()
-        if not relevant(text) and "《" not in text and "〈" not in text:
-            continue
-        lines = text.split("\n")
-        changed = False
-        ents = None
-        for i, pre, raw, eid, fld in values(lines):
-            if not relevant(raw) and "《" not in raw and "〈" not in raw:
-                continue
-            try:
-                v = yaml.safe_load(raw)
-            except yaml.YAMLError:
-                continue
-            if not isinstance(v, str):
-                continue
-            new1, log, wants = transform(v)
-            new, w2, nt = titles(new1) if ("《" in new1 or "〈" in new1) else (new1, [], 0)
-            if new != v and fld == "n":
-                if ents is None:
-                    d = yaml.safe_load(text)
-                    ents = {e.get("id"): e for e in (d.get("entries") or [])} if isinstance(d, dict) else {}
-                e = ents.get(eid)
 
-                def kept(t):
-                    if e is None or not e.get("src"):
-                        return True
-                    ok = lambda n: {r for r, kind, *_, item in claims.resolve(dict(e, n=n)) if kind and item is not None}
-                    return ok(v) <= ok(t)
-                if not kept(new):
-                    if new1 != new and kept(new1):
-                        w2, nt = [("the claim map would break: the titles in 《》 by hand", v[:300])], 0
-                        new = new1
-                    else:
-                        wants, w2, nt = [("the claim map would break: rewrite by hand", v[:300])], [], 0
-                        new, log = v, []
-            wants += w2
-            log += [("title", "")] * nt
-            for kd, d in log:
-                kinds[kd] += 1
-            for w, cite in wants:
-                wants_n[re.sub(r" [^ ]*[" + CJK_CH + r"].*", "", w) if w.startswith("the characters of the author")
-                        else w] += 1
-                rows.append((eid, fld, w, cite))
-            if new == v:
-                continue
-            line = emit(pre, raw, new)
-            assert yaml.safe_load(line[len(pre):]) == new, (f, i + 1)
-            if not a.quiet:
-                print(f"{eid} ({fld}) {os.path.relpath(f, a.root)}:{i + 1}\n  before: {v}\n  after:  {new}")
-            lines[i] = line
-            changed = True
-            nvals += 1
-        if changed:
-            nfiles += 1
-            if a.write:
-                open(f, "w", encoding="utf-8").write("\n".join(lines))
-    print(f"\n{nvals} values changed in {nfiles} files" + ("" if a.write else " (dry run)"))
-    for kd, n in kinds.most_common():
+    def show(eid, fld, was, now, kinds):
+        print(f"{eid} [{fld}] {', '.join(sorted(set(kinds)))}\n  - {was}\n  + {now}")
+    res = run(a.root, a.write, None if a.quiet or a.unsure else show)
+    if a.unsure:
+        n = add_rows(os.path.join(a.root, UNSURE), UNSURE_HEAD, res["unsure"])
+        print(f"{n} rows added to {UNSURE}")
+        return
+    print(f"\n{res['values']} values changed in {res['files']} files" + ("" if a.write else " (dry run)"))
+    for c in res["cards"]:
+        print(f"  card {c}")
+    for kd, n in res["kinds"].most_common():
         print(f"  {kd}: {n}")
-    print(f"for a reader: {len(rows)}")
-    for w, n in wants_n.most_common():
+    print(f"for a reader: {len(res['rows'])}")
+    for w, n in collections.Counter(r[2] for r in res["rows"]).most_common():
         print(f"  {n:5d} {w}")
-    if a.write:
-        path = os.path.join(a.root, a.list)
-        os.makedirs(os.path.dirname(path), exist_ok=True)
-        rows = [tuple(str(x).replace("\t", " ").replace("\n", " ") for x in r) for r in rows]
-        if os.path.exists(path):                 # a later run adds to the list; it never drops a row (STYLE 5)
-            old = [tuple(ln.rstrip("\n").split("\t")) for ln in open(path, encoding="utf-8")][1:]
-            have = collections.Counter(tuple(r[:3]) for r in old)
-            more = []
-            for r in rows:                       # a row a run finds again is not added twice
-                if have[tuple(r[:3])] > 0:
-                    have[tuple(r[:3])] -= 1
-                else:
-                    more.append(r)
-            rows = old + more
-        with open(path, "w", encoding="utf-8") as fh:
-            fh.write("entry\tfield\twanting\tcitation\n")
-            for r in rows:
-                fh.write("\t".join(str(x).replace("\t", " ").replace("\n", " ") for x in r) + "\n")
+    print(f"credits unsure: {len(res['unsure'])}; rows for the dating record: {len(res['dating'])}")
 
 
 if __name__ == "__main__":
