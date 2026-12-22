@@ -317,3 +317,33 @@ R18, outside the span: 288 n.18 | Apr. 18, 1970 | Kang Sheng's speech to the Par
 **Counts after.** 83 adds (83 − 1 + 1), 75 cites, 71 to-check, 19 checks, 3 variants, 16 edits; 41 witness rows and 245 edges unchanged; 41 cards unchanged. Ledger: 1 released (`cal.1969-03.china-leadership-6`), 1 claimed (`cal.1969.china-leadership-41`); 83 claims, all used.
 
 **Doubts.** (1) The internal-printing rulings rest on the Bibliography's form and the book's words, not on the copyright pages; a reader with the volumes should confirm 内部 marks. (2) The tree's September "all-army war preparation conference" entry (from the Wengao's note, from a summary of Dec. 31, 1969), the Sept. 22 conference Zhou addressed, and the book's Military Commission conference of Sept. 25–27 may be one meeting; the tree also holds an all-army war preparation conference of Dec. 11–23. (3) The six speeches and statements of Apr. 14 stand as parentheticals on the session's entry; its `c` does not name them, and a later edit might list them as the session's matters. (4) Chen Boda's visits to Maojiawan "in the second half of 1969" (300) stay a lead: the book's "apparently" governs the sentence.
+
+## Chinese seasons (Sonnet reader, Dec. 21, 2026; patch `inbox/2026-12-21-chinese-seasons-a.yaml`)
+
+**The copy.** Drive `1LuUvjyQm4xTy0gSXGWtG59BW7XjC1ojh`; printed = PDF - 33 (258-59).
+
+**Pages read.** 258-59 (text layer).
+
+**Cites held up (C29).** Supports: 258-59 (summer 1968, English).
+
+## Passed over
+
+Read page by page against the entries that cite each page.
+
+None: every unit within the span on these pages is told, or told by this patch.
+
+## Leads
+
+None.
+
+## Seasons run (reader chinese-seasons-haiku, Dec. 21, 2026; patch `inbox/2026-12-21-chinese-seasons-b.yaml`)
+
+**Copy.** Drive `1LuUvjyQm4xTy0gSXGWtG59BW7XjC1ojh` (742 PDF pages, text layer). Folio on the running heads: PDF 291 = p. 258; PDF 292 = p. 259 (PDF = printed + 33 here, not the +17 of the earlier note: the plates intervene).
+
+**Pages read.** 258–259 (`cal.1968.china-leadership-36`: "in Binyang county, Guangxi, 3,681 mostly village residents were summarily executed ... in one ten-day period in the summer of 1968", note 27, Walder and Su, CQ 173 (2003), 77). The season is the English summer; Yang I, 516 gives 26 July to 6 Aug. 1968, which the entry now takes.
+
+**Passed over.** Not entered on this run: the other units on these pages (the Inner Mongolia, Hebei, Yunnan and Beijing figures; the cannibalism passage; Zhongfa [1968] 170).
+
+## Leads
+
+- The 10-day figure against the 11 days of Yang I, 516: a Check in the entry.

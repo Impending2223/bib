@@ -486,3 +486,35 @@ The audits' rule that "a condition — a share, a prevalence, a habit, a count �
 The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note (CLAUDE.md, Do not), they were taken out and kept here. Each line: the entry, then the words removed (and what stood in their place).
 
 - `cal.1967-07-13.china-leadership-2`: "(page image read)" (Yang, I, 324 n.20; moved here by the audit, Nov. 29, 2026, from the mao-zedong-sixiang-wan-n-d book check).
+
+## Chinese seasons (Sonnet reader, Dec. 21, 2026; patch `inbox/2026-12-21-chinese-seasons-a.yaml`)
+
+**The copy.** Vol. 上 Drive `14XPVMEyTftB7e5ygf2Ts5v_AcrfiGosw` (printed = PDF - 4); vol. 下 `1xAefyd5_rcxnCRcr2eVO33jeoCrIQm2x` (printed = PDF + 578).
+
+**Pages read.** I, 78-79, 516; II, 731-732 (text layer).
+
+**Cites held up (C29).** Supports: I, 78-79 (1962年夏), 516, II, 732 (1968年夏, 1968年秋).
+
+## Passed over
+
+Read page by page against the entries that cite each page.
+
+- I, 78, Gao Gang's history to 1954, and I, 516 note 59 (1981) and the 1983 petition: outside the span.
+
+## Leads
+
+None.
+
+## Seasons run (reader chinese-seasons-haiku, Dec. 21, 2026; patch `inbox/2026-12-21-chinese-seasons-b.yaml`)
+
+**Copies.** Vol. 上, Drive `14XPVMEyTftB7e5ygf2Ts5v_AcrfiGosw` (592 PDF pages, text layer): printed = PDF − 4 (PDF 82 = p. 78, PDF 83 = p. 79, PDF 520 = p. 516). Vol. 下, Drive `1xAefyd5_rcxnCRcr2eVO33jeoCrIQm2x` (577 PDF pages, text layer): printed = PDF + 578 (PDF 154 = p. 732). Read on the text layer, folios checked on the footers; page images not rendered for this run.
+
+**Pages read.** I, 78–79 (the 1962 夏 fifth draft and Yan Hongyan's calls to the papers, `cal.1962-06.china-leadership-10`); I, 516 (the Binyang killings: 「從 7 月 26 日至 8 月 6 日的十一天里，被殺害 3,681 人」, note 61, the Nanning chronology); II, 732 (1968 夏, Jiang Qing's charge against Huang Yongsheng; 1968 秋, the Albania trip and Jiang's words; note 40, Li Zuopeng, 642–643; `cal.1968.china-leadership-84`, `-85`).
+
+**Season words.** 78: 1962年夏 (Chinese summer). 732: 1968年夏, 1968年秋 (Chinese). The Binyang passage (I, 516) gives days, not a season: the day is what the entry takes; the English "summer of 1968" (Macfarquhar and Schoenhals, 259) is a season the dates place inside.
+
+**Passed over.** Not entered on this run: the other units on these pages.
+
+## Leads
+
+- II, 732: the Albania trip's date within 1968 autumn is Yang's; no day is given.

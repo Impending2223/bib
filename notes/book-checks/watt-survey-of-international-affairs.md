@@ -42,3 +42,52 @@ Drive copy (576 pp.), fetched by curl into a scratchpad directory and deleted af
 ## Leads
 
 - A Romanian thread, if the series is to carry the 22nd Congress: no thread found.
+
+## Reader dec17-pages-a (Sonnet), Dec. 21, 2026
+
+Patch `inbox/2026-12-21-dec17-pages-a.yaml`. Drive copy `1En6KCSeipCGMvzT2-xcCdGQSa7TIvDzh` (576 pages). Printed page = PDF page minus 14 (checked on 278, 279, 280). Read: 279, with the sentences running from 278 and onto 280. New: `cal.1961.comecon` (Gheorghiu-Dej's report, with Watt's reading in the gloss) and `cal.1961-10.communist-parties-abroad` (the western parties, de Groot).
+
+No entry cited p. 279 before.
+
+### Passed over
+
+Made by reading the page sentence by sentence; the author's judgments are in the gloss (C16).
+
+| page | date | unit | ground |
+|---|---|---|---|
+| 279 | 1952 | removal of the Pauker-Luca group (named in the report's line) | outside the span |
+| 279 | 1957 | displacement of Georgescu, Chisinevschi and Constantinescu (named in the report's line) | outside the span |
+
+### Leads
+
+Foreign.
+- The text of Gheorghiu-Dej's report, Diversity in International Communism, 370-7, gives its day.
+- A Romanian thread: the report is filed under `comecon`.
+
+## Reader dec17-pages-b (Haiku), Dec. 21, 2026
+
+Assignment: p. 279 (left by the dec17-left readers). Patch `inbox/2026-12-21-dec17-pages-b.yaml` (by: `2026-12-21-dec17-pages-b`); witnesses `inbox/witnesses/2026-12-21-dec17-pages-b.yaml`.
+
+Copy: Drive copy, 576 pp., fetched by curl into a scratch directory of this run and deleted after reading. Printed page = PDF page − 14 (279 = PDF 293, checked on the page image).
+
+Pages read: 279 (text and image; its notes 1–2). Page 278 (PDF 292) read only for the sentence the page 279 text continues from. Page 280 not read (the Netherlands party's clarification, de Groot, runs on to it).
+
+Cites held up (C29): none on 279 before this run; the cites on 280–283 are the earlier runs' own.
+
+New units (all in the patch):
+- Gheorghiu-Dej's report to the Central Committee on the 22nd Congress: `cal.1961.soviet-union-7` (1961, after the Congress; Check: the day).
+- The eight (nine with Canada) western parties at the 22nd Congress: `cal.1961-10.communist-parties-abroad`.
+- Gloss (Watt, 1970): his judgments on the report (no overt demands for autonomy; the division-of-labour plans; the battle looming), on `cal.1961.soviet-union-7`.
+
+## Passed over
+
+- The 1952 removal of the Pauker–Luca group and the 1957 displacement of Georgescu, Chisinevschi and Constantinescu (p. 279): both before the span (C3); told only as Watt's chronology in `cal.1961.soviet-union-7`. Ground: outside the span.
+
+## Leads
+
+- p. 280 (not read): the Netherlands party's clarification (de Groot), continuing the 22nd Congress item.
+- Dallin, *Diversity in International Communism*, pp. 370–7 (the text of Gheorghiu-Dej's report): card `w.dallin-diversity-in-international-communism`, not read: behind "To check:" in the entry.
+- J. F. Brown, "Romania and Bulgaria", in *The Communist States at the Crossroads*, pp. 108–11 (the footnote 1 cite): no card; a card is needed (C22).
+- C. H. F., "Post-Congress Roundup", *Survey* (London), June 1962, No. 42, pp. 20–21 (footnote 2): no card; witness row in the witnesses file, open.
+- Romania has no thread: `cal.1961.soviet-union-7` is filed under `soviet-union` (also `comecon`) as the nearest thread (C4). A Romanian thread should be proposed.
+- Khrushchev's "division of labour" plans for Eastern Europe, which Watt connects with Gheorghiu-Dej's apprehension: not dated by the page; lead (C32).

@@ -185,3 +185,35 @@ Opus audit, Saturday, Nov. 21, 2026 (afternoon, Pacific), under run 1's audit ru
 **For the merger.** Keep (`--take keep`) the same-day, same-month and same-year duplicate flags patch-check raises on the 129 adds (258 warnings, all of the "duplicate?" and "also holds" kinds): distinct by the sweep. Strike by hand, once the head edit lands: the Check on `cal.1960.china-leadership-12` ("whether the conference is the Military Commission's enlarged meeting of Sept. 14–Oct. 24, 1960; the book names none"), answered by the edit's Oct. 20 at the closing session (191 n.51, the same *Gaoju* text, 145–154); patch-check refuses an edit that drops a Check. The cite on `cal.1960-10-20.china-leadership-13` stands on Wenxian 13's pending add: merge after it.
 
 **For the owner.** The Appendix's note 1 (169) says its unsourced appointments and routine acts "can be located in standard sources," which may have printed them before 1996; "Made public: 1996" is the earliest printing the series holds, by R27. And whether the *Jiefangjun bao* of 1960–65 was sold openly or circulated within the army bears on the three editorials and the masthead entry, entered as public: a question, not settled here.
+
+## Chinese seasons (Sonnet reader, Dec. 21, 2026; patch `inbox/2026-12-21-chinese-seasons-a.yaml`)
+
+**The copy.** Drive `1IvpIsxiBBAcl-cDSggbClEXwENfAIYZe`; printed = PDF - 16 (to 102), - 24 (103 on).
+
+**Pages read.** 51, 54, 197-98 (text layer).
+
+**Cites held up (C29).** Supports: 51, 54 ('later in 1968', no season), 197 ('Fall', English), 198.
+
+## Passed over
+
+Read page by page against the entries that cite each page.
+
+None: every unit within the span on these pages is told, or told by this patch.
+
+## Leads
+
+None.
+
+## Seasons run (reader chinese-seasons-haiku, Dec. 21, 2026; patch `inbox/2026-12-21-chinese-seasons-b.yaml`)
+
+**Copy.** Drive `1IvpIsxiBBAcl-cDSggbClEXwENfAIYZe` (275 PDF pages, text layer). Folio on the running heads: PDF 67 = p. 51; PDF 70 = p. 54; PDF 221 = p. 197 (image read); PDF 222 = p. 198.
+
+**Pages read.** 51 and 54 (`cal.1968.china-leadership-84`, `-85`: "later in 1968", no season word; the English season does not stand: the Chinese season is Yang's, II, 732); 197–98 (`cal.1962.china-leadership-65`: the "Fall" heading and Ye Qun's sick leave request; `cal.1962.china-leadership-62`: the message of 7 May 1963, 198).
+
+**Season words.** 197: "Fall" (the English chronology's heading; the Chinese reckoning governs the joint unit with Qian, 424 and Pu, 22, which both give 1962 秋).
+
+**Passed over.** Not entered on this run: the other units on these pages.
+
+## Leads
+
+- The Fall 1962 Ye Qun request: the Party histories are undated in Teiwes; Chinese sources give 1962 秋.

@@ -122,3 +122,43 @@ def test_register_rule(monkeypatch):
     monkeypatch.setattr(N, "fixes", lambda: {})
     out = list(N.problems(None))
     assert [m.split(":")[0] for _, m in out] == ["badr"]               # a second man's characters stay (x, x-2)
+
+
+class _Cal:
+    def __init__(self, *es):
+        self.es = es
+
+    def entries(self):
+        return [(None, e) for e in self.es]
+
+
+class _Series:
+    def __init__(self, *es):
+        self.lists = {"cal": _Cal(*es)}
+
+
+def _register(monkeypatch, tmp_path, text):
+    p = tmp_path / "people.yaml"
+    p.write_text(text, encoding="utf-8")
+    monkeypatch.setattr(lives, "register_path", lambda: str(p))
+
+
+SAME = ("zhang-wei: {name: Zhang Wei, chars: 张葳, polity: prc}\n"
+        "zhang-wei-2: {name: Zhang Wei, chars: 张维, polity: prc}\n"
+        "zhang-wei-3: {name: Zhang Wei, chars: 张维, polity: prc, apart: [zhang-wei-2]}\n")
+
+
+def test_two_men_of_the_same_characters_are_not_joined(monkeypatch, tmp_path):
+    es = [{"id": f"cal.{k}", "c": "Zhang Wei 张维 attends.", "tags": [f"name:{k}"]} for k in ("zhang-wei-2", "zhang-wei-3")]
+    for text in (SAME, SAME.replace("Zhang Wei, chars: 张维, polity: prc, apart", "Chang Wei, chars: 张维, polity: prc, apart")):
+        _register(monkeypatch, tmp_path, text)
+        _, _, joins, fill, strip, retags = A.plan(_Series(*es))
+        assert (joins, fill, strip, retags) == ([], [], [], [])
+
+
+def test_a_tag_goes_to_neither_of_two_men_of_the_characters(monkeypatch, tmp_path):
+    e = {"id": "cal.x", "c": "Zhang Wei 张维 attends.", "tags": ["name:zhang-wei"]}
+    _register(monkeypatch, tmp_path, SAME)
+    assert A.plan(_Series(e))[-1] == []                                # 张维 is two men: the tag stays for a reader
+    _register(monkeypatch, tmp_path, "".join(SAME.splitlines(True)[:2]))
+    assert A.plan(_Series(e))[-1] == [("cal.x", "zhang-wei", "zhang-wei-2")]      # one man: as before
