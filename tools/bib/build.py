@@ -658,7 +658,7 @@ def list_text_html(series, key, linker=None):
         if field == "n" and linker and "Names:" in t:
             e = text_html.entry or {}
             tags = {str(x)[5:] for x in e.get("tags") or [] if str(x).startswith("name:")}
-            t = linker.names_markup(t, key, internal=False, tags=tags)
+            t = linker.names_markup(t, key, internal=False, tags=tags, entry=e)
         return to_html(t, resolve)
     text_html.entry = None
     return text_html
@@ -1041,17 +1041,18 @@ class Linker:
             out = [h or self.who_named(t, tags, taken) for t, h in zip(tokens, out)]
         return out
 
-    def names_markup(self, chunk, key, internal=True, tags=None):
+    def names_markup(self, chunk, key, internal=True, tags=None, entry=None):
         """A calendar note's 'Names: Heller, Tobin': each name linked to the person's name entry (or, failing one and
         where internal, to his Part III entry in the reader). The person is found by who_named: the entry's name: tags
         and the name index (the owner's ruling of Oct. 14, 2026, that the list and section not be written). A line still
         written the old way ('Heller, Tobin (K–J Adm. III.H)') shows without the parentheses, and its section helps
-        where the tags do not settle a name."""
+        where the tags do not settle a name. entry: the calendar entry whose line it is, whose place in a person's Life
+        the link opens where his name entry is split by years (namelinks.at_entry)."""
         parts = names_line(chunk)
         if not parts:
             return chunk
         head, body, tail = chunk[:parts[0]], parts[1], parts[2]
-        from . import cjk
+        from . import cjk, namelinks
         toks = names_tokens(body)
         cjs = [cjk.peel(t)[1] for t, _ in toks]            # a name's characters after it (cjk.py, STYLE 3)
         toks = [(cjk.peel(t)[0], r) for t, r in toks]
@@ -1063,6 +1064,7 @@ class Linker:
                 if scanned:
                     x = self.find_person(tok, scanned[0][2], [c for _, _, k, c in scanned if c], tags)
                     u = self.name_url(x, tok) if x else None
+            u = namelinks.at_entry(self.series, u, entry, self)
             # the characters inside the link, with the name (the owner, Dec. 16, 2026: "link and underline both
             # transliteration and CJK in Names: links")
             out.append(f"[[§nmx:{u}|{tok}{cjs_}]]" if u else f"[[§nm:{x['id']}|{tok}{cjs_}]]" if x and internal
@@ -1145,7 +1147,7 @@ class Linker:
         tags = {str(t)[5:] for t in (e or {}).get("tags") or [] if str(t).startswith("name:")}
 
         def link_names(chunk):
-            return self.names_markup(chunk, lst.key, tags=tags)
+            return self.names_markup(chunk, lst.key, tags=tags, entry=e)
 
         def render(t, field):
             if field in ("s",):
