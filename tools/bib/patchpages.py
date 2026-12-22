@@ -266,42 +266,42 @@ class Today:
         see, idx = dayorder._see_map(lst)
         maybe = perhaps.links(lst)
         each = placepages._C["each"]
-        saved = []
+        outside = vispage.c_html, daybook.SERIES, calsplit.CUR["half"]
+        saved = []                                   # (table, what it held for this id, whether it held anything)
 
         def put(table, value):
             saved.append((table, table.get(eid), eid in table))
             table[eid] = value
-        now = idx.get(eid)
-
-        def real(ids):                               # ids as written -> the entries they mean today
-            return dict.fromkeys(x for x in (self.alias.get(str(i), str(i)) for i in store.as_list(ids))
-                                 if x in idx and x != eid)
-        mine = real(e.get("follows"))
-        if now is None or list(mine) != list(real(now.get("follows"))):   # the version's own "See" (dayorder STYLE 8)
-            theirs = [x for x in see.get(eid, []) if eid in (self.alias.get(str(i), str(i))
-                                                            for i in store.as_list(idx[x].get("follows")))]
-            put(idx, e)
-            put(see, sorted(dict.fromkeys([*mine, *theirs]),
-                            key=lambda x: (str(idx[x].get("date") or ""), 0 if x in mine else 1, x)))
-        if now is None or perhaps.stored(e) != perhaps.stored(now):
-            put(maybe, list(dict.fromkeys(perhaps.stored(e) + self.named_perhaps.get(eid, []))))
-        put(each, placepages.where(s, lst, e))
-        readmarks.HASH.pop(eid, None)
-        was = vispage.c_html, daybook.SERIES, calsplit.CUR["half"]
-        vispage.c_html = lambda *a, **k: None        # no claims' spans: nothing here hides a claim
-        daybook.SERIES = s                           # as the build sets it: the "Places:" line reads it
-        calsplit.CUR["half"] = calsplit.half_of_section(lst, sec) or 1
         try:
+            now = idx.get(eid)
+
+            def real(ids):                           # ids as written -> the entries they mean today
+                return dict.fromkeys(x for x in (self.alias.get(str(i), str(i)) for i in store.as_list(ids))
+                                     if x in idx and x != eid)
+            mine = real(e.get("follows"))
+            if now is None or list(mine) != list(real(now.get("follows"))):   # the version's own "See" (dayorder STYLE 8)
+                theirs = [x for x in see.get(eid, []) if eid in (self.alias.get(str(i), str(i))
+                                                                for i in store.as_list(idx[x].get("follows")))]
+                put(idx, e)
+                put(see, sorted(dict.fromkeys([*mine, *theirs]),
+                                key=lambda x: (str(idx[x].get("date") or ""), 0 if x in mine else 1, x)))
+            if now is None or perhaps.stored(e) != perhaps.stored(now):
+                put(maybe, list(dict.fromkeys(perhaps.stored(e) + self.named_perhaps.get(eid, []))))
+            put(each, placepages.where(s, lst, e))
+            readmarks.HASH.pop(eid, None)
+            vispage.c_html = lambda *a, **k: None    # no claims' spans: nothing here hides a claim
+            daybook.SERIES = s                       # as the build sets it: the "Places:" line reads it
+            calsplit.CUR["half"] = calsplit.half_of_section(lst, sec) or 1
             rub = daybook.rubric(lst, e, build.thread_name)
             return smart.smarten(build.entry_html(s, lst, sec, e, self.text_html, rubric=rub))
-        finally:
-            for table, was, had in reversed(saved):
+        finally:                                     # everything as it was, for the next entry
+            for table, held, had in reversed(saved):
                 if had:
-                    table[eid] = was
+                    table[eid] = held
                 else:
                     table.pop(eid, None)
             readmarks.HASH.pop(eid, None)
-            vispage.c_html, daybook.SERIES, calsplit.CUR["half"] = was
+            vispage.c_html, daybook.SERIES, calsplit.CUR["half"] = outside
             self.eid = None
 
 

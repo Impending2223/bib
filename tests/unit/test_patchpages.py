@@ -2,7 +2,7 @@
 printed as the calendar prints them."""
 import re
 
-from bib import build, daybook, patchpages as P, smart, vispage
+from bib import build, calsplit, daybook, patchpages as P, smart, vispage
 
 OLD = {"id": "cal.1961-04-15.x", "date": "1961-04-15", "when": "Apr. 15", "thread": "cuba",
        "c": "Planes strike three fields.", "n": "FRUS, doc. 1. Names: Castro.", "place": ["cu"]}
@@ -69,3 +69,13 @@ def test_fixture_entries_print_as_the_calendar_prints_them():
             vispage.c_html, daybook.SERIES = saved
         strip = lambda h: re.sub(r' data-rv="\w+"| href="[^"]*"', "", h)
         assert strip(mine) == strip(theirs), e["id"]
+
+
+def test_printing_an_entry_leaves_nothing_changed():
+    today = P.Today()
+    _, e = next(x for x in today.lst.entries() if not x[1]["id"].startswith("cal.thread."))
+    before = vispage.c_html, daybook.SERIES, calsplit.CUR["half"], dict(P.placepages._C["each"])
+    for v in (e, dict(e, place=["us"]), dict(e, id="cal.1961-04-15.gone", follows=[e["id"]])):
+        today.html(v)
+        assert (vispage.c_html, daybook.SERIES, calsplit.CUR["half"], dict(P.placepages._C["each"])) == before
+        assert today.eid is None
