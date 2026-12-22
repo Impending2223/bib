@@ -763,3 +763,37 @@ Not read or not searched for lack of time: the minor particulars of pp. 244, 245
 Pages left: none in the share (printed 229–262 and notes 292–295 seen).
 
 **The patch.** `inbox/2026-12-21-laos-1959-60-l.yaml`: 132 ops (82 cites, 20 checks, 12 adds, 10 add-words, 6 names, 2 follows). `./bib patch-check` on it: see the report.
+
+## laos-1959-60-s (Sonnet reader, Dec. 22, 2026), patch `inbox/2026-12-21-laos-1959-60-s.yaml`
+
+The units still to tell in the lists above, looked for again after the merges (by words and by `./bib dupes`, the year- and month-dated lines included).
+
+### Copy and offset
+
+Drive `1kEY29MyE4eqTdnyQdLlKqeVvnYD7arip`, 350 PDF pages, born-digital text (no page images). PDF page = printed + 11 to printed 166, printed + 27 from 167.
+
+### Pages read
+
+Printed 156-203 and 235-255, and the notes to them as needed. Printed 204-234 not reread.
+
+### Cites held up (C29)
+
+No cite met in the search was found wrong; the earlier runs' cites were not reread one by one.
+
+### Witnesses
+
+No new rows: the records the notes to these pages give are already in `sources/witnesses/by-work/rust-before-the-quagmire.yaml`. None was read by this run.
+
+### People rows
+
+Added to `sources/people.yaml`: francis-j-tatu, lawrence-r-bailey-jr, julius-a-wyngaerat.
+
+## Passed over
+
+- Lives before the span (Bissell's career, 156-157; Hasey to 1950, 189-191; Gates's and Brown's earlier careers, 192-193, 173; Kong Le's schooling, 176): outside the calendar's years.
+- Rust's own judgments and explanations (160-161, 195, 246): commentary, to glosses (C16); see Leads.
+
+## Leads
+
+- Glosses: Bissell's later admission (156-157); Smith's insights and failures, with "within six months" of his leaving, enthusiasm for Phoui commonplace in Washington (172); Brown's later "misjudgment" on Kong Le (184); explanations of the civilian dead at Vientiane (246); Mervyn Brown's "tradition" of victory to the noisiest (244).
+- Glosses: Heintges's 1974 judgment of the whole effort and the Army study of the recruits (170-171), commentary after the event (C16).

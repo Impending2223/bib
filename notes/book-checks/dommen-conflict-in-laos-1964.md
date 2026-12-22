@@ -412,3 +412,40 @@ Still to tell (no op or entry tells these; the calendar was searched by keyword,
 Patch check after the image check: `./bib patch-check` on 2026-12-21-laos-1959-60-e: 0 errors, 35 warnings (duplicate and one-event warnings on the reader's adds, not changed here).
 
 Pages left: none.
+
+## laos-1959-60-s (Sonnet reader, Dec. 22, 2026), patch `inbox/2026-12-21-laos-1959-60-s.yaml`
+
+The units still to tell in the lists above, looked for again after the merges.
+
+### Copy and offset
+
+Drive `1HYnHZ8_wvqgqbZe3sDFOZc1Kgi_TV7mq`, 360 PDF pages, a scan with text layer. PDF page = printed + 18.
+
+### Pages read
+
+Printed 142-175 in the text layer; 142, 150, 151, 154, 160 and 169 also on the page images (the quoted words there checked).
+
+### Cites held up (C29)
+
+No cite met in the search was found wrong.
+
+### The two points to settle (154)
+
+- Radio Pathet Lao: the page (image) dates the broadcast Sept. 19 and says the guerrillas "had been ordered"; the order of Sept. 16 in `cal.1960-09-16.laos` can stand beside it. The broadcast has its own entry.
+- Paksane: the page gives only "mid-September" for the rout of Col. Bounleuth Sanichan's force, outnumbered 4 to 1. It does not settle the day against FRUS 1958-60, XVI, doc. 403 n.2 (night of Sept. 21-22); added to `cal.1960-09-28.laos-4` as Dommen's dating.
+
+### Witnesses
+
+No new rows.
+
+### People rows
+
+Added to `sources/people.yaml`: arthur-j-dommen.
+
+## Passed over
+
+- Kong Le's life before 1960 (143): outside the calendar's years, or told.
+
+## Leads
+
+- Dommen's judgments on the State Department, the Pentagon and the CIA (157-158) and on why the Lao fired at long range (165-166): commentary, to glosses (C16).
