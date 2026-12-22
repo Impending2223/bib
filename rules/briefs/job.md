@@ -10,7 +10,8 @@ You do one job in `/home/user/bib`, the repository of the 1968 series (bibliogra
 - Small exact edits to shared files, re-read just before. Other agents may be at work in the same tree.
 - Downloads into your own new directory under the scratchpad, never the repository. Run Python on downloaded data with `-I`. Never disable TLS or get around a bot check.
 - Anything you write for the owner: plain everyday words, one idea a sentence, no coined terms, no figures of speech. Never hard-wrap Markdown: a paragraph or a list item is one line.
-- Finish with `./bib check` (0 errors from your work; report others' errors without fixing them). Never commit or push unless the assignment says so.
+- Do not run `./bib check`, a build or the whole test suite: the session runs them after you hand in. Before you hand in, run the tests of the code you changed, and try a new script on a small part of its data. Do not start any other command that would take more than about four minutes: give it in your report, and the session runs it.
+- Never commit or push unless the assignment says so.
 
 ## Your report
 
