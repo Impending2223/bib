@@ -13,7 +13,7 @@ STYLE
 2. Which runs: those of a line the page may show or give in the citation with pinyin: a translation's, a term's, a
    quoted original's, characters standing alone (cjk.py, STYLE 8, 9); not a name's (a capitalized word in pinyin; an
    English name but for a document's or a term's, cjk.TERM; a name's reading in quotation marks; a run with the dot).
-   And those of a note's own "The words:" (cjk.py, STYLE 12), of 40 characters or fewer.
+   And those of a note's own "The words:" (cjk.py, STYLE 12), of any length.
 2a. Lower case or a capital (_titled): a title, a quoted sentence, and a name the English gives with a capital (a
    document, a campaign, an organ) take a capital at the first word; a term, and a few words from a sentence, none
    but a proper name's ("mabang", "xiawu", "Beijing yiyuan"). Where a run is both, the title's.
@@ -142,8 +142,7 @@ def wanted(series, make):
             out[k] = True if True in (was, title) else was or title
     for e in entries(series):
         for _, _, run in cjk.words_runs(str(e.get("n") or "")):
-            if cjk.size(run) <= cjk.LONG_RUN:
-                add(run, _sentence(run))
+            add(run, _sentence(run))
     for e, c in lines(series):
         if not cjk.HAS.search(c):
             continue
@@ -262,10 +261,8 @@ def lists(series):
     for e in entries(series):
         note = str(e.get("n") or "")
         runs = [r for _, _, r in cjk.words_runs(note)]
-        few = [r for r in runs if cjk.size(r) <= cjk.LONG_RUN]
-        n["entries whose \"The words:\" takes pinyin"] += bool(few)
-        n["runs of characters there given pinyin"] += len(few)
-        n["runs there over 40 characters, left"] += len(runs) - len(few)
+        n["entries whose \"The words:\" takes pinyin"] += bool(runs)
+        n["runs of characters there given pinyin"] += len(runs)
         rest = note.split("Names:")[0]
         for a, b, _ in reversed(cjk.words_runs(rest)):
             rest = rest[:a] + rest[b:]

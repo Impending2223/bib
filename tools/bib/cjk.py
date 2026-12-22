@@ -89,9 +89,9 @@ STYLE
    Characters with no row are shown without pinyin.
 11. No line is changed for its length here: those the characters take past about 100 words (C9) are listed for a
    reader (tools/works/zh_line.py), who gives the term in translation (L4 [5232]).
-12. The note's own "The words:" (the coordinator, Dec. 22, 2026; L4): a run a reader wrote there in characters alone
-   takes its pinyin before them, from the table, the data unchanged: "The words: xiawu 下午 (IV, 94)." Not a run of
-   more than LONG_RUN characters, nor one with English words in it. Characters elsewhere in a note stay as written.
+12. The note's own "The words:" (L4; of any length: the owner, Dec. 21, 2026): a run a reader wrote there in characters alone
+   takes its pinyin before them, from the table, the data unchanged: "The words: xiawu 下午 (IV, 94)." Not a run
+   with English words in it. Characters elsewhere in a note stay as written.
 13. Chinese only: a run with kana or hangul is treated as before.
 """
 import contextlib
@@ -891,7 +891,6 @@ class Entry:
         return n
 
 
-LONG_RUN = 40             # a longer run of "The words:" stays in characters alone (STYLE 12)
 WORDS = re.compile(r"(?:^|(?<=[.;)\]] ))The words: ")
 WORDS_END = re.compile(r"\.(?: [A-Z\[*\"“(]|\s*$)")
 
@@ -936,7 +935,7 @@ def words_pinyin(n):
     if not n or "The words: " not in n:
         return n
     for a, _, run in reversed(words_runs(n)):
-        py = pinyin(run).rstrip(" .,;") if size(run) <= LONG_RUN else ""
+        py = pinyin(run).rstrip(" .,;")
         if py:
             n = f"{n[:a]}{py} {n[a:]}"
     return n

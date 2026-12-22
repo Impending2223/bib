@@ -117,7 +117,7 @@ WORDS = [  # a note, and the note as the page has it (STYLE 12)
      "The words: shangwu 9 shi dao 12 shi 上午9时到12时 (1); xiawu 下午. Names: Mao Zedong 毛泽东."),
     ("The words: xiawu 下午 (3).", "The words: xiawu 下午 (3)."),                     # a reader's pinyin is there
     ("The words: 夜间 (3).", "The words: 夜间 (3)."),                                 # no row: never made up
-    (f"The words: {'长' * 41} (3).", f"The words: {'长' * 41} (3)."),                 # a long quotation
+    (f"The words: {'长' * 41} (3).", f"The words: chang {'长' * 41} (3)."),           # a long quotation too
     ("The words: (下午) 双十条.", "The words: (下午) Shuangshi tiao 双十条."),
     ("He notes 下午 there. The words: 下午.", "He notes 下午 there. The words: xiawu 下午."),
     ("The words: 午後 (3).", "The words: 午後 (3)."),
