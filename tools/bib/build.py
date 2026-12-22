@@ -289,10 +289,11 @@ def entry_html(series, lst, sec, e, text_html, extra_attrs="", extra_spans="", r
             anchor = calsplit.thread_anchor(lst, slug, half)
     cjk_done = set()                    # a Names: person's characters: at their first on the page (cjk.py)
     zh_done = set()                     # a Chinese paper's item, the paper: long at their first on the page (zhcite.py)
-    cj = None
+    cj, later = None, frozenset()
     if lst.kind == "calendar" and not is_thread:
         from . import cjk
-        cj = cjk.Entry(series, e).claim(cjk_done)   # its Names: persons' characters, its quoted originals (STYLE 3, 7)
+        later = cjk.later(series, e)
+        cj = cjk.Entry(series, e).claim(cjk_done)   # its Names: persons' characters, its translations (STYLE 3, 7, 8)
     fns = None                          # the citation block as footnotes (tools/bib/footnotes.py)
     footed = lst.kind == "calendar" and not is_thread and isinstance(statement, str)
     pl = lst.kind == "calendar" and not is_thread   # its permalink mark (tools/bib/permalink.py, STYLE 1)
@@ -301,18 +302,18 @@ def entry_html(series, lst, sec, e, text_html, extra_attrs="", extra_spans="", r
     for i, c in enumerate(statements):
         lead = rubric if (rubric and i == 0) else ""
         if cj:
-            c = cjk.drop(c)               # out of the line (cjk.py, STYLE 2)
+            c = cjk.drop(c, later)        # out of the line (cjk.py, STYLE 2), a term's at its first (STYLE 8b)
         body = text_html(year_qualified(series, c, year), "c")
         if is_thread and i == 0:
             body = thread_person(series, body)
         elif lst.kind == "calendar" and i == 0:   # its claims, a span each (tools/bib/vispage.py, STYLE 2)
-            spans = None if home else vispage.c_html(series, lst, e, body, _unit_renderer(series, text_html, year))
+            spans = None if home else vispage.c_html(series, lst, e, body, _unit_renderer(series, text_html, year, later))
             if spans is not None:
                 body = spans
                 extra_attrs += ' data-cl="1"'
             if footed:                    # the marks, after each run's last claim (footnotes.py, STYLE 1, 2, 6)
                 from . import footnotes
-                body, fns = footnotes.apply(series, e, c, body, _unit_renderer(series, text_html, year), anchor)
+                body, fns = footnotes.apply(series, e, c, body, _unit_renderer(series, text_html, year, later), anchor)
         if pl and i == len(statements) - 1:   # inline: after the text, outside its claims and footnote marks
             body2 = permalink.in_text(body, e["id"], site)
             pl_inlined, body = body2 != body, body2
@@ -402,14 +403,14 @@ def entry_html(series, lst, sec, e, text_html, extra_attrs="", extra_spans="", r
     return f'<li id="{attr(anchor)}"{extra_attrs}>' + "".join(parts) + extra_spans + "</li>"
 
 
-def _unit_renderer(series, text_html, year):
+def _unit_renderer(series, text_html, year, later=frozenset()):
     """A claim's unit rendered as the entry's `c` is, its characters dropped as the line's are (cjk.py, STYLE 6), the
     renderer's link count put back (vispage.py, STYLE 2)."""
     from . import cjk
     lk = getattr(text_html, "linker", None)
 
     def render(t):
-        t = cjk.drop(t)
+        t = cjk.drop(t, later)
         if lk is None:
             return text_html(year_qualified(series, t, year), "c")
         n = lk.links
