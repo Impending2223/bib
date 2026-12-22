@@ -1,0 +1,141 @@
+patch: chinese-seasons-b
+by: 'Claude (Haiku), reader, Dec. 21, 2026: the pages cited by the 23 entries of notes/dates/chinese-seasons-for-reader.tsv'
+ops:
+  # Chinese season words the Chinese source gives: placed by the Chinese reckoning (L6); the authority cited beside each.
+  - cite:
+      id: cal.1960.china-leadership-22
+      item: '[[w.wilkinson-chinese-history-new-manual]], ch. 39, §39.2, Table 43'
+  - edit:
+      id: cal.1960.china-leadership-22
+      base: 9ff8688d
+      kind: reword
+      set: {when: '1960, spring (Chinese seasons)', at: 'before 1960-02'}
+  - check:
+      id: cal.1960.china-leadership-71
+      text: 'Check: the day. Yang, I, 419, puts the stop between winter 1959 and spring 1960 (1959冬和1960春之間); the book gives no day.'
+  - cite:
+      id: cal.1960.china-leadership-71
+      item: '[[w.wilkinson-chinese-history-new-manual]], ch. 39, §39.2, Table 43'
+  - edit:
+      id: cal.1960.china-mao-10
+      base: 3a0cdf94
+      kind: reword
+      set: {when: '1960, summer (Chinese seasons)', at: 'before 1960-05'}
+  - cite:
+      id: cal.1960.china-mao-10
+      item: '[[w.wilkinson-chinese-history-new-manual]], ch. 39, §39.2, Table 43'
+  - edit:
+      id: cal.1960.china-mao-13
+      base: a37c407d
+      kind: reword
+      set: {when: '1960, summer (Chinese seasons)', at: 'before 1960-05'}
+  - cite:
+      id: cal.1960.china-mao-13
+      item: '[[w.wilkinson-chinese-history-new-manual]], ch. 39, §39.2, Table 43'
+  # The poem: Jianguo XVI, 104 prints the date, Sept. 9, 1961, and the photograph's subject (the Fairy Cave, taken by Li Jin, Jiang Qing).
+  - edit:
+      id: cal.1961.china-leadership-5
+      base: 4c095241
+      kind: correct
+      set:
+        when: 'Sept. 9, 1961'
+        date: '1961-09-09'
+        c: 'Lushan.{1} Mao writes a short poem on nature for a photograph of the Fairy Cave on Lushan that Jiang Qing (under the name Li Jin) took: pines in the dusk, clouds, the Fairy Cave.{2}'
+        n: '[[w.macfarquhar-origins-of-the-cultural]], III, 81 (summer 1961; the photograph of the Fairy Cave, not of Mao). [[w.jianguo-yilai-mao-zedong]], XVI, 104 (dated Sept. 9, 1961; the quatrain for Comrade Li Jin''s photograph of the Immortals'' Cave, Lushan; Li Jin is Jiang Qing; printed from *Mao Zedong shici ji*). Jianguo, XVI, 104, settles the day and the subject. To check: [[w.chinese-literature]], No. 5, 1966, 9 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 81 n.52a); [[w.terrill-white-boned-demon]], 238 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 81 n.52b). Names: Mao Zedong, Jiang Qing.'
+      unset: [at]
+      settles: ['Check: the day.', 'Check: [[w.jianguo-yilai-mao-zedong]], XVI, 104, prints the poem']
+  - edit:
+      id: cal.1961.china-leadership-30
+      base: 85770c48
+      kind: reword
+      set: {when: '1961, summer–fall (Chinese seasons)'}
+  - cite:
+      id: cal.1961.china-leadership-30
+      item: '[[w.wilkinson-chinese-history-new-manual]], ch. 39, §39.2, Table 43'
+  - edit:
+      id: cal.1962.china-leadership-65
+      base: 36cea8ce
+      kind: reword
+      set: {when: '1962, autumn (Chinese seasons)', at: 'before 1962-08'}
+  - cite:
+      id: cal.1962.china-leadership-65
+      item: '[[w.wilkinson-chinese-history-new-manual]], ch. 39, §39.2, Table 43'
+  - check:
+      id: cal.1962.china-leadership-62
+      text: 'Check: the day. Teiwes, 198, gives May 7, 1963; Qian, 424, gives May and June 1963; Pu, 22, places the call in the 1962 autumn paragraph.'
+  - edit:
+      id: cal.1963-10.china-four-cleanups
+      base: 1e542a07
+      kind: reword
+      set: {when: '1963, autumn–winter (Chinese seasons)', at: 'before 1963-08'}
+  - cite:
+      id: cal.1963-10.china-four-cleanups
+      item: '[[w.wilkinson-chinese-history-new-manual]], ch. 39, §39.2, Table 43'
+  - edit:
+      id: cal.1963-10.china-four-cleanups-2
+      base: '14163433'
+      kind: reword
+      set: {when: '1963, autumn–winter (Chinese seasons)', at: 'before 1963-08'}
+  - cite:
+      id: cal.1963-10.china-four-cleanups-2
+      item: '[[w.wilkinson-chinese-history-new-manual]], ch. 39, §39.2, Table 43'
+  - cite:
+      id: cal.1966-08.china-leadership-82
+      item: '[[w.wilkinson-chinese-history-new-manual]], ch. 39, §39.2, Table 43'
+  - edit:
+      id: cal.1968.china-leadership-36
+      base: e38f1f0d
+      kind: correct
+      set: {when: 'July 26–Aug. 6', date: '1968-07-26'}
+      unset: [at]
+  - check:
+      id: cal.1968.china-leadership-36
+      text: 'Check: eleven days, past the week the limit; Yang, I, 516, gives July 26 to Aug. 6, 1968 (n.61, the Nanning chronology); MLR, 259, gives the summer of 1968.'
+  - edit:
+      id: cal.1968.china-leadership-84
+      base: 4496786e
+      kind: reword
+      set: {when: '1968, summer (Chinese seasons)', at: 'before 1968-05'}
+  - cite:
+      id: cal.1968.china-leadership-84
+      item: '[[w.wilkinson-chinese-history-new-manual]], ch. 39, §39.2, Table 43'
+  - edit:
+      id: cal.1968.china-leadership-85
+      base: a1c8fc26
+      kind: reword
+      set: {when: '1968, autumn (Chinese seasons)', at: 'before 1968-08'}
+  - cite:
+      id: cal.1968.china-leadership-85
+      item: '[[w.wilkinson-chinese-history-new-manual]], ch. 39, §39.2, Table 43'
+  - edit:
+      id: cal.1968.china-leadership-122
+      base: dc40b078
+      kind: reword
+      set: {when: '1968, spring (Chinese seasons)', at: 'before 1968-02'}
+  - cite:
+      id: cal.1968.china-leadership-122
+      item: '[[w.wilkinson-chinese-history-new-manual]], ch. 39, §39.2, Table 43'
+  - edit:
+      id: cal.1968.china-leadership-124
+      base: e268bf32
+      kind: reword
+      set: {when: '1968, spring (Chinese seasons)', at: 'before 1968-02'}
+  - cite:
+      id: cal.1968.china-leadership-124
+      item: '[[w.wilkinson-chinese-history-new-manual]], ch. 39, §39.2, Table 43'
+  - edit:
+      id: cal.1962.china-mao-2
+      base: dfa7cd52
+      kind: reword
+      set: {when: '1962, autumn (Chinese seasons)', at: 'before 1962-08'}
+  - cite:
+      id: cal.1962.china-mao-2
+      item: '[[w.wilkinson-chinese-history-new-manual]], ch. 39, §39.2, Table 43'
+  - edit:
+      id: cal.1962.china-mao-3
+      base: 62da0097
+      kind: reword
+      set: {when: '1962, autumn (Chinese seasons)', at: 'before 1962-08'}
+  - cite:
+      id: cal.1962.china-mao-3
+      item: '[[w.wilkinson-chinese-history-new-manual]], ch. 39, §39.2, Table 43'

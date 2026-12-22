@@ -887,3 +887,35 @@ The patch `inbox/2026-12-17-li-zhisui-wait-c.yaml` stays empty. Only its `by:` l
 **Not read.** pp. 317-18, 320-38, 340-55, 357-79, 381-91, 393-401, 404-15, 417-68, 471-82, 488-517, 519 on are not read. Endnote 379 (Montgomery "again in 1961") is not read.
 
 **Leads.** p. 380, Montgomery's quote ("goal ... ruthlessly remove every obstacle") does not give its day on the page; the endnote for 379 says Mao met him again in 1961, so the page 379 is for a reader. p. 356 has generalizations on screening and refusals, to be placed in time by a reader. p. 469 has a Beida visit that starts on unread p. 468, and "Mao emerged from retreat". p. 403 runs to 404: Jiang Qing asks who suggested the opera; 404 is unread. Chen Yun's later return (for the gloss of `cal.1962.china-leadership-36`, C16) is not yet entered.
+
+## Chinese seasons (Sonnet reader, Dec. 21, 2026; patch `inbox/2026-12-21-chinese-seasons-a.yaml`)
+
+**The copy.** Drive `1VRSvBL2jKk5Ts5p5Rh9RUJ3-NDsiLuYM`; PDF page = printed + 36 (339-40), + 52 (396 on).
+
+**Pages read.** 339-40, 395-96, 407-08, 483, 494 (text layer).
+
+**Cites held up (C29).** Supports: 339 (summer 1960), 340, 396, 407-08, 483, 494. Season: 339, 407, 483 and 494 give a season in English; the Chinese edition gives it too.
+
+## Passed over
+
+Read page by page against the entries that cite each page.
+
+- 408, 1944 and the 1930s (Zhang Yufeng's birth, the Japanese occupation): outside the span.
+
+## Leads
+
+None.
+
+## Seasons run (reader chinese-seasons-haiku, Dec. 21, 2026; patch `inbox/2026-12-21-chinese-seasons-b.yaml`)
+
+**Copy.** Drive `1VRSvBL2jKk5Ts5p5Rh9RUJ3-NDsiLuYM` (746 PDF pages, text layer). Folio checked on the running heads: PDF 375 = p. 339, PDF 376 = p. 340, PDF 448 = p. 396, PDF 460 = p. 408, PDF 535 = p. 483, PDF 546 = p. 494 (PDF = printed + 36 to about p. 300, + 52 after the plates). Read on the text layer; the page images were not rendered for this run.
+
+**Pages read.** pp. 339–40, 396, 407–08, 483, 494, for the cites of `cal.1960.china-mao-10`, `cal.1960.china-mao-13`, `cal.1962.china-leadership-76`, `-77`, `cal.1962.china-mao-2`, `-3`, `cal.1967.china-mao-6`, `cal.1968.china-leadership-122`, `-124`.
+
+**Cites held up.** The season words are Li's own: "by the summer of 1960" (p. 339); "the fall of 1962" (p. 407); "In Shanghai, the fall of 1962" (p. 407); "the spring of 1967" (p. 483); "in the spring of 1968" (p. 494). The Chinese edition gives the same seasons as Chinese words (夏天開始, 1962年秋季, 1968年春天: `book-check` of `zhisui-mao-zedong-siren-yisheng`), so the Chinese reckoning governs the entries it dates (`when` "(Chinese seasons)" in the patch) and the English house season stands only for `cal.1967.china-mao-6`, where the Chinese text has no season word.
+
+**Passed over.** Not entered on this run: the other units on these pages (the 1959–60 Lushan and Wang Dongxing passages before p. 339; pp. 340–53 beyond the cited lines; pp. 396–408 beyond the cited lines; pp. 483–94 beyond the cited lines). The run read the cited passages; the rest of each page stands as unread for this run, for a second pass.
+
+## Leads
+
+- The 1962 Tenth Plenum date (Sept. 24–27) for Wang Jiaxiang and Ge Man (`cal.1962.china-leadership-76`, `-77`): Li gives none; the plenum's dates are in the calendar's own entries, not checked here.
