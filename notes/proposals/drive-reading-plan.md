@@ -83,6 +83,7 @@ Every batch is read by readers one after another (ruling 63): reader 1 works fro
 | W6 | The Middle East | 9 | 14 | 6,072 | 6,072 | 86 | 1 | 1 | 7 |
 | W7 | Korea, Japan and South Asia | 8 | 32 | 8,056 | 8,052 | 80 | 0 | 3 | 5 |
 | P1 | The press and the periodicals (read by date) | 10 | 10 | 2,665 | 2,665 | 37 | 1 | 0 | 9 |
+| P2 | FBIS Daily Report, 1960-62, and the CIA's daily bulletins (read by date, beside P1; added after the count, not in the total) | 96 | 101 | not counted | not counted | not set | | | |
 | O1 | Oral histories (JFK and RFK libraries) | 840 | 840 | 29,780 | 29,780 | 232 | 0 | 0 | 840 |
 | | Total | 1,525 | 1,695 | 443,980 | 429,291 | 5,102 | 101 | 50 | 1,374 |
 
