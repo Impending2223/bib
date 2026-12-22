@@ -11,6 +11,8 @@ Nothing else is special. Write "&", quotes, and dashes as themselves.
 import html
 import re
 
+from . import copies
+
 REF_RE = re.compile(r"\[\[([^\]|]+)(?:\|([^\]]+))?\]\]")
 URL = r"https?://(?:[^()\s]|\([^()\s]*\))+"     # a web address; it may hold (...): undocs.org/S/RES/232(1966)
 LINK_RE = re.compile(r"\[([^\[\]]+)\]\((" + URL + r")\)")   # [text](url), the one link pattern: 1 the text, 2 the url
@@ -115,11 +117,12 @@ def to_html(text, resolve=None):
             if shown == "\x01head":           # its head alone, the pinpoint and year after (works.py, BLUEBOOK FIRST CITE)
                 from . import works
                 full = works.split_full(full)[0]
-            m2 = re.match(r"^[^*\[]*\*[^*]+\*", full)
-            if not m2:
+            from .works import linked_head    # the whole title: its characters and English too (works.py, STYLE 12)
+            lead = linked_head(full)
+            if not lead:
                 return hold(to_html(full))
-            return hold(f'<a class="x xw xf" href="{_works_href(html.escape(eid))}">{_inline(m2.group(0))}</a>'
-                        + to_html(full[m2.end():]))
+            return hold(f'<a class="x xw xf" href="{_works_href(html.escape(eid))}">{_inline(lead)}</a>'
+                        + to_html(full[len(lead):]))
         if sf is not None:
             return hold(f'<a class="x xw" href="{_works_href(html.escape(eid))}">{_inline(shown or sf)}</a>')
         out = resolve(eid, shown) if resolve else None
@@ -135,7 +138,7 @@ def to_html(text, resolve=None):
             after = ppp.note_paren(url, m.group(1), m.string[:m.start()], m.string[m.end():])
         return hold(f'<a href="{html.escape(url)}">{_inline(m.group(1))}</a>' + after)
 
-    def whole(m):                            # WHOLE LINK: the paper, its date and page, one link to the copy
+    def whole(m, url=None):                  # WHOLE LINK: the paper, its date and page, one link to the copy
         cid, shown = m.group(1), m.group(2)
         sf = work_label(cid)
         if sf is None:
@@ -146,9 +149,15 @@ def to_html(text, resolve=None):
             if shown == "\x01head":
                 from . import works
                 label = works.split_full(label)[0]
-        return hold(f'<a href="{html.escape(m.group(4))}">{_inline(label + ", " + m.group(3))}</a>')
+        return hold(f'<a href="{html.escape(url or m.group(4))}">{_inline(label + ", " + m.group(3))}</a>')
+
+    def copy(m):                             # a page whose copy's address is in the register (copies.py)
+        url = copies.url_for(m.group(1), int(m.group(4)))
+        return whole(m, url) if url else m.group(0)
 
     t = WHOLE_RE.sub(whole, _at(text))
+    if "[[w." in t and copies.cite_re():
+        t = copies.cite_re().sub(copy, t)
     t = REF_RE.sub(ref, t)
     t = LINK_RE.sub(link, t)
     t = _inline(t)

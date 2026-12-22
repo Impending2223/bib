@@ -859,7 +859,8 @@ def main(dry, refresh):
         if t not in places:
             c = COUNTRY.get(g.get("country")) or ("rvn" if g.get("province") else None)
             places[t] = [c] if c else {"polities": ["?"], "doubtful": f"the gazetteer's country: {g.get('country')}"}
-    places = merged(old_pol.get("places"), places, refresh)
+    dated = {k: v for k, v in (old_pol.get("places") or {}).items() if ":" not in str(k)}   # tools/bib/parents.py's
+    places = {**merged(old_pol.get("places"), places, refresh), **dated}                    # rows: kept as they stand
 
     # threads: the table, every other top-level thread the US
     lst = series.lists["cal"]
@@ -872,7 +873,8 @@ def main(dry, refresh):
     threads = merged(old_pol.get("threads"), threads, refresh)
 
     pols = dict(POLITIES)
-    seen = {x for v in list(names.values()) + list(places.values()) + list(threads.values()) for x in row_polities(v)}
+    register = [v for k, v in places.items() if k not in dated]
+    seen = {x for v in list(names.values()) + register + list(threads.values()) for x in row_polities(v)}
     for pid in sorted(seen - set(pols) - {"?", None}):
         pols[pid] = {"name": OTHER_NAMES.get(pid, pid.replace("-", " ").title()), "tag": pid.upper()}
     pols = merged(old_pol.get("polities"), pols, refresh)

@@ -760,3 +760,41 @@ The calendar's notes said these things about the copy read; by the rule against 
 - `cal.1960-12-09.china-leadership-6`: ", image".
 - `cal.1961-08.china-3`: ", read on the image".
 - `cal.1961-10-14.china-leadership-7`: ", read on the page image".
+
+## Chinese seasons (Sonnet reader, Dec. 21, 2026; patch `inbox/2026-12-21-chinese-seasons-a.yaml`)
+
+**The copy.** Drive `1Fb2pT-0OZvyMccyoGrIoXfRGiHIegqSW`; image scan; PDF 163 = I, 164; 164 = 165; 412 = 416; 415 = 419; 457 = 461; 458 = 462.
+
+**Pages read.** I, 164-165, 416, 419, 461-462 (page images).
+
+**Cites held up (C29).** Supports: 165 (1960年春季), 416, 419 (1959冬和1960春之間), 462 (1961年夏).
+
+## Passed over
+
+Read page by page against the entries that cite each page.
+
+- I, 164, spring 1959: Dingxi grain shortage, Tongwei committee's charges and telephone meeting: outside the span.
+- I, 165, 1959 (the telephone meeting's demands and the double blow at rich middle peasants): outside the span.
+- I, 165, Aug.-Oct. 29, 1959: Tongwei anti-right struggle, Tian Buxiao's death: outside the span.
+- I, 416 top, 1958-59 (the prefectural work group and the restored cadres): outside the span.
+- I, 419, Sept.-Dec. 1959: village demolished, rations, Zhu's remark that whoever has no shame may ask the county for grain (after 1959年下半年以來): outside the span.
+- I, 462, Zeng Xisheng's two posts, the author's judgment that Anhui was worse: later commentary (C16), not a unit; outside the span's telling.
+
+## Leads
+
+- cal.1960.china-leadership-22: I, 165, Dou Minghai's sayings on the anti-right victories and Xi Daolong's transfer to Min county on condition of finishing procurement carry no year on the page; see Gansu sources.
+- I, 461 (not an assigned page, not cited by any entry): the Qingdao meeting of Aug.-Oct. 1960, the Apr.-May 1960 grain distribution meeting, Shu Tong's omission of Mao's one-finger passage: for a reader of I, 461.
+
+## Seasons run (reader chinese-seasons-haiku, Dec. 21, 2026; patch `inbox/2026-12-21-chinese-seasons-b.yaml`)
+
+**Copy.** Drive `1Fb2pT-0OZvyMccyoGrIoXfRGiHIegqSW` (1,205 PDF pages, scan, no text layer), read as page images at 100 dpi. Folio checked on each page's footer: PDF 164 = p. 165 (+1); PDF 412 = p. 416 (+4); PDF 415 = p. 419 (+4); PDF 418 = p. 422 (+4); PDF 458 = p. 462 (+4).
+
+**Pages read.** I, 165 (`cal.1960.china-leadership-22`, the spring 1960 words: 「寧餓死人，也不能向國家要糧食」, "1960年春季"; the note 43 of the Dingxi report of Jan. 12, 1961 at the foot); I, 416 (the Nanxiong heading; the note 18 report of July 31, 1960); I, 419 (`cal.1960.china-leadership-71`: "1959冬和1960春之間，糧食最緊張時"; the stop of rations); I, 462 (`cal.1961.china-leadership-30`: "1961年夏", the June, September and October figures, note 32, Gao Hua).
+
+**Cites held up.** All four pages: the figures, the names and the notes match the entries as the patch now has them. The season words are Chinese (春季, 冬和春, 夏, 夏), so the Chinese reckoning governs (`when` "(Chinese seasons)"; the authority cited).
+
+**Passed over.** Not entered on this run: the other units on these four pages (the Dingxi telephone conference, undated; the Tongwei and Nanxiong passages beyond the cited lines; the Shandong passage beyond the October figures).
+
+## Leads
+
+- The Dingxi telephone conference (I, 165): "定西地委書記寶明海在電話會議上說" carries no date.

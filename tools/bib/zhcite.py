@@ -24,14 +24,34 @@ STYLE
    is one paper, one date, one pinyin title.
 4. The check (`./bib check`, rule [zh-cite]): an error where a calendar note or gloss cites one of PAPERS in an old
    form (by name, not by its card, with a date after it: "[*Renmin ribao* 人民日报, Jan. 7, 1960](...)", "*Renmin
-   ribao*, May 25, 1969"; a title in 《》 or 〈〉 just before the paper; a dispatch's "Xinhua," just before it); a
-   warning, item by item, where the item has no English: a reader supplies it (the list:
-   notes/cjk/zh-cites-for-reader.tsv), never translated by eye in a script.
+   ribao*, May 25, 1969"; a title in 《》 or 〈〉 just before the paper; a dispatch's "Xinhua," just before it, or
+   its Xinhua credit after it, STYLE 8); a warning, item by item, where the item has no English: a reader supplies it
+   (the list: notes/cjk/zh-cites-for-reader.tsv), never translated by eye in a script; and a warning where a title in
+   a note, a gloss or a calendar line is glossed in 《》 or 〈〉 after a quoted title.
+   What was added on Dec. 22, 2026 (the *Hongqi* and the *Guangming ribao*, STYLE 7; the credits, STYLE 8) is a
+   warning until the script has been run on the data, an error after: `bound` tells by the *Guangming ribao*'s card,
+   which the script's `--write` adds. So the code can be merged before the run without failing the check. Two things
+   of the later papers stay warnings, a hand's to settle: a title in 《》 before one of them, and one of them cited by
+   name inside a parenthetical (the script leaves it where the brackets of the number's day would hide the
+   parenthetical from the notes' parser).
 5. The page prints the pinyin title in italics, without its quotation marks (`italic`, from page_form): '*Wujiang
    zuida de xiantan datong* 乌江最大的险滩打通 ("The biggest rapids of the Wu River are cleared")', short
    '*Wujiang zuida de xiantan datong*,'. Either paper's name, date and page print as one link to the page's
    copy (markup.py, WHOLE LINK).
 6. A card in a non-Latin script or in Vietnamese short of its transliteration, script or English: a warning (below).
+7. The *Hongqi* 红旗 (*Red Flag*) and the *Guangming ribao* 光明日报 (*Guangming Daily*), since Dec. 22, 2026: the
+   same forms, by their cards. The *Guangming ribao* is cited by date and page, as the *Renmin ribao*. The *Hongqi* is
+   cited by number (its card), in the form the calendar gives the *Peking Review*: '[[w.hongqi]], no. 14 (Nov. 1,
+   1966), 1–3'; 'no. 24 (1960)' where the day is not given; a citation by the day alone keeps the day. A number with
+   no year ("printed in *Hongqi* no. 5") is no citation by this rule and is left as written.
+8. The Xinhua credit (the owner, Dec. 19, 2026: "on RMRB items it's purely redundant"). A *Renmin ribao* item takes
+   none, neither in the parenthetical after its cite, "(Xinhua, Hanoi, the 6th)", nor as a sentence ending the note's
+   account of it, "Xinhua, Peking, the 13th.", nor on a photograph, "Photograph (Xinhua)" (`credits`). What else the
+   parenthetical says stays ("(Xinhua, Hanoi, the 6th, from the Liberation News Agency)": "(from the Liberation News
+   Agency)"), and so does a credit to another agency. Not touched: Xinhua's own bulletins (*Neibu cankao*, *Cankao
+   ziliao*), where it is the publisher; "Made public: ... by Xinhua"; the paper's own words, quoted. The dateline's
+   day and place go to the dating record (notes/guide/reading.md, "Citing a newspaper"). A mention of Xinhua beside a
+   *Renmin ribao* cite in any other form (`mentions`) is a reader's: notes/cjk/xinhua-credits-unsure.tsv.
 """
 import re
 
@@ -40,9 +60,13 @@ import re
 PAPERS = {
     "Renmin ribao": ("w.renmin-ribao", "人民日报", "People's Daily"),
     "Cankao xiaoxi": ("w.cankao-xiaoxi", "参考消息", "Reference News"),
+    "Hongqi": ("w.hongqi", "红旗", "Red Flag"),
+    "Guangming ribao": ("w.guangming-ribao", "光明日报", "Guangming Daily"),
 }
-PAPER_ALT = {"Cankao Xiaoxi": "Cankao xiaoxi", "Renmin Ribao": "Renmin ribao"}   # read as PAPERS' form
-PZ_ALT = {"人民日報": "人民日报", "參考消息": "参考消息"}
+LATER = ("Hongqi", "Guangming ribao")            # STYLE 7: bound since the run of Dec. 2026 (STYLE 4)
+PAPER_ALT = {"Cankao Xiaoxi": "Cankao xiaoxi", "Renmin Ribao": "Renmin ribao",   # read as PAPERS' form
+             "Guangming Ribao": "Guangming ribao"}
+PZ_ALT = {"人民日報": "人民日报", "參考消息": "参考消息", "紅旗": "红旗", "光明日報": "光明日报"}
 CARDS = {v[0]: k for k, v in PAPERS.items()}
 
 CJK_CH = r"\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff"
@@ -51,13 +75,15 @@ PNAMES = "|".join(re.escape(p) for p in list(PAPERS) + list(PAPER_ALT))
 CARD_RE = r"\[\[(?P<card>" + "|".join(re.escape(c) for c in CARDS) + r")\]\]"
 MON = r"(?:Jan\.|Feb\.|Mar\.|Apr\.|May|June|July|Aug\.|Sept\.|Oct\.|Nov\.|Dec\.)"
 DATE = MON + r" \d{1,2}, \d{4}"
+ISSUE = r"nos?\. \d{1,3}(?:[–-]\d{1,3}| and \d{1,3})? \((?:" + DATE + r"|\d{4})\)"        # the *Hongqi* (STYLE 7)
+WHEN = r"(?:" + DATE + r"|" + ISSUE + r")"
 PIN = r"\d{1,2}(?:[–-]\d{1,2})?(?:, \d{1,2}(?:[–-]\d{1,2})?)*"
 
 # The item's title in the long form, just before its paper's card: '"pinyin" 字 ("English"), ' (English optional).
 ITEM = re.compile(r'"(?P<py>[^"]+)" (?P<zh>(?![《〈])[^"()\[\]]*?[' + CJK_CH + r'][^"()\[\]]*?(?<![》〉]))'
                   r'(?: \((?P<tr>(?:[^()]|\([^()]*\))*)\))?, (?=' + CARD_RE + ")")
 CARD = re.compile(CARD_RE)
-AFTER_CARD = re.compile(r", \[?(?P<date>" + DATE + r")")
+AFTER_CARD = re.compile(r", \[?(?P<date>" + WHEN + r")")
 # an author's characters and translation, dropped in the short form: ' 观察家 [Observer]', ' 杜若湘'
 AU_GLOSS = re.compile(r" [" + CJK_CH + r"·]+(?: \[[^\]]+\])?")
 
@@ -153,28 +179,188 @@ def italic(text):
 # ---------------------------------------------------------------- the check (STYLE 4)
 
 PZS = "|".join(re.escape(x) for x in [v[1] for v in PAPERS.values()] + list(PZ_ALT))
-BY_NAME = re.compile(r"\[?\*(?:" + PNAMES + r")\*(?: 《?(?:" + PZS + r")》?)?(?: \(\*[^*]+\*\))?\]?,? \[?" + DATE)
+FIRST_TWO = "|".join(p for p in list(PAPERS) + list(PAPER_ALT) if PAPER_ALT.get(p, p) not in LATER)
+BY_NAME = re.compile(r"\[?\*(?:" + FIRST_TWO + r")\*(?: 《?(?:" + PZS + r")》?)?(?: \(\*[^*]+\*\))?\]?,? \[?" + DATE)
+# STYLE 7: the *Guangming ribao* by name, in italics or plain; the *Hongqi* by name with a day, or a number and a year
+_GM = r"(?<![\w*])(?P<gi>\*?)Guangming [Rr]ibao(?P=gi)(?: 《?光明日[报報]》?)?"
+GM_CITE = re.compile(_GM + r",? (?=" + DATE + ")")
+_NO = r"(?P<no>nos?\. \d{1,3}(?:[–-]\d{1,3}| and \d{1,3})?)"
+HQ_CITE = re.compile(r"(?<![\w*])(?P<hi>\*?)Hongqi(?P=hi)(?: 《?[红紅]旗》?)?(?: \(\*?Red Flag\*?\))?,? (?:"
+                     r"(?P<y1>19\d\d),? " + _NO + r"(?: \((?P<d1>" + DATE + r")\))?"
+                     r"|" + _NO.replace("<no>", "<no2>") + r"(?:,| of)? \(?(?:(?P<d2>" + DATE + r")|(?P<y2>19\d\d))\)?(?!\d)"
+                     r"|(?P<d3>" + DATE + r"))")
+
+
+def hongqi(m):
+    """A citation of the *Hongqi* (HQ_CITE) in its one form, before its card: '*Hongqi*, no. 14 (Nov. 1, 1966)'."""
+    no, when = m.group("no") or m.group("no2"), m.group("d1") or m.group("d2") or m.group("y1") or m.group("y2")
+    return f"*Hongqi*, {no} ({when})" if no else f"*Hongqi*, {m.group('d3')}"
 BRACKETS = re.compile(r"(?:^|[\s\"(])[《〈](?:[^《〈》〉]|[《〈][^《〈》〉]*[》〉])*[》〉](?: \((?:[^()]|\([^()]*\))*\))?,? "
                       r"(?:\[?\*(?:" + PNAMES + r")\*|" + CARD_RE + ")")
-GLOSSED = re.compile(r'" [《〈]')
+GLOSSED = re.compile(r'" (?:《(?:[^《》]|《[^《》]*》)*》|〈(?:[^〈〉]|〈[^〈〉]*〉)*〉)(?![\u3400-\u9fff])')
 XINHUA = re.compile(r"(?:^|[.;(] |\), |\" )Xinhua, (?:\[?\*(?:" + PNAMES + r")\*|" + CARD_RE + ")")
 
 
-def text_problems(text):
+GLOSS_MSG = ("a Chinese title glossed in 《》 or 〈〉 after a quoted title: '\"pinyin\" 字 (\"English\")' "
+             "(L7; python3 tools/works/zh_cites.py --write, or by hand where it cannot)")
+
+
+# ---------------------------------------------------------------- the Xinhua credit (STYLE 8)
+
+RMRB = r"\[\[w\.renmin-ribao\]\], (?:\[[^\]]+\]\([^)\s]+\)|" + DATE + r"(?:, " + PIN + r")?)"
+_X = r"(?:Xinhua|新华社|新華社)"
+_NTH = r"the (?P<nth>\d{1,2})(?:st|nd|rd|th)"
+_LINE = re.compile(r"^" + _X + r"(?:, (?:(?P<zh>[" + CJK_CH + r"]{2,6}?)(?P<zn>[一二三四五六七八九十]{1,3})日[电電讯訊]"
+                   r"|(?P<undated>undated)"
+                   r"|(?:(?P<place>(?!the\b|from\b|from:)[A-Z][^\W\d_]*(?:[ '’-][A-Z][^\W\d_]*){0,3})(?:, |$))?"
+                   r"(?:" + _NTH + r"|(?P<md>" + MON + r" \d{1,2}))?))?(?P<rest>.*)$")
+CITY = {"上海": "Shanghai", "广州": "Guangzhou", "哈尔滨": "Harbin", "武汉": "Wuhan", "沈阳": "Shenyang",
+        "南京": "Nanjing", "杭州": "Hangzhou", "昆明": "Kunming", "天津": "Tianjin", "北京": "Peking"}
+_PAREN = re.compile(r"(?P<cite>" + RMRB + r") \((?P<in>(?:[^()]|\([^()]*\))*?" + _X + r"(?:[^()]|\([^()]*\))*)\)")
+_SENT = re.compile(r"(?<=[.)] )(?P<in>" + _X + r"(?:, [^.]*|))\.(?= |$)")
+_PHOTO = re.compile(r"Photograph(?P<in> \((?:Xinhua|(?P<who>[A-Z][^()]*), released by Xinhua)\)), (?=" + RMRB + ")")
+_NOT_ONE = re.compile(_X + r"(?:'s \*(?:Cankao|Neibu)|, \*(?:Cankao|Neibu)| ribao|-?men\b)")
+
+
+def _num(t):
+    d = {c: i for i, c in enumerate("一二三四五六七八九", 1)}
+    if "十" not in t:
+        return d.get(t)
+    a, b = t.split("十", 1)
+    return (d.get(a) if a else 1) * 10 + (d.get(b) if b else 0)
+
+
+def dateline(words):
+    """A credit's words read: (place or None, day of the month, 'Mon. D' or None, what follows them) or None where
+    they are not a credit's."""
+    m = _LINE.match(words)
+    if not m:
+        return None
+    place, day = m.group("place"), m.group("md")
+    if m.group("zh"):
+        place = CITY.get(m.group("zh"))
+        if place is None:
+            return None
+        day = _num(m.group("zn"))
+    elif m.group("nth"):
+        day = int(m.group("nth"))
+    elif m.group("undated"):
+        day = "undated"
+    return place, day, m.group("rest")
+
+
+def credits(text):
+    """[(start, end, what stands in its place, place, day, the credit)]: each Xinhua credit on a *Renmin ribao* item
+    whose words are read whole (STYLE 8)."""
+    out = []
+    if not text or "w.renmin-ribao]]" not in text or not re.search(_X, text):
+        return out
+    for m in _PAREN.finditer(text):
+        words = m.group("in")
+        lead, sep, tail = words.rpartition(", Xinhua") if not re.match(_X, words) else ("", "", words)
+        if sep:
+            if re.search(_X, lead) or re.search(r"\bthe$", lead):
+                continue
+            tail = "Xinhua" + tail
+        r = dateline(tail)
+        if r is None or not re.match(_X, tail):
+            continue
+        place, day, rest = r
+        keep = None
+        if rest == "":
+            keep = ""
+        elif rest.startswith(", from ") or rest.startswith(": "):
+            keep = rest[2:].strip()
+        if keep is None or re.search(_X, keep) or (lead and keep):
+            continue
+        keep = lead or keep
+        out.append((m.end("cite"), m.end(), f" ({keep})" if keep else "", place, day, words))
+    for m in _SENT.finditer(text):
+        before = text[:m.start()]
+        if not re.search(RMRB, before) or re.search(r"(?:To check|Check|Made public): [^.]*$", before):
+            continue
+        if not re.search(r"(?:The words: .*\(" + DATE + r"(?:, " + PIN + r")?\)\. |" + RMRB + r"(?: \([^()]*\))?\. )$", before):
+            continue
+        r = dateline(m.group("in"))
+        if r is None:
+            continue
+        place, day, rest = r
+        if rest == "":
+            end = m.end() + (1 if text[m.end():m.end() + 1] == " " else 0)
+            start = m.start() if end > m.end() or not text[:m.start()].endswith(" ") else m.start() - 1
+            out.append((start, end, "", place, day, m.group("in")))
+        elif rest.startswith(": ") and not re.search(_X, rest):
+            keep = rest[2:]
+            out.append((m.start(), m.end(), keep[:1].upper() + keep[1:] + ".", place, day, m.group("in")))
+    for m in _PHOTO.finditer(text):
+        out.append((m.start("in"), m.end("in"), f" ({m.group('who')})" if m.group("who") else "", None, None,
+                    m.group("in").strip(" ()")))
+    return sorted(out, key=lambda x: x[0])
+
+
+def mentions(text):
+    """[(the words about it, why)]: Xinhua named beside a *Renmin ribao* item in a form `credits` does not read, and
+    which may be a credit (STYLE 8): for a reader."""
+    out = []
+    if not text or not ("w.renmin-ribao]]" in text or re.search(r"Renmin ribao", text)):
+        return out
+    done = [(a, b) for a, b, *_ in credits(text)]
+    for m in re.finditer(_X, text):
+        if any(a <= m.start() < b for a, b in done) or _NOT_ONE.match(text, m.start()):
+            continue
+        before, after = text[max(0, m.start() - 200):m.start()], text[m.end():m.end() + 120]
+        why = None
+        if re.search(RMRB + r" \([^()]*$", before):
+            why = "in the parenthetical after the cite, with other words"
+        elif re.search(r"(?:^|[.)] )$", before) and after[:1] == "," and "w.renmin-ribao]]" in text[:m.start()]:
+            why = "a sentence of its own, with other words"
+        elif re.search(r"(?:The words|word): [^.]*$", before) and "w.renmin-ribao]]" in text[:m.start()]:
+            why = "the paper's own dateline, quoted as its words"
+        elif re.match(r"(?:, [A-Z][\w ]+)?,? (?:the \d+\w\w)?\.? ?(?:, )?\[\[w\.renmin-ribao", after):
+            why = "between an item's title and the paper"
+        elif re.search(r"[\")], $", before) and re.match(r", [A-Z]\w+, the \d", after):
+            why = "after an item's title, the paper not given beside it"
+        elif re.match(r" (?:dispatch|report\b)", after) and "w.renmin-ribao]]" in text and \
+                re.search(r"(?:Check: |; |\ba |the )[^.]*$", before):
+            why = "a dispatch named in the note's reasoning"
+        elif re.search(r"Renmin ribao\*?, " + DATE + r"[^.;]{0,12}\($", before) or \
+                re.match(r" \([^()]*Renmin ribao\* of ", after):
+            why = "in a comparison of accounts, the paper cited by name"
+        if why:
+            out.append((text[max(0, m.start() - 90):m.end() + 110], why))
+    return out
+
+
+def bound(series):
+    """True once the script of Dec. 22, 2026 has been run on the data (STYLE 4)."""
+    return "w.guangming-ribao" in series.works.cards
+
+
+def text_problems(text, bound=True):
     """[(level, message)] for one note or gloss text."""
     out = []
+    late = "error" if bound else "warn"
+    named = [m for rx in (GM_CITE, HQ_CITE) for m in rx.finditer(text or "")]
+    if named:                                    # inside a parenthetical: a warning, for the brackets of a number's day
+        prose = all(text[:m.start()].count("(") > text[:m.start()].count(")") for m in named)
+        out.append(("warn" if prose else late, "the *Hongqi* or the *Guangming ribao* cited by name: by its card, '[[w.hongqi]], no. 14 "
+                          "(Nov. 1, 1966), 1–3', '[[w.guangming-ribao]], Feb. 11, 1961, 3' (C21, L7)"))
+    if text and credits(text):
+        out.append((late, "a Xinhua credit on a *Renmin ribao* item: dropped, its day and place to the dating record "
+                          "(notes/guide/reading.md, \"Chinese-language citations\")"))
     if not text or not (any(p in text for p in list(PAPERS) + list(PAPER_ALT)) or any(c in text for c in CARDS)):
         return out
     if BY_NAME.search(text):
         out.append(("error", "a Chinese paper cited by name: by its card, '[[w.renmin-ribao]], [Jan. 8, 1960, 1](url)' "
                              "(C21, L7)"))
-    if BRACKETS.search(text):
-        out.append(("error", "a title in 《》 or 〈〉 before a Chinese paper: no marks round a title (L7)"))
+    b = BRACKETS.search(text)
+    if b:
+        later = any(f"*{p}*" in b.group(0) or f"[[{PAPERS[p][0]}]]" in b.group(0) for p in LATER)
+        out.append(("warn" if later else "error", "a title in 《》 or 〈〉 before a Chinese paper: no marks round a title (L7)"))
     if XINHUA.search(text):
         out.append(("error", "a dispatch's \"Xinhua,\" before a Chinese paper: dropped (L7)"))
-    if GLOSSED.search(text) and not BRACKETS.search(text):
-        out.append(("warn", "a Chinese title glossed in 《》 or 〈〉 after a quoted title: '\"pinyin\" 字 (\"English\")' "
-                            "(L7; python3 tools/works/zh_cites.py --write, or by hand where it cannot)"))
+    if GLOSSED.search(text) and not b:
+        out.append(("warn", GLOSS_MSG))
     for m, key in items(text):
         before = text[m.start() - 1:m.start()] if m.start() else ""
         if before and (before.isalnum() or before in ":,"):
@@ -218,17 +404,19 @@ def card_problems(series):
 
 
 def problems(series):
-    """[(level, entry id, message)] for every calendar note and gloss (STYLE 4)."""
-    out = []
+    """[(level, entry id, message)] for every calendar note, gloss and line (STYLE 4)."""
+    out, held = [], bound(series)
     for lst in series.lists.values():
         for _, e in lst.entries():
+            if lst.kind == "calendar" and isinstance(e.get("c"), str) and GLOSSED.search(e["c"]):
+                out.append(("warn", e.get("id"), "in the line, " + GLOSS_MSG))
             g = e.get("gloss")
             gl = [g] if isinstance(g, dict) else (g if isinstance(g, list) else [])
             texts = [e.get("n")] + [x.get("text") if isinstance(x, dict) else x for x in gl]
             for t in texts:
                 for tt in (t if isinstance(t, list) else [t]):
                     if isinstance(tt, str):
-                        for lvl, msg in text_problems(tt):
+                        for lvl, msg in text_problems(tt, held):
                             out.append((lvl, e.get("id"), msg))
     return out
 

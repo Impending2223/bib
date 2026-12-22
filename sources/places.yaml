@@ -60,6 +60,11 @@
   name: Akrotiri
   zone: Asia/Famagusta
   in: uk
+- key: aksai-chin
+  name: Aksai Chin
+  zone: Asia/Shanghai
+  in: prc
+  kind: region
 - key: alabama
   name: Alabama
   zone: America/Chicago
@@ -90,6 +95,7 @@
   name: Albertville
   zone: Africa/Lubumbashi
   in: zr
+  region: katanga
 - key: albion-mi
   name: Albion, Mich.
   zone: America/Detroit
@@ -425,6 +431,11 @@
   name: Axum
   zone: Africa/Addis_Ababa
   in: et
+- key: azad-kashmir
+  name: Azad Kashmir
+  zone: Asia/Karachi
+  in: pk
+  kind: region
 - key: ba-diem
   name: Bà Điểm
   zone: Asia/Ho_Chi_Minh
@@ -584,6 +595,11 @@
   name: Bangkok
   zone: Asia/Bangkok
   in: th
+- key: bangladesh
+  name: Bangladesh
+  zone: Asia/Dhaka
+  in: pk
+  kind: region
 - key: bangor
   name: Bangor, Me.
   zone: America/New_York
@@ -934,6 +950,11 @@
   zone: Europe/Berlin
   in: ddr
   kind: region
+- key: biafra
+  name: Biafra
+  zone: Africa/Lagos
+  in: ng
+  kind: region
 - key: bien-hoa
   name: Biên Hòa
   zone: Asia/Ho_Chi_Minh
@@ -1036,6 +1057,7 @@
   name: Bir Gafgafa
   zone: Africa/Cairo
   in: uar
+  region: sinai
 - key: birch-grove
   name: Birch Grove
   zone: Europe/London
@@ -2080,6 +2102,7 @@
   name: Dacca
   zone: Asia/Dhaka
   in: pk
+  region: bangladesh
 - key: dailing
   name: Dailing
   zone: Asia/Shanghai
@@ -2592,6 +2615,7 @@
   name: Elisabethville
   zone: Africa/Lubumbashi
   in: zr
+  region: katanga
 - key: elizabeth-nj
   name: Elizabeth, N.J.
   zone: America/New_York
@@ -2624,6 +2648,8 @@
   name: Enugu
   zone: Africa/Lagos
   in: ng
+  region:
+    - {key: biafra, from: '1967-05-30', until: '1970-01-14'}
 - key: erfurt
   name: Erfurt
   zone: Europe/Berlin
@@ -3044,6 +3070,11 @@
   name: Gilchrist County, Fla.
   zone: America/New_York
   st: FL
+- key: gilgit-and-baltistan
+  name: Gilgit and Baltistan
+  zone: Asia/Karachi
+  in: pk
+  kind: region
 - key: gio-linh
   name: Gio Linh
   zone: Asia/Ho_Chi_Minh
@@ -4462,6 +4493,7 @@
   name: Kamina
   zone: Africa/Lubumbashi
   in: zr
+  region: katanga
 - key: kampala
   name: Kampala
   zone: Africa/Kampala
@@ -4522,6 +4554,11 @@
   name: Kashgar
   zone: Asia/Shanghai
   in: prc
+- key: katanga
+  name: Katanga
+  zone: Africa/Lubumbashi
+  in: zr
+  kind: region
 - key: kathmandu
   name: Kathmandu
   zone: Asia/Kathmandu
@@ -5599,6 +5636,7 @@
   name: Manokwari
   zone: Asia/Jayapura
   in: nl
+  region: west-new-guinea
 - key: mansfield-oh
   name: Mansfield, Ohio
   zone: America/New_York
@@ -5776,6 +5814,7 @@
   name: Merauke
   zone: Asia/Jayapura
   in: nl
+  region: west-new-guinea
 - key: merced
   name: Merced
   zone: America/Los_Angeles
@@ -8079,6 +8118,11 @@
   name: Shahu
   zone: Asia/Shanghai
   in: prc
+- key: shaksgam-valley
+  name: the Shaksgam Valley
+  zone: Asia/Shanghai
+  in: pk
+  kind: region
 - key: shandan
   name: Shandan
   zone: Asia/Shanghai
@@ -8268,6 +8312,11 @@
   name: Simao
   zone: Asia/Shanghai
   in: prc
+- key: sinai
+  name: Sinai
+  zone: Africa/Cairo
+  in: uar
+  kind: region
 - key: singapore
   name: Singapore
   zone: Asia/Singapore
@@ -9567,6 +9616,11 @@
   name: West Berlin
   zone: Europe/Berlin
   in: de
+- key: west-new-guinea
+  name: West New Guinea
+  zone: Asia/Jayapura
+  in: nl
+  kind: region
 - key: west-point
   name: West Point, N.Y.
   zone: America/New_York

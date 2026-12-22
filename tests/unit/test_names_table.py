@@ -122,3 +122,94 @@ def test_register_rule(monkeypatch):
     monkeypatch.setattr(N, "fixes", lambda: {})
     out = list(N.problems(None))
     assert [m.split(":")[0] for _, m in out] == ["badr"]               # a second man's characters stay (x, x-2)
+
+
+class _Cal:
+    def __init__(self, *es):
+        self.es = es
+
+    def entries(self):
+        return [(None, e) for e in self.es]
+
+
+class _Series:
+    def __init__(self, *es):
+        self.lists = {"cal": _Cal(*es)}
+
+
+def _register(monkeypatch, tmp_path, text):
+    p = tmp_path / "people.yaml"
+    p.write_text(text, encoding="utf-8")
+    monkeypatch.setattr(lives, "register_path", lambda: str(p))
+
+
+SAME = ("zhang-wei: {name: Zhang Wei, chars: 张葳, polity: prc}\n"
+        "zhang-wei-2: {name: Zhang Wei, chars: 张维, polity: prc}\n"
+        "zhang-wei-3: {name: Zhang Wei, chars: 张维, polity: prc, apart: [zhang-wei-2]}\n")
+
+
+def test_two_men_of_the_same_characters_are_not_joined(monkeypatch, tmp_path):
+    es = [{"id": f"cal.{k}", "c": "Zhang Wei 张维 attends.", "tags": [f"name:{k}"]} for k in ("zhang-wei-2", "zhang-wei-3")]
+    for text in (SAME, SAME.replace("Zhang Wei, chars: 张维, polity: prc, apart", "Chang Wei, chars: 张维, polity: prc, apart")):
+        _register(monkeypatch, tmp_path, text)
+        _, _, joins, fill, strip, retags = A.plan(_Series(*es))
+        assert (joins, fill, strip, retags) == ([], [], [], [])
+
+
+def test_a_tag_goes_to_neither_of_two_men_of_the_characters(monkeypatch, tmp_path):
+    e = {"id": "cal.x", "c": "Zhang Wei 张维 attends.", "tags": ["name:zhang-wei"]}
+    _register(monkeypatch, tmp_path, SAME)
+    assert A.plan(_Series(e))[-1] == []                                # 张维 is two men: the tag stays for a reader
+    _register(monkeypatch, tmp_path, "".join(SAME.splitlines(True)[:2]))
+    assert A.plan(_Series(e))[-1] == [("cal.x", "zhang-wei", "zhang-wei-2")]      # one man: as before
+
+
+# ---- a transcription, for the note's "Names:" (nameforms STYLE 5)
+def _table(monkeypatch, *rows):
+    rows = [dict(key=k, form=f, true_cjk=v, fix="") for k, f, v in rows]
+    monkeypatch.setattr(N, "table", lambda: rows)
+    N._VERDICTS.clear()
+
+
+def test_transcribed(monkeypatch):
+    monkeypatch.setattr(lives, "register", lambda: {"zhou-enlai": {"name": "Zhou Enlai"}})
+    _table(monkeypatch, ("badr", "巴德尔", "no"), ("sihanouk", "诺罗敦·西哈努克", "no"), ("sihanouk", "西哈努克", "?"),
+           ("kim", "金日成", "yes"), ("x", "孙中山", "?"), ("", "托洛茨基", "no"))
+    assert N.transcribed("巴德尔", "badr") and N.transcribed("巴德尔")
+    assert N.transcribed("西哈努克", "sihanouk")                 # his other run settles it
+    assert not N.transcribed("金日成", "kim") and not N.transcribed("孙中山", "x")
+    assert N.transcribed("托洛茨基", "trotsky")                  # no row of his: the run's
+    assert not N.transcribed("周恩来", "zhou-enlai", "Zhou Enlai")    # a line newer than the table
+    N._VERDICTS.clear()
+
+
+def test_names_sentence_of_a_transcribed_name(monkeypatch):
+    from bib import cjk
+    monkeypatch.setattr(lives, "register", dict)
+    _table(monkeypatch, ("badr", "巴德尔", "no"), ("zhou-enlai", "周恩来", "yes"))
+
+    class Lk:
+        def names_resolved(self, toks, keys, chars=None):
+            return [(t, {"Badr": "#badr", "Zhou Enlai": "#zhou-enlai"}[t]) for t in toks]
+
+    class S:
+        lists, _cjk_names, _cjk_linker = {}, {}, Lk()
+    e = {"id": "t", "c": "Zhou Enlai 周恩来 receives Badr 巴德尔.", "n": "[[w.x]], 3. Names: Zhou Enlai, Badr."}
+    assert cjk.plan(S(), e) == ([("Zhou Enlai", "周恩来")], [])  # his characters nowhere, not in "Characters:" either
+    N._VERDICTS.clear()
+
+
+# ---- the authority column, a table out of date (table.py STYLE 8, 9)
+def test_changes_and_stale(monkeypatch, tmp_path):
+    def row(k, f, **o):
+        return {**dict.fromkeys(T.COLS, ""), "key": k, "form": f, **o}
+    old = [row("a", "A", seen="1"), row("b", "B")]
+    assert T.changes(old, [row("a", "A", seen="9", where="x"), row("b", "B")]) == ([], [], [])
+    new = [row("a", "A", authority="wikidata:Q1"), row("c", "C")]
+    assert T.changes(old, new) == ([("c", "C")], [("b", "B")], [("a", "A")])
+    monkeypatch.setattr(T, "OUT", str(tmp_path / "t.tsv"))
+    assert "not there" in T.stale(new)
+    (tmp_path / "t.tsv").write_text("x")
+    monkeypatch.setattr(N, "table", lambda: old)
+    assert T.stale(old) == ""
+    assert "1 rows to add, 1 to drop, 1 changed" in T.stale(new)

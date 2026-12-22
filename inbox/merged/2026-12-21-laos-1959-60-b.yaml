@@ -1,0 +1,214 @@
+patch: 2026-12-21-laos-1959-60-b
+by: laos-1959-60-b (Haiku reader), Dec. 21, 2026
+ops:
+- add:
+    entry:
+      id: cal.1960.laos-17
+      when: 1960, early
+      date: '1960'
+      at: before 1960-01
+      thread: laos
+      c: 'Guerrilla raids on government outposts fall off. Vientiane''s control over thousands of villages is systematically subverted: the Pathet Lao get their own agents elected village headmen.'
+      n: '[[w.dommen-conflict-in-laos-1964]], 129–31 (the raids "decreased in frequency at the beginning of 1960"; the village method, and the agents sent for a year''s education at Hanoi or Peking, 130–31, is Dommen''s account, undated in its detail). Check: the day the decline in raids begins; Dommen gives only the beginning of 1960.'
+      tags:
+      - a:polity:la
+      - ok:fields-place
+- add:
+    entry:
+      id: cal.1960.laos-13
+      when: '1960'
+      date: '1960'
+      thread: laos
+      c: The government announces that it has let Prince Souphanouvong, held in his prison barracks, instruct the NLHS candidates from there to contest the election according to the rules.
+      n: '[[w.dommen-conflict-in-laos-1964]], 129 (the announcement, "do the best they could"; the NLHS deputies still awaiting trial in their barracks and so unable to run). See [[cal.1960-03-15.laos]] (the NLHX asks for access to Souphanouvong for instructions before filing). Check: the day of the announcement; Dommen gives only the preparations for the election. Names: Souphanouvong.'
+      tags:
+      - name:souphanouvong
+      - a:polity:la
+- add:
+    entry:
+      id: cal.1960-04.laos
+      when: Apr.
+      date: 1960-04
+      thread: laos
+      c: Royal Army units concentrated in the north last summer are sent south for mopping-up operations against the Pathet Lao, to make the countryside safe for balloting. Discipline is meted out as a warning; not infrequently a whole village is set afire.
+      n: '[[w.dommen-conflict-in-laos-1964]], 132 (the dispatch "as the 1960 election campaign approached its climax"; Pathet Lao cadres arrange anonymous denunciations of villagers, 132). Check: the month; the text dates the dispatch only to the campaign''s approach to its climax, before the balloting.'
+      tags:
+      - a:polity:la
+- add:
+    entry:
+      id: cal.1960-04.laos-2
+      when: Apr.
+      date: 1960-04
+      thread: laos
+      c: A Foreign Service officer tells an observer at Savannakhet that, before the voting, he saw CIA agents hand bagfuls of money to village headmen.
+      n: '[[w.dommen-conflict-in-laos-1964]], 133 (the officer and the observer are not named; "prior to the voting"; the author''s "inescapable conclusion" that the United States bought votes is his judgment and is not told). Check: the day; the text gives only the month, before the balloting.'
+      tags:
+      - a:polity:la
+      - ok:fields-place
+- add:
+    entry:
+      id: cal.1960-04-22.laos-13
+      when: Apr. 22
+      date: '1960-04-22'
+      thread: laos
+      c: An observer at Sam Neua sees Royal Army soldiers drop progovernment campaign leaflets from planes. The NLHS candidate there tells him he knows the legal opposition has no chance, but will stand in accordance with Souphanouvong's instructions.
+      n: '[[w.dommen-conflict-in-laos-1964]], 133 (the observer and the candidate are not named; "two days before the election"). Check: the day; two days before the vote is Apr. 22 only if the vote was Apr. 24 ([[cal.1960-04-24.laos]]). Names: Souphanouvong.'
+      tags:
+      - name:souphanouvong
+      - a:polity:la
+- add:
+    entry:
+      id: cal.1961-08-02.laos
+      when: Aug. 2
+      date: '1961-08-02'
+      thread: laos
+      c: 'The chief Chinese delegate to the second Geneva Conference, as NCNA reports from Geneva, says China''s agreement to the French right to train the Lao army was an indication of confidence in France: had it foreseen that the right would pass to the United States, China would not have agreed to it.'
+      n: '[[w.dommen-conflict-in-laos-1964]], 136 and n.3 (the words quoted with the note). To check: New China News Agency, Geneva, Aug. 2, 1961 (cited by [[w.dommen-conflict-in-laos-1964]], 136 n.3). Check: the delegate''s name and the day of the statement; Dommen gives neither.'
+      tags:
+      - a:polity:la
+      place: geneva
+- add:
+    entry:
+      id: cal.1961.vietnam
+      when: 1961, late
+      date: '1961'
+      thread: vietnam
+      c: In South Vietnam a secret People's Revolutionary Party is formed, described as a Marxist-Leninist party with the mission of leading the National Front.
+      n: '[[w.dommen-conflict-in-laos-1964]], 134 (the party "described as" such, formed at the end of 1961). Check: the day; Dommen dates it only to the end of 1961.'
+      tags:
+      - a:polity:rvn
+- add:
+    entry:
+      id: cal.1962-05.vietnam
+      when: May
+      date: 1962-05
+      thread: vietnam
+      c: 'A document captured from local insurgents tells cadres that the People''s Revolutionary Party is only apparently independent: in reality it is the Lao Dong Party, north and south, under its Central Committee.'
+      n: '[[w.dommen-conflict-in-laos-1964]], 134 (the document "captured from local insurgents in May, 1962"; its own date is not given). Check: the day of the capture and the document''s date.'
+      tags:
+      - a:polity:rvn
+- edit:
+    id: cal.1960-04-24.laos
+    base: 35a12cc4
+    set:
+      n: 'FRUS 1958–60, XVI, docs. [334](https://history.state.gov/historicaldocuments/frus1958-60v16/d334), [336](https://history.state.gov/historicaldocuments/frus1958-60v16/d336), [337](https://history.state.gov/historicaldocuments/frus1958-60v16/d337), [338](https://history.state.gov/historicaldocuments/frus1958-60v16/d338) (Dulles to the NSC, Apr. 28). [[w.guan-vietnamese-communists-relations-with]], 138–139 (an RLG landslide; the election rigged, it seems with CIA agents'' help; at Sam Neua the NLHX candidate 13 votes, the RLG''s 6,508). [[w.dommen-conflict-in-laos-1964]], 129, 132–33 (the elections set for the first Sunday in April, 129; only nine NLHS candidates ran, 129; the progovernment candidates in the six Champassak districts 90 per cent or more, 132; the rigging: the returns in the Santiphab and Savannakhet districts, the Interior Ministry telegram to Pakse, CIA money in Savannakhet; cited by [[w.guan-vietnamese-communists-relations-with]], 139 n.23). Check: the election day: Dommen gives no day, only the first Sunday in April as the date set (129). To check: [[w.rust-before-the-quagmire]]; [[w.jacobs-universe-unraveling]]; [[w.fall-anatomy-of-a-crisis]]; [[w.stevenson-end-of-nowhere]];'
+- edit:
+    id: cal.1960-08-09.laos
+    base: 2a6b4fa1
+    set:
+      n: 'FRUS 1958–60, XVI, docs. [355](https://history.state.gov/historicaldocuments/frus1958-60v16/d355), [359](https://history.state.gov/historicaldocuments/frus1958-60v16/d359) (NSC, Aug. 12), [361](https://history.state.gov/historicaldocuments/frus1958-60v16/d361). [[w.vietnam-victory-in-vietnam]], 86–87, 456 n.20 (the coup); [[w.watson-into-the-missile-age]], 650 (the coup, Aug. 9); [[w.marolda-united-states-navy-and]], 46 (the coup, Aug. 9); [[w.anthony-war-in-northern-laos]], 28–29; [[w.moyar-triumph-forsaken]], 117; [[w.fursenko-khrushchevs-cold-war]], 323 (Kong Le''s Second Battalion, trained by American advisers a week before in taking the capital at night); [[w.poole-joint-chiefs-of-staff]], 121; [[w.ball-past-has-another-pattern]], 362 (Kong Le, a young paratroop captain, seizes power and asks Souvanna to form a neutralist government; Ball gives no day); [[w.lich-su-khang-chien-chong-my]], III, 9 (Aug. 9, 1960, Capt. Kong Le, commanding the 2d Paratroop Battalion, overthrows the pro-American Phoumi Nosavan government; Vietnam is asked for help in the Lao resistance); [[w.guan-vietnamese-communists-relations-with]], 155 ("3:00 A.M. Vientiane time," the 2nd Paratroop Battalion under Capt. Kong Le; by the author''s sources, Kong Le of no party and acting on his own). [[w.dommen-conflict-in-laos-1964]], 140–41 (the cabinet flown to Luang Prabang on Monday, Aug. 8, for the state funeral; the paratroopers out at three the next morning; the radio communiqués). To check: [[w.rust-before-the-quagmire]]; [[w.jacobs-universe-unraveling]]; [[w.fall-anatomy-of-a-crisis]]; [[w.stevenson-end-of-nowhere]]; [[w.conboy-shadow-war]]; msg, AmEmb Vientiane to SECSTATE, 266, Aug 12, 1960 (cited by [[w.anthony-war-in-northern-laos]], 29 n.59a); memo, Dept of State (PA to PAI), subj: Visit to Vientiane, Sep 30, 1960, n.d., ca Oct 60 (cited by [[w.anthony-war-in-northern-laos]], 29 n.59b); rprt, AIRA Saigon, Semi-annual FWAIS Capabilities—Laos, Mar 22, 1961 (cited by [[w.anthony-war-in-northern-laos]], 29 n.59c); the Army attaché''s telegram 237 from Vientiane, 091715Z Aug. 1960, and the JUSMAG Thailand''s 7715, 101955Z Aug. 1960, OSD Hist; Vientiane Home Service in French, 9 August 1960, SWB/FE/406/B/1 (cited by [[w.guan-vietnamese-communists-relations-with]], 155 n.1); [[w.burchett-furtive-war]], 188–191 (cited by [[w.guan-vietnamese-communists-relations-with]], 155 n.2a); Senate Committee on Foreign Relations, top-secret hearings: briefing by Dean Rusk, Secretary of State, Feb. 28, 1961 (cited by [[w.guan-vietnamese-communists-relations-with]], 155 n.2b). (cited by [[w.watson-into-the-missile-age]], 650 n.126). Names: Kong Le.'
+- edit:
+    id: cal.1960-09-16.laos
+    base: 71671c67
+    set:
+      n: '[FRUS 1958–60, XVI, doc. 401](https://history.state.gov/historicaldocuments/frus1958-60v16/d401) ¶4 and n.8 (the summary of telegram 315, Sept. 16; Department of State, Central Files, 751J.00/9–1560; in the microfiche supplement). [[w.anthony-war-in-northern-laos]], 30. [[w.dommen-conflict-in-laos-1964]], 154 (Air America ferrying military supplies from Bangkok to Savannakhet from mid-September; the Pathet Lao order to avoid Souvanna''s troops and join the fighting against Phoumi''s, as broadcast on Sept. 19; cited by [[w.anthony-war-in-northern-laos]], 30 n.65a). Check: the day of the Pathet Lao order: Dommen gives the broadcast, Sept. 19. To check: SECSTATE/SECDEF to AmEmb Vientiane, 315, Sept. 16, 1960 (cited by [[w.anthony-war-in-northern-laos]], 30 n.65b); AmEmb Vientiane to SECSTATE, 579, Sept. 21, 1960 (cited by [[w.anthony-war-in-northern-laos]], 30 n.65c); AmEmb Bangkok to SECSTATE, 531, Sept. 23, 1960 (cited by [[w.anthony-war-in-northern-laos]], 30 n.65d). Names: Souvanna Phouma, Kong Le, Phoumi Nosavan, Brown.'
+- edit:
+    id: cal.1960-09-28.laos
+    base: e01720e1
+    set:
+      n: '[[w.anthony-war-in-northern-laos]], 30; [[w.lich-su-khang-chien-chong-my]], III, 9 (September 1960: Vietnamese volunteers, at the Pathet Lao''s request, with them against Sầm Nưa town). Check: the day Sam Neua fell: Sept. 26, the Pathet Lao with Vietnamese volunteers, by the Vietnamese military history ([[w.guan-vietnamese-communists-relations-with]], 165). [[w.dommen-conflict-in-laos-1964]], 153 (the attack in force, Sept. 28; the garrison breaks out after sabotaging the landing strip; cited by [[w.anthony-war-in-northern-laos]], 30 n.66a). Dommen dates the attack in force Sept. 28 (153). To check: AmEmb Vientiane to SECSTATE, 623, Sept. 27, 1960 (cited by [[w.anthony-war-in-northern-laos]], 30 n.66b); AmEmb Vientiane to SECSTATE, 636, Sept. 28, 1960 (cited by [[w.anthony-war-in-northern-laos]], 30 n.66c); AmEmb Vientiane to SECSTATE, 640, Sept. 29, 1960 (cited by [[w.anthony-war-in-northern-laos]], 30 n.66d); MAAG Laos Briefing, Laos: Pawn of Destiny, Aug. 1961 (cited by [[w.anthony-war-in-northern-laos]], 30 n.66e). See [[cal.1960-09-16.laos]]. Names: Brown, Phoumi Nosavan.'
+- edit:
+    id: cal.1960-12-05.laos
+    base: 95ad54c5
+    set:
+      n: '[[w.fursenko-khrushchevs-cold-war]], 333; [[w.anthony-war-in-northern-laos]], 33 (the Soviet airlift from Hanoi, from Dec. 4, food, fuel and military hardware); [[w.guan-vietnamese-communists-relations-with]], 170 (the first supply arrives Dec. 3). Check: Anthony dates the airlift''s start Dec. 4 (33). Check: the day of the first Soviet supply: Dec. 3 by [[w.guan-vietnamese-communists-relations-with]], 170. Check: Keesing''s (17975) dates the beginning of the Soviet airlift to Vientiane Dec. 3. [[w.dommen-conflict-in-laos-1964]], 161, 164 (the first Soviet petroleum shipment arrives at Vientiane Dec. 3, 161; the ceremonial inauguration of the Hanoi flights, the day after the Assembly delegation returns, Dec. 3, 164; cited by [[w.anthony-war-in-northern-laos]], 33 n.2a). Check: Dommen gives Dec. 3 for both (161, 164). To check: Jacques Nevard, *New York Times*, [Dec. 4](https://timesmachine.nytimes.com/timesmachine/1960/12/04/issue.html) and [Dec. 5, 1960](https://timesmachine.nytimes.com/timesmachine/1960/12/05/issue.html) (cited by [[w.fursenko-khrushchevs-cold-war]], 333 nn.36–37); AmEmb Vientiane to SECSTATE, 1057, Dec. 6, 1960 (cited by [[w.anthony-war-in-northern-laos]], 33 n.2b). See [[cal.1960-11-23.laos]]. Names: Abramov.'
+- cite:
+    id: cal.1960-01-07.laos
+    item: '[[w.dommen-conflict-in-laos-1964]], 128'
+    'on': A provisional government is formed, the elder statesman Kou Abhay at its head; the power behind it Gen. Phoumi Nosavan and the CDNI.
+- cite:
+    id: cal.1960-02-03.laos
+    item: '[[w.dommen-conflict-in-laos-1964]], 129'
+    'on': 'The *Lao Presse*''s account of the text: two rounds, the second by plurality a week later; about one seat for 30,000 inhabitants, 59 in all, unchanged; the deposit raised from 10,000 to 20,000 kip and the fee from 1,000 to 5,000; candidates at least Maha of the ninth degree; officials who stand put on a year''s unpaid leave.'
+- check:
+    id: cal.1960-04-24.laos-3
+    text: 'Check: Dommen (131–32) gives a Meo district officer, not the chao khoueng, killed in his jeep between two villages near Nong Het on the election Sunday.'
+- cite:
+    id: cal.1960-04-29.laos-2
+    item: '[[w.dommen-conflict-in-laos-1964]], 133'
+    'on': In Champassak Quinim Pholsena gets 721 votes to 17,175 for Sisouk Sisombat; Nhouy Abhay 20,571 to 120 for Maha Kou Souvannamethy of the Santiphap; Inpeng Souryadhay of the CDIN 18,189 to 59 and 10.
+- cite:
+    id: cal.1960-05-23.laos
+    item: '[[w.dommen-conflict-in-laos-1964]], 138'
+    'on': Souphanouvong and fifteen other NLHX prisoners, held ten months, escape from the Phone Kheng police camp outside Vientiane.
+- cite:
+    id: cal.1960-08-13.laos
+    item: '[[w.dommen-conflict-in-laos-1964]], 146–47'
+- cite:
+    id: cal.1960-08-14.laos
+    item: '[[w.dommen-conflict-in-laos-1964]], 147'
+    'on': Later, the Somsanith cabinet resigns; at 6:55 p.m. the King accepts the resignations.
+- cite:
+    id: cal.1960-08-17.laos-11
+    item: '[[w.dommen-conflict-in-laos-1964]], 148'
+    'on': Vientiane. The National Assembly invests the provisional Souvanna Phouma government, all 38 Deputies present voting for it.
+- cite:
+    id: cal.1960-09-10.laos
+    item: '[[w.dommen-conflict-in-laos-1964]], 154'
+- cite:
+    id: cal.1960-09-22.laos-10
+    item: '[[w.dommen-conflict-in-laos-1964]], 154'
+- check:
+    id: cal.1960-09-22.laos-10
+    text: 'Check: Dommen (154) has Kong Le''s paratroopers, outnumbered four to one, rout the Phoumist occupiers of Paksane in mid-September, not three Phoumist battalions beaten on Sept. 20–22.'
+- cite:
+    id: cal.1960-10-13.laos-3
+    item: '[[w.dommen-conflict-in-laos-1964]], 160'
+    'on': Abramov, the Soviet Ambassador to Cambodia, named to Laos Oct. 8, arrives in Vientiane.
+- cite:
+    id: cal.1960-11-18.laos
+    item: '[[w.dommen-conflict-in-laos-1964]], 163–64'
+    'on': Souvanna Phouma takes the Pathet Lao into a coalition government;
+- check:
+    id: cal.1960-12-09.laos
+    text: 'Check: Dommen (167) has Quinim leave Vientiane for Hanoi on the morning of Dec. 10 aboard a Soviet Ilyushin; the request of Dec. 9 is not in his text.'
+- check:
+    id: cal.1960-12-10.laos-6
+    text: 'Check: the day of Quinim''s return: Dommen (167) gives about 24 hours in Hanoi after a Dec. 10 departure, so about Dec. 11, not the evening of Dec. 10.'
+- cite:
+    id: cal.1960-12-10.laos-4
+    item: '[[w.dommen-conflict-in-laos-1964]], 167'
+- check:
+    id: cal.1960-12-11.laos-4
+    text: 'Check: Dommen (167) gives Quinim''s twenty-four hours in Hanoi and a firm deal with the Russians for airlifted arms, not the names of those who received him.'
+- cite:
+    id: cal.1960-12-13.laos
+    item: '[[w.dommen-conflict-in-laos-1964]], 168–70'
+- check:
+    id: cal.1960-12-13.laos
+    text: 'Check: Dommen (170) has Kong Le withdraw from the western end of the town on Dec. 16, the first fighting on Dec. 13 at about 1 p.m. (168); the withdrawal is not stated as north.'
+- cite:
+    id: cal.1960-03-02.laos-3
+    item: '[[w.dommen-conflict-in-laos-1964]], 129'
+    'on': The constituencies for the elections are at last published, after what is reported to be much gerrymandering by ranking politicians.
+- cite:
+    id: cal.1960-04-06.laos
+    item: '[[w.dommen-conflict-in-laos-1964]], 133'
+    'on': 'The Interior Ministry telegraphs the chaokhouengs of Champassak (no. 526) and Vientiane (no. 532) that, on the recommendation of the National Committee of Elections, the Royal Government will give financial, material and moral support to named national and Government candidates: in Champassak, Nhouy Abhay at Khong, Sakoun, Chao Boun Om na Champassak, Inpeng Souryadhay, Bounlap Nhouyvanisvong and Sisouk Sisombat; in Vientiane, Bong Souvannavong or Oudom Souvannavong, Khoranhok Souvannavong, Phoui Sananikone, Out Sananikone, Louan Villayhong, and Thao Noi or Ouan Vinaya.'
+- cite:
+    id: cal.1960-09-05.vietnam
+    item: '[[w.dommen-conflict-in-laos-1964]], 134'
+    'on': Its resolution sets two tasks, socialism in the North and the liberation of the South.
+- cite:
+    id: cal.1960-12-20.vietnam
+    item: '[[w.dommen-conflict-in-laos-1964]], 134'
+    'on': The National Front for the Liberation of South Vietnam founded at a congress in Tây Ninh province, as the Lao Động party's congress in Hanoi resolved in September.
+- check:
+    id: cal.1960-12-20.vietnam
+    text: 'Check: Dommen (134) has the clandestine broadcast three months after the September congress, not on Dec. 20.'
+- check:
+    id: cal.1960-01-17.vietnam-hanoi
+    text: 'Check: Dommen (133–34) dates a major armed action in South Vietnam to the first months of 1960 without naming it; the likeliest is the Bến Tre rising of Jan. 17, the Tây Ninh overrun (cal.1960-01-26.vietnam) another.'
+- check:
+    id: cal.1960-04-16.china-leadership
+    text: 'Check: Dommen (136) quotes a Red Flag article of April 1960 telling Leninists to support colonial revolutions "without the slightest reservations"; whether this Hongqi No. 8 article is that one.'
+- add-words:
+    id: cal.1960-04-24.laos
+    after: Reports of the Army rigging the count in districts.
+    words: Members of the interim Cabinet, its campaign work done, are satisfied and think Laos may not be condemned to perpetual chaos after all.
+    item: '[[w.dommen-conflict-in-laos-1964]], 132'
+- add-words:
+    id: cal.1960-04-29.laos-2
+    after: Nouphat Chounramany, Minister of Information, loses in Khammouane, 2,176 to 8,651.
+    words: In Savannakhet the single NLHX candidate loses, 7,414 to 881. The Santiphab and National Union leaders charge fraud. Dommen gives Souphanouvong's view of the vote as proof that the West can stage-manage an election as efficiently as the Communists.
+    item: '[[w.dommen-conflict-in-laos-1964]], 133'

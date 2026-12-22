@@ -193,3 +193,10 @@ def test_to_check_after_cong_keeps_one_run():
     e = {"id": "x", "c": "C.", "n": "Pub. L. 87-1, 87th Cong. To check: [[w.b]]."}
     new, _ = addops.FNS["to-check"](e, {"add": ["[[w.z]]"]})
     assert new["n"].count("To check:") == 1
+
+
+def test_names_written_as_plain_text():
+    """'add: Kong Le, Phoumi', not a list: names, never letters (Dec. 21, 2026: eight entries had taken the letters)."""
+    e = {"id": "cal.1960-08-09.laos-23", "c": "x", "n": "[[w.a]], 1. Names: Kong Le."}
+    new, err = addops.names(e, {"add": "Souvanna Phouma, Kong Le", "tags": "name:kong-le"})
+    assert err is None and new["n"].endswith("Names: Kong Le, Souvanna Phouma.") and new["tags"] == ["name:kong-le"]

@@ -412,3 +412,18 @@ def test_characters_after_a_verb_of_meeting_stay():
     assert cjk.drop("Liu Shaoqi 刘少奇 meets 埃尔南 of Chile.") == "Liu Shaoqi meets 埃尔南 of Chile."
     assert cjk.drop("Chen Yi 陈毅 receives 艾坚 and his wife.") == "Chen Yi receives 艾坚 and his wife."
     assert cjk.drop("the county committee 縣委 meets.") == "the county committee meets."
+
+
+# --- a title in its long form (STYLE 2c; the calendar's lines since Dec. 22, 2026) ---------------------------------
+
+@pytest.mark.parametrize("line, shown", [
+    ('a picture, "Kailu" 开路 ("Opening the Road").', 'a picture, "Opening the Road".'),
+    ('"Cong Hai Rui tandao \'qingguan\' xi" 从海瑞谈到"清官"戏 ("From Hai Rui").', '"From Hai Rui".'),
+    ('"Ta jiushi women de \'Lei Feng\'" 他就是我们的“雷锋” ("He is our Lei Feng") on X.', '"He is our Lei Feng" on X.'),
+    ('"Guanyu X de jueding (cao\'an)" 关于某的决定(草案) ("Decision on X (draft)") is out.', '"Decision on X (draft)" is out.'),
+    ('"Mougong sanku" 某公三哭 ("A gentleman weeps": Khrushchev, for Kennedy), read out.',
+     '"Mougong sanku" ("A gentleman weeps": Khrushchev, for Kennedy), read out.'),
+])
+def test_title_in_its_long_form(line, shown):
+    assert cjk.drop(line) == shown
+    assert cjk.drop(shown) == shown

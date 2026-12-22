@@ -92,8 +92,9 @@ def row_problems(r):
 
 
 def problems(series):
-    """STYLE 5: (where, message) pairs."""
-    out = []
+    """STYLE 5: (where, message) pairs; the dated parents' form with them (parents.py, STYLE 4)."""
+    from . import parents
+    out = [("sources/polities.yaml", m) for m in parents.problems()]
     rows, _ = _load()
     seen = {}
     for r in rows:

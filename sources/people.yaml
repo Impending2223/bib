@@ -7,7 +7,9 @@
 # (sources/name-table.tsv; tools/bib/nameforms.py, STYLE 3; the owner, Dec. 16, 2026); `polity` (sources/polities.yaml) where the threads of the
 # entries naming him make it plain; `apart`, persons of the series whose form the name shares and who are other
 # men (the characters differ). A name two strings of characters give is two men (key, key-2); a name the
-# characters give two romanizations of is one, the other form in sources/name-forms.yaml. ./bib check holds it
+# characters give two romanizations of is one, the other form in sources/name-forms.yaml; `authority`, what the Latin
+# form of a name matched from characters rests on (rules/languages.md, L5): wikidata:Q11626638, wikipedia:ja:TITLE,
+# 'w.card-id, 123' or a web address, a better one put in its place when found. ./bib check holds it
 # (lives.register_problems). Rows made from the names-unknown warnings of Nov. 22, 2026.
 a-b-perera: {name: A. B. Perera}
 abdirashid-ali-shermarke: {name: Abdirashid Ali Shermarke}
@@ -31,7 +33,7 @@ an-yumi: {name: An Yumi, chars: 安于密, polity: prc}
 an-ziwen: {name: An Ziwen, chars: 安子文, polity: prc}
 anna-louise-strong: {name: Anna Louise Strong}
 antoine: {name: Antoine}
-anzai-kuji: {name: '"Anzhai Kuzhi"', chars: 安斋库治}
+anzai-kuji: {name: Anzai Kuraji, chars: 安斋库治, polity: jp, authority: wikidata:Q106915048}
 armand-hammer: {name: Armand Hammer}
 armando-hart: {name: Armando Hart}
 arshad-husain: {name: Arshad Husain}
@@ -267,7 +269,7 @@ gong-yuzhi: {name: Gong Yuzhi, chars: 龚育之, polity: prc}
 gong-zirong: {name: Gong Zirong, chars: 龚子荣, polity: prc}
 gorshkov: {name: Gorshkov, polity: ussr}
 goryaglyad: {name: Goryaglyad}
-grippa: {name: Grippa}
+grippa: {name: Jacques Grippa, polity: be, authority: wikidata:Q535680}
 grishin: {name: Grishin}
 gu-mu: {name: Gu Mu, chars: 谷牧, polity: prc}
 gu-yingqi: {name: Gu Yingqi, chars: 顾英奇, polity: prc}
@@ -286,7 +288,7 @@ ha-huy-giap: {name: Hà Huy Giáp, polity: drv}
 ha-ke-tan: {name: Hà Kế Tấn}
 hadj-ben-alla: {name: Hadj Ben Alla}
 haji-saleh: {name: Haji Saleh}
-hakamada-satomi: {name: '"Kutian Lijian"', chars: 袴田里见}
+hakamada-satomi: {name: Hakamada Satomi, chars: 袴田里见, polity: jp, authority: wikidata:Q11626638}
 han-aijing: {name: Han Aijing, chars: 韩爱晶, polity: prc}
 han-guang: {name: Han Guang, chars: 韩光, polity: prc}
 han-ik-su: {name: '"Han Yizhu"', chars: 韩益洙}
@@ -320,7 +322,7 @@ he-ximing: {name: He Ximing, polity: prc}
 he-yunhong: {name: He Yunhong, polity: prc}
 hewlett-johnson: {name: Hewlett Johnson}
 hilal-raslan: {name: Hilal Raslan}
-hiratsuka-tsunejiro: {name: '"Pingzhong Changcilang"', chars: 平塚常次郎}
+hiratsuka-tsunejiro: {name: Hiratsuka Tsunejirō, chars: 平塚常次郎, polity: jp, authority: wikidata:Q11482350}
 hish: {name: Hish}
 hoai-thanh: {name: Hoài Thanh, polity: drv}
 hoang-anh: {name: Hoàng Anh, polity: drv}
@@ -482,7 +484,7 @@ kulinichenko: {name: Kulinichenko, polity: ussr}
 kunaev: {name: Kunaev, polity: ussr}
 kupp: {name: Kupp}
 kurahara-korehito: {name: '"Cangyuan Weiren"', chars: 藏原惟人}
-kuroda-hisao: {name: '"Heitian Shounan"', chars: 黑田寿男}
+kuroda-hisao: {name: Kuroda Hisao, chars: 黑田寿男, polity: jp, authority: wikidata:Q11179318}
 kuzbari: {name: Kuzbari}
 kuzmin: {name: Kuzmin, polity: ussr}
 kyaw-win: {name: Kyaw Win}
@@ -801,7 +803,7 @@ niu-xiangying: {name: Niu Xiangying, chars: 牛向英, polity: prc}
 njoto: {name: Njoto}
 noma-hiroshi: {name: '"Yejian Hong"', chars: 野间宏}
 nong-quoc-chan: {name: Nông Quốc Chấn, polity: drv}
-nosaka: {name: '"Yeban Cansan"', chars: 野坂参三}
+nosaka: {name: Nosaka Sanzō, chars: 野坂参三, polity: jp, authority: wikidata:Q337436}
 nouhak-phoumsavanh: {name: Nouhak Phoumsavanh}
 noumazalay: {name: Noumazalay}
 noumazalaye: {name: Noumazalaye}
@@ -1011,10 +1013,10 @@ sun-zheng: {name: Sun Zheng, polity: prc}
 sun-zhenhuan: {name: Sun Zhenhuan, chars: 孙振寰, polity: prc}
 sun-zhenhuan-2: {name: Sun Zhenhuan, chars: 孙震寰, polity: prc}
 surkov: {name: Surkov, polity: ussr}
-suzuki-mosaburo: {name: '"Lingmu Maosanlang"', chars: 铃木茂三郎}
+suzuki-mosaburo: {name: Suzuki Mosaburō, chars: 铃木茂三郎, polity: jp, authority: wikidata:Q3652649}
 svestka: {name: Švestka}
-ta-thi-kieu: {name: Tạ Thị Kiều, polity: drv}
-takano-minoru: {name: '"Gaoye Shi"', chars: 高野实}
+ta-thi-kieu: {name: Tạ Thị Kiều, chars: 谢氏娇, polity: drv, authority: wikidata:Q30919910}
+takano-minoru: {name: Takano Minoru, chars: 高野实, polity: jp, authority: wikidata:Q11673043}
 takenaka-tsunesaburo: {name: '"Zhuzhong Hengsanlang"', chars: 竹中恒三郎}
 tan-furen: {name: Tan Furen, polity: prc}
 tan-houlan: {name: Tan Houlan, chars: 谭厚兰, polity: prc}
@@ -1037,7 +1039,7 @@ ted-kennedy: {name: Ted Kennedy}
 teng-haiqing: {name: Teng Haiqing, chars: 滕海清, polity: prc}
 tereshkova: {name: Tereshkova, polity: ussr}
 tesseyre: {name: Tesseyre}
-thakin-ba-thein-tin: {name: Thakin Ba Thein Tin}
+thakin-ba-thein-tin: {name: Thakin Ba Thein Tin, polity: bu, authority: wikidata:Q24705729}
 thanh-hai: {name: Thanh Hải}
 tian-chou: {name: Tian Chou, chars: 田畴, polity: prc}
 tian-chunli: {name: Tian Chunli, chars: 田春立, polity: prc}
@@ -1394,7 +1396,7 @@ zhang-tingfa: {name: Zhang Tingfa, chars: 张廷发, polity: prc}
 zhang-tixue: {name: Zhang Tixue, chars: 张体学, polity: prc}
 zhang-tong: {name: Zhang Tong, chars: 张彤, polity: prc}
 zhang-wei: {name: Zhang Wei, chars: 张维, polity: prc}
-zhang-wei-2: {name: Zhang Wei, polity: prc, apart: [zhang-wei]}
+zhang-wei-2: {name: Zhang Wei, chars: 张维, polity: prc, apart: [zhang-wei]}
 zhang-weilie: {name: Zhang Weilie, chars: 张伟烈, polity: prc}
 zhang-wentian: {name: Zhang Wentian, chars: 张闻天, polity: prc}
 zhang-xiangshan: {name: Zhang Xiangshan, chars: 张香山, polity: prc}
@@ -2364,13 +2366,13 @@ wirjono-prodjodikoro: {name: Wirjono Prodjodikoro, polity: id}
 wang-yuxian: {name: Wang Yuxian, chars: 王聿先, polity: prc}
 jin-zhonghua: {name: Jin Zhonghua, chars: 金仲华, polity: prc}
 suzuki-kazuo: {name: '"Lingmu Yixiong"', chars: 铃木一雄, polity: jp}
-shukuya-eiichi: {name: '"Sugu Rongyi"', chars: 宿谷荣一, polity: jp}
+shukuya-eiichi: {name: Shukutani Eiichi, chars: 宿谷荣一, polity: jp, authority: wikidata:Q100454061}
 zhang-lianhua: {name: Zhang Lianhua, chars: 张联华, polity: prc}
 li-menghua: {name: Li Menghua, chars: 李梦华, polity: prc}
 zhao-zhenghong: {name: Zhao Zhenghong, chars: 赵正洪, polity: prc}
 zhuang-zedong: {name: Zhuang Zedong, chars: 庄则栋, polity: prc}
 pan-zhenwu: {name: Pan Zhenwu, chars: 潘振武, polity: prc}
-saionji-kinkazu: {name: '"Xiyuansi Gongyi"', chars: 西园寺公一, polity: jp}
+saionji-kinkazu: {name: Saionji Kinkazu, chars: 西园寺公一, polity: jp, authority: wikidata:Q7223104}
 cortlandt-v-r-schuyler: {name: Cortlandt V. R. Schuyler, polity: us}
 lord-henderson: {name: Lord Henderson, polity: uk}
 mr-godber: {name: Mr. Godber, polity: uk}
@@ -2399,13 +2401,13 @@ xiao-ming: {name: Xiao Ming, chars: 萧明, polity: prc}
 wang-zhaoming: {name: Wang Zhaoming, chars: 王昭明, polity: prc}
 dong-danxiu: {name: Dong Danxiu, chars: 董丹修, polity: prc}
 zhong-wanrong: {name: Zhong Wanrong, chars: 钟万荣, polity: prc}
-akamatsu-isamu: {name: '"Chisong Yong"', chars: 赤松勇, polity: jp}
+akamatsu-isamu: {name: Akamatsu Isamu, chars: 赤松勇, polity: jp, authority: wikidata:Q11635671}
 hatanaka-masaharu: {name: '"Tianzhong Zhengchun"', chars: 畑中政春, polity: jp}
 takeuchi-shichiro: {name: '"Zhunei Qilang"', chars: 竹内七郎, polity: jp}
 iwama-masao: {name: '"Yanjian Zhengnan"', chars: 岩间正男, polity: jp}
-fuwa-tetsuzo: {name: '"Bupo Zhesan"', chars: 不破哲三, polity: jp}
+fuwa-tetsuzo: {name: Fuwa Tetsuzō, chars: 不破哲三, polity: jp, authority: wikidata:Q9086555}
 shi-licheng: {name: Shi Licheng, chars: 史立成, polity: prc}
-han-dezhu: {name: '"Han Dezhu"', chars: 韩德铢}
+han-dezhu: {name: Han Duk-su, chars: 韩德铢, polity: dprk, authority: wikidata:Q3126635}
 ma-dongshan: {name: '"Ma Dongshan"', chars: 马东山, polity: dprk}
 li-tingtan: {name: '"Li Tingtan"', chars: 黎廷探, polity: drv}
 fan-yuchun: {name: '"Fan Yuchun"', chars: 范玉纯, polity: drv}
@@ -2521,10 +2523,10 @@ wang-li-2: {name: Wang Li, chars: 王立, polity: prc, apart: [wang-li]}
 xu-ming-2: {name: Xu Ming, chars: 徐明, polity: prc, apart: [xu-ming]}
 wu-lianzhi: {name: Wu Lianzhi, chars: 吴连致}
 zhuang-yong: {name: Zhuang Yong, chars: 庄雍}
-miyazaki-seimin: {name: '"Gongqi Shimin"', chars: 宫崎世民, polity: jp}
-nakajima-kenzo: {name: '"Zhongdao Jiancang"', chars: 中岛健藏, polity: jp}
-yoshida-hosei: {name: '"Jitian Faqing"', chars: 吉田法晴, polity: jp}
-matsumoto-jiichiro: {name: '"Songben Zhiyilang"', chars: 松本治一郎, polity: jp}
+miyazaki-seimin: {name: Miyazaki Seimin, chars: 宫崎世民, polity: jp, authority: wikidata:Q21655821}
+nakajima-kenzo: {name: Nakajima Kenzō, chars: 中岛健藏, polity: jp, authority: wikidata:Q1322994}
+yoshida-hosei: {name: Yoshida Hōsei, chars: 吉田法晴, polity: jp, authority: wikidata:Q21702996}
+matsumoto-jiichiro: {name: Matsumoto Jiichirō, chars: 松本治一郎, polity: jp, authority: wikidata:Q866147}
 tahar-zbiri: {name: Tahar Zbiri, polity: dz}
 said-abid: {name: Said Abid, polity: dz}
 ait-ahmed: {name: Ait Ahmed, polity: dz}
@@ -3354,3 +3356,81 @@ aziz-sidky: {name: Aziz Sidky}
 ajoy-ghosh: {name: Ajoy Ghosh}
 pierre-barjot: {name: Pierre Barjot, polity: fr}
 paul-a-ortoli: {name: Paul A. Ortoli, polity: fr}
+dou-minghai: {name: Dou Minghai, chars: 竇明海, polity: prc}
+xu-haoyuan: {name: Xu Haoyuan, chars: 徐浩淵, polity: prc}
+bu-dahua: {name: Bu Dahua, chars: 卜大華, polity: prc}
+wu-jian: {name: Wu Jian, chars: 吳建, polity: prc}
+kim-chae-chun: {name: Kim Chae Chun, polity: rok}
+kim-kyung-wook: {name: Kim Kyung Wook, polity: rok}
+aime-matsika: {name: Aimé Matsika, polity: cg}
+julien-boukambou: {name: Julien Boukambou, polity: cg}
+gilbert-pangault: {name: Gilbert Pangault, polity: cg}
+opangault: {name: Opangault, polity: cg}
+dominique-nzalakanda: {name: Dominique Nzalakanda, polity: cg}
+vietot-sathoud: {name: Vietot Sathoud, polity: cg}
+prosper-gandziou: {name: Prosper Gandziou, polity: cg}
+paul-de-groot: {name: Paul de Groot, polity: nl}
+ana-pauker: {name: Ana Pauker}
+teohari-georgescu: {name: Teohari Georgescu}
+iosif-chisinevschi: {name: Iosif Chisinevschi}
+miron-constantinescu: {name: Miron Constantinescu}
+kim-dong-ha: {name: Kim Dong Ha, polity: rok}
+yoo-won-shik: {name: Yoo Won Shik, polity: rok}
+chun-byung-kyu: {name: Chun Byung Kyu, polity: rok}
+yun-ung-san: {name: Yun Ung San, polity: rok}
+pak-im-hang: {name: Pak Im Hang, polity: rok}
+sung-un-kim: {name: Sung Un Kim, polity: rok}
+yoo-chang-soon: {name: Yoo Chang Soon, polity: rok}
+yoo-talk-kim: {name: Yoo Talk Kim, polity: rok}
+choong-hoon-pak: {name: Choong Hoon Pak, polity: rok}
+chong-yul-twang: {name: Chong Yul Twang, polity: rok}
+kim-se-ryun: {name: Kim Se Ryun, polity: rok}
+yoon-ki-kim: {name: Yoon Ki Kim, polity: rok}
+chun-shik-pak: {name: Chun Shik Pak, polity: rok}
+hiratsuka-raicho: {name: Hiratsuka Raichō, chars: 平塚雷鸟, polity: jp, authority: wikidata:Q508522}
+fujiwara-michiko: {name: Fujiwara Michiko, chars: 藤原道子, polity: jp, authority: wikidata:Q11623590}
+camille-huysmans: {name: Camille Huysmans, polity: be, authority: wikidata:Q14998}
+paul-verner: {name: Paul Verner, polity: ddr, authority: wikidata:Q75186}
+paul-wandel: {name: Paul Wandel, polity: ddr, authority: wikidata:Q215555}
+komiya-ichitaro: {name: Komiya Ichitarō, chars: 小宫市太郎, polity: jp, authority: wikidata:Q98141453}
+furuya-sadao: {name: Furuya Sadao, chars: 古屋贞雄, polity: jp, authority: wikidata:Q10913270}
+hatada-shigeo: {name: Hatada Shigeo, chars: 畑田重夫, polity: jp, authority: wikidata:Q11578491}
+yusuf-al-sibai: {name: Yusuf al-Sibai, polity: uar, authority: wikidata:Q2919027}
+alexandru-draghici: {name: Alexandru Drăghici, polity: ro, authority: wikidata:Q4721131}
+tsogo-dondrup-tsering: {name: Tsogo Dondrup Tsering, polity: prc, authority: wikidata:Q11054005}
+tsuge-hideomi: {name: Tsuge Hideomi, chars: 柘植秀臣, polity: jp, authority: wikidata:Q11533970}
+nohara-masakatsu: {name: Nohara Masakatsu, chars: 野原正胜, polity: jp, authority: wikidata:Q11645088}
+inoue-yasushi: {name: Inoue Yasushi, chars: 井上靖, polity: jp, authority: wikidata:Q712734}
+onishi-ryokei: {name: Ōnishi Ryōkei, chars: 大西良庆, polity: jp, authority: wikidata:Q13099337}
+ando-kosei: {name: Andō Kōsei, chars: 安藤更生, polity: jp, authority: wikidata:Q11451330}
+nakanishi-ko: {name: Nakanishi Kō, chars: 中西功, polity: jp, authority: wikidata:Q11367024}
+kawakami-jotaro: {name: Kawakami Jōtarō, chars: 河上丈太郎, polity: jp, authority: wikidata:Q11553316}
+uzaki-taichi: {name: Uzaki Taichi, chars: 鹈崎多一, polity: jp, authority: wikidata:Q11675709}
+hara-taro: {name: Hara Tarō, chars: 原太郎, polity: jp, authority: wikidata:Q47515664}
+choe-won-thaek: {name: Choe Won-thaek, chars: 崔元泽, polity: dprk, authority: wikidata:Q15926020}
+kang-ryang-uk: {name: Kang Ryang-uk, chars: 康良煜, polity: dprk, authority: wikidata:Q444047}
+oka-masayoshi: {name: Oka Masayoshi, chars: 冈正芳, polity: jp, authority: wikidata:Q17223756}
+duong-sam-ol: {name: Duong Sam Ol, polity: kh, authority: wikidata:Q63218777}
+siauw-giok-tjhan: {name: Siauw Giok Tjhan, chars: 萧玉灿, polity: id, authority: wikidata:Q12514232}
+sunama-ichiro: {name: Sunama Ichirō, chars: 砂间一良, polity: jp, authority: wikidata:Q11587511}
+amkha-soukhavong: {name: Amkha Soukhavong, polity: la}
+darrivere: {name: "d'Arrivere"}
+eleazer-parmly-iv: {name: "Eleazer Parmly IV", polity: us}
+gordon-l-jorgensen: {name: "Gordon L. Jorgensen", polity: us}
+james-e-ipsen: {name: "James E. Ipsen", polity: us}
+james-w-lair: {name: "James W. Lair", polity: us}
+jack-mathews: {name: "Jack Mathews", polity: us}
+khammouane-boupha: {name: Khammouane Boupha, polity: la}
+lewis-e-gleeck-jr: {name: "Lewis E. Gleeck Jr.", polity: us}
+stuart-methven: {name: "Stuart Methven", polity: us}
+father-lucien-bouchard: {name: Father Lucien Bouchard, polity: us}
+khamkong-vongnarath: {name: Khamkong Vongnarath, polity: la}
+andre-cavalerie: {name: André Cavalerie, polity: la}
+sing-ratanasamay: {name: Sing Ratanasamay, polity: la}
+thao-chan: {name: Thao Chan, polity: la}
+quinim-pholsena: {name: Quinim Pholsena, polity: la}
+gerald-steiner: {name: Gerald Steiner, polity: us}
+francis-j-tatu: {name: Francis J. Tatu, polity: us}
+lawrence-r-bailey-jr: {name: Lawrence R. Bailey Jr., polity: us}
+arthur-j-dommen: {name: Arthur J. Dommen, polity: us}
+julius-a-wyngaerat: {name: Julius A. Wyngaerat, polity: us}

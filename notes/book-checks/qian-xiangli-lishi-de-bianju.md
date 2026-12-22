@@ -1329,3 +1329,37 @@ Every record the run cites was read again; the full account is `notes/leftovers/
 ## Audit of run waiting-other-2 (Opus, Dec. 10, 2026)
 
 Every page the run cites was read again; the full account is `notes/leftovers/cuhk-waiting-other-2-audit.md`. The patch is corrected in place; `patch-check` 0 errors, 76 warnings. The Cambodian delegation reached Guangzhou on Mar. 11, 1964, as the run has it: the banquet of Mar. 12 is the farewell banquet. The cremation stays on Dec. 18, 1963, with a Check on both entries. Time words for existing entries go in an `edit` that sets the note, placed before the additive ops. The Sept. 3, 1963 reception is struck as a duplicate; the Oct. 6, 1962 evening and the Nov. 1964 militia conference are new entries. Hoàng Bắc, Văn Tiến Dũng, Song Hào and Hoàng Văn Thái are named; five other foreign names keep their Checks.
+
+## Chinese seasons (Sonnet reader, Dec. 21, 2026; patch `inbox/2026-12-21-chinese-seasons-a.yaml`)
+
+**The copy.** Drive `1wMXlom_PTSD7wA1bwzWhC3MjTpQkrC9o`; PDF = printed + 10.
+
+**Pages read.** 308-309, 379, 424 (page images).
+
+**Cites held up (C29).** Supports: 308-09 (1963年秋冬), 424 (1962年秋); 379 gives 1962年上半年, no season (cal.1962.china-leadership-29 keeps MacFarquhar's spring).
+
+## Passed over
+
+Read page by page against the entries that cite each page.
+
+- 309, Wang Guangmei's recollection of 1980: outside the span.
+- 424, Mao's remark on Lin at the Peng Dehuai criticism (1959): outside the span.
+
+## Leads
+
+- 379: Mao's remarks on Jiang Qing to Hu Qiaomu and later to Zhou Yang carry no date.
+- 424: Fu Lianzhang's report on Lin Biao's drug use and Mao's letter to Lin carry no date.
+
+## Seasons run (reader chinese-seasons-haiku, Dec. 21, 2026; patch `inbox/2026-12-21-chinese-seasons-b.yaml`)
+
+**Copy.** Drive `1wMXlom_PTSD7wA1bwzWhC3MjTpQkrC9o` (549 PDF pages, scan). Printed = PDF − 10 (PDF 318 = p. 308, PDF 319 = p. 309, PDF 389 = p. 379, PDF 434 = p. 424). Read as page images at 100 dpi.
+
+**Pages read.** 308–309 (`cal.1963-10.china-four-cleanups`, `-2`: "1963年秋冬", the second pilots; the Hubei and Guangdong deaths in 秋冬); 379 (`cal.1962.china-leadership-29`: 「1962年上半年」, the first half of 1962, not a season word, so the English spring stands); 424 (`cal.1962.china-leadership-65`: "1962年秋", Lin's illness and He Long; 1963年5、6月 for the calls, which conflicts with the entry `cal.1962.china-leadership-62`).
+
+**Cites held up.** Each cited figure and name matches its page. The season words are Chinese (秋冬, 秋, 上半年): the Chinese reckoning governs the autumn–winter and autumn entries.
+
+**Passed over.** Not entered on this run: the other units on these pages (the 1963 spring and summer of the Liu Shaoqi and Lin Biao passages; the Hangzhou passage beyond the cited lines).
+
+## Leads
+
+- 1963 May and June calls (p. 424): against Teiwes, 198 (May 7, 1963) and Luo Diandian's source; the 1962 autumn of Pu, 22.

@@ -31,3 +31,33 @@ The calendar's notes said these things about the copy read; by the rule against 
 - `cal.1967-02-28.china-leadership`: ", read on the page image".
 - `cal.1967-05-31.china-wuhan`: "; read on the page image".
 - `cal.1967-06-01.china-wuhan`: "; read on the page image".
+
+## Chinese seasons (Sonnet reader, Dec. 21, 2026; patch `inbox/2026-12-21-chinese-seasons-a.yaml`)
+
+**The copy.** Vol. XVI Drive `1i_SY_5Oyb0GwNWPipCNhymJC0HMl-Hie`; printed = PDF - 25 (checked at 104 and 108).
+
+**Pages read.** XVI, 104 (page image).
+
+**Cites held up (C29).** Supports: XVI, 104 (Sept. 9, 1961); no season word.
+
+## Passed over
+
+Read page by page against the entries that cite each page.
+
+None: every unit within the span on these pages is told, or told by this patch.
+
+## Leads
+
+None.
+
+## Seasons run (reader chinese-seasons-haiku, Dec. 21, 2026; patch `inbox/2026-12-21-chinese-seasons-b.yaml`)
+
+**Copy.** Vol. XVI, Drive `1i_SY_5Oyb0GwNWPipCNhymJC0HMl-Hie` (576 PDF pages, scan, read as page images). Printed = PDF − 25 (PDF 120 = p. 95; PDF 129 = p. 104).
+
+**Page read.** XVI, 104: 七绝 為李進同志題所攝 廬山仙人洞照 (一九六一年九月九日), 根據《毛澤東詩詞集》刊印, 有毛澤東手稿; note 1: 李進，即江青. The date and the subject of the photograph (the Fairy Cave) are on the page, so `cal.1961.china-leadership-5` is dated Sept. 9, 1961 (`correct`, patch `2026-12-21-chinese-seasons-b`).
+
+**Passed over.** Not entered on this run: none on this page.
+
+## Leads
+
+- Whether the first printing of the quatrain (the Mao Zedong shici ji) is open or internal: not checked here.

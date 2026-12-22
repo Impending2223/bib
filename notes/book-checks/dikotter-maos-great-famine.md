@@ -278,3 +278,35 @@ Keep (`./bib resolve ID --take keep`) the possible-duplicate flags on all four a
 ## Correction, Nov. 21 (the lead)
 
 The audits' rule that "a condition — a share, a prevalence, a habit, a count — is not an entry" was the lead's error (the briefs' "narrative of conditions"), not a ruling: the owner questioned it on Nov. 21 ("what's this new "conditions"/"events" exclusion condition you've made up?"). R5 decides and R18 alone removes; a condition a source reports for a date is an entry as reported (`form:state`, notes/guide/entries.md), and a dated report or file is an entry by R8. The items dropped or passed over on that ground are being restored (patch `2026-11-21-conditions-restore`). The author's own estimates and interpretation stay out pending the owner's answer.
+
+## Chinese seasons (Sonnet reader, Dec. 21, 2026; patch `inbox/2026-12-21-chinese-seasons-a.yaml`)
+
+**The copy.** Drive `1y0-egg5cfmJCT-R12r4OxJDP92h6xVTl`; printed = PDF - 28 (107), - 36 (309).
+
+**Pages read.** 107, 309 (text layer).
+
+**Cites held up (C29).** Supports: 107 (summer 1960), 309 (the words are the body text's, p. 309, at note 7's call; cal.1960.china-leadership-22 pins them '309 n.7'; this patch adds Dou's views to the line pinned to 309).
+
+## Passed over
+
+Read page by page against the entries that cite each page.
+
+None: every unit within the span on these pages is told, or told by this patch.
+
+## Leads
+
+None.
+
+## Seasons run (reader chinese-seasons-haiku, Dec. 21, 2026; patch `inbox/2026-12-21-chinese-seasons-b.yaml`)
+
+**Copy.** Drive `1y0-egg5cfmJCT-R12r4OxJDP92h6xVTl` (460 PDF pages, OCR text layer). Folio on the headers: PDF 135 = p. 107; PDF 345 = p. 309 (printed + 36 from p. 199).
+
+**Pages read.** 107 (`cal.1960.china-mao-10`: "Mao became so depressed in the summer of 1960 that he took to his bed"); 309 (`cal.1960.china-leadership-22`: Dou Minghai's "I would rather that people die of hunger than ask the state for grain"; no season in Dikötter, the English spring of the entry comes from Yang I, 165). Note 7 of the Chapter 35 list (Gansu, 12 Jan. 1961, 91-4-735, p. 79) read in the notes text.
+
+**Cites held up.** 107 and 309 n.7 match.
+
+**Passed over.** Not entered on this run: the other units on these pages (the Tongwei and Sichuan passages beyond the cited lines).
+
+## Leads
+
+- The date of Dou's remark: Dikötter places the Lanzhou team in Feb. 1960 and the report a month later; the remark is undated.

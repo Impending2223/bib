@@ -32,7 +32,9 @@ POLITIES = {"polities": {"zr": {"name": "Congo"}, "gn": {"name": "Guinea"},
     "prc": {"name": "China (the People's Republic)"}, "roc": {"name": "Republic of China"},
     "de": {"name": "Germany (the Federal Republic)"}, "uar": {"name": "United Arab Republic (Egypt)"},
     "sy": {"name": "Syria"}, "un": {"name": "United Nations", "org": True}},
-    "names": {}, "places": {}, "threads": {}}
+    "names": {}, "threads": {},
+    "places": {"sy": [{"polity": "sy"}, {"polity": "uar", "from": "1958-02-22", "src": "x"},
+                      {"polity": "sy", "from": "1961-09-28", "src": "x"}]}}
 
 
 @pytest.fixture
@@ -152,7 +154,7 @@ def test_regions_pair_their_cities_and_dated_regions(small):
 def test_syria_under_egypt_for_the_union(small):
     allp = {k: P(*k, n) for k, n in [(("nation", "uar"), "Egypt"), (("nation", "sy"), "Syria"),
                                      (("city", "damascus"), "Damascus"), (("city", "cairo"), "Cairo")]}
-    assert bundle_names(allp, "1961-01-01") == [["Damascus", "Syria", "Cairo", "Egypt"]]
+    assert bundle_names(allp, "1961-01-01") == [["Cairo", "Egypt"], ["Damascus", "Syria", "Egypt"]]
     assert sorted(bundle_names(allp, "1962-01-01")) == [["Cairo", "Egypt"], ["Damascus", "Syria"]]
     assert pp._row_polities(ROWS["damascus"], "1961-01-01") == ["uar", "sy"]
     assert pp._row_polities(ROWS["damascus"], "1962-01-01") == ["sy"]

@@ -805,3 +805,35 @@ The copy re-fetched into a new directory (749 PDF pages; printed = PDF − 16, c
 **Cards: 14 of the 32 against the Bibliography** (Dittmer, Jing Xizhen, Wang Chuncai, *Peng Dehuai Zhuan*, *Peng Zhen Shengping Dashi Nianbiao*, *Zhu De Nianpu*, *'Wenhua Da Geming' Yanjiu Ziliao*, Ding Wang, Yuan Hao and Jian Min, Huang Jing, Larina, Chrimes, Ge Hengjun, Wang Dongxing): years and roles none wrong (Ge Hengjun's "No. 3, 1966" in the Bibliography is the 1996 of the note). An older card set from the Bibliography: Li Ping, *Kaiguo Zongli Zhou Enlai*, n.d. → 1994 (its "Made public" use on Mar. 17 and July 1966). `w.nanfang-zhoumo`: no entry, row, edge or other card names it (searched the whole tree but `build/`): removed from `works/n.yaml` by hand. For the merger: `w.yao-san-ci-danan-buside` and `w.yao-san-ci-da-nan` look like one book (Huang Yao), both older cards; *'Wenhua Da Geming' Yanjiu Ziliao* is the National Defense University's series (vols. 25–27, 1988), as *Cankao Ziliao* 24, likely internal.
 
 **After the audit:** 78 adds, 52 edits (one extended), 89 cites, 11 variants, 10 check ops; 70 rows; 290 edges (untouched). `./bib patch-check`: 0 errors, 200 warnings (the "possible duplicate," "one event?" and "sets only n" notices, each of the sample read: `--take keep` at the merge). Verdict: fit to merge; at the *MLR* run 8 merge, its May 24 add becomes a cite on `cal.1966-05-24.china-leadership`.
+
+## Chinese seasons (Sonnet reader, Dec. 21, 2026; patch `inbox/2026-12-21-chinese-seasons-a.yaml`)
+
+**The copy.** Drive `158VMAnmx38VMf6ltbnpQ0FZloy93Gldp`; printed = PDF - 16 (III, 81), - 14 (294-95), - 12 after the plates (384 = PDF 396).
+
+**Pages read.** III, 81, 294-95, 384.
+
+**Cites held up (C29).** Supports: III, 81 (summer 1961), 294-95 (summer 1962), 384 (spring 1962). English: these season words are the house's; the dates stand.
+
+## Passed over
+
+Read page by page against the entries that cite each page.
+
+None: every unit within the span on these pages is told, or told by this patch.
+
+## Leads
+
+None.
+
+## Seasons run (reader chinese-seasons-haiku, Dec. 21, 2026; patch `inbox/2026-12-21-chinese-seasons-b.yaml`)
+
+**Copy.** Drive `158VMAnmx38VMf6ltbnpQ0FZloy93Gldp` (749 PDF pages, text layer). Folio on the running heads: PDF 97 = p. 81; PDF 308 = p. 294; PDF 309 = p. 295; PDF 310 = p. 296; PDF 396 = p. 384 (the folio is not a single offset here; it was checked on each page).
+
+**Pages read.** 81 (`cal.1961.china-leadership-5`: "At Lushan in the summer of 1961, Mao ... inscribed upon a photograph of himself on Lushan taken by his wife" — the English gives the season; Jianguo XVI, 104 gives 9 Sept. 1961 and the cave photograph, so the entry is corrected); 294–95 (`cal.1962-06.china-leadership-10`: "In a letter to the author in the summer of 1962, Yan Hongyan"); 384 (`cal.1962.china-leadership-29`: "In the spring of 1962, after the Seven Thousand Cadres Conference, Kang and Jiang spent two months in Hangzhou"). The notes 52a–b, 195a–d and 23a–d were not read on the image; only the notes' names were checked against the calendar's To-check list.
+
+**Cites held up.** 81 and 294–95 match the entries; 384 matches the Hangzhou sentence.
+
+**Passed over.** Not entered on this run: the other units on these pages.
+
+## Leads
+
+- The notes of 81 (n.52a–b), 295 (n.195a–d) and 384 (n.23a–d): not read on the image.

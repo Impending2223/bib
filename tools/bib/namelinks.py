@@ -7,6 +7,10 @@ caller finds the person first and passes one of the person's names.
 
 STYLE: the links are muted (class "nm", templates: list.html, series.html, roster.css): the text keeps its color,
 a faint underline shows the link. A name in the person's own entry is not linked (own=).
+A calendar entry's 'Names:' link to a person whose name entry is split by years (pages.py, STYLE 6) opens the entry's
+own place in his Life ('names-zhouenlai-1963-65.html#zhou-enlai~cal.1964-…'), on the page of the year the Life shows it
+in; where his Life does not show the entry, the page of the entry's year (at_entry, from build.Linker.names_markup,
+which every page that shows a calendar entry passes through).
 """
 import html
 import re
@@ -54,6 +58,22 @@ def person(series, name):
     """The name the person's entry is filed under, or None."""
     hit = _hit(series, name)
     return hit[1] if hit else None
+
+
+def at_entry(series, url, e, linker=None):
+    """A person's address (url) as the calendar entry e links it: where his name entry is split by years, the entry's
+    place in his Life, or, where his Life does not show it, the page of its year; any other person's, unchanged."""
+    if not e or not url:
+        return url
+    path, _, key = url.rpartition("#")
+    years, shown = L.life_years(series, linker).get(key) or (None, None)
+    here = f"{key}~{e.get('id')}"
+    if not years or not pages.ENTRY_ANCHOR.match(here):      # not split; or no calendar entry (a thread's statement)
+        return url
+    i = pages.year_index(years, shown.get(e["id"]) or L.shown_year(e))
+    if e["id"] not in shown:                                 # the page's top: his heading there
+        here = f"{key}-y{years[i]['from']}" if i else key
+    return f"{path[:path.rfind('/') + 1]}{years[i]['page']}.html#{here}"
 
 
 def a(series, name, inner, own=None):
