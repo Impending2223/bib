@@ -1,0 +1,365 @@
+# Works cited second-hand, read by eye row by row (Dec. 22, 2026): what tools/works/second_hand_cards.py takes over the
+# script's own reading of notes/works/second-hand-works.tsv. A key is the row's kind | author | first title given.
+# faulty: the row is not carded, and why ("has a card: w.x" where the work is a card under another form).
+# pinyin: words the script's pinyin runs together or gives in lower case, and how they are to be.
+# fix: parts read again from the calendar's own cite, over the row's; nothing here comes from anywhere else.
+faulty:
+  article |  | Editorial: a standing column of the magazine; the cites are of several issues
+  article |  | Editorial Points: a standing column of the magazine; the cites are of several issues
+  article |  | 清華附中左派學生中出現的一些問題和解決情況: a periodical or bulletin, not one work
+  article | Bu Weihua | 清華附中紅衛兵成立始末: the same article as 清華附中紅衛兵成立的前前後後 (one issue, one run of pages), which has its own card
+  ? 'article | David J. Garrow | Where Martin Luther King Jr., Was Going: Where Do We Go from Here and the Traumas of the PostSelma Movement'
+  : the title is damaged in the calendar's cite
+  article | E. Ernest Goldstein | How LBJ Took the Bull by the Horns: the journal's name is damaged in the calendar's cite
+  article | James C. Thompson | How Could Vietnam Happen?: 'has a card: w.thomson-how-could-vietnam-happen'
+  article | MLK | Showdown for Non-Violence: the same article as King, Showdown for Non-Violence, which has its own card
+  article | Mclninch | The Oxcart Story: the author's name is damaged in the calendar's cite
+  article | Senator Robert ee | Suppose God Is Black: the author's name is damaged in the calendar's cite; the same article as Robert F. Kennedy's, which has its own card
+  book |  | 1965年9月到1966年5月文化戰線上兩條道路鬥爭大事記: the same work as Yijiuliuwu nian jiuyue dao yijiuliuliu nian wuyue ..., which has its own card
+  book |  | AAPD 1965: 'has a card: w.aapd-1965'
+  book |  | Amtsblatt der Europäischen Gemeinschaften: a periodical or bulletin, not one work
+  book |  | Background Documents: a short name, not the title
+  book |  | Chiang Kai-shek's Speeches: a letter's or report's subject, not a work cited
+  book |  | Chicago Defender: a newspaper, not one work
+  book |  | City of Memphis v;: the title is damaged in the calendar's cite
+  book |  | Daily Express: a newspaper, not one work
+  book |  | Dashiji: a letter's or report's subject, not a work cited
+  book |  | Declassified Documents: a finding list or microform collection, not one work
+  book |  | Declassified Documents Reference System: a finding list or microform collection, not one work
+  book |  | Di yi ge haoling: a document, not a published work
+  book |  | Discours et messages: 'has a card: w.gaulle-discours-et-messages-vol (its vol. 4, the volume cited)'
+  book |  | Dokumente: a short name of a carded series, Dokumente zur Deutschlandpolitik
+  book |  | Executive Sessions: a paper of Congress
+  book |  | Fenghua yuan: a periodical or bulletin, not one work
+  book |  | Globe and Mail: a newspaper, not one work
+  book |  | Guanyu jinyibu gaohao bu dui nongfu ye shengchan de baogao: a document, not a published work
+  book |  | Hai Rui: a letter's or report's subject, not a work cited
+  book |  | Hai Rui Dismissed from Office: a letter's or report's subject, not a work cited
+  book |  | Houston Chronicle: a newspaper, not one work
+  book |  | Kabinettsprotokolle: 'has a card: w.kabinettsprotokolle-1962'
+  book |  | Khrushchev's Speeches: a letter's or report's subject, not a work cited
+  book |  | Law Enforcement Bulletins: a periodical or bulletin, not one work
+  book |  | Linhai xueyuan: a letter's or report's subject, not a work cited
+  book |  | Liu wen zhiyao: a letter's or report's subject, not a work cited
+  book |  | McNamara Public Statements: the same volumes as Public Statements of Robert S. McNamara, which has its own card
+  book |  | McNamara Public Statements, 1963: the same volumes as Public Statements of Robert S. McNamara, which has its own card
+  book |  | McNamara Public Statements, 1964: the same volumes as Public Statements of Robert S. McNamara, which has its own card
+  book |  | Military Procurement FY 1969: a paper of Congress
+  book |  | Nongye jitihua zhongyao wenjian huibian (1958–1981): 'has a card: w.nongye-jitihua-zhongyao-wenjian'
+  'book |  | Paoda siling bu: wo de yizhang dazibao': a document, not a published work
+  'book |  | Pipan ziliao: Zhongguo Heluxiaofu Liu Shaoqi fangeming xiuzhengzhuyi yanlunji (1958.6–1967.7)': 'has a card: w.pipan-ziliao'
+  book |  | Problems of Peace and Socialism: a periodical or bulletin, not one work
+  book |  | Pueblo: a letter's or report's subject, not a work cited
+  'book |  | Richard Russell: Georgia Giant': a television program
+  book |  | Selected Works: a letter's or report's subject, not a work cited
+  book |  | Shandong "Wenhua dageming" shiqi dashiji (1966.5–1976.10): the same work as 山東「文化大革命」時期大事記, which has its own card
+  book |  | South Suburban News: a newspaper, not one work
+  book |  | The GOP Constructs a Platform: a television program
+  book |  | The Statesman: a newspaper, not one work
+  book |  | The Times: a newspaper, not one work
+  book |  | Tianjin xin wenyi: a newspaper, not one work
+  book |  | Weekly Compilation of Presidential Documents: a periodical or bulletin, not one work
+  book |  | Wenhua geming wuren xiaozu guanyu dangqian xueshu taolun de huibao tigang (caoan): a document, not a published work
+  book |  | Wenku: 'no title: a short name of a compilation that has a card'
+  book |  | Wu De koushu: 'the same book as Wu De koushu: shinian fengyu jishi, which has its own card'
+  book |  | Wuchan jieji wenhua da geming de xingshi he dang de ruogan fangzhen wenti: a document, not a published work
+  book |  | Xin Zhongguo waijiao fengyun: 'has a card: w.bianjishi-xin-zhongguo-waijiao-fengyun'
+  book |  | Xinqingyuan: a newspaper, not one work
+  book |  | Xu Jingxian de zuihou huiyi: the same book as Xu Jingxian zuihou huiyi, which has its own card
+  book |  | Zhibu shenghuo: a periodical or bulletin, not one work
+  book |  | Zhiqu Feigushan: a letter's or report's subject, not a work cited
+  book |  | Zhiqu Weihushan: a letter's or report's subject, not a work cited
+  book |  | Zhongguo gongchandang zhongyang weiyuanhui tongzhi: a document, not a published work
+  book |  | Zhou Enlai: a letter's or report's subject, not a work cited
+  book |  | al-Gumhuriya: a newspaper, not one work
+  book |  | 支左日記(1967-1968): the same article as Zhizuo riji, which has its own card
+  book |  | 文史精華: a periodical or bulletin, not one work
+  book |  | 河北省志: the set; the volume cited, its 公安志, has its own card
+  book |  | 清華附中工作組的匯報材料: a document, not a published work
+  book | BBC | Summary of World Broadcasts: a periodical or bulletin, not one work
+  book | Ba Yantai | Nei Menggu wasu zainan shilu: 'has a card: w.ba-yantai-wasu-zainan-shilu'
+  book | Cao Chengyi | Beixin jiaoji hua wenge: the same book as Beixi jiaoji hua wenge, which has its own card; which form of the title is right is for a reader
+  book | Center | 中央批轉糧食部「關於今後三年內把國家糧食庫存增加到一千億斤的報告」: a document, not a published work
+  book | Central Committee General Office | Qunzhong fanying: a periodical or bulletin, not one work
+  book | Central Supervisory Commission | Dang de jiancha gongzuo fanying: a periodical or bulletin, not one work
+  book | Chate | Never: the author's name and title are damaged in the calendar's cite
+  book | Fall | Viet-Nam Witness, 1953–1966: 'has a card: w.fall-viet-nam-witness-1953'
+  book | Friedland | Lift Up Your Voice Likea Trumpet: the title is damaged in the calendar's cite
+  book | Fursenko | Prezidium TsK KPSS: 'has a card: w.prezidium-tsk-kpss-1954'
+  book | Gardner | Young: a short name, not the title
+  book | Goulden | Atheneum, 1982.: the title is damaged in the calendar's cite
+  book | Han Shangyu (ed.) | Wenge chenyuan lu: 'the collection is printed 文革沉冤錄 here and 文革洗冤錄 elsewhere: one book or two is for a reader'
+  'book | Henry Hampton | Eyes on the Prize: The Promised Land': 'has a card: w.eyes-on-the-prize'
+  book | Hersh | Education: a short name, not the title
+  book | Ho Son Dai; Tran Phan Chan | Lich Su Saigon-Cho Lon-Gia Dinh Khang Chien: 'has a card: w.dai-lich-su-sai-gon'
+  book | Humphrey | The Education of aPublic Man: the title is damaged in the calendar's cite
+  book | Jeffries | "Freedom Politics: the title is damaged in the calendar's cite
+  book | Johnson | AWhite House Diary: the title is damaged in the calendar's cite
+  book | Kerner | Report: 'has a card: w.report-of-the-national'
+  book | Lawson | In Pursuit ofPower: the title is damaged in the calendar's cite
+  book | Miller | Voice ofDeliverance: the title is damaged in the calendar's cite
+  book | NYT | June 18: a short name, not the title
+  book | Oliver; Quayle; Company | A Survey of the Political Climate in Virginia: an unpublished poll in an archive file
+  book | Oliver; Quayle; Company | A Survey of the Political Climate in the 22nd Congressional District of California: an unpublished poll in an archive file
+  book | Power | Tracy. J Will Not Be Silent and I Will Be Heard: the title is damaged in the calendar's cite
+  book | Powers | J Shared: the title is damaged in the calendar's cite
+  book | Powers | The WaratHome: the title is damaged in the calendar's cite
+  book | Powers | Way: a short name, not the title
+  book | RIIA | Documents on International Affairs: 'has a card: w.documents-on-international-affairs-1964'
+  book | SC | July 23–24: a short name, not the title
+  book | Schell | The Village ofBen Suc: the title is damaged in the calendar's cite
+  book | Senate | Communist Threat: a paper of Congress
+  book | Stokes | Report: a short name, not the title
+  'book | Talbott (ed.) | Khrushchev Remembers: The Last Testament': 'has a card: w.khrushchev-khrushchev-remembers-1974'
+  book | Valenti | Norton, 1975; Pocket Books, 1977, 1976.: the title is damaged in the calendar's cite
+  book | Wallace | "Hear Me Out." Droke House, 1968.: the title is damaged in the calendar's cite
+  book | Wang Li | Wang Li yigao: 'has a card: w.li-wang-li-fansi-lu (its title there, "Wang Li fansi lu: Wang Li yi gao", names both; the volume cited here has the second title alone)'
+  book | Wang Xiangen | Kangmei yuanyue shilu: 'has a card: w.xiangen-yuanyue-kangmei-shilu (the title turned round and the year 1992: one book, two editions or two books is for a reader)'
+  book | Wilmore | Black Religion and Black Radicalism. \st ed., Anchor Doubleday, 1972; 2nd ed., Orbis, 1983.: the title is damaged in the calendar's cite
+  ? book | Yang Yong | Wan Li and Wu Jingtian, report to Peng Zhen and Li Fuchun, for the Central Committee and the Military Commission, on building an underground railway in Peking
+  : a document, not a published work
+  chapter | Fulbright to Kennedy | The Cuban Memorandum: a letter, not a chapter
+  chapter | Gansu Provincial Committee | Report on checking the 'one finger' question: a document, not a published work
+  chapter | Liu Pingping; Liu Yuan; Liu Tingting | 勝利的鮮花獻給您: 'has a card: w.pingping-shengli-de-xianhua-xiangei'
+  chapter | Rustin to King | Strategy and Tactics: a letter, not a chapter
+  chapter | Wu Tiexuan | The Xin Yuanhua counter-revolutionary case: 'the collection is printed 文革沉冤錄 here and 文革洗冤錄 elsewhere: one book or two is for a reader'
+fix:
+  article |  | An Open Letter to the U.S. Bishops:
+    author: Robert McAfee Brown
+  article |  | Chinese Supporters in the Operations to Assist Vietnam and Resist America:
+    author: Qu Aiguo
+  article |  | Kennedy in Africa:
+    author: James Stevenson
+  article |  | Sha Tao shijian:
+    author: Wei Xiaolan
+    english: '-'
+    pinyin: '"Wo xin tian zonghui liang": Kang Sheng mishu tan "Sha Tao shijian"'
+  article |  | Soul Power:
+    issue: ''
+  article |  | 讀李曉航文:
+    author: ''
+    author_characters: ''
+  article | Gao Hua | Zai Guizhou 'siqing yundong' de beihou:
+    issue: no. 93 (Feb. 2006)
+    journal: Ershiyi shiji
+    journal_characters: ''
+  article | James H. Meredith | Big Changes Are Coming:
+    issue: Aug. 13, 1966
+  article | Kenneth Crawford | It Started with Tet:
+    issue: Oct. 28, 1968
+    year: '1968'
+  'article | Kenneth Crawford | Vietnam: All is Lost?':
+    issue: Oct. 7, 1968
+    year: '1968'
+  article | King | Honoring Dr. Du Bois:
+    in: ''
+  article | Li Xuefeng | 回憶「文化大革命」初期的「五十天路線錯誤」:
+    in: ''
+    issue: 1998 no. 4
+  'article | Liu Xingsheng | Lishi de beiju, chentong de jingshi: 1959 nian Guizhou sheng ''Meitan shijian'' shimo':
+    characters: 歷史的悲劇　沉痛的警示——1959年貴州省「湄潭事件」始末
+  'article | MLK | Nonviolence: The Only Road to Freedom':
+    author: King
+  article | R. B. Goldman | Performance in Black and White:
+    issue: ''
+    journal: ''
+    kind: book
+    publisher: Ford Foundation
+    year: '1969'
+  article | Richard Harris | Medicare:
+    issue: July 9, 1966
+    title: Medicare
+  article | Yan Changgui | 戚本禹閻長貴說「文革」:
+    characters: 戚本禹、閻長貴說「文革」
+  article | Yin Shusheng | Teshu anjian de yuanshi jilu:
+    in: ''
+  'article | Yoshpe | Our Missing Shield: The U.S. Civil Defense Program in Historical Perspective':
+    issue: ''
+    journal: ''
+    kind: book
+    publisher: FEMA
+    year: '1981'
+  book |  | CQ Almanac | 1960:
+    yearbook: Congressional Quarterly Almanac
+  book |  | CQ Almanac | 1962:
+    yearbook: Congressional Quarterly Almanac
+  book |  | CQ Almanac | 1964:
+    yearbook: Congressional Quarterly Almanac
+  book |  | CQ Almanac | 1965:
+    yearbook: Congressional Quarterly Almanac
+  book |  | CQ Almanac | 1966:
+    yearbook: Congressional Quarterly Almanac
+  book |  | CQ Almanac | 1967:
+    yearbook: Congressional Quarterly Almanac
+  book |  | CQ Almanac | 1968:
+    yearbook: Congressional Quarterly Almanac
+  book |  | Cityscape:
+    author: Charles McC. Mathias; Marion Morris
+    issue: 4 (1999)
+    journal: Cityscape
+    kind: article
+    title: 'Fair Housing Legislation: Not an Easy Row to Hoe'
+  book |  | Down the Line:
+    author: Rustin
+  book |  | Exploring the Unknown:
+    publisher: NASA
+  book |  | Fulbright of Arkansas:
+    author: Karl E. Meyer (ed.)
+  book |  | Gongchandang zhi:
+    characters: 黑龍江省志·共產黨志
+    english: 'Heilongjiang provincial gazetteer, vol. 70: the Communist Party'
+    pinyin: 'Heilongjiang shengzhi, vol. 70: Gongchandang zhi'
+  book |  | Inter-American Commission on Human Rights, Basic Documents:
+    paren: rev. ed. 1963
+  book |  | Kak snimali Khrushcheva:
+    issue: 1993, no. 1
+    journal: Istoricheskii arkhiv
+    kind: article
+    year: '1993'
+  book |  | Na Krayu Propasti:
+    place: Moscow
+  book |  | Operation ANADYR:
+    author: Gribkov; Smith
+    year: '1994'
+  book |  | Public Papers of Nelson A. Rockefeller:
+    lacks: 'year: a volume a year (1962, 1964, 1967, 1968 cited)'
+    year: ''
+  book |  | Public Statements of Robert S. McNamara:
+    lacks: 'year: a volume a year (1961 to 1966 cited)'
+    year: ''
+  book |  | Shanghai de "jingjizhuyi feng":
+    publisher: ''
+    year: ''
+  book |  | Wu Faxian huiyilu:
+    year: '2008'
+  book |  | 公安志:
+    characters: 河北省志·公安志
+    english: 'Hebei provincial gazetteer, vol. 71: public security'
+    pinyin: 'Hebei shengzhi, vol. 71: Gong''an zhi'
+  book |  | 山東「文化大革命」時期大事記(1966年5月-1976年10月):
+    author_characters: 中共山東省委黨史研究室; 山東省檔案館
+  book | Capt Donald W. Nelson | The USAF Helicopter in SEA:
+    place: Hickam AFB, Hawaii
+    publisher: Project CHECO
+  book | Carl Rowan | Breaking Barriers:
+    year: '1991'
+  book | Charles Fager | Selma 1965:
+    title: Selma, 1965
+    year: '1985'
+  book | Cindy Adams | My Friend the Dictator:
+    place: Indianapolis
+  book | Fang Shouyu | Fang Shouyu,:
+    pinyin: ''
+  'book | Guangdong shengzhi: gongan zhi | 廣東省志·公安志':
+    author: ''
+    pinyin: ''
+  book | Joseph A. Califano | A Presidential Nation:
+    author: Joseph A. Califano, Jr.
+  book | Kathleen Hall Jamieson | Packaging the Presidency:
+    paren: 3d ed. 1996
+  book | Kenneth Sams | Nguyen Cao Ky:
+    publisher: Project CHECO
+  book | Lt Charles H. Heffron | Air to Air Encounters Over NVN:
+    publisher: Project CHECO
+  book | Maj Richard A. Durkee | Combat Skyspot:
+    place: Hickam AFB, Hawaii
+    publisher: Project CHECO
+  'book | Mary J. Herrick | The Chicago Schools: A Social and Political History':
+    publisher: Sage
+  book | Melvin F. Porter | The Defense of Lima Site 36:
+    publisher: Project CHECO
+  book | Reiz | Malile, Wo yanzhong de Zhongguo zhengyaomen:
+    author: Reiz Malile
+    pinyin: Wo yanzhong de Zhongguo zhengyaomen
+  'book | Song Yongyi (ed.) | Wenhua dageming: lishi zhenxiang he jiti jiyi':
+    year: '2010'
+  book | Warren A. Trest | Lucky Tiger Combat Operations:
+    place: Hickam AFB, Hawaii
+    publisher: Project CHECO
+  'book | Zhu Yuanshi | Wu De koushu: shinian fengyu jishi':
+    author: Zhu Yuanshi (ed.)
+  chapter |  | 世所罕見的紅衛兵抄家戰果展覽會:
+    issue: 2008, no. 1
+    journal: ''
+    journal_characters: 文史精華
+    kind: article
+    year: '2008'
+  chapter |  | 北京市「文化大革命」大事記(1965年11月–1976年1月)〔徵求意見稿〕:
+    in: w.song-yongyi-zhongguo-wenhua-dageming-wenku
+    year: ''
+  chapter | Divine | Lyndon Johnson and Strategic Arms Limitation:
+    journal: The Johnson Years, vol. 3
+  chapter | Gong Yuzhi | 「二月提綱」和東湖之行:
+    in: w.huishou-wenge-2-vols
+  chapter | Jin Shan | 容國團之死:
+    in: w.lishi-zai-zheli-chensi-1986-89
+  chapter | King | Showdown for Non-Violence:
+    in: ''
+    issue: Apr. 16, 1968
+    journal: Look
+    kind: article
+    year: '1968'
+  chapter | Li Xin | 'Siqing' ji:
+    journal: 'Huiwang liunian: Li Xin huiyilu xubian'
+    journal_characters: 回望流年:李新回憶錄續編
+    year: '1998'
+  chapter | Lyndon Johnson | The Essentials for Peace in Asia:
+    in: w.china-and-u-s
+  chapter | Nguyễn Vũ Tùng | The 1961–1962 Geneva Conference:
+    in: w.lechec-de-la-paix
+  chapter | Robert F. Kennedy | Foreword to the Memorial Edition:
+    c: Robert F. Kennedy, *Foreword to the Memorial Edition*, *in* John F. Kennedy, *Profiles in Courage*
+  chapter | Thomas G. Ayers | The 'Summit Agreement,':
+    in: w.chicago-1966
+  chapter | Wang Chen; Zhang Tianlai | 劃破夜幕的隕星:
+    in: w.lishi-zai-zheli-chensi-1986-89
+  chapter | Xiong Xianghui | 毛澤東主席對蒙哥馬利談「繼承人」:
+    in: w.bianjishi-xin-zhongguo-waijiao-fengyun
+  chapter | Yu Yan | 也說「7·20事件」中的「8201」——致余汝信先生:
+    issue: Feb. 25, 2005
+    journal: Fenghua yuan
+    journal_characters: 楓華園
+    kind: article
+  thesis | Eliades | United States Decision-making in Laos, 1942–1962:
+    school: dissertation, Harvard University
+  'thesis | Jiang Hongsheng | The Paris Commune in Shanghai: The Masses, the State, and Dynamics of ''Continuous Revolution''':
+    school: Ph.D. dissertation, Duke University
+pinyin:
+  (zhiyi): (zhi yi)
+  Beijing erqi chang: Beijing Erqi chang
+  'Beijingshi ': 'Beijing shi '
+  Changchunshi zhi gong: 'Changchun shi zhi: Gong'
+  Fangeming an: fangeming an
+  Gansusheng zhi (di'erjuan): Gansu sheng zhi (di er juan)
+  Gaoyouxian zhi: Gaoyou xian zhi
+  Guangdongsheng zhi gong: 'Guangdong sheng zhi: Gong'
+  'Guangzhoushi zhi juan yi ': 'Guangzhou shi zhi, juan yi: '
+  Hunansheng zhi diliujuan zhengfa zhi gong: 'Hunan sheng zhi, di liu juan, zhengfa zhi: Gong'
+  Jiangxisheng zhi Jiangxi: 'Jiangxi sheng zhi: Jiangxi'
+  Jiayuguanshi zhi: Jiayuguan shi zhi
+  Jingchuanxian zhi: Jingchuan xian zhi
+  Maozhuxi yulu: Mao zhuxi yulu
+  Meisu Guanxi: Mei Su guanxi
+  Qibenyu Yanzhanggui: Qi Benyu, Yan Changgui
+  Qibenyu, Yanzhanggui: Qi Benyu, Yan Changgui
+  Qing yunshi: Qingyunshi
+  Rongguotuan: Rong Guotuan
+  Shandongsheng: Shandong sheng
+  'Shehui Kexue: jingji': 'shehui kexue: Jingji'
+  Shi Jiazhuang: Shijiazhuang
+  Shi Shi guandian: shishi guandian
+  Sun Qi zeng: Sun Qizeng
+  Yunnansheng: Yunnan sheng
+  Zhongmei Guanxi: Zhong Mei guanxi
+  'beida ': 'Beida '
+  'daxing ': 'Daxing '
+  guanyu jinhou: Guanyu jinhou
+  hairui baguan: Hai Rui baguan
+  hong ning shijian: hongning shijian
+  hu? renhuo: hu? Renhuo
+  qi'erling: qi er ling
+  qinghua fuzhong: Qinghua fuzhong
+  renmin ribao: Renmin ribao
+  xiao hanxing: Xiao Hanxing
+  xiaoguangyan: Xiao Guangyan
+  zhonggong Yunnan: Zhonggong Yunnan

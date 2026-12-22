@@ -856,6 +856,10 @@ def words(t):
     return [w for w in re.findall(r"[a-z0-9]+", fold(t).replace("'", "")) if w not in STOP]
 
 
+YEARBOOK = r"年鑑|年鉴|nianjian|Almanac|Yearbook|Statistical Abstract"
+CJK_RUN = re.compile(f"[{HAN}·]+")
+
+
 def keys(w):
     """What two rows are compared by."""
     sc = w["script"]
@@ -864,7 +868,7 @@ def keys(w):
     w["_t"], w["_tm"] = words(w["title"]), words(main_title(w["title"]))
     w["_a"] = [(simplify(h), letters(r), fold(catalogue.surname(r.replace(",", " "))) if r else "") for r, h in w["authors"]]
     w["_g"] = {"article": "a", "chapter": "a", "book": "b", "thesis": "b"}.get(w["kind"], "")
-    y = re.search(r"年鑑|年鉴|nianjian|Almanac|Yearbook|Statistical Abstract", w["script"] + w["pinyin"] + w["title"])
+    y = re.search(YEARBOOK, w["script"] + w["pinyin"] + w["title"])
     w["_y"] = w["year"] if y else ""
     return w
 

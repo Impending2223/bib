@@ -1,6 +1,6 @@
 # Works the calendar cites through another work, without a card
 
-Counted by script on Dec. 22, 2026 (`tools/works/second_hand.py`). The list is `notes/works/second-hand-works.tsv`, a row a work. No entry and no card was changed.
+Counted by script on Dec. 22, 2026 (`tools/works/second_hand.py`). The list is `notes/works/second-hand-works.tsv`, a row a work. The count changed no entry and no card; the cards came after (below).
 
 **How many.** The calendar cites 967 works through another work that have no card. It cites them 2,269 times, in 1,757 entries. Another 229 works seem to have a card already under another form; the list names the card, and a reader should confirm it.
 
@@ -10,16 +10,20 @@ Counted by script on Dec. 22, 2026 (`tools/works/second_hand.py`). The list is `
 
 By language: English 572, Chinese 359, Vietnamese 14, Russian 10, French 8, German 4.
 
-**What the cites already give.** For 391 works they give every part a card needs: 390 in English and 1 in Chinese. 39 of the 391 are books with no author named; some may have none. The other 576 lack one part or more:
+**The cards.** Every work whose title is known gets a card, with the parts the cites give; a part no cite gives is left out, and no part is guessed. `tools/works/second_hand_cards.py` wrote 831 cards on Dec. 22, 2026: 465 books, 281 articles, 83 chapters and 2 theses. `notes/works/second-hand-cards.tsv` says which card is whose, and what each would still take. The other 136 works have no new card; `notes/works/second-hand-left.tsv` gives the reason for each: 100 rows are faulty or are no published work, 21 works seem to have a card, and 15 have no title.
 
-- an English translation of the title: 371 (335 of them Chinese);
-- the year: 228;
-- the pinyin of a Chinese title: 143. A script can make it from the characters;
-- the characters of a Chinese title: 75. These must come from a source that prints them;
-- the author of an article or a chapter: 54;
-- the title itself: 15.
+Of the 831 cards, 509 lack nothing the script looks for. The others would still take:
 
-For 106 of the 359 Chinese works, only the English is lacking. The place is given for 57 of the 569 books, and the publisher for 84.
+- the author's given name: 141. The cites give the surname alone;
+- the year: 124 (tagged `lacks:year`). An undated card is written whole ("Watters, *Down to Now*");
+- the characters of a Chinese title: 56. These must come from a source that prints them;
+- the author of an article or a chapter: 52;
+- the pinyin of a Chinese title the cites give in English alone: 8;
+- the English of a title: 3.
+
+The English of the other Chinese, Vietnamese and Russian titles is our own translation (`notes/works/second-hand-english.tsv`). The pinyin of a title the cites give in characters alone was made by script. The place is given on 62 cards and the publisher on 111.
+
+**The links.** `tools/works/second_hand_links.py` turns the cites into links to these cards. It has been run dry only: it would link 1,621 cites of 735 works, in 1,386 entries, and leave 211. `notes/works/second-hand-links-sample.md` shows 40 of the changes.
 
 **The 20 cited most.**
 

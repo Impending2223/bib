@@ -115,11 +115,12 @@ def to_html(text, resolve=None):
             if shown == "\x01head":           # its head alone, the pinpoint and year after (works.py, BLUEBOOK FIRST CITE)
                 from . import works
                 full = works.split_full(full)[0]
-            m2 = re.match(r"^[^*\[]*\*[^*]+\*", full)
-            if not m2:
+            from .works import linked_head    # the whole title: its characters and English too (works.py, STYLE 12)
+            lead = linked_head(full)
+            if not lead:
                 return hold(to_html(full))
-            return hold(f'<a class="x xw xf" href="{_works_href(html.escape(eid))}">{_inline(m2.group(0))}</a>'
-                        + to_html(full[m2.end():]))
+            return hold(f'<a class="x xw xf" href="{_works_href(html.escape(eid))}">{_inline(lead)}</a>'
+                        + to_html(full[len(lead):]))
         if sf is not None:
             return hold(f'<a class="x xw" href="{_works_href(html.escape(eid))}">{_inline(shown or sf)}</a>')
         out = resolve(eid, shown) if resolve else None

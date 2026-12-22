@@ -28,6 +28,7 @@ short forms and queries. Fields of a structured card:
                                             page ('Wolf Ladejinsky' for his Selected Papers, Walinsky ed.)
     also_under                              names the work is also entered under on the A–Z page beyond those its
                                             fields give (a pseudonym's writer)
+    place, publisher                        where it was published and by whom, kept and not shown (STYLE 11)
 
 STYLE:
  1. A list entry points to its card (`work: w.…`, or a list for several) and keeps its own note (the listing note);
@@ -70,7 +71,17 @@ STYLE:
     editors and its short form the title alone.
     The `script` is taken from a source that prints the characters (the book, a catalogue record, a work citing it in
     characters), never made up from a romanization (the owner, Nov. 19, 2026, of works cited in Roman form only:
-    "Can we do so safely?"); a card without such a source has no `script` yet.
+    "Can we do so safely?"); a card without such a source has no `script` yet. A chapter's likewise, before its *in*.
+11. `place` and `publisher` are kept on the card and shown on no page (the owner, Dec. 19, 2026: "It would be good to
+    keep them somewhere, even if we don't display them"), as the cites give them ("Zhengzhou", "Henan renmin
+    chubanshe"). One exception, STYLE 5's: a work published before 1900 with no `paren` prints them ("(Venice, Vitale
+    Mascardi 1665)"). A reprint by another publisher prints what its `paren` says, as before.
+12. A citation in the long form links the author and the whole title: the romanization, the characters and the English
+    in brackets (`linked_head`; the owner, Dec. 19, 2026: "I thought we linked all three elements of CJK titles in long
+    citations").
+13. "Made public: [[w.x]] (1991; marking not seen)": where the card prints in full, its year stands already in its own
+    parenthetical, and the note's is not said again: "(Hu Sheng ed., 1991) (marking not seen)" (`once`; the owner, Dec. 19,
+    2026). A year that differs from the card's is kept.
 """
 import os
 import re
@@ -250,6 +261,13 @@ def paren(p):
     return f" ({p})"
 
 
+def imprint(f):
+    """'Venice, Vitale Mascardi ' before the year of a work published before 1900, else '' (STYLE 11)."""
+    y = re.match(r"\d{4}", str(f.get("year") or ""))
+    who = ", ".join(str(f[k]) for k in ("place", "publisher") if f.get(k))
+    return who + " " if who and y and int(y.group(0)) < 1900 else ""
+
+
 def render(f, omit_author=False, cat=None, caps=False):
     """The full citation, as the lists print it. A card `in` another (a chapter in a volume) needs the catalogue
     (`cat`) to find it. caps: in Bluebook's typefaces (above)."""
@@ -280,7 +298,7 @@ def render(f, omit_author=False, cat=None, caps=False):
         roles = [f"{join_names(f[r])} {lab}" for r, lab in (("editor", "eds." if len(f.get("editor") or []) > 1 else "ed."),
                                                            ("translator", "trans."), ("director", "dir."))
                  if f.get(r)]
-        out += " (" + ", ".join(roles + [f["year"]]) + ")"
+        out += " (" + ", ".join(roles + [imprint(f) + str(f["year"])]) + ")"
     if f.get("online"):
         out += f" ([online]({f['online']}))"
     return out
@@ -295,7 +313,8 @@ def render_part(f, omit_author, cat, caps=False):
         return f"{join_names(f['author'])}, *{f['title']}*" if f.get("author") else f"*{f['title']}*"
     ital = (lambda t: sc(t)) if caps else (lambda t: f"*{t}*")
     out = "" if omit_author or not f.get("author") else join_names(f["author"]) + ", "
-    out += f"*{f['title']}*, *in* "
+    out += f"*{f['title']}*" + (f" {f['script']}" if f.get("script") else "") + (f" [{f['trans']}]" if f.get("trans") else "")
+    out += ", *in* "
     vt = vol.get("title")
     if vol.get("in") and vol.get("vol"):                 # a volume of a set
         st = cat.get(vol["in"]) or {}
@@ -358,10 +377,12 @@ def loose(c, subject=None):
 def thesis(c):
     """A dissertation or thesis, its title in roman as Bluebook prints an unpublished work ('James H. Embrey,
     Reorienting Pacification: ... (1997) (Ph.D. dissertation, University of Kentucky)'): its author, title and year."""
-    m = re.match(r"^(?P<auth>[^,]+(?:, (?:Jr|Sr)\.)?), (?P<title>.+?) \((?P<year>\d{4})\) \((?:Ph\.D\. dissertation|M\.A\. thesis)", c)
+    m = re.match(r"^(?P<auth>[^,]+(?:, (?:Jr|Sr)\.)?), (?P<title>.+?)(?: \((?P<year>\d{4})\))? "
+                 r"\((?:Ph\.D\. dissertation|M\.A\. thesis|dissertation, )", c)
     if not m:
         return None
-    return {"c": c, "author": [m.group("auth")], "title": m.group("title"), "year": m.group("year")}
+    return {"c": c, "author": [m.group("auth")], "title": m.group("title"),
+            **({"year": m.group("year")} if m.group("year") else {})}
 
 
 def fields_of(c, subject=None):
@@ -539,7 +560,7 @@ def code_ok(ref, tail):
 # ---------------------------------------------------------------- the interface: the catalogue and its questions
 
 CARD_FIELDS = ["id", "kind", "author", "editor", "translator", "director", "title", "script", "trans", "volume", "journal", "vol", "page", "link",
-               "paren", "year", "online", "c", "in", "edition_of", "translates", "short", "files_under", "also_under", "n",
+               "paren", "year", "place", "publisher", "online", "c", "in", "edition_of", "translates", "short", "files_under", "also_under", "n",
                "tags", "aliases"]
 
 
@@ -1448,6 +1469,31 @@ def split_full(full):
     return t[:j], t[j:] + on
 
 
+# The long form's linked part (STYLE 12): the author, the italic title, and straight after it the title in its own script
+# (characters somewhere before the next bracket or parenthesis) and its English in square brackets, no link's text.
+_IN_SCRIPT = r"(?:[^\[(*]|(?<! )\([^()]*\))*?"      # its own brackets, "大事記(1919.5–1990.12)", but not the year's
+LINKED = re.compile(r"^(?:[^*\[]|\[[^\[\]*]*\](?!\())*\*[^*]+\*(?: " + _IN_SCRIPT + r"[\u0400-\u04ff\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]"
+                    + _IN_SCRIPT + r"(?=$| \[| \(|, ))?(?: \[(?:[^\[\]]|\[[^\[\]]*\])+\](?!\())?")
+
+
+def linked_head(full):
+    """The part of a full citation that is the link to its card, or None where it has no italic title."""
+    m = LINKED.match(full)
+    return m.group(0) if m else None
+
+
+MADE_PUBLIC = re.compile(r"Made public\b(?:(?!\. [A-Z]).)*$", re.S)      # the sentence still open
+
+
+def once(before, par, card):
+    """The note's parenthetical after a card printed in full, without the year the card has given (STYLE 13)."""
+    y = str((card or {}).get("year") or "")
+    m = re.match(r"\((\d{4}(?:[–-]\d{2,4})?)(?:[;,] (.*))?\)$", par, re.S)
+    if not (m and y and m.group(1) == y and MADE_PUBLIC.search(before)):
+        return par
+    return f"({m.group(2)})" if m.group(2) else ""
+
+
 ROMAN_END = re.compile(r"(?:\d|\b[IVXLC]+)$")
 PAGE_PIN = re.compile(r"^(?:\d|[ivxlc]+(?:$|[\s,–-]))")
 
@@ -1486,14 +1532,17 @@ def with_first_cites(series, e, text):
         done.add(cid)
         card = cat.get(cid)
         pin = (m.group(3) or "").lstrip(",").strip()
-        par = run((m.group(4) or "").strip())    # a work cited inside the parenthetical, its first cite too
+        par = run(once(m.string[:m.start()], (m.group(4) or "").strip(), card))    # a work cited inside the parenthetical, its first cite too
         rest = run(m.group(5) or "")
         vol = ""
         mv = re.match(r"^([IVXLC]+),\s*(\d.*)$", pin)      # a volume of a set, as the short form has it (the owner,
         if mv:                                              # Nov. 13, 2026): 'Author, *Title*, III, 1862 (1972)'
             vol, pin = mv.group(1), mv.group(2)
         if card is None or not pin or not PAGE_PIN.match(pin):
-            return f"[[{m.group(1)}|{FULL}]]" + m.group(0)[len(f"[[{m.group(1)}{m.group(2) or ''}]]"):]
+            raw = m.group(4) or ""
+            own = once(m.string[:m.start()], raw.strip(), card)
+            return f"[[{m.group(1)}|{FULL}]]" + (m.group(3) or "") + (
+                raw if own == raw.strip() else " " + own if own else "") + (m.group(5) or "")
         head, tail = split_full(render(card, cat=cat))
         at = f", {vol}, {pin}" if vol else bluebook_pin(head, pin)
         out = f"[[{m.group(1)}|{HEAD}]]" + at + tail + (" " + par if par else "")
