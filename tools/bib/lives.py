@@ -136,7 +136,13 @@ def split_name(name):
 # going?"): a person the calendar's 'Names:' lines name whom Part III, the Executive roster and the Congress rosters
 # do not hold. A key a person; `name` as the calendar writes it, in its own order; `chars`, his characters where the
 # entries give them; `polity` (sources/polities.yaml) where the threads make it plain; `apart`, the keys of persons
-# of the series whose form the name shares and who are other men (the characters differ). Nothing else.
+# of the series whose form the name shares and who are other men. Nothing else.
+# STYLE, two men whose names are written with the same characters (Zhang Wei 张维, Mao's old acquaintance, and Zhang Wei
+# 张维, the scientist; Dec. 21, 2026): each row has the characters where one of the two rows names the other in `apart`
+# (either row's word is enough); two such rows with no `apart` are one man twice, and check fails. Each is filed under
+# the name, the characters and a number in the order of the keys ('Zhang Wei 张维 (1)', '(2)'), so that no name as
+# written is both; the name and the characters without the number are neither's, and a line that writes them is
+# settled by its name: tag, or not at all.
 _REG = {}
 REG_KEY = re.compile(r"^[a-z]+(?:-[a-z]+)*(?:-[2-9])?$")
 
@@ -156,16 +162,42 @@ def register():
     return _REG["rows"]
 
 
-def register_name(row):
+def same_characters(key):
+    """The keys of the register's other rows with this row's name and its characters, in the file's order; [] for a
+    row with no characters."""
+    rows = register()
+    if "same" not in _REG:
+        same = defaultdict(list)
+        for k, r in rows.items():
+            if isinstance(r, dict) and r.get("chars"):
+                same[(str(r.get("name")), str(r["chars"]))].append(k)
+        _REG["same"] = {k: [o for o in ks if o != k] for ks in same.values() if len(ks) > 1 for k in ks}
+    return _REG["same"].get(key, [])
+
+
+def rows_apart(a, b):
+    """Whether one of two register rows names the other in `apart`: two men."""
+    rows = register()
+    return b in store.as_list(rows[a].get("apart")) or a in store.as_list(rows[b].get("apart"))
+
+
+def register_name(row, key=None):
     """The name a register person's entry is filed under: his name, his characters after it ('Huang Hua 黄华', as Part
-    III writes them), so that two men of one name are two names."""
-    return f"{row['name']} {row['chars']}" if row.get("chars") else str(row.get("name") or "")
+    III writes them), so that two men of one name are two names; and, given his key, his number among the men marked
+    `apart` whose characters are the same too ('Zhang Wei 张维 (2)')."""
+    if not row.get("chars"):
+        return str(row.get("name") or "")
+    name = f"{row['name']} {row['chars']}"
+    same = same_characters(key) if key is not None else []
+    if any(rows_apart(key, o) for o in same):
+        name += f" ({sorted([key, *same]).index(key) + 1})"
+    return name
 
 
 def _register_keys():
     """{name filed under: key} for the rows whose key is not their name's own."""
     rows = register()
-    _REG["keys"] = {register_name(r): k for k, r in rows.items()
+    _REG["keys"] = {register_name(r, k): k for k, r in rows.items()
                     if isinstance(r, dict) and r.get("name") and _plain_key(register_name(r)) != k}
     return _REG["keys"]
 
@@ -174,7 +206,8 @@ def register_problems(series):
     """check: each row a key of the key form (the name's own, or it and -2 ... for a second man), a name in its own
     order, its characters alone in `chars`, a polity sources/polities.yaml holds, each key once; and the name (or a
     form sources/name-forms.yaml gives it) no form of a person another source holds, unless the rules of `people`
-    join them (one man) or `apart` names him (another man, the characters differ)."""
+    join them (one man) or `apart` names him (another man). Two rows of one name and the same characters, or of one
+    name and none, are one man, unless they have characters and one names the other in `apart` (rows_apart)."""
     where = "sources/people.yaml"
     p = register_path()
     if not os.path.exists(p):
@@ -211,9 +244,12 @@ def register_problems(series):
             yield where, f"{k}: chars: his characters alone"
         if r.get("polity") is not None and r["polity"] not in pols:
             yield where, f"{k}: polity {r['polity']!r} is not in sources/polities.yaml"
-        if register_name(r) in shown:
-            yield where, f"{k}: the same man as {shown[register_name(r)]} (one name, the same characters or none)"
-        shown.setdefault(register_name(r), k)
+        before = shown.setdefault(register_name(r), [])
+        one = next((o for o in before if not (r.get("chars") and rows_apart(k, o))), None)
+        if one:
+            yield where, (f"{k}: the same man as {one} (one name, the same characters or none)"
+                          + ("; another man: apart" if r.get("chars") else ""))
+        before.append(k)
     # the collisions: a form of a person another source holds
     from .build import Linker
     ev = everyone(series)
@@ -236,7 +272,7 @@ def register_problems(series):
     for k, r in rows.items():
         if not isinstance(r, dict) or not isinstance(r.get("name"), str):
             continue
-        p_ = mine.get(register_name(r))
+        p_ = mine.get(register_name(r, k))
         if p_ is None:
             continue                                 # joined by the rules of people: one man
         if k in listed or k in held:
@@ -1979,6 +2015,52 @@ def series_lines(subs, cal):
     return out
 
 
+def shown_day(e):
+    """What a calendar entry is keyed by in a Life: the day it is shown at (loose.place_day), so that the Life keeps
+    the calendar's order (chron.py)."""
+    from . import loose
+    day = loose.place_day(e)
+    return day.isoformat() if day else str(e["date"])
+
+
+def shown_year(e):
+    """The year of a Life a calendar entry is shown in, or None."""
+    m = re.match(r"\d{4}", shown_day(e)) if e.get("date") else None
+    return int(m.group()) if m else None
+
+
+def life_years(series, linker=None):
+    """{key: (his years' parts, {entry id: the year his Life shows it in})} for each person whose name entry is split
+    by years (pages.py, STYLE 6), found without rendering the Lives: the calendar's pages, built before the Names,
+    link to an entry's place in them (namelinks.at_entry). Made once a plan (pages.reset)."""
+    from . import pages as PG
+    if "lives" not in PG.NAMES:
+        split = {str(part["only"]): years for part, years in PG.person_pages().values()}
+        out = {}
+        if split:
+            from . import cjk
+            from .congress import Pointers
+            ptrs = Pointers(series, linker or cjk._linker(series))
+            for p in everyone(series):
+                k = key_of(p["name"])
+                if k in split:
+                    out[k] = (split[k], {e["id"]: shown_year(e) for e in page_entries(series, ptrs, p)[1]})
+        PG.NAMES["lives"] = out
+    return PG.NAMES["lives"]
+
+
+def life_exceptions(series):
+    """{anchor: page} for the entries a Life split by years shows in another year than their id's (pages.year_page)."""
+    from . import pages as PG
+    out = {}
+    for k, (years, shown) in life_years(series).items():
+        for eid, y in shown.items():
+            a, pg = f"{k}~{eid}", years[PG.year_index(years, y)]["page"]
+            if PG.ENTRY_ANCHOR.match(a) and PG.year_page(years, a) != pg:
+                out[a] = pg
+    return out
+
+
 def calendar_sentences(ptrs, cal, key=""):
     """Each calendar entry of the person as the calendar renders it (STYLE 9): build.entry_html, the calendar's own,
     with its footnotes (footnotes.py), its note and 'Names:' line linked (build.list_text_html), its place and time at
@@ -1986,7 +2068,7 @@ def calendar_sentences(ptrs, cal, key=""):
     spans. Each carries the heading of its day block (life_html): the day's, as the calendar's (daybook.day_open), or
     for a span, a month or a loose date its `when` with its year (daybook.block_open). key: the person's, so that an
     entry two persons of one page give has its anchors twice, each its own."""
-    from . import build, daybook, dateline, loose
+    from . import build, daybook, dateline
     out, renderers = [], {}
     own = "|".join(re.escape(k) for k in dict.fromkeys([key] + frus_keys_of(key))) if key else ""
     for e in cal:
@@ -2005,7 +2087,7 @@ def calendar_sentences(ptrs, cal, key=""):
         # footnotes' own anchors stay on this page
         li = re.sub(r'href="#(?!f[nr]-)([^"]+)"', lambda m: f'href="{esc(SITE + lst.key)}.html#{m.group(1)}"', li)
         if own:                          # not a name in its own entry (namelinks): his own in the Names: line plain
-            li = re.sub(r'<a class="nm" href="[^"#]*#(' + own + r')">(.*?)</a>', r"\2", li)
+            li = re.sub(r'<a class="nm" href="[^"#]*#(' + own + r')(?:~[^"]*|-y\d+)?">(.*?)</a>', r"\2", li)
         d = str(e.get("date") or "")
         if len(d) == 10 and daybook.end_of(e) == datetime.date.fromisoformat(d):
             head = daybook.day_open(datetime.date.fromisoformat(d), None, True, None) + "</div>"
@@ -2013,9 +2095,7 @@ def calendar_sentences(ptrs, cal, key=""):
             head = daybook.block_open(f"{FULL_NAME[int(d[5:])]} {d[:4]}")
         else:
             head = daybook.block_open(build.date_label(e))
-        # keyed by the day it is shown at (loose.place_day), so the life keeps the calendar's order (chron.py)
-        day = loose.place_day(e)
-        s_ = sent(day.isoformat() if day else e["date"], li, para=True, kind="cal")
+        s_ = sent(shown_day(e), li, para=True, kind="cal")
         s_["head"] = head
         out.append(s_)
     return out
@@ -3635,8 +3715,8 @@ def people(series):
     reg = {}                             # the register (sources/people.yaml): its name filed under -> its row
     for k, r in register().items():
         if isinstance(r, dict) and isinstance(r.get("name"), str) and r["name"].strip():
-            reg[register_name(r)] = r
-            cands.append((register_name(r), 4))
+            reg[register_name(r, k)] = r
+            cands.append((register_name(r, k), 4))
     mp = os.path.join(store.ROOT, "sources", "app-matches.yaml")
     strict_sons = {n for n, v in ((store.load_yaml(mp) or {}) if os.path.exists(mp) else {}).items()
                    if isinstance(v, dict) and v.get("strict")}

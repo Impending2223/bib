@@ -19,8 +19,10 @@ STYLE
    characters read as in their usual readings (nameforms.pinyin, or Vietnamese with its marks: Phạm Hồng, not the
    quoted Pinyin "Fan Hong"); the other row goes, its entries are tagged for the kept one, the other name is
    written as the kept one in their `c` and their "Names:" sentence, and the kept row takes the characters (STYLE 1).
+   Never two rows of which one names the other in `apart`: two men written with the same characters (Zhang Wei 张维).
 4. A tag to the right namesake (`retags`): an entry tags a register row whose name has a second man (key, key-2),
-   and its lines give, after the name, the characters of the other man and not his own: the tag goes to the other.
+   and its lines give, after the name, the characters of the other man and not his own: the tag goes to the other;
+   where two other men have those characters, to neither.
 5. Fix the lines (`fixes`): in the `c` of an entry that tags a person, a form the table gives a `fix` for becomes
    that form (nameforms.line_problems, outside quotation marks, italics and links: Qasim -> Qassim). A line is
    changed with its cut marks in it and set with them (cuts.set_line), so each mark stays with its words; a claim
@@ -147,8 +149,9 @@ def plan(series):
                 continue
             txt = " ".join(str(x) for f in ("c", "n") for x in store.as_list(e.get(f)) if x)
             own = str(r["chars"]) in txt
-            for o in sibs:
-                if not own and str(reg[o]["chars"]) in txt and o not in tagkeys(e):
+            to = [o for o in sibs if not own and str(reg[o]["chars"]) in txt and o not in tagkeys(e)]
+            for o in to:
+                if not any(x in to for x in lives.same_characters(o)):     # two men of the characters: neither
                     retags.append((e["id"], k, o))
     return reg, entries, joins, fill, strip, retags
 
