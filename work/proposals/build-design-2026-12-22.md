@@ -1,33 +1,54 @@
 # Making the site's pages: what to change
 
-For the owner, Dec. 22, 2026. Nothing here has been built. The question: does it make sense to make every footnote and citation form afresh at every build?
+For the owner, Dec. 22, 2026; rewritten the same day on the owner's second message. Nothing here has been built.
 
 ## The answer
 
-Working them out from the entries is right. Making the whole site afresh, one page at a time on one processor, and for changes that touch no page, is not. The footnotes are a small part of it.
+Make each work's two citation forms once, make each entry once, and let the reader's browser do what depends on the page: which citation of a work is the first, and which characters have already been shown. An entry then reads the same on every page, and one copy serves them all.
 
-- Every footnote and citation form in the calendar (83,706 entries), made once: 27 seconds. Finding each work's first citation on each page: 17 to 27 seconds more. The build on GitHub takes 57 minutes, and a publication 67 (the run of Dec. 22, 15:54 UTC).
-- Footnotes should not be stored with the entries. Whether a citation is long, short or "*Id*." depends on the entries before it on the page. A change to one entry can change another's footnote, and a stored one would then be wrong with nothing to show it.
+- **The forms are made afresh now**, at every appearance and not only at every build: 102,231 times for the 18,349 entries on 62 Places pages. Making both forms of all 6,512 works once takes a tenth of a second. So they need no store kept from one build to the next: made once at the start of each build, they are never out of date.
+- **Each entry is made afresh for every page that shows it.** Places alone shows 219,928 entries, from about 82,000 different ones; the calendar, Names and Threads make them again. The first-on-the-page rules are the main reason one copy cannot serve.
+- A trial of Places with each entry made once, and no record of firsts for each page: 139 seconds for all its pages, against about 316 the present way (worked out from a sample). Nearly all of the 139 went on entries that Threads, Names and the calendar could then use.
+
+## A correction
+
+The first version said that footnotes cannot be kept with an entry because a citation may be long, short or "*Id*." by what comes before it on the page. That is wrong for "*Id*.": it looks only to the entry's own footnotes. Only the long form, a statute's first citation, a Chinese paper's, and the characters depend on the page. Those are what the browser would settle.
 
 ## What to do, in order
 
-1. **Do not rebuild the site for a merge that changes only rules, the queue, the archive, the guides or `CLAUDE.md`.** Of the last 48 merges (from Nov. 28), 14 were of this kind. A few lines in `.github/workflows/pages.yml`. No page is made from those files, so far as a search of the code shows. To confirm before it goes in.
-2. **Make two runs on the same data give the same pages.** They do not now. All 9 calendar pages compared differed, and in one thing only: New York City has two place records (`nyc` and `new-york-city`), so two Places pages, and entries that carry both print the two links in a chance order. The fix is a fixed order, and one record in place of two. Until then no change to the build can be proved harmless by comparing pages.
-3. **Look up a date's page once, not hundreds of thousands of times, and make pages on all four processors.** Eight calendar pages took 127 seconds as now, 37 on four processors, 27 with the date lookup as well. The lookup changed no byte of the eight pages. 160 of the 367 places took 86 seconds on one processor and 30 on four, with the same pages.
-4. **Make each entry's footnotes once in a build**, where Names and Places now make them again. A smaller saving, not measured by itself.
+1. Do not rebuild the site for a merge that changes only rules, the queue, the archive, the guides or `CLAUDE.md`: 14 of the last 48 merges.
+2. Give New York City one place record in place of two, and a fixed order, so that two runs on the same data give the same pages and a change can be proved by comparing them.
+3. Make each work's long and short form once a build.
+4. Move the firsts to the browser. Each entry carries the short form and its page number; the page carries one list of the long forms of the works it cites; a small script puts in the long form at the first citation, and hides characters already shown.
+5. Make each entry once a build, and place that copy on every page.
+6. Look up a date's page once, and use all four processors.
+7. Mend the other repeated searches the timing shows: the tables put into calendar pages, about 6 seconds a page.
 
 ## What it would save
 
-An estimate, not a measurement: the build from 57 minutes to about 20 to 25, and a publication from 67 to about 30 to 35. It assumes that Names and Threads gain as Places did, and that GitHub's machine has four processors, as this one has. The writing of the finished calendar pages (about 7 minutes) and the ebooks (about 3) were not tried.
+An estimate, not a measurement: the build from 57 minutes to about 12 to 18, and a publication from 67 to about 22 to 28. Of the rest of a publication, the tests, the check and the upload take about 10 minutes. The writing of the finished calendar pages (about 7 minutes) and the ebooks (about 3) are the largest parts not yet looked into. Finding the firsts at the build costs about a minute by itself; the larger saving is from making each entry once.
 
-## What it would cost, and the risk
+Keeping finished entries from one build to the next also becomes sound once an entry no longer depends on its page. By this estimate it would save only a minute or two more, so it can wait.
 
-One Opus job of about two to three hours, most of it two full builds, the old way and the new, compared file by file. The risk is that a page made on one processor needs something recorded while another page was made on a different one (the links' map, the contents, the read marks). The comparison would show it. Memory is no obstacle: 10 GB of 15 stayed free.
+## What the browser's part changes for a reader
 
-## What not to do now
+- With scripts off, every citation shows its short form, linked to the work's card, and characters show every time.
+- The script must run before the page is shown, or lines will move as long forms go in. The largest pages are 9 MB, and the time on a phone has to be tried.
+- The ebooks run no scripts, so the build goes on settling the firsts for them.
+- `patches.html` could use the same script for its long and short forms.
 
-Keep finished pages from one build to the next and remake only those a change touches. It could save the most after a small change. But any change to the site's code would mean remaking everything, and 18 of the last 28 merges that changed entries or code changed the code. Merges that change entries also change many: half of them touched 44 or more of the calendar's 138 month files. The risk is the worst kind, an old page left standing with no error. Look at it again if the first four steps are not enough.
+## The highlights
+
+No feature is called "fixed-length highlights" in the code, the guides or the owner's recorded words. Two may be meant.
+- **The thread highlights** (a tap on a thread's name lights its entries). They cost almost nothing at the build. Dropping them would save no time worth having.
+- **The Visibility panel** (whose record each claim is, greyed or shown). It takes 45 to 70 seconds once a build, and a little for each entry.
+
+Neither is the cause of the slowness.
+
+## Cost and risk
+
+About three to five hours of an Opus session, much of it in full builds, the old way and the new, compared. Step 4 changes the pages on purpose, so it cannot be proved by comparing files: the pages would be opened in a browser and their text compared with the old ones. The steps can go in one at a time.
 
 ## "Faster checks"
 
-The queue's item stays a separate job, after this one. The check takes about 5 minutes of a publication. It may gain from the same two methods, but this has not been measured. A check of only what a branch changed suits work on a branch; a publication still needs the whole check.
+The queue's item stays a separate job, after this one. The check takes about 5 minutes of a publication.

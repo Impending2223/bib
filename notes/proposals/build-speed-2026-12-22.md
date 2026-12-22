@@ -35,3 +35,11 @@ At `2a02582b`, one job at a time, 4 processors, no profiler, the entries' cache 
 - Places: 160 of 367, picked at random, 225 files: 86.1 s in one process, 29.6 in four, the same bytes.
 - Publishing, run of Dec. 22, 15:54 UTC: 67 minutes; tests 2, check 4.6, build 57.
 - 48 merges to `main` from Nov. 28: rules, `work/`, `archive/`, guides, `.claude` or `CLAUDE.md` alone, 14; entries or data with `tools/bib/`, 13; without it, 10; `tools/bib/` without entries or data, 5; neither, 6.
+
+## On the owner's second message, the same day
+
+- `works.short_form` and the full `render` for all 6,512 cards, once: 0.11 s. No cache now: `short_form` was called 102,231 times in 18,349 `entry_html` calls (60 places, 62 pages).
+- All Places (367 places, 646 files, 219,928 `entry_html` calls), one process: 138.7 s with `entry_html` kept by entry id (81,933 made) and `cjk.as_page` turned off, a timing alone, the pages not the right ones. 225 of the files the present way, 75.8 s for 52,756 calls (three processes at once), so about 316 s for all.
+- `footnotes.build` starts each entry with no note before it, so "*Id*." never depends on the page; `works.first_cites`, `_line_firsts`, `zhcite` and `cjk.firsts` do.
+- The first calendar page's one-time work, profiled (285.6 s, so shares): `vis.entry_claims` 110, `placepages.gather` 73, `congress` and `lives` lists about 45.
+- A later calendar page (cal1963Q1, 36.0 s profiled): `half_of_date` 8.8, `congress.inject` 8.0, `footnotes.apply` 1.3. `calsplit.nav_data`, the thread highlights' data, is under 0.7.
