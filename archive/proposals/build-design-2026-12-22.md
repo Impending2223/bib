@@ -1,6 +1,6 @@
 # Making the site's pages: what to change
 
-For the owner, Dec. 22, 2026; rewritten the same day on the owner's second message. Nothing here has been built.
+For the owner, Dec. 22, 2026; rewritten the same day on the owner's second message. The owner approved it that afternoon, with the bar of marks kept. Nothing here has been built yet.
 
 ## The answer
 
@@ -23,7 +23,6 @@ The first version said that footnotes cannot be kept with an entry because a cit
 5. Make each entry once a build, and place that copy on every page.
 6. Look up a date's page once, and use all four processors.
 7. Mend the other repeated searches the timing shows: the tables put into calendar pages, about 6 seconds a page.
-8. Take out the bar of marks (below). It saves no build time.
 
 ## What it would save
 
@@ -40,9 +39,7 @@ Keeping finished entries from one build to the next also becomes sound once an e
 
 ## The bar of marks for highlights
 
-The owner has said to retire it (Dec. 22): the marks at the right of a calendar page that show where the highlighted entries stand. It is not what makes the build slow. The build works out no positions and no page length: the reader's browser measures the page as it stands, and draws the marks when a thread is lit (`tools/bib/calsplit.py`, STYLE 8 and the end of `SCRIPT`). It does not stand in the way of step 4 either, since the browser would measure the page with the long forms in.
-
-To take out: the marks and the clicks on them. To keep: the thread highlight, the arrow keys, and the scroll thumb with its headings.
+It stays as it is (the owner, Dec. 22). The build works out no positions for it: the reader's browser measures the page when a thread is lit, and again whenever the page changes size (`tools/bib/calsplit.py`, STYLE 8 and the end of `SCRIPT`). So no step changes on its account. To test with step 4: with a thread lit, the marks stand at their entries, and a click goes to the right one, after the long forms are in.
 
 ## Cost and risk
 
