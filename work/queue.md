@@ -6,7 +6,7 @@ Off the queue: `work/shelf.md`, items shelved on the owner's word. Copies for th
 
 ## Running
 
-- **The build's design**: in session_01SkuBbkJChGKB7V7u4BuuoH, from 5 p.m. Dec. 22, branch `claude/build-design` (detail there: `archive/proposals/build-design-2026-12-22.md`). Other code work waits on what it changes: in `tools/bib/`, build, works, cjk, footnotes, zhcite, threads, placepages, lives and calsplit; `pages.yml`. From: the owner, 2026-12-22. Last worked: 2026-12-22. Status: approved; that session reports its end.
+- **The build's design**: in session_01SkuBbkJChGKB7V7u4BuuoH, from 4 p.m. Dec. 22 (the owner: immediate), branch `claude/build-design` (detail there: `archive/proposals/build-design-2026-12-22.md`). Other code work waits on what it changes: in `tools/bib/`, build, works, cjk, footnotes, zhcite, threads, placepages, lives and calsplit; `pages.yml`. From: the owner, 2026-12-22. Last worked: 2026-12-22. Status: approved; that session reports its end.
 
 Reading is by two readers, one Sonnet and one Haiku, set up and merged with `./bib readers` (S11; `notes/guide/changing.md`); an item of `work/proposals/reading-queue-recovered.md` or the Drive plan is queued once the owner approves it.
 
