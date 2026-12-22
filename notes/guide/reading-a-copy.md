@@ -81,6 +81,8 @@ Read the image. That is the reading. A file's size, a missing text layer and poo
 
 ## 6. Find a passage: text layers, OCR, EPUBs, ZIPs
 
+A copy may be read in its text; what C2 names is then checked. A PDF is a scan if `pdfimages -list -f N -l N book.pdf` shows an image the size of the page: a text layer on such a page is OCR. Check it on the image (recipe 5). A page you read as an image needs no second check. OCR text that has no page image to hand (a library's page-text archive) is checked in another copy; failing that, the detail takes a "Check:" (C19).
+
 A PDF with a text layer:
 
 ```
@@ -89,7 +91,7 @@ grep -n "Kharlamov\|Minow" book.txt
 sed -n '4120,4160p' book.txt
 ```
 
-A page may be read in its text layer. The dates, figures, names and quotations you take from it are then checked on the page image (C2; recipe 5). Running heads in the text give the printed page ("212 WITH KENNEDY"). Some text layers come out garbled (old Vietnamese font encodings; broken CJK fonts). They are often still good enough to find a date or an hour; then read the page as an image (recipe 5).
+Running heads in the text give the printed page ("212 WITH KENNEDY"). Some text layers come out garbled (old Vietnamese font encodings; broken CJK fonts). They are often still good enough to find a date or an hour; then read the page as an image (recipe 5).
 
 A scan with no text layer, when you need to find where a passage is: OCR the few pages you suspect, only to locate it, and then read the image.
 
