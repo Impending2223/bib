@@ -107,10 +107,11 @@ STYLE
     own row comes first, then its region's, then its gazetteer row's `in`; a row `in` a nation and that nation's
     parent of some years (Damascus, Syria and Egypt) is the nation's alone outside them. In the line a place stands
     under its parent, however many there are between ("Salisbury, Southern Rhodesia, Rhodesia and Nyasaland, United
-    Kingdom": _parent, _bundles); a place on its own heads a bundle; one contested heads its own where it is itself a
-    contestant ("Algiers, Algeria; France"), else stands under the first, each other contestant a bundle of its own,
-    right after it where nothing else in the line is the contestant's.
-    The federations (parents.federations) have pages as the nations have. A nation's name in the line and in the
+    Kingdom": _parent, _bundles); a nation under another has a bundle of its own, its parents after it, and the
+    parent's own places another (the owner, Dec. 21, 2026: "Nairobi, Kenya, United Kingdom; London, United Kingdom");
+    a place on its own heads a bundle; one contested heads its own where it is itself a contestant ("Algiers, Algeria;
+    France"), else stands under the first, each other contestant a bundle of its own, right after it where nothing
+    else in the line is the contestant's. The federations (parents.federations) have pages as the nations have. A nation's name in the line and in the
     rubrics is its name on the entry's date ("Tanganyika": line_name), its page titled by the last, the head giving
     the earlier. The visibility register is not touched (parents.py, STYLE 1).
 """
@@ -538,15 +539,15 @@ def _mark(pl):
 
 
 def _dated(slug, date):
-    """A nation's name on a date by its spans (STYLE 13; parents.name), or None where they give none."""
+    """A place's name on a date by its spans (STYLE 13; parents.name), or None where they give none."""
     from . import parents, vis
     return parents.name(slug, vis.iso(date) or date)
 
 
 def line_name(pl, date=None):
-    """A place's name in the "Places:" line: a nation's of the date (STYLE 13), its short name there (LINE_NAME), or
+    """A place's name in the "Places:" line: its name of the date (STYLE 13), its short name there (LINE_NAME), or
     its page's."""
-    return (pl["kind"] == "nation" and _dated(pl["slug"], date)) or LINE_NAME.get((pl["kind"], pl["slug"]), pl["name"])
+    return (pl["kind"] != "state" and _dated(pl["slug"], date)) or LINE_NAME.get((pl["kind"], pl["slug"]), pl["name"])
 
 
 def _once(pl):
@@ -861,18 +862,18 @@ def line(e, series=None):
     allp = {**plain, **{k: got[k] for k in keys}}
     from . import vis
     day = vis.iso(e.get("date")) or "1960-01-01"                      # as where() reads it
+    uk = _uk_parts(e)
     bundles = _bundles(allp, got, pos, here, day)
     if not bundles:
         return ""
     shown = [[(pl, line_name(pl, day)) for pl in b] for b in bundles]
     states = {n for b in shown for pl, n in b if pl["kind"] == "state"}   # beside the State of New York, "New York City"
-    uk = _uk_parts(e)
     if uk:                              # the United Kingdom by its parts (the owner, Nov. 27, 2026)
         listed = {n for b in shown for _, n in b}
-        under = lambda b: any(pl["kind"] == "nation" and pl["slug"] != "uk" for pl, _ in b)   # a colony beside them:
-        shown = [[x for pl, n in b for x in ([(pl, p) for p in uk if p not in listed] + ([(pl, n)] if under(b) else [])
-                                             if (pl["kind"], pl["slug"]) == ("nation", "uk") else [(pl, n)])]
-                 for b in shown]                                                              # the nation's name kept
+        own = lambda b: all(pl["kind"] != "nation" or pl["slug"] == "uk" for pl, _ in b)   # its bundle, not a colony's
+        shown = [[x for pl, n in b for x in ([(pl, p) for p in uk if p not in listed]
+                                             if own(b) and (pl["kind"], pl["slug"]) == ("nation", "uk") else [(pl, n)])]
+                 for b in shown]
     names = [[(pl, f"{n} City" if pl["kind"] == "city" and n in states else n) for pl, n in b] for b in shown]
     names = [[(pl, _bare(pl, n, b)) for pl, n in b] for b in names if b]
     if not names:
@@ -979,11 +980,12 @@ def _parent(k, allp, date):
 
 def _bundles(allp, got, pos, here, date):
     """The line's places in bundles (the owner, Dec. 16, 2026: "pair localities with regions, regions with nations,
-    and unpaired localities ... with their parent nations; separate each bundle with a semicolon"): a bundle a place
-    under no other, a nation or a place on its own (STYLE 13), with what stands under it: its regions, States and
-    dependent nations, each after its own; then its cities of no region listed; then itself. Each tier by the name the
-    line writes; the bundles of the places it took place in first, then as the register lists the nations; a place of
-    no nation last. [[place]]."""
+    and unpaired localities ... with their parent nations; separate each bundle with a semicolon"). A bundle is a
+    nation's or a place's on its own, with what stands under it: its regions and States, each after its own; then its
+    cities of no region listed; then itself. A nation under another on the date (STYLE 13) has a bundle of its own,
+    its parents after it ("Nairobi, Kenya, United Kingdom; London, United Kingdom"); a parent with nothing of its own
+    in the line has no other. Each tier by the name the line writes; the bundles of the places it took place in first,
+    then as the register lists the nations; a place of no nation last. [[place]]."""
     from . import parents
     allp, par, todo = dict(allp), {}, list(allp)
     while todo:
@@ -993,30 +995,39 @@ def _bundles(allp, got, pos, here, date):
             allp[up] = got[up]
             todo.append(up)
     name = lambda k: store.fold(line_name(allp[k], date)).lower()
-    regionish = lambda k: k[0] in ("state", "province") or LINE_AS.get(k) == "state" or \
-        (k[0] == "nation" and par[k] is not None)
+    regionish = lambda k: k[0] in ("state", "province") or LINE_AS.get(k) == "state"
     tier = lambda ks: sorted((k for k in ks if regionish(k)), key=name) + \
         sorted((k for k in ks if not regionish(k)), key=name)
     under = {}
     for k in allp:
-        under.setdefault(par[k], []).append(k)
+        if k[0] != "nation":
+            under.setdefault(par[k], []).append(k)
 
     def whole(k):
         return [p for c in tier(under.get(k, [])) for p in whole(c)] + [allp[k]]
-    tops = [k for k in allp if par[k] is None and (k[0] == "nation" or parents.on(k[1], date))]
-    held = {k: [o for o in tops if o != k and k[1] in (parents.of(o[1], date) or [])] for k in tops}   # contested by k
+
+    def above(k):
+        """The nations over a nation, the nearest first."""
+        up = par[k] if k[0] == "nation" else None
+        return [up] + above(up) if up in allp else []
+    tops = [k for k in allp if k[0] == "nation" or (par[k] is None and parents.on(k[1], date))]
+    over = {k: above(k) for k in tops}
+    tops = [k for k in tops if under.get(k) or not any(k in over[o] for o in tops)]
+    contested = {k: [o for o in tops if o != k and par[o] is None and k[1] in (parents.of(o[1], date) or [])] for k in tops}
+    held = {k: contested[k] + [o for o in tops if k in over[o]] for k in tops}   # the places k is a parent of
 
     def within(k):
-        """Whether the act was done in k: k itself there, but not only as a contestant of a place that was."""
+        """Whether the act was done in k: k itself there, but not only as the parent of a place that was."""
         return any((p["kind"], p["slug"]) in here for p in whole(k)[:-1]) or (k in here and not any(map(within, held[k])))
     rank = lambda k: (not within(k), pos.get(k, len(pos)), name(k))
 
     def order(k):
         """A contestant with nothing of its own in the line, right after the place it contests (STYLE 13)."""
-        of = held[k] if not under.get(k) else []
+        of = contested[k] if not under.get(k) else []
         return (*min(map(rank, of)), 1) if of else (*rank(k), 0)
-    out = [whole(k) for k in sorted(tops, key=order)]
-    rest = [k for k in allp if k not in tops and par[k] not in allp]
+    out = [whole(k) + [allp[u] for u in over[k]] for k in sorted(tops, key=order)]
+    shown = {u for k in tops for u in [k, *over[k]]}
+    rest = [k for k in allp if k not in shown and par[k] not in allp]
     if rest:
         out.append([p for k in tier(rest) for p in whole(k)])
     return out

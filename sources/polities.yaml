@@ -572,8 +572,8 @@ places:
     - {polity: [biafra, ng], from: '1967-05-30', src: 'cal.1967-05-30.africa (FRUS 1964-68, XXIV, doc. 386)'}
     - {polity: ng, from: '1970-01-15', src: 'FRUS 1969-76, E-5, pt. 1, doc. 163: Effiong, Jan. 15, 1970, that the Republic of Biafra no longer exists (https://history.state.gov/historicaldocuments/frus1969-76ve05p1/d163)'}
   bangladesh:
-    - {polity: pk}
-    - {polity: [bangladesh, pk], from: '1971-03-26', src: 'FRUS 1969-76, XI, doc. 10, Mar. 26, 1971 (https://history.state.gov/historicaldocuments/frus1969-76v11/d10); the day kept as its independence: E-7, doc. 411 (https://history.state.gov/historicaldocuments/frus1969-76ve07/d411)'}
+    - {polity: pk, name: 'East Pakistan'}
+    - {polity: [bangladesh, pk], from: '1971-03-26', name: 'Bangladesh', src: 'FRUS 1969-76, XI, doc. 10, Mar. 26, 1971 (https://history.state.gov/historicaldocuments/frus1969-76v11/d10); the day kept as its independence: E-7, doc. 411 (https://history.state.gov/historicaldocuments/frus1969-76ve07/d411)'}
     - {polity: bangladesh, from: '1971-12-16', src: 'FRUS 1917-72, Public Diplomacy, VIII, doc. 155, note 3: the Pakistani forces surrendered on Dec. 16 (https://history.state.gov/historicaldocuments/frus1917-72PubDipv08/d155)'}
   # Places taken, handed over or fought for.
   west-new-guinea:
@@ -763,6 +763,41 @@ places:
   ifni:
     - {polity: es, name: 'Ifni'}
     - {polity: ma, from: '1969-06-30', src: 'UN Yearbook 1969, p. 661 (https://cdn.un.org/unyearbook/yun/pdf/1969/1969_670.pdf)'}
+  # The States Britain protected: they ruled themselves at home, and Britain had their foreign affairs (the owner, Dec.
+  # 21, 2026: the United Kingdom's until independence).
+  kw:
+    - {polity: uk}
+    - {polity: kw, from: '1961-06-19', src: 'Office of the Historian, State Department, Kuwait (https://history.state.gov/countries/kuwait)'}
+  bahrain:
+    - {polity: uk, name: 'Bahrain'}
+    - {polity: bahrain, from: '1971-08-15', src: 'Office of the Historian, State Department, Bahrain (https://history.state.gov/countries/bahrain)'}
+  qatar:
+    - {polity: uk, name: 'Qatar'}
+    - {polity: qatar, from: '1971-09-03', src: 'Office of the Historian, State Department, Qatar (https://history.state.gov/countries/qatar)'}
+  trucial-states:
+    - {polity: uk, name: 'the Trucial States'}
+    - {polity: trucial-states, from: '1971-12-02', name: 'the United Arab Emirates', src: 'Office of the Historian, State Department, the United Arab Emirates (https://history.state.gov/countries/united-arab-emirates)'}
+  tonga:
+    - {polity: uk, name: 'Tonga'}
+    - {polity: tonga, from: '1970-06-04', src: 'Office of the Historian, State Department, Tonga (https://history.state.gov/countries/tonga)'}
+  brunei:
+    - {polity: uk, name: 'Brunei'}
+    - {polity: brunei, from: '1984-01-01', src: 'Office of the Historian, State Department, Brunei (https://history.state.gov/countries/brunei)'}
+  maldives:
+    - {polity: uk, name: 'the Maldives'}
+    - {polity: maldives, from: '1965-07-26', src: 'Department of State Bulletin, vol. 53 (Aug. 23, 1965), p. 357, note: the Maldive Islands and the United Kingdom signed an independence agreement on July 26 (https://archive.org/details/departmentofstat531965unit)'}
+  # Places the United States governed alone (the owner, Dec. 21, 2026), though the gazetteer lists each under two nations,
+  # as the visibility register reads it.
+  okinawa:
+    - {polity: us}
+    - {polity: jp, from: '1972-05-15', src: 'National Archives, Guide to Federal Records, RG 260, 260.12: the agreement returning the Ryukyu Islands, Okinawa among them, to Japan entered into force on May 15, 1972 (https://www.archives.gov/research/guide-fed-records/groups/260.html)'}
+  kadena:
+    - {polity: us}
+    - {polity: jp, from: '1972-05-15', src: 'National Archives, Guide to Federal Records, RG 260, 260.12: the agreement returning the Ryukyu Islands, Okinawa among them, to Japan entered into force on May 15, 1972 (https://www.archives.gov/research/guide-fed-records/groups/260.html)'}
+  canal-zone:
+    - {polity: us}
+  guantanamo:
+    - {polity: us}
   # Colonies of one parent at every date of the span: no date, so none to source. Most are in the UN Yearbooks' lists of
   # the non-self-governing territories, 1963, p. 435, and 1964, p. 450 (cdn.un.org/unyearbook/yun/pdf/1963/1963_446.pdf,
   # 1964/1964_462.pdf); Suriname, the Netherlands Antilles, France's overseas territories and the trust territories are not.
