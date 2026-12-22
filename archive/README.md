@@ -63,7 +63,7 @@ The new numbers and keys as of Dec. 16, 2026; a key finds the rule after later r
 | R29, R53 (cards) | C22 [86a4] |
 | R30 | C23 [47b0] |
 | R31 | C24 [28c5] |
-| R32, R34 | C25 [0101]; `notes/guide/reading.md`, "The claim map" |
+| R32, R34 | C25 [79a3]; `notes/guide/reading.md`, "The claim map" |
 | R35a | C26 [dc8b] |
 | R24 | C27 [10a1] |
 | R27 | C28 [a230]; `notes/guide/reading.md`, "Made public" |
