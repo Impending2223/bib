@@ -81,6 +81,8 @@ Read the image. That is the reading. A file's size, a missing text layer and poo
 
 ## 6. Find a passage: text layers, OCR, EPUBs, ZIPs
 
+A copy may be read in its text; what C2 names is then checked. A PDF is a scan if `pdfimages -list -f N -l N book.pdf` shows an image the size of the page: a text layer on such a page is OCR. Check it on the image (recipe 5). A page you read as an image needs no second check. OCR text that has no page image to hand (a library's page-text archive) is checked in another copy; failing that, the detail takes a "Check:" (C19).
+
 A PDF with a text layer:
 
 ```
