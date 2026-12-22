@@ -61,6 +61,11 @@ STYLE
 9. Out of date (`stale`): the table is built from the whole tree, so any reading makes it older than the tree. The rows
    built now are compared with the rows of the file, `seen` and `where` aside (`changes`). The scripts that read the
    table (apply.py, take_wikidata.py) are right only for a table of today's tree: run --check, or this script, first.
+10. Cyrillic (rules/languages.md, L9 to L11): a person the calendar tags or the register holds, no American, whose
+   surname sources/cyrillic-names.tsv or the kept list (sources/romanized-names-kept.tsv) has, gets a row with it in
+   Cyrillic (system: its language), seen in the file that has it. A form of the kept list or one the tables settle is
+   the series' own: STYLE 4 never fixes it to another spelling, whatever the person's entry is filed under (FRUS's
+   lists head Korniyenko "Kornienko"). The row of a kept form says so in `where`.
 """
 import argparse
 import glob
@@ -71,7 +76,7 @@ from collections import Counter, defaultdict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
-from bib import cjk, lives, nameforms as N, store  # noqa: E402
+from bib import cjk, cyrillic, lives, nameforms as N, store  # noqa: E402
 
 OUT = os.path.join(ROOT, "sources", "name-table.tsv")
 CHECKS = os.path.join(ROOT, "notes", "names", "check-notes-names.tsv")
@@ -81,7 +86,8 @@ CAP = r"[A-ZÀ-ÞĀ-ſƠƯẠ-ỹ][\w'’À-ž\u0300-\u036fƠ-ưẠ-ỹ-]*"
 RUN = re.compile(r"(?P<lat>(?:[\"“]?" + CAP + r"[\"”]?,? ){1,5})(?P<run>" + cjk.CJK_RUN + ")")
 WORDS = re.compile(r"\b[A-ZÀ-Þ][a-zà-ÿ'’]+(?:[ -][A-Z]?[a-zà-ÿ'’]+){1,2}\b")
 CAPWORD = re.compile(r"(?<![\w'’-])[A-ZÀ-ÞĀ-ž][a-zà-ÿā-ž]{3,}(?![\w-])")
-LANG = {"Pinyin": "Chinese", "Wade-Giles": "Chinese", "Vietnamese": "Vietnamese", "Korean": "Korean"}
+CYR_LANG = {"ru": "Russian", "bg": "Bulgarian", "mn": "Mongolian"}
+LANG = {**{v: v for v in CYR_LANG.values()}, "Pinyin": "Chinese", "Wade-Giles": "Chinese", "Vietnamese": "Vietnamese", "Korean": "Korean"}
 POL_LANG = {"prc": "Chinese", "roc": "Chinese", "hk": "Chinese", "jp": "Japanese", "rok": "Korean", "dprk": "Korean",
             "drv": "Vietnamese", "rvn": "Vietnamese", "nlf": "Vietnamese", "srv": "Vietnamese", "ussr": "Russian",
             "iq": "Arabic", "uar": "Arabic", "sy": "Arabic", "eg": "Arabic", "jo": "Arabic", "lb": "Arabic",
@@ -296,6 +302,9 @@ def build():
                     w = m.group(0)
                     if N.plain(w) != N.plain(series_form) and N.reads_as(ch, w) == "Wade-Giles":
                         spell[(k, w, series_form)][eid] += 1
+    ours = cyrillic.own_words()                                               # STYLE 10
+    for x in [x for x in spell if x[1] in ours]:
+        del spell[x]
     kept = {(k, w): to for (k, w, to), ids in spell.items() if len(ids) >= 2}
     if kept:                                 # the same spellings in entries that do not tag him, for the table alone
         rx = re.compile(r"(?<![\w'’-])(" + "|".join(sorted({re.escape(w) for _, w in kept}, key=len, reverse=True))
@@ -320,6 +329,25 @@ def build():
         for eid in ids:
             T.add(k, w, sys_, eid, fix=to)
         T.add(k, to, "series", "series")
+
+    # 10. the surnames in Cyrillic, and the forms kept against the tables
+    cyr = {}
+    for r in cyrillic.names():
+        if r["kind"] == "person" and " " not in r["form"]:
+            for f in (r["form"], cyrillic.settled(r["cyrillic"], r["lang"])):
+                cyr[f] = (r["cyrillic"], CYR_LANG[r["lang"]], "cyrillic-names.tsv")
+    cyr.update({f: (c, "Russian", "romanized-names-kept.tsv") for c, f in cyrillic.kept().items()})
+    for k in sorted(set(tagged_text) | set(reg)):
+        p = bykey.get(k)
+        if not p or any(r_ in (1, 2) for _, r_ in p["ranks"]) or \
+                isinstance(reg.get(k), dict) and reg[k].get("polity") == "us":
+            continue
+        sur = latin_of(p["name"]).split()[-1] if lives.natural(p["name"]) else latin_of(p["sur"])
+        if sur in cyr:
+            c, lang, src = cyr[sur]
+            T.add(k, c, lang, src)
+            if src.startswith("romanized"):
+                T.add(k, sur, "series", src)
 
     # 7. the fixes the table gave before: kept, so that check holds a line already fixed (and the joins apply.py made)
     if os.path.exists(OUT):
