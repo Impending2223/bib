@@ -96,12 +96,23 @@ STYLE
     for the scripts that read lines. A place with no page of its own (a city of fewer than CITY_MIN entries, a
     province of Vietnam, a region) is written in the "Places:" sentence as plain text in its tier (STYLE 7;
     _no_page), whether the line, the place field or a tag gives it.
-12. Regions and unions (the owner, Dec. 16, 2026). A place's region (regions_of): its province of China (the map's
+12. Regions (the owner, Dec. 16, 2026). A place's region (regions_of): its province of China (the map's
     unit), its gazetteer `region:` (a Land, a Bezirk, a State of India, Viet Bac: places.py, STYLE 7), its province
     of Vietnam (the map of Indochina's, where it is no city of that name). A region is of the province tier, and is in
-    the entry beside its place. A member of a union in the union's span is a region of the union's nation in the
-    line (UNION: Syria under Egypt, Feb. 22, 1958-Sept. 28, 1961, "Damascus, Syria, Egypt"); a gazetteer row `in`
-    both is the member's alone outside the span (_row_polities).
+    the entry beside its place.
+13. Dated parents (C15; the owner, Dec. 20-21, 2026: "places inherit the "place:" tags of their de facto sovereigns"):
+    the spans of sources/polities.yaml, under `places:` (parents.py), read for the entry's date, wherever a nation or
+    a gazetteer row is taken (_row_polities, _with_parents): the entry is on the page of each parent, and of each
+    parent's parent, as it is on the place's own ("In the United Kingdom" for an act at Nairobi in 1960). A place's
+    own row comes first, then its region's, then its gazetteer row's `in`; a row `in` a nation and that nation's
+    parent of some years (Damascus, Syria and Egypt) is the nation's alone outside them. In the line a place stands
+    under its parent, however many there are between ("Salisbury, Southern Rhodesia, Rhodesia and Nyasaland, United
+    Kingdom": _parent, _bundles); a place on its own heads a bundle; one contested heads its own where it is itself a
+    contestant ("Algiers, Algeria; France"), else stands under the first, each other contestant a bundle of its own,
+    right after it where nothing else in the line is the contestant's.
+    The federations (parents.federations) have pages as the nations have. A nation's name in the line and in the
+    rubrics is its name on the entry's date ("Tanganyika": line_name), its page titled by the last, the head giving
+    the earlier. The visibility register is not touched (parents.py, STYLE 1).
 """
 import datetime
 import html
@@ -113,6 +124,7 @@ from . import store
 
 PREFIX = "t-"                    # the anchors of a thread's page (threads STYLE 3): the place pages are thread pages
 PAGE = "places-"
+MONTH = ["Jan.", "Feb.", "Mar.", "Apr.", "May", "June", "July", "Aug.", "Sept.", "Oct.", "Nov.", "Dec."]
 CITY_MIN = 50                    # a city with this many entries or more has a page (ruling 66)
 FOLD = {"nlf": ("drv", "rvn"), "pathet-lao": ("la",)}   # a polity on others' pages (STYLE 1)
 KINDS = [("nation", "Nations"), ("state", "States"), ("province", "Provinces of China, 1966"), ("city", "Cities")]
@@ -172,7 +184,7 @@ def short_name(name):
 
 
 THE = re.compile(r"^(United |Soviet |Republic |Democratic |German |Dominican |Central African |Congo\b|Netherlands$|"
-                 r"Philippines$|Ivory Coast$|Vatican$)")
+                 r"Philippines$|Ivory Coast$|Vatican$|West Indies$)")
 
 
 def in_words(pl):
@@ -195,14 +207,31 @@ def provinces():
 
 
 def _row_polities(row, date=None):
-    """A gazetteer row's nations: its `in`, folded; a U.S. place (`st`) the United States's. On a date, a row of a
-    union and its member is the member's alone outside the union's span (Damascus after Sept. 28, 1961: UNION)."""
+    """A gazetteer row's nations: its `in`, folded; a U.S. place (`st`) the United States's. On a date, by the dated
+    parents (STYLE 13): the row's own, else its region's, else its `in`'s, with each parent's parents."""
     if row.get("st"):
         return ["us"]
     ps = [q for p in store.as_list(row.get("in")) if p and p != "?" for q in _fold(str(p))]
-    if date:
-        ps = [p for p in ps if not any(UNION.get(o, (None,))[0] == p and not in_union(o, date) for o in ps)]
-    return ps
+    if not date:
+        return ps
+    from . import parents
+    for k in (row.get("key"), region_of(row, date)):
+        if k and parents.spans(k):
+            return _with_parents(parents.of(k, date) or [], date)
+    ps = [p for p in ps if not any(p in parents.ever(o) and p not in (parents.of(o, date) or []) for o in ps if o != p)]
+    return _with_parents(ps, date)
+
+
+def _with_parents(ps, date):
+    """Nations, each followed by its parents on a date and theirs (STYLE 13), each once."""
+    from . import parents
+    out, todo = [], [str(p) for p in ps]
+    while todo:
+        p = todo.pop(0)
+        if p not in out:
+            out.append(p)
+            todo = (parents.of(p, date) or []) + todo
+    return out
 
 
 def tag_row(tag):
@@ -356,24 +385,20 @@ def where(series, lst, e):
             if r.get("kind") not in ("state", "region"):
                 named.add(r["key"])
         elif g.startswith("a:polity:"):
-            named_nations |= set(_fold(g[9:]))
+            named_nations |= set(_with_parents(_fold(g[9:]), date))
     tagged["city"] |= named
-    addr, _, _, basis = vis.address(lst, e, None, date)
+    held = []                       # the city and place tags whose nations a date changes: by the date, not the register
+    for g in e.get("tags") or []:
+        r = tag_row(g)
+        if r is not None and _row_polities(r, date) != _row_polities(r):
+            held.append(g)
+            named_nations |= set(_row_polities(r, date))
+    seen = dict(e, tags=[g for g in e["tags"] if g not in held]) if held else e
+    addr, _, _, basis = vis.address(lst, seen, None, date)
     if basis == "thread":           # a thread's nations are no place of the entry's (the owner, Dec. 16, 2026: "A
         addr = []                   # number of them seem to be backfilled from the thread nations")
-    tagged["nation"] = {q for p in addr if not vis.is_org(p) for q in _fold(p)} | named_nations
+    tagged["nation"] = {q for p in addr if not vis.is_org(p) for q in _with_parents(_fold(p), date)} | named_nations
     return {"there": there, "tagged": tagged, "named": named}
-
-
-# Syria a part of the United Arab Republic, Egypt's union, Feb. 22, 1958-Sept. 28, 1961 (STYLE 12; the owner, Dec. 16,
-# 2026: "Syria is taken as a child to the parent Egypt for the duration of the union"): the member, its union, the span.
-UNION = {"sy": ("uar", "1958-02-22", "1961-09-28")}
-
-
-def in_union(p, date):
-    """The union a polity is a member of on a date, or None (UNION)."""
-    u = UNION.get(p)
-    return u[0] if u and u[1] <= str(date or "")[:10] < u[2] else None
 
 
 def region_of(r, date=None):
@@ -434,7 +459,8 @@ def gather(series):
     got = {}
     if lst is None:
         return got
-    N, S, P = nations(), states(), provinces()
+    from . import parents
+    N, S, P = {**nations(), **parents.federations()}, states(), provinces()
     names = {"nation": N, "state": {c: r["name"] for c, r in S.items()}, "province": P}
     acc, each = {}, {}
     for _, e in lst.entries():
@@ -503,8 +529,35 @@ def _mark(pl):
     """A nation's rubric's mark (STYLE 2): "In Laos" where the entry took place there, else "About Laos"."""
     if pl["kind"] != "nation":
         return None
-    there, name = pl["there"], esc(in_words(pl))
-    return lambda e: f"In {name}" if e["id"] in there else f"About {name}"
+    there = pl["there"]
+
+    def mark(e):
+        name = esc(in_words(dict(pl, name=_dated(pl["slug"], e.get("date")) or pl["name"])))
+        return f"In {name}" if e["id"] in there else f"About {name}"
+    return mark
+
+
+def _dated(slug, date):
+    """A nation's name on a date by its spans (STYLE 13; parents.name), or None where they give none."""
+    from . import parents, vis
+    return parents.name(slug, vis.iso(date) or date)
+
+
+def line_name(pl, date=None):
+    """A place's name in the "Places:" line: a nation's of the date (STYLE 13), its short name there (LINE_NAME), or
+    its page's."""
+    return (pl["kind"] == "nation" and _dated(pl["slug"], date)) or LINE_NAME.get((pl["kind"], pl["slug"]), pl["name"])
+
+
+def _once(pl):
+    """The head's sentence on a nation's earlier names (STYLE 13): "Named Tanganyika to Apr. 25, 1964.", or ""."""
+    from . import parents
+    ns = parents.names(pl["slug"]) if pl["kind"] == "nation" else []
+    out = []
+    for (_, n), (d, _) in zip(ns, ns[1:]):
+        to = datetime.date.fromisoformat(str(d)) - datetime.timedelta(days=1)
+        out.append(f"{esc(n)} to {MONTH[to.month - 1]} {to.day}, {to.year}")
+    return f" Named {'; '.join(out)}." if out else ""
 
 
 def _map(pl):
@@ -549,7 +602,7 @@ def _what(pl, n, whole, n_there):
         why = f"those that took place in {name}, the province as it was in 1966"
     else:
         why = f"those that took place in {name} and those that carry its tag"
-    return f"{_n(n)}{here}, in the calendar's order: {why}. Each as the calendar gives it; its □ leads to it there."
+    return f"{_n(n)}{here}, in the calendar's order: {why}. Each as the calendar gives it; its □ leads to it there.{_once(pl)}"
 
 
 def _n(n):
@@ -804,19 +857,22 @@ def line(e, series=None):
     pos = _C["pos"]                     # the index's order: the nations as the register lists them, the rest by name
     keys = {(kind, slug) for kind, _ in KINDS for slug in w["there"][kind] | w["tagged"][kind] if (kind, slug) in pos}
     plain = _no_page(w, got, keys, e.get("date"))                     # a place with no page: its name, not linked
-    here = {("nation", s) for s in w["there"]["nation"]}              # the nations it took place in, before the others
+    here = {(k, s) for k in ("nation", "province", "city") for s in w["there"][k]}   # where it took place, before the others
     allp = {**plain, **{k: got[k] for k in keys}}
-    bundles = _bundles(allp, got, pos, here, str(e.get("date") or "")[:10])
+    from . import vis
+    day = vis.iso(e.get("date")) or "1960-01-01"                      # as where() reads it
+    bundles = _bundles(allp, got, pos, here, day)
     if not bundles:
         return ""
-    shown = [[(pl, LINE_NAME.get((pl["kind"], pl["slug"]), pl["name"])) for pl in b] for b in bundles]
+    shown = [[(pl, line_name(pl, day)) for pl in b] for b in bundles]
     states = {n for b in shown for pl, n in b if pl["kind"] == "state"}   # beside the State of New York, "New York City"
     uk = _uk_parts(e)
     if uk:                              # the United Kingdom by its parts (the owner, Nov. 27, 2026)
         listed = {n for b in shown for _, n in b}
-        shown = [[x for pl, n in b for x in ([(pl, p) for p in uk if p not in listed]
+        under = lambda b: any(pl["kind"] == "nation" and pl["slug"] != "uk" for pl, _ in b)   # a colony beside them:
+        shown = [[x for pl, n in b for x in ([(pl, p) for p in uk if p not in listed] + ([(pl, n)] if under(b) else [])
                                              if (pl["kind"], pl["slug"]) == ("nation", "uk") else [(pl, n)])]
-                 for b in shown]
+                 for b in shown]                                                              # the nation's name kept
     names = [[(pl, f"{n} City" if pl["kind"] == "city" and n in states else n) for pl, n in b] for b in shown]
     names = [[(pl, _bare(pl, n, b)) for pl, n in b] for b in names if b]
     if not names:
@@ -831,9 +887,10 @@ ABBR = re.compile(r"^(.+?), (?:[A-Z][a-z]*\.)(?: ?[A-Z][a-z]*\.)*$")     # "Anni
 
 def _bare(pl, n, bundle):
     """A town's name without its State's abbreviation where its State follows in the bundle ("Hyannis, Massachusetts",
-    not "Hyannis, Mass., Massachusetts")."""
+    not "Hyannis, Mass., Massachusetts"); nor its nation's ("Georgetown, British Guiana, United Kingdom")."""
     if pl["kind"] != "city":
         return n
+    n = next((n[:-len(x) - 2] for q, x in bundle if q["kind"] == "nation" and n.endswith(", " + x)), n)
     from . import places
     r = places.get(pl["slug"]) or {}
     st = str(r.get("st") or "").upper()
@@ -871,7 +928,7 @@ def _no_page(w, got, keys, date=None):
             out[("province", slug)] = {"kind": "province", "slug": slug, "name": vn[slug], "page": None}
         elif r is not None and r.get("kind") == "region":
             out[("province", slug)] = {"kind": "province", "slug": slug, "name": places.name_on(r, date), "page": None}
-    seen = {LINE_NAME.get(k, got[k]["name"]) for k in keys}
+    seen = {line_name(got[k], date) for k in keys}
     for k in list(out):
         if out[k]["name"] in seen:
             del out[k]                                                # a name shown already: once
@@ -883,69 +940,85 @@ def _no_page(w, got, keys, date=None):
 LINE_AS = {("city", "washington"): "state"}   # the federal district goes with the States (the owner, Nov. 27, 2026)
 
 
-def _parents(k, pl, allp, date):
-    """(region, nation) of a place of the line, each a (kind, slug) or None (STYLE 7, 12): a city's region, the first
-    of its regions the line lists; a region's or a State's nation; a member of a union in its span (Syria) is a
-    region of its union's nation (Egypt)."""
-    from . import places
+def _up(slug, date):
+    """A place's parent in the line by its spans (STYLE 13): the first of its parents on the date, or None where it is
+    on its own, in whole or as a contestant."""
+    from . import parents
+    ps = parents.of(slug, date) or []
+    return ("nation", ps[0]) if ps and not parents.alone(slug, date) else None
+
+
+def _parent(k, allp, date):
+    """The place a place of the line stands under, a (kind, slug) or None (STYLE 7, 12, 13): a city's region, the first
+    of its regions the line lists, else its nation; a region's or a State's nation; a nation's parent on the date."""
+    from . import parents, places
     kind, slug = k
     if kind == "nation":
-        u = in_union(slug, date)
-        return None, (("nation", u) if u else None)
+        return _up(slug, date)
     if kind == "state" or LINE_AS.get(k) == "state":
-        return None, ("nation", "us")
-    if kind == "province":
-        if slug in provinces():
-            return None, ("nation", "prc")
-        if slug in _vn_units():
-            return None, ("nation", "rvn")
-        r = places.get(slug)
-        ps = _row_polities(r, date) if r is not None else []
-        return None, (("nation", ps[0]) if ps else None)
+        return "nation", "us"
+    if kind == "province" and slug in provinces():
+        return "nation", "prc"
+    if kind == "province" and slug in _vn_units():
+        return "nation", "rvn"
+    if parents.on(slug, date):
+        return _up(slug, date)
     r = places.get(slug)
     if r is None:
-        return None, None
+        return None
     ps = _row_polities(r, date)
-    regs = [("state", str(r["st"]).upper())] if r.get("st") else []
-    regs += [("province", x) for x in sorted(regions_of(r, date))]
-    regs += [("nation", p) for p in ps if in_union(p, date)]
-    region = next((x for x in regs if x in allp and x != k), None)
-    if region is not None:
-        return region, _parents(region, allp[region], allp, date)[1]
-    nation = next((("nation", p) for p in ps if ("nation", p) in allp), None)
-    return None, nation or (("nation", ps[0]) if ps else None)
+    if kind == "city":
+        regs = [("state", str(r["st"]).upper())] if r.get("st") else []
+        regs += [("province", x) for x in sorted(regions_of(r, date))]
+        region = next((x for x in regs if x in allp and x != k), None)
+        if region is not None:
+            return region
+    ps = [p for p in ps if not any(p in _with_parents([o], date) for o in ps if o != p)]   # the nearest, not its parent
+    return next((("nation", p) for p in ps if ("nation", p) in allp), ("nation", ps[0]) if ps else None)
 
 
 def _bundles(allp, got, pos, here, date):
     """The line's places in bundles (the owner, Dec. 16, 2026: "pair localities with regions, regions with nations,
-    and unpaired localities ... with their parent nations; separate each bundle with a semicolon"): a nation's
-    bundle its regions, each after its cities; then its cities of no region listed; then the nation. Each tier by the
-    name the line writes; the bundles of the nations the entry took place in first, then as the register lists them;
-    a place of no nation last. [[place]]."""
-    allp = dict(allp)
-    par = {k: _parents(k, pl, allp, date) for k, pl in allp.items()}
-    for k, (_, nat) in list(par.items()):          # a nation the line's places lie in, though it is not listed
-        if nat is not None and nat not in allp and nat in got:
-            allp[nat] = got[nat]
-            par[nat] = _parents(nat, got[nat], allp, date)
-    name = lambda k: store.fold(LINE_NAME.get(k, allp[k]["name"])).lower()
+    and unpaired localities ... with their parent nations; separate each bundle with a semicolon"): a bundle a place
+    under no other, a nation or a place on its own (STYLE 13), with what stands under it: its regions, States and
+    dependent nations, each after its own; then its cities of no region listed; then itself. Each tier by the name the
+    line writes; the bundles of the places it took place in first, then as the register lists the nations; a place of
+    no nation last. [[place]]."""
+    from . import parents
+    allp, par, todo = dict(allp), {}, list(allp)
+    while todo:
+        k = todo.pop(0)
+        par[k] = up = _parent(k, allp, date)
+        if up is not None and up not in allp and up in got:   # a nation the line's places lie in, though not listed
+            allp[up] = got[up]
+            todo.append(up)
+    name = lambda k: store.fold(line_name(allp[k], date)).lower()
     regionish = lambda k: k[0] in ("state", "province") or LINE_AS.get(k) == "state" or \
-        (k[0] == "nation" and par[k][1] is not None)
-    tops = [k for k in allp if k[0] == "nation" and par[k][1] is None]
-    tops.sort(key=lambda k: (k not in here, pos.get(k, len(pos)), name(k)))
-    top_of = lambda k: par[k][1] if par[k][1] in tops else None
-    out = []
-    for top in tops + [None]:
-        regs = sorted((k for k in allp if regionish(k) and top_of(k) == top), key=name)
-        cities = [k for k in allp if not regionish(k) and k[0] != "nation" and top_of(k) == top]
-        b = []
-        for rg in regs:
-            b += [allp[c] for c in sorted((c for c in cities if par[c][0] == rg), key=name)] + [allp[rg]]
-        b += [allp[c] for c in sorted((c for c in cities if par[c][0] not in regs), key=name)]
-        if top is not None:
-            b.append(allp[top])
-        if b:
-            out.append(b)
+        (k[0] == "nation" and par[k] is not None)
+    tier = lambda ks: sorted((k for k in ks if regionish(k)), key=name) + \
+        sorted((k for k in ks if not regionish(k)), key=name)
+    under = {}
+    for k in allp:
+        under.setdefault(par[k], []).append(k)
+
+    def whole(k):
+        return [p for c in tier(under.get(k, [])) for p in whole(c)] + [allp[k]]
+    tops = [k for k in allp if par[k] is None and (k[0] == "nation" or parents.on(k[1], date))]
+    held = {k: [o for o in tops if o != k and k[1] in (parents.of(o[1], date) or [])] for k in tops}   # contested by k
+
+    def within(k):
+        """Whether the act was done in k: k itself there, but not only as a contestant of a place that was."""
+        return any((p["kind"], p["slug"]) in here for p in whole(k)[:-1]) or (k in here and not any(map(within, held[k])))
+    rank = lambda k: (not within(k), pos.get(k, len(pos)), name(k))
+
+    def order(k):
+        """A contestant with nothing of its own in the line, right after the place it contests (STYLE 13)."""
+        of = held[k] if not under.get(k) else []
+        return (*min(map(rank, of)), 1) if of else (*rank(k), 0)
+    out = [whole(k) for k in sorted(tops, key=order)]
+    rest = [k for k in allp if k not in tops and par[k] not in allp]
+    if rest:
+        out.append([p for k in tier(rest) for p in whole(k)])
     return out
 
 

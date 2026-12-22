@@ -4,6 +4,8 @@
 # changes); places: a tag -> its polities (`state:*` every State); threads: a slug -> its polities (a subthread
 # not listed takes its parent's). `?`: not known; `doubtful`: a ruling wanted. `region: true`: a regional grouping, whose
 # nations are not lent to its entries' "Places:" line or the nation pages (owner-rulings 102).
+# places, a key with no namespace (`ke`, `zanzibar`): the place's dated parents, for the "Places:" line and the
+# places' pages alone (tools/bib/parents.py).
 
 # Top level (§2): us, ussr, prc, fr, de, uk; the rest under Other; org: an organization (§2: no polity by default).
 polities:
@@ -453,6 +455,392 @@ places:
   'place:an-lao': [rvn]
   'place:dong-tam': [rvn]
   'place:tuy-hoa': [rvn]
+
+  # The places' dated parents (C15; tools/bib/parents.py, STYLE 1-2; notes/guide/places.md, "Parents"): a key with no
+  # namespace, a nation's id, a gazetteer key or a key of its own, and its spans {polity, from}. They change no entry's
+  # visibility. Each date with its source, or `unsourced` and what was looked for (notes/places/parents-dec21.md).
+  # Unions, federations and successions.
+  sy:
+    - {polity: sy}
+    - {polity: uar, from: '1958-02-22', src: 'Office of the Historian, State Department, Egypt (https://history.state.gov/countries/egypt): Egypt and Syria united on Feb. 22, 1958'}
+    - {polity: sy, from: '1961-09-28', src: 'Office of the Historian, State Department, Syria (https://history.state.gov/countries/syria): Syria seceded on Sept. 28, 1961; cal.1961-09-28.middle-east'}
+  tz:
+    - {polity: uk, name: 'Tanganyika'}
+    - {polity: tz, from: '1961-12-09', src: 'Tanganyika Independence Act 1961, 10 & 11 Eliz. 2, c. 1, s. 1 (https://www.legislation.gov.uk/ukpga/Eliz2/10-11/1/section/1)'}
+    - {polity: tz, from: '1964-04-26', name: 'Tanzania', src: 'cal.1964-04-26.china: Tanganyika and Zanzibar formed a united republic that day (renamed Tanzania on Oct. 29)'}
+  zanzibar:
+    - {polity: uk}
+    - {polity: zanzibar, from: '1963-12-10', src: 'Zanzibar Act 1963, c. 55, s. 1 (https://www.legislation.gov.uk/ukpga/1963/55/section/1)'}
+    - {polity: tz, from: '1964-04-26', src: 'cal.1964-04-26.china: Tanganyika and Zanzibar formed a united republic that day'}
+  my:
+    - {polity: my, name: 'Malaya'}
+    - {polity: my, from: '1963-09-16', name: 'Malaysia', src: 'UN Yearbook 1963, p. 435, note c: on Sept. 16, 1963 North Borneo, Sarawak and Singapore joined with the Federation of Malaya to form Malaysia (https://cdn.un.org/unyearbook/yun/pdf/1963/1963_446.pdf)'}
+  sg:
+    - {polity: uk}
+    - {polity: my, from: '1963-09-16', src: 'UN Yearbook 1963, p. 435, note c: on Sept. 16, 1963 North Borneo, Sarawak and Singapore joined with the Federation of Malaya to form Malaysia (https://cdn.un.org/unyearbook/yun/pdf/1963/1963_446.pdf)'}
+    - {polity: sg, from: '1965-08-09', src: 'Singapore Act 1966, c. 29, s. 1 (https://www.legislation.gov.uk/ukpga/1966/29/section/1): Aug. 9, 1965, "the day on which Singapore became an independent sovereign state"'}
+  sabah:
+    - {polity: uk, name: 'Sabah'}
+    - {polity: my, from: '1963-09-16', src: 'UN Yearbook 1963, p. 435, note c: on Sept. 16, 1963 North Borneo, Sarawak and Singapore joined with the Federation of Malaya to form Malaysia (https://cdn.un.org/unyearbook/yun/pdf/1963/1963_446.pdf)'}
+  sarawak:
+    - {polity: uk, name: 'Sarawak'}
+    - {polity: my, from: '1963-09-16', src: 'UN Yearbook 1963, p. 435, note c: on Sept. 16, 1963 North Borneo, Sarawak and Singapore joined with the Federation of Malaya to form Malaysia (https://cdn.un.org/unyearbook/yun/pdf/1963/1963_446.pdf)'}
+  rhodesia-and-nyasaland:
+    - {polity: uk, until: '1964-01-01', name: 'Rhodesia and Nyasaland', src: 'Federation of Rhodesia and Nyasaland (Dissolution) Order in Council 1963, S.I. 1963/2085, s. 1: dissolved "immediately before 1st January 1964" (https://www.legislation.gov.uk/uksi/1963/2085/made); UN Yearbook 1963, p. 470: dissolved on Dec. 31, 1963'}
+  rh:
+    - {polity: rhodesia-and-nyasaland, name: 'Southern Rhodesia'}
+    - {polity: uk, from: '1964-01-01', src: 'Federation of Rhodesia and Nyasaland (Dissolution) Order in Council 1963, S.I. 1963/2085, s. 1: dissolved "immediately before 1st January 1964" (https://www.legislation.gov.uk/uksi/1963/2085/made); UN Yearbook 1963, p. 470: dissolved on Dec. 31, 1963'}
+    - {polity: uk, from: '1964-10-24', name: 'Rhodesia', unsourced: 'the day of the new name is the owner''s (Dec. 21, 2026); not found in FRUS 1964-68, XXIV, or the Commons debates of Nov. 17, Nov. 24 and Dec. 1, 1964'}
+    - {polity: rh, from: '1965-11-11', src: 'cal.1965-11-11.europe-and-the-alliance (FRUS 1964-68, XXIV, doc. 491)'}
+  zm:
+    - {polity: rhodesia-and-nyasaland, name: 'Northern Rhodesia'}
+    - {polity: uk, from: '1964-01-01', src: 'Federation of Rhodesia and Nyasaland (Dissolution) Order in Council 1963, S.I. 1963/2085, s. 1: dissolved "immediately before 1st January 1964" (https://www.legislation.gov.uk/uksi/1963/2085/made); UN Yearbook 1963, p. 470: dissolved on Dec. 31, 1963'}
+    - {polity: zm, from: '1964-10-24', name: 'Zambia', src: 'Zambia Independence Act 1964, c. 65, s. 1 (https://www.legislation.gov.uk/ukpga/1964/65/section/1)'}
+  mw:
+    - {polity: rhodesia-and-nyasaland, name: 'Nyasaland'}
+    - {polity: uk, from: '1964-01-01', src: 'Federation of Rhodesia and Nyasaland (Dissolution) Order in Council 1963, S.I. 1963/2085, s. 1: dissolved "immediately before 1st January 1964" (https://www.legislation.gov.uk/uksi/1963/2085/made); UN Yearbook 1963, p. 470: dissolved on Dec. 31, 1963'}
+    - {polity: mw, from: '1964-07-06', name: 'Malawi', src: 'Malawi Independence Act 1964, c. 46, s. 1 (https://www.legislation.gov.uk/ukpga/1964/46/section/1)'}
+  west-indies:
+    - {polity: uk, until: '1962-05-31', name: 'West Indies', src: 'HC Deb. 31 May 1962, vol. 660, c. 1635: "the day that the Act dissolving the Federation comes into force" (https://api.parliament.uk/historic-hansard/commons/1962/may/31/jamaica-independence-bill); the Order, S.I. 1962/1084, art. 3, leaves the day to the Commissioner to appoint (https://www.legislation.gov.uk/uksi/1962/1084/pdfs/uksi_19621084_en.pdf)'}
+  jamaica:
+    - {polity: west-indies, name: 'Jamaica'}
+    - {polity: uk, from: '1962-05-31', src: 'HC Deb. 31 May 1962, vol. 660, c. 1635: "the day that the Act dissolving the Federation comes into force" (https://api.parliament.uk/historic-hansard/commons/1962/may/31/jamaica-independence-bill); the Order, S.I. 1962/1084, art. 3, leaves the day to the Commissioner to appoint (https://www.legislation.gov.uk/uksi/1962/1084/pdfs/uksi_19621084_en.pdf)'}
+    - {polity: jamaica, from: '1962-08-06', src: 'Jamaica Independence Act 1962, 10 & 11 Eliz. 2, c. 40, s. 1 (https://www.legislation.gov.uk/ukpga/Eliz2/10-11/40/section/1)'}
+  tt:
+    - {polity: west-indies, name: 'Trinidad and Tobago'}
+    - {polity: uk, from: '1962-05-31', src: 'HC Deb. 31 May 1962, vol. 660, c. 1635: "the day that the Act dissolving the Federation comes into force" (https://api.parliament.uk/historic-hansard/commons/1962/may/31/jamaica-independence-bill); the Order, S.I. 1962/1084, art. 3, leaves the day to the Commissioner to appoint (https://www.legislation.gov.uk/uksi/1962/1084/pdfs/uksi_19621084_en.pdf)'}
+    - {polity: tt, from: '1962-08-31', src: 'Trinidad and Tobago Independence Act 1962, 10 & 11 Eliz. 2, c. 54, s. 1 (https://www.legislation.gov.uk/ukpga/Eliz2/10-11/54/section/1)'}
+  barbados:
+    - {polity: west-indies, name: 'Barbados'}
+    - {polity: uk, from: '1962-05-31', src: 'HC Deb. 31 May 1962, vol. 660, c. 1635: "the day that the Act dissolving the Federation comes into force" (https://api.parliament.uk/historic-hansard/commons/1962/may/31/jamaica-independence-bill); the Order, S.I. 1962/1084, art. 3, leaves the day to the Commissioner to appoint (https://www.legislation.gov.uk/uksi/1962/1084/pdfs/uksi_19621084_en.pdf)'}
+    - {polity: barbados, from: '1966-11-30', src: 'Barbados Independence Act 1966, c. 37, s. 1 (https://www.legislation.gov.uk/ukpga/1966/37/section/1)'}
+  grenada:
+    - {polity: west-indies, name: 'Grenada'}
+    - {polity: uk, from: '1962-05-31', src: 'HC Deb. 31 May 1962, vol. 660, c. 1635: "the day that the Act dissolving the Federation comes into force" (https://api.parliament.uk/historic-hansard/commons/1962/may/31/jamaica-independence-bill); the Order, S.I. 1962/1084, art. 3, leaves the day to the Commissioner to appoint (https://www.legislation.gov.uk/uksi/1962/1084/pdfs/uksi_19621084_en.pdf)'}
+    - {polity: grenada, from: '1974-02-07', src: 'Office of the Historian, State Department, Grenada (https://history.state.gov/countries/grenada)'}
+  antigua:
+    - {polity: west-indies, name: 'Antigua'}
+    - {polity: uk, from: '1962-05-31', src: 'HC Deb. 31 May 1962, vol. 660, c. 1635: "the day that the Act dissolving the Federation comes into force" (https://api.parliament.uk/historic-hansard/commons/1962/may/31/jamaica-independence-bill); the Order, S.I. 1962/1084, art. 3, leaves the day to the Commissioner to appoint (https://www.legislation.gov.uk/uksi/1962/1084/pdfs/uksi_19621084_en.pdf)'}
+  dominica:
+    - {polity: west-indies, name: 'Dominica'}
+    - {polity: uk, from: '1962-05-31', src: 'HC Deb. 31 May 1962, vol. 660, c. 1635: "the day that the Act dissolving the Federation comes into force" (https://api.parliament.uk/historic-hansard/commons/1962/may/31/jamaica-independence-bill); the Order, S.I. 1962/1084, art. 3, leaves the day to the Commissioner to appoint (https://www.legislation.gov.uk/uksi/1962/1084/pdfs/uksi_19621084_en.pdf)'}
+  montserrat:
+    - {polity: west-indies, name: 'Montserrat'}
+    - {polity: uk, from: '1962-05-31', src: 'HC Deb. 31 May 1962, vol. 660, c. 1635: "the day that the Act dissolving the Federation comes into force" (https://api.parliament.uk/historic-hansard/commons/1962/may/31/jamaica-independence-bill); the Order, S.I. 1962/1084, art. 3, leaves the day to the Commissioner to appoint (https://www.legislation.gov.uk/uksi/1962/1084/pdfs/uksi_19621084_en.pdf)'}
+  st-kitts-nevis-anguilla:
+    - {polity: west-indies, name: 'St. Kitts-Nevis-Anguilla'}
+    - {polity: uk, from: '1962-05-31', src: 'HC Deb. 31 May 1962, vol. 660, c. 1635: "the day that the Act dissolving the Federation comes into force" (https://api.parliament.uk/historic-hansard/commons/1962/may/31/jamaica-independence-bill); the Order, S.I. 1962/1084, art. 3, leaves the day to the Commissioner to appoint (https://www.legislation.gov.uk/uksi/1962/1084/pdfs/uksi_19621084_en.pdf)'}
+  st-lucia:
+    - {polity: west-indies, name: 'St. Lucia'}
+    - {polity: uk, from: '1962-05-31', src: 'HC Deb. 31 May 1962, vol. 660, c. 1635: "the day that the Act dissolving the Federation comes into force" (https://api.parliament.uk/historic-hansard/commons/1962/may/31/jamaica-independence-bill); the Order, S.I. 1962/1084, art. 3, leaves the day to the Commissioner to appoint (https://www.legislation.gov.uk/uksi/1962/1084/pdfs/uksi_19621084_en.pdf)'}
+  st-vincent:
+    - {polity: west-indies, name: 'St. Vincent'}
+    - {polity: uk, from: '1962-05-31', src: 'HC Deb. 31 May 1962, vol. 660, c. 1635: "the day that the Act dissolving the Federation comes into force" (https://api.parliament.uk/historic-hansard/commons/1962/may/31/jamaica-independence-bill); the Order, S.I. 1962/1084, art. 3, leaves the day to the Commissioner to appoint (https://www.legislation.gov.uk/uksi/1962/1084/pdfs/uksi_19621084_en.pdf)'}
+  cayman-islands:
+    - {polity: west-indies, name: 'the Cayman Islands'}
+    - {polity: uk, from: '1962-05-31', src: 'HC Deb. 31 May 1962, vol. 660, c. 1635: "the day that the Act dissolving the Federation comes into force" (https://api.parliament.uk/historic-hansard/commons/1962/may/31/jamaica-independence-bill); the Order, S.I. 1962/1084, art. 3, leaves the day to the Commissioner to appoint (https://www.legislation.gov.uk/uksi/1962/1084/pdfs/uksi_19621084_en.pdf)'}
+  turks-and-caicos-islands:
+    - {polity: west-indies, name: 'the Turks and Caicos Islands'}
+    - {polity: uk, from: '1962-05-31', src: 'HC Deb. 31 May 1962, vol. 660, c. 1635: "the day that the Act dissolving the Federation comes into force" (https://api.parliament.uk/historic-hansard/commons/1962/may/31/jamaica-independence-bill); the Order, S.I. 1962/1084, art. 3, leaves the day to the Commissioner to appoint (https://www.legislation.gov.uk/uksi/1962/1084/pdfs/uksi_19621084_en.pdf)'}
+  south-arabia:
+    - {polity: uk, until: '1967-11-30', name: 'South Arabia', src: 'FRUS 1964-68, XXI, doc. 117: British rule ended on Nov. 29, 1967, and independence came the next day (https://history.state.gov/historicaldocuments/frus1964-68v21/d117)'}
+  aden:
+    - {polity: uk, name: 'Aden'}
+    - {polity: south-arabia, from: '1963-01-18', src: 'Federation of South Arabia (Accession of Aden) Order 1963, S.I. 1963/82 (https://www.legislation.gov.uk/uksi/1963/82/pdfs/uksi_19630082_en.pdf)'}
+    - {polity: yd, from: '1967-11-30', src: 'Aden, Perim and Kuria Muria Islands Act 1967 (Appointed Day) Order 1967, S.I. 1967/1761 (https://www.legislation.gov.uk/uksi/1967/1761/pdfs/uksi_19671761_en.pdf): Nov. 30, 1967; FRUS 1964-68, XXI, doc. 117 (https://history.state.gov/historicaldocuments/frus1964-68v21/d117)'}
+  yd:
+    - {polity: uk, name: 'Aden and its protectorates'}
+    - {polity: yd, from: '1967-11-30', name: 'South Yemen', src: 'FRUS 1964-68, XXI, doc. 117: British rule ended on Nov. 29, 1967, and independence came the next day (https://history.state.gov/historicaldocuments/frus1964-68v21/d117)'}
+  # Wars of independence and secessions, contested while fought on the ground.
+  dz:
+    - {polity: fr}
+    - {polity: [dz, fr], from: '1954-11-01', src: 'FRUS 1952-54, XI, pt. 1, doc. 166: the disorders of the night of Oct. 31-Nov. 1 (https://history.state.gov/historicaldocuments/frus1952-54v11p1/d166)'}
+    - {polity: dz, from: '1962-07-03', src: 'Office of the Historian, State Department, Algeria (https://history.state.gov/countries/algeria); cal.1962-07-03.africa'}
+  angola:
+    - {polity: pt, name: 'Angola'}
+    - {polity: [angola, pt], from: '1961-02-04', src: 'FRUS 1961-63, XXI, doc. 347, note 1: the attack at Luanda on Feb. 4 (https://history.state.gov/historicaldocuments/frus1961-63v21/d347)'}
+    - {polity: pt, from: '1974-10-22', src: 'FRUS 1969-76, XXVIII, doc. 101: the last of the cease-fires, the MPLA''s, Oct. 21, 1974 (https://history.state.gov/historicaldocuments/frus1969-76v28/d101)'}
+  mozambique:
+    - {polity: pt, name: 'Mozambique'}
+    - {polity: [mozambique, pt], from: '1964-09-25', unsourced: 'the day; FRUS 1964-68, XXIV, doc. 426, has "the outbreak of fighting in Mozambique in late September" 1964 (https://history.state.gov/historicaldocuments/frus1964-68v24/d426)'}
+    - {polity: pt, from: '1974-09-08', src: 'FRUS 1969-76, XXVIII, doc. 101: the agreement signed at Lusaka on Sept. 7, 1974, with a formal cease-fire (https://history.state.gov/historicaldocuments/frus1969-76v28/d101)'}
+  guinea-bissau:
+    - {polity: pt, name: 'Portuguese Guinea'}
+    - {polity: [guinea-bissau, pt], from: '1963-01-23', unsourced: 'the start of the war; not found in FRUS 1961-63, XXI, or FRUS 1964-68, XXIV'}
+    - {polity: guinea-bissau, from: '1974-09-10', name: 'Guinea-Bissau', src: 'Office of the Historian, State Department, Guinea-Bissau (https://history.state.gov/countries/guinea-bissau): recognized Sept. 10, 1974 (the PAIGC had declared it on Sept. 24, 1973: FRUS 1969-76, E-6, doc. 71, https://history.state.gov/historicaldocuments/frus1969-76ve06/d71)'}
+  katanga:
+    - {polity: zr}
+    - {polity: [katanga, zr], from: '1960-07-11', src: 'cal.1960-07-11.congo (FRUS 1958-60, XIV, doc. 126, n. 4)'}
+    - {polity: zr, from: '1963-01-14', src: 'cal.1963-01-14.congo (FRUS 1961-63, XX, doc. 411): Tshombe writes that the secession is ended'}
+  biafra:
+    - {polity: ng}
+    - {polity: [biafra, ng], from: '1967-05-30', src: 'cal.1967-05-30.africa (FRUS 1964-68, XXIV, doc. 386)'}
+    - {polity: ng, from: '1970-01-15', src: 'FRUS 1969-76, E-5, pt. 1, doc. 163: Effiong, Jan. 15, 1970, that the Republic of Biafra no longer exists (https://history.state.gov/historicaldocuments/frus1969-76ve05p1/d163)'}
+  bangladesh:
+    - {polity: pk}
+    - {polity: [bangladesh, pk], from: '1971-03-26', src: 'FRUS 1969-76, XI, doc. 10, Mar. 26, 1971 (https://history.state.gov/historicaldocuments/frus1969-76v11/d10); the day kept as its independence: E-7, doc. 411 (https://history.state.gov/historicaldocuments/frus1969-76ve07/d411)'}
+    - {polity: bangladesh, from: '1971-12-16', src: 'FRUS 1917-72, Public Diplomacy, VIII, doc. 155, note 3: the Pakistani forces surrendered on Dec. 16 (https://history.state.gov/historicaldocuments/frus1917-72PubDipv08/d155)'}
+  # Places taken, handed over or fought for.
+  west-new-guinea:
+    - {polity: nl}
+    - {polity: none, from: '1962-10-01', src: 'UN Yearbook 1962, p. 126: authority transferred to the UNTEA on Oct. 1, 1962 (https://cdn.un.org/unyearbook/yun/pdf/1962/1962_137.pdf)'}
+    - {polity: id, from: '1963-05-01', src: 'Department of State Bulletin, vol. 48 (June 3, 1963), pp. 874-75: transferred on May 1 (https://archive.org/details/departmentofstat4863unit); UNTS 437, no. 6311, arts. 9, 12'}
+  goa:
+    - {polity: pt, name: 'Goa'}
+    - {polity: [pt, in], from: '1961-12-18', src: 'cal.1961-12-18.india-and-china; HC Deb. 18 Dec. 1961, vol. 651, c. 947: Indian forces entered during the night (https://api.parliament.uk/historic-hansard/commons/1961/dec/18/goa-diu-and-daman-entry-of-indian-forces)'}
+    - {polity: in, from: '1961-12-19', src: 'FRUS 1961-63, XIX, doc. 76: the Portuguese forces surrendered in all three territories on Dec. 19 (https://history.state.gov/historicaldocuments/frus1961-63v19/d76)'}
+  daman:
+    - {polity: pt, name: 'Daman'}
+    - {polity: [pt, in], from: '1961-12-18', src: 'cal.1961-12-18.india-and-china; HC Deb. 18 Dec. 1961, vol. 651, c. 947: Indian forces entered during the night (https://api.parliament.uk/historic-hansard/commons/1961/dec/18/goa-diu-and-daman-entry-of-indian-forces)'}
+    - {polity: in, from: '1961-12-19', src: 'FRUS 1961-63, XIX, doc. 76: the Portuguese forces surrendered in all three territories on Dec. 19 (https://history.state.gov/historicaldocuments/frus1961-63v19/d76)'}
+  diu:
+    - {polity: pt, name: 'Diu'}
+    - {polity: [pt, in], from: '1961-12-18', src: 'cal.1961-12-18.india-and-china; HC Deb. 18 Dec. 1961, vol. 651, c. 947: Indian forces entered during the night (https://api.parliament.uk/historic-hansard/commons/1961/dec/18/goa-diu-and-daman-entry-of-indian-forces)'}
+    - {polity: in, from: '1961-12-19', src: 'FRUS 1961-63, XIX, doc. 76: the Portuguese forces surrendered in all three territories on Dec. 19 (https://history.state.gov/historicaldocuments/frus1961-63v19/d76)'}
+  gaza:
+    - {polity: uar}
+    - {polity: [uar, il], from: '1967-06-05', src: 'cal.1967-06-05.middle-east (FRUS 1964-68, XIX, docs. 150-59)'}
+    - {polity: il, from: '1967-06-10', src: 'cal.1967-06-10.middle-east-six-day-war-8 (FRUS 1964-68, XIX, docs. 252, 255): the cease-fire'}
+  sinai:
+    - {polity: uar}
+    - {polity: [uar, il], from: '1967-06-05', src: 'cal.1967-06-05.middle-east (FRUS 1964-68, XIX, docs. 150-59)'}
+    - {polity: il, from: '1967-06-10', src: 'cal.1967-06-10.middle-east-six-day-war-8 (FRUS 1964-68, XIX, docs. 252, 255): the cease-fire'}
+  west-bank:
+    - {polity: jo, name: 'the West Bank'}
+    - {polity: [jo, il], from: '1967-06-05', src: 'cal.1967-06-05.middle-east (FRUS 1964-68, XIX, docs. 150-59)'}
+    - {polity: il, from: '1967-06-10', src: 'cal.1967-06-10.middle-east-six-day-war-8 (FRUS 1964-68, XIX, docs. 252, 255): the cease-fire'}
+  golan-heights:
+    - {polity: sy, name: 'the Golan Heights'}
+    - {polity: [sy, il], from: '1967-06-05', src: 'cal.1967-06-05.middle-east (FRUS 1964-68, XIX, docs. 150-59)'}
+    - {polity: il, from: '1967-06-10', src: 'cal.1967-06-10.middle-east-six-day-war-8 (FRUS 1964-68, XIX, docs. 252, 255): the cease-fire'}
+  jerusalem:
+    - {polity: [il, jo]}
+    - {polity: il, from: '1967-06-10', src: 'cal.1967-06-10.middle-east-six-day-war-8 (FRUS 1964-68, XIX, docs. 252, 255): the cease-fire'}
+  nefa:
+    - {polity: in}
+    - {polity: [in, prc], from: '1962-10-20', src: 'FRUS 1961-63, XIX, doc. 190: the Chinese attack of Oct. 20 (https://history.state.gov/historicaldocuments/frus1961-63v19/d190)'}
+    - {polity: in, from: '1962-11-22', src: 'cal.1962-11-21.china-leadership: the Chinese forces cease fire from midnight, Nov. 22'}
+  jammu-and-kashmir:
+    - {polity: in}
+    - {polity: [in, pk], from: '1965-08-05', src: 'cal.1965-08-05.india-and-china (FRUS 1964-68, XXV, doc. 160)'}
+    - {polity: in, from: '1965-09-24', src: 'cal.1965-09-22.india-and-china-kashmir-3 (FRUS 1964-68, XXV, doc. 223): the cease-fire takes effect at 6 p.m., Washington time, Sept. 22, which is Sept. 23 in Kashmir'}
+    - {polity: [in, pk], from: '1971-12-03', src: 'FRUS 1917-72, Public Diplomacy, VIII, doc. 155: full-scale war from Dec. 3, 1971 (https://history.state.gov/historicaldocuments/frus1917-72PubDipv08/d155)'}
+    - {polity: in, from: '1971-12-18', src: 'FRUS 1917-72, Public Diplomacy, VIII, doc. 155, note 3: the cease-fire takes effect on Dec. 17 (https://history.state.gov/historicaldocuments/frus1917-72PubDipv08/d155)'}
+  azad-kashmir:
+    - {polity: pk}
+    - {polity: [pk, in], from: '1965-08-05', src: 'cal.1965-08-05.india-and-china (FRUS 1964-68, XXV, doc. 160)'}
+    - {polity: pk, from: '1965-09-24', src: 'cal.1965-09-22.india-and-china-kashmir-3 (FRUS 1964-68, XXV, doc. 223): the cease-fire takes effect at 6 p.m., Washington time, Sept. 22, which is Sept. 23 in Kashmir'}
+    - {polity: [pk, in], from: '1971-12-03', src: 'FRUS 1917-72, Public Diplomacy, VIII, doc. 155: full-scale war from Dec. 3, 1971 (https://history.state.gov/historicaldocuments/frus1917-72PubDipv08/d155)'}
+    - {polity: pk, from: '1971-12-18', src: 'FRUS 1917-72, Public Diplomacy, VIII, doc. 155, note 3: the cease-fire takes effect on Dec. 17 (https://history.state.gov/historicaldocuments/frus1917-72PubDipv08/d155)'}
+  gilgit-and-baltistan:
+    - {polity: pk}
+    - {polity: [pk, in], from: '1965-08-05', src: 'cal.1965-08-05.india-and-china (FRUS 1964-68, XXV, doc. 160)'}
+    - {polity: pk, from: '1965-09-24', src: 'cal.1965-09-22.india-and-china-kashmir-3 (FRUS 1964-68, XXV, doc. 223): the cease-fire takes effect at 6 p.m., Washington time, Sept. 22, which is Sept. 23 in Kashmir'}
+    - {polity: [pk, in], from: '1971-12-03', src: 'FRUS 1917-72, Public Diplomacy, VIII, doc. 155: full-scale war from Dec. 3, 1971 (https://history.state.gov/historicaldocuments/frus1917-72PubDipv08/d155)'}
+    - {polity: pk, from: '1971-12-18', src: 'FRUS 1917-72, Public Diplomacy, VIII, doc. 155, note 3: the cease-fire takes effect on Dec. 17 (https://history.state.gov/historicaldocuments/frus1917-72PubDipv08/d155)'}
+  aksai-chin:
+    - {polity: prc}
+  shaksgam-valley:
+    - {polity: pk}
+    - {polity: prc, from: '1963-03-02', src: 'cal.1963-03-02.china-leadership-2: the boundary agreement signed'}
+  # The other colonies and trust territories that ended in the span, or in 1960.
+  dy:
+    - {polity: fr}
+    - {polity: dy, from: '1960-08-01', src: 'Office of the Historian, State Department, Dahomey (https://history.state.gov/countries/benin)'}
+  bj:
+    - {polity: fr}
+    - {polity: bj, from: '1960-08-01', src: 'Office of the Historian, State Department, Dahomey (https://history.state.gov/countries/benin)'}
+  hv:
+    - {polity: fr}
+    - {polity: hv, from: '1960-08-05', src: 'Office of the Historian, State Department, Upper Volta (https://history.state.gov/countries/burkina-faso)'}
+  bf:
+    - {polity: fr}
+    - {polity: bf, from: '1960-08-05', src: 'Office of the Historian, State Department, Upper Volta (https://history.state.gov/countries/burkina-faso)'}
+  cm:
+    - {polity: fr}
+    - {polity: cm, from: '1960-01-01', src: 'Office of the Historian, State Department, Cameroon (https://history.state.gov/countries/cameroon)'}
+  cf:
+    - {polity: fr}
+    - {polity: cf, from: '1960-08-13', src: 'Office of the Historian, State Department, the Central African Republic (https://history.state.gov/countries/central-african-republic)'}
+  td:
+    - {polity: fr}
+    - {polity: td, from: '1960-08-11', src: 'Office of the Historian, State Department, Chad (https://history.state.gov/countries/chad)'}
+  cg:
+    - {polity: fr}
+    - {polity: cg, from: '1960-08-15', src: 'Office of the Historian, State Department, the Congo (Brazzaville) (https://history.state.gov/countries/congo-republic)'}
+  ga:
+    - {polity: fr}
+    - {polity: ga, from: '1960-08-17', src: 'Office of the Historian, State Department, Gabon (https://history.state.gov/countries/gabon)'}
+  ci:
+    - {polity: fr}
+    - {polity: ci, from: '1960-08-07', src: 'Office of the Historian, State Department, the Ivory Coast (https://history.state.gov/countries/cote-divoire)'}
+  ml:
+    - {polity: fr}
+    - {polity: ml, from: '1960-06-20', src: 'Office of the Historian, State Department, Mali (https://history.state.gov/countries/mali): the Federation of Mali, Senegal and the Soudan, independent that day'}
+  sn:
+    - {polity: fr}
+    - {polity: sn, from: '1960-06-20', src: 'Office of the Historian, State Department, Mali (https://history.state.gov/countries/mali): the Federation of Mali, Senegal and the Soudan, independent that day'}
+  mr:
+    - {polity: fr}
+    - {polity: mr, from: '1960-11-28', src: 'Office of the Historian, State Department, Mauritania (https://history.state.gov/countries/mauritania)'}
+  ne:
+    - {polity: fr}
+    - {polity: ne, from: '1960-08-03', src: 'Office of the Historian, State Department, Niger (https://history.state.gov/countries/niger)'}
+  tg:
+    - {polity: fr}
+    - {polity: tg, from: '1960-04-27', src: 'Office of the Historian, State Department, Togo (https://history.state.gov/countries/togo)'}
+  mg:
+    - {polity: fr}
+    - {polity: mg, from: '1960-06-26', src: 'cal.1960-06-25.africa (FRUS 1958-60, XIV, doc. 60) and cal.1960-06-26.africa-3'}
+  zr:
+    - {polity: be}
+    - {polity: zr, from: '1960-06-30', src: 'Office of the Historian, State Department, the Congo (https://history.state.gov/countries/congo-democratic-republic); cal.1960-06-30.congo'}
+  bi:
+    - {polity: be}
+    - {polity: bi, from: '1962-07-01', src: 'Office of the Historian, State Department, Burundi (https://history.state.gov/countries/burundi)'}
+  rw:
+    - {polity: be}
+    - {polity: rw, from: '1962-07-01', src: 'Office of the Historian, State Department, Rwanda (https://history.state.gov/countries/rwanda)'}
+  so:
+    - {polity: it}
+    - {polity: so, from: '1960-07-01', src: 'FRUS 1958-60, XIV, doc. 62 (https://history.state.gov/historicaldocuments/frus1958-60v14/d62)'}
+  british-somaliland:
+    - {polity: uk, name: 'British Somaliland'}
+    - {polity: british-somaliland, from: '1960-06-26', name: 'Somaliland', src: 'FRUS 1958-60, XIV, doc. 62 (https://history.state.gov/historicaldocuments/frus1958-60v14/d62)'}
+    - {polity: so, from: '1960-07-01', src: 'FRUS 1958-60, XIV, doc. 62 (https://history.state.gov/historicaldocuments/frus1958-60v14/d62)'}
+  northern-cameroons:
+    - {polity: uk, name: 'the Northern Cameroons'}
+    - {polity: ng, from: '1961-06-01', src: 'UN Yearbook 1961, p. 494 (https://cdn.un.org/unyearbook/yun/pdf/1961/1961_505.pdf)'}
+  southern-cameroons:
+    - {polity: uk, name: 'the Southern Cameroons'}
+    - {polity: cm, from: '1961-10-01', src: 'UN Yearbook 1961, p. 494 (https://cdn.un.org/unyearbook/yun/pdf/1961/1961_505.pdf)'}
+  cy:
+    - {polity: uk}
+    - {polity: cy, from: '1960-08-16', src: 'Office of the Historian, State Department, Cyprus (https://history.state.gov/countries/cyprus): recognized Aug. 16, 1960'}
+  ng:
+    - {polity: uk}
+    - {polity: ng, from: '1960-10-01', src: 'Nigeria Independence Act 1960, 8 & 9 Eliz. 2, c. 55, s. 1 (https://www.legislation.gov.uk/ukpga/Eliz2/8-9/55/section/1)'}
+  sl:
+    - {polity: uk}
+    - {polity: sl, from: '1961-04-27', src: 'Sierra Leone Independence Act 1961, 9 & 10 Eliz. 2, c. 16, s. 1 (https://www.legislation.gov.uk/ukpga/Eliz2/9-10/16/section/1)'}
+  ug:
+    - {polity: uk}
+    - {polity: ug, from: '1962-10-09', src: 'Uganda Independence Act 1962, 10 & 11 Eliz. 2, c. 57, s. 1 (https://www.legislation.gov.uk/ukpga/Eliz2/10-11/57/section/1)'}
+  ke:
+    - {polity: uk}
+    - {polity: ke, from: '1963-12-12', src: 'Kenya Independence Act 1963, c. 54, s. 1 (https://www.legislation.gov.uk/ukpga/1963/54/section/1)'}
+  malta:
+    - {polity: uk, name: 'Malta'}
+    - {polity: malta, from: '1964-09-21', src: 'Malta Independence Order 1964, S.I. 1964/1398, s. 2 (https://www.legislation.gov.uk/uksi/1964/1398/pdfs/uksi_19641398_en.pdf)'}
+  gm:
+    - {polity: uk}
+    - {polity: gm, from: '1965-02-18', src: 'Gambia Independence Act 1964, c. 93, s. 1 (https://www.legislation.gov.uk/ukpga/1964/93/section/1)'}
+  gy:
+    - {polity: uk, name: 'British Guiana'}
+    - {polity: gy, from: '1966-05-26', name: 'Guyana', src: 'Guyana Independence Act 1966, c. 14, s. 1 (https://www.legislation.gov.uk/ukpga/1966/14/section/1)'}
+  bw:
+    - {polity: uk, name: 'Bechuanaland'}
+    - {polity: bw, from: '1966-09-30', name: 'Botswana', src: 'Botswana Independence Act 1966, c. 23, s. 1 (https://www.legislation.gov.uk/ukpga/1966/23/section/1)'}
+  ls:
+    - {polity: uk, name: 'Basutoland'}
+    - {polity: ls, from: '1966-10-04', name: 'Lesotho', src: 'Lesotho Independence Act 1966, c. 24, s. 1 (https://www.legislation.gov.uk/ukpga/1966/24/section/1)'}
+  mu:
+    - {polity: uk}
+    - {polity: mu, from: '1968-03-12', src: 'Mauritius Independence Act 1968, c. 8, s. 1 (https://www.legislation.gov.uk/ukpga/1968/8/section/1)'}
+  sz:
+    - {polity: uk}
+    - {polity: sz, from: '1968-09-06', src: 'Swaziland Independence Act 1968, c. 56, s. 1 (https://www.legislation.gov.uk/ukpga/1968/56/section/1)'}
+  fiji:
+    - {polity: uk, name: 'Fiji'}
+    - {polity: fiji, from: '1970-10-10', src: 'Fiji Independence Act 1970, c. 50, s. 1 (https://www.legislation.gov.uk/ukpga/1970/50/section/1)'}
+  bahamas:
+    - {polity: uk, name: 'the Bahamas'}
+    - {polity: bahamas, from: '1973-07-10', src: 'Bahamas Independence Act 1973, c. 27, s. 1 (https://www.legislation.gov.uk/ukpga/1973/27/section/1)'}
+  ws:
+    - {polity: nz}
+    - {polity: ws, from: '1962-01-01', src: 'Office of the Historian, State Department, Samoa (https://history.state.gov/countries/samoa)'}
+  nauru:
+    - {polity: au, name: 'Nauru'}
+    - {polity: nauru, from: '1968-01-31', src: 'FRUS 1964-68, XXXIII, doc. 424: the trusteeship ends on Jan. 31, 1968 (https://history.state.gov/historicaldocuments/frus1964-68v33/d424); Office of the Historian, State Department, Naoero (https://history.state.gov/countries/naoero): independent in 1968'}
+  gq:
+    - {polity: es}
+    - {polity: gq, from: '1968-10-12', src: 'UN Yearbook 1968, p. 742 (https://cdn.un.org/unyearbook/yun/pdf/1968/1968_751.pdf)'}
+  ifni:
+    - {polity: es, name: 'Ifni'}
+    - {polity: ma, from: '1969-06-30', src: 'UN Yearbook 1969, p. 661 (https://cdn.un.org/unyearbook/yun/pdf/1969/1969_670.pdf)'}
+  # Colonies of one parent at every date of the span: no date, so none to source. Most are in the UN Yearbooks' lists of
+  # the non-self-governing territories, 1963, p. 435, and 1964, p. 450 (cdn.un.org/unyearbook/yun/pdf/1963/1963_446.pdf,
+  # 1964/1964_462.pdf); Suriname, the Netherlands Antilles, France's overseas territories and the trust territories are not.
+  cape-verde:
+    - {polity: pt, name: 'Cape Verde'}
+  sao-tome-and-principe:
+    - {polity: pt, name: 'São Tomé and Príncipe'}
+  portuguese-timor:
+    - {polity: pt, name: 'Portuguese Timor'}
+  macau:
+    - {polity: pt}
+  hong-kong:
+    - {polity: uk}
+  bermuda:
+    - {polity: uk}
+  british-honduras:
+    - {polity: uk, name: 'British Honduras'}
+  british-virgin-islands:
+    - {polity: uk, name: 'the British Virgin Islands'}
+  falkland-islands:
+    - {polity: uk, name: 'the Falkland Islands'}
+  gibraltar:
+    - {polity: uk, name: 'Gibraltar'}
+  gilbert-and-ellice-islands:
+    - {polity: uk, name: 'the Gilbert and Ellice Islands'}
+  pitcairn-island:
+    - {polity: uk, name: 'Pitcairn Island'}
+  st-helena:
+    - {polity: uk, name: 'St. Helena'}
+  seychelles:
+    - {polity: uk, name: 'the Seychelles'}
+  solomon-islands:
+    - {polity: uk, name: 'the Solomon Islands'}
+  new-hebrides:
+    - {polity: [uk, fr], name: 'the New Hebrides'}
+  comoros:
+    - {polity: fr, name: 'the Comoros'}
+  french-polynesia:
+    - {polity: fr, name: 'French Polynesia'}
+  french-somaliland:
+    - {polity: fr, name: 'French Somaliland'}
+  new-caledonia:
+    - {polity: fr, name: 'New Caledonia'}
+  st-pierre-and-miquelon:
+    - {polity: fr, name: 'St. Pierre and Miquelon'}
+  wallis-and-futuna:
+    - {polity: fr, name: 'Wallis and Futuna'}
+  netherlands-antilles:
+    - {polity: nl, name: 'the Netherlands Antilles'}
+  suriname:
+    - {polity: nl, name: 'Suriname'}
+  spanish-sahara:
+    - {polity: es, name: 'the Spanish Sahara'}
+  south-west-africa:
+    - {polity: za, name: 'South West Africa'}
+  papua-and-new-guinea:
+    - {polity: au, name: 'Papua and New Guinea'}
+  cocos-islands:
+    - {polity: au, name: 'the Cocos (Keeling) Islands'}
+  cook-islands:
+    - {polity: nz, name: 'the Cook Islands'}
+  niue:
+    - {polity: nz, name: 'Niue'}
+  tokelau-islands:
+    - {polity: nz, name: 'the Tokelau Islands'}
+  american-samoa:
+    - {polity: us, name: 'American Samoa'}
+  us-virgin-islands:
+    - {polity: us, name: 'the U.S. Virgin Islands'}
+  trust-territory-of-the-pacific-islands:
+    - {polity: us, name: 'the Trust Territory of the Pacific Islands'}
+  guam:
+    - {polity: us}
 
 names:
   a-b-perera: {polity: '?', basis: 'no role found'}
