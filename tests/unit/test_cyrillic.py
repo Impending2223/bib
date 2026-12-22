@@ -2,6 +2,7 @@
 titles of the tree, the two files, the titles written again, and the places a name is left as printed."""
 import os
 import sys
+import unicodedata
 from types import SimpleNamespace
 
 import pytest
@@ -66,12 +67,15 @@ def test_other_languages():
 
 
 def test_kept_forms_come_first():
-    kept = {"Gorky", "Trotsky", "Kiev", "Lvov", "Kharkov", "Odessa"}
-    assert kept <= set(C.kept().values())
+    kept = {"Gorky", "Trotsky", "Kiev", "Lvov", "Kharkov", "Odessa", "Moscow", "Bolshakov", "Menshikov", "Ilyichev",
+            "Tajikistan", "Ulan Bator", "Izvestia", "Yuri Andropov"}       # the owner, Dec. 20 and 21, 2026
+    assert kept <= C.kept_forms()
     assert {C.settled(c) for c in C.kept()} == set(C.kept().values())
     assert C.settled("Максим Горький") == "Maksim Gorky"
     assert C.settled("Горький, Максим") == "Gorky, Maksim"
-    assert C.settled("Киев", kind="title") == "Kiyev"                      # a title is romanized
+    assert C.settled("Город Киев", kind="title") == "Gorod Kiyev"          # a title is romanized
+    assert C.settled("Известия", kind="title") == "Izvestia"               # but where the list has the whole of it
+    assert not {f for f, _ in C.changes()} & C.kept_forms()                # both of Byelorussia and Belorussia stay
 
 
 def test_the_file_settles_at_once():
@@ -87,29 +91,49 @@ def test_the_file_settles_at_once():
     forms = [(r["form"], r["kind"]) for r in C.names()]
     assert len(forms) == len(set(forms))
     for r in C.names():
-        assert r["lang"] in C.TABLES and r["kind"] in ("person", "place", "organ", "title") and r["state"] in ("", "ask")
+        assert r["lang"] in C.TABLES and r["kind"] in ("person", "place", "organ", "title") and r["state"] in ("", "ask", "reader")
         assert C.HAS.search(r["cyrillic"]) and not C.HAS.search(r["form"])
 
 
-def test_the_owners_forms_wait(monkeypatch):
-    assert C.write_in("Ehrenburg and Tchaikovsky in Moscow") == "Ehrenburg and Tchaikovsky in Moscow"
-    row = next(r for r in C.names() if r["form"] == "Izvestiia")
-    assert C.waiting(row)
-    monkeypatch.setattr(C, "kept", lambda: {"Известия": "Izvestia"})
+def test_forms_that_wait(monkeypatch):
+    for state in ("ask", "reader"):
+        row = {"form": "Shirovskii", "cyrillic": "Шировский", "state": state}
+        assert C.waiting(row)
+    monkeypatch.setattr(C, "kept", lambda: {"Шировский": "Shirovsky"})
     assert not C.waiting(row)
+    monkeypatch.undo()
+    assert C.write_in("Igor Y. Melekh, Rembiyevskyi and Shirovskii") == "Igor Y. Melekh, Rembiyevskyi and Shirovskii"
+
+
+def test_the_owners_ruling_of_dec_21():
+    """English forms kept, the Mongolians by the table with its marks, the strays of Izvestia brought to it."""
+    t = "Ehrenburg and Tchaikovsky in Moscow; Bolshakov, Menshikov, Georgi Bolshakov; Byelorussia, Belorussia; Ulan Bator"
+    assert C.write_in(t) == t
+    assert C.write_in("Il'ichev, Ilichev, Ilyichev") == "Ilyichev, Ilyichev, Ilyichev"
+    assert C.write_in("*Izvestiya* and *Izvestiia*; Izvestiya reacts") == "*Izvestia* and *Izvestia*; Izvestia reacts"
+    assert C.write_in("*Izvestiya TsK KPSS*") == "*Izvestiya TsK KPSS*"
+    for old, new in {"Tsedenbal": "Tsėdėnbal", "Dugersuren": "Du̇gėrsu̇rėn", "Molomjamts": "Molomzhamts",
+                     "Jargalsaikhan": "Zhargalsaĭkhan", "Tsebegmid": "Tsėvėgmid", "Tsend": "Tsėnd",
+                     "Shagdarsuren": "Shagdarsu̇rėn", "Shagdarsüren": "Shagdarsu̇rėn"}.items():
+        assert C.write_in(old) == new == unicodedata.normalize("NFC", new)
+        assert store.fold(new) in C.folded().get(store.fold(old), {store.fold(old)})     # ./bib find, both ways
+    assert C.write_in("the Sükhbaatar–Choibalsan mausoleum") == "the Su̇khbaatar–Choibalsan mausoleum"
+    assert C.write_in("Sükhbaatar Square") == "Sükhbaatar Square"
 
 
 def test_where_a_name_is_left():
     w = C.write_in
-    assert w("Menshikov's cable; the Menshikovs; Kunaev") == "Men'shikov's cable; the Men'shikovs; Kunayev"
-    assert w("He wrote \"Menshikov is ill\" to Kuzmin") == "He wrote \"Menshikov is ill\" to Kuz'min"
-    assert w("[Menshikov's note](https://x.org/Menshikov)") == "[Menshikov's note](https://x.org/Menshikov)"
-    assert w("[[cal.1961.x|the talk with Bolshakov]]") == "[[cal.1961.x|the talk with Bol'shakov]]"
+    assert w("Melnikov's cable; the Melnikovs; Kunaev") == "Mel'nikov's cable; the Mel'nikovs; Kunayev"
+    assert w("He wrote \"Melnikov is ill\" to Kuzmin") == "He wrote \"Melnikov is ill\" to Kuz'min"
+    assert w("[Melnikov's note](https://x.org/Melnikov)") == "[Melnikov's note](https://x.org/Melnikov)"
+    assert w("[[cal.1961.x|the talk with Kunaev]]") == "[[cal.1961.x|the talk with Kunayev]]"
     assert w("G. Kornienko, \"A View from Moscow\"") == "G. Kornienko, \"A View from Moscow\""
+    assert w("Names: Kornienko, Rusk, \"Jin Yi\".") == "Names: Korniyenko, Rusk, \"Jin Yi\"."
+    assert C.spans("*Izvestiya*, Feb. 9") == ([(1, 10, "Izvestia")], [])      # changed as a title, and not left as well
     assert w("Kornienko, \"a hard man\"", line=True) == "Korniyenko, \"a hard man\""
-    assert w("To check: Zuev to Menshikov (cited by [[w.x]], 5). Names: Zuev.") == \
-        "To check: Zuev to Menshikov (cited by [[w.x]], 5). Names: Zuyev."
-    assert w("an odd \" mark, Menshikov") == "an odd \" mark, Menshikov"
+    assert w("To check: Zuev to Melnikov (cited by [[w.x]], 5). Names: Zuev.") == \
+        "To check: Zuev to Melnikov (cited by [[w.x]], 5). Names: Zuyev."
+    assert w("an odd \" mark, Melnikov") == "an odd \" mark, Melnikov"
     assert w("*Istoricheskii arkhiv*, no. 4") == "*Istorichesky arkhiv*, no. 4"
     assert w("Zuevich, O'Zuev") == "Zuevich, O'Zuev"
 
@@ -135,7 +159,7 @@ def test_card_problems():
 
 
 def test_line_problems_one_a_form():
-    es = [{"id": "cal.1", "c": "Menshikov calls.", "n": "Names: Menshikov."}, {"id": "cal.2", "c": "\"Menshikov\"", "n": ""}]
+    es = [{"id": "cal.1", "c": "Melnikov calls.", "n": "Names: Melnikov."}, {"id": "cal.2", "c": "\"Melnikov\"", "n": ""}]
     s = SimpleNamespace(lists={"cal": SimpleNamespace(entries=lambda: [(None, e) for e in es])})
     out = list(C.line_problems(s))
     assert len(out) == 1 and out[0][0] == "cal.1" and "2 times in 1 entries" in out[0][1]
@@ -152,12 +176,12 @@ def test_old_forms_find_the_person():
 def test_run_text_and_gazetteer():
     import russian as T
     run = T.Run()
-    t = run.text("Kyiv. *Pamyatnoe* Памятное; Menshikov", "x", "lists")
-    assert t == "Kiev. *Pamyatnoye* Памятное; Men'shikov"
+    t = run.text("Kyiv. *Pamyatnoe* Памятное; Melnikov", "x", "lists")
+    assert t == "Kiev. *Pamyatnoye* Памятное; Mel'nikov"
     assert run.text(t, "x", "lists") == t
     assert sum(sum(c.values()) for c in run.count.values()) == 3
-    assert run.deep([{"witness": "w.menshikov", "reads": "Menshikov"}], "x", "lists") == \
-        [{"witness": "w.menshikov", "reads": "Men'shikov"}]
+    assert run.deep([{"witness": "w.melnikov", "reads": "Melnikov"}], "x", "lists") == \
+        [{"witness": "w.melnikov", "reads": "Mel'nikov"}]
 
 
 def test_a_register_row_keeps_its_key():
@@ -175,5 +199,5 @@ def test_a_register_row_keeps_its_key():
 def test_own_words():
     """What tools/names/table.py never fixes to another spelling."""
     own = C.own_words()
-    assert {"Korniyenko", "Kunayev", "Bol'shakov", "Trotsky"} <= own
-    assert not {"Kornienko", "Kunaev", "Bolshakov"} & own
+    assert {"Korniyenko", "Kunayev", "Yepishev", "Bolshakov", "Trotsky"} <= own
+    assert not {"Kornienko", "Kunaev", "Epishev"} & own

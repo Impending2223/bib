@@ -65,7 +65,8 @@ STYLE
    surname sources/cyrillic-names.tsv or the kept list (sources/romanized-names-kept.tsv) has, gets a row with it in
    Cyrillic (system: its language), seen in the file that has it. A form of the kept list or one the tables settle is
    the series' own: STYLE 4 never fixes it to another spelling, whatever the person's entry is filed under (FRUS's
-   lists head Korniyenko "Kornienko"). The row of a kept form says so in `where`.
+   lists head Korniyenko "Kornienko"). The row of a kept form says so in `where`. Each other spelling the file has of
+   the surname is a row too ("form", with no `fix`), so that the plain Tsedenbal finds Tsėdėnbal.
 """
 import argparse
 import glob
@@ -336,7 +337,8 @@ def build():
         if r["kind"] == "person" and " " not in r["form"]:
             for f in (r["form"], cyrillic.settled(r["cyrillic"], r["lang"])):
                 cyr[f] = (r["cyrillic"], CYR_LANG[r["lang"]], "cyrillic-names.tsv")
-    cyr.update({f: (c, "Russian", "romanized-names-kept.tsv") for c, f in cyrillic.kept().items()})
+    langs = {r["cyrillic"]: CYR_LANG[r["lang"]] for r in cyrillic.names()}
+    cyr.update({f: (c, langs.get(c, "Russian"), "romanized-names-kept.tsv") for c, f in cyrillic.kept().items()})
     for k in sorted(set(tagged_text) | set(reg)):
         p = bykey.get(k)
         if not p or any(r_ in (1, 2) for _, r_ in p["ranks"]) or \
@@ -346,6 +348,8 @@ def build():
         if sur in cyr:
             c, lang, src = cyr[sur]
             T.add(k, c, lang, src)
+            for old in cyrillic.variants(sur):
+                T.add(k, old, "form", "cyrillic-names.tsv")
             if src.startswith("romanized"):
                 T.add(k, sur, "series", src)
 

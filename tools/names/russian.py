@@ -27,10 +27,9 @@ STYLE
 4. A listing that shows its card's citation (`work:`) is changed only in what its own file holds: the card is the card's.
 5. A line is set with its cut marks, and a claim map that was fresh stays so (take_wikidata.line): a spelling moves no
    punctuation.
-6. A register row whose settled name is another man's in FRUS's lists names him in `apart` (APART).
-7. The old form stays findable: `key` in sources/cyrillic-names.tsv keeps the name entry's key, the spellings of a
+6. The old form stays findable: `key` in sources/cyrillic-names.tsv keeps the name entry's key, the spellings of a
    surname are all forms of the person (cyrillic.variants), and a place takes its old key as an alias in the gazetteer.
-8. A second run changes nothing: a settled form is no old form (tests/unit/test_cyrillic.py holds the file to it).
+7. A second run changes nothing: a settled form is no old form (tests/unit/test_cyrillic.py holds the file to it).
 """
 import argparse
 import os
@@ -202,15 +201,12 @@ def register(run):
                 run.first.setdefault((old, new), m.group(1))
                 run.note(m.group(1), "name", old, new)
                 ln = ln[:m.start(2)] + scalar(new) + ln[m.end(2):]
-                other = APART.get(m.group(1))
-                if other and "apart:" not in ln:
-                    ln = re.sub(r"\}\s*$", f", apart: [{other}]}}\n", ln)
         out.append(ln)
     return "".join(out)
 
 
 def gazetteer(run):
-    """The gazetteer's text: a place's name settled, and the key of each old form an alias of the place (STYLE 7)."""
+    """The gazetteer's text: a place's name settled, and the key of each old form an alias of the place (STYLE 6)."""
     text = open(PLACES, encoding="utf-8").read()
     rows = store.yaml.safe_load(text)
     held = {str(k) for r in rows for k in [r["key"], *store.as_list(r.get("aliases"))]}
@@ -246,10 +242,6 @@ def joins(run):
     return "".join(out)
 
 
-# A register row whose settled name is another man's in FRUS's lists: the other man's key, for the row's `apart`.
-APART = {"ilyichev": "ilichev-ivan-ivanovich"}           # Leonid F. Ilyichev, the party's secretary; the ambassador
-
-
 PARTS = ("calendar lines", "calendar notes", "lists", "cards", "register", "gazetteer")
 
 
@@ -283,7 +275,7 @@ def report(series, run):
         line("changed", old, new, kind, c, run.first.get((old, new), ""))
     ask, found = waiting_counts(series)
     for f, r in sorted(ask.items(), key=lambda x: -sum(found[x[0]].values())):
-        line("the owner's", f, C.settled(r["cyrillic"], r["lang"], r["kind"]), r["why"], found[f], r["cyrillic"])
+        line("the owner's" if r["state"] == "ask" else "a reader's", f, C.settled(r["cyrillic"], r["lang"], r["kind"]), r["why"], found[f], r["cyrillic"])
     for (f, why), c in sorted(run.left.items(), key=lambda x: (x[0][1], -sum(x[1].values()), x[0])):
         line("left", f, "", why, c, run.first.get((f, why), ""))
     store.atomic_write(OUT, "".join("\t".join(str(x).replace("\t", " ").replace("\n", " ") for x in r) + "\n"

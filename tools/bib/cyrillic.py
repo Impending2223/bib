@@ -24,21 +24,26 @@ STYLE
    word finds, in order, the Latin word that is its romanization in some system (`skeleton`: marks, apostrophes, y and
    i, a doubled i and ie/e aside), which takes L9's letters and keeps its own capital. The title's punctuation and any
    word the Cyrillic lacks ("tom 2") stay. Where one Cyrillic word finds none, nothing is changed and a reader settles
-   it. The kept list does not touch a title (L9: "A title printed in Cyrillic is romanized so").
+   it. The kept list touches a title only where it has the whole of it (Izvestia, Ogonyok), never a word inside one
+   (L9: "A title printed in Cyrillic is romanized so").
 5. sources/cyrillic-names.tsv (`names`): each name, place, organ or title of a source in Cyrillic that the tree writes,
    in the spelling the tree has or had, with its Cyrillic. The Cyrillic is what is kept; the settled form is worked out.
 6. The settled form (`settled`), by L11: the kept list (sources/romanized-names-kept.tsv) for the whole of it, then for
-   each word, then the table. A name with a comma ("Гагарин, Юрий") is looked up in its own order too.
-7. `ask`: a form that looks as if it should be kept waits for the owner. It is neither changed nor warned of, until a
-   row of the kept list has its Cyrillic (then every spelling of it goes to the kept form) or the word is cleared.
+   each word, then the table. A name with a comma ("Гагарин, Юрий") is looked up in its own order too. A form that is
+   itself on the kept list never changes: where the list has two for one Cyrillic word (Byelorussia, Belorussia), both
+   stay, and any other spelling goes to the first. The marks are precomposed (NFC) where Unicode has the letter: ė, ȯ,
+   ĭ; u̇ has none and is u with the dot after it.
+7. `ask`: a form that looks as if it should be kept waits for the owner; `reader`: a name waits for a reader, no source
+   having been found that prints its Cyrillic. Neither is changed or warned of, until a row of the kept list has its
+   Cyrillic (then every spelling of it goes to the kept form) or the word is cleared.
 8. The old forms still find a person (`variants`): a name's surname in every spelling the file has for its Cyrillic,
    used by the name entries (lives.everyone) and `./bib find`. `key`: the key an entry keeps, since a key never changes.
 9. Where a form is changed or warned of (`spans`): never in a quotation, in italics, in a link or in the id of [[ ]]
    (the words after its | are the series' own); nor, outside a calendar line, in a cite of a work printed in Latin
    letters, whose author keeps the printed form (`AUTHOR`: a name before a title, or before "ed.", "trans." or "comps."
-   in a parenthesis); nor in a "To check" sentence with "(cited by ...)", which gives a document as the citing book
-   prints it; nor in a paragraph whose quotation marks do not pair, which a reader sees. A title is changed only where
-   it is the whole of an italic run.
+   in a parenthesis; a name in the list after "Names:" is none); nor in a "To check" sentence with "(cited by ...)", which gives a document as the citing book
+   prints it; nor in a paragraph whose quotation marks do not pair, which a reader sees; nor inside a longer form of
+   the file that stays (Sükhbaatar Square). A title is changed only where it is the whole of an italic run.
 10. check: [script-card] a card whose title in Latin letters is not its Cyrillic by the table; [cyrillic-form] a form in
    the calendar that is not the settled one, a line a form with its first entries. Both come from exact forms in the
    file, not from the look of a word, so that a name the file has not is never called wrong.
@@ -107,7 +112,8 @@ def romanize(text, lang="ru"):
     if lang not in TABLES:
         raise ValueError(f"no table for {lang!r} (tools/bib/cyrillic.py, STYLE 2)")
     text = unicodedata.normalize("NFC", text)
-    return WORD.sub(lambda m: _word(m.group(0), lang), re.sub("[«»]", '"', text) if HAS.search(text) else text)
+    text = re.sub("[«»]", '"', text) if HAS.search(text) else text
+    return unicodedata.normalize("NFC", WORD.sub(lambda m: _word(m.group(0), lang), text))
 
 
 # ---------------------------------------------------------------- the two files
@@ -131,8 +137,13 @@ def _rows(rel):
 
 
 def kept():
-    """{the Cyrillic: the form kept} (sources/romanized-names-kept.tsv)."""
-    return {r["cyrillic"]: r["form"] for r in _rows(KEPT)}
+    """{the Cyrillic: the form kept, the first where the list has two} (sources/romanized-names-kept.tsv)."""
+    return {r["cyrillic"]: r["form"] for r in reversed(_rows(KEPT))}
+
+
+def kept_forms():
+    """Every form of the kept list."""
+    return {r["form"] for r in _rows(KEPT)}
 
 
 def names():
@@ -147,11 +158,11 @@ def _swap(name):
 
 def settled(cyr, lang="ru", kind="person"):
     """The form the series writes for a name in Cyrillic (STYLE 6)."""
-    if kind == "title":
-        return romanize(cyr, lang)
     k = kept()
     if cyr in k:
         return k[cyr]
+    if kind == "title":
+        return romanize(cyr, lang)
     own = k.get(_swap(cyr))
     if own and " " in own:
         given, sur = own.rsplit(" ", 1)
@@ -160,8 +171,8 @@ def settled(cyr, lang="ru", kind="person"):
 
 
 def waiting(row):
-    """Whether the row is the owner's to settle still (STYLE 7)."""
-    return row["state"] == "ask" and row["cyrillic"] not in kept() and _swap(row["cyrillic"]) not in kept()
+    """Whether the row is the owner's or a reader's to settle still (STYLE 7)."""
+    return row["state"] in ("ask", "reader") and row["cyrillic"] not in kept() and _swap(row["cyrillic"]) not in kept()
 
 
 def _stamp():
@@ -176,10 +187,10 @@ def changes():
 
 @lru_cache(maxsize=2)
 def _changes(_st):
-    out = {}
+    out, stay = {}, kept_forms()
     for r in names():
         new = settled(r["cyrillic"], r["lang"], r["kind"])
-        if new != r["form"] and not waiting(r):
+        if new != r["form"] and r["form"] not in stay and not waiting(r):
             out[(r["form"], r["kind"])] = new
     return out
 
@@ -187,7 +198,7 @@ def _changes(_st):
 def own_words():
     """The words of the names as the series writes them: the kept forms, and those the tables settle."""
     new = [f for (_, kind), f in changes().items() if kind != "title"]
-    return {w for f in [*kept().values(), *new] for w in f.replace(",", " ").split() if len(w) > 2}
+    return {w for f in [*kept_forms(), *new] for w in f.replace(",", " ").split() if len(w) > 2}
 
 
 def keys():
@@ -273,7 +284,7 @@ def card_titles(card):
     out = []
     if card.get("title") and HAS.search(str(card.get("script") or "")):
         t = str(card["title"])
-        out.append(("title", t, retitle(t, str(card["script"]))))
+        out.append(("title", t, kept().get(str(card["script"])) or retitle(t, str(card["script"]))))
     if HAS.search(str(card.get("c") or "")):
         out += [("c", now, new) for _, _, now, new in in_text(str(card["c"]))]
     return out
@@ -302,7 +313,9 @@ def _sought(_st):
     """(the names' pattern, {name: settled}, {title: settled})."""
     plain = {f: n for (f, k), n in changes().items() if k != "title"}
     titles = {f: n for (f, k), n in changes().items() if k == "title"}
-    alt = "|".join(re.escape(f) for f in sorted(plain, key=lambda f: (-len(f), f)))
+    stay = {r["form"] for r in names() if " " in r["form"] and r["kind"] != "title" and r["form"] not in plain
+            and any(re.search(rf"\b{re.escape(f)}\b", r["form"]) for f in plain)}
+    alt = "|".join(re.escape(f) for f in sorted([*plain, *stay], key=lambda f: (-len(f), f)))
     return re.compile(r"(?<![\w'’-])(?:" + alt + r")(?=s?(?![\w-]))(?!['’](?!s\b))") if plain else None, plain, titles
 
 
@@ -320,12 +333,15 @@ def spans(text, prose=True, line=False):
     masks = [(m.start(), m.end(), "quotation, title or link") for m in MASK.finditer(text)]
     masks += [(m.start(), m.end(), "a document as the citing book prints it") for m in CITED.finditer(text)]
     for m in hits:
+        if m.group(0) not in plain or any(s <= m.start() < t for s, t, _ in out if text[s - 1:s] == "*"):
+            continue                                     # a longer form that stays; a title changed already
         a = text.rfind("\n", 0, m.start()) + 1
         b = text.find("\n", m.end())
         why = next((w for s, t, w in masks if s <= m.start() < t), "")
         if not why and text[a:b if b >= 0 else None].count('"') % 2:
             why = "the paragraph's quotation marks do not pair"
-        if not why and not line and AUTHOR.match(text, m.end()):
+        listed = text.rfind("Names: ", a, m.start())     # a name in the list "Names:" is no author
+        if not why and not line and (listed < 0 or "Check: " in text[listed:m.start()]) and AUTHOR.match(text, m.end()):
             why = "an author or editor as printed"
         (left if why else out).append((m.start(), m.end(), why or plain[m.group(0)]))
     return sorted(out), left
