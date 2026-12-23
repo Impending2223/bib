@@ -4105,3 +4105,17 @@ Undated in the book, for another source:
 - The Lao royal ordinance on the armed forces (686, "recent"), told in cal.1962-06-28.laos-2: its own day. Where: the Lao official record.
 - The Romanian-Dahomeyan economic agreement of 1961 (688): partner and day lost in decipherment (cal.1962-06-29.dahomey-2).
 - The unprinted telegrams, notes and despatches the volume's notes name, and the Documentation française nos. 01256, 01260 and 01265 (the witness rows): not held.
+
+## AAPD 1962, docs. 208-244, part (aapd-1962-r09, merged Dec. 23, 2026)
+
+### Records to fetch
+
+- cal.1962-05.berlin-and-vienna and the Bonn-Washington press: Adenauer's press conferences of May 7-8 in West Berlin, AAPD 1962, Dok. 206 n.16.
+- The April 23 and 27 Rusk-Dobrynin talks (AAPD 1962, Dok. 172, 187, 188; FRUS 1961-63, XV).
+- The Schröder-Gromyko talk of Mar. 13 (AAPD 1962, Dok. 124).
+- The Mar. 19 Soviet proposals (AAPD 1962, Dok. 140).
+
+### Points to verify
+
+- cal.1961-04-28.trade: Smirnov gives Sept. 1, 1961 for the Foreign Trade Act's passage; the note cites the Act of Apr. 28.
+- cal.1962-02-05.france-2: Blankenhorn gives Feb. 6 for de Gaulle's address, the volume's note Feb. 5.

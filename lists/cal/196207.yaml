@@ -639,6 +639,23 @@ entries:
     c: General Edgar de Larminat, a Free French veteran of 1940, knowing he has an incurable illness, takes his own life, as the volume's note has it.
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 390 n.94. Names: de Larminat.'
     tags: [name:edgard-de-larminat]
+  - id: cal.1962-07-03.turkey
+    when: July 3
+    date: '1962-07-03'
+    place: paris
+    thread: turkey
+    also: [france, west-germany, european-community]
+    c: Paris. Schröder and Couve de Murville take up Turkey's association during Adenauer's visit.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 229, 1030 n.14. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Schroder, Couve de Murville, Adenauer.'
+    tags: [name:schroder-gerhard, name:couve-de-murville-maurice, name:adenauer-konrad]
+  - id: cal.1962-07-03.turkey-2
+    when: July 3
+    date: '1962-07-03'
+    place: ankara
+    thread: turkey
+    also: [africa-algeria-morocco]
+    c: Turkey recognizes Algeria.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 229, 1029 n.10. Check: the place.'
   - id: cal.1962-07-04.europe-and-the-alliance
     when: July 4
     date: '1962-07-04'
@@ -1970,6 +1987,17 @@ entries:
     c: 'De Gaulle to Fanfani, answering his letter of June 28 urging a new effort on political union before the British Common Market talks end: he and Adenauer agree it would be a pity to leave it; if Fanfani will hold the Six heads in Rome, early autumn, he would go, once positions are close enough.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 246-247. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Fanfani, Adenauer. Check: the place.'
     tags: [name:de-gaulle-charles, name:fanfani-amintore, name:adenauer-konrad]
+  - id: cal.1962-07-10.turkey
+    when: July 10
+    date: '1962-07-10'
+    place: ankara
+    thread: turkey
+    also: [france, africa-algeria-morocco, european-community]
+    follows:
+      - cal.1962-07-03.turkey-2
+    c: 'Broich-Oppert: Menderes''s government kept the greatest reserve on Algeria; after the 1960 revolution the military government voiced sympathy for the Algerian people, stressing its tie to France, which still soured France and later hurt Turkey''s association bid, though such statements stopped from October 1961.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 229, 1029 n.10. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Broich-Oppert, Schriftbericht of July 10, 1962, B 12 (708/205), vol. 934 (cited by [[w.akten-zur-auswartigen-politik]], 1029 n.10). Names: Broich-Oppert, Menderes.'
+    tags: [name:georg-von-broich-oppert, name:menderes-adnan]
   - id: cal.1962-07-11.laos
     when: July 11
     date: '1962-07-11'
@@ -6662,6 +6690,15 @@ entries:
     c: Law promoting West Berlin's economy and easing its taxes, amended and newly enacted.
     n: '[[w.akten-zur-auswartigen-politik]], no. 197, 902 n.24. To check: *Bundesgesetzblatt* 1962, I, 481–507 (cited by AAPD, no. 197 n.24).'
     tags: [ok:fields-place]
+  - id: cal.1962-07-26.west-germany-2
+    when: July 26
+    date: '1962-07-26'
+    thread: west-germany
+    also: [soviet-union, trade]
+    follows:
+      - cal.1960-12-31.trade
+    c: The Federal Republic and the Soviet Union exchange the ratifications of the Dec. 31, 1960 protocol extending their 1958 agreement on trade and shipping.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 208, 944 n.11.'
   - id: cal.1962-07-27.albany
     when: July 27
     date: '1962-07-27'
@@ -8314,12 +8351,13 @@ entries:
     thread: west-germany
     also: [france]
     c: Adenauer visits France officially, Paris and the provinces.{1} The visit runs July 2–8; he goes to Reims with de Gaulle.{2}
-    n: '[[w.gaulle-discours-et-messages-vol]], 3 n.2, 77; [[w.gaulle-lettres-notes-et-carnets-1986]], 418. Names: Adenauer, de Gaulle.'
+    n: '[[w.gaulle-discours-et-messages-vol]], 3 n.2, 77; [[w.gaulle-lettres-notes-et-carnets-1986]], 418; [[w.akten-zur-auswartigen-politik]], no. 232, 1048 n.44. Names: Adenauer, de Gaulle.'
     src:
       c: a8751385
       rows:
         - 'w.gaulle-discours-et-messages-vol 3 n.2, 77: 1'
         - 'w.gaulle-lettres-notes-et-carnets-1986 418: 2'
+        - 'w.akten-zur-auswartigen-politik no. 232, 1048 n.44: 1, 2'
     tags: [name:adenauer-konrad, ok:fields-place, name:de-gaulle-charles]
   - id: cal.1962-07.france
     when: July
