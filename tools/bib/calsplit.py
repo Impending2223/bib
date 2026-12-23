@@ -165,15 +165,25 @@ def page_key(lst, half):
     return parts(lst)[half - 1]["page"]
 
 
+_HALF = {}              # a date -> its part, kept for a split (half_of_date): a build asks some millions of times
+
+
 def half_of_date(lst, d):
     """The part a date falls in (1, 2, 3 ...): the last whose first day is on or before it. A month-only date ('1963-01')
     is its month's first day, a year its first: as text, '1963-01' sorts before '1963-01-01'."""
-    s = str(d)[:10]
-    s += {4: "-01-01", 7: "-01"}.get(len(s), "")
-    n = 1
-    for i, p in enumerate(parts(lst)[1:], start=2):
-        if s >= str(p["from"]):
-            n = i
+    d = str(d)[:10]
+    split = (lst.data or {}).get("split") if lst is not None else None
+    if "of" not in _HALF or _HALF["of"] is not split:
+        _HALF.clear()
+        _HALF.update(of=split, by={})
+    by = _HALF["by"]
+    n = by.get(d)
+    if n is None:
+        s, n = d + {4: "-01-01", 7: "-01"}.get(len(d), ""), 1
+        for i, p in enumerate(parts(lst)[1:], start=2):
+            if s >= str(p["from"]):
+                n = i
+        by[d] = n
     return n
 
 

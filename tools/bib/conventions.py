@@ -349,6 +349,8 @@ def inject(page, series):
     links = {k[1]: f"#{eid}" for k, eid in primaries.tagged(series).items() if k[0] == "day"}
     used = False
     for (k, v), eid in tags.items():
+        if not contents.holds(page, eid):
+            continue
         blk = block(v, links) if k == "conv" else rollcall(*v)
         if not blk:
             continue
