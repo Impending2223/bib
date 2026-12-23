@@ -94,7 +94,15 @@ Vietnamese names and places carry their diacritics (Ngô Đình Diệm; Diệm, 
 - The pinyin is in one table, `sources/zh-line-pinyin.tsv`, a row for each run of characters. `python3 tools/works/zh_line.py --write` adds what new entries need; without `--write` it counts and writes nothing. To put a row right, change it and put "reader" under `by`: the script then leaves it alone. To say what the code cannot tell, put `term`, `cite` (a translation) or `name` under `kind`.
 - Three lists wait for a reader, in `notes/cjk/`: `translated-without-chinese.tsv` (a title, a slogan, a term or a quotation in English whose Chinese the entry has nowhere: find it on the page the entry cites, never from the English); `chinese-in-line-for-reader.tsv` (what the code cannot tell); `long-lines-chinese-terms.tsv` (lines the characters take past 100 words, C9: give the term in translation instead).
 
-**Cyrillic** (L9 to L11 in `rules/languages.md`). The rule gives the letters; the forms kept against it are in `sources/romanized-names-kept.tsv`, one form a line, with the Cyrillic and a note of why it is kept, and the owner adds to it. A soft sign written ' is doubled inside a single-quoted YAML value (`'Vlast'''`).
+**Cyrillic** (L9 to L11 in `rules/languages.md`). The rule gives the letters; the forms kept against it are in `sources/romanized-names-kept.tsv`, one form a line, with the Cyrillic and a note of why it is kept, and the owner adds to it. A soft sign written ' is doubled inside a single-quoted YAML value (`'Vlast'''`). `tools/bib/cyrillic.py` does the romanizing; do not work a form out by hand:
+
+```
+python3 -c "import sys; sys.path.insert(0, 'tools'); from bib import cyrillic; print(cyrillic.settled('Корниенко'))"
+```
+
+What the letters give, where a source in English often has something else: Alekseyev, Belyayev, Korniyenko (е after a vowel); Yefremov, Yepishev (е at the start); Mel'nikov, Kuz'min (ь); Petr (ё is written as е); Aleksandr, Anatoly, Georgy, Dmitry; Chuikov (й inside a word is i); *Rabochiye i dnevnikovyye zapisi* (-ие, -ые). A name read in an English source takes the settled form in our own words, in the line, the note and "Names:"; inside a quotation it stays as the source prints it, and so does the author of a work printed in Latin letters. A person of Yugoslavia is written as the Latin print has him (Đilas). Bulgarian and Mongolian follow their own tables and keep their marks (Stoĭchev, Tsėdėnbal, Du̇gėrsu̇rėn). The kept list comes first, so look there before the letters: Moscow, Bolshakov, Menshikov, Ilyichev, Izvestia, Ulan Bator and some forty more stay as English has them (the owner, Dec. 21, 2026).
+
+A name the tree has in another spelling, or a new one that English sources spell in several ways, gets a row in `sources/cyrillic-names.tsv`: the spelling, the Cyrillic from a source that prints it, the language (ru, bg, mn), the kind (person, place, organ, title). A row whose `state` is "ask" waits for the owner, and "reader" for a source that prints the Cyrillic: write the form as the tree has it now. `./bib check` [cyrillic-form] names each form of the file the calendar still writes in an old spelling. It knows only the forms in the file, so a name it does not mention is not thereby right.
 
 ## Standing conditions and subentries (the owner, Nov. 12, 2026)
 
