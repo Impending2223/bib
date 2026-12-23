@@ -3729,3 +3729,15 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - McCulloch's comparative analysis of the House and Senate bills and the *Chicago Tribune*'s page setting out the Senate's changes (the hearing, 16; `cal.1964-06-30.civil-rights-bill-17`, `-18`): neither held.
 - Smith's House floor amendment that McCulloch would back only if openly offered (`cal.1964-02-10.civil-rights-bill`, a Check): the day and the amendment; the Record, Jan. 31-Feb. 10.
 - The Rules Committee members' protest at the wheat-cotton procedure (`cal.1964-04-08.farm`, a Check): the day; the Record and the Rules minutes, Mar. 24-Apr. 8.
+
+### *Legislative History of Titles VII and XI* (Dec. 23, 2026; notes/book-checks/leghista-sonnet.md, leghiste-sonnet.md)
+
+- cal.1961.jobs-and-wages-7: the Colorado court ruling in Green v. Continental Airlines (2159); the source gives the ruling but not its date. Look: the Colorado reports and 372 U.S. 714.
+- cal.1961.jobs-and-wages-7: a northern commercial and industrial association's study of businessmen's experience of State laws, in the committee's files (2159); date and title not given.
+- cal.1961.jobs-and-wages-6: the dates of the hearings and of each witness's testimony on H.R. 10144 (2155-59). Look: the printed hearings, 87th Cong.
+- cal.1962-02.jobs-and-wages: seven States' amendments adding age to their fair employment laws, and the Labor Department's study of their effect (2161); the source dates neither.
+- cal.1964-04-08.jobs-and-wages: the day the Senate Labor Committee reported S. 1937 (9, 3010). Look: S. Rep. 88-867.
+- cal.1964-04-10.civil-rights-bill-4 (pending): Robertson's speech of Apr. 10 and Douglas's reply, told from Robertson's account of May 4; read 110 Cong. Rec. from 7513.
+- The May 4 speech (pp. 3447–52) prints no name for its speaker; he calls the junior Senator from Virginia himself, so the lines give Robertson, with a Check. 110 Cong. Rec. 9917–19 would settle it.
+- pp. 3381–82: no name is printed; the text runs on from Johnston's reading on p. 3380, so the line gives Johnston, with a Check; the Record's page is not given.
+- p. 3396, the passage on New York: no name is printed before the next Thurmond heading; given to Talmadge, with a Check. 110 Cong. Rec. 8649–57.
