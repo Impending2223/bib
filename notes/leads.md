@@ -2830,3 +2830,28 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - The "Organisation des États" condemnation of Cuba the chronology dates July 28 (p. 478): which body and resolution.
 - The Abwehr documents, the Delouvrier note of July 27, Debré's letter of Nov. 25 and Boislambert's of Aug. 4: witnesses registered, not read.
 - The dossier behind de Gaulle's note to Tricot on a child named "de Gaulle" (p. 394 n.1): not in the copies read; `cal.1960-09.france-2`.
+
+## Civil Rights Commission hearings, S. 1117 and S. 1219, May 21-23, 1963 (crc-1, five readers, merged Dec. 23, 2026)
+
+Page cites are of w.civil-rights-commission-hearings-1963.
+
+### Sources not reached
+- The editorials and columns quoted: *New York Times*, Apr. 19; *Chicago Tribune* and *Los Angeles Times*, Apr. 21; *Atlanta Constitution* (Reston), Apr. 20; *Lawrence Daily Journal-World*, Apr. 23; *Richmond News Leader*, Apr. 19; *U.S. News & World Report*, Apr. 29, 1963 (pp. 73-74, 156-63).
+- The Mississippi advisory committee's report of Jan. 1963 and the Jackson ministers' statement of May 15 (pp. 104-106): cal.1963-01.mississippi, cal.1963-05-15.mississippi.
+- The Sunday Times (London) interview with Robert Kennedy (p. 162, "October 22, 1962", a Monday): cal.1962-10-22.mississippi.
+- The Justice Department's statements to House Appropriations (pp. 10, 165).
+- Keating's public-defender bill, "the chairman of this subcommittee and I and others" (p. 11): no day or number; find the bill (cal.1963-05-21.civil-rights-bill-3).
+- The appendix to the hearing (the States' attorneys general's opinions, p. 5; *Hannah v. Larche*, p. 30; *Gong Lum*, *Briggs*, p. 144): not read.
+
+### Units no source read dates
+- *Washington Post* (pp. 7, 163) and Raleigh *News & Observer* (p. 8) editorials on the Mississippi proposal: days.
+- The North Carolina advisory committee's 250-page report (Pemberton, p. 66).
+- The Commission's Newark hearing and the New Jersey committee's Camden and Trenton findings (pp. 61-65); the violence at Princeton (p. 64).
+- H.R. 5456's day (p. 19); Hart's letters to department heads (p. 18); the Michigan AFDC ruling by HEW (pp. 23-24).
+- The Washington policeman shot "within the last month or so" (p. 123); Indiana's social security funds withheld (p. 127); Richmond's ordinance and Kentucky's code (p. 134).
+- The Mortgage Bankers Association's letter to the President (p. 154).
+- Pravda's picture of a police dog (p. 50); Kennedy's campaign promise of a civil rights bill (p. 49).
+
+### To identify
+- "Senator Long" (p. 15); "Mr. White" (p. 85); the witness Courts (p. 107); Spaulding and Wheeler of Durham (p. 83); "Shell Air Force Base" (p. 175); "Harvey Grant" (p. 173); the South Carolina committee's June meeting (p. 172).
+- Ervin's account of a witness "several years ago" (p. 107): the hearing and its day.

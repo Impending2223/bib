@@ -26,3 +26,11 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1963-08-07 | Associated Press | dispatch from Stanford, "School Desegregation Seen Harming Students" | Hillson against busing to break segregation | *Civil Rights: The President's Program, 1963*, 300 (reprinted); run s1731-3
 1963-09-07 | *Washington Star* | report, "School Racial Balance Plan Upset by Court" | Justice Baker's ruling and the Malverne order | *Civil Rights: The President's Program, 1963*, 393-94 (reprinted); run s1731-3
 1960-03-10 | *Le Monde* | news report (not said to be front page) | the arrests and internments discussed at the Algerian Affairs Committee of Mar. 9 | de Gaulle, *Lettres, notes et carnets*, VIII, 338
+1963-04-19 | *Richmond News Leader* | editorial, "The Extortioners" | the Commission's call an extortion and bill of attainder | *Civil Rights Commission: Hearings on S. 1117 and S. 1219*, 159-61; run crc-1
+1963-04-20 | *Atlanta Constitution* | column, James Reston | Mississippi treated like a foreign power; wrong and would not work | the same, 161
+1963-04-23 | *Lawrence Daily Journal-World* | editorial, "In Perspective" | the President rightly refused the withholding | the same, 156-57
+1963-04-29 | *U.S. News & World Report* | column, David Lawrence, "Cruel and Unusual Punishments" | punishing a whole State's people | the same, 161-63
+1963-04-19 | *New York Times* | editorial, "Wrong Way to Race Harmony" | withholding funds would read Mississippi out of the Union | *Civil Rights Commission: Hearings on S. 1117 and S. 1219*, 74, 158; run crc-1
+1963-04-21 | *Chicago Tribune* | editorial, "Built-In Conflict" | the President rightly cannot accept the Commission's suggestion | the same, 73, 157-58
+1963-04-21 | *Los Angeles Times* | editorial, "Wrong Way With Mississippi" | the cutoff would unbalance the constitutional order | the same, 74, 158-59
+1963-05-19 | *Washington Star* | report | a Negro mother at the Birmingham recorder's court | the same, 17

@@ -3398,6 +3398,15 @@ entries:
     c: Brentano answers Krekeler's letter of May 3.
     n: '[[w.granieri-ambivalent-alliance]], 174, n.68. To check: the letter. Names: Brentano, Krekeler.'
     tags: [polity:de, name:brentano-heinrich-von, name:krekeler-heinz-l]
+  - id: cal.1963-05-10.civil-rights-bill
+    when: May 10
+    date: '1963-05-10'
+    place: washington
+    thread: civil-rights-bill
+    also: [civil-rights-the-executive]
+    c: 'The Library of Congress''s American Law Division (Vincent A. Doyle) compares S. 1117 and S. 1219: both add a clearinghouse and technical-assistance duty and rule-making power; S. 1219 makes the Civil Rights Commission permanent with annual reports; S. 1117 lets it concentrate on any duty, moves the final report from Sept. 30, 1963, to Sept. 30, 1967, and raises commissioners'' pay from $50 to $75 a day, witness fees from $4 to $6, mileage from 8 to 10 cents and consultants'' pay from $50 to $75.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 4–6. Printed May 21 (dated May 10). It cites *Hannah v. Larche*, 363 U.S. 420, on the rules of procedure. Names: Doyle.'
+    tags: [name:vincent-a-doyle]
   - id: cal.1963-05-11.alabama
     when: May 11
     date: '1963-05-11'
@@ -3712,12 +3721,17 @@ entries:
     date: '1963-05-12'
     place: jackson
     thread: mississippi
-    c: 'Jackson. Medgar Evers, for the NAACP, publicly asks the city for a biracial committee to negotiate Birmingham''s grievances; Mayor Allen Thompson refuses. On air time a local station gives him, Evers: "In the racial picture things will never be as they once were. History has reached a turning point, here and over the world."'
-    n: '[[w.branch-parting-the-waters]], 813. To check: [[w.evers-for-us-the-living]], 265, 267–68 (cited by [[w.branch-parting-the-waters]], 813 nn.4-5). Check: the broadcast''s day. See [[cal.1963-05-10.alabama]]. Names: Evers, Thompson.'
+    c: 'Jackson.{2} Medgar Evers, for the NAACP, publicly asks the city for a biracial committee to negotiate Birmingham''s grievances;{3} Mayor Allen Thompson refuses. On air time a local station gives him, Evers: "In the racial picture things will never be as they once were. History has reached a turning point, here and over the world."{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '[[w.branch-parting-the-waters]], 813; [[w.civil-rights-commission-hearings-1963]], 105 (the mayor''s refusal of a biracial committee, as the ministers recall it). To check: [[w.evers-for-us-the-living]], 265, 267–68 (cited by [[w.branch-parting-the-waters]], 813 nn.4-5). Check: the broadcast''s day. See [[cal.1963-05-10.alabama]]. Names: Evers, Thompson.'
     src:
       c: 61b460ce
       rows:
-        - 'w.branch-parting-the-waters 813: all'
+        - 'w.branch-parting-the-waters 813: 2, 3, 4'
+        - 'w.civil-rights-commission-hearings-1963 105: 3'
     tags: [name:evers-medgar, name:thompson-allen-c, state:ms, city:jackson, a:place:birmingham]
   - id: cal.1963-05-12.civil-rights-the-executive
     when: May 12
@@ -4033,8 +4047,13 @@ entries:
     date: '1963-05-14'
     place: louisville
     thread: desegregation-public-places
-    c: 'Louisville''s Board of Aldermen passes an ordinance forbidding discrimination by race in places of public accommodation, with Cowger''s support (Check: the date and the vote).'
-    n: '[Louisville, Ordinance No. 66, Series 1963](https://ivanallen.iac.gatech.edu/mayoral-records/traditional/items/show/7522) (copy in the Ivan Allen Jr. Mayoral Records, Box 17, Folder 15). Check: the ordinance, Louisville Board of Aldermen, 1963. To check: [[w.kmeyer-civil-rights-in-the]]; [[w.harrison-new-history-of-kentucky]]. See [[cal.1961-11-07.mayors-louisville]]. Names: Cowger.'
+    c: 'Louisville''s Board of Aldermen passes an ordinance forbidding discrimination by race in places of public accommodation, with Cowger''s support (Check: the date and the vote).{1}'
+    n: '[Louisville, Ordinance No. 66, Series 1963](https://ivanallen.iac.gatech.edu/mayoral-records/traditional/items/show/7522) (copy in the Ivan Allen Jr. Mayoral Records, Box 17, Folder 15). [[w.civil-rights-commission-hearings-1963]], 45 (the new ordinance, in passing). Check: the ordinance, Louisville Board of Aldermen, 1963. To check: [[w.kmeyer-civil-rights-in-the]]; [[w.harrison-new-history-of-kentucky]]. See [[cal.1961-11-07.mayors-louisville]]. Names: Cowger.'
+    src:
+      c: bcb7ef0f
+      rows:
+        - 'https://ivanallen.iac.gatech.edu/mayoral-records/traditional/items/show/7522: 1'
+        - 'w.civil-rights-commission-hearings-1963 45: 1'
     tags: [state:ky, city:louisville, name:cowger-william-o, a:place:louisville]
   - id: cal.1963-05-14.alabama-birmingham
     when: May 14
@@ -4591,6 +4610,15 @@ entries:
       - 1963-05-15T10:00Z
     time_band: afternoon
     time_zone: Asia/Shanghai
+  - id: cal.1963-05-15.mississippi
+    when: May 15
+    date: '1963-05-15'
+    place: jackson
+    thread: mississippi
+    also: [civil-rights-organizations]
+    c: 'Jackson, Miss. The Negro Interdenominational Ministerial Alliance, T. B. Brown president and G. R. Haughton secretary: keep the Civil Rights Commission, the only way to air grievances and for the races to talk, or Negroes have no place to appeal and will resort to violence or grow radical; Mayor Thompson has said he will never permit Negroes and whites to meet as a biracial committee.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 105. The statement, read to the subcommittee by Mrs. Schutt on May 22 as given her May 21 (105). To check: the statement (quoted at [[w.civil-rights-commission-hearings-1963]], 105). See [[cal.1963-05-12.mississippi]]. Names: Brown, Haughton, Thompson.'
+    tags: [state:ms, city:jackson, name:t-b-brown, name:g-r-haughton, name:thompson-allen-c]
   - id: cal.1963-05-16.europe-and-the-alliance
     when: May 16
     date: '1963-05-16'
@@ -5372,6 +5400,14 @@ entries:
     c: Erhard writes Birrenbach on the preamble and the succession.
     n: '[[w.granieri-ambivalent-alliance]], 175, n.73 (ACDP NL Birrenbach I-433-012/1). To check: the letter; Granieri cites it with Birrenbach''s to Tyler. Names: Erhard, Birrenbach.'
     tags: [polity:de, name:erhard-ludwig, name:birrenbach-kurt]
+  - id: cal.1963-05-18.desegregation-schools
+    when: May 18
+    date: '1963-05-18'
+    thread: desegregation-schools
+    also: [states-and-cities]
+    c: New Jersey's Commissioner of Education, Frederick Raubinger, directs Orange, N.J., to end racial segregation in its Oakwood School before the fall term, with Governor Hughes's support, by Williams's account; a like matter is in hand at Englewood.
+    n: '[[w.civil-rights-commission-hearings-1963]], 62. Names: Raubinger, Hughes, Williams. Check: the day (Williams, May 22: "last Saturday").'
+    tags: [state:nj, name:frederick-raubinger, name:hughes-richard-j, name:williams-harrison-a-jr]
   - id: cal.1963-05-19.press-and-broadcasting
     when: May 19
     date: '1963-05-19'
@@ -5715,6 +5751,14 @@ entries:
     c: Zhu De 朱德, with Zhou Enlai 周恩来, Dong Biwu 董必武, Li Xiannian 李先念, Bo Yibo 薄一波, Nie Rongzhen 聂荣臻, Yang Shangkun 杨尚昆 and others, receives the delegates to the first Party congress of the PLA Engineering Corps 解放军工程兵第一届党代会 and those at the PLA's conference on communications and reporting work 解放军通讯报道工作会议.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1878. Made public: [[w.zhu-de-nianpu-xinbian]], III, 1878 (2016; marking not seen). Names: Zhu De, Zhou Enlai, Dong Biwu, Li Xiannian, Bo Yibo, Nie Rongzhen, Yang Shangkun.'
     tags: [polity:prc, ok:fields-place, name:zhu-de, name:zhou-enlai, name:dong-biwu, name:li-xiannian, name:bo-yibo, name:nie-rongzhen, name:yang-shangkun]
+  - id: cal.1963-05-20.alabama
+    when: By May 20
+    date: '1963-05-20'
+    thread: alabama
+    also: [civil-rights-bill, republican-party-congress]
+    c: Representative Lindsay has recommended that a subcommittee hold hearings in Alabama or other areas of the South, Shipley tells Ervin's subcommittee.
+    n: '[[w.civil-rights-commission-hearings-1963]], 39–40. Names: Lindsay, Shipley. Check: the day (Shipley, May 21: he noticed it "yesterday"). Check: which chamber''s subcommittee.'
+    tags: [name:lindsay-john-v, name:carl-shipley]
   - id: cal.1963-05-21.mayors-philadelphia
     when: May 21
     date: '1963-05-21'
@@ -5983,6 +6027,200 @@ entries:
     thread: trade
     c: 'The Senate ratifies the International Coffee Agreement, negotiated in 1962 by 54 countries (22 importers, 32 exporters): five years, prices stabilized at the 1962 level.'
     n: '[[w.cq-weekly-report]], Nov. 1, 1963, 1882.'
+  - id: cal.1963-05-21.civil-rights-bill
+    when: May 21
+    date: '1963-05-21'
+    place: washington
+    thread: civil-rights-bill
+    c: 'The Senate Judiciary''s Constitutional Rights Subcommittee, Ervin presiding, opens hearings on S. 1117 (four more years for the Civil Rights Commission) and S. 1219 (permanence), 10:40 a.m. to 1 p.m., Keating, Bayh and Fong present; the State attorneys general asked for opinions, the Attorney General and the Commission''s chairman invited. The Library of Congress''s May 10 analysis (Vincent A. Doyle) printed. Heard: Ervin, Keating, Bayh, Fong and Long; Hart, Javits, Douglas, Shipley and Sexton.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 1–6, 15–16, 33, 38, 53, 55. At 10:40 a.m., room 2228, New Senate Office Building (1); recess at 1 p.m., to reconvene at 10 a.m. May 22 (55). Bayh next day: they left for a joint session (64). Names: Ervin, Keating, Bayh, Fong, Long, Hart, Javits, Douglas, Shipley, Sexton, Doyle. Check: which Long (the record says only Senator Long). Check: Ervin adjourns to 10:30 a.m. (55); the May 22 session opens at 10:30 (57).'
+    tags: [name:ervin-sam-j-jr, name:keating-kenneth-b, name:bayh-birch, name:fong-hiram-l, name:long-edward-v, name:hart-philip-a, name:javits-jacob-k, name:douglas-paul-h, name:carl-shipley, name:john-j-sexton, name:vincent-a-doyle]
+    time_range:
+      - 1963-05-21T14:40Z
+      - 1963-05-21T17:00Z
+    time_zone: America/New_York
+    range_basis: record
+  - id: cal.1963-05-21.civil-rights-bill-2
+    when: May 21
+    date: '1963-05-21'
+    place: washington
+    thread: civil-rights-bill
+    also: [mississippi]
+    part_of: cal.1963-05-21.civil-rights-bill
+    c: 'Ervin: the Commission is neither desirable nor necessary, duplicating Justice; its Mississippi recommendation, to withhold federal funds, is unconstitutional, repudiated by the President, the Attorney General and Mansfield and, among papers, the *Washington Post* and the Raleigh *News & Observer*. Its 1961 education and voting proposals are unsound, the voting ones unconstitutional; its staff has grown from 38 to 73. Permanence would accept racial problems as lasting; they are to be solved locally. He would restrict its rules withholding accusers'' names. Justice, he says, already does the clearinghouse work the bills add.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 6–11. Ervin: 40 complaints from North Carolina since 1957, none prosecuted (8–9); "approximately $15,000" to private authors of two 1962 education reports, $90,000 to the Library of Congress (9); appropriations "just under $1 million" (8, 10). Ervin quotes Justice''s statements to House Appropriations for 1959 and 1962, and says the Assistant Attorney General has for a month given technical assistance in Alabama (10). The staff director lately saw a need for an agency to give advice toward "peaceful and permanent solutions" (10). Hannah v. Larche, 363 U.S. 420 (11). To check: the *Washington Post* and *News & Observer* editorials; Justice Department appropriations hearings, fiscal 1959 and 1962 (quoted at [[w.civil-rights-commission-hearings-1963]], 7, 10). Names: Ervin, Kennedy, Robert Kennedy, Mansfield, Marshall.'
+    tags: [name:ervin-sam-j-jr, name:kennedy-john-f, name:kennedy-robert-f, name:mansfield-mike, name:marshall-burke]
+  - id: cal.1963-05-21.civil-rights-bill-17
+    when: By May 21
+    date: '1963-05-21'
+    place: washington
+    thread: civil-rights-bill
+    c: The Commission's staff director, Bernhard, tells a House Judiciary subcommittee that another two-year extension without more power would not be merited, by Ervin's account.
+    n: '[[w.civil-rights-commission-hearings-1963]], 9. Names: Bernhard, Ervin. Check: the day (Ervin, May 21: "last week"). Check: the name (Ervin says only "its staff director"; Hart names Bernhard, 20).'
+    tags: [name:bernhard-berl-i, name:ervin-sam-j-jr]
+  - id: cal.1963-05-21.civil-rights-bill-3
+    when: May 21
+    date: '1963-05-21'
+    place: washington
+    thread: civil-rights-bill
+    also: [alabama-birmingham]
+    follows:
+      - cal.1963-05-21.civil-rights-bill-2
+    part_of: cal.1963-05-21.civil-rights-bill
+    c: 'Keating, for S. 1219: periodic renewal brings obstruction and harassment; Birmingham makes indefinite extension imperative, lest demonstrations turn to riots. The Commission spotlighted Birmingham, Oxford, Miss., and Albany, Ga. The Federal Government has moved most timidly on civil rights; he and Ervin, with others, back a public defender.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 11–13. S. 1219 is Saltonstall''s, joined by Beall, Case, Cooper, Fong, Javits, Kuchel, Pearson, Scott and Keating (11). Names: Keating, Ervin.'
+    tags: [name:keating-kenneth-b, name:ervin-sam-j-jr]
+  - id: cal.1963-05-21.civil-rights-bill-4
+    when: May 21
+    date: '1963-05-21'
+    place: washington
+    thread: civil-rights-bill
+    follows:
+      - cal.1963-05-21.civil-rights-bill-3
+    part_of: cal.1963-05-21.civil-rights-bill
+    c: 'Bayh supports the President''s proposed extension, the third, for as long as it takes: praises the commissioners, Hesburgh of Notre Dame among them, and the work on voting, housing, education, employment and justice.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 13–14. Names: Bayh, Hesburgh, Kennedy.'
+    tags: [name:bayh-birch, name:hesburgh-theodore-m, name:kennedy-john-f]
+  - id: cal.1963-05-21.civil-rights-bill-5
+    when: May 21
+    date: '1963-05-21'
+    place: washington
+    thread: civil-rights-bill
+    also: [voting-rights]
+    follows:
+      - cal.1963-05-21.civil-rights-bill-4
+    part_of: cal.1963-05-21.civil-rights-bill
+    c: 'Fong, cosponsor of both bills, prefers S. 1219: yearly appropriations keep Congress in control. The Commission''s 1958 voting hearings led to the 1960 Act, to Justice''s voting suits and to a voting-right bill he sponsors with Cooper and Dodd. The Commission, extended in 1959 and 1961, is to end Nov. 30, 1963.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 14–15. Names: Fong, Cooper, Dodd.'
+    tags: [name:fong-hiram-l, name:cooper-john-sherman, name:dodd-thomas-j]
+  - id: cal.1963-05-21.civil-rights-bill-6
+    when: May 21
+    date: '1963-05-21'
+    place: washington
+    thread: civil-rights-bill
+    follows:
+      - cal.1963-05-21.civil-rights-bill-5
+    part_of: cal.1963-05-21.civil-rights-bill
+    c: 'Long, for S. 1117: the 1957 and 1960 Acts ineffective even on voting; Congress to enact S. 1117 at once and then the other measures against discrimination, or there is real trouble. For a century the nation has closed its eyes to the Negro''s denial of equality; the Commission has "called the play exactly as it saw it."'
+    n: '[[w.civil-rights-commission-hearings-1963]], 15–16. Names: Long. Check: which Long (the record says only Senator Long; the second reader gives Russell B. Long).'
+    tags: [name:long-edward-v]
+  - id: cal.1963-05-21.civil-rights-bill-7
+    when: May 21
+    date: '1963-05-21'
+    place: washington
+    thread: civil-rights-bill
+    also: [mississippi, alabama-birmingham, press-and-broadcasting]
+    follows:
+      - cal.1963-05-21.civil-rights-bill-6
+    part_of: cal.1963-05-21.civil-rights-bill
+    c: 'Hart, for S. 1117 and its 30 sponsors: Birmingham shows what broken lines between the races do. The Mississippi recommendation is misread; federal money should not support segregation. He has asked department heads whether they may withhold funds; a clearinghouse would help them. The *Washington Star* of May 19 quoted a Negro mother at the Birmingham recorder''s court: "Anything worth having is worth fighting for." The bill follows the President''s message; under four years is impractical to administer. Reports on minority access to federal training, the armed forces and Hill-Burton are due later this year.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 16–19. The mother: "If I had done this 16 years ago maybe he wouldn''t have to do it today" (17). Hart urges the subcommittee to take up the other civil rights bills next (19). Hart names a report, due later this year, on minority access to NDEA, manpower and redevelopment training, one on the armed forces and one on Hill-Burton (18). To check: *Washington Star*, May 19, 1963 (quoted at [[w.civil-rights-commission-hearings-1963]], 17). Check: that those reports appeared (18). Names: Hart. Check: the count of sponsors (16: "30 of our colleagues joined me"; 19: the bill "numbers 30 of us").'
+    tags: [name:hart-philip-a]
+  - id: cal.1963-05-21.civil-rights-bill-8
+    when: May 21
+    date: '1963-05-21'
+    place: washington
+    thread: civil-rights-bill
+    follows:
+      - cal.1963-05-21.civil-rights-bill-7
+    part_of: cal.1963-05-21.civil-rights-bill
+    c: 'Hart asks to file a memorandum, printed here: the Commission, 72 staff and $950,000 for fiscal 1963, with Hannah chairman, Storey vice chairman, Griswold, Hesburgh, Rankin and Robinson, Bernhard staff director; 487 State committee members. Voting hearings in Alabama in 1958 and New Orleans in 1961; reports of 1959, 1961 and since, on District housing among others. It should be a clearinghouse and technical aid, extended four years.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 19–22. The 1961 reports: voting, housing, education, justice, employment and a preliminary study of Indians; in 1961 also an interim report on equal protection in higher education (20). Proposed: a clearinghouse library and materials; aid to State and local governments, industry, unions and federal agencies; conferences on public accommodations (21). Hearings on equal protection in New York, Chicago, Cleveland, Detroit, Atlanta, San Francisco, Los Angeles, Phoenix, Memphis, Newark and Indianapolis (20). The Commission has held yearly conferences of educators since 1959 (20). Complaints it referred have restored pension rights and benefits to Negroes (20–21). Its expiration date is Nov. 30, 1963 (19). Names: Hart, Hannah, Storey, Griswold, Hesburgh, Rankin, Robinson, Bernhard. Check: the memorandum''s day (Hart: "when I complete it", 19).'
+    tags: [name:hart-philip-a, name:hannah-john-a, name:storey-robert-g, name:griswold-erwin-n, name:hesburgh-theodore-m, name:rankin-robert-s, name:robinson-spottswood-w-iii, name:bernhard-berl-i]
+  - id: cal.1963-05-21.civil-rights-bill-9
+    when: May 21
+    date: '1963-05-21'
+    place: washington
+    thread: civil-rights-bill
+    also: [mississippi]
+    follows:
+      - cal.1963-05-21.civil-rights-bill-8
+    part_of: cal.1963-05-21.civil-rights-bill
+    c: 'Ervin to Hart: spending on tuberculosis, the blind, cancer, water, schools and libraries subverts no Constitution; cutting it off would take old-age aid from 70,440 Negroes and 44,935 whites; the federal courts are open. Hart: Washington may withhold, program by program, as HEW did Michigan''s; Title III would let the Attorney General act. Ervin: it makes a government of men. Keating: "explore" meant program by program, and editors misread it. Ervin would have him write the Commission''s next pronouncement.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 22–26. Ervin: aid to dependent children for 50,770 Negro and 11,842 white children, 77.7 percent of the children in Negro homes, about 79 percent of the funds to Negro children (22). Hart: the 14th and 5th Amendments forbid support of discrimination; HEW''s withholding in Michigan denied money to some 10,000 families (23). Ervin: a State ought to have notice and a hearing before it is cut off (24). Keating: the question is in court for whoever is aggrieved; Congress should close gaps in the Executive''s power (25). Hart: Congress must resolve the basic point (26). Ervin: "the senior Senator from Michigan" (22). Names: Ervin, Hart, Keating.'
+    tags: [name:ervin-sam-j-jr, name:hart-philip-a, name:keating-kenneth-b]
+  - id: cal.1963-05-21.civil-rights-bill-10
+    when: May 21
+    date: '1963-05-21'
+    place: washington
+    thread: civil-rights-bill
+    also: [alabama-birmingham]
+    follows:
+      - cal.1963-05-21.civil-rights-bill-9
+    part_of: cal.1963-05-21.civil-rights-bill
+    c: 'Javits, for S. 1219: Birmingham is the best testimony; the movement is turning into a massive revolt against the segregated South. Short of a breakdown of order, federal authorities say they cannot act; the Commission fills the gap. Its 1961 recommendations are in bills he sponsors; Birmingham hurts the United States in Africa, Asia and the Middle East, Communist propaganda exploiting the children''s arrests. The Commission is almost the only outlet for Negro grievances.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 26–28. 27 legislative recommendations of 1961 (27). Marshall has mediated at Birmingham (26). Javits: a term limit unwise; the Appropriations Committees review it yearly (27). Names: Javits, Marshall.'
+    tags: [name:javits-jacob-k, name:marshall-burke]
+  - id: cal.1963-05-21.civil-rights-bill-11
+    when: May 21
+    date: '1963-05-21'
+    place: washington
+    thread: civil-rights-bill
+    also: [mississippi]
+    follows:
+      - cal.1963-05-21.civil-rights-bill-10
+    part_of: cal.1963-05-21.civil-rights-bill
+    c: 'Ervin: the Commission hides accusers'' names and denies cross-examination. Javits: it judges no case. Bayh has the *Hannah v. Larche* appendix on other agencies'' procedure put in the record. Keating announces more civil rights hearings next month. Javits: the President must "explore" his authority over Mississippi, as he may withhold aircraft or highway funds. The Commission''s interim report goes into the record.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 28–31. Javits would apply full due process to a commission with a fair employment commission''s powers (28–29). Ervin: Keating "a most industrious member" of the subcommittee (29). Ervin''s reading of the Larche case: Douglas and Black dissent from a holding giving the Commission more investigatory power than Congress under Watkins (30). Javits''s precedents: aircraft for defense and a highway program where corruption was charged (31). Names: Ervin, Javits, Bayh, Keating.'
+    tags: [name:ervin-sam-j-jr, name:javits-jacob-k, name:bayh-birch, name:keating-kenneth-b]
+  - id: cal.1963-05-21.civil-rights-bill-12
+    when: May 21
+    date: '1963-05-21'
+    place: washington
+    thread: civil-rights-bill
+    also: [voting-rights, desegregation-schools]
+    follows:
+      - cal.1963-05-21.civil-rights-bill-11
+    part_of: cal.1963-05-21.civil-rights-bill
+    c: 'Douglas, for S. 1117 and better still permanence: North and West have problems too; after the 1877 Tilden-Hayes bargain federal action lapsed to 1954, and a commission then would have helped. He urges hearings on the other bills; the Attorney General should be let sue against denials of equal protection. His S. 1434 of 1961, with 17 colleagues, proposed HEW aid to desegregating school districts, $2.5 million a year. Bayh asks what it does that Justice cannot: it is a neutral finder of facts, Douglas says. Ervin: enough law exists.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 33–38. Douglas: S. 810 of 1959, and bills on the clearinghouse idea in 1958, 1959 and 1960 (35, 37). Ervin: Democrats have always felt the Electoral Commission "sort of stole the election" (36); his difference with Douglas is of method (37). Bayh asks what the Commission does that Justice cannot; Douglas: it is a neutral body of facts, a supplement to the legal process (37–38). Keating commends him (37). Names: Douglas, Ervin, Keating, Bayh.'
+    tags: [name:douglas-paul-h, name:ervin-sam-j-jr, name:keating-kenneth-b, name:bayh-birch]
+  - id: cal.1963-05-21.civil-rights-bill-13
+    when: May 21
+    date: '1963-05-21'
+    place: washington
+    thread: civil-rights-bill
+    also: [republican-party]
+    follows:
+      - cal.1963-05-21.civil-rights-bill-12
+    part_of: cal.1963-05-21.civil-rights-bill
+    c: 'Carl Shipley, Republican chairman in the District, for S. 1219, quoting the Republican platform: the Democrats'' four-year bill cannot be justified; the Commission has focused the nation''s conscience on the equality under the Constitution denied to Negroes.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 38–39. Names: Shipley.'
+    tags: [name:carl-shipley]
+  - id: cal.1963-05-21.civil-rights-bill-14
+    when: May 21
+    date: '1963-05-21'
+    place: washington
+    thread: civil-rights-bill
+    also: [open-housing, desegregation-public-places]
+    follows:
+      - cal.1963-05-21.civil-rights-bill-13
+    part_of: cal.1963-05-21.civil-rights-bill
+    c: 'Shipley: the courts and laws are not working for one American in ten. Ervin: the Commission duplicates Justice and Congress and shows concern for no other group; civil rights laws give Negroes special privileges; its District recommendation would strip realtors'' licenses over hidden motives; he will never support such a law. Shipley: the District is asking Louisville for the new ordinance a paper reported May 20; Congress must set a national policy. Shipley grants that it duplicates Justice, but calls it needed.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 39–47. Ervin: the hearings on District housing showed the Commission mainly devising how whites might be coerced or persuaded to live in mixed neighborhoods (41); "that is coercing the white people into selling to Negroes" (45); the Court in 1883 (47). Shipley: the District is 55 percent Negro (47); a District housing measure is being considered in the House (44); the Commission''s recommendation that the District Commissioners take a realtor''s license for discrimination had both parties'' support (45). Names: Shipley, Ervin.'
+    tags: [name:carl-shipley, name:ervin-sam-j-jr]
+  - id: cal.1963-05-21.civil-rights-bill-15
+    when: May 21
+    date: '1963-05-21'
+    place: washington
+    thread: civil-rights-bill
+    follows:
+      - cal.1963-05-21.civil-rights-bill-14
+    part_of: cal.1963-05-21.civil-rights-bill
+    c: 'Bayh: civil rights is no party matter, and four years is twice any earlier extension. Shipley: the President compromises, asking only a limited term and sending no broad bill, despite his campaign. Bayh: it matters abroad, where *Pravda* prints a police dog on Negroes; Shipley: the problem is domestic. Ervin: both bills are bad.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 47–53. Shipley backs S. 1117''s subpoena and pay provisions (the per diem from $50 to $75), faulting only its limited term (51–53). Bayh: the Democratic bill came Mar. 19, the Republican on Mar. 28, without seeking Democrats (48). Names: Bayh, Shipley, Kennedy, Ervin.'
+    tags: [name:bayh-birch, name:carl-shipley, name:kennedy-john-f, name:ervin-sam-j-jr]
+  - id: cal.1963-05-21.civil-rights-bill-16
+    when: May 21
+    date: '1963-05-21'
+    place: washington
+    thread: civil-rights-bill
+    follows:
+      - cal.1963-05-21.civil-rights-bill-15
+    part_of: cal.1963-05-21.civil-rights-bill
+    c: 'John J. Sexton, president of the District''s Young Democratic Club (800 members), urges S. 1117: a clearinghouse against ignorance and a subpoena reaching 50 miles, across a State line if need be; civil rights is a national, not a partisan, matter. Bayh: not a regional one. Sexton: its hearings and reports have been excellent, and four years would let it plan.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 53–55. Names: Sexton, Bayh, Ervin.'
+    tags: [name:john-j-sexton, name:bayh-birch, name:ervin-sam-j-jr]
   - id: cal.1963-05-22.africa
     when: May 22–25
     date: '1963-05-22'
@@ -6172,6 +6410,160 @@ entries:
     c: Kennedy at his news conference confirms new civil rights proposals are being weighed after the Southern demonstrations; Robert Kennedy begins legislative talks with Democratic Senators.
     n: '[[w.cq-weekly-report]], Nov. 1, 1963, 1878. Names: Kennedy, Robert Kennedy. Check: whether the talks are a single day.'
     tags: [name:kennedy-john-f, name:kennedy-robert-f]
+  - id: cal.1963-05-22.civil-rights-bill
+    when: May 22
+    date: '1963-05-22'
+    place: washington
+    thread: civil-rights-bill
+    c: The subcommittee again, Ervin, Bayh and Keating, 10:30 a.m. to 1:20 p.m. and from 3 to 4:05 p.m., hears Saltonstall, Williams, Pemberton and Speiser of the ACLU, Sachs and Cohen of Americans for Democratic Action, Button and Jones of the Unitarian Fellowship for Social Justice and Mrs. Schutt; prints a telegram from Mitchell. Recessed to 10:30 a.m., May 23.
+    n: '[[w.civil-rights-commission-hearings-1963]], 57, 101, 103, 116. The morning recessed at 1:20 p.m. to 3 p.m. (101); the afternoon ended at 4:05 p.m. (116). Names: Ervin, Bayh, Keating, Saltonstall, Williams, Pemberton, Speiser, Sachs, Cohen, Button, Jones, Schutt, Mitchell.'
+    tags: [name:ervin-sam-j-jr, name:bayh-birch, name:keating-kenneth-b, name:saltonstall-leverett, name:williams-harrison-a-jr, name:john-de-j-pemberton-jr, name:lawrence-speiser, name:richard-c-sachs, name:david-cohen, name:dale-l-button, name:robert-e-jones, name:mrs-wallis-schutt, name:mitchell-clarence-jr]
+    time_range:
+      - 1963-05-22T14:30Z
+      - 1963-05-22T20:05Z
+    time_zone: America/New_York
+    range_basis: record
+  - id: cal.1963-05-22.civil-rights-bill-2
+    when: May 22
+    date: '1963-05-22'
+    place: washington
+    thread: civil-rights-bill
+    part_of: cal.1963-05-22.civil-rights-bill
+    c: 'Saltonstall, for S. 1219: permanence ends the delays and helps keep staff; Congress keeps the purse. As governor of Massachusetts he named a commission after Irish and Jewish youths rioted in Boston, in 1943 by his recollection. Ervin: he foretold the Commission would be saddled on taxpayers forever and finds all but perhaps two of its recommendations unwise, among them federal review of lending, which Storey and Rankin did not join. Keating backs permanence.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 57–61. About half the States have human relations commissions (57). Saltonstall: he has supported voting legislation but not all the Commission''s proposals (61). The two Ervin excepts: relocating those displaced by urban renewal, and a constitutional amendment (60). Names: Saltonstall, Ervin, Storey, Rankin, Keating.'
+    tags: [name:saltonstall-leverett, name:ervin-sam-j-jr, name:storey-robert-g, name:rankin-robert-s, name:keating-kenneth-b]
+  - id: cal.1963-05-22.civil-rights-bill-3
+    when: May 22
+    date: '1963-05-22'
+    place: washington
+    thread: civil-rights-bill
+    also: [states-and-cities, open-housing, desegregation-schools]
+    follows:
+      - cal.1963-05-22.civil-rights-bill-2
+    part_of: cal.1963-05-22.civil-rights-bill
+    c: 'Williams, for S. 1117: New Jersey apprenticeships near closed to Negroes (under 10 of some 4,000), schools and slum housing. The Commission''s Newark hearing, then the State advisory committee''s at Camden, N.J., and Trenton, the findings probably next month, showed problems unknown. He asks field offices. Bayh tells of Indiana''s commission; Ervin of "fallout" excuses in Chicago. Williams: violence too lately in New Jersey, at Princeton. Williams: the Commission has worked in a "mature, legal, impartial, nonpartisan" way.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 61–65. Husid, chairman of the New Jersey Advisory Committee: "We suddenly found a whole vista of civil rights problems in New Jersey" (63). Trenton: 25 percent of the population in substandard housing; nonwhite children drop out of school at twice the rate of white (62). Williams names Orange, Englewood, Camden and Newark, and his own neighborhood in Westfield, N.J. (62, 64). Bayh: Indiana has set up its commission in the last four years (65). Names: Williams, Bayh, Ervin, Husid. Check: the days of the Newark, Camden and Trenton hearings (Williams: Newark "recently"). Check: the Princeton violence.'
+    tags: [name:williams-harrison-a-jr, name:bayh-birch, name:ervin-sam-j-jr, name:j-stanley-husid]
+  - id: cal.1963-05-22.civil-rights-bill-4
+    when: May 22
+    date: '1963-05-22'
+    place: washington
+    thread: civil-rights-bill
+    follows:
+      - cal.1963-05-22.civil-rights-bill-3
+    part_of: cal.1963-05-22.civil-rights-bill
+    c: 'John de J. Pemberton Jr., executive director of the American Civil Liberties Union since 1962 and once on Minnesota''s advisory committee, with Lawrence Speiser: make the Commission permanent, race relations being the foremost domestic problem. He praises its 1960 report on public higher education, its five-volume 1961 report, its 1962 report on school segregation and its State committees. Two or four more years "will not do the whole job"; the ACLU also backs the clearinghouse duty. The Commission is no "publicity hound."'
+    n: '[[w.civil-rights-commission-hearings-1963]], 65–68. Pemberton practiced law in Rochester, Minn., for 11 years until 1962, and taught law at Duke before (65). Printed with his statement (65–66). Names: Pemberton, Speiser. Check: the higher-education report''s year (Pemberton, 66: 1960; Hart''s memorandum, 20: an interim report of 1961).'
+    tags: [name:john-de-j-pemberton-jr, name:lawrence-speiser]
+  - id: cal.1963-05-22.civil-rights-bill-5
+    when: May 22
+    date: '1963-05-22'
+    place: washington
+    thread: civil-rights-bill
+    also: [mississippi, press-and-broadcasting]
+    follows:
+      - cal.1963-05-22.civil-rights-bill-4
+    part_of: cal.1963-05-22.civil-rights-bill
+    c: 'Ervin presses Pemberton: the Commission would cut Mississippi''s aid wholesale, though the President, a Lawrence, Kans., *Daily Journal* editorial quotes him, holds "I don''t have the power to cut off aid in a general way as proposed by the Civil Rights Commission." Pemberton: it asked only that Congress consider and the President explore, and the *New York Times* missed its meaning; he would not see anyone punished without due process. Keating: the report is misread, and liberal journals have swallowed it. Ervin calls the *Chicago Tribune* one of "the very right wing newspapers."'
+    n: '[[w.civil-rights-commission-hearings-1963]], 68–75. Ervin reads the report''s passage on the $400 million moon rocket test center in Pearl River and Hancock Counties and the Jackson airport grant (69–70). The editorial: the President "flatly rejected a proposal" and said such a power in one State might lead to its use in others (73). Pemberton gives the FAA airport grant as $2.5 million (69); the report prints $2,180,000 (33). Keating: Griswold is to testify next day (73). To check: Lawrence *Daily Journal* editorial (quoted at [[w.civil-rights-commission-hearings-1963]], 73). Check: the airport grant: Pemberton $2.5 million (69), the Commission''s report $2,180,000 (33). Names: Ervin, Pemberton, Kennedy, Keating.'
+    tags: [name:ervin-sam-j-jr, name:john-de-j-pemberton-jr, name:kennedy-john-f, name:keating-kenneth-b]
+  - id: cal.1963-05-22.civil-rights-bill-6
+    when: May 22
+    date: '1963-05-22'
+    place: washington
+    thread: civil-rights-bill
+    also: [open-housing]
+    follows:
+      - cal.1963-05-22.civil-rights-bill-5
+    part_of: cal.1963-05-22.civil-rights-bill
+    c: 'Ervin, himself a bank director, reading Dean Storey''s dissent in the 1961 housing volume, calls federal enforcement against discrimination by all supervised lenders intolerable; Pemberton: deposit insurance warrants it. Ervin cites Negro enterprise in Durham, N.C., its insurance company and a bank that has lately opened a Charlotte branch. Bayh: the body makes no law; Pemberton would let it end once rights are secure, and will answer later on subpoena powers. Pemberton: spot checks, as with tax returns, would enforce it.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 76–84. Ervin: the Commission''s recommendations cost about a million a year and were all made before by others (84). Pemberton: "if I were a banker in Durham" (83). Pemberton names Spaulding and Wheeler; Ervin counts the housing recommendation as that of four of the six commissioners (83). Ervin quotes Spaulding on the man who must climb to the spring (83). Speiser: the Senate has passed unconstitutional laws without anyone proposing to abolish it (84). Names: Ervin, Storey, Pemberton, Bayh, Spaulding, Wheeler. Check: who (Spaulding and Wheeler are named by surname only).'
+    tags: [name:ervin-sam-j-jr, name:storey-robert-g, name:john-de-j-pemberton-jr, name:bayh-birch, name:mr-spaulding, name:mr-wheeler]
+  - id: cal.1963-05-22.civil-rights-bill-7
+    when: May 22
+    date: '1963-05-22'
+    place: washington
+    thread: civil-rights-bill
+    also: [civil-rights-the-executive]
+    follows:
+      - cal.1963-05-22.civil-rights-bill-6
+    part_of: cal.1963-05-22.civil-rights-bill
+    c: 'Counsel Creech and Waters ask what the Commission does that Justice''s Civil Rights Division cannot. Speiser: public hearings and independent recommendations; the Division''s $768,000, up from $148,000 in 1957, is paltry. Creech cites White, the former deputy attorney general, on the Division''s fact-gathering; Speiser: much of it on paper. Pemberton will not take a view on subpoena powers.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 84–91. Speiser: Professor Allen''s committee on representation for poor defendants in federal criminal cases ran on little money and staff (85). Creech: many Commission reports are contracted out (87); Pemberton: they are edited by the staff (90). Speiser: northern and western school districts want plans (89). Pemberton: favors permanence but takes no view on S. 1219''s rulemaking clause (91). Names: Creech, Waters, Speiser, White, Pemberton. Check: the first name (the record says "Mr. White" and "the former Deputy Attorney General", 85).'
+    tags: [name:william-a-creech, name:bernard-waters, name:lawrence-speiser, name:white-byron-r, name:john-de-j-pemberton-jr]
+  - id: cal.1963-05-22.civil-rights-bill-8
+    when: May 22
+    date: '1963-05-22'
+    place: washington
+    thread: civil-rights-bill
+    also: [alabama-birmingham, cities-and-housing]
+    follows:
+      - cal.1963-05-22.civil-rights-bill-7
+    part_of: cal.1963-05-22.civil-rights-bill
+    c: 'Richard C. Sachs of Americans for Democratic Action, chairman of New York''s advisory committee, with David Cohen: make the Commission permanent and pass S. 1117, after police dogs, fire hoses and cattle prods in Birmingham; New York''s urban renewal and the demonstrations at Englewood, N.J., show northern discrimination. Ervin: he would have let Birmingham parade, but mass demonstration is coercive; Sachs: the violence came from officials. The Commission''s work led to the 1960 Act and the housing order; most New York local governments lack a policy of nondiscrimination in relocation.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 91–95. Cohen is the ADA''s legislative representative (91). Ervin: "please leave a little path" to city hall (95). Names: Sachs, Cohen, Ervin.'
+    tags: [name:richard-c-sachs, name:david-cohen, name:ervin-sam-j-jr]
+  - id: cal.1963-05-22.civil-rights-bill-9
+    when: May 22
+    date: '1963-05-22'
+    place: washington
+    thread: civil-rights-bill
+    also: [alabama-birmingham]
+    follows:
+      - cal.1963-05-22.civil-rights-bill-8
+    part_of: cal.1963-05-22.civil-rights-bill
+    c: 'Sachs sees no duplication with Justice; Creech says the Alabama advisory committee''s chairman, he believes, asked King not to demonstrate in Birmingham and was ignored. Cohen: Birmingham and Greenwood, Miss., show the need for Title III. Ervin: it would be the worst thing for American law; the statutes suffice. Cohen: school integration has not begun. Sachs would take S. 1117 over S. 1219 for its subpoena provisions; Ervin attacks the Commission''s withholding of accusers'' names.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 95–101. Ervin: statutes since 1870 reach any official who denies rights (98). Cohen: the Attorney General could enforce on complaint or his own initiative (99); Brown of 1954 and 1955 not carried out (100). Sachs: his committee has consulted the State civil rights bureau, not Justice (100). Ervin: Black and Douglas in Hannah v. Larche held the Commission''s procedures unconstitutional (101). Names: Sachs, Creech, King, Cohen, Ervin, Waters, Black, Douglas.'
+    tags: [name:richard-c-sachs, name:william-a-creech, name:david-cohen, name:ervin-sam-j-jr, name:king-martin-luther-jr, name:bernard-waters, name:black-hugo-l, name:douglas-william-o]
+  - id: cal.1963-05-22.civil-rights-bill-10
+    when: May 22
+    date: '1963-05-22'
+    time: 1963-05-22T19:00Z
+    place: washington
+    thread: civil-rights-bill
+    follows:
+      - cal.1963-05-22.civil-rights-bill-9
+    part_of: cal.1963-05-22.civil-rights-bill
+    c: 'At 3 p.m. Dale L. Button, for the Unitarian Fellowship for Social Justice, with Robert E. Jones, its executive director: a permanent Commission, which admits no failure any more than a standing Justice Department does, and would help the nation''s image abroad. Unitarians and Universalists back civil rights legislation in every respect; nor does a Defense Department admit that war is inevitable.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 101–103. Names: Button, Jones.'
+    tags: [name:dale-l-button, name:robert-e-jones]
+    time_zone: America/New_York
+  - id: cal.1963-05-22.civil-rights-bill-11
+    when: May 22
+    date: '1963-05-22'
+    place: washington
+    thread: civil-rights-bill
+    also: [civil-rights-organizations]
+    follows:
+      - cal.1963-05-22.civil-rights-bill-10
+    part_of: cal.1963-05-22.civil-rights-bill
+    c: 'Clarence Mitchell, the NAACP''s Washington director, by telegram to Ervin: support for continuing the Commission, S. 1219 the most desirable bill with S. 1117''s added functions and rules written into it; the NAACP asks to be heard on the other civil rights bills, not this day.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 103. Telegram, Washington, May 22, 1963, printed at the afternoon sitting (103). Names: Mitchell, Ervin.'
+    tags: [name:mitchell-clarence-jr, name:ervin-sam-j-jr]
+  - id: cal.1963-05-22.civil-rights-bill-12
+    when: May 22
+    date: '1963-05-22'
+    place: washington
+    thread: civil-rights-bill
+    also: [mississippi]
+    follows:
+      - cal.1963-05-22.civil-rights-bill-11
+    part_of: cal.1963-05-22.civil-rights-bill
+    c: 'Mrs. Wallis Schutt of Jackson, chairman of Mississippi''s advisory committee: extend the Commission four years. Her committee meets nearly monthly, hears all sides and reports; Negroes have no other place to turn. It recommended a Commission hearing in Jackson. She reads the May 15 statement of the city''s Negro ministers. White Mississippians are learning the truth. The committee invites officials to answer. The ministers speak for at least 95 percent of Mississippi''s Negroes, she says.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 103–107. Her committee was formed in December 1959 (103). Its last report was published by the Commission in January 1963 (104). "Recommendation No. 2" of that report quoted (106). Names: Schutt.'
+    tags: [name:mrs-wallis-schutt]
+  - id: cal.1963-05-22.civil-rights-bill-13
+    when: May 22
+    date: '1963-05-22'
+    place: washington
+    thread: civil-rights-bill
+    also: [mississippi]
+    follows:
+      - cal.1963-05-22.civil-rights-bill-12
+    part_of: cal.1963-05-22.civil-rights-bill
+    c: 'Ervin: Mississippi is defamed, as by a witness, Courts, whose account of killings he found false; only 100 complaints from 915,743 Negroes. Schutt, over 20 years in the State, with five children and three grandchildren: many are true, and people fear reprisals. Ervin: the cutoff would reach blind aid, $1,443,000; Schutt calls that recommendation perhaps unwise but born of frustration. To Creech and Waters she says the interim report rests on affidavits and open meetings, without oaths or subpoenas; she backs four years, not yet permanence. Schutt cannot say whether a committee advising the Attorney General would do as well.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 107–116. Ervin''s account: a merchant in Mississippi, "reverend" in the North, claimed he had been run out leaving a $12,000 business; the two killings he named were an accident and a suicide, Ervin says (107–108). Ervin: the cutoff would take over $5 million a year from the State''s schools (111). Ervin: on the old-age rolls 44,935 white, 70,445 colored, 237 others (108–109; on May 21 he gave 70,440 Negroes, 22). Schutt: the Justice Department has brought some prosecutions from her committee''s information (115). Names: Ervin, Courts, Schutt, Creech, Waters. Check: who (the witness Courts).'
+    tags: [name:ervin-sam-j-jr, name:mr-courts, name:mrs-wallis-schutt, name:william-a-creech, name:bernard-waters]
   - id: cal.1963-05-23.alabama-birmingham
     when: May 23
     date: '1963-05-23'
@@ -6373,6 +6765,292 @@ entries:
       - 1963-05-23T10:00Z
     time_band: afternoon
     time_zone: Asia/Shanghai
+  - id: cal.1963-05-23.civil-rights-bill
+    when: May 23
+    date: '1963-05-23'
+    place: washington
+    thread: civil-rights-bill
+    c: The Senate Judiciary's Constitutional Rights Subcommittee, Ervin presiding, Bayh and Keating present, hears more on S. 1117 and S. 1219, 10:30 a.m. to 12:25 p.m. O'Donnell, of Boston, telegraphs asking it to stop a hearing of the Massachusetts Advisory Committee; it has no authority, Ervin says, and asks the Commission to reply. Sparkman testifies, then Bernhard, with Griswold. Ervin reschedules Washington witnesses and recesses to 3 p.m.
+    n: '[[w.civil-rights-commission-hearings-1963]], 117, 163 (room 2228, New Senate Office Building, 10:30 a.m.; Creech, chief counsel, and Waters, minority counsel; recess at 12:25 p.m.). Check: the recess time, as Ervin earlier puts it at "about a quarter to 1" (148). To check: O''Donnell to Ervin, telegram (cited by [[w.civil-rights-commission-hearings-1963]], 117). Names: Ervin, Bayh, Keating, O''Donnell, Sparkman, Bernhard, Griswold, Creech, Waters.'
+    src:
+      c: d11bb12c
+      rows:
+        - 'w.civil-rights-commission-hearings-1963 117, 163: ?'
+        - 'via x.1963-05-23.odonnell-telegram-massachusetts-advisory-committee: all'
+    tags: [name:ervin-sam-j-jr, name:bayh-birch, name:keating-kenneth-b, name:lawrence-f-odonnell, name:sparkman-john, name:bernhard-berl-i, name:griswold-erwin-n, name:william-a-creech, name:bernard-waters]
+    time_range:
+      - 1963-05-23T14:30Z
+      - 1963-05-23T16:25Z
+    time_zone: America/New_York
+  - id: cal.1963-05-23.civil-rights-bill-2
+    when: May 23
+    date: '1963-05-23'
+    place: washington
+    thread: civil-rights-bill
+    part_of: cal.1963-05-23.civil-rights-bill
+    c: 'Sparkman against both bills: the Commission one-sided since its 1959 report, which its own member Battle attacked; its Apr. 16 call to cut Mississippi''s federal aid "absolutely absurd", as he said publicly then, Negroes likely to suffer most; it repeats the Civil Rights Division at nearly $1 million a year; it should expire. Extended twice since 1957, and now asked for four years or for good. Sparkman: its April report would cure a disease by killing the patient and should affront "the conscience of the Nation."'
+    n: '[[w.civil-rights-commission-hearings-1963]], 117–20 (the budgets, 119: the Commission $777,000 in fiscal 1959, $850,000 in 1960, $888,000 in 1961, $950,000 in 1962; the Division $148,000 in fiscal 1958, $517,000 in 1960, $689,000 in 1961, $768,000 in 1962, with $487,850 and $40,130, a pay increase, footnoted to 1959). Ervin recalls a witness of May 22 who would extend the Commission forever (119). See [[cal.1963-04-16.civil-rights-the-executive]]. Names: Sparkman, Battle, Ervin.'
+    tags: [name:sparkman-john, name:battle-john-s, name:ervin-sam-j-jr]
+  - id: cal.1963-05-23.civil-rights-bill-3
+    when: May 23
+    date: '1963-05-23'
+    place: washington
+    thread: civil-rights-bill
+    follows:
+      - cal.1963-05-23.civil-rights-bill-2
+    part_of: cal.1963-05-23.civil-rights-bill
+    c: 'Ervin, quoting the *Chicago Tribune*, the *New York Times* and the *Washington Post*, has Sparkman agree that only Congress may set the terms of federal grants, that a President cutting them would usurp its power, and that 18 U.S.C. 241 and 242 and 42 U.S.C. 1983 and 1985 already suffice to protect constitutional rights. Sparkman: the Civil Rights Division has also worked to reopen talk between the races.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 120–23. Ervin on 241 and 242: "sufficient criminal punishment can be visited upon any State or local official" (122). Names: Ervin, Sparkman.'
+    tags: [name:ervin-sam-j-jr, name:sparkman-john]
+  - id: cal.1963-05-23.civil-rights-bill-4
+    when: May 23
+    date: '1963-05-23'
+    place: washington
+    thread: civil-rights-bill
+    also: [court]
+    follows:
+      - cal.1963-05-23.civil-rights-bill-3
+    part_of: cal.1963-05-23.civil-rights-bill
+    c: 'Ervin and Sparkman reject the Commission''s proposals to try State and local officers in federal court for unnecessary force and to make cities and counties liable for officers'' wrongs: the innocent would pay, as under the antilynching bills they fought in the House. Sparkman: a young policeman, a Negro he believes, was lately shot dead in Washington by a man arrested on a bus, having used too little force. Sparkman: officers are bonded. Ervin: the Commission''s proposals echo groups that would legislate abundance at others'' rights.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 123–25. Ervin asks too why the like liability is not put on the national government (125). Check: the day of the Washington shooting ("within the last month or so", 123). Names: Ervin, Sparkman.'
+    tags: [name:ervin-sam-j-jr, name:sparkman-john]
+  - id: cal.1963-05-23.civil-rights-bill-5
+    when: May 23
+    date: '1963-05-23'
+    place: washington
+    thread: civil-rights-bill
+    also: [mississippi]
+    follows:
+      - cal.1963-05-23.civil-rights-bill-4
+    part_of: cal.1963-05-23.civil-rights-bill
+    c: 'Keating, to Sparkman: the Commission finds facts without enforcing, duplicating nothing; its report only asks the President to explore withholding funds where Mississippi defies the Constitution, and courts could review him. Sparkman: it says "withhold funds"; the President has said he has no such power and none should have it. Sparkman says Indiana once lost Social Security funds under Congress''s terms.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 125–30. Keating: "not intended to say that if a library in Mississippi is segregated" hospital funds stop (128). Ervin, with a story of a preacher, asks where the report says otherwise (128). See [[cal.1963-04-19.mississippi]]. Names: Keating, Sparkman, Ervin.'
+    tags: [name:keating-kenneth-b, name:sparkman-john, name:ervin-sam-j-jr]
+  - id: cal.1963-05-23.civil-rights-bill-6
+    when: May 23
+    date: '1963-05-23'
+    place: washington
+    thread: civil-rights-bill
+    follows:
+      - cal.1963-05-23.civil-rights-bill-5
+    part_of: cal.1963-05-23.civil-rights-bill
+    c: 'Bayh: the Commission neither judges nor legislates; it has found discrimination in the South, his own State and elsewhere; he favors it, and agreement with its advice is no test. Sparkman: set up for two years in 1957. Keating: calm investigation needed more now than then; eminent members, often unanimous; extend it. Congress has the final say on its recommendations, Bayh says.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 130–32. Sparkman leaves for other committees (130, 132). Names: Bayh, Sparkman, Keating.'
+    tags: [name:bayh-birch, name:sparkman-john, name:keating-kenneth-b]
+  - id: cal.1963-05-23.civil-rights-bill-7
+    when: May 23
+    date: '1963-05-23'
+    place: washington
+    thread: civil-rights-bill
+    follows:
+      - cal.1963-05-23.civil-rights-bill-6
+    part_of: cal.1963-05-23.civil-rights-bill
+    c: 'Bernhard, the Commission''s staff director, for S. 1117 (Hart''s): the facts warrant federal action now; make the Commission a clearinghouse giving advice and aid, for at least four years, as short terms hinder hiring. It holds yearly education conferences and has 51 advisory committees; reports are in preparation on the armed forces, Hill-Burton hospitals, the Spanish-speaking and Mississippi. Richmond, Va., and Kentucky''s Governor have lately acted on equal employment and fair practices. The Commission will file a memorandum on S. 1117''s changes of procedure. Bayh leaves.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 132–35 (S. 1219, Saltonstall''s, would make it permanent; the Montgomery hearings of 1958 and New Orleans hearings of 1961; a memorandum on changes of procedure to follow). He quotes the President''s message of Feb. 28 (133). See [[cal.1963-02-28.voting-rights]]. Check: that the memorandum was filed (135). Names: Bernhard, Bayh, Hart.'
+    tags: [name:bernhard-berl-i, name:bayh-birch, name:hart-philip-a]
+  - id: cal.1963-05-23.civil-rights-bill-8
+    when: May 23
+    date: '1963-05-23'
+    place: washington
+    thread: civil-rights-bill
+    also: [mississippi]
+    follows:
+      - cal.1963-05-23.civil-rights-bill-7
+    part_of: cal.1963-05-23.civil-rights-bill
+    c: 'Griswold, of the Commission, would extend it at least four years, or for good: four of its staff have no job assured after October. Its Mississippi report, agreed tentatively, then circulated for wording, was misread: the President has since done in Alabama what the first two recommendations asked; "consider" and "explore" meant weighing each use of money, as for Jackson''s airport with separate rest rooms and restaurants, never cutting school lunches or aid to the blind. A flat cutoff would be unwise. Keating, told Ervin would rather he had written it, agrees with Griswold and leaves for the floor.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 135–38. Griswold: "I did not foresee the way in which it was misunderstood" (137). See [[cal.1963-04-16.civil-rights-the-executive]]. Names: Griswold, Keating, Ervin.'
+    tags: [name:griswold-erwin-n, name:keating-kenneth-b, name:ervin-sam-j-jr]
+  - id: cal.1963-05-23.civil-rights-bill-9
+    when: May 23
+    date: '1963-05-23'
+    place: washington
+    thread: civil-rights-bill
+    also: [mississippi]
+    follows:
+      - cal.1963-05-23.civil-rights-bill-8
+    part_of: cal.1963-05-23.civil-rights-bill
+    c: 'Ervin, having read the report at least 25 times, says it means cutting off all Mississippi''s federal grants, even the moon rocket test site at Pearl River. Griswold: it could be clearer; where other sites serve as well, Mississippi''s noncompliance, in hiring, housing and schools, should count against it; the same goes for any State so situated. Ervin would as soon be misquoted as misconstrued.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 137–41 (the $400 million test facility in Hancock County; Mississippi''s $270 million paid and $650 million received in 1962, 139). Ervin: nondiscrimination rules under David L. Lawrence''s housing and the Vice President''s employment committees would govern the site (140). Names: Ervin, Griswold.'
+    tags: [name:ervin-sam-j-jr, name:griswold-erwin-n]
+  - id: cal.1963-05-23.civil-rights-bill-10
+    when: May 23
+    date: '1963-05-23'
+    place: washington
+    thread: civil-rights-bill
+    also: [open-housing]
+    follows:
+      - cal.1963-05-23.civil-rights-bill-9
+    part_of: cal.1963-05-23.civil-rights-bill
+    c: 'Ervin asks if a white preference for white neighbors is evil; Griswold: preferring breaks no law, enforcing it by public authority breaks the 14th Amendment. In the District the Commission would bar discrimination by brokers and in larger rentals, not by an owner selling his own house; Ervin says that curbs property and association; Griswold: a warranted curb, as in many States. Congress, he says, acts as the District''s legislature.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 141–43 (the 14th, and for the District the 5th Amendment; 143). Names: Ervin, Griswold.'
+    tags: [name:ervin-sam-j-jr, name:griswold-erwin-n]
+  - id: cal.1963-05-23.civil-rights-bill-11
+    when: May 23
+    date: '1963-05-23'
+    place: washington
+    thread: civil-rights-bill
+    also: [desegregation-schools]
+    follows:
+      - cal.1963-05-23.civil-rights-bill-10
+    part_of: cal.1963-05-23.civil-rights-bill
+    c: 'Ervin: Brown forbids exclusion by race, not integration, as Parker held in Briggs v. Elliott; he puts Gong Lum, Brown and Briggs in the appendix and reads Kilpatrick: lawful segregation turned unlawful by one o''clock on May 17, 1954; Griswold: "and has been since." Griswold agrees on admiring Parker. Bernhard: in Mississippi, Alabama and South Carolina not one Negro child may attend a school not a Negro one; the 1961 report asked Congress to have school boards plan within six months and desegregate. Ervin reads the report as asking to compel complete desegregation as soon as possible; Bernhard: "Accurate."'
+    n: '[[w.civil-rights-commission-hearings-1963]], 143–45, 147–48 (Ervin''s readings of the second Brown case and Parker''s opinions, 98 F. Supp. 529 and 132 F. Supp. 776; Kilpatrick, editor of the Richmond *News Leader*, 144). Ervin: Parker''s rejection for the Court was a tragedy (144). To check: Briggs v. Elliott, 132 F. Supp. 776 (quoted at [[w.civil-rights-commission-hearings-1963]], 147). Names: Ervin, Griswold, Parker, Bernhard, Kilpatrick.'
+    src:
+      c: 8c069ac6
+      rows:
+        - 'w.civil-rights-commission-hearings-1963 143–45, 147–48: ?'
+        - 'via x.1955.parker-opinion-briggs-v-elliott-132-f-supp-776: all'
+    tags: [name:ervin-sam-j-jr, name:griswold-erwin-n, name:john-j-parker, name:bernhard-berl-i, ok:name-untagged, name:james-j-kilpatrick]
+  - id: cal.1963-05-23.civil-rights-bill-12
+    when: May 23
+    date: '1963-05-23'
+    place: washington
+    thread: civil-rights-bill
+    also: [court, desegregation-schools]
+    follows:
+      - cal.1963-05-23.civil-rights-bill-11
+    part_of: cal.1963-05-23.civil-rights-bill
+    c: 'Ervin: separate-but-equal began in Massachusetts in 1849 and at least 70 decisions upheld school segregation for 86 years; the Court lately let a New York man reopen a murder conviction after 20 years, so no State rule binds. Griswold: the Court may overrule itself; Brown surprised few informed; no one should be convicted on a forced confession; with Appomattox nearly a century past, talk of patience is hardly helpful.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 145–47. Ervin: "while Appomattox is over, and so is the Civil War, unfortunately reconstruction is not" (147). See [[cal.1963-03-18.court]]. Check: the case (the page names none). Names: Ervin, Griswold.'
+    tags: [name:ervin-sam-j-jr, name:griswold-erwin-n]
+  - id: cal.1963-05-23.civil-rights-bill-13
+    when: May 23
+    date: '1963-05-23'
+    place: washington
+    thread: civil-rights-bill
+    also: [court]
+    follows:
+      - cal.1963-05-23.civil-rights-bill-12
+    part_of: cal.1963-05-23.civil-rights-bill
+    c: 'Ervin objects to the 1961 report''s proposal that the Attorney General sue to stop racial exclusion from juries, 18 U.S.C. 243 already punishing it; such laws would let Justice take over local government. Griswold: a civil remedy is lacking; officials who keep the Constitution need fear no federal hand, as Mississippi, Alabama and Arkansas show. Ervin: men catch "Potomac fever" once elected to Congress.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 148–50 (Griswold, a town meeting member of Belmont, Mass., 149). Names: Ervin, Griswold.'
+    tags: [name:ervin-sam-j-jr, name:griswold-erwin-n]
+  - id: cal.1963-05-23.civil-rights-bill-14
+    when: May 23
+    date: '1963-05-23'
+    place: washington
+    thread: civil-rights-bill
+    also: [open-housing]
+    follows:
+      - cal.1963-05-23.civil-rights-bill-13
+    part_of: cal.1963-05-23.civil-rights-bill
+    c: 'Ervin against barring racial discrimination in loans by federally supervised lenders: Washington would rule every loan. Griswold: federal benefits bring the Constitution; the President went nearly so far and may yet. Griswold: the Comptroller of the Currency or the Housing and Home Finance Agency would find the facts, the courts reviewing. Bernhard: the Mortgage Bankers Association''s president wrote the President, for its board, to widen the housing order to all mortgage lending by federally chartered and insured lenders; Ervin: "foolish people" are in every occupation. Griswold leaves; Ervin wishes him luck.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 150–54 (recommendations 2 and 3, on the report''s pages 150–51; the letter read by Bernhard, 154). Griswold: the Civil Rights Commission might be given the findings (152). To check: the letter of the Mortgage Bankers Association to the President (quoted at [[w.civil-rights-commission-hearings-1963]], 154). See [[cal.1962-11-20.civil-rights-the-executive]]. Names: Ervin, Griswold, Bernhard, Kennedy.'
+    src:
+      c: f4aba1f4
+      rows:
+        - 'w.civil-rights-commission-hearings-1963 150–54: ?'
+        - 'via x.undated.mortgage-bankers-association-president-to-kennedy-housing-order: all'
+    tags: [name:ervin-sam-j-jr, name:griswold-erwin-n, name:bernhard-berl-i, name:kennedy-john-f]
+  - id: cal.1963-05-23.civil-rights-bill-15
+    when: May 23
+    date: '1963-05-23'
+    place: washington
+    thread: civil-rights-bill
+    also: [mississippi]
+    follows:
+      - cal.1963-05-23.civil-rights-bill-14
+    part_of: cal.1963-05-23.civil-rights-bill
+    c: 'Ervin: the report rests on ex parte affidavits. Bernhard: 18 lawyers, over 265 man-days in Mississippi since Jan. 1, 1962; charges against a State advisory committee member and wife, jailed after their home was defiled, were dropped with prejudice. He took the report to the President, who wrote Hannah it would be reviewed promptly. Ervin puts editorials and a column in the record; Bernhard says the President would extend no federal money that permits discrimination.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 154–63 (the editorials, 156–63). Bernhard''s words for the President: "no Federal funds should be expended" unless all have equal access (156). Ervin means to ask about David Lawrence''s "reread the Constitution" (163). Names: Ervin, Bernhard, Kennedy, Hannah, Lawrence.'
+    tags: [name:ervin-sam-j-jr, name:bernhard-berl-i, name:kennedy-john-f, name:hannah-john-a, name:lawrence-david]
+  - id: cal.1963-05-23.civil-rights-bill-16
+    when: May 23
+    date: '1963-05-23'
+    place: washington
+    thread: civil-rights-bill
+    follows:
+      - cal.1963-05-23.civil-rights-bill
+    c: 'The subcommittee again at 3 p.m., Ervin presiding: Father Maher of St. Louis University, of the Missouri Advisory Committee, and Secrest, of South Carolina''s, testify for extension. It adjourns at 4:20 p.m. to June 5.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 163, 180 (Creech and Waters question; adjourned to 10:30 a.m., June 5). Names: Ervin, Maher, Secrest, Creech, Waters.'
+    tags: [name:ervin-sam-j-jr, name:trafford-p-maher, name:a-m-secrest, name:william-a-creech, name:bernard-waters]
+    time_range:
+      - 1963-05-23T19:00Z
+      - 1963-05-23T20:20Z
+    time_zone: America/New_York
+  - id: cal.1963-05-23.civil-rights-bill-17
+    when: May 23
+    date: '1963-05-23'
+    place: washington
+    thread: civil-rights-bill
+    part_of: cal.1963-05-23.civil-rights-bill-16
+    c: 'Maher: twenty million Negroes and other minorities clamor for rights while halfway measures and fear confuse the majority; the Commission, with S. 1117''s added duties, is the federal means, as, he quotes Charles Malik, "the quality of decision is largely absent"; without adequate and meaningful measures massive violence may come, patience having run out.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 163–65. Names: Maher, Malik.'
+    tags: [name:trafford-p-maher, name:charles-malik]
+  - id: cal.1963-05-23.civil-rights-bill-18
+    when: May 23
+    date: '1963-05-23'
+    place: washington
+    thread: civil-rights-bill
+    follows:
+      - cal.1963-05-23.civil-rights-bill-17
+    part_of: cal.1963-05-23.civil-rights-bill-16
+    c: 'Maher, to Creech and Waters: the Commission, bipartisan and freer than Justice, finds facts that do not threaten as the Division''s do; extend it four years before any permanent body; a clearinghouse is needed, cities not knowing one another. Field offices, as Williams proposed, not yet; accused should generally see accuser. Contract discrimination is still untold; his committee has told the Commission its need; anything done now is salvage, and trouble is greater than the subcommittee senses. Creech: the Attorney General told appropriations committees the Division does most of this.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 165–70 (Creech on the Attorney General, 1957, 1959 and 1962, 165; the Missouri committee''s two public conferences, 167). To check: the Justice Department''s appropriation testimony (quoted at [[w.civil-rights-commission-hearings-1963]], 165). Names: Maher, Creech, Waters, Williams.'
+    src:
+      c: 4511b91a
+      rows:
+        - 'w.civil-rights-commission-hearings-1963 165–70: ?'
+        - 'via x.1962.justice-statement-house-appropriations-civil-rights: all'
+    tags: [name:trafford-p-maher, name:william-a-creech, name:bernard-waters, name:williams-harrison-a-jr]
+  - id: cal.1963-05-23.civil-rights-bill-19
+    when: May 23
+    date: '1963-05-23'
+    place: washington
+    thread: civil-rights-bill
+    also: [south-carolina, desegregation-schools, desegregation-public-places]
+    follows:
+      - cal.1963-05-23.civil-rights-bill-18
+    part_of: cal.1963-05-23.civil-rights-bill-16
+    c: 'Secrest: South Carolina''s committee finds the Commission justified, the need greater with Birmingham, and failure to extend it would read abroad and among Negroes as indifference. It claims an indirect part in Columbia''s lunch counter integration last year and Clemson''s taking Gantt; Swift Strike complaints of Negro soldiers barred, he believes from Legion facilities, brought an armed forces directive; it pressed Charleston naval base complaints, heard hosed Orangeburg students, and learned from Mayor Gaillard that golf courses and library are integrated. It voted to pay for its June meeting. The whole Commission costs less than one intercontinental ballistic missile.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 171–73 (former Gov. Hollings''s reluctance to be identified with the Commission left the committee viewed with misgiving at first, 171). Check: the page prints "Harvey Grant". Check: which June meeting. Names: Secrest, Gantt, Gaillard.'
+    tags: [name:a-m-secrest, name:gantt-harvey-b, name:gaillard]
+  - id: cal.1963-05-23.civil-rights-bill-20
+    when: May 23
+    date: '1963-05-23'
+    place: washington
+    thread: civil-rights-bill
+    also: [south-carolina, jobs-and-wages, voting-rights]
+    follows:
+      - cal.1963-05-23.civil-rights-bill-19
+    part_of: cal.1963-05-23.civil-rights-bill-16
+    c: 'Kaye, of the committee, in writing: no State agency does this work, and the attorney general pigeonholed a civil rights section; Negroes now register where none had; lunch counters quietly opened; complaints on Charleston''s Air Force and navy bases are examined, and Negroes and Turks at Shell Air Force Base weigh one; without the Commission groups may air grievances otherwise. Secrest: few know Justice''s powers; federally financed manpower training keeps Negroes from white technical classes, which he takes the Commission to mean.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 173–75 (a Negro''s admission to Clemson and a school case of the Turks, little other progress; Secrest''s example: 15 qualified whites can have an electronics course, 5 Negroes are too few for a class, 175). Check: the page prints "Shell Air Force Base". Names: Kaye, Secrest.'
+    src:
+      c: 6ea15e5a
+      rows:
+        - 'w.civil-rights-commission-hearings-1963 173–75: ?'
+        - 'via x.1963-05-23.kaye-statement-south-carolina-advisory-committee: all'
+    tags: [name:ira-kaye, name:a-m-secrest]
+  - id: cal.1963-05-23.civil-rights-bill-21
+    when: May 23
+    date: '1963-05-23'
+    place: washington
+    thread: civil-rights-bill
+    also: [south-carolina]
+    follows:
+      - cal.1963-05-23.civil-rights-bill-20
+    part_of: cal.1963-05-23.civil-rights-bill-16
+    c: 'McIver, the committee''s chairman, in writing: farm change drives Negroes to cities unready for them; their weak vote goes unheeded; a Negro or poor white whose rights are violated can appeal only to the Commission; extend it, with a legislator and the attorney general''s man on the State committee. Secrest: in Chesterfield County the Negro vote is much sought. Secrest: former Governor Hollings''s political reluctance to be identified with the Commission left the committee viewed with misgiving at first, since replaced by respect.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 171, 175–76. Names: McIver, Secrest, Hollings.'
+    src:
+      c: cf072a90
+      rows:
+        - 'w.civil-rights-commission-hearings-1963 175–76: all'
+        - 'via x.1963-05-23.mciver-statement-south-carolina-advisory-committee: all'
+    tags: [name:e-r-mciver, name:a-m-secrest, name:hollings-ernest-f]
+  - id: cal.1963-05-23.civil-rights-bill-22
+    when: May 23
+    date: '1963-05-23'
+    place: washington
+    thread: civil-rights-bill
+    also: [south-carolina, court]
+    follows:
+      - cal.1963-05-23.civil-rights-bill-21
+    part_of: cal.1963-05-23.civil-rights-bill-16
+    c: 'Secrest to Creech and Waters: more civil rights work, not less; he reserves judgment on the Commission''s rule denying the accused confrontation, upheld in Hannah v. Larche over Black and Douglas; his committee asks the accused to answer, face to face if it can; his committee hides some complainants'' names in closed sessions; it should ideally be permanent, but four years may be all that can be got.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 176–80 (many have nowhere else to go, 180; Waters reads the majority''s ground, 178; Secrest, a newspaper man, 176). See [[cal.1960-06-20.court]]. Names: Secrest, Creech, Waters, Black, Douglas.'
+    tags: [name:a-m-secrest, name:william-a-creech, name:bernard-waters, name:black-hugo-l, name:douglas-william-o, ok:name-untagged]
   - id: cal.1963-05-24.civil-rights-the-executive
     when: May 24
     date: '1963-05-24'
