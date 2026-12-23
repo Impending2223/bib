@@ -3486,3 +3486,8 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 ### Foreign
 
 - The unprinted records behind the entries (the "To check:" items): the Evian files of the secrétariat d'État aux Affaires algériennes (cartons 109, 111, 112), Youlou's letters and memoranda, the Brazzaville and Abidjan dispatches, the Tunis and Rome telegrams. Entries citing docs. 91, 98, 99, 101 and 105; the French diplomatic and national archives.
+
+## AAPD 1962, nos. 96-129 (aapd-1962-r05, merged Dec. 23, 2026)
+
+- AAPD 598 n.3 dates Schröder's appointment as Foreign Minister "14. Oktober 1961"; check against the calendar's entry for his appointment (November 1961 is remembered, not checked).
+- Units told from footnotes pointing to nos. 116, 118, 123, 126, 150 and 152 (Schröder and Kroll, Mar. 7; Grewe and Kennedy, Mar. 9 and Apr. 3; Coppet, Mar. 12; Grewe and Ball, Mar. 12; the emergency-law draft of Apr. 4) may be told again by those documents' reader: compare before adding.
