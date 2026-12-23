@@ -3460,3 +3460,19 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - Bennett of the Athens embassy, and Rallis and Pipinelis of the cabinet (XVI, docs. 320-321, surnames alone): `cal.1961-10-19.greece`, `cal.1961-11-06.greece`.
 - Bryant, Hyler, Freestone and Brig. Gen. La (I, doc. 179): `cal.1961-10-20.vietnam-2`.
 - "Kim," "Tran qui Buu," "Lt. Col. Thao," "Maitre Dzu," marginal notes of I, doc. 181, and "Durby": `cal.1961-10-20.vietnam-7`, `cal.1961-10-20.vietnam-6`.
+
+## FRUS Jan. 29-31, 1964 (frus-1964-01-7, Sonnet and Haiku readers, merged Dec. 23, 2026)
+
+### Sources not reached
+- The telegrams, memoranda and reports FRUS cites and no run has read are behind "To check:" in their entries and in the witness registry.
+- *Department of State Bulletin*, Feb. 24, 1964, 300-302, Bunker's statement to the OAS Council: `cal.1964-01-31.latin-america-panama-2`.
+- Webb's interim report of Dec. 13, 1963, not found (XXXIV, doc. 22 n.3): `cal.1963-12-13.space`.
+
+### To settle
+- The date of the grenade attack in Aden, which XXI, doc. 51, only recalls: `cal.1964-01-30.middle-east-6`.
+- The date of the microwave beam on the Moscow embassy (X, doc. 8): `cal.1961.intelligence-6`.
+- Whether the Attorney General's briefing of Jan. 28, 9:50 a.m. (XXXIII, doc. 448), was on Cyprus or on his Asian trip: `cal.1964-01-28.cyprus-4`.
+
+### Names not settled
+- "Colonel Lam" (I, doc. 20): FRUS's editors take him to be Lâm Văn Phát: `cal.1964-01-29.vietnam-saigon-3`.
+- "Wang" at Warsaw (XXX, doc. 10), "Wilson" at Saigon (I, doc. 20), "Richard Murphy" (XXI, doc. 222), "Assistant Secretary Johnson" (VIII, doc. 2): `cal.1964-01-29.china`, `cal.1964-01-30.vietnam-saigon`, `cal.1964-01-20.middle-east`, `cal.1964-03-30.economy`.
