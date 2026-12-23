@@ -3756,3 +3756,13 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 
 ### National
 - Gromyko's answer to Thompson's approach, awaited by FRUS 1961-63, XIV, doc. 203 (cal.1961-11-03.berlin-and-vienna-5).
+
+## FRUS documents of Nov. 6-7, 1961 (frus-1961-11-3, Sonnet reader, merged Dec. 23, 2026)
+
+### Foreign
+- Kennedy's letter of Nov. 2 to Ayub (recalled in cal.1961-11-06.afghanistan): FRUS 1961-63, XIX, doc. 55; no calendar entry found under Nov. 2.
+- Galbraith, *Ambassador's Journal*, 248 (cited by FRUS 1961-63, I, doc. 218 n.1), on the Nehru talk (cal.1961-11-07.south-asia): not read.
+
+### National
+- The Mason report of 1960 (cal.1961-11-06.foreign-aid): its date and title.
+- "Jordan" at Rusk's meeting of Nov. 6, taken as William J. Jorden (cal.1961-11-06.vietnam-7): Rusk Appointment Book, Johnson Library.
