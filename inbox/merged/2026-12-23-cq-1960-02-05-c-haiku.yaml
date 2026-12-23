@@ -26,11 +26,12 @@ ops:
       words: Sparkman also says Congress may not regulate a State's choice of electors beyond setting the date, and that the Court has not ruled whether it may regulate registration.
       item: '[[w.cq-weekly-report]], Feb. 5, 1960, 211'
   # PDF p. 34 (printed p. 212): Democrats examine space and defense programs
-  - add-words:
+  - edit:
       id: cal.1960-01-25.defense-6
-      after: end
-      words: He also says the total defense "will still give a margin of safety."
-      item: '[[w.cq-weekly-report]], Feb. 5, 1960, 212'
+      base: dcaf077c
+      kind: expand
+      set:
+        c: 'Gates tells the House Science and Astronautics Committee intelligence "has improved," never relies on intentions except as to specific actions, and that even if the Soviets build far more missiles than expected "there will still be no ''deterrent gap.''" He also says the total defense will still give a margin of safety.'
   - add-words:
       id: cal.1960-02-03.defense-4
       after: end
@@ -63,5 +64,5 @@ ops:
   # PDF p. 40 (printed p. 218): "The Week in Congress" digest; the death of Rep. Hall is new here
   - cite:
       id: cal.1960-01-29.congress-6
-      item: '[[w.cq-weekly-report]], Feb. 5, 1960, 218'
+      item: '[[w.cq-weekly-report]], Feb. 5, 1960, iv'
       'on': date
