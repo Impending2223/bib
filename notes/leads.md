@@ -3741,3 +3741,16 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - The May 4 speech (pp. 3447–52) prints no name for its speaker; he calls the junior Senator from Virginia himself, so the lines give Robertson, with a Check. 110 Cong. Rec. 9917–19 would settle it.
 - pp. 3381–82: no name is printed; the text runs on from Johnston's reading on p. 3380, so the line gives Johnston, with a Check; the Record's page is not given.
 - p. 3396, the passage on New York: no name is printed before the next Thurmond heading; given to Talmadge, with a Check. 110 Cong. Rec. 8649–57.
+
+### *Legislative History of Titles VII and XI*, pp. 3061-3257 (Dec. 23, 2026; notes/book-checks/leghistb-sonnet.md, leghistc-sonnet.md)
+
+- cal.1963-04-22.civil-rights-bill: rests on the account in Wirtz's memorandum; 372 U.S. 714 not opened.
+- 110 Cong. Rec. not opened for any speech reprinted on these pages.
+- cal.1964-03-05.civil-rights-bill: the date of Bryant's decision (Feb. 26 or Mar. 5, 1964). Look: the decision, FEPC No. 63 C-127, or the Chicago papers.
+- cal.1964-05-25.civil-rights-bill-4: the first names of the acting chairman (R. I. Myers in the transcript, Robert Myers in the Tribune) and of Aderman (Maurice; Morris in the Tribune).
+- cal.1964-01-15.civil-rights-bill-4: the text of Hill's Senate speech of Jan. 15, 1964, known through Clark and Reuther.
+- The Senate Employment and Manpower subcommittee hearings, 1963 (cal.1963-07-29.civil-rights-bill, cal.1963-07.civil-rights-bill-3; Spitz July 29, the p. 134 table, Pitney-Bowes at p. 210): days and names.
+- Haynes Johnson's "The Negro in Washington", *Washington Star*, about 1961 (cal.1961.press-and-broadcasting-2): the parts' dates.
+- The first fair-employment bill with an age clause reported by House Education and Labor (Pucinski; cal.1964-02-08.civil-rights-bill-9): the year.
+- cal.1964-02-08.civil-rights-bill-31: the day of Johnson's prayer-meeting remark on church and state (Bennett of Florida, Feb. 8, "several days ago").
+- The President's Commission on the Status of Women, *American Women* (1963), p. 30: not read.
