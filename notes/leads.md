@@ -2657,3 +2657,9 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - cal.1961-03-27.middle-east: whether the lunch of Mar. 28 on the two Iran papers met (XVII, doc. 27).
 - cal.1961-03-31.latin-america: the date of the IDB's Rio de Janeiro conference.
 - cal.1961-03-31.united-nations: whether Sadruddin Khan accepted the Deputy post.
+
+## Laos, Oct. 1960 (hammarskjold-7, merged Dec. 23, 2026)
+
+### Sources not reached
+
+- cal.1960-10-24.laos-7: whether "Monsieur Chabert" is Paul Chabert, and the "Gaillard" of the letter (cal.1960-10-24.laos-6) John P. Gaillard.
