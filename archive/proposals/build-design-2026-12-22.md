@@ -57,3 +57,7 @@ Steps 1, 2, 3, 5, 6 and 7 are done, on `claude/build-design`. Step 4, the browse
 - **The time.** The whole build took 6 minutes 49 seconds on a machine with four processors, against about 35 minutes for the old code there. The old code took 57 on the publishing machine, so the build there may take 11 to 14; the first publication will show.
 - **The proof.** Of the 1,846 files a build writes, 1,836 are the same as the old code's, byte for byte, in runs with different `PYTHONHASHSEED`. The other 10 (eight feeds, their list, the calendar's ebook) differ only in the time of building they carry.
 - **Step 1.** The old build, watched for the files it opened, read none under `rules/`, `work/`, `archive/`, `notes/guide/` or `.claude/`, nor `CLAUDE.md`.
+
+## The patches page beside the build: two workers, not four (Dec. 22, 2026)
+
+`.github/workflows/pages.yml` makes the patches page beside the build with `--jobs 2`. Four were tried, on the owner's word, in a rehearsal on a machine of four processors and 16 GB: the machine ran out of memory while the Names pages were being made, and the build was killed. With two, the least memory free was 2.9 GB, while the ebooks were being made; the build's main process then held 3.9 GB. Do not raise the number without first making the build smaller. After the patches page prints each version once (#296), the run waits about 3½ minutes for it (run 51242586058, 24 min 28 s in all).
