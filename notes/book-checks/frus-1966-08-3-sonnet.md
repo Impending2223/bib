@@ -63,4 +63,6 @@ For the merger of 09-5: its `cal.1966-07-15.south-africa-2` (XXIV, doc. 626) tel
 
 Retagged to held keys; rows of `sources/people.yaml` to take out: `paul-h-kreisberg` (kreisberg-paul-h), `harold-l-t-taswell` (taswell-harold-l-t), `majid-rahnema` (rahnema-majid), `sadruddin-khan` (aga-khan-sadruddin; also tagged in lists/cal/196103.yaml), `david-bendall` (d-v-bendall; also lists/cal/196603.yaml), `admiral-henderson` (henderson-nigel; also lists/cal/196601b.yaml: check it is the same man).
 
-`patch-check` now: 8 errors, all links to entries still in waiting patches (08-2's `philippines-5`, 06-5's `israel`, 07-5's `south-africa`); the `sadruddin-khan` warning goes with that row. The additive ops on `laos-2` wait likewise (08-1). Merge after 06-5, 07-5, 08-1, 08-2 and 05-6 (`transition-and-staff` of May 31).
+## Merged (Dec. 23, 2026)
+
+69 entries added; the additive ops above on entries of 05-6, 06-5, 07-5, 08-1 and 08-2; `inbox/2026-12-23-frus-1966-08-3-merger.yaml` settles the "Check: whether it met" of `cal.1966-08-11.philippines-5` and puts the Check of `cal.1966-04.laos-2` last. 23 duplicate flags, all distinct, kept. 37 witness rows. Rows taken out of `sources/people.yaml`: `harold-l-t-taswell`, `majid-rahnema`, `sadruddin-khan`, `admiral-henderson` (the Admiral Henderson of XII, doc. 255 is taken to be the same man). Kept while a waiting patch tags them: `david-bendall` (12-5; `d-v-bendall`), `paul-h-kreisberg` (01-5 of 1967; `kreisberg-paul-h`).

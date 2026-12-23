@@ -4245,3 +4245,28 @@ Undated in the book, for another source:
 - The Aug. 18, 1965, exchange of notes with Iran, not found by the FRUS editors (XXII, doc. 171 n.3): `cal.1965-08-18.middle-east-iran-arms`.
 - Kuwait's telegram 79 of Aug. 2, 1966, its contents not given (XXI, doc. 406 n.2): `cal.1966-08-05.middle-east-yemen`.
 - No record found of the deputy chief's two talks with Andreas Papandreou (XVI, doc. 236 n.3): `cal.1966-08-11.greece`.
+
+## FRUS documents of Aug. 18-25, 1966 (frus-1966-08-4, Dec. 23, 2026)
+
+- The unprinted records its footnotes name are in the witness registry and the entries' "To check".
+- SNIE 93-65 on Brazil (XXXI, doc. 218), not read: `cal.1965.latin-america-brazil` has the number and year only.
+- FRUS XII, doc. 334 (July 22, 1966), Martin and Rusk on the law of the sea, on no reading list seen: `cal.1966-08-21.canada-3`.
+- The Aug. 24 Wriggins memorandum on the Bunker-Dean assessment, and the assessment (not found by the editors): `cal.1966-08-23.south-asia`.
+- The discussion memorandum attached to Roth's, neither date nor text in the source (VIII, doc. 319): `cal.1966-08-19.trade-3`.
+- The Clowes mission's results, which Bourguiba awaits (XXIV, doc. 165): `cal.1966-08-25.tunisia`.
+- When de Gaulle gave up publicly the lands beyond the Oder-Neisse line, and Washington's private word (XV, doc. 163): `cal.1966-08-25.west-germany-2`.
+- Which news conference Rusk refused to exclude land action at (Bulletin, Aug. 22, 1966, 259-60; IV, doc. 218): `cal.1966-08-25.vietnam-air-war`.
+- The day of the President's request to William Bundy on B-52s (XXVI, doc. 337): `cal.1966-08-22.vietnam-air-war-2`.
+- The July 14 raid and the Aug. 15 incident in which Israel used napalm (XVIII, doc. 316): `cal.1966-07-14.syria`, `cal.1966-08-15.syria`.
+
+## FRUS documents of Aug. 12-17, 1966 (frus-1966-08-3, Dec. 23, 2026)
+
+### Sources not reached
+- The records behind each "To check:" of the run, Colby's attached cable of July 28 among them: `cal.1966-07-28.laos`.
+- FRUS 1964-68, VIII, doc. 330, cited by doc. 318 n.3 as evidence that the trade memorandum went to the President: `cal.1966-08-15.trade`.
+- FRUS 1964-68, XVIII, docs. 307-308 (Kamel with Rusk, July 13), XV, doc. 156 (July 7) and XXIV, doc. 163 (July 23 memorandum), in other lists: `cal.1966-08-12.egypt`, `cal.1966-08-12.west-germany-4`, `cal.1966-08-12.tunisia`.
+
+### Dates and facts not settled
+- Whether the July 1963 "action plan" for Laos is NSAM 249's or NSAM 256's: `cal.1963-07.laos`.
+- Which city Colby means (Paksé by the context): `cal.1965-10.laos`, `cal.1966-01.laos`.
+- The Philippine troops: Rostow (Aug. 11) has them arriving from September; the arrival begins Aug. 16: `cal.1966-08-11.philippines-5`, `cal.1966-08-16.vietnam-force-levels`.
