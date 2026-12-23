@@ -3430,3 +3430,11 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - Guinea: Sékou Touré's letter to Kennedy (XXI, doc. 266). cal.1963-05-01.guinea.
 - White House: the other items of the staff meeting of May 1 and of the Special Group (CI) of May 2 (National Defense University, Taylor Papers; Special Group files, Lot 68 D 51).
 - Trade: Rey's time as a Belgian minister (IX, doc. 275, which calls Rey a former Minister).
+### FRUS 1961-63, documents of May 3-6, 1963 (patch `2026-12-22-frus-1963-05-2-sonnet`; merger's copy, Dec. 23, 2026)
+- XIII, doc. 372: the text has Eisenhower "in Spain in 1960"; remembered that the visit was December 1959. Check against the record.
+- XVIII, doc. 236: the April 26 letter (doc. 220) and the Meir talk (doc. 121), not read in this run.
+- The unprinted records in `inbox/witnesses/2026-12-22-frus-1963-05-2-sonnet.yaml` and the entries' "To check".
+- III, doc. 106 points to doc. 130 (the press guidance of May 21), XI, doc. 334 to doc. 330 (the Standing Group of Apr. 30): not in this run's list.
+- XIII, doc. 193, "Rockefeller/Nixon nuclear ploy": what it was is not said.
+- "Col. An" and "Shafqat" (of Pakistan's Foreign Office): given names to be found. The new "an" row is held apart from the other registers' men named An.
+- XIX, docs. 291 and 288: Sandys's letter and Macmillan's May 3 Commons statement are told only as far as these telegrams give them.
