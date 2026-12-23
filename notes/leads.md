@@ -4119,3 +4119,13 @@ Undated in the book, for another source:
 
 - cal.1961-04-28.trade: Smirnov gives Sept. 1, 1961 for the Foreign Trade Act's passage; the note cites the Act of Apr. 28.
 - cal.1962-02-05.france-2: Blankenhorn gives Feb. 6 for de Gaulle's address, the volume's note Feb. 5.
+
+## AAPD 1962, nos. 271-282 (aapd-1962-r11, merged Dec. 23, 2026)
+
+- *Documents diplomatiques français* 1962, II, 24–45: the French records of the Paris talks of July 3–5.
+- Adenauer, *Erinnerungen 1959–1963*, 167–172, and Kusterer, *Der Kanzler und der General*, 229–235, 240–242: the same talks.
+- Couve de Murville, *Une politique étrangère*, 253 f.: the closing talk of July 5.
+- *Bulletin* 1962, 1042, 1049, 1050: Adenauer's table speech at the Élysée, the dinner and the city hall.
+- *Documents diplomatiques français* 1962, I, 381–398: de Gaulle and Fanfani at Turin, Apr. 4.
+- Adenauer, *Teegespräche 1961–1963*, 561 n.20: the meeting with Hallstein of June 26.
+- *Süddeutsche Zeitung*, July 13, 1962, p. 2: "Norstad bei Lübke".
