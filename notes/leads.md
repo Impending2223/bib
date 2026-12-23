@@ -2793,3 +2793,11 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - The "Organisation des États" condemnation of Cuba the chronology dates July 28 (p. 478): which body and resolution.
 - The Abwehr documents, the Delouvrier note of July 27, Debré's letter of Nov. 25 and Boislambert's of Aug. 4: witnesses registered, not read.
 - The dossier behind de Gaulle's note to Tricot on a child named "de Gaulle" (p. 394 n.1): not in the copies read; `cal.1960-09.france-2`.
+
+## FRUS reading list 1963-05-5 (frus-1963-05-5, merged Dec. 23, 2026)
+### Sources not reached
+- The records behind "To check:" (the Embassy telegrams, memoranda and SNIE 30-3-63 named in the notes; each registered as a witness). Where: the files the FRUS notes give.
+### Unsettled
+- `cal.1963-05-16.guinea`: whether "the Governor" is Williams or Harriman; the Central Files or the Guinea file.
+- `cal.1963-05-17.trade`: FRUS notes "Pelt" of the Dutch embassy as Adrian S. Pelt of the World Federation of U.N. Associations.
+- `cal.1963-05-15.economy-2`: "Simon" in Rostow's memorandum, as printed.
