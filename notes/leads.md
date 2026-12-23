@@ -578,6 +578,14 @@ CQ Weekly Report, 1968-06-07:
 
 ## National
 
+### FRUS documents of March 1961, list 4 (Dec. 22-23, 2026; notes/book-checks/frus-1961-03-4.md)
+- cal.1960-12-28.indonesia-2: Eisenhower's letter to Sukarno on Pope is not printed in the documents read; FRUS 1958-60, XVII.
+- cal.1961-02-03.indonesia-2: Pauker's three Rand papers (RM-2619-RC, RM-2637-RC, D-8448) not read; rand.org.
+- cal.1961-03-18.laos: the full memorandum of the Laos conversation, Central Files, 751J.00/3-1861, not printed.
+- cal.1961-03-18.soviet-union-3: the printed text breaks off at "perhaps the w" (V, doc. 47); the rest of Gromyko's remark.
+- cal.1961-03-16.congo-6: Hammarskjöld's letter to Stevenson of Mar. 12 (FRUS 1961-63, XX, doc. 49, of list 3) is not in the calendar; Tabs A-G of XXV, doc. 164 are not printed.
+
+
 ### The building trades (Nov. 4, 2026; inbox/2026-11-04-building-trades.yaml)
 - The Cleveland Plan, 1966-67: the OFCC's pre-award manning requirements on federally assisted construction in Cleveland, and their suspension; the days not found. Upheld in the State courts after the span: *Weiner v. Cuyahoga Community College Dist.*, 19 Ohio St. 2d 35 (1969) (recalled; the page to check). Graham, *Civil Rights Era*; Sugrue, *Affirmative Action from Below*.
 - The common-situs bills after the hearings of June 1965: whether House Education and Labor reported one in the 89th or 90th Congress, and any floor action (the Daily Digest; CQ Almanac 1965-67).
@@ -2663,3 +2671,9 @@ Not found in the calendar; each from memory, to be found in a source before it i
 ### Sources not reached
 
 - cal.1960-10-24.laos-7: whether "Monsieur Chabert" is Paul Chabert, and the "Gaillard" of the letter (cal.1960-10-24.laos-6) John P. Gaillard.
+
+## Laos, Nov. 1960 (hammarskjold-8, merged Dec. 23, 2026)
+
+### Sources not reached
+
+- cal.1960-11-05.thailand-2: the day Sarit opened negotiations with the Soviet Union; [[w.toye-laos]], 151, may date it.
