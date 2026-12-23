@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Calendar patches</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+<!--
+Calendar patches, one at a time, each entry as the calendar prints it, with what the patch changed marked.
+Published as patches.html: tools/bib/patchpages.py fills in the calendar page's styles below and writes the files this
+page reads (patches/index.json, patches/p/). What is marked and how is its STYLE; this page only shows it.
+
+STYLE
+ 1. Colors, type and entry layout are the calendar page's own styles. The marks: .old grey (the visibility panel's,
+    opacity .36), .u underlined, .del struck. A link is told by its color alone: an underline always means added.
+ 2. Read marks (the owner, Dec. 22, 2026), only on the site's copy (the marks belong to its address): each entry's box
+    links to it on the calendar, full while unread; an entry read here (the site's own rule, tools/bib/readmarks.js)
+    takes the site's mark for the version printed here: where that is not today's, the site shows it as changed since.
+    No "Changed since read" here. A mark already at today's version is left alone.
+-->
+<!-- the calendar page's styles -->
+<style>
+main{padding-top:1rem}
+h1{font-size:1.55rem}
+#out h2:first-child{margin-top:1rem}
+/* the marks (STYLE 1) */
+.old{opacity:.36}
+.u{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}
+.del{text-decoration:line-through;text-decoration-thickness:1px}
+#out a:not(.pl):not(.xf){color:var(--accent);text-decoration:none}
+#out a.xf{text-decoration:none}
+#out ol.fn li{text-indent:1.4em}
+.rmu{position:absolute;right:1.6em;bottom:.3rem;font-family:var(--sans);font-size:.74rem;line-height:1;background:var(--bg);border:0;color:var(--accent);cursor:pointer;padding:.25rem .1rem}
+/* the picker: the visibility panel's buttons and inputs */
+.pick{font-family:var(--sans);display:flex;flex-direction:column;gap:.5rem;margin-bottom:.75rem}
+.pick input,.pick select,.pick button,.more{font:inherit;font-family:var(--sans);font-size:.82rem;border:1px solid var(--rule);border-radius:6px;background:var(--panel);color:var(--ink);padding:.45rem .55rem;min-height:40px;width:100%;min-width:0}
+.pick .row{display:flex;gap:.5rem}
+.pick button,.more{cursor:pointer;font-weight:600}
+.meta{font-family:var(--sans);font-size:.8rem;color:var(--muted);line-height:1.45}
+.meta b{color:var(--ink)}
+.meta summary{cursor:pointer}
+.status{font-family:var(--sans);font-size:.85rem;color:var(--muted);margin:.75rem 0}
+.status:empty{display:none}
+.more{margin-top:1rem}
+</style>
+</head>
+<body>
+<main>
+  <h1>Calendar patches</h1>
+  <div class="pick">
+    <input id="filter" type="search" placeholder="Filter the list: laos, 1961-09, li-zhisui" aria-label="Filter patches">
+    <select id="patch" aria-label="Patch"></select>
+    <div class="row"><button id="newer" type="button">Newer</button><button id="older" type="button">Older</button></div>
+  </div>
+  <p class="meta">Added words only: the old words are <span class="old">grey</span>. Deleted words are <span class="del">struck through</span>. Where words were both added and deleted, the new ones are <span class="u">underlined</span>. A changed thread tag is <span class="u">underlined</span>.</p>
+  <p class="meta" id="marks"></p>
+  <div class="status" id="status" role="status"></div>
+  <div id="head" class="meta"></div>
+  <div id="out"></div>
+</main>
+
+<script id="app">
+'use strict';
+(function () {
+  var REPO = 'Impending2223/bib';
+  var SITE = 'https://impending2223.github.io/bib/';
+  var PAGE = 100;
+  var $ = function (id) { return document.getElementById(id); };
+  var names = [], shown = [], turn = 0;
+  // ---- read marks (STYLE 6): the site's own store and its own rule for what counts as read (tools/bib/readmarks.js)
+  var DWELL = 2000, PAST = 1000, SHARE = 0.6, TALL = 0.5;
+  var ON_SITE = location.origin + '/bib/' === SITE;
+  var MARKS = new Map(), db = null, site = null, targets = new Map(), held = new Set(), bc = null, io = null, seen = new Map();
+  var btn = document.createElement('button'), under = null;
+  btn.type = 'button'; btn.className = 'rmu'; btn.textContent = 'Mark unread';
+
+  function note(t) { $('marks').innerHTML = t; }
+  function req(r) { return new Promise(function (ok, no) { r.onsuccess = function () { ok(r.result); }; r.onerror = function () { no(r.error); }; }); }
+  async function openMarks() {
+    var r = indexedDB.open('bib-read');
+    r.onupgradeneeded = function () { r.result.createObjectStore('marks'); };
+    db = await req(r);
+    var s = db.transaction('marks', 'readonly').objectStore('marks');
+    var got = await Promise.all([req(s.getAllKeys()), req(s.getAll())]);
+    got[0].forEach(function (k, i) { MARKS.set(k, got[1][i]); });
+  }
+  async function siteVersions() {
+    var now = await (await fetch(SITE + 'read/now.json', {cache: 'no-cache'})).json();
+    var file = await (await fetch(SITE + 'read/' + now.marks)).json();
+    return new Map(file.e);
+  }
+  var ready = !ON_SITE ? null : (async function () {
+    await openMarks();
+    site = await siteVersions();
+    try {
+      bc = new BroadcastChannel('bib-read');
+      bc.onmessage = function (m) {
+        ((m.data || {}).put || []).forEach(function (x) { MARKS.set(x[0], x[1]); });
+        ((m.data || {}).del || []).forEach(function (id) { MARKS.delete(id); });
+        paint();
+      };
+    } catch (e) { bc = null; }
+  })();
+  if (ON_SITE) ready.catch(function () { note('This browser is not keeping read marks here.'); });
+  else note('Read marks work only on the site’s own copy of this page: <a href="' + SITE + 'patches.html">' + SITE.slice(8) + 'patches.html</a>.');
+
+  function isRead(id) { var t = targets.get(id), m = MARKS.get(id); return !!t && (m === t.cur || m === t.val); }
+  function paint() {
+    [].forEach.call($('out').querySelectorAll('li[data-id]'), function (li) {
+      var id = li.getAttribute('data-id'), a = li.querySelector(':scope>a.pl');
+      if (a && targets.has(id)) a.textContent = isRead(id) ? '\u25a1' : '\u25a0';
+    });
+  }
+  function keepMark(id, val) {
+    if (val === null) MARKS.delete(id); else MARKS.set(id, val);
+    var s = db.transaction('marks', 'readwrite').objectStore('marks');
+    if (val === null) s.delete(id); else s.put(val, id);
+    try { if (bc) bc.postMessage(val === null ? {put: [], del: [id]} : {put: [[id, val]], del: []}); } catch (e) {}
+    try { if (val !== null && navigator.storage && navigator.storage.persist) navigator.storage.persist(); } catch (e) {}
+    paint();
+  }
+  function read(li) {
+    var id = li.getAttribute('data-id'), t = targets.get(id);
+    if (!t || held.has(id) || isRead(id) || document.visibilityState === 'hidden') return;
+    keepMark(id, t.val);
+  }
+  function st(li) { var s = seen.get(li); if (!s) seen.set(li, s = {time: 0, on: false, at: 0, t: 0, ok: false}); return s; }
+  function arm(li, s) { if (!s.t) s.t = setTimeout(function () { s.t = 0; read(li); }, DWELL); }
+  function disarm(s) { if (s.t) { clearTimeout(s.t); s.t = 0; } }
+  function observe() {
+    if (!('IntersectionObserver' in window)) return;
+    if (!io) io = new IntersectionObserver(function (changes) {
+      var now = performance.now();
+      changes.forEach(function (en) {
+        var li = en.target, s = st(li), vh = en.rootBounds ? en.rootBounds.height : window.innerHeight;
+        if (s.on) s.time += now - s.at;
+        s.on = en.isIntersecting; s.at = now;
+        s.ok = en.isIntersecting && (en.intersectionRatio >= SHARE || en.intersectionRect.height >= vh * TALL);
+        if (s.ok) arm(li, s); else disarm(s);
+        if (!en.isIntersecting && s.time >= PAST && en.boundingClientRect.bottom <= (en.rootBounds ? en.rootBounds.top : 0) + 1) read(li);
+      });
+    }, {threshold: [0, 0.1, 0.25, 0.5, 0.6, 0.75, 1]});
+    [].forEach.call($('out').querySelectorAll('li[data-id]'), function (li) { if (targets.has(li.getAttribute('data-id'))) io.observe(li); });
+  }
+  function forget() {
+    seen.forEach(disarm); seen = new Map();
+    if (io) io.disconnect();
+    targets = new Map(); held = new Set(); under = null;
+  }
+  document.addEventListener('visibilitychange', function () {
+    seen.forEach(function (s, li) { if (document.visibilityState === 'hidden') disarm(s); else if (s.ok) arm(li, s); });
+  });
+  function offer(ev) {
+    var li = ev.target.closest && ev.target.closest('li[data-id]');
+    if (ev.target === btn) return;
+    if (li && isRead(li.getAttribute('data-id'))) { if (under !== li) { under = li; li.appendChild(btn); } }
+    else if (btn.parentNode) { btn.remove(); under = null; }
+  }
+  $('out').addEventListener('mouseover', offer);
+  $('out').addEventListener('focusin', offer);
+  $('out').addEventListener('click', offer);
+  btn.addEventListener('click', function (ev) {
+    ev.stopPropagation();
+    var id = under && under.getAttribute('data-id');
+    btn.remove(); under = null;
+    if (id) { held.add(id); keepMark(id, null); }
+  });
+
+  function say(t) { $('status').textContent = t; }
+  function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+
+  // a patch's file: gzipped JSON (a server may have unpacked it already)
+  async function patch(name) {
+    var res = await fetch('patches/p/' + encodeURIComponent(name) + '.json.gz', {cache: 'no-cache'});
+    if (!res.ok) throw new Error('Could not read this patch (' + res.status + ').');
+    var bytes = new Uint8Array(await res.arrayBuffer());
+    if (bytes[0] !== 0x1f || bytes[1] !== 0x8b) return JSON.parse(new TextDecoder().decode(bytes));
+    if (!('DecompressionStream' in window)) throw new Error('This browser is too old to unpack the patch files.');
+    return new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).json();
+  }
+
+  function fill() {
+    var q = $('filter').value.trim().toLowerCase(), cur = $('patch').value;
+    shown = names.filter(function (n) { return !q || q.split(/\s+/).every(function (w) { return n.toLowerCase().indexOf(w) >= 0; }); });
+    var opts = ['<option value="">' + (shown.length ? 'Choose a patch (' + shown.length + ')' : 'No patch matches') + '</option>'];
+    var group = null;
+    shown.forEach(function (n) {
+      var m = /^(\d{4}-\d\d-\d\d)-/.exec(n), g = m ? m[1] : 'Undated';
+      if (g !== group) { if (group !== null) opts.push('</optgroup>'); opts.push('<optgroup label="' + g + '">'); group = g; }
+      opts.push('<option value="' + esc(n) + '">' + esc(n.replace(/^\d{4}-\d\d-\d\d-/, '').replace(/\.yaml$/, '')) + '</option>');
+    });
+    if (group !== null) opts.push('</optgroup>');
+    $('patch').innerHTML = opts.join('');
+    if (shown.indexOf(cur) >= 0) $('patch').value = cur;
+  }
+
+  async function listPatches() {
+    say('Reading the list of patches\u2026');
+    var res = await fetch('patches/index.json', {cache: 'no-cache'});
+    if (!res.ok) throw new Error('Could not read the list of patches (' + res.status + ').');
+    names = (await res.json()).map(function (x) { return x.n; });
+    var dated = /^\d{4}-\d\d-\d\d-/;
+    names.sort(function (a, b) {
+      if (dated.test(a) !== dated.test(b)) return dated.test(a) ? -1 : 1;
+      return a.slice(0, 10) === b.slice(0, 10) && dated.test(a) ? a.localeCompare(b, 'en', {numeric: true}) : b.localeCompare(a);
+    });
+    say('');
+  }
+
+  // the rows from `from` to `to`, under their year, month and day
+  function pageHtml(rows, from, to) {
+    var out = [], prev = from ? rows[from - 1].h : [], open = false;
+    for (var i = from; i < Math.min(to, rows.length); i++) {
+      var h = rows[i].h, fresh = h.join('|') !== prev.join('|');
+      if (fresh || !open) {
+        if (open) out.push('</ol></div>');
+        if (h[0] !== prev[0]) out.push('<h2>' + esc(h[0]) + '</h2>');
+        if (h[1] && h[1] !== prev[1]) out.push('<h3>' + esc(h[1]) + '</h3>');
+        out.push('<div class="day">' + (fresh ? '<div class="dh"><span class="dn">' + esc(h[2]) + '</span></div>' : '') + '<ol class="e">');
+        open = true;
+      }
+      out.push(rows[i].html);
+      prev = h;
+    }
+    if (open) out.push('</ol></div>');
+    return out.join('');
+  }
+
+  async function show(name) {
+    var mine = ++turn;
+    forget();
+    $('head').innerHTML = ''; $('out').innerHTML = '';
+    if (!name) return;
+    history.replaceState(null, '', '#' + encodeURIComponent(name));
+    try {
+      say('Reading the patch\u2026');
+      var got = await patch(name);
+      if (mine !== turn) return;
+      header(got.info);
+      var n = 0;
+      (function more() {
+        var old = $('out').querySelector('.more');
+        if (old) old.remove();
+        var box = document.createElement('div');
+        box.innerHTML = pageHtml(got.rows, n, n + PAGE);
+        $('out').appendChild(box);
+        aim(box); window.dispatchEvent(new Event('resize'));
+        n += PAGE;
+        if (n < got.rows.length) {
+          var b = document.createElement('button');
+          b.className = 'more'; b.type = 'button';
+          b.textContent = 'Show more (' + (got.rows.length - n) + ' left)';
+          b.onclick = more;
+          $('out').appendChild(b);
+        }
+      })();
+      say('');
+    } catch (err) {
+      if (mine === turn) say(err.message || String(err));
+    }
+  }
+
+  // the entries just drawn that can be marked: today's version on the site, and the version printed here
+  async function aim(box) {
+    if (!ready) return;
+    var mine = turn;
+    await ready;
+    if (mine !== turn) return;
+    [].forEach.call(box.querySelectorAll('li[data-id]'), function (li) {
+      var id = li.getAttribute('data-id');
+      if (site.has(id)) targets.set(id, {cur: site.get(id), val: li.getAttribute('data-rv')});
+    });
+    paint(); observe();
+  }
+
+  function header(info) {
+    var h = '<p><b>' + esc(info.patch || info.name) + '</b><br>';
+    if (!info.named) h += 'This patch changes no calendar entry.';
+    else {
+      var c = info.counts;
+      h += c['new'] + ' new, ' + c.changed + ' changed, ' + c.removed + ' removed.';
+      if (info.silent) h += ' ' + info.silent + ' more named by the patch show no printed change.';
+    }
+    h += '</p>';
+    (info.commits || []).forEach(function (x) { h += '<p>' + x.date + ' \u00b7 <a href="https://github.com/' + REPO + '/commit/' + x.sha + '">' + x.sha.slice(0, 8) + '</a> ' + esc(x.message) + '</p>'; });
+    if (info.others) h += '<p>Filed with ' + info.others + ' other patch' + (info.others > 1 ? 'es' : '') + '. Only the entries this patch names are shown; where another patch changed one of them too, both changes show.</p>';
+    if (info.landed) h += '<p>This patch\u2019s changes did not go in with the commit that filed it. The commits above are where they went in, and may hold other work on the same entries.</p>';
+    if (info.by) h += '<details><summary>Who wrote it, and from what</summary><p>' + esc(info.by) + '</p></details>';
+    $('head').innerHTML = h;
+  }
+
+  // a footnote's mark or number moves to it without taking the address, which names the patch
+  $('out').addEventListener('click', function (ev) {
+    var a = ev.target.closest && ev.target.closest('a[href^="#"]');
+    if (!a) return;
+    ev.preventDefault();
+    var to = document.getElementById(a.getAttribute('href').slice(1));
+    if (to) to.scrollIntoView({block: 'nearest'});
+  });
+
+  function step(by) {
+    var i = shown.indexOf($('patch').value) + by;
+    if (i < 0) i = 0;
+    if (i >= shown.length) i = shown.length - 1;
+    if (shown[i]) { $('patch').value = shown[i]; show(shown[i]); }
+  }
+  $('filter').addEventListener('input', fill);
+  $('patch').addEventListener('change', function () { show(this.value); });
+  $('newer').addEventListener('click', function () { step(-1); });
+  $('older').addEventListener('click', function () { step(1); });
+  listPatches().then(function () {
+    fill();
+    var want = decodeURIComponent(location.hash.slice(1));
+    if (names.indexOf(want) >= 0) { $('patch').value = want; show(want); }
+  }).catch(function (err) { say(err.message || String(err)); });
+})();
+</script>
+<!-- the calendar page's scripts -->
+</body>
+</html>

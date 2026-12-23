@@ -254,10 +254,15 @@ def check(e, body):
     return new, None
 
 
+def _items(v):
+    """A list as a patch gives it; one written as plain text ('Brown, Phoumi') is split at its commas, never its letters."""
+    return [x.strip() for x in v.split(",") if x.strip()] if isinstance(v, str) else list(v or [])
+
+
 def names(e, body):
     parts = nm.parse(e.get("n") or "")
     np_ = next((p for p in parts if p[0] == "names"), None)
-    for x in body.get("add") or []:
+    for x in _items(body.get("add")):
         if np_ is None:
             np_ = ("names", [])
             parts.append(np_)
@@ -266,7 +271,7 @@ def names(e, body):
     new = dict(e)
     new["n"] = nm.render(_clean(parts))
     tags = list(e.get("tags") or [])
-    tags += [t for t in body.get("tags") or [] if t not in tags]
+    tags += [t for t in _items(body.get("tags")) if t not in tags]
     if tags:
         new["tags"] = tags
     return new, None
@@ -275,7 +280,7 @@ def names(e, body):
 def also(e, body):
     new = dict(e)
     al = list(e.get("also") or [])
-    al += [t for t in body.get("add") or [] if t not in al and t != e.get("thread")]
+    al += [t for t in _items(body.get("add")) if t not in al and t != e.get("thread")]
     if al:
         new["also"] = al
     return new, None

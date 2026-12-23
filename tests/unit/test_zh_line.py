@@ -17,7 +17,7 @@ TABLE = {
     "中央决定进行反击战役": ("Zhongyang jueding jinxing fanji zhanyi", ""), "当前形势怀感": ("Dangqian xingshi huaigan", ""),
     "关于紧急调运粮食的几项措施的报告": ("Guanyu jinji diaoyun liangshi de ji xiang cuoshi de baogao", ""),
     "安特威": ("Anteway", "name"), "上邪": ("Shang ye", "term"), "人民日报": ("Renmin ribao", ""), "某公三哭": ("Mougong sanku", "term"),
-    "下午": ("xiawu", ""), "上午9时到12时": ("shangwu 9 shi dao 12 shi", ""), "长" * 41: ("chang", ""),
+    "下午": ("xiawu", ""), "上午 下午": ("shangwu xiawu", ""), "上午9时到12时": ("shangwu 9 shi dao 12 shi", ""), "长" * 41: ("chang", ""),
 }
 
 
@@ -121,6 +121,7 @@ WORDS = [  # a note, and the note as the page has it (STYLE 12)
     ("The words: (下午) 双十条.", "The words: (下午) Shuangshi tiao 双十条."),
     ("He notes 下午 there. The words: 下午.", "He notes 下午 there. The words: xiawu 下午."),
     ("The words: 午後 (3).", "The words: 午後 (3)."),
+    ("The words: 上午　下午 (3).", "The words: shangwu xiawu 上午　下午 (3)."),       # a wide space: the row has a plain one
 ]
 
 

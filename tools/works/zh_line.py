@@ -136,7 +136,7 @@ def wanted(series, make):
     out = {}
 
     def add(run, title):
-        k = cjk.core(run)
+        k = cjk.key(run)
         if cjk._script(k) == "han" and "·" not in k and re.search(r"[㐀-鿿]", k):
             was = out.get(k, False)
             out[k] = True if True in (was, title) else was or title

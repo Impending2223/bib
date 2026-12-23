@@ -164,13 +164,14 @@ entries:
     date: '1961-01-01'
     thread: cambodia
     also: [laos]
-    c: 'Sihanouk to the two Geneva co-chairmen and other heads of government, by letter: a new, enlarged conference on Laos, Thailand, South Vietnam and Burma in it.{1} Fourteen States: those of the 1954 conference, the Commission''s members, India, Poland and Canada, and Thailand and Burma.{2}'
-    n: '[FRUS 1961–63, XXIV, doc. 5](https://history.state.gov/historicaldocuments/frus1961-63v24/d5) (n.1: Sihanouk''s letter of Jan. 1 to Eisenhower, proposing an enlarged meeting of the 1954 Geneva kind on Laos; telegram 782 from Phnom Penh, Jan. 3). [[w.guan-vietnamese-communists-relations-with]], 174; [[w.keesings-contemporary-archives]], 17978 (the proposal "enlarged" on Jan. 2 to a conference of 14 States); [[w.keesings-contemporary-archives]], 17978. Check: Keesing''s (17978) dates the 14-State proposal Jan. 2, and its list of the 1954 States leaves out China, so names 13. Names: Sihanouk.'
+    c: 'Sihanouk to the two Geneva co-chairmen and other heads of government, by letter: a new, enlarged conference on Laos, Thailand, South Vietnam and Burma in it.{1} Fourteen States: those of the 1954 conference, the Commission''s members, India, Poland and Canada, and Thailand and Burma.{2} He proposes a neutral country, preferably in Asia, for the meeting and rules out any partition of Laos.{3}'
+    n: '[FRUS 1961–63, XXIV, doc. 5](https://history.state.gov/historicaldocuments/frus1961-63v24/d5) (n.1: Sihanouk''s letter of Jan. 1 to Eisenhower, proposing an enlarged meeting of the 1954 Geneva kind on Laos; telegram 782 from Phnom Penh, Jan. 3). [[w.guan-vietnamese-communists-relations-with]], 174; [[w.keesings-contemporary-archives]], 17978 (the proposal "enlarged" on Jan. 2 to a conference of 14 States); [[w.keesings-contemporary-archives]], 17978; [*Asian Recorder*, Feb. 5–11, 1961](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1363-1961-Asian-a-JZW.pdf#page=4), 3781 (from "He proposes a neutral country, preferably in"). [[w.dommen-conflict-in-laos-1964]], 175 (Sihanouk''s proposal of Jan. 1 for a conference on Laos, with Burma and Thailand; the letter, South Vietnam and the count of fourteen are not on the page). Check: Keesing''s (17978) dates the 14-State proposal Jan. 2, and its list of the 1954 States leaves out China, so names 13. Check: the day of the reply of the United States; Dommen (175) has the U.S. unresponsive to the Jan. 1 proposal, with no day for any reply. Names: Sihanouk.'
     src:
-      c: bfb90c42
+      c: 0f9084a4
       rows:
         - 'w.guan-vietnamese-communists-relations-with 174: 1'
         - 'w.keesings-contemporary-archives 17978: 2'
+        - 'w.dommen-conflict-in-laos-1964 175: 1'
     tags: [polity:kh, name:norodom-sihanouk, ok:fields-place, a:place:geneva, a:polity:la, a:polity:th, a:polity:rvn, a:polity:bu, a:polity:in, a:polity:pl, a:polity:ca]
   - id: cal.1961-01-01.soviet-union
     when: Jan. 1
@@ -265,8 +266,8 @@ entries:
     date: '1961-01-01'
     place: london
     thread: laos
-    c: 'A British Foreign Office spokesman, on the reported North Vietnamese invasion of Laos: "so far we have no firm evidence."'
-    n: '[[w.keesings-contemporary-archives]], 17978. See [[cal.1960-12-30.laos-4]].'
+    c: 'A British Foreign Office spokesman, on the reported North Vietnamese invasion of Laos: "so far we have no firm evidence." He adds that there has been considerable intensification of Pathet Lao activity but no evidence of North Vietnamese participation.'
+    n: '[[w.keesings-contemporary-archives]], 17978; [*Asian Recorder*, Feb. 5–11, 1961](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1363-1961-Asian-a-JZW.pdf#page=3), 3780 (from "He adds that there has been considerable"). See [[cal.1960-12-30.laos-4]].'
     tags: [a:polity:la]
   - id: cal.1961-01-01.united-nations-2
     when: Jan. 1
@@ -275,21 +276,69 @@ entries:
     c: The International Telecommunication Convention, done at Geneva Dec. 1, 1959, with six annexes, enters into force. Not in force for the United States.
     n: '[[w.department-of-state-bulletin]], [Feb. 13, 1961, 244](https://archive.org/details/departmentofstat441961unit/page/244/mode/1up) (Current Actions, Multilateral: "Entered into force January 1, 1961"; the footnote: "Not in force for the United States."). See [[cal.1960-12-23.united-nations-2]] and [[cal.1960-12-28.united-nations-3]] (the accessions).'
     tags: [ok:fields-place]
+  - id: cal.1961-01-01.laos-6
+    when: By Jan. 1
+    date: '1961-01-01'
+    thread: laos
+    c: Pathet Lao radio claims that its troops and Kong Le's have occupied the whole of the Plain of Jars.
+    n: '[*Asian Recorder*, Feb. 5–11, 1961](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1363-1961-Asian-a-JZW.pdf#page=3), 3780. Names: Kong Le. Check: the day.'
+    tags: [name:kong-le, ok:fields-place]
+  - id: cal.1961-01-01.laos-7
+    when: By Jan. 1
+    date: '1961-01-01'
+    place: hanoi
+    thread: laos
+    also: [vietnam-diplomacy]
+    c: The North Vietnamese Government, by its news agency, calls for the countries of the 1954 Geneva conference to meet at once and for the International Commission to be revived, to halt American intervention in Laos; it denies that its troops have invaded and repeats its support for Souvanna Phouma's government.
+    n: '[*Asian Recorder*, Feb. 5–11, 1961](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1363-1961-Asian-a-JZW.pdf#page=3), 3780. Names: Souvanna Phouma. Check: the day. Check: the place.'
+    tags: [name:souvanna-phouma, ok:fields-place]
+  - id: cal.1961-01-01.laos-8
+    when: Jan. 1
+    date: '1961-01-01'
+    place: washington
+    thread: laos
+    c: The United States announces that it has called an emergency meeting of the SEATO Council on Laos, not a member but within the alliance's defense area, and sets out to bring the Western powers to support Boun Oum's government, though Britain and France doubt the reports of invasion and differ on what to do.
+    n: '"Laos: Leftist Advance Reported," [*Facts on File*, Jan. 11, 1961](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1363-1961-01-11-Fof-b-LPP.doc). Names: Boun Oum.'
+    tags: [name:boun-oum-na-champassak]
+  - id: cal.1961-01-01.laos-9
+    when: Jan. 1
+    date: '1961-01-01'
+    place: vientiane
+    thread: laos
+    c: Information Minister Bouavan Norasing announces that Kong Le's troops, Pathet Lao guerrillas and five North Vietnamese battalions said to have entered Laos Dec. 30 have counterattacked, taking the Plain of Jars and Phong Saly in attacks launched Dec. 31 with arms flown from North Vietnam by Soviet planes and unspecified Chinese aid; loyal troops have been forced to surrender Xieng Khouang after heavy shelling. Five North Vietnamese battalions of 2,000 heavily armed men besiege Nong Het, two more attack Phou Nam Cho from the north, and rebels are attacking west of the Ngum River.
+    n: '"Laos: Leftist Advance Reported," [*Facts on File*, Jan. 11, 1961](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1363-1961-01-11-Fof-b-LPP.doc). Names: Bouavan Norasing, Kong Le.'
+    tags: [name:bouavan-norasing, name:kong-le]
+  - id: cal.1961-01-01.laos-10
+    when: Jan. 1–4
+    date: '1961-01-01'
+    place: vientiane
+    thread: laos
+    c: Foreign military experts in Laos are reported from Vientiane to doubt that North Vietnamese troops have crossed into Laos in any substantial number.
+    n: '"Laos: Leftist Advance Reported," [*Facts on File*, Jan. 11, 1961](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1363-1961-01-11-Fof-b-LPP.doc).'
+  - id: cal.1961-01-01.laos-11
+    when: Jan. 1
+    date: '1961-01-01'
+    thread: laos
+    c: Sisouk na Champassak, Laotian representative at the United Nations, has a letter circulated to all member states denouncing Soviet intervention and aid to the rebels in Laos.
+    n: '[[w.urquhart-hammarskjold]], 365 (the letter, "to be circulated to all the member states"; 365 n.105, PM/3952, Jan. 1, 1961). Check: the day of the letter; Urquhart places it two days after the U.S. declaration, not located. See [[cal.1960-12-30.laos-6]]. Names: Sisouk Na Champassak.'
+    tags: [name:sisouk-na-champassak, polity:la]
   - id: cal.1961-01-02.laos
     when: Jan. 2–3
     date: '1961-01-02'
     time: 1961-01-02T16:15Z
     place: washington
     thread: laos
-    c: 'Eisenhower confers on Laos, Jan. 2 and 3, with Herter, Gates, Dulles and Lemnitzer. Boun Oum''s forces against Kong Le and the Pathet Lao, supplied by a Soviet airlift; the French unhelpful, the British coming along.{1} By Eisenhower''s account, Lemnitzer reports that, if the United States must intervene, the current plan has its forces hold Vientiane and Luang Prabang, leaving the countryside to the Laotians. Eisenhower: if force must be used, "clear up the problem completely." Herter reports that the French are not backing the effort to get Souvanna Phouma to resign, nor will they recognize Boun Oum. Eisenhower says he will send de Gaulle a message at once.{2}'
-    n: 'FRUS 1961–63, XXIV, docs. [1](https://history.state.gov/historicaldocuments/frus1961-63v24/d1), [2](https://history.state.gov/historicaldocuments/frus1961-63v24/d2). [[w.watson-into-the-missile-age]], 655 (the president "followed the situation in meetings with his advisers, including Gates and Douglas, on 2 and 3 January"; the Laotian national assembly "formally recognized the Boun Oum government on 3 January, giving it full legal status"; not Herter, Dulles or Lemnitzer, nor the vote of 41–0); [[w.eisenhower-white-house-years]], 610–11. The Assembly''s vote of 41 to 0, which this line gave, was taken on Jan. 3 (Keesing''s Contemporary Archives, Mar. 11–18, 1961, 17976), and is an act of its own. See [[cal.1960-08-09.laos]]. The time is the first day''s. Names: Lemnitzer, Dulles, Kong Le, Boun Oum, Eisenhower, Herter, Gates.'
+    c: 'Eisenhower confers on Laos, Jan. 2 and 3, with Herter, Gates, Dulles and Lemnitzer. Boun Oum''s forces against Kong Le and the Pathet Lao, supplied by a Soviet airlift; the French unhelpful, the British coming along.{1} By Eisenhower''s account, Lemnitzer reports that, if the United States must intervene, the current plan has its forces hold Vientiane and Luang Prabang, leaving the countryside to the Laotians. Eisenhower: if force must be used, "clear up the problem completely." Herter reports that the French are not backing the effort to get Souvanna Phouma to resign, nor will they recognize Boun Oum. Eisenhower says he will send de Gaulle a message at once.{2} Eisenhower: "The French! The older I get, the more disgusted with them I am—not the French people but their governments. De Gaulle is as bad as any of the previous ones."{3} Eisenhower: "if one finds it necessary to use force, one should use enough force to ensure that this situation is cured"; "It is important not to leave a running sore or to fight under self-imposed limitations as we had in Korea."{4} Merchant reports that only Thailand, the Philippines and South Vietnam back U.S. policy without reserve, that the British, Australians and New Zealanders "did not fully share our views," and that the French "were being completely obstructive"; Herter calls them "deplorably weak."{5}'
+    n: 'FRUS 1961–63, XXIV, docs. [1](https://history.state.gov/historicaldocuments/frus1961-63v24/d1), [2](https://history.state.gov/historicaldocuments/frus1961-63v24/d2). [[w.watson-into-the-missile-age]], 655 (the president "followed the situation in meetings with his advisers, including Gates and Douglas, on 2 and 3 January"; the Laotian national assembly "formally recognized the Boun Oum government on 3 January, giving it full legal status"; not Herter, Dulles or Lemnitzer, nor the vote of 41–0); [[w.eisenhower-white-house-years]], 610–11; [[w.rust-before-the-quagmire]], 252 (the conference of Jan. 2); [[w.rust-before-the-quagmire]], 252; [[w.rust-before-the-quagmire]], 251–52 and n.65 (the Jan. 2 discussion of the plan and of the French; not the de Gaulle message or the Souvanna resignation). The Assembly''s vote of 41 to 0, which this line gave, was taken on Jan. 3 (Keesing''s Contemporary Archives, Mar. 11–18, 1961, 17976), and is an act of its own. Check: Rust (252) gives Eisenhower as saying "use enough force to ensure that this situation is cured"; the line''s "clear up the problem completely" is not on the page. See [[cal.1960-08-09.laos]]. The time is the first day''s. Names: Lemnitzer, Dulles, Kong Le, Boun Oum, Eisenhower, Herter, Gates, Merchant.'
     src:
-      c: d2ee6d30
+      c: 68c1dac1
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d1: 1'
         - 'w.watson-into-the-missile-age 655: ?'
         - 'w.eisenhower-white-house-years 610–11: 2'
-    tags: [name:eisenhower-dwight-d, name:herter-christian-a, name:gates-thomas-s-jr, name:dulles-allen-w, name:lemnitzer-lyman-l, name:kong-le, name:boun-oum-na-champassak, a:polity:la, a:polity:pathet-lao, a:polity:us, a:place:vientiane, a:place:luang-prabang]
+        - 'w.rust-before-the-quagmire 251–52 and n.65: ?'
+        - 'w.rust-before-the-quagmire 252: 3, 4, 5'
+    tags: [name:eisenhower-dwight-d, name:herter-christian-a, name:gates-thomas-s-jr, name:dulles-allen-w, name:lemnitzer-lyman-l, name:kong-le, name:boun-oum-na-champassak, a:polity:la, a:polity:pathet-lao, a:polity:us, a:place:vientiane, a:place:luang-prabang, name:merchant-livingston-t]
   - id: cal.1961-01-02.conservative-movement
     when: Jan. 2
     date: '1961-01-02'
@@ -319,8 +368,9 @@ entries:
     when: Jan. 2
     date: '1961-01-02'
     thread: laos
-    c: The Defense Department announces "normal precautionary actions" to raise the readiness of forces in the Pacific.
-    n: '[[w.watson-into-the-missile-age]], 655 (the announcement; the United States had called for a meeting of the SEATO Council; not the forces or the hour). To check: *New York Times*, [Jan. 1](https://timesmachine.nytimes.com/timesmachine/1961/01/01/issue.html), [Jan. 2](https://timesmachine.nytimes.com/timesmachine/1961/01/02/issue.html), and [Jan. 3, 1961](https://timesmachine.nytimes.com/timesmachine/1961/01/03/issue.html) (cited by [[w.watson-into-the-missile-age]], 655 n.151). See [[cal.1961-01-02.laos]].'
+    c: The Defense Department announces "normal precautionary actions" to raise the readiness of forces in the Pacific. It says Eisenhower ordered the measures, to raise readiness and airlift capacity, after a White House conference; alerts are reported at major bases in the United States and the Pacific.
+    n: '[[w.watson-into-the-missile-age]], 655 (the announcement; the United States had called for a meeting of the SEATO Council; not the forces or the hour); "Laos: Leftist Advance Reported," [*Facts on File*, Jan. 11, 1961](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1363-1961-01-11-Fof-b-LPP.doc) (from "It says Eisenhower ordered the measures, to"). To check: *New York Times*, [Jan. 1](https://timesmachine.nytimes.com/timesmachine/1961/01/01/issue.html), [Jan. 2](https://timesmachine.nytimes.com/timesmachine/1961/01/02/issue.html), and [Jan. 3, 1961](https://timesmachine.nytimes.com/timesmachine/1961/01/03/issue.html) (cited by [[w.watson-into-the-missile-age]], 655 n.151). See [[cal.1961-01-02.laos]]. Names: Eisenhower.'
+    tags: [name:eisenhower-dwight-d]
   - id: cal.1961-01-02.rules
     when: Jan. 2
     date: '1961-01-02'
@@ -592,7 +642,7 @@ entries:
     place: vientiane
     thread: laos
     c: The Boun Oum Government, in a Note to Hammarskjöld, says North Vietnamese forces, about six battalions, have attacked Nong Het, Ban Ban and the Plain of Jars and occupied several important points in Xieng Khouang province.
-    n: '[[w.keesings-contemporary-archives]], 17978. To check: the Note (United Nations Security Council document). See [[cal.1960-12-30.laos-5]]. Names: Hammarskjöld, Boun Oum.'
+    n: '[[w.keesings-contemporary-archives]], 17978; "Laos: Leftist Advance Reported," [*Facts on File*, Jan. 11, 1961](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1363-1961-01-11-Fof-b-LPP.doc) (the protest to Hammarskjöld, made public Jan. 3). To check: the Note (United Nations Security Council document). See [[cal.1960-12-30.laos-5]]. Names: Hammarskjöld, Boun Oum.'
     tags: [name:hammarskjold-dag, name:boun-oum-na-champassak, a:place:plain-of-jars, a:place:xieng-khouang]
   - id: cal.1961-01-02.soviet-union
     when: Jan. 2
@@ -724,6 +774,31 @@ entries:
     c: The State Department pushes for further briefings of the new Administration on the Cuba operation.
     n: '[FRUS 1961–63, X–XII, microfiche supp., doc. 237](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d237) (Barnes''s material for the policy meeting of Jan. 3). Made public: FRUS 1961–63, X–XII, microfiche supplement (2021). See [[cal.1961-01-02.cuba-bay-of-pigs]]. Check: the days.'
     tags: [a:polity:cu]
+  - id: cal.1961-01-02.laos-5
+    when: Jan. 2
+    date: '1961-01-02'
+    place: vientiane
+    thread: laos
+    c: Bouavan Norasing says loyal troops report Chinese Communist soldiers among the rebels who attacked Phong Saly on Dec. 31, that Xieng Khouang's surrender cannot be confirmed, that the loss of Phong Saly is apparently due to the garrison commander Col. Khammouane Boupha's declaration of neutrality, and that Soviet Il transports are supplying the rebels through a captured airfield on the Plain of Jars.
+    n: '"Laos: Leftist Advance Reported," [*Facts on File*, Jan. 11, 1961](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1363-1961-01-11-Fof-b-LPP.doc). Names: Bouavan Norasing, Boupha.'
+    tags: [name:bouavan-norasing, name:khammouane-boupha]
+  - id: cal.1961-01-02.laos-8
+    when: Jan. 2
+    date: '1961-01-02'
+    place: bangkok
+    thread: laos
+    also: [thailand]
+    c: The SEATO Council's representatives meet at Bangkok to hear the U.S. charges; after it Secretary General Pote Sarasin says there is circumstantial evidence of Communist ground intervention in Laos, its scale unknown, and that two North Vietnamese prisoners have been taken.
+    n: '[*Asian Recorder*, Feb. 5–11, 1961](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1363-1961-Asian-a-JZW.pdf#page=3), 3780. "Laos: Leftist Advance Reported," [*Facts on File*, Jan. 11, 1961](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1363-1961-01-11-Fof-b-LPP.doc). Names: Pote Sarasin.'
+    tags: [name:sarasin-pote]
+  - id: cal.1961-01-02.laos-9
+    when: Jan. 2
+    date: '1961-01-02'
+    place: london
+    thread: laos
+    c: A British Foreign Office spokesman says the government has no confirmation of regular North Vietnamese units crossing the border or of Russian planes dropping parachutists, proposes no ministerial SEATO meeting at present, and wants above all to stop the fighting by diplomacy, discussing how with the United States; it still awaits Boun Oum's reply on reviving the Commission and is trying at Vientiane to persuade him. Home has met the U.S. Ambassador, John Hay Whitney, to urge the Commission's reconstitution.
+    n: '[*Asian Recorder*, Feb. 5–11, 1961](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1363-1961-Asian-a-JZW.pdf#page=3), 3780. (the spokesman); "Laos: Leftist Advance Reported," [*Facts on File*, Jan. 11, 1961](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1363-1961-01-11-Fof-b-LPP.doc). (Home and Whitney). Names: Boun Oum, Home, Whitney.'
+    tags: [name:boun-oum-na-champassak, name:douglas-home-alec, name:whitney-john-h]
   - id: cal.1961-01-03.rules
     when: Jan. 3
     date: '1961-01-03'
@@ -1271,9 +1346,9 @@ entries:
     date: '1961-01-03'
     place: xieng-khouang
     thread: laos
-    c: The Government claims that its parachutists have recaptured Xieng Khouang.
-    n: '[[w.keesings-contemporary-archives]], 17976. See [[cal.1960-12-31.laos-2]].'
-    tags: [a:place:xieng-khouang]
+    c: The Government claims that its parachutists have recaptured Xieng Khouang. Bouavan Norasing says on Jan. 3 that Xieng Khouang fell to the rebels on Jan. 1 and was retaken on Jan. 2.
+    n: '[[w.keesings-contemporary-archives]], 17976; "Laos: Leftist Advance Reported," [*Facts on File*, Jan. 11, 1961](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1363-1961-01-11-Fof-b-LPP.doc) (from "Bouavan Norasing says on Jan. 3 that"). See [[cal.1960-12-31.laos-2]]. Names: Bouavan Norasing.'
+    tags: [a:place:xieng-khouang, name:bouavan-norasing]
   - id: cal.1961-01-03.laos-3
     when: Jan. 3
     date: '1961-01-03'
@@ -1295,8 +1370,8 @@ entries:
     date: '1961-01-03'
     place: washington
     thread: laos
-    c: The State Department alleges that Soviet and North Vietnamese aircraft have made at least 180 sorties into Laos since mid-December to drop war material to Kong Le's forces, and that substantial numbers of North Vietnamese have been parachuted into the battle areas.
-    n: '[[w.keesings-contemporary-archives]], 17977. See [[cal.1961-01-03.laos]]. Names: Kong Le.'
+    c: The State Department alleges that Soviet and North Vietnamese aircraft have made at least 180 sorties into Laos since mid-December to drop war material to Kong Le's forces, and that substantial numbers of North Vietnamese have been parachuted into the battle areas. The department adds that 34 flights were made during the battle for Vientiane, Dec. 3–14, and that North Vietnamese military personnel were carried in to reinforce Kong Le.
+    n: '[[w.keesings-contemporary-archives]], 17977; "Laos: Leftist Advance Reported," [*Facts on File*, Jan. 11, 1961](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1363-1961-01-11-Fof-b-LPP.doc) (the airlift, the 180 flights and the planes'' registry numbers). [*Asian Recorder*, Feb. 5–11, 1961](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1363-1961-Asian-a-JZW.pdf#page=3), 3780 (from "The department adds that 34 flights were"). See [[cal.1961-01-03.laos]]. Names: Kong Le.'
     tags: [name:kong-le, a:polity:la]
   - id: cal.1961-01-03.laos-6
     when: Jan. 3
@@ -1467,7 +1542,7 @@ entries:
     thread: laos
     also: [united-nations]
     c: Zellweger has an audience with the King. The King agrees to a policy of internal peace and strict neutrality and to a national government on the broadest legal base; he would be glad of Souvanna Phouma's return, a place kept open for him. He favours regularizing the provisional government and advises it to seek the Assembly's vote of confidence. He agrees to a statute of neutrality recognized by the Powers.
-    n: 'Hammarskjöld to Steeves, New York, Jan. 3, 1961 (letter), [file p. 4](https://weburn.kb.se/handskrifter/559/004351559,7000006.pdf#page=4) (Hammarskjöld papers, Royal Library, Stockholm). See [[cal.1960-12-30.laos-7]]. Names: Zellweger, Savang Vatthana, Souvanna Phouma. Check: the day; after Zellweger''s return to Vientiane on Dec. 30 and Hammarskjöld''s cable of that day.'
+    n: 'Hammarskjöld to Steeves, New York, Jan. 3, 1961 (letter), [file p. 4](https://weburn.kb.se/handskrifter/559/004351559,7000006.pdf#page=4) (Hammarskjöld papers, Royal Library, Stockholm). [[w.urquhart-hammarskjold]], 365 (the King favours internal peace and neutrality, and a statute of neutrality). See [[cal.1960-12-30.laos-7]]. Names: Zellweger, Savang Vatthana, Souvanna Phouma. Check: the day; after Zellweger''s return to Vientiane on Dec. 30 and Hammarskjöld''s cable of that day.'
     tags: [name:zellweger, name:savang-vatthana, name:souvanna-phouma]
   - id: cal.1961-01-03.laos-9
     when: Jan. 3
@@ -1485,6 +1560,30 @@ entries:
     c: 'The UN Conciliation Commission for the Congo arrives at Léopoldville. Its first task: to work out with the Chief of State its itinerary in the provinces and the list of persons it should see.'
     n: '[Report of the United Nations Conciliation Commission for the Congo, UN doc. A/4711 (Mar. 20, 1961), par. 13, p. 6](https://documents.un.org/api/symbol/access?s=A/4711&l=en&t=pdf). See [[cal.1961-01-03.congo]]; [[cal.1960-12-19.congo-2]].'
     tags: [a:polity:zr, a:place:leopoldville]
+  - id: cal.1961-01-03.laos-12
+    when: Jan. 3
+    date: '1961-01-03'
+    place: moscow
+    thread: laos
+    also: [soviet-union]
+    c: '*Pravda* charges that the U.S. deployment of naval vessels and 1,200 Marines to the South China Sea is an intervention in Laos.'
+    n: '"Laos: Leftist Advance Reported," [*Facts on File*, Jan. 11, 1961](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1363-1961-01-11-Fof-b-LPP.doc).'
+  - id: cal.1961-01-03.laos-13
+    when: Jan. 3–5
+    date: '1961-01-03'
+    place: moscow
+    thread: laos
+    also: [soviet-union]
+    c: Britain's proposal to revive the International Commission is reported repeated at Moscow and rejected by the Soviet Government, which stands on recognizing Souvanna Phouma's government; the competing Laotian regimes' demands for recognition by the Commission are said to block its revival.
+    n: '"Laos: Leftist Advance Reported," [*Facts on File*, Jan. 11, 1961](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1363-1961-01-11-Fof-b-LPP.doc). Names: Souvanna Phouma.'
+    tags: [name:souvanna-phouma]
+  - id: cal.1961-01-03.laos-11
+    when: Jan. 3–18
+    date: '1961-01-03'
+    thread: laos
+    c: Seven U-2 reconnaissance missions photograph North Vietnamese and Chinese lines of communication into Laos, searching for Communist units. The photography "did not substantiate the Laotian claims" of foreign intervention, a CIA history says.
+    n: '[[w.rust-before-the-quagmire]], 253 (the words, quoted from a CIA history of reconnaissance). Made public: [[w.rust-before-the-quagmire]] (2012). To check: Pedlow and Welzenbach, "Central Intelligence Agency", 221 (cited by [[w.rust-before-the-quagmire]], 253 n.69). Check: the day each flew. Check: the history''s title and page (Rust gives no note number for the sentence).'
+    aliases: [cal.1961-01.laos-20]
   - id: cal.1961-01-04.cuba-bay-of-pigs
     when: Jan. 4
     date: '1961-01-04'
@@ -1623,7 +1722,7 @@ entries:
     follows:
       - cal.1961-01-04.laos-2
     c: After the SEATO Council's meeting, its secretary general, Pote Sarasin of Thailand, says publicly there is no proof that North Vietnamese troops have intervened in Laos.
-    n: '[[w.watson-into-the-missile-age]], 655. To check: *New York Times*, [Jan. 5](https://timesmachine.nytimes.com/timesmachine/1961/01/05/issue.html), [Jan. 11](https://timesmachine.nytimes.com/timesmachine/1961/01/11/issue.html), and [Jan. 12, 1961](https://timesmachine.nytimes.com/timesmachine/1961/01/12/issue.html) (cited by [[w.watson-into-the-missile-age]], 655 n.153). See [[cal.1961-01-04.laos-2]]. Names: Sarasin.'
+    n: '[[w.watson-into-the-missile-age]], 655; "Laos: Leftist Advance Reported," [*Facts on File*, Jan. 11, 1961](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1363-1961-01-11-Fof-b-LPP.doc) (Pote''s ''nothing definite'' after the second Council meeting). To check: *New York Times*, [Jan. 5](https://timesmachine.nytimes.com/timesmachine/1961/01/05/issue.html), [Jan. 11](https://timesmachine.nytimes.com/timesmachine/1961/01/11/issue.html), and [Jan. 12, 1961](https://timesmachine.nytimes.com/timesmachine/1961/01/12/issue.html) (cited by [[w.watson-into-the-missile-age]], 655 n.153). See [[cal.1961-01-04.laos-2]]. Names: Sarasin.'
     tags: [name:sarasin-pote, a:polity:th, a:polity:la]
   - id: cal.1961-01-04.congress-2
     when: Jan. 4
@@ -2006,13 +2105,27 @@ entries:
     when: Jan. 4
     date: '1961-01-04'
     thread: laos
-    c: The National Assembly, in an extraordinary session opened by King Savang Vatthana on Jan. 3, votes confidence in the Boun Oum government, 41 to 0, 11 abstaining.
-    n: 'Steeves to Hammarskjöld, Washington, Jan. 5, 1961 (letter), [file p. 3](https://weburn.kb.se/handskrifter/559/004351559,7000006.pdf#page=3) (the vote "yesterday"); Lao Permanent Mission to the Secretary-General, note no. 6/MPL/ONU, New York, Jan. 12, 1961, [file p. 3](https://weburn.kb.se/handskrifter/559/004351559,7000007.pdf#page=3) (the Assembly''s act of Jan. 4); Lao Government, aide-mémoire, undated, [file p. 8](https://weburn.kb.se/handskrifter/559/004351559,7000010.pdf#page=8) (Boun Oum''s declaration before the Assembly Jan. 3, the Government installed Jan. 4) (Hammarskjöld papers, Royal Library, Stockholm). Keesing''s Contemporary Archives, Mar. 11–18, 1961, [17976](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1363-1961-xx-xx-ks-a-JZW.pdf) (the unanimous vote of confidence at an extraordinary session of Jan. 3, 1961, opened by the King; 41 of the 59 deputies present, the rest fled or with Quinim Pholsena; not the abstentions). [FRUS 1961–63, XXIV, doc. 3](https://history.state.gov/historicaldocuments/frus1961-63v24/d3) (Herter at the NSC, Jan. 5, 1961: the government "legalized" by the Parliament, 41 to 0, with eleven abstentions; not the day or the King). [[w.eisenhower-white-house-years]], 612 (41–0, with 11 abstentions; "the final weeks" of the administration). [[w.watson-into-the-missile-age]], 655 (the Assembly''s formal recognition of the Boun Oum government, Jan. 3; not the vote). The President''s News Conference of January 18, 1961, [1960–61 Pub. Papers 1040](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=1092), 1049 (Phoumi''s government "now approved by the Parliament"). Keesing''s dates the session and the vote Jan. 3, 1961, and Watson the recognition the same day; Steeves''s letter of Jan. 5, the Lao note of Jan. 12 and the Lao aide-mémoire, records of the time, settle the vote on Jan. 4. Names: Boun Oum, Savang Vatthana. Check: the abstentions; Keesing''s has 41 of the 59 deputies present and the vote unanimous, which leaves no room for 11 abstaining.'
+    c: The National Assembly, in an extraordinary session opened by King Savang Vatthana on Jan. 3, votes confidence in the Boun Oum government, 41 to 0, 11 abstaining.{1} Six of the ministers, Finance and Interior among them, are relatives of Boun Oum, who installs himself and his retinue in the villa formerly occupied by Sounthone.{2}
+    n: 'Steeves to Hammarskjöld, Washington, Jan. 5, 1961 (letter), [file p. 3](https://weburn.kb.se/handskrifter/559/004351559,7000006.pdf#page=3) (the vote "yesterday"); Lao Permanent Mission to the Secretary-General, note no. 6/MPL/ONU, New York, Jan. 12, 1961, [file p. 3](https://weburn.kb.se/handskrifter/559/004351559,7000007.pdf#page=3) (the Assembly''s act of Jan. 4); Lao Government, aide-mémoire, undated, [file p. 8](https://weburn.kb.se/handskrifter/559/004351559,7000010.pdf#page=8) (Boun Oum''s declaration before the Assembly Jan. 3, the Government installed Jan. 4) (Hammarskjöld papers, Royal Library, Stockholm). Keesing''s Contemporary Archives, Mar. 11–18, 1961, [17976](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1363-1961-xx-xx-ks-a-JZW.pdf) (the unanimous vote of confidence at an extraordinary session of Jan. 3, 1961, opened by the King; 41 of the 59 deputies present, the rest fled or with Quinim Pholsena; not the abstentions). [FRUS 1961–63, XXIV, doc. 3](https://history.state.gov/historicaldocuments/frus1961-63v24/d3) (Herter at the NSC, Jan. 5, 1961: the government "legalized" by the Parliament, 41 to 0, with eleven abstentions; not the day or the King). [[w.eisenhower-white-house-years]], 612 (41–0, with 11 abstentions; "the final weeks" of the administration); [[w.dommen-conflict-in-laos-1964]], 175; [[w.toye-laos]], 161 n.58 (approved by 41 deputies in a session at Vientiane on 4 January 1961); [[w.rust-before-the-quagmire]], 254 (the investiture of the government; not the Jan. 3 sitting, the vote or the abstentions). [[w.watson-into-the-missile-age]], 655 (the Assembly''s formal recognition of the Boun Oum government, Jan. 3; not the vote). The President''s News Conference of January 18, 1961, [1960–61 Pub. Papers 1040](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=1092), 1049 (Phoumi''s government "now approved by the Parliament"). Keesing''s dates the session and the vote Jan. 3, 1961, and Watson the recognition the same day; Steeves''s letter of Jan. 5, the Lao note of Jan. 12 and the Lao aide-mémoire, records of the time, settle the vote on Jan. 4. Check: the vote; Dommen (175) has the Cabinet unanimously endorsed on Jan. 4, with no tally, abstentions or royal opening; the 41 to 0 and the Jan. 3 opening are not on this page. Names: Boun Oum, Savang Vatthana, Sounthone. Check: the abstentions; Keesing''s has 41 of the 59 deputies present and the vote unanimous, which leaves no room for 11 abstaining.'
+    src:
+      c: c9b1f9f1
+      rows:
+        - 'https://weburn.kb.se/handskrifter/559/004351559,7000006.pdf#page=3: 1'
+        - 'https://weburn.kb.se/handskrifter/559/004351559,7000007.pdf#page=3: 1'
+        - 'https://weburn.kb.se/handskrifter/559/004351559,7000010.pdf#page=8: 1'
+        - 'https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1363-1961-xx-xx-ks-a-JZW.pdf: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d3: 1'
+        - 'w.eisenhower-white-house-years 612: ?'
+        - 'w.watson-into-the-missile-age 655: ?'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=1092: 1'
+        - 'w.dommen-conflict-in-laos-1964 175: 2'
+        - 'w.toye-laos 161 n.58: ?'
+        - 'w.rust-before-the-quagmire 254: ?'
     gloss:
       title: Commentary
       text:
         - 'Eisenhower (1965): his administration left "a legacy of strife and confusion in Laos," which he regretted deeply, but also a correct policy of supporting the Boun Oum government against aggression from outside ([[w.eisenhower-white-house-years]], 612).'
-    tags: [name:boun-oum-na-champassak, name:savang-vatthana]
+    tags: [name:boun-oum-na-champassak, name:savang-vatthana, name:sounthone]
     variants:
       - field: date
         value: '1961-01-03'
@@ -2034,6 +2147,18 @@ entries:
     c: Lay sends the NSC the views of the Joint Chiefs on the draft policy NSC 6021, Missiles and Military Space Programs.
     n: '[FRUS 1961–63, VII–IX, microfiche supp., doc. 226](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d226) (item 6: "the views of the Joint Chiefs of Staff, transmitted by the reference memorandum of January 4, 1961"). Made public: FRUS 1961–63, VII–IX, microfiche supplement (1997). To check: the Executive Secretary''s memorandum for the NSC, Jan. 4, 1961 (cited by FRUS 1961–63, VII–IX, microfiche supp., doc. 226). See [[cal.1961-01-05.space]] (the Chiefs'' objections, as Gray and Lemnitzer put them to the Council). Names: Lay. Check: the memorandum and the Chiefs'' views, not printed. Check: the place.'
     tags: [name:lay-james-s-jr]
+  - id: cal.1961-01-04.laos-5
+    when: Jan. 4
+    date: '1961-01-04'
+    place: moscow
+    thread: laos
+    also: [soviet-union]
+    follows:
+      - cal.1960-12-31.laos
+    c: 'Thompson, at Moscow, delivers to Vasili Kuznetsov, first deputy foreign minister, an unpublicized protest against the Soviet airlift: the U.S. views the situation "with grave concern," asks Moscow to stop North Vietnamese interference in Laos, and will honor its SEATO commitments. Kuznetsov agrees to pass it to Khrushchev and calls the SEATO remark an attempt "to frighten" the Soviet Union; Thompson: it is there so that the Soviet government "would understand the seriousness of [the] situation." The Soviets answer that threats have "never proved successful in relations with the Soviet Union. Force can always be met by force." Eisenhower had approved a State proposal for "a sober warning" to Khrushchev: the U.S. is moving its forces so that the legitimate government will not be destroyed, and will not be "caught napping" in a major war.'
+    n: '[[w.rust-before-the-quagmire]], 252–253 and n.68 (the words, quoted); [[w.rust-before-the-quagmire]], 252. Made public: [[w.rust-before-the-quagmire]] (2012). To check: Moscow to State, Jan. 4, and memorandum, Jan. 10 (Eisenhower Library) (cited by [[w.rust-before-the-quagmire]], 253 n.68). Names: Thompson, Kuznetsov, Khrushchev, Eisenhower.'
+    tags: [name:thompson-llewellyn-e, name:kuznetsov-vasily-v, name:khrushchev-nikita-s, name:eisenhower-dwight-d]
+    aliases: [cal.1961-01-04.laos-6]
   - id: cal.1961-01-05.economy
     when: Jan. 5
     date: '1961-01-05'
@@ -2065,7 +2190,7 @@ entries:
       - cal.1961-01-05.defense-3
     part_of: cal.1961-01-05.transition-and-staff-nsc
     c: 'The NSC on Laos: the Joint Chiefs on limited war in Southeast Asia.{1} Herter objects to its paragraph 9, which says indecision and a Defense–State conflict over Laos could start a conflict the U.S. wants to avoid. Lemnitzer says the Chiefs thought the U.S. should have built up Phoumi when Kong Le rebelled in August. Herter says Souvanna Phouma headed the recognized government and the allies backed him, and arming Phoumi then would have meant arming rebels. Eisenhower says "indecision" must come out and one agency may not charge another with dereliction: small forces used early beat larger forces later, but when to use them is a political judgment. Lemnitzer: the Chiefs long frustrated on Laos; the criticism of another department to come out.{2}'
-    n: '[FRUS 1961–63, VII–IX, microfiche supp., doc. 226](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d226) (item 5). [FRUS 1958–60, III, doc. 134](https://history.state.gov/historicaldocuments/frus1958-60v03/d134) (n. 4: the JCS report was discussed at the NSC meeting of Jan. 5, 1961; Boggs''s memorandum of discussion, Eisenhower Library, Whitman File, NSC Records). FRUS 1961–63, XXIV, doc. [3](https://history.state.gov/historicaldocuments/frus1961-63v24/d3). [[w.watson-into-the-missile-age]], 746 (Lemnitzer''s briefing; no "radical allocation" of resources to limited war); [[w.poole-joint-chiefs-of-staff]], 123 (Herter objects to the Chiefs'' report criticizing indecision and State-Defense "conflicts"). See [[cal.1960-08-09.laos]]. Names: Eisenhower, H, e, r, t, ,,  , L, m, n, i, z, K, o, g, S, u, v, a, P, h.'
+    n: '[FRUS 1961–63, VII–IX, microfiche supp., doc. 226](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d226) (item 5). [FRUS 1958–60, III, doc. 134](https://history.state.gov/historicaldocuments/frus1958-60v03/d134) (n. 4: the JCS report was discussed at the NSC meeting of Jan. 5, 1961; Boggs''s memorandum of discussion, Eisenhower Library, Whitman File, NSC Records). FRUS 1961–63, XXIV, doc. [3](https://history.state.gov/historicaldocuments/frus1961-63v24/d3). [[w.watson-into-the-missile-age]], 746 (Lemnitzer''s briefing; no "radical allocation" of resources to limited war); [[w.poole-joint-chiefs-of-staff]], 123 (Herter objects to the Chiefs'' report criticizing indecision and State-Defense "conflicts"). See [[cal.1960-08-09.laos]]. Names: Eisenhower, Herter, Lemnitzer, Kong Le, Souvanna Phouma, Phoumi.'
     src:
       c: c93ba2b4
       rows:
@@ -2592,7 +2717,7 @@ entries:
     date: '1961-01-05'
     thread: laos
     c: Ban Ban falls to the left-wing forces.
-    n: '[[w.keesings-contemporary-archives]], 17976. See [[cal.1960-12-31.laos-2]].'
+    n: '[[w.keesings-contemporary-archives]], 17976; "Laos: Leftist Advance Reported," [*Facts on File*, Jan. 11, 1961](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1363-1961-01-11-Fof-b-LPP.doc) (Hanoi radio''s report of Ban Ban taken). Check: Facts on File gives Hanoi radio''s report of Ban Ban taken on Jan. 6. Check: the *Facts on File* of Jan. 11, 1961 gives Hanoi radio''s claim that the pro-Communist forces took Ban Ban on Jan. 6, not Jan. 5. See [[cal.1960-12-31.laos-2]].'
   - id: cal.1961-01-05.laos-4
     when: Jan. 5
     date: '1961-01-05'
@@ -2777,9 +2902,9 @@ entries:
     when: Jan. 5
     date: '1961-01-05'
     thread: laos
-    c: The King, by Royal Ordinance No. 1, sanctions the Government confirmed by the National Assembly's act of Jan. 4.
-    n: 'Lao Permanent Mission to the Secretary-General, note no. 6/MPL/ONU, New York, Jan. 12, 1961, quoting the Government''s note, [file p. 3](https://weburn.kb.se/handskrifter/559/004351559,7000007.pdf#page=3) (Hammarskjöld papers, Royal Library, Stockholm). See [[cal.1961-01-20.laos-4]]. Names: Savang Vatthana. Check: the ordinance itself not seen.'
-    tags: [name:savang-vatthana]
+    c: The King, by Royal Ordinance No. 1, sanctions the Government confirmed by the National Assembly's act of Jan. 4. Boun Oum's cabinet takes the oath before the King at a Buddhist temple in Vientiane.
+    n: 'Lao Permanent Mission to the Secretary-General, note no. 6/MPL/ONU, New York, Jan. 12, 1961, quoting the Government''s note, [file p. 3](https://weburn.kb.se/handskrifter/559/004351559,7000007.pdf#page=3) (Hammarskjöld papers, Royal Library, Stockholm). [*Asian Recorder*, Feb. 5–11, 1961](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1363-1961-Asian-a-JZW.pdf#page=3), 3780–81 (from "Boun Oum''s cabinet takes the oath before"). See [[cal.1961-01-20.laos-4]]. Names: Savang Vatthana, Boun Oum. Check: the ordinance itself not seen.'
+    tags: [name:savang-vatthana, name:boun-oum-na-champassak]
   - id: cal.1961-01-05.south-asia
     when: Jan. 5
     date: '1961-01-05'
@@ -2817,6 +2942,40 @@ entries:
     c: Figueres is invited to come to Washington as soon as possible, on the Trujillo program.
     n: '[FRUS 1961–63, X, doc. 13](https://history.state.gov/historicaldocuments/frus1961-63v10/d13) (Barnes to Dulles, Jan. 5). Made public: FRUS 1961–63, X (1997). See [[cal.1960-12-29.latin-america-dominican-republic]]. Names: Figueres. Check: who invited him, and the day.'
     tags: [name:figueres-ferrer-jose-pepe, ok:fields-place, a:place:washington]
+  - id: cal.1961-01-05.laos-7
+    when: Jan. 5
+    date: '1961-01-05'
+    place: vientiane
+    thread: laos
+    c: The *New York Times* reports from Vientiane that the alleged invasion apparently was a feint by two North Vietnamese battalions based near Nong Het to draw loyal troops from attacks in the Plain of Jars by Kong Le's and Pathet Lao forces, but that Soviet aircraft have landed supplies for the rebels and are said to have dropped rebel paratroops into areas under attack.
+    n: '"Laos: Leftist Advance Reported," [*Facts on File*, Jan. 11, 1961](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1363-1961-01-11-Fof-b-LPP.doc). To check: *New York Times*, Jan. 6, 1961 (cited by *Facts on File*). Names: Kong Le.'
+    tags: [name:kong-le]
+  - id: cal.1961-01-05.laos-8
+    when: Jan. 5
+    date: '1961-01-05'
+    place: vientiane
+    thread: laos
+    c: The Laotian Government claims to have defeated rebel forces near Xieng Khouang and to have retaken a strategic road junction near Luang Prabang.
+    n: '"Laos: Leftist Advance Reported," [*Facts on File*, Jan. 11, 1961](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1363-1961-01-11-Fof-b-LPP.doc). Check: the place.'
+    tags: [ok:fields-place]
+  - id: cal.1961-01-05.laos-9
+    when: Jan. 5
+    date: '1961-01-05'
+    place: vientiane
+    thread: laos
+    follows:
+      - cal.1961-01-05.laos-6
+    c: Boun Oum, sworn in as premier, puts on record as his first act that he will not object to the International Commission's return "on certain conditions", chiefly that his government be recognized as the legal one before it starts work.
+    n: '[*Asian Recorder*, Feb. 5–11, 1961](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1363-1961-Asian-a-JZW.pdf#page=3), 3780–81. The order: after [[cal.1961-01-05.laos-6]], *Asian Recorder*, Feb. 5-11, 1961, 3780-81 (the first act after being sworn in). Names: Boun Oum.'
+    tags: [name:boun-oum-na-champassak]
+  - id: cal.1961-01-05.laos-10
+    when: Jan. 5
+    date: '1961-01-05'
+    thread: laos
+    also: [south-asia]
+    c: India's Congress Party, at its annual convention at Bhavnagar, adopts resolutions, said to have been written by Nehru himself, calling for Laos to become an "uncommitted area".
+    n: '"Laos: Leftist Advance Reported," [*Facts on File*, Jan. 11, 1961](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1363-1961-01-11-Fof-b-LPP.doc). Names: Nehru.'
+    tags: [name:nehru-jawaharlal]
   - id: cal.1961-01-06.berlin-and-vienna
     when: Jan. 6
     date: '1961-01-06'
@@ -2906,11 +3065,12 @@ entries:
     date: '1961-01-06'
     thread: laos
     c: CINCPAC, instructed from Washington, reduces Joint Task Force 116's alert. The 773d Troop Carrier Squadron's C-130s had reached Clark Jan. 2; de Gaulle refused French part in a SEATO intervention Jan. 5.
-    n: '[[w.futrell-united-states-air-force]], 58. See [[cal.1960-12-14.laos]].'
+    n: '[[w.futrell-united-states-air-force]], 58; [[w.rust-before-the-quagmire]], 253 (the alert down to DEFCON-3 by Jan. 7); [[w.rust-before-the-quagmire]], 253 (the reduction of the alert; not the day or the other items). Check: the day the alert is reduced to DEFCON-3; Rust gives Jan. 7 (p. 253). See [[cal.1960-12-14.laos]].'
     src:
       c: e0133066
       rows:
         - 'w.futrell-united-states-air-force 58: all'
+        - 'w.rust-before-the-quagmire 253: ?'
     time_range:
       - 1961-01-06T19:00Z
       - 1961-01-07T03:00Z
@@ -3322,12 +3482,13 @@ entries:
     thread: laos
     also: [vietnam-congress-mansfield]
     c: 'Souvanna Phouma, in Cambodia, to Mansfield by letter, through the State Department: Washington exaggerates the Communist threat in Laos, "at the most" 100 Laotian Communists, and blocks its neutrality, the only practicable course.'
-    n: '[[w.gibbons-u-s-government-and]], II, 10 (the letter; its day, n.22). To check: Souvanna Phouma to Mansfield, Jan. 7, 1961, translation, POF Country File, Laos, Kennedy Library (cited by [[w.gibbons-u-s-government-and]], II, 10 n.22). Names: Souvanna Phouma, Mansfield.'
+    n: '[[w.gibbons-u-s-government-and]], II, 10 (the letter; its day, n.22); [[w.rust-before-the-quagmire]], 255 (the letter to Mansfield and its attack on US policy; not the day or the figure of 100). To check: Souvanna Phouma to Mansfield, Jan. 7, 1961, translation, POF Country File, Laos, Kennedy Library (cited by [[w.gibbons-u-s-government-and]], II, 10 n.22). Names: Souvanna Phouma, Mansfield.'
     src:
       c: 51e83fcc
       rows:
         - 'w.gibbons-u-s-government-and II, 10: all'
         - 'via w.gibbons-u-s-government-and II, 10 n.22c: all'
+        - 'w.rust-before-the-quagmire 255: ?'
     tags: [name:souvanna-phouma, name:mansfield-mike, a:polity:kh, a:polity:la]
     time_range:
       - 1961-01-07T02:00Z
@@ -3686,8 +3847,16 @@ entries:
     date: '1961-01-07'
     place: washington
     thread: laos
-    c: 'The State Department issues a White Paper on its Laos policy: no American aid has been given without the Laotian Government''s knowledge and approval; no military bases are being built; Laos was never urged to join a military alliance. It ends with three steps: wider understanding of Communist aims in Laos, a clear American disavowal of any wish for a military position there, and joint measures with other nations to keep Laos independent.'
-    n: '[[w.keesings-contemporary-archives]], 17979. To check: the statement of Jan. 7, 1961 (Department of State Bulletin). Check: the word before "nations" is cut at the scan''s margin.'
+    c: 'The State Department issues a White Paper on its Laos policy: no American aid has been given without the Laotian Government''s knowledge and approval; no military bases are being built; Laos was never urged to join a military alliance.{2} It ends with three steps: wider understanding of Communist aims in Laos, a clear American disavowal of any wish for a military position there, and joint measures with other nations to keep Laos independent.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.keesings-contemporary-archives]], 17979; [[w.dommen-conflict-in-laos-1964]], 176. To check: the statement of Jan. 7, 1961 (Department of State Bulletin); Department of State Press Release No. 9, Jan. 7, 1961 (cited by [[w.dommen-conflict-in-laos-1964]], 176 n.1). Check: the word before "nations" is cut at the scan''s margin.'
+    src:
+      c: db451eed
+      rows:
+        - 'w.keesings-contemporary-archives 17979: 2, 3'
+        - 'w.dommen-conflict-in-laos-1964 176: 3'
     tags: [a:polity:la]
   - id: cal.1961-01-07.laos-6
     when: Jan. 7
@@ -3747,6 +3916,34 @@ entries:
     c: The Department instructs the Embassy at Vientiane, by telegram 733, sent also to Bangkok and CINCPAC, that the Royal Lao Government warn the Soviets one day before the first T-6 mission is flown.
     n: '[FRUS 1961–63, XXIV, doc. 4](https://history.state.gov/historicaldocuments/frus1961-63v24/d4) (n.2: "As instructed in telegram 733 to Vientiane, sent also to Bangkok and CINCPAC, January 7"; Department of State, Central Files, 751J.00/1–661). Made public: FRUS 1961–63, XXIV (1994). To check: telegram 733, Jan. 7, 1961, Department of State, Central Files, 751J.00/1–661. See [[cal.1961-01-09.laos-2]].'
     tags: [a:place:vientiane, a:place:bangkok]
+  - id: cal.1961-01-07.laos-10
+    when: Jan. 7
+    date: '1961-01-07'
+    place: vientiane
+    thread: laos
+    c: The Laotian Government says loyal troops have taken Vang Vieng, the rebels' airdrop center 65 miles north of Vientiane, but confirms the loss of several other posts and villages.
+    n: '"Laos: Leftist Advance Reported," [*Facts on File*, Jan. 11, 1961](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1363-1961-01-11-Fof-b-LPP.doc). Check: the place.'
+    tags: [ok:fields-place]
+  - id: cal.1961-01-07.laos-11
+    when: Jan. 7–8
+    date: '1961-01-07'
+    place: vientiane
+    thread: laos
+    c: Two North Vietnamese prisoners and quantities of captured Chinese arms and supplies are shown to newsmen at Vientiane to support the Government's charge of a Communist invasion.
+    n: '"Laos: Leftist Advance Reported," [*Facts on File*, Jan. 11, 1961](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1363-1961-01-11-Fof-b-LPP.doc).'
+  - id: cal.1961-01-07.laos-12
+    when: Jan. 7
+    date: '1961-01-07'
+    place: vientiane
+    thread: laos
+    c: The Laotian Government says it is ready to consider reviving the International Commission if the seven other signatories of the 1954 Geneva agreement on Indochina approve.
+    n: '"Laos: Leftist Advance Reported," [*Facts on File*, Jan. 11, 1961](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1363-1961-01-11-Fof-b-LPP.doc).'
+  - id: cal.1961-01-07.laos-13
+    when: By Jan. 7
+    date: '1961-01-07'
+    thread: laos
+    c: CINCPAC has brought the forces planned for Laos down to DEFCON-3, the rest of the Pacific Command standing at DEFCON-5.
+    n: '[[w.rust-before-the-quagmire]], 253.'
   - id: cal.1961-01-08.opinion
     when: Jan. 8
     date: '1961-01-08'
@@ -4471,6 +4668,13 @@ entries:
     c: The Soviets have not stopped their air supply of the Pathet Lao.
     n: '[FRUS 1961–63, XXIV, doc. 4](https://history.state.gov/historicaldocuments/frus1961-63v24/d4) (John Eisenhower''s paper, Jan. 9: "Despite this fact, the Soviets have not at this time ceased aerial re-supply of the Pathet Lao"). Made public: FRUS 1961–63, XXIV (1994). See [[cal.1961-01-09.laos-4]]. Check: the days.'
     tags: [a:polity:pathet-lao]
+  - id: cal.1961-01-09.laos-10
+    when: By Jan. 9
+    date: '1961-01-09'
+    thread: laos
+    c: The *New York Times* reports that Laos's armies have been trained largely by military advisers under Brig. Gen. John A. Heintges, of the "program evaluation office", its officers said to have been dropped from the active military lists to serve as civilians.
+    n: '"Laos: Leftist Advance Reported," [*Facts on File*, Jan. 11, 1961](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1363-1961-01-11-Fof-b-LPP.doc). To check: *New York Times*, Jan. 9, 1961 (cited by *Facts on File*). Names: Heintges. Check: the day.'
+    tags: [name:heintges-john-a]
   - id: cal.1961-01-10.legislatures
     when: Jan. 10
     date: '1961-01-10'
@@ -4868,8 +5072,8 @@ entries:
     when: Jan. 10
     date: '1961-01-10'
     thread: laos
-    c: Bouavan Norasing, at a press conference, says Soviet as well as North Vietnamese troops are operating with the Pathet Lao in Laotian territory.
-    n: '[[w.keesings-contemporary-archives]], 17978. See [[cal.1961-01-02.laos-7]]. Names: Norasing. Check: the place.'
+    c: Bouavan Norasing, at a press conference, says Soviet as well as North Vietnamese troops are operating with the Pathet Lao in Laotian territory. He extends the charge to Russian troops said to be operating near Ban Nale, which Laotian officials cannot locate for Western newsmen.
+    n: '[[w.keesings-contemporary-archives]], 17978; "Laos: Leftist Advance Reported," [*Facts on File*, Jan. 11, 1961](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1363-1961-01-11-Fof-b-LPP.doc) (from "He extends the charge to Russian troops"). See [[cal.1961-01-02.laos-7]]. Names: Norasing. Check: the place.'
     tags: [name:bouavan-norasing, a:polity:pathet-lao]
   - id: cal.1961-01-10.congo-3
     when: Jan. 10
@@ -4943,15 +5147,15 @@ entries:
     date: '1961-01-10'
     place: washington
     thread: laos
-    c: Herter and Menshikov, the Soviet ambassador, talk about Laos; Menshikov denies a Soviet airlift.
-    n: '[FRUS 1961–63, XXIV, doc. 6](https://history.state.gov/historicaldocuments/frus1961-63v24/d6) (n.4: Herter''s memorandum of conversation, Jan. 10, not printed; Bohlen''s account, Jan. 17). Made public: FRUS 1961–63, XXIV (1994). Names: Herter, Menshikov. Check: the conversation itself; the volume gives it only through Bohlen''s remark that Menshikov "probably" went further in the denial than he meant.'
-    tags: [name:herter-christian-a, name:menshikov-mikhail, a:polity:la]
+    c: Herter and Menshikov, the Soviet ambassador, talk about Laos; Menshikov denies a Soviet airlift. Menshikov presents a Soviet statement; neither tells newsmen its text, but it reportedly denies the legality of Boun Oum's government.
+    n: '[FRUS 1961–63, XXIV, doc. 6](https://history.state.gov/historicaldocuments/frus1961-63v24/d6) (n.4: Herter''s memorandum of conversation, Jan. 10, not printed; Bohlen''s account, Jan. 17). "Laos: Leftist Advance Reported," [*Facts on File*, Jan. 11, 1961](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1363-1961-01-11-Fof-b-LPP.doc) (from "Menshikov presents a Soviet statement; neither tells"). Made public: FRUS 1961–63, XXIV (1994). Names: Herter, Menshikov, Boun Oum. Check: the conversation itself; the volume gives it only through Bohlen''s remark that Menshikov "probably" went further in the denial than he meant.'
+    tags: [name:herter-christian-a, name:menshikov-mikhail, a:polity:la, name:boun-oum-na-champassak]
   - id: cal.1961-01-10.laos-6
     when: Jan. 10
     date: '1961-01-10'
     thread: laos
-    c: Four T–6 aircraft are brought to Laos. The first priority given them is to intercept the Soviet airlift.
-    n: '[FRUS 1961–63, XXIV, doc. 6](https://history.state.gov/historicaldocuments/frus1961-63v24/d6) (Lemnitzer''s briefing, Jan. 17). Made public: FRUS 1961–63, XXIV (1994).'
+    c: Four T–6 aircraft are brought to Laos. The first priority given them is to intercept the Soviet airlift. Four U.S. T-6 observation planes, armed with machine guns and flown by Laotian pilots trained in Thailand, and an undisclosed number of helicopters are delivered on Jan. 10 for use in remote areas without large airfields.
+    n: '[FRUS 1961–63, XXIV, doc. 6](https://history.state.gov/historicaldocuments/frus1961-63v24/d6) (Lemnitzer''s briefing, Jan. 17). "Laos: Leftist Advance Reported," [*Facts on File*, Jan. 11, 1961](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1363-1961-01-11-Fof-b-LPP.doc) (from "Four U.S. T-6 observation planes, armed with"). Made public: FRUS 1961–63, XXIV (1994). Check: the *Facts on File* of Jan. 11, 1961 adds that the helicopters were delivered with the T-6s, and that the Laotian pilots were trained in Thailand.'
     tags: [a:polity:la]
   - id: cal.1961-01-10.cuba-4
     when: Jan. 10
@@ -5141,6 +5345,22 @@ entries:
     thread: turkey
     c: 'The Constituent Assembly inaugurated. Review of the budget is among its powers. The Committee of National Unity, now its upper house, keeps an ultimate veto: where the houses differ, an average of 51 percent of the two, voting separately and weighted equally, decides.'
     n: '[FRUS 1961–63, XVI, doc. 358](https://history.state.gov/historicaldocuments/frus1961-63v16/d358). Check: the day.'
+  - id: cal.1961-01-10.laos-8
+    when: Jan. 10
+    date: '1961-01-10'
+    thread: laos
+    also: [south-asia]
+    c: Eisenhower is reported to send Nehru a personal message asking India's support for efforts to prevent Communist domination of Laos.
+    n: '"Laos: Leftist Advance Reported," [*Facts on File*, Jan. 11, 1961](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1363-1961-01-11-Fof-b-LPP.doc). Names: Eisenhower, Nehru. Check: that it was sent.'
+    tags: [name:eisenhower-dwight-d, name:nehru-jawaharlal]
+  - id: cal.1961-01-10.laos-9
+    when: Jan. 10
+    date: '1961-01-10'
+    place: bangkok
+    thread: laos
+    also: [thailand]
+    c: The SEATO Council, which has gone on discussing Laos since Jan. 2, has recommended no specific action to aid it.
+    n: '"Laos: Leftist Advance Reported," [*Facts on File*, Jan. 11, 1961](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1363-1961-01-11-Fof-b-LPP.doc).'
   - id: cal.1961-01-11.rules
     when: Jan. 11
     date: '1961-01-11'
@@ -8316,7 +8536,7 @@ entries:
       - cal.1961-01-17.laos-21
     part_of: cal.1961-01-17.laos-5
     c: 'Herter turns to Parsons on the diplomatic proposals. Parsons: none leads to a safe haven; any mechanism the Communists would accept must recognize their strength, equate the two sides and lose the country peacefully. On the ICC, Washington is discussing safeguards with the British and Canadians. Herter: Nehru''s proposal to the co-chairmen went on Dec. 15, unanswered. Parsons: Khrushchev prefers a 14-nation conference; the Thais and anti-Communist Asians distrust the Commission, and Sihanouk doubts it. The proposal before the British and Canadians: an Indian representative to the King, to explore the Commission''s return; Boun Oum and Phoumi willing, within limits. The French tripartite approach would equate the two sides.'
-    n: '[FRUS 1961–63, XXIV, doc. 6](https://history.state.gov/historicaldocuments/frus1961-63v24/d6) ("Diplomatic Proposals"). Made public: FRUS 1961–63, XXIV (1994). See [[cal.1961-01-17.laos-5]]. What he reports: [[cal.1960-12-14.laos-2]]; [[cal.1961-01-03.laos-7]]; [[cal.1961-01-17.laos-23]]; [[cal.1961-01-17.laos-25]]; [[cal.1961-01-17.laos-26]]; [[cal.1961-01-17.laos-29]]. Names: Herter, Parsons, Nehru, Khrushchev, Sihanouk, Boun Oum, Phoumi.'
+    n: '[FRUS 1961–63, XXIV, doc. 6](https://history.state.gov/historicaldocuments/frus1961-63v24/d6) ("Diplomatic Proposals"). [[w.rust-before-the-quagmire]], 254 and n.71 (the memorandum''s phrase on the loss of the country peacefully; not the rest). Made public: FRUS 1961–63, XXIV (1994). See [[cal.1961-01-17.laos-5]]. What he reports: [[cal.1960-12-14.laos-2]]; [[cal.1961-01-03.laos-7]]; [[cal.1961-01-17.laos-23]]; [[cal.1961-01-17.laos-25]]; [[cal.1961-01-17.laos-26]]; [[cal.1961-01-17.laos-29]]. Names: Herter, Parsons, Nehru, Khrushchev, Sihanouk, Boun Oum, Phoumi.'
     tags: [name:herter-christian-a, name:parsons-j-graham, name:nehru-jawaharlal, name:khrushchev-nikita-s, name:norodom-sihanouk, name:boun-oum-na-champassak, name:phoumi-nosavan, a:place:washington]
   - id: cal.1961-01-17.laos-13
     when: Jan. 17
@@ -8618,6 +8838,14 @@ entries:
     c: 'Executive Order 10911: income tax returns are open to inspection by the Department of Commerce, under the Acting Secretary of the Treasury''s Treasury decision approved that day.'
     n: '[Executive Order 10911](https://www.presidency.ucsb.edu/documents/executive-order-10911-inspection-the-department-commerce-income-tax-returns-made-under-the), [26 Fed. Reg. 509](https://www.govinfo.gov/content/pkg/FR-1961-01-20/pdf/FR-1961-01-20.pdf#page=5) (The White House, Jan. 17, 1961; filed Jan. 18). Names: Eisenhower.'
     tags: [name:eisenhower-dwight-d]
+  - id: cal.1961-01-17.laos-30
+    when: Jan. 17
+    date: '1961-01-17'
+    place: washington
+    thread: laos
+    c: 'Parsons, to a State colleague on Souvanna''s letter to Mansfield: Souvanna singles out Parsons as unqualified and forgets that U.S. policy toward Laos is the government''s, not any individual''s.'
+    n: '[[w.rust-before-the-quagmire]], 255. Made public: [[w.rust-before-the-quagmire]] (2012). To check: Parsons to Macomber, Jan. 17 (RG 59) (cited by [[w.rust-before-the-quagmire]], 255 n.75). Names: Macomber, Mansfield, Parsons, Souvanna Phouma.'
+    tags: [name:parsons-j-graham, name:souvanna-phouma, name:mansfield-mike, name:macomber-william-b-jr]
   - id: cal.1961-01-18.economy
     when: Jan. 18
     date: '1961-01-18'
@@ -8769,11 +8997,13 @@ entries:
     date: '1961-01-18'
     thread: laos
     c: 'Brown, Ambassador to Laos, cables Washington: neutralize Laos.'
-    n: '[[w.gibbons-u-s-government-and]], II, 10. Names: Brown.'
+    n: '[[w.gibbons-u-s-government-and]], II, 10; [[w.rust-before-the-quagmire]], 254–255 (Brown''s cable: an international political solution); [[w.rust-before-the-quagmire]], 254–55 and n.72 (the cable''s account of the situation and its remedial action; not neutralization). Check: Rust (254–55) gives the Jan. 18 cable as urging a retaking of the Plaine des Jarres and a reorganized government with Souvanna; it does not give "neutralize Laos" (the cable itself is not read here). Names: Brown.'
     src:
       c: 06e3ea73
       rows:
         - 'w.gibbons-u-s-government-and II, 10: all'
+        - 'w.rust-before-the-quagmire 254–255: ?'
+        - 'w.rust-before-the-quagmire 254–55 and n.72: ?'
     tags: [name:brown-winthrop-g, a:polity:la]
     time_range:
       - 1961-01-18T02:00Z
@@ -10225,55 +10455,61 @@ entries:
     place: washington
     thread: laos
     also: [cuba-bay-of-pigs]
-    c: 'Eisenhower–Kennedy transition meeting, the two alone, then with the outgoing and incoming secretaries.{1} Laos called the key to Southeast Asia;{2} accounts of what Eisenhower advised conflict.{3} Cuba: help the anti-Castro guerrillas "to the utmost";{4} the training in Guatemala continued and accelerated.{5} By Kennedy''s notes, the two from 9 a.m.;{6} at 9:45, in the Cabinet Room, the six Cabinet members.{7} Herter: intervene if the Laotian government invokes SEATO;{8} Laos "the cork in the bottle," Thailand, the Philippines and Chiang Kai-shek to follow;{9} Eisenhower too for intervention;{10} Gates: forces for one front, not two.{11} By Persons''s record, Eisenhower: unilateral action very bad, the United States "tagged" as interventionists; SEATO far better than a coalition with the Communists.{12} By McNamara''s memorandum, Eisenhower: in the long run the United States cannot allow Castro''s government to continue.{13} By Eisenhower''s account, it is a final briefing, more specific than the talk of Dec. 6: the immediate decisions Kennedy must make as Commander-in-Chief within hours of the oath, and the procedures and aides that ease them. He explains the satchel of emergency orders carried by an officer who shadows the President, and shows the mechanical aid at hand: he pushes a button and says "Send a chopper," and in six minutes a helicopter sits down on the lawn outside the Oval Office.{14}'
-    n: 'FRUS 1961–63, XXIV, docs. [7](https://history.state.gov/historicaldocuments/frus1961-63v24/d7) (Kennedy''s notes, dictated), [8](https://history.state.gov/historicaldocuments/frus1961-63v24/d8) (Persons), [9](https://history.state.gov/historicaldocuments/frus1961-63v24/d9) (Herter), [11](https://history.state.gov/historicaldocuments/frus1961-63v24/d11) (McNamara''s, Jan. 24: "If Laos is lost ... we will lose all of Southeast Asia"); X, doc. [22](https://history.state.gov/historicaldocuments/frus1961-63v10/d22) (Clifford''s and McNamara''s memoranda, on Cuba). [[w.gibbons-u-s-government-and]], II, 9 (the meeting, Laos at the top of the agenda; Laos the "key to the whole area," by Clifford''s memorandum); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 174, 231 (Laos, by McNamara''s account; the training in Guatemala); [[w.marolda-united-states-navy-and]], 98 (Eisenhower on Laos); [[w.schulimson-joint-chiefs-of-staff]], 29 (the meeting; Laos the key); [[w.clifford-counsel-to-the-president-2]], 342–45 (the meeting with the secretaries in the Cabinet Room; Laos, Herter for intervening alone if need be, a division in twelve to seventeen days by Gates; Cuba, "to the utmost," the training in Guatemala; China, by Clifford''s account); [[w.fursenko-one-hell-of-a]], 77–78 ("To the utmost"); [[w.jones-bay-of-pigs]], 44 (Eisenhower''s recommendation to speed the training); [[w.rusk-as-i-saw-it-1990]], 428 (the meeting; Eisenhower''s advice, by Rusk''s account); [[w.sorensen-kennedy]], 231, 640 (the meeting; Laos); [[w.fursenko-khrushchevs-cold-war]], 336–37 ("It is the cork in the bottle"); [[w.mcnamara-in-retrospect]], ch. 2 at nn.5–9 (the meeting, its emphasis on Laos; the accounts: Clifford''s memorandum, Eisenhower "willing, ''as a last desperate hope, to intervene unilaterally''"; McNamara''s, "President Eisenhower advised against unilateral action by the United States in connection with Laos"). [[w.schlesinger-thousand-days-1965]], 163–64; [[w.moyar-triumph-forsaken]], 125–26 (the meeting; Herter on SEATO and Laos); [[w.poole-joint-chiefs-of-staff]], 124; [[w.reeves-president-kennedy]], 29–33 (the meeting; Laos the "cork in the bottle"; "To the utmost"); [[w.wofford-of-kennedys-and-kings]], 98 (Eisenhower to Kennedy the day before the inauguration: Laos "the key to all Southeast Asia"; Cuba, "helping train anti-Castro forces in Guatemala," aid the guerrillas "to the utmost," the effort "continued and accelerated"); [[w.ball-past-has-another-pattern]], 361 (Eisenhower tells Kennedy "just before the inauguration" that Laos is the key to Southeast Asia, "unbelievable pressure" on Thailand, Cambodia and South Vietnam; "as a last desperate hope, to intervene unilaterally," n.2; not the day or the place); [[w.schlesinger-robert-kennedy-and-his]], 702 (Eisenhower''s pre-inaugural briefing of Kennedy: he ignored Vietnam and called Laos the "present key to the entire area"; by Clark Clifford''s record of the meeting, he would be willing "to intervene unilaterally" if others could not be persuaded to act; not the Cuba talk, those present or the day); [[w.mann-grand-delusion]], 228–29 (the meeting of Jan. 19: Herter, the outgoing Secretary of State, argues the United States duty-bound to intervene if Laos asks under SEATO, "the cork in the bottle"; Eisenhower "felt we should intervene," by Kennedy''s record that day; Clifford, present, recalls Eisenhower willing "as a last desperate hope, to intervene unilaterally"; not the order of the meeting or the Cuba talk); [[w.odonnell-johnny-we-hardly-knew]], 275–76 (the morning briefing at the White House with Eisenhower and the outgoing secretaries; Cuba, Berlin, Africa, the balance of payments and Laos in the Cabinet Room; Eisenhower "urged him to keep on supporting this plan to overthrow Castro" and talked mostly of Laos, American combat troops possibly alone there; not the two alone; the date printed "January 19, 1960" is an error for 1961); [[w.guan-vietnamese-communists-relations-with]], 164, 177 (by Eisenhower, some sign that the Soviet Union was concerned at the Communist pressure in Laos and Southeast Asia from China and North Vietnam; Laos the key to all Southeast Asia, its fall to bring South Vietnam, Cambodia, Thailand and Burma after it; Vietnam less critical); [[w.eisenhower-white-house-years]], 617. The time is the first act''s: Kennedy "visited E. this morning at 9:00 o''clock," the two alone (FRUS 1961–63, XXIV, doc. 7); the Cabinet Room meeting began "at approximately 9:45 a.m." (docs. 7, 8). Check: Rusk names those with Eisenhower as Kennedy, McNamara, Clifford and himself and gives two pieces of advice: no recognition of Communist China; troops into Laos, "with others if possible, alone if necessary" (428; also 283). To check: [[w.greenstein-what-did-eisenhower-tell]] (compares the five accounts); Clifford to Kennedy, memorandum of the conference of Jan. 19, 1961, on Laos, *U.S.–Vietnam Relations*, bk. 10, 1360–64 (cited by [[w.schulimson-joint-chiefs-of-staff]], 29 n.147); Clifford''s memorandum for Johnson (1969), *Pentagon Papers*, Gravel ed., II, 635–37, and Clifford to Kennedy, Jan. 24, 1961, POF, Kennedy Library (cited by [[w.gibbons-u-s-government-and]], II, 9 n.19); [[w.united-states-vietnam-relations]], 1360–1364 (memorandum of the Eisenhower–Kennedy conference of Jan. 19, 1961, on Laos) (cited by [[w.guan-vietnamese-communists-relations-with]], 164 n.45); [[w.pentagon-papers]], II, 635–637 (Gravel ed.) (cited by [[w.guan-vietnamese-communists-relations-with]], 177 n.112b). Check: the Taylor report, [FRUS 1961–63, X, doc. 231](https://history.state.gov/historicaldocuments/frus1961-63v10/d231), 578–79 (cited by [[w.kaplan-mcnamara-ascendancy-1961-1965]], 174 n.8), read: it gives no account of Jan. 19; its "continuation and accentuation" of the CIA''s activities is the President''s authorization of Jan. 28. See [[cal.1961-01-02.laos]]. Names: Eisenhower, Herter, Gates, Persons, Chiang Kai-shek, McNamara, Castro, Kennedy.'
+    c: 'Eisenhower–Kennedy transition meeting, the two alone, then with the outgoing and incoming secretaries.{1} By Kennedy''s notes, the two from 9 a.m.;{6} at 9:45, in the Cabinet Room, the six Cabinet members.{7} Laos, called the key to Southeast Asia: intervention under SEATO, the forces, and what Eisenhower advised, on which the accounts conflict.{18} Cuba: help the anti-Castro guerrillas "to the utmost";{4} the training in Guatemala continued and accelerated.{5} By McNamara''s memorandum, Eisenhower: in the long run the United States cannot allow Castro''s government to continue.{13} Eisenhower briefs Kennedy on the emergency orders of the Commander-in-Chief.{14}'
+    cut_from:
+      '18': '2'
+    n: 'FRUS 1961–63, XXIV, docs. [7](https://history.state.gov/historicaldocuments/frus1961-63v24/d7) (Kennedy''s notes, dictated), [8](https://history.state.gov/historicaldocuments/frus1961-63v24/d8) (Persons), [9](https://history.state.gov/historicaldocuments/frus1961-63v24/d9) (Herter), [11](https://history.state.gov/historicaldocuments/frus1961-63v24/d11) (McNamara''s, Jan. 24: "If Laos is lost ... we will lose all of Southeast Asia"); X, doc. [22](https://history.state.gov/historicaldocuments/frus1961-63v10/d22) (Clifford''s and McNamara''s memoranda, on Cuba). [[w.gibbons-u-s-government-and]], II, 9 (the meeting, Laos at the top of the agenda; Laos the "key to the whole area," by Clifford''s memorandum); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 174, 231 (Laos, by McNamara''s account; the training in Guatemala); [[w.marolda-united-states-navy-and]], 98 (Eisenhower on Laos); [[w.schulimson-joint-chiefs-of-staff]], 29 (the meeting; Laos the key); [[w.clifford-counsel-to-the-president-2]], 342–45 (the meeting with the secretaries in the Cabinet Room; Laos, Herter for intervening alone if need be, a division in twelve to seventeen days by Gates; Cuba, "to the utmost," the training in Guatemala; China, by Clifford''s account); [[w.fursenko-one-hell-of-a]], 77–78 ("To the utmost"); [[w.jones-bay-of-pigs]], 44 (Eisenhower''s recommendation to speed the training); [[w.rusk-as-i-saw-it-1990]], 428 (the meeting; Eisenhower''s advice, by Rusk''s account); [[w.sorensen-kennedy]], 231, 640 (the meeting; Laos); [[w.fursenko-khrushchevs-cold-war]], 336–37 ("It is the cork in the bottle"); [[w.mcnamara-in-retrospect]], ch. 2 at nn.5–9 (the meeting, its emphasis on Laos; the accounts: Clifford''s memorandum, Eisenhower "willing, ''as a last desperate hope, to intervene unilaterally''"; McNamara''s, "President Eisenhower advised against unilateral action by the United States in connection with Laos"). [[w.schlesinger-thousand-days-1965]], 163–64; [[w.moyar-triumph-forsaken]], 125–26 (the meeting; Herter on SEATO and Laos); [[w.poole-joint-chiefs-of-staff]], 124; [[w.reeves-president-kennedy]], 29–33 (the meeting; Laos the "cork in the bottle"; "To the utmost"); [[w.wofford-of-kennedys-and-kings]], 98 (Eisenhower to Kennedy the day before the inauguration: Laos "the key to all Southeast Asia"; Cuba, "helping train anti-Castro forces in Guatemala," aid the guerrillas "to the utmost," the effort "continued and accelerated"); [[w.ball-past-has-another-pattern]], 361 (Eisenhower tells Kennedy "just before the inauguration" that Laos is the key to Southeast Asia, "unbelievable pressure" on Thailand, Cambodia and South Vietnam; "as a last desperate hope, to intervene unilaterally," n.2; not the day or the place); [[w.schlesinger-robert-kennedy-and-his]], 702 (Eisenhower''s pre-inaugural briefing of Kennedy: he ignored Vietnam and called Laos the "present key to the entire area"; by Clark Clifford''s record of the meeting, he would be willing "to intervene unilaterally" if others could not be persuaded to act; not the Cuba talk, those present or the day); [[w.mann-grand-delusion]], 228–29 (the meeting of Jan. 19: Herter, the outgoing Secretary of State, argues the United States duty-bound to intervene if Laos asks under SEATO, "the cork in the bottle"; Eisenhower "felt we should intervene," by Kennedy''s record that day; Clifford, present, recalls Eisenhower willing "as a last desperate hope, to intervene unilaterally"; not the order of the meeting or the Cuba talk); [[w.odonnell-johnny-we-hardly-knew]], 275–76 (the morning briefing at the White House with Eisenhower and the outgoing secretaries; Cuba, Berlin, Africa, the balance of payments and Laos in the Cabinet Room; Eisenhower "urged him to keep on supporting this plan to overthrow Castro" and talked mostly of Laos, American combat troops possibly alone there; not the two alone; the date printed "January 19, 1960" is an error for 1961); [[w.guan-vietnamese-communists-relations-with]], 164, 177 (by Eisenhower, some sign that the Soviet Union was concerned at the Communist pressure in Laos and Southeast Asia from China and North Vietnam; Laos the key to all Southeast Asia, its fall to bring South Vietnam, Cambodia, Thailand and Burma after it; Vietnam less critical); [[w.eisenhower-white-house-years]], 617; [[w.rust-before-the-quagmire]], 256–258 (the two meetings, Herter''s review, Eisenhower''s advice on Laos); [[w.rust-before-the-quagmire]], 258; [[w.rust-before-the-quagmire]], 257; [[w.rust-before-the-quagmire]], 256–58 (the Laos discussion only; not the Cuba items or the briefing on procedures); [[w.rust-before-the-quagmire]], 257–58 n.6. The time is the first act''s: Kennedy "visited E. this morning at 9:00 o''clock," the two alone (FRUS 1961–63, XXIV, doc. 7); the Cabinet Room meeting began "at approximately 9:45 a.m." (docs. 7, 8). Check: Rusk names those with Eisenhower as Kennedy, McNamara, Clifford and himself and gives two pieces of advice: no recognition of Communist China; troops into Laos, "with others if possible, alone if necessary" (428; also 283). To check: [[w.greenstein-what-did-eisenhower-tell]] (compares the five accounts); Clifford to Kennedy, memorandum of the conference of Jan. 19, 1961, on Laos, *U.S.–Vietnam Relations*, bk. 10, 1360–64 (cited by [[w.schulimson-joint-chiefs-of-staff]], 29 n.147); Clifford''s memorandum for Johnson (1969), *Pentagon Papers*, Gravel ed., II, 635–37, and Clifford to Kennedy, Jan. 24, 1961, POF, Kennedy Library (cited by [[w.gibbons-u-s-government-and]], II, 9 n.19); [[w.united-states-vietnam-relations]], 1360–1364 (memorandum of the Eisenhower–Kennedy conference of Jan. 19, 1961, on Laos) (cited by [[w.guan-vietnamese-communists-relations-with]], 164 n.45); [[w.pentagon-papers]], II, 635–637 (Gravel ed.) (cited by [[w.guan-vietnamese-communists-relations-with]], 177 n.112b). Check: the Taylor report, [FRUS 1961–63, X, doc. 231](https://history.state.gov/historicaldocuments/frus1961-63v10/d231), 578–79 (cited by [[w.kaplan-mcnamara-ascendancy-1961-1965]], 174 n.8), read: it gives no account of Jan. 19; its "continuation and accentuation" of the CIA''s activities is the President''s authorization of Jan. 28. See [[cal.1961-01-02.laos]]. Names: Eisenhower, Herter, Gates, Persons, Chiang Kai-shek, McNamara, Castro, Kennedy, Clifford.'
     src:
-      c: f7ac922f
+      c: aa169f13
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d7: 1, 2, 3, 6, 7, 8, 9, 10, 11'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d7: 1, 18, 6, 7'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d22: 4, 5, 13'
         - 'w.marolda-united-states-navy-and 98: 1'
-        - 'w.schlesinger-thousand-days-1965 163: 1, 2'
+        - 'w.schlesinger-thousand-days-1965 163: 1, 18'
         - 'w.schlesinger-thousand-days-1965 164: 4, 5'
-        - 'w.kaplan-mcnamara-ascendancy-1961-1965 231: 1, 2, 3'
+        - 'w.kaplan-mcnamara-ascendancy-1961-1965 231: 1, 18'
         - 'w.kaplan-mcnamara-ascendancy-1961-1965 174: 5'
-        - 'via w.kaplan-mcnamara-ascendancy-1961-1965 231 n.9: 1, 2, 3'
+        - 'via w.kaplan-mcnamara-ascendancy-1961-1965 231 n.9: 1, 18'
         - 'via w.kaplan-mcnamara-ascendancy-1961-1965 174 n.8a: 5'
         - 'via w.kaplan-mcnamara-ascendancy-1961-1965 174 n.8b: 4, 5'
-        - 'w.schulimson-joint-chiefs-of-staff 29: 1, 2'
-        - 'via w.schulimson-joint-chiefs-of-staff 29 n.147: 1, 2'
-        - 'w.gibbons-u-s-government-and II, 9: 1, 2'
+        - 'w.schulimson-joint-chiefs-of-staff 29: 1, 18'
+        - 'via w.schulimson-joint-chiefs-of-staff 29 n.147: 1, 18'
+        - 'w.gibbons-u-s-government-and II, 9: 1, 18'
         - 'via w.gibbons-u-s-government-and II, 9 n.18: 1'
-        - 'via w.gibbons-u-s-government-and II, 9 n.19a: 1, 2'
-        - 'via w.gibbons-u-s-government-and II, 9 n.19b: 1, 2'
+        - 'via w.gibbons-u-s-government-and II, 9 n.19a: 1, 18'
+        - 'via w.gibbons-u-s-government-and II, 9 n.19b: 1, 18'
         - 'w.moyar-triumph-forsaken 125–26: 1'
         - 'via w.moyar-triumph-forsaken 126 n.15a: 1'
         - 'via w.moyar-triumph-forsaken 126 n.15b: 1'
         - 'via w.moyar-triumph-forsaken 126 n.15c: 1'
-        - 'w.clifford-counsel-to-the-president-2 342–45: 1, 2, 4, 5, 7, 8, 11'
+        - 'w.clifford-counsel-to-the-president-2 342–45: 1, 18, 4, 5, 7'
         - 'w.fursenko-one-hell-of-a 77–78: 4'
         - 'w.jones-bay-of-pigs 44: 4, 5'
         - 'via w.jones-bay-of-pigs 44 n.35d: 4, 5'
         - 'via w.jones-bay-of-pigs 44 n.35e: 4, 5'
-        - 'w.rusk-as-i-saw-it-1990 428: 1, 2'
-        - 'w.sorensen-kennedy 231, 640: 1, 2'
-        - 'via x.1984.rusk-interviews-with-richard-rusk: 1, 2'
-        - 'w.fursenko-khrushchevs-cold-war 336–37: 1, 2, 9'
-        - 'w.mcnamara-in-retrospect ch. 2 at nn.5–9: 1, 2, 3'
-        - 'via x.1961-01-24.clifford-to-kennedy-jan-24-1961: 2, 3'
-        - 'via x.1961-01-24.memo-mcnamara-for-pres-24-jan: 2, 3'
+        - 'w.rusk-as-i-saw-it-1990 428: 1, 18'
+        - 'w.sorensen-kennedy 231, 640: 1, 18'
+        - 'via x.1984.rusk-interviews-with-richard-rusk: 1, 18'
+        - 'w.fursenko-khrushchevs-cold-war 336–37: 1, 18'
+        - 'w.mcnamara-in-retrospect ch. 2 at nn.5–9: 1, 18'
+        - 'via x.1961-01-24.clifford-to-kennedy-jan-24-1961: 18'
+        - 'via x.1961-01-24.memo-mcnamara-for-pres-24-jan: 18'
         - 'w.poole-joint-chiefs-of-staff 124: 1'
-        - 'w.reeves-president-kennedy 29–33: 1, 2, 4, 9'
-        - 'w.wofford-of-kennedys-and-kings 98: 2, 4, 5'
-        - 'w.ball-past-has-another-pattern 361: 2'
-        - 'w.schlesinger-robert-kennedy-and-his 702: 2'
-        - 'w.mann-grand-delusion 228–29: 3, 8, 9, 10'
+        - 'w.reeves-president-kennedy 29–33: 1, 18, 4'
+        - 'w.wofford-of-kennedys-and-kings 98: 18, 4, 5'
+        - 'w.ball-past-has-another-pattern 361: 18'
+        - 'w.schlesinger-robert-kennedy-and-his 702: 18'
+        - 'w.mann-grand-delusion 228–29: 18'
         - 'w.odonnell-johnny-we-hardly-knew 275–76: 1, 4, 7'
-        - 'w.guan-vietnamese-communists-relations-with 164, 177: 2'
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d8: 1, 3, 7, 12'
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d9: 1, 2'
+        - 'w.guan-vietnamese-communists-relations-with 164, 177: 18'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d8: 1, 18, 7'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d9: 1, 18'
         - 'w.eisenhower-white-house-years 617: 14'
-    tags: [name:eisenhower-dwight-d, name:kennedy-john-f, name:herter-christian-a, name:persons-wilton-b, name:gates-thomas-s-jr, name:chiang-kai-shek, name:castro-fidel, name:mcnamara-robert-s, a:polity:la, a:polity:cu, a:polity:gt, a:polity:th, a:polity:ph, a:polity:us]
+        - 'w.rust-before-the-quagmire 256–258: ?'
+        - 'w.rust-before-the-quagmire 256–58: ?'
+    gloss:
+      - 'Rusk (1990): Eisenhower advised Kennedy to "put American troops in Laos, ''with others if possible, alone if necessary''" ([[w.rust-before-the-quagmire]], 258).'
+    tags: [name:eisenhower-dwight-d, name:kennedy-john-f, name:herter-christian-a, name:persons-wilton-b, name:gates-thomas-s-jr, name:chiang-kai-shek, name:castro-fidel, name:mcnamara-robert-s, a:polity:la, a:polity:cu, a:polity:gt, a:polity:th, a:polity:ph, a:polity:us, name:clifford-clark]
     short: Eisenhower's warning at the transition
     time_zone: America/New_York
   - id: cal.1961-01-19.civil-rights-the-executive
@@ -10542,8 +10778,15 @@ entries:
     when: Jan. 19
     date: '1961-01-19'
     thread: laos
-    c: Souvanna Phouma, in an interview with the *New York Times*, attacks the Eisenhower Government and Parsons, whom he calls "directly responsible" for the recent bloodshed. The United States has "double-crossed" him; it opposed the one possible solution, a Government of national union, and caused his resignation in 1958.
-    n: '[[w.keesings-contemporary-archives]], 17979. To check: *New York Times*, Jan. 19, 1961 (the interview). Names: Souvanna Phouma, Parsons, Eisenhower. Check: the place of the interview.'
+    c: Souvanna Phouma, in an interview with the *New York Times*, attacks the Eisenhower Government and Parsons, whom he calls "directly responsible" for the recent bloodshed. The United States has "double-crossed" him; it opposed the one possible solution, a Government of national union, and caused his resignation in 1958.{1} He calls the Boun Oum government "a group of clowns" and Parsons "the most reprehensible and nefarious of men", who "understood nothing about Asia and nothing about Laos."{2}
+    n: '[[w.keesings-contemporary-archives]], 17979; [[w.rust-before-the-quagmire]], 255 (the attack on the U.S. and Parsons); [[w.rust-before-the-quagmire]], 255; [[w.toye-laos]], 162 n.60 (the statement printed in the New York Times, Jan. 20: the United States "betrayed" him); [[w.rust-before-the-quagmire]], 255 (the interview''s attack on US policy and on Parsons; not the day, "double-crossed" or the 1958 resignation). Check: Toye (162 n.60) dates the New York Times printing of this statement Jan. 20; the interview is here Jan. 19. Check: the day; the Times prints the interview on Jan. 20 (Rust p. 255 n.74). To check: *New York Times*, Jan. 19, 1961 (the interview). Names: Souvanna Phouma, Parsons, Eisenhower. Check: the place of the interview.'
+    src:
+      c: 886fb38b
+      rows:
+        - 'w.keesings-contemporary-archives 17979: 1'
+        - 'w.rust-before-the-quagmire 255: 2'
+        - 'w.toye-laos 162 n.60: ?'
+        - 'w.rust-before-the-quagmire 255: ?'
     tags: [name:souvanna-phouma, name:parsons-j-graham, name:eisenhower-dwight-d, ok:fields-place, a:polity:us]
   - id: cal.1961-01-19.soviet-union
     when: Jan. 19
@@ -10932,6 +11175,38 @@ entries:
     c: Eisenhower ratifies the postal convention with Canada.
     n: '[[w.department-of-state-bulletin]], [Feb. 13, 1961, 244](https://archive.org/details/departmentofstat441961unit/page/244/mode/1up) (Current Actions, Bilateral: "Ratified by the President January 19, 1961"). See [[cal.1961-01-12.canada]]. Names: Eisenhower.'
     tags: [name:eisenhower-dwight-d, a:polity:ca]
+  - id: cal.1961-01-19.laos-7
+    when: Jan. 19
+    date: '1961-01-19'
+    place: washington
+    thread: laos
+    also: [transition-and-staff]
+    part_of: cal.1961-01-19.laos
+    c: 'Laos is called the key to Southeast Asia;{1} accounts of what Eisenhower advises conflict.{2} Herter: intervene if the Laotian government invokes SEATO;{3} Laos "the cork in the bottle," Thailand, the Philippines and Chiang Kai-shek to follow;{4} Eisenhower too for intervention;{5} Gates: forces for one front, not two.{6} By Persons''s record, Eisenhower: unilateral action very bad, the United States "tagged" as interventionists; SEATO far better than a coalition with the Communists.{7} By Herter''s notes, the most disturbing military factor is "the unwillingness of the armed forces of the recognized Government to fight". By Kennedy''s notes, he asks whether North Vietnam and China could reinforce faster than the United States, and Eisenhower answers that "it was a question of whether they would be willing to see the war spread"; Gates says twelve thousand troops could reach Laos within seventeen days, possibly twelve.{8} By Clifford''s memorandum of Jan. 24, and as Clifford writes, Eisenhower, if others could not be persuaded to act, would be willing to intervene unilaterally "as a last desperate hope"; McNamara''s notes of the same day have him advising against unilateral action.{9}'
+    n: 'FRUS 1961–63, XXIV, docs. [7](https://history.state.gov/historicaldocuments/frus1961-63v24/d7) (Kennedy''s notes), [8](https://history.state.gov/historicaldocuments/frus1961-63v24/d8) (Persons), [9](https://history.state.gov/historicaldocuments/frus1961-63v24/d9) (Herter), [11](https://history.state.gov/historicaldocuments/frus1961-63v24/d11) (McNamara''s, Jan. 24). [[w.gibbons-u-s-government-and]], II, 9; [[w.clifford-counsel-to-the-president-2]], 342–45; [[w.fursenko-khrushchevs-cold-war]], 336–37 ("It is the cork in the bottle"); [[w.mcnamara-in-retrospect]], ch. 2 at nn.5–9; [[w.mann-grand-delusion]], 228–29; [[w.rust-before-the-quagmire]], 256–258, 257–58 n.6. See [[cal.1961-01-19.laos]]. Names: Eisenhower, Herter, Gates, Persons, Chiang Kai-shek, McNamara, Kennedy, Clifford.'
+    src:
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d7: 1, 2, 3, 4, 5, 6'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d8: 2, 7'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d9: 1'
+        - 'w.gibbons-u-s-government-and II, 9: 1'
+        - 'w.clifford-counsel-to-the-president-2 342–45: 1, 3, 6'
+        - 'w.fursenko-khrushchevs-cold-war 336–37: 1, 4'
+        - 'w.mcnamara-in-retrospect ch. 2 at nn.5–9: 1, 2'
+        - 'w.mann-grand-delusion 228–29: 2, 3, 4, 5'
+        - 'w.rust-before-the-quagmire 256–258: 8'
+        - 'w.rust-before-the-quagmire 257–58 n.6: 9'
+      c: 8f286ba6
+    tags: [name:eisenhower-dwight-d, name:herter-christian-a, name:gates-thomas-s-jr, name:mcnamara-robert-s, name:kennedy-john-f, name:clifford-clark, name:persons-wilton-b, name:chiang-kai-shek]
+  - id: cal.1961-01-19.transition-and-staff-4
+    when: Jan. 19
+    date: '1961-01-19'
+    place: washington
+    thread: transition-and-staff
+    part_of: cal.1961-01-19.laos
+    c: 'By Eisenhower''s account, it is a final briefing, more specific than the talk of Dec. 6: the immediate decisions Kennedy must make as Commander-in-Chief within hours of the oath, and the procedures and aides that ease them. He explains the satchel of emergency orders carried by an officer who shadows the President, and shows the mechanical aid at hand: he pushes a button and says "Send a chopper," and in six minutes a helicopter sits down on the lawn outside the Oval Office.'
+    n: '[[w.eisenhower-white-house-years]], 617. See [[cal.1961-01-19.laos]]. Names: Eisenhower, Kennedy.'
+    tags: [name:eisenhower-dwight-d, name:kennedy-john-f]
   - id: cal.1961-01-20.transition-and-staff
     when: Jan. 20
     date: '1961-01-20'
@@ -10940,7 +11215,7 @@ entries:
     thread: transition-and-staff
     also: [robert-kennedy]
     c: 'Inauguration.{1} The cabinet confirmed and sworn in over two days: Rusk, Dillon, McNamara, Robert Kennedy, Day, Udall, Freeman, Hodges, Goldberg, Ribicoff.{2} Stevenson to the UN.{3} McGovern to Food for Peace.{4}'
-    n: 'The hearings: *Nomination of Arthur J. Goldberg to Be Secretary of Labor: Hearing Before the S. Comm. on Labor and Public Welfare*, 87th Cong. (1961) ([online](https://www.govinfo.gov/app/details/CHRG-87shrg64361)), 1 (Goldberg, Jan. 13); *Interior Nomination: Hearing Before the S. Comm. on Interior and Insular Affairs*, 87th Cong. (1961) ([online](https://www.govinfo.gov/app/details/CHRG-87shrg64523)), 2 (Udall, Jan. 13); *Nomination of Robert S. McNamara: Hearing Before the S. Comm. on Armed Services*, 87th Cong. (1961) ([online](https://www.govinfo.gov/app/details/CHRG-87shrg64577)), 2 (McNamara, Jan. 17); *Nomination of Luther Hartwell Hodges to Be Secretary of Commerce: Hearing Before the S. Comm. on Interstate and Foreign Commerce*, 87th Cong. (1961) ([online](https://www.govinfo.gov/app/details/CHRG-87shrg64550)), 3 (Hodges, Jan. 18); *Proposed Nomination of Adlai E. Stevenson as United States Representative to the United Nations: Hearing Before the S. Comm. on Foreign Relations*, 87th Cong. (1961) ([online](https://www.govinfo.gov/app/details/CHRG-87shrg64525)), 1 (Stevenson, Jan. 18). Inaugural Address, [1961 Pub. Papers 1](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=59). [107 Cong. Rec.](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt1/pdf/GPO-CRECB-1961-pt1-14-1.pdf) (1961). Remarks at the Swearing-In Ceremonies for the Members of the Cabinet, [1961 Pub. Papers 5](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=63) (Jan. 21, 1961). [[w.reeves-president-kennedy]], 34–41 (the inauguration); [[w.thomas-robert-kennedy]], 111 (Robert Kennedy sworn in the next morning, at a family ceremony in the residence); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 11 (McNamara confirmed by voice vote, Jan. 20); [[w.dallek-flawed-giant]], 3 (the inauguration; Rayburn gives Johnson the oath, 12:40); [[w.schlesinger-robert-kennedy-and-his]], 236 (Robert Kennedy confirmed a week after the Judiciary Committee reported him unanimously, Gordon Allott of Colorado alone speaking against; the day not given); [[w.ball-past-has-another-pattern]], 180 (the inaugural address heard from the steps of the Capitol, in twenty-degree weather, by Ball and his wife; Ball''s quotations from it; not the cabinet); [[w.whalen-longest-debate]], xvii (the inaugural address, quoted: "Let the word go forth ... the torch has passed to a new generation"; not the cabinet); [[w.rusk-as-i-saw-it-1990]], 205 (Rusk''s confirmation "by voice vote"; not the day, the others or the swearing-in); [[w.sorensen-counselor]], 222–23 (revisions of the inaugural: "liberty" restored in the torch; "cooperative ventures" for Galbraith''s "joint ventures"; "oppose aggression" for "prevent aggression ... in the Americas"; "those nations who would make themselves our adversary" for "enemy," a few days earlier at Lippmann''s suggestion; the delivery, the first applause a third of the way through; not the other business of the day). Recording: inaugural (K–J Adm. II.I). [[w.schlesinger-thousand-days-1965]], 1–5, 165–66, 170 (the inauguration; McGovern, 170). [[w.sorensen-kennedy]], 243–48 (the inauguration). To check: [[w.clarke-ask-not]]; [[w.preparing-to-be-president]]; Records of the 1961 Presidential Inaugural Committee, 1960–61, Record Group 274, National Archives; *Life*, Jan. 27, 1961; *New York Times*, Jan. 20–21, 1961; *Washington Post*, Jan. 20–21, 1961; *Washington Star*, Jan. 20, 1961 (cited by [[w.reeves-president-kennedy]], 34); [[w.baker-johnson-eclipse]], 3–9; [[w.sorensen-kennedy]], 273–75 (1966 ed.) (cited by [[w.dallek-flawed-giant]], 3 n.1). Names: Rusk, Stevenson, Dillon, McNamara, Robert Kennedy, Day, Udall, Freeman, Hodges, Goldberg, Ribicoff, McGovern. Check: the page.'
+    n: 'The hearings: *Nomination of Arthur J. Goldberg to Be Secretary of Labor: Hearing Before the S. Comm. on Labor and Public Welfare*, 87th Cong. (1961) ([online](https://www.govinfo.gov/app/details/CHRG-87shrg64361)), 1 (Goldberg, Jan. 13); *Interior Nomination: Hearing Before the S. Comm. on Interior and Insular Affairs*, 87th Cong. (1961) ([online](https://www.govinfo.gov/app/details/CHRG-87shrg64523)), 2 (Udall, Jan. 13); *Nomination of Robert S. McNamara: Hearing Before the S. Comm. on Armed Services*, 87th Cong. (1961) ([online](https://www.govinfo.gov/app/details/CHRG-87shrg64577)), 2 (McNamara, Jan. 17); *Nomination of Luther Hartwell Hodges to Be Secretary of Commerce: Hearing Before the S. Comm. on Interstate and Foreign Commerce*, 87th Cong. (1961) ([online](https://www.govinfo.gov/app/details/CHRG-87shrg64550)), 3 (Hodges, Jan. 18); *Proposed Nomination of Adlai E. Stevenson as United States Representative to the United Nations: Hearing Before the S. Comm. on Foreign Relations*, 87th Cong. (1961) ([online](https://www.govinfo.gov/app/details/CHRG-87shrg64525)), 1 (Stevenson, Jan. 18). Inaugural Address, [1961 Pub. Papers 1](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=59). [107 Cong. Rec.](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt1/pdf/GPO-CRECB-1961-pt1-14-1.pdf) (1961). Remarks at the Swearing-In Ceremonies for the Members of the Cabinet, [1961 Pub. Papers 5](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=63) (Jan. 21, 1961). [[w.reeves-president-kennedy]], 34–41 (the inauguration); [[w.thomas-robert-kennedy]], 111 (Robert Kennedy sworn in the next morning, at a family ceremony in the residence); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 11 (McNamara confirmed by voice vote, Jan. 20); [[w.dallek-flawed-giant]], 3 (the inauguration; Rayburn gives Johnson the oath, 12:40); [[w.schlesinger-robert-kennedy-and-his]], 236 (Robert Kennedy confirmed a week after the Judiciary Committee reported him unanimously, Gordon Allott of Colorado alone speaking against; the day not given); [[w.ball-past-has-another-pattern]], 180 (the inaugural address heard from the steps of the Capitol, in twenty-degree weather, by Ball and his wife; Ball''s quotations from it; not the cabinet); [[w.whalen-longest-debate]], xvii (the inaugural address, quoted: "Let the word go forth ... the torch has passed to a new generation"; not the cabinet); [[w.rusk-as-i-saw-it-1990]], 205 (Rusk''s confirmation "by voice vote"; not the day, the others or the swearing-in); [[w.sorensen-counselor]], 222–23 (revisions of the inaugural: "liberty" restored in the torch; "cooperative ventures" for Galbraith''s "joint ventures"; "oppose aggression" for "prevent aggression ... in the Americas"; "those nations who would make themselves our adversary" for "enemy," a few days earlier at Lippmann''s suggestion; the delivery, the first applause a third of the way through; not the other business of the day); [[w.dommen-conflict-in-laos-1964]], 170 (the inauguration, "the next day in Washington"; the cabinet and the rest of the line are not on the page). Recording: inaugural (K–J Adm. II.I). [[w.schlesinger-thousand-days-1965]], 1–5, 165–66, 170 (the inauguration; McGovern, 170). [[w.sorensen-kennedy]], 243–48 (the inauguration). To check: [[w.clarke-ask-not]]; [[w.preparing-to-be-president]]; Records of the 1961 Presidential Inaugural Committee, 1960–61, Record Group 274, National Archives; *Life*, Jan. 27, 1961; *New York Times*, Jan. 20–21, 1961; *Washington Post*, Jan. 20–21, 1961; *Washington Star*, Jan. 20, 1961 (cited by [[w.reeves-president-kennedy]], 34); [[w.baker-johnson-eclipse]], 3–9; [[w.sorensen-kennedy]], 273–75 (1966 ed.) (cited by [[w.dallek-flawed-giant]], 3 n.1). Names: Rusk, Stevenson, Dillon, McNamara, Robert Kennedy, Day, Udall, Freeman, Hodges, Goldberg, Ribicoff, McGovern. Check: the page.'
     src:
       c: df3fcbf1
       rows:
@@ -10962,6 +11237,7 @@ entries:
         - 'w.whalen-longest-debate xvii: ?'
         - 'w.rusk-as-i-saw-it-1990 205: ?'
         - 'w.sorensen-counselor 222–23: 1'
+        - 'w.dommen-conflict-in-laos-1964 170: 1'
     tags: [executive:1961-01-20, name:kennedy-john-f, name:johnson-lyndon-b, name:rusk-dean, name:dillon-c-douglas, name:mcnamara-robert-s, name:kennedy-robert-f, name:day-j-edward, name:udall-stewart-l, name:freeman-orville-l, name:hodges-luther-h, name:goldberg-arthur-j, name:ribicoff-abraham, name:stevenson-adlai-e, name:mcgovern-george]
   - id: cal.1961-01-20.soviet-union
     when: Jan. 20–21
@@ -11769,13 +12045,15 @@ entries:
     thread: laos
     also: [vietnam-congress-mansfield]
     c: 'Mansfield, the new majority leader, to Kennedy by memorandum, the first of two (the second Jan. 23): neutralize Laos, in the pattern of Burma or Cambodia, under a commission of Asians alone, India, Pakistan and Afghanistan; cut military aid, the French training mission to replace the American. Otherwise no way to limit the commitment or avoid a SEATO involvement. The plan may let the United States out of "an untenable over-commitment."'
-    n: '[[w.gibbons-u-s-government-and]], II, 10. Check: Gibbons quotes the two memoranda together; which says what not given. To check: Mansfield to Kennedy, Jan. 21 and 23, 1961, POF Country File, Laos, Kennedy Library (cited by [[w.gibbons-u-s-government-and]], II, 10 n.22). See [[cal.1961-01-07.laos-2]]. Names: Mansfield, Kennedy.'
+    n: '[[w.gibbons-u-s-government-and]], II, 10; [[w.rust-before-the-quagmire]], 255 (Mansfield''s urging of a new approach to policy); [[w.rust-before-the-quagmire]], 255 and n.75 (Mansfield''s forwarding of Souvanna''s letter with the call for a new approach; not the plan). Check: Gibbons quotes the two memoranda together; which says what not given. To check: Mansfield to Kennedy, Jan. 21 and 23, 1961, POF Country File, Laos, Kennedy Library (cited by [[w.gibbons-u-s-government-and]], II, 10 n.22). See [[cal.1961-01-07.laos-2]]. Names: Mansfield, Kennedy.'
     src:
       c: 9db92054
       rows:
         - 'w.gibbons-u-s-government-and II, 10: all'
         - 'via w.gibbons-u-s-government-and II, 10 n.22a: all'
         - 'via w.gibbons-u-s-government-and II, 10 n.22b: all'
+        - 'w.rust-before-the-quagmire 255: ?'
+        - 'w.rust-before-the-quagmire 255 and n.75: ?'
     tags: [name:mansfield-mike, name:kennedy-john-f, a:polity:la, a:polity:bu, a:polity:kh, a:polity:in, a:polity:pk, a:polity:af, a:polity:us]
     time_range:
       - 1961-01-21T14:00Z
@@ -12409,7 +12687,7 @@ entries:
     place: washington
     thread: laos
     c: 'White House meeting on Laos: Kennedy, Rusk, McNamara, Lemnitzer and others on the interagency task force''s report.{1} The military measures, (a) to (i), authorized, not directed; Rusk would talk with Moscow before those against the Soviet airlift, and consult London and Paris first.{2} By the summary record, Rusk on why Moscow holds back: it would control Communist intervention in Laos rather than let the Chinese take charge.{3}'
-    n: '[FRUS 1961–63, XXIV, doc. 10](https://history.state.gov/historicaldocuments/frus1961-63v24/d10) (Nitze to McNamara, the same day, a preliminary memorandum). [[w.zhai-china-and-the-vietnam]], 106 (Rusk''s answer to Kennedy''s question); [[w.poole-joint-chiefs-of-staff]], 124. To check: Summary Record of White House Meeting on Laos, Jan. 23, 1961, Vietnam/Laos Collection (Porter-Perry-Prados Donation), box 1, National Security Archive (cited by [[w.zhai-china-and-the-vietnam]], 106 n.64, for Rusk''s answer). Names: Kennedy, Rusk, McNamara, Lemnitzer.'
+    n: '[FRUS 1961–63, XXIV, doc. 10](https://history.state.gov/historicaldocuments/frus1961-63v24/d10) (Nitze to McNamara, the same day, a preliminary memorandum). [[w.zhai-china-and-the-vietnam]], 106 (Rusk''s answer to Kennedy''s question); [[w.poole-joint-chiefs-of-staff]], 124; [[w.rust-before-the-quagmire]], 259 (the meeting); [[w.rust-before-the-quagmire]], 259 and n.9 (the first White House meeting on Laos and Kennedy''s question; not the measures or Rusk''s remarks). To check: Summary Record of White House Meeting on Laos, Jan. 23, 1961, Vietnam/Laos Collection (Porter-Perry-Prados Donation), box 1, National Security Archive (cited by [[w.zhai-china-and-the-vietnam]], 106 n.64, for Rusk''s answer). Names: Kennedy, Rusk, McNamara, Lemnitzer.'
     src:
       c: d62c9758
       rows:
@@ -12417,6 +12695,8 @@ entries:
         - 'w.zhai-china-and-the-vietnam 106: 3'
         - 'via w.zhai-china-and-the-vietnam 106 n.64: 3'
         - 'w.poole-joint-chiefs-of-staff 124: 1'
+        - 'w.rust-before-the-quagmire 259: ?'
+        - 'w.rust-before-the-quagmire 259 and n.9: ?'
     tags: [name:kennedy-john-f, name:rusk-dean, name:mcnamara-robert-s, name:lemnitzer-lyman-l, a:polity:la, a:place:moscow, a:place:london, a:place:paris]
     time_range:
       - 1961-01-23T14:00Z
@@ -13380,13 +13660,14 @@ entries:
     thread: transition-and-staff
     also: [berlin-and-vienna, laos]
     c: Clifford writes Kennedy a memorandum of the conference between Eisenhower and the President-elect on Jan. 19. In it Eisenhower does not mention Berlin.{1} Neither it nor McNamara's memorandum of the same day records any discussion of the Congo.{2}
-    n: '[FRUS 1961–63, XX, doc. 7](https://history.state.gov/historicaldocuments/frus1961-63v20/d7) (n.1: neither Clifford''s nor McNamara''s memorandum of Jan. 24 records a discussion of the Congo). [FRUS 1961–63, IX, doc. 1](https://history.state.gov/historicaldocuments/frus1961-63v09/d1) (n.0: "A shorter memorandum of this meeting is in a memorandum from Clark M. Clifford to President Kennedy, January 24"). [FRUS 1961–63, XIV, doc. 2](https://history.state.gov/historicaldocuments/frus1961-63v14/d2), n.4 (a "memorandum of conference ... by Clifton, January 24," Rusk Files, Lot 72 D 192, WH Correspondence: Eisenhower "apparently did not use" State''s Berlin paper "or even mention Berlin"). Made public: FRUS 1961–63, XIV (1993). To check: the memorandum; FRUS 1961–63, X, doc. 22, IX, doc. 1 n.0, XX, doc. 7, and XXIV, doc. 9 nn.3, 5, which cite or quote it. See [[cal.1961-01-18.berlin-and-vienna]]; [[cal.1961-01-19.laos]]. Names: Clifford, Kennedy, Eisenhower. Check: FRUS gives "Clifton"; read as Clifford, by the file, which FRUS 1961–63, X, doc. 22, and IX, doc. 1, give for Clifford''s memorandum to Kennedy of Jan. 24.'
+    n: '[FRUS 1961–63, XX, doc. 7](https://history.state.gov/historicaldocuments/frus1961-63v20/d7) (n.1: neither Clifford''s nor McNamara''s memorandum of Jan. 24 records a discussion of the Congo). [FRUS 1961–63, IX, doc. 1](https://history.state.gov/historicaldocuments/frus1961-63v09/d1) (n.0: "A shorter memorandum of this meeting is in a memorandum from Clark M. Clifford to President Kennedy, January 24"). [FRUS 1961–63, XIV, doc. 2](https://history.state.gov/historicaldocuments/frus1961-63v14/d2), n.4 (a "memorandum of conference ... by Clifton, January 24," Rusk Files, Lot 72 D 192, WH Correspondence: Eisenhower "apparently did not use" State''s Berlin paper "or even mention Berlin"). [[w.rust-before-the-quagmire]], 258 (the memorandum, on Laos). Made public: FRUS 1961–63, XIV (1993). To check: the memorandum; FRUS 1961–63, X, doc. 22, IX, doc. 1 n.0, XX, doc. 7, and XXIV, doc. 9 nn.3, 5, which cite or quote it. See [[cal.1961-01-18.berlin-and-vienna]]; [[cal.1961-01-19.laos]]. Names: Clifford, Kennedy, Eisenhower. Check: FRUS gives "Clifton"; read as Clifford, by the file, which FRUS 1961–63, X, doc. 22, and IX, doc. 1, give for Clifford''s memorandum to Kennedy of Jan. 24.'
     src:
       c: d572497f
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v09/d1: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d2: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v20/d7: 2'
+        - 'w.rust-before-the-quagmire 258: ?'
     tags: [name:clifford-clark, name:kennedy-john-f, name:eisenhower-dwight-d, a:place:berlin, a:polity:zr]
   - id: cal.1961-01-24.united-nations
     when: Jan. 24
@@ -14149,14 +14430,16 @@ entries:
     follows:
       - cal.1961-01-25.soviet-union-2
     part_of: cal.1961-01-25.defense-5
-    c: 'Laos, first on the Chiefs'' list: Thompson''s cable doubting a military solution; Lemnitzer, the support of indigenous forces, not major American forces.{1} Kennedy: American troops "the last step to be employed."{2}'
-    n: 'Memorandum of Conference With President Kennedy, [FRUS 1961–63, XXIV: Laos Crisis, doc. 12](https://history.state.gov/historicaldocuments/frus1961-63v24/d12) (Jan. 25, 1961, 10:15 a.m.). Made public: FRUS 1961–63, XXIV (1994). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 233. See [[cal.1961-01-25.defense-5]]; [[cal.1961-01-25.cuba]]. Names: Lemnitzer, Kennedy, Thompson.'
+    c: 'Laos, first on the Chiefs'' list: Thompson''s cable doubting a military solution; Lemnitzer, the support of indigenous forces, not major American forces.{1} Kennedy: American troops "the last step to be employed."{2} Kennedy tells the Joint Chiefs of his determination to help the RLG, but says he is "not too optimistic."{3}'
+    n: 'Memorandum of Conference With President Kennedy, [FRUS 1961–63, XXIV: Laos Crisis, doc. 12](https://history.state.gov/historicaldocuments/frus1961-63v24/d12) (Jan. 25, 1961, 10:15 a.m.). Made public: FRUS 1961–63, XXIV (1994). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 233; [[w.rust-before-the-quagmire]], 259 (the meeting with the Joint Chiefs); [[w.rust-before-the-quagmire]], 259 and n.9 (Kennedy''s determination to help the RLG and "not too optimistic"; not Thompson''s cable or the troops as the last step); [[w.rust-before-the-quagmire]], 259. See [[cal.1961-01-25.defense-5]]; [[cal.1961-01-25.cuba]]. Names: Lemnitzer, Kennedy, Thompson.'
     src:
-      c: '53191290'
+      c: 2d846731
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d12: 1, 2'
         - 'w.kaplan-mcnamara-ascendancy-1961-1965 233: 1'
         - 'via x.1961-01-25.memcon-goodpaster-laos: 1, 2'
+        - 'w.rust-before-the-quagmire 259 and n.9: ?'
+        - 'w.rust-before-the-quagmire 259: 3'
     tags: [name:lemnitzer-lyman-l, name:kennedy-john-f, name:thompson-llewellyn-e, a:polity:la]
     time_zone: America/New_York
   - id: cal.1961-01-25.defense
@@ -14884,7 +15167,7 @@ entries:
     place: vientiane
     thread: laos
     c: Nhouy Abhay, at a press conference Boun Oum attends, says the Government has no evidence that Laos has been invaded, and that its protests to the United Nations and SEATO were made for reasons of internal propaganda, to show the people the Government has friends abroad. Kong Le has about 30 men besides 3,000 Pathet Lao; so, by deduction, North Vietnamese troops must be fighting.
-    n: '[[w.keesings-contemporary-archives]], 17978. See [[cal.1961-01-23.laos-4]]. Names: Abhay, Boun Oum, Kong Le. Check: Keesing''s notes that the Western press does not support the estimate of 3,000 Pathet Lao.'
+    n: '[[w.keesings-contemporary-archives]], 17978; [[w.rust-before-the-quagmire]], 253 (the invasion charge withdrawn); [[w.toye-laos]], 164 (the Government admits on Jan. 26 that its stories of massive Viet Minh intervention were told for propaganda); [[w.rust-before-the-quagmire]], 253 (the withdrawal of the charge of invasion and the friends-abroad remark; not the troop figures). See [[cal.1961-01-23.laos-4]]. Names: Abhay, Boun Oum, Kong Le. Check: Keesing''s notes that the Western press does not support the estimate of 3,000 Pathet Lao.'
     tags: [name:nhouy-abhay, name:boun-oum-na-champassak, name:kong-le, a:polity:la, a:polity:pathet-lao]
   - id: cal.1961-01-26.foreign-aid
     when: Jan. 26
@@ -21265,8 +21548,13 @@ entries:
     date: '1961-01-31'
     place: xieng-khouang
     thread: laos
-    c: 'Three former members of Souvanna Phouma''s Cabinet form a Government at Xieng Khouang: Khamsouk Keola, acting Premier; Quinim Pholsena, Defence, Foreign Affairs and Finance; Tiao Sisoumang, Interior, Social Affairs and Economic Affairs.'
-    n: '[[w.keesings-contemporary-archives]], 17977. See [[cal.1960-12-31.laos-2]]. Names: Khamsouk Keola, Quinim Pholsena, Sisoumang, Souvanna Phouma.'
+    c: 'Three former members of Souvanna Phouma''s Cabinet form a Government at Xieng Khouang: Khamsouk Keola, acting Premier; Quinim Pholsena, Defence, Foreign Affairs and Finance; Tiao Sisoumang, Interior, Social Affairs and Economic Affairs.{1} At the old Foreign Legion camp at Khang Khay, Quinim claims to be the only legal government of Laos.{2}'
+    n: '[[w.keesings-contemporary-archives]], 17977; [[w.toye-laos]], 162. Check: Toye (162) has Quinim set up at Khang Khay "before the end of January"; the entry gives Jan. 31 at Xieng Khouang. See [[cal.1960-12-31.laos-2]]. Names: Khamsouk Keola, Quinim Pholsena, Sisoumang, Souvanna Phouma.'
+    src:
+      c: d595216b
+      rows:
+        - 'w.keesings-contemporary-archives 17977: 1'
+        - 'w.toye-laos 162: 2'
     tags: [name:khamsouk-keola, name:quinim-pholsena, name:sisoumang, name:souvanna-phouma, a:place:xieng-khouang]
   - id: cal.1961-01-31.laos-3
     when: Jan. 31
@@ -22588,3 +22876,65 @@ entries:
     c: Their opponents, in State, the President's Science Advisory Committee and Kennedy's entourage, are pictured as answering that the United States has all the weapons its military needs, that resumption would serve the Soviets alone and might destroy the American technical lead, that the Soviets are trying to goad the United States into resuming, that world opinion now holds them on the defensive, and that a test ban is still the one immediate chance of taking some tension out of the cold war; the arms race should be ended and the spread of weapons restricted. The New York Times of May 21 summarizes the debate.
     n: '[[w.survey-of-international-affairs]], 257 and n.4 (N.Y. Times, May 21, 1961). See [[cal.1961.testing-4]].'
     tags: [ok:fields-place]
+  - id: cal.1961-01.laos-16
+    when: Jan., after the 3rd
+    date: 1961-01
+    at: after 1961-01-03
+    thread: laos
+    also: [vietnam-diplomacy]
+    c: The North Vietnamese Government in a memorandum blames the Laos situation on "aggressive acts" of the United States, the Thai authorities, the South Vietnamese and the Chiang Kai-shek "clique", and appeals to all peace-loving peoples and governments to act to safeguard peace in Indochina and South-East Asia.
+    n: '[*Asian Recorder*, Feb. 5–11, 1961](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1363-1961-Asian-a-JZW.pdf#page=3), 3780. Check: the day.'
+  - id: cal.1961.vietnam
+    when: 1961, late
+    date: '1961'
+    at: before 1961-09
+    thread: vietnam
+    c: In South Vietnam a secret People's Revolutionary Party is formed, described as a Marxist-Leninist party with the mission of leading the National Front.
+    n: '[[w.dommen-conflict-in-laos-1964]], 134 (the party "described as" such, formed at the end of 1961). Check: the day; Dommen dates it only to the end of 1961.'
+    tags: [a:polity:rvn]
+  - id: cal.1961-01.laos-21
+    when: Jan., early
+    date: 1961-01
+    at: before 1961-01-01
+    thread: laos
+    c: Kennedy, in the first days of January, declines to be associated with the outgoing Administration's handling of Laos.
+    n: '[[w.dommen-conflict-in-laos-1964]], 175 ("in the first few days of January"). Names: Kennedy. Check: the day, and the form of his word; Dommen gives neither.'
+    tags: [name:kennedy-john-f, a:polity:la]
+  - id: cal.1961-01.laos-17
+    when: Jan., after the 4th
+    date: 1961-01
+    at: after 1961-01-04
+    thread: laos
+    c: Souvanna Phouma calls the Phoumist ministers of Boun Oum's Cabinet "a bunch of clowns".
+    n: '[[w.dommen-conflict-in-laos-1964]], 175 (the remark, placed after the Jan. 4 vote). Names: Souvanna Phouma, Boun Oum. Check: the day; Dommen gives none.'
+    tags: [name:souvanna-phouma, name:boun-oum-na-champassak, a:polity:la]
+  - id: cal.1961-01.laos-18
+    when: Jan., after the 4th
+    date: 1961-01
+    at: after 1961-01-04
+    thread: laos
+    c: The United States extends recognition to the Boun Oum government, and Canada acknowledges it.
+    n: '[[w.dommen-conflict-in-laos-1964]], 175 (the American recognition, and Canada''s; Britain and France are in [[cal.1960-12.laos-6]]). Names: Boun Oum. Check: the day; Dommen places it after the Jan. 4 vote.'
+    tags: [name:boun-oum-na-champassak, a:polity:la]
+  - id: cal.1961-01.laos-19
+    when: Jan.
+    date: 1961-01
+    thread: laos
+    c: 'Eisenhower, passing on the problems of his term, calls Laos the most immediately dangerous of them: "You might have to go in there and fight it out," he says.'
+    n: '[[w.toye-laos]], 166 ("Eisenhower had called Laos the most immediately dangerous of the problems he was passing on: ''You might have to go in there and fight it out,'' he said"). Made public: [[w.sorensen-kennedy]], 640 (1965). Check: the day; Toye places the remark in January 1961 with the indications of Eisenhower''s change of heart. Names: Eisenhower.'
+    tags: [name:eisenhower-dwight-d, polity:us]
+  - id: cal.1961.laos-5
+    when: '1961'
+    date: '1961'
+    thread: laos
+    c: Horace Smith, no longer ambassador to Laos, travels to Southeast Asia with Vice President Johnson as an observer and adviser.
+    n: '[[w.rust-before-the-quagmire]], 172. Check: the month; the page gives only the year. Names: Horace Smith, Johnson.'
+    tags: [name:smith-horace-h, name:johnson-lyndon-b]
+  - id: cal.1961-01.laos-22
+    when: Jan., after the 21st
+    date: 1961-01
+    at: after 1961-01-21
+    thread: laos
+    c: On Souvanna Phouma's letter to Mansfield, Parsons writes to a State Department colleague that in singling him out Souvanna Phouma forgets that policy toward Laos "is not the policy of any individual but rather of the Government."
+    n: '[[w.rust-before-the-quagmire]], 255 and n.75c. Check: the day; the note is dated Jan. 17 (255 n.75c). Names: Parsons, Souvanna Phouma, Mansfield.'
+    tags: [name:parsons-j-graham, name:souvanna-phouma, name:mansfield-mike]
