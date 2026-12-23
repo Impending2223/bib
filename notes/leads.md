@@ -4108,3 +4108,8 @@ Undated in the book, for another source:
 - Who talked with Goldberg (p. 301): the editors say probably Gromyko; the Gromyko-Goldberg record (FRUS 1964-68, XI).
 - I, 336 n.2 dates the Politburo decision on the Hungarian delegation Aug. 30, 1968, after the visit (June 27-July 4): a misprint, the decision's day not told; the protocol.
 - cal.1968-04-11.soviet-union-leadership-2: which Borodin, of the secretaries received (I, 303); not the ZIL director of the register's row.
+
+## Brezhnev, Rabochie i dnevnikovye zapisi, I, pp. 182-292 (brezh1e, a Sonnet reader, merged Dec. 23, 2026)
+- The Soviet note to Bonn printed Feb. 8, 1967 (I, 272 n.56) and the Pravda article of May 27 (I, 278 n.134): the prints.
+- Brezhnev's letter to Castro, June 23, 1967 (I, 292 n.328), and Polyansky's note of Nov. 2 (I, 289 n.282): not read.
+- cal.1967-05-22.soviet-union-leadership-4: which Seebohm (I, 219); the page gives no first name.

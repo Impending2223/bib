@@ -4,7 +4,7 @@ list: cal
 section: CV
 entries:
   - id: cal.1968-07-01.testing
-    when: 'July 1'
+    when: July 1
     date: '1968-07-01'
     time: 1968-07-01T15:45Z
     place: washington
@@ -31,7 +31,7 @@ entries:
         - 'w.brezhnev-rabochie-i-dnevnikovye I, 173 n.40: 9'
     tags: [name:johnson-lyndon-b, name:rusk-dean, a:place:washington, a:place:london, a:place:moscow, a:polity:us, a:polity:ussr]
   - id: cal.1968-07-01.testing-missile-talks
-    when: 'July 1'
+    when: July 1
     date: '1968-07-01'
     time: 1968-07-01T15:45Z
     place: washington
@@ -449,8 +449,8 @@ entries:
   - id: cal.1968-07-02.soviet-union-leadership-3
     when: July 2
     date: '1968-07-02'
-    thread: soviet-union-leadership
-    also: [testing-missile-talks]
+    thread: testing-missile-talks
+    also: [soviet-union]
     c: The agreement of the Soviet and American governments to begin talks on strategic arms is published.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 342 n.94 (the editors). Check: the editors give July 2 for the Soviet publication.'
     tags: [polity:ussr]
@@ -1142,6 +1142,14 @@ entries:
       rows:
         - 'w.yang-jisheng-tiandi-fanfu I, 511: all'
     tags: [polity:prc, vis:only:prc, a:place:guangxi]
+  - id: cal.1968-07-08.soviet-union-leadership-2
+    when: July 8
+    date: '1968-07-08'
+    thread: soviet-union-leadership
+    also: [press-and-broadcasting, communist-parties-abroad]
+    c: The Politburo confirms K. I. Zarodov as chief editor of the journal Problems of Peace and Socialism.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 288 n.272 (the editors). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). Names: Zarodov.'
+    tags: [polity:ussr, name:zarodov, vis:only:ussr]
   - id: cal.1968-07-09.testing
     when: July 9
     date: '1968-07-09'
@@ -4102,6 +4110,14 @@ entries:
     c: 'Zhou Enlai at the Cultural Revolution Group''s liaison meeting on how the July 3 notice is being publicized and carried out: it is to be explained by area and unit, with careful political and ideological work and no mass mobilization meetings, which would give those who sing another tune a chance to make trouble; in view of Shaanxi, the meeting agrees that the Center issue a notice on Shaanxi.'
     n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 242 (July 22, 1968). Made public: 2020. Names: Zhou Enlai.'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc, a:place:shaanxi]
+  - id: cal.1968-07-22.soviet-union-leadership
+    when: July 22
+    date: '1968-07-22'
+    thread: soviet-union-leadership
+    also: [press-and-broadcasting]
+    c: The Politburo confirms B. I. Stukalin first deputy editor of Pravda in place of K. I. Zarodov, who had been confirmed July 8 as chief editor of Problems of Peace and Socialism.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 288 n.272 (the editors). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). Names: Stukalin, Zarodov.'
+    tags: [polity:ussr, name:stukalin, name:zarodov, vis:only:ussr]
   - id: cal.1968-07-23.civil-disorders
     when: July 23–27
     date: '1968-07-23'
