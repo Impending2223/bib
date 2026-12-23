@@ -85,7 +85,7 @@ The general rule for choosing an entry's threads is `rules/content.md`, C4. Thes
 
 ### Country threads
 
-- `yugoslavia`, `italy`, `thailand`, `britain`, `france`, `west-germany` and `turkey` are country threads. The Holy See is not Italy and has no thread. The Turkish coup is Turkey: 1960 coup (`turkey-1960-coup`).
+- `yugoslavia`, `italy`, `thailand`, `britain`, `france`, `west-germany`, `east-germany` and `turkey` are country threads. East Germany's own business, and its government as an actor, is `east-germany`; the city, the wall and the four powers' dispute stay `berlin-and-vienna`. The Holy See is not Italy and has no thread. The Turkish coup is Turkey: 1960 coup (`turkey-1960-coup`).
 - Overseas Chinese (`overseas-chinese`) is a top-level thread. Communist parties abroad (`communist-parties-abroad`) is a top-level thread for the Communist parties of the noncommunist states; an entry on one is filed under its nation's thread, with the party thread in `also:`.
 - A passing mention of a country does not move an entry.
 - Brezhnev's receptions and visits with a foreign leader stay under Soviet Union: Leadership (`soviet-union-leadership`), with the visitor's country in `also:`.
