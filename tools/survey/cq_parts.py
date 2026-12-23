@@ -39,8 +39,6 @@ How the brief's steps are carried out here:
 - Work page by page: read one, claim, compare, and write its ops into the patch file, with their names and tags, before you read the next. Finish every page: nothing is left "for the merger". Report once, after your last page.
 """
 
-REREAD = """- You are the source's only reader. Before you hand in, compare each article with the lines you wrote from it, and add the substance they leave out (C9). In the same pass mend what a line tells wrongly: the wrong actor or speaker, a plan or a proposal told as done, a qualifier dropped or changed, a date or a figure. (This stands in place of the brief's words on another reader.)
-"""
 
 MERGE = """# Assignment: merge cq-{date}
 
@@ -126,8 +124,7 @@ def main():
                 f.write(TEXT.format(run=run, Model=model.capitalize(), tree=tree, work=work, day=short_day(a.date), short=short, a=lo, b=hi,
                                     printed=f"printed pp. {nums[0]} to {nums[-1]}" if nums else "no printed numbers read",
                                     pdf=os.path.join(issue, "copy.pdf"), text=os.path.join(issue, "text.txt"),
-                                    stamp=a.day, made=f"{m.strftime('%b')}. {m.day}, {m.year}", others=others)
-                        + (REREAD if model == "sonnet" and not a.haiku else ""))
+                                    stamp=a.day, made=f"{m.strftime('%b')}. {m.day}, {m.year}", others=others))
             mark = os.path.join(tree, "inbox", ".require-dupes")
             have = open(mark, encoding="utf-8").read().split() if os.path.exists(mark) else []
             if f"{a.day}-{run}" not in have:         # the patch's file name: dupes.forced_for

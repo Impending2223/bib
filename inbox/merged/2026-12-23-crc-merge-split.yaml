@@ -1,0 +1,41 @@
+patch: crc-merge-split
+by: 'the merger (Sonnet), Dec. 23, 2026: the Mississippi answer at the ASNE split out for length'
+ops:
+- add:
+    entry:
+      id: cal.1963-04-19.mississippi-3
+      when: Apr. 19
+      date: '1963-04-19'
+      time: 1963-04-19T18:45Z
+      time_zone: America/New_York
+      place: washington
+      thread: mississippi
+      also:
+      - civil-rights-the-executive
+      part_of: cal.1963-04-19.cuba
+      c: 'To the newspaper editors, asked about Mississippi: he has no power "to cut off the aid in a general way as was proposed by the Civil Rights Commission," and a President probably should not have
+        it; Federal programs should not be extended in a way that encourages or permits discrimination.'
+      n: 'Remarks and Question and Answer Period Before the American Society of Newspaper Editors, [1963 Pub. Papers 323](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=381)
+        (Apr. 19, 1963), at 329–30. [[w.civil-rights-commission-hearings-1963]], 156. See [[cal.1963-04-19.mississippi]]. Names: Kennedy.'
+      tags:
+      - name:kennedy-john-f
+- edit:
+    id: cal.1963-04-19.cuba
+    base: 879fcbbc
+    kind: correct
+    set:
+      c: 'To the American Society of Newspaper Editors. Asked of Cuba: a blockade or an invasion a mistake under present conditions;{1} "I don''t accept the view that Mr. Castro is going to be in power
+        in 5 years"; "time will see Cuba free again."{2} Asked whether the economy''s recent improvement makes a substantial cut unneeded: "I don''t see anything in the economy that would make the tax bill
+        unnecessary."{3}'
+      n: 'Remarks and Question and Answer Period Before the American Society of Newspaper Editors, [1963 Pub. Papers 323](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=381)
+        (Apr. 19, 1963), at 329–30. [[w.sorensen-kennedy]], 722 (the words on Cuba); [[w.sorensen-kennedy]], 431–32 (the answer on the tax bill); [[w.stein-fiscal-revolution-in-america]], 439 (the tax bill);
+        See [[cal.1963-01-24.economy]]. Names: Kennedy, Castro.'
+      also:
+      - economy
+      src:
+        c: 4da7f34f
+        rows:
+        - 'https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=381: 1, 2, 3'
+        - 'w.sorensen-kennedy 722: 2'
+        - 'w.sorensen-kennedy 431–32: 3'
+        - 'w.stein-fiscal-revolution-in-america 439: 3'

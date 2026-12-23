@@ -1,0 +1,40 @@
+patch: frus-1961-09-10-merger-2
+by: 'frus-1961-09-10 (merger): tags, order of a note, a Check after the fold'
+ops:
+- tag:
+    id: cal.1961-09-29.west-new-guinea
+    add: &id001 []
+    remove:
+    - name:lindquist-robert-s
+    - name:sukarno
+    - name:luns-joseph-m-a-h
+    - name:johnson-u-alexis
+    - name:bell-james-d
+- tag:
+    id: cal.1961-09-29.west-new-guinea-3
+    add:
+    - name:johnson-u-alexis
+    remove: []
+- tag:
+    id: cal.1961-09-29.soviet-union-6
+    add: *id001
+    remove:
+    - name:thompson-llewellyn-e
+- tag:
+    id: cal.1961-09-30.middle-east-syria-3
+    add:
+    - name:al-kuzbari-mamun
+    remove:
+    - name:kuzbari
+- edit:
+    id: cal.1961-09-28.yugoslavia
+    base: 458d1bbb
+    set:
+      n: '[FRUS 1961–63, XVI, doc. 100](https://history.state.gov/historicaldocuments/frus1961-63v16/d100) (n.1, telegram of Sept. 28 to Belgrade). Made public: FRUS 1961–63, XVI (1994). At a luncheon ("outspoken but friendly luncheon conversation"); the record gives no hour and no place. Names: Rusk, Popović, Kennan, Tito. Check: the day and the place.'
+- check:
+    id: cal.1961-09-29.middle-east-syria-2
+    text: 'Check: the day of the invasion order and of the recall (FRUS 1961–63, XVII, doc. 113).'
+- also:
+    id: cal.1961-09-30.middle-east-syria-4
+    add:
+    - turkey

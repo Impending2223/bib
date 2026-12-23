@@ -1,0 +1,77 @@
+
+== finished calendar, sonnet judge: a | b
+found                     63.3  63.2   diff  +0.2 (-8.4 to +8.9)   by list +6.5 +7.6 -4.0 +8.2 -5.4 -11.4
+found+extra               62.9  63.3   diff  -0.3 (-9.0 to +8.3)   by list +6.2 +7.3 -3.9 +6.6 -5.4 -12.7
+in part                   28.1  28.4   diff  -0.6 (-8.8 to +7.6)   by list -0.5 -6.2 +1.3 -10.9 +0.6 +12.0
+own day                   59.2  59.4   diff  -0.0 (-9.3 to +9.2)   by list +7.0 +7.2 +0.0 +6.9 -8.5 -12.9
+other days                67.5  67.1   diff  +0.7 (-7.7 to +9.1)   by list +5.6 +8.0 -6.8 +9.3 -2.4 -9.6
+substance                 82.9  82.9   diff  +0.0 (-3.6 to +3.7)   by list +5.3 +1.5 +0.8 -0.5 -4.9 -2.0
+substance, sound lines    66.9  66.0   diff  +1.0 (-5.8 to +7.9)   by list +2.2 +10.9 -5.4 +5.3 -6.2 -0.6
+first three points        81.1  79.7   diff  +1.3 (-2.6 to +5.2)   by list +8.6 +0.0 +1.1 +1.1 -2.0 -0.9
+sound                     84.6  84.6   diff  -0.3 (-3.2 to +2.5)   by list -1.5 +2.1 -0.3 +3.5 -3.7 -2.1
+a {'acts': 961, 'own': 493, 'found': 608, 'found_own': 292, 'part': 270, 'points': 2689, 'told': 2229, 'told_clean': 1799, 'points3': 1775, 'told3': 1440, 'extra': 30, 'extra_found': 15, 'entries': 519, 'sound': 439}
+b {'acts': 961, 'own': 493, 'found': 607, 'found_own': 293, 'part': 273, 'points': 2689, 'told': 2228, 'told_clean': 1774, 'points3': 1775, 'told3': 1415, 'extra': 30, 'extra_found': 20, 'entries': 501, 'sound': 424}
+faults by kind {'a': {'actor': 14, 'qualifier': 41, 'date': 4, 'other': 15, 'figure': 2, 'done': 4}, 'b': {'qualifier': 45, 'done': 3, 'actor': 12, 'date': 4, 'other': 12, 'figure': 1}}
+
+== the two Sonnet patches as handed in: a | b
+found                     60.4  58.7   diff  +1.7 (-6.7 to +10.2)   by list +7.0 +4.2 -6.6 +13.6 -1.2 -6.6
+found+extra               59.7  58.6   diff  +1.1 (-7.0 to +9.3)   by list +6.7 +4.0 -6.5 +11.8 -1.2 -8.1
+in part                   29.7  32.5   diff  -3.1 (-11.9 to +5.7)   by list -1.6 -5.6 +2.0 -17.0 -4.2 +7.8
+own day                   57.4  54.6   diff  +2.9 (-3.4 to +9.2)   by list +6.1 +4.3 +0.0 +12.5 -1.2 -4.3
+other days                63.5  63.0   diff  +0.8 (-9.9 to +11.5)   by list +8.3 +4.0 -11.4 +14.7 -1.2 -9.6
+substance                 80.1  82.9   diff  -2.9 (-6.6 to +0.9)   by list +2.2 +0.2 -3.9 -4.6 -7.7 -3.4
+substance, sound lines    64.7  63.4   diff  +1.2 (-5.2 to +7.7)   by list +3.8 +9.0 -8.0 +6.1 -1.3 -2.0
+first three points        77.6  79.5   diff  -2.0 (-5.6 to +1.6)   by list +4.6 -1.5 -4.2 -3.2 -5.0 -2.7
+sound                     84.9  82.8   diff  +1.9 (-1.3 to +5.2)   by list +1.2 +0.5 +2.6 +7.1 +2.6 -2.4
+
+== a's as handed in, b's before its reread: a | b
+found                     60.4  56.4   diff  +4.1 (-3.0 to +11.1)   by list +7.0 +4.2 +0.0 +15.6 +1.2 -3.6
+found+extra               59.7  55.3   diff  +4.5 (-1.9 to +10.9)   by list +8.2 +4.7 +0.6 +14.5 +1.2 -2.3
+in part                   29.7  28.8   diff  +0.5 (-9.4 to +10.3)   by list +2.2 -5.6 +6.0 -14.3 +1.8 +12.7
+own day                   57.4  54.6   diff  +3.1 (-3.2 to +9.3)   by list +6.1 +4.3 +3.2 +11.1 +0.0 -6.5
+other days                63.5  58.3   diff  +5.4 (-3.0 to +13.8)   by list +8.3 +4.0 -2.3 +20.0 +2.4 +0.0
+substance                 80.1  77.8   diff  +2.1 (-1.0 to +5.2)   by list +7.7 +1.0 +0.8 -0.7 +1.3 +2.6
+substance, sound lines    64.7  61.9   diff  +2.7 (-2.9 to +8.4)   by list +5.9 +9.0 -4.9 +6.8 +1.7 -2.0
+first three points        77.6  74.6   diff  +2.8 (-0.9 to +6.5)   by list +9.2 -1.1 +1.9 +0.4 +3.0 +3.6
+sound                     84.9  83.5   diff  +1.3 (-2.3 to +4.9)   by list -0.4 +0.5 +3.3 +6.0 +2.4 -4.0
+
+== arm a: finished less Sonnet's as handed in: 1 merged | 2 handin
+found                     63.0  60.4   diff  +2.6 (+0.3 to +4.9)   by list +3.2 +4.9 +4.6 +0.7 -0.6 +3.0
+found+extra               62.6  59.7   diff  +2.8 (+0.8 to +4.9)   by list +3.6 +4.7 +4.5 +2.0 -0.6 +2.9
+in part                   28.5  29.7   diff  -1.1 (-3.1 to +0.9)   by list -2.7 -2.1 -2.0 +1.4 +1.2 -2.4
+own day                   57.6  57.4   diff  +0.2 (-1.5 to +1.9)   by list +1.8 +0.0 +1.6 +1.4 -1.2 -2.2
+other days                68.6  63.5   diff  +5.2 (+0.7 to +9.7)   by list +5.6 +9.3 +6.8 +0.0 +0.0 +9.6
+substance                 82.9  80.1   diff  +2.9 (+1.6 to +4.3)   by list +2.6 +1.7 +4.1 +4.8 +2.4 +2.0
+substance, sound lines    66.1  64.7   diff  +1.5 (-0.3 to +3.3)   by list +2.0 +1.7 +4.1 +1.9 -0.9 +0.2
+first three points        81.2  77.6   diff  +3.6 (+2.3 to +5.0)   by list +4.0 +2.3 +4.9 +5.3 +2.7 +2.7
+sound                     83.4  84.9   diff  -1.2 (-2.7 to +0.2)   by list -1.2 +0.8 +0.1 -2.1 -2.9 -2.1
+
+== arm b: as handed in less before the reread: 1 handin | 2 before
+found                     58.7  56.4   diff  +2.3 (-0.2 to +4.9)   by list +0.0 +0.0 +6.6 +2.0 +2.4 +3.0
+found+extra               58.6  55.3   diff  +3.4 (+0.7 to +6.0)   by list +1.5 +0.7 +7.1 +2.6 +2.4 +5.8
+in part                   32.5  28.8   diff  +3.5 (+1.4 to +5.7)   by list +3.8 +0.0 +4.0 +2.7 +6.0 +4.8
+own day                   54.6  54.6   diff  +0.1 (-1.8 to +2.1)   by list +0.0 +0.0 +3.2 -1.4 +1.2 -2.2
+other days                63.0  58.3   diff  +4.6 (+0.2 to +9.0)   by list +0.0 +0.0 +9.1 +5.3 +3.5 +9.6
+substance                 82.9  77.8   diff  +5.0 (+2.1 to +7.8)   by list +5.5 +0.7 +4.7 +3.9 +9.0 +6.0
+substance, sound lines    63.4  61.9   diff  +1.5 (-0.0 to +3.0)   by list +2.2 +0.0 +3.1 +0.7 +3.0 +0.0
+first three points        79.5  74.6   diff  +4.8 (+2.0 to +7.6)   by list +4.6 +0.4 +6.0 +3.5 +8.0 +6.2
+sound                     82.8  83.5   diff  -0.7 (-1.7 to +0.4)   by list -1.7 +0.0 +0.7 -1.1 -0.2 -1.7
+
+== arm b: finished less before the reread: 1 merged | 2 before
+found                     60.2  56.4   diff  +3.9 (+1.0 to +6.9)   by list +0.5 +2.1 +6.6 +4.1 +2.4 +7.8
+found+extra               60.2  55.3   diff  +5.0 (+1.5 to +8.4)   by list +2.1 +2.7 +7.1 +5.3 +2.4 +10.4
+in part                   31.3  28.8   diff  +2.4 (-0.6 to +5.3)   by list +3.2 -2.1 +4.0 +0.7 +6.0 +2.4
+own day                   55.0  54.6   diff  +0.6 (-1.0 to +2.1)   by list +0.0 +0.0 +3.2 +0.0 +1.2 -1.1
+other days                65.8  58.3   diff  +7.5 (+0.8 to +14.2)   by list +1.4 +4.0 +9.1 +8.0 +3.5 +19.2
+substance                 83.0  77.8   diff  +5.1 (+2.4 to +7.9)   by list +5.5 +1.0 +4.7 +4.4 +9.0 +6.2
+substance, sound lines    63.6  61.9   diff  +1.7 (+0.4 to +3.0)   by list +2.2 +0.5 +3.1 +1.2 +3.0 +0.2
+first three points        79.7  74.6   diff  +5.0 (+2.4 to +7.6)   by list +4.6 +0.8 +6.0 +4.2 +8.0 +6.5
+sound                     82.8  83.5   diff  -0.6 (-1.6 to +0.3)   by list -1.7 +0.0 +0.7 -1.1 -0.2 -1.5
+a handin {'acts': 961, 'own': 493, 'found': 580, 'found_own': 283, 'part': 285, 'points': 2689, 'told': 2153, 'told_clean': 1739, 'points3': 1775, 'told3': 1378, 'extra': 30, 'extra_found': 12, 'entries': 476, 'sound': 404}
+a merged {'acts': 961, 'own': 493, 'found': 605, 'found_own': 284, 'part': 274, 'points': 2689, 'told': 2230, 'told_clean': 1777, 'points3': 1775, 'told3': 1442, 'extra': 30, 'extra_found': 15, 'entries': 519, 'sound': 433}
+b before {'acts': 961, 'own': 493, 'found': 542, 'found_own': 269, 'part': 277, 'points': 2689, 'told': 2091, 'told_clean': 1665, 'points3': 1775, 'told3': 1324, 'extra': 30, 'extra_found': 6, 'entries': 479, 'sound': 400}
+b handin {'acts': 961, 'own': 493, 'found': 564, 'found_own': 269, 'part': 312, 'points': 2689, 'told': 2228, 'told_clean': 1705, 'points3': 1775, 'told3': 1411, 'extra': 30, 'extra_found': 17, 'entries': 500, 'sound': 414}
+b merged {'acts': 961, 'own': 493, 'found': 579, 'found_own': 271, 'part': 301, 'points': 2689, 'told': 2232, 'told_clean': 1710, 'points3': 1775, 'told3': 1415, 'extra': 30, 'extra_found': 18, 'entries': 501, 'sound': 415}
+from a handin to the merged tree: {'lines changed': 81, 'made: other': 1, 'made: actor': 2, 'made: qualifier': 2}
+from b before to the merged tree: {'lines changed': 145, 'mended: qualifier': 2, 'made: qualifier': 3, 'mended: other': 1, 'made: other': 4, 'made: actor': 2, 'made: done': 1, 'line gone or combined': 1, 'mended: done': 1}
+from b handin to the merged tree: {'lines changed': 14}

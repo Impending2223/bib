@@ -61,7 +61,7 @@ issue | Drive id of the text
 1960-11-11 | `1O0Wvm0quAS2ccP4K4qqwVmWrHcQl-EXk`
 1960-11-18 | `1QQR5uI8BpXk2U4i94PsS-kPfB61wPQQf`
 1960-11-25 | `1tiCYBBMyfSxLg6JGZBZEYAFxU4ONz0_k`
-1960-12-02 | `12cCdgwRVGV5jXEXm_Pxzu1mz_fpIBSlE`
+1960-12-02 | `12cCdgwRVGV5jXEXm_Pxzu1mz_fpIBSlE` (the ninth session's; a second, `1hedpj4C67d6R0iKjaoRZcTVcmfuBqH8C`, was uploaded a few minutes after it)
 1960-12-09 | `1w4jPUZpUlMucE_3X1TfmqJ2vdddJpoMM`
 1960-12-16 | `1hmtn27ha-rjosylcIWXJK1vwpTC87WPH`
 1960-12-23 | `1xvso0RoD1H2vQVPgnGJs_5N0PbrKv9Et`
@@ -92,10 +92,20 @@ issue | Drive id of the text
 1961-06-16 | `1SxA3oNT-in7FB-8Zxc7nmZJwmMhrpVwl`
 1961-06-23 | `15kxvExjxX_mDnd5bxCYUdgpM6G1R9J_a`
 1961-06-30 | `1KxZsosl2wD-ZUYkHKDHHd-460ks3a324`
+1961-07-07 | `19XOwma8tY1aYWwb9svOoGt2asPhHXPh-`
+1961-07-14 | `10Q8B2YHTtEFH2VbT2M_H67lMqhZdF9YR`
+1961-07-21 | `1WL1QyS_fi5xJ2ASap8nD7XlaLoJo0J4p`
+1961-07-28 | `1Pk0B_XSLwXWSUiD9XSkLAfBZA-ABdogu`
+1961-08-04 | `1aVSWZGxJv7u6KX6E2Rom0iENaw7hR26m`
+1961-08-11 | `1qksELR2G1q7VNhTxHsIklVXVTgZ2FBDE`
+1961-08-18 | `1eGuy1E1_fUs6VHFTe7fgOgmiSp3Jb2Dm`
+1961-08-25 | `1BQAvoGzo4u2GqqSdmz86iNF00Pw60Wxe`
+1961-09-01 | `1-urpw9MC__khcKTDTkJT9ySfHPFGF3Sh`
+1961-09-08 | `1_TuHjaIocILPo5zpe71Ze0KDWfeFtfwj`
 
 ## Read
 
-Whole, by a Sonnet and three Haiku readers, their findings in `cq-weekly-report-<date>.md`: Jan. 1 and 8, 1960.
+Whole, by a Sonnet and three Haiku readers, their findings in `cq-weekly-report-<date>.md`: Jan. 1, 8, 15 and 22, 1960.
 
 Whole, by two Sonnet and seven Haiku readers, each on a part, their findings in `cq-weekly-report-1960-07-01.md`: July 1, 1960. The session compared pp. 1124, 1132 and 1156 with the merged lines on the page images, and mended the June 23 and May 26 entries on the Treasury–Post Office bill from p. 1132.
 
