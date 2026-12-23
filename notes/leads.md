@@ -2809,3 +2809,22 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - The days of Shelepin's visit to Hanoi and the text of the communiqué (IV, docs. 29, 30): Nhân Dân and the Soviet press, Jan. 1966; cal.1966-01.vietnam-diplomacy-3.
 - Taylor's Rusk–Gromyko record of Oct. 1, 1965 (XI, doc. 97), and the drafts of NSAM 341 (National Defense University, Taylor Papers, Box 63, Folder E): not read.
 - Which Vu was the DRV consul general at Rangoon (IV, doc. 33); whether "Pak" of XXIX, pt. 1, doc. 73 is Park Chung Hee (the register's tag, not confirmed by the copy).
+## FRUS reading list 1966-01-4 (frus-1966-01-4, merged Dec. 23, 2026)
+- Bruce Diaries, Jan. 27, 1966 (Lot 64 D 327); the memorandum of the lunch talk, DEF 6 UK: not read.
+- The Investigation of Korean-American Relations, appendixes, vol. I (1978), 544-545: not read.
+- "Lynd Urges Talks With Viet 'Front'," Washington Post, Jan. 25, 1966, A7: not read; it should settle which Lynd and the day.
+- Cong. Rec. vol. 112, 897-898, against the entry's 844.
+- The President's letter of Sept. 1, 1965, on Libya (XXIV/d76): text and addressee not found.
+- Taiwan: telegram 728 (Jan. 19), circulars 1387 and 1390 (Jan. 22–23), telegram 741 (Jan. 23), telegram 813 from Taipei (Jan. 29; the registry row x.1966-01-29.taipei-813 is open, not held, read false). Cited in cal.1966-01-24.taiwan and cal.1966-01-29.taiwan; not printed in the copy.
+- Britain: the lunch memorandum on the Defense Review, Jan. 27 (RG 59, DEF 6 UK; FRUS XII, doc. 255 n.4); Bruce's diary for Jan. 27 (Department of State, Bruce Diaries; cited in doc. 255 n.3, used in cal.1966-01-27.britain-14).
+- NATO: the lunch memorandum, Jan. 27 (RG 59, DEF 6 UK; FRUS XIII, doc. 126 n.4).
+- Bonn and Brussels: Bonn telegram 2185 (Jan. 26) and Ecbus 639 (Jan. 27), both cited in FRUS XIII, doc. 125 n.2.
+- Middle East: the Hare–Hoopes memorandum of Jan. 17 recommending the Jordan and Israel sale, with its draft for the President (FRUS XVIII, doc. 262), and the AID dissent (doc. 265 nn.2–3).
+- Vietnam air war and diplomacy: Bangkok telegram 374 from Rangoon, Jan. 27 (in Herring, Secret Diplomacy of the Vietnam War, p. 139); Herring pp. 138–139 for the Jan. 24 Rangoon telegram 370; Vientiane telegram 870 of Feb. 8 on the charge's demarche (FRUS IV, doc. 51 n.10).
+- Moscow: telegram 1817 (Jan. 24), airgrams A-1132 (Jan. 18), A-1158 (Jan. 21), A-1183 and A-1186 (Jan. 25), telegram 1186 (FRUS XIV, doc. 150 n.2).
+- Cyprus: Ankara telegram 841 (Jan. 26; FRUS XVI, doc. 221 n.2); the USUN telegram 3297 (Jan. 26; FRUS XVI, doc. 220 n.2).
+- Singapore: the Waller–Berger memorandum of Dec. 30, 1965 (not found, FRUS XXVI, doc. 271 n.4); telegram 419 to Singapore, Nov. 17 (doc. 271 n.3).
+- Peru: the IPC guidelines (Tab B, Jan. 28), suggested letter (Tab A) and IPC summary (Tab C) in FRUS XXXI, doc. 475; the Johnson Library's Daily Diary for Feb. 3 (doc. 475 n.6).
+- Congo: the place of the Brown memorandum is not given (cal.1966-01-28.congo, "Check: the place").
+- Space: the Enke letter of Jan. 21 from Paris (FRUS XXXIV, doc. 124 n.2; not found) and the economic study (n.3; not found).
+- Foreign aid: Rusk's Jan. 31 memorandum's attachments in the Perkins Committee file, Johnson Library, NSF box 17 (not read).

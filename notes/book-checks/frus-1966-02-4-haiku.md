@@ -1,5 +1,9 @@
 # Book check: FRUS 1964–68, documents of Feb. 22–28, 1966 (frus-1966-02-4, Haiku reader, Dec. 22, 2026)
 
+## Merger's pairing (Dec. 23, 2026)
+
+Both readers read the same documents. None of this run's 71 adds stays: 70 told units the Sonnet patch's entries tell, and cal.1966-02-19.peru-mann-memo told the recommendations that cal.1966-02-19.latin-america-peru-2 (frus-1966-02-3, doc. 478) tells, so it became a cite there. Their claims are released, and what they had beyond those entries, with units neither reader told, went in as add-words, to-check, check and follows ops of the patch. The thread adds went. 14 witness rows that were second rows of the Sonnet reader's witnesses went. The entry counts and ids below are the reader's own, before the pairing.
+
 ## Copy and offset
 
 The copy: `/tmp/claude-0/s/530152238032/scratchpad/readers/texts/1966-02-4.txt` (from `sources/frus-text/`), 732 lines, the documents' full text with footnotes. No page offset: documents are cited by volume, document number and footnote. Volumes by the copy's headings: XVIII, XXI, XXIV, XXVI, XXVII, XXXI, XXXIII, XXXIV and the others on the reading list; "Made public" years per volume are as set in the entries.
@@ -36,15 +40,15 @@ Nothing is set aside. Each document's points are in its entries; where a point i
 
 - Goldberg's talk with the Egyptian ambassador: to place it in time from the Johnson Library or the State Department file.
 - Johnson's 1966 letters to King Hussein: referred to in doc. 276; the letters themselves are not in the copy.
-- Wiesner's reference to a U.S.–Israel desalting announcement (cal.1966-02-28.israel-desalting): before the span begins; the announcement's day to find.
-- Belaúnde's letter (cal.1966-02-21.peru-belaunde-letter): the day it came; the copy gives "by Feb. 21".
-- Mann's Feb. 19 memo (cal.1966-02-19.peru-mann-memo): the text is not in the copy.
-- Koren's memo to Hughes (cal.1966-02-23.china-koren): the text is not declassified in the copy.
+- Wiesner's reference to a U.S.–Israel desalting announcement (cal.1966-02-28.middle-east): before the span begins; the announcement's day to find.
+- Belaúnde's letter (cal.1966-02-21.latin-america-peru): the day it came; the copy gives "by Feb. 21".
+- Mann's Feb. 19 memo (cal.1966-02-19.latin-america-peru-2): the text is not in the copy.
+- Koren's memo to Hughes (cal.1966-02-23.china): the text is not declassified in the copy.
 - Berger's trip with Bundy to Taipei, Mar. 10–12: in the future of the span; the entries that refer to it are dated before it.
-- Soviet trial (cal.1966-02-26.soviet-trial-assessment): the exact dates of the trial sessions.
+- Soviet trial (cal.1966-02-26.soviet-union-culture): the exact dates of the trial sessions.
 - Harman–Hoopes conversation of Feb. 19 (doc. 273, n.2): closed archive; the memorandum of it is cited as held in the Johnson Library.
 - Cutter letter (cal.1966-02-21.peru-cutter): the letter's text, not reached in the copy beyond its summary.
-- Bowdler memo on the Peru leak (cal.1966-02-10.peru-leak-order): the memo's own text, not in the copy.
+- Bowdler memo on the Peru leak (cal.1966-02-10.latin-america-peru-2): the memo's own text, not in the copy.
 
 ## Made public
 

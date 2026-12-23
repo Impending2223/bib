@@ -6,7 +6,9 @@ Cites already made (C29): none; no document of the list was cited in the calenda
 
 Patch: `inbox/2026-12-22-frus-1966-02-4-sonnet.yaml`. Witnesses: `inbox/witnesses/2026-12-22-frus-1966-02-4-sonnet.yaml` (records cited in the documents' notes, none held, so no `from` edges).
 
-Threads proposed and added by the patch: jordan, saudi-arabia (under middle-east), south-africa, libya (under africa).
+Threads proposed: jordan, saudi-arabia (under middle-east), south-africa, libya (under africa). The tree has all four; the merger took the patch's four thread adds out, and the parent threads out of `also:`.
+
+Merger (Dec. 23, 2026): the add cal.1966-01-04.egypt became words and a cite on cal.1966-01-04.vietnam-diplomacy-2, which tells it; "Johnson approves, checking the option" (cal.1966-02-25.jordan) became "Johnson indicates approval on that memorandum" (doc. 273 n.4 marks "See me" on the memorandum of Feb. 22).
 
 Fields left unset: no place for Nasser's speech of Feb. 22 (the source gives none) nor for the 1964 and 1965 units; no hour where the record gives none.
 
