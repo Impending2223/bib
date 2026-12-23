@@ -2926,3 +2926,15 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - Not printed: USUN telegram 580, Aug. 30 (XXI, doc. 177 n.4); Brussels telegram 328 (XX, doc. 102 n.2); Djakarta telegram 370 (XXIII, doc. 185 n.1).
 - The British Guiana action program pouched to London, Sept. 2, not found (XII, doc. 253 n.2); `cal.1961-09-04.latin-america`.
 - Visits planned: Saleh, Sept. 24-27 (`cal.1961-09-02.indonesia-2`); Stahr to Spain in November (`cal.1961-09-01.spain-2`).
+
+## FRUS of Oct. 11-12, 1961 (frus-1961-10-4, both readers, merged Dec. 23, 2026)
+### National
+- The Leopoldville station's telegrams of July 29 (1748; FRUS 1964-68, XXIII, doc. 91) and Oct. 3 (2180; see doc. 98 n.2), and Headquarters' cable of Sept. 11 (11649, not found); `cal.1961-10-12.congo-3`.
+- The letter on atmospheric tests Kennedy approved, and the day of the approval (VII-IX supp., doc. 61 encloses it unprinted); `cal.1961-10-12.testing-3`.
+- NSC Action No. 2439 (XVI, doc. 46); `cal.1961-10-13.yugoslavia-2`.
+- NSAM 104 (I, doc. 162): the Oct. 13 entries to be read against it; `cal.1961-10-13.vietnam-14`.
+### Foreign
+- Kennan's Despatch 41 and telegram 493 (XVI, doc. 97) and telegram 435, known here through XVI, docs. 45 and 102; `cal.1961-10-12.yugoslavia`.
+- The Bogota Embassy's telegram 229 on the Vichada incident, and its day; `cal.1961-09.latin-america-colombia`.
+### Names
+- "Dato" Fenner, police commissioner in Malaya (I, doc. 159): the full name; `cal.1961-10-12.vietnam-11`.

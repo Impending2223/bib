@@ -694,75 +694,6 @@ ops:
       - name:jorden-william-j
 - add:
     entry:
-      id: cal.1961-10-10.testing-6
-      when: Oct. 10
-      date: '1961-10-10'
-      place: washington
-      thread: testing
-      also:
-      - defense
-      c: The Committee of Principals decides against Stevenson's approach and against renewing the Kennedy–Macmillan
-        fallout proposal; consensus to prepare atmospheric tests, which could not come for months; testing in the atmosphere
-        at once for demonstration rejected.
-      n: '[FRUS 1961–63, VII–IX, microfiche supp., doc. 60](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d60)
-        (attachment, paras. 2 and 4, and Ball''s memorandum). Stevenson, who did not sit: rejected "thank god!" The meeting
-        was on Tuesday evening. Made public: FRUS 1961–63, VII–IX, microfiche supplement (1997). Names: Stevenson. Check:
-        the place.'
-      tags:
-      - name:stevenson-adlai-e
-      - ok:name-untagged
-      time_range:
-      - 1961-10-10T23:00Z
-      - 1961-10-11T02:00Z
-      time_band: evening
-      time_zone: America/New_York
-- add:
-    entry:
-      id: cal.1961-10-11.testing
-      when: Oct. 11
-      date: '1961-10-11'
-      place: washington
-      thread: testing
-      also:
-      - united-nations
-      c: 'Rusk sends Kennedy, for approval, the Committee of Principals'' position for the General Assembly on a test
-        ban: willing to negotiate a controlled treaty, for all tests or atmospheric only, but no moratorium during talks,
-        given the Soviet series.'
-      n: '[FRUS 1961–63, VII–IX, microfiche supp., doc. 60](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d60)
-        (and attachment, para. 3). The memorandum is "US Position for the General Assembly on the Nuclear Test Ban".
-        Made public: FRUS 1961–63, VII–IX, microfiche supplement (1997). To check: the memorandum of Oct. 11. Names:
-        Rusk, Kennedy. Check: the place.'
-      tags:
-      - name:rusk-dean
-      - name:kennedy-john-f
-- add:
-    entry:
-      id: cal.1961-10-12.testing-4
-      when: Oct. 12
-      date: '1961-10-12'
-      place: washington
-      thread: testing
-      also:
-      - united-nations
-      follows:
-      - cal.1961-10-10.testing-6
-      - cal.1961-10-11.testing
-      c: 'Stevenson to Kennedy, sent by Ball, who concurs: accepts the Principals'' view, but urges an immediate statement
-        by either offering to sign the draft treaty or return to talks, at Geneva or New York, while preparing tests;
-        else authorize him. It would help against India''s uncontrolled ban, win votes for the U.S.-U.K. resolution,
-        and help on China''s seat, the Secretary-General and Berlin. An announcement should come before the Soviet series
-        ends.'
-      n: '[FRUS 1961–63, VII–IX, microfiche supp., doc. 60](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d60)
-        (and attachment). Ninety-six of the 100 UN members, by Stevenson, are bystanders, fearing for health; the Oct.
-        11 press conference''s news was the possible atmospheric testing, not the willingness to negotiate.  Stevenson
-        wrote at the UN. Made public: FRUS 1961–63, VII–IX, microfiche supplement (1997). Names: Stevenson, Ball, Kennedy.
-        Check: the place.'
-      tags:
-      - name:stevenson-adlai-e
-      - name:ball-george-w
-      - name:kennedy-john-f
-- add:
-    entry:
       id: cal.1961-10-12.testing-2
       when: Oct. 12
       date: '1961-10-12'
@@ -770,7 +701,7 @@ ops:
       thread: testing
       also:
       - united-nations
-      part_of: cal.1961-10-12.testing-4
+      part_of: cal.1961-10-12.testing-6
       c: 'Stevenson''s draft statement for Kennedy: the Soviets, since Sept. 2, have set off more than twenty fallout
         devices, some of millions of tons; a treaty with controls the only sure way; the U.S. ready to resume today,
         signature possible in thirty days; until then it must prepare and act for its security.'
@@ -1051,21 +982,7 @@ ops:
       - name:kennedy-john-f
 - add:
     entry:
-      id: cal.1961-08-29.yugoslavia
-      when: Aug. 29
-      date: '1961-08-29'
-      place: washington
-      thread: yugoslavia
-      c: Kohler gives Nikezić an aide-memoire.
-      n: '[FRUS 1961–63, XVI, doc. 104](https://history.state.gov/historicaldocuments/frus1961-63v16/d104) (n.2). Made
-        public: FRUS 1961–63, XVI (1994). To check: telegram 254 to Belgrade, Sept. 1, Central Files 762.00/9-161 (cited
-        by FRUS 1961–63, XVI, doc. 104 n.2). Names: Kohler, Nikezić. Check: the place.'
-      tags:
-      - name:kohler-foy-d
-      - name:nikezic-marko
-- add:
-    entry:
-      id: cal.1961-09-13.yugoslavia
+      id: cal.1961-09-13.yugoslavia-3
       when: Sept. 13
       date: '1961-09-13'
       place: belgrade
@@ -1783,3 +1700,47 @@ ops:
     words: By Stevenson's account of Oct. 12, the proposed statement went to the White House as well as to State, and
       said the U.S. was preparing to test in the atmosphere.
     text: '[FRUS 1961–63, VII–IX, microfiche supplement, doc. 60](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d60)'
+- add-words:
+    id: cal.1961-08-29.yugoslavia
+    after: end
+    words: Kohler gives Nikezić an aide-memoire.
+    text: '[FRUS 1961–63, XVI, doc. 104 n.2](https://history.state.gov/historicaldocuments/frus1961-63v16/d104)'
+- add-words:
+    id: cal.1961-10-10.testing-2
+    after: end
+    words: By Stevenson's account of Oct. 12, the Committee decided against his approach of a presidential offer and
+      against renewing the Kennedy–Macmillan fallout proposal; consensus to prepare atmospheric tests, which could not
+      come for months; a test in the atmosphere at once for demonstration rejected, Stevenson adding "thank god!"
+    text: '[FRUS 1961–63, VII–IX, microfiche supplement, doc. 60](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d60)'
+- add-words:
+    id: cal.1961-10-10.testing-5
+    after: end
+    words: 'Ball writes that it went to Kennedy as "US Position for the General Assembly on the Nuclear Test Ban": willing
+      to negotiate a controlled treaty, for all tests or atmospheric tests only, but no moratorium during talks, given
+      the Soviet series.'
+    text: '[FRUS 1961–63, VII–IX, microfiche supplement, doc. 60](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d60)'
+- check:
+    id: cal.1961-10-10.testing-5
+    text: 'Check: Ball gives Oct. 11 as the day Rusk sent it to Kennedy.'
+- add-words:
+    id: cal.1961-10-12.testing-6
+    after: end
+    words: 'Ball sends it, concurring. Stevenson: offer at once to sign the draft treaty or return to talks, at Geneva
+      or New York, while preparing tests, or authorize him to; it would help against India''s uncontrolled ban, win votes
+      for the U.S.-U.K. resolution, and help on China''s seat, the Secretary-General and Berlin; the announcement to
+      come before the Soviet series ends. Ninety-six of the 100 UN members, bystanders, fear for their health; the news
+      in Kennedy''s Oct. 11 press conference was the possible atmospheric testing.'
+    text: '[FRUS 1961–63, VII–IX, microfiche supplement, doc. 60](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d60)'
+- names:
+    id: cal.1961-10-12.testing-6
+    add:
+    - Ball
+    tags:
+    - name:ball-george-w
+- names:
+    id: cal.1961-10-10.testing-2
+    add:
+    - Stevenson
+    tags:
+    - name:stevenson-adlai-e
+    - name:macmillan-harold
