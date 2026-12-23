@@ -31,6 +31,7 @@ then | *Freedom of Communications*, pts. 2, 3 and 4 | | 17, 19, 19 |
 
 run | issues | printed pages | status
 --- | --- | --- | ---
-cq-1963-11-a | Nov. 1 and 8, 1963 | 1869-1893; 1891-1931 | reading
+cq-1963-11-a | Nov. 1, 1963 | 1869-1893 | reading
+cq-1963-11-b | Nov. 8, 1963 | 1891-1931 |
 
 Two files of Nov. 15, 1963, are two parts, not duplicates: the special report on the 1964 conventions (pp. 1923-1972, `14W4jQA9XhG6_AK3C_OXmSxW47FDrN4e-`) and the week's issue (pp. 1971-2019, `12xGLKeCjauuFNohC9pfv756h1DkXQZhg`). OCR: `tools/survey/ocr.py`, in date order.
