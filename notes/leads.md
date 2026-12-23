@@ -4057,3 +4057,9 @@ Undated in the book, for another source:
 - La Documentation française, Articles et documents no. 01245, May 24, 1962 (the Franco-Moroccan communiqué of May 11).
 - Gromyko's speech to the Supreme Soviet, Apr. 24, 1962.
 - no. 146, 475: "Hoang Van Lao" (the line keeps the printed form); identify the colonel.
+
+## AAPD 1962, nos. 153-180 (aapd-1962-r07, merged Dec. 23, 2026)
+
+- Records the notes name (VS-Bde., referat files): registered as witnesses, not held (`cal.1962-04-07.european-community`, `cal.1962-04-13.berlin-and-vienna-5`).
+- FRUS 1961-63, XV, 95-119, and the Berlin microfiche supplement, docs. 326-328: cited by the volume, not read.
+- DDF 1962, I, 381-98: the French record of the Apr. 4 talks, cited by the volume, not read by this run.
