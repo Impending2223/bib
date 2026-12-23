@@ -62,3 +62,20 @@ Long lines split into parts (`part_of`): finland (`-3`, `-4`; `-2` made a part),
 Threads other sessions are making, the entries filed under the parent:
 - latin-america-argentina: cal.1966-05-26.latin-america, cal.1966-06-01.latin-america-2, cal.1966-06-02.latin-america, cal.1966-06-03.latin-america, cal.1966-06-04.latin-america, cal.1966-06-04.latin-america-2.
 - east-germany (`also:` when the tree has it): cal.1966-06-06.west-germany, cal.1966-06-06.united-nations.
+
+## Checked from the page, Dec. 23, 2026
+
+All 30 documents printed whole, with their notes, beside the ops of both patches. Entry lines compared: 115 (new entries and additions, by id); corrected: 52 (rewritten, amended, or with additions folded in); added: 24, nearly all parts split from lines past length (C7). The June 6 Lucet entry is now cal.1966-06-06.france-5 (the tree's cal.1966-06-06.france is another event) and the headquarters and pipeline part is france-4. The call of June 10's Raborn and Helms matter is cal.1966-06-10.intelligence, no longer words added to the call's entry, so those four names no longer go to it.
+
+Graver faults:
+
+- XXXI 127: the veto of the dismissal law was dated June 3; the telegram gives it no day.
+- XII 123: Fanfani's "fear of isolation" was given in Rusk's line; the Europe I remark was turned into a sense the page does not have.
+- XXXIV 85, XXV 344: Locke was told as saying the President "wants him out at once"; the telegram's terms of the request, the reaffirmation and the stations were run together.
+- XI 134: the public statement on Cabriolet was to be cleared "with the AEC"; the AEC and the Under Secretary were to coordinate it, with State, ACDA, Defense and White House clearance, and the recommendation of Latchkey III is Rostow's.
+- XII 332: Martin was said to be one Ritchie had "counted on"; Martin had counted on the answer.
+- XXV 343: the condition on the Karachi steel mill (Pakistan goes ahead and pays added costs), CIA's "no reason to stop" and most of the case on timing were missing.
+- XXIII 472, XIII 173, XXXIII 383: the Acheson group's steps and agreed policy, and much of the reasons, were missing or garbled.
+- XII 59: Ball's question whether the French now proposed rather than decided, and Lucet's yes, were missing, and April 1 was run into Ball's offer.
+
+For the merger: cal.1966-06-06.france-3 of frus-1966-06-5-sonnet (XIII, doc. 181) tells the same talk on wartime facilities as this patch's cal.1966-06-06.france-2; join them.
