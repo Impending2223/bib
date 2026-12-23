@@ -2939,3 +2939,13 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - Not printed: USUN telegram 580, Aug. 30 (XXI, doc. 177 n.4); Brussels telegram 328 (XX, doc. 102 n.2); Djakarta telegram 370 (XXIII, doc. 185 n.1).
 - The British Guiana action program pouched to London, Sept. 2, not found (XII, doc. 253 n.2); `cal.1961-09-04.latin-america`.
 - Visits planned: Saleh, Sept. 24-27 (`cal.1961-09-02.indonesia-2`); Stahr to Spain in November (`cal.1961-09-01.spain-2`).
+
+## H. Rept. 88-914 on the civil rights bill (hrep914, a Sonnet and two Haiku readers, merged Dec. 23, 2026)
+### National
+- Days and holdings of the cases the report names by year only: Slack, Combined Century Theaters, Dinkens, Kennedy v. Lynd, Kennedy v. Bruce, In re Coleman, U.S. v. U.S. Klans, and the days of Johnson v. Virginia, Wright v. Georgia and NLRB v. Reliance Fuel (the reporters; `cal.1960.court`, `cal.1961.court`, `cal.1962.court`, `cal.1963.court`, `cal.1961.freedom-rides`).
+- Days of the laws given by number: P.L. 86-571, 86-610, 87-276, 87-582, 88-74 (Statutes at Large; `cal.1960.health`, `cal.1960.health-2`, `cal.1961.school-aid`, `cal.1962.health`, `cal.1963.farm`).
+- 109 Cong. Rec. 9586-9603 (June 4, 1963, the floor proceedings Meader cites); `cal.1963-06-04.civil-rights-bill-2`.
+- H.R. Rep. No. 995, 87th Cong., and Kennedy's letter to Celler it quotes (`cal.1961-08-18.civil-rights-the-executive`); Robert Kennedy's statement of Oct. 15, 1963 (`cal.1963-10-15.civil-rights-bill`).
+- Days of testimony the report quotes without one: an NAACP official and Pastore (Senate Commerce), the Teamsters official, Celebrezze and Spottswood Robinson (`cal.1963-12-02.civil-rights-bill-10`, `-11`; the hearing volumes).
+- The witnesses of the Subcommittee No. 5 hearing days entered from the report's list of days alone (pt. 1 of the hearings).
+- Poff and Cramer's "April 17" for the words of the Apr. 24 news conference (`cal.1963-04-24.civil-rights-the-executive-2`).
