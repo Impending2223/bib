@@ -3742,3 +3742,12 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - cal.1961-05-14.congo: the 21 resolutions; Verhaegen, *Congo 1961*, 74-94.
 - cal.1961-05-13.vietnam-johnson-asia-2: Manila despatch 732, May 29.
 - cal.1961-05-19.laos: whether Rust's quotation (XXIV, 203) is of the same telegram as XXIV, 95.
+
+## *Cankao xiaoxi*, Feb. 13 and 14, 1960 (patch `2026-12-23-ckxx-1960-02-13-sonnet`; merger's copy, Dec. 23, 2026)
+
+### Records not read
+- The originals of the reprinted pieces: *Kung Sheung Daily News*, Jan. 25; *Bangkok Post*; *Eastern World*, February; *Revue de Défense Nationale*, January; *Newsweek*, Jan. 25; *U.S. News & World Report*, Feb. 1, and its Betancourt interview; *El Siglo*, Santiago, Jan. 5; the *Indian Express*; the Indian atlas.
+- The Columbia-Harvard study for the Senate Foreign Relations Committee.
+
+### Names not settled
+- Names carried from Chinese with a Check: the consul general Gaur, Ujčić, the Austrian actress (艾伦丝德拉莎), Kumykin, Zayas, Arteaga, Francisco Lima, the Puno province 安卡内, the Japanese patent institute; no Wikipedia or Wikidata matching done.
