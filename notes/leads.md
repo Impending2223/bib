@@ -2843,3 +2843,66 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - Not printed: USUN telegram 580, Aug. 30 (XXI, doc. 177 n.4); Brussels telegram 328 (XX, doc. 102 n.2); Djakarta telegram 370 (XXIII, doc. 185 n.1).
 - The British Guiana action program pouched to London, Sept. 2, not found (XII, doc. 253 n.2); `cal.1961-09-04.latin-america`.
 - Visits planned: Saleh, Sept. 24-27 (`cal.1961-09-02.indonesia-2`); Stahr to Spain in November (`cal.1961-09-01.spain-2`).
+
+## FRUS Sept. 10-13, 1961 (frus-1961-09-4, Sonnet and Haiku readers, merged Dec. 23, 2026)
+
+### National
+- XIV, doc. 147 n.4: *Declassified Documents*, 1980, 320C and 321A (Bundy's draft and the paper on the peace conference); `cal.1961-09-12.berlin-and-vienna-5`.
+- XIX, doc. 42 n.1: Bowles to Gilpatric, July 22, 1961, not found; `cal.1961-09-13.south-asia`.
+
+### Foreign
+- *American Foreign Policy: Current Documents, 1961*, 647-48 (the Belgrade appeal) and 656-58 (Khrushchev's reply of Sept. 16); `cal.1961-09-12.berlin-and-vienna-3`, `cal.1961-09-16.berlin-and-vienna-3`.
+- Mahoney, *JFK: Ordeal in Africa* (1983), 172, the assurance to Gbedemah; `cal.1961-09.ghana`.
+- Greece: the elections of Oct. 29 (XVI, doc. 318), for another reader.
+- Names to identify: Shah Wali (XIX, doc. 41); the Greek Foreign Minister of XVI, doc. 317; Seki of the Japanese Foreign Office.
+
+## FRUS Sept. 14-15, 1961 (frus-1961-09-5, Sonnet and Haiku readers, merged Dec. 23, 2026)
+
+### National
+- Congo: the Belgian Ambassador of XX, docs. 109 n.7 and 111, not named; `cal.1961-09-14.congo-7`, `cal.1961-09-15.congo-6`.
+- XIV, doc. 148 n.2: Lemnitzer's notes of the Sept. 14 meeting (Lemnitzer Papers, Box 29); `cal.1961-09-14.berlin-and-vienna-5`.
+- VII, doc. 72 n.5: Foster Plan drafts 6 and 9 and Smith's summary (Taylor Papers); `cal.1961-08-30.testing-5`.
+- XXIV: docs. 167, 171, 180 and 188 not in this reading (Harriman's objections, State's paper of about two weeks before, Pushkin's views from Rome, the Craig summary); `cal.1961-09-14.laos-2` to `-5`.
+
+### Foreign
+- The full texts behind "To check:" on the Sulzberger interview, Khrushchev's speeches of Sept. 8 and 10, the Soviet Foreign Ministry's announcement of Sept. 14 (*Pravda*, Sept. 15).
+- XIV, doc. 136 (Rusk's Aug. 31 statement to Smirnovsky), not in this reading; `cal.1961-09-14.berlin-and-vienna-8`.
+- XXIII, doc. 190 n.5: Robert Johnson's earlier paper on West New Guinea, not identified.
+- Not printed: telegrams Bangkok 321, 352, 363; Brussels 453; Léopoldville 401, 405, 638; Belgrade 485 and 507; Saigon 333 and 414.
+
+## FRUS Sept. 16-18, 1961 (frus-1961-09-6, Sonnet and Haiku readers, merged Dec. 23, 2026)
+
+### National
+- The hour of Hammarskjöld's crash (before or after midnight, Ndola and Greenwich): XX, doc. 116 gives "that evening"; `cal.1961-09-18.congo`.
+- Records behind "To check:" and not held: the Cordier-Bunche memorandum (CF 1957), Cleveland's memorandum of Kennedy's call (332.70G/9-1661), Gullion's letter to Hammarskjöld (RG 84), Vedeler's memorandum, Hodges's memorandum of Sept. 22.
+- XII, doc. 370 n.: the Haiti contingency paper of May 29; IX, doc. 302: Senate Internal Security Subcommittee hearings on export trade; doc. 302 n.1: Hoghland to Kitchin, Oct. 9.
+- IX, doc. 117 n.: Labouisse's farewell text (Oct. 6), RG 286; XXIII, doc. 9 n.: Bowles's letters of May 22-23.
+
+### Foreign
+- *American Foreign Policy: Current Documents, 1961*, 832-35 and 844-47 (the Katanga statement, Linner's report, the U.N. commission), 1022 (Harriman's Rangoon statement), 124-26 (Slim).
+- *Public Papers of the Secretaries-General*, V, 569-71 (the message to Tshombe); *Documents on Disarmament, 1961*, 439-58, 476.
+- XIV, doc. 153 n.: the Four-Power Working Group report of Sept. 13, the foreign ministers' communiqué of Sept. 16 (WFMMC-15), the BER-3 decisions of Sept. 18.
+- XXIV, doc. 184 n.2 and doc. 185: Harriman with King Savang (Vientiane 486) and with Phoumi; XXII, doc. 61: Chen Cheng's return and the GRC record; XVI, doc. 98 n.1: telegram 323.
+- FRUS documents named and not in the run: XX, doc. 112; XXI, doc. 384 (dates for `cal.1961-09-16.africa`); XVI, doc. 96.
+
+## FRUS Sept. 19-21, 1961 (frus-1961-09-7, Sonnet and Haiku readers, merged Dec. 23, 2026)
+
+### National
+- SNIE 22-61 (May 11) and NIE 11-4-61, Annex A (Aug. 24): told from a title and a note, the texts not read; `cal.1961-05-11.france`, `cal.1961-08-24.defense-soviet-forces`.
+- The letters and memoranda of VII-IX supp., doc. 392 (Freeman, Bowles, Rusk, Patton, Waters, Andrews), not found: RG 286 or the Agriculture Secretary's files; `cal.1961-05-05.foreign-aid` and after. Who "Mr. Bell" is (`cal.1961-09-20.foreign-aid-4`); whether "Mr. Waters" is Herbert J. Waters of the aid agency (from memory, not checked; the row `waters`).
+- VIII, doc. 44 and Jackson, *Dulles*, vol. 5, 135: joined as one White House meeting; `cal.1961-09.defense-2`.
+
+### Foreign
+- *Public Papers of the Presidents: John F. Kennedy, 1961*, 611-13, the Prado communiqué, not read; `cal.1961-09-21.latin-america-peru`.
+- Ali Mohammed, Deputy Prime Minister of Afghanistan, stands untagged in `cal.1960-08-22.china-leadership-9` (row `ali-mohammed-2`).
+
+## FRUS Sept. 22-26, 1961 (frus-1961-09-8, Sonnet and Haiku readers, merged Dec. 23, 2026)
+
+### Sources not reached
+- FRUS 1961-63, XXIII, docs. 433 and 435, further records of the Thanat talk: `cal.1961-09-23.thailand`.
+- FRUS 1961-63, VIII, doc. 50, to which doc. 46 is Appendix I: `cal.1961-09-23.defense`.
+- Ball, *The Past Has Another Pattern*, 222-259, on the Congo, not read; for a gloss: `cal.1961-09-23.congo`.
+
+### Names not settled
+- Which "Wood" drafted the Sept. 26 plan for ambiguous aggression (XXIV, doc. 188 n.2): `cal.1961-09-26.laos-2`, untagged.
+- General Frontistis's first name: `cal.1961-09-24.europe-and-the-alliance-2`.
