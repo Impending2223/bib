@@ -203,6 +203,7 @@ ops:
       thread: berlin-and-vienna
       also:
       - soviet-union
+      - east-germany
       c: 'Rusk has Thompson ask for Gromyko at once and give a personal message: surprise and chagrin at the Friedrichstrasse danger; sixteen years'' practice of American civilians entering East Berlin upset by East German police without a word, against what was agreed and Gromyko''s own hope at the Congress; the act seems meant to wreck exploratory talks and embarrasses Washington for backing them. East German officials'' powers cannot be extended, or the sector line made a frontier. Civilians'' entry under military escort is deferred to let a procedure be worked out; no talks on Germany under duress.'
       n: '[FRUS 1961–63, XIV, doc. 198](https://history.state.gov/historicaldocuments/frus1961-63v14/d198) (telegram, 5:30 p.m.; an aide-mémoire to follow the message, made for publication if the Soviets print Gromyko''s of Oct. 27; if the answer is at all positive, two points of State''s telegram of Oct. 26). To check: the aide-mémoire, State''s telegram 1166, Oct. 28, 1961, Central Files (cited by FRUS 1961–63, XIV, doc. 198 n.2). Made public: FRUS 1961–63, XIV (1993). Names: Rusk, Thompson, Gromyko.'
       tags:
@@ -211,23 +212,14 @@ ops:
       - name:gromyko-andrei
       place: washington
       follows:
-      - cal.1961-10-27.berlin-and-vienna-9
+      - cal.1961-10-27.berlin-and-vienna-2
       time: 1961-10-28T21:30Z
       time_zone: America/New_York
-- add:
-    entry:
-      id: cal.1961-10-27.berlin-and-vienna-9
-      when: Oct. 27
-      date: '1961-10-27'
-      thread: berlin-and-vienna
-      also:
-      - soviet-union
-      c: Gromyko hands Thompson a memorandum on the Friedrichstrasse crossing.
-      n: '[FRUS 1961–63, XIV, doc. 198](https://history.state.gov/historicaldocuments/frus1961-63v14/d198) ("memorandum handed to you by Gromyko on October 27"; its text not given). Made public: FRUS 1961–63, XIV (1993). Names: Gromyko, Thompson. Check: what the memorandum says.'
-      tags:
-      - name:gromyko-andrei
-      - name:thompson-llewellyn-e
-      place: moscow
+- add-words:
+    id: cal.1961-10-27.berlin-and-vienna-2
+    after: end
+    words: Gromyko hands Thompson a memorandum, which Washington expects the Soviets may publish.
+    text: '[FRUS 1961–63, XIV, doc. 198](https://history.state.gov/historicaldocuments/frus1961-63v14/d198) ("memorandum handed to you by Gromyko on October 27")'
 - add:
     entry:
       id: cal.1961-10-26.berlin-and-vienna-4
@@ -515,7 +507,7 @@ ops:
       also:
       - britain
       c: 'Holmes and Britain''s Harrison, two and a half hours with the Shah in the evening: all the free world must strengthen itself against growing Soviet power; Iran and Middle East oil are key to Europe, and Iran could be made a showcase. Internal trouble, yet the alliance justified asking help. The Shah wants a plan and a "team" under his backing, to use surplus conscripts on works, decentralize, reform justice, schools and civil service, divide land and collect taxes; none of it written down.'
-      n: '[FRUS 1961–63, XVII, doc. 134](https://history.state.gov/historicaldocuments/frus1961-63v17/d134) (telegram, 7 a.m., Oct. 30; "Saturday evening"; n.2: the preoccupations set out in the Embassy''s despatch and enclosures (Document 129)). Made public: FRUS 1961–63, XVII (1994). Names: Holmes, Harrison, Shah.'
+      n: '[FRUS 1961–63, XVII, doc. 134](https://history.state.gov/historicaldocuments/frus1961-63v17/d134) (telegram, 7 a.m., Oct. 30; "Saturday evening"; n.2: the preoccupations set out in the Embassy''s despatch and enclosures (Document 129)). Made public: FRUS 1961–63, XVII (1994). See [[cal.1961-10-16.iran]]. Names: Holmes, Harrison, Shah.'
       tags:
       - name:holmes-julius-c
       - name:harrison-geoffrey-w
@@ -905,6 +897,7 @@ ops:
       - name:seaborg-glenn-t
       - name:kennedy-john-f
       place: washington
+      part_of: cal.1961-10-30.testing-2
 - add:
     entry:
       id: cal.1961-10-30.testing-4
@@ -921,8 +914,7 @@ ops:
       - name:kennedy-john-f
       - name:makins-roger-m
       place: washington
-      follows:
-      - cal.1961-10-29.testing
+      part_of: cal.1961-10-30.testing-2
 - add:
     entry:
       id: cal.1961-10-17.testing-2
@@ -948,7 +940,7 @@ ops:
       place: washington
 - add:
     entry:
-      id: cal.1961-09-21.testing
+      id: cal.1961-09-21.testing-2
       when: Sept. 21
       date: '1961-09-21'
       thread: testing
@@ -1353,3 +1345,8 @@ ops:
 - primary:
     id: cal.1960-11-10.vietnam-3
     text: '[FRUS 1961–63, I, doc. 200](https://history.state.gov/historicaldocuments/frus1961-63v01/d200) (n.4: the revisions of Jan. 18, May 1 and Oct. 1, 1961, and Feb. 10, 1962).'
+- follows:
+    id: cal.1961-10-30.testing-2
+    add:
+    - cal.1961-10-29.testing
+    basis: 'FRUS 1961–63, VII, doc. 88 (n.4: State had informed the Commission, by Rusk''s letter of Oct. 29)'

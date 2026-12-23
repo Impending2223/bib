@@ -3508,3 +3508,14 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 ### To settle
 - "Mr. Foster" at State with Burdett (XII, doc. 260), and "Kerr", "Costanza", "Gatewood" and "Marcy, GTI" at the Iran Task Force (XVII, doc. 133): `cal.1961-10-26.latin-america-british-guiana-3`, `cal.1961-10-26.iran`.
 - The date of the Rusk-Kreisky exchange on association with the Common Market (XIII, doc. 20): `cal.1961-10-17.finland-2`.
+
+## FRUS Oct. 28-31, 1961 (frus-1961-10-10, Sonnet and Haiku readers, merged Dec. 23, 2026)
+
+### Sources not reached
+- The telegrams, memoranda and letters the footnotes name, unread: behind "To check:" in their entries and in the witness registry.
+- Thompson's proposal from Moscow, which has its own day (XIV, doc. 194 n.4): `cal.1961-10-28.berlin-and-vienna-4`.
+- Rusk's letter of Aug. 1 to Berger (XXII, doc. 238), told only as recalled: `cal.1961-10-28.korea`.
+- Kennedy's remarks on Bowles, Nov. 29 and Dec. 12 (*Public Papers* 1961, 759, 798): `cal.1961-11-29.transition-and-staff`, `cal.1961-12-12.transition-and-staff`.
+### To settle
+- The day Holmes recommended, in Washington, aid geared to Amini's program (XVII, doc. 134): `cal.1961-10-28.iran-3`.
+- The day of Lombardi's speech in the Chamber (the Italian record): `cal.1961-10-18.italy-2`.
