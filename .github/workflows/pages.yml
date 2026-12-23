@@ -4,6 +4,8 @@ name: pages
 on:
   push:
     branches: [main]
+    # no page is made from these: a merge that changes nothing else publishes nothing (the owner, Dec. 22, 2026)
+    paths-ignore: ['rules/**', 'work/**', 'archive/**', 'notes/guide/**', '.claude/**', 'CLAUDE.md']
   workflow_dispatch:
 permissions:
   contents: read

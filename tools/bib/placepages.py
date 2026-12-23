@@ -87,7 +87,8 @@ STYLE
     aliases, sources/polities.yaml `aliases`; tools/places/recode.py made the change): read as its polity wherever a
     tag or a row names it (vis.canon; a patch's `polity:cuba` is `polity:cu`), its words still support its tag
     (nation_words), a city that bears it is still the nation's (Singapore: STYLE 1), and its page's old address
-    (`places-cuba.html`) is a page that forwards to the new one (`places-cu.html`), the anchor kept (moved).
+    (`places-cuba.html`) is a page that forwards to the new one (`places-cu.html`), the anchor kept (moved). So too a city's whose row was folded into
+    another's (MERGED: New York's two rows made one, Dec. 22, 2026).
 11. The places a line names (ruling 88; the owner, Dec. 16, 2026: "A separate hidden tag"): the entry's `a:place:`
     and `a:polity:` tags, which tools/places/about.py writes from its `c` (tools/bib/about.py, its STYLE: the
     gazetteer's places and the nations a line names, the exempt names left to an eye); each a place the entry
@@ -716,17 +717,20 @@ def pages_(series, linker, template, only=None, save=True):
             yield f"{old}.html", pages.stub("Places", pl["page"], {}, old).replace(
                 pages.forward_script({}, old), threads.forward(ps, old))
     taken = {p["page"] for p in got.values()} | live
-    for old, pl in moved(got).items():               # a nation's page under its old id (STYLE 10)
+    for old, pl in moved(got).items():               # a page under its place's old key (STYLE 10)
         if old in taken or (only and pl["page"][len(PAGE):] not in only):
             continue
         ps = parts(pl["page"]) or pl.get("planned") or [{"from": "", "page": pl["page"]}]
-        lead = MOVED_LEAD.format(page=pl["page"], name=esc(pl["name"]))
+        lead = (MOVED_LEAD if pl["kind"] == "nation" else MERGED_LEAD).format(page=pl["page"], name=esc(pl["name"]))
         yield f"{old}.html", pages.stub("Places", pl["page"], {}, old, lead=lead).replace(
             pages.forward_script({}, old), threads.forward(ps, old))
 
 
 MOVED_LEAD = ('The page of {name} is now at <a href="{page}.html">{page}.html</a>, under the nation\'s code. This '
               'address forwards to it.')
+# a city's page whose row of the gazetteer was folded into another's: {old key: the row's key}
+MERGED = {"nyc": "new-york-city"}
+MERGED_LEAD = ('The page of {name} is now at <a href="{page}.html">{page}.html</a>. This address forwards to it.')
 
 
 def moved(got):
@@ -738,6 +742,9 @@ def moved(got):
         pl = got.get(("nation", p))
         if pl:
             out[page_of(a)] = pl
+    for a, k in MERGED.items():
+        if ("city", k) in got:
+            out[page_of(a)] = got[("city", k)]
     return out
 
 
@@ -996,8 +1003,8 @@ def _bundles(allp, got, pos, here, date):
             todo.append(up)
     name = lambda k: store.fold(line_name(allp[k], date)).lower()
     regionish = lambda k: k[0] in ("state", "province") or LINE_AS.get(k) == "state"
-    tier = lambda ks: sorted((k for k in ks if regionish(k)), key=name) + \
-        sorted((k for k in ks if not regionish(k)), key=name)
+    tier = lambda ks: sorted((k for k in ks if regionish(k)), key=lambda k: (name(k), k)) + \
+        sorted((k for k in ks if not regionish(k)), key=lambda k: (name(k), k))
     under = {}
     for k in allp:
         if k[0] != "nation":
@@ -1019,7 +1026,7 @@ def _bundles(allp, got, pos, here, date):
     def within(k):
         """Whether the act was done in k: k itself there, but not only as the parent of a place that was."""
         return any((p["kind"], p["slug"]) in here for p in whole(k)[:-1]) or (k in here and not any(map(within, held[k])))
-    rank = lambda k: (not within(k), pos.get(k, len(pos)), name(k))
+    rank = lambda k: (not within(k), pos.get(k, len(pos)), name(k), k)   # k: never a set's order
 
     def order(k):
         """A contestant with nothing of its own in the line, right after the place it contests (STYLE 13)."""
