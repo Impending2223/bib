@@ -4075,3 +4075,20 @@ Undated in the book, for another source:
 - *Development of American Strategic Thought*, 563-87: McNamara's Athens speech in full.
 - Spaak, *Memoiren*, 305-7: the chairmanship of the talks with Britain.
 - "Barth" of *Die Welt* (cal.1962-04-19.european-community): which Barth; not tagged.
+
+## DDF 1962, I, nos. 150-178 (ddf-1962-1-r07, merged Dec. 23, 2026)
+
+
+### Sources not reached
+
+- The unprinted telegrams, notes and despatches the volume's notes name (the witness rows): French Foreign Ministry archives.
+- The International Control Commission's report of June 2, 1962, and Diệm's message of Mar. 31, 1962: not read.
+- L'Année politique 1961 and 1962; Bozo, La France et l'OTAN, 80-81: not held.
+- Dixon's telegram of May 22 on de Gaulle: the British file (PREM or FO), for the text the Soutou note relays (cal.1962-05-22.european-community).
+- Kennedy's news conference and banquet speech of May 17: the Public Papers, for the English words (cal.1962-05-17.europe-and-the-alliance).
+
+### Facts to settle
+
+- The days of the London talks on the Congo (cal.1962-05-14.congo).
+- Von Horn's appointment, July 19, 1960 in the editors' note (cal.1960-07-16.congo-3).
+- Doc. 165 dates the New Caledonia elections April 1961 in its text and Apr. 15, 1962 in its note.
