@@ -2906,3 +2906,15 @@ Not found in the calendar; each from memory, to be found in a source before it i
 ### Names not settled
 - Which "Wood" drafted the Sept. 26 plan for ambiguous aggression (XXIV, doc. 188 n.2): `cal.1961-09-26.laos-2`, untagged.
 - General Frontistis's first name: `cal.1961-09-24.europe-and-the-alliance-2`.
+
+## FRUS Sept. 27-28, 1961 (frus-1961-09-9, Sonnet and Haiku readers, merged Dec. 23, 2026)
+
+### Sources not reached
+- [1961 Pub. Papers 627-29](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf), the Kennedy-Frondizi communiqué, the primary record: `cal.1961-09-26.latin-america`. Pp. 618-26, the Sept. 25 address: `cal.1961-09-28.berlin-and-vienna-2`.
+- XX, doc. 111, n.1, to which doc. 125 sends for Brussels telegram 453: `cal.1961-09-27.congo`.
+- Embassy telegrams 180, 181, 220, 229 and 230 from South Africa (XXI, doc. 387 n.2): contents not given: `cal.1961-09-28.africa`.
+- Goodwin's Northern Virginia Sun column (XII, doc. 33, not attached): its date and what it says: `cal.1961-09-28.latin-america-2`.
+- The Washington Assessment Team's report on Central America (XII, doc. 84 n.2, not found): `cal.1961-04.latin-america-2`.
+
+### Names not settled
+- "Moore of Wilson Packing Co.", de la Torre (XII, doc. 173) and Sengier (XX, doc. 125): first names not given; `cal.1961-09-26.latin-america-2`, `cal.1961-09-27.latin-america-3`, `cal.1961-09-27.congo`.
