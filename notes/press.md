@@ -23,3 +23,7 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1961-09-28 | *Neues Deutschland* | article | "everyone realizes now that there will be negotiations" | FRUS 1961-63, V, doc. 122
 1961-09-29 | *Izvestia* | editorial | a treaty by the end of the year | FRUS 1961-63, V, doc. 122
 1961-10-02 | *Pravda* | news report | the Rusk-Gromyko talks, a US statement that the sessions were cordial | FRUS 1961-63, V, doc. 122
+1964-01-04 | *New York Times* | news report | Holden Roberto has decided to take help from Communist China and others | FRUS 1964-68, XXIV, doc. 413 n.2
+1964-01-08 | *New York Times* | interview, Lengema | the Congo government on Roberto and communist arms | FRUS 1964-68, XXIV, doc. 413
+1964-01-08 | *New York Times* | summary of a CIA report | Soviet growth over two years at less than half the US rate | FRUS 1964-68, XVII, doc. 1 n.2
+1964-01-16 | *New York Times* | news report | Chiari's broadcast on "negotiate without limitations" | FRUS 1964-68, XXXI, doc. 380

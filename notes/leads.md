@@ -2841,3 +2841,18 @@ Not found in the calendar; each from memory, to be found in a source before it i
 ### Names
 - Given names the documents do not give: Terruzzi, Chernev, Fleming, Quang, Lâm, Dao, Krause, York, Bogart (rows of those keys).
 - Which John Richardson was to visit Macapagal (XXVI, doc. 11 n.2): `cal.1964-01-09.indonesia-2`.
+
+## FRUS Jan. 14-16, 1964 (frus-1964-01-3, both readers, merged Dec. 23, 2026)
+
+### Records not read
+- The unprinted records registered from the documents' notes (Johnson Library memoranda and recordings, numbered telegrams, airgrams A-020 and A-294), each behind "To check:" in its entry.
+- Rusk's recommendations of Dec. 11, 1963, and Taylor's report of Dec. 23 (FRUS 1961-63, XIX, docs. 342, 348): `cal.1963-12.south-asia`, `cal.1963-12-23.south-asia`.
+- Parts II and III of the Jan. 15 air-transport memorandum (XII, doc. 91 is "Part I of III"): `cal.1964-01-15.italy`.
+
+### Names
+- Surnames alone: Velarde (`cal.1964-01-15.latin-america-panama-2`), Goodman (`cal.1964-01-16.civil-rights-the-executive`), Seone, so printed (`cal.1964-01-30.latin-america-peru`), Wright (`cal.1964-01-18.taiwan-5`).
+- Whether the Lengema of Jan. 1964 is Marcel Lengema (`cal.1964-01-13.angola`); O'Sullivan's post at Leopoldville, taken as James L. O'Sullivan on FRUS's list.
+- FRUS's list spells Modrzewski "Modrezewski" (key `modrezewski-franciszek`), and gives "Brzezinski" for Zbigniew Bidzinski (XVII, doc. 116).
+
+### Dates to settle
+- The signature of the Test Ban Treaty: FRUS 1964-68, XI, doc. 3 gives Aug. 10; `cal.1963-08-05.testing`.
