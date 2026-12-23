@@ -3174,6 +3174,83 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 ### Names not settled
 - Which "Wood" drafted the Sept. 26 plan for ambiguous aggression (XXIV, doc. 188 n.2): `cal.1961-09-26.laos-2`, untagged.
 - General Frontistis's first name: `cal.1961-09-24.europe-and-the-alliance-2`.
+
+## CQ Weekly Report, July 1, 1960 (run cq-1960-07-01, merged Dec. 23, 2026)
+
+### a-sonnet
+
+#### Dates and figures to settle
+
+- North Carolina runoff (cal.1960-06-25.governors-nc): CQ gives June 28 and 352,739 to 275,495; the *Manual* June 25 and 352,133 to 275,905. Check entered; State canvass.
+- Humphrey's withdrawal (cal.1960-05-10.elections-1960-2): CQ p. 1142 May 11, p. 1143 May 10. Check entered.
+- CQ p. 1128 gives June 29 for the Senate Finance report of H.R. 5547; the other reader's entry is cal.1960-06-24.economy-2. Check entered.
+- Two entries from the fact sheets (Humphrey's homes, drugstore and pastimes; Church's health) may be private matter under C10: for the merger or auditor.
+- CQ gives David H. Henderson; the Congress roster David N. Henderson (North Carolina 3rd).
+- H.R. 12740: CQ gives passage June 23 and amendments dated June 24 (p. 1127). *Congressional Record*.
+- Senate kill of a community antenna television bill, May 18 (p. 1124): the bill and vote, *Congressional Record*.
+- Idaho runoff count unofficial, 870 of 886 precincts (p. 1141): the State canvass.
+- Floor actions entered from CQ carry "To check: the *Congressional Record*" for the day.
+
+### a-haiku
+
+- Latin America: the Amistad bill is filed under `latin-america` (there is no Mexico thread). A Mexico thread would take the Amistad and bracero items together; the owner should decide.
+- Sports: the S. 3483 items are filed under `congress`. A sports thread would hold them; the owner should decide.
+- The Mitchell opposition to the bracero extension is mentioned in the text, but its date is not fixed in the copy's text; a "Check: the day" is needed before it is told.
+- Check: the Johnson, Pelly and Morton exchange and the pocket-veto analysis (p. 1117) are cited on cal.1960-06-29.congress; the words of the exchange are not yet added, pending the day it is told.
+- The pay-raise veto date: the Boxscore says 6/29/60, the text June 30 (entries use June 30).
+- The Sugar Act (H.R. 12311): the calendar's cuba-7 entry says the House "takes up" the bill on June 30; no passage vote is in the calendar for that day. Check the day and vote of House passage.
+- Wyoming: Thomson faces a Republican primary for the Senate on Aug. 16 (p. 1117); the returns entry for that primary should be linked when made.
+- The full title of H.R. 12731 (Regulatory Agency Rules), and the Cannelton Sewer Pipe reporter citation, are marked "Check" in the patch.
+- Latham and Anderson letters: both are "By June 28"; the exact days of the letters are not in the copy's text and are marked "Check: the day".
+- Dupe warnings at patch-check (71) are merge-time similarity warnings: most name a different thread or a different event on the same day. The "one event?" warnings were reviewed against the calendar; the adds are distinct events.
+
+### b-haiku
+
+1. CQ's pointer to its own p. 1061 for the background of HR 10455 (p. 1132): not followed here; the earlier report is not in the tree.
+2. The study papers behind the June 20 task-force report: CQ dates each paper to no month; it gives the four months of study as a whole. The report's entry carries the study as a whole; a dated paper, if the owner wants them, would need the papers themselves.
+3. Nixon's first of two major policy speeches "in two days" (CQ, p. 1140, which names the second, June 21, at St. Louis, entered): the first is not named on these pages. Not told; it needs the earlier issue's account.
+4. Church's 1960 roll calls (the mutual security bill, the civil-rights final passage) whose dates CQ gives only as "1960": not told until the dates are on the record.
+5. CQ's voting-score tables and Church's voting record: a study by CQ, not a dated act. No guide keeps them; for the owner.
+6. The Congressional Record items CQ cites for the Treasury–Post Office bill (p. 1132): "To check" on the entry; not read.
+7. The Lehman, Doyle and Simpkins identifications: the people rows added to `sources/people.yaml` (Lehman, Prendergast, Doyle, Duffy, Henderson, Simpkins, Parker, Cunningham and Kennedy as the treasurer, in the reader's tree). Verification of each against the people registry is for the merger.
+
+### c-haiku
+
+- Doyle, June 23, 1960 (printed 1148): CQ says six named people asked him to take the job (Monroney, Carroll, Lehman, Mrs. Roosevelt, Mrs. Meyer, Finletter), which he did not yet hold on June 23. Only the `check` on `cal.1960-06.elections-1960-6` is in the patch. The asking, dated "by June 23", is to be added there by `add-words` once the six have register rows (the senators are not yet in `sources/people.yaml`).
+- The Feb. 28 article's magazine is not named by CQ (a lead for the magazine; the entry says so).
+- The OCR text on PDF 34-41 is checked on the image in every date, figure and quotation told above.
+
+### d-haiku
+
+- The House Republican Policy Committee task force's study (printed p. 1136): its release day and its full text, from that page, not read in this run.
+- CQ's Fact Sheets on Stevenson, Humphrey, Gore and Church (summary, printed pp. 1142–57): CQ's own studies; kept per `notes/guide/elections.md`, not entered here.
+- Hoffman's first name, for the register.
+
+### e-haiku
+
+- An oceanography thread: the law-of-the-sea thread holds the S 2692 entries; the page's Navy and Interior authorizations are a separate story if the owner opens one.
+- An air-pollution thread proposal: the conservation thread holds the entries; the Kuchel and Roberts material sits there.
+- Cross-references to other Weekly Report pages (not read here): 1079 (air pollution), 1061 and 1082 (housing and lead-zinc), 948 (agency terms), 855 and 976 (Murphy), 1037 (HR 12231 House), 1111 and 1109 (land-grant and reforestation), 1065, 1063, 987, 875, 1106, 1085, 1119, 1172, 1174, 1176, 618, 806, 831, 988, 1525, 251, 403, 438, 491, 560, 629, 735, 1078.
+- The Williams anti-junket history: 1954, 1958, 1959 and the 1960 House rejection.
+- Witnesses: none written (no primary records were cited from outside the Weekly Report).
+
+### f-haiku
+
+- Minimum wage (June 22, June 27, June 28): a-haiku's entry `cal.1960-06-22.jobs-and-wages` should carry CQ 1170-1171 (the minority views, Roosevelt's and Dent's words). Not my entry: it belongs to a-haiku.
+- The Eisenhower address of June 26 in full is at CQ p. 1159 (not my page).
+- The Sugar Act House roll call of June 30 is not on the page; the July 8 Weekly Report was not read.
+- The Senate Finance report number (S. Rept. 1767) and the day of the report are on a page not read in full here; the Check is in the entry.
+
+### g-haiku
+
+- Gore, career summary (CQ 1156–1157): committee assignments (House: Banking and Currency, then Appropriations; Senate: Rules, Public Works, now Finance, Foreign Relations, Joint Atomic Energy). CQ's own committee lists are kept by `notes/guide/committees.md`; not entered here.
+- CQ's voting participation and support scores, the 1953–1959 table and Gore's party unity figure ("about 80 percent"), CQ's own studies (1156): kept by the guide for CQ's scores; I did not check which guide that is, so not entered here.
+- The Status of Appropriations table, 86th Congress, 2nd session (1157): CQ's table; `notes/guide/budgets-bills.md`.
+- Gore's early-1960 proposals incorporated in the Feb. 11 proposal (CQ 1157): done as add-words to `cal.1960-02-11.testing`, with the Gore tag.
+- The Manila joint communique's place and its June 15 meeting: left to the merger's `follows`, as entered.
+- PDF 44 to 46 (Presidential report, the Korea address and communique, the June 27 speech): read in the OCR, not on the page image. The Thailand "tomorrow" is a Check (above).
+- Bills introduced after the page: HR 12661 onward on PDF 50 (printed 1164) and the rest of the House health list: the next reader's.
+- Gore's undated career summary ("His main legislative interests have been reciprocal trade, atomic energy, highway legislation, agriculture, election reform and TVA ...", 1156): no date; no unit under C6. Not entered.
 ### Akten zur Auswärtigen Politik der Bundesrepublik Deutschland 1961, documents 2-54 (patches `2026-12-22-aapd-1961-1-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
 - Document 26 (Carstens's record of Jan. 24, 1961: Beitz reports to Adenauer on Warsaw; talks with Poland to go through Copenhagen) is not on the run list; [[w.aapd-1961]], no. 26, 110-111, for a later run.
 - The gazetteer has no Maria Laach (Seehotel), where the meeting of Jan. 20, 1961 was held; [[w.aapd-1961]], no. 23, 91 n.3.
@@ -3256,7 +3333,6 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - `cal.1963-03-01.france-2`: the ambassador to Brazil is printed "Baeyers" (p. 319); the calendar writes Baeyens.
 - Surnames only, left without name tags or register rows (no full name in the pages read): Giraud, Gosset, Baynas, Chabrand, Gérard, Damour, Vidal, Montoussé, Paucot, Merceron, Toutée, Vaxelaire, Ponchardier, Millet, Kergaravat, Rossard, de Pampelonne, General Détroyat.
 - Documents the editor's notes of 1963 point to, unread (no witness rows made): the Military Court of Justice's suppression (n.11); the reform of the Paris region, 1964 and 1968 (n.18); page 120 of Garçon's *L'Avocat et la morale* (n.24); the reproduction of the statement on Kennedy by radio, television and press (n.104); the NATO Standing Group (n.86).
-
 ## FRUS documents of May 5-9, 1961 (frus-1961-05-2, Sonnet and Haiku readers, merged Dec. 23, 2026)
 - `cal.1961-05-04.laos`, `cal.1961-05-06.laos`: whether the May 4 State-Defense draft of FRUS XXIV, doc. 82, is the draft plan of the May 4 entry (`perhaps`); Kennedy Library, NSF, Countries, Laos.
 - `cal.1961-05-19.vietnam-2`, `cal.1961-05-05.thailand-3`: FRUS XXIII, doc. 404 n.2, gives an NSC meeting of May 19 on Vietnam (the 484th) and a presidential approval of May 5; they do not agree well; check the NSC file.
@@ -3264,16 +3340,12 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - `cal.1961-05-06.middle-east-2`: the draft letters and inserts are in the FRUS XVII supplement, not read; the letter to Nasser is XVII, doc. 47.
 - `cal.1961-05-05.korea`, `cal.1961-05-04.middle-east`: FRUS X, doc. 205, gives NSC Actions 2420 and 2421 by heading only.
 ## *Cankao xiaoxi*, Feb. 6 and 7, 1960 (patches `2026-12-23-ckxx-1960-02-06-sonnet` and `-haiku`; merged Dec. 23, 2026)
-
 ### Sources not reached
-
 - India's reply of Feb. 5: the Ministry's White Paper, to settle whether the note and Nehru's letter are one delivery (`cal.1960-02-05.south-asia`, `cal.1960-02-05.china-leadership`).
 - The Congolese parties' communiqué: *Le Drapeau Rouge*, Jan. 29, for the day it was issued (`cal.1960-01-29.congo`).
 - The originals behind the reprints: Constantine Brown, *Evening Star*, Jan. 26; Francis Stevens, *U.S. News & World Report*, Feb. 1; *Christian Science Monitor*, Jan. 13; George Anderson, *Combat*, Feb. 1.
 - The agency originals (Reuters, AFP, UPI, AP, Kyodo, VOA, Antara, the Indian and Pakistani papers) are not held.
-
 ### Names and titles to find
-
 - 塞尔 (taken as Robert H. Thayer), 哈苏纳 (Hassouna), 豪尔 (the Brazilian deputy), 皮纳 (the new Dominican minister), 谢尔诺夫 (Chernov); 希勒, 披治, 艾斯汀 (the health forecasters); the papers named only in Chinese (团结报, 印度民族日报, 今天报, 领袖报, 国民报, 红旗报, 新生晚报, 大晚报, 工商晚报, 星岛晚报).
 - `cal.1960-02-02.canada`: the page names the 加拿大劳工进步党 (Labor-Progressive Party) as one of the two guiding bodies; the line has the Canadian Labour Congress.
 ### Akten zur Auswärtigen Politik der Bundesrepublik Deutschland 1961, documents 26, 55-78 (patches `2026-12-23-aapd-1961-2-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
@@ -3336,9 +3408,7 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - Phelan on the Hughes loan, *The Reporter*, 1960 (598-99): the article and its date.
 - Greenfield's phrase, *The Reporter*, 1960 (569), and Kennedy's landslide joke (587): no day.
 - The newspapers and papers Ambrose's notes cite for 1960-62: not read.
-
 ## CQ Weekly Report, Nov. 8, 1963 (cq-1963-11-b, Sonnet reader, merged Dec. 23, 2026)
-
 - The Oct. 31 news conference entries: add the Public Papers cites (1963 volume).
 - `cal.1963-10-31.defense`, the Senate's Oct. 22 passage of H.R. 6500: CQ's $43,608,000 difference; check the figure.
 - District of Columbia matters have no thread (entries under states-and-cities), nor federal administrative procedure (under transition-and-staff): threads to propose.
@@ -3421,7 +3491,6 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - Days of testimony the report quotes without one: an NAACP official and Pastore (Senate Commerce), the Teamsters official, Celebrezze and Spottswood Robinson (`cal.1963-12-02.civil-rights-bill-10`, `-11`; the hearing volumes).
 - The witnesses of the Subcommittee No. 5 hearing days entered from the report's list of days alone (pt. 1 of the hearings).
 - Poff and Cramer's "April 17" for the words of the Apr. 24 news conference (`cal.1963-04-24.civil-rights-the-executive-2`).
-
 ## House Rules hearings on H.R. 7152, pt. 2 (rules-2, the three Sonnet readers, merged Dec. 23, 2026)
 ### National
 - Judiciary Committee hearings on the bill, 1963, pts. III (pp. 2438-39) and IV (pp. 2693, 2703, 2728-31), as Forrester quotes them.
@@ -3432,7 +3501,6 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - The State that signed the fair housing agreement and the SCOPE issue of Jan. 20, 1964 (418); the House passage of the counsel bill for indigent defendants, its day (422); the Greenville repeal, its day (442); H.R. 980, H.R. 4544, the H.R. 405 report.
 - Congressional Record, July 29, 1963, for who inserted the citations of NAACP leaders (488).
 - The Philadelphia court order on the Mummers Parade, and *U.S. News* on Dilworth (488, 496); Gastonia's all-America city award (450).
-
 ## House Rules hearings on H.R. 7152, pt. 2 (rules-2, the four Haiku readers, merged Dec. 23, 2026)
 ### National
 - The days, not given by the pages read, of: the Colorado sit-in at the Governor's office (323); Powell's White House visit on fair employment (332-33); Monroe County's Hill-Burton refusal and the Michigan dependent-children matter (355); Poff's "voluntary desegregation in my district" (377); Judge Michie's remand of the Danville cases (395-96); Truman's remark on enforcing civil rights laws (428-29).
@@ -3473,7 +3541,6 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 ### Dates to settle
 - The day of U Thant's statement on Portuguese Africa; `cal.1964-01-24.portugal-4`.
 - The day of Venezuela's complaint against Cuba to the OAS (XXXII, doc. 226); `cal.1964-01-24.cuba-6`.
-
 ## FRUS of Oct. 16-18, 1961 (frus-1961-10-6, both readers, merged Dec. 23, 2026)
 ### National
 - General Craig of the Taylor mission (I, doc. 173): the given name; the calendar has William A. Craig (`cal.1961-08-14.laos`), the Defense roster William H. Craig; `cal.1961-10-18.vietnam-3`.
@@ -3484,7 +3551,6 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - Cline's Smilax 6, the verbatim presentation, in the FRUS microfiche supplement; `cal.1961-10-16.taiwan`.
 - The joint communique, Department of State Bulletin, Nov. 6, 1961, 761; `cal.1961-10-16.finland`.
 - Rusk's news conference of Oct. 18, where the Algerian question was expected (the *Bulletin*); `cal.1961-10-18.africa-algeria-morocco`.
-
 ## FRUS Jan. 25-29, 1964 (frus-1964-01-6, both readers, merged Dec. 23, 2026)
 ### Records not read
 - Oral histories on the Tuesday lunches, not dated even to the year (William P. Bundy, Helms, Read, Rusk, Bromley Smith, Rostow; Johnson Library); `cal.1964-02.transition-and-staff-nsc`.
@@ -3576,15 +3642,12 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - The 303 Committee meeting of Mar. 28, 1966: no record found (XXXII, doc. 163 n.3).
 - The President's choice on Bowdler's proposed message to Peralta is not marked on the copy (XXXI, doc. 88).
 - Identities not settled: the NATO acting Secretary General "Roberts" (XIII, doc. 139); "Ambassador Stewart" (XXXII, doc. 163); "Thompson", who set out the Cambodian invitation for Komer (XXVII, doc. 178 n.2); "General Peterson" of the Iran survey (XXII, doc. 123).
-
 ## FRUS reading list 1966-03-3 (frus-1966-03-3, both readers, merged Dec. 23, 2026)
 - The draft statement before Johnson on NATO and France on the morning of Mar. 16 is not found, probably a draft of doc. 146 (XIII, doc. 143 n.2); no record of the 11:05 a.m. meeting (cal.1966-03-16.france-2).
 - Valenti's handwritten notes, the only record of the Mar. 17 meeting on the reply to de Gaulle (XIII, doc. 143): LBJ Library (cal.1966-03-17.france).
 - Not declassified: Taylor to U. Alexis Johnson, Mar. 22 (XXXIII, doc. 248); Komer to Johnson, Mar. 23 (XXV, doc. 302).
 - Given by surname or title alone: General Chae and General Rhee (XXIX, pt. 1, doc. 82); Shami (XXI, doc. 394). The Sultan of XXVI, doc. 204 is taken for Hamengkubuwono IX, which the document does not say.
-
 ## FRUS reading list 1966-03-4 (frus-1966-03-4, both readers, merged Dec. 23, 2026)
-
 - The day of the Crown Prince's birth: FRUS XXII, doc. 127 gives only the age, told in the note of cal.1966-03-30.iran; a record of 1960.
 - Nasser's speech of Mar. 22, 1966: text and place (the press; FBIS) (cal.1966-03-22.middle-east-yemen-2).
 - State's telegram 5347 of Mar. 24 on Yemen: not printed (XXI, doc. 396 n.4; cal.1966-03-24.middle-east-yemen).
