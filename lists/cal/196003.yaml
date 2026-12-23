@@ -335,10 +335,19 @@ entries:
     date: '1960-03-01'
     place: washington
     thread: congress
-    also: [west-germany]
-    c: The House passes the bill on American claims against Germany, which the Administration has told Congress is a prerequisite to returning the vested German assets.
-    n: '[FRUS 1958–60, IX, doc. 253](https://history.state.gov/historicaldocuments/frus1958-60v09/d253) (Dillon, Mar. 15: "The bill had been passed in the House two weeks ago"). Check: the day, from "two weeks ago".'
-    tags: [a:polity:de]
+    also: [west-germany, japan]
+    follows:
+      - cal.1960-02-18.congress-6
+    c: 'The House passes the bill on American claims against Germany, which the Administration has told Congress is a prerequisite to returning the vested German assets.{1} By voice: H.R. 2485, payments to certain American nationals for property damaged by World War II military action, from the War Claims Fund, the first payment for property capped at $10,000; several Representatives criticize the Committee for the Return of Confiscated German and Japanese Property for lobbying against what Younger calls "a perfectly simple bill for our own citizens."{2} It pays American war claims out of the vested assets account; there is not time for the Senate to consider it fully.{3}'
+    n: '[FRUS 1961–63, VII–IX, microfiche supp., doc. 339](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d339) (the paper of Jan. 10, 1961: "Legislation for this purpose passed the House of Representatives in 1960"). [FRUS 1958–60, IX, doc. 253](https://history.state.gov/historicaldocuments/frus1958-60v09/d253) (Dillon, Mar. 15: "The bill had been passed in the House two weeks ago"). [[w.cq-weekly-report]], Mar. 4, 1960, 333. The order: after [[cal.1960-02-18.congress-6]], [[w.cq-weekly-report]], Mar. 4, 1960, 333. Names: Younger.'
+    src:
+      c: fb415f0e
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d253: 1'
+        - 'w.cq-weekly-report Mar. 4, 1960, 333: 2'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d339: 3'
+    tags: [a:polity:de, name:younger-jesse-a]
+    aliases: [cal.1960.west-germany]
   - id: cal.1960-03-01.china-agriculture
     when: Mar. 1
     date: '1960-03-01'
@@ -421,12 +430,13 @@ entries:
     follows:
       - cal.1960-02-29.latin-america-trip-4
     c: Eisenhower, addressing the joint session of Chile's Congress, praises President Alessandri's plan for a reduction of armaments in Latin America. Even partial success, he says, would release money for more useful purposes, help prevent inflation and prevent competitive buildups of national armies and navies.{1} He says he seeks talks with Latin American leaders in part to prepare for his meeting with Khrushchev and the British and French leaders, and that the United States will meet its Rio Treaty obligations "with strength, promptness, and firmness" and cooperate in any practical step to reduce arms. Capital for development must come first from within; United States copper companies have invested more than $125 million in three years; the charge that private capital seeks to "engulf" the less developed countries is "erroneous." He favors a common market, and urges more exchanges of students and teachers.{2}
-    n: 'Address Before a Joint Session of the National Congress of Chile, 1960–61 Pub. Papers 256, [257–61](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=309) (Mar. 1, 1960; "this afternoon," 260). [[w.eisenhower-white-house-years]], 532. The order: after [[cal.1960-02-29.latin-america-trip-4]], 1960–61 Pub. Papers 260 ("this afternoon"); the Windsor Theater remarks at 11 a.m. (256). See [[cal.1960-02-29.latin-america-trip]]. Names: Eisenhower, Alessandri Rodriguez. Check: the hour; the Papers give "this afternoon" only.'
+    n: 'Address Before a Joint Session of the National Congress of Chile, 1960–61 Pub. Papers 256, [257–61](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=309) (Mar. 1, 1960; "this afternoon," 260). [[w.eisenhower-white-house-years]], 532; [[w.cq-weekly-report]], Mar. 4, 1960, 336 (the address). The order: after [[cal.1960-02-29.latin-america-trip-4]], 1960–61 Pub. Papers 260 ("this afternoon"); the Windsor Theater remarks at 11 a.m. (256). See [[cal.1960-02-29.latin-america-trip]]. Names: Eisenhower, Alessandri Rodriguez. Check: the hour; the Papers give "this afternoon" only.'
     src:
       c: bf3e7c8d
       rows:
         - 'w.eisenhower-white-house-years 532: 1'
         - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=309: 2'
+        - 'w.cq-weekly-report Mar. 4, 1960, 336: date'
     tags: [name:eisenhower-dwight-d, name:alessandri-rodriguez-jorge, a:polity:cl, a:polity:us]
     time_range:
       - 1960-03-01T16:00Z
@@ -456,8 +466,14 @@ entries:
     thread: latin-america-trip
     follows:
       - cal.1960-03-01.latin-america-trip-4
-    c: 'Eisenhower, to the Embassy staff and Chilean-American groups at the Windsor Theater in Santiago: the charge that the United States supports dictators "ridiculous"; it adheres to self-determination and nonintervention and fosters representative democracy. "We repudiate dictatorship in any form, right or left." Investments and loans outstanding in Latin America above $11 billion. He answers the students'' letter of that morning: they should be sure of their facts. Within the week he read an account of testimony in Congress by a friend of thirty years; the full text, received that morning, said the opposite of a short newspaper account.'
-    n: 'Remarks to the Embassy Staff and to Members of Chilean-American Groups in Santiago, [1960–61 Pub. Papers 252](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=304), 253–55 (Mar. 1, 1960), 256 (the note: "at 11 a.m. in the Windsor Theater in Santiago"). [[w.eisenhower-white-house-years]], 532 (the words, to "an audience in Santiago"; the charge of imperialism and dictatorship a subject of all his talks; not the day or the place). The Papers'' note dates the remarks Mar. 1, 11 a.m., the Windsor Theater, to the Embassy staff and Chilean-American groups; Eisenhower''s "audience in Santiago" (532) is this one, whose text holds the sentence. See [[cal.1960-02-29.latin-america-trip]]. Names: Eisenhower. Check: who the friend was; the Papers (255) do not name him.'
+    c: 'Eisenhower, to the Embassy staff and Chilean-American groups at the Windsor Theater in Santiago: the charge that the United States supports dictators "ridiculous"; it adheres to self-determination and nonintervention and fosters representative democracy. "We repudiate dictatorship in any form, right or left." Investments and loans outstanding in Latin America above $11 billion. He answers the students'' letter of that morning: they should be sure of their facts. Within the week he read an account of testimony in Congress by a friend of thirty years; the full text, received that morning, said the opposite of a short newspaper account.{1} He calls the charges that the United States helped other areas more, crushed Latin American economies to enrich itself and supported dictators "erroneous" as well as "ridiculous," and says "we are not saints... but our heart is in the right place."{2}'
+    n: 'Remarks to the Embassy Staff and to Members of Chilean-American Groups in Santiago, [1960–61 Pub. Papers 252](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=304), 253–55 (Mar. 1, 1960), 256 (the note: "at 11 a.m. in the Windsor Theater in Santiago"). [[w.eisenhower-white-house-years]], 532 (the words, to "an audience in Santiago"; the charge of imperialism and dictatorship a subject of all his talks; not the day or the place); [[w.cq-weekly-report]], Mar. 4, 1960, 336. The Papers'' note dates the remarks Mar. 1, 11 a.m., the Windsor Theater, to the Embassy staff and Chilean-American groups; Eisenhower''s "audience in Santiago" (532) is this one, whose text holds the sentence. See [[cal.1960-02-29.latin-america-trip]]. Names: Eisenhower. Check: who the friend was; the Papers (255) do not name him.'
+    src:
+      c: c0359625
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=304: 1'
+        - 'w.eisenhower-white-house-years 532: ?'
+        - 'w.cq-weekly-report Mar. 4, 1960, 336: 2'
     tags: [name:eisenhower-dwight-d, a:place:santiago, a:polity:us]
     time_zone: America/Santiago
   - id: cal.1960-03-01.latin-america-trip-5
@@ -554,16 +570,17 @@ entries:
     date: '1960-03-01'
     thread: elections-1960-primaries
     also: [elections-1960]
-    c: Florida closes filing for the Presidential and Congressional primaries, and Alabama for the Congressional primary.
-    n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the closing date listed). [[w.cq-weekly-report]], Jan. 29, 1960, iii. [[w.cq-weekly-report]], Feb. 19, 1960, iii. Check: that it took place as announced.'
+    c: Florida closes filing for the Presidential and Congressional primaries, and Alabama for the Congressional primary.{1} The only Democratic delegate slate filed is one headed by Collins, pledged to Smathers as favorite son; a Republican slate pledged to Nixon is entered.{2}
+    n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the closing date listed). [[w.cq-weekly-report]], Jan. 29, 1960, iii. [[w.cq-weekly-report]], Feb. 19, 1960, iii. [[w.cq-weekly-report]], Mar. 4, 1960, 347. Check: that it took place as announced. Names: Collins, Smathers, Nixon.'
     src:
-      c: 42a38fc0
+      c: 5f0ff0f9
       rows:
-        - 'w.cq-weekly-report Jan. 1, 1960, ii: all'
+        - 'w.cq-weekly-report Jan. 1, 1960, ii: 1'
         - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
         - 'w.cq-weekly-report Jan. 29, 1960, iii: date'
         - 'w.cq-weekly-report Feb. 19, 1960, iii: date'
-    tags: [state:fl, state:al]
+        - 'w.cq-weekly-report Mar. 4, 1960, 347: 2'
+    tags: [state:fl, state:al, name:collins-leroy, name:smathers-george-a, name:nixon-richard-m]
   - id: cal.1960-03-01.labor
     when: Mar. 1–3
     date: '1960-03-01'
@@ -571,23 +588,106 @@ entries:
     thread: labor
     c: A President's Conference on Occupational Safety is to meet in Washington, Mar. 1–3.
     n: '[[w.cq-weekly-report]], Feb. 19, 1960, iii.'
+  - id: cal.1960-03-01.space
+    when: Mar. 1
+    date: '1960-03-01'
+    place: washington
+    thread: space
+    c: NASA announces a new Office of Life Sciences, on its bioscience advisory committee's report, to study life in space and the biological and medical problems of space travel; Clark T. Randt, its space medicine scientist since July 1959, to head it. The committee had also recommended a NASA biomedical research center near Goddard or the National Institutes of Health.
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 334. Names: Randt.'
+    tags: [name:clark-t-randt]
+  - id: cal.1960-03-01.latin-america-3
+    when: Mar. 1
+    date: '1960-03-01'
+    thread: latin-america
+    also: [trade]
+    c: Dillon tells the Caribbean Assembly that private investors in the United States are putting $600 million a year into South America, the United States has lent $3.5 billion directly to South American nations in ten years, and $1 billion is open to Latin American countries through the Inter-American Development Bank.
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 336. Names: Dillon.'
+    tags: [name:dillon-c-douglas]
+  - id: cal.1960-03-01.elections-1960-primaries-2
+    when: By Mar. 1
+    date: '1960-03-01'
+    place: new-jersey
+    thread: elections-1960-primaries
+    c: 'New Jersey: the Republican state organization enters an unpledged delegate slate; Nixon is undecided on the preference poll. A Democratic slate pledged to Gov. Meyner has no opposition; no name is entered in the Democratic preference poll.'
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 343. Names: Nixon, Meyner.'
+    tags: [name:nixon-richard-m, name:robert-b-meyner, state:nj]
+  - id: cal.1960-03-01.elections-1960-nixon
+    when: Mar. 1
+    date: '1960-03-01'
+    thread: elections-1960-nixon
+    also: [elections-1960-primaries]
+    c: Nixon is still undecided on entering the Republican preference polls in New Jersey, Nebraska, Maryland and South Dakota.
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 345–347. Names: Nixon.'
+    tags: [name:nixon-richard-m]
+  - id: cal.1960-03-01.elections-1960-primaries-3
+    when: Mar. 1
+    date: '1960-03-01'
+    thread: elections-1960-primaries
+    c: Kennedy says he will not enter a delegate slate against Gov. Brown in California unless other slates are entered.
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 347. Names: Kennedy, Brown. Check: CQ, 363, says he announced it on Mar. 2.'
+    tags: [name:kennedy-john-f, name:brown-edmund-g, state:ca]
+  - id: cal.1960-03-01.elections-1960
+    when: Mar. 1
+    date: '1960-03-01'
+    place: new-mexico
+    thread: elections-1960
+    c: Former Gov. Mechem enters New Mexico's Republican primary for governor, opposed by Paul Robinson, an Albuquerque lawyer and district attorney. Rep. Montoya has drawn five Democratic primary opponents, among them state Senator Gene Lusk and Antonio Montoya.
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 363. Names: Mechem, Paul Robinson, Montoya, Gene Lusk, Antonio Montoya.'
+    tags: [name:mechem-edwin-l, name:paul-robinson, name:montoya-joseph-m, name:lusk-gene, name:antonio-montoya, state:nm]
+  - id: cal.1960-03-01.farm
+    when: Mar. 1
+    date: '1960-03-01'
+    place: washington
+    thread: farm
+    c: Shuman of the Farm Bureau calls the Poage bill's rigid quotas and production payments a long step toward "collectivization of farmers," reducing productive farmers to "peasant status"; he asks a 60-million-acre conservation reserve within three years, and fewer controls and lower supports for surplus crops.
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 368. Names: Shuman, Poage.'
+    tags: [name:charles-b-shuman, name:poage-william-r]
+  - id: cal.1960-03-01.labor-2
+    when: Mar. 1
+    date: '1960-03-01'
+    place: washington
+    thread: labor
+    follows:
+      - cal.1960-02-29.labor
+    c: 'The House Labor-Management Relations Subcommittee approves H.R. 9070: a union may strike or picket one firm of a joint venture or subcontracting chain without secondary boycott charges, undoing the 1949 Denver ruling the Supreme Court upheld in 1951. Eisenhower asked the change in 1959; Congress struck it from the labor law.'
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 368. Names: Eisenhower.'
+    tags: [name:eisenhower-dwight-d]
+  - id: cal.1960-03-01.welfare
+    when: Mar. 1
+    date: '1960-03-01'
+    place: washington
+    thread: veterans
+    also: [health]
+    c: The American Legion, opening its recommendations to House Veterans' Affairs, proposes convalescent cottages at VA hospitals for aging, chronically ill veterans; its commander McKneally says this would free beds and ease overcrowding.
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 372. Names: McKneally.'
+    tags: [name:mckneally-martin-b]
+  - id: cal.1960-03-01.voting-rights-2
+    when: Mar. 1
+    date: '1960-03-01'
+    place: washington
+    thread: voting-rights
+    c: 'Round-the-clock sessions: Morse''s test motion to adjourn at 8 p.m. is beaten 6–55 (Democrats 6–28, Republicans 0–27), and Johnson''s motion to have the Sergeant at Arms bring in absent Senators carries 55–5.'
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 373. Names: Morse, Johnson.'
+    tags: [name:morse-wayne, name:johnson-lyndon-b, ok:fields-time]
   - id: cal.1960-03-02.latin-america-trip
     when: Mar. 2
     date: '1960-03-02'
     time: 1960-03-02T20:05Z
     place: montevideo
     thread: latin-america-trip
-    c: 'Eisenhower addresses a joint session of Uruguay''s National Congress, at the Legislative Palace, his opening words to Senator Juan Carlos Raffo Fravega, President of the General Assembly. The United States covets no land and will not dictate; he cites the Philippines, Alaska, Hawaii and Puerto Rico.{4} He answers the feeling that it has been less generous to Latin America: public and private funds from the United States came to about $1 billion in the last fiscal year.{5} He congratulates Uruguay on the common-market meeting held at Montevideo the month before, and says a Fulbright agreement is to be concluded within days. He re-pledges to devote part of the savings from disarmament to a fund for world aid.{3}'
+    c: 'Eisenhower addresses a joint session of Uruguay''s National Congress, at the Legislative Palace, his opening words to Senator Juan Carlos Raffo Fravega, President of the General Assembly. The United States covets no land and will not dictate; he cites the Philippines, Alaska, Hawaii and Puerto Rico.{4} He answers the feeling that it has been less generous to Latin America: public and private funds from the United States came to about $1 billion in the last fiscal year.{5} He congratulates Uruguay on the common-market meeting held at Montevideo the month before, and says a Fulbright agreement is to be concluded within days. He re-pledges to devote part of the savings from disarmament to a fund for world aid.{3} CQ adds that he says Latin American trade with the United States rose sixfold in the Second World War and that the United States "stands ready to help in any way it soundly can."{6}'
     cut_from:
       '2': '1'
       '3': '1'
       '4': '2'
       '5': '2'
-    n: 'Address Before a Joint Session of the National Congress of Uruguay, [1960–61 Pub. Papers 267](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=319) (Mar. 2, 1960; the note, 271: "The President spoke at 6:05 p.m. at the Legislative Palace"; the opening words to Senator Juan Carlos Raffo Fravega, President of the General Assembly and of the Senate). [[w.eisenhower-white-house-years]], 530 (the arrival and motorcade the same afternoon; not the address). See [[cal.1960-02-23.latin-america]]. Names: Eisenhower, Raffo Fravega.'
+    n: 'Address Before a Joint Session of the National Congress of Uruguay, [1960–61 Pub. Papers 267](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=319) (Mar. 2, 1960; the note, 271: "The President spoke at 6:05 p.m. at the Legislative Palace"; the opening words to Senator Juan Carlos Raffo Fravega, President of the General Assembly and of the Senate). [[w.eisenhower-white-house-years]], 530 (the arrival and motorcade the same afternoon; not the address); [[w.cq-weekly-report]], Mar. 4, 1960, 336 (the address, the aid figure). [[w.cq-weekly-report]], Mar. 4, 1960, 336. See [[cal.1960-02-23.latin-america]]. Names: Eisenhower, Raffo Fravega.'
     src:
+      c: 3c4711a4
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=319: 4, 5, 3'
-      c: 025061e1
+        - 'w.cq-weekly-report Mar. 4, 1960, 336: 6, date'
     tags: [name:eisenhower-dwight-d, name:juan-carlos-raffo-fravega, a:polity:uy, a:polity:us, a:polity:ph, a:place:alaska, a:place:hawaii, a:place:puerto-rico, a:place:montevideo]
     time_zone: America/Montevideo
   - id: cal.1960-03-02.crime-and-hijacking-chessman
@@ -596,8 +696,16 @@ entries:
     place: california
     thread: crime-and-hijacking-chessman
     also: [states-and-cities]
-    c: The California Legislature in special session, on Brown's proclamation. His message asks it to abolish the death penalty.
-    n: '[*Journal of the Senate*, 1960 Second Extraordinary Session, 2–6](https://archive.org/details/jour1960cali/page/n833) (the proclamation and message). See [[cal.1960-02-19.crime-and-hijacking-ca]]. Names: Brown.'
+    c: The California Legislature in special session, on Brown's proclamation.{2} His message asks it to abolish the death penalty.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[*Journal of the Senate*, 1960 Second Extraordinary Session, 2–6](https://archive.org/details/jour1960cali/page/n833) (the proclamation and message). [[w.cq-weekly-report]], Mar. 4, 1960, 363. See [[cal.1960-02-19.crime-and-hijacking-ca]]. Names: Brown.'
+    src:
+      c: 9312f9cc
+      rows:
+        - 'https://archive.org/details/jour1960cali/page/n833: 2, 3'
+        - 'w.cq-weekly-report Mar. 4, 1960, 363: 3'
     tags: [state:ca, name:brown-edmund-g, a:place:california]
     time_range:
       - 1960-03-02T22:00Z
@@ -653,13 +761,17 @@ entries:
     date: '1960-03-02'
     place: washington
     thread: voting-rights
-    c: 'Senate tables Long''s amendment to the bill''s first section, on Johnson''s motion, [64–8](https://voteview.com/rollcall/RS0860241): the Dirksen amendment on obstructing school desegregation orders not to bar speech advocating separation.{1} The one substantive vote of the round-the-clock sessions.{2}'
-    n: '[Voteview, roll call 241](https://voteview.com/rollcall/RS0860241) (Mar. 2, 1960) (the motion, the amendment, the vote). [[w.mann-walls-of-jericho]], 256–57 (the one substantive vote; Long''s amendment to the first section). To check: CQ Almanac, 1960, 198 (cited by [[w.mann-walls-of-jericho]], 256). See [[cal.1960-02-29.voting-rights]]. Names: Long, Johnson, Dirksen.'
+    follows:
+      - cal.1960-03-02.voting-rights-2
+    c: 'Senate tables Long''s amendment to the bill''s first section, on Johnson''s motion, [64–8](https://voteview.com/rollcall/RS0860241): the Dirksen amendment on obstructing school desegregation orders not to bar speech advocating separation.{1} The one substantive vote of the round-the-clock sessions.{2} By CQ''s chart the tabling vote split Democrats 34–8 and Republicans 30–0.{3}'
+    n: '[Voteview, roll call 241](https://voteview.com/rollcall/RS0860241) (Mar. 2, 1960) (the motion, the amendment, the vote). [[w.mann-walls-of-jericho]], 256–57 (the one substantive vote; Long''s amendment to the first section); [[w.cq-weekly-report]], Mar. 4, 1960, 331. [[w.cq-weekly-report]], Mar. 4, 1960, 373–374. Check: CQ''s text, 331, gives the vote on the motion as 65–7; its chart, 374, as 64–8, and 65–7 for Johnson''s tabling of Ervin''s motion to adjourn. The order: after [[cal.1960-03-02.voting-rights-2]], CQ''s vote numbers, 373–374: the quorum and adjournment motions are 23–25, the Long tabling 26. To check: CQ Almanac, 1960, 198 (cited by [[w.mann-walls-of-jericho]], 256). See [[cal.1960-02-29.voting-rights]]. Names: Long, Johnson, Dirksen.'
     src:
-      c: 5c7c5721
+      c: ca44520a
       rows:
         - 'https://voteview.com/rollcall/RS0860241: 1'
         - 'w.mann-walls-of-jericho 256–57: 2'
+        - 'w.cq-weekly-report Mar. 4, 1960, 331: 1'
+        - 'w.cq-weekly-report Mar. 4, 1960, 373–374: 3'
     tags: [name:long-russell-b, name:johnson-lyndon-b, name:dirksen-everett]
   - id: cal.1960-03-02.china-leadership
     when: Mar. 2
@@ -1166,9 +1278,14 @@ entries:
     date: '1960-03-02'
     place: montevideo
     thread: latin-america-trip
-    c: Police use tear gas on a small crowd of demonstrators, perhaps a hundred, at a university in Montevideo; some throw tin cans from the roof.
-    n: '[[w.eisenhower-white-house-years]], 530 (the number; the cans; "the remaining traces" of the gas as the motorcade passed). See [[cal.1960-03-02.latin-america-trip]]. Check: the hour; the Public Papers and the press for the university and the day.'
-    tags: [a:place:montevideo]
+    c: 'Police use tear gas on a small crowd of demonstrators, perhaps a hundred, at a university in Montevideo; some throw tin cans from the roof.{1} Police clash twice with anti-American students near University of Uruguay buildings: at the architecture building, where a 100-foot banner reads "Out with Yankee imperialism, long live the Cuban revolution," and at the law school, where they use tear gas; Eisenhower reportedly catches a whiff and sits in his car a few moments.{2}'
+    n: '[[w.eisenhower-white-house-years]], 530 (the number; the cans; "the remaining traces" of the gas as the motorcade passed); [[w.cq-weekly-report]], Mar. 4, 1960, 336. See [[cal.1960-03-02.latin-america-trip]]. Check: the hour; the Public Papers and the press for the university and the day. Names: Eisenhower.'
+    src:
+      c: a01d0107
+      rows:
+        - 'w.eisenhower-white-house-years 530: ?'
+        - 'w.cq-weekly-report Mar. 4, 1960, 336: 2'
+    tags: [a:place:montevideo, name:eisenhower-dwight-d]
   - id: cal.1960-03-02.latin-america-trip-8
     when: Mar. 2
     date: '1960-03-02'
@@ -1177,8 +1294,13 @@ entries:
     follows:
       - cal.1960-03-02.latin-america-trip-6
       - cal.1960-03-02.latin-america-trip-7
-    c: Eisenhower's motorcade in Montevideo, three miles, hundreds of thousands along the route; he rides through the traces of the tear gas.
-    n: '[[w.eisenhower-white-house-years]], 530. See [[cal.1960-03-02.latin-america-trip]]. The order: after [[cal.1960-03-02.latin-america-trip-6]], the book, 530: the touchdown at two o''clock, then the motorcade; after [[cal.1960-03-02.latin-america-trip-7]], as he rides through "the remaining traces" of the gas. Names: Eisenhower. Check: the hour.'
+    c: Eisenhower's motorcade in Montevideo, three miles, hundreds of thousands along the route; he rides through the traces of the tear gas.{1} Correspondents report about 400,000 along the streets.{2}
+    n: '[[w.eisenhower-white-house-years]], 530; [[w.cq-weekly-report]], Mar. 4, 1960, 336. See [[cal.1960-03-02.latin-america-trip]]. The order: after [[cal.1960-03-02.latin-america-trip-6]], the book, 530: the touchdown at two o''clock, then the motorcade; after [[cal.1960-03-02.latin-america-trip-7]], as he rides through "the remaining traces" of the gas. Names: Eisenhower. Check: the hour.'
+    src:
+      c: d85bfe25
+      rows:
+        - 'w.eisenhower-white-house-years 530: 1'
+        - 'w.cq-weekly-report Mar. 4, 1960, 336: 2'
     tags: [name:eisenhower-dwight-d, a:place:montevideo]
   - id: cal.1960-03-02.latin-america-trip-10
     when: Mar. 2
@@ -1239,6 +1361,83 @@ entries:
     thread: conservation
     c: Senate Interior is to hold a hearing on establishing a Pacific Northwest account.
     n: '[[w.cq-weekly-report]], Feb. 19, 1960, iii.'
+  - id: cal.1960-03-02.latin-america-2
+    when: Mar. 2
+    date: '1960-03-02'
+    place: montevideo
+    thread: latin-america
+    also: [latin-america-trip, foreign-aid]
+    c: Uruguay gives Eisenhower's National Advisory Committee on Inter-American Affairs a list of development projects for which it seeks $137 million in foreign financing.
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 336. Names: Eisenhower.'
+    tags: [name:eisenhower-dwight-d]
+  - id: cal.1960-03-02.latin-america-trip-14
+    when: Mar. 2
+    date: '1960-03-02'
+    place: montevideo
+    thread: latin-america-trip
+    follows:
+      - cal.1960-03-02.latin-america-trip-7
+    c: Hagerty says Eisenhower considers the clashes at the University of Uruguay incidents of no importance.
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 336. Names: Hagerty, Eisenhower.'
+    tags: [name:hagerty-james-c, name:eisenhower-dwight-d]
+  - id: cal.1960-03-02.elections-1960-primaries
+    when: By Mar. 2
+    date: '1960-03-02'
+    thread: elections-1960-primaries
+    c: 'Announced entries in the primaries: Nixon in New Hampshire, Wisconsin, Illinois, Pennsylvania, Indiana, Ohio, Oregon, Florida and California, no decision on New Jersey, Nebraska, Maryland and South Dakota. Humphrey in Wisconsin, the District of Columbia, West Virginia, Oregon and South Dakota, undecided on Nebraska; Lyndon Johnson in Oregon; Kennedy in New Hampshire, Wisconsin, Indiana, Ohio (through DiSalle), Nebraska, West Virginia, Maryland and Oregon; Morse in the District, Maryland and Oregon; Symington in Oregon.'
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 341. Names: Nixon, Humphrey, Lyndon Johnson, Kennedy, DiSalle, Morse, Symington.'
+    tags: [name:nixon-richard-m, name:humphrey-hubert-h, name:johnson-lyndon-b, name:kennedy-john-f, name:disalle-michael-v, name:morse-wayne, name:symington-william-s, ok:fields-place]
+  - id: cal.1960-03-02.elections-1960-primaries-2
+    when: Mar. 2
+    date: '1960-03-02'
+    place: oregon
+    thread: elections-1960-primaries
+    c: 'Appling, Oregon''s secretary of state, announces the Democratic preference ballot for President: Kennedy, Humphrey, Lyndon Johnson, Symington, Kefauver and Stevenson; petitions for Morse and Humphrey are already in. Kefauver and Stevenson say they will withdraw. Appling enters Nixon and Rockefeller in the Republican poll; Rockefeller announces he will withdraw.'
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 346. Names: Appling, Kennedy, Humphrey, Lyndon Johnson, Symington, Kefauver, Stevenson, Morse, Nixon, Rockefeller. Check: the day of Rockefeller''s announcement.'
+    tags: [name:howell-appling-jr, name:kennedy-john-f, name:humphrey-hubert-h, name:johnson-lyndon-b, name:symington-william-s, name:kefauver-estes, name:stevenson-adlai-e, name:morse-wayne, name:nixon-richard-m, name:rockefeller-nelson, state:or]
+  - id: cal.1960-03-02.labor
+    when: Mar. 2
+    date: '1960-03-02'
+    place: washington
+    thread: labor
+    also: [elections-1960]
+    follows:
+      - cal.1960-02-25.labor-2
+    c: McGuiness tells CQ the committee will help all 56 Members Hoffa has attacked, with literature to constituents and interested people, and take no direct action against the union; most have indicated they will work with it.
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 363. Names: McGuiness, Hoffa.'
+    tags: [name:kenneth-c-mcguiness, name:hoffa-james-r]
+  - id: cal.1960-03-02.specials
+    when: By Mar. 2
+    date: '1960-03-02'
+    place: new-york-city
+    thread: specials
+    c: For the Mar. 8 special in New York's 23d District, Simon M. Koenig, a domestic relations lawyer Dollinger beat in 1958, 71.5 percent to 17.7, is the Republican candidate and Jacob H. Gilbert the Democrat; the Liberals' candidate is not known. Koenig had called his 1958 race "a chipping-away process, to build something."
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 363. Names: Koenig, Gilbert, Dollinger.'
+    tags: [name:simon-m-koenig, name:gilbert-jacob-h, name:isidore-dollinger, state:ny]
+  - id: cal.1960-03-02.elections-1960
+    when: Mar. 2
+    date: '1960-03-02'
+    place: washington
+    thread: elections-1960
+    c: Former Senator H. Alexander Smith of New Jersey resigns as a special consultant to Herter; State Department officials say he intends to work in New Jersey politics.
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 363. Names: H. Alexander Smith, Herter.'
+    tags: [name:h-alexander-smith, name:herter-christian-a, state:nj]
+  - id: cal.1960-03-02.economy
+    when: Mar. 2
+    date: '1960-03-02'
+    place: washington
+    thread: economy
+    c: Burger of the National Federation of Independent Business wires every member of Senate Finance to pass retirement benefits for the self-employed (S. 1979, H.R. 9, 10), its poll of some 150,000 members running 75 percent for.
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 372. Names: Burger.'
+    tags: [name:george-j-burger]
+  - id: cal.1960-03-02.voting-rights-2
+    when: Mar. 2
+    date: '1960-03-02'
+    place: washington
+    thread: voting-rights
+    c: 'Round-the-clock sessions: Johnson''s motion to bring in absent Senators carries 62–7, and the Senate tables, on his motions, Ellender''s motion to adjourn at noon, 64–6, and Ervin''s to adjourn until noon next day, 65–7.'
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 373. Names: Johnson, Ellender, Ervin.'
+    tags: [name:johnson-lyndon-b, name:ellender-allen-j, name:ervin-sam-j-jr, ok:fields-time]
   - id: cal.1960-03-03.voting-rights
     when: Mar. 3
     date: '1960-03-03'
@@ -1674,13 +1873,17 @@ entries:
     thread: latin-america-trip
     follows:
       - cal.1960-03-03.latin-america-trip-2
-    c: Eisenhower's party makes a refueling stop at Paramaribo, Suriname, on the way home from South America; the ALCOA bauxite development there is pointed out to him.{1} By Eisenhower's account, the party flies back toward Puerto Rico; the loss of an engine over the Amazon jungle forces a transfer to the follow-up plane on landing at Paramaribo.{2}
-    n: '[FRUS 1958–60, V, doc. 128](https://history.state.gov/historicaldocuments/frus1958-60v05/d128) and n.8 (the stop on Mar. 3; Eisenhower''s own words on it at the NSC meeting of Mar. 17). [[w.eisenhower-white-house-years]], 531. The order: after [[cal.1960-03-03.latin-america-trip-2]], [[w.eisenhower-white-house-years]], 531 ("The next day we flew back toward Puerto Rico," the engine lost, the transfer at Paramaribo). See [[cal.1960-03-02.latin-america-trip]]. Names: Eisenhower. Check: the hour.'
+    c: Eisenhower's party makes a refueling stop at Paramaribo, Suriname, on the way home from South America;{3} the ALCOA bauxite development there is pointed out to him.{4} By Eisenhower's account, the party flies back toward Puerto Rico; the loss of an engine over the Amazon jungle forces a transfer to the follow-up plane on landing at Paramaribo.{2}
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: '[FRUS 1958–60, V, doc. 128](https://history.state.gov/historicaldocuments/frus1958-60v05/d128) and n.8 (the stop on Mar. 3; Eisenhower''s own words on it at the NSC meeting of Mar. 17). [[w.eisenhower-white-house-years]], 531; [[w.cq-weekly-report]], Mar. 4, 1960, 336. The order: after [[cal.1960-03-03.latin-america-trip-2]], [[w.eisenhower-white-house-years]], 531 ("The next day we flew back toward Puerto Rico," the engine lost, the transfer at Paramaribo). See [[cal.1960-03-02.latin-america-trip]]. Names: Eisenhower. Check: the hour.'
     src:
       c: d1b516c5
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1958-60v05/d128: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v05/d128: 3, 4'
         - 'w.eisenhower-white-house-years 531: 2'
+        - 'w.cq-weekly-report Mar. 4, 1960, 336: 3'
     tags: [name:eisenhower-dwight-d, a:place:paramaribo, a:place:puerto-rico]
   - id: cal.1960-03-03.europe-and-the-alliance
     when: Mar. 3
@@ -1817,8 +2020,13 @@ entries:
     thread: latin-america-trip
     follows:
       - cal.1960-03-03.latin-america-trip-4
-    c: Eisenhower, leaving Montevideo for Puerto Rico, thanks Uruguay for its hospitality. The "good neighbor and good partner policy" guides his government in Latin America; it adheres to nonintervention, reaffirms its pledge under the Rio Treaty and to a realistic program of disarmament, and condemns all efforts to undermine the hemisphere's democratic institutions by coercion, subversion or "blatant lie."
-    n: 'Remarks at Carrasco Airport, Montevideo, Upon Leaving for Puerto Rico, [1960–61 Pub. Papers 276](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=328) (Mar. 3, 1960), 276–77 (no hour given). The order: after [[cal.1960-03-03.latin-america-trip-4]], the printed order alone ([1960–61 Pub. Papers 275–76](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=327)). See [[cal.1960-03-02.latin-america-trip]]. Names: Eisenhower. Check: the hour.'
+    c: 'Eisenhower, leaving Montevideo for Puerto Rico, thanks Uruguay for its hospitality. The "good neighbor and good partner policy" guides his government in Latin America; it adheres to nonintervention, reaffirms its pledge under the Rio Treaty and to a realistic program of disarmament, and condemns all efforts to undermine the hemisphere''s democratic institutions by coercion, subversion or "blatant lie."{1} CQ: the plane stops at Buenos Aires and Paramaribo; Eisenhower is to rest three days in Puerto Rico and return to Washington Mar. 6.{2}'
+    n: 'Remarks at Carrasco Airport, Montevideo, Upon Leaving for Puerto Rico, [1960–61 Pub. Papers 276](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=328) (Mar. 3, 1960), 276–77 (no hour given). [[w.cq-weekly-report]], Mar. 4, 1960, 336. The order: after [[cal.1960-03-03.latin-america-trip-4]], the printed order alone ([1960–61 Pub. Papers 275–76](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=327)). See [[cal.1960-03-02.latin-america-trip]]. Names: Eisenhower. Check: the hour.'
+    src:
+      c: eb61d3e0
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=328: 1'
+        - 'w.cq-weekly-report Mar. 4, 1960, 336: 2'
     tags: [name:eisenhower-dwight-d, a:place:montevideo, a:place:puerto-rico, a:polity:uy]
   - id: cal.1960-03-03.laos-2
     when: Mar. 3
@@ -1932,6 +2140,57 @@ entries:
     thread: conservation
     c: A Senate Interior irrigation and reclamation subcommittee is to hold a hearing on Knowles Dam.
     n: '[[w.cq-weekly-report]], Feb. 19, 1960, iii.'
+  - id: cal.1960-03-03.voting-rights-2
+    when: Mar. 3
+    date: '1960-03-03'
+    place: washington
+    thread: voting-rights
+    c: 'Humphrey in the Senate, for the school section of the civil rights bill: Congress should uphold and carry out the Court''s school integration decisions with money and technical aid to states and localities.'
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 332. Names: Humphrey.'
+    tags: [name:humphrey-hubert-h]
+  - id: cal.1960-03-03.labor
+    when: Mar. 3
+    date: '1960-03-03'
+    place: washington
+    thread: labor
+    c: Judge Letts denies the Teamsters' request to drop the American Arbitration Association, court-appointed to supervise certain local officers' elections, as too costly and its control too extensive.
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 335. Names: Letts.'
+    tags: [name:f-dickinson-letts]
+  - id: cal.1960-03-03.labor-2
+    when: Mar. 3
+    date: '1960-03-03'
+    place: washington
+    thread: labor
+    also: [congress]
+    c: Assistant Secretary of Labor John J. Gilhooley asks Senate Appropriations to restore a $750,000 House cut in the Department's funds for investigating labor corruption, citing the killing of Herman Posner while carrying evidence to its investigators.
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 335. Names: Gilhooley, Posner.'
+    tags: [name:gilhooley-john-j, name:herman-posner]
+  - id: cal.1960-03-03.governors
+    when: Mar. 3
+    date: '1960-03-03'
+    place: michigan
+    thread: governors
+    also: [elections-1960]
+    c: G. Mennen Williams says he will not seek a seventh term as governor of Michigan; CQ expects him to turn to national politics, leading the delegation as a favorite son, with a voice in the platform and perhaps a place in a Democratic administration. He had been at odds with the Legislature over the State's finances.
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 363. Names: Williams.'
+    tags: [name:williams-g-mennen, state:mi]
+  - id: cal.1960-03-03.states-and-cities
+    when: Mar. 3
+    date: '1960-03-03'
+    place: washington
+    thread: states-and-cities
+    also: [economy, school-aid]
+    c: Rockefeller and State officials come to Washington to ask New York's delegation to vote against extending the 10 percent telephone tax, due to lapse June 30; he has said the government should leave the tax to the States for education.
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 372. Names: Rockefeller.'
+    tags: [name:rockefeller-nelson, state:ny]
+  - id: cal.1960-03-03.voting-rights-3
+    when: Mar. 3
+    date: '1960-03-03'
+    place: washington
+    thread: voting-rights
+    c: 'Round-the-clock sessions: Johnson''s motion to have the Sergeant at Arms request absent Senators'' attendance carries 56–1.'
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 374. Names: Johnson.'
+    tags: [name:johnson-lyndon-b]
   - id: cal.1960-03-04.cuba
     when: Mar. 4–5
     date: '1960-03-04'
@@ -2378,15 +2637,205 @@ entries:
     date: '1960-03-04'
     thread: elections-1960-primaries
     also: [elections-1960]
-    c: Wisconsin closes filing for the Presidential primary.
-    n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. [[w.cq-weekly-report]], Jan. 29, 1960, iii. [[w.cq-weekly-report]], Feb. 19, 1960, iii. Check: that it took place as announced.'
+    c: Wisconsin closes filing for the Presidential primary.{1}
+    n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. [[w.cq-weekly-report]], Jan. 29, 1960, iii. [[w.cq-weekly-report]], Feb. 19, 1960, iii. [[w.cq-weekly-report]], Mar. 4, 1960, 342. Check: that it took place as announced.'
     src:
       c: 930cd86f
       rows:
-        - 'w.cq-weekly-report Jan. 1, 1960, ii: all'
+        - 'w.cq-weekly-report Jan. 1, 1960, ii: 1'
         - 'w.cq-weekly-report Jan. 29, 1960, iii: date'
         - 'w.cq-weekly-report Feb. 19, 1960, iii: date'
+        - 'w.cq-weekly-report Mar. 4, 1960, 342: 1'
     tags: [state:wi]
+  - id: cal.1960-03-04.congress
+    when: By Mar. 4
+    date: '1960-03-04'
+    thread: congress
+    c: 'Status of major bills in the 86th Congress as of Mar. 4. Senate passed school aid Feb. 4, clean elections Jan. 25, the Youth Conservation Corps and depressed areas in 1959; civil rights debate under way in the Senate and set to start in the House Mar. 10; student-affidavit repeal ordered reported; House reported foreign investments Feb. 19 and bond interest rates Feb. 29. Hearings are under way on veterans'' benefits, the farm bill, mutual security and passports, completed on housing, health insurance for the aged, minimum wage, Supreme Court powers and International Court powers. Party lineup: Senate 65 Democrats, 35 Republicans; House 279, 152, 6 vacancies.'
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, ii. Check: the day.'
+  - id: cal.1960-03-04.voting-rights-2
+    when: By Mar. 4
+    date: '1960-03-04'
+    place: washington
+    thread: voting-rights
+    c: Maneuvers to find points of compromise among civil rights proponents, and between Northerners and Southerners, are under way in the Senate.{1} CQ reports speculation about attempts to vote cloture.{2} Almost all committee work is suspended; the round-the-clock session has had one 15-minute recess, Mar. 2.{3}
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 331. [[w.cq-weekly-report]], Mar. 4, 1960, iv. Check: the day.'
+    src:
+      c: 40ff099f
+      rows:
+        - 'w.cq-weekly-report Mar. 4, 1960, iv: 2'
+        - 'w.cq-weekly-report Mar. 4, 1960, 331: 1, 3'
+  - id: cal.1960-03-04.elections-1960-primaries-2
+    when: By Mar. 4
+    date: '1960-03-04'
+    thread: elections-1960-primaries
+    c: 'CQ: sixteen presidential primaries, New Hampshire''s Mar. 8 the first, choose delegates with 584 of the Democratic convention''s 1,521 votes and 538 of the Republican convention''s 1,331, Alabama and New York left out. No state law penalizes a delegate who votes against the preference poll or his own pledge.'
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 341. Check: the day.'
+    tags: [ok:fields-place]
+  - id: cal.1960-03-04.elections-1960-primaries-3
+    when: By Mar. 4
+    date: '1960-03-04'
+    thread: elections-1960-primaries
+    c: Stevenson writes of the primaries that he does not see how an office holder can run a nationwide primary campaign without neglecting the job; they "are more likely to destroy good candidates than to make them."
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 341. Names: Stevenson. Check: the day and where he wrote it; CQ, 341, says "recently".'
+    tags: [name:stevenson-adlai-e]
+  - id: cal.1960-03-04.elections-1960-primaries-4
+    when: By Mar. 4
+    date: '1960-03-04'
+    place: new-hampshire
+    thread: elections-1960-primaries
+    c: 'New Hampshire before Mar. 8: party leaders look to the Nixon and Kennedy totals to compare the two, and party organizations are reportedly working to get out the vote; a large Rockefeller write-in could hurt Nixon, write-ins for Symington, Humphrey or Stevenson Kennedy. Kennedy''s only opposition is Paul C. Fisher of Chicago. Forty-five Democrats seek 20 half-vote delegate posts; in the Republican at-large race 17 are listed favorable to Nixon, 4 to Rockefeller, one each to Lodge and Milton Eisenhower, one pledged to Lar Daly. The writers-in may vote for any Vice President.{1} In the 1st district delegates run pledged to Kennedy (10), favorable to him (11) or to Symington (5), and one uncommitted; in the 2nd, pledged (10) or favorable (5) to Kennedy, one each to Stevenson and Humphrey, and one uncommitted.{2}'
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 342. Names: Nixon, Kennedy, Rockefeller, Symington, Humphrey, Stevenson, Fisher, Lodge, Milton Eisenhower, Daly. Check: the day.'
+    src:
+      c: b1935e3e
+      rows:
+        - 'w.cq-weekly-report Mar. 4, 1960, 342: 1, 2'
+    tags: [name:nixon-richard-m, name:kennedy-john-f, name:rockefeller-nelson, name:symington-william-s, name:humphrey-hubert-h, name:stevenson-adlai-e, name:paul-c-fisher, name:lodge-henry-cabot, name:eisenhower-milton-s, name:lar-daly, state:nh]
+  - id: cal.1960-03-04.elections-1960-primaries-5
+    when: By Mar. 4
+    date: '1960-03-04'
+    place: pennsylvania
+    thread: elections-1960-primaries
+    c: Gov. Lawrence says most of Pennsylvania's 81 Democratic convention votes will stay uncommitted until the convention. No name is entered in the Democratic preference poll; Kennedy considered it and decided against. Nixon's name stays in the Republican poll.
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 344. Names: Lawrence, Kennedy, Nixon. Check: the day Lawrence said it.'
+    tags: [name:lawrence-david-l, name:kennedy-john-f, name:nixon-richard-m, state:pa]
+  - id: cal.1960-03-04.elections-1960-primaries-6
+    when: By Mar. 4
+    date: '1960-03-04'
+    place: washington
+    thread: elections-1960-primaries
+    c: 'District of Columbia primary, May 3: the Republican organization reportedly has no plans to ask for a preference vote, for want of a contest; a Democratic one is expected. Humphrey and Morse indicate they will enter; slates of Morse, Humphrey and Stevenson supporters are anticipated, and a Republican organization slate with little opposition.'
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 344–345. Names: Humphrey, Morse, Stevenson. Check: the day.'
+    tags: [name:humphrey-hubert-h, name:morse-wayne, name:stevenson-adlai-e]
+  - id: cal.1960-03-04.elections-1960-primaries-7
+    when: By Mar. 4
+    date: '1960-03-04'
+    place: ohio
+    thread: elections-1960-primaries
+    c: 'Ohio primary, May 3: a Republican organization delegate slate with Nixon first choice; ex-Sen. George W. Bender runs as a delegate at large pledged to himself; delegates pledged to DiSalle are entered in the Democratic primary; Kennedy has not authorized delegates pledged directly to him. A group under Ray T. Miller, Cleveland Democratic chairman, objects to the organization slate and enters its own delegates in Cleveland and elsewhere, pledged to Albert S. Porter, Cuyahoga County engineer, for President and County Commissioner Frank M. Gorman second, and meaning to back Kennedy.'
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 345 (lists DiSalle for the Miller slate too); Mar. 18, 1960, 444 (corrects it: the Miller slate is pledged to Porter). Names: Nixon, Bender, DiSalle, Kennedy, Ray Miller, Porter, Gorman. Check: the day.'
+    tags: [name:nixon-richard-m, name:george-h-bender, name:disalle-michael-v, name:kennedy-john-f, name:ray-t-miller, state:oh, name:porter-albert-s, name:frank-m-gorman]
+  - id: cal.1960-03-04.elections-1960-primaries-8
+    when: By Mar. 4
+    date: '1960-03-04'
+    place: maryland
+    thread: elections-1960-primaries
+    c: 'Maryland: Humphrey indicates he will not enter; Morse says he will, to give Kennedy competition; Andrew J. Easter, a perennial candidate, is also entered.'
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 346. Names: Humphrey, Morse, Kennedy, Easter. Check: the day.'
+    tags: [name:humphrey-hubert-h, name:morse-wayne, name:kennedy-john-f, name:andrew-j-easter, state:md]
+  - id: cal.1960-03-04.elections-1960-primaries-9
+    when: By Mar. 4
+    date: '1960-03-04'
+    place: oregon
+    thread: elections-1960-primaries
+    c: 'Oregon press reports: petitions are being circulated to put Rockefeller and Warren on the presidential preference ballot.'
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 346–347. Names: Rockefeller, Warren. Check: the day.'
+    tags: [name:rockefeller-nelson, name:warren-earl, state:or]
+  - id: cal.1960-03-04.elections-1960-primaries-10
+    when: By Mar. 4
+    date: '1960-03-04'
+    place: south-dakota
+    thread: elections-1960-primaries
+    c: 'South Dakota: Humphrey has announced he will enter the Democratic primary; Kennedy has no plans to.'
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 347. Names: Humphrey, Kennedy. Check: the day.'
+    tags: [name:humphrey-hubert-h, name:kennedy-john-f, state:sd]
+  - id: cal.1960-03-04.elections-1960-primaries-11
+    when: By Mar. 4
+    date: '1960-03-04'
+    thread: elections-1960-primaries
+    c: 'The 1960 presidential primaries'' rules, by CQ: Wisconsin''s pledged delegates are bound on the first ballot and after it unless two-thirds vote to switch; Indiana''s bind on the first; Oregon''s until the winner falls below 35 percent, releases them or two ballots pass; Maryland''s state conventions instruct by county units. Illinois'', New Jersey''s, Massachusetts'' and Pennsylvania''s polls do not bind, Nebraska''s is advisory, West Virginia delegates need not promise; Ohio, Florida, California and South Dakota choose delegates with no preference poll. Write-ins count in New Hampshire, Illinois, New Jersey, Massachusetts, Pennsylvania, Nebraska and Oregon.'
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 341–347. Check: the day.'
+  - id: cal.1960-03-04.jobs-and-wages
+    when: By Mar. 4
+    date: '1960-03-04'
+    place: washington
+    thread: jobs-and-wages
+    c: 'CQ: a minimum wage rise and wider coverage have a good chance this session, with a fight over the terms; Senate passage of S. 1046 is regarded as likely and the House is expected to narrow it. Both parties'' proposals accept a rise above $1 and wider coverage. The issue shapes up as one of the big ones of the 1960 campaign.{1} S. 1046, Kennedy''s bill, would lift the minimum from $1 to $1.25 and cover over 6 million more. Working for some bill: general prosperity, a wish to sweeten the labor record after Landrum-Griffin, the Democratic contenders, passive opposition from some big retailers and some Southern businessmen''s acceptance. The AFL-CIO, seeking members in new fields, seems likelier to bargain for coverage than for $1.25.{2}'
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 349–351. [[w.cq-weekly-report]], Mar. 4, 1960, 354. Check: the day. Names: Kennedy.'
+    src:
+      c: 667a7da1
+      rows:
+        - 'w.cq-weekly-report Mar. 4, 1960, 349–351: 1'
+        - 'w.cq-weekly-report Mar. 4, 1960, 354: 2'
+    tags: [name:kennedy-john-f]
+  - id: cal.1960-03-04.jobs-and-wages-2
+    when: By Mar. 4
+    date: '1960-03-04'
+    thread: jobs-and-wages
+    also: [labor]
+    c: The AFL-CIO, which helped draft S. 1046 and calls it "must" legislation "of the highest priority," has a joint committee of 22 unions pressing for it. Hotel, retail, restaurant, theatre, logging, food processing and manufacturing groups, the National Retail Merchants Association, the National Association of Manufacturers and the Chamber of Commerce among them, oppose it as wage-fixing by law and inflationary.{1} Opponents also warn of imbalance, hardship and lost jobs and leave coverage to the States; proponents answer that State laws reach only a fifth of those federal law leaves out.{2}
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 353. [[w.cq-weekly-report]], Mar. 4, 1960, 353–354. Check: the day; CQ, 353–354, carries the arguments over.'
+    src:
+      c: 19987f95
+      rows:
+        - 'w.cq-weekly-report Mar. 4, 1960, 353: 1'
+        - 'w.cq-weekly-report Mar. 4, 1960, 353–354: 2'
+  - id: cal.1960-03-04.congress-2
+    when: By Mar. 4
+    date: '1960-03-04'
+    place: washington
+    thread: congress
+    c: 'Appropriations for fiscal 1961 by CQ''s table: the House has passed Commerce (H.R. 10234) at $760,522,235 against $799,615,000 requested, the District (H.R. 10233) with a $27,533,000 federal payment against $34,533,000, Interior (H.R. 10401) at $531,558,600 against $538,513,300 and Treasury-Post Office (H.R. 10569) at $4,795,414,000 against $4,897,853,000; Senate Appropriations has reported Commerce at $738,388,300. The 1960 supplementals passed by the House come to $260,455,864 of $1,031,323,264 asked.'
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 354. Check: the day; CQ''s table does not name the fiscal year of the regular bills.'
+  - id: cal.1960-03-04.congress-3
+    when: By Mar. 4
+    date: '1960-03-04'
+    place: washington
+    thread: congress
+    c: 'CQ''s tally of measures introduced in the 86th Congress since Jan. 6, 1960: Senate 3,666 (3,120 bills), House 12,440 (10,742 bills).'
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 358.'
+  - id: cal.1960-03-04.elections-1960
+    when: By Mar. 4
+    date: '1960-03-04'
+    thread: elections-1960
+    c: 'Four Representatives on Hoffa''s list will not run again: Dixon (R Utah) and Hess (R Ohio) plan to retire, Wint Smith (R Kan.) and Thomson (R Wyo.) have indicated other political plans.'
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 363. Names: Dixon, Hess, Smith, Thomson, Hoffa.'
+    tags: [name:henry-aldous-dixon, name:william-e-hess, name:wint-smith, name:thomson-keith, name:hoffa-james-r]
+  - id: cal.1960-03-04.crime-and-hijacking-chessman
+    when: By Mar. 4
+    date: '1960-03-04'
+    place: california
+    thread: crime-and-hijacking-chessman
+    c: Nixon, visiting California and asked about the death penalty, says he thinks it would be bad law to consider repealing it in connection with a single case.
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 363. Names: Nixon.'
+    tags: [name:nixon-richard-m, state:ca]
+  - id: cal.1960-03-04.elections-1960-2
+    when: By Mar. 4
+    date: '1960-03-04'
+    place: detroit
+    thread: elections-1960
+    c: The Democratic Midwest Conference, of 14 States with 458 convention votes, is to meet at Detroit Mar. 25–27, with Truman, Symington, Kennedy, Humphrey, Morse, Meyner, Williams, Bowles and Butler scheduled to attend.
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 363. Names: Truman, Symington, Kennedy, Humphrey, Morse, Meyner, Williams, Bowles, Butler.'
+    tags: [name:truman-harry-s, name:symington-william-s, name:kennedy-john-f, name:humphrey-hubert-h, name:morse-wayne, name:robert-b-meyner, name:williams-g-mennen, name:bowles-chester, name:paul-m-butler]
+  - id: cal.1960-03-04.trade
+    when: By Mar. 4
+    date: '1960-03-04'
+    place: washington
+    thread: trade
+    also: [latin-america]
+    c: 'Shrimp, CQ''s Fact Sheet: imports, 1.8 percent of supply in 1931, an estimated half in 1959, from more than 30 countries, Mexico two-thirds of them; Herlong''s H.R. 8769, and like bills of 27 Representatives, would set import quotas. CQ expects other exporters to oppose on Mar. 16 and the Commission to need more time, perhaps putting off Congress to 1961.'
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 369. Names: Herlong.'
+    tags: [name:herlong-a-sydney-jr]
+  - id: cal.1960-03-04.trade-2
+    when: By Mar. 4
+    date: '1960-03-04'
+    place: washington
+    thread: trade
+    c: Liberty Lobby has formed a Trade Policy Committee, former Senator Malone its research director, to pass Mason's H.R. 10181 (Feb. 4), repealing the 1934 reciprocal trade system and returning rate-setting to the Tariff Commission.
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 372. Names: Malone, Mason.'
+    tags: [name:george-w-malone, name:mason-noah-m]
+  - id: cal.1960-03-04.jobs-and-wages-3
+    when: By Mar. 4
+    date: '1960-03-04'
+    place: washington
+    thread: jobs-and-wages
+    also: [labor]
+    c: 'Labor Department figures: $1.25 for workers now covered would add $1.1 billion, 1 percent of their wages ($1.15, $452 million), with 3.6 million, 15.2 percent, earning less; newly covering 6.8 million at $1.25 would take 5 percent of their wage bill. In 13 low-wage industries 41 percent earned under $1.25 in 1959, 67 percent in the South (there with sawmills and wooden containers). Industrial wages rose 15 percent in 1956–59, productivity 8, prices 9.{1} The average industrial wage was $1.88 in 1955 and is $2.29 in 1960.{2}'
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 354.'
+    src:
+      c: 604a3c00
+      rows:
+        - 'w.cq-weekly-report Mar. 4, 1960, 354: 1, 2'
   - id: cal.1960-03-05.voting-rights
     when: Mar. 5
     date: '1960-03-05'
@@ -2722,6 +3171,14 @@ entries:
       - 1960-03-05T05:00Z
     time_band: morning
     time_zone: Asia/Vientiane
+  - id: cal.1960-03-05.economy
+    when: Mar. 5
+    date: '1960-03-05'
+    place: washington
+    thread: economy
+    also: [labor]
+    c: 'The AFL-CIO research department''s Labor''s Economic Review sees a "real danger" that 1960 unemployment will stay near January''s 5.2 percent: the boom rests on rebuilding inventories and will probably ease, and tight money is heading off the growth that could avert a 1961 recession.'
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 372. Check: CQ, in its Mar. 4 issue, dates the publication Mar. 5.'
   - id: cal.1960-03-06.cuba
     when: Mar. 6
     date: '1960-03-06'
@@ -3446,6 +3903,14 @@ entries:
       rows:
         - 'w.cq-weekly-report Jan. 22, 1960, iii: all'
         - 'w.cq-weekly-report Feb. 19, 1960, iii: date'
+  - id: cal.1960-03-07.foreign-aid
+    when: Mar. 7–11
+    date: '1960-03-07'
+    place: washington
+    thread: foreign-aid
+    also: [congress]
+    c: Senate Foreign Relations is to hold hearings on the Mutual Security Program.
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, iii.'
   - id: cal.1960-03-08.cuba
     when: Mar. 8
     date: '1960-03-08'
@@ -4022,28 +4487,30 @@ entries:
     date: '1960-03-08'
     thread: elections-1960-primaries
     also: [elections-1960]
-    c: Massachusetts closes filing for the Presidential primary.
-    n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. [[w.cq-weekly-report]], Jan. 29, 1960, iii. [[w.cq-weekly-report]], Feb. 19, 1960, iii. Check: that it took place as announced.'
+    c: Massachusetts closes filing for the Presidential primary.{1}
+    n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. [[w.cq-weekly-report]], Jan. 29, 1960, iii. [[w.cq-weekly-report]], Feb. 19, 1960, iii. [[w.cq-weekly-report]], Mar. 4, 1960, 344. Check: that it took place as announced.'
     src:
       c: 39b55b56
       rows:
-        - 'w.cq-weekly-report Jan. 1, 1960, ii: all'
+        - 'w.cq-weekly-report Jan. 1, 1960, ii: 1'
         - 'w.cq-weekly-report Jan. 29, 1960, iii: date'
         - 'w.cq-weekly-report Feb. 19, 1960, iii: date'
+        - 'w.cq-weekly-report Mar. 4, 1960, 344: 1'
     tags: [state:ma]
   - id: cal.1960-03-08.space-9
     when: Mar. 8–10 and Apr. 5–7
     date: '1960-03-08'
     place: washington
     thread: atomic-power
-    c: The Joint Committee on Atomic Energy is to hold authorization hearings.{1} They are listed for March 8–10 and April 5–7.{2}
-    n: '[[w.cq-weekly-report]], Jan. 15, 1960, iii. [[w.cq-weekly-report]], Jan. 22, 1960, iii. [[w.cq-weekly-report]], Feb. 19, 1960, iii. Check: that it took place as announced.'
+    c: The Joint Committee on Atomic Energy is to hold authorization hearings.{1} They are listed for March 8–10 and April 5–7.{2} CQ lists them for Mar. 8–10 and again Apr. 5–7.{3}
+    n: '[[w.cq-weekly-report]], Jan. 15, 1960, iii. [[w.cq-weekly-report]], Jan. 22, 1960, iii. [[w.cq-weekly-report]], Feb. 19, 1960, iii. [[w.cq-weekly-report]], Mar. 4, 1960, iii. Check: that it took place as announced.'
     src:
-      c: 2429d685
+      c: 4e518d2c
       rows:
         - 'w.cq-weekly-report Jan. 15, 1960, iii: 1'
         - 'w.cq-weekly-report Jan. 22, 1960, iii: 2'
         - 'w.cq-weekly-report Feb. 19, 1960, iii: 2'
+        - 'w.cq-weekly-report Mar. 4, 1960, iii: 3'
   - id: cal.1960-03-09.sit-ins
     when: Mar. 9
     date: '1960-03-09'
@@ -4416,22 +4883,37 @@ entries:
     date: '1960-03-09'
     thread: elections-1960-primaries
     also: [elections-1960]
-    c: California closes filing for the Presidential primary.
-    n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. [[w.cq-weekly-report]], Jan. 29, 1960, iii. [[w.cq-weekly-report]], Feb. 19, 1960, iii. Check: that it took place as announced.'
+    c: California closes filing for the Presidential primary.{1} Nomination papers for slates, needing thousands of signatures, circulate to Apr. 8; a candidate's consent must be filed before they do.{2}
+    n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. [[w.cq-weekly-report]], Jan. 29, 1960, iii. [[w.cq-weekly-report]], Feb. 19, 1960, iii. [[w.cq-weekly-report]], Mar. 4, 1960, 347. Check: that it took place as announced.'
     src:
-      c: 8cad44f7
+      c: 7ecd05aa
       rows:
-        - 'w.cq-weekly-report Jan. 1, 1960, ii: all'
+        - 'w.cq-weekly-report Jan. 1, 1960, ii: 1'
         - 'w.cq-weekly-report Jan. 29, 1960, iii: date'
         - 'w.cq-weekly-report Feb. 19, 1960, iii: date'
+        - 'w.cq-weekly-report Mar. 4, 1960, 347: 1, 2'
     tags: [state:ca]
+  - id: cal.1960-03-09.jobs-and-wages
+    when: Mar. 9
+    date: '1960-03-09'
+    place: washington
+    thread: jobs-and-wages
+    c: House Education and Labor's Labor Standards Subcommittee is to open minimum wage hearings.
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, iii.'
+  - id: cal.1960-03-09.transportation
+    when: Mar. 9
+    date: '1960-03-09'
+    place: washington
+    thread: transportation
+    c: House Interstate and Foreign Commerce's Transportation and Aeronautics Subcommittee is to hear H.R. 8735, on a National Capital Airports Corporation.
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, iii.'
   - id: cal.1960-03-10.elections-1960-primaries
     when: Mar. 10
     date: '1960-03-10'
     thread: elections-1960-primaries
     also: [elections-1960]
     c: New Jersey closes filing for the Presidential and Congressional primaries.
-    n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the closing date listed). [[w.cq-weekly-report]], Jan. 29, 1960, iii. [[w.cq-weekly-report]], Feb. 19, 1960, iii. Check: that it took place as announced.'
+    n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the closing date listed). [[w.cq-weekly-report]], Jan. 29, 1960, iii. [[w.cq-weekly-report]], Feb. 19, 1960, iii. [[w.cq-weekly-report]], Mar. 4, 1960, 343. Check: that it took place as announced.'
     src:
       c: c5e902a6
       rows:
@@ -4439,6 +4921,7 @@ entries:
         - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
         - 'w.cq-weekly-report Jan. 29, 1960, iii: date'
         - 'w.cq-weekly-report Feb. 19, 1960, iii: date'
+        - 'w.cq-weekly-report Mar. 4, 1960, 343: date'
     tags: [state:nj]
   - id: cal.1960-03-10.consumers
     when: Mar. 10–11
@@ -4458,8 +4941,13 @@ entries:
     place: washington
     thread: jobs-and-wages
     also: [economy]
-    c: A National Construction Industry Conference, of the Chamber of Commerce, is to meet in Washington, Mar. 10–11.
-    n: '[[w.cq-weekly-report]], Feb. 19, 1960, iii.'
+    c: A National Construction Industry Conference, of the Chamber of Commerce, is to meet in Washington, Mar. 10–11.{1}
+    n: '[[w.cq-weekly-report]], Feb. 19, 1960, iii. [[w.cq-weekly-report]], Mar. 4, 1960, iii.'
+    src:
+      c: ef0c4929
+      rows:
+        - 'w.cq-weekly-report Feb. 19, 1960, iii: 1'
+        - 'w.cq-weekly-report Mar. 4, 1960, iii: 1'
     conflict:
       - kind: duplicate
         of:
@@ -4470,15 +4958,18 @@ entries:
     date: '1960-03-11'
     thread: elections-1960-primaries
     also: [elections-1960]
-    c: Nebraska closes filing for the Presidential and Congressional primaries. Oregon closes filing for the Congressional primary, and for petitions to enter a name in the Presidential primary.
-    n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the closing date listed). [[w.cq-weekly-report]], Jan. 29, 1960, iii. [[w.cq-weekly-report]], Feb. 19, 1960, iii. Check: that it took place as announced.'
+    c: Nebraska closes filing for the Presidential and Congressional primaries. Oregon closes filing for the Congressional primary, and for petitions to enter a name in the Presidential primary.{1} Nebraska presidential candidates have until Mar. 31 to file their written consent.{2} As of Mar. 1 Humphrey is not expected to enter in Nebraska.{3}
+    n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the closing date listed). [[w.cq-weekly-report]], Jan. 29, 1960, iii. [[w.cq-weekly-report]], Feb. 19, 1960, iii. [[w.cq-weekly-report]], Mar. 4, 1960, 345–346. [[w.cq-weekly-report]], Mar. 4, 1960, 345. [[w.cq-weekly-report]], Mar. 4, 1960, 346. Check: that it took place as announced.'
     src:
-      c: 96600b76
+      c: 61a56724
       rows:
-        - 'w.cq-weekly-report Jan. 1, 1960, ii: all'
+        - 'w.cq-weekly-report Jan. 1, 1960, ii: 1'
         - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
         - 'w.cq-weekly-report Jan. 29, 1960, iii: date'
         - 'w.cq-weekly-report Feb. 19, 1960, iii: date'
+        - 'w.cq-weekly-report Mar. 4, 1960, 345–346: date'
+        - 'w.cq-weekly-report Mar. 4, 1960, 345: 2'
+        - 'w.cq-weekly-report Mar. 4, 1960, 346: 3'
     tags: [state:ne, state:or]
   - id: cal.1960-03-09.europe-and-the-alliance-britain
     when: Mar. 12–13
@@ -7093,14 +7584,16 @@ entries:
     date: '1960-03-14'
     thread: elections-1960-primaries
     also: [elections-1960]
-    c: Maryland closes filing for the Presidential primary.
-    n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. [[w.cq-weekly-report]], Jan. 29, 1960, iii. [[w.cq-weekly-report]], Feb. 19, 1960, iii. Check: that it took place as announced.'
+    c: Maryland closes filing for the Presidential primary.{1} Oregon closes withdrawals from the presidential preference ballot.{2}
+    n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. [[w.cq-weekly-report]], Jan. 29, 1960, iii. [[w.cq-weekly-report]], Feb. 19, 1960, iii. [[w.cq-weekly-report]], Mar. 4, 1960, 346–347. [[w.cq-weekly-report]], Mar. 4, 1960, 346 (Maryland). Check: that it took place as announced.'
     src:
-      c: 2d741961
+      c: 8eb39f62
       rows:
-        - 'w.cq-weekly-report Jan. 1, 1960, ii: all'
+        - 'w.cq-weekly-report Jan. 1, 1960, ii: 1'
         - 'w.cq-weekly-report Jan. 29, 1960, iii: date'
         - 'w.cq-weekly-report Feb. 19, 1960, iii: date'
+        - 'w.cq-weekly-report Mar. 4, 1960, 346–347: 2'
+        - 'w.cq-weekly-report Mar. 4, 1960, 346: 1'
     tags: [state:md]
   - id: cal.1960-03-15.berlin-and-vienna
     when: Mar. 15
@@ -8001,8 +8494,13 @@ entries:
     date: '1960-03-15'
     place: washington
     thread: consumers
-    c: A Senate Banking subcommittee on production and stabilization is to hold a hearing on credit finance charges.
-    n: '[[w.cq-weekly-report]], Feb. 19, 1960, iii.'
+    c: A Senate Banking subcommittee on production and stabilization is to hold a hearing on credit finance charges.{1} The bill is S. 2755, on disclosure of credit finance charges.{2}
+    n: '[[w.cq-weekly-report]], Feb. 19, 1960, iii. [[w.cq-weekly-report]], Mar. 4, 1960, iii.'
+    src:
+      c: f28c1d50
+      rows:
+        - 'w.cq-weekly-report Feb. 19, 1960, iii: 1'
+        - 'w.cq-weekly-report Mar. 4, 1960, iii: 1, 2'
     conflict:
       - kind: duplicate
         of:
@@ -8014,8 +8512,13 @@ entries:
     date: '1960-03-15'
     place: washington
     thread: trade
-    c: The Senate Commerce Committee is to hold hearings on U.S. exports and world trade, Mar. 15–17.
-    n: '[[w.cq-weekly-report]], Feb. 19, 1960, iii.'
+    c: The Senate Commerce Committee is to hold hearings on U.S. exports and world trade, Mar. 15–17.{1}
+    n: '[[w.cq-weekly-report]], Feb. 19, 1960, iii. [[w.cq-weekly-report]], Mar. 4, 1960, iii.'
+    src:
+      c: 507b360c
+      rows:
+        - 'w.cq-weekly-report Feb. 19, 1960, iii: 1'
+        - 'w.cq-weekly-report Mar. 4, 1960, iii: 1'
     conflict:
       - kind: duplicate
         of:
@@ -8023,6 +8526,20 @@ entries:
           - cal.1960-03-15.foreign-aid-6
           - cal.1960-03-15.consumers
         from: 2026-12-23-cq-1960-02-19-sonnet
+  - id: cal.1960-03-15.congress-2
+    when: Mar. 15
+    date: '1960-03-15'
+    place: washington
+    thread: congress
+    c: House Interstate and Foreign Commerce is to hear H.R. 4800 and 6774, codes of ethics for regulatory agencies.
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, iii.'
+  - id: cal.1960-03-15.defense-2
+    when: Mar. 15
+    date: '1960-03-15'
+    place: washington
+    thread: veterans
+    c: House Veterans' Affairs is to hold hearings on veterans legislation.
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, iii.'
   - id: cal.1960-03-16.sit-ins
     when: Mar. 16
     date: '1960-03-16'
@@ -8752,6 +9269,14 @@ entries:
     time_band: workday midday
     time_zone: Asia/Vientiane
     range_basis: kind
+  - id: cal.1960-03-16.africa
+    when: Mar. 16
+    date: '1960-03-16'
+    place: washington
+    thread: africa
+    also: [congress]
+    c: Senate Foreign Relations is to hold a hearing on U.S. policy toward Africa.
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, iii.'
   - id: cal.1960-03-17.cuba
     when: Mar. 17
     date: '1960-03-17'
@@ -11166,6 +11691,13 @@ entries:
     c: The city and districts of Shanghai hold nineteen exhibitions of the technical revolution, with 17,000 exhibits and, by Mar. 20, over two million visits and exchanges; the trades hold over five hundred on-site meetings.
     n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXIII, 444 (the Shanghai committee''s report of Mar. 28, 1960, printed with the Center''s forwarding of Apr. 10; printed from the Central Archives'' holdings). Made public: 1996 ([[w.jianguo-yilai-zhongyao-wenxian]], XIII, 219–237, the report). See [[cal.1960-03-28.china-leadership-10]]. Check: the days.'
     tags: [polity:prc, vis:only:prc, a:place:shanghai]
+  - id: cal.1960-03-20.civil-rights-the-executive
+    when: Mar. 20
+    date: '1960-03-20'
+    place: gatlinburg
+    thread: civil-rights-the-executive
+    c: The Civil Rights Commission is to meet at Gatlinburg, Tenn.
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, iii.'
   - id: cal.1960-03-21.africa
     when: Mar. 21–22
     date: '1960-03-21'
@@ -11976,15 +12508,33 @@ entries:
     date: '1960-03-21'
     place: tennessee
     thread: desegregation-schools
-    c: The Civil Rights Commission is to hold a conference on school integration problems at Gatlinburg, Tenn., Mar. 21–22.
-    n: '[[w.cq-weekly-report]], Feb. 19, 1960, iii.'
+    c: The Civil Rights Commission is to hold a conference on school integration problems at Gatlinburg, Tenn., Mar. 21–22.{1}
+    n: '[[w.cq-weekly-report]], Feb. 19, 1960, iii. [[w.cq-weekly-report]], Mar. 4, 1960, iii.'
+    src:
+      c: '79536774'
+      rows:
+        - 'w.cq-weekly-report Feb. 19, 1960, iii: 1'
+        - 'w.cq-weekly-report Mar. 4, 1960, iii: 1'
   - id: cal.1960-03-21.trade-3
     when: Mar. 21–22
     date: '1960-03-21'
     place: washington
     thread: trade
-    c: The Senate Commerce Committee is to hold hearings on trade with the Sino-Soviet bloc.
-    n: '[[w.cq-weekly-report]], Feb. 19, 1960, iii.'
+    c: The Senate Commerce Committee is to hold hearings on trade with the Sino-Soviet bloc.{1}
+    n: '[[w.cq-weekly-report]], Feb. 19, 1960, iii. [[w.cq-weekly-report]], Mar. 4, 1960, iii.'
+    src:
+      c: ff4d0009
+      rows:
+        - 'w.cq-weekly-report Feb. 19, 1960, iii: 1'
+        - 'w.cq-weekly-report Mar. 4, 1960, iii: 1'
+  - id: cal.1960-03-21.american-indians
+    when: Mar. 21
+    date: '1960-03-21'
+    place: washington
+    thread: american-indians
+    also: [conservation]
+    c: The Federal Power Commission is to take up Mountain Sheep against Nez Perce.
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, iii.'
   - id: cal.1960-03-22.medicare
     when: Mar. 22
     date: '1960-03-22'
@@ -12645,7 +13195,7 @@ entries:
     place: washington
     thread: atomic-power
     c: The Joint Committee on Atomic Energy is to hold hearings on the frontiers of atomic energy research.{1} They are listed for March 22–24.{2}
-    n: '[[w.cq-weekly-report]], Jan. 15, 1960, iii. [[w.cq-weekly-report]], Jan. 22, 1960, iii. [[w.cq-weekly-report]], Feb. 19, 1960, iii. Check: that it took place as announced. Check: CQ (Feb. 19, 1960, iii) lists March 21–24.'
+    n: '[[w.cq-weekly-report]], Jan. 15, 1960, iii. [[w.cq-weekly-report]], Jan. 22, 1960, iii. [[w.cq-weekly-report]], Feb. 19, 1960, iii. Check: that it took place as announced. Check: CQ (Feb. 19, 1960, iii) lists March 21–24, and CQ (Mar. 4, 1960, iii) March 22–25.'
     src:
       c: '17888851'
       rows:
@@ -14183,14 +14733,22 @@ entries:
     date: '1960-03-24'
     thread: elections-1960-primaries
     also: [congress]
-    c: Indiana closes filing for the Congressional primary.{1} Filing for the Presidential primary closes the same day.{2}
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. [[w.cq-weekly-report]], Jan. 29, 1960, iii. Check: that it took place as announced.'
+    c: Indiana closes filing for the Congressional primary.{1} Filing for the Presidential primary closes the same day.{2} Indiana closes filing for the Presidential primary.{3}
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. [[w.cq-weekly-report]], Jan. 29, 1960, iii. [[w.cq-weekly-report]], Mar. 4, 1960, 345. Check: that it took place as announced.'
     src:
-      c: 01a86a98
+      c: 71162abb
       rows:
         - 'w.cq-weekly-report Jan. 8, 1960, 53: 1'
         - 'w.cq-weekly-report Jan. 29, 1960, iii: 2'
+        - 'w.cq-weekly-report Mar. 4, 1960, 345: 3'
     tags: [state:in]
+  - id: cal.1960-03-24.transportation
+    when: Mar. 24
+    date: '1960-03-24'
+    place: washington
+    thread: transportation
+    c: Senate Interstate and Foreign Commerce is to hear S. 3020, on commuter service.
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, iii.'
   - id: cal.1960-03-25.defense
     when: Mar. 25
     date: '1960-03-25'
@@ -16730,8 +17288,13 @@ entries:
     date: '1960-03-29'
     place: washington
     thread: trade
-    c: The Senate Commerce Committee is to hold hearings on U.S. trade and the common markets.
-    n: '[[w.cq-weekly-report]], Feb. 19, 1960, iii.'
+    c: The Senate Commerce Committee is to hold hearings on U.S. trade and the common markets.{1}
+    n: '[[w.cq-weekly-report]], Feb. 19, 1960, iii. [[w.cq-weekly-report]], Mar. 4, 1960, iii.'
+    src:
+      c: d7da70d8
+      rows:
+        - 'w.cq-weekly-report Feb. 19, 1960, iii: 1'
+        - 'w.cq-weekly-report Mar. 4, 1960, iii: 1'
     conflict:
       - kind: duplicate
         of:

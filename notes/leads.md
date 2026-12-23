@@ -2920,3 +2920,9 @@ Not found in the calendar; each from memory, to be found in a source before it i
 ## CQ Weekly Report, Feb. 26, 1960 (Sonnet reader, merged Dec. 23, 2026)
 - Reports and studies the pages name, not read: H. Rept. 1280, 1281 and 1282; S. Rept. 1084 and 1095; Exec. Rept. 1 and 2 (86th Cong.); the New York City Bar committee's report on conflicts of interest (`cal.1960-02-22.transition-and-staff`); the University of Oregon study for Senate Foreign Relations (`cal.1960-02-11.latin-america-2`).
 - CQ, 316, has the Thai visit begin June 20, the tree June 28: settle against the Public Papers; `cal.1960-02-17.thailand-3`.
+
+## CQ Weekly Report, Mar. 4, 1960 (Sonnet reader, merged Dec. 23, 2026)
+
+- The Congressional Record pages for the civil rights debate quotations CQ gives (Feb. 15-Mar. 3; CQ, 331-332) are not given in the issue.
+- cal.1960-03-02.voting-rights: CQ's text (331) and its chart (374) differ on the Long tabling; the Record roll call would settle it.
+- cal.1960-03-04.elections-1960-primaries-7: CQ, Mar. 18, 444, also reports one Morse district delegate and four self-pledged in Cleveland, for that issue's reading.

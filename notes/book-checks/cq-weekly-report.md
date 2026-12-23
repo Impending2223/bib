@@ -101,10 +101,14 @@ issue | Drive id of the text
 1961-12-15 | `1lxfBnEovcA_3yCCEKY28tooGMozEw-ah`
 1961-12-22 | `1wf_iBP2VPwPHPglt5oMOAw0BFCO-HpEU`
 1961-12-29 | `1ZkrOlCU1Eda21eli-MM8wnssk-sZatsq`
+1962-05-04 | `1d3Hq6s2S8uX1W1ucSFSFJKbBBK0OJi2F`
+1962-10-05 | `1SzQ-TUkrkZDZrArn6LLAETmSf5LxNaYW`
+1962-10-05a | `1b6n_7PJIDR3whpEYUpHxjmamYUdzhobV`
+1962-10-26 | `1PSd-bqHA3zU_QokQDypM0NIrnIXNlbhY`
 
 ## Read
 
-Whole, by a Sonnet and three Haiku readers, their findings in `cq-weekly-report-<date>.md`: Jan. 1 to Feb. 26, 1960.
+Whole, by a Sonnet and three Haiku readers, their findings in `cq-weekly-report-<date>.md`: Jan. 1 to Mar. 4, 1960.
 
 Before that, by the run jan-1960-names: Jan. 15, p. 91; Jan. 29, p. 140. Left: every other page of both issues (contents and thumbnails seen only to find the pages; no unit taken from them). The Morton statement that begins at the foot of p. 140 runs onto p. 141 and is left with it.
 

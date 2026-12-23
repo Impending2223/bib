@@ -515,17 +515,6 @@ ops:
       - state:pa
 - add:
     entry:
-      id: cal.1960-02-23.elections-1960-primaries-3
-      when: Feb. 23
-      date: '1960-02-23'
-      thread: elections-1960-primaries
-      place: pennsylvania
-      c: Pennsylvania closes filing for the Presidential primary.
-      n: '[[w.cq-weekly-report]], Mar. 4, 1960, 344.'
-      tags:
-      - state:pa
-- add:
-    entry:
       id: cal.1960-03-04.elections-1960-primaries-6
       when: By Mar. 4
       date: '1960-03-04'
@@ -887,7 +876,7 @@ ops:
       - defense
       place: washington
       c: 'Appropriation bills introduced: Gary, H.R. 10569, for the Treasury and Post Office for fiscal 1961, and Thomas of Texas, H.J. Res. 621, a fiscal 1960 supplemental for NASA (Feb. 22); Stratton, H.R. 10702, money to build six more Polaris missile submarines (Feb. 25).'
-      n: '[[w.cq-weekly-report]], Mar. 4, 1960, 359. Names: Gary, Thomas, Stratton.'
+      n: '[[w.cq-weekly-report]], Mar. 4, 1960, 359. Names: Gary, Thomas, Stratton. Check: CQ (Feb. 26, 1960, 294) has the committee report H.R. 10569 and H.J. Res. 621 on Feb. 19, before this day of introduction.'
       tags:
       - name:gary-julian-v
       - name:thomas-albert
@@ -922,7 +911,7 @@ ops:
       id: cal.1960-02-19.welfare
       when: Feb. 19–25
       date: '1960-02-19'
-      thread: welfare
+      thread: social-security
       place: washington
       c: 'Pension and Social Security bills: Douglas, S. 3073, on a Chicago union pension trust (Feb. 19); Oliver and Moulder against railroad-retirement offsets (H.R. 10606, 10689); Chamberlain, Fino, Goodell, Harmon and Kastenmeier to lower retirement ages or raise allowed earnings (10649, 10658, 10662, 10670, 10674); Lennon and Murphy, railroad retirement at 62 (10680, 10694); King, H. Con. Res. 604 (by request), for needy aged.'
       n: '[[w.cq-weekly-report]], Mar. 4, 1960, 359. Names: Douglas, Oliver, Moulder, Chamberlain, Fino, Goodell, Harmon, Kastenmeier, Lennon, Murphy, King.'
@@ -938,6 +927,8 @@ ops:
       - name:lennon-alton-a
       - name:murphy-william-t
       - name:king-cecil-r
+      also:
+      - welfare
 - add:
     entry:
       id: cal.1960-02-23.welfare
@@ -1054,9 +1045,7 @@ ops:
       id: cal.1960-02-22.defense
       when: Feb. 22–25
       date: '1960-02-22'
-      thread: defense
-      also:
-      - welfare
+      thread: veterans
       place: washington
       c: 'Veterans'' bills: World War I pensions from Karth (Feb. 22), Siler, Roosevelt, Clark of Pennsylvania, Johnson of California and McFall; creditable farm furloughs from Morrison; state soldiers'' homes aid from Burdick and Flynn; relief on subsistence allowances from Rivers of Alaska; border-service casket flags from Withrow; homestead preference from Hagen; disability pensions from Rogers of Massachusetts and insurance premium waivers from Teague (both by request).'
       n: '[[w.cq-weekly-report]], Mar. 4, 1960, 360. Names: Karth, Siler, Roosevelt, Clark of Pennsylvania, Johnson of California, McFall, Morrison, Burdick, Flynn, Rivers, Withrow, Hagen, Rogers, Teague.'
@@ -1180,14 +1169,13 @@ ops:
 - add:
     entry:
       id: cal.1960-02-22.congress-4
-      when: Feb. 22–25
-      date: '1960-02-22'
+      when: Feb. 23–25
+      date: '1960-02-23'
       thread: congress
       place: washington
-      c: 'Conflicts of interest in the executive branch: Lindsay, H.R. 10575 (Feb. 22), and Javits with Keating and Proxmire, S. 3080 (Feb. 23). Keating, with Case of New Jersey, Fong, Javits and Scott, offers S. 3096, a General Services Administration office to inform the public about federal organization (Feb. 25).'
-      n: '[[w.cq-weekly-report]], Mar. 4, 1960, 360. Names: Lindsay, Javits, Keating, Proxmire, Case, Fong, Scott.'
+      c: 'Conflicts of interest in the executive branch: Javits with Keating and Proxmire, S. 3080 (Feb. 23). Keating, with Case of New Jersey, Fong, Javits and Scott, offers S. 3096, a General Services Administration office to inform the public about federal organization (Feb. 25).'
+      n: '[[w.cq-weekly-report]], Mar. 4, 1960, 360. See [[cal.1960-02-22.transition-and-staff-5]]. Names: Javits, Keating, Proxmire, Case, Fong, Scott.'
       tags:
-      - name:lindsay-john-v
       - name:javits-jacob-k
       - name:keating-kenneth-b
       - name:proxmire-william
@@ -1625,7 +1613,7 @@ ops:
       also:
       - crime-and-hijacking
       place: washington
-      c: Sharp tells House Un-American Activities the manual linking churches and Communism was withdrawn after the National Council of Churches' protest, over naming people and groups and "objectionable statements"; he says neither he nor Gates apologized. He has "no reason to doubt" the committee material was authentic, though he has not checked it, and will reissue the manual without names.
+      c: Sharp tells House Un-American Activities the manual linking churches and Communism was withdrawn after the National Council of Churches' protest, over naming people and groups and "objectionable statements"; he says he does not think he and Gates apologized. He has "no reason to doubt" the committee material was authentic, though he has not checked it, and will reissue the manual without names.
       n: '[[w.cq-weekly-report]], Mar. 4, 1960, 364. Names: Sharp, Gates.'
       tags:
       - name:sharp-dudley-c
@@ -2031,26 +2019,15 @@ ops:
       - name:herlong-a-sydney-jr
 - add:
     entry:
-      id: cal.1960-02-20.defense-2
-      when: Feb. 20
-      date: '1960-02-20'
-      thread: defense
-      also:
-      - court
-      place: washington
-      c: Executive Order 10865 sets a revised industrial security program.
-      n: '[[w.cq-weekly-report]], Mar. 4, 1960, 372.'
-- add:
-    entry:
       id: cal.1960-02-22.defense-2
       when: Feb. 22
       date: '1960-02-22'
       thread: defense
       place: washington
       follows:
-      - cal.1960-02-20.defense-2
-      c: Protesting the order, the Workers Defense Fund writes Eisenhower that it has "wide loopholes"; the American Jewish Congress urges him to invite public comment on it and on whether such a program is needed or workable without secret data.
-      n: '[[w.cq-weekly-report]], Mar. 4, 1960, 372. Names: Eisenhower.'
+      - cal.1960-02-20.antisubversion-3
+      c: Protesting Executive Order 10865, the Workers Defense Fund writes Eisenhower that it has "wide loopholes"; the American Jewish Congress urges him to invite public comment on it and on whether such a program is needed or workable without secret data.
+      n: '[[w.cq-weekly-report]], Mar. 4, 1960, 372. See [[cal.1960-02-20.antisubversion-3]]. Names: Eisenhower.'
       tags:
       - name:eisenhower-dwight-d
 - add:
@@ -2123,7 +2100,7 @@ ops:
       id: cal.1960-03-01.welfare
       when: Mar. 1
       date: '1960-03-01'
-      thread: welfare
+      thread: veterans
       also:
       - health
       place: washington
@@ -2268,31 +2245,9 @@ ops:
       id: cal.1960-03-15.defense-2
       when: Mar. 15
       date: '1960-03-15'
-      thread: defense
-      also:
-      - welfare
+      thread: veterans
       place: washington
       c: House Veterans' Affairs is to hold hearings on veterans legislation.
-      n: '[[w.cq-weekly-report]], Mar. 4, 1960, iii.'
-- add:
-    entry:
-      id: cal.1960-03-15.consumers-2
-      when: Mar. 15
-      date: '1960-03-15'
-      thread: consumers
-      also:
-      - economy
-      place: washington
-      c: Senate Banking's Production and Stabilization Subcommittee is to hear S. 2755, on disclosure of credit finance charges.
-      n: '[[w.cq-weekly-report]], Mar. 4, 1960, iii.'
-- add:
-    entry:
-      id: cal.1960-03-15.trade-3
-      when: Mar. 15–17
-      date: '1960-03-15'
-      thread: trade
-      place: washington
-      c: Senate Interstate and Foreign Commerce is to hold hearings on U.S. exports and world trade.
       n: '[[w.cq-weekly-report]], Mar. 4, 1960, iii.'
 - add:
     entry:
@@ -2307,32 +2262,12 @@ ops:
       n: '[[w.cq-weekly-report]], Mar. 4, 1960, iii.'
 - add:
     entry:
-      id: cal.1960-03-21.trade
-      when: Mar. 21–22
-      date: '1960-03-21'
-      thread: trade
-      place: washington
-      c: Senate Interstate and Foreign Commerce is to hold hearings on Sino-Soviet bloc trade.
-      n: '[[w.cq-weekly-report]], Mar. 4, 1960, iii.'
-- add:
-    entry:
       id: cal.1960-03-24.transportation
       when: Mar. 24
       date: '1960-03-24'
       thread: transportation
       place: washington
       c: Senate Interstate and Foreign Commerce is to hear S. 3020, on commuter service.
-      n: '[[w.cq-weekly-report]], Mar. 4, 1960, iii.'
-- add:
-    entry:
-      id: cal.1960-03-29.trade
-      when: Mar. 29–30
-      date: '1960-03-29'
-      thread: trade
-      also:
-      - european-community
-      place: washington
-      c: Senate Interstate and Foreign Commerce is to hold hearings on U.S. trade and common markets.
       n: '[[w.cq-weekly-report]], Mar. 4, 1960, iii.'
 - add:
     entry:
@@ -2345,15 +2280,6 @@ ops:
       n: '[[w.cq-weekly-report]], Mar. 4, 1960, iii.'
 - add:
     entry:
-      id: cal.1960-03-21.desegregation-schools-2
-      when: Mar. 21–22
-      date: '1960-03-21'
-      thread: desegregation-schools
-      place: gatlinburg
-      c: The Civil Rights Commission is to hold a conference on school integration problems at Gatlinburg, Tenn.
-      n: '[[w.cq-weekly-report]], Mar. 4, 1960, iii.'
-- add:
-    entry:
       id: cal.1960-03-21.american-indians
       when: Mar. 21
       date: '1960-03-21'
@@ -2362,15 +2288,6 @@ ops:
       - conservation
       place: washington
       c: The Federal Power Commission is to take up Mountain Sheep against Nez Perce.
-      n: '[[w.cq-weekly-report]], Mar. 4, 1960, iii.'
-- add:
-    entry:
-      id: cal.1960-03-10.economy
-      when: Mar. 10–11
-      date: '1960-03-10'
-      thread: economy
-      place: washington
-      c: A National Construction Industry Conference is to meet at the Chamber of Commerce in Washington.
       n: '[[w.cq-weekly-report]], Mar. 4, 1960, iii.'
 - add:
     entry:
@@ -2842,3 +2759,44 @@ ops:
     tags:
     - name:porter-albert-s
     - name:frank-m-gorman
+- cite:
+    id: cal.1960-03-15.consumers
+    item: '[[w.cq-weekly-report]], Mar. 4, 1960, iii'
+    'on': A Senate Banking subcommittee on production and stabilization is to hold a hearing on credit finance charges.
+- add-words:
+    id: cal.1960-03-15.consumers
+    after: end
+    words: The bill is S. 2755, on disclosure of credit finance charges.
+    item: '[[w.cq-weekly-report]], Mar. 4, 1960, iii'
+- cite:
+    id: cal.1960-03-15.trade-2
+    item: '[[w.cq-weekly-report]], Mar. 4, 1960, iii'
+    'on': The Senate Commerce Committee is to hold hearings on U.S. exports and world trade, Mar. 15–17.
+- cite:
+    id: cal.1960-03-21.trade-3
+    item: '[[w.cq-weekly-report]], Mar. 4, 1960, iii'
+    'on': The Senate Commerce Committee is to hold hearings on trade with the Sino-Soviet bloc.
+- cite:
+    id: cal.1960-03-29.trade-2
+    item: '[[w.cq-weekly-report]], Mar. 4, 1960, iii'
+    'on': The Senate Commerce Committee is to hold hearings on U.S. trade and the common markets.
+- cite:
+    id: cal.1960-03-21.desegregation-schools
+    item: '[[w.cq-weekly-report]], Mar. 4, 1960, iii'
+    'on': The Civil Rights Commission is to hold a conference on school integration problems at Gatlinburg, Tenn., Mar. 21–22.
+- cite:
+    id: cal.1960-03-10.jobs-and-wages
+    item: '[[w.cq-weekly-report]], Mar. 4, 1960, iii'
+    'on': A National Construction Industry Conference, of the Chamber of Commerce, is to meet in Washington, Mar. 10–11.
+- cite:
+    id: cal.1960-02-20.antisubversion-3
+    item: '[[w.cq-weekly-report]], Mar. 4, 1960, 372'
+    'on': 'Eisenhower issues Executive Order 10865, reestablishing in revised form the industrial security program the Supreme Court''s 1959 Greene ruling invalidated: informants'' names secret only for certain reasons, the accused given more rights to confront and cross-examine.'
+- cite:
+    id: cal.1960-02-23.elections-1960-primaries
+    item: '[[w.cq-weekly-report]], Mar. 4, 1960, 344'
+    'on': Pennsylvania closes filing for the primaries.
+- cite:
+    id: cal.1960-02-22.transition-and-staff-5
+    item: '[[w.cq-weekly-report]], Mar. 4, 1960, 360'
+    'on': Lindsay introduces the Bar committee's Executive Conflict of Interest Act as H.R. 10575.
