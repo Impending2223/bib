@@ -3480,3 +3480,9 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - FRUS 1961-63, XIV, 797-852 and XIII, 1059-61: the American records named for Feb. 9 to Mar. 6.
 - Robert Kennedy's own note of the Adenauer talk (Mar. 16, RFK Papers) against the German record.
 - Part III entries to propose: Knoke, Haeften, Walther (NATO), Finletter.
+
+## Documents diplomatiques français, 1962, I, docs. 91-105 (ddf-1962-1-r04, merged Dec. 23, 2026)
+
+### Foreign
+
+- The unprinted records behind the entries (the "To check:" items): the Evian files of the secrétariat d'État aux Affaires algériennes (cartons 109, 111, 112), Youlou's letters and memoranda, the Brazzaville and Abidjan dispatches, the Tunis and Rome telegrams. Entries citing docs. 91, 98, 99, 101 and 105; the French diplomatic and national archives.
