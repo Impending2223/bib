@@ -3943,3 +3943,24 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - *Ulbricht, Chruschtschow und die Mauer*, 108-116; *Chruschtschow und der Mauerbau*, 171-198 (the Warsaw Pact meeting of Aug. 3-5).
 - The NATO papers "Soviet Motives and Intentions" and "Military Build-Up", https://www.nato.int/cps/en/natohq/71065.htm.
 - Brandt, Berliner Ausgabe, 3, 334 f.; Adenauer, *Reden*, 417 (Regensburg).
+
+## De Gaulle, Discours et messages, vol. 3, 1960 (discours-3-1960, Sonnet reader, merged Dec. 23, 2026; notes/book-checks/discours-3-1960-sonnet.md)
+
+- The 1961 notes, third sequence, speak of Brazzaville, Dec. 15-19, 1960 (note 57): for the 1961 run.
+- Upper Volta has no thread; its entries of 1960 stand in `africa` (Cameroon and Madagascar now have threads).
+
+## Documents diplomatiques français 1960, tome I, nos. 236-255 (ddf-1960-1j, Sonnet reader, merged Dec. 23, 2026; notes/book-checks/ddf-1960-1j-sonnet.md)
+### Records not yet read
+- Moscow telegrams 571 and 611 (Feb. 1960), on the Chinese Ambassador and the friendship declarations, not printed (no. 250, 763 n.2).
+- Saigon telegram 461 (May 17) and dispatch 588/AS (May 24), not reproduced.
+- NATO delegation telegrams Repan 323, 324 and 334 (June 11-20), on Spaak and the Gates proposal.
+- *Kommunist* (Moscow), May 23, 1960; *Politika*, May 21; *Le Monde*, May 12 and June 3.
+- Spaak, *Combats inachevés*, vol. 2 (1969), 193.
+
+## De Gaulle, *Lettres, notes et carnets*, t. 13, May 1960 to Nov. 1970 (lnc-13, Sonnet reader, merged Dec. 23, 2026; notes/book-checks/lnc-13-sonnet.md)
+### Records not yet read
+- A printed copy of t. 13, for "Mme Marchai", perhaps a misprint of the e-book (cal.1969-05-29.france-4).
+- The 1968 Who's Who, for which de Leusse sat in the Prime Minister's cabinet (cal.1968-04-10.canada, cal.1968-09-11.canada).
+### Dates and facts to settle
+- Le Brun: the editor's note has him leave the Economic and Social Council in January 1966, but the letter of May 29, 1969, heads him a member; a list of the Council's members (cal.1966-01.france).
+- The day the *Mémorial des compagnons de la Libération* appeared; the book (cal.1961-06-18.france).
