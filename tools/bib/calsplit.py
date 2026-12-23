@@ -418,11 +418,16 @@ def years(lst):
     return out
 
 
-def by_rule(lst, a):
+def naming(lst):
+    """What by_rule reads of the parts: their pages' names, and the page of each month (years)."""
+    return {p["page"] for p in parts(lst)} - {lst.key}, years(lst)
+
+
+def by_rule(lst, a, known=None):
     """The page an anchor names by its form: a part's page in it (cal1961.thread.cuba, th-cal1961, ind-cal1961-cpi), else
     its year (cal.1961-04-15.cuba, d1961-04-15, 196104, 196601b, ix-1962-05-month; y1962, the year's first month's
-    page); None where the form says nothing."""
-    pages = {p["page"] for p in parts(lst)} - {lst.key}
+    page); None where the form says nothing. known: naming(lst), where the caller asks of many."""
+    pages, ys = known or naming(lst)
     t = re.split(r"([.-])", a)
     for i in range(0, len(t), 2):        # a page's name whole, a month's with its hyphen (cal1964-01.thread.cuba)
         for k in (3, 1):
@@ -430,9 +435,8 @@ def by_rule(lst, a):
                 return "".join(t[i:i + k])
     m = YEAR.match(a)
     if m:
-        return years(lst).get(f"{m.group(1)}-{m.group(2)}")
+        return ys.get(f"{m.group(1)}-{m.group(2)}")
     m = YH.match(a)
-    ys = years(lst)
     return ys[min(k for k in ys if k[:4] == m.group(1))] if m and any(k[:4] == m.group(1) for k in ys) else None
 
 
@@ -446,11 +450,12 @@ def forward(lst):
     olds = (lst.data or {}).get("legacy_parts") or []
     out = {}
     have = {}
+    known, ids = naming(lst), _old_ids(lst)
     for a, h in REAL.items():
         have.setdefault(files[h], set()).add(a)
-        if by_rule(lst, a) == files[h]:
+        if by_rule(lst, a, known) == files[h]:
             continue
-        if YEAR.match(a) or YH.match(a) or a.startswith("tb-") or a in _old_ids(lst):
+        if YEAR.match(a) or YH.match(a) or a.startswith("tb-") or a in ids:
             out[a] = files[h]
     lo0, hi0 = bounds(lst)
     for i, o in enumerate(olds):

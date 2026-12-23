@@ -485,11 +485,12 @@ def validate(path):
     return out
 
 
-def build(series, only=None):
+def build(series, only=None, cal=None):
     """Write build/ebooks/documents-<YYYY-MM>.epub for every month (or `only`, a list of months); return
-    [(path, month, counts)]. Months without the FRUS text extract are skipped, and said so."""
+    [(path, month, counts)]. Months without the FRUS text extract are skipped, and said so. cal: calendar_days, where the
+    caller has it."""
     os.makedirs(OUT, exist_ok=True)
-    cal = calendar_days(series)
+    cal = calendar_days(series) if cal is None else cal
     built = datetime.datetime.now(datetime.timezone.utc).date()
     out = []
     for month, docs in months().items():

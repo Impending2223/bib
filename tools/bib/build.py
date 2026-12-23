@@ -6,6 +6,8 @@
 
 Nothing in build/ is edited by hand; it is regenerated from lists/.
 """
+import contextlib
+import functools
 import glob
 import html
 import itertools
@@ -304,16 +306,45 @@ def entry_html(series, lst, sec, e, text_html, extra_attrs="", extra_spans="", r
     return h.replace(_ATTRS, extra_attrs, 1).replace(_SPANS, extra_spans, 1).replace(_RUB, rubric or "", 1)
 
 
+@contextlib.contextmanager
+def uncounted():
+    """Entries made ahead of the pages, not counted as shown: the page that shows one counts it (entry_html)."""
+    stats, merged, used = dict(vispage.STATS), len(vispage.MERGED), vispage.PAGE["used"]
+    vispage.PAGE["used"] = set()
+    try:
+        yield
+    finally:
+        vispage.STATS.update(stats)
+        del vispage.MERGED[merged:]
+        vispage.PAGE["used"] = used
+
+
+def ready(series, linker):
+    """What every page of entries reads of the whole calendar, made once before the workers start (par.py): each
+    entry's characters and keys (firsts.py), its places, its claims. The calendar, or None."""
+    from . import firsts, placepages
+    firsts.warm(series)
+    pages.settle()
+    lst = next((x for x in series.lists.values() if x.kind == "calendar"), None)
+    if lst is not None:
+        for kind in firsts.KINDS:
+            firsts.table(series, kind)
+        placepages.gather(series)
+        vispage.claims(series, {"id": None})
+        first = next(((s, e) for s, e in lst.entries() if "when" in e), None)
+        if first:
+            with uncounted():
+                entry_html(series, lst, *first, list_text_html(series, lst.key, linker), rubric="")
+    return lst
+
+
 def warm(series, linker):
     """ONCE filled, over the processors (par.py), with what the calendar's, the threads', the places' and the Names pages
     will show: every calendar entry in each form it takes on them. An entry missed here is made when a page asks."""
     from . import cjk, firsts, lives, placepages, threads
-    firsts.warm(series)
-    lst = next((x for x in series.lists.values() if x.kind == "calendar"), None)
+    lst = ready(series, linker)
     if lst is None:
         return
-    placepages.gather(series)
-    vispage.claims(series, {"id": None})
     want = {}                            # entry id -> (its section, the entry, {signature: the tables' answers})
     for sec, e in lst.entries():
         if "when" in e:
@@ -337,11 +368,10 @@ def warm(series, linker):
                 entry_html(series, lst, sec, e, text_html, rubric="", home="x", site=lives.SITE)
         return e["id"], ONCE.pop(e["id"])[1], readmarks.HASH[e["id"]]
     rows = list(want.values())
-    for row in rows[:1]:
-        make(row)                        # what they all read, made before the workers start
-    for (_, e, _), (eid, got, rv) in zip(rows, par.each(make, rows, 200)):
-        ONCE[eid] = (e, got)
-        readmarks.HASH[eid] = rv
+    with uncounted():
+        for (_, e, _), (eid, got, rv) in zip(rows, par.each(make, rows, 200)):
+            ONCE[eid] = (e, got)
+            readmarks.HASH[eid] = rv
 
 
 def apart(fn):
@@ -1669,13 +1699,17 @@ def uncarry(c):
 
 
 def run(series, which=None, state=None):
-    """_run, the entries made in it (ONCE) let go at its end."""
+    """_run, with what it makes once and keeps to its end: each entry (ONCE), and each work's short and full form."""
     global ONCE
+    from . import markup
+    held = markup.WORKS, markup.WORKS_FULL
     ONCE = {}
+    markup.WORKS, markup.WORKS_FULL = [f and functools.lru_cache(None)(f) for f in held]
     try:
         return _run(series, which, state)
     finally:
         ONCE = None
+        markup.WORKS, markup.WORKS_FULL = held
 
 
 def _run(series, which=None, state=None):
@@ -1833,6 +1867,8 @@ def _run(series, which=None, state=None):
         warm(series, lk())               # not a stage: a resumed run makes them again
         if STAGE:
             STAGE("entries", time.time() - t0)
+    elif cal is not None and which in (cal.key, "names", "lives", "places", "threads"):
+        ready(series, lk())
     for k in keys:
         stage(k, lambda: one_list(k))
         st.drop(f"{k}:")                     # the parts held: the calendar is written
@@ -1938,14 +1974,20 @@ def _run(series, which=None, state=None):
     def ebooks_files():                  # the documents, an EPUB a month (tools/bib/ebooks.py)
         nonlocal written
         from . import ebooks
-        written += [p for p, _, _ in ebooks.build(series)]
         from . import calbook                # the whole calendar, one EPUB, from the pages just built (calbook.py)
-        if os.path.exists(os.path.join(OUT, "cal1960H1.html")):
+        days = ebooks.calendar_days(series)
+
+        def one(month):                  # a month's book; the whole calendar's (None), the longest, first
+            if month:
+                return [p for p, _, _ in ebooks.build(series, only=[month], cal=days)]
             p, _, _ = calbook.build(series=series)
             errs = ebooks.validate(p)
             if errs:
                 print(f"calbook: {len(errs)} problems in {p}:", *errs[:10], sep="\n  ")
-            written.append(p)
+            return [p]
+        whole = [None] if os.path.exists(os.path.join(OUT, "cal1960H1.html")) else []
+        for paths in par.each(one, whole + list(ebooks.months())):
+            written += paths
 
     def feeds_files():                   # the recordings' feeds and the page of both (tools/bib/feeds.py)
         nonlocal written
