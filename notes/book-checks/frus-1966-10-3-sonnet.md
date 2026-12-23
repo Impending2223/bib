@@ -20,10 +20,13 @@ Made by going through each document and its footnotes against the entries writte
 - X, doc. 141 n.3 (the Gaither Panel, 1957); XII, doc. 306 (Congress ends the mission to the Papal States a century before; Pope John's accession, 1958); XVIII, doc. 327 (the Arabs' raiding given up in the 1950s): outside the span (C3).
 - XXI, doc. 78 n.2 (NIE 30-1-66, Sept. 8), IV, doc. 265 n.2 (SNIE 13-66, Aug. 4), X, doc. 141 n.2 (Owen's memorandum, doc. 140): told from their own documents, cited in the readings of those documents' lists (SNIE 13-66 is cited in the calendar at IV, doc. 201).
 
+## Merger (Dec. 23, 2026)
+
+Notes' matter moved into the lines and long ones split (C7, C9, C20). Told on entries of list 1966-09-4 instead of new ones: the joint memorandum of XXVII, doc. 329 (words, name, thread and Check on `cal.1966-10-13.thailand`) and Johnson's June 1964 letter (cite on `cal.1964-06.thailand`). Owen's memorandum dated from `cal.1966-09-27.defense-abm` (list 1966-09-6).
+
 ## Leads
 
 ### Sources not reached
-- `cal.1966-10-11.defense-abm`: Owen's memorandum to Rostow (FRUS 1964-68, X, doc. 140; list 1966-09-6).
 - `cal.1966-10-11.israel`: the UNTSO complaints on the Oct. 7 and 8 incidents (the two Mixed Armistice Commissions) and S/7536.
 - `cal.1966-10-13.laos-5`: the Johnson and Souvanna statements to the press, Oct. 13 (*American Foreign Policy: Current Documents, 1966*, 718-720; Public Papers).
 

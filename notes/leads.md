@@ -3558,3 +3558,22 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - The text of Zhou's four points (*American Foreign Policy: Current Documents, 1966*, 666; XXX, doc. 153 n.2): `cal.1966-04-10.china-leadership-4`.
 - *Renmin ribao*, Mar. 29 and Apr. 6, 1966, as State quotes them (XXX, doc. 153): `cal.1966-03-29.china`, `cal.1966-04-06.china`.
 - The Thompson–Dobrynin memoranda on the other subjects (S/AL Files, Lot 67 D 2; XIV, doc. 160 n.1): `cal.1966-05-19.soviet-union`.
+
+## FRUS reading list 1966-05-5 (frus-1966-05-5, merged Dec. 23, 2026)
+
+### Sources not reached
+
+- Feldman's reports of April 1964 (FRUS 1964–68, XVIII, docs. 36 and 37): `cal.1964-04.israel`.
+- Tehran telegram 1594, May 25, the detailed annual review (XXII, doc. 145 n.3): `cal.1966-05-24.middle-east-iran-arms`.
+- Barbour's memorandum, airgram A-1000, May 27 (XVIII, doc. 293 n.3): `cal.1966-05-24.israel`.
+- Gronouski's record, airgram A-877, May 30, and telegram 2071, May 26 (XXX, doc. 155 nn.2–3): `cal.1966-05-25.china-foreign`.
+- Foster's Geneva cable, Disto 2210, "not found" (XI, doc. 131 n.2): `cal.1966-05-25.testing-npt`.
+- Telegram 6902 to London, "not found" (XXXIV, doc. 46 n.2): `cal.1966-05-24.space-2`.
+- Johnson's calls of Feb. 25 and Mar. 2 (IX, doc. 49 n.2; tapes 6502.07 and 6603.01; "6502.07" for a 1966 call looks a 1965 number): `cal.1966-02-25.foreign-aid`.
+- Bowles's cable on India and the bomb (XXXIII, doc. 170): `cal.1966-05-25.transition-and-staff-nsc`.
+- The Johnson Daily Diary, May 27 (XXXIII, doc. 171): `cal.1966-05-27.transition-and-staff-nsc`.
+
+### Names and identifications
+
+- "Lora" (PR), "Dean" and "Harding" (Warsaw), "Tasmin": who.
+- XXXI, doc. 481 prints the hour as "20 p.m."; none set: `cal.1966-05-27.latin-america-peru`.

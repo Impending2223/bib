@@ -75,3 +75,7 @@ The patch was rewritten before any merge: of 56 adds, one stands (cal.1966-03-18
 - Taken out on the Sonnet line's recall alone (no other entry heads them): the April 1964 missile talks, the Oct. 22 and Nov. 1965 Pakistan alternatives, the Apr. 22 Baltimore speech, the Apr. 7 attack on fishing boats, the Jan. 31 request, the Saudi stages of Dec. 1965 to May 7, 1966 and the June 20 visit, the Chen Yi pressure and the Hanoi mission.
 - Rostow's covering memorandum of May 26 (XXXII, doc. 177 n.1): a covering paper (C10), cited in the May 25 entry.
 - The readers' differences kept as Checks: the given name of Wang at Warsaw, the places of the Eshkol and Shah talks.
+
+### At the merge (merger, Dec. 23, 2026)
+
+The adds taken out on a recall alone went back as entries of their own days (the session: acts a document only recalls have their own entries unless the tree has them), with the State cable of May 25, the All India Congress Committee at Bombay, the word to Cuba of the week of May 16, Green's cable of May 23, the Army and Policy Planning reports and the NSAM 349 progress reports. Long lines were split into parts. The May 27 Rusk-Lucet meeting: cal.1966-05-27.europe-and-the-alliance (frus-1966-05-3) folded into cal.1966-05-27.france.

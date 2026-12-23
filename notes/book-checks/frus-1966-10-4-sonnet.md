@@ -16,7 +16,16 @@ Near matches compared in full: only one was the same event, the Water for Peace 
 
 ## People rows added
 
-mortimer-d-goldstein, grinstein, hagan, morrice-james, richard-cohen, shirley-fisk, abdirazak-hagi-hussen, ahmed-yusuf-dualeh, ahmed-mohamed-adan, abdurahman-abby-farah, ismail-kahin, gell-mann, farr, jordan, austin, zimmerman, john-b-oakes (sources/people.yaml).
+mortimer-d-goldstein, grinstein, hagan, morrice-james, richard-cohen, shirley-fisk, ahmed-yusuf-dualeh, ahmed-mohamed-adan, abdurahman-abby-farah, ismail-kahin, gell-mann, farr, jordan, austin, zimmerman, john-b-oakes (sources/people.yaml).
+
+## Merger's changes to the patch (before the merge)
+
+- The war in the Yemen: the Najran bombing and the protests (Oct. 14, 15, 17) filed under middle-east-yemen (ids renamed).
+- The letter of June 22, 1964 is words on cal.1964-06.thailand (09-4), not an entry of its own.
+- Thai military aid of $81 million in 1962: already entered in cal.1966-10-14.thailand-2 and cal.1966-10-13.thailand-6 (10-3).
+- cal.1965-01-11.foreign-aid rewritten from the Public Papers item (1965 Pub. Papers 22), which settles the footnote's "1966"; Sept. 3 and Nov. 8, 1966 cite their Public Papers items.
+- cal.1966-10-14.europe-and-the-alliance (10-3) follows cal.1966-10-14.soviet-union, the Johnson-Brown meeting.
+- Held keys: davies-rodger-p, wriggins-w-howard, abdirazak-hagi-hussein (spelled Hussein in the lines; the document has Hussen), wolf-joseph-j.
 
 ## Passed over
 
@@ -31,7 +40,7 @@ Made by setting each document and its footnotes beside the lines.
 | XXII 177 | Oct. 1966 | the memoranda of conversation being pouched | covering papers |
 | XXXI 41 | Oct. 15, 1966 | a copy of Rostow's memorandum sent to Moyers | covering papers |
 
-Earlier units the documents recall, each told where it stands: Johnson's 1961 visit to Thailand (cal.1961-05-14.vietnam-johnson-asia), the 1963 Somali-Soviet arms agreement (cal.1963-12-23.soviet-union-leadership-3; Hussen's claim in cal.1966-10-17.somalia), the Johns Hopkins speech (cal.1965 entries), the bombing pause.
+Earlier units the documents recall, each told where it stands: Johnson's 1961 visit to Thailand (cal.1961-05-14.vietnam-johnson-asia), the 1963 Somali-Soviet arms agreement (cal.1963-12-23.soviet-union-leadership-3; Hussein's claim in cal.1966-10-17.somalia), the Johns Hopkins speech (cal.1965 entries), the bombing pause.
 
 ## Leads
 
