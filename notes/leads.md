@@ -3567,3 +3567,16 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - The Kurdish insurrection in Iraq (the chronology, 411; `cal.1961-06.iraq`): only the month; a day and a fuller record.
 - `cal.1961-04-26.africa-algeria-morocco-3`: Zeller's day of surrender (the introduction, 14, has him with Challe; the chronology, 410, names Challe alone).
 - `cal.1961-09-29.tunisia`: Paris (the volume, 12) or Bizerte (FRUS 1961-63, XXI, doc. 179 n.2) as the place of signature.
+
+## Akten zur Auswärtigen Politik der Bundesrepublik Deutschland 1961, nos. 147-162 (order 1; aapd-1961-5, Sonnet, merged Dec. 23, 2026)
+
+### Not held
+- The PA/AA files (B 130, B 150, VS-Bd., B 32 and others) and the Stiftung Bundeskanzler-Adenauer-Haus Bestand III/50 and III/59 named by the notes: each is a "To check:" on its entry and a witness row.
+- DBPO III/VI, doc. 222 (Thompson's briefing, May 25); *Dokumente zur Europäischen Sicherheitspolitik*, ch. 10, doc. 16 (Kissinger and de Rose).
+- Adenauer, *Briefe 1959-1961*, 278-79, 282 (nos. 156, 162), a work not in the series.
+
+### To settle
+- Which Alsop wrote "The Two-Headed Monster" (Feb. 15, 1961; no. 162, 727 n.28).
+- Michajlow of the Soviet embassy in East Berlin: no first name in the volume's index, so no row in `sources/people.yaml` and no name tag (`cal.1961-06-05.berlin-and-vienna-3`).
+- Kroll calls Thompson's talk with Khrushchev "yesterday" on May 25; the note dates it May 23 (no. 161, 718 n.2).
+- The Novosibirsk talk is Mar. 9 by the notes, Mar. 10 by Grewe (no. 162, 727).
