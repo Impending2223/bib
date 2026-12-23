@@ -14,3 +14,7 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1963-06-21 | *Greensboro Daily News* | editorial, "Civil Rights in an Old Hat" | the program a disappointing mixture of severity and sweep | *Civil Rights: The President's Program, 1963*, 257-58 (reprinted); run s1731-2
 1963-06-25 | *Evening Star* (Washington) | editorial, "Racial Imbalance in the Schools" | New York's 50 percent ratio an absurd numbers game | *Civil Rights: The President's Program, 1963*, 256-57 (reprinted); run s1731-2
 1963-07-24 | *Evening Bulletin* (Philadelphia) | article, Laurence H. Eldredge, "The 'Right to Be Nasty'" | against a national law to serve all comers; the commerce basis intellectual dishonesty | *Civil Rights: The President's Program, 1963*, 233-35 (reprinted); run s1731-2
+1964-03-04 | *Izvestia* | article, Tabeyev, "Agro-industrial complex" | a new organization of farming for intensive production | [[w.khrushchev-1964-stenogrammy]], 455 n.73
+1964-05-26 | *Pravda* | article, Pustovoit on the sunflower | best seed and rotation would raise yields by a fifth | [[w.khrushchev-1964-stenogrammy]], 449 n.4
+1964-06-27 | *Sel'skaya zhizn'* | article, Davtyan, hydroponics in open ground | an experiment with vegetables | [[w.khrushchev-1964-stenogrammy]], 450 n.16
+1964-09-05 | *Pravda* | decree printed | egg and poultry-meat production on an industrial basis | [[w.khrushchev-1964-stenogrammy]], 454 n.63

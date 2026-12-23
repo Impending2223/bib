@@ -2740,3 +2740,15 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - "Ambassador Roosevelt" in FRUS 1964–68, IX, doc. 116: tagged James Roosevelt with a Check; cal.1965-12-08.united-nations.
 - Who Korea's Defense Minister and Deputy Premier were, Jan. 1966 (FRUS 1964–68, XXIX, pt. 1, docs. 69, 71), and which Bernstein (AID, Seoul): cal.1966-01-04.japan-and-korea-korean-troops, cal.1966-01-05.japan-and-korea-korean-troops-2.
 - Which Jiménez was named Dominican Defense Minister (FRUS 1964–68, XXXII, docs. 154, 156): cal.1966-01-05.latin-america-dominican-republic-2, cal.1966-01-06.latin-america-dominican-republic-3.
+## Khrushchev 1964 stenograms (stenog-1964-1, merged Dec. 23, 2026)
+- cal.1964-05-26.soviet-union-agriculture, cal.1964-06-27.soviet-union-agriculture: Pustovoit in *Pravda* and Davtyan in *Sel'skaya zhizn'*, cited by [[w.khrushchev-1964-stenogrammy]], 449 n.4, 450 n.16; not read.
+- cal.1964-08-13.soviet-union-agriculture: the *Sunday Times* account of Thomson's talk (*Pravda*, Aug. 17), 454 n.56; the other *Pravda* reports of the Aug. 4–18 tour (454–55 nn.46, 59–74); not read.
+- cal.1964-07-05: Sidak's appendix (no. 18), not found in RGANI (450 n.18).
+- cal.1964-09-15.japan: the record of the talk of Sept. 15.
+- cal.1964-10-13.soviet-union-2: whether the packet 223 variant is the text Fursenko quotes (register no. 8476).
+- cal.1964-08-19, the Presidium's resolution on border principles: RGANI, f. 3, op. 18, d. 273, l. 1.
+### Units not yet compared
+- [[w.khrushchev-1964-stenogrammy]], 119–20 (the Sept. 18 sitting): none of the run's readers read them; check what the calendar tells of them.
+- cal.1964-07-05, the 92-centner wheat of 1962–63 and Lyuba Li's 2,000 centners (78): neither variety nor crop named.
+- Khrushchev at the Tyuratam range, late Sept. 1964 (175, n.45): told in cal.1964-10-03 by his own word; an entry of its own once dated from another source.
+- Editors' notes: Hammer and Ford or Lenin in the 1920s (n.127) and Przhevalsky's travels (n.80) are outside the span.
