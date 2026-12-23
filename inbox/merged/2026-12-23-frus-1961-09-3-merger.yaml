@@ -1,0 +1,123 @@
+patch: frus-1961-09-3-merger
+by: 'merger of frus-1961-09-3, Dec. 23, 2026: facts of the Haiku reader joined to the lines kept; pinpoints and collisions settled (FRUS 1961-63)'
+ops:
+- add-words:
+    id: cal.1961-09-07.testing-3
+    words: The U.S. Intelligence Board approves the estimate. The technical needs take in tests of high and low yields, economy of fissionable material and yield-to-weight ratio, perhaps new areas; in July or August the United States appeared not to have decided to resume, leaving Moscow to move first; the test sites long prepared.
+    text: '[FRUS 1961–63, VII, doc. 69](https://history.state.gov/historicaldocuments/frus1961-63v07/d69) (the brief, dated Sept. 8)'
+- add-words:
+    id: cal.1961-09-07.testing-4
+    words: The Chinese almost certainly pressed the Soviets not to conclude a test ban.
+    text: '[FRUS 1961–63, VII, doc. 69](https://history.state.gov/historicaldocuments/frus1961-63v07/d69) (the brief)'
+- edit:
+    id: cal.1961-09-08.cuba
+    base: e59c9510
+    set:
+      c: 'Ball''s office, on the Cuban Revolutionary Council, with Woodward, Bissell, Goodwin, Wollam, Hurwitch and Vallen. Agreed to recommend approval of all Woodward''s recommendations on exile groups, one changed: aid to be coordinated with Miró Cardona, who alone answers for its secrecy; one added, CIA contact with him raised to a higher level to keep him happy. A budget of $75,000 a month, better annual; CIA to approve and fund special operations apart; disbanding the Council would be a loss. Ball initials his approval of each of the recommendations.'
+      n: '[FRUS 1961–63, X–XII, microfiche supp., doc. 273](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d273) (the meeting; "in order to keep him happy and to utilize him to the greatest extent possible"; one CIA participant''s name not declassified); [FRUS 1961–63, X, doc. 259](https://history.state.gov/historicaldocuments/frus1961-63v10/d259) (n.1: Ball''s initials). Made public: FRUS 1961–63, X (1997). Names: Ball, Woodward, Bissell, Goodwin, Wollam, Hurwitch, Vallen, Miró Cardona. Check: whether Ball initialed at the meeting.'
+    kind: expand
+- edit:
+    id: cal.1961-09-08.cuba-8
+    base: 90259b76
+    set:
+      part_of: cal.1961-09-08.cuba
+- edit:
+    id: cal.1961-09-09.cuba
+    base: 4d1c3e78
+    set:
+      follows:
+      - cal.1961-09-08.cuba
+- edit:
+    id: cal.1961-09-09.cuba-2
+    base: f18e03ea
+    set:
+      c: 'The White House, 11:30 a.m. Goodwin, with Woodward, Wollam and Hurwitch, reads Miró Cardona, Aragón putting it into Spanish, the terms: the Council the central point and Miró trusted; about $1 million a year for administration, fully accounted for; projects apart, most propaganda and all clandestine work inside Cuba among them; all exile groups not Batista''s or Communist to enter; underground work through the Council where groups accept, else direct, Miró informed; secrecy; a CIA man with him; State''s Latin American bureau, the White House when urgent.'
+      n: '[FRUS 1961–63, X, doc. 260](https://history.state.gov/historicaldocuments/frus1961-63v10/d260) (para. 2; the terms from [FRUS 1961–63, X, doc. 261](https://history.state.gov/historicaldocuments/frus1961-63v10/d261)). Made public: FRUS 1961–63, X (1997). Names: Goodwin, Woodward, Wollam, Hurwitch, Miró Cardona, Aragón.'
+      tags:
+      - name:goodwin-richard-n
+      - name:miro-cardona-jose
+      - name:ernesto-de-aragon
+      - name:woodward-robert-f
+      - name:wollam-park-f
+      - name:hurwitch-robert-a
+    kind: expand
+- edit:
+    id: cal.1961-09-08.testing-2
+    base: 85dab0ff
+    set:
+      c: 'Taylor on the stockpile: the panel and CIA hold that yield, weight, efficiency and material composition can be estimated, the Joint Chiefs that this is very uncertain, perhaps without recent covert information Lemnitzer agrees to review. No detailed knowledge of the numbers of weapon types. All agree the United States needs to resume testing within a reasonable time.'
+    kind: expand
+- edit:
+    id: cal.1961-09-09.berlin-and-vienna-6
+    base: ea29765f
+    set:
+      c: 'Thompson, 6 p.m.: not be led by events; no accord on Berlin without settling refugees; never formally hand control to the East Germans, but eventually accept de facto that East Germany will stop them; debate self-determination at the UN, not Berlin; the threat to fold West Berlin into West Germany useful, the act not. The German Ambassador expects Soviets to demand legal separation, Adenauer to end Bundestag meetings there de facto, though he could not formally do so.'
+    kind: expand
+- edit:
+    id: cal.1961-09-08.laos
+    base: 353ab813
+    set:
+      c: 'Battle''s weekly Geneva summary: despite French and British misgivings, Souvanna asked to meet Harriman and Brown in Paris or Phnom Penh, no reply yet; Addis also seeks him at Phnom Penh, and will go to Xieng Khouang if need be; U. Alexis Johnson consulting SEATO on extending Plan 5 to clear the south if peace fails. ICC drafts mostly debated, a week more; no united government likely, a recess preferred to breakdown; optimism falls with Soviet moves on Berlin and testing and the dry season coming.'
+    kind: expand
+- edit:
+    id: cal.1961-09-08.congo-2
+    base: bb9320f6
+    set:
+      c: Linner has hard evidence the Congolese army will invade Katanga from the north within a week or ten days, perhaps with Stanleyville troops, a lift to the Gizengists. Embassy and attachés see no preparation, but hear Bobozo, commandant at Thysville, urge invasion and Mobutu hint at orders to plan. For UN action an Indian battalion is to move to Elisabethville, radio seizure included, given the government's position and Hammarskjöld's approval.
+    kind: expand
+- check:
+    id: cal.1961-09-08.congo-2
+    text: 'Check: the battalion''s destination; the telegram prints "Stanleyville [Elisabethville]".'
+- edit:
+    id: cal.1961-09-13.africa-algeria-morocco
+    base: a175be46
+    set:
+      c: Walmsley puts the points to Krim, the Provisional Government's Interior Minister, and Dahlab, its Foreign Minister, in Tunis; in Washington, officers make the parallel approach to Chanderli.
+    kind: expand
+- edit:
+    id: cal.1961-08-07.trade
+    base: ec14493b
+    set:
+      c: Dillon, heading the U.S. delegation, intimates at the special meeting of the Inter-American Economic and Social Council at Punta del Este that the United States might be willing to join the International Tin Agreement.
+    kind: expand
+- edit:
+    id: cal.1961-10-16.japan
+    base: 236c6be1
+    set:
+      c: An exchange of notes puts into effect the arrangement on Japanese cotton-textile exports to the United States, with its two side agreements.
+      n: '[FRUS 1961–63, XXII, doc. 343](https://history.state.gov/historicaldocuments/frus1961-63v22/d343) (n.4). To check: T.I.A.S. 4908 (cited by FRUS 1961–63, XXII, doc. 343 n.4).'
+    kind: expand
+- edit:
+    id: cal.1962-01-01.japan
+    base: f05f12c8
+    set:
+      n: '[FRUS 1961–63, XXII, doc. 343](https://history.state.gov/historicaldocuments/frus1961-63v22/d343) (n.4).'
+- edit:
+    id: cal.1961-09-11.africa-algeria-morocco
+    base: 59d2f67a
+    set:
+      n: '[FRUS 1961–63, XXI, doc. 48](https://history.state.gov/historicaldocuments/frus1961-63v21/d48) (n.3). Made public: FRUS 1961–63, XXI (1995). Names: Gavin, Couve de Murville.'
+- edit:
+    id: cal.1961-09-08.berlin-and-vienna-10
+    base: 3c545238
+    set:
+      c: 'NSAM 92, Kennedy to Rusk and McNamara after the Sept. 7 talk: what six more divisions in Europe would do, whether they would persuade Khrushchev or do the opposite, and what else would carry conviction; what 30 NATO divisions could defend, probe and sustain; why call four divisions to send one, and use the rest how, made Army divisions how fast; how much is due without Berlin; air and supply; a Soviet matching build-up; and the gold cost, asked also of the Treasury Secretary.'
+    kind: expand
+- check:
+    id: cal.1961-09-08.berlin-and-vienna-10
+    text: 'Check: whether Lemnitzer''s answers of Sept. 11, to eight questions ([[cal.1961-09-11.berlin-and-vienna]]), answer this memorandum.'
+- to-check:
+    id: cal.1961-09-08.berlin-and-vienna-11
+    add: telegram 299 from Berlin, Sept. 8 (cited by [FRUS 1961–63, XIV, doc. 145](https://history.state.gov/historicaldocuments/frus1961-63v14/d145) n.2)
+- to-check:
+    id: cal.1961-09-08.latin-america
+    add: despatch 140, Aug. 22, and telegram 1499, Apr. 27, from Rio de Janeiro (cited by [FRUS 1961–63, XII, doc. 214](https://history.state.gov/historicaldocuments/frus1961-63v12/d214) n.3)
+- to-check:
+    id: cal.1961-09-08.africa-rhodesia
+    add: telegram 1007 from London, Sept. 8 (cited by [FRUS 1961–63, XXI, doc. 323](https://history.state.gov/historicaldocuments/frus1961-63v21/d323))
+- to-check:
+    id: cal.1961-09-02.laos-2
+    add: telegram 956 from London, Sept. 5 (cited by [FRUS 1961–63, XXIV, doc. 177](https://history.state.gov/historicaldocuments/frus1961-63v24/d177) n.2)
+- to-check:
+    id: cal.1961-10-16.japan
+    add: despatch 338 from Tokyo, Oct. 17, enclosing the codicils (cited by [FRUS 1961–63, XXII, doc. 343](https://history.state.gov/historicaldocuments/frus1961-63v22/d343) n.4)

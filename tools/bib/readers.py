@@ -1,7 +1,8 @@
-"""STYLE: the two readers of one source (rules/running.md, S11; the model trials' `tools/workflow/modeltrial.py`
+"""STYLE: the readers of one source, two or, with --one, one (rules/running.md, S11; the model trials' `tools/workflow/modeltrial.py`
 `setup`, `msetup` and `reid` made a command, S10; work/proposals/queue-rules-2026-12-18.md, section 4).
 
     ./bib readers setup SOURCE [--commit C] [--dir D]   two worktrees of one commit, D/SOURCE-sonnet and D/SOURCE-haiku
+    ./bib readers setup SOURCE --one ...                one worktree, D/SOURCE-sonnet: one Sonnet reader, who rereads
     ./bib readers merge SOURCE [--dir D] [--dry-run]    both readers' work into this tree, the second's ids renamed
     ./bib readers drop SOURCE [--dir D] [--force]       remove the worktrees (after the merge)
 
@@ -12,11 +13,11 @@
    checks, reports), its new ledger rows, and its new rows in the people register. A tracked file a reader changed
    otherwise is listed and left. A path both readers made, with different text, stops the merge before anything is
    written.
-3. The second reader's new ids that the tree, the ledger or the first reader's patch already holds are renamed to the
-   next suffix that none of them holds (`-2`, `-3`; a suffix the tree holds is skipped too, Dec. 19, 2026), in every
+3. A reader's new ids that the tree or its ledger already holds (another list merged since the trees were cut), and the
+   second reader's that the first reader's patch holds, are renamed to the next suffix that none of them holds (`-2`, `-3`; a suffix the tree holds is skipped too, Dec. 19, 2026), in every
    file of its own that it made and in its ledger rows. A ledger row belongs to
    a patch by the patch's name as the row carries it: the file name without its date (`frus-1961-09-2-b`); the dated
-   name and the file name are taken too. The first reader's ids are never renamed.
+   name and the file name are taken too.
 4. The people register is joined by script: the rows of the tree as it stands, then each reader's new rows in turn. A
    key a reader and the tree both hold is kept once, the first's row (a different row is reported); a key a reader
    changed is changed only where the tree still holds the old row.
@@ -65,22 +66,23 @@ def load_meta(d, source):
         return json.load(f)
 
 
-def setup(root, d, source, commit="HEAD"):
-    """Two detached worktrees of one commit. Returns the paths, Sonnet's first."""
+def setup(root, d, source, commit="HEAD", one=False):
+    """Two detached worktrees of one commit, or Sonnet's alone. Returns the paths, Sonnet's first."""
     if not SLUG.match(source):
         sys.exit("SOURCE: lower-case letters, digits, dots and hyphens (it names the trees)")
     if os.path.exists(meta_path(d, source)):
         sys.exit("already set up: %s" % meta_path(d, source))
     sha = git("rev-parse", "--verify", commit + "^{commit}", cwd=root).strip()
     os.makedirs(d, exist_ok=True)
-    trees = [tree_of(d, source, w) for w in ORDER]
+    order = ORDER[:1] if one else ORDER
+    trees = [tree_of(d, source, w) for w in order]
     for t in trees:
         if os.path.exists(t):
             sys.exit("already there: %s" % t)
     for t in trees:
         git("worktree", "add", "--detach", t, sha, cwd=root)
     with open(meta_path(d, source), "w") as f:
-        json.dump({"source": source, "commit": sha, "trees": dict(zip(ORDER, trees)), "merged": False}, f, indent=1)
+        json.dump({"source": source, "commit": sha, "trees": dict(zip(order, trees)), "merged": False}, f, indent=1)
     return trees
 
 
@@ -213,7 +215,7 @@ def plan(root, d, source, in_tree):
     main_rows = lines_of(read(ledger_main)) if os.path.exists(ledger_main) else []
     taken = {r.split("\t")[2] for r in main_rows if r.count("\t") >= 4}
     works = []
-    for who in ORDER:
+    for who in [w for w in ORDER if w in meta["trees"]]:
         t = meta["trees"][who]
         if not os.path.isdir(t):
             sys.exit("no tree: %s" % t)
@@ -235,14 +237,13 @@ def plan(root, d, source, in_tree):
             if r.count("\t") >= 4:
                 own.add(r.split("\t")[2])
         new = {}
-        if n > 0:
-            for eid in sorted(own):
-                if eid in taken or eid in first_ids or in_tree(eid):
-                    new[eid] = None
-            used = taken | first_ids | own
-            for eid in list(new):
-                new[eid] = free_id(eid, used, in_tree)
-                used.add(new[eid])
+        for eid in sorted(own):
+            if eid in taken or eid in first_ids or in_tree(eid):
+                new[eid] = None
+        used = taken | first_ids | own
+        for eid in list(new):
+            new[eid] = free_id(eid, used, in_tree)
+            used.add(new[eid])
         renamed[who] = new
         for rel, text in adds.items():
             out = rename_in(text, new)
@@ -317,7 +318,7 @@ def main(a):
     """a.what: setup | merge | drop; a.source, a.dir, a.commit, a.dry_run, a.force."""
     root, d = store.ROOT, readers_dir(a.dir)
     if a.what == "setup":
-        for t in setup(root, d, a.source, a.commit):
+        for t in setup(root, d, a.source, a.commit, getattr(a, "one", False)):
             print(t)
         print("each tree has its own inbox, ledger and people register")
         return 0

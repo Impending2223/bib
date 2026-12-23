@@ -2801,8 +2801,97 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - The Abwehr documents, the Delouvrier note of July 27, Debré's letter of Nov. 25 and Boislambert's of Aug. 4: witnesses registered, not read.
 - The dossier behind de Gaulle's note to Tricot on a child named "de Gaulle" (p. 394 n.1): not in the copies read; `cal.1960-09.france-2`.
 
-### Akten zur Auswärtigen Politik der Bundesrepublik Deutschland 1961, documents 2-54 (patches `2026-12-22-aapd-1961-1-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
+## FRUS of Sept. 5-7, 1961 (frus-1961-09-2, both readers, merged Dec. 23, 2026)
 
+### National
+- Rusk's call to the President after his 2:20 p.m. talk with Bundy, Sept. 5: no record found (FRUS 1961-63, VII, doc. 67 n.1); `cal.1961-09-05.testing-8`.
+- The threads of NSAM 91 and of Rusk's memorandum on *Foreign Relations*: filed under White House; a thread for government records would suit them (`cal.1961-09-06.white-house`, `cal.1961-02-23.white-house-2`).
+- NIE 11-8-61 (day not given; FRUS 1961-63, VII-IX supp., doc. 240): not read; `cal.1961-09-06.defense-soviet-forces-2`.
+### Foreign
+- Chiang's letter of Aug. 26 in its own words (XXII, doc. 59 n.2; the Supplement); `cal.1961-08-26.taiwan`.
+- Macmillan's letters of Aug. 28 and Sept. 5 and his statement of Aug. 26 or 27 (VII, doc. 68).
+- The White House memorandum of Aug. 7, Meyer's letter of Aug. 11 and Holmes's reply of Aug. 27 (XVII, docs. 94, 97, 102), only recalled in `cal.1961-09-07.middle-east-3`.
+- The statement of Sept. 8 on Philippine war damages (1961 Pub. Papers 833) and the U.S. note of Sept. 8 on the air corridors (*Documents on Germany, 1944-1985*, 789-93): not read.
+- *Documents on Disarmament, 1961*, 355-91: the statement of Sept. 5, Khrushchev's interview and statement, the Belgrade communiqué.
+- The instruction Thompson carried out on Sept. 7 (Deptel 660, XIV, doc. 138): `cal.1961-09-07.berlin-and-vienna-3`.
+- The Soviet ambassador at Belgrade, not named (XXIV, doc. 175 n.2); `cal.1961-09-06.laos`.
+- Untold, for the audit: Gavin's warning to Couve that Moscow may charge the French would test for the U.S., Couve's answer, and Couve's assurance that the views would go to de Gaulle (VII-IX supp., doc. 49; `cal.1961-09-05.testing-4`).
+## FRUS of Sept. 8-9, 1961 (frus-1961-09-3, both readers, merged Dec. 23, 2026)
+### National
+- The full SNIE 11-11-61 is read (VII-IX supp., doc. 50, `cal.1961-09-07.testing-3`); the brief's added points are joined there (VII, doc. 69).
+- 26 Fed. Reg. 8425, the G.S.A. tin disposal plan (IX, doc. 343 n.3); `cal.1961-09-06.trade`.
+- The initial report on NSAM 101's item D (IX, doc. 191): not in this reading; `cal.1961-10-06.united-nations`.
+### Foreign
+- *Department of State Bulletin*, Aug. 28, 1961, 356-60 (Dillon at Punta del Este); T.I.A.S. 4908; despatch 338 from Tokyo.
+- Sulzberger, *The Last of the Giants*, 788-805, and Salinger, *With Kennedy*, 191-94, against XIV, doc. 146; `cal.1961-09-10.berlin-and-vienna`, `cal.1961-09.berlin-and-vienna`.
+- Rio: despatch 140 (Aug. 22), telegram 1499 (Apr. 27), telegrams 696 and 702 (Sept. 6), not printed (XII, doc. 214).
+- Laos: London telegrams 956 (Sept. 5) and 1093 (Aug. 31), telegram 283 to Bangkok (Sept. 2), not printed (XXIV, doc. 177).
+- Schlesinger's memorandum of Sept. 7 is told (`cal.1961-09-07.latin-america`); the Aug. 31 Burnstan memorandum and Foley's of Aug. 30 are not printed.
+- Williams's visit to Northern Rhodesia (XXI, doc. 323): its day not given.
+- Names given by surname only: Bond (Rio, XII, doc. 214), Saleh (XXIII, doc. 186), Johnson (XXIV, doc. 177); the German Ambassador in Moscow, unnamed (XIV, doc. 145).
+### Threads
+- `somalia` and `latin-america-brazil` come from another session: the Somali entries wait in `africa`, the Brazilian in `latin-america`.
+## FRUS Sept. 1-4, 1961 (frus-1961-09-1, Sonnet and Haiku readers, merged Dec. 23, 2026)
+### National
+- *Public Papers, 1961*, 530, dates the communications satellite statement July 24 (told so, `cal.1961-07-24.space`).
+- *Documents on Disarmament, 1961*, 351 (VII, doc. 63); `cal.1961-09-03.testing`.
+- Seaborg, *Journal*, II, 129, 131 (VII, docs. 63-64); `cal.1961-09-02.testing-4`, `cal.1961-09-05.testing-16`.
+- Whether the principals met on Sept. 7 on the forces (XIV, doc. 140); `cal.1961-09-04.berlin-and-vienna-4`.
+### Foreign
+- Beam and Wang, Warsaw, Aug. 15: only as Wang recalls it on Sept. 1 (XXII, doc. 57, and docs. 51-53 of the volume, not read here); `cal.1961-09-01.china-3`.
+- Not printed: USUN telegram 580, Aug. 30 (XXI, doc. 177 n.4); Brussels telegram 328 (XX, doc. 102 n.2); Djakarta telegram 370 (XXIII, doc. 185 n.1).
+- The British Guiana action program pouched to London, Sept. 2, not found (XII, doc. 253 n.2); `cal.1961-09-04.latin-america`.
+- Visits planned: Saleh, Sept. 24-27 (`cal.1961-09-02.indonesia-2`); Stahr to Spain in November (`cal.1961-09-01.spain-2`).
+## FRUS Sept. 10-13, 1961 (frus-1961-09-4, Sonnet and Haiku readers, merged Dec. 23, 2026)
+### National
+- XIV, doc. 147 n.4: *Declassified Documents*, 1980, 320C and 321A (Bundy's draft and the paper on the peace conference); `cal.1961-09-12.berlin-and-vienna-5`.
+- XIX, doc. 42 n.1: Bowles to Gilpatric, July 22, 1961, not found; `cal.1961-09-13.south-asia`.
+### Foreign
+- *American Foreign Policy: Current Documents, 1961*, 647-48 (the Belgrade appeal) and 656-58 (Khrushchev's reply of Sept. 16); `cal.1961-09-12.berlin-and-vienna-3`, `cal.1961-09-16.berlin-and-vienna-3`.
+- Mahoney, *JFK: Ordeal in Africa* (1983), 172, the assurance to Gbedemah; `cal.1961-09.ghana`.
+- Greece: the elections of Oct. 29 (XVI, doc. 318), for another reader.
+- Names to identify: Shah Wali (XIX, doc. 41); the Greek Foreign Minister of XVI, doc. 317; Seki of the Japanese Foreign Office.
+## FRUS Sept. 14-15, 1961 (frus-1961-09-5, Sonnet and Haiku readers, merged Dec. 23, 2026)
+### National
+- Congo: the Belgian Ambassador of XX, docs. 109 n.7 and 111, not named; `cal.1961-09-14.congo-7`, `cal.1961-09-15.congo-6`.
+- XIV, doc. 148 n.2: Lemnitzer's notes of the Sept. 14 meeting (Lemnitzer Papers, Box 29); `cal.1961-09-14.berlin-and-vienna-5`.
+- VII, doc. 72 n.5: Foster Plan drafts 6 and 9 and Smith's summary (Taylor Papers); `cal.1961-08-30.testing-5`.
+- XXIV: docs. 167, 171, 180 and 188 not in this reading (Harriman's objections, State's paper of about two weeks before, Pushkin's views from Rome, the Craig summary); `cal.1961-09-14.laos-2` to `-5`.
+### Foreign
+- The full texts behind "To check:" on the Sulzberger interview, Khrushchev's speeches of Sept. 8 and 10, the Soviet Foreign Ministry's announcement of Sept. 14 (*Pravda*, Sept. 15).
+- XIV, doc. 136 (Rusk's Aug. 31 statement to Smirnovsky), not in this reading; `cal.1961-09-14.berlin-and-vienna-8`.
+- XXIII, doc. 190 n.5: Robert Johnson's earlier paper on West New Guinea, not identified.
+- Not printed: telegrams Bangkok 321, 352, 363; Brussels 453; Léopoldville 401, 405, 638; Belgrade 485 and 507; Saigon 333 and 414.
+## FRUS Sept. 16-18, 1961 (frus-1961-09-6, Sonnet and Haiku readers, merged Dec. 23, 2026)
+### National
+- The hour of Hammarskjöld's crash (before or after midnight, Ndola and Greenwich): XX, doc. 116 gives "that evening"; `cal.1961-09-18.congo`.
+- Records behind "To check:" and not held: the Cordier-Bunche memorandum (CF 1957), Cleveland's memorandum of Kennedy's call (332.70G/9-1661), Gullion's letter to Hammarskjöld (RG 84), Vedeler's memorandum, Hodges's memorandum of Sept. 22.
+- XII, doc. 370 n.: the Haiti contingency paper of May 29; IX, doc. 302: Senate Internal Security Subcommittee hearings on export trade; doc. 302 n.1: Hoghland to Kitchin, Oct. 9.
+- IX, doc. 117 n.: Labouisse's farewell text (Oct. 6), RG 286; XXIII, doc. 9 n.: Bowles's letters of May 22-23.
+### Foreign
+- *American Foreign Policy: Current Documents, 1961*, 832-35 and 844-47 (the Katanga statement, Linner's report, the U.N. commission), 1022 (Harriman's Rangoon statement), 124-26 (Slim).
+- *Public Papers of the Secretaries-General*, V, 569-71 (the message to Tshombe); *Documents on Disarmament, 1961*, 439-58, 476.
+- XIV, doc. 153 n.: the Four-Power Working Group report of Sept. 13, the foreign ministers' communiqué of Sept. 16 (WFMMC-15), the BER-3 decisions of Sept. 18.
+- XXIV, doc. 184 n.2 and doc. 185: Harriman with King Savang (Vientiane 486) and with Phoumi; XXII, doc. 61: Chen Cheng's return and the GRC record; XVI, doc. 98 n.1: telegram 323.
+- FRUS documents named and not in the run: XX, doc. 112; XXI, doc. 384 (dates for `cal.1961-09-16.africa`); XVI, doc. 96.
+## FRUS Sept. 19-21, 1961 (frus-1961-09-7, Sonnet and Haiku readers, merged Dec. 23, 2026)
+### National
+- SNIE 22-61 (May 11) and NIE 11-4-61, Annex A (Aug. 24): told from a title and a note, the texts not read; `cal.1961-05-11.france`, `cal.1961-08-24.defense-soviet-forces`.
+- The letters and memoranda of VII-IX supp., doc. 392 (Freeman, Bowles, Rusk, Patton, Waters, Andrews), not found: RG 286 or the Agriculture Secretary's files; `cal.1961-05-05.foreign-aid` and after. Who "Mr. Bell" is (`cal.1961-09-20.foreign-aid-4`); whether "Mr. Waters" is Herbert J. Waters of the aid agency (from memory, not checked; the row `waters`).
+- VIII, doc. 44 and Jackson, *Dulles*, vol. 5, 135: joined as one White House meeting; `cal.1961-09.defense-2`.
+### Foreign
+- *Public Papers of the Presidents: John F. Kennedy, 1961*, 611-13, the Prado communiqué, not read; `cal.1961-09-21.latin-america-peru`.
+- Ali Mohammed, Deputy Prime Minister of Afghanistan, stands untagged in `cal.1960-08-22.china-leadership-9` (row `ali-mohammed-2`).
+## FRUS Sept. 22-26, 1961 (frus-1961-09-8, Sonnet and Haiku readers, merged Dec. 23, 2026)
+### Sources not reached
+- FRUS 1961-63, XXIII, docs. 433 and 435, further records of the Thanat talk: `cal.1961-09-23.thailand`.
+- FRUS 1961-63, VIII, doc. 50, to which doc. 46 is Appendix I: `cal.1961-09-23.defense`.
+- Ball, *The Past Has Another Pattern*, 222-259, on the Congo, not read; for a gloss: `cal.1961-09-23.congo`.
+### Names not settled
+- Which "Wood" drafted the Sept. 26 plan for ambiguous aggression (XXIV, doc. 188 n.2): `cal.1961-09-26.laos-2`, untagged.
+- General Frontistis's first name: `cal.1961-09-24.europe-and-the-alliance-2`.
+### Akten zur Auswärtigen Politik der Bundesrepublik Deutschland 1961, documents 2-54 (patches `2026-12-22-aapd-1961-1-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
+- Document 26 (Carstens's record of Jan. 24, 1961: Beitz reports to Adenauer on Warsaw; talks with Poland to go through Copenhagen) is not on the run list; [[w.aapd-1961]], no. 26, 110-111, for a later run.
 - The gazetteer has no Maria Laach (Seehotel), where the meeting of Jan. 20, 1961 was held; [[w.aapd-1961]], no. 23, 91 n.3.
 - The day of the threat Zhou Enlai made to Subandrio, which is entered in the Feb. 1 entry of the talk; [[w.aapd-1961]], no. 33, 140-141. A record of Zhou's talks with him would give it.
 - The day of Rolf Toussaint's talk with van Scherpenberg on sending a Justice Ministry man to the Prague talks; what was weighed is entered in Osterheld's information of Jan. 25, 1961; [[w.aapd-1961]], no. 48, 198 n.4.
@@ -2813,7 +2902,6 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - Duckwitz's Apr. 27, 1961 draft plan (cited for doc. 23): not in this run.
 - The Bomboko list to the Léopoldville cabinet (Jan. 12): a lead for the Congo reader.
 - Klein's Jan. 11 request and the Gesamtdeutscher Ausschuss (doc. 22): the Klein record is not in hand.
-
 ### De Gaulle, *Lettres, notes et carnets*, tome 10, the years 1964 and 1965 (patches `2026-12-22-lnc-10-1964-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
 - The messages de Gaulle answers (Chiang, Dec. 24, 1963; Khrushchev, Dec. 31, 1963, and Feb. 7, 1964; Macapagal, Jan. 22; Sihanouk, Apr. 22 and Aug. 8; Johnson, June 4 and Aug. 6; Souvanna Phouma, June 26; Erhard, July 16 and Dec. 16; Zhou Enlai, Oct. 17): told from the replies; the texts not read.
 - The letters and messages of 1965 de Gaulle answers (Adenauer, Apr. 5; Erhard, Apr. 7; Bourguiba, Apr. 27; Eshkol, May 3; Kekkonen, May 12; Nyerere, Sept. 4; Balewa, Sept. 16; the Shah, delivered Sept. 27; Kaunda, Nov. 2): witnesses registered, unread.
@@ -2824,7 +2912,6 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - The draft government list of Dec. 23, 1965: most names are unconfirmed in the book.
 - The speech of Jan. 27, 1965 at Delhi and the draft Franco-American treaty of Feb. 23, 1965: when and whether sent or given.
 - The Nov. 1964 telegram to Algiers: its day and the candidate's name are blank in the book.
-
 ### De Gaulle, *Discours et messages*, vol. 5, the year 1966 (patches `2026-12-22-discours-5-1966-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
 - The messages of Johnson (Dec. 31, 1965) and de Gaulle's reply (Feb. 9, 1966), which the editor says will not be made public (note 41): whether either was later published.
 - The text of the Franco-Soviet Declaration of June 30, 1966 (note 76): not read.
@@ -2833,14 +2920,12 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - No thread for Nepal or Belgium: the entries stand in `south-asia` and `europe-and-the-alliance`.
 - Jacques Tauraa and Gaston Flosse (French Polynesia): for the people register's next pass.
 - The gazetteer's rows for French territories (Djibouti, Nouméa, Papeete, Pirae, Taravao, Port-Vila) carry `in: fr`; the territory parents in `sources/polities.yaml` are for the session.
-
 ### De Gaulle, *Discours et messages*, vol. 5, the year 1967 (patches `2026-12-22-discours-5-1967-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
 - The witnesses the editor's notes name (`inbox/witnesses/2026-12-22-discours-5-1967-sonnet.yaml`; Populorum progressio and the Ottawa communiqué of July 25 among them): none read.
 - *Populorum Progressio* and the Council of Ministers' communiqué of June 2: texts to check against the entries (`cal.1967-03-26.italy`, `cal.1967-06-02.france`).
 - The day of Lemnitzer's and Ailleret's examination of the troops' cooperation (`cal.1966-12-21.europe-and-the-alliance`; note 6).
 - Pisani's vote on the censure motion: note 52 gives May 22, note 13 and the chronology May 18; the calendar keeps May 18.
 - No thread for Ireland or Dahomey: the entries of Nov. 3 (Lynch) and Nov. 21 (Soglo) stand under `france`.
-
 ### De Gaulle, *Discours et messages*, vol. 5, the year 1968 (patches `2026-12-22-discours-5-1968-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
 - Ceaușescu's welcome, toast and addresses of May 14-18, which de Gaulle answers (`cal.1968-05-14.comecon` and after): their words are not in the source; look in *Scînteia* and Agerpres.
 - Demirel's toast of Oct. 26 (`cal.1968-10-26.turkey`) and Lübke's of Feb. 3 (`cal.1968-02-03.west-germany`): not in the source.
@@ -2853,16 +2938,11 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - Mémoires de guerre (notes 14, 15, 40, 41, 70, 71): no card.
 - Name entries (Part III) proposed: Michel Droit, Pierre Viansson-Ponté.
 - No thread for Madagascar, Zambia or Nigeria: their entries stand under `france`, `africa`.
-
 ## Documents diplomatiques français 1960, tome I, nos. 1-42 (ddf-1960-1a, merged Dec. 23, 2026)
-
 - `cal.1960-01-21.africa-7`: the day of the Ladgham talk (the Tunisian note of Jan. 28 gives Jan. 21, Boegner Jan. 22); look in Tunisian records.
 - `cal.1960-01.africa-algeria-morocco-2`: the day of Massu's and Challe's denials; *Le Monde*, Jan. 19-20, 1960.
 - `cal.1960-01-13.africa-algeria-morocco-2`: the Libyan prime minister's name; not in the pages read.
-
-
 ## Documents diplomatiques français 1960, tome I, nos. 43-72 (ddf-1960-1b, merged Dec. 23, 2026)
-
 - `cal.1960-02-13.ghana-2`, `cal.1960-02-23.ghana`: the hour of the freeze of French assets and the day it took effect; *Ghanaian Times*, Feb. 13-24, 1960.
 - `cal.1960-02-01.west-germany`: note 121 n.2 dates Bonn telegram 414 "19 février", after the Feb. 2 telegram; the archive's telegram.
 - `cal.1960-01-07.united-nations-2` and the other Hammarskjöld itinerary entries: DDF 124 n.1 and the UN cables differ on the days at Brazzaville, Usumbura and Nairobi.
@@ -2874,9 +2954,6 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - `cal.1960-02-05.congo-3`: the Belgian interior minister is "Lefèvre" in the text (141, 144), "Lefèbvre (René)" in the volume's index.
 - `director-pleskot`: Pleskot's given name; the volume's index gives none ("diplomate tchécoslovaque").
 - DDF no. 55, printed 144: De Schryver means to stress in due course that a Belgo-Congolese financial aid agreement would be highly desirable; check that `cal.1960-02-05.congo-4` tells it.
-
-### Threads
-
 - Guinea has no thread (C4): entries on Sékou Touré's government are filed under `africa`.
 
 ## Documents diplomatiques français 1960, tome I, nos. 75-106 (ddf-1960-1c, merged Dec. 23, 2026)
@@ -2891,7 +2968,6 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - *Le Monde*, Jan. 5, Feb. 16-19 and 26, Mar. 6-7 and 12, 1960: cited by the volume, not read.
 
 ## De Gaulle, Lettres, notes et carnets, tome 9, the year 1963 (lnc-09-1963, merged Dec. 23, 2026)
-
 - `cal.1963-02-07.philippines`: the volume prints "Peilhez, vice-président des Philippines" (pp. 423); written as Emmanuel Pelaez on the merger's assignment; check a Philippine source.
 - `cal.1963-03-01.france-2`: the ambassador to Brazil is printed "Baeyers" (p. 319); the calendar writes Baeyens.
 - Surnames only, left without name tags or register rows (no full name in the pages read): Giraud, Gosset, Baynas, Chabrand, Gérard, Damour, Vidal, Montoussé, Paucot, Merceron, Toutée, Vaxelaire, Ponchardier, Millet, Kergaravat, Rossard, de Pampelonne, General Détroyat.

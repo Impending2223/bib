@@ -9,7 +9,7 @@ background agent). Reads only.
 2. Each reply is priced by its own model (the reply's `model`, or --model where the reply names none), at the list
    prices in PRICES: fresh input, cache writes (5-minute and 1-hour, from the reply's `cache_creation` breakdown;
    a write with no breakdown is taken as 5-minute, the API's default), cache reads at the model's own cache price
-   (a twentieth of fresh input for Opus 5.5 and Sonnet 5.5, a tenth for the rest), and output.
+   (a twentieth of fresh input for Opus and Sonnet 5.5 and 5.6, a tenth for the rest), and output.
 3. Haiku 5.5 is priced request by request: a request whose prompt (fresh input, cache reads and cache writes
    together) is over 100,000 tokens pays the higher card for all of its tokens, output included. Where a reply's
    usage lists several `iterations` (several requests behind one reply), each is priced on its own.
@@ -18,6 +18,8 @@ background agent). Reads only.
    under the step). Weighted tokens compare runs of one model; dollars compare models. With several transcripts, a
    total line follows.
 5. The prices: Anthropic's pricing page (platform.claude.com/docs/en/about-claude/pricing), read Dec. 16, 2026.
+   Sonnet 5.6 and Opus 5.6 read there Dec. 23, 2026: until then the script took them for Sonnet 5 and Opus 5, whose
+   cache reads cost more, and so priced their runs too high. A model of a new number needs a row of its own.
    The old script weighed every cache read at a tenth and every cache write at 1.25 for all models (corrected Dec.
    16, 2026, work/proposals/model-trials.md, section 8).
 """
@@ -28,6 +30,8 @@ STEP = 100_000  # Haiku 5.5: a prompt over this many tokens pays the higher card
 
 # dollars a million tokens: input, 5-minute cache write, 1-hour cache write, cache read, output
 PRICES = {
+    "opus-5-6": {"input": 4.0, "write_5m": 5.0, "write_1h": 8.0, "cache_read": 0.20, "output": 20.0},
+    "sonnet-5-6": {"input": 2.0, "write_5m": 2.50, "write_1h": 4.0, "cache_read": 0.10, "output": 10.0},
     "opus-5-5": {"input": 4.0, "write_5m": 5.0, "write_1h": 8.0, "cache_read": 0.20, "output": 20.0},
     "sonnet-5-5": {"input": 2.0, "write_5m": 2.50, "write_1h": 4.0, "cache_read": 0.10, "output": 10.0},
     "haiku-5-5": {"input": 0.10, "write_5m": 0.125, "write_1h": 0.20, "cache_read": 0.01, "output": 0.50},
@@ -35,7 +39,7 @@ PRICES = {
     "opus-5": {"input": 5.0, "write_5m": 6.25, "write_1h": 10.0, "cache_read": 0.50, "output": 25.0},
     "sonnet-5": {"input": 2.0, "write_5m": 2.50, "write_1h": 4.0, "cache_read": 0.20, "output": 10.0},
 }
-SHORT = {"opus": "opus-5-5", "sonnet": "sonnet-5-5", "haiku": "haiku-5-5"}
+SHORT = {"opus": "opus-5-6", "sonnet": "sonnet-5-6", "haiku": "haiku-5-5"}
 
 
 def model_key(name):
