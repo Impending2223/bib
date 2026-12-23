@@ -535,6 +535,15 @@ entries:
     n: '[FRUS 1961–63, XXII, doc. 57](https://history.state.gov/historicaldocuments/frus1961-63v22/d57). Made public: FRUS 1961–63, XXII (1996). See [[cal.1961-09-01.china]]. The order: after [[cal.1961-09-01.china-2]], as the telegram reports the meeting (FRUS 1961–63, XXII, doc. 57). Names: Wang Bingnan, Beam, Chiang.'
     tags: [name:wang-bingnan, name:beam-jacob-d, name:chiang-kai-shek]
     time_zone: Europe/Warsaw
+  - id: cal.1961-09-01.vietnam-2
+    when: Sept. 1
+    date: '1961-09-01'
+    place: saigon
+    thread: vietnam
+    also: [defense]
+    c: 'McGarr''s report to CINCPAC on his first twelve months as chief of MAAG, with a communications intelligence enclosure: progress, problems, objectives and the mission ahead.'
+    n: '[FRUS 1961–63, I, doc. 159](https://history.state.gov/historicaldocuments/frus1961-63v01/d159) (and n.2). Dated Sept. 1; a copy attached to McGarr to Nolting, Oct. 25. Made public: FRUS 1961–63, I (1988). To check: the report, WNRC, RG 84, Saigon Embassy Files, FRC 66 A 878, Internal Security 1961 (cited by FRUS 1961–63, I, doc. 159 n.2). Names: McGarr.'
+    tags: [name:mcgarr-lionel-c]
   - id: cal.1961-09-01.thailand
     when: Sept. 1
     date: '1961-09-01'
@@ -1338,7 +1347,75 @@ entries:
         - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=646: 1'
         - 'w.kaplan-mcnamara-ascendancy-1961-1965 424: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v09/d116: 3'
-    tags: [name:kennedy-john-f]
+    tags: [name:kennedy-john-f, ok:name-untagged]
+    conflict:
+      - field: c
+        ours: Foreign Assistance Act signed, [75 Stat. 424](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg424-2.pdf). AID created; Congress denies the Treasury borrowing, granting long-term authorizations instead. Kennedy, signing, hopes Congress will provide the funds to meet the commitments it undertook.
+        theirs: 'Foreign Assistance Act signed, [75 Stat. 424](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg424-2.pdf). AID created; Congress denies the Treasury borrowing, granting long-term authorizations instead. The act bars aid to Cuba and lets the President embargo all trade with it, drops the Hays–Douglas amendment aimed at Egypt''s Suez ban, and widens investment guaranties. The guaranty authority against political risks: $1 billion.'
+        base: Foreign Assistance Act signed, [75 Stat. 424](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg424-2.pdf). AID created; Congress denies the Treasury borrowing, granting long-term authorizations instead.
+        from: git merge lists/cal/196109.yaml
+      - field: cuts
+        ours:
+          -
+            - 121
+            - '1'
+          -
+            - 217
+            - '2'
+          -
+            - 311
+            - '3'
+        theirs:
+          -
+            - 121
+            - '1'
+          -
+            - 217
+            - '2'
+          -
+            - 386
+            - '3'
+          -
+            - 446
+            - '4'
+        base:
+          -
+            - 121
+            - '1'
+          -
+            - 217
+            - '2'
+        from: git merge lists/cal/196109.yaml
+      - field: n
+        ours: '[FRUS 1961–63, IX, doc. 116](https://history.state.gov/historicaldocuments/frus1961-63v09/d116) (editorial note). Statement by the President Upon Signing the Foreign Assistance Act, [1961 Pub. Papers 588](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=646) (Sept. 4, 1961). Statute (K–J Cong. II.J.2). [[w.sorensen-kennedy]], 538 (the signing statement, after Belgrade); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 424. See [[cal.1961-03-22.foreign-aid]]. Names: Kennedy.'
+        theirs: Statement by the President Upon Signing the Foreign Assistance Act, [1961 Pub. Papers 588](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=646) (Sept. 4, 1961). Statute (K–J Cong. II.J.2). [[w.sorensen-kennedy]], 538 (the signing statement, after Belgrade); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 424. [FRUS 1961–63, VII–IX, microfiche supp., doc. 395](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d395) (Cuba, Suez, guaranties). See [[cal.1961-03-22.foreign-aid]].
+        base: Statement by the President Upon Signing the Foreign Assistance Act, [1961 Pub. Papers 588](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=646) (Sept. 4, 1961). Statute (K–J Cong. II.J.2). [[w.sorensen-kennedy]], 538 (the signing statement, after Belgrade); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 424. See [[cal.1961-03-22.foreign-aid]].
+        from: git merge lists/cal/196109.yaml
+      - field: src
+        ours:
+          c: df64958a
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg424-2.pdf: 1'
+            - 'w.sorensen-kennedy 538: 1'
+            - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=646: 1'
+            - 'w.kaplan-mcnamara-ascendancy-1961-1965 424: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v09/d116: 3'
+        theirs:
+          c: 6ff48a23
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg424-2.pdf: 1'
+            - 'w.sorensen-kennedy 538: 1'
+            - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=646: 1'
+            - 'w.kaplan-mcnamara-ascendancy-1961-1965 424: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d395: 4'
+        base:
+          c: a8773258
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg424-2.pdf: 1'
+            - 'w.sorensen-kennedy 538: 1'
+            - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=646: 1'
+            - 'w.kaplan-mcnamara-ascendancy-1961-1965 424: 1'
+        from: git merge lists/cal/196109.yaml
     short: AID created, long-term borrowing denied
     time_range:
       - 1961-09-04T13:00Z
@@ -1656,10 +1733,10 @@ entries:
     place: washington
     thread: latin-america
     also: [defense]
-    c: 'NSAM 88, Kennedy to McNamara: training for Latin American officers in riot control and counter-guerrilla warfare; "increase the intimacy between our armed forces and the military of Latin America." The day testing''s resumption is announced.'
-    n: '[FRUS 1961–63, XII, doc. 80](https://history.state.gov/historicaldocuments/frus1961-63v12/d80). [[w.reeves-president-kennedy]], 232. To check: NSAM 88, Sept. 5, 1961, National Security Files, box 331, Kennedy Library; Bowles to Kennedy, Sept. 30, 1961, National Security Files, box 331, Kennedy Library (cited by [[w.reeves-president-kennedy]], 232). See [[cal.1961-09-05.testing]]. Names: McNamara, Kennedy.'
+    c: 'NSAM 88, Kennedy to McNamara: training for Latin American officers in riot control and counter-guerrilla warfare; "increase the intimacy between our armed forces and the military of Latin America." The day testing''s resumption is announced. The President also suggests a camp in the United States like the FBI Academy.'
+    n: '[FRUS 1961–63, XII, doc. 80](https://history.state.gov/historicaldocuments/frus1961-63v12/d80). [[w.reeves-president-kennedy]], 232. [FRUS 1961–63, XII, doc. 87](https://history.state.gov/historicaldocuments/frus1961-63v12/d87) (Taylor''s summary of the request and the replies, Oct. 7). To check: NSAM 88, Sept. 5, 1961, National Security Files, box 331, Kennedy Library; Bowles to Kennedy, Sept. 30, 1961, National Security Files, box 331, Kennedy Library (cited by [[w.reeves-president-kennedy]], 232). See [[cal.1961-09-05.testing]]. Names: McNamara, Kennedy.'
     src:
-      c: e2e5c87c
+      c: 131247fc
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v12/d80: all'
         - 'w.reeves-president-kennedy 232: all'
@@ -1690,6 +1767,101 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d146: 5'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d118: 6'
     tags: [name:khrushchev-nikita-s, name:sulzberger-c-l, name:kennedy-john-f, a:place:moscow, a:polity:us]
+    conflict:
+      - field: c
+        ours: 'Moscow. Khrushchev with Sulzberger of the *New York Times*, five hours, invited by Yuri Zhukov''s cable of Aug. 26. Material for front-page articles, and a note for Kennedy alone: "some sort of informal contact . . . to find a means of settling the crisis without damaging the prestige of the United States"; agreement "in principle with the peace treaty and a free city." Sulzberger mails it Sept. 10. He gives a preliminary answer to the American and British testing proposal; the *Times* prints the interview Sept. 8. The message: if Kennedy agrees in principle he might say, through informal contacts, how to solve the problem, by what forms and stages, and how to prepare opinion without endangering his prestige or the United States''; otherwise contacts are useless. By the CIA''s review, he tells Sulzberger that a peace treaty would legalize free access with its substance unchanged; without a treaty with both Germanys, communications would need agreement with East Germany; the UN could take up Berlin if the four powers failed; super-powerful bombs would make "aggressors think twice," the Soviet Union obliged to have no lesser capability than the United States, Britain and France, and to go on testing.'
+        theirs: 'Moscow. Khrushchev with Sulzberger of the *New York Times*, five hours, invited by Yuri Zhukov''s cable of Aug. 26. Material for front-page articles, and a note for Kennedy alone: "some sort of informal contact . . . to find a means of settling the crisis without damaging the prestige of the United States"; agreement "in principle with the peace treaty and a free city." Sulzberger mails it Sept. 10. He gives a preliminary answer to the American and British testing proposal; the *Times* prints the interview Sept. 8. The message: if Kennedy agrees in principle he might say, through informal contacts, how to solve the problem, by what forms and stages, and how to prepare opinion without endangering his prestige or the United States''; otherwise contacts are useless. Early in September he tells Sulzberger it would be untimely to say atomic weapons would not be used in war, and that a losing side with them would "undoubtedly" use them.'
+        base: 'Moscow. Khrushchev with Sulzberger of the *New York Times*, five hours, invited by Yuri Zhukov''s cable of Aug. 26. Material for front-page articles, and a note for Kennedy alone: "some sort of informal contact . . . to find a means of settling the crisis without damaging the prestige of the United States"; agreement "in principle with the peace treaty and a free city." Sulzberger mails it Sept. 10. He gives a preliminary answer to the American and British testing proposal; the *Times* prints the interview Sept. 8. The message: if Kennedy agrees in principle he might say, through informal contacts, how to solve the problem, by what forms and stages, and how to prepare opinion without endangering his prestige or the United States''; otherwise contacts are useless.'
+        from: git merge lists/cal/196109.yaml
+      - field: cuts
+        ours:
+          -
+            - 7
+            - '1'
+          -
+            - 114
+            - '2'
+          -
+            - 401
+            - '3'
+          -
+            - 519
+            - '4'
+          -
+            - 771
+            - '5'
+          -
+            - 1214
+            - '6'
+        theirs:
+          -
+            - 7
+            - '1'
+          -
+            - 114
+            - '2'
+          -
+            - 401
+            - '3'
+          -
+            - 519
+            - '4'
+          -
+            - 771
+            - '5'
+          -
+            - 942
+            - '6'
+        base:
+          -
+            - 7
+            - '1'
+          -
+            - 114
+            - '2'
+          -
+            - 401
+            - '3'
+          -
+            - 519
+            - '4'
+          -
+            - 771
+            - '5'
+        from: git merge lists/cal/196109.yaml
+      - field: n
+        ours: '[FRUS 1961–63, V, doc. 118](https://history.state.gov/historicaldocuments/frus1961-63v05/d118). [FRUS 1961–63, XIV, doc. 146](https://history.state.gov/historicaldocuments/frus1961-63v14/d146) (the message quoted in the Editorial Note). [FRUS 1961–63, VII, doc. 67](https://history.state.gov/historicaldocuments/frus1961-63v07/d67) (n.2). [[w.fursenko-khrushchevs-cold-war]], 388, 390; [[w.guan-vietnamese-communists-relations-with]], 199 (by Sulzberger: Khrushchev asks him to take Kennedy a message proposing direct contact on Berlin; a Laotian settlement, he thinks, would appeal to Kennedy and better the air for Berlin). Made public: [[w.guan-vietnamese-communists-relations-with]], 199 (1997). Check: Survey 1961, 262, dates the Sulzberger interview Sept. 6 and the altered transcript Sept. 7 (see cal.1961-09-07.soviet-union). To check: [[w.sulzberger-last-of-the-giants]], 786, 801–2 (cited by [[w.fursenko-khrushchevs-cold-war]], 388 n.1, 390 n.12); C. L. Sulzberger, "The Two K''s and Germany," New York Times, Nov. 6, 1966, 10 (cited by Slusser, 209–210) (cited by [[w.guan-vietnamese-communists-relations-with]], 199 n.78a); FO 371/159947, DF 2231/381, Aug. 11, 1961, Foreign Office minutes: extract of Moscow telegram 1447 on a private communication from Khrushchev to Macmillan (cited by [[w.guan-vietnamese-communists-relations-with]], 199 n.78b); [[w.burr-new-sources-on-the]], 21–24, 32, 21–24 (cited by [[w.guan-vietnamese-communists-relations-with]], 199 n.78c). See [[cal.1961-08-29.berlin-and-vienna]]. Names: Khrushchev, Sulzberger, Kennedy.'
+        theirs: '[FRUS 1961–63, V, doc. 122](https://history.state.gov/historicaldocuments/frus1961-63v05/d122) ("It would be untimely at present to say that in the event of war, atomic weapons would not be employed"; if both pledged and kept stockpiles and the imperialists attacked, "any side" losing would use its bombs; "past years" he had favored a no-first-use agreement); [FRUS 1961–63, VII, doc. 67](https://history.state.gov/historicaldocuments/frus1961-63v07/d67) (n.2); [FRUS 1961–63, XIV, doc. 146](https://history.state.gov/historicaldocuments/frus1961-63v14/d146) (the message quoted in the Editorial Note). [[w.fursenko-khrushchevs-cold-war]], 388, 390; [[w.guan-vietnamese-communists-relations-with]], 199 (by Sulzberger: Khrushchev asks him to take Kennedy a message proposing direct contact on Berlin; a Laotian settlement, he thinks, would appeal to Kennedy and better the air for Berlin). Made public: [[w.guan-vietnamese-communists-relations-with]], 199 (1997). Check: Survey 1961, 262, dates the Sulzberger interview Sept. 6 and the altered transcript Sept. 7 (see cal.1961-09-07.soviet-union). To check: [[w.sulzberger-last-of-the-giants]], 786, 801–2 (cited by [[w.fursenko-khrushchevs-cold-war]], 388 n.1, 390 n.12); C. L. Sulzberger, "The Two K''s and Germany," New York Times, Nov. 6, 1966, 10 (cited by Slusser, 209–210) (cited by [[w.guan-vietnamese-communists-relations-with]], 199 n.78a); FO 371/159947, DF 2231/381, Aug. 11, 1961, Foreign Office minutes: extract of Moscow telegram 1447 on a private communication from Khrushchev to Macmillan (cited by [[w.guan-vietnamese-communists-relations-with]], 199 n.78b); [[w.burr-new-sources-on-the]], 21–24, 32, 21–24 (cited by [[w.guan-vietnamese-communists-relations-with]], 199 n.78c). See [[cal.1961-08-29.berlin-and-vienna]]. Names: Khrushchev, Sulzberger, Kennedy.'
+        base: '[FRUS 1961–63, XIV, doc. 146](https://history.state.gov/historicaldocuments/frus1961-63v14/d146) (the message quoted in the Editorial Note). [FRUS 1961–63, VII, doc. 67](https://history.state.gov/historicaldocuments/frus1961-63v07/d67) (n.2). [[w.fursenko-khrushchevs-cold-war]], 388, 390; [[w.guan-vietnamese-communists-relations-with]], 199 (by Sulzberger: Khrushchev asks him to take Kennedy a message proposing direct contact on Berlin; a Laotian settlement, he thinks, would appeal to Kennedy and better the air for Berlin). Made public: [[w.guan-vietnamese-communists-relations-with]], 199 (1997). Check: Survey 1961, 262, dates the Sulzberger interview Sept. 6 and the altered transcript Sept. 7 (see cal.1961-09-07.soviet-union). To check: [[w.sulzberger-last-of-the-giants]], 786, 801–2 (cited by [[w.fursenko-khrushchevs-cold-war]], 388 n.1, 390 n.12); C. L. Sulzberger, "The Two K''s and Germany," New York Times, Nov. 6, 1966, 10 (cited by Slusser, 209–210) (cited by [[w.guan-vietnamese-communists-relations-with]], 199 n.78a); FO 371/159947, DF 2231/381, Aug. 11, 1961, Foreign Office minutes: extract of Moscow telegram 1447 on a private communication from Khrushchev to Macmillan (cited by [[w.guan-vietnamese-communists-relations-with]], 199 n.78b); [[w.burr-new-sources-on-the]], 21–24, 32, 21–24 (cited by [[w.guan-vietnamese-communists-relations-with]], 199 n.78c). See [[cal.1961-08-29.berlin-and-vienna]]. Names: Khrushchev, Sulzberger, Kennedy.'
+        from: git merge lists/cal/196109.yaml
+      - field: src
+        ours:
+          c: d44cd0ec
+          rows:
+            - 'w.fursenko-khrushchevs-cold-war 388, 390: 1, 2, 3'
+            - 'via w.fursenko-khrushchevs-cold-war 390 n.12: 2'
+            - 'w.guan-vietnamese-communists-relations-with 199: ?'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d67: 4'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d146: 5'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d118: 6'
+        theirs:
+          c: a9769785
+          rows:
+            - 'w.fursenko-khrushchevs-cold-war 388, 390: 1, 2, 3'
+            - 'via w.fursenko-khrushchevs-cold-war 390 n.12: 2'
+            - 'w.guan-vietnamese-communists-relations-with 199: ?'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d122: 6'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d146: 5'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d67: 4'
+        base:
+          c: c18bf03d
+          rows:
+            - 'w.fursenko-khrushchevs-cold-war 388, 390: 1, 2, 3'
+            - 'via w.fursenko-khrushchevs-cold-war 390 n.12: 2'
+            - 'w.guan-vietnamese-communists-relations-with 199: ?'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d67: 4'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d146: 5'
+        from: git merge lists/cal/196109.yaml
     time_range:
       - 1961-09-05T06:00Z
       - 1961-09-05T14:00Z
@@ -4005,6 +4177,13 @@ entries:
     c: 'Rusk to Kennedy, who has written Macmillan of urging Sukarno to talk: Indonesians offered to resume ties if the Dutch first ceded West New Guinea; The Hague disowned it, keeps self-determination, and will ask a UN visiting mission to forestall force. No direct talks now; Indonesia must first restore relations. Sukarno would ask Washington to press the Dutch: ask him for information, do not recommend talks.'
     n: '[FRUS 1961–63, XXIII, doc. 187](https://history.state.gov/historicaldocuments/frus1961-63v23/d187) (news of the Dutch resolution "within the past week"; exploratory talks with the Dutch Embassy in recent weeks, Washington holding the UN the most reasonable hope; Rusk: the Dutch have some flexibility on the mission''s terms). Made public: FRUS 1961–63, XXIII (1994). Names: Rusk, Kennedy, Macmillan, Sukarno.'
     tags: [name:rusk-dean, name:kennedy-john-f, name:macmillan-harold, name:sukarno]
+  - id: cal.1961-09-09.latin-america-dominican-republic
+    when: Sept. 9
+    date: '1961-09-09'
+    thread: latin-america-dominican-republic
+    c: Hill talks with Balaguer on the plan to meet the U.S. conditions.
+    n: '[FRUS 1961–63, XII, doc. 324](https://history.state.gov/historicaldocuments/frus1961-63v12/d324) (para. 3: "Hill''s conversation with him Sept. 9"). Made public: FRUS 1961–63, XII (1996). Names: Hill, Balaguer.'
+    tags: [name:hill-john-c-jr, name:balaguer-joaquin-videla]
   - id: cal.1961-09-09.congo
     when: Sept. 9
     date: '1961-09-09'
@@ -4195,6 +4374,13 @@ entries:
     c: Sulzberger sends Kennedy Khrushchev's off-the-record message of Sept. 5, apologizing for going round Thompson, whom he has told.
     n: '[FRUS 1961–63, XIV, doc. 146](https://history.state.gov/historicaldocuments/frus1961-63v14/d146) (the Editorial Note; the message quoted). Made public: [[w.sulzberger-last-of-the-giants]] (1970), 801–802 (cited by FRUS 1961–63, XIV, doc. 146). To check: [[w.sulzberger-last-of-the-giants]], 788–805. Names: Sulzberger, Kennedy, Khrushchev, Thompson.'
     tags: [name:sulzberger-c-l, name:kennedy-john-f, name:khrushchev-nikita-s, name:thompson-llewellyn-e]
+  - id: cal.1961-09-10.latin-america-dominican-republic-2
+    when: Sept. 10–11
+    date: '1961-09-10'
+    thread: latin-america-dominican-republic
+    c: Hill talks with Ramfis Trujillo, on the Department's telegrams, about the plan for meeting U.S. requirements, approved at the highest level.
+    n: '[FRUS 1961–63, XII, doc. 324](https://history.state.gov/historicaldocuments/frus1961-63v12/d324) (para. 3: Sept. 10 and 11; Deptels 284 and 306 (not printed, n.3)). Made public: FRUS 1961–63, XII (1996). Names: Hill, Ramfis Trujillo.'
+    tags: [name:hill-john-c-jr, name:ramfis]
   - id: cal.1961-09-10.vietnam
     when: Sept. 10
     date: '1961-09-10'
@@ -4521,6 +4707,15 @@ entries:
     c: State tells Brazil's chargé Bernardes, before he leaves for consultation, that American financial commitments rest on Brazil's keeping its stabilization program; the Treasury suggests Finance Minister Moreira Salles attend the Vienna IMF meeting.
     n: '[FRUS 1961–63, XII, doc. 215](https://history.state.gov/historicaldocuments/frus1961-63v12/d215). Made public: FRUS 1961–63, XII (1996). Names: Bernardes, Moreira Salles.'
     tags: [name:bernardes-carlos-alfredo, name:moreira-salles-walther]
+  - id: cal.1961-09-11.latin-america-2
+    when: Sept. 11
+    date: '1961-09-11'
+    place: washington
+    thread: latin-america
+    also: [defense]
+    c: 'Gilpatric to Kennedy: the service schools in the United States and the Canal Zone stress internal security for Latin American officers, 600 in fiscal 1961, about as many as the countries can or will send; the armies there police and officer the police; political indoctrination slight, if any. Gilpatric favors an academy on the FBI''s model.'
+    n: '[FRUS 1961–63, XII, doc. 87](https://history.state.gov/historicaldocuments/frus1961-63v12/d87) (Taylor''s summary, Oct. 7). Made public: FRUS 1961–63, XII (1996). To check: Gilpatric to Kennedy, Sept. 11, 1961, National Security Files, Meetings and Memoranda, NSAM 88, Kennedy Library (cited by FRUS 1961–63, XII, doc. 87 n.2). See [[cal.1961-09-05.latin-america]]. Names: Gilpatric, Kennedy. Check: the place, taken from the government.'
+    tags: [name:gilpatric-roswell-l, name:kennedy-john-f]
   - id: cal.1961-09-11.afghanistan
     when: Sept. 11
     date: '1961-09-11'
@@ -4929,6 +5124,15 @@ entries:
     tags: [name:moreira-salles-walther, name:bernardes-carlos-alfredo]
     aliases: [cal.1961-09-12.latin-america-3]
     time_zone: America/New_York
+  - id: cal.1961-09-12.latin-america-3
+    when: Sept. 12
+    date: '1961-09-12'
+    place: washington
+    thread: latin-america
+    also: [intelligence, defense]
+    c: 'Cabell to Kennedy: the CIA has a modest program training selected senior Latin American security officers in the United States, and resident advisers in a few countries.'
+    n: '[FRUS 1961–63, XII, doc. 87](https://history.state.gov/historicaldocuments/frus1961-63v12/d87) (Taylor''s summary, Oct. 7; five lines on the advisers not declassified). Made public: FRUS 1961–63, XII (1996). To check: Cabell to Kennedy, Sept. 12, 1961, National Security Files, NSAM 88, Kennedy Library (cited by FRUS 1961–63, XII, doc. 87 n.5). See [[cal.1961-09-05.latin-america]]. Names: Cabell, Kennedy. Check: the place, taken from the government.'
+    tags: [name:cabell-charles-p, name:kennedy-john-f]
   - id: cal.1961-09-12.latin-america-2
     when: Sept. 12
     date: '1961-09-12'
@@ -5480,8 +5684,19 @@ entries:
     thread: china-nuclear-diplomacy
     c: 'George McGhee, chairman of the State Department''s Policy Planning Council, to Rusk: a way to blunt the effect of a Chinese bomb is to encourage, even help, India to make nuclear weapons; India''s first device is near testing. A plan for Jerome Wiesner, the President''s science adviser, to sound the head of India''s Atomic Energy Commission on a visit is dropped for fear of the name of a spreader of nuclear arms. He would have a friendly Asian state explode a device first, India the likeliest; officers of FE, S/AE, NEA and INR concur, with doubts on technical help, law, secrecy, fallout, a peaceful use, Pakistan and a Chinese plea for more Soviet help; Nehru''s words of Aug. 31 at Belgrade against any test would make his consent hard to get, though he might see India''s interest; Galbraith puts the chance at one in fifty; Galbraith opposes an approach to Nehru, though Wiesner might ask Bhabha. A covert information program would blunt the Chinese explosion, which an unagreed estimate has possible as early as 1961.'
     n: '[FRUS 1961–63, VII–IX, microfiche supp., doc. 51](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d51) (the memorandum, Sept. 13, partly illegible: it recommends authorizing exploration of a sounding of Bhabha by Wiesner; the estimate is WIE 13–2–60). [[w.qian-xiangli-lishi-de-bianju]], 445. Made public: FRUS 1961–63, VII–IX, microfiche supp. (1997). Names: McGhee, Rusk, Wiesner, Galbraith, Nehru, Bhabha. Check: Qian says the plan was dropped; the memorandum of Sept. 13 recommends exploring it.'
-    tags: [name:mcghee-george-c, name:rusk-dean, name:wiesner-jerome-b, a:polity:in, name:galbraith-john-kenneth, name:nehru-jawaharlal, name:bhabha-homi-j]
+    tags: [name:mcghee-george-c, name:rusk-dean, name:wiesner-jerome-b, name:galbraith-john-kenneth, name:nehru-jawaharlal, name:bhabha-homi-j]
     aliases: [cal.1961-09-13.china-nuclear]
+    conflict:
+      - field: c
+        ours: 'George McGhee, chairman of the State Department''s Policy Planning Council, to Rusk: a way to blunt the effect of a Chinese bomb is to encourage, even help, India to make nuclear weapons; India''s first device is near testing. A plan for Jerome Wiesner, the President''s science adviser, to sound the head of India''s Atomic Energy Commission on a visit is dropped for fear of the name of a spreader of nuclear arms. He would have a friendly Asian state explode a device first, India the likeliest; officers of FE, S/AE, NEA and INR concur, with doubts on technical help, law, secrecy, fallout, a peaceful use, Pakistan and a Chinese plea for more Soviet help; Nehru''s words of Aug. 31 at Belgrade against any test would make his consent hard to get, though he might see India''s interest; Galbraith puts the chance at one in fifty; Galbraith opposes an approach to Nehru, though Wiesner might ask Bhabha. A covert information program would blunt the Chinese explosion, which an unagreed estimate has possible as early as 1961.'
+        theirs: 'George McGhee, chairman of the State Department''s Policy Planning Council, to Rusk: a way to blunt the effect of a Chinese bomb is to encourage, even help, India to make nuclear weapons; India''s first device is near testing. A plan for Jerome Wiesner, the President''s science adviser, to sound the head of India''s Atomic Energy Commission on a visit is dropped for fear of the name of a spreader of nuclear arms. McGhee''s paper of Sept. 13 puts a Chinese explosion as early as 1962; by McGhee''s account Galbraith would at most agree to Wiesner, visiting India, asking Bhabha what it would do to India''s program.'
+        base: 'George McGhee, chairman of the State Department''s Policy Planning Council, to Rusk: a way to blunt the effect of a Chinese bomb is to encourage, even help, India to make nuclear weapons; India''s first device is near testing. A plan for Jerome Wiesner, the President''s science adviser, to sound the head of India''s Atomic Energy Commission on a visit is dropped for fear of the name of a spreader of nuclear arms.'
+        from: git merge lists/cal/196109.yaml
+      - field: n
+        ours: '[FRUS 1961–63, VII–IX, microfiche supp., doc. 51](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d51) (the memorandum, Sept. 13, partly illegible: it recommends authorizing exploration of a sounding of Bhabha by Wiesner; the estimate is WIE 13–2–60). [[w.qian-xiangli-lishi-de-bianju]], 445. Made public: FRUS 1961–63, VII–IX, microfiche supp. (1997). Names: McGhee, Rusk, Wiesner, Galbraith, Nehru, Bhabha. Check: Qian says the plan was dropped; the memorandum of Sept. 13 recommends exploring it.'
+        theirs: '[FRUS 1961–63, VII, doc. 80](https://history.state.gov/historicaldocuments/frus1961-63v07/d80) (n.1: the paper''s date, the estimate, Galbraith; part not declassified). [[w.qian-xiangli-lishi-de-bianju]], 445. Made public: FRUS 1961–63, VII (1995). To check: McGhee to Rusk, Sept. 13, 1961, S/P Chron 1960-1961, Department of State (cited by FRUS 1961–63, VII, doc. 80 n.1). See [[cal.1961-10-07.china-nuclear-diplomacy]]. Names: McGhee, Rusk, Wiesner, Galbraith, Bhabha.'
+        base: '[[w.qian-xiangli-lishi-de-bianju]], 445. Made public: by 2008 ([[w.qian-xiangli-lishi-de-bianju]], 445). To check: McGhee''s memorandum. Names: McGhee, Rusk, Wiesner. Check: the day.'
+        from: git merge lists/cal/196109.yaml
   - id: cal.1961-09-13.congo
     when: Sept. 13
     date: '1961-09-13'
@@ -5527,6 +5742,14 @@ entries:
     c: 'Kennan, part one of his report: Yugoslav conduct at the Belgrade conference and its possible causes.'
     n: '[FRUS 1961–63, XVI, doc. 97](https://history.state.gov/historicaldocuments/frus1961-63v16/d97) n.1 (telegram 485, Sept. 13; Central Files, 396.1-BE/9-1361). Made public: FRUS 1961–63, XVI (1994). To check: telegram 485. See [[cal.1961-09-15.yugoslavia]]. Names: Kennan.'
     tags: [name:kennan-george-f]
+  - id: cal.1961-09-13.yugoslavia-2
+    when: Sept. 13
+    date: '1961-09-13'
+    place: belgrade
+    thread: yugoslavia
+    c: Kennan talks with Foreign Minister Popović on U.S.-Yugoslav relations.
+    n: '[FRUS 1961–63, XVI, doc. 104](https://history.state.gov/historicaldocuments/frus1961-63v16/d104) (n.1). Made public: FRUS 1961–63, XVI (1994). To check: telegram 486 from Belgrade, Sept. 13, Central Files 396.1-BE/9-1361 (cited by FRUS 1961–63, XVI, doc. 104 n.1). Names: Kennan, Popović. Check: the place.'
+    tags: [name:kennan-george-f, name:popovic-koca]
   - id: cal.1961-09-13.berlin-and-vienna-3
     when: Sept. 13
     date: '1961-09-13'
@@ -5630,6 +5853,13 @@ entries:
     c: 'CIA weekly review: Khrushchev, more conciliatory this week, takes the neutralists'' appeal as a chance to press for four-power talks but holds to a German treaty and a free city; his reported guarantee probably meant to keep Nehru at work; accepting Nehru''s plan would open the way to de facto acceptance of a separate treaty; the UN a last resort; testing statements used on Berlin; Nehru likely to raise the plan in Washington in November, if not before; also Soviet military announcements.'
     n: '[FRUS 1961–63, V, doc. 118](https://history.state.gov/historicaldocuments/frus1961-63v05/d118). Made public: FRUS 1961–63, V (1998). To check: [[w.sulzberger-last-of-the-giants]], 788–803; *Pravda*, Sept. 9 and 11, 1961; *Documents on Disarmament, 1961*, 384–91 (cited by FRUS 1961–63, V, doc. 118 nn.1–7); *Izvestia*, Sept. 12, 1961 (the Warsaw Pact meeting; n.6). Names: Khrushchev, Nehru.'
     tags: [name:khrushchev-nikita-s, name:nehru-jawaharlal]
+  - id: cal.1961-09-14.berlin-and-vienna-15
+    when: Sept. 14
+    date: '1961-09-14'
+    thread: berlin-and-vienna
+    c: Rusk discusses with Kennedy the answer to a Soviet or East German closing of the Friedrichstrasse crossing to Allied traffic; the decision goes into National Security Action Memorandum 94.
+    n: '[FRUS 1961–63, XIV, doc. 178](https://history.state.gov/historicaldocuments/frus1961-63v14/d178) ("On September 14, 1961"; the memorandum''s date printed as Sept. 14, 1960). The memorandum: FRUS 1961–63, XIV, doc. 148 (n.2; not read). Made public: FRUS 1961–63, XIV (1993). Names: Rusk, Kennedy.'
+    tags: [name:rusk-dean, name:kennedy-john-f]
   - id: cal.1961-09-14.berlin-and-vienna-4
     when: By Sept. 14
     date: '1961-09-14'
@@ -6080,10 +6310,10 @@ entries:
     time: 1961-09-15T17:00Z
     place: nevada
     thread: testing
-    c: First U.S. underground test of the series in Nevada.{1}
-    n: '[U.S. Department of Energy, *United States Nuclear Tests, July 1945 through September 1992*, DOE/NV-209, rev. 16 (2015), 16–17](https://www.osti.gov/servlets/purl/1351809#page=36); [FRUS 1961–63, VII, doc. 74](https://history.state.gov/historicaldocuments/frus1961-63v07/d74). [[w.sorensen-kennedy]], 620 (the tests began almost immediately); [[w.reeves-president-kennedy]], 228. See [[cal.1961-09-01.testing]].'
+    c: First U.S. underground test of the series in Nevada.{1} It vents radioactive steam, contaminating one of the two main tunnel complexes at the Nevada site.{2}
+    n: '[U.S. Department of Energy, *United States Nuclear Tests, July 1945 through September 1992*, DOE/NV-209, rev. 16 (2015), 16–17](https://www.osti.gov/servlets/purl/1351809#page=36); [FRUS 1961–63, VII, doc. 74](https://history.state.gov/historicaldocuments/frus1961-63v07/d74). [[w.sorensen-kennedy]], 620 (the tests began almost immediately); [[w.reeves-president-kennedy]], 228. [FRUS 1961–63, VII, doc. 79](https://history.state.gov/historicaldocuments/frus1961-63v07/d79) (Seaborg''s letter of Oct. 7). See [[cal.1961-09-01.testing]].'
     src:
-      c: 8a2449a4
+      c: 0ed5413c
       rows:
         - 'https://www.osti.gov/servlets/purl/1351809#page=36: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d74: 1'
@@ -6510,6 +6740,14 @@ entries:
     time_range:
       - 1961-09-15T14:05Z
       - 1961-09-15T14:20Z
+  - id: cal.1961-09-15.latin-america-panama-3
+    when: Sept. 15
+    date: '1961-09-15'
+    place: washington
+    thread: latin-america-panama
+    c: Kennedy asks Rusk for a special working group to prepare recommendations on improving relations with Panama.
+    n: '[FRUS 1961–63, XII, doc. 398](https://history.state.gov/historicaldocuments/frus1961-63v12/d398) (Rusk''s reply, Oct. 9). Made public: FRUS 1961–63, XII (1996). To check: Kennedy''s memorandum of Sept. 15, 1961, NSAM 95 (cited by FRUS 1961–63, XII, doc. 398). Names: Kennedy, Rusk. Check: the place, taken from the government.'
+    tags: [name:kennedy-john-f, name:rusk-dean]
   - id: cal.1961-09-15.latin-america-panama-2
     when: Sept. 15
     date: '1961-09-15'
@@ -6636,6 +6874,14 @@ entries:
     c: 'Kennan, part two of his report on Yugoslavia''s conduct at the nonaligned conference (part one Sept. 13): the turn toward Soviet positions had not the whole government''s approval, perhaps opposed in the delegation, chiefly Djerdja, perhaps Kardelj. No answer would let down those who warned of American reaction; a petulant one would rouse the friendly public. Officials to show the Yugoslavs they chose a road not truly neutral, in conflict with ours, with sorrow rather than anger, expecting little and no longer discussing world problems as with a friend; Yugoslavs in America still shown every courtesy.'
     n: '[FRUS 1961–63, XVI, doc. 97](https://history.state.gov/historicaldocuments/frus1961-63v16/d97). Made public: FRUS 1961–63, XVI (1994). Names: Kennan, Djerdja, Kardelj.'
     tags: [name:kennan-george-f, name:djerdja, name:kardelj-edvard]
+  - id: cal.1961-09-15.yugoslavia-3
+    when: Sept. 15
+    date: '1961-09-15'
+    place: belgrade
+    thread: yugoslavia
+    c: Kennan delivers the U.S. aide-memoire to the Foreign Ministry, to Mates.
+    n: '[FRUS 1961–63, XVI, doc. 104](https://history.state.gov/historicaldocuments/frus1961-63v16/d104) (and n.1). Made public: FRUS 1961–63, XVI (1994). To check: telegram 498 from Belgrade, Sept. 15, Central Files 396.1-BE/9-1561. Names: Kennan, Mates. Check: the place.'
+    tags: [name:kennan-george-f, name:mates-leo]
   - id: cal.1961-09-15.yugoslavia-2
     when: Sept. 15
     date: '1961-09-15'
@@ -7028,6 +7274,14 @@ entries:
     n: '[FRUS 1961–63, V, doc. 117](https://history.state.gov/historicaldocuments/frus1961-63v05/d117) (n.4: the text not printed there). To check: American Foreign Policy: Current Documents, 1961, 656–58 (cited by FRUS 1961–63, V, doc. 117 n.4). Names: Khrushchev, Sukarno, Keita.'
     tags: [name:khrushchev-nikita-s, name:sukarno, name:keita-modibo]
     aliases: [cal.1961-09-16.berlin-and-vienna-4]
+  - id: cal.1961-09-16.berlin-and-vienna-4
+    when: Sept. 16
+    date: '1961-09-16'
+    thread: berlin-and-vienna
+    also: [soviet-union, indonesia]
+    c: 'Khrushchev to Indonesia''s Foreign Minister Subandrio: willing to "accommodate" Kennedy but not to infringe East German sovereignty; access to West Berlin to be guaranteed by separate documents attached to the peace treaty, signed by the GDR and the USSR.'
+    n: '[FRUS 1961–63, V, doc. 122](https://history.state.gov/historicaldocuments/frus1961-63v05/d122) (supplements his line to Nehru and Spaak; the place not given). Made public: FRUS 1961–63, V (1998). See [[cal.1961-10-05.berlin-and-vienna-4]]. Names: Khrushchev, Subandrio, Kennedy.'
+    tags: [name:khrushchev-nikita-s, name:subandrio, name:kennedy-john-f, ok:fields-place]
   - id: cal.1961-09-16.thailand
     when: Sept. 16
     date: '1961-09-16'
@@ -8637,6 +8891,15 @@ entries:
     c: Nitze and White House staff agree to drop from the UN address the paragraph on handing over medium jet bombers, keeping that on fissionable material. A draft from McNamara to Kennedy, not sent, records it.
     n: '[FRUS 1961–63, VII, doc. 72](https://history.state.gov/historicaldocuments/frus1961-63v07/d72) (n.6). Made public: FRUS 1961–63, VII (1995). To check: attachments to Nitze to McNamara, Sept. 20, RG 330, FRC 65 A 3464 (cited by FRUS 1961–63, VII, doc. 72 n.6). See [[cal.1961-09-15.testing-2]]. Names: Nitze, McNamara, Kennedy. Check: the day of the draft.'
     tags: [name:nitze-paul, name:mcnamara-robert-s, name:kennedy-john-f]
+  - id: cal.1961-09-19.testing-2
+    when: Sept. 19
+    date: '1961-09-19'
+    place: washington
+    thread: testing
+    also: [defense]
+    c: Seaborg to Kennedy, with a follow-on nuclear test program after the approved NOUGAT series; its Pershing and second-generation Minuteman warheads planned as low-yield mock-up tests.
+    n: '[FRUS 1961–63, VII–IX, microfiche supp., doc. 59](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d59) (Seaborg''s letter of Oct. 10). Made public: FRUS 1961–63, VII–IX, microfiche supp. (1997). To check: Seaborg to Kennedy, Sept. 19, 1961, with its program (cited by FRUS 1961–63, VII–IX, microfiche supp., doc. 59). Names: Seaborg, Kennedy. Check: the place, taken from the government.'
+    tags: [name:seaborg-glenn-t, name:kennedy-john-f]
   - id: cal.1961-09-19.yugoslavia
     when: Sept. 19
     date: '1961-09-19'
@@ -9110,6 +9373,14 @@ entries:
     c: Wells of INR describes, to U. Alexis Johnson, Goodwin's memorandum as the record of the points made to Miró Cardona.
     n: '[FRUS 1961–63, X, doc. 261](https://history.state.gov/historicaldocuments/frus1961-63v10/d261) (n.0). Made public: FRUS 1961–63, X (1997). Names: Wells, Johnson, Goodwin, Miró Cardona. Check: the place.'
     tags: [name:h-bartlett-wells, name:johnson-u-alexis, name:goodwin-richard-n, name:miro-cardona-jose]
+  - id: cal.1961-09-20.latin-america
+    when: Sept. 20
+    date: '1961-09-20'
+    place: washington
+    thread: latin-america-colombia
+    c: Ambassador Sanz takes up with Assistant Secretary Woodward Colombia's need for more military aid for internal security.
+    n: '[FRUS 1961–63, X–XII, microfiche supplement, doc. 55](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d55) (his conversation of Sept. 20 recalled; President Lleras attaching a high priority). Made public: FRUS 1961–63, X–XII, microfiche supplement (1998). Names: Sanz de Santamaría, Woodward, Lleras. Check: the place.'
+    tags: [name:sanz-de-santamaria-carlos, name:woodward-robert-f, name:lleras-camargo-alberto]
   - id: cal.1961-09-20.egypt
     when: Sept. 20
     date: '1961-09-20'
@@ -9137,6 +9408,15 @@ entries:
     c: 'The Joint Chiefs to McNamara against the Foster Plan: no deposit of 30 medium jet bombers apiece with the UN for destruction, and no transfer of fissionable material to international control before every producer''s production verifiably stops.'
     n: '[FRUS 1961–63, VII, doc. 72](https://history.state.gov/historicaldocuments/frus1961-63v07/d72) (n.6). Made public: FRUS 1961–63, VII (1995). To check: the memorandum, RG 330, FRC 65 A 3464, Atomic 400.112 (cited by FRUS 1961–63, VII, doc. 72 n.6). See [[cal.1961-09-15.testing-2]]. Names: McNamara.'
     tags: [name:mcnamara-robert-s]
+  - id: cal.1961-09-20.testing-3
+    when: Sept. 20
+    date: '1961-09-20'
+    place: washington
+    thread: testing
+    also: [defense]
+    c: 'Gilpatric and Seaborg to Kennedy, a joint AEC–Defense report on where to test: be ready at once for low-yield atmospheric tests in Nevada, in three months for large ones at Eniwetok; study wholly airborne tests; asks authority to prepare for atmospheric testing.'
+    n: '[FRUS 1961–63, VII–IX, microfiche supp., doc. 59](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d59) (Seaborg''s letter of Oct. 10); [FRUS 1961–63, VII, doc. 79](https://history.state.gov/historicaldocuments/frus1961-63v07/d79) (the report of Sept. 20, on resuming atmospheric tests); [FRUS 1961–63, VII, doc. 82](https://history.state.gov/historicaldocuments/frus1961-63v07/d82) (its page 10 asked authority to prepare). Made public: FRUS 1961–63, VII (1995). To check: [FRUS 1961–63, VII, doc. 74](https://history.state.gov/historicaldocuments/frus1961-63v07/d74). Names: Gilpatric, Seaborg, Kennedy. Check: the place, taken from the government.'
+    tags: [name:gilpatric-roswell-l, name:seaborg-glenn-t, name:kennedy-john-f]
   - id: cal.1961-09-20.foreign-aid
     when: Sept. 20
     date: '1961-09-20'
@@ -9900,7 +10180,7 @@ entries:
     date: '1961-09-22'
     thread: peace-corps
     also: [robert-kennedy]
-    c: Peace Corps Act signed, [75 Stat. 612](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg612.pdf).{1} Juvenile delinquency act signed the same day, [75 Stat. 572](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg572.pdf), Robert Kennedy's committee behind it.{2}
+    c: Peace Corps Act signed, [75 Stat. 612](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg612.pdf).{1} Juvenile delinquency act signed the same day, [75 Stat. 572](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg572.pdf), Robert Kennedy's committee behind it.{2} Congress authorized $40 million for the Corps and appropriated $30 million.{3}
     n: 'Statutes (K–J Cong. II.J.2). Opinion: [1 Op. O.L.C. Supp. 240](https://www.justice.gov/olc/file/477221/dl#page=256) (1961), Katzenbach to the Criminal Division, Oct. 10: 18 U.S.C. 1913 did not bar Moyers''s calls on Members for the Peace Corps bill. [[w.schlesinger-robert-kennedy-and-his]], 409–13 (the delinquency act and the committee; not the Peace Corps); [[w.sundquist-politics-and-policy]], 118 (the delinquency act, cleared by Rules 8–7; not the day); [[w.hr-rep-88-914]], 104 (the delinquency act). Check: Sundquist, 118, has the delinquency act enacted in August. To check: [[w.lemann-promised-land]] (on the delinquency program as seed of community action). Names: Robert Kennedy.'
     src:
       c: 0d254537
@@ -9912,6 +10192,39 @@ entries:
         - 'w.sundquist-politics-and-policy 118: 2'
         - 'w.hr-rep-88-914 104: ?'
     tags: [name:kennedy-robert-f, name:kennedy-john-f]
+    conflict:
+      - field: n
+        ours: 'Statutes (K–J Cong. II.J.2). Opinion: [1 Op. O.L.C. Supp. 240](https://www.justice.gov/olc/file/477221/dl#page=256) (1961), Katzenbach to the Criminal Division, Oct. 10: 18 U.S.C. 1913 did not bar Moyers''s calls on Members for the Peace Corps bill. [[w.schlesinger-robert-kennedy-and-his]], 409–13 (the delinquency act and the committee; not the Peace Corps); [[w.sundquist-politics-and-policy]], 118 (the delinquency act, cleared by Rules 8–7; not the day); [[w.hr-rep-88-914]], 104 (the delinquency act). Check: Sundquist, 118, has the delinquency act enacted in August. To check: [[w.lemann-promised-land]] (on the delinquency program as seed of community action). Names: Robert Kennedy.'
+        theirs: 'Statutes (K–J Cong. II.J.2). Opinion: [1 Op. O.L.C. Supp. 240](https://www.justice.gov/olc/file/477221/dl#page=256) (1961), Katzenbach to the Criminal Division, Oct. 10: 18 U.S.C. 1913 did not bar Moyers''s calls on Members for the Peace Corps bill. [[w.schlesinger-robert-kennedy-and-his]], 409–13 (the delinquency act and the committee; not the Peace Corps); [[w.sundquist-politics-and-policy]], 118 (the delinquency act, cleared by Rules 8–7; not the day). [FRUS 1961–63, VII–IX, microfiche supp., doc. 395](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d395) (the authorization and appropriation). Check: Sundquist, 118, has the delinquency act enacted in August. To check: [[w.lemann-promised-land]] (on the delinquency program as seed of community action). Names: Robert Kennedy.'
+        base: 'Statutes (K–J Cong. II.J.2). Opinion: [1 Op. O.L.C. Supp. 240](https://www.justice.gov/olc/file/477221/dl#page=256) (1961), Katzenbach to the Criminal Division, Oct. 10: 18 U.S.C. 1913 did not bar Moyers''s calls on Members for the Peace Corps bill. [[w.schlesinger-robert-kennedy-and-his]], 409–13 (the delinquency act and the committee; not the Peace Corps); [[w.sundquist-politics-and-policy]], 118 (the delinquency act, cleared by Rules 8–7; not the day). Check: Sundquist, 118, has the delinquency act enacted in August. To check: [[w.lemann-promised-land]] (on the delinquency program as seed of community action). Names: Robert Kennedy.'
+        from: git merge lists/cal/196109.yaml
+      - field: src
+        ours:
+          c: 0d254537
+          rows:
+            - 'https://www.justice.gov/olc/file/477221/dl#page=256: 1, 2'
+            - 'https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg612.pdf: 1'
+            - 'https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg572.pdf: 2'
+            - 'w.schlesinger-robert-kennedy-and-his 409–13: 2'
+            - 'w.sundquist-politics-and-policy 118: 2'
+            - 'w.hr-rep-88-914 104: ?'
+        theirs:
+          c: 5d487b38
+          rows:
+            - 'https://www.justice.gov/olc/file/477221/dl#page=256: 1, 2'
+            - 'https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg612.pdf: 1'
+            - 'https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg572.pdf: 2'
+            - 'w.schlesinger-robert-kennedy-and-his 409–13: 2'
+            - 'w.sundquist-politics-and-policy 118: 2'
+        base:
+          c: 0d254537
+          rows:
+            - 'https://www.justice.gov/olc/file/477221/dl#page=256: 1, 2'
+            - 'https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg612.pdf: 1'
+            - 'https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg572.pdf: 2'
+            - 'w.schlesinger-robert-kennedy-and-his 409–13: 2'
+            - 'w.sundquist-politics-and-policy 118: 2'
+        from: git merge lists/cal/196109.yaml
     short: the act
     time_range:
       - 1961-09-22T13:00Z
@@ -10282,6 +10595,32 @@ entries:
     n: '[FRUS 1961–63, XXV, doc. 41](https://history.state.gov/historicaldocuments/frus1961-63v25/d41) (n.2). Made public: FRUS 1961–63, XXV (2001). To check: Bowles to Kennedy, on NSAM 91, Department of State, S/S-NSC Files, Lot 72 D 316, NSAM 91 (cited by FRUS 1961–63, XXV, doc. 41 n.2). Names: Bowles, Kennedy. Check: the place.'
     tags: [name:bowles-chester, name:kennedy-john-f]
     aliases: [cal.1961-09-22.white-house-2]
+  - id: cal.1961-09-22.testing
+    when: Sept. 22
+    date: '1961-09-22'
+    place: washington
+    thread: testing
+    c: 'Bundy to the Atomic Energy Commission: the President approves its program for resuming tests, and wants the schedule speeded if possible.'
+    n: '[FRUS 1961–63, VII, doc. 79](https://history.state.gov/historicaldocuments/frus1961-63v07/d79) (Seaborg''s letter of Oct. 7). Made public: FRUS 1961–63, VII (1995). To check: Bundy to the Commission, Sept. 22, 1961, not found by the editors (cited by FRUS 1961–63, VII, doc. 79 n.1). Names: McGeorge Bundy, Kennedy. Check: the place, taken from the government.'
+    tags: [name:bundy-mcgeorge, name:kennedy-john-f]
+  - id: cal.1961-09-22.economy
+    when: Sept. 22
+    date: '1961-09-22'
+    place: bonn
+    thread: economy
+    also: [west-germany, defense]
+    c: 'Dowling from Bonn: finish the current talks on German offsets, and raise the cost of reinforcing American forces separately, politically, as common defense. A long-term German procurement commitment cannot be had; the logistics offer gives little leverage, most supplies lying in France. Dowling and McNamara or Gilpatric to put the problems to the Germans before Oct. 17; talks in Bonn once a government is in.'
+    n: '[FRUS 1961–63, IX, doc. 52](https://history.state.gov/historicaldocuments/frus1961-63v09/d52) (Tyler''s summary, Oct. 9). Made public: FRUS 1961–63, IX (1995). To check: Bonn telegram 700, Department of State, Central Files, 811.10/9-2261 (cited by FRUS 1961–63, IX, doc. 52 n.3). Names: Dowling, McNamara, Gilpatric. Check: the day, from the file number.'
+    tags: [name:dowling-walter-c, name:mcnamara-robert-s, name:gilpatric-roswell-l]
+  - id: cal.1961-09-22.yugoslavia
+    when: Sept. 22
+    date: '1961-09-22'
+    place: washington
+    thread: yugoslavia
+    also: [poland]
+    c: At a White House meeting Kennedy decides no export licenses for Yugoslavia and Poland pending review; withheld since Sept. 18.
+    n: '[FRUS 1961–63, XVI, doc. 45](https://history.state.gov/historicaldocuments/frus1961-63v16/d45) (and n.1: no record of the meeting found). Made public: FRUS 1961–63, XVI (1994). Names: Kennedy.'
+    tags: [name:kennedy-john-f]
   - id: cal.1961-09-22.trade
     when: Sept. 22
     date: '1961-09-22'
@@ -10620,6 +10959,15 @@ entries:
       - 1961-09-23T04:00Z
     time_band: morning
     time_zone: Asia/Shanghai
+  - id: cal.1961-09-23.laos
+    when: By Sept. 23
+    date: '1961-09-23'
+    place: vientiane
+    thread: laos
+    also: [britain]
+    c: Addis, Britain's Ambassador, on his own suggests to Souvanna a cabinet of 8 of his, 4 Pathet Lao, 4 of Phoumi's and 4 new moderates; Souvanna will consider it, especially if the King chooses them. Addis concludes he mainly wants to reward the loyal and resents American interference.
+    n: '[FRUS 1961–63, XXIV, doc. 197](https://history.state.gov/historicaldocuments/frus1961-63v24/d197) (n.1; telegram 506 from Vientiane, Sept. 23). Made public: FRUS 1961–63, XXIV (1994). To check: telegram 506 from Vientiane, Sept. 23, Central Files 751J.00/9–2361 (cited by FRUS 1961–63, XXIV, doc. 197 n.1). Names: Addis, Souvanna Phouma, Phoumi, Savang Vatthana. Check: the day.'
+    tags: [name:addis-john-m, name:souvanna-phouma, name:phoumi-nosavan, name:savang-vatthana]
   - id: cal.1961-09-23.europe-and-the-alliance
     when: Sept. 23
     date: '1961-09-23'
@@ -10996,6 +11344,13 @@ entries:
       - 1961-09-24T04:00Z
     time_band: morning
     time_zone: Asia/Shanghai
+  - id: cal.1961-09-24.vietnam-operations
+    when: Sept. 24
+    date: '1961-09-24'
+    place: washington
+    thread: vietnam-operations
+    c: State asks the embassy in Saigon for concrete evidence of a sizeable increase in Viet Cong infiltration from the North.
+    n: '[FRUS 1961–63, I, doc. 152](https://history.state.gov/historicaldocuments/frus1961-63v01/d152) (n.3: telegram 344, Sept. 24). Made public: FRUS 1961–63, I (1988). To check: Department telegram 344, Sept. 24, 1961, Department of State, Central Files, 751K.00/9-2461 (cited by FRUS 1961–63, I, doc. 152 n.3). See [[cal.1961-10-10.vietnam-4]]. Check: the place, taken from the government.'
   - id: cal.1961-09-24.europe-and-the-alliance
     when: Sept. 24–25
     date: '1961-09-24'
@@ -11062,8 +11417,8 @@ entries:
     date: '1961-09-25'
     place: washington
     thread: cyprus
-    c: 'NSAM 98 on Cyprus: a more active American role, to contain and reduce Communist strength; Britain, Greece and Turkey to be urged to do more.'
-    n: '[NSAM No. 98](https://history.state.gov/historicaldocuments/frus1961-63v16/d250) (Sept. 25, 1961); [FRUS 1961–63, XVI, doc. 249](https://history.state.gov/historicaldocuments/frus1961-63v16/d249) (Battle, Sept. 7). See [[cal.1961-08-23.europe-and-the-alliance]]. Names: Kennedy.'
+    c: 'NSAM 98 on Cyprus: a more active American role, to contain and reduce Communist strength; Britain, Greece and Turkey to be urged to do more. Increased aid to Cyprus decided.'
+    n: '[NSAM No. 98](https://history.state.gov/historicaldocuments/frus1961-63v16/d250) (Sept. 25, 1961); [FRUS 1961–63, XVI, doc. 249](https://history.state.gov/historicaldocuments/frus1961-63v16/d249) (Battle, Sept. 7). [FRUS 1961–63, XVI, doc. 251](https://history.state.gov/historicaldocuments/frus1961-63v16/d251) (as Washington telegraphed it). See [[cal.1961-08-23.europe-and-the-alliance]]. Names: Kennedy.'
     tags: [name:kennedy-john-f, name:bundy-mcgeorge, a:polity:cy, a:polity:uk, a:polity:gr, a:polity:tr]
     time_range:
       - 1961-09-25T13:00Z
@@ -11278,6 +11633,14 @@ entries:
     n: '[FRUS 1961–63, V, doc. 121](https://history.state.gov/historicaldocuments/frus1961-63v05/d121) (12:00 noon to 1:25 p.m.; "Nothing of importance came out of the discussion"; "it was a waste of time for us to go over the same ground in general terms"). Made public: FRUS 1961–63, V (1998). Names: Menshikov, Bowles, Khrushchev, Kennedy, Rusk, Gromyko.'
     tags: [name:menshikov-mikhail, name:bowles-chester, name:khrushchev-nikita-s, name:kennedy-john-f, name:rusk-dean, name:gromyko-andrei]
     aliases: [cal.1961-09-25.berlin-and-vienna-5]
+  - id: cal.1961-09-25.berlin-and-vienna-5
+    when: Sept. 25
+    date: '1961-09-25'
+    thread: berlin-and-vienna
+    also: [france]
+    c: 'De Gaulle, by report, half privately to an MRP delegation: hope of keeping the Berlin status quo almost lost, through the Allies'' position, the American above all.'
+    n: '[FRUS 1961–63, XIV, doc. 171](https://history.state.gov/historicaldocuments/frus1961-63v14/d171) (Gavin''s telegram, Oct. 7). Made public: FRUS 1961–63, XIV (1993). Names: de Gaulle.'
+    tags: [name:de-gaulle-charles, ok:fields-place]
   - id: cal.1961-09-25.berlin-and-vienna-2
     when: Sept. 25
     date: '1961-09-25'
@@ -11620,7 +11983,7 @@ entries:
     place: nyc
     thread: testing
     c: Arms Control and Disarmament Act signed, [75 Stat. 631](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg631.pdf).{1} ACDA created;{2} William C. Foster director.{3}
-    n: 'Remarks in New York City Upon Signing Bill Establishing the U.S. Arms Control and Disarmament Agency, [1961 Pub. Papers 626](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=684) (Sept. 26, 1961). Statute (K–J Cong. II.J.2). [[w.poole-joint-chiefs-of-staff]], 82; [[w.solberg-hubert-humphrey]], 217 (the pool lunch; the arms control bill); [[w.rusk-as-i-saw-it-1990]], 250 (the agency; Foster). [[w.humphrey-education-of-a-public-1976]], 251–52 (the bill, Humphrey''s, by his account: the name, the agency within State, its research authority won by one vote; not the signing). To check: [[w.seaborg-kennedy-khrushchev-and-the]]; [[w.clarke-politics-of-arms-control]]. Names: Foster.'
+    n: '[FRUS 1961–63, VII–IX, microfiche supp., doc. 395](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d395) (the Disarmament Agency act approved by Congress). Remarks in New York City Upon Signing Bill Establishing the U.S. Arms Control and Disarmament Agency, [1961 Pub. Papers 626](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=684) (Sept. 26, 1961). Statute (K–J Cong. II.J.2). [[w.poole-joint-chiefs-of-staff]], 82; [[w.solberg-hubert-humphrey]], 217 (the pool lunch; the arms control bill); [[w.rusk-as-i-saw-it-1990]], 250 (the agency; Foster). [[w.humphrey-education-of-a-public-1976]], 251–52 (the bill, Humphrey''s, by his account: the name, the agency within State, its research authority won by one vote; not the signing). To check: [[w.seaborg-kennedy-khrushchev-and-the]]; [[w.clarke-politics-of-arms-control]]. Names: Foster.'
     src:
       c: 899f5491
       rows:
@@ -11873,8 +12236,14 @@ entries:
     date: '1961-09-26'
     place: nyc
     thread: testing
-    c: The Soviet government gives the UN a memorandum on initial disarmament steps.
-    n: '[FRUS 1961–63, XIV, doc. 164](https://history.state.gov/historicaldocuments/frus1961-63v14/d164) (n.4 (U.N. doc. A/4892)). To check: *Documents on Disarmament, 1961*, 496–504 (cited by FRUS 1961–63, XIV, doc. 164 n.4). Made public: FRUS 1961–63, XIV (1993). Check: the place.'
+    also: [soviet-union, united-nations]
+    c: The Soviet government gives the UN a memorandum on initial disarmament steps.{1} It proposes freezing military budgets, renouncing nuclear weapons, banning war propaganda, a NATO–Warsaw Pact nonaggression pact, withdrawing foreign troops, stopping the spread of nuclear weapons, atom-free zones and steps against surprise attack.{2}
+    n: '[FRUS 1961–63, V, doc. 122](https://history.state.gov/historicaldocuments/frus1961-63v05/d122). [FRUS 1961–63, XIV, doc. 164](https://history.state.gov/historicaldocuments/frus1961-63v14/d164) (n.4 (U.N. doc. A/4892)). To check: *Documents on Disarmament, 1961*, 496–504 (cited by FRUS 1961–63, XIV, doc. 164 n.4). Made public: FRUS 1961–63, XIV (1993). Check: the place.'
+    src:
+      c: 238d7ac9
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d164: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d122: 2'
   - id: cal.1961-09-26.west-new-guinea
     when: Sept. 26
     date: '1961-09-26'
@@ -11893,6 +12262,14 @@ entries:
     c: Brubeck's memorandum on the Congo, a presidential record of report, files further background on the fighter authorization.
     n: '[FRUS 1961–63, XX, doc. 120](https://history.state.gov/historicaldocuments/frus1961-63v20/d120) (n.1). Made public: FRUS 1961–63, XX (1994). To check: Brubeck''s memorandum, Sept. 26, S/S-NSC Files: Lot 70 D 265 (cited by FRUS 1961–63, XX, doc. 120 n.1). See [[cal.1961-09-19.congo]]. Names: Brubeck. Check: the place.'
     tags: [name:brubeck-william-h]
+  - id: cal.1961-09-26.congo-4
+    when: Sept. 26
+    date: '1961-09-26'
+    place: washington
+    thread: congo
+    c: State asks Léopoldville how best to persuade Adoula and key ministers to take a conciliatory line to Tshombe and get talks started.
+    n: '[FRUS 1961–63, XX, doc. 130](https://history.state.gov/historicaldocuments/frus1961-63v20/d130) (n.2: telegram 505). To check: telegram 505, Sept. 26, Central Files 770G.00/9-2561 (cited by FRUS 1961–63, XX, doc. 130 n.2). Made public: FRUS 1961–63, XX (1994). Names: Adoula, Tshombe. Check: the place, taken from the government.'
+    tags: [name:adoula-cyrille, name:tshombe-moise]
   - id: cal.1961-09-26.trade
     when: Sept. 26
     date: '1961-09-26'
@@ -11913,6 +12290,14 @@ entries:
     c: 'State''s *Current Economic Developments* on the year to June 30: IDA credits just over $100 million, on 50-year interest-free terms, to India $60 million and Chile $19 million for highways, Sudan $13 million for farming and Honduras $9 million for highways; the Bank lent almost $610 million in 27 loans ($311 million transport, $125 million power, $126 million farming, $48 million industry), $5.7 billion cumulative, more than two-thirds of its lending in transport and power, with $90 million to Pakistan for the Indus works, $70 million to India and $80 million to Japan for railways, power loans in eight countries, steel in Japan and development banks in India and Pakistan; its IFC invested $6.2 million, $44.4 million cumulative.'
     n: '[FRUS 1961–63, IX, doc. 190](https://history.state.gov/historicaldocuments/frus1961-63v09/d190) (IDA: India $60 million and Chile $19 million for roads, Sudan $13 million farming, Honduras $9 million roads, 3/4 percent service charge, 10 years'' grace; Bank: India $70 million and Japan $80 million for railways, Pakistan $90 million for the Indus works, loans in Uganda, Ceylon, Japan, Colombia, Costa Rica, El Salvador, Norway, Yugoslavia, British Guiana, Mexico, Sudan; 292 loans in 57 countries; disbursed $4,320 million, $1,452 million repaid or sold). Made public: FRUS 1961–63, IX (1995).'
     aliases: [cal.1961-09-26.economy-2, cal.1961-09-26.foreign-aid-4]
+  - id: cal.1961-09-26.foreign-aid-4
+    when: Sept. 26
+    date: '1961-09-26'
+    place: washington
+    thread: foreign-aid
+    also: [congress]
+    c: Congress gives final approval to the foreign aid appropriation on the last day of the session, after a long and at times bitter debate over the $7.2 billion in public-debt borrowing the Administration sought for development loans.
+    n: '[FRUS 1961–63, VII–IX, microfiche supp., doc. 395](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d395). See [[cal.1961-09-30.foreign-aid]].'
   - id: cal.1961-09-26.foreign-aid-2
     when: By Sept. 26
     date: '1961-09-26'
@@ -12042,6 +12427,15 @@ entries:
     n: '[FRUS 1961–63, XXIV, doc. 188](https://history.state.gov/historicaldocuments/frus1961-63v24/d188) (to Newport in the President''s weekend reading, Sept. 27; drafts of the second plan, one of Sept. 26 by Wood). Made public: FRUS 1961–63, XXIV (1994). To check: SEATO Plan 5 Plus and drafts, National Defense University, Taylor Papers, T 641–71C, and Kennedy Library, NSF, Southeast Asia: General (cited by FRUS 1961–63, XXIV, doc. 188 nn.1–2). Names: Taylor, Kennedy, Wood. Check: which Wood.'
     tags: [name:taylor-maxwell, name:kennedy-john-f]
     aliases: [cal.1961-09-26.defense]
+  - id: cal.1961-09-26.laos-7
+    when: Sept. 26
+    date: '1961-09-26'
+    place: geneva
+    thread: laos
+    also: [china]
+    c: 'Geneva, restricted session: six items approved; the Chinese delegate blames the West''s delay and the United States, for backing Souvanna''s overthrow; Harriman refutes him. The co-chairmen, China and the United States then decide on informal talks on the ICC''s powers and voting, Laos and SEATO, and the French presence.'
+    n: '[FRUS 1961–63, XXIV, doc. 197](https://history.state.gov/historicaldocuments/frus1961-63v24/d197) (the weekly summary; n.2, telegram 681 from Geneva, Sept. 30). Made public: FRUS 1961–63, XXIV (1994). Names: Souvanna Phouma, Harriman. Check: the day of the co-chairmen''s meeting.'
+    tags: [name:souvanna-phouma, name:harriman-w-averell]
   - id: cal.1961-09-26.laos-3
     when: Sept. 26
     date: '1961-09-26'
@@ -12093,10 +12487,10 @@ entries:
     date: '1961-09-27'
     place: newport
     thread: transition-and-staff
-    c: John McCone named to succeed Dulles at the CIA.{1} First session of the 87th Congress adjourns.{2}
-    n: 'Remarks in Newport Upon Announcing the Appointment of John McCone as Director of the Central Intelligence Agency, [1961 Pub. Papers 631](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=689). [107 Cong. Rec.](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt16/pdf/GPO-CRECB-1961-pt16-4-1.pdf) (1961). The session''s record: CQ Almanac 1961. [[w.sundquist-politics-and-policy]], 90 n.69 (the adjournment); [[w.sorensen-kennedy]], 630–31; [[w.sorensen-kennedy]], 630–31 (Dulles''s voluntary retirement; Fowler Hamilton nearly named; McCone chosen); [[w.jackson-allen-welsh-dulles-vol-1]], 106. To check: [[w.robarge-john-mccone-as-director]]; [[w.grose-gentleman-spy]]. Names: McCone, Dulles. Check: Sundquist, 90 n.69, has the session adjourn Sept. 26. Check: the page.'
+    c: John McCone named to succeed Dulles at the CIA.{1} First session of the 87th Congress adjourns.{2} The session, the longest in ten years, had completed its work on the 26th.{3}
+    n: 'Remarks in Newport Upon Announcing the Appointment of John McCone as Director of the Central Intelligence Agency, [1961 Pub. Papers 631](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=689). [107 Cong. Rec.](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt16/pdf/GPO-CRECB-1961-pt16-4-1.pdf) (1961). The session''s record: CQ Almanac 1961. [[w.sundquist-politics-and-policy]], 90 n.69 (the adjournment); [[w.sorensen-kennedy]], 630–31; [[w.sorensen-kennedy]], 630–31 (Dulles''s voluntary retirement; Fowler Hamilton nearly named; McCone chosen); [[w.jackson-allen-welsh-dulles-vol-1]], 106. [FRUS 1961–63, VII–IX, microfiche supp., doc. 395](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d395) (the session). Check: Current Economic Developments, too, dates the adjournment Sept. 26. To check: [[w.robarge-john-mccone-as-director]]; [[w.grose-gentleman-spy]]. Names: McCone, Dulles. Check: Sundquist, 90 n.69, has the session adjourn Sept. 26. Check: the page.'
     src:
-      c: d30e3fdc
+      c: 8154e3b8
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=689: 1, 2'
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt16/pdf/GPO-CRECB-1961-pt16-4-1.pdf: 1, 2'
@@ -12270,6 +12664,13 @@ entries:
     thread: berlin-and-vienna
     c: State sends a paper on retaliation for restrictions on access and asks Berlin or Bonn to carry out its final coordination.
     n: '[FRUS 1961–63, XIV, doc. 169](https://history.state.gov/historicaldocuments/frus1961-63v14/d169) (n.3, telegram 417, Sept. 27). To check: telegram 417, Sept. 27, 762.00/9-2761 (cited by FRUS 1961–63, XIV, doc. 169 n.3). Made public: FRUS 1961–63, XIV (1993).'
+  - id: cal.1961-09-27.laos
+    when: Sept. 27
+    date: '1961-09-27'
+    thread: laos
+    c: 'Souvanna writes King Savang: loyal to the throne and the King; "strict neutrality" the only solution for Laos, which he feels the United States now accepts.'
+    n: '[FRUS 1961–63, XXIV, doc. 197](https://history.state.gov/historicaldocuments/frus1961-63v24/d197) (the letter dated Sept. 27). Made public: FRUS 1961–63, XXIV (1994). Names: Souvanna Phouma, Savang Vatthana. Check: the place.'
+    tags: [name:souvanna-phouma, name:savang-vatthana]
   - id: cal.1961-09-27.latin-america-panama
     when: Sept. 27
     date: '1961-09-27'
@@ -12516,6 +12917,14 @@ entries:
     c: 'The Saigon embassy: the British mission''s announcement played down there, but officials, Diệm himself, seem more taken with Malaya''s experience. State relays Thompson''s ideas from his Washington talks, the most promising an amnesty and resettlement to draw Việt Cộng defectors and denial of food, above all in the high plateau.'
     n: '[FRUS 1961–63, I, doc. 132](https://history.state.gov/historicaldocuments/frus1961-63v01/d132). Made public: FRUS 1961–63, I (1988). To check: telegrams 414 from Saigon and 351 to Saigon, Sept. 28, Central Files (cited by FRUS 1961–63, I, doc. 132). Names: Diệm, Thompson.'
     tags: [name:ngo-dinh-diem, name:thompson-robert, ok:fields-place]
+  - id: cal.1961-09-28.vietnam-2
+    when: Sept. 28
+    date: '1961-09-28'
+    place: saigon
+    thread: vietnam
+    c: 'The Saigon country team: Diệm has not delegated enough authority to the field command; September did not see "progress toward attainment task force goals of creating viable and increasingly democratic society."'
+    n: '[FRUS 1961–63, I, doc. 155](https://history.state.gov/historicaldocuments/frus1961-63v01/d155) (and n.2, telegram 414). Made public: FRUS 1961–63, I (1988). To check: telegram 414 from Saigon, Sept. 28, Central Files 751K.5-MSP/9-2861; extract in *Pentagon Papers*, Gravel ed., II, 71 (cited by FRUS 1961–63, I, doc. 155 n.2). Names: Diệm.'
+    tags: [name:ngo-dinh-diem]
   - id: cal.1961-09-29.open-housing-wa
     when: Sept. 29
     date: '1961-09-29'
@@ -12547,10 +12956,10 @@ entries:
     place: moscow
     thread: soviet-union
     also: [berlin-and-vienna]
-    c: 'Khrushchev''s first private letter to Kennedy, dated Sept. 29, handed by Bolshakov to Salinger at the Carlyle Hotel, New York, Sept. 30.{1} Berlin and Germany: a special emissary to Moscow, or Thompson, to discuss them.{2}'
-    n: 'FRUS 1961–63, VI, doc. [21](https://history.state.gov/historicaldocuments/frus1961-63v06/d21); V, doc. [120](https://history.state.gov/historicaldocuments/frus1961-63v05/d120). [[w.salinger-with-kennedy]], 198; [[w.fursenko-khrushchevs-cold-war]], 398 (a private letter; Kennan or Thompson as a channel; a quick summit in Moscow); [[w.schlesinger-robert-kennedy-and-his]], 501 (Bolshakov delivered to Salinger on Sept. 30, 1961 the first of the letters Khrushchev initiated as the Berlin crisis subsided; passed thereafter at street corners and bars; not the letter''s date, its contents or the Carlyle Hotel); [[w.salinger-with-kennedy]], 198–99 (Bolshakov at the Carlyle, 3:30 the afternoon after Friday, Sept. 29, with a twenty-six-page letter from Khrushchev to Kennedy on Laos and Berlin; only Bolshakov, Gromyko, Kennedy, Rusk and Salinger know; Adzhubei or Sutukov to interview the President; not the letter''s date or an emissary); [[w.macfarquhar-origins-of-the-cultural]], III, 130 (the twenty-six-page letter, bypassing the foreign ministry). [[w.reeves-president-kennedy]], 238–39 (the letter, by Bolshakov to Salinger). [[w.sorensen-kennedy]], 552 (the first private letter). Made public: [[w.sorensen-kennedy]], 552 (1965). To check: [[w.beschloss-crisis-years]]. See [[cal.1961-05-09.berlin-and-vienna]]. Names: Khrushchev, Bolshakov, Salinger, Thompson.'
+    c: 'Khrushchev''s first private letter to Kennedy, dated Sept. 29, handed by Bolshakov to Salinger at the Carlyle Hotel, New York, Sept. 30.{1} Berlin and Germany: a special emissary to Moscow, or Thompson, to discuss them.{2} On Laos he accuses the United States of trying to dictate the Souvanna government''s members: let the three princes decide; agreed non-interference would let Souvanna form it quickly; glad both want foreign troops out, he says he has instructed his Geneva delegates so.{3}'
+    n: '[FRUS 1961–63, XXIV, doc. 207](https://history.state.gov/historicaldocuments/frus1961-63v24/d207) (editorial note). FRUS 1961–63, VI, doc. [21](https://history.state.gov/historicaldocuments/frus1961-63v06/d21); V, doc. [120](https://history.state.gov/historicaldocuments/frus1961-63v05/d120). [[w.salinger-with-kennedy]], 198; [[w.fursenko-khrushchevs-cold-war]], 398 (a private letter; Kennan or Thompson as a channel; a quick summit in Moscow); [[w.schlesinger-robert-kennedy-and-his]], 501 (Bolshakov delivered to Salinger on Sept. 30, 1961 the first of the letters Khrushchev initiated as the Berlin crisis subsided; passed thereafter at street corners and bars; not the letter''s date, its contents or the Carlyle Hotel); [[w.salinger-with-kennedy]], 198–99 (Bolshakov at the Carlyle, 3:30 the afternoon after Friday, Sept. 29, with a twenty-six-page letter from Khrushchev to Kennedy on Laos and Berlin; only Bolshakov, Gromyko, Kennedy, Rusk and Salinger know; Adzhubei or Sutukov to interview the President; not the letter''s date or an emissary); [[w.macfarquhar-origins-of-the-cultural]], III, 130 (the twenty-six-page letter, bypassing the foreign ministry). [[w.reeves-president-kennedy]], 238–39 (the letter, by Bolshakov to Salinger). [[w.sorensen-kennedy]], 552 (the first private letter). Made public: [[w.sorensen-kennedy]], 552 (1965). To check: [[w.beschloss-crisis-years]]. See [[cal.1961-05-09.berlin-and-vienna]]. Names: Khrushchev, Bolshakov, Salinger, Thompson, Souvanna Phouma.'
     src:
-      c: 4565e760
+      c: 5e9839f8
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v06/d21: 1, 2'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d120: 1, 2'
@@ -12563,7 +12972,8 @@ entries:
         - 'w.salinger-with-kennedy 198–99: ?'
         - 'w.macfarquhar-origins-of-the-cultural III, 130: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 130 n.66: 1'
-    tags: [name:khrushchev-nikita-s, name:kennedy-john-f, name:bolshakov-georgi, name:salinger-pierre, name:thompson-llewellyn-e, a:place:new-york-city, a:place:berlin, a:place:moscow, a:polity:de]
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d207: 3'
+    tags: [name:khrushchev-nikita-s, name:kennedy-john-f, name:bolshakov-georgi, name:salinger-pierre, name:thompson-llewellyn-e, a:place:new-york-city, a:place:berlin, a:place:moscow, a:polity:de, name:souvanna-phouma]
     short: the private letters
   - id: cal.1961-09.oil
     when: Sept.
@@ -12933,6 +13343,32 @@ entries:
     also: [cuba]
     c: At the OAS Council's meeting of ministers, the Brazilian delegate states a foreign policy independent of all blocs, for Third World development, normal relations with Communist states and no outside intervention in Cuba.
     n: '[FRUS 1961–63, XII, doc. 216](https://history.state.gov/historicaldocuments/frus1961-63v12/d216) (n.2, telegram 863 from Rio de Janeiro, Sept. 30). To check: telegram 863 from Rio de Janeiro, Sept. 30 (cited by FRUS 1961–63, XII, doc. 216 n.2). Made public: FRUS 1961–63, XII (1996).'
+  - id: cal.1961-09-29.testing-2
+    when: Sept. 29
+    date: '1961-09-29'
+    place: washington
+    thread: testing
+    also: [defense]
+    c: 'Taylor to McNamara: the President''s attention has been drawn to the fact that the United States has never test-fired a missile with a nuclear warhead, as the Soviet Union may do; asks McNamara whether it is militarily desirable, and should join the test firings.'
+    n: '[FRUS 1961–63, VII, doc. 81](https://history.state.gov/historicaldocuments/frus1961-63v07/d81) (n.1). Made public: FRUS 1961–63, VII (1995). To check: Taylor to McNamara, Sept. 29, 1961, OSD/AE Files, FRC 68 A 6453, 17 AWT WPNS Effects 1961 (cited by FRUS 1961–63, VII, doc. 81 n.1). Names: Taylor, McNamara, Kennedy. Check: the place, taken from the government.'
+    tags: [name:taylor-maxwell, name:mcnamara-robert-s, name:kennedy-john-f]
+  - id: cal.1961-09-29.economy
+    when: Sept. 29
+    date: '1961-09-29'
+    place: washington
+    thread: economy
+    also: [west-germany, defense]
+    c: 'The Treasury''s draft position, with Defense: widen the German offset talks at once to the added cost of reinforcing American forces; a letter from the President to the Chancellor when the new government is in, then a State–Treasury–Defense team under Gilpatric, about Oct. 20, for first "discussions."'
+    n: '[FRUS 1961–63, IX, doc. 52](https://history.state.gov/historicaldocuments/frus1961-63v09/d52) (Tyler''s summary, Oct. 9). Made public: FRUS 1961–63, IX (1995). To check: the Treasury draft of Sept. 29, 1961, Department of State, Central Files, 811.10/9-2961 (cited by FRUS 1961–63, IX, doc. 52 n.2). Names: Gilpatric. Check: the place, taken from the government.'
+    tags: [name:gilpatric-roswell-l]
+  - id: cal.1961-09-29.yugoslavia
+    when: Sept. 29
+    date: '1961-09-29'
+    place: new-york-city
+    thread: yugoslavia
+    also: [press-and-broadcasting, foreign-aid]
+    c: A *New York Times* editorial backs continued "US cooperation with and economic aid to Yugoslavia."
+    n: '[FRUS 1961–63, XVI, doc. 102](https://history.state.gov/historicaldocuments/frus1961-63v16/d102). To check: the editorial. Check: the place.'
   - id: cal.1961-09-29.trade
     when: Sept. 29
     date: '1961-09-29'
@@ -13255,6 +13691,17 @@ entries:
         - 'https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg717.pdf: 1'
         - 'w.kaplan-mcnamara-ascendancy-1961-1965 425: ?'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v09/d116: 2'
+    conflict:
+      - field: c
+        ours: 'Kennedy signs the foreign aid appropriation for fiscal 1962, [Pub. L. 87-329, 75 Stat. 717](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg717.pdf) (H.R. 9033): military assistance $1.6 billion, the conference compromise and the President''s request of Mar. 22. The act appropriates $3,914,600,000, with $1,112,500,000 in development loans and $296,500,000 in development grants: $860.9 million below the administration''s revised request of $4,775,500,000 and $338.9 million below the authorization.'
+        theirs: 'Kennedy signs the foreign aid appropriation for fiscal 1962, [Pub. L. 87-329, 75 Stat. 717](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg717.pdf) (H.R. 9033): military assistance $1.6 billion, the conference compromise and the President''s request of Mar. 22. Of $4.8 billion sought for economic and military aid, $4.2 billion was authorized and about $3.9 billion appropriated, against $3.8 billion the year before.'
+        base: 'Kennedy signs the foreign aid appropriation for fiscal 1962, [Pub. L. 87-329, 75 Stat. 717](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg717.pdf) (H.R. 9033): military assistance $1.6 billion, the conference compromise and the President''s request of Mar. 22.'
+        from: git merge lists/cal/196109.yaml
+      - field: n
+        ours: '[FRUS 1961–63, IX, doc. 116](https://history.state.gov/historicaldocuments/frus1961-63v09/d116) (editorial note; citing *Congressional Quarterly Almanac*, 1961, 310–11). [Pub. L. 87-329, 75 Stat. 717](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg717.pdf) (Sept. 30, 1961) ($1,600,000,000 for military assistance). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 425 (the compromise; "Kennedy''s original 22 March request"). See [[cal.1961-09-01.foreign-aid]]. Check: Kaplan, 425, has Congress vote the sum Sept. 30; the first session adjourned Sept. 27 ([[cal.1961-09-27.transition-and-staff]]), the act approved Sept. 30.'
+        theirs: '[Pub. L. 87-329, 75 Stat. 717](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg717.pdf) (Sept. 30, 1961) ($1,600,000,000 for military assistance). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 425 (the compromise; "Kennedy''s original 22 March request"). [FRUS 1961–63, VII–IX, microfiche supp., doc. 395](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d395) (the totals). See [[cal.1961-09-01.foreign-aid]]. Check: Kaplan, 425, has Congress vote the sum Sept. 30; the first session adjourned Sept. 27 ([[cal.1961-09-27.transition-and-staff]]), the act approved Sept. 30.'
+        base: '[Pub. L. 87-329, 75 Stat. 717](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg717.pdf) (Sept. 30, 1961) ($1,600,000,000 for military assistance). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 425 (the compromise; "Kennedy''s original 22 March request"). See [[cal.1961-09-01.foreign-aid]]. Check: Kaplan, 425, has Congress vote the sum Sept. 30; the first session adjourned Sept. 27 ([[cal.1961-09-27.transition-and-staff]]), the act approved Sept. 30.'
+        from: git merge lists/cal/196109.yaml
   - id: cal.1961-09.europe-and-the-alliance
     when: Sept., end
     date: 1961-09
@@ -13962,6 +14409,57 @@ entries:
     part_of: cal.1961-09.space
     c: 'The plan on weather and navigation: a World Weather Watch and coordinated atmospheric-science and weather-service programs through UNESCO and the WMO; U.S. satellite data and a planned workshop for weather services'' experts; four Transit satellites, tested, to be fully operating in 1962 or 1963 and their ship equipment specified for all. It deplores that the Outer Space Committee set up at the fourteenth session has never met, and asks its revival, members'' terms extended to 1963.'
     n: '[FRUS 1961–63, XXV, doc. 417](https://history.state.gov/historicaldocuments/frus1961-63v25/d417). Made public: FRUS 1961–63, XXV (2001). See [[cal.1961-09.space]].'
+  - id: cal.1961-09-30.testing
+    when: Sept. 30
+    date: '1961-09-30'
+    place: washington
+    thread: testing
+    also: [defense]
+    c: 'Gilpatric to Kennedy: the basis of a proposed American test program, and the data needed that only atmospheric tests can give.'
+    n: '[FRUS 1961–63, VII–IX, microfiche supp., doc. 58](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d58) (Gilpatric''s letter of Oct. 9). Made public: FRUS 1961–63, VII–IX, microfiche supp. (1997). To check: the letter of Sept. 30, 1961 (cited by FRUS 1961–63, VII–IX, microfiche supp., doc. 58). Names: Gilpatric, Kennedy. Check: the place, taken from the government. Check: the signers of the Sept. 30 letter.'
+    tags: [name:gilpatric-roswell-l, name:kennedy-john-f]
+  - id: cal.1961-09-30.latin-america
+    when: Sept. 30
+    date: '1961-09-30'
+    place: washington
+    thread: latin-america
+    also: [defense, foreign-aid]
+    c: 'Bowles to Kennedy, two memoranda: the AID police program, training and help in the countries, cut from $10 million in 1961 to about $9 million in 1962, a fifth for Latin America, and a police academy proposed, perhaps in the Canal Zone; more in foreign military training to foster democratic values, and more in aid for rural reform.{1} The academy preferably in the Caribbean, the Canal Zone or another site.{2}'
+    n: '[FRUS 1961–63, XII, doc. 87](https://history.state.gov/historicaldocuments/frus1961-63v12/d87) (Taylor''s summary, Oct. 7, and n.4). Made public: FRUS 1961–63, XII (1996). To check: Bowles to Kennedy, Sept. 30, 1961, two memoranda, National Security Files, NSAM 88, Kennedy Library (cited by FRUS 1961–63, XII, doc. 87 n.4). See [[cal.1961-09-05.latin-america]]. Names: Bowles, Kennedy. Check: the place, taken from the government.'
+    src:
+      c: 4eec62a8
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v12/d87: 1, 2'
+    tags: [name:bowles-chester, name:kennedy-john-f]
+  - id: cal.1961-09.trade
+    when: Sept.
+    date: 1961-09
+    thread: trade
+    also: [congress]
+    c: The Executive asks Congress to approve disposal of tin from the national stockpile, hoping for action early next session.
+    n: '[FRUS 1961–63, VII–IX, microfiche supp., doc. 395](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d395). Check: the day.'
+  - id: cal.1961-09-30.foreign-aid-3
+    when: Sept. 30
+    date: '1961-09-30'
+    thread: foreign-aid
+    c: The Agency for International Development is set up within State, its regional bureaus much strengthened; Hamilton, its Administrator, ranks as an Under Secretary and answers to the Secretary and the President, who may move ICA, DLF and Inspector General staff to it within sixty days.
+    n: '[FRUS 1961–63, VII–IX, microfiche supp., doc. 395](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d395) (effective Sept. 30). See [[cal.1961-09-04.foreign-aid]]. Names: Hamilton.'
+    tags: [name:hamilton-fowler]
+  - id: cal.1961-09.testing-4
+    when: Sept.
+    date: 1961-09
+    place: new-york-city
+    thread: testing
+    also: [united-nations]
+    c: The mission at the United Nations cables Washington on the forms a resolution on nuclear testing might take, into October.
+    n: '[FRUS 1961–63, VII, doc. 79](https://history.state.gov/historicaldocuments/frus1961-63v07/d79) (n.3). Made public: FRUS 1961–63, VII (1995). To check: cables of the United States Mission to the United Nations, September and October 1961, Department of State, Central Files, 700.5611 (cited by FRUS 1961–63, VII, doc. 79 n.3).'
+  - id: cal.1961-09.latin-america-colombia
+    when: Sept.
+    date: 1961-09
+    thread: latin-america-colombia
+    c: Guerrilla operations in Colombia on the increase, the Vichada incident among them, by the Embassy at Bogotá's account; it counts them among the developments that led to the state of siege of Oct. 11.
+    n: 'Telegram 234 from Bogota, Oct. 12, 1961, [FRUS 1961–63, X–XII, microfiche supplement, doc. 56](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d56) ("Vichada incident (EMBTEL 229)"; the cable gives no date for it; EMBTEL 229 not read). Check: the date of the incident. See [[cal.1961-10-11.latin-america-colombia-2]].'
+    tags: [ok:fields-place]
   - id: cal.1961-09.ghana
     when: Sept.
     date: 1961-09

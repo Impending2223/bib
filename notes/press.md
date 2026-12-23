@@ -69,3 +69,12 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1963-05-23 | *Greensboro Daily News* | editorial | "Prolong the Civil Rights Commission" | the same, 466; run crc-3
 1963-05-27 | *New York Times* | editorial | "Civil Rights Commission": extend it, and make it permanent | the same, 467; run crc-3
 1963-05-28 | *Washington Post* | editorial | "Civil Rights Pilot" | the same, 465; run crc-3
+1961-09 | *New York Times* (Sulzberger) | interview | Khrushchev on atomic weapons in war and a pledge against first use | FRUS 1961-63, V, doc. 122
+1961-09-28 | *Neues Deutschland* | article | "everyone realizes now that there will be negotiations" | FRUS 1961-63, V, doc. 122
+1961-09-29 | *Izvestia* | editorial | a treaty by the end of the year | FRUS 1961-63, V, doc. 122
+1961-10-02 | *Pravda* | news report | the Rusk-Gromyko talks, a US statement that the sessions were cordial | FRUS 1961-63, V, doc. 122
+1964-01-04 | *New York Times* | news report | Holden Roberto has decided to take help from Communist China and others | FRUS 1964-68, XXIV, doc. 413 n.2
+1964-01-08 | *New York Times* | interview, Lengema | the Congo government on Roberto and communist arms | FRUS 1964-68, XXIV, doc. 413
+1964-01-08 | *New York Times* | summary of a CIA report | Soviet growth over two years at less than half the US rate | FRUS 1964-68, XVII, doc. 1 n.2
+1964-01-16 | *New York Times* | news report | Chiari's broadcast on "negotiate without limitations" | FRUS 1964-68, XXXI, doc. 380
+1961-10-09 | Taipei newspapers (not named) | news and comment | a more flexible policy on Outer Mongolia, let discussed | FRUS 1961-63, XXII, doc. 69

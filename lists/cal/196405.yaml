@@ -909,6 +909,12 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v08/d302: 3'
         - 'w.gaulle-lettres-notes-et-carnets-2 Aide-mémoire chronologique, May 4, 1964: 2, 3, 4'
     tags: [name:herter-christian-a, name:johnson-lyndon-b, a:place:geneva, a:polity:us]
+    conflict:
+      - field: n
+        ours: '[FRUS 1964–68, VIII, doc. 302](https://history.state.gov/historicaldocuments/frus1964-68v08/d302) (para 6, the working hypothesis of May 1964). [FRUS 1964–68, VIII, doc. 236](https://history.state.gov/historicaldocuments/frus1964-68v08/d236) (Herter to Johnson, Apr. 29). [[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, May 4, 1964. To check: [[w.preeg-traders-and-diplomats]]; [[w.evans-kennedy-round-in-american]]. See [[cal.1962-10-11.trade]]. Names: Herter, Johnson.'
+        theirs: '[FRUS 1964–68, XIII, doc. 2](https://history.state.gov/historicaldocuments/frus1964-68v13/d2) (n.3: the GATT ministerial negotiations to begin May 4). [FRUS 1964–68, VIII, doc. 302](https://history.state.gov/historicaldocuments/frus1964-68v08/d302) (para 6, the working hypothesis of May 1964). [FRUS 1964–68, VIII, doc. 236](https://history.state.gov/historicaldocuments/frus1964-68v08/d236) (Herter to Johnson, Apr. 29). To check: [[w.preeg-traders-and-diplomats]]; [[w.evans-kennedy-round-in-american]]. See [[cal.1962-10-11.trade]]. Names: Herter, Johnson.'
+        base: '[FRUS 1964–68, VIII, doc. 302](https://history.state.gov/historicaldocuments/frus1964-68v08/d302) (para 6, the working hypothesis of May 1964). [FRUS 1964–68, VIII, doc. 236](https://history.state.gov/historicaldocuments/frus1964-68v08/d236) (Herter to Johnson, Apr. 29). To check: [[w.preeg-traders-and-diplomats]]; [[w.evans-kennedy-round-in-american]]. See [[cal.1962-10-11.trade]]. Names: Herter, Johnson.'
+        from: git merge lists/cal/196405.yaml
     short: the Kennedy Round opens
     time_range:
       - 1964-05-04T08:00Z
@@ -6514,6 +6520,15 @@ entries:
       - 1964-05-24T14:00Z
     time_band: evening
     time_zone: Asia/Shanghai
+  - id: cal.1964-05-24.trade
+    when: May 24
+    date: '1964-05-24'
+    place: washington
+    thread: trade
+    also: [soviet-union]
+    c: 'Bundy to Johnson: poor prospect of another wheat sale in the next months unless Soviet weather turns sour; the Soviets found the last trade difficult and unrewarding and will not put the United States first.'
+    n: '[FRUS 1964–68, XIV, doc. 8](https://history.state.gov/historicaldocuments/frus1964-68v14/d8) (n.5). Made public: FRUS 1964–68, XIV (2001). To check: Bundy to Johnson, May 24, 1964, Johnson Library, NSF, Memos to the President, Vol. 4 (cited by FRUS 1964–68, XIV, doc. 8 n.5). Names: McGeorge Bundy, Johnson. Check: the place. Check: the year; the note gives "a May 24 memorandum".'
+    tags: [name:bundy-mcgeorge, name:johnson-lyndon-b]
   - id: cal.1964-05-25.court
     when: May 25
     date: '1964-05-25'
@@ -8341,6 +8356,16 @@ entries:
     c: 'The *Guangming ribao* 光明日報, before it prints Ai Hengwu 艾恒武 and Lin Qingshan 林青山''s article, sends the clean proofs to Kang Sheng 康生. He sees "a problem at a glance": Ai and Lin are "Yang Xianzhen 楊獻珍''s mouthpieces."'
     n: '[[w.qian-xiangli-lishi-de-bianju]], 393. Made public: [[w.qian-xiangli-lishi-de-bianju]], 393 (2008). See [[cal.1964-05-29.china-leadership-4]]. Names: Kang Sheng, Yang Xianzhen, Ai Hengwu, Lin Qingshan. Check: the day: the book says only "before" the article appeared.'
     tags: [polity:prc, name:kang-sheng, name:yang-xianzhen, name:ai-hengwu, name:lin-qingshan]
+  - id: cal.1964-05-29.portugal
+    when: May 29
+    date: '1964-05-29'
+    thread: portugal
+    also: [africa, united-nations]
+    follows:
+      - cal.1963-12-11.portugal
+    c: U Thant reports to the Security Council on the effort for self-determination in Portugal's territories.
+    n: '[FRUS 1964–68, XII, doc. 147](https://history.state.gov/historicaldocuments/frus1964-68v12/d147) (n.3). To check: S/5727 (cited by FRUS 1964–68, XII, doc. 147 n.3). Names: U Thant. Check: that the report went to the Council.'
+    tags: [name:u-thant]
   - id: cal.1964-05-29.press-and-broadcasting-2
     when: May 29
     date: '1964-05-29'
