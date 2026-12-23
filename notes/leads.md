@@ -3776,3 +3776,8 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - Whether the Attorney General's briefing of Jan. 28, 9:50 a.m. (XXXIII, doc. 448), was on Cyprus or on his Asian trip: `cal.1964-01-28.cyprus-4`.
 - "Colonel Lam" (I, doc. 20): FRUS's editors take him to be Lâm Văn Phát: `cal.1964-01-29.vietnam-saigon-3`.
 - "Wang" at Warsaw (XXX, doc. 10), "Wilson" at Saigon (I, doc. 20), "Richard Murphy" (XXI, doc. 222), "Assistant Secretary Johnson" (VIII, doc. 2): `cal.1964-01-29.china`, `cal.1964-01-30.vietnam-saigon`, `cal.1964-01-20.middle-east`, `cal.1964-03-30.economy`.
+## FRUS Apr. 1-8, 1966 (frus-1966-04-1, Sonnet and Haiku readers, merged Dec. 23, 2026)
+- XXVII, doc. 180: the memorandum on efforts to reactivate the ICC, not attached (NSF, Memos to the President, Rostow, vol. I): `cal.1966-04-02.cambodia`.
+- XXXIII, docs. 75 and 80, and Mosher and Harr, *Programming Systems and Foreign Affairs Leadership*, 146-57, on the Hitch Committee: `cal.1966-06.transition-and-staff`.
+- XXX, doc. 142, to which doc. 138 n.3 sends for Cline's own account of the talk with Chiang: `cal.1966-04-05.taiwan`.
+- XXII, docs. 124 and 126, the Shah's and Johnson's letters that doc. 128 sends to: `cal.1966-04-07.middle-east-iran-arms`.
