@@ -2818,3 +2818,13 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - The draft government list of Dec. 23, 1965: most names are unconfirmed in the book.
 - The speech of Jan. 27, 1965 at Delhi and the draft Franco-American treaty of Feb. 23, 1965: when and whether sent or given.
 - The Nov. 1964 telegram to Algiers: its day and the candidate's name are blank in the book.
+
+### De Gaulle, *Discours et messages*, vol. 5, the year 1966 (patches `2026-12-22-discours-5-1966-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
+- The messages of Johnson (Dec. 31, 1965) and de Gaulle's reply (Feb. 9, 1966), which the editor says will not be made public (note 41): whether either was later published.
+- The text of the Franco-Soviet Declaration of June 30, 1966 (note 76): not read.
+- The day and place of the Polynesian nuclear test de Gaulle watched (the chronology gives it within Sept. 3-15), and the days of the visits to Port-Vila and Guadeloupe.
+- The days of Couve de Murville's visit to Sofia (the Oct. 13 toast) and of the Bulgarian foreign minister's and deputy premier's visits to Paris.
+- No thread for Nepal or Belgium: the entries stand in `south-asia` and `europe-and-the-alliance`.
+- Jacques Tauraa and Gaston Flosse (French Polynesia): for the people register's next pass.
+- The gazetteer's rows for French territories (Djibouti, Nouméa, Papeete, Pirae, Taravao, Port-Vila) carry `in: fr`; the territory parents in `sources/polities.yaml` are for the session.
+
