@@ -2972,3 +2972,10 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - The State that signed the fair housing agreement and the SCOPE issue of Jan. 20, 1964 (418); the House passage of the counsel bill for indigent defendants, its day (422); the Greenville repeal, its day (442); H.R. 980, H.R. 4544, the H.R. 405 report.
 - Congressional Record, July 29, 1963, for who inserted the citations of NAACP leaders (488).
 - The Philadelphia court order on the Mummers Parade, and *U.S. News* on Dilworth (488, 496); Gastonia's all-America city award (450).
+
+## House Rules hearings on H.R. 7152, pt. 2 (rules-2, the four Haiku readers, merged Dec. 23, 2026)
+### National
+- The days, not given by the pages read, of: the Colorado sit-in at the Governor's office (323); Powell's White House visit on fair employment (332-33); Monroe County's Hill-Burton refusal and the Michigan dependent-children matter (355); Poff's "voluntary desegregation in my district" (377); Judge Michie's remand of the Danville cases (395-96); Truman's remark on enforcing civil rights laws (428-29).
+- The Attorney General's answer on the Mrs. Murphy exemption (375), from the Judiciary hearings; not read.
+- Colmer's Bedford, Ind., and Area Redevelopment anecdotes, "a few years ago" (469-70, 503).
+- The Calvary Baptist pastor of Roswell, N.M., not named (584).

@@ -46,3 +46,7 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1963-05-23 | *Greensboro Daily News* | editorial | "Prolong the Civil Rights Commission" | the same, 466; run crc-3
 1963-05-27 | *New York Times* | editorial | "Civil Rights Commission": extend it, and make it permanent | the same, 467; run crc-3
 1963-05-28 | *Washington Post* | editorial | "Civil Rights Pilot" | the same, 465; run crc-3
+1963-06-02 | *Greensboro Daily News* | editorial | the civil rights package's greatest fault: sweeping authority to Federal officials | *Civil Rights: Hearings on H.R. 7152 before the House Committee on Rules*, pt. 2, 602-03 (Fountain); run rules-2
+1964-01-16 | David Lawrence | column, "Former Philadelphia Mayor Speaks Plainly to Negroes" | Dilworth's remarks on the Negro and his leaders | *Civil Rights: Hearings on H.R. 7152 before the House Committee on Rules*, pt. 2, 428 (Ashmore); run rules-2
+1964-01-25 | *New York Times* | article, Leonard Buder, "Manhasset Told to End Pupil Bias" | Judge Zavatt's order on de facto segregation | *Civil Rights: Hearings on H.R. 7152 before the House Committee on Rules*, pt. 2, 518-20 (Cramer); run rules-2
+1964-01-27 | Atlanta daily papers | full-page paid statement, Atlanta Restaurant Association | restaurateurs keep the choice of whom they serve | *Civil Rights: Hearings on H.R. 7152 before the House Committee on Rules*, pt. 2, 591-92 (Flynt); run rules-2
