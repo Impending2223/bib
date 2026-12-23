@@ -2677,3 +2677,9 @@ Not found in the calendar; each from memory, to be found in a source before it i
 ### Sources not reached
 
 - cal.1960-11-05.thailand-2: the day Sarit opened negotiations with the Soviet Union; [[w.toye-laos]], 151, may date it.
+
+## Laos, Sept. 1960 (hammarskjold-6, merged Dec. 23, 2026)
+
+### Sources not reached
+
+- cal.1960-09-28.laos-2: who the "Gen. Sing" at Luang Prabang is; left untagged.
