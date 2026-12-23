@@ -2632,3 +2632,28 @@ Not found in the calendar; each from memory, to be found in a source before it i
 ### Units not yet compared
 
 - The whole items behind the entries of names-checks-1 were read only around the names (C1, C5).
+
+## Laos, Aug. 1960 (hammarskjold-4, merged Dec. 23, 2026)
+
+### Units not yet compared
+
+- The Hammarskjöld letters pinned on these days run past them: Zellweger's and Granger's letters and memoranda of Aug. 25, Aug. 31, Sept. 1 and Sept. 30, and the Department's release of Sept. 10 (555-7000043, -7000045, -7000047, -7000048). Their other matter not compared with the calendar (cal.1960-08-19.laos-3, cal.1960-08-19.laos-8, cal.1960-08-18.vietnam-diplomacy, cal.1960-08-22.laos-11).
+
+## FRUS of Mar. 26-31, 1961 (frus-1961-03-6, merged Dec. 23, 2026)
+
+### Sources not reached
+
+- cal.1961-03-25.laos-2: telegram 3950 to Paris, Mar. 25 (Kennedy to de Gaulle), and Tosec 27, de Gaulle's letter of Mar. 26 (FRUS 1961-63, XXIV, doc. 40, nn.1, 2).
+- cal.1961-03-25.laos-3: Tosec 12 to Bangkok, Mar. 25 (XXIV, doc. 42, n.1); cal.1961-03-28.laos-4: Secto 25 (XXIII, doc. 3, n.1).
+- cal.1961-03-25.laos-4: CM-156-61, Lemnitzer to McNamara (XXIV, doc. 45, n.1).
+- cal.1961-04-01.congo: Tweedy's telegram 32898 to Leopoldville (FRUS 1964-68, XXIII, doc. 80).
+- cal.1961-03-22.indonesia-2: the two attachments of Bissell's paper (XXIII, doc. 155), not printed.
+- cal.1961-03-28.africa-algeria-morocco: Williams's paper on the Moroccan bases (XXI, doc. 112, n.1); cal.1961-03-22.africa-algeria-morocco: the memorandum of conversation, 751S.00/3-2261, and the ambassador's name.
+- cal.1961-05-05.cuba: NSC Record of Action 2422-l; cal.1961.foreign-aid-11: the Science Advisory Committee panel's report, in the Supplement (IX, doc. 103).
+- cal.1961-04-12.foreign-aid: 1961 Public Papers 258.
+
+### Units no source read dates
+
+- cal.1961-03-27.middle-east: whether the lunch of Mar. 28 on the two Iran papers met (XVII, doc. 27).
+- cal.1961-03-31.latin-america: the date of the IDB's Rio de Janeiro conference.
+- cal.1961-03-31.united-nations: whether Sadruddin Khan accepted the Deputy post.
