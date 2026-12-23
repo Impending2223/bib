@@ -4039,3 +4039,7 @@ Undated in the book, for another source:
 ## CQ Weekly Report, Apr. 22, 1960 (Sonnet reader, merged Dec. 23, 2026)
 - cal.1960-04-21.foreign-aid: the House vote on H.R. 11510, 243–130 (CQ pp. 657, 700) or 243–131 (the line): Congressional Record.
 - cal.1960-02-29.economy-3: the day Thomas introduced H.R. 10743, Feb. 29 or Feb. 26 (CQ p. 690): Congressional Record.
+
+## CQ Weekly Report, Apr. 29, 1960 (Sonnet reader, merged Dec. 23, 2026)
+- State finance (CQ pp. 707-710): the fiscal 1959 tables by State, for the State finance blocks if the span is extended.
+- cal.1960-04-26.specials and cal.1960-04-26.specials-2: CQ's almost complete shares (p. 717) differ from the entries'.
