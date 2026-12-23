@@ -3757,3 +3757,22 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - Undated in the editor's notes 4, 13, 15, 24, 28, 29, 36, 37: d'Astier a "progressive" journalist; Auburtin's works on de Gaulle; Perroux's standing; Dansette on the ORTF program committee; Levy-Solal the family's doctor; Charles-Roux at *Elle* and *Vogue* and with Druon on *Les Rois maudits*; Conte a former deputy and secretary of state.
 - Given names not in the volume: Dauge, Dlimi, Mondjo, Picquet, Tirant.
 - No thread yet for Denmark (`cal.1966-10-04.france`); Dahomey, Togo, Upper Volta, Chad, the Central African Republic, Senegal, Niger, Cameroon, Madagascar, Gabon and Congo (Brazzaville) wait under Africa.
+## FRUS Oct. 19-21, 1961 (frus-1961-10-7, Sonnet and Haiku readers, merged Dec. 23, 2026)
+- The papers FRUS cites and no run has read are behind "To check:" in their entries and in the witness registry (the Athens, London, Belgrade and Tunis telegrams, the McGarr briefing notes, JCSM-731, the Steeves contingency paper).
+- Bowles's separate report on the meetings of chiefs of mission at Lima and San José (XII, doc. 34), and the days of the meetings: `cal.1961-10-19.latin-america-2`.
+- Taylor, *Swords and Plowshares*, 239, on the tour of Oct. 21 (no card): `cal.1961-10-21.vietnam`.
+- The Nhu-Rostow talk, no record found (I, doc. 182 n.2): `cal.1961-10-19.vietnam-4`.
+- The Special Group minutes of Oct. 20, Kennedy Library (X, doc. 268 n.0): `cal.1961-10-20.cuba`.
+- XXI, doc. 179 n.3: Walmsley's telegram 601: `cal.1961-10-26.africa`.
+- Bennett of the Athens embassy, and Rallis and Pipinelis of the cabinet (XVI, docs. 320-321, surnames alone): `cal.1961-10-19.greece`, `cal.1961-11-06.greece`.
+- Bryant, Hyler, Freestone and Brig. Gen. La (I, doc. 179): `cal.1961-10-20.vietnam-2`.
+- "Kim," "Tran qui Buu," "Lt. Col. Thao," "Maitre Dzu," marginal notes of I, doc. 181, and "Durby": `cal.1961-10-20.vietnam-7`, `cal.1961-10-20.vietnam-6`.
+## FRUS Jan. 29-31, 1964 (frus-1964-01-7, Sonnet and Haiku readers, merged Dec. 23, 2026)
+- The telegrams, memoranda and reports FRUS cites and no run has read are behind "To check:" in their entries and in the witness registry.
+- *Department of State Bulletin*, Feb. 24, 1964, 300-302, Bunker's statement to the OAS Council: `cal.1964-01-31.latin-america-panama-2`.
+- Webb's interim report of Dec. 13, 1963, not found (XXXIV, doc. 22 n.3): `cal.1963-12-13.space`.
+- The date of the grenade attack in Aden, which XXI, doc. 51, only recalls: `cal.1964-01-30.middle-east-6`.
+- The date of the microwave beam on the Moscow embassy (X, doc. 8): `cal.1961.intelligence-6`.
+- Whether the Attorney General's briefing of Jan. 28, 9:50 a.m. (XXXIII, doc. 448), was on Cyprus or on his Asian trip: `cal.1964-01-28.cyprus-4`.
+- "Colonel Lam" (I, doc. 20): FRUS's editors take him to be Lâm Văn Phát: `cal.1964-01-29.vietnam-saigon-3`.
+- "Wang" at Warsaw (XXX, doc. 10), "Wilson" at Saigon (I, doc. 20), "Richard Murphy" (XXI, doc. 222), "Assistant Secretary Johnson" (VIII, doc. 2): `cal.1964-01-29.china`, `cal.1964-01-30.vietnam-saigon`, `cal.1964-01-20.middle-east`, `cal.1964-03-30.economy`.

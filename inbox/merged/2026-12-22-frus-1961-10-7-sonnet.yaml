@@ -8,15 +8,7 @@ ops:
     in: ly
 - add:
     entry:
-      id: cal.thread.latin-america-el-salvador
-      s: El Salvador
-      c: 'El Salvador: its government, its landowning families, and the United States there.'
-      parent: latin-america
-    section: th
-    after: cal.thread.latin-america-dominican-republic
-- add:
-    entry:
-      id: cal.1961-10-20.vietnam
+      id: cal.1961-10-20.vietnam-8
       when: Oct. 20
       date: '1961-10-20'
       place: saigon
@@ -74,7 +66,7 @@ ops:
       id: cal.1961-10-19.latin-america
       when: Oct. 19
       date: '1961-10-19'
-      thread: latin-america
+      thread: latin-america-mexico
       also:
       - berlin-and-vienna
       - united-nations
@@ -145,42 +137,14 @@ ops:
       - name:coerr-wymberley-de-r
       - name:castro-fidel
       - name:johnson-u-alexis
-- add:
-    entry:
-      id: cal.1961-09.cuba
-      when: Sept.
-      date: 1961-09
-      thread: cuba
-      at: before 1961-09-14
-      c: 'In the first half of September the White House reaffirms its confidence in Miró Cardona, refuses him a
-        U.S. commitment to invade and the Council exclusive hold over all underground groups, and offers what he
-        accepts: about $1 million a year, supplements case by case, a broader Council, underground groups willing
-        to work with him to be dealt with through him, secrecy; his other requests, among them money for the exile
-        groups through the Council, "would not present insurmountable problems." Months before, it had asked him
-        to broaden the Council.'
-      n: '[FRUS 1961–63, X, doc. 267](https://history.state.gov/historicaldocuments/frus1961-63v10/d267). "During
-        the first half of September." Made public: FRUS 1961–63, X (1997). Names: Miró Cardona.'
-      tags:
-      - name:miro-cardona-jose
-- add:
-    entry:
-      id: cal.1961-09-14.cuba
-      when: Sept. 14
-      date: '1961-09-14'
-      place: washington
-      thread: cuba
-      follows:
-      - cal.1961-09.cuba
-      c: 'Kennedy to Miró Cardona, to stop his resignation taking effect: confidence in his leadership of the Cuban
-        Revolutionary Council, admiration for his service, hope he will lead until Cuba is free; problems with Washington
-        can be worked out. State delivers it with oral confirmation of the September arrangement.'
-      n: '[FRUS 1961–63, X, doc. 262](https://history.state.gov/historicaldocuments/frus1961-63v10/d262) (the letter).
-        Seen and approved by Hurwitch, Vallon, Coerr, Woodward, Braddock and Wollam. The delivery, with oral confirmation
-        of the September arrangement, and the resignation: [FRUS 1961–63, X, doc. 267](https://history.state.gov/historicaldocuments/frus1961-63v10/d267).
-        Made public: FRUS 1961–63, X (1997). Names: Kennedy, Miró Cardona.'
-      tags:
-      - name:kennedy-john-f
-      - name:miro-cardona-jose
+- add-words:
+    id: cal.1961-09-14.cuba
+    after: end
+    words: 'By ARA''s later account the letter is to stop a resignation, and State delivers it with oral confirmation
+      of the September arrangement, which Miró Cardona had accepted: about $1 million a year, supplements case by
+      case, a broader Council, secrecy; and the assurance that his other requests, funds for the exile groups through
+      the Council among them, "would not present insurmountable problems."'
+    text: '[FRUS 1961–63, X, doc. 267](https://history.state.gov/historicaldocuments/frus1961-63v10/d267)'
 - add:
     entry:
       id: cal.1961-11-13.cuba
@@ -659,7 +623,7 @@ ops:
       also:
       - foreign-aid
       follows:
-      - cal.1961-10-09.trade
+      - cal.1961-10-09.trade-2
       c: 'Hodges to Rusk, on export controls on U.S. goods used abroad in wares for the Soviet bloc: he has had
         a policy and lists put before the Advisory Committee on Export Policy, then perhaps the Export Control Review
         Board. Present controls give little protection, narrowly drawn and little known. He did not mean to impose
@@ -695,7 +659,7 @@ ops:
       - name:mcnamara-robert-s
 - add:
     entry:
-      id: cal.1961-10-09.trade
+      id: cal.1961-10-09.trade-2
       when: Oct. 9
       date: '1961-10-09'
       place: washington
@@ -849,7 +813,7 @@ ops:
       also:
       - west-germany
       follows:
-      - cal.1961-10-17.berlin-and-vienna-2
+      - cal.1961-10-17.berlin-and-vienna-3
       c: 'Bruce to Kennedy, asked for his views: the West''s position in Berlin was always minimal, more vulnerable
         since Aug. 13, morale sinking; all that could be traded is recognition of East Germany or concessions at
         Bonn''s and America''s expense, and recognition would be dishonor; the 1954 Paris treaties bind. Driving
@@ -886,7 +850,7 @@ ops:
       - name:khrushchev-nikita-s
 - add:
     entry:
-      id: cal.1961-10-17.berlin-and-vienna-2
+      id: cal.1961-10-17.berlin-and-vienna-3
       when: Oct. 17
       date: '1961-10-17'
       place: washington
@@ -1021,7 +985,7 @@ ops:
       id: cal.1961-10-15.africa
       when: Oct. 15–18
       date: '1961-10-15'
-      thread: africa
+      thread: tunisia
       also:
       - france
       c: 'Williams in Tunisia. Bourguiba, 75 minutes, on Bizerte: its effects will last while France refuses to
@@ -1041,11 +1005,11 @@ ops:
       - ok:fields-place
 - add:
     entry:
-      id: cal.1961-10-20.africa
+      id: cal.1961-10-20.africa-2
       when: Oct. 20
       date: '1961-10-20'
       place: benghazi
-      thread: africa
+      thread: tunisia
       also:
       - france
       - africa-algeria-morocco
@@ -1083,9 +1047,9 @@ ops:
       when: Oct. 26
       date: '1961-10-26'
       place: tunis
-      thread: africa
+      thread: tunisia
       follows:
-      - cal.1961-10-20.africa
+      - cal.1961-10-20.africa-2
       c: Walmsley, from Tunis, supports Williams's observations and conclusions on Tunisia.
       n: '[FRUS 1961–63, XXI, doc. 179](https://history.state.gov/historicaldocuments/frus1961-63v21/d179). n.3.
         Made public: FRUS 1961–63, XXI (1995). To check: Tunis telegram 601, Oct. 26, 1961, Central Files 110.15-WI/10-2661
@@ -1099,7 +1063,7 @@ ops:
       when: Sept. 29
       date: '1961-09-29'
       place: bizerte
-      thread: africa
+      thread: tunisia
       also:
       - france
       c: 'France and Tunisia sign an agreement at Bizerte: French forces to pull back Oct. 1–3 to the positions
@@ -1130,7 +1094,7 @@ ops:
       - name:ball-george-w
 - add:
     entry:
-      id: cal.1961-09-22.africa-algeria-morocco
+      id: cal.1961-09-22.africa-algeria-morocco-2
       when: Sept. 22
       date: '1961-09-22'
       place: washington
@@ -1158,7 +1122,7 @@ ops:
       - defense
       - france
       follows:
-      - cal.1961-09-22.africa-algeria-morocco
+      - cal.1961-09-22.africa-algeria-morocco-2
       c: 'The Joint Chiefs to McNamara (JCSM-731-61): French and NATO installations in Algeria a valuable asset,
         whose loss would seriously limit Western forces; neutral control a dangerous opening on NATO''s southern
         flank; hostile hands would threaten east-west lines through the Mediterranean to the Middle East and U.S.
@@ -1370,7 +1334,7 @@ ops:
       when: Oct. 1–3
       date: '1961-10-01'
       place: bizerte
-      thread: africa
+      thread: tunisia
       also:
       - france
       follows:
