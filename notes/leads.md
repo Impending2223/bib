@@ -2855,3 +2855,27 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 ### To identify
 - "Senator Long" (p. 15); "Mr. White" (p. 85); the witness Courts (p. 107); Spaulding and Wheeler of Durham (p. 83); "Shell Air Force Base" (p. 175); "Harvey Grant" (p. 173); the South Carolina committee's June meeting (p. 172).
 - Ervin's account of a witness "several years ago" (p. 107): the hearing and its day.
+
+## Civil Rights Commission hearings, S. 1117 and S. 1219, June 5, 6 and 12, 1963 (crc-2, five readers, merged Dec. 23, 2026)
+
+Page cites are of w.civil-rights-commission-hearings-1963.
+
+### Sources not reached
+- *New York Times*, June 11, 1963 (the 46 lawyers, p. 329; a New York police official's speech, p. 331) and the *Wall Street Journal* editorial of June 11 (p. 327).
+- Luther Carter's interview with Burke Marshall (pp. 285, 287): paper and day.
+- The American Law Division's letter to Ervin on cross-examination (pp. 322, 324); whether the hearing's appendix prints it (appendix, p. 335 on, not read).
+- Pub. L. No. 87-264's extension of the Commission (75 Stat. 545) has no calendar entry: an entry from the statute, Sept. 21, 1961.
+- The Commission's 1961 report (Voting, p. 139; Justice, pp. 112-13; final chapter, p. 95 on) and its release days.
+- The *Congressional Directory*'s lists of the Commission (pp. 319-20, read by Bloch).
+
+### Units no source read dates
+- The Commission's Newark hearing (Case, p. 182); the Detroit hearing's days (cal.1960.civil-rights-the-executive).
+- The President's words that he had no power to cut off aid "in a general way" (pp. 191, 211): occasion, presumably Apr. 24 (cal.1963-04-24.laos).
+- Robert Kennedy's remark on Birmingham and Sanford's Good Neighbor Council (p. 216); the President's May message to the American Jewish Committee (p. 214).
+- The Mississippi lawyer's and circuit clerk's answers to the Commission (pp. 195, 213).
+- The suits in five impacted areas and the base schools in eight (Howe, pp. 262-63).
+- Cooke's consultations on the Prince Edward County case (p. 287); Hannah's Atlanta anecdote (p. 244).
+- Whether the Commission met June 18 (p. 257).
+
+### To identify
+- Schwulst of the Bowery Savings Bank (p. 242); the "William White" of p. 272 (taken as William S. White; column and date); "Mr. Hancock", Attorney General of Maine (pp. 288-89); Miss Rosenberg (p. 309).

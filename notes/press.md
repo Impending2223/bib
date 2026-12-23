@@ -34,3 +34,9 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1963-04-21 | *Chicago Tribune* | editorial, "Built-In Conflict" | the President rightly cannot accept the Commission's suggestion | the same, 73, 157-58
 1963-04-21 | *Los Angeles Times* | editorial, "Wrong Way With Mississippi" | the cutoff would unbalance the constitutional order | the same, 74, 158-59
 1963-05-19 | *Washington Star* | report | a Negro mother at the Birmingham recorder's court | the same, 17
+1963-05-13 | *New York Herald Tribune*, European edition | news | conditions in Alabama | *Civil Rights Commission: Hearings on S. 1117 and S. 1219*, 281 (Cooke); run crc-2
+1963-05-14 | *Daily Telegraph* | news | the Army moves 3,000 troops in Alabama | *Civil Rights Commission: Hearings on S. 1117 and S. 1219*, 280 (Cooke); run crc-2
+1963-05-16 | *Daily Telegraph* | news | "Police State Conditions in Alabama"; its correspondent Mabel Elliott arrested | *Civil Rights Commission: Hearings on S. 1117 and S. 1219*, 281 (Cooke); run crc-2
+1963-05 | *Le Monde*; *Paris Match*; *Oxford Mail* | news and pictures | Birmingham; "U.S. Race Trouble Spreads" | *Civil Rights Commission: Hearings on S. 1117 and S. 1219*, 280-81 (Cooke); run crc-2
+1963-06-11 | *New York Times* | news | "Forty-Six Lawyers Urge Wallace To Stand Aside in Alabama University" | *Civil Rights Commission: Hearings on S. 1117 and S. 1219*, 329 (Bloch); run crc-2
+1963-06-11 | *Wall Street Journal* | editorial | a law to demolish housing segregation would coerce ferociously | *Civil Rights Commission: Hearings on S. 1117 and S. 1219*, 327 (Ervin); run crc-2
