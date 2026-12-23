@@ -13,7 +13,7 @@ b18-buchanan-3 | same | 289-end, with the postscript and appendix | |
 b18-witcover-res-1 | `w.witcover-resurrection-of-richard-nixon` | 13-82 | 4 | reading
 b18-witcover-res-2 | same | 83-254, in two or three runs | 4 |
 b18-witcover-res-3 | same | 255-360 | 4 | merged Dec. 22 (80 added)
-b18-witcover-res-4 | same | 361-466 | 4 |
+b18-witcover-res-4 | same | 361-466 | 4 | reading
 b18-ambrose-2 | `w.ambrose-nixon`, vol. 2 | 11-132 (1963-67) | 20 |
 b18-ambrose-3 | same | 133-245 (1968 to the inauguration) | 20 |
 b18-gellman-c-1, -2, -3 | `w.gellman-campaign-of-the-century` | 1-118; 119-216; 217-323 | 22, 30 |
