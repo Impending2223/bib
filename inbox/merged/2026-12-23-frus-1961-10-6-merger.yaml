@@ -1,0 +1,28 @@
+patch: frus-1961-10-6-merger
+by: 'frus-1961-10-6 (merger, Sonnet), Dec. 23, 2026'
+ops:
+- add:
+    entry:
+      id: cal.1961-10-18.west-new-guinea-2
+      when: Oct. 18
+      date: '1961-10-18'
+      thread: west-new-guinea
+      also: [indonesia]
+      place: washington
+      c: 'State instructs Jones to encourage Sukarno to be flexible on West New Guinea, stressing Dutch willingness to give up sovereignty and the shift of public opinion in the Netherlands, positive elements the Indonesians can exploit if they "played their cards right."'
+      n: '[FRUS 1961–63, XXIII, doc. 199](https://history.state.gov/historicaldocuments/frus1961-63v23/d199) (n.1: telegram 393 to Djakarta). Made public: FRUS 1961–63, XXIII (1994). To check: telegram 393 to Djakarta, Central Files 656.9813/10–761 (cited by FRUS 1961–63, XXIII, doc. 199 n.1). Names: Jones, Sukarno. Check: the date; the note dates the telegram Oct. 18, its file number reads 10–761, and Jones had acted on it by the morning of Oct. 18 in Djakarta. Check: the place, taken from the government.'
+      tags: [name:jones-howard-p, name:sukarno]
+- follows:
+    id: cal.1961-10-18.west-new-guinea
+    add: [cal.1961-10-18.west-new-guinea-2]
+    basis: 'Jones seeing Sukarno on its instructions ([FRUS 1961–63, XXIII, doc. 199](https://history.state.gov/historicaldocuments/frus1961-63v23/d199))'
+- add-words:
+    id: cal.1961-10-18.laos
+    after: end
+    words: 'Souvanna is refusing Souphanouvong, but the question may well hamper the talks: Western support cannot go to a Royal government under the Paris Agreements if Defense or Interior goes to the Pathet Lao.'
+    text: '[FRUS 1961–63, XXIV, doc. 209](https://history.state.gov/historicaldocuments/frus1961-63v24/d209)'
+- add-words:
+    id: cal.1961-10-16.vietnam-4
+    after: end
+    words: 'Diệm is also thinking of inviting Chinese: he has taken up an expedient against his own convictions, apparently willing to accept the loss of stature as an independent, self-reliant national leader.'
+    text: '[FRUS 1961–63, I, doc. 171](https://history.state.gov/historicaldocuments/frus1961-63v01/d171)'

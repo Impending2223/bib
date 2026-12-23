@@ -170,7 +170,7 @@ Entered: Barnett's inaugural, Jan. 19 (cal.1960-01-19.mississippi-2); Williams's
 
 Cite added: cal.1960-01-07.congress-2 (Simpson's death, `on: date`). The Simpson row is the existing `richard-m-simpson`; a row of mine for the same man was removed before the patch was written.
 
-Already entered elsewhere: the Dinners with Ike of Jan. 27 are told by cal.1960-01-27.dinner-with-ike and cal.1960-01-27.republican-party, in the inbox of the reader cq-1960-01-01-haiku, not yet in the tree. The cite of this page to them is a lead below, for the merger.
+Already entered elsewhere: the Dinners with Ike of Jan. 27 are told by cal.1960-01-27.dinner-with-ike and cal.1960-01-27.republican-party-3, in the inbox of the reader cq-1960-01-01-haiku, not yet in the tree. The cite of this page to them is a lead below, for the merger.
 
 Register: no new rows on this page. Keys used: barnett-ross-r, williams-g-mennen, charles-a-boyle, richard-m-simpson, young-stephen-m, eisenhower-dwight-d, nixon-richard-m, ken-hechler, john-d-hoblitzell-jr, siler-eugene, hal-e-short, robert-humphreys.
 

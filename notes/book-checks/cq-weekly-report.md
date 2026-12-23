@@ -4,7 +4,7 @@ Card `w.cq-weekly-report`. The owner's Drive scans (no text layer): XVIII no. 3,
 
 ## The copies, Jan. 1960 to Oct. 1963
 
-Listed on the Drive, Dec. 23, 2026 (folder "Congressional Quarterly", `1ivc4W2CL2WZCX7zk5PPnEgBV5Dsv_y1r`; the ids: `notes/drive-inventory.tsv` and the inventories of Nov. 25 and Dec. 1). 1960: every issue but four, Aug. 5, 12, 19 and 26 (nos. 32-35; of Aug. 5 only the supplement), with supplements of Apr. 1, May 6, June 24 and Aug. 5. The second copy of Sept. 23, 1960 (named 1960-09-23a), is another number, the Special Report "Congress - 1960." 1961: all 52. 1962: four supplements only (May 4, Oct. 5 in two files, Oct. 26). 1963: nothing before Nov. 1. Missing: Aug. 5 (the regular issue), 12, 19 and 26, 1960; every regular issue of 1962; January to October 1963.
+Listed on the Drive, Dec. 23, 2026 (folder "Congressional Quarterly", `1ivc4W2CL2WZCX7zk5PPnEgBV5Dsv_y1r`; the ids: `notes/drive-inventory.tsv` and the inventories of Nov. 25 and Dec. 1). 1960: every issue but four, Aug. 5, 12, 19 and 26 (nos. 32-35; of Aug. 12 only the supplement), with supplements of Apr. 1, May 6, June 24 and Aug. 12. The last is named 1960-08-05 on the Drive, but its pages (1394-1431) print "Week ending Aug. 12, 1960": it is cited as Aug. 12. The second copy of Sept. 23, 1960 (named 1960-09-23a), is another number, the Special Report "Congress - 1960." 1961: all 52. 1962: four supplements only (May 4, Oct. 5 in two files, Oct. 26). 1963: nothing before Nov. 1. Missing: Aug. 5, 12 (the regular issue), 19 and 26, 1960; every regular issue of 1962; January to October 1963.
 
 ## The OCR texts
 
@@ -75,6 +75,23 @@ issue | Drive id of the text
 1961-02-17 | `1gK_sl6Z6zokcXSgQ1IaLrvdX0jkwpUSz`
 1961-02-24 | `16IOUIEdwdCsBwTrpgkRHa3bEIm69EP_2`
 1961-03-03 | `1gpr4ZrU5Z8FLNdw_WrRJdVolpRdZY9Hu`
+1961-03-10 | `1WtB_X9b7cH3sJL28TKKPNzQElMNzzydU`
+1961-03-17 | `1T26ASG7ROS1moHa0MdqX-XiI-cIjY34b`
+1961-03-24 | `11gTIO3vh3l-d0hXkUMHkwUefW90PnFpU`
+1961-03-31 | `1JKcrB8TJc8b-o29cvRJLiirh6EDRRM8G`
+1961-04-07 | `14nJ5Lq8mL9phmdJI3AOhJRHWgCuQgrlL`
+1961-04-14 | `1Uft645zq0FbP328-Ps7CJHIB8j-u29dT`
+1961-04-21 | `1MsBlF0DL1RxqZPvGnDKqt3atnhpgeEBb`
+1961-04-28 | `1qLwnQnVMOXXZrgs0YPMLrTJ6-FndclSX`
+1961-05-05 | `103jufi85ee_EycdT_Eqa-Y03SYCfX4Lb`
+1961-05-12 | `1n1Hl17t1ip0zA92St95HYcpitRkkwg5C`
+1961-05-19 | `1JasiA4_LnyWT1QS3DPY6lVMV2-yVIFs1`
+1961-05-26 | `1oxqXnp6Y9tRu-BkG7lCwLz1geVHNiuVk`
+1961-06-02 | `1Ielti-QN1TLR1KNpBF19WcsSW4MhkjYo`
+1961-06-09 | `1DpBKHTO68GYkfttn5AyNppl_ZvFDFww8`
+1961-06-16 | `1SxA3oNT-in7FB-8Zxc7nmZJwmMhrpVwl`
+1961-06-23 | `15kxvExjxX_mDnd5bxCYUdgpM6G1R9J_a`
+1961-06-30 | `1KxZsosl2wD-ZUYkHKDHHd-460ks3a324`
 1961-07-07 | `19XOwma8tY1aYWwb9svOoGt2asPhHXPh-`
 1961-07-14 | `10Q8B2YHTtEFH2VbT2M_H67lMqhZdF9YR`
 1961-07-21 | `1WL1QyS_fi5xJ2ASap8nD7XlaLoJo0J4p`
@@ -109,6 +126,8 @@ issue | Drive id of the text
 ## Read
 
 Whole, by a Sonnet and three Haiku readers, their findings in `cq-weekly-report-<date>.md`: Jan. 1 to Mar. 18, 1960.
+
+Whole, by two Sonnet and seven Haiku readers, each on a part, their findings in `cq-weekly-report-1960-07-01.md`: July 1, 1960. The session compared pp. 1124, 1132 and 1156 with the merged lines on the page images, and mended the June 23 and May 26 entries on the Treasury–Post Office bill from p. 1132.
 
 Before that, by the run jan-1960-names: Jan. 15, p. 91; Jan. 29, p. 140. Left: every other page of both issues (contents and thumbnails seen only to find the pages; no unit taken from them). The Morton statement that begins at the foot of p. 140 runs onto p. 141 and is left with it.
 

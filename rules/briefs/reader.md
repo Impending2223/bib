@@ -20,7 +20,7 @@ You read sources against the calendar of the 1968 series in `/home/user/bib`, an
 5. What you pass over (C31) and your leads (C32).
 6. Before you hand in: print each day your patch touches and set the day's order (C15); run `python3 tools/daybook/leaveouts.py` on your note; `./bib patch-check <patch>` to 0 errors.
 
-A run is about 100 to 150 pages of text with their notes. Stop at a page boundary, finish the patch, and say which pages you read and which are left. Before you hand in, set each document or page beside the lines you wrote from it: add the substance they leave out (C9), and correct what they tell wrongly (the wrong actor or speaker, a plan or proposal told as done, a qualifier dropped or changed, a wrong date or figure). Apart from that, read each page once. If your first pages show nothing within the span, stop, and say so (C24); do not read on.
+A run is about 100 to 150 pages of text with their notes. Stop at a page boundary, finish the patch, and say which pages you read and which are left. Before you hand in, open each document or page again, a few at a time, and compare it with the lines you wrote from it; do not work from memory. Add the substance they leave out (C9), and correct what they tell wrongly (the wrong actor or speaker, a plan or proposal told as done, a qualifier dropped or changed, a wrong date or figure). Apart from this check, read each page once. If your first pages show nothing within the span, stop, and say so (C24); do not read on.
 
 ## What you deliver
 
@@ -34,7 +34,7 @@ Never merge, commit or push, and never edit `lists/cal/*.yaml`. Other agents wor
 
 ## Your report
 
-Under 400 words, a source at a time: the copy and its offset; cites held up, by outcome; new entries (the count, the chief ones); witnesses (read, not read, open); passed over, by ground; leads; anything in your assignment you disregarded under C1; the patch written.
+Under 400 words, a source at a time: the copy and its offset; cites held up, by outcome; new entries (the count, the chief ones); entries compared with the page before handing in, and how many you corrected; witnesses (read, not read, open); passed over, by ground; leads; anything in your assignment you disregarded under C1; the patch written.
 
 ## The faults found most often
 
