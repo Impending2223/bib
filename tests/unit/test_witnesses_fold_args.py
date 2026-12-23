@@ -18,3 +18,9 @@ def test_dry_run_and_files():
     assert fold.parse([]) == (False, [])
     assert fold.parse(["--dry-run"]) == (True, [])
     assert fold.parse(["--dry-run", "inbox/witnesses/a.yaml"]) == (True, ["inbox/witnesses/a.yaml"])
+
+
+def test_rows_with_words_the_registry_has_not_are_named():
+    rows = [{"id": "x.1960.a", "kind": "conversation"}, {"id": "x.1960.b", "kind": "letter", "form": "summary"},
+            {"id": "x.1960.c", "kind": "letter", "form": "copy"}, {"amend": "x.1960.d", "kind": "whatever"}]
+    assert fold.wrong_words(rows) == ["x.1960.a (kind: conversation)", "x.1960.b (form: summary)"]
