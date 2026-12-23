@@ -89,3 +89,12 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1966-03-02 | Reuters (Paris) | leak | the French action against NATO | FRUS 1964-68, XIII, doc. 134 | frus-1966-03-1
 1966-03-03 | *New York Times*, Lelyveld (day not given; by Mar. 3) | article | the Congo's government and its outlook | FRUS 1964-68, XXIII, doc. 465 | frus-1966-03-1
 1966-04-01 | *New York Times* | story | Johnson reluctant to give one man Bundy's power; policy-making to shift back to State | FRUS 1964-68, XXXIII, doc. 164 | frus-1966-03-1
+1961-12-20 | *Stuttgarter Zeitung* | article, p. 4 | Smirnov threatens new measures in Berlin; attacks on Heusinger | AAPD 1962, no. 1, 5 n.8 | aapd-1962-r01
+1961-12-21 | *Stuttgarter Zeitung* | article, p. 1 | Bonn consternation at Smirnov | AAPD 1962, no. 1, 5 nn.5, 8 | aapd-1962-r01
+1961-12-21 | *Neue Zürcher Zeitung* (Fernausgabe) | article, p. 1 | Khrushchev's intransigent Berlin policy; Smirnov's remarks | AAPD 1962, no. 1, 5 n.7 | aapd-1962-r01
+1961-12-21 | *Bild-Zeitung* | comment, p. 1 | Smirnov "a swearing communist in a tailcoat" | AAPD 1962, no. 1, 5 n.9 | aapd-1962-r01
+1962-01-02 | *Die Welt* | item, p. 2 | Adenauer's New Year telegram to Khrushchev | AAPD 1962, no. 1, 6 n.12 | aapd-1962-r01
+1962-01-02 | *Frankfurter Allgemeine Zeitung* | report from a high source | Kennedy on force against the Wall | AAPD 1962, no. 3, 18 n.15 | aapd-1962-r01
+1962-01-03 | *Der Tagesspiegel* | article, p. 1 | Kroll got ahead of Thompson | AAPD 1962, no. 9, 59 n.2 | aapd-1962-r01
+1962-01-03 | *Westdeutsche Allgemeine Zeitung* | article, p. 1 | Kroll acts alone again | AAPD 1962, no. 9, 59 n.2 | aapd-1962-r01
+1962-01-04 | *The Times* | article, p. 6 | Bonn denies an independent move by its Moscow envoy | AAPD 1962, no. 9, 59 n.2 | aapd-1962-r01
