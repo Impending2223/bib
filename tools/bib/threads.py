@@ -545,15 +545,31 @@ def index_page(series, template, lst):
     return _wrap(series, template, "Threads", main + places)
 
 
-def pages_(series, linker, template, only=None):
+def shown(lst):
+    """(entries, page, part's index or None) for each page of entries the threads have."""
+    from . import loose
+    for slug in slugs(lst):
+        ents, ps = members(lst, slug), parts(slug)
+        if not ps:
+            yield ents, page_of(slug), None
+            continue
+        by = [[] for _ in ps]
+        for e in ents:
+            by[part_index(ps, loose.place_iso(e))].append(e)
+        for i, p in enumerate(ps):
+            yield by[i], p["page"], i
+
+
+def pages_(series, linker, template, only=None, index=True):
     """(file name, html), one page at a time: threads.html and every thread's pages (a split thread's index and
     parts); a part a later plan dropped (pages.yaml `retired`), a page that forwards. only: these slugs alone (a test,
-    a quick look)."""
+    a quick look). index: threads.html too."""
     from . import loose, pages
     lst = calendar(series)
     if lst is None:
         return
-    yield f"{INDEX}.html", index_page(series, template, lst)
+    if index:
+        yield f"{INDEX}.html", index_page(series, template, lst)
     live = set(pages.live_pages())
     for slug in slugs(lst):
         if only and slug not in only:

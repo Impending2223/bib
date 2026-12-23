@@ -8,6 +8,7 @@ Nothing in build/ is edited by hand; it is regenerated from lists/.
 """
 import glob
 import html
+import itertools
 import json
 import os
 import re
@@ -22,6 +23,7 @@ from . import bills
 from . import appropriations
 from . import lazydays
 from . import dayblocks          # blocks under a date: the war table, Armed Forces Day
+from . import par                # work shared over the processors (tools/bib/par.py)
 from . import smart
 from . import feeds
 from . import contents
@@ -260,7 +262,129 @@ def thread_person(series, html):
     return html
 
 
+ONCE = None            # {entry id: (the entry, {what it prints differently by: (its HTML, what it told vispage)})}, in a
+#                        build (run): an entry made once for all the pages that print it the same (entry_html)
+_RUB, _HOME, _ATTRS, _SPANS = "\ue0f0", "\ue0f1", "\ue0f2", "\ue0f3"   # private characters: the places left in that HTML
+
+
 def entry_html(series, lst, sec, e, text_html, extra_attrs="", extra_spans="", rubric=None, home=None, site=""):
+    """An entry as a page shows it (_entry_html). In a build a calendar entry is made once for all the pages on which it
+    prints the same (the owner, Dec. 22, 2026: the build's design, step 5): those on which the same of its works, statutes,
+    characters and items are the page's first (firsts.signature), the renderer, the site and whether it stands on a
+    Names page being the same; the page's own rubric, anchor and marks are put into the copy."""
+    if ONCE is None or lst.kind != "calendar" or not getattr(text_html, "shared", None) \
+            or e["id"].startswith(f"{lst.key}.thread."):
+        return _entry_html(series, lst, sec, e, text_html, extra_attrs, extra_spans, rubric, home, site)
+    from . import firsts
+    kept = ONCE.get(e["id"])
+    if kept is None or kept[0] is not e:
+        kept = ONCE[e["id"]] = (e, {})
+    k = (text_html.shared, firsts.signature(series, e), rubric is None, not home, site)
+    got = kept[1].get(k)
+    if got is None:
+        used, stats, merged = vispage.PAGE["used"], dict(vispage.STATS), len(vispage.MERGED)
+        vispage.PAGE["used"] = set()
+        try:
+            h = _entry_html(series, lst, sec, e, text_html, _ATTRS, _SPANS, None if rubric is None else _RUB,
+                            _HOME if home else None, site)
+            told = (frozenset(vispage.PAGE["used"]), {x: n - stats[x] for x, n in vispage.STATS.items() if n != stats[x]},
+                    vispage.MERGED[merged:])
+        finally:
+            vispage.PAGE["used"] = used
+            vispage.STATS.update(stats)
+            del vispage.MERGED[merged:]
+        got = kept[1][k] = (h.encode("utf-8"), told)
+    h, (used, stats, merged) = got[0].decode("utf-8"), got[1]
+    vispage.PAGE["used"] |= used
+    for x, n in stats.items():
+        vispage.STATS[x] += n
+    vispage.MERGED.extend(merged)
+    if home:
+        h = h.replace(_HOME, attr(home))
+    return h.replace(_ATTRS, extra_attrs, 1).replace(_SPANS, extra_spans, 1).replace(_RUB, rubric or "", 1)
+
+
+def warm(series, linker):
+    """ONCE filled, over the processors (par.py), with what the calendar's, the threads', the places' and the Names pages
+    will show: every calendar entry in each form it takes on them. An entry missed here is made when a page asks."""
+    from . import cjk, firsts, lives, placepages, threads
+    firsts.warm(series)
+    lst = next((x for x in series.lists.values() if x.kind == "calendar"), None)
+    if lst is None:
+        return
+    placepages.gather(series)
+    vispage.claims(series, {"id": None})
+    want = {}                            # entry id -> (its section, the entry, {signature: the tables' answers})
+    for sec, e in lst.entries():
+        if "when" in e:
+            want[e["id"]] = (sec, e, {firsts.signature(series, e): None})
+    shown = [(ents, me) for ents, me, _ in threads.shown(lst)] + [(ents, me) for ents, me, _ in placepages.shown(series)]
+    for ents, me in shown:
+        with cjk.as_page(series, lst, ents, me):
+            for e in ents:
+                if e["id"] in want:
+                    want[e["id"]][2].setdefault(firsts.signature(series, e))
+    text_html = list_text_html(series, lst.key, linker)
+
+    def make(row):
+        sec, e, sigs = row
+        out = []
+        for sig in sigs:
+            with firsts.answering(series, e, sig):
+                entry_html(series, lst, sec, e, text_html, rubric="")
+        if "Names:" in str(e.get("n") or ""):    # on a Names page, by the calendar's own firsts
+            with firsts.answering(series, e, next(iter(sigs))):
+                entry_html(series, lst, sec, e, text_html, rubric="", home="x", site=lives.SITE)
+        return e["id"], ONCE.pop(e["id"])[1], readmarks.HASH[e["id"]]
+    rows = list(want.values())
+    for row in rows[:1]:
+        make(row)                        # what they all read, made before the workers start
+    for (_, e, _), (eid, got, rv) in zip(rows, par.each(make, rows, 200)):
+        ONCE[eid] = (e, got)
+        readmarks.HASH[eid] = rv
+
+
+def apart(fn):
+    """fn for a worker (par.py): fn(x) and what it told the build's own accounts (the visibility counts, the faults, the
+    read marks), for joined() to add to this process's."""
+    from . import faults
+
+    def run(x):
+        n = len(vispage.MERGED), len(faults.FAULTS), len(readmarks.HASH), len(readmarks.SCANS)
+        stats, groups = dict(vispage.STATS), dict(readmarks.GROUPS)
+        readmarks.GROUPS.clear()
+        try:
+            got = fn(x)
+            told = ({k: v - stats[k] for k, v in vispage.STATS.items()}, vispage.MERGED[n[0]:], faults.FAULTS[n[1]:],
+                    dict(itertools.islice(readmarks.HASH.items(), n[2], None)), readmarks.SCANS[n[3]:],
+                    dict(readmarks.GROUPS))
+        finally:                         # in this process itself where there are no workers: joined() adds them once
+            vispage.STATS.update(stats)
+            del vispage.MERGED[n[0]:], faults.FAULTS[n[1]:], readmarks.SCANS[n[3]:]
+            readmarks.GROUPS.clear()
+            readmarks.GROUPS.update(groups)
+        return got, told
+    return run
+
+
+def joined(results):
+    """The results of apart()'s workers, one at a time, what each told added here."""
+    from . import faults
+    for got, (stats, merged, fs, hashes, scans, groups) in results:
+        for k, v in stats.items():
+            vispage.STATS[k] += v
+        vispage.MERGED.extend(merged)
+        faults.FAULTS.extend(fs)
+        readmarks.HASH.update(hashes)
+        readmarks.SCANS.extend(scans)
+        for fam, by in groups.items():
+            for key, ids in by.items():
+                have = readmarks.GROUPS.setdefault(fam, {}).get(key) or []
+                readmarks.group(fam, key, have + ids)
+        yield got
+
+
+def _entry_html(series, lst, sec, e, text_html, extra_attrs="", extra_spans="", rubric=None, home=None, site=""):
     """rubric: for a calendar entry laid out by day, the thread line that opens its first sentence. home: on a Names
     page (lives.py, STYLE 9), the person's key: the entry's anchor and its footnotes' are his ('<key>~<id>', an entry
     two persons of a page give each its own); no claims' spans, no thread line or threads (the rubric the caller's,
@@ -662,6 +786,7 @@ def list_text_html(series, key, linker=None):
             t = linker.names_markup(t, key, internal=False, tags=tags, entry=e)
         return to_html(t, resolve)
     text_html.entry = None
+    text_html.shared = (key, linker is not None)     # every renderer of the list's prints an entry the same (entry_html)
     return text_html
 
 
@@ -1444,7 +1569,10 @@ def write_calendar(series, lst, linker, held, routed):
             seen[a] = None if a in seen else half - 1
     calsplit.REAL.update({a: h for a, h in seen.items() if h is not None})
     firsts = {f"{name}.html": contents.tops(page) for half, name, path, page in held}   # the pages' first year, month
-    for half, name, path, page in held:                                                 # and day (contents STYLE 9)
+
+
+    def one(row):                                                                       # and day (contents STYLE 9)
+        half, name, path, page = row
         calsplit.CUR.update(half=half, mode="list")
         page = contents.fill(page, lst, half)
         page = routed(page, half)
@@ -1452,7 +1580,8 @@ def write_calendar(series, lst, linker, held, routed):
         readmarks.scan(page, half)              # its entries and headings, for the read marks' file (readmarks.py)
         page = lazydays.split(page, name, OUT)   # the days' blocks, a file a month (tools/bib/lazydays.py)
         smart.write(path, page)
-        out.append(path)
+        return path
+    out += joined(par.each(apart(one), held))
     fwd = calsplit.forward(lst)                 # old links, by anchor (calsplit STYLE 14)
     calsplit.CUR.update(half=0, mode="list")
     page = build_list(series, lst.key, linker, 0)
@@ -1540,6 +1669,16 @@ def uncarry(c):
 
 
 def run(series, which=None, state=None):
+    """_run, the entries made in it (ONCE) let go at its end."""
+    global ONCE
+    ONCE = {}
+    try:
+        return _run(series, which, state)
+    finally:
+        ONCE = None
+
+
+def _run(series, which=None, state=None):
     """Every page (which None), or one page or family; the pages written, in order. A stage at a time (each list; each
     part of the calendar, held for its contents; the series page; Congress; the Executive; the maps; the indicators;
     the works; the names; places; threads; the ebooks; the feeds; the read marks): state (runstate.Build) records each
@@ -1620,16 +1759,8 @@ def run(series, which=None, state=None):
         whole = lst.kind == "calendar" and calsplit.index_page(lst)   # a page a year and the index (calsplit STYLE 13)
         held = []
         contents.FOUND.clear()
-        for half in halves:
-            name = calsplit.page_key(lst, half) if half else k
-            path = os.path.join(OUT, f"{name}.html")
-            part = f"{k}:{name}"          # a part held for the whole calendar's contents: a stage of its own
-            if whole and st.skip(part):
-                page, contents.FOUND[half] = st.get(part)
-                held.append((half, name, path, page))
-                if STAGE:
-                    STAGE(part, None)
-                continue
+        def a_part(half):
+            """A page of the list, its tables and maps in it: (its HTML, the calendar's contents found on it, seconds)."""
             t0 = time.time()
             calsplit.CUR.update(half=half, mode="list")
             page = build_list(series, k, lk(), half)
@@ -1658,13 +1789,32 @@ def run(series, which=None, state=None):
                     page = page.replace("</head>", calsplit.STYLE + "\n</head>", 1)
                     page = page.replace("</body>", calsplit.nav_data(page, lst) + calsplit.SCRIPT + "\n</body>", 1)
                 page = vispage.inject(page)              # the panel's style and script (tools/bib/vispage.py)
-            if whole:
-                held.append((half, name, path, page))
-                st.put(part, (page, contents.FOUND.get(half)))
-                st.finish(part, [], carry(base))
+            return page, contents.FOUND.get(half), time.time() - t0
+        halves = list(halves)
+        if whole:                         # a part held for the whole calendar's contents: a stage of its own, the
+            names = {h: calsplit.page_key(lst, h) for h in halves}                # parts shared out (par.py)
+            todo = [h for h in halves if not st.skip(f"{k}:{names[h]}")]
+            lk()
+            made = joined(par.each(apart(a_part), todo))
+            for half in halves:
+                part = f"{k}:{names[half]}"
+                secs = None
+                if half in todo:
+                    page, found, secs = next(made)
+                    if found is not None:
+                        contents.FOUND[half] = found
+                    st.put(part, (page, found))
+                    st.finish(part, [], carry(base))
+                else:
+                    page, contents.FOUND[half] = st.get(part)
+                held.append((half, names[half], os.path.join(OUT, f"{names[half]}.html"), page))
                 if STAGE:
-                    STAGE(part, time.time() - t0)
-                continue
+                    STAGE(part, secs)
+            made.close()
+        for half in [] if whole else halves:
+            name = calsplit.page_key(lst, half) if half else k
+            path = os.path.join(OUT, f"{name}.html")
+            page, _, _ = a_part(half)
             page = routed(page, half) if lst.kind == "calendar" and half else routed(page)
             if lst.kind == "calendar":
                 readmarks.scan(page, half or 0)     # its entries and headings, for the read marks' file
@@ -1678,6 +1828,11 @@ def run(series, which=None, state=None):
             written += permalink.write(OUT, lst)
             readmarks.seal()                 # the read marks need its pages' headings alone from here (readmarks.py)
         calsplit.CUR.update(half=None)
+    if which is None and cal is not None:
+        t0 = time.time()
+        warm(series, lk())               # not a stage: a resumed run makes them again
+        if STAGE:
+            STAGE("entries", time.time() - t0)
     for k in keys:
         stage(k, lambda: one_list(k))
         st.drop(f"{k}:")                     # the parts held: the calendar is written
@@ -1736,23 +1891,49 @@ def run(series, which=None, state=None):
             put(page, name)              # works.html; or the index and a page a letter (pages.py)
         written += retired("works")
 
+    def put_one(row):                    # put, in a worker (par.py): the page's path
+        name, page = row
+        path = os.path.join(OUT, name)
+        smart.write(path, routed(page))
+        return path
+
     def names_pages():
+        nonlocal written
         from . import lives
-        for name, page in lives.pages(series, lk(), os.path.join(TEMPLATES, "list.html")).items():
-            put(page, name)
+        got = lives.pages(series, lk(), os.path.join(TEMPLATES, "list.html"))
+        written += joined(par.each(apart(put_one), got.items(), 4))
 
     def places_pages():                  # a page a place (tools/bib/placepages.py): first, so that the threads' index
-        from . import placepages          # lists the parts the build divided
-        for name, page in placepages.pages_(series, lk(), os.path.join(TEMPLATES, "list.html")):
-            put(page, name)
+        nonlocal written                  # lists the parts the build divided
+        from . import placepages
+        tpl = os.path.join(TEMPLATES, "list.html")
+        got = placepages.gather(series)
+
+        def one(key):                    # a place's pages, and the parts planned for it at the build
+            pl = got[key]
+            slug = pl["page"][len(placepages.PAGE):]
+            return ([put_one(x) for x in placepages.pages_(series, lk(), tpl, only=[slug], save=False)], pl.get("planned"))
+        lk()
+        order = sorted(got, key=lambda x: -len(got[x]["ents"]))     # the largest first, so that none is left for last
+        for key, (paths, ps) in zip(order, joined(par.each(apart(one), order))):
+            written += paths
+            if ps:
+                got[key]["planned"] = ps
+                pages.save_planned("places", got[key]["page"][len(placepages.PAGE):], ps)
 
     def threads_pages():                 # a page a thread (tools/bib/threads.py); with places alone, the index alone:
-        from . import threads             # its "Places"
+        nonlocal written                 # its "Places"
+        from . import threads
         tpl = os.path.join(TEMPLATES, "list.html")
-        got = threads.pages_(series, lk(), tpl) if which != "places" else [
-            (f"{threads.INDEX}.html", threads.index_page(series, tpl, cal))]
-        for name, page in got:
-            put(page, name)
+        put(threads.index_page(series, tpl, cal), f"{threads.INDEX}.html")
+        if which == "places":
+            return
+
+        def one(slug):
+            return [put_one(x) for x in threads.pages_(series, lk(), tpl, only=[slug], index=False)]
+        lk()
+        for paths in joined(par.each(apart(one), sorted(threads.slugs(cal), key=lambda x: -len(threads.members(cal, x))))):
+            written += paths
 
     def ebooks_files():                  # the documents, an EPUB a month (tools/bib/ebooks.py)
         nonlocal written

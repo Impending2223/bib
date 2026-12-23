@@ -465,10 +465,12 @@ def gather(series):
     N, S, P = {**nations(), **parents.federations()}, states(), provinces()
     names = {"nation": N, "state": {c: r["name"] for c, r in S.items()}, "province": P}
     acc, each = {}, {}
-    for _, e in lst.entries():
-        if "when" not in e:
-            continue
-        w = each[e["id"]] = where(series, lst, e)
+    from . import par
+    ents = [e for _, e in lst.entries() if "when" in e]
+    for e in ents[:1]:                       # what they all read, made before the workers start (par.py)
+        where(series, lst, e)
+    for e, w in zip(ents, par.spread(lambda e: where(series, lst, e), ents, 500)):
+        each[e["id"]] = w
         for kind, _ in KINDS:
             for slug in w["there"][kind] | w["tagged"][kind]:
                 a = acc.setdefault((kind, slug), [[], set()])
@@ -681,6 +683,17 @@ def plan(page_html, pl):
     target = int(pages.budget(f"{pl['page']}.html") * pages.fill())
     ps = threads.plan_parts(pl["slug"], sizes, target - rest, page=pl["page"]) if sizes else []
     return ps if len(ps) > 1 else None
+
+
+def shown(series):
+    """(entries, page, part's index or None) for each page of entries the places have (threads.shown)."""
+    for pl in gather(series).values():
+        ps = parts(pl["page"])
+        if not ps:
+            yield pl["ents"], pl["page"], None
+            continue
+        for i, (p, ents) in enumerate(zip(ps, _split(pl, ps))):
+            yield ents, p["page"], i
 
 
 def pages_(series, linker, template, only=None, save=True):

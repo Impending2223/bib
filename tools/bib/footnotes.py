@@ -462,25 +462,18 @@ def apply(series, e, c, body, render, anchor=None):
     return (body, None) if marked is None else (marked, fns)
 
 
+def held(series, e):
+    """The statutes an entry's footnotes cite from its line, (vol, page) each (firsts.py, STYLE 1)."""
+    if "STATUTE-" not in str(e.get("c") or ""):
+        return ()
+    return sorted(build(series, e, _probe=True) or (), key=str)
+
+
 def _line_firsts(series):
     """{(entry id, (vol, page))}: each statute the footnotes cite from the line, at its first on the page (each half of
     the calendar, in the pages' order, as works.first_cites): printed there in full, short after (STYLE 9)."""
-    if getattr(series, "_stat_firsts", None) is None:
-        from . import cjk
-        out = set()
-        series._stat_firsts = out           # set first: build(_probe) never asks again
-        for lst in series.lists.values():
-            if lst.kind != "calendar":
-                continue
-            seen = set()
-            for h, e in cjk.page_rows(series, lst):
-                if "STATUTE-" not in str(e.get("c") or ""):
-                    continue
-                for st in build(series, e, _probe=True) or ():
-                    if (h, st) not in seen:
-                        seen.add((h, st))
-                        out.add((e["id"], st))
-    return series._stat_firsts
+    from . import firsts
+    return firsts.table(series, "_stat_firsts")
 
 
 def place(whole, render, units, groups, eid):

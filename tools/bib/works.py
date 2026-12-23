@@ -1391,25 +1391,20 @@ FULL = "\x01full"
 HEAD = "\x01head"      # the full citation's head, its pinpoint and year after (BLUEBOOK FIRST CITE)
 
 
+def held(series, e):
+    """The cards an entry's citation block points to, in its order (firsts.py, STYLE 1)."""
+    from . import footnotes
+    cat = series.works
+    shown = (e.get("n") or "") + "".join(" " + t for _, t in footnotes.unread(series, e)[0])   # STYLE 7
+    return [cat.alias.get(x, x) for x in (m.group(1).strip()
+                                          for m in re.finditer(r"\[\[(w\.[^\]|]+)(\|[^\]]*)?\]\]", shown))]
+
+
 def first_cites(series):
     """{(entry id, card id)}: each card's first citation in each half of the calendar, in the order the pages show
     the entries (dayorder.page_rows: page by page, by date, a day's entries in the day's own order)."""
-    if getattr(series, "_first_cites", None) is None:
-        from . import cjk, footnotes
-        cat, out = series.works, set()
-        for lst in series.lists.values():
-            if lst.kind != "calendar":
-                continue
-            seen = set()
-            for h, e in cjk.page_rows(series, lst):
-                shown = (e.get("n") or "") + "".join(" " + t for _, t in footnotes.unread(series, e)[0])   # STYLE 7
-                for m in re.finditer(r"\[\[(w\.[^\]|]+)(\|[^\]]*)?\]\]", shown):
-                    cid = cat.alias.get(m.group(1).strip(), m.group(1).strip())
-                    if (h, cid) not in seen:
-                        seen.add((h, cid))
-                        out.add((e["id"], cid))
-        series._first_cites = out
-    return series._first_cites
+    from . import firsts
+    return firsts.table(series, "_first_cites")
 
 
 # One cited work: its card, its pinpoint (no period before a space: "Jan. 17" ends no pinpoint, it is not in one), and

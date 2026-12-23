@@ -3070,8 +3070,9 @@ def joined_problems(series, linker):
     return out
 
 
-def entry(series, linker, ptrs, p):
-    head, life, tail = entry_pieces(series, linker, ptrs, p)
+def entry(series, linker, ptrs, p, pieces=None):
+    """The person's name entry, from its pieces where the caller has them."""
+    head, life, tail = pieces or entry_pieces(series, linker, ptrs, p)
     return "\n".join(head + (["<h3>Life</h3>" + "".join(h for _, h in life)] if life else []) + tail)
 
 
@@ -3369,7 +3370,7 @@ def pages(series, linker, template):
         k = key_of(p["name"])
         if k not in in_years:
             years = part["years"]
-            head, life, tail = entry_pieces(series, linker, ptrs, p)
+            head, life, tail = pieces(p)
             by = [[] for _ in years]
             for y, h in life:
                 by[PG.year_index(years, y)].append(h)
@@ -3401,6 +3402,34 @@ def pages(series, linker, template):
         ys[0] = (ys[0][0], ys[0][1] + sum(len(h.encode("utf-8")) + 1 for h in head))
         ys[-1] = (ys[-1][0], ys[-1][1] + sum(len(h.encode("utf-8")) + 1 for h in tail))
         return {"letter": letter_of(p), "name": re.sub(r"<[^>]+>", "", p["name"]), "years": [list(y) for y in ys]}
+    from . import build, par
+    order = []                           # the persons as the pages come to them, their entries made over the
+    for L in sorted(by_letter):          # processors (par.py), taken up a page at a time
+        for pg in [x[0] for x in seq if x[2] == L]:
+            yr = PG.year_of_page(pg)
+            order += [p for p in by_letter[L] if (key_of(p["name"]) == str(yr[0]["only"]) if yr else home(p) == pg)]
+    order = list({id(p): p for p in order}.values())
+
+    def make(p):
+        try:
+            return entry_pieces(series, linker, ptrs, p)
+        except Exception as ex:          # raised where the page takes the entry up, below
+            import traceback
+            ex.at = traceback.format_exc().splitlines()[-3]
+            return ex
+    if order:
+        cached_first = make(order[0])    # what they all read, made before the workers start
+        del cached_first
+    ready, coming = {}, zip(order, build.joined(par.each(build.apart(make), order, 25)))
+
+    def pieces(p):
+        while id(p) not in ready:
+            q, got = next(coming)
+            ready[id(q)] = got
+        got = ready.pop(id(p))
+        if isinstance(got, Exception):
+            raise got
+        return got
     index.append(nav())
     for L in sorted(by_letter):
         ps = by_letter[L]
@@ -3428,18 +3457,18 @@ def pages(series, linker, template):
                         main.append("\n".join(years_of(p, yr[0])[0][pg]))
                         alone = (key_of(p["name"]), len(main[-1].encode("utf-8")))
                     elif len(mine) == 1 and split:       # alone on a page: measured by year, for the plan
-                        head, life, tail = entry_pieces(series, linker, ptrs, p)
+                        head, life, tail = pieces(p)
                         main.append("\n".join(head + (["<h3>Life</h3>" + "".join(h for _, h in life)] if life
                                                        else []) + tail))
                         measured[key_of(p["name"])] = sizes_of(p, head, life, tail)
                         alone = (key_of(p["name"]), len(main[-1].encode("utf-8")))
                     else:
-                        main.append(entry(series, linker, ptrs, p))
+                        main.append(entry(series, linker, ptrs, p, pieces(p)))
                 except Exception as ex:          # one entry's fault names the person and does not stop the page; counted
                     import traceback              # (faults.py): the build exits 1
                     from . import faults
-                    faults.record(f"names: {p['name']}", repr(ex),
-                                  line=f"names: {p['name']}: {ex!r} " + traceback.format_exc().splitlines()[-3])
+                    faults.record(f"names: {p['name']}", repr(ex), line=f"names: {p['name']}: {ex!r} "
+                                  + (getattr(ex, "at", None) or traceback.format_exc().splitlines()[-3]))
             if split:
                 main.append(seam_line(seq, i))
             # an anchor of a form joined in an entry filed elsewhere, sent on to it ('names-e.html#el-baghdadi-…')
