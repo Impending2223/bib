@@ -5641,26 +5641,18 @@ entries:
     date: '1961-04-11'
     place: port-au-prince
     thread: latin-america
-    also: [foreign-aid]
     c: 'Newbegin objects to Berle''s meeting with Haitian exiles: they will take the meetings as support for Duvalier''s overthrow, while the Haitian opposition is so disorganized, disunited and ineffective that any coup attempt would fail or lead to anarchy.'
     n: '[FRUS 1961–63, XII, doc. 365](https://history.state.gov/historicaldocuments/frus1961-63v12/d365) n.3 (n.3; despatch 420, Apr. 11, 1961, Department of State, Central Files, 738.00/4–1161) Made public: FRUS 1961–63, XII (1996). See [[cal.1961-03-01.latin-america]], [[cal.1961-04-24.latin-america]]. Names: Newbegin, Berle, Duvalier.'
-    tags: [name:newbegin-robert-ii, name:berle-adolf-a, name:duvalier-francois, name:clemente-mariani, name:dillon-c-douglas]
-    conflict:
-      - field: place
-        ours: port-au-prince
-        theirs: rio-de-janeiro
-        base: null
-        from: git merge lists/cal/196104.yaml
-      - field: c
-        ours: 'Newbegin objects to Berle''s meeting with Haitian exiles: they will take the meetings as support for Duvalier''s overthrow, while the Haitian opposition is so disorganized, disunited and ineffective that any coup attempt would fail or lead to anarchy.'
-        theirs: Brazil's Finance Minister Mariani gives Dillon a comprehensive memorandum on Brazil's financial needs and hopes.
-        base: null
-        from: git merge lists/cal/196104.yaml
-      - field: n
-        ours: '[FRUS 1961–63, XII, doc. 365](https://history.state.gov/historicaldocuments/frus1961-63v12/d365) n.3 (n.3; despatch 420, Apr. 11, 1961, Department of State, Central Files, 738.00/4–1161) Made public: FRUS 1961–63, XII (1996). See [[cal.1961-03-01.latin-america]], [[cal.1961-04-24.latin-america]]. Names: Newbegin, Berle, Duvalier.'
-        theirs: 'Telegram from the Embassy in Brazil to the Department of State, Apr. 12, 1961, [FRUS 1961–63, XII: American Republics, doc. 207](https://history.state.gov/historicaldocuments/frus1961-63v12/d207). Made public: FRUS 1961–63, XII (1996). Names: Mariani, Dillon.'
-        base: null
-        from: git merge lists/cal/196104.yaml
+    tags: [name:newbegin-robert-ii, name:berle-adolf-a, name:duvalier-francois]
+  - id: cal.1961-04-11.latin-america-3
+    when: Apr. 11
+    date: '1961-04-11'
+    place: rio-de-janeiro
+    thread: latin-america
+    also: [foreign-aid]
+    c: Brazil's Finance Minister Mariani gives Dillon a comprehensive memorandum on Brazil's financial needs and hopes.
+    n: 'Telegram from the Embassy in Brazil to the Department of State, Apr. 12, 1961, [FRUS 1961–63, XII: American Republics, doc. 207](https://history.state.gov/historicaldocuments/frus1961-63v12/d207). Made public: FRUS 1961–63, XII (1996). Names: Mariani, Dillon.'
+    tags: [name:clemente-mariani, name:dillon-c-douglas]
   - id: cal.1961-04-11.oil-2
     when: Apr. 11
     date: '1961-04-11'
@@ -8835,37 +8827,21 @@ entries:
     date: '1961-04-15'
     place: paris
     thread: trade
-    also: [european-community, farm]
     c: The COCOM review of the International Lists at Paris ends.
-    cuts:
-      -
-        - 439
-        - '1'
-      -
-        - 537
-        - '2'
     n: 'Memorandum of Conversation, [FRUS 1961–63, IX, doc. 297](https://history.state.gov/historicaldocuments/frus1961-63v09/d297) (n.1: "October 1, 1960–April 15, 1961") Made public: FRUS 1961–63, IX (1995). See [[cal.1960-10-01.trade]]. Check: that the review ended on the day; the outcome: the note says the Department later amended the Battle Act lists.'
+  - id: cal.1961-04-15.trade-3
+    when: Apr. 15
+    date: '1961-04-15'
+    place: brussels
+    thread: trade
+    also: [european-community, farm]
+    c: 'Rey and Mansholt hand Butterworth two aide-mémoires, on wheat, also given to Canada, and on the Article XXIV:6 deadlock. Rey: the Community''s concessions are exhausted; Britain''s differences are settled; a common farm policy is vital. Mansholt: ready to negotiate top wheat levies; without the policy exports may fall. Butterworth: farm offers "entirely inadequate". Corse cites commodities Donne would not concede at Geneva. No narrowing.{1} Rey holds that the Commission''s offers meet the Article XXIV:6 obligations, agriculture included.{2}'
+    n: '[FRUS 1961–63, VII–IX, microfiche supp., doc. 437](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d437) (Ecbus 416, Apr. 15: "invited me yesterday to call at Commission this afternoon"; Corse had tried Donne, the Commission''s negotiator, without success). Made public: FRUS 1961–63, VII–IX, microfiche supplement (1997). Names: Rey, Mansholt, Butterworth, Corse, Donne. Check: the day: the file number gives Apr. 14.'
     src:
       c: 02c490f1
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d437: 1, 2'
     tags: [name:rey-jean, name:mansholt-sicco-l, name:butterworth-w-walton, name:corse-carl-d, name:mr-donne, a:polity:us, a:polity:ca, a:polity:uk]
-    conflict:
-      - field: place
-        ours: paris
-        theirs: brussels
-        base: null
-        from: git merge lists/cal/196104.yaml
-      - field: c
-        ours: The COCOM review of the International Lists at Paris ends.
-        theirs: 'Rey and Mansholt hand Butterworth two aide-mémoires, on wheat, also given to Canada, and on the Article XXIV:6 deadlock. Rey: the Community''s concessions are exhausted; Britain''s differences are settled; a common farm policy is vital. Mansholt: ready to negotiate top wheat levies; without the policy exports may fall. Butterworth: farm offers "entirely inadequate". Corse cites commodities Donne would not concede at Geneva. No narrowing. Rey holds that the Commission''s offers meet the Article XXIV:6 obligations, agriculture included.'
-        base: null
-        from: git merge lists/cal/196104.yaml
-      - field: n
-        ours: 'Memorandum of Conversation, [FRUS 1961–63, IX, doc. 297](https://history.state.gov/historicaldocuments/frus1961-63v09/d297) (n.1: "October 1, 1960–April 15, 1961") Made public: FRUS 1961–63, IX (1995). See [[cal.1960-10-01.trade]]. Check: that the review ended on the day; the outcome: the note says the Department later amended the Battle Act lists.'
-        theirs: '[FRUS 1961–63, VII–IX, microfiche supp., doc. 437](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d437) (Ecbus 416, Apr. 15: "invited me yesterday to call at Commission this afternoon"; Corse had tried Donne, the Commission''s negotiator, without success). Made public: FRUS 1961–63, VII–IX, microfiche supplement (1997). Names: Rey, Mansholt, Butterworth, Corse, Donne. Check: the day: the file number gives Apr. 14.'
-        base: null
-        from: git merge lists/cal/196104.yaml
   - id: cal.1961-04-15.trade-2
     when: Apr. 15
     date: '1961-04-15'
@@ -8873,7 +8849,7 @@ entries:
     thread: trade
     also: [european-community]
     follows:
-      - cal.1961-04-15.trade
+      - cal.1961-04-15.trade-3
     c: 'Butterworth: the deadlock owes much to Washington''s delay in naming a minimum package the Community could accept; the longer the old one stands, the less likely the Commission can get further authority; a realistic one must reach Corse soon.'
     n: '[FRUS 1961–63, VII–IX, microfiche supp., doc. 437](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d437) ("I am not hopeful that the present gap ... can be easily closed"). Made public: FRUS 1961–63, VII–IX, microfiche supplement (1997). Names: Butterworth, Corse.'
     tags: [name:butterworth-w-walton, name:corse-carl-d, a:polity:us]
