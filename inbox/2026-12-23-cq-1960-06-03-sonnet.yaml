@@ -8,12 +8,11 @@ ops:
       date: '1960-06-03'
       thread: congress
       c: 'Major bills in the 86th Congress as of June 3. Law: civil rights (May 6), mutual security (May 14); depressed
-        areas vetoed May 13. Passed both Houses: school aid. Passed Senate: International Development Association
-        (June 2; House committee June 2), veterans'' benefits, clean elections. Passed House: rivers and harbors
-        (Senate committee May 31), housing, foreign investments, passports. Reported: corporate and excise taxes
-        (May 31), wheat, pay raise, common-site picketing, student affidavit, bond rates, Sugar Act (June 1). Hearings:
-        social security, health care for the aged, minimum wage, postal rates, agency rules, World Court. Senate
-        65-35; House 280-153, 4 vacancies.'
+        areas vetoed May 13. Passed both Houses: school aid. Passed Senate: International Development Association (June
+        2; House committee June 2), veterans'' benefits, clean elections. Passed House: rivers and harbors (Senate committee
+        May 31), housing, foreign investments, passports. Reported: corporate and excise taxes (May 31), wheat, pay raise,
+        common-site picketing, student affidavit, bond rates, Sugar Act (June 1). Hearings: social security, health care
+        for the aged, minimum wage, postal rates, agency rules, World Court. Senate 65-35; House 280-153, 4 vacancies.'
       n: '[[w.cq-weekly-report]], June 3, 1960, ii.'
       tags:
       - ok:fields-place
@@ -38,20 +37,22 @@ ops:
       - cal.1960-03-08.economy-2
       c: The House passes H.R. 10087, the foreign tax credit bill, under suspension of the rules.
       n: '[[w.cq-weekly-report]], June 3, 1960, 957.'
-- add:
-    entry:
-      id: cal.1960-05-18.trade-2
-      when: May 18
-      date: '1960-05-18'
-      thread: trade
-      also:
-      - congress
-      - economy
-      place: washington
-      c: The House passes Boggs's H.R. 5, to give U.S. firms incentives to invest private capital abroad.
-      n: '[[w.cq-weekly-report]], June 3, 1960, 957. Names: Boggs.'
-      tags:
-      - name:boggs-hale
+- add-words:
+    id: cal.1960-05-18.foreign-aid
+    after: end
+    words: The bill is Boggs's, to give U.S. firms incentives to invest private capital abroad.
+    item: '[[w.cq-weekly-report]], June 3, 1960, 957'
+- names:
+    id: cal.1960-05-18.foreign-aid
+    add:
+    - Boggs
+    tags:
+    - name:boggs-hale
+- also:
+    id: cal.1960-05-18.foreign-aid
+    add:
+    - trade
+    - congress
 - add:
     entry:
       id: cal.1960-05-19.economy
@@ -61,10 +62,10 @@ ops:
       place: washington
       follows:
       - cal.1960-04-06.economy-2
-      c: 'Senate Finance, without hearings, reports an amended H.R. 10087 (S. Rept. 1393): it drops the House''s
-        choice between the over-all and per-country limits every five years, the choice to be made once and changed
-        only with the Treasury''s consent, tightens the carry-over rules, and halves the estimated revenue loss
-        from as much as $40 million a year to $20 million.'
+      c: 'Senate Finance, without hearings, reports an amended H.R. 10087 (S. Rept. 1393): it drops the House''s choice
+        between the over-all and per-country limits every five years, the choice to be made once and changed only with
+        the Treasury''s consent, tightens the carry-over rules, and halves the estimated revenue loss from as much as
+        $40 million a year to $20 million.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 957.'
 - add:
     entry:
@@ -75,10 +76,10 @@ ops:
       also:
       - congress
       place: washington
-      c: The Senate adopts by voice Gore's amendment to H.R. 10087 requiring U.S. corporations that control foreign
-        subsidiaries, and officers, directors and 5 percent U.S. shareholders of foreign corporations, to report
-        to the Treasury. Gore questions any need to ease taxes on foreign income "when there is at no place in the
-        record a showing of hardship, unfairness or inequity."
+      c: The Senate adopts by voice Gore's amendment to H.R. 10087 requiring U.S. corporations that control foreign subsidiaries,
+        and officers, directors and 5 percent U.S. shareholders of foreign corporations, to report to the Treasury. Gore
+        questions any need to ease taxes on foreign income "when there is at no place in the record a showing of hardship,
+        unfairness or inequity."
       n: '[[w.cq-weekly-report]], June 3, 1960, 957. Names: Gore.'
       tags:
       - name:gore-albert-sr
@@ -93,23 +94,21 @@ ops:
       place: washington
       follows:
       - cal.1960-05-31.economy-2
-      c: 'The Senate rejects Gore''s motion to recommit H.R. 10087, 24-58 (Democrats 22-25, Republicans 2-33), and
-        three Gore amendments by voice (repeal of the foreign tax credit, of the Western Hemisphere trade corporation
-        preference, and of double claims of credit and deduction), then passes it by voice. Gore: it widens "loopholes"
-        for a few companies. The revenue loss is put at $15 million to $20 million a year; the Treasury does not
-        oppose.'
+      c: 'The Senate rejects Gore''s motion to recommit H.R. 10087, 24-58 (Democrats 22-25, Republicans 2-33), and three
+        Gore amendments by voice (repeal of the foreign tax credit, of the Western Hemisphere trade corporation preference,
+        and of double claims of credit and deduction), then passes it by voice. Gore: it widens "loopholes" for a few
+        companies. The revenue loss is put at $15 million to $20 million a year; the Treasury does not oppose.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 957. Names: Gore.'
       gloss:
         title: The vote
         text:
-        - 'Yeas: Bartlett (D Alaska), Gruening (D Alaska), Fulbright (D Ark.), Engle (D Calif.), Carroll (D Colo.),
-          Dodd (D Conn.), Long (D Hawaii), Church (D Idaho), Muskie (D Maine), McNamara (D Mich.), Humphrey (D Minn.),
-          Mansfield (D Mont.), Cannon (D Nev.), Young (R N.D.), Lausche (D Ohio), Young (D Ohio), Monroney (D Okla.),
-          Gore (D Tenn.), Kefauver (D Tenn.), Yarborough (D Texas), Aiken (R Vt.), Jackson (D Wash.), Byrd (D W.
-          Va.), Proxmire (D Wis.). Paired for: Pastore (D R.I.), Moss (D Utah). Paired against: Douglas (D Ill.),
-          Kennedy (D Mass.). Announced for: Hennings (D Mo.), Murray (D Mont.), Morse (D Ore.), Clark (D Pa.). Announced
-          against: Symington (D Mo.). Every other Senator voting voted nay ([[w.cq-weekly-report]], June 3, 1960,
-          983).'
+        - 'Yeas: Bartlett (D Alaska), Gruening (D Alaska), Fulbright (D Ark.), Engle (D Calif.), Carroll (D Colo.), Dodd
+          (D Conn.), Long (D Hawaii), Church (D Idaho), Muskie (D Maine), McNamara (D Mich.), Humphrey (D Minn.), Mansfield
+          (D Mont.), Cannon (D Nev.), Young (R N.D.), Lausche (D Ohio), Young (D Ohio), Monroney (D Okla.), Gore (D Tenn.),
+          Kefauver (D Tenn.), Yarborough (D Texas), Aiken (R Vt.), Jackson (D Wash.), Byrd (D W. Va.), Proxmire (D Wis.).
+          Paired for: Pastore (D R.I.), Moss (D Utah). Paired against: Douglas (D Ill.), Kennedy (D Mass.). Announced
+          for: Hennings (D Mo.), Murray (D Mont.), Morse (D Ore.), Clark (D Pa.). Announced against: Symington (D Mo.).
+          Every other Senator voting voted nay ([[w.cq-weekly-report]], June 3, 1960, 983).'
       tags:
       - name:gore-albert-sr
 - add:
@@ -122,24 +121,17 @@ ops:
       - congress
       place: washington
       part_of: cal.1960-06-01.economy
-      c: 'On H.R. 10087 Kerr: recommittal would be "doing violence" to the foreign tax credit granted over half
-        a century ago and to treaties in force for decades. Proxmire: at House hearings on the Boggs bill the only
-        testimony for the section came from Coca-Cola, Yale-Towne and Sears, Roebuck.'
+      c: 'On H.R. 10087 Kerr: recommittal would be "doing violence" to the foreign tax credit granted over half a century
+        ago and to treaties in force for decades. Proxmire: at House hearings on the Boggs bill the only testimony for
+        the section came from Coca-Cola, Yale-Towne and Sears, Roebuck.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 957. Names: Kerr, Proxmire.'
       tags:
       - name:kerr-robert-s
       - name:proxmire-william
-- add:
-    entry:
-      id: cal.1960-05-16.economy-2
-      when: May 16
-      date: '1960-05-16'
-      thread: economy
-      also:
-      - congress
-      place: washington
-      c: The House passes S. 2611, revising the Small Business Investment Act of 1958.
-      n: '[[w.cq-weekly-report]], June 3, 1960, 957.'
+- cite:
+    id: cal.1960-05-16.economy
+    item: '[[w.cq-weekly-report]], June 3, 1960, 957'
+    'on': date
 - add:
     entry:
       id: cal.1960-06-02.economy-4
@@ -149,10 +141,8 @@ ops:
       also:
       - congress
       place: washington
-      follows:
-      - cal.1960-05-16.economy-2
-      c: The Senate agrees by voice to the House amendments to S. 2611, revising the Small Business Investment Act
-        of 1958, clearing it for the President.
+      c: The Senate agrees by voice to the House amendments to S. 2611, revising the Small Business Investment Act of
+        1958, clearing it for the President.
       n: '[[w.cq-weekly-report]], June 3, 1960, 957.'
 - add:
     entry:
@@ -163,8 +153,8 @@ ops:
       also:
       - congress
       place: washington
-      c: House Banking and Currency reports H.R. 11207 (H. Rept. 1738), raising the Small Business Administration's
-        revolving fund for regular business loans from $575 million to $725 million.
+      c: House Banking and Currency reports H.R. 11207 (H. Rept. 1738), raising the Small Business Administration's revolving
+        fund for regular business loans from $575 million to $725 million.
       n: '[[w.cq-weekly-report]], June 3, 1960, 957.'
 - add:
     entry:
@@ -175,8 +165,8 @@ ops:
       also:
       - congress
       place: washington
-      c: House Interior reports S. 1892 (H. Rept. 1644), on the Norman, Okla., reclamation project and Colorado
-        River interest charges.
+      c: House Interior reports S. 1892 (H. Rept. 1644), on the Norman, Okla., reclamation project and Colorado River
+        interest charges.
       n: '[[w.cq-weekly-report]], June 3, 1960, 958.'
 - add:
     entry:
@@ -189,28 +179,26 @@ ops:
       place: washington
       follows:
       - cal.1960-05-24.conservation
-      c: 'The House passes by voice S. 1892: the Norman, Okla., project ($19,042,000 if Interior builds it all,
-        $12,920,000 if the Central Oklahoma Master Conservancy District builds the aqueducts), and interest on Colorado
-        River Storage projects begun after June 1 pegged to the average on all long-term federal bonds outstanding.
-        The committee amendment is adopted on a standing vote, 86-44, then by roll call, 228-124, Democrats 200-20,
-        Republicans 28-104; the Treasury and Budget Bureau oppose it. CQ: the Norman authorization is relatively
-        uncontroversial.'
+      c: 'The House passes by voice S. 1892: the Norman, Okla., project ($19,042,000 if Interior builds it all, $12,920,000
+        if the Central Oklahoma Master Conservancy District builds the aqueducts), and interest on Colorado River Storage
+        projects begun after June 1 pegged to the average on all long-term federal bonds outstanding. The committee amendment
+        is adopted on a standing vote, 86-44, then by roll call, 228-124, Democrats 200-20, Republicans 28-104; the Treasury
+        and Budget Bureau oppose it. CQ: the Norman authorization is relatively uncontroversial.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 958.'
       gloss:
         title: The vote
         text:
-        - 'Democrats voting nay: Huddleston (Ala.), Gathings (Ark.), Haley (Fla.), Brown, Davis, Forrester, Landrum
-          and Preston (Ga.), Boland (Mass.), Stratton (N.Y.), Whitten (Miss.), Alexander, Cooley and Lennon (N.C.),
-          Murray (Tenn.), Burleson and Poage (Texas), Abbitt, Smith and Tuck (Va.). Republicans voting yea: Rhodes
-          (Ariz.), Chenoweth (Colo.), Budge (Idaho), Springer (Ill.), Avery and Rees (Kan.), Keith and Rogers (Mass.),
-          Merrow (N.H.), Cunningham and Weaver (Neb.), Glenn (N.J.), Dooley, Fino, Halpern and Lindsay (N.Y.), Fulton,
-          Gavin, Saylor and Van Zandt (Pa.), Berry (S.D.), Reece (Tenn.), Dixon (Utah), Horan, May, Tollefson and
-          Westland (Wash.), Thomson (Wyo.). Paired for: Sisk and King (Calif.), Hébert (La.), Brewster (Md.), Carnahan
-          (Mo.), Montoya (N.M.), Burdick (N.D.), Buckley and Powell (N.Y.), Granahan (Pa.), Ashmore (S.C.). Paired
-          against: Jackson (R, Calif.), Collier (R, Ill.), Knox (R, Mich.), Judd (R, Minn.), Cahill and Osmers (R,
-          N.J.), Kilburn and Taylor (R, N.Y.), Moore (R, W. Va.), Withrow (R, Wis.). Every other Democrat voting
-          voted yea, every other Republican nay ([[w.cq-weekly-report]], June 3, 1960, 984–985; Record roll call
-          113).'
+        - 'Democrats voting nay: Huddleston (Ala.), Gathings (Ark.), Haley (Fla.), Brown, Davis, Forrester, Landrum and
+          Preston (Ga.), Boland (Mass.), Stratton (N.Y.), Whitten (Miss.), Alexander, Cooley and Lennon (N.C.), Murray
+          (Tenn.), Burleson and Poage (Texas), Abbitt, Smith and Tuck (Va.). Republicans voting yea: Rhodes (Ariz.), Chenoweth
+          (Colo.), Budge (Idaho), Springer (Ill.), Avery and Rees (Kan.), Keith and Rogers (Mass.), Merrow (N.H.), Cunningham
+          and Weaver (Neb.), Glenn (N.J.), Dooley, Fino, Halpern and Lindsay (N.Y.), Fulton, Gavin, Saylor and Van Zandt
+          (Pa.), Berry (S.D.), Reece (Tenn.), Dixon (Utah), Horan, May, Tollefson and Westland (Wash.), Thomson (Wyo.).
+          Paired for: Sisk and King (Calif.), Hébert (La.), Brewster (Md.), Carnahan (Mo.), Montoya (N.M.), Burdick (N.D.),
+          Buckley and Powell (N.Y.), Granahan (Pa.), Ashmore (S.C.). Paired against: Jackson (R, Calif.), Collier (R,
+          Ill.), Knox (R, Mich.), Judd (R, Minn.), Cahill and Osmers (R, N.J.), Kilburn and Taylor (R, N.Y.), Moore (R,
+          W. Va.), Withrow (R, Wis.). Every other Democrat voting voted yea, every other Republican nay ([[w.cq-weekly-report]],
+          June 3, 1960, 984–985; Record roll call 113).'
 - add:
     entry:
       id: cal.1960-06-01.conservation-2
@@ -221,10 +209,10 @@ ops:
       - congress
       place: washington
       part_of: cal.1960-06-01.conservation
-      c: 'House debate on the Colorado interest rate. Hosmer: it cuts the Upper Colorado rate from 4 1/8 to 2 3/4
-        percent, reaches projects already begun, and could cost the Treasury $200 million to $2 billion; he quotes
-        a Budget Bureau letter calling it a "serious backward step." Supporters: it reaches only new projects (Curecanti,
-        Central Utah, San Juan-Chama), not Glen Canyon or Flaming Gorge, and follows the Water Supply Act of 1958.'
+      c: 'House debate on the Colorado interest rate. Hosmer: it cuts the Upper Colorado rate from 4 1/8 to 2 3/4 percent,
+        reaches projects already begun, and could cost the Treasury $200 million to $2 billion; he quotes a Budget Bureau
+        letter calling it a "serious backward step." Supporters: it reaches only new projects (Curecanti, Central Utah,
+        San Juan-Chama), not Glen Canyon or Flaming Gorge, and follows the Water Supply Act of 1958.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 958. Names: Hosmer.'
       tags:
       - name:hosmer-craig
@@ -239,9 +227,9 @@ ops:
       place: washington
       follows:
       - cal.1960-06-01.conservation
-      c: 'The Senate agrees by voice to the House amendments to S. 1892, sending it to the President. Anderson of
-        New Mexico: on projects begun in the near future the interest rate would be limited to 2.69 percent, against
-        4 1/8 under the old formula.'
+      c: 'The Senate agrees by voice to the House amendments to S. 1892, sending it to the President. Anderson of New
+        Mexico: on projects begun in the near future the interest rate would be limited to 2.69 percent, against 4 1/8
+        under the old formula.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 958. Names: Anderson.'
       tags:
       - name:anderson-clinton-p
@@ -255,10 +243,10 @@ ops:
       - congress
       - farm
       place: washington
-      c: 'The House passes by voice H.R. 10572, amended: national forests to be run for multiple use and sustained
-        yield (recreation, range, timber, watershed, fish and wildlife), not necessarily for the greatest dollar
-        return or output. Debate and amendments: no restriction of mining, prospecting or water development, no
-        limit on state jurisdiction over fish and wildlife, no bar to wilderness areas or grazing.'
+      c: 'The House passes by voice H.R. 10572, amended: national forests to be run for multiple use and sustained yield
+        (recreation, range, timber, watershed, fish and wildlife), not necessarily for the greatest dollar return or output.
+        Debate and amendments: no restriction of mining, prospecting or water development, no limit on state jurisdiction
+        over fish and wildlife, no bar to wilderness areas or grazing.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 958.'
 - add:
     entry:
@@ -269,8 +257,8 @@ ops:
       place: washington
       follows:
       - cal.1960-05-26.law-of-the-sea-2
-      c: Mansfield files a motion to reconsider the vote rejecting the Optional Protocol; further consideration
-        is put off.
+      c: Mansfield files a motion to reconsider the vote rejecting the Optional Protocol; further consideration is put
+        off.
       n: '[[w.cq-weekly-report]], June 3, 1960, 959. Names: Mansfield.'
       tags:
       - name:mansfield-mike
@@ -285,11 +273,11 @@ ops:
       - congress
       place: washington
       c: 'Senate Foreign Relations reports the four Geneva conventions on the law of the sea and the Optional Protocol
-        (Exec. Rept. 5), noting that under the protocol the United States "would not attempt to reserve to itself
-        the right to determine" what lies within its domestic jurisdiction: the Connally reservation would not be
-        exercised in disputes under the conventions.'
-      n: '[[w.cq-weekly-report]], June 3, 1960, 959. Check: the conclusion about the Connally reservation is CQ''s
-        gloss on the quoted words.'
+        (Exec. Rept. 5), noting that under the protocol the United States "would not attempt to reserve to itself the
+        right to determine" what lies within its domestic jurisdiction: the Connally reservation would not be exercised
+        in disputes under the conventions.'
+      n: '[[w.cq-weekly-report]], June 3, 1960, 959. Check: the conclusion about the Connally reservation is CQ''s gloss
+        on the quoted words.'
 - add:
     entry:
       id: cal.1960-03-08.trade-2
@@ -299,8 +287,8 @@ ops:
       also:
       - congress
       place: washington
-      c: Senate Foreign Relations reports the Beirut Agreement on the international circulation of educational,
-        scientific and cultural visual and auditory materials (Executive V; Exec. Rept. 4).
+      c: Senate Foreign Relations reports the Beirut Agreement on the international circulation of educational, scientific
+        and cultural visual and auditory materials (Executive V; Exec. Rept. 4).
       n: '[[w.cq-weekly-report]], June 3, 1960, 959.'
 - add:
     entry:
@@ -311,12 +299,11 @@ ops:
       also:
       - congress
       place: washington
-      c: 'Conferees report H.R. 10777, military construction (H. Rept. 1673), and both Houses pass it by voice,
-        to the President: $1,185,320,000 for fiscal 1961, $1,074,554,000 new and $110,766,000 deficiencies, $34,235,000
-        under the request, $81,497,000 over the House and $345,000 under the Senate; the revised air defense plan
-        with $111 million more for Minuteman and Titan squadrons. Army $143,561,000, Navy $127,566,000, Air Force
-        $727,305,000, Defense Department $20,000,000, reserve components $56,122,000; 9,941 family housing units,
-        8,943 of them Capehart.'
+      c: 'Conferees report H.R. 10777, military construction (H. Rept. 1673), and both Houses pass it by voice, to the
+        President: $1,185,320,000 for fiscal 1961, $1,074,554,000 new and $110,766,000 deficiencies, $34,235,000 under
+        the request, $81,497,000 over the House and $345,000 under the Senate; the revised air defense plan with $111
+        million more for Minuteman and Titan squadrons. Army $143,561,000, Navy $127,566,000, Air Force $727,305,000,
+        Defense Department $20,000,000, reserve components $56,122,000; 9,941 family housing units, 8,943 of them Capehart.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 959.'
 - add:
     entry:
@@ -329,10 +316,10 @@ ops:
       - cities-and-housing
       place: washington
       part_of: cal.1960-06-01.defense
-      c: 'The conferees strike all family housing under Section 810 of the National Housing Act (3,105 units in
-        the Senate version) and limits on air shipment of service members'' household goods and on cost-plus-fee
-        contracting, for separate legislation. Vinson: "I personally hope it is the last we hear of ... these (Section)
-        810 houses." Stennis: the conferees doubted the program, never tried out, was feasible.'
+      c: 'The conferees strike all family housing under Section 810 of the National Housing Act (3,105 units in the Senate
+        version) and limits on air shipment of service members'' household goods and on cost-plus-fee contracting, for
+        separate legislation. Vinson: "I personally hope it is the last we hear of ... these (Section) 810 houses." Stennis:
+        the conferees doubted the program, never tried out, was feasible.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 959. Names: Vinson, Stennis.'
       tags:
       - name:vinson-carl
@@ -347,8 +334,8 @@ ops:
       - health
       - congress
       place: washington
-      c: Senate Labor and Public Welfare reports S.J. Res. 127 (S. Rept. 1414), on training teachers of the deaf
-        and speech pathologists.
+      c: Senate Labor and Public Welfare reports S.J. Res. 127 (S. Rept. 1414), on training teachers of the deaf and speech
+        pathologists.
       n: '[[w.cq-weekly-report]], June 3, 1960, 960.'
 - add:
     entry:
@@ -362,11 +349,11 @@ ops:
       place: washington
       follows:
       - cal.1960-05-26.school-aid-2
-      c: 'The Senate passes by voice S.J. Res. 127, ten-year grants (fiscal 1961-70) to train teachers of the deaf
-        ($1.5 million a year for 1961-62, under the Commissioner of Education) and speech pathologists and audiologists
-        ($2 million). Hill: 8 million Americans have speech or hearing defects; training of audiologists and pathologists
-        would rise from 400 to 900 a year (1,500 needed), of teachers of the deaf from 180 to the 500 needed. Money
-        for fiscal 1963-70 is left open; the pathologists'' program is under the Office of Vocational Rehabilitation.'
+      c: 'The Senate passes by voice S.J. Res. 127, ten-year grants (fiscal 1961-70) to train teachers of the deaf ($1.5
+        million a year for 1961-62, under the Commissioner of Education) and speech pathologists and audiologists ($2
+        million). Hill: 8 million Americans have speech or hearing defects; training of audiologists and pathologists
+        would rise from 400 to 900 a year (1,500 needed), of teachers of the deaf from 180 to the 500 needed. Money for
+        fiscal 1963-70 is left open; the pathologists'' program is under the Office of Vocational Rehabilitation.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 959-60. Names: Hill.'
       tags:
       - name:hill-lister
@@ -380,10 +367,10 @@ ops:
       - congress
       - conservation
       place: washington
-      c: 'The Senate passes by voice S. 1617, letting federal agencies return legislative jurisdiction over federal
-        lands to the States (voting, schools, divorce, health, taxing private property) where federal functions
-        do not need it. Mansfield and Bennett, its floor manager: only lands the States once controlled, not public
-        domain; payments in lieu of taxes would end where States take over.'
+      c: 'The Senate passes by voice S. 1617, letting federal agencies return legislative jurisdiction over federal lands
+        to the States (voting, schools, divorce, health, taxing private property) where federal functions do not need
+        it. Mansfield and Bennett, its floor manager: only lands the States once controlled, not public domain; payments
+        in lieu of taxes would end where States take over.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 960. Names: Mansfield, Bennett.'
       tags:
       - name:mansfield-mike
@@ -399,10 +386,10 @@ ops:
       - congress
       place: washington
       part_of: cal.1960-05-27.states-and-cities
-      c: 'Javits withdraws an amendment with Hart barring state laws of racial or religious discrimination on ceded
-        land, and reads into the Record a Justice Department interpretation of Dec. 28, 1959: cession "would have
-        no effect on civil rights." His amendment clarifying federal administrators'' power to keep state officers
-        from interfering is adopted by voice.'
+      c: 'Javits withdraws an amendment with Hart barring state laws of racial or religious discrimination on ceded land,
+        and reads into the Record a Justice Department interpretation of Dec. 28, 1959: cession "would have no effect
+        on civil rights." His amendment clarifying federal administrators'' power to keep state officers from interfering
+        is adopted by voice.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 960. Names: Javits, Hart.'
       tags:
       - name:javits-jacob-k
@@ -416,8 +403,8 @@ ops:
       also:
       - congress
       place: washington
-      c: Senate Government Operations reports S. 3140 (S. Rept. 1392), a commission to help small towns and rural
-        counties survive the urbanization of America.
+      c: Senate Government Operations reports S. 3140 (S. Rept. 1392), a commission to help small towns and rural counties
+        survive the urbanization of America.
       n: '[[w.cq-weekly-report]], June 3, 1960, 960.'
 - add:
     entry:
@@ -431,9 +418,9 @@ ops:
       place: washington
       follows:
       - cal.1960-05-19.states-and-cities
-      c: The Senate passes by voice S. 3140, a 20-member Commission on Problems of Small Towns and Rural Counties
-        to report by Feb. 1, 1962, with Mundt's floor amendment that four of its six Senators and four of its six
-        Representatives be of the majority party (the bill had split them 3-3).
+      c: The Senate passes by voice S. 3140, a 20-member Commission on Problems of Small Towns and Rural Counties to report
+        by Feb. 1, 1962, with Mundt's floor amendment that four of its six Senators and four of its six Representatives
+        be of the majority party (the bill had split them 3-3).
       n: '[[w.cq-weekly-report]], June 3, 1960, 960. Names: Mundt.'
       tags:
       - name:mundt-karl-e
@@ -449,8 +436,8 @@ ops:
       place: washington
       follows:
       - cal.1960-05-31.court
-      c: Hébert calls the submerged lands ruling "incredible" and favors legislation giving all Gulf States equal
-        treatment on shore boundaries.
+      c: Hébert calls the submerged lands ruling "incredible" and favors legislation giving all Gulf States equal treatment
+        on shore boundaries.
       n: '[[w.cq-weekly-report]], June 3, 1960, 961. Names: Hébert.'
       tags:
       - name:hebert-felix-e
@@ -465,13 +452,11 @@ ops:
       - states-and-cities
       follows:
       - cal.1960-05-31.court
-      c: 'On the ruling: Gallion, Alabama''s Attorney General, says it is not final and Alabama will pursue the
-        case; Joe Patterson of Mississippi, that its Shell Oil lease, within 3 1/2 miles of islands about 9 1/2
-        miles offshore, stands; Governor Daniel declares a half-day holiday for Texas state employees and calls
-        it a "great victory"; Florida''s Attorney General Ervin, a victory for Holland and the sponsors of the Submerged
-        Lands Act.'
-      n: '[[w.cq-weekly-report]], June 3, 1960, 961. Names: Gallion, Patterson, Daniel, Ervin, Holland. Check: the
-        day.'
+      c: 'On the ruling: Gallion, Alabama''s Attorney General, says it is not final and Alabama will pursue the case;
+        Joe Patterson of Mississippi, that its Shell Oil lease, within 3 1/2 miles of islands about 9 1/2 miles offshore,
+        stands; Governor Daniel declares a half-day holiday for Texas state employees and calls it a "great victory";
+        Florida''s Attorney General Ervin, a victory for Holland and the sponsors of the Submerged Lands Act.'
+      n: '[[w.cq-weekly-report]], June 3, 1960, 961. Names: Gallion, Patterson, Daniel, Ervin, Holland. Check: the day.'
       tags:
       - name:gallion-macdonald
       - name:joe-t-patterson
@@ -493,10 +478,10 @@ ops:
       - atomic-power
       - american-indians
       place: washington
-      c: Eisenhower sends the Senate Arthur V. Watkins, former Senator from Utah, to be Chief Commissioner of the
-        Indian Claims Commission; Edward C. Sweeney of Illinois (R) to the Subversive Activities Control Board,
-        for the term expiring Aug. 9 and the five years after; Loren K. Olson of Maryland (R) to the Atomic Energy
-        Commission for the term to June 30, 1962.
+      c: Eisenhower sends the Senate Arthur V. Watkins, former Senator from Utah, to be Chief Commissioner of the Indian
+        Claims Commission; Edward C. Sweeney of Illinois (R) to the Subversive Activities Control Board, for the term
+        expiring Aug. 9 and the five years after; Loren K. Olson of Maryland (R) to the Atomic Energy Commission for the
+        term to June 30, 1962.
       n: '[[w.cq-weekly-report]], June 3, 1960, 961. Names: Eisenhower, Watkins, Sweeney, Olson.'
       tags:
       - name:eisenhower-dwight-d
@@ -510,11 +495,11 @@ ops:
       date: '1960-05-16'
       thread: confirmations
       place: washington
-      c: The Senate confirms Harold C. Patterson (D, Va.) to the Securities and Exchange Commission, Bruce Savage
-        (R, Ind.) as Public Housing Commissioner, Francis Adams Cherry (D, Ark.) to the Subversive Activities Control
-        Board and Watkins as Chief Commissioner of the Indian Claims Commission.
-      n: '[[w.cq-weekly-report]], June 3, 1960, 961. Names: Patterson, Savage, Cherry, Watkins. Check: Watkins is
-        listed as nominated and confirmed the same day.'
+      c: The Senate confirms Harold C. Patterson (D, Va.) to the Securities and Exchange Commission, Bruce Savage (R,
+        Ind.) as Public Housing Commissioner, Francis Adams Cherry (D, Ark.) to the Subversive Activities Control Board
+        and Watkins as Chief Commissioner of the Indian Claims Commission.
+      n: '[[w.cq-weekly-report]], June 3, 1960, 961. Names: Patterson, Savage, Cherry, Watkins. Check: Watkins is listed
+        as nominated and confirmed the same day.'
       tags:
       - name:patterson-harold-c
       - name:savage-bruce
@@ -532,9 +517,9 @@ ops:
       - japan
       - korea
       place: washington
-      c: 'The White House announces that Eisenhower will leave Washington June 12 on a Far Eastern tour and return
-        about June 26: Alaska, Wake Island, the Philippines, Formosa, Okinawa, Japan, Korea and Hawaii, about 22,795
-        miles, his longest trip as President.'
+      c: 'The White House announces that Eisenhower will leave Washington June 12 on a Far Eastern tour and return about
+        June 26: Alaska, Wake Island, the Philippines, Formosa, Okinawa, Japan, Korea and Hawaii, about 22,795 miles,
+        his longest trip as President.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 961. Names: Eisenhower.'
       tags:
       - name:eisenhower-dwight-d
@@ -547,32 +532,31 @@ ops:
       also:
       - press-and-broadcasting
       place: washington
-      c: By House Clerk Roberts's account, a reporter and a photographer of *Life* and *Time* enter the voucher
-        file room of the House Disbursing Office without leave; they are apprehended and the negatives turned over
-        to the Capitol police.
-      n: '[[w.cq-weekly-report]], June 3, 1960, 962. Made public: [[w.cq-weekly-report]], June 3, 1960, 962 (1960).
-        Names: Roberts.'
+      c: By House Clerk Roberts's account, a reporter and a photographer of *Life* and *Time* enter the voucher file room
+        of the House Disbursing Office without leave; they are apprehended and the negatives turned over to the Capitol
+        police.
+      n: '[[w.cq-weekly-report]], June 3, 1960, 962. Made public: [[w.cq-weekly-report]], June 3, 1960, 962 (1960). Names:
+        Roberts.'
       tags:
       - name:ralph-r-roberts
-- add:
-    entry:
-      id: cal.1960-06-01.congress-4
-      when: June 1
-      date: '1960-06-01'
-      thread: congress
-      also:
-      - press-and-broadcasting
-      place: washington
-      c: Don Oberdorfer and Walter Pincus, in *Life* and Knight Newspapers, report from 25,329 contingent-fund vouchers
-        of July 1957-June 1959 that House members spent public money on resorts, night clubs and tips aboard liners,
-        altered bills, and that the public purse is abused "almost casually"; among them, a 1957 Honolulu stopover
-        by Commerce members, $851.51 charged to the government, and purchases and per diem of Burleson, who says
-        "virtually all" his 84 days of 88 went to government printing.
-      n: '[[w.cq-weekly-report]], June 3, 1960, 962. Names: Oberdorfer, Pincus, Burleson.'
-      tags:
-      - name:oberdorfer-donald-jr
-      - name:walter-pincus
-      - name:burleson-omar-t
+- add-words:
+    id: cal.1960-06-01.press-and-broadcasting
+    after: end
+    words: 'Don Oberdorfer and Walter Pincus write it from 25,329 contingent-fund vouchers of July 1957-June 1959: public
+      money on resorts, night clubs and tips aboard liners, altered bills, the public purse abused "almost casually";
+      among the cases, a 1957 Honolulu stopover by Commerce members, $851.51 charged to the government, and purchases
+      and per diem of Burleson, who says "virtually all" his 84 days of 88 went to government printing.'
+    item: '[[w.cq-weekly-report]], June 3, 1960, 962'
+- names:
+    id: cal.1960-06-01.press-and-broadcasting
+    add:
+    - Oberdorfer
+    - Pincus
+    - Burleson
+    tags:
+    - name:oberdorfer-donald-jr
+    - name:walter-pincus
+    - name:burleson-omar-t
 - add:
     entry:
       id: cal.1960-06-01.congress-2
@@ -583,10 +567,10 @@ ops:
       - press-and-broadcasting
       place: washington
       follows:
-      - cal.1960-06-01.congress-4
-      c: 'Roberts, the House Clerk: the disbursing clerk, Harry Livingston, made the voucher records public last
-        year without his knowledge or consent; they are not now available while he has the matter under advisement.
-        The reporters say the records were closed when House officials learned of press interest.'
+      - cal.1960-06-01.press-and-broadcasting
+      c: 'Roberts, the House Clerk: the disbursing clerk, Harry Livingston, made the voucher records public last year
+        without his knowledge or consent; they are not now available while he has the matter under advisement. The reporters
+        say the records were closed when House officials learned of press interest.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 962. Names: Roberts, Livingston.'
       tags:
       - name:ralph-r-roberts
@@ -599,11 +583,11 @@ ops:
       thread: congress
       place: washington
       follows:
-      - cal.1960-06-01.congress-4
-      c: 'After House Administration meets, Burleson: the specific cases were not discussed, "this is not a new
-        situation," the committee will restate the limits on Members'' expense claims in the strongest terms, liquor
-        and valet service not allowed, a warning "although I don''t like to use that word"; investigating committees''
-        expenses are too big a job for his group, the General Accounting Office better placed.'
+      - cal.1960-06-01.press-and-broadcasting
+      c: 'After House Administration meets, Burleson: the specific cases were not discussed, "this is not a new situation,"
+        the committee will restate the limits on Members'' expense claims in the strongest terms, liquor and valet service
+        not allowed, a warning "although I don''t like to use that word"; investigating committees'' expenses are too
+        big a job for his group, the General Accounting Office better placed.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 962. Names: Burleson. Check: CQ prints "Government Accounting Office".'
       tags:
       - name:burleson-omar-t
@@ -618,8 +602,8 @@ ops:
       place: washington
       follows:
       - cal.1960-06-01.congress-2
-      c: Speaker Rayburn orders the contingent-fund vouchers reopened to public inspection, not to be removed from
-        the files or photographed.
+      c: Speaker Rayburn orders the contingent-fund vouchers reopened to public inspection, not to be removed from the
+        files or photographed.
       n: '[[w.cq-weekly-report]], June 3, 1960, 962. Names: Rayburn.'
       tags:
       - name:rayburn-sam
@@ -630,8 +614,8 @@ ops:
       date: '1960-05-31'
       thread: congress
       place: washington
-      c: 'Friedel on the 1957 Antarctic trip: a great morale booster for the men at McMurdo Sound; he paid his bar
-        bills and his wife''s hotel and transportation bills, and has checks to prove it.'
+      c: 'Friedel on the 1957 Antarctic trip: a great morale booster for the men at McMurdo Sound; he paid his bar bills
+        and his wife''s hotel and transportation bills, and has checks to prove it.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 962. Names: Friedel. Check: the day; the articles appear June 1.'
       tags:
       - name:friedel-samuel-n
@@ -645,11 +629,11 @@ ops:
       - press-and-broadcasting
       place: washington
       follows:
-      - cal.1960-06-01.congress-4
-      c: 'On the articles: Harris, chairman of Commerce, says the Navy arranged the Royal Hawaiian rooms, "Bar Surf"
-        is a hotel restaurant, no liquor was charged to the Government, the $120.41 dinner was proper, and the report
-        is "nothing but a smear." Former Representative Hale: he would pay any bar bill he owed; maybe they should
-        not have stopped in Hawaii, where they did no committee business.'
+      - cal.1960-06-01.press-and-broadcasting
+      c: 'On the articles: Harris, chairman of Commerce, says the Navy arranged the Royal Hawaiian rooms, "Bar Surf" is
+        a hotel restaurant, no liquor was charged to the Government, the $120.41 dinner was proper, and the report is
+        "nothing but a smear." Former Representative Hale: he would pay any bar bill he owed; maybe they should not have
+        stopped in Hawaii, where they did no committee business.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 962. Names: Harris, Hale. Check: the day.'
       tags:
       - name:harris-oren
@@ -662,8 +646,8 @@ ops:
       thread: elections-1960-primaries
       also:
       - south-carolina
-      c: R. Beverly Herbert Sr., an 80-year-old Columbia attorney opposing Thurmond in South Carolina's June 14
-        primary, charges that the presentation of Southern racial views in the Senate has been "weak, lame and inadequate."
+      c: R. Beverly Herbert Sr., an 80-year-old Columbia attorney opposing Thurmond in South Carolina's June 14 primary,
+        charges that the presentation of Southern racial views in the Senate has been "weak, lame and inadequate."
       n: '[[w.cq-weekly-report]], June 3, 1960, 963. Names: Herbert, Thurmond.'
       tags:
       - name:r-beverly-herbert-sr
@@ -679,8 +663,8 @@ ops:
       - south-carolina
       - congress
       place: south-carolina
-      c: 'South Carolina''s June 14 primary: Thurmond has only nominal opposition, from Herbert, and is expected
-        to be renominated easily; none of the six Congressmen is opposed, the Democratic primary tantamount to election.'
+      c: 'South Carolina''s June 14 primary: Thurmond has only nominal opposition, from Herbert, and is expected to be
+        renominated easily; none of the six Congressmen is opposed, the Democratic primary tantamount to election.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 963. Names: Thurmond, Herbert.'
       tags:
       - name:thurmond-strom
@@ -694,36 +678,35 @@ ops:
       also:
       - congress
       place: new-york-state
-      c: New York's June 7 primary chooses convention delegates and Democratic, Republican and Liberal nominees
-        for Congress; the presidential vote is not significant, delegates' preferences not shown on the ballot.
-        42 of the 43 Representatives are running; Dean P. Taylor retires, and Carleton J. King, unopposed, will
-        probably succeed him in a strongly Republican district.
+      c: New York's June 7 primary chooses convention delegates and Democratic, Republican and Liberal nominees for Congress;
+        the presidential vote is not significant, delegates' preferences not shown on the ballot. 42 of the 43 Representatives
+        are running; Dean P. Taylor retires, and Carleton J. King, unopposed, will probably succeed him in a strongly
+        Republican district.
       n: '[[w.cq-weekly-report]], June 3, 1960, 963. Names: Taylor, King.'
       gloss:
         title: The listing
         text:
-        - 'Democrats; Republicans; Liberals, by district (CQ''s unofficial listing; * incumbent, + Democrat endorsed
-          by the Liberals): 1 Otis G. Pike+; *Stuyvesant Wainwright. 2 John J. Drury+; *Steven B. Derounian. 3 Julius
-          J. Rosen+; *Frank J. Becker. 4 Bernard J. Helfat+; *Seymour Halpern. 5 Joseph P. Addabbo, Domenic LaRosa,
-          Attilio W. Panzarella, Herbert Rubin; *Albert H. Bosch; A.I. Goldstein. 6 *Lester Holtzman+; Vincent L.
-          Pitaro. 7 *James J. Delaney+; Edward V. Lisoski. 8 *Victor L. Anfuso+; Leon Nadrowski. 9 *Eugene J. Keogh+;
-          Herman Sanders. 10 *Edna F. Kelly+; Jerome P. Schneider. 11 *Emanuel Celler+; Seymour Besunder. 12 Hugh
-          L. Carey+; *Francis E. Dorn. 13 *Abraham J. Multer+; Gus Galli. 14 *John J. Rooney+; Carlo G. Colavito.
-          15 John M. Murphy; *John H. Ray; Timothy W. Costello. 16 *Adam C. Powell; Joseph A. Bailey; Mabel Fuller.
-          17 William J. vanden Heuvel+; *John V. Lindsay. 18 *Alfred E. Santangelo; Edward A. Bailey; Faustino L.
-          Garcia. 19 *Leonard Farbstein+; William F. Larkin. 20 *Ludwig Teller+, William Fitts Ryan; Clarence C.
-          Vam Bell. 21 *Herbert Zelenko+; Thomas H. Bartzos. 22 *James C. Healey; Dominick A. Fusco; David I. Wells.
-          23 *Jacob H. Gilbert, Anna A. Hedgeman; Benjamin Thornleigh; Nicholas B. Gyory. 24 *Charles A. Buckley;
-          Michael R. Cappelli; Murray Koenig. 25 Eugene L. Sugerman; *Paul A. Fino; Bernard Tobacman. 26 Phil E.
-          Gilbert Jr.+; *Edwin B. Dooley. 27 John R. Harold, William D. Carlebach; *Robert R. Barry, John A. Granlund.
-          28 James E. Truex+; *Katharine St. George. 29 Gore Vidal+; *J. Ernest Wharton. 30 *Leo W. O''Brien+; Irving
-          I. Waxman. 31 Louis E. Wolfe+; Carleton J. King. 32 *Samuel S. Stratton+; W. Clyde Wright; Mario F. Pantalone.
-          33 Edward J. Gosier; *Clarence E. Kilburn; Winifred Harberson. 34 Edwin L. Slusarczyk+; *Alexander Pirnie.
-          35 Jerome M. Wilson; *R. Walter Riehlman; Gerard J. Felter. 36 Francis J. Souhan+; *John Taber. 37 Joseph
-          V. Julian+; *Howard W. Robison. 38 Arthur B. Curran+; *Jessica McC. Weis. 39 Henry R. Dutcher Jr.+; *Harold
-          C. Ostertag. 40 Mariano A. Lucca, Patrick E. Nieburg; *William E. Miller; Albert J. Taylor. 41 *Thaddeus
-          J. Dulski+; Thomas Runfola, Ralph J. Radwan, Charles Weston. 42 Charles J. McCabe; *John R. Pillion; James
-          E. Peck. 43 T. Joseph Lynch; *Charles E. Goodell; Elmer Olson.'
+        - 'Democrats; Republicans; Liberals, by district (CQ''s unofficial listing; * incumbent, + Democrat endorsed by
+          the Liberals): 1 Otis G. Pike+; *Stuyvesant Wainwright. 2 John J. Drury+; *Steven B. Derounian. 3 Julius J.
+          Rosen+; *Frank J. Becker. 4 Bernard J. Helfat+; *Seymour Halpern. 5 Joseph P. Addabbo, Domenic LaRosa, Attilio
+          W. Panzarella, Herbert Rubin; *Albert H. Bosch; A.I. Goldstein. 6 *Lester Holtzman+; Vincent L. Pitaro. 7 *James
+          J. Delaney+; Edward V. Lisoski. 8 *Victor L. Anfuso+; Leon Nadrowski. 9 *Eugene J. Keogh+; Herman Sanders. 10
+          *Edna F. Kelly+; Jerome P. Schneider. 11 *Emanuel Celler+; Seymour Besunder. 12 Hugh L. Carey+; *Francis E.
+          Dorn. 13 *Abraham J. Multer+; Gus Galli. 14 *John J. Rooney+; Carlo G. Colavito. 15 John M. Murphy; *John H.
+          Ray; Timothy W. Costello. 16 *Adam C. Powell; Joseph A. Bailey; Mabel Fuller. 17 William J. vanden Heuvel+;
+          *John V. Lindsay. 18 *Alfred E. Santangelo; Edward A. Bailey; Faustino L. Garcia. 19 *Leonard Farbstein+; William
+          F. Larkin. 20 *Ludwig Teller+, William Fitts Ryan; Clarence C. Vam Bell. 21 *Herbert Zelenko+; Thomas H. Bartzos.
+          22 *James C. Healey; Dominick A. Fusco; David I. Wells. 23 *Jacob H. Gilbert, Anna A. Hedgeman; Benjamin Thornleigh;
+          Nicholas B. Gyory. 24 *Charles A. Buckley; Michael R. Cappelli; Murray Koenig. 25 Eugene L. Sugerman; *Paul
+          A. Fino; Bernard Tobacman. 26 Phil E. Gilbert Jr.+; *Edwin B. Dooley. 27 John R. Harold, William D. Carlebach;
+          *Robert R. Barry, John A. Granlund. 28 James E. Truex+; *Katharine St. George. 29 Gore Vidal+; *J. Ernest Wharton.
+          30 *Leo W. O''Brien+; Irving I. Waxman. 31 Louis E. Wolfe+; Carleton J. King. 32 *Samuel S. Stratton+; W. Clyde
+          Wright; Mario F. Pantalone. 33 Edward J. Gosier; *Clarence E. Kilburn; Winifred Harberson. 34 Edwin L. Slusarczyk+;
+          *Alexander Pirnie. 35 Jerome M. Wilson; *R. Walter Riehlman; Gerard J. Felter. 36 Francis J. Souhan+; *John
+          Taber. 37 Joseph V. Julian+; *Howard W. Robison. 38 Arthur B. Curran+; *Jessica McC. Weis. 39 Henry R. Dutcher
+          Jr.+; *Harold C. Ostertag. 40 Mariano A. Lucca, Patrick E. Nieburg; *William E. Miller; Albert J. Taylor. 41
+          *Thaddeus J. Dulski+; Thomas Runfola, Ralph J. Radwan, Charles Weston. 42 Charles J. McCabe; *John R. Pillion;
+          James E. Peck. 43 T. Joseph Lynch; *Charles E. Goodell; Elmer Olson.'
       tags:
       - name:dean-p-taylor
       - name:king-carleton-j
@@ -737,9 +720,9 @@ ops:
       - democratic-party
       - congress
       place: new-york-state
-      c: 'New York 20th: William Fitts Ryan, backed by Herbert Lehman and the Committee for Democratic Voters, which
-        seeks De Sapio''s ouster as Manhattan leader, challenges Ludwig Teller, who has De Sapio''s full support
-        and the Liberal nomination; Teller is favored.'
+      c: 'New York 20th: William Fitts Ryan, backed by Herbert Lehman and the Committee for Democratic Voters, which seeks
+        De Sapio''s ouster as Manhattan leader, challenges Ludwig Teller, who has De Sapio''s full support and the Liberal
+        nomination; Teller is favored.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 963. Names: Ryan, Lehman, De Sapio, Teller.'
       tags:
       - name:ryan-william-f
@@ -755,12 +738,12 @@ ops:
       also:
       - congress
       place: new-york-state
-      c: 'Other New York contests: Anna Arnold Hedgeman, of a committee seeking more recognition for Negroes and
-        Puerto Ricans, challenges Gilbert, favored; John A. Granlund, for abolishing the federal income tax, challenges
-        Barry, favored; Addabbo is favored in the 5th, Runfola in the 41st; Mario F. Pantalone opposes Stratton
-        in the Liberal primary.'
-      n: '[[w.cq-weekly-report]], June 3, 1960, 963. Names: Hedgeman, Gilbert, Granlund, Barry, Addabbo, Runfola,
-        Pantalone, Stratton.'
+      c: 'Other New York contests: Anna Arnold Hedgeman, of a committee seeking more recognition for Negroes and Puerto
+        Ricans, challenges Gilbert, favored; John A. Granlund, for abolishing the federal income tax, challenges Barry,
+        favored; Addabbo is favored in the 5th, Runfola in the 41st; Mario F. Pantalone opposes Stratton in the Liberal
+        primary.'
+      n: '[[w.cq-weekly-report]], June 3, 1960, 963. Names: Hedgeman, Gilbert, Granlund, Barry, Addabbo, Runfola, Pantalone,
+        Stratton.'
       tags:
       - name:anna-arnold-hedgeman
       - name:gilbert-jacob-h
@@ -781,9 +764,9 @@ ops:
       - press-and-broadcasting
       - democratic-party
       place: washington
-      c: 'Butler, the Democratic chairman, answers 55 Members of Congress who suggested he ask the networks for
-        time for Stevenson to reply to Eisenhower''s May 25 address: the Advisory Council''s May 22 statement is
-        enough for now; he will see whether congressional inquiries turn up new facts.'
+      c: 'Butler, the Democratic chairman, answers 55 Members of Congress who suggested he ask the networks for time for
+        Stevenson to reply to Eisenhower''s May 25 address: the Advisory Council''s May 22 statement is enough for now;
+        he will see whether congressional inquiries turn up new facts.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 964. Names: Butler, Stevenson, Eisenhower.'
       tags:
       - name:paul-m-butler
@@ -830,13 +813,15 @@ ops:
       thread: soviet-union-u2
       also:
       - elections-1960
-      c: 'Nixon: Paris put an end to summit diplomacy; no useful meeting is ruled out, but the world will have more
-        confidence in traditional diplomacy and the United Nations than in the "summitry" Khrushchev insisted on.'
+      c: 'Nixon: Paris put an end to summit diplomacy; no useful meeting is ruled out, but the world will have more confidence
+        in traditional diplomacy and the United Nations than in the "summitry" Khrushchev insisted on.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 964. Names: Nixon, Khrushchev.'
       tags:
       - name:nixon-richard-m
       - name:khrushchev-nikita-s
       - ok:fields-place
+      perhaps:
+      - cal.1960-05-31.thailand-2
 - add:
     entry:
       id: cal.1960-05-22.elections-1960-religion
@@ -844,8 +829,8 @@ ops:
       date: '1960-05-22'
       thread: elections-1960-religion
       c: 'John C. Hayes, dean of Loyola University Law School: Catholics owe a duty to church and government, neither
-        preceding the other; their doctrine requires them to work with citizens of other faiths for the temporal
-        common good.'
+        preceding the other; their doctrine requires them to work with citizens of other faiths for the temporal common
+        good.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 964. Names: Hayes.'
       tags:
       - name:john-c-hayes
@@ -856,9 +841,9 @@ ops:
       when: May 12
       date: '1960-05-12'
       thread: elections-1960-religion
-      c: 'O''Boyle, Archbishop of Washington: as attacks on the Catholic Church grow "more frequent and violent"
-        in the months to come, Catholics should remember that the truth of their faith matters more than material
-        power; it is not important to the church that the symbols of secular power accrue to its sons.'
+      c: 'O''Boyle, Archbishop of Washington: as attacks on the Catholic Church grow "more frequent and violent" in the
+        months to come, Catholics should remember that the truth of their faith matters more than material power; it is
+        not important to the church that the symbols of secular power accrue to its sons.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 964. Names: O''Boyle.'
       tags:
       - name:patrick-a-oboyle
@@ -869,9 +854,9 @@ ops:
       when: May 20
       date: '1960-05-20'
       thread: elections-1960-religion
-      c: 'The Southern Baptist Convention adopts a resolution apparently opposing Catholics for public office: an
-        official bound by his church''s dogma cannot separate himself from it, above all where the church is in
-        open conflict with separation of church and state and freedom of conscience in marriage and the family.'
+      c: 'The Southern Baptist Convention adopts a resolution apparently opposing Catholics for public office: an official
+        bound by his church''s dogma cannot separate himself from it, above all where the church is in open conflict with
+        separation of church and state and freedom of conscience in marriage and the family.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 964.'
       tags:
       - ok:fields-place
@@ -904,8 +889,8 @@ ops:
       thread: elections-1960
       also:
       - republican-party
-      c: 'Harold Stassen, who will be a Pennsylvania delegate to the Republican convention: Nixon cannot win the
-        presidency and would carry only five States.'
+      c: 'Harold Stassen, who will be a Pennsylvania delegate to the Republican convention: Nixon cannot win the presidency
+        and would carry only five States.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 964. Names: Stassen, Nixon.'
       tags:
       - name:stassen-harold-e
@@ -935,9 +920,9 @@ ops:
       also:
       - congress
       place: north-carolina
-      c: 'North Carolina, Democratic primary for Senator: Jordan over Hewlett, Speaker of the House, 311,958 to
-        191,523, 53.5 percent, two minor candidates behind; almost complete returns. Kyle Hayes is unopposed for
-        the Republican nomination.'
+      c: 'North Carolina, Democratic primary for Senator: Jordan over Hewlett, Speaker of the House, 311,958 to 191,523,
+        53.5 percent, two minor candidates behind; almost complete returns. Kyle Hayes is unopposed for the Republican
+        nomination.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 965. Names: Jordan, Hewlett, Hayes.'
       tags:
       - name:jordan-benjamin-e
@@ -953,21 +938,20 @@ ops:
       also:
       - congress
       place: north-carolina
-      c: 'North Carolina, congressional primaries: every incumbent is renominated; Kornegay wins the 6th, Durham
-        retiring; no one has a majority in the 3rd (Barden retiring), where Henderson and Simpkins run off June
-        25; in the 12th Roy Taylor barely misses a majority on late unofficial returns, Bryson having until June
-        13 to ask a runoff; Rollman is the Republican.'
-      n: '[[w.cq-weekly-report]], June 3, 1960, 965. Names: Kornegay, Durham, Barden, Henderson, Simpkins, Taylor,
-        Bryson, Rollman.'
+      c: 'North Carolina, congressional primaries: every incumbent is renominated; Kornegay wins the 6th, Durham retiring;
+        no one has a majority in the 3rd (Barden retiring), where Henderson and Simpkins run off June 25; in the 12th
+        Roy Taylor barely misses a majority on late unofficial returns, Bryson having until June 13 to ask a runoff; Rollman
+        is the Republican.'
+      n: '[[w.cq-weekly-report]], June 3, 1960, 965. Names: Kornegay, Durham, Barden, Henderson, Simpkins, Taylor, Bryson,
+        Rollman.'
       gloss:
         title: The listing
         text:
-        - 'Nominees by district (Democrat; Republican; * incumbent): 1 *Herbert C. Bonner; Zeno O. Ratcliff. 2 *L.H.
-          Fountain; L. Paul Gooding. 3 David N. Henderson and James O. Simpkins (runoff); Jack D. Brinson. 4 *Harold
-          D. Cooley; Elam Reamuel Temple Jr. 5 *Ralph J. Scott; Russell F. Biggam. 6 Horace R. Kornegay; Holland
-          L. Robb. 7 *Alton Lennon; Joel C. Clifton. 8 *A. Paul Kitchin; A.M. Snipes. 9 *Hugh Alexander; W.S. Bogle.
-          10 David Clark; *Charles Raper Jonas. 11 *Basil L. Whitener; Kelly Dixon. 12 Roy A. Taylor (runner-up
-          T.D. Bryson Jr.); Heinz Rollman.'
+        - 'Nominees by district (Democrat; Republican; * incumbent): 1 *Herbert C. Bonner; Zeno O. Ratcliff. 2 *L.H. Fountain;
+          L. Paul Gooding. 3 David N. Henderson and James O. Simpkins (runoff); Jack D. Brinson. 4 *Harold D. Cooley;
+          Elam Reamuel Temple Jr. 5 *Ralph J. Scott; Russell F. Biggam. 6 Horace R. Kornegay; Holland L. Robb. 7 *Alton
+          Lennon; Joel C. Clifton. 8 *A. Paul Kitchin; A.M. Snipes. 9 *Hugh Alexander; W.S. Bogle. 10 David Clark; *Charles
+          Raper Jonas. 11 *Basil L. Whitener; Kelly Dixon. 12 Roy A. Taylor (runner-up T.D. Bryson Jr.); Heinz Rollman.'
       tags:
       - name:kornegay-horace-r
       - name:durham-carl-t
@@ -990,8 +974,8 @@ ops:
       place: north-carolina
       follows:
       - cal.1960-05-28.governors-nc
-      c: Lake, the runner-up in North Carolina's Democratic primary for governor, says he will ask for a runoff
-        and campaign strongly against school desegregation; Sanford is considered more moderate.
+      c: Lake, the runner-up in North Carolina's Democratic primary for governor, says he will ask for a runoff and campaign
+        strongly against school desegregation; Sanford is considered more moderate.
       n: '[[w.cq-weekly-report]], June 3, 1960, 965. Names: Lake, Sanford.'
       tags:
       - name:lake-i-beverly
@@ -1003,8 +987,8 @@ ops:
       when: May 25
       date: '1960-05-25'
       thread: elections-1960-nomination
-      c: 'Humphrey: he will hold the bloc of about 100 delegate votes committed to him until after the first ballot,
-        and will have no part in a "stop-Kennedy" drive.'
+      c: 'Humphrey: he will hold the bloc of about 100 delegate votes committed to him until after the first ballot, and
+        will have no part in a "stop-Kennedy" drive.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 965. Names: Humphrey, Kennedy.'
       tags:
       - name:humphrey-hubert-h
@@ -1045,8 +1029,8 @@ ops:
       also:
       - democratic-party
       place: illinois
-      c: The Illinois Democratic convention names Stevenson a delegate-at-large to the national convention, on a
-        slate put by its chairman, Mayor Daley of Chicago.
+      c: The Illinois Democratic convention names Stevenson a delegate-at-large to the national convention, on a slate
+        put by its chairman, Mayor Daley of Chicago.
       n: '[[w.cq-weekly-report]], June 3, 1960, 965. Names: Stevenson, Daley.'
       tags:
       - name:stevenson-adlai-e
@@ -1060,9 +1044,9 @@ ops:
       thread: elections-1960-nomination
       also:
       - press-and-broadcasting
-      c: A full-page advertisement for Johnson's candidacy, signed by 181 politicians, scientists, businessmen,
-        authors and others, appears in 18 newspapers; among the signers Ellington, governor of Tennessee, Rayburn,
-        India Edwards, Daniel and Perle Mesta.
+      c: A full-page advertisement for Johnson's candidacy, signed by 181 politicians, scientists, businessmen, authors
+        and others, appears in 18 newspapers; among the signers Ellington, governor of Tennessee, Rayburn, India Edwards,
+        Daniel and Perle Mesta.
       n: '[[w.cq-weekly-report]], June 3, 1960, 965. Names: Johnson, Ellington, Rayburn, Edwards, Daniel, Mesta.'
       tags:
       - name:johnson-lyndon-b
@@ -1078,8 +1062,8 @@ ops:
       when: May 22
       date: '1960-05-22'
       thread: elections-1960-nomination
-      c: 'Johnson: he will not decide on running for President until Congress adjourns; rivals are "running from
-        state to state" after delegates, and "somebody has to mind the store."'
+      c: 'Johnson: he will not decide on running for President until Congress adjourns; rivals are "running from state
+        to state" after delegates, and "somebody has to mind the store."'
       n: '[[w.cq-weekly-report]], June 3, 1960, 965. Names: Johnson.'
       tags:
       - name:johnson-lyndon-b
@@ -1090,8 +1074,8 @@ ops:
       when: May 29
       date: '1960-05-29'
       thread: elections-1960-nomination
-      c: Johnson calls Kennedy a "fine, attractive young man" and stresses the need for a candidate with experience
-        in leadership.
+      c: Johnson calls Kennedy a "fine, attractive young man" and stresses the need for a candidate with experience in
+        leadership.
       n: '[[w.cq-weekly-report]], June 3, 1960, 965. Names: Johnson, Kennedy.'
       tags:
       - name:johnson-lyndon-b
@@ -1104,10 +1088,10 @@ ops:
       date: '1960-04-23'
       thread: elections-1960
       place: indianapolis
-      c: Indianapolis. The Constitution party nominates Marine Brigadier General Merritt B. Curtis for President
-        and B.M. Miller for Vice President; its platform would restore to the States or the people all powers the
-        federal government usurped, especially in health and education, leave the United Nations and repeal the
-        income tax; eighteen States are represented, and it will try to get on the ballot in as many as possible.
+      c: Indianapolis. The Constitution party nominates Marine Brigadier General Merritt B. Curtis for President and B.M.
+        Miller for Vice President; its platform would restore to the States or the people all powers the federal government
+        usurped, especially in health and education, leave the United Nations and repeal the income tax; eighteen States
+        are represented, and it will try to get on the ballot in as many as possible.
       n: '[[w.cq-weekly-report]], June 3, 1960, 965. Names: Curtis, Miller.'
       tags:
       - name:merritt-b-curtis
@@ -1121,11 +1105,10 @@ ops:
       also:
       - china-foreign
       place: washington
-      c: Washington. The Socialist party votes to run no national ticket, for the first time since 1900, Norman
-        Thomas for, Darlington Hoopes and Samuel Friedman against; Thomas would build "a mass movement" through
-        labor and civic groups. It condemns both major parties as without principled programs, seeks a realignment
-        of political forces, rejects unilateral disarmament, and opposes aid to despots and foreign bases, for recognizing
-        Communist China.
+      c: Washington. The Socialist party votes to run no national ticket, for the first time since 1900, Norman Thomas
+        for, Darlington Hoopes and Samuel Friedman against; Thomas would build "a mass movement" through labor and civic
+        groups. It condemns both major parties as without principled programs, seeks a realignment of political forces,
+        rejects unilateral disarmament, and opposes aid to despots and foreign bases, for recognizing Communist China.
       n: '[[w.cq-weekly-report]], June 3, 1960, 965. Names: Thomas, Hoopes, Friedman.'
       tags:
       - name:norman-thomas
@@ -1156,8 +1139,8 @@ ops:
       - elections-1960-primaries
       follows:
       - cal.1960-05-26.elections-1960-3
-      c: 'Salinger: the Kennedy forces would be "delighted" to publish their West Virginia spending and mean to;
-        would Nixon and his backers say what they spent in the Indiana and Oregon primaries.'
+      c: 'Salinger: the Kennedy forces would be "delighted" to publish their West Virginia spending and mean to; would
+        Nixon and his backers say what they spent in the Indiana and Oregon primaries.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 966. Names: Salinger, Kennedy, Nixon.'
       tags:
       - name:salinger-pierre
@@ -1174,9 +1157,9 @@ ops:
       - elections-1960-primaries
       follows:
       - cal.1960-05-26.elections-1960-3
-      c: McCarthy, co-chairman of Humphrey for President, asks why Klein, a government employee, "should be making
-        an announcement about a private investigation being conducted by the Vice President"; Humphrey headquarters
-        puts its West Virginia spending at $25,000.
+      c: McCarthy, co-chairman of Humphrey for President, asks why Klein, a government employee, "should be making an
+        announcement about a private investigation being conducted by the Vice President"; Humphrey headquarters puts
+        its West Virginia spending at $25,000.
       n: '[[w.cq-weekly-report]], June 3, 1960, 966. Names: McCarthy, Humphrey, Klein.'
       tags:
       - name:mccarthy-eugene-j
@@ -1204,8 +1187,7 @@ ops:
       thread: elections-1960
       also:
       - elections-1960-primaries
-      c: Morse, beaten by Kennedy in the Oregon and Maryland primaries, says Kennedy is "buying his way" into the
-        presidency.
+      c: Morse, beaten by Kennedy in the Oregon and Maryland primaries, says Kennedy is "buying his way" into the presidency.
       n: '[[w.cq-weekly-report]], June 3, 1960, 966. Names: Morse, Kennedy.'
       tags:
       - name:morse-wayne
@@ -1220,8 +1202,8 @@ ops:
       also:
       - elections-1960-primaries
       - republican-party
-      c: William E. Miller, chairman of the Republican Congressional Committee, says Kennedy is "buying his way"
-        into the presidency.
+      c: William E. Miller, chairman of the Republican Congressional Committee, says Kennedy is "buying his way" into
+        the presidency.
       n: '[[w.cq-weekly-report]], June 3, 1960, 966. Names: Miller, Kennedy.'
       tags:
       - name:miller-william-e
@@ -1256,9 +1238,9 @@ ops:
       - elections-1960-primaries
       - court
       place: washington
-      c: 'The Justice Department says it has begun a preliminary inquiry into complaints of "irregularities" at
-        every level of West Virginia''s primary, to see whether federal action is called for: ballot-box stuffing
-        and fraudulent absentee voting fall under federal law in a primary, vote buying does not.'
+      c: 'The Justice Department says it has begun a preliminary inquiry into complaints of "irregularities" at every
+        level of West Virginia''s primary, to see whether federal action is called for: ballot-box stuffing and fraudulent
+        absentee voting fall under federal law in a primary, vote buying does not.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 966.'
 - add:
     entry:
@@ -1269,25 +1251,19 @@ ops:
       also:
       - elections-1960-primaries
       place: west-virginia
-      c: The Washington Post reports Governor Underwood saying Kennedy won West Virginia by good organization and
-        voters' anger at national talk of bigotry there; Underwood asks Attorney General W.W. Barron, the Democratic
-        candidate for governor, to look into alleged irregularities.
+      c: The Washington Post reports Governor Underwood saying Kennedy won West Virginia by good organization and voters'
+        anger at national talk of bigotry there; Underwood asks Attorney General W.W. Barron, the Democratic candidate
+        for governor, to look into alleged irregularities.
       n: '[[w.cq-weekly-report]], June 3, 1960, 966. Names: Underwood, Kennedy, Barron.'
       tags:
       - name:underwood-cecil-h
       - name:kennedy-john-f
       - name:barron-w-w
       - state:wv
-- add:
-    entry:
-      id: cal.1960-04-15.congress-5
-      when: Apr. 15
-      date: '1960-04-15'
-      thread: congress
-      place: washington
-      c: The "Liberal Project", a group of Representatives with scientists, scholars and political scientists, forms
-        to expound a liberal point of view.
-      n: '[[w.cq-weekly-report]], June 3, 1960, 966.'
+- cite:
+    id: cal.1960-04-15.democratic-party
+    item: '[[w.cq-weekly-report]], June 3, 1960, 966'
+    'on': date
 - add:
     entry:
       id: cal.1960-05-23.congress
@@ -1299,13 +1275,11 @@ ops:
       - middle-east
       - testing
       - foreign-aid
-      follows:
-      - cal.1960-04-15.congress-5
-      c: 'The Liberal Project releases James P. Warburg''s "A Re-examination of U.S. Foreign Policy": universal
-        disarmament and human betterment the goals, negotiation and a force to deter aggression the immediate aims;
-        troops out of West Germany if the Soviets leave East Germany, reunification before NATO membership; no arms
-        from industrial nations to the Arab-Israeli area; freer trade with Russia; a U.N. development authority
-        and stable raw-material prices; Congress''s handling of foreign matters overlapping, its field staff inadequate.'
+      c: 'The Liberal Project releases James P. Warburg''s "A Re-examination of U.S. Foreign Policy": universal disarmament
+        and human betterment the goals, negotiation and a force to deter aggression the immediate aims; troops out of
+        West Germany if the Soviets leave East Germany, reunification before NATO membership; no arms from industrial
+        nations to the Arab-Israeli area; freer trade with Russia; a U.N. development authority and stable raw-material
+        prices; Congress''s handling of foreign matters overlapping, its field staff inadequate.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 966. Names: Warburg.'
       tags:
       - name:james-p-warburg
@@ -1322,11 +1296,10 @@ ops:
       - vietnam
       - congress
       part_of: cal.1960-05-23.congress
-      c: 'The Liberal Project study on the Far East: no easing of tension or disarmament without direct channels
-        to Peking; drop opposition to Red China''s U.N. seat if it renews its Bandung renunciation of force and
-        takes on the Charter''s duties and total disarmament; recognize its "unquestionably valid" claim to the
-        offshore islands for free evacuation of the Nationalists, asking amnesty or asylum for their leaders; a
-        three-power withdrawal from Korea and Vietnam.'
+      c: 'The Liberal Project study on the Far East: no easing of tension or disarmament without direct channels to Peking;
+        drop opposition to Red China''s U.N. seat if it renews its Bandung renunciation of force and takes on the Charter''s
+        duties and total disarmament; recognize its "unquestionably valid" claim to the offshore islands for free evacuation
+        of the Nationalists, asking amnesty or asylum for their leaders; a three-power withdrawal from Korea and Vietnam.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 966.'
       tags:
       - ok:fields-place
@@ -1342,8 +1315,8 @@ ops:
       follows:
       - cal.1960-05-23.congress
       c: The Committee of One Million calls the Liberal Project's aims, above all withdrawal from Germany and recognition
-        of Red China, "contemptible," a parallel to Khrushchev's objectives and "appeasement," and says the other
-        427 House members have learned its lessons.
+        of Red China, "contemptible," a parallel to Khrushchev's objectives and "appeasement," and says the other 427
+        House members have learned its lessons.
       n: '[[w.cq-weekly-report]], June 3, 1960, 966. Names: Khrushchev.'
       tags:
       - name:khrushchev-nikita-s
@@ -1358,12 +1331,11 @@ ops:
       - labor
       - congress
       place: washington
-      c: 'Postal and other government employees stream into Washington, called by their union chiefs to speed House
-        action on H.R. 9883, the 9 percent pay raise; the Government Employees'' Council (AFL-CIO, 24 unions) had
-        told locals to come if House Rules did not clear it by May 31, and readied a discharge petition, confident
-        the bill would pass the House easily. June 1 canvass: 177 members would sign at once, 68 undecided or absent;
-        Doherty, the council''s chairman, and James Langan are confident of the 219 names by June 3 and a House
-        vote June 13.'
+      c: 'Postal and other government employees stream into Washington, called by their union chiefs to speed House action
+        on H.R. 9883, the 9 percent pay raise; the Government Employees'' Council (AFL-CIO, 24 unions) had told locals
+        to come if House Rules did not clear it by May 31, and readied a discharge petition, confident the bill would
+        pass the House easily. June 1 canvass: 177 members would sign at once, 68 undecided or absent; Doherty, the council''s
+        chairman, and James Langan are confident of the 219 names by June 3 and a House vote June 13.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 967. Names: Doherty, Langan.'
       tags:
       - name:doherty-william-c
@@ -1380,10 +1352,9 @@ ops:
       follows:
       - cal.1960-05-31.lobbying
       time: 1960-06-02T16:00Z
-      c: 'Representative T. Ashton Thompson (D, La.) files a petition to discharge House Rules from the federal
-        pay raise bill, H.R. 9883; it needs 219 signatures and must then lie seven legislative days, and discharged
-        bills come up only on the second and fourth Mondays. CQ: filed at noon, with almost 200 Representatives
-        waiting in line to sign.'
+      c: 'Representative T. Ashton Thompson (D, La.) files a petition to discharge House Rules from the federal pay raise
+        bill, H.R. 9883; it needs 219 signatures and must then lie seven legislative days, and discharged bills come up
+        only on the second and fourth Mondays. CQ: filed at noon, with almost 200 Representatives waiting in line to sign.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 967, iv. Names: Thompson.'
       tags:
       - name:thompson-theo-a
@@ -1398,10 +1369,10 @@ ops:
       - civil-rights-organizations
       place: detroit
       c: 'About 1,000 unionists meet in Detroit and form the Negro American Labor Council to end racial discrimination
-        in organized labor. A. Philip Randolph, chairman of the founding convention: it is not to compete with the
-        AFL-CIO, but to strengthen the position of 1,250,000 Negroes in the labor movement; it will work closely
-        with the AFL-CIO on civil rights, has no color bar and welcomes members of outside unions. May 29: Randolph
-        elected its first president, Theodore E. Brown secretary, Richard Parrish treasurer.'
+        in organized labor. A. Philip Randolph, chairman of the founding convention: it is not to compete with the AFL-CIO,
+        but to strengthen the position of 1,250,000 Negroes in the labor movement; it will work closely with the AFL-CIO
+        on civil rights, has no color bar and welcomes members of outside unions. May 29: Randolph elected its first president,
+        Theodore E. Brown secretary, Richard Parrish treasurer.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 967. Names: Randolph, Brown, Parrish.'
       tags:
       - name:randolph-a-philip
@@ -1415,10 +1386,10 @@ ops:
       thread: lobbying
       also:
       - congress
-      c: 'Thirteen Protestant church leaders, as Churchmen for Air Safety, ask Congress to ban serving and drinking
-        alcohol on airplanes, writing to Johnson, Rayburn and the two Commerce committees: the Federal Aviation
-        Agency''s recent rule, barring passengers'' own liquor and drinks to the intoxicated, does not go far enough
-        and puts an "impossible burden" on crews. Neither Commerce committee has acted on the pending bills.'
+      c: 'Thirteen Protestant church leaders, as Churchmen for Air Safety, ask Congress to ban serving and drinking alcohol
+        on airplanes, writing to Johnson, Rayburn and the two Commerce committees: the Federal Aviation Agency''s recent
+        rule, barring passengers'' own liquor and drinks to the intoxicated, does not go far enough and puts an "impossible
+        burden" on crews. Neither Commerce committee has acted on the pending bills.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 967. Names: Johnson, Rayburn.'
       gloss:
         title: The thirteen signers
@@ -1435,8 +1406,8 @@ ops:
         - Ramsay Pollard, president, Southern Baptist Convention
         - Frederick A. Schiotz, president, Evangelical Lutheran Church
         - Ernest Trice Thompson, moderator, Presbyterian Church in the U.S.
-        - Thomas F. Zimmerman, president, National Association of Evangelicals, general superintendent, Assemblies
-          of God
+        - Thomas F. Zimmerman, president, National Association of Evangelicals, general superintendent, Assemblies of
+          God
       tags:
       - name:johnson-lyndon-b
       - name:rayburn-sam
@@ -1447,10 +1418,9 @@ ops:
       when: May 26
       date: '1960-05-26'
       thread: labor
-      c: 'The Retail Clerks (AFL-CIO, 350,000 members) say they are putting $500,000 into television commercials
-        to organize white-collar workers: twice a week on NBC''s Today for a year from May 30, in 65 cities. The
-        union calls the campaign unprecedented in the labor movement and estimates that one adult in seven will
-        have seen it by Jan. 1, 1961.'
+      c: 'The Retail Clerks (AFL-CIO, 350,000 members) say they are putting $500,000 into television commercials to organize
+        white-collar workers: twice a week on NBC''s Today for a year from May 30, in 65 cities. The union calls the campaign
+        unprecedented in the labor movement and estimates that one adult in seven will have seen it by Jan. 1, 1961.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 967.'
       tags:
       - ok:fields-place
@@ -1463,54 +1433,41 @@ ops:
       also:
       - farm
       place: washington
-      c: 'Agriculture reports that Cuba''s land reform and other acts of the Castro government discouraging foreign
-        investment will ultimately hurt its position as the world''s leading sugar producer. CQ: its drive to industrialize
-        may hurt it as a sugar producer too.'
+      c: 'Agriculture reports that Cuba''s land reform and other acts of the Castro government discouraging foreign investment
+        will ultimately hurt its position as the world''s leading sugar producer. CQ: its drive to industrialize may hurt
+        it as a sugar producer too.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 971. Names: Castro.'
       tags:
       - name:castro-fidel
-- add:
-    entry:
-      id: cal.1960-04-14.cuba-11
-      when: Apr. 14
-      date: '1960-04-14'
-      thread: cuba
-      also:
-      - farm
-      - congress
-      place: washington
-      c: 'Ellender, chairman of Senate Agriculture, introduces S. 3361 to extend the Sugar Act, after consulting
-        the Administration and the industry: the same as Bennett''s bill but for letting the President cut foreign
-        quotas only when Congress is not in session. It has the Administration, beet growers and processors, mainland
-        cane producers and sponsors of both parties behind it.'
-      n: '[[w.cq-weekly-report]], June 3, 1960, 970–971. Names: Ellender, Bennett.'
-      gloss:
-        title: Co-sponsors, and the same bill in the House
-        text:
-        - Holland (D, Fla.), Long (D, Hawaii), Church (D, Idaho), Young (R, N.D.), Dworshak (R, Idaho), McNamara
-          (D, Mich.), Moss (D, Utah), Allott (R, Colo.), McGee (D, Wyo.), Bennett (R, Utah), Murray (D, Mont.)
-        - H.R. 11760, Boggs (D, La.); H.R. 11774, Willis (D, La.); H.R. 11891, Dixon (R, Utah); H.R. 11946, Pfost
-          (D, Idaho)
-      tags:
-      - name:ellender-allen-j
-      - name:bennett-wallace-f
-- add:
-    entry:
-      id: cal.1960-05-19.cuba
-      when: May 19
-      date: '1960-05-19'
-      thread: cuba
-      also:
-      - farm
-      - congress
-      place: washington
-      c: 'Cooley, chairman of House Agriculture, at last introduces a sugar bill, H.R. 12311, extending the Sugar
-        Act one year unchanged; it expires Dec. 31. CQ: members from sugar areas say he means to put off any change
-        until 1961, when the whole farm program is likely to be redone; he maintains that nothing should change
-        until the position of Cuba''s unstable government is clear.'
-      n: '[[w.cq-weekly-report]], June 3, 1960, 968, 971. Names: Cooley.'
-      tags:
-      - name:cooley-harold-d
+- add-words:
+    id: cal.1960-04-11.farm
+    after: end
+    words: 'Ellender introduces S. 3361 after consulting the Administration and the industry: it is Bennett''s bill but
+      for letting the President cut foreign quotas only when Congress is not in session, and it has the Administration,
+      beet growers and processors, mainland cane producers and sponsors of both parties behind it.'
+    item: '[[w.cq-weekly-report]], June 3, 1960, 970–971'
+- names:
+    id: cal.1960-04-11.farm
+    add:
+    - Bennett
+    tags:
+    - name:bennett-wallace-f
+- also:
+    id: cal.1960-04-11.farm
+    add:
+    - cuba
+- add-words:
+    id: cal.1960-05-19.farm
+    after: end
+    words: 'Cooley''s sugar bill comes at last, the Act to expire Dec. 31, with no change in it; CQ: members from sugar
+      areas say he means to put off any change until 1961, when the whole farm program is likely to be redone; he maintains
+      that nothing should change until the position of Cuba''s unstable government is clear.'
+    item: '[[w.cq-weekly-report]], June 3, 1960, 968, 971'
+- also:
+    id: cal.1960-05-19.farm
+    add:
+    - cuba
+    - congress
 - add:
     entry:
       id: cal.1960-05-25.cuba-2
@@ -1533,11 +1490,11 @@ ops:
       also:
       - cuba
       c: The Industrial Sugar Users Group tells CQ its members are "very much concerned" about the effect of Castro's
-        policies on Cuba's future output; they want Puerto Rico's deficits given to Cuba and other Caribbean and
-        Latin American suppliers, to end a "price squeeze" in the Northeast, which has had to buy dearer Western
-        beet sugar, and a lower processing tax and higher consumption estimates. The National Confectioners Association
-        holds the Act "weighted heavily in favor of domestic producers and suppliers", though most users accept
-        it as insurance of supply at stable prices.
+        policies on Cuba's future output; they want Puerto Rico's deficits given to Cuba and other Caribbean and Latin
+        American suppliers, to end a "price squeeze" in the Northeast, which has had to buy dearer Western beet sugar,
+        and a lower processing tax and higher consumption estimates. The National Confectioners Association holds the
+        Act "weighted heavily in favor of domestic producers and suppliers", though most users accept it as insurance
+        of supply at stable prices.
       n: '[[w.cq-weekly-report]], June 3, 1960, 972. Names: Castro.'
       tags:
       - name:castro-fidel
@@ -1549,9 +1506,8 @@ ops:
       date: '1960-05-31'
       thread: farm
       place: washington
-      c: Agriculture tells CQ that requests for new sugar-beet acreage came to 130,841 acres in 1959, 55,412 of
-        them in the Red River Valley of Minnesota and North Dakota, where 22 of 938 applicants received shares,
-        632 acres in all.
+      c: Agriculture tells CQ that requests for new sugar-beet acreage came to 130,841 acres in 1959, 55,412 of them in
+        the Red River Valley of Minnesota and North Dakota, where 22 of 938 applicants received shares, 632 acres in all.
       n: '[[w.cq-weekly-report]], June 3, 1960, 972.'
       tags:
       - state:mn
@@ -1565,9 +1521,8 @@ ops:
       also:
       - cuba
       place: washington
-      c: Ellender tells CQ that the Sugar Act belongs to Senate Finance and in the House to Ways and Means, not
-        Agriculture, where it has been since 1937; the processing tax kept his own committee from taking it when
-        he looked in 1951.
+      c: Ellender tells CQ that the Sugar Act belongs to Senate Finance and in the House to Ways and Means, not Agriculture,
+        where it has been since 1937; the processing tax kept his own committee from taking it when he looked in 1951.
       n: '[[w.cq-weekly-report]], June 3, 1960, 971. Names: Ellender.'
       tags:
       - name:ellender-allen-j
@@ -1583,8 +1538,8 @@ ops:
       place: washington
       c: House Agriculture approves H.R. 12311, the one-year extension of the Sugar Act, 20–13 and without a hearing;
         12 Republicans and one Democrat vote no. Cooley is against the presidential powers in the Bennett and Ellender
-        bills as attempts to permit reprisals on Cuba; many cane refiners and the Industrial Sugar Users Group back
-        his bill, and he means to ask Rules to bar floor amendments.
+        bills as attempts to permit reprisals on Cuba; many cane refiners and the Industrial Sugar Users Group back his
+        bill, and he means to ask Rules to bar floor amendments.
       n: '[[w.cq-weekly-report]], June 3, 1960, 968, 971. Names: Cooley, Bennett, Ellender.'
       tags:
       - name:cooley-harold-d
@@ -1600,21 +1555,20 @@ ops:
       - farm
       - congress
       place: washington
-      c: 'CQ''s outlook on sugar, with nearly 100 bills and amendments filed: Ellender''s bill is the likeliest
-        to pass the Senate; Cooley''s is expected to pass the House with perhaps one change, the Administration
-        to ask Rules to allow an amendment giving the President power to cut foreign quotas when Congress is not
-        sitting; Senate Finance is to hear the proposals within two weeks; many informed observers expect a two-year
-        extension with that power, written in conference. A major revamping is thought due in the next few years;
-        sugar is in chronic oversupply.'
+      c: 'CQ''s outlook on sugar, with nearly 100 bills and amendments filed: Ellender''s bill is the likeliest to pass
+        the Senate; Cooley''s is expected to pass the House with perhaps one change, the Administration to ask Rules to
+        allow an amendment giving the President power to cut foreign quotas when Congress is not sitting; Senate Finance
+        is to hear the proposals within two weeks; many informed observers expect a two-year extension with that power,
+        written in conference. A major revamping is thought due in the next few years; sugar is in chronic oversupply.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 968, 970–971. Names: Ellender, Cooley. Check: the day.'
       gloss:
         title: 1960 sugar quotas, tons raw value and share (Department of Agriculture)
         text:
-        - 'Fixed: domestic beet 2,043,480 (21.73%); mainland cane 628,799 (6.68); Hawaii 1,140,462 (12.13); Puerto
-          Rico 1,192,498 (12.68); Virgin Islands 16,261 (.17); Philippines 980,000 (10.42)'
-        - 'Variable: Cuba 3,119,655 (33.18); Peru 95,527 (1.01); Dominican Republic 81,457 (.86); Mexico 64,809
-          (.68); Nicaragua 14,027 (.14); Haiti 7,014 (.07); Netherlands 3,731 (.03); China (Taiwan) 3,624 (.03);
-          Panama 3,624 (.03); Costa Rica 3,616 (.03); others 1,416 (.01)'
+        - 'Fixed: domestic beet 2,043,480 (21.73%); mainland cane 628,799 (6.68); Hawaii 1,140,462 (12.13); Puerto Rico
+          1,192,498 (12.68); Virgin Islands 16,261 (.17); Philippines 980,000 (10.42)'
+        - 'Variable: Cuba 3,119,655 (33.18); Peru 95,527 (1.01); Dominican Republic 81,457 (.86); Mexico 64,809 (.68);
+          Nicaragua 14,027 (.14); Haiti 7,014 (.07); Netherlands 3,731 (.03); China (Taiwan) 3,624 (.03); Panama 3,624
+          (.03); Costa Rica 3,616 (.03); others 1,416 (.01)'
         - 'Total: 9,400,000'
         - Puerto Rico has been running deficits of 175,000 to nearly 225,000 tons a year
       tags:
@@ -1630,13 +1584,13 @@ ops:
       - farm
       - trade
       place: washington
-      c: 'Cuba, the largest producer of cane sugar, sends over 3 million tons a year, more than half its crop and
-        a third of the U.S. market, at 2 to 2½ cents a pound above the world price (a premium of over $150 million
-        on 3,219,000 tons in 1959) and at a tariff of 50 cents per 100 pounds against 62.5 for full-duty countries;
-        it takes about 30 percent of the U.S. market''s 150,000-ton annual growth, some 50,000 tons, and also sells
-        to East Germany and China at world prices, and in the past year to the Soviet Union below it. CQ: the Castro
-        government has been taking U.S.-held sugar lands and other property without payment and is expected to take
-        all the mills when the harvest ends; the Navy has repeatedly denied any anti-Castro use of Guantánamo.'
+      c: 'Cuba, the largest producer of cane sugar, sends over 3 million tons a year, more than half its crop and a third
+        of the U.S. market, at 2 to 2½ cents a pound above the world price (a premium of over $150 million on 3,219,000
+        tons in 1959) and at a tariff of 50 cents per 100 pounds against 62.5 for full-duty countries; it takes about
+        30 percent of the U.S. market''s 150,000-ton annual growth, some 50,000 tons, and also sells to East Germany and
+        China at world prices, and in the past year to the Soviet Union below it. CQ: the Castro government has been taking
+        U.S.-held sugar lands and other property without payment and is expected to take all the mills when the harvest
+        ends; the Navy has repeatedly denied any anti-Castro use of Guantánamo.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 968. Names: Castro. Check: the day.'
       tags:
       - name:castro-fidel
@@ -1649,11 +1603,11 @@ ops:
       also:
       - cuba
       - farm
-      c: 'Foreign producers want more of the U.S. sugar market: Brazil, with a 3.6 million ton crop and no quota,
-        seeks 300,000 tons a year; the Dominican Republic 350,000 to 500,000 in place of about 81,500; Mexico 200,000
-        in place of 65,000; Peru at least 200,000 in place of 95,500; the Philippines 300,000 more than its 980,000
-        and 11.74 percent of the market''s annual growth, in which it has no share, apparently because it has restricted
-        U.S. tobacco. CQ: there have been recent signs that Trujillo''s hold on the Dominican Republic is slipping.'
+      c: 'Foreign producers want more of the U.S. sugar market: Brazil, with a 3.6 million ton crop and no quota, seeks
+        300,000 tons a year; the Dominican Republic 350,000 to 500,000 in place of about 81,500; Mexico 200,000 in place
+        of 65,000; Peru at least 200,000 in place of 95,500; the Philippines 300,000 more than its 980,000 and 11.74 percent
+        of the market''s annual growth, in which it has no share, apparently because it has restricted U.S. tobacco. CQ:
+        there have been recent signs that Trujillo''s hold on the Dominican Republic is slipping.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 972. Names: Trujillo. Check: the day.'
       tags:
       - name:trujillo-rafael
@@ -1666,19 +1620,18 @@ ops:
       thread: farm
       also:
       - congress
-      c: 'Home growers want more of the sugar market: Representatives Langen (R, Minn.) and Short (R, N.D.), H.R.
-        10104 and 10126, would give them all of the growth in consumption; Senators Magnuson and Jackson (D, Wash.)
-        and Representative Catherine May (R, Wash.) would set part of it aside for new beet growers on reclamation
-        projects; nearly all 22 beet states want to grow more, Arizona and Oklahoma want to start, and Florida wants
-        more cane near Lake Okeechobee.'
+      c: 'Home growers want more of the sugar market: Representatives Langen (R, Minn.) and Short (R, N.D.), H.R. 10104
+        and 10126, would give them all of the growth in consumption; Senators Magnuson and Jackson (D, Wash.) and Representative
+        Catherine May (R, Wash.) would set part of it aside for new beet growers on reclamation projects; nearly all 22
+        beet states want to grow more, Arizona and Oklahoma want to start, and Florida wants more cane near Lake Okeechobee.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 972. Names: Langen, Short, Magnuson, Jackson, May. Check: the day.'
       gloss:
         title: 1960 beet acreage allotments on 1 million acres; 1959 cane output (Department of Agriculture)
         text:
-        - California 216,960; Colorado 156,878; Idaho 95,398; Illinois 2,134; Indiana 44; Iowa 1,455; Kansas 9,067;
-          Michigan 84,534; Minnesota 80,354; Montana 61,319; Nebraska 69,136
-        - Nevada 593; New Mexico 838; North Dakota 41,871; Ohio 24,072; Oregon 21,221; South Dakota 6,440; Texas
-          1,934; Utah 36,758; Washington 36,959; Wisconsin 9,314; Wyoming 41,723
+        - California 216,960; Colorado 156,878; Idaho 95,398; Illinois 2,134; Indiana 44; Iowa 1,455; Kansas 9,067; Michigan
+          84,534; Minnesota 80,354; Montana 61,319; Nebraska 69,136
+        - Nevada 593; New Mexico 838; North Dakota 41,871; Ohio 24,072; Oregon 21,221; South Dakota 6,440; Texas 1,934;
+          Utah 36,758; Washington 36,959; Wisconsin 9,314; Wyoming 41,723
         - 'Cane, 1959, not under acreage limits: Florida 172,000 tons; Hawaii 977,970; Louisiana 144,000'
       tags:
       - name:langen-odin
@@ -1694,9 +1647,9 @@ ops:
       date: '1960-05-23'
       thread: farm
       place: washington
-      c: 'Bills introduced: Breeding (D, Kan.), H.R. 12330, money for the school milk program in fiscal 1962 and
-        1963; Jones (D, Mo.), H.R. 12334, to slow the depreciation of cotton producers'' income; Saund (D, Calif.),
-        H.R. 12341, to extend the marketing-order restrictions on imports to shelled walnuts and dates. All to Agriculture.'
+      c: 'Bills introduced: Breeding (D, Kan.), H.R. 12330, money for the school milk program in fiscal 1962 and 1963;
+        Jones (D, Mo.), H.R. 12334, to slow the depreciation of cotton producers'' income; Saund (D, Calif.), H.R. 12341,
+        to extend the marketing-order restrictions on imports to shelled walnuts and dates. All to Agriculture.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 973. Names: Breeding, Jones, Saund.'
       tags:
       - name:breeding-james-f
@@ -1711,8 +1664,8 @@ ops:
       also:
       - economy
       place: washington
-      c: 'Bills introduced: Ervin and Jordan (D, N.C.), S. 3581, to let federal savings and loan associations invest
-        in or lend to business development credit corporations.'
+      c: 'Bills introduced: Ervin and Jordan (D, N.C.), S. 3581, to let federal savings and loan associations invest in
+        or lend to business development credit corporations.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 973. Names: Ervin, Jordan.'
       tags:
       - name:ervin-sam-j-jr
@@ -1724,8 +1677,8 @@ ops:
       date: '1960-05-23'
       thread: school-aid
       place: washington
-      c: 'Bills introduced: Zablocki (D, Wis.), H.R. 12349, federal help to the States for school construction,
-        to Education and Labor.'
+      c: 'Bills introduced: Zablocki (D, Wis.), H.R. 12349, federal help to the States for school construction, to Education
+        and Labor.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 973. Names: Zablocki.'
       tags:
       - name:zablocki-clement-j
@@ -1748,8 +1701,8 @@ ops:
       date: '1960-05-23'
       thread: labor
       place: washington
-      c: 'Bills introduced: Wolf (D, Iowa), H.R. 12348, to make unjustified discrimination for age by an employer
-        or union an unfair labor practice, to Education and Labor.'
+      c: 'Bills introduced: Wolf (D, Iowa), H.R. 12348, to make unjustified discrimination for age by an employer or union
+        an unfair labor practice, to Education and Labor.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 974. Names: Wolf.'
       tags:
       - name:leonard-g-wolf
@@ -1760,9 +1713,8 @@ ops:
       date: '1960-05-23'
       thread: defense
       place: washington
-      c: 'Bills introduced: Smith (D, Iowa), H.R. 12345, competitive bidding in military procurement to the greatest
-        practicable extent; Vinson (D, Ga.), H.R. 12347, a Judge Advocate General''s Corps for the Navy. Both to
-        Armed Services.'
+      c: 'Bills introduced: Smith (D, Iowa), H.R. 12345, competitive bidding in military procurement to the greatest practicable
+        extent; Vinson (D, Ga.), H.R. 12347, a Judge Advocate General''s Corps for the Navy. Both to Armed Services.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 974. Names: Smith, Vinson.'
       tags:
       - name:smith-neal-e
@@ -1788,14 +1740,13 @@ ops:
       - congress
       - atomic-power
       place: washington
-      c: 'Bills introduced: Cannon (D, Mo.), H.R. 12326, fiscal 1961 appropriations for the Army''s civil functions,
-        some Interior agencies, the Atomic Energy Commission and the Tennessee Valley Authority; Spence (D, Ky.),
-        H.J. Res. 713, surplus grain to feed game birds and other wildlife in emergencies; Corbett (R, Pa.), H.
-        Con. Res. 692, a joint committee on a national fuels policy, copied by Dent (D, Pa.), H. Con. Res. 694;
-        Moss, Gruening and Muskie, S. Res. 325, to go on comparing U.S. and Soviet water programs; Aspinall (D,
-        Colo.), H.R. 12327, a Freedom Monument, copied by Saylor (R, Pa.), H.R. 12342; Schwengel (R, Iowa), H.R.
-        12343, stronger enforcement and longer State grants against water pollution; Murray (D, Mont.), S. 3580,
-        by request, a Reclamation revolving fund.'
+      c: 'Bills introduced: Cannon (D, Mo.), H.R. 12326, fiscal 1961 appropriations for the Army''s civil functions, some
+        Interior agencies, the Atomic Energy Commission and the Tennessee Valley Authority; Spence (D, Ky.), H.J. Res.
+        713, surplus grain to feed game birds and other wildlife in emergencies; Corbett (R, Pa.), H. Con. Res. 692, a
+        joint committee on a national fuels policy, copied by Dent (D, Pa.), H. Con. Res. 694; Moss, Gruening and Muskie,
+        S. Res. 325, to go on comparing U.S. and Soviet water programs; Aspinall (D, Colo.), H.R. 12327, a Freedom Monument,
+        copied by Saylor (R, Pa.), H.R. 12342; Schwengel (R, Iowa), H.R. 12343, stronger enforcement and longer State
+        grants against water pollution; Murray (D, Mont.), S. 3580, by request, a Reclamation revolving fund.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 973–975. Names: Cannon, Spence, Corbett, Dent, Moss, Gruening, Muskie,
         Aspinall, Saylor, Schwengel, Murray.'
       tags:
@@ -1817,22 +1768,19 @@ ops:
       date: '1960-05-23'
       thread: congress
       place: washington
-      c: 'Bills introduced: McClellan, S. 3579, advance payment for government publications; Smith (D, Iowa), H.R.
-        12344, on federal procurement; Celler, H.R. 12331, on recovering the government''s costs from negligent
-        third parties; Powell, H. J. Res. 712, an amendment to abolish the death penalty, and H.R. 12338, to abolish
-        it under federal law, substituting life imprisonment; Dawson, H. Con. Res. 693, to print more of a commission
-        report on intergovernmental relations; Morrison (D, La.), H. Res. 537, to take up the pay bill, H.R. 9883;
-        Magnuson, S.J. Res. 196, a National Academy of Television Arts and Sciences Day, June 20; Corbett, H.J.
-        Res. 711, the carnation and cornflower as national floral emblem.'
-      n: '[[w.cq-weekly-report]], June 3, 1960, 974–975. Names: McClellan, Smith, Celler, Powell, Dawson, Morrison,
-        Magnuson, Corbett.'
+      c: 'Bills introduced: McClellan, S. 3579, advance payment for government publications; Smith (D, Iowa), H.R. 12344,
+        on federal procurement; Celler, H.R. 12331, on recovering the government''s costs from negligent third parties;
+        Powell, H. J. Res. 712, an amendment to abolish the death penalty, and H.R. 12338, to abolish it under federal
+        law, substituting life imprisonment; Dawson, H. Con. Res. 693, to print more of a commission report on intergovernmental
+        relations; Magnuson, S.J. Res. 196, a National Academy of Television Arts and Sciences Day, June 20; Corbett,
+        H.J. Res. 711, the carnation and cornflower as national floral emblem.'
+      n: '[[w.cq-weekly-report]], June 3, 1960, 974–975. Names: McClellan, Smith, Celler, Powell, Dawson, Magnuson, Corbett.'
       tags:
       - name:mcclellan-john-l
       - name:smith-neal-e
       - name:celler-emanuel
       - name:powell-adam-clayton-jr
       - name:dawson-william-l
-      - name:morrison-james-h
       - name:magnuson-warren-g
       - name:corbett-robert-j
 - add:
@@ -1842,11 +1790,10 @@ ops:
       date: '1960-05-23'
       thread: congress
       place: washington
-      c: 'Bills introduced: On the civil service and mails: Johnston, S. 3583, and Murray (D, Tenn.), H.R. 12336,
-        to preserve basic pay in downgradings; Yarborough, S. 3584, retirement eligibility; Johnson (D, Md.), H.R.
-        12333, third-class rates for nonprofit sport-fishing groups; Murray, H.R. 12335, group life insurance, and
-        H.R. 12337, pay advances in emergency evacuations; Rees (R, Kan.), H.R. 12339 and 12340, like Murray''s
-        life-insurance and evacuation bills.'
+      c: 'Bills introduced: On the civil service and mails: Johnston, S. 3583, and Murray (D, Tenn.), H.R. 12336, to preserve
+        basic pay in downgradings; Yarborough, S. 3584, retirement eligibility; Johnson (D, Md.), H.R. 12333, third-class
+        rates for nonprofit sport-fishing groups; Murray, H.R. 12335, group life insurance, and H.R. 12337, pay advances
+        in emergency evacuations; Rees (R, Kan.), H.R. 12339 and 12340, like Murray''s life-insurance and evacuation bills.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 975. Names: Johnston, Murray, Yarborough, Johnson, Rees.'
       tags:
       - name:johnston-olin-d
@@ -1863,9 +1810,9 @@ ops:
       also:
       - congress
       place: washington
-      c: 'Bills introduced: Spence, H.R. 12346, two more years'' authority for the Federal Reserve to buy securities
-        directly from the Treasury; Betts (R, Ohio), H.R. 12329, gift and estate tax on relinquished trust powers;
-        Yarborough, S. 3578, by request, against discriminatory rates under the Interstate Commerce Act.'
+      c: 'Bills introduced: Spence, H.R. 12346, two more years'' authority for the Federal Reserve to buy securities directly
+        from the Treasury; Betts (R, Ohio), H.R. 12329, gift and estate tax on relinquished trust powers; Yarborough,
+        S. 3578, by request, against discriminatory rates under the Interstate Commerce Act.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 975–976. Names: Spence, Betts, Yarborough.'
       tags:
       - name:spence-brent
@@ -1878,8 +1825,8 @@ ops:
       date: '1960-05-24'
       thread: farm
       place: washington
-      c: 'Bills introduced: Coad (D, Iowa), H.R. 12359, like Breeding''s school-milk bill, H.R. 12330; Kastenmeier
-        (D, Wis.), H.R. 12364, on price supports for manufacturing milk and butterfat, to Agriculture.'
+      c: 'Bills introduced: Coad (D, Iowa), H.R. 12359, like Breeding''s school-milk bill, H.R. 12330; Kastenmeier (D,
+        Wis.), H.R. 12364, on price supports for manufacturing milk and butterfat, to Agriculture.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 973. Names: Breeding, Coad, Kastenmeier.'
       tags:
       - name:breeding-james-f
@@ -1904,8 +1851,8 @@ ops:
       date: '1960-05-24'
       thread: social-security
       place: washington
-      c: 'Bills introduced: Kyl (R, Iowa), H.R. 12370, to let Social Security beneficiaries earn more and lower
-        the age past which earnings no longer count, to Ways and Means.'
+      c: 'Bills introduced: Kyl (R, Iowa), H.R. 12370, to let Social Security beneficiaries earn more and lower the age
+        past which earnings no longer count, to Ways and Means.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 974. Names: Kyl.'
       tags:
       - name:kyl-john-h
@@ -1927,8 +1874,8 @@ ops:
       date: '1960-05-24'
       thread: space
       place: washington
-      c: 'Bills introduced: Beall and Hickenlooper, S.J. Res. 197, to honor the two American scientists who found
-        the great radiation belt around the earth.'
+      c: 'Bills introduced: Beall and Hickenlooper, S.J. Res. 197, to honor the two American scientists who found the
+        great radiation belt around the earth.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 974. Names: Beall, Hickenlooper.'
       tags:
       - name:beall-james-g
@@ -1940,8 +1887,8 @@ ops:
       date: '1960-05-24'
       thread: defense
       place: washington
-      c: 'Bills introduced: Dodd (D, Conn.), S. 3588, on officers'' pay losses under emergency economy legislation,
-        to Finance.'
+      c: 'Bills introduced: Dodd (D, Conn.), S. 3588, on officers'' pay losses under emergency economy legislation, to
+        Finance.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 974. Names: Dodd.'
       tags:
       - name:dodd-thomas-j
@@ -1954,22 +1901,19 @@ ops:
       also:
       - american-indians
       place: washington
-      c: 'Bills introduced: Carnahan (D, Mo.), H.R. 12357, a Department of Public Information, copied by Merrow
-        (R, N.H.), H.R. 12358; Dent, H.R. 12361, payments to localities in lieu of taxes on federal property; Barr
-        (D, Ind.), H. Res. 539, a Ways and Means inquiry into repealing some excise taxes; Haley (D, Fla.), H.R.
-        12363, on the Fort Hall Indian irrigation project; Walter (D, Pa.), H.R. 12366, to make misbehavior before
-        either house or its committees a misdemeanor; Flynn (D, Wis.), H.R. 12362, federal land to a Kansasville,
-        Wis., school district; Miller (R, N.Y.), H.J. Res. 715, on the Niagara Falls Bridge Commission; Wainwright
-        (R, N.Y.), H.J. Res. 716, to invite the 1962 world parachuting championships to Orange, Mass.'
-      n: '[[w.cq-weekly-report]], June 3, 1960, 974–975. Names: Carnahan, Merrow, Dent, Barr, Haley, Walter, Flynn,
-        Miller, Wainwright.'
+      c: 'Bills introduced: Carnahan (D, Mo.), H.R. 12357, a Department of Public Information, copied by Merrow (R, N.H.),
+        H.R. 12358; Dent, H.R. 12361, payments to localities in lieu of taxes on federal property; Barr (D, Ind.), H.
+        Res. 539, a Ways and Means inquiry into repealing some excise taxes; Haley (D, Fla.), H.R. 12363, on the Fort
+        Hall Indian irrigation project; Flynn (D, Wis.), H.R. 12362, federal land to a Kansasville, Wis., school district;
+        Miller (R, N.Y.), H.J. Res. 715, on the Niagara Falls Bridge Commission; Wainwright (R, N.Y.), H.J. Res. 716,
+        to invite the 1962 world parachuting championships to Orange, Mass.'
+      n: '[[w.cq-weekly-report]], June 3, 1960, 974–975. Names: Carnahan, Merrow, Dent, Barr, Haley, Flynn, Miller, Wainwright.'
       tags:
       - name:carnahan-albert-sidney-johnson
       - name:merrow-chester-e
       - name:dent-john-h
       - name:barr-joseph-w
       - name:haley-james-a
-      - name:walter-francis-e
       - name:gerald-t-flynn
       - name:miller-william-e
       - name:stuyvesant-wainwright
@@ -1980,9 +1924,8 @@ ops:
       date: '1960-05-24'
       thread: congress
       place: washington
-      c: 'Bills introduced: Smith (D, Miss.), H.R. 12365, return postage pledged on bulk third-class mail; Farbstein
-        (D, N.Y.), H.R. 12368, retirement credit for U.S. commissioners'' clerks; Rees, H.R. 12371, like Murray''s
-        H.R. 12336.'
+      c: 'Bills introduced: Smith (D, Miss.), H.R. 12365, return postage pledged on bulk third-class mail; Farbstein (D,
+        N.Y.), H.R. 12368, retirement credit for U.S. commissioners'' clerks; Rees, H.R. 12371, like Murray''s H.R. 12336.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 975. Names: Smith, Farbstein, Rees.'
       tags:
       - name:smith-frank-e
@@ -1997,9 +1940,9 @@ ops:
       also:
       - congress
       place: washington
-      c: 'Bills introduced: Patman, H.R. 12360, to let income taxes rise or fall when the President finds conditions
-        require it, to Ways and Means; Sparkman and O''Mahoney, S. 3590, by request, on fair competition under the
-        Federal Trade Commission Act; Harris (D, Ark.), H.R. 12369, inspection of ships'' radio equipment.'
+      c: 'Bills introduced: Patman, H.R. 12360, to let income taxes rise or fall when the President finds conditions require
+        it, to Ways and Means; Sparkman and O''Mahoney, S. 3590, by request, on fair competition under the Federal Trade
+        Commission Act; Harris (D, Ark.), H.R. 12369, inspection of ships'' radio equipment.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 975–976. Names: Patman, Sparkman, O''Mahoney, Harris.'
       tags:
       - name:patman-wright
@@ -2013,9 +1956,8 @@ ops:
       date: '1960-05-25'
       thread: farm
       place: washington
-      c: 'Bills introduced: Flynn (D, Wis.) and Wolf (D, Iowa) introduce copies of Breeding''s school-milk bill,
-        H.R. 12330 (H.R. 12388 and 12393), and of Kastenmeier''s milk price-support bill, H.R. 12364 (H.R. 12389
-        and 12394).'
+      c: 'Bills introduced: Flynn (D, Wis.) and Wolf (D, Iowa) introduce copies of Breeding''s school-milk bill, H.R.
+        12330 (H.R. 12388 and 12393), and of Kastenmeier''s milk price-support bill, H.R. 12364 (H.R. 12389 and 12394).'
       n: '[[w.cq-weekly-report]], June 3, 1960, 973. Names: Breeding, Kastenmeier, Flynn, Wolf.'
       tags:
       - name:breeding-james-f
@@ -2032,9 +1974,8 @@ ops:
       - economy
       - congress
       place: washington
-      c: 'Bills introduced: Mills, H.R. 12381, to raise the public debt limit for a year and extend for a year the
-        corporate normal-tax rate and certain excise rates, to Ways and Means; Mason (R, Ill.), H.R. 12382, the
-        same.'
+      c: 'Bills introduced: Mills, H.R. 12381, to raise the public debt limit for a year and extend for a year the corporate
+        normal-tax rate and certain excise rates, to Ways and Means; Mason (R, Ill.), H.R. 12382, the same.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 975. Names: Mills, Mason.'
       tags:
       - name:mills-wilbur-d
@@ -2046,8 +1987,8 @@ ops:
       date: '1960-05-25'
       thread: immigration
       place: washington
-      c: 'Bills introduced: Eastland, S. Con. Res. 108, to favor suspending the deportation of certain aliens; to
-        the calendar.'
+      c: 'Bills introduced: Eastland, S. Con. Res. 108, to favor suspending the deportation of certain aliens; to the
+        calendar.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 974. Names: Eastland.'
       tags:
       - name:eastland-james-o
@@ -2060,9 +2001,9 @@ ops:
       also:
       - congress
       place: washington
-      c: 'Bills introduced: Wier (D, Minn.), H.R. 12383, to make federal employees'' compensation benefits realistic
-        at present wages, to Education and Labor; copies from Zelenko (D, N.Y.), O''Hara (D, Mich.), Frelinghuysen
-        (R, N.J.) and Goodell (R, N.Y.), H.R. 12384–12387.'
+      c: 'Bills introduced: Wier (D, Minn.), H.R. 12383, to make federal employees'' compensation benefits realistic at
+        present wages, to Education and Labor; copies from Zelenko (D, N.Y.), O''Hara (D, Mich.), Frelinghuysen (R, N.J.)
+        and Goodell (R, N.Y.), H.R. 12384–12387.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 975. Names: Wier, Zelenko, O''Hara, Frelinghuysen, Goodell.'
       tags:
       - name:roy-w-wier
@@ -2077,13 +2018,13 @@ ops:
       date: '1960-05-25'
       thread: congress
       place: washington
-      c: 'Bills introduced: Harris, H.R. 12392, to protect Interstate Commerce Commission members and employees
-        against assault and homicide as federal officers; Hagen (D, Calif.), H.R. 12391, like Dent''s in-lieu payments
-        bill, H.R. 12361; Osmers (R, N.J.), H.J. Res. 718, a federal, State and local conference on obscene matter;
-        Zelenko, H.J. Res. 717, Alexander Hamilton''s house a national monument; Gray (D, Ill.), H. Con. Res. 695,
-        like Corbett''s fuels committee; Keating and Javits, S.J. Res. 198, on the Niagara Falls Bridge Commission.'
-      n: '[[w.cq-weekly-report]], June 3, 1960, 974–975. Names: Dent, Corbett, Harris, Hagen, Osmers, Zelenko, Gray,
-        Keating, Javits.'
+      c: 'Bills introduced: Harris, H.R. 12392, to protect Interstate Commerce Commission members and employees against
+        assault and homicide as federal officers; Hagen (D, Calif.), H.R. 12391, like Dent''s in-lieu payments bill, H.R.
+        12361; Osmers (R, N.J.), H.J. Res. 718, a federal, State and local conference on obscene matter; Zelenko, H.J.
+        Res. 717, Alexander Hamilton''s house a national monument; Gray (D, Ill.), H. Con. Res. 695, like Corbett''s fuels
+        committee; Keating and Javits, S.J. Res. 198, on the Niagara Falls Bridge Commission.'
+      n: '[[w.cq-weekly-report]], June 3, 1960, 974–975. Names: Dent, Corbett, Harris, Hagen, Osmers, Zelenko, Gray, Keating,
+        Javits.'
       tags:
       - name:dent-john-h
       - name:corbett-robert-j
@@ -2101,8 +2042,8 @@ ops:
       date: '1960-05-25'
       thread: transportation
       place: washington
-      c: 'Bills introduced: Van Zandt (R, Pa.), H.R. 12395, an Inland Navigation Commission and charges for the
-        use of federally built waterways, to Interstate and Foreign Commerce.'
+      c: 'Bills introduced: Van Zandt (R, Pa.), H.R. 12395, an Inland Navigation Commission and charges for the use of
+        federally built waterways, to Interstate and Foreign Commerce.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 976. Names: Van Zandt.'
       tags:
       - name:van-zandt-james-e
@@ -2113,8 +2054,8 @@ ops:
       date: '1960-05-25'
       thread: conservation
       place: washington
-      c: 'Bills introduced: Gray (D, Ill.), H.R. 12390, research to develop beryl, chromite and columbium-tantalum
-        from domestic mines, to Interior.'
+      c: 'Bills introduced: Gray (D, Ill.), H.R. 12390, research to develop beryl, chromite and columbium-tantalum from
+        domestic mines, to Interior.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 975. Names: Gray.'
       tags:
       - name:gray-kenneth-j
@@ -2127,10 +2068,10 @@ ops:
       also:
       - conservation
       place: washington
-      c: 'Bills introduced: Breeding, H.R. 12407, and Hogan (D, Ind.), H.R. 12411, copies of Kastenmeier''s milk
-        bill; Hogan, H.R. 12410, of the school-milk bill; Judd (R, Minn.), H.R. 12416, on payments under Commodity
-        Credit grain storage agreements; Cooley, H.R. 12420, the cost of remeasuring acreage alike for all basic
-        crops; Cooley, H.J. Res. 719, like Spence''s surplus grain for wildlife.'
+      c: 'Bills introduced: Breeding, H.R. 12407, and Hogan (D, Ind.), H.R. 12411, copies of Kastenmeier''s milk bill;
+        Hogan, H.R. 12410, of the school-milk bill; Judd (R, Minn.), H.R. 12416, on payments under Commodity Credit grain
+        storage agreements; Cooley, H.R. 12420, the cost of remeasuring acreage alike for all basic crops; Cooley, H.J.
+        Res. 719, like Spence''s surplus grain for wildlife.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 973–974. Names: Kastenmeier, Breeding, Hogan, Judd, Cooley.'
       tags:
       - name:kastenmeier-robert-w
@@ -2145,8 +2086,8 @@ ops:
       date: '1960-05-26'
       thread: labor
       place: washington
-      c: 'Bills introduced: Mundt, S. 3598, to strengthen democratic processes in unions and protect members against
-        unjustifiable strike pay losses by impartial secret ballots, to Labor and Public Welfare.'
+      c: 'Bills introduced: Mundt, S. 3598, to strengthen democratic processes in unions and protect members against unjustifiable
+        strike pay losses by impartial secret ballots, to Labor and Public Welfare.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 974. Names: Mundt.'
       tags:
       - name:mundt-karl-e
@@ -2157,8 +2098,8 @@ ops:
       date: '1960-05-26'
       thread: jobs-and-wages
       place: washington
-      c: 'Bills introduced: Javits and Keating, S. 3594, on the conditions for reduced contribution rates under
-        the Federal Unemployment Tax Act, to Finance.'
+      c: 'Bills introduced: Javits and Keating, S. 3594, on the conditions for reduced contribution rates under the Federal
+        Unemployment Tax Act, to Finance.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 974. Names: Javits, Keating.'
       tags:
       - name:javits-jacob-k
@@ -2174,9 +2115,9 @@ ops:
       - consumers
       - conservation
       place: washington
-      c: 'Bills introduced: Metcalf, H.R. 12418, medical benefits under Social Security, to Ways and Means; Burdick,
-        H.R. 12408, to bar from interstate commerce drugs or chemicals that may leave unlawful residues in food;
-        Wolf, H.R. 12419, consultation with wildlife agencies before federal mass spraying of pesticides.'
+      c: 'Bills introduced: Metcalf, H.R. 12418, medical benefits under Social Security, to Ways and Means; Burdick, H.R.
+        12408, to bar from interstate commerce drugs or chemicals that may leave unlawful residues in food; Wolf, H.R.
+        12419, consultation with wildlife agencies before federal mass spraying of pesticides.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 974. Names: Metcalf, Burdick, Wolf.'
       tags:
       - name:metcalf-lee-w
@@ -2189,8 +2130,8 @@ ops:
       date: '1960-05-26'
       thread: defense
       place: washington
-      c: 'Bills introduced: Vinson, H.R. 12415, on the total commissioned service of Navy officers; Kilday, H.R.
-        12417, to bring the Military and Air Force Academies'' cadets up to full strength. Both to Armed Services.'
+      c: 'Bills introduced: Vinson, H.R. 12415, on the total commissioned service of Navy officers; Kilday, H.R. 12417,
+        to bring the Military and Air Force Academies'' cadets up to full strength. Both to Armed Services.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 974. Names: Vinson, Kilday.'
       tags:
       - name:vinson-carl
@@ -2204,11 +2145,11 @@ ops:
       also:
       - transportation
       place: washington
-      c: 'Bills introduced: Rogers (D, Fla.), H.R. 12426, to bar export of the flag in certain cases, and H. Con.
-        Res. 696, on keeping the flag''s dignity abroad; Dodd, S. 3593, a "Keep Christ in Christmas" postmark; Magnuson,
-        S. Res. 328, on a Commerce Committee investigation; Case (R, N.J.), S. 3596, a Department of Transportation;
-        Dowdy (D, Texas), H.R. 12422, District of Columbia credit insurance; Berry (R, S.D.), H.R. 12425, a commission
-        on small towns and rural counties; Gubser (R, Calif.), H.R. 12423, mail classes and rates.'
+      c: 'Bills introduced: Rogers (D, Fla.), H.R. 12426, to bar export of the flag in certain cases, and H. Con. Res.
+        696, on keeping the flag''s dignity abroad; Dodd, S. 3593, a "Keep Christ in Christmas" postmark; Magnuson, S.
+        Res. 328, on a Commerce Committee investigation; Case (R, N.J.), S. 3596, a Department of Transportation; Dowdy
+        (D, Texas), H.R. 12422, District of Columbia credit insurance; Berry (R, S.D.), H.R. 12425, a commission on small
+        towns and rural counties; Gubser (R, Calif.), H.R. 12423, mail classes and rates.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 974–975. Names: Rogers, Dodd, Magnuson, Case, Dowdy, Berry, Gubser.'
       tags:
       - name:rogers-paul-g
@@ -2225,8 +2166,8 @@ ops:
       date: '1960-05-26'
       thread: conservation
       place: washington
-      c: 'Bills introduced: Martin (R, Iowa), S. 3601, and Schwengel, H.R. 12421, a highway bridge across Coralville
-        Reservoir on the Iowa River; Kasem (D, Calif.), H.R. 12424, federal land to Los Angeles County.'
+      c: 'Bills introduced: Martin (R, Iowa), S. 3601, and Schwengel, H.R. 12421, a highway bridge across Coralville Reservoir
+        on the Iowa River; Kasem (D, Calif.), H.R. 12424, federal land to Los Angeles County.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 975. Names: Martin, Schwengel, Kasem.'
       tags:
       - name:thomas-e-martin
@@ -2250,10 +2191,10 @@ ops:
       date: '1960-05-26'
       thread: transportation
       place: washington
-      c: 'Bills introduced: O''Neill (D, Mass.), H.R. 12412, by request, a Civil Aeronautics Board committee to
-        review the Federal Aviation Administrator''s safety regulations; Rostenkowski (D, Ill.), H.R. 12413, to
-        give railroads an exemption from regulation like motor carriers'' of farm goods, and H.R. 12414, to regulate
-        some motor vehicles now exempt.'
+      c: 'Bills introduced: O''Neill (D, Mass.), H.R. 12412, by request, a Civil Aeronautics Board committee to review
+        the Federal Aviation Administrator''s safety regulations; Rostenkowski (D, Ill.), H.R. 12413, to give railroads
+        an exemption from regulation like motor carriers'' of farm goods, and H.R. 12414, to regulate some motor vehicles
+        now exempt.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 976. Names: O''Neill, Rostenkowski.'
       tags:
       - name:oneill-thomas-p-jr
@@ -2277,9 +2218,9 @@ ops:
       date: '1960-05-27'
       thread: economy
       place: washington
-      c: 'Bills introduced: Broomfield (R, Mich.), H.R. 12436, two years instead of one to buy a new home without
-        taxing the gain on the old; Mills, H.R. 12437, to limit the term "waterproof" as applied to cotton fabric.
-        Both to Ways and Means.'
+      c: 'Bills introduced: Broomfield (R, Mich.), H.R. 12436, two years instead of one to buy a new home without taxing
+        the gain on the old; Mills, H.R. 12437, to limit the term "waterproof" as applied to cotton fabric. Both to Ways
+        and Means.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 976. Names: Broomfield, Mills.'
       tags:
       - name:broomfield-william-s
@@ -2292,11 +2233,10 @@ ops:
       thread: transportation
       place: washington
       c: 'Bills introduced: Thurmond, Bennett, Morton, Butler and Long (D, La.), S. 3603, to amend the Federal Aviation
-        Act; Bartlett (D, Alaska), S. 3605, on shipping articles; Williams (D, Miss.), H.R. 12440, on the Federal
-        Aviation Administrator''s authority over airmen''s certificates, and H.R. 12441, to give the Civil Aeronautics
-        Board some review of the Administrator.'
-      n: '[[w.cq-weekly-report]], June 3, 1960, 975–976. Names: Thurmond, Bennett, Morton, Butler, Long, Bartlett,
-        Williams.'
+        Act; Bartlett (D, Alaska), S. 3605, on shipping articles; Williams (D, Miss.), H.R. 12440, on the Federal Aviation
+        Administrator''s authority over airmen''s certificates, and H.R. 12441, to give the Civil Aeronautics Board some
+        review of the Administrator.'
+      n: '[[w.cq-weekly-report]], June 3, 1960, 975–976. Names: Thurmond, Bennett, Morton, Butler, Long, Bartlett, Williams.'
       tags:
       - name:thurmond-strom
       - name:bennett-wallace-f
@@ -2315,10 +2255,10 @@ ops:
       - conservation
       - labor
       place: washington
-      c: 'Bills introduced: Bible and Cannon (D, Nev.), S. 3602, to repeal an act of Oct. 22, 1919; Montoya (D,
-        N.M.), H.R. 12438, a larger saline water conversion program; Reece (R, Tenn.), H.R. 12439, to acquire the
-        sculptor Adelaide Johnson''s statues and papers; Prouty (R, Vt.), S. 3604, to make federal employees'' compensation
-        realistic at present wages; Beckworth (D, Texas), H.R. 12435, like Berry''s small towns commission.'
+      c: 'Bills introduced: Bible and Cannon (D, Nev.), S. 3602, to repeal an act of Oct. 22, 1919; Montoya (D, N.M.),
+        H.R. 12438, a larger saline water conversion program; Reece (R, Tenn.), H.R. 12439, to acquire the sculptor Adelaide
+        Johnson''s statues and papers; Prouty (R, Vt.), S. 3604, to make federal employees'' compensation realistic at
+        present wages; Beckworth (D, Texas), H.R. 12435, like Berry''s small towns commission.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 974–975. Names: Berry, Bible, Cannon, Montoya, Reece, Prouty, Beckworth.'
       tags:
       - name:berry-ellis-y
@@ -2335,8 +2275,8 @@ ops:
       date: '1960-05-27'
       thread: congress
       place: washington
-      c: 'CQ''s count of measures introduced in the 86th Congress from Jan. 6, 1959, to May 27, 1960, public and
-        private: Senate 4,240 (3,606 bills), House 14,407 (12,446 bills).'
+      c: 'CQ''s count of measures introduced in the 86th Congress from Jan. 6, 1959, to May 27, 1960, public and private:
+        Senate 4,240 (3,606 bills), House 14,407 (12,446 bills).'
       n: '[[w.cq-weekly-report]], June 3, 1960, 973.'
 - add:
     entry:
@@ -2347,9 +2287,8 @@ ops:
       also:
       - congress
       place: washington
-      c: 'Eisenhower signs H.J. Res. 602, proclaiming National Transportation Week (Public Law 86-475): Harris (D,
-        Ark.) introduced it Feb. 4; House Judiciary reported it Mar. 3, the House passed it Apr. 4, the Senate May
-        13.'
+      c: 'Eisenhower signs H.J. Res. 602, proclaiming National Transportation Week (Public Law 86-475): Harris (D, Ark.)
+        introduced it Feb. 4; House Judiciary reported it Mar. 3, the House passed it Apr. 4, the Senate May 13.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 973. Names: Eisenhower, Harris.'
       tags:
       - name:eisenhower-dwight-d
@@ -2363,10 +2302,9 @@ ops:
       also:
       - defense
       place: washington
-      c: 'Eisenhower signs S. 3338, to settle claims from an Air Force plane crash at Little Rock, Ark. (Public
-        Law 86-476): McClellan and Fulbright introduced it Apr. 6; Senate Judiciary reported it May 2 and the Senate
-        passed it May 4; House Judiciary reported the like H.R. 11644 May 4, and the House passed the Senate bill
-        May 16.'
+      c: 'Eisenhower signs S. 3338, to settle claims from an Air Force plane crash at Little Rock, Ark. (Public Law 86-476):
+        McClellan and Fulbright introduced it Apr. 6; Senate Judiciary reported it May 2 and the Senate passed it May
+        4; House Judiciary reported the like H.R. 11644 May 4, and the House passed the Senate bill May 16.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 973. Names: Eisenhower, McClellan, Fulbright.'
       tags:
       - name:eisenhower-dwight-d
@@ -2381,8 +2319,7 @@ ops:
       thread: congress
       place: washington
       c: 'Eisenhower signs S.J. Res. 166, on construction work on the Capitol grounds (Public Law 86-477): Saltonstall
-        introduced it Feb. 18; Senate Public Works reported it Apr. 25, the Senate passed it May 4, the House May
-        17.'
+        introduced it Feb. 18; Senate Public Works reported it Apr. 25, the Senate passed it May 4, the House May 17.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 973. Names: Eisenhower, Saltonstall.'
       tags:
       - name:eisenhower-dwight-d
@@ -2397,9 +2334,9 @@ ops:
       - elections-1960
       - congress
       place: washington
-      c: A Senate Commerce communications subcommittee approves, in place of S. 3171 to require free television
-        time for the major parties' Presidential candidates (heard May 16–19), a joint resolution suspending the
-        equal-time rule for the 1960 Presidential and Vice Presidential campaign.
+      c: A Senate Commerce communications subcommittee approves, in place of S. 3171 to require free television time for
+        the major parties' Presidential candidates (heard May 16–19), a joint resolution suspending the equal-time rule
+        for the 1960 Presidential and Vice Presidential campaign.
       n: '[[w.cq-weekly-report]], June 3, 1960, 976.'
 - add:
     entry:
@@ -2413,9 +2350,9 @@ ops:
       place: washington
       follows:
       - cal.1960-05-31.press-and-broadcasting
-      c: Senate Commerce approves the joint resolution suspending for the 1960 Presidential and Vice Presidential
-        campaign the Communications Act's requirement of equal time for all candidates; the FCC would report to
-        Congress by Mar. 1, 1961, on the effect and recommend any further law.
+      c: Senate Commerce approves the joint resolution suspending for the 1960 Presidential and Vice Presidential campaign
+        the Communications Act's requirement of equal time for all candidates; the FCC would report to Congress by Mar.
+        1, 1961, on the effect and recommend any further law.
       n: '[[w.cq-weekly-report]], June 3, 1960, 976.'
 - add:
     entry:
@@ -2430,22 +2367,11 @@ ops:
       c: Senate Commerce reports S. 3102 (S. Rept. 1493), for an Office of International Travel and a Travel Advisory
         Board in Commerce to draw foreign visitors, with $5 million for fiscal 1961, to help the balance of payments.
       n: '[[w.cq-weekly-report]], June 3, 1960, 976.'
-- add:
-    entry:
-      id: cal.1960-05-14.economy-3
-      when: May 14
-      date: '1960-05-14'
-      thread: economy
-      also:
-      - cities-and-housing
-      - congress
-      place: washington
-      c: 'Eisenhower vetoes H.R. 7947, a tax deduction for lenders'' purchases of Federal National Mortgage Association
-        stock: its retroactive provision is "highly discriminatory", benefiting only those who had claimed the deduction,
-        not those who paid under Internal Revenue rules.'
-      n: '[[w.cq-weekly-report]], June 3, 1960, 976. Names: Eisenhower.'
-      tags:
-      - name:eisenhower-dwight-d
+- add-words:
+    id: cal.1960-05-14.economy-2
+    after: end
+    words: The veto message calls the retroactive provision "highly discriminatory".
+    item: '[[w.cq-weekly-report]], June 3, 1960, 976'
 - add:
     entry:
       id: cal.1960-05-26.economy-2
@@ -2456,28 +2382,27 @@ ops:
       - cities-and-housing
       - congress
       place: washington
-      follows:
-      - cal.1960-05-14.economy-3
-      c: House Ways and Means reports H.R. 7885 (H. Rept. 1662), letting lenders deduct as a business expense the
-        difference between par and market value of the FNMA stock they must buy to sell it mortgages, only on purchases
-        from the 1960 tax year; the retroactive provision of the vetoed bill is out.
+      c: House Ways and Means reports H.R. 7885 (H. Rept. 1662), letting lenders deduct as a business expense the difference
+        between par and market value of the FNMA stock they must buy to sell it mortgages, only on purchases from the
+        1960 tax year; the retroactive provision of the vetoed bill is out.
       n: '[[w.cq-weekly-report]], June 3, 1960, 976.'
-- add:
-    entry:
-      id: cal.1960-05-31.conservation-2
-      when: May 31
-      date: '1960-05-31'
-      thread: conservation
-      also:
-      - congress
-      place: washington
-      c: Senate Interior reports H.R. 3375 (S. Rept. 1494), amended, for Interior to contract for research on new
-        uses of coal, keeping its subcommittee's Office of Coal Research, which the House version of Feb. 15 lacks.
-        Eisenhower pocket-vetoed a bill for an independent Coal Research and Development Institute, H.R. 6596, in
-        1959.
-      n: '[[w.cq-weekly-report]], June 3, 1960, 976. Names: Eisenhower.'
-      tags:
-      - name:eisenhower-dwight-d
+- add-words:
+    id: cal.1960-05-31.conservation
+    after: end
+    words: The House-passed bill, amended (S. Rept. 1494), has Interior contract for research on new uses of coal and
+      keeps the subcommittee's Office of Coal Research, which the House version of Feb. 15 lacks. Eisenhower pocket-vetoed
+      a bill for an independent Coal Research and Development Institute, H.R. 6596, in 1959.
+    item: '[[w.cq-weekly-report]], June 3, 1960, 976'
+- names:
+    id: cal.1960-05-31.conservation
+    add:
+    - Eisenhower
+    tags:
+    - name:eisenhower-dwight-d
+- also:
+    id: cal.1960-05-31.conservation
+    add:
+    - congress
 - add:
     entry:
       id: cal.1960-06-01.confirmations
@@ -2487,8 +2412,8 @@ ops:
       also:
       - congress
       place: washington
-      c: Senate Commerce approves, 11–5, Timothy J. Murphy, a Boston lawyer who seconded Nixon's nomination at the
-        1956 Republican convention, to fill a Democratic vacancy on the Interstate Commerce Commission.
+      c: Senate Commerce approves, 11–5, Timothy J. Murphy, a Boston lawyer who seconded Nixon's nomination at the 1956
+        Republican convention, to fill a Democratic vacancy on the Interstate Commerce Commission.
       n: '[[w.cq-weekly-report]], June 3, 1960, 976. Names: Murphy, Nixon.'
       tags:
       - name:timothy-j-murphy
@@ -2500,10 +2425,9 @@ ops:
       date: '1960-06-01'
       thread: confirmations
       place: washington
-      c: William R. Connole says he will leave the Federal Power Commission when his term ends June 22, even if
-        Congress passes S. 1965, which the Senate has passed, to let FPC and FCC members stay until successors are
-        appointed; Eisenhower has declined to reappoint him. He favors the bill but does not want it taken to apply
-        to him.
+      c: William R. Connole says he will leave the Federal Power Commission when his term ends June 22, even if Congress
+        passes S. 1965, which the Senate has passed, to let FPC and FCC members stay until successors are appointed; Eisenhower
+        has declined to reappoint him. He favors the bill but does not want it taken to apply to him.
       n: '[[w.cq-weekly-report]], June 3, 1960, 976. Names: Connole, Eisenhower.'
       tags:
       - name:connole-william-r
@@ -2517,9 +2441,9 @@ ops:
       also:
       - antisubversion
       place: san-francisco
-      c: 'Judge Albert A. Axelrod of the San Francisco Municipal Court dismisses riot charges against 62, mostly
-        college students, arrested at the May 13 demonstrations at the Un-American Activities hearings: they were
-        in "error", he tells them, but he would not stigmatize their records.'
+      c: 'Judge Albert A. Axelrod of the San Francisco Municipal Court dismisses riot charges against 62, mostly college
+        students, arrested at the May 13 demonstrations at the Un-American Activities hearings: they were in "error",
+        he tells them, but he would not stigmatize their records.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 976. Names: Axelrod.'
       tags:
       - name:albert-a-axelrod
@@ -2546,28 +2470,21 @@ ops:
       also:
       - congress
       place: washington
-      c: Representative Stewart Udall (D, Ariz.) sends Nixon a list of 24 House Republicans he says are willing
-        to sign the home-rule discharge petition but hesitate, and asks him to persuade them, recalling that Nixon
-        signed a like petition in 1950.
+      c: Representative Stewart Udall (D, Ariz.) sends Nixon a list of 24 House Republicans he says are willing to sign
+        the home-rule discharge petition but hesitate, and asks him to persuade them, recalling that Nixon signed a like
+        petition in 1950.
       n: '[[w.cq-weekly-report]], June 3, 1960, 978. Names: Udall, Nixon.'
       tags:
       - name:udall-stewart-l
       - name:nixon-richard-m
-- add:
-    entry:
-      id: cal.1960-05-17.amendments-2
-      when: May 17
-      date: '1960-05-17'
-      thread: amendments
-      also:
-      - states-and-cities
-      - voting-rights
-      - congress
-      place: washington
-      c: 'House Judiciary approves an amended District suffrage amendment (S.J. Res. 39): it strips the Senate''s
-        poll-tax ban and emergency House appointments, gives the District three presidential electors, as many as
-        the least populous State, and drops its non-voting House delegates.'
-      n: '[[w.cq-weekly-report]], June 3, 1960, 977.'
+- cite:
+    id: cal.1960-05-17.amendments
+    item: '[[w.cq-weekly-report]], June 3, 1960, 977 (the approval, three electors, no delegates, no poll-tax ban or gubernatorial
+      appointments)'
+    'on': date
+- check:
+    id: cal.1960-05-17.amendments
+    text: 'Check: CQ (June 3, 1960, 977) has it the first vote for President for District residents since 1800, not 1900.'
 - add:
     entry:
       id: cal.1960-05-21.states-and-cities
@@ -2577,28 +2494,18 @@ ops:
       also:
       - congress
       place: washington
-      c: Home-rule backers say the drive's success or failure rests with Nixon; the Washington *Post* reports that
-        Nixon has privately urged several Republican Representatives to sign the discharge petition.
+      c: Home-rule backers say the drive's success or failure rests with Nixon; the Washington *Post* reports that Nixon
+        has privately urged several Republican Representatives to sign the discharge petition.
       n: '[[w.cq-weekly-report]], June 3, 1960, 978. Names: Nixon.'
       tags:
       - name:nixon-richard-m
-- add:
-    entry:
-      id: cal.1960-05-23.states-and-cities
-      when: May 23
-      date: '1960-05-23'
-      thread: states-and-cities
-      also:
-      - congress
-      place: washington
-      c: 'Representative Widnall (R, N.J.) releases a letter from Eisenhower hoping the Administration''s territorial-government
-        bill, H.R. 4630, passes this session: home rule was in both parties'' 1952 and 1956 platforms and he has
-        recommended it every year; on the discharge petition "it would be inappropriate for me to urge any particular
-        procedure".'
-      n: '[[w.cq-weekly-report]], June 3, 1960, 978. Names: Widnall, Eisenhower.'
-      tags:
-      - name:widnall-william-b
-      - name:eisenhower-dwight-d
+- add-words:
+    id: cal.1960-05-23.states-and-cities-2
+    after: end
+    words: 'Widnall releases the letter May 23; in it Eisenhower hopes the Administration''s territorial-government bill,
+      H.R. 4630, passes this session: home rule was in both parties'' 1952 and 1956 platforms and he has recommended it
+      every year.'
+    item: '[[w.cq-weekly-report]], June 3, 1960, 978'
 - add:
     entry:
       id: cal.1960-05-26.states-and-cities-2
@@ -2608,9 +2515,9 @@ ops:
       also:
       - congress
       place: washington
-      c: The second home-rule discharge petition, which Multer filed Aug. 20, 1959, for H. Res. 339, a rule with
-        two days of debate, has about 200 signatures, 19 short of the 219 needed; a count by the Washington Home
-        Rule Committee finds about three-fourths of the signers Democrats.
+      c: The second home-rule discharge petition, which Multer filed Aug. 20, 1959, for H. Res. 339, a rule with two days
+        of debate, has about 200 signatures, 19 short of the 219 needed; a count by the Washington Home Rule Committee
+        finds about three-fourths of the signers Democrats.
       n: '[[w.cq-weekly-report]], June 3, 1960, 978. Names: Multer.'
       tags:
       - name:multer-abraham-j
@@ -2625,10 +2532,7 @@ ops:
       - voting-rights
       - congress
       place: washington
-      follows:
-      - cal.1960-05-17.amendments-2
-      c: House Judiciary reports the District suffrage amendment (S.J. Res. 39); it next needs a rule from House
-        Rules.
+      c: House Judiciary reports the District suffrage amendment (S.J. Res. 39); it next needs a rule from House Rules.
       n: '[[w.cq-weekly-report]], June 3, 1960, 977.'
 - add:
     entry:
@@ -2641,14 +2545,14 @@ ops:
       - congress
       - voting-rights
       place: washington
-      c: 'CQ: many residents call their voteless status taxation without representation; the District is run by
-        three commissioners the President appoints, Congress legislating and passing its budget. Home rule''s chances
-        are slim; the House District Committee, Southern-dominated and by the common explanation fearing eventual
-        Black control of a city about 53 percent Black, has blocked Senate-passed bills five times in ten years,
-        and only June 13 and 27 appear to remain for a discharge vote before adjournment. Suffrage fares much better,
-        though short of time: Rules Chairman Smith has signaled he will accept suffrage alone, the House should
-        give two-thirds and the Senate concur, leaving ratification by 38 States within seven years. The Senate
-        passed S. 1686, a bill for an elected mayor and council, in July 1959.'
+      c: 'CQ: many residents call their voteless status taxation without representation; the District is run by three
+        commissioners the President appoints, Congress legislating and passing its budget. Home rule''s chances are slim;
+        the House District Committee, Southern-dominated and by the common explanation fearing eventual Black control
+        of a city about 53 percent Black, has blocked Senate-passed bills five times in ten years, and only June 13 and
+        27 appear to remain for a discharge vote before adjournment. Suffrage fares much better, though short of time:
+        Rules Chairman Smith has signaled he will accept suffrage alone, the House should give two-thirds and the Senate
+        concur, leaving ratification by 38 States within seven years. The Senate passed S. 1686, a bill for an elected
+        mayor and council, in July 1959.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 977–978. Names: Smith. Check: the day.'
       tags:
       - name:smith-howard-w
@@ -2663,10 +2567,9 @@ ops:
       - congress
       place: washington
       c: 'The Washington Home Rule Committee''s case: the Constitution''s framers meant the capital to govern itself,
-        as it did for almost 100 years until 1876; Congress should not run local housekeeping; local problems are
-        best met by residents; the capital should be a showcase of democracy. Opponents: the Constitution does not
-        sanction it, it could conflict with a federal city and upset fiscal relations, and the District is now unusually
-        clean.'
+        as it did for almost 100 years until 1876; Congress should not run local housekeeping; local problems are best
+        met by residents; the capital should be a showcase of democracy. Opponents: the Constitution does not sanction
+        it, it could conflict with a federal city and upset fiscal relations, and the District is now unusually clean.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 978. Check: the day.'
 - add:
     entry:
@@ -2678,12 +2581,12 @@ ops:
       - congress
       place: washington
       part_of: cal.1960-05-27.soviet-union
-      c: Herter tells Senate Foreign Relations that Eisenhower took public responsibility for the U-2 flight to
-        escape a "trap" set by Khrushchev, rather than be drawn "deeper into fabricating excuses or disavowing responsibility".
-        The flight was a factor and a "convenient handle" for wrecking the summit, but Khrushchev decided before
-        leaving Moscow, perhaps fearing its outcome; the incident may have weakened him in the Kremlin. No one specifically
-        decided not to suspend the flights before the conference; neither he nor Eisenhower knew of the May 1 flight
-        in advance, though they knew and had approved the program.
+      c: Herter tells Senate Foreign Relations that Eisenhower took public responsibility for the U-2 flight to escape
+        a "trap" set by Khrushchev, rather than be drawn "deeper into fabricating excuses or disavowing responsibility".
+        The flight was a factor and a "convenient handle" for wrecking the summit, but Khrushchev decided before leaving
+        Moscow, perhaps fearing its outcome; the incident may have weakened him in the Kremlin. No one specifically decided
+        not to suspend the flights before the conference; neither he nor Eisenhower knew of the May 1 flight in advance,
+        though they knew and had approved the program.
       n: '[[w.cq-weekly-report]], June 3, 1960, 979. Names: Herter, Eisenhower, Khrushchev.'
       tags:
       - name:herter-christian-a
@@ -2701,10 +2604,9 @@ ops:
       follows:
       - cal.1960-05-27.soviet-union-u2-2
       part_of: cal.1960-05-27.soviet-union
-      c: Dillon, in charge of State until May 6 while Herter was abroad, testifies that the Department "at no time"
-        worked directly with NASA on "publicity or anything regarding these flights"; NASA's May 5 weather-mission
-        statement "apparently utilized the general guidelines which had been given them" by the CIA after talks
-        between it and State.
+      c: Dillon, in charge of State until May 6 while Herter was abroad, testifies that the Department "at no time" worked
+        directly with NASA on "publicity or anything regarding these flights"; NASA's May 5 weather-mission statement
+        "apparently utilized the general guidelines which had been given them" by the CIA after talks between it and State.
       n: '[[w.cq-weekly-report]], June 3, 1960, 979. Names: Dillon, Herter.'
       tags:
       - name:dillon-c-douglas
@@ -2719,11 +2621,10 @@ ops:
       - congress
       - intelligence
       place: washington
-      c: 'Allen Dulles testifies for nearly six hours in strict secrecy. Fulbright, afterwards: Dulles did not say
-        what the May 1 flight was after; it was unwise for Eisenhower to acknowledge responsibility, which he did
-        because of questionable decisions by State and White House officials, whom Fulbright does not name; the
-        CIA should not be blamed, since Dulles "does not pass on the wisdom of policy but confines himself to the
-        furnishing of information".'
+      c: 'Allen Dulles testifies for nearly six hours in strict secrecy. Fulbright, afterwards: Dulles did not say what
+        the May 1 flight was after; it was unwise for Eisenhower to acknowledge responsibility, which he did because of
+        questionable decisions by State and White House officials, whom Fulbright does not name; the CIA should not be
+        blamed, since Dulles "does not pass on the wisdom of policy but confines himself to the furnishing of information".'
       n: '[[w.cq-weekly-report]], June 3, 1960, 979. Names: Dulles, Fulbright, Eisenhower.'
       tags:
       - name:dulles-allen-w
@@ -2742,8 +2643,8 @@ ops:
       c: Dryden, NASA's deputy director, testifies that Hagerty sent reporters to NASA and State; with newsmen crowding
         NASA he asked the CIA for material for the fictional May 5 statement, which NASA wrote. The National Security
         Council, meeting with Eisenhower outside Washington during a civil defense exercise, had decided hours before
-        the statement that State would "handle the publicity", but he learned of it only two days later; NASA sent
-        nothing to State or the White House before release, and he knew no details of the U-2 program.
+        the statement that State would "handle the publicity", but he learned of it only two days later; NASA sent nothing
+        to State or the White House before release, and he knew no details of the U-2 program.
       n: '[[w.cq-weekly-report]], June 3, 1960, 979. Names: Dryden, Hagerty, Eisenhower.'
       tags:
       - name:dryden-hugh-l
@@ -2759,10 +2660,10 @@ ops:
       - congress
       - defense
       place: washington
-      c: Gates testifies that the U-2 flights over the Soviet Union gave a wide range of vital information and that,
-        as far as he knew, the Administration never discussed stopping them as the summit neared. The military alert
-        he ordered from Paris was "absolutely essential", mainly one of communications, the officials who would
-        decide anything military, the President, Secretary of State and himself, all being in Paris.
+      c: Gates testifies that the U-2 flights over the Soviet Union gave a wide range of vital information and that, as
+        far as he knew, the Administration never discussed stopping them as the summit neared. The military alert he ordered
+        from Paris was "absolutely essential", mainly one of communications, the officials who would decide anything military,
+        the President, Secretary of State and himself, all being in Paris.
       n: '[[w.cq-weekly-report]], June 3, 1960, 979. Names: Gates.'
       tags:
       - name:gates-thomas-s-jr
@@ -2783,8 +2684,8 @@ ops:
       when: May 28
       date: '1960-05-28'
       thread: soviet-union-u2
-      c: 'Khrushchev, in a radio address: "American hotheads" wrecked the summit and the United States must be taken
-        down "a peg or two"; "The road to hell is paved with good intentions and he will really get there", of Eisenhower.'
+      c: 'Khrushchev, in a radio address: "American hotheads" wrecked the summit and the United States must be taken down
+        "a peg or two"; "The road to hell is paved with good intentions and he will really get there", of Eisenhower.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 979. Names: Khrushchev, Eisenhower.'
       tags:
       - name:khrushchev-nikita-s
@@ -2813,8 +2714,8 @@ ops:
       also:
       - soviet-union-u2
       place: tokyo
-      c: Foreign Minister Fujiyama says the United States has assured Japan that U-2 planes based there are used
-        only for weather observation, and that the government is not considering asking for their withdrawal.
+      c: Foreign Minister Fujiyama says the United States has assured Japan that U-2 planes based there are used only
+        for weather observation, and that the government is not considering asking for their withdrawal.
       n: '[[w.cq-weekly-report]], June 3, 1960, 979. Names: Fujiyama. Check: the day; CQ gives it under May 31.'
       tags:
       - name:fujiyama-aiichiro
@@ -2827,12 +2728,11 @@ ops:
       also:
       - congress
       place: washington
-      c: 'Senate Select Committee on National Water Resources, on needs through 1980: Mrs. Arthur E. Whittemore
-        of the League of Women Voters wants a continuous coordinated program with pollution control, new supplies,
-        multipurpose regional projects and water recreation; Harvey Banks of the Interstate Conference on Water
-        Problems, federal programs to add to and coordinate with the States'', and laws protecting State water rights
-        at federal projects; Doswell Gullatt of the Association of American Railroads, waterway works only for "substantial
-        benefits", with user charges.'
+      c: 'Senate Select Committee on National Water Resources, on needs through 1980: Mrs. Arthur E. Whittemore of the
+        League of Women Voters wants a continuous coordinated program with pollution control, new supplies, multipurpose
+        regional projects and water recreation; Harvey Banks of the Interstate Conference on Water Problems, federal programs
+        to add to and coordinate with the States'', and laws protecting State water rights at federal projects; Doswell
+        Gullatt of the Association of American Railroads, waterway works only for "substantial benefits", with user charges.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 980. Names: Whittemore, Banks, Gullatt.'
       tags:
       - name:mrs-arthur-e-whittemore
@@ -2862,24 +2762,19 @@ ops:
       - testing
       - congress
       place: washington
-      c: 'Water hearings: John Taylor of the American Farm Bureau and Donald Hardenbrook of the National Association
-        of Manufacturers urge more use of the national watershed program, water being inseparable from soil and
-        forest management; Edward Teller of Lawrence Radiation Laboratory says deep underground nuclear blasts could
-        eventually open rock to carry water from wet to dry regions and help build earth dams.'
+      c: 'Water hearings: John Taylor of the American Farm Bureau and Donald Hardenbrook of the National Association of
+        Manufacturers urge more use of the national watershed program, water being inseparable from soil and forest management;
+        Edward Teller of Lawrence Radiation Laboratory says deep underground nuclear blasts could eventually open rock
+        to carry water from wet to dry regions and help build earth dams.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 980. Names: Taylor, Hardenbrook, Teller.'
       tags:
       - name:john-i-taylor
       - name:donald-j-hardenbrook
       - name:teller-edward
-- add:
-    entry:
-      id: cal.1960-05-05.farm
-      when: May 5
-      date: '1960-05-05'
-      thread: farm
-      place: washington
-      c: Agriculture orders Commodity Credit grain storage rates cut by an average 19 percent from July 1.
-      n: '[[w.cq-weekly-report]], June 3, 1960, 980.'
+- cite:
+    id: cal.1960-05-05.farm-2
+    item: '[[w.cq-weekly-report]], June 3, 1960, 980'
+    'on': date
 - add:
     entry:
       id: cal.1960-05-12.farm-2
@@ -2889,10 +2784,10 @@ ops:
       also:
       - congress
       place: washington
-      c: 'GAO''s Philip Charom tells a Senate Agriculture subcommittee that Commodity Credit''s storage rates gave
-        profits far above usual government contract rates: of 57 warehouses checked, 34 had costs of 4.5 to 8.9
-        cents a bushel, against net profits of 85 to 265 percent of costs; storing and handling government commodities
-        rose from about $117 million in 1951 to about $482 million in 1959.'
+      c: 'GAO''s Philip Charom tells a Senate Agriculture subcommittee that Commodity Credit''s storage rates gave profits
+        far above usual government contract rates: of 57 warehouses checked, 34 had costs of 4.5 to 8.9 cents a bushel,
+        against net profits of 85 to 265 percent of costs; storing and handling government commodities rose from about
+        $117 million in 1951 to about $482 million in 1959.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 980. Names: Charom.'
       tags:
       - name:philip-a-charom
@@ -2918,9 +2813,9 @@ ops:
       - congress
       place: washington
       c: L. A. Laybourn of Salina, Kan., for the Grain and Feed Dealers, calls the 19 percent storage-rate cut "arbitrary
-        and unjustified"; he objects to a House rider in H.R. 12117, since struck by the Senate, to use government
-        bins or reserve ships where cheaper, and says the industry built far beyond need under "gun-in-the-back"
-        government pressure.
+        and unjustified"; he objects to a House rider in H.R. 12117, since struck by the Senate, to use government bins
+        or reserve ships where cheaper, and says the industry built far beyond need under "gun-in-the-back" government
+        pressure.
       n: '[[w.cq-weekly-report]], June 3, 1960, 980. Names: Laybourn.'
       tags:
       - name:l-a-laybourn
@@ -2933,8 +2828,8 @@ ops:
       also:
       - congress
       place: washington
-      c: Frank Thies of a Kansas City grain firm and the Terminal Elevator Grain Merchants tells the subcommittee
-        that election-year charges frightened Agriculture into cutting storage rates and that its figures on warehousemen's
+      c: Frank Thies of a Kansas City grain firm and the Terminal Elevator Grain Merchants tells the subcommittee that
+        election-year charges frightened Agriculture into cutting storage rates and that its figures on warehousemen's
         profits were wrong.
       n: '[[w.cq-weekly-report]], June 3, 1960, 980. Names: Thies.'
       tags:
@@ -2948,11 +2843,10 @@ ops:
       also:
       - congress
       place: washington
-      c: 'House Commerce, on bills to let vested property be sold: Townsend, Justice''s alien property director,
-        asks leave to sell its 97 percent of General Aniline & Film by public bidding, litigation likely to run
-        for years and barring a sale; Interhandel, the Swiss holding company the shares were seized from in 1942
-        as a cloak for I.G. Farben, has made no settlement offer, and without private owners the company may lose
-        competitive strength.'
+      c: 'House Commerce, on bills to let vested property be sold: Townsend, Justice''s alien property director, asks
+        leave to sell its 97 percent of General Aniline & Film by public bidding, litigation likely to run for years and
+        barring a sale; Interhandel, the Swiss holding company the shares were seized from in 1942 as a cloak for I.G.
+        Farben, has made no settlement offer, and without private owners the company may lose competitive strength.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 980. Names: Townsend.'
       tags:
       - name:townsend-dallas-s
@@ -2978,11 +2872,11 @@ ops:
       also:
       - congress
       place: washington
-      c: 'House Interior mines subcommittee opens hearings on the mining-policy bills, S. 1537, which the Senate
-        passed by voice Sept. 10, 1959, to have Interior carry out a national mining policy and report on the industry
-        yearly, and S. 1268: Joseph Moody of the National Coal Policy Conference calls S. 1537 "highly beneficial"
-        to coal; Assistant Secretary Royce Hardy backs it if amended so it requires no new mineral policy of unreasonable
-        cost; Julian Conover of the American Mining Congress backs it.'
+      c: 'House Interior mines subcommittee opens hearings on the mining-policy bills, S. 1537, which the Senate passed
+        by voice Sept. 10, 1959, to have Interior carry out a national mining policy and report on the industry yearly,
+        and S. 1268: Joseph Moody of the National Coal Policy Conference calls S. 1537 "highly beneficial" to coal; Assistant
+        Secretary Royce Hardy backs it if amended so it requires no new mineral policy of unreasonable cost; Julian Conover
+        of the American Mining Congress backs it.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 981. Names: Moody, Hardy, Conover.'
       tags:
       - name:joseph-e-moody
@@ -2997,8 +2891,8 @@ ops:
       also:
       - congress
       place: washington
-      c: 'J. Carson Adkerson of the American Manganese Producers backs S. 1537: world tension demands an "immediate
-        and new appraisal" of manganese for national defense.'
+      c: 'J. Carson Adkerson of the American Manganese Producers backs S. 1537: world tension demands an "immediate and
+        new appraisal" of manganese for national defense.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 981. Names: Adkerson.'
       tags:
       - name:j-carson-adkerson
@@ -3012,9 +2906,9 @@ ops:
       - defense
       - congress
       place: washington
-      c: General Services Administrator Floete tells a Senate appropriations subcommittee that an American ship
-        carrying nickel from the U.S. plant at Nicaro, a strategic material for the stockpile, has been refused
-        permission to leave a Cuban port.
+      c: General Services Administrator Floete tells a Senate appropriations subcommittee that an American ship carrying
+        nickel from the U.S. plant at Nicaro, a strategic material for the stockpile, has been refused permission to leave
+        a Cuban port.
       n: '[[w.cq-weekly-report]], June 3, 1960, 981. Names: Floete.'
       tags:
       - name:floete-franklin-g
@@ -3028,15 +2922,15 @@ ops:
       - economy
       - congress
       place: washington
-      c: Twelve House members urge support for H.R. 8860, reported May 10, to pay lead and zinc producers the gap
-        between open-market prices and 17 cents a pound for lead and 14½ for zinc.
+      c: Twelve House members urge support for H.R. 8860, reported May 10, to pay lead and zinc producers the gap between
+        open-market prices and 17 cents a pound for lead and 14½ for zinc.
       n: '[[w.cq-weekly-report]], June 3, 1960, 981.'
       gloss:
         title: The twelve
         text:
-        - Metcalf (D, Mont.), Aspinall (D, Colo.), Baker (D, Tenn.), Charles Brown (D, Mo.), Carnahan (D, Mo.),
-          Chenoweth (R, Colo.), Dixon (R, Utah), Edmondson (D, Okla.), Hargis (D, Kan.), Montoya (D, N.M.), Pfost
-          (D, Idaho), Withrow (R, Wis.)
+        - Metcalf (D, Mont.), Aspinall (D, Colo.), Baker (D, Tenn.), Charles Brown (D, Mo.), Carnahan (D, Mo.), Chenoweth
+          (R, Colo.), Dixon (R, Utah), Edmondson (D, Okla.), Hargis (D, Kan.), Montoya (D, N.M.), Pfost (D, Idaho), Withrow
+          (R, Wis.)
 - add:
     entry:
       id: cal.1960-05-25.conservation-3
@@ -3047,8 +2941,8 @@ ops:
       - economy
       - congress
       place: washington
-      c: Senate Interior reports S. 1957 (S. Rept. 1421), federal purchases of domestically produced tin to spur
-        discovery and output; Interior and the Budget Bureau oppose it.
+      c: Senate Interior reports S. 1957 (S. Rept. 1421), federal purchases of domestically produced tin to spur discovery
+        and output; Interior and the Budget Bureau oppose it.
       n: '[[w.cq-weekly-report]], June 3, 1960, 981.'
 - add:
     entry:
@@ -3059,8 +2953,8 @@ ops:
       also:
       - congress
       place: washington
-      c: In a filed statement the U.S. Chamber of Commerce opposes making the President set yearly national housing
-        goals and the House-passed $1 billion emergency housing bill (H.R. 10213).
+      c: In a filed statement the U.S. Chamber of Commerce opposes making the President set yearly national housing goals
+        and the House-passed $1 billion emergency housing bill (H.R. 10213).
       n: '[[w.cq-weekly-report]], June 3, 1960, 981.'
 - add:
     entry:
@@ -3071,11 +2965,11 @@ ops:
       also:
       - congress
       place: washington
-      c: 'House Banking housing subcommittee, on H.R. 12152 and 12153, to ease FHA mortgage insurance, create a
-        Cabinet office for housing and urban affairs and lend long-term for rental units for people displaced by
-        urban renewal: Henry Bubb of the U.S. Savings and Loan League backs a Home Mortgage Corporation to trade
-        conventional loans of Federal Home Loan Bank members; Halpern (R, N.Y.), steadier carrying costs for middle-income
-        cooperative owners and FHA-insured cooperative improvement loans over 15 years instead of seven.'
+      c: 'House Banking housing subcommittee, on H.R. 12152 and 12153, to ease FHA mortgage insurance, create a Cabinet
+        office for housing and urban affairs and lend long-term for rental units for people displaced by urban renewal:
+        Henry Bubb of the U.S. Savings and Loan League backs a Home Mortgage Corporation to trade conventional loans of
+        Federal Home Loan Bank members; Halpern (R, N.Y.), steadier carrying costs for middle-income cooperative owners
+        and FHA-insured cooperative improvement loans over 15 years instead of seven.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 981. Names: Bubb, Halpern.'
       tags:
       - name:henry-a-bubb
@@ -3089,13 +2983,12 @@ ops:
       also:
       - congress
       place: washington
-      c: 'Housing hearings end: Housing Administrator Mason says the Administration opposes more elderly-housing
-        loans, more public housing, $600 million a year for ten years for urban renewal and a limited-profit mortgage
-        corporation for middle incomes; FHA Commissioner Zimmerman backs lifting the FHA insurance ceiling (S. 3504)
-        and opposes S. 3512 for cooperative housing. Before the House panel SBA Administrator McCallum opposes disaster
-        loans for firms displaced by urban renewal, relief with no standard of amount or purpose; Charles Wellman
-        of the insured savings associations opposes H.R. 12153, and Mrs. Goldie Rogers of the American Nursing Home
-        Association backs it.'
+      c: 'Housing hearings end: Housing Administrator Mason says the Administration opposes more elderly-housing loans,
+        more public housing, $600 million a year for ten years for urban renewal and a limited-profit mortgage corporation
+        for middle incomes; FHA Commissioner Zimmerman backs lifting the FHA insurance ceiling (S. 3504) and opposes S.
+        3512 for cooperative housing. Before the House panel SBA Administrator McCallum opposes disaster loans for firms
+        displaced by urban renewal, relief with no standard of amount or purpose; Charles Wellman of the insured savings
+        associations opposes H.R. 12153, and Mrs. Goldie Rogers of the American Nursing Home Association backs it.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 981. Names: Mason, Zimmerman, McCallum, Wellman, Rogers.'
       tags:
       - name:mason-norman-p
@@ -3113,11 +3006,10 @@ ops:
       - congress
       - labor
       place: washington
-      c: 'A House Education and Labor subcommittee sends the full committee, without a vote, a bill raising the
-        minimum wage to $1.25 and covering about 4.8 million more workers: for those now covered $1.15 from Nov.
-        1, 1960, $1.20 a year later and $1.25 two years later; three years of steps for the newly covered, with
-        a 40-hour week over four; coverage of enterprises in interstate commerce with $1 million in yearly sales,
-        with exemptions.'
+      c: 'A House Education and Labor subcommittee sends the full committee, without a vote, a bill raising the minimum
+        wage to $1.25 and covering about 4.8 million more workers: for those now covered $1.15 from Nov. 1, 1960, $1.20
+        a year later and $1.25 two years later; three years of steps for the newly covered, with a 40-hour week over four;
+        coverage of enterprises in interstate commerce with $1 million in yearly sales, with exemptions.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 982.'
 - add:
     entry:
@@ -3128,8 +3020,8 @@ ops:
       also:
       - labor
       place: washington
-      c: AFL-CIO's Biemiller, in a statement to the subcommittee, says the federation is not "dead set against"
-        raising the minimum wage in steps, though it does not think steps necessary.
+      c: AFL-CIO's Biemiller, in a statement to the subcommittee, says the federation is not "dead set against" raising
+        the minimum wage in steps, though it does not think steps necessary.
       n: '[[w.cq-weekly-report]], June 3, 1960, 982. Names: Biemiller.'
       tags:
       - name:biemiller-andrew-j
@@ -3159,9 +3051,9 @@ ops:
       - congress
       place: washington
       c: Representative Thomas Curtis (R, Mo.) charges the House District Committee with "misfeasance and nonfeasance"
-        in bottling up home rule (H.R. 4630 and 4633) and says he will sign the discharge petition, at about 200,
-        though it should be used only against "a clear case of uncorrected abuse of authority"; to govern an area
-        without its people's part is "completely unsound".
+        in bottling up home rule (H.R. 4630 and 4633) and says he will sign the discharge petition, at about 200, though
+        it should be used only against "a clear case of uncorrected abuse of authority"; to govern an area without its
+        people's part is "completely unsound".
       n: '[[w.cq-weekly-report]], June 3, 1960, 982. Names: Curtis.'
       tags:
       - name:curtis-thomas-b
@@ -3175,30 +3067,34 @@ ops:
       - trade
       - congress
       place: washington
-      c: Senate Commerce reports H.R. 10840 (S. Rept. 1497), keeping steamship conferences' dual rates, lower for
-        shippers who use members only, another year, to June 30, 1961.
+      c: Senate Commerce reports H.R. 10840 (S. Rept. 1497), keeping steamship conferences' dual rates, lower for shippers
+        who use members only, another year, to June 30, 1961.
       n: '[[w.cq-weekly-report]], June 3, 1960, 982.'
-- add:
-    entry:
-      id: cal.1960-05-23.jobs-and-wages-farm-workers
-      when: May 23
-      date: '1960-05-23'
-      thread: jobs-and-wages-farm-workers
-      also:
-      - farm
-      - congress
-      place: washington
-      c: 'House Agriculture reports a clean bill, H.R. 12176 (H. Rept. 1642), extending the Mexican farm-labor program
-        to June 30, 1963, with wages for Mexicans left to the Labor Secretary but no power for him to set conditions
-        for domestic migrants supplied through the Employment Service (the clean bill replaces H.R. 9875, which
-        would have given Agriculture a joint say in Mexican wages), whose 1959 regulation it holds contrary to Congress''s
-        intent. Coad, Lester Johnson and McGovern dissent: "shocking", it would deepen the exploitation of 2.3 million
-        domestic farm workers; they favor H.R. 11211, cutting Mexicans by 20 percent a year to end in 1965.'
-      n: '[[w.cq-weekly-report]], June 3, 1960, 982. Names: Coad, Johnson, McGovern.'
-      tags:
-      - name:coad-merwin
-      - name:johnson-lester-r
-      - name:mcgovern-george
+- add-words:
+    id: cal.1960-05-23.farm
+    after: end
+    words: 'It is a clean bill (H. Rept. 1642), extending the program to June 30, 1963, with wages for Mexicans left to
+      the Labor Secretary but no power for him to set conditions for domestic migrants supplied through the Employment
+      Service (the clean bill replaces H.R. 9875, which would have given Agriculture a joint say in Mexican wages), whose
+      1959 regulation it holds contrary to Congress''s intent. Coad, Lester Johnson and McGovern dissent: "shocking",
+      it would deepen the exploitation of 2.3 million domestic farm workers; they favor H.R. 11211, cutting Mexicans by
+      20 percent a year to end in 1965.'
+    item: '[[w.cq-weekly-report]], June 3, 1960, 982'
+- names:
+    id: cal.1960-05-23.farm
+    add:
+    - Coad
+    - Johnson
+    - McGovern
+    tags:
+    - name:coad-merwin
+    - name:johnson-lester-r
+    - name:mcgovern-george
+- also:
+    id: cal.1960-05-23.farm
+    add:
+    - jobs-and-wages-farm-workers
+    - congress
 - add:
     entry:
       id: cal.1960-06-01.foreign-aid
@@ -3225,30 +3121,21 @@ ops:
       c: 'House Banking and Currency orders H.R. 11001 reported without amendment: U.S. participation in the International
         Development Association, with a subscription of $320,290,000 over five years.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 982.'
-- add:
-    entry:
-      id: cal.1960-06-02.foreign-aid-7
-      when: June 2
-      date: '1960-06-02'
-      thread: foreign-aid
-      also:
-      - congress
-      place: washington
-      c: The Senate passes S. 3074, the like bill authorizing U.S. participation in the International Development
-        Association, by voice, after agreeing to an amendment 39–33.
-      n: '[[w.cq-weekly-report]], June 3, 1960, 982.'
-- add:
-    entry:
-      id: cal.1960-05-10.conservation-2
-      when: May 10
-      date: '1960-05-10'
-      thread: conservation
-      also:
-      - trade
-      place: washington
-      c: 'House Interior reports H.R. 8860 (H. Rept. 1597): payments to lead and zinc producers of the gap between
-        open-market prices and stabilization prices of 17 cents a pound for lead and 14½ for zinc.'
-      n: '[[w.cq-weekly-report]], June 3, 1960, 981.'
+- add-words:
+    id: cal.1960-06-02.foreign-aid-6
+    after: end
+    words: The vote is by voice, after an amendment is agreed to, 39–33; the bill is identical to H.R. 11001.
+    item: '[[w.cq-weekly-report]], June 3, 1960, 982'
+- also:
+    id: cal.1960-06-02.foreign-aid-6
+    add:
+    - congress
+- add-words:
+    id: cal.1960-05-10.economy
+    after: end
+    words: It pays lead and zinc producers the gap between open-market prices and stabilization prices of 17 cents a pound
+      for lead and 14½ for zinc (H. Rept. 1597).
+    item: '[[w.cq-weekly-report]], June 3, 1960, 981'
 - add:
     entry:
       id: cal.1960-06-03.farm-2
@@ -3257,12 +3144,12 @@ ops:
       thread: farm
       also:
       - trade
-      c: 'CQ: under the Sugar Act Agriculture sets each December the next year''s requirements and assigns producing
-        areas quotas, may restrict domestic acreage (beets since 1955), and pays growers who stay within their shares,
-        meet its minimum wages and use no child labor, 80 down to 30 cents per 100 pounds, against a half-cent-a-pound
-        excise. Americans eat somewhat less than 100 pounds a head a year, flat for a decade; growth, about 150,000
-        tons a year, comes from population. Industrial users take two-thirds of demand, households one third, the
-        reverse of a generation ago.'
+      c: 'CQ: under the Sugar Act Agriculture sets each December the next year''s requirements and assigns producing areas
+        quotas, may restrict domestic acreage (beets since 1955), and pays growers who stay within their shares, meet
+        its minimum wages and use no child labor, 80 down to 30 cents per 100 pounds, against a half-cent-a-pound excise.
+        Americans eat somewhat less than 100 pounds a head a year, flat for a decade; growth, about 150,000 tons a year,
+        comes from population. Industrial users take two-thirds of demand, households one third, the reverse of a generation
+        ago.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 968–969, 972.  Check: the day.'
       tags:
       - ok:fields-place
@@ -3275,11 +3162,11 @@ ops:
       also:
       - farm
       - congress
-      c: 'CQ: Eisenhower and Herter, and many Members of Congress, are apprehensive at Cuba''s apparent drift toward
-        the Soviet orbit; Members note the Sugar Act was made to aid domestic growers, not foreign suppliers. The
-        United States restricts unauthorized flights and embargoes arms; Castro claims it plans an invasion and
-        uses Guantánamo to support insurgents, and wants the base, held under perpetual lease, given up. Cuba supplied
-        sugar below the world price in two world wars, Korea and the Suez crisis; sugar is 80 percent of its exports.'
+      c: 'CQ: Eisenhower and Herter, and many Members of Congress, are apprehensive at Cuba''s apparent drift toward the
+        Soviet orbit; Members note the Sugar Act was made to aid domestic growers, not foreign suppliers. The United States
+        restricts unauthorized flights and embargoes arms; Castro claims it plans an invasion and uses Guantánamo to support
+        insurgents, and wants the base, held under perpetual lease, given up. Cuba supplied sugar below the world price
+        in two world wars, Korea, the Suez crisis and the Hungarian invasion; sugar is 80 percent of its exports.'
       n: '[[w.cq-weekly-report]], June 3, 1960, 968. Names: Eisenhower, Herter, Castro.  Check: the day.'
       tags:
       - name:eisenhower-dwight-d
@@ -3302,30 +3189,31 @@ ops:
 - add-words:
     id: cal.1960-05-26.law-of-the-sea-2
     after: end
-    words: 'It is the first treaty Eisenhower submitted that the Senate has rejected; the reconsideration was at
-      the request of several Southerners; the vote was 49–30 (Democrats 32–18, Republicans 17–12), 53 needed; the
-      77–4 first vote was Democrats 48–3, Republicans 29–1. Long: he voted no only because Congress was wise to
-      insist on the Connally reservation to begin with, and the Senate should be able to vote a reservation protecting
-      domestic jurisdiction.'
+    words: 'It is the first treaty Eisenhower submitted that the Senate has rejected; the reconsideration was at the request
+      of several Southerners; the vote was 49–30 (Democrats 32–18, Republicans 17–12), 53 needed; the 77–4 first vote
+      was Democrats 48–3, Republicans 29–1. Long: he voted no only because Congress was wise to insist on the Connally
+      reservation to begin with, and the Senate should be able to vote a reservation protecting domestic jurisdiction.'
     item: '[[w.cq-weekly-report]], June 3, 1960, 959'
 - cite:
     id: cal.1960-03-29.united-nations-2
-    item: '[[w.cq-weekly-report]], June 3, 1960, 959'
-    'on': Senate Foreign Relations votes 9–8 to put off indefinitely S. Res. 94
+    item: '[[w.cq-weekly-report]], June 3, 1960, 959 (the vote and the resolution, not the mover)'
+    'on': Senate Foreign Relations votes 9–8, on Hickenlooper's motion, to put off indefinitely S. Res. 94, repealing
+      the Connally Amendment on the World Court's jurisdiction.
 - cite:
     id: cal.1960-04-24.conservation
     item: '[[w.cq-weekly-report]], June 3, 1960, 958'
-    'on': House Agriculture reports H.R. 10572 (H. Rept. 1551)
+    'on': House Agriculture reports H.R. 10572 (H. Rept. 1551), directing multiple use and sustained yield of the national
+      forests.
 - cite:
     id: cal.1960-05-31.court
-    item: '[[w.cq-weekly-report]], June 3, 1960, 961'
+    item: '[[w.cq-weekly-report]], June 3, 1960, 961 (the ruling: Texas three leagues, the others three miles)'
     'on': date
 - add-words:
     id: cal.1960-05-31.court
     after: end
-    words: Florida too holds three leagues. The ruling is 6–1, Harlan writing the main opinion, Warren and Clark
-      disqualified; it leaves open the line from which the miles are measured. Interior holds in escrow $308.4 million
-      in offshore royalties as of Mar. 31, 1,558 offshore producing wells off Louisiana, 6 off Texas, none off Florida.
+    words: Florida too holds three leagues. The ruling is 6–1, Harlan writing the main opinion, Warren and Clark disqualified;
+      it leaves open the line from which the miles are measured. Interior holds in escrow $308.4 million in offshore royalties
+      as of Mar. 31, 1,558 offshore producing wells off Louisiana, 6 off Texas, none off Florida.
     item: '[[w.cq-weekly-report]], June 3, 1960, 961'
 - names:
     id: cal.1960-05-31.court
@@ -3356,25 +3244,25 @@ ops:
     'on': Alabama's Democratic runoff for presidential electors.
 - check:
     id: cal.1960-05-31.alabama-al
-    text: 'Check: CQ (June 3, 1960, 964) gives the loyalists six of the runoff''s ten places and the independents
-      four, plus the eleventh from May 3.'
+    text: 'Check: CQ (June 3, 1960, 964) gives the loyalists six of the runoff''s ten places and the independents four,
+      plus the eleventh from May 3.'
 - cite:
     id: cal.1960-05.elections-1960-10
     item: '[[w.cq-weekly-report]], June 3, 1960, 964'
-    'on': date
+    'on': '*L''Osservatore Romano*: the church "has the duty and the right" to tell Catholics how to vote.'
 - add-words:
     id: cal.1960-05.elections-1960-10
     after: end
-    words: 'The May 17 edition: the hierarchy has "the right and the duty to intervene" in politics, and whether
-      to collaborate with those who reject religious principles is for church authority, never the individual, to
-      decide; a Catholic draws his conduct, private and public, from the hierarchy.'
+    words: 'The May 17 edition: the hierarchy has "the right and the duty to intervene" in politics, and whether to collaborate
+      with those who reject religious principles is for church authority, never the individual, to decide; a Catholic
+      draws his conduct, private and public, from the hierarchy.'
     item: '[[w.cq-weekly-report]], June 3, 1960, 964'
 - add-words:
     id: cal.1960-05-27.elections-1960
     after: end
-    words: 'At a stop on May 27: "we are all united against Communism," and most Democrats do not want a party of
-      division; Khrushchev aims to divide the country and destroy the President''s prestige, "and by God, I''m not
-      going to do his job for him." CQ: his stand differs from that of Kennedy, Symington and Stevenson.'
+    words: 'At a stop on May 27: "we are all united against Communism," and most Democrats do not want a party of division;
+      Khrushchev aims to divide the country and destroy the President''s prestige, "and by God, I''m not going to do his
+      job for him." CQ: his stand differs from that of Kennedy, Symington and Stevenson.'
     item: '[[w.cq-weekly-report]], June 3, 1960, 964'
 - add-words:
     id: cal.1960-05-25.elections-1960-2
@@ -3385,8 +3273,8 @@ ops:
 - add-words:
     id: cal.1960-02-13.cuba
     after: end
-    words: CQ gives 1 million tons a year for five years, 200,000 of them paid in dollars at the world price, about
-      3 cents a pound, and the rest bartered for Soviet goods; the $100 million credit runs 12 years at 2.5 percent.
+    words: CQ gives 1 million tons a year for five years, 200,000 of them paid in dollars at the world price, about 3
+      cents a pound, and the rest bartered for Soviet goods; the $100 million credit runs 12 years at 2.5 percent.
     item: '[[w.cq-weekly-report]], June 3, 1960, 968'
 - cite:
     id: cal.1960-01-23.cuba-3
@@ -3407,12 +3295,13 @@ ops:
 - cite:
     id: cal.1960-03-16.cuba-11
     item: '[[w.cq-weekly-report]], June 3, 1960, 970'
-    'on': Bennett introduces the Administration's sugar bill, S. 3210
+    'on': 'Bennett introduces the Administration''s sugar bill, S. 3210, extending the 1956 Act four years to Dec. 31,
+      1964: standby presidential power to cut any foreign quota but the Philippines'';'
 - add-words:
     id: cal.1960-03-16.cuba-11
     after: end
-    words: 'Co-sponsors: Allott, Church, Fong, Young of North Dakota and Dworshak; its critics, CQ says, faulted
-      the nearly all-Republican sponsorship and the President''s discretion over quotas.'
+    words: 'Co-sponsors: Allott, Church, Fong, Young of North Dakota and Dworshak; its critics, CQ says, faulted the nearly
+      all-Republican sponsorship and the President''s discretion over quotas.'
     item: '[[w.cq-weekly-report]], June 3, 1960, 970–971'
 - names:
     id: cal.1960-03-16.cuba-11
@@ -3429,9 +3318,9 @@ ops:
     - name:young-milton-r
     - name:dworshak-henry-c
 - cite:
-    id: cal.1960-04-04.philippines
+    id: cal.1960-03-31.philippines
     item: '[[w.cq-weekly-report]], June 3, 1960, 972'
-    'on': telegram to Garcia refusing a larger Philippine sugar quota
+    'on': the request was for 200,000 tons more.
 - cite:
     id: cal.1960-02-02.states-and-cities
     item: '[[w.cq-weekly-report]], June 3, 1960, 977'
@@ -3451,13 +3340,13 @@ ops:
     item: '[[w.cq-weekly-report]], June 3, 1960, 979'
 - cite:
     id: cal.1960-05-26.soviet-union-u2-7
-    item: '[[w.cq-weekly-report]], June 3, 1960, 979'
+    item: '[[w.cq-weekly-report]], June 3, 1960, 979 (Lodge shows the seal)'
     'on': date
 - add-words:
     id: cal.1960-05-26.soviet-union-u2-8
     after: end
-    words: 'CQ: Gromyko calls Eisenhower''s course "a policy of dangerous provocations which place mankind on the
-      brink of war", which Lodge calls "atrocious".'
+    words: 'CQ: Gromyko calls Eisenhower''s course "a policy of dangerous provocations which place mankind on the brink
+      of war", which Lodge calls "atrocious".'
     item: '[[w.cq-weekly-report]], June 3, 1960, 979'
 - cite:
     id: cal.1960-05-30.soviet-union-u2
@@ -3466,8 +3355,8 @@ ops:
 - add-words:
     id: cal.1960-05-30.soviet-union-u2
     after: end
-    words: 'CQ: Lange says Norway will give allied aircraft no more permits for reconnaissance flights without the
-      government''s special approval.'
+    words: 'CQ: Lange says Norway will give allied aircraft no more permits for reconnaissance flights without the government''s
+      special approval.'
     item: '[[w.cq-weekly-report]], June 3, 1960, 979'
 - cite:
     id: cal.1960-05-31.europe-and-the-alliance-france
@@ -3476,8 +3365,7 @@ ops:
 - add-words:
     id: cal.1960-05-31.europe-and-the-alliance-france
     after: end
-    words: 'CQ: he calls the May 1 U-2 flight "untimely" but not sufficient motive for the Soviets to wreck the
-      conference.'
+    words: 'CQ: he calls the May 1 U-2 flight "untimely" but not sufficient motive for the Soviets to wreck the conference.'
     item: '[[w.cq-weekly-report]], June 3, 1960, 979'
 - check:
     id: cal.1960-05-31.europe-and-the-alliance-france
@@ -3490,18 +3378,28 @@ ops:
       gloss:
         title: The vote
         text:
-        - 'Nays: Hill (D Ala.), Goldwater (R Ariz.), Allott (R Colo.), Dodd (D Conn.), Frear (D Del.), Holland (D
-          Fla.), Smathers (D Fla.), Russell (D Ga.), Dworshak (R Idaho), Cooper (R Ky.), Long (D La.), Butler (R
-          Md.), Eastland (D Miss.), Stennis (D Miss.), Hruska (R Neb.), Bible (D Nev.), Bridges (R N.H.), Cotton
-          (R N.H.), Anderson (D N.M.), Ervin (D N.C.), Brunsdale (R N.D.), Young (R N.D.), Kerr (D Okla.), Johnston
-          (D S.C.), Thurmond (D S.C.), Mundt (R S.D.), Bennett (R Utah), Byrd (D Va.), Robertson (D Va.), Byrd (D
-          W. Va.). Paired for: Sparkman (D Ala.), Church (D Idaho), McNamara (D Mich.), Hennings (D Mo.), Symington
-          (D Mo.), Cannon (D Nev.). Paired against: McClellan (D Ark.), Talmadge (D Ga.), Jordan (D N.C.). Announced
-          for: Ellender (D La.). Announced against: Curtis (R Neb.). Every other Senator voting voted yea ([[w.cq-weekly-report]],
-          June 3, 1960, 983).'
+        - 'Nays: Hill (D Ala.), Goldwater (R Ariz.), Allott (R Colo.), Dodd (D Conn.), Frear (D Del.), Holland (D Fla.),
+          Smathers (D Fla.), Russell (D Ga.), Dworshak (R Idaho), Cooper (R Ky.), Long (D La.), Butler (R Md.), Eastland
+          (D Miss.), Stennis (D Miss.), Hruska (R Neb.), Bible (D Nev.), Bridges (R N.H.), Cotton (R N.H.), Anderson (D
+          N.M.), Ervin (D N.C.), Brunsdale (R N.D.), Young (R N.D.), Kerr (D Okla.), Johnston (D S.C.), Thurmond (D S.C.),
+          Mundt (R S.D.), Bennett (R Utah), Byrd (D Va.), Robertson (D Va.), Byrd (D W. Va.). Paired for: Sparkman (D
+          Ala.), Church (D Idaho), McNamara (D Mich.), Hennings (D Mo.), Symington (D Mo.), Cannon (D Nev.). Paired against:
+          McClellan (D Ark.), Talmadge (D Ga.), Jordan (D N.C.). Announced for: Ellender (D La.). Announced against: Curtis
+          (R Neb.). Every other Senator voting voted yea ([[w.cq-weekly-report]], June 3, 1960, 983).'
 - names:
     id: cal.1960-05-26.law-of-the-sea-2
     add:
     - Eisenhower
     tags:
     - name:eisenhower-dwight-d
+- cite:
+    id: cal.1960-05-23.congress-5
+    item: '[[w.cq-weekly-report]], June 3, 1960, 974 (H. Res. 537 introduced)'
+    'on': date
+- cite:
+    id: cal.1960-05-24.antisubversion
+    item: '[[w.cq-weekly-report]], June 3, 1960, 975 (H.R. 12366 introduced)'
+    'on': date
+- check:
+    id: cal.1960-05-27.democratic-party-2
+    text: 'Check: CQ (June 3, 1960, 964) has Butler answering the Members'' letter on May 26.'

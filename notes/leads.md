@@ -4028,3 +4028,10 @@ Undated in the book, for another source:
 - Not read: Gates's letter to Mahon on the Polaris submarines (cal.1960-04-06.defense-9; CQ p. 609).
 - Not read: Kennedy's letter to Eisenhower of Mar. 30 on a test moratorium (cal.1960-03-30.testing-9; CQ p. 608).
 - Not read: *Oil Daily*, Apr. 4, 1960 (cal.1960-04-04.oil; CQ p. 613).
+
+## CQ Weekly Report, Apr. 15, 1960 (Sonnet reader, merged Dec. 23, 2026)
+- Not read: the background study on duplication in defense supply for the Joint Economic Committee's Defense Procurement Subcommittee, released Feb. 16 (cal.1960-02-16.defense-2; CQ p. 641).
+- Not read: H. Rept. 1464, the Mutual Security report, with its supplemental and minority views (cal.1960-04-07.foreign-aid-2).
+- The day Betts introduced H.R. 11587 (cal.1960-04-08.economy; the page has only "by April 8").
+- The court that sentenced Licavoli (cal.1960-03-30.labor-4; CQ p. 632 does not say).
+- The day the four New York Republicans sent their letter on Nixon (cal.1960-04-11.elections-1960-nomination-3; CQ p. 635, "the press reported April 11").

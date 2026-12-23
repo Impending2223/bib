@@ -1180,19 +1180,6 @@ ops:
       - name:eisenhower-dwight-d
 - add:
     entry:
-      id: cal.1960-04-04.republican-party
-      when: Apr. 4
-      date: '1960-04-04'
-      thread: republican-party
-      also:
-      - women
-      place: washington
-      c: Eisenhower speaks at the "Jumbo Jamboree" of the Republican Women's National Conference.
-      n: '[[w.cq-weekly-report]], Apr. 15, 1960, 642. Names: Eisenhower.'
-      tags:
-      - name:eisenhower-dwight-d
-- add:
-    entry:
       id: cal.1960-04-08.latin-america-6
       when: Apr. 8
       date: '1960-04-08'
@@ -2693,19 +2680,6 @@ ops:
       - name:symington-william-s
 - add:
     entry:
-      id: cal.1960-04-12.press-and-broadcasting
-      when: Apr. 12
-      date: '1960-04-12'
-      thread: press-and-broadcasting
-      also:
-      - congress
-      place: washington
-      c: Opening House Commerce subcommittee hearings on tighter regulation of broadcasting, Chairman Harris says the committee is "deadly serious" about legislation, since some in the industry seem inclined to treat the questions "in a rather jocular vein."
-      n: '[[w.cq-weekly-report]], Apr. 15, 1960, 651. Names: Harris.'
-      tags:
-      - name:harris-oren
-- add:
-    entry:
       id: cal.1960-04-12.press-and-broadcasting-2
       when: Apr. 12
       date: '1960-04-12'
@@ -3182,7 +3156,7 @@ ops:
 - add-words:
     id: cal.1960-03-31.philippines
     after: Eisenhower replies to Garcia that an increase in the Philippine sugar quota is not possible at this time.
-    words: He has recommended Congress only minimum changes to the Sugar Act, chiefly authority to cut any foreign country's quota but the Philippines' and replace it from any source; the decision rests with Congress.
+    words: He has recommended Congress only minimum changes to the Sugar Act, chiefly authority to cut any foreign country's quota but the Philippines' and replace it from any source.
     item: '[[w.cq-weekly-report]], Apr. 15, 1960, 642'
 - cite:
     id: cal.1960-04-05.latin-america-2
@@ -3247,7 +3221,7 @@ ops:
 - cite:
     id: cal.1960-04-05.foreign-aid-4
     item: '[[w.cq-weekly-report]], Apr. 15, 1960, 649'
-    'on': House Foreign Affairs votes 18–5 to report H.R. 11510
+    'on': date
 - add-words:
     id: cal.1960-04-05.foreign-aid-4
     words: 'CQ: the $136.5 million is all cut from the non-military part.'
@@ -3263,7 +3237,7 @@ ops:
 - cite:
     id: cal.1960-04-07.medicare-2
     item: '[[w.cq-weekly-report]], Apr. 15, 1960, 644-645'
-    'on': Eight Republican Senators, without Administration backing, introduce S. 3350
+    'on': date
 - add-words:
     id: cal.1960-04-07.medicare-2
     words: The plan is one of matching grants to the States; Weis introduces the same plan in the House as H.R. 11661.
@@ -3274,10 +3248,6 @@ ops:
     - Weis
     tags:
     - name:weis-jessica-m
-- add-words:
-    id: cal.1960-04-12.transportation-2
-    words: 'CQ, Apr. 15: the subcommittee resumes its hearings on the railroads'' diversification bills, for six days of hearings in all.'
-    item: '[[w.cq-weekly-report]], Apr. 15, 1960, 648'
 - add-words:
     id: cal.1960-03-24.transportation
     words: The hearings are held Mar. 24 and 25, on Magnuson's S. 3020 on passenger service; a further day follows Apr. 1.
@@ -3340,9 +3310,6 @@ ops:
     id: cal.1960-04-06.crime-and-hijacking
     words: 'CQ: Celler introduces his by request.'
     item: '[[w.cq-weekly-report]], Apr. 15, 1960, 646'
-- check:
-    id: cal.1960-03-30.governors-2
-    text: 'Check: CQ, Apr. 15, 1960, 634, corrects the supplement: Carlton is a State senator, not a former one.'
 - add-words:
     id: cal.1960-03-30.elections-1960-40
     words: CQ adds that he was active in the 1958 and 1959 fights for labor reform.
@@ -3358,3 +3325,38 @@ ops:
 - check:
     id: cal.1960-03-30.elections-1960-52
     text: 'Check: CQ, Apr. 15, 1960, 634, withdraws the supplement''s sentence that organized labor strongly opposes Mundt in 1960, with little hope of unseating him in generally rural South Dakota.'
+- edit:
+    id: cal.1960-04-12.transportation-2
+    base: 5ada9c0c
+    kind: expand
+    set:
+      c: 'House Commerce''s Transportation and Aeronautics Subcommittee resumes its hearings on the railroads'' diversification bills, H.R. 7960 among them: with Feb. 2, 3 and 5, six days of hearings.'
+      n: '[[w.cq-weekly-report]], Apr. 15, 1960, 648. [[w.cq-weekly-report]], Apr. 8, 1960, iii. CQ, Apr. 15, 1960, 648, reports the hearings held.'
+    settles:
+    - 'Check: that it took place as announced.'
+- edit:
+    id: cal.1960-03-30.governors-2
+    base: 5cc577b3
+    kind: correct
+    set:
+      c: 'Florida: in the Democratic primary for governor run Farris Bryant and Thomas E. David, both former House speakers; Doyle E. Carlton Jr., a State senator; John McCarty, who resigned from the circuit court to run; State Sens. J. Harvie Belser and Fred O. Dickinson Jr.; the Rev. George Downs; Mayor Haydon Burns of Jacksonville; James McCorvey, a Hialeah restaurant owner; and Bill Hendrix, Grand Dragon of the Florida Ku Klux Klan. Republicans George Peterson, chairman of the Broward County Commission, and Emerson Rupert, a St. Petersburg industrial engineer and motel owner, contest their nomination.'
+      n: '[[w.cq-weekly-report]], Apr. 1, 1960, 512. [[w.cq-weekly-report]], Apr. 15, 1960, 634 (the correction: Carlton). CQ, Apr. 15, 1960, 634, corrects the supplement: Carlton is a State senator, not a former one. Names: Bryant, David, Carlton, McCarty, Belser, Dickinson, Downs, Burns, McCorvey, Hendrix, Peterson, Rupert. Check: the day.'
+- edit:
+    id: cal.1960-04-12.press-and-broadcasting-4
+    base: 7152b0ca
+    kind: expand
+    set:
+      c: House Commerce's Communications and Power Subcommittee holds hearings on tighter regulation of broadcasting, H.R. 11341, amending the Communications Act, among the proposals. Opening them Apr. 12, Chairman Harris says the committee is "deadly serious" about legislation, since some in the industry seem inclined to treat the questions "in a rather jocular vein."
+      n: '[[w.cq-weekly-report]], Apr. 15, 1960, 651. [[w.cq-weekly-report]], Apr. 8, 1960, iii. CQ, Apr. 15, 1960, 651, reports the hearings held. Names: Harris.'
+    settles:
+    - 'Check: that it took place as announced.'
+- names:
+    id: cal.1960-04-12.press-and-broadcasting-4
+    add:
+    - Harris
+    tags:
+    - name:harris-oren
+- cite:
+    id: cal.1960-04-04.elections-1960-nixon-2
+    item: '[[w.cq-weekly-report]], Apr. 15, 1960, 642'
+    'on': date
