@@ -1,9 +1,9 @@
 """Set up one issue of *CQ Weekly Report* for its readers: the assignments, in the reader's brief's form.
 
-    python3 tools/survey/cq_parts.py 1960-07-01 --readers DIR --ocr DIR --day 2026-12-23 \\
-        --sonnet 2-33 34-65 --haiku 2-17 18-33 34-49 50-65
+    python3 tools/survey/cq_parts.py 1960-07-08 --readers DIR --ocr DIR --day 2026-12-23 \\
+        --sonnet 2-25 26-48
 
---readers: where `./bib readers setup cq-DATE --dir DIR` made the two trees. --ocr: DIR/DATE/text.txt and copy.pdf.
+--readers: where `./bib readers setup cq-DATE --one --dir DIR` made the tree. --ocr: DIR/DATE/text.txt and copy.pdf.
 Each range is the PDF pages of one reader; the parts of a model share its tree, each with a patch and a book-check
 file of its own (-a, -b ...). Written: DIR/assign/cq-DATE-PART-MODEL.md, and the patches' names into the trees'
 inbox/.require-dupes. It prints one line an agent: the assignment's path and its tree.
@@ -39,18 +39,26 @@ How the brief's steps are carried out here:
 - Work page by page: read one, claim, compare, and write its ops into the patch file, with their names and tags, before you read the next. Finish every page: nothing is left "for the merger". Report once, after your last page.
 """
 
+REREAD = """- You are the source's only reader. Before you hand in, compare each article with the lines you wrote from it, and add the substance they leave out (C9). In the same pass mend what a line tells wrongly: the wrong actor or speaker, a plan or a proposal told as done, a qualifier dropped or changed, a date or a figure. (This stands in place of the brief's words on another reader.)
+"""
+
 MERGE = """# Assignment: merge cq-{date}
 
 - Patches, in merge order (in `/home/user/bib/inbox/`): {patches}. The source: `w.cq-weekly-report`, issue of {day}.
-- Readers: as the names say. The Sonnet patches are parts of one reading, the Haiku patches parts of another, of the same pages.
+- Readers: {readers}
 - Others at work: no other merge in this tree; readers work in trees of their own.
 
 How the brief's steps are carried out here:
-- Merge the Sonnet patches first, and settle their flags. Then, before you merge the Haiku patches, pair them with the merged entries by printed page. A Haiku `add` that tells a unit an entry already tells becomes, in the patch, `add-words` for what the merged line lacks (with its `item`), or only a `cite`; its claim is released (`./bib ledger drop`), and any op or link that names its id goes to the entry that stays. An `add` of a unit no entry tells stays an `add`. Do not cut Haiku's adds beforehand on any other ground. A part (`part_of:`) follows only parts of the same whole.
-- Every `cite` carries `on:`. Words and facts the Haiku reader adds, and any fact the two give differently, are looked up on the page image: text `{text}` (each page under "==== PDF p. N | printed p. M ===="), image `pdftoppm -f N -l N -r 96 -png {pdf} {work}/p`. Where the image does not settle it, keep both as a Check.
+{pairing}- Every `cite` carries `on:`. A fact an entry and a patch give differently, or a second reader adds, is looked up on the page image: text `{text}` (each page under "==== PDF p. N | printed p. M ===="), image `pdftoppm -f N -l N -r 96 -png {pdf} {work}/p`. Where the image does not settle it, keep both as a Check.
 - A flagged duplicate is settled one by one, comparing the two entries whole (`./bib show A B C`); none are cleared all at once.
 - After the last merge run `python3 tools/survey/cq_tidy.py`. The readers' leads go to `notes/leads.md`, press lines to `notes/press.md`; the book-check and witnesses files stay for the session.
 - Run one `./bib` command at a time (timeout 600000). A merge that ends without its report has died: read `git status` and `git diff --stat` before you run it again.
+"""
+
+
+PAIRING = """- Merge the Sonnet patches first, and settle their flags. Then, before you merge the Haiku patches, pair them with the merged entries by printed page. A Haiku `add` that tells a unit an entry already tells becomes, in the patch, `add-words` for what the merged line lacks (with its `item`), or only a `cite`; its claim is released (`./bib ledger drop`), and any op or link that names its id goes to the entry that stays. An `add` of a unit no entry tells stays an `add`. Do not cut Haiku's adds beforehand on any other ground. A part (`part_of:`) follows only parts of the same whole.
+"""
+ONE = """- Merge each patch and settle its flags before the next. An `add` of a unit the calendar already tells is combined into that entry, its words and its cite kept.
 """
 
 
@@ -70,8 +78,11 @@ def merge(a, base, issue):
     work = os.path.join(base, "work", "merge-" + a.date)
     os.makedirs(work, exist_ok=True)
     path = os.path.join(base, "assign", f"merge-{a.date}.md")
+    two = any(n.endswith("haiku.yaml") for n in names)
+    readers = ("as the names say. The Sonnet patches are parts of one reading, the Haiku patches parts of another, of the same pages."
+               if two else "one Sonnet reader a patch, each of pages of its own.")
     with open(path, "w", encoding="utf-8") as f:
-        f.write(MERGE.format(date=a.date, day=short_day(a.date), patches=", ".join(f"`{n}`" for n in names),
+        f.write(MERGE.format(readers=readers, pairing=PAIRING if two else ONE, date=a.date, day=short_day(a.date), patches=", ".join(f"`{n}`" for n in names),
                              text=os.path.join(issue, "text.txt"), pdf=os.path.join(issue, "copy.pdf"), work=work))
     print(path)
 
@@ -114,7 +125,8 @@ def main():
                 f.write(TEXT.format(run=run, Model=model.capitalize(), tree=tree, work=work, day=short, short=short, a=lo, b=hi,
                                     printed=f"printed pp. {nums[0]} to {nums[-1]}" if nums else "no printed numbers read",
                                     pdf=os.path.join(issue, "copy.pdf"), text=os.path.join(issue, "text.txt"),
-                                    stamp=a.day, made=f"{m.strftime('%b')}. {m.day}, {m.year}", others=others))
+                                    stamp=a.day, made=f"{m.strftime('%b')}. {m.day}, {m.year}", others=others)
+                        + (REREAD if model == "sonnet" and not a.haiku else ""))
             mark = os.path.join(tree, "inbox", ".require-dupes")
             have = open(mark, encoding="utf-8").read().split() if os.path.exists(mark) else []
             if f"{a.day}-{run}" not in have:         # the patch's file name: dupes.forced_for
