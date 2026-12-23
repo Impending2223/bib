@@ -38,7 +38,7 @@ PRICES = {
     "opus-5": {"input": 5.0, "write_5m": 6.25, "write_1h": 10.0, "cache_read": 0.50, "output": 25.0},
     "sonnet-5": {"input": 2.0, "write_5m": 2.50, "write_1h": 4.0, "cache_read": 0.20, "output": 10.0},
 }
-SHORT = {"opus": "opus-5-5", "sonnet": "sonnet-5-5", "haiku": "haiku-5-5"}
+SHORT = {"opus": "opus-5-6", "sonnet": "sonnet-5-6", "haiku": "haiku-5-5"}
 
 
 def model_key(name):
