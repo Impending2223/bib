@@ -2861,3 +2861,21 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - `cal.1960-01.africa-algeria-morocco-2`: the day of Massu's and Challe's denials; *Le Monde*, Jan. 19-20, 1960.
 - `cal.1960-01-13.africa-algeria-morocco-2`: the Libyan prime minister's name; not in the pages read.
 
+
+## Documents diplomatiques français 1960, tome I, nos. 43-72 (ddf-1960-1b, merged Dec. 23, 2026)
+
+- `cal.1960-02-13.ghana-2`, `cal.1960-02-23.ghana`: the hour of the freeze of French assets and the day it took effect; *Ghanaian Times*, Feb. 13-24, 1960.
+- `cal.1960-02-01.west-germany`: note 121 n.2 dates Bonn telegram 414 "19 février", after the Feb. 2 telegram; the archive's telegram.
+- `cal.1960-01-07.united-nations-2` and the other Hammarskjöld itinerary entries: DDF 124 n.1 and the UN cables differ on the days at Brazzaville, Usumbura and Nairobi.
+- `cal.1960-01.testing`: the day and occasion of Macmillan's words at Accra on the tests.
+- `cal.1960-02-12.austria`: the premier who received Kreisky, not named in the note (Debré assumed).
+- `cal.1960-01-25.testing-2`: the days of the demonstrations in Tunisia, Libya and Ghana around the Tunis conference (DDF no. 53 gives a day, Jan. 31, for Morocco only).
+- `cal.1960-02-11.ghana`: the Accra telegrams 157-160 and 166-167 of Feb. 13, not printed; the only source seen for the threats at the Arena.
+- `cal.1960-02-02.berlin-and-vienna-3`: the West German memorandum of Feb. 2 itself, known here through the Quai's note of Feb. 11; German archives.
+- `cal.1960-02-05.congo-3`: the Belgian interior minister is "Lefèvre" in the text (141, 144), "Lefèbvre (René)" in the volume's index.
+- `director-pleskot`: Pleskot's given name; the volume's index gives none ("diplomate tchécoslovaque").
+- DDF no. 55, printed 144: De Schryver means to stress in due course that a Belgo-Congolese financial aid agreement would be highly desirable; check that `cal.1960-02-05.congo-4` tells it.
+
+### Threads
+
+- Guinea has no thread (C4): entries on Sékou Touré's government are filed under `africa`.
