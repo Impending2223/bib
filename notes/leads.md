@@ -3479,3 +3479,19 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 
 - The day of Gromyko's speech at the Twenty-third Congress: `cal.1966-04.soviet-union`.
 - The day C. K. Yen was elected Vice President: `cal.1966.taiwan`.
+
+## FRUS Apr. 27-30, 1966 (frus-1966-04-4, Sonnet and Haiku readers, merged Dec. 23, 2026)
+
+### Sources not reached
+
+- The unprinted records behind "To check:" on this list's entries, with their rows in the witness registry.
+- FRUS 1964-68, VIII, doc. 87 (the memorandum "Tax on Tourist Travel", date not given by doc. 92), and Humphrey to Fowler, Apr. 19, 1966 (not found by FRUS; perhaps Fowler Papers, Box 46): `cal.1966-04-29.economy`.
+- X, doc. 99 (the August 1965 anti-submarine report): `cal.1966-04-28.defense`.
+- XXIX, pt. 2, doc. 67 (Reischauer to Rusk, three pages not declassified): `cal.1966-04-27.japan`.
+- XXV, doc. 326 n.2 (Rostow's memorandum of Apr. 26 on the Apr. 25 meeting), to settle whether `cal.1966-04-26.south-asia` is `cal.1966-04-25.pakistan-2`.
+
+### Dates and facts not settled
+
+- The day of the Arab defense ministers' meeting in Cairo (before May 13) and whether Nasser gave the May Day speech: `cal.1966-04-29.israel`.
+- The day of the Ottawa consultations (May 16 or 17): `cal.1966-04-27.united-nations-3`, `cal.1966-04-28.united-nations`.
+- The day of 303 Committee reference B (Document 157): `cal.1966-04-30.latin-america-dominican-republic`.

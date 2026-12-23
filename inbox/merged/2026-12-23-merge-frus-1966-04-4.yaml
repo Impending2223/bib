@@ -1,0 +1,14 @@
+patch: merge-frus-1966-04-4
+by: merger of frus-1966-04-4, Dec. 23, 2026
+ops:
+- edit:
+    id: cal.1966-04-27.pakistan-3
+    base: 6b8f43e5
+    set:
+      n: '[FRUS 1964–68, XXV, doc. 328](https://history.state.gov/historicaldocuments/frus1964-68v25/d328). Made public: FRUS 1964–68, XXV (2000). Names: Rusk, Johnson, Shoaib. Check: the place.'
+- tag:
+    id: cal.1966-04-27.pakistan-3
+    remove: [name:ayub-khan-mohammad]
+- perhaps:
+    id: cal.1966-04-26.south-asia
+    add: [cal.1966-04-25.pakistan-2]
