@@ -2899,3 +2899,43 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 ### To identify
 - The second and third conferences on schools in transition: the page dates the second Mar. 1961 and the third Feb. 1961 (p. 358).
 - "M.E.C.", the assistant who signs Gremillion's letter (p. 339); Virginia's attorney general (p. 344); Willner's given name (p. 376).
+## FRUS of Sept. 5-7, 1961 (frus-1961-09-2, both readers, merged Dec. 23, 2026)
+### National
+- Rusk's call to the President after his 2:20 p.m. talk with Bundy, Sept. 5: no record found (FRUS 1961-63, VII, doc. 67 n.1); `cal.1961-09-05.testing-8`.
+- The threads of NSAM 91 and of Rusk's memorandum on *Foreign Relations*: filed under White House; a thread for government records would suit them (`cal.1961-09-06.white-house`, `cal.1961-02-23.white-house-2`).
+- NIE 11-8-61 (day not given; FRUS 1961-63, VII-IX supp., doc. 240): not read; `cal.1961-09-06.defense-soviet-forces-2`.
+### Foreign
+- Chiang's letter of Aug. 26 in its own words (XXII, doc. 59 n.2; the Supplement); `cal.1961-08-26.taiwan`.
+- Macmillan's letters of Aug. 28 and Sept. 5 and his statement of Aug. 26 or 27 (VII, doc. 68).
+- The White House memorandum of Aug. 7, Meyer's letter of Aug. 11 and Holmes's reply of Aug. 27 (XVII, docs. 94, 97, 102), only recalled in `cal.1961-09-07.middle-east-3`.
+- The statement of Sept. 8 on Philippine war damages (1961 Pub. Papers 833) and the U.S. note of Sept. 8 on the air corridors (*Documents on Germany, 1944-1985*, 789-93): not read.
+- *Documents on Disarmament, 1961*, 355-91: the statement of Sept. 5, Khrushchev's interview and statement, the Belgrade communiqué.
+- The instruction Thompson carried out on Sept. 7 (Deptel 660, XIV, doc. 138): `cal.1961-09-07.berlin-and-vienna-3`.
+- The Soviet ambassador at Belgrade, not named (XXIV, doc. 175 n.2); `cal.1961-09-06.laos`.
+- Untold, for the audit: Gavin's warning to Couve that Moscow may charge the French would test for the U.S., Couve's answer, and Couve's assurance that the views would go to de Gaulle (VII-IX supp., doc. 49; `cal.1961-09-05.testing-4`).
+## FRUS of Sept. 8-9, 1961 (frus-1961-09-3, both readers, merged Dec. 23, 2026)
+### National
+- The full SNIE 11-11-61 is read (VII-IX supp., doc. 50, `cal.1961-09-07.testing-3`); the brief's added points are joined there (VII, doc. 69).
+- 26 Fed. Reg. 8425, the G.S.A. tin disposal plan (IX, doc. 343 n.3); `cal.1961-09-06.trade`.
+- The initial report on NSAM 101's item D (IX, doc. 191): not in this reading; `cal.1961-10-06.united-nations`.
+### Foreign
+- *Department of State Bulletin*, Aug. 28, 1961, 356-60 (Dillon at Punta del Este); T.I.A.S. 4908; despatch 338 from Tokyo.
+- Sulzberger, *The Last of the Giants*, 788-805, and Salinger, *With Kennedy*, 191-94, against XIV, doc. 146; `cal.1961-09-10.berlin-and-vienna`, `cal.1961-09.berlin-and-vienna`.
+- Rio: despatch 140 (Aug. 22), telegram 1499 (Apr. 27), telegrams 696 and 702 (Sept. 6), not printed (XII, doc. 214).
+- Laos: London telegrams 956 (Sept. 5) and 1093 (Aug. 31), telegram 283 to Bangkok (Sept. 2), not printed (XXIV, doc. 177).
+- Schlesinger's memorandum of Sept. 7 is told (`cal.1961-09-07.latin-america`); the Aug. 31 Burnstan memorandum and Foley's of Aug. 30 are not printed.
+- Williams's visit to Northern Rhodesia (XXI, doc. 323): its day not given.
+- Names given by surname only: Bond (Rio, XII, doc. 214), Saleh (XXIII, doc. 186), Johnson (XXIV, doc. 177); the German Ambassador in Moscow, unnamed (XIV, doc. 145).
+### Threads
+- `somalia` and `latin-america-brazil` come from another session: the Somali entries wait in `africa`, the Brazilian in `latin-america`.
+## FRUS Sept. 1-4, 1961 (frus-1961-09-1, Sonnet and Haiku readers, merged Dec. 23, 2026)
+### National
+- *Public Papers, 1961*, 530, dates the communications satellite statement July 24 (told so, `cal.1961-07-24.space`).
+- *Documents on Disarmament, 1961*, 351 (VII, doc. 63); `cal.1961-09-03.testing`.
+- Seaborg, *Journal*, II, 129, 131 (VII, docs. 63-64); `cal.1961-09-02.testing-4`, `cal.1961-09-05.testing-16`.
+- Whether the principals met on Sept. 7 on the forces (XIV, doc. 140); `cal.1961-09-04.berlin-and-vienna-4`.
+### Foreign
+- Beam and Wang, Warsaw, Aug. 15: only as Wang recalls it on Sept. 1 (XXII, doc. 57, and docs. 51-53 of the volume, not read here); `cal.1961-09-01.china-3`.
+- Not printed: USUN telegram 580, Aug. 30 (XXI, doc. 177 n.4); Brussels telegram 328 (XX, doc. 102 n.2); Djakarta telegram 370 (XXIII, doc. 185 n.1).
+- The British Guiana action program pouched to London, Sept. 2, not found (XII, doc. 253 n.2); `cal.1961-09-04.latin-america`.
+- Visits planned: Saleh, Sept. 24-27 (`cal.1961-09-02.indonesia-2`); Stahr to Spain in November (`cal.1961-09-01.spain-2`).
