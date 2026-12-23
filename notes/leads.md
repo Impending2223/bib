@@ -3734,3 +3734,11 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - David Halberstam, *New York Times*, May 29, 1963, 5 (cal.1963-05-29.vietnam-saigon-5): TimesMachine.
 - Johnson to Taylor, May 28 (cal.1963-05-28.korea): five pages not declassified; DEF 15 S KOR-US.
 - NSAM 247's answers and the June 16 McNamara-Rusk memorandum (cal.1963-06-16.spain): Lot 72 D 316.
+
+## FRUS 1961-63, May 18-23, 1961 (`notes/frus-reading/1961-05-6.tsv`; frus-1961-05-6, merged Dec. 23, 2026)
+- XII, 243 prints only part of the April 6 Rusk-Home talk, lines of it not declassified (cal.1961-04-06.latin-america-british-guiana); X, 223, the covert assets (items 1-3), and XXII, 326, the text, not declassified.
+- cal.1961-05-19.japan: the subject of Gilpatric's memorandum to Connally; RG 330, OSD Files, FRC 64 A 2382, 471.6-Japan.
+- cal.1961-05-19.laos-5: the substance of the Rusk-Thanat talk; Secretary's Memoranda of Conversation, Lot 65 D 330.
+- cal.1961-05-14.congo: the 21 resolutions; Verhaegen, *Congo 1961*, 74-94.
+- cal.1961-05-13.vietnam-johnson-asia-2: Manila despatch 732, May 29.
+- cal.1961-05-19.laos: whether Rust's quotation (XXIV, 203) is of the same telegram as XXIV, 95.
