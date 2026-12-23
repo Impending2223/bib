@@ -2793,3 +2793,16 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - The "Organisation des États" condemnation of Cuba the chronology dates July 28 (p. 478): which body and resolution.
 - The Abwehr documents, the Delouvrier note of July 27, Debré's letter of Nov. 25 and Boislambert's of Aug. 4: witnesses registered, not read.
 - The dossier behind de Gaulle's note to Tricot on a child named "de Gaulle" (p. 394 n.1): not in the copies read; `cal.1960-09.france-2`.
+
+## FRUS of May 11-14, 1963 (frus-1963-05-4, merged Dec. 23, 2026)
+
+### Sources not reached, units no source read dates, names
+- XIII, doc. 449 n.7: American Foreign Policy: Current Documents, 1963, 371–374 (the Hyannis Port communiqué); no card.
+- XIII, doc. 449 source note: Pearson, *Mike*, III, 100–102, 111–113; Charles Ritchie, *Storm Signals*, 48–49: second accounts of May 10–11; no card for either.
+- XIII, doc. 449: Kennedy's letter to Macmillan on the MLF (doc. 195).
+- IX, doc. 167: Komer to Bundy, May 16 (doc. 168); NSC 2447; doc. 140, doc. 141.
+- XVIII, doc. 244: NSAM 231 and Talbot's Apr. 3 memorandum to Rusk (doc. 199 n.3); doc. 247: SNIE 30-2-63 (doc. 239).
+- XI, doc. 339: docs. 334, 337, 340; the Lot 65 D 438 April 24 paper; May 15 Johnson to Brubeck covering memorandum (a covering paper; its attachment is the April 24 paper).
+- VI, doc. 100: Khrushchev's Apr. 29 message (doc. 98), another reader's; the calendar's `cal.1963-04-29.testing` tells Dobrynin's message.
+- XXII: the record of the May 9 NSC meeting on Korea (Nitze's account only is told).
+- Names not fixed by the documents: Hellyer, Jodoin, Constant, Madhere, Auguste, Baguidy, Fouchet, Boucicaut, Burton (register rows carry the surname alone).
