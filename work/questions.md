@@ -25,7 +25,3 @@ The Mongolian names now take their marks, so the man is written Su̇khbaatar. On
 ## A Sonnet reader's second look at its own entries
 
 The fourth session had four Sonnet readers, once done, set each of their entries beside its page again: 113 of 523 entries were mended (a plan told as an act, a wrong speaker, a dropped qualifier), for $5.13 on top of $25.87 of reading. It is not in the reader's brief. Should every Sonnet reader do it before it hands in, beside the Haiku reader? Default meanwhile: no; the passes already made stand. Applies to: `rules/briefs/reader.md`, every reading; the trial on FRUS May 1963 measures a narrower reread. Asked: 2026-12-22.
-
-## The Members' religion, by name
-
-*CQ Weekly Report*, Jan. 8, 1960, 61-63, lists every Member of Congress by religion. The calendar entry gives the totals. Should the list by name go into the Members' data and show in each Congress's roster? Default meanwhile: no; the totals are told, and the reader's note names the pages. Applies to: the opening pages of each Congress (`notes/guide/congress-opening.md`). Asked: 2026-12-23.
