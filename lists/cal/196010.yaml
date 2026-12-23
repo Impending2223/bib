@@ -631,17 +631,29 @@ entries:
     date: '1960-10-01'
     thread: elections-1960
     also: [congress]
-    c: Hawaii is to hold its Congressional primary; Louisiana is to hold its run-off primary.
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53; [[w.cq-weekly-report]], Sept. 9, 1960, ii. [[w.cq-weekly-report]], Sept. 23, 1960, ii. [[w.cq-weekly-report]], Sept. 23, 1960, 1606 (Hawaii''s primary). Check: that it took place as announced.'
+    c: Hawaii is to hold its Congressional primary;{2} Louisiana is to hold its run-off primary.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53; [[w.cq-weekly-report]], Sept. 9, 1960, ii. [[w.cq-weekly-report]], Sept. 23, 1960, ii. [[w.cq-weekly-report]], Sept. 23, 1960, 1606 (Hawaii''s primary). [[w.cq-weekly-report]], Sept. 30, 1960, ii. Check: that it took place as announced.'
     src:
       c: 02f7c7f3
       rows:
-        - 'w.cq-weekly-report Jan. 8, 1960, 53: all'
-        - 'w.cq-weekly-report Sept. 9, 1960, ii: all'
+        - 'w.cq-weekly-report Jan. 8, 1960, 53: 2, 3'
+        - 'w.cq-weekly-report Sept. 9, 1960, ii: 2, 3'
         - 'w.cq-weekly-report Sept. 23, 1960, ii: date'
         - 'w.cq-weekly-report Sept. 23, 1960, 1606: ?'
+        - 'w.cq-weekly-report Sept. 30, 1960, ii: 2'
     tags: [state:hi, state:la]
     aliases: [cal.1960-10-01.elections-1960-3]
+  - id: cal.1960-10-01.states-and-cities
+    when: Oct. 1
+    date: '1960-10-01'
+    thread: states-and-cities
+    also: [legislatures]
+    c: 'Connecticut ends county government: county functions and powers go to State agencies and most county officials and employees under the State; counties remain areas for courts, state''s attorneys and coroners. The 1959 legislature enacted it, Democrats holding the legislature for the first time in 83 years.'
+    n: '[[w.cq-weekly-report]], Sept. 30, 1960, 1653. Check: that it took effect as told; the issue is dated Sept. 30.'
+    tags: [state:ct]
   - id: cal.1960-10-02.soviet-union-un
     when: Oct. 2
     date: '1960-10-02'
@@ -1098,20 +1110,26 @@ entries:
     date: '1960-10-02'
     thread: labor
     c: CQ lists from Oct. 2 the Railway Patrolmen's Union in Chicago (to Oct. 7) and from Oct. 3 the National Maritime Union in New York (to Oct. 7).{1} The patrolmen (the International Railway Patrolmen's Union, AFL-CIO) meet at the Hamilton Hotel, the maritime union at Manhattan Center.{2}
-    n: '[[w.cq-weekly-report]], Sept. 9, 1960, ii. [[w.cq-weekly-report]], Sept. 23, 1960, ii. Check: whether each took place as listed.'
+    n: '[[w.cq-weekly-report]], Sept. 9, 1960, ii. [[w.cq-weekly-report]], Sept. 23, 1960, ii. [[w.cq-weekly-report]], Sept. 30, 1960, ii. Check: whether each took place as listed.'
     src:
       c: 8fbdefe4
       rows:
         - 'w.cq-weekly-report Sept. 9, 1960, ii: 1'
         - 'w.cq-weekly-report Sept. 23, 1960, ii: 2'
+        - 'w.cq-weekly-report Sept. 30, 1960, ii: 2'
     tags: [ok:fields-place]
   - id: cal.1960-10-02.press-and-broadcasting
     when: Oct. 2–4
     date: '1960-10-02'
     place: philadelphia
     thread: press-and-broadcasting
-    c: The Interstate Circulation Managers Association is to meet at the Benjamin Franklin Hotel, Philadelphia.
-    n: '[[w.cq-weekly-report]], Sept. 23, 1960, ii. Check: that it took place as announced.'
+    c: The Interstate Circulation Managers Association is to meet at the Benjamin Franklin Hotel, Philadelphia.{1}
+    n: '[[w.cq-weekly-report]], Sept. 23, 1960, ii. [[w.cq-weekly-report]], Sept. 30, 1960, ii. Check: that it took place as announced.'
+    src:
+      c: 168e6710
+      rows:
+        - 'w.cq-weekly-report Sept. 23, 1960, ii: 1'
+        - 'w.cq-weekly-report Sept. 30, 1960, ii: 1'
     tags: [ok:fields-place]
   - id: cal.1960-10-03.court
     when: Oct. 3
@@ -2054,6 +2072,13 @@ entries:
     c: 'Communiqué: Paris thinks Eisenhower''s letter to the five heads of state proposing an Eisenhower-Khrushchev meeting takes the best attitude; great problems need serious preparation, and a brusque, improvised meeting could serve no purpose; the way of the tripartite communiqué of May 17 remains open.'
     n: '[[w.gaulle-lettres-notes-et-carnets]], 400. De Gaulle''s manuscript, following Eisenhower''s letter proposing a meeting to the heads of the Six (400 n.1). Names: Eisenhower, Khrushchev. Check: the place.'
     tags: [name:eisenhower-dwight-d, name:khrushchev-nikita-s]
+  - id: cal.1960-10-03.labor
+    when: Oct. 3–7
+    date: '1960-10-03'
+    place: new-york-city
+    thread: labor
+    c: The United Textile Workers of America (AFL-CIO) is to meet in convention at the New Yorker Hotel.
+    n: '[[w.cq-weekly-report]], Sept. 30, 1960, ii. Check: that it met.'
   - id: cal.1960-10-04.elections-1960-kennedy
     when: Oct. 4
     date: '1960-10-04'
@@ -3710,12 +3735,13 @@ entries:
     date: '1960-10-05'
     thread: economy
     c: CQ lists from Oct. 5 the photo-lithographers in Chicago (to Oct. 8) and from Oct. 9 direct mail advertisers in Miami Beach (to Oct. 13).{1} The National Association of Photo-Lithographers holds its 28th annual convention at the Conrad Hilton, the Direct Mail Advertising Association its 43rd at the Americana Hotel.{2}
-    n: '[[w.cq-weekly-report]], Sept. 9, 1960, ii. [[w.cq-weekly-report]], Sept. 23, 1960, ii. Check: whether each took place as listed.'
+    n: '[[w.cq-weekly-report]], Sept. 9, 1960, ii. [[w.cq-weekly-report]], Sept. 23, 1960, ii. [[w.cq-weekly-report]], Sept. 30, 1960, ii. Check: whether each took place as listed.'
     src:
       c: cc3f626d
       rows:
         - 'w.cq-weekly-report Sept. 9, 1960, ii: 1'
         - 'w.cq-weekly-report Sept. 23, 1960, ii: 2'
+        - 'w.cq-weekly-report Sept. 30, 1960, ii: 2'
     tags: [ok:fields-place]
   - id: cal.1960-10-06.elections-1960
     when: Oct. 6
@@ -4747,7 +4773,7 @@ entries:
     place: washington
     thread: elections-1960-debates
     c: 'Second debate, Washington, at NBC;{1} Frank McGee moderating; questions on any subject.{2} Quemoy and Matsu: Kennedy would draw the line at Formosa and not risk war for islands "not strategically defensible";{3} Nixon "completely" disagrees.{4} Kennedy calls Quemoy and Matsu militarily worthless and, lying in a mainland harbor, indefensible; Nixon answers that the principle is at stake, the islands in the area of freedom, and giving them up would start a chain reaction, "the same kind of woolly thinking that led to disaster for America in Korea"; he hopes Kennedy will change his mind. The audience falls from 80 million to 60 million; Nixon and the press judge he has wiped out Kennedy''s first-debate advantage.{5}'
-    n: '[Presidential Debate in Washington, DC](https://www.presidency.ucsb.edu/documents/presidential-debate-washington-dc) (Oct. 7, 1960). [[w.kallina-kennedy-v-nixon]], 126–27 (Quemoy and Matsu); [[w.nixon-rn]], 219–20 (the debate in Washington; Quemoy and Matsu); [[w.sorensen-kennedy]], 204 (Quemoy and Matsu); [[w.white-making-of-the-president]], 290, 292, 294–95, 299 (the second, third and fourth debates; Schwerin''s and Gallup''s scores, 293–94); [[w.stein-fiscal-revolution-in-america]], 377–78 (the debate, Oct. 7: Nixon for tax reform and, "if necessary," tax cuts in a recession; Kennedy, aid to education or a tax program); [[w.wofford-of-kennedys-and-kings]], 63 (the second debate, Oct. 7; Kennedy: by "one stroke of the pen" Eisenhower should sign the proposed executive order against discrimination in housing; not the place, the moderator or Quemoy and Matsu); [[w.gifford-center-cannot-hold]], 190 (Quemoy and Matsu in the second debate; Nixon attacks Kennedy''s argument that they are "not strategically defensible"; not the quotations); [[w.chang-friends-and-enemies]], 217 (in the televised debates Kennedy questions the value of the small islands to Taiwan''s defense, Nixon defends the Eisenhower record of 1958; neither presses it); [[w.ambrose-nixon-1987]], 578–79. [[w.nixon-six-crises]], 343–46 (the NBC studios, Washington; Kennedy''s words on Quemoy and Matsu; Nixon''s answer). Check: Gifford, 190, calls the second debate the one devoted to foreign policy; the entry has questions on any subject (the fourth debate, Oct. 21, foreign policy only). The hour: NBC radio, Oct. 6: the debate "Tomorrow night," carried "from 7:30 to 8:30 p.m., New York time" ([[w.freedom-of-communications-part]], 145–46); McGee: the candidates "devote the full hour" (146). See [[cal.1960-09-26.elections-1960]]. Names: Kennedy, Nixon, Frank McGee.'
+    n: '[Presidential Debate in Washington, DC](https://www.presidency.ucsb.edu/documents/presidential-debate-washington-dc) (Oct. 7, 1960). [[w.kallina-kennedy-v-nixon]], 126–27 (Quemoy and Matsu); [[w.nixon-rn]], 219–20 (the debate in Washington; Quemoy and Matsu); [[w.sorensen-kennedy]], 204 (Quemoy and Matsu); [[w.white-making-of-the-president]], 290, 292, 294–95, 299 (the second, third and fourth debates; Schwerin''s and Gallup''s scores, 293–94); [[w.stein-fiscal-revolution-in-america]], 377–78 (the debate, Oct. 7: Nixon for tax reform and, "if necessary," tax cuts in a recession; Kennedy, aid to education or a tax program); [[w.wofford-of-kennedys-and-kings]], 63 (the second debate, Oct. 7; Kennedy: by "one stroke of the pen" Eisenhower should sign the proposed executive order against discrimination in housing; not the place, the moderator or Quemoy and Matsu); [[w.gifford-center-cannot-hold]], 190 (Quemoy and Matsu in the second debate; Nixon attacks Kennedy''s argument that they are "not strategically defensible"; not the quotations); [[w.chang-friends-and-enemies]], 217 (in the televised debates Kennedy questions the value of the small islands to Taiwan''s defense, Nixon defends the Eisenhower record of 1958; neither presses it); [[w.ambrose-nixon-1987]], 578–79; [[w.cq-weekly-report]], Sept. 30, 1960, ii. [[w.nixon-six-crises]], 343–46 (the NBC studios, Washington; Kennedy''s words on Quemoy and Matsu; Nixon''s answer). Check: Gifford, 190, calls the second debate the one devoted to foreign policy; the entry has questions on any subject (the fourth debate, Oct. 21, foreign policy only). The hour: NBC radio, Oct. 6: the debate "Tomorrow night," carried "from 7:30 to 8:30 p.m., New York time" ([[w.freedom-of-communications-part]], 145–46); McGee: the candidates "devote the full hour" (146). See [[cal.1960-09-26.elections-1960]]. Names: Kennedy, Nixon, Frank McGee.'
     src:
       c: 254691af
       rows:
@@ -4764,6 +4790,7 @@ entries:
         - 'w.gifford-center-cannot-hold 190: ?'
         - 'w.chang-friends-and-enemies 217: ?'
         - 'w.ambrose-nixon-1987 578–79: 5'
+        - 'w.cq-weekly-report Sept. 30, 1960, ii: date'
     tags: [name:kennedy-john-f, name:nixon-richard-m, name:mcgee-frank, a:place:washington, a:place:quemoy, a:polity:roc]
     time_range:
       - 1960-10-07T23:30Z
@@ -6896,6 +6923,13 @@ entries:
     n: '[[w.rust-before-the-quagmire]], 215 and nn.42–43 (the talk, from Brown''s report). Made public: FRUS 1958–60, XVI (1992). To check: Brown to State, Oct. 9, 1960 (FRUS 1958–60, XVI, microfiche supplement) (cited by [[w.rust-before-the-quagmire]], 215 nn.42–43). Names: Brown, Kong Le, Phoumi Nosavan, Souvanna Phouma. Check: the paratroopers'' transport (see [[cal.1960-10-15.laos-6]]).'
     tags: [name:brown-winthrop-g, name:souvanna-phouma, name:kong-le, name:phoumi-nosavan]
     aliases: [cal.1960-10-09.laos-4]
+  - id: cal.1960-10-09.oil
+    when: Oct. 9–12
+    date: '1960-10-09'
+    place: new-york-city
+    thread: oil
+    c: The American Petroleum Credit Association is to hold its 36th annual conference at the Park-Sheraton Hotel.
+    n: '[[w.cq-weekly-report]], Sept. 30, 1960, ii. Check: that it met.'
   - id: cal.1960-10-10.elections-1960
     when: Oct. 10–13
     date: '1960-10-10'
@@ -7552,6 +7586,20 @@ entries:
     c: Harry Truman, campaigning actively against Nixon, says southerners who vote Republican can "go to hell." Nixon had promised, after the first debate, a "give 'em hell" campaign from then on, the phrase lifted from Truman's of 1948.
     n: '[[w.ambrose-nixon-1987]], 582. Names: Truman, Nixon. Check: the day; Ambrose has earlier in the week of the third debate.'
     tags: [name:truman-harry-s, name:nixon-richard-m]
+  - id: cal.1960-10-10.oil
+    when: Oct. 10–12
+    date: '1960-10-10'
+    place: atlantic-city
+    thread: oil
+    c: The American Gas Association is to hold its annual convention.
+    n: '[[w.cq-weekly-report]], Sept. 30, 1960, ii. Check: that it met.'
+  - id: cal.1960-10-10.labor
+    when: Oct. 10–14
+    date: '1960-10-10'
+    place: new-york-city
+    thread: labor
+    c: The Industrial Union of Marine and Shipbuilding Workers of America (AFL-CIO) is to meet in convention at the Edison Hotel.
+    n: '[[w.cq-weekly-report]], Sept. 30, 1960, ii. Check: that it met.'
   - id: cal.1960-10-11.conservative-movement
     when: Oct. 11
     date: '1960-10-11'
@@ -8370,8 +8418,13 @@ entries:
     also: [antisubversion]
     follows:
       - cal.1960-09-09.antisubversion
-    c: Linus Pauling is to be heard by the Senate Internal Security Subcommittee on naming those who joined the 1957 petition to ban nuclear tests.
-    n: '[[w.cq-weekly-report]], Sept. 23, 1960, ii. The order: after [[cal.1960-09-09.antisubversion]], a page ([[w.cq-weekly-report]], Sept. 23, 1960, 1614, the hearing put off to Oct. 11). Names: Pauling. Check: that it took place as announced.'
+    c: Linus Pauling is to be heard by the Senate Internal Security Subcommittee on naming those who joined the 1957 petition to ban nuclear tests.{1}
+    n: '[[w.cq-weekly-report]], Sept. 23, 1960, ii. [[w.cq-weekly-report]], Sept. 30, 1960, ii. The order: after [[cal.1960-09-09.antisubversion]], a page ([[w.cq-weekly-report]], Sept. 23, 1960, 1614, the hearing put off to Oct. 11). Names: Pauling. Check: that it took place as announced.'
+    src:
+      c: fb6323ec
+      rows:
+        - 'w.cq-weekly-report Sept. 23, 1960, ii: 1'
+        - 'w.cq-weekly-report Sept. 30, 1960, ii: 1'
     tags: [name:linus-pauling, ok:fields-place]
   - id: cal.1960-10-12.soviet-union
     when: Oct. 12–13
@@ -9003,9 +9056,14 @@ entries:
     date: '1960-10-12'
     place: washington
     thread: europe-and-the-alliance
-    c: King Frederik IX of Denmark calls on Eisenhower, first alone, then, for about twenty-five minutes, with Krag, the Foreign Minister, Ambassador Knuth-Winterfeldt, Dillon and Ambassador Peterson. The press photographs the two.
-    n: '[FRUS 1958–60, VII, pt. 2, doc. 302](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d302) (memorandum of conversation, Oct. 12, by Peterson; Confidential). Made public: FRUS 1958–60, VII, pt. 2 (1993). See [[cal.1960-01-29.europe-and-the-alliance]]. Names: Frederik IX, Eisenhower, Krag, Knuth-Winterfeldt, Dillon, Peterson.'
-    tags: [name:frederik-ix, name:eisenhower-dwight-d, name:krag-jens-otto, name:dillon-c-douglas, name:knuth-winterfeldt, name:peterson-val, a:polity:dk]
+    c: King Frederik IX of Denmark calls on Eisenhower, first alone, then, for about twenty-five minutes, with Krag, the Foreign Minister, Ambassador Knuth-Winterfeldt, Dillon and Ambassador Peterson. The press photographs the two.{1} King Frederik and Queen Ingrid are to visit the United States Oct. 4–17.{2}
+    n: '[FRUS 1958–60, VII, pt. 2, doc. 302](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d302) (memorandum of conversation, Oct. 12, by Peterson; Confidential). [[w.cq-weekly-report]], Sept. 30, 1960, ii. Made public: FRUS 1958–60, VII, pt. 2 (1993). See [[cal.1960-01-29.europe-and-the-alliance]]. Names: Frederik IX, Eisenhower, Krag, Knuth-Winterfeldt, Dillon, Peterson, Ingrid.'
+    src:
+      c: 66d4fb0e
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v07p2/d302: 1'
+        - 'w.cq-weekly-report Sept. 30, 1960, ii: 2, date'
+    tags: [name:frederik-ix, name:eisenhower-dwight-d, name:krag-jens-otto, name:dillon-c-douglas, name:knuth-winterfeldt, name:peterson-val, a:polity:dk, name:queen-ingrid]
   - id: cal.1960-10-12.trade-2
     when: By Oct. 12
     date: '1960-10-12'
@@ -9367,7 +9425,7 @@ entries:
     follows:
       - cal.1960-10-13.elections-1960-kennedy-2
     c: 'Third debate: Kennedy in New York, Nixon in Los Angeles, on one screen;{1} Bill Shadel of ABC moderating.{2} Quemoy and Matsu again;{3} Nixon resents Kennedy''s "trigger-happy."{4} Commentators generally judge it about even, perhaps a slight edge to Nixon for the tougher stand on Quemoy and Matsu; the pollsters report the race too close to call.{5}'
-    n: '[Presidential Debate Broadcast from New York and Los Angeles](https://www.presidency.ucsb.edu/documents/presidential-debate-broadcast-from-new-york-and-los-angeles) (Oct. 13, 1960); [Statement by Senator John F. Kennedy on Quemoy-Matsu](https://www.presidency.ucsb.edu/documents/statement-senator-john-f-kennedy-quemoy-matsu); [Statement by the Vice President on Quemoy and Matsu, Springfield, IL](https://www.presidency.ucsb.edu/documents/statement-the-vice-president-the-united-states-quemoy-and-matsu-springfield-il) (Oct. 15, 1960). [[w.kallina-kennedy-v-nixon]], 126–27 (Quemoy and Matsu the chief subject); [[w.nixon-rn]], 220 (Nixon in Los Angeles, Kennedy in New York; Quemoy and Matsu); [[w.sorensen-kennedy]], 202, 204–05 (the third debate; Quemoy and Matsu); [[w.white-making-of-the-president]], 290, 292, 294–95, 299 (the second, third and fourth debates; Schwerin''s and Gallup''s scores, 293–94); [[w.gifford-center-cannot-hold]], 190 (the third debate: Kennedy begins to hedge on Quemoy and Matsu, Nixon presses his position for their defense; not "trigger-happy"); [[w.chang-friends-and-enemies]], 217 (the debates, Kennedy on the islands'' value; no debate named); [[w.ambrose-nixon-1987]], 581–83; [[w.buchanan-greatest-comeback]], 8; [[w.cq-weekly-report]], Sept. 23, 1960, ii. [[w.nixon-six-crises]], 346–48 (the same). The hour: NBC radio, Oct. 6: the third meeting "next Thursday evening," carried "from 7:30 to 8:30 p.m., New York time" ([[w.freedom-of-communications-part]], 145–46). See [[cal.1960-09-26.elections-1960]]. Names: Kennedy, Nixon, Shadel.'
+    n: '[Presidential Debate Broadcast from New York and Los Angeles](https://www.presidency.ucsb.edu/documents/presidential-debate-broadcast-from-new-york-and-los-angeles) (Oct. 13, 1960); [Statement by Senator John F. Kennedy on Quemoy-Matsu](https://www.presidency.ucsb.edu/documents/statement-senator-john-f-kennedy-quemoy-matsu); [Statement by the Vice President on Quemoy and Matsu, Springfield, IL](https://www.presidency.ucsb.edu/documents/statement-the-vice-president-the-united-states-quemoy-and-matsu-springfield-il) (Oct. 15, 1960). [[w.kallina-kennedy-v-nixon]], 126–27 (Quemoy and Matsu the chief subject); [[w.nixon-rn]], 220 (Nixon in Los Angeles, Kennedy in New York; Quemoy and Matsu); [[w.sorensen-kennedy]], 202, 204–05 (the third debate; Quemoy and Matsu); [[w.white-making-of-the-president]], 290, 292, 294–95, 299 (the second, third and fourth debates; Schwerin''s and Gallup''s scores, 293–94); [[w.gifford-center-cannot-hold]], 190 (the third debate: Kennedy begins to hedge on Quemoy and Matsu, Nixon presses his position for their defense; not "trigger-happy"); [[w.chang-friends-and-enemies]], 217 (the debates, Kennedy on the islands'' value; no debate named); [[w.ambrose-nixon-1987]], 581–83; [[w.buchanan-greatest-comeback]], 8; [[w.cq-weekly-report]], Sept. 23, 1960, ii. [[w.nixon-six-crises]], 346–48 (the same); [[w.cq-weekly-report]], Sept. 30, 1960, ii. The hour: NBC radio, Oct. 6: the third meeting "next Thursday evening," carried "from 7:30 to 8:30 p.m., New York time" ([[w.freedom-of-communications-part]], 145–46). See [[cal.1960-09-26.elections-1960]]. Names: Kennedy, Nixon, Shadel.'
     src:
       c: 497e8e22
       rows:
@@ -9385,6 +9443,7 @@ entries:
         - 'w.ambrose-nixon-1987 581–83: 5'
         - 'w.buchanan-greatest-comeback 8: 3'
         - 'w.cq-weekly-report Sept. 23, 1960, ii: date'
+        - 'w.cq-weekly-report Sept. 30, 1960, ii: date'
     tags: [name:kennedy-john-f, name:nixon-richard-m, name:shadel-bill, a:place:new-york-city, a:place:los-angeles, a:place:quemoy]
     time_range:
       - 1960-10-13T23:30Z
@@ -10380,9 +10439,21 @@ entries:
     date: '1960-10-13'
     place: chicago
     thread: press-and-broadcasting
-    c: The Advertising Media Credit Executives Association is to meet at the Sheraton Towers, Chicago.
-    n: '[[w.cq-weekly-report]], Sept. 23, 1960, ii. Check: that it took place as announced.'
+    c: The Advertising Media Credit Executives Association is to meet at the Sheraton Towers, Chicago.{1}
+    n: '[[w.cq-weekly-report]], Sept. 23, 1960, ii. [[w.cq-weekly-report]], Sept. 30, 1960, ii. Check: that it took place as announced.'
+    src:
+      c: 163399fe
+      rows:
+        - 'w.cq-weekly-report Sept. 23, 1960, ii: 1'
+        - 'w.cq-weekly-report Sept. 30, 1960, ii: 1'
     tags: [ok:fields-place]
+  - id: cal.1960-10-13.labor
+    when: Oct. 13–15
+    date: '1960-10-13'
+    place: washington
+    thread: labor
+    c: The Utility Workers Union of America (AFL-CIO) is to meet in convention at the Sheraton Park Hotel.
+    n: '[[w.cq-weekly-report]], Sept. 30, 1960, ii. Check: that it met.'
   - id: cal.1960-10-14.peace-corps
     when: Oct. 14
     date: '1960-10-14'
@@ -10459,7 +10530,7 @@ entries:
     place: los-angeles
     thread: elections-1960-nixon
     c: 'Los Angeles, the World Newspaper Forum.{1} Nixon''s first major speech of the campaign on foreign policy: "the total mobilization of all of our national resources and those of the free world" for a just peace; the Atlantic Community "moving toward confederation"; as President he would call together the leaders of each region, Asia, Africa, the hemisphere, on common programs.{2}'
-    n: 'Partial Transcript of Speech of the Vice President, World Newspaper Forum, Beverly-Hilton Hotel, Los Angeles, CA, [APP](https://www.presidency.ucsb.edu/documents/partial-transcript-speech-the-vice-president-world-newspaper-forum-beverly-hilton-hotel) (Oct. 14, 1960). [[w.nixon-six-crises]], 346; [[w.cq-weekly-report]], Sept. 23, 1960, ii (the Forum, Oct. 13–14). Names: Nixon.'
+    n: 'Partial Transcript of Speech of the Vice President, World Newspaper Forum, Beverly-Hilton Hotel, Los Angeles, CA, [APP](https://www.presidency.ucsb.edu/documents/partial-transcript-speech-the-vice-president-world-newspaper-forum-beverly-hilton-hotel) (Oct. 14, 1960). [[w.nixon-six-crises]], 346; [[w.cq-weekly-report]], Sept. 23, 1960, ii (the Forum, Oct. 13–14). [[w.cq-weekly-report]], Sept. 30, 1960, ii. Names: Nixon.'
     src:
       c: cf376aa4
       rows:
@@ -10467,6 +10538,7 @@ entries:
         - 'w.nixon-six-crises 346: 1, 2'
         - 'via w.nixon-six-crises 346 n.text: 2'
         - 'w.cq-weekly-report Sept. 23, 1960, ii: ?'
+        - 'w.cq-weekly-report Sept. 30, 1960, ii: date'
     tags: [name:nixon-richard-m, a:place:los-angeles]
   - id: cal.1960-10-14.cuba-2
     when: Oct. 14
@@ -11749,13 +11821,17 @@ entries:
     when: Oct. 15
     date: '1960-10-15'
     thread: economy
-    c: CQ lists from Oct. 15 the automobile dealers' show in Detroit (to Oct. 23) and from Oct. 19 the pickle packers in Chicago (to Oct. 21).{1} The show, the dealers' 43rd, is at Cobo Hall; the National Pickle Packers Association holds its annual meeting at the Edgewater Beach Hotel.{2}
-    n: '[[w.cq-weekly-report]], Sept. 9, 1960, ii. [[w.cq-weekly-report]], Sept. 23, 1960, ii. Check: whether each took place as listed.'
+    c: CQ lists from Oct. 15 the automobile dealers' show in Detroit (to Oct. 23) and from Oct. 19 the pickle packers in Chicago (to Oct. 21).{1} The show, the dealers' 43rd, is at Cobo Hall;{3} the National Pickle Packers Association holds its annual meeting at the Edgewater Beach Hotel.{4}
+    cut_from:
+      '3': '2'
+      '4': '2'
+    n: '[[w.cq-weekly-report]], Sept. 9, 1960, ii. [[w.cq-weekly-report]], Sept. 23, 1960, ii. [[w.cq-weekly-report]], Sept. 30, 1960, ii. Check: whether each took place as listed.'
     src:
       c: 7621bcf0
       rows:
         - 'w.cq-weekly-report Sept. 9, 1960, ii: 1'
-        - 'w.cq-weekly-report Sept. 23, 1960, ii: 2'
+        - 'w.cq-weekly-report Sept. 23, 1960, ii: 3, 4'
+        - 'w.cq-weekly-report Sept. 30, 1960, ii: 3, 4'
     tags: [ok:fields-place]
   - id: cal.1960-10-16.elections-1960
     when: Oct. 16
@@ -12931,6 +13007,21 @@ entries:
         - 'w.cq-weekly-report Sept. 9, 1960, ii: 1'
         - 'w.cq-weekly-report Sept. 23, 1960, ii: 2'
     tags: [name:nixon-richard-m, name:kennedy-john-f, state:fl, state:fl]
+  - id: cal.1960-10-17.transportation-auto-safety
+    when: Oct. 17–21
+    date: '1960-10-17'
+    place: chicago
+    thread: transportation-auto-safety
+    also: [health]
+    c: The National Safety Council is to hold its annual meeting.
+    n: '[[w.cq-weekly-report]], Sept. 30, 1960, ii. Check: that it met.'
+  - id: cal.1960-10-17.labor
+    when: Oct. 17–22
+    date: '1960-10-17'
+    place: dallas
+    thread: labor
+    c: The United Cement, Lime and Gypsum Workers International Union (AFL-CIO) is to meet in convention at the Adolphus Hotel.
+    n: '[[w.cq-weekly-report]], Sept. 30, 1960, ii. Check: that it met.'
   - id: cal.1960-10-18.court
     when: Oct. 18–19
     date: '1960-10-18'
@@ -12999,7 +13090,7 @@ entries:
     thread: cuba
     also: [elections-1960]
     c: 'Miami, the American Legion''s convention.{1} Nixon on Cuba: a "quarantine" of the Castro regime, economic, political and diplomatic, with the other American republics if possible;{2} the government "will very promptly take the strongest possible economic measures."{3} By his account, Dillon his ally at State.{4} Castro''s government is "an intolerable cancer."{5}'
-    n: 'Speech by the Vice President at the American Legion Convention, Miami, FL, [APP](https://www.presidency.ucsb.edu/documents/speech-the-vice-president-the-american-legion-convention-miami-fl) (Oct. 18, 1960). [[w.nixon-six-crises]], 351–53; [[w.ambrose-nixon-1987]], 591. Names: Nixon, Castro, Dillon.'
+    n: 'Speech by the Vice President at the American Legion Convention, Miami, FL, [APP](https://www.presidency.ucsb.edu/documents/speech-the-vice-president-the-american-legion-convention-miami-fl) (Oct. 18, 1960). [[w.nixon-six-crises]], 351–53; [[w.ambrose-nixon-1987]], 591. Check: CQ, Sept. 30, 1960, ii, has the convention Oct. 17–20, Nixon and Kennedy to speak Oct. 19–20. Names: Nixon, Castro, Dillon.'
     src:
       c: d104098d
       rows:
@@ -15489,8 +15580,13 @@ entries:
     date: '1960-10-19'
     place: huntsville
     thread: conservation
-    c: The American Public Power Association is to hold its annual accounting and finance workshop at the Hotel Russel Erskine, Huntsville, Ala.
-    n: '[[w.cq-weekly-report]], Sept. 23, 1960, ii. Check: that it took place as announced.'
+    c: The American Public Power Association is to hold its annual accounting and finance workshop at the Hotel Russel Erskine, Huntsville, Ala.{1}
+    n: '[[w.cq-weekly-report]], Sept. 23, 1960, ii. [[w.cq-weekly-report]], Sept. 30, 1960, ii. Check: that it took place as announced.'
+    src:
+      c: dc498e22
+      rows:
+        - 'w.cq-weekly-report Sept. 23, 1960, ii: 1'
+        - 'w.cq-weekly-report Sept. 30, 1960, ii: 1'
     tags: [ok:fields-place]
   - id: cal.1960-10-20.cuba
     when: Oct. 20
@@ -16516,7 +16612,7 @@ entries:
     thread: elections-1960-debates
     also: [cuba]
     c: 'Fourth debate, New York, ABC;{1} Quincy Howe moderating;{2} foreign policy only.{3} Nixon calls Kennedy''s proposals on Castro "probably the most dangerously irresponsible recommendations that he''s made during the course of this campaign."{4} Kennedy says the United States may be the strongest today but was far stronger relative to the Communists five years ago; the Russians have made a breakthrough in missiles and will outnumber it by 1961 to 1963.{5} Nixon warns that if they were followed "we would lose all of our friends in Latin America," be condemned in the United Nations, and invite Khrushchev into Latin America in "a civil war and possibly even worse."{6} Nixon opens: "America must move forward in every area," strongest militarily and economically not enough, the goal to extend freedom to all the world. Against invading Cuba he cites the Organization of American States treaty signed at Bogota in 1948 and the U.N. Charter: support for an invasion would lose all America''s friends in Latin America, bring condemnation in the U.N., fail of its object and be "an open invitation for Mr. Khrushchev to come in."{7}'
-    n: '[Presidential Debate in New York](https://www.presidency.ucsb.edu/documents/presidential-debate-new-york) (Oct. 21, 1960). [[w.kallina-kennedy-v-nixon]], 130 (Nixon''s answer on Cuba); [[w.nixon-rn]], 220–21 (the foreign policy debate; Nixon against Kennedy''s proposals on Cuba); [[w.sorensen-kennedy]], 205–06 (Cuba); [[w.white-making-of-the-president]], 290, 292, 294–95, 299 (the second, third and fourth debates; Schwerin''s and Gallup''s scores, 293–94); [[w.wofford-of-kennedys-and-kings]], 64 (Oct. 21, the fourth television debate, Nixon chastises Kennedy for suggesting an illegal intervention in Cuba; not the words, the place or the network); [[w.gifford-center-cannot-hold]], 190 (Nixon calls Kennedy''s hard-line proposal on Cuba "dangerously irresponsible"; not the debate, the day or the moderator); [[w.pfeiffer-official-history-of-the]], III, 270–72, and 271 n.26 (Nixon''s opposing Kennedy on Cuba in the debate, by his account; not the place, the network, the moderator or the words); [[w.jackson-allen-welsh-dulles-vol-5]], 123; [[w.witcover-resurrection-of-richard-nixon]], 45–46; [[w.ambrose-nixon-1987]], 589, 592; [[w.cq-weekly-report]], Sept. 23, 1960, ii. [[w.nixon-six-crises]], 351, 353, 355 (Oct. 21, New York; foreign policy the only subject; Nixon''s words on Cuba). The hour: NBC radio, Oct. 20: the fourth debate "Tomorrow night," broadcast "beginning at 10 p.m., eastern time" ([[w.freedom-of-communications-part]], 259). To check: Kraus, ed., *The Great Debates*, 413, 417 (cited by [[w.ambrose-nixon-1987]], 589 n.15, 592 n.24). See [[cal.1960-09-26.elections-1960]]; Kennedy''s statement, [[cal.1960-10-20.cuba]]. Names: Kennedy, Nixon, Castro, Howe, Khrushchev.'
+    n: '[Presidential Debate in New York](https://www.presidency.ucsb.edu/documents/presidential-debate-new-york) (Oct. 21, 1960). [[w.kallina-kennedy-v-nixon]], 130 (Nixon''s answer on Cuba); [[w.nixon-rn]], 220–21 (the foreign policy debate; Nixon against Kennedy''s proposals on Cuba); [[w.sorensen-kennedy]], 205–06 (Cuba); [[w.white-making-of-the-president]], 290, 292, 294–95, 299 (the second, third and fourth debates; Schwerin''s and Gallup''s scores, 293–94); [[w.wofford-of-kennedys-and-kings]], 64 (Oct. 21, the fourth television debate, Nixon chastises Kennedy for suggesting an illegal intervention in Cuba; not the words, the place or the network); [[w.gifford-center-cannot-hold]], 190 (Nixon calls Kennedy''s hard-line proposal on Cuba "dangerously irresponsible"; not the debate, the day or the moderator); [[w.pfeiffer-official-history-of-the]], III, 270–72, and 271 n.26 (Nixon''s opposing Kennedy on Cuba in the debate, by his account; not the place, the network, the moderator or the words); [[w.jackson-allen-welsh-dulles-vol-5]], 123; [[w.witcover-resurrection-of-richard-nixon]], 45–46; [[w.ambrose-nixon-1987]], 589, 592; [[w.cq-weekly-report]], Sept. 23, 1960, ii. [[w.nixon-six-crises]], 351, 353, 355 (Oct. 21, New York; foreign policy the only subject; Nixon''s words on Cuba); [[w.cq-weekly-report]], Sept. 30, 1960, ii. The hour: NBC radio, Oct. 20: the fourth debate "Tomorrow night," broadcast "beginning at 10 p.m., eastern time" ([[w.freedom-of-communications-part]], 259). To check: Kraus, ed., *The Great Debates*, 413, 417 (cited by [[w.ambrose-nixon-1987]], 589 n.15, 592 n.24). See [[cal.1960-09-26.elections-1960]]; Kennedy''s statement, [[cal.1960-10-20.cuba]]. Names: Kennedy, Nixon, Castro, Howe, Khrushchev.'
     src:
       c: 326188f0
       rows:
@@ -16535,6 +16631,7 @@ entries:
         - 'w.witcover-resurrection-of-richard-nixon 45–46: 4, 6'
         - 'w.ambrose-nixon-1987 589, 592: 7'
         - 'w.cq-weekly-report Sept. 23, 1960, ii: date'
+        - 'w.cq-weekly-report Sept. 30, 1960, ii: date'
     gloss:
       title: Commentary
       text:
@@ -17293,6 +17390,14 @@ entries:
     also: [trade]
     c: The invitation to the 1964–65 New York World's Fair is handed over at the Ministry of Economics.
     n: '[[w.akten-zur-auswartigen-politik]], no. 3, 24 n.46. Check: the handler and the substance.'
+  - id: cal.1960-10-21.railroads
+    when: Oct. 21–22
+    date: '1960-10-21'
+    place: chicago
+    thread: railroads
+    also: [labor]
+    c: The American Railway Supervisors Association (AFL-CIO) is to meet in convention at the LaSalle Hotel.
+    n: '[[w.cq-weekly-report]], Sept. 30, 1960, ii. Check: that it met.'
   - id: cal.1960-10-22.elections-1960
     when: Oct. 22
     date: '1960-10-22'
@@ -18100,15 +18205,18 @@ entries:
   - id: cal.1960-10-22.economy
     when: Oct. 22
     date: '1960-10-22'
+    place: new-york-city
     thread: economy
     c: CQ lists from Oct. 22 a marketing conference in New Orleans, from Oct. 24 the grocery manufacturers in New York and from Oct. 26 the motor bus owners at Boca Raton.{1} The National Executive Marketing Conference is at the Roosevelt and Monteleone hotels to Oct. 23, the Grocery Manufacturers of America at the Waldorf-Astoria to Oct. 26, the National Association of Motor Bus Owners at the Boca Raton Hotel to Oct. 28.{2}
-    n: '[[w.cq-weekly-report]], Sept. 9, 1960, ii. [[w.cq-weekly-report]], Sept. 23, 1960, ii. Check: whether each took place as listed.'
+    n: '[[w.cq-weekly-report]], Sept. 9, 1960, ii. [[w.cq-weekly-report]], Sept. 23, 1960, ii. [[w.cq-weekly-report]], Sept. 30, 1960, ii. Check: whether each took place as listed.'
     src:
       c: 521bae93
       rows:
         - 'w.cq-weekly-report Sept. 9, 1960, ii: 1'
         - 'w.cq-weekly-report Sept. 23, 1960, ii: 2'
+        - 'w.cq-weekly-report Sept. 30, 1960, ii: 2'
     tags: [ok:fields-place]
+    aliases: [cal.1960-10-24.consumers, cal.1960-10-26.transportation]
   - id: cal.1960-10-23.republican-party
     when: Oct. 23
     date: '1960-10-23'
@@ -18527,6 +18635,21 @@ entries:
     c: Nixon dares Kennedy to a fifth debate limited to "What should the U.S. government do about Cuba?" Defending the embargo, he says "We quarantined Mr. Arbenz," and "The result was that the Guatemalan people themselves eventually rose up and they threw him out."
     n: '[[w.ambrose-nixon-1987]], 595. Names: Nixon, Kennedy, Arbenz.'
     tags: [name:nixon-richard-m, name:kennedy-john-f, name:arbenz-guzman-jacobo]
+  - id: cal.1960-10-23.oil
+    when: Oct. 23–25
+    date: '1960-10-23'
+    place: dallas
+    thread: oil
+    c: The Independent Petroleum Association of America is to hold its annual meeting at the Statler Hilton Hotel.
+    n: '[[w.cq-weekly-report]], Sept. 30, 1960, ii. Check: that it met.'
+  - id: cal.1960-10-23.state-and-city-finance
+    when: Oct. 23–26
+    date: '1960-10-23'
+    place: chicago
+    thread: state-and-city-finance
+    also: [oil]
+    c: The North American Gasoline Tax Conference is to meet at the LaSalle Hotel.
+    n: '[[w.cq-weekly-report]], Sept. 30, 1960, ii. Check: that it met.'
   - id: cal.1960-10-24.cuba
     when: Oct. 24
     date: '1960-10-24'
@@ -19165,17 +19288,34 @@ entries:
     date: '1960-10-24'
     place: prague
     thread: atomic-power
-    c: The International Atomic Energy Agency is to hold a symposium on the chemical effects of nuclear transformations at Prague.
-    n: '[[w.cq-weekly-report]], Sept. 23, 1960, ii. Check: that it took place as announced.'
+    c: The International Atomic Energy Agency is to hold a symposium on the chemical effects of nuclear transformations at Prague.{1}
+    n: '[[w.cq-weekly-report]], Sept. 23, 1960, ii. [[w.cq-weekly-report]], Sept. 30, 1960, ii. Check: that it took place as announced.'
+    src:
+      c: ee6a04d2
+      rows:
+        - 'w.cq-weekly-report Sept. 23, 1960, ii: 1'
+        - 'w.cq-weekly-report Sept. 30, 1960, ii: 1'
     tags: [ok:fields-place]
   - id: cal.1960-10-24.health
     when: Oct. 24–27
     date: '1960-10-24'
     place: detroit
     thread: health
-    c: The Institute of Sanitation Management is to hold its annual conference and show at the Sheraton-Cadillac Hotel, Detroit.
-    n: '[[w.cq-weekly-report]], Sept. 23, 1960, ii. Check: that it took place as announced.'
+    c: The Institute of Sanitation Management is to hold its annual conference and show at the Sheraton-Cadillac Hotel, Detroit.{1}
+    n: '[[w.cq-weekly-report]], Sept. 23, 1960, ii. [[w.cq-weekly-report]], Sept. 30, 1960, ii. Check: that it took place as announced.'
+    src:
+      c: 0756357a
+      rows:
+        - 'w.cq-weekly-report Sept. 23, 1960, ii: 1'
+        - 'w.cq-weekly-report Sept. 30, 1960, ii: 1'
     tags: [ok:fields-place]
+  - id: cal.1960-10-24.labor
+    when: Oct. 24–28
+    date: '1960-10-24'
+    place: washington
+    thread: labor
+    c: The International Association of Bridge and Structural Iron Workers (AFL-CIO) is to meet in convention at the Statler Hilton Hotel.
+    n: '[[w.cq-weekly-report]], Sept. 30, 1960, ii. Check: that it met.'
   - id: cal.1960-10-25.economy
     when: Oct. 25
     date: '1960-10-25'
@@ -19902,6 +20042,13 @@ entries:
     thread: european-community
     c: The European Parliament's committee on political and institutional affairs adopts a report on merging the executives of the EEC, Euratom and the Coal and Steel Community.
     n: '[[w.aapd-1961]], no. 56, 242 n.32.'
+  - id: cal.1960-10-25.malaya
+    when: Oct. 25
+    date: '1960-10-25'
+    thread: malaya
+    c: Malaya's Prime Minister, Tunku Abdul Rahman Putra, is to visit the United States.
+    n: '[[w.cq-weekly-report]], Sept. 30, 1960, ii. Names: Abdul Rahman. Check: that he came.'
+    tags: [name:abdul-rahman-tunku-ibni-al-marhum]
   - id: cal.1960-10-26.opinion
     when: Oct. 26
     date: '1960-10-26'

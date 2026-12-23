@@ -4078,3 +4078,19 @@ Undated in the book, for another source:
 
 - Marjorie McKenzie Lawson: CQ, Sept. 23, has her as Wofford's assistant; the Aug. 2 statement as director of the section (cal.1960-09-23.elections-1960-kennedy-25, cal.1960-08-02.elections-1960).
 - Whether the "What's Ahead" meetings of p. ii took place: a later issue or the press.
+
+## CQ Weekly Report, Sept. 30, 1960 (cq-1960-09-30, two Sonnet readers, merged Dec. 23, 2026)
+
+### Sources not yet read
+
+- cal.1960-09-28.oil: the FPC's Sept. 28 statement and Phillips Petroleum opinion (FPC reports) not read.
+- cal.1960-09-24.immigration: the proclamation of Sept. 24 (Public Papers or Federal Register) not read.
+- cal.1960-09-24.white-house, cal.1960-09-23.latin-america-2: the White House releases (Public Papers) not read.
+- The laws the lobby article names without a day (PL 86-389, 86-446, 86-449, 86-463, 86-566, 86-575, 86-599, 86-607, 86-665, 86-671, 86-700, 86-703, 86-779, 86-799, 86-542): their signing days are cited in no entry read here; the Statutes at Large, 74 Stat.
+- cal.1960-09-30 (lobbies): the *ADA World*, ABA newsletter and Conference of Mayors' *Legislative Digest* for their days.
+- H. Rept. 2069, 86th Congress, behind "To check:" on cal.1960-07-01 (civil defense); so are the NYT of Sept. 11, the *Arizona Republic* of Sept. 8, the *Post-Dispatch* of Sept. 22 and *Editor and Publisher* of Sept. 15.
+
+### Threads
+
+- Public power (the APPA and NRECA entries) has no thread; filed under conservation. A thread for power and river projects is proposed.
+- Veterans (the American Legion entry) has no thread; filed under congress.
