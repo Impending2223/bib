@@ -2620,3 +2620,8 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - The Encyclopedia of Alabama's claim of a federal threat to move Marshall: no official record seen.
 - The date of Johnson's directive behind `cal.1963-06-18.civil-rights-the-executive`.
 - Cummings's later founding of the Huntsville-Madison County Community Action Committee (Dunar and Waring, 131 n.19; year not given).
+
+### Witcover, *Resurrection of Richard Nixon*, pp. 255-360 (patches `2026-12-22-b18-witcover-res-3-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
+
+- New York Times, Mar. 1968 (Rockefeller mocks Nixon's pledge; the Mar. 20 report that he would run) and Semple's reports; Washington Star (McGrory, Apr.); Washington Post (Ward Just, May; Broder, May 16); Los Angeles Times (Irwin, May 17); Miami Herald, July 29, 1968: named by Witcover, not read.
+- Townsend Hoopes, *The Limitations of Intervention* (1969); Johnson's television accounts of December 1969 and February 1970: not held.

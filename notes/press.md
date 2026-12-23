@@ -10,3 +10,9 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1960-07-28 | *Windhoek Advertiser* | news report | Potgieter's alleged assault on Goeiman and Groeneveldt, June 25 (their testimony at his trial) | U.N. doc. A/AC.73/3, 120-122 (enclosure of petition 46/47)
 1960-06 | a local Afrikaans paper (name and date not given; after June 26) | news extracts, translated | the Dakotas and armed Special Service Battalion men at Windhoek airport; police rushed to Ovamboland; the "dark conspiracy" in the north | U.N. doc. A/AC.73/3, 133-134 (enclosed with petition 48)
 1963-09-18 | *Die Welt*, *Frankfurter Rundschau*; *Der Spiegel* no. 40 (Oct. 2) | press reports | the Augsburg wiretap case, Sept. 17 trial (the post-office assistant who overheard a crime arranged) | *Kabinettsprotokolle 1963*, 93rd session (Oct. 2), nn.6, 8; patch `2026-12-17-kabinett-1963`
+1968-04 | *Washington Star* | column (Mary McGrory) | Nixon "has hung out the 'Do Not Disturb' sign on the door of his campaign" | Witcover, *Resurrection of Richard Nixon*, 287
+1968-05 | *Washington Post* | column (Ward Just) | Nixon's seventy percent in Nebraska and the talk of the opponent's twenty-three | Witcover, *Resurrection of Richard Nixon*, 295
+1968-05-16 | *Washington Post* | column (David Broder) | Nixon has his eye on Agnew | Witcover, *Resurrection of Richard Nixon*, 297-98
+1968-05-17 | *Los Angeles Times* | report (Don Irwin) | Agnew gaining ground as a running mate for his stand on the cities | Witcover, *Resurrection of Richard Nixon*, 298
+1968-07-29 | *Miami Herald* | front page | the final preconvention Gallup Poll: Nixon beats Humphrey and McCarthy, Rockefeller does not | Witcover, *Resurrection of Richard Nixon*, 328
+1968-08-06 | *Miami Herald* | the night's edition | transcript of Nixon's talk to the second Southern delegations, from a tape | Witcover, *Resurrection of Richard Nixon*, 343
