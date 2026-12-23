@@ -52,3 +52,7 @@ Told without a new entry, by another entry already in the tree: cal.1961-10-12.t
 `follows` set in the patch: cal.1961-10-29.iran-2 after cal.1961-10-28.iran-4 (Telegram 341: "The Shah returned to our conversation of Saturday"); cal.1961-10-31.congo after cal.1961-10-29.congo-2 (the measures follow the Rusk letter).
 
 Pairs the pages read give no order, named for the auditor: the Oct. 28 Italy trio (cal.1961-10-28.italy-4 to -3); the Oct. 31 pair of the transition memorandum and its covering note (cal.1961-10-31.transition-and-staff-nsc and -nsc-2); the McGarr letter entries of Oct. 30 (vietnam-2 to -7), one letter with no printed chronology.
+
+## Merger (stage 1, before any merge)
+
+The patch is rewritten against the Sonnet reader's: its repeats are taken out and their ledger claims released; what it adds is `add-words` on the Sonnet entries, with one entry kept (cal.1961-11-29.transition-and-staff, the news conference). Register rows dropped: truong-van-le (truong-vinh-le), chonghmae-hyok (chong-rae-hyok), shah-mohammad-reza-pahlavi (pahlavi-mohammed-reza), col-nam (hoang-thuy-nam). The "Read" counts and fixes above describe the patch as handed in.

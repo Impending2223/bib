@@ -2972,14 +2972,23 @@ Not found in the calendar; each from memory, to be found in a source before it i
 
 ## FRUS of Oct. 16-18, 1961 (frus-1961-10-6, both readers, merged Dec. 23, 2026)
 ### National
-- Told by neither reader, found at the merge: Western support to the RLG cannot be given if Defense or Interior goes to the Pathet Lao (XXIV, doc. 209); `cal.1961-10-18.laos`.
-- Told by neither reader: telegram 393 of Oct. 18 instructing Jones to urge flexibility on Sukarno (XXIII, doc. 199 n.1); `cal.1961-10-18.west-new-guinea`.
 - General Craig of the Taylor mission (I, doc. 173): the given name; the calendar has William A. Craig (`cal.1961-08-14.laos`), the Defense roster William H. Craig; `cal.1961-10-18.vietnam-3`.
 - Which Mr. Smith of the mission (I, doc. 173); `cal.1961-10-18.vietnam-3`.
 - Kennedy's dinner of Oct. 17: FRUS (XVI, doc. 189 n.4) has a State dinner at the Finnish Embassy, Schlesinger's journal a dinner alone at the White House; `cal.1961-10-17.finland`, `cal.1961-10-17.program`.
 - The foreign aid criteria paper issued Oct. 26 (IX, doc. 124); `cal.1961-10-17.foreign-aid-2`.
 ### Foreign
-- Told by neither reader: by Nolting's account Diem is thinking about inviting Chinese troops as well as American (I, doc. 171); `cal.1961-10-16.vietnam-4`.
 - Cline's Smilax 6, the verbatim presentation, in the FRUS microfiche supplement; `cal.1961-10-16.taiwan`.
 - The joint communique, Department of State Bulletin, Nov. 6, 1961, 761; `cal.1961-10-16.finland`.
 - Rusk's news conference of Oct. 18, where the Algerian question was expected (the *Bulletin*); `cal.1961-10-18.africa-algeria-morocco`.
+
+## FRUS Jan. 25-29, 1964 (frus-1964-01-6, both readers, merged Dec. 23, 2026)
+### Records not read
+- Oral histories on the Tuesday lunches, not dated even to the year (William P. Bundy, Helms, Read, Rusk, Bromley Smith, Rostow; Johnson Library); `cal.1964-02.transition-and-staff-nsc`.
+- Humphrey, "Tuesday Lunch at the Johnson White House", *Diplomatic History* 9 (1984), 81-101; same entry.
+- *Declassified Documents*, 1975, 58C, prints part of the Saigon telegram of Jan. 28; `cal.1964-01-28.vietnam-saigon`.
+- Deptel 658 to Tel Aviv, repeated as USUN 1870, the points for the reply to Eshkol, undated (XVIII, doc. 11 n.4); `cal.1964-01-25.israel`.
+### Dates to settle
+- The day of Erhard's Bonn press conference on an early summit on political union; `cal.1964-01-25.european-community-2`.
+- Whether Rusk's meeting with Ormsby Gore (XXXIII, doc. 442 n.2) is the noon talk with Ball (XVI, doc. 2 n.3); `cal.1964-01-25.cyprus-7`.
+- Whether Bruce's 5:45 call is the one `cal.1964-01-28.cyprus` has by Ball's account; `cal.1964-01-28.cyprus-5`.
+- When the exercise DELAWAR, named in XXII, doc. 4, was held; `cal.1964-01-28.middle-east-iran-arms-2`.
