@@ -3925,3 +3925,21 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 ### Dates and facts to settle
 - The date of the Franco-Ethiopian port and railway accord (no. 210, 606 n.2; cal.1960-05-11.somalia).
 - The Somali premier's name at Mogadishu (cal.1960-04-23.somalia).
+
+## De Gaulle, *Lettres, notes et carnets*, t. 12, May 1969 to Nov. 1970 (lnc-12, Sonnet reader, merged Dec. 23, 2026; notes/book-checks/lnc-12-sonnet.md)
+
+- The notebook (1946-1970) copies many sayings and genealogies without a date, "Voir dans Au service de la France de Poincaré" among them; no source gives their years (w.gaulle-lettres-notes-et-carnets-1988, notebook).
+- Nixon's handwritten invitation of April 1969 (1969 n.2) and Vallon's letter of June 26, 1969 (1969 n.16): not held; see the witnesses.
+- The day of the Yvelines by-election Couve de Murville lost, before Nov. 1, 1969 (`cal.1969-11-01.france-2`).
+- The day of Louise de Vilmorin's death, before Dec. 28, 1969 (`cal.1969-12-28.france-2`).
+
+## AAPD 1961, nos. 256-275, Aug. 6-16 (aapd-1961-9, Sonnet reader, merged Dec. 23, 2026; notes/book-checks/aapd-1961-9-sonnet.md)
+
+- *Auswärtiger Ausschuss 1957-1961*, 1280-1337: the joint committee sitting of Aug. 16, told only as held (no. 275, 1172 n.1; `cal.1961-08-16.west-germany-7`).
+- FRUS 1961-63, XIV, docs. 100-102, 106, 107, 110, 113; XXI, docs. 165, 166, 171, 172 (Bizerta).
+- DBPO III/VI, docs. 252, 257, 263-265, 269, 284.
+- DzD IV/6 and IV/7: the texts of the Aug. 11-18 statements, the decrees of Aug. 12, the three-power protest and note.
+- DDF 1961, II, 226-286.
+- *Ulbricht, Chruschtschow und die Mauer*, 108-116; *Chruschtschow und der Mauerbau*, 171-198 (the Warsaw Pact meeting of Aug. 3-5).
+- The NATO papers "Soviet Motives and Intentions" and "Military Build-Up", https://www.nato.int/cps/en/natohq/71065.htm.
+- Brandt, Berliner Ausgabe, 3, 334 f.; Adenauer, *Reden*, 417 (Regensburg).
