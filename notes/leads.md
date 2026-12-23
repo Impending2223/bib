@@ -2910,3 +2910,6 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - The National Planning Association study of U.S. and Latin American economic policies (CQ, 210): not read; `cal.1960-01-31.latin-america`.
 - S. Rept. 1044, Senate Select Small Business Committee's annual report (CQ, 210): not read; `cal.1960-01-28.economy-2`.
 - Joe T. Patterson, "attorney general of Georgia" by CQ, 211: the State whose attorney general testified; `cal.1960-02-01.voting-rights`.
+## CQ Weekly Report, Feb. 12, 1960 (Sonnet and Haiku readers, merged Dec. 23, 2026)
+- The Republican leaders' own words after meeting Eisenhower on Feb. 9 (CQ, 236, 240): the *New York Times*, Feb. 10, not read; `cal.1960-02-09.defense`.
+- Pechman's and Hellmuth's views (CQ, 220-22) may be from the Ways and Means Tax Revision Compendium of 1959, outside the span; CQ gives no date: `cal.1960-02-12.economy-9`, `-10`, `-11`.

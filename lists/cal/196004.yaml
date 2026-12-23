@@ -61,7 +61,12 @@ entries:
     date: '1960-04-01'
     thread: legislatures
     c: Census Day. The Eighteenth Decennial Census, its count as of this date. One household in four asked the longer questions.
-    n: '[Proclamation 3337](https://www.presidency.ucsb.edu/documents/proclamation-3337-eighteenth-decennial-census) (Mar. 15, 1960). See [[cal.1960-03-15.legislatures]].'
+    n: '[Proclamation 3337](https://www.presidency.ucsb.edu/documents/proclamation-3337-eighteenth-decennial-census) (Mar. 15, 1960). [[w.cq-weekly-report]], Feb. 12, 1960, 223. See [[cal.1960-03-15.legislatures]].'
+    src:
+      c: 7245bf3d
+      rows:
+        - 'https://www.presidency.ucsb.edu/documents/proclamation-3337-eighteenth-decennial-census: all'
+        - 'w.cq-weekly-report Feb. 12, 1960, 223: date'
   - id: cal.1960-04-01.defense
     when: Apr. 1
     date: '1960-04-01'
@@ -1783,7 +1788,7 @@ entries:
     place: wisconsin
     thread: elections-1960-primaries
     c: 'Wisconsin primary.{1} Republican: Nixon, unopposed.{2} Democratic: Kennedy over Humphrey, 476,024 to 366,753, 56.5 percent.{3}'
-    n: 'CQ Guide 6th (2010) 404. [[w.humphrey-education-of-a-public-1976]], 209, 211 (Humphrey carries four of the ten districts); [[w.solberg-hubert-humphrey]], 207 (Kennedy 56 percent, six of ten districts); [[w.sorensen-kennedy]], 137 (Kennedy''s win; 56 percent); [[w.mann-walls-of-jericho]], 265–66 (Kennedy 56 percent, Humphrey 43); [[w.white-making-of-the-president]], 94–95 (the primary; 56 per cent); [[w.caro-passage-of-power]], 84 (Kennedy wins Wisconsin, Apr. 5; his margin over Humphrey not decisive, the vote from four Catholic districts, Humphrey''s from four Protestant; not the figures); [[w.gifford-center-cannot-hold]], 43 (Rockefeller "completely ignored by Wisconsin voters in April"; not the vote or Humphrey); [[w.obrien-no-final-victories]], 65 (Kennedy 56.5 per cent and six of the ten congressional districts; not Humphrey''s vote, the totals or the Republican side). Check: Solberg gives 474,024 (207). See [[cal.1960-03-08.elections-1960]]. Names: Humphrey, Kennedy, Nixon.'
+    n: 'CQ Guide 6th (2010) 404. [[w.humphrey-education-of-a-public-1976]], 209, 211 (Humphrey carries four of the ten districts); [[w.solberg-hubert-humphrey]], 207 (Kennedy 56 percent, six of ten districts); [[w.sorensen-kennedy]], 137 (Kennedy''s win; 56 percent); [[w.mann-walls-of-jericho]], 265–66 (Kennedy 56 percent, Humphrey 43); [[w.white-making-of-the-president]], 94–95 (the primary; 56 per cent); [[w.caro-passage-of-power]], 84 (Kennedy wins Wisconsin, Apr. 5; his margin over Humphrey not decisive, the vote from four Catholic districts, Humphrey''s from four Protestant; not the figures); [[w.gifford-center-cannot-hold]], 43 (Rockefeller "completely ignored by Wisconsin voters in April"; not the vote or Humphrey); [[w.obrien-no-final-victories]], 65 (Kennedy 56.5 per cent and six of the ten congressional districts; not Humphrey''s vote, the totals or the Republican side); [[w.cq-weekly-report]], Feb. 12, 1960, 225. Check: Solberg gives 474,024 (207). See [[cal.1960-03-08.elections-1960]]. Names: Humphrey, Kennedy, Nixon.'
     src:
       c: 1288842d
       rows:
@@ -1796,6 +1801,7 @@ entries:
         - 'w.caro-passage-of-power 84: 1, 3'
         - 'w.gifford-center-cannot-hold 43: ?'
         - 'w.obrien-no-final-victories 65: 1'
+        - 'w.cq-weekly-report Feb. 12, 1960, 225: date'
     tags: [primary:1960-04-05, name:humphrey-hubert-h, name:kennedy-john-f, name:nixon-richard-m, a:place:wisconsin]
     time_range:
       - 1960-04-06T02:00Z
@@ -5977,12 +5983,13 @@ entries:
     place: illinois
     thread: elections-1960-primaries
     c: 'Illinois primary. Republican: Nixon over others (write-in), 782,849 to 442, 99.9 percent. Democratic: Kennedy (write-in) over Stevenson (write-in), 34,332 to 8,029, 64.6 percent.'
-    n: '[Ill. *Official Vote*, 1960, p. 65](https://archive.org/details/officialvote1960illi/page/n66). CQ Guide 6th (2010) 404. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). See [[cal.1960-03-08.elections-1960]]. Names: Kennedy, Nixon, Stevenson.'
+    n: '[Ill. *Official Vote*, 1960, p. 65](https://archive.org/details/officialvote1960illi/page/n66). CQ Guide 6th (2010) 404. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). [[w.cq-weekly-report]], Feb. 12, 1960, 225. See [[cal.1960-03-08.elections-1960]]. Names: Kennedy, Nixon, Stevenson.'
     src:
       c: f6cb9b44
       rows:
         - 'https://archive.org/details/officialvote1960illi/page/n66: all'
         - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
+        - 'w.cq-weekly-report Feb. 12, 1960, 225: date'
     tags: [primary:1960-04-12, name:kennedy-john-f, name:nixon-richard-m, name:stevenson-adlai-e, a:place:illinois]
     time_range:
       - 1960-04-13T00:00Z
@@ -8602,6 +8609,14 @@ entries:
     c: De Gaulle receives Nash, prime minister of New Zealand, at the Élysée.
     n: '[[w.gaulle-lettres-notes-et-carnets]], 475. Made public: [[w.gaulle-lettres-notes-et-carnets]] (1985). Names: de Gaulle, Nash.'
     tags: [name:de-gaulle-charles, name:nash-walter]
+  - id: cal.1960-04-15.elections-1960
+    when: Apr. 15–16
+    date: '1960-04-15'
+    thread: elections-1960
+    also: [republican-party]
+    c: Georgia Republicans' State convention is to choose delegates at large.
+    n: '[[w.cq-weekly-report]], Feb. 12, 1960, 225. Check: that it took place as announced.'
+    tags: [state:ga]
   - id: cal.1960-04-16.soviet-union-u2
     when: Apr. 16
     date: '1960-04-16'
@@ -9825,12 +9840,13 @@ entries:
     place: new-jersey
     thread: elections-1960-primaries
     c: 'New Jersey primary. Republican: unpledged delegates, unopposed. Democratic: unpledged delegates, unopposed.'
-    n: '[N.J. *Results of the Primary Election Held April 19th, 1960*, delegates at large](https://www.nj.gov/state/elections/assets/pdf/election-results/1920-1970/1960-primary-election.pdf#page=3). CQ Guide 6th (2010) 404. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). See [[cal.1960-03-08.elections-1960]].'
+    n: '[N.J. *Results of the Primary Election Held April 19th, 1960*, delegates at large](https://www.nj.gov/state/elections/assets/pdf/election-results/1920-1970/1960-primary-election.pdf#page=3). CQ Guide 6th (2010) 404. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). [[w.cq-weekly-report]], Feb. 12, 1960, 225. See [[cal.1960-03-08.elections-1960]].'
     src:
       c: f2405993
       rows:
         - 'https://www.nj.gov/state/elections/assets/pdf/election-results/1920-1970/1960-primary-election.pdf#page=3: all'
         - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
+        - 'w.cq-weekly-report Feb. 12, 1960, 225: date'
     tags: [primary:1960-04-19, a:place:new-jersey]
     time_range:
       - 1960-04-20T01:00Z
@@ -12892,6 +12908,14 @@ entries:
     c: An observer at Sam Neua sees Royal Army soldiers drop progovernment campaign leaflets from planes. The NLHS candidate there tells him he knows the legal opposition has no chance, but will stand in accordance with Souphanouvong's instructions.
     n: '[[w.dommen-conflict-in-laos-1964]], 133 (the observer and the candidate are not named; "two days before the election"). Check: the day; two days before the vote is Apr. 22 only if the vote was Apr. 24 ([[cal.1960-04-24.laos]]). Names: Souphanouvong.'
     tags: [name:souphanouvong, a:polity:la]
+  - id: cal.1960-04-22.elections-1960
+    when: Apr. 22
+    date: '1960-04-22'
+    thread: elections-1960
+    also: [republican-party]
+    c: 'Iowa Republicans choose delegates: at large at their State convention, district delegates at district conventions.'
+    n: '[[w.cq-weekly-report]], Feb. 12, 1960, 225. Check: that it took place as announced.'
+    tags: [state:ia]
   - id: cal.1960-04-23.china-leadership
     when: Apr. 23
     date: '1960-04-23'
@@ -13461,6 +13485,14 @@ entries:
     c: Idaho closes filing for the Congressional primary.
     n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. Check: that it took place as announced.'
     tags: [state:id]
+  - id: cal.1960-04-23.elections-1960
+    when: Apr. 23
+    date: '1960-04-23'
+    thread: elections-1960
+    also: [republican-party]
+    c: Arizona Republicans' State committee is to choose delegates.
+    n: '[[w.cq-weekly-report]], Feb. 12, 1960, 225. Check: that it took place as announced.'
+    tags: [state:az]
   - id: cal.1960-04-24.laos
     when: Apr. 24–26
     date: '1960-04-24'
@@ -14794,13 +14826,14 @@ entries:
     date: '1960-04-26'
     thread: elections-1960-primaries
     c: 'Primaries in Massachusetts and Pennsylvania. Republican: Nixon (write-in) in Massachusetts; Nixon in Pennsylvania. Democratic: Kennedy (write-in) in Massachusetts and Pennsylvania.'
-    n: 'Mass. *Election Statistics*, 1960 (P.D. 43), pp. [43](https://archive.org/details/electionstatisti19591960mass/page/n110), [97](https://archive.org/details/electionstatisti19591960mass/page/n164). CQ Guide 6th (2010) 404. [[w.obrien-no-final-victories]], 78 (Pennsylvania: Lawrence a favorite son, Kennedy''s men kept out of the State; the write-in for Kennedy, 183,073 votes; O''Brien wakes Kennedy by telephone with the first returns; not Massachusetts or the Republican side); [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). See [[cal.1960-03-08.elections-1960]]. Names: Kennedy, Nixon.'
+    n: 'Mass. *Election Statistics*, 1960 (P.D. 43), pp. [43](https://archive.org/details/electionstatisti19591960mass/page/n110), [97](https://archive.org/details/electionstatisti19591960mass/page/n164). CQ Guide 6th (2010) 404. [[w.obrien-no-final-victories]], 78 (Pennsylvania: Lawrence a favorite son, Kennedy''s men kept out of the State; the write-in for Kennedy, 183,073 votes; O''Brien wakes Kennedy by telephone with the first returns; not Massachusetts or the Republican side); [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). [[w.cq-weekly-report]], Feb. 12, 1960, 225. See [[cal.1960-03-08.elections-1960]]. Names: Kennedy, Nixon.'
     src:
       c: fe50b2a0
       rows:
         - 'https://archive.org/details/electionstatisti19591960mass/page/n110: all'
         - 'w.obrien-no-final-victories 78: ?'
         - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
+        - 'w.cq-weekly-report Feb. 12, 1960, 225: date'
     tags: [primary:1960-04-26, name:kennedy-john-f, name:nixon-richard-m, a:place:massachusetts, a:place:pennsylvania]
     time_range:
       - 1960-04-27T00:00Z
@@ -17140,6 +17173,14 @@ entries:
     c: Montana closes filing for the Congressional primary.
     n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. Check: that it took place as announced.'
     tags: [state:mt]
+  - id: cal.1960-04-28.elections-1960
+    when: Apr. 28–29
+    date: '1960-04-28'
+    thread: elections-1960
+    also: [republican-party]
+    c: Maine Republicans' State convention is to choose delegates at large.
+    n: '[[w.cq-weekly-report]], Feb. 12, 1960, 225. Check: that it took place as announced.'
+    tags: [state:me]
   - id: cal.1960-04-29.china-leadership
     when: Apr. 29
     date: '1960-04-29'
@@ -17495,6 +17536,14 @@ entries:
     c: An Indonesian military tribunal convicts Allen Pope of aiding the enemies of Indonesia and bearing arms against it and sentences him to death.
     n: 'Memorandum from Rusk to Kennedy, [FRUS 1961–63, XXIII, doc. 153](https://history.state.gov/historicaldocuments/frus1961-63v23/d153) (enclosure, paragraph 2; tried December 1959; a military appellate court upheld it in December 1960). Made public: FRUS 1961–63, XXIII (1994). Names: Allen Pope. Check: the place.'
     tags: [name:allen-l-pope]
+  - id: cal.1960-04-29.elections-1960
+    when: Apr. 29–30
+    date: '1960-04-29'
+    thread: elections-1960
+    also: [democratic-party]
+    c: Nevada Democrats' State convention is to choose delegates.
+    n: '[[w.cq-weekly-report]], Feb. 12, 1960, 225. Check: that it took place as announced.'
+    tags: [state:nv]
   - id: cal.1960-04-30.vietnam-hanoi
     when: Apr. 30
     date: '1960-04-30'
