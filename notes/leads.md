@@ -2793,3 +2793,11 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - The "Organisation des États" condemnation of Cuba the chronology dates July 28 (p. 478): which body and resolution.
 - The Abwehr documents, the Delouvrier note of July 27, Debré's letter of Nov. 25 and Boislambert's of Aug. 4: witnesses registered, not read.
 - The dossier behind de Gaulle's note to Tricot on a child named "de Gaulle" (p. 394 n.1): not in the copies read; `cal.1960-09.france-2`.
+
+## FRUS documents of May 22-25, 1963 (frus-1963-05-7, merged Dec. 23, 2026)
+- FRUS 1961-63, III, doc. 123 (Harkins to Diệm, about May 18): not in this list; the letter's day to be set from it (`cal.1963-05-18.vietnam`).
+- FRUS 1961-63, I, doc. 181: the earlier contingency memorandum III 133 replaces, not in this list.
+- The unprinted records in `inbox/witnesses/2026-12-22-frus-1963-05-7-sonnet.yaml` and the entries' "To check:".
+- Halberstam, *New York Times*, May 14, 1963: that it is the article III 135 means.
+- The day of Ball's approval (X-XII supp., doc. 206; `cal.1963-05-22.latin-america-mexico`) and of the Buddhist leaders' press conference (III 131; `cal.1963-05-18.vietnam-saigon-2`).
+- The days of the Hyannis Port talk of Kennedy and Pearson: the Public Papers; `cal.1963-05-22.canada-4`, dated by Butterworth's report of May 22.
