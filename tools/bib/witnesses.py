@@ -226,12 +226,19 @@ def upstream(wid, rows, seen=None):
     return seen
 
 
-def reachable(cards, rows, edges, parts=None):
-    """parts: {part_of: [wid]} (made from rows when not given; check passes it once for every entry)."""
+def reachable(cards, rows, edges, parts=None, above=None):
+    """parts: {part_of: [wid]} (made from rows when not given; check passes it once for every entry). above: a
+    mapping check passes for every entry, to keep each witness's upstream in."""
     out = set()
+    above = {} if above is None else above
+
+    def up(wid):
+        if wid not in above:
+            above[wid] = tuple(upstream(wid, rows, []))
+        return above[wid]
     for c in cards:
         for ed in edges.get(c) or []:
-            out.update(upstream(ed.get("of"), rows, []))
+            out.update(up(ed.get("of")))
     if parts is None:
         parts = {}
         for wid, r in rows.items():
@@ -239,7 +246,7 @@ def reachable(cards, rows, edges, parts=None):
                 parts.setdefault(r["part_of"], []).append(wid)
     more = {m for k in out | set(cards) for m in parts.get(k, ())}
     for m in more:
-        out.update(upstream(m, rows, []))
+        out.update(up(m))
     return out
 
 
@@ -322,7 +329,7 @@ def problems(series):
                 errors.append((f"{w}[{i}]", f"of {ed.get('of')!r}: no such witness or card"))
             elif ed.get("kind") not in EDGES:
                 errors.append((f"{w}[{i}]", f"kind {ed.get('kind')!r} not in EDGES"))
-    parts = {}
+    parts, above = {}, {}
     for wid, r in rows.items():
         if r.get("part_of"):
             parts.setdefault(r["part_of"], []).append(wid)
@@ -340,7 +347,7 @@ def problems(series):
                 cards = set(re.findall(r"\[\[(w\.[^\]|]+)", str(e.get("n") or "")))
                 cards |= {series.works.alias.get(c, c) for c in cards}
             if reach is None:
-                reach = reachable(cards, rows, edges, parts)
+                reach = reachable(cards, rows, edges, parts, above)
             if m.group(1) not in reach:
                 errors.append((e["id"], f"via {m.group(1)}: no item of the note leads to it (cite in "
                                         "the note the work whose edge reaches it, sources/witnesses/by-work/<card>.yaml, "

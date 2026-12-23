@@ -7,10 +7,12 @@ site and the data as they were. They test the code, not the data: `./bib check` 
 
 ```
 pip install -r requirements.txt -r requirements-dev.txt     # once (a venv is fine: python3 -m venv .venv)
-python -m pytest -q -m "not slow"     # the fast suite, about a minute; CI runs it before check on every push
-python -m pytest -q -m slow           # the slow ones, over the whole of the real data: several minutes
+python -m pytest -q -m "not slow"     # the fast suite, about 2 minutes of processor time; CI runs it before check on every push
+python -m pytest -q -m slow           # the slow ones, over the whole of the real data: about 7 minutes of processor time
 python -m pytest -q tests/unit        # one group
 ```
+
+`./bib prcheck` runs them all, the slow ones too, beside the check and the build.
 
 ## What each kind guards
 

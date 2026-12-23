@@ -1172,6 +1172,8 @@ def translations(series):
     out = []
     if not orig:
         return out
+    cards_in = lambda s: {cat.alias.get(m.group(1).strip(), m.group(1).strip())
+                          for m in re.finditer(r"\[\[(w\.[^\]|]+)", s)}
     for lst in series.lists.values():
         if lst.kind != "calendar":
             continue
@@ -1179,9 +1181,9 @@ def translations(series):
             n = e.get("n") if isinstance(e.get("n"), str) else ""
             if "[[w." not in n:
                 continue
+            if not cards_in(n) & set(orig):      # no translation in the note at all: nothing read to ask about
+                continue
             srcs, other = claims.note_parts(n)
-            cards_in = lambda s: {cat.alias.get(m.group(1).strip(), m.group(1).strip())
-                                  for m in re.finditer(r"\[\[(w\.[^\]|]+)", s)}
             read = set().union(*(cards_in(s) for s in srcs)) if srcs else set()
             flagged = set().union(*(cards_in(s) for s in other if s.startswith("Check:") or "Not in [[" in s)) \
                 if other else set()

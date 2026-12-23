@@ -300,7 +300,7 @@ def cmd_audit_cal(series, a):
 
 def cmd_check(series, a):
     from . import check
-    probs = check.run(series, only=a.list)
+    probs = check.run(series, only=a.list, context=getattr(a, "context", None))
     if a.quiet:
         probs = [p for p in probs if p[0] == check.ERROR]
     txt, nerr = check.report(probs, a.limit)
@@ -342,7 +342,7 @@ def cmd_build(series, a):
         else:
             from . import faults
             n = len(faults.FAULTS)
-            errs = [p for p in check.run(series) if p[0] == check.ERROR]
+            errs = [p for p in check.run(series, context=getattr(a, "context", None)) if p[0] == check.ERROR]
             if errs:
                 print(check.report(errs, 20)[0])
                 print("build refused: fix the errors (or --force)")
@@ -384,21 +384,80 @@ def cmd_build(series, a):
         return 1
 
 
-PRSTEPS = ("readme", "check", "build", "pages", "links")
+PRSTEPS = ("readme", "check", "build", "tests", "pages", "links")
+
+
+class Tests:
+    """The whole test suite (tests/README.md), the slow tests too, in a process of its own beside prcheck's other steps:
+    the tests write only in temporary directories, so neither they nor the check and the build can change what the other
+    reads. ended(rc, seconds) is called when it ends by itself. A test may take longer beside a build than alone, so
+    each has more time before it is stopped than pytest.ini gives it."""
+
+    def __init__(self, ended):
+        import subprocess
+        import threading
+        import time
+        from . import runstate
+        self.log = os.path.join(runstate.folder(), "tests.log")
+        self.stopped = False
+        os.makedirs(runstate.folder(), exist_ok=True)
+        t0 = time.time()
+        with open(self.log, "w", encoding="utf-8") as f:
+            self.p = subprocess.Popen([sys.executable, "-m", "pytest", "-q", "--timeout=900"], cwd=runstate.CODE, stdout=f,
+                                      stderr=subprocess.STDOUT, start_new_session=True, preexec_fn=_with_parent)
+
+        def wait():
+            rc = self.p.wait()
+            if not self.stopped:
+                ended(rc, time.time() - t0)
+        self.thread = threading.Thread(target=wait, daemon=True)
+        self.thread.start()
+
+    def result(self):
+        """The exit status, once the suite has ended; its last line shown, and where it failed, what failed."""
+        self.thread.join()
+        with open(self.log, encoding="utf-8", errors="replace") as f:
+            lines = f.read().rstrip().split("\n")
+        print("\n".join(lines[-60:] if self.p.returncode else lines[-1:]))
+        return self.p.returncode
+
+    def stop(self):
+        import signal
+        self.stopped = True
+        if self.p.poll() is None:
+            try:
+                os.killpg(self.p.pid, signal.SIGTERM)
+            except ProcessLookupError:
+                pass
+        self.thread.join()
+
+
+def _with_parent():
+    """In a child just started: end with its parent, however that ends (Linux's PR_SET_PDEATHSIG)."""
+    import ctypes
+    import signal
+    try:
+        ctypes.CDLL(None).prctl(1, signal.SIGTERM)
+    except (OSError, AttributeError):
+        pass
 
 
 def cmd_prcheck(series, a):
-    """The steps before a pull request (rules/running.md, S17): `./bib readme --check`, `./bib check`, `./bib build`,
-    `./bib pages`, `./bib links`, in that order, stopping at the first that fails. Each step's result is recorded on
-    the inputs' fingerprint; run again on the same inputs, the steps passed are skipped and the run starts at the
-    first that did not pass, the build taking up its own stages (runstate.py). --status: the record, nothing run;
-    --fresh: the record and the build's dropped first. `series` is read only when a step needs it."""
+    """The steps before a pull request (rules/running.md, S17): `./bib readme --check`, `./bib check`, `./bib build`, the
+    whole test suite, `./bib pages`, `./bib links`, in that order, stopping at the first that fails. The tests run beside
+    the others (Tests), from the check on, or from the first step after it that is run; their result is recorded when
+    they end, and asked for after the build. Each step's result is recorded on the inputs' fingerprint; run again on the
+    same inputs, the steps passed are skipped and the run starts at the first that did not pass, the build taking up its
+    own stages (runstate.py). --status: the record, nothing run; --fresh: the record and the build's dropped first.
+    `series` is read only when a step needs it."""
     import argparse as ap
+    import threading
     import time
     import traceback
     from . import runstate
     if a.status:
         return prcheck_status()
+    beside = []                           # the tests, once begun
     try:
         with runstate.lock("./bib prcheck"):
             fp = fingerprint_of(a)
@@ -409,36 +468,62 @@ def cmd_prcheck(series, a):
                 rec = {"fingerprint": fp, "steps": {}}
             if a.fresh:
                 runstate.Build(None, fp)      # the build on record dropped: a new one
-            got = {}
+            got, writing = {}, threading.Lock()
 
             def the_series():
                 if "s" not in got:
                     say("prcheck: reading the series")
-                    got["s"] = series() if callable(series) else series
+                    got["s"] = quietly(series) if callable(series) else series
                 return got["s"]
+
+            def note(step, **what):           # the record written: by this thread, and by the tests' when they end
+                with writing:
+                    if what:
+                        rec["steps"][step] = what
+                    else:
+                        rec["steps"].pop(step, None)
+                    runstate.write_json("prcheck.json", rec)
+
+            def begin(step):
+                started = runstate.now()
+                note(step, result="running", started=started, pid=os.getpid())
+                return lambda rc, secs: note(step, result="failed" if rc else "passed", started=started,
+                                             ended=runstate.now(), seconds=round(secs))
+
+            def passed(step):
+                return (rec["steps"].get(step) or {}).get("result") == "passed"
             run = {"readme": lambda: cmd_readme(the_series(), ap.Namespace(check=True)),
                    "check": lambda: cmd_check(the_series(), ap.Namespace(list=None, quiet=True, limit=None,
-                                                                         fingerprint=fp)),
+                                                                         fingerprint=fp,
+                                                                         context=getattr(a, "context", None))),
                    "build": lambda: cmd_build(the_series(), ap.Namespace(which=None, force=False, resume=True,
                                                                          fingerprint=fp)),
+                   "tests": lambda: beside[0].result(),
                    "pages": lambda: cmd_pages(the_series(), ap.Namespace(plan=False, all=False)),
                    "links": lambda: cmd_links(the_series(), ap.Namespace())}
             advice = {"readme": "run ./bib readme, commit README.md",
                       "check": "fix the errors",
                       "build": "read the log above",
+                      "tests": "read the failures above (all of them: .cache/run/tests.log)",
                       "pages": "run ./bib pages --plan (the build then runs again)",
                       "links": "read the missing anchors above"}
             going = False
             for step in PRSTEPS:
-                old = rec["steps"].get(step) or {}
-                if not going and old.get("result") == "passed":
-                    say(f"prcheck: {step}: passed on these inputs at {old.get('ended')}; skipped")
+                first = None
+                if passed(step) and (not going or step == "tests" and not beside):
+                    say(f"prcheck: {step}: passed on these inputs at {rec['steps'][step].get('ended')}; skipped")
                     continue
-                going = True
-                for later in PRSTEPS[PRSTEPS.index(step):]:
-                    rec["steps"].pop(later, None)
-                rec["steps"][step] = {"result": "running", "started": runstate.now(), "pid": os.getpid()}
-                runstate.write_json("prcheck.json", rec)
+                if not going:
+                    going = True
+                    for later in PRSTEPS[PRSTEPS.index(step):]:
+                        if later != "tests" or not passed(later):      # (the tests ask nothing of the other steps)
+                            note(later)
+                if beside and (rec["steps"].get("tests") or {}).get("result") == "failed":
+                    first, step = step, "tests"               # they failed already: said now, not after the build
+                if step != "readme" and not beside and not passed("tests"):
+                    say("prcheck: tests: begun beside the other steps")
+                    beside.append(Tests(begin("tests")))
+                end = begin(step) if step != "tests" else None         # (the tests' record is their own)
                 say(f"prcheck: {step}")
                 t0 = time.time()
                 try:
@@ -446,19 +531,23 @@ def cmd_prcheck(series, a):
                 except Exception:                 # noqa: BLE001: a step that raised failed; the record says so
                     traceback.print_exc()
                     rc = "raised"
-                rec["steps"][step] = {"result": "failed" if rc else "passed", "started": rec["steps"][step]["started"],
-                                      "ended": runstate.now(), "seconds": round(time.time() - t0)}
-                runstate.write_json("prcheck.json", rec)
+                if end:
+                    end(rc, time.time() - t0)
                 if rc:
                     say(f"prcheck: {step} failed: " + ("it raised the error above" if rc == "raised" else advice[step])
-                        + f"; then ./bib prcheck again (it starts at {step})")
+                        + f"; then ./bib prcheck again (it starts at {first or step})")
                     return 1
-                say(f"prcheck: {step} passed ({time.time() - t0:.0f} s)")
-            say("prcheck: all five steps passed on these inputs; the pull request may be made")
+                say(f"prcheck: {step} passed ({rec['steps'][step].get('seconds')} s)")
+            say("prcheck: all six steps passed on these inputs; the pull request may be made")
             return 0
     except runstate.Busy as held:
         print(f"prcheck refused: another build or prcheck is running in this tree ({held})")
         return 1
+    finally:
+        for t in beside:                      # still running where a step failed: ended, and nothing on record for it
+            if t.p.poll() is None:
+                t.stop()
+                note("tests")
 
 
 def prcheck_status():
@@ -611,12 +700,27 @@ def _merge(series, a):
     return rc
 
 
+def keep_people(series, path):
+    """The persons with a name entry as an earlier run made them (sheets.People), for a patch that leaves them as the
+    tree has them: every op on a calendar entry, or naming none."""
+    from . import lives, patchcheck, runstate, sheets
+    lives.KEPT = None
+    try:
+        ops = (store.load_yaml(path) or {}).get("ops") or []
+    except Exception:                    # noqa: BLE001: patchcheck.check says what is wrong with it
+        return
+    if series.lists.get("cal") and not patchcheck.people_ops(ops, series.lists["cal"]):
+        lives.KEPT = sheets.People(sheets.surroundings(series, runstate.context()))
+
+
 def cmd_patch_check(series, a):
     """A patch held to the rules before it is handed in (tools/bib/patchcheck.py)."""
     from . import patchcheck
     bad = False
     for k, path in enumerate(a.patches):     # the series loaded for the command serves the first patch (the dry run
-        text, err = patchcheck.report(series if k == 0 else store.Series(), path, legacy=a.legacy)   # changes it)
+        series = series if k == 0 else store.Series()                                                # changes it)
+        keep_people(series, path)
+        text, err = patchcheck.report(series, path, legacy=a.legacy)
         print(text)
         bad = bad or err
     return 1 if bad else 0
@@ -675,7 +779,7 @@ def cmd_ledger(series, a):
 def cmd_dupes(series, a):
     """The likely duplicates of an entry, or of each entry a patch adds (tools/bib/dupes.py)."""
     from . import dupes
-    text, bad = dupes.report(series, a.what)
+    text, bad = quietly(lambda: dupes.report(series, a.what))
     print(text, end="")
     return 1 if bad else 0
 
@@ -1276,8 +1380,8 @@ def main(argv=None):
     x.add_argument("--force", action="store_true", help="no check first")
     x.add_argument("--resume", action="store_true", help="skip the stages a build on the same inputs finished, "
                    "and the check where one passed on them (tools/bib/runstate.py)")
-    x = sub.add_parser("prcheck", help="the steps before a pull request (S17): readme --check, check, build, pages, "
-                       "links; run again, it starts at the first step not passed on the same inputs")
+    x = sub.add_parser("prcheck", help="the steps before a pull request (S17): readme --check, check, build, the "
+                       "tests beside them, pages, links; run again, it starts at the first step not passed on the same inputs")
     x.add_argument("--status", action="store_true", help="what is on record; nothing run")
     x.add_argument("--fresh", action="store_true", help="drop the record and the build's, and run every step")
     x = sub.add_parser("hearings", help="the printed nomination hearings: all | open (a name only, for the hand file)")
@@ -1380,6 +1484,21 @@ def main(argv=None):
         return 1
 
 
+def quietly(make):
+    """make() with Python's collector of unreachable cycles held off, and what it made set aside from it: the series is
+    a million small objects that all stay, and the collector would go through them again and again as they are made."""
+    import gc
+    on = gc.isenabled()
+    gc.disable()
+    try:
+        got = make()
+        gc.freeze()
+        return got
+    finally:
+        if on:
+            gc.enable()
+
+
 def _run(a):
     if a.cmd == "git-merge":
         return cmd_git_merge(a)
@@ -1393,11 +1512,15 @@ def _run(a):
         a.ids = [t for t in a.ids if t[:1] not in "+-"]
     if a.cmd in ("check", "build", "prcheck"):   # the inputs' fingerprint before they are read (runstate.py)
         from . import runstate
-        a.fingerprint = runstate.fingerprint()
+        a.fingerprint, a.context = runstate.fingerprint(), runstate.context()       # (context: sheets.py, STYLE 3)
     if a.cmd == "prcheck":               # the series read only if a step needs it
         sys.stdout.reconfigure(line_buffering=True)
         return cmd_prcheck(store.Series, a) or 0
-    series = store.Series()
+    if a.cmd == "new-id" or a.cmd == "ledger" and a.what == "add":      # these ask only which ids are taken (ids.py)
+        from . import ids
+        series = ids.Ids()
+    else:
+        series = quietly(store.Series)
     fn = globals()["cmd_" + a.cmd.replace("-", "_")]
     return fn(series, a) or 0
 

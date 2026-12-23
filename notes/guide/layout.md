@@ -124,7 +124,11 @@ sources/vendor/           MapLibre GL JS, PMTiles and the map's font, pinned and
 build/                    generated pages (git-ignored); build/days/, the calendar's daily blocks a month a file
 .cache/run/                the records that let a run go on after a kill (git-ignored; tools/bib/runstate.py): check.json,
                           the last check passed; build-<page>.pickle and build-<page>/, the stages a build finished;
-                          prcheck.json, ./bib prcheck's steps; lock. Safe to delete: the next run starts from the beginning
+                          prcheck.json, ./bib prcheck's steps, and tests.log, what its tests printed; lock. Safe to
+                          delete: the next run starts from the beginning
+.cache/check/             what ./bib check read in each list file, kept until that file, a list or source it depends on, or
+                          the code changes (git-ignored; tools/bib/sheets.py). Safe to delete
+.cache/ids.pickle         every id in the lists, for ./bib new-id and ./bib ledger add (git-ignored; tools/bib/ids.py)
 tools/bib/                the code behind ./bib
                           (a build makes each calendar entry once for all the pages that show it the same, build.py ONCE and
                           firsts.py, and shares the pages over the processors, par.py; BIB_JOBS=1 uses one)

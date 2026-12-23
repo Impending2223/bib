@@ -150,12 +150,41 @@ def test_lock(here):
 
 @pytest.fixture
 def steps(here, monkeypatch):
-    """The five steps stubbed: each call recorded, each step's exit status set by the test."""
+    """The six steps stubbed: each call recorded, each step's exit status set by the test. The tests' suite (cli.Tests)
+    ends as soon as it is begun, unless rc["tests"] is None: then when it is stopped or its result asked for."""
     calls, rc = [], {}
     for step, fn in (("readme", "cmd_readme"), ("check", "cmd_check"), ("build", "cmd_build"), ("pages", "cmd_pages"),
                      ("links", "cmd_links")):
         monkeypatch.setattr(cli, fn, lambda series, a, step=step: calls.append(step) or rc.get(step, 0))
+
+    class Suite:
+        def __init__(self, ended):
+            calls.append("tests begun")
+            self.p, self.ended, self.over = self, ended, False
+            if rc.get("tests", 0) is not None:
+                self.end(rc.get("tests", 0))
+
+        def end(self, status):
+            self.over = True
+            self.ended(status, 1)
+
+        def poll(self):
+            return 0 if self.over else None
+
+        def result(self):
+            calls.append("tests")
+            if not self.over:
+                self.end(0)
+            return rc.get("tests") or 0
+
+        def stop(self):
+            calls.append("tests stopped")
+            self.over = True
+    monkeypatch.setattr(cli, "Tests", Suite)
     return calls, rc
+
+
+ALL = ["readme", "tests begun", "check", "build", "tests", "pages", "links"]
 
 
 def prcheck(fp, fresh=False):
@@ -166,19 +195,19 @@ def test_prcheck_starts_at_the_first_step_not_passed(steps, capsys):
     calls, rc = steps
     rc["build"] = 1                                                     # killed, or failed
     assert prcheck("fp1") == 1
-    assert calls == ["readme", "check", "build"]
+    assert calls == ["readme", "tests begun", "check", "build"]
     assert "prcheck: build failed" in capsys.readouterr().out
     rc["build"] = 0
     calls.clear()
     assert prcheck("fp1") == 0
-    assert calls == ["build", "pages", "links"]                        # readme and check passed on these inputs
+    assert calls == ["build", "pages", "links"]                        # readme, check, tests passed on these inputs
     out = capsys.readouterr().out
-    assert "prcheck: readme: passed on these inputs at" in out and "all five steps passed" in out
+    assert "prcheck: readme: passed on these inputs at" in out and "all six steps passed" in out
     calls.clear()
     assert prcheck("fp1") == 0 and calls == []                          # all passed: nothing again
-    assert prcheck("fp2") == 0 and calls == list(cli.PRSTEPS)          # other inputs: every step
+    assert prcheck("fp2") == 0 and calls == ALL          # other inputs: every step
     calls.clear()
-    assert prcheck("fp2", fresh=True) == 0 and calls == list(cli.PRSTEPS)
+    assert prcheck("fp2", fresh=True) == 0 and calls == ALL
 
 
 def test_prcheck_a_step_again_and_all_after_it(steps):
@@ -187,7 +216,7 @@ def test_prcheck_a_step_again_and_all_after_it(steps):
     assert prcheck("fp1") == 1
     rec = runstate.read_json("prcheck.json")
     assert {s: r["result"] for s, r in rec["steps"].items()} == {"readme": "passed", "check": "passed",
-                                                                 "build": "passed", "pages": "failed"}
+                                                                 "build": "passed", "tests": "passed", "pages": "failed"}
     rc["pages"] = 0
     calls.clear()
     assert prcheck("fp1") == 0 and calls == ["pages", "links"]
@@ -198,7 +227,54 @@ def test_prcheck_a_killed_step_is_run_again(steps):
     runstate.write_json("prcheck.json", {"fingerprint": "fp1", "steps": {
         "readme": {"result": "passed", "ended": "x"}, "check": {"result": "passed", "ended": "x"},
         "build": {"result": "running", "started": "x", "pid": 1}}})       # the record a kill leaves
-    assert prcheck("fp1") == 0 and calls == ["build", "pages", "links"]
+    assert prcheck("fp1") == 0 and calls == ["tests begun", "build", "tests", "pages", "links"]
+
+
+def results():
+    return {s: r["result"] for s, r in runstate.read_json("prcheck.json")["steps"].items()}
+
+
+def test_prcheck_the_tests_failed(steps, capsys):
+    """Failed before the build begins: said at once, the build not run; on record; the next run begins them again beside
+    the build. Failed while the build runs: after it."""
+    calls, rc = steps
+    rc["tests"] = 1
+    assert prcheck("fp1") == 1 and calls == ["readme", "tests begun", "check", "tests"]
+    assert "prcheck: tests failed: read the failures above" in capsys.readouterr().out
+    assert results() == {"readme": "passed", "check": "passed", "tests": "failed"}
+    calls.clear()
+    rc["tests"] = 0
+    assert prcheck("fp1") == 0 and calls == ["tests begun", "build", "tests", "pages", "links"]
+    assert set(results().values()) == {"passed"} and set(results()) == set(cli.PRSTEPS)
+
+
+def test_prcheck_the_tests_still_running(steps):
+    """A step that fails while the tests run: they are stopped, and nothing stands on record for them. A run that passes
+    waits for them after the build."""
+    calls, rc = steps
+    rc.update(tests=None, check=1)
+    assert prcheck("fp1") == 1 and calls == ["readme", "tests begun", "check", "tests stopped"]
+    assert results() == {"readme": "passed", "check": "failed"}
+    calls.clear()
+    rc["check"] = 0
+    assert prcheck("fp1") == 0 and calls == ALL[1:]
+
+
+def test_the_suite_beside(here, monkeypatch):
+    """cli.Tests itself, on a suite of the test's own: its end recorded as it comes, its log kept; stopped, its processes
+    are gone and nothing is recorded."""
+    suite = here / "suite"
+    suite.mkdir()
+    (suite / "test_a.py").write_text("def test_a():\n    assert 1 == 2, 'one is not two'\n")
+    monkeypatch.setattr(runstate, "CODE", str(suite))
+    got = []
+    t = cli.Tests(lambda rc, secs: got.append((rc, secs)))
+    assert t.result() == 1 and got[0][0] == 1 and got[0][1] > 0
+    assert "one is not two" in open(t.log, encoding="utf-8").read()
+    (suite / "test_a.py").write_text("import time\ndef test_a():\n    time.sleep(60)\n")
+    t = cli.Tests(lambda rc, secs: got.append((rc, secs)))
+    t.stop()
+    assert t.p.poll() is not None and len(got) == 1
 
 
 def test_prcheck_refused_while_another_runs(steps, capsys):

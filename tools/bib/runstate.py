@@ -86,22 +86,24 @@ def _top(root):
         return None
 
 
+def _status(top):
+    st = _git(top, "status", "--porcelain=v1", "-z", "--untracked-files=all", "--no-renames")
+    return [rec for rec in st.split(b"\0") if len(rec) >= 4]
+
+
 def _git_tree(top, h):
     try:
         h.update(_git(top, "rev-parse", "HEAD^{tree}"))
     except subprocess.CalledProcessError:        # no commit yet
         h.update(b"no-head")
-    st = _git(top, "status", "--porcelain=v1", "-z", "--untracked-files=all", "--no-renames")
-    for rec in st.split(b"\0"):
-        if len(rec) < 4:
-            continue
+    for rec in _status(top):
         path = rec[3:]
         if path.decode("utf-8", "surrogateescape") in BUILD_WRITES:
             continue
         h.update(rec[:3] + path + b"\0" + _bytes_of(os.path.join(top.encode("utf-8", "surrogateescape"), path)) + b"\n")
 
 
-def _walk_tree(root, h):
+def _walk_tree(root, h, aside=None):
     for d, ds, fs in os.walk(root):
         ds[:] = sorted(x for x in ds if x not in SKIP)
         for f in sorted(fs):
@@ -109,6 +111,8 @@ def _walk_tree(root, h):
                 continue
             p = os.path.join(d, f)
             if os.path.relpath(p, root).replace(os.sep, "/") in BUILD_WRITES:
+                continue
+            if aside and aside(os.path.relpath(p, root).replace(os.sep, "/")):
                 continue
             h.update(os.path.relpath(p, root).encode("utf-8", "surrogateescape") + b"\0" + _bytes_of(p) + b"\n")
 
@@ -129,6 +133,53 @@ def fingerprint(root=None):
             _git_tree(top, h)
         else:
             _walk_tree(r, h)
+    return h.hexdigest()
+
+
+# Under the data's root, what the check's kept sheets do not depend on (sheets.py): lists/ (its files' own digests stand
+# for them there), the records and rules of the work, the tests.
+ASIDE = ("lists/", "inbox/merged/", "inbox/superseded/", "inbox/held/", "notes/book-checks/", "notes/guide/", "rules/", "work/",
+         "archive/", "tests/", "CLAUDE.md", "README.md", "published.yaml")
+OPENED = ("inbox/", "notes/")                    # the directories with some of it aside: taken a level deeper
+
+
+def _aside(rel):
+    return rel.startswith(ASIDE) or (rel.startswith("inbox/") and rel.count("/") == 1)      # the patches waiting
+
+
+def _git_context(top, root, h):
+    pre = os.path.relpath(root, top).replace(os.sep, "/")
+    pre = "" if pre == "." else pre + "/"
+    for d in ("",) + OPENED:
+        try:
+            got = _git(top, "ls-tree", "-z", "HEAD", *([pre + d] if pre + d else []))
+        except subprocess.CalledProcessError:    # no commit yet
+            got = b""
+        for rec in got.split(b"\0"):
+            meta, _, path = rec.partition(b"\t")
+            rel = path.decode("utf-8", "surrogateescape")[len(pre):] + ("/" if b" tree " in meta else "")
+            if meta and rel not in OPENED and not _aside(rel):
+                h.update(rec + b"\n")
+    for rec in _status(top):
+        rel = rec[3:].decode("utf-8", "surrogateescape")
+        if rel.startswith(pre) and rel not in BUILD_WRITES and not _aside(rel[len(pre):]):
+            h.update(rec + b"\0" + _bytes_of(os.path.join(top.encode("utf-8", "surrogateescape"), rec[3:])) + b"\n")
+
+
+def context(root=None):
+    """A hex string for every file outside lists/ that the check's reading of one entry may depend on, the code's
+    included (sheets.py, STYLE 1): as fingerprint(), less ASIDE. None where the tree cannot be read so."""
+    root = os.path.abspath(root or store.ROOT)
+    h = hashlib.sha1(f"bib-context {FORMAT}\n".encode())
+    for r in dict.fromkeys((os.path.realpath(root), os.path.realpath(CODE))):
+        h.update(b"tree\0")
+        top = _top(r)
+        if top:
+            _git_context(os.path.realpath(top), r, h)
+        elif any(os.path.islink(os.path.join(d, x)) for d, ds, _ in os.walk(r) for x in ds):
+            return None                          # directories elsewhere, linked in (tests/ab.py's trees): not followed
+        else:
+            _walk_tree(r, h, _aside)
     return h.hexdigest()
 
 
