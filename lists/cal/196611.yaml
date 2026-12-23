@@ -666,14 +666,23 @@ entries:
     also: [republican-party]
     follows:
       - cal.1966-11-04.elections-1966
-    c: 'Waterville, Me. Nixon, asked of Johnson''s attack: "let''s disagree as gentlemen"; "We need a bipartisan program for Vietnam in which both participate, rather than just a one-party program."{1} Wallace, learning of the attack after Nixon took off, hires a jet and catches him; Nixon, "surprised" by its personal character and severity, will "continue to speak out," calls Johnson "probably the hardest-working president in this century," and says he has defended the Administration''s goal of no surrender to aggression, abroad and at home, against members of the President''s own party. Afterward, to Buchanan: "Was I too hard on him?"{2}'
+    c: 'Waterville, Me.{3} Nixon, asked of Johnson''s attack: "let''s disagree as gentlemen";{4} "We need a bipartisan program for Vietnam in which both participate, rather than just a one-party program."{5} Wallace, learning of the attack after Nixon took off, hires a jet and catches him; Nixon, "surprised" by its personal character and severity, will "continue to speak out," calls Johnson "probably the hardest-working president in this century," and says he has defended the Administration''s goal of no surrender to aggression, abroad and at home, against members of the President''s own party. Afterward, to Buchanan: "Was I too hard on him?"{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+      '5': '1'
     n: '[[w.nixon-rn]], 275–76; [[w.buchanan-greatest-comeback]], 89. After Johnson''s news conference, which Nixon answers (Nixon''s account). See [[cal.1966-11-04.elections-1966]]. Names: Nixon, Johnson, Wallace, Buchanan.'
     src:
       c: 688e8d9a
       rows:
-        - 'w.nixon-rn 275–76: 1'
+        - 'w.nixon-rn 275–76: 3, 4, 5'
         - 'w.buchanan-greatest-comeback 89: 2'
     tags: [name:nixon-richard-m, name:johnson-lyndon-b, a:place:waterville-me, name:mike-wallace, name:buchanan-patrick-j]
+    variants:
+      - unit: '4'
+        witness: w.buchanan-greatest-comeback
+        reads: the two debate "like gentlemen"
+        at: '89'
   - id: cal.1966-11-04.vietnam-force-levels
     when: Nov. 4
     date: '1966-11-04'
@@ -1560,7 +1569,7 @@ entries:
     thread: governors
     also: [elections-1966]
     c: 'Thirty-five governors elected: Republicans 23, Democrats 12.{1} Republicans took ten States, Democrats two.{2} Reagan (R) over Governor Brown in California;{3} Rockefeller (R) re-elected in New York;{4} Winthrop Rockefeller (R) in Arkansas and Kirk (R) in Florida, each State''s first Republican governor since Reconstruction; Agnew (R) over Mahoney in Maryland; Lurleen Wallace (D) in Alabama. Georgia: no majority; to the legislature.{5} Governorships after the election: 25 each.{6}'
-    n: '[Wikipedia, "1966 United States gubernatorial elections"](https://en.wikipedia.org/wiki/1966_United_States_gubernatorial_elections); each race''s figures as its article gives them, with the source it cites (the table). [[w.dallek-flawed-giant]], 339 (eight governorships to the Republicans, a 25 to 25 split of the States); [[w.hess-republican-establishment]], 2, 5 (of the fifteen Republican governorships at stake the party held all but two, Maine and Kansas, and took ten from the Democrats; Rockefeller winning a third term; the Republicans holding "half of the statehouses"); [[w.hess-republican-establishment]], 3–5 (Agnew, Governor-elect of Maryland; Florida''s first Republican governorship since Reconstruction; Reagan returning the California capitol to the party; Republican governors up from 17 to 25; not Brown, Mahoney, Arkansas, Alabama or Georgia). To check: [[w.sabato-goodbye-to-good-time]]. See [[cal.1966-11-08.elections-1966]]. Names: Brown, Reagan, Nelson Rockefeller, Winthrop Rockefeller, Kirk, Agnew, Mahoney, Lurleen Wallace.'
+    n: '[Wikipedia, "1966 United States gubernatorial elections"](https://en.wikipedia.org/wiki/1966_United_States_gubernatorial_elections); each race''s figures as its article gives them, with the source it cites (the table). [[w.dallek-flawed-giant]], 339 (eight governorships to the Republicans, a 25 to 25 split of the States); [[w.hess-republican-establishment]], 2, 5 (of the fifteen Republican governorships at stake the party held all but two, Maine and Kansas, and took ten from the Democrats; Rockefeller winning a third term; the Republicans holding "half of the statehouses"); [[w.hess-republican-establishment]], 3–5 (Agnew, Governor-elect of Maryland; Florida''s first Republican governorship since Reconstruction; Reagan returning the California capitol to the party; Republican governors up from 17 to 25; not Brown, Mahoney, Arkansas, Alabama or Georgia); [[w.buchanan-greatest-comeback]], 141 (Reagan over Brown). To check: [[w.sabato-goodbye-to-good-time]]. See [[cal.1966-11-08.elections-1966]]. Names: Brown, Reagan, Nelson Rockefeller, Winthrop Rockefeller, Kirk, Agnew, Mahoney, Lurleen Wallace.'
     src:
       c: 53d565f1
       rows:
@@ -1568,6 +1577,7 @@ entries:
         - 'w.dallek-flawed-giant 339: 6'
         - 'w.hess-republican-establishment 2, 5: 2, 4, 6'
         - 'w.hess-republican-establishment 3–5: ?'
+        - 'w.buchanan-greatest-comeback 141: ?'
     tags: [governors:1966-11-08, name:reagan-ronald, name:brown-edmund-g, name:rockefeller-nelson, name:rockefeller-winthrop, name:kirk-claude-r-jr, name:agnew-spiro-t, name:mahoney-george-p, name:wallace-lurleen-b, a:place:california, a:place:new-york-city, a:place:arkansas, a:place:florida, a:place:maryland, a:place:alabama, a:place:georgia]
     short: Agnew, Kirk, Winthrop Rockefeller
     time_range:
@@ -6986,7 +6996,7 @@ entries:
     thread: elections-1968-nixon
     c: 'Nixon inducts his staff and traveling press into "The Birdwatchers of 1966," a silver coin with Churchill''s image and a letter quoting the nineteen words Churchill used after Munich and Nixon on the road about Vietnam: "The belief that security can be obtained by throwing a small state to the wolves is a fatal delusion."'
     n: '[[w.buchanan-greatest-comeback]], 97. Made public: 2014 ([[w.buchanan-greatest-comeback]], 97). Names: Nixon.'
-    tags: [name:nixon-richard-m]
+    tags: [name:nixon-richard-m, ok:fields-place]
   - id: cal.1966-11.elections-1968-nixon-2
     when: Nov., after the 8th
     date: 1966-11

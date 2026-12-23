@@ -3432,3 +3432,20 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - The Washington Assessment Team's report on Central America (XII, doc. 84 n.2, not found): `cal.1961-04.latin-america-2`.
 ### Names not settled
 - "Moore of Wilson Packing Co.", de la Torre (XII, doc. 173) and Sengier (XX, doc. 125): first names not given; `cal.1961-09-26.latin-america-2`, `cal.1961-09-27.latin-america-3`, `cal.1961-09-27.congo`.
+
+## Buchanan, The Greatest Comeback, pp. 1-161 (b18-buchanan-1, merged Dec. 23, 2026)
+
+- The witnesses of pp. 48-97 (Broder, Oct. 21, 1966; Wicker's Washington story; Schlesinger's essay; Nixon's "If Mob Rule Takes Hold"): to read.
+- Broder, Washington Post, Sept. 7, 1966, against the Herald Tribune's Aug. 25 account (cal.1966-08-24.republican-party).
+- Romney-Goldwater letters in the New York Times (cal.1967-11-28.republican-party-2).
+- John Whitaker's reminiscences, for Nixon's lecture on the plane (p. 34).
+
+Undated in the book, for another source:
+
+- Nixon's gossip and the senator stories told before Pat and Tricia Nixon (p. 109); "Don't send me a problem without sending me the solution" (p. 149); "Or am I wrong?" (p. 140).
+- Buchanan and Anderson with Friedman, McCracken, Burns and Greenspan; Crane's regular calls (pp. 137-138).
+- McCarthy to Buchanan on a citizen's three duties (p. 147); Kissinger, by Haig, "Nixon's gone mad" (p. 137); Reagan's remark on Capote (p. 144); Pegler on Pearson (p. 143).
+- Kempton on Nixon and Eisenhower, "part of my youth" (p. 158); Navasky on New York intellectuals; Nixon and Keyes; Nixon's habits toward Jews, Catholics, gays, professors (pp. 154-156).
+- Nixon's appointments of Stein and Burns (p. 154): the dates from the record.
+- Nixon's eulogy of Mar. 30, 1969, and Eisenhower's death: the Public Papers.
+- "Loyalists he knew were gay" (pp. 155-156), a trait with no date.
