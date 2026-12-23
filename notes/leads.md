@@ -2705,3 +2705,28 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - cal.1964-07-05, the 92-centner wheat of 1962–63 and Lyuba Li's 2,000 centners (78): neither variety nor crop named.
 - Khrushchev at the Tyuratam range, late Sept. 1964 (175, n.45): told in cal.1964-10-03 by his own word; an entry of its own once dated from another source.
 - Editors' notes: Hammer and Ford or Lenin in the 1920s (n.127) and Przhevalsky's travels (n.80) are outside the span.
+
+## Civil rights hearings, S. 1731, Aug.-Sept. 1963 (s1731-3, merged Dec. 23, 2026)
+
+### Sources not reached
+
+- cal.1963-08-08.civil-rights-bill-7: whether the Judiciary Committee sat on Aug. 9 (recessed to 10:30 a.m.; no sitting printed): the Daily Digest.
+- cal.1963-08-09.civil-rights-bill-2, cal.1963-08-13.civil-rights-bill-2, cal.1963-08-20.civil-rights-bill: the texts of Keating's and Ribicoff's amendments; Ribicoff's statement, 109 Cong. Rec. 14027; the remarks of Aug. 20, pp. 14547-48.
+- cal.1963-08-22.civil-rights-bill: the committee print of the revised title VI, and its day.
+- cal.1963-08-23.civil-rights-bill-2: the day of Ervin's floor speech on titles VI and VII: the Record, August 1963.
+- cal.1963-08-23.civil-rights-bill: the day Satterfield's pamphlet was issued.
+- cal.1963-08-23.civil-rights-bill-8: the builder, authority and day of the cancelled loan guarantee (387): the press, July-Aug. 1963.
+- cal.1961.voting-rights: the Civil Rights Commission's 1961 Report, vol. 6, pp. 15-24, and its day.
+- cal.1963-01-24.civil-rights-the-executive, cal.1963-03-27.civil-rights-the-executive: the New Orleans engineers' directive and revision (read only as Ervin quotes them).
+- cal.1963-08-20.civil-rights-the-executive, cal.1963-08-23.civil-rights-the-executive: the contractor's letter, Ervin's telegram and letter to HHFA, the agency's letter to Sikes, the Elizabeth City specification ("page 6213").
+- cal.1963-09-06.desegregation-schools, cal.1963-09-07.desegregation-schools-2: Baker's opinion; Allen's Malverne order and its day; which union threatened to strike: the New York papers of Sept. 6-7.
+- cal.1963-08-02.desegregation-schools: the day the Balaban-Gottlieb suit was filed and its outcome (answer due Aug. 20).
+- cal.1963-01-29.desegregation-schools: the Gary findings and order, due by Feb. 11, 1963 (315): the court's record.
+- cal.1963-09-26.civil-rights-bill: Greene's letter to Kiernan (not printed).
+
+### Units no source read dates
+
+- *Briggs v. Elliott*, 132 F. Supp. 776, and the *Brown* decree of 1955: outside the span; named only.
+- The federal hiring survey Kennedy cites (413), and whether Marshall's Birmingham visit "last May" is told in the May 1963 entries.
+- Judge Marovitz (394): the record gives no first name; the register's Abraham L. Marovitz to be confirmed from the Senate's 1963 nominations.
+- The Labor Department's jobless figures Ervin gives (419): check against the monthly figures of mid-1963.

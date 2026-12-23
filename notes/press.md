@@ -18,3 +18,10 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1964-05-26 | *Pravda* | article, Pustovoit on the sunflower | best seed and rotation would raise yields by a fifth | [[w.khrushchev-1964-stenogrammy]], 449 n.4
 1964-06-27 | *Sel'skaya zhizn'* | article, Davtyan, hydroponics in open ground | an experiment with vegetables | [[w.khrushchev-1964-stenogrammy]], 450 n.16
 1964-09-05 | *Pravda* | decree printed | egg and poultry-meat production on an industrial basis | [[w.khrushchev-1964-stenogrammy]], 454 n.63
+1961-05-26 | *Wall Street Journal* | article | construction contracts in the Atlanta Federal Reserve district down against a slight national rise | *Civil Rights: The President's Program, 1963*, 424 n.3 (cited); run s1731-3
+1963-07-11 | *New York Herald Tribune* | editorial | racial quotas "as un-American as discrimination itself" | *Civil Rights: The President's Program, 1963*, 301 (quoted); run s1731-3
+1963-07-18 | *New York Times* | editorial on the quota system | quotas in jobs and schools unjust; better schools for Negroes | *Civil Rights: The President's Program, 1963*, 301 (reprinted); run s1731-3
+1963-07-19 | *Evening Star* (Washington) | column, David Lawrence, "False Theories of Integration" | quotas impractical; Northern papers beginning to see it | *Civil Rights: The President's Program, 1963*, 300-01 (reprinted); run s1731-3
+1963-08-02 | *New York Times* | article, Leonard Buder, "Suit for White Pupils Charges Discrimination" | the Brooklyn parents' suit against the zoning of Junior High 275 | *Civil Rights: The President's Program, 1963*, 316 (reprinted); run s1731-3
+1963-08-07 | Associated Press | dispatch from Stanford, "School Desegregation Seen Harming Students" | Hillson against busing to break segregation | *Civil Rights: The President's Program, 1963*, 300 (reprinted); run s1731-3
+1963-09-07 | *Washington Star* | report, "School Racial Balance Plan Upset by Court" | Justice Baker's ruling and the Malverne order | *Civil Rights: The President's Program, 1963*, 393-94 (reprinted); run s1731-3
