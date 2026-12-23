@@ -2732,3 +2732,11 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - The day of the vote of the 1963 law on strike notice in public services (p. 115 n.1): Journal officiel, lois, 1963; `cal.1963-07-29.france-10`.
 - The Council of Ministers' communiqués of Sept. 12, 1962, Sept. 12, 1963, and Oct. 21, 1964, and Peyrefitte's speech of June 27, 1963 (not held): *La politique étrangère de la France* and the press of the day.
 - The king de Gaulle answered at Athens: the volume names Constantine II, the calendar has King Paul reigning in Sept. 1963; the Greek or French press of May 16, 1963; `cal.1963-05-16.france`.
+## FRUS reading list 1966-01-1 (frus-1966-01-1, merged Dec. 23, 2026)
+- Telegram 1073 from Warsaw, Dec. 30, 1965 (FRUS 1964–68, III, 751–753), which Lodge answers in cal.1966-01-01.vietnam-diplomacy: not read.
+- The Kennedy Round's procedures of March, July and Sept. 1965 are told in cal.1966-01-03.trade from Wyndham White's report alone: FRUS 1964–68, VIII's earlier documents for their records.
+- Humphrey to Johnson, Jan. 5, 1966, on Taipei, and telegram 722 from Taipei, Jan. 3 (FRUS 1964–68, XXX, doc. 116 n.2): not read; cal.1966-01-01.taiwan.
+- Shelepin's speeches at Hanoi, Jan. 1966 (FRUS 1964–68, XIV, doc. 146, para 8 and n.5): not read; cal.1966-01-07.vietnam-diplomacy-2.
+- "Ambassador Roosevelt" in FRUS 1964–68, IX, doc. 116: tagged James Roosevelt with a Check; cal.1965-12-08.united-nations.
+- Who Korea's Defense Minister and Deputy Premier were, Jan. 1966 (FRUS 1964–68, XXIX, pt. 1, docs. 69, 71), and which Bernstein (AID, Seoul): cal.1966-01-04.japan-and-korea-korean-troops, cal.1966-01-05.japan-and-korea-korean-troops-2.
+- Which Jiménez was named Dominican Defense Minister (FRUS 1964–68, XXXII, docs. 154, 156): cal.1966-01-05.latin-america-dominican-republic-2, cal.1966-01-06.latin-america-dominican-republic-3.
