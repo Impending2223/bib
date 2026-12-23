@@ -15,6 +15,7 @@ works/<letter>.yaml       the works catalogue: one card a work, by the first let
 inbox/                    patch files waiting to be merged
 congress/<NN>.yaml        each Congress at its opening (87–93), on build/congress.html ("Elections"): House by state and
                           district (0 = at large), Senate by state and class
+congress/religion-1960.yaml  each Member's religion, 86th Congress, from CQ (kept by hand; tools/bib/religion.py)
 congress/geo.json         district and state shapes, projected and simplified
 elections/<YYYY>.yaml     President, House and Senate returns, 1956–74 (generated; never edit)
 elections/readings/<YYYY>.yaml  figures read by eye from the Clerk's pages, with a note on each ruling
