@@ -27,14 +27,6 @@ ops:
     add:
     - 17 UST 1966 (cited by FRUS 1964–68, XI, doc. 133)
 - add-words:
-    id: cal.1966-05-27.france-3
-    after: end
-    words: By Lucet's account he also tells Lucet the United States wants to move aircraft and materiel out of France, and asks France to name someone to discuss it.
-    text: Circular telegram from the Department of State, June 6, [FRUS 1964–68, XII, doc. 59](https://history.state.gov/historicaldocuments/frus1964-68v12/d59)
-- check:
-    id: cal.1966-05-27.france-3
-    text: 'Check: the day Rusk raised the aircraft and materiel.'
-- add-words:
     id: cal.1966-06-05.europe-and-the-alliance
     after: end
     words: Fanfani finds little divergence among the others of the Fourteen.
@@ -109,3 +101,8 @@ ops:
     - Hand
     tags:
     - name:hand-frank-m
+- follows:
+    id: cal.1966-06-06.europe-and-the-alliance-3
+    remove:
+    - cal.1966-06-06.west-germany
+    why: it is a part of that entry, and a part follows only its siblings

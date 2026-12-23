@@ -44,7 +44,7 @@ Rows for the unprinted records the footnotes cite are in `inbox/witnesses/2026-1
 
 ### Sources not reached
 - The records behind each "To check:" of this patch.
-- FRUS 1964-68, XXXI, doc. 127 (Martin's telegram 1836: the situation "at the mercy of accidents"), cited by doc. 128; not in this list; see cal.1966-06-07.latin-america.
+- FRUS 1964-68, XXXI, doc. 127 (Martin's telegram 1836: the situation "at the mercy of accidents"), cited by doc. 128; not in this list; see cal.1966-06-07.latin-america-argentina.
 - FRUS 1964-68, XXV, doc. 344 (the instruction Locke covers, Deptel 610), cited by doc. 348; see cal.1966-06-09.pakistan-5.
 - FRUS 1964-68, IX, doc. 290 (TAGG 3506), cited by doc. 319.
 - Mosher and Harr, Programming Systems and Foreign Affairs Leadership, 146-171: the Hitch committee's meetings and report, the days not given in XXXIII, doc. 80 n.2; see cal.1966-06.transition-and-staff.

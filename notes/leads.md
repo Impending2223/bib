@@ -4096,3 +4096,14 @@ Undated in the book, for another source:
 - Wiesner's letter to Johnson on linking the two desalting projects (XXXIV, doc. 148): no date given.
 - Goldberg's approach to the Israelis on the refugees: no record found (`cal.1966-06-03.middle-east`).
 - The given names of the Falange's Romero and General Thắng.
+
+## FRUS June 1-6, 1966 (frus-1966-06-1, Sonnet and Haiku readers, merged Dec. 23, 2026)
+- FRUS 1964-68, XXV, doc. 343 n.2 and n.4: Rusk's memorandum of May 30 and CIA's memorandum on the border disturbances (not found), not printed; which of "Yes" and "No" Johnson checked on an Ayub letter: `cal.1966-06-02.pakistan`.
+- FRUS 1964-68, XXV, doc. 344 n.3: Rawalpindi telegram 737: `cal.1966-06-07.pakistan`.
+- FRUS 1964-68, XXV, doc. 535: King Zahir Shah's last visit to the United States, with Indiana, undated; no entry for it found: `cal.1966-06-01.afghanistan`; n.5, Steeves's memorandum to Maiwandwal on the Helmand, not found: `cal.1966-06-01.afghanistan-2`.
+- FRUS 1964-68, XII, doc. 123 n.3: the telegram with the text of Fanfani's Eximbank aide-mémoire, not found: `cal.1966-06-05.europe-and-the-alliance-5`.
+- FRUS 1964-68, XII, doc. 333: the memorandum of conversation of June 21 and William Bundy's of June 22 with Ronning, not printed: `cal.1966-06-21.vietnam-diplomacy`.
+- FRUS 1964-68, XIII, doc. 173 n.2: the Acheson group's Tab A, not printed: `cal.1966-06-03.europe-and-the-alliance-3`.
+- FRUS 1964-68, XXIV, doc. 619: only the conclusions of SNIE 70-66 printed: `cal.1966-06-02.south-africa`.
+- FRUS 1964-68, XXXIII, doc. 383 n.2: Saunders's "Forward Planning: United Nations" (Apr. 25), not printed: `cal.1966-04-25.united-nations`.
+- FRUS 1964-68, XXXIV, doc. 47 n.3: Deptel 1285 to Brussels on ELDO, not found: `cal.1966-05-16.space`; doc. 84, the INTELSAT resolution of May 27, not printed: `cal.1966-05-27.space`.

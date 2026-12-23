@@ -79,3 +79,7 @@ Graver faults:
 - XII 59: Ball's question whether the French now proposed rather than decided, and Lucet's yes, were missing, and April 1 was run into Ball's offer.
 
 For the merger: cal.1966-06-06.france-3 of frus-1966-06-5-sonnet (XIII, doc. 181) tells the same talk on wartime facilities as this patch's cal.1966-06-06.france-2; join them.
+
+## Merged, Dec. 23, 2026
+
+Folded into entries already in: cal.1966-05-27.france-3 into cal.1966-05-27.france (a cite); cal.1966-05-16.space-3 into cal.1966-05-16.space. The Argentina entries went to latin-america-argentina and are renamed (`cal.<date>.latin-america-argentina[-n]`); east-germany is in `also:` of the two SPD-SED debate entries and the UN application. cal.1966-06-06.europe-and-the-alliance-3 lost its `follows:` on its own parent. cal.1966-06-03.space-3 is marked perhaps cal.1966-06-03.britain. The 34 duplicate flags were each a distinct unit. Press lines: none.
