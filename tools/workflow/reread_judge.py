@@ -3,7 +3,9 @@ JUDGE/judge/, outside the repository; the key (which arm is P) under notes/rerea
 
     python3 tools/workflow/reread_judge.py lines              every arm's entries that the reading made or changed
     python3 tools/workflow/reread_judge.py batches            the batch files, the Opus judge's fifth, the prompts, the key
+    python3 tools/workflow/reread_judge.py second             the second round: earlier versions of lines, with their finished ones
     python3 tools/workflow/reread_judge.py check MODEL NN     one judge's answers for a batch: complete and well formed
+                                                              (MODEL sonnet, opus or second)
 
 1. An arm's entries on a document: those of its merged tree (after the merge) that are new or changed against the
    starting commit and cite the document by its address. An older entry that either arm cites for the document is shown
@@ -209,6 +211,115 @@ def batches():
     write("opus", [i for i in items if drawn(i[1])], SIZE)
 
 
+def versions(arm, lst):
+    """{version: {id: entry}} of the Sonnet reader's patch: "handin", and for arm b "before" (the reread)."""
+    s = rt.src(lst)
+    paths = {"handin": os.path.join(rt.DIRS[arm], s + "-sonnet", "inbox", "%s-%s-sonnet.yaml" % (rt.DAY, s))}
+    if arm == "b":
+        paths["before"] = os.path.join(rt.OUT, "before", lst + ".yaml")
+    out, base = {}, os.path.join(rt.DIRS["b"], "blank")
+    for v, p in paths.items():
+        with open(p, encoding="utf-8") as f:
+            ops = yaml.load(f, LOAD)["ops"]
+        res = {}
+        for o in ops:
+            (op, x), = o.items()
+            if op == "add" and not x["entry"]["id"].startswith("cal.thread"):
+                res[x["entry"]["id"]] = short(x["entry"])
+            elif op == "add-words":
+                e = res.get(x["id"])
+                if not e:
+                    rel = "lists/cal/%s.yaml" % x["id"][4:11].replace("-", "")
+                    e = short(cal(base, rel)[x["id"]])
+                c, at, w = e["c"], x.get("after") or "end", " ".join(str(x["words"]).split())
+                k = c.index(at) + len(at) if at != "end" and at in c else len(c)
+                text = str(x.get("text") or x.get("item") or "")
+                res[x["id"]] = dict(e, c=(c[:k].rstrip() + " " + w + " " + c[k:].lstrip()).strip(),
+                                    docs=sorted(set(e["docs"]) | set(DOC.findall(text))))
+        out[v] = res
+    return out
+
+
+def same(a, b):
+    return " ".join(mask(a).split()) == " ".join(mask(b).split())
+
+
+def second():
+    """Every earlier version of a line that differs from the merged tree's, with the merged line, document by document."""
+    os.makedirs(DIR, exist_ok=True)
+    acts = collections.defaultdict(list)
+    with open(os.path.join(ref.OUT, "acts.jsonl"), encoding="utf-8") as f:
+        for x in f:
+            r = json.loads(x)
+            acts[r["doc"]].append(r)
+    items, rnd = [], random.Random(SEED + 1)
+    for lst in ref.LISTS:
+        early, late = [], []
+        for arm in "ab":
+            with open(os.path.join(OUT, "lines-%s-%s.json" % (arm, lst))) as f:
+                fin = json.load(f)
+            seen = {}
+            for v, es in versions(arm, lst).items():
+                for i, e in es.items():
+                    if i in fin and same(fin[i]["c"], e["c"]):
+                        continue
+                    k = (i, " ".join(mask(e["c"]).split()))
+                    if k in seen:
+                        seen[k]["vs"].append(v)
+                        continue
+                    seen[k] = dict(e, id=i, vs=[v], arm=arm)
+                    early.append(seen[k])
+                    if i in fin and not any(x["id"] == i and x["arm"] == arm for x in late):
+                        late.append(dict(fin[i], id=i, vs=["merged"], arm=arm))
+        graded = set()
+        for key, text in ref.docs(lst):
+            k = key.split(":", 1)[1]
+            sets = [("early", [e for e in early if k in e["docs"]]), ("late", [e for e in late if k in e["docs"]])]
+            if not sets[0][1]:
+                continue
+            rnd.shuffle(sets)
+            for _, es in sets:
+                rnd.shuffle(es)
+            items.append((lst, key, text, acts[key], sets, graded))
+    rows, cur, bno, have = [], [], 1, 0
+    prompt = PROMPT[:PROMPT.index("For every act a set tells that the list lacks")] + PROMPT[PROMPT.index("Write the answers with"):]
+
+    def flush():
+        with open(os.path.join(DIR, "second-%02d.txt" % bno), "w", encoding="utf-8") as f:
+            f.write("\n\n".join(cur) + "\n")
+        with open(os.path.join(DIR, "prompt-second-%02d.md" % bno), "w") as f:
+            f.write(prompt.format(rules=os.path.join(ref.JUDGE, "rules.md"), batch=os.path.join(DIR, "second-%02d.txt" % bno),
+                                  out=answers("second", bno)))
+    for lst, key, text, al, sets, graded in items:
+        ln = len(text) + sum(len(e["c"]) + 80 for _, es in sets for e in es)
+        if cur and have + ln / 2 > SIZE:
+            flush()
+            cur, bno, have = [], bno + 1, 0
+        n = len(cur) + 1
+        out = ["=" * 100, "DOCUMENT %d" % n, re.sub(r"\nentries of its days:.*", "", text), "", "-- ACTS of document %d" % n]
+        for j, a in enumerate(al, 1):
+            out.append("%d.%d  %s | %s | %s" % (n, j, a["day"], a["who"], a["act"]))
+            out += ["      point %d: %s" % (q, p) for q, p in enumerate(a["points"], 1)]
+            rows.append([bno, "act", "%d.%d" % (n, j), a["id"], lst, key, "", ""])
+        for s, (_, es) in zip("PQ", sets):
+            out += ["", "-- SET %s of document %d" % (s, n)]
+            for j, e in enumerate(es, 1):
+                g = (e["arm"], e["id"], e["vs"][0])
+                name, ctx = "%d%s%d" % (n, s, j), g in graded
+                graded.add(g)
+                out.append("%s%s  %s (%s)%s: %s" % (name, " [context]" if ctx else "", e["when"], e["date"],
+                                                   " at " + str(e["place"]) if e["place"] else "", mask(e["c"])))
+                rows.append([bno, "context" if ctx else "entry", name, e["id"], lst, key, e["arm"], "+".join(e["vs"])])
+        cur.append("\n".join(out))
+        have += ln
+    flush()
+    with open(os.path.join(OUT, "key-second.tsv"), "w", newline="") as f:
+        w = csv.writer(f, delimiter="\t", lineterminator="\n")
+        w.writerow(["batch", "kind", "name", "id", "list", "doc", "arm", "state"])
+        w.writerows(rows)
+    print("second", bno, "batches,", len(items), "documents,", sum(r[1] == "entry" for r in rows), "lines")
+
+
 def rows_of(kind, n):
     with open(os.path.join(OUT, "key-%s.tsv" % kind), newline="") as f:
         return [r for r in csv.DictReader(f, delimiter="\t") if int(r["batch"]) == int(n)]
@@ -247,4 +358,4 @@ def check(kind, n):
 
 
 if __name__ == "__main__":
-    globals()[{"lines": "lines", "batches": "batches", "check": "check"}[sys.argv[1]]](*sys.argv[2:])
+    globals()[{"lines": "lines", "batches": "batches", "second": "second", "check": "check"}[sys.argv[1]]](*sys.argv[2:])
