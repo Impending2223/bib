@@ -4098,3 +4098,10 @@ Undated in the book, for another source:
 - Pompidou's investiture debate (April 1962): DDF 1962, I, 641 n.1 sends to L'Année politique 1962, p. 50 (cal.1962-06-20.france-7).
 - Gizenga: the announcement of his death (DDF 1962, I, 612 n.1) is dated only June (cal.1962-06.congo).
 - The unprinted telegrams and notes the volume's notes name (the witness rows): French Foreign Ministry archives.
+
+## DDF 1962, I, nos. 189-201 (ddf-1962-1-r09, merged Dec. 23, 2026; nos. 191 and 195 not on the run's list)
+
+- France's case at the International Court on the Congo expenses (DDF 1962, I, 654): the day of its filing is not given (cal.1962-06-23.congo-2). Where: the Court's pleadings, *Certain Expenses*.
+- The Lao royal ordinance on the armed forces (686, "recent"), told in cal.1962-06-28.laos-2: its own day. Where: the Lao official record.
+- The Romanian-Dahomeyan economic agreement of 1961 (688): partner and day lost in decipherment (cal.1962-06-29.dahomey-2).
+- The unprinted telegrams, notes and despatches the volume's notes name, and the Documentation française nos. 01256, 01260 and 01265 (the witness rows): not held.

@@ -4413,7 +4413,7 @@ entries:
     place: washington
     thread: berlin-and-vienna
     c: 'Rusk and Dobrynin alone, 2:34 p.m., on the talks begun at Geneva.{1} No "new round of talks" in Washington taken for granted. The Soviet paper on access unacceptable while tied to the withdrawal of Western forces from West Berlin.{2} By Dowling''s account to Lahr, general, nothing beyond Geneva: Rusk proposed examining access further, the Western forces'' presence not negotiable; Dobrynin did not see why West Berlin mattered so much. Lilienfeld reports from Washington that the papers prepared for the round were not handed over.{3}'
-    n: '[FRUS 1961–63, XV, doc. 39](https://history.state.gov/historicaldocuments/frus1961-63v15/d39). [[w.rusk-as-i-saw-it-1990]], 226–27 (the talks with Dobrynin, mid-April to late May); [[w.akten-zur-auswartigen-politik]], no. 172, 796–797 n.8. [[w.ddf-1962]], I, no. 172, 569 n.3 (the Apr. 16 talk). See [[cal.1962-03-11.berlin-and-vienna]]. Names: Rusk, Dobrynin, Dowling, Lahr, Lilienfeld.'
+    n: '[FRUS 1961–63, XV, doc. 39](https://history.state.gov/historicaldocuments/frus1961-63v15/d39). [[w.rusk-as-i-saw-it-1990]], 226–27 (the talks with Dobrynin, mid-April to late May); [[w.akten-zur-auswartigen-politik]], no. 172, 796–797 n.8. [[w.ddf-1962]], I, no. 172, 569 n.3 (the Apr. 16 talk). [[w.ddf-1962]], I, no. 193, 661 n.4 (the Washington meeting). See [[cal.1962-03-11.berlin-and-vienna]]. Names: Rusk, Dobrynin, Dowling, Lahr, Lilienfeld.'
     src:
       c: 6f56ac41
       rows:
@@ -4422,6 +4422,7 @@ entries:
         - 'via x.1984.rusk-interviews-with-richard-rusk: 1'
         - 'w.akten-zur-auswartigen-politik no. 172, 796–797 n.8: 3'
         - 'w.ddf-1962 I, no. 172, 569 n.3: ?'
+        - 'w.ddf-1962 I, no. 193, 661 n.4: ?'
     tags: [name:rusk-dean, name:dobrynin-anatoly, a:place:geneva, a:place:washington, a:place:west-berlin, name:dowling-walter-c, name:lahr-rolf, name:lilienfeld-georg-von]
   - id: cal.1962-04-16.vietnam
     when: Apr. 16
@@ -6261,10 +6262,11 @@ entries:
     date: '1962-04-23'
     place: washington
     thread: berlin-and-vienna
+    also: [soviet-union]
     c: Rusk and Dobrynin meet again on Berlin.
-    n: '[[w.ddf-1962]], I, no. 134, 438 n.3. [[w.ddf-1962]], I, no. 172, 569 n.3. Names: Rusk, Dobrynin.'
+    n: '[[w.ddf-1962]], I, no. 134, 438 n.3. [[w.ddf-1962]], I, no. 172, 569 n.3. [[w.ddf-1962]], I, no. 193, 661 n.4. Names: Rusk, Dobrynin.'
     tags: [name:rusk-dean, name:dobrynin-anatoly]
-    aliases: [cal.1962-04-23.berlin-and-vienna-2]
+    aliases: [cal.1962-04-23.berlin-and-vienna-2, cal.1962-04-23.berlin-and-vienna-3]
   - id: cal.1962-04-23.united-nations
     when: Apr. 23
     date: '1962-04-23'
@@ -7347,10 +7349,20 @@ entries:
     date: '1962-04-27'
     place: washington
     thread: berlin-and-vienna
-    c: Rusk and Dobrynin on Berlin. Dobrynin seems interested in a modus vivendi and comments favorably on the American statement of the case.
-    n: '[[w.ddf-1962]], I, no. 140, 455 and n.2, Rusk''s account at Athens, May 3. [[w.ddf-1962]], I, no. 172, 569 n.3. Made public: [[w.ddf-1962]] (1998). Names: Rusk, Dobrynin.'
+    also: [soviet-union]
+    c: Rusk and Dobrynin on Berlin.{2} Dobrynin seems interested in a modus vivendi and comments favorably on the American statement of the case.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.ddf-1962]], I, no. 140, 455 and n.2, Rusk''s account at Athens, May 3. [[w.ddf-1962]], I, no. 172, 569 n.3. [[w.ddf-1962]], I, no. 193, 661 n.4 (the meeting). Made public: [[w.ddf-1962]] (1998). Names: Rusk, Dobrynin.'
+    src:
+      c: 8493651f
+      rows:
+        - 'w.ddf-1962 I, no. 140, 455 and n.2, Rusk''s account at Athens, May 3: 2, 3'
+        - 'w.ddf-1962 I, no. 172, 569 n.3: 2, 3'
+        - 'w.ddf-1962 I, no. 193, 661 n.4: 2'
     tags: [name:rusk-dean, name:dobrynin-anatoly]
-    aliases: [cal.1962-04-27.berlin-and-vienna-3]
+    aliases: [cal.1962-04-27.berlin-and-vienna-3, cal.1962-04-27.berlin-and-vienna-4]
   - id: cal.1962-04-27.atomic-power
     when: Apr. 27
     date: '1962-04-27'
