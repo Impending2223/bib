@@ -109,11 +109,12 @@ entries:
     date: '1963-10-01'
     thread: elections-1964
     c: 'Nixon, to the New York press: he refused an "implied" request from Rockefeller for his support for President, a month before at Rockefeller''s apartment.'
-    n: '[[w.novak-agony-of-the-g]], 230–31 (that autumn, by letter to close associates: "it is best for our friends not to become committed"). See [[cal.1963-09.elections-1964-4]]. Names: Nixon, Rockefeller.'
+    n: '[[w.novak-agony-of-the-g]], 230–31 (that autumn, by letter to close associates: "it is best for our friends not to become committed"); [[w.witcover-resurrection-of-richard-nixon]], 56 (Rockefeller''s remark of Nixon''s candidacy). See [[cal.1963-09.elections-1964-4]]. Names: Nixon, Rockefeller.'
     src:
       c: efaf750d
       rows:
         - 'w.novak-agony-of-the-g 230–31: all'
+        - 'w.witcover-resurrection-of-richard-nixon 56: ?'
     tags: [name:nixon-richard-m, name:rockefeller-nelson, a:place:new-york-city]
   - id: cal.1963-10-01.goldwater
     when: Oct. 1
@@ -9297,13 +9298,14 @@ entries:
     place: eugene
     thread: elections-1964
     also: [republican-party]
-    c: Eugene, the Western States Republican Conference. Rockefeller again challenges Goldwater to debate.
-    n: '[[w.white-suite-3505]], 222. See [[cal.1963-07-17.elections-1964]]. Names: Rockefeller, Goldwater.'
+    c: Eugene, the Western States Republican Conference. Rockefeller again challenges Goldwater to debate.{1} At a press conference there Rockefeller says Nixon is a candidate for the 1964 nomination, whatever Nixon says.{2}
+    n: '[[w.white-suite-3505]], 222; [[w.witcover-resurrection-of-richard-nixon]], 56. See [[cal.1963-07-17.elections-1964]]. Names: Rockefeller, Goldwater, Nixon.'
     src:
-      c: d468e5ec
+      c: f1d11061
       rows:
-        - 'w.white-suite-3505 222: all'
-    tags: [name:rockefeller-nelson, name:goldwater-barry-m, state:or, a:place:eugene]
+        - 'w.white-suite-3505 222: 1'
+        - 'w.witcover-resurrection-of-richard-nixon 56: 2'
+    tags: [name:rockefeller-nelson, name:goldwater-barry-m, state:or, a:place:eugene, name:nixon-richard-m]
   - id: cal.1963-10-12.goldwater
     when: Oct. 12
     date: '1963-10-12'
@@ -12531,11 +12533,12 @@ entries:
     place: dallas
     thread: right-and-the-military
     c: Stevenson in Dallas for UN Day. Heckled, spat on, struck on the head with a placard.{1} Walker's "U.S. Day" rally the night before.{2}
-    n: '[[w.peirce-great-plains-states-of]], 343 (Stevenson''s abuse, October 1963). To check: [[w.minutaglio-dallas-1963]]; [[w.miller-nut-country]]; [[w.manchester-death-of-a-president]]; [[w.martin-adlai-stevenson-and-the]]. See [[cal.1961-03.right-and-the-military]]. Names: Stevenson, Walker.'
+    n: '[[w.peirce-great-plains-states-of]], 343 (Stevenson''s abuse, October 1963); [[w.witcover-resurrection-of-richard-nixon]], 58 (Stevenson struck by a placard and spat upon). To check: [[w.minutaglio-dallas-1963]]; [[w.miller-nut-country]]; [[w.manchester-death-of-a-president]]; [[w.martin-adlai-stevenson-and-the]]. See [[cal.1961-03.right-and-the-military]]. Names: Stevenson, Walker.'
     src:
       c: 8302ae55
       rows:
         - 'w.peirce-great-plains-states-of 343: 1'
+        - 'w.witcover-resurrection-of-richard-nixon 58: 1'
     tags: [name:stevenson-adlai-e, name:walker-edwin-a, a:place:dallas]
     short: Stevenson in Dallas
   - id: cal.1963-10-24.cuba
@@ -16219,3 +16222,94 @@ entries:
     thread: jobs-and-wages-farm-workers
     c: House, 173–158, passes H.R. 8195, carrying the Mexican farm labor program one year, through December 1964. Republicans 101–41, Democrats 72–117 (Northern 17–99, Southern 55–18).
     n: '[[w.cq-weekly-report]], Nov. 1, 1963, 1890.'
+  - id: cal.1963-10.elections-1964-5
+    when: Oct., first week
+    date: 1963-10
+    at: before 1963-10-01
+    place: gettysburg
+    thread: elections-1964
+    also: [republican-party]
+    c: 'Eisenhower to the Associated Press at Gettysburg: Nixon has told him he is out of the race of 1964, "but I suppose that if suddenly there was a wave of support that threw him again into the race, there would be no question about his capacity to perform the job."'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 56. Names: Nixon, Eisenhower.'
+    tags: [name:nixon-richard-m, name:eisenhower-dwight-d]
+  - id: cal.1963-10.elections-1964-6
+    when: Oct., first week
+    date: 1963-10
+    at: before 1963-10-01
+    thread: elections-1964
+    also: [soviet-union, republican-party, trade]
+    c: Nixon calls Kennedy's decision to sell wheat to the Soviet Union "the major foreign policy mistake of this administration, even more serious than . . . the Bay of Pigs. What we're doing is subsidizing Khrushchev at a time he is in deep economic trouble."{1} He says it in another foreign-policy speech.{2}
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 56. Names: Nixon. Check: the day; Witcover puts it the day after Eisenhower''s interview in the first week of October, and Kennedy announced the sale on Oct. 9.'
+    src:
+      c: d60bd519
+      rows:
+        - 'w.witcover-resurrection-of-richard-nixon 56: 1, 2'
+    tags: [name:nixon-richard-m, ok:fields-place]
+  - id: cal.1963-10.elections-1964-7
+    when: Oct.
+    date: 1963-10
+    thread: elections-1964
+    also: [republican-party, goldwater]
+    c: Nixon has been at dinners with business leaders and former political associates, asking them to stay uncommitted until the nomination picture clears. Evans and Novak report State leaders committed to Goldwater turning uncommitted at Nixon's request; it looks to some like a stop-Goldwater effort.
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 56. Names: Goldwater, Nixon, Evans, Novak. Check: the days of the dinners and of the column.'
+    tags: [name:goldwater-barry-m, name:nixon-richard-m, name:evans-rowland-jr, name:novak-robert-d]
+  - id: cal.1963-10.elections-1964-8
+    when: Oct.
+    date: 1963-10
+    thread: elections-1964
+    also: [republican-party, goldwater]
+    c: 'Nixon to *U.S. News & World Report*: "I''m not a part of and will not become a part of a stop-Goldwater or any such movement directed against any other candidate"; to a question on a draft: "I shall not be a candidate in ''64," and there can be no draft unless a man stimulates or encourages it.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 56–57. Names: Nixon, Goldwater. Check: the issue and day.'
+    tags: [name:nixon-richard-m, name:goldwater-barry-m]
+  - id: cal.1963-10.elections-1964-9
+    when: Oct.
+    date: 1963-10
+    place: paris
+    thread: elections-1964
+    also: [republican-party]
+    c: On business in Europe, Nixon says in Paris that "anyone who wants to run against John F. Kennedy would have a hole in his head if he didn't start now to build up a staff, especially a research staff"; he has Rose Woods and one other secretary.
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 57. Names: Nixon, Kennedy, Woods.'
+    tags: [name:nixon-richard-m, name:kennedy-john-f, name:woods-rose-mary]
+  - id: cal.1963-10.elections-1964-10
+    when: Oct., late
+    date: 1963-10
+    at: before 1963-10-21
+    thread: elections-1964
+    also: [republican-party, europe-and-the-alliance]
+    c: 'Back from Europe, Nixon to reporters: Kennedy "is trying hard and is sincere, but there is a quality of uncertainty. Too many voices are speaking out in Washington. I have never been abroad when American prestige was lower than it is now."'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 57. Names: Nixon, Kennedy.'
+    tags: [name:nixon-richard-m, name:kennedy-john-f, ok:fields-place, ok:name-untagged]
+  - id: cal.1963-10.press-and-broadcasting-2
+    when: Oct., late
+    date: 1963-10
+    at: before 1963-10-21
+    thread: press-and-broadcasting
+    also: [elections-1964]
+    c: 'Robert J. Donovan, the *Los Angeles Times*''s Washington bureau chief: "There is reason to think" Nixon wants to be considered a candidate; only in the last weeks has Eisenhower named him among his possibles.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 57. Names: Donovan, Nixon, Eisenhower. Check: the day.'
+    tags: [name:robert-j-donovan, name:nixon-richard-m, name:eisenhower-dwight-d, ok:fields-place]
+  - id: cal.1963-10.press-and-broadcasting-3
+    when: Oct., late
+    date: 1963-10
+    at: before 1963-10-21
+    thread: press-and-broadcasting
+    also: [elections-1964]
+    c: 'Raymond Moley, columnist and Nixon''s friend: much of the talk of a Nixon candidacy "has been planted deliberately," to hurt Goldwater; Nixon has a duty to make his views known, and if every word raises the question of a candidacy his influence is destroyed.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 57–58. Names: Moley, Nixon, Goldwater. Check: the day.'
+    tags: [name:raymond-moley, name:nixon-richard-m, name:goldwater-barry-m]
+  - id: cal.1963-10.elections-1964-11
+    when: Oct.
+    date: 1963-10
+    thread: elections-1964
+    also: [republican-party, goldwater]
+    c: 'In New Hampshire Rockefeller is quoted: should he and Goldwater deadlock, Nixon "sure would be in the wings, I''ll bet you that." Eisenhower agrees.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 58. Names: Rockefeller, Nixon, Goldwater, Eisenhower. Check: the day.'
+    tags: [name:rockefeller-nelson, name:nixon-richard-m, name:goldwater-barry-m, name:eisenhower-dwight-d]
+  - id: cal.1963-10.elections-1964-primaries
+    when: Oct.
+    date: 1963-10
+    thread: elections-1964-primaries
+    also: [press-and-broadcasting, elections-1964]
+    c: 'Rockefeller, on a first excursion into New Hampshire, is met by William Loeb of the Manchester *Union Leader*: "Apparently not being content with being a home-wrecker, Rockefeller now wants to be a party wrecker. . . . The United States has had enough multimillionaire meddlers, be they Republican or Democratic."'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 67. Names: Rockefeller, Loeb. Check: the day.'
+    tags: [name:rockefeller-nelson, name:william-loeb, ok:fields-place]

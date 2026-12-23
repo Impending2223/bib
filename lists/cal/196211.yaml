@@ -1007,6 +1007,13 @@ entries:
     c: The current U.S. negotiations with Portugal bring U.S. commitments on contacts with Portuguese revolutionary leaders.
     n: '[FRUS 1961–63, XXI, doc. 360](https://history.state.gov/historicaldocuments/frus1961-63v21/d360) (n.1: McGhee to Williams, Nov. 5). Made public: FRUS 1961–63, XXI (1995). See [[cal.1962-11-05.africa]]. Check: the days; what the commitments are.'
     tags: [a:polity:pt]
+  - id: cal.1962-11-05.elections-1962
+    when: Nov. 5
+    date: '1962-11-05'
+    thread: elections-1962
+    c: 'Election eve: Nixon on television in a living-room format, his family at his side, on the pattern of the Checkers speech, denounces "malicious last-minute smears" over the Hughes Tool Company''s loan to his brother.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 31. Names: Nixon. Check: the day.'
+    tags: [name:nixon-richard-m]
   - id: cal.1962-11-06.elections-1962
     when: Nov. 6
     date: '1962-11-06'
@@ -1455,13 +1462,14 @@ entries:
     place: california
     thread: governors
     also: [elections-1962]
-    c: California. Brown (D) re-elected over Nixon (R), 3,037,109 to 2,740,351, 51.9 percent.{1}
-    n: 'Votes: [Cal. *Statement of Vote*, Nov. 6, 1962, p. 4](https://archive.org/details/castatem196264cali/page/n11). [[w.novak-agony-of-the-g]], 86–87 (Brown "breezed home"; Nixon forced to repeat he would not run in 1964). To check: [[w.hill-dancing-bear]]; [[w.schuparra-triumph-of-the-right]]; [[w.farrell-richard-nixon]]. See [[cal.1962-06-05.elections-1962]]. Names: Brown, Nixon.'
+    c: California. Brown (D) re-elected over Nixon (R), 3,037,109 to 2,740,351, 51.9 percent.{1} At least one analysis after the election finds that Nixon won most of the Republican vote, his trouble with Democrats; Nixon later puts the blame chiefly on the primary and on rejecting the Birch Society's support.{2}
+    n: 'Votes: [Cal. *Statement of Vote*, Nov. 6, 1962, p. 4](https://archive.org/details/castatem196264cali/page/n11). [[w.novak-agony-of-the-g]], 86–87 (Brown "breezed home"; Nixon forced to repeat he would not run in 1964); [[w.witcover-resurrection-of-richard-nixon]], 30. To check: [[w.hill-dancing-bear]]; [[w.schuparra-triumph-of-the-right]]; [[w.farrell-richard-nixon]]. See [[cal.1962-06-05.elections-1962]]. Names: Brown, Nixon.'
     src:
-      c: d8df48f7
+      c: fad05e42
       rows:
         - 'https://archive.org/details/castatem196264cali/page/n11: 1'
         - 'w.novak-agony-of-the-g 86–87: 1'
+        - 'w.witcover-resurrection-of-richard-nixon 30: 1, 2'
     tags: [state:ca, name:brown-edmund-g, name:nixon-richard-m, a:place:california]
     short: Brown over Nixon
     time_range:
@@ -1995,6 +2003,20 @@ entries:
     c: Peking 北京. Zhu De 朱德 inspects the Peking coking and chemical works 北京炼焦化学厂.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1853. Made public: [[w.zhu-de-nianpu-xinbian]], III, 1853 (2016; marking not seen). Names: Zhu De.'
     tags: [polity:prc, name:zhu-de, a:place:peking]
+  - id: cal.1962-11-06.elections-1962-4
+    when: Nov. 6
+    date: '1962-11-06'
+    thread: elections-1962
+    c: 'Election morning Nixon telephones Hess, packing to go East, to thank him: "Yes," he still thinks he will lose, and "I''m not wrong." That night, the result clear by midnight, Hess types a concession statement, gives it to Rose Woods and goes to bed.{1} Hess: "You may be wrong."{2}'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 31. Names: Nixon, Hess, Woods.'
+    src:
+      c: c7e69611
+      rows:
+        - 'w.witcover-resurrection-of-richard-nixon 31: 1, 2'
+    tags: [name:nixon-richard-m, name:hess-stephen, name:woods-rose-mary]
+    time_range:
+      - 1962-11-06T15:00Z
+      - 1962-11-07T08:00Z
   - id: cal.1962-11-07.middle-east-yemen
     when: Nov. 7
     date: '1962-11-07'
@@ -2007,10 +2029,12 @@ entries:
     date: '1962-11-07'
     place: beverly-hills
     thread: elections-1962
-    c: 'Nixon at the Beverly Hilton: "You won''t have Nixon to kick around anymore."{1}'
-    n: 'Recording (Opp. II.I). [[w.nixon-rn]], 244–46 (the press conference; the words); [[w.white-making-of-the-president-1969]], 42; [[w.goldberg-barry-goldwater]], 166 (his "last" press conference, Nov. 7, blaming the press); [[w.bernstein-guns-or-butter]], 506 (Witcover''s account); [[w.novak-agony-of-the-g]], 88 (Nov. 7, Los Angeles, nationally televised; "You won''t have Nixon to kick around any more"); [[w.odonnell-johnny-we-hardly-knew]], 392 (Nixon, after losing to Brown, telling the press that it "wouldn''t have Dick Nixon to kick around anymore"; not the place, the day or the words as quoted). See [[cal.1962-06-05.elections-1962]]. Names: Nixon.'
+    follows:
+      - cal.1962-11-07.elections-1962-3
+    c: 'Nixon at the Beverly Hilton: "You won''t have Nixon to kick around anymore."{1} He interrupts Klein: the press, he says, is "so delighted that I have lost"; congratulates Brown; no complaint of the coverage, yet "I would appreciate if you would write what I say"; singles out Carl Greenberg of the Los Angeles *Times*; names the *Times* for unfair coverage; he goes on to 1964, Cuba, his leaving politics and Brown''s slip, and speaks to Klein after.{2}'
+    n: 'Recording (Opp. II.I). [[w.nixon-rn]], 244–46 (the press conference; the words); [[w.white-making-of-the-president-1969]], 42; [[w.goldberg-barry-goldwater]], 166 (his "last" press conference, Nov. 7, blaming the press); [[w.bernstein-guns-or-butter]], 506 (Witcover''s account); [[w.novak-agony-of-the-g]], 88 (Nov. 7, Los Angeles, nationally televised; "You won''t have Nixon to kick around any more"); [[w.odonnell-johnny-we-hardly-knew]], 392 (Nixon, after losing to Brown, telling the press that it "wouldn''t have Dick Nixon to kick around anymore"; not the place, the day or the words as quoted); [[w.witcover-resurrection-of-richard-nixon]], 16–22. The order: after [[cal.1962-11-07.elections-1962-3]], [[w.witcover-resurrection-of-richard-nixon]], 13–16. See [[cal.1962-06-05.elections-1962]]. Names: Nixon, Klein, Brown, Greenberg, Kennedy, Kuchel.'
     src:
-      c: 5a153b9b
+      c: c4869441
       rows:
         - 'w.nixon-rn 244–46: 1'
         - 'w.white-making-of-the-president-1969 42: 1'
@@ -2018,7 +2042,23 @@ entries:
         - 'w.bernstein-guns-or-butter 506: ?'
         - 'w.novak-agony-of-the-g 88: ?'
         - 'w.odonnell-johnny-we-hardly-knew 392: ?'
-    tags: [name:nixon-richard-m]
+        - 'w.witcover-resurrection-of-richard-nixon 16–22: 1, 2'
+    tags: [name:nixon-richard-m, name:klein-herbert-g, name:brown-edmund-g, name:carl-greenberg, name:kennedy-john-f, name:kuchel-thomas-h]
+    time_range:
+      - 1962-11-07T17:00Z
+      - 1962-11-08T01:00Z
+    time_band: workday daytime
+    time_zone: America/Los_Angeles
+    range_basis: kind
+  - id: cal.1962-11-07.elections-1962-5
+    when: Nov. 7
+    date: '1962-11-07'
+    place: beverly-hills
+    thread: elections-1962
+    part_of: cal.1962-11-07.elections-1962
+    c: 'Nixon predicts a revived party in 1964 without his leadership; Kennedy perhaps not tough enough on Cuba; he goes home on a long holiday from politics, "since the Hiss case" having had attacks enough. To Klein after: "I gave it to them right in the behind. It had to be said, godammit." Of Brown, on television the last day, "I hope everybody wins," urging a straight Democratic ticket with the Republican Kuchel on it: a flub the *Times*, Nixon says, did not report.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 16–22. Names: Nixon, Kennedy, Hiss, Klein, Brown, Kuchel.'
+    tags: [name:nixon-richard-m, name:kennedy-john-f, name:alger-hiss, name:klein-herbert-g, name:brown-edmund-g, name:kuchel-thomas-h]
     time_range:
       - 1962-11-07T17:00Z
       - 1962-11-08T01:00Z
@@ -2666,6 +2706,45 @@ entries:
     c: 'Élysée, radio and television, on the legislative elections of Nov. 18 and 25. De Gaulle: the old parties do not represent the nation; the elections not to undo the referendum; a Parliament they dominate would sink the state in a new crisis.'
     n: '[[w.gaulle-discours-et-messages-vol]], 42–44. Names: de Gaulle.'
     tags: [name:de-gaulle-charles]
+  - id: cal.1962-11-07.elections-1962-3
+    when: Nov. 7
+    date: '1962-11-07'
+    time: '1962-11-07T18:00:00Z'
+    time_approx: true
+    place: beverly-hills
+    thread: elections-1962
+    also: [republican-party]
+    c: 'About ten a.m., Suite 724 of the Beverly Hilton: Nixon, in a dressing gown, with Haldeman, Finch, Chotiner, Ehrlichman, Hillings, Ziegler, Arbuthnot and Drown; Pat Nixon sobbing alone in the next room. Klein urges a concession: "They''re all waiting." Nixon: "Screw them"; "You make the statement." Klein reads it below; an aide: "Don''t let them bluff you." Nixon storms down to the press.{1} Leaving, in the lobby, he is heard to say that losing California after losing the Presidency is "like being bitten by a mosquito after being bitten by a rattlesnake."{2}'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 13–16. Nixon had held off conceding, hoping for Orange and San Diego county returns. Names: Nixon, Klein, Haldeman, Finch, Chotiner, Ehrlichman, Hillings, Ziegler, Arbuthnot, Drown, Pat Nixon.'
+    src:
+      c: bd8b7209
+      rows:
+        - 'w.witcover-resurrection-of-richard-nixon 13–16: 1, 2'
+    gloss:
+      title: Commentary
+      text:
+        - 'Hess, by his later account to Witcover: "Losing wasn''t a shock to him. He had expected it." ([[w.witcover-resurrection-of-richard-nixon]], 32).'
+        - 'Witcover (1970): the outburst was "the public act of hara-kiri of the century," though it did not end Nixon ([[w.witcover-resurrection-of-richard-nixon]], 16, 33–35).'
+    tags: [name:nixon-richard-m, name:klein-herbert-g, name:haldeman-h-r, name:finch-robert-h, name:chotiner-murray-m, name:ehrlichman-john-d, name:hillings-patrick-j, name:ziegler-ronald-l, name:ray-arbuthnot, name:jack-drown, name:nixon-pat]
+  - id: cal.1962-11-07.elections-1962-4
+    when: Nov. 7
+    date: '1962-11-07'
+    place: beverly-hills
+    thread: elections-1962
+    also: [republican-party]
+    follows:
+      - cal.1962-11-07.elections-1962
+    c: Leaving the Beverly Hilton for home in Trousdale Estates, Nixon and Chotiner talk of his future and whether to leave California. By Chotiner's later account Nixon felt he was through with politics, "not by choice, but by outcome."{1} Pat Nixon rides in the back seat.{2}
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 22, 32. The order: after [[cal.1962-11-07.elections-1962]], [[w.witcover-resurrection-of-richard-nixon]], 22. Names: Nixon, Chotiner, Pat Nixon.'
+    src:
+      c: 01e42bb2
+      rows:
+        - 'w.witcover-resurrection-of-richard-nixon 22, 32: 1, 2'
+    gloss:
+      title: Commentary
+      text:
+        - 'Nixon, long afterward, to Witcover: "Once you''ve hit the big leagues it''s awfully hard to resign yourself to just puttering around"; and, in a later private interview, "Once you''ve been in the arena you can''t stay out." ([[w.witcover-resurrection-of-richard-nixon]], 32–34).'
+    tags: [name:nixon-richard-m, name:chotiner-murray-m, name:nixon-pat]
   - id: cal.1962-11-08.testing
     when: Nov. 8
     date: '1962-11-08'
@@ -2938,6 +3017,14 @@ entries:
     c: The Federal Constitutional Court sits on the *Spiegel*'s application for an interim order, for the return of its rooms and objects; the matter is separate from the criminal proceeding.
     n: '[Bundestag, Plenarprotokoll 4/45](https://dserver.bundestag.de/btp/04/04045.pdf) (Nov. 7, 1962), 2008, 2010 (Höcherl: "tomorrow"; Erler: the application for an interim order). To check: the Court''s record. See [[cal.1962-11-07.europe-and-the-alliance-federal-republic]]. Names: Höcherl, Erler. Check: that it took place as announced; the place; the hour.'
     tags: [polity:de, name:hermann-hocherl, name:erler-fritz-k-g, ok:fields-time]
+  - id: cal.1962-11-08.republican-party
+    when: Nov. 8
+    date: '1962-11-08'
+    place: los-angeles
+    thread: republican-party
+    c: 'Rose Woods telephones John S. Davies of the Pacific Telephone and Telegraph Company, the campaign''s communications man, at Los Angeles: Nixon wants him along on a holiday in two days.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 36–37. Names: Nixon, Woods, Davies.'
+    tags: [name:nixon-richard-m, name:woods-rose-mary, name:davies-john-s]
   - id: cal.1962-11-09.intelligence
     when: Nov. 9
     date: '1962-11-09'
@@ -3400,6 +3487,25 @@ entries:
     n: '[Bundestag, Plenarprotokoll 4/47](https://dserver.bundestag.de/btp/04/04047.pdf) (Nov. 9, 1962), 2091 D. Names: Gerstenmaier.'
     tags: [polity:de, name:gerstenmaier-eugen-k-a]
     time_zone: Europe/Berlin
+  - id: cal.1962-11-09.republican-party
+    when: Nov. 9
+    date: '1962-11-09'
+    place:
+      - los-angeles
+      - miami
+      - nassau
+    thread: republican-party
+    c: Nixon and Davies fly from Los Angeles to Miami, no word between them of the campaign or Nixon's future, and are met by Charles G. "Bebe" Rebozo. At Huntington Hartford's Oceanfront hotel on Paradise Island the three swim and walk the beach, without talk of politics; Hartford and others give small dinners.
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 37–38. Names: Nixon, Davies, Rebozo, Hartford.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Davies, by his later account: on the flight "there were times he obviously was deep in thought, peering out the window" ([[w.witcover-resurrection-of-richard-nixon]], 37).'
+        - 'Smathers, to Witcover: "Nixon''s a little bit of a mystic. He gets all his information together, then he meditates and contemplates. And Bebe sits there." ([[w.witcover-resurrection-of-richard-nixon]], 38).'
+        - 'Hess, then a White House aide, on Rebozo and Davies: "He can be comfortable with them. They don''t want anything from him, and he doesn''t have to be on guard with them. Men like Bebe have an old-shoe quality that helps Nixon relax." ([[w.witcover-resurrection-of-richard-nixon]], 38).'
+        - 'Witcover: others of the kind who go with Nixon at critical times, before and after he reaches the White House, include Hobart Lewis, president and executive editor of the Reader''s Digest, and Robert Abplanalp ([[w.witcover-resurrection-of-richard-nixon]], 38).'
+        - 'Davies, by his later account: "When he wants to talk and chat, that''s fine. When he doesn''t want to, you give him that leeway." ([[w.witcover-resurrection-of-richard-nixon]], 37).'
+    tags: [name:nixon-richard-m, name:davies-john-s, name:rebozo-charles-g, name:huntington-hartford]
   - id: cal.1962-11-10.middle-east-yemen
     when: Nov. 10
     date: '1962-11-10'
@@ -3571,14 +3677,15 @@ entries:
     date: '1962-11-11'
     thread: press-and-broadcasting
     also: [elections-1962]
-    c: 'ABC, Howard K. Smith''s half hour, "The Political Obituary of Richard Nixon": Chotiner and Ford for him; Voorhis; Alger Hiss. Hiss: Nixon "less interested in developing the facts objectively than in seeking ways of making a preconceived plan appear plausible." By Nixon''s account, eighty thousand letters and telegrams of protest.'
-    n: '[[w.nixon-rn]], 246; [[w.white-making-of-the-president-1969]], 42 (five days later; Hiss). See [[cal.1962-11-07.elections-1962]]. Names: Howard K. Smith, Chotiner, Ford, Nixon.'
+    c: 'ABC, Howard K. Smith''s half hour, "The Political Obituary of Richard Nixon": Chotiner and Ford for him; Voorhis; Alger Hiss. Hiss: Nixon "less interested in developing the facts objectively than in seeking ways of making a preconceived plan appear plausible." By Nixon''s account, eighty thousand letters and telegrams of protest.{1} Hiss, on the show, says "political motivation played a very real part" in Nixon''s conduct of his case; nearly 80,000 telegrams and letters pour in on the network; Nixon: "What does an attack by one convicted perjurer mean" against the thousands of wires from patriotic Americans; Smith writes to Nixon and gets no reply.{2}'
+    n: '[[w.nixon-rn]], 246; [[w.white-making-of-the-president-1969]], 42 (five days later; Hiss); [[w.witcover-resurrection-of-richard-nixon]], 39. Check: the day: Witcover, 39, has the program "only five days after" the defeat, which is Nov. 12. See [[cal.1962-11-07.elections-1962]]. Names: Howard K, Hiss. Smith, Chotiner, Ford, Nixon.'
     src:
-      c: 1138f670
+      c: 8034ad3c
       rows:
-        - 'w.nixon-rn 246: all'
+        - 'w.nixon-rn 246: 1'
         - 'w.white-making-of-the-president-1969 42: ?'
-    tags: [name:smith-howard-k, name:chotiner-murray-m, name:ford-gerald-r, name:nixon-richard-m]
+        - 'w.witcover-resurrection-of-richard-nixon 39: 1, 2'
+    tags: [name:smith-howard-k, name:chotiner-murray-m, name:ford-gerald-r, name:nixon-richard-m, name:alger-hiss]
     short: '"The Political Obituary of Richard Nixon"'
   - id: cal.1962-11-11.india-and-china
     when: Nov. 11
@@ -8699,12 +8806,13 @@ entries:
     place: nassau
     thread: republican-party
     c: Nassau, after some days in Miami with Rebozo, Nixon's wife and daughters joining them for Thanksgiving. Elmer Bobst, of Warner-Lambert, urges Nixon to leave California for New York. By Nixon's account, the move would rule him out for 1964 and for any office in New York; his family for it.
-    n: '[[w.nixon-rn]], 247–48. The move: [[cal.1963-05.republican-party-2]]. Check: the days. Names: Nixon, Rebozo.'
+    n: '[[w.nixon-rn]], 247–48; [[w.witcover-resurrection-of-richard-nixon]], 39. The move: [[cal.1963-05.republican-party-2]]. Check: the days. Names: Nixon, Rebozo, Bobst.'
     src:
       c: a9c794b1
       rows:
         - 'w.nixon-rn 247–48: all'
-    tags: [name:nixon-richard-m, name:rebozo-charles-g, ok:loose-at, a:place:nassau, a:place:miami, a:place:california, a:place:new-york-city]
+        - 'w.witcover-resurrection-of-richard-nixon 39: all'
+    tags: [name:nixon-richard-m, name:rebozo-charles-g, ok:loose-at, a:place:nassau, a:place:miami, a:place:california, a:place:new-york-city, name:elmer-bobst]
   - id: cal.1962-11.missile-crisis-settlement-2
     when: Nov.
     date: 1962-11
@@ -9141,3 +9249,11 @@ entries:
     c: The Economics Ministry submits, to carry out the NATO decision of Nov. 21, a draft ordinance that puts exports of large pipe under licence but does not ban them; the Federal Office of Industrial Economy to be told to license no exports to the Eastern bloc.
     n: '[[w.kabinettsprotokolle-1962]], 56th session ([Dec. 5, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/afafdf42-fcd7-4188-af78-05ef891444cf)), TOP B, n.16. Made public: [[w.kabinettsprotokolle-1962]] (the print volume, Oldenbourg, 2005; the Bundesarchiv''s online edition). To check: the submission with the NATO text, B 102/69031 and B 136/1269 (cited there). See [[cal.1962-12-05.west-germany-9]], [[cal.1962-11-21.west-germany]]. Check: the place.'
     tags: [polity:de]
+  - id: cal.1962-11.press-and-broadcasting-2
+    when: Nov.
+    date: 1962-11
+    thread: press-and-broadcasting
+    also: [elections-1962]
+    c: '*Time*: "barring a miracle, Nixon''s public career has ended."'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 25. Names: Nixon.'
+    tags: [name:nixon-richard-m]

@@ -1,5 +1,45 @@
 # Witcover, *The Resurrection of Richard Nixon* (1970), `w.witcover-resurrection-of-richard-nixon`
 
+## Pp. 13-82
+
+Chapters 1-3, 1960 to 1964. Read by two readers of batch 18 (b18-witcover-res-1, Sonnet and Haiku, Dec. 22, 2026), paired and merged Dec. 23, 2026.
+
+### The copy and its offset
+
+The owner's Drive scan (Drive id 1Ke3jfY1V0SsKTcOLgWH65h1-fQUK1r18), a scan with an OCR text layer. Printed page = PDF page less 4 (checked on the images of PDF 51 and of printed pp. 66, 70, 75, 79, 81, and on the running folios).
+
+### Pages read
+
+Printed pp. 13-82, all, by each reader, with the footnotes (pp. 48, 63, 75, 80). No endnotes. Figures on pp. 66-81 checked on the images. The merger read the passages it settled in the text layer.
+
+### Cites held up (C29)
+
+No earlier calendar cite of the card carried a pinpoint in these pages. The readers' cites to entries already in stand in those entries; the pages supported them. Where Witcover differs, the entry has a "Check:":
+
+- New Hampshire write-ins (75) differ from the canvass (cal.1964-03-10.elections-1964).
+- Nebraska percentages 49.5 and 31.5 (79) against 44.5 (cal.1964-05-12.elections-1964); Oregon figures rounded (81, cal.1964-05-15.elections-1964).
+- Westmoreland's Saigon trip after Mar. 10 (76-77), the entry in February (cal.1964-02.republican-party-2): the date wants settling.
+- San Francisco for the 1960 convention (55; cal.1960-07-27.elections-1960-chicago-5).
+- The Smith broadcast "five days after" the defeat, so Nov. 12 (39; cal.1962-11-11.press-and-broadcasting).
+- Pope John XXIII seen on a trip after his death of June 3, 1963 (49); the wheat criticism in the "first week" of October, the sale announced Oct. 9 (56).
+
+### Passed over (C31)
+
+The Sonnet reader's page-by-page pass against its patch; the Haiku reader's list of dated units against the entries of their days.
+
+| Page | Date | Unit | Ground |
+|---|---|---|---|
+| 23-24, 28, 32 | 1952 | the Checkers speech, the fund, the telephone talk with Eisenhower, the letter of resignation Chotiner tears up | outside the span (C3) |
+| 22, 32, 37-38 | 1946-59 | the Voorhis and Douglas races, the Hiss case, Eisenhower's heart attack, Caracas, the "kitchen debate", the meeting with Rebozo (1951) | outside the span (C3) |
+| 54 | 1952, 1956 | the Eastern men's earlier nominations | outside the span (C3) |
+| 16-17, 23-25, 32-35, 45-46, 57, 64-65, 73, 82 | 1970 (the book) | Witcover's own judgments; some taken into glosses (C16) | outside the span (C3) |
+
+### Leads (C32)
+
+- Undated: the psychoanalysis suggestion and its denial, dated only to "those years" (34).
+- The Jan. 1964 Minnesota Poll and Harris Survey (70): the polls' own releases.
+- Not read: U.S. News & World Report's interview (56), the Saturday Evening Post article (75), the Dallas Morning News of Nov. 22, 1963; Wise and Ross, *The Invisible Government* (48 n.).
+
 ## Pp. 255-360
 
 Chapters 11-14, January to August 1968. Read by two readers of batch 18 (b18-witcover-res-3, Sonnet and Haiku, Dec. 22-23, 2026) and merged Dec. 23, 2026.

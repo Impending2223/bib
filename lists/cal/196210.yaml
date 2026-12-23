@@ -51,12 +51,17 @@ entries:
     place: san-francisco
     thread: elections-1962
     also: [governors]
-    c: 'San Francisco, before newspaper editors and publishers: Nixon and Brown''s one joint appearance. Braden, a publisher, asks of the Hughes Tool Company''s loan to Nixon''s family. Nixon: $205,000 lent his brother six years before, his mother''s property the security; "Governor Brown has a chance to stand up as a man and charge me with misconduct. Do it, sir!"'
-    n: '[[w.nixon-rn]], 242–43. See [[cal.1962-06-05.elections-1962]]. Names: Nixon, Brown, Braden.'
+    c: 'San Francisco, before newspaper editors and publishers: Nixon and Brown''s one joint appearance.{2} Braden, a publisher, asks of the Hughes Tool Company''s loan to Nixon''s family.{3} Nixon: $205,000 lent his brother six years before, his mother''s property the security; "Governor Brown has a chance to stand up as a man and charge me with misconduct. Do it, sir!"{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '[[w.nixon-rn]], 242–43; [[w.witcover-resurrection-of-richard-nixon]], 31 (the Hughes loan an issue; not this occasion). See [[cal.1962-06-05.elections-1962]]. Names: Nixon, Brown, Braden.'
     src:
       c: 245e3b0f
       rows:
-        - 'w.nixon-rn 242–43: all'
+        - 'w.nixon-rn 242–43: 2, 3, 4'
+        - 'w.witcover-resurrection-of-richard-nixon 31: 3'
     tags: [name:nixon-richard-m, name:brown-edmund-g, name:braden-thomas, state:ca, a:place:san-francisco]
   - id: cal.1962-10-01.mississippi-ole-miss-2
     when: Oct. 1
@@ -6919,6 +6924,15 @@ entries:
     c: Fanfani places a call to London; Macmillan says he will send him a message the next day.
     n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 22). Made public: Wilson Center Digital Archive. Names: Fanfani, Macmillan. Check: the year the Archive posted the document.'
     tags: [name:fanfani-amintore, name:macmillan-harold, a:place:london]
+  - id: cal.1962-10-22.elections-1962
+    when: Oct. 22
+    date: '1962-10-22'
+    place: oakland
+    thread: elections-1962
+    also: [missile-crisis]
+    c: 'Oakland, the Edgewater Inn: watching Kennedy''s speech on the Cuban missiles with Hess, Nixon feels at once that he is done for: "He said then that it was all over," Hess recalls; the knife that cut into his ascending line.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 31. Names: Nixon, Hess, Kennedy.'
+    tags: [name:nixon-richard-m, name:hess-stephen, name:kennedy-john-f]
   - id: cal.1962-10-23.missile-crisis
     when: Oct. 23
     date: '1962-10-23'
@@ -7758,6 +7772,20 @@ entries:
     c: Rome. Fanfani chairs the meeting on the Leghorn shipyards until midnight, after the meetings at Parliament.
     n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 24). Made public: Wilson Center Digital Archive. Names: Fanfani. Check: the year the Archive posted the document. Check: the hour it began.'
     tags: [name:fanfani-amintore, a:place:rome]
+  - id: cal.1962-10-23.elections-1962
+    when: Oct. 23
+    date: '1962-10-23'
+    time: '1962-10-23T17:00:00Z'
+    time_approx: true
+    thread: elections-1962
+    also: [missile-crisis]
+    c: 'Nixon at Disneyland spends the morning on a unity speech supporting Kennedy, throwing away his notes.{1} By Hess''s account: "It would have been superfluous and irrelevant to talk about anything but the Cuban crisis."{2}'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 31. By Hess''s later account: the next day. Names: Nixon, Kennedy, Hess.'
+    src:
+      c: 6d2aecca
+      rows:
+        - 'w.witcover-resurrection-of-richard-nixon 31: 1, 2'
+    tags: [name:nixon-richard-m, name:kennedy-john-f, name:hess-stephen]
   - id: cal.1962-10-24.missile-crisis
     when: Oct. 24
     date: '1962-10-24'
