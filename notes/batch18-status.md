@@ -7,7 +7,7 @@ Kept by the fifth reading session (branch `claude/readings-5-from-2026-12-22`). 
 run | work | printed pages | offset | status
 --- | --- | --- | --- | ---
 b18-ambrose-1 | `w.ambrose-nixon-1987` | 535-674 (1960-62) | 20 | merged Dec. 23 (255 added)
-b18-buchanan-1 | `w.buchanan-greatest-comeback` | 1-161 | 12, 20, 28 by place | reading
+b18-buchanan-1 | `w.buchanan-greatest-comeback` | 1-161 | 12, 20, 28 by place | merging
 b18-buchanan-2 | same | 162-288 | | read, to merge
 b18-buchanan-3 | same | 289-end, with the postscript and appendix | |
 b18-witcover-res-1 | `w.witcover-resurrection-of-richard-nixon` | 13-82 | 4 | merged Dec. 23 (90 added)
@@ -32,7 +32,7 @@ then | *Freedom of Communications*, pts. 2, 3 and 4 | | 17, 19, 19 |
 run | issues | printed pages | status
 --- | --- | --- | ---
 cq-1963-11-a | Nov. 1, 1963 | 1869-1893 | merged Dec. 22 (135 added)
-cq-1963-11-b | Nov. 8, 1963 | 1891-1931 | merged Dec. 23
+cq-1963-11-b | Nov. 8, 1963 | 1891-1931 | merged Dec. 23 (311 added)
 cq-1963-11-c | Nov. 15, 1963, Part I, the special report on the 1964 candidates | 1923-1972 | read, to merge
 cq-1963-11-d | Nov. 15, 1963, the week's issue | 1971-2019 | reading
 cq-1963-11-e | Nov. 22, 1963 | 2017-2065 | reading (one reader)
