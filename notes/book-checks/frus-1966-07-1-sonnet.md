@@ -22,12 +22,16 @@ The entries these documents bear on that were already in the tree:
 | cal.1966-06-21.middle-east | words added (XXI 403) |
 | cal.1966-07-05.japan-and-korea, cal.1966-06-29.vietnam-2 | left as they are; the new entries follow them |
 
+## Merger's preparation (Dec. 23, 2026)
+
+The seven Argentine entries moved to `latin-america-argentina`, ids renamed. Four lines split (cal.1966-06-30.taiwan-4, cal.1966-07-03.taiwan-5, cal.1966-07-02.middle-east-iran-arms-3, cal.1966-07-07.middle-east-iran-arms-4): 114 new entries. cal.1966-06-30.vietnam: Gibbons's reading (flight back from Omaha, speech July 7) kept as a Check.
+
 ## Passed over
 
 | Item | Ground |
 |---|---|
 | The 1950 Sino-Soviet Treaty (XXX 165), Eisenhower's speech of April 1953 (IV 176 n.3), the 1954 Geneva Conference | outside the span (C9) |
-| Source notes, drafting and distribution lines of the documents | C3: covering apparatus, its facts used in the entries |
+| Source notes, drafting and distribution lines of the documents | C10, covering matter that adds nothing of its own: its facts are used in the entries |
 
 The list was made by reading each document and footnote for a dated act, word or condition and testing it against C9/C10, then by a second pass of each document against its lines.
 

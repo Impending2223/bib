@@ -19,6 +19,10 @@ Differences found on the way, given a Check on the entry:
 | cal.1966-06-27.australia-new-zealand-5 | XXVII doc. 17 heads the Council June 27–28, doc. 16 June 27–29 |
 | cal.1966-07-13.australia-new-zealand | XXVII doc. 18 (an editorial note) does not date the second meeting |
 
+## Merger's preparation
+
+Argentina's entries moved to `latin-america-argentina`. Long lines split: the new parts are cal.1966-06-16.china-9, cal.1966-06-25.china-may-sixteenth-5, cal.1966-06-28.europe-and-the-alliance-3, cal.1966-06-28.vietnam-air-war-2, cal.1966-06-29.middle-east-south-arabia-2, cal.1966-06-29.trade-2, cal.1966-06-29.vietnam-support-3, cal.1966-06-30.britain-3, cal.1966-06-30.testing-npt-2, cal.1966-06-30.trade-4. Added from the text: the kangaroo exchange (XXVII 17 para. 12), Singapore's "dust to settle" (para. 16), the Viet Cong and Berlin allusion (XXVII 15 para. 2), Sihanouk and the Soviet refusal (XXVII 185 para. 5), Japan's slowness (XXVII 15 para. 4), deterrence since Korea and indirect aggression (XXX 161, E.2a). cal.1965.china-2: the second agreeing officer is the Deputy Under Secretary of State for Political Affairs; Chang's nine months and "fall" stay in the note.
+
 ## Passed over
 
 The list was made by reading each document with its footnotes, then comparing each with the lines written from it (second pass).

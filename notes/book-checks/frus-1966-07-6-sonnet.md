@@ -4,6 +4,10 @@ Copy: the full text with footnotes, `readers/texts/1966-07-6.txt` (from `sources
 
 Patch: `inbox/2026-12-23-frus-1966-07-6-sonnet.yaml`. Witnesses: `inbox/witnesses/2026-12-23-frus-1966-07-6-sonnet.yaml` (41 rows). FRUS documents have no card; no notes-coverage run.
 
+## Second check, from the page (Dec. 23, 2026)
+
+Each of the 28 documents printed again beside its lines; 61 entries mended in the patch, none added. Chief faults: Von Hassel expected Erhard to settle the offset with the President, not McNamara (XV 158); Thanat's point on the Geneva Co-chairmen (IV 194); the President noted, not concurred in, the ELDO statement (XXXIV 52); the SNIE's "will not at present take an initiative" told as "cannot negotiate" (XIV 169); Kamel's concern was what his government might conclude (XVIII 311); qualifiers and reasons dropped.
+
 ## Cites held up (C29)
 
 None of the 28 documents was cited before. Added to entries already in:

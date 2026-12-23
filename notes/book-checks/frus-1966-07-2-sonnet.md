@@ -43,3 +43,7 @@ al-friendly, boyd-crawford, herb-spivack, jaime-de-ojeda, john-waller (apart: wa
 ## Second pass
 
 Added: the parts cal.1966-07-08.middle-east-iran-arms-2, cal.1966-07-11.middle-east-iran-arms-5 and -6, cal.1966-07-08.cambodia-4, cal.1966-07-12.latin-america-argentina-2, cal.1966-06-27.finland, cal.1965.program, and lesser points across the lines. Mended: the stockpile line had Nike Hercules warheads retired where the record stretches out their retirement; the Soviet cancellation's "atrocities" given as the Soviets' reason.
+
+## Check from the page printed again
+
+All 31 documents printed again beside their lines. Mended lines that had dropped qualifiers ("some need" to cut back, "apparently", "probably", "a more appropriate figure"), put a question or one party's view as fact (Yusuf on U.S. officers' discretion; who of those consulted on Argentina saw no choice but to recognize), or turned the ideas of the White House Conference into the thing not to be perpetuated. Added parts cal.1966-07-11.middle-east-iran-arms-7 and -8 (doc. 153, paras 9, 10, 14) and cal.1966-07-12.middle-east-iran-arms-3 (doc. 154, the rest of Rusk and Hare).

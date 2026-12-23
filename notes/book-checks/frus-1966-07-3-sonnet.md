@@ -21,6 +21,10 @@ List made by going through each document and its footnotes against the lines wri
 | XXXI 161 | since 1952 | the Bolivian military suppressed by the previous regime | outside the span (its end in 1964 is in the line on the prognosis) |
 | XV 157 n.3; XIV 167 n.1; IV 178 n.1 (Read's cover, told) | July 1966 | transmittals: airgram A-58 carrying the memorandum's text | covering paper |
 
+## Second pass from the page (after the import)
+
+Each of the 18 documents printed again beside its lines in the patch and compared point by point: 51 lines mended, 4 entries added (cal.1966-07-13.egypt-9, cal.1966-07-13.africa-3, cal.1966-07-14.economy-10, cal.1966-07-15.latin-america-british-guiana-6), split from lines that had grown too long.
+
 ## Leads
 
 - Khrushchev once remarked that if Communism did not demonstrate its superiority and sweep the world his life would have had no meaning (XIV 167 gives it no year): a dated source for the remark.
