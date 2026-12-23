@@ -159,15 +159,16 @@ entries:
     also: [soviet-union]
     follows:
       - cal.1961-11-01.china-leadership-5
-    c: The Eastern Suburb airport 东郊机场, 2:50 p.m. Peng Zhen 彭真, Kang Sheng 康生, Tao Zhu 陶铸 and others back from the Twenty-second Congress, met by Zhou Enlai 周恩来, Zhu De 朱德 and Yang Shangkun 杨尚昆.
-    n: '[[w.yang-shangkun-riji]], II, 85 (Nov. 1, 1961; note 2); [[w.deng-xiaoping-nianpu-1904]], III, 1668 (Nov. 1, 1961; afternoon; Deng, with Zhou, Zhu De and others, meets Peng Zhen''s party at the airport); [[w.peng-zhen-nianpu-1902]], IV, 158 (Nov. 1, 1961, afternoon; Peng Zhen leads the delegation back to Peking; Zhou Enlai, Zhu De, Deng Xiaoping and others at the airport). The words: 2时50分 (II, 85). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1961-11-01.china-leadership-5]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1667–1668, 1668). Names: Peng Zhen, Kang Sheng, Tao Zhu, Zhou Enlai, Zhu De, Yang Shangkun.'
+    c: The Eastern Suburb airport 东郊机场, 2:50 p.m. Peng Zhen 彭真, Kang Sheng 康生, Tao Zhu 陶铸 and others back from the Twenty-second Congress, met by Zhou Enlai 周恩来, Zhu De 朱德 and Yang Shangkun 杨尚昆.{1} Deng Xiaoping meets them too.{2}
+    n: '[[w.yang-shangkun-riji]], II, 85 (Nov. 1, 1961; note 2); [[w.deng-xiaoping-nianpu-1904]], III, 1668 (Nov. 1, 1961; afternoon; Deng, with Zhou, Zhu De and others, meets Peng Zhen''s party at the airport); [[w.peng-zhen-nianpu-1902]], IV, 158 (Nov. 1, 1961, afternoon; Peng Zhen leads the delegation back to Peking; Zhou Enlai, Zhu De, Deng Xiaoping and others at the airport); [[w.kang-sheng-nianpu]], 298. The words: 2时50分 (II, 85). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1961-11-01.china-leadership-5]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1667–1668, 1668). Names: Peng Zhen, Kang Sheng, Tao Zhu, Zhou Enlai, Zhu De, Yang Shangkun, Deng Xiaoping.'
     src:
-      c: c3fb6e62
+      c: 0d2edd33
       rows:
-        - 'w.yang-shangkun-riji II, 85: all'
+        - 'w.yang-shangkun-riji II, 85: 1'
         - 'w.deng-xiaoping-nianpu-1904 III, 1668: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 158: ?'
-    tags: [polity:prc, name:peng-zhen, name:kang-sheng, name:tao-zhu, name:zhou-enlai, name:zhu-de, vis:only:prc, name:yang-shangkun]
+        - 'w.kang-sheng-nianpu 298: 2'
+    tags: [polity:prc, name:peng-zhen, name:kang-sheng, name:tao-zhu, name:zhou-enlai, name:zhu-de, vis:only:prc, name:yang-shangkun, name:deng-xiaoping]
     time_zone: Asia/Shanghai
   - id: cal.1961-11-01.china-leadership-4
     when: Nov. 1
@@ -6061,6 +6062,13 @@ entries:
     c: Souphanouvong, to bring Boun Oum and Phoumi Nosavan back to the table, gives way on the coalition's terms and accepts Vientiane, Phoumi's headquarters, for the princes' meeting; Moscow welcomes it, and at first Hanoi.
     n: '[[w.guan-vietnamese-communists-relations-with]], 207. Names: Souphanouvong, Boun Oum, Phoumi Nosavan.'
     tags: [polity:pathet-lao, name:souphanouvong, name:boun-oum-na-champassak, name:phoumi-nosavan, ok:fields-place, a:place:vientiane, a:place:moscow, a:place:hanoi]
+  - id: cal.1961-11-11.china-propaganda
+    when: Nov. 11
+    date: '1961-11-11'
+    thread: china-propaganda
+    c: Kang Sheng writes to the painter Dong Shouping, thanking him for a painting; the Fu Shan 傅山 poem drafts he found at the China Bookstore in the spring, with a Wang Jieshi of Yuci's poem in praise of Fu, are a Shanxi treasure to be kept by a Shanxi man; he gives them to Dong, asking him to find who the author was.
+    n: '[[w.kang-sheng-nianpu]], 297. Made public: 2023 ([[w.kang-sheng-nianpu]]). To check: Fu Shan quanji 傅山全集, ed. Yin Xieli 尹协理, vol. 20, pp. 183–184 (cited by [[w.kang-sheng-nianpu]], 297 n.1338). Names: Kang Sheng 康生, Dong Shouping 董寿平.'
+    tags: [polity:prc, name:kang-sheng, name:dong-shouping]
   - id: cal.1961-11-11.soviet-union
     when: Nov. 11
     date: '1961-11-11'
@@ -8522,11 +8530,12 @@ entries:
     place: peking
     thread: china-center
     c: Kong Yuan 孔原 and Kang Sheng 康生 come to Yang Shangkun 杨尚昆 to talk.
-    n: '[[w.yang-shangkun-riji]], II, 92 (Nov. 21, 1961). The words: 11时半 (II, 92). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Kong Yuan, Kang Sheng, Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 92 (Nov. 21, 1961); [[w.kang-sheng-nianpu]], 298. The words: 11时半 (II, 92). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Kong Yuan, Kang Sheng, Yang Shangkun.'
     src:
       c: d7d16a6c
       rows:
         - 'w.yang-shangkun-riji II, 92: all'
+        - 'w.kang-sheng-nianpu 298: all'
     tags: [polity:prc, name:kang-sheng, vis:only:prc, name:kong-yuan, name:yang-shangkun]
     time_zone: Asia/Shanghai
   - id: cal.1961-11-21.china-leadership-5

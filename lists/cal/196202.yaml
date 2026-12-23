@@ -1607,9 +1607,15 @@ entries:
     date: '1962-02-09'
     thread: china-zhou
     also: [china-organization]
-    c: Zhou Enlai, told that Li Kenong is dying, goes at once to Union Hospital; Li dies that day. Zhou is chairman of the funeral committee.
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 457 (Feb. 9, 1962); [[w.chen-yi-nianpu]], 910 (Feb. 9, 1962; Li Kenong 李克农, member of the Central Committee and deputy chief of the General Staff, dies in Peking, aged 64). Made public: 1995. Names: Zhou Enlai, Li Kenong.'
-    tags: [polity:prc, name:zhou-enlai, vis:only:prc, name:li-kenong]
+    c: Zhou Enlai, told that Li Kenong is dying, goes at once to Union Hospital; Li dies that day. Zhou is chairman of the funeral committee.{1} The committee takes in Chen Yun, Lin Biao, Deng Xiaoping and Kang Sheng.{2}
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 457 (Feb. 9, 1962); [[w.chen-yi-nianpu]], 910 (Feb. 9, 1962; Li Kenong 李克农, member of the Central Committee and deputy chief of the General Staff, dies in Peking, aged 64); [[w.kang-sheng-nianpu]], 299. Made public: 1995. To check: Xinhua report of Feb. 9, 1962 (cited by [[w.kang-sheng-nianpu]], 299 n.1346). Names: Zhou Enlai, Li Kenong, Chen Yun, Lin Biao, Deng Xiaoping, Kang Sheng.'
+    src:
+      c: 5da4b41e
+      rows:
+        - 'w.zhou-enlai-nianpu-1949 II, 457: ?'
+        - 'w.chen-yi-nianpu 910: ?'
+        - 'w.kang-sheng-nianpu 299: 2'
+    tags: [polity:prc, name:zhou-enlai, vis:only:prc, name:li-kenong, name:chen-yun, name:lin-biao, name:deng-xiaoping, name:kang-sheng]
   - id: cal.1962-02-09.vietnam-hanoi
     when: Feb. 9
     date: '1962-02-09'
@@ -4653,16 +4659,17 @@ entries:
     also: [china-retreat-1962, china-liu]
     follows:
       - cal.1962-02-24.china-leadership-3
-    c: The Xilou 西楼, 4 p.m. Liu Shaoqi's 刘少奇 written and oral reports to the enlarged work conference put in final form; Mao has read both, small changes; Liu revises them once more; sent to the printer. Yang Shangkun 杨尚昆 attends.
-    n: '[[w.yang-shangkun-riji]], II, 128 (Feb. 24, 1962); [[w.deng-xiaoping-nianpu-1904]], III, 1693 (Feb. 24, 1962; afternoon; Deng at Liu''s meeting settling Liu''s written and oral reports); [[w.peng-zhen-nianpu-1902]], IV, 175–176 (Feb. 24, 1962, afternoon; Peng Zhen, with Zhou Enlai, Chen Yun, Deng Xiaoping, Li Fuchun, Li Xiannian, Chen Boda, Kang Sheng, Yang Shangkun and others, at Liu Shaoqi''s meeting settling his written and oral reports); [[w.chen-yun-nianpu-xiuding]], III, 125 (Chen Yun with Zhou, Deng, Peng Zhen, Li Fuchun, Li Xiannian, Chen Boda, Kang Sheng, Yang Shangkun and others at Liu''s meeting settling his written and oral reports). The words: 下午4时 (II, 128). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1962-02-24.china-leadership-3]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1692, 1693). See [[cal.1962-02-23.china-leadership-2]]. Names: Liu Shaoqi, Yang Shangkun.'
+    c: The Xilou 西楼, 4 p.m. Liu Shaoqi's 刘少奇 written and oral reports to the enlarged work conference put in final form; Mao has read both, small changes; Liu revises them once more; sent to the printer. Yang Shangkun 杨尚昆 attends.{1} Zhou Enlai, Chen Yun, Deng Xiaoping and Kang Sheng attend.{2}
+    n: '[[w.yang-shangkun-riji]], II, 128 (Feb. 24, 1962); [[w.deng-xiaoping-nianpu-1904]], III, 1693 (Feb. 24, 1962; afternoon; Deng at Liu''s meeting settling Liu''s written and oral reports); [[w.peng-zhen-nianpu-1902]], IV, 175–176 (Feb. 24, 1962, afternoon; Peng Zhen, with Zhou Enlai, Chen Yun, Deng Xiaoping, Li Fuchun, Li Xiannian, Chen Boda, Kang Sheng, Yang Shangkun and others, at Liu Shaoqi''s meeting settling his written and oral reports); [[w.chen-yun-nianpu-xiuding]], III, 125 (Chen Yun with Zhou, Deng, Peng Zhen, Li Fuchun, Li Xiannian, Chen Boda, Kang Sheng, Yang Shangkun and others at Liu''s meeting settling his written and oral reports); [[w.kang-sheng-nianpu]], 299. The words: 下午4时 (II, 128). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1962-02-24.china-leadership-3]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1692, 1693). See [[cal.1962-02-23.china-leadership-2]]. Names: Liu Shaoqi, Yang Shangkun, Zhou Enlai, Chen Yun, Deng Xiaoping, Kang Sheng.'
     src:
-      c: 2cd6c78f
+      c: 987e6505
       rows:
-        - 'w.yang-shangkun-riji II, 128: all'
+        - 'w.yang-shangkun-riji II, 128: 1'
         - 'w.deng-xiaoping-nianpu-1904 III, 1693: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 175–176: ?'
         - 'w.chen-yun-nianpu-xiuding III, 125: ?'
-    tags: [polity:prc, name:liu-shaoqi, vis:only:prc, name:yang-shangkun]
+        - 'w.kang-sheng-nianpu 299: 1, 2'
+    tags: [polity:prc, name:liu-shaoqi, vis:only:prc, name:yang-shangkun, name:zhou-enlai, name:chen-yun, name:deng-xiaoping, name:kang-sheng]
     time_zone: Asia/Shanghai
   - id: cal.1962-02-24.china-leadership-6
     when: Feb. 24

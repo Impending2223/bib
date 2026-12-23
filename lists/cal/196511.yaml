@@ -706,11 +706,12 @@ entries:
     place: peking
     thread: china-center
     c: Peking 北京, the Diaoyutai 钓鱼台. Yang Shangkun 杨尚昆 with Kang Sheng 康生 on translation.
-    n: '[[w.yang-shangkun-riji]], II, 684 (Nov. 2, 1965). The words: 上午去钓鱼台康生同志处，讨论翻译问题 (II, 684). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Kang Sheng.'
+    n: '[[w.yang-shangkun-riji]], II, 684 (Nov. 2, 1965); [[w.kang-sheng-nianpu]], 375 (the talk). The words: 上午去钓鱼台康生同志处，讨论翻译问题 (II, 684). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Kang Sheng.'
     src:
       c: 8ea2cc6c
       rows:
         - 'w.yang-shangkun-riji II, 684: all'
+        - 'w.kang-sheng-nianpu 375: ?'
     tags: [polity:prc, name:kang-sheng, vis:only:prc, name:yang-shangkun, a:place:peking]
     time_range:
       - 1965-11-01T22:00Z
@@ -1014,11 +1015,12 @@ entries:
     place: peking
     thread: china-leadership
     c: Peking 北京. Yang Shangkun 杨尚昆, with Kang Sheng 康生 and others, sees the exhibition of military equipment; back at 1 p.m.
-    n: '[[w.yang-shangkun-riji]], II, 684 (Nov. 3, 1965). The words: 上午同康生同志等去参观军事装备展览，1时回 (II, 684). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Kang Sheng.'
+    n: '[[w.yang-shangkun-riji]], II, 684 (Nov. 3, 1965); [[w.kang-sheng-nianpu]], 375 (the exhibition). The words: 上午同康生同志等去参观军事装备展览，1时回 (II, 684). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Kang Sheng.'
     src:
       c: b376c2f2
       rows:
         - 'w.yang-shangkun-riji II, 684: all'
+        - 'w.kang-sheng-nianpu 375: ?'
     tags: [polity:prc, name:kang-sheng, vis:only:prc, name:yang-shangkun, a:place:peking]
     time_range:
       - 1965-11-02T22:00Z
@@ -1655,9 +1657,15 @@ entries:
     also: [soviet-union]
     follows:
       - cal.1965-11-05.china-leadership-3
-    c: Chen Yi 陈毅 at the capital's rally for the forty-eighth anniversary of the October Revolution.
-    n: '[[w.chen-yi-nianpu]], 1132. The words: 晚上 (1132). The order: after [[cal.1965-11-05.china-leadership-3]], the printed order alone ([[w.chen-yi-nianpu]], 1132, its order on the page). Made public: [[w.chen-yi-nianpu]], 1132 (1995; marking not seen). Names: Chen Yi.'
-    tags: [polity:prc, name:chen-yi, ok:fields-place]
+    c: Chen Yi 陈毅 at the capital's rally for the forty-eighth anniversary of the October Revolution.{1} Kang Sheng 康生 and Dong Biwu 董必武 are there, at the Huairen Hall in Zhongnanhai.{2}
+    n: '[[w.chen-yi-nianpu]], 1132; [[w.kang-sheng-nianpu]], 375 (the rally). The words: 晚上 (1132). The order: after [[cal.1965-11-05.china-leadership-3]], the printed order alone ([[w.chen-yi-nianpu]], 1132, its order on the page). Made public: [[w.chen-yi-nianpu]], 1132 (1995; marking not seen). To check: [[w.renmin-ribao]], Nov. 6, 1965 (cited by [[w.kang-sheng-nianpu]], 375 n.1876). Names: Chen Yi, Kang Sheng, Dong Biwu.'
+    src:
+      c: f32ee715
+      rows:
+        - 'w.chen-yi-nianpu 1132: 1'
+        - 'w.kang-sheng-nianpu 375: 2'
+        - 'w.kang-sheng-nianpu 375: ?'
+    tags: [polity:prc, name:chen-yi, ok:fields-place, name:kang-sheng, name:dong-biwu]
     time_range:
       - 1965-11-05T11:00Z
       - 1965-11-05T14:00Z
@@ -2132,6 +2140,18 @@ entries:
     c: 'Shanghai 上海. Ye Jianying 叶剑英 talks with Su Yu 粟裕: get well and be ready for war; the Academy of Military Science 军事科学院 to form a team to go with Su Yu to the units for investigation and study.'
     n: '[[w.liu-jixian-ye-jianying-nianpu]], II, 932. Made public: 2007. Names: Ye Jianying, Su Yu.'
     tags: [polity:prc, name:ye-jianying, vis:only:prc, name:su-yu, a:place:shanghai]
+  - id: cal.1965-11-07.china-propaganda
+    when: Nov. 7
+    date: '1965-11-07'
+    thread: china-propaganda
+    c: 'Kang Sheng 康生 writes the archaeologist Tang Lan 唐兰: busy with anti-revisionism articles and newspaper pages, some two million characters waiting on his desk; the Lanting fight is not over the naming of the clerical and regular scripts but over how good the Lanting calligraphy is; no one has seen Wang Xizhi''s own; most writers argue only whether it is genuine; its mystery owes much to emperors'' patronage and long superstition; let a hundred flowers bloom, no need for agreement.'
+    n: '[[w.kang-sheng-nianpu]], 375. Kang: 根本问题在于《兰亭》书法评价之优劣 (375). Printed from the original at Huayi International''s spring 2017 auction (n.1877). Made public: [[w.kang-sheng-nianpu]] (2023; marking not seen). Check: whether the auction catalogue of 2017 printed the text first. To check: Kang Sheng to Tang Lan, letter of Nov. 7, 1965, original at Huayi International''s spring 2017 auction (cited by [[w.kang-sheng-nianpu]], 375 n.1877). Names: Kang Sheng, Tang Lan.'
+    src:
+      c: 8ebd2ba5
+      rows:
+        - 'w.kang-sheng-nianpu 375: all'
+        - 'via w.kang-sheng-nianpu 375 n.1877: all'
+    tags: [polity:prc, name:kang-sheng, name:tang-lan]
   - id: cal.1965-11-08.school-aid
     when: Nov. 8
     date: '1965-11-08'
@@ -2940,7 +2960,7 @@ entries:
     place: peking
     thread: china-center
     c: 'The Central Committee''s notice: Yang Shangkun relieved as director of its General Office and moved to be a secretary of the Guangdong provincial Party committee.{1} Wang Dongxing named in his place, keeping the Central Bureau of Guards.{2}'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Nov. 10, 1965. [[w.zhou-enlai-nianpu-1949]], II, 765 (Nov. 10, 1965 (noted at Nov. 19): the Central Committee''s notice relieves Yang Shangkun as director of its General Office and appoints Wang Dongxing); [[w.macfarquhar-maos-last-revolution]], 19 (Zhongfa [1965] 644); [[w.macfarquhar-origins-of-the-cultural]], III, 447 (Yang Shangkun dismissed the day Yao''s article appears; Wang Dongxing, head of the 8341 guard unit, in his place); [[w.mao-zedong-zhuan]], VI, ch. 74 (Nov. 10 the Center relieves Yang Shangkun as director of the General Office, Wang Dongxing succeeding; known to few at the time). [[w.peng-zhen-nianpu-1902]], IV, 445 (Nov. 10, 1965; the Center''s notice relieving Yang Shangkun as director of its General Office and moving him to be a secretary of the Guangdong provincial committee); [[w.jian-zhou-enlai]], 532 ("Around the same time" Yang Shangkun dismissed as head of the General Office at Mao''s behest; Wang Dongxing, long head of Mao''s bodyguards, his successor; Zhou, Liu, Deng and the others silent); [[w.dikotter-cultural-revolution]], 45, 48 (Yang Shangkun removed, replaced by Wang Dongxing, on the day Yao''s article appears); [[w.pu-weihua-zalan-jiu-shijie]], 21; [[w.zhu-de-nianpu-xinbian]], III, 1942 (Nov. 10, 1965; the Center''s 中共中央 notice relieving Yang Shangkun 杨尚昆 as director of its General Office 中共中央办公厅 and naming Wang Dongxing 汪东兴 director); [[w.teiwes-tragedy-of-lin-biao]], 209 (and his replacement by Mao''s chief bodyguard, Wang Dongxing); [[w.zhisui-private-life-of-chairman]], 433 (Yang Shangkun dismissed, Wang Dongxing appointed in his place); [[w.zhisui-private-life-of-chairman]], 433–34 (Wang named); [[w.zhisui-mao-zedong-siren-yisheng]], 428 n.1 (Nov. 1965: Yang Shangkun formally removed as director of the General Office, 一九六五年十一月，楊尚昆正式被撤掉中央辦公廳主任的職位; no day). Made public: 1989 ([[w.jin-1949-1989-niande-zhongguo]]). Check: MacFarquhar (19 n.19) has Yang Shangkun told of his dismissal on Oct. 29 by Zhou Enlai, Deng Xiaoping and Peng Zhen. To check: Yang Shangkun, diary entry of Oct. 29, 1965 (told of his dismissal by Zhou Enlai, Deng Xiaoping and Peng Zhen), printed in Yang Shangkun riji, in [[w.shangkun-yang-shangkun-riji-2]] (cited by [[w.macfarquhar-maos-last-revolution]], 19 n.19); [[w.lieberthal-central-documents-and-politburo]] (cited by [[w.macfarquhar-maos-last-revolution]], 19 n.20a); [[w.schoenhals-ccp-central-documents-from]], vi–xiii (cited by [[w.macfarquhar-maos-last-revolution]], 19 n.20b); [[w.xin-zhongguo-biannianshi-1949]], 267 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 447 n.101a); [[w.jin-1949-1989-niande-zhongguo]], 635 n.1 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 447 n.101b); [[w.al-zhongguo-gongchan-dang-zhizheng]], 264 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 447 n.102b); Informant V, interview with the author (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 447 n.102c). Names: Yang Shangkun, Wang Dongxing.'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Nov. 10, 1965. [[w.zhou-enlai-nianpu-1949]], II, 765 (Nov. 10, 1965 (noted at Nov. 19): the Central Committee''s notice relieves Yang Shangkun as director of its General Office and appoints Wang Dongxing); [[w.macfarquhar-maos-last-revolution]], 19 (Zhongfa [1965] 644); [[w.macfarquhar-origins-of-the-cultural]], III, 447 (Yang Shangkun dismissed the day Yao''s article appears; Wang Dongxing, head of the 8341 guard unit, in his place); [[w.mao-zedong-zhuan]], VI, ch. 74 (Nov. 10 the Center relieves Yang Shangkun as director of the General Office, Wang Dongxing succeeding; known to few at the time). [[w.peng-zhen-nianpu-1902]], IV, 445 (Nov. 10, 1965; the Center''s notice relieving Yang Shangkun as director of its General Office and moving him to be a secretary of the Guangdong provincial committee); [[w.jian-zhou-enlai]], 532 ("Around the same time" Yang Shangkun dismissed as head of the General Office at Mao''s behest; Wang Dongxing, long head of Mao''s bodyguards, his successor; Zhou, Liu, Deng and the others silent); [[w.dikotter-cultural-revolution]], 45, 48 (Yang Shangkun removed, replaced by Wang Dongxing, on the day Yao''s article appears); [[w.pu-weihua-zalan-jiu-shijie]], 21; [[w.zhu-de-nianpu-xinbian]], III, 1942 (Nov. 10, 1965; the Center''s 中共中央 notice relieving Yang Shangkun 杨尚昆 as director of its General Office 中共中央办公厅 and naming Wang Dongxing 汪东兴 director); [[w.teiwes-tragedy-of-lin-biao]], 209 (and his replacement by Mao''s chief bodyguard, Wang Dongxing); [[w.zhisui-private-life-of-chairman]], 433 (Yang Shangkun dismissed, Wang Dongxing appointed in his place); [[w.zhisui-private-life-of-chairman]], 433–34 (Wang named); [[w.zhisui-mao-zedong-siren-yisheng]], 428 n.1 (Nov. 1965: Yang Shangkun formally removed as director of the General Office, 一九六五年十一月，楊尚昆正式被撤掉中央辦公廳主任的職位; no day); [[w.kang-sheng-nianpu]], 294 n.1321 (Yang''s removal as director of the General Office). Made public: 1989 ([[w.jin-1949-1989-niande-zhongguo]]). Check: MacFarquhar (19 n.19) has Yang Shangkun told of his dismissal on Oct. 29 by Zhou Enlai, Deng Xiaoping and Peng Zhen. To check: Yang Shangkun, diary entry of Oct. 29, 1965 (told of his dismissal by Zhou Enlai, Deng Xiaoping and Peng Zhen), printed in Yang Shangkun riji, in [[w.shangkun-yang-shangkun-riji-2]] (cited by [[w.macfarquhar-maos-last-revolution]], 19 n.19); [[w.lieberthal-central-documents-and-politburo]] (cited by [[w.macfarquhar-maos-last-revolution]], 19 n.20a); [[w.schoenhals-ccp-central-documents-from]], vi–xiii (cited by [[w.macfarquhar-maos-last-revolution]], 19 n.20b); [[w.xin-zhongguo-biannianshi-1949]], 267 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 447 n.101a); [[w.jin-1949-1989-niande-zhongguo]], 635 n.1 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 447 n.101b); [[w.al-zhongguo-gongchan-dang-zhizheng]], 264 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 447 n.102b); Informant V, interview with the author (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 447 n.102c); [[w.yang-shangkun-riji]], II, 2 (cited by [[w.kang-sheng-nianpu]], 294 n.1321). Names: Yang Shangkun, Wang Dongxing.'
     src:
       c: 2b68c656
       rows:
@@ -2964,6 +2984,7 @@ entries:
         - 'w.zhisui-private-life-of-chairman 433: ?'
         - 'w.zhisui-private-life-of-chairman 433–34: 2'
         - 'w.zhisui-mao-zedong-siren-yisheng 428 n.1: 1'
+        - 'w.kang-sheng-nianpu 294 n.1321: ?'
     gloss:
       title: Commentary
       text:
@@ -4172,11 +4193,12 @@ entries:
     date: '1965-11-15'
     thread: china-leadership
     c: Peng Zhen 彭真 sends Lu Dingyi's 陆定一 letter on manual and mental labor to Liu Shaoqi 刘少奇, Zhou Enlai 周恩来, Chen Boda 陈伯达 and Kang Sheng 康生.
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 448. Made public: 2012. Names: Peng Zhen, Lu Dingyi, Liu Shaoqi, Zhou Enlai, Chen Boda, Kang Sheng.'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 448; [[w.kang-sheng-nianpu]], 376 (the sending). Made public: 2012. Names: Peng Zhen, Lu Dingyi, Liu Shaoqi, Zhou Enlai, Chen Boda, Kang Sheng.'
     src:
       c: aed04a22
       rows:
         - 'w.peng-zhen-nianpu-1902 IV, 448: all'
+        - 'w.kang-sheng-nianpu 376: ?'
     tags: [polity:prc, name:peng-zhen, name:lu-dingyi, name:liu-shaoqi, name:zhou-enlai, name:chen-boda, name:kang-sheng, vis:only:prc, ok:fields-place]
   - id: cal.1965-11-15.china-leadership-9
     when: Nov. 15
@@ -4645,6 +4667,24 @@ entries:
       rows:
         - 'w.deng-xiaoping-nianpu-1904 III, 1881: all'
     tags: [polity:prc, name:deng-xiaoping, vis:only:prc]
+  - id: cal.1965-11-17.china-foreign
+    when: Nov. 17
+    date: '1965-11-17'
+    thread: china-foreign
+    also: [japan, communist-parties-abroad]
+    c: Kang Sheng 康生 hosts the Central Secretariat's dinner for "Qianchuan Qianci" 浅川谦次 and "Qiaoben Xingnan" 桥木幸男 of the Japanese Communist Party's committee to translate Mao's Selected Works, in China on the Japanese translation of its first three volumes.
+    n: '[[w.kang-sheng-nianpu]], 376. The words: 晚上 (376). Check: the second name is printed 桥木幸男 here, 桥本幸男 at 368. To check: Xinhua report of 1965-11-17 (新华社讯), cited by [[w.kang-sheng-nianpu]], 376 n.1879. Names: Kang Sheng, Qianchuan Qianci, Qiaoben Xingnan.'
+    src:
+      c: 9ab62b14
+      rows:
+        - 'w.kang-sheng-nianpu 376: all'
+        - 'via w.kang-sheng-nianpu 376 n.1879: all'
+    tags: [polity:prc, name:kang-sheng, name:qianchuan-qianci, name:qiaoben-xingnan]
+    time_range:
+      - 1965-11-17T10:00Z
+      - 1965-11-17T14:00Z
+    time_band: evening
+    time_zone: Asia/Shanghai
   - id: cal.1965-11-18.economy
     when: Nov. 18
     date: '1965-11-18'
@@ -4779,16 +4819,19 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [japan, china-liu, china-foreign]
-    c: Zhou, with Liu Shaoqi, Zhu De and other leaders, receives the delegations of fifteen Japanese youth organizations to the Sino-Japanese youth friendship gathering.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 485 (Nov. 18, 1965; evening; Beijing); [[w.zhonghua-renmin-gongheguo-waijiao]], 69 (Nov. 18, 1965; Liu, Zhu De and Zhou receive members of 15 Japanese youth delegations, the Democratic Youth League among them); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 629 (Nov. 18, 1965; Liu receives the heads of the second batch of Japanese youth delegations to the China–Japan youth friendship gathering and Sunama Ichirō 砂间一良 of the Japanese Communist Party; he says China, once a backward country, still has much backwardness in economy and culture, the villages above all more than Japan, and it will take decades to overcome it; it can be done only by the Chinese government and people through thrift, not by plundering and exploiting other countries and nations; China''s great majority are united under the Party and Mao and will make the country well in economy and culture by hard effort); [[w.peng-zhen-nianpu-1902]], IV, 448–449 (Nov. 18, 1965; Peng Zhen, with Liu Shaoqi, Zhou Enlai, Zhu De and others, receives the fifteen Japanese youth delegations and, in Peking, Sunama Ichirō of the Japanese party''s Secretariat, Saionji Kinkazu 西园寺公一 and his wife, Miyoshi Hajime 三好一 of the Japan-China Friendship Association and Sasaki Kazushi 佐佐木一司 of the Democratic Youth League). Made public: [[w.zhou-enlai-waijiao-huodong]], 485 (1993; marking not seen). Wikidata gives 西园寺公一 as Saionji Kinkazu (Q7223104) and 砂间一良 as Sunama Ichirō (Q11587511). Names: Zhou Enlai, Liu Shaoqi, Zhu De.'
+    c: Zhou, with Liu Shaoqi, Zhu De and other leaders, receives the delegations of fifteen Japanese youth organizations to the Sino-Japanese youth friendship gathering.{1} Kang Sheng 康生 is among them, the members of the delegations all received in the evening.{2}
+    n: '[[w.zhou-enlai-waijiao-huodong]], 485 (Nov. 18, 1965; evening; Beijing); [[w.zhonghua-renmin-gongheguo-waijiao]], 69 (Nov. 18, 1965; Liu, Zhu De and Zhou receive members of 15 Japanese youth delegations, the Democratic Youth League among them); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 629 (Nov. 18, 1965; Liu receives the heads of the second batch of Japanese youth delegations to the China–Japan youth friendship gathering and Sunama Ichirō 砂间一良 of the Japanese Communist Party; he says China, once a backward country, still has much backwardness in economy and culture, the villages above all more than Japan, and it will take decades to overcome it; it can be done only by the Chinese government and people through thrift, not by plundering and exploiting other countries and nations; China''s great majority are united under the Party and Mao and will make the country well in economy and culture by hard effort); [[w.peng-zhen-nianpu-1902]], IV, 448–449 (Nov. 18, 1965; Peng Zhen, with Liu Shaoqi, Zhou Enlai, Zhu De and others, receives the fifteen Japanese youth delegations and, in Peking, Sunama Ichirō of the Japanese party''s Secretariat, Saionji Kinkazu 西园寺公一 and his wife, Miyoshi Hajime 三好一 of the Japan-China Friendship Association and Sasaki Kazushi 佐佐木一司 of the Democratic Youth League); [[w.kang-sheng-nianpu]], 376 (the reception). Made public: [[w.zhou-enlai-waijiao-huodong]], 485 (1993; marking not seen). Wikidata gives 西园寺公一 as Saionji Kinkazu (Q7223104) and 砂间一良 as Sunama Ichirō (Q11587511). To check: Xinhua report of 1965-11-18 (新华社讯), cited by [[w.kang-sheng-nianpu]], 376 n.1880. Names: Zhou Enlai, Liu Shaoqi, Zhu De, Kang Sheng.'
     src:
-      c: 13fc29a9
+      c: 9299efd4
       rows:
-        - 'w.zhou-enlai-waijiao-huodong 485: all'
-        - 'w.zhonghua-renmin-gongheguo-waijiao 69: all'
+        - 'w.zhou-enlai-waijiao-huodong 485: 1'
+        - 'w.zhonghua-renmin-gongheguo-waijiao 69: 1'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 629: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 448–449: ?'
-    tags: [polity:prc, name:zhou-enlai, name:liu-shaoqi, name:zhu-de]
+        - 'w.kang-sheng-nianpu 376: 2'
+        - 'w.kang-sheng-nianpu 376: ?'
+        - 'via w.kang-sheng-nianpu 376 n.1880: 1, 2'
+    tags: [polity:prc, name:zhou-enlai, name:liu-shaoqi, name:zhu-de, name:kang-sheng]
     time_range:
       - 1965-11-18T11:00Z
       - 1965-11-18T14:00Z
@@ -8445,11 +8488,12 @@ entries:
     thread: indonesia
     also: [communist-parties-abroad]
     c: Aidit, chairman of the Indonesian Communist Party, executed.
-    n: '[[w.jian-zhou-enlai]], 529. Check: the day.'
+    n: '[[w.jian-zhou-enlai]], 529; [[w.kang-sheng-nianpu]], 371 n.1839 (Aidit arrested in November and killed). Check: the day.'
     src:
       c: 7bb492d2
       rows:
         - 'w.jian-zhou-enlai 529: all'
+        - 'w.kang-sheng-nianpu 371 n.1839: ?'
     tags: [polity:id]
   - id: cal.1965-11.china-leadership-18
     when: Nov., mid

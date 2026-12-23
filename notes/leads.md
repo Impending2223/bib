@@ -3707,6 +3707,35 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 ### Not held
 - Unprinted papers the notes name (witness rows): Washington telegrams 1666-1671 (Mar. 23), 1885-1887 (Apr. 4), 1984-1986 (Apr. 10) and 1547-1549 (Mar. 16); Alphand's letter of Mar. 25; Paris telegrams 4709-4710 (Apr. 5) and 1384-1387 (Apr. 9); the Apr. 7 notes for the McCone audience; the Saigon embassy note of Apr. 12 and Manac'h's letter of Apr. 19; Rabat telegrams 1669-1673 (Mar. 28) and 1845-1847 (Apr. 11); Tunis telegrams 1433-1448 (Apr. 14); the GPRA communiqué of Apr. 11.
 ## FRUS Oct. 19-21, 1961 (frus-1961-10-7, Sonnet and Haiku readers, merged Dec. 23, 2026)
+## FRUS May 9-13, 1961 (frus-1961-05-3, Sonnet and Haiku readers, merged Dec. 23, 2026)
+- IX, doc. 110 (Bowles's reply to Freeman) and Freeman's May 5 memorandum in the supplement: not read by these readers: `cal.1961-05-12.foreign-aid`.
+- The NATO communiqué of May 10 (*American Foreign Policy: Current Documents, 1961*, 483-85): `cal.1961-05-08.europe-and-the-alliance`.
+- XIII, doc. 338 (the conversation with Nogueira): `cal.1961-05-08.europe-and-the-alliance-2`.
+- XIV, doc. 19 (Khrushchev's talk with Kroll), not read by these readers: `cal.1961-05-08.berlin-and-vienna-2`.
+- IX, docs. 93 and 112 (the military-aid meetings of Feb. 25 and May 26): `cal.1961-05-26.foreign-aid-4`.
+- The memoranda on Bernhard's proposal in the Kennedy Library (XXIII, doc. 174 n.3): `cal.1961-05-03.west-new-guinea`.
+### Names not settled
+- Palmer and Jones (VII-IX supp., doc. 441) and Wade of the NSC Coordinating Staff (XXIII, doc. 69): first names not given; left untagged: `cal.1961-05-11.trade`, `cal.1961-05-09.cambodia`.
+## FRUS of May 13-16, 1961, the uncited documents (frus-1961-05-4, Sonnet and Haiku readers, merged Dec. 23, 2026)
+### Foreign
+- XIII, doc. 7 (Hallstein with Freeman, May 17), named by XIII, doc. 6 n.0: `cal.1961-05-16.european-community`.
+- Bangkok telegram 2053 of May 14, not printed (XXIII, doc. 407 n.3; Central Files, 751J.00/5-1461): `cal.1961-05-15.thailand`.
+- Secto 116, the co-chairmen's proposed statement, not read (XXIV, doc. 89 n.1): `cal.1961-05-14.laos-2`.
+- Sulzberger's column of April 3 and the days of Nasser's invitations from Cuba, Mexico, Brazil and Venezuela (XVII, doc. 48): no source read gives the days.
+### National
+- A presidential directive set the weapons to be transferred to military custody in fiscal 1960 and 1961, leaving less than 10 percent of the stockpile in AEC control (VII-IX supp., doc. 11); no day or year given, and it may be of 1959: `cal.1960-02-03.defense-6`.
+- Whether Heeney delivered the aide-memoire at 6 p.m. on May 15 (XXV, doc. 486 n.1); the time field is unset: `cal.1961-05-15.law-of-the-sea`.
+- *American Foreign Policy: Current Documents, 1961*, 355-57 (the Brazil loan announcement), 947-48 (the Taipei communique), 1003 (the Geneva statement), not read.
+## *Cankao xiaoxi*, Feb. 9 and 10, 1960 (patch `2026-12-23-ckxx-1960-02-09-sonnet`; merger's copy, Dec. 23, 2026)
+### National
+- Eisenhower's remarks at the Veterans of Foreign Wars building, Public Papers 1960-61, not read: `cal.1960-02-08.white-house`.
+- The House Appropriations defense subcommittee hearings, fiscal 1961, not read: `cal.1960-02-08.defense-2`, `cal.1960-02-08.defense-3`, `cal.1960-01-29.defense-3`.
+- The House Science and Astronautics Committee hearing, not read: `cal.1960-02-03.defense-7`.
+- The Committee on Un-American Activities' annual report, not read: `cal.1960-02-07.antisubversion`.
+### Names not settled
+- Chinese-only forms carried in pinyin with a Check (Wikipedia or Wikidata matching not done): Moorman, Bohannon (surgeon), Lessing, the Toronto and auto-contract names, the Burmese ministers and National United Front leaders.
+- `sources/people.yaml` and the tree hold both `sekou-toure` and `toure-ahmed-sekou` for one man: `cal.1960-01-30.guinea`.
+## *Cankao xiaoxi*, Feb. 11 and 12, 1960 (patch `2026-12-23-ckxx-1960-02-11-sonnet`; merger's copy, Dec. 23, 2026)
 ### Sources not reached
 - The papers FRUS cites and no run has read are behind "To check:" in their entries and in the witness registry (the Athens, London, Belgrade and Tunis telegrams, the McGarr briefing notes, JCSM-731, the Steeves contingency paper).
 - Bowles's separate report on the meetings of chiefs of mission at Lima and San José (XII, doc. 34), and the days of the meetings: `cal.1961-10-19.latin-america-2`.
@@ -3850,6 +3879,31 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - Airgram A-324 from Rome: `cal.1961-11-01.italy`.
 - The day of Kennedy's assurance to Fanfani on a center-left coalition (XIII, doc. 292): `cal.1961-09.italy`.
 - The U. Alexis Johnson-Harriman telephone call of Nov. 1, no record found (XXIV, doc. 215 n.1): `cal.1961-11-01.laos-3`.
+- The author of the Senate Foreign Relations Committee's Africa study, not named on the page; the reader remembers, unchecked, that Northwestern's head of African studies was Melville Herskovits: `cal.1960-02-01.africa-3`.
+## *Kang Sheng nianpu*, 1960-63, pp. 269-331 (run kang-sheng, two Sonnet readers and a Haiku reader; merged Dec. 23, 2026)
+- Kang Sheng yanlun xuanbian, II, 51-52, not held (p. 273 n.1133).
+- Kang Sheng to Wei Wenbo, Aug. 11 and 21, 1960, the originals of the Xiling Seal Society's 2019 auction, not seen: `cal.1960-08-21.china-leadership-2`.
+- Yan Mingfu, "Cong wo qinli de ji jian shi kan Kang Sheng", not held (p. 270 n.1109): `cal.1960-02-05.soviet-union-3`.
+- Li Erzhong's notebooks (2014), the 1961 speech on theory work; no card (p. 295 n.1323).
+- The June 1967 Shanghai rebel pamphlet printing Kang Sheng's remarks on the Liu Zhidan case; no card (p. 308 n.1391).
+- Wu Lengxi's memoir, Liu Shaoqi's report of Feb. 1963, and the Russian record of the session of July 19, 1963 (Shen Zhihua, vol. 10) (pp. 314-24, nn.1440, 1450, 1489).
+- Zhou Lunling, article on Zhou Ruchang and Kang Sheng, *Zhonghua dushu bao*, Aug. 21, 2013 (pp. 299-301).
+- Wang Zilin's writings (2006), III, on Kang Sheng's visits to the China Bookstore; no card (p. 308 and after).
+- The Deng Xiaoping nianpu is cited by the book in a paging unlike `w.deng-xiaoping-nianpu-1904`'s; those cites not checked page for page.
+### Units no source read dates
+- The appointments of Wang Li and Fan Ruoyu (1963, 1964) rest on no named record (p. 314 nn.1438-39): `cal.1963-07.china-propaganda-2`, `cal.1964-07.china-foreign`.
+## FRUS of May 16-18, 1961, the uncited documents (frus-1961-05-5, Sonnet reader, merged Dec. 23, 2026)
+### Foreign
+- XXIV, doc. 93 n.1-3 and doc. 94 n.1: Tosec 120, Secto 125, Vientiane 36 and US/MC/21 not printed (Central Files 751J.00; Conference Files CF 1868).
+- XIX, doc. 21 nn.1-2: Kabul telegrams 1048 and 1053; the day of the Byroade-Naim talk (cal.1961-05-13.south-asia-3).
+- XII, doc. 112 n.5: the Venezuelan proposal's day and place (cal.1961-05-09.latin-america-2): New York telegrams 3072 and 3089.
+- VII, doc. 24: the inquiries to embassies on the reaction to a test resumption and their replies, March-May (Central Files 600.0012 and 397.5611-GE).
+- XIII, doc. 421 n.0: the Ottawa memoranda on Southeast Asia, China, the Common Market, civil defense, the Congo, Nasser, West New Guinea, space, Khrushchev, disarmament and Cuban recruitment; only their matters are told.
+- XIII, doc. 421 n.0: Diefenbaker, *One Canada*, 169-171, 182-184 ([[w.diefenbaker-one-canada]]), and the communique in the *Department of State Bulletin*, June 5, 1961, 843.
+### National
+- IX, doc. 109: Parts I-V (pp. 1-45) of Marshall's report not printed.
+- VII-IX supp., doc. 235: Schlesinger's memorandum of May 18, subject unknown (6 pages not declassified).
+- XVII, doc. 49 n.1: the Iran task force's draft of May 15 (FRUS microfiche supplement).
 ## FRUS reading list 1963-05-1 (frus-1963-05-1, merged Dec. 23, 2026)
 - Vietnam: the reaction of Phillips and his staff to the agreement on control of counterinsurgency financing (III, doc. 101 n.5, pointed to by doc. 102 n.3); not in this list. cal.1963-05-01.vietnam-pacification.
 - Vietnam: the regional reports attached to Phillips's memorandum, not found (III, doc. 102 n.2; Hoover Institution, Lansdale Papers).
@@ -4455,3 +4509,59 @@ Undated in the book, for another source:
 - Airgram A-212 from Bucharest, Feb. 28, 1964: Crawford's full report (cal.1964-02-24.romania).
 - *Documents on Disarmament, 1964*, pp. 53-55: the Polish plan (cal.1964-02-24.testing).
 - *Department of State Bulletin*, Mar. 16, 1964: Rusk's press conference of Feb. 27 (cal.1964-02-27.cuba).
+## FRUS 1961-63, May 18-23, 1961 (`notes/frus-reading/1961-05-6.tsv`; frus-1961-05-6, merged Dec. 23, 2026)
+- XII, 243 prints only part of the April 6 Rusk-Home talk, lines of it not declassified (cal.1961-04-06.latin-america-british-guiana); X, 223, the covert assets (items 1-3), and XXII, 326, the text, not declassified.
+- cal.1961-05-19.japan: the subject of Gilpatric's memorandum to Connally; RG 330, OSD Files, FRC 64 A 2382, 471.6-Japan.
+- cal.1961-05-19.laos-5: the substance of the Rusk-Thanat talk; Secretary's Memoranda of Conversation, Lot 65 D 330.
+- cal.1961-05-14.congo: the 21 resolutions; Verhaegen, *Congo 1961*, 74-94.
+- cal.1961-05-13.vietnam-johnson-asia-2: Manila despatch 732, May 29.
+- cal.1961-05-19.laos: whether Rust's quotation (XXIV, 203) is of the same telegram as XXIV, 95.
+## *Cankao xiaoxi*, Feb. 13 and 14, 1960 (patch `2026-12-23-ckxx-1960-02-13-sonnet`; merger's copy, Dec. 23, 2026)
+### Records not read
+- The originals of the reprinted pieces: *Kung Sheung Daily News*, Jan. 25; *Bangkok Post*; *Eastern World*, February; *Revue de Défense Nationale*, January; *Newsweek*, Jan. 25; *U.S. News & World Report*, Feb. 1, and its Betancourt interview; *El Siglo*, Santiago, Jan. 5; the *Indian Express*; the Indian atlas.
+- The Columbia-Harvard study for the Senate Foreign Relations Committee.
+- Names carried from Chinese with a Check: the consul general Gaur, Ujčić, the Austrian actress (艾伦丝德拉莎), Kumykin, Zayas, Arteaga, Francisco Lima, the Puno province 安卡内, the Japanese patent institute; no Wikipedia or Wikidata matching done.
+## FRUS 1961-63, May 23-25, 1961 (`notes/frus-reading/1961-05-7.tsv`; frus-1961-05-7, merged Dec. 23, 2026)
+- Telegram 1579 from Seoul (XXII, doc. 222 and n.2): Green's proposed lines; not printed there, its day not given. cal.1961-05-24.korea; Central Files 795B.00.
+- SNIE 22-2-61 (XXI, doc. 45): only the heading is printed, three pages not declassified, the subject not given. cal.1961-05-23.africa-algeria-morocco.
+- The appendixes to the strike force memorandum (X-XII supp., doc. 263): the CIA paper of Nov. 3, 1960 and the minutes of Dec. 8, 1960, not printed with it.
+## FRUS 1961-63, May 25-27, 1961 (`notes/frus-reading/1961-05-8.tsv`; frus-1961-05-8, merged Dec. 23, 2026)
+- Freeman to Bowles, June 30 (VII-IX supp., doc. 385; named in IX, doc. 111 n.3): on `notes/frus-reading/1961-06-9.tsv`, for that batch.
+- McCloy's May 25 memorandum to Rusk; Coerr to Rusk, June 26 (738.00/6-2661); the Haiti contingency paper of May 26-29 (Lot 61 D 298); the Arab leaders' replies in the Supplement's Arab-Israeli compilation (XVII, doc. 54 n.1): not read.
+- Telegrams 1414, 1433, 1752, 1788, 1794, 2306 and Bonn 1971, and KRA 309: not read; told only as the footnotes report them.
+- The Staebler-Croach written report on Dimona (XVII, doc. 53 n.1): not found.
+- Rostow to Kennedy, May 26 (I, pp. 157-158): not read; its words are given from V, doc. 78.
+- Whether the May 24 talk on China (XXII, doc. 28) is the private talk of cal.1961-05.china (cal.1961-05-24.united-nations, `perhaps`).
+## *Cankao xiaoxi*, Feb. 16 and 17, 1960 (patch `2026-12-23-ckxx-1960-02-16-sonnet`; merger's copy, Dec. 23, 2026)
+- Feb. 17, 3: a garbled fragment on melanin and cancer cells is run into the item on the U.S. Embassy at Havana and the *New York Times*; no date or source can be read from it: the Feb. 17 printed issue.
+- Feb. 16, 4: the British scientist Margerison's article on China's atomic program (`cal.1960-02-13.china-nuclear-2`): the London paper of about Feb. 13.
+- Feb. 17, 1: Nehru's letter of Feb. 5 and the note of Feb. 12 (`cal.1960-02-05.china-leadership`): the Indian White Paper.
+## FRUS 1961-63, May 27-31, 1961 (`notes/frus-reading/1961-05-9.tsv`; frus-1961-05-9, merged Dec. 23, 2026)
+- OSD memorandum for the record (XXII, doc. 327): its subject, the page not declassified; WNRC, RG 330, FRC 71 A 6489. cal.1961-05-29.japan.
+- Department telegrams 3127 and 3145 to Rome on tripartite talks (XXI, doc. 273 n.4: "Neither found"): the line to Rome is not told apart. cal.1961-05-29.ethiopia.
+- One paragraph of the Kennedy-de Gaulle talk (XXIV, doc. 103; 5 1/2 lines) not declassified. cal.1961-05-31.laos-2.
+- The Discussion section of SNIE 42-2-61 (XXII, doc. 224), printed in the Supplement: not read. cal.1961-05-31.korea-leadership-3.
+- The tabs not attached to XIII, doc. 229, among them the JCS view on submarine propulsion and Fulbright's letter. cal.1961-05-29.france.
+- No source read dates: Kennedy's confirmation to the British of Eisenhower's assurance on consultation before nuclear use; de Gaulle's press conference on the U.N. and War College speech on NATO and the army (a press or French source would). cal.1961-05-29.france.
+- No source read dates the earlier U.S. offer of tripartite military talks (XIII, doc. 228). cal.1961-05-27.france-2.
+- No source read dates the Benelux arrangement limiting Japanese textile exports or the informal circulation of the U.S. textile paper (VII-IX supp., doc. 442). cal.1961-05-29.trade-2.
+## *Kang Sheng nianpu*, 1964-65, pp. 332-377 (run kang-sheng, three Sonnet readers and a Haiku reader; merged Dec. 23, 2026)
+- Wang Zilin guji banbenxue wenji, (3), 84-89: the diary on Kang's China Bookstore visits, `cal.1964-01-02.china-leadership-10` and the like.
+- Li Li, '*Wenwu* yuekan shang de Kang Sheng yinji', and *Wenwu* 1964, no. 1: `cal.1964-01.china-propaganda-2`.
+- Sun Chao and Zhou Yan, *Wenge qian de Kang Sheng*, 262-264: Kang's speech of May 30, `cal.1964-05-30.china-propaganda-3`.
+- "Kang Sheng cang yan liangci cunfang Gugong de qingkuang": the inkstones, `cal.1964-04-27.china-leadership-10`.
+- *Fu Baoshi nianpu* (enlarged), 461: Fu's letter to Kang and Cao, `cal.1964-07-17.china-propaganda`; would settle "Made public".
+- *Jianguo yilai Liu Shaoqi wengao*, XII, 83-84: the June 28, 1964 report and Liu's note.
+- The auction originals of Kang's letters (China Guardian 2009, 2015; Xiling 2019; Huayi 2017) and the houses' catalogues: `cal.1965-02-21.china-leadership-11`, the letters of Apr. 10, Oct. 15-16 and Nov. 7, 1965.
+- Chervonenko's record of Apr. 21, 1965 (Russian collection of Sino-Soviet documents, XI; no card): `cal.1965-04-26.china-moscow`.
+- Mu Xin, *Ban "Guangming ribao" shinian zishu*, 147: `cal.1965-08-17.china-propaganda`.
+- Chen Xiaolu, *Jinian Chen Yi* (1991), 473 (no card): `cal.1965-10-04.china-foreign`.
+- The Latin forms of 西达尔托约, 曹德崇, 文琴佐·卡洛, 雷克斯·霍利斯, 杰·满生; the readings of 浅川谦次 and 桥本幸男 (printed 桥木幸男 at p. 376).
+### Passed over, not judged
+## *Cankao xiaoxi*, Feb. 18 and 19, 1960 (patch `2026-12-23-ckxx-1960-02-18-sonnet`; merger's copy, Dec. 23, 2026)
+- Feb. 18, 4: unread beyond the continuation of India's note; the copy lacks the page.
+- India's White Paper text of the note of Feb. 12, the primary witness of `cal.1960-02-12.india-13` and its parts: not read.
+- Aitchison's collection, editions of 1909 and 1929, which the note cites for the 1914 agreement (`cal.1960-02-12.india-17`).
+- Originals of the foreign press items (*Borba*, *Frankfurter Allgemeine Zeitung*, the Delhi papers and others): not read.
+- Names read from Chinese only (Anderson of *Combat*, Sipuweilajie, the Burmese ministers, Lenuomeng, the papers 呼声报 and 新印度时报): their Latin forms.
+- `cal.1960-02-11.burma` carries a Check that the visit took place; the Feb. 16-17 Burma entries of this patch answer it.
