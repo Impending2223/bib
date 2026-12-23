@@ -3841,3 +3841,9 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - Airgram A-212 from Bucharest, Feb. 28, 1964: Crawford's full report (cal.1964-02-24.romania).
 - *Documents on Disarmament, 1964*, pp. 53-55: the Polish plan (cal.1964-02-24.testing).
 - *Department of State Bulletin*, Mar. 16, 1964: Rusk's press conference of Feb. 27 (cal.1964-02-27.cuba).
+
+## FRUS Nov. 14-16, 1961 (frus-1961-11-6, Sonnet reader, merged Dec. 23, 2026)
+### Sources not reached
+- Clifton's memorandum of Dec. 14 to Lemnitzer (cal.1961-12-14.vietnam-2); the Special Group minutes of Nov. 22 (cal.1961-11-22.congo); Kennedy's reply of Nov. 21 to Macmillan, Lot 66 D 204 (cal.1961-11-21.testing).
+- *Department of State Bulletin*, Dec. 4, 1961, 918-22: Rusk's news conference of Nov. 17 (cal.1961-11-17.vietnam-3).
+- Salinger, *With Kennedy*, 199-200, on the Adzhubei interview (cal.1961-11-13.soviet-union).
