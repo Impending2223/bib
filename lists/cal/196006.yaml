@@ -1921,8 +1921,20 @@ entries:
     when: June 3
     date: '1960-06-03'
     thread: jobs-and-wages
-    c: Eisenhower vetoes an unemployment tax bill, asking instead legislation, not retroactive, to keep unemployment taxes from being raised in certain changes of business ownership.
-    n: '[[w.cq-weekly-report]], Sept. 9, 1960, 1549, 1552. Names: Eisenhower.'
+    c: Eisenhower vetoes an unemployment tax bill, asking instead legislation, not retroactive, to keep unemployment taxes from being raised in certain changes of business ownership.{1} The bill is H.R. 6482.{2}
+    n: '[[w.cq-weekly-report]], Sept. 9, 1960, 1549, 1552. [[w.cq-weekly-report]], Sept. 23, 1960, 1613. Names: Eisenhower.'
+    src:
+      c: be7199b4
+      rows:
+        - 'w.cq-weekly-report Sept. 9, 1960, 1549, 1552: 1'
+        - 'w.cq-weekly-report Sept. 23, 1960, 1613: 2'
+    tags: [name:eisenhower-dwight-d]
+  - id: cal.1960-06-03.congress
+    when: June 3
+    date: '1960-06-03'
+    thread: congress
+    c: Eisenhower vetoes H.R. 6779, on income tax deductions for gifts to charities.
+    n: '[[w.cq-weekly-report]], Sept. 23, 1960, 1613. Names: Eisenhower.'
     tags: [name:eisenhower-dwight-d]
   - id: cal.1960-06-04.china-leadership
     when: June 4–6
@@ -6989,6 +7001,13 @@ entries:
     c: 'Nixon: the President was justified in aerial surveillance against surprise attack, and Americans of either party can be thankful he put security first, so that there was no intelligence gap; some say he should have saved the summit by apologizing, but it is Khrushchev who should apologize, to the President and the whole world, for blocking the road to peace.'
     n: '[[w.cq-weekly-report]], Aug. 12, 1960, supplement, 1405. Names: Nixon, Eisenhower, Khrushchev.'
     tags: [name:nixon-richard-m, name:eisenhower-dwight-d, name:khrushchev-nikita-s]
+  - id: cal.1960-06-11.congress-4
+    when: June 11
+    date: '1960-06-11'
+    thread: congress
+    c: Eisenhower vetoes H.R. 7577, relieving Government drivers of personal liability in certain claims.
+    n: '[[w.cq-weekly-report]], Sept. 23, 1960, 1613. Names: Eisenhower.'
+    tags: [name:eisenhower-dwight-d]
   - id: cal.1960-06-12.japan-and-korea
     when: June 12–16
     date: '1960-06-12'
@@ -7814,22 +7833,28 @@ entries:
     date: '1960-06-13'
     place: washington
     thread: medicare
-    c: House Ways and Means reports the Social Security amendments, H.R. 12580.
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 15, 1960, 1224; [[w.cq-weekly-report]], Sept. 2, 1960, 1504. [[w.cq-weekly-report]], Sept. 16, 1960, 1576.'
+    c: House Ways and Means reports the Social Security amendments, H.R. 12580.{1}
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 15, 1960, 1224; [[w.cq-weekly-report]], Sept. 2, 1960, 1504. [[w.cq-weekly-report]], Sept. 16, 1960, 1576. [[w.cq-weekly-report]], Sept. 23, 1960, 1622.'
     src:
       c: 5b7a788e
       rows:
-        - 'w.cq-weekly-report July 1, 1960, 1116: all'
+        - 'w.cq-weekly-report July 1, 1960, 1116: 1'
         - 'w.cq-weekly-report July 15, 1960, 1224: date'
         - 'w.cq-weekly-report Sept. 2, 1960, 1504: date'
         - 'w.cq-weekly-report Sept. 16, 1960, 1576: date'
+        - 'w.cq-weekly-report Sept. 23, 1960, 1622: 1'
   - id: cal.1960-06-13.press-and-broadcasting
     when: June 13
     date: '1960-06-13'
     place: washington
     thread: press-and-broadcasting
-    c: House Commerce reports S. 1898, the Communications Act amendments.
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1118.'
+    c: House Commerce reports S. 1898, the Communications Act amendments.{1}
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1118; [[w.cq-weekly-report]], Sept. 23, 1960, 1621.'
+    src:
+      c: b0d03c69
+      rows:
+        - 'w.cq-weekly-report July 1, 1960, 1118: 1'
+        - 'w.cq-weekly-report Sept. 23, 1960, 1621: 1'
   - id: cal.1960-06-13.defense
     when: June 13
     date: '1960-06-13'
@@ -12439,8 +12464,13 @@ entries:
     place: washington
     thread: farm
     also: [latin-america]
-    c: House Agriculture reports the bracero bill, H.R. 12759, dropping H.R. 12176's joint authority for the Labor and Agriculture Secretaries, which Secretary Mitchell opposed.
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1122. Names: Mitchell.'
+    c: House Agriculture reports the bracero bill, H.R. 12759, dropping H.R. 12176's joint authority for the Labor and Agriculture Secretaries, which Secretary Mitchell opposed.{1}
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1122; [[w.cq-weekly-report]], Sept. 23, 1960, 1622. Check: CQ, Sept. 23, 1960, 1622, gives June 22 for the report of H.R. 12759. Names: Mitchell.'
+    src:
+      c: 42ed289f
+      rows:
+        - 'w.cq-weekly-report July 1, 1960, 1122: 1'
+        - 'w.cq-weekly-report Sept. 23, 1960, 1622: 1'
     tags: [name:mitchell-james-p]
   - id: cal.1960-06-21.transportation
     when: June 21
@@ -13297,7 +13327,7 @@ entries:
     place: washington
     thread: medicare
     c: 'House passes the Social Security amendments, H.R. 12580, [381–23](https://voteview.com/rollcall/RH0860150).{1} Mills''s plan: federal grants to the States for medical care of the needy aged; no insurance under Social Security.{2} Curtis of Missouri votes for it.{3}'
-    n: 'The House sat from noon to 7:23 p.m.: [Daily Digest, D4](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=2), [D390](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=388). [[w.cq-weekly-report]], July 8, 1960, 1179; [[w.cq-weekly-report]], July 15, 1960, 1224; [[w.cq-weekly-report]], July 22, 1960, 1323. See [[cal.1960-03-31.medicare]]. Names: Mills, Curtis.'
+    n: 'The House sat from noon to 7:23 p.m.: [Daily Digest, D4](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=2), [D390](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=388). [[w.cq-weekly-report]], July 8, 1960, 1179; [[w.cq-weekly-report]], July 15, 1960, 1224; [[w.cq-weekly-report]], July 22, 1960, 1323; [[w.cq-weekly-report]], Sept. 23, 1960, 1622. See [[cal.1960-03-31.medicare]]. Names: Mills, Curtis.'
     src:
       c: 6a942bc8
       rows:
@@ -13306,6 +13336,7 @@ entries:
         - 'w.cq-weekly-report July 8, 1960, 1179: date'
         - 'w.cq-weekly-report July 15, 1960, 1224: date'
         - 'w.cq-weekly-report July 22, 1960, 1323: 3'
+        - 'w.cq-weekly-report Sept. 23, 1960, 1622: 1'
     tags: [name:mills-wilbur-d, name:curtis-thomas-b]
     time_range:
       - 1960-06-23T16:00Z
@@ -18117,15 +18148,19 @@ entries:
     thread: press-and-broadcasting
     follows:
       - cal.1960-06-28.press-and-broadcasting-2
-    c: 'House passes and returns S. 1898, the Communications Act Amendments, on radio and television payola and quiz rigging, 208–15 standing, after four days'' debate: payments for broadcast matter announced, rigging a contest a federal crime, licenses suspended up to 10 days and $1,000 a day forfeited. Bennett''s motion to recommit with H.R. 11340, licensing the networks, fails 35–149.{1} Stations must be told of such payments in advance; violating the announcement or contest rules carries up to $10,000 and a year; payoffs to drop a license application barred; FCC members'' honorariums repealed. Opponents call the dual sanctions "tyrannical" and "oppressive"; proponents say the FCC has promised no dual penalties.{2} Harris introduced H.R. 11340 in March; Harris opposes Bennett''s amendment as not "the proper time or the proper place."{3} The House had added the anti-payola and anti-rigging provisions after its Legislative Oversight Subcommittee''s hearings on abuses in broadcasting.{4}'
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1118; [[w.cq-weekly-report]], July 1, 1960, 1118–19; [[w.cq-weekly-report]], July 8, 1960, 1180; [[w.cq-weekly-report]], Sept. 2, 1960, 1511. The order: after [[cal.1960-06-28.press-and-broadcasting-2]], the votes on the amendments precede the passage ([[w.cq-weekly-report]], July 1, 1960, 1118–19). To check: the *Congressional Record* for the day, June 28. Names: Bennett, Harris.'
+    c: 'House passes and returns S. 1898, the Communications Act Amendments, on radio and television payola and quiz rigging, 208–15 standing, after four days'' debate: payments for broadcast matter announced, rigging a contest a federal crime, licenses suspended up to 10 days and $1,000 a day forfeited.{5} Bennett''s motion to recommit with H.R. 11340, licensing the networks, fails 35–149.{6} Stations must be told of such payments in advance; violating the announcement or contest rules carries up to $10,000 and a year; payoffs to drop a license application barred; FCC members'' honorariums repealed. Opponents call the dual sanctions "tyrannical" and "oppressive"; proponents say the FCC has promised no dual penalties.{2} Harris introduced H.R. 11340 in March; Harris opposes Bennett''s amendment as not "the proper time or the proper place."{3} The House had added the anti-payola and anti-rigging provisions after its Legislative Oversight Subcommittee''s hearings on abuses in broadcasting.{4}'
+    cut_from:
+      '5': '1'
+      '6': '1'
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1118; [[w.cq-weekly-report]], July 1, 1960, 1118–19; [[w.cq-weekly-report]], July 8, 1960, 1180; [[w.cq-weekly-report]], Sept. 2, 1960, 1511. [[w.cq-weekly-report]], Sept. 23, 1960, 1621. The order: after [[cal.1960-06-28.press-and-broadcasting-2]], the votes on the amendments precede the passage ([[w.cq-weekly-report]], July 1, 1960, 1118–19). To check: the *Congressional Record* for the day, June 28. Names: Bennett, Harris.'
     src:
       c: 01ac638c
       rows:
         - 'w.cq-weekly-report July 1, 1960, 1118–19: 2'
-        - 'w.cq-weekly-report July 1, 1960, 1118: 1, 3'
+        - 'w.cq-weekly-report July 1, 1960, 1118: 5, 6, 3'
         - 'w.cq-weekly-report July 8, 1960, 1180: date'
         - 'w.cq-weekly-report Sept. 2, 1960, 1511: 4'
+        - 'w.cq-weekly-report Sept. 23, 1960, 1621: 5'
     tags: [name:bennett-john-b, name:harris-oren]
   - id: cal.1960-06-28.press-and-broadcasting-2
     when: June 28
@@ -18913,12 +18948,13 @@ entries:
     cut_from:
       '2': '1'
       '3': '1'
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1122; [[w.cq-weekly-report]], Sept. 2, 1960, 1509. The order: after [[cal.1960-06-29.farm-2]], the debate on the bill precedes its passage ([[w.cq-weekly-report]], July 1, 1960, 1122). To check: the *Congressional Record* for the day, June 29. Names: Fogarty, Santangelo, Shelley.'
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1122; [[w.cq-weekly-report]], Sept. 2, 1960, 1509. [[w.cq-weekly-report]], Sept. 23, 1960, 1622. The order: after [[cal.1960-06-29.farm-2]], the debate on the bill precedes its passage ([[w.cq-weekly-report]], July 1, 1960, 1122). To check: the *Congressional Record* for the day, June 29. Names: Fogarty, Santangelo, Shelley.'
     src:
       c: 8e168107
       rows:
         - 'w.cq-weekly-report July 1, 1960, 1122: 2, 3'
         - 'w.cq-weekly-report Sept. 2, 1960, 1509: 2'
+        - 'w.cq-weekly-report Sept. 23, 1960, 1622: 2'
     tags: [name:fogarty-john-e, name:santangelo-alfred-e, name:shelley-john-f]
   - id: cal.1960-06-29.farm-2
     when: June 29
@@ -19172,7 +19208,7 @@ entries:
     date: '1960-06-30'
     thread: jobs-and-wages
     c: 'Veto of the federal pay raise, H.R. 9883: "indefensible by any light"; three-quarters of a billion dollars a year.{1} It is Eisenhower''s 169th veto, the 12th of the session: the 7½ percent raise for 1.6 million ignores comparability, a Labor Department study due in September, and lifts the postal deficit $248 million to $851 million; the postal unions'' pressure is "disturbing" and "shocking."{6} The bill ignores comparability with private pay and would add $248 million a year to Post Office costs with no offsetting revenue.{3} Overridden July 1: House [345–69](https://voteview.com/rollcall/RH0860165), Senate [74–24](https://voteview.com/rollcall/RS0860382).{2} Morrison''s bill of Jan. 25, reported May 23; Senate Post Office reported S. 3672 June 15; the House passed it June 15, the Senate June 17.{11} He would approve a "modest increase" in line with consumer prices, with new postal revenue to cover it; asks that the 2½ percent temporary postal increase be made permanent; and says postal field employees put pressure on Members "flagrantly and in concert."{4} Only one of his 168 previous vetoes has been overridden.{5} Prices have risen 2.1 percent since June 1958; the two general raises since January 1953 lifted average salaries 17½ to 20 percent, prices under 11.{7} It would raise most the salaries already above private rates; the 2½ percent postal raise, of 1958, is to expire in January 1961; the postal field employees, he is informed, are led by a few and plan to resume their pressure.{8} It is only the second veto of Eisenhower''s overridden. The 7.5 percent for 1.6 million classified and postal workers (P.L. 86-568) takes effect at once, with administrative extension expected to some 50,000 others; the Budget Bureau is expected to restrict filling vacancies.{9} The override by party: Senate, 66 needed, Democrats 55–9, Republicans 19–15; House, 276 needed, Democrats 256–13, Republicans 89–56.{10} By CQ he asks no general raise before a comprehensive federal pay policy is drawn, and the 1958 Post Office raise made permanent.{12} Enacted over the veto July 1 as Public Law 86-568.{13} Eisenhower was disturbed and shocked at the "intensive and unconcealed political pressure" of postal employee unions for the 7.5 percent raise.{14}'
-    n: 'Veto of a Bill To Increase the Salaries of Federal Employees, [1960–61 Pub. Papers 544](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=596) (June 30, 1960). [[w.cq-weekly-report]], July 1, 1960, 1161; [[w.cq-weekly-report]], July 1, 1960, iv; [[w.cq-weekly-report]], July 1, 1960, 1117; [[w.cq-weekly-report]], July 8, 1960, 1187; [[w.cq-weekly-report]], July 8, 1960, 1218, 1220; [[w.cq-weekly-report]], July 22, 1960, 1331 (prints June 5 for S. 3672''s report; June 15 in the issue of July 1, 1116); [[w.cq-weekly-report]], July 29, 1960, ii; [[w.cq-weekly-report]], Sept. 2, 1960, 1504. Pub. L. 86–568, [74 Stat. 296](https://www.govinfo.gov/content/pkg/STATUTE-74/pdf/STATUTE-74-Pg296.pdf). [[w.cq-weekly-report]], Sept. 9, 1960, 1549, 1553. [[w.cq-weekly-report]], Sept. 9, 1960, 1575. [[w.cq-weekly-report]], Sept. 16, 1960, 1576. Check: CQ''s Boxscore gives the veto as June 29 ([[w.cq-weekly-report]], July 1, 1960, 1116). To check: [[w.morgan-eisenhower-versus-the-spenders]]. Names: Eisenhower, Morrison.'
+    n: 'Veto of a Bill To Increase the Salaries of Federal Employees, [1960–61 Pub. Papers 544](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=596) (June 30, 1960). [[w.cq-weekly-report]], July 1, 1960, 1161; [[w.cq-weekly-report]], July 1, 1960, iv; [[w.cq-weekly-report]], July 1, 1960, 1117; [[w.cq-weekly-report]], July 8, 1960, 1187; [[w.cq-weekly-report]], July 8, 1960, 1218, 1220; [[w.cq-weekly-report]], July 22, 1960, 1331 (prints June 5 for S. 3672''s report; June 15 in the issue of July 1, 1116); [[w.cq-weekly-report]], July 29, 1960, ii; [[w.cq-weekly-report]], Sept. 2, 1960, 1504. Pub. L. 86–568, [74 Stat. 296](https://www.govinfo.gov/content/pkg/STATUTE-74/pdf/STATUTE-74-Pg296.pdf). [[w.cq-weekly-report]], Sept. 9, 1960, 1549, 1553. [[w.cq-weekly-report]], Sept. 9, 1960, 1575. [[w.cq-weekly-report]], Sept. 16, 1960, 1576. [[w.cq-weekly-report]], Sept. 23, 1960, 1613. Check: CQ''s Boxscore gives the veto as June 29 ([[w.cq-weekly-report]], July 1, 1960, 1116). To check: [[w.morgan-eisenhower-versus-the-spenders]]. Names: Eisenhower, Morrison.'
     src:
       c: ed9f7fe0
       rows:
@@ -19189,6 +19225,7 @@ entries:
         - 'w.cq-weekly-report Sept. 9, 1960, 1549, 1553: 12, date'
         - 'w.cq-weekly-report Sept. 9, 1960, 1575: 13, 14'
         - 'w.cq-weekly-report Sept. 16, 1960, 1576: 13'
+        - 'w.cq-weekly-report Sept. 23, 1960, 1613: 2'
     tags: [name:eisenhower-dwight-d, name:morrison-james-h]
     aliases: [cal.1960-07-01.jobs-and-wages-4]
     short: the federal pay veto

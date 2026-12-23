@@ -4063,3 +4063,18 @@ Undated in the book, for another source:
 - The sending dates of 1960 nominations and recess appointments the calendar tells by their outcome alone: the Congressional Record; CQ's earlier issues.
 - Which of CQ's figures for the Sept. 13 Massachusetts and Washington primaries stand (cal.1960-09-13.governors-ma, cal.1960-09-13.governors-wa): the States' canvasses.
 - The Senate's passage of S. 1806, which CQ dates Sept. 9, 1960, after a report of Sept. 3, 1959 (cal.1960-09-06.transportation): the Congressional Record.
+
+## CQ Weekly Report, Sept. 23, 1960 (cq-1960-09-23, two Sonnet readers, merged Dec. 23, 2026)
+
+### Sources not yet read
+
+- The Weekly Report pages these pages refer back to (pp. 840, 1048, 1253, 1522, 1523, 1530, 1556, 1557, 1582, 1584-1587; 1959, p. 1063).
+- *New York Times*, Sept. 20, 1960, on free television time (cal.1960-09-20.press-and-broadcasting); *Charleston Post*, Sept. 14, 1960 (cal.1960-09-14.elections-1960-6).
+- The number and text of the order of Sept. 6, 1960, suspending the flag-officer limit (cal.1960-09-06.defense-2): the Federal Register.
+- The signing day of P.L. 86-762, and the Statutes at Large for P.L. 86-740 to 86-800 (74 Stat.).
+- The days of the private vetoes CQ lists by number only (H.R. 6023, 7933, 1456, 8417, 5150): the Public Papers, 1960-61.
+
+### Dates and facts not settled
+
+- Marjorie McKenzie Lawson: CQ, Sept. 23, has her as Wofford's assistant; the Aug. 2 statement as director of the section (cal.1960-09-23.elections-1960-kennedy-25, cal.1960-08-02.elections-1960).
+- Whether the "What's Ahead" meetings of p. ii took place: a later issue or the press.
