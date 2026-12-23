@@ -2887,3 +2887,11 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - The press secretary Robert H. Fleming is tagged `fleming-robert-h`, whose frus-names rows show a vice consul at Accra and a governor of the Canal Zone: whether one key holds more than one man wants a look.
 - XXVIII, doc. 227 is dated Mar. 23, 1966, not Mar. 2 as `notes/frus-reading/1966-03-1.tsv` lists it.
 - Identities not settled: General Ma of the Lao air force (cal.1966-03-23.laos); Barrett of State (XXXIII, doc. 62; cal.1966-03-08.transition-and-staff-3); the Chinese ambassador Wang's full name (cal.1966-03-04.china).
+
+## FRUS reading list 1966-03-2 (frus-1966-03-2, both readers, merged Dec. 23, 2026)
+
+- Cooper's memorandum of March 1965 on a Vietnam "czar", attached to his of Mar. 5, 1966, not printed (FRUS 1964-68, IV, doc. 90 n.5).
+- Bundy's talks with Chiang Kai-shek and Chiang Ching-kuo, Mar. 11-12: telegrams 965 and 972-974 from Taipei, not printed (XXX, doc. 132 n.2).
+- The 303 Committee meeting of Mar. 28, 1966: no record found (XXXII, doc. 163 n.3).
+- The President's choice on Bowdler's proposed message to Peralta is not marked on the copy (XXXI, doc. 88).
+- Identities not settled: the NATO acting Secretary General "Roberts" (XIII, doc. 139); "Ambassador Stewart" (XXXII, doc. 163); "Thompson", who set out the Cambodian invitation for Komer (XXVII, doc. 178 n.2); "General Peterson" of the Iran survey (XXII, doc. 123).
