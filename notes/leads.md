@@ -2904,3 +2904,14 @@ Not found in the calendar; each from memory, to be found in a source before it i
 ### To check
 - The Japanese readings of 细川隆元 (Asahi Broadcasting, `cal.1960-01-22.testing`) and 秦正流 (*Asahi*, Moscow, `cal.1960-01-05.soviet-union-space`), against an authority.
 - The Latin forms of 门胁, Japan's ambassador at Moscow (`cal.1960-01-27.japan-and-korea-treaty`), 加亚·阿马加 (`cal.1960-01-23.indonesia-2`) and 比斯基罗里 (`cal.1960-01-05.soviet-union-4`); the Indian paper 甘露市场报 (`cal.1960-01-27.south-asia-3`).
+
+## *Cankao xiaoxi*, Feb. 2 and 3, 1960 (patches `2026-12-23-ckxx-1960-02-02-sonnet`, `-haiku`, `-merge`, `-merge-threads`; merged Dec. 23, 2026)
+
+### Sources not reached
+
+- The *Renmin ribao* editorials of Jan. 31 and Feb. 1, 1960 on the Burma agreements, to read against [[cal.1960-01-31.china-foreign]] and [[cal.1960-02-01.china-foreign]].
+- *Esquire*, January 1960, the forecasts for the sixties ([[cal.1960-01.space-2]], [[cal.1960-01.transportation]], [[cal.1960-01.health]]).
+
+### Persons
+
+- Names not identified: 埃瓦德 (NASA Lewis; the second reader gives Ewald), 安赫利尼 (Buenos Aires police), 克伦普 and 奥巴克 (doctors), 德腊雅特 (Jakarta), 门胁 (Ambassador Kadowaki, given name).

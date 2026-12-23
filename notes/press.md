@@ -28,3 +28,11 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1960-01-23 | Delhi dailies | front pages | Ne Win's visit to China; the McMahon Line | [[w.cankao-xiaoxi]], Jan. 26, 1960, 2
 1960-01-23 | Paris dailies (*L'Humanité*) | comment | the Élysée communiqué on Algeria | [[w.cankao-xiaoxi]], Jan. 26, 1960, 3
 1960-01-24 | Peking papers | editorials | welcome to Ne Win | [[w.cankao-xiaoxi]], Jan. 26, 1960, 1
+1960-01-20 | *Rongyu bao* 荣誉报 (Bangkok) | article | China's gift of a radio station to Sihanouk | [[w.cankao-xiaoxi]], Feb. 2, 1960, 2
+1960-01-29 | *Asahi*, *Mainichi* (Tokyo) | front pages | the Soviet memorandum on the security treaty | [[w.cankao-xiaoxi]], Feb. 2, 1960, 2
+1960-01-30 | *Times of India* | report from London | India negotiating for British missiles | [[w.cankao-xiaoxi]], Feb. 3, 1960, 2
+1960-01-31 | *Guardian* (Rangoon) | editorial | the Burma settlement's spirit for India and Indonesia | [[w.cankao-xiaoxi]], Feb. 2, 1960, 1
+1960-01-31 | *The Hindu* | Rangaswami's report | India's reply to China; a China-Nepal pact | [[w.cankao-xiaoxi]], Feb. 3, 1960, 1
+1960-01-31 | *Washington Post* and *Times Herald* | editorial | Gates's intelligence rule | [[w.cankao-xiaoxi]], Feb. 3, 1960, 3
+1960-02-01 | *Renmin ribao* | editorial | the China-Burma agreement a guide for Asian states | [[w.cankao-xiaoxi]], Feb. 3, 1960, 1
+1960-02-01 | *Hindustan Standard*, *Amrita Bazar Patrika* | comment | the Burma pact and the border | [[w.cankao-xiaoxi]], Feb. 3, 1960, 1
