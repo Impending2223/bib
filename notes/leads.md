@@ -2793,3 +2793,14 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - The "Organisation des États" condemnation of Cuba the chronology dates July 28 (p. 478): which body and resolution.
 - The Abwehr documents, the Delouvrier note of July 27, Debré's letter of Nov. 25 and Boislambert's of Aug. 4: witnesses registered, not read.
 - The dossier behind de Gaulle's note to Tricot on a child named "de Gaulle" (p. 394 n.1): not in the copies read; `cal.1960-09.france-2`.
+
+## FRUS May 18–21, 1963 (frus-1963-05-6, Sonnet reader, merged Dec. 23, 2026)
+### Records and hands to read
+- The unprinted records named in the footnotes, in the witness file and the entries' "To check:".
+- FRUS 1961–63, VI, doc. 102 (Khrushchev on Cooper's flight); IX, doc. 130 (NSC Action 2447); XXV, doc. 438 (NSAM 201); XVIII, doc. 218 (State's report on Iran); VII, docs. 275, 285.
+- [[w.seaborg-kennedy-khrushchev-and-the]], 201–6, for the days of the talks before the Moscow visit.
+### No day in any source read
+- Eisenhower's administration decided not to develop very high yield weapons (VII–IX supp., doc. 185): the year is not given (cal.1963-05-20.defense-4).
+### Identity and names (Check in the entries)
+- "Dang" and "Sy" (province chief and deputy), "Thuong" (police chief): names in full (III, doc. 129).
+- M. Gillet and Mr. Thomson at Ottawa (XV, doc. 189); "Mr. Johnson" at the May 21 meetings (VII, doc. 288; XI, doc. 341).
