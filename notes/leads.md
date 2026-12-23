@@ -2847,3 +2847,17 @@ Not found in the calendar; each from memory, to be found in a source before it i
 #### To check
 - The dated acts of the CIA chronology (X-XII supplement, doc. 259) and of the air narrative (X, doc. 180) against the calendar's entries of their days: not checked act by act.
 - The printing year of the FRUS 1961-63, X-XII microfiche supplement: the tree gives 1998 and 2021, and neither `tools/bib/vis.py` nor `sources/provenance.yaml` settles it.
+
+### FRUS 1961, the uncited documents of Apr. 27-30 (notes/frus-reading/1961-04-7.tsv; patches `2026-12-22-frus-1961-04-7-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
+
+#### Sources not reached
+- The records of the Monrovia conference (May 8-12) and the Coquilhatville round table: FRUS XX, XXI for May (`cal.1961-05-08.africa`, `cal.1961-04-28.congo`).
+- *Documents on Disarmament, 1961*, 142-143: the words of the President's May 5 statement (`cal.1961-05-05.testing`).
+- *Public Papers, 1961*, 345-346: the May 2 textile statement (`cal.1961-05-02.trade`).
+- The approved SNIE 85-61: not found, told from the draft (`cal.1961-04-28.cuba-3`).
+- The Bronez memorandum: not declassified (`cal.1961-04-27.japan`).
+- The five papers for the Apr. 27 NSC, Lot 66 D 95 and RG 330: not held (`cal.1961-04-27.cuba`).
+- The final of Kennedy's reply to Macmillan drafted May 16: not found (`cal.1961-05-16.testing`).
+
+#### To check
+- Who the Plimpton, Strong, Ludlow and Palmer of the Apr. 27 refugee meeting were (Strong tagged as Robert C. Strong, Director of Near Eastern Affairs, FRUS names index, not the document's own identification; Palmer not tagged) (`cal.1961-04-27.middle-east`).
