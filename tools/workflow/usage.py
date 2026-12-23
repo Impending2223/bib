@@ -17,7 +17,8 @@ background agent). Reads only.
    step; dollars; and "weighted": dollars over the model's own fresh-input price, in tokens (for Haiku, the price
    under the step). Weighted tokens compare runs of one model; dollars compare models. With several transcripts, a
    total line follows.
-5. The prices: Anthropic's pricing page (platform.claude.com/docs/en/about-claude/pricing), read Dec. 16, 2026.
+5. The prices: Anthropic's pricing page (platform.claude.com/docs/en/about-claude/pricing), read Dec. 16, 2026; the
+   5.6 models' are the 5.5 models' (the claude-api skill's table of Dec. 10, 2026).
    The old script weighed every cache read at a tenth and every cache write at 1.25 for all models (corrected Dec.
    16, 2026, work/proposals/model-trials.md, section 8).
 """
@@ -28,6 +29,8 @@ STEP = 100_000  # Haiku 5.5: a prompt over this many tokens pays the higher card
 
 # dollars a million tokens: input, 5-minute cache write, 1-hour cache write, cache read, output
 PRICES = {
+    "opus-5-6": {"input": 4.0, "write_5m": 5.0, "write_1h": 8.0, "cache_read": 0.20, "output": 20.0},
+    "sonnet-5-6": {"input": 2.0, "write_5m": 2.50, "write_1h": 4.0, "cache_read": 0.10, "output": 10.0},
     "opus-5-5": {"input": 4.0, "write_5m": 5.0, "write_1h": 8.0, "cache_read": 0.20, "output": 20.0},
     "sonnet-5-5": {"input": 2.0, "write_5m": 2.50, "write_1h": 4.0, "cache_read": 0.10, "output": 10.0},
     "haiku-5-5": {"input": 0.10, "write_5m": 0.125, "write_1h": 0.20, "cache_read": 0.01, "output": 0.50},

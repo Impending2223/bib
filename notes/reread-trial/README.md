@@ -1,0 +1,72 @@
+# The reread trial: design, fixed before any result
+
+One Sonnet reader who rereads, against the two readers of S11 [ff29], on FRUS for May 1963. The owner asked for it on Dec. 22, 2026 (`rules/owner-words/2026-12.md`, "a trial of one Sonnet reader that rereads"). This file was committed before any reader started. Anything changed later is listed at the end, under "Changes", with its reason and whether a result had been seen.
+
+## The arms
+
+- **A, as the house reads now.** One Sonnet and one Haiku reader, apart, under the reader's brief as it stands. `./bib readers merge` brings their work into one tree. A Sonnet merger then merges both patches under the merger's brief, the Sonnet reader's first.
+- **B, the proposal.** One Sonnet reader, under the brief as drafted in commit 50514ae0, which differs in two sentences: it says that a FRUS volume has one reader, and it adds "If you are a source's only reader, compare each document with the lines you wrote from it before you hand in, and add the substance they leave out (C9)." The same Sonnet merger, under the same merger's brief, then merges its one patch.
+
+All agents are of the type `lean`, at the models' usual effort. Every tree starts from one commit. The assignments are those of `tools/daybook/frus_start.py`; B's leaves out the words on another reader. No agent is told that there is a trial.
+
+Both arms end at the same point: a calendar tree with the reading merged and no conflict left (`./bib conflicts` at 0). The checks and the build that the session runs after that are scripts and the same for both.
+
+## The documents
+
+The month's 240 documents are cut by `tools/daybook/frus_lists.py 1963-05 9` into nine lists of whole days. The trial takes the six whose size is within the house's present 23 to 30: lists 1, 2, 4, 5, 6 and 7, 155 documents (May 1-6 and 11-25). Lists 3, 8 and 9 (85 documents) are not read, and go back to the queue; their files are not kept, since the same command makes them again.
+
+Six lists, not three, because the list is the unit by which chance is measured. Every list is read by all three readers, started together so that the load on the machine is the same for both arms.
+
+## What is measured
+
+1. **Cost.** Dollars at list price for each agent, by `tools/workflow/usage.py`, from the start of the reader to the merged tree. Arm A: two readers and the merger. Arm B: the reader with the reread, and the merger. Also the time from start to finish, with the caution that the machine was shared.
+2. **Sound.** The share of an arm's new or changed entries that are sound: the source records the act; gives the date (or the entry is dated by the report, C6); and supports who acted and what was done. This is the measure of the earlier trials.
+3. **Found.** The share of the real acts that the merged calendar tells, by C7's test (the actor, the substance and the day are in a line), in an entry that is not at fault on date or facts. "Told in part" is counted apart, not as found.
+4. **Substance.** Each act in the reference has a list of its points: what was proposed, argued, asked, refused or decided, and the figures (C9). The measure is the share of all points that stand in a line of the merged calendar. This is what the earlier scores did not show.
+5. **What the second look added.** For A, what the Haiku reader's work and the merge added to the Sonnet reader's patch. For B, what the reread and the merge added to the patch as it stood before the reread. Each is given as entries added, lines added to, acts and points gained, faults mended or made, and dollars.
+
+Main measures: cost, found, sound and substance, all at the end point. The fifth explains them. No threshold is set; the owner rules.
+
+## The reference, and the thin denominator
+
+In the earlier trials the real acts were those the runs had found, which two arms alone would make too thin. Here the list of acts is made first and apart from the arms. An Opus reader reads all 155 documents under rules C1 and C3 to C10, sees no arm's work, and lists every act the span holds, with its day, its actor and its points. An act that neither arm told is then still counted.
+
+That reader will miss some. So an act that an arm tells and the list lacks is added to the reference if the judge finds it real, whichever arm told it. The share of the arms' real acts that the list had lacked shows how thin the list is, and gives an estimate of the acts missed by all three. Found is reported on both counts: with the added acts, and on the Opus list alone. If the two counts rank the arms differently, the report says so.
+
+## The judging
+
+A Sonnet judge gets one batch of documents at a time, whole, with the list of acts and the two arms' lines as two sets, P and Q. Which arm is P is drawn afresh for each document (seed 1963). A set holds each entry of the merged tree that cites the document and is new or changed against the starting commit, and each older entry that cites it (the same in both sets). The judge sees each entry's day, place, line and cites, not its id, its thread, its tags or its "Check:" sentences, since a Check may name "the second reader". The judge is not told what the sets are.
+
+The judge answers, for each act: told in P, told in Q (yes, in part, no), and by which entries; for each point: in P's lines, in Q's lines; for each entry: act, date, facts; and lists any real act a set tells that the list lacks. A listed act the judge finds is not in the source, or is no unit under C5, is struck for both arms.
+
+An Opus judge answers the same questions on one document in five, drawn by hash. The report gives how often the two agree, and whether the arms' order is the same under each.
+
+For the fifth measure, the entries whose line the second look changed are judged once more with their earlier line, in the same form.
+
+## B's patch before the reread
+
+A script in the session copies every reader's patch each time it changes. The reader is not asked to do anything for it. The version before the reread is the last one saved before the first step at which the reader, with the whole list read, goes back to set the documents beside its lines. I find that step in the agent's transcript before any score is seen, and record it here for each list. If a reader does no reread that can be seen, the report says so, and the run still counts for B: whether the instruction is obeyed is part of what is tested.
+
+## Chance
+
+- The list is the unit. For each measure the report gives the six differences (A less B), their mean, and a 95% interval by Student's t with five degrees of freedom.
+- The two Sonnet patches before any second look (A's as handed in, B's before its reread) are two runs of nearly the same thing. The difference between them, list by list, shows how far two Sonnet runs differ by chance.
+- Because of that noise, the report also compares the two gains (measure 5), each measured against its own run. This is the finer comparison. It assumes that knowing of the reread does not change how the first pass is done, and the comparison of the two first patches is the check on that.
+
+From the earlier trial (three Sonnet readers at 44% to 49%), I expect an interval of about five points either way on found, and a narrower one on the gains.
+
+## Cost expected
+
+About $90 for the arms and $30 for the reference and judging, reported apart. The earlier trials cost about $306. One arm's reading can go into the calendar afterwards, so about half of the arms' cost is reading the house would have paid for in any case.
+
+## What it cannot show
+
+One month of one kind of source; the prose is not judged; the reference and both judges are models; B is tested with the reader told of the reread from the start, not with a reread added later.
+
+## Leaks
+
+After the runs, every agent's transcript is searched for messages passed on from the session (`queued_command`). Any found is reported with the agent it reached.
+
+## Changes
+
+None yet.
