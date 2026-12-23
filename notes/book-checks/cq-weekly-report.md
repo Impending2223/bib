@@ -26,6 +26,16 @@ issue | Drive id of the text
 1960-03-18 | `1MxFRZGL7S4gNsudegpkA8_2m_8gTu8uy`
 1960-03-25 | `1-bjQNYxBLTW2D6Wy319UVQm-shN4iist`
 1960-04-01 | `1ARAtd4BznNagS5C9igfXydoTIheDx3Z4`
+1960-04-01 (supplement) | `161HgfhfqPOqJ1xaqgny8o28bmVweybi2`
+1960-04-08 | `1-tnot7LFKhh-MyMQ4wHMn-STsy9aU7WB`
+1960-04-15 | `1h8TlZIL9dafZNI2rcx2RECQYHGG_11d9`
+1960-04-22 | `1tqLuYRGOtsRYtk3YC_RXPiIDq3eb-Gbb`
+1960-04-29 | `1p7XgjfTYEapB3vME2nlaIUuYsAI_Fjox`
+1960-05-06 | `1Jpx9G_Id3eYNTYB64r1Pw4KfFNzwMWP-`
+1960-05-06 (supplement) | `1Uo_gMaEQD6mjeCD1dZ8Cuj80uN6G80Eu`
+1960-05-13 | `1-8Me6-hMfYyn1yQtgOkDsgghmwwNJhX8`
+1960-05-20 | `1g2VBrPlocAxxjV53ZaR-lRmRiVYpCePt`
+1960-05-27 | `1u0Z_1Xz2GmK-7z-jQD8HtoKKtPL3rlGb`
 
 ## Read
 
