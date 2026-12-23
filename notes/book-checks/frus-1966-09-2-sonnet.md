@@ -59,3 +59,5 @@ The list was made by going through each document with its footnotes after the en
 - What Haile Selassie said of Nyerere's speech, and the speech's day (cal.1966-09-11.africa).
 - The Secretary of Agriculture and Upper Volta's President are named by office in the minutes (cal.1966-09-13.foreign-aid-4); the two soldiers of the Medals of Honor (cal.1966-09-13.foreign-aid-5).
 - The bishop Gaud called (cal.1966-12-05.health).
+
+09-2's cite and Check on `cal.1966-09-09.somalia` went into frus-1966-09-4, which adds that entry.

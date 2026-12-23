@@ -32,7 +32,11 @@ Registered in inbox/witnesses/2026-12-23-frus-1966-09-4-sonnet.yaml.
 - IV, doc. 236: State 27973 and 23182 are cited as references; 27973 is not read.
 - XVI, doc. 239: the memorandum of the Sept. 17 talk was not found.
 - XXVII, doc. 322: the Sept. 17 meeting on Thai aid, 4:35-6:45 p.m., has no record beyond the appointment book.
-- NIE 86.2-66 (Apr. 28, 1966) is told by the pending patch of frus-1966-04-4 (cal.1966-04-28.latin-america-dominican-republic-2); this run adds nothing to it.
+- NIE 86.2-66 (Apr. 28, 1966) is in the tree (cal.1966-04-28.latin-america-dominican-republic-2); linked from the SNIE's entry.
 
 ## People rows added (C13)
 piero-vinci, klaus-curtius, guido-brunner, k-f-brotesser, diukarev, ernest-falk, frank-elliott, henry-w-miller, ray-r-reter, bernard-norwood, joseph-g-simanis, robert-smith, dean-peterson. Each has the name alone; Diukarev's given name, the given name of Hohmann and the identity of Robert Smith are not stated in the documents beyond what is given.
+
+## Merger
+
+The CIA report of Aug. 26 (IV, doc. 239) is one unit with cal.1966-08-26.vietnam-2 (frus-1966-08-5): this run's add became words and a name on it. cal.1966-09-09.somalia takes the cite of XXIV, doc. 218 and its Check from frus-1966-09-2's ops, with State's "Diukarev's proposal" added.

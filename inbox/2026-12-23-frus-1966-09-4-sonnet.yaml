@@ -117,17 +117,21 @@ ops:
       - name:kosygin-aleksei
       - name:gandhi-indira
       - name:gromyko-andrei
-- add:
-    entry:
-      id: cal.1966-08-26.vietnam-hanoi
-      when: Aug. 26
-      date: '1966-08-26'
-      thread: vietnam-hanoi
-      place: washington
-      c: The CIA's comprehensive report from all sources, "The Vietnamese Communists' Will to Persist," initiated by McNamara.
-      n: 'Cited in [FRUS 1964–68, IV, doc. 239](https://history.state.gov/historicaldocuments/frus1964-68v04/d239) and n.2 (the principal findings are doc. 219). Made public: FRUS 1964–68, IV (1998). To check: "The Vietnamese Communists'' Will to Persist," CIA, Aug. 26, 1966; FRUS 1964–68, IV, doc. 219. See [[cal.1966-09-19.vietnam-congress]]. Names: McNamara.'
-      tags:
-      - name:mcnamara-robert-s
+- add-words:
+    id: cal.1966-08-26.vietnam-2
+    after: end
+    words: McNamara initiated the study.
+    text: Rostow's memorandum, [FRUS 1964–68, IV, doc. 239](https://history.state.gov/historicaldocuments/frus1964-68v04/d239) and n.2.
+- names:
+    id: cal.1966-08-26.vietnam-2
+    add:
+    - McNamara
+    tags:
+    - name:mcnamara-robert-s
+- follows:
+    id: cal.1966-09-19.vietnam-congress
+    add:
+    - cal.1966-08-26.vietnam-2
 - add:
     entry:
       id: cal.1966-09-19.vietnam-hanoi-2
@@ -138,7 +142,7 @@ ops:
       time: 1966-09-19T17:20Z
       time_zone: America/New_York
       c: 'Rostow to Johnson, on the CIA''s Aug. 26 report: North Vietnam''s early patriotic fervor has faded under bombing, shortages, evacuation, longer hours, poor management and Party complaints; morale will probably keep falling over the next year, though the intelligence community doubts it will soon bind Hanoi''s hand. Rostow: the pressures may be greater than realized; bombing imposes a considerable, rising cost, and should not let up until Hanoi makes parallel de-escalatory moves. He does not argue the pressure will force talks now.'
-      n: 'Memorandum, [FRUS 1964–68, IV, doc. 239](https://history.state.gov/historicaldocuments/frus1964-68v04/d239). Made public: FRUS 1964–68, IV (1998). Sent at 1:20 p.m. See [[cal.1966-08-26.vietnam-hanoi]]. Names: Rostow, Johnson, McNamara.'
+      n: 'Memorandum, [FRUS 1964–68, IV, doc. 239](https://history.state.gov/historicaldocuments/frus1964-68v04/d239). Made public: FRUS 1964–68, IV (1998). Sent at 1:20 p.m. See [[cal.1966-08-26.vietnam-2]]. Names: Rostow, Johnson, McNamara.'
       tags:
       - name:rostow-walt-w
       - name:johnson-lyndon-b
@@ -706,7 +710,7 @@ ops:
       thread: latin-america-dominican-republic
       place: washington
       c: 'A Special National Intelligence Estimate on the next six months in the Dominican Republic: it lacks the ingredients of stability, its military the arbiters, the 1965 upheaval leaving animosities. Balaguer, with 57 percent in June, has controlled the bureaucracy and Congress but built no base in Santo Domingo; his cabinet is mediocre, his police chief heavy-handed, his military aide disliked by the chiefs. Food prices and officials'' salaries are cut, investment and unemployment little touched, sugar workers to be fired. His assets: centrism, anticommunism, integrity, U.S. support ($40 million and a larger sugar quota) and no viable alternative. His Reformists, mostly rural, grumble at thin patronage; no major new tax has passed.'
-      n: 'SNIE 86.2-2-66, [FRUS 1964–68, XXXII, doc. 184](https://history.state.gov/historicaldocuments/frus1964-68v32/d184). Made public: FRUS 1964–68, XXXII (2005). Prepared in the CIA, concurred in by the U.S. Intelligence Board. Names: Balaguer.'
+      n: 'SNIE 86.2-2-66, [FRUS 1964–68, XXXII, doc. 184](https://history.state.gov/historicaldocuments/frus1964-68v32/d184). Made public: FRUS 1964–68, XXXII (2005). Prepared in the CIA, concurred in by the U.S. Intelligence Board. See [[cal.1966-04-28.latin-america-dominican-republic-2]]. Names: Balaguer.'
       tags:
       - name:balaguer-joaquin-videla
 - add:
@@ -937,7 +941,7 @@ ops:
       - ethiopia
       place: mogadishu
       c: 'Thurston reports from Mogadiscio a talk with Soviet Ambassador Diukarev on the Horn arms race, which drains both countries: Diukarev asked why the U.S. had lately given Ethiopia F-5s; Thurston cited the past year''s heavy Soviet deliveries to Somalia and suggested a "Gentleman''s Agreement" that neither supply more arms to Ethiopia or Somalia. He reports again on Sept. 16.'
-      n: 'Telegram 596 from Mogadiscio, summarized in [FRUS 1964–68, XXIV, doc. 315](https://history.state.gov/historicaldocuments/frus1964-68v24/d315) n.2. Made public: FRUS 1964–68, XXIV (1999). To check: telegrams 596 (Sept. 9) and 651 (Sept. 16) from Mogadiscio (Department of State, Central Files, DEF 12 AFR) (cited by FRUS 1964–68, XXIV, doc. 315 nn.2–3). See [[cal.1966-09-20.somalia]]. Names: Thurston, Diukarev. Check: the day of the talk; the report is of Sept. 9.'
+      n: 'Telegram 596 from Mogadiscio, summarized in [FRUS 1964–68, XXIV, doc. 315](https://history.state.gov/historicaldocuments/frus1964-68v24/d315) n.2; [FRUS 1964–68, XXIV, doc. 218](https://history.state.gov/historicaldocuments/frus1964-68v24/d218) (the text and n.3). Made public: FRUS 1964–68, XXIV (1999). To check: telegrams 596 (Sept. 9) and 651 (Sept. 16) from Mogadiscio (Department of State, Central Files, DEF 12 AFR) (cited by FRUS 1964–68, XXIV, doc. 315 nn.2–3). See [[cal.1966-09-20.somalia]]. Names: Thurston, Diukarev. Check: the day of the talk; the report is of Sept. 9. Check: Hamilton (FRUS 1964–68, XXIV, doc. 218) gives the suggestion of a "Gentlemen''s Agreement" as the Soviet Ambassador''s to the American, and telegram 50340 (doc. 315) speaks of "Diukarev''s proposal."'
       tags:
       - name:thurston-raymond-l
       - name:diukarev
@@ -1388,7 +1392,7 @@ ops:
     - 'Check: the cable''s terms.'
     set:
       c: 'State to Saigon, on the speech for Kỳ announcing national reconciliation. Rusk: Washington is intensely interested in moving fast on the longer-range program toward the Viet Cong; with the Assembly elections highly successful, open the whole subject with the government now; Kỳ to launch the call on Nov. 1, National Day, or earlier if feasible; defections and divisions in the Viet Cong are likelier now than talks with them or the Front; the appeal worded not to hurt the new political development. Amnesty and defection proposals to follow, some for Kỳ''s call, with two or three people sent soon to explain them and staying on to help as Lodge sees use; the call would serve purposes at home and abroad, and Rusk asks Lodge''s comment; Unger''s talk of Aug. 11 elaborates leaving local Viet Cong administration temporarily undisturbed.'
-      n: 'Telegram 49407 to Saigon, [FRUS 1964–68, IV, doc. 236](https://history.state.gov/historicaldocuments/frus1964-68v04/d236); [[w.gibbons-u-s-government-and]], IV, 400 n.49. Made public: FRUS 1964–68, IV (1998). See [[cal.1966-08-11.vietnam-pacification]]. Names: Nguyễn Cao Kỳ, Rusk, Unger. Sent at 6:17 p.m.'
+      n: 'Telegram 49407 to Saigon, [FRUS 1964–68, IV, doc. 236](https://history.state.gov/historicaldocuments/frus1964-68v04/d236); [[w.gibbons-u-s-government-and]], IV, 400 n.49. Made public: FRUS 1964–68, IV (1998). Sent at 6:17 p.m. See [[cal.1966-08-11.vietnam-pacification]]. Names: Nguyễn Cao Kỳ, Rusk, Unger.'
       time: 1966-09-17T22:17Z
       time_zone: America/New_York
     unset:

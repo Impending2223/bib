@@ -12,6 +12,10 @@ None: no document of the list was cited in the calendar.
 
 cal.1966-09-15.vietnam-3 (Cooper's draft paper), cal.1966-09.united-nations (Thant's reasons), cal.1964-03-19.foreign-aid, cal.1965-01-14.foreign-aid and cal.1966-02-10.foreign-aid (Johnson's words as XXVI 346 quotes them); cal.1966-09-21.transition-and-staff follows the Sept. 17 call.
 
+## Second pass from the page
+
+Ten documents (XV 167, XVI 238, XXVI 346, XXVIII 251 and 252, XXX 184 and 185, XXXIII 93, 94 and 397) had not been printed again in the first check; each is now printed whole, footnotes too, beside its lines. 13 entries mended; 6 added (cal.1962.philippines, cal.1965.united-nations-2 to -6). XV 167 needed no change.
+
 ## Passed over
 
 Made by setting each document and its footnotes beside the lines.
@@ -23,7 +27,7 @@ Made by setting each document and its footnotes beside the lines.
 | XVI 237 | 1959 | the Zurich–London settlement | outside the span |
 | XXX 185 | 1950 | the UN resolution condemning Peking and North Korea | outside the span |
 
-Other earlier units the documents recall, each with its telling place: the 1964 Karpas plan (cal.1964-08-20.europe-and-the-alliance), Johnson's messages of 1964, 1965 and 1966 (above), the World Court's July 18 ruling (cal.1966-07-18.africa), the Erhard visit (cal.1966-09-26.europe-and-the-alliance).
+Other earlier units the documents recall, each with its telling place: the 1964 Karpas plan (cal.1964-08-20.europe-and-the-alliance), Johnson's messages of 1964, 1965 and 1966 (above), the World Court's July 18 ruling (cal.1966-07-18.africa), the Erhard visit (cal.1966-09-26.europe-and-the-alliance), the 1965 General Assembly's 47–47 vote on China (cal.1965-11.china-2), its action on Rhodesia (cal.1965-11-11.europe-and-the-alliance), Kohler's confirmation as Career Ambassador (cal.1966-09-16.transition-and-staff-4).
 
 ## Leads
 
