@@ -1305,8 +1305,13 @@ entries:
     date: '1960-06-02'
     thread: elections-1960
     also: [republican-party]
-    c: Minnesota Republicans' State convention is to choose delegates at large June 2–4; Washington Republicans' State and district conventions are to choose delegates June 4.
-    n: '[[w.cq-weekly-report]], Feb. 12, 1960, 225. Check: that it took place as announced.'
+    c: Minnesota Republicans' State convention is to choose delegates at large June 2–4; Washington Republicans' State and district conventions are to choose delegates June 4.{1}
+    n: '[[w.cq-weekly-report]], Feb. 12, 1960, 225. [[w.cq-weekly-report]], Apr. 1, 1960, 564. Check: that it took place as announced.'
+    src:
+      c: 20939b22
+      rows:
+        - 'w.cq-weekly-report Feb. 12, 1960, 225: 1'
+        - 'w.cq-weekly-report Apr. 1, 1960, 564: 1'
     tags: [state:mn, state:wa, ok:fields-place]
   - id: cal.1960-06-03.china-leadership
     when: June 3
@@ -2272,7 +2277,12 @@ entries:
     thread: elections-1960
     also: [congress]
     c: Texas is to hold its run-off primary.
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. Check: that it took place as announced.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. [[w.cq-weekly-report]], Apr. 1, 1960, 564. Check: that it took place as announced.'
+    src:
+      c: 3197f7ac
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 53: all'
+        - 'w.cq-weekly-report Apr. 1, 1960, 564: date'
     tags: [state:tx]
   - id: cal.1960-06-04.elections-1960-rockefeller
     when: By June 4
@@ -2282,6 +2292,14 @@ entries:
     c: 'Ehrlichman, a young Seattle lawyer hired to follow Rockefeller, reports to Nixon''s office in six pages on Rockefeller''s two days in North Dakota: who met him at Fargo airport, the reporters'' questions ("Reporters mainly easy on NR—didn''t bore in as they do with RN"), his local television interviews, how people in the street took his handshaking.'
     n: '[[w.ambrose-nixon-1987]], 539. To check: "Notes on Rockefeller''s North Dakota Trip," June 4, 1960, Vice Presidential Papers (cited by [[w.ambrose-nixon-1987]], 539 n.22). Names: Ehrlichman, Rockefeller, Nixon. Check: the day; Ambrose has early June, the notes are of June 4.'
     tags: [name:ehrlichman-john-d, name:rockefeller-nelson, name:nixon-richard-m, ok:fields-place]
+  - id: cal.1960-06-04.republican-party
+    when: June 4
+    date: '1960-06-04'
+    thread: republican-party
+    also: [elections-1960]
+    c: Republican State conventions of Hawaii and Missouri are to choose national delegates (Missouri's those at large).
+    n: '[[w.cq-weekly-report]], Apr. 1, 1960, 564. Check: whether it met as announced.'
+    tags: [state:hi, state:mo]
   - id: cal.1960-06-05.china-leadership
     when: June 5
     date: '1960-06-05'
@@ -2556,7 +2574,7 @@ entries:
     thread: governors
     also: [elections-1960]
     c: 'Iowa, governor;{1} Loveless running for the Senate.{2} Republican primary: Erbe, the attorney general, over Schroeder, 81,869 to 75,599, 36.3 percent; Nicholas 68,037, 30.2 percent.{3} Democratic: Lieutenant Governor McManus over Hughes, of the Commerce Commission, 74,990 to 46,542, 61.7 percent.{4}'
-    n: '[*Summary of Official Canvass of Votes Cast in Iowa Primary Election, June 6, 1960*](https://sos.iowa.gov/elections/pdf/results/60s/1960primcanv.pdf); figures for Schroeder, Nicholas and Hughes from [Wikipedia, "1960 Iowa gubernatorial election"](https://en.wikipedia.org/wiki/1960_Iowa_gubernatorial_election). Erbe''s and McManus''s votes: the same article. [[w.peirce-great-plains-states-of]], 94 (Loveless for the Senate; Hughes beaten for the nomination); [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). To check: [[w.larew-party-reborn]]; [[w.hughes-man-from-ida-grove]]. Names: Erbe, Loveless, Harold Hughes, Jack Schroeder, Nicholas, McManus.'
+    n: '[*Summary of Official Canvass of Votes Cast in Iowa Primary Election, June 6, 1960*](https://sos.iowa.gov/elections/pdf/results/60s/1960primcanv.pdf); figures for Schroeder, Nicholas and Hughes from [Wikipedia, "1960 Iowa gubernatorial election"](https://en.wikipedia.org/wiki/1960_Iowa_gubernatorial_election). Erbe''s and McManus''s votes: the same article. [[w.peirce-great-plains-states-of]], 94 (Loveless for the Senate; Hughes beaten for the nomination); [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). [[w.cq-weekly-report]], Apr. 1, 1960, 564. To check: [[w.larew-party-reborn]]; [[w.hughes-man-from-ida-grove]]. Names: Erbe, Loveless, Harold Hughes, Jack Schroeder, Nicholas, McManus.'
     src:
       c: 7db5d43d
       rows:
@@ -2564,6 +2582,7 @@ entries:
         - 'https://en.wikipedia.org/wiki/1960_Iowa_gubernatorial_election: 1, 2, 3, 4'
         - 'w.peirce-great-plains-states-of 94: 2, 4'
         - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
+        - 'w.cq-weekly-report Apr. 1, 1960, 564: date'
     tags: [state:ia, name:erbe-norman-a, name:schroeder-jack, name:nicholas-william-h, name:mcmanus-edward-j, name:hughes-harold-e, name:loveless-herschel-c, a:place:iowa]
     time_range:
       - 1960-06-07T01:00Z
@@ -3060,7 +3079,12 @@ entries:
     thread: elections-1960-primaries
     also: [congress]
     c: Tennessee closes filing for the Congressional primary.
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. Check: that it took place as announced.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. [[w.cq-weekly-report]], Apr. 1, 1960, 564. Check: that it took place as announced.'
+    src:
+      c: 37e592bf
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 53: all'
+        - 'w.cq-weekly-report Apr. 1, 1960, 564: date'
     tags: [state:tn]
   - id: cal.1960-06-06.cuba-3
     when: June 6
@@ -3107,15 +3131,20 @@ entries:
     date: '1960-06-06'
     thread: elections-1960
     also: [republican-party]
-    c: Connecticut Republicans' State convention is to choose delegates at large June 6–7, and district conventions district delegates June 7.
-    n: '[[w.cq-weekly-report]], Feb. 12, 1960, 225. Check: that it took place as announced.'
+    c: Connecticut Republicans' State convention is to choose delegates at large June 6–7, and district conventions district delegates June 7.{1} The State convention is also to choose an at-large Congressional candidate.{2}
+    n: '[[w.cq-weekly-report]], Feb. 12, 1960, 225. [[w.cq-weekly-report]], Apr. 1, 1960, 565. Check: that it took place as announced.'
+    src:
+      c: c956d543
+      rows:
+        - 'w.cq-weekly-report Feb. 12, 1960, 225: 1'
+        - 'w.cq-weekly-report Apr. 1, 1960, 565: 1, 2'
     tags: [state:ct]
   - id: cal.1960-06-07.elections-1960
     when: June 7
     date: '1960-06-07'
     thread: elections-1960-primaries
     c: 'Primaries in California and South Dakota. Republican: Nixon in California; unpledged delegates in South Dakota. Democratic: Brown in California; Humphrey in South Dakota.{1} South Dakota, official: the unopposed Humphrey slate 23,287 votes, the unopposed Republican slate 45,512.{2}'
-    n: 'Cal. *Statement of Vote*, June 7, 1960, [pp. 4–6](https://archive.org/details/stateofcaliforn195262cali/page/n295); [S.D. *Official Vote by Counties, Primary Election, June 7, 1960*, p. 208](https://sdsos.gov/elections-voting/assets/historicalelectiondata/1960P.pdf). CQ Guide 6th (2010) 405. [[w.cq-weekly-report]], July 1, 1960, 1141. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). [[w.cq-weekly-report]], Feb. 12, 1960, 225. See [[cal.1960-03-08.elections-1960]]. Names: Humphrey, Nixon, Brown.'
+    n: 'Cal. *Statement of Vote*, June 7, 1960, [pp. 4–6](https://archive.org/details/stateofcaliforn195262cali/page/n295); [S.D. *Official Vote by Counties, Primary Election, June 7, 1960*, p. 208](https://sdsos.gov/elections-voting/assets/historicalelectiondata/1960P.pdf). CQ Guide 6th (2010) 405. [[w.cq-weekly-report]], July 1, 1960, 1141; [[w.cq-weekly-report]], Apr. 1, 1960, 565. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). [[w.cq-weekly-report]], Feb. 12, 1960, 225. See [[cal.1960-03-08.elections-1960]]. Names: Humphrey, Nixon, Brown.'
     src:
       c: b5dabdc0
       rows:
@@ -3124,6 +3153,7 @@ entries:
         - 'https://archive.org/details/stateofcaliforn195262cali/page/n295: 1'
         - 'https://sdsos.gov/elections-voting/assets/historicalelectiondata/1960P.pdf: 1'
         - 'w.cq-weekly-report July 1, 1960, 1141: 2'
+        - 'w.cq-weekly-report Apr. 1, 1960, 565: date'
     tags: [primary:1960-06-07, name:brown-edmund-g, name:humphrey-hubert-h, name:nixon-richard-m, a:place:california, a:place:south-dakota]
     time_range:
       - 1960-06-08T02:00Z
@@ -3153,12 +3183,13 @@ entries:
     thread: governors
     also: [elections-1960]
     c: 'Montana''s primary, for governor. Republican: Nutter, once the Republican State chairman, over D''Ewart, once U.S. Representative, 33,099 to 32,538, 50.4 percent, a 561-vote margin. Democratic: Cannon over Toole, 44,690 to 40,537, 34.9 percent; Kuchera 33,216, 25.9 percent.'
-    n: 'Votes: [Wikipedia, "1960 Montana gubernatorial election"](https://en.wikipedia.org/wiki/1960_Montana_gubernatorial_election); Check: [Mont. *Report of the Official Canvass of the Vote Cast at the Primary Election, June 7, 1960*](https://archive.org/details/primaryofficial1960montrich). [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). To check: [[w.malone-montana]]; [[w.peirce-mountain-states-of-america]]. Names: Nutter, D''Ewart, Paul Cannon, Toole, Kuchera.'
+    n: 'Votes: [Wikipedia, "1960 Montana gubernatorial election"](https://en.wikipedia.org/wiki/1960_Montana_gubernatorial_election); Check: [Mont. *Report of the Official Canvass of the Vote Cast at the Primary Election, June 7, 1960*](https://archive.org/details/primaryofficial1960montrich). [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). [[w.cq-weekly-report]], Apr. 1, 1960, 565. To check: [[w.malone-montana]]; [[w.peirce-mountain-states-of-america]]. Names: Nutter, D''Ewart, Paul Cannon, Toole, Kuchera.'
     src:
       c: c79f2b20
       rows:
         - 'https://en.wikipedia.org/wiki/1960_Montana_gubernatorial_election: A'
         - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
+        - 'w.cq-weekly-report Apr. 1, 1960, 565: date'
     tags: [state:mt, name:nutter-donald-g, name:dewart-wesley-a, name:cannon-paul, name:toole-jack, name:kuchera-mike, a:place:montana]
     time_range:
       - 1960-06-08T02:00Z
@@ -3761,11 +3792,12 @@ entries:
     thread: elections-1960
     also: [opinion]
     c: '*Congressional Quarterly* polls editors, 407 answering, on the strongest tickets: Johnson 43 percent (17 in April), Stevenson 30, Kennedy 21, Symington 5; for second place Kennedy 65; for the Republicans Nixon 76, Rockefeller 23; second place Rockefeller 38, Lodge 16.{1} Votes: Johnson 175, Stevenson 121, Kennedy 87, Symington 21; Kennedy 264 for second place; Nixon 309, Rockefeller 93; second place Rockefeller 153, Lodge 64, Nixon 42 (10 percent).{2}'
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1133–34. Names: Johnson, Stevenson, Kennedy, Symington, Nixon, Rockefeller, Lodge.'
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1133–34; [[w.cq-weekly-report]], Apr. 1, 1960, 565. Names: Johnson, Stevenson, Kennedy, Symington, Nixon, Rockefeller, Lodge.'
     src:
       c: '80645047'
       rows:
         - 'w.cq-weekly-report July 1, 1960, 1133–34: 1, 2'
+        - 'w.cq-weekly-report Apr. 1, 1960, 565: date'
     tags: [name:johnson-lyndon-b, name:stevenson-adlai-e, name:kennedy-john-f, name:symington-stuart-s, name:nixon-richard-m, name:rockefeller-nelson, name:lodge-henry-cabot]
   - id: cal.1960-06-07.elections-1960-2-2
     when: June 7
@@ -6719,9 +6751,22 @@ entries:
     date: '1960-06-11'
     thread: elections-1960
     also: [republican-party]
-    c: Maryland Republicans' State convention is to choose delegates.
-    n: '[[w.cq-weekly-report]], Feb. 12, 1960, 225. Check: that it took place as announced.'
+    c: Maryland Republicans' State convention is to choose delegates.{1}
+    n: '[[w.cq-weekly-report]], Feb. 12, 1960, 225. [[w.cq-weekly-report]], Apr. 1, 1960, 565. Check: that it took place as announced.'
+    src:
+      c: 9fb136d7
+      rows:
+        - 'w.cq-weekly-report Feb. 12, 1960, 225: 1'
+        - 'w.cq-weekly-report Apr. 1, 1960, 565: 1'
     tags: [state:md]
+  - id: cal.1960-06-11.republican-party
+    when: June 11
+    date: '1960-06-11'
+    thread: republican-party
+    also: [elections-1960]
+    c: 'Republicans are to meet: Connecticut''s district conventions to name Congressional nominees, Massachusetts''s pre-primary assembly to endorse Congressional candidates.'
+    n: '[[w.cq-weekly-report]], Apr. 1, 1960, 565. Check: whether it met as announced.'
+    tags: [state:ct, state:ma]
   - id: cal.1960-06-12.japan-and-korea
     when: June 12–16
     date: '1960-06-12'
@@ -8001,7 +8046,12 @@ entries:
     thread: elections-1960-primaries
     also: [congress]
     c: Michigan closes filing for the Congressional primary.
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. Check: that it took place as announced.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. [[w.cq-weekly-report]], Apr. 1, 1960, 565. Check: that it took place as announced.'
+    src:
+      c: 12ddb35b
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 53: all'
+        - 'w.cq-weekly-report Apr. 1, 1960, 565: date'
     tags: [state:mi]
   - id: cal.1960-06-14.elections-1960-2
     when: June 14
@@ -8009,7 +8059,12 @@ entries:
     thread: elections-1960
     also: [congress]
     c: South Carolina is to hold its Congressional primary.
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. Check: that it took place as announced.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. [[w.cq-weekly-report]], Apr. 1, 1960, 565. Check: that it took place as announced.'
+    src:
+      c: d7e41031
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 53: all'
+        - 'w.cq-weekly-report Apr. 1, 1960, 565: date'
     tags: [state:sc]
   - id: cal.1960-06-14.court
     when: June 14–16
@@ -8072,8 +8127,13 @@ entries:
     date: '1960-06-14'
     thread: elections-1960
     also: [democratic-party, republican-party]
-    c: Texas Democrats' and Republicans' State conventions are to choose delegates.
-    n: '[[w.cq-weekly-report]], Feb. 12, 1960, 225. Check: that it took place as announced.'
+    c: Texas Democrats' and Republicans' State conventions are to choose delegates.{1}
+    n: '[[w.cq-weekly-report]], Feb. 12, 1960, 225. [[w.cq-weekly-report]], Apr. 1, 1960, 565. Check: that it took place as announced.'
+    src:
+      c: ad866880
+      rows:
+        - 'w.cq-weekly-report Feb. 12, 1960, 225: 1'
+        - 'w.cq-weekly-report Apr. 1, 1960, 565: 1'
     tags: [state:tx]
   - id: cal.1960-06-15.japan-and-korea
     when: June 15
@@ -9648,8 +9708,13 @@ entries:
     place: massachusetts
     thread: governors
     also: [elections-1960]
-    c: 'Massachusetts, Democratic pre-primary convention: endorses Secretary of State Ward for governor and Governor Furcolo for the Senate over Mayor O''Connor of Springfield. Lieutenant Governor Robert F. Murphy, Treasurer John F. Kennedy and, possibly, Endicott Peabody to run in the Sept. 20 primary; O''Connor to appeal.'
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1139. Names: Ward, Furcolo, O''Connor, Murphy, John F. Kennedy, Peabody.'
+    c: 'Massachusetts, Democratic pre-primary convention: endorses Secretary of State Ward for governor and Governor Furcolo for the Senate over Mayor O''Connor of Springfield. Lieutenant Governor Robert F. Murphy, Treasurer John F. Kennedy and, possibly, Endicott Peabody to run in the Sept. 20 primary; O''Connor to appeal.{1} The assembly, June 17–18, was listed to endorse candidates in the Congressional primary too.{2}'
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1139; [[w.cq-weekly-report]], Apr. 1, 1960, 565. Names: Ward, Furcolo, O''Connor, Murphy, John F. Kennedy, Peabody.'
+    src:
+      c: 7b7c364b
+      rows:
+        - 'w.cq-weekly-report July 1, 1960, 1139: 1'
+        - 'w.cq-weekly-report Apr. 1, 1960, 565: 2'
     tags: [name:ward-joseph-d, name:furcolo-foster, name:oconnor-thomas-j-jr, name:robert-f-murphy, name:john-f-kennedy-2, name:peabody-endicott, state:ma]
   - id: cal.1960-06-17.jobs-and-wages
     when: June 17
@@ -9709,8 +9774,13 @@ entries:
     date: '1960-06-17'
     thread: elections-1960
     also: [democratic-party]
-    c: Connecticut Democrats' State convention is to choose delegates.
-    n: '[[w.cq-weekly-report]], Feb. 12, 1960, 225. Check: that it took place as announced.'
+    c: Connecticut Democrats' State convention is to choose delegates.{1} The State convention is also to name an at-large Congressional candidate.{2}
+    n: '[[w.cq-weekly-report]], Feb. 12, 1960, 225. [[w.cq-weekly-report]], Apr. 1, 1960, 565. Check: that it took place as announced.'
+    src:
+      c: 5014c4d3
+      rows:
+        - 'w.cq-weekly-report Feb. 12, 1960, 225: 1'
+        - 'w.cq-weekly-report Apr. 1, 1960, 565: 1, 2'
     tags: [state:ct]
   - id: cal.1960-06-18.japan-and-korea-far-east
     when: June 18–19
@@ -11114,7 +11184,12 @@ entries:
     thread: elections-1960-primaries
     also: [congress]
     c: Kansas closes filing for the Congressional primary.
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. Check: that it took place as announced.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. [[w.cq-weekly-report]], Apr. 1, 1960, 565. Check: that it took place as announced.'
+    src:
+      c: 385de9e2
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 53: all'
+        - 'w.cq-weekly-report Apr. 1, 1960, 565: date'
     tags: [state:ks]
   - id: cal.1960-06-20.elections-1960
     when: June 20
@@ -11122,7 +11197,12 @@ entries:
     thread: elections-1960
     also: [congress]
     c: Maine is to hold its Congressional primary.
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. Check: that it took place as announced.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. [[w.cq-weekly-report]], Apr. 1, 1960, 565. Check: that it took place as announced.'
+    src:
+      c: 064ac554
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 53: all'
+        - 'w.cq-weekly-report Apr. 1, 1960, 565: date'
     tags: [state:me]
   - id: cal.1960-06-20.court-2
     when: June 20
@@ -11845,8 +11925,13 @@ entries:
     date: '1960-06-21'
     thread: elections-1960
     also: [democratic-party]
-    c: Indiana Democrats' State convention is to choose delegates.
-    n: '[[w.cq-weekly-report]], Feb. 12, 1960, 225. Check: that it took place as announced.'
+    c: Indiana Democrats' State convention is to choose delegates.{1}
+    n: '[[w.cq-weekly-report]], Feb. 12, 1960, 225. [[w.cq-weekly-report]], Apr. 1, 1960, 565. Check: that it took place as announced.'
+    src:
+      c: 9d5a4b7c
+      rows:
+        - 'w.cq-weekly-report Feb. 12, 1960, 225: 1'
+        - 'w.cq-weekly-report Apr. 1, 1960, 565: 1'
     tags: [state:in]
   - id: cal.1960-06-22.japan-and-korea
     when: June 22–23
@@ -14217,7 +14302,12 @@ entries:
     thread: elections-1960-primaries
     also: [congress]
     c: Mississippi closes filing for the Congressional primary.
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. Check: that it took place as announced.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. [[w.cq-weekly-report]], Apr. 1, 1960, 565. Check: that it took place as announced.'
+    src:
+      c: 4eb77fcf
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 53: all'
+        - 'w.cq-weekly-report Apr. 1, 1960, 565: date'
     tags: [state:ms]
   - id: cal.1960-06-24.economy
     when: June 24
@@ -14440,8 +14530,13 @@ entries:
     date: '1960-06-24'
     thread: elections-1960
     also: [republican-party]
-    c: Indiana Republicans' State and district conventions are to choose delegates June 24; Virginia Republicans' State convention is to choose delegates at large June 24–25.
-    n: '[[w.cq-weekly-report]], Feb. 12, 1960, 225. Check: that it took place as announced.'
+    c: Indiana Republicans' State and district conventions are to choose delegates June 24; Virginia Republicans' State convention is to choose delegates at large June 24–25.{1}
+    n: '[[w.cq-weekly-report]], Feb. 12, 1960, 225. [[w.cq-weekly-report]], Apr. 1, 1960, 565. Check: that it took place as announced.'
+    src:
+      c: c27f3e7f
+      rows:
+        - 'w.cq-weekly-report Feb. 12, 1960, 225: 1'
+        - 'w.cq-weekly-report Apr. 1, 1960, 565: 1'
     tags: [state:in, state:va]
   - id: cal.1960-06-25.specials
     when: June 25
@@ -14471,13 +14566,14 @@ entries:
     thread: governors
     also: [elections-1960]
     c: 'North Carolina, Democratic runoff for governor: Sanford over Lake, 352,133 to 275,905, 56.1 percent.{1}'
-    n: 'Votes: [N.C. *Manual*, 1961, p. 242](https://archive.org/details/northcarolinaman1961nort/page/n255). [[w.cq-weekly-report]], July 1, 1960, 1140. Check: CQ dates the runoff June 28 and gives 352,739 to 275,495, from 2,074 of 2,094 precincts. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). See [[cal.1960-05-28.governors-nc]]. Names: Sanford, Lake.'
+    n: 'Votes: [N.C. *Manual*, 1961, p. 242](https://archive.org/details/northcarolinaman1961nort/page/n255). [[w.cq-weekly-report]], July 1, 1960, 1140; [[w.cq-weekly-report]], Apr. 1, 1960, 565. Check: CQ dates the runoff June 28 and gives 352,739 to 275,495, from 2,074 of 2,094 precincts. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). See [[cal.1960-05-28.governors-nc]]. Names: Sanford, Lake.'
     src:
       c: 8ff55469
       rows:
         - 'https://archive.org/details/northcarolinaman1961nort/page/n255: 1'
         - 'w.cq-weekly-report July 1, 1960, 1140: 1'
         - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
+        - 'w.cq-weekly-report Apr. 1, 1960, 565: date'
     tags: [state:nc, name:sanford-terry, name:lake-i-beverly, a:place:north-carolina]
     time_range:
       - 1960-06-25T23:30Z
@@ -15219,6 +15315,14 @@ entries:
     c: 'Governor Williams of Michigan says the Johnson camp warned him that announcing for Kennedy might stall medical aid for the aged in Congress. June 27: Johnson calls it "the usual pre-convention nonsense"; Reuther, "obviously based upon a misunderstanding."'
     n: '[[w.cq-weekly-report]], July 1, 1960, 1140. Names: Williams, Johnson, Reuther, Kennedy.'
     tags: [name:williams-g-mennen, name:johnson-lyndon-b, name:reuther-walter, name:kennedy-john-f]
+  - id: cal.1960-06-26.democratic-party
+    when: June 26
+    date: '1960-06-26'
+    thread: democratic-party
+    also: [elections-1960]
+    c: Connecticut's Democratic district conventions are to nominate Congressional candidates.
+    n: '[[w.cq-weekly-report]], Apr. 1, 1960, 565. Check: whether it met as announced.'
+    tags: [state:ct]
   - id: cal.1960-06-27.japan-and-korea-far-east
     when: June 27
     date: '1960-06-27'
@@ -15287,16 +15391,17 @@ entries:
     place: glacier-national-park
     thread: states-and-cities
     also: [medicare]
-    c: 'Governors'' Conference at Glacier National Park, Mont. Eisenhower''s recorded message, June 27.{1} June 29: a resolution for health insurance for the aged "financed principally through" Social Security, adopted 30–13;{2} Rockefeller and Brown for, Hollings against.{3} Rockefeller and Fannin are the only Republican governors not to sign a petition for Nixon on June 27, Arizona being pledged to Goldwater; Rockefeller says June 29, on Furcolo''s suggestion: "I am a Republican and have no intention of bolting." The vote on health insurance was Democrats 25–3, Republicans 5–10. The governors also urge highway building without raising the 3-cent gasoline tax, fallout shelters in building specifications and highway-safety research.{4}'
-    n: 'Remarks Recorded for the Governors Conference at Glacier National Park, Montana, [1960–61 Pub. Papers 526](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=578) (June 27, 1960). [*Proceedings of the Governors'' Conference, 1960*, 156–157](https://www.nga.org/wp-content/uploads/2026/03/1960_Annual_Meeting-compressed.pdf#page=171). [[w.sundquist-politics-and-policy]], 305 (the resolution; six of the thirteen Republican governors voting, Rockefeller first, with the Democrats; not the count, which Sundquist gives as 30–11); [[w.cq-weekly-report]], Feb. 19, 1960, 264; [[w.cq-weekly-report]], July 1, 1960, 1139. Check: the days; CQ (Feb. 19, 1960, 264) sets the conference for June 26–29. Check: the number of Republican governors voting. CQ says Rockefeller was one of five GOP Governors voting for the resolution (vote 30–13: D 25–3; R 5–10), where the note above gives six ([[w.cq-weekly-report]], July 1, 1960, 1139). To check: [[w.david-with-dignity]]. See [[cal.1960-06-23.medicare]]. Names: Eisenhower, Rockefeller, Brown, Hollings, Fannin, Goldwater, Nixon, Furcolo.'
+    c: 'Governors'' Conference at Glacier National Park, Mont. Eisenhower''s recorded message, June 27.{1} June 29: a resolution for health insurance for the aged "financed principally through" Social Security, adopted 30–13;{2} Rockefeller and Brown for, Hollings against.{3} Rockefeller and Fannin are the only Republican governors not to sign a petition for Nixon on June 27, Arizona being pledged to Goldwater; Rockefeller says June 29, on Furcolo''s suggestion: "I am a Republican and have no intention of bolting." The vote on health insurance was Democrats 25–3, Republicans 5–10. The governors also urge highway building without raising the 3-cent gasoline tax, fallout shelters in building specifications and highway-safety research.{4} The conference was listed for June 26–29.{5}'
+    n: 'Remarks Recorded for the Governors Conference at Glacier National Park, Montana, [1960–61 Pub. Papers 526](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=578) (June 27, 1960). [*Proceedings of the Governors'' Conference, 1960*, 156–157](https://www.nga.org/wp-content/uploads/2026/03/1960_Annual_Meeting-compressed.pdf#page=171). [[w.sundquist-politics-and-policy]], 305 (the resolution; six of the thirteen Republican governors voting, Rockefeller first, with the Democrats; not the count, which Sundquist gives as 30–11); [[w.cq-weekly-report]], Feb. 19, 1960, 264; [[w.cq-weekly-report]], July 1, 1960, 1139. [[w.cq-weekly-report]], Apr. 1, 1960, 565. Check: the days; CQ (Feb. 19, 1960, 264) sets the conference for June 26–29. Check: the number of Republican governors voting. CQ says Rockefeller was one of five GOP Governors voting for the resolution (vote 30–13: D 25–3; R 5–10), where the note above gives six ([[w.cq-weekly-report]], July 1, 1960, 1139). To check: [[w.david-with-dignity]]. See [[cal.1960-06-23.medicare]]. Names: Eisenhower, Rockefeller, Brown, Hollings, Fannin, Goldwater, Nixon, Furcolo.'
     src:
-      c: 3199ff4b
+      c: fa36ae79
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=578: 1, 2, 3'
         - 'https://www.nga.org/wp-content/uploads/2026/03/1960_Annual_Meeting-compressed.pdf#page=171: 1, 2, 3'
         - 'w.sundquist-politics-and-policy 305: 2'
         - 'w.cq-weekly-report Feb. 19, 1960, 264: date'
         - 'w.cq-weekly-report July 1, 1960, 1139: 2, 4'
+        - 'w.cq-weekly-report Apr. 1, 1960, 565: 5'
     tags: [name:eisenhower-dwight-d, name:rockefeller-nelson, name:brown-edmund-g, name:hollings-ernest-f, a:place:glacier-national-park, name:fannin-paul-j, name:goldwater-barry-m, name:nixon-richard-m, name:furcolo-foster]
     short: the Governors' Conference
   - id: cal.1960-06-27.elections-1960
@@ -15304,12 +15409,13 @@ entries:
     date: '1960-06-27'
     thread: elections-1960-nomination
     c: Kennedy to Montana's State convention, the last of the conventions choosing delegates.{1}
-    n: '[[w.white-making-of-the-president]], 142–43; [[w.cq-weekly-report]], Feb. 12, 1960, 225. See [[cal.1960-06-16.elections-1960]]. Names: Kennedy. Check: the place.'
+    n: '[[w.white-making-of-the-president]], 142–43; [[w.cq-weekly-report]], Feb. 12, 1960, 225. [[w.cq-weekly-report]], Apr. 1, 1960, 565. See [[cal.1960-06-16.elections-1960]]. Names: Kennedy. Check: the place.'
     src:
       c: 293d7cbc
       rows:
         - 'w.white-making-of-the-president 142–43: 1'
         - 'w.cq-weekly-report Feb. 12, 1960, 225: 1'
+        - 'w.cq-weekly-report Apr. 1, 1960, 565: date'
     tags: [name:kennedy-john-f, state:mt, a:place:montana]
   - id: cal.1960-06-27.elections-1960-2
     when: June 27–29
@@ -16368,7 +16474,7 @@ entries:
     thread: governors
     also: [elections-1960]
     c: 'North Dakota, governor.{1} Republican primary: Lieutenant Governor Dahl over one other, 86,900 to 25,132, 77.6 percent. Guy the Democratic nominee unopposed.{2} Dahl''s opponent was Orris G. Nordhougen.{3}'
-    n: '[*Official Abstract of Votes Cast at the Primary Election Held June 28, 1960*](https://www.sos.nd.gov/sites/default/files/documents/elections/election-results-pdfs/1960-06028-primary.pdf). Votes: [Wikipedia, "1960 North Dakota gubernatorial election"](https://en.wikipedia.org/wiki/1960_North_Dakota_gubernatorial_election). [[w.cq-weekly-report]], July 1, 1960, 1139. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). To check: [[w.peirce-great-plains-states-of]]. Names: Guy, Dahl, Nordhougen.'
+    n: '[*Official Abstract of Votes Cast at the Primary Election Held June 28, 1960*](https://www.sos.nd.gov/sites/default/files/documents/elections/election-results-pdfs/1960-06028-primary.pdf). Votes: [Wikipedia, "1960 North Dakota gubernatorial election"](https://en.wikipedia.org/wiki/1960_North_Dakota_gubernatorial_election). [[w.cq-weekly-report]], July 1, 1960, 1139; [[w.cq-weekly-report]], Apr. 1, 1960, 565. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). To check: [[w.peirce-great-plains-states-of]]. Names: Guy, Dahl, Nordhougen.'
     src:
       c: a8a973fa
       rows:
@@ -16376,6 +16482,7 @@ entries:
         - 'https://en.wikipedia.org/wiki/1960_North_Dakota_gubernatorial_election: 1'
         - 'w.cq-weekly-report July 1, 1960, 1139: 3'
         - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
+        - 'w.cq-weekly-report Apr. 1, 1960, 565: date'
     tags: [state:nd, name:dahl-clarence-p, name:guy-william-l, a:place:north-dakota, name:orris-g-nordhougen]
     time_range:
       - 1960-06-29T01:00Z
@@ -17205,7 +17312,12 @@ entries:
     place: north-dakota
     thread: elections-1960
     c: 'North Dakota, U.S. House primaries: Short and Speaker of the State House Nygaard win the two Republican nominations; Anson J. Anderson and Vendsel unopposed in the Democratic.'
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1139. Names: Short, Nygaard, Anderson, Vendsel.'
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1139; [[w.cq-weekly-report]], Apr. 1, 1960, 565. Names: Short, Nygaard, Anderson, Vendsel.'
+    src:
+      c: ac79e23c
+      rows:
+        - 'w.cq-weekly-report July 1, 1960, 1139: all'
+        - 'w.cq-weekly-report Apr. 1, 1960, 565: date'
     tags: [name:short-don-l, name:nygaard-hjalmar-c, name:anson-j-anderson, name:raymond-vendsel, state:nd]
   - id: cal.1960-06-28.elections-1960-4
     when: June 28

@@ -1,12 +1,16 @@
-# *Congressional Quarterly Weekly Report*, 1960-04-01: the reader's findings
+# *Congressional Quarterly Weekly Report*, 1960-04-01: the readers' findings, by reader
 
 ## Reader sonnet
+
+## *Congressional Quarterly Weekly Report*, 1960-04-01: the reader's findings
+
+### Reader sonnet
 
 Copy: Drive id 1l8igiT38iPWFwwoTgzL45xqDExNkO9ai, Vol. 18, No. 14, 49 PDF pages; printed page = PDF page + 554 (PDF 3 = 557, PDF 47 = 601); PDF 2 = ii. PDF 1 is the cover, PDF 48 the back page (iv, a summary of the issue: no new unit), PDF 49 blank.
 Pages read: all 49. The page text was compared with the lines written from it, page by page; figures were checked on page images where the text is broken (boxscore, impacted-area table, census pages, bills pages, roll-call charts).
 Cites of this issue already in the tree: none.
 
-### How the issue was told
+#### How the issue was told
 
 - CQ's calendar of 1960 events (pp. 564-565) and lists already in the calendar: a date cite on the existing entry; new or changed items only as new entries, with a Check that each took place.
 - Bills introduced (pp. 582-585): grouped by day and thread.
@@ -17,7 +21,7 @@ Cites of this issue already in the tree: none.
 - New register rows in sources/people.yaml: see the patch's diff (t-lamar-caudle through john-w-bailey).
 - The patch-check "one event?" and "a duplicate of" warnings join distinct matters of one day and thread; `./bib dupes` was run on the new ids.
 
-### Source's own slips
+#### Source's own slips
 
 - p. 601 gives Mar. 31 for the 68-20 Title I vote; p. 558 gives Mar. 30.
 - p. 600 prints H J Res 261 for H.J. Res. 621; p. 582 prints HR 113167; p. 593 prints "June 31, 1961"; p. 597 gives personal debt as "about $200 million"; p. 561 names James P. Finnegan.
@@ -25,7 +29,7 @@ Cites of this issue already in the tree: none.
 - p. 577: the Kansas construction columns print 868 less 568 as 200.
 - p. 559 calls the school-segregation decision that of 1956.
 
-## Passed over
+### Passed over
 
 The list was made page by page from the dated statements in the text that fall before Jan. 1, 1960 and are not also told in an entry.
 
@@ -51,9 +55,9 @@ The list was made page by page from the dated statements in the text that fall b
 | 591 | Jan. 1959, July 16 and Aug. 11, 1959 | the Pastore report, S. 314's passage and the House hearing | outside the span |
 | 593-594 | Sept. 12, 1959; 1959 | the unemployment committee's creation; S. 722's Senate passage | outside the span |
 
-## Leads
+### Leads
 
-### National
+#### National
 
 - cal.1960-09-20.elections-1960-primaries (CQ p. 565: Massachusetts Congressional primary Sept. 20) against cal.1960-09-13.governors-ma (State primary Sept. 13): check the Massachusetts date.
 - cal.1960-03-30.voting-rights-2: the day of the 68-20 vote, in the Congressional Record.

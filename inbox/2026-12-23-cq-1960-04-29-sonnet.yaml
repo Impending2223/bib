@@ -13,26 +13,6 @@ ops:
       - ok:fields-place
 - add:
     entry:
-      id: cal.1960-03-08.cities-and-housing-4
-      when: Mar. 8
-      date: '1960-03-08'
-      thread: cities-and-housing
-      place: washington
-      c: House Banking and Currency votes 18–7 for H.R. 10213, the Emergency Home Ownership Act, on party lines save Paul Fino.
-      n: '[[w.cq-weekly-report]], Apr. 29, 1960, 703. Names: Fino.'
-      tags:
-      - name:fino-paul-a
-- add:
-    entry:
-      id: cal.1960-03-15.cities-and-housing-5
-      when: Mar. 15
-      date: '1960-03-15'
-      thread: cities-and-housing
-      place: washington
-      c: 'House Banking and Currency reports H.R. 10213 (H. Rept. 1394): aimed at the critical shortage of home mortgage credit, with tight money hitting residential construction hard. Nine Republicans in minority: no emergency, "irresponsible spending which must be stopped."'
-      n: '[[w.cq-weekly-report]], Apr. 29, 1960, 703.'
-- add:
-    entry:
       id: cal.1960-04-27.cities-and-housing
       when: Apr. 27
       date: '1960-04-27'
@@ -97,20 +77,7 @@ ops:
       n: '[[w.cq-weekly-report]], Apr. 29, 1960, 703. Names: Rains.'
       tags:
       - name:rains-albert-m
-- add:
-    entry:
-      id: cal.1960-04-28.cities-and-housing-4
-      when: Apr. 28
-      date: '1960-04-28'
-      thread: cities-and-housing
-      also:
-      - veterans
-      place: washington
-      c: 'House passes H.R. 10213, 214–163 (Democrats 201–40, Republicans 13–123), against the President''s position as CQ reads it: $1 billion more for Fannie Mae to buy insured mortgages on new houses of $13,500 or less, $50 million more for those of $8,000 or less and $25 million for defense housing; required purchase of any eligible mortgage for a year, at not under par; lower FHA insurance and Fannie Mae fees; FHA insurance open to individual lenders; FHA and VA to be told of discounts.'
-      n: '[[w.cq-weekly-report]], Apr. 29, 1960, 703, 746.'
-      follows:
-      - cal.1960-04-28.cities-and-housing-2
-      - cal.1960-04-28.cities-and-housing-3
+      - ok:name-untagged
 - add:
     entry:
       id: cal.1960-04-29.cities-and-housing
@@ -133,6 +100,8 @@ ops:
       place: washington
       c: Senate Foreign Relations reports S. 3058 (S. Rept. 1286), urging more agriculture and Latin American housing under the Development Loan Fund, Nile monument preservation, surplus crops for development, $1 million a year for foreign students and a study of a Point Four Youth Corps. Cutting $3 million net from Palestine refugees, it says it is impatient with Israel and the Arab states' "intransigence" and a "temporizing attitude," State's and the U.N.'s included.
       n: '[[w.cq-weekly-report]], Apr. 29, 1960, 704.'
+      perhaps:
+      - cal.1960-04-25.foreign-aid
 - add:
     entry:
       id: cal.1960-04-27.foreign-aid-2
@@ -252,22 +221,6 @@ ops:
       place: washington
       c: 'Senate Appropriations reports H.R. 10569 (S. Rept. 1282): $26 million more than the House for Post Office modernization ($114.8 million) and $25 million more for postal operations ($3,125,000,000), about 13,527 new workers of 15,437 asked; $15 million restored to Internal Revenue, to yield "at least seven times" as much. It sees no extension of the franking privilege in the House''s "Occupant" language and is assured railroads'' postal revenue will grow despite space-available air mail.'
       n: '[[w.cq-weekly-report]], Apr. 29, 1960, 705. Check: the report''s words on the protests against space-available air mail.'
-- add:
-    entry:
-      id: cal.1960-04-25.congress-5
-      when: Apr. 25
-      date: '1960-04-25'
-      thread: congress
-      also:
-      - economy
-      place: washington
-      c: 'Senate passes H.R. 10569, 75–0 (Democrats 47–0, Republicans 28–0): $4,877,014,000 for the Treasury, Post Office and Tax Court, $81.6 million above the House and $20.8 million under the request, $66.6 million more for the Post Office and $15 million for Internal Revenue. By voice it strikes, on Williams''s amendment, the House''s franked "Occupant" mail, meant, he said, to let Congressmen "flood their states with political propaganda," and adopts Curtis''s letting medicines with written directions go third or fourth class.'
-      n: '[[w.cq-weekly-report]], Apr. 29, 1960, 705, 745. Names: Williams, Curtis.'
-      tags:
-      - name:williams-john-j
-      - name:curtis-carl-t
-      follows:
-      - cal.1960-04-25.congress-2
 - add:
     entry:
       id: cal.1960-04-25.congress-2
@@ -812,8 +765,9 @@ ops:
       thread: elections-1960-primaries
       place: new-mexico
       c: 'New Mexico''s May 10 primary: Clinton Anderson expected to win easily; Governor Burroughs ahead despite quarrels with labor and the Chavez faction; ex-Governor Mechem likely for the Republicans; Montoya stiffly opposed by T. E. Lusk, with Chavez''s faction against him; Morris slightly ahead of Calvin Horn for the second House seat.'
-      n: '[[w.cq-weekly-report]], Apr. 29, 1960, 720. Names: Anderson, Burroughs, Chavez, Mechem, Montoya, Morris. Check: the day.'
+      n: '[[w.cq-weekly-report]], Apr. 29, 1960, 720. Names: Anderson, Burroughs, Chavez, Mechem, Montoya, Morris, Horn. Check: the day.'
       tags:
+      - name:calvin-horn
       - name:anderson-clinton-p
       - name:burroughs-john
       - name:chavez-dennis
@@ -821,20 +775,6 @@ ops:
       - name:montoya-joseph-m
       - name:morris-thomas-g
       gloss: 'Also: for the Senate, Feldhake, Quintana and Speer against Anderson; Rendon favored for the Republicans over Cowles and Airy. For Governor, Bursey, the chief opponent of Burroughs, and Thomas E. Holland; Mechem against Paul Robinson. First House seat: Branch and Pino, Democrats; Trujillo and Balcomb, Republicans. The second-seat winner faces John D. Robb ([[w.cq-weekly-report]], Apr. 29, 1960, 720).'
-- add:
-    entry:
-      id: cal.1960-03-08.congress-powell-3
-      when: Mar. 8
-      date: '1960-03-08'
-      thread: congress-powell
-      also:
-      - crime-and-hijacking
-      place: new-york
-      c: Powell's trial on a three-count income tax indictment opens before Judge Frederick van Pelt Bryan.
-      n: '[[w.cq-weekly-report]], Apr. 29, 1960, 720. Names: Powell, Bryan.'
-      tags:
-      - name:powell-adam-clayton-jr
-      - name:frederick-van-pelt-bryan
 - add:
     entry:
       id: cal.1960-04-22.congress-powell
@@ -980,7 +920,7 @@ ops:
       c: Robert Morris says his Apr. 19 defeat by Senator Case was "accomplished by massive intervention from outside the state," and calls it a "hoax" to read it as a move to the left.
       n: '[[w.cq-weekly-report]], Apr. 29, 1960, 721. Names: Morris, Case.'
       tags:
-      - name:robert-morris
+      - name:robert-b-morris
       - name:case-clifford-p
 - add:
     entry:
@@ -1164,20 +1104,6 @@ ops:
       c: New York's Appellate Division, 5–0, reinstates the four-count indictment of Manhattan Borough President Hulan Jack for violating the city charter and conspiring to obstruct justice.
       n: '[[w.cq-weekly-report]], Apr. 29, 1960, 722. Names: Jack.'
       tags:
-      - name:hulan-jack
-- add:
-    entry:
-      id: cal.1960-03-14.states-and-cities-2
-      when: Mar. 14
-      date: '1960-03-14'
-      thread: states-and-cities
-      also:
-      - crime-and-hijacking
-      place: new-york
-      c: Judge Gerald Culkin dismisses Hulan Jack's indictment as improperly drawn; Jack returns to his office from his self-suspension.
-      n: '[[w.cq-weekly-report]], Apr. 29, 1960, 722-723. Names: Culkin, Jack. Check: the day of his return.'
-      tags:
-      - name:gerald-p-culkin
       - name:hulan-jack
 - add:
     entry:
@@ -1695,17 +1621,6 @@ ops:
       - name:durham-carl-t
 - add:
     entry:
-      id: cal.1960-04-19.atomic-power
-      when: Apr. 19
-      date: '1960-04-19'
-      thread: atomic-power
-      place: washington
-      c: Anderson introduces S. 3387, authorizing the Atomic Energy Commission's appropriations under section 261 of the Atomic Energy Act; it goes to the Senate calendar.
-      n: '[[w.cq-weekly-report]], Apr. 29, 1960, 733. Names: Anderson.'
-      tags:
-      - name:anderson-clinton-p
-- add:
-    entry:
       id: cal.1960-04-19.congress
       when: Apr. 19
       date: '1960-04-19'
@@ -2120,6 +2035,7 @@ ops:
       n: '[[w.cq-weekly-report]], Apr. 29, 1960, 734. Names: Mason.'
       tags:
       - name:mason-noah-m
+      - ok:name-untagged
 - add:
     entry:
       id: cal.1960-04-29.congress-2
@@ -2294,8 +2210,9 @@ ops:
       - egypt
       place: washington
       c: Asked about Nasser's keeping Suez closed to Israeli ships, Eisenhower says the U.S. stands by its commitment to free use of the canal, will not resort to force, and has no new step in mind.
-      n: '[[w.cq-weekly-report]], Apr. 29, 1960, 737-738. Names: Eisenhower.'
+      n: '[[w.cq-weekly-report]], Apr. 29, 1960, 737-738. Names: Eisenhower, Nasser.'
       tags:
+      - name:nasser-gamal-abdel
       - name:eisenhower-dwight-d
 - add:
     entry:
@@ -2318,7 +2235,9 @@ ops:
       - states-and-cities
       place: washington
       c: Eisenhower writes all the Governors that the Atomic Energy Commission plans to send them proposed criteria for States to take over regulation of certain radioactive materials under P.L. 86-373.
-      n: '[[w.cq-weekly-report]], Apr. 29, 1960, 738.'
+      n: '[[w.cq-weekly-report]], Apr. 29, 1960, 738. Names: Eisenhower.'
+      tags:
+      - name:eisenhower-dwight-d
 - add:
     entry:
       id: cal.1960-04-13.press-and-broadcasting-2
@@ -2437,17 +2356,6 @@ ops:
       - name:bragdon-john-s
 - add:
     entry:
-      id: cal.1960-04-20.confirmations
-      when: Apr. 20
-      date: '1960-04-20'
-      thread: confirmations
-      place: washington
-      c: The Senate confirms James R. Durfee of Wisconsin as an associate judge of the Court of Claims.
-      n: '[[w.cq-weekly-report]], Apr. 29, 1960, 738. Names: Durfee.'
-      tags:
-      - name:durfee-james-r
-- add:
-    entry:
       id: cal.1960-04-21.confirmations
       when: Apr. 21
       date: '1960-04-21'
@@ -2542,19 +2450,6 @@ ops:
       n: '[[w.cq-weekly-report]], Apr. 29, 1960, 739. Names: Truman.'
       tags:
       - name:truman-harry-s
-- add:
-    entry:
-      id: cal.1960-04-27.testing-7
-      when: Apr. 27
-      date: '1960-04-27'
-      thread: testing
-      also:
-      - congress
-      place: washington
-      c: Gore says the testimony has "seriously questioned, if not weakened" the technical basis of the President's Feb. 11 test ban proposal; a treaty from it would merit favorable consideration in the Senate, but further concessions would meet "most searching scrutiny."
-      n: '[[w.cq-weekly-report]], Apr. 29, 1960, 739. Names: Gore.'
-      tags:
-      - name:gore-albert-sr
 - add:
     entry:
       id: cal.1960-04-29.conservation
@@ -3022,3 +2917,111 @@ ops:
     id: cal.1960-04-27.japan-and-korea-rhee-2
     add:
     - cuba
+- cite:
+    id: cal.1960-03-08.cities-and-housing-3
+    item: '[[w.cq-weekly-report]], Apr. 29, 1960, 703'
+    'on': date
+- add-words:
+    id: cal.1960-03-15.cities-and-housing-2
+    after: end
+    words: The report names it the Emergency Home Ownership Act, against a "critical shortage of home mortgage credit"; the minority, signed by nine Republicans, calls it spending that "must be stopped."
+    item: '[[w.cq-weekly-report]], Apr. 29, 1960, 703'
+- add-words:
+    id: cal.1960-04-28.cities-and-housing
+    after: end
+    words: The vote is 214–163 (Democrats 201–40, Republicans 13–123), against the President's position as CQ reads it. The bill gives $1 billion more for Fannie Mae to buy insured mortgages on new houses of $13,500 or less, $50 million more for those of $8,000 or less and $25 million for defense housing; requires purchase of any eligible mortgage for a year, at not under par; lowers FHA insurance and Fannie Mae fees; opens FHA insurance to individual lenders; and has FHA and VA told of discounts.
+    item: '[[w.cq-weekly-report]], Apr. 29, 1960, 703, 746'
+- also:
+    id: cal.1960-04-28.cities-and-housing
+    add:
+    - veterans
+- follows:
+    id: cal.1960-04-28.cities-and-housing
+    add:
+    - cal.1960-04-28.cities-and-housing-2
+    - cal.1960-04-28.cities-and-housing-3
+    basis: '[[w.cq-weekly-report]], Apr. 29, 1960, 703'
+- add-words:
+    id: cal.1960-04-25.congress
+    after: end
+    words: 'The vote is 75–0 (Democrats 47–0, Republicans 28–0): $4,877,014,000 for the Treasury, Post Office and Tax Court, $81.6 million above the House and $20.8 million under the request, $66.6 million more for the Post Office and $15 million for Internal Revenue.'
+    item: '[[w.cq-weekly-report]], Apr. 29, 1960, 705, 745'
+- add-words:
+    id: cal.1960-04-25.congress
+    after: end
+    words: Struck by voice is the House's franked "Occupant" mail, designed, Williams said, to let Congressmen "flood their states with political propaganda."
+    item: '[[w.cq-weekly-report]], Apr. 29, 1960, 705'
+- add-words:
+    id: cal.1960-04-25.congress
+    after: end
+    words: By voice the Senate also adopts Curtis's amendment letting medicines with written directions go third or fourth class.
+    item: '[[w.cq-weekly-report]], Apr. 29, 1960, 705'
+- names:
+    id: cal.1960-04-25.congress
+    add:
+    - Curtis
+    tags:
+    - name:curtis-carl-t
+- also:
+    id: cal.1960-04-25.congress
+    add:
+    - economy
+- follows:
+    id: cal.1960-04-25.congress
+    add:
+    - cal.1960-04-25.congress-2
+    basis: '[[w.cq-weekly-report]], Apr. 29, 1960, 705'
+- add-words:
+    id: cal.1960-04-27.testing-5
+    after: end
+    words: A treaty from the proposal would merit "sympathetic and favorable consideration" in the Senate, he says, but any further concessions "most searching scrutiny."
+    item: '[[w.cq-weekly-report]], Apr. 29, 1960, 739'
+- check:
+    id: cal.1960-04-27.testing-5
+    text: 'Check: the scrutiny is for any treaty from the proposal (July 1 issue) or for one with further concessions (Apr. 29 issue, 739).'
+- cite:
+    id: cal.1960-03-14.crime-and-hijacking
+    item: '[[w.cq-weekly-report]], Apr. 29, 1960, 722-723'
+    'on': date
+- cite:
+    id: cal.1960-03-16.crime-and-hijacking
+    item: '[[w.cq-weekly-report]], Apr. 29, 1960, 722-723'
+    'on': Hulan Jack, who had suspended himself pending the decision, announces he has resumed his duties as Manhattan Borough President.
+- add-words:
+    id: cal.1960-03-08.congress-powell-2
+    after: end
+    words: The indictment is of three counts, and the judge Frederick van Pelt Bryan.
+    item: '[[w.cq-weekly-report]], Apr. 29, 1960, 720'
+- names:
+    id: cal.1960-03-08.congress-powell-2
+    add:
+    - Bryan
+    tags:
+    - name:frederick-van-pelt-bryan
+- cite:
+    id: cal.1960-04-20.confirmations-2
+    item: '[[w.cq-weekly-report]], Apr. 29, 1960, 738'
+    'on': to the Court of Claims
+- add-words:
+    id: cal.1960-04-19.atomic-power-3
+    after: end
+    words: Anderson introduces the Senate's, which goes to the calendar.
+    item: '[[w.cq-weekly-report]], Apr. 29, 1960, 733'
+- names:
+    id: cal.1960-04-19.atomic-power-3
+    add:
+    - Anderson
+    tags:
+    - name:anderson-clinton-p
+- cite:
+    id: cal.1960-01-09.elections-1960
+    item: '[[w.cq-weekly-report]], Apr. 29, 1960, 724'
+    'on': date
+- cite:
+    id: cal.1960-01-02.elections-1960-kennedy
+    item: '[[w.cq-weekly-report]], Apr. 29, 1960, 728'
+    'on': date
+- cite:
+    id: cal.1960-03-24.elections-1960
+    item: '[[w.cq-weekly-report]], Apr. 29, 1960, 729'
+    'on': date

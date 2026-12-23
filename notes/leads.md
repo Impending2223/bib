@@ -4011,3 +4011,8 @@ Undated in the book, for another source:
 - Buron, *Carnets politiques de la guerre d'Algérie* (1965), 191-235, and Malek, *L'Algérie à Évian* (1995), 211-30, on Les Rousses (DDF 1962, I, no. 65, 200 n.1): neither in the series; `cal.1962-02-12.africa-algeria-morocco`.
 - DDF 1961, I, no. 286, and II, no. 54, on the Évian conference and the Lugrin talks (cited by DDF 1962, I, no. 65, 200 n.1), not read: `cal.1961-05-20.africa-algeria-morocco`, `cal.1961-07-20.africa-algeria-morocco`.
 - Which Vance held Central African affairs at State in March 1962: the volume says Cyrus; FRUS 1961-63, XX, doc. 148 has Sheldon B. (persons list): `cal.1962-03-01.congo`.
+## CQ Weekly Report, Apr. 1, 1960 (Sonnet reader, merged Dec. 23, 2026)
+- cal.1960-09-20.elections-1960-primaries (CQ p. 565: Massachusetts Congressional primary Sept. 20) against cal.1960-09-13.governors-ma (State primary Sept. 13): check the Massachusetts date.
+- cal.1960-03-30.voting-rights-2: the day of the 68-20 vote, in the Congressional Record.
+- cal.1960-03-24.cuba-5: the amendment's text and vote, in the Congressional Record.
+- cal.1960-04-02.republican-party and the other convention and primary dates of CQ pp. 564-565: that each took place as listed.
