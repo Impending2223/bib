@@ -2725,3 +2725,10 @@ Not found in the calendar; each from memory, to be found in a source before it i
 ### Sources not reached
 
 - cal.1960-12-11.laos-2: Keesing's, 17976 (six planes, four howitzers).
+### De Gaulle, *Discours et messages*, vol. IV (patches `2026-12-22-discours-4-1-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
+- The speeches and news conferences of 1964 and 1965 (printed pp. 157 on) are not read, those of Jan. 31 and July 23, 1964, and Feb. 4 and Sept. 9, 1965, among them; their entries cite the chronology only.
+- Johnson's announcement of large reinforcements to Vietnam, which the chronology (p. xxiv) dates Apr. 18, 1965: none of that day found; Public Papers 1965 and FRUS 1964-68, II; `cal.1965-04-17.vietnam`.
+- The farm regulations the Council adopted on Dec. 24, 1963 (p. xxi): the Community's Official Journal and *Bulletin*; `cal.1963-12-24.european-community`.
+- The day of the vote of the 1963 law on strike notice in public services (p. 115 n.1): Journal officiel, lois, 1963; `cal.1963-07-29.france-10`.
+- The Council of Ministers' communiqués of Sept. 12, 1962, Sept. 12, 1963, and Oct. 21, 1964, and Peyrefitte's speech of June 27, 1963 (not held): *La politique étrangère de la France* and the press of the day.
+- The king de Gaulle answered at Athens: the volume names Constantine II, the calendar has King Paul reigning in Sept. 1963; the Greek or French press of May 16, 1963; `cal.1963-05-16.france`.
