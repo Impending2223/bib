@@ -43,3 +43,21 @@ Method: each document's text and footnotes gone through sentence by sentence aga
 - Embtel 1747 from Warsaw (Rapacki's ministry would welcome ending both military staffs): not found, undated (XVII 122 n.7). `cal.1966-06-20.poland`.
 - *Ramparts*' later revelation about the Asia Foundation: dated in XXVI/X doc. 176 n.2, not in the documents of this list (X 132 n.2). `cal.1966-06-22.intelligence`.
 - FRUS XIII, docs. 171 and 173, the Acheson group's two reports: not on this list. `cal.1966-06-22.europe-and-the-alliance`.
+
+## Checked from the page, Dec. 23, 2026
+
+- Documents: the 28 of the list printed whole with their notes, and XXI 276 and 279, read after the list.
+- Compared: the 101 entries both patches added and their 27 add-words.
+- Corrected: 53 entry lines. 25 add-words folded into the lines they lengthened, over-long lines cut back or split (C7).
+- Added: 15 entries, parts split from long or thin lines (XI 138: 2; XXVI 211: 1; XXXII 179: 2; XVIII 302: 1; XXI 272, 273: 2; XVII 122: 2; IX 321: 1; XIII 178: 1; XXI 402: 2; XXVII 73: 1).
+- Also: `cal.1966-05-13.poland` renamed to `-2` (the tree now holds that id); the two adds of the second patch moved into this one, so that their links resolve.
+
+Graver faults mended:
+- XI 138: Scoville said to dispute the IDA study (only Keeny remarked on its limits); Rusk said to be troubled by the Plowshare question (his concern was cheating).
+- XI 138: the case for keeping the Soviet dialogue open, the limit that the ban would not stop a determined test, and Marks on the ACDA-AEC difference were missing.
+- XXI 272: the line on Faisal's doubt about Nasser said the reverse through a double negative.
+- XXI 273: Eilts's point that Faisal equates Nasser with Communism was missing.
+- XXI 274: Rusk "recommends" asking about South Arabia: it was Rostow's suggestion, which Rusk accepted.
+- XXXII 179: Johnson's three marginal notes were run together, apart from the passages they mark.
+- XXVII 73: the case for the security-only course was a single clause.
+- XVIII 302, XVII 122, XXI 402: the $150 million request, the risk of the refusal, the handling of a formal answer and the Saudi answer to Kuwait were missing or thin.

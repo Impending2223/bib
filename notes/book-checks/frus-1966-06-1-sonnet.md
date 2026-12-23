@@ -60,7 +60,7 @@ The list was made document by document: heading, text, attachments, footnotes.
 Long lines split into parts (`part_of`): finland (`-3`, `-4`; `-2` made a part), pakistan June 2 (`-2`, `-3`), pakistan June 6 (`-2` made a part; `-3`, `-4`), europe-and-the-alliance June 5 (`-4`). The telephone call of June 10 (XXXIII, doc. 252) reworded.
 
 Threads other sessions are making, the entries filed under the parent:
-- latin-america-argentina: cal.1966-05-26.latin-america, cal.1966-06-01.latin-america-2, cal.1966-06-02.latin-america, cal.1966-06-03.latin-america, cal.1966-06-04.latin-america, cal.1966-06-04.latin-america-2.
+- latin-america-argentina: cal.1966-05-26.latin-america-argentina, cal.1966-06-01.latin-america-argentina, cal.1966-06-02.latin-america-argentina, cal.1966-06-03.latin-america-argentina, cal.1966-06-04.latin-america-argentina, cal.1966-06-04.latin-america-argentina-2.
 - east-germany (`also:` when the tree has it): cal.1966-06-06.west-germany, cal.1966-06-06.united-nations.
 
 ## Checked from the page, Dec. 23, 2026
