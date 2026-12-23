@@ -44,10 +44,9 @@ Read both whole:
 Judge both sets by the same standard. Answer from the document's words, not from how a line is written.
 
 For every act on the list, one line:
-{{"act": "2.5", "real": "yes", "P": "yes", "Pe": ["2P3"], "Pp": [1, 2], "Q": "part", "Qe": ["2Q1"], "Qp": [1]}}
+{{"act": "2.5", "real": "yes", "P": {{"2P3": ["yes", [1, 2]], "2P6": ["part", [3]]}}, "Q": {{}}}}
 - real: "no" only if the document does not record it, or the rules make it no unit; else "yes".
-- P, Q: does the set tell the act (C7: a line gives its actor, its substance and its day; the entry's own day, or a day in the line)? "yes"; "part" (named, or its day, actor or substance missing); "no".
-- Pe, Qe: the entries that tell it, wholly or in part. Pp, Qp: the numbers of the act's points that stand in the set's lines, in whatever words, with the same meaning. A point only hinted at does not count. Look for a point in every entry of the set, also where the act is told only in part.
+- P, Q: every entry of the set that tells the act or carries any of its points, "[context]" entries too; {{}} where none does. For each such entry first how far its line by itself tells the act (C7: its actor, its substance and its day; the entry's own day, or a day in the line): "yes"; "part" (named, or its day, actor or substance missing); "no" (it only carries a point). Then the numbers of the act's points that stand in its line, in whatever words, with the same meaning. A point only hinted at does not count.
 - The list was made by a reader and can err: where the source allows another day than the list's, an entry with that day still tells the act.
 
 For every entry not marked "context", one line:
@@ -60,7 +59,7 @@ For every entry not marked "context", one line:
 - why: a few words, only where an answer is not yes or report.
 
 For every act a set tells that the list lacks, one line, the act once even if both sets tell it:
-{{"extra": "1", "day": "1963-05-02", "what": "Rusk to Nehru: ...", "real": "yes", "Pe": ["2P7"], "Qe": []}}
+{{"extra": "1", "day": "1963-05-02", "what": "Rusk to Nehru: ...", "real": "yes", "P": ["2P7"], "Q": []}}
 Compare with the whole list first: an act that is a part of a listed one, or a listed one in other words, is not extra. Number the extras through the file.
 
 Write the answers with the Write tool to {out}, one JSON object a line, document by document. Judge by reading: no script may choose an answer. Then answer in one line with the number of lines.
@@ -228,7 +227,7 @@ def check(kind, n):
             ok = True
             if "extra" in r:
                 extra += 1
-                ok = r.get("real") in ("yes", "no") and (r.get("Pe") or r.get("Qe"))
+                ok = r.get("real") in ("yes", "no") and (r.get("P") or r.get("Q"))
             elif "entry" in r:
                 got_e[r["entry"]] += 1
                 ok = r["entry"] in known and r.get("act") in ("yes", "partly", "no") and r.get("date") in (
@@ -236,8 +235,9 @@ def check(kind, n):
             elif "act" in r:
                 got_a[str(r["act"])] += 1
                 ok = str(r["act"]) in acts and r.get("real") in ("yes", "no") and all(
-                    r.get(s) in ("yes", "part", "no") and isinstance(r.get(s + "p"), list) for s in "PQ")
-            if not ok or any(e not in known for s in "PQ" for e in r.get(s + "e") or []):
+                    isinstance(r.get(s), dict) and all(isinstance(v, list) and len(v) == 2 and v[0] in ("yes", "part", "no")
+                                                       and isinstance(v[1], list) for v in r[s].values()) for s in "PQ")
+            if not ok or "entry" not in r and any(e not in known for s in "PQ" for e in r.get(s) or []):
                 bad.append("line %d: %s" % (i, x.strip()[:160]))
     bad += ["no answer: " + a for a in sorted(acts - set(got_a)) + sorted(ents - set(got_e))]
     bad += ["twice: " + a for c in (got_a, got_e) for a, k in c.items() if k > 1]
