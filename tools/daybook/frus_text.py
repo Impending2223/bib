@@ -5,10 +5,13 @@
 Reads the list (tools/daybook/frus_lists.py) and sources/frus-text/<month>.json.xz. Each document is headed by its
 key, volume, number and web address, then its text whole, every note under it. A note's mark in the text is [n.3], the
 number the document prints; the note itself begins "n.3". Italics and bold are dropped, table cells parted by " | ".
-A document the store does not hold stops the script: nothing is left out in silence. OUT goes in the scratchpad, never
+Under the notes stand the
+persons FRUS's own editors name in the document, by the series' name key and the volume's description of each
+(sources/frus-names/): a surname alone in the text is one of these where one fits. A document the store does not hold stops the script: nothing is left out in silence. OUT goes in the scratchpad, never
 the repository. Reads only. Test: tests/unit/test_frus_text.py.
 """
 import csv
+import glob
 import html
 import json
 import lzma
@@ -39,6 +42,22 @@ def plain(src):
     return re.sub(r" *\n[ \n]*", "\n", s).strip()
 
 
+def persons(keys):
+    """{document key: ["name-key (role)", ...]} for KEYS, from sources/frus-names/<letter>.json."""
+    want = {tuple(k.split(":", 1)[1].split("/d", 1)): k for k in keys}
+    vols, out = {v for v, _ in want}, {}
+    for f in sorted(glob.glob(os.path.join(ROOT, "sources", "frus-names", "[A-Z].json"))):
+        with open(f, encoding="utf-8") as h:
+            for who, by_vol in json.load(h).items():
+                for v in vols & set(by_vol):
+                    r = by_vol[v]
+                    for n in {x[0] for x in r.get("named", []) + r.get("sent", [])}:
+                        if (v, n) in want:
+                            role = r.get("role") or ""
+                            out.setdefault(want[(v, n)], []).append(who + (" (%s)" % role if role else ""))
+    return out
+
+
 def main(argv):
     with open(argv[0], newline="") as f:
         rows = list(csv.DictReader(f, delimiter="\t"))
@@ -49,10 +68,12 @@ def main(argv):
     lost = [r["key"] for r in rows if r["key"] not in docs]
     if lost:
         sys.exit("not in the store: " + " ".join(lost))
+    who = persons([r["key"] for r in rows])
     with open(argv[1], "w", encoding="utf-8") as f:
         for r in rows:
-            f.write("=== %s, doc. %s (%s) https://history.state.gov/historicaldocuments/%s\n%s\n\n" % (
-                r["volume"], r["number"], r["date"], r["key"].split(":", 1)[1], plain(docs[r["key"]])))
+            f.write("=== %s, doc. %s (%s) https://history.state.gov/historicaldocuments/%s\n%s\n%s\n" % (
+                r["volume"], r["number"], r["date"], r["key"].split(":", 1)[1], plain(docs[r["key"]]),
+                "-- persons, by FRUS's editors --\n%s\n" % "; ".join(who[r["key"]]) if r["key"] in who else ""))
     print("%d documents, %d KB: %s" % (len(rows), os.path.getsize(argv[1]) // 1024, argv[1]))
 
 

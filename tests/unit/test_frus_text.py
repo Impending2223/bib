@@ -9,3 +9,8 @@ def test_plain_keeps_the_notes_and_their_numbers():
            '<div class="fns"><aside id="d1n1" class="fn"><p><a class="nb" href="#r1">2</a> Source: Library.</p></aside></div>')
     assert frus_text.plain(src) == ("1. Message [n.2]\nSaigon, 1964 & on.\n- One\n- Two\na | b\n-- notes --\n"
                                     "n.2 Source: Library.")
+
+
+def test_persons_by_document():
+    got = frus_text.persons(["frus:frus1961-63v25/d87"])["frus:frus1961-63v25/d87"]
+    assert "land-edwin-h (Member, Ad Hoc Committee on Space)" in got

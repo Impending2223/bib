@@ -15,6 +15,7 @@ works/<letter>.yaml       the works catalogue: one card a work, by the first let
 inbox/                    patch files waiting to be merged
 congress/<NN>.yaml        each Congress at its opening (87–93), on build/congress.html ("Elections"): House by state and
                           district (0 = at large), Senate by state and class
+congress/religion-1960.yaml  each Member's religion, 86th Congress, from CQ (kept by hand; tools/bib/religion.py)
 congress/geo.json         district and state shapes, projected and simplified
 elections/<YYYY>.yaml     President, House and Senate returns, 1956–74 (generated; never edit)
 elections/readings/<YYYY>.yaml  figures read by eye from the Clerk's pages, with a note on each ruling
@@ -128,8 +129,15 @@ build/                    generated pages (git-ignored); build/days/, the calend
 tools/bib/                the code behind ./bib
                           (a build makes each calendar entry once for all the pages that show it the same, build.py ONCE and
                           firsts.py, and shares the pages over the processors, par.py; BIB_JOBS=1 uses one)
+tools/settle_merge.py, tools/settle_fields.py, tools/joined.py  joining the sessions' branches: what git leaves open,
+                          the fields both sides added to, and a look that no entry was lost (run by hand, in that order)
+tools/agents/cost.py       what each agent of a session cost, in dollars at list price
+tools/threads/file_sorted.py  files older entries under a newer thread from sorters' lists
+tools/works/quote_check.py  a book's quotations in the calendar, looked for in its text
 tools/congress/           one-time scripts that made congress/ (see below)
 tools/executive/          the one-time script that seeded executive/ from POCOM
+tools/daybook/beside.py    a newspaper issue's text set beside the lines a patch made from it, a page at a time, for the
+                          reader's last comparison (S11); reads only
 ```
 
 | key  | cited as  | list                                         |

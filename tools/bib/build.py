@@ -20,6 +20,7 @@ from . import chron, dayorder
 from . import permalink
 from . import conventions
 from . import oilworld
+from . import religion
 from . import budgets
 from . import bills
 from . import appropriations
@@ -901,6 +902,7 @@ class Linker:
                         self.people.setdefault(k, []).append((lst, sec, e))
         self.links = 0
         self.n_elsewhere = 0
+        self._calendar_citing = None      # calendar_entry_citing's index, made at its first call
 
     def sec_id(self, sec):
         return f"{sec.lst.key}--{sec.id}"
@@ -945,19 +947,23 @@ class Linker:
         return None
 
     def calendar_entry_citing(self, e):
-        """The first calendar entry whose note cites one of e's works."""
+        """The first calendar entry whose note cites one of e's works (the notes' titles read once, for all works)."""
         mine = {k for _, k in self.refs.work_keys(e)}
         if not mine:
             return None
-        for lst in self.series.lists.values():
-            if lst.kind != "calendar":
-                continue
-            for s, x in lst.entries():
-                for t in italics(x.get("n") or ""):
-                    k = re.sub(r"^(the|a|an) ", "", store.fold(re.split(r"[:?!]\s", t)[0]))
-                    if k in mine:
-                        return x
-        return None
+        if self._calendar_citing is None:
+            first, n = {}, 0
+            for lst in self.series.lists.values():
+                if lst.kind != "calendar":
+                    continue
+                for s, x in lst.entries():
+                    for t in italics(x.get("n") or ""):
+                        k = re.sub(r"^(the|a|an) ", "", store.fold(re.split(r"[:?!]\s", t)[0]))
+                        first.setdefault(k, (n, x))
+                    n += 1
+            self._calendar_citing = first
+        hits = [self._calendar_citing[k] for k in mine if k in self._calendar_citing]
+        return min(hits, key=lambda h: h[0])[1] if hits else None
 
     def find_person(self, token, key, codes, tags=None):
         def expand(c):                   # 'III.C–D': III.C and III.D
@@ -1807,6 +1813,7 @@ def _run(series, which=None, state=None):
                 page = governors.inject(page, series)
                 page = legislatures.inject(page, series)
                 page = oilworld.inject(page, series)
+                page = religion.inject(page, series)
                 page = statefin.inject(page, series)
                 page = budgets.inject(page, series)
                 page = bills.inject(page, series)
