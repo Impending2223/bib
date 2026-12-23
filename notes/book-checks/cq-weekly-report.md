@@ -2,6 +2,23 @@
 
 Card `w.cq-weekly-report`. The owner's Drive scans (no text layer): XVIII no. 3, Jan. 15, 1960 (`16Rm3Xb39nLRw25byLKXQghtJfqdop3pU`), printed page = PDF page plus 66 (p. 91 is PDF 25); no. 5, Jan. 29, 1960 (`12xoSm2RQtsrig7jE0zSFV5GCgV4WzrOW`), printed page = PDF page plus 134 (p. 140 is PDF 6). Run jan-1960-names (Sonnet reader), Dec. 22, 2026.
 
+## The copies, Jan. 1960 to Oct. 1963
+
+Listed on the Drive, Dec. 23, 2026 (folder "Congressional Quarterly", `1ivc4W2CL2WZCX7zk5PPnEgBV5Dsv_y1r`; the ids: `notes/drive-inventory.tsv` and the inventories of Nov. 25 and Dec. 1). 1960: every issue but three, Aug. 12, 19 and 26, with supplements of Apr. 1, May 6, June 24 and Aug. 5. 1961: all 52. 1962: four supplements only (May 4, Oct. 5 in two files, Oct. 26). 1963: nothing before Nov. 1. Missing: Aug. 12, 19 and 26, 1960; every regular issue of 1962; January to October 1963.
+
+## The OCR texts
+
+Made by `tools/survey/cq_ocr.py` (tesseract, 150 dpi: the scans are about 1,485 pixels wide and call themselves 96) and saved beside each PDF as `<copy's name>.ocr.txt`. Each page under a line "==== PDF p. N | printed p. M ====". Use the text to read and find; check dates, figures, names and quotations on the image.
+
+issue | Drive id of the text
+--- | ---
+1960-01-01 | `1q5JduvjGVldvBvk849InM3mWqVjfSA8E`
+1960-01-08 | `1oXzh4ZtttEd25YhP0KSqlQ0tF_HUsH3E`
+1960-01-15 | `1bKWwjmScJdzcHhUZL5fnfUQ3thzQzh_G`
+1960-01-22 | `1KDVaOVKq0nR37NMvhaD8hrtMOVxRcqnx`
+1960-01-29 | `1phpIyneHvNUWYzo9nRNzFImxFTy7jwyj`
+1960-02-05 | `1RKjQRXYwxRs90sXDpDgpkD-aRN4JugNX`
+
 ## Read
 
 Jan. 15, p. 91; Jan. 29, p. 140. Left: every other page of both issues (contents and thumbnails seen only to find the pages; no unit taken from them). The Morton statement that begins at the foot of p. 140 runs onto p. 141 and is left with it.
