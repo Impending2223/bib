@@ -21,7 +21,6 @@ The owner's words are in rules/owner-words/2026-12.md (Dec. 23, 2026); what a re
     note: 'What the source says of the whole table, or errs in.'
 
 A President's requests ("Presidential Boxscore"), congress/boxscores/<date>-requests.yaml, tag boxscore:<date>-requests:
-the totals by subject, counted from CQ's list of the requests (its "final outcome" column), not the list itself:
 
     congress: 86
     date: '1960-09-01'
@@ -29,9 +28,19 @@ the totals by subject, counted from CQ's list of the requests (its "final outcom
     issue: '1960-09-09'
     page: 1549–54
     president: Eisenhower
-    subjects:                              # in CQ's order: the subject, requests, approved
-      - [Agriculture, 20, 2]
-    total: [183, 56]                       # as CQ gives it; the check holds the subjects to it
+    total: [183, 56]                       # requests and approved, as CQ gives them; the check holds the rows to it
+    messages:                              # CQ's key of the sources, by its letter
+      D: {name: Farm message, date: '1960-02-09', entry: cal.1960-02-09.farm}
+    subjects:                              # in CQ's order
+      - name: Agriculture
+        requests:                          # in CQ's order, numbered as it numbers them; `again` its asterisk
+          - {ask: 'Extend the Conservation Reserve three years', again: true, from: B, acts: 'xx.x.'}
+          - {ask: 'Extend the Sugar Act past Dec. 31, 1960', again: true, from: I, acts: 'yyyyy', pl: 86-592}
+      - name: Education and welfare
+        requests:
+          - {under: Education, ask: '...', from: I, acts: 'xxxx.'}      # `under`, CQ's subhead, on its first request
+    # acts: House committee, House floor, Senate committee, Senate floor, outcome: y favorable, x unfavorable,
+    # h hearings, # inaction would be favorable, . blank.  from: a letter, or a treaty's date sent ('1959-01-20').
 
 STYLE (the owner, Dec. 23, 2026, on the mock-up of July 1, 1960; the look is a bill's course, bills.py):
  1. A row a bill, its numbers under its name; House and Senate, two steps each, and Status, ruled off from one another.
@@ -40,8 +49,9 @@ STYLE (the owner, Dec. 23, 2026, on the mock-up of July 1, 1960; the look is a b
  3. The dates' year is given only where it is not the box score's own; the source line says so.
  4. Shown open, never folded ("Don't fold them shut."). The party totals stand in the entry's line, not in the table.
  5. On a narrow screen the table scrolls within itself, the bills' names staying in place.
- 6. The President's requests: a row a subject, requests, approved and the percentage (reckoned here, to a tenth), the
-    total last (the owner, Dec. 23, 2026: "Totals by subject, as you recommend.").
+ 6. The President's requests (the owner, Dec. 23, 2026: "I do want to see all 183 line item requests."): first the
+    totals, a row a subject (requests, approved, the percentage to a tenth), counted from the list, each subject a link
+    to its place in it; then the list, open, a row a request under its subject, the message that asked it beneath.
 """
 import os
 import re
@@ -61,7 +71,16 @@ STYLE_BLOCK = """<style id="bxstyle">
 .bl table.bxr{width:auto}
 .bl .bxr th+th,.bl .bxr td+td{text-align:right;padding-left:1.1rem}
 .bl .bxr tr.bxsum td{font-weight:600}
-@media (max-width:600px){.bl .bxt td.bxb,.bl .bxt th:first-child{position:sticky;left:0;background:var(--bg);width:7.2rem;min-width:7.2rem;max-width:7.2rem}}
+.bl .bxr+p,.bl .blw+.bln{margin-top:1.1rem}
+.bl .bxp td.bxa,.bl .bxp th+th,.bl .bxp tr+tr th{text-align:center;padding-left:.3rem;padding-right:.3rem}
+.bl .bxp td.bxa{font-weight:600;width:2.4rem}
+.bl .bxp td.bxax,.bl .bxp td.bxah{color:var(--muted);font-weight:400}
+.bl .bxp td.bxl{white-space:nowrap;padding-left:.4rem}
+.bl .bxp tbody tr.bxsub th{text-align:left;font-size:.84rem;font-weight:700;color:var(--ink);padding:1rem 0 .3rem}
+.bl .bxp tbody tr.bxund th{text-align:left;font-weight:600;color:var(--muted);padding:.5rem 0 .2rem}
+.bl .bxi{color:var(--muted)}
+@media (max-width:600px){.bl .bxt td.bxb,.bl .bxt th:first-child{position:sticky;left:0;background:var(--bg);width:7.2rem;min-width:7.2rem;max-width:7.2rem}
+.bl .bxp td.bxa{width:1.5rem}.bl .bxp td.bxq{min-width:7.6rem}.bl .bxp td.bxa,.bl .bxp th+th,.bl .bxp tr+tr th{padding-left:.15rem;padding-right:.15rem}}
 </style>"""
 _C = {}
 
@@ -119,16 +138,57 @@ def _chamber(steps, year):
     return f'<td class="bxs">{_step(a, year)}</td><td>{_step(b, year)}</td>'
 
 
-def _requests(D):
-    """The President's requests by subject (STYLE 6)."""
+ACTS = {"y": ("✓", "favorable action"), "x": ("✗", "unfavorable action"), "h": ("H", "hearings held or under way"),
+        "#": ("#", "inaction would be favorable"), ".": ("", "")}
+
+
+def counts(D):
+    """[(subject, requests, approved)] of a President's requests, counted from the list."""
+    return [(s["name"], len(s["requests"]), sum(r["acts"][4:5] == "y" for r in s["requests"])) for s in D["subjects"]]
+
+
+def _source(D, f):
+    """The message a request came in, dated and linked; a treaty's date sent."""
+    if not f:
+        return ""
+    m = (D.get("messages") or {}).get(str(f))
+    if not m:
+        return f"Sent {fmt_date(str(f))}"
+    d = bills.date(str(m["date"]))
+    d = (d[:-6] if str(m["date"])[:4] == str(D["date"])[:4] else d).replace(" ", "&nbsp;")
+    return f'{esc(m["name"])}, ' + (f'<a href="#{esc(m["entry"])}">{d}</a>' if m.get("entry") else d)
+
+
+def _requests(key, D):
+    """The President's requests: the totals by subject, then each request (STYLE 6)."""
     from .smart import smarten
 
-    def row(name, n, ok, cls=""):
-        return f'<tr{cls}><td>{esc(smarten(name))}</td><td>{n}</td><td>{ok}</td><td>{100 * ok / n:.1f}</td></tr>'
-    rows = "".join(row(*s) for s in D["subjects"]) + row("All", *D["total"], ' class="bxsum"')
+    def total(name, n, ok, cls=""):
+        return f'<tr{cls}><td>{name}</td><td>{n}</td><td>{ok}</td><td>{100 * ok / n:.1f}</td></tr>'
+    cs = counts(D)
+    tops = "".join(total(f'<a href="#bx{key}-{k + 1}">{esc(smarten(c[0]))}</a>', *c[1:]) for k, c in enumerate(cs))
+    tops += total("All", sum(c[1] for c in cs), sum(c[2] for c in cs), ' class="bxsum"')
+    rows = []
+    for k, s in enumerate(D["subjects"]):
+        rows.append(f'<tr class="bxsub" id="bx{key}-{k + 1}"><th colspan="7"><span>{esc(smarten(s["name"]))}</span></th></tr>')
+        for i, r in enumerate(s["requests"]):
+            if r.get("under"):
+                rows.append(f'<tr class="bxund"><th colspan="7"><span>{esc(smarten(r["under"]))}</span></th></tr>')
+            src = _source(D, r.get("from"))
+            acts = "".join(f'<td class="bxa bxa{a if a in "yxh" else ""}"' + (f' title="{ACTS[a][1]}"' if a != "." else "")
+                           + f'>{ACTS[a][0]}</td>' for a in r["acts"])
+            rows.append(f'<tr><td class="bxq"><span class="bxi">{i + 1}.</span> {esc(smarten(r["ask"]))}{"*" if r.get("again") else ""}'
+                        + (f'<span class="bxn">{src}</span>' if src else "") + f'</td>{acts}'
+                        f'<td class="bxl">{_tie(r["pl"]) if r.get("pl") else ""}</td></tr>')
     note = f'<p class="bln">{esc(smarten(D["note"].rstrip()))}</p>' if D.get("note") else ""
     return ('<div class="bl"><div class="blw"><table class="bxr"><thead><tr><th>Subject</th><th>Requests</th><th>Approved</th>'
-            f'<th>Percent</th></tr></thead><tbody>{rows}</tbody></table></div>{note}<p class="blsrc"><i>CQ Weekly Report</i>, '
+            f'<th>Percent</th></tr></thead><tbody>{tops}</tbody></table></div>'
+            '<p class="bln">✓ favorable action; ✗ unfavorable; H hearings held or under way; # inaction would be favorable; '
+            '* asked before and denied.</p>'
+            '<div class="blw"><table class="bxp"><thead><tr><th rowspan="2">Request</th><th colspan="2">House</th>'
+            '<th colspan="2">Senate</th><th rowspan="2">Out­come</th><th rowspan="2">Pub. L.</th></tr>'
+            '<tr><th>Com.</th><th>Floor</th><th>Com.</th><th>Floor</th></tr></thead>'
+            f'<tbody>{"".join(rows)}</tbody></table></div>{note}<p class="blsrc"><i>CQ Weekly Report</i>, '
             f'{fmt_date(str(D["issue"]))}, {esc(str(D["page"]))}.</p></div>')
 
 
@@ -138,7 +198,7 @@ def block(key):
     if not D:
         return ""
     if key.endswith(REQ):
-        return _requests(D)
+        return _requests(key, D)
     year, rows = key[:4], []
     for r in D["rows"]:
         nums = f' <span class="bxn">{", ".join(_tie(b) for b in r["bills"])}</span>' if r.get("bills") else ""
@@ -187,13 +247,26 @@ def problems(series=None):
             out.append((where, "no " + ", ".join(missing)))
             continue
         if req:
-            bad = [s for s in [["All", *D["total"]], *D["subjects"]]
-                   if not (len(s) == 3 and all(isinstance(x, int) for x in s[1:]) and 0 <= s[2] <= s[1] and s[1])]
-            out += [(where, f"{s[0]}: a subject, its requests and those approved wanted") for s in bad]
-            if not bad:
-                got = [sum(s[k] for s in D["subjects"]) for k in (1, 2)]
-                if got != list(D["total"]):
-                    out.append((where, f"the subjects come to {got[0]} and {got[1]}, the total is {D['total'][0]} and {D['total'][1]}"))
+            for u in D["subjects"]:
+                for k, r in enumerate(u.get("requests") or [], 1):
+                    who = f"{u.get('name')} {k}"
+                    if not r.get("ask"):
+                        out.append((where, f"{who}: no request"))
+                    if not re.fullmatch(r"[yxh#.]{5}", str(r.get("acts"))):
+                        out.append((where, f"{who}: acts is five marks, y x h # or ."))
+                    f = str(r.get("from") or "")
+                    if f not in (D.get("messages") or {}) and not re.fullmatch(KEY, f):
+                        out.append((where, f"{who}: from is a letter of `messages`, or a treaty's date"))
+            for k, m in (D.get("messages") or {}).items():
+                if not m.get("name") or not re.fullmatch(KEY, str(m.get("date"))):
+                    out.append((where, f"message {k}: its name and date wanted"))
+                if ids is not None and m.get("entry") and m["entry"] not in ids:
+                    out.append((where, f"message {k}: no calendar entry {m['entry']}"))
+            cs = counts(dict(D, subjects=[dict(u, requests=[dict(r, acts=str(r.get("acts"))) for r in u.get("requests") or []])
+                                          for u in D["subjects"]]))
+            got = [sum(c[k] for c in cs) for k in (1, 2)]
+            if got != list(D["total"]):
+                out.append((where, f"the rows come to {got[0]} and {got[1]}, the total is {D['total'][0]} and {D['total'][1]}"))
             continue
         for ch in ("Senate", "House"):
             v = D["parties"].get(ch)

@@ -49,16 +49,29 @@ def test_the_table_is_drawn_open(monkeypatch):
 
 
 R = {"congress": 86, "date": "1960-09-01", "card": "w.cq-weekly-report", "issue": "1960-09-09", "page": "1549–54",
-     "president": "Eisenhower", "subjects": [["Agriculture", 20, 2], ["Labor", 7, 1]], "total": [27, 3]}
+     "president": "Eisenhower", "total": [3, 1], "messages": {"D": {"name": "Farm message", "date": "1960-02-09", "entry": "cal.a"}},
+     "subjects": [{"name": "Agriculture", "requests": [{"ask": "End wheat allotments", "from": "D", "acts": "xxxx."},
+                                                       {"ask": "Extend the Sugar Act", "again": True, "from": "D", "acts": "yyyyy", "pl": "86-592"}]},
+                  {"name": "Foreign policy", "requests": [{"under": "Treaties", "ask": "A treaty", "from": "1959-01-20", "acts": "..h.."}]}]}
 
 
-def test_a_presidents_requests_by_subject(monkeypatch):
+def test_a_presidents_requests_line_by_line(monkeypatch):
     k = "1960-09-01-requests"
     monkeypatch.setattr(boxscores, "load", lambda: {k: R})
     assert boxscores.problems(S([{"id": "cal.a", "tags": ["boxscore:" + k]}])) == []
     h = boxscores.block(k)
-    assert "<td>Agriculture</td><td>20</td><td>2</td><td>10.0</td>" in h
-    assert '<tr class="bxsum"><td>All</td><td>27</td><td>3</td><td>11.1</td>' in h
+    assert "<details" not in h and h.count('class="bxq"') == 3
+    assert "Agriculture</a></td><td>2</td><td>1</td><td>50.0</td>" in h          # counted from the list
+    assert '<tr class="bxsum"><td>All</td><td>3</td><td>1</td><td>33.3</td>' in h
+    assert 'Farm message, <a href="#cal.a">Feb.&nbsp;9</a>' in h and "Sent Jan. 20, 1959" in h
+    assert "Extend the Sugar Act*" in h and "Treaties" in h
     assert boxscores.title(k) == "Eisenhower’s requests of 1960: CQ’s box score"
-    monkeypatch.setattr(boxscores, "load", lambda: {k: dict(R, total=[28, 3])})
-    assert ["come to 27 and 3" in m for _, m in boxscores.problems()] == [True]
+
+
+def test_a_presidents_requests_faults(monkeypatch):
+    k, bad = "1960-09-01-requests", copy.deepcopy(R)
+    bad["subjects"][0]["requests"][0].update(acts="xx", **{"from": "Q"})
+    bad["subjects"][1]["requests"] *= 2
+    monkeypatch.setattr(boxscores, "load", lambda: {k: bad})
+    got = " | ".join(m for _, m in boxscores.problems())
+    assert "five marks" in got and "a letter of" in got and "come to 4 and 1" in got
