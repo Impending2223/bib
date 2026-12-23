@@ -18,10 +18,40 @@ issue | Drive id of the text
 1960-01-22 | `1KDVaOVKq0nR37NMvhaD8hrtMOVxRcqnx`
 1960-01-29 | `1phpIyneHvNUWYzo9nRNzFImxFTy7jwyj`
 1960-02-05 | `1RKjQRXYwxRs90sXDpDgpkD-aRN4JugNX`
+1960-02-12 | `1fW8540_w4WlHEYEMADUJqR9Teyh1jwTm`
+1960-02-19 | `1WbDfxMQ1BKA7QFUYyV4CHPBJ6KZRdbv5`
+1960-02-26 | `1D4p91kLLWRSaDSrX59p8BWPpLZizOspC`
+1960-03-04 | `1I6p2RfofWKk-bDIsYHPpALekaMXp6OGY`
+1960-03-11 | `1tTQBjgjXlgxYV4XeNaAJ5xGEgFA2ntUd`
+1960-03-18 | `1MxFRZGL7S4gNsudegpkA8_2m_8gTu8uy`
+1960-03-25 | `1-bjQNYxBLTW2D6Wy319UVQm-shN4iist`
+1960-04-01 | `1ARAtd4BznNagS5C9igfXydoTIheDx3Z4`
+1960-04-01 (supplement) | `161HgfhfqPOqJ1xaqgny8o28bmVweybi2`
+1960-04-08 | `1-tnot7LFKhh-MyMQ4wHMn-STsy9aU7WB`
+1960-04-15 | `1h8TlZIL9dafZNI2rcx2RECQYHGG_11d9`
+1960-04-22 | `1tqLuYRGOtsRYtk3YC_RXPiIDq3eb-Gbb`
+1960-04-29 | `1p7XgjfTYEapB3vME2nlaIUuYsAI_Fjox`
+1960-05-06 | `1Jpx9G_Id3eYNTYB64r1Pw4KfFNzwMWP-`
+1960-05-06 (supplement) | `1Uo_gMaEQD6mjeCD1dZ8Cuj80uN6G80Eu`
+1960-05-13 | `1-8Me6-hMfYyn1yQtgOkDsgghmwwNJhX8`
+1960-05-20 | `1g2VBrPlocAxxjV53ZaR-lRmRiVYpCePt`
+1960-05-27 | `1u0Z_1Xz2GmK-7z-jQD8HtoKKtPL3rlGb`
+1960-06-03 | `1D6jF5NPkHReEtb6bBRzMHW63f6WCF1bt`
+1960-06-10 | `1TRclmnYgt8QXqTpo6CuF093OR70a_yTf`
+1960-06-17 | `1aV1wkI_91Kw5uspEzwXZzb6l2LBODabO`
+1960-06-24 | `18PXx2D5xjiPubQeE4AvQn2iv20xuXKul`
+1960-06-24-2 | `1ZC9e9XW0Wv8LS91WhL48K1wWRteaikFT`
+1960-07-01 | `1rbAToeVRjGSETYMAqe0fcPQok7N7nTsF`
+1960-07-08 | `1xUVzP-u3LtKEoEhobNS8OjGabVaWHJj7`
+1960-07-15 | `1QpepHGbJp3zMP71N2YMy965rlIHewMYj`
+1960-07-22 | `16ky5wb30przPezs-rZe8c5DhB_umnWEy`
+1960-07-29 | `1KnjSuFi9TRFU3UnDjC1F3S_QM847qehZ`
 
 ## Read
 
-Jan. 15, p. 91; Jan. 29, p. 140. Left: every other page of both issues (contents and thumbnails seen only to find the pages; no unit taken from them). The Morton statement that begins at the foot of p. 140 runs onto p. 141 and is left with it.
+Whole, by a Sonnet and three Haiku readers, their findings in `cq-weekly-report-<date>.md`: Jan. 1, 1960.
+
+Before that, by the run jan-1960-names: Jan. 15, p. 91; Jan. 29, p. 140. Left: every other page of both issues (contents and thumbnails seen only to find the pages; no unit taken from them). The Morton statement that begins at the foot of p. 140 runs onto p. 141 and is left with it.
 
 ## Cites checked (C29)
 
