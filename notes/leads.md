@@ -2884,3 +2884,14 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - XIV, doc. 153 n.: the Four-Power Working Group report of Sept. 13, the foreign ministers' communiqué of Sept. 16 (WFMMC-15), the BER-3 decisions of Sept. 18.
 - XXIV, doc. 184 n.2 and doc. 185: Harriman with King Savang (Vientiane 486) and with Phoumi; XXII, doc. 61: Chen Cheng's return and the GRC record; XVI, doc. 98 n.1: telegram 323.
 - FRUS documents named and not in the run: XX, doc. 112; XXI, doc. 384 (dates for `cal.1961-09-16.africa`); XVI, doc. 96.
+
+## FRUS Sept. 19-21, 1961 (frus-1961-09-7, Sonnet and Haiku readers, merged Dec. 23, 2026)
+
+### National
+- SNIE 22-61 (May 11) and NIE 11-4-61, Annex A (Aug. 24): told from a title and a note, the texts not read; `cal.1961-05-11.france`, `cal.1961-08-24.defense-soviet-forces`.
+- The letters and memoranda of VII-IX supp., doc. 392 (Freeman, Bowles, Rusk, Patton, Waters, Andrews), not found: RG 286 or the Agriculture Secretary's files; `cal.1961-05-05.foreign-aid` and after. Who "Mr. Bell" is (`cal.1961-09-20.foreign-aid-4`); whether "Mr. Waters" is Herbert J. Waters of the aid agency (from memory, not checked; the row `waters`).
+- VIII, doc. 44 and Jackson, *Dulles*, vol. 5, 135: joined as one White House meeting; `cal.1961-09.defense-2`.
+
+### Foreign
+- *Public Papers of the Presidents: John F. Kennedy, 1961*, 611-13, the Prado communiqué, not read; `cal.1961-09-21.latin-america-peru`.
+- Ali Mohammed, Deputy Prime Minister of Afghanistan, stands untagged in `cal.1960-08-22.china-leadership-9` (row `ali-mohammed-2`).
