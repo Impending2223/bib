@@ -60,9 +60,26 @@ def body_numbers(pages, first, last, step=6):
     return got
 
 
+def dated(x, below=""):
+    """An AAPD table row's (number, day, month, rest), or None: "102  07.04. Heading", the point after the month missing
+    or a comma, a sitting of days ("28./29.01.", "30.9./1.10."), or its month on the line below ("22./23.", "02.")."""
+    m = re.match(r"^\s*(\d{1,3})\s+(\d[\d./]*(?: \d\d(?=\.))?[.,]*)\s+([^\W\d].*)$", x)
+    if not m:
+        return None
+    ns = [int(n) for n in re.findall(r"\d+", m[2])]
+    if "/" in m[2] and len(ns) == 2:
+        b = re.match(r"^\s*(\d\d)\.\s*$", below)
+        ns = [ns[0], int(b[1])] if b else []
+    elif len(ns) == 3:
+        ns = [ns[0], ns[2]]
+    if len(ns) not in (2, 4) or not (1 <= ns[0] <= 31 and 1 <= ns[1] <= 12):
+        return None
+    return m[1], "%02d" % ns[0], "%02d" % ns[1], m[3]
+
+
 def aapd(pages, year):
     toc_pages = [i for i, p in enumerate(pages, 1)
-                 if i < 200 and re.search(r"^\s*(?:\S+\s+)?\d{1,3}\s+\d\d\.\d\d\.\s", p, re.M)
+                 if i < 200 and re.search(r"^\s*(?:\S+\s+)?\d{1,3}\s+\d\d\.\d\d[.,]?\s", p, re.M)
                  and re.search(r"S\.\s*\d", p)]
     lines = []
     for i in toc_pages:
@@ -70,12 +87,12 @@ def aapd(pages, year):
                   if x.strip() and not re.match(r"^\s*(Dokumentenverzeichnis\b.*|[IVXLC]+|\d{1,3}|Januar|Februar|M[aä]rz|"
                                                 r"April|Mai|Juni|Juli|August|September|Oktober|November|Dezember)\s*$", x)]
     rows, cur = [], None
-    for x in lines:
-        m = re.match(r"^\s*(\d{1,3})\s+(\d\d)\.(\d\d)\.\s+(.*)$", x)
-        if m and int(m[1]) <= (int(rows[-1]["number"]) if rows else 0) + 8:
-            cur = {"number": m[1], "date": "%s-%s-%s" % (year, m[3], m[2]), "head": [], "abs": [], "printed": "", "ind": None}
+    for k, x in enumerate(lines):
+        m = dated(x, lines[k + 1] if k + 1 < len(lines) else "")
+        if m and int(m[0]) <= (int(rows[-1]["number"]) if rows else 0) + 8:
+            cur = {"number": m[0], "date": "%s-%s-%s" % (year, m[2], m[1]), "head": [], "abs": [], "printed": "", "ind": None}
             rows.append(cur)
-            x = m[4]
+            x = m[3]
             cur["ind"] = None
         if cur is None:
             continue
