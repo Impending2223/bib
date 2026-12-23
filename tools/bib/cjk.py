@@ -720,7 +720,9 @@ def plan(series, e):
     who = [None] * len(toks)                     # each token's person (his name entry's key)
     tags = {str(x)[5:] for x in e.get("tags") or [] if str(x).startswith("name:")}
     if toks:
-        words = series.__dict__.setdefault("_cjk_words", {w for u in known for w in u.split("-")})
+        words = series.__dict__.get("_cjk_words")
+        if words is None:                        # once a series
+            words = series._cjk_words = {w for u in known for w in u.split("-")}
         if pairs or any(w in words for t in toks for w in store.fold(t).split()):
             for k, hit in enumerate(_linker(series).names_resolved(toks, tags)):
                 who[k] = _key(hit[1]) if hit and hit[1] else None
