@@ -6,8 +6,8 @@ Off the queue: `work/shelf.md`, items shelved on the owner's word. Copies for th
 
 ## Running
 
-- **First readers of Dec. 22**: still reading, names-checks-1, huntsville, hammarskjold-2 and -3; merging, jackson-dulles, frus-1961-03-2; to merge, jan-1960-names, laos-repeats. Last worked: 2026-12-22.
-- **The second reading session** (the owner, Dec. 22), branch `claude/readings-2-from-2026-12-22`: FRUS April to August 1961, *Cankao xiaoxi* beside it; After the chronologies; Batch 18; *Hongqi*; the Center documents; Chertok. It does not edit this file; it reports here, and this session merges its branch in. Last worked: 2026-12-22.
+- **First readers of Dec. 22**: reading, names-checks-1, huntsville; merging, frus-1961-03-2, laos-repeats, hammarskjold-3; to merge, jan-1960-names, hammarskjold-2. Last worked: 2026-12-22.
+- **The second reading session** (the owner, Dec. 22), branch `claude/readings-2-from-2026-12-22`: FRUS April to August 1961, *Cankao xiaoxi* beside it; After the chronologies; Batch 18; *CQ Weekly*; the Center documents; Chertok. It does not edit this file; it reports here, and this session merges its branch in. Last worked: 2026-12-22.
 
 Reading is by two readers, one Sonnet and one Haiku, set up and merged with `./bib readers` (S11; `notes/guide/changing.md`); an item of `work/proposals/reading-queue-recovered.md` or the Drive plan is queued once the owner approves it.
 
@@ -34,7 +34,7 @@ Reading is by two readers, one Sonnet and one Haiku, set up and merged with `./b
 - **Reading passes of the owner's requests**: the requests that waited on the audit trial, now run (the owner, Dec. 19). Detail: Dec. 8 hand-off, items 12, 16, 21, 37. From: the owner, 2026-12-08. Last worked: 2026-12-08. Status: not started.
 - **Re-read passed-over rows**: the rows readers passed over before the rules tightened. Detail: Nov. hand-off, foreign skeletons, item 8. From: the owner, 2026-11-15. Last worked: 2026-11-15. Kept: 2026-12-16. Status: not started.
 - **Batch 18 (Nixon, 1968)**: Nixon, California, Agnew, *Freedom of Communications*, to Jan. 20, 1969; brief `archive/briefs/batch18-nixon-1968.md`; works mostly in Drive batch U2. From: the owner. Last worked: 2026-11-24. Kept: 2026-12-16. Status: the second session's.
-- ***Hongqi* from Jan. 1960**: the Central Committee's journal read whole, issue by issue (twice a month), each item dated and entered; the source itself, *Peking Review* its translation (bannedthought.net; A6 points here). From: the owner, 2026-12-19. Last worked: 2026-12-19. Status: the second session's.
+- ***CQ Weekly*, from the first issue on hand**: read whole, in sequence; the owner's Drive, folder "Congressional Quarterly" (Jan. 1960 on; OCR first); read so far: `notes/book-checks/cq-weekly-report.md`. *Hongqi* deferred to batch A6. From: the owner, 2026-12-22. Last worked: 2026-12-22. Status: the second session's.
 - **Center documents from May 1961**: month by month, with Liu vol. 10 and CUHK. From: the owner, December. Last worked: 2026-12-09. Status: the second session's.
 - **Foreign indicators and the 1969 foundations**: `notes/proposals/foreign-indicators.md`; the foundations to Jan. 19, 1970 (Nov. hand-off, foreign skeletons, items 16-17). From: the owner. Last worked: 2026-12-03. Kept: 2026-12-16. Status: not started.
 - **Chinese industry tables**: after the foreign indicators, by the owner's word (Dec. 19); waits for the reading to cover the span. Detail: Dec. 8 hand-off, item 49. From: the owner, 2026-12-03. Last worked: 2026-12-03. Kept: 2026-12-16. Status: waiting.
