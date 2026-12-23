@@ -3496,3 +3496,15 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - Whether Sandys's talk with Kyprianou (XXXIII, doc. 452) is that of Feb. 3: `cal.1964-02-05.cyprus-3`.
 - Whether Kohler's approach to Gromyko "in November" (XXXIV, doc. 63) is the talk of Dec. 3: `cal.1963-11.space`.
 - IX, doc. 200, prints "Buddy" for the man on the telephone; taken as McGeorge Bundy, whom the editors list and no Buddy: `cal.1964-02-04.trade`.
+
+## FRUS Oct. 26-27, 1961 (frus-1961-10-9, Sonnet and Haiku readers, merged Dec. 23, 2026)
+
+### Sources not reached
+- The telegrams, memoranda and letters the footnotes name, unread: behind "To check:" in their entries and in the witness registry.
+- Kennan to Kohler, July 31, 1961, and its June paper, which FRUS's editors did not find (XVI, doc. 106 n.4): `cal.1961-07-31.yugoslavia`.
+- Young's memorandum to Sarit, July 28 (XXIII, doc. 414): `cal.1961-07-28.thailand`.
+- Parts II-VII of the Policy Planning aid report (IX, doc. 124 n.0; RG 286): `cal.1961-10-26.foreign-aid`.
+- Memoranda of Kohler's briefing of Grewe, Alphand and Hood, and Lemnitzer's notes (XIV, doc. 197 n.2): `cal.1961-10-27.berlin-and-vienna-6`.
+### To settle
+- "Mr. Foster" at State with Burdett (XII, doc. 260), and "Kerr", "Costanza", "Gatewood" and "Marcy, GTI" at the Iran Task Force (XVII, doc. 133): `cal.1961-10-26.latin-america-british-guiana-3`, `cal.1961-10-26.iran`.
+- The date of the Rusk-Kreisky exchange on association with the Common Market (XIII, doc. 20): `cal.1961-10-17.finland-2`.
