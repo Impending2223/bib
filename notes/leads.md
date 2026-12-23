@@ -3496,3 +3496,27 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - Whether Sandys's talk with Kyprianou (XXXIII, doc. 452) is that of Feb. 3: `cal.1964-02-05.cyprus-3`.
 - Whether Kohler's approach to Gromyko "in November" (XXXIV, doc. 63) is the talk of Dec. 3: `cal.1963-11.space`.
 - IX, doc. 200, prints "Buddy" for the man on the telephone; taken as McGeorge Bundy, whom the editors list and no Buddy: `cal.1964-02-04.trade`.
+
+## FRUS Feb. 7-8, 1964 (frus-1964-02-2, Sonnet and Haiku readers, merged Dec. 23, 2026)
+
+### Sources not reached
+- The telegrams, memoranda, recordings and letters the footnotes name, all unread: registered as witnesses and behind "To check:" in their entries.
+- Congressional Record, Feb. 7, 1964 (Senate): Mansfield on Guantánamo and Kuchel's support: `cal.1964-02-07.cuba-6`.
+- *Department of State Bulletin*, Mar. 23, 1964, 446-448: Khrushchev's letter on Cyprus and Johnson's reply, whose day no source read gives: `cal.1964-02-07.cyprus-5`.
+- Documents 228, 241 and 287 of the volumes, cross-referenced by XXXII, docs. 232, 238 and XXXIII, doc. 288, not in the copy read.
+- The French announcement of Feb. 7 of the truck deal with Cuba and its terms: `cal.1964-02-07.cuba-11`.
+
+### To settle
+- Britain's request on Aden in "recent US-UK talks" (XXI, doc. 52), not dated: `cal.1964-02-07.middle-east`.
+- Whether Ball's talk with Kyprianou of XVI, doc. 8, was on Feb. 8 or 9: `cal.1964-02-08.cyprus-6`, `cal.1964-02-09.cyprus`.
+- XXXIII, doc. 456, dates Sandys's talk with Kyprianou Feb. 5; the entry's other Check is open: `cal.1964-02-05.cyprus-3`.
+- Mau, Diem's old Foreign Minister "back in the same job" (I, doc. 37 and n.3): `cal.1964-02-07.vietnam-saigon`.
+
+### Names not settled
+- Oanh at Finance (I, doc. 37): `cal.1964-02-07.vietnam-saigon`.
+- "Howard", "Jackson", "Thomas" and John Kelly at the Sulky meeting (XI, doc. 6 n.3): `cal.1964-02-07.testing`.
+- Iraq's Prime Minister, not named (XXXIV, doc. 177): `cal.1964-02-07.iraq`.
+
+### Other
+- Mengzi (I, doc. 37) has no gazetteer key: `cal.1964-02-07.vietnam`.
+- Lowenfeld to Ball on Iraq petroleum, Oct. 24, no year given (XXXIV, doc. 177 n.4).
