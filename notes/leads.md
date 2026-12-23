@@ -2917,3 +2917,6 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - Church's letter of Jan. 8 to Herter on a test ban: not read (FRUS 1958-60, III, or the Church papers); `cal.1960-01-08.testing-2`.
 - Hennings's memorandum to Senate Rules on law professors' views: not read (the committee's hearings); `cal.1960-02-19.voting-rights-7`.
 - Blatnik's table of water-pollution grants (*Congressional Record*, Feb. 1960): not read.
+## CQ Weekly Report, Feb. 26, 1960 (Sonnet reader, merged Dec. 23, 2026)
+- Reports and studies the pages name, not read: H. Rept. 1280, 1281 and 1282; S. Rept. 1084 and 1095; Exec. Rept. 1 and 2 (86th Cong.); the New York City Bar committee's report on conflicts of interest (`cal.1960-02-22.transition-and-staff`); the University of Oregon study for Senate Foreign Relations (`cal.1960-02-11.latin-america-2`).
+- CQ, 316, has the Thai visit begin June 20, the tree June 28: settle against the Public Papers; `cal.1960-02-17.thailand-3`.
