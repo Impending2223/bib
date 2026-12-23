@@ -4024,3 +4024,10 @@ Undated in the book, for another source:
 - Buron, *Carnets politiques de la guerre d'Algérie* (1965), 191-235, and Malek, *L'Algérie à Évian* (1995), 211-30, on Les Rousses (DDF 1962, I, no. 65, 200 n.1): neither in the series; `cal.1962-02-12.africa-algeria-morocco`.
 - DDF 1961, I, no. 286, and II, no. 54, on the Évian conference and the Lugrin talks (cited by DDF 1962, I, no. 65, 200 n.1), not read: `cal.1961-05-20.africa-algeria-morocco`, `cal.1961-07-20.africa-algeria-morocco`.
 - Which Vance held Central African affairs at State in March 1962: the volume says Cyrus; FRUS 1961-63, XX, doc. 148 has Sheldon B. (persons list): `cal.1962-03-01.congo`.
+
+## CQ Weekly Report, supplement of Aug. 12, 1960 (cq-1960-08-05, a Sonnet reader, merged Dec. 23, 2026)
+
+### Sources not yet read
+
+- The days of the Senate's votes tabling the Commission on Equal Job Opportunity (48-38) and the desegregation aid (61-30) (cal.1960-07-29.republican-party-8): Voteview, 86th Congress, 1960.
+- Lodge's St. Patrick's dinner speech of Mar. 17 (cal.1960-03-17.elections-1960-religion) and his June remarks on the United Nations (cal.1960-06.united-nations): the *New York Times* for the days.

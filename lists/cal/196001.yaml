@@ -23580,6 +23580,34 @@ entries:
     c: Khrushchev is invited to Guinea.
     n: '[[w.ddf-1960]], I, no. 121, 302 n.1. Made public: [[w.ddf-1960]] (1995). See [[cal.1960-03-19.africa-6]]. Names: Khrushchev.'
     tags: [name:khrushchev-nikita-s]
+  - id: cal.1960-01-15.defense-3
+    when: Jan. 15
+    date: '1960-01-15'
+    thread: defense
+    c: 'Nixon on defense: the United States and its allies should "under no circumstances" reduce their military strength because Khrushchev has announced a cut of 1.2 million men; every service has weapons it believes should be included, but the President''s decision to continue the B-70 on a research basis "is a proper one"; whatever Khrushchev says of his awesome weapons, he knows, as Americans know, that he "does not have," and will not acquire in the foreseeable future, the power to knock out the American deterrent by any kind of attack.'
+    n: '[[w.cq-weekly-report]], Aug. 12, 1960, supplement, 1409. Names: Nixon, Khrushchev, Eisenhower.'
+    tags: [name:nixon-richard-m, name:khrushchev-nikita-s, name:eisenhower-dwight-d]
+  - id: cal.1960-01-15.united-nations
+    when: Jan. 15
+    date: '1960-01-15'
+    thread: united-nations
+    c: 'Nixon for repealing the Connally Amendment, "a small step, but an important step" from "the balance of terror" toward the rule of law: while the United States decides case by case what it will submit, the World Court "is never going to amount to anything"; the Court reaches international matters only; unless the United States leads in submitting its disputes, others cannot be expected to; facing so terrible an alternative, repeal is the only constructive action the Senate can take.'
+    n: '[[w.cq-weekly-report]], Aug. 12, 1960, supplement, 1409. Names: Nixon.'
+    tags: [name:nixon-richard-m]
+  - id: cal.1960-01-15.school-aid-2
+    when: Jan. 15
+    date: '1960-01-15'
+    thread: school-aid
+    c: 'Nixon: education should remain "primarily a local and state responsibility"; putting its financing in Washington risks impairing that responsibility and bringing federal control; at the secondary level the Administration rightly rejects a federal program subsidizing teachers'' salaries and construction without regard to need, and would help needy districts finance bonds for new school construction.'
+    n: '[[w.cq-weekly-report]], Aug. 12, 1960, supplement, 1412. Names: Nixon.'
+    tags: [name:nixon-richard-m, ok:fields-place]
+  - id: cal.1960-01-15.voting-rights
+    when: Jan. 15
+    date: '1960-01-15'
+    thread: voting-rights
+    c: 'Nixon: whatever one thinks about civil rights, the great majority of Americans will agree there is "no moral justification to denying any Americans the right to vote."'
+    n: '[[w.cq-weekly-report]], Aug. 12, 1960, supplement, 1414. Names: Nixon.'
+    tags: [name:nixon-richard-m]
   - id: cal.1960-01-16.china-leadership
     when: Jan. 16
     date: '1960-01-16'
@@ -24235,10 +24263,19 @@ entries:
     when: Jan. 16
     date: '1960-01-16'
     thread: elections-1960-nixon
-    also: [elections-1960]
-    c: 'Nixon, at a press conference, on Kennedy''s speech: a serious student who has misread history; leadership is measured by results, not method. Eisenhower is a strong President and a persuader, Truman "in some respects" strong and "somewhat of a table pounder". The country needs a man with judgment, cool in a crisis, who will not go off half-cocked.'
-    n: '[[w.cq-weekly-report]], Jan. 22, 1960, 118. Names: Nixon, Kennedy, Eisenhower, Truman.'
-    tags: [name:nixon-richard-m, name:kennedy-john-f, name:eisenhower-dwight-d, name:truman-harry-s]
+    also: [elections-1960, defense, testing]
+    c: 'Nixon, at a press conference, on Kennedy''s speech: a serious student who has misread history; leadership is measured by results, not method. Eisenhower is a strong President and a persuader, Truman "in some respects" strong and "somewhat of a table pounder".{2} The country needs a man with judgment, cool in a crisis, who will not go off half-cocked.{3} A President in the 1960s, for the American people and the free world, needs beyond knowledge a grasp of world affairs and the ability to win support. The United States is behind in very large rockets because it did little on ballistic missiles before Eisenhower, while Russia began in 1946, the earlier Administration''s failure chiefly military, not political; modern weapons reach a point where there are enough to destroy their targets; Khrushchev or any aggressor who knows he risks "massive retaliation" is deterred; he takes the Administration''s position on nuclear testing, which he thinks the American people should support.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Jan. 22, 1960, 118. [[w.cq-weekly-report]], Aug. 12, 1960, supplement, 1401. [[w.cq-weekly-report]], Aug. 12, 1960, supplement, 1401, 1409, 1410. Check: CQ''s supplement gives the day alone for the words on the presidency, rockets, deterrence and testing; that they are of this press conference. Names: Nixon, Kennedy, Eisenhower, Truman, Khrushchev.'
+    src:
+      c: ce33fb42
+      rows:
+        - 'w.cq-weekly-report Jan. 22, 1960, 118: 2, 3'
+        - 'w.cq-weekly-report Aug. 12, 1960, supplement, 1401: 3'
+        - 'w.cq-weekly-report Aug. 12, 1960, supplement, 1401, 1409, 1410: 4'
+    tags: [name:nixon-richard-m, name:kennedy-john-f, name:eisenhower-dwight-d, name:truman-harry-s, name:khrushchev-nikita-s]
   - id: cal.1960-01-16.iraq
     when: By Jan. 16
     date: '1960-01-16'
@@ -31168,8 +31205,13 @@ entries:
     date: '1960-01-21'
     thread: steel
     also: [elections-1960-nixon, labor-disputes]
-    c: 'Nixon defends his part in the steel settlement: he and Mitchell brought it sooner, headed off a Government-imposed settlement better for the union and kept the dispute from Congress, where compulsory arbitration might have been legislated, meaning wage and price fixing and the end of collective bargaining. He will look into legislation to protect the public interest in labor disputes without impairing private enterprise.'
-    n: '[[w.cq-weekly-report]], Jan. 29, 1960, 141. Names: Nixon, Mitchell.'
+    c: 'Nixon defends his part in the steel settlement: he and Mitchell brought it sooner, headed off a Government-imposed settlement better for the union and kept the dispute from Congress, where compulsory arbitration might have been legislated, meaning wage and price fixing and the end of collective bargaining. He will look into legislation to protect the public interest in labor disputes without impairing private enterprise.{1} Nothing, he says, could be "more irresponsible" than to put labor-management relations before Congress in an election year, and the compulsory arbitration risked would be permanent, in all major disputes.{2}'
+    n: '[[w.cq-weekly-report]], Jan. 29, 1960, 141. [[w.cq-weekly-report]], Aug. 12, 1960, supplement, 1414. Names: Nixon, Mitchell.'
+    src:
+      c: d93ce57e
+      rows:
+        - 'w.cq-weekly-report Jan. 29, 1960, 141: 1'
+        - 'w.cq-weekly-report Aug. 12, 1960, supplement, 1414: 2'
     tags: [name:nixon-richard-m, name:mitchell-james-p]
   - id: cal.1960-01-21.republican-party-congress-3
     when: Jan. 21
@@ -38144,8 +38186,13 @@ entries:
     place: chicago
     thread: republican-party
     also: [defense, elections-1960]
-    c: 'Nixon at a Republican dinner in Chicago: the US has the strength and will to stop aggression at whatever sacrifice, and security and foreign policy are the record''s proudest part; Khrushchev has put force aside as an instrument but not the aim of Communism everywhere. No one should talk the US down: no aggressor can destroy the deterrent of the US and allies, now or later, and the critics ought to know it; plans are rechecked month by month.'
-    n: '"Aisenhaoweier yizai guchui ''gongtong anquan''" 艾森豪威尔一再鼓吹‘共同安全’ ("Eisenhower Again Preaches ''Mutual Security''"), [[w.cankao-xiaoxi]], [Feb. 1, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/02/01/3/) (USIS, Chicago, Jan. 27). Names: Nixon, Khrushchev. Check: that the speech was given as prepared.'
+    c: 'Nixon at a Republican dinner in Chicago: the US has the strength and will to stop aggression at whatever sacrifice, and security and foreign policy are the record''s proudest part; Khrushchev has put force aside as an instrument but not the aim of Communism everywhere. No one should talk the US down: no aggressor can destroy the deterrent of the US and allies, now or later, and the critics ought to know it; plans are rechecked month by month.{1} The posture needs constructive criticism, but that is one thing and making America look weaker than it is to aggressors another: it is not second-rate in arms or economy, and "it is time to quit selling America short"; military technology advances fast.{2}'
+    n: '"Aisenhaoweier yizai guchui ''gongtong anquan''" 艾森豪威尔一再鼓吹‘共同安全’ ("Eisenhower Again Preaches ''Mutual Security''"), [[w.cankao-xiaoxi]], [Feb. 1, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/02/01/3/) (USIS, Chicago, Jan. 27). [[w.cq-weekly-report]], Aug. 12, 1960, supplement, 1409. Check: CQ''s supplement (1409) gives the day alone for these words; that they are of this speech. Names: Nixon, Khrushchev. Check: that the speech was given as prepared.'
+    src:
+      c: ccd725e6
+      rows:
+        - 'https://cn.govopendata.com/cankaoxiaoxi/1960/02/01/3/: 1'
+        - 'w.cq-weekly-report Aug. 12, 1960, supplement, 1409: 2'
     tags: [name:nixon-richard-m, name:khrushchev-nikita-s, ok:cankao-source]
     time_range:
       - 1960-01-28T01:00Z
@@ -38158,12 +38205,13 @@ entries:
     place: chicago
     thread: republican-party
     also: [elections-1960-nixon]
-    c: 'Nixon, speaking before the "Dinner with Ike" broadcast, praises the Eisenhower record and says it must be built upon: in the competition with Russia the United States must encourage the free peoples'' creative energies in the free enterprise system.{1} Nixon speaks in Chicago.{2}'
-    n: '[[w.cq-weekly-report]], Jan. 29, 1960, 141. Names: Nixon, Eisenhower.'
+    c: 'Nixon, speaking before the "Dinner with Ike" broadcast, praises the Eisenhower record and says it must be built upon: in the competition with Russia the United States must encourage the free peoples'' creative energies in the free enterprise system.{1} Nixon speaks in Chicago.{2} Every Republican candidate in 1960, he says, will be proud to defend the record and ask the voters to approve it; he intends to defend it with all his strength, not as the last achievement.{3}'
+    n: '[[w.cq-weekly-report]], Jan. 29, 1960, 141. [[w.cq-weekly-report]], Aug. 12, 1960, supplement, 1403. Check: CQ''s supplement (1403) gives the day alone for these words; that they are of this speech. Names: Nixon, Eisenhower.'
     src:
-      c: cf9ba19a
+      c: b8f47573
       rows:
         - 'w.cq-weekly-report Jan. 29, 1960, 141: 1, 2'
+        - 'w.cq-weekly-report Aug. 12, 1960, supplement, 1403: 3'
     tags: [name:nixon-richard-m, name:eisenhower-dwight-d]
   - id: cal.1960-01-27.trade
     when: Jan. 27
@@ -38579,6 +38627,16 @@ entries:
         - 'w.ddf-1960 I, no. 37, 97–98: 2'
     tags: [name:boegner-jean-marc, name:bourguiba-habib-ben-ali, name:admiral-antoine]
     time_zone: Africa/Tunis
+  - id: cal.1960-01-27.farm-3
+    when: Jan. 27
+    date: '1960-01-27'
+    thread: farm
+    also: [jobs-and-wages, school-aid]
+    perhaps:
+      - cal.1960-01-27.republican-party-2
+    c: 'Nixon: no legislative priority is higher than a complete overhaul of obsolete farm programs, under which farm prices fall and taxpayers'' costs rise, though American agriculture is the most productive and its problem surpluses, not scarcity; though jobs at higher wages were never so many, areas of chronic unemployment should be restored; American education is overall the best in the world, but inadequate classrooms, underpaid teachers and flabby standards should be ended without infringing state and local control of schools.'
+    n: '[[w.cq-weekly-report]], Aug. 12, 1960, supplement, 1411, 1413, 1415. Names: Nixon.'
+    tags: [name:nixon-richard-m]
   - id: cal.1960-01-28.cuba
     when: Jan. 28
     date: '1960-01-28'
