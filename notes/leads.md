@@ -3449,3 +3449,9 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - VI, doc. 100: Khrushchev's Apr. 29 message (doc. 98), another reader's; the calendar's `cal.1963-04-29.testing` tells Dobrynin's message.
 - XXII: the record of the May 9 NSC meeting on Korea (Nitze's account only is told).
 - Names not fixed by the documents: Hellyer, Jodoin, Constant, Madhere, Auguste, Baguidy, Fouchet, Boucicaut, Burton (register rows carry the surname alone).
+## FRUS reading list 1963-05-5 (frus-1963-05-5, merged Dec. 23, 2026)
+- The records behind "To check:" (the Embassy telegrams, memoranda and SNIE 30-3-63 named in the notes; each registered as a witness). Where: the files the FRUS notes give.
+### Unsettled
+- `cal.1963-05-16.guinea`: whether "the Governor" is Williams or Harriman; the Central Files or the Guinea file.
+- `cal.1963-05-17.trade`: FRUS notes "Pelt" of the Dutch embassy as Adrian S. Pelt of the World Federation of U.N. Associations.
+- `cal.1963-05-15.economy-2`: "Simon" in Rostow's memorandum, as printed.
