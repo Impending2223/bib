@@ -3,7 +3,8 @@
     python3 tools/daybook/frus_texts.py notes/frus-reading/1966-01-1.tsv OUTDIR     writes OUTDIR/1966-01-1.txt
 
 Reads the list (tools/daybook/frus_lists.py) and sources/frus-text/<YYYY-MM>.json.xz. Each document in the list's
-order, under a line of its key, its volume and number, its link and the entries of its days the survey matched, then
+order, under a line of its key, its volume and number, the volume's year of publication
+(notes/frus-reading/volumes.tsv, for "Made public"), its link and the entries of its days the survey matched, then
 its text whole, a paragraph a line, the note marks as [n.1], and its notes at the end. Nothing is left out; a document
 with no text on hand is named, and the script then exits 1.
 """
@@ -31,6 +32,8 @@ def plain(x):
 
 def main(argv):
     src, out = argv
+    with open(os.path.join(ROOT, "notes/frus-reading/volumes.tsv")) as f:
+        years = {r[0]: r[2] for r in csv.reader(f, delimiter="\t")}
     texts, missing, parts = {}, [], []
     with open(src, newline="") as f:
         rows = list(csv.reader(f, delimiter="\t"))[1:]
@@ -43,8 +46,9 @@ def main(argv):
             missing.append(key)
             continue
         link = "https://history.state.gov/historicaldocuments/" + key.split(":", 1)[1]
-        parts.append("%s\n%s | %s, doc. %s | %s | %s\nentries of its days: %s\n\n%s\n" % (
-            "=" * 100, key, vol, num, date, link, entries or "none matched", plain(texts[m][key])))
+        parts.append("%s\n%s | %s, doc. %s | %s | volume published %s | %s\nentries of its days: %s\n\n%s\n" % (
+            "=" * 100, key, vol, num, date, years.get(key.split(":")[1].split("/")[0]) or "(year not on hand)", link,
+            entries or "none matched", plain(texts[m][key])))
     os.makedirs(out, exist_ok=True)
     path = os.path.join(out, os.path.basename(src)[:-4] + ".txt")
     with open(path, "w", encoding="utf-8") as f:
