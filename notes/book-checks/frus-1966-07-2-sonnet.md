@@ -18,10 +18,13 @@ How made: each document and footnote compared with the lines written from it.
 | XXII, d153 | before 1960 (Badr of Yemen's Moscow visit and arms) | recounted by Meyer | outside the span |
 | XXIV, d264 n.; XVII, d210 n.3 | 1948 | the Finnish-Soviet treaty's signing | outside the span |
 | XXXI, d141 | July 13 | Rostow's memorandum forwarding Rusk's | C10 covering paper |
-| XXIX pt. 2, d76 n.2 | May 7 | Tokyo telegram 3843 on the coming talks | C10 covering paper (cited in the Hakone entry) |
 | VIII, d313 n.2 | July 1966 | the GATT volume that prints the 1965 decision | C10 covering paper (cited in the 1965 entry) |
 
 Recalls of units other entries tell (not told again): Johnson's OAU speech of May 26 (cal.1966-05-26.africa); Johnson's statement on celestial bodies of May 7 (cal.1966-05-07.space); the treaty signed Jan. 27, 1967 (cal.1967-01-27.space); the Argentine coup of June 28 (cal.1966-06-28.latin-america); the late-June decision to bomb oil stores (XIV, d164 n.4); Meyer's talk with the Shah of July 7 (XXII, docs. 149, 151, another run's list); Embtel 2920 of Apr. 5, 1965, already entered in the Kohler entry.
+
+## Merger, before the merge
+
+Split for length: the parts cal.1966-07-08.middle-east-iran-arms-3, .intelligence-3, .china-3, .cambodia-5, cal.1966-07-07.pakistan-4, cal.1966-07-09.indonesia-5, cal.1966-07-11.middle-east-iran-arms-9. Added cal.1966-05-07.japan (Tokyo telegram 3843, a cable and no covering paper). The U.S.–EEC notification of June 30 moved from cal.1966-06-30.trade-3 to a cite on cal.1966-06-30.trade (frus-1966-07-1). The Soviet track team's cancellation, cal.1966-07-11.soviet-union, is also told by frus-1966-07-3 (cal.1966-07-15.soviet-union-5).
 
 ## Leads
 

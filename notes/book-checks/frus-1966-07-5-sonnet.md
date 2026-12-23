@@ -46,3 +46,7 @@ The list was made by going through each document and its footnotes against the l
 - Lewandowski's July 9 questions (IV doc. 189 para 4): the July 9 meeting's own record.
 - The identities of "Sung" and "Nghe" (IV doc. 188) and of "Suu" (taken for Phan Khắc Sửu).
 - Diacritics of Le Van Truong, Quynh, Mai Tho Truyen.
+
+## Check against the page (Dec. 23, 2026)
+
+After the import into the main tree, each of the 26 documents was printed again beside its lines and compared point by point. The patch was mended where a line missed substance, a qualifier or a reason, or told it wrongly; three long lines were split (`cal.1966-07-23.vietnam-diplomacy-8`, `cal.1966-07-24.vietnam-marigold-7`, `cal.1966-07-25.india-3`).

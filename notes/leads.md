@@ -3464,3 +3464,18 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - The day of Gromyko's warning to Rusk (XV, doc. 145): `cal.1966-04-13.west-germany-2`.
 - The day of the Dutch ambassador's call on nuclear sharing (XIII, doc. 155): `cal.1966-04-11.europe-and-the-alliance`.
 
+
+## FRUS Apr. 19-26, 1966 (frus-1966-04-3, Sonnet and Haiku readers, merged Dec. 23, 2026)
+
+### Sources not reached
+
+- X, doc. 113 (Thompson to McNaughton, the proposed exchange on control of nuclear weapons), not on this list, and the JCS memorandum of Feb. 26 (not found by FRUS): `cal.1966-04-19.testing-2`.
+- 77 Stat. 857 and 80 Stat. 1018 (govinfo): `cal.1964-01-06.foreign-aid`, `cal.1966-10-15.foreign-aid`.
+- *Documents on Disarmament, 1965*, 115-116: `cal.1965-04-29.testing`.
+- Telegrams 3182 and 3188 from Moscow (the Mott case) and Embtel 2939 (Soldatov), cited by XIV, doc. 158: `cal.1966-04-18.soviet-union`.
+- Goldberg's memorandum of Apr. 8 (not found by FRUS, XXX, doc. 141): `cal.1966-04-08.china-2`.
+
+### Dates and facts not settled
+
+- The day of Gromyko's speech at the Twenty-third Congress: `cal.1966-04.soviet-union`.
+- The day C. K. Yen was elected Vice President: `cal.1966.taiwan`.

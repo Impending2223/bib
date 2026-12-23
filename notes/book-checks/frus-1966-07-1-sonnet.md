@@ -38,3 +38,7 @@ The list was made by reading each document and footnote for a dated act, word or
 ## Leads (C32)
 
 The unprinted records named in the footnotes are in the witness file and the entries' "To check". Not read: FRUS IV 181 (Helms's answer to Komer, IV 174 n.4); FRUS XXI 182's reference CA 11684 of Apr. 18, 1963 (XVIII 216) on arms for Iraq; the bilaterals memorandum enclosed with XIII 181 (XIII 185 n.2). Macapagal's "discourtesy" to Kennedy (XXVII 76) is entered in cal.1966-07-01.philippines; when it happened is to be found.
+
+## Reread from the page (after the merger's preparation)
+
+All 36 documents were printed again beside their lines and compared point by point: 63 of the 118 entries in the patch mended, 21 added. The added ids are claimed in the ledger. One entry here, cal.1966-07-06.vietnam-thant with cal.1966-07-06.vietnam-marigold-2, tells the act that the pending patch frus-1966-06-6-sonnet tells from IV 168 n.3 (its cal.1966-07-06.vietnam-marigold-3): to be combined at the merge.
