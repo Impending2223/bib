@@ -2869,3 +2869,18 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - XIV, doc. 136 (Rusk's Aug. 31 statement to Smirnovsky), not in this reading; `cal.1961-09-14.berlin-and-vienna-8`.
 - XXIII, doc. 190 n.5: Robert Johnson's earlier paper on West New Guinea, not identified.
 - Not printed: telegrams Bangkok 321, 352, 363; Brussels 453; Léopoldville 401, 405, 638; Belgrade 485 and 507; Saigon 333 and 414.
+
+## FRUS Sept. 16-18, 1961 (frus-1961-09-6, Sonnet and Haiku readers, merged Dec. 23, 2026)
+
+### National
+- The hour of Hammarskjöld's crash (before or after midnight, Ndola and Greenwich): XX, doc. 116 gives "that evening"; `cal.1961-09-18.congo`.
+- Records behind "To check:" and not held: the Cordier-Bunche memorandum (CF 1957), Cleveland's memorandum of Kennedy's call (332.70G/9-1661), Gullion's letter to Hammarskjöld (RG 84), Vedeler's memorandum, Hodges's memorandum of Sept. 22.
+- XII, doc. 370 n.: the Haiti contingency paper of May 29; IX, doc. 302: Senate Internal Security Subcommittee hearings on export trade; doc. 302 n.1: Hoghland to Kitchin, Oct. 9.
+- IX, doc. 117 n.: Labouisse's farewell text (Oct. 6), RG 286; XXIII, doc. 9 n.: Bowles's letters of May 22-23.
+
+### Foreign
+- *American Foreign Policy: Current Documents, 1961*, 832-35 and 844-47 (the Katanga statement, Linner's report, the U.N. commission), 1022 (Harriman's Rangoon statement), 124-26 (Slim).
+- *Public Papers of the Secretaries-General*, V, 569-71 (the message to Tshombe); *Documents on Disarmament, 1961*, 439-58, 476.
+- XIV, doc. 153 n.: the Four-Power Working Group report of Sept. 13, the foreign ministers' communiqué of Sept. 16 (WFMMC-15), the BER-3 decisions of Sept. 18.
+- XXIV, doc. 184 n.2 and doc. 185: Harriman with King Savang (Vientiane 486) and with Phoumi; XXII, doc. 61: Chen Cheng's return and the GRC record; XVI, doc. 98 n.1: telegram 323.
+- FRUS documents named and not in the run: XX, doc. 112; XXI, doc. 384 (dates for `cal.1961-09-16.africa`); XVI, doc. 96.
