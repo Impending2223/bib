@@ -2818,3 +2818,12 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - The "Organisation des États" condemnation of Cuba the chronology dates July 28 (p. 478): which body and resolution.
 - The Abwehr documents, the Delouvrier note of July 27, Debré's letter of Nov. 25 and Boislambert's of Aug. 4: witnesses registered, not read.
 - The dossier behind de Gaulle's note to Tricot on a child named "de Gaulle" (p. 394 n.1): not in the copies read; `cal.1960-09.france-2`.
+### FRUS 1961, the uncited documents of Apr. 19-21 (notes/frus-reading/1961-04-5.tsv; patches `2026-12-22-frus-1961-04-5-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
+- Sukarno's Washington talks, Apr. 24-25 (`cal.1961-04-20.indonesia` tells the visit as planned): FRUS 1961-63, XXIII, after doc. 169.
+- The tabs to Bowles's memorandum on the visit (XXIII, doc. 168 n.1): not printed.
+- Komer's memorandum to Rostow on Communist China (XXIII, doc. 169): "Not found" by the editors (n.4); Kennedy Library, NSF. `cal.1961-04-21.indonesia-2`.
+- Ball's study of aid to India and Pakistan (XIX, doc. 14): not printed. `cal.1961-04-19.foreign-aid`.
+- Who "FAMau" is, in the approval of the India aid recommendations: `cal.1961-04-22.foreign-aid`.
+- Embtel 1533 from Karachi and the American officials' remarks Ayub cites, undated (XIX, doc. 15): `cal.1961-04-19.south-asia-2`.
+- Whether Henry Raymont's reported execution was denied, and whether the Human Rights Commission met on Apr. 21 (X, doc. 160): `cal.1961-04-20.cuba-bay-of-pigs-16` and `-17`.
+- Who "Dean" of the U.S. Mission is in USUN telegram 2944 (XXV, doc. 168 n.2): `cal.1961-04-20.united-nations`.
