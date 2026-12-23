@@ -113,28 +113,10 @@ ops:
       - britain
       part_of: cal.1961-11-03.testing-2
       c: 'Macmillan asks Kennedy for room in the American underground program to test a British device that there are strong technical reasons to test, ready in weeks and of interest to the Americans, with no underground site in Britain and one abroad too slow: of mutual technical advantage and an open sign of solidarity. The two atomic energy bodies to work out terms, no announcement until then; one or two more British underground tests not before next year; the Authority interested in Project Gnome. The telephone talk of Oct. 27 very helpful; the new telephone to be used, a meeting being difficult.'
-      n: '[FRUS 1961–63, VII, doc. 93](https://history.state.gov/historicaldocuments/frus1961-63v07/d93). Made public: FRUS 1961–63, VII (1995). See [[cal.1961-11-03.testing-2]], [[cal.1961-10-27.testing-5]]. Names: Macmillan, Kennedy.'
+      n: '[FRUS 1961–63, VII, doc. 93](https://history.state.gov/historicaldocuments/frus1961-63v07/d93). Made public: FRUS 1961–63, VII (1995). See [[cal.1961-11-03.testing-2]], [[cal.1961-10-27.testing-3]]. Names: Macmillan, Kennedy.'
       tags:
       - name:macmillan-harold
       - name:kennedy-john-f
-- add:
-    entry:
-      id: cal.1961-10-27.testing-5
-      when: Oct. 27
-      date: '1961-10-27'
-      time_range:
-      - 1961-10-27T10:00Z
-      - 1961-10-27T16:00Z
-      time_band: morning
-      time_zone: America/New_York
-      thread: testing
-      also:
-      - britain
-      c: 'Kennedy and Macmillan speak by telephone in the morning on the direct line, on a declaration about nuclear tests: Kennedy takes it that Macmillan still wants to make a statement. Macmillan finds the talk helpful.'
-      n: '[FRUS 1961–63, VII, doc. 93](https://history.state.gov/historicaldocuments/frus1961-63v07/d93) (and nn.2, 4). Made public: FRUS 1961–63, VII (1995). Names: Kennedy, Macmillan. Check: the hour and the places; Rusk''s account to Ormsby Gore puts it that morning.'
-      tags:
-      - name:kennedy-john-f
-      - name:macmillan-harold
 - add:
     entry:
       id: cal.1961-10-27.testing-6
@@ -149,9 +131,9 @@ ops:
       also:
       - britain
       follows:
-      - cal.1961-10-27.testing-5
+      - cal.1961-10-27.testing-3
       c: 'Rusk to Ormsby Gore in the afternoon: despite reconsideration the United States cannot adopt a self-imposed moratorium long enough to meet Macmillan''s requirements; Macmillan to say unilaterally what he feels he must, taking American views into account. Rusk outlines points for an acceptable statement.'
-      n: '[FRUS 1961–63, VII, doc. 93](https://history.state.gov/historicaldocuments/frus1961-63v07/d93) (n.2). Made public: FRUS 1961–63, VII (1995). To check: Memorandum of conversation, Oct. 27, 1961, Department of State, Central Files, 711.5611/10-2761 (cited by FRUS 1961–63, VII, doc. 93 n.2). See [[cal.1961-10-27.testing-5]]. Names: Rusk, Ormsby Gore, Macmillan.'
+      n: '[FRUS 1961–63, VII, doc. 93](https://history.state.gov/historicaldocuments/frus1961-63v07/d93) (n.2). Made public: FRUS 1961–63, VII (1995). To check: Memorandum of conversation, Oct. 27, 1961, Department of State, Central Files, 711.5611/10-2761 (cited by FRUS 1961–63, VII, doc. 93 n.2). See [[cal.1961-10-27.testing-3]]. Names: Rusk, Ormsby Gore, Macmillan.'
       tags:
       - name:rusk-dean
       - name:ormsby-gore-david
@@ -1429,3 +1411,20 @@ ops:
       - cal.1961-11-04.vietnam
     unset:
     - range_basis
+- add-words:
+    id: cal.1961-10-27.testing-3
+    after: end
+    words: 'The call, on the direct line in the morning: Kennedy takes it that Macmillan still wants to make a statement.'
+    text: '[FRUS 1961–63, VII, doc. 93](https://history.state.gov/historicaldocuments/frus1961-63v07/d93) (n.2)'
+- edit:
+    id: cal.1961-10-27.testing-3
+    base: 2891adca
+    set:
+      time_range:
+      - 1961-10-27T10:00Z
+      - 1961-10-27T16:00Z
+      time_band: morning
+      time_zone: America/New_York
+- check:
+    id: cal.1961-10-27.testing-3
+    text: 'Check: the hour; Rusk''s account to Ormsby Gore puts the call that morning.'
