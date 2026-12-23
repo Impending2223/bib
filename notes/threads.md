@@ -125,3 +125,5 @@ The general rule for choosing an entry's threads is `rules/content.md`, C4. Thes
 - `vatican`: top level: the Pope and the Holy See as a government, its dealings abroad.
 - `sweden`: top level: Sweden's government and its dealings abroad; its mediation with Hanoi (Aspen) stays in `vietnam-diplomacy` with `also: sweden`.
 - `middle-east-gulf`: under `middle-east`: the lower Gulf (Bahrain, Qatar, the Trucial States, Muscat and Oman), their rulers and governments, and Britain's place there; Kuwait keeps `middle-east-kuwait`, Aden and South Arabia `middle-east-south-arabia`.
+- `latin-america-nicaragua`: under `latin-america`: Nicaragua: the Somozas, their opponents and elections, and the United States there.
+- `lebanon`: under `middle-east`: Lebanon's government, economy and dealings abroad.
