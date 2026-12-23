@@ -79,10 +79,20 @@ issue | Drive id of the text
 1961-03-17 | `1T26ASG7ROS1moHa0MdqX-XiI-cIjY34b`
 1961-03-24 | `11gTIO3vh3l-d0hXkUMHkwUefW90PnFpU`
 1961-03-31 | `1JKcrB8TJc8b-o29cvRJLiirh6EDRRM8G`
+1961-07-07 | `19XOwma8tY1aYWwb9svOoGt2asPhHXPh-`
+1961-07-14 | `10Q8B2YHTtEFH2VbT2M_H67lMqhZdF9YR`
+1961-07-21 | `1WL1QyS_fi5xJ2ASap8nD7XlaLoJo0J4p`
+1961-07-28 | `1Pk0B_XSLwXWSUiD9XSkLAfBZA-ABdogu`
+1961-08-04 | `1aVSWZGxJv7u6KX6E2Rom0iENaw7hR26m`
+1961-08-11 | `1qksELR2G1q7VNhTxHsIklVXVTgZ2FBDE`
+1961-08-18 | `1eGuy1E1_fUs6VHFTe7fgOgmiSp3Jb2Dm`
+1961-08-25 | `1BQAvoGzo4u2GqqSdmz86iNF00Pw60Wxe`
+1961-09-01 | `1-urpw9MC__khcKTDTkJT9ySfHPFGF3Sh`
+1961-09-08 | `1_TuHjaIocILPo5zpe71Ze0KDWfeFtfwj`
 
 ## Read
 
-Whole, by a Sonnet and three Haiku readers, their findings in `cq-weekly-report-<date>.md`: Jan. 1, 8 and 15, 1960.
+Whole, by a Sonnet and three Haiku readers, their findings in `cq-weekly-report-<date>.md`: Jan. 1, 8, 15 and 22, 1960.
 
 Before that, by the run jan-1960-names: Jan. 15, p. 91; Jan. 29, p. 140. Left: every other page of both issues (contents and thumbnails seen only to find the pages; no unit taken from them). The Morton statement that begins at the foot of p. 140 runs onto p. 141 and is left with it.
 

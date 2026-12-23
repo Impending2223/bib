@@ -2889,6 +2889,7 @@ Not found in the calendar; each from memory, to be found in a source before it i
 ## Civil Rights Commission hearings, S. 1117 and S. 1219, May 21-23, 1963 (crc-1, five readers, merged Dec. 23, 2026)
 
 Page cites are of w.civil-rights-commission-hearings-1963.
+## CQ Weekly Report, Jan. 1, 1960 (cq-1960-01-01, Sonnet and Haiku readers, merged Dec. 23, 2026)
 
 ### Sources not reached
 - Telegrams 1659 and 1673 (Saigon, May 2), 1368 (Phnom Penh, May 4) and 1979 (Bangkok, May 5), and the Harriman-Nehru memorandum of May 5: not printed (`cal.1961-05-02.laos-5`, `cal.1961-05-04.laos-2`, `cal.1961-05-05.laos-2`).
@@ -3032,6 +3033,21 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - FRUS's list spells Modrzewski "Modrezewski" (key `modrezewski-franciszek`), and gives "Brzezinski" for Zbigniew Bidzinski (XVII, doc. 116).
 ### Dates to settle
 - The signature of the Test Ban Treaty: FRUS 1964-68, XI, doc. 3 gives Aug. 10; `cal.1963-08-05.testing`.
+- CQ, Jan. 15, 1960, 92, dates Rayburn's words on the convention chairmanship "Jan. 17," after the issue's own date (`cal.1960-01-15.elections-1960-nomination-8`).
+- Gaitskell's visit: CQ gives Jan. 2-25 (Jan. 1, ii), Jan. 9-25 (Jan. 8, ii) and Jan. 16-25 (Jan. 15, iii) (`cal.1960-01-04.europe-and-the-alliance-britain`); a Gaitskell record would settle it.
+- The given name of the O'Brien who offers the resolution on Representative Boyle's death (CQ, Jan. 15, 1960, 89; `cal.1960-01-06.congress-10`, tagged as Thomas J. O'Brien of Illinois).
+## CQ Weekly Report, Jan. 22, 1960 (cq-1960-01-22, Sonnet and Haiku readers, merged Dec. 23, 2026)
+- The fiscal 1961 Budget Message (Jan. 18; 1960–61 Pub. Papers): its words on budget procedure, added to `cal.1960-01-18.economy` from CQ, not read against it.
+- The House Armed Services Committee's record of Jan. 21: CQ (133) gives only Gates and Twining (`cal.1960-01-21.defense-5`).
+- The Special Investigations Subcommittee's report of Jan. 18 and its list of retired officers, known from CQ, 129-131 (`cal.1960-01-18.defense-5`): the report not read; no count of officers or firms taken from the list is checked.
+- Whether the lamb grading meeting Benson announced for Jan. 20 was held and what came of it (CQ, 110; `cal.1960-01-20.farm`): later issues.
+- S Con Res 16 and H Res 406, Byrd's and Cannon's single-package appropriation resolutions (CQ, 112; `cal.1960-01-22.congress-4`): the days introduced (Congressional Record).
+### To settle
+- CQ, iii, gives Lleras Camargo's visit as Apr. 5-14; `cal.1960-04-05.latin-america` has Apr. 5-8.
+- CQ, iii, gives de Gaulle's visit as Apr. 22-30; the announcement of Jan. 6 has Apr. 22-25 (`cal.1960-01-06.europe-and-the-alliance-france`).
+- CQ, 123, dates the New Year letters to Khrushchev Jan. 4 (`cal.1960-01-11.soviet-union-2`) and the Law Day proclamation Jan. 2 (`cal.1960-01-04.program`).
+- Dirksen's marigold resolution is S Res 146 at CQ, 114, and S J Res 146 at 126 (`cal.1960-01-11.conservation`).
+- CQ's budget table (103) prints new obligational authority by function and subfunction and the 1959 and 1960 columns, which `budgets/budgets.yaml` does not hold; the fiscal 1961 expenditure lines and total agree.
 ## FRUS of Sept. 5-7, 1961 (frus-1961-09-2, both readers, merged Dec. 23, 2026)
 ### National
 - Rusk's call to the President after his 2:20 p.m. talk with Bundy, Sept. 5: no record found (FRUS 1961-63, VII, doc. 67 n.1); `cal.1961-09-05.testing-8`.

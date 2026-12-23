@@ -541,6 +541,13 @@ entries:
         - 'w.cq-weekly-report Jan. 1, 1960, ii: all'
         - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
     tags: [state:tx]
+  - id: cal.1960-02-01.congress
+    when: Feb. 1
+    date: '1960-02-01'
+    place: washington
+    thread: congress
+    c: 'Scheduled hearings in February, as listed: Feb. 1, the Economic Report (Joint Economic) and taxation of cooperatives (Ways and Means); Feb. 2, veterans'' life insurance funds (House Veterans'' Affairs) and TV channels (Senate Commerce); Feb. 2–5, the Vienna youth festival (House Un-American Activities); Feb. 8, payola (Legislative Oversight); Feb. 16, wiretapping (Senate Constitutional Rights); Feb. 25–26, railroad track motor cars (Senate Commerce).'
+    n: '[[w.cq-weekly-report]], Jan. 22, 1960, iii.'
   - id: cal.1960-02-01.tunisia
     when: Feb. 1
     date: '1960-02-01'
@@ -1551,8 +1558,13 @@ entries:
     date: '1960-02-02'
     thread: press-and-broadcasting
     also: [congress]
-    c: The postal operations subcommittee of the House Post Office and Civil Service Committee is to hold a hearing on codes of the movie and publishing industries.
-    n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. Check: that it took place as announced.'
+    c: The postal operations subcommittee of the House Post Office and Civil Service Committee is to hold a hearing on codes of the movie and publishing industries.{1}
+    n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. [[w.cq-weekly-report]], Jan. 22, 1960, iii. Check: that it took place as announced.'
+    src:
+      c: aac03c14
+      rows:
+        - 'w.cq-weekly-report Jan. 1, 1960, ii: 1'
+        - 'w.cq-weekly-report Jan. 22, 1960, iii: date'
   - id: cal.1960-02-02.west-germany
     when: Feb. 2
     date: '1960-02-02'
@@ -2476,8 +2488,13 @@ entries:
     date: '1960-02-03'
     place: san-salvador
     thread: latin-america
-    c: The governors of the Inter-American Development Bank are to meet at San Salvador, Treasury Secretary Anderson attending.
-    n: '[[w.cq-weekly-report]], Jan. 15, 1960, iii. Names: Anderson. Check: that it took place as announced.'
+    c: The governors of the Inter-American Development Bank are to meet at San Salvador, Treasury Secretary Anderson attending.{1} The meeting is listed for Feb. 3–10.{2}
+    n: '[[w.cq-weekly-report]], Jan. 15, 1960, iii. [[w.cq-weekly-report]], Jan. 22, 1960, iii. Names: Anderson. Check: that it took place as announced.'
+    src:
+      c: c19618a4
+      rows:
+        - 'w.cq-weekly-report Jan. 15, 1960, iii: 1'
+        - 'w.cq-weekly-report Jan. 22, 1960, iii: 2'
     tags: [name:anderson-robert-b]
   - id: cal.1960-02-03.indonesia
     when: By Feb. 3
@@ -5523,7 +5540,12 @@ entries:
     place: miami-beach
     thread: labor
     c: The AFL-CIO's annual winter meeting is to open at the Americana Hotel, Miami Beach.
-    n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. Check: that it took place as announced.'
+    n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. [[w.cq-weekly-report]], Jan. 22, 1960, iii. Check: that it took place as announced.'
+    src:
+      c: 56cd534b
+      rows:
+        - 'w.cq-weekly-report Jan. 1, 1960, ii: all'
+        - 'w.cq-weekly-report Jan. 22, 1960, iii: date'
   - id: cal.1960-02-08.tunisia
     when: Feb. 8
     date: '1960-02-08'
@@ -8816,13 +8838,14 @@ entries:
     cut_from:
       '2': '1'
       '3': '1'
-    n: 'Joint Committee on Atomic Energy, [Daily Digest, D70](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=68). [FRUS 1958–60, VII, pt. 1, doc. 104](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d104) (the hearings on the AEC''s program, "tomorrow, February 16"). [[w.cq-weekly-report]], Jan. 15, 1960, iii. See [[cal.1960-02-15.european-community]]. Names: McCone.'
+    n: 'Joint Committee on Atomic Energy, [Daily Digest, D70](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=68). [FRUS 1958–60, VII, pt. 1, doc. 104](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d104) (the hearings on the AEC''s program, "tomorrow, February 16"). [[w.cq-weekly-report]], Jan. 15, 1960, iii. [[w.cq-weekly-report]], Jan. 22, 1960, iii. See [[cal.1960-02-15.european-community]]. Names: McCone.'
     src:
       c: 36373d5a
       rows:
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=68: 2, 3'
         - 'https://history.state.gov/historicaldocuments/frus1958-60v07p1/d104: 2, 3'
         - 'w.cq-weekly-report Jan. 15, 1960, iii: 2'
+        - 'w.cq-weekly-report Jan. 22, 1960, iii: date'
     tags: [name:mccone-john-a]
   - id: cal.1960-02-16.foreign-aid-2
     when: Feb. 16
@@ -9113,6 +9136,13 @@ entries:
     c: 'De Gaulle to Gilbert-Jules of the Constitutional Council: he is glad that Gilbert-Jules gave up the proposal he had come to discuss, the disputed text touching in no way the members'' independence.'
     n: '[[w.gaulle-lettres-notes-et-carnets]], 331. Made public: [[w.gaulle-lettres-notes-et-carnets]] (1985). Names: de Gaulle, Gilbert-Jules. Check: the place.'
     tags: [name:de-gaulle-charles, name:gilbert-jules]
+  - id: cal.1960-02-16.consumers
+    when: Feb. 16
+    date: '1960-02-16'
+    place: tampa
+    thread: consumers
+    c: The U.S. Chamber of Commerce's fourth "aircade for Congressional action" is to begin at Tampa and visit eleven other cities over two weeks, to show businessmen how to influence legislation.
+    n: '[[w.cq-weekly-report]], Jan. 22, 1960, 114. Check: that it took place as announced; CQ gives no day of the announcement.'
   - id: cal.1960-02-17.king
     when: Feb. 17
     date: '1960-02-17'
@@ -10003,6 +10033,13 @@ entries:
     n: 'Cable no. 51, New York, Feb. 17, 1960 (sent 1633Z), [file p. 8](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=8) (Hammarskjöld papers, Royal Library, Stockholm). See [[cal.1960-02-12.united-nations-2]]. Names: Tuomioja, Gaillard, Zellweger, Hammarskjöld. Check: the sender.'
     tags: [name:tuomioja-sakari-severi, name:john-p-gaillard, name:zellweger, name:hammarskjold-dag, a:place:new-york-city, a:place:bangkok]
     time_zone: America/New_York
+  - id: cal.1960-02-17.desegregation-schools
+    when: Feb. 17–19
+    date: '1960-02-17'
+    place: washington
+    thread: desegregation-schools
+    c: A conference on school integration is to be held in Washington by what CQ calls the National Organization of Women.
+    n: '[[w.cq-weekly-report]], Jan. 22, 1960, iii. Check: the name of the body as CQ gives it.'
   - id: cal.1960-02-18.cuba
     when: Feb. 18
     date: '1960-02-18'
@@ -12297,6 +12334,13 @@ entries:
     c: Jacobus Beukes writes the United Nations and the four Great Powers on Rehoboth. The church built by the Baster forefathers and standing 113 years has been taken from the community by political action, to annex the country and abolish the mandate; the Cameroons, mandated with Rehoboth, are now independent. He asks a commission of inquiry and financial aid for the mineral wealth, and encloses the Secretary of South West Africa's letter of Sept. 15, 1959 and church circulars.
     n: 'U.N. doc. [A/AC.73/3](https://documents.un.org/api/symbol/access?s=A/AC.73/3&l=en&t=pdf), 220–229 (petition 75). To check: the original. Names: Beukes.'
     tags: [name:jacobus-beukes, ok:fields-time, ok:fields-place, a:place:rehoboth]
+  - id: cal.1960-02-22.farm
+    when: Feb. 22–25
+    date: '1960-02-22'
+    place: st-louis
+    thread: farm
+    c: The National Rural Electric Cooperative Association is to hold its annual meeting at St. Louis.
+    n: '[[w.cq-weekly-report]], Jan. 22, 1960, iii.'
   - id: cal.1960-02-22.west-germany
     when: Feb. 22
     date: '1960-02-22'
