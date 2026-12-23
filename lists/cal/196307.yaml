@@ -571,6 +571,21 @@ entries:
     c: 'De Gaulle to French parliamentarians: treaties are like roses and young maidens; they bloom and quickly fade.'
     n: '[[w.granieri-ambivalent-alliance]], 177, n.79 (Lacouture, *Leader*, 343). Names: de Gaulle. Check: the place.'
     tags: [polity:de, name:de-gaulle-charles]
+  - id: cal.1963-07-02.desegregation-public-places
+    when: July 2
+    date: '1963-07-02'
+    place: washington
+    thread: desegregation-public-places
+    also: [robert-kennedy]
+    c: The Justice Department files a brief in the federal court for western Virginia, and an AP dispatch from Washington attributes to Robert Kennedy charges that Judge Aiken of Danville runs a court of rancor where Negroes get no fair trial.{1}
+    n: '[[w.civil-rights-rules-hearings-hr-7152]], 396, 400 (Tuck and the Danville bar''s telegram, July 3, 1963). To check: the Justice Department''s brief, U.S. District Court, W.D. Va. (1963); the AP dispatch, Washington, July 2, 1963 (both cited by [[w.civil-rights-rules-hearings-hr-7152]], 400). Names: Kennedy, Aiken. Check: the brief and the dispatch are known from the bar''s answer alone.'
+    src:
+      c: 0c272094
+      rows:
+        - 'w.civil-rights-rules-hearings-hr-7152 396, 400: ?'
+        - 'via x.1963-07-02.justice-department-brief-danville: 1'
+        - 'via x.1963-07-02.ap-dispatch-washington-on-judge-aiken: 1'
+    tags: [name:kennedy-robert-f, name:a-m-aiken, state:va, a:place:danville, city:danville, ok:city-tag]
   - id: cal.1963-07-03.king
     when: July 3
     date: '1963-07-03'
@@ -752,6 +767,24 @@ entries:
     c: 'Wyoming''s deputy attorney general, Dean W. Borthwick, to Ervin: against making the Commission permanent, the courts being capable and new agencies due only when a need is "conclusively established"; S. 1117''s rulemaking power too broad, inviting "administrative fiat."'
     n: '[[w.civil-rights-commission-hearings-1963]], 345. Names: Borthwick, Ervin.'
     tags: [name:ervin-sam-j-jr, name:dean-w-borthwick, state:wy]
+  - id: cal.1963-07-03.desegregation-public-places
+    when: July 3
+    date: '1963-07-03'
+    place: danville
+    thread: desegregation-public-places
+    follows:
+      - cal.1963-07-02.desegregation-public-places
+    c: The Danville Bar Association, in special session, unanimously calls the Justice Department's charges against Judge Aiken false and irresponsible and censures those behind them, the Attorney General among them;{2} its president, George B. Anderson, telegraphs Tuck.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.civil-rights-rules-hearings-hr-7152]], 396–97, 400 (the telegram with its resolution). See [[cal.1963-07-02.desegregation-public-places]]. Names: Anderson, Aiken, Kennedy, Tuck.'
+    src:
+      c: 494da47e
+      rows:
+        - 'w.civil-rights-rules-hearings-hr-7152 396–97, 400: ?'
+        - 'via x.1963-07-03.anderson-to-tuck: 3'
+    tags: [name:george-b-anderson, name:a-m-aiken, name:kennedy-robert-f, name:tuck-william-m, state:va, city:danville, a:place:danville]
   - id: cal.1963-07-04.elections-1964
     when: July 4
     date: '1963-07-04'
@@ -828,7 +861,7 @@ entries:
     thread: civil-rights-organizations
     also: [mayors, march-on-washington]
     c: Chicago, the NAACP's fifty-fourth convention.{1} Daley, who had said at its opening "there are no ghettos in Chicago," leads ten thousand delegates down State Street; in Grant Park twenty minutes of boos drive him from the microphone;{2} he blames "the Republicans." The Reverend J. H. Jackson of the National Baptist Convention, just out against the March on Washington, booed; hecklers pin him to a wall, "Kill him!", until police take him off.{3}
-    n: '[[w.branch-parting-the-waters]], 848; [[w.ralph-northern-protest]], 18–19 (Daley heckled; Jackson: "Uncle Tom must go!"); [[w.anderson-confronting-the-color-line]], 111–12 (Daley in the march; a caucus of about a hundred keeps him from speaking at the rally); [[w.cohen-american-pharaoh]], 302–4. Check: Cohen and Taylor give 50,000 marchers (303) and fifteen minutes of boos (304). To check: The Crisis, Aug.-Sept. 1963, 389–400; *Chicago Sun-Times*, July 5, 1963, at 4; *Chicago Defender*, July 6, 1963, at 1; *New York Times*, July 5, 1, July 6, 1963, 1; *Newsweek*, July 15, 1963, at 20 (cited by [[w.branch-parting-the-waters]], 848 n.1). Check: the day of Daley''s "no ghettos" and of Jackson''s statement. See [[cal.1963-07-02.march-on-washington]]. Names: Daley.'
+    n: '[[w.branch-parting-the-waters]], 848; [[w.ralph-northern-protest]], 18–19 (Daley heckled; Jackson: "Uncle Tom must go!"); [[w.anderson-confronting-the-color-line]], 111–12 (Daley in the march; a caucus of about a hundred keeps him from speaking at the rally); [[w.cohen-american-pharaoh]], 302–4; [[w.civil-rights-rules-hearings-hr-7152]], 497 (Abernethy: a speaker urging work and saving was booed). Check: Cohen and Taylor give 50,000 marchers (303) and fifteen minutes of boos (304). To check: The Crisis, Aug.-Sept. 1963, 389–400; *Chicago Sun-Times*, July 5, 1963, at 4; *Chicago Defender*, July 6, 1963, at 1; *New York Times*, July 5, 1, July 6, 1963, 1; *Newsweek*, July 15, 1963, at 20 (cited by [[w.branch-parting-the-waters]], 848 n.1). Check: the day of Daley''s "no ghettos" and of Jackson''s statement. See [[cal.1963-07-02.march-on-washington]]. Names: Daley.'
     src:
       c: 9b75bb9f
       rows:
@@ -839,6 +872,7 @@ entries:
         - 'w.ralph-northern-protest 18–19: ?'
         - 'w.anderson-confronting-the-color-line 111–12: 2'
         - 'w.cohen-american-pharaoh 302–4: 1, 3'
+        - 'w.civil-rights-rules-hearings-hr-7152 497: ?'
     tags: [name:daley-richard-j, state:il, city:chicago, a:place:chicago, a:place:washington]
   - id: cal.1963-07-04.civil-rights-bill
     when: July 4
@@ -2930,6 +2964,13 @@ entries:
     thread: civil-rights-bill
     c: House Judiciary Subcommittee No. 5 holds the thirteenth day of its hearings on the civil rights bills.
     n: '[[w.hr-rep-88-914]], 17 (the hearing days). To check: [[w.civil-rights-hearings-subcomm-5-pt-1]]. Check: the witnesses. See [[cal.1963-05-08.civil-rights-bill]].'
+  - id: cal.1963-07-12.civil-rights-the-executive
+    when: July 12
+    date: '1963-07-12'
+    thread: civil-rights-the-executive
+    c: Louis F. Fetterly, a Los Angeles attorney, asks the Commission on Civil Rights for a copy of its questionnaire to colleges on fraternities' admission policies, and how these private groups concern its study.
+    n: '[[w.civil-rights-rules-hearings-hr-7152]], pt. 2, 567, 572. Exhibit F-1. Names: Fetterly.'
+    tags: [name:louis-f-fetterly, ok:fields-place]
   - id: cal.1963-07-13.europe-and-the-alliance
     when: July 13–14
     date: '1963-07-13'
@@ -4773,6 +4814,14 @@ entries:
     thread: civil-rights-bill
     c: House Judiciary Subcommittee No. 5 holds the fifteenth day of its hearings on the civil rights bills.
     n: '[[w.hr-rep-88-914]], 17 (the hearing days). To check: [[w.civil-rights-hearings-subcomm-5-pt-1]]. Check: the witnesses. See [[cal.1963-05-08.civil-rights-bill]].'
+  - id: cal.1963-07-18.civil-rights-the-executive-2
+    when: July 18
+    date: '1963-07-18'
+    place: washington
+    thread: civil-rights-the-executive
+    c: 'Cornelius P. Cotter, the Commission''s assistant staff director for programs, answers Fetterly: it conducts no study of fraternities; a questionnaire going about comes from elsewhere; asks help if one is being passed off as the Commission''s.'
+    n: '[[w.civil-rights-rules-hearings-hr-7152]], pt. 2, 567, 572. Exhibit F-2. Names: Cotter, Fetterly.'
+    tags: [name:cornelius-p-cotter, name:louis-f-fetterly]
   - id: cal.1963-07-19.opinion
     when: July 19
     date: '1963-07-19'
@@ -5778,12 +5827,13 @@ entries:
     place: washington
     thread: civil-rights-bill
     c: House Education and Labor reports HR 405, the Fair Employment Opportunities Commission bill, with cease-and-desist orders, the Commission's findings conclusive in court, and review in the appeals courts only.
-    n: '[[w.cq-weekly-report]], Nov. 1, 1963, 1877 (the subcommittee bill of Oct. 29 takes its text). [[w.hr-rep-88-914]], 57. See [[cal.1963-07-31.civil-rights-bill]].'
+    n: '[[w.cq-weekly-report]], Nov. 1, 1963, 1877 (the subcommittee bill of Oct. 29 takes its text). [[w.hr-rep-88-914]], 57; [[w.civil-rights-rules-hearings-hr-7152]], 332. See [[cal.1963-07-31.civil-rights-bill]].'
     src:
       c: ac6f7d65
       rows:
         - 'w.cq-weekly-report Nov. 1, 1963, 1877: ?'
         - 'w.hr-rep-88-914 57: date'
+        - 'w.civil-rights-rules-hearings-hr-7152 332: all'
   - id: cal.1963-07-23.program
     when: July 23
     date: '1963-07-23'
@@ -8373,6 +8423,14 @@ entries:
     also: [european-community]
     c: By the volume's editors, American proposals on trade with the Six, above all for American farm exports, have grown insistent for some months, with a threat of retaliatory tariffs.
     n: '[[w.gaulle-discours-et-messages-vol]], 124 n.1. Check: when the proposals were made.'
+  - id: cal.1963-07-29.civil-rights-organizations
+    when: July 29
+    date: '1963-07-29'
+    place: washington
+    thread: civil-rights-organizations
+    c: The *Congressional Record* prints some thirty pages of small type listing the Communist-front citations of NAACP leaders, by Waggonner's account.
+    n: '[[w.civil-rights-rules-hearings-hr-7152]], 488 (Waggonner, Jan. 23, 1964). Names: Waggonner. Check: who inserted it, in the Record.'
+    tags: [name:waggonner-joseph-d-jr]
   - id: cal.1963-07-30.defense
     when: July 30
     date: '1963-07-30'
@@ -9966,3 +10024,27 @@ entries:
     c: 'Ervin: between equality coerced by law and a man''s right to choose customers he stands for liberty; the commerce theory would reach husband and wife, or births, since babies wear shipped clothes. Kennedy: no property right is absolute, some three dozen commerce statutes already touch it, the minimum wage met such arguments; the owner must first decide to refuse a Negro; the wrong is old, better remedied locally, but "I don''t think we can wait any longer." Ervin: you would rob all Americans for one segment.'
     n: '[[w.civil-rights-presidents-program-1963]], 227–32. The order: after [[cal.1963-07-31.civil-rights-bill-7]], the hearing transcript ([[w.civil-rights-presidents-program-1963]], 227). Names: Ervin, Kennedy.'
     tags: [name:ervin-sam-j-jr, name:kennedy-robert-f]
+  - id: cal.1963-07.desegregation-public-places
+    when: July, after the 3rd
+    date: 1963-07
+    at: after 1963-07-03
+    place: danville
+    thread: desegregation-public-places
+    follows:
+      - cal.1963-07-03.desegregation-public-places
+    c: An American Legion post of Danville, headed by W. C. Daniel, resolves that Justice's intrusion was unwise and unbecoming, commends Mayor Stinson, City Manager Temple, the police and FBI, backs the bar in defense of Judge Aiken, and condemns the metropolitan press and CBS.{1}
+    n: '[[w.civil-rights-rules-hearings-hr-7152]], 396, 399–400 (Tuck calls Daniel a past national commander of the American Legion, 396; Tuck and the resolution, undated; it asks that copies go to the city manager, Tuck and the press). See [[cal.1963-07-03.desegregation-public-places]]. Names: Daniel, Stinson, Temple, Aiken. Check: the day; the resolution is undated and follows the bar''s of July 3.'
+    src:
+      c: 6bbbf852
+      rows:
+        - 'w.civil-rights-rules-hearings-hr-7152 396, 399–400: ?'
+        - 'via x.1963.american-legion-danville-resolution: 1'
+    tags: [name:daniel-wilbur-c, name:julian-r-stinson, name:t-edward-temple, name:a-m-aiken, state:va, city:danville, a:place:danville]
+  - id: cal.1963-07.civil-rights-bill-2
+    when: July
+    date: 1963-07
+    place: washington
+    thread: civil-rights-bill
+    c: 'Halpern testifies before the House Judiciary subcommittee: the discontent over segregation and token integration an upheaval like a moral revolution, North and South, from sit-ins and freedom rides to mass demonstrations, lawful protest against an injustice Americans took for granted. He asks the bill strengthened.'
+    n: '[[w.civil-rights-rules-hearings-hr-7152]], pt. 2, 603–04. Halpern: "last July". See [[cal.1963-06-20.civil-rights-bill]]. Names: Halpern.'
+    tags: [name:halpern-seymour]
