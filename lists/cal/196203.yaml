@@ -625,8 +625,15 @@ entries:
     also: [britain, defense]
     follows:
       - cal.1962-02-19.europe-and-the-alliance-6
-    c: Britain lays its proposal for a NATO Nuclear Committee.
-    n: '[[w.akten-zur-auswartigen-politik]], no. 81, 413 n.14. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: VS-Bd. 1997 (201) (cited there). Check: the place.'
+    c: Britain lays its proposal for a NATO Nuclear Committee.{1} The British representative hands the paper to the North Atlantic Council; it proposes a permanent committee to study nuclear strategy, to receive general information, share in managing weapons assigned to NATO and be consulted on their deployment.{2}
+    n: '[[w.akten-zur-auswartigen-politik]], no. 81, 413 n.14. [[w.ddf-1962]], I, no. 186, 626 n.1. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: VS-Bd. 1997 (201) (cited there). Check: the place.'
+    src:
+      c: e9f5c546
+      rows:
+        - 'w.akten-zur-auswartigen-politik no. 81, 413 n.14: 1'
+        - 'w.ddf-1962 I, no. 186, 626 n.1: 2'
+    tags: [polity:uk]
+    aliases: [cal.1962-03-02.europe-and-the-alliance-2]
   - id: cal.1962-03-02.west-germany
     when: Mar. 2
     date: '1962-03-02'
@@ -6558,6 +6565,15 @@ entries:
     c: 'Mende, the FDP chairman, with Kennedy: asked what the West should do if Geneva fails, how far to concede on recognizing the zone and the Oder–Neisse line, and whether West Germans would bear a war over Berlin, Mende answers in the government''s line: the zone regime, a system of slavery, borne at most; little hope the border would ever change, its acceptance conceivable only with reunification, not for a shaky status quo; most would defend their freedom and West Berlin''s. Mende was in the U.S. Mar. 19–28.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 150, 716 n.17 (Grewe''s telegram of Mar. 20). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Mende, Kennedy.'
     tags: [name:mende-erich, name:kennedy-john-f]
+  - id: cal.1962-03-19.berlin-and-vienna-6
+    when: Mar. 19
+    date: '1962-03-19'
+    place: paris
+    thread: berlin-and-vienna
+    also: [france, defense]
+    c: Paris. Froment-Meurice writes a note for Laloy on BQD-CC-11, which lists military counter-measures that could be taken fairly easily against harassment of access short of blockade.
+    n: '[[w.ddf-1962]], I, no. 183, 596 n.2. Made public: [[w.ddf-1962]] (1998). Names: Froment-Meurice, Laloy.'
+    tags: [name:froment-meurice-henri, name:laloy-jean-leonard]
   - id: cal.1962-03-20.soviet-union-space
     when: Mar. 20
     date: '1962-03-20'
@@ -7086,6 +7102,17 @@ entries:
     c: 'Bach from Hong Kong: recovering Taiwan rules China''s policy and clashes head-on with American defense interests; Moscow has never promised support for it, and Soviet arms would not let China mount large landings. China wants Moscow–Washington tension kept at boiling point and stirs Berlin and East Germany so that Moscow cannot settle acceptably.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 205, 922 nn.9, 11. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Bach.'
     tags: [name:franz-josef-bach]
+  - id: cal.1962-03-20.berlin-and-vienna-5
+    when: Mar. 20–23
+    date: '1962-03-20'
+    place:
+      - washington
+      - paris
+    thread: berlin-and-vienna
+    also: [france, defense]
+    c: The French embassy in Washington (Mar. 20–21) and the French representative to the North Atlantic Council (Mar. 23) report on the naval counter-measures the United States proposes.
+    n: '[[w.ddf-1962]], I, no. 183, 596 n.2. Made public: [[w.ddf-1962]] (1998).'
+    tags: [polity:fr]
   - id: cal.1962-03-21.defense
     when: Mar. 21
     date: '1962-03-21'
@@ -7730,21 +7757,22 @@ entries:
     date: '1962-03-22'
     place: geneva
     thread: berlin-and-vienna
-    also: [soviet-union]
+    also: [soviet-union, testing]
     follows:
       - cal.1962-03-20.berlin-and-vienna
-    c: 'Geneva: Rusk hands Gromyko the American "Draft principles" on Berlin, Germany, non-proliferation and nonaggression, with a committee of foreign ministers'' deputies, France and Britain invited, to carry the talks on, and interim steps. Three technical commissions fall under reunification, contacts in culture and technology standing for free movement. Kohler: nothing in it but what was agreed with Bonn. Hase finds little to object to.{1} By Rusk''s account of May 3, the Americans'' ground on Berlin: no accord being possible on liquidating the war''s aftermath in Germany, and certain facts, the allied presence in West Berlin among them, to be recognized by both sides, the question is how to organize the disagreement.{2}'
-    n: '[[w.ddf-1962]], I, no. 113, 370 n.3, 372 n.3 (the paper handed); [[w.akten-zur-auswartigen-politik]], no. 109, 537 n.16 (the paper handed); [[w.akten-zur-auswartigen-politik]], no. 140, 666 n.4 (Hase''s telegram of Mar. 23 among it). [[w.ddf-1962]], I, no. 140, 455 and n.3. [[w.ddf-1962]], I, no. 172, 569 n.7 (the day of the talk). Made public: [[w.ddf-1962]] (1998). Names: Gromyko, Rusk, Kohler, Hase.'
+    c: 'Geneva: Rusk hands Gromyko the American "Draft principles" on Berlin, Germany, non-proliferation and nonaggression, with a committee of foreign ministers'' deputies, France and Britain invited, to carry the talks on, and interim steps. Three technical commissions fall under reunification, contacts in culture and technology standing for free movement. Kohler: nothing in it but what was agreed with Bonn. Hase finds little to object to.{1} By Rusk''s account of May 3, the Americans'' ground on Berlin: no accord being possible on liquidating the war''s aftermath in Germany, and certain facts, the allied presence in West Berlin among them, to be recognized by both sides, the question is how to organize the disagreement.{2} By the French Direction of Political Affairs'' note of June 19, the written paper has Rusk accept that commitments on the German frontiers, non-distribution of nuclear weapons and non-aggression between the western and eastern alliances may be considered, in return for internationalized access to Berlin with the three powers'' troops staying.{3}'
+    n: '[[w.ddf-1962]], I, no. 113, 370 n.3, 372 n.3 (the paper handed); [[w.akten-zur-auswartigen-politik]], no. 109, 537 n.16 (the paper handed); [[w.akten-zur-auswartigen-politik]], no. 140, 666 n.4 (Hase''s telegram of Mar. 23 among it). [[w.ddf-1962]], I, no. 140, 455 and n.3. [[w.ddf-1962]], I, no. 172, 569 n.7 (the day of the talk). [[w.ddf-1962]], I, no. 183, 595 and 595 n.2. Made public: [[w.ddf-1962]] (1998). Names: Gromyko, Rusk, Kohler, Hase.'
     src:
-      c: 096b3fbe
+      c: 097c2d45
       rows:
         - 'w.ddf-1962 I, no. 113, 370 n.3, 372 n.3: ?'
         - 'w.akten-zur-auswartigen-politik no. 109, 537 n.16: ?'
         - 'w.akten-zur-auswartigen-politik no. 140, 666 n.4: ?'
         - 'w.ddf-1962 I, no. 140, 455 and n.3: 2'
         - 'w.ddf-1962 I, no. 172, 569 n.7: ?'
+        - 'w.ddf-1962 I, no. 183, 595 and 595 n.2: 3'
     tags: [name:rusk-dean, name:gromyko-andrei, name:kohler-foy-d, name:karl-gunther-von-hase]
-    aliases: [cal.1962-03-22.berlin-and-vienna-2, cal.1962-03-22.berlin-and-vienna-3, cal.1962-03-22.berlin-and-vienna-4]
+    aliases: [cal.1962-03-22.berlin-and-vienna-2, cal.1962-03-22.berlin-and-vienna-3, cal.1962-03-22.berlin-and-vienna-4, cal.1962-03-22.berlin-and-vienna-5]
   - id: cal.1962-03-22.west-germany
     when: Mar. 22
     date: '1962-03-22'
@@ -9070,6 +9098,15 @@ entries:
     c: Klaiber, ambassador in Rome, reports that Italy's presidential election will fall between Apr. 11 and May 11, the last 30 days of Gronchi's term, sworn in May 11, 1955.
     n: '[[w.akten-zur-auswartigen-politik]], no. 153, 734 n.21. To check: Klaiber, Rome, Schriftbericht no. 490, Mar. 27, 1962, B 24 (Referat 204), Bd. 449 (cited by AAPD at 734 n.21). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Klaiber, Gronchi.'
     tags: [name:manfred-klaiber, name:gronchi-giovanni]
+  - id: cal.1962-03-27.berlin-and-vienna-4
+    when: Mar. 27
+    date: '1962-03-27'
+    place: paris
+    thread: berlin-and-vienna
+    also: [france, defense]
+    c: 'Paris to Washington: the French government approves in principle the three naval counter-measures proposed: pursuit, surveillance and naval exercises in preselected zones.'
+    n: '[[w.ddf-1962]], I, no. 183, 596 n.2. Made public: [[w.ddf-1962]] (1998).'
+    tags: [polity:fr]
   - id: cal.1962-03-28.opinion
     when: Mar. 28
     date: '1962-03-28'
@@ -9286,6 +9323,15 @@ entries:
     c: 'Groepper: the West has rightly preferred better relations with the Soviet Union; it should also consider whether lessening Peking''s isolation would not be a political gain for the West.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 205, 925 n.20. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Groepper. Check: the place.'
     tags: [name:groepper-horst]
+  - id: cal.1962-03-28.berlin-and-vienna
+    when: Mar. 28
+    date: '1962-03-28'
+    place: paris
+    thread: berlin-and-vienna
+    also: [france, defense]
+    c: Paris. Jean Mille, of the Central Europe section, writes a note on naval counter-measures.
+    n: '[[w.ddf-1962]], I, no. 183, 596 n.2. Made public: [[w.ddf-1962]] (1998). To check: the note, "Des contre-mesures navales", not printed. Names: Mille.'
+    tags: [name:jean-mille]
   - id: cal.1962-03-29.latin-america
     when: Mar. 29
     date: '1962-03-29'

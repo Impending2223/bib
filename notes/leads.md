@@ -4092,3 +4092,9 @@ Undated in the book, for another source:
 - The days of the London talks on the Congo (cal.1962-05-14.congo).
 - Von Horn's appointment, July 19, 1960 in the editors' note (cal.1960-07-16.congo-3).
 - Doc. 165 dates the New Caledonia elections April 1961 in its text and Apr. 15, 1962 in its note.
+
+## DDF 1962, I, nos. 179-188 (ddf-1962-1-r08, merged Dec. 23, 2026; nos. 180, 181 and 184 not on the run's list)
+
+- Pompidou's investiture debate (April 1962): DDF 1962, I, 641 n.1 sends to L'Année politique 1962, p. 50 (cal.1962-06-20.france-7).
+- Gizenga: the announcement of his death (DDF 1962, I, 612 n.1) is dated only June (cal.1962-06.congo).
+- The unprinted telegrams and notes the volume's notes name (the witness rows): French Foreign Ministry archives.
