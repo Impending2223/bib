@@ -22,6 +22,12 @@ Where the book differs from the calendar (Checks in the patch): it dates Executi
 
 90 new. Existing entries: 05-18-1963 Alabama revised (the memorandum read, the Redstone remarks told), Sept. 9 and Sept. 6, 1963 added to, and cites, names and Checks on others. People rows added to `sources/people.yaml`: arthur-pilling, bart-slattery, ben-a-franklin, charlie-smoot, clyde-foster, david-m-mcglathery, donald-k-slayton, e-j-spielman, frank-r-albert, fred-schultz, glenn-hearn, james-s-mcdonnell, joe-d-haynes, john-houbolt, joseph-ben-curry, joseph-f-shea, kurt-h-debus, l-c-mcmillan, l-w-vogel, laurence-mallinckrodt, milton-k-cummings, nathan-m-pusey, ray-kline, richard-d-morrison, richard-haley, robert-r-gilruth, sonnie-w-hereford-iv, thomas-w-martin, kenneth-s-pitzer.
 
+## The second reader and the merge (Dec. 23, 2026)
+
+A Haiku reader read pp. 58-59 and 116-125 with their notes separately (patch `2026-12-22-huntsville-haiku`, 33 new entries). The merger paired them with the Sonnet entries by page and day: one stands as a new entry (the Florence remark, `cal.1964-10.alabama-3`); the rest tell units already in, and give two additions (p. 131 n.19; p. 121, the July 2 Cabinet meeting) and a Check ("JW"). Its witness rows repeated rows already registered and were dropped. Its 1973 figure (5.19 percent) is outside the span (C3).
+
+Settled on the page images by the merger: p. 131 n.32 gives the Florence remark under the Oct. 1964 tour (and also cites the *Huntsville Times*, Jan. 19, 1967), so it left `cal.1967-01-19.civil-rights-the-executive`; p. 122 puts Mayor Hearn's committee after Webb's October 1964 visit (the entry's `at` moved to before December). `cal.1962-07.space` was folded into `cal.1962-06-22.space`.
+
 ## Passed over
 
 | Page | Date | Unit | Ground |
@@ -46,3 +52,6 @@ Where the book differs from the calendar (Checks in the patch): it dates Executi
 - Webb and von Braun's recorded conversation before the June 8, 1965, tour (PBS): find the recording or transcript; Kenworthy, *New York Times*.
 - Miles College physics building and the *Jet* and *Defender* coverage; George Low's remarks; von Braun's request to the legislature for the university center: the pages read give no day; find one.
 - The Encyclopedia of Alabama's claim of a federal threat to move Marshall: no official record seen.
+- From the second reader: whether the three entries `cal.1963-05-18.alabama`, `cal.1963-09-09.alabama`, `cal.1963-09-06.alabama-schools` have more in Dunar beyond the pages read (pp. 126-131 unread).
+- From the second reader: the date of Johnson's directive that set up the June 18, 1963, agencies' meeting.
+- From the merger: p. 131 n.19, Cummings "later" founded the Huntsville-Madison County Community Action Committee and was its first chairman; the year is not given.

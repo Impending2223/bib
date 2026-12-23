@@ -2602,3 +2602,16 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - Thip Southivong Norath (`cal.1960-04-08.laos-14`) and Thong Southivongnorath (`cal.1960-08-18.laos-10`): whether related or one man.
 - U Nyun's cable UNAFE 742 (Hammarskjöld papers, 004351559,7000004, pp. 60-61) has units of Sept. 12, 1960 on p. 61 (Thanat, Pote Sarasin, Konthi, Vientiane radio) not checked against the calendar.
 - Some notes print a cite or a "Check:" twice, left by earlier merges (`cal.1960-08-23.laos-2` among others): a script on `n` would find them. `cal.1960-05-12.laos` cites Rust, 165, twice.
+
+### Huntsville and Marshall (patches `2026-12-22-huntsville-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
+
+- army.mil article 114900 (Kennedy at Redstone, the senators on the flight) and *Air & Space*, "How NASA Joined the Civil Rights Revolution" (the January 1964 hires, the contractors' group): HTTP 403.
+- Global Nonviolent Action Database, Huntsville 1962 (Hank Thomas's arrival Jan. 3; the signs down in June): connection reset; `cal.1962-01.sit-ins`.
+- *Southern School News*, July 1963, 5 (browser check only): Wallace's statement of June 12 on the Huntsville Center; `cal.1963-06-13.desegregation-schools`.
+- Judge Grooms's order of May 21, 1963, on McGlathery: find the order or a newspaper of May 22.
+- King Papers Project, Mar. 19, 1962, not searched; the Clio caption gives King's letter of advice no day; `cal.1962-03-19.king`.
+- Webb and von Braun's recorded conversation before the June 8, 1965, tour (PBS): find the recording or transcript.
+- The Miles College physics building and the *Jet* and *Defender* coverage; George Low's remarks; von Braun's request to the legislature for the university center: the pages read give no day.
+- The Encyclopedia of Alabama's claim of a federal threat to move Marshall: no official record seen.
+- The date of Johnson's directive behind `cal.1963-06-18.civil-rights-the-executive`.
+- Cummings's later founding of the Huntsville-Madison County Community Action Committee (Dunar and Waring, 131 n.19; year not given).
