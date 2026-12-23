@@ -124,3 +124,4 @@ The general rule for choosing an entry's threads is `rules/content.md`, C4. Thes
 - `seato`: top level: the Organization itself, its councils, its members' part in it and its economic work. The war stays in the `vietnam` threads, Laos in `laos`.
 - `vatican`: top level: the Pope and the Holy See as a government, its dealings abroad.
 - `sweden`: top level: Sweden's government and its dealings abroad; its mediation with Hanoi (Aspen) stays in `vietnam-diplomacy` with `also: sweden`.
+- `middle-east-gulf`: under `middle-east`: the lower Gulf (Bahrain, Qatar, the Trucial States, Muscat and Oman), their rulers and governments, and Britain's place there; Kuwait keeps `middle-east-kuwait`, Aden and South Arabia `middle-east-south-arabia`.
