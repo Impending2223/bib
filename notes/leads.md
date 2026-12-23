@@ -3608,3 +3608,10 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - Halberstam, *New York Times*, May 14, 1963: that it is the article III 135 means.
 - The day of Ball's approval (X-XII supp., doc. 206; `cal.1963-05-22.latin-america-mexico`) and of the Buddhist leaders' press conference (III 131; `cal.1963-05-18.vietnam-saigon-5`).
 - The days of the Hyannis Port talk of Kennedy and Pearson: the Public Papers; `cal.1963-05-22.canada-4`, dated by Butterworth's report of May 22.
+## Documents diplomatiques français, 1962, I, first part (ddf-1962-1-r01, Sonnet and Haiku readers, merged Dec. 23, 2026)
+### Sources not reached
+- DDF 1961, I, no. 8 (Casablanca) and II, nos. 98, 99, 167: named by the volume's notes, not read: `cal.1961-01-03.africa-3`, `cal.1961-09-01.africa-algeria-morocco-2`, `cal.1961-11-08.vietnam-2`.
+### To settle
+- The Cairo meeting preparing Belgrade: DDF 1962, I, no. 2, 5 gives February; remembered, not checked: June 1961 (`cal.1961-02.africa-algeria-morocco-2`; DDF 1961, II, nos. 98-99).
+- The Dar es Salaam conference of African peoples, Jan. 1961: the volume's list alone gives it; place and month unchecked (`cal.1961-01.africa-3`).
+- The number of the Addis Ababa conference of June 1960: DDF 1962, I, no. 2, 4 n. calls it the second, the line the third (`cal.1960-06-14.africa`).
