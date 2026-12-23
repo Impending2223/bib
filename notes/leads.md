@@ -3399,6 +3399,21 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - Jusuf, the Indonesian minister of `cal.1967-10-12.indonesia` (row `minister-jusuf`): full name not given.
 #### Threads
 - Wanted: Andorra (`cal.1967-10-22.france`, `cal.1967-10-23.france`), Belgium (`cal.1967-11-08.france`), India (`cal.1967-05-11.south-asia`).
+## FRUS documents of May 5-9, 1961 (frus-1961-05-2, Sonnet and Haiku readers, merged Dec. 23, 2026)
+- `cal.1961-05-04.laos`, `cal.1961-05-06.laos-4`: whether the May 4 State-Defense draft of FRUS XXIV, doc. 82, is the draft plan of the May 4 entry (`perhaps`); Kennedy Library, NSF, Countries, Laos.
+- `cal.1961-05-19.vietnam-2`, `cal.1961-05-05.thailand-3`: FRUS XXIII, doc. 404 n.2, gives an NSC meeting of May 19 on Vietnam (the 484th) and a presidential approval of May 5; they do not agree well; check the NSC file.
+- `cal.1961-05-04.vietnam-6`: Harriman's telegram 1473 (Declassified Documents, 1975, p. 318B), not read.
+- `cal.1961-05-06.middle-east-2`: the draft letters and inserts are in the FRUS XVII supplement, not read; the letter to Nasser is XVII, doc. 47.
+- `cal.1961-05-05.korea`, `cal.1961-05-04.middle-east`: FRUS X, doc. 205, gives NSC Actions 2420 and 2421 by heading only.
+## *Cankao xiaoxi*, Feb. 6 and 7, 1960 (patches `2026-12-23-ckxx-1960-02-06-sonnet` and `-haiku`; merged Dec. 23, 2026)
+### Sources not reached
+- India's reply of Feb. 5: the Ministry's White Paper, to settle whether the note and Nehru's letter are one delivery (`cal.1960-02-05.south-asia`, `cal.1960-02-05.china-leadership`).
+- The Congolese parties' communiqué: *Le Drapeau Rouge*, Jan. 29, for the day it was issued (`cal.1960-01-29.congo`).
+- The originals behind the reprints: Constantine Brown, *Evening Star*, Jan. 26; Francis Stevens, *U.S. News & World Report*, Feb. 1; *Christian Science Monitor*, Jan. 13; George Anderson, *Combat*, Feb. 1.
+- The agency originals (Reuters, AFP, UPI, AP, Kyodo, VOA, Antara, the Indian and Pakistani papers) are not held.
+### Names and titles to find
+- 塞尔 (taken as Robert H. Thayer), 哈苏纳 (Hassouna), 豪尔 (the Brazilian deputy), 皮纳 (the new Dominican minister), 谢尔诺夫 (Chernov); 希勒, 披治, 艾斯汀 (the health forecasters); the papers named only in Chinese (团结报, 印度民族日报, 今天报, 领袖报, 国民报, 红旗报, 新生晚报, 大晚报, 工商晚报, 星岛晚报).
+- `cal.1960-02-02.canada`: the page names the 加拿大劳工进步党 (Labor-Progressive Party) as one of the two guiding bodies; the line has the Canadian Labour Congress.
 ### Witcover, *Resurrection of Richard Nixon*, pp. 13-82 (patches `2026-12-22-b18-witcover-res-1-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
 - The psychoanalysis suggestion about Nixon and its denial, late 1962 to 1968 (34): no day or year.
 - The Jan. 1964 Minnesota Poll and Harris Survey (70; `cal.1964-01.opinion-2`, `-3`): the polls' own releases.
@@ -3644,7 +3659,7 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - Identities not settled: the NATO acting Secretary General "Roberts" (XIII, doc. 139); "Ambassador Stewart" (XXXII, doc. 163); "Thompson", who set out the Cambodian invitation for Komer (XXVII, doc. 178 n.2); "General Peterson" of the Iran survey (XXII, doc. 123).
 ## FRUS reading list 1966-03-3 (frus-1966-03-3, both readers, merged Dec. 23, 2026)
 - The draft statement before Johnson on NATO and France on the morning of Mar. 16 is not found, probably a draft of doc. 146 (XIII, doc. 143 n.2); no record of the 11:05 a.m. meeting (cal.1966-03-16.france-2).
-- Valenti's handwritten notes, the only record of the Mar. 17 meeting on the reply to de Gaulle (XIII, doc. 143): LBJ Library (cal.1966-03-17.france).
+- Valenti's handwritten notes, the only record of the Mar. 17 meeting on the reply to de Gaulle (XIII, doc. 143): LBJ Library (cal.1966-03-17.france-5).
 - Not declassified: Taylor to U. Alexis Johnson, Mar. 22 (XXXIII, doc. 248); Komer to Johnson, Mar. 23 (XXV, doc. 302).
 - Given by surname or title alone: General Chae and General Rhee (XXIX, pt. 1, doc. 82); Shami (XXI, doc. 394). The Sultan of XXVI, doc. 204 is taken for Hamengkubuwono IX, which the document does not say.
 ## FRUS reading list 1966-03-4 (frus-1966-03-4, both readers, merged Dec. 23, 2026)
@@ -3688,6 +3703,101 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - The Washington Assessment Team's report on Central America (XII, doc. 84 n.2, not found): `cal.1961-04.latin-america-2`.
 ### Names not settled
 - "Moore of Wilson Packing Co.", de la Torre (XII, doc. 173) and Sengier (XX, doc. 125): first names not given; `cal.1961-09-26.latin-america-2`, `cal.1961-09-27.latin-america-3`, `cal.1961-09-27.congo`.
+## Documents diplomatiques français 1960, tome I, nos. 151-174 (ddf-1960-1f, merged Dec. 23, 2026)
+### Not held
+- Unprinted papers the notes name (witness rows): Washington telegrams 1666-1671 (Mar. 23), 1885-1887 (Apr. 4), 1984-1986 (Apr. 10) and 1547-1549 (Mar. 16); Alphand's letter of Mar. 25; Paris telegrams 4709-4710 (Apr. 5) and 1384-1387 (Apr. 9); the Apr. 7 notes for the McCone audience; the Saigon embassy note of Apr. 12 and Manac'h's letter of Apr. 19; Rabat telegrams 1669-1673 (Mar. 28) and 1845-1847 (Apr. 11); Tunis telegrams 1433-1448 (Apr. 14); the GPRA communiqué of Apr. 11.
+### To settle
+- `cal.1960-04-05.europe-and-the-alliance-3`: the record gives two statements of the French position on the influence mines (DDF I, no. 153, 419-20); PREM 11/3001 for the British account.
+- `cal.1960-04-15.australia-new-zealand-2`: the record makes China three times the Soviet area (no. 174, 497); a New Zealand account of the audience.
+- `cal.1960-04-03.cambodia`: DDF gives King Suramarit's death as Apr. 5 (no. 165, 458 n.2), Chen Yi condoles on Apr. 3; a Cambodian record would settle it.
+- `cal.1960-04-11.vietnam-4`: the Senate committee speaker printed as "Pearson" (no. 165, 459).
+- `cal.1960-04-13.berlin-and-vienna-3`: "solution C" is annexed to the DDF record (no. 170, 480); whether FRUS 1958-60, IX, doc. 123 gives the same text.
+- `cal.1960-04-12.south-asia-2`: whether FRUS 1958-60, IX, doc. 121 has all DDF no. 170, 475-76 gives on India's reactor (the entry's Made public rests on FRUS).
+- `cal.1960-03-28.morocco`: "M. Brent", director of the I.C.A. mission in Morocco; neither the note nor the volume's index gives a given name.
+## Akten zur Auswärtigen Politik der Bundesrepublik Deutschland 1961, nos. 83-109 (aapd-1961-3, Sonnet and Haiku readers, merged Dec. 23, 2026)
+### Not held
+- Adenauer, *Erinnerungen* 1959-1963, 91-98 (the talk with Kennedy of Apr. 12).
+- Grewe, *Rückblenden*, 464 (Brentano with Rusk, Apr. 12).
+- Brandt, *Begegnungen*, 85-90 (Mar. 13).
+- DzD IV/6, 428-435: Brandt's statement and the *Meet the Press* transcript of Mar. 13.
+- FRUS 1961-63, Western Europe and Berlin, microfiche supplement, docs. 57 (Brandt with Rusk, Mar. 14) and 58 (Acheson to Kennedy, Apr. 3).
+- Stikker, *Bausteine*, 383-387.
+- The Strauss memorandum of Apr. 6, 1961 (VS-Bd. 1996 (301); [[w.aapd-1961]], no. 104, 484-485); the German planning files of Grewe's Berlin telegrams (B 130, Bd. 3586 A (II 1); Bd. 2266 B (I A 5); nos. 97, 103 n.21).
+### For a later run
+- [[w.aapd-1961]], no. 100 (Finletter in the NATO Council, Mar. 29) and no. 76 n.9 (the European Parliament's proposal of May 17, 1960).
+- [[w.aapd-1961]], nos. 85 n.13 (the working group's report of Mar. 24, `cal.1961-03-24.europe-and-the-alliance`) and 139-142 (the Oslo meeting of May 8-10, `cal.1961-05-08.europe-and-the-alliance`).
+## de Gaulle, *Lettres, notes et carnets*, t. 11, July-December 1966 (lnc-11-1966, Sonnet, merged Dec. 23, 2026; notes/book-checks/lnc-11-1966-sonnet.md)
+### Not held
+- `cal.1966-07-03.testing`: the first French test in the Pacific, July 1966, its day and kind, against the chronology's "first H-bomb" of July 3; a primary record of the French test center.
+- `cal.1966-11-03.laos`: Clarac's telegram on Kong Le's asking asylum at Bangkok (n.22; witness x.1966-11.clarac-telegram-on-kong-le-asylum): the place and day.
+### To settle
+- Undated in the editor's notes 4, 13, 15, 24, 28, 29, 36, 37: d'Astier a "progressive" journalist; Auburtin's works on de Gaulle; Perroux's standing; Dansette on the ORTF program committee; Levy-Solal the family's doctor; Charles-Roux at *Elle* and *Vogue* and with Druon on *Les Rois maudits*; Conte a former deputy and secretary of state.
+- Given names not in the volume: Dauge, Dlimi, Mondjo, Picquet, Tirant.
+- No thread yet for Denmark (`cal.1966-10-04.france`); Dahomey, Togo, Upper Volta, Chad, the Central African Republic, Senegal, Niger, Cameroon, Madagascar, Gabon and Congo (Brazzaville) wait under Africa.
+## Akten zur Auswärtigen Politik der Bundesrepublik Deutschland 1961, nos. 115-140 (aapd-1961-4, Sonnet and Haiku readers, merged Dec. 23, 2026)
+### Not held
+- Kroll, *Lebenserinnerungen*, 483-87, and *Chruschtschows Westpolitik*, III, 135-51 (the Gagra talk; [[w.aapd-1961]], no. 124, 562 n.3).
+- Grewe, *Rückblenden*, 464-68, and FRUS 1961-63, XIV, doc. 18 (no. 134, 593 n.2).
+- FRUS 1961-63, XIV, doc. 23; Microfiche Supplement, docs. 1 and 64; DDF 1961, I, 531-35, 578-80, 592-95 (the three powers' planning and the Oslo talk; no. 137, 607 n.2, 608 n.5).
+- DzD IV/6, 550 (Khrushchev to Lippmann; no. 139, 617 n.5).
+- *The Times*, May 2, 1961, 13, "NATO Under Fire From Inside" (no. 132, 588 n.9).
+- Carstens's minute StS 22/61 of Apr. 20 and Ritter's note of May 3 (no. 127, 574 nn.2-3); Grewe's telegrams 991 (May 2) and 1105 (May 17) (no. 137, 607 n.3); Brentano's Drahtbericht 64 from Oslo (no. 139, 617 n.4). Known from the edition's notes only.
+### For a later run
+- The day of the American-Soviet agreement to resume the Ten-Nation Committee on July 30 (no. 140, 623 n.7; Dok. 83, n.16): the disarmament entries of Mar. 30 may take it.
+- [[w.aapd-1961]], nos. 141-142 (the sessions of May 9 at Oslo; no. 140, 630 n.33).
+- [[w.aapd-1961]], no. 126 (Jansen on Portugal, Apr. 28): only its note 20 is told (`cal.1961-05-03.west-germany`).
+- [[w.aapd-1961]], no. 133 (Duckwitz against aid to Israel): only its notes 14-15 are told (`cal.1961-05-06.west-germany`, `cal.1961-05-23.west-germany`).
+- *Auswärtiger Ausschuß 1957-1961*, 1197-1201 (the secret sitting of Apr. 27; no. 124, 565 n.15): check the card before citing.
+## Documents diplomatiques français 1960, tome I, nos. 141-149 (ddf-1960-1e, merged Dec. 23, 2026)
+### Not held
+- Unprinted: the Moscow telegrams of Mar. 31, Apr. 1, 5, 22 and June 16 (no. 148 nn.), the NATO mission telegrams 173, 195 and 211 (no. 149 nn.), the instruction of Mar. 29 to Tunis (no. 141 n.3): witness rows filed.
+- The book on Khrushchev's visit to France and its title (no. 148, 406 n.2).
+### To settle
+- `cal.1960-04-02.europe-and-the-alliance-france`, `cal.1960-04-02.france-5`: the writer and day of the margin notes on the atomic accord as filed (no. 146, 401 nn.1-2, 402 n.1).
+- `cal.1960-04-01.guinea`: the day of the Guinean money reform and of the Community states' protest on coffee (no. 146, 391; "a month ago", "a few days ago").
+- `cal.1960-03-28.europe-and-the-alliance-france` and `-2` ("no meeting of minds in the first conversation" on Germany): the French record has no Germany talk on Mar. 23, so the first conversation on Germany is Mar. 24's.
+- `cal.1960-04-03.europe-and-the-alliance-france`: the day of the communiqué (the volume prints it dated Apr. 2, no. 146, 396; FRUS 1958-60, IX, doc. 122 n.3 gives Apr. 3).
+## de Gaulle, *Lettres, notes et carnets*, t. 9, the year 1961 (lnc-09-1961, Sonnet, merged Dec. 23, 2026; notes/book-checks/lnc-09-1961-sonnet.md)
+- The fourth French nuclear test (de Gaulle to Macmillan, May 1, `cal.1961-05-01.testing`): its date and a French record of it.
+- The Kurdish insurrection in Iraq (the chronology, 411; `cal.1961-06.iraq`): only the month; a day and a fuller record.
+- `cal.1961-04-26.africa-algeria-morocco-3`: Zeller's day of surrender (the introduction, 14, has him with Challe; the chronology, 410, names Challe alone).
+- `cal.1961-09-29.tunisia`: Paris (the volume, 12) or Bizerte (FRUS 1961-63, XXI, doc. 179 n.2) as the place of signature.
+## Akten zur Auswärtigen Politik der Bundesrepublik Deutschland 1961, nos. 147-162 (order 1; aapd-1961-5, Sonnet, merged Dec. 23, 2026)
+### Not held
+- The PA/AA files (B 130, B 150, VS-Bd., B 32 and others) and the Stiftung Bundeskanzler-Adenauer-Haus Bestand III/50 and III/59 named by the notes: each is a "To check:" on its entry and a witness row.
+- DBPO III/VI, doc. 222 (Thompson's briefing, May 25); *Dokumente zur Europäischen Sicherheitspolitik*, ch. 10, doc. 16 (Kissinger and de Rose).
+- Adenauer, *Briefe 1959-1961*, 278-79, 282 (nos. 156, 162), a work not in the series.
+### To settle
+- Which Alsop wrote "The Two-Headed Monster" (Feb. 15, 1961; no. 162, 727 n.28).
+- Michajlow of the Soviet embassy in East Berlin: no first name in the volume's index, so no row in `sources/people.yaml` and no name tag (`cal.1961-06-05.berlin-and-vienna-3`).
+- Kroll calls Thompson's talk with Khrushchev "yesterday" on May 25; the note dates it May 23 (no. 161, 718 n.2).
+- The Novosibirsk talk is Mar. 9 by the notes, Mar. 10 by Grewe (no. 162, 727).
+## Documents diplomatiques français 1960, tome I, nos. 175-206 (order 1; ddf-1960-1g, Sonnet, merged Dec. 23, 2026; notes/book-checks/ddf-1960-1g-sonnet.md)
+### To settle
+- `cal.1960-04-14.elections-1960-nixon`: the note dates the telegram Apr. 8 and the reception Apr. 14 (no. 204, 569 n.1); Washington telegrams 2150-2154.
+- `cal.1960-04-25.soviet-union-2`: the note dates the Baku speech Apr. 24, the telegrams Apr. 25.
+- `cal.1960-04-27.czechoslovakia`: the telegram of 8 a.m. speaks of that morning's talk as telegram 269, which no. 183 n.3 dates Apr. 16.
+- `cal.1960-05-02.tunisia`: the overflight "yesterday" may be May 1.
+- `cal.1960-05-27.africa-algeria-morocco`: whether the cantonal elections were held; *Année politique* 1960, 294-295.
+- `cal.1960-04-02.africa`: the day of the Mali accords (FRUS Apr. 2; DDF I, no. 206, 582 n.1, Apr. 4).
+### For a later run
+- DDF I, 562 n.1 (the footnote of no. 200, at 533 and 562): the Algerian Bureau's white paper in New York, May 6, and Bérard's comment on it, May 10; not yet told.
+## de Gaulle, *Lettres, notes et carnets*, t. 11, the year 1968 (lnc-11-1968, Sonnet, merged Dec. 23, 2026; notes/book-checks/lnc-11-1968-sonnet.md)
+### To settle
+- `cal.1968-09-04.congo`: the editor's note (1968 n.72) dates Kasavubu's deposition June 2, 1966; the calendar's `cal.1965-11-25.congo` has Mobutu's taking over on Nov. 25, 1965. No entry repeats the note's date.
+- `cal.1969-10-30.france`: the letter to Chevalier is printed among those of 1968 with the year 1969; the book's title is printed "Même à cheveux blancs", perhaps for "Môme". A facsimile or another printing.
+### For a later run
+- De Gaulle's speech at Villers-Cotterêts, July 1968 (added to `cal.1968-07-18.france`): text and day; [[w.gaulle-discours-et-messages-5]].
+- `cal.1968.middle-east`: who came from Lebanon to the Élysée in 1968 and when; the Élysée audiences, *Le Monde*.
+- The July 30 note as published in *Le Figaro*, Aug. 29, 1968: not read.
+- Colonel Rémy's article "Un vœu pour cette nouvelle année, le maréchal Pétain à Verdun" (1968 n.103): not found.
+## Akten zur Auswärtigen Politik der Bundesrepublik Deutschland 1961, nos. 164-204 (order 1; aapd-1961-6, Sonnet, merged Dec. 23, 2026; notes/book-checks/aapd-1961-6-sonnet.md)
+### Not held
+- PA/AA, B 130, VS-Bd., B 2 and department files cited by the notes: each is a "To check:" on its entry or a witness row.
+- FRUS 1961-63, XIV, docs. 42, 45, 46 and 49, and the Berlin microfiche supplement, doc. 76: named by the notes, not read in this run.
+### To settle
+- The hour of several acts of June 1961; the day of Sahm's marginal notes on no. 185.
+- `cal.1961-05-24.belgium`: King Baudouin's visit, May 24-27 (de Gaulle, *Lettres*, t. 9, 410) or May 23-25 (*Akten*, no. 185, 806 n.3).
 ## FRUS reading list 1963-05-1 (frus-1963-05-1, merged Dec. 23, 2026)
 - Vietnam: the reaction of Phillips and his staff to the agreement on control of counterinsurgency financing (III, doc. 101 n.5, pointed to by doc. 102 n.3); not in this list. cal.1963-05-01.vietnam-pacification.
 - Vietnam: the regional reports attached to Phillips's memorandum, not found (III, doc. 102 n.2; Hoover Institution, Lansdale Papers).
@@ -3741,9 +3851,8 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 ## Documents diplomatiques français, 1962, I, first part (ddf-1962-1-r01, Sonnet and Haiku readers, merged Dec. 23, 2026)
 ### Sources not reached
 - DDF 1961, I, no. 8 (Casablanca) and II, nos. 98, 99, 167: named by the volume's notes, not read: `cal.1961-01-03.africa-3`, `cal.1961-09-01.africa-algeria-morocco-2`, `cal.1961-11-08.vietnam-2`.
-### To settle
 - The Cairo meeting preparing Belgrade: DDF 1962, I, no. 2, 5 gives February; remembered, not checked: June 1961 (`cal.1961-02.africa-algeria-morocco-2`; DDF 1961, II, nos. 98-99).
-- The Dar es Salaam conference of African peoples, Jan. 1961: the volume's list alone gives it; place and month unchecked (`cal.1961-01.africa-3`).
+- The Dar es Salaam conference of African peoples, Jan. 1961: the volume's list alone gives it; place and month unchecked (`cal.1961-01.africa-4`).
 - The number of the Addis Ababa conference of June 1960: DDF 1962, I, no. 2, 4 n. calls it the second, the line the third (`cal.1960-06-14.africa`).
 ## FRUS Sept. 29-30, 1961 (frus-1961-09-10, Sonnet and Haiku readers, merged Dec. 23, 2026)
 - FRUS 1961-63, VI, doc. 21, the full text of Khrushchev's letter of Sept. 29, with the seven paragraphs on Laos that XIV, doc. 162 and VII, doc. 76 do not print (`cal.1961-09-29.soviet-union`).
@@ -4047,3 +4156,64 @@ Undated in the book, for another source:
 ### Sources not yet read
 - The days of the Senate's votes tabling the Commission on Equal Job Opportunity (48-38) and the desegregation aid (61-30) (cal.1960-07-29.republican-party-8): Voteview, 86th Congress, 1960.
 - Lodge's St. Patrick's dinner speech of Mar. 17 (cal.1960-03-17.elections-1960-religion) and his June remarks on the United Nations (cal.1960-06.united-nations): the *New York Times* for the days.
+## de Gaulle, *Lettres, notes et carnets*, 11: January to April 1969 (lnc-11-1969, Sonnet reader, merged Dec. 23, 2026)
+- 1969 n.47: the editor on de Gaulle's view of the voting age (twenty, or eighteen on emancipation or enlistment with consent), given as a standing view under no year or season (the Peyrefitte letter, cal.1969-03-24.france).
+- The Sudan coup of General Nemeiry, entered May 25 (cal.1969-05-25.africa; the chronology prints it under Apr. 25): the day wants a record, in a chronology of Sudan or FRUS 1969-76.
+- The Soames interview of Feb. 4, Wilson's disclosure of it and Nixon's visit of Feb. 28 to Mar. 2: FRUS 1969-76 (Western Europe), the *Public Papers* and Hansard, not read.
+- The speeches of 1969 (Jan. 31 to Feb. 2 in Brittany, Mar. 11, Apr. 10, Apr. 25): *Discours et messages*, V, not read.
+- Threads wanting: Sudan, Central African Republic, Mauritius, Madagascar (entries filed under Africa).
+## Documents diplomatiques français, 1960, I, nos. 221-235 (ddf-1960-1h, Sonnet reader, merged Dec. 23, 2026; notes/book-checks/ddf-1960-1h-sonnet.md)
+### Dates and figures to fix
+- The day of the sentences on Bachelard and Rossignol in Guinea (cal.1960-05.guinea-2): the Conakry telegrams of Apr. 21 and the July 19 circular (713-714) may give it.
+- The day, about March 1960, of the State Department's published documents on West Berlin (702; cal.1960-03.berlin-and-vienna): the Department's *Bulletin*.
+- The Polish deputy premier in Washington (652; cal.1960-05-15.west-germany-3): who, and when.
+### Sources to read
+- Guinea's answer to the chargé's communication (715): DDF 1960, I or II, later documents.
+## De Gaulle, Discours et messages, vol. IV, 1964 (discours-4-1964, Sonnet reader, merged Dec. 23, 2026; notes/book-checks/discours-4-1964-sonnet.md)
+### Records not yet read
+- Reynaud's letter to the Prime Minister, Jan. 11, 1960 (p. 165 n.4; cal.1960-01-11.france).
+- The Jeanneney commission's report, Dec. 1963 (p. 172 n.1; cal.1963-12.france-2).
+- *L'Express*'s "Monsieur X" articles, autumn 1963 (p. 182 n.1; cal.1963.france-3).
+- *Mémoires de guerre*, I and II, at the pages the volume's notes give (pp. 171, 200, 234, 244, 245).
+### Dates and facts to settle
+- King Hussein's visit: the letters' chronology has Nov. 11-19, the speeches welcome him at Orly Nov. 17 (cal.1964-11-11.middle-east).
+- The day of the Paris anniversary speech: the volume heads it Aug. 26, its headnote twenty years after the return to Paris (cal.1964-08-25.france).
+- The volume misdates Erhard's Washington stand (p. 230 n.2, "June 12, 1963"), the putsch against Diem (p. 236 n.1, "July 23, 1963") and Nassau (p. 229 n.4, "Dec. 21, 1965"); Checks on the entries.
+- The day the Franco-Mexican 750-million-franc credit agreement was signed (p. 193 n.5).
+- The day of the King of Laos's expected visit to Paris (p. 173).
+## Akten zur Auswärtigen Politik der Bundesrepublik Deutschland 1961, nos. 209-232 (aapd-1961-7, Sonnet reader, merged Dec. 23, 2026; notes/book-checks/aapd-1961-7-sonnet.md)
+### Records not yet read
+- AAPD 1961, no. 175: Rusk's information to the NATO Council, June 5 (p. 898 n.3; cal.1961-06-05.berlin-and-vienna-4).
+- FRUS 1961-63, XIII, docs. 108 and 110: Stikker in Washington, June 14-16 (p. 902 n.17; cal.1961-06-14.europe-and-the-alliance).
+- DzD IV/6, 1227-30: the West German answer of July 12 (p. 918 n.2; cal.1961-07-12.berlin-and-vienna-3).
+- The American memorandum on Berlin policy of July 21, and Grewe, *Rückblenden*, 484-86 (p. 979 n.3; cal.1961-07-21.berlin-and-vienna-2).
+- FRUS 1961-63, XIV, doc. 89, "Berlin: A Political Program": its day in July not given by the volume (p. 980 n.8; cal.1961-07.berlin-and-vienna-5).
+- Baring, *Außenpolitik in Adenauers Kanzlerdemokratie*, and Bundestag, Stenographische Berichte, XLIX, 9766 (p. 990 n.30).
+- The unread papers, speeches and studies the notes name are rows of the run's witness file.
+## Akten zur Auswärtigen Politik der Bundesrepublik Deutschland 1961, nos. 233-255 (aapd-1961-8, Sonnet reader, merged Dec. 23, 2026; notes/book-checks/aapd-1961-8-sonnet.md)
+### Records not yet read
+- AAPD 1961, no. 248, 1053-1054: Adenauer's note of the Aug. 3 talk at Cadenabbia with Strauss and Carstens (in no list of this run; nos. 258, 259 and 264 carry the sequels).
+- *Besondere Bemühungen*, 39-40: the release of Toussaint, Schmidt and Hitzegrad (cal.1961-12.czechoslovakia-2).
+- Adenauer, *Briefe 1959-1961*, 76-77 and 299; *Chruschtschows Westpolitik*, III, 314-355; *Ulbricht, Chruschtschow und die Mauer*, 93-94.
+- DDF 1961, II, 242-262, and FRUS 1961-63, XIV, docs. 95-97: the French and American records of the Aug. 5-6 meetings (cal.1961-08-05.berlin-and-vienna).
+- DzD IV/6, 1503 and 1529: the East Berlin decision of Aug. 4 and order of Aug. 9 (cal.1961-08-09.east-germany).
+## De Gaulle, Discours et messages, vol. 5, the year 1969 (discours-5-1969, Sonnet reader, merged Dec. 23, 2026; notes/book-checks/discours-5-1969-sonnet.md)
+- The toasts and speeches de Gaulle answers (Parodi, Bertoli, Nixon's replies): the volume gives none of their words.
+- *La Nation*, Feb. 27, 1969; the Council of Ministers' communiqué of Mar. 19; the Council of State's opinion on the referendum bill: registered, not held (`cal.1969-02-27.france-2`, `cal.1969-03-19.france-2`, `cal.1969-03-17.france`).
+- The president of the Franco-Soviet Grand Commission: the editor gives "M. Kirriline" (n.3), no first name (`cal.1969-01-07.france`).
+- The offices of Brezhnev, Kosygin and Podgorny (n.5): not dated by the editor.
+- Boganda and Dacko preceded Bokassa as President of the Central African Republic (n.16): no date given (`cal.1969-02-11.africa`).
+- Threads wanting: Mauritius and the Central African Republic; their entries are filed under `africa`.
+## De Gaulle, Discours et messages, vol. IV, 1965 (discours-4-1965, Sonnet reader, merged Dec. 23, 2026; notes/book-checks/discours-4-1965-sonnet.md)
+- The Vienna conference on color television: its date and outcome (p. 349 n.1; `cal.1965-03-22.soviet-union`).
+- The adjustment of the Common Market crisis in spring 1966 (p. 381 n.1), for the 1966 reader.
+## Documents diplomatiques français 1960, tome I, nos. 208-220 (ddf-1960-1i, Sonnet reader, merged Dec. 23, 2026; notes/book-checks/ddf-1960-1i-sonnet.md)
+### Records not yet read
+- Department of State *Bulletin*: the text of the statement of May 7 (cal.1960-05-07.soviet-union-u2-6).
+- The unprinted papers the notes name (Moscow 693-703, 1874-1879 and 1908-1911; Addis Ababa 338-341 and the Imperial Palace memorandum; the BERCON TRI-D papers, Bonn dispatch 773 and the 1959 airlift plans) are rows of the run's witness file.
+- The Commission's papers: who issued the May 2 note (cal.1960-05-02.european-community).
+- NATO: the date and record of the February meeting (cal.1960-02.europe-and-the-alliance-4).
+- Raoul-Duval's comments on the May 12 talk, promised for a later telegram (cal.1960-05-12.tunisia).
+### Dates and facts to settle
+- The date of the Franco-Ethiopian port and railway accord (no. 210, 606 n.2; cal.1960-05-11.somalia).
+- The Somali premier's name at Mogadishu (cal.1960-04-23.somalia).

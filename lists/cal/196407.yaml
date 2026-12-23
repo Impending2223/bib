@@ -1517,7 +1517,7 @@ entries:
     thread: west-germany
     also: [france]
     c: De Gaulle and nine French ministers confer with their German counterparts at Bonn.
-    n: '[[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, July 3–4, 1964. Names: de Gaulle.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, July 3–4, 1964; [[w.gaulle-discours-et-messages-vol]], 225 n.1. Names: de Gaulle.'
     tags: [name:de-gaulle-charles]
   - id: cal.1964-07-04.alabama
     when: July 4
@@ -3203,6 +3203,14 @@ entries:
     c: Clinton E. Knox appointed Ambassador to Dahomey.
     n: 'Telephone Conversation Between Johnson and Rusk, [FRUS 1964–68, XXXIII, doc. 61](https://history.state.gov/historicaldocuments/frus1964-68v33/d61) (n.5, which presumes him the Knox of the call). Names: Knox.'
     tags: [name:knox-clinton-e]
+  - id: cal.1964-07-09.france
+    when: July 9
+    date: '1964-07-09'
+    place: jouy-en-josas
+    thread: france
+    c: At Jouy-en-Josas de Gaulle opens the new buildings of the School of Higher Commercial Studies (HEC), recalls the 380 of its students and graduates killed in the First World War and the 223 in the Second, praises the Paris Chamber of Commerce's part in moving schools and faculties to the Bièvre and Yvette valleys, and says its young people will lead France as a great modern economic power in a Europe that must unite.
+    n: '[[w.gaulle-discours-et-messages-vol]], 219–220. Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
   - id: cal.1964-07-10.congo
     when: July 10
     date: '1964-07-10'
@@ -7514,8 +7522,13 @@ entries:
     place: paris
     thread: united-nations
     also: [france]
-    c: De Gaulle talks at the Élysée with U Thant, Secretary-General of the United Nations.
-    n: '[[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, July 21, 1964. Names: de Gaulle, U Thant. Check: the place.'
+    c: De Gaulle talks at the Élysée with U Thant, Secretary-General of the United Nations.{1} At the Élysée reception de Gaulle praises U Thant's dignity and wisdom in a task made harder when the organization of 112 states intervenes with the means of States, and says France, at the source of its founding, still hopes much of it though it has held aloof from some of its undertakings.{2}
+    n: '[[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, July 21, 1964; [[w.gaulle-discours-et-messages-vol]], 221–222. Names: de Gaulle, U Thant. Check: the place.'
+    src:
+      c: 630a3582
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-2 Aide-mémoire chronologique, July 21, 1964: 1'
+        - 'w.gaulle-discours-et-messages-vol 221–222: 2'
     tags: [name:de-gaulle-charles, name:u-thant]
   - id: cal.1964-07-22.amendments
     when: July 22
@@ -7964,15 +7977,16 @@ entries:
     date: '1964-07-23'
     thread: france
     also: [vietnam]
-    c: 'De Gaulle''s news conference: no military solution in South Vietnam; "since war cannot bring a solution, one must make peace." The Geneva conference reconvened, "in principle the same participants" as in 1954, without preconditions; the United States, China, the Soviet Union and France to leave Indochina, neutralized, with aid for its development.{1} He also speaks of the stabilization plan, the national atomic defense program, Europe and the Franco-German treaty.{2}'
-    n: '[[w.logevall-choosing-war]], 187–88 (the news conference; the quotations); [[w.gaulle-discours-et-messages-vol]], xxii; [[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, July 23, 1964. To check: [*New York Times*, July 24, 1964](https://timesmachine.nytimes.com/timesmachine/1964/07/24/issue.html); [[w.vietnam-reader]] (cited by [[w.logevall-choosing-war]], 188 n.69). Names: de Gaulle.'
+    c: 'De Gaulle''s news conference: no military solution in South Vietnam; "since war cannot bring a solution, one must make peace." The Geneva conference reconvened, "in principle the same participants" as in 1954, without preconditions; the United States, China, the Soviet Union and France to leave Indochina, neutralized, with aid for its development.{1} He also speaks of the stabilization plan, the national atomic defense program, Europe and the Franco-German treaty.{2} He speaks too of visiting Latin America that autumn with his Foreign Minister, above all Brazil, a country France has always loved.{3} On Vietnam he says the 1954 accords were soon broken, Cambodia alone keeping its neutrality; the South, drawn into Washington''s orbit under Diem and the coups that followed, is in an American war its people are less and less ready to support, and he doubts the United States would widen it north into a general conflict.{4}'
+    n: '[[w.logevall-choosing-war]], 187–88 (the news conference; the quotations); [[w.gaulle-discours-et-messages-vol]], xxii; [[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, July 23, 1964; [[w.gaulle-discours-et-messages-vol]], 222–237. To check: [*New York Times*, July 24, 1964](https://timesmachine.nytimes.com/timesmachine/1964/07/24/issue.html); [[w.vietnam-reader]] (cited by [[w.logevall-choosing-war]], 188 n.69). Names: de Gaulle.'
     src:
-      c: bad78c9f
+      c: f4a5113b
       rows:
         - 'w.logevall-choosing-war 187–88: 1'
         - 'via w.logevall-choosing-war 188 n.69: 1'
         - 'w.gaulle-discours-et-messages-vol xxii: 1'
         - 'w.gaulle-lettres-notes-et-carnets-2 Aide-mémoire chronologique, July 23, 1964: 2'
+        - 'w.gaulle-discours-et-messages-vol 222–237: 1, 2, 3, 4'
     tags: [name:de-gaulle-charles, a:polity:rvn, a:place:geneva, a:polity:us, a:polity:prc, a:polity:ussr, a:polity:fr]
     time_range:
       - 1964-07-23T08:00Z
@@ -8294,6 +8308,64 @@ entries:
     c: Zhou 周恩来 returns to Peking 北京 from Korea 朝鲜, where he led the Chinese Communist Party's delegation, July 21–22.
     n: '[[w.zhou-enlai-nianpu-1949]], II, 658 (July 23, 1964: 回到北京; the entry before it: 7月21日、22日 率领中国共产党代表团访问朝鲜，与金日成为首的朝鲜劳动党代表团举行三次会谈). Made public: 1997. See [[cal.1964-07-21.china-leadership]]. Names: Zhou Enlai.'
     tags: [polity:prc, vis:only:prc, name:zhou-enlai, a:place:peking]
+  - id: cal.1964-07-23.economy
+    when: July 23
+    date: '1964-07-23'
+    place: paris
+    thread: economy
+    also: [france]
+    part_of: cal.1964-07-23.europe-and-the-alliance-france
+    c: 'On the economy: expansion on a basis of stability is under way and will go on. The 1965 budget is to keep public spending within the growth of national income; the stabilization measures of 1963 have not stopped growth; the Fifth Plan (1966–70) will add an incomes policy, debated by the Economic and Social Council, whose composition and powers should be reformed after the presidential election.'
+    n: '[[w.gaulle-discours-et-messages-vol]], 223–225. Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
+  - id: cal.1964-07-23.europe-and-the-alliance
+    when: July 23
+    date: '1964-07-23'
+    place: paris
+    thread: europe-and-the-alliance
+    also: [france]
+    follows:
+      - cal.1964-07-23.economy
+    part_of: cal.1964-07-23.europe-and-the-alliance-france
+    c: 'The world of Yalta is gone, when American leadership of the free world seemed inevitable: western Europe has revived, France is becoming nuclear, China stands apart from Moscow and the Soviet empire is contested. Europe should keep the alliance with America while the Soviet threat lasts, but the subordination fades day by day and it must take up its own role.'
+    n: '[[w.gaulle-discours-et-messages-vol]], 225–227. Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
+  - id: cal.1964-07-23.europe-and-the-alliance-2
+    when: July 23
+    date: '1964-07-23'
+    place: paris
+    thread: europe-and-the-alliance
+    also: [west-germany, france]
+    follows:
+      - cal.1964-07-23.europe-and-the-alliance
+    part_of: cal.1964-07-23.europe-and-the-alliance-france
+    c: A European Europe, he says, must have its own policy; a supranational, Atlantic plan would not. The Franco-German treaty of 1963 has had useful results but no common line yet, on defense, the alliance, the East, frontiers, China, Asia, aid or the farm market, because Bonn has not believed that policy should be European and independent. France can be patient; Erhard has hinted at a German initiative.
+    n: '[[w.gaulle-discours-et-messages-vol]], 228–231. The editors add that since Erhard succeeded Adenauer, Bonn has tended to conform its policy to the State Department''s wishes (230 n.3). Names: de Gaulle, Erhard.'
+    tags: [name:de-gaulle-charles, name:erhard-ludwig]
+  - id: cal.1964-07-23.defense
+    when: July 23
+    date: '1964-07-23'
+    place: paris
+    thread: defense
+    also: [france, testing]
+    follows:
+      - cal.1964-07-23.europe-and-the-alliance-2
+    part_of: cal.1964-07-23.europe-and-the-alliance-france
+    c: 'On the bomb: the American and Soviet balance covers only themselves, so France must have her own. Her first atomic air unit is operational this year; in 1966 Mirage IVs and tankers will be able to deliver over 150 Hiroshimas at once, and within six years over 2,000, with hydrogen weapons to follow; that day Pompidou goes to inspect the test sites. A country needs only to be able to wound an aggressor mortally.'
+    n: '[[w.gaulle-discours-et-messages-vol]], 231–233. Names: de Gaulle, Pompidou.'
+    tags: [name:de-gaulle-charles, name:pompidou-georges-j-r]
+  - id: cal.1964-07-23.defense-2
+    when: July 23
+    date: '1964-07-23'
+    place: paris
+    thread: defense
+    also: [france]
+    follows:
+      - cal.1964-07-23.defense
+    part_of: cal.1964-07-23.europe-and-the-alliance-france
+    c: 'He answers the opponents of the force as demagogy and routine, which cost France dear in 1870, 1914 and 1939: its cost is no more than a hundredth of national income a year or a quarter of military spending, and halves the army and the length of service. Opposition comes, too, from those who want totalitarian servitude and from partisans of an American protectorate.'
+    n: '[[w.gaulle-discours-et-messages-vol]], 233–234. To check: De Gaulle, *Mémoires de guerre*, I, 6–16 (cited by [[w.gaulle-discours-et-messages-vol]], 234 n.1). Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
   - id: cal.1964-07-24.baker
     when: July 24
     date: '1964-07-24'
@@ -9524,7 +9596,7 @@ entries:
     perhaps:
       - cal.1965.europe-and-the-alliance-france
     c: Romania's Premier Maurer visits France, July 27–31; de Gaulle receives him July 28; accords between the two governments follow in 1965.
-    n: '[[w.gaulle-discours-et-messages-5]], 1968 n.19. The accords of 1965: the May 14, 1968, toast, "three years ago". Names: Maurer, de Gaulle.'
+    n: '[[w.gaulle-discours-et-messages-5]], 1968 n.19; [[w.gaulle-discours-et-messages-vol]], 386 n.1. The accords of 1965: the May 14, 1968, toast, "three years ago". Names: Maurer, de Gaulle.'
     tags: [name:maurer-ion-gheorghe, name:de-gaulle-charles]
   - id: cal.1964-07-28.governors-ar
     when: July 28

@@ -1526,7 +1526,7 @@ entries:
     c: Peng Zhen 彭真 sends the Five-Man Group's draft "Guanyu dangqian xueshu taolun de huibao tigang" 关于当前学术讨论的汇报提纲 ("Outline report on the present academic discussion") for the Politburo to Liu Shaoqi 刘少奇, Zhou Enlai 周恩来, Deng Xiaoping 邓小平, Lu Dingyi 陆定一, Kang Sheng 康生, Wu Lengxi 吴冷西, Xu Liqun 许立群 and Hu Sheng 胡绳, noting that for lack of time it has not gone round the group (Zhou Yang 周扬 has not read it); they comment or initial it.
     n: '[[w.peng-zhen-nianpu-1902]], IV, 466; [[w.pu-weihua-zalan-jiu-shijie]], 58–59 (the Outline''s content: the criticism has enlivened thought, a great struggle of Marxism-Leninism and Mao Zedong Thought against bourgeois thought, part of the struggle of the two roads, bound to spread to other fields; to break the old intellectuals'' monopoly of learning; facts and reasoning, truth before which all are equal, not like scholar-tyrants; naming in the press with care, some names to be approved; an office for academic criticism under Xu Liqun, with Hu Sheng, Wu Lengxi, Yao Zhen, Wang Li and Fan Ruoyu, Hu Sheng over its academic side). Made public: [[w.peng-zhen-nianpu-1902]], IV, 466 (2012; marking not seen). To check: [[w.sheng-zhongguo-gongchan-dangde-qishi]], 486 (cited by [[w.pu-weihua-zalan-jiu-shijie]], 59 n.77). See [[cal.1966-02-04.china-leadership-2]]. Names: Peng Zhen, Liu Shaoqi, Zhou Enlai, Deng Xiaoping, Lu Dingyi, Kang Sheng, Wu Lengxi, Xu Liqun, Hu Sheng, Zhou Yang.'
     src:
-      c: 32977749
+      c: '32977749'
       rows:
         - 'w.peng-zhen-nianpu-1902 IV, 466: all'
         - 'w.pu-weihua-zalan-jiu-shijie 58–59: ?'
@@ -8974,6 +8974,35 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v24/d261: 4'
         - 'w.gaulle-lettres-notes-et-carnets-2 Aide-mémoire chronologique, Feb. 24, 1966: 1, 2, 3'
     tags: [name:nkrumah-kwame, name:ankrah-joseph-a, name:helms-richard, a:place:accra, a:place:peking]
+    conflict:
+      - field: src
+        ours:
+          c: 507237b4
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1964-68v24/d257: 1, 2, 4, 5'
+            - 'w.zhai-china-and-the-vietnam 165: 2'
+            - 'w.zhou-enlai-nianpu-1949-2020 III, 15: ?'
+            - 'w.friedman-shadow-cold-war 149: ?'
+            - 'https://history.state.gov/historicaldocuments/frus1964-68v24/d261: 4'
+            - 'w.gaulle-lettres-notes-et-carnets-2 Aide-mémoire chronologique, Feb. 24, 1966: 1, 2, 3'
+        theirs:
+          c: 507237b4
+          rows:
+            - 'w.zhai-china-and-the-vietnam 165: 2'
+            - 'w.zhou-enlai-nianpu-1949-2020 III, 15: ?'
+            - 'w.friedman-shadow-cold-war 149: ?'
+            - 'w.gaulle-lettres-notes-et-carnets-2 Aide-mémoire chronologique, Feb. 24, 1966: 1, 2, 3'
+            - 'https://history.state.gov/historicaldocuments/frus1964-68v24/d257: 1, 2, 4, 5'
+            - 'https://history.state.gov/historicaldocuments/frus1964-68v24/d261: 4'
+        base:
+          c: 507237b4
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1964-68v24/d257: 1, 2, 3'
+            - 'w.zhai-china-and-the-vietnam 165: 2'
+            - 'w.zhou-enlai-nianpu-1949-2020 III, 15: ?'
+            - 'w.friedman-shadow-cold-war 149: ?'
+            - 'w.gaulle-lettres-notes-et-carnets-2 Aide-mémoire chronologique, Feb. 24, 1966: 1, 2, 3'
+        from: git merge lists/cal/196602.yaml
   - id: cal.1966-02-24.elections-1966
     when: Feb. 24
     date: '1966-02-24'

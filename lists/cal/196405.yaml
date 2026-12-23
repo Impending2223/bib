@@ -911,13 +911,14 @@ entries:
       '2': '1'
       '3': '1'
       '4': '1'
-    n: '[FRUS 1964–68, XIII, doc. 2](https://history.state.gov/historicaldocuments/frus1964-68v13/d2) (n.3: the GATT ministerial negotiations to begin May 4). [FRUS 1964–68, VIII, doc. 302](https://history.state.gov/historicaldocuments/frus1964-68v08/d302) (para 6, the working hypothesis of May 1964). [FRUS 1964–68, VIII, doc. 236](https://history.state.gov/historicaldocuments/frus1964-68v08/d236) (Herter to Johnson, Apr. 29). [[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, May 4, 1964. To check: [[w.preeg-traders-and-diplomats]]; [[w.evans-kennedy-round-in-american]]. See [[cal.1962-10-11.trade]]. Names: Herter, Johnson.'
+    n: '[FRUS 1964–68, XIII, doc. 2](https://history.state.gov/historicaldocuments/frus1964-68v13/d2) (n.3: the GATT ministerial negotiations to begin May 4). [FRUS 1964–68, VIII, doc. 302](https://history.state.gov/historicaldocuments/frus1964-68v08/d302) (para 6, the working hypothesis of May 1964). [FRUS 1964–68, VIII, doc. 236](https://history.state.gov/historicaldocuments/frus1964-68v08/d236) (Herter to Johnson, Apr. 29). [[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, May 4, 1964; [[w.gaulle-discours-et-messages-vol]], 177 n.1. To check: [[w.preeg-traders-and-diplomats]]; [[w.evans-kennedy-round-in-american]]. See [[cal.1962-10-11.trade]]. Names: Herter, Johnson.'
     src:
       c: c33e08d5
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v08/d236: 2, 3, 4'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v08/d302: 3'
         - 'w.gaulle-lettres-notes-et-carnets-2 Aide-mémoire chronologique, May 4, 1964: 2, 3, 4'
+        - 'w.gaulle-discours-et-messages-vol 177 n.1: 2, 3, 4'
     tags: [name:herter-christian-a, name:johnson-lyndon-b, a:place:geneva, a:polity:us]
     short: the Kennedy Round opens
     time_range:
@@ -7187,11 +7188,21 @@ entries:
   - id: cal.1964-05-25.european-community
     when: May 25–26
     date: '1964-05-25'
+    place:
+      - metz
+      - trier
     thread: european-community
     also: [west-germany, france]
-    c: De Gaulle goes to Metz to open the Moselle canal with Grand Duchess Charlotte and President Lübke, who go down the canalized Moselle with him from Apach to Trier; he speaks at Trier to mark the European fact.
-    n: '[[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, May 25–26, 1964. Names: de Gaulle, Charlotte, Lübke.'
-    tags: [name:de-gaulle-charles, name:charlotte-of-luxembourg, name:luebke-heinrich, ok:fields-place]
+    c: De Gaulle goes to Metz to open the Moselle canal with Grand Duchess Charlotte and President Lübke, who go down the canalized Moselle with him from Apach to Trier; he speaks at Trier to mark the European fact.{1} On the 26th at Metz, toasting Grand Duchess Charlotte and President Lübke, he calls the canal a step in Europe's waterways from the North Sea to the Mediterranean. At Trier, having come down with them from Apach, he hails a technical, economic and political achievement that opens the river to 1,500-ton vessels and ties Lorraine to the Ruhr; Schuman, Mendès France, Adenauer and Bech had settled it, and the Franco-German reconciliation made it possible.{2}
+    n: '[[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, May 25–26, 1964; [[w.gaulle-discours-et-messages-vol]], xxii, 208–211. Names: de Gaulle, Charlotte, Lübke, Schuman, Mendès France, Adenauer, Bech.'
+    src:
+      c: c3fc0ff0
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-2 Aide-mémoire chronologique, May 25–26, 1964: 1'
+        - 'w.gaulle-discours-et-messages-vol xxii: 1'
+        - 'w.gaulle-discours-et-messages-vol 208–211: 1, 2'
+    tags: [name:de-gaulle-charles, name:charlotte-of-luxembourg, ok:fields-place, name:lubke-heinrich, name:adenauer-konrad, name:robert-schuman, name:mendes-france-pierre, name:bech-joseph]
+    aliases: [cal.1964-05-26.france]
   - id: cal.1964-05-26.elections-1964
     when: May 26
     date: '1964-05-26'
@@ -7652,17 +7663,6 @@ entries:
     c: Pustovoit, academician, in *Pravda*, "Favourite of the sun. Sunflower, a crop of great economic potential." Two measures, seed of the best varieties and sunflower in rotation, would raise the average yield 20 percent. The crop, as the note quotes him, has no one to take it in hand.
     n: '[[w.khrushchev-1964-stenogrammy]], 20–21, 449 n.4 (the article''s date and title; the words are quoted in the note). Check: the article, *Pravda*, May 26, 1964, not read. Names: Pustovoit.'
     tags: [name:v-s-pustovoit, polity:ussr, ok:fields-place]
-  - id: cal.1964-05-26.france
-    when: May 26
-    date: '1964-05-26'
-    place:
-      - metz
-      - trier
-    thread: france
-    also: [west-germany]
-    c: De Gaulle goes to Metz, then to Trier, to open the Moselle canal works.
-    n: '[[w.gaulle-discours-et-messages-vol]], xxii. Names: de Gaulle.'
-    tags: [name:de-gaulle-charles]
   - id: cal.1964-05-26.france-2
     when: May 26
     date: '1964-05-26'
@@ -7676,7 +7676,7 @@ entries:
     place: new-delhi
     thread: india
     c: Nehru dies at New Delhi. Rusk at the funeral; talks there with Kosygin. June 2, the Congress Party chooses Shastri; sworn June 9.
-    n: 'Letter to the President of India on the Death of Prime Minister Nehru, [1963–64 Pub. Papers 719](https://www.govinfo.gov/content/pkg/PPP-1963-book2/pdf/PPP-1963-book2.pdf#page=803) (May 27, 1964); Message to the New Prime Minister of India, [1963–64 Pub. Papers 741](https://www.govinfo.gov/content/pkg/PPP-1963-book2/pdf/PPP-1963-book2.pdf#page=825) (June 2, 1964). [FRUS 1964–68, XIV, doc. 33](https://history.state.gov/historicaldocuments/frus1964-68v14/d33) (Rusk and Kosygin). [[w.johnson-white-house-diary]], 148–49 (the news of Nehru''s death at about 6 a.m.; Rusk left at dawn for the funeral; not the place); [[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, May 27, 1964. To check: [[w.bowles-promises-to-keep]]. See [[cal.1962-11-19.india-and-china]]. Names: Nehru, Kosygin, Shastri, Rusk, Johnson.'
+    n: 'Letter to the President of India on the Death of Prime Minister Nehru, [1963–64 Pub. Papers 719](https://www.govinfo.gov/content/pkg/PPP-1963-book2/pdf/PPP-1963-book2.pdf#page=803) (May 27, 1964); Message to the New Prime Minister of India, [1963–64 Pub. Papers 741](https://www.govinfo.gov/content/pkg/PPP-1963-book2/pdf/PPP-1963-book2.pdf#page=825) (June 2, 1964). [FRUS 1964–68, XIV, doc. 33](https://history.state.gov/historicaldocuments/frus1964-68v14/d33) (Rusk and Kosygin). [[w.johnson-white-house-diary]], 148–49 (the news of Nehru''s death at about 6 a.m.; Rusk left at dawn for the funeral; not the place); [[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, May 27, 1964; [[w.gaulle-discours-et-messages-vol]], 212 n.1. To check: [[w.bowles-promises-to-keep]]. See [[cal.1962-11-19.india-and-china]]. Names: Nehru, Kosygin, Shastri, Rusk, Johnson.'
     src:
       c: 006bad5f
       rows:
@@ -7685,6 +7685,7 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v14/d33: all'
         - 'w.johnson-white-house-diary 148–49: ?'
         - 'w.gaulle-lettres-notes-et-carnets-2 Aide-mémoire chronologique, May 27, 1964: all'
+        - 'w.gaulle-discours-et-messages-vol 212 n.1: all'
     tags: [name:nehru-jawaharlal, name:rusk-dean, name:kosygin-aleksei, name:shastri-lal-bahadur, name:johnson-lyndon-b, a:place:new-delhi]
     short: Nehru's death
   - id: cal.1964-05-27.opinion
@@ -8449,9 +8450,14 @@ entries:
     place: paris
     thread: nepal
     also: [france]
-    c: De Gaulle talks at the Élysée with King Mahendra of Nepal.
-    n: '[[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, May 28, 1964. Names: de Gaulle, Mahendra. Check: the place.'
-    tags: [name:de-gaulle-charles, name:mahendra-bir-bikram-shah-deva]
+    c: De Gaulle talks at the Élysée with King Mahendra of Nepal.{1} Toasting King Mahendra and the Queen at the Élysée, de Gaulle says Nepal and France mean to widen technical and cultural cooperation, and that Nehru's death makes the king's policy of independence and peace the more valuable.{2}
+    n: '[[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, May 28, 1964; [[w.gaulle-discours-et-messages-vol]], 212. Names: de Gaulle, Mahendra, Nehru. Check: the place.'
+    src:
+      c: f863102f
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-2 Aide-mémoire chronologique, May 28, 1964: 1'
+        - 'w.gaulle-discours-et-messages-vol 212: 2'
+    tags: [name:de-gaulle-charles, name:mahendra-bir-bikram-shah-deva, name:nehru-jawaharlal]
   - id: cal.1964-05-29.goldwater
     when: May 29
     date: '1964-05-29'
@@ -8971,9 +8977,14 @@ entries:
     date: '1964-05-30'
     place: paris
     thread: france
-    c: De Gaulle receives Cardinal Marella, the pope's legate, at the eight hundredth anniversary of Notre-Dame de Paris.
-    n: '[[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, May 30, 1964. Names: de Gaulle, Marella. Check: the place.'
-    tags: [name:de-gaulle-charles, name:paolo-marella]
+    c: De Gaulle receives Cardinal Marella, the pope's legate, at the eight hundredth anniversary of Notre-Dame de Paris.{1} At the Élysée toast he recalls Marella's six years as nuncio in Paris and the biretta he placed on him there, says no country watches the Council's renewal with more hope than France, and asks him to thank Paul VI for his care for France, to be crowned by a mass the next day at Saint-Louis-des-Français in the pope's presence.{2}
+    n: '[[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, May 30, 1964; [[w.gaulle-discours-et-messages-vol]], 213–214. Names: de Gaulle, Marella, Paul VI. Check: the place.'
+    src:
+      c: c7d5271a
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-2 Aide-mémoire chronologique, May 30, 1964: 1'
+        - 'w.gaulle-discours-et-messages-vol 213–214: 2'
+    tags: [name:de-gaulle-charles, name:paolo-marella, name:paul-vi]
   - id: cal.1964-05-31.opinion
     when: May 31
     date: '1964-05-31'
@@ -9845,3 +9856,11 @@ entries:
     c: 'On the plan for new departments of the Paris region, de Gaulle notes: "we have chosen the best possible administration. That is what will remain. Let the electoral conjuncture of the moment pass…"'
     n: '[[w.gaulle-lettres-notes-et-carnets-2]], Apostille, following the letter of May 6, 1964, to Sihanouk. The editor''s note: on a letter of May 9, 1964, Frey presented the plan, Paris, Hauts-de-Seine, Val-de-Marne and Seine-Saint-Denis to replace the Seine, Val-d''Oise, Yvelines and Essonne the Seine-et-Oise, and told de Gaulle the cut would favor Socialists and Communists electorally. Names: de Gaulle, Frey. Check: the place.'
     tags: [name:de-gaulle-charles, name:roger-frey]
+  - id: cal.1964-05.laos
+    when: May
+    date: 1964-05
+    thread: laos
+    also: [france]
+    c: France proposes a new international conference on Laos, after the Pathet Lao attacks Souvanna's government; the Soviet Union accepts, the United States and Britain reject it.
+    n: '[[w.gaulle-discours-et-messages-vol]], 218 n.3. Names: Souvanna.'
+    tags: [name:souvanna-phouma]

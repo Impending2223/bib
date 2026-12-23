@@ -1219,9 +1219,14 @@ entries:
     place: paris
     thread: africa
     also: [france]
-    c: Togo's President Grunitzky on an official visit to France.
-    n: '[[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, Mar. 4–7, 1964. Names: Grunitzky. Check: the place.'
-    tags: [name:nicolas-grunitzky]
+    c: Togo's President Grunitzky on an official visit to France.{1} That day, at Orly and at the Élysée, de Gaulle recalls that the First World War brought Togo and France together, through mandate to independence; despite shifts of policy, the western frontier and a grave public tragedy in its capital, they cooperate freely, without excluding other countries' help. He praises Grunitzky as student, Free French fighter, deputy and head of government who answered Togo's call.{2}
+    n: '[[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, Mar. 4–7, 1964. [[w.gaulle-discours-et-messages-vol]], 185–188. Names: Grunitzky, de Gaulle. Check: the place.'
+    src:
+      c: d47b2d1e
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-2 Aide-mémoire chronologique, Mar. 4–7, 1964: 1'
+        - 'w.gaulle-discours-et-messages-vol 185–188: 2'
+    tags: [name:nicolas-grunitzky, name:de-gaulle-charles]
   - id: cal.1964-03-04.transition-and-staff
     when: Mar. 4
     date: '1964-03-04'
@@ -4834,8 +4839,14 @@ entries:
     date: '1964-03-16'
     thread: latin-america-mexico
     also: [france]
-    c: De Gaulle in Mexico, where he meets President López Mateos.
-    n: '[[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, Mar. 15–24, 1964. Names: de Gaulle, López Mateos.'
+    c: 'De Gaulle in Mexico, where he meets President López Mateos.{1} On the 16th, from the balcony of the National Palace on the Zócalo, he greets Mexico in Spanish: France, ardent, proud and free, is drawn to it, no doctrine or quarrel dividing them; in a changing and threatened world their cooperation matters for progress and peace: "Let us walk hand in hand."{2} A trade agreement opening Mexico a credit of 750 million francs is to be signed during the visit.{3}'
+    n: '[[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, Mar. 15–24, 1964. [[w.gaulle-discours-et-messages-vol]], 188–190; [[w.gaulle-discours-et-messages-vol]], 193 n.5. Names: de Gaulle, López Mateos.'
+    src:
+      c: 20a8d46d
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-2 Aide-mémoire chronologique, Mar. 15–24, 1964: 1'
+        - 'w.gaulle-discours-et-messages-vol 188–190: 2'
+        - 'w.gaulle-discours-et-messages-vol 193 n.5: 3'
     tags: [name:de-gaulle-charles, name:lopez-mateos-adolfo]
   - id: cal.1964-03-17.vietnam
     when: Mar. 17
@@ -5121,6 +5132,15 @@ entries:
     c: Guiyang 贵阳. Zhu De 朱德 visits an orchid show 兰花展览会.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1903. The order: after [[cal.1964-03-17.china-leadership-5]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1903). Made public: [[w.zhu-de-nianpu-xinbian]], III, 1903 (2016; marking not seen). Names: Zhu De.'
     tags: [polity:prc, name:zhu-de, a:place:guiyang]
+  - id: cal.1964-03-17.latin-america-mexico
+    when: Mar. 17
+    date: '1964-03-17'
+    place: mexico-city
+    thread: latin-america-mexico
+    also: [france]
+    c: 'Welcomed by Sánchez Mireles and Deputy Ruiseco, de Gaulle tells the joint session of Congress, and López Mateos at the National Palace, that France, first to visit, chooses cooperation with Mexico, which hurts no one: in economics, with equipment and credit, and in culture, science and technique, two countries choosing independence, self-determination and peace; Mexico, while keeping close ties with the North, looks to Europe. He thanks Mexico for its help to Free France, and notes a new group of deputies to study cooperation.'
+    n: '[[w.gaulle-discours-et-messages-vol]], 190–195. Names: de Gaulle, López Mateos, Sánchez Mireles, Ruiseco.'
+    tags: [name:de-gaulle-charles, name:lopez-mateos-adolfo, name:romulo-sanchez-mireles, name:ruiseco]
   - id: cal.1964-03-18.goldwater
     when: Mar. 18
     date: '1964-03-18'
@@ -5468,6 +5488,15 @@ entries:
     c: Guiyang 贵阳. Zhu De 朱德 hears the departments concerned of Guizhou 贵州省 on farming, water conservancy and forestry.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1903. Made public: 2016. The order: after [[cal.1964-03-18.china-leadership-7]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1903). Names: Zhu De.'
     tags: [polity:prc, name:zhu-de, vis:only:prc, a:place:guiyang, a:place:guizhou]
+  - id: cal.1964-03-18.latin-america-mexico
+    when: Mar. 18
+    date: '1964-03-18'
+    place: mexico-city
+    thread: latin-america-mexico
+    also: [france]
+    c: At the University of Mexico de Gaulle tells its students that higher learning is now the source of all progress, which joins with tradition; Mexico, like France after Rome, made a distinct nation of its conquest, and the two, complementary, should cooperate. The future is the unity of the world, aid to all and peace, with the rise of Latin America and of a united western Europe; life was never more worth living.
+    n: '[[w.gaulle-discours-et-messages-vol]], 196–198. Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
   - id: cal.1964-03-19.foreign-aid
     when: Mar. 19
     date: '1964-03-19'
@@ -6300,8 +6329,21 @@ entries:
     thread: france
     also: [economy]
     c: Decrees of Mar. 14 published, setting up Regional Economic Development Commissions (CODER) and creating regional prefects.
-    n: '[[w.gaulle-discours-et-messages-vol]], xxii; [[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, Mar. 20, 1964. [[w.gaulle-discours-et-messages-5]], Apr. 23, 1966, at Lille, n.52. [[w.gaulle-discours-et-messages-5]], 1968 n.62. Check: the place.'
+    n: '[[w.gaulle-discours-et-messages-vol]], xxii; [[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, Mar. 20, 1964. [[w.gaulle-discours-et-messages-5]], Apr. 23, 1966, at Lille, n.52. [[w.gaulle-discours-et-messages-5]], 1968 n.62; [[w.gaulle-discours-et-messages-5]], 1969 n.22; [[w.gaulle-discours-et-messages-vol]], 330 n.1. Check: the place.'
     aliases: [cal.1964-03-20.france-3]
+  - id: cal.1964-03-20.france-4
+    when: Mar. 20
+    date: '1964-03-20'
+    place: basse-terre
+    thread: france
+    c: 'At Basse-Terre, in an improvised speech, de Gaulle says the national effort must go on, with its institutions kept as they are, and France''s aid abroad; back from Mexico, and as elsewhere lately, he finds an outpouring toward France, whose standing was never higher. Allies are to adjust to French independence. He thanks Guadeloupe for its support since the war''s darkest days: France needs greatness, smallness being the costliest policy.'
+    n: '[[w.gaulle-discours-et-messages-vol]], 199–201. To check: De Gaulle, *Mémoires de guerre*, II, 130–31 (cited by [[w.gaulle-discours-et-messages-vol]], 200 n.2). Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
+    time_range:
+      - 1964-03-20T23:00Z
+      - 1964-03-21T02:00Z
+    time_band: evening
+    time_zone: America/Guadeloupe
   - id: cal.1964-03-21.elections-1964-state-conventions
     when: Mar. 21
     date: '1964-03-21'
@@ -6746,6 +6788,14 @@ entries:
     c: Guiyang 贵阳. Zhu De 朱德 hears Zhou Lin 周林, first secretary of the Guizhou committee 中共贵州省委 and governor of Guizhou 贵州省省长, on finance and trade and on the rural socialist education movement 农村社会主义教育运动.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1904. Made public: 2016. The order: after [[cal.1964-03-22.china-leadership-8]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1903–1904, 1904). Names: Zhu De.'
     tags: [polity:prc, name:zhu-de, vis:only:prc, a:place:guiyang, a:place:guizhou]
+  - id: cal.1964-03-22.france
+    when: Mar. 22
+    date: '1964-03-22'
+    place: fort-de-france
+    thread: france
+    c: At Fort-de-France, in the Place de la Savane, de Gaulle says France is advancing at home and, abroad, stands guard against adversaries, is loyal yet independent among allies, and aids two billion people rising from poverty. New institutions give it continuity, and he praises Pompidou and a Parliament now coherent; he thanks Martinique for the support it had given him that morning.
+    n: '[[w.gaulle-discours-et-messages-vol]], 201–203. Names: de Gaulle, Pompidou.'
+    tags: [name:de-gaulle-charles, name:pompidou-georges-j-r, ok:fields-time]
   - id: cal.1964-03-23.transportation
     when: Mar. 23
     date: '1964-03-23'
