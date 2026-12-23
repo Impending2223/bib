@@ -17,7 +17,7 @@ C3 [a8f3] ends the span on Jan. 19, 1970, with November 1970 and the primary sea
 The list was made from the text of the 226 pages and a search of it for the years 1970-1977, and from the complaint read on its images. A row a unit: page, date, unit, ground.
 
 - p. 181, 1970: a check of the Miami directory finds no Randolph Erwin Rosen. Outside the span (the year alone; the span has only Jan. 1-19 and November of 1970).
-- p. 183, 1970: Harry Avery's testimony in *Ray v. Russell*. Outside the span, likewise; what he testified to, the decision of March 1969, is told at `cal.1969-03`.
+- p. 183, 1970: Harry Avery's testimony in *Ray v. Russell*. Outside the span, likewise; what he testified to, the decision of March 1969, is told at [[cal.1969-03-11.king-2]].
 - p. 137, May 18, 1970: Hoover's memorandum of Agnew's call on Abernathy. Outside the span.
 - p. 161, 1971: Bishop, The Days of Martin Luther King, Jr., published. Outside the span.
 - p. 161, 1972: Frank, An American Death, published. Outside the span.
