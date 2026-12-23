@@ -3479,3 +3479,9 @@ Undated in the book, for another source:
 - The California Poll of mid-October 1963 itself (p. 1966).
 - Illinois's 1960 Republican primary figures: the Illinois Official Vote, p. 65.
 - `cal.1963-10-31.elections-1964` (about 260 words, several topics): divide it.
+
+## CQ Weekly Report, Nov. 15, 1963, the week's issue (cq-1963-11-d, both readers, merged Dec. 23, 2026)
+
+- Not followed: Knight Newspapers on Kefauver's drug stocks, Nov. 10 (p. 1998); Christian Science Monitor, Eisenhower, Nov. 5 (p. 2003); Washington Star and others, Goldwater, Nov. 3 (p. 2002); the Battin subcommittee report, Cong. Rec., Nov. 7 (p. 1997); Rusk's press conference of Nov. 8 (p. 1974).
+- p. 2004: the junior-college figures for Connecticut and Indiana, as scanned, do not add to the printed totals.
+- A veterans thread may be wanted: the veterans bills of pp. 2007-2014 are filed under welfare.

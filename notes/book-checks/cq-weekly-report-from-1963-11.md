@@ -191,3 +191,45 @@ Not filed: the back cover's primary chart (p. 1973), outside the assigned pages.
 - p. 1958: check Illinois's 1960 Republican primary figures against the Illinois Official Vote, p. 65.
 - Misprints: the page foot of p. 1962 reads 1962; "Theodore J. McKeldin" (p. 1965); Nunn "unsuccessful 1964" (p. 1956).
 - `cal.1963-10-31.elections-1964` runs to about 260 words over several topics (long before this run): divide it (C8, C9).
+
+## Nov. 15, 1963, the week's issue
+
+Two readers (cq-1963-11-d, Sonnet and Haiku), merged Dec. 23, 2026.
+
+### Copy and offset
+
+Drive file 12xGLKeCjauuFNohC9pfv756h1DkXQZhg, a scan; OCR text and page images. Printed page = PDF page + 1970. Cover PDF 1, boxscore PDF 2 (no page number; cited as 1972 by sequence), pp. 1973-2017 on PDF 3-47, summary (page iv) PDF 48, PDF 49 blank. The chart of the 1964 primaries is on the special report's copy (14W4jQA9XhG6_AK3C_OXmSxW47FDrN4e-), PDF 50, cited as 1972.
+
+### Pages read
+
+Sonnet: pp. 1973-2017 (bills introduced and Public Laws, 2007-2014, from page images), the cover, summary and boxscore, and the chart at p. 1972. Haiku: pp. 1973-2003 and the Kennedy text pages, in OCR, images of the boxscore and pp. 1973-1976. The Haiku reader's quotations were checked against the OCR text at the merge.
+
+### Cites held up (C29)
+
+No entry cited this issue before this run. Compared at the merge: cal.1963-11-09.state-constitutions-tx (CQ, p. 2002, gives the poll tax vote as 237,524 to 303,763: a Check added); cal.1963-11-15.foreign-aid (CQ prints no passage vote on the pages read; not checked). The Nov. 8 issue's entries overlap this one's; the pairs found were combined.
+
+### Passed over
+
+The Haiku reader's passed-over units (p. 1999's releases, the bill lists of pp. 2007-2014, the remarks on S. Res. 224, the Daane nomination) are all told, from the Sonnet reader's patch or already in the tree.
+
+| Page | Date | Unit | Ground |
+| --- | --- | --- | --- |
+| 1972 | 1952 | Republican primary results in the chart | C3: outside the span |
+| 1985-87 | 1946-1956 | history of CIA; the Jan. 13, 1956 board; the Senate vote and debate of Apr. 9-11, 1956 | C3: outside the span |
+| 1986 | 1952 | National Security Agency created | C3: outside the span |
+| 1992 | 1959 | AMA and others set up the National Joint Council to Improve the Health of the Aged | C3: outside the span |
+| 1994-95 | 1952, 1956, 1959 | coverage of the aged in 1952; Health Insurance Assn. founded; guaranteed policies first sold | C3: outside the span |
+| 1998 | 1958 | margin requirement at 90 percent | C3: outside the span |
+| 2001 | 1946-1959 | Albert Johnson's offices before 1960 | C3: outside the span |
+| 2017 | - | index to CQ coverage | C10: no act, outside the brief |
+| 1983 | 1963 | earlier stages of S. 432 and H.R. 6518 beyond those entered | cited in the entries of cal.1963-07-24.health and cal.1963-09-09.health |
+| 2015-16 | Nov. 8-13 | each senator's vote on the roll calls | cited in the entries, which carry the counts and party split (the assignment) |
+| boxscore | to Nov. 15 | dates of earlier actions on major bills | already in the tree; its two differing dates are check ops |
+
+The list was made page by page from the images against the entries written.
+
+### Leads
+
+- Not followed: the Knight Newspapers report on Kefauver's stocks (p. 1998), the Christian Science Monitor interview with Eisenhower (p. 2003), the Washington Star interview with Goldwater (p. 2002), the Battin subcommittee report in the Congressional Record, Nov. 7 (p. 1997), Rusk's Nov. 8 press conference (p. 1974). Each has a witness row.
+- P. 2004: the junior-college figures for Connecticut and Indiana, as the scan reads, do not add to the printed totals.
+- The veterans bills are filed under the welfare thread: a veterans thread may be wanted (C4).
