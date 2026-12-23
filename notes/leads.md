@@ -2807,3 +2807,14 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - Duckwitz's Apr. 27, 1961 draft plan (cited for doc. 23): not in this run.
 - The Bomboko list to the Léopoldville cabinet (Jan. 12): a lead for the Congo reader.
 - Klein's Jan. 11 request and the Gesamtdeutscher Ausschuss (doc. 22): the Klein record is not in hand.
+
+### De Gaulle, *Lettres, notes et carnets*, tome 10, the years 1964 and 1965 (patches `2026-12-22-lnc-10-1964-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
+- The messages de Gaulle answers (Chiang, Dec. 24, 1963; Khrushchev, Dec. 31, 1963, and Feb. 7, 1964; Macapagal, Jan. 22; Sihanouk, Apr. 22 and Aug. 8; Johnson, June 4 and Aug. 6; Souvanna Phouma, June 26; Erhard, July 16 and Dec. 16; Zhou Enlai, Oct. 17): told from the replies; the texts not read.
+- The letters and messages of 1965 de Gaulle answers (Adenauer, Apr. 5; Erhard, Apr. 7; Bourguiba, Apr. 27; Eshkol, May 3; Kekkonen, May 12; Nyerere, Sept. 4; Balewa, Sept. 16; the Shah, delivered Sept. 27; Kaunda, Nov. 2): witnesses registered, unread.
+- Louis Vallon's amendment on worker shareholding (the editor's note 51, to May 10, 1964): the year is not on these pages; the 1965 law.
+- The Petit-Clamart attempt (note 10), Massu's adoption of two children (note 61) and Parlier becoming de Gaulle's physician on Lichtwitz's death (note 66): no source read dates them.
+- The French courts' conviction of General Oufkir in his absence after the Ben Barka affair (the account of 1965): the court record.
+- Names to settle: the man of the note of Jan. 9, 1965 (the Petit-Clamart plotter in Switzerland); de Lattre; Jacquier's and Laboulaye's given names; the ministers in the draft list of Dec. 23, 1965; "Grankiewicz" (chronology, Sept. 1965).
+- The draft government list of Dec. 23, 1965: most names are unconfirmed in the book.
+- The speech of Jan. 27, 1965 at Delhi and the draft Franco-American treaty of Feb. 23, 1965: when and whether sent or given.
+- The Nov. 1964 telegram to Algiers: its day and the candidate's name are blank in the book.

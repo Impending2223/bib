@@ -153,6 +153,8 @@ polities:
   ht: {name: 'Ht', tag: 'HT'}
   om: {name: 'Om', tag: 'OM'}
   tt: {name: 'Tt', tag: 'TT'}
+  iraq: {name: 'Iraq', tag: 'IRAQ'}
+  mt: {name: 'Mt', tag: 'MT'}
 
 threads:
   africa: {polities: [us], region: true, doubtful: 'Africa apart from the Congo: many states; to re-pot by state'}
@@ -334,6 +336,14 @@ threads:
   spain: [us]
   taiwan: [us]
   czechoslovakia: [us]
+  afghanistan: [us]
+  albania: [us]
+  bulgaria: [us]
+  hungary: [us]
+  jamaica: [us]
+  narcotics: [us]
+  poland: [us]
+  romania: [us]
 
 places:
   'state:*': [us]
@@ -875,18 +885,28 @@ places:
     - {polity: us}
 
 names:
+  a-a-goreglyad: {polity: ussr, basis: people.yaml}
+  a-a-pak: {polity: ussr, basis: people.yaml}
+  a-a-sarkisov: {polity: ussr, basis: people.yaml}
   a-b-perera: {polity: '?', basis: 'no role found'}
   a-babadet: {polity: zr, basis: people.yaml}
   a-e-brown: {polity: '?', basis: 'no role found'}
   a-e-c-de-silva-gunasekera: {polity: '?', basis: 'no role found'}
+  a-f-w-plumptre: {polity: ca, basis: people.yaml}
+  a-g-dunn: {polity: '?', basis: 'no role found'}
   a-guy-hope: {polity: '?', basis: 'no role found'}
+  a-i-barayev: {polity: ussr, basis: people.yaml}
   a-j-zinn: {polity: za, basis: people.yaml}
   a-k-brohi: {polity: pk, basis: people.yaml}
   a-l-m-sibetta: {polity: '?', basis: 'no role found'}
   a-nguvulu: {polity: zr, basis: people.yaml}
+  a-p-rudakov: {polity: ussr, basis: people.yaml}
+  a-s-shevchenko: {polity: ussr, basis: people.yaml}
   abbas-ferhat: {polity: dz, basis: 'frus frus1952-54v11p1: Algerian nationalist leader; Secretary General of the Union '}
   abbas-m-m: {polity: pk, basis: 'frus frus1969-76ve07: Director General for Americas and Europe, Ministry of Foreig'}
+  abbitt-watkins-m: {polity: us, basis: congress}
   abboud-ibrahim: {polity: sd, basis: 'frus frus1964-68v23: President of Sudan from November 18, 1958 until November 16,'}
+  abd-al-karim-qasim: {polity: iq, basis: people.yaml}
   abd-al-muhsin-bin-abdul-aziz: {polity: sa, basis: people.yaml}
   abdelkader-chanderli: {polity: dz, basis: people.yaml}
   abdirascid-ali-shermarke: {polity: so, basis: 'frus frus1964-68v24: Prime Minister of Somalia until June 1964; President from Ju'}
@@ -896,6 +916,7 @@ names:
   abdul-rahman-kiwan: {polity: '?', basis: 'no role found'}
   abdul-rahman-pazhwak: {polity: af, basis: people.yaml}
   abdul-rahman-tunku-ibni-al-marhum: {polity: my, basis: 'frus frus1955-57v21: First Chief Minister and Minister for Home Affairs of Malaya'}
+  abdul-salam-aref: {polity: iraq, basis: people.yaml}
   abdulgani-roeslan: {polity: id, basis: 'frus frus1955-57v22: Secretary General of the Indonesian Foreign Office to March '}
   abdulgani-ruslan: {polity: id, basis: 'frus frus1955-57v21: Secretary-General of the Indonesian Ministry of Foreign Affa'}
   abdullah-al-salim-al-sabah: {polity: kw, basis: 'kja III.J: Ruler of Kuwait from 1950; Amir, 1961–65'}
@@ -961,6 +982,8 @@ names:
   ago: {polity: '?', basis: 'no role found'}
   agostinho-neto: {polity: '?', basis: 'no role found'}
   agostino-novella: {polity: it, basis: people.yaml}
+  aguiluz: {polity: cr, basis: people.yaml}
+  ahidjo-ahmadou: {polity: cm, basis: 'frus frus1969-76v28: President of Cameroon'}
   ahlers-conrad: {polity: de, private: true, hand: true, basis: 'kja III.J: Deputy editor of *Der Spiegel*; arrested in Spain, Oct. 27, 1962; deputy head of'}
   ahmad-m-m: {polity: pk, basis: 'frus frus1969-76v11: Deputy Chairman of the Economic Planning Commission in Pakis'}
   ahmad-majidian: {polity: '?', basis: 'no role found'}
@@ -976,10 +999,12 @@ names:
   aiken-george-d: {polity: us, basis: 'kjc III.E'}
   ailes-stephen: {polity: us, basis: roster}
   aime-matsika: {polity: cg, basis: people.yaml}
+  air-marshal-boonchoo: {polity: th, basis: people.yaml}
   air-marshal-mills: {polity: uk, basis: people.yaml}
   air-marshal-vershinin: {polity: ussr, basis: people.yaml}
   ait-ahmed: {polity: dz, basis: people.yaml}
   ajoy-ghosh: {polity: '?', basis: 'no role found'}
+  akalovsky-alexander: {polity: us, basis: roster}
   akamatsu-isamu: {polity: jp, basis: people.yaml}
   akihito: {polity: jp, basis: 'kjc III.K: Crown Prince of Japan; Emperor, 1989–2019', doubtful: 'a foreign role in an American section'}
   akintola: {polity: '?', basis: 'no role found'}
@@ -994,9 +1019,11 @@ names:
   al-majali-hazza-pasha: {polity: jo, basis: 'frus: jo frus1955-57v12, us frus1958-60v11', doubtful: 'the volumes'' descriptions differ: dated ranges wanted'}
   al-said-nuri-pasha: {polity: iq, basis: 'frus frus1951-54Iran: Iraqi Prime Minister until July 12, 1952, and from August 4,'}
   al-tariki-abdullah: {polity: sa, basis: 'frus frus1958-60v12: Director-General, Saudi Arabian Petroleum Affairs; Minister '}
+  alain-bry: {polity: fr, basis: people.yaml}
   alain-peyrefitte: {polity: fr, basis: people.yaml}
   alam-assadollah: {polity: ir, basis: 'kja III.J: Prime Minister of Iran, 1962–64'}
   alankus: {polity: tr, basis: people.yaml}
+  albegov: {polity: ussr, basis: people.yaml}
   albert-carl: {polity: us, basis: 'kjc III.C'}
   albert-delvaux: {polity: zr, basis: people.yaml}
   albert-nyembo: {polity: zr, basis: people.yaml}
@@ -1022,6 +1049,7 @@ names:
   alexander-of-hillsborough: {polity: uk, basis: people.yaml}
   alexander-william-v-jr: {polity: us, basis: congress}
   alexandre-parodi: {polity: fr, basis: people.yaml}
+  alexandre-sanguinetti: {polity: fr, basis: people.yaml}
   alexandru-draghici: {polity: ro, basis: people.yaml}
   alfa: {polity: tn, basis: people.yaml}
   alfonso-monge: {polity: cr, basis: people.yaml}
@@ -1034,6 +1062,7 @@ names:
   ali-bengelloun: {polity: ma, basis: people.yaml}
   ali-muhammad: {polity: us, basis: 'vn III.E'}
   ali-muhammad-hirawi: {polity: '?', basis: 'no role found'}
+  ali-sabri: {polity: uar, basis: people.yaml}
   ali-sastroamidjojo: {polity: id, basis: 'frus frus1952-54v11p1: Indonesian Ambassador to the United States until July 1953; '}
   alia: {polity: '?', basis: 'no role found'}
   alioto-joseph-l: {polity: us, basis: 'kjc III.F'}
@@ -1077,6 +1106,7 @@ names:
   amer-abdel-hakim: {polity: uar, basis: 'frus frus1952-54v09p1: Commander in Chief of the Egyptian Armed Forces as of June 1'}
   amery-harold-julian: {polity: uk, basis: 'frus frus1958-60v10p1: British Parliamentary Under Secretary of State for the Colon'}
   amery-julian: {polity: uk, basis: 'frus frus1952-54v05p1: Conservative member of the British House of Commons'}
+  amiama-castillo: {polity: do, basis: people.yaml}
   amin-al-hafiz: {polity: '?', basis: 'no role found'}
   amini-ali: {polity: ir, basis: 'kja III.J: Prime Minister of Iran, 1961–62'}
   amit-meir: {polity: il, basis: 'frus frus1964-68v19: Chief of Israeli Intelligence'}
@@ -1088,6 +1118,7 @@ names:
   an-yunbing: {polity: prc, basis: people.yaml}
   an-zhiwen: {polity: prc, basis: people.yaml}
   ana-pauker: {polity: '?', basis: 'no role found'}
+  anashin: {polity: ussr, basis: people.yaml}
   anders-william-a: {polity: us, basis: roster}
   andersen-elmer-l: {polity: us, basis: 'kjc III.F'}
   anderson-clinton-p: {polity: us, basis: 'kjc III.B'}
@@ -1107,13 +1138,23 @@ names:
   anderson-william-r: {polity: us, basis: congress}
   ando-kosei: {polity: jp, basis: people.yaml}
   andrade-victor: {polity: bo, basis: 'frus frus1952-54v04: Bolivian Ambassador in the United States from August 1952 un'}
+  andre-beaufre: {polity: fr, basis: people.yaml}
+  andre-castelot: {polity: fr, basis: people.yaml}
   andre-cavalerie: {polity: la, basis: people.yaml}
   andre-chafanel: {polity: '?', basis: 'no role found'}
+  andre-chamson: {polity: fr, basis: people.yaml}
   andre-demarson: {polity: fr, basis: people.yaml}
   andre-durand: {polity: '?', basis: 'no role found'}
   andre-francois-poncet: {polity: fr, basis: people.yaml}
+  andre-frossard: {polity: fr, basis: people.yaml}
   andre-jubelin: {polity: fr, basis: people.yaml}
+  andre-kanza: {polity: '?', basis: 'no role found'}
+  andre-labarthe: {polity: fr, basis: people.yaml}
+  andre-lichtwitz: {polity: fr, basis: people.yaml}
+  andre-lwoff: {polity: fr, basis: people.yaml}
+  andre-maurois: {polity: fr, basis: people.yaml}
   andre-stibio: {polity: fr, basis: people.yaml}
+  andre-suares: {polity: fr, basis: people.yaml}
   andre-wendelen: {polity: be, basis: people.yaml}
   andrei-mikhailovich-timoshchenko: {polity: '?', basis: 'no role found'}
   andretta-s-a: {polity: us, basis: roster}
@@ -1142,6 +1183,7 @@ names:
   anthis-rollen-h: {polity: us, basis: roster}
   anthony-robert-n: {polity: us, basis: roster}
   antoine: {polity: '?', basis: 'no role found'}
+  antoine-de-levis-mirepoix: {polity: fr, basis: people.yaml}
   antonio-de-faria: {polity: '?', basis: 'no role found'}
   anwar-kadir: {polity: id, basis: people.yaml}
   anzai-kuji: {polity: '?', basis: 'no role found'}
@@ -1152,6 +1194,7 @@ names:
   arafat-yassir: {polity: '?', basis: 'frus: no role'}
   aram-abbas: {polity: ir, basis: 'frus frus1958-60v12: Foreign Minister of Iran'}
   aramburu-pedro-eugenio: {polity: ar, basis: 'frus frus1955-57v06: member, Argentine ruling military junta, September 21-Novemb'}
+  araujo: {polity: co, basis: people.yaml}
   araujo-hidalgo: {polity: ec, basis: people.yaml}
   arbenz-guzman-jacobo: {polity: gt, basis: 'frus frus1952-54Guat: President of Guatemala March 15, 1951–June 27, 1954'}
   arcaya-rivero-ignacio-luis: {polity: ve, basis: 'frus frus1958-60v05: Venezuelan Foreign Minister from February 13, 1959'}
@@ -1163,11 +1206,13 @@ names:
   areilza-jose-maria-de: {polity: es, basis: 'frus frus1952-54v06p1: Spanish Ambassador in the United States from November 6, 195'}
   arends-leslie-c: {polity: us, basis: 'opp III.C'}
   arey-hawthorne: {polity: us, basis: roster}
+  argiry-emmanuel: {polity: '?', basis: 'no role found'}
   arias-madrid-arnulfo: {polity: pa, basis: 'frus frus1964-68v31: former President of Panama; leader of the Panameñista Party;'}
   arif-abdul-salam-muhammad: {polity: iq, basis: 'kja III.J: President of Iraq, 1963–66; killed Apr. 13, 1966'}
   aristide-briand: {polity: fr, basis: people.yaml}
   aristotle-onassis: {polity: '?', basis: 'no role found'}
   aristov-averky-b: {polity: ussr, hand: true, basis: 'kja III.J: Member of the Soviet party Presidium, 1957–61; Secretary of the Central Committe'}
+  arlene-cohn: {polity: '?', basis: 'no role found'}
   armand-hammer: {polity: '?', basis: 'no role found'}
   armand-salacrou: {polity: fr, basis: people.yaml}
   armando-hart: {polity: '?', basis: 'no role found'}
@@ -1178,6 +1223,7 @@ names:
   arndt-adolf: {polity: de, basis: 'frus frus1951v03p1: a leader of the German Social Democratic Party and member of'}
   arneson-r-gordon: {polity: us, basis: roster}
   arnett-peter: {polity: us, basis: 'vn III.F'}
+  arnold-beichman: {polity: us, basis: people.yaml}
   arosemena-gomez-otto: {polity: ec, basis: 'frus frus1964-68v31: President of Ecuador November 16, 1966–September 1,1968'}
   arosemena-monroy-carlos-julio: {polity: ec, basis: 'frus frus1952-54v04: Ecuadoran Minister of National Defense from September 1952 u'}
   arroyo-torres-ledo: {polity: uy, basis: 'frus frus1952-54v04: Uruguayan Minister of National Defense from March 1952 until'}
@@ -1187,6 +1233,7 @@ names:
   arthur-p-long: {polity: '?', basis: 'no role found'}
   arthur-pilling: {polity: us, basis: people.yaml}
   arthur-w-feldman: {polity: '?', basis: 'no role found'}
+  arthur-w-marget: {polity: us, basis: people.yaml}
   artime-manuel: {polity: cu, basis: 'frus frus1964-68v32: autonomous Cuban exile group leader, 1964–1965'}
   arudji-kartawinata: {polity: id, basis: people.yaml}
   arya-phimmasone: {polity: la, basis: people.yaml}
@@ -1205,12 +1252,15 @@ names:
   askew-laurin-b: {polity: us, basis: 'frus frus1958-60v16: Officer in Charge of Cambodia Affairs, Department of State'}
   aspinall-wayne-n: {polity: us, basis: 'kjc III.D'}
   atassi-noureddine-el: {polity: sy, basis: 'frus frus1964-68v19: President of Syria'}
+  atherton-alfred-l-jr: {polity: us, basis: roster}
   atkinson-w-p-bill: {polity: us, basis: 'kjc III.F'}
   attwood-william: {polity: us, basis: 'kja III.E'}
   atwood-rollin-s: {polity: us, basis: roster}
   au-truong-thanh: {polity: rvn, basis: 'frus frus1964-68v05: former Vietnamese Economic Minister and Presidential candida'}
   aubrac-raymond: {polity: un, basis: 'frus frus1964-68v05: Director of the United Nations Food and Agriculture Organiza'}
   augstein-rudolf: {polity: de, private: true, hand: true, basis: 'kja III.J: Publisher of *Der Spiegel*; held 103 days in the Spiegel affair, Oct. 1962–Feb. '}
+  auguste-lindt: {polity: '?', basis: 'no role found'}
+  auguste-r-lindt: {polity: ch, basis: people.yaml}
   augusto-marzagao: {polity: '?', basis: 'no role found'}
   aung-gyi: {polity: bu, basis: 'frus frus1961-63v23: member of the Revolutionary Council and Vice Chief of Staff,'}
   aung-shwe: {polity: '?', basis: 'no role found'}
@@ -1237,6 +1287,8 @@ names:
   ba-swe: {polity: bu, basis: 'frus frus1955-57v22: Burmese Defense Minister to June 1956; Prime Minister and Mi'}
   babcock-robert-s: {polity: us, basis: 'kjc III.F'}
   babcock-tim-m: {polity: us, basis: 'kjc III.F'}
+  babu-abdulrahman-mohamed: {polity: '?', basis: 'no role found'}
+  bacon-ruth-e: {polity: us, basis: 'frus frus1952-54v02p1: United Nations Adviser, Bureau of Far Eastern Affairs, Depar'}
   badeau-john-s: {polity: us, basis: 'kja III.E'}
   badillo-herman: {polity: us, basis: congress}
   badr: {polity: '?', basis: 'no role found'}
@@ -1247,6 +1299,7 @@ names:
   baghdadi-abdel-latif: {polity: uar, basis: 'frus frus1952-54v09p1: member of the Egyptian Revolutionary Command Council and Min'}
   baguidy-joseph: {polity: ht, basis: 'frus frus1958-60v05mSupp: Haitian Foreign Minister from October 25, 1960'}
   bagwell-john-c: {polity: us, basis: roster}
+  bahizi: {polity: zr, basis: people.yaml}
   bahr-egon: {polity: de, basis: 'frus frus1969-76v13: State Secretary (Foreign, Defense, and German Policy) in the'}
   bai-jian: {polity: prc, basis: people.yaml}
   bai-qian: {polity: prc, basis: people.yaml}
@@ -1258,6 +1311,7 @@ names:
   baird-charles-f: {polity: us, basis: roster}
   baird-julian-b: {polity: us, basis: roster}
   bajpai: {polity: in, basis: people.yaml}
+  bakanov: {polity: ussr, basis: people.yaml}
   baker-ella: {polity: us, basis: 'kjc III.H'}
   baker-howard-h: {polity: us, basis: 'kjc III.K'}
   baker-howard-h-jr: {polity: us, basis: 'cong III.C'}
@@ -1284,13 +1338,16 @@ names:
   bane-david-m: {polity: us, basis: roster}
   bannerman-graeme-c: {polity: us, basis: roster}
   bao-dai: {polity: rvn, basis: 'vn III.I: Last emperor; head of the State of Vietnam to 1955'}
+  baqai-mozaffar: {polity: '?', basis: 'frus: no role'}
   baraduc: {polity: '?', basis: 'no role found'}
   barall-milton: {polity: us, basis: roster}
   barbee-lloyd: {polity: us, basis: 'kjc III.K'}
+  barber-anthony: {polity: uk, basis: 'frus frus1969-76v31: British Chancellor of the Exchequer until March 1974'}
   barber-arthur-w: {polity: us, basis: 'frus frus1961-63v07-09mSupp: Deputy Assistant Secretary of Defense for International Secu'}
   barbour-walworth: {polity: us, basis: roster}
   barclay-roderick-e: {polity: uk, basis: 'frus frus1951v03p1: Private Secretary of Foreign Secretary Bevin, until October '}
   barco-james-w: {polity: us, basis: roster}
+  bardin-ivan: {polity: ussr, basis: people.yaml}
   barkan-al: {polity: us, basis: 'l68 III.D'}
   barkley-alben-w: {polity: us, basis: roster}
   barlocker-william-a: {polity: us, basis: 'kjc III.K'}
@@ -1307,11 +1364,13 @@ names:
   barrett-ashton-c: {polity: us, basis: roster}
   barrett-william-a: {polity: us, basis: congress}
   barrientos-ortuno-rene: {polity: bo, basis: 'frus frus1964-68v31: Vice President of Bolivia August–November 1964; leader of th'}
+  barrington-james: {polity: bu, basis: 'frus frus1955-57v22: Burmese Ambassador to the United States to November 1955; Pe'}
   barron-w-w: {polity: us, basis: 'kjc III.F'}
   barrows-leland: {polity: us, basis: roster}
   barry-james-j: {polity: us, basis: 'kjc III.F'}
   barry-marion-s-jr: {polity: us, basis: 'kjc III.K'}
   bart-slattery: {polity: us, basis: people.yaml}
+  barthe-obdulio: {polity: py, basis: people.yaml}
   barthelemy-boganda: {polity: '?', basis: 'no role found'}
   barthelemy-mukenge: {polity: zr, basis: people.yaml}
   bartlett-charles: {polity: us, basis: 'kjc III.J'}
@@ -1323,11 +1382,14 @@ names:
   barton-john-j: {polity: us, basis: 'kjc III.F'}
   barzani-mustafa: {polity: iq, basis: 'kja III.J: Leader of the Kurdish revolt in Iraq, from 1961'}
   barzel-rainer: {polity: de, basis: 'frus frus1964-68v15: Deputy Chairman of the CDU/CSU Bundestag Fraction until Nove'}
+  basavapunnaiah-makineni: {polity: in, basis: people.yaml}
+  basgol: {polity: tr, basis: people.yaml}
   bashev-ivan: {polity: bg, basis: 'frus frus1964-68v17: Bulgarian Foreign Minister'}
   basinger-john-l: {polity: us, basis: 'kjc III.K'}
   bass-ross: {polity: us, basis: 'kjc III.B'}
   bassett-charles-a-ii: {polity: us, basis: 'kjc III.K'}
   bassompierre: {polity: '?', basis: 'no role found'}
+  batard: {polity: fr, basis: people.yaml}
   bates-william-h: {polity: us, basis: congress}
   batista-y-zaldivar-fulgencio: {polity: cu, basis: 'frus frus1952-54v04: President of Cuba from April 4, 1952 until January 1, 1959'}
   batitsky-pavel: {polity: ussr, basis: 'frus frus1969-76v08: chief of Soviet air defense forces'}
@@ -1344,12 +1406,14 @@ names:
   bayar-celal: {polity: tr, basis: 'frus frus1951v03p1: President of the Turkish Republic'}
   bayh-birch: {polity: us, basis: 'cong III.B'}
   bazzaz-abdul-rahman-al: {polity: iq, basis: 'frus frus1964-68v21: Prime Minister of Iraq and Minister of Foreign Affairs Septe'}
+  beach-dwight-e: {polity: us, basis: roster}
   beale-howard: {polity: au, basis: 'frus frus1958-60v02: Australian Ambassador to the United States from March 1958'}
   beale-w-t-m-jr: {polity: us, basis: roster}
   beale-wilson-t-m-jr: {polity: us, basis: roster}
   beall-james-g: {polity: us, basis: 'opp III.B'}
   beam-jacob-d: {polity: us, basis: roster}
   beame-abraham-d: {polity: us, basis: 'kjc III.K'}
+  beauchamps-javier: {polity: do, basis: people.yaml}
   beaulac-willard-l: {polity: us, basis: roster}
   beaumarchais-jacques-de: {polity: fr, basis: 'frus frus1958-60v09: Chief of Cabinet to the French Foreign Minister'}
   becchi: {polity: '?', basis: 'no role found'}
@@ -1364,6 +1428,8 @@ names:
   beerli-stanley-w: {polity: us, basis: roster}
   behar-shtylla: {polity: al, basis: people.yaml}
   behrendt-heinz: {polity: de, basis: 'frus frus1961-63v15: Head of the Office of Inter-German Trade in the East German '}
+  behrman-jack-n: {polity: us, basis: roster}
+  beigel-edgar-j: {polity: us, basis: roster}
   beilenson-anthony-c: {polity: us, basis: 'kjc III.K'}
   belaunde-terry-fernando: {polity: pe, basis: 'frus frus1961-63v12: President of Peru from July 28, 1963'}
   belaunde-victor-andres: {polity: pe, basis: 'frus frus1955-57v11: Peruvian Representative on the United Nations Security Counc'}
@@ -1402,6 +1468,7 @@ names:
   bennett-john-c: {polity: us, basis: roster}
   bennett-w-tapley-jr: {polity: us, basis: 'kja III.E'}
   bennett-wallace-f: {polity: us, basis: congress}
+  benoit-frachon: {polity: fr, basis: people.yaml}
   benson-ezra-taft: {polity: us, basis: roster}
   benton-william: {polity: us, basis: 'frus frus1951v04p1: Senator from Connecticut'}
   benyahia: {polity: '?', basis: 'no role found'}
@@ -1413,9 +1480,11 @@ names:
   berle-adolf-a: {polity: us, basis: roster}
   berlinguer-enrico: {polity: it, basis: 'frus frus1969-76ve15p2: National Secretary of the Italian Communist Party from 1972 '}
   bernard-cornut-gentille: {polity: '?', basis: 'no role found'}
+  bernard-de-gaulle: {polity: fr, basis: people.yaml}
   bernard-salumu: {polity: zr, basis: people.yaml}
   bernard-tricot: {polity: fr, basis: people.yaml}
   bernardes-carlos-alfredo: {polity: br, basis: 'frus: br frus1964-68v16, cy frus1964-68v33', doubtful: 'the volumes'' descriptions differ: dated ranges wanted'}
+  bernardo-rueda-osorio: {polity: co, basis: people.yaml}
   bernbaum-maurice-m: {polity: us, basis: roster}
   bernhard-berl-i: {polity: us, basis: roster}
   bernhard-tacke: {polity: de, basis: people.yaml}
@@ -1426,6 +1495,7 @@ names:
   berry-james-a: {polity: us, basis: 'kjc III.K'}
   berry-lampton: {polity: us, basis: roster}
   berthold-beitz: {polity: '?', basis: 'no role found'}
+  bertrand-pujo: {polity: fr, basis: people.yaml}
   bertrand-russell: {polity: '?', basis: 'no role found'}
   betancourt-ernesto: {polity: us, basis: 'frus frus1958-60v06: Registered Agent in the United States for the 26th of July M'}
   betancourt-romulo: {polity: ve, basis: 'kja III.J: President of Venezuela, 1959–64'}
@@ -1433,6 +1503,7 @@ names:
   bethel-paul-d: {polity: cu, basis: 'frus frus1958-60v06: Public Affairs Officer and Attaché at the Embassy in Cuba'}
   betts-austin-w: {polity: us, basis: roster}
   betts-jackson-e: {polity: us, basis: congress}
+  bevans-charles-i: {polity: us, basis: roster}
   bevill-tom: {polity: us, basis: 'kjc III.D'}
   bezier: {polity: '?', basis: 'no role found'}
   bhabha-homi-j: {polity: in, basis: 'frus frus1952-54v11p1: Chairman of the Indian Atomic Energy Commission'}
@@ -1458,6 +1529,7 @@ names:
   bishop-frederick-a: {polity: us, basis: 'frus: us frus1955-57v12, uk frus1958-60v09', doubtful: 'the volumes'' descriptions differ: dated ranges wanted'}
   bissell-richard-m-jr: {polity: us, basis: 'kja III.I'}
   bitar-salah-al-din: {polity: sy, basis: 'frus frus1955-57v12: Syrian Minister of Foreign Affairs from June 14, 1956'}
+  bizard: {polity: fr, basis: people.yaml}
   black-david-s: {polity: us, basis: roster}
   black-edwin-f: {polity: us, basis: roster}
   black-eugene-r: {polity: us, basis: 'kja III.E'}
@@ -1485,6 +1557,7 @@ names:
   blumenfeld-erik: {polity: de, basis: 'frus frus1969-76v40: (CDU), member of the Bundestag'}
   blumenthal-w-michael: {polity: us, basis: roster}
   bo-yibo: {polity: prc, hand: true, basis: 'kja III.J: Chinese Vice Premier; Chairman of the State Economic Commission, 1956–66; altern'}
+  bob-pearce: {polity: us, basis: people.yaml}
   bock: {polity: de, basis: people.yaml}
   bock-fritz: {polity: at, basis: 'frus frus1958-60v09: Austrian Trade Minister'}
   bodine-richard-c: {polity: us, basis: 'kjc III.F'}
@@ -1523,6 +1596,7 @@ names:
   boothe-armistead-l: {polity: us, basis: 'kjc III.K'}
   bootle-william-a: {polity: us, basis: 'kjc III.G'}
   borbon-castro-jorge: {polity: cr, basis: 'frus frus1958-60v05mSupp: Costa Rican Minister of Agriculture and Industries, May 8, 1'}
+  borg-olivier-giorgio: {polity: mt, basis: 'frus frus1969-76v41: Maltese Prime Minister until 1971'}
   borila: {polity: '?', basis: 'no role found'}
   borisov-sergei-a: {polity: ussr, basis: 'frus frus1961-63v05: Soviet First Deputy Minister of Trade'}
   bork-robert-h: {polity: us, basis: 'wg III.E'}
@@ -1534,6 +1608,7 @@ names:
   bouavan-norasing: {polity: la, basis: people.yaml}
   boumaza: {polity: '?', basis: 'no role found'}
   boumediene-houari: {polity: dz, basis: 'kja III.J: Defense Minister of Algeria; head of its government from June 1965'}
+  boun-om: {polity: la, basis: people.yaml}
   boun-oum-na-champassak: {polity: la, basis: 'vn III.I: Prince; Prime Minister of Laos, Dec. 1960–62'}
   bounleut: {polity: '?', basis: 'no role found'}
   bounthay-oudom: {polity: la, basis: people.yaml}
@@ -1599,6 +1674,7 @@ names:
   broder-david-s: {polity: us, basis: 'opp III.J'}
   broderick-raymond-j: {polity: us, basis: 'kjc III.K'}
   broderick-william-d: {polity: us, basis: 'frus frus1964-68v31: Deputy Director, Office of Bolivian-Chilean Affairs, Bureau '}
+  broe-william-v: {polity: us, basis: roster}
   bromwell-james-e: {polity: us, basis: congress}
   bronk-detlev-w: {polity: us, basis: roster}
   brook-norman-c: {polity: uk, basis: 'frus frus1951v03p1: Secretary of the British Cabinet until November 1951; Chief '}
@@ -1610,6 +1686,7 @@ names:
   broomfield-william-s: {polity: us, basis: congress}
   brosio-manlio-g: {polity: it, basis: 'frus frus1952-54v05p1: Italian Ambassador in the United Kingdom after March 18, 195'}
   broughton-j-melville-jr: {polity: us, basis: 'kjc III.K'}
+  brown: {polity: us, basis: people.yaml}
   brown-aaron-s: {polity: us, basis: roster}
   brown-ben: {polity: us, basis: 'kjc III.K'}
   brown-ben-h-jr: {polity: us, basis: roster}
@@ -1652,9 +1729,11 @@ names:
   bud-arvey: {polity: '?', basis: 'no role found'}
   budge-hamer-h: {polity: us, basis: roster}
   buehner-carl-w: {polity: us, basis: 'kjc III.K'}
+  buffum-william-b: {polity: us, basis: roster}
   bui-diem: {polity: rvn, basis: 'vn III.G: Ambassador to Washington, 1967–72'}
   bui-tin: {polity: drv, basis: 'vn III.H: Colonel; deputy editor of the army newspaper'}
   bui-van-luong: {polity: rvn, basis: 'frus frus1958-60v01: Secretary of State for Interior, Republic of Vietnam, from O'}
+  bulganin-nikolai-aleksandrovich: {polity: ussr, basis: 'frus frus1952-54v08: First Deputy Chairman of the Presidium of the Supreme Soviet'}
   bull-odd: {polity: 'no', basis: 'frus: no frus1958-60v11, un frus1964-68v19', doubtful: 'the volumes'' descriptions differ: dated ranges wanted'}
   bunche-ralph-j: {polity: us, basis: 'frus: un frus1952-54v09p1, us frus1955-57v17, congo frus1958-60v14', doubtful: 'the volumes'' descriptions differ: dated ranges wanted'}
   bundy-mcgeorge: {polity: us, basis: 'kja III.E'}
@@ -1711,6 +1790,7 @@ names:
   byrnes-james-f: {polity: us, basis: 'frus frus1964-68v04: Secretary of State, 1945–1947'}
   byrnes-john-w: {polity: us, basis: 'opp III.C'}
   byroade-henry-a: {polity: us, basis: 'kja III.E'}
+  c-c-lai: {polity: roc, basis: people.yaml}
   c-j-greeff: {polity: za, basis: people.yaml}
   c-t-vivian: {polity: '?', basis: 'no role found'}
   c-wilfred-jenks: {polity: '?', basis: 'no role found'}
@@ -1721,6 +1801,7 @@ names:
   cabot-john-m: {polity: us, basis: roster}
   cabral-amilcar: {polity: gn, basis: 'frus: gn frus1969-76v05, pt frus1969-76ve06', doubtful: 'the volumes'' descriptions differ: dated ranges wanted'}
   caccia-harold-a: {polity: uk, hand: true, basis: 'kja III.J: British Ambassador to the United States, 1956–61; Permanent Under-Secretary of t'}
+  caci-aleks: {polity: al, basis: people.yaml}
   cada-vendroux: {polity: fr, basis: people.yaml}
   cadieux-marcel: {polity: ca, basis: 'frus frus1958-60v02: Canadian Legal Adviser and Assistant to the Under Secretary '}
   cager-lee: {polity: '?', basis: 'no role found'}
@@ -1736,7 +1817,9 @@ names:
   callaway-howard-h: {polity: us, basis: 'opp III.D'}
   calley-william-l-jr: {polity: us, basis: 'vn III.D'}
   callison-preston-h: {polity: us, basis: 'kjc III.K'}
+  calvin-e-gross: {polity: us, basis: people.yaml}
   camara-mamadi: {polity: '?', basis: 'no role found'}
+  camboulives: {polity: fr, basis: people.yaml}
   cameron-ben-f: {polity: us, basis: 'kjc III.G'}
   cameron-pulley: {polity: us, basis: people.yaml}
   cameron-turner-c-jr: {polity: us, basis: 'frus frus1952-54v13p1: First Secretary and Consul at Saigon, September 1953–March 1'}
@@ -1826,6 +1909,7 @@ names:
   cassini-igor: {polity: do, basis: 'frus frus1961-63v12: reporter, Hearst Newspapers; unregistered agent of the Domin'}
   castello-branco-humberto-de-alencar: {polity: br, basis: 'kja III.J: Marshal; President of Brazil, 1964–67'}
   castiella-y-maiz-fernando-maria: {polity: es, basis: 'frus frus1955-57v27: Spanish Minister of Foreign Affairs from February 1957'}
+  castillo: {polity: do, basis: people.yaml}
   castillo-figueroa-fabio: {polity: sv, basis: 'frus frus1958-60v05mSupp: member of the Salvadoran Junta from October 26, 1960'}
   castillo-miguel-angel: {polity: sv, basis: 'frus frus1958-60v05mSupp: member of the Salvadoran Junta from October 26, 1960'}
   castro-fidel: {polity: cu, basis: 'kja III.J: Prime Minister of Cuba'}
@@ -1859,6 +1943,7 @@ names:
   chambers-julius-l: {polity: us, basis: 'kjc III.K'}
   chambers-justice-m: {polity: us, basis: roster}
   chambers-martin: {polity: us, basis: 'kjc III.K'}
+  chambre-henri: {polity: fr, basis: people.yaml}
   chamoun-camille: {polity: lb, basis: 'frus frus1952-54v09p1: President of Lebanon from September 22, 1952'}
   champa: {polity: la, basis: people.yaml}
   chancellor-john: {polity: us, basis: roster}
@@ -1874,22 +1959,26 @@ names:
   chang-qiankun: {polity: prc, basis: people.yaml}
   chang-yo-yong: {polity: rok, basis: 'frus frus1961-63v22: ROKA, Chief of Staff, Republic of Korea Army; Chairman of th'}
   chantal-de-gaulle: {polity: fr, basis: people.yaml}
+  chantal-gutmann: {polity: fr, basis: people.yaml}
   chao-khamphan: {polity: la, basis: people.yaml}
   chao-sathiene-na-champassak: {polity: la, basis: people.yaml}
   chao-sopsaisana: {polity: '?', basis: 'no role found'}
   chapin: {polity: us, basis: people.yaml}
   chapin-dwight-l: {polity: us, basis: 'adm III.B'}
+  chapla-benjamin-c: {polity: us, basis: roster}
   chaplin-maxwell: {polity: us, basis: 'frus frus1958-60v05mSupp: Second Secretary of the Embassy in Colombia until December 1'}
   chapman-christian-g: {polity: us, basis: roster}
   chapman-leonard-f-jr: {polity: us, basis: roster}
   charge-hopson: {polity: uk, basis: people.yaml}
   charles-bettelheim: {polity: fr, basis: people.yaml}
+  charles-braibant: {polity: fr, basis: people.yaml}
   charles-e-click: {polity: '?', basis: 'no role found'}
   charles-engelhard: {polity: '?', basis: 'no role found'}
   charles-ganao: {polity: '?', basis: 'no role found'}
   charles-j-v-murphy: {polity: us, basis: people.yaml}
   charles-marshall-hanson-jr: {polity: us, basis: people.yaml}
   charles-n-spinks: {polity: us, basis: people.yaml}
+  charles-peguy: {polity: fr, basis: people.yaml}
   charles-virolleaud: {polity: fr, basis: people.yaml}
   charlie-smoot: {polity: us, basis: people.yaml}
   charlotte-of-luxembourg: {polity: lu, basis: people.yaml}
@@ -1951,6 +2040,7 @@ names:
   chiang-kai-shek: {polity: roc, basis: 'kja III.J: President of the Republic of China'}
   chiari-roberto-f: {polity: pa, basis: 'kja III.J: President of Panama, 1960–64'}
   chibas-raul: {polity: '?', basis: 'frus: no role'}
+  chief-judge-wright: {polity: us, basis: people.yaml}
   childs-dana: {polity: us, basis: 'kjc III.F'}
   childs-marquis: {polity: us, basis: 'kjc III.J'}
   chiriboga-villagomez-jose-ricardo: {polity: ec, basis: 'frus frus1952-54v04: Ecuadoran Ambassador in the United States from December 1952'}
@@ -1960,6 +2050,7 @@ names:
   cho-pyong-ok: {polity: rok, basis: 'kja III.J: Democratic candidate for President of South Korea, 1960; died Feb. 15,'}
   choe-won-thaek: {polity: dprk, basis: people.yaml}
   choe-yong-gon: {polity: '?', basis: 'no role found'}
+  choi-kyu-hah: {polity: rok, basis: 'frus frus1969-76v19p1: ROK Foreign Minister from 1969 until 1971'}
   chon-du-hwan: {polity: '?', basis: 'no role found'}
   chong-pong-gyu: {polity: dprk, basis: people.yaml}
   chong-yul-twang: {polity: rok, basis: people.yaml}
@@ -1968,12 +2059,14 @@ names:
   christensen-richard-g: {polity: us, basis: 'kjc III.K'}
   christian-george: {polity: us, basis: 'kja III.C'}
   christian-pineau: {polity: fr, basis: people.yaml}
+  christine-goitschel: {polity: fr, basis: people.yaml}
   christophe-gbenye: {polity: zr, basis: people.yaml}
   christopher-emmett: {polity: us, basis: people.yaml}
   christopher-george: {polity: us, basis: 'kjc III.K'}
   christopher-warren: {polity: us, basis: 'kjc III.K'}
   chun-byung-kyu: {polity: rok, basis: people.yaml}
   chun-shik-pak: {polity: rok, basis: people.yaml}
+  chung-chun: {polity: rok, basis: people.yaml}
   chung-il-kwon: {polity: rok, basis: 'frus frus1961-63v22: Korean Ambassador to the United States'}
   chung-tan-cang: {polity: rvn, basis: 'frus frus1964-68v02: Vietnamese Navy Commander and Member of the Armed Forces Cou'}
   church-frank: {polity: us, basis: 'kjc III.B'}
@@ -1991,17 +2084,22 @@ names:
   clark-stephen-p: {polity: us, basis: 'kjc III.F'}
   clark-tom-c: {polity: us, basis: 'kjc III.G'}
   claude-hettier-de-boislambert: {polity: fr, basis: people.yaml}
+  claude-mauriac: {polity: fr, basis: people.yaml}
+  claudio-antonio-volio: {polity: cr, basis: people.yaml}
   clausen-donald-h: {polity: us, basis: 'kjc III.K'}
   clauson-clinton-a: {polity: us, basis: 'kjc III.F'}
   clawson-delwin-m: {polity: us, basis: 'kjc III.K'}
   claxton-philander-p-jr: {polity: us, basis: roster}
+  clay-claiborne: {polity: us, basis: people.yaml}
   clay-lucius-d: {polity: us, basis: 'kja III.E'}
   clay-william-l-sr: {polity: us, basis: 'kjc III.K'}
   cleage-albert-b-jr: {polity: us, basis: 'kjc III.K'}
   cleaver-eldridge: {polity: us, basis: 'kjc III.K'}
   clement-frank-g: {polity: us, basis: 'kjc III.K'}
+  clemente-mariani: {polity: br, basis: people.yaml}
   clementine-churchill: {polity: uk, basis: people.yaml}
   clerides-glafkos-i: {polity: cy, basis: 'frus frus1964-68v16: Speaker of the Cypriot Parliament'}
+  cleve-mcdowell: {polity: us, basis: people.yaml}
   cleveland-harland: {polity: us, basis: 'frus frus1961-63v01: Assistant Secretary of State for International Organization '}
   cleveland-j-harlan: {polity: us, basis: roster}
   cleveland-robert-g: {polity: us, basis: roster}
@@ -2025,6 +2123,7 @@ names:
   cohen-manuel-f: {polity: us, basis: roster}
   cohen-sheldon-s: {polity: us, basis: roster}
   cohen-wilbur-j: {polity: us, basis: 'kja III.G'}
+  cohn-aline: {polity: us, basis: 'frus frus1961-63v25: U.S. Representative, UN High Commissioner for Refugees, 1961'}
   col-snoddy: {polity: us, basis: people.yaml}
   col-thomas: {polity: us, basis: people.yaml}
   colby-william-e: {polity: us, basis: 'vn III.C'}
@@ -2039,6 +2138,7 @@ names:
   colley-george: {polity: ie, basis: 'frus frus1969-76v41: Irish Finance Minister from 1970'}
   collins-addie-mae: {polity: us, basis: 'kjc III.K'}
   collins-j-foster: {polity: us, basis: 'frus frus1969-76ve10: Director of National Estimates, Central Intelligence Agency'}
+  collins-j-lawton: {polity: us, basis: roster}
   collins-james-m: {polity: us, basis: congress}
   collins-john-f: {polity: us, basis: 'kjc III.K'}
   collins-leroy: {polity: us, basis: 'kjc III.F'}
@@ -2058,6 +2158,7 @@ names:
   combs-bert-t: {polity: us, basis: 'kjc III.F'}
   comdt-hirsch: {polity: be, basis: people.yaml}
   commander-mcgriffin: {polity: us, basis: people.yaml}
+  comte-de-paris: {polity: fr, basis: people.yaml}
   conant-james-b: {polity: us, basis: roster}
   conein-lucien: {polity: us, basis: 'vn III.C'}
   conlon-thomas-f: {polity: us, basis: 'frus: us frus1961-63v03, au frus1964-68v26', doubtful: 'the volumes'' descriptions differ: dated ranges wanted'}
@@ -2068,6 +2169,7 @@ names:
   conolly-richard-l: {polity: us, basis: roster}
   conrad-charles-jr: {polity: us, basis: 'kjc III.K'}
   conrad-robert-b: {polity: us, basis: 'kjc III.K'}
+  constantin-andronikof: {polity: fr, basis: people.yaml}
   constantine-brown: {polity: us, basis: people.yaml}
   constantine-ii: {polity: gr, basis: 'frus frus1964-68v16: King of Greece from February 1964'}
   constantine-kangles: {polity: '?', basis: 'no role found'}
@@ -2123,6 +2225,7 @@ names:
   crawford-william-a: {polity: us, basis: roster}
   crawford-william-r-jr: {polity: us, basis: roster}
   creel-robert-c: {polity: us, basis: roster}
+  creydt-oscar: {polity: py, basis: people.yaml}
   crimmins-joseph-ray: {polity: us, basis: 'kjc III.K'}
   crispe-a-luke: {polity: us, basis: 'kjc III.F'}
   criswell-john: {polity: us, basis: 'l68 III.B'}
@@ -2159,6 +2262,7 @@ names:
   czyzak-john-j: {polity: us, basis: 'frus frus1951v05: Office of the Assistant Legal Adviser for Economic Affairs, '}
   d-j-pandjaitan: {polity: '?', basis: 'no role found'}
   d-kearns-preston: {polity: '?', basis: 'no role found'}
+  d-p-velikanov: {polity: ussr, basis: people.yaml}
   daane-j-dewey: {polity: us, basis: roster}
   dabney-john-a: {polity: us, basis: 'frus frus1955-57v12: USA, Director, Military Assistance Division, Headquarters of'}
   daddah-moktar-ould: {polity: mr, basis: 'frus frus1961-63v25: President of Mauritania'}
@@ -2176,6 +2280,7 @@ names:
   dallier: {polity: fr, basis: people.yaml}
   dalton-john-m: {polity: us, basis: 'kjc III.F'}
   dan-tong: {polity: prc, basis: people.yaml}
+  dang-duc-khoi: {polity: rvn, basis: 'frus frus1964-68v06: Special Assistant to the Vice President, Republic of Vietnam'}
   dange: {polity: '?', basis: 'no role found'}
   dani-omar: {polity: id, basis: 'frus frus1964-68v26: Indonesian Air Force, Chief of Staff of the Indonesian Air F'}
   daniel-fernandez-crespo: {polity: uy, basis: people.yaml}
@@ -2193,6 +2298,7 @@ names:
   daud-mohammed: {polity: af, basis: 'frus frus1955-57v08: Prime Minister of Afghanistan'}
   daud-sardar-mohammad-khan: {polity: af, basis: 'frus frus1952-54v11p1: Afghan Minister of National Defense until September 20, 1953'}
   daume: {polity: de, basis: people.yaml}
+  dauvergne: {polity: fr, basis: people.yaml}
   david-blickenstaff: {polity: '?', basis: 'no role found'}
   david-dacko: {polity: '?', basis: 'no role found'}
   david-dubinsky: {polity: us, basis: people.yaml}
@@ -2216,6 +2322,7 @@ names:
   davis-rennie: {polity: us, basis: 'kjc III.K'}
   davis-richard-h: {polity: us, basis: roster}
   davis-w-true-jr: {polity: us, basis: roster}
+  davtyan: {polity: ussr, basis: people.yaml}
   dawson-william-l: {polity: us, basis: 'kjc III.D'}
   day-j-edward: {polity: us, basis: 'kja III.G'}
   day-william-s: {polity: us, basis: 'kjc III.K'}
@@ -2231,6 +2338,7 @@ names:
   de-la-mare-arthur-j: {polity: uk, basis: 'frus frus1958-60v16: Counselor of the British Embassy in Washington'}
   de-lavalle-juan-bautista: {polity: pe, basis: 'frus frus1964-68v31: Peruvian Representative to the Council of the Organization o'}
   de-lorenzo-giovanni: {polity: it, basis: 'frus frus1964-68v12: Italian Army Chief of Staff until April 1967'}
+  de-los-santos: {polity: do, basis: people.yaml}
   de-martino-francesco: {polity: it, basis: 'frus frus1969-76v41: Italian Deputy Prime Minister; Secretary, Italian Socialist '}
   de-moya-alonso-manuel: {polity: do, basis: 'frus frus1952-54v04: Ambassador of the Dominican Republic in the United States fr'}
   de-quay-jan-edward: {polity: nl, basis: 'frus frus1958-60v17: Prime Minister and Minister of General Affairs of the Nether'}
@@ -2249,6 +2357,7 @@ names:
   dearborn-henry-v: {polity: us, basis: roster}
   debakey-michael-e: {polity: us, basis: 'kjc III.K'}
   debre-michel: {polity: fr, hand: true, basis: 'kja III.J: Prime Minister of France, 1959–62; Minister of Economy and Finance, 1966–68; For'}
+  dechezelles: {polity: fr, basis: people.yaml}
   decker-george-h: {polity: us, basis: roster}
   dee-henry: {polity: us, basis: 'kjc III.K'}
   dee-william-j: {polity: us, basis: 'kjc III.K'}
@@ -2277,6 +2386,7 @@ names:
   denney-george-c-jr: {polity: us, basis: roster}
   dennison-robert-l: {polity: us, basis: roster}
   dent-harry-s: {polity: us, basis: roster}
+  dent-john-h: {polity: us, basis: congress}
   denton-winfield-k: {polity: us, basis: congress}
   deputy-director-stevenson: {polity: '?', basis: 'no role found'}
   depuy-william-e: {polity: us, basis: roster}
@@ -2305,6 +2415,7 @@ names:
   diaz-ordaz-gustavo: {polity: mx, basis: 'frus frus1964-68v04: President of Mexico'}
   dickinson-william-l: {polity: us, basis: 'opp III.D'}
   dickopf: {polity: de, basis: people.yaml}
+  didier-daurat: {polity: fr, basis: people.yaml}
   dieckmann: {polity: '?', basis: 'no role found'}
   diefenbaker-john-g: {polity: ca, basis: 'kja III.J: Prime Minister of Canada, 1957–63'}
   dietrich-freiherr-von-mirbach: {polity: '?', basis: 'no role found'}
@@ -2370,6 +2481,7 @@ names:
   doster-robert-m: {polity: us, basis: 'kjc III.K'}
   doty-jules-v: {polity: us, basis: 'kjc III.K'}
   dou-minghai: {polity: prc, basis: people.yaml}
+  douam: {polity: la, basis: people.yaml}
   douglas-home-alec: {polity: uk, basis: 'kja III.J: Earl of Home; British Foreign Secretary, 1960–63; Prime Minister, 1963'}
   douglas-james-h-jr: {polity: us, basis: roster}
   douglas-jay: {polity: uk, basis: people.yaml}
@@ -2390,6 +2502,7 @@ names:
   dr-jaeger: {polity: de, basis: people.yaml}
   dr-mommer: {polity: de, basis: people.yaml}
   dr-northrup: {polity: '?', basis: 'no role found'}
+  dr-pereira: {polity: '?', basis: 'no role found'}
   dragutin-kosovach: {polity: '?', basis: 'no role found'}
   drain-richard-d: {polity: us, basis: 'frus frus1955-57v09: Special Assistant to the Secretary of State, March 11, 1957–'}
   drayer-clarence: {polity: us, basis: 'kjc III.F'}
@@ -2398,6 +2511,7 @@ names:
   drew-gerald-a: {polity: us, basis: roster}
   drew-robert: {polity: us, basis: 'kjc III.K'}
   droller: {polity: us, basis: register}
+  drouillat: {polity: fr, basis: people.yaml}
   drummond-roscoe: {polity: us, basis: 'kjc III.J'}
   drumright-everett-f: {polity: us, basis: roster}
   dryden-hugh-l: {polity: us, basis: 'kja III.G'}
@@ -2448,10 +2562,12 @@ names:
   dzemal-bijedich: {polity: '?', basis: 'no role found'}
   e-a-stanulis: {polity: us, basis: register}
   e-f-hill: {polity: '?', basis: 'no role found'}
+  e-f-rivinus: {polity: us, basis: people.yaml}
   e-h-kalundalalie: {polity: '?', basis: 'no role found'}
   e-i-chazov: {polity: ussr, basis: people.yaml}
   e-j-spielman: {polity: us, basis: people.yaml}
   e-m-haller: {polity: '?', basis: 'no role found'}
+  e-p-shtykova: {polity: ussr, basis: people.yaml}
   e-t-du-p-viljoen: {polity: '?', basis: 'no role found'}
   eagleton-thomas-f: {polity: us, basis: 'cong III.B'}
   earl-k-long: {polity: us, basis: people.yaml}
@@ -2470,11 +2586,15 @@ names:
   eddleman-clyde-d: {polity: us, basis: roster}
   eden-anthony: {polity: uk, basis: 'frus frus1950-55Intel: Foreign Secretary of the United Kingdom from 1951 to 1955; P'}
   edgar-snow: {polity: '?', basis: 'no role found'}
+  edgard-de-larminat: {polity: fr, basis: people.yaml}
+  edgard-pisani: {polity: fr, basis: people.yaml}
   edmond-michelet: {polity: fr, basis: people.yaml}
   edmondson-edmond-a: {polity: us, basis: congress}
   edmondson-james-h: {polity: us, basis: 'kjc III.F'}
   edouard-babackas: {polity: '?', basis: 'no role found'}
   eduardo-zuniga: {polity: '?', basis: 'no role found'}
+  edward-drozniak: {polity: pl, basis: people.yaml}
+  edward-f-tennant: {polity: us, basis: people.yaml}
   edward-iwaskiewicz: {polity: pl, basis: people.yaml}
   edward-m-bernstein: {polity: us, basis: people.yaml}
   edward-m-purcell: {polity: us, basis: people.yaml}
@@ -2509,6 +2629,7 @@ names:
   elisabeth-de-miribel: {polity: fr, basis: people.yaml}
   elivera-doud: {polity: '?', basis: 'no role found'}
   elizabeth-ii: {polity: uk, hand: true, basis: 'kja III.J: Queen of the United Kingdom from 1952'}
+  ellen-rometsch: {polity: de, basis: people.yaml}
   ellender-allen-j: {polity: us, basis: congress}
   ellington-buford: {polity: us, basis: 'kjc III.F'}
   ellinor-von-puttkamer: {polity: '?', basis: 'no role found'}
@@ -2519,6 +2640,7 @@ names:
   ellis-frank-b: {polity: us, basis: 'kjc III.G'}
   ellsberg-daniel: {polity: us, basis: 'vn III.A'}
   ellsworth-robert: {polity: us, basis: roster}
+  elly-peterson: {polity: us, basis: people.yaml}
   elsey-george-m: {polity: us, basis: roster}
   elson-roy-l: {polity: us, basis: 'kjc III.K'}
   elwyn-jones: {polity: uk, basis: people.yaml}
@@ -2530,6 +2652,7 @@ names:
   emile-marterer: {polity: fr, basis: people.yaml}
   emilio-lussu: {polity: it, basis: people.yaml}
   emilio-menendez: {polity: '?', basis: 'no role found'}
+  emmanuel-dastier-de-la-vigerie: {polity: fr, basis: people.yaml}
   emmanuel-kini: {polity: zr, basis: people.yaml}
   emminger-otmar: {polity: de, basis: 'frus frus1969-76v03: Director, Bundesbank'}
   emmons-glenn-l: {polity: us, basis: roster}
@@ -2539,6 +2662,8 @@ names:
   engen-hans: {polity: 'no', basis: 'frus frus1952-54v03: Permanent Representative of Norway to the United Nations'}
   engle-clair: {polity: us, basis: 'kjc III.B'}
   enrique-fuller: {polity: pe, basis: people.yaml}
+  enrique-perez-y-perez: {polity: do, basis: people.yaml}
+  enrique-rodriguez-fabregat: {polity: uy, basis: people.yaml}
   enthoven-alain-c: {polity: us, basis: 'kja III.F'}
   enver-hoxha: {polity: '?', basis: 'no role found'}
   eqbal-manuchehr: {polity: ir, basis: 'kja III.J: Prime Minister of Iran, 1957–60'}
@@ -2568,14 +2693,18 @@ names:
   escamilla-alberto: {polity: sv, basis: 'frus frus1958-60v05mSupp: Director General of the Salvadoran National Police until Dec'}
   esenbel-melih: {polity: tr, basis: 'frus frus1951v03p1: Turkish Counselor of Embassy in the United States'}
   eshkol-levi: {polity: il, basis: 'kja III.J: Prime Minister of Israel, 1963–69'}
+  eskildsen-clarence: {polity: us, basis: 'frus frus1964-68v25: Deputy Administrator, Foreign Agricultural Service, Departme'}
   esquivel: {polity: '?', basis: 'no role found'}
   esterline-j-d: {polity: us, basis: roster}
+  etemadi: {polity: '?', basis: 'no role found'}
   etienne-burin-des-roziers: {polity: fr, basis: people.yaml}
   etienne-gilson: {polity: fr, basis: people.yaml}
   etienne-repesse: {polity: fr, basis: people.yaml}
   etzel-franz: {polity: de, basis: 'frus: eec frus1952-54v06p1, de frus1958-60v07p1', doubtful: 'the volumes'' descriptions differ: dated ranges wanted'}
   eugene-burns: {polity: '?', basis: 'no role found'}
+  eugene-mannoni: {polity: fr, basis: people.yaml}
   eugene-schaus: {polity: '?', basis: 'no role found'}
+  eugene-tisserant: {polity: va, basis: people.yaml}
   eugenia-alvarez-martinez: {polity: '?', basis: 'no role found'}
   evans-allan: {polity: us, basis: roster}
   evans-courtney-a: {polity: us, basis: roster}
@@ -2591,7 +2720,11 @@ names:
   evins-joseph-l: {polity: us, basis: congress}
   evron-ephraim: {polity: il, basis: 'frus frus1964-68v19: Minister of the Israeli Embassy in the United States'}
   ewald-bucher: {polity: de, basis: people.yaml}
+  f-a-tabeyev: {polity: ussr, basis: people.yaml}
+  f-i-dubkovetsky: {polity: ussr, basis: people.yaml}
   f-m-clegg: {polity: '?', basis: 'no role found'}
+  f-pisani-ferry: {polity: fr, basis: people.yaml}
+  f-s-generalov: {polity: ussr, basis: people.yaml}
   f-t-liu: {polity: '?', basis: 'no role found'}
   fabiola-de-mora-y-aragon: {polity: be, basis: people.yaml}
   fachrul-baragbah: {polity: id, basis: people.yaml}
@@ -2617,6 +2750,7 @@ names:
   fannin-paul-j: {polity: us, basis: 'opp III.H'}
   farbstein-leonard: {polity: us, basis: congress}
   farland-joseph-s: {polity: us, basis: roster}
+  farley-hugh-d: {polity: us, basis: roster}
   farley-philip-j: {polity: us, basis: roster}
   farmer-edward-g: {polity: us, basis: 'kjc III.K'}
   farmer-james: {polity: us, basis: 'kjc III.H'}
@@ -2629,6 +2763,7 @@ names:
   faubus-orval-e: {polity: us, basis: 'kjc III.F'}
   faure-edgar-jean: {polity: fr, basis: 'frus frus1952-54v05p1: Prime Minister of France and Minister of Finance, January 22'}
   fausto-soto: {polity: '?', basis: 'no role found'}
+  fauvet-jacques: {polity: fr, basis: people.yaml}
   favulli-michael: {polity: us, basis: 'kjc III.K'}
   fawzi-mahmoud: {polity: uar, basis: 'frus frus1955-57v09: Egyptian Foreign Minister; Chairman of the Egyptian Delegati'}
   fawzi-mohammed: {polity: uar, basis: 'frus frus1964-68v19: Chief of Staff, United Arab Republic armed forces until June'}
@@ -2659,6 +2794,7 @@ names:
   fernand-kazadi: {polity: '?', basis: 'no role found'}
   fernando-ferrari: {polity: '?', basis: 'no role found'}
   feroze-gandhi: {polity: in, basis: people.yaml}
+  ferrari-aggradi: {polity: '?', basis: 'no role found'}
   ferras-gabriel: {polity: imf, basis: 'frus frus1958-60v10p2: Director, European Department, International Monetary Fund'}
   ferreyra: {polity: '?', basis: 'no role found'}
   ferrie-david-w: {polity: us, basis: 'kjc III.K'}
@@ -2696,9 +2832,11 @@ names:
   flemming-arthur-s: {polity: us, basis: 'opp III.E'}
   flesch-j-m: {polity: us, basis: 'frus frus1961-63v01: Assistant to the Director, Far Eastern Region, International'}
   floberg-john-f: {polity: us, basis: roster}
+  flohic: {polity: fr, basis: people.yaml}
   flood-daniel-j: {polity: us, basis: congress}
   flowers-richmond-m: {polity: us, basis: 'kjc III.K'}
   flowers-walter: {polity: us, basis: 'wg III.G'}
+  flues-a-gilmore: {polity: us, basis: roster}
   flynn: {polity: '?', basis: 'no role found'}
   flynt-john-j-jr: {polity: us, basis: congress}
   fock-jeno: {polity: hu, basis: 'frus frus1964-68v17: Hungarian Deputy Prime Minister'}
@@ -2713,6 +2851,7 @@ names:
   folsom-marion-b: {polity: us, basis: roster}
   fong-hiram-l: {polity: us, basis: congress}
   font-marcelo-fernandez: {polity: cu, basis: 'frus frus1958-60v06: Acting Cuban Foreign Minister'}
+  fontana-paul: {polity: us, basis: 'frus frus1961-63v24: USA, Deputy Director for Operations, The Joint Staff, Joint '}
   foot-hugh: {polity: uk, basis: 'frus frus1958-60v10p1: British Governor-General and Commander in Chief of Cyprus un'}
   foote-ralph-a: {polity: us, basis: 'kjc III.F'}
   forand-aime-j: {polity: us, basis: 'kjc III.K'}
@@ -2732,6 +2871,7 @@ names:
   fortin-magana-rene: {polity: sv, basis: 'frus frus1958-60v05mSupp: member of the Salvadoran Junta from October 26, 1960'}
   foster-rockwood-h: {polity: us, basis: 'frus frus1955-57v22: Office of Philippine and Southeast Asian Affairs, Bureau of '}
   foster-william-c: {polity: us, basis: 'kja III.E'}
+  foster-william-z: {polity: us, basis: people.yaml}
   fouaket-chanthapanya: {polity: la, basis: people.yaml}
   fouchet-christian: {polity: fr, basis: 'kja III.J: French diplomat; chairman of the Six''s committee on political union, 1'}
   foulkes-charles: {polity: ca, basis: 'frus frus1952-54v05p1: Canadian Army; Chairman of the Canadian Joint Chiefs of Staf'}
@@ -2742,11 +2882,15 @@ names:
   franco-y-bahamonde-francisco: {polity: es, basis: 'frus frus1951v03p1: Spanish Chief of State and Prime Minister'}
   francois-altmeyer: {polity: fr, basis: people.yaml}
   francois-bloch-laine: {polity: fr, basis: people.yaml}
+  francois-darlan: {polity: fr, basis: people.yaml}
   francois-de-gaulle: {polity: fr, basis: people.yaml}
   francois-didier-gregh: {polity: '?', basis: 'no role found'}
+  francois-mauriac: {polity: fr, basis: people.yaml}
+  frank-bender: {polity: us, basis: people.yaml}
   frank-coe: {polity: '?', basis: 'no role found'}
   frank-cousins: {polity: uk, basis: people.yaml}
   frank-egan: {polity: us, basis: register}
+  frank-k-roberts: {polity: uk, basis: people.yaml}
   frank-press: {polity: us, basis: people.yaml}
   frank-r-albert: {polity: us, basis: people.yaml}
   frank-trinkl: {polity: us, basis: people.yaml}
@@ -2795,6 +2939,7 @@ names:
   fritz-berg: {polity: de, basis: people.yaml}
   fritz-sanger: {polity: de, basis: people.yaml}
   fritz-von-haniel-niethammer: {polity: de, basis: people.yaml}
+  froment-meurice-henri: {polity: fr, basis: 'frus frus1958-60v08: East European Department, French Foreign Ministry'}
   fromer-julian-p: {polity: us, basis: 'frus frus1958-60v16: First Secretary of the Embassy in Laos after March 22, 1959'}
   frondizi-arturo: {polity: ar, basis: 'kja III.J: President of Argentina, 1958–62'}
   frost-laurence-h: {polity: us, basis: roster}
@@ -2810,6 +2955,7 @@ names:
   fujiyama-aiichiro: {polity: jp, basis: 'frus frus1955-57v23p1: Japanese Foreign Minister from July 1957'}
   fukatani-susumu: {polity: '?', basis: 'no role found'}
   fukuda-takeo: {polity: jp, basis: 'frus frus1958-60v18: Japanese Minister of Agriculture and Forestry in the Kishi C'}
+  fukunaga-kenji: {polity: jp, basis: people.yaml}
   fulbright-j-william: {polity: us, basis: 'kjc III.B'}
   fulton-james-g: {polity: us, basis: congress}
   fulton-richard-h: {polity: us, basis: congress}
@@ -2823,7 +2969,10 @@ names:
   furuya-sadao: {polity: jp, basis: people.yaml}
   fuwa-tetsuzo: {polity: jp, basis: people.yaml}
   g-de-klerk: {polity: '?', basis: 'no role found'}
+  g-m-orlov: {polity: ussr, basis: people.yaml}
+  g-s-davtyan: {polity: ussr, basis: people.yaml}
   g-s-peiris: {polity: '?', basis: 'no role found'}
+  g-v-aleksenko: {polity: ussr, basis: people.yaml}
   gabay: {polity: '?', basis: 'no role found'}
   gabriel-lisette: {polity: '?', basis: 'no role found'}
   gabriel-yumbu: {polity: '?', basis: 'no role found'}
@@ -2874,8 +3023,11 @@ names:
   gary-julian-v: {polity: us, basis: congress}
   gary-raymond: {polity: us, basis: 'kjc III.F'}
   gassouin-olivier: {polity: fr, basis: 'frus frus1955-57v21: French Ambassador in Laos from January 1957'}
+  gaston-bonheur: {polity: fr, basis: people.yaml}
+  gaston-de-bonneval: {polity: fr, basis: people.yaml}
   gaston-eyskens: {polity: be, basis: people.yaml}
   gaston-lavaud: {polity: fr, basis: people.yaml}
+  gaston-monnerville: {polity: fr, basis: people.yaml}
   gaston-tessier: {polity: fr, basis: people.yaml}
   gates-thomas-s-jr: {polity: us, basis: 'opp III.E'}
   gathings-ezekiel-c: {polity: us, basis: congress}
@@ -2888,6 +3040,7 @@ names:
   gazis: {polity: gr, basis: people.yaml}
   gazit-mordechai: {polity: il, basis: 'frus frus1961-63v17: Minister of the Israeli Embassy in the United States'}
   gbedemah: {polity: '?', basis: 'no role found'}
+  gbenye-christophe: {polity: zr, basis: people.yaml}
   ge-buhai: {polity: prc, basis: people.yaml}
   ge-man: {polity: prc, basis: people.yaml}
   ge-qi: {polity: prc, basis: people.yaml}
@@ -2902,12 +3055,14 @@ names:
   general-calle: {polity: ec, basis: people.yaml}
   general-cassels: {polity: uk, basis: people.yaml}
   general-choi: {polity: rok, basis: people.yaml}
+  general-conquet: {polity: fr, basis: people.yaml}
   general-cordova: {polity: sv, basis: people.yaml}
   general-lopez-ayala: {polity: sv, basis: people.yaml}
   general-molina: {polity: sv, basis: people.yaml}
   general-parada: {polity: sv, basis: people.yaml}
   general-quintanilla: {polity: sv, basis: people.yaml}
   general-rowland: {polity: us, basis: people.yaml}
+  general-sanchez: {polity: '?', basis: 'no role found'}
   general-thiemer: {polity: us, basis: people.yaml}
   geng-shufang: {polity: prc, basis: people.yaml}
   genovese-eugene-d: {polity: us, basis: 'kjc III.K'}
@@ -2915,24 +3070,36 @@ names:
   georg-krause-wichmann: {polity: de, basis: people.yaml}
   georg-schroder: {polity: de, basis: people.yaml}
   george-contos: {polity: '?', basis: 'no role found'}
+  george-gant: {polity: '?', basis: 'no role found'}
   george-h-becker-jr: {polity: '?', basis: 'no role found'}
   george-h-reingruber: {polity: us, basis: register}
   george-hatem: {polity: '?', basis: 'no role found'}
   george-lincoln-rockwell: {polity: '?', basis: 'no role found'}
+  george-mct-kahin: {polity: '?', basis: 'no role found'}
+  george-pappas: {polity: '?', basis: 'no role found'}
   george-r-phelan: {polity: us, basis: people.yaml}
   george-shimanouchi: {polity: jp, basis: people.yaml}
   george-vi: {polity: uk, basis: people.yaml}
   george-weber: {polity: us, basis: people.yaml}
+  georges-auric: {polity: fr, basis: people.yaml}
+  georges-bonnet: {polity: fr, basis: people.yaml}
+  georges-buis: {polity: fr, basis: people.yaml}
   georges-catroux: {polity: fr, basis: people.yaml}
+  georges-cattaui: {polity: fr, basis: people.yaml}
+  georges-dementhon: {polity: fr, basis: people.yaml}
   georges-denis: {polity: '?', basis: 'no role found'}
   georges-depi: {polity: zr, basis: people.yaml}
   georges-duhamel: {polity: fr, basis: people.yaml}
+  georges-dumontet: {polity: '?', basis: 'no role found'}
+  georges-galichon: {polity: fr, basis: people.yaml}
+  georges-gorse: {polity: fr, basis: people.yaml}
   georges-picot-guillaume: {polity: fr, basis: 'frus frus1958-60v13: French Representative at the United Nations through spring 1'}
   georges-thierry-dargenlieu: {polity: fr, basis: people.yaml}
   georges-vanier: {polity: '?', basis: 'no role found'}
   gerald-nabarro: {polity: uk, basis: people.yaml}
   gerald-nye: {polity: '?', basis: 'no role found'}
   gerald-steiner: {polity: us, basis: people.yaml}
+  gerard-bauer: {polity: fr, basis: people.yaml}
   gerardo-fundora-nunez: {polity: cu, basis: people.yaml}
   gerberich-albert-h: {polity: us, basis: 'frus frus1958-60v05mSupp: Office of South American Affairs, Department of State, until'}
   gerhard-gruneberg: {polity: ddr, basis: people.yaml}
@@ -2958,9 +3125,13 @@ names:
   gibbons-harold-j: {polity: us, basis: 'frus frus1969-76v42: U.S. trade unionist; former International Vice President of '}
   gibbons-sam-m: {polity: us, basis: congress}
   gibson-kenneth-a: {polity: us, basis: 'kjc III.K'}
+  gilbert-grandval: {polity: fr, basis: people.yaml}
+  gilbert-h-e: {polity: us, basis: people.yaml}
   gilbert-jacob-h: {polity: us, basis: 'kjc III.D'}
   gilbert-jules: {polity: fr, basis: people.yaml}
   gilbert-pangault: {polity: cg, basis: people.yaml}
+  gilbert-perol: {polity: fr, basis: people.yaml}
+  gilles-curien: {polity: fr, basis: people.yaml}
   gillian-brown: {polity: '?', basis: 'no role found'}
   gilligan-john-j: {polity: us, basis: 'cong III.H'}
   gilligan-thomas: {polity: us, basis: 'kjc III.K'}
@@ -2993,6 +3164,7 @@ names:
   goldwater-barry-m: {polity: us, basis: 'opp III.B'}
   gollan: {polity: '?', basis: 'no role found'}
   gomberg: {polity: '?', basis: 'no role found'}
+  gomez-ceara: {polity: do, basis: people.yaml}
   gomu-ka-w-adys-aw: {polity: pl, basis: 'frus frus1969-76v13: First Secretary of the Central Committee of the Polish Unite'}
   gomulka-wladyslaw: {polity: pl, basis: 'frus frus1952-54v08: Secretary General of the Polish Workers’ Party, 1943–1948; P'}
   gong-dafei: {polity: prc, basis: people.yaml}
@@ -3018,6 +3190,7 @@ names:
   gore-albert-sr: {polity: us, basis: 'kjc III.B'}
   gore-booth-paul-henry: {polity: uk, basis: 'frus frus1952-54v05p1: Director of the British Information Service in the United St'}
   gorham-william: {polity: us, basis: roster}
+  gorrell-barnes: {polity: uk, basis: people.yaml}
   gorton-john-g: {polity: au, basis: 'frus frus1964-68v06: Australian Prime Minister'}
   goryaglyad: {polity: '?', basis: 'no role found'}
   gottesman: {polity: '?', basis: 'no role found'}
@@ -3028,6 +3201,7 @@ names:
   goulding-phil-g: {polity: us, basis: roster}
   governor-brunet: {polity: fr, basis: people.yaml}
   gowon-yakubu: {polity: ng, basis: 'kja III.J: Head of the military government of Nigeria from Aug. 1966'}
+  grachev: {polity: ussr, basis: people.yaml}
   grader-william-f: {polity: us, basis: 'kjc III.K'}
   gragson-oran-k: {polity: us, basis: 'kjc III.F'}
   graham-a-barden: {polity: us, basis: people.yaml}
@@ -3094,6 +3268,7 @@ names:
   gross-nelson-g: {polity: us, basis: roster}
   grotewohl-otto: {polity: ddr, basis: 'frus frus1951v03p1: Cochairman of the Socialist Unity Party and Minister-Preside'}
   grover-james-r-jr: {polity: us, basis: congress}
+  grubyakov-a-m: {polity: ussr, basis: 'frus frus1958-60v08: Senior Assistant to the Soviet Foreign Minister'}
   gruening-ernest: {polity: us, basis: 'kjc III.B'}
   gruenther-alfred-m: {polity: us, basis: roster}
   gu-fusheng: {polity: prc, basis: people.yaml}
@@ -3114,6 +3289,7 @@ names:
   guihard-paul: {polity: fr, private: true, basis: 'kjc III.J: Agence France-Presse reporter; killed at Oxford, Sept. 30, 1962', doubtful: 'a foreign role in an American section'}
   guillaumat-pierre: {polity: fr, hand: true, basis: 'kja III.J: French Minister of the Armies, 1959–60'}
   guillermo-del-pedregal: {polity: '?', basis: 'no role found'}
+  guillermo-salazar: {polity: cu, basis: people.yaml}
   gulhati: {polity: in, basis: people.yaml}
   gullion-edmund-a: {polity: us, basis: 'kja III.E'}
   gundersen-o-c: {polity: 'no', basis: 'frus frus1951v03p1: Norwegian Minister of Justice'}
@@ -3136,10 +3312,12 @@ names:
   gursel-cemal: {polity: tr, basis: 'kja III.J: Head of the Committee of National Unity, Turkey, 1960–61; President of'}
   gus-hall: {polity: '?', basis: 'no role found'}
   gustaf-vi-adolf: {polity: se, basis: people.yaml}
+  gustave-ditte: {polity: fr, basis: people.yaml}
   guthman-edwin-o: {polity: us, basis: roster}
   guthrie-john-c: {polity: us, basis: roster}
   gutierrez: {polity: bo, basis: people.yaml}
   guttenberg-karl-theodor-freiherr-von-und-zu: {polity: de, basis: 'frus frus1969-76v40: (CSU), member of the Bundestag; Parliamentary State Secretar'}
+  guy-pauker: {polity: '?', basis: 'no role found'}
   guy-william-l: {polity: us, basis: 'kjc III.F'}
   guyer-roberto-e: {polity: us, basis: 'frus frus1969-76v05: Under Secretary-General for Special Political Affairs, Unite'}
   guyot-lawrence: {polity: us, basis: 'kjc III.K'}
@@ -3159,6 +3337,7 @@ names:
   haar-charles-m: {polity: us, basis: roster}
   habib-philip-c: {polity: us, basis: roster}
   habtewold-aklilou: {polity: et, basis: 'frus frus1952-54v11p1: Ethiopian Minister for Foreign Affairs'}
+  hackel-manfred: {polity: ddr, basis: people.yaml}
   hadj-ben-alla: {polity: '?', basis: 'no role found'}
   haedo-eduardo-victor: {polity: uy, basis: 'frus frus1958-60v05mSupp: member of the Uruguayan National Government Council'}
   hagberg: {polity: se, basis: people.yaml}
@@ -3188,6 +3367,7 @@ names:
   hall-john-a: {polity: us, basis: 'frus frus1952-54v02p1: Chief of the Office of Special Projects, United States Atomi'}
   hall-leonard-w: {polity: us, basis: 'opp III.E'}
   hall-paul: {polity: '?', basis: 'frus: no role'}
+  hall-robert-l: {polity: uk, basis: 'frus frus1951v04p1: Director, Economic Section, British Labor Cabinet'}
   halla-philip-j: {polity: us, basis: roster}
   hallahan-william-j: {polity: us, basis: roster}
   halleck-charles-a: {polity: us, basis: 'kjc III.C'}
@@ -3211,11 +3391,13 @@ names:
   han-shuying: {polity: prc, basis: people.yaml}
   han-siguang: {polity: prc, basis: people.yaml}
   han-sin: {polity: '?', basis: 'no role found'}
+  han-sorya: {polity: dprk, basis: people.yaml}
   han-su-dong: {polity: dprk, basis: people.yaml}
   han-suyin: {polity: '?', basis: 'no role found'}
   han-youtong: {polity: prc, basis: people.yaml}
   hand-lloyd-n: {polity: us, basis: roster}
   hanes-john-w-jr: {polity: us, basis: roster}
+  hani-nasir: {polity: iq, basis: 'frus frus1964-68v21: Iraqi Ambassador to the United States April 1964-June 1967; '}
   hannah-john-a: {polity: us, basis: 'kja III.G'}
   hannah-norman-b: {polity: us, basis: 'frus frus1955-57v12: Second Secretary-Consul of the Embassy in Iran until May 15,'}
   hanns-herbert-hilgard: {polity: de, basis: people.yaml}
@@ -3240,6 +3422,7 @@ names:
   hansen-clifford-p: {polity: us, basis: 'opp III.H'}
   hansen-george-v: {polity: us, basis: congress}
   hansen-hans-c-s: {polity: dk, basis: 'frus frus1952-54v05p1: Danish Minister of Foreign Affairs, September 30, 1953–Octob'}
+  hansen-kenneth-r: {polity: us, basis: roster}
   hansen-orval-h: {polity: us, basis: congress}
   hao-ting: {polity: prc, basis: people.yaml}
   hao-zhiping: {polity: prc, basis: people.yaml}
@@ -3282,6 +3465,7 @@ names:
   harrison-albertis-s-jr: {polity: us, basis: 'kjc III.F'}
   harrison-geoffrey-w: {polity: uk, basis: 'frus frus1951v03p1: Head of the Northern Department, British Foreign Office unti'}
   harry-j-watters: {polity: us, basis: people.yaml}
+  harry-kantor: {polity: us, basis: people.yaml}
   harsha-william-h: {polity: us, basis: congress}
   hart-davalos-armando: {polity: cu, basis: 'frus frus1958-60v06: Cuban Minister of Education from January 1959'}
   hart-parker-t: {polity: us, basis: roster}
@@ -3297,6 +3481,7 @@ names:
   hasegawa-kitaro: {polity: '?', basis: 'no role found'}
   hasey-john-f: {polity: us, basis: 'frus frus1961-63v24: Agency for International Development Mission in Vientiane'}
   haskins-charles-a: {polity: us, basis: roster}
+  hasluck-paul-m-c: {polity: au, basis: 'frus frus1964-68v27: Australian Minister for External Affairs after April 24, 196'}
   hassan-ii: {polity: ma, basis: 'kja III.J: King of Morocco from 1961'}
   hassan-mohamed-hassan: {polity: sd, basis: people.yaml}
   hasse-von-etzdorf: {polity: de, basis: people.yaml}
@@ -3364,6 +3549,7 @@ names:
   helmut-bertram: {polity: '?', basis: 'no role found'}
   helmut-hauser: {polity: de, basis: people.yaml}
   helmut-ruckriegel: {polity: '?', basis: 'no role found'}
+  helou-charles: {polity: lb, basis: 'frus frus1951v05: Lebanese Minister of Foreign Affairs, after July 1951'}
   helstoski-henry: {polity: us, basis: congress}
   hemba-alton-w: {polity: us, basis: 'frus frus1951v05: Staff Assistant, Bureau of Near Eastern, South Asian, and Af'}
   hemphill-alexander: {polity: us, basis: 'kjc III.K'}
@@ -3383,6 +3569,7 @@ names:
   henrique-baptista-duffles-teixeira-lott: {polity: '?', basis: 'no role found'}
   henrique-de-souza-gomes: {polity: br, basis: people.yaml}
   henry-aaron: {polity: us, basis: 'kjc III.K'}
+  henry-alexander: {polity: '?', basis: 'no role found'}
   henry-davis: {polity: '?', basis: 'no role found'}
   henry-ford-cooper: {polity: lr, basis: people.yaml}
   henry-lautier: {polity: fr, basis: people.yaml}
@@ -3465,6 +3652,7 @@ names:
   hkun-hkio-sao: {polity: bu, basis: 'frus frus1955-57v22: Burmese Foreign Minister'}
   ho-chi-minh: {polity: drv, basis: 'vn III.H: President of the Democratic Republic of Vietnam to 1969'}
   ho-sy-than: {polity: drv, basis: people.yaml}
+  ho-thong-minh: {polity: rvn, basis: 'frus frus1955-57v01: Minister of Defense of the State of Vietnam to March 1955'}
   ho-van-nhut: {polity: rvn, basis: 'frus frus1958-60v01: South Vietnamese opposition leader and Vice-Chairman, Vietna'}
   hoang-co-thuy: {polity: rvn, basis: 'frus frus1958-60v01: South Vietnamese civilian leader in the coup attempt of Nove'}
   hoang-minh-chinh: {polity: drv, basis: 'vn III.H: Director of the Institute of Philosophy; arrested 1967'}
@@ -3515,6 +3703,7 @@ names:
   hood-james-a: {polity: us, basis: 'kjc III.K'}
   hood-samuel: {polity: uk, basis: 'frus frus1952-54v06p1: Head of the Western Organization Department of the British F'}
   hooker-john-jay: {polity: us, basis: 'kjc III.K'}
+  hooper-robin-william-john: {polity: uk, basis: 'frus frus1955-57v12: Counselor of the British Embassy in Iraq until January 1957'}
   hoopes-townsend-w: {polity: us, basis: 'kja III.E'}
   hoover-herbert-jr: {polity: us, basis: roster}
   hoover-j-edgar: {polity: us, basis: 'kja III.I'}
@@ -3544,6 +3733,7 @@ names:
   hove-john: {polity: us, basis: 'kjc III.K'}
   hoveyda-amir-abbas: {polity: ir, basis: 'kja III.J: Prime Minister of Iran, 1965–77'}
   howard-c-parker: {polity: '?', basis: 'no role found'}
+  howard-c-petersen: {polity: us, basis: people.yaml}
   howard-lisa: {polity: us, basis: 'kjc III.J'}
   howe-harold-ii: {polity: us, basis: 'kja III.G'}
   howe-quincy: {polity: us, basis: 'kjc III.K'}
@@ -3590,6 +3780,7 @@ names:
   huh-chung: {polity: rok, basis: 'kja III.J: Foreign Minister of South Korea; acting head of its government after R'}
   huitt-ralph-k: {polity: us, basis: roster}
   hull-john-e: {polity: us, basis: roster}
+  hull-richard: {polity: uk, basis: people.yaml}
   hume-david: {polity: us, basis: 'kjc III.K'}
   hummel-don: {polity: us, basis: roster}
   humphrey-george-m: {polity: us, basis: roster}
@@ -3616,7 +3807,10 @@ names:
   hyde-james-n: {polity: us, basis: 'frus frus1952-54v03: Adviser for Political and Security Affairs, United States Mi'}
   hyland-william-g: {polity: us, basis: roster}
   hysni-kapo: {polity: '?', basis: 'no role found'}
+  i-a-buyanov: {polity: ussr, basis: people.yaml}
+  i-a-serov: {polity: ussr, basis: people.yaml}
   i-czesak: {polity: pl, basis: people.yaml}
+  i-i-strokin: {polity: ussr, basis: people.yaml}
   i-t-novikov: {polity: ussr, basis: people.yaml}
   iakovos: {polity: '?', basis: 'frus: no role'}
   ian-berendsen: {polity: '?', basis: 'no role found'}
@@ -3671,15 +3865,18 @@ names:
   izaaks: {polity: '?', basis: 'no role found'}
   izzat-hassan-gandour: {polity: jo, basis: people.yaml}
   j-b-marks: {polity: '?', basis: 'no role found'}
+  j-biggs: {polity: us, basis: people.yaml}
   j-carson-mark: {polity: us, basis: people.yaml}
   j-e-pond-jr: {polity: us, basis: people.yaml}
   j-f-engers: {polity: '?', basis: 'no role found'}
   j-f-manzikala: {polity: zr, basis: people.yaml}
+  j-finley: {polity: us, basis: people.yaml}
   j-h-loudon: {polity: '?', basis: 'no role found'}
   j-kaemmerer: {polity: '?', basis: 'no role found'}
   j-m-c-james: {polity: '?', basis: 'no role found'}
   j-marinet: {polity: '?', basis: 'no role found'}
   j-meijer: {polity: nl, basis: people.yaml}
+  j-messena: {polity: '?', basis: 'no role found'}
   jack-h-mccreery: {polity: us, basis: people.yaml}
   jack-liebof: {polity: us, basis: people.yaml}
   jack-mathews: {polity: us, basis: people.yaml}
@@ -3690,50 +3887,81 @@ names:
   jacobson-tundjan: {polity: id, basis: people.yaml}
   jacobus-beukes: {polity: '?', basis: 'no role found'}
   jacqueline-granger: {polity: un, basis: people.yaml}
+  jacques-andrieux: {polity: fr, basis: people.yaml}
+  jacques-boitreau: {polity: fr, basis: people.yaml}
+  jacques-chastenet: {polity: fr, basis: people.yaml}
   jacques-coup-de-frejac: {polity: '?', basis: 'no role found'}
+  jacques-de-bourbon-busset: {polity: fr, basis: people.yaml}
   jacques-de-gaulle: {polity: fr, basis: people.yaml}
+  jacques-de-lacretelle: {polity: fr, basis: people.yaml}
   jacques-faure: {polity: fr, basis: people.yaml}
   jacques-fauvet: {polity: fr, basis: people.yaml}
   jacques-foccart: {polity: fr, basis: people.yaml}
   jacques-kuoh-moukouri: {polity: cm, basis: people.yaml}
   jacques-lassaigne: {polity: fr, basis: people.yaml}
   jacques-massu: {polity: fr, basis: people.yaml}
+  jacques-narbonne: {polity: fr, basis: people.yaml}
   jacques-tessier: {polity: fr, basis: people.yaml}
+  jacques-vendroux: {polity: fr, basis: people.yaml}
   jacquin-de-margerie-roland: {polity: fr, basis: 'frus frus1951v03p1: Assistant Director General for Political and Economic Affair'}
   jahan-ara-shahnawaz: {polity: pk, basis: people.yaml}
+  james-cooley: {polity: us, basis: people.yaml}
   james-e-ipsen: {polity: us, basis: people.yaml}
   james-h-walsh: {polity: us, basis: people.yaml}
   james-howe-bahti: {polity: us, basis: people.yaml}
+  james-morgan-reed: {polity: '?', basis: 'no role found'}
   james-s-mcdonnell: {polity: us, basis: people.yaml}
   james-w-lair: {polity: us, basis: people.yaml}
   jan-badenhorst: {polity: '?', basis: 'no role found'}
   janez-vipotnik: {polity: '?', basis: 'no role found'}
   jariretundu-kozonguizi: {polity: '?', basis: 'no role found'}
   jawara: {polity: '?', basis: 'no role found'}
+  jean-auburtin: {polity: fr, basis: people.yaml}
   jean-baptiste-biaggi: {polity: fr, basis: people.yaml}
   jean-bastien-thiry: {polity: fr, basis: people.yaml}
+  jean-chapdelaine: {polity: ca, basis: people.yaml}
   jean-charbonneaux: {polity: fr, basis: people.yaml}
+  jean-chenard: {polity: '?', basis: 'no role found'}
   jean-chevalier: {polity: '?', basis: 'no role found'}
   jean-crepin: {polity: fr, basis: people.yaml}
+  jean-danielou: {polity: fr, basis: people.yaml}
+  jean-de-broglie: {polity: fr, basis: people.yaml}
+  jean-de-pange: {polity: fr, basis: people.yaml}
+  jean-dromer: {polity: fr, basis: people.yaml}
+  jean-duche: {polity: fr, basis: people.yaml}
   jean-dutourd: {polity: fr, basis: people.yaml}
   jean-foyer: {polity: fr, basis: people.yaml}
+  jean-guehenno: {polity: fr, basis: people.yaml}
+  jean-guitton: {polity: fr, basis: people.yaml}
+  jean-jacques-de-bresson: {polity: fr, basis: people.yaml}
   jean-lacomme: {polity: '?', basis: 'no role found'}
   jean-lacouture: {polity: '?', basis: 'no role found'}
+  jean-lassner: {polity: fr, basis: people.yaml}
+  jean-lesage: {polity: ca, basis: people.yaml}
   jean-louis-barrault: {polity: fr, basis: people.yaml}
   jean-louis-tixier-vignancour: {polity: fr, basis: people.yaml}
   jean-marin: {polity: fr, basis: people.yaml}
+  jean-mauriac: {polity: fr, basis: people.yaml}
+  jean-maxime-leveque: {polity: fr, basis: people.yaml}
   jean-meyer: {polity: '?', basis: 'no role found'}
   jean-miruho: {polity: zr, basis: people.yaml}
   jean-morin: {polity: '?', basis: 'no role found'}
+  jean-moulin: {polity: fr, basis: people.yaml}
+  jean-of-luxembourg: {polity: lu, basis: people.yaml}
+  jean-paulhan: {polity: fr, basis: people.yaml}
+  jean-philippon: {polity: fr, basis: people.yaml}
   jean-pierre-finant: {polity: zr, basis: people.yaml}
   jean-remy-ayoune: {polity: '?', basis: 'no role found'}
+  jean-thorez: {polity: fr, basis: people.yaml}
   jens-m-boyesen: {polity: '?', basis: 'no role found'}
+  jesse-croach: {polity: us, basis: people.yaml}
   jha-chandra-shekhar: {polity: in, basis: 'frus frus1961-63v25: Permanent Representative of India at the United Nations, 196'}
   ji-fang: {polity: prc, basis: people.yaml}
   jia-ruoyu: {polity: prc, basis: people.yaml}
   jia-zhen: {polity: prc, basis: people.yaml}
   jian-mingji: {polity: prc, basis: people.yaml}
   jim-g-lucas: {polity: us, basis: people.yaml}
+  jim-woods: {polity: us, basis: people.yaml}
   jin-jianping: {polity: prc, basis: people.yaml}
   jin-zhonghua: {polity: prc, basis: people.yaml}
   jing-zhuru: {polity: prc, basis: people.yaml}
@@ -3752,6 +3980,9 @@ names:
   john-hooker: {polity: '?', basis: 'no role found'}
   john-houbolt: {polity: us, basis: people.yaml}
   john-j-fitzpatrick: {polity: '?', basis: 'no role found'}
+  john-j-ingersoll: {polity: '?', basis: 'no role found'}
+  john-j-parker: {polity: us, basis: people.yaml}
+  john-mason: {polity: '?', basis: 'no role found'}
   john-p-gaillard: {polity: un, basis: people.yaml}
   john-t-rettaliata: {polity: us, basis: people.yaml}
   johnson-briard-p: {polity: us, basis: 'frus frus1961-63v23: Chief, Joint U.S. Military Assistance Advisory Group, Thaila'}
@@ -3767,12 +3998,15 @@ names:
   joseph-f-shea: {polity: us, basis: people.yaml}
   joseph-j-morciasce: {polity: us, basis: people.yaml}
   joseph-kasongo: {polity: zr, basis: people.yaml}
+  joseph-kessel: {polity: fr, basis: people.yaml}
+  joseph-marie-martin: {polity: fr, basis: people.yaml}
   joseph-paul-boncour: {polity: fr, basis: people.yaml}
   joseph-wolf: {polity: '?', basis: 'no role found'}
   joze-ingolich: {polity: '?', basis: 'no role found'}
   jozef-haller: {polity: pl, basis: people.yaml}
   juan-arreglado: {polity: '?', basis: 'no role found'}
   juan-carlos-raffo-fravega: {polity: uy, basis: people.yaml}
+  judge-layton: {polity: us, basis: people.yaml}
   juin-alphonse-p: {polity: fr, basis: 'frus frus1951v04p2: French Resident General in Morocco, until January 1951; ther'}
   jules-romains: {polity: fr, basis: people.yaml}
   jules-roy: {polity: fr, basis: people.yaml}
@@ -3780,10 +4014,15 @@ names:
   julien-cain: {polity: fr, basis: people.yaml}
   julius-a-wyngaerat: {polity: us, basis: people.yaml}
   juzan: {polity: prc, basis: people.yaml}
+  k-ayabe: {polity: jp, basis: people.yaml}
+  k-i-skryabin: {polity: ussr, basis: people.yaml}
   k-n-kathpalia: {polity: '?', basis: 'no role found'}
   kabuya: {polity: dz, basis: people.yaml}
+  kallai-gyula: {polity: hu, basis: people.yaml}
   kamitatu-cleophas: {polity: zr, basis: 'frus frus1964-68v23: Head of the Léopoldville provincial government; Congolese Mi'}
   kamue-david-kavaa: {polity: '?', basis: 'no role found'}
+  kamuzu-banda: {polity: mw, basis: people.yaml}
+  kandykhan: {polity: ussr, basis: people.yaml}
   kang-ryang-uk: {polity: dprk, basis: people.yaml}
   karel-kurka: {polity: cs, basis: people.yaml}
   karl-heinz-blaas: {polity: de, basis: people.yaml}
@@ -3792,7 +4031,9 @@ names:
   karl-marx: {polity: de, basis: people.yaml}
   karl-wittrock: {polity: de, basis: people.yaml}
   kashikuka: {polity: '?', basis: 'no role found'}
+  katharine-bracken: {polity: us, basis: people.yaml}
   kawakami-jotaro: {polity: jp, basis: people.yaml}
+  kawilarang-alex: {polity: id, basis: people.yaml}
   ke-bonian: {polity: prc, basis: people.yaml}
   ke-sheng: {polity: prc, basis: people.yaml}
   ke-zhengping: {polity: prc, basis: people.yaml}
@@ -3809,30 +4050,41 @@ names:
   khampiou-luanglat: {polity: la, basis: people.yaml}
   khamsing-gonvorarth: {polity: la, basis: people.yaml}
   khong-lom: {polity: la, basis: people.yaml}
+  khosrovani-khasro: {polity: ir, basis: 'frus frus1964-68v22: Iranian Ambassador to the United States from 1967'}
   khouri-victor-a: {polity: lb, basis: 'frus frus1955-57v13: Lebanese Ambassador to the United States from November 8, 19'}
+  khvan: {polity: ussr, basis: people.yaml}
   kiang-yi-seng: {polity: roc, basis: 'frus frus1964-68v30: Minister of the Republic of China to the United States until'}
   kim-byung-noh: {polity: '?', basis: 'no role found'}
   kim-chae-chun: {polity: rok, basis: people.yaml}
   kim-dong-ha: {polity: rok, basis: people.yaml}
   kim-kyung-wook: {polity: rok, basis: people.yaml}
   kim-se-ryun: {polity: rok, basis: people.yaml}
+  kim-to-man: {polity: dprk, basis: people.yaml}
+  kim-to-yon: {polity: rok, basis: people.yaml}
   kito-souvannavong: {polity: la, basis: people.yaml}
   kleffens-eelco-n-van: {polity: nl, basis: 'frus frus1952-54v03: General Assembly, 9th Regular Session, and Vice Chairman, Ne'}
+  klutznick-philip-m: {polity: us, basis: roster}
   knecht: {polity: '?', basis: 'no role found'}
+  knight-ridgway-b: {polity: us, basis: roster}
   knut-von-kuhlmann-stumm: {polity: de, basis: people.yaml}
   koco-theodhosi: {polity: al, basis: people.yaml}
   kofi-baako: {polity: gh, basis: people.yaml}
+  kohler-erich: {polity: ddr, basis: people.yaml}
   komiya-ichitaro: {polity: jp, basis: people.yaml}
   konrad-gracher: {polity: de, basis: people.yaml}
   konthee-suphamongkhon: {polity: th, basis: people.yaml}
   koren-henry-l-t: {polity: us, basis: roster}
   korff: {polity: de, basis: people.yaml}
+  korniyets: {polity: ussr, basis: people.yaml}
+  kosternichenko: {polity: ussr, basis: people.yaml}
   koun-wick: {polity: kh, basis: people.yaml}
   kraft-waldemar-e: {polity: de, basis: 'frus frus1952-54v07p1: Minister of Commercial Affairs of the Federal Republic of Ge'}
   krauger: {polity: '?', basis: 'no role found'}
   krekeler-heinz-l: {polity: de, basis: 'frus frus1955-57v04: West German Chargé d’Affaires in the United States until May'}
   krone-heinrich: {polity: de, basis: 'frus frus1952-54v05p1: Berlin Christian Democratic Union member of the Bundestag of'}
   krsto-crvenkovski: {polity: '?', basis: 'no role found'}
+  kruglyak: {polity: ussr, basis: people.yaml}
+  kulzhinsky: {polity: ussr, basis: people.yaml}
   kureva-hunuhe: {polity: '?', basis: 'no role found'}
   kurt-h-debus: {polity: us, basis: people.yaml}
   kurt-munzel: {polity: '?', basis: 'no role found'}
@@ -3841,12 +4093,17 @@ names:
   kurt-von-tannstein: {polity: de, basis: people.yaml}
   kyle-b-mitchell: {polity: us, basis: people.yaml}
   l-a-c-o-hunt: {polity: '?', basis: 'no role found'}
+  l-b-bailey: {polity: '?', basis: 'no role found'}
   l-c-mcmillan: {polity: us, basis: people.yaml}
   l-h-nepela: {polity: '?', basis: 'no role found'}
   l-m-ravet: {polity: un, basis: people.yaml}
+  l-n-yefremov: {polity: ussr, basis: people.yaml}
   l-nelengani: {polity: '?', basis: 'no role found'}
   l-w-vogel: {polity: us, basis: people.yaml}
+  l-ya-goldberg: {polity: ussr, basis: people.yaml}
   la-norindr: {polity: la, basis: people.yaml}
+  lachs: {polity: pl, basis: people.yaml}
+  lady-dixon: {polity: uk, basis: people.yaml}
   lady-elliot-of-harwood: {polity: uk, basis: people.yaml}
   lahr-rolf: {polity: de, basis: 'frus frus1964-68v15: Second State Secretary (Trade, Development, and Cultural Aff'}
   lai-yali: {polity: prc, basis: people.yaml}
@@ -3858,15 +4115,19 @@ names:
   lastours: {polity: fr, basis: people.yaml}
   latham-dana: {polity: us, basis: roster}
   laura-g-rubin: {polity: '?', basis: 'no role found'}
+  laurence-h-eldredge: {polity: us, basis: people.yaml}
   laurence-mallinckrodt: {polity: us, basis: people.yaml}
   lavon-pinhas: {polity: il, basis: 'frus frus1951v05: Israeli Minister of Agriculture'}
   lawrence-a-hyland: {polity: us, basis: people.yaml}
   lawrence-r-bailey-jr: {polity: us, basis: people.yaml}
   lazarus-hindengua: {polity: '?', basis: 'no role found'}
+  laziz-kettani: {polity: '?', basis: 'no role found'}
   le-songsheng: {polity: prc, basis: people.yaml}
+  ledward-richard-t: {polity: us, basis: 'frus frus1958-60v16: Political Adviser to the Governor of Hong Kong'}
   lei-runming: {polity: prc, basis: people.yaml}
   lejins-nora-m: {polity: us, basis: roster}
   leo-wagner: {polity: de, basis: people.yaml}
+  leon-noel: {polity: fr, basis: people.yaml}
   leone-giovanni: {polity: it, basis: 'frus frus1961-63v13: Prime Minister of Italy, July–December 1963'}
   leopold-boissier: {polity: '?', basis: 'no role found'}
   leslie-carpenter: {polity: us, basis: people.yaml}
@@ -3916,6 +4177,7 @@ names:
   liang-pei: {polity: prc, basis: people.yaml}
   liang-weilin: {polity: prc, basis: people.yaml}
   liem-channing: {polity: rok, basis: 'frus frus1961-63v25: Permanent Observer of the Republic of Korea at the United Na'}
+  likhobaba: {polity: ussr, basis: people.yaml}
   lilienfeld-georg-von: {polity: de, basis: 'frus frus1961-63v13: German Minister to the United States'}
   lin-bin: {polity: prc, basis: people.yaml}
   lin-haisheng: {polity: prc, basis: people.yaml}
@@ -3925,6 +4187,7 @@ names:
   lin-shaonan: {polity: prc, basis: people.yaml}
   lincoln-oeste: {polity: br, basis: people.yaml}
   lindquist-robert-s: {polity: us, basis: roster}
+  lionel-terray: {polity: fr, basis: people.yaml}
   lisalidisi: {polity: cy, basis: people.yaml}
   liu-daifeng: {polity: prc, basis: people.yaml}
   liu-daosheng: {polity: prc, basis: people.yaml}
@@ -3947,19 +4210,26 @@ names:
   liu-xuegao: {polity: prc, basis: people.yaml}
   liu-yi: {polity: prc, basis: people.yaml}
   liu-yufeng: {polity: prc, basis: people.yaml}
+  liz: {polity: do, basis: people.yaml}
   loizillon: {polity: fr, basis: people.yaml}
+  lopez-molina: {polity: '?', basis: 'no role found'}
   lord-crathorne: {polity: uk, basis: people.yaml}
   lord-dundee: {polity: uk, basis: people.yaml}
   lord-henderson: {polity: uk, basis: people.yaml}
   lord-ogmore: {polity: uk, basis: people.yaml}
   lord-rea: {polity: uk, basis: people.yaml}
   lord-shepherd: {polity: uk, basis: people.yaml}
+  lorkh: {polity: ussr, basis: people.yaml}
   loth-sadakhom: {polity: la, basis: people.yaml}
+  louis-badila: {polity: cg, basis: people.yaml}
+  louis-de-broglie: {polity: fr, basis: people.yaml}
   louis-eketebi: {polity: zr, basis: people.yaml}
   louis-ekoko: {polity: zr, basis: people.yaml}
   louis-guillaumat: {polity: fr, basis: people.yaml}
   louis-joxe: {polity: fr, basis: people.yaml}
   louis-pasteur-vallery-radot: {polity: fr, basis: people.yaml}
+  louis-terrenoire: {polity: fr, basis: people.yaml}
+  louis-vallon: {polity: fr, basis: people.yaml}
   louveaux: {polity: '?', basis: 'no role found'}
   lu-han: {polity: prc, basis: people.yaml}
   lu-haoqing: {polity: prc, basis: people.yaml}
@@ -3969,28 +4239,49 @@ names:
   lu-quan: {polity: prc, basis: people.yaml}
   lu-yingjun: {polity: prc, basis: people.yaml}
   luang-chart-ratanakosol: {polity: th, basis: people.yaml}
+  lubuma: {polity: '?', basis: 'no role found'}
   lucian-k-truscott-iii: {polity: '?', basis: 'no role found'}
+  lucie-faure: {polity: fr, basis: people.yaml}
   ludwig-rosenberg: {polity: de, basis: people.yaml}
+  ludwig-steiner: {polity: '?', basis: 'no role found'}
   luis-conte-aguero: {polity: '?', basis: 'no role found'}
   luis-enrique-delano: {polity: cl, basis: people.yaml}
+  luis-mercado: {polity: '?', basis: 'no role found'}
   luitpold-werz: {polity: '?', basis: 'no role found'}
+  lumumba: {polity: '?', basis: 'no role found'}
   luo-boxin: {polity: prc, basis: people.yaml}
   luo-jun: {polity: prc, basis: people.yaml}
   luo-yunlai: {polity: prc, basis: people.yaml}
+  lwandowski: {polity: pl, basis: people.yaml}
   lynch: {polity: us, basis: people.yaml}
+  lyuba-li: {polity: ussr, basis: people.yaml}
+  m-a-posmitny: {polity: ussr, basis: people.yaml}
   m-a-rehman: {polity: '?', basis: 'no role found'}
   m-e-steller: {polity: '?', basis: 'no role found'}
   m-rabb: {polity: '?', basis: 'no role found'}
+  m-s-prokofiev: {polity: ussr, basis: people.yaml}
   ma-dongshan: {polity: dprk, basis: people.yaml}
   ma-yuehan: {polity: prc, basis: people.yaml}
+  macapagal-diosdado: {polity: ph, basis: 'frus frus1958-60v15: Vice President of the Philippines'}
+  macdonald-donald-s: {polity: us, basis: roster}
+  macdonald-john-w-jr: {polity: us, basis: 'frus frus1964-68v23: Office of Research and Analysis for Africa, Bureau of Intell'}
   macy-robert-m: {polity: us, basis: roster}
   madeleine-de-gaulle: {polity: fr, basis: people.yaml}
+  maffitt-edward-p: {polity: us, basis: roster}
   mahamba: {polity: '?', basis: 'no role found'}
   maiga: {polity: '?', basis: 'no role found'}
+  maj-smith: {polity: us, basis: people.yaml}
+  malagodi-giovanni-f-j: {polity: it, basis: 'frus frus1951v04p1: Italian Parliamentary Deputy; Secretary General, Partito Lib'}
+  malika-massu: {polity: fr, basis: people.yaml}
+  mamontov: {polity: ussr, basis: people.yaml}
   manning-h-williams: {polity: '?', basis: 'no role found'}
   manush-myftiu: {polity: al, basis: people.yaml}
+  manzikala: {polity: '?', basis: 'no role found'}
   mao-yisheng: {polity: prc, basis: people.yaml}
+  marcel-arland: {polity: fr, basis: people.yaml}
   marcel-demaret: {polity: be, basis: people.yaml}
+  marcel-henri-jaspar: {polity: be, basis: people.yaml}
+  marcel-hott: {polity: fr, basis: people.yaml}
   marcel-lihau: {polity: zr, basis: people.yaml}
   marcel-vandenabeele: {polity: '?', basis: 'no role found'}
   marcolino-candau: {polity: '?', basis: 'no role found'}
@@ -3998,19 +4289,24 @@ names:
   mariano-de-yturralde-y-orbegoso: {polity: '?', basis: 'no role found'}
   marie-agnes-cailliau: {polity: fr, basis: people.yaml}
   marie-granet: {polity: fr, basis: people.yaml}
+  marie-noel: {polity: fr, basis: people.yaml}
+  marielle-goitschel: {polity: fr, basis: people.yaml}
   mario-garcia-kohly: {polity: cu, basis: people.yaml}
   marion-grafin-donhoff: {polity: de, basis: people.yaml}
   marjan-brecelj: {polity: '?', basis: 'no role found'}
   markus-kooper: {polity: '?', basis: 'no role found'}
   marquand: {polity: uk, basis: people.yaml}
+  marshall-charles-burton: {polity: us, basis: 'frus frus1950-55Intel: member, Policy Planning Staff, Department of State, from Jun'}
   marshall-diggs: {polity: us, basis: people.yaml}
   marten-francis-w: {polity: uk, basis: 'frus frus1951v03p1: First Secretary, British Embassy in the United States'}
+  martin-david-t: {polity: us, basis: congress}
   martin-ebon: {polity: '?', basis: 'no role found'}
   martin-elena: {polity: '?', basis: 'no role found'}
   martin-ferenc: {polity: hu, basis: people.yaml}
   martin-joseph: {polity: '?', basis: 'no role found'}
   martin-liebes: {polity: de, basis: people.yaml}
   martin-lukas: {polity: '?', basis: 'no role found'}
+  martinez-arana: {polity: do, basis: people.yaml}
   marvin-stern: {polity: '?', basis: 'no role found'}
   mason-norman-p: {polity: us, basis: roster}
   matheus-andunga: {polity: '?', basis: 'no role found'}
@@ -4024,18 +4320,28 @@ names:
   maurice-challe: {polity: fr, basis: people.yaml}
   maurice-clavel: {polity: fr, basis: people.yaml}
   maurice-cornil: {polity: '?', basis: 'no role found'}
+  maurice-druon: {polity: fr, basis: people.yaml}
+  maurice-genevoix: {polity: fr, basis: people.yaml}
+  maurice-papon: {polity: fr, basis: people.yaml}
   mauricio-grabois: {polity: br, basis: people.yaml}
+  max-f-millikan: {polity: us, basis: people.yaml}
+  max-millikan: {polity: '?', basis: 'no role found'}
   max-petitpierre: {polity: ch, basis: people.yaml}
   max-silberstein: {polity: de, basis: people.yaml}
   maxwell-lehrer: {polity: us, basis: people.yaml}
   mburumba-kerina: {polity: '?', basis: 'no role found'}
   mccracken-paul-w: {polity: us, basis: roster}
   mcdiarmid: {polity: un, basis: people.yaml}
+  mcintosh-a-d: {polity: nz, basis: 'frus frus1952-54v16: Secretary of the New Zealand Ministry of External Affairs; N'}
   mecheri: {polity: fr, basis: people.yaml}
   mei-wengang: {polity: prc, basis: people.yaml}
+  mekki-abbas: {polity: '?', basis: 'no role found'}
   memmel: {polity: de, basis: people.yaml}
+  mendez-nunez: {polity: do, basis: people.yaml}
   meng-futang: {polity: prc, basis: people.yaml}
   meng-ying: {polity: prc, basis: people.yaml}
+  menon-k-p-s: {polity: in, basis: people.yaml}
+  messali-hadj: {polity: '?', basis: 'no role found'}
   mian-zia-ud-din: {polity: '?', basis: 'no role found'}
   michael-j-king: {polity: us, basis: register}
   jack-william-m: {polity: us, basis: 'kjc III.K'}
@@ -4978,7 +5284,9 @@ names:
   michael-jovy: {polity: de, basis: people.yaml}
   michael-scott: {polity: uk, basis: people.yaml}
   michalowski-jerzy: {polity: pl, basis: 'frus frus1964-68v02: Director-General, Polish Foreign Ministry'}
+  michel-droit: {polity: fr, basis: people.yaml}
   michel-gallin-douathe: {polity: '?', basis: 'no role found'}
+  michel-habib-deloncle: {polity: fr, basis: people.yaml}
   michel-robert-h: {polity: us, basis: 'opp III.D'}
   michelmore-laurence: {polity: '?', basis: 'frus: no role'}
   michiko: {polity: '?', basis: 'no role found'}
@@ -5012,6 +5320,7 @@ names:
   milton-k-cummings: {polity: us, basis: people.yaml}
   milton-margai: {polity: sl, basis: people.yaml}
   mindszenty-joseph: {polity: hu, basis: 'frus frus1969-76v29: Roman Catholic Primate of Hungary'}
+  miner-robert-g: {polity: us, basis: roster}
   minish-joseph-g: {polity: us, basis: congress}
   minister-choi: {polity: rok, basis: people.yaml}
   ministerialdirektor-langer: {polity: de, basis: people.yaml}
@@ -5049,6 +5358,7 @@ names:
   moe-sherrington-g: {polity: un, basis: 'frus frus1961-63v17: Senior Adviser to the Special Representative of the United N'}
   moekarto-notowidigdo: {polity: id, basis: 'frus frus1955-57v22: Indonesian Ambassador to the United States'}
   mohamed-khemisti: {polity: dz, basis: people.yaml}
+  mohamed-masmoudi: {polity: tn, basis: people.yaml}
   mohamed-v: {polity: ma, basis: 'kja III.J: King of Morocco, 1957–61'}
   mohamed-yala: {polity: '?', basis: 'no role found'}
   mohammad-sarwar-omar: {polity: af, basis: people.yaml}
@@ -5073,6 +5383,7 @@ names:
   monroney-almer-s: {polity: us, basis: 'kjc III.B'}
   monsma-george-n: {polity: us, basis: 'frus frus1952-54v03: Officer in Charge of International Organization Affairs, Bur'}
   montague-robert-m: {polity: us, basis: roster}
+  montes-arache: {polity: do, basis: people.yaml}
   montfort-toledo: {polity: '?', basis: 'no role found'}
   montgomery-gillespie-v: {polity: us, basis: congress}
   montgomery-of-alamein-bernard-l: {polity: nato, basis: 'frus frus1952-54v08: Deputy Supreme Allied Commander in Europe'}
@@ -5128,6 +5439,7 @@ names:
   moses-robert-p: {polity: us, basis: 'kjc III.H'}
   moses-schonfeld: {polity: '?', basis: 'no role found'}
   mosk-stanley: {polity: us, basis: 'kjc III.K'}
+  moskowitz-sam: {polity: us, basis: 'frus frus1961-63v12: officer in charge Colombian Affairs, Office of West Coast Af'}
   moss-frank-e: {polity: us, basis: congress}
   moss-john-e: {polity: us, basis: 'kjc III.D'}
   mossadeq-mohammad: {polity: ir, basis: 'frus frus1955-57v12: former Prime Minister and Defense Minister of Iran'}
@@ -5146,14 +5458,17 @@ names:
   mr-bianchi: {polity: cl, basis: people.yaml}
   mr-brucan: {polity: ro, basis: people.yaml}
   mr-buxton: {polity: uk, basis: people.yaml}
+  mr-camsky: {polity: '?', basis: 'no role found'}
   mr-chistyakov: {polity: ussr, basis: people.yaml}
   mr-david: {polity: cs, basis: people.yaml}
   mr-de-pinies: {polity: es, basis: people.yaml}
   mr-de-seynes: {polity: un, basis: people.yaml}
+  mr-donne: {polity: '?', basis: 'no role found'}
   mr-dudley: {polity: uk, basis: people.yaml}
   mr-errock: {polity: uk, basis: people.yaml}
   mr-garcia-de-llera: {polity: es, basis: people.yaml}
   mr-godber: {polity: uk, basis: people.yaml}
+  mr-gonzalez: {polity: sv, basis: people.yaml}
   mr-hasan: {polity: pk, basis: people.yaml}
   mr-herrera-cabral: {polity: do, basis: people.yaml}
   mr-hessellund-jensen: {polity: dk, basis: people.yaml}
@@ -5176,8 +5491,11 @@ names:
   mr-palamarchuk: {polity: '?', basis: 'no role found'}
   mr-pao: {polity: roc, basis: people.yaml}
   mr-phillips: {polity: us, basis: people.yaml}
+  mr-portillo: {polity: sv, basis: people.yaml}
   mr-rankin: {polity: uk, basis: people.yaml}
   mr-rifai: {polity: jo, basis: people.yaml}
+  mr-rivera: {polity: sv, basis: people.yaml}
+  mr-ruzek: {polity: cs, basis: people.yaml}
   mr-santiso-galvez: {polity: gt, basis: people.yaml}
   mr-sargent: {polity: '?', basis: 'no role found'}
   mr-sarr: {polity: sn, basis: people.yaml}
@@ -5195,11 +5513,13 @@ names:
   mr-tsao: {polity: roc, basis: people.yaml}
   mr-urquia: {polity: sv, basis: people.yaml}
   mr-wright: {polity: '?', basis: 'no role found'}
+  mrs-allen-pope: {polity: us, basis: people.yaml}
   mrs-bonsal: {polity: '?', basis: 'no role found'}
   mrs-castle: {polity: uk, basis: people.yaml}
   mrs-charles-engelhard: {polity: '?', basis: 'no role found'}
   mrs-cheng: {polity: roc, basis: people.yaml}
   mrs-dulles: {polity: us, basis: people.yaml}
+  mrs-kadainkova: {polity: '?', basis: 'no role found'}
   mrs-needham: {polity: uk, basis: people.yaml}
   mrs-paul-nitze: {polity: '?', basis: 'no role found'}
   mrs-thompson: {polity: '?', basis: 'no role found'}
@@ -5221,6 +5541,8 @@ names:
   mulford-don: {polity: us, basis: 'kjc III.K'}
   mullard: {polity: '?', basis: 'no role found'}
   muller-hess-walter: {polity: cl, basis: 'frus frus1958-60v05mSupp: Chilean Ambassador to the United States from February 13, 19'}
+  muller-robert: {polity: uk, basis: people.yaml}
+  mulliken-otis-e: {polity: us, basis: roster}
   multer-abraham-j: {polity: us, basis: 'kjc III.D'}
   mumma-walter-m: {polity: us, basis: congress}
   mun-chae-jun: {polity: '?', basis: 'no role found'}
@@ -5260,9 +5582,12 @@ names:
   myers-samuel-l: {polity: us, basis: 'frus frus1958-60v01: USA, Deputy Chief for Training of the Military Assistant Adv'}
   myrdal-alva: {polity: se, basis: 'frus frus1961-63v07-09mSupp: Swedish Delegation head to the Eighteen-Nation Disarmament C'}
   n-g-rodionov: {polity: ussr, basis: people.yaml}
+  n-i-nuzhdin: {polity: ussr, basis: people.yaml}
   n-n-rodionov: {polity: ussr, basis: people.yaml}
   n-s-reddy: {polity: in, basis: people.yaml}
   n-sanmugathasan: {polity: '?', basis: 'no role found'}
+  n-t-kalchenko: {polity: ussr, basis: people.yaml}
+  n-v-rudnitsky: {polity: ussr, basis: people.yaml}
   nader-ralph: {polity: us, basis: 'kjc III.H'}
   naftalin-arthur: {polity: us, basis: 'kjc III.F'}
   nagano-kunisuke: {polity: '?', basis: 'no role found'}
@@ -5271,6 +5596,7 @@ names:
   nakajima-kenzo: {polity: jp, basis: people.yaml}
   nakanishi-ko: {polity: jp, basis: people.yaml}
   nan-hanchen: {polity: prc, basis: people.yaml}
+  nanda-gulzarilal: {polity: in, basis: 'frus frus1952-54v11p1: Indian Minister for Planning, Irrigation, and Power'}
   napoleon-rodriguez-ruiz: {polity: sv, basis: people.yaml}
   napolitan-joseph: {polity: us, basis: 'l68 III.I'}
   naradipo: {polity: '?', basis: 'no role found'}
@@ -5292,6 +5618,7 @@ names:
   ne-win: {polity: bu, basis: 'frus frus1964-68v27: Chairman of the Revolutionary Council of the Union of Burma'}
   neal-jack-d: {polity: us, basis: 'frus frus1952-54v04: Acting Officer in Charge of Mexican Affairs, Office of Middl'}
   nedzi-lucien-n: {polity: us, basis: 'kjc III.K'}
+  neelam-sanjiva-reddy: {polity: in, basis: people.yaml}
   neely-harold-e: {polity: us, basis: 'kjc III.K'}
   negroponte-john-d: {polity: us, basis: roster}
   nehru-b-k: {polity: in, basis: 'frus frus1958-60v15: Joint Secretary, Indian Ministry of Finance'}
@@ -5303,6 +5630,7 @@ names:
   nelson-gaylord-a: {polity: us, basis: 'kjc III.B'}
   nemes: {polity: '?', basis: 'no role found'}
   nenni-pietro: {polity: it, basis: 'frus frus1952-54v05p1: Secretary-General of the Italian Socialist Party'}
+  nesmeyanov-alexander: {polity: ussr, basis: people.yaml}
   nesti-nase: {polity: al, basis: people.yaml}
   neuberger-maurine-b: {polity: us, basis: 'kjc III.B'}
   neustadt-richard-e: {polity: us, basis: 'kja III.B'}
@@ -5315,6 +5643,7 @@ names:
   newton-huey-p: {polity: us, basis: 'kjc III.K'}
   ngapo-ngawang-jigme: {polity: '?', basis: 'no role found'}
   ngapoi-ngawang-jigme: {polity: '?', basis: 'no role found'}
+  nghiem-xuan-yem: {polity: drv, basis: people.yaml}
   nghijalua: {polity: '?', basis: 'no role found'}
   ngo-dinh-can: {polity: rvn, basis: 'vn III.G: Diệm''s brother; ruled central Vietnam from Huế'}
   ngo-dinh-diem: {polity: rvn, basis: 'kja III.J: President of South Vietnam to Nov. 1963'}
@@ -5350,6 +5679,7 @@ names:
   nguyen-van-si: {polity: rvn, basis: people.yaml}
   nguyen-van-thieu: {polity: rvn, basis: 'adm III.J: President of South Vietnam'}
   nguyen-van-troi: {polity: '?', basis: 'no role found'}
+  nguyen-xien: {polity: drv, basis: people.yaml}
   nguyen-xuan-long: {polity: '?', basis: 'no role found'}
   nguyen-xuan-oanh: {polity: rvn, basis: 'vn III.G: Acting prime minister, Aug.–Sept. 1964 and Jan.–Feb. 1965'}
   nguyen-xuan-phong: {polity: rvn, basis: 'frus frus1964-68v07: member, South Vietnamese Delegation to the Paris Peace Talks'}
@@ -5359,6 +5689,7 @@ names:
   nicholas-mccausland: {polity: us, basis: people.yaml}
   nicholas-william-h: {polity: us, basis: 'kjc III.K'}
   nichols-clarence-w: {polity: us, basis: 'frus frus1955-57v06: Deputy Director, Office of International Minerals Policy, De'}
+  nicolas-grunitzky: {polity: tg, basis: people.yaml}
   nie-rongzhen: {polity: prc, hand: true, basis: 'kja III.J: Marshal; Chinese Vice Premier; Chairman of the Science and Technology Commission'}
   nie-zhen: {polity: prc, basis: people.yaml}
   nigh-george: {polity: us, basis: 'kjc III.F'}
@@ -5379,6 +5710,7 @@ names:
   nkomo-joshua: {polity: rh, basis: 'frus frus1961-63v21: Rhodesian nationalist leader; President of the banned Zimbab'}
   nkrumah-kwame: {polity: gh, basis: 'kja III.J: Prime Minister, then President, of Ghana, 1957–66'}
   noel-parrish: {polity: us, basis: people.yaml}
+  noel-st-charles-deschamps: {polity: au, basis: people.yaml}
   nogami-susumu: {polity: jp, basis: people.yaml}
   nohara-masakatsu: {polity: jp, basis: people.yaml}
   nolting-frederick-e-jr: {polity: us, basis: 'kja III.E'}
@@ -5390,6 +5722,7 @@ names:
   norland-donald-r: {polity: us, basis: roster}
   norman-armour-jr: {polity: '?', basis: 'no role found'}
   norman-hanounian: {polity: us, basis: people.yaml}
+  norman-manley: {polity: '?', basis: 'no role found'}
   norodom-kantol: {polity: kh, basis: 'frus frus1964-68v27: Prime Minister of Cambodia until October 1966'}
   norodom-phurissara: {polity: kh, basis: people.yaml}
   norodom-sihanouk: {polity: kh, basis: 'vn III.I: Head of state of Cambodia to March 1970'}
@@ -5400,6 +5733,8 @@ names:
   norvell-aubrey-james: {polity: us, basis: 'kjc III.K'}
   nosaka: {polity: '?', basis: 'no role found'}
   nosek-jiri: {polity: cs, basis: 'frus frus1958-60v02: Deputy Foreign Minister of Czechoslovakia'}
+  nosov: {polity: ussr, basis: people.yaml}
+  nossal-frederick: {polity: ca, basis: people.yaml}
   nosser-john: {polity: us, basis: 'kjc III.K'}
   notarianni: {polity: it, basis: people.yaml}
   notte-john-a-jr: {polity: us, basis: 'kjc III.F'}
@@ -5465,6 +5800,7 @@ names:
   oliver-covey-t: {polity: us, basis: roster}
   oliver-goonetilleke: {polity: '?', basis: 'no role found'}
   olivier: {polity: '?', basis: 'no role found'}
+  olivier-guichard: {polity: fr, basis: people.yaml}
   ollenhauer-erich: {polity: de, hand: true, basis: 'kja III.J: Chairman of the West German SPD, 1952–63; died Dec. 14, 1963'}
   olmstead-freeman-b: {polity: us, basis: 'kjc III.K'}
   olsen-arnold: {polity: us, basis: congress}
@@ -5495,6 +5831,7 @@ names:
   oswald-marina: {polity: us, basis: 'kjc III.K'}
   oswald-robert: {polity: us, basis: 'kjc III.K'}
   otepka-otto-f: {polity: us, basis: roster}
+  otilio-ulate: {polity: cr, basis: people.yaml}
   ottinger-richard-l: {polity: us, basis: congress}
   otto-riese: {polity: de, basis: people.yaml}
   otto-stalmann: {polity: '?', basis: 'no role found'}
@@ -5519,8 +5856,14 @@ names:
   owen-george-h: {polity: us, basis: roster}
   owen-henry-d: {polity: us, basis: roster}
   owen-w-roberts: {polity: '?', basis: 'no role found'}
+  owsley-charles-h: {polity: us, basis: 'frus frus1955-57v11: Officer in Charge of International Security Affairs in the O'}
+  p-a-prozorov: {polity: ussr, basis: people.yaml}
   p-e-lukomsky: {polity: ussr, basis: people.yaml}
+  p-i-lisitsyn: {polity: ussr, basis: people.yaml}
+  p-i-zhirkov: {polity: ussr, basis: people.yaml}
   p-m-chernyshev: {polity: ussr, basis: people.yaml}
+  p-p-lukyanenko: {polity: ussr, basis: people.yaml}
+  p-v-dementyev: {polity: ussr, basis: people.yaml}
   paarlberg-don: {polity: us, basis: roster}
   pace-frank-jr: {polity: us, basis: roster}
   pachachi-adnan-m: {polity: iq, basis: 'frus frus1964-68v21: Iraqi Foreign Minister April 1966-July 1967'}
@@ -5561,6 +5904,7 @@ names:
   pandit-vijaya-l: {polity: in, basis: 'frus frus1952-54v03: Indian Delegations to the 7th and 8th Regular Sessions of th'}
   panofsky-wolfgang-k-h: {polity: '?', basis: 'frus: no role'}
   paolo-bertoli: {polity: '?', basis: 'no role found'}
+  paolo-marella: {polity: '?', basis: 'no role found'}
   papadopoulos-george: {polity: gr, basis: 'frus frus1964-68v16: organizer of the 1967 Greek military coup; Minister to the G'}
   papandreou-andreas: {polity: us, basis: 'frus: us frus1964-68v16, greece frus1969-76v29', doubtful: 'the volumes'' descriptions differ: dated ranges wanted'}
   papandreou-george: {polity: gr, basis: 'kja III.J: Prime Minister of Greece, 1963, 1964–65'}
@@ -5591,6 +5935,7 @@ names:
   patterson-john-s: {polity: us, basis: roster}
   patterson-richard-c-jr: {polity: us, basis: roster}
   paul-a-ortoli: {polity: fr, basis: people.yaml}
+  paul-beynet: {polity: fr, basis: people.yaml}
   paul-chabert: {polity: '?', basis: 'no role found'}
   paul-chenailler: {polity: fr, basis: people.yaml}
   paul-coste-floret: {polity: fr, basis: people.yaml}
@@ -5604,12 +5949,16 @@ names:
   paul-kennedy: {polity: us, basis: people.yaml}
   paul-lucke: {polity: de, basis: people.yaml}
   paul-m-butler: {polity: us, basis: people.yaml}
+  paul-marie-de-la-gorce: {polity: fr, basis: people.yaml}
   paul-mason: {polity: '?', basis: 'no role found'}
   paul-meouchi: {polity: '?', basis: 'no role found'}
   paul-niculescu-mizil: {polity: ro, basis: people.yaml}
+  paul-norman-s: {polity: us, basis: roster}
   paul-verner: {polity: ddr, basis: people.yaml}
   paul-vi: {polity: va, basis: 'kja III.J: Pope, 1963–78'}
+  paul-vialar: {polity: fr, basis: people.yaml}
   paul-wandel: {polity: ddr, basis: people.yaml}
+  pauline-de-pange: {polity: fr, basis: people.yaml}
   paulo-carneiro: {polity: '?', basis: 'no role found'}
   pawley-william: {polity: us, basis: 'kjc III.K'}
   paye: {polity: '?', basis: 'no role found'}
@@ -5631,6 +5980,7 @@ names:
   pedro-abelardo-delgado: {polity: '?', basis: 'no role found'}
   pegov-nikolai-mikhailovitch: {polity: ussr, basis: 'frus frus1958-60v12: Soviet Ambassador to Iran, 1956–1963'}
   pei-zhigeng: {polity: prc, basis: people.yaml}
+  pelen-pierre: {polity: fr, basis: 'frus frus1961-63v14: Counselor of the French Embassy in the United States'}
   pell-claiborne-d: {polity: us, basis: 'kjc III.B'}
   pella-giuseppe: {polity: it, basis: 'frus frus1951v03p1: Italian Minister of the Budget and Treasury until July 1951;'}
   pelly-thomas-m: {polity: us, basis: congress}
@@ -5651,6 +6001,7 @@ names:
   pepper-claude-d: {polity: us, basis: congress}
   per-fischer: {polity: de, basis: people.yaml}
   per-lind: {polity: se, basis: people.yaml}
+  peralta-azurdia-enrique: {polity: gt, basis: 'frus frus1964-68v31: President of Guatemala until July 1, 1966'}
   percy-charles-h: {polity: us, basis: 'opp III.B'}
   percy-leroy: {polity: us, basis: 'kjc III.K'}
   perera-n-m: {polity: lk, basis: 'frus frus1958-60v15: Ceylonese politician, leader of the LSSP (Lanka Sama Samaja '}
@@ -5664,7 +6015,9 @@ names:
   perkins-frances: {polity: us, basis: roster}
   perkins-james-a: {polity: us, basis: 'frus frus1964-68v09: President of Cornell University; Chairman of the President’s'}
   perla: {polity: sv, basis: people.yaml}
+  perroux-francois: {polity: fr, basis: people.yaml}
   persons-wilton-b: {polity: us, basis: 'opp III.E'}
+  pervitsky: {polity: ussr, basis: people.yaml}
   pervukhin-mikhail-georgievich: {polity: ussr, basis: 'frus frus1958-60v08: Soviet Ambassador to the German Democratic Republic from Feb'}
   pessi: {polity: '?', basis: 'no role found'}
   pete-fisher: {polity: '?', basis: 'no role found'}
@@ -5734,17 +6087,25 @@ names:
   pickrell-robert: {polity: us, basis: 'kjc III.K'}
   pieck-wilhelm: {polity: ddr, basis: 'frus frus1952-54v07p1: President of the German Democratic Republic'}
   piemonte-gabriel: {polity: us, basis: 'kjc III.F'}
+  pierre-aboulker: {polity: fr, basis: people.yaml}
   pierre-barjot: {polity: fr, basis: people.yaml}
+  pierre-billotte: {polity: fr, basis: people.yaml}
+  pierre-daninos: {polity: fr, basis: people.yaml}
+  pierre-de-boisdeffre: {polity: fr, basis: people.yaml}
   pierre-de-gaulle: {polity: fr, basis: people.yaml}
   pierre-de-leusse: {polity: '?', basis: 'no role found'}
+  pierre-emmanuel: {polity: fr, basis: people.yaml}
+  pierre-fougeyrollas: {polity: fr, basis: people.yaml}
   pierre-gallois: {polity: fr, basis: people.yaml}
   pierre-gorce: {polity: fr, basis: people.yaml}
   pierre-jean-jouve: {polity: fr, basis: people.yaml}
   pierre-lagaillarde: {polity: fr, basis: people.yaml}
   pierre-lyautey: {polity: fr, basis: people.yaml}
   pierre-marcilhacy: {polity: fr, basis: people.yaml}
+  pierre-masse: {polity: fr, basis: people.yaml}
   pierre-montet: {polity: fr, basis: people.yaml}
   pierre-olivier-lapie: {polity: fr, basis: people.yaml}
+  pierre-waline: {polity: fr, basis: people.yaml}
   pierre-werner: {polity: '?', basis: 'no role found'}
   pierson-devier: {polity: us, basis: 'l68 III.A'}
   pike-otis-g: {polity: us, basis: congress}
@@ -5764,10 +6125,12 @@ names:
   pittman-steuart-l: {polity: us, basis: roster}
   pitts-henry-l-jr: {polity: us, basis: 'frus frus1958-60v05mSupp: Office of West Coast Affairs, Department of State, until Sep'}
   plaja: {polity: '?', basis: 'no role found'}
+  plakias-john-n: {polity: us, basis: roster}
   platzer-wilfried: {polity: at, basis: 'frus frus1958-60v09: Austrian Ambassador to the United States'}
   plimpton-francis-t-p: {polity: us, basis: roster}
   plimsoll-james: {polity: au, basis: 'frus frus1952-54v15p1: Australian Representative on the United Nations Commission f'}
   pliyev-issa-a: {polity: ussr, hand: true, basis: 'kja III.J: General; commander of the Soviet forces in Cuba, 1962 ("Pavlov"); commander of t'}
+  plumptre: {polity: '?', basis: 'no role found'}
   poage-william-r: {polity: us, basis: 'kjc III.D'}
   poats-rutherford-m: {polity: us, basis: roster}
   podell-bertram-l: {polity: us, basis: congress}
@@ -5836,6 +6199,7 @@ names:
   princess-grace: {polity: '?', basis: 'no role found'}
   princess-irene: {polity: gr, basis: people.yaml}
   proctor-edward-w: {polity: us, basis: roster}
+  professor-longo: {polity: '?', basis: 'no role found'}
   prosper-gandziou: {polity: cg, basis: people.yaml}
   prouty-winston-l: {polity: us, basis: 'opp III.B'}
   proxmire-william: {polity: us, basis: 'cong III.B'}
@@ -5849,6 +6213,7 @@ names:
   purna-bahadur: {polity: np, basis: people.yaml}
   pursley-robert-e: {polity: us, basis: 'frus frus1964-68v06: Military Assistant to the Secretary of Defense'}
   pushkin-georgiyi-maksimovich: {polity: ussr, basis: 'frus frus1952-54v07p1: Soviet High Commissioner for Germany and Ambassador in the G'}
+  puzanchikov: {polity: ussr, basis: people.yaml}
   pye-lucian: {polity: '?', basis: 'frus: no role'}
   qadir-manzur: {polity: pk, basis: 'frus frus1958-60v12: Pakistani Foreign Minister'}
   qahtan-al-shaabi: {polity: '?', basis: 'no role found'}
@@ -5875,6 +6240,7 @@ names:
   quambi-shoni: {polity: '?', basis: 'no role found'}
   quang-lien: {polity: '?', basis: 'frus: no role'}
   quaroni-pietro: {polity: it, basis: 'frus frus1951v03p1: Italian Ambassador in France'}
+  queen-elisabeth-of-the-belgians: {polity: be, basis: people.yaml}
   queen-elizabeth-ii: {polity: uk, basis: people.yaml}
   queen-ingrid: {polity: dk, basis: people.yaml}
   quentin-baxter: {polity: nz, basis: people.yaml}
@@ -5903,6 +6269,7 @@ names:
   raby-albert: {polity: us, basis: 'kjc III.K'}
   racine-kane: {polity: ml, basis: people.yaml}
   raczkowski-stanislaw: {polity: '?', basis: 'frus: no role'}
+  rada-adzhubei: {polity: '?', basis: 'no role found'}
   radford-arthur-w: {polity: us, basis: roster}
   radhakrishnan-sarvepalli: {polity: in, basis: 'frus frus1952-54v11p1: Indian Ambassador to the Soviet Union until 1952; Vice Presi'}
   radigan-joseph-b: {polity: us, basis: 'kjc III.K'}
@@ -5954,16 +6321,21 @@ names:
   ratnam: {polity: '?', basis: 'no role found'}
   rau-heinrich: {polity: ddr, basis: 'frus frus1951v03p1: Deputy Prime Minister of the German Democratic Republic and '}
   rauh-joseph-l-jr: {polity: us, basis: 'kjc III.H'}
+  raul-nass: {polity: '?', basis: 'no role found'}
+  ravndal-christian-m: {polity: us, basis: roster}
   rawlings-george-c-jr: {polity: us, basis: 'kjc III.K'}
   ray-james-earl: {polity: us, basis: 'kjc III.K'}
   ray-kline: {polity: us, basis: people.yaml}
   ray-manuel-antonio: {polity: cu, basis: 'frus frus1958-60v06: Cuban Minister of Public Works, January–November 1959'}
   ray-robert-d: {polity: us, basis: 'kjc III.F'}
   rayburn-sam: {polity: us, basis: 'kjc III.C'}
+  raymond-aron: {polity: fr, basis: people.yaml}
+  raymond-escholier: {polity: fr, basis: people.yaml}
   raymond-gauthereau: {polity: fr, basis: people.yaml}
   raymond-guillien: {polity: '?', basis: 'no role found'}
   raymond-guyot: {polity: '?', basis: 'no role found'}
   raymond-millard: {polity: us, basis: people.yaml}
+  raymond-triboulet: {polity: fr, basis: people.yaml}
   raza-nawabzada-agha-mohammad: {polity: pk, basis: 'frus frus1969-76v11: Pakistani Ambassador to the United States, November 1971–Apr'}
   razak-tun-abdul: {polity: my, basis: 'kja III.J: Deputy Prime Minister of Malaysia, 1959–70'}
   read-benjamin-h: {polity: us, basis: roster}
@@ -5990,23 +6362,33 @@ names:
   reid-william-ferguson: {polity: us, basis: 'kjc III.K'}
   reifel-benjamin: {polity: us, basis: congress}
   reilly-john-r: {polity: us, basis: roster}
+  reilly-patrick: {polity: uk, basis: 'frus frus1958-60v08: British Ambassador in the Soviet Union'}
   reimann-max: {polity: ddr, hand: true, basis: 'kja III.J: Chairman of the German Communist Party (KPD), banned in the Federal Republic in ', doubtful: 'a West German Communist, in the GDR, 1954–68: his acts the SED''s, as the NLF''s the DRV''s, or the FRG''s by citizenship? A ruling wanted'}
   reinecke-edwin: {polity: us, basis: congress}
   reinhardt-g-frederick: {polity: us, basis: roster}
   reinhold-rehs: {polity: de, basis: people.yaml}
   reino-rossi: {polity: '?', basis: 'no role found'}
   reischauer-edwin-o: {polity: us, basis: 'kja III.E'}
+  remy-roure: {polity: fr, basis: people.yaml}
   ren-dacheng: {polity: prc, basis: people.yaml}
   ren-xiangwen: {polity: prc, basis: people.yaml}
   ren-yinglun: {polity: prc, basis: people.yaml}
   rene-brouillet: {polity: fr, basis: people.yaml}
+  rene-capitant: {polity: fr, basis: people.yaml}
   rene-cassin: {polity: fr, basis: people.yaml}
   rene-coty: {polity: fr, basis: people.yaml}
+  rene-de-la-croix-de-castries: {polity: fr, basis: people.yaml}
+  rene-de-saint-legier: {polity: fr, basis: people.yaml}
+  rene-huyghe: {polity: fr, basis: people.yaml}
+  rene-lucien: {polity: fr, basis: people.yaml}
   rene-maheu: {polity: '?', basis: 'no role found'}
+  rene-massigli: {polity: fr, basis: people.yaml}
   rene-moatti: {polity: fr, basis: people.yaml}
   renk-wilbur-n: {polity: us, basis: 'kjc III.K'}
   renkin: {polity: us, basis: people.yaml}
   renne-roland-r: {polity: us, basis: 'kjc III.K'}
+  renner-john-c: {polity: us, basis: 'frus frus1969-76v17: Director, Office of International Trade, Bureau of Economic '}
+  rennie-john: {polity: '?', basis: 'frus: no role'}
   renos-solomides: {polity: cy, basis: people.yaml}
   representative-delgado: {polity: '?', basis: 'no role found'}
   resnick-joseph-y: {polity: us, basis: congress}
@@ -6043,6 +6425,7 @@ names:
   richard-haley: {polity: us, basis: people.yaml}
   richard-m-herndon: {polity: us, basis: people.yaml}
   richard-m-simpson: {polity: us, basis: people.yaml}
+  richard-r-brown: {polity: us, basis: people.yaml}
   richard-schmidt: {polity: '?', basis: 'no role found'}
   richard-stucklen: {polity: de, basis: people.yaml}
   richard-tenison: {polity: uk, basis: people.yaml}
@@ -6052,6 +6435,7 @@ names:
   richardson-gloria: {polity: us, basis: 'kjc III.K'}
   richardson-john-h: {polity: us, basis: 'vn III.C'}
   richardson-john-jr: {polity: us, basis: roster}
+  richter-willi: {polity: de, basis: people.yaml}
   rickover-hyman-g: {polity: us, basis: 'frus frus1969-76v35: USN; Director, Naval Reactors Branch, Bureau of Ships and Di'}
   riddleberger-james-w: {polity: us, basis: roster}
   ridgway-matthew-b: {polity: us, basis: roster}
@@ -6070,6 +6454,7 @@ names:
   risto-djumov: {polity: '?', basis: 'no role found'}
   rita-marko: {polity: '?', basis: 'no role found'}
   ritchie-charles-s-a: {polity: ca, basis: 'frus frus1961-63v13: Canadian Ambassador to the United States from May 1962'}
+  rivera-caminero: {polity: do, basis: people.yaml}
   rivers-l-mendel: {polity: us, basis: 'kjc III.D'}
   rives-richard-t: {polity: us, basis: 'kjc III.K'}
   rivlin-alice-m: {polity: us, basis: roster}
@@ -6082,15 +6467,22 @@ names:
   robert-aron: {polity: fr, basis: people.yaml}
   robert-b-meyner: {polity: '?', basis: 'no role found'}
   robert-boggs: {polity: '?', basis: 'no role found'}
+  robert-buron: {polity: fr, basis: people.yaml}
   robert-clement: {polity: fr, basis: people.yaml}
+  robert-courrier: {polity: fr, basis: people.yaml}
+  robert-debre: {polity: fr, basis: people.yaml}
+  robert-dharcourt: {polity: fr, basis: people.yaml}
   robert-f-williams: {polity: '?', basis: 'no role found'}
   robert-falcon-scott: {polity: uk, basis: people.yaml}
   robert-fawtier: {polity: fr, basis: people.yaml}
   robert-fischer: {polity: de, basis: people.yaml}
+  robert-gillet: {polity: fr, basis: people.yaml}
   robert-j-donovan: {polity: '?', basis: 'no role found'}
+  robert-kinney: {polity: '?', basis: 'no role found'}
   robert-lecourt: {polity: fr, basis: people.yaml}
   robert-m-meyers: {polity: us, basis: people.yaml}
   robert-merrill: {polity: us, basis: people.yaml}
+  robert-nathan: {polity: us, basis: people.yaml}
   robert-o-piland: {polity: us, basis: people.yaml}
   robert-r-gilruth: {polity: us, basis: people.yaml}
   robert-rothschild: {polity: '?', basis: 'no role found'}
@@ -6141,7 +6533,9 @@ names:
   roger-auboin: {polity: fr, basis: people.yaml}
   roger-bonvin: {polity: ch, basis: people.yaml}
   roger-c-foss: {polity: us, basis: people.yaml}
+  roger-frey: {polity: fr, basis: people.yaml}
   roger-keefe: {polity: '?', basis: 'no role found'}
+  roger-parlier: {polity: fr, basis: people.yaml}
   roger-stephane: {polity: fr, basis: people.yaml}
   roger-williams: {polity: '?', basis: 'no role found'}
   rogers-byron-g: {polity: us, basis: congress}
@@ -6154,6 +6548,7 @@ names:
   roland-dorgeles: {polity: fr, basis: people.yaml}
   roland-jacobs: {polity: '?', basis: 'no role found'}
   rolando-deneke: {polity: '?', basis: 'no role found'}
+  rolando-masferrer: {polity: cu, basis: people.yaml}
   rolf-dahlgrun: {polity: de, basis: people.yaml}
   rolf-toussaint: {polity: '?', basis: 'no role found'}
   rolvaag-karl-f: {polity: us, basis: 'kjc III.F'}
@@ -6162,7 +6557,9 @@ names:
   romain-gary: {polity: fr, basis: people.yaml}
   romanovsky-s-k: {polity: ussr, basis: 'kja III.J: Deputy Chairman, Soviet Committee for Cultural Relations with Foreign '}
   romans-jack: {polity: us, basis: 'kjc III.K'}
+  romanyuk: {polity: ussr, basis: people.yaml}
   romney-george-w: {polity: us, basis: 'opp III.H'}
+  romualdez-benjamin: {polity: '?', basis: 'frus: no role'}
   romulo-carlos-p: {polity: ph, basis: 'frus frus1952-54v03: Philippine Ambassador to the United States, February 15, 195'}
   roncalio-teno: {polity: us, basis: congress}
   ronne-torben: {polity: dk, basis: 'frus frus1964-68v12: Danish Ambassador to the United States from April 1965'}
@@ -6202,9 +6599,12 @@ names:
   rovira-y-sanchez-herrero-juan-jose: {polity: es, basis: 'frus frus1958-60v07p1: Director General, Office of Interministerial Commission for '}
   rowan-carl-t: {polity: us, basis: 'kja III.G'}
   rowe-james-h-jr: {polity: us, basis: 'l68 III.I'}
+  rowen-henry-s: {polity: us, basis: roster}
   rowley-james-j: {polity: us, basis: roster}
+  rowntree-r-henry: {polity: '?', basis: 'frus: no role'}
   roy-blough: {polity: '?', basis: 'no role found'}
   roy-dowling: {polity: au, basis: people.yaml}
+  roy-thomson: {polity: '?', basis: 'no role found'}
   royall-kenneth-c: {polity: us, basis: 'kjc III.K'}
   roybal-edward-r: {polity: us, basis: congress}
   ruan-shibiyu: {polity: drv, basis: people.yaml}
@@ -6231,25 +6631,33 @@ names:
   rusk-dean: {polity: us, basis: 'kja III.E'}
   russell: {polity: '?', basis: 'no role found'}
   russell-donald-s: {polity: us, basis: 'kjc III.F'}
+  russell-james-s: {polity: us, basis: roster}
   russell-richard-b: {polity: us, basis: 'kjc III.B'}
   rustin-bayard: {polity: us, basis: 'kjc III.H'}
   ryan-charles-v: {polity: us, basis: 'kjc III.F'}
   ryan-harold-m: {polity: us, basis: 'kjc III.K'}
   ryan-william-f: {polity: us, basis: 'kjc III.D'}
   ryerson-edward-l: {polity: us, basis: roster}
+  ryndin: {polity: ussr, basis: people.yaml}
   s-b-frankel: {polity: us, basis: people.yaml}
   s-b-jacques: {polity: '?', basis: 'no role found'}
   s-bapat: {polity: '?', basis: 'no role found'}
   s-f-de-silva: {polity: lk, basis: people.yaml}
   s-homateni: {polity: '?', basis: 'no role found'}
+  s-k-korotkov: {polity: ussr, basis: people.yaml}
   s-k-patil: {polity: in, basis: people.yaml}
   s-p-ivanov: {polity: ussr, basis: people.yaml}
   s-s-biryuzov: {polity: ussr, basis: people.yaml}
+  s-s-sdobnikov: {polity: ussr, basis: people.yaml}
+  s-v-kaftanov: {polity: ussr, basis: people.yaml}
   saadia-mebarek: {polity: dz, basis: people.yaml}
   sabri-ali: {polity: uar, basis: 'frus frus1952-54v09p1: Egyptian Air Force Squadron Leader and member of the Revolut'}
   sabri-zulficar: {polity: uar, basis: 'frus frus1961-63v17: Deputy Foreign Minister of the United Arab Republic'}
   saccio-leonard-j: {polity: us, basis: roster}
+  sacha-volman: {polity: '?', basis: 'no role found'}
   sadat-anwar: {polity: uar, basis: 'adm III.J: President of Egypt from 1970'}
+  sadrin: {polity: '?', basis: 'no role found'}
+  sadruddin-khan: {polity: '?', basis: 'no role found'}
   saevecke: {polity: de, basis: people.yaml}
   safer-morley: {polity: us, basis: 'vn III.F'}
   saffels-dale-e: {polity: us, basis: 'kjc III.K'}
@@ -6280,6 +6688,7 @@ names:
   salter-john: {polity: us, basis: 'kjc III.K'}
   saltonstall-leverett: {polity: us, basis: 'opp III.A'}
   salvador-david: {polity: cu, basis: 'frus frus1958-60v06: Secretary-General of the Cuban Confederation of Workers, Jan'}
+  salvador-ortiz: {polity: do, basis: people.yaml}
   sam-maddux-jr: {polity: us, basis: people.yaml}
   sam-nujoma: {polity: '?', basis: 'no role found'}
   sam-sary: {polity: kh, basis: 'frus frus1952-54v16: Personal Delegate of the King of Cambodia at the Geneva Conf'}
@@ -6289,6 +6698,7 @@ names:
   samelenge: {polity: '?', basis: 'no role found'}
   samford-john-a: {polity: us, basis: roster}
   sami-sharaf: {polity: '?', basis: 'no role found'}
+  samkua: {polity: th, basis: people.yaml}
   samlith-ratsaphong: {polity: la, basis: people.yaml}
   samuels-howard-j: {polity: us, basis: 'kjc III.K'}
   samuelson-don: {polity: us, basis: 'kjc III.F'}
@@ -6305,6 +6715,7 @@ names:
   sanford-terry: {polity: us, basis: 'kjc III.F'}
   sanger-richard-h: {polity: us, basis: roster}
   sangsiv: {polity: '?', basis: 'no role found'}
+  sanjabi-karim: {polity: ir, basis: 'frus frus1951-54Iran: Iranian Minister of Education, May 1951–August 1953'}
   sanz-de-santamaria-carlos: {polity: us, basis: 'frus: co frus1958-60v05mSupp, us frus1964-68v31', doubtful: 'the volumes'' descriptions differ: dated ranges wanted'}
   saragat-giuseppe: {polity: it, basis: 'frus frus1952-54v06p1: Secretary of the Italian Social Democratic Party, 1949–1958;'}
   sarasin-pote: {polity: th, basis: 'frus frus1952-54v03: Thai Ambassador to the United States from June 12, 1952; Rep'}
@@ -6330,6 +6741,7 @@ names:
   sawyer-grant: {polity: us, basis: 'kjc III.F'}
   saxbe-william-b: {polity: us, basis: roster}
   saxon-james-j: {polity: us, basis: roster}
+  sayegh-daud: {polity: iq, basis: people.yaml}
   scali-john-a: {polity: us, basis: 'kjc III.J'}
   scammon-richard-m: {polity: us, basis: 'kja III.G'}
   schaetzel-j-robert: {polity: us, basis: roster}
@@ -6348,6 +6760,7 @@ names:
   schlafly-phyllis: {polity: us, basis: 'opp III.F'}
   schlei-norbert-a: {polity: us, basis: roster}
   schlesinger-arthur-m-jr: {polity: us, basis: 'kja III.B'}
+  schmelk: {polity: fr, basis: people.yaml}
   schmid-carlo: {polity: de, basis: 'frus frus1951v03p1: Deputy Chairman, Social Democratic Party of Germany'}
   schmidt-augusto-frederico: {polity: br, basis: 'frus frus1958-60v05: Brazilian Representative at the United Nations General Assem'}
   schmidt-helmut: {polity: de, basis: 'frus frus1952-54v05p1: Social Democratic Party member of the Bundestag of the Feder'}
@@ -6358,6 +6771,7 @@ names:
   schoech-william-a: {polity: us, basis: roster}
   schoeppel-andrew-f: {polity: us, basis: congress}
   schorr-daniel: {polity: us, basis: 'cong III.M'}
+  schott-robert-r: {polity: us, basis: roster}
   schramme-jean: {polity: be, basis: 'kjc III.K: Belgian commander of the mercenaries who mutinied against Mobutu and h', doubtful: 'a foreign role in an American section'}
   schriever-bernard-a: {polity: us, basis: roster}
   schroder-gerhard: {polity: de, basis: 'kja III.J: Foreign Minister of West Germany, 1961–66'}
@@ -6413,7 +6827,10 @@ names:
   sendwe: {polity: zr, basis: people.yaml}
   senghor-leopold-sedar: {polity: sn, basis: 'kja III.J: President of Senegal'}
   senner-george-f-jr: {polity: us, basis: congress}
+  serge-lifar: {polity: fr, basis: people.yaml}
   sergeant-williams: {polity: '?', basis: 'no role found'}
+  sergio-rojas-santamaria: {polity: cu, basis: people.yaml}
+  sergo-mikoyan: {polity: ussr, basis: people.yaml}
   serrano-felixberto-m: {polity: ph, basis: 'frus frus1952-54v03: Permanent Representative of the Philippines to the United Na'}
   sessions-edson-o: {polity: us, basis: roster}
   sevareid-eric: {polity: us, basis: 'kjc III.J'}
@@ -6423,6 +6840,7 @@ names:
   seynes-phillippe-de: {polity: fr, basis: 'frus frus1952-54v05p1: Chief of the Cabinet in the French Ministry of Foreign Affai'}
   sha-a: {polity: in, basis: people.yaml}
   shaabi-qahtan-mohammed-al: {polity: ye, basis: 'frus frus1969-76v24: President of the People’s Republic of South Yemen until June'}
+  shabad-leon: {polity: ussr, basis: people.yaml}
   shackley-theodore-g: {polity: us, basis: roster}
   shadegg-stephen: {polity: us, basis: 'opp III.F'}
   shadel-bill: {polity: us, basis: 'kjc III.K'}
@@ -6461,8 +6879,11 @@ names:
   shen-zijiu: {polity: prc, basis: people.yaml}
   sheng-zhihua: {polity: prc, basis: people.yaml}
   shepard-alan-b-jr: {polity: us, basis: 'kja III.F'}
+  shepard-stone: {polity: us, basis: people.yaml}
   shepilov-dmitrii-trofimovich: {polity: ussr, basis: 'frus frus1955-57v04: Soviet Minister of Foreign Affairs, June 1956–February 1957'}
   shepley-ethan-a-h: {polity: us, basis: 'kjc III.K'}
+  sheppard: {polity: '?', basis: 'no role found'}
+  sheppard-william-j: {polity: us, basis: roster}
   sherer-albert-w-jr: {polity: us, basis: roster}
   shergalis: {polity: '?', basis: 'no role found'}
   sheridan-walter: {polity: us, basis: 'kjc III.K'}
@@ -6482,6 +6903,7 @@ names:
   shiina-etsusaburo: {polity: jp, basis: 'kja III.J: Foreign Minister of Japan, 1964–66'}
   shikongo-tapopi: {polity: '?', basis: 'no role found'}
   shimizu-masao: {polity: '?', basis: 'no role found'}
+  shimoda-takeso: {polity: jp, basis: 'frus frus1955-57v23p1: Director of the Treaty Bureau in the Japanese Foreign Minist'}
   shinwell-emanuel: {polity: uk, hand: true, basis: 'kja III.J: Labour Member for Easington; Chairman of the Parliamentary Labour Party, 1964–67'}
   shirley-graham: {polity: us, basis: people.yaml}
   shishkin: {polity: '?', basis: 'no role found'}
@@ -6500,8 +6922,10 @@ names:
   shvernik-nikolai-m: {polity: ussr, hand: true, basis: 'kja III.J: Chairman of the Soviet Party Control Committee, 1956–66; member of the Presidium'}
   siauw-giok-tjhan: {polity: id, basis: people.yaml}
   sibal-abner-w: {polity: us, basis: congress}
+  sibley-alden-k: {polity: us, basis: 'frus frus1961-63v01: Deputy Chief of the Military Assistance Advisory Group, Viet'}
   sibley-john-a: {polity: us, basis: 'kjc III.K'}
   sickles-carlton-r: {polity: us, basis: 'kjc III.D'}
+  sidak: {polity: ussr, basis: people.yaml}
   sides-john-h: {polity: us, basis: roster}
   sidey-hugh: {polity: us, basis: 'kjc III.J'}
   sidle-winant: {polity: us, basis: 'frus frus1964-68v06: Chief, Office of Information, Military Assistance Command, V'}
@@ -6542,6 +6966,7 @@ names:
   sisoumang: {polity: la, basis: people.yaml}
   sisowath-pola: {polity: '?', basis: 'no role found'}
   sitton-claude: {polity: us, basis: 'kjc III.J'}
+  skazhennik: {polity: ussr, basis: people.yaml}
   slagle-r-c: {polity: us, basis: 'kjc III.K'}
   slaoui-driss: {polity: ma, basis: 'frus frus1969-76ve05p2: Moroccan Director General of the Royal Cabinet until August '}
   slavinsky: {polity: '?', basis: 'no role found'}
@@ -6588,6 +7013,7 @@ names:
   snyder-howard-mcc: {polity: us, basis: roster}
   snyder-murray: {polity: us, basis: roster}
   sobolev-arkady-n: {polity: ussr, basis: 'frus frus1955-57v25: Soviet Representative at the United Nations'}
+  socas: {polity: '?', basis: 'no role found'}
   sohm-earl-d: {polity: us, basis: 'frus frus1952-54v02p1: Chief, Committee Secretariat Staff, Executive Secretariat, D'}
   sohmer-arthur-j: {polity: us, basis: roster}
   sokolovskii-vasili-danilovich: {polity: ussr, basis: 'frus frus1955-57v26: Soviet First Deputy Minister of Defense and Chief of the Gen'}
@@ -6612,6 +7038,7 @@ names:
   sorge: {polity: '?', basis: 'no role found'}
   sosa-rodriguez-carlos: {polity: ve, basis: 'frus frus1961-63v25: Permanent Representative of Venezuela at the United Nations;'}
   sotero-del-rio: {polity: cl, basis: people.yaml}
+  souk-bovavong: {polity: la, basis: people.yaml}
   soukanh-sisounthone: {polity: la, basis: people.yaml}
   soumialot-gaston-e: {polity: zr, basis: 'frus frus1964-68v23: Head of the provisional government of the People’s Republic '}
   soune-voravongsa: {polity: la, basis: people.yaml}
@@ -6683,6 +7110,7 @@ names:
   steingut-stanley: {polity: us, basis: 'kjc III.K'}
   stelle-charles-c: {polity: us, basis: roster}
   stennis-john-c: {polity: us, basis: 'kjc III.B'}
+  stephansky-benjamin-s: {polity: us, basis: 'frus frus1958-60v05: Labor Adviser, Bureau of Inter-American Affairs, Department '}
   stephen-p-kennedy: {polity: '?', basis: 'no role found'}
   stephens-a-e-s: {polity: us, basis: 'kjc III.K'}
   stephens-thomas-e: {polity: us, basis: roster}
@@ -6728,6 +7156,7 @@ names:
   studds-gerry-e: {polity: us, basis: congress}
   studienrat-zind: {polity: de, basis: people.yaml}
   stump-felix-b: {polity: us, basis: roster}
+  sturm-paul-j: {polity: us, basis: 'frus frus1952-54v13p1: Consul at Hanoi, February 21, 1952–October 7, 1954'}
   stylianos-mavromichalis: {polity: gr, basis: people.yaml}
   su-jie: {polity: prc, basis: people.yaml}
   su-mei: {polity: prc, basis: people.yaml}
@@ -6736,6 +7165,7 @@ names:
   subarna-rana: {polity: np, basis: people.yaml}
   subhi-kahale: {polity: '?', basis: 'no role found'}
   subimal-dutt: {polity: '?', basis: 'no role found'}
+  subramaniam-chidambara: {polity: in, basis: 'frus frus1964-68v25: Indian Minister of Food and Agriculture, June 1964–March 196'}
   sudarikov: {polity: '?', basis: 'no role found'}
   sudisman: {polity: id, basis: people.yaml}
   sugano-wataro: {polity: '?', basis: 'no role found'}
@@ -6784,12 +7214,14 @@ names:
   suzuki-mosaburo: {polity: '?', basis: 'no role found'}
   svestka: {polity: '?', basis: 'no role found'}
   svetislav-stefanovich: {polity: '?', basis: 'no role found'}
+  svetlichny: {polity: ussr, basis: people.yaml}
   svoboda-ludvik: {polity: cs, basis: 'frus frus1969-76v29: President of Czechoslovakia'}
   swainson-john-b: {polity: us, basis: 'kjc III.F'}
   swan-jimmy: {polity: us, basis: 'kjc III.K'}
   swank-emory-c: {polity: us, basis: roster}
   sweeney-john-l: {polity: us, basis: roster}
   swidler-joseph-c: {polity: us, basis: 'kja III.G'}
+  swihart-james-w: {polity: us, basis: roster}
   swing-joseph-m: {polity: us, basis: roster}
   syed-fida-hasan: {polity: pk, basis: people.yaml}
   sylla-lamine: {polity: '?', basis: 'no role found'}
@@ -6809,6 +7241,8 @@ names:
   taft-seth-c: {polity: us, basis: 'kjc III.K'}
   tahar-zbiri: {polity: dz, basis: people.yaml}
   tai-keoluangkhot: {polity: la, basis: people.yaml}
+  taieb-sahbani: {polity: tn, basis: people.yaml}
+  takahashi-shogoro: {polity: jp, basis: people.yaml}
   takano-minoru: {polity: '?', basis: 'no role found'}
   takasaki-tatsunosuke: {polity: jp, basis: 'frus frus1964-68v29p2: Unofficial advisor to Prime Minister of Japan, Ikeda Hayato'}
   takenaka-tsunesaburo: {polity: '?', basis: 'no role found'}
@@ -6835,6 +7269,7 @@ names:
   tanaka-toshio: {polity: '?', basis: 'no role found'}
   tang-shaogao: {polity: prc, basis: people.yaml}
   tanksley: {polity: '?', basis: 'no role found'}
+  tannenwald-theodore-jr: {polity: '?', basis: 'frus: no role'}
   tanner-paul-francis: {polity: '?', basis: 'frus: no role'}
   tanzler-hans-g-jr: {polity: us, basis: 'kjc III.F'}
   tao-shufan: {polity: prc, basis: people.yaml}
@@ -6877,9 +7312,11 @@ names:
   thakin-ba-thein-tin: {polity: '?', basis: 'no role found'}
   thanat-khoman: {polity: th, basis: 'frus frus1952-54v03: Deputy Permanent Representative of Thailand to the United Na'}
   thanh-hai: {polity: '?', basis: 'no role found'}
+  thanom: {polity: la, basis: people.yaml}
   thanom-kittikachorn: {polity: th, basis: 'kja III.J: Prime Minister of Thailand, 1963–73'}
   thao-chan: {polity: la, basis: people.yaml}
   thao-fanh-simoukda: {polity: la, basis: people.yaml}
+  thao-khamsing: {polity: la, basis: people.yaml}
   thao-pha-vongsay: {polity: la, basis: people.yaml}
   thao-thiao: {polity: la, basis: people.yaml}
   thedieck-franz: {polity: de, basis: 'frus frus1951v03p1: State Secretary in the German Federal Republic Ministry for '}
@@ -6943,6 +7380,7 @@ names:
   tijerina-reies-lopez: {polity: us, basis: 'kjc III.K'}
   tikhvinsky: {polity: '?', basis: 'no role found'}
   tillman-durdin: {polity: '?', basis: 'no role found'}
+  tim-smith: {polity: '?', basis: 'no role found'}
   timberlake-clare-h: {polity: us, basis: roster}
   timmons-benson-e-l-iii: {polity: us, basis: roster}
   tims-richard-w: {polity: us, basis: roster}
@@ -6958,9 +7396,11 @@ names:
   tobler-john-h: {polity: us, basis: 'frus frus1958-60v16: Director of the U.S. Operations Mission in Laos after August'}
   todorovic-mijalko: {polity: yu, basis: 'frus frus1955-57v26: member, Federal Executive Council of Yugoslavia'}
   togliatti-palmiro: {polity: it, private: true, hand: true, basis: 'Secretary-General of the PCI to 1964; the PCI not in government (the owner, Nov. 14, 2026)'}
+  toki-zenmaro: {polity: jp, basis: people.yaml}
   tokuda-yokichiro: {polity: jp, basis: people.yaml}
   toll-herman: {polity: us, basis: congress}
   tolson-clyde-a: {polity: us, basis: roster}
+  tolubko: {polity: ussr, basis: people.yaml}
   tom-lambert: {polity: '?', basis: 'no role found'}
   tombalbaye-francois: {polity: td, basis: 'frus frus1969-76ve06: President of Chad from 1960 to April 13, 1975; Prime Ministe'}
   tomlinson-frank-s: {polity: uk, basis: 'frus frus1952-54v05p1: Counselor of the British Embassy in the United States, Febru'}
@@ -7006,6 +7446,7 @@ names:
   tran-van-tra: {polity: drv, basis: 'vn III.H: General; commander of the B2 front'}
   tran-van-tuyen: {polity: rvn, basis: 'frus frus1952-54v16: Counselor to the Delegation of the State of Vietnam at the G'}
   tran-van-van: {polity: rvn, basis: 'vn III.G: Signer of the Caravelle petition, 1960; assassinated in Saigon, Dec. 1'}
+  trapnell-thomas-j-h: {polity: us, basis: roster}
   travia-anthony-j: {polity: us, basis: 'kjc III.K'}
   travis-brenda: {polity: us, basis: 'kjc III.K'}
   travis-james: {polity: us, basis: 'kjc III.K'}
@@ -7014,6 +7455,7 @@ names:
   trejos-fernandez-jose-joaquin: {polity: cr, basis: 'frus frus1964-68v31: National Unification Party candidate for President, February'}
   trend-burke: {polity: uk, basis: 'frus frus1964-68v12: British Secretary of the Cabinet'}
   trenou: {polity: tg, basis: people.yaml}
+  tretyakov: {polity: ussr, basis: people.yaml}
   trevelyan-humphrey: {polity: uk, basis: 'kja III.J: British Ambassador to the Soviet Union, 1962–65'}
   trezise-philip-h: {polity: us, basis: roster}
   trimble-james-w: {polity: us, basis: congress}
@@ -7031,6 +7473,7 @@ names:
   truong-chinh: {polity: drv, basis: 'vn III.H: Politburo; chairman of the National Assembly''s standing committee'}
   truong-dinh-dzu: {polity: rvn, basis: 'frus frus1964-68v05: South Vietnamese presidential candidate'}
   truong-vinh-le: {polity: '?', basis: 'no role found'}
+  truyen: {polity: '?', basis: 'no role found'}
   tsarapkin-semen-k: {polity: ussr, basis: 'kja III.J: Soviet delegate to the Geneva conference on a test ban, 1958–62'}
   tsedenbal: {polity: '?', basis: 'no role found'}
   tsend: {polity: '?', basis: 'no role found'}
@@ -7081,6 +7524,7 @@ names:
   ullman-albert-c: {polity: us, basis: congress}
   ulrich-lohmar: {polity: de, basis: people.yaml}
   ulrich-sahm: {polity: '?', basis: 'no role found'}
+  ulysses-staebler: {polity: us, basis: people.yaml}
   unda-murillo-jesus-v: {polity: gt, basis: 'frus frus1958-60v05mSupp: Guatemalan Foreign Minister from September 11, 1958'}
   unden-bo-osten: {polity: se, basis: 'frus frus1952-54v11p1: Swedish Minister for Foreign Affairs'}
   underwood-cecil-h: {polity: us, basis: 'kjc III.F'}
@@ -7095,8 +7539,17 @@ names:
   ustinov-dmitriy-f: {polity: ussr, basis: 'frus frus1969-76v15: Secretary, Central Committee of the Communist Party of the S'}
   utt-james-b: {polity: us, basis: congress}
   uzaki-taichi: {polity: jp, basis: people.yaml}
+  v-e-boiko: {polity: ussr, basis: people.yaml}
+  v-g-savostin: {polity: ussr, basis: people.yaml}
   v-g-wilcox: {polity: '?', basis: 'no role found'}
+  v-i-chuikov: {polity: ussr, basis: people.yaml}
+  v-i-polyakov: {polity: ussr, basis: people.yaml}
   v-n-novikov: {polity: ussr, basis: people.yaml}
+  v-n-remeslo: {polity: ussr, basis: people.yaml}
+  v-n-starovsky: {polity: ussr, basis: people.yaml}
+  v-s-fedorov: {polity: ussr, basis: people.yaml}
+  v-s-lebedev: {polity: ussr, basis: people.yaml}
+  v-s-pustovoit: {polity: ussr, basis: people.yaml}
   v-v-shcherbitsky: {polity: ussr, basis: people.yaml}
   vagnozzi-egidio: {polity: us, basis: 'frus frus1961-63v16: Aposotolic Delegate to the United States'}
   valachi-joseph: {polity: us, basis: 'kjc III.K'}
@@ -7126,6 +7579,7 @@ names:
   vang-pao: {polity: la, basis: 'vn III.I: General; commander of the CIA''s Hmong army in Laos'}
   vanik-charles-a: {polity: us, basis: congress}
   vann-john-paul: {polity: us, basis: 'vn III.C'}
+  vanni: {polity: '?', basis: 'no role found'}
   varona-manuel-antonio-de: {polity: '?', basis: 'frus: no role'}
   vasily-grossman: {polity: ussr, basis: people.yaml}
   vasily-stalin: {polity: ussr, basis: people.yaml}
@@ -7133,7 +7587,9 @@ names:
   vedeler-harold-c: {polity: us, basis: roster}
   velasco-alvarado-juan: {polity: pe, basis: 'frus frus1964-68v31: Commanding General of the Army and Chief of the Armed Forces'}
   velasco-ibarra-jose-maria: {polity: ec, basis: 'frus frus1952-54v04: President of Ecuador from September 1, 1952 until August 31,'}
+  velikanov: {polity: ussr, basis: people.yaml}
   veljko-zekovich: {polity: '?', basis: 'no role found'}
+  ventura: {polity: cr, basis: people.yaml}
   verreos-nick-a: {polity: us, basis: 'kjc III.K'}
   verwoerd-hendrik-f: {polity: za, basis: 'frus frus1952-54v11p1: Member of the South African Nationalist Party; Minister of N'}
   vettel-thelma-e: {polity: us, basis: roster}
@@ -7154,11 +7610,14 @@ names:
   villard-henry-s: {polity: us, basis: roster}
   villeda-morales-jose-ramon: {polity: hn, basis: 'kja III.J: President of Honduras, 1957–63'}
   vilma-espin: {polity: '?', basis: 'no role found'}
+  vincent-auriol: {polity: fr, basis: people.yaml}
   vincent-hallinan: {polity: '?', basis: 'no role found'}
   vincent-j-murphy: {polity: '?', basis: 'no role found'}
   vinogradov-sergei-aleksandrovich: {polity: ussr, basis: 'frus frus1952-54v16: Soviet Ambassador in France; Member of the Soviet Delegation'}
   vinson-carl: {polity: us, basis: 'kjc III.D'}
   viola-jackson: {polity: '?', basis: 'no role found'}
+  viravong-souvannavong: {polity: la, basis: people.yaml}
+  virgilio-perez-bernal: {polity: do, basis: people.yaml}
   vital-moanda: {polity: zr, basis: people.yaml}
   vittorelli: {polity: '?', basis: 'no role found'}
   vittorio-vidali: {polity: it, basis: people.yaml}
@@ -7171,6 +7630,7 @@ names:
   vockel-heinrich: {polity: de, basis: 'frus frus1951v03p1: Representative of the Federal Republic of Germany in West Be'}
   vojin-lukich: {polity: '?', basis: 'no role found'}
   volcker-paul-a: {polity: us, basis: 'adm III.G'}
+  volodarsky: {polity: ussr, basis: people.yaml}
   volpe-john-a: {polity: us, basis: 'opp III.H'}
   von-braun-wernher: {polity: us, basis: 'kjc III.K'}
   von-brentano-heinrich: {polity: de, basis: 'frus frus1955-57v16: German Foreign Minister from June 6, 1955'}
@@ -7217,6 +7677,7 @@ names:
   walker-smith-derek-c: {polity: uk, hand: true, basis: 'kja III.J: Conservative Member for East Hertfordshire from 1955; British Minister of Health'}
   wallace-george-c: {polity: us, basis: 'kjc III.F'}
   wallace-lurleen-b: {polity: us, basis: 'kjc III.K'}
+  waller-j-keith: {polity: au, basis: 'frus frus1964-68v26: Australian Ambassador to the United States after August 18, '}
   waller-william-l: {polity: us, basis: 'kjc III.K'}
   wallich-henry-c: {polity: us, basis: roster}
   wallner-woodruff: {polity: us, basis: roster}
@@ -7300,6 +7761,7 @@ names:
   ward-john-g: {polity: uk, basis: 'frus frus1951v03p1: British Deputy High Commissioner for Germany'}
   ward-joseph-d: {polity: us, basis: 'kjc III.F'}
   ward-norvell-g: {polity: us, basis: 'vn III.D'}
+  warder-a-j: {polity: ir, basis: 'frus frus1964-68v34: Managing Director, Iran Oil Consortium'}
   warner-john-s: {polity: us, basis: roster}
   warner-norman-e: {polity: us, basis: 'frus: us frus1958-60v05mSupp, do frus1969-76ve10', doubtful: 'the volumes'' descriptions differ: dated ranges wanted'}
   warner-rawleigh: {polity: '?', basis: 'frus: no role'}
@@ -7307,6 +7769,7 @@ names:
   warnke-paul: {polity: us, basis: 'l68 III.F'}
   warren-earl: {polity: us, basis: 'kjc III.G'}
   warren-fletcher: {polity: us, basis: roster}
+  warren-george-l: {polity: us, basis: 'frus frus1951v04p1: Adviser, Refugees and Displaced Persons Staff, Bureau of Uni'}
   washburn-abbott-m: {polity: us, basis: roster}
   washington-walter-e: {polity: us, basis: 'kjc III.F'}
   waterfield-harry-lee: {polity: us, basis: 'kjc III.K'}
@@ -7335,6 +7798,7 @@ names:
   weir-michael-s: {polity: uk, basis: 'frus frus1969-76v05: Counselor and Head of Chancery, United Kingdom Mission to th'}
   weis-jessica-m: {polity: us, basis: congress}
   weise-robert-w-jr: {polity: us, basis: 'frus frus1958-60v05mSupp: International Educational Exchange Service, Bureau of Public'}
+  weishaupl-karl: {polity: de, basis: people.yaml}
   weisl-edwin-l-jr: {polity: us, basis: roster}
   weiss-leonard: {polity: us, basis: 'frus frus1958-60v04: Deputy Director, Office of International Trade, Bureau of Ec'}
   weiss-seymour: {polity: us, basis: roster}
@@ -7350,6 +7814,7 @@ names:
   weltner-charles-l: {polity: us, basis: congress}
   weng-dujian: {polity: prc, basis: people.yaml}
   wenzel-jaksch: {polity: de, basis: people.yaml}
+  weregemere: {polity: '?', basis: 'no role found'}
   werner-dollinger: {polity: de, basis: people.yaml}
   werner-junker: {polity: de, basis: people.yaml}
   werner-krueger: {polity: de, basis: people.yaml}
@@ -7359,6 +7824,7 @@ names:
   wessin-y-wessin-elias: {polity: do, basis: 'kja III.J: Dominican general; a leader of the coup against Bosch, Sept. 25, 1963'}
   west-ben: {polity: us, basis: 'kjc III.K'}
   west-e-gordon: {polity: us, basis: 'kjc III.K'}
+  westfall-virginia-c: {polity: us, basis: roster}
   westmoreland-william: {polity: us, basis: 'l68 III.G'}
   westrick-ludger: {polity: de, basis: 'frus frus1951v03p1: State Secretary, Ministry of Economics, Federal Republic of '}
   weyand-frederick-c: {polity: us, basis: 'vn III.D'}
@@ -7467,11 +7933,13 @@ names:
   winter-william-f: {polity: us, basis: 'kjc III.K'}
   winzer-otto: {polity: ddr, basis: 'frus frus1958-60v08: Deputy Foreign Minister, German Democratic Republic'}
   wirjono-prodjodikoro: {polity: id, basis: people.yaml}
+  wirt-yerger: {polity: us, basis: people.yaml}
   wirtz-w-willard: {polity: us, basis: 'kja III.G'}
   wisdom-john-minor: {polity: us, basis: 'kjc III.G'}
   wisner-frank-g: {polity: us, basis: roster}
   witbooi: {polity: '?', basis: 'no role found'}
   witman-william-ii: {polity: us, basis: roster}
+  wladimir-dormesson: {polity: fr, basis: people.yaml}
   wofford-harris: {polity: us, basis: 'kja III.B'}
   wolf-greeven: {polity: '?', basis: 'no role found'}
   wolff-lester-l: {polity: us, basis: congress}
@@ -7491,6 +7959,7 @@ names:
   woodward-robert-f: {polity: us, basis: roster}
   workman-william-d-jr: {polity: us, basis: 'kjc III.K'}
   wormser-olivier-b: {polity: fr, basis: 'frus frus1958-60v07p1: Director, Economic and Financial Affairs, and head, French D'}
+  wright-denis-a-h: {polity: uk, basis: 'frus frus1952-54v10: Head of the Economic Relations Department in the British For'}
   wright-j-skelly: {polity: us, basis: 'kjc III.G'}
   wright-jerauld: {polity: us, basis: roster}
   wright-jim: {polity: us, basis: 'kjc III.D'}
@@ -7530,6 +7999,8 @@ names:
   wyatt-wilson: {polity: id, basis: 'frus frus1961-63v23: President’s personal emissary to Indonesia for oil negotiati'}
   wyndham-white-eric: {polity: '?', basis: 'frus: no role'}
   wyszynski-stefan-cardinal: {polity: pl, basis: 'frus frus1955-57v26: Primate of Poland'}
+  xavier-de-beaulaincourt-de-marles: {polity: fr, basis: people.yaml}
+  xavier-de-larminat: {polity: fr, basis: people.yaml}
   xia-furen: {polity: prc, basis: people.yaml}
   xia-guangbiao: {polity: prc, basis: people.yaml}
   xiao-fangzhou: {polity: prc, basis: people.yaml}
@@ -7577,6 +8048,7 @@ names:
   yakir: {polity: '?', basis: 'no role found'}
   yakubovski-ivan-ignatievich: {polity: ussr, basis: 'frus frus1958-60v09: Commander in Chief, Soviet Army Group, German Democratic Rep'}
   yamada-hisanari: {polity: jp, basis: 'frus frus1958-60v18: Japanese Vice Minister for Foreign Affairs, 1958–1960'}
+  yamin: {polity: '?', basis: 'no role found'}
   yan-jinsheng: {polity: prc, basis: people.yaml}
   yan-wenyong: {polity: drv, basis: people.yaml}
   yan-xiufeng: {polity: prc, basis: people.yaml}
@@ -7616,10 +8088,13 @@ names:
   yeh-george-k-c: {polity: roc, basis: 'frus frus1952-54v03: Minister of Foreign Affairs, Republic of China; Chairman, De'}
   yeh-george-kung-chao: {polity: roc, basis: 'frus frus1958-60v17: Foreign Minister of the Republic of China until 1958; therea'}
   yelizavetin: {polity: '?', basis: 'no role found'}
+  yelyutin: {polity: ussr, basis: people.yaml}
   yen-chia-kan: {polity: roc, basis: 'frus frus1964-68v30: Prime Minister and Vice President of the Republic of China'}
   yepishev-a-a: {polity: ussr, basis: 'frus frus1961-63v05: Soviet Ambassador to Yugoslavia until May 1962'}
+  yezhevsky: {polity: ussr, basis: people.yaml}
   yi-bing: {polity: prc, basis: people.yaml}
   yi-chengxin: {polity: prc, basis: people.yaml}
+  yi-hu-rak: {polity: rok, basis: people.yaml}
   yi-ki-pung: {polity: rok, basis: 'kja III.J: Speaker of the South Korean National Assembly; elected Vice President,'}
   yi-tong-won: {polity: jp, basis: 'frus frus1964-68v29p1: 160n , 170, 228 Foreign Ministers Conference, Seoul, June 19'}
   yil-hyung-chyung: {polity: rok, basis: 'frus frus1961-63v22: Foreign Minister of Korea until May 1961'}
@@ -7774,6 +8249,7 @@ names:
   zhong-renfang: {polity: prc, basis: people.yaml}
   zhong-wanrong: {polity: prc, basis: people.yaml}
   zhong-xidong: {polity: prc, basis: people.yaml}
+  zhongolovich-ivan: {polity: ussr, basis: people.yaml}
   zhou-enlai: {polity: prc, basis: 'adm III.J: Premier'}
   zhou-erfu: {polity: prc, basis: people.yaml}
   zhou-huan: {polity: prc, basis: people.yaml}
@@ -7798,6 +8274,7 @@ names:
   zorin-valerian: {polity: ussr, basis: 'kja III.J: Soviet Permanent Representative to the UN'}
   zorlu-fatin-rustu: {polity: tr, basis: 'frus frus1951v05: Assistant Secretary General for Economic Affairs, Turkish Fo'}
   zorthian-barry: {polity: us, basis: 'frus frus1964-68v01: Public Affairs officer in the Embassy in Saigon through June'}
+  zotov: {polity: ussr, basis: people.yaml}
   zouabi: {polity: '?', basis: 'no role found'}
   zuayyin: {polity: '?', basis: 'no role found'}
   zuckert-eugene-m: {polity: us, basis: roster}
