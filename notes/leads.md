@@ -2855,3 +2855,17 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - Mahoney, *JFK: Ordeal in Africa* (1983), 172, the assurance to Gbedemah; `cal.1961-09.ghana`.
 - Greece: the elections of Oct. 29 (XVI, doc. 318), for another reader.
 - Names to identify: Shah Wali (XIX, doc. 41); the Greek Foreign Minister of XVI, doc. 317; Seki of the Japanese Foreign Office.
+
+## FRUS Sept. 14-15, 1961 (frus-1961-09-5, Sonnet and Haiku readers, merged Dec. 23, 2026)
+
+### National
+- Congo: the Belgian Ambassador of XX, docs. 109 n.7 and 111, not named; `cal.1961-09-14.congo-7`, `cal.1961-09-15.congo-6`.
+- XIV, doc. 148 n.2: Lemnitzer's notes of the Sept. 14 meeting (Lemnitzer Papers, Box 29); `cal.1961-09-14.berlin-and-vienna-5`.
+- VII, doc. 72 n.5: Foster Plan drafts 6 and 9 and Smith's summary (Taylor Papers); `cal.1961-08-30.testing-5`.
+- XXIV: docs. 167, 171, 180 and 188 not in this reading (Harriman's objections, State's paper of about two weeks before, Pushkin's views from Rome, the Craig summary); `cal.1961-09-14.laos-2` to `-5`.
+
+### Foreign
+- The full texts behind "To check:" on the Sulzberger interview, Khrushchev's speeches of Sept. 8 and 10, the Soviet Foreign Ministry's announcement of Sept. 14 (*Pravda*, Sept. 15).
+- XIV, doc. 136 (Rusk's Aug. 31 statement to Smirnovsky), not in this reading; `cal.1961-09-14.berlin-and-vienna-8`.
+- XXIII, doc. 190 n.5: Robert Johnson's earlier paper on West New Guinea, not identified.
+- Not printed: telegrams Bangkok 321, 352, 363; Brussels 453; Léopoldville 401, 405, 638; Belgrade 485 and 507; Saigon 333 and 414.
