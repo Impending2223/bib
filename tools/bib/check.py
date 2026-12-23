@@ -398,6 +398,10 @@ def run(series, only=None):
     from . import oilworld
     for where, msg in oilworld.problems(series):
         add(ERROR, where, msg, "oilworld")
+    # the Members' religion (congress/religion-<year>.yaml; tools/bib/religion.py)
+    from . import religion
+    for where, msg in religion.problems(series):
+        add(ERROR, where, msg, "religion")
     from . import oil
     for where, msg in oil.problems(indicators.load()):
         add(ERROR, f"indicators/{where}.yaml", msg, "indicators")
