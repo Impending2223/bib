@@ -9,8 +9,9 @@ from bib import build, cjk, daybook, firsts, par, store, vispage
 def cal():
     s = store.Series()
     lst = next(x for x in s.lists.values() if x.kind == "calendar")
-    daybook.SERIES = s
-    return s, lst, [(sec, e) for sec, e in lst.entries() if "when" in e]
+    held, daybook.SERIES = daybook.SERIES, s         # as the build sets it: the "Places:" line reads it
+    yield s, lst, [(sec, e) for sec, e in lst.entries() if "when" in e]
+    daybook.SERIES = held
 
 
 def printed(s, lst, rows, me=None):
