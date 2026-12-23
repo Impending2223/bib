@@ -3513,3 +3513,14 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - The Warsaw theatre congress of Surkov's account (439–445): the International Theatre Institute's record.
 - Rozov's *Dorogi* at the Mossovet Theater with the minister Popov (409) and Panfyorov's one staged play (425): no year given.
 - Films named at the sittings and not dated: Karl Formen's *Pobediteli* (1963), the *Fitil'* journal.
+
+## Khrushchev 1964 stenograms (stenog-1964-2, the Sonnet readers' patches, merged Dec. 23, 2026)
+
+- The Czechoslovak party plenum of Oct. 21–22, 1964, where Novotný was to report ([[w.khrushchev-1964-stenogrammy]], 295; announced only): *Rudé právo*.
+- The Hungarian Politburo of Oct. 21 and Central Committee of Oct. 23, 1964 (297; announced only): *Népszabadság*.
+- The French Communist Politburo's communiqué as published Oct. 22 (299): *L'Humanité*.
+- RGANI, f. 2, op. 1, d. 749, l. 79 (477–78 n.218): the edited report.
+- Zhou Enlai's year and more of work with Zakharov in Peking (352): the page gives no date.
+- p. 484 n.75: Dorticós in the USSR Oct. 14–17, 1964, met at the airport on Oct. 14, a lunch with Mikoyan's speech on Oct. 15 (*Pravda*, Oct. 15 and 16): not told; no entry found in the calendar. To enter.
+- p. 485 n.92–93: the Presidium of Nov. 12 (Rumyantsev to edit *Pravda*; protocol no. 173) and of Nov. 13 (Polyakov out, Kulakov in; no. 174): the calendar has these only as the Nov. 16 plenum's acts (cal.1964-11-16.soviet-union-leadership-2). To enter.
+- Pages 313–314, 339–340 and 412–414 were not in the run's assignments: check that the calendar tells them.
