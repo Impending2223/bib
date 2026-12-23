@@ -35,8 +35,8 @@ cq-1963-11-a | Nov. 1, 1963 | 1869-1893 | merged Dec. 22 (135 added)
 cq-1963-11-b | Nov. 8, 1963 | 1891-1931 | merged Dec. 23 (311 added)
 cq-1963-11-c | Nov. 15, 1963, Part I, the special report on the 1964 candidates | 1923-1972 | merged Dec. 23 (357 added)
 cq-1963-11-d | Nov. 15, 1963, the week's issue | 1971-2019 | merged Dec. 23 (382 added)
-cq-1963-11-e | Nov. 22, 1963 | 2017-2065 | merging
-cq-1963-11-f | Nov. 29, 1963 | 2063-2113 | read, to merge (after Nov. 22)
+cq-1963-11-e | Nov. 22, 1963 | 2017-2065 | merged Dec. 23 (175 added)
+cq-1963-11-f | Nov. 29, 1963 | 2063-2113 | merging
 cq-1963-12-a | Dec. 6, 1963 | 2109-2149 | reading (one reader)
 
 Two files of Nov. 15, 1963, are two parts, not duplicates: the special report on the 1964 conventions (pp. 1923-1972, `14W4jQA9XhG6_AK3C_OXmSxW47FDrN4e-`) and the week's issue (pp. 1971-2019, `12xGLKeCjauuFNohC9pfv756h1DkXQZhg`). OCR: `tools/survey/ocr.py`, in date order.
@@ -46,3 +46,9 @@ From Dec. 23 (the owner): one Sonnet reader a source, who rereads the pages agai
 ## *CQ Weekly*: OCR text on the Drive
 
 In the folder `1ivc4W2CL2WZCX7zk5PPnEgBV5Dsv_y1r`, beside each PDF, as `<the PDF's name>.ocr.txt` (one a copy; never a second). Nov. 1, 1963, to Jan. 17, 1964, by the eighth reading session. By this one: Jan. 24, 1964 `1Y-Q0-fnXKQ6_CHzko3jcfXEfNZBnMnqt`; Jan. 31 `1_tZhP9hvrLPhzL-Ze5H1KkHDO6puN32C`; Feb. 14 `1wwf8GB6LVmj6ajVRM6TDLZ_xql9TzOfn`; Feb. 21 `1fUkGk5GLuXIzpIUKGp_kXa5zKtNhPrV2`; Feb. 28 `1NRDZbOfI5c91JURb3sQaZpZQWiOvt6v0`; Mar. 6 `1t323erQljjF7dWZurgI8xfkI-bB0CFrS`; Mar. 13 `1qdShE0iVr6ffGj24h0MkKFeFs0XF_Dnn`; Mar. 20 `1UeTESvenA8ARS9rZpwcXybyfePWwNkAi`; Mar. 27 `1PeNL9bczLFUNOgaL2ZjNqO0V6Ztq3cx6`.
+
+## Pause, Dec. 23, 2026 (weekdays 7 a.m. to 5 p.m. Pacific, reinstated about 1 p.m.)
+
+The owner lets every merge go on through the pause; readers and OCR stop. Stopped at a safe point: the readers of CQ Dec. 6, 1963 (`cq-1963-12-a`) and Gellman pp. 217 on (`b18-gellman-c-3`, first mending 217-249); each one's book-check file in its tree says where. To merge, in order: CQ Nov. 29; Gellman 1-118; Gellman 119-216; Witcover 83-170, 171-254; Buchanan 289-end.
+- CQ Dec. 6: entered to p. 2128. This evening's reader begins with what is left on 2110 and 2116-2128: the units the book-check file lists as still to tell, near-pairs, day order, the second look at each page, witnesses, the cite on `cal.1963-12-03.civil-rights-bill` against p. 2118; then 2129-2147.
+- Gellman: 217-249 mended; left there: day order, two adds to compare (`cal.1960-09-30.elections-1960-kennedy`, `cal.1960.elections-1960-nixon-13`), commentary glossed on entries already in; then 250-323.

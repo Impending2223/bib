@@ -3485,3 +3485,8 @@ Undated in the book, for another source:
 - Not followed: Knight Newspapers on Kefauver's drug stocks, Nov. 10 (p. 1998); Christian Science Monitor, Eisenhower, Nov. 5 (p. 2003); Washington Star and others, Goldwater, Nov. 3 (p. 2002); the Battin subcommittee report, Cong. Rec., Nov. 7 (p. 1997); Rusk's press conference of Nov. 8 (p. 1974).
 - p. 2004: the junior-college figures for Connecticut and Indiana, as scanned, do not add to the printed totals.
 - A veterans thread may be wanted: the veterans bills of pp. 2007-2014 are filed under welfare.
+
+## CQ Weekly Report, Nov. 22, 1963 (cq-1963-11-e, merged Dec. 23, 2026)
+
+- `cal.1963-11-13.medicare`: the President's statement of Nov. 14 on the committee's report, 1963 Pub. Papers 853, not read.
+- Rhetorical illustrations in Kennedy's addresses of Nov. 15-18 and courtesies to hosts (pp. 2051-2058), not yet told.

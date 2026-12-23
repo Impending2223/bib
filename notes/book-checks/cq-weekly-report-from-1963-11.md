@@ -233,3 +233,51 @@ The list was made page by page from the images against the entries written.
 - Not followed: the Knight Newspapers report on Kefauver's stocks (p. 1998), the Christian Science Monitor interview with Eisenhower (p. 2003), the Washington Star interview with Goldwater (p. 2002), the Battin subcommittee report in the Congressional Record, Nov. 7 (p. 1997), Rusk's Nov. 8 press conference (p. 1974). Each has a witness row.
 - P. 2004: the junior-college figures for Connecticut and Indiana, as the scan reads, do not add to the printed totals.
 - The veterans bills are filed under the welfare thread: a veterans thread may be wanted (C4).
+
+## Nov. 22, 1963
+
+One Sonnet reader (cq-1963-11-e), who reread the pages against the patch; merged Dec. 23, 2026.
+
+### Copy and offset
+
+The owner's Drive scan `12DYIHvpT0H8gN4oOdFqXSi6HSrA8ljdD`, 49 PDF pages, with OCR text. Printed page = PDF page plus 2016.
+
+### Pages read
+
+Pp. 2017-2065, the whole issue, then a second pass through all of it by the same reader, its figures and quotations checked by script against the page text. Page images checked by the reader: pp. 2038, 2041, 2047, 2051, 2058; by the merger: pp. 2038, 2040, 2041, 2059-2062 (the roll-call totals and party splits agree with the entries). The member-by-member vote charts were not checked name by name.
+
+### Cites held up (C29)
+
+No entry cited this issue before this run. At the merge: House passage of H.R. 8864 is 181-144 in the chart (p. 2062) and 182-144 in the story (p. 2033): the chart followed, with a Check. The OCR of p. 2041 reads Alabama as $59,870; the image has $59,890, as entered.
+
+### Settled at the merge
+
+- Votes of Nov. 7, 8, 12 and 13 already told from the Nov. 15 issue: the four adds folded into those entries.
+- Goldwater at Concord, Oct. 29: folded into cal.1963-10-24.goldwater, with a Check on the day.
+- Mrs. Styles Bridges is Doloris Bridges: the new people row dropped.
+- cal.1963-11-05.foreign-aid-4, which the patch added to, is not in the tree: the words went to cal.1963-11-05.foreign-aid.
+- Lines the added words took past about 100 words split into entries of their own (part_of).
+- Public Assistance participation of July 1962 and Aug. 1963 (the chart, p. 2040): entered (cal.1962-07.welfare, cal.1963-08.welfare).
+
+### Passed over
+
+The reader's list, made page by page, not sentence by sentence; the speeches, the press conference and the debates are told by their chief points.
+
+| Page | Date | Unit | Ground |
+| --- | --- | --- | --- |
+| 2030-2038 | 1935-1958 | the Social Security Act, the Canadian River authorization, the 1954 planning fund, the AFL-CIO merger, expulsions, the recreation inventory law, as background | C3: outside the span |
+| 2041 (2040) | 1940-1954 | State participation in Public Assistance | C3: outside the span |
+| 2047 | Nov. 14 | Vietnam, China trade and Barghoorn answers | cited in [[cal.1963-11-14.vietnam-force-levels]] |
+| 2058 | Oct. 14 | Korth's resignation and letters | cited in [[cal.1963-10-14.defense]] |
+| 2058 | Oct. 17 | Kennedy and Tito: welcome, toasts, joint statement | cited in [[cal.1963-10-17.yugoslavia-8]], [[cal.1963-10-17.yugoslavia-9]], [[cal.1963-10-17.yugoslavia-10]] |
+| 2059-2063 | Nov. 14-20 | each member's vote on the rolls charted | totals and party splits told; the single votes left out on the assignment, no C10 ground |
+| 2064-2065 | Nov. 22 | the week's summary and index | entered from the stories themselves |
+| 2051-2058 | Nov. 15-18 | rhetorical illustrations in the addresses (Lyautey, Lincoln, Dickens, Frost, a 1948 Senator on the Marshall Plan) and courtesies to hosts | none: left by the reader, to be told |
+
+### Witnesses
+
+21 rows folded into sources/witnesses/, their edges in by-work/cq-weekly-report.yaml.
+
+### Leads
+
+- cal.1963-11-13.medicare: the President's statement of Nov. 14 on the committee's report, 1963 Pub. Papers 853, not read.

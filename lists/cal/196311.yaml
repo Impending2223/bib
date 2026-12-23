@@ -1770,8 +1770,13 @@ entries:
     date: '1963-11-05'
     place: washington
     thread: foreign-aid
-    c: 'Senate, 42-40, adopts Morse''s amendment cutting development loans a further $25 million to $950 million and repealing the standing authorizations for fiscal 1965 and 1966, after rejecting Ellender''s to cut them to $900 million and tabling reconsideration, 42-39. Morse: the administration must come up next year with an entirely new program. It cancels Holland''s amendment, adopted earlier 80-0, lowering those authorizations to $975 million.'
-    n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1895, 1926 (the vote: Holland 80-0; Ellender rejected 40-43; Dirksen tabling 42-39; Morse 42-40, Republicans 13-11, Democrats 29-29). Names: Morse, Ellender, Holland. Check: the day of the Holland amendment and of the Ellender vote; CQ gives Nov. 5 for the start of voting.'
+    c: 'Senate, 42-40, adopts Morse''s amendment cutting development loans a further $25 million to $950 million and repealing the standing authorizations for fiscal 1965 and 1966, after rejecting Ellender''s to cut them to $900 million and tabling reconsideration, 42-39. Morse: the administration must come up next year with an entirely new program. It cancels Holland''s amendment, adopted earlier 80-0, lowering those authorizations to $975 million.{1} Ellender''s $900 million was moved to the leadership amendment, which had cut development loans from $1.06 billion to $975 million; it failed 40–43.{2}'
+    n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1895, 1926 (the vote: Holland 80-0; Ellender rejected 40-43; Dirksen tabling 42-39; Morse 42-40, Republicans 13-11, Democrats 29-29). [[w.cq-weekly-report]], Nov. 22, 1963, 2030. Names: Morse, Ellender, Holland. Check: the day of the Holland amendment and of the Ellender vote; CQ gives Nov. 5 for the start of voting.'
+    src:
+      c: 77ac5101
+      rows:
+        - 'w.cq-weekly-report Nov. 8, 1963, 1895, 1926: ?'
+        - 'w.cq-weekly-report Nov. 22, 1963, 2030: 2'
     tags: [name:morse-wayne, name:ellender-allen-j, name:holland-spessard-l]
   - id: cal.1963-11-05.foreign-aid-3
     when: Nov. 5
@@ -2397,6 +2402,18 @@ entries:
     n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1966, 2003. Names: Knowland, Goldwater.'
     tags: [name:knowland-william-f, name:goldwater-barry-m, ok:fields-place]
     aliases: [cal.1963-11-06.elections-1964]
+  - id: cal.1963-11-06.states-and-cities-4
+    when: Nov. 6
+    date: '1963-11-06'
+    place: washington
+    thread: states-and-cities
+    also: [congress]
+    c: 'Senate Appropriations reports H.R. 7431 (S. Rept. 632): a District budget of $319,582,825, $9,141,175 below the revised request and $35,296,025 above the House; federal payment $45 million, not $50 million; loan authority $20.8 million.{1} The new requests, after the raised authorizations, had added $39,142,200 to the District budget, $18 million of federal payment and $12.8 million of loans.{2}'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2030–31. See [[cal.1963-07-11.states-and-cities]].'
+    src:
+      c: 62ad0430
+      rows:
+        - 'w.cq-weekly-report Nov. 22, 1963, 2030–31: 1, 2'
   - id: cal.1963-11-07.elections-1964
     when: Nov. 7
     date: '1963-11-07'
@@ -2731,39 +2748,30 @@ entries:
     thread: elections-1964
     c: Margaret Chase Smith's assistant says she is giving "serious consideration" to the Republican nomination and the New Hampshire primary as a "third choice" between Rockefeller and Goldwater, her associates calling it a middle choice between Rockefeller's liberalism and Goldwater's conservatism; no decision until Dec. 5, when she speaks to the Women's National Press Club; some speculate on a write-in for Nixon there. By *CQ Weekly*'s 1963 profile she is a widow, ranking Republican on the Space committee, on Appropriations and Armed Services.
     n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1949, 1960, 2003. Names: Margaret Chase Smith, William Lewis, Nelson Rockefeller, Goldwater, Nixon.'
-    tags:
-    - name:smith-margaret-chase
-    - name:william-lewis
-    - name:rockefeller-nelson
-    - name:goldwater-barry-m
-    - name:nixon-richard-m
-    - ok:fields-place
-    aliases:
-    - cal.1963-11-15.elections-1964-23
+    tags: [name:smith-margaret-chase, name:william-lewis, name:rockefeller-nelson, name:goldwater-barry-m, name:nixon-richard-m, ok:fields-place]
+    aliases: [cal.1963-11-15.elections-1964-23]
   - id: cal.1963-11-07.foreign-aid-2
     when: Nov. 7
     date: '1963-11-07'
     place: washington
     thread: foreign-aid
-    also:
-    - indonesia
-    - yugoslavia
+    also: [indonesia, yugoslavia]
     c: 'Senate, on the foreign aid bill, adopts by voice Proxmire''s two amendments: none to Indonesia unless the President finds it "essential to the national interest", and no presidential waiver of the ban on aid to Yugoslavia, surplus food under PL 480 excepted. Fulbright accepts the first; Morse calls Sukarno "one of the most corrupt men on the face of the earth" and would suspend aid forever; Proxmire: his constituents of Yugoslav origin "know that when we aid Yugoslavia we aid Tito".'
     n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1974. See [[cal.1963-11-07.foreign-aid]]. Names: Proxmire, Fulbright, Morse, Sukarno, Tito.'
-    tags:
-    - name:proxmire-william
-    - name:fulbright-j-william
-    - name:morse-wayne
-    - name:sukarno
-    - name:tito-josip-broz
+    tags: [name:proxmire-william, name:fulbright-j-william, name:morse-wayne, name:sukarno, name:tito-josip-broz]
   - id: cal.1963-11-07.health
     when: Nov. 7
     date: '1963-11-07'
     place: washington
     thread: health
     also: [conservation]
-    c: 'Senate Public Works reports S. 432, the Clean Air Act (S. Rept. 638), and H.R. 6518 as the House passed it, without a written report: a new national law with conferences, hearings and federal suits against pollution, $182 million over fiscal 1965–69, grants of up to two-thirds (three-quarters for interstate agencies) and permits for federal agencies to discharge into the air. Damage, it says, billions of dollars a year; urban population up 30 percent in a decade with no rise in local manpower outside California. The House bill is reported so that its number can be attached to the Senate version on the floor. The Administration sent no bill; both give the authority Kennedy asked for in his Feb. 7 health message.'
-    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1983, 1984. Names: Kennedy.'
+    c: 'Senate Public Works reports S. 432, the Clean Air Act (S. Rept. 638), and H.R. 6518 as the House passed it, without a written report: a new national law with conferences, hearings and federal suits against pollution, $182 million over fiscal 1965–69, grants of up to two-thirds (three-quarters for interstate agencies) and permits for federal agencies to discharge into the air. Damage, it says, billions of dollars a year; urban population up 30 percent in a decade with no rise in local manpower outside California. The House bill is reported so that its number can be attached to the Senate version on the floor. The Administration sent no bill; both give the authority Kennedy asked for in his Feb. 7 health message.{1} S. 432 and H.R. 6518 are similar or identical in most regards.{2}'
+    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1983, 1984. [[w.cq-weekly-report]], Nov. 22, 1963, 2022. Names: Kennedy.'
+    src:
+      c: '70087070'
+      rows:
+        - 'w.cq-weekly-report Nov. 15, 1963, 1983, 1984: 1'
+        - 'w.cq-weekly-report Nov. 22, 1963, 2022: 2'
     tags: [name:kennedy-john-f]
   - id: cal.1963-11-07.jobs-and-wages
     when: Nov. 7
@@ -2797,6 +2805,16 @@ entries:
     c: 'Republican leaders of twelve Southern states meet at Charleston, S.C., Nov. 7–9. Most delegates strongly prefer Goldwater; Edens, South Carolina chairman: "Barry Goldwater is a magic word down here"; Tower, every Southern state for him but Kentucky, where a favorite son for Morton is weighed; Winthrop Rockefeller says his brother "would probably lose every Southern state".'
     n: '[[w.cq-weekly-report]], Nov. 15, 1963, 2001. Names: Edens, Tower, Thruston B. Morton, Winthrop Rockefeller, Goldwater.'
     tags: [name:j-drake-edens-jr, name:tower-john-g, name:morton-thruston-b, name:rockefeller-winthrop, name:goldwater-barry-m]
+  - id: cal.1963-11-07.foreign-aid-3
+    when: Nov. 7
+    date: '1963-11-07'
+    place: washington
+    thread: foreign-aid
+    also: [indonesia, yugoslavia]
+    part_of: cal.1963-11-07.foreign-aid-2
+    c: Senate debate on Gruening's aggressor-nation amendment. Fulbright's version would have reached only aggression or a country "primarily engaged in an aggressive military buildup," with a waiver where the President could not decide on the facts, the case was before a body such as the United Nations, or a cutoff would hurt American security.
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2030. See [[cal.1963-11-07.foreign-aid-2]]. Names: Fulbright, Gruening.'
+    tags: [name:fulbright-j-william, name:gruening-ernest]
   - id: cal.1963-11-08.foreign-aid
     when: Nov. 8
     date: '1963-11-08'
@@ -3084,11 +3102,10 @@ entries:
     place: washington
     thread: congress
     follows:
-    - cal.1963-11-01.congress
+      - cal.1963-11-01.congress
     c: 'Congress''s line-up: the House 257 Democrats and 178 Republicans, the Senate 67 Democrats and 33 Republicans, no vacancies.'
-    n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1892; [[w.cq-weekly-report]], Nov. 15, 1963, 1972. Check: the boxscore page bears no number; 1972 by sequence.'
-    aliases:
-    - cal.1963-11-15.congress-7
+    n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1892; [[w.cq-weekly-report]], Nov. 15, 1963, 1972. [[w.cq-weekly-report]], Nov. 22, 1963, 2018. Check: the boxscore page bears no number; 1972 by sequence.'
+    aliases: [cal.1963-11-15.congress-7]
   - id: cal.1963-11-08.defense
     when: By Nov. 8
     date: '1963-11-08'
@@ -3166,26 +3183,34 @@ entries:
     place: washington
     thread: foreign-aid
     also: [trade, poland, yugoslavia]
-    c: Senate adopts Javits's advisory committee on private enterprise in aid, 74–0, and Lausche's repeal of the President's waiver for any Communist country, 74–0; refuses Gruening's higher interest on aid loans, 30–44, and Lausche's striking of most-favored-nation treatment for Poland and Yugoslavia, 14–55, which Fulbright and others, Morse and Church among them, oppose as a trade question apart from aid. Lausche's repeal does not reach PL 480 sales and can affect only Poland. The Trade Expansion Act of 1962 had denied Poland and Yugoslavia most-favored-nation treatment; the Administration asked the aid bill to rescind that, and House Foreign Affairs, at Mills's request, did not.
-    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1975, 1976. Names: Javits, Lausche, Gruening, Fulbright, Morse, Church, Mills.'
+    c: Senate adopts Javits's advisory committee on private enterprise in aid, 74–0, and Lausche's repeal of the President's waiver for any Communist country, 74–0; refuses Gruening's higher interest on aid loans, 30–44, and Lausche's striking of most-favored-nation treatment for Poland and Yugoslavia, 14–55, which Fulbright and others, Morse and Church among them, oppose as a trade question apart from aid. Lausche's repeal does not reach PL 480 sales and can affect only Poland. The Trade Expansion Act of 1962 had denied Poland and Yugoslavia most-favored-nation treatment; the Administration asked the aid bill to rescind that, and House Foreign Affairs, at Mills's request, did not.{1} Gruening's rate was a quarter point above the Treasury's borrowing rate.{2}
+    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1975, 1976. [[w.cq-weekly-report]], Nov. 22, 1963, 2030. Names: Javits, Lausche, Gruening, Fulbright, Morse, Church, Mills.'
+    src:
+      c: 511071a7
+      rows:
+        - 'w.cq-weekly-report Nov. 15, 1963, 1975, 1976: 1'
+        - 'w.cq-weekly-report Nov. 22, 1963, 2030: 2'
     tags: [name:javits-jacob-k, name:lausche-frank-j, name:gruening-ernest, name:fulbright-j-william, name:morse-wayne, name:church-frank, name:mills-wilbur-d]
+  - id: cal.1963-11-08.congress-2
+    when: Nov. 8
+    date: '1963-11-08'
+    place: washington
+    thread: congress
+    c: House agrees to a conference with the Senate on H.R. 6868.
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2032.'
   - id: cal.1963-11-09.state-constitutions-tx
     when: Nov. 9
     date: '1963-11-09'
     place: texas
     thread: state-constitutions
-    also:
-    - voting-rights
-    - welfare
+    also: [voting-rights, welfare]
     c: 'Texas votes on four amendments. The poll tax amendment, to repeal payment as a condition of voting and provide for registration of voters, refused, 243,120 to 316,775, 43.4 percent. Aid to the needy aged, disabled, blind and children, up to $60 million a year, adopted, 330,922 to 192,050, 63.3 percent. Refused: $150 million more for the Veterans'' Land Fund, 250,556 to 258,433, 49.2 percent; a Jefferson County retirement fund.'
     n: '[Tex. Legis. Ref. Library, Constitutional amendments, election of Nov. 9, 1963](https://lrl.texas.gov/legis/ConstAmends/results.cfm?electionDate=1963-11-09). To check: [[w.may-texas-state-constitution]]; [[w.lawson-black-ballots]]; [[w.davidson-race-and-class-in]]. Check: CQ Weekly (Nov. 15, 1963, 2002) gives unofficially 237,524 (43.9 percent) to 303,763 on the poll tax amendment. See [[cal.1962-11-06.state-constitutions-tx]]; [[cal.1962-08-27.voting-rights]].'
-    tags:
-    - state:tx
-    - a:place:texas
+    tags: [state:tx, a:place:texas]
     short: the poll tax kept in Texas
     time_range:
-    - 1963-11-10T03:00Z
-    - 1963-11-10T09:00Z
+      - 1963-11-10T03:00Z
+      - 1963-11-10T09:00Z
     time_band: election night
     time_zone: America/Denver
     range_basis: kind
@@ -3785,6 +3810,19 @@ entries:
     c: Albert Peña Jr. of the Political Association of Spanish-speaking Organizations charges that Connally's speech helped defeat poll tax repeal by raising the race issue; Yarborough says the state faces complicated elections next year and is sure the federal amendment against the tax will be adopted.
     n: '[[w.cq-weekly-report]], Nov. 15, 1963, 2002. Names: Albert S. Peña Jr., Connally, Yarborough.'
     tags: [name:albert-pena, name:connally-john, name:yarborough-ralph]
+  - id: cal.1963-11-11.latin-america-argentina
+    when: Nov. 11
+    date: '1963-11-11'
+    place: buenos-aires
+    thread: latin-america-argentina
+    also: [oil]
+    c: Argentine newspapers carry the government's communiqué of its "sovereign and irrevocable decision" to annul the foreign oil contracts, after Under Secretary Harriman's trip to dissuade it failed. Illia had campaigned in 1963 to annul them, as illegally signed by Frondizi.{1} The Senate's aid bill carries Hickenlooper's provision to cut off aid to Argentina without proper compensation; he says in debate that the 1962 expropriation law also covers the case.{2}
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2026–28. See [[cal.1963-11-14.vietnam-force-levels]]. Names: Harriman, Illia, Hickenlooper.'
+    src:
+      c: 8257df53
+      rows:
+        - 'w.cq-weekly-report Nov. 22, 1963, 2026–28: 1, 2'
+    tags: [name:harriman-w-averell, name:illia-arturo-umberto, name:hickenlooper-bourke-b]
   - id: cal.1963-11-12.elections-1964
     when: Nov. 12
     date: '1963-11-12'
@@ -4000,9 +4038,51 @@ entries:
     place: washington
     thread: foreign-aid
     also: [united-nations, czechoslovakia]
-    c: Senate refuses Keating's sense that any settlement with Czechoslovakia of American property claims go to the Senate, 39–49; Miller's bar on development aid to countries a year behind in U.N. dues, 20–60, which Humphrey says would make the United States a collection agency for the U.N.; and Morse's bar on aid for budget or balance-of-payments support, 31–44, which Fulbright calls "a very serious setback" to the Alliance. Fulbright says Keating's amendment has "nothing to do with foreign aid"; Morse means his own mainly to halt such aid to Latin America.
-    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1975, 1976. Names: Keating, Jack Miller, Humphrey, Morse, Fulbright.'
+    c: Senate refuses Keating's sense that any settlement with Czechoslovakia of American property claims go to the Senate, 39–49; Miller's bar on development aid to countries a year behind in U.N. dues, 20–60, which Humphrey says would make the United States a collection agency for the U.N.; and Morse's bar on aid for budget or balance-of-payments support, 31–44, which Fulbright calls "a very serious setback" to the Alliance. Fulbright says Keating's amendment has "nothing to do with foreign aid"; Morse means his own mainly to halt such aid to Latin America.{1} Keating would have the settlement go as a treaty; Miller's bar was on countries able to pay.{2}
+    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1975, 1976. [[w.cq-weekly-report]], Nov. 22, 1963, 2030. Names: Keating, Jack Miller, Humphrey, Morse, Fulbright.'
+    src:
+      c: 498bab5c
+      rows:
+        - 'w.cq-weekly-report Nov. 15, 1963, 1975, 1976: 1'
+        - 'w.cq-weekly-report Nov. 22, 1963, 2030: 2'
     tags: [name:keating-kenneth-b, name:miller-jack-r, name:humphrey-hubert-h, name:morse-wayne, name:fulbright-j-william]
+  - id: cal.1963-11-12.congress-3
+    when: Nov. 12
+    date: '1963-11-12'
+    place: washington
+    thread: congress
+    c: 'Conferees on H.R. 6868 take the Senate Appropriations Committee''s position, rejecting the floor amendment: Senators may send no "occupant" mail, and Representatives are not mentioned. Saltonstall and Milton Young dissent.{1} A House Appropriations staff member expects the Postmaster General to deliver Representatives'' "occupant" mail in town and country.{2}'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2032. See [[cal.1963-11-08.congress-2]]. Names: Saltonstall, Milton R. Young.'
+    src:
+      c: a7a41108
+      rows:
+        - 'w.cq-weekly-report Nov. 22, 1963, 2032: 1, 2'
+    tags: [name:saltonstall-leverett, name:young-milton-r]
+  - id: cal.1963-11-12.elections-1964-3
+    when: Nov. 12
+    date: '1963-11-12'
+    place: new-york-city
+    thread: elections-1964
+    c: 'McKeldin leads 37 Maryland Republicans to Rockefeller in New York. McKeldin: "Until I find a better candidate, I''m for Nelson Rockefeller." Walter Black, the Baltimore chairman: Rockefeller did himself good and Maryland is favorable, though Goldwater has the edge. Rockefeller is reported loath to enter the May 19 primary.'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2045. Names: McKeldin, Rockefeller, Walter E. Black, Goldwater.'
+    tags: [name:mckeldin-theodore-r, name:rockefeller-nelson, name:walter-e-black, name:goldwater-barry-m, state:md]
+  - id: cal.1963-11-12.elections-1964-primaries
+    when: Nov. 12
+    date: '1963-11-12'
+    place: hillsboro-nh
+    thread: elections-1964-primaries
+    c: 'Hillsboro, N.H.: the first regular Goldwater rally, with Lamprey, Thomas Phillips of Young Americans for Freedom, Louella Ball of Americans for Constitutional Action and Thomas Ritzman. Mrs. Bridges: "We''re off and running" with a candidate "attractive, clean, wise and unconfused."'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2046. Names: Lamprey, Phillips, Ball, Ritzman, Bridges, Goldwater.'
+    tags: [name:stewart-lamprey, name:thomas-phillips, name:louella-ball, name:thomas-ritzman, name:doloris-bridges, name:goldwater-barry-m, state:nh]
+  - id: cal.1963-11-12.court
+    when: Nov. 12–14
+    date: '1963-11-12'
+    place: washington
+    thread: court
+    also: [states-and-cities]
+    c: The Supreme Court hears argument on state legislative apportionment (New York, Alabama, Maryland, Virginia) and congressional districting (Georgia, New York), going on Nov. 18–19, and sets the Delaware case, Sincock v. Terry, appealed July 26, for Dec. 9.
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2045. Check: the days each case was argued.'
+    tags: [state:ny, state:al, state:md, state:va, state:ga, state:de]
   - id: cal.1963-11-13.opinion
     when: Nov. 13
     date: '1963-11-13'
@@ -4026,13 +4106,14 @@ entries:
     place: pittsburgh
     thread: goldwater
     also: [republican-party]
-    c: Pittsburgh, the Penn-Sheraton. The Western Pennsylvania Citizens for Goldwater announced, the Draft Committee's; Chapple of U.S. Steel its chairman, Humes vice chairman; on its advisory board Gunther and Duggan, just elected county commissioner and district attorney, and Hugus, the Allegheny County Republican chairman.
-    n: '[[w.white-suite-3505]], 239–40. See [[cal.1963-04-08.elections-1964]]. Names: Goldwater.'
+    c: Pittsburgh, the Penn-Sheraton. The Western Pennsylvania Citizens for Goldwater announced, the Draft Committee's; Chapple of U.S. Steel its chairman, Humes vice chairman; on its advisory board Gunther and Duggan, just elected county commissioner and district attorney, and Hugus, the Allegheny County Republican chairman.{1} The committee numbers 76 industrialists, James F. Malone, president of the Pennsylvania Manufacturers Association, among them; some Pennsylvanians see the party's "old guard" using it to challenge Scranton.{2}
+    n: '[[w.white-suite-3505]], 239–40; [[w.cq-weekly-report]], Nov. 22, 1963, 2046. See [[cal.1963-04-08.elections-1964]]. Names: Goldwater, Malone, Scranton.'
     src:
-      c: 14e2f116
+      c: 8c2ef0d8
       rows:
-        - 'w.white-suite-3505 239–40: all'
-    tags: [name:goldwater-barry-m, state:pa, city:pittsburgh, a:place:pittsburgh, a:place:pennsylvania]
+        - 'w.white-suite-3505 239–40: 1'
+        - 'w.cq-weekly-report Nov. 22, 1963, 2046: 2'
+    tags: [name:goldwater-barry-m, state:pa, city:pittsburgh, a:place:pittsburgh, a:place:pennsylvania, name:james-f-malone, name:scranton-william-w]
     time_range:
       - 1963-11-13T14:00Z
       - 1963-11-13T22:00Z
@@ -4044,15 +4125,16 @@ entries:
     date: '1963-11-13'
     thread: medicare
     also: [republican-party-congress]
-    c: 'The National Committee on Health Care of the Aged, Flemming its chairman, issues its report, "Financing Health Care of the Aged": hospital care through Social Security, other medical care through private insurance, the two to work together.{1} Javits, who prompted the committee, puts its statement in the Record.{2}'
-    n: 'Javits, [109 Cong. Rec. 21,737](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt16/pdf/GPO-CRECB-1963-pt16-8-2.pdf#page=55) (1963) (Nov. 13, 1963). [[w.sundquist-politics-and-policy]], 316; [[w.bernstein-guns-or-butter]], 162 (the Flemming committee drafted the Javits bill). See [[cal.1963-02-21.medicare]]. Names: Flemming, Javits.'
+    c: 'The National Committee on Health Care of the Aged, Flemming its chairman, issues its report, "Financing Health Care of the Aged": hospital care through Social Security, other medical care through private insurance, the two to work together.{1} Javits, who prompted the committee, puts its statement in the Record.{2} The plan is paid in thirds: a Social Security tax rise for hospital and nursing care, special non-profit private insurance, and ordinary insurance or savings. Javits calls it "an excellent basis" and promises a bill; the AFL-CIO, "a real contribution"; the American Medical Association: "a few gimmicks," still more payroll taxes.{3}'
+    n: 'Javits, [109 Cong. Rec. 21,737](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt16/pdf/GPO-CRECB-1963-pt16-8-2.pdf#page=55) (1963) (Nov. 13, 1963). [[w.sundquist-politics-and-policy]], 316; [[w.bernstein-guns-or-butter]], 162 (the Flemming committee drafted the Javits bill); [[w.cq-weekly-report]], Nov. 22, 1963, 2038. See [[cal.1963-02-21.medicare]]. Names: Flemming, Javits.'
     src:
-      c: 563bf2e7
+      c: 63be851c
       rows:
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt16/pdf/GPO-CRECB-1963-pt16-8-2.pdf#page=55: 1, 2'
         - 'w.sundquist-politics-and-policy 316: 1, 2'
         - 'via w.sundquist-politics-and-policy 316 n.83: 1, 2'
         - 'w.bernstein-guns-or-butter 162: 1'
+        - 'w.cq-weekly-report Nov. 22, 1963, 2038: 3'
     tags: [name:flemming-arthur-s, name:javits-jacob-k]
     time_range:
       - 1963-11-13T14:00Z
@@ -4194,7 +4276,7 @@ entries:
     thread: foreign-aid
     also: [africa]
     c: 'Senate refuses Gruening''s flat 2 percent rate on aid loans, 41–47; adopts by voice Ellender''s $25 million limit on defense grants to Africa and bar on internal security aid there unless the President reports it necessary; refuses Morse''s $50 million cut in supporting assistance, 43–52, then takes his $20 million cut, to $380 million, 51–41. Morse: supporting assistance is "the American dole". Morse calls supporting assistance a "bloated program"; Church co-sponsors his second cut. The House had set the 2 percent rate, and had banned military aid to Africa except for internal security or civic action; the Senate limit cuts none of the arms AID had programmed there.'
-    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1973, 1975, 1976. Names: Gruening, Ellender, Morse, Church.'
+    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1973, 1975, 1976. [[w.cq-weekly-report]], Nov. 22, 1963, 2030. Names: Gruening, Ellender, Morse, Church.'
     tags: [name:gruening-ernest, name:ellender-allen-j, name:morse-wayne, name:church-frank]
   - id: cal.1963-11-13.peace-corps
     when: Nov. 13
@@ -4212,14 +4294,164 @@ entries:
     c: 'In the House debate on the Peace Corps, Matsunaga calls it "the best and cheapest investment" in international good will; Derwinski, known only through a favorable press, no blank check; Pelly, a successful program; Hemphill, never for foreign aid, backs it. Critics: it competes with private missionaries and is a burgeoning bureaucracy. Friends praise Shriver''s low costs and unused funds returned in 1962 and 1963.'
     n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1976–77. Names: Matsunaga, Derwinski, Pelly, Hemphill, Shriver.'
     tags: [name:matsunaga-spark-m, name:derwinski-edward-j, name:pelly-thomas-m, name:hemphill-robert-w, name:shriver-r-sargent]
+  - id: cal.1963-11-13.congress
+    when: Nov. 13
+    date: '1963-11-13'
+    place: washington
+    thread: congress
+    also: [space]
+    c: 'Senate Appropriations reports H.R. 8747, the independent offices bill, at $13,390,214,650: $1,268,373,350 below the request, $287,495,950 above the House. It adds $90 million for NASA, $50 million for the National Science Foundation and $47,538,000 for Defense civil defense, and drops the House ban on fallout shelter construction.{1} Civil defense: $70,638,000 for operation and maintenance; $46.9 million restored for research and shelter survey, construction and marking, to $64.7 million, to stock 70 million shelter spaces; not the $195 million sought for shelters in private nonprofit and public buildings, not yet authorized. HEW gets $30 million, up $5 million for the medical stockpile.{2}'
+    n: Daily Digest, [109 Cong. Rec. D547](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=545) (Nov. 13, 1963). [[w.cq-weekly-report]], Nov. 22, 1963, 2019–20. See [[cal.1963-10-10.congress-5]].
+    src:
+      c: a9429af7
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=545: 1'
+        - 'w.cq-weekly-report Nov. 22, 1963, 2019–20: 1, 2'
+  - id: cal.1963-11-13.congress-2
+    when: Nov. 13
+    date: '1963-11-13'
+    place: washington
+    thread: congress
+    also: [space, transportation]
+    c: 'Senate Appropriations on H.R. 8747: $81 million in Civil Aeronautics Board subsidies; $60 million to start design competition on a supersonic transport, private business to bear 25 percent; no Federal Power Commission funds to regulate the Rural Electrification Administration; no more NASA academic grants; a revised form of Pelly''s House ban on a joint lunar landing without Congress''s approval.{1} It raises the helicopter subsidy limit from $3 million to $5 million, restores $19,225,000 of the House cut in FAA operations, cuts $9,750,000 from facilities and equipment, adds $200,000 for the Power Commission, and keeps the House ban on a Trade Commission merger and monopoly questionnaire.{2}'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2020. See [[cal.1963-11-13.congress]]. Names: Pelly.'
+    src:
+      c: 5414ba84
+      rows:
+        - 'w.cq-weekly-report Nov. 22, 1963, 2020: 1, 2'
+    tags: [name:pelly-thomas-m]
+  - id: cal.1963-11-13.congress-3
+    when: Nov. 13
+    date: '1963-11-13'
+    place: washington
+    thread: congress
+    c: House adopts by voice the conference report on H.R. 6868, $168,293,069, letting Members of the House, not the Senate, frank "occupant" mail to town and country. Dirksen and others say they will fight it in the Senate, which delays action.
+    n: 'Daily Digest, [109 Cong. Rec. D548](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=546) (Nov. 13, 1963). [[w.cq-weekly-report]], Nov. 22, 1963, 2032. See [[cal.1963-11-12.congress-3]]. Names: Dirksen.'
+    tags: [name:dirksen-everett]
+  - id: cal.1963-11-13.states-and-cities
+    when: Nov. 13
+    date: '1963-11-13'
+    place: washington
+    thread: states-and-cities
+    also: [cities-and-housing]
+    c: Senate Banking reports S.J. Res. 129 (S. Rept. 643), $10 million more, to $68 million, for the Housing Agency's interest-free public works planning fund; the administration had asked $18 million.
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2033.'
+  - id: cal.1963-11-13.congress-4
+    when: Nov. 13
+    date: '1963-11-13'
+    place: washington
+    thread: congress
+    c: 'House Post Office and Civil Service reports, 15–9, H.R. 8986, raising about 1.7 million federal salaries, $600.7 million: Members to $32,500, Justices from $35,000 to $45,000, Cabinet officers from $25,000 to $35,000; career raises 3 to 22 1/2 percent, postal average 5.6, classified 4.2. Morrison''s $981.8 million plan is scaled into it.{1} The bill covers about 400 Cabinet and sub-Cabinet officers and 486 federal judges; sub-Cabinet posts go into six new categories, mostly assigned by the President. Ceilings rise from $19,650 to $29,500 for career ambassadors, $20,000 to $24,500 in the civil service and $19,500 to $24,445 in the postal service.{2}'
+    n: 'Daily Digest, [109 Cong. Rec. D548](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=546) (Nov. 13, 1963). [[w.cq-weekly-report]], Nov. 22, 1963, 2035–37. See [[cal.1963-08-16.congress]]. Names: James H. Morrison.'
+    src:
+      c: e32557a9
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=546: 1'
+        - 'w.cq-weekly-report Nov. 22, 1963, 2035–37: 1, 2'
+    tags: [name:morrison-james-h]
+  - id: cal.1963-11-13.congress-5
+    when: Nov. 13
+    date: '1963-11-13'
+    place: washington
+    thread: congress
+    c: 'The House committee''s majority: H.R. 8986 is "the first" and "conclusive" test of the comparability principle; $300 million in fiscal 1964, $28 million over the administration''s H.R. 8716, absorbable; ending the low grades'' lag lifts them 6 percent; salaries so low that only the rich could serve are "insupportable."{1} It eliminates the lag in the first four postal and five classification grades between the salary studies and the law; the upper grades stay below comparability. It calls the salary system of 1945–60 a "veritable chaos."{2}'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2036. See [[cal.1963-11-13.congress-4]].'
+    src:
+      c: 6853136b
+      rows:
+        - 'w.cq-weekly-report Nov. 22, 1963, 2036: 1, 2'
+  - id: cal.1963-11-13.congress-6
+    when: Nov. 13
+    date: '1963-11-13'
+    place: washington
+    thread: congress
+    c: Gross, Johansen and St. George call the pay bill "premature, unjustified, extravagant" amid unemployment, debt and deficits, and object to delegating pay-fixing to the President. Pool would raise only low grades; Cunningham, take executives, judges and Members separately; Derwinski objects to flat raises and those for House officers.{1} Cunningham says the officials' raises were "tacked on" because they could "not stand on their own feet."{2}
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2036. See [[cal.1963-11-13.congress-4]]. Names: Gross, Johansen, St. George, Pool, Cunningham, Derwinski.'
+    src:
+      c: 641f9530
+      rows:
+        - 'w.cq-weekly-report Nov. 22, 1963, 2036: 1, 2'
+    tags: [name:gross-h-r, name:johansen-august-e, name:st-george-katharine-p, name:pool-joe-r, name:cunningham-glenn-c, name:derwinski-edward-j]
+  - id: cal.1963-11-13.elections-1964-primaries
+    when: Nov. 13
+    date: '1963-11-13'
+    thread: elections-1964-primaries
+    c: New Jersey's Republican chairman Webster Todd asks Rockefeller and Goldwater to keep out of the Apr. 21 primary, the state wanting an uncommitted delegation that could hardly ignore its winner.
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2046. Names: Todd, Rockefeller, Goldwater.'
+    tags: [name:todd-webster-b-jr, name:rockefeller-nelson, name:goldwater-barry-m, state:nj]
+  - id: cal.1963-11-13.civil-rights-organizations
+    when: Nov. 13
+    date: '1963-11-13'
+    thread: civil-rights-organizations
+    also: [elections-1964]
+    c: Randolph proposes a national Negro political convention after the 1964 party conventions, to hear the candidates, weigh platforms and report without endorsing; laws alone are not enough, enforcement will be a problem. He has not consulted other leaders.{1} The director of the March on Washington would have politicians, scholars and other Negro leaders sit as delegates.{2}
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2045. Names: Randolph.'
+    src:
+      c: 5f525fc0
+      rows:
+        - 'w.cq-weekly-report Nov. 22, 1963, 2045: 1, 2'
+    tags: [name:randolph-a-philip, ok:fields-place]
+  - id: cal.1963-11-13.oil
+    when: Nov. 13
+    date: '1963-11-13'
+    place: washington
+    thread: oil
+    also: [trade]
+    c: Kennedy meets the head of the National Coal Association, concerned about imports of residual oil, by Kennedy's account the next day.
+    n: '[1963 Pub. Papers 853](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=911) (Nov. 13, 1963). [[w.cq-weekly-report]], Nov. 22, 1963, 2051. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1963-11-13.congress-7
+    when: Nov. 13
+    date: '1963-11-13'
+    place: washington
+    thread: congress
+    also: [space]
+    part_of: cal.1963-11-13.congress
+    c: 'Senate Appropriations on H.R. 8747, further. NASA: $5.19 billion, $522 million below the request and $160,820,400 below authorization. NSF: $373.2 million, the addition for education, no immediate funds for Project Mohole. SEC: $325,000 more, not to oversee common trust funds. Veterans Administration: $15,413,000 more, $1,722,000 for planning a hospital at Bay Pines, Fla.'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2020. See [[cal.1963-11-13.congress]].'
+  - id: cal.1963-11-13.congress-8
+    when: Nov. 13
+    date: '1963-11-13'
+    place: washington
+    thread: congress
+    also: [space, transportation]
+    part_of: cal.1963-11-13.congress-2
+    c: Senate Appropriations on H.R. 8747, further. The General Services Administration gets $11,082,450 more, restoring half the House's 10 percent cut in new-building costs; Federal Office Building No. 5 is needed to clear temporary buildings from the Mall. The loan fund for elderly housing gets $25 million more; singling out an area to deny it open-space grants would be "unwise".
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2020. See [[cal.1963-11-13.congress-2]].'
+  - id: cal.1963-11.elections-1964-5
+    when: Nov. 13
+    date: '1963-11-13'
+    place: bal-harbour
+    thread: elections-1964
+    part_of: cal.1963-11.elections-1964-2
+    c: 'Rockefeller, to the Associated Press Managing Editors at Bal Harbour, asks whether the party can offer withdrawal from the UN, nuclear discretion to field commanders, no foreign aid, a right-to-work law and no personal income tax: "not either realistic." His list takes in selling TVA, ending all farm price supports and leaving human rights to the States, Alabama and Mississippi included: no constructive answer to the administration''s failures. Asked whether his civil rights stand will cost him the South: "No, I honestly don''t."'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2044. See [[cal.1963-11.elections-1964-2]]. Names: Rockefeller.'
+    tags: [name:rockefeller-nelson]
+  - id: cal.1963-11.elections-1964-2
+    when: Nov. 13
+    date: '1963-11-13'
+    place: bal-harbour
+    thread: elections-1964
+    c: 'Rockefeller at Miami: "Can you imagine the prospect of these policies being presented to the American people next year?" Withdrawal from the UN, the sale of the TVA, the end of farm supports, human rights left to the States, "including Mississippi and Alabama": "not in the mainstream of American thinking." Then to the AFL-CIO''s convention at New York; the day ends at the St. Louis Press Club.'
+    n: '[[w.perlstein-before-the-storm]], 262. [[w.cq-weekly-report]], Nov. 22, 1963, 2044 (Nov. 13 at Bal Harbour, before the Associated Press Managing Editors). To check: *Time*, Nov. 22, 1963 (cited by [[w.perlstein-before-the-storm]], 262 n.1). Check: the days of the AFL-CIO and St. Louis visits; Perlstein puts them the same day. See [[cal.1963-11-16.elections-1964]]. Names: Rockefeller.'
+    src:
+      c: aff0d5f9
+      rows:
+        - 'w.perlstein-before-the-storm 262: all'
+        - 'via w.perlstein-before-the-storm 262 n.1e: all'
+    tags: [name:rockefeller-nelson, city:miami, a:place:miami, a:place:mississippi, a:place:alabama, a:place:new-york-city, a:place:st-louis]
   - id: cal.1963-11-14.state-and-city-finance-mi
     when: Nov. 14
     date: '1963-11-14'
     place: michigan
     thread: state-and-city-finance
-    c: 'Michigan. Romney''s fiscal program fails; the special session adjourns. Romney: "the people of Michigan lost today." Check the votes and the date.'
-    n: 'Check: the *Journal of the House* and *Journal of the Senate*. See [[cal.1963-09-11.state-and-city-finance-mi]]. Names: Romney.'
-    tags: [state:mi, name:romney-george-w, a:place:michigan]
+    c: 'Michigan. Romney''s fiscal program fails, the House voting 44–47 (Republicans 37–16, Democrats 7–31) on the amendment tying the income tax to the rest; the special session adjourns. Romney: "the people of Michigan lost today." He blames members of both parties putting self-preservation and partisan play before State programs.{1} CQ gives Republican opposition to an income tax, Democratic unwillingness to help a Republican governor and Michigan''s boom as the main reasons, and calls it a blow to Romney''s standing.{2} Swainson had pressed for tax reform without success in 1962.{3}'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2045. Check: the *Journal of the House* and *Journal of the Senate*. See [[cal.1963-09-11.state-and-city-finance-mi]]. Names: Romney, Swainson.'
+    src:
+      c: ac63b33e
+      rows:
+        - 'w.cq-weekly-report Nov. 22, 1963, 2045: 1, 2, 3'
+    tags: [state:mi, name:romney-george-w, a:place:michigan, name:swainson-john-b]
     time_range:
       - 1963-11-14T14:00Z
       - 1963-11-14T22:00Z
@@ -4542,15 +4774,385 @@ entries:
     place: washington
     thread: foreign-aid
     also: [latin-america]
-    c: 'Senate, ending three weeks of debate, cuts the Social Progress Trust Fund by $20 million, Morse''s amendment, by voice; Morse says he has reached his $500 million and will propose no more. The bill then authorizes $3,702,365,000 for fiscal 1964, $500 million under the committee''s figure; the House passed $3,502,075,000 and the administration asked $4.5 billion. Of the $500 million: development loans $110 million, the Alliance for Progress $50 million, supporting assistance $20 million, military assistance $300 million, the Social Progress Trust Fund $20 million.'
-    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1973. Names: Morse.'
+    c: 'Senate, ending three weeks of debate, cuts the Social Progress Trust Fund by $20 million, Morse''s amendment, by voice; Morse says he has reached his $500 million and will propose no more. The bill then authorizes $3,702,365,000 for fiscal 1964, $500 million under the committee''s figure; the House passed $3,502,075,000 and the administration asked $4.5 billion. Of the $500 million: development loans $110 million, the Alliance for Progress $50 million, supporting assistance $20 million, military assistance $300 million, the Social Progress Trust Fund $20 million.{1} The fund is cut to $155 million.{2}'
+    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1973. [[w.cq-weekly-report]], Nov. 22, 1963, 2029. Names: Morse.'
+    src:
+      c: 1a88fdd1
+      rows:
+        - 'w.cq-weekly-report Nov. 15, 1963, 1973: 1'
+        - 'w.cq-weekly-report Nov. 22, 1963, 2029: 2'
     tags: [name:morse-wayne]
   - id: cal.1963-11-14.foreign-aid-3
     when: Nov. 14
     date: '1963-11-14'
     thread: foreign-aid
-    c: 'News conference. Kennedy defends the foreign aid program at length: "Without it, I cannot fulfill my responsibility in the field of foreign policy."'
-    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1973. CQ: the text to appear in the next Weekly Report. See [[cal.1963-11-14.vietnam-force-levels]]. Names: Kennedy.'
+    c: 'News conference. Kennedy defends the foreign aid program at length: "Without it, I cannot fulfill my responsibility in the field of foreign policy."{1} Failures abroad are blamed on the President, not a Senator. With $51 billion or more for defense, the program is a fraction of the budget and a quarter of the early 1950s effort; the struggle will not end in this century. Congress will not be so unwise as to give up in Vietnam and Latin America; in Laos a collapse would be blamed on him.{2}'
+    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1973. CQ: the text to appear in the next Weekly Report. [[w.cq-weekly-report]], Nov. 22, 1963, 2048, 2049. See [[cal.1963-11-14.vietnam-force-levels]]. Names: Kennedy.'
+    src:
+      c: 5603ffb6
+      rows:
+        - 'w.cq-weekly-report Nov. 15, 1963, 1973: 1'
+        - 'w.cq-weekly-report Nov. 22, 1963, 2048, 2049: 2'
+    tags: [name:kennedy-john-f]
+  - id: cal.1963-11-14.foreign-aid-6
+    when: Nov. 14
+    date: '1963-11-14'
+    place: washington
+    thread: foreign-aid
+    also: [latin-america]
+    c: 'Senate on the aid bill: by voice, adopts Gruening''s limit on Latin American military aid to prior commitments, U.S. security or guarding Alliance governments against military overthrow; Dirksen''s bar on Yugoslavia until American claims are settled; Jack Miller''s $5 million cap on FAO dues and a clarification; and Cooper''s review committees, 79–1 (R 30–0, D 49–1).{1} Aid officials say the Gruening limit will not damp current programs; the committee bill had already lowered the ceiling on Latin American military aid from $57.5 million to $50 million.{2}'
+    n: 'Daily Digest, [109 Cong. Rec. D549](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=547) (Nov. 14, 1963). [[w.cq-weekly-report]], Nov. 22, 1963, 2026, 2029–30. Names: Gruening, Morse, Dirksen, Jack Miller, Cooper.'
+    src:
+      c: d8b158cd
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=547: 1'
+        - 'w.cq-weekly-report Nov. 22, 1963, 2026, 2029–30: 1, 2'
+    tags: [name:gruening-ernest, name:morse-wayne, name:dirksen-everett, name:miller-jack-r, name:cooper-john-sherman]
+  - id: cal.1963-11-14.foreign-aid-2
+    when: Nov. 14
+    date: '1963-11-14'
+    place: washington
+    thread: foreign-aid
+    also: [latin-america]
+    c: 'Senate rejects Morse''s junta amendment, 11–78 (R 2–29, D 9–49); his bar on aid after June 1965 without self-help reforms, 29–56 (R 11–19, D 18–37); and his substitute of the House bill, 15–68 (R 3–27, D 12–41). Fulbright: further tying the President''s hands "very unwise"; State might "live with" the junta language but did not like it.{1} Morse says the junta language was worked out with State, which found it acceptable.{2}'
+    n: 'Daily Digest, [109 Cong. Rec. D549](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=547) (Nov. 14, 1963). [[w.cq-weekly-report]], Nov. 22, 1963, 2026, 2030, 2059. See [[cal.1963-11-14.foreign-aid-6]]. Names: Morse, Fulbright.'
+    src:
+      c: 706c9f5c
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=547: 1'
+        - 'w.cq-weekly-report Nov. 22, 1963, 2026, 2030, 2059: 1, 2'
+    tags: [name:morse-wayne, name:fulbright-j-william]
+  - id: cal.1963-11-14.foreign-aid-7
+    when: Nov. 14
+    date: '1963-11-14'
+    place: washington
+    thread: foreign-aid
+    c: 'Morse, later in the day on the Senate floor, answers the President''s press conference: Kennedy spoke "more in wrath than with logic" and should care less who gets the blame and more for the reforms the Senate is writing in.'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2026. Names: Morse.'
+    tags: [name:morse-wayne, name:kennedy-john-f]
+  - id: cal.1963-11-14.trade
+    when: Nov. 14
+    date: '1963-11-14'
+    place: washington
+    thread: trade
+    also: [foreign-aid, soviet-union]
+    c: 'Senate night session. Mundt moves to bar the Export-Import Bank from guaranteeing or extending credit for grain to any Communist country, aimed at the Russian wheat sale; Fulbright: it has no place in the bill. Mansfield''s motion to table fails, 40–46 (R 6–24, D 34–22); the GOP leaders oppose him; he moves to adjourn, carried 68–17 (R 17–13, D 51–4).{1} The Export-Import Bank had already underwritten a private sale of corn to Hungary.{2}'
+    n: 'Daily Digest, [109 Cong. Rec. D550](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=548) (Nov. 14, 1963). [[w.cq-weekly-report]], Nov. 22, 1963, 2026–27, 2059. Names: Mundt, Fulbright, Mansfield.'
+    src:
+      c: 114cadb7
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=548: 1'
+        - 'w.cq-weekly-report Nov. 22, 1963, 2026–27, 2059: 1, 2'
+    tags: [name:mundt-karl-e, name:fulbright-j-william, name:mansfield-mike]
+  - id: cal.1963-11-14.defense
+    when: Nov. 14
+    date: '1963-11-14'
+    place: washington
+    thread: defense
+    c: 'House Appropriations reports H.R. 9139, military construction (H. Rept. 901): cuts $314,207,000 from construction and $89,229,000 from family housing, refusing relocatable houses and USAHOMEs; $10,547,000 to sharpen Key West''s watch on Cuba; a radiation laboratory at Aberdeen; a radio station moved to Sugar Grove, W.Va.{1} For the first time all family housing funds are in one bill; $40,141,000 is trimmed from the authorization. Cuts in relocatable houses ($17,175,000) and USAHOMEs ($22,966,000), designed to save gold and space, are made "solely" for lack of experience.{2}'
+    n: Daily Digest, [109 Cong. Rec. D551](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=549) (Nov. 14, 1963). [[w.cq-weekly-report]], Nov. 22, 1963, 2031.
+    src:
+      c: f7ea9f2b
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=549: 1'
+        - 'w.cq-weekly-report Nov. 22, 1963, 2031: 1, 2'
+  - id: cal.1963-11-14.trade-2
+    when: Nov. 14
+    date: '1963-11-14'
+    place: washington
+    thread: trade
+    c: House passes H.R. 8864 to carry out the International Coffee Agreement for two years, 181–144 (R 18–118, D 163–26), after rejecting Alger's recommittal; adds Sullivan's call for data on prices; rejects Halpern's five-cent ceiling and Findley's certification that prices would not rise. To the Senate.{1} The bill requires an annual report to Congress from 1965 with the general level of coffee prices, holds the American share of administration to 20 percent and runs to Oct. 1, 1965. Findley's amendment fails 59–81 standing.{2}
+    n: 'Daily Digest, [109 Cong. Rec. D551](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=549) (Nov. 14, 1963). [[w.cq-weekly-report]], Nov. 22, 1963, 2033. Names: Alger, Sullivan, Halpern, Findley. Check: the chart, 2062, gives 181–144, the story, 2033, 182–144; the chart is followed.'
+    src:
+      c: 1e6fc2c7
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=549: 1'
+        - 'w.cq-weekly-report Nov. 22, 1963, 2033: 1, 2'
+    tags: [name:alger-bruce-r, name:sullivan-leonor-k, name:halpern-seymour, name:findley-paul]
+  - id: cal.1963-11-14.trade-3
+    when: Nov. 14
+    date: '1963-11-14'
+    place: washington
+    thread: trade
+    c: 'House debate on coffee: opponents say prices to Americans will rise despite Kennedy''s assurances and that a treaty bypassed the House; supporters mostly argue the Senate''s ratification binds the country. Mills: the amendments might force rationing and restrict the President.'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2033. See [[cal.1963-11-14.trade-2]]. Names: Kennedy, Mills.'
+    tags: [name:kennedy-john-f, name:mills-wilbur-d]
+  - id: cal.1963-11-14.labor
+    when: Nov. 14
+    date: '1963-11-14'
+    place: new-york-city
+    thread: labor
+    also: [jobs-and-wages]
+    c: 'The AFL-CIO''s fifth biennial convention opens at the Americana Hotel, New York, about 1,200 delegates. Meany: automation is "a curse to society" that could bring national catastrophe.'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2034. Names: Meany.'
+    tags: [name:meany-george, city:new-york-city]
+  - id: cal.1963-11-14.goldwater-2
+    when: Nov. 14
+    date: '1963-11-14'
+    place: pittsburgh
+    thread: goldwater
+    also: [elections-1964]
+    c: 'Pittsburgh, a press conference. Goldwater: Rockefeller''s Nov. 13 charges were "90 percent wrong"; he never advocated abolishing the income tax, leaving the UN or national right-to-work, and Rockefeller misstated his views on the TVA, foreign aid and farm supports.'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2044. Names: Goldwater, Rockefeller.'
+    tags: [name:goldwater-barry-m, name:rockefeller-nelson]
+  - id: cal.1963-11-14.cambodia
+    when: Nov. 14
+    date: '1963-11-14'
+    place: washington
+    thread: cambodia
+    also: [foreign-aid]
+    part_of: cal.1963-11-14.vietnam-force-levels
+    c: 'News conference, on Cambodia''s threat to refuse aid, which Kennedy calls serious: Kennedy hopes Sihanouk will not give up the independence fought for over years at a dangerous point; it would be foolish; in the long run, he judges, Sihanouk will protect it.'
+    n: '[1963 Pub. Papers 845](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=903) (Nov. 14, 1963). [[w.cq-weekly-report]], Nov. 22, 1963, 2047. See [[cal.1963-11-14.vietnam-force-levels]]. Names: Kennedy, Sihanouk.'
+    tags: [name:kennedy-john-f, name:norodom-sihanouk]
+  - id: cal.1963-11-14.congress
+    when: Nov. 14
+    date: '1963-11-14'
+    place: washington
+    thread: congress
+    also: [economy, civil-rights-bill]
+    part_of: cal.1963-11-14.vietnam-force-levels
+    c: 'News conference. Kennedy: both the tax and civil rights bills should pass, delay is unfortunate; civil rights has slowed appropriations; more significant than any legislation sent up in a decade. Kennedy hopes the House acts on civil rights within a month and the tax bill reaches the Senate floor before year-end, lest a civil rights debate delay it.{1} The tax bill has been before Congress nearly a year, civil rights since June; if delay holds the tax bill past the new year the economy will suffer, and he would not want to be responsible.{2}'
+    n: '[1963 Pub. Papers 846](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=904) (Nov. 14, 1963). [[w.cq-weekly-report]], Nov. 22, 1963, 2047, 2049. See [[cal.1963-11-14.vietnam-force-levels]]. Names: Kennedy.'
+    src:
+      c: f3b808ae
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=904: 1'
+        - 'w.cq-weekly-report Nov. 22, 1963, 2047, 2049: 1, 2'
+    tags: [name:kennedy-john-f]
+  - id: cal.1963-11-14.vietnam
+    when: Nov. 14
+    date: '1963-11-14'
+    place: washington
+    thread: vietnam
+    also: [vietnam-saigon]
+    part_of: cal.1963-11-14.vietnam-force-levels
+    c: 'News conference. Kennedy will renew Madam Nhu''s tourist visa and permit her return if she wishes. Harkins, who Kennedy thinks said he had seen Mr. Nhu only three times, had his full confidence and will stay, though some may want him gone.{1} Reports that Harkins has lost his usefulness are "wholly untrue": he saw Diem often, his job being to work with the government in power, as he will with the new one.{2}'
+    n: '[1963 Pub. Papers 846](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=904) (Nov. 14, 1963). [[w.cq-weekly-report]], Nov. 22, 1963, 2047–48. See [[cal.1963-11-14.vietnam-force-levels]]. Names: Kennedy, Harkins, Diem, Madam Nhu.'
+    src:
+      c: d43f3b80
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=904: 1'
+        - 'w.cq-weekly-report Nov. 22, 1963, 2047–48: 1, 2'
+    tags: [name:kennedy-john-f, name:harkins-paul-d, name:ngo-dinh-nhu, name:ngo-dinh-diem]
+  - id: cal.1963-11-14.foreign-aid-4
+    when: Nov. 14
+    date: '1963-11-14'
+    place: washington
+    thread: foreign-aid
+    part_of: cal.1963-11-14.vietnam-force-levels
+    c: 'News conference: "the worst attack on foreign aid that we have seen since the beginning of the Marshall Plan." Presidents and candidates of both parties, Nixon, Stevenson, Dewey and Rockefeller among them, have recognized it; ending it would be a great mistake; a billion dollars less than the average since 1947 is asked.'
+    n: '[1963 Pub. Papers 847](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=905) (Nov. 14, 1963). [[w.cq-weekly-report]], Nov. 22, 1963, 2048. See [[cal.1963-11-14.vietnam-force-levels]]. Names: Kennedy, Nixon, Stevenson, Dewey, Rockefeller, Eisenhower, Truman.'
+    tags: [name:kennedy-john-f, name:nixon-richard-m, name:stevenson-adlai-e, name:dewey-thomas-e, name:rockefeller-nelson, name:eisenhower-dwight-d, name:truman-harry-s]
+  - id: cal.1963-11-14.foreign-aid-5
+    when: Nov. 14
+    date: '1963-11-14'
+    place: washington
+    thread: foreign-aid
+    also: [indonesia, middle-east-yemen]
+    part_of: cal.1963-11-14.vietnam-force-levels
+    c: 'News conference: aid to Indonesia is suspended (State after: only a large new program); a ban over Malaysia may be out of date in three months. UAR aid is mostly surplus food; withdrawal from Yemen has been slow, with further steps due by January; the Senate''s finding would weaken the President''s hand with the UAR and provoke proud nations to cut the tie.{1} Effort by the United States and others has kept Saudi Arabia and the UAR out of conflict; a quiet word may fail, but threats of cutoff tempt proud, nationalist states to say "Cut it off," as cutting off the Aswan Dam produced the opposite result.{2}'
+    n: '[1963 Pub. Papers 849](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=907) (Nov. 14, 1963). [[w.cq-weekly-report]], Nov. 22, 1963, 2049. See [[cal.1963-11-14.vietnam-force-levels]]. Names: Kennedy.'
+    src:
+      c: 0cac25ca
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=907: 1'
+        - 'w.cq-weekly-report Nov. 22, 1963, 2049: 1, 2'
+    tags: [name:kennedy-john-f]
+  - id: cal.1963-11-14.latin-america-argentina
+    when: Nov. 14
+    date: '1963-11-14'
+    place: washington
+    thread: latin-america-argentina
+    also: [oil, latin-america-peru]
+    part_of: cal.1963-11-14.vietnam-force-levels
+    c: 'News conference: Harriman has discussed with Argentina the oil companies; a sovereign state may act within its borders but must compensate equitably; the government faces staggering problems after a junta and Peronism, and annulment was an election promise; Kennedy is concerned about oil in Argentina and Peru.'
+    n: '[1963 Pub. Papers 850](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=908) (Nov. 14, 1963). [[w.cq-weekly-report]], Nov. 22, 1963, 2049. See [[cal.1963-11-14.vietnam-force-levels]]. Names: Kennedy, Harriman.'
+    tags: [name:kennedy-john-f, name:harriman-w-averell]
+  - id: cal.1963-11-14.latin-america
+    when: Nov. 14
+    date: '1963-11-14'
+    place: washington
+    thread: latin-america
+    part_of: cal.1963-11-14.vietnam-force-levels
+    c: 'News conference: Kennedy has never heard of the idea, reported that day, of bringing Eastern Europe and the Soviet Union into the Alliance for Progress; it is not proposed; the Charter of Punta del Este rests on free societies.'
+    n: '[1963 Pub. Papers 852](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=910) (Nov. 14, 1963). [[w.cq-weekly-report]], Nov. 22, 1963, 2050. See [[cal.1963-11-14.vietnam-force-levels]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1963-11-14.latin-america-2
+    when: Nov. 14
+    date: '1963-11-14'
+    place: washington
+    thread: latin-america
+    also: [latin-america-dominican-republic, latin-america-honduras]
+    part_of: cal.1963-11-14.vietnam-force-levels
+    c: 'News conference: on recognizing the new regimes of the Dominican Republic and Honduras, talks go on with both about elections and who would govern; the OAS voted 18–1 to meet on coups; Peru''s junta was recognized on assurance of elections, which it held fairly.'
+    n: '[1963 Pub. Papers 851](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=909) (Nov. 14, 1963). [[w.cq-weekly-report]], Nov. 22, 1963, 2050. See [[cal.1963-11-14.vietnam-force-levels]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1963-11-14.elections-1964
+    when: Nov. 14
+    date: '1963-11-14'
+    place: washington
+    thread: elections-1964
+    part_of: cal.1963-11-14.vietnam-force-levels
+    c: 'News conference: a Republican would not look forward to campaigning against Margaret Chase Smith in New Hampshire or for President, "very formidable"; Kennedy is satisfied with Philadelphia because Tate was elected.'
+    n: '[1963 Pub. Papers 848](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=906) (Nov. 14, 1963). [[w.cq-weekly-report]], Nov. 22, 1963, 2048–49. See [[cal.1963-11-14.vietnam-force-levels]]. Names: Kennedy, Margaret Chase Smith, Tate, Bailey.'
+    tags: [name:kennedy-john-f, name:smith-margaret-chase, name:tate-james-h-j, name:john-m-bailey, state:pa]
+  - id: cal.1963-11-14.baker
+    when: Nov. 14
+    date: '1963-11-14'
+    place: washington
+    thread: baker
+    also: [congress]
+    part_of: cal.1963-11-14.vietnam-force-levels
+    c: 'News conference: the Korth and Baker cases differ; some always cannot stand the pressure of opportunity, and what counts is the action taken, which has been vigorous; Washington''s standards compare favorably with some elsewhere; Baker is under investigation, and others may be.'
+    n: '[1963 Pub. Papers 850](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=908) (Nov. 14, 1963). [[w.cq-weekly-report]], Nov. 22, 1963, 2050. See [[cal.1963-11-14.vietnam-force-levels]]. Names: Kennedy, Korth, Baker.'
+    tags: [name:kennedy-john-f, name:korth-fred, name:baker-robert-g]
+  - id: cal.1963-11-14.medicare
+    when: Nov. 14
+    date: '1963-11-14'
+    place: washington
+    thread: medicare
+    part_of: cal.1963-11-14.vietnam-force-levels
+    c: 'News conference: hospital insurance will not pass this year but, Kennedy thinks, will next; Kennedy will meet Anderson and Javits on the citizens'' committee''s bipartisan plan, which recognizes Social Security and has given the bill new life.'
+    n: '[1963 Pub. Papers 849](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=907) (Nov. 14, 1963). [[w.cq-weekly-report]], Nov. 22, 1963, 2049. See [[cal.1963-11-14.vietnam-force-levels]]. Names: Kennedy, Anderson, Javits.'
+    tags: [name:kennedy-john-f, name:anderson-clinton-p, name:javits-jacob-k]
+  - id: cal.1963-11-14.soviet-union-2
+    when: Nov. 14
+    date: '1963-11-14'
+    place: washington
+    thread: soviet-union
+    also: [defense]
+    part_of: cal.1963-11-14.vietnam-force-levels
+    c: 'News conference: 26 percent of the Soviet Union is closed to Americans, and the same share of the United States to Soviet diplomats; it would change if theirs did. Limits on Bloc military attachés guard the nuclear forces, as the Defense Department strongly urged.'
+    n: '[1963 Pub. Papers 848](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=906) (Nov. 14, 1963). [[w.cq-weekly-report]], Nov. 22, 1963, 2049. See [[cal.1963-11-14.vietnam-force-levels]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1963-11-14.defense-soviet-forces
+    when: Nov. 14
+    date: '1963-11-14'
+    place: washington
+    thread: defense-soviet-forces
+    also: [defense-abm]
+    part_of: cal.1963-11-14.vietnam-force-levels
+    c: 'News conference, on the anti-missile missile Moscow showed last week: both sides have one; neither has solved saturation by a whole arsenal with decoys.'
+    n: '[1963 Pub. Papers 851](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=909) (Nov. 14, 1963). [[w.cq-weekly-report]], Nov. 22, 1963, 2050. See [[cal.1963-11-14.vietnam-force-levels]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1963-11-14.trade-4
+    when: Nov. 14
+    date: '1963-11-14'
+    place: washington
+    thread: trade
+    also: [soviet-union]
+    part_of: cal.1963-11-14.vietnam-force-levels
+    c: 'News conference: the Export-Import Bank will do no more for the Russian wheat than for a friendly country; the deal stands on its own, worth about $200 million to the balance of payments, but Barghoorn''s arrest has damaged the atmosphere trade needs.{1} Asked whether an unsatisfactory Barghoorn case would stop the wheat deal, he will not say: the way to get Barghoorn out is to confine his remarks.{2}'
+    n: '[1963 Pub. Papers 848](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=906) (Nov. 14, 1963). [[w.cq-weekly-report]], Nov. 22, 1963, 2048–51. See [[cal.1963-11-14.vietnam-force-levels]]. Names: Kennedy, Barghoorn.'
+    src:
+      c: 42a97a64
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=906: 1'
+        - 'w.cq-weekly-report Nov. 22, 1963, 2048–51: 1, 2'
+    tags: [name:kennedy-john-f, name:barghoorn-frederick-c]
+  - id: cal.1963-11-14.berlin-and-vienna-2
+    when: Nov. 14
+    date: '1963-11-14'
+    place: washington
+    thread: berlin-and-vienna
+    also: [soviet-union]
+    part_of: cal.1963-11-14.vietnam-force-levels
+    c: 'News conference: the autobahn dispute is a continuing one over years; the United States will keep its rights in Berlin and expects difficulties, as the Soviet Union may; it will not be tied to the wheat sale.'
+    n: '[1963 Pub. Papers 851](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=909) (Nov. 14, 1963). [[w.cq-weekly-report]], Nov. 22, 1963, 2050. See [[cal.1963-11-14.vietnam-force-levels]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1963-11-14.soviet-union-culture
+    when: Nov. 14
+    date: '1963-11-14'
+    place: washington
+    thread: soviet-union-culture
+    part_of: cal.1963-11-14.vietnam-force-levels
+    c: 'News conference: the talks on renewing the cultural exchange agreement, due the next Tuesday, are postponed; no program is possible when an innocent man with no intelligence mission is arrested without means of defense.'
+    n: '[1963 Pub. Papers 848](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=906) (Nov. 14, 1963). [[w.cq-weekly-report]], Nov. 22, 1963, 2048. See [[cal.1963-11-14.vietnam-force-levels]]. Names: Kennedy, Barghoorn.'
+    tags: [name:kennedy-john-f, name:barghoorn-frederick-c]
+  - id: cal.1963-11-14.civil-rights-bill
+    when: Nov. 14
+    date: '1963-11-14'
+    place: washington
+    thread: civil-rights-bill
+    part_of: cal.1963-11-14.vietnam-force-levels
+    c: 'News conference: of a Republican commitment to the House compromise bill, Kennedy would not speak for them; a substantial part bears their language; it cannot pass, or survive the floor, without bipartisan support.'
+    n: '[1963 Pub. Papers 852](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=910) (Nov. 14, 1963). [[w.cq-weekly-report]], Nov. 22, 1963, 2050. See [[cal.1963-11-14.vietnam-force-levels]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1963-11-14.court
+    when: Nov. 14
+    date: '1963-11-14'
+    place: washington
+    thread: court
+    also: [confirmations]
+    part_of: cal.1963-11-14.vietnam-force-levels
+    c: 'News conference: asked about the Bar''s opposition to David Rabinovitz for a Wisconsin district judgeship, Kennedy is for Rabinovitz "all the way"; the Bar is not infallible: Brandeis was much opposed.'
+    n: '[1963 Pub. Papers 852](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=910) (Nov. 14, 1963). [[w.cq-weekly-report]], Nov. 22, 1963, 2050. See [[cal.1963-11-14.vietnam-force-levels]]. Names: Kennedy, Rabinovitz, Brandeis.'
+    tags: [name:kennedy-john-f, name:david-rabinovitz, state:wi]
+  - id: cal.1963-11-14.trade-5
+    when: Nov. 14
+    date: '1963-11-14'
+    place: washington
+    thread: trade
+    also: [oil]
+    part_of: cal.1963-11-14.vietnam-force-levels
+    c: News conference. Told that New England's Senators met that day in Edward Kennedy's office to renew their appeal on wool and residual oil, Kennedy says woolen imports rose from about 15 to 22 or 23 percent, and Venezuela's need weighs on oil against the coal industry.
+    n: '[1963 Pub. Papers 853](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=911) (Nov. 14, 1963). [[w.cq-weekly-report]], Nov. 22, 1963, 2051. See [[cal.1963-11-14.vietnam-force-levels]]. Names: Kennedy, Edward Kennedy.'
+    tags: [name:kennedy-john-f, name:kennedy-edward-m]
+  - id: cal.1963-11-14.state-and-city-finance
+    when: Nov. 14
+    date: '1963-11-14'
+    place: michigan
+    thread: state-and-city-finance
+    part_of: cal.1963-11-14.state-and-city-finance-mi
+    c: Michigan, on the failed fiscal program. Romney, who had threatened not to run again if Republicans did not pass the program, says the threat was a test that "didn't make any difference"; he has not decided.
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2045. See [[cal.1963-11-14.state-and-city-finance-mi]]. Names: Romney.'
+    tags: [name:romney-george-w]
+  - id: cal.1963-11-14.vietnam-force-levels-2
+    when: Nov. 14
+    date: '1963-11-14'
+    place: washington
+    thread: vietnam-force-levels
+    also: [foreign-aid, china, soviet-union, civil-rights-bill]
+    part_of: cal.1963-11-14.vietnam-force-levels
+    c: News conference. Barghoorn was held for days without the United States being told and has had no visit; universities and private bodies are alarmed about taking part in exchanges. Seizing Americans to swap them or win concessions "will not be successful." China's policies make the tension, with India, its southern neighbors and even other Communist states. Honolulu, with Lodge, Harkins and McNamara, is to weigh American and aid policy under the new government; Lodge comes to Washington afterward.
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2047. See [[cal.1963-11-14.vietnam-force-levels]]. Names: Kennedy, Barghoorn, Lodge, Harkins, McNamara.'
+    tags: [name:kennedy-john-f, name:barghoorn-frederick-c, name:lodge-henry-cabot, name:harkins-paul-d, name:mcnamara-robert-s]
+  - id: cal.1963-11-14.conservation-2
+    when: Nov. 14
+    date: '1963-11-14'
+    place: washington
+    thread: conservation
+    part_of: cal.1963-11-14.conservation
+    c: 'House Interior on H.R. 3846. Of the States'' share, 40 percent goes equally and 60 percent by need, no State above 7 percent; the federal share follows visitor-days. Up to $2.5 billion over 25 years. Eleven members object, chiefly to user fees: Haley, Roberts, Edmondson, Baring, Westland, Morton, Burton, Wharton, Skubitz, Abele and Berry. Backers count 46 governors or their agencies.'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2036–37. See [[cal.1963-11-14.conservation]]. Names: Haley, Roberts, Edmondson, Baring, Westland, Morton, Burton, Wharton, Skubitz, Abele, Berry.'
+    tags: [name:haley-james-a, name:roberts-kenneth-a, name:edmondson-edmond-a, name:baring-walter-s-jr, name:westland-alfred-j, name:morton-rogers-c-b, name:burton-laurence-j, name:wharton-james-e, name:skubitz-joe, name:abele-homer-e, name:berry-ellis-y]
+  - id: cal.1963-11-14.conservation-3
+    when: Nov. 14
+    date: '1963-11-14'
+    place: washington
+    thread: conservation
+    part_of: cal.1963-11-14.conservation
+    c: 'House Interior on H.R. 3846: the report. The majority: park and forest use up 221 percent since 1946 against a 27 percent rise in population; buy before prices soar or the land is taken for other uses. Aspinall''s original bill shared 20 percent of State money equally and matched 30 percent federally; the committee makes them 40 and 50. The minority also objects to denying federal agencies authority to develop land and to leaving the normal authorization procedure for a trust fund.'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2037, 2038. See [[cal.1963-11-14.conservation]]. Names: Aspinall.'
+    tags: [name:aspinall-wayne-n]
+  - id: cal.1963-11-14.defense-2
+    when: Nov. 14
+    date: '1963-11-14'
+    place: washington
+    thread: defense
+    part_of: cal.1963-11-14.defense
+    c: House Appropriations on H.R. 9139. The report stresses operating forces and missiles, chiefly Minuteman sites, cuts projects of excessive cost and extra officer clubs and exchanges, holds overseas spending to $183 million because of the gold outflow, and criticizes the services' hospital planning. It grants the Aberdeen laboratory on condition that further nuclear facility requests follow a study of existing ones.
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2031, 2032. See [[cal.1963-11-14.defense]].'
+  - id: cal.1963-11-14.congress-2
+    when: Nov. 14
+    date: '1963-11-14'
+    place: washington
+    thread: congress
+    also: [economy, civil-rights-bill]
+    part_of: cal.1963-11-14.vietnam-force-levels
+    c: News conference. Kennedy on the session. By the time Congress goes home next summer it will have a record in education, mental health, taxes and civil rights, "however dark it looks now"; "Westward look the land is bright."
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2049. See [[cal.1963-11-14.congress]]. Names: Kennedy.'
     tags: [name:kennedy-john-f]
   - id: cal.1963-11-15.foreign-aid
     when: Nov. 15
@@ -4604,12 +5206,13 @@ entries:
     also: [elections-1964]
     follows:
       - cal.1963-11-15.goldwater-4
-    c: 'Pittsburgh, the Penn-Sheraton, the Harvard Business School''s alumni. Goldwater: "Millions of new jobs are lost in the limbo of investments not made, risks not taken, enterprise not dared."'
-    n: '[[w.white-suite-3505]], 240 (the dinner speech; the question on his delay was put at a press conference beforehand). The order: after [[cal.1963-11-15.goldwater-4]], [[w.white-suite-3505]], 240 (the press conference "beforehand"). Names: Goldwater.'
+    c: 'Pittsburgh, the Penn-Sheraton, the Harvard Business School''s alumni. Goldwater: "Millions of new jobs are lost in the limbo of investments not made, risks not taken, enterprise not dared."{1} He warns of "a growing economic isolationism"; a free economy cannot flourish under "a heavy-handed government," and the steel dispute has major industries pricing while they look over their shoulders at Washington.{2} Spending and taxing sap vitality; millions of jobs are lost in investments not made for want of confidence; Congress, doubting the executive''s thrift, must tie a tax cut to a spending cut.{3}'
+    n: '[[w.white-suite-3505]], 240 (the dinner speech; the question on his delay was put at a press conference beforehand); [[w.cq-weekly-report]], Nov. 22, 1963, 2044–45. The order: after [[cal.1963-11-15.goldwater-4]], [[w.white-suite-3505]], 240 (the press conference "beforehand"). Names: Goldwater.'
     src:
-      c: bd4c33aa
+      c: d76458fb
       rows:
-        - 'w.white-suite-3505 240: all'
+        - 'w.white-suite-3505 240: 1'
+        - 'w.cq-weekly-report Nov. 22, 1963, 2044–45: 2, 3'
     tags: [name:goldwater-barry-m, state:pa, city:pittsburgh, a:place:pittsburgh]
     time_range:
       - 1963-11-16T00:00Z
@@ -6230,16 +6833,194 @@ entries:
     c: 'Annual college facility grants by state under H.R. 6143, by CQ''s table: Rhode Island $1,118,426; South Carolina $2,960,832; South Dakota $1,058,718; Tennessee $4,706,628; Texas $11,802,490; Utah $1,909,579; Vermont $638,720; Virginia $4,295,253; Washington $4,068,679; West Virginia $2,612,611; Wisconsin $5,440,542; Wyoming $458,392; District of Columbia $1,308,941; American Samoa $11,068; Guam $55,162; Puerto Rico $2,029,797; Virgin Islands $20,411.'
     n: '[[w.cq-weekly-report]], Nov. 15, 1963, 2004. Undergraduate / community college: Rhode Island 892,036/226,390, South Carolina 2,130,572/830,260, South Dakota 792,619/266,099, Tennessee 3,483,612/1,223,016, Texas 9,346,383/2,456,107, Utah 1,554,744/354,835, Vermont 496,949/141,771, Virginia 3,257,456/1,037,797, Washington 3,245,137/823,542, West Virginia 1,843,784/768,827, Wisconsin 4,121,910/1,318,632, Wyoming 356,871/101,521, District of Columbia 1,214,571/94,370, American Samoa 9,172/1,896, Guam 37,664/17,498, Puerto Rico 1,532,649/497,148, Virgin Islands 13,748/6,663. See [[cal.1963-11-06.school-aid]].'
     tags: [state:ri, state:sc, state:sd, state:tn, state:tx, state:ut, state:vt, state:va, state:wa, state:wv, state:wi, state:wy]
+  - id: cal.1963-11-15.congress-8
+    when: Nov. 15
+    date: '1963-11-15'
+    place: washington
+    thread: congress
+    also: [atomic-power]
+    c: 'House Appropriations reports H.R. 9140, public works and atomic energy: $978,472,700 for water projects, 18 new Corps starts beyond the 41 proposed; a Portland, Me., channel cut to 40 feet and $1 million; Oroville cut $3,445,000; Pacific intertie money halved or cut and tied to S. 1007; no new construction of lines before it.{1} The Oroville cut, to the federal 2 7/8 percent rate in place of the 3 1/2 percent first agreed with California, saves about $4.6 million. No 15 new budgeted positions; the Corps absorbs 10 percent of the 1962 pay increase and the Reclamation Bureau part of the scheduled one.{2}'
+    n: Daily Digest, [109 Cong. Rec. D553](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=551) (Nov. 15, 1963). [[w.cq-weekly-report]], Nov. 22, 1963, 2024.
+    src:
+      c: f16a0f37
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=551: 1'
+        - 'w.cq-weekly-report Nov. 22, 1963, 2024: 1, 2'
+  - id: cal.1963-11-15.atomic-power
+    when: Nov. 15
+    date: '1963-11-15'
+    place: washington
+    thread: atomic-power
+    also: [testing]
+    c: 'House Appropriations on the AEC: $33.5 million off reactor development, no aid to utilities building power reactors, now competitive where fuel is dear; basic nuclear engineering deleted; civilian nuclear explosives cut a third, delays to be expected from the test ban. Canal Zone language lets special-purpose foreign currencies pay for other uses.{1} The committee drops $3 million and $12 million of planned help to utilities, holds physical research, biology and medicine near fiscal 1963 and halves the increases for research contracts. No Panama Canal Co. property may pass except to a federal agency without the approval of the two Appropriations Committees.{2}'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2024–25. See [[cal.1963-11-15.congress-8]].'
+    src:
+      c: 7655f2b4
+      rows:
+        - 'w.cq-weekly-report Nov. 22, 1963, 2024–25: 1, 2'
+  - id: cal.1963-11-15.labor
+    when: Nov. 15
+    date: '1963-11-15'
+    place: new-york-city
+    thread: labor
+    also: [economy, jobs-and-wages]
+    c: 'Kennedy to the AFL-CIO at New York: "the right to have a job" in prosperity is "the real right to work issue in 1963"; 4 million out of work is the billion workdays lost last year "an intolerable waste"; 10 million more jobs needed in 2 1/2 years; the $11 billion tax cut is the chief step against recession.{1} He opens with Goldwater, who he read had asked labor''s support before 2,000 cheering Illinois businessmen.{2}'
+    n: '[1963 Pub. Papers 855](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=913) (Nov. 15, 1963). [[w.cq-weekly-report]], Nov. 22, 1963, 2053–54. See [[cal.1963-11-14.labor]]. Names: Kennedy.'
+    src:
+      c: 0f22f98a
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=913: 1'
+        - 'w.cq-weekly-report Nov. 22, 1963, 2053–54: 1, 2'
+    tags: [name:kennedy-john-f, city:new-york-city]
+  - id: cal.1963-11-15.labor-2
+    when: Nov. 15
+    date: '1963-11-15'
+    place: new-york-city
+    thread: labor
+    also: [civil-rights-bill, medicare]
+    c: 'Kennedy to the AFL-CIO: civil rights important, but no one gains at a lunch counter without money; those who oppose his job programs offer none, "and I do not believe that selling the TVA" is one; Ways and Means hearings on aged hospital insurance are due, and Congress should not go home without it.{1} Eight million who have not finished high school enter the labor market in the 1960s; the best schools are of no avail without jobs. Prosperity must serve schools, cities, youth, health and the aged. Congress should stay until the hospital bill passes, next summer if not before Christmas.{2}'
+    n: '[1963 Pub. Papers 855](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=913) (Nov. 15, 1963). [[w.cq-weekly-report]], Nov. 22, 1963, 2054–55. See [[cal.1963-11-15.labor]]. Names: Kennedy.'
+    src:
+      c: abd9e121
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=913: 1'
+        - 'w.cq-weekly-report Nov. 22, 1963, 2054–55: 1, 2'
+    tags: [name:kennedy-john-f, ok:fields-time]
+  - id: cal.1963-11-15.labor-3
+    when: Nov. 15
+    date: '1963-11-15'
+    place: new-york-city
+    thread: labor
+    also: [latin-america, foreign-aid]
+    c: 'Kennedy to the AFL-CIO: asks why the Soviet Union, with half the wealth, puts as much into Cuba as the United States into all Latin America; a recession in 1964 would undo the leader of the West; a million Americans serve abroad; asks the federation''s help "not next year but now."{1} He thanks Meany and the federation for backing free labor abroad, and notes a $10 million housing project the AFL-CIO is building in Mexico.{2}'
+    n: '[1963 Pub. Papers 855](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=913) (Nov. 15, 1963). [[w.cq-weekly-report]], Nov. 22, 1963, 2054–55. See [[cal.1963-11-15.labor]]. Names: Kennedy.'
+    src:
+      c: 1c3f37b0
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=913: 1'
+        - 'w.cq-weekly-report Nov. 22, 1963, 2054–55: 1, 2'
+    tags: [name:kennedy-john-f]
+  - id: cal.1963-11-15.goldwater-6
+    when: Nov. 15
+    date: '1963-11-15'
+    thread: goldwater
+    also: [conservation]
+    c: 'Richard Fulton makes public letters in which Goldwater declines to debate selling the TVA ("Time will deny me the pleasure"), and challenges Goldwater to a two-year moratorium on debating the Central Arizona Project. Goldwater: Arizona can finance it; Fulton asks why Goldwater then sponsors it.{1} Goldwater has denied any great likeness between TVA and the Arizona project.{2}'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2045. See [[cal.1963-10-28.elections-1964-goldwater]]. Names: Fulton, Goldwater.'
+    src:
+      c: efedd48e
+      rows:
+        - 'w.cq-weekly-report Nov. 22, 1963, 2045: 1, 2'
+    tags: [name:fulton-richard-h, name:goldwater-barry-m]
+  - id: cal.1963-11-15.elections-1964-25
+    when: Nov. 15
+    date: '1963-11-15'
+    thread: elections-1964
+    c: 'Romney, asked how the tax defeat affects a dark-horse Presidential run: "I don''t know and I don''t care."'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2045. Names: Romney.'
+    tags: [name:romney-george-w, state:mi]
+  - id: cal.1963-11-15.foreign-aid-2
+    when: Nov. 15
+    date: '1963-11-15'
+    place: washington
+    thread: foreign-aid
+    also: [vietnam-force-levels]
+    part_of: cal.1963-11-15.foreign-aid
+    c: 'The Senate''s aid bill, on development: aid to South Vietnam "to further the objectives of victory" and the Americans'' return home; projects need the recipient''s resources and private participation; $950 million loans at 3/4 of 1 percent, then 2; the $1.5 billion standing authorization for 1965 and 1966 repealed; no technical program past seven years; $225 million grants; guarantee ceiling $1.3 billion to $2.5 billion, Latin American housing $60 million to $150 million; development grants for population research and control.'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2028. See [[cal.1963-11-15.foreign-aid]].'
+    tags: [topic:foreign-aid]
+  - id: cal.1963-11-15.foreign-aid-3
+    when: Nov. 15
+    date: '1963-11-15'
+    place: washington
+    thread: foreign-aid
+    also: [latin-america]
+    part_of: cal.1963-11-15.foreign-aid
+    c: 'The Senate''s aid bill, on the Alliance and arms: Alliance grants cut to $75 million; $25 million a year in local currency for cooperatives; no aid to a government that overthrew an elected one, unless the President waives; no new authorizations from fiscal 1966 until country review committees report; military grants $1 billion, Latin America $50 million, $25 million of it for an OAS force; arms to Africa capped at $25 million, for internal security only if reported to Congress; $380 million supporting assistance, $175 million contingency.'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2029, 2028. See [[cal.1963-11-15.foreign-aid]].'
+  - id: cal.1963-11-15.foreign-aid-4
+    when: Nov. 15
+    date: '1963-11-15'
+    place: washington
+    thread: foreign-aid
+    also: [cuba]
+    part_of: cal.1963-11-15.foreign-aid
+    c: 'The Senate''s aid bill, on restrictions: discourage expropriation; contract nullification and discriminatory taxes count as expropriation, full compensation due, all aid suspended; no waiver for Yugoslavia or other Communists; no aid until Yugoslavia settles American claims; aid bans for countries shipping to Cuba, seizing American fishing boats beyond recognized limits, or preparing aggression; Indonesia only on a finding; no grants to developed nations or for government enterprises private business could supply; $500,000 projects checked by engineers.'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2029. See [[cal.1963-11-15.foreign-aid]].'
+  - id: cal.1963-11-15.foreign-aid-5
+    when: Nov. 15
+    date: '1963-11-15'
+    place: washington
+    thread: foreign-aid
+    also: [europe-and-the-alliance]
+    part_of: cal.1963-11-15.foreign-aid
+    c: 'The Senate''s aid bill, on administration and other laws: projects over $100 million need Congress''s approval; one AID deputy administrator; most-favored-nation treatment for Poland and Yugoslavia when the President finds it important; surplus fish products in Food for Peace from 1965; FAO dues capped at $5 million; $155 million more for the Social Progress Trust Fund; an advisory committee on private enterprise; currencies sold to Americans abroad; Peace Corps and exchanges spared aid cutoffs.'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2029. See [[cal.1963-11-15.foreign-aid]].'
+  - id: cal.1963-11-15.labor-4
+    when: Nov. 15
+    date: '1963-11-15'
+    place: new-york
+    thread: labor
+    also: [elections-1964]
+    part_of: cal.1963-11-15.labor
+    c: 'Kennedy to the AFL-CIO on the record: nuclear weapons on alert doubled, combat divisions up 45 percent, counterinsurgency forces 600; desegregation in hundreds of districts and cities; area redevelopment, public works, training, trade and housing laws; a $1.25 minimum wage, "still much too low"; output $600 billion by January, up $100 billion in three years; 70 million at work. He recalls his election "by a landslide" of 112,000 votes, labor perhaps having helped.'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2053. See [[cal.1963-11-15.labor]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1963-11-15.foreign-aid-6
+    when: Nov. 15
+    date: '1963-11-15'
+    place: washington
+    thread: foreign-aid
+    part_of: cal.1963-11-15.foreign-aid
+    c: 'The Senate on the foreign aid bill. Before passage the Senate rejects, by voice, Stephen Young''s end to military aid to Spain. The bill authorizes $3,702,365,000, against $4.5 billion asked; officials predict winning $3 billion appropriated only with difficulty. It bars aid to Communist countries, Yugoslavia among them, and to aggressors and seizers of U.S. fishing boats. Fulbright could not accept ending military aid to Spain because of the agreements on bases. CQ counts the parties on passage: Republicans 20–7, Democrats 43–10.'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2025–26, 2027, 2060. See [[cal.1963-11-15.foreign-aid]]. Names: Stephen M. Young, Fulbright.'
+    tags: [name:young-stephen-m, name:fulbright-j-william]
+  - id: cal.1963-11-15.foreign-aid-7
+    when: Nov. 15
+    date: '1963-11-15'
+    place: washington
+    thread: foreign-aid
+    part_of: cal.1963-11-15.foreign-aid
+    c: 'The Senate on the foreign aid bill: the debate. In 14 days of debate over three weeks the Senate adopted 28 floor amendments, rejected 13 and cut the committee''s bill $500 million, $300 million of it military, $110 million development loans, $50 million Alliance for Progress. It puts limits on military aid to Latin America and Africa and bars aid to Indonesia unless the national interest requires it. CQ calls it the strongest attack the Senate has made on the program. Administration officials say privately they can live with $3 billion; less would cause serious problems. The request was already cut from an estimate of $4.9 billion.'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2025. See [[cal.1963-11-15.foreign-aid]].'
+  - id: cal.1963-11-15.foreign-aid-8
+    when: Nov. 15
+    date: '1963-11-15'
+    place: washington
+    thread: foreign-aid
+    part_of: cal.1963-11-15.foreign-aid
+    c: 'The Senate on the foreign aid bill: its members. By CQ''s account Gruening was Morse''s lieutenant through the three weeks, with restrictive amendments too from Lausche and Proxmire; Bible, Burdick, Dodd, Ribicoff, Edmondson and Stephen Young often voted for cuts; Southern Democrats split about evenly; the Republican leaders opposed most restrictions.'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2026. See [[cal.1963-11-15.foreign-aid]]. Names: Morse, Gruening, Lausche, Proxmire, Bible, Burdick, Dodd, Ribicoff, Edmondson, Stephen M. Young.'
+    tags: [name:morse-wayne, name:gruening-ernest, name:lausche-frank-j, name:proxmire-william, name:bible-alan-h, name:burdick-quentin-n, name:dodd-thomas-j, name:ribicoff-abraham, name:edmondson-james-h, name:young-stephen-m]
+  - id: cal.1963-11-15.congress-9
+    when: Nov. 15
+    date: '1963-11-15'
+    place: washington
+    thread: congress
+    also: [atomic-power]
+    part_of: cal.1963-11-15.congress-8
+    c: House Appropriations on H.R. 9140. The added starts are Maniece Bayou, Ark.; Redwood City and Tahchevah Creek, Calif.; three Iowa reservoirs; Narraguagus River, Maine; Gloucester, Mass.; Muskegon, Mich.; Chariton River, Mo.; Portsmouth, N.H.; Buffalo and Cayuga Inlet, N.Y.; Swift Creek, N.C.; Conneaut, Ohio; Swinomish Channel and Washougal, Wash.; and Kenosha, Wis.
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2024. See [[cal.1963-11-15.congress-8]].'
+  - id: cal.1963-11-15.labor-5
+    when: Nov. 15
+    date: '1963-11-15'
+    place: new-york-city
+    thread: labor
+    also: [economy, jobs-and-wages]
+    part_of: cal.1963-11-15.labor
+    c: Kennedy to the AFL-CIO, on jobs. Factory earnings average over $100 a week; 2.5 million more are at work; at the late-1950s pace unemployment would be 8 percent. Despite growth faster than all but two European countries it is 5.5 percent, a quarter of the jobless out 15 weeks or more. The expansion, in its 33rd month, has outlasted the average; the tax cut will add nearly $30 billion.
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2053, 2054. See [[cal.1963-11-15.labor]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
   - id: cal.1963-11-16.elections-1964
     when: Nov. 16
     date: '1963-11-16'
     place: st-louis
     thread: elections-1964
     also: [laos, vietnam]
-    c: 'Rockefeller at St. Louis: the administration''s failures in Laos and Vietnam; Laos "sacrificed" to an "illusory coalition" dominated by Communists, another supply route opened for the Viet Cong.'
-    n: '[[w.johns-vietnams-second-front]], 39. To check: the speech, Nov. 16, 1963, Graham T. T. Molitor Papers, box 30/26, Rockefeller Archive Center (cited by [[w.johns-vietnams-second-front]], 39 n.115). Names: Rockefeller.'
+    c: 'Rockefeller at St. Louis: the administration''s failures in Laos and Vietnam; Laos "sacrificed" to an "illusory coalition" dominated by Communists, another supply route opened for the Viet Cong. He adds that the administration lacks understanding of the Communist challenge and vacillates before alternating Soviet aggressiveness and peace offensives. A real relaxation depends on settling the cold war''s issues, in closest consultation with allies.'
+    n: '[[w.johns-vietnams-second-front]], 39. [[w.cq-weekly-report]], Nov. 22, 1963, 2044. To check: the speech, Nov. 16, 1963, Graham T. T. Molitor Papers, box 30/26, Rockefeller Archive Center (cited by [[w.johns-vietnams-second-front]], 39 n.115). Names: Rockefeller.'
     src:
-      c: f9be5cdd
+      c: 1a4a729c
       rows:
         - 'w.johns-vietnams-second-front 39: all'
         - 'via w.johns-vietnams-second-front 39 n.115: all'
@@ -6444,13 +7225,14 @@ entries:
     when: Nov. 17
     date: '1963-11-17'
     thread: elections-1964
-    c: 'Rockefeller on *Face the Nation* (CBS), of Margaret Chase Smith: "She''s a wonderful person and a very able woman, and I hope that she will come into the New Hampshire primary." In private he begs her to stay out.'
-    n: '[[w.novak-agony-of-the-g]], 321–22. Names: Rockefeller, Margaret Chase Smith. Check: the day; Novak gives Nov. 16, a Saturday.'
+    c: 'Rockefeller on *Face the Nation* (CBS), of Margaret Chase Smith: "She''s a wonderful person and a very able woman, and I hope that she will come into the New Hampshire primary." In private he begs her to stay out.{1} Of Goldwater: many of his positions would not reflect "that main-stream of American thinking"; a Goldwater nomination might drift the Eastern states into the Atlantic; he opposes selling TVA and calls Goldwater''s Central Arizona support inconsistent.{2} Kennedy could expose those positions, disastrously for the party. The platform, written before the nomination, would not take Goldwater''s short statement of principles, the Eastern drafters unwilling: "They want to know where our party stands."{3}'
+    n: '[[w.novak-agony-of-the-g]], 321–22; [[w.cq-weekly-report]], Nov. 22, 1963, 2044–45. Names: Rockefeller, Margaret Chase Smith, Goldwater. Check: the day; Novak gives Nov. 16, a Saturday.'
     src:
-      c: 46a74e11
+      c: bf580fff
       rows:
-        - 'w.novak-agony-of-the-g 321–22: all'
-    tags: [name:rockefeller-nelson, name:smith-margaret-chase, a:place:new-hampshire]
+        - 'w.novak-agony-of-the-g 321–22: 1'
+        - 'w.cq-weekly-report Nov. 22, 1963, 2044–45: 2, 3'
+    tags: [name:rockefeller-nelson, name:smith-margaret-chase, a:place:new-hampshire, name:goldwater-barry-m]
   - id: cal.1963-11-17.china-leadership
     when: Nov. 17–Dec. 4
     date: '1963-11-17'
@@ -6527,6 +7309,13 @@ entries:
       - 1963-11-18T03:00Z
     time_band: evening
     time_zone: America/New_York
+  - id: cal.1963-11-17.elections-1964-primaries
+    when: Nov. 17
+    date: '1963-11-17'
+    thread: elections-1964-primaries
+    c: Case backs Todd against a New Jersey primary contest, seeming to rule out a favorite-son run; some leaders think a slate pledged to Case would look like Rockefeller's and tie the delegates' hands.
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2046. See [[cal.1963-11-13.elections-1964-primaries]]. Names: Case, Todd, Rockefeller.'
+    tags: [name:case-clifford-p, name:todd-webster-b-jr, name:rockefeller-nelson, state:nj]
   - id: cal.1963-11-18.middle-east
     when: Nov. 18
     date: '1963-11-18'
@@ -6611,14 +7400,15 @@ entries:
     date: '1963-11-18'
     place: washington
     thread: medicare
-    c: 'Ways and Means opens hearings on medical care for the aged, Celebrezze the first witness: nine days planned.{1} Mills stops them after the fifth, Nov. 22.{2}'
-    n: 'Daily Digest, [109 Cong. Rec. D556](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=554) (Nov. 18, 1963) (the hearing, Celebrezze). [[w.bernstein-guns-or-butter]], 161–62. To check: *Medical Care for the Aged*, Hearings Before the Committee on Ways and Means, H.R., 88th Cong. (1963–64) (cited by [[w.bernstein-guns-or-butter]], 162 n.2). See [[cal.1963-11-13.medicare]]. Names: Celebrezze, Mills.'
+    c: 'Ways and Means opens hearings on medical care for the aged, Celebrezze the first witness: nine days planned.{1} Mills stops them after the fifth, Nov. 22.{2} Celebrezze calls the cost of serious illness "a major threat" to the aged''s security and denies federal control of hospitals: "nothing in this bill which would even give it the odor of socialism." Thomas Curtis calls the Social Security Advisory Committee "loaded"; Celebrezze answers that it attacks his integrity. Mills had put action over to 1964.{3}'
+    n: 'Daily Digest, [109 Cong. Rec. D556](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=554) (Nov. 18, 1963) (the hearing, Celebrezze). [[w.bernstein-guns-or-butter]], 161–62; [[w.cq-weekly-report]], Nov. 22, 1963, 2037–38. To check: *Medical Care for the Aged*, Hearings Before the Committee on Ways and Means, H.R., 88th Cong. (1963–64) (cited by [[w.bernstein-guns-or-butter]], 162 n.2). See [[cal.1963-11-13.medicare]]. Names: Celebrezze, Mills, Thomas B. Curtis.'
     src:
-      c: f6ea8d7d
+      c: 5fa1048f
       rows:
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=554: 1'
         - 'w.bernstein-guns-or-butter 161–62: 1, 2'
-    tags: [name:celebrezze-anthony-j, name:mills-wilbur-d]
+        - 'w.cq-weekly-report Nov. 22, 1963, 2037–38: 3'
+    tags: [name:celebrezze-anthony-j, name:mills-wilbur-d, name:curtis-thomas-b]
     time_range:
       - 1963-11-18T14:00Z
       - 1963-11-18T22:00Z
@@ -6760,6 +7550,189 @@ entries:
     c: De Gaulle receives Mohamed Cheikh, president of the Comoros government, at the Élysée.
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 427. Names: de Gaulle, Cheikh.'
     tags: [name:de-gaulle-charles, name:mohamed-cheikh]
+  - id: cal.1963-11-18.states-and-cities
+    when: Nov. 18
+    date: '1963-11-18'
+    place: washington
+    thread: states-and-cities
+    also: [welfare]
+    c: 'Senate passes H.R. 7431: a District budget of $319,587,785, $45 million to the general fund and $2,868,000 to water and sewage, $20.8 million in loans. Ribicoff''s $306,637 for aid to children of unemployed parents fails, 35–42 (R 9–21, D 26–21); Humphrey''s $4,960 for a school library director carries.'
+    n: 'Daily Digest, [109 Cong. Rec. D554](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=552) (Nov. 18, 1963). [[w.cq-weekly-report]], Nov. 22, 1963, 2030, 2060. See [[cal.1963-11-06.states-and-cities-4]]. Names: Ribicoff, Humphrey.'
+    tags: [name:ribicoff-abraham, name:humphrey-hubert-h]
+  - id: cal.1963-11-18.welfare
+    when: Nov. 18
+    date: '1963-11-18'
+    place: washington
+    thread: welfare
+    also: [states-and-cities]
+    c: 'Senate debate on Ribicoff''s amendment. Ribicoff: District rules drive fathers to desert and keep mothers from learning a skill. Robert Byrd: it would raise "cheating" by "mothers and paramours." Byrd puts 152 pages into the Record at a cost of $13,000, its largest entry since 1914.'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2030. See [[cal.1963-11-18.states-and-cities]]. Names: Ribicoff, Robert C. Byrd.'
+    tags: [name:ribicoff-abraham, name:byrd-robert-c]
+  - id: cal.1963-11-18.defense
+    when: Nov. 18
+    date: '1963-11-18'
+    place: washington
+    thread: defense
+    c: 'House passes H.R. 9139, 332–5 (R 132–4, D 200–1): $1,562,964,000, $917,793,000 for construction, $645,171,000 for family housing; $403,436,000 below the request, $79,289,380 below the authorization of Oct. 31. Sheppard: the housing cuts, chiefly relocatable houses and USAHOMEs, await study of the 1963 programs. Vinson defends the two kinds of housing.{1} The bill is $243,849,500 above fiscal 1963; every State but Iowa, Minnesota and Vermont gets projects. Vinson says the two kinds of housing deserve the support of Congress; Sheppard says the committee "reluctantly" refused them.{2}'
+    n: 'Daily Digest, [109 Cong. Rec. D556](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=554) (Nov. 18, 1963). [[w.cq-weekly-report]], Nov. 22, 1963, 2031, 2062. See [[cal.1963-11-14.defense]]. Names: Sheppard, Vinson.'
+    src:
+      c: 573c21c2
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=554: 1'
+        - 'w.cq-weekly-report Nov. 22, 1963, 2031, 2062: 1, 2'
+    tags: [name:sheppard-harry-r, name:vinson-carl]
+  - id: cal.1963-11-18.defense-2
+    when: Nov. 18
+    date: '1963-11-18'
+    place: washington
+    thread: defense
+    c: House passes under suspension, 285–30 (R 97–23, D 188–7), H.R. 2988, raising the ceiling for servicemen's part in international sports from $800,000 to $2 million over four years from July 1963.
+    n: Daily Digest, [109 Cong. Rec. D556](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=554) (Nov. 18, 1963). [[w.cq-weekly-report]], Nov. 22, 1963, 2062.
+  - id: cal.1963-11-18.conservation
+    when: Nov. 18
+    date: '1963-11-18'
+    place: washington
+    thread: conservation
+    c: House passes under suspension, 283–30 (R 92–30, D 191–0), H.R. 8135, up to $1.1 million for public recreation at the Sanford Reservoir near Amarillo, Tex., on the Canadian River project, due in 1967.
+    n: Daily Digest, [109 Cong. Rec. D556](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=554) (Nov. 18, 1963). [[w.cq-weekly-report]], Nov. 22, 1963, 2062.
+    tags: [state:tx]
+  - id: cal.1963-11-18.defense-3
+    when: Nov. 18
+    date: '1963-11-18'
+    place: washington
+    thread: defense
+    also: [congress]
+    c: 'McClellan''s subcommittee resumes on the TFX. Gilpatric, a General Dynamics lawyer before 1961, denies any conflict: his decisions rest on "national defense, and nothing else." McClellan and Carl Curtis suggest one. Javits puts in a Justice Department memorandum clearing Gilpatric.'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2038. Names: McClellan, Gilpatric, Carl T. Curtis, Javits.'
+    tags: [name:mcclellan-john-l, name:gilpatric-roswell-l, name:curtis-carl-t, name:javits-jacob-k]
+  - id: cal.1963-11-18.defense-4
+    when: Nov. 18
+    date: '1963-11-18'
+    place: washington
+    thread: defense
+    also: [congress]
+    c: 'Subcommittee investigators'' information: before the Pentagon Gilpatric did more for General Dynamics than the one matter earlier sworn to and went to more than half its board meetings; after the TFX award Gilpatric''s former partner joined its board and the old firm became its counsel.'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2038. See [[cal.1963-11-18.defense-3]]. Names: Gilpatric.'
+    tags: [name:gilpatric-roswell-l]
+  - id: cal.1963-11-18.labor
+    when: Nov. 18
+    date: '1963-11-18'
+    place: new-york-city
+    thread: labor
+    also: [civil-rights-organizations]
+    c: 'Randolph asks the AFL-CIO convention to repair "the Negro-labor alliance": the movement must not shield the "haves" from the "have-nots"; a committee of Negro members on local discrimination; another to meet the six national civil rights groups.'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2034. See [[cal.1963-11-14.labor]]. Names: Randolph.'
+    tags: [name:randolph-a-philip]
+  - id: cal.1963-11-18.labor-2
+    when: Nov. 18
+    date: '1963-11-18'
+    place: new-york-city
+    thread: labor
+    also: [civil-rights-bill, open-housing]
+    c: 'The AFL-CIO adopts a civil rights resolution: pass the House bill; states to enact fair employment, public accommodations and fair housing laws; Kennedy to widen his housing order; unions to end discrimination in their ranks and seek clauses against it in all contracts.'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2034. See [[cal.1963-11-14.labor]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1963-11-18.labor-3
+    when: Nov. 18
+    date: '1963-11-18'
+    place: new-york-city
+    thread: labor
+    also: [elections-1964]
+    c: The AFL-CIO announces more money and men for 1964, above all for registration, to elect a "friendly Congress" and, Barkan says, keep the Senate's "class of 1958." A resolution warns that reactionaries will concentrate on the Rocky Mountain and Pacific states' progressives.
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2034. See [[cal.1963-11-14.labor]]. Names: Barkan.'
+    tags: [name:barkan-al]
+  - id: cal.1963-11-18.elections-1964-2
+    when: Nov. 18
+    date: '1963-11-18'
+    thread: elections-1964
+    c: Missouri's national committeeman Francis Corley, after much of Nov. 16–17 with the visiting Rockefeller, endorses Goldwater, "essential for the welfare of the nation," though committeemen usually stay neutral; Rockefeller does not speak for Republicans there.
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2045–46. Names: Corley, Rockefeller, Goldwater.'
+    tags: [name:francis-c-corley, name:rockefeller-nelson, name:goldwater-barry-m, state:mo]
+  - id: cal.1963-11-18.elections-1964-3
+    when: Nov. 18
+    date: '1963-11-18'
+    thread: elections-1964
+    c: State Representative Jerry Hawkins Jr. of Kansas City announces a statewide committee to coordinate Missouri's Goldwater clubs; State Senator William Macon and Roy Pfautch, Curtis's campaign manager, have been among the draft leaders.
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2046. Names: Hawkins, Macon, Pfautch, Thomas B. Curtis, Goldwater.'
+    tags: [name:goldwater-barry-m, name:jerry-hawkins-jr, name:william-macon, name:roy-pfautch, name:curtis-thomas-b, ok:fields-place, state:mo]
+  - id: cal.1963-11-18.court
+    when: Nov. 18–19
+    date: '1963-11-18'
+    place: washington
+    thread: court
+    also: [states-and-cities]
+    follows:
+      - cal.1963-11-12.court
+    c: The Supreme Court hears further argument in the state apportionment and congressional districting cases.
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2045. Check: the cases argued each day.'
+  - id: cal.1963-11-18.elections-1964-4
+    when: Nov. 18
+    date: '1963-11-18'
+    place: tampa
+    thread: elections-1964
+    also: [economy, civil-rights-bill]
+    part_of: cal.1963-11-18.elections-1964
+    c: Kennedy at Tampa. To the Florida Chamber he answers that business has the largest stake in expansion, profits after taxes 43 percent above three years before; federal civilian spending of 5 percent of national output is no threat; debt fell from 120 percent of output in 1945 to 53; no inflation looms. Businessmen prospering as never before still think the administration anti-business, though it has eased depreciation, cut transport taxes, set up a satellite company and proposed tax cuts and transport deregulation; strikes cost less time in early 1963 than since the war. It is "pro" the public interest; businessmen, small ones above all, are welcome.
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2055, 2055–57, 2056. See [[cal.1963-11-18.elections-1964]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1963-11-18.elections-1964-5
+    when: Nov. 18
+    date: '1963-11-18'
+    place: tampa
+    thread: elections-1964
+    also: [economy, civil-rights-bill]
+    part_of: cal.1963-11-18.elections-1964
+    c: 'Kennedy at Tampa. State spending rose 227 percent from 1948 to 1962, Florida''s 270; the federal debt under 20 percent, the States'' 500. He has proposed $620 million of cuts; federal employment has not risen in ten years; McNamara''s savings reach $4 billion a year. A recession is the balanced budget''s enemy; the tax cut must come quickly. On Cuba: only five American states recognize it, free-world trade with it is down 80 percent, its output 25 percent below 1958; the Soviet Union gives it $450 million a year and some troops remain; removing Castro risks war reaching to Berlin and the Middle East; he remains a major danger.'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2056, 2057. See [[cal.1963-11-18.elections-1964]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1963-11-18.elections-1964-6
+    when: Nov. 18
+    date: '1963-11-18'
+    place: tampa
+    thread: elections-1964
+    also: [economy, civil-rights-bill]
+    part_of: cal.1963-11-18.elections-1964
+    c: 'Kennedy at Tampa. In questions: Castro''s appeal has faded; the wheat sale would take 2½ to 3 million tons; on public accommodations, over 33 States have had such provisions; he will not yet announce his candidacy; the National Service Corps would do at home what the Peace Corps does abroad. He calls the civil rights program his duty under his oath and court orders: "What the Congress passes, I will execute"; the problem will outlast him. The Service Corps, barely through the Senate, would reach mental hospitals, reservations and eastern Kentucky; he may not get it now. Wheat carried over would still be 750 million bushels.'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2057, 2057–58, 2058. See [[cal.1963-11-18.elections-1964]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1963-11-18.elections-1964-7
+    when: Nov. 18
+    date: '1963-11-18'
+    place: tampa
+    thread: elections-1964
+    also: [economy, civil-rights-bill]
+    part_of: cal.1963-11-18.elections-1964
+    c: Kennedy at Tampa. He praises the Chamber, Tom Fleming among others, for helping pass school and college bonds, a $75 million debt; and tells of a Florida businessman who, a year or so before, asked Dillon why he opposed the investment tax credit after being shown its gain to him.
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2055, 2057. See [[cal.1963-11-18.elections-1964]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1963-11-18.cuba-3
+    when: Nov. 18
+    date: '1963-11-18'
+    place: miami-beach
+    thread: cuba
+    also: [latin-america, elections-1964]
+    part_of: cal.1963-11-18.cuba
+    c: 'Kennedy at Miami: the Alliance is no external aid program but a battle for progress and freedom; the United States has committed $2.3 billion; 10 of 19 countries beat 2.5 percent growth a head last year; privilege must yield to the nation''s needs. Latin America''s 200 million will be 400 million by the 1980s, half its children without schools; aid takes under 1 percent of the federal budget, and Latin Americans must do the reshaping. He backs the new Inter-American Committee for the Alliance. Private capital is essential; its net inflow fell almost $250 million.'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2052. See [[cal.1963-11-18.cuba]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1963-11-18.cuba-4
+    when: Nov. 18
+    date: '1963-11-18'
+    place: miami-beach
+    thread: cuba
+    also: [latin-america, elections-1964]
+    part_of: cal.1963-11-18.cuba
+    c: 'Kennedy at Miami. Four fronts: social justice, his civil rights legislation included; economic welfare; constitutional democracy, which the United States will support; and halting Communist subversion, with help to any government that asks against a foreign-linked takeover, and no second Cuba. Castroism has far fewer followers. A sovereign Cuba will have American friendship and aid. Doubters of the Marshall Plan were wrong.'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2052, 2053. See [[cal.1963-11-18.cuba]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1963-11-18.medicare-2
+    when: Nov. 18
+    date: '1963-11-18'
+    place: washington
+    thread: medicare
+    part_of: cal.1963-11-18.medicare
+    c: 'Medical care for the aged. CQ on the standing argument: opponents of Social Security financing say Kerr-Mills covers everyone who needs federal aid and should be given time; its proponents answer that State limits leave comparatively few served and that paying from general revenues costs the Government far more.'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2039. See [[cal.1963-11-18.medicare]].'
   - id: cal.1963-11-19.poverty
     when: Nov. 19
     date: '1963-11-19'
@@ -7043,6 +8016,135 @@ entries:
     c: 'De Gaulle to Pompidou, Couve de Murville and Giscard d''Estaing: Pinay''s journey has given Conakry the occasion for an equivocation, as to some extent earlier journeys to Saigon and Cairo; end these journeys made only for state companies.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 393. Made public: [[w.gaulle-lettres-notes-et-carnets-1986]] (1986). Names: de Gaulle, Pompidou, Couve de Murville, Giscard d''Estaing, Pinay. Check: the place.'
     tags: [name:de-gaulle-charles, name:pompidou-georges-j-r, name:couve-de-murville-maurice, name:giscard-destaing-valery, name:pinay-antoine]
+  - id: cal.1963-11-19.conservation
+    when: Nov. 19
+    date: '1963-11-19'
+    place: washington
+    thread: conservation
+    also: [health]
+    c: 'Senate passes H.R. 6518, the Clean Air Act, by voice, with S. 432''s text: $182 million over fiscal 1965–69; grants up to two-thirds (three-quarters for interstate or intermunicipal agencies), no state over 12 1/2 percent; abatement by conference, hearing and suit, within one state only at the Governor''s request; a technical committee on auto exhaust. To conference.{1} The bill names pollution control primarily a State and local duty, lets the United States act on interstate pollution on its own initiative, and allows state compacts with Congress''s approval.{2}'
+    n: Daily Digest, [109 Cong. Rec. D557](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=555) (Nov. 19, 1963). [[w.cq-weekly-report]], Nov. 22, 1963, 2022–23. See [[cal.1963-11-07.health]].
+    src:
+      c: d45769fc
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=555: 1'
+        - 'w.cq-weekly-report Nov. 22, 1963, 2022–23: 1, 2'
+  - id: cal.1963-11-19.conservation-2
+    when: Nov. 19
+    date: '1963-11-19'
+    place: washington
+    thread: conservation
+    also: [health]
+    c: 'Senate adopts by voice Neuberger''s amendment making public the patents and findings of government-financed air research, and two by Javits: consultation with a state before a grant in it, and help with intrastate suits only at the Governor''s request. Muskie: "The more we prosper, the more we foul the air we breathe." Ribicoff: air "filled with filth" is "no bargain."'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2022–23. See [[cal.1963-11-19.conservation]]. Names: Neuberger, Javits, Muskie, Ribicoff.'
+    tags: [name:neuberger-maurine-b, name:javits-jacob-k, name:muskie-edmund-s, name:ribicoff-abraham]
+  - id: cal.1963-11-19.congress
+    when: Nov. 19
+    date: '1963-11-19'
+    place: washington
+    thread: congress
+    also: [atomic-power]
+    c: 'House passes H.R. 9140, 358–27 (R 127–24, D 231–3): $4,276,116,400, $285,630,600 below the request, $1,258,586,210 below fiscal 1963; AEC $2,688,169,000, $161,476,000 less; nothing of the $45 million asked for accelerated public works; 18 unbudgeted starts and new surveys and planning on 17 unbudgeted projects. To the Senate without amendment.{1} It funds 41 of the 42 construction starts the Administration asked and provides projects in every State; $1.5 million for planning and $7 million for building a Pacific intertie line, construction tied to passage of S. 1007, which is held in conference over Westland''s amendment; Kirwan says the planning money does not depend on it.{2}'
+    n: 'Daily Digest, [109 Cong. Rec. D559](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=557) (Nov. 19, 1963). [[w.cq-weekly-report]], Nov. 22, 1963, 2023–24. See [[cal.1963-11-15.congress-8]]. Names: Westland, Kirwan.'
+    src:
+      c: 14c1c8b6
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=557: 1'
+        - 'w.cq-weekly-report Nov. 22, 1963, 2023–24: 1, 2'
+    tags: [name:kirwan-michael-j, name:westland-alfred-j]
+  - id: cal.1963-11-19.atomic-power
+    when: Nov. 19
+    date: '1963-11-19'
+    place: washington
+    thread: atomic-power
+    also: [congress]
+    c: 'House debate on H.R. 9140. Kirwan: about 350 Members asked for items, the best evidence of the need. Slack, Steed and Saylor praise ending $15 million for reactor subsidies; Saylor, from a coal district: the AEC should "stop force feeding" nuclear power. Holifield and Price regret it; Holifield fears "risky financial propositions."{1} Slack: if utilities are convinced such reactor plants are sound, they will build them without a subsidy. Saylor: subsidized plants compete with unsubsidized ones fired by coal. Holifield: the loss of the $15 million partnership would leave reactors to inexperience.{2}'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2023. See [[cal.1963-11-19.congress]]. Names: Kirwan, Slack, Steed, Saylor, Holifield, Price.'
+    src:
+      c: c3c28a14
+      rows:
+        - 'w.cq-weekly-report Nov. 22, 1963, 2023: 1, 2'
+    tags: [name:kirwan-michael-j, name:slack-john-m-jr, name:steed-thomas-j, name:saylor-john-p, name:holifield-chet, name:melvin-price]
+  - id: cal.1963-11-19.congress-2
+    when: Nov. 19
+    date: '1963-11-19'
+    place: washington
+    thread: congress
+    c: 'Dirksen calls Steed''s threat "blackmail for junk mail" and the call-girl story "balderdash and piffle." Steed: if the Senate rejects the report, no more conferences he will have anything to do with; Congress can run without a budget.'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2032. See [[cal.1963-11-13.congress-3]]. Names: Dirksen, Steed.'
+    tags: [name:dirksen-everett, name:steed-thomas-j]
+  - id: cal.1963-11-19.states-and-cities
+    when: Nov. 19
+    date: '1963-11-19'
+    place: washington
+    thread: states-and-cities
+    also: [cities-and-housing]
+    c: 'Senate passes S.J. Res. 129 by voice, with Dominick''s amendment charging up to 3 7/8 percent on repaid advances and 6 percent on late ones. Tower: another "calculated effort" to destroy local initiative.'
+    n: 'Daily Digest, [109 Cong. Rec. D557](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=555) (Nov. 19, 1963). [[w.cq-weekly-report]], Nov. 22, 1963, 2033. See [[cal.1963-11-13.states-and-cities]]. Names: Dominick, Tower.'
+    tags: [name:dominick-peter-h, name:tower-john-g]
+  - id: cal.1963-11-19.defense-2
+    when: Nov. 19
+    date: '1963-11-19'
+    place: washington
+    thread: defense
+    also: [congress]
+    c: 'McClellan puts in General Dynamics memoranda: Gilpatric had stepped into its disputes with the government, written an Air Force general for the B-58 and sought to recruit high officers. Gilpatric: "isolated, incidental and inconsequential examples" out of all proportion; "I''m stating a fact and you can draw your own conclusions."'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2038. See [[cal.1963-11-18.defense-3]]. Names: McClellan, Gilpatric.'
+    tags: [name:mcclellan-john-l, name:gilpatric-roswell-l]
+  - id: cal.1963-11-19.labor
+    when: Nov. 19
+    date: '1963-11-19'
+    place: new-york-city
+    thread: labor
+    also: [jobs-and-wages]
+    c: 'John Snyder, chairman of U.S. Industries, tells the AFL-CIO automation is not an evil: new products, markets and industries will cushion the jobs it takes. The convention refuses to readmit the Teamsters or the longshoremen until they clean out alleged corruption and communism; neither has applied.'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2034. See [[cal.1963-11-14.labor]]. Names: Snyder.'
+    tags: [name:john-i-snyder-jr]
+  - id: cal.1963-11-19.labor-2
+    when: Nov. 19
+    date: '1963-11-19'
+    place: new-york-city
+    thread: labor
+    also: [trade, foreign-aid]
+    c: The AFL-CIO threatens to drop its support of liberal trade unless workers hurt by imports get help (three affiliates refused by the Tariff Commission), and deplores Congress's "often petty debate" and failure to pass foreign aid.
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2034. See [[cal.1963-11-14.labor]].'
+  - id: cal.1963-11-19.elections-1964-2
+    when: Nov. 19
+    date: '1963-11-19'
+    thread: elections-1964
+    c: Former Senator John Marshall Butler of Maryland says he favors Goldwater.
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2045. Names: Butler, Goldwater.'
+    tags: [name:butler-john-m, name:goldwater-barry-m, state:md]
+  - id: cal.1963-11-19.elections-1964-scranton
+    when: Nov. 19
+    date: '1963-11-19'
+    thread: elections-1964-scranton
+    also: [goldwater]
+    c: 'Goldwater: he will not stop backers filing for Pennsylvania delegate posts in the Apr. 28 primary, nor take part; he doubts Scranton means to run for higher office and hopes the party will not split. Taken as a challenge to Scranton''s favorite-son plan.{1} A Scranton–Goldwater meeting set for Nov. 20 is called off at the last minute, for a death in Goldwater''s family.{2}'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2046–47. Names: Goldwater, Scranton.'
+    src:
+      c: c8cd8ac3
+      rows:
+        - 'w.cq-weekly-report Nov. 22, 1963, 2046–47: 1, 2'
+    tags: [name:goldwater-barry-m, name:scranton-william-w, ok:fields-place, state:pa]
+  - id: cal.1963-11-19.space-2
+    when: Nov. 19
+    date: '1963-11-19'
+    place: washington
+    thread: space
+    part_of: cal.1963-11-19.space
+    c: 'Senate debate on NASA. CQ: Fulbright moves to cut the NASA budget 10 percent, $519 million; a crash moon program comes at the cost of the unemployed and poor, and it is "degenerating into a grab bag of (contract) goodies." Symington, Stennis and Magnuson answer that its military implications make it essential to security. Even Defense appropriations, he says, are "not quite as well distributed as the NASA budget," which covers every state.'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2019. See [[cal.1963-11-19.space]]. Names: Fulbright, Symington, Stennis, Magnuson.'
+    tags: [name:fulbright-j-william, name:symington-stuart-s, name:stennis-john-c, name:magnuson-warren-g]
+  - id: cal.1963-11-19.conservation-3
+    when: Nov. 19
+    date: '1963-11-19'
+    place: washington
+    thread: conservation
+    also: [health]
+    part_of: cal.1963-11-19.conservation
+    c: Senate on H.R. 6518. It directs research, including cheap extraction of sulphur from fuels; requires twice-yearly reports on exhaust; declares that federal buildings are not to pollute, with permits HEW may require; and authorizes $25 million, $30 million, $35 million, $42 million and $50 million in fiscal 1965–69. The Senate praise comes almost all from Northeastern Senators.
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2022, 2023. See [[cal.1963-11-19.conservation]].'
   - id: cal.1963-11-20.vietnam
     when: Nov. 20
     date: '1963-11-20'
@@ -7092,8 +8194,15 @@ entries:
     date: '1963-11-20'
     place: washington
     thread: transportation
-    c: Senate keeps the $60 million for the supersonic transport in the independent offices appropriation, refusing to strike it, [6–72](https://voteview.com/rollcall/RS0880192).
-    n: 'The Senate sat from noon to 8:41 p.m.: [Daily Digest, D561](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=559). H.R. 8747, 88th Cong. See [[cal.1963-06-05.transportation]].'
+    c: Senate keeps the $60 million for the supersonic transport in the independent offices appropriation, refusing to strike it, [6–72](https://voteview.com/rollcall/RS0880192) (R 0–27, D 6–45).{1} Proxmire finds no military value or economic case for the transport. By voice the Senate also rejects his $2 million cut in airline subsidies to helicopter services (only the "affluent" use them) and his $29,623,000 cut in Federal Aviation Agency funds.{2} Proxmire says the growth of the aviation agency has led to "waste and duplication."{3}
+    n: 'The Senate sat from noon to 8:41 p.m.: [Daily Digest, D561](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=559). [[w.cq-weekly-report]], Nov. 22, 1963, 2019–21. H.R. 8747, 88th Cong. See [[cal.1963-06-05.transportation]]. Names: Proxmire.'
+    src:
+      c: 3a79bf72
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=559: 1'
+        - 'https://voteview.com/rollcall/RS0880192: 1'
+        - 'w.cq-weekly-report Nov. 22, 1963, 2019–21: 2, 3'
+    tags: [name:proxmire-william]
     time_range:
       - 1963-11-20T17:00Z
       - 1963-11-21T01:41Z
@@ -7721,8 +8830,112 @@ entries:
     place: phnom-penh
     thread: cambodia
     also: [vietnam]
-    c: Cambodia proclaims its neutrality and renounces American aid.
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 427. Check: the place.'
+    c: 'Cambodia proclaims its neutrality and renounces American aid.{1} CQ dates Sihanouk''s order ending all American military and economic aid Nov. 19; he charges that American military advisers aided rebels, which the State Department denies. American aid from 1955 to mid-1963: about $360 million economic, $84 million military; now about $30 million a year.{2}'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 427; [[w.cq-weekly-report]], Nov. 22, 1963, 2027. Check: the place. Names: Sihanouk.'
+    src:
+      c: 37a0557e
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-1986 427: 1'
+        - 'w.cq-weekly-report Nov. 22, 1963, 2027: 2'
+    tags: [name:norodom-sihanouk]
+  - id: cal.1963-11-20.space
+    when: Nov. 20
+    date: '1963-11-20'
+    place: washington
+    thread: space
+    also: [congress]
+    c: Senate adopts Proxmire's cut of $90 million from NASA, 40–39 (R 18–8, D 22–31), leaving $5.1 billion, the House figure, $612 million below the request; Douglas's motion to table reconsideration carries, 41–38 (R 19–7, D 22–31). Fulbright's 10 percent cut, $519 million, fails, 36–46 (R 13–13, D 23–33). By voice, Anderson's bar on any facility over $250,000 before the space committees have had a report 30 days.{1} Proxmire's cut takes $80 million from research and development and $10 million from construction; Fulbright's would have taken $400.6 million, $69 million and $49.4 million from research, construction and administration.{2}
+    n: 'Daily Digest, [109 Cong. Rec. D561](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=559) (Nov. 20, 1963). [[w.cq-weekly-report]], Nov. 22, 1963, 2019–21. See [[cal.1963-11-13.congress]]. Names: Proxmire, Douglas, Fulbright, Anderson.'
+    src:
+      c: 8fbbacdd
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=559: 1'
+        - 'w.cq-weekly-report Nov. 22, 1963, 2019–21: 1, 2'
+    tags: [name:proxmire-william, name:douglas-paul-h, name:fulbright-j-william, name:anderson-clinton-p]
+  - id: cal.1963-11-20.congress-2
+    when: Nov. 20
+    date: '1963-11-20'
+    place: washington
+    thread: congress
+    also: [space]
+    c: 'Senate passes H.R. 8747, 72–1 (R 23–0, D 49–1), Stephen Young dissenting: $13,300,214,650, $1,358,373,350 below the request and $197,495,950 above the House; Veterans Administration $5,387,843,000. No funds for an agreement on a joint lunar expedition without Congress''s approval. To conference. Webb had repeatedly called the authorized $5,350,820,400 for NASA a bare minimum for the moon race.{1} It carries the House stipulations on propaganda to influence legislation, indirect expenses of research grants, the Trade Commission questionnaire and a national service corps, and lets the General Services Administration''s money build fallout shelters in federal buildings.{2}'
+    n: 'Daily Digest, [109 Cong. Rec. D561](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=559) (Nov. 20, 1963). [[w.cq-weekly-report]], Nov. 22, 1963, 2019–21. See [[cal.1963-11-13.congress]]. Names: Stephen M. Young, Webb.'
+    src:
+      c: 51658a43
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=559: 1'
+        - 'w.cq-weekly-report Nov. 22, 1963, 2019–21: 1, 2'
+    tags: [name:young-stephen-m, name:webb-james-e]
+  - id: cal.1963-11-20.congress-3
+    when: Nov. 20
+    date: '1963-11-20'
+    place: washington
+    thread: congress
+    also: [defense]
+    c: 'Senate on H.R. 8747 rejects Clark''s $49.8 million more for the National Science Foundation, 20–57 (R 2–24, D 18–33); Young''s $46.9 million cut in civil defense research, shelter survey and marking, 28–48 (R 11–14, D 17–34); and Sparkman''s $10 million more for public works planning. Clark: "a critical shortage" of scientists. Young: the "hideous yellow-and-black" shelter signs "foolish waste."'
+    n: 'Daily Digest, [109 Cong. Rec. D561](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=559) (Nov. 20, 1963). [[w.cq-weekly-report]], Nov. 22, 1963, 2019, 2021. See [[cal.1963-11-13.congress]]. Names: Clark, Young, Sparkman.'
+    tags: [name:clark-joseph-s, name:young-stephen-m, name:sparkman-john]
+  - id: cal.1963-11-20.testing
+    when: Nov. 20
+    date: '1963-11-20'
+    place: washington
+    thread: testing
+    c: 'House passes S. 777, $20 million for the Arms Control and Disarmament Agency through fiscal 1965, 252–133 (R 72–86, D 180–47). It refuses Hosmer''s $15 million and the committee''s $30 million, drops a two-thirds Senate vote for major disarmament steps, adds Lipscomb''s ban on domestic "propaganda," and rejects Hosmer''s rewrite and Gross''s recommittal.{1} Hosmer''s $7.5 million a year fails 66–84 standing and 98–111 on tellers; the committee''s $30 million 73–110 and 108–145. The Administration had sought an open-ended authorization. Lipscomb: his ban would not stop the Agency "informing the American public of facts."{2}'
+    n: 'Daily Digest, [109 Cong. Rec. D563](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=561) (Nov. 20, 1963). [[w.cq-weekly-report]], Nov. 22, 1963, 2021–22, 2062. Names: Hosmer, Lipscomb, Gross. Check: the Daily Digest gives 251–134.'
+    src:
+      c: ec33f03f
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=561: 1'
+        - 'w.cq-weekly-report Nov. 22, 1963, 2021–22, 2062: 1, 2'
+    tags: [name:hosmer-craig, name:lipscomb-glenard-p, name:gross-h-r]
+  - id: cal.1963-11-20.testing-2
+    when: Nov. 20
+    date: '1963-11-20'
+    place: washington
+    thread: testing
+    c: 'House debate on the Disarmament Agency. Hosmer: "you cannot buy peace by hiring researchers." Sikes: better "let the Agency die." Gross: not ready to disarm the United States and make it the "slaves" of any other power. Gallagher: be prepared to negotiate. Morgan: the $15 million a year is "2 1/2 hours" of defense spending. Boland: negotiation "demands research and study."'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2021–22. See [[cal.1963-11-20.testing]]. Names: Hosmer, Sikes, Gross, Gallagher, Morgan, Boland.'
+    tags: [name:hosmer-craig, name:sikes-robert-l, name:gross-h-r, name:gallagher-cornelius-e, name:morgan-thomas-e, name:boland-edward-p]
+  - id: cal.1963-11-20.testing-3
+    when: Nov. 20
+    date: '1963-11-20'
+    place: washington
+    thread: testing
+    also: [atomic-power]
+    c: Joint Committee on Atomic Energy reports H.R. 8971, a $17,945,000 supplemental AEC authorization for 12 weapons facilities, part of the safeguards meant to lower the risk of the test ban treaty.
+    n: Daily Digest, [109 Cong. Rec. D563](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=561) (Nov. 20, 1963). [[w.cq-weekly-report]], Nov. 22, 1963, 2024.
+  - id: cal.1963-11-20.trade-2
+    when: Nov. 20
+    date: '1963-11-20'
+    place: washington
+    thread: trade
+    also: [soviet-union, farm]
+    c: 'Senate Banking opens hearings on S. 2310, Mundt''s bill on credit to Communist countries, reported due Nov. 25. Dillon: the Russian wheat sale would probably fall through if the government could not guarantee private banks'' financing of part of it.'
+    n: 'Daily Digest, [109 Cong. Rec. D561](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=559) (Nov. 20, 1963). [[w.cq-weekly-report]], Nov. 22, 1963, 2026. See [[cal.1963-11-14.trade]]. Names: Mundt, Dillon.'
+    tags: [name:mundt-karl-e, name:dillon-c-douglas]
+  - id: cal.1963-11-20.elections-1964-2
+    when: Nov. 20
+    date: '1963-11-20'
+    place: new-york-city
+    thread: elections-1964
+    c: John A. Wells, 55, a New York lawyer of Rogers's firm, is named to head Rockefeller's Presidential campaign; Hinman is reported to stay Rockefeller's personal representative outside the state. Rockefeller had sought Leonard Hall and Meade Alcorn without success.
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2044. Names: Wells, Rockefeller, Hinman, Leonard W. Hall, Alcorn, Rogers.'
+    tags: [name:john-a-wells, name:rockefeller-nelson, name:hinman-george-l, name:hall-leonard-w, name:alcorn-h-meade, name:rogers-william-p]
+  - id: cal.1963-11-20.elections-1964-primaries
+    when: Nov. 20
+    date: '1963-11-20'
+    thread: elections-1964-primaries
+    c: Goldwater tells David Scull, the Maryland Republican chairman, that if seeking the nomination he would give "every consideration" to entering the Maryland primary.
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2045. Names: Goldwater, Scull.'
+    tags: [name:goldwater-barry-m, name:david-scull, state:md]
+  - id: cal.1963-11-20.voting-rights
+    when: Nov. 20
+    date: '1963-11-20'
+    place: richmond
+    thread: voting-rights
+    c: 'Virginia''s General Assembly passes Governor Harrison''s plan, backed by Byrd''s organization, keeping the $1.50 poll tax for state and local voting once the 24th Amendment passes, with a certificate of residency for federal voting: Senate 28–12, House 77–21.'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2046. Names: Harrison, Byrd.'
+    tags: [name:harrison-albertis-s-jr, name:byrd-harry-f, state:va]
   - id: cal.1963-11-21.economy-debt-limit
     when: Nov. 21
     date: '1963-11-21'
@@ -8237,6 +9450,39 @@ entries:
     c: 'Dallas: an anti-Kennedy group scatters leaflets condemning the President on integration and foreign policy; U.S. Attorney Barefoot Sanders investigates whether federal law is broken; Police Chief Jesse Curry warns that anyone tossing them will be prosecuted under the litter ordinances.'
     n: '[[w.witcover-resurrection-of-richard-nixon]], 59–60. By the *Dallas Morning News* of Nov. 22, of the day before. Names: Sanders, Curry, Kennedy.'
     tags: [name:sanders-h-barefoot-jr, name:jesse-curry, name:kennedy-john-f]
+  - id: cal.1963-11-21.testing
+    when: Nov. 21
+    date: '1963-11-21'
+    place: washington
+    thread: testing
+    c: 'Senate concurs in the House amendments to S. 777 and sends it to the President: $20 million through fiscal 1965, at most 20 percent obligated in a year''s last month; contractors with clearances from other agencies; no domestic "propaganda"; no interference with lawful private ownership of firearms.'
+    n: Daily Digest, [109 Cong. Rec. D566](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=564) (Nov. 21, 1963). [[w.cq-weekly-report]], Nov. 22, 1963, 2021–22. See [[cal.1963-11-20.testing]].
+  - id: cal.1963-11-21.foreign-aid
+    when: Nov. 21
+    date: '1963-11-21'
+    place: washington
+    thread: foreign-aid
+    also: [trade]
+    c: 'Senate–House conference on the aid bill begins. The House bill authorizes $3,502,075,000, the Senate''s $3,702,365,000; the Administration asked $4.5 billion. Aid''s backers hope to drop or soften restrictions; one possible sticking point: the Senate''s leave for most-favored-nation treatment of Poland and Yugoslavia.{1} CQ: the House and Senate bills differ little; pro-aid conferees of both committees hope to drop or soften several restrictions, which could set off new fights with their sponsors.{2}'
+    n: Daily Digest, [109 Cong. Rec. D569](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=567) (Nov. 21, 1963). [[w.cq-weekly-report]], Nov. 22, 1963, 2025.
+    src:
+      c: 1c2dea99
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=567: 1'
+        - 'w.cq-weekly-report Nov. 22, 1963, 2025: 1, 2'
+  - id: cal.1963-11-21.labor
+    when: Nov. 21
+    date: '1963-11-21'
+    place: new-york-city
+    thread: labor
+    also: [jobs-and-wages]
+    c: The AFL-CIO convention ends. It asks for the $11 billion tax cut, more public works, a 35-hour week without loss of pay, a $2 minimum wage, youth jobs, low long-term rates, federal unemployment standards, a manpower policy, a federal ban on job discrimination and a Presidential automation commission; it keeps the craft-industrial dispute machinery, the building trades charging umpire Cole with unfairness.{1} Its economic resolution says demand lags because real earnings of major groups of workers have slowed; the jurisdictional quarrel was settled off the floor to avert a fight.{2}
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2034–35. See [[cal.1963-11-14.labor]]. Names: David Cole.'
+    src:
+      c: 4db471c3
+      rows:
+        - 'w.cq-weekly-report Nov. 22, 1963, 2034–35: 1, 2'
+    tags: [name:cole-david-l]
   - id: cal.1963-11-22.assassination
     when: Nov. 22
     date: '1963-11-22'
@@ -9958,6 +11204,51 @@ entries:
     time_range:
       - 1963-11-22T17:00Z
       - 1963-11-23T01:00Z
+  - id: cal.1963-11-22.elections-1964-6
+    when: By Nov. 22
+    date: '1963-11-22'
+    thread: elections-1964
+    c: 'Minnesota: Goldwater''s backers and other Republican leaders, the four Republican Congressmen among them, contest the 1964 delegates, the Congressmen for Walter Judd as favorite son; Stassen also bids for the state''s support.'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2045. Names: Goldwater, Judd, Stassen. Check: the day.'
+    tags: [name:goldwater-barry-m, name:judd-walter-h, name:stassen-harold-e, state:mn]
+  - id: cal.1963-11-22.elections-1964-primaries
+    when: By Nov. 22
+    date: '1963-11-22'
+    thread: elections-1964-primaries
+    c: 'Cotton names state House Speaker Stewart Lamprey, a self-described liberal Republican, vice chairman and director, without consulting Mrs. Styles Bridges; she accepts Lamprey but says Cotton is wrong on the timing: "Norris and I don''t always agree on everything."'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2046. See [[cal.1963-09-08.elections-1964-primaries]]. Names: Cotton, Lamprey, Bridges. Check: the day.'
+    tags: [name:cotton-norris-h, name:stewart-lamprey, name:doloris-bridges, state:nh]
+  - id: cal.1963-11-22.elections-1964-7
+    when: By Nov. 22
+    date: '1963-11-22'
+    thread: elections-1964
+    also: [elections-1962]
+    c: 'CQ corrects its Nov. 15 report on the 1964 election: the fiscal 1964 deficit was projected at $11.9 billion; Javits carried New York City by 137,409 votes in 1962; Maryland''s filing fee for Presidential candidates is $725, not $290; New Mexico now has a pre-primary convention; New York''s congressional primary will probably be in August 1964.'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2046. Names: Javits. Check: the day.'
+    tags: [name:javits-jacob-k, ok:fields-place, state:ny, state:nm, state:md]
+  - id: cal.1963-11-22.congress
+    when: By Nov. 22
+    date: '1963-11-22'
+    place: washington
+    thread: congress
+    c: 'CQ''s count of fiscal 1964 appropriations: final sums for Defense $47,220,010,000, Interior $958,456,500, Labor–HEW $5,471,087,500, Treasury–Post Office $6,045,466,000, besides the 1963 supplemental and Commodity Credit bills; none yet for Agriculture, the District, Independent Offices, Legislative, Public Works, State–Justice–Commerce, military construction or foreign aid.'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2038. Check: the day.'
+  - id: cal.1963-11-22.congress-2
+    when: By Nov. 22
+    date: '1963-11-22'
+    place: washington
+    thread: congress
+    follows:
+      - cal.1963-11-22.congress
+    c: 'CQ''s table of bills not yet final: Agriculture, House $5,979,457,000, Senate $6,047,988,340; Independent Offices, Senate $13,266,789,650; Legislative, Senate $168,273,069; Public Works, House $4,276,116,400; State-Justice-Commerce, House $1,851,269,900; military construction, House $1,562,964,000.'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2038.'
+  - id: cal.1963-11-22.congress-3
+    when: By Nov. 22
+    date: '1963-11-22'
+    place: washington
+    thread: congress
+    c: 'CQ''s box score: enacted, the corporate and excise extension, medical schools, mental health, the rail settlement and feed grains; aid in conference; college aid awaits the Senate; the tax cut in Senate hearings; civil rights reported in the House; the conservation fund and pay raise reported; the debt limit through the Senate Nov. 21; Medicare and wheat credits in hearings; the test ban ratified Oct. 8.'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2018. Check: the day.'
   - id: cal.1963-11-23.succession
     when: Nov. 23
     date: '1963-11-23'
@@ -13381,20 +14672,6 @@ entries:
         - 'w.taking-charge 78: 1'
         - 'via x.1963-11-30.johnson-john-mccone-telephone-1514: 1'
     tags: [name:mccone-john-a, name:johnson-lyndon-b, name:oswald-lee-harvey, a:place:mexico-city]
-  - id: cal.1963-11.elections-1964-2
-    when: Nov., the week of the 7th
-    date: 1963-11
-    at: before 1963-11-03
-    place: miami
-    thread: elections-1964
-    c: 'Rockefeller at Miami: "Can you imagine the prospect of these policies being presented to the American people next year?" Withdrawal from the UN, the sale of the TVA, the end of farm supports, human rights left to the States, "including Mississippi and Alabama": "not in the mainstream of American thinking." Then to the AFL-CIO''s convention at New York; the day ends at the St. Louis Press Club.'
-    n: '[[w.perlstein-before-the-storm]], 262. To check: *Time*, Nov. 22, 1963 (cited by [[w.perlstein-before-the-storm]], 262 n.1). Check: the days; Perlstein: the week of his announcement of Nov. 7. See [[cal.1963-11-16.elections-1964]]. Names: Rockefeller.'
-    src:
-      c: aff0d5f9
-      rows:
-        - 'w.perlstein-before-the-storm 262: all'
-        - 'via w.perlstein-before-the-storm 262 n.1e: all'
-    tags: [name:rockefeller-nelson, city:miami, a:place:miami, a:place:mississippi, a:place:alabama, a:place:new-york-city, a:place:st-louis]
   - id: cal.1963-11.civil-rights-bill
     when: Nov., after the 22nd
     date: 1963-11

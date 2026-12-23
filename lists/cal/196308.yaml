@@ -3516,8 +3516,7 @@ entries:
     when: Aug. 14
     date: '1963-08-14'
     thread: medicare
-    also:
-    - health
+    also: [health]
     c: A spokesman of Americans for Democratic Action tells Congressional Quarterly it will make an all-out effort for medicare by literature to members, legislative conferences and letters to Congressmen. Americans for Democratic Action has 50,000 members.
     n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1997.'
   - id: cal.1963-08-15.testing
@@ -3826,12 +3825,10 @@ entries:
     date: '1963-08-15'
     place: washington
     thread: intelligence
-    also:
-    - congress
+    also: [congress]
     c: 'Representative Lindsay, introducing H.J. Res. 653 for a Joint Committee on Foreign Information and Intelligence, argues secrecy does not remove congressional authority, the existing subcommittees'' watch is cursory and unstaffed, the CIA has a policy role, it can frustrate an ambassador, and it is both player and umpire on the Intelligence Board; he would study its special operations and recruitment, faulting the personnel of the Bay of Pigs. Lindsay: "Congress has always asserted its right to concern itself with even the most sensitive areas of Government."'
     n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1988, 1989. Names: John V. Lindsay.'
-    tags:
-    - name:lindsay-john-v
+    tags: [name:lindsay-john-v]
   - id: cal.1963-08-15.medicare
     when: Aug. 15
     date: '1963-08-15'
@@ -4028,6 +4025,14 @@ entries:
     c: 'The FAA''s supersonic program as it proposes it and Kennedy endorses it: the government puts up three quarters of development costs, expected to reach $1 billion, to be recouped from purchasers if the plane sells; it sets the aircraft''s general characteristics, picks the makers by design competition and oversees the work, with decision points at which it could pull out.'
     n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1907. Names: Kennedy. See [[cal.1963-06-14.transportation]].'
     tags: [name:kennedy-john-f]
+  - id: cal.1963-08-16.congress
+    when: Aug. 16
+    date: '1963-08-16'
+    place: washington
+    thread: congress
+    c: 'House Post Office and Civil Service prints the report of Clarence Randall''s Advisory Panel on Federal Salary Systems: executive pay should be fixed well above career levels, and comparability at the lower grades alone has worsened the compression at the top.'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2035–36. See [[cal.1963-04-29.congress]]. Names: Randall.'
+    tags: [name:randall-clarence-b]
   - id: cal.1963-08-17.elections-1964
     when: Aug. 17
     date: '1963-08-17'
@@ -4983,8 +4988,7 @@ entries:
     when: Aug. 21
     date: '1963-08-21'
     thread: medicare
-    also:
-    - health
+    also: [health]
     c: AMPAC refuses Congressional Quarterly figures on its membership. Its receipts from dues and contributions in 1962 were $256,474.
     n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1993.'
   - id: cal.1963-08-21.states-and-cities
@@ -5191,8 +5195,7 @@ entries:
     when: Aug. 22
     date: '1963-08-22'
     thread: medicare
-    also:
-    - health
+    also: [health]
     c: An American Hospital Association spokesman tells Congressional Quarterly that private administration of a hospital insurance plan means a "decreasing scale" of benefit payments by the claimant's income.
     n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1995.'
   - id: cal.1963-08-23.foreign-aid
@@ -7205,6 +7208,14 @@ entries:
     thread: states-and-cities
     c: House passes H.R. 6225, the rehabilitation of Guam.
     n: '[[w.cq-weekly-report]], Nov. 15, 1963, 2014. See [[cal.1963-05-09.states-and-cities]].'
+  - id: cal.1963-08-28.black-nationalism
+    when: Aug. 28
+    date: '1963-08-28'
+    thread: black-nationalism
+    also: [elections-1964]
+    c: Conrad Lynn announces a national all-Negro "Freedom Now" party to run candidates in 1964.
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2045. Names: Lynn.'
+    tags: [ok:fields-place, name:conrad-j-lynn]
   - id: cal.1963-08-29.testing
     when: Aug. 29
     date: '1963-08-29'
@@ -8928,3 +8939,33 @@ entries:
       rows:
         - 'w.cq-weekly-report Nov. 15, 1963, 1946: 1, 2'
     tags: [name:eisenhower-milton-s, ok:fields-place]
+  - id: cal.1963-08.medicare
+    when: Aug.
+    date: 1963-08
+    thread: medicare
+    also: [welfare]
+    c: 'Kerr-Mills aged medical payments in August, recipients and dollars: New York 32,606 and $10,141,685; Massachusetts 23,300, $4,007,719; California 20,415, $5,605,066; Washington 9,122, $1,289,647; West Virginia 8,977, $370,586; Maryland 8,046, $295,328; Connecticut 6,666, $1,074,437; Pennsylvania 6,629, $1,553,775; Kentucky 5,233, $146,155; Michigan 5,089, $1,772,684.'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2041. See [[cal.1963-10-31.medicare]].'
+    tags: [state:ny, state:ma, state:ca, state:wa, state:wv, state:md, state:ct, state:pa, state:ky, state:mi, ok:fields-place]
+  - id: cal.1963-08.medicare-2
+    when: Aug.
+    date: 1963-08
+    thread: medicare
+    also: [welfare]
+    c: 'August, recipients and dollars: New Jersey 4,238, $741,637; Oregon 3,517, $474,413; Arkansas 2,299, $133,678; Utah 2,131, $322,652; Puerto Rico 1,663, $77,128; Idaho 1,654, $215,566; Tennessee 1,281, $81,461; North Dakota 1,040, $222,070; Oklahoma 893, $147,404; Illinois 657, $287,712; Hawaii 587, $163,734; District of Columbia 498, $175,389.'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2041. See [[cal.1963-10-31.medicare]].'
+    tags: [ok:fields-place, state:nj, state:or, state:ar, state:ut, state:id, state:tn, state:nd, state:ok, state:il, state:hi, state:dc]
+  - id: cal.1963-08.medicare-3
+    when: Aug.
+    date: 1963-08
+    thread: medicare
+    also: [welfare]
+    c: 'August, recipients and dollars: South Carolina 458, $66,776; Louisiana 370, $57,121; Maine 356, $86,256; Alabama 232, $59,890; New Hampshire 205, $41,602; Guam 112, $623; Virgin Islands 105, $3,409; Vermont 63, $20,990; Florida 25, $5,914; no payments in Wyoming.'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2041. See [[cal.1963-10-31.medicare]].'
+    tags: [ok:fields-place, state:sc, state:la, state:me, state:al, state:nh, state:vt, state:fl, state:wy]
+  - id: cal.1963-08.welfare
+    when: Aug.
+    date: 1963-08
+    thread: welfare
+    c: 'Public Assistance, August 1963: of 54 eligible jurisdictions, 54 take part in Old-Age Assistance, Aid to Dependent Children and Aid to the Blind, 53 in Aid to the Permanently and Totally Disabled.'
+    n: '[[w.cq-weekly-report]], Nov. 22, 1963, 2040.'
