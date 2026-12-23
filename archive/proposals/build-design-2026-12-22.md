@@ -1,6 +1,6 @@
 # Making the site's pages: what to change
 
-For the owner, Dec. 22, 2026; rewritten the same day on the owner's second message. The owner approved it that afternoon, with the bar of marks kept. Nothing here has been built yet.
+For the owner, Dec. 22, 2026; rewritten the same day on the owner's second message. The owner approved it that afternoon, with the bar of marks kept. Built that evening but for step 4: see "What was built", at the end.
 
 ## The answer
 
@@ -48,3 +48,12 @@ About three to five hours of an Opus session, much of it in full builds, the old
 ## "Faster checks"
 
 The queue's item stays a separate job, after this one. The check takes about 5 minutes of a publication.
+
+## What was built
+
+Steps 1, 2, 3, 5, 6 and 7 are done, on `claude/build-design`. Step 4, the browser's part, is not, and waits on the owner's word.
+
+- **Why step 4 waits.** With the other steps done, it has little left to save. The calendar, Threads and Places pages show entries 435,569 times, and only 114,061 of those differ. An entry is now made once for all the pages on which the same of its citations and characters are first, so the firsts cost about 30,000 entries made again, well under a minute of the build. The pages stay as they were, and need no script.
+- **The time.** The whole build took 6 minutes 49 seconds on a machine with four processors, against about 35 minutes for the old code there. The old code took 57 on the publishing machine, so the build there may take 11 to 14; the first publication will show.
+- **The proof.** Of the 1,846 files a build writes, 1,836 are the same as the old code's, byte for byte, in runs with different `PYTHONHASHSEED`. The other 10 (eight feeds, their list, the calendar's ebook) differ only in the time of building they carry.
+- **Step 1.** The old build, watched for the files it opened, read none under `rules/`, `work/`, `archive/`, `notes/guide/` or `.claude/`, nor `CLAUDE.md`.

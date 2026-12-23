@@ -43,3 +43,12 @@ At `2a02582b`, one job at a time, 4 processors, no profiler, the entries' cache 
 - `footnotes.build` starts each entry with no note before it, so "*Id*." never depends on the page; `works.first_cites`, `_line_firsts`, `zhcite` and `cjk.firsts` do.
 - The first calendar page's one-time work, profiled (285.6 s, so shares): `vis.entry_claims` 110, `placepages.gather` 73, `congress` and `lives` lists about 45.
 - A later calendar page (cal1963Q1, 36.0 s profiled): `half_of_date` 8.8, `congress.inject` 8.0, `footnotes.apply` 1.3. `calsplit.nav_data`, the thread highlights' data, is under 0.7.
+
+## The build as changed, the same evening
+
+Four processors, 15 GB, no other work: 6 min. 49 s (00:54:35 to 01:01:24 UTC, Dec. 23, `PYTHONHASHSEED` 11); profiled, 7:45.
+
+- The stages: Congress and the Executive cut 34 to 38 s; every entry made once, about 100; the calendar about 80, its writing with it; Names 59; Places 21 to 25; Threads 17 to 19; the ebooks about 90, nearly all of it the whole calendar's one EPUB, in one process.
+- Entries shown on the calendar, Threads and Places: 435,569 times; 114,061 different by their firsts, 83,706 by id.
+- The writing of the calendar's pages, 7 minutes before: `calsplit.forward` made the table of months again for each anchor (`by_rule`, `years`). Made once now.
+- The old code on the same machine: about 35 minutes (00:02 to 00:37), other work beside it for most of that.
