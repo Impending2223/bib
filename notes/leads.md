@@ -2701,3 +2701,23 @@ Not found in the calendar; each from memory, to be found in a source before it i
 ### Sources not reached
 
 - cal.1960-09-28.laos-2: who the "Gen. Sing" at Luang Prabang is; left untagged.
+
+## FRUS of Apr. 6-11, 1961 (frus-1961-04-2, merged Dec. 23, 2026)
+
+### Sources not reached
+
+- cal.1961-04-07.defense-3: McNamara to the Joint Chiefs, Feb. 20, 1961 (doc. 23, Tab B) not found; no record of the proposed talk.
+- cal.1961-04-12.cuba-bay-of-pigs: whether Cuba was discussed with the Congressional leaders; the cable attached to Barnes's memorandum (doc. 91) not found.
+- cal.1961-04-10.indonesia-5: whether the Rusk-Luns talk went on "the following day" (doc. 163; cal.1961-04-11.indonesia may be it); the memorandum of Luns with Ball, Nitze and William Bundy, Apr. 11.
+- cal.1961-04-08.britain-2: the rest of telegram 4751 (doc. 382) is not printed.
+- cal.1961-04-07.europe-and-the-alliance: Vice President Johnson's speech to SHAPE is dated "April 62" in doc. 381.
+- cal.1961-04-06.laos-4: telegram 1547 to Vientiane, Apr. 19, 1961.
+- cal.1961-04-11.cuba-bay-of-pigs: the Mexican draft (USUN telegram 2804) and the Argentine draft (2808).
+- cal.1961-04-06.united-nations-2: Geneva despatch 175 and UNHCR press release 638.
+- cal.1961-04-06.latin-america: the telegrams and despatches Despatch 576 cites (Deptel 226; Embtels 342, 346; Desps. 330, 513, 642, 685).
+- cal.1961-04-14.thailand: the date of Sarit's letter to Dulles; its extract is withheld.
+
+### Persons
+
+- Doc. 311: Robert S. McCollum of State, not the register's robert-j; left untagged.
+- Doc. 57: "Abbas" and the Congolese minister "Bahizi" by surname only; doc. 180: the "Martin" of the Apr. 7 memorandum.
