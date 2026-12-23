@@ -136,6 +136,8 @@ tools/threads/file_sorted.py  files older entries under a newer thread from sort
 tools/works/quote_check.py  a book's quotations in the calendar, looked for in its text
 tools/congress/           one-time scripts that made congress/ (see below)
 tools/executive/          the one-time script that seeded executive/ from POCOM
+tools/daybook/beside.py    a newspaper issue's text set beside the lines a patch made from it, a page at a time, for the
+                          reader's last comparison (S11); reads only
 ```
 
 | key  | cited as  | list                                         |
