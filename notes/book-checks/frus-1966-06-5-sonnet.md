@@ -47,3 +47,17 @@ List made by going through each document and its footnotes in order.
 - SEATO and ANZUS entries, kept as filed: cal.1966-06-23.thailand (SEATO's economic role), cal.1966-06-27.australia-new-zealand-2 (the SEATO Council), cal.1966-06-30.australia-new-zealand (the ANZUS ministers).
 - No entry waits on an unmade thread (latin-america-el-salvador, east-germany).
 - Fixed before the merge: XIII, 179, Thompson's "considerable reduction" is of the French troops, not of American ones; tags to the held keys ahmed-ghulam and wriggins-w-howard; cocoa entries' `also` to ghana and nigeria; middle-east dropped from beside israel.
+
+## Checked from the page, Dec. 23, 2026
+
+Documents: all 23, each printed whole with its notes. Entries compared: the 66 entries the patches added, and their ops on entries in the tree. Corrected: 40 of the 66, and two sets of added words on tree entries. Added: 18 (16 split from lines past 100 words or from words the line lacked; 2 gaps: cal.1962.cambodia, cal.1964-10.philippines). Most Haiku added words are now in the lines, and those ops are gone; its patch is left with two to-check ops.
+
+The graver faults:
+
+- XIII, 179: Dobrynin's question whether a mutual-example cut would interest Washington was given as Dobrynin's own finding; fixed.
+- XXVII, 184: the Viet Cong rice route was garbled; Sihanouk's terms for the ICC and Italy's warning of nearly half a million troops were incomplete.
+- XXVIII, 238: Kouprasith's forecast of a Bolovens base was given as what the Lao expect.
+- XXVII, 314: Rusk's point, that a maximum effort should have been made after Vienna, was lost.
+- XIV, 162: Bator's own judgment (a forward step) was given as State's.
+- IV, 163; XXI, 14; XXXIV, 86: substance held in a cite's parenthesis or in lines far past 100 words; split.
+- XIII, 180 names the US-France cooperation agreement of July 27, 1961; a search of the tree found no entry telling it. The id cal.1961-07-27.france is claimed by the lnc-09-1961 reading; whether it tells the agreement is not checked.

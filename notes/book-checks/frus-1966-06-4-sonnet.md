@@ -31,7 +31,7 @@ Method: each document's text and footnotes gone through sentence by sentence aga
 - The two readers' patches paired by document: 88 of the second reader's 90 adds taken out (claims dropped), 2 kept (the G-10 ministers at The Hague, July 25-26; McNamara's telegram of June 28); what they had beyond the first reader's lines went in by add-words.
 - Told after all, by the second patch's add-words or add: XVII 122 n.3 (the June 18 notice), XIV 161 n.2 (the evening-reading summary), XXIX pt. 1, 87, n.2 (the June 28 telegram).
 - Tags: Wriggins to the roster's key, Kim Sung Eun to the FRUS list's key (kim-song-un), its people row taken out. Mt. Alto entries to the thread soviet-union-consular.
-- SEATO has no thread; its entries stay in thailand: cal.1966-06-22.thailand, -2, -3.
+- SEATO has no thread; its entries stay in thailand: cal.1966-06-22.seato, -2, -3.
 - cal.1966-06-21.middle-east: docs 276 and 279 were cited as the luncheon and the dinner; doc 276 is Part II of the June 21 meeting and doc 279 the Department's circular of June 27 (both in sources/frus-text/1966-06.json.xz). The parenthetical corrected.
 - FRUS XXI, docs. 276 and 279, on no reading list, then read whole with their notes (the coordinator's assignment) and told: cal.1966-06-21.saudi-arabia-7 to -9, cal.1966-06-21.middle-east-south-arabia, cal.1966-06-27.saudi-arabia and -2, and words on cal.1966-06-21.middle-east. Kennedy's letter of Oct. 25, 1962 (279 n.3) is in the calendar (1962; XVIII, doc. 88); the June 23 cancellations (n.2) are in the middle-east entry.
 
