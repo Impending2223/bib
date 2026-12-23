@@ -4035,3 +4035,7 @@ Undated in the book, for another source:
 - The day Betts introduced H.R. 11587 (cal.1960-04-08.economy; the page has only "by April 8").
 - The court that sentenced Licavoli (cal.1960-03-30.labor-4; CQ p. 632 does not say).
 - The day the four New York Republicans sent their letter on Nixon (cal.1960-04-11.elections-1960-nomination-3; CQ p. 635, "the press reported April 11").
+
+## CQ Weekly Report, Apr. 22, 1960 (Sonnet reader, merged Dec. 23, 2026)
+- cal.1960-04-21.foreign-aid: the House vote on H.R. 11510, 243–130 (CQ pp. 657, 700) or 243–131 (the line): Congressional Record.
+- cal.1960-02-29.economy-3: the day Thomas introduced H.R. 10743, Feb. 29 or Feb. 26 (CQ p. 690): Congressional Record.
