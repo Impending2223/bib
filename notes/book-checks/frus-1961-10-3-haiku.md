@@ -55,3 +55,7 @@ No unit is omitted. These are told inside an entry of the same act or meeting (C
 16. Doc 201 and 202: the septel that reports the concrete Laos issues (Harriman, Oct. 10).
 17. Doc 69: the Taylor Papers originals of Ewell's memoranda (Box 24, Daily Staff Meetings).
 18. Doc 395 n.1: the report's RG 59 file (E/CBA/REP, FRC 72 A 6248), not held.
+
+## The merger's pairing
+
+The Haiku patch was rewritten against the Sonnet patch: its repeats taken out (55 claims released, threads among them not counted), what they added put into the Sonnet patch's entries by `add-words`, and three entries kept (Sept. 24 and Oct. 3, State's two requests to Saigon; Sept. 26, the aid appropriation passed).

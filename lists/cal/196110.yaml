@@ -1045,6 +1045,20 @@ entries:
       - 1961-10-03T18:00Z
     time_band: workday midday
     time_zone: America/New_York
+  - id: cal.1961-10-03.trade
+    when: Oct. 3
+    date: '1961-10-03'
+    place: washington
+    thread: trade
+    c: Consultants on trade legislation meet in the afternoon; Willard Thorp warns that starting low would end in an impossible proposition even before it reached Congress.
+    n: '[FRUS 1961–63, VII–IX, microfiche supplement, doc. 448](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d448) ("last Tuesday," of Oct. 6; Ray Vernon''s notes prepared at Schaetzel''s request). Made public: FRUS 1961–63, VII–IX, microfiche supplement (1997). Names: Thorp. Check: the day; the place.'
+    tags: [name:thorp-willard-l]
+    time_range:
+      - 1961-10-03T16:00Z
+      - 1961-10-03T22:00Z
+    time_band: afternoon
+    time_zone: America/New_York
+    range_basis: record
   - id: cal.1961-10-04.opinion-5
     when: Oct. 4
     date: '1961-10-04'
@@ -1478,6 +1492,21 @@ entries:
     n: '[FRUS 1961–63, XIX, doc. 51](https://history.state.gov/historicaldocuments/frus1961-63v19/d51) (telegram 141). Sent 3:30 p.m. Made public: FRUS 1961–63, XIX (1996). See [[cal.1961-10-04.south-asia-2]]. Names: Byroade, Rountree, Zahir, Ayub.'
     tags: [name:byroade-henry-a, name:rountree-william-m, name:zahir-shah-mohammed, name:ayub-khan-mohammad, name:kennedy-john-f, name:rusk-dean]
     time_zone: America/New_York
+  - id: cal.1961-10-04.cuba
+    when: Oct. 4
+    date: '1961-10-04'
+    thread: cuba
+    c: Parrott telephones Assistant Secretary Woodward on the plan against Castro's removal, mentioning the President's interest; Woodward, away two weeks, leaves it to his deputy, Coerr.
+    n: '[FRUS 1961–63, X, doc. 266](https://history.state.gov/historicaldocuments/frus1961-63v10/d266) ("yesterday"; General Taylor later preferred the President''s interest not be mentioned; prepared by Parrott). Made public: FRUS 1961–63, X (1997). Names: Parrott, Woodward, Castro, Coerr, Kennedy, Taylor.'
+    tags: [name:parrott-thomas-a, name:woodward-robert-f, name:castro-fidel, name:coerr-wymberley-de-r, name:kennedy-john-f, name:taylor-maxwell]
+  - id: cal.1961-10-04.taiwan-3
+    when: By Oct. 4
+    date: '1961-10-04'
+    thread: taiwan
+    also: [united-nations, mongolia]
+    c: 'Acting Foreign Minister Hsu Shao-chang to Drumright: Chiang''s senior foreign policy advisers know Rusk''s answers to his questions; their consensus, a message from Kennedy would best keep Chiang from vetoing Outer Mongolia.'
+    n: '[FRUS 1961–63, XXII, doc. 66](https://history.state.gov/historicaldocuments/frus1961-63v22/d66) (n.2; telegram 289 of Oct. 4). Made public: FRUS 1961–63, XXII (1996). To check: telegram 289 from Taipei, Oct. 4, Central Files 303/10-461 (cited by FRUS 1961–63, XXII, doc. 66 n.2). Names: Drumright, Hsu Shao-chang, Chiang Kai-shek, Rusk, Kennedy. Check: the day.'
+    tags: [name:drumright-everett-f, name:hsu-shao-chang, name:chiang-kai-shek, name:rusk-dean, name:kennedy-john-f]
   - id: cal.1961-10-05.middle-east-syria
     when: Oct. 5
     date: '1961-10-05'
@@ -1587,12 +1616,13 @@ entries:
     date: '1961-10-05'
     thread: defense
     also: [soviet-union]
-    c: 'The Joint Chiefs to Kennedy, after his SIOP briefing, a comparison of the strategic forces: ICBMs, 42 American against 10 to 25 Soviet on Oct. 1, 382 against 75 to 125 in two years; "the US enjoys a military superiority over the USSR in both 1961 and 1963." LeMay puts the Soviet figures at 65 and 250.'
-    n: '[[w.poole-joint-chiefs-of-staff]], 40. See [[cal.1961-09-13.defense]]. Names: Kennedy, LeMay.'
+    c: 'The Joint Chiefs to Kennedy, after his SIOP briefing, a comparison of the strategic forces: ICBMs, 42 American against 10 to 25 Soviet on Oct. 1, 382 against 75 to 125 in two years; "the US enjoys a military superiority over the USSR in both 1961 and 1963." LeMay puts the Soviet figures at 65 and 250.{1} By their count, for 1961 and 1963: heavy bombers 574 to 150, then 630 to 145; medium 788 to 975, then 575 to 850; submarine missiles 97 to 78, then 145 to 108; other delivery aircraft and cruise missiles 2,645 to 250, then 2,685 to 250; Soviet medium-range missiles 250–300, then 350–400. Europe''s commander believes, without proof, half the Soviet fighter-bombers carry nuclear weapons.{2}'
+    n: '[FRUS 1961–63, VIII, doc. 49](https://history.state.gov/historicaldocuments/frus1961-63v08/d49) (JCSM-697-61; "Long Range Aircraft," "Submarine Launched Missiles" and "Other"; the footnote on USCINCEUR''s belief; no Allied forces counted; the Appendix not printed). [[w.poole-joint-chiefs-of-staff]], 40. Made public: FRUS 1961–63, VIII (1996). See [[cal.1961-09-13.defense]]. Names: Kennedy, LeMay.'
     src:
-      c: 3bbbc726
+      c: 27e5a225
       rows:
-        - 'w.poole-joint-chiefs-of-staff 40: all'
+        - 'w.poole-joint-chiefs-of-staff 40: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v08/d49: 2'
     tags: [name:kennedy-john-f, name:lemay-curtis-e]
     time_range:
       - 1961-10-05T13:00Z
@@ -1604,16 +1634,26 @@ entries:
     when: Oct. 5
     date: '1961-10-05'
     thread: cuba
-    c: 'Bundy to the Secretary of State, NSAM 100, "Contingency Planning for Cuba": "In confirmation of oral instructions conveyed to Assistant Secretary of State Woodward, a plan is desired for the indicated contingency."'
-    n: '[[w.sen-church-alleged-assassination-plots]], 136 ("stated in full"; the contingency, by the Committee''s account, Castro''s removal from the Cuban scene). To check: NSAM 100, Oct. 5, 1961, Bundy to the Secretary of State (cited by [[w.sen-church-alleged-assassination-plots]], 136). See [[cal.1961-10.cuba]]. Names: Bundy, Woodward.'
-    tags: [name:bundy-mcgeorge, name:woodward-robert-f, a:polity:cu]
+    c: 'Bundy to the Secretary of State, NSAM 100, "Contingency Planning for Cuba": "In confirmation of oral instructions conveyed to Assistant Secretary of State Woodward, a plan is desired for the indicated contingency."{1} Copies to McNamara, the Director of Central Intelligence and Goodwin, director of the Cuban Task Force.{2}'
+    n: '[FRUS 1961–63, X, doc. 265](https://history.state.gov/historicaldocuments/frus1961-63v10/d265) (NSAM 100; copies). [[w.sen-church-alleged-assassination-plots]], 136 ("stated in full"; the contingency, by the Committee''s account, Castro''s removal from the Cuban scene). Made public: the Church Committee''s interim report, Nov. 20, 1975. See [[cal.1961-10.cuba]]. Names: Bundy, Woodward, McNamara, Goodwin.'
+    src:
+      c: 7b2cae8e
+      rows:
+        - 'w.sen-church-alleged-assassination-plots 136: ?'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d265: 2'
+    tags: [name:bundy-mcgeorge, name:woodward-robert-f, a:polity:cu, name:mcnamara-robert-s, name:goodwin-richard-n]
   - id: cal.1961-10-05.cuba-2
     when: Oct. 5
     date: '1961-10-05'
     thread: cuba
-    c: 'Parrott, secretary of the Special Group, to the Deputy Assistant Secretary for Latin American Affairs: "what was wanted was a plan against the contingency that Castro would in some way or other be removed from the Cuban scene"; "the presence and positions of Raul (Castro) and Che Guevara must be taken into account." Taylor, by Parrott, preferred "the President''s interest in the matter not be mentioned." Parrott asks Barnes of the CIA for an up-to-date report on "what is going on and what is being planned."'
-    n: '[[w.sen-church-alleged-assassination-plots]], 136 (Parrott, memorandum for the record, Oct. 5, 1961; Parrott, 1975: removal by means "short of being killed," 137). Made public: the Church Committee''s interim report, Nov. 20, 1975. To check: Memorandum for the Record, Parrott, Oct. 5, 1961 (cited by [[w.sen-church-alleged-assassination-plots]], 136). See [[cal.1961-10-05.cuba]]. Names: Castro, Raúl Castro, Guevara, Taylor, Barnes.'
-    tags: [name:castro-fidel, name:castro-raul, name:guevara-ernesto, name:taylor-maxwell, name:barnes-c-tracy]
+    c: 'Parrott, secretary of the Special Group, to the Deputy Assistant Secretary for Latin American Affairs: "what was wanted was a plan against the contingency that Castro would in some way or other be removed from the Cuban scene"; "the presence and positions of Raul (Castro) and Che Guevara must be taken into account." Taylor, by Parrott, preferred "the President''s interest in the matter not be mentioned." Parrott asks Barnes of the CIA for an up-to-date report on "what is going on and what is being planned."{1} Coerr, the deputy, takes it on: terms broad, State to direct with Defense and the CIA, a draft by Monday, not a crash program; Goodwin knows of it, the President''s interest to stay out, Coerr offering it as his own office''s. Barnes, not told of that interest, has heard of the requirement from Goodwin, and is to set his report against the plan approved in August.{2}'
+    n: '[FRUS 1961–63, X, doc. 266](https://history.state.gov/historicaldocuments/frus1961-63v10/d266) (the plan approved by the Special Group and higher authority in August). [[w.sen-church-alleged-assassination-plots]], 136 (Parrott, memorandum for the record, Oct. 5, 1961; Parrott, 1975: removal by means "short of being killed," 137). Made public: the Church Committee''s interim report, Nov. 20, 1975. See [[cal.1961-10-05.cuba]]. Names: Castro, Raúl Castro, Guevara, Taylor, Barnes, Coerr, Goodwin, Kennedy.'
+    src:
+      c: b2c34c27
+      rows:
+        - 'w.sen-church-alleged-assassination-plots 136: ?'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d266: 2'
+    tags: [name:castro-fidel, name:castro-raul, name:guevara-ernesto, name:taylor-maxwell, name:barnes-c-tracy, name:coerr-wymberley-de-r, name:goodwin-richard-n, name:kennedy-john-f]
   - id: cal.1961-10-05.china-leadership
     when: Oct. 5
     date: '1961-10-05'
@@ -1887,23 +1927,249 @@ entries:
     also: [intelligence, soviet-union]
     c: Special National Intelligence Estimate 11–12–61, "The Soviet Threat to Iran and the CENTO Area", to be published.
     n: '[FRUS 1961–63, XVII, doc. 121](https://history.state.gov/historicaldocuments/frus1961-63v17/d121) (the memorandum and n.1). To check: SNIE 11–12–61, Oct. 5 (cited by FRUS 1961–63, XVII, doc. 121 n.1). Made public: FRUS 1961–63, XVII (1994). Check: the place; that it was published as expected.'
+  - id: cal.1961-10-05.vietnam-4
+    when: Oct. 5
+    date: '1961-10-05'
+    place: washington
+    thread: vietnam
+    c: 'Nitze asks Navy Secretary Connally, by Oct. 7: how far offshore the United States could patrol South Vietnam''s coast against Viet Cong infiltration by sea without a harmful precedent; whether that would help; whether the Pacific naval forces could do it without harm to other missions.'
+    n: '[FRUS 1961–63, I, doc. 146](https://history.state.gov/historicaldocuments/frus1961-63v01/d146) ("preferably by noon Saturday, 7 October"; at South Vietnam''s request, presumably). Made public: FRUS 1961–63, I (1988). Names: Nitze, Connally.'
+    tags: [name:nitze-paul, name:connally-john]
+  - id: cal.1961-10-05.vietnam-5
+    when: Oct. 5
+    date: '1961-10-05'
+    place: washington
+    thread: vietnam
+    c: 'Rusk, eyes only, to Nolting: deep concern in Washington; asks his "most candid assessment" whether McGarr and Gardiner are "the right men for the job" and work "effectively together," and his "most urgent estimate" of the prospects and of the action "essential in Viet-Nam not to succumb to Viet Cong."'
+    n: '[FRUS 1961–63, I, doc. 147](https://history.state.gov/historicaldocuments/frus1961-63v01/d147) (n.2; telegram 388, drafted by Rusk; not printed). Made public: FRUS 1961–63, I (1988). To check: telegram 388, Oct. 5, 1961, Central Files 751K00/10–561 (cited by FRUS 1961–63, I, doc. 147 n.2). Names: Rusk, Nolting, McGarr, Gardiner.'
+    tags: [name:rusk-dean, name:nolting-frederick-e-jr, name:mcgarr-lionel-c, name:gardiner-arthur-z]
+  - id: cal.1961-10-05.berlin-and-vienna-4
+    when: Oct. 5
+    date: '1961-10-05'
+    place: washington
+    thread: berlin-and-vienna
+    also: [soviet-union, intelligence]
+    c: 'The CIA''s weekly review: Moscow''s handling of the Rusk–Gromyko talks shows confidence in formal negotiations, a decisive phase. Soviet journalists to Americans: the next weeks decide; the year-end deadline might be revised if talks are under way or set. The embassy''s third secretary in Mexico City: no separate treaty if agreement is possible. A *Pravda* man: the next six weeks decide a summit date, perhaps 1962; a TASS man: Khrushchev will have "very interesting warnings" at the Party congress if talks fail.'
+    n: '[FRUS 1961–63, V, doc. 122](https://history.state.gov/historicaldocuments/frus1961-63v05/d122) (Current Intelligence Weekly Review, East-West relations; "the date "sometime in 1962" provided the US agreed to the principle of negotiations"; one paragraph, 13 lines, not declassified; CIA Job 79-S01060A). Made public: FRUS 1961–63, V (1998). Names: Rusk, Gromyko, Khrushchev.'
+    tags: [name:rusk-dean, name:gromyko-andrei, name:khrushchev-nikita-s, ok:fields-place]
+  - id: cal.1961-10-05.berlin-and-vienna-2
+    when: By Oct. 5
+    date: '1961-10-05'
+    thread: berlin-and-vienna
+    also: [soviet-union, comecon]
+    part_of: cal.1961-10-05.berlin-and-vienna-4
+    c: 'The review''s public signs: Sept. 26, a Moscow lecturer forecasts negotiations after the Rusk–Gromyko talks, citing the disarmament principles; Sept. 28, *Neues Deutschland*, "there will be negotiations"; Sept. 30, Gomulka, nothing on "our side" bars a settlement by negotiation; Oct. 2, *Pravda*, having only reported the first two talks, calls them cordial, Gromyko likely to see Kennedy; *Izvestia*, not all "leaden clouds of war"; the Polish news service, a foreign ministers'' conference, then a summit.'
+    n: '[FRUS 1961–63, V, doc. 122](https://history.state.gov/historicaldocuments/frus1961-63v05/d122) (the *Pravda* quotation of a US statement; "UN circles" expect the conference and summit; the *Izvestia* article''s day not given). See [[cal.1961-10-05.berlin-and-vienna-4]]. Names: Rusk, Gromyko, Gomulka, Kennedy.'
+    tags: [name:rusk-dean, name:gromyko-andrei, name:gomulka-wladyslaw, name:kennedy-john-f, ok:fields-place]
+  - id: cal.1961-10-05.berlin-and-vienna-3
+    when: By Oct. 5
+    date: '1961-10-05'
+    thread: berlin-and-vienna
+    also: [comecon, soviet-union]
+    part_of: cal.1961-10-05.berlin-and-vienna-4
+    c: 'Communist sources in London: the bloc foreign ministers meet in November; without talks, a peace conference; with them, postponed two or three months into 1962; "Communist diplomats," a treaty may wait. Sept. 30, Gomulka: the treaty to give West Berlin free communications and great-power or UN guarantees; Novotný, "Let us agree on guarantees." the year-end treaty is muted, but *Izvestia*, Sept. 29, and East Germany keep it; an intercepted East German message: free of economic disruption by Dec. 1.'
+    n: '[FRUS 1961–63, V, doc. 122](https://history.state.gov/historicaldocuments/frus1961-63v05/d122) (Gomulka also referred to the deadline in speeches on a visit to Prague; Novotný: "Let us agree on guarantees for West Berlin, as clearly indicated by Khrushchev"; the intercept, "completely free from economic disruption by 1 December 1961"). Made public: FRUS 1961–63, V (1998). See [[cal.1961-10-05.berlin-and-vienna-4]]. Names: Gomulka, Novotný, Khrushchev.'
+    tags: [name:gomulka-wladyslaw, name:novotny-antonin, name:khrushchev-nikita-s, ok:fields-place]
+  - id: cal.1961-10-05.testing
+    when: Oct. 5
+    date: '1961-10-05'
+    thread: testing
+    also: [berlin-and-vienna, soviet-union]
+    part_of: cal.1961-10-05.berlin-and-vienna-4
+    c: 'The CIA''s review: Moscow stresses European security and partial disarmament to widen talks, no substitute for a German treaty. The memorandum of Sept. 26 repeats old measures, more of them "partial" perhaps against neutralist dismay that a test ban come only with general disarmament; several court West Europeans. Its call against first use of nuclear weapons is at odds with Khrushchev''s word to Sulzberger.'
+    n: '[FRUS 1961–63, V, doc. 122](https://history.state.gov/historicaldocuments/frus1961-63v05/d122) (Disarmament; the measures: a NATO–Warsaw Pact nonaggression pact, a nuclear-free zone in Central Europe, withdrawal or cuts of foreign troops in Europe, no nuclear weapons to other countries). Made public: FRUS 1961–63, V (1998). See [[cal.1961-10-05.berlin-and-vienna-4]]; [[cal.1961-09-26.testing-2]]. Names: Khrushchev, Sulzberger.'
+    tags: [name:khrushchev-nikita-s, name:sulzberger-c-l, ok:fields-place]
+  - id: cal.1961-10-05.defense-2
+    when: Oct. 5
+    date: '1961-10-05'
+    place: washington
+    thread: defense
+    also: [soviet-union]
+    part_of: cal.1961-10-05.defense
+    c: 'The Chiefs'' judgment: Soviet intentions turn on their ICBMs; superiority greater in 1963 than in 1961. Until mid-1963 it strongly deters a deliberate Soviet general war, doubtful save by miscalculation; later, hardened and mobile missiles deter more. But the Soviets seek future advantage, in missile defense and military space.'
+    n: '[FRUS 1961–63, VIII, doc. 49](https://history.state.gov/historicaldocuments/frus1961-63v08/d49) ("Relatively speaking, the superiority is not as great in 1961 as it will be in 1963 because of the increased build-up of hardened US missile sites beginning in late 1961"; "relatively secure strategic weapon systems" in 1962). Made public: FRUS 1961–63, VIII (1996). See [[cal.1961-10-05.defense]]. Names: Lemnitzer.'
+    tags: [name:lemnitzer-lyman-l]
+  - id: cal.1961-10-05.taiwan
+    when: Oct. 5
+    date: '1961-10-05'
+    place: washington
+    thread: taiwan
+    also: [united-nations, mongolia]
+    c: 'Kennedy to Chiang: regard for his statesmanship, support for the alliance, approval of Drumright''s reassurances to his seven questions, the need to keep Communist China out of the UN. Rusk''s warning of trouble after a defeat was no threat; bridge the difference: no veto of Outer Mongolia by Chiang, no new American step toward it for now. By notes of a Rusk–Bundy telephone talk, Bundy drafted it, Rusk and Kennedy cleared it.'
+    n: '[FRUS 1961–63, XXII, doc. 66](https://history.state.gov/historicaldocuments/frus1961-63v22/d66) (sent Oct. 5; "neither he nor I would ever intend to state such a concern to a trusted ally in tones of threat"; an earlier informal message went through Bundy to Ambassador Yeh; the telephone notes by Phyllis Bernau). Made public: FRUS 1961–63, XXII (1996). To check: Bernau''s notes of the Rusk–Bundy telephone conversation, Oct. 5, Rusk Files, Lot 72 D 192 (cited by FRUS 1961–63, XXII, doc. 66 n.0). Names: Kennedy, Chiang Kai-shek, Drumright, Rusk, Bundy, Yeh.'
+    tags: [name:kennedy-john-f, name:chiang-kai-shek, name:drumright-everett-f, name:rusk-dean, name:bundy-mcgeorge, name:yeh-george-k-c]
+  - id: cal.1961-10-05.taiwan-2
+    when: Oct. 5
+    date: '1961-10-05'
+    place: washington
+    thread: taiwan
+    also: [united-nations]
+    c: 'State to Drumright: tell Hsu a public statement on Chinese representation is not necessary or desirable now; support has been stated as recently as the joint statement with Ch''en on Aug. 2. Drumright passes it to Hsu.'
+    n: '[FRUS 1961–63, XXII, doc. 67](https://history.state.gov/historicaldocuments/frus1961-63v22/d67) (n.4; telegram 226 of Oct. 5; the joint statement, 1961 Pub. Papers 545–546). Made public: FRUS 1961–63, XXII (1996). To check: telegram 226 to Taipei, Oct. 5 (cited by FRUS 1961–63, XXII, doc. 67 n.4). Names: Drumright, Hsu Shao-chang, Chen Cheng. Check: the day Drumright passed it.'
+    tags: [name:drumright-everett-f, name:hsu-shao-chang, name:chen-cheng]
+  - id: cal.1961-10-05.taiwan-3
+    when: Oct. 5
+    date: '1961-10-05'
+    place:
+      - taipei
+      - washington
+    thread: taiwan
+    also: [united-nations, mongolia]
+    c: Chiang instructs Ambassador Yeh to seek from Kennedy a public statement of strong support for Taiwan and a pledge of every means, the Security Council included, to bar Communist China from the UN; Hsu tells the American embassy.
+    n: '[FRUS 1961–63, XXII, doc. 67](https://history.state.gov/historicaldocuments/frus1961-63v22/d67) ("yesterday," of Oct. 6; n.3, telegram 293 of Oct. 5). Made public: FRUS 1961–63, XXII (1996). To check: telegram 293 from Taipei, Oct. 5, Central Files 303/10-561 (cited by FRUS 1961–63, XXII, doc. 67 n.3). Names: Chiang Kai-shek, Yeh, Kennedy, Hsu Shao-chang.'
+    tags: [name:chiang-kai-shek, name:yeh-george-k-c, name:kennedy-john-f, name:hsu-shao-chang]
+  - id: cal.1961-10-05.africa
+    when: Oct. 5
+    date: '1961-10-05'
+    time: 1961-10-05T23:30Z
+    place: washington
+    thread: africa
+    also: [congo]
+    c: 'State to Gullion and Elbrick: intelligence says Holden Roberto of the UPA is losing the Angolan movement to radicals; the MPLA, backed by Gizenga''s people, moving into Léopoldville to throw him out; Adoula and Mobutu give him no aid; he should be strengthened lest the UPA and MPLA come to an accommodation. Gullion to tell Adoula secretly that the United States regards Roberto as leader of the genuine movement and that an MPLA takeover is not in his interest; the Portuguese not to learn.{1} State holds Roberto a genuine non-Communist nationalist whose continued control serves American interests.{2}'
+    n: '[FRUS 1961–63, XXI, doc. 355](https://history.state.gov/historicaldocuments/frus1961-63v21/d355) (drafted by Wight Oct. 2, repeated to Lisbon; "unless you perceive objection"; Roberto "believes Adoula friendly to him"). Made public: FRUS 1961–63, XXI (1995). To check: the telegram, Central Files 753N.00/10-561. Names: Gullion, Elbrick, Holden Roberto, Gizenga, Adoula, Mobutu.'
+    src:
+      c: f497bb8f
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v21/d355: 1, 2'
+    tags: [name:gullion-edmund-a, name:elbrick-c-burke, name:holden-roberto, name:gizenga-antoine, name:adoula-cyrille, name:mobutu-joseph-d]
+    time_zone: America/New_York
+  - id: cal.1961-10-05.middle-east-2
+    when: Oct. 5
+    date: '1961-10-05'
+    place: washington
+    thread: middle-east
+    c: 'Komer to Bundy on Iran: no plan against direct Soviet attack short of general war, by old NSC policy; plans against internal strife or Middle East attack, up to two divisions and supporting forces, miss the problem. New plans urgent, without waiting for policy; ISA asks the Joint Chiefs for a study in two weeks of nuclear or non-nuclear support; an Iran task force group weighs deterrence.'
+    n: '[FRUS 1961–63, XVII, doc. 122](https://history.state.gov/historicaldocuments/frus1961-63v17/d122) (with the status report on Iran contingency planning; "two-week deadline"; State''s memorandum would have policy decided first). Made public: FRUS 1961–63, XVII (1994). Names: Komer, Bundy.'
+    tags: [name:komer-robert-w, name:bundy-mcgeorge]
+  - id: cal.1961-10-05.israel
+    when: Oct. 5
+    date: '1961-10-05'
+    place: washington
+    thread: israel
+    c: 'The intelligence estimate on Israel for two or three years: the elections changed little; Mapai, though down a few seats, stays the key to coalitions and Ben Gurion dominant while active; his death would bring a contest in Mapai but little change of policy. The economy grows fast but depends on aid as German reparations fall, probably cutting investment.'
+    n: '[FRUS 1961–63, XVII, doc. 123](https://history.state.gov/historicaldocuments/frus1961-63v17/d123) (NIE 35-61; concurred by the Intelligence Board, the FBI abstaining; the discussion, 7-1/2 pages, in the supplement, not read; paragraph 4, 13 lines, not declassified). Made public: FRUS 1961–63, XVII (1994). To check: the Discussion, in the supplement. Names: Ben Gurion.'
+    tags: [name:ben-gurion-david]
+  - id: cal.1961-10-05.israel-2
+    when: Oct. 5
+    date: '1961-10-05'
+    place: washington
+    thread: israel
+    also: [middle-east]
+    part_of: cal.1961-10-05.israel
+    c: 'On the Arabs: no improvement; border incidents likely; the Jordan water diversion and the nuclear program may bring forceful action; the UAR''s breakup little effect unless borders erupt. Israel''s superiority inhibits attack, great-power reaction a preventive war; a third round less than even. It will lean on the West, keep Soviet relations correct for its Jews there, court Turkey and Iran and aid Africans and Asians.'
+    n: '[FRUS 1961–63, XVII, doc. 123](https://history.state.gov/historicaldocuments/frus1961-63v17/d123) ("a third round of major hostilities"). Made public: FRUS 1961–63, XVII (1994). See [[cal.1961-10-05.israel]].'
+  - id: cal.1961-10-05.laos
+    when: Oct. 5
+    date: '1961-10-05'
+    place: washington
+    thread: laos
+    also: [vietnam]
+    c: 'U. Alexis Johnson sends Bundy a talking paper and draft instructions for Harriman, chiefly for Kennedy''s approval of bilateral talks with the Soviets at Geneva. Laos: ICC voting and powers, SEATO protocol and French mission unsettled; Souvanna has not agreed a unity government nor the parties demobilization; the royal army larger, the enemy stronger; Soviet airlift to Tchepone. Aims: no renewed fighting, an ICC without veto, Souvanna, demobilization.{1} The cease-fire generally holds, probing rising. Viet Minh movement into southern Laos has increased: the enemy may be accepting stalemate in Laos for now and giving priority to South Vietnam. A further aim: the most Soviet responsibility for Communist compliance.{2}'
+    n: '[FRUS 1961–63, XXIV, doc. 194](https://history.state.gov/historicaldocuments/frus1961-63v24/d194) (the attached talking paper, "Southeast Asia"; the draft instructions not yet seen by Rusk; other courses early the next week; instructions as sent, doc. 200). Made public: FRUS 1961–63, XXIV (1994). To check: the memorandum, Central Files 790.00/10-561. See [[cal.1961-10-05.laos-2]]. Names: U. Alexis Johnson, Bundy, Harriman, Kennedy, Souvanna Phouma, Rusk.'
+    src:
+      c: 6a5d14c7
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d194: 1, 2'
+    tags: [name:johnson-u-alexis, name:bundy-mcgeorge, name:harriman-w-averell, name:kennedy-john-f, name:souvanna-phouma, name:rusk-dean]
+  - id: cal.1961-10-05.vietnam-6
+    when: Oct. 5
+    date: '1961-10-05'
+    place: washington
+    thread: vietnam
+    also: [laos]
+    part_of: cal.1961-10-05.laos
+    c: 'The paper on South Vietnam: by the country team, Diệm''s government no stronger politically, the field command without authority; the Viet Cong growing faster than Saigon''s forces, regulars 7,000 to about 17,000 since January, three attacks of over 1,000 men in September, perhaps to hold an area for a "government"; infiltration through Laos, the demilitarized zone and by sea rising, outside matériel slight.'
+    n: '[FRUS 1961–63, XXIV, doc. 194](https://history.state.gov/historicaldocuments/frus1961-63v24/d194) (the country team: September saw no "progress toward attainment task force goals of creating viable and increasingly democratic society"). Made public: FRUS 1961–63, XXIV (1994). See [[cal.1961-10-05.laos]]. Names: Diệm.'
+    tags: [name:ngo-dinh-diem]
+  - id: cal.1961-10-05.thailand
+    when: Oct. 5
+    date: '1961-10-05'
+    place: washington
+    thread: thailand
+    also: [cambodia, laos]
+    part_of: cal.1961-10-05.laos
+    c: 'The paper on Thailand and Cambodia: Bangkok dissatisfied with SEATO, wants a bilateral pact and fears a Souvanna government loses Laos, though stable at home; Cambodia''s relations with Saigon worsening, and little hope of better border control of the Viet Cong despite some clashes.'
+    n: '[FRUS 1961–63, XXIV, doc. 194](https://history.state.gov/historicaldocuments/frus1961-63v24/d194) (sections E to G). Made public: FRUS 1961–63, XXIV (1994). See [[cal.1961-10-05.laos]]. Names: Souvanna Phouma.'
+    tags: [name:souvanna-phouma]
+  - id: cal.1961-10-05.laos-2
+    when: Oct. 5
+    date: '1961-10-05'
+    time: 1961-10-05T22:00Z
+    place: washington
+    thread: laos
+    follows:
+      - cal.1961-10-05.laos
+    c: The President meets Harriman, Rostow and U. Alexis Johnson, off the record; he discusses Laos with Harriman, called back from Geneva, and instructs him to return.
+    n: '[FRUS 1961–63, XXIV, doc. 194](https://history.state.gov/historicaldocuments/frus1961-63v24/d194) (n.1: "6 p.m.," from the President''s Appointment Book; no other record found); [FRUS 1961–63, XXIV, doc. 196](https://history.state.gov/historicaldocuments/frus1961-63v24/d196) (n.2; 6 p.m.); [FRUS 1961–63, XXIV, doc. 198](https://history.state.gov/historicaldocuments/frus1961-63v24/d198) ("the President called Ambassador Harriman back and discussed the matter yesterday with him"); [FRUS 1961–63, XXIV, doc. 199](https://history.state.gov/historicaldocuments/frus1961-63v24/d199) ("he had talked to Ambassador Harriman yesterday"). Made public: FRUS 1961–63, XXIV (1994). The order: after [[cal.1961-10-05.laos]], [FRUS 1961–63, XXIV, doc. 194](https://history.state.gov/historicaldocuments/frus1961-63v24/d194) (the paper to be discussed with the President that afternoon). Check: FRUS 1961–63, XXIV, doc. 196 gives the talk with the President as Friday, Oct. 6; its own n.2 gives 6 p.m., Thursday, Oct. 5. To check: President''s Appointment Book, Oct. 5, Kennedy Library (cited by FRUS 1961–63, XXIV, doc. 194 n.1). Names: Kennedy, Harriman, Rostow, U. Alexis Johnson.'
+    tags: [name:kennedy-john-f, name:harriman-w-averell, name:rostow-walt-w, name:johnson-u-alexis]
+    time_zone: America/New_York
+  - id: cal.1961-10-05.laos-3
+    when: Oct. 5
+    date: '1961-10-05'
+    place: washington
+    thread: laos
+    also: [vietnam, thailand]
+    follows:
+      - cal.1961-10-05.laos-5
+    c: 'Haydn Williams to McNamara, before next week''s NSC meeting: a political settlement, which Harriman for the first time sees possible, but a neutral Laos might go Communist; the present ambiguity, holding actions that fail the aim and risk Laos being overrun; SEATO Plan 5, or 5-Plus, a divided Laos with SEATO on the offensive. The Chiefs would not wait for renewed fighting if a buildup shows it imminent.'
+    n: '[FRUS 1961–63, XXIV, doc. 196](https://history.state.gov/historicaldocuments/frus1961-63v24/d196) (alternatives 1–3; many of the actions not mutually exclusive). Made public: FRUS 1961–63, XXIV (1994). The order: after [[cal.1961-10-05.laos-5]], [FRUS 1961–63, XXIV, doc. 196](https://history.state.gov/historicaldocuments/frus1961-63v24/d196) (it cites the Chiefs'' paper of Oct. 5). Names: Williams, McNamara, Harriman.'
+    tags: [name:williams-haydn, name:mcnamara-robert-s, name:harriman-w-averell]
+  - id: cal.1961-10-05.vietnam-7
+    when: Oct. 5
+    date: '1961-10-05'
+    place: washington
+    thread: vietnam
+    also: [thailand, laos, china]
+    part_of: cal.1961-10-05.laos-3
+    c: 'Other courses: Rostow''s SEATO forces on South Vietnam''s Laos border (Harriman: no harm to Geneva); U.S. forces in Thailand, where the Thais ask a bilateral treaty, or South Vietnam, with coastal patrol (Diệm''s wish for a treaty breaching the Geneva Accords); covert action against North Vietnam and China with GRC and Saigon forces. Plan 32-59 approved, 5 complete, 5-Plus only a U.S. concept, 4 and 6 still being worked.'
+    n: '[FRUS 1961–63, XXIV, doc. 196](https://history.state.gov/historicaldocuments/frus1961-63v24/d196) (alternative 4 and Planning; Plan 5-Plus other SEATO nations told of but not agreed; the Berlin commitments must be weighed). Made public: FRUS 1961–63, XXIV (1994). See [[cal.1961-10-05.laos-3]]. Names: Rostow, Harriman, Diệm.'
+    tags: [name:rostow-walt-w, name:harriman-w-averell, name:ngo-dinh-diem]
+  - id: cal.1961-10-05.laos-4
+    when: Oct. 5
+    date: '1961-10-05'
+    place: washington
+    thread: laos
+    also: [vietnam, defense]
+    c: 'The Joint Chiefs to McNamara: they do not endorse the State–Defense–Joint Staff plan for limited holding actions in Southeast Asia; its actions would "seriously undermine our military position in the Far East."'
+    n: '[FRUS 1961–63, XXIV, doc. 196](https://history.state.gov/historicaldocuments/frus1961-63v24/d196) (n.3; JCSM-690-61). Made public: FRUS 1961–63, XXIV (1994). To check: JCSM-690-61, Oct. 5, RG 330, McNamara Files: FRC 71 A 3470 (cited by FRUS 1961–63, XXIV, doc. 196 n.3). Names: McNamara.'
+    tags: [name:mcnamara-robert-s]
+  - id: cal.1961-10-05.laos-5
+    when: Oct. 5
+    date: '1961-10-05'
+    place: washington
+    thread: laos
+    also: [vietnam, berlin-and-vienna]
+    c: 'The Joint Chiefs to McNamara: SEATO Plan 5, or a suitable variation, the "military minimum commensurate with the situation" to keep Laos, South Vietnam and at length Southeast Asia; with crises in Berlin and Southeast Asia at once, it would be an American counter to a Soviet denial of access to Berlin.'
+    n: '[FRUS 1961–63, XXIV, doc. 196](https://history.state.gov/historicaldocuments/frus1961-63v24/d196) (n.6; JCSM-704-61). Made public: FRUS 1961–63, XXIV (1994). To check: JCSM-704-61, Oct. 5, RG 330, McNamara Files: FRC 71 A 3470 (cited by FRUS 1961–63, XXIV, doc. 196 n.6). Names: McNamara.'
+    tags: [name:mcnamara-robert-s]
+  - id: cal.1961-10-05.thailand-2
+    when: By Oct. 5
+    date: '1961-10-05'
+    place: bangkok
+    thread: thailand
+    also: [laos]
+    c: 'SEATO''s military advisers, meeting at Bangkok, discuss Plan 6, against large North Vietnamese intervention: the basic plan done; forces and commanders under discussion.'
+    n: '[FRUS 1961–63, XXIV, doc. 196](https://history.state.gov/historicaldocuments/frus1961-63v24/d196) (Planning, d: "being discussed this week"; Plan 4, against North Vietnamese and Chinese intervention, at the same stage). Made public: FRUS 1961–63, XXIV (1994). Check: the days.'
   - id: cal.1961-10-06.berlin-and-vienna
     when: Oct. 6
     date: '1961-10-06'
     time: 1961-10-06T21:00Z
     place: washington
     thread: berlin-and-vienna
-    c: 'Gromyko at the White House. Berlin;{1} no movement.{2} A Friday evening, more than two hours in the Oval Room of the residence. Gromyko again puts West Berlin as an international zone; Kennedy: "You''re offering us an apple for an orchard." Kennedy gives him Krylov''s fable of the swan, the pike and the crab, a copy for Khrushchev too.{3}'
-    n: '[FRUS 1961–63, XIV, doc. 170](https://history.state.gov/historicaldocuments/frus1961-63v14/d170). [[w.reeves-president-kennedy]], 239; [[w.sorensen-kennedy]], 599 ("You have offered to trade us an apple for an orchard"); [[w.odonnell-johnny-we-hardly-knew]], 345–46 (a Friday evening in October: Gromyko in the Oval Room of the residence for more than two hours; West Berlin as an international zone, Kennedy: "You''re offering us an apple for an orchard"; Krylov''s fable of the swan, the pike and the crab, a copy for Gromyko and one for Khrushchev; the troika); [[w.odonnell-johnny-we-hardly-knew]], 345–46. To check: *Time*, Oct. 13, 1961 (cited by [[w.reeves-president-kennedy]], 239). See [[cal.1961-06-03.berlin-and-vienna]]. Names: Gromyko, Kennedy, Khrushchev.'
+    also: [laos]
+    c: 'Gromyko at the White House. Berlin;{1} no movement.{2} A Friday evening, more than two hours in the Oval Room of the residence. Gromyko again puts West Berlin as an international zone; Kennedy: "You''re offering us an apple for an orchard." Kennedy gives him Krylov''s fable of the swan, the pike and the crab, a copy for Khrushchev too.{3} Gromyko: if the United States will not take a peace treaty settling borders and nuclear weapons, the USSR would sign on Berlin alone, those to be settled separately. Kennedy: the Soviet proposals change Berlin''s status at American cost.{4} Gromyko agrees to bilateral talks through Thompson. Laos too is discussed (with Rusk, Kohler and Akalovsky; Menshikov, Semenov and Sukhodrev).{5}'
+    n: '[FRUS 1961–63, XXIV, doc. 199](https://history.state.gov/historicaldocuments/frus1961-63v24/d199) (5 p.m.; participants). [FRUS 1961–63, V, doc. 123](https://history.state.gov/historicaldocuments/frus1961-63v05/d123) (editorial note; two hours; the memorandum of conversation, FRUS 1961–63, XIV, 468–480). [FRUS 1961–63, XIV, doc. 170](https://history.state.gov/historicaldocuments/frus1961-63v14/d170). [[w.reeves-president-kennedy]], 239; [[w.sorensen-kennedy]], 599 ("You have offered to trade us an apple for an orchard"); [[w.odonnell-johnny-we-hardly-knew]], 345–46 (a Friday evening in October: Gromyko in the Oval Room of the residence for more than two hours; West Berlin as an international zone, Kennedy: "You''re offering us an apple for an orchard"; Krylov''s fable of the swan, the pike and the crab, a copy for Gromyko and one for Khrushchev; the troika); [[w.odonnell-johnny-we-hardly-knew]], 345–46. To check: *Time*, Oct. 13, 1961 (cited by [[w.reeves-president-kennedy]], 239). See [[cal.1961-06-03.berlin-and-vienna]]. Names: Gromyko, Kennedy, Khrushchev, Thompson, Rusk, Kohler, Akalovsky, Menshikov, Semenov, Sukhodrev.'
     src:
-      c: 4072bc60
+      c: 11d0f900
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d170: 1, 2'
         - 'w.reeves-president-kennedy 239: 1, 2'
         - 'via w.reeves-president-kennedy 239 n.gromyko-came-to-the-white-house: 1, 2'
         - 'w.sorensen-kennedy 599: 1'
         - 'w.odonnell-johnny-we-hardly-knew 345–46: 3'
-    tags: [name:gromyko-andrei, name:kennedy-john-f, name:khrushchev-nikita-s, a:place:berlin, a:place:west-berlin]
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d123: 4'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d199: 5'
+    tags: [name:gromyko-andrei, name:kennedy-john-f, name:khrushchev-nikita-s, a:place:berlin, a:place:west-berlin, name:rusk-dean, name:kohler-foy-d, name:akalovsky-alexander, name:menshikov-mikhail, name:semenov-vladimir-s, name:sukhodrev-viktor-m, name:thompson-llewellyn-e]
   - id: cal.1961-10-06.africa
     when: Oct. 6
     date: '1961-10-06'
@@ -1941,12 +2207,13 @@ entries:
     when: Oct. 6
     date: '1961-10-06'
     thread: defense
-    c: McNamara sends Kennedy his tentative recommendations on the fiscal 1963 budget and a program for 1963–67.
-    n: '[[w.poole-joint-chiefs-of-staff]], 9. Names: McNamara, Kennedy.'
+    c: 'McNamara sends Kennedy his tentative recommendations on the fiscal 1963 budget and a program for 1963–67.{1} A draft, assuming Berlin eased: $51.21 billion net for 1963, the Services $12.47 billion more; their programs about $15 billion a year above his; 2,607,600 men at end-1963 against their 2,857,959. Parts: strategic offense, air and civil defense, Army, Navy and Marines, tactical air, logistics, lift, reserves, research; estimates tentative.{2} For 1963 the table puts service-wide support at $11.06 billion, the Defense agencies at $0.68 billion, retired pay at $1.01 billion and military assistance at $1.70 billion.{3}'
+    n: '[FRUS 1961–63, VIII, doc. 50](https://history.state.gov/historicaldocuments/frus1961-63v08/d50) (the draft; no final version found; the detailed budgets to him Dec. 1; nine mission programs; about $74 billion over 1963–67 above his). [[w.poole-joint-chiefs-of-staff]], 9. Made public: FRUS 1961–63, VIII (1996). Names: McNamara, Kennedy.'
     src:
-      c: 90d37bb0
+      c: 12cbbcd6
       rows:
-        - 'w.poole-joint-chiefs-of-staff 9: all'
+        - 'w.poole-joint-chiefs-of-staff 9: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v08/d50: 2, 3'
     tags: [name:mcnamara-robert-s, name:kennedy-john-f]
     time_range:
       - 1961-10-06T13:00Z
@@ -2188,17 +2455,372 @@ entries:
     also: [defense]
     c: The Sixth Fleet's surveillance of Alexandria is discontinued.
     n: '[FRUS 1961–63, XVII, doc. 118](https://history.state.gov/historicaldocuments/frus1961-63v17/d118) (n.1, JCS 1791, 062030Z Oct.). Made public: FRUS 1961–63, XVII (1994). See [[cal.1961-10-03.middle-east-syria-3]]. Check: the place.'
+  - id: cal.1961-10-06.vietnam
+    when: Oct. 6
+    date: '1961-10-06'
+    time: 1961-10-06T16:00Z
+    place: saigon
+    thread: vietnam
+    follows:
+      - cal.1961-10-05.vietnam-5
+    c: 'Nolting to Rusk: McGarr the right man, trusted by the Vietnamese officers, though credit with Diệm lower for pushing for more operational authority; no change now, but General Taylor to visit for a fresh look, ten days to two weeks. Gardiner extremely knowledgeable, to stay; fill the aid mission''s vacancies. Gardiner has accepted "break-through programs" reluctantly. Diệm and Thuận impatient with the mission''s slowness; the Vietnamese, Nolting tells them, want the impossible. The two work well: McGarr wants troops soon, Gardiner pays in local currency.{1} McGarr is urged on by his superiors, Gardiner held back by his; failure would be neither man''s fault. Saigon''s plans are often half-baked and much changed.{2}'
+    n: '[FRUS 1961–63, I, doc. 147](https://history.state.gov/historicaldocuments/frus1961-63v01/d147) (Saigon, Oct. 6, midnight; eyes only; answering the message of Oct. 5; MAAG "wants as many troops as possible as soon as possible"). Made public: FRUS 1961–63, I (1988). Names: Nolting, Rusk, McGarr, Diệm, Taylor, Gardiner, Nguyễn Đình Thuận. See [[cal.1961-10-05.vietnam-5]].'
+    src:
+      c: 945cdbca
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v01/d147: 1, 2'
+    tags: [name:nolting-frederick-e-jr, name:rusk-dean, name:mcgarr-lionel-c, name:ngo-dinh-diem, name:taylor-maxwell, name:gardiner-arthur-z, name:nguyen-dinh-thuan]
+    time_zone: Asia/Ho_Chi_Minh
+  - id: cal.1961-10-06.vietnam-2
+    when: Oct. 6
+    date: '1961-10-06'
+    time: 1961-10-06T16:00Z
+    place: saigon
+    thread: vietnam
+    part_of: cal.1961-10-06.vietnam
+    c: 'Nolting''s estimate: the Laos frontier must be in friendly hands, and the only way is partition of Laos; infiltration has overextended Saigon''s forces since September; the situation "thin, brittle," a coup likely if it goes on. Diệm organizes and delegates poorly and wins little support, but his aims are sound; all-out support is the only course, with what improvement it allows. Two close colleagues think victory impossible under Diệm; Nolting against an alternative. Better than an even chance if the border is reasonably protected; else the government falls and a Communist takeover hastens.{1} The infiltrations stir Viet Cong recruiting and aggressiveness, and add to Saigon''s delay over counter-guerrilla plans and Diệm''s ad hoc rule.{2}'
+    n: '[FRUS 1961–63, I, doc. 147](https://history.state.gov/historicaldocuments/frus1961-63v01/d147) ("thin, brittle"; "no recent rumors of military coup"; the all-out support "our only feasible alternative"). Made public: FRUS 1961–63, I (1988). See [[cal.1961-10-06.vietnam]]; [[cal.1961-10-05.vietnam-5]]. Names: Nolting, Diệm.'
+    src:
+      c: d331e14c
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v01/d147: 1, 2'
+    gloss:
+      - 'Mendenhall (1983): Nolting was likely referring to him and Gardiner (FRUS 1961–63, I, doc. 147 n.4, interview of Dec. 27, 1983).'
+      - 'Nolting (1984): one of the two colleagues was definitely Mendenhall, the other Anspacher or Gardiner (FRUS 1961–63, I, doc. 147 n.4, interview of May 25, 1984).'
+    tags: [name:nolting-frederick-e-jr, name:ngo-dinh-diem]
+    time_zone: Asia/Ho_Chi_Minh
+  - id: cal.1961-10-06.laos
+    when: Oct. 6
+    date: '1961-10-06'
+    time: 1961-10-06T21:00Z
+    place: washington
+    thread: laos
+    also: [vietnam, berlin-and-vienna]
+    part_of: cal.1961-10-06.berlin-and-vienna
+    c: 'On Laos: Kennedy asks both sides to press the princes, for one national army under Souvanna, no private armies, foreign troops out, and no use against Vietnam, such as September''s flights. Gromyko: the obstacle is American refusal of Souvanna''s cabinet, whose members Moscow does not know; Pushkin told to push. Kennedy: the United States takes Souvanna over Boun Oum, but the center matters; several from Xieng Khouang look pro-Soviet. Both want speed.{1} The United States may suggest others more neutral.{2}'
+    n: '[FRUS 1961–63, XXIV, doc. 199](https://history.state.gov/historicaldocuments/frus1961-63v24/d199) ("5 p.m."; White House; fighting in Vietnam could defeat the aim agreed at Vienna; drafted by Akalovsky). Made public: FRUS 1961–63, XXIV (1994). See [[cal.1961-10-06.berlin-and-vienna]]. Names: Kennedy, Gromyko, Khrushchev, Souvanna Phouma, Pushkin, Boun Oum.'
+    src:
+      c: eb0c2a5d
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d199: 1, 2'
+    tags: [name:kennedy-john-f, name:gromyko-andrei, name:khrushchev-nikita-s, name:souvanna-phouma, name:pushkin-georgiyi-maksimovich, name:boun-oum-na-champassak]
+    time_zone: America/New_York
+  - id: cal.1961-10-06.defense-3
+    when: Oct. 6
+    date: '1961-10-06'
+    place: washington
+    thread: defense
+    also: [testing]
+    part_of: cal.1961-10-06.defense-2
+    c: 'Offensive forces: chosen to strike back at Soviet bombers, missiles and nuclear bases after a deliberate attack while holding a protected reserve that could destroy Soviet urban society. The Air Force''s aircraft and missiles and the Navy''s Polaris would cost about $10 billion more over five years, for little more target destruction.'
+    n: '[FRUS 1961–63, VIII, doc. 50](https://history.state.gov/historicaldocuments/frus1961-63v08/d50) (the memorandum''s general war offensive forces; a command and control system for SAC to be recommended later; 20 KC-135s excepted). Made public: FRUS 1961–63, VIII (1996). See [[cal.1961-10-06.defense-2]].'
+  - id: cal.1961-10-06.defense-4
+    when: Oct. 6
+    date: '1961-10-06'
+    place: washington
+    thread: defense
+    also: [defense-abm]
+    part_of: cal.1961-10-06.defense-2
+    c: 'Air defense: 200 to 300 Soviet bombers at most; the system, soft and tied to SAC, to be made survivable against missiles. No 200 more F-106s ($600 million); DEW sea extensions kept; $400 million a year civil defense, mostly fallout shelter, without which even a strike avoiding cities would kill 50 to 100 million; Nike-Zeus for six cities, about $3.5 billion, 1963–67.'
+    n: '[FRUS 1961–63, VIII, doc. 50](https://history.state.gov/historicaldocuments/frus1961-63v08/d50) (interceptors 900 in 1962, 807 in 1967; Ground Environment about $888 million in 1963, $813 million in 1967; Soviet bombers about 150 heavy, about 1,000 medium; 25 of 38 interceptor bases with SAC). Made public: FRUS 1961–63, VIII (1996). See [[cal.1961-10-06.defense-2]].'
+  - id: cal.1961-10-06.defense-5
+    when: Oct. 6
+    date: '1961-10-06'
+    place: washington
+    thread: defense
+    also: [berlin-and-vienna]
+    part_of: cal.1961-10-06.defense-2
+    c: 'Army: 14 divisions, 7 brigades, 929,000 men in 1963 (the Army wants 16, 8 and 1,092,700), about $860 million a year less; training divisions freed, six ready at home; airborne brigades for the Pacific and Europe; equipment $2.6 billion, $900 million under the Army and Joint Chiefs'' request. Strengthen conventional forces; the reserves released once Berlin eases.{1} Army nuclear procurement to stay about level; much more research on non-nuclear weapons.{2}'
+    n: '[FRUS 1961–63, VIII, doc. 50](https://history.state.gov/historicaldocuments/frus1961-63v08/d50) (general purpose forces; the recommendations assume the Berlin danger moderated by next summer; the Services'' general purpose proposals $3.3 billion more in 1963, $18.4 billion over 1963–67; ROAD 65; 88 division-months of combat stocks). Made public: FRUS 1961–63, VIII (1996). See [[cal.1961-10-06.defense-2]].'
+    src:
+      c: c2f6f01c
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v08/d50: 1, 2'
+  - id: cal.1961-10-06.defense-6
+    when: Oct. 6
+    date: '1961-10-06'
+    place: washington
+    thread: defense
+    part_of: cal.1961-10-06.defense-2
+    c: 'Navy and Marines: back to 15 attack and 9 antisubmarine carriers after Berlin (the Chiefs too want 15, but otherwise the 1962 levels); the added logistics and amphibious ships kept; a conventional attack carrier funded in 1963 (Army and Air Force chiefs doubt it); nuclear power only for one frigate; conversions for some new ships; naval aircraft $172 million over 1962, $975 million under the Navy''s proposal.'
+    n: '[FRUS 1961–63, VIII, doc. 50](https://history.state.gov/historicaldocuments/frus1961-63v08/d50) (13 logistics and 26 amphibious ships; a nuclear surface ship about 1-1/2 times a conventional one to build and run; the Joint Chiefs split on the carrier). Made public: FRUS 1961–63, VIII (1996). See [[cal.1961-10-06.defense-2]].'
+  - id: cal.1961-10-06.defense-7
+    when: Oct. 6
+    date: '1961-10-06'
+    place: washington
+    thread: defense
+    also: [berlin-and-vienna]
+    part_of: cal.1961-10-06.defense-2
+    c: 'Air Force: release the Air National Guard tactical squadrons once Berlin is settled, as neither it nor the Chiefs would keep them; 1,580 tactical aircraft by 1966, 250 above its proposal, 400 of them single-purpose close support, 738 of the rest F-105s; a new reconnaissance program.'
+    n: '[FRUS 1961–63, VIII, doc. 50](https://history.state.gov/historicaldocuments/frus1961-63v08/d50) (the Air Force proposes about 1,329 squadron aircraft, 882 of them F-105s). Made public: FRUS 1961–63, VIII (1996). See [[cal.1961-10-06.defense-2]].'
+  - id: cal.1961-10-06.defense-8
+    when: Oct. 6
+    date: '1961-10-06'
+    place: washington
+    thread: defense
+    part_of: cal.1961-10-06.defense-2
+    c: 'Logistics: stocks for six calendar months of major conventional war, beyond that industry; 88 division-months for the Army, 20 for the Marines, half the active fleet; the Air Force to hold at least three months, with $500 million for non-nuclear ordnance in 1963.'
+    n: '[FRUS 1961–63, VIII, doc. 50](https://history.state.gov/historicaldocuments/frus1961-63v08/d50) (the revised logistic guidance he has directed; "a serious imbalance" in inventories). Made public: FRUS 1961–63, VIII (1996). See [[cal.1961-10-06.defense-2]].'
+  - id: cal.1961-10-06.defense-9
+    when: Oct. 6
+    date: '1961-10-06'
+    place: washington
+    thread: defense
+    also: [middle-east]
+    part_of: cal.1961-10-06.defense-2
+    c: 'Lift: he approves aims of a brigade anywhere in three days, two divisions with equipment in 45; current lift falls short. More airlift and overseas stocks, the cheaper course; one airborne division to the Middle East or Southeast Asia in seven days; five roll-on/roll-off ships from 1963; troop carrier squadrons for readiness; he considers retiring all 16 troop ships.{1} No new cargo, tanker or troop ships: old ones to be overhauled. Moving men by air would be worth 10,000 to 15,000 man-years.{2}'
+    n: '[FRUS 1961–63, VIII, doc. 50](https://history.state.gov/historicaldocuments/frus1961-63v08/d50) (sealift and airlift forces; prestocking about 10 per cent the cost of the airlift it would replace; no military need found for strategic troop sealift). Made public: FRUS 1961–63, VIII (1996). See [[cal.1961-10-06.defense-2]].'
+    src:
+      c: d8a7df49
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v08/d50: 1, 2'
+  - id: cal.1961-10-06.defense-10
+    when: Oct. 6
+    date: '1961-10-06'
+    place: washington
+    thread: defense
+    part_of: cal.1961-10-06.defense-2
+    c: 'Reserves and Guard: 1962 funds and drill strength for 1963, the Navy $10 million more and the Marines 5,000 more; the call-ups have put off details and a plan beyond; readiness first for units needed at once.'
+    n: '[FRUS 1961–63, VIII, doc. 50](https://history.state.gov/historicaldocuments/frus1961-63v08/d50) (reserve forces; Army 700,000, Navy 125,000, Marine Corps 51,000, Air Force 136,000 paid drill strength). Made public: FRUS 1961–63, VIII (1996). See [[cal.1961-10-06.defense-2]].'
+  - id: cal.1961-10-06.defense-11
+    when: Oct. 6
+    date: '1961-10-06'
+    place: washington
+    thread: defense
+    also: [space]
+    part_of: cal.1961-10-06.defense-2
+    c: 'Research: $5.4 billion in 1963 (Services $7.4 billion). No full B-70 weapon system; a mid-range ballistic missile; more for limited war and basic research; one tri-service fighter, saving $1 billion; Typhon II, extended Pershing, field missile defense and a space counter-weapon cut.'
+    n: '[FRUS 1961–63, VIII, doc. 50](https://history.state.gov/historicaldocuments/frus1961-63v08/d50) (research and development; 1962 $4.3 billion; B-70 development $1.3 billion; MRBM about $500 million to develop, for the gap between Pershing''s 350 miles and the ICBMs; space about 20 per cent of R&D). Made public: FRUS 1961–63, VIII (1996). See [[cal.1961-10-06.defense-2]].'
+  - id: cal.1961-10-06.cuba-2
+    when: Oct. 6
+    date: '1961-10-06'
+    place: washington
+    thread: cuba
+    c: 'Barnes of the CIA to Esterline, chief of WH-4: Taylor suggests a plan should Castro be removed unexpectedly, assumed within a reasonable period, for the Special Group''s meeting of Oct. 19, with the Deputy Director for Plans by Oct. 16; and asks samples of the detailed sabotage plans the chief has agreed to give, large-scale actions needing the Group''s approval, not "minor key."'
+    n: '[FRUS 1961–63, X–XII, microfiche supplement, doc. 274](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d274) ("Pending Matters—Cuba"; Barnes as A/DDP/A; Esterline named as the addressee by [FRUS 1961–63, X, doc. 266](https://history.state.gov/historicaldocuments/frus1961-63v10/d266) n.1). Made public: FRUS 1961–63, X–XII, microfiche supplement (1998). To check: Barnes''s memorandum, Oct. 6, CIA, DDO/DDP Files: Job 78-01450R, box 1 (cited by FRUS 1961–63, X, doc. 266 n.1). See [[cal.1961-10-05.cuba-2]]. Names: Barnes, Esterline, Taylor, Castro. Check: the place.'
+    tags: [name:barnes-c-tracy, name:esterline-j-d, name:taylor-maxwell, name:castro-fidel]
+  - id: cal.1961-10-06.cuba-3
+    when: Oct. 6
+    date: '1961-10-06'
+    place: washington
+    thread: cuba
+    c: 'A paper of the CIA''s Branch 4, "What Would Happen If Castro Died?", to Wollam, who asked Oct. 5: no popular rising; police state and no united opposition; an assassination would make him a martyr and strengthen the regime, and the bloc would raise aid. A successor from Raúl Castro, Guevara, Núñez Jiménez or Chomón, none with his hold, but the top Communists together beyond any opposition.'
+    n: '[FRUS 1961–63, X–XII, microfiche supplement, doc. 275](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d275) (the sender not declassified; Raúl Castro "second only to the Prime Minister"; Guevara not acceptable to the people, not Cuban born). Made public: FRUS 1961–63, X–XII, microfiche supplement (1998). To check: the paper, CIA, DDO/DDP Files: Job 73-00853R, box 1 (cited by FRUS 1961–63, X, doc. 266 n.1). See [[cal.1961-10-06.cuba-2]]; [[cal.1961-10-05.cuba-2]]. Names: Wollam, Castro, Raúl Castro, Guevara, Núñez Jiménez, Chomón. Check: the place.'
+    tags: [name:wollam-park-f, name:castro-fidel, name:castro-raul, name:guevara-ernesto, name:nunez-jimenez-antonio, name:chomon-faure]
+  - id: cal.1961-10-06.cuba-4
+    when: Oct. 6
+    date: '1961-10-06'
+    place: washington
+    thread: cuba
+    part_of: cal.1961-10-06.cuba-3
+    c: 'The paper on reactions: the military under Raúl, mass arrests and tighter control; stunned populace, Raúl and Guevara making Fidel a martyr; then restlessness, petty sabotage, guerrillas. Only FRIO''s right-wing movement could exploit it, with a reactivated Batista army of over 5,000 men and Mujal''s labor committee in exile, and its rule would bring civil war and the Communists back. Others would wait; the revolution''s gainers stay; the PSP would seek more.{1} Some who back the revolution and revere Castro reject Communism; they, the middle class that has lost and the discontented divide into the passively resisting and the organized, the latter lacking leadership, funds and arms.{2}'
+    n: '[FRUS 1961–63, X–XII, microfiche supplement, doc. 275](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d275) ("the CIC in Exile, headed by Eusebio MUJAL"; the "Ex-Constitutional Army," of "upwards of 5000 men"; FRIO''s plans given as reported). Made public: FRUS 1961–63, X–XII, microfiche supplement (1998). See [[cal.1961-10-06.cuba-3]]. Names: Raúl Castro, Castro, Guevara, Mujal. Check: the place.'
+    src:
+      c: 63055fdd
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d275: 1, 2'
+    tags: [name:castro-raul, name:castro-fidel, name:guevara-ernesto, name:mujal-eusebio]
+  - id: cal.1961-10-06.cuba-5
+    when: Oct. 6
+    date: '1961-10-06'
+    place: washington
+    thread: cuba
+    part_of: cal.1961-10-06.cuba-3
+    c: 'The paper on his death: Latin Americans have overthrown three police states from within and killed four chiefs of state, so an attempt is not to be ruled out; he must die ignominiously or be removed by the Russians; a natural death would not implicate the United States. An assassination program would need to reach both Castros, Guevara and key Communists, with an organized uprising. Raúl Chibás, the MRP''s exile leader, lately: assassination the only prospect of early change, if followed by detailed planning.{1} In a crisis the Soviet bloc and the Chinese would step up economic aid to hold Cuba.{2}'
+    n: '[FRUS 1961–63, X–XII, microfiche supplement, doc. 275](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d275) (the Soviet bloc would likely raise aid but might hesitate to widen the world crisis; hope lies in a fight among his successors). Made public: FRUS 1961–63, X–XII, microfiche supplement (1998). See [[cal.1961-10-06.cuba-3]]. Names: Castro, Raúl Castro, Guevara, Chibás. Check: the place; the day of Chibás''s comment.'
+    src:
+      c: 784407b6
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d275: 1, 2'
+    tags: [name:castro-fidel, name:castro-raul, name:guevara-ernesto, name:chibas-raul]
+  - id: cal.1961-10-06.latin-america
+    when: Oct. 6
+    date: '1961-10-06'
+    place: washington
+    thread: latin-america-colombia
+    c: 'Sanz to Coerr, on President Lleras''s renewed instructions: more military aid for internal security; he cannot yet name items, but needs light transport aircraft against banditry in isolated regions, as now in the Vichada.'
+    n: '[FRUS 1961–63, X–XII, microfiche supplement, doc. 55](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d55) (with Lancaster of the East Coast office; Lleras attaches "a high priority"). Made public: FRUS 1961–63, X–XII, microfiche supplement (1998). To check: the memorandum of conversation, Department of State, Central Files, 721.5–MSP/10–661. See [[cal.1961-04-24.latin-america-2]]; [[cal.1961-09-20.latin-america]]. Names: Sanz de Santamaría, Coerr, Lancaster, Lleras. Check: the place.'
+    tags: [name:sanz-de-santamaria-carlos, name:coerr-wymberley-de-r, name:lancaster-bruce-m, name:lleras-camargo-alberto]
+  - id: cal.1961-10-06.taiwan
+    when: Oct. 6
+    date: '1961-10-06'
+    place: taipei
+    thread: taiwan
+    also: [united-nations, mongolia]
+    follows:
+      - cal.1961-10-05.taiwan
+    c: 'Drumright hands Chiang Kennedy''s message and the anniversary message; Chiang is moved. Reversing on Mongolia: the Legislative Yuan has resolved unanimously to bar it, the premier would have to resign, officials, army and people need explaining; only Kennedy and he can carry it. With the public statement sought, he would forgo the veto; a Stevenson statement not enough.'
+    n: '[FRUS 1961–63, XXII, doc. 67](https://history.state.gov/historicaldocuments/frus1961-63v22/d67) ("this afternoon"; sent 8 p.m.; received 12:55 p.m. in Washington; the government "will be endangered" if not handled properly; mainland recovery must not seem given up). Made public: FRUS 1961–63, XXII (1996). To check: telegram 299 from Taipei, Oct. 6, Central Files 303/10-661. See [[cal.1961-10-05.taiwan-3]]; [[cal.1961-10-05.taiwan]]. Names: Drumright, Chiang Kai-shek, Kennedy, Stevenson.'
+    tags: [name:drumright-everett-f, name:chiang-kai-shek, name:kennedy-john-f, name:stevenson-adlai-e]
+    time_range:
+      - 1961-10-06T04:00Z
+      - 1961-10-06T10:00Z
+    time_band: afternoon
+    time_zone: Asia/Taipei
+    range_basis: record
+  - id: cal.1961-10-06.taiwan-2
+    when: Oct. 6
+    date: '1961-10-06'
+    place: taipei
+    thread: taiwan
+    also: [united-nations, mongolia]
+    part_of: cal.1961-10-06.taiwan
+    c: 'Drumright: Chiang''s predicament real, though he embroiders it; without the statement he may refuse to go ahead on Mongolia; the department should stretch a point and meet the request.'
+    n: '[FRUS 1961–63, XXII, doc. 67](https://history.state.gov/historicaldocuments/frus1961-63v22/d67) (Drumright''s comment: Chiang also wants assurance that Outer Mongolia''s admission will not be followed by Red China''s). Made public: FRUS 1961–63, XXII (1996). See [[cal.1961-10-06.taiwan]]. Names: Drumright, Chiang Kai-shek, Kennedy.'
+    tags: [name:drumright-everett-f, name:chiang-kai-shek, name:kennedy-john-f]
+  - id: cal.1961-10-06.laos-2
+    when: Oct. 6
+    date: '1961-10-06'
+    place: washington
+    thread: laos
+    c: 'Battle to Bundy, the Geneva week to Oct. 1: under American pressure and Sarit''s counsel Phoumi undertakes to negotiate in good faith, Souvanna premier presumptive; the latest formula, reportedly acceptable to the Pathet Lao, seven of Souvanna''s to three other neutrals; Phoumi wants four. Harriman presses a government; China and the Soviets would finish without one. Washington plans Soviet understandings, holding actions and Plan 5 expanded.{1} Harriman presses the urgency before the monsoon rains end.{2}'
+    n: '[FRUS 1961–63, XXIV, doc. 197](https://history.state.gov/historicaldocuments/frus1961-63v24/d197) (Phoumi would include Phoui Sananikone among the four; the composition to be discussed at Luang Prabang; Sept. 25–Oct. 1; signed by Manfull for Battle). Made public: FRUS 1961–63, XXIV (1994). To check: the summary, Kennedy Library, NSF, Countries, Laos: General, 10/61. See [[cal.1961-09-26.laos-2]]; [[cal.1961-09-27.laos]]. Names: Battle, Bundy, Phoumi, Sarit, Souvanna Phouma, Harriman, Phoui Sananikone.'
+    src:
+      c: 06d463bb
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d197: 1, 2'
+    tags: [name:battle-lucius-d, name:bundy-mcgeorge, name:phoumi-nosavan, name:sarit-thanarat, name:souvanna-phouma, name:harriman-w-averell, name:phoui-sananikone]
+  - id: cal.1961-10-06.laos-3
+    when: Oct. 6
+    date: '1961-10-06'
+    place: ban-hin-heup
+    thread: laos
+    c: The "three princes" open talks at Ban Hin Heup on forming a government.
+    n: '[FRUS 1961–63, XXIV, doc. 197](https://history.state.gov/historicaldocuments/frus1961-63v24/d197) ("to meet at Ban Hin Heup October 6" to begin discussion); [FRUS 1961–63, XXIV, doc. 194](https://history.state.gov/historicaldocuments/frus1961-63v24/d194) (the same); [FRUS 1961–63, XXIV, doc. 198](https://history.state.gov/historicaldocuments/frus1961-63v24/d198) ("opened today"); [FRUS 1961–63, XXIV, doc. 199](https://history.state.gov/historicaldocuments/frus1961-63v24/d199) (the President "understood that the Princes had met today").'
+  - id: cal.1961-10-06.laos-4
+    when: Oct. 6
+    date: '1961-10-06'
+    place: washington
+    thread: laos
+    also: [vietnam, berlin-and-vienna]
+    follows:
+      - cal.1961-10-06.laos-3
+    c: 'Rusk to Kennedy, for Gromyko: Laos slow; the DRV using the delay to infiltrate South Vietnam; a failure augurs ill for Berlin. Pushkin seemingly lacks Harriman''s wide discretion; Harriman back at Geneva Monday. Any settlement a true compromise, no surrender of Laos or South Vietnam, to which we are deeply committed; the Soviet airlift to Tchepone evidently serving infiltration; Moscow to move the Pathet Lao and Souvanna.{1} Harriman to see Pushkin on Monday; Kennedy hopes Pushkin will then have instructions to settle the open questions.{2}'
+    n: '[FRUS 1961–63, XXIV, doc. 198](https://history.state.gov/historicaldocuments/frus1961-63v24/d198) ("Gromyko Talks—Southeast Asia"; the President "serious in his intent"; we "are very disturbed"). Made public: FRUS 1961–63, XXIV (1994). The order: after [[cal.1961-10-06.laos-3]], [FRUS 1961–63, XXIV, doc. 198](https://history.state.gov/historicaldocuments/frus1961-63v24/d198) (the talks "opened today"). To check: the memorandum, Kennedy Library, NSF, Regional Security, Southeast Asia: General. See [[cal.1961-10-05.laos-2]]; [[cal.1961-10-06.laos]]. Names: Rusk, Kennedy, Harriman, Pushkin, Gromyko, Souvanna Phouma, Khrushchev.'
+    src:
+      c: 2a5b9f53
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d198: 1, 2'
+    tags: [name:rusk-dean, name:kennedy-john-f, name:harriman-w-averell, name:pushkin-georgiyi-maksimovich, name:gromyko-andrei, name:souvanna-phouma, name:khrushchev-nikita-s]
+  - id: cal.1961-10-06.laos-5
+    when: Oct. 6
+    date: '1961-10-06'
+    place: washington
+    thread: laos
+    part_of: cal.1961-10-06.laos-4
+    c: 'The points to insist on: demobilize and integrate the forces, no Pathet Lao private army; a balanced government with moderates from outside Xieng Khouang; an ICC free to move and keep fixed teams on the infiltration routes; and explore Pushkin''s offer that the Soviets answer for the socialist states'' compliance, as Harriman is authorized to.'
+    n: '[FRUS 1961–63, XXIV, doc. 198](https://history.state.gov/historicaldocuments/frus1961-63v24/d198) (the points "representing reasonable compromise"). Made public: FRUS 1961–63, XXIV (1994). See [[cal.1961-10-06.laos-4]]. Names: Pushkin, Harriman.'
+    tags: [name:pushkin-georgiyi-maksimovich, name:harriman-w-averell]
+  - id: cal.1961-10-06.laos-6
+    when: Oct. 6
+    date: '1961-10-06'
+    time: 1961-10-07T01:15Z
+    place: washington
+    thread: laos
+    c: 'Harriman''s instructions, approved Oct. 5: back at Geneva, bilateral talks with the Soviet, wide discretion. On demobilization, learn what Moscow will answer for in disbanding the Pathet Lao; China, the DRV and the Pathet Lao equivocal, the Soviets privately agreeable; Washington leans to zonal regroupment, the Pathet Lao keeping Phong Saly, Sam Neua and Xieng Khouang, the royal army the Mekong valley and panhandle, Kong Le''s and Khamouane units the capitals, the bloc tacitly withdrawing the Pathet Lao from the panhandle.'
+    n: '[FRUS 1961–63, XXIV, doc. 200](https://history.state.gov/historicaldocuments/frus1961-63v24/d200) (sent 9:15 p.m. Oct. 6; drafted by Cross; approved by U. Alexis Johnson; no consensus on the method within the government or with the allies; Rusk''s presentation to Western foreign ministers at Paris). Made public: FRUS 1961–63, XXIV (1994). To check: telegram Fecon 484, Central Files 751J.00/10-661. See [[cal.1961-10-05.laos-2]]. Names: Rusk, Harriman, Kong Le.'
+    tags: [name:rusk-dean, name:harriman-w-averell, name:kong-le]
+    time_zone: America/New_York
+  - id: cal.1961-10-06.laos-7
+    when: Oct. 6
+    date: '1961-10-06'
+    time: 1961-10-07T01:15Z
+    place: washington
+    thread: laos
+    also: [vietnam]
+    part_of: cal.1961-10-06.laos-6
+    c: 'Also: press Moscow to take continued DRV infiltration as a breach, and to say how it would stop it; an offer to explore stabilizing North–South relations allowed. A government with moderates from outside Xieng Khouang, Soviet need for Souvanna a bargaining lever. Explore Pushkin''s offer to answer for the socialist side if Britain answers for the other, with obligations and procedures. Keep Britain and France informed.'
+    n: '[FRUS 1961–63, XXIV, doc. 200](https://history.state.gov/historicaldocuments/frus1961-63v24/d200) ("Use of Laos as corridor," "Composition of Lao Government," "Responsibilities of Co-Chairmen"; 1-1/2 lines not declassified). Made public: FRUS 1961–63, XXIV (1994). See [[cal.1961-10-06.laos-6]]. Names: Pushkin, Souvanna Phouma.'
+    tags: [name:pushkin-georgiyi-maksimovich, name:souvanna-phouma]
+    time_zone: America/New_York
+  - id: cal.1961-10-06.foreign-aid
+    when: Oct. 6
+    date: '1961-10-06'
+    place: washington
+    thread: foreign-aid
+    also: [farm, united-nations]
+    c: 'Tetro of Agriculture to Gardner of State, on multilateral food aid for development: all aid should be integrated into each country''s investment program by its own government, as Agriculture put into its FAO positions earlier in 1961; no agency or donor, FAO and the United States included, can do it alone; an international adviser in each country, perhaps the UN representative or a World Bank economist; the United States might accept the same for its own aid. He asks an exchange of views.'
+    n: '[FRUS 1961–63, VII–IX, microfiche supplement, doc. 393](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d393) (no classification; a specific reference in the department''s FAO positions earlier in the year; without prejudice to its final position). Made public: FRUS 1961–63, VII–IX, microfiche supplement (1997). To check: the letter, Central Files 811.0000/10–661. Names: Tetro, Gardner. Check: the place.'
+    tags: [name:tetro-robert-c, name:gardner-richard-n]
+  - id: cal.1961-10-06.trade
+    when: Oct. 6
+    date: '1961-10-06'
+    place: washington
+    thread: trade
+    c: 'Schaetzel to Ball, on Howard C. Petersen''s trade proposals: tactics too conservative amid Washington''s chiseling; keeping the reciprocal framework and peril point would let protectionists restore old restrictions, as with the aid bill; better something new on new ground; Europeans would resent a peril point. Vernon''s idea of withdrawing a crippled bill is naive: the protectionists would win and no new try be possible after the 1962 election.{1} He recalls that in working over the Stevenson and task-force reports they saw great advantage in putting forward something new.{2}'
+    n: '[FRUS 1961–63, VII–IX, microfiche supplement, doc. 448](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d448) (with Petersen''s preliminary ideas attached; Confidential; comments from E wanted before reacting; "the afternoon Consultant''s meeting"). Made public: FRUS 1961–63, VII–IX, microfiche supplement (1997). To check: the memorandum, Central Files 411.0041/10–661. See [[cal.1961-10-03.trade]]. Names: Schaetzel, Ball, Petersen, Vernon. The text spells the name Peterson, the source note Petersen. Check: the place.'
+    src:
+      c: 14d874fb
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d448: 1, 2'
+    tags: [name:schaetzel-j-robert, name:ball-george-w, name:howard-c-petersen, name:vernon-raymond]
+  - id: cal.1961-10-06.united-nations
+    when: Oct. 6
+    date: '1961-10-06'
+    place: washington
+    thread: united-nations
+    also: [testing, space]
+    c: 'Kennedy''s memorandum, over Bundy''s name, to Rusk: have the Sept. 25 UN speech carried out across the government and reported: a new Secretary-General; revision of UN bodies; earmarked peacekeeping units; machinery for disputes; debate on colonialism; disarmament principles, a "peace race," a program and prompt talks; a test-ban treaty; outer space law, weather and satellites; a Development Decade. War in Southeast Asia and Berlin through usual channels.'
+    n: '[FRUS 1961–63, XXV, doc. 185](https://history.state.gov/historicaldocuments/frus1961-63v25/d185) (NSAM 101; no classification; copies to the Secretaries of Defense and the Treasury, the Directors of Central Intelligence, USIA and ACDA, the heads of AID, NASA, AEC, the Space Council and the science adviser). Made public: FRUS 1961–63, XXV (2001). To check: NSAM 101, RG 59, S/S-NSC Files: Lot 72 D 316. See [[cal.1961-09-25.testing]]. Names: Kennedy, Rusk, Bundy.'
+    tags: [name:kennedy-john-f, name:rusk-dean, name:bundy-mcgeorge]
+  - id: cal.1961-10-06.civil-rights-the-executive
+    when: Oct. 6
+    date: '1961-10-06'
+    place: washington
+    thread: civil-rights-the-executive
+    c: 'Bowles to Dutton, on State: at Feb. 28, 17 Negroes among 3,732 Foreign Service officers, 3 of 1,140 reserve officers, 38 of 3,527 staff; 1,064 of 4,570 civil servants, under 15 percent above GS-5, none above GS-13. Since: new rules, Williams employment policy officer, bureau directors answerable for complaints, no discrimination in post recreation, inspectors watching; minority Deputy Assistant Secretaries on this year''s entrance panel; more remedial action under way.'
+    n: '[FRUS 1961–63, XXV, doc. 44](https://history.state.gov/historicaldocuments/frus1961-63v25/d44) (the Secretary, Williams and Bowles "have always had strong views"; the executive director of each bureau an associate employment policy officer; the Deputy Assistant Secretaries of minority background on the FSO-8 panel). Made public: FRUS 1961–63, XXV (2001). To check: the memorandum, Kennedy Library, NSF, Departments and Agencies, State, General. No response found. See [[cal.1961-08-16.civil-rights-the-executive]]. Names: Bowles, Dutton, Rusk, G. Mennen Williams.'
+    tags: [name:bowles-chester, name:dutton-frederick-g, name:rusk-dean, name:williams-g-mennen]
+  - id: cal.1961-10-06.civil-rights-the-executive-2
+    when: Oct. 6
+    date: '1961-10-06'
+    place: washington
+    thread: civil-rights-the-executive
+    part_of: cal.1961-10-06.civil-rights-the-executive
+    c: 'On the conference''s requests: conferees asked to send names and sent exam forms to urge on young Negroes, a liaison committee of four to meet in November; Negroes for high posts when suitable ones offer; Negro recruiters scarce, one reserve officer teaming with a white one for a five-city trip, Negro colleges visited 26, up from 17; three new Negro reserve officers to enter about Nov. 1, more expected.{1} Recruiting officers are Foreign Service Class 4 or civil service GS-14 and up; no Negro civil servant is that high, and all four Negro officers of Class 4 or higher are abroad. Recruiters have the conference summary.{2}'
+    n: '[FRUS 1961–63, XXV, doc. 44](https://history.state.gov/historicaldocuments/frus1961-63v25/d44) (recommendations 1–4; the new officers for Economic Affairs, Cultural Affairs and Personnel; a clerical recruiter planned). Made public: FRUS 1961–63, XXV (2001). See [[cal.1961-10-06.civil-rights-the-executive]]. Check: that the committee met and the officers entered as announced.'
+    src:
+      c: 61a544e5
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v25/d44: 1, 2'
+  - id: cal.1961-10-06.civil-rights-the-executive-3
+    when: Oct. 6
+    date: '1961-10-06'
+    place: washington
+    thread: civil-rights-the-executive
+    part_of: cal.1961-10-06.civil-rights-the-executive
+    c: 'Also: job grades and promotion panels surveyed; lateral transfer from USIA and ICA little expected; no lower standard, but Kenneth Clark volunteers psychologists to check the entrance exam, three officers to meet them this month; Jerome Holland asked to head a committee on Negro candidates; two Negroes among 20 summer interns. Personnel''s Herman Pollack to see to it.'
+    n: '[FRUS 1961–63, XXV, doc. 44](https://history.state.gov/historicaldocuments/frus1961-63v25/d44) (recommendations 5–9; Clark a psychology professor at City College of New York and of the Society for Psychological Study on Social Issues; Holland a college president; the sixth-month monthly report on promotion panels). Made public: FRUS 1961–63, XXV (2001). See [[cal.1961-10-06.civil-rights-the-executive]]. Names: Kenneth Clark, Jerome Holland, Pollack.'
+    tags: [name:kenneth-clark, name:holland-jerome-h, name:pollack-herman]
+  - id: cal.1961-10-06.cuba-6
+    when: By Oct. 6
+    date: '1961-10-06'
+    place: havana
+    thread: cuba
+    also: [soviet-union]
+    c: Faure Chomón is named Cuba's Ambassador to Moscow; a CIA paper calls it generally conceded that Castro was ridding himself of a potentially dangerous rival.
+    n: '[FRUS 1961–63, X–XII, microfiche supplement, doc. 275](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d275) (Chomón led his own "13th of March" group against Batista; "Subsequently he was appointed as Cuban Ambassador to Moscow"). Names: Chomón, Castro. Check: the day of the appointment; the place.'
+    tags: [name:chomon-faure, name:castro-fidel]
+  - id: cal.1961-10-06.cuba-7
+    when: By Oct. 6
+    date: '1961-10-06'
+    place: havana
+    thread: cuba
+    c: In a past reorganization Núñez Jiménez, director of the Agrarian Reform Institute, lost a good part of his industrial empire to Guevara, and with it prestige among the leaders, by a CIA paper.
+    n: '[FRUS 1961–63, X–XII, microfiche supplement, doc. 275](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d275) ("during past reorganization"). Names: Núñez Jiménez, Guevara. Check: the day of the reorganization; the place.'
+    tags: [name:nunez-jimenez-antonio, name:guevara-ernesto]
   - id: cal.1961-10-07.middle-east
     when: Oct. 7
     date: '1961-10-07'
     thread: middle-east
-    c: 'Gilpatric asks the Joint Chiefs whether the United States could fight a limited war confined to Iran, Kennedy concerned at Soviet pressure there amid Berlin. Their answer: two divisions and two battle groups at most in the northeast; no stopping a determined Soviet incursion without attacks on Soviet air bases, conventional or nuclear.'
-    n: '[[w.poole-joint-chiefs-of-staff]], 246. Names: Gilpatric, Kennedy.'
+    c: 'Gilpatric asks the Joint Chiefs whether the United States could fight a limited war confined to Iran, Kennedy concerned at Soviet pressure there amid Berlin. Their answer: two divisions and two battle groups at most in the northeast; no stopping a determined Soviet incursion without attacks on Soviet air bases, conventional or nuclear.{1} The study was to weigh a limited war with the Soviet Union in Iran, with and without nuclear weapons, against worldwide commitments.{2}'
+    n: '[FRUS 1961–63, XVII, doc. 122](https://history.state.gov/historicaldocuments/frus1961-63v17/d122) (n.2: McNamara''s request of Oct. 7). [[w.poole-joint-chiefs-of-staff]], 246. Made public: FRUS 1961–63, XVII (1994). Names: Gilpatric, Kennedy, McNamara. Check: FRUS 1961–63, XVII, doc. 122 n.2, has McNamara request the study on Oct. 7; Poole has Gilpatric ask.'
     src:
-      c: e668d54a
+      c: a881dc71
       rows:
-        - 'w.poole-joint-chiefs-of-staff 246: all'
-    tags: [name:gilpatric-roswell-l, name:kennedy-john-f, a:polity:us, a:polity:ir, a:place:berlin]
+        - 'w.poole-joint-chiefs-of-staff 246: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v17/d122: 2'
+    tags: [name:gilpatric-roswell-l, name:kennedy-john-f, a:polity:us, a:polity:ir, a:place:berlin, name:mcnamara-robert-s]
     time_range:
       - 1961-10-07T13:00Z
       - 1961-10-07T21:00Z
@@ -2746,6 +3368,21 @@ entries:
     c: Byroade reports King Zahir also prepared to welcome an American emissary, but holding the return of Afghan offices in Pakistan essential to any transit agreement.
     n: '[FRUS 1961–63, XIX, doc. 51](https://history.state.gov/historicaldocuments/frus1961-63v19/d51) (n.3, telegram 289 from Kabul, Oct. 9). To check: telegram 289 from Kabul, Oct. 9, 689.90D/10-961 (cited by FRUS 1961–63, XIX, doc. 51 n.3). Made public: FRUS 1961–63, XIX (1996). See [[cal.1961-10-04.south-asia-3]]. Names: Byroade, Zahir. Check: the day.'
     tags: [name:byroade-henry-a, name:zahir-shah-mohammed]
+  - id: cal.1961-10-09.latin-america
+    when: Oct. 9
+    date: '1961-10-09'
+    thread: latin-america-colombia
+    c: 'Sanz telephones Lancaster the Colombian government''s priority list for internal security: 4,048 M1 rifles, 888 M1 carbines, 270 .30 machine guns, 432 .45 submachine guns, six SA-16 amphibians, four C-47s and three C-54s; the Army Chief of Staff, Ruiz Novoa, to take up the armed forces'' problems at Defense Oct. 10 and 11.'
+    n: '[FRUS 1961–63, X–XII, microfiche supplement, doc. 55](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d55) (postscript to the memorandum of Oct. 6). Made public: FRUS 1961–63, X–XII, microfiche supplement (1998). See [[cal.1961-10-06.latin-america]]. Names: Sanz de Santamaría, Lancaster, Ruiz Novoa. Check: that Ruiz Novoa met as announced.'
+    tags: [name:sanz-de-santamaria-carlos, name:lancaster-bruce-m, name:alberto-ruiz-novoa, ok:fields-place]
+  - id: cal.1961-10-09.taiwan
+    when: Oct. 9
+    date: '1961-10-09'
+    place: newport
+    thread: taiwan
+    c: 'At Newport the White House releases Kennedy''s message to Chiang, dated Oct. 5, on the fiftieth anniversary of the Chinese Revolution: congratulations; the alliance to grow stronger; faith that the great people of China will again take their place in the struggle for Sun Yat-sen''s principles of freedom and progress.'
+    n: 'Message to President Chiang Kai-shek on the 50th Anniversary of the Chinese Revolution, [1961 Pub. Papers 650](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=708) (Oct. 5, 1961; released Oct. 9). [FRUS 1961–63, XXII, doc. 66](https://history.state.gov/historicaldocuments/frus1961-63v22/d66) (the message sent separately; n.3 gives the page). See [[cal.1961-10-05.taiwan]]. Names: Kennedy, Chiang Kai-shek.'
+    tags: [name:kennedy-john-f, name:chiang-kai-shek, ok:name-untagged]
   - id: cal.1961-10-10.european-community
     when: Oct. 10
     date: '1961-10-10'
@@ -3010,6 +3647,35 @@ entries:
     c: 'McConaughy to Nitze, enclosing Saigon''s telegram and a State memorandum on the items asked, why they are needed and the problems: "While I realize that providing these items may require some high level decisions in the Pentagon, I urge that these decisions be taken promptly in view of the very immediate dangers in Viet Nam."'
     n: '[FRUS 1961–63, I, doc. 143](https://history.state.gov/historicaldocuments/frus1961-63v01/d143) (n.4, the letter of Oct. 10). To check: McConaughy to Nitze, Oct. 10, 1961, Taylor Papers, T-015-69 (cited by FRUS 1961–63, I, doc. 143 n.4). Made public: FRUS 1961–63, I (1988). See [[cal.1961-10-02.vietnam]]. Names: McConaughy, Nitze.'
     tags: [name:mcconaughy-walter-p-jr, name:nitze-paul]
+  - id: cal.1961-10-10.africa
+    when: Oct. 10
+    date: '1961-10-10'
+    place: leopoldville
+    thread: africa
+    also: [congo]
+    follows:
+      - cal.1961-10-05.africa
+    c: 'Gullion takes up Holden Roberto with Adoula: the matter delicate, Portugal an old and valued ally, the United States holding Roberto a more bona fide nationalist than his Communist opposition.'
+    n: '[FRUS 1961–63, XXI, doc. 355](https://history.state.gov/historicaldocuments/frus1961-63v21/d355) (n.1; telegram 965 from Leopoldville, Oct. 12). Made public: FRUS 1961–63, XXI (1995). To check: telegram 965 from Leopoldville, Oct. 12, Central Files 753N.00/10-1261 (cited by FRUS 1961–63, XXI, doc. 355 n.1). Names: Gullion, Holden Roberto, Adoula.'
+    tags: [name:gullion-edmund-a, name:holden-roberto, name:adoula-cyrille]
+  - id: cal.1961-10-10.africa-2
+    when: Oct. 10
+    date: '1961-10-10'
+    place: lisbon
+    thread: africa
+    follows:
+      - cal.1961-10-05.africa
+    c: 'Elbrick warns State that support for Roberto is delicate and highly dangerous: if the Portuguese found out, it would confirm their suspicion that the United States planned or acquiesced in destroying the regime at home and overseas to curry favor with Africans.'
+    n: '[FRUS 1961–63, XXI, doc. 355](https://history.state.gov/historicaldocuments/frus1961-63v21/d355) (n.1; telegram 454 from Lisbon). Made public: FRUS 1961–63, XXI (1995). To check: telegram 454 from Lisbon, Oct. 10, Central Files 753N.00/10-1061 (cited by FRUS 1961–63, XXI, doc. 355 n.1). Names: Elbrick, Holden Roberto.'
+    tags: [name:elbrick-c-burke, name:holden-roberto]
+  - id: cal.1961-10-10.united-nations
+    when: Oct. 10
+    date: '1961-10-10'
+    place: washington
+    thread: united-nations
+    c: 'Battle to Rusk, covering the President''s memorandum: the Bureau of International Organization Affairs to report to the White House on what is to be done at the UN.'
+    n: '[FRUS 1961–63, XXV, doc. 185](https://history.state.gov/historicaldocuments/frus1961-63v25/d185) (n.1; the covering memorandum attached). Made public: FRUS 1961–63, XXV (2001). See [[cal.1961-10-06.united-nations]]. Names: Battle, Rusk. Check: the place.'
+    tags: [name:battle-lucius-d, name:rusk-dean]
   - id: cal.1961-10-11.vietnam
     when: Oct. 11
     date: '1961-10-11'
@@ -4024,6 +4690,13 @@ entries:
       - 1961-10-15T14:00Z
     time_band: evening
     time_zone: Asia/Shanghai
+  - id: cal.1961-10-15.defense
+    when: Oct. 15
+    date: '1961-10-15'
+    thread: defense
+    also: [berlin-and-vienna]
+    c: Two National Guard divisions and supporting forces, about 74,000 men, are to be called to active duty.
+    n: '[FRUS 1961–63, VIII, doc. 50](https://history.state.gov/historicaldocuments/frus1961-63v08/d50) (footnote a to the manpower table: "called to active duty on October 15, 1961"). See [[cal.1961-09-19.berlin-and-vienna-2]]. Check: that they reported on Oct. 15 as announced.'
   - id: cal.1961-10-16.right-and-the-military
     when: Oct. 16
     date: '1961-10-16'
@@ -4637,6 +5310,17 @@ entries:
     c: Macmillan tells the Commons that at the time of the Berlin crisis he had considered calling up reserves to put the British Army of the Rhine on a war footing but decided against it, as it "would have created a thoroughly undesirable atmosphere of panic".
     n: '[[w.survey-of-international-affairs]], 246 and n.1 (646 H.C. Deb., col. 315, Oct. 18, 1961). Names: Macmillan.'
     tags: [name:macmillan-harold]
+  - id: cal.1961-10-18.foreign-aid
+    when: Oct. 18
+    date: '1961-10-18'
+    place: washington
+    thread: foreign-aid
+    also: [united-nations]
+    follows:
+      - cal.1961-10-06.foreign-aid
+    c: 'Gardner to Tetro: agrees on most basic issues; endorses advisers to less developed countries and stronger UN Resident Representatives, who would pull the agencies together and consult bilateral aid directors; a special role for the Special Fund''s management; to talk at a luncheon.'
+    n: '[FRUS 1961–63, VII–IX, microfiche supplement, doc. 393](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d393) (the attached reply, Oct. 18). Made public: FRUS 1961–63, VII–IX, microfiche supplement (1997). See [[cal.1961-10-06.foreign-aid]]. Names: Gardner, Tetro. Check: whether the luncheon met; the place.'
+    tags: [name:gardner-richard-n, name:tetro-robert-c, ok:fields-time]
   - id: cal.1961-10-19.mississippi
     when: Oct. 19
     date: '1961-10-19'
@@ -5004,6 +5688,14 @@ entries:
       - 1961-10-20T14:00Z
     time_band: evening
     time_zone: Asia/Shanghai
+  - id: cal.1961-10-20.middle-east
+    when: Oct. 20
+    date: '1961-10-20'
+    place: washington
+    thread: middle-east
+    c: Lemnitzer sends McNamara the Joint Chiefs' study on contingency planning for Iran.
+    n: '[FRUS 1961–63, XVII, doc. 122](https://history.state.gov/historicaldocuments/frus1961-63v17/d122) (n.2; JCSM-741-61; in the supplement to the volume, not read). Made public: FRUS 1961–63, XVII (1994). To check: JCSM-741-61, Oct. 20, RG 330, OSD Files: FRC 64 A 2382 (cited by FRUS 1961–63, XVII, doc. 122 n.2). See [[cal.1961-10-07.middle-east]]. Names: Lemnitzer, McNamara. Check: the place.'
+    tags: [name:lemnitzer-lyman-l, name:mcnamara-robert-s]
   - id: cal.1961-10-21.defense
     when: Oct. 21
     date: '1961-10-21'

@@ -19,3 +19,7 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1964-06-27 | *Sel'skaya zhizn'* | article, Davtyan, hydroponics in open ground | an experiment with vegetables | [[w.khrushchev-1964-stenogrammy]], 450 n.16
 1964-09-05 | *Pravda* | decree printed | egg and poultry-meat production on an industrial basis | [[w.khrushchev-1964-stenogrammy]], 454 n.63
 1960-03-10 | *Le Monde* | news report (not said to be front page) | the arrests and internments discussed at the Algerian Affairs Committee of Mar. 9 | de Gaulle, *Lettres, notes et carnets*, VIII, 338
+1961-09 | *New York Times* (Sulzberger) | interview | Khrushchev on atomic weapons in war and a pledge against first use | FRUS 1961-63, V, doc. 122
+1961-09-28 | *Neues Deutschland* | article | "everyone realizes now that there will be negotiations" | FRUS 1961-63, V, doc. 122
+1961-09-29 | *Izvestia* | editorial | a treaty by the end of the year | FRUS 1961-63, V, doc. 122
+1961-10-02 | *Pravda* | news report | the Rusk-Gromyko talks, a US statement that the sessions were cordial | FRUS 1961-63, V, doc. 122

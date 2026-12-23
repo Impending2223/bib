@@ -2811,3 +2811,15 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - The "Organisation des États" condemnation of Cuba the chronology dates July 28 (p. 478): which body and resolution.
 - The Abwehr documents, the Delouvrier note of July 27, Debré's letter of Nov. 25 and Boislambert's of Aug. 4: witnesses registered, not read.
 - The dossier behind de Gaulle's note to Tricot on a child named "de Gaulle" (p. 394 n.1): not in the copies read; `cal.1960-09.france-2`.
+
+## FRUS of Oct. 5-6, 1961 (frus-1961-10-2, both readers, merged Dec. 23, 2026)
+
+- Wight's draft and telegrams 965 (Leopoldville, Oct. 12) and 454 (Lisbon, Oct. 10) on Holden Roberto: Central Files 753N.00; `cal.1961-10-10.africa`, `cal.1961-10-10.africa-2`.
+- Kennedy's informal message to Chiang through Bundy and Yeh: FRUS 1961-63, XXII, doc. 65 and before; `cal.1961-10-05.taiwan`.
+- The draft paper "Limited Holding Actions in Southeast Asia" (attached to JCSM-690-61): RG 330, FRC 71 A 3470; `cal.1961-10-05.laos-4`.
+- The news articles on the State conference of Aug. 16 (XXV, doc. 44 n.2: not found): the press; `cal.1961-08-16.civil-rights-the-executive`.
+- Enthoven and Smith, *How Much Is Enough?*, 53-58, on McNamara's draft memoranda (VIII, doc. 50 n.0); VIII, doc. 50, sections VII-IX, not printed: `cal.1961-10-06.defense-2`.
+- Petersen's preliminary trade ideas, attached to Schaetzel's memorandum, and Ray Vernon's notes: Central Files 411.0041/10-661; `cal.1961-10-06.trade`.
+- The talk of Harriman and Pushkin, Geneva, Oct. 9: FRUS 1961-63, XXIV; `cal.1961-10-06.laos-4`.
+- Who Lancaster of ARA/EST is, taken as the roster's Bruce M. Lancaster: the Department's Biographic Register; `cal.1961-10-06.latin-america`.
+- The first day of Chomón's embassy in Moscow and of Núñez Jiménez's loss of industries: `cal.1961-10-06.cuba-6`, `cal.1961-10-06.cuba-7`.
