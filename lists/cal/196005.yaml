@@ -1027,25 +1027,30 @@ entries:
     place: washington
     thread: farm
     c: Senate committee reports the wheat bill, S. 2759.
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 15, 1960, 1224.'
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 15, 1960, 1224; [[w.cq-weekly-report]], Sept. 2, 1960, 1504.'
     src:
       c: 2304ae4d
       rows:
         - 'w.cq-weekly-report July 1, 1960, 1116: all'
         - 'w.cq-weekly-report July 15, 1960, 1224: date'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1504: date'
   - id: cal.1960-05-02.foreign-aid-5
     when: May 2
     date: '1960-05-02'
     place: washington
     thread: foreign-aid
-    c: Senate passes the Mutual Security authorization, H.R. 11510. Church votes for it.
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 1, 1960, 1146 (Church); [[w.cq-weekly-report]], July 15, 1960, 1224. Names: Church.'
+    c: Senate passes the Mutual Security authorization, H.R. 11510.{2} Church votes for it.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 1, 1960, 1146 (Church); [[w.cq-weekly-report]], July 15, 1960, 1224; [[w.cq-weekly-report]], Sept. 2, 1960, 1504. Names: Church.'
     src:
       c: b2a4ad70
       rows:
-        - 'w.cq-weekly-report July 1, 1960, 1116: all'
+        - 'w.cq-weekly-report July 1, 1960, 1116: 2, 3'
         - 'w.cq-weekly-report July 1, 1960, 1146: ?'
         - 'w.cq-weekly-report July 15, 1960, 1224: date'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1504: 2'
     tags: [name:church-frank]
   - id: cal.1960-05-02.foreign-aid-6
     when: May 2
@@ -3096,7 +3101,7 @@ entries:
       '3': '2'
       '4': '2'
       '5': '2'
-    n: 'Statement by the President Upon Signing the Civil Rights Act of 1960, [1960–61 Pub. Papers 398](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=450) (May 6, 1960). [[w.mann-walls-of-jericho]], 260 (the signing); [[w.cq-weekly-report]], July 1, 1960, 1116; [[w.civil-rights-commission-hearings-1963]], 362 (a 1959 recommendation of the Commission, that voting records be preserved five years, records retention being enacted in the Act); [[w.hr-rep-88-914]], 43, 96 (the Act); [[w.cq-weekly-report]], July 8, 1960, 1179; [[w.cq-weekly-report]], July 15, 1960, 1224. See [[cal.1960-02-15.voting-rights]]. Names: Eisenhower.'
+    n: 'Statement by the President Upon Signing the Civil Rights Act of 1960, [1960–61 Pub. Papers 398](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=450) (May 6, 1960). [[w.mann-walls-of-jericho]], 260 (the signing); [[w.cq-weekly-report]], July 1, 1960, 1116; [[w.civil-rights-commission-hearings-1963]], 362 (a 1959 recommendation of the Commission, that voting records be preserved five years, records retention being enacted in the Act); [[w.hr-rep-88-914]], 43, 96 (the Act); [[w.cq-weekly-report]], July 8, 1960, 1179; [[w.cq-weekly-report]], July 15, 1960, 1224; [[w.cq-weekly-report]], Sept. 2, 1960, 1504. See [[cal.1960-02-15.voting-rights]]. Names: Eisenhower.'
     src:
       c: 9e25d34f
       rows:
@@ -3108,6 +3113,7 @@ entries:
         - 'w.hr-rep-88-914 43, 96: ?'
         - 'w.cq-weekly-report July 8, 1960, 1179: date'
         - 'w.cq-weekly-report July 15, 1960, 1224: date'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1504: 1'
     tags: [name:eisenhower-dwight-d]
     short: the Civil Rights Act of 1960
     time_range:
@@ -7562,12 +7568,13 @@ entries:
     place: washington
     thread: school-aid
     c: Senate committee reports S. 2929, on the student loyalty affidavit and disclaimer.
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 15, 1960, 1224.'
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 15, 1960, 1224; [[w.cq-weekly-report]], Sept. 2, 1960, 1504.'
     src:
       c: dc67073f
       rows:
         - 'w.cq-weekly-report July 1, 1960, 1116: all'
         - 'w.cq-weekly-report July 15, 1960, 1224: date'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1504: date'
   - id: cal.1960-05-12.transportation
     when: May 12
     date: '1960-05-12'
@@ -7589,12 +7596,19 @@ entries:
     c: Pommerening asks whether names such as German Cultural Institute or Goethe Institute, Taipeh, are not justified for Gimm's institute, influential Formosans knowing it is a Goethe Institute post paid by it.
     n: '[[w.aapd-1961]], no. 96, 455 n.3. Made public: [[w.aapd-1961]]. To check: Schriftbericht Nr. 365 of Pommerening from Hong Kong, B 96-EA, Bd. 75, PA/AA (cited by [[w.aapd-1961]], no. 96, 455 n.3). Names: Pommerening, Gimm.'
     tags: [name:horst-pommerening, name:martin-gimm]
+  - id: cal.1960-05-12.defense
+    when: May 12
+    date: '1960-05-12'
+    place: washington
+    thread: defense
+    c: The House passes H.R. 11318, computing the pensions of military personnel who retired before June 1, 1958, on the same basis as those of officers retiring later. The Senate does not act.
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1507.'
   - id: cal.1960-05-13.jobs-and-wages
     when: May 13
     date: '1960-05-13'
     thread: jobs-and-wages
     c: 'Area redevelopment veto, the second: S. 722, Douglas''s bill, $251 million in loans and grants for depressed areas, passed by the House May 4, [202–184](https://voteview.com/rollcall/RH0860123), and taken by the Senate May 6, [45–32](https://voteview.com/rollcall/RS0860313).{1} Eisenhower: aid where the trouble is temporary; machinery financed; a new agency.{2}'
-    n: 'Veto of the Area Redevelopment Bill, [1960–61 Pub. Papers 417](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=469) (May 13, 1960); Letter to Governor Underwood of West Virginia, [1960–61 Pub. Papers 469](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=521) (released June 12, 1960). [[w.sundquist-politics-and-policy]], 71–72 (the House''s vote, 202–184; the veto); [[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 1, 1960, 1168; [[w.cq-weekly-report]], July 15, 1960, 1224. To check: [[w.levitan-federal-aid-to-depressed]]; [[w.douglas-in-the-fullness-of]]; [[w.morgan-eisenhower-versus-the-spenders]]. Names: Douglas, Eisenhower.'
+    n: 'Veto of the Area Redevelopment Bill, [1960–61 Pub. Papers 417](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=469) (May 13, 1960); Letter to Governor Underwood of West Virginia, [1960–61 Pub. Papers 469](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=521) (released June 12, 1960). [[w.sundquist-politics-and-policy]], 71–72 (the House''s vote, 202–184; the veto); [[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 1, 1960, 1168; [[w.cq-weekly-report]], July 15, 1960, 1224; [[w.cq-weekly-report]], Sept. 2, 1960, 1504. To check: [[w.levitan-federal-aid-to-depressed]]; [[w.douglas-in-the-fullness-of]]; [[w.morgan-eisenhower-versus-the-spenders]]. Names: Douglas, Eisenhower.'
     src:
       c: '26122759'
       rows:
@@ -7606,6 +7620,7 @@ entries:
         - 'w.cq-weekly-report July 1, 1960, 1116: 1, 2'
         - 'w.cq-weekly-report July 1, 1960, 1168: 1, 2'
         - 'w.cq-weekly-report July 15, 1960, 1224: 1'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1504: 1'
     tags: [name:douglas-paul-h, name:eisenhower-dwight-d]
     short: the area redevelopment veto
     time_range:
@@ -8240,7 +8255,7 @@ entries:
     date: '1960-05-14'
     thread: foreign-aid
     c: Mutual Security Act of 1960 signed, [74 Stat. 134](https://www.govinfo.gov/content/pkg/STATUTE-74/pdf/STATUTE-74-Pg134.pdf).{1} The authorization nearly all the President asked.{2}
-    n: '[FRUS 1958–60, IV, doc. 258](https://history.state.gov/historicaldocuments/frus1958-60v04/d258) (editorial note: Eisenhower signs May 14, saying the Act holds "essentially all of the requests I have put forward as necessary for the successful continuation of the Mutual Security Program"). Statement by the President Upon Signing the Mutual Security Act of 1960, [1960–61 Pub. Papers 421](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=473) (released May 16, 1960). [[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 15, 1960, 1224. To check: [[w.kaufman-trade-and-aid]]. Names: Eisenhower.'
+    n: '[FRUS 1958–60, IV, doc. 258](https://history.state.gov/historicaldocuments/frus1958-60v04/d258) (editorial note: Eisenhower signs May 14, saying the Act holds "essentially all of the requests I have put forward as necessary for the successful continuation of the Mutual Security Program"). Statement by the President Upon Signing the Mutual Security Act of 1960, [1960–61 Pub. Papers 421](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=473) (released May 16, 1960). [[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 15, 1960, 1224; [[w.cq-weekly-report]], Sept. 2, 1960, 1504. To check: [[w.kaufman-trade-and-aid]]. Names: Eisenhower.'
     src:
       c: 157b524b
       rows:
@@ -8249,6 +8264,7 @@ entries:
         - 'https://www.govinfo.gov/content/pkg/STATUTE-74/pdf/STATUTE-74-Pg134.pdf: 1'
         - 'w.cq-weekly-report July 1, 1960, 1116: 1, 2'
         - 'w.cq-weekly-report July 15, 1960, 1224: date'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1504: 1'
     tags: [name:eisenhower-dwight-d]
     short: the Mutual Security Act of 1960
     time_range:
@@ -11374,13 +11390,14 @@ entries:
     thread: foreign-aid
     also: [economy]
     c: House passes H.R. 5, on foreign investments.{1} The bill is a tax incentive to spur U.S. private investment in underdeveloped countries; by July 8 Senate Finance has taken no action.{2}
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 8, 1960, 1180; [[w.cq-weekly-report]], July 15, 1960, 1224. Check: how the House voted.'
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 8, 1960, 1180; [[w.cq-weekly-report]], July 15, 1960, 1224; [[w.cq-weekly-report]], Sept. 2, 1960, 1504. Check: how the House voted.'
     src:
       c: 89eda3de
       rows:
         - 'w.cq-weekly-report July 1, 1960, 1116: 1'
         - 'w.cq-weekly-report July 8, 1960, 1180: 2'
         - 'w.cq-weekly-report July 15, 1960, 1224: date'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1504: 1'
   - id: cal.1960-05-18.press-and-broadcasting
     when: May 18
     date: '1960-05-18'
@@ -12787,12 +12804,13 @@ entries:
     place: washington
     thread: farm
     c: House Agriculture reports the wheat bill, H.R. 12261.
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 15, 1960, 1224.'
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 15, 1960, 1224; [[w.cq-weekly-report]], Sept. 2, 1960, 1504.'
     src:
       c: d89e415a
       rows:
         - 'w.cq-weekly-report July 1, 1960, 1116: all'
         - 'w.cq-weekly-report July 15, 1960, 1224: date'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1504: date'
   - id: cal.1960-05-21.elections-1960
     when: May 21–June 27
     date: '1960-05-21'
@@ -14041,12 +14059,13 @@ entries:
     place: washington
     thread: jobs-and-wages
     c: House committee reports the federal pay raise bill, H.R. 9883.
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 15, 1960, 1224.'
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 15, 1960, 1224; [[w.cq-weekly-report]], Sept. 2, 1960, 1504.'
     src:
       c: de11133c
       rows:
         - 'w.cq-weekly-report July 1, 1960, 1116: all'
         - 'w.cq-weekly-report July 15, 1960, 1224: date'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1504: date'
   - id: cal.1960-05-23.farm
     when: May 23
     date: '1960-05-23'
@@ -14084,7 +14103,7 @@ entries:
     place: washington
     thread: jobs-and-wages
     c: The Senate fails to override the area redevelopment veto, [45–39](https://voteview.com/rollcall/RS0860318).{1} Forty Democrats and five Republicans, Scott among them, vote to override.{2}
-    n: 'S. 722, 86th Cong. The Senate sat from 10 a.m. (by unanimous consent) to 6:44 p.m.: [Daily Digest, D284](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=282), [D288](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=286). [[w.cq-weekly-report]], July 1, 1960, 1168; [[w.cq-weekly-report]], July 1, 1960, 1117; [[w.cq-weekly-report]], July 8, 1960, 1180. See [[cal.1960-05-13.jobs-and-wages]]. Names: Scott.'
+    n: 'S. 722, 86th Cong. The Senate sat from 10 a.m. (by unanimous consent) to 6:44 p.m.: [Daily Digest, D284](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=282), [D288](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=286). [[w.cq-weekly-report]], July 1, 1960, 1168; [[w.cq-weekly-report]], July 1, 1960, 1117; [[w.cq-weekly-report]], July 8, 1960, 1180; [[w.cq-weekly-report]], Sept. 2, 1960, 1506. See [[cal.1960-05-13.jobs-and-wages]]. Names: Scott.'
     src:
       c: ebe9ac5c
       rows:
@@ -14093,6 +14112,7 @@ entries:
         - 'w.cq-weekly-report July 1, 1960, 1117: 1'
         - 'w.cq-weekly-report July 1, 1960, 1168: 1, 2'
         - 'w.cq-weekly-report July 8, 1960, 1180: date'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1506: 1'
     tags: [name:scott-hugh-d-jr]
     time_range:
       - 1960-05-24T14:00Z
@@ -15638,18 +15658,23 @@ entries:
     date: '1960-05-25'
     place: washington
     thread: conservation
-    also: [congress]
-    c: House passes the public works appropriation, H.R. 12326.
-    n: '[[w.cq-weekly-report]], July 8, 1960, 1180.'
+    also: [congress, atomic-power]
+    c: House passes the public works appropriation, H.R. 12326.{1} The sum passed is $3,914,798,985.{2}
+    n: '[[w.cq-weekly-report]], July 8, 1960, 1180; [[w.cq-weekly-report]], Sept. 2, 1960, 1513.'
+    src:
+      c: 55a3f42a
+      rows:
+        - 'w.cq-weekly-report July 8, 1960, 1180: 1'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1513: 2'
   - id: cal.1960-05-26.school-aid
     when: May 26
     date: '1960-05-26'
     place: washington
     thread: school-aid
-    c: 'House passes the school construction bill, H.R. 10128, [206–189](https://voteview.com/rollcall/RH0860140): grants, $325 million a year for four years.{1} Powell''s amendment, aid only to schools open to all races, adopted, [218–181](https://voteview.com/rollcall/RH0860136).{2} Curtis of Missouri votes against the bill.{3}'
-    n: '[[w.sundquist-politics-and-policy]], 185–86 (the vote, 206–189; the Powell amendment adopted); [[w.cq-weekly-report]], July 8, 1960, 1179; [[w.cq-weekly-report]], July 15, 1960, 1224; [[w.cq-weekly-report]], July 22, 1960, 1323. See [[cal.1960-02-04.school-aid]]. Names: Powell, Curtis.'
+    c: 'House passes the school construction bill, H.R. 10128, [206–189](https://voteview.com/rollcall/RH0860140): grants, $325 million a year for four years.{1} Powell''s amendment, aid only to schools open to all races, adopted, [218–181](https://voteview.com/rollcall/RH0860136).{2} Curtis of Missouri votes against the bill.{3} The House committee reported it Mar. 25.{4} The House Rules Committee refused to let it go to conference, and the bill died at adjournment.{5}'
+    n: '[[w.sundquist-politics-and-policy]], 185–86 (the vote, 206–189; the Powell amendment adopted); [[w.cq-weekly-report]], July 8, 1960, 1179; [[w.cq-weekly-report]], July 15, 1960, 1224; [[w.cq-weekly-report]], July 22, 1960, 1323; [[w.cq-weekly-report]], Sept. 2, 1960, 1505. [[w.cq-weekly-report]], Sept. 2, 1960, 1504. [[w.cq-weekly-report]], Sept. 2, 1960, 1505. See [[cal.1960-02-04.school-aid]]. Names: Powell, Curtis.'
     src:
-      c: b4023aa5
+      c: 1b49cbbf
       rows:
         - 'https://voteview.com/rollcall/RH0860140: 1'
         - 'https://voteview.com/rollcall/RH0860136: 2'
@@ -15657,6 +15682,8 @@ entries:
         - 'w.cq-weekly-report July 8, 1960, 1179: date'
         - 'w.cq-weekly-report July 15, 1960, 1224: date'
         - 'w.cq-weekly-report July 22, 1960, 1323: 3'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1504: 4'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1505: 1, 5'
     tags: [name:powell-adam-clayton-jr, name:curtis-thomas-b]
     time_range:
       - 1960-05-26T18:00Z
@@ -18357,14 +18384,19 @@ entries:
     place: alabama
     thread: alabama
     also: [elections-1960, electoral-college]
-    c: Alabama's Democratic runoff for presidential electors. Six unpledged electors nominated in all, and five loyal to the national ticket. All eleven on the November ballot as the Democratic electors; the six vote for Harry Byrd in December, the five for Kennedy.
-    n: '[*Alabama Official and Statistical Register, 1963* (Ala. Dept. of Archives and History), 647](https://archive.org/details/alabama-official-statistical-register-1963/page/n646). [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). [[w.cq-weekly-report]], Jan. 29, 1960, 156. Check: CQ''s "Presidential ''60" supplement first printed May 29 (corrected Jan. 29, 1960, 156). See [[cal.1960-05-03.alabama-al]]; [[cal.1960-12-19.elections-1960]]. Names: Byrd, Kennedy.'
+    c: Alabama's Democratic runoff for presidential electors.{2} Six unpledged electors nominated in all, and five loyal to the national ticket.{3} All eleven on the November ballot as the Democratic electors; the six vote for Harry Byrd in December, the five for Kennedy.{4} The unpledged six are free to vote for the national ticket but not bound to.{5}
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '[*Alabama Official and Statistical Register, 1963* (Ala. Dept. of Archives and History), 647](https://archive.org/details/alabama-official-statistical-register-1963/page/n646). [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). [[w.cq-weekly-report]], Jan. 29, 1960, 156. [[w.cq-weekly-report]], Sept. 2, 1960, 1523. Check: CQ''s "Presidential ''60" supplement first printed May 29 (corrected Jan. 29, 1960, 156). See [[cal.1960-05-03.alabama-al]]; [[cal.1960-12-19.elections-1960]]. Names: Byrd, Kennedy.'
     src:
-      c: 3691fa48
+      c: 1d0f151f
       rows:
-        - 'https://archive.org/details/alabama-official-statistical-register-1963/page/n646: all'
+        - 'https://archive.org/details/alabama-official-statistical-register-1963/page/n646: 2, 3, 4'
         - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
         - 'w.cq-weekly-report Jan. 29, 1960, 156: date'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1523: 3, 5'
     tags: [state:al, name:byrd-harry-f, name:kennedy-john-f, a:place:alabama]
     time_range:
       - 1960-06-01T01:00Z
@@ -20235,12 +20267,13 @@ entries:
     thread: economy
     also: [economy-debt-limit]
     c: House Ways and Means reports H.R. 12381, extending the corporate and excise taxes.
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 15, 1960, 1224.'
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 15, 1960, 1224; [[w.cq-weekly-report]], Sept. 2, 1960, 1504.'
     src:
       c: 99797dfb
       rows:
         - 'w.cq-weekly-report July 1, 1960, 1116: all'
         - 'w.cq-weekly-report July 15, 1960, 1224: date'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1504: date'
   - id: cal.1960-05-31.conservation
     when: May 31
     date: '1960-05-31'

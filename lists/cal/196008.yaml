@@ -141,8 +141,15 @@ entries:
     when: Aug. 1
     date: '1960-08-01'
     thread: intelligence
-    c: The Defense Department announces that two employees of the National Security Agency have failed to return from a vacation trip they took together.
-    n: '[[w.huac-security-practices-nsa]], 1–2 (the announcement of Aug. 1, 1960: two NSA employees "failed to return from a supposed vacation trip which they had taken together"; the names not given there). [[w.mowry-betrayers-of-the-trust]], 2 (on Aug. 1 the department "announced their unauthorized absence"). [[w.durant-congress-and-countersubversion-in]], 76 (the department "announced that Martin and Mitchell were missing"). To check: *New York Times*, Aug. 2, 1960.'
+    c: The Defense Department announces that two employees of the National Security Agency have failed to return from a vacation trip they took together.{1}
+    n: '[[w.huac-security-practices-nsa]], 1–2 (the announcement of Aug. 1, 1960: two NSA employees "failed to return from a supposed vacation trip which they had taken together"; the names not given there); [[w.cq-weekly-report]], Sept. 2, 1960, 1539. [[w.mowry-betrayers-of-the-trust]], 2 (on Aug. 1 the department "announced their unauthorized absence"). [[w.durant-congress-and-countersubversion-in]], 76 (the department "announced that Martin and Mitchell were missing"). To check: *New York Times*, Aug. 2, 1960.'
+    src:
+      c: 9a6be7db
+      rows:
+        - 'w.huac-security-practices-nsa 1–2: ?'
+        - 'w.mowry-betrayers-of-the-trust 2: ?'
+        - 'w.durant-congress-and-countersubversion-in 76: ?'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1539: 1'
   - id: cal.1960-08-01.china-leadership-6
     when: Aug. 1
     date: '1960-08-01'
@@ -3060,14 +3067,15 @@ entries:
     c: Scott, in London, forwards to the Chairman of the Committee on South West Africa the Secretary for the Interior's refusal of July 25 and a copy of his letter of the day to the Secretary-General, in the hope that the Committee can still consider the refusal during its present session.
     n: 'U.N. doc. [A/AC.73/3](https://documents.un.org/api/symbol/access?s=A/AC.73/3&l=en&t=pdf), 237 (petition 80, letter dated 4 August 1960). The order: after [[cal.1960-08-04.africa]], A/AC.73/3, 237 ("a copy of a letter I have today sent to the Secretary-General"). See [[cal.1960-08-04.africa]]; [[cal.1960-06-07.africa]]. Names: Scott.'
     tags: [name:michael-scott, ok:fields-time, a:place:london]
-  - id: cal.1960-08-04.elections-1960
+  - id: cal.1960-08-04.elections-2
     when: Aug. 4
     date: '1960-08-04'
     thread: elections-1960
     also: [congress]
-    c: Tennessee is to hold its Congressional primary.
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. Check: that it took place as announced.'
-    tags: [state:tn]
+    c: 'Tennessee holds its Congressional primary. In the Democratic Senate primary, watched for post-convention discontent: Kefauver soundly defeats Andrew T. (Tip) Taylor, a segregationist who calls him "too liberal," and a third candidate. Kefauver: an answer to "the detractors of the South, who tried to say we are a backward people"; the Democratic Presidential ticket "will win the allegiance of Americans everywhere."'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1523. [[w.cq-weekly-report]], Jan. 8, 1960, 53. Names: Kefauver, Taylor. Check: the day of Kefauver''s words.'
+    tags: [name:kefauver-estes, name:andrew-w-taylor, state:tn]
+    aliases: [cal.1960-08-04.elections-1960]
   - id: cal.1960-08-05.transition-and-staff
     when: Aug. 5
     date: '1960-08-05'
@@ -3145,8 +3153,15 @@ entries:
     when: Aug. 5
     date: '1960-08-05'
     thread: intelligence
-    c: 'The Defense Department, after its own inquiry into why Mitchell and Martin did not return from leave: "there is a likelihood that they have gone behind the Iron Curtain."'
-    n: '[[w.huac-security-practices-nsa]], 2 (the "followup statement" of Aug. 5, 1960, as quoted). [[w.durant-congress-and-countersubversion-in]], 76 (Aug. 5: "likely that the two men had fled to the Eastern Bloc"). [[w.mowry-betrayers-of-the-trust]], 2 (the department admitted "a few days later" than Aug. 1; no day).'
+    c: 'The Defense Department, after its own inquiry into why Mitchell and Martin did not return from leave: "there is a likelihood that they have gone behind the Iron Curtain."{1}'
+    n: '[[w.huac-security-practices-nsa]], 2 (the "followup statement" of Aug. 5, 1960, as quoted); [[w.cq-weekly-report]], Sept. 2, 1960, 1539. [[w.durant-congress-and-countersubversion-in]], 76 (Aug. 5: "likely that the two men had fled to the Eastern Bloc"). [[w.mowry-betrayers-of-the-trust]], 2 (the department admitted "a few days later" than Aug. 1; no day).'
+    src:
+      c: 8e6d8197
+      rows:
+        - 'w.huac-security-practices-nsa 2: ?'
+        - 'w.durant-congress-and-countersubversion-in 76: ?'
+        - 'w.mowry-betrayers-of-the-trust 2: ?'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1539: 1'
   - id: cal.1960-08-05.china-leadership
     when: Aug. 5
     date: '1960-08-05'
@@ -3979,10 +3994,10 @@ entries:
     place: washington
     thread: congress
     also: [program]
-    c: 'Congress back after the conventions, as Johnson and Rayburn planned;{1} both Democratic nominees in the Senate.{2} Eisenhower''s message: the mutual security cuts restored, $600 million for Latin America, school construction, medical care for the aged, the minimum wage, area assistance, forty judgeships, the Antarctic Treaty;{3} "we cannot adjourn the public interest."{4} The message also changes the defense program: readiness measures and changes in long-range procurement, to be carried out with available resources.{5} It asks a larger Mutual Security contingency fund, for crises such as the Congo''s.{6} The Latin American money is wanted before the Economic Conference of the American Republics opens at Bogotá, Sept. 5.{7} It announces a U.N. plan to use the free world''s farm surplus against hunger, and asks Congress for a resolution endorsing it before the Assembly meets.{8}'
-    n: '[FRUS 1958–60, IV, doc. 128](https://history.state.gov/historicaldocuments/frus1958-60v04/d128) (editorial note); [FRUS 1958–60, V, microfiche supp., doc. ETA–47](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/eta_d47) (editorial note); [FRUS 1958–60, IV, doc. 263](https://history.state.gov/historicaldocuments/frus1958-60v04/d263) (editorial note). FRUS 1958–60, III, doc. [109](https://history.state.gov/historicaldocuments/frus1958-60v03/d109) n.3. Special Message to the Congress Upon Its Reconvening, [1960–61 Pub. Papers 612](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=664); [Joint Statement of Senator John F. Kennedy and Senator Lyndon B. Johnson](https://www.presidency.ucsb.edu/documents/joint-statement-senator-john-f-kennedy-and-senator-lyndon-b-johnson) (July 30). [[w.caro-passage-of-power]], 94, 144 (the plan, 94); [[w.white-making-of-the-president]], 249, 251 (the session; Kennedy''s measures dead in the House); [[w.mcpherson-political-education]], 179 (the postconvention session "designed by Johnson and Rayburn in early summer, partly as pressure on the delegates, partly to give Johnson, if he could win in Los Angeles, a springboard"; both nominees required to return to the Senate). [[w.kallina-kennedy-v-nixon]], 98 (the session, Johnson''s). [[w.sundquist-politics-and-policy]], 254 (the message). To check: [[w.dallek-lone-star-rising]]; [[w.hardeman-rayburn]]; [[w.morgan-eisenhower-versus-the-spenders]]; Bryce Harlow, memorandum for the record of a meeting between Eisenhower and Rayburn, May 10, 1960, Eisenhower Library; *Time*, Sept. 5, 1960, at 12 (cited by [[w.kallina-kennedy-v-nixon]], 98 n.2). Names: Johnson, Rayburn, Eisenhower. Check: Kallina, 98, has Rayburn against the session, wanting Congress adjourned before Los Angeles.'
+    c: 'Congress back after the conventions, as Johnson and Rayburn planned;{1} both Democratic nominees in the Senate.{2} Eisenhower''s message: the mutual security cuts restored, $600 million for Latin America, school construction, medical care for the aged, the minimum wage, area assistance, forty judgeships, the Antarctic Treaty;{3} "we cannot adjourn the public interest."{4} The message also changes the defense program: readiness measures and changes in long-range procurement, to be carried out with available resources.{5} It asks a larger Mutual Security contingency fund, for crises such as the Congo''s.{6} The Latin American money is wanted before the Economic Conference of the American Republics opens at Bogotá, Sept. 5.{7} It announces a U.N. plan to use the free world''s farm surplus against hunger, and asks Congress for a resolution endorsing it before the Assembly meets.{8} It also repeats requests on immigration, postal rates, the Reorganization Act, the Space Act, retired officers'' pay, college construction, conservation measures, highway financing and the aviation fuel tax; on the minimum wage he favors the House bill''s $1.15.{9} The Senate reconvenes at noon Aug. 8, the House at noon Aug. 15.{10} The contingency fund he would raise from the $175 million first asked to $250 million; he asks "constructive measures to meet existing farm problems"; of the food plan, "we and other fortunate nations can, together, make greater use of our combined agricultural abundance to feed the needy of the world."{11}'
+    n: '[FRUS 1958–60, IV, doc. 128](https://history.state.gov/historicaldocuments/frus1958-60v04/d128) (editorial note); [FRUS 1958–60, V, microfiche supp., doc. ETA–47](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/eta_d47) (editorial note); [FRUS 1958–60, IV, doc. 263](https://history.state.gov/historicaldocuments/frus1958-60v04/d263) (editorial note). FRUS 1958–60, III, doc. [109](https://history.state.gov/historicaldocuments/frus1958-60v03/d109) n.3. Special Message to the Congress Upon Its Reconvening, [1960–61 Pub. Papers 612](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=664); [Joint Statement of Senator John F. Kennedy and Senator Lyndon B. Johnson](https://www.presidency.ucsb.edu/documents/joint-statement-senator-john-f-kennedy-and-senator-lyndon-b-johnson) (July 30). [[w.caro-passage-of-power]], 94, 144 (the plan, 94); [[w.white-making-of-the-president]], 249, 251 (the session; Kennedy''s measures dead in the House); [[w.mcpherson-political-education]], 179 (the postconvention session "designed by Johnson and Rayburn in early summer, partly as pressure on the delegates, partly to give Johnson, if he could win in Los Angeles, a springboard"; both nominees required to return to the Senate); [[w.cq-weekly-report]], Sept. 2, 1960, 1506–1507. [[w.kallina-kennedy-v-nixon]], 98 (the session, Johnson''s); [[w.cq-weekly-report]], Sept. 2, 1960, 1505. [[w.sundquist-politics-and-policy]], 254 (the message); [[w.cq-weekly-report]], Sept. 2, 1960, 1506, 1521. To check: [[w.dallek-lone-star-rising]]; [[w.hardeman-rayburn]]; [[w.morgan-eisenhower-versus-the-spenders]]; Bryce Harlow, memorandum for the record of a meeting between Eisenhower and Rayburn, May 10, 1960, Eisenhower Library; *Time*, Sept. 5, 1960, at 12 (cited by [[w.kallina-kennedy-v-nixon]], 98 n.2). Names: Johnson, Rayburn, Eisenhower. Check: Kallina, 98, has Rayburn against the session, wanting Congress adjourned before Los Angeles.'
     src:
-      c: 3e9e4494
+      c: 6e1f4066
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=664: 3, 4'
         - 'https://www.presidency.ucsb.edu/documents/joint-statement-senator-john-f-kennedy-and-senator-lyndon-b-johnson: 2'
@@ -3997,6 +4012,9 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v04/d263: 6'
         - 'https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/eta_d47: 7'
         - 'https://history.state.gov/historicaldocuments/frus1958-60v04/d128: 8'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1506–1507: 9'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1505: 10'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1506, 1521: 11'
     tags: [name:johnson-lyndon-b, name:rayburn-sam, name:eisenhower-dwight-d, polity:zr, a:polity:zr, a:place:bogota]
     short: the recess for the conventions and the August return
     time_range:
@@ -4381,7 +4399,7 @@ entries:
     place: washington
     thread: voting-rights
     c: 'Senate tables, [54–28](https://voteview.com/rollcall/RS0860388), on Clark''s motion, Dirksen''s bill of the two proposals left out of the act of May: a commission on equal job opportunity under government contracts, aid to districts desegregating schools.{1} Kennedy and Johnson for tabling, Dirksen and Javits against.{2} Kennedy: the Republicans would use civil rights to block school aid, housing, medical care and the minimum wage.{3}'
-    n: 'S. 3823, 86th Cong. [Statement by Senator John F. Kennedy, on Use of Civil Rights Legislation](https://www.presidency.ucsb.edu/documents/statement-senator-john-f-kennedy-use-civil-rights-legislation). The Senate sat from noon to 8:34 p.m.: [Daily Digest, D3](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=1), [D436](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=434). [[w.communications-freedom-of-communications-part]], 12–13 (Kennedy''s statement of Aug. 9: the Republicans'' intention "to use civil rights legislation to block" federal aid to education, housing, medical help for the aged and the minimum wage; Dirksen''s motion of April 1 to table; not the vote or the day''s sitting). See [[cal.1960-02-15.voting-rights]]. Names: Clark, Dirksen, Javits, Kennedy, Johnson.'
+    n: 'S. 3823, 86th Cong. [Statement by Senator John F. Kennedy, on Use of Civil Rights Legislation](https://www.presidency.ucsb.edu/documents/statement-senator-john-f-kennedy-use-civil-rights-legislation). The Senate sat from noon to 8:34 p.m.: [Daily Digest, D3](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=1), [D436](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=434). [[w.communications-freedom-of-communications-part]], 12–13 (Kennedy''s statement of Aug. 9: the Republicans'' intention "to use civil rights legislation to block" federal aid to education, housing, medical help for the aged and the minimum wage; Dirksen''s motion of April 1 to table; not the vote or the day''s sitting); [[w.cq-weekly-report]], Sept. 2, 1960, 1506. See [[cal.1960-02-15.voting-rights]]. Names: Clark, Dirksen, Javits, Kennedy, Johnson.'
     src:
       c: 6b610af7
       rows:
@@ -4389,6 +4407,7 @@ entries:
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=1: 1, 2, 3'
         - 'https://voteview.com/rollcall/RS0860388: 1'
         - 'w.communications-freedom-of-communications-part 12–13: 3'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1506: 1'
     tags: [name:clark-joseph-s, name:dirksen-everett, name:javits-jacob-k, name:kennedy-john-f, name:johnson-lyndon-b]
     time_range:
       - 1960-08-09T16:00Z
@@ -4478,7 +4497,7 @@ entries:
     thread: republican-party
     also: [elections-1960]
     c: 'Hermann, head of the National Committee''s Nationalities Division, to Nixon, Hall, Bassett, Finch and Thruston Morton: the division twice its size of 1956.{1} Six hundred nationality leaders met at the Conrad Hilton during the convention, told Nixon could not see them. Meetings with him, photographs, notice in the industrial towns, the foreign-language press: "A strong Nationalities vote for the Vice President could be the balance of power in the industrial States."{2}'
-    n: '[[w.gifford-center-cannot-hold]], 174, 179–80. To check: A. B. Hermann to Nixon and others, Aug. 9, 1960, Series 320, Box 37, "ANNL," Nixon Papers, NALN (cited by [[w.gifford-center-cannot-hold]], 174 n.18, 180 n.31). Names: Nixon, Finch, Thruston Morton.'
+    n: '[[w.gifford-center-cannot-hold]], 174, 179–80. To check: A. B. Hermann to Nixon and others, Aug. 9, 1960, Series 320, Box 37, "ANNL," Nixon Papers, NALN (cited by [[w.gifford-center-cannot-hold]], 174 n.18, 180 n.31). Names: Nixon, Finch, Thruston Morton, Hermann.'
     src:
       c: '77633345'
       rows:
@@ -4486,7 +4505,7 @@ entries:
         - 'w.gifford-center-cannot-hold 179–80: 1, 2'
         - 'via w.gifford-center-cannot-hold 174 n.18: 1'
         - 'via w.gifford-center-cannot-hold 180 n.31: 1, 2'
-    tags: [name:nixon-richard-m, name:finch-robert-h, name:morton-thruston-b]
+    tags: [name:nixon-richard-m, name:finch-robert-h, name:morton-thruston-b, name:albert-b-hermann]
     time_range:
       - 1960-08-09T13:00Z
       - 1960-08-09T21:00Z
@@ -5191,14 +5210,49 @@ entries:
     c: Spreti passes on from a serious quarter that Cuba is setting up three restricted zones, a submarine base on Cayo Largo, rocket ramps at all three, Khrushchev said to press for fast building.
     n: '[[w.aapd-1961]], no. 3, 18 n.1. Made public: [[w.aapd-1961]]. To check: Spreti''s report of Aug. 9, 1960 on three restricted zones in Cuba, B 33 (Referat 306), Bd. 123, PA/AA (cited by [[w.aapd-1961]], no. 3, 18 n.1). Names: Spreti, Khrushchev.'
     tags: [name:von-spreti-karl-graf, name:khrushchev-nikita-s]
+  - id: cal.1960-08-09.labor
+    when: Aug. 9
+    date: '1960-08-09'
+    place: washington
+    thread: labor
+    c: Kennedy's Labor and Public Welfare subcommittee approves S. 2643, common-site picketing. The full committee never reports it, and it does not reach the Senate floor.
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1505. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1960-08-09.foreign-aid-2
+    when: Aug. 9
+    date: '1960-08-09'
+    place: washington
+    thread: foreign-aid
+    also: [farm]
+    c: 'Humphrey and Fulbright, in speeches, say the idea of channeling surplus food to needy nations through an international agency was James Murray''s, of Montana, in the 83rd Congress, as a world food bank, which Eisenhower first opposed. Humphrey: a 1956 Mutual Security Act provision for talks on it passed the Senate and fell in conference, because the President opposed it.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1521. Names: Humphrey, Fulbright, Murray, Eisenhower.'
+    tags: [name:humphrey-hubert-h, name:fulbright-j-william, name:james-e-murray, name:eisenhower-dwight-d]
+  - id: cal.1960-08-09.georgia
+    when: Aug. 9
+    date: '1960-08-09'
+    thread: georgia
+    also: [elections-1960, electoral-college]
+    c: 'Georgia''s Democratic State executive committee votes a Sept. 14 referendum for Democrats on whether their electors should commit themselves to a candidate before the election; under a temporary law electors are elected without reference to one, so the vote carries no more weight than a straw vote. Some observers: it only lets the dissatisfied object. CQ: a test of sentiment on a Southern independent-elector movement.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1524. [[w.cq-weekly-report]], Sept. 2, 1960, 1535 (the test vote).'
+    tags: [state:ga]
   - id: cal.1960-08-10.testing
     when: Aug. 10
     date: '1960-08-10'
     place: washington
     thread: testing
     also: [antarctica]
-    c: 'Senate approves the Antarctic Treaty, [12 U.S.T. 794](https://tile.loc.gov/storage-services/service/ll/lltreaties//lltreaties-12-1/lltreaties-12-1.pdf#page=816), [402 U.N.T.S. 71](https://treaties.un.org/doc/Publication/UNTS/Volume%20402/volume-402-I-5778-English.pdf), [66–21](https://voteview.com/rollcall/RS0860390), Engle''s motion to put it off to January refused, [29–56](https://voteview.com/rollcall/RS0860389). Antarctica for peaceful purposes only: no bases, maneuvers or nuclear explosions; the parties'' observers free to inspect. Eisenhower ratifies Aug. 18.'
-    n: 'Signed at Washington, Dec. 1, 1959, by the twelve; in force June 23, 1961. The Senate sat from noon to 9:28 p.m.: [Daily Digest, D3](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=1), [D437](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=435). [[w.department-of-state-bulletin]], Aug. 29, 1960, 350 (Current Treaty Actions: "Ratification advised by U.S. Senate: August 10, 1960"; the Senate''s advice only). To check: [[w.beck-international-politics-of-antarctica]]. Names: Engle, Eisenhower.'
+    c: 'Senate approves the Antarctic Treaty, [12 U.S.T. 794](https://tile.loc.gov/storage-services/service/ll/lltreaties//lltreaties-12-1/lltreaties-12-1.pdf#page=816), [402 U.N.T.S. 71](https://treaties.un.org/doc/Publication/UNTS/Volume%20402/volume-402-I-5778-English.pdf), [66–21](https://voteview.com/rollcall/RS0860390), Engle''s motion to put it off to January refused, [29–56](https://voteview.com/rollcall/RS0860389).{1} Antarctica for peaceful purposes only: no bases, maneuvers or nuclear explosions; the parties'' observers free to inspect. Eisenhower ratifies Aug. 18.{2}'
+    n: 'Signed at Washington, Dec. 1, 1959, by the twelve; in force June 23, 1961. The Senate sat from noon to 9:28 p.m.: [Daily Digest, D3](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=1), [D437](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=435). [[w.department-of-state-bulletin]], Aug. 29, 1960, 350 (Current Treaty Actions: "Ratification advised by U.S. Senate: August 10, 1960"; the Senate''s advice only). [[w.cq-weekly-report]], Sept. 2, 1960, 1506. To check: [[w.beck-international-politics-of-antarctica]]. Names: Engle, Eisenhower.'
+    src:
+      c: '15120356'
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=1: 1'
+        - 'w.department-of-state-bulletin Aug. 29, 1960, 350: ?'
+        - 'https://tile.loc.gov/storage-services/service/ll/lltreaties//lltreaties-12-1/lltreaties-12-1.pdf#page=816: 1'
+        - 'https://treaties.un.org/doc/Publication/UNTS/Volume%20402/volume-402-I-5778-English.pdf: 1'
+        - 'https://voteview.com/rollcall/RS0860390: 1'
+        - 'https://voteview.com/rollcall/RS0860389: 1'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1506: 1'
     tags: [name:engle-clair, name:eisenhower-dwight-d]
     short: the Antarctic Treaty
     time_range:
@@ -5884,6 +5938,29 @@ entries:
     c: 'Eisenhower, asked whether he and Nixon differ on nuclear testing: "I can''t recall what he has ever said specifically about nuclear underground testing."'
     n: '[[w.ambrose-nixon-1987]], 617. To check: Ambrose, *Eisenhower*, II (cited by [[w.ambrose-nixon-1987]], 617 n.2). Names: Eisenhower, Nixon. Check: the day, about Aug. 10; Ambrose puts it two weeks before the "give me a week" conference of Aug. 24.'
     tags: [name:eisenhower-dwight-d, name:nixon-richard-m]
+  - id: cal.1960-08-10.press-and-broadcasting
+    when: Aug. 10
+    date: '1960-08-10'
+    place: washington
+    thread: press-and-broadcasting
+    c: The Senate Commerce Communications Subcommittee holds a one-day hearing on the House-passed payola bill, S. 1898.
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1511.'
+  - id: cal.1960-08-10.congress
+    when: Aug. 10
+    date: '1960-08-10'
+    place: washington
+    thread: congress
+    also: [atomic-power]
+    c: The Senate passes H.R. 12326, the fiscal 1961 public works and atomic energy appropriations, $4,030,010,605.
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1513.'
+  - id: cal.1960-08-10.alabama
+    when: Aug. 10
+    date: '1960-08-10'
+    thread: alabama
+    also: [electoral-college, elections-1960]
+    c: Alabama's independent electors ask Democratic leaders in Arkansas, Georgia, Louisiana, Mississippi and South Carolina to send "free states rights electors for the specific purpose of asserting in the electoral college our constitutional rights," individual liberty, freedom of association, States' rights and local self-government among them.
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1523.'
+    tags: [state:al, state:ar, state:ga, state:la, state:ms, state:sc]
   - id: cal.1960-08-11.defense
     when: Aug. 11
     date: '1960-08-11'
@@ -6593,6 +6670,22 @@ entries:
     c: Brentano circulates to the missions the agreement of Adenauer and Macmillan, Aug. 10-11, to sound out their EFTA and EEC partners and hold bilateral talks on the problems of the two groups.
     n: '[[w.aapd-1961]], no. 29, 123 n.30. Made public: [[w.aapd-1961]]. To check: Brentano, Runderlass Nr. 1477, Aug. 11, 1960, on the talks with Macmillan, B 2-VS, Bd. 311, PA/AA (cited by [[w.aapd-1961]], no. 29, 123 n.30). Names: Brentano, Adenauer, Macmillan. Check: the place.'
     tags: [name:brentano-heinrich-von, name:adenauer-konrad, name:macmillan-harold]
+  - id: cal.1960-08-11.conservation
+    when: Aug. 11
+    date: '1960-08-11'
+    place: washington
+    thread: conservation
+    c: 'The Senate Public Works Committee reports Hartke''s S. 3625, a Wabash Interagency Water Resources Commission: the basin about 33,100 square miles, 24,220 in Indiana, 8,560 in Illinois, 320 in Ohio.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1521. Names: Hartke.'
+    tags: [name:hartke-rupert-v]
+  - id: cal.1960-08-11.elections-1960
+    when: Aug. 11
+    date: '1960-08-11'
+    thread: elections-1960
+    also: [electoral-college]
+    c: Louisiana's Democratic State committee votes electors pledged to Kennedy and Johnson, turning down, 49 to 51, a slate of independent electors that Governor Jimmie Davis backed.
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1524. Names: Davis, Kennedy, Johnson.'
+    tags: [name:davis-jimmie-h, name:kennedy-john-f, name:johnson-lyndon-b, state:la]
   - id: cal.1960-08-12.congo
     when: Aug. 12
     date: '1960-08-12'
@@ -9212,6 +9305,14 @@ entries:
     c: Pauker's Rand study "Recent Communist Tactics in Indonesia" (RM-2619-RC) is dated.
     n: 'Memorandum from Johnson to Rostow, [FRUS 1961–63, XXIII, doc. 154](https://history.state.gov/historicaldocuments/frus1961-63v23/d154) (n.1; the paper''s length 21, 65 or 42 pages, respectively). Made public: FRUS 1961–63, XXIII (1994). Names: Pauker. Check: the place.'
     tags: [name:guy-pauker]
+  - id: cal.1960-08-15.south-carolina
+    when: Aug. 15
+    date: '1960-08-15'
+    thread: south-carolina
+    also: [elections-1960, electoral-college]
+    c: South Carolina's Democratic State convention puts only Kennedy and Johnson on the Democratic ballot, over a plan backed by Governor Hollings for both the ticket and a slate of independent electors; it condemns both platforms as "invading the rights of the states" and states that Democrats may vote as they please without "in any way affecting their party standing." Hollings tells it to ignore the Democratic platform as meaningless.
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1524. [[w.cq-weekly-report]], Sept. 2, 1960, 1525 (the vote-as-they-please statement, the resolution, Hollings). Names: Hollings, Kennedy, Johnson.'
+    tags: [name:hollings-ernest-f, name:kennedy-john-f, name:johnson-lyndon-b, state:sc]
   - id: cal.1960-08-16.latin-america
     when: Aug. 16–21
     date: '1960-08-16'
@@ -9971,6 +10072,21 @@ entries:
     c: Wyoming is to hold its Congressional primary.
     n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. Check: that it took place as announced.'
     tags: [state:wy]
+  - id: cal.1960-08-16.foreign-aid-3
+    when: Aug. 16
+    date: '1960-08-16'
+    place: washington
+    thread: foreign-aid
+    c: The Administration's resolution on a U.N. food program, S. Con. Res. 114, is introduced.
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1521.'
+  - id: cal.1960-08-16.mississippi
+    when: Aug. 16
+    date: '1960-08-16'
+    thread: mississippi
+    also: [elections-1960, electoral-college]
+    c: Mississippi's Democratic State convention votes to put on the ballot, under the Democratic insignia, both electors pledged to Kennedy and Johnson and a slate of independent electors, and denounces both party platforms. Governor Barnett backs the double slate and says he will campaign for the independents.
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1524. Names: Barnett, Kennedy, Johnson.'
+    tags: [name:barnett-ross-r, name:kennedy-john-f, name:johnson-lyndon-b, state:ms]
   - id: cal.1960-08-17.soviet-union
     when: Aug. 17–19
     date: '1960-08-17'
@@ -10031,10 +10147,10 @@ entries:
     place: greensboro
     thread: elections-1960-nixon
     also: [civil-rights-the-executive, sit-ins]
-    c: 'Greensboro, Nixon''s first campaign trip into the South.{1} A press conference: the Republican platform on civil rights "responsible," "honest," promising no more than can be done; the party''s position the same North and South; a law "only as effective as public support for that law."{2} The sit-ins'' objective he supports; their means a legal question; the Attorney General''s talks with the chain stores the better way.{3} "It is the responsibility of every American to do everything that he can to make this country a proud example of freedom and the recognition of human dignity in the world." He does not back from his civil rights position, and tells southerners the Republicans are the true party of states'' rights: Democrats voting Republican would not desert their party, which has deserted them.{4}'
-    n: 'Press Conference of Vice President Nixon, WFMY-TV, Greensboro, NC, [APP](https://www.presidency.ucsb.edu/documents/press-conference-vice-president-nixon-wfmy-tv-greensboro-nc) (Aug. 17, 1960). [[w.gifford-center-cannot-hold]], 80–81, 161, 180; [[w.white-making-of-the-president]], 268, 272 (Greensboro; the knee struck on a car door); [[w.ambrose-nixon-1987]], 560. [[w.nixon-six-crises]], 324–25 (Greensboro, Aug. 17, a one-day trip; civil rights taken up there; the speech''s words, a law "only as good as the will of the people to obey it"). To check: Press conference transcript, Aug. 17, 1960, Series 207, Box 142, Folder 1, Nixon Papers, NALN (cited by [[w.gifford-center-cannot-hold]], 81 n.76); The Speeches of Vice President Richard M. Nixon, Presidential Campaign of 1960 (1961), 1096–97, U.S. Government Printing Office, printed (cited by [[w.gifford-center-cannot-hold]], 161 n.66). Names: Nixon. Check: Gifford, 161, writes Greenville, N.C.; Greensboro at 80.'
+    c: 'Greensboro, Nixon''s first campaign trip into the South.{1} A press conference: the Republican platform on civil rights "responsible," "honest," promising no more than can be done; the party''s position the same North and South; a law "only as effective as public support for that law."{2} The sit-ins'' objective he supports; their means a legal question; the Attorney General''s talks with the chain stores the better way.{3} "It is the responsibility of every American to do everything that he can to make this country a proud example of freedom and the recognition of human dignity in the world." He does not back from his civil rights position, and tells southerners the Republicans are the true party of states'' rights: Democrats voting Republican would not desert their party, which has deserted them.{4} His well-received speech in Greensboro, an area of many Republicans, voices the hope that voters decide on issues, not party labels: "Everyone is aware of my strong convictions. My position in the South is the same as my position in the North and West." The Charlotte Observer on the trip: increasingly clear, to Democrats as well as to Nixon, that Johnson''s presence on the ticket "solidifies very little below Mason and Dixon''s line," no guarantee the Democrats recover what they lost to Eisenhower.{5}'
+    n: 'Press Conference of Vice President Nixon, WFMY-TV, Greensboro, NC, [APP](https://www.presidency.ucsb.edu/documents/press-conference-vice-president-nixon-wfmy-tv-greensboro-nc) (Aug. 17, 1960). [[w.gifford-center-cannot-hold]], 80–81, 161, 180; [[w.white-making-of-the-president]], 268, 272 (Greensboro; the knee struck on a car door); [[w.ambrose-nixon-1987]], 560; [[w.cq-weekly-report]], Sept. 2, 1960, 1525. [[w.nixon-six-crises]], 324–25 (Greensboro, Aug. 17, a one-day trip; civil rights taken up there; the speech''s words, a law "only as good as the will of the people to obey it"). To check: Press conference transcript, Aug. 17, 1960, Series 207, Box 142, Folder 1, Nixon Papers, NALN (cited by [[w.gifford-center-cannot-hold]], 81 n.76); The Speeches of Vice President Richard M. Nixon, Presidential Campaign of 1960 (1961), 1096–97, U.S. Government Printing Office, printed (cited by [[w.gifford-center-cannot-hold]], 161 n.66). Names: Nixon. Check: Gifford, 161, writes Greenville, N.C.; Greensboro at 80.'
     src:
-      c: ebbbab1f
+      c: 9a3093ed
       rows:
         - 'https://www.presidency.ucsb.edu/documents/press-conference-vice-president-nixon-wfmy-tv-greensboro-nc: 2, 3'
         - 'w.gifford-center-cannot-hold 80–81: 2, 3'
@@ -10045,6 +10161,7 @@ entries:
         - 'w.nixon-six-crises 324–25: 1'
         - 'w.white-making-of-the-president 268, 272: 1'
         - 'w.ambrose-nixon-1987 560: 4'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1525: 5'
     tags: [name:nixon-richard-m, state:nc, city:greensboro, a:place:greensboro]
     time_range:
       - 1960-08-17T13:00Z
@@ -10743,6 +10860,30 @@ entries:
     c: 'PEO chief Heintges reports to CINCPAC and Washington Phoumi''s plan: an FAL force of 5,000 troops to take Vientiane, infiltrated for days, the operation to start Aug. 20 or 21 if aircraft and the French base at Seno are available. "I am convinced Phoumi means business."'
     n: '[[w.rust-before-the-quagmire]], 183 n.24 (CINCPAC to State Dept., Aug. 17, 1960, FRUS XVI, MFS; not read). Made public: 1992 (FRUS 1958–60, XVI). Heintges avoided an explicit recommendation, Rust says. Names: Heintges, Phoumi.'
     tags: [name:heintges-john-a, name:phoumi-nosavan, a:polity:la]
+  - id: cal.1960-08-17.elections-1960-3
+    when: Aug. 17
+    date: '1960-08-17'
+    thread: elections-1960
+    also: [elections-1960-nixon]
+    c: 'The Orlando Sentinel quotes Representative Herlong (D): Nixon will carry Florida.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1524. Names: Herlong, Nixon.'
+    tags: [name:herlong-a-sydney-jr, name:nixon-richard-m, state:fl, ok:fields-place]
+  - id: cal.1960-08-17.labor
+    when: Aug. 17
+    date: '1960-08-17'
+    thread: labor
+    also: [elections-1960]
+    c: 'Meany: the AFL-CIO will spend about $500,000 to get its 13,500,000 members, their families and neighbors to register and vote. The executive council approves the plan: community committees, phone calls, literature, offices.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1531. Names: Meany.'
+    tags: [name:meany-george]
+  - id: cal.1960-08-17.desegregation-schools
+    when: Aug. 17
+    date: '1960-08-17'
+    thread: desegregation-schools
+    also: [elections-1960]
+    c: Governor Jimmie Davis, under state laws lately enacted, takes over all public schools in Orleans Parish, to run them "on a racially segregated basis."
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1539. Names: Davis.'
+    tags: [name:davis-jimmie-h, state:la]
   - id: cal.1960-08-18.congo-2
     when: Aug. 18
     date: '1960-08-18'
@@ -10793,7 +10934,7 @@ entries:
     place: washington
     thread: jobs-and-wages
     c: 'Senate passes Kennedy''s minimum wage bill, [62–34](https://voteview.com/rollcall/RS0860402): $1.25 by the third year;{1} coverage to about four million more workers, after hotels, motels, restaurants, and auto and farm implement dealers are excluded, [87–8](https://voteview.com/rollcall/RS0860400).{2} The House bill of June 30, Kitchin''s substitute: $1.15, [341–72](https://voteview.com/rollcall/RH0860163).{3}'
-    n: 'H.R. 12677, 86th Cong. [Press Release of Senator John F. Kennedy, on Minimum Wage Bill](https://www.presidency.ucsb.edu/documents/press-release-senator-john-f-kennedy-minimum-wage-bill-washington-dc). The Senate sat from noon to 9:49 p.m.: [Daily Digest, D3](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=1), [D448](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=446). [[w.communications-freedom-of-communications-part]], 23–24, 38 (Kennedy''s release on the Senate''s vote of 62 to 34: $1.15, $1.20, then $1.25; coverage of about four million more employees; the exemptions voted for hotels, motels, restaurants, and automobile and farm equipment dealers, not the vote of 87–8 or the House bill; Kennedy at 38: "I brought to the floor and passed a bill for $1.25 minimum wage"). To check: [[w.kallina-kennedy-v-nixon]]. Names: Kennedy, Kitchin.'
+    n: 'H.R. 12677, 86th Cong. [Press Release of Senator John F. Kennedy, on Minimum Wage Bill](https://www.presidency.ucsb.edu/documents/press-release-senator-john-f-kennedy-minimum-wage-bill-washington-dc). The Senate sat from noon to 9:49 p.m.: [Daily Digest, D3](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=1), [D448](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=446). [[w.communications-freedom-of-communications-part]], 23–24, 38 (Kennedy''s release on the Senate''s vote of 62 to 34: $1.15, $1.20, then $1.25; coverage of about four million more employees; the exemptions voted for hotels, motels, restaurants, and automobile and farm equipment dealers, not the vote of 87–8 or the House bill; Kennedy at 38: "I brought to the floor and passed a bill for $1.25 minimum wage"); [[w.cq-weekly-report]], Sept. 2, 1960, 1505. Check: CQ, 1505, puts the rise to $1.25 over four years. To check: [[w.kallina-kennedy-v-nixon]]. Names: Kennedy, Kitchin.'
     src:
       c: ddc1349e
       rows:
@@ -10802,6 +10943,7 @@ entries:
         - 'https://voteview.com/rollcall/RS0860400: 2'
         - 'https://voteview.com/rollcall/RH0860163: 3'
         - 'w.communications-freedom-of-communications-part 23–24, 38: 1'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1505: 2'
     tags: [name:kennedy-john-f, name:kitchin-alvin-p]
     short: the minimum wage held over
     time_range:
@@ -11525,6 +11667,35 @@ entries:
     c: The British Ambassador calls on Souvanna Phouma and says he hopes for the same friendly relations as with his predecessors.
     n: 'Gaillard to Cordier, Vientiane, Aug. 19, 1960, incoming code cable no. 327 (dated 1122), [file pp. 86–87](https://weburn.kb.se/handskrifter/559/004351559,7000004.pdf#page=86) (Hammarskjöld papers, Royal Library, Stockholm). Names: Souvanna Phouma. Check: the Ambassador''s name.'
     tags: [name:souvanna-phouma, ok:fields-time]
+  - id: cal.1960-08-18.elections-1960-kennedy
+    when: Aug. 18
+    date: '1960-08-18'
+    thread: elections-1960-kennedy
+    c: Kennedy names Governor Hodges honorary chairman of a national campaign committee of business and professional people.
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1524. Names: Kennedy, Hodges.'
+    tags: [name:kennedy-john-f, name:hodges-luther-h, state:nc]
+  - id: cal.1960-08-18.elections-1960-nixon-2
+    when: Aug. 18
+    date: '1960-08-18'
+    thread: elections-1960-nixon
+    c: 'Nixon''s press secretary, Herbert Klein: Nixon is reevaluating his chances in the South after the success of the Greensboro speech.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1525. Names: Klein, Nixon.'
+    tags: [name:klein-herbert-g, name:nixon-richard-m, state:nc, ok:fields-place]
+  - id: cal.1960-08-18.elections-1960-kennedy-2
+    when: Aug. 18
+    date: '1960-08-18'
+    thread: elections-1960-kennedy
+    c: 'Robert Burkhardt, director of the Kennedy group''s registration drive, to Congressional Quarterly: about 25,000,000 eligible are unregistered; the practical goal is 20,000,000 new registrations, in large urban areas, where 7 of 10 unregistered are Democrats; 95 percent voting would give Kennedy 13,300,000 more votes.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1530. Names: Burkhardt, Kennedy.'
+    tags: [name:burkhardt-robert-j, name:kennedy-john-f]
+  - id: cal.1960-08-18.elections-1960-nixon-3
+    when: Aug. 18
+    date: '1960-08-18'
+    thread: elections-1960-nixon
+    also: [republican-party]
+    c: 'Albert Hermann, the Republican National Committee''s campaign director, to Congressional Quarterly: the registration drive, less directed from Washington than the Democrats'', to concentrate on 23 States with 369 electoral votes, coordinated by the committee and run at State, county and precinct level; after the poor 1958 returns the party has been reactivating, with new units for registration. He disputes that most unregistered voters are Democrats, citing polls favorable to Nixon-Lodge.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1530. [[w.cq-weekly-report]], Sept. 2, 1960, 1531 (the drive). Names: Hermann, Nixon, Lodge.'
+    tags: [name:albert-b-hermann, name:nixon-richard-m, name:lodge-henry-cabot]
   - id: cal.1960-08-19.latin-america
     when: Aug. 19
     date: '1960-08-19'
@@ -11596,8 +11767,16 @@ entries:
     date: '1960-08-19'
     place: washington
     thread: farm
-    c: Senate passes Proxmire's bill raising the support price of grade B milk from about $3 to about $3.24, Humphrey and Symington among its cosponsors. By Kennedy's account at Des Moines two days later ("on Friday").
-    n: '[[w.communications-freedom-of-communications-part]], 35. Check: the chamber and the bill; Kennedy: "We did pass a bill on Friday." Names: Proxmire, Humphrey, Symington.'
+    c: Senate passes Proxmire's bill raising the support price of grade B milk from about $3 to about $3.24, Humphrey and Symington among its cosponsors.{2} By Kennedy's account at Des Moines two days later ("on Friday").{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.communications-freedom-of-communications-part]], 35; [[w.cq-weekly-report]], Sept. 2, 1960, 1510. Check: the chamber and the bill; Kennedy: "We did pass a bill on Friday." Names: Proxmire, Humphrey, Symington. Check: CQ, 1510, has the bill as S. 2917, passed by the Senate Aug. 19, raising manufacturing milk from $3.06 to $3.22 a hundredweight.'
+    src:
+      c: 42c93192
+      rows:
+        - 'w.communications-freedom-of-communications-part 35: 2, 3'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1510: 2'
     tags: [name:proxmire-william, name:humphrey-hubert-h, name:symington-william-s, name:kennedy-john-f, a:place:des-moines]
   - id: cal.1960-08-19.china-leadership
     when: Aug. 19
@@ -12119,6 +12298,45 @@ entries:
       text:
         - Nixon later wrote that one of his major regrets was not making better use of the scholars (*Six Crises*, as quoted in [[w.ambrose-nixon-1987]], 562).
     tags: [name:nixon-richard-m, name:burns-arthur-f, ok:fields-place]
+  - id: cal.1960-08-19.press-and-broadcasting
+    when: Aug. 19
+    date: '1960-08-19'
+    place: washington
+    thread: press-and-broadcasting
+    c: The Senate Commerce Committee reports S. 1898, cutting the House's penalties on stations that break FCC rules or take payola.
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1511.'
+  - id: cal.1960-08-19.elections-1960-kennedy
+    when: Aug. 19
+    date: '1960-08-19'
+    thread: elections-1960-kennedy
+    c: 'Jackson, Democratic National Chairman: the Southern picture is in good shape for Democrats, their hardest battle likely in Florida, Oklahoma, Tennessee, Texas and Virginia.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1523. Names: Jackson.'
+    tags: [name:jackson-henry-m]
+  - id: cal.1960-08-19.elections-1960-kennedy-2
+    when: Aug. 19
+    date: '1960-08-19'
+    thread: elections-1960-kennedy
+    c: 'Smathers is named assistant to the Democratic National Chairman and campaign manager for "11 Southern states plus Texas and Oklahoma." He: accepting "does not in any way mean that I express approval of the Democratic platform nor indirect support of the Republican platform. Both of them are obnoxious and unrepresentative."'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1524. Names: Smathers.'
+    tags: [name:smathers-george-a, state:fl]
+  - id: cal.1960-08-19.georgia
+    when: Aug. 19
+    date: '1960-08-19'
+    place: washington
+    thread: georgia
+    also: [elections-1960-kennedy]
+    perhaps:
+      - cal.1960-08.elections-1960
+    c: Washington. Kennedy and Johnson meet Governor Vandiver of Georgia.
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1524. Names: Kennedy, Johnson, Vandiver.'
+    tags: [name:kennedy-john-f, name:johnson-lyndon-b, name:vandiver-s-ernest-jr, state:ga]
+  - id: cal.1960-08-19.elections-1960
+    when: Aug. 19
+    date: '1960-08-19'
+    thread: elections-1960
+    c: Virginia's Democratic State committee endorses the national ticket.
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1525.'
+    tags: [state:va]
   - id: cal.1960-08-20.elections-1960
     when: Aug. 20
     date: '1960-08-20'
@@ -12495,7 +12713,7 @@ entries:
     thread: latin-america-dominican-republic
     also: [latin-america-venezuela]
     c: The American Foreign Ministers at San José vote unanimously to condemn the Dominican acts, to break diplomatic relations with the Dominican Republic and to interrupt economic relations with it in part.{1} Venezuela's charge was Dominican complicity in the attempt on President Betancourt's life; the resolution condemns the Dominican Republic for acts of aggression against Venezuela.{2}
-    n: 'FRUS 1958–60, V, microfiche supp., doc. [DR–26](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/dr_d26); [FRUS 1958–60, V, doc. 340](https://history.state.gov/historicaldocuments/frus1958-60v05/d340) nn.2–3; [FRUS 1958–60, V, microfiche supp., doc. VE–43](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/ve_d43). [[w.sen-church-alleged-assassination-plots]], 194 (the condemnation: after the attempt on Betancourt, the OAS "censured the Trujillo government"). See [[cal.1960-08-16.latin-america]]. To check: the documents the editors cite: ETA–44, CO–32, DR–27, DR–28, DR–30, ES–18 (FRUS 1958–60, V, microfiche supp., doc. VE–43). Names: Betancourt.'
+    n: 'FRUS 1958–60, V, microfiche supp., doc. [DR–26](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/dr_d26); [FRUS 1958–60, V, doc. 340](https://history.state.gov/historicaldocuments/frus1958-60v05/d340) nn.2–3; [FRUS 1958–60, V, microfiche supp., doc. VE–43](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/ve_d43). [[w.sen-church-alleged-assassination-plots]], 194 (the condemnation: after the attempt on Betancourt, the OAS "censured the Trujillo government"); [[w.cq-weekly-report]], Sept. 2, 1960, 1508. See [[cal.1960-08-16.latin-america]]. To check: the documents the editors cite: ETA–44, CO–32, DR–27, DR–28, DR–30, ES–18 (FRUS 1958–60, V, microfiche supp., doc. VE–43). Names: Betancourt.'
     src:
       c: 29df5180
       rows:
@@ -12503,6 +12721,7 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/dr_d26: 2'
         - 'https://history.state.gov/historicaldocuments/frus1958-60v05/d340: 2'
         - 'w.sen-church-alleged-assassination-plots 194: ?'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1508: 1'
     tags: [name:betancourt-romulo, a:place:san-jose-cr, a:polity:do, a:polity:ve]
   - id: cal.1960-08-20.laos-4
     when: Aug. 20
@@ -12644,6 +12863,22 @@ entries:
     also: [berlin-and-vienna, east-germany]
     c: East Germany and Indonesia agree to set up consulates general in each other's countries.
     n: '[[w.aapd-1961]], no. 33, 142 n.11. Check: the place.'
+  - id: cal.1960-08-20.conservative-movement
+    when: Aug. 20
+    date: '1960-08-20'
+    thread: conservative-movement
+    also: [elections-1960]
+    c: Leaders of the Virginia Committee for Constitutional Government say they may put on the Virginia ballot a third ticket of Byrd for President and Goldwater for Vice President; both had turned the move down at once.
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1525. Names: Byrd, Goldwater. Check: the day of the move and of the refusals.'
+    tags: [name:byrd-harry-f, name:goldwater-barry-m, state:va]
+  - id: cal.1960-08-20.elections-1960-nixon
+    when: Aug. 20
+    date: '1960-08-20'
+    thread: elections-1960-nixon
+    also: [republican-party]
+    c: 'I. Lee Potter, in charge of the Republicans'' "Operation Dixie": "In the South there is such a wave of discontent as may give us one of the big political upsets of history."'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1525. Names: Potter.'
+    tags: [name:potter-i-lee]
   - id: cal.1960-08-21.elections-1960-kennedy
     when: Aug. 21
     date: '1960-08-21'
@@ -13324,6 +13559,46 @@ entries:
     n: '[[w.rust-before-the-quagmire]], 189 and n.38. Made public: FRUS 1958–60, XVI (1992). To check: Irwin to Dillon, Aug. 22 (FRUS 1958–60, XVI, microfiche supplement) (cited by [[w.rust-before-the-quagmire]], 189 n.38). Names: Dillon, Irwin, Phoumi Nosavan, Souvanna Phouma. Check: the place. Check: Rust gives the view as that of Pentagon officials.'
     tags: [name:irwin-john-n-ii, name:dillon-c-douglas, name:phoumi-nosavan, name:souvanna-phouma, a:polity:la]
     aliases: [cal.1960-08-22.laos-15]
+  - id: cal.1960-08-22.latin-america-dominican-republic
+    when: Aug. 22
+    date: '1960-08-22'
+    place: washington
+    thread: latin-america-dominican-republic
+    also: [farm, cuba]
+    c: Cooley, chairman of the House Agriculture Committee, introduces H.R. 13062, extending the Sugar Act and governing the Dominican quota.
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1508. Names: Cooley.'
+    tags: [name:cooley-harold-d]
+  - id: cal.1960-08-22.congress
+    when: Aug. 22
+    date: '1960-08-22'
+    place: washington
+    thread: congress
+    c: The House passes S. 2633, amending the Foreign Service Act, with amendments.
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1516.'
+  - id: cal.1960-08-22.court
+    when: Aug. 22
+    date: '1960-08-22'
+    place: washington
+    thread: court
+    also: [confirmations]
+    c: 'The Senate Judiciary Committee reports S. Res. 334 against recess appointments to the Supreme Court, amended to allow them only to prevent or end "a demonstrable breakdown in the administration of the Court''s business". The report: Warren was the first recess appointee in 100 years to take his seat before confirmation.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1520. Names: Warren.'
+    tags: [name:warren-earl]
+  - id: cal.1960-08-22.georgia
+    when: Aug. 22
+    date: '1960-08-22'
+    thread: georgia
+    also: [elections-1960]
+    c: 'Vandiver breaks his silence: he will support the ticket despite his continuing dislike of the "obnoxious" platform. A Democratic elector, he brings statements of support from seven other electors.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1524. [[w.cq-weekly-report]], Sept. 2, 1960, 1535 (the announcement). Names: Vandiver.'
+    tags: [name:vandiver-s-ernest-jr, state:ga]
+  - id: cal.1960-08-22.elections-1960
+    when: Aug. 22
+    date: '1960-08-22'
+    thread: elections-1960
+    c: 'Mrs. E. Lee Ozbirn, new president of the General Federation of Women''s Clubs: a pamphlet to 17,000 clubs challenging women to "get out the vote"; "one of the skeletons in our national closet is our voting record."'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1531. Names: Ozbirn.'
+    tags: [name:e-lee-ozbirn]
   - id: cal.1960-08-23.medicare
     when: Aug. 23
     date: '1960-08-23'
@@ -13332,10 +13607,10 @@ entries:
     also: [welfare]
     follows:
       - cal.1960-08-23.elections-1960-kennedy-2
-    c: Senate rejects the Anderson–Kennedy amendment, hospital care for the aged through Social Security, [44–51](https://voteview.com/rollcall/RS0860407);{1} Javits's, federal-state matching, [28–67](https://voteview.com/rollcall/RS0860406).{2} Passes the Kerr–Mills bill, grants for the medically needy aged, [91–2](https://voteview.com/rollcall/RS0860409).{3}
-    n: 'Javits, [106 Cong. Rec. 17,213](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt13/pdf/GPO-CRECB-1960-pt13-4-1.pdf#page=70) (1960) (Aug. 23, 1960): against the Anderson amendment "at this time, under the intensely political circumstances of this brief session.". H.R. 12580, 86th Cong. [Statement by Senator John F. Kennedy on the Senate Floor on Medical Care for the Aged](https://www.presidency.ucsb.edu/documents/statement-senator-john-f-kennedy-the-senate-floor-medical-care-for-the-aged). [[w.sundquist-politics-and-policy]], 307 (Javits''s amendment and the Anderson–Kennedy amendment beaten); [[w.sundquist-politics-and-policy]], 307; [[w.mcpherson-political-education]], 179 (medical care for the aged, a major initiative of the Democratic platform, "put to an early test" in the session and failed); [[w.communications-freedom-of-communications-part]], 40–41 (Kennedy''s Senate statement for the Anderson amendment, which he cosponsored: insurance for nine million of the aged through Social Security; not the votes or their counts). The Senate sat from noon to 8:30 p.m.: [Daily Digest, D3](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=1), [D455](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=453). Check: Sundquist, 307 n.56, dates Javits''s words Aug. 20; the Record prints them Aug. 23, 17213. The order: after [[cal.1960-08-23.elections-1960-kennedy-2]], the printed order alone ([[w.communications-freedom-of-communications-part]], 39–40). To check: [[w.morgan-robert-s-kerr]]. See [[cal.1960-03-31.medicare]]. Names: Anderson, Kerr, Kennedy, Javits, Mills.'
+    c: 'Senate rejects the Anderson–Kennedy amendment, hospital care for the aged through Social Security, [44–51](https://voteview.com/rollcall/RS0860407);{1} Javits''s, federal-state matching, [28–67](https://voteview.com/rollcall/RS0860406).{2} Passes the Kerr–Mills bill, grants for the medically needy aged, [91–2](https://voteview.com/rollcall/RS0860409).{3} The Anderson amendment: up to 120 days'' hospitalization a year and other services for all 68 and over eligible for old-age insurance, the payroll tax up a quarter of 1 percent on employees and three-eighths on employers. For it, 43 Democrats and Case; against, 28 Republicans and 19 Southern and border Democrats.{4} The Finance Committee''s bill was reported Aug. 19.{5} Eisenhower, against the Social Security way, is reportedly agreeable to Javits''s plan, without endorsing it.{6}'
+    n: 'Javits, [106 Cong. Rec. 17,213](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt13/pdf/GPO-CRECB-1960-pt13-4-1.pdf#page=70) (1960) (Aug. 23, 1960): against the Anderson amendment "at this time, under the intensely political circumstances of this brief session.". H.R. 12580, 86th Cong. [Statement by Senator John F. Kennedy on the Senate Floor on Medical Care for the Aged](https://www.presidency.ucsb.edu/documents/statement-senator-john-f-kennedy-the-senate-floor-medical-care-for-the-aged). [[w.sundquist-politics-and-policy]], 307 (Javits''s amendment and the Anderson–Kennedy amendment beaten); [[w.sundquist-politics-and-policy]], 307; [[w.mcpherson-political-education]], 179 (medical care for the aged, a major initiative of the Democratic platform, "put to an early test" in the session and failed); [[w.communications-freedom-of-communications-part]], 40–41 (Kennedy''s Senate statement for the Anderson amendment, which he cosponsored: insurance for nine million of the aged through Social Security; not the votes or their counts); [[w.cq-weekly-report]], Sept. 2, 1960, 1505. The Senate sat from noon to 8:30 p.m.: [Daily Digest, D3](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=1), [D455](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=453). [[w.cq-weekly-report]], Sept. 2, 1960, 1504. [[w.cq-weekly-report]], Sept. 2, 1960, 1506. Check: Sundquist, 307 n.56, dates Javits''s words Aug. 20; the Record prints them Aug. 23, 17213. The order: after [[cal.1960-08-23.elections-1960-kennedy-2]], the printed order alone ([[w.communications-freedom-of-communications-part]], 39–40). To check: [[w.morgan-robert-s-kerr]]. See [[cal.1960-03-31.medicare]]. Names: Anderson, Kerr, Kennedy, Javits, Mills, Case, Eisenhower.'
     src:
-      c: f5198959
+      c: 77c08165
       rows:
         - 'https://www.presidency.ucsb.edu/documents/statement-senator-john-f-kennedy-the-senate-floor-medical-care-for-the-aged: 1, 2, 3'
         - 'https://voteview.com/rollcall/RS0860407: 1'
@@ -13344,7 +13619,10 @@ entries:
         - 'w.sundquist-politics-and-policy 307: 1, 2'
         - 'w.mcpherson-political-education 179: 1'
         - 'w.communications-freedom-of-communications-part 40–41: ?'
-    tags: [name:anderson-clinton-p, name:kennedy-john-f, name:javits-jacob-k, name:kerr-robert-s, name:mills-wilbur-d]
+        - 'w.cq-weekly-report Sept. 2, 1960, 1505: 4'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1504: 5'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1506: 6'
+    tags: [name:anderson-clinton-p, name:kennedy-john-f, name:javits-jacob-k, name:kerr-robert-s, name:mills-wilbur-d, name:case-clifford-p, name:eisenhower-dwight-d]
     short: Anderson–Kennedy refused
     time_range:
       - 1960-08-23T16:00Z
@@ -13354,8 +13632,13 @@ entries:
     when: Aug. 23
     date: '1960-08-23'
     thread: latin-america
-    c: Eisenhower asks discretion to buy the Dominican share of Cuba's cut sugar quota elsewhere.
-    n: 'Special Message to the Congress on the Sugar Quota of the Dominican Republic, [1960–61 Pub. Papers 646](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=698) (Aug. 23, 1960). See [[cal.1960-08-16.latin-america]]. Names: Eisenhower.'
+    c: Eisenhower asks discretion to buy the Dominican share of Cuba's cut sugar quota elsewhere.{1} The "large sugar bonus", 321,857 tons, would be "seriously embarrassing" in the hemisphere. He also asks the Sugar Act extended from Mar. 31 to Dec. 31, 1961.{2}
+    n: 'Special Message to the Congress on the Sugar Quota of the Dominican Republic, [1960–61 Pub. Papers 646](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=698) (Aug. 23, 1960). [[w.cq-weekly-report]], Sept. 2, 1960, 1508. Check: CQ gives the Dominican basic quota as 221,000 tons (1506) and about 131,000 (1508). See [[cal.1960-08-16.latin-america]]. Names: Eisenhower.'
+    src:
+      c: 09d85884
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=698: 1'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1508: 2'
     tags: [name:eisenhower-dwight-d, a:polity:cu]
     time_range:
       - 1960-08-23T13:00Z
@@ -13948,13 +14231,64 @@ entries:
     c: Mississippi is to hold its Congressional primary.
     n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. Check: that it took place as announced.'
     tags: [state:ms]
+  - id: cal.1960-08-23.jobs-and-wages-farm-workers
+    when: Aug. 23
+    date: '1960-08-23'
+    place: washington
+    thread: jobs-and-wages-farm-workers
+    also: [latin-america]
+    c: 'The Senate Agriculture Committee reports a simple extension of the Mexican farm labor program: time for Labor and Agriculture to settle their disagreements, and farmers to plan 1961. Labor, in the midst of a study of changes, would have put the extension off to 1961; Agriculture, satisfied with the program and with reservations about substantial change, also suggested deferring it.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1509.'
+  - id: cal.1960-08-23.congress
+    when: Aug. 23
+    date: '1960-08-23'
+    place: washington
+    thread: congress
+    c: Roy Taylor of North Carolina is appointed to the House Interior and Insular Affairs Committee.
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1520. Names: Taylor.'
+    tags: [name:taylor-roy-a]
+  - id: cal.1960-08-23.elections-1960-4
+    when: Aug. 23
+    date: '1960-08-23'
+    thread: elections-1960
+    c: Collins warns that lack of Democratic unity could cost the party Florida's electoral votes.
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1524. Names: Collins.'
+    tags: [name:collins-leroy, state:fl]
+  - id: cal.1960-08-23.elections-1960-kennedy-3
+    when: Aug. 23
+    date: '1960-08-23'
+    thread: elections-1960-kennedy
+    c: 'Kennedy: the Presidential race in North Carolina will be crucial. "We''re going to have a formidable contest but the Democrats will win."'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1524. Names: Kennedy.'
+    tags: [name:kennedy-john-f, state:nc]
+  - id: cal.1960-08-23.elections-1960-religion
+    when: Aug. 23
+    date: '1960-08-23'
+    thread: elections-1960-religion
+    c: 'Ellington says Kennedy asked him Tennessee''s biggest issue: "I told him it would be the religious thing -- there''s no use trying to hide it." It may backfire: "There is some resentment by the church membership over the intolerance being spread as far as the religious issue is concerned."'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1525. Names: Ellington, Kennedy.'
+    tags: [name:ellington-buford, name:kennedy-john-f, state:tn]
+  - id: cal.1960-08-23.elections-1960-3
+    when: Aug. 23
+    date: '1960-08-23'
+    thread: elections-1960
+    c: George Charleton, a Democratic Presidential elector, says he does not plan to vote for the Democratic nominees and will resign if required to vote for them.
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1525. Names: Charleton.'
+    tags: [name:george-charleton, state:tx]
+  - id: cal.1960-08-23.elections-1960-nixon
+    when: Aug. 23
+    date: '1960-08-23'
+    thread: elections-1960-nixon
+    c: Goldwater urges Nixon to campaign hard below the Mason-Dixon line, "because I believe the majority of the Southern states will go Republican."
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1525. Names: Goldwater, Nixon.'
+    tags: [name:goldwater-barry-m, name:nixon-richard-m]
   - id: cal.1960-08-24.press-and-broadcasting
     when: Aug. 24
     date: '1960-08-24'
     thread: press-and-broadcasting
     also: [elections-1960]
     c: Section 315's equal-time rule suspended for the nominees for President and Vice President in 1960, [74 Stat. 554](https://www.govinfo.gov/content/pkg/STATUTE-74/pdf/STATUTE-74-Pg554-3.pdf).{1} Broadcasters may give the two parties' nominees time without giving it to the others. The FCC to report by Mar. 1, 1961.{2}
-    n: '[[w.kallina-kennedy-v-nixon]], 117 (the suspension; another date); [[w.white-making-of-the-president]], 281–82 (the networks'' plea; White''s "June 27"); [[w.ambrose-nixon-1987]], 558. S.J. Res. 207, 86th Cong. To check: [[w.great-debates]]; [[w.equal-time]]. [[w.sorensen-kennedy]], 196. Check: Kallina, 117, dates the suspension June 27, 1960; the joint resolution approved Aug. 24 (the statute).'
+    n: '[[w.kallina-kennedy-v-nixon]], 117 (the suspension; another date); [[w.white-making-of-the-president]], 281–82 (the networks'' plea; White''s "June 27"); [[w.ambrose-nixon-1987]], 558; [[w.cq-weekly-report]], Sept. 2, 1960, 1507. S.J. Res. 207, 86th Cong. To check: [[w.great-debates]]; [[w.equal-time]]. [[w.sorensen-kennedy]], 196. Check: Kallina, 117, dates the suspension June 27, 1960; the joint resolution approved Aug. 24 (the statute).'
     src:
       c: ac2c5be6
       rows:
@@ -13963,6 +14297,7 @@ entries:
         - 'w.sorensen-kennedy 196: 1, 2'
         - 'w.white-making-of-the-president 281–82: ?'
         - 'w.ambrose-nixon-1987 558: 1, 2'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1507: 1'
     short: Section 315 suspended
     time_range:
       - 1960-08-24T13:00Z
@@ -14000,8 +14335,16 @@ entries:
     date: '1960-08-24'
     place: washington
     thread: foreign-aid
-    c: 'Senate passes H.R. 12619, the Mutual Security appropriations, after brief debate, [67–26](https://voteview.com/rollcall/RS0860410): $297 million of the Houses cuts restored and $100 million added to the contingency fund.'
-    n: '[FRUS 1958–60, IV, doc. 265](https://history.state.gov/historicaldocuments/frus1958-60v04/d265) (editorial note: the Senate''s passage). H.R. 12619, 86th Cong. Statement by the President Concerning Mutual Security Appropriations, [1960–61 Pub. Papers 659](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=711) (Aug. 26; the vote and the sums). To check: [[w.kaufman-trade-and-aid]]. FRUS 1958–60, IV, doc. 265 dates the conference report Aug. 25 and the two houses'' approval Aug. 26: each is now its own entry, [[cal.1960-08-25.foreign-aid-2]], [[cal.1960-08-26.foreign-aid-4]], [[cal.1960-08-26.foreign-aid-2]]. See [[cal.1960-08-19.foreign-aid]].'
+    c: 'Senate passes H.R. 12619, the Mutual Security appropriations, after brief debate, [67–26](https://voteview.com/rollcall/RS0860410): $297 million of the Houses cuts restored and $100 million added to the contingency fund.{1} No Senator raises the point of order that the authorization of the $100 million, passed Aug. 19, is not yet law.{2}'
+    n: '[FRUS 1958–60, IV, doc. 265](https://history.state.gov/historicaldocuments/frus1958-60v04/d265) (editorial note: the Senate''s passage). H.R. 12619, 86th Cong. Statement by the President Concerning Mutual Security Appropriations, [1960–61 Pub. Papers 659](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=711) (Aug. 26; the vote and the sums). [[w.cq-weekly-report]], Sept. 2, 1960, 1512. [[w.cq-weekly-report]], Sept. 2, 1960, 1544. To check: [[w.kaufman-trade-and-aid]]. FRUS 1958–60, IV, doc. 265 dates the conference report Aug. 25 and the two houses'' approval Aug. 26: each is now its own entry, [[cal.1960-08-25.foreign-aid-2]], [[cal.1960-08-26.foreign-aid-4]], [[cal.1960-08-26.foreign-aid-2]]. See [[cal.1960-08-19.foreign-aid]].'
+    src:
+      c: 491d4490
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v04/d265: 1'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=711: 1'
+        - 'https://voteview.com/rollcall/RS0860410: 1'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1512: 1'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1544: 2'
   - id: cal.1960-08-24.republican-party
     when: Aug. 24
     date: '1960-08-24'
@@ -14544,6 +14887,56 @@ entries:
     c: The United States and the Republic of China, by notes at Taipei of Aug. 17 and 24, reach an understanding on article III of their surplus agricultural commodities agreement of June 9, 1959, as supplemented. In force Aug. 24.
     n: '[[w.department-of-state-bulletin]], [Feb. 13, 1961, 246](https://archive.org/details/departmentofstat441961unit/page/246/mode/1up) (Recent Releases: TIAS 4560). Check: whose note of Aug. 17.'
     tags: [a:polity:us, a:polity:roc, a:place:taipei]
+  - id: cal.1960-08-24.conservation
+    when: Aug. 24
+    date: '1960-08-24'
+    place: washington
+    thread: conservation
+    c: 'Congress clears H.R. 10455, amending the Mineral Leasing Act: both houses adopt by voice vote the conference report filed Aug. 23. Noncompetitive leases run 10 years, at least 50 cents an acre; tar and oil sands come under the act, at most 7,680 acres to one person in a State. The distinction between option and lease is removed.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1520; [[w.cq-weekly-report]], Sept. 2, 1960, 1507.'
+  - id: cal.1960-08-24.latin-america-dominican-republic
+    when: Aug. 24
+    date: '1960-08-24'
+    place: washington
+    thread: latin-america-dominican-republic
+    also: [farm, cuba]
+    c: 'Dillon, before the House Agriculture Committee: cutting the Dominican sugar allotment aims to change the country''s government; the State Department has grounds to believe a moderate free government, not a Communist one, would follow Trujillo. The OAS break with Santo Domingo, he says, aims at a government that respects human rights and does not "commit aggressive acts against its neighbors"; "nothing would promote Communism in this hemisphere more than to have the United States uphold Trujillo."'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1509. Names: Dillon, Trujillo.'
+    tags: [name:dillon-c-douglas, name:trujillo-molina-rafael-l]
+  - id: cal.1960-08-24.latin-america-dominican-republic-2
+    when: Aug. 24
+    date: '1960-08-24'
+    place: washington
+    thread: latin-america-dominican-republic
+    also: [farm]
+    follows:
+      - cal.1960-08-24.latin-america-dominican-republic
+    c: 'Cooley and Poage, questioning Dillon, attack the Administration''s handling of the July sugar law: it raised the Dominican quota and gave no power to refuse the increase. Both defend Trujillo''s government.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1509. Names: Cooley, Poage, Dillon, Trujillo.'
+    tags: [name:cooley-harold-d, name:poage-william-r, name:dillon-c-douglas, name:trujillo-molina-rafael-l]
+  - id: cal.1960-08-24.court
+    when: Aug. 24
+    date: '1960-08-24'
+    place: washington
+    thread: court
+    also: [confirmations]
+    c: 'Wiley, Hruska and Keating file minority views on S. Res. 334: the volume, complexity and importance of the Court''s work make a full bench "imperative" at all times.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1520. Names: Wiley, Hruska, Keating.'
+    tags: [name:wiley-alexander, name:hruska-roman-l, name:keating-kenneth-b]
+  - id: cal.1960-08-24.congress
+    when: Aug. 24
+    date: '1960-08-24'
+    place: washington
+    thread: congress
+    c: 'Senate committee changes: Martin of Iowa leaves Interior for Rules and Administration; Young of North Dakota joins Post Office and Civil Service; Burdick joins Interior and Labor and Public Welfare.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1520. Names: Martin, Young, Burdick.'
+    tags: [name:thomas-e-martin, name:young-milton-r, name:burdick-quentin-n]
+  - id: cal.1960-08-24.elections-1960-4
+    when: Aug. 24
+    date: '1960-08-24'
+    thread: elections-1960
+    c: The Census Bureau tells Congressional Quarterly that an estimated 107,000,000 civilians will be of voting age on Nov. 1, besides 1,900,000 in the armed forces.
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1529. Check: CQ prints "107,000"; the 107,000,000 is its figure further on the page.'
   - id: cal.1960-08-25.middle-east
     when: Aug. 25
     date: '1960-08-25'
@@ -14867,17 +15260,29 @@ entries:
     place: washington
     thread: foreign-aid
     also: [united-nations, australia-new-zealand]
-    c: 'Dillon, Acting Secretary, before the Senate Foreign Relations Committee, for a resolution backing Eisenhowers plan to offer the U.N. a food program. Reasons: the U.N.s prestige; recipients who would rather take U.N. aid; the objections of exporting nations to U.S. surplus disposal (Canada, Argentina and Australia on wheat, Thailand on rice). Two ways: the FAO as coordinating and advisory body, with no new legislation; or donations from many countries through an FAO unit, as grants, the U.S. share a reasonable proportion, which would need legislation. The resolution would assure the President of Congresss support.'
-    n: '[FRUS 1958–60, IV, doc. 128](https://history.state.gov/historicaldocuments/frus1958-60v04/d128) (editorial note). [[w.department-of-state-bulletin]], [Sept. 19, 1960, 449–51](https://archive.org/details/departmentofstat431960unit/page/449/mode/1up) (the statement, press release 488). See [[cal.1960-08-08.congress]]. Names: Dillon, Eisenhower.'
+    c: 'Dillon, Acting Secretary, before the Senate Foreign Relations Committee, for a resolution backing Eisenhowers plan to offer the U.N. a food program. Reasons: the U.N.s prestige; recipients who would rather take U.N. aid; the objections of exporting nations to U.S. surplus disposal (Canada, Argentina and Australia on wheat, Thailand on rice). Two ways: the FAO as coordinating and advisory body, with no new legislation; or donations from many countries through an FAO unit, as grants, the U.S. share a reasonable proportion, which would need legislation. The resolution would assure the President of Congresss support.{1} The FAO would coordinate existing surplus programs by advice, and a new unit within it would take food grants, sale proceeds to the donor save a share for technical assistance.{2} Dillon: the FAO''s advice on exchanges needs no new law; the grant unit would.{3}'
+    n: '[FRUS 1958–60, IV, doc. 128](https://history.state.gov/historicaldocuments/frus1958-60v04/d128) (editorial note). [[w.department-of-state-bulletin]], [Sept. 19, 1960, 449–51](https://archive.org/details/departmentofstat431960unit/page/449/mode/1up) (the statement, press release 488). [[w.cq-weekly-report]], Sept. 2, 1960, 1521. See [[cal.1960-08-08.congress]]. Names: Dillon, Eisenhower.'
+    src:
+      c: f7fa9ce6
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v04/d128: 1'
+        - 'https://archive.org/details/departmentofstat431960unit/page/449/mode/1up: 1'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1521: 2, 3'
     tags: [name:dillon-c-douglas, name:eisenhower-dwight-d, a:polity:ca, a:polity:ar, a:polity:au, a:polity:th]
   - id: cal.1960-08-25.foreign-aid-2
     when: Aug. 25
     date: '1960-08-25'
     place: washington
     thread: foreign-aid
-    c: House and Senate conferees report H.R. 12619, the Mutual Security appropriations, $534 million under Eisenhowers request, with some of the Houses restrictions on spending restored. They keep the Senates $100 million for the contingency fund, but only $31 million of its $297 million restoration.
-    n: '[FRUS 1958–60, IV, doc. 265](https://history.state.gov/historicaldocuments/frus1958-60v04/d265) (editorial note: H. Rept. 2164, 86th Cong., 2d Sess.). Statement by the President Concerning Mutual Security Appropriations, [1960–61 Pub. Papers 659](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=711) (Aug. 26, 1960; the $100 million and the $31 million). See [[cal.1960-08-24.foreign-aid]]. Names: Eisenhower.'
-    tags: [name:eisenhower-dwight-d]
+    c: House and Senate conferees report H.R. 12619, the Mutual Security appropriations, $534 million under Eisenhowers request, with some of the Houses restrictions on spending restored. They keep the Senates $100 million for the contingency fund, but only $31 million of its $297 million restoration.{1} Military assistance $1.8 billion, $200 million under the request; defense support $610 million; technical cooperation $150 million; the Development Loan Fund $550 million; special assistance $230 million. Bans on aid to countries helping Castro's Cuba or the Dominican Republic stay, the President able to waive them; confidential documents go to Congress unless he certifies that he forbids it; the Senate's 90 percent limit is dropped.{2}
+    n: '[FRUS 1958–60, IV, doc. 265](https://history.state.gov/historicaldocuments/frus1958-60v04/d265) (editorial note: H. Rept. 2164, 86th Cong., 2d Sess.). Statement by the President Concerning Mutual Security Appropriations, [1960–61 Pub. Papers 659](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=711) (Aug. 26, 1960; the $100 million and the $31 million). [[w.cq-weekly-report]], Sept. 2, 1960, 1512. Check: CQ puts the final Mutual Security figure $558,650,000 below the Administration''s original request. See [[cal.1960-08-24.foreign-aid]]. Names: Eisenhower, Castro.'
+    src:
+      c: 1cd91170
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v04/d265: 1'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=711: 1'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1512: 2'
+    tags: [name:eisenhower-dwight-d, name:castro-fidel]
   - id: cal.1960-08-25.congo-7
     when: By Aug. 25
     date: '1960-08-25'
@@ -15120,17 +15525,110 @@ entries:
     n: '[[w.keesings-contemporary-archives]], 17719. Names: Phoumi Nosavan, Souvanna Phouma. Check: the day of the denial (Keesing gives none).'
     tags: [name:phoumi-nosavan, name:souvanna-phouma]
     aliases: [cal.1960-08-25.laos-19]
+  - id: cal.1960-08-25.latin-america-dominican-republic-2
+    when: Aug. 25
+    date: '1960-08-25'
+    place: washington
+    thread: latin-america-dominican-republic
+    also: [farm]
+    c: G. D. Debevoise, president of the South Puerto Rico Sugar Company, with plants in the Dominican Republic, tells the House Agriculture Committee his firm is "frankly scared to death" of what could happen there if the United States cuts the quota.
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1509. Names: Debevoise.'
+    tags: [name:g-d-debevoise]
+  - id: cal.1960-08-25.health
+    when: Aug. 25–26
+    date: '1960-08-25'
+    place: washington
+    thread: health
+    also: [welfare]
+    c: 'The House, on Aug. 25, and the Senate, on Aug. 26, agree by voice vote to the conference report on H.R. 11390 and clear it: $4,350,921,331 in definite and $3,249,000 in indefinite appropriations for Labor, Health, Education and Welfare and related agencies, fiscal 1961, $333,948,350 over Eisenhower''s budget. Over his request: the National Institutes of Health, $160 million, to $560 million; federally impacted school districts, $250,702,000; hospital construction, $186.2 million; sewage plant grants, $45 million. No one mentions Dirksen''s veto threat of June. The bill is $131,618,600 under the Senate''s figure, $170,147,600 over the House''s and $288,887,850 over the year before.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1519; [[w.cq-weekly-report]], Sept. 2, 1960, 1510. Names: Eisenhower, Dirksen.'
+    tags: [name:eisenhower-dwight-d, name:dirksen-everett]
+  - id: cal.1960-08-25.press-and-broadcasting
+    when: Aug. 25
+    date: '1960-08-25'
+    place: washington
+    thread: press-and-broadcasting
+    c: 'The Senate agrees by voice vote to an amendment of the House''s S. 1898 and returns it: the FCC''s power to suspend a station''s license is struck out, and fines are held to $1,000 a day, at most $10,000. Proxmire''s amendment to restore the suspension fails on a voice vote: it is the bill''s "heart", revocation being a death sentence never used and $10,000 "peanuts" to big stations. Pastore: suspension would "simply" take service from viewers; House leaders have assured him the House will accept. It requires stations to announce paid matter, outlaws rigged quiz contests (up to $10,000 and a year), and ends FCC members'' honorariums. Station staff and program producers must report payments before broadcast.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1511. Names: Proxmire, Pastore.'
+    tags: [name:proxmire-william, name:pastore-john-o]
+  - id: cal.1960-08-25.conservation
+    when: Aug. 25
+    date: '1960-08-25'
+    place: washington
+    thread: conservation
+    c: 'The Senate passes S. 3625, a Wabash Interagency Water Resources Commission, by voice vote. Capehart: it might duplicate the work of State and interstate commissions and the Army Engineers, and only money is lacking. Douglas: it is "obviously" needed against "devastating floods", and should be "truly a bistate agency" that does not favor Indiana. The commission would coordinate federal, State and local plans, prepare its own and report to the President yearly, with members from federal departments, Illinois, Indiana and the basin''s interstate commissions.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1521. Names: Capehart, Douglas.'
+    tags: [name:capehart-homer-e, name:douglas-paul-h]
+  - id: cal.1960-08-25.medicare
+    when: Aug. 25
+    date: '1960-08-25'
+    place: washington
+    thread: medicare
+    also: [welfare]
+    c: 'House-Senate conferees report H.R. 12580 (H. Rept. 2165), keeping the Senate''s medical care provisions. They drop Long''s amendment for tuberculosis and mental patients, optional reduced retirement for men at 62, a $1,800 earnings limit, House coverage of doctors, interns and some domestic workers; they keep the House''s higher unemployment tax and allow private insurance. All conferees but Long sign: Mills, Forand, King, O''Brien, Mason, Byrnes, Baker, Byrd, Kerr, Frear, Williams, Carlson.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1517. Names: Long, Mills, Forand, King, O''Brien, Mason, Byrnes, Baker, Byrd, Kerr, Frear, Williams, Carlson. Check: CQ gives the signers by surname, state and party only (O''Brien, D Ill.; Mason, R Ill.).'
+    tags: [name:long-russell-b, name:mills-wilbur-d, name:forand-aime-j, name:king-cecil-r, name:obrien-thomas-j, name:mason-noah-m, name:byrnes-john-w, name:baker-howard-h, name:byrd-harry-f, name:kerr-robert-s, name:frear-j-allen-jr, name:williams-john-j, name:carlson-frank]
+  - id: cal.1960-08-25.elections-1960-nixon
+    when: Aug. 25
+    date: '1960-08-25'
+    place: houston
+    thread: elections-1960-nixon
+    also: [press-and-broadcasting]
+    c: The Houston Post, its president Oveta Culp Hobby, Eisenhower's former Secretary of Health, Education and Welfare, endorses Nixon "because of the proven fact of (his) statesmanship."
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1525. Names: Hobby, Nixon, Eisenhower.'
+    tags: [name:eisenhower-dwight-d, name:hobby-oveta-culp, name:nixon-richard-m, state:tx]
+  - id: cal.1960-08-25.elections-1960-nixon-2
+    when: Aug. 25
+    date: '1960-08-25'
+    thread: elections-1960-nixon
+    also: [republican-party]
+    c: Potter's office tells Congressional Quarterly the Republicans plan to emphasize Florida, North Carolina, Texas and Virginia in their Southern campaign.
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1525. Names: Potter.'
+    tags: [name:potter-i-lee, state:fl, state:nc, state:tx, state:va]
+  - id: cal.1960-08-25.elections-1960-nixon-3
+    when: Aug. 25
+    date: '1960-08-25'
+    place: washington
+    thread: elections-1960-nixon
+    also: [press-and-broadcasting]
+    c: Washington. Nixon appears on Jack Paar's television program.
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1534. Names: Nixon.'
+    tags: [name:nixon-richard-m]
+  - id: cal.1960-08-25.elections-1960-nixon-4
+    when: Aug. 25–31
+    date: '1960-08-25'
+    thread: elections-1960-nixon
+    c: 'Lodge''s week: New York for United Nations work, Aug. 25-26; Beverly, Mass., Aug. 26-28; New York again, Aug. 29-31.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1534. Names: Lodge.'
+    tags: [name:lodge-henry-cabot, ok:fields-place]
+  - id: cal.1960-08-25.jobs-and-wages
+    when: Aug. 25
+    date: '1960-08-25'
+    place: washington
+    thread: jobs-and-wages
+    c: Senate-House conferees on the minimum wage bill, H.R. 12677, meet, the House Rules Committee having released it to conference 8-3. The House conferees reject Kennedy's offers to delay the rise to $1.25 past 1963 and to raise the business-volume cutoff to $1.5 million. Kennedy, the chairman and sponsor, at various points says he is prepared to settle for the House's $1.15.
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1545. Names: Kennedy. Check: the day of the Rules Committee vote.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1960-08-25.jobs-and-wages-2
+    when: Aug. 25–30
+    date: '1960-08-25'
+    place: washington
+    thread: jobs-and-wages
+    c: 'In the conference of Aug. 25, 26, 29 and 30 Prouty submits five compromises, on coverage, on which, not the wage level, the conference breaks down. The Senate members refuse three, not sent to the House, and accept two: first dropping the Senate bill''s "activities affecting" clause to cover an estimated 3.1 million employees of employers with five or more establishments in more than one State or $1 million a year of goods bought across State lines, an "inflow" test close to the Administration''s of 1959 (Senate 5-2, House 2-4); then dropping the five-store rule for interstate chains for a $2 million sales test (Senate 4-3, House 2-5). His last, $100,000 of interstate sales, the Senate members reject.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1545. The roll, 1545: for the first, Kennedy, Prouty, Morse, McNamara, Randolph, Roosevelt and Dent; against, Dirksen, Goldwater, Barden, Kearns, Ayres and Hiestand. Names: Prouty, Kennedy, Morse, McNamara, Randolph, Roosevelt, Dent, Dirksen, Goldwater, Barden, Kearns, Ayres, Hiestand.'
+    tags: [name:hiestand-edgar-w, name:ayres-william-h, name:kearns-carroll-d, name:graham-a-barden, name:goldwater-barry-m, name:dirksen-everett, name:dent-john-h, name:roosevelt-james, name:randolph-jennings, name:mcnamara-patrick-v, name:morse-wayne, name:kennedy-john-f, name:prouty-winston-l]
   - id: cal.1960-08-26.latin-america
     when: Aug. 26
     date: '1960-08-26'
     thread: latin-america
     c: The United States breaks relations with the Dominican Republic.{1}
-    n: FRUS 1958–60, V, microfiche supp., doc. [DR–26](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/dr_d26) (the United States severs relations with the Dominican Republic Aug. 26). [[w.department-of-state-bulletin]], [Sept. 12, 1960, 412](https://archive.org/details/departmentofstat431960unit/page/412/mode/1up). [[w.sen-church-alleged-assassination-plots]], 194 ("in August 1960, the United States interrupted diplomatic relations with the Dominican Republic and imposed economic sanctions"; not the day). See [[cal.1960-08-16.latin-america]].
+    n: FRUS 1958–60, V, microfiche supp., doc. [DR–26](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/dr_d26) (the United States severs relations with the Dominican Republic Aug. 26). [[w.department-of-state-bulletin]], [Sept. 12, 1960, 412](https://archive.org/details/departmentofstat431960unit/page/412/mode/1up). [[w.sen-church-alleged-assassination-plots]], 194 ("in August 1960, the United States interrupted diplomatic relations with the Dominican Republic and imposed economic sanctions"; not the day); [[w.cq-weekly-report]], Sept. 2, 1960, 1508. See [[cal.1960-08-16.latin-america]].
     src:
       c: 706a9447
       rows:
         - 'w.department-of-state-bulletin [Sept. 12, 1960, 412]: ?'
         - 'w.sen-church-alleged-assassination-plots 194: 1'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1508: 1'
     tags: [a:polity:us, a:polity:do]
     time_range:
       - 1960-08-26T13:00Z
@@ -15144,8 +15642,15 @@ entries:
     place: washington
     thread: medicare
     also: [welfare]
-    c: House adopts the Kerr–Mills conference report, [369–17](https://voteview.com/rollcall/RH0860178).
-    n: 'H.R. 12580, 86th Cong. The House sat from noon to 6:07 p.m.: [Daily Digest, D4](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=2), [D472](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=470). See [[cal.1960-08-23.medicare]]. Names: Kerr, Mills.'
+    c: House adopts the Kerr–Mills conference report, [369–17](https://voteview.com/rollcall/RH0860178).{1} Democrats 237–9, Republicans 132–8; the President takes no position.{2}
+    n: 'H.R. 12580, 86th Cong. The House sat from noon to 6:07 p.m.: [Daily Digest, D4](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=2), [D472](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=470). [[w.cq-weekly-report]], Sept. 2, 1960, 1517. [[w.cq-weekly-report]], Sept. 2, 1960, 1542. Check: CQ, 1517, gives the House vote as 368–17. See [[cal.1960-08-23.medicare]]. Names: Kerr, Mills.'
+    src:
+      c: b688b121
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=2: 1'
+        - 'https://voteview.com/rollcall/RH0860178: 1'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1517: 1'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1542: 2'
     tags: [name:kerr-robert-s, name:mills-wilbur-d]
     time_range:
       - 1960-08-26T16:00Z
@@ -15157,7 +15662,7 @@ entries:
     place: atlanta
     thread: elections-1960-nixon
     c: Atlanta.{1} Nixon before a great crowd, the end of his second trip into the South, after Alabama.{2}
-    n: 'Speech of Vice President Richard M. Nixon, Atlanta, GA, [APP](https://www.presidency.ucsb.edu/documents/speech-vice-president-richard-m-nixon-atlanta-ga) (Aug. 26, 1960). [[w.kallina-kennedy-v-nixon]], 115–16; [[w.white-making-of-the-president]], 268–71 (Alabama in the morning; Atlanta, Peachtree Street, Hurt Park, the all-purpose speech quoted; McGill); [[w.perlstein-before-the-storm]], 135 (Hurt Park; a crowd of 150,000 on the route; McGill); [[w.ambrose-nixon-1987]], 560. [[w.nixon-six-crises]], 325 (Birmingham, then Atlanta; Democrats who vote Republican not deserting their party, which deserted them at Los Angeles). To check: [*New York Times*, Aug. 21, 1960](https://timesmachine.nytimes.com/timesmachine/1960/08/21/issue.html); *New York Herald Tribune*, Aug. 21, 1960 (cited by [[w.kallina-kennedy-v-nixon]], 115 n.39). Names: Nixon. Check: Kallina gives August, the second trip to Alabama and Georgia (115); the day is the speech''s.'
+    n: 'Speech of Vice President Richard M. Nixon, Atlanta, GA, [APP](https://www.presidency.ucsb.edu/documents/speech-vice-president-richard-m-nixon-atlanta-ga) (Aug. 26, 1960). [[w.kallina-kennedy-v-nixon]], 115–16; [[w.white-making-of-the-president]], 268–71 (Alabama in the morning; Atlanta, Peachtree Street, Hurt Park, the all-purpose speech quoted; McGill); [[w.perlstein-before-the-storm]], 135 (Hurt Park; a crowd of 150,000 on the route; McGill); [[w.ambrose-nixon-1987]], 560; [[w.cq-weekly-report]], Sept. 2, 1960, 1534. [[w.nixon-six-crises]], 325 (Birmingham, then Atlanta; Democrats who vote Republican not deserting their party, which deserted them at Los Angeles). To check: [*New York Times*, Aug. 21, 1960](https://timesmachine.nytimes.com/timesmachine/1960/08/21/issue.html); *New York Herald Tribune*, Aug. 21, 1960 (cited by [[w.kallina-kennedy-v-nixon]], 115 n.39). Names: Nixon. Check: Kallina gives August, the second trip to Alabama and Georgia (115); the day is the speech''s.'
     src:
       c: 024ff3ec
       rows:
@@ -15169,6 +15674,7 @@ entries:
         - 'w.white-making-of-the-president 268–71: 1, 2'
         - 'w.perlstein-before-the-storm 135: 1, 2'
         - 'w.ambrose-nixon-1987 560: 1, 2'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1534: 1'
     tags: [name:nixon-richard-m, state:ga, city:atlanta, a:place:atlanta, a:place:alabama]
   - id: cal.1960-08-26.congo
     when: Aug. 26
@@ -15201,8 +15707,16 @@ entries:
     place: nyc
     thread: middle-east
     also: [elections-1960-kennedy]
-    c: 'New York, the Statler Hilton. Kennedy to the Zionists of America convention: "Israel is here to stay." The new President to reaffirm friendship for all the peoples of the Middle East, to guarantee the tripartite declaration of 1950 against any aggressor, and to call the leaders of Israel and the Arab States into conference.'
-    n: '[[w.communications-freedom-of-communications-part]], 46–50. Names: Kennedy.'
+    c: 'New York, the Statler Hilton. Kennedy to the Zionists of America convention: "Israel is here to stay."{2} The new President to reaffirm friendship for all the peoples of the Middle East, to guarantee the tripartite declaration of 1950 against any aggressor, and to call the leaders of Israel and the Arab States into conference.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.communications-freedom-of-communications-part]], 46–50; [[w.cq-weekly-report]], Sept. 2, 1960, 1534. Check: CQ (Sept. 2, 1960, 1534) dates the New York speech on the Middle East Aug. 25. Names: Kennedy.'
+    src:
+      c: 382eb596
+      rows:
+        - 'w.communications-freedom-of-communications-part 46–50: 2, 3'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1534: 2'
     tags: [name:kennedy-john-f, state:ny, city:nyc, a:place:new-york-city, a:polity:il]
   - id: cal.1960-08-26.elections-1960-kennedy
     when: Aug. 26
@@ -15210,8 +15724,16 @@ entries:
     place: detroit
     thread: elections-1960-kennedy
     also: [defense]
-    c: 'Detroit, the VFW convention. Kennedy, a past commander of the Massachusetts post named for his brother, hails the convention''s resolution for more defensive strength. One defense policy, "first": "I mean first—period." The next President to ask Congress in January to speed Polaris, Minuteman and other missiles.'
-    n: '[[w.communications-freedom-of-communications-part]], 50–54. Names: Kennedy.'
+    c: 'Detroit, the VFW convention.{2} Kennedy, a past commander of the Massachusetts post named for his brother, hails the convention''s resolution for more defensive strength. One defense policy, "first": "I mean first—period." The next President to ask Congress in January to speed Polaris, Minuteman and other missiles.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.communications-freedom-of-communications-part]], 50–54; [[w.cq-weekly-report]], Sept. 2, 1960, 1534. Names: Kennedy.'
+    src:
+      c: db1a4915
+      rows:
+        - 'w.communications-freedom-of-communications-part 50–54: 2, 3'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1534: 2'
     tags: [name:kennedy-john-f, state:mi, city:detroit, a:place:detroit, a:place:massachusetts]
   - id: cal.1960-08-26.elections-1960-kennedy-2
     when: Aug. 26
@@ -15491,16 +16013,32 @@ entries:
     place: washington
     thread: foreign-aid
     also: [united-nations]
-    c: The Senate Foreign Relations Committee reports S. Con. Res. 116, endorsing the President's plan for a U.N. food program.
-    n: '[FRUS 1958–60, IV, doc. 128](https://history.state.gov/historicaldocuments/frus1958-60v04/d128) (editorial note: S. Rept. 1922, 86th Cong., 2d Sess.). See [[cal.1960-08-25.foreign-aid]]. Names: Eisenhower. Check: the Bulletin (Sept. 19, 1960, 450 n.4) gives the draft before the Committee as S. Con. Res. 114.'
+    c: The Senate Foreign Relations Committee reports S. Con. Res. 116, endorsing the President's plan for a U.N. food program.{1}
+    n: '[FRUS 1958–60, IV, doc. 128](https://history.state.gov/historicaldocuments/frus1958-60v04/d128) (editorial note: S. Rept. 1922, 86th Cong., 2d Sess.). [[w.cq-weekly-report]], Sept. 2, 1960, 1521. See [[cal.1960-08-25.foreign-aid]]. Names: Eisenhower. Check: the Bulletin (Sept. 19, 1960, 450 n.4) gives the draft before the Committee as S. Con. Res. 114.'
+    src:
+      c: eb0cb7b1
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v04/d128: 1'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1521: 1'
     tags: [name:eisenhower-dwight-d]
   - id: cal.1960-08-26.foreign-aid-4
     when: Aug. 26
     date: '1960-08-26'
     place: washington
     thread: foreign-aid
-    c: 'Eisenhower "gravely concerned" by the conference on Mutual Security appropriations: it accepts the $100 million for the contingency fund but cuts $265 million from the budget it is added to, curtailing support to allies under Soviet pressure and aid to friendly nations, and keeps restrictions that would impair the programs management. He asks the bill sent back to conference; whoever succeeds him, "He, no less than I, must have adequate funds to do the job." He writes Johnson and Dirksen that the Senate should reject the report if the House approves it, and Rayburn and Halleck that the House should recommit the bill.'
-    n: 'Statement by the President Concerning Mutual Security Appropriations, [1960–61 Pub. Papers 659](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=711); Letter to the Majority and Minority Leaders of the Senate on Mutual Security Appropriations, [1960–61 Pub. Papers 660](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=712); Letter to the Speaker and to the Minority Leader of the House of Representatives on Mutual Security Appropriations, [1960–61 Pub. Papers 661](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=713) (Aug. 26, 1960). [FRUS 1958–60, IV, doc. 265](https://history.state.gov/historicaldocuments/frus1958-60v04/d265) (editorial note). See [[cal.1960-08-25.foreign-aid-2]]. Names: Eisenhower, Johnson, Dirksen, Rayburn, Halleck.'
+    c: 'Eisenhower "gravely concerned" by the conference on Mutual Security appropriations: it accepts the $100 million for the contingency fund but cuts $265 million from the budget it is added to, curtailing support to allies under Soviet pressure and aid to friendly nations, and keeps restrictions that would impair the programs management.{2} He asks the bill sent back to conference; whoever succeeds him, "He, no less than I, must have adequate funds to do the job." He writes Johnson and Dirksen that the Senate should reject the report if the House approves it, and Rayburn and Halleck that the House should recommit the bill.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: 'Statement by the President Concerning Mutual Security Appropriations, [1960–61 Pub. Papers 659](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=711); Letter to the Majority and Minority Leaders of the Senate on Mutual Security Appropriations, [1960–61 Pub. Papers 660](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=712); Letter to the Speaker and to the Minority Leader of the House of Representatives on Mutual Security Appropriations, [1960–61 Pub. Papers 661](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=713) (Aug. 26, 1960). [FRUS 1958–60, IV, doc. 265](https://history.state.gov/historicaldocuments/frus1958-60v04/d265) (editorial note). [[w.cq-weekly-report]], Sept. 2, 1960, 1512. See [[cal.1960-08-25.foreign-aid-2]]. Names: Eisenhower, Johnson, Dirksen, Rayburn, Halleck.'
+    src:
+      c: 578563b5
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=711: 2, 3'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=712: 2, 3'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=713: 2, 3'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v04/d265: 2, 3'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1512: 2'
     tags: [name:eisenhower-dwight-d, name:johnson-lyndon-b, name:dirksen-everett, name:rayburn-sam, name:halleck-charles-a]
   - id: cal.1960-08-26.foreign-aid-2
     when: Aug. 26
@@ -15509,15 +16047,29 @@ entries:
     thread: foreign-aid
     follows:
       - cal.1960-08-26.foreign-aid-4
-    c: The House and the Senate approve the conference report on H.R. 12619, the Mutual Security appropriations; the Senate [57–24](https://voteview.com/rollcall/RS0860411).
-    n: '[FRUS 1958–60, IV, doc. 265](https://history.state.gov/historicaldocuments/frus1958-60v04/d265) (editorial note: the bill becomes Pub. L. 86–704, $3,716,350,000 for the Mutual Security Program). The order: after [[cal.1960-08-26.foreign-aid-4]], the houses approved the bill after the statement, "Nevertheless" (FRUS 1958–60, IV, doc. 265, editorial note). See [[cal.1960-08-26.foreign-aid-4]]; [[cal.1960-09-02.foreign-aid]]. Check: the House vote.'
+    c: 'The House and the Senate approve the conference report on H.R. 12619, the Mutual Security appropriations;{1} the Senate [57–24](https://voteview.com/rollcall/RS0860411).{2} Halleck reads the President''s letter and asks that it be "very seriously considered"; the House agrees by voice. Passman: "We have been liberal, we have been considerate"; he is "shocked" at Eisenhower''s dissatisfaction with "this fantastically large amount". Johnson asks approval but says the President should have "a thorough and adequate hearing", through spokesmen before the appropriations committees.{3} The final $3,716,350,000 is $558,650,000 below the first request and $369,950,000 below the authorization, $131,850,000 over the House''s figure and $265 million under the Senate''s, $490 million over fiscal 1960 by Passman''s count; the bill also gives $6 million for the Army''s rule of the Ryukyus and limits Export-Import Bank administrative expense to $2,675,000.{4} In the Senate, Democrats vote 52–5 for it, Republicans 5–19; a nay supports the President.{5} House conferees, having accepted the extra $100 million for the contingency fund, take it to a separate House vote, which stands as its authorization; the Senate''s authorization bill is pigeonholed.{6}'
+    n: '[FRUS 1958–60, IV, doc. 265](https://history.state.gov/historicaldocuments/frus1958-60v04/d265) (editorial note: the bill becomes Pub. L. 86–704, $3,716,350,000 for the Mutual Security Program). [[w.cq-weekly-report]], Sept. 2, 1960, 1512. [[w.cq-weekly-report]], Sept. 2, 1960, 1540. [[w.cq-weekly-report]], Sept. 2, 1960, 1544. The order: after [[cal.1960-08-26.foreign-aid-4]], the houses approved the bill after the statement, "Nevertheless" (FRUS 1958–60, IV, doc. 265, editorial note). See [[cal.1960-08-26.foreign-aid-4]]; [[cal.1960-09-02.foreign-aid]]. Check: the House vote. Names: Halleck, Passman, Johnson, Eisenhower.'
+    src:
+      c: 4292ec5d
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v04/d265: 1, 2'
+        - 'https://voteview.com/rollcall/RS0860411: 2'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1512: 3, 4'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1540: 5'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1544: 6'
+    tags: [name:halleck-charles-a, name:passman-otto-e, name:johnson-lyndon-b, name:eisenhower-dwight-d]
   - id: cal.1960-08-26.foreign-aid-3
     when: Aug. 26
     date: '1960-08-26'
     place: washington
     thread: foreign-aid
-    c: The House Appropriations Committee reports H.R. 13161, a catch-all spending bill for fiscal year 1961.
-    n: '[FRUS 1958–60, IV, doc. 265](https://history.state.gov/historicaldocuments/frus1958-60v04/d265) (editorial note: H. Rept. 2166, 86th Cong., 2d Sess.).'
+    c: The House Appropriations Committee reports H.R. 13161, a catch-all spending bill for fiscal year 1961.{1} It recommends $90,587,481 (H. Rept. 2166), approves $27 million of $30 million for forest highways and $14,430,000 of $17.9 million for student loans, and refuses $7,289,000 for fallout shelters and $1 million for a staff for donated farm surpluses.{2}
+    n: '[FRUS 1958–60, IV, doc. 265](https://history.state.gov/historicaldocuments/frus1958-60v04/d265) (editorial note: H. Rept. 2166, 86th Cong., 2d Sess.). [[w.cq-weekly-report]], Sept. 2, 1960, 1515.'
+    src:
+      c: 5bdedc0f
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v04/d265: 1'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1515: 2'
   - id: cal.1960-08-26.foreign-aid-5
     when: Aug. 26
     date: '1960-08-26'
@@ -15525,8 +16077,14 @@ entries:
     thread: foreign-aid
     follows:
       - cal.1960-08-26.foreign-aid-3
-    c: The House passes H.R. 13161, the catch-all spending bill for fiscal year 1961, with amendments.
-    n: '[FRUS 1958–60, IV, doc. 265](https://history.state.gov/historicaldocuments/frus1958-60v04/d265) (editorial note). The order: after [[cal.1960-08-26.foreign-aid-3]], the committee reported the bill, which the House passed that day (FRUS 1958–60, IV, doc. 265, editorial note). See [[cal.1960-08-26.foreign-aid-3]].'
+    c: 'The House passes H.R. 13161, the catch-all spending bill for fiscal year 1961, with amendments.{1} By voice vote, $91,085,481. Floor amendments: Albert Thomas, $300,000 for the Canadian River project; Teague, $190,000 for Members'' travel to the extra session; Rooney, $8,000 for a travel report by the Clerk. Inouye: Hawaii gets $2,225,000 of $6 million in land-grant college aid, and hopes "mismanagement of funds by others" will not penalize it next Congress. Jensen: the supplementals are "far too numerous and far too great in amount".{2} It is $27,099,550 under the requests of $118,185,031 and $498,000 over the committee''s figure.{3}'
+    n: '[FRUS 1958–60, IV, doc. 265](https://history.state.gov/historicaldocuments/frus1958-60v04/d265) (editorial note). [[w.cq-weekly-report]], Sept. 2, 1960, 1515. The order: after [[cal.1960-08-26.foreign-aid-3]], the committee reported the bill, which the House passed that day (FRUS 1958–60, IV, doc. 265, editorial note). See [[cal.1960-08-26.foreign-aid-3]]. Names: Thomas, Teague, Rooney, Inouye, Jensen.'
+    src:
+      c: bb57ab5e
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v04/d265: 1'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1515: 2, 3'
+    tags: [name:thomas-albert, name:teague-olin-e, name:rooney-john-j, name:inouye-daniel-k, name:jensen-benton-f]
   - id: cal.1960-08-26.soviet-union
     when: Aug. 26
     date: '1960-08-26'
@@ -15590,6 +16148,65 @@ entries:
     n: '[[w.rust-before-the-quagmire]], 191 and n.43, 195 and n.52. Made public: FRUS 1958–60, XVI (1992). To check: Parsons to Brown, Aug. 26 (FRUS 1958–60, XVI, microfiche supplement) (cited by [[w.rust-before-the-quagmire]], 191 n.43, 195 n.52). Names: Brown, Parsons, Phoumi Nosavan. Check: the place.'
     tags: [name:parsons-j-graham, name:brown-winthrop-g, name:phoumi-nosavan, a:polity:us]
     aliases: [cal.1960-08-26.laos-7]
+  - id: cal.1960-08-26.health
+    when: Aug. 26, 29
+    date: '1960-08-26'
+    place: washington
+    thread: health
+    c: 'The Senate, on Aug. 26, and the House, on Aug. 29, adopt by voice vote the conference report on H.R. 6871: five years of $2 million in project grants to public health, nursing and engineering schools for graduate training in public health, and the Surgeon General''s $1 million a year to public health schools made permanent.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1520; [[w.cq-weekly-report]], Sept. 2, 1960, 1507.'
+  - id: cal.1960-08-26.labor
+    when: Aug. 26
+    date: '1960-08-26'
+    thread: labor
+    also: [elections-1960]
+    follows:
+      - cal.1960-08-26.labor-2
+    c: 'The AFL-CIO general board (the executive council and members of each union, alone able to endorse nationally), by voice vote, endorses Kennedy and Johnson and the Democratic platform. Its statement: their election is in the best interests of the United States and labor; Nixon''s history as a partisan campaigner raises grave questions, having impugned the loyalty of a Congressman, a Senate nominee, a Secretary of State and a President. The endorsement frees the Committee on Political Education to work on the national campaign. The board urges members to give the nominees "full and unstinting support"; Meany later says he can deliver no more votes than one.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1534. Names: Kennedy, Johnson, Nixon, Meany. Check: the day of Meany''s remark.'
+    tags: [name:kennedy-john-f, name:johnson-lyndon-b, name:nixon-richard-m, name:meany-george]
+  - id: cal.1960-08-26.labor-2
+    when: Aug. 26
+    date: '1960-08-26'
+    thread: labor
+    also: [elections-1960]
+    c: The AFL-CIO's 29-member executive council, before the general board, recommends the endorsement; only A. Philip Randolph, of the Sleeping Car Porters, votes against, finding little difference between the candidates and holding that labor should have its own party.
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1534. Names: Randolph.'
+    tags: [name:randolph-a-philip]
+  - id: cal.1960-08-26.elections-1960-kennedy-3
+    when: Aug. 26
+    date: '1960-08-26'
+    thread: elections-1960-kennedy
+    also: [labor]
+    follows:
+      - cal.1960-08-26.labor
+    c: Kennedy is "proud" of the AFL-CIO endorsement and welcomes "the support of the working men and women of this great labor movement."
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1534. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1960-08-26.elections-1960-nixon
+    when: Aug. 26
+    date: '1960-08-26'
+    thread: elections-1960-nixon
+    also: [labor]
+    follows:
+      - cal.1960-08-26.labor
+    c: 'Labor Secretary Mitchell: the endorsement is the personal preference of "a small handful of men" who are AFL-CIO officials and does not speak for the unions'' members.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1534. Names: Mitchell.'
+    tags: [name:mitchell-james-p]
+  - id: cal.1960-08-26.labor-disputes
+    when: Aug. 26
+    date: '1960-08-26'
+    thread: labor-disputes
+    c: 'The National Labor Relations Board holds that Kohler Co., of Kohler, Wis., refused to bargain in good faith in the strike of Local 833, United Automobile Workers, begun Apr. 5, 1954, when talks on wages and a union shop broke down: offers of raises to plant workers and not strikers, detectives trailing strikers and Board agents, firings for striking; 1,700 strikers ordered reinstated. It finds illegal mass picketing by the union and denies reinstatement to 77. Both sides appeal, the union for the 77, the company against the main findings.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1539. Check: the day of the appeals.'
+    tags: [state:wi]
+  - id: cal.1960-08-26.intelligence
+    when: Aug. 26
+    date: '1960-08-26'
+    thread: intelligence
+    c: 'Senator Keating makes public a State Department memorandum: Maurice Halperin, a former United States intelligence official, is in Moscow working for the Soviet government, probably on Latin American affairs. Halperin was dismissed from Boston University in 1954 for refusing to say whether he was a Communist; testimony before the Senate Internal Security Subcommittee in 1953 connected Halperin with suspected spies.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1539. Names: Keating, Halperin.'
+    tags: [name:keating-kenneth-b, name:maurice-halperin, ok:fields-place]
   - id: cal.1960-08-27.sit-ins
     when: Aug. 27
     date: '1960-08-27'
@@ -15604,9 +16221,14 @@ entries:
     date: '1960-08-27'
     place: new-orleans
     thread: desegregation-schools
-    c: 'New Orleans. A three-judge court, Wright among its members, voids Louisiana''s school laws: Act 496 of 1960, separate schools, the legislature alone to classify them, the governor to take over a board under a desegregation order; Act 542 of 1960, the governor to close a school threatened by disorder; Act 319 of 1956; and a State court''s injunction of July 29 against the Orleans Parish board. Temporary injunction, Aug. 29. Wright''s plan of May 16 stands: desegregation from the first grade.'
-    n: '*Bush v. Orleans Parish School Board*, [187 F. Supp. 42](https://static.case.law/f-supp/187/case-pdfs/0042-01.pdf) (E.D. La. 1960). To check: [[w.baker-second-battle-of-new]]; [[w.inger-politics-and-reality-in]]; [[w.crain-politics-of-school-desegregation]]; [[w.fairclough-race-and-democracy]]; [[w.bass-unlikely-heroes]]. Names: Wright.'
-    tags: [name:wright-j-skelly, state:la, city:new-orleans, a:place:new-orleans, a:place:louisiana]
+    c: 'New Orleans. A three-judge court, Wright among its members, voids Louisiana''s school laws: Act 496 of 1960, separate schools, the legislature alone to classify them, the governor to take over a board under a desegregation order; Act 542 of 1960, the governor to close a school threatened by disorder; Act 319 of 1956; and a State court''s injunction of July 29 against the Orleans Parish board. Temporary injunction, Aug. 29. Wright''s plan of May 16 stands: desegregation from the first grade.{1} The court, Chief Judge Rives of the Fifth Circuit and District Judges Wright and Christenberry, met Aug. 26 on suits of the NAACP and 31 white parents pledged to integration; it orders the schools desegregated by Sept. 7 and enjoins the Governor and Attorney General, citing them for contempt, from interfering.{2}'
+    n: '*Bush v. Orleans Parish School Board*, [187 F. Supp. 42](https://static.case.law/f-supp/187/case-pdfs/0042-01.pdf) (E.D. La. 1960). [[w.cq-weekly-report]], Sept. 2, 1960, 1539. To check: [[w.baker-second-battle-of-new]]; [[w.inger-politics-and-reality-in]]; [[w.crain-politics-of-school-desegregation]]; [[w.fairclough-race-and-democracy]]; [[w.bass-unlikely-heroes]]. Names: Wright, Rives, Christenberry.'
+    src:
+      c: 74ad8a34
+      rows:
+        - 'https://static.case.law/f-supp/187/case-pdfs/0042-01.pdf: 1'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1539: 2'
+    tags: [name:wright-j-skelly, state:la, city:new-orleans, a:place:new-orleans, a:place:louisiana, name:rives-richard-t, name:herbert-w-christenberry]
     short: New Orleans and Louisiana's acts
     time_range:
       - 1960-08-27T14:00Z
@@ -15619,12 +16241,16 @@ entries:
     date: '1960-08-27'
     place: washington
     thread: elections-1960-nixon
-    c: Saturday. Nixon, his right knee, bumped at Greensboro, in pain, has Dr. Walter Tkach, the assistant White House physician, look at it; a fluid tap at Walter Reed to test for infection. Back to the Capitol for a weekend on the speeches for Maine, Vermont, New Hampshire and Alaska.
-    n: '[[w.nixon-six-crises]], 326. See [[cal.1960-08-17.elections-1960-2]]. The hospital: [[cal.1960-08-29.elections-1960]]. Names: Nixon, Walter Tkach.'
+    c: Saturday. Nixon, his right knee, bumped at Greensboro, in pain, has Dr. Walter Tkach, the assistant White House physician, look at it; a fluid tap at Walter Reed to test for infection.{2} Back to the Capitol for a weekend on the speeches for Maine, Vermont, New Hampshire and Alaska.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.nixon-six-crises]], 326; [[w.cq-weekly-report]], Sept. 2, 1960, 1534. See [[cal.1960-08-17.elections-1960-2]]. The hospital: [[cal.1960-08-29.elections-1960]]. Names: Nixon, Walter Tkach.'
     src:
       c: db33a1dd
       rows:
-        - 'w.nixon-six-crises 326: all'
+        - 'w.nixon-six-crises 326: 2, 3'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1534: 3'
     tags: [name:nixon-richard-m, a:place:greensboro, a:place:maine, a:place:vermont, a:place:new-hampshire, a:place:alaska, name:tkach-walter-r]
   - id: cal.1960-08-27.elections-1960-nixon
     when: Aug. 27
@@ -16047,15 +16673,27 @@ entries:
     place: washington
     thread: foreign-aid
     also: [united-nations]
-    c: The Senate approves S. Con. Res. 116, on the U.N. food plan, by voice vote. The House takes no action before Congress adjourns.
-    n: '[FRUS 1958–60, IV, doc. 128](https://history.state.gov/historicaldocuments/frus1958-60v04/d128) (editorial note). See [[cal.1960-08-26.foreign-aid]].'
+    c: 'The Senate approves S. Con. Res. 116, on the U.N. food plan, by voice vote. The House takes no action before Congress adjourns.{1} Its aims: steadier food prices, relief of famine, absorbing surpluses and development; the American part to depend on later law.{2}'
+    n: '[FRUS 1958–60, IV, doc. 128](https://history.state.gov/historicaldocuments/frus1958-60v04/d128) (editorial note). [[w.cq-weekly-report]], Sept. 2, 1960, 1521. See [[cal.1960-08-26.foreign-aid]].'
+    src:
+      c: 7b4d5b29
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v04/d128: 1'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1521: 2'
   - id: cal.1960-08-27.foreign-aid-2
     when: Aug. 27
     date: '1960-08-27'
     place: washington
     thread: foreign-aid
-    c: The Senate Appropriations Committee reports H.R. 13161 with $190 million added for the Mutual Security Program and a change in a section of Pub. L. 86–704 that restricts spending of certain Mutual Security funds.
-    n: '[FRUS 1958–60, IV, doc. 265](https://history.state.gov/historicaldocuments/frus1958-60v04/d265) (editorial note: S. Rept. 1925, 86th Cong., 2d Sess.). See [[cal.1960-08-26.foreign-aid-5]].'
+    follows:
+      - cal.1960-08-27.foreign-aid-3
+    c: The Senate Appropriations Committee reports H.R. 13161 with $190 million added for the Mutual Security Program and a change in a section of Pub. L. 86–704 that restricts spending of certain Mutual Security funds.{1} Its total is $305,042,731. It restores most of the nonmilitary cuts, $75 million, half the cut, to the Development Loan Fund, and adds land-grant aid for Hawaii, fallout shelters and Public Health Service grants.{2} The committee's total is $223,110,000 over the estimates and $213,957,250 over the House; it also gives $1.3 million for the Indian Industries Fair, $1 million for currencies for food donation programs and $986,800 for trade exhibits and missions.{3}
+    n: '[FRUS 1958–60, IV, doc. 265](https://history.state.gov/historicaldocuments/frus1958-60v04/d265) (editorial note: S. Rept. 1925, 86th Cong., 2d Sess.). [[w.cq-weekly-report]], Sept. 2, 1960, 1516. The order: after [[cal.1960-08-27.foreign-aid-3]], [[w.cq-weekly-report]], Sept. 2, 1960, 1515. See [[cal.1960-08-26.foreign-aid-5]].'
+    src:
+      c: 8f6516a0
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v04/d265: 1'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1516: 2, 3'
   - id: cal.1960-08-27.united-nations
     when: Aug. 27
     date: '1960-08-27'
@@ -16114,6 +16752,44 @@ entries:
     n: '[[w.rust-before-the-quagmire]], 187. To check: the situation report of Aug. 27, 1960, DDEL, International File, box 10: Laos (cited by [[w.rust-before-the-quagmire]], 187 n.34). Made public: 2012 ([[w.rust-before-the-quagmire]], 187). Names: Khamphan Panya, Phoumi, Savang.'
     tags: [name:khamphan-panya, name:phoumi-nosavan, name:savang-vatthana, a:polity:la]
     aliases: [cal.1960-08.laos-13]
+  - id: cal.1960-08-27.medicare
+    when: Aug. 27
+    date: '1960-08-27'
+    place: washington
+    thread: medicare
+    also: [welfare]
+    c: 'Long, in the Senate, against the Social Security conference report: the Senate''s Social Security provisions would have cost the trust funds $1.2 billion the first year, falling to $800 million; the conference''s cost $250 million, falling to $150 million; "we got about 20 percent of what we left here with." He urges restoring his amendment for tuberculosis and mental patients.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1517. Names: Long.'
+    tags: [name:long-russell-b]
+  - id: cal.1960-08-27.foreign-aid-3
+    when: Aug. 27
+    date: '1960-08-27'
+    place: washington
+    thread: foreign-aid
+    c: 'Dillon, before the Senate Appropriations Committee: the cuts in the Mutual Security appropriation jeopardize the nation''s security.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1515. Names: Dillon.'
+    tags: [name:dillon-c-douglas]
+  - id: cal.1960-08-27.elections-1960-kennedy-3
+    when: Aug. 27–31
+    date: '1960-08-27'
+    thread: elections-1960-kennedy
+    c: 'Kennedy''s week, by the candidates'' calendar: Hyannis Port, Aug. 27-29; on Aug. 29 a brief stop in Boston; Washington, Aug. 29-31. Johnson is in Washington for the Senate, Aug. 25-31.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1534. Names: Kennedy, Johnson.'
+    tags: [name:kennedy-john-f, name:johnson-lyndon-b, ok:fields-place]
+  - id: cal.1960-08-27.elections-1960-2
+    when: Aug. 27
+    date: '1960-08-27'
+    thread: elections-1960
+    c: 'Americans for Democratic Action endorses Kennedy as "well qualified by record, by ability and by personal commitment," praises the platform, warns against Nixon and urges election of "the Democratic ticket," not naming Johnson. National chairman Samuel Beer: some board members urged withholding it, out of dissatisfaction with Johnson and a sense that Kennedy''s record falls short.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1534. Names: Beer, Kennedy, Johnson, Nixon.'
+    tags: [name:samuel-h-beer, name:kennedy-john-f, name:johnson-lyndon-b, name:nixon-richard-m]
+  - id: cal.1960-08-27.elections-1960-3
+    when: Aug. 27
+    date: '1960-08-27'
+    thread: elections-1960
+    c: 'Louisiana''s House runoffs: in the 7th District, T. Ashton Thompson is renominated over Arsene Stewart, 40,795 to 34,718 (complete unofficial returns); in the 8th, Earl Long, the former governor, defeats McSween, 38,800 to 34,302 (final unofficial returns), after a bitter campaign.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1537. Names: Thompson, Stewart, Long, McSween.'
+    tags: [name:thompson-theo-a, name:arsene-l-stewart, name:earl-k-long, name:mcsween-harold-b, state:la]
   - id: cal.1960-08-28.cuba
     when: Aug. 28–29
     date: '1960-08-28'
@@ -16421,15 +17097,29 @@ entries:
     c: The Foreign Minister receives a telegram from Sisouk saying he has cabled the Secretary-General's message to Luang Prabang. The Director of Political Affairs, supposing with many others that the King is a voluntary prisoner, thinks he was told of the message, which may have something to do with the decision to call the National Assembly for a date close to the meeting of Souvanna Phouma and Phoumi.
     n: 'Zellweger to the Secretary-General, Vientiane, Aug. 29, 1960, incoming code cable no. 344 (dated 1345), [file p. 74](https://weburn.kb.se/handskrifter/559/004351559,7000004.pdf#page=74) (Hammarskjöld papers, Royal Library, Stockholm). Names: Sisouk, Savang Vatthana, Souvanna Phouma, Phoumi. Check: the Director of Political Affairs'' name, and the day of his remark.'
     tags: [name:savang-vathana, name:souvanna-phouma, ok:fields-time, a:place:luang-prabang]
+  - id: cal.1960-08-28.goldwater
+    when: Aug. 28
+    date: '1960-08-28'
+    thread: goldwater
+    c: Goldwater's The Conscience of a Conservative stands fourth on the New York Times's best-selling nonfiction list.
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1525. Names: Goldwater.'
+    tags: [name:goldwater-barry-m, ok:fields-place]
+  - id: cal.1960-08-28.elections-1960
+    when: Aug. 28
+    date: '1960-08-28'
+    thread: elections-1960
+    c: 'Long: much brought out in the campaign was very unpleasant, about his being crazy, which he thinks hurt McSween; he will do everything he can to help Kennedy and Johnson.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1537. Names: Long, McSween, Kennedy, Johnson.'
+    tags: [name:earl-k-long, name:mcsween-harold-b, name:kennedy-john-f, name:johnson-lyndon-b, state:la]
   - id: cal.1960-08-29.elections-1960
     when: Aug. 29
     date: '1960-08-29'
     place: washington
     thread: elections-1960-nixon
-    c: 'Nixon into Walter Reed, the knee he struck on a car door at Greensboro, Aug. 17, infected.{1} In the hospital to Sept. 9.{2} He had bumped the knee getting into the car and used hot compresses while writing speeches; pain sends him to Walter Reed for a fluid tap, and on Monday Dr. Walter Tkach, the assistant White House physician, calls him in: "you had better get out to the hospital or you will be campaigning on one leg." The knee is infected with hemolytic staphylococcus; Tkach orders two weeks in bed and massive doses of penicillin and other antibiotics. Thousands of cards urge him to get well, and Pat brings the girls each evening, but he feels trapped.{3}'
-    n: '[Press Conference of Vice President Nixon, WFMY-TV, Greensboro, NC](https://www.presidency.ucsb.edu/documents/press-conference-vice-president-nixon-wfmy-tv-greensboro-nc) (Aug. 17). [[w.kallina-kennedy-v-nixon]], 115–16 (the knee; Aug. 29 to Sept. 9); [[w.nixon-rn]], 218 (the knee, struck getting into a car at Greensboro, infected twelve days later; out Sept. 9); [[w.white-making-of-the-president]], 272–73 (hemolytic staphylococcus; Walter Reed, Aug. 29–Sept. 9); [[w.ambrose-nixon-1987]], 563–64; [[w.buchanan-greatest-comeback]], 9. [[w.nixon-six-crises]], 325–26, 328 (the knee struck getting into a car at Greensboro, Aug. 17; Walter Reed, Monday, Aug. 29; home Friday, Sept. 9). Check: Ambrose puts the bump a week before Aug. 29. See [[cal.1960-08-24.elections-1960]]. Names: Nixon, Tkach, Pat Nixon.'
+    c: 'Nixon into Walter Reed, the knee he struck on a car door at Greensboro, Aug. 17, infected.{1} In the hospital to Sept. 9.{2} He had bumped the knee getting into the car and used hot compresses while writing speeches; pain sends him to Walter Reed for a fluid tap, and on Monday Dr. Walter Tkach, the assistant White House physician, calls him in: "you had better get out to the hospital or you will be campaigning on one leg." The knee is infected with hemolytic staphylococcus; Tkach orders two weeks in bed and massive doses of penicillin and other antibiotics. Thousands of cards urge him to get well, and Pat brings the girls each evening, but he feels trapped.{3} Doctors call the injury not serious, hospitalization a precaution against permanent damage. Klein releases full medical details, on the pattern Hagerty set for Eisenhower''s illnesses. Nixon cancels campaign appearances for his stay and plans to work on campaign plans and speeches.{4}'
+    n: '[Press Conference of Vice President Nixon, WFMY-TV, Greensboro, NC](https://www.presidency.ucsb.edu/documents/press-conference-vice-president-nixon-wfmy-tv-greensboro-nc) (Aug. 17). [[w.kallina-kennedy-v-nixon]], 115–16 (the knee; Aug. 29 to Sept. 9); [[w.nixon-rn]], 218 (the knee, struck getting into a car at Greensboro, infected twelve days later; out Sept. 9); [[w.white-making-of-the-president]], 272–73 (hemolytic staphylococcus; Walter Reed, Aug. 29–Sept. 9); [[w.ambrose-nixon-1987]], 563–64; [[w.buchanan-greatest-comeback]], 9; [[w.cq-weekly-report]], Sept. 2, 1960, 1534. [[w.nixon-six-crises]], 325–26, 328 (the knee struck getting into a car at Greensboro, Aug. 17; Walter Reed, Monday, Aug. 29; home Friday, Sept. 9). Check: Ambrose puts the bump a week before Aug. 29. See [[cal.1960-08-24.elections-1960]]. Names: Nixon, Tkach, Pat Nixon, Klein, Hagerty.'
     src:
-      c: 67e55226
+      c: 46dca572
       rows:
         - 'https://www.presidency.ucsb.edu/documents/press-conference-vice-president-nixon-wfmy-tv-greensboro-nc: 1, 2'
         - 'w.kallina-kennedy-v-nixon 115–16: 1, 2'
@@ -16439,7 +17129,8 @@ entries:
         - 'w.white-making-of-the-president 272–73: 1, 2'
         - 'w.ambrose-nixon-1987 563–64: 3'
         - 'w.buchanan-greatest-comeback 9: 1, 2, 3'
-    tags: [name:nixon-richard-m, a:place:greensboro, name:tkach-walter-r, name:nixon-pat]
+        - 'w.cq-weekly-report Sept. 2, 1960, 1534: 4'
+    tags: [name:nixon-richard-m, a:place:greensboro, name:tkach-walter-r, name:nixon-pat, name:klein-herbert-g, name:hagerty-james-c]
   - id: cal.1960-08-29.middle-east
     when: Aug. 29
     date: '1960-08-29'
@@ -16459,9 +17150,15 @@ entries:
     place: washington
     thread: medicare
     also: [welfare]
-    c: Senate adopts the Kerr–Mills conference report, [74–11](https://voteview.com/rollcall/RS0860412).
-    n: 'H.R. 12580, 86th Cong. See [[cal.1960-08-23.medicare]]. Names: Kerr, Mills.'
-    tags: [name:kerr-robert-s, name:mills-wilbur-d]
+    c: Senate adopts the Kerr–Mills conference report, [74–11](https://voteview.com/rollcall/RS0860412).{1} Long had appealed at length to send it back to conference. Kerr, answering Gore, says a State could set a standard paying the medical costs above a certain amount of a person earning $1,800 to $2,400; the private insurance clause only assures States an existing right.{2} A State or county, Kerr adds, could pay Blue Cross or Blue Shield for medical services.{3} Democrats 43–10, Republicans 31–1; the President takes no position.{4}
+    n: 'H.R. 12580, 86th Cong. [[w.cq-weekly-report]], Sept. 2, 1960, 1517. See [[cal.1960-08-23.medicare]]. Names: Kerr, Mills, Long, Gore.'
+    src:
+      c: af8c5234
+      rows:
+        - 'https://voteview.com/rollcall/RS0860412: 1'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1517: 1, 2, 3'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1540: 4'
+    tags: [name:kerr-robert-s, name:mills-wilbur-d, name:long-russell-b, name:gore-albert-sr]
     time_range:
       - 1960-08-29T18:00Z
       - 1960-08-29T21:00Z
@@ -16652,8 +17349,13 @@ entries:
     date: '1960-08-29'
     thread: antisubversion
     also: [intelligence]
-    c: McCormack, Democratic majority leader of the House, calls on Walter to conduct the inquiry into the defection of Mitchell and Martin; no other committee had shown an interest.
-    n: 'Jack Raymond, "House Units Map Defector Studies," [*New York Times*, Sept. 9, 1960](https://timesmachine.nytimes.com/timesmachine/1960/09/09/issue.html). See [[cal.1960-09-06.antisubversion]]. Names: McCormack, Walter, Mitchell, Martin.'
+    c: McCormack, Democratic majority leader of the House, calls on Walter to conduct the inquiry into the defection of Mitchell and Martin; no other committee had shown an interest.{1} His letter discloses that information leaves "no doubt" the two missing "junior mathematicians" fled to the Soviet Union in July with valuable cryptographic information.{2}
+    n: 'Jack Raymond, "House Units Map Defector Studies," [*New York Times*, Sept. 9, 1960](https://timesmachine.nytimes.com/timesmachine/1960/09/09/issue.html). [[w.cq-weekly-report]], Sept. 2, 1960, 1539. See [[cal.1960-09-06.antisubversion]]. Names: McCormack, Walter, Mitchell, Martin.'
+    src:
+      c: 039455ff
+      rows:
+        - 'https://timesmachine.nytimes.com/timesmachine/1960/09/09/issue.html: 1'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1539: 2'
     tags: [name:mccormack-john-w, name:walter-francis-e, ok:fields-place]
   - id: cal.1960-08-29.middle-east-2
     when: Aug. 29
@@ -17043,8 +17745,17 @@ entries:
     date: '1960-08-29'
     place: washington
     thread: foreign-aid
-    c: The Senate passes H.R. 13161 with amendments.
-    n: '[FRUS 1958–60, IV, doc. 265](https://history.state.gov/historicaldocuments/frus1958-60v04/d265) (editorial note). See [[cal.1960-08-27.foreign-aid-2]].'
+    follows:
+      - cal.1960-08-29.foreign-aid-3
+    c: The Senate passes H.R. 13161 with amendments.{1} The vote is 67–21; the committee's $190 million for mutual security passes en bloc, 56–31, 31 Democrats and 25 Republicans for, 13 Southern and 10 other Democrats and 8 Republicans against.{2} The bill raises the Inspector General's limit to $1,762,000, asks only reports of unestimated technical cooperation projects and leases 750 acres from the Isleta tribe for a seismological laboratory.{3} The bill appropriates $305,042,731. On the committee amendments (a yea supporting the President) Democrats divide 31–23, Republicans 25–8; on passage, 38–17 and 29–4.{4}
+    n: '[FRUS 1958–60, IV, doc. 265](https://history.state.gov/historicaldocuments/frus1958-60v04/d265) (editorial note). [[w.cq-weekly-report]], Sept. 2, 1960, 1515–1516. [[w.cq-weekly-report]], Sept. 2, 1960, 1516. [[w.cq-weekly-report]], Sept. 2, 1960, 1540. The order: after [[cal.1960-08-29.foreign-aid-3]], [[w.cq-weekly-report]], Sept. 2, 1960, 1516 (debate before passage). See [[cal.1960-08-27.foreign-aid-2]].'
+    src:
+      c: deb599ef
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v04/d265: 1'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1515–1516: 2'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1516: 3'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1540: 1, 4'
   - id: cal.1960-08-29.oil
     when: Aug. 29
     date: '1960-08-29'
@@ -17173,6 +17884,76 @@ entries:
     also: [united-nations]
     c: Beirut, the conference of the Arab national commissions for UNESCO, admits a delegation of the FLN; the official UNESCO delegates then stay away.
     n: '[[w.ddf-1962]], I, no. 2, 5.'
+  - id: cal.1960-08-29.farm
+    when: Aug. 29
+    date: '1960-08-29'
+    place: washington
+    thread: farm
+    c: The House Agriculture Committee reports S. 2917, raising dairy price supports.
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1510.'
+  - id: cal.1960-08-29.latin-america-dominican-republic
+    when: Aug. 29
+    date: '1960-08-29'
+    place: washington
+    thread: latin-america-dominican-republic
+    also: [farm, cuba]
+    c: 'The House Agriculture Committee reports H.R. 13062 after three days of hearings, a compromise between Eisenhower''s requests and members who would leave the Dominican allotment unchanged. The report: it contains in substance the provisions of the June 30 House sugar bill, and Congress''s intent on cuts to the Cuban quota was "quite clear", against the Administration''s executive action barring the 322,000 Dominican tons.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1508–1509. Names: Eisenhower.'
+    tags: [name:eisenhower-dwight-d]
+  - id: cal.1960-08-29.foreign-aid-2
+    when: Aug. 29
+    date: '1960-08-29'
+    place: washington
+    thread: foreign-aid
+    c: Dillon, at a meeting with House leaders, asks extra Mutual Security funds to offset the cuts.
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1514. See [[cal.1960-08-27.foreign-aid-2]]. Names: Dillon.'
+    tags: [name:dillon-c-douglas]
+  - id: cal.1960-08-29.congress
+    when: Aug. 29
+    date: '1960-08-29'
+    place: washington
+    thread: congress
+    c: 'Congress clears S. 2633: both houses adopt the conference report by voice vote. The Foreign Service''s language requirements tightened, incentive pay for difficult languages and special abilities, $10 million more for buildings abroad, where the Senate had voted $100 million.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1516; [[w.cq-weekly-report]], Sept. 2, 1960, 1507.'
+  - id: cal.1960-08-29.court
+    when: Aug. 29
+    date: '1960-08-29'
+    place: washington
+    thread: court
+    also: [confirmations]
+    c: 'The Senate adopts S. Res. 334, 48–37, amended: no recess appointments to the Supreme Court except to prevent or end a breakdown in its business, and no recess appointee to sit before the Senate consents. Keating''s motion to recommit fails, 33–52; both votes split mostly by party. Hart and other proponents: the justices'' oath bars them from discussing pending cases, leaving the Senate "dreadfully handicapped" in confirming one already sitting. Keating and opponents: the resolution restricts a constitutional power, the case load needs a full bench, and it reflects on Eisenhower, Warren, Brennan and Stewart. Its preamble: nominations should be weighed free of pressure and only on the nominee''s qualifications for the office; a recess appointment "inevitably" raises public doubt of the nominee''s independence; some were made in good faith without appreciating the difficulties.{1} By party: Keating''s motion, Democrats 0–52, Republicans 33–0; adoption, Democrats 48–4, Republicans 0–33.{2}'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1520; [[w.cq-weekly-report]], Sept. 2, 1960, 1507. [[w.cq-weekly-report]], Sept. 2, 1960, 1540. Names: Keating, Hart, Eisenhower, Warren, Brennan, Stewart.'
+    src:
+      c: 1123fd59
+      rows:
+        - 'w.cq-weekly-report Sept. 2, 1960, 1520: 1'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1507: 1'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1540: 2'
+    tags: [name:keating-kenneth-b, name:hart-philip-a, name:eisenhower-dwight-d, name:warren-earl, name:brennan-william-j-jr, name:stewart-potter]
+  - id: cal.1960-08-29.foreign-aid-3
+    when: Aug. 29
+    date: '1960-08-29'
+    place: washington
+    thread: foreign-aid
+    c: 'Senate debate on H.R. 13161. Gruening: replacing justification of technical cooperation projects by reports is "almost total nullification" of Congress''s power to refuse them. Javits congratulates the friends of mutual security who voted against the conference report: "when we protest and have a case something does happen." Russell asks off the conference: having served on the mutual security one, he could not now represent the Senate''s "new viewpoint". Johnson: Dillon asked back the whole $150 million cut from the Development Loan Fund, but its appropriation could wait until January 1961.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1516. Names: Gruening, Javits, Russell, Johnson, Dillon.'
+    tags: [name:gruening-ernest, name:javits-jacob-k, name:russell-richard-b, name:johnson-lyndon-b, name:dillon-c-douglas]
+  - id: cal.1960-08-29.georgia
+    when: By Aug. 29
+    date: '1960-08-29'
+    thread: georgia
+    also: [elections-1960]
+    c: 'Senators Talmadge and Russell have not endorsed the Democratic ticket. Talmadge: the "highest regard" for the nominees, but opposed to parts of the platform.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1524. Names: Talmadge, Russell.'
+    tags: [name:talmadge-herman-e, name:russell-richard-b, state:ga]
+  - id: cal.1960-08-29.congress-2
+    when: Aug. 29
+    date: '1960-08-29'
+    place: washington
+    thread: congress
+    c: 'Senate, on S. 3713 (H.R. 13053), a 7½ percent raise for District of Columbia police and firemen and the Park and White House police, with full-pay retirement for J. Edgar Hoover: Morse''s motion to table Williams''s amendment raising the District sales tax from 2 to 3 percent carries, 50-21 (Democrats 40-3, Republicans 10-18). The President takes no position.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1541. Names: Morse, Williams, Hoover.'
+    tags: [name:morse-wayne, name:williams-john-j, name:hoover-j-edgar]
   - id: cal.1960-08-30.elections-1960
     when: Aug. 30
     date: '1960-08-30'
@@ -17223,8 +18004,18 @@ entries:
     also: [elections-1960-kennedy]
     follows:
       - cal.1960-08-30.elections-1960-kennedy-2
-    c: Kennedy announces the failure of the House and Senate conferees on the minimum wage. He had backed Prouty's compromise; the other Republicans refused the $1.25 Senate bill and the milder Prouty amendment Eisenhower endorsed.
-    n: '[[w.communications-freedom-of-communications-part]], 57. See [[cal.1960-08-18.jobs-and-wages]]. Names: Kennedy, Prouty, Eisenhower.'
+    c: 'Kennedy announces the failure of the House and Senate conferees on the minimum wage.{3} He had backed Prouty''s compromise; the other Republicans refused the $1.25 Senate bill and the milder Prouty amendment Eisenhower endorsed.{4} The House conferees yield on no point. Kennedy: between the House bill and none, he prefers none; a 1960 law would foreclose action for four or five years, and the House bill is not good enough for that.{2} Kennedy on the House conferees: they want their version "or nothing"; the House bill "would not be progress," and "we''d rather come back and try to do it in January." Prouty says his last plan would have covered about 2,840,000 employees.{5}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: '[[w.communications-freedom-of-communications-part]], 57; [[w.cq-weekly-report]], Sept. 2, 1960, 1505. [[w.cq-weekly-report]], Sept. 2, 1960, 1506. [[w.cq-weekly-report]], Sept. 2, 1960, 1545. See [[cal.1960-08-18.jobs-and-wages]]. Names: Kennedy, Prouty, Eisenhower.'
+    src:
+      c: a37ece74
+      rows:
+        - 'w.communications-freedom-of-communications-part 57: 3, 4'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1505: 2'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1506: 3'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1545: 5'
     tags: [name:kennedy-john-f, name:prouty-winston-l, name:eisenhower-dwight-d, city:washington]
   - id: cal.1960-08-30.elections-1960-kennedy
     when: Aug. 30
@@ -17737,8 +18528,15 @@ entries:
     date: '1960-08-30'
     place: washington
     thread: foreign-aid
-    c: House and Senate conferees report a compromise on H.R. 13161. The conferees disagree on the Senate's added $190 million for the Mutual Security Program.
-    n: '[FRUS 1958–60, IV, doc. 265](https://history.state.gov/historicaldocuments/frus1958-60v04/d265) (editorial note: H. Rept. 2211, 86th Cong., 2d Sess.). See [[cal.1960-08-29.foreign-aid]].'
+    follows:
+      - cal.1960-08-30.foreign-aid-2
+    c: House and Senate conferees report a compromise on H.R. 13161. The conferees disagree on the Senate's added $190 million for the Mutual Security Program.{1} The conferees take the House's $2,225,000 for Hawaii's land-grant aid and the Senate's $3,070,000 for Public Health grants to schools, and drop $7,289,000 for fallout shelters, $1 million for surplus currency programs and $986,000 for trade exhibits, cutting the Indian Industries Fair money to $650,000.{2}
+    n: '[FRUS 1958–60, IV, doc. 265](https://history.state.gov/historicaldocuments/frus1958-60v04/d265) (editorial note: H. Rept. 2211, 86th Cong., 2d Sess.). [[w.cq-weekly-report]], Sept. 2, 1960, 1514. The order: after [[cal.1960-08-30.foreign-aid-2]], [[w.cq-weekly-report]], Sept. 2, 1960, 1515 (Thomas looks ahead to the conferees). See [[cal.1960-08-29.foreign-aid]].'
+    src:
+      c: 54537b2e
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v04/d265: 1'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1514: 2'
   - id: cal.1960-08-30.congo-lumumba-2
     when: By Aug. 30
     date: '1960-08-30'
@@ -17879,6 +18677,102 @@ entries:
     c: 'Eisenhower, back from visiting Nixon at Walter Reed, to Ann Whitman: "there was some lack of warmth"; again, that the Vice President has very few personal friends, and that he cannot understand how a man lives without friends. Whitman, in the diary: the President "is a man of integrity and sincere in his every action," trusted and loved, the Vice President "sometimes seems like a man who is acting like a nice man rather than being one."'
     n: '[[w.ambrose-nixon-1987]], 564. To check: Whitman Diary, Aug. 30, 1960, Eisenhower Library (cited by [[w.ambrose-nixon-1987]], 564 n.26). Names: Eisenhower, Nixon, Whitman. Check: the place.'
     tags: [name:eisenhower-dwight-d, name:nixon-richard-m, name:whitman-ann-c]
+  - id: cal.1960-08-30.congress
+    when: Aug. 30
+    date: '1960-08-30'
+    place: washington
+    thread: congress
+    also: [atomic-power]
+    c: 'The House and the Senate agree by voice vote to the conference report on H.R. 12326, filed Aug. 26: $3,969,982,485 for public works and atomic energy, $34,158,695 under Eisenhower''s request; about $2.6 billion to the AEC, $11.3 million under its request; 55 new water projects, 23 of them added by Congress; $35 million taken from the Senate''s rivers, harbors and flood figure and $12 million from its AEC figure. The total is $55,183,500 over the House''s figure and $60,028,120 under the Senate''s; Eisenhower had asked for 32 of the projects; rivers, harbors and flood control get $929,130,600 and the AEC $2,663,960,000.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1513; [[w.cq-weekly-report]], Sept. 2, 1960, 1507. Names: Eisenhower.'
+    tags: [name:eisenhower-dwight-d]
+  - id: cal.1960-08-30.congress-2
+    when: Aug. 30
+    date: '1960-08-30'
+    place: washington
+    thread: congress
+    c: Mumma of Pennsylvania is appointed to the House Ways and Means Committee, in place of Lafore, who resigns from it the same day.
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1520. Names: Mumma, Lafore.'
+    tags: [name:mumma-walter-m, name:john-a-lafore-jr]
+  - id: cal.1960-08-30.latin-america-dominican-republic-2
+    when: Aug. 30
+    date: '1960-08-30'
+    place: washington
+    thread: latin-america-dominican-republic
+    also: [farm, cuba]
+    c: 'The House passes H.R. 13062 by voice vote without debate: the Sugar Act through 1961; the President may cut the Dominican quota by the sugar reallotted from Cuba only if a majority of the OAS members have imposed economic sanctions by Oct. 15. Two-thirds of the member states would have to vote the sanctions; for 1961, three-quarters of added domestic quotas go to new producers.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1508.'
+  - id: cal.1960-08-30.foreign-aid-2
+    when: Aug. 30
+    date: '1960-08-30'
+    place: washington
+    thread: foreign-aid
+    c: 'House debate on the mutual security money the Senate added to H.R. 13161. Gary: to yield an inch would be "disastrous" to the committee system. Albert Thomas: the House conferees will ask why the other body "marched up the hill one day and marched down the hill the next".'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1515. Names: Gary, Thomas.'
+    tags: [name:gary-julian-v, name:thomas-albert]
+  - id: cal.1960-08-30.press-and-broadcasting
+    when: Aug. 30
+    date: '1960-08-30'
+    place: washington
+    thread: press-and-broadcasting
+    follows:
+      - cal.1960-08-25.press-and-broadcasting
+    c: The House agrees by voice vote to the Senate's changes in S. 1898, the payola bill, and sends it to the President.
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1511.'
+  - id: cal.1960-08-30.elections-1960-2
+    when: By Aug. 30
+    date: '1960-08-30'
+    thread: elections-1960
+    c: Davis has not endorsed the Democratic national ticket.
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1524. Names: Davis.'
+    tags: [name:davis-jimmie-h, state:la]
+  - id: cal.1960-08-30.elections-1960-nixon-4
+    when: Aug. 30
+    date: '1960-08-30'
+    thread: elections-1960-nixon
+    c: Goldwater says the Republicans will carry all of the South, with the possible exception of Mississippi and Alabama.
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1525. Names: Goldwater.'
+    tags: [name:goldwater-barry-m, state:ms, state:al]
+  - id: cal.1960-08-30.elections-1960-nixon-2
+    when: By Aug. 30
+    date: '1960-08-30'
+    thread: elections-1960-nixon
+    c: 'Independent State organizations, affiliated with the Volunteers for Nixon-Lodge, are growing to draw independents and Democrats to Nixon; five Southern States have them: Alabama, Georgia, Louisiana, North Carolina and Texas.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1525. Names: Nixon.'
+    tags: [name:nixon-richard-m, state:al, state:ga, state:la, state:nc, state:tx]
+  - id: cal.1960-08-30.elections-1960-nixon-3
+    when: Aug. 30
+    date: '1960-08-30'
+    place: washington
+    thread: elections-1960-nixon
+    c: Washington. Lodge makes a brief trip from New York to see Nixon.
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1534. Names: Lodge, Nixon.'
+    tags: [name:lodge-henry-cabot, name:nixon-richard-m]
+  - id: cal.1960-08-30.desegregation-schools
+    when: Aug. 30
+    date: '1960-08-30'
+    place: new-orleans
+    thread: desegregation-schools
+    c: New Orleans. Judge J. Skelly Wright, meeting with the school board and NAACP attorneys, puts desegregation off to Nov. 14. The board, having just regained its schools from Davis, said Sept. 7 was impossible; the NAACP opposed delay.
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1539. Names: Wright, Davis.'
+    tags: [name:wright-j-skelly, name:davis-jimmie-h, state:la]
+  - id: cal.1960-08-30.sit-ins
+    when: By Aug. 30
+    date: '1960-08-30'
+    place: jacksonville
+    thread: sit-ins
+    c: Jacksonville, Fla. Recent racial flare-ups have claimed the life of Charlie E. Davis, a Negro of 27, shot and injured in an auto accident; more than 150 are arrested in disorders between Aug. 26 and 30.
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1539. Names: Davis.'
+    tags: [name:charlie-e-davis, state:fl]
+  - id: cal.1960-08-30.antisubversion
+    when: Aug. 30
+    date: '1960-08-30'
+    place: washington
+    thread: antisubversion
+    also: [intelligence]
+    c: Walter, chairman of the House Un-American Activities Committee, after McCormack's letter on the two National Security Agency defectors, orders a month's investigation of the laws on application for federal employment.
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1539. Names: Walter, McCormack.'
+    tags: [name:mccormack-john-w, name:walter-francis-e]
   - id: cal.1960-08-31.elections-1960
     when: Aug. 31
     date: '1960-08-31'
@@ -17990,12 +18884,13 @@ entries:
     at: before 1960-08-01
     place: hyannis-port
     thread: elections-1960-kennedy
-    c: Early August, from Hyannis Port. Frank Thompson, Representative from Trenton, to run a registration drive for 10,000,000 new names; Cox of the Harvard Law School to set up a speech-writing staff in Washington; Byron White national director of the Kennedy-Johnson Volunteers; O'Brien's out-of-State coordinators, forty-three by the end, between the volunteers and the organizations; O'Donnell's scheduling office in Washington.
-    n: '[[w.white-making-of-the-president]], 247–49. See [[cal.1960-07.elections-1960-4]]. Names: Thompson, Cox, Byron White, O''Brien, O''Donnell. Check: the days.'
+    c: Early August, from Hyannis Port. Frank Thompson, Representative from Trenton, to run a registration drive for 10,000,000 new names; Cox of the Harvard Law School to set up a speech-writing staff in Washington; Byron White national director of the Kennedy-Johnson Volunteers; O'Brien's out-of-State coordinators, forty-three by the end, between the volunteers and the organizations; O'Donnell's scheduling office in Washington.{1} Thompson's National Voters Registration Committee has a Washington staff of 12 and State registration chairmen in 40 States.{2}
+    n: '[[w.white-making-of-the-president]], 247–49; [[w.cq-weekly-report]], Sept. 2, 1960, 1530. See [[cal.1960-07.elections-1960-4]]. Names: Thompson, Cox, Byron White, O''Brien, O''Donnell. Check: the days.'
     src:
-      c: 10fd6056
+      c: 0c7db387
       rows:
-        - 'w.white-making-of-the-president 247–49: all'
+        - 'w.white-making-of-the-president 247–49: 1'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1530: 2'
     tags: [name:thompson-frank-jr, name:cox-archibald, name:white-byron-r, name:obrien-lawrence-f, name:odonnell-kenneth-p, a:place:hyannis-port, a:place:trenton, a:place:washington]
   - id: cal.1960-08.elections-1960-12
     when: Aug.
@@ -19269,8 +20164,18 @@ entries:
     date: '1960-08-31'
     place: washington
     thread: foreign-aid
-    c: The House and the Senate agree to the conference report on H.R. 13161 by voice votes. The House accepts only the Senate's amendment adding $65 million for defense support, and the Senate concurs.
-    n: '[FRUS 1958–60, IV, doc. 265](https://history.state.gov/historicaldocuments/frus1958-60v04/d265) (editorial note). See [[cal.1960-08-30.foreign-aid]].'
+    follows:
+      - cal.1960-08-31.foreign-aid-2
+    c: 'The House and the Senate agree to the conference report on H.R. 13161 by voice votes. The House accepts only the Senate''s amendment adding $65 million for defense support, and the Senate concurs.{1} The House takes the $65 million 203–193, refuses $26 million in special assistance 176–216, and refuses the rest by voice. Eight switch to the $65 million at the leaders'' request: Lane, Bass, Walter, Kilgore, Holland, Minshall, Bosch and O''Konski; Morrison switches to nay. The bill gives $162,186,981, $80,254,250 over estimates.{2} With the $65 million, mutual security appropriations total $3,781,350,000. The bill stands $71,101,500 over the House''s first figure and $142,855,750 under the Senate''s. The House also strikes the Senate''s repeal of the bar on technical cooperation projects not justified to Congress and its $762,000 more for the program''s Inspector General; it accepts raising the Reclamation Commissioner''s salary from $17,500 to $19,000.{3} On Ford''s motion for the $65 million, a yea supporting the President, Democrats divide 111–143, Republicans 92–50; on Taber''s for the $26 million, Democrats 98–152, Republicans 77–64.{4}'
+    n: '[FRUS 1958–60, IV, doc. 265](https://history.state.gov/historicaldocuments/frus1958-60v04/d265) (editorial note). [[w.cq-weekly-report]], Sept. 2, 1960, 1514. [[w.cq-weekly-report]], Sept. 2, 1960, 1512, 1514. [[w.cq-weekly-report]], Sept. 2, 1960, 1542. The order: after [[cal.1960-08-31.foreign-aid-2]], [[w.cq-weekly-report]], Sept. 2, 1960, 1515 (debate before the vote). Check: CQ''s vote table (Sept. 2, 1960, 1542) gives 175–216 on the $26 million. See [[cal.1960-08-30.foreign-aid]]. Names: Lane, Bass, Walter, Kilgore, Holland, Minshall, Bosch, O''Konski, Morrison, Ford, Taber.'
+    src:
+      c: 78f13fab
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v04/d265: 1'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1514: 2'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1512, 1514: 3'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1542: 4'
+    tags: [name:lane-thomas-j, name:bass-ross, name:walter-francis-e, name:kilgore-joe-m, name:holland-elmer-j, name:minshall-william-e-jr, name:albert-h-bosch, name:okonski-alvin-e, name:morrison-james-h, name:ford-gerald-r, name:taber-john]
   - id: cal.1960-08-31.congo-lumumba
     when: Aug. 31
     date: '1960-08-31'
@@ -20001,3 +20906,123 @@ entries:
     also: [west-germany]
     c: 'The Bundeswehr''s command staff''s memorandum, "Conditions of an effective defense": without tactical atomic arms for the shield forces the Federal Republic cannot be defended; going without forces use of strategic weapons or surrender.'
     n: '[[w.aapd-1961]], no. 108, 512 n.25. *Bulletin* 1960, 1527. Check: the day and the place.'
+  - id: cal.1960-08-31.farm
+    when: Aug. 31
+    date: '1960-08-31'
+    place: washington
+    thread: farm
+    c: 'The House passes S. 2917, 171–32 on a standing vote, and clears it: milk for manufacturing from $3.06 to $3.22 a hundredweight, butterfat from 56.6 to 59.6 cents a pound, about 80 percent of parity, against the Administration. Cooley: a floor under the price farmers now get. Dixon enters Secretary Benson''s statement against it: higher consumer prices and surpluses; "Congress should quit tinkering with the dairy industry". Byrnes: it is aimed at the dairy farmer''s vote. Cooley does not "pretend to increase the farmer''s check"; other supporters say it keeps many farmers in business and secures the supply of dairy goods.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1510; [[w.cq-weekly-report]], Sept. 2, 1960, 1507. Names: Cooley, Dixon, Benson, Byrnes. Check: CQ prints the marketing year''s end as March 31, 1960.'
+    tags: [name:cooley-harold-d, name:henry-aldous-dixon, name:benson-ezra-taft, name:byrnes-john-w]
+  - id: cal.1960-08-31.space
+    when: Aug. 31
+    date: '1960-08-31'
+    place: washington
+    thread: space
+    c: 'Johnson, chairman of the Senate space committee, reads into the Record a memorandum: no urgent need for the changes in the Space Act, and a new President in January may want others.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1507. Names: Johnson.'
+    tags: [name:johnson-lyndon-b]
+  - id: cal.1960-08-31.conservation
+    when: Aug. 31
+    date: '1960-08-31'
+    place: washington
+    thread: conservation
+    c: Congress clears H.R. 10548, a long-range helium program.
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1507.'
+  - id: cal.1960-08-31.cities-and-housing
+    when: Aug. 31
+    date: '1960-08-31'
+    place: washington
+    thread: cities-and-housing
+    c: 'Congress clears H.J. Res. 784, stop-gap housing, by voice votes, as a Senate amendment to a resolution on the Constitution''s 175th anniversary: the FHA home improvement loans extended to Oct. 1, 1961, $500 million more for college housing and $50 million for public facility loans. Sparkman: dropping the omnibus bill is the "lesser of two evils" beside letting programs "essential to the national welfare" lapse.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1509; [[w.cq-weekly-report]], Sept. 2, 1960, 1506. Names: Sparkman.'
+    tags: [name:sparkman-john]
+  - id: cal.1960-08-31.jobs-and-wages-farm-workers
+    when: Aug. 31
+    date: '1960-08-31'
+    place: washington
+    thread: jobs-and-wages-farm-workers
+    also: [latin-america]
+    c: 'The Senate passes its own version of H.R. 12759, rejecting the House''s two years, and the House agrees: the Mexican farm labor program extended six months, to Dec. 31, 1961. Cleared.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1509; [[w.cq-weekly-report]], Sept. 2, 1960, 1507. Check: p. 1507 gives the bill as H.R. 12579.'
+  - id: cal.1960-08-31.latin-america-dominican-republic
+    when: Aug. 31
+    date: '1960-08-31'
+    place: washington
+    thread: latin-america-dominican-republic
+    also: [farm, cuba]
+    c: 'The Senate Finance Committee reports H.R. 13062 amended: purchases held until March 31, 1961, where sanctions are not in force by Oct. 15; the President may buy the Cuban shortfall from domestic as well as foreign producers.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1509.'
+  - id: cal.1960-08-31.antisubversion-2
+    when: Aug. 31
+    date: '1960-08-31'
+    place: washington
+    thread: antisubversion
+    c: 'The Senate passes S. 1689, a Freedom Commission and Freedom Academy, by voice vote, virtually unopposed. Fulbright doubts the House will pass it: the Foreign Relations Committee should have had it and State been heard. Mundt: "one of the most important bills ever to be introduced in Congress." The House does not act. It would set up an independent agency of six full-time members and a chairman, confirmed by the Senate, with students eligible for Government stipends.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1510. Names: Fulbright, Mundt.'
+    tags: [name:fulbright-j-william, name:mundt-karl-e]
+  - id: cal.1960-08-31.foreign-aid-2
+    when: Aug. 31
+    date: '1960-08-31'
+    place: washington
+    thread: foreign-aid
+    c: 'On the conference report on H.R. 13161. Ford: the $65 million for defense support is "vitally essential" to countries on the Soviet and Chinese borders. Jensen: reconsidering the aid money is "not proper legislative procedure", a "black blot" on the House. McCormack speaks for it, with Rayburn''s word, and says the Democratic nominees were instrumental in the Senate. Fulbright: the House conferees are "very difficult"; if this goes on, it will put an end to foreign relations. Johnson: if the House will not accept it, the Senate should reconcile the differences quickly and courteously.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1515. See [[cal.1960-08-31.foreign-aid]]. Names: Ford, Jensen, McCormack, Rayburn, Fulbright, Johnson.'
+    tags: [name:ford-gerald-r, name:jensen-benton-f, name:mccormack-john-w, name:rayburn-sam, name:fulbright-j-william, name:johnson-lyndon-b]
+  - id: cal.1960-08-31.congress
+    when: Aug. 31
+    date: '1960-08-31'
+    place: washington
+    thread: congress
+    c: Martin of Iowa is appointed to the Joint Committee on Printing and the Library.
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1520. Names: Martin. Check: CQ: "the Joint Printing and Library Committee."'
+    tags: [name:thomas-e-martin]
+  - id: cal.1960-08.congress
+    when: Aug.
+    date: 1960-08
+    thread: congress
+    c: 'Congress passes in August, among others: lead and zinc subsidies, H.R. 8860; a NATO Citizens Commission, S.J. Res. 170; the equal-time suspension for the presidential campaign, S.J. Res. 207.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1507. Check: CQ prints the equal-time measure as H J Res 207.'
+  - id: cal.1960-08.labor
+    when: Aug.
+    date: 1960-08
+    thread: labor
+    also: [elections-1960]
+    c: 'The AFL-CIO''s political committee releases its count of the candidates'' votes since 1947: Kennedy "right" 91.6 percent of 131 votes labor held crucial, Nixon 13 percent of 77; on strictly labor issues Kennedy all 22, Nixon none of eight.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1534. Names: Kennedy, Nixon.'
+    tags: [name:kennedy-john-f, name:nixon-richard-m]
+  - id: cal.1960-08-31.latin-america-12
+    when: Aug. 31
+    date: '1960-08-31'
+    place: washington
+    thread: latin-america
+    also: [foreign-aid]
+    follows:
+      - cal.1960-08-31.latin-america-13
+    c: The House passes H.R. 13021 by voice vote, after refusing recommittal (Gross's motion 39-119 on a standing vote, Adair's by voice); the House Foreign Affairs Committee reported it Aug. 25. Morgan, its manager, strikes the $100 million contingency authorization, the money already appropriated; Bentley's bar on aid to countries under sanctions of the Organization of American States is accepted. Burleson's motion to strike the $500 million and Bentley's June 30, 1962 limit fail, by voice. A committee amendment backs free democratic trade unions. As cleared, it authorizes $500 million for Latin America, available until spent but subject to further legislation, and $100 million to rebuild Chile; states support for a joint inter-American development program of self-help; has the Secretary of State keep the committees informed; and waives for a year a Mutual Security limit on the contingency fund for disposing of farm surpluses. The Senate had passed a like bill, S. 3861, Aug. 19, 54-19.
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1544; [[w.cq-weekly-report]], Sept. 2, 1960, 1506. Names: Gross, Adair, Morgan, Bentley, Burleson.'
+    tags: [name:gross-h-r, name:adair-e-ross, name:morgan-thomas-e, name:alvin-m-bentley, name:burleson-omar-t]
+  - id: cal.1960-08-31.latin-america-13
+    when: Aug. 31
+    date: '1960-08-31'
+    place: washington
+    thread: latin-america
+    also: [foreign-aid]
+    c: 'In the House, Burleson: the bill is without precedent, takes the Latin American friends for idiots and commits the country to undefined obligations. Rayburn: Latin Americans have been led to believe something will be done, and the Secretary of State telephoned his deep interest.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1544. Names: Burleson, Rayburn.'
+    tags: [name:burleson-omar-t, name:rayburn-sam]
+  - id: cal.1960-08-31.labor
+    when: Aug. 31
+    date: '1960-08-31'
+    place: washington
+    thread: labor
+    c: The House passes by voice vote, unchanged, and sends to the President S. 743, bringing mines of fewer than 15 employees under the Coal Mine Safety Act's inspection; the Senate passed it Apr. 27, and the House Education and Labor Committee reported it Aug. 29 (H. Rept. 2186), finding no reason to treat small mines otherwise. The Mines Bureau director may exempt small mines from section 209 rules that add little to safety; mines of under eight are spared shutdown orders from federal inspectors alone.
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1544.'
+  - id: cal.1960-08-31.jobs-and-wages
+    when: Aug. 31
+    date: '1960-08-31'
+    thread: jobs-and-wages
+    also: [elections-1960-kennedy]
+    c: 'Kennedy: accepting the House bill would have meant no new wage law for several years.'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1545. Names: Kennedy.'
+    tags: [name:kennedy-john-f]

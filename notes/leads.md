@@ -4031,3 +4031,15 @@ Undated in the book, for another source:
 
 - The days of the Senate's votes tabling the Commission on Equal Job Opportunity (48-38) and the desegregation aid (61-30) (cal.1960-07-29.republican-party-8): Voteview, 86th Congress, 1960.
 - Lodge's St. Patrick's dinner speech of Mar. 17 (cal.1960-03-17.elections-1960-religion) and his June remarks on the United Nations (cal.1960-06.united-nations): the *New York Times* for the days.
+
+## CQ Weekly Report, Sept. 2, 1960 (cq-1960-09-02, two Sonnet readers, merged Dec. 23, 2026)
+
+### Sources not yet read
+
+- The appropriations table's House figures for Labor-HEW carry no passage day here (p. 1510): see CQ pp. 561, 1079.
+- Where the House Rules Committee's refusal of a school-aid conference has its day (p. 1505 gives none; CQ p. 1373).
+- Weekly Report 1960, p. 569: the Southern States' laws on independent electors; p. 571: dues owed to Butler's committee.
+- S. Rept. 1139, Part II (Kohler), H. Rept. 2163 (Latin American aid), H. Rept. 2186 (coal mine safety).
+- David, Goldman and Bain, The Politics of National Party Conventions (Brookings, 1960).
+- The State Department memorandum on Halperin, made public by Keating; McCormack's letter to Walter; the Committee on Political Education's voting analysis (Aug. 1960).
+- Voteview rolls for Senate votes 198-207 and House votes 92-93, not linked.
