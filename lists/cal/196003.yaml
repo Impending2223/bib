@@ -803,6 +803,7 @@ entries:
     date: '1960-03-02'
     place: washington
     thread: trade
+    also: [poland]
     c: Dobrosielski, Counselor of the Polish Embassy, and Professor Iwaszkiewicz, at the Department's Office of Eastern European Affairs on current Polish problems, press for most-favored-nation treatment for Poland at once.
     n: '[FRUS 1958–60, X, pt. 2, doc. 96](https://history.state.gov/historicaldocuments/frus1958-60v10p2/d96) and n.1 (the memorandum of conversation of Mar. 2, "Current Polish Problems", not printed; Central Files 411.4841/3–260). Made public: FRUS 1958–60, X, pt. 2 (1993). To check: the memorandum of Mar. 2.'
     tags: [a:polity:pl]
@@ -1024,7 +1025,7 @@ entries:
     place:
       - warsaw
     thread: trade
-    also: [comecon]
+    also: [comecon, poland]
     c: Spengler and Czyzak begin meeting Polish officials at Warsaw on the text of a claims agreement.
     n: '[FRUS 1958–60, X, pt. 2, doc. 95](https://history.state.gov/historicaldocuments/frus1958-60v10p2/d95) (editorial note). Made public: FRUS 1958–60, X, pt. 2 (1993). To check: telegram 1342 from Warsaw, Mar. 2 (Central File 248.1141). See [[cal.1960-02-26.europe-and-the-alliance-3]]. Names: Spengler, Czyzak.'
     tags: [name:spengler-william-f, name:czyzak-john-j, a:place:warsaw]
@@ -1717,8 +1718,13 @@ entries:
     date: '1960-03-03'
     thread: africa-algeria-morocco
     also: [france]
-    c: De Gaulle visits Algeria to explain his position to the French Army.
-    n: '[FRUS 1958–60, VII, pt. 2, doc. 167](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d167) n.7 (FRUS''s editors). To check: an account of the visit. Names: de Gaulle. Check: the places.'
+    c: De Gaulle visits Algeria to explain his position to the French Army.{1} He goes to Hadjer-Mafrouch, Catinat, Redjar, Aumale, Batna and the post at Les Aziz near Algiers, and to command posts in the bled.{2}
+    n: '[FRUS 1958–60, VII, pt. 2, doc. 167](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d167) n.7 (FRUS''s editors). [[w.gaulle-lettres-notes-et-carnets]], 474. Check: [[w.gaulle-lettres-notes-et-carnets]] (304, 474) gives the tour as Mar. 3–7. To check: an account of the visit. Names: de Gaulle. Check: the places.'
+    src:
+      c: aaaa0881
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v07p2/d167: 1'
+        - 'w.gaulle-lettres-notes-et-carnets 474: 2'
     tags: [name:de-gaulle-charles, a:polity:dz]
   - id: cal.1960-03-03.africa-algeria-morocco-2
     when: Mar. 3
@@ -2829,7 +2835,8 @@ entries:
     when: Mar. 6
     date: '1960-03-06'
     place: peking
-    thread: china-propaganda
+    thread: china-health
+    also: [china-propaganda]
     follows:
       - cal.1960-03-06.china-propaganda
     c: The Center 中共中央 approves the Health Ministry Party group's report proposing a central leading group for the prevention of endemic disease, with its list of members, and sends it to the provincial committees and the Health, Forestry, Agriculture and State Farms ministries' Party groups. Wiping out plague and the other diseases most harmful to the people, by large, planned and organized work joined to production and to services for daily life, is called a great political task for every Party level.
@@ -3205,7 +3212,8 @@ entries:
     when: Mar. 7
     date: '1960-03-07'
     place: sofia
-    thread: comecon
+    thread: bulgaria
+    also: [comecon]
     c: Edward Page Jr., named Minister to Bulgaria, arrives at Sofia. Stefan, Counselor-designate, who came before him, meets him.
     n: '[FRUS 1958–60, X, pt. 2, doc. 38](https://history.state.gov/historicaldocuments/frus1958-60v10p2/d38) n.1 (telegram 43 from Sofia, Mar. 7, Central Files 611.69/3–760). Made public: FRUS 1958–60, X, pt. 2 (1993). To check: telegram 43 from Sofia, Mar. 7, 1960 (cited by FRUS 1958–60, X, pt. 2, doc. 38 n.1). Names: Page.'
     tags: [name:page-edward-jr, a:polity:bg, a:place:sofia]
@@ -3305,6 +3313,19 @@ entries:
     c: Laos and the U.N. issue a joint press communiqué on Hoffman's visit.
     n: '"Communiqué de presse commun," Vientiane, Mar. 7, 1960, in French ([file pp. 12–14](https://weburn.kb.se/handskrifter/555/004351555,7000028.pdf#page=12); enclosure no. 4 to Zellweger to Hammarskjöld, Vientiane, Mar. 11, 1960; Hammarskjöld papers, Royal Library, Stockholm). Names: Hoffman.'
     tags: [name:hoffman-paul-g, a:polity:la]
+  - id: cal.1960-03-07.africa-algeria-morocco
+    when: Mar. 7
+    date: '1960-03-07'
+    thread: africa-algeria-morocco
+    also: [france, defense]
+    c: 'Communiqué on de Gaulle''s inspection of Mar. 3–5: some fifteen posts in Constantine, Algiers and Oran; operations on plan despite the Algiers troubles. He told officers that nothing can be decided while fighting goes on, the cease-fire offer stands, and the army must finish restoring order. Then, after a time of calm, Algerians choose among return to direct rule, secession (he thinks no majority for it) and an Algerian Algeria tied to France; the army to prepare for missions elsewhere too.{1} He gives the French of European origin in Algeria as a million and the Algerian Muslims working in France as 400,000.{2}'
+    n: '[[w.gaulle-lettres-notes-et-carnets]], 335–37; [[w.gaulle-lettres-notes-et-carnets]], 336. See [[cal.1960-03-03.africa-algeria-morocco]]. The tour: [[w.gaulle-lettres-notes-et-carnets]], 474, gives it as Mar. 3–7. Names: de Gaulle. Check: the chronology gives Mar. 3–7, the communiqué Mar. 3–5.'
+    src:
+      c: 392f291f
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets 335–37: 1'
+        - 'w.gaulle-lettres-notes-et-carnets 336: 2'
+    tags: [name:de-gaulle-charles, ok:fields-place]
   - id: cal.1960-03-08.cuba
     when: Mar. 8
     date: '1960-03-08'
@@ -3864,6 +3885,15 @@ entries:
     c: By Kooper's account, the farm Gemini, bordering the Hoachanas reserve and claimed by the Red Nation, is sold at public auction.
     n: 'U.N. doc. [A/AC.73/3](https://documents.un.org/api/symbol/access?s=A/AC.73/3&l=en&t=pdf), 179 (petition 51). To check: the sale notice.'
     tags: [ok:fields-time, ok:fields-place, a:place:hoachanas]
+  - id: cal.1960-03-08.europe-and-the-alliance-federal-republic
+    when: Mar. 8
+    date: '1960-03-08'
+    place: paris
+    thread: west-germany
+    also: [france]
+    c: De Gaulle receives Theodor Heuss, former president of the Federal Republic of Germany.
+    n: '[[w.gaulle-lettres-notes-et-carnets]], 308. Made public: [[w.gaulle-lettres-notes-et-carnets]] (1985). Names: de Gaulle, Heuss.'
+    tags: [name:de-gaulle-charles, name:heuss-theodor]
   - id: cal.1960-03-09.sit-ins
     when: Mar. 9
     date: '1960-03-09'
@@ -3942,7 +3972,7 @@ entries:
     when: Mar. 9
     date: '1960-03-09'
     thread: china-zhou
-    also: [health]
+    also: [health, china-health]
     c: Zhou Enlai with Xu Yunbei on schistosomiasis and the elimination of the four pests.
     n: '[[w.zhou-enlai-nianpu-1949]], II, 292 (Mar. 9, 1960). Made public: 1997. Names: Zhou Enlai, Xu Yunbei.'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc, name:xu-yunbei]
@@ -4167,6 +4197,7 @@ entries:
     date: '1960-03-09'
     place: washington
     thread: trade
+    also: [poland]
     c: At luncheon with Sherer, Lychowski, Economic Minister of the Polish Embassy, repeats the case for most-favored-nation treatment for Poland at once. He says Beale told the Poles in May 1959 that MFN would follow "substantial progress" in the claims talks in Warsaw, meaning a lump sum agreed. Sherer answers that the Department has always taken the signing of a claims agreement to come first, and regrets the misunderstanding. Lychowski will take it up with Adair.
     n: '[FRUS 1958–60, X, pt. 2, doc. 96](https://history.state.gov/historicaldocuments/frus1958-60v10p2/d96) (memorandum of conversation; Official Use Only; drafted by Johnson; Dobrosielski also present; Beale''s statement not found; no record that Lychowski saw Adair). Made public: FRUS 1958–60, X, pt. 2 (1993). See [[cal.1960-03-02.trade]]. Names: Sherer, Lychowski, Beale, Adair.'
     tags: [name:sherer-albert-w-jr, name:lychowski-tadeusz, name:beale-wilson-t-m-jr, name:adair-charles-w-jr, name:johnson-richard-e, a:polity:pl, a:place:warsaw]
@@ -4231,19 +4262,19 @@ entries:
     n: '[FRUS 1958–60, V, microfiche supp., doc. PE–40](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/pe_d40) n.2 (the Department''s telegram 631 to Lima, Mar. 9; Central Files 823.2553/3–960). Made public: FRUS 1958–60, V, microfiche supp. (1991). To check: telegram 631 (cited by FRUS 1958–60, V, microfiche supp., doc. PE–40 n.2). Names: Berckemeyer. Check: the day of the call.'
     tags: [name:berckemeyer-fernando, a:polity:pe]
   - id: cal.1960-03-09.europe-and-the-alliance-britain
-    when: Mar. 9–10
-    date: '1960-03-09'
-    place: paris
+    when: Mar. 12–13
+    date: '1960-03-12'
+    place: rambouillet
     thread: britain
     also: [france]
-    c: Macmillan visits Paris, Mar. 9–10, and talks with de Gaulle alone, with no advisers, experts or ambassadors.{1} Macmillan pleads with de Gaulle to oppose the proposed acceleration of the Six's tariff cuts next July, far beyond the Treaty's requirements, as it would increase the discrimination. De Gaulle holds the Treaty of Rome a commercial treaty without real political significance; he thinks a treaty possible between the Six and the Seven, but gives no firm promise.{2}
-    n: '[FRUS 1958–60, VII, pt. 2, doc. 160](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d160) and n.1 (Macmillan to Eisenhower, Mar. 14). [[w.macmillan-pointing-the-way-1959]], 313 (his account and diary); [[w.macmillan-pointing-the-way-1959]], 313. Check: the day; Macmillan dates his visit to France and his diary of the talk Mar. 13, 1960 ([[w.macmillan-pointing-the-way-1959]], 313). Names: Macmillan, de Gaulle.'
+    c: Macmillan visits de Gaulle at Rambouillet, Mar. 12–13, and talks with him alone, with no advisers, experts or ambassadors.{1} Macmillan pleads with de Gaulle to oppose the proposed acceleration of the Six's tariff cuts next July, far beyond the Treaty's requirements, as it would increase the discrimination. De Gaulle holds the Treaty of Rome a commercial treaty without real political significance; he thinks a treaty possible between the Six and the Seven, but gives no firm promise.{2}
+    n: '[FRUS 1958–60, VII, pt. 2, doc. 160](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d160) and n.1 (Macmillan to Eisenhower, Mar. 14). [[w.macmillan-pointing-the-way-1959]], 313 (his account and diary); [[w.gaulle-lettres-notes-et-carnets]], 308, 474 (the place and days). The Lettres settle the place and days: Rambouillet, Mar. 12–13. Check: FRUS (doc. 160, n.1) gives Paris, Mar. 9–10. Names: Macmillan, de Gaulle.'
     src:
-      c: 9bad3759
+      c: b5ea09c1
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v07p2/d160: 1'
         - 'w.macmillan-pointing-the-way-1959 313: 2'
-    tags: [name:macmillan-harold, name:de-gaulle-charles, a:place:paris, a:place:rome]
+    tags: [name:macmillan-harold, name:de-gaulle-charles, a:place:rome, a:place:rambouillet]
   - id: cal.1960-03-09.china-organization
     when: Mar. 9
     date: '1960-03-09'
@@ -4527,7 +4558,8 @@ entries:
   - id: cal.1960-03-10.china-leadership-5
     when: Mar. 10
     date: '1960-03-10'
-    thread: china-leadership
+    thread: china-health
+    also: [china-leadership]
     follows:
       - cal.1960-03-10.china-leadership-4
     c: 'Deng Xiaoping 邓小平, on Liao Luyan''s 廖鲁言 report to Tan Zhenlin 谭震林 and Deng on growing opium for medicine 药用鸦片: for Mao Zedong 毛泽东, Liu Shaoqi 刘少奇, Zhou Enlai 周恩来 and Peng Zhen 彭真 to approve, then back to Tan to handle.'
@@ -4542,7 +4574,7 @@ entries:
     date: '1960-03-10'
     place: cairo
     thread: china-foreign
-    also: [africa]
+    also: [africa, egypt]
     c: 'Zhu Ziqi, China''s new representative at the Afro-Asian solidarity secretariat in Cairo, to the Chinese Peace Committee: the Chinese fight the Indian and Egyptian push to invite South Vietnam and South Korea, and have Yusuf al-Sibai, the secretary general, add "anticolonialism" and "anti-imperialism" to the secretariat''s slogans of "independence, equality, and peace"; the delegation to make connections and invite Africans to China.'
     n: '[[w.friedman-shadow-cold-war]], 45, 47. Made public: 2015. To check: Zhu Ziqi to Chinese Peace Committee, March 10, 1960, CFMA doc. 108-00106-01, 8 (cited by [[w.friedman-shadow-cold-war]], 45 n.71); Zhu Ziqi to Chinese Peace Committee, March 10, 1960, CFMA doc. 108-00106-01, 8 (cited by [[w.friedman-shadow-cold-war]], 47 n.82).'
     src:
@@ -5021,8 +5053,12 @@ entries:
     place: new-york-city
     thread: laos
     also: [united-nations]
-    c: Hammarskjöld writes Kou Abhay, answering his letter of Feb. 4. He has noted Kou Abhay's personal comments on the political events of recent months and never doubted that the King's and the Government's basic policy would be pursued firmly. He says the technical assistance plan is being prepared for execution and that he lately discussed it with the U.S. Secretary of State, who gave sincere agreement.
+    c: Hammarskjöld writes Kou Abhay, answering his letter of Feb. 4. He has noted Kou Abhay's personal comments on the political events of recent months and never doubted that the King's and the Government's basic policy would be pursued firmly. He says the technical assistance plan is being prepared for execution and that he lately discussed it with the U.S. Secretary of State, who gave sincere agreement.{1} He says he fully appreciates the forces and factors Kou Abhay explained, is resolved to see the plan begin as soon as possible, and looks forward to working with him and his colleagues.{2}
     n: 'Hammarskjöld to Kou Abhay, New York, Mar. 10, 1960, in French ([file p. 3](https://weburn.kb.se/handskrifter/555/004351555,7000029.pdf#page=3); Hammarskjöld papers, Royal Library, Stockholm). See [[cal.1960-02-04.laos]], [[cal.1960-03-08.laos-2]]. Names: Hammarskjöld, Kou Abhay, Herter.'
+    src:
+      c: 709ccb09
+      rows:
+        - 'https://weburn.kb.se/handskrifter/555/004351555,7000029.pdf#page=3: 1, 2'
     tags: [name:hammarskjold-dag, name:kou-abhay, name:herter-christian-a]
   - id: cal.1960-03-10.laos-3
     when: Mar. 10
@@ -5606,6 +5642,26 @@ entries:
     c: 'H.C. Wessels, for the Secretary of South West Africa, returns to Jacobus Beukes the documents he sent the Prime Minister on Feb. 22: the Union recognizes no right of petition to the U.N.'
     n: 'U.N. doc. [A/AC.73/3](https://documents.un.org/api/symbol/access?s=A/AC.73/3&l=en&t=pdf), 231 n.59 (petition 76: the original, enclosed; "in substance identical" to the letter of Sept. 15, 1959, p. 221). See [[cal.1960-02-22.africa-2]]. Check: the place. Names: Wessels, Beukes.'
     tags: [name:h-c-wessels, name:jacobus-beukes, ok:fields-time, ok:fields-place]
+  - id: cal.1960-03-11.france
+    when: Mar. 11
+    date: '1960-03-11'
+    thread: france
+    c: De Gaulle thanks Jacques Lassaigne for a book on Matisse; Émile Henriot of the French Academy for *On n'est pas perdu sur la terre*; and Jean Dutourd for the second volume of *Le Fond et la Forme*.{1} On Matisse he is a traveller from the desert come to an oasis; Henriot, he writes, is natural, simple, sincere, himself; Dutourd's essays are a run of successes.{2}
+    n: '[[w.gaulle-lettres-notes-et-carnets]], 337–39. Made public: [[w.gaulle-lettres-notes-et-carnets]] (1985). Names: de Gaulle, Lassaigne, Henriot, Dutourd.'
+    src:
+      c: 329c4fb6
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets 337–39: 1, 2'
+    tags: [name:de-gaulle-charles, name:jacques-lassaigne, name:emile-henriot, name:jean-dutourd]
+  - id: cal.1960-03-11.france-2
+    when: Mar. 11
+    date: '1960-03-11'
+    place: paris
+    thread: france
+    also: [africa-algeria-morocco, press-and-broadcasting]
+    c: 'De Gaulle to Michelet, minister of justice: *Le Monde* of Mar. 10 fully evoked the arrests and internments discussed at the Algerian Affairs Committee on Mar. 9; neither his services nor Debré''s told the press, so the leak is around Michelet. He again calls attention to the harm to the secrecy of deliberations.'
+    n: '[[w.gaulle-lettres-notes-et-carnets]], 338. Made public: [[w.gaulle-lettres-notes-et-carnets]] (1985). Names: de Gaulle, Michelet, Debré. Check: the place.'
+    tags: [name:de-gaulle-charles, name:edmond-michelet, name:debre-michel]
   - id: cal.1960-03-12.cuba
     when: Mar. 12
     date: '1960-03-12'
@@ -6241,6 +6297,7 @@ entries:
     when: Mar. 14
     date: '1960-03-14'
     thread: china-mao
+    also: [china-health]
     c: 'Mao Zedong 毛泽东, on Liao Luyan''s 廖鲁言 report on growing opium for medicine 药用鸦片, sent on by Deng Xiaoping 邓小平: "do as proposed" 照办.'
     n: '[[w.deng-xiaoping-nianpu-1904]], III, 1532 (Mar. 14, 1960). Made public: 2009 (the nianpu). See [[cal.1960-03-10.china-leadership-5]]. Names: Mao Zedong, Deng Xiaoping, Liao Luyan.'
     src:
@@ -6316,7 +6373,8 @@ entries:
     place:
       - budapest
       - washington
-    thread: comecon
+    thread: hungary
+    also: [comecon]
     c: The Legation in Budapest reports the continuing executions of participants in the revolt of 1956.
     n: '[FRUS 1958–60, X, pt. 1, doc. 27](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d27) n.6. Made public: FRUS 1958–60, X, pt. 1 (1993). To check: telegram 237, Department of State, Central Files, 764.00 and 764.005 (cited by FRUS 1958–60, X, pt. 1, doc. 27 n.6).'
     tags: [a:place:budapest]
@@ -6324,7 +6382,8 @@ entries:
     when: Mar. 14
     date: '1960-03-14'
     place: sofia
-    thread: comecon
+    thread: bulgaria
+    also: [comecon]
     c: Sofia. The American Legation opens.{1} The U.S. flag is broken out for the first time over the refurbished Legation, and after the reception its seal is nailed above the entrance.{2}
     n: '[FRUS 1958–60, X, pt. 2, doc. 38](https://history.state.gov/historicaldocuments/frus1958-60v10p2/d38) (telegram 48 from Sofia, Mar. 14, 4 p.m.; Official Use Only; Priority); [FRUS 1958–60, X, pt. 1, doc. 30](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d30), ¶9. Made public: FRUS 1958–60, X, pt. 2 (1993). See [[cal.1960-07-27.soviet-union]].'
     src:
@@ -6587,7 +6646,8 @@ entries:
     time: 1960-03-14T08:55Z
     time_approx: true
     place: sofia
-    thread: comecon
+    thread: bulgaria
+    also: [comecon]
     c: Page presents his credentials to President Ganev, Chairman of the Presidium of the National Assembly, at the Assembly in Sofia, with Foreign Minister Lukanov and others present, marking the formal resumption of diplomatic relations between the U.S. and Bulgaria after ten years. Thousands of citizens watch the cavalcade and an honor guard. Page hopes for a new and constructive phase and says he will broaden cultural, economic and other exchanges; Ganev looks to better economic and cultural relations. Page then introduces Stefan, the Counselor, and the Air Attaché. A reception follows at his residence.
     n: '[FRUS 1958–60, X, pt. 2, doc. 38](https://history.state.gov/historicaldocuments/frus1958-60v10p2/d38) (telegram 48 from Sofia, Mar. 14, 4 p.m.; Official Use Only; Priority; Central Files 611.69/3–1460; the cavalcade arrived "shortly before 11 o''clock (0400 hours East)"). Made public: FRUS 1958–60, X, pt. 2 (1993). To check: the texts of Page''s presentation statement and of Ganev''s remarks, not found in the Department''s files (FRUS 1958–60, X, pt. 2, doc. 38 nn.2, 3). See [[cal.1960-03-07.comecon]]; [[cal.1960-03-14.comecon-2]]. Names: Page, Ganev.'
     tags: [name:page-edward-jr, name:ganev, a:place:sofia, a:polity:bg]
@@ -6596,7 +6656,8 @@ entries:
     when: Mar. 14
     date: '1960-03-14'
     place: washington
-    thread: comecon
+    thread: bulgaria
+    also: [comecon]
     c: The State Department announces the resumption of diplomatic relations between the U.S. and Bulgaria.
     n: '[FRUS 1958–60, X, pt. 2, doc. 38](https://history.state.gov/historicaldocuments/frus1958-60v10p2/d38) n.4. To check: the press release, *Department of State Bulletin*, Apr. 4, 1960, 542 (cited by FRUS 1958–60, X, pt. 2, doc. 38 n.4). See [[cal.1960-03-14.comecon-3]].'
     tags: [a:polity:bg]
@@ -7582,7 +7643,8 @@ entries:
     when: Mar. 15
     date: '1960-03-15'
     place: washington
-    thread: comecon
+    thread: bulgaria
+    also: [comecon]
     c: 'Voutov, the Bulgarian Minister, makes a protocol call on Flemming at HEW: he is interested in a visit to the National Institutes of Health and hopes for exchanges in health, education and welfare. Flemming makes no commitment; formal negotiation of exchanges is for diplomatic channels.'
     n: '[FRUS 1958–60, X, pt. 2, doc. 40](https://history.state.gov/historicaldocuments/frus1958-60v10p2/d40) n.2 (telegram 26 to Sofia, Mar. 28; Central Files 511.69/3–2460). Made public: FRUS 1958–60, X, pt. 2 (1993). See [[cal.1960-01-15.comecon]]. Names: Voutov, Flemming.'
     tags: [name:flemming-arthur-s, name:voutov-peter-g]
@@ -7656,9 +7718,13 @@ entries:
     when: Mar. 15
     date: '1960-03-15'
     thread: laos
-    c: The local AFP representative tells Holt and Gaillard that, on Ngon Sananikone's account, the Neo Lao Hak Xat demanded the release of Prince Souphanouvong, or at least access to him for instructions, before they would file; Ngon refused but agreed that afternoon to pass on their letter of inquiry.
-    n: 'Zellweger to Hammarskjöld, Vientiane, Mar. 17, 1960, [para. 3](https://weburn.kb.se/handskrifter/555/004351555,7000030.pdf#page=9) (file p. 9; Hammarskjöld papers, Royal Library, Stockholm). See [[cal.1960-03-08.laos]], [[cal.1960-03.laos]]. Names: Ngon Sananikone, Souphanouvong, Holt, Gaillard. Check: Holt''s given name.'
-    tags: [name:ngon-sananikone, name:souphanouvong, ok:fields-time, name:holt, name:john-p-gaillard]
+    c: The local AFP representative tells Holt and Gaillard that, on Ngon Sananikone's account, the Neo Lao Hak Xat demanded the release of Prince Souphanouvong, or at least access to him for instructions, before they would file; Ngon refused but agreed that afternoon to pass on their letter of inquiry.{1} Zellweger finds the story quite credible, given the opposition's behaviour.{2}
+    n: 'Zellweger to Hammarskjöld, Vientiane, Mar. 17, 1960, [para. 3](https://weburn.kb.se/handskrifter/555/004351555,7000030.pdf#page=9) (file p. 9; Hammarskjöld papers, Royal Library, Stockholm). See [[cal.1960-03-08.laos]], [[cal.1960-03.laos]]. Names: Ngon Sananikone, Souphanouvong, Holt, Gaillard, Zellweger. Check: Holt''s given name.'
+    src:
+      c: 48dca82b
+      rows:
+        - 'https://weburn.kb.se/handskrifter/555/004351555,7000030.pdf#page=9: 1, 2'
+    tags: [name:ngon-sananikone, name:souphanouvong, ok:fields-time, name:holt, name:john-p-gaillard, name:zellweger]
   - id: cal.1960-03-15.laos-2
     when: Mar. 15
     date: '1960-03-15'
@@ -7667,6 +7733,15 @@ entries:
     c: The "definitive list" of candidates is published, with 149 names for the 59 constituencies. Of these 72 were put forward by the unofficial Government committee seeking a "single list" of CDIN and RPL aspirants, 48 to 52 of them RPL by Ngon Sananikone's account and the rest CDIN, though the list marks only 26 as RPL. Twelve districts have one candidate, 24 two, 13 three, 6 four, and one each five, six, seven and eight.
     n: 'Zellweger to Hammarskjöld, Vientiane, Mar. 17, 1960, [para. 1](https://weburn.kb.se/handskrifter/555/004351555,7000030.pdf#page=8) (file p. 8; "this week"; Hammarskjöld papers, Royal Library, Stockholm); Gaillard, notes on interview with Bong Souvannavong, enclosure no. 1 to Zellweger to Hammarskjöld, Vientiane, Apr. 8, 1960 ([file p. 11](https://weburn.kb.se/handskrifter/555/004351555,7000031.pdf#page=11): "published 15 March"). Names: Ngon Sananikone.'
     tags: [name:ngon-sananikone]
+  - id: cal.1960-03-15.africa-4
+    when: Mar. 15
+    date: '1960-03-15'
+    place: paris
+    thread: africa
+    also: [france]
+    c: De Gaulle receives at the Élysée the presidents of the states of the Community.
+    n: '[[w.gaulle-lettres-notes-et-carnets]], 474. Made public: [[w.gaulle-lettres-notes-et-carnets]] (1985). Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
   - id: cal.1960-03-16.sit-ins
     when: Mar. 16
     date: '1960-03-16'
@@ -7702,7 +7777,7 @@ entries:
     when: Mar. 16
     date: '1960-03-16'
     thread: china-mao
-    also: [china-industry]
+    also: [china-industry, china-health]
     c: 'Mao drafts the Center''s directive on health work: the patriotic health campaign, slack in two years of the leap, revived, with results in 1960–62;{1} and its comment on technical revolution, a great movement to be summed up by May.{2} Both to Liu Shaoqi and Deng Xiaoping for issue.{3}'
     n: '[[w.zedong-mao-zedong-nianpu]], IV, Mar. 16, 1960. [[w.jianguo-yilai-mao-zedong]], XV, 90–92 (the technical-revolution comment, dated Mar. 16 and issued Mar. 18: the ACFTU Party group''s report on seven cities (Shanghai, Tianjin, Shenyang, Lüda, Harbin, Taiyuan, Chongqing) and the *Jingji xiaoxi* piece are important summaries, to go to all city, mine and commune committees; Wuhan, Guangzhou, Xi''an, Lanzhou, the provincial capitals and hundreds of medium cities such as Tangshan, Shijiazhuang, Qingdao, Luoyang, Huangshi, Zhuzhou, Wuxi, Zhanjiang and Pingxiang to sum up and spread the work quickly, county and commune industry too, the investigating and summing up to be done in March, April and May with large field conferences; the First Ministry of Machine Building''s January field conference at Harbin, to which most cities were not invited, Wuhan and Guangzhou among them, is faulted); [[w.jianguo-yilai-mao-zedong]], XV, 93–96 (the health instruction, dated Mar. 16 and issued Mar. 18: health work slack for two years in the rush of the Leap; the Center''s approval of Feb. 2 of the Health Ministry''s report on the Jishan conference was not heeded by most first secretaries; the patriotic health campaign to be revived and show results in 1960, 1961 and 1962; each Party committee, health department and mass organization to meet four times a year, once a quarter, the patriotic health campaign committees too; the four pests to be rats, bedbugs, flies and mosquitoes, sparrows no longer to be hit; sport and exercise urged); [[w.jianguo-yilai-mao-zedong]], XV, 97–98 (Mao to Liu and Deng, Mar. 16: the technical-revolution and mess-hall comments and a draft telegram on health work are sent, with a request that they gather the comrades concerned, and that the three of Mar. 15 were sent the day before); [[w.mao-zedong-zhuan]], V, ch. 66 n.9 (the directive on health work drafted Mar. 16: the patriotic health campaign to be started again, flies and the other pests; sparrows spared, bedbugs put in their place). [[w.yang-jisheng-mubei]], I, 212 (the directive''s passage on the patriotic health campaign, quoted; the book sets it beside the deaths of that spring; n.54); [[w.dikotter-maos-great-famine]], 188 n.80 (by April 1960 sparrows taken off the list of pests, bedbugs put in their place); [[w.jianguo-yilai-zhongyao-wenxian]], XIII, 90–92 (the health directive as issued, Mar. 18, 1960, in full; printed from the Center''s document). Made public: in part (the health directive), 1996 ([[w.jianguo-yilai-zhongyao-wenxian]], XIII, 90–92); the rest, [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]], V, ch. 66). Check: the *Mao zedong zhuan* (V, ch. 66 n.4) prints 1963 for the manuscript of the comment on the technical revolution it dates Mar. 16, though its text puts the comments within Mar. 3–25, 1960. To check: All-China Federation of Trade Unions Party group, report of Mar. 5, 1960 to the Center on the present state of technical innovation and technical revolution (cited by [[w.jianguo-yilai-mao-zedong]], XV, 91 n.2); Jingji xiaoxi, no. 10, 1960, "The technical revolution movement reaps a harvest over a large area" (cited by [[w.jianguo-yilai-mao-zedong]], XV, 92 n.3); Central Committee, circular of Mar. 18, 1960 forwarding the ACFTU report and the Jingji xiaoxi piece with Mao''s comment (cited by [[w.jianguo-yilai-mao-zedong]], XV, 91 n.1); Health Ministry Party group, report of Dec. 16, 1959 to the Central Committee Cultural and Educational Group and the Center on the national rural health field conference at Jishan county, Shanxi, Nov. 12–21, 1959 (cited by [[w.jianguo-yilai-mao-zedong]], XV, 95 n.2); Mao Zedong 毛泽东, directive drafted for the Center 中共中央 on health work 关于卫生工作的指示, Mar. 16, 1960; in [[w.mao-zedong-wenji]], VIII, 150 (cited by [[w.mao-zedong-zhuan]], V, ch. 66 n.9); [[w.shapiro-maos-war-against-nature]], 88 (cited by [[w.dikotter-maos-great-famine]], 188 n.80). Names: Mao Zedong, Liu Shaoqi, Deng Xiaoping.'
     src:
@@ -9387,7 +9462,8 @@ entries:
   - id: cal.1960-03-18.china-leadership-8
     when: Mar. 18
     date: '1960-03-18'
-    thread: china-propaganda
+    thread: china-health
+    also: [china-propaganda]
     c: 'The Center''s directive on health work 《中共中央关于卫生工作的指示》: most provincial first secretaries have not read the Jishan 稷山 conference report approved Feb. 2;{2} the patriotic health campaign, slack in two years of the leap, to be revived, with marked results in 1960–62; sparrows no longer to be killed, bedbugs in their place: "rats, bedbugs, flies and mosquitoes".{3} The Feb. 2 document to go down to the communes; each committee to discuss it in March, by early April at the latest, first secretaries leading; Party committees, health departments, unions, the Youth League and the women''s federation to meet on health four times a year, and the patriotic health committees after them; sport for all.{4}'
     cut_from:
       '2': '1'
@@ -9911,8 +9987,8 @@ entries:
     when: Mar. 18
     date: '1960-03-18'
     place: athens
-    thread: middle-east
-    also: [jewish-diaspora]
+    thread: romania
+    also: [middle-east, jewish-diaspora]
     c: The Embassy at Athens reports that the Romanians have chartered 16 flights to Athens for Jewish refugees.
     n: '[FRUS 1958–60, XIII, doc. 140](https://history.state.gov/historicaldocuments/frus1958-60v13/d140) (n.2: telegram 2564 from Athens, Mar. 18, Central Files 884A.1866/3–1860). Made public: FRUS 1958–60, XIII (1992). To check: telegram 2564 from Athens, Mar. 18, 1960 (cited by FRUS 1958–60, XIII, doc. 140 n.2).'
     tags: [a:place:athens]
@@ -9963,13 +10039,36 @@ entries:
     when: Mar. 18
     date: '1960-03-18'
     thread: laos
-    c: 'The Defence Ministry says reports of a large Army operation to clean up the southern provinces are false. Troop movements there are regular training exercises, it says, which this year coincide with the start of the election campaign and belong to a General Staff plan to restore confidence after the recent events. It calls other readings for scepticism and says the calm in the Kingdom refutes the rumours.{1} Operation Clean Up: some five thousand FAL troops and Auto Defense forces sweep the three southernmost provinces, to destroy or capture Pathet Lao forces.{2}'
+    c: 'The Defence Ministry says reports of a large Army operation to clean up the southern provinces are false. Troop movements there are regular training exercises, it says, which this year coincide with the start of the election campaign and belong to a General Staff plan to restore confidence after the recent events. It calls other readings for scepticism and says the calm in the Kingdom refutes the rumours.{1} It says certain agitators are trying to spread them among the population.{3} Operation Clean Up: some five thousand FAL troops and Auto Defense forces sweep the three southernmost provinces, to destroy or capture Pathet Lao forces.{2}'
     n: 'Defence Ministry communiqué, *Lao Presse*, Mar. 18, 1960, quoted in Zellweger to Hammarskjöld, Vientiane, Apr. 8, 1960, [para. 5](https://weburn.kb.se/handskrifter/555/004351555,7000031.pdf#page=5) (file p. 5; Hammarskjöld papers, Royal Library, Stockholm). [[w.rust-before-the-quagmire]], 161. Check: the communiqué, seen only as quoted. Check: [[w.rust-before-the-quagmire]], 161–162 and 176, has the provisional government''s Operation Clean Up, some 5,000 army and Auto Defense troops sweeping chiefly the three southernmost provinces before the election, with the 2d Parachute Battalion picked to spearhead it.'
     src:
-      c: b2b034da
+      c: 8a952947
       rows:
-        - 'https://weburn.kb.se/handskrifter/555/004351555,7000031.pdf#page=5: 1'
         - 'w.rust-before-the-quagmire 161: 2'
+        - 'https://weburn.kb.se/handskrifter/555/004351555,7000031.pdf#page=5: 1, 3'
+  - id: cal.1960-03-18.africa-3
+    when: Mar. 18
+    date: '1960-03-18'
+    place: paris
+    thread: africa
+    also: [africa-algeria-morocco, defense]
+    c: 'De Gaulle to Mohammed V: the government has adopted measures that will cut French forces and installations in Morocco considerably in 1960, with new large cuts over four years, the ambassador to give details; France wishes to respect Morocco''s independence, but must for now keep a very limited presence for its own and the West''s defence.'
+    n: '[[w.gaulle-lettres-notes-et-carnets]], 340. Made public: [[w.gaulle-lettres-notes-et-carnets]] (1985). Names: de Gaulle, Mohammed V. Check: the place.'
+    tags: [name:de-gaulle-charles, name:mohammed-v]
+  - id: cal.1960-03-18.france
+    when: Mar. 18
+    date: '1960-03-18'
+    place: paris
+    thread: france
+    also: [farm, legislatures]
+    c: 'De Gaulle refuses Chaban-Delmas an extraordinary session of Parliament, asked by 237 deputies under pressure from a farm organization with no political standing: it would breach the ban on a binding mandate and set a precedent. Farm bills are being drafted for the session of Apr. 26; he approves the government''s plan to file them in time.{1} The Constitution, he writes, allows an extraordinary session only very exceptionally; two have been held since December, and a third for other motives would set the precedent. No farm bills can be tabled before the session of Apr. 26, and members'' bills would breach the ban on new charges.{2}'
+    n: '[[w.gaulle-lettres-notes-et-carnets]], 341–43; [[w.gaulle-lettres-notes-et-carnets]], 341–42. He had first received the presidents of the Assembly''s groups ([[w.gaulle-lettres-notes-et-carnets]], 474). Names: de Gaulle, Chaban-Delmas. Check: the place.'
+    src:
+      c: 024c5e94
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets 341–43: 1'
+        - 'w.gaulle-lettres-notes-et-carnets 341–42: 2'
+    tags: [name:de-gaulle-charles, name:chaban-delmas-jacques]
   - id: cal.1960-03-19.testing
     when: Mar. 19
     date: '1960-03-19'
@@ -11401,7 +11500,8 @@ entries:
   - id: cal.1960-03-21.soviet-union-3
     when: By Mar. 21
     date: '1960-03-21'
-    thread: soviet-union
+    thread: romania
+    also: [soviet-union, poland]
     c: Romania and Poland, in cultural agreements under discussion, each say they will take four U.S. exhibits over the next two years, the subjects not yet set.
     n: '[FRUS 1958–60, X, pt. 2, doc. 25](https://history.state.gov/historicaldocuments/frus1958-60v10p2/d25) (the USIA paper of Mar. 21; n.2: the Romanian agreement of Dec. 9, 1960; none with Poland). Made public: FRUS 1958–60, X, pt. 2 (1993). Check: the day.'
     tags: [ok:fields-time, ok:fields-place, a:polity:ro, a:polity:pl]
@@ -11560,6 +11660,15 @@ entries:
     c: 'Esterline meets Pawley to plan a meeting at Pawley''s Miami residence with Dulles, King, Cushman and Walter J. Donnelly, vice president of United States Steel and former Ambassador to Venezuela. Esterline tells him: permission has been granted for an all-out operation; a government in exile will be formed post haste; the acceptable non-Batista groups will be put in touch almost at once; Pawley''s contact, Rubio Padilla, will figure prominently; exile action is to be coordinated with the Chief of the WH Division and the Chief of Branch 4 to avoid flaps. Pawley asks that his information on the Dominican Republic go no further than CIA until he can give it to Nixon himself.'
     n: '[[w.pfeiffer-official-history-of-the]], III, 249–50, 250 n.8, 250 n.* (Esterline''s memorandum for the record of Mar. 30, 1960, "Contact with Mr. William Pawley in Miami, 21 Mar 60," quoted). Made public: [[w.pfeiffer-official-history-of-the]], III (released 1998, under the JFK Act). To check: Esterline, memorandum for the record, Mar. 30, 1960, "Contact with Mr. William Pawley in Miami, 21 Mar 60" (cited by [[w.pfeiffer-official-history-of-the]], III, 250 n.8). See [[cal.1960-03-17.cuba]]. Names: Esterline, Pawley, Dulles, King, Cushman, Donnelly, Nixon.'
     tags: [name:esterline-j-d, name:pawley-william, name:cushman-robert-e-jr, name:nixon-richard-m, name:donnelly-walter-j, name:dulles-allen-w, name:king-j-c, a:place:miami, a:polity:us, a:polity:ve, a:polity:do]
+  - id: cal.1960-03-21.africa-2
+    when: Mar. 21–Apr. 4
+    date: '1960-03-21'
+    place: paris
+    thread: africa
+    also: [france]
+    c: 'De Gaulle presides at the Élysée over the seventh session of the Executive Council of the Community, with the twelve heads of government of the African and Malagasy republics: agreements on their independence and on cooperation are signed, economic and financial measures toward Guinea debated, and Jacques Foccart named secretary general of the Community.'
+    n: '[[w.gaulle-lettres-notes-et-carnets]], 474–75; 307. Made public: [[w.gaulle-lettres-notes-et-carnets]] (1985). Names: de Gaulle, Foccart.'
+    tags: [name:de-gaulle-charles, name:jacques-foccart]
   - id: cal.1960-03-22.medicare
     when: Mar. 22
     date: '1960-03-22'
@@ -12200,6 +12309,7 @@ entries:
     date: '1960-03-22'
     place: cairo
     thread: middle-east
+    also: [egypt]
     c: Reinhardt presents his credentials to the United Arab Republic's government.
     n: 'Telegram from the Department of State to the Embassy in the United Arab Republic, [FRUS 1961–63, XVII, doc. 23](https://history.state.gov/historicaldocuments/frus1961-63v17/d23) (n.1). Made public: FRUS 1961–63, XVII (1994). Names: Reinhardt. Check: the place.'
     tags: [name:reinhardt-g-frederick]
@@ -12415,7 +12525,7 @@ entries:
     date: '1960-03-23'
     place: cairo
     thread: china-foreign
-    also: [africa, south-asia]
+    also: [africa, south-asia, egypt]
     c: 'Zhu Ziqi to the Chinese Peace Committee, on al-Sibai''s draft speech for the conference, point by point: put out in the UAR''s name, written mainly by India, "the Soviet comrades" advising on some questions; India and Egypt, having failed to make neutrality the movement''s policy, push opposition to blocs and nonalignment, "under the cover of anti-imperialism engage in anti-socialism."'
     n: '[[w.friedman-shadow-cold-war]], 45. Made public: 2015. To check: Zhu Ziqi to Chinese Peace Committee, March 23, 1960, CFMA doc. 108-00106-01, 15 (cited by [[w.friedman-shadow-cold-war]], 45 n.72); Embassy Cairo to Chinese Peace Committee and Politburo CC CCP, report on preparatory work for Second AAPSO Conference, March 6, 1960, CFMA doc. 108-00106-01, 4 (cited by [[w.friedman-shadow-cold-war]], 45 n.74a); Zhu Ziqi to Chinese Peace Committee, March 23, 1960, CFMA doc. 108-00106-01, 15 (cited by [[w.friedman-shadow-cold-war]], 45 n.74b).'
     src:
@@ -12880,7 +12990,7 @@ entries:
     when: Mar. 23
     date: '1960-03-23'
     thread: trade
-    also: [comecon]
+    also: [comecon, poland]
     c: Jaroszewicz, Deputy Prime Minister of Poland, arrives in the U.S. for a 15-day visit at the U.S. Government's invitation, the highest-ranking Polish official to come since the war and the highest in economic matters. The party is to tour the eastern U.S., in Washington Mar. 24–26 and again Apr. 6.
     n: '[FRUS 1958–60, X, pt. 2, doc. 97](https://history.state.gov/historicaldocuments/frus1958-60v10p2/d97) n.1. Names: Jaroszewicz. Check: the place of arrival.'
     tags: [name:jaroszewicz-piotr, ok:fields-place, a:polity:pl, a:place:washington]
@@ -13605,7 +13715,8 @@ entries:
     when: By Mar. 24
     date: '1960-03-24'
     place: washington
-    thread: comecon
+    thread: bulgaria
+    also: [comecon]
     c: 'Voutov calls on Mueller, Secretary of Commerce, and Benson, Secretary of Agriculture: courtesy visits, by the Department''s account. Benson, by Voutov''s account to Dillon of Apr. 8, hopes to visit Bulgaria this summer to study its cooperative movement.'
     n: '[FRUS 1958–60, X, pt. 2, doc. 40](https://history.state.gov/historicaldocuments/frus1958-60v10p2/d40) (n.2: the Department''s telegram 26 to Sofia, Mar. 28; no records of the calls found in the Department''s files; the text: Benson''s hope). Made public: FRUS 1958–60, X, pt. 2 (1993). See [[cal.1960-01-15.comecon]]. Names: Voutov, Mueller, Benson, Dillon. Check: the days.'
     tags: [name:voutov-peter-g, name:mueller-frederick-h, name:benson-ezra-taft, name:dillon-c-douglas, a:polity:bg]
@@ -13613,7 +13724,8 @@ entries:
     when: Mar. 24
     date: '1960-03-24'
     place: sofia
-    thread: comecon
+    thread: bulgaria
+    also: [comecon]
     c: The Legation at Sofia reports Bulgarian press accounts of Voutov's conversations with Mueller, Benson and Flemming.
     n: '[FRUS 1958–60, X, pt. 2, doc. 40](https://history.state.gov/historicaldocuments/frus1958-60v10p2/d40) (n.2: telegram 59 from Sofia, Mar. 24; Central Files 511.69/3–2460). Made public: FRUS 1958–60, X, pt. 2 (1993). To check: telegram 59. See [[cal.1960-03-24.comecon]]. Names: Voutov, Mueller, Benson, Flemming.'
     tags: [name:voutov-peter-g, name:mueller-frederick-h, name:benson-ezra-taft, name:flemming-arthur-s, a:place:sofia]
@@ -13656,7 +13768,7 @@ entries:
     place:
       - warsaw
     thread: trade
-    also: [comecon]
+    also: [comecon, poland]
     c: Spengler and Czyzak and the Polish negotiators have settled all but minor items in the text of a claims agreement; Kotlicki is ready to have the negotiations completed at Washington.
     n: '[FRUS 1958–60, X, pt. 2, doc. 95](https://history.state.gov/historicaldocuments/frus1958-60v10p2/d95) (editorial note). Made public: FRUS 1958–60, X, pt. 2 (1993). To check: telegram 1482 from Warsaw, Mar. 24 (Central File 248.1141). See [[cal.1960-03-02.europe-and-the-alliance-2]]. Names: Spengler, Czyzak, Kotlicki. Check: the day; the note gives "By March 24."'
     tags: [name:spengler-william-f, name:czyzak-john-j, name:kotlicki, a:place:washington]
@@ -13718,6 +13830,15 @@ entries:
     c: 'Engers cables Zellweger: on the third paragraph of Gaillard''s letter of the 11th, the Secretary-General has authorized him to use the title "Special Representative of the Secretary-General" for all working purposes.'
     n: 'Engers to Zellweger, New York, Mar. 24, 1960, outgoing code cable, [file p. 196](https://weburn.kb.se/handskrifter/559/004351559,7000004.pdf#page=196) (Hammarskjöld papers, Royal Library, Stockholm). Names: Engers, Zellweger, Gaillard, Hammarskjöld. Check: the month of Gaillard''s letter of the 11th, taken as March.'
     tags: [name:j-f-engers, name:zellweger, name:john-p-gaillard, name:hammarskjold-dag, ok:fields-time]
+  - id: cal.1960-03-24.france
+    when: Mar. 24
+    date: '1960-03-24'
+    place: paris
+    thread: france
+    also: [africa-algeria-morocco]
+    c: 'De Gaulle to General Catroux, grand chancellor of the Legion of Honour, on Catroux''s letter of Mar. 3: he agrees that Mecheri, a Muslim prefect, out of grade and on the Ouenza company''s board, should be used better; he is having a high administrative post studied.'
+    n: '[[w.gaulle-lettres-notes-et-carnets]], 343–44. Made public: [[w.gaulle-lettres-notes-et-carnets]] (1985). Names: de Gaulle, Catroux, Mecheri. Check: the place.'
+    tags: [name:de-gaulle-charles, name:georges-catroux, name:mecheri]
   - id: cal.1960-03-25.defense
     when: Mar. 25
     date: '1960-03-25'
@@ -14290,7 +14411,7 @@ entries:
     time: 1960-03-25T16:50Z
     place: washington
     thread: trade
-    also: [comecon, west-germany]
+    also: [comecon, west-germany, poland]
     c: 'Eisenhower receives Jaroszewicz at the White House, 11:50 a.m. to 12:20 p.m., Ambassador Spasowski present. Jaroszewicz: Poland''s chief worry is German militarism; a U.S. statement backing the present western border would stabilize; he asks the President''s interest in the talks on trade, claims, credits and surplus sales. Eisenhower: 12 West German divisions threaten no one; "no piece of territory in the world" is worth war; resentments over the border will fade; he will be no party to a war over territory, and the West Germans will not start one. On trade he is personally favorable, the legal barriers being overcome; for six years he has faced a Congress of the opposition.'
     n: '[FRUS 1958–60, X, pt. 2, doc. 97](https://history.state.gov/historicaldocuments/frus1958-60v10p2/d97) (memorandum of conversation, Mar. 25, 11:50 a.m.–12:20 p.m., White House; Confidential; Limit Distribution; drafted by R. H. Davis; Whitman File, DDE Diaries). Made public: FRUS 1958–60, X, pt. 2 (1993). See [[cal.1960-03-23.europe-and-the-alliance-9]]. Names: Eisenhower, Jaroszewicz, Spasowski.'
     tags: [name:eisenhower-dwight-d, name:jaroszewicz-piotr, name:spasowski-romuald, a:polity:pl]
@@ -14533,6 +14654,15 @@ entries:
     c: In recent weeks the representatives of Australia, Canada, New Zealand and the United Kingdom have said they wish to help the U.N. effort in Laos with equipment or personnel. Zellweger means to follow up as soon as possible.
     n: 'Zellweger to Hammarskjöld, Vientiane, Mar. 25, 1960, [para. 6](https://weburn.kb.se/handskrifter/555/004351555,7000030.pdf#page=18) (file p. 18). Names: Zellweger. Check: the days of the offers.'
     tags: [name:zellweger, a:polity:au, a:polity:ca, a:polity:nz, a:polity:uk, a:polity:la]
+  - id: cal.1960-03-25.france
+    when: Mar. 25
+    date: '1960-03-25'
+    place: paris
+    thread: france
+    also: [soviet-union]
+    c: De Gaulle thanks Gaston Defferre, senator-mayor of Marseille, for deciding to receive Khrushchev there, as was fitting; de Gaulle will himself see to Defferre's trip to Tokyo, Brouillet having his instructions.
+    n: '[[w.gaulle-lettres-notes-et-carnets]], 344–45. Made public: [[w.gaulle-lettres-notes-et-carnets]] (1985). Names: de Gaulle, Defferre, Khrushchev, Brouillet. Check: the place.'
+    tags: [name:de-gaulle-charles, name:defferre-gaston, name:khrushchev-nikita-s, name:rene-brouillet]
   - id: cal.1960-03-26.desegregation-public-places-las-vegas
     when: Mar. 26
     date: '1960-03-26'
@@ -15271,7 +15401,8 @@ entries:
     when: Mar. 28
     date: '1960-03-28'
     place: budapest
-    thread: comecon
+    thread: hungary
+    also: [comecon]
     c: Budapest. A member of the Legation staff in informal talk with Hungarian intellectuals.
     n: '[FRUS 1958–60, X, pt. 1, doc. 27](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d27) n.10 (despatch 566, April 12). Made public: FRUS 1958–60, X, pt. 1 (1993). To check: despatch 566, Department of State, Central Files, 764.00/4–1260 (cited by FRUS 1958–60, X, pt. 1, doc. 27 n.10).'
     tags: [a:place:budapest]
@@ -15442,7 +15573,8 @@ entries:
     place:
       - washington
       - sofia
-    thread: comecon
+    thread: bulgaria
+    also: [comecon]
     c: 'The Department answers the Legation at Sofia: Voutov''s calls on the Secretaries of Agriculture and Commerce were strictly courtesy visits; at HEW he asked about visiting the National Institutes of Health and hoped for exchanges, and Flemming, making no commitment, said exchanges are for diplomatic channels.'
     n: '[FRUS 1958–60, X, pt. 2, doc. 40](https://history.state.gov/historicaldocuments/frus1958-60v10p2/d40) (n.2: telegram 26 to Sofia, Mar. 28; Central Files 511.69/3–2460). Made public: FRUS 1958–60, X, pt. 2 (1993). To check: telegram 26. See [[cal.1960-03-24.comecon-2]]. Names: Voutov, Flemming.'
     tags: [name:voutov-peter-g, name:flemming-arthur-s, a:place:sofia]
@@ -15825,6 +15957,7 @@ entries:
     when: Mar. 29
     date: '1960-03-29'
     thread: china-mao
+    also: [china-health]
     c: 'Mao to Peng Zhen and Yang Shangkun, on the Center''s circular of Mar. 21 forwarding the minutes of the animal husbandry secretaries'' conference: some Center documents are printed in type too small, hard to read and apt to make readers think them unimportant. The Economic Commission Party group''s summary of forty days'' work, the Health Ministry''s summary of the Jishan conference and this one are important and should be set larger, as most Center documents are. For them to handle.'
     n: '[[w.jianguo-yilai-mao-zedong]], XV, 125–127 (Mar. 29, 1960). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]], vol. 9 (1996). To check: Central Committee circular of Mar. 21, 1960 forwarding the animal husbandry conference minutes (cited by [[w.jianguo-yilai-mao-zedong]], XV, 125 n.1); Agriculture Ministry Party group, minutes of the national animal husbandry secretaries'' conference of Mar. 7–15, 1960, reported Mar. 18 to Mao and the Center (cited by [[w.jianguo-yilai-mao-zedong]], XV, 126 n.4). Names: Mao Zedong, Peng Zhen, Yang Shangkun.'
     src:
@@ -16201,6 +16334,15 @@ entries:
     c: Hom Daravong, Union Nationale candidate at Muong Pek, Xieng Khouang, on the definitive list of Mar. 15, arrives in his district to campaign and is told he may not stand, having been condemned in 1952 or 1953 in a commercial matter, under arts. 9 and 13 of Ordonnance-Loi no. 14.
     n: 'Gaillard, notes on interview with Bong Souvannavong, enclosure no. 1 to Zellweger to Hammarskjöld, Vientiane, Apr. 8, 1960 ([file p. 11](https://weburn.kb.se/handskrifter/555/004351555,7000031.pdf#page=11); Hammarskjöld papers, Royal Library, Stockholm). See [[cal.1960-02-05.laos-4]], [[cal.1960-03-15.laos-2]]. Names: Hom Daravong. Check: by whom he was told.'
     tags: [a:place:muong-pek, a:place:xieng-khouang, name:hom-daravong]
+  - id: cal.1960-03-29.testing-2
+    when: Mar. 29
+    date: '1960-03-29'
+    place: paris
+    thread: testing
+    also: [africa]
+    c: De Gaulle tells Mohammed V of a new nuclear test in the Sahara from Mar. 31, much less powerful than the first and its complement, with all precautions so that fallout endangers no one.
+    n: '[[w.gaulle-lettres-notes-et-carnets]], 345. Made public: [[w.gaulle-lettres-notes-et-carnets]] (1985). Names: de Gaulle, Mohammed V. Check: the place.'
+    tags: [name:de-gaulle-charles, name:mohammed-v]
   - id: cal.1960-03-30.africa
     when: Mar. 30
     date: '1960-03-30'
@@ -16540,7 +16682,8 @@ entries:
     when: Mar. 30
     date: '1960-03-30'
     place: washington
-    thread: comecon
+    thread: romania
+    also: [comecon]
     c: The United States and Rumania settle U.S. financial claims by agreement, after negotiations begun on Rumania's initiative; letters are exchanged the same day and State issues two press releases.
     n: '[FRUS 1958–60, X, pt. 1, doc. 30](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d30) n.3 (Department of State Bulletin, Apr. 25, 1960, 670–673). See [[cal.1960-07-27.soviet-union]].'
     tags: [a:polity:us]
@@ -16706,7 +16849,8 @@ entries:
     when: Mar. 30
     date: '1960-03-30'
     place: washington
-    thread: comecon
+    thread: poland
+    also: [comecon]
     part_of: cal.1960-03-30.transition-and-staff-nsc
     c: 'The Board''s report on Poland under NSC 5808/1, Feb. 11, 1959, to Mar. 30, 1960. The Gomułka regime keeps important deviations from bloc policy and its closer ties with the West, but new channels for U.S. policy are few; U.S. operations aim to hold past gains and keep the door open. Stricter central controls on the economy and culture could in time narrow Poland''s divergence. Nixon''s August visit gave the first direct exchange with Gomułka; the lump sum for nationalization claims is agreed orally. U.S. aid: $95 million in 1957, $98 million in 1958, $103.3 million in 1959. No NSC review needed; the Board concurs.'
     n: '[FRUS 1958–60, X, pt. 2, doc. 99](https://history.state.gov/historicaldocuments/frus1958-60v10p2/d99) (Operations Coordinating Board report; Secret; Bromley Smith''s undated covering memorandum, not printed, says the Board concurred on Mar. 30). Made public: FRUS 1958–60, X, pt. 2 (1993). See [[cal.1960-03-30.transition-and-staff-nsc]]. Names: Gomułka, Nixon.'
@@ -17664,7 +17808,8 @@ entries:
     when: Mar. 31
     date: '1960-03-31'
     place: budapest
-    thread: comecon
+    thread: hungary
+    also: [comecon]
     c: Hungary. The government's decree of partial amnesty for participants in the revolt of 1956, in force the first days of April.
     n: '[FRUS 1958–60, X, pt. 1, doc. 30](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d30) ¶11 (the partial amnesty declared March 31, 1960); [FRUS 1958–60, X, pt. 1, doc. 27](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d27) and n.12 (despatch 551, April 1). Made public: FRUS 1958–60, X, pt. 1 (1993). To check: despatch 551, Department of State, Central Files, 764.00/4–160 (cited by FRUS 1958–60, X, pt. 1, doc. 27 n.12).'
     tags: [a:polity:hu]
@@ -17674,7 +17819,8 @@ entries:
     place:
       - budapest
       - washington
-    thread: comecon
+    thread: hungary
+    also: [comecon]
     c: The Legation in Budapest again reports the continuing executions.
     n: '[FRUS 1958–60, X, pt. 1, doc. 27](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d27) n.6. Made public: FRUS 1958–60, X, pt. 1 (1993). To check: telegram 248, Department of State, Central Files, 764.00 and 764.005 (cited by FRUS 1958–60, X, pt. 1, doc. 27 n.6). See [[cal.1960-03-14.comecon]].'
     tags: [a:place:budapest]
@@ -17966,7 +18112,7 @@ entries:
     date: '1960-03-31'
     place: havana
     thread: cuba
-    also: [comecon]
+    also: [comecon, poland]
     c: Poland and Cuba sign a trade and technical cooperation agreement at Havana.
     n: '[FRUS 1958–60, X, pt. 2, doc. 100](https://history.state.gov/historicaldocuments/frus1958-60v10p2/d100) (n.3: "signed in Havana on March 31"); [FRUS 1958–60, VI, doc. 501](https://history.state.gov/historicaldocuments/frus1958-60v06/d501) (Cabell at the NSC, Apr. 7: reported to provide helicopters). To check: the agreement''s text. See [[cal.1960-04-06.europe-and-the-alliance-4]].'
     tags: [a:polity:pl, a:polity:cu, a:place:havana]

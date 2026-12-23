@@ -228,6 +228,34 @@ def test_save_section_merges_a_change_made_on_disk(mini):
     assert _entry(store.Series(str(mini)), "cal.1961-01-02.x")["n"] == "Note 2, theirs."
 
 
+CUT = "Event one, a first part.{1} A second part.{2}"
+
+
+def test_a_merge_writes_a_lines_cuts_in_the_line(mini):
+    """Dec. 22, 2026: git's merge and the merge with a file changed on disk wrote a cut line as a plain line and a
+    `cuts:` list of offsets; the file holds the marks (store.file_form)."""
+    from tools.bib import merge, store
+    path = mini / "lists" / "cal" / "196101.yaml"
+    text = path.read_text(encoding="utf-8")
+    d = store.load_yaml(str(path))
+    d["entries"][0]["c"] = CUT
+    store.dump_yaml(d, str(path))
+    mine, theirs = store.Series(str(mini)), store.Series(str(mini))      # the file changed under a run
+    for s, i, n in ((mine, "cal.1961-01-02.x", "Note 2, theirs."), (theirs, "cal.1961-01-03.x", "Note 3, ours.")):
+        lst, sec, e = s.get(i)
+        e["n"] = n
+        s.save_section(sec)
+    got = path.read_text(encoding="utf-8")
+    assert CUT in got and "cuts:" not in got and "conflict" not in got
+    base, ours, other = (mini / x for x in ("base.yaml", "ours.yaml", "other.yaml"))      # git's driver
+    base.write_text(text, encoding="utf-8")
+    ours.write_text(got, encoding="utf-8")
+    other.write_text(text.replace("Event 2.", "Event 2, theirs."), encoding="utf-8")
+    assert merge.git_merge_driver(str(base), str(ours), str(other)) == 0
+    got = ours.read_text(encoding="utf-8")
+    assert CUT in got and "cuts:" not in got and "Event 2, theirs." in got and "conflict" not in got
+
+
 def test_save_section_refuses_a_changed_file_that_does_not_load(mini):
     from tools.bib import store
     mine = store.Series(str(mini))

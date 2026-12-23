@@ -2,7 +2,7 @@ Save each file to the Drive folder '1968 series: sources for Claude' under its s
 
 # Procurement: what to fetch by hand
 
-The public-domain materials this environment cannot reach (Cloudflare, AkamaiGHost, captchas, HathiTrust's bot check, the Wayback Machine refused), ranked by what each settles per click. The records, with every address and the reasons each is public domain: `notes/procurement.yaml` (99 items: 39 of Oct. 23, 60 of the batch of Oct. 31 below). Written Oct. 23, 2026, from `notes/leads.md`, `sources/states.yaml`, `./bib audit-cal` (691 dated entries with no primary record) and the hathifile of Oct. 1, 2026. Already procured and left off: OSD vol. V; Nixon, *Six Crises*; Dittmer; Schlesinger, *Robert Kennedy*; Frankum; Miller, *Misalliance*; *Victory in Vietnam*.
+The public-domain materials this environment cannot reach (Cloudflare, AkamaiGHost, captchas, HathiTrust's bot check, the Wayback Machine refused), ranked by what each settles per click. The records, with every address and the reasons each is public domain: `notes/procurement.yaml` (100 items: 39 of Oct. 23, 60 of the batch of Oct. 31 below, 1 of Dec. 23, 2026). Written Oct. 23, 2026, from `notes/leads.md`, `sources/states.yaml`, `./bib audit-cal` (691 dated entries with no primary record) and the hathifile of Oct. 1, 2026. Already procured and left off: OSD vol. V; Nixon, *Six Crises*; Dittmer; Schlesinger, *Robert Kennedy*; Frankum; Miller, *Misalliance*; *Victory in Vietnam*.
 
 **The volumes that would help most.** One run of a script: Johnson's *Daily Diary* (805 days; checks 1,156 entries tagged to Johnson). Single volumes: the *Department of State Bulletin*, vol. 59 (July–Dec. 1968: 27 issues for the daybook, 52 FRUS citations, 4 entries); the *Mississippi Official and Statistical Register*, 1964–68 (21 entries with a Check); *Ohio Election Statistics*, 1959/60–1967/68, bound in one (18); Indiana's *Election Report*, 1962–70 (16); Washington's *Abstract of Votes*, 1960–68 (13, and a lead); Florida's primary tabulations, 1962–72 (11); the Senate Library's *Nomination and Election of the President* (1968: the 1968 conventions lead, a dozen open questions); *Rights in Conflict* (5 entries). Few-volume series: the *Michigan Manual*, 1961–68 (4 vols.: 28 entries with a Check, 7 without a record); the Foreign Relations Committee's *Executive Sessions*, vols. XV–XVIII (3 files: about 15 Gibbons events not entered); the Secretary of Defense's *Annual Reports*, fiscal 1961–68 (3 bound vols.: 4 forces leads). The densest: MACV's *Command Histories*, 1964–68 (about 30 of the 43 field entries without a record, 3 leads), and some 15 folders of Kennedy's National Security Files (about 35 entries of 1960–63).
 
@@ -72,6 +72,8 @@ Also: Supplement No. 16 to the 88th's Data Book is **Tennessee, districts of the
 
 **7. Elsewhere (2 records).** The Miller Center's page for Johnson and Mills, Nov. 12, 1966 (its TLS fails here); the FBI Vault's files on the Liuzzo murder and the King assassination (vault.fbi.gov refuses here).
 
+**8. A gap in a hearing (1 record; tier 3).** Senate Judiciary, *Civil Rights: The President's Program, 1963*, printed pp. 61–92 (the rest of July 17): the Drive copy lacks them and the second Drive copy is the same file; HathiTrust refused this machine; archive.org has none. A library's print or another scan, saved as `sjud-civil-rights-1963-pp61-92.pdf`.
+
 ## Found open: no need to fetch
 
 - USAF *Statistical Digest*, FY 1960–68: archive.org, `DTIC_ADA640757` (1960), `-758` (1961), `-766` (1962), `-752` (1963), `-762` (1964), `-754` (1965), `-763` (1966), `-769` (1967), `-755` (1968). Already read for forces/.
@@ -102,6 +104,8 @@ Not open (borrow-only on archive.org, or not online), ranked by the calendar's c
 10. White, *The Making of the President 1964* (borrow): 26; Sundquist, *Politics and Policy* (borrow): 26; Kabaservice, *Rule and Ruin* (borrow): 26; Carter, *The Politics of Rage* (borrow): 26.
 11. Caro, *The Passage of Power* (none): 24; Herring, *The Secret Diplomacy of the Vietnam War* (none): 21 (the Pentagon Papers' negotiating volumes: Check whether NARA's 2011 release holds them, VI.C).
 12. Would settle leads rather than check cites: Bain and Parris, *Convention Decisions and Voting Records* (2d ed. 1973; borrow: every convention roll call by State); CQ, *National Party Conventions, 1831–1972* (borrow: the apportionments); the *Congressional Staff Directory*, 1965, 1967, 1969 (in copyright; the subcommittees of the 89th–91st); the *Military Balance*, 1959–68 (borrow); Thayer, *War Without Fronts* (borrow: the body count by month); New York's *Legislative Manual*, 1965–66 (borrow: 32 New York Checks); the *Pennsylvania Manual*, 1963–68 (borrow: 14); Guthman and Shulman, *Robert Kennedy in His Own Words* (borrow: the oral history's dates).
+
+- ***CQ Weekly Report*, the issues the Drive lacks** (the eighth session's list, Dec. 22, 2026): Aug. 12, 19 and 26, 1960; every regular issue of 1962 (only the supplements of May 4, Oct. 5 and Oct. 26 are there); January to October 1963. Folder "Congressional Quarterly". The reading, in sequence, comes to a stop at the end of 1961 without them.
 
 ## Not mapped
 

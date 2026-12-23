@@ -1202,6 +1202,13 @@ entries:
       - 1964-09-05T10:00Z
     time_band: afternoon
     time_zone: Asia/Shanghai
+  - id: cal.1964-09-05.soviet-union-agriculture
+    when: By Sept. 5
+    date: '1964-09-05'
+    thread: soviet-union-agriculture
+    c: A decree of the Central Committee and the Council of Ministers organizes egg and poultry-meat production on an industrial basis, with a new body, Gosptitseprom of the USSR, to be set up.
+    n: '[[w.khrushchev-1964-stenogrammy]], 454–55 nn.63–64 (Pravda, Sept. 5, 1964). To check: the decree, Pravda, Sept. 5, 1964. Check: the day of the decree.'
+    tags: [polity:ussr, ok:fields-place]
   - id: cal.1964-09-06.vietnam
     when: Sept. 6
     date: '1964-09-06'
@@ -1732,7 +1739,7 @@ entries:
     when: Sept. 8
     date: '1964-09-08'
     thread: china-mao-foreign
-    also: [china-liu, china-zhou-foreign, china-foreign, comecon]
+    also: [china-liu, china-zhou-foreign, china-foreign, comecon, bulgaria]
     follows:
       - cal.1964-09-08.china-leadership-2
     c: Mao, Liu Shaoqi 刘少奇, Zhu De 朱德 and Zhou Enlai 周恩来 telegraph Todor Zhivkov and Georgi Traĭkov on the twentieth anniversary of Bulgaria's socialist revolution.
@@ -1759,6 +1766,7 @@ entries:
     date: '1964-09-08'
     place: peking
     thread: china-foreign
+    also: [romania]
     follows:
       - cal.1964-09-08.china-leadership-4
       - cal.1964-09-08.china-leadership-8
@@ -1808,7 +1816,7 @@ entries:
     when: Sept. 8
     date: '1964-09-08'
     thread: china-foreign
-    also: [comecon]
+    also: [comecon, bulgaria]
     follows:
       - cal.1964-09-08.china-leadership-7
     c: Chen Yi 陈毅 cables Ivan Bashev, Bulgaria's Foreign Minister, on the twentieth anniversary of Bulgaria's socialist revolution.
@@ -1835,7 +1843,7 @@ entries:
     when: Sept. 8
     date: '1964-09-08'
     thread: china-foreign
-    also: [comecon]
+    also: [comecon, bulgaria]
     follows:
       - cal.1964-09-08.china-leadership-7
       - cal.1964-09-08.china-leadership-8
@@ -2941,7 +2949,7 @@ entries:
     when: Sept. 14
     date: '1964-09-14'
     thread: china-liu
-    also: [china-organization]
+    also: [china-organization, china-health]
     c: 'Liu Shaoqi writes on a letter signed "a group of women nurses," which reports that a leading cadre at the Beidaihe sanatorium for China''s coal miners practised privilege during a long convalescence: "to be handled by the All-China Federation of Trade Unions and the Ministry of Coal Industry. By the Center''s decision all full-time doctors and nurses of senior cadres are withdrawn without exception."'
     n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 602–603 (Sept. 14, 1964). Made public: 1996. To check: the letter of the women nurses and Liu''s note (cited by [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 602–603). Names: Liu Shaoqi.'
     tags: [polity:prc, name:liu-shaoqi, vis:only:prc, a:place:beidaihe, a:polity:prc]
@@ -3246,6 +3254,22 @@ entries:
     c: 'The Cabinet Room, after the luncheon at State. Rusk, McNamara and McGeorge Bundy report to Johnson its decisions on China''s bomb: no unprovoked unilateral U.S. military action against its nuclear plants now; joint action with the Soviets to be explored, Rusk to sound Dobrynin very privately; any overflight of the test sites better made in a plane of a kind not declassified. McCone has left. Johnson approves; Rusk now means to consult Dobrynin promptly.'
     n: '[FRUS 1964–68, XXX: China, doc. 49](https://history.state.gov/historicaldocuments/frus1964-68v30/d49) (Bundy''s memorandum for the record, Sept. 15, 1964, Top Secret, Sensitive: "later" than the luncheon; the decisions "reported to the President in the Cabinet Room, and he indicated his approval"; McCone had left "at a time when we thought the President would not be able to join us"). Made public: FRUS 1964–68, XXX (1998). See [[cal.1964-09-15.china]]. The order: after [[cal.1964-09-15.china]], Bundy''s memorandum ("later"). Names: Johnson, Rusk, McNamara, Bundy, McCone, Dobrynin. Check: the hour; the memorandum gives none.'
     tags: [polity:us, name:johnson-lyndon-b, name:rusk-dean, name:mcnamara-robert-s, name:bundy-mcgeorge, name:mccone-john-a, name:dobrynin-anatoly, ok:fields-time, a:polity:prc]
+  - id: cal.1964-09-15.soviet-union
+    when: Sept. 15–22
+    date: '1964-09-15'
+    thread: soviet-union
+    also: [egypt]
+    c: 'Ali Sabri, premier of the UAR, in the Soviet Union, Sept. 15–22: received by Khrushchev in the Kremlin, a visit to Uzbekistan, and a contract signed for farm machinery on easy terms, to open thousands of hectares of new land.'
+    n: '[[w.khrushchev-1964-stenogrammy]], 172 (Khrushchev to the Japanese, Oct. 3: the premier was just here; the contract), and n.42. Names: Khrushchev, Sabri. Check: the day of the contract, and whether the press printed it at the time.'
+    tags: [name:khrushchev-nikita-s, name:ali-sabri, polity:ussr, polity:uar, ok:fields-place]
+  - id: cal.1964-09-15.japan
+    when: Sept. 15
+    date: '1964-09-15'
+    thread: japan
+    also: [soviet-union]
+    c: Khrushchev and Mikoyan receive the Japanese Diet delegation of Fukunaga Kenji on its tour of the Soviet Union (Sept. 4–16); Khrushchev recalls on Oct. 3 that he had inspected ground weapons the day before.
+    n: '[[w.khrushchev-1964-stenogrammy]], 175 (Khrushchev, Oct. 3), and nn.36, 46 (the delegation; the talk of Sept. 15). Names: Khrushchev, Mikoyan, Fukunaga. Check: the record of the talk; whether the press printed it at the time.'
+    tags: [name:khrushchev-nikita-s, name:mikoyan-anastas, name:fukunaga-kenji, polity:ussr, polity:jp, ok:fields-place]
   - id: cal.1964-09-16.elections-1964
     when: Sept. 16
     date: '1964-09-16'
@@ -3484,6 +3508,8 @@ entries:
     date: '1964-09-17'
     thread: china-mao-foreign
     also: [soviet-union, china-foreign]
+    follows:
+      - cal.1964-09-15.japan
     c: 'Mao, for Liu Shaoqi 刘少奇, Zhou Enlai, Peng Zhen 彭真, Zhu De 朱德 and Chen Yi 陈毅, on a Foreign Ministry paper on Khrushchev''s attack on him in a talk with a Japanese parliamentary delegation on Sept. 15: the same old words as last time; threat as defense; fierce outside, faint within; most of the world''s opinion disagrees.'
     n: '[[w.jianguo-yilai-mao-zedong]], XVII, 359 (Sept. 17, 1964). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). To check: Foreign Ministry, paper on Khrushchev''s attacks on Mao Zedong in his talk with a Japanese parliamentary delegation, Sept. 15, 1964 (cited by [[w.jianguo-yilai-mao-zedong]], XVII, 359 n.1). Names: Mao Zedong, Liu Shaoqi, Zhou Enlai, Peng Zhen, Zhu De, Chen Yi, Khrushchev. Check: whether the first edition ([[w.zedong-jianguo-yilai-mao-zedong]], printed for internal circulation) printed it, and in which volume.'
     src:
@@ -3708,10 +3734,11 @@ entries:
   - id: cal.1964-09-18.soviet-union-leadership
     when: Sept. 18
     date: '1964-09-18'
+    place: moscow
     thread: soviet-union-leadership
-    c: 'Khrushchev with some Presidium members and Central Committee staff on the plenum and on managing agriculture. Yefremov, for the Bureau for the RSFSR, lays out a draft scheme from Khrushchev''s note: the kolkhoz and sovkhoz production directorates stay apart; production not torn from procurement; one directorate for each product.'
-    n: '[[w.khrushchev-1964-stenogrammy]], 114–32 (doc. 18, the unedited stenogram). Made public: 2007. Names: Khrushchev. Check: who of the Presidium were present; the stenogram heads Yefremov, Polyakov and Khrushchev among the speakers.'
-    tags: [name:khrushchev-nikita-s, polity:ussr, vis:only:ussr]
+    c: 'Khrushchev with some Presidium members and Central Committee staff on the plenum and on managing agriculture, in his office at the Council of Ministers: Polyansky, Voronov, Yefremov, Polyakov, Kalchenko, Konotop, Matskevich, Shevchenko and others. Yefremov, for the Bureau for the RSFSR, lays out a draft scheme from Khrushchev''s note: the kolkhoz and sovkhoz production directorates stay apart; production not torn from procurement; one directorate for each product.'
+    n: '[[w.khrushchev-1964-stenogrammy]], 114–32 (doc. 18, the unedited stenogram), 458 (those present, n.110; RGANI, f. 52, op. 1, d. 654, l. 132 verso). Made public: 2007. Names: Khrushchev, Polyansky, Voronov, Yefremov, Polyakov, Kalchenko, Konotop, Matskevich, Shevchenko.'
+    tags: [name:khrushchev-nikita-s, polity:ussr, vis:only:ussr, name:polyansky-dmitri-s, name:voronov-gennady-i, name:l-n-yefremov, name:v-i-polyakov, name:n-t-kalchenko, name:konotop, name:matskevich-vladimir-v, name:a-s-shevchenko]
   - id: cal.1964-09-18.china-leadership
     when: Sept. 18
     date: '1964-09-18'
@@ -3782,6 +3809,144 @@ entries:
     c: A 2d Air Division regulation makes the limits on McCreery's command part of the deputy commander's organization and mission; it leaves him control of any USAF unit in Thailand supporting air operations in Laos.
     n: '[[w.anthony-war-in-northern-laos]], 132 ("soon"; the day from the regulation n.115 gives, "Organization and Mission-Field, Deputy Commander, 2d Air Division, Thailand," Sept. 18, 1964). To check: 2d ADR, "Organization and Mission-Field, Deputy Commander, 2d Air Division, Thailand," Sept. 18, 1964 (cited by [[w.anthony-war-in-northern-laos]], 132 n.115). Names: McCreery. Check: the day. Check: the place.'
     tags: [name:jack-h-mccreery, a:polity:th, a:polity:la]
+  - id: cal.1964-09-18.soviet-union-leadership-2
+    when: Sept. 18
+    date: '1964-09-18'
+    thread: soviet-union-agriculture
+    part_of: cal.1964-09-18.soviet-union-leadership
+    c: Polyansky proposes union-republic institutes; Khrushchev wants research institutes under the republics, the poultry institutes, "parasites", abolished and pay for academic degrees ended, as a bribe of Stalin's; union bodies only to coordinate. Hungary bought hatching eggs from West Germany. Yefremov speaks of the Russian republic's trusts for oil crops, potatoes and vegetables.
+    n: '[[w.khrushchev-1964-stenogrammy]], 116–18 (doc. 18). Made public: 2007. Names: Khrushchev, Polyansky, Yefremov.'
+    tags: [name:khrushchev-nikita-s, name:polyansky-dmitri-s, name:l-n-yefremov, polity:ussr, vis:only:ussr]
+  - id: cal.1964-09-18.soviet-union-leadership-3
+    when: Sept. 18
+    date: '1964-09-18'
+    thread: soviet-union-agriculture
+    follows:
+      - cal.1964-09-18.soviet-union-leadership-6
+    part_of: cal.1964-09-18.soviet-union-leadership
+    c: 'Khrushchev: specialist advisers in place of inspectors, as in Denmark or the United States; the collective farm and state farm relation to come before the plenum, with their prices and specialization; output per worker is six times below America''s in collective farms, three times in state farms; unprofitable farms in Georgia, Armenia, the Carpathians and Polesye should be closed; 130 million hectares, 80 million tons of fertilizer and yields of 16–17 centners.'
+    n: '[[w.khrushchev-1964-stenogrammy]], 121–25 (doc. 18). Made public: 2007. Names: Khrushchev.'
+    tags: [name:khrushchev-nikita-s, polity:ussr, vis:only:ussr, ok:fields-place]
+  - id: cal.1964-09-18.soviet-union-leadership-4
+    when: Sept. 18
+    date: '1964-09-18'
+    thread: soviet-union-agriculture
+    follows:
+      - cal.1964-09-18.soviet-union-leadership-8
+    part_of: cal.1964-09-18.soviet-union-leadership
+    c: 'Yefremov: abolish the Russian ministry of production and procurement; a council or collegium for farm output is debated, and specialization for Soyuzselkhoztekhnika, with computers for farm accounts. Konotop: the Moscow oblast''s egg needs will be met by 25 poultry factories and 19 farms by 1970; after the Aug. 1 talk all farms were checked. Khrushchev praises irrigated cabbage and potatoes and Kuznetsov''s maize: "our leap", not the Chinese one.'
+    n: '[[w.khrushchev-1964-stenogrammy]], 125–29 (doc. 18). Made public: 2007. Names: Khrushchev, Yefremov, Konotop.'
+    tags: [name:khrushchev-nikita-s, name:l-n-yefremov, name:konotop, polity:ussr, vis:only:ussr, ok:name-untagged, ok:fields-place]
+  - id: cal.1964-09-18.soviet-union-leadership-5
+    when: Sept. 18
+    date: '1964-09-18'
+    thread: soviet-union-agriculture
+    follows:
+      - cal.1964-09-18.soviet-union-leadership-9
+    part_of: cal.1964-09-18.soviet-union-leadership
+    c: 'Khrushchev: cooperate with Ukraine on cucumbers and processing; make compost under cost accounting; Matskevich to head the cattle directorate; Voronov would keep milk and meat apart; Garst is no genius. Eisenhower once gave him a beef heifer, an admiral two heifers and a bull.'
+    n: '[[w.khrushchev-1964-stenogrammy]], 129–32 (doc. 18). Made public: 2007. Names: Khrushchev, Voronov, Matskevich, Eisenhower, Garst.'
+    tags: [name:khrushchev-nikita-s, name:voronov-gennady-i, name:matskevich-vladimir-v, name:eisenhower-dwight-d, name:garst, polity:ussr, vis:only:ussr, ok:fields-place]
+  - id: cal.1964-09-18.soviet-union-leadership-6
+    when: Sept. 18
+    date: '1964-09-18'
+    thread: soviet-union-agriculture
+    follows:
+      - cal.1964-09-18.soviet-union-leadership-2
+    part_of: cal.1964-09-18.soviet-union-leadership
+    c: 'Khrushchev mocks Professor Tretyakov and his son, a candidate of science six years, and says partisans were given degrees for war service; Polyakov: Volovchenko said Canada pays nothing for a title. Poultry science should sit at Borki near Kharkov or in the Crimea; the oil-crop committee under Korniyets should be given charge of sunflower seed, fertilizer and contracting; no larger production directorates.'
+    n: '[[w.khrushchev-1964-stenogrammy]], 116–18 (doc. 18). Made public: 2007. Names: Khrushchev, Polyakov, Korniyets, Volovchenko, Tretyakov.'
+    tags: [name:khrushchev-nikita-s, name:v-i-polyakov, name:korniyets, name:volovchenko, name:tretyakov, polity:ussr, vis:only:ussr]
+  - id: cal.1964-09-18.soviet-union-leadership-7
+    when: Sept. 18
+    date: '1964-09-18'
+    thread: soviet-union-agriculture
+    follows:
+      - cal.1964-09-18.soviet-union-leadership-3
+    part_of: cal.1964-09-18.soviet-union-leadership
+    c: 'Khrushchev: potato directorates should advise as Danish ones do; a sovkhoz director at a horse farm is writing a dissertation; a shepherd earns 200 rubles, he said nothing to the director. At the Chapaev kolkhoz near Volgograd the chairman would not turn sovkhoz, his members earning more; the bank account for a three-story school shows money nowhere to go.'
+    n: '[[w.khrushchev-1964-stenogrammy]], 121–22 (doc. 18). Made public: 2007. Names: Khrushchev.'
+    tags: [name:khrushchev-nikita-s, polity:ussr, vis:only:ussr, ok:fields-place]
+  - id: cal.1964-09-18.soviet-union-leadership-8
+    when: Sept. 18
+    date: '1964-09-18'
+    thread: soviet-union-agriculture
+    follows:
+      - cal.1964-09-18.soviet-union-leadership-7
+    part_of: cal.1964-09-18.soviet-union-leadership
+    c: 'Khrushchev: the collective farm is a cooperative with no free market, so prices must follow average costs, as once decided; America has 12 percent of workers in farming, the Soviet Union 40 or 50; 5 billion poods of grain are needed; he signed the poultry decision without reading all of it. Kalchenko: Polesye too has unprofitable farms; Voronov: northern kolkhozes were made sovkhozes.'
+    n: '[[w.khrushchev-1964-stenogrammy]], 122–25 (doc. 18). Made public: 2007. Names: Khrushchev, Kalchenko, Voronov.'
+    tags: [name:khrushchev-nikita-s, name:n-t-kalchenko, name:voronov-gennady-i, polity:ussr, vis:only:ussr, ok:fields-place]
+  - id: cal.1964-09-18.soviet-union-leadership-9
+    when: Sept. 18
+    date: '1964-09-18'
+    thread: soviet-union-agriculture
+    follows:
+      - cal.1964-09-18.soviet-union-leadership-4
+    part_of: cal.1964-09-18.soviet-union-leadership
+    c: 'Khrushchev: Selkhoztekhnika''s Yezhevsky must not be cut from Volovchenko; accounts should be mechanized. Konotop: since the 1958 resolution the Moscow oblast has specialized; it got 15 tons of early potatoes. Khrushchev: a new potato gave 40 tons at his dacha against Lorkh''s 24; cabbage irrigated yields three times more; he had meant to telephone Konotop to praise his maize.'
+    n: '[[w.khrushchev-1964-stenogrammy]], 126–28 (doc. 18). Made public: 2007. Names: Khrushchev, Konotop, Volovchenko, Lorkh.'
+    tags: [name:khrushchev-nikita-s, name:konotop, name:volovchenko, polity:ussr, vis:only:ussr, ok:fields-place, name:lorkh]
+  - id: cal.1964-09-18.soviet-union-leadership-10
+    when: Sept. 18
+    date: '1964-09-18'
+    thread: soviet-union-agriculture
+    follows:
+      - cal.1964-09-18.soviet-union-leadership-5
+    part_of: cal.1964-09-18.soviet-union-leadership
+    c: 'Konotop: 19 brand shops for farm produce, as charged, show good results, and vegetables need processing and storage. Khrushchev: no cucumbers came to the Moscow oblast last year; tomato paste as his mother made; Tsedenbal once told him his people eat only meat; Mikoyan''s telegrams and a Starozhuk used to instruct Ukraine on sugar beet; fodder beet is not worth the cost, as Anashin first showed him.'
+    n: '[[w.khrushchev-1964-stenogrammy]], 129–30 (doc. 18). Made public: 2007. Names: Khrushchev, Konotop, Tsedenbal, Mikoyan, Anashin.'
+    tags: [name:khrushchev-nikita-s, name:konotop, name:tsedenbal, name:mikoyan-anastas, name:anashin, polity:ussr, vis:only:ussr, ok:fields-place]
+  - id: cal.1964-09-18.soviet-union-leadership-11
+    when: Sept. 18
+    date: '1964-09-18'
+    thread: soviet-union-agriculture
+    follows:
+      - cal.1964-09-18.soviet-union-leadership-10
+    part_of: cal.1964-09-18.soviet-union-leadership
+    c: 'Khrushchev: he has sown maize at his dacha since 1949 without a bad crop; the cattle directorate should run artificial insemination and answer for milk fat; dairy-and-meat cattle for most zones, meat cattle for Kalmykia and Turgai steppe; Voronov: the English breed is the best in the world; Khrushchev: tsarist landlords raised beef because their estates were in Europe, and Siberia now drinks milk.'
+    n: '[[w.khrushchev-1964-stenogrammy]], 131–32 (doc. 18). Made public: 2007. Names: Khrushchev, Voronov.'
+    tags: [name:khrushchev-nikita-s, name:voronov-gennady-i, polity:ussr, vis:only:ussr]
+  - id: cal.1964-09-18.soviet-union-agriculture
+    when: Sept. 18
+    date: '1964-09-18'
+    thread: soviet-union-agriculture
+    follows:
+      - cal.1964-09-18.soviet-union-leadership-6
+    part_of: cal.1964-09-18.soviet-union-leadership
+    c: 'Polyansky: a head institute in Ukraine serves five to seven republics. Khrushchev fears all would move to Moscow; scientists belong at the poultry works. Yefremov: degrees come easier in farm science. Polyakov expects scientists to resist. Yefremov would set oblast directorates with specialist advisers and no grain trust. Khrushchev: a pig adviser over fifteen kolkhozes would idle; inspectors only orate; an oblast could be one directorate. Polyakov shows Kiev''s scheme of 12 to 16 units; Khrushchev: one with a plough, twenty with spoons.'
+    n: '[[w.khrushchev-1964-stenogrammy]], 116–18 (doc. 18). Made public: 2007. Names: Khrushchev, Polyansky, Yefremov, Polyakov.'
+    tags: [name:khrushchev-nikita-s, name:polyansky-dmitri-s, name:l-n-yefremov, name:v-i-polyakov, polity:ussr, vis:only:ussr, ok:fields-place]
+  - id: cal.1964-09-18.soviet-union-agriculture-2
+    when: Sept. 18
+    date: '1964-09-18'
+    thread: soviet-union-agriculture
+    follows:
+      - cal.1964-09-18.soviet-union-leadership-7
+    part_of: cal.1964-09-18.soviet-union-leadership
+    c: 'Khrushchev, on Lipetsk''s eleven directorates: a potato directorate should contract, supply seed and advise, as Lorkh might lecture a week and Danish advisers are paid by farmers. Polyakov calls this a root question; Polyansky warns that merging must not hurt production. Khrushchev: farm pay must neither outrun nor trail industry''s; a minimum of 110 to 80 workdays a year was a disaster. Kosternichenko, the Chapaev chairman, was wanted to head a directorate, but his farmers would not let him go.'
+    n: '[[w.khrushchev-1964-stenogrammy]], 121–24 (doc. 18). Made public: 2007. Names: Khrushchev, Polyansky, Polyakov, Lorkh, Kosternichenko.'
+    tags: [name:khrushchev-nikita-s, name:polyansky-dmitri-s, name:v-i-polyakov, name:lorkh, name:kosternichenko, polity:ussr, vis:only:ussr, ok:fields-place]
+  - id: cal.1964-09-18.soviet-union-agriculture-3
+    when: Sept. 18
+    date: '1964-09-18'
+    thread: soviet-union-agriculture
+    follows:
+      - cal.1964-09-18.soviet-union-leadership-8
+    part_of: cal.1964-09-18.soviet-union-leadership
+    c: 'Yefremov: the Presidium sent Pak''s poultry draft back. Khrushchev: do not blame Pak; each republic should draw up its own, and state farms made of losing kolkhozes be closed; Voronov says that is being done. Polyansky: the union procurement committee stays, with no production ministry. Khrushchev prefers a collegium to a council or minister. Voronov: staff are 5,000 short; Khrushchev: you set out to employ more. Khrushchev: Lipetsk has 26 units, too many; Svetlichny''s mixed farm keeps its machines busy.'
+    n: '[[w.khrushchev-1964-stenogrammy]], 124–27 (doc. 18). Made public: 2007. Names: Khrushchev, Yefremov, Pak, Polyansky, Voronov, Svetlichny.'
+    tags: [name:khrushchev-nikita-s, name:l-n-yefremov, name:a-a-pak, name:polyansky-dmitri-s, name:voronov-gennady-i, name:svetlichny, polity:ussr, vis:only:ussr, ok:fields-place]
+  - id: cal.1964-09-18.soviet-union-agriculture-4
+    when: Sept. 18
+    date: '1964-09-18'
+    thread: soviet-union-agriculture
+    follows:
+      - cal.1964-09-18.soviet-union-leadership-11
+    part_of: cal.1964-09-18.soviet-union-leadership
+    c: 'Khrushchev: irrigate 30 percent of the fields, potatoes to give 150 centners dry and 400 watered, cabbage 600 to 700; his dacha''s new potato gave 40 tons against Lorkh''s 24; a small union staff should organize, not manage; where maize fails, clover or kohlrabi; copying abroad is dangerous. Matskevich: his cattle structure needs large changes. Khrushchev would test Garst''s method with a pencil; Swedish and Danish cows give 200 kilograms of fat; milk powder carries 1,000 kilometers; miners wished for a hen giving lard, eggs and vodka.'
+    n: '[[w.khrushchev-1964-stenogrammy]], 127–32 (doc. 18). Made public: 2007. Names: Khrushchev, Matskevich, Garst.'
+    tags: [name:khrushchev-nikita-s, name:matskevich-vladimir-v, name:garst, polity:ussr, vis:only:ussr, ok:fields-place, ok:name-untagged]
   - id: cal.1964-09-19.elections-1964
     when: Sept. 19
     date: '1964-09-19'
@@ -4147,6 +4312,14 @@ entries:
     c: Zhu De 朱德 meets S. F. de Silva 斯·弗·德席尔瓦, Ceylon's new Ambassador.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1917. The order: after [[cal.1964-09-20.china-leadership-5]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1917, its order on the page). Made public: [[w.zhu-de-nianpu-xinbian]], III, 1917 (2016; marking not seen). Names: Zhu De.'
     tags: [polity:prc, polity:lk, name:zhu-de, a:polity:lk]
+  - id: cal.1964-09-20.france
+    when: Sept. 20–Oct. 16
+    date: '1964-09-20'
+    thread: france
+    also: [latin-america]
+    c: 'De Gaulle''s tour of South America, Sept. 20–Oct. 16: Venezuela, Colombia, Ecuador, Peru, Bolivia, Chile, Argentina, Paraguay, Uruguay, Brazil.'
+    n: '[[w.gaulle-discours-et-messages-vol]], xxii. Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
   - id: cal.1964-09-21.vietnam-saigon
     when: Sept. 21
     date: '1964-09-21'
@@ -4508,7 +4681,7 @@ entries:
     date: '1964-09-22'
     thread: soviet-union-leadership
     c: 'Khrushchev on the draft main lines of the economy for 1966–70, stenographed. Starovsky''s remarks sound: the fifteen years to 1980 in the Program to be cut into two plans, of seven years and eight, or eight and seven. The weight to consumer goods, with the means of production serving them; scientists to compare output with foreign firms'' and a plan made to buy equipment and licenses; his dictated text on chemistry to replace the old one in the minutes.'
-    n: '[[w.khrushchev-1964-stenogrammy]], 133–40 (doc. 19, the unedited stenogram). Made public: 2007. Names: Khrushchev. Check: Gorelyad and Ustinov are named in his remarks; the speakers before him not read.'
+    n: '[[w.khrushchev-1964-stenogrammy]], 133–40 (doc. 19, the unedited stenogram). Made public: 2003. Names: Khrushchev. Check: the stenogram begins after Goreglyad''s and Ustinov''s opening remarks (n.120).'
     tags: [name:khrushchev-nikita-s, polity:ussr, vis:only:ussr]
   - id: cal.1964-09-22.soviet-union-leadership-2
     when: Sept. 22
@@ -4558,7 +4731,7 @@ entries:
     time: 1964-09-22T06:30Z
     place: peking
     thread: china-zhou-foreign
-    also: [middle-east, china-foreign]
+    also: [middle-east, china-foreign, syria]
     c: 'Zhou receives Syria''s new ambassador Hilal Raslan.{1} The Arab summit just ended (Alexandria, Sept. 5–11: welcomed the PLO, backed its army, set up a joint Arab command) settled some questions and left others. China in principle supports the Palestine Arabs'' right to return to their homes.{2}'
     n: '[[w.zhou-enlai-nianpu-1949]], II, 669–70 (Sept. 22, 1964); [[w.zhou-enlai-waijiao-huodong]], 416 (Sept. 22, 1964; 下午2时30分, 人民大会堂福建厅, 叙利亚新任驻华大使希拉勒·拉斯兰). Made public: [[w.zhou-enlai-waijiao-huodong]], 416 (1993; marking not seen). Names: Zhou Enlai, Hilal Raslan.'
     src:
@@ -4644,6 +4817,64 @@ entries:
     c: Zhu De 朱德 at a meeting Mao Zedong 毛泽东 presides over.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1917. Made public: 2016. Names: Zhu De, Mao Zedong.'
     tags: [polity:prc, ok:fields-place, name:zhu-de, name:mao-zedong, vis:only:prc]
+  - id: cal.1964-09-22.soviet-union-leadership-3
+    when: Sept. 22
+    date: '1964-09-22'
+    thread: soviet-union-leadership
+    part_of: cal.1964-09-22.soviet-union-leadership
+    c: 'Khrushchev: engines last 500 hours against 2,500 to 3,000 in England (after he frightened Dementyev, one ran 7,000 on the test stand), and Sweden''s diesels 5,000; design bureaus to be strengthened; Starovsky to assemble an objective group and be the barometer, and to keep his deputy Volodarsky, whom others are luring away; continuous casting (Rudakov: 2 million tons); Goreglyad reports quarrels with the republics over building times, which Khrushchev would criticize in print.'
+    n: '[[w.khrushchev-1964-stenogrammy]], 135–36 (doc. 19). Made public: 2003. Names: Khrushchev, Starovsky, Goreglyad, Dementyev, Rudakov, Volodarsky.'
+    tags: [name:khrushchev-nikita-s, name:v-n-starovsky, name:a-a-goreglyad, name:p-v-dementyev, name:a-p-rudakov, name:volodarsky, polity:ussr, vis:only:ussr]
+  - id: cal.1964-09-22.soviet-union-leadership-4
+    when: Sept. 22
+    date: '1964-09-22'
+    thread: soviet-union-leadership
+    follows:
+      - cal.1964-09-22.soviet-union-leadership-6
+    part_of: cal.1964-09-22.soviet-union-leadership
+    c: 'Rudakov proposes deciding between plans of five, seven or eight years; Ustinov says housing will reach eight square meters a head by 1970, not the ten to twelve promised. Khrushchev: hold back housing in Moscow, Leningrad and Kiev for kindergartens and free meals; start on five years, then go to seven, as he told Ulbricht to take a seven-year plan instead of a two-year one. The North''s entry fee for cooperatives falls from 40 to 30 percent; Goreglyad: a square meter cost 142.80 rubles in 1963.'
+    n: '[[w.khrushchev-1964-stenogrammy]], 137–38 (doc. 19). Made public: 2003. Names: Khrushchev, Rudakov, Ustinov, Goreglyad, Ulbricht.'
+    tags: [name:khrushchev-nikita-s, name:a-p-rudakov, name:ustinov-dmitriy-f, name:a-a-goreglyad, name:ulbricht-walter, polity:ussr, vis:only:ussr, ok:fields-place]
+  - id: cal.1964-09-22.soviet-union-leadership-5
+    when: Sept. 22
+    date: '1964-09-22'
+    thread: soviet-union-leadership
+    follows:
+      - cal.1964-09-22.soviet-union-leadership-7
+    part_of: cal.1964-09-22.soviet-union-leadership
+    c: 'Khrushchev: Japan''s vinylon makers have stopped in favor of polypropylene; Hammer handed him, at a reception, a letter and list offering chemical equipment plants through European firms, passed to the Ministry of Foreign Trade; Ustinov to pursue it; he calls Hammer a very talented man and recounts Hammer''s stories of Lenin and Ford.'
+    n: '[[w.khrushchev-1964-stenogrammy]], 138–39 (doc. 19). Made public: 2003. Names: Khrushchev, Hammer, Ustinov. Check: the day of the reception.'
+    tags: [name:khrushchev-nikita-s, name:armand-hammer, name:ustinov-dmitriy-f, polity:ussr, vis:only:ussr, ok:fields-place, ok:name-untagged]
+  - id: cal.1964-09-22.soviet-union-leadership-6
+    when: Sept. 22
+    date: '1964-09-22'
+    thread: soviet-union-leadership
+    follows:
+      - cal.1964-09-22.soviet-union-leadership-3
+    part_of: cal.1964-09-22.soviet-union-leadership
+    c: 'Khrushchev: many doctorates are got through family friends; Strokin knows the diesel question; Japan, like Italy, rose by buying licenses; after years of being held back on oxygen converters, he finds Boiko''s figures against them false; Ministers who will not change should be replaced, Orlov warned about wasting funds; Ustinov reports a commission to choose one continuous-casting type; Khrushchev had watched a newsreel of it and not understood it.'
+    n: '[[w.khrushchev-1964-stenogrammy]], 135–37 (doc. 19). Made public: 2003. Names: Khrushchev, Strokin, Boiko, Orlov, Ustinov.'
+    tags: [name:khrushchev-nikita-s, name:i-i-strokin, name:v-e-boiko, name:g-m-orlov, name:ustinov-dmitriy-f, polity:ussr, vis:only:ussr, ok:fields-place]
+  - id: cal.1964-09-22.soviet-union-leadership-7
+    when: Sept. 22
+    date: '1964-09-22'
+    thread: soviet-union-leadership
+    follows:
+      - cal.1964-09-22.soviet-union-leadership-4
+    part_of: cal.1964-09-22.soviet-union-leadership
+    c: 'Khrushchev: the country has built three Moscows in housing; he will come on Saturday, and they may meet again before his leave. Demichev''s deputy went to Japan to see vinylon made, and Khrushchev had criticized buying a urea plant first; scientists promise a vinylon plant from Leningrad that in ten years has not appeared; buying would give it in three.'
+    n: '[[w.khrushchev-1964-stenogrammy]], 137–39 (doc. 19). Made public: 2003. Names: Khrushchev, Demichev.'
+    tags: [name:khrushchev-nikita-s, name:demichev-pyotr-n, polity:ussr, vis:only:ussr, ok:fields-place]
+  - id: cal.1964-09-22.soviet-union-leadership-8
+    when: Sept. 22
+    date: '1964-09-22'
+    thread: soviet-union-leadership
+    follows:
+      - cal.1964-09-22.soviet-union-leadership-7
+    part_of: cal.1964-09-22.soviet-union-leadership
+    c: 'Khrushchev also: design bureaus keep mediocrities, as old players take young parts; engineer-economists should give warning, as Fedorenko writes; buy abroad rather than wait on laboratories; a forest-chemical works in the taiga needs a club and theater; diesel design is scattered and the economic council should watch it; chemistry accumulates funds fastest; vinylon wants a technical verdict, and he asks to see the list of purchases. Goreglyad puts housing at 143 rubles a square meter; Khrushchev says showing a cut would mislead.'
+    n: '[[w.khrushchev-1964-stenogrammy]], 135–39 (doc. 19). Made public: 2003. Names: Khrushchev, Goreglyad.'
+    tags: [name:khrushchev-nikita-s, name:a-a-goreglyad, polity:ussr, vis:only:ussr, ok:fields-place]
   - id: cal.1964-09-23.mississippi
     when: Sept. 23
     date: '1964-09-23'
@@ -5351,9 +5582,9 @@ entries:
     when: Sept. 26
     date: '1964-09-26'
     thread: soviet-union-leadership
-    c: 'Khrushchev''s outline for a speech on planning, discussed with Kosygin, Ustinov, Rudakov, Gorelyad, Lebedev and Troyanovsky: give up five-year plans for longer ones, since the big works no longer fit five years; the Program leaves fifteen years to 1980, to be cut into eight and seven. Kosygin: ten years, five of operating plan and five of forecast. Khrushchev: eight, since ten would show the miscalculations sooner.'
-    n: '[[w.khrushchev-1964-stenogrammy]], 142–50 (doc. 21, the unedited stenogram; the Presidium''s record of the same morning, p. 142, Gorelyad''s report on the draft plan); [[w.khrushchev-dva-tsveta-vremeni]], II, 747–54 (VIII, doc. 24, the outline). Made public: 2007. See [[cal.1964-09-25.soviet-union]]. Names: Khrushchev, Kosygin, Ustinov.'
-    tags: [name:khrushchev-nikita-s, name:kosygin-aleksei, name:ustinov-dmitriy-f, polity:ussr, vis:only:ussr]
+    c: 'Khrushchev''s outline for a speech on planning, discussed with Kosygin, Ustinov, Rudakov, Goreglyad, Lebedev and Troyanovsky: give up five-year plans for longer ones, since the big works no longer fit five years; the Program leaves fifteen years to 1980, to be cut into eight and seven. Kosygin: ten years, five of operating plan and five of forecast. Khrushchev: eight, since ten would show the miscalculations sooner.'
+    n: '[[w.khrushchev-1964-stenogrammy]], 142–50 (doc. 21, the unedited stenogram; the Presidium''s record of the same morning, p. 142, Goreglyad''s report on the draft plan); [[w.khrushchev-dva-tsveta-vremeni]], II, 747–54 (VIII, doc. 24, the outline). Made public: 2007. See [[cal.1964-09-25.soviet-union]]. Names: Khrushchev, Kosygin, Ustinov, Goreglyad.'
+    tags: [name:khrushchev-nikita-s, name:kosygin-aleksei, name:ustinov-dmitriy-f, polity:ussr, vis:only:ussr, name:a-a-goreglyad]
   - id: cal.1964-09-26.china-leadership
     when: Sept. 26
     date: '1964-09-26'
@@ -5383,7 +5614,7 @@ entries:
     when: Sept. 26
     date: '1964-09-26'
     thread: china
-    also: [soviet-union, comecon]
+    also: [soviet-union, comecon, albania]
     c: Beqir Balluku, member of the Politburo of the Albanian Party of Labor, Minister of Defense and First Deputy Chairman of the Council of Ministers, begins a visit to China at the head of an Albanian Party and government delegation, for the celebrations of the 15th anniversary of the founding of the People's Republic (to Oct. 13).
     n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 359 (Sept. 26–Oct. 13, 1964). Made public: [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 359 (2001; marking not seen). Check: the book dates the delegation''s first day Sept. 26, the day before the other delegations''. Names: Beqir Balluku.'
     src:
@@ -5432,6 +5663,44 @@ entries:
       - 1964-09-26T14:00Z
     time_band: evening
     time_zone: Asia/Shanghai
+  - id: cal.1964-09-26.soviet-union-leadership-2
+    when: Sept. 26
+    date: '1964-09-26'
+    thread: soviet-union-leadership
+    part_of: cal.1964-09-26.soviet-union-leadership
+    c: 'Khrushchev''s outline: the long plan to put means of production first, for consumption and defence, at the world level of science and technology; no autarky, equipment and licenses to be bought; Soviet fertilizer carries 18 percent of nutrients against 40 abroad, "not for print"; revise chemical equipment orders to 1970.'
+    n: '[[w.khrushchev-1964-stenogrammy]], 145–47 (doc. 21). Made public: 2007. Names: Khrushchev.'
+    tags: [name:khrushchev-nikita-s, polity:ussr, vis:only:ussr]
+  - id: cal.1964-09-26.soviet-union-leadership-3
+    when: Sept. 26
+    date: '1964-09-26'
+    thread: soviet-union-leadership
+    follows:
+      - cal.1964-09-26.soviet-union-leadership-4
+    part_of: cal.1964-09-26.soviet-union-leadership
+    c: 'Khrushchev: better metal and diesels, plastics and fiberglass to replace steel, and a million tons of sulfur free from sour oil, as Fedorov reported; Kosygin urges a word on labor productivity, half America''s, and Khrushchev says two to two and a half times lower; Ustinov on construction; today they call a conference.'
+    n: '[[w.khrushchev-1964-stenogrammy]], 147–49 (doc. 21). Made public: 2007. Names: Khrushchev, Kosygin, Ustinov, Fedorov.'
+    tags: [name:khrushchev-nikita-s, name:kosygin-aleksei, name:ustinov-dmitriy-f, polity:ussr, vis:only:ussr, name:v-s-fedorov]
+  - id: cal.1964-09-26.soviet-union-leadership-4
+    when: Sept. 26
+    date: '1964-09-26'
+    thread: soviet-union-leadership
+    follows:
+      - cal.1964-09-26.soviet-union-leadership-2
+    part_of: cal.1964-09-26.soviet-union-leadership
+    c: 'Khrushchev: capitalist firms put up a plant in two years, the Soviet Union in five or more; regional committees of pensioned engineers to watch equipment; make buying whole foreign equipment without redesign a law; show the parts the Izhevsk plant makes with little machining.'
+    n: '[[w.khrushchev-1964-stenogrammy]], 146–49 (doc. 21). Made public: 2007. Names: Khrushchev.'
+    tags: [name:khrushchev-nikita-s, polity:ussr, vis:only:ussr]
+  - id: cal.1964-09-26.soviet-union-leadership-5
+    when: Sept. 26
+    date: '1964-09-26'
+    thread: soviet-union-leadership
+    follows:
+      - cal.1964-09-26.soviet-union-leadership-4
+    part_of: cal.1964-09-26.soviet-union-leadership
+    c: 'Khrushchev also: Japan and Italy rose by buying; Soviet plants give powder and single-nutrient fertilizer where others give granules and compounds; plants on old proofs will run 20 years, 40 years behind; redesigning bought plant is a crime against the country; laboratory results take years to reach the factory; polyethylene can replace lead, glass-plastic steel and duralumin; hydrofoil diesels run 500 hours against Sweden''s 5,000; socialism must give higher productivity, as Marx held.'
+    n: '[[w.khrushchev-1964-stenogrammy]], 146–49 (doc. 21). Made public: 2007. Names: Khrushchev.'
+    tags: [name:khrushchev-nikita-s, polity:ussr, vis:only:ussr, ok:fields-place]
   - id: cal.1964-09-27.vietnam
     when: Sept. 27
     date: '1964-09-27'
@@ -5619,7 +5888,7 @@ entries:
     when: Sept. 27
     date: '1964-09-27'
     thread: china
-    also: [soviet-union, comecon]
+    also: [soviet-union, comecon, hungary]
     c: A Hungarian delegation led by Zoltán Komócsin, member of the Politburo of the Hungarian Socialist Workers' Party and chairman of the editorial committee of *Népszabadság*, comes to the celebrations of the 15th anniversary of the founding of the People's Republic (to Oct. 4).
     n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 360 (Sept. 27–Oct. 4, 1964). Check: the book gives the leader as 科莫·佐坦; the book gives no receptions.'
     src:
@@ -5631,7 +5900,7 @@ entries:
     when: Sept. 27
     date: '1964-09-27'
     thread: china
-    also: [soviet-union, comecon]
+    also: [soviet-union, comecon, bulgaria]
     c: A Bulgarian delegation led by Dimitar Dimov, head of the Chinese department of the Committee for Friendship and Cultural Relations with Foreign Countries and a People's Deputy, comes to the celebrations of the 15th anniversary (to Oct. 5).
     n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 360 (Sept. 27–Oct. 5, 1964). Made public: [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 360 (2001; marking not seen). Check: the head is 迪米特尔·迪莫夫 in the book (Dimitar Dimov, back-converted); the book gives no receptions.'
     src:
@@ -5643,7 +5912,7 @@ entries:
     when: Sept. 27
     date: '1964-09-27'
     thread: china
-    also: [soviet-union, comecon]
+    also: [soviet-union, comecon, poland]
     c: A Polish delegation of the Front of National Unity's national committee, led by Witold Jarosiński, member of the committee's presidium and its secretary, comes to the celebrations of the 15th anniversary (to Oct. 7).
     n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 360 (Sept. 27–Oct. 7, 1964). Made public: [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 360 (2001; marking not seen). Check: the book gives the leader as 维托德·雅罗辛斯基 (Witold Jarosiński, back-converted); the book gives no receptions.'
     src:
@@ -5679,7 +5948,7 @@ entries:
     when: Sept. 27
     date: '1964-09-27'
     thread: china-foreign
-    also: [comecon]
+    also: [comecon, albania]
     follows:
       - cal.1964-09-27.china-leadership-3
     c: Deng Xiaoping 邓小平, with Peng Zhen 彭真, He Long and others, welcomes at the airport the Albanian party and government delegation come for the celebrations of the fifteenth anniversary of the People's Republic.
@@ -5719,7 +5988,7 @@ entries:
     date: '1964-09-27'
     place: peking
     thread: china-army
-    also: [china-foreign]
+    also: [china-foreign, poland]
     c: 'Peking 北京, morning. Ye Jianying 叶剑英 receives the leaders of the teams in the championship and Col. "Maerqiefusiji" 马尔切夫斯基 of the Polish army, and talks with them: Albania''s Maj. "Saiyite Fuqi" 塞伊特·福奇, the DRV''s Capt. "Ruan Zuozhan" 阮作战, the DPRK''s Col. "Jin Chunze" 金春泽 with his deputy Col. "Jin Zhenlong" 金镇龙, Mongolia''s Lt. Col. "Ao Sairida''er" 敖·赛日达尔, Poland''s Lt. Col. "Kelieqinsiji" 克列钦斯基, Romania''s Maj. "Yang Bopeisiku" 扬·波佩斯库 and China''s Lt. Col. Cheng Yingjie 程英杰 with his deputy Lt. Col. Han Keren 韩克仁. Wang Shusheng, Zhang Zongxun, Fu Zhong, Li Jukui 李聚奎, Liu Zhen 刘震, Liao Hansheng 廖汉生, Xiao Xiangrong, Liu Daosheng, Wang Bingnan, Zhao Zhenghong 赵正洪 and Cui Yueli 崔月犁 are present, with the socialist countries'' envoys and attachés.'
     n: '[[w.renmin-ribao]], [Sept. 28, 1964, 4](https://cn.govopendata.com/renminribao/1964/09/28/4/). The words: 今天上午 (Sept. 28, 1964, 4). See [[cal.1964-09-27.china-army]]. Names: Ye Jianying, Wang Shusheng, Zhang Zongxun, Fu Zhong, Xiao Xiangrong, Liao Hansheng, Wang Bingnan. Check: the leaders'' names in Latin letters; the paper gives characters only.'
     tags: [polity:prc, polity:al, polity:drv, polity:dprk, polity:mn, polity:pl, polity:ro, name:ye-jianying, name:wang-shusheng, name:zhang-zongxun, name:fu-zhong, name:xiao-xiangrong, name:liao-hansheng, name:wang-bingnan, a:place:peking, a:polity:al, a:polity:mn, a:polity:pl, a:polity:ro, a:polity:prc]
@@ -6037,7 +6306,7 @@ entries:
     date: '1964-09-28'
     place: peking
     thread: china-zhou-foreign
-    also: [vietnam-hanoi, soviet-union, china-foreign, comecon]
+    also: [vietnam-hanoi, soviet-union, china-foreign, comecon, romania]
     follows:
       - cal.1964-09-28.china-leadership-2
       - cal.1964-09-28.china-leadership-7
@@ -6225,6 +6494,7 @@ entries:
     date: '1964-09-28'
     place: peking
     thread: china-army
+    also: [hungary]
     c: Peking 北京. Lin Biao 林彪, vice premier and defense minister, cables Gen. Czinege Lajos 齐奈盖·拉约什, Hungary's defense minister, on Hungarian Armed Forces Day, for the PLA and himself. He wishes the Hungarian forces success in political and military training and in defending the country's socialist gains and the peace of Europe and the world, and wishes the friendship of the two peoples and armies to grow. Dated Peking, Sept. 28.
     n: '[[w.renmin-ribao]], [Sept. 29, 1964, 6](https://cn.govopendata.com/renminribao/1964/09/29/6/). Names: Lin Biao.'
     tags: [polity:prc, polity:hu, name:lin-biao, a:place:peking, a:polity:hu]
@@ -6233,7 +6503,7 @@ entries:
     date: '1964-09-28'
     place: peking
     thread: china-army
-    also: [china-foreign]
+    also: [china-foreign, hungary]
     c: Peking 北京, evening. The Hungarian military attaché, Col. "Bisikeer Dibo'er" 毕斯克尔·狄波尔, gives a cocktail party for Hungarian Armed Forces Day. Zhang Zongxun 张宗逊, deputy chief of the General Staff, and Vice Foreign Minister Wang Bingnan 王炳南 attend; the colonel and Zhang speak. Zhang says the most dangerous enemy of world peace is U.S. imperialism, to be beaten by the unity of the socialist countries and all peace-loving peoples. Xiao Xiangrong 萧向荣, Cao Lihuai 曹里怀, Du Yide 杜义德, Jia Ruoyu 贾若瑜, Ding Benchun 丁本淳, Zeng Xinpan 曾新泮, Peng Fangfu 彭方复 and Lin Bin 林彬 are present; Komócsin Zoltán 科莫钦·佐尔坦, head of the Hungarian delegation, and its members attend, with Ambassador "Hao Lasi Yuruofu" 郝拉思·尤若夫, other envoys and attachés, and representatives of the China–Hungary Friendship commune and the capital's militia.
     n: '[[w.renmin-ribao]], [Sept. 29, 1964, 6](https://cn.govopendata.com/renminribao/1964/09/29/6/). The words: 今晚 (Sept. 29, 1964, 6). See [[cal.1964-09-28.china-army-5]]. Names: Zhang Zongxun, Xiao Xiangrong, Wang Bingnan. Check: the names of the colonel and the ambassador in Latin letters; the paper gives characters only.'
     tags: [polity:prc, polity:hu, name:zhang-zongxun, name:xiao-xiangrong, name:wang-bingnan, a:place:peking, a:polity:prc, a:polity:hu]
@@ -6452,7 +6722,7 @@ entries:
     date: '1964-09-29'
     place: peking
     thread: china-zhou-foreign
-    also: [soviet-union, china-foreign, comecon]
+    also: [soviet-union, china-foreign, comecon, romania]
     c: 'Zhou receives the Romanian party and government delegation under Maurer.{1} Khrushchev is an adventurer, as when he negated Stalin wholesale; basically three things: treason to Marxism-Leninism, sale of revolution, subversion of fraternal parties.{2}'
     n: '[[w.zhou-enlai-nianpu-1949]], II, 671 (Sept. 29, 1964); [[w.zhou-enlai-waijiao-huodong]], 417 (Sept. 29, 1964; 中午, 钓鱼台宾馆2号楼, 会见毛雷尔主席为首的罗马尼亚党政代表团); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 362–363 (Sept. 28–Oct. 12, 1964; Ion Gheorghe Maurer, member of the Politburo of the Romanian Workers'' Party and Chairman of the Council of Ministers, leads a Romanian Party and government delegation to the 15th anniversary celebrations; Mao, Liu Shaoqi and others receive it). Made public: 1993. Names: Zhou Enlai, Maurer.'
     src:
@@ -6619,7 +6889,7 @@ entries:
     when: Sept. 29
     date: '1964-09-29'
     thread: china-foreign
-    also: [comecon]
+    also: [comecon, albania]
     c: Deng Xiaoping 邓小平 meets the Albanian party and government delegation under Baluku 巴卢库, first vice-chairman of the Council of Ministers and Minister of Defense.
     n: '[[w.deng-xiaoping-nianpu-1904]], III, 1829 (Sept. 29, 1964). The words: 下午 (III, 1829). Made public: 2009 (the nianpu). Names: Deng Xiaoping.'
     src:
@@ -6637,7 +6907,7 @@ entries:
     date: '1964-09-29'
     place: peking
     thread: china-foreign
-    also: [comecon]
+    also: [comecon, poland]
     c: Peking 北京. Peng Zhen 彭真 meets the delegation of Poland's Front of National Unity under Witold Jarosiński, member of its presidium and secretary.
     n: '[[w.peng-zhen-nianpu-1902]], IV, 358. The words: 上午 (IV, 358). Made public: [[w.peng-zhen-nianpu-1902]], IV, 358 (2012; marking not seen). Names: Peng Zhen.'
     src:
@@ -6655,7 +6925,7 @@ entries:
     date: '1964-09-29'
     place: peking
     thread: china-foreign
-    also: [comecon]
+    also: [comecon, hungary]
     follows:
       - cal.1964-09-29.china-leadership-11
     c: Peking 北京. Peng Zhen 彭真 meets the Hungarian delegation under Komócsin Zoltán, member of the Socialist Workers' Party's Politburo and chairman of *Népszabadság*'s editorial board.
@@ -6675,7 +6945,7 @@ entries:
     date: '1964-09-29'
     place: peking
     thread: china-foreign
-    also: [comecon]
+    also: [comecon, bulgaria]
     follows:
       - cal.1964-09-29.china-leadership-12
     c: Peking 北京. Peng Zhen 彭真 meets the Bulgarian delegation under Dimitar Dimov, deputy and chairman of the China section of the Committee for Friendship and Cultural Relations with Foreign Countries.

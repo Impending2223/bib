@@ -583,8 +583,12 @@ CQ Weekly Report, 1968-06-07:
 - cal.1961-02-03.indonesia-2: Pauker's three Rand papers (RM-2619-RC, RM-2637-RC, D-8448) not read; rand.org.
 - cal.1961-03-18.laos: the full memorandum of the Laos conversation, Central Files, 751J.00/3-1861, not printed.
 - cal.1961-03-18.soviet-union-3: the printed text breaks off at "perhaps the w" (V, doc. 47); the rest of Gromyko's remark.
-- cal.1961-03-16.congo-6: Hammarskjöld's letter to Stevenson of Mar. 12 (FRUS 1961-63, XX, doc. 49, of list 3) is not in the calendar; Tabs A-G of XXV, doc. 164 are not printed.
+- cal.1961-03-16.congo-6: Tabs A-G of XXV, doc. 164 are not printed.
 
+### CQ Weekly Report, Nov. 1, 1963 (Dec. 23, 2026; notes/book-checks/cq-weekly-report-from-1963-11.md)
+- H. Res. 314's vote of Oct. 28: settle 119-116 (p. 1873) against 119-164 (p. 1890) on voteview.
+- The "planning for peace" resolutions: 17 Senators at p. 1887, 19 in the summary at p. 1892.
+- cal.1963-10-22.program: the place of the Academy of Sciences address (Public Papers 1963).
 
 ### The building trades (Nov. 4, 2026; inbox/2026-11-04-building-trades.yaml)
 - The Cleveland Plan, 1966-67: the OFCC's pre-award manning requirements on federally assisted construction in Cleveland, and their suspension; the days not found. Upheld in the State courts after the span: *Weiner v. Cuyahoga Community College Dist.*, 19 Ohio St. 2d 35 (1969) (recalled; the page to check). Graham, *Civil Rights Era*; Sugrue, *Affirmative Action from Below*.
@@ -644,7 +648,11 @@ CQ Weekly Report, 1968-06-07:
 - Applications for an Article V convention: the counts are the Article V Library's; each Record cite to be read (`cal.1963-12.states-and-cities-us`, `cal.1966-12.court-us`).
 - The legislatures' seats after each election, 1960–66: from Klarner's data, not the *Book of the States* (the `legislatures-us` entries); Minnesota coded by caucus, Nebraska left out.
 - The States' Medicaid laws, 1966–67: no dates verified. The *Social Security Bulletin* of those years: ssa.gov refuses this environment (403, "Access Denied", Oct. 23, 2026, twice); archive.org's run (`sim_social-security-bulletin_YYYY-MM_*`, open) stops at Dec. 1961; not on govinfo; FRASER's title not found.
-- The House Judiciary subcommittee's and the Senate Judiciary Committee's hearings on the civil rights bill, 1963: titles and links not confirmed. govinfo's search answers again by its web backend (`www.govinfo.gov/wssearch/search`, POST; the API's DEMO_KEY is spent, Oct. 23, 2026) and finds no 1963 Judiciary hearing on the bill (Senate Commerce's on S. 1732 only). archive.org `1963-civil-rights-hearings` is House Judiciary's *Civil Rights*, pt. 4 (Oct. 15–16, 1963), open, not read; parts 1–3 and Senate Judiciary's on S. 1731 not found.
+- The House Judiciary subcommittee's and the Senate Judiciary Committee's hearings on the civil rights bill, 1963: titles and links not confirmed. govinfo's search answers again by its web backend (`www.govinfo.gov/wssearch/search`, POST; the API's DEMO_KEY is spent, Oct. 23, 2026) and finds no 1963 Judiciary hearing on the bill (Senate Commerce's on S. 1732 only). archive.org `1963-civil-rights-hearings` is House Judiciary's *Civil Rights*, pt. 4 (Oct. 15–16, 1963), open, not read; parts 1–3 not found. Senate Judiciary's (*Civil Rights: The President's Program, 1963*) is read at printed pp. 1–60 and 93–154 (run s1731-1, Dec. 23, 2026).
+- Senate Judiciary, *Civil Rights: The President's Program, 1963*, printed pp. 61–92: missing from the Drive copy (PDF pp. 70–101 repeat pp. 29–60; HathiTrust refused this machine, archive.org had none). The rest of July 17 (`cal.1963-07-17.civil-rights-bill-3`: Ervin on discretion, Eastland, Keating, Dodd) and the statements of Hart, Keating, Hruska and Dodd. From the run s1731-1, Dec. 23, 2026.
+- Same hearings, undated: Ervin's speech "Alexander Hamilton's Phantom" to the Harvard Law School Association of New York City (111–12), no day; the Cooper–Dodd bill resting on the Fourteenth Amendment (41), no day of introduction. From the run s1731-1.
+- Same hearings, printed pp. 155-266 (run s1731-2, Dec. 23, 2026). Dean Griswold's testimony before Senate Commerce on S. 1732 (176-77, "last week"): day not given. The Washington Star editorial Kennedy calls "about 3 weeks ago" (255-56): Ervin takes it for June 25. The newspapers' own printings of the four reprinted pieces (Evening Bulletin, July 24; Wall Street Journal, June 20; Evening Star, June 25; Greensboro Daily News, June 21, 1963) not held. The directive of New York's Commissioner Allen on racial imbalance: its day and text (cal.1963-06-25.desegregation-schools). The full names of Judge Layton (D. Del.) and Chief Judge Wright; whether Swift's Judge Elliott is J. Robert Elliott. Whether Ervin's barber-shop amendment and Keating's title VI amendment were offered. The Civil Rights Commission's report of 94.1 percent registered in Ervin's county: its day.
+- The Forrest County suit (cal.1961-07-06.voting-rights): the complaint and docket; the days of the denial of the preliminary injunction and of the 95 of 106 rejections (Marshall: "thereafter", 160-61). The Congressional Record and Daily Digest for July 25-Aug. 1, 1963, not read. From the run s1731-2.
 - Ackerman and Nou's article on the poll tax (2009): not found on Crossref.
 - Chapter numbers in Branch, Garrow and Eskew for the civil rights entries of 1963: tables of contents not reached.
 - Fiscal 1964 estimates of the Jan. 1963 *Economic Report* (Tables C-56, C-58): not in `indicators/administrative-budget.yaml` or `cash-budget.yaml`, so FY1964 shows one estimate.
@@ -2702,10 +2710,53 @@ Not found in the calendar; each from memory, to be found in a source before it i
 
 - cal.1960-09-28.laos-2: who the "Gen. Sing" at Luang Prabang is; left untagged.
 
-## FRUS of Apr. 6-11, 1961 (frus-1961-04-2, merged Dec. 23, 2026)
+## FRUS of Mar. 1-6, 11-15 and 21-25, 1961 (frus-1961-03-1, -3, -5, merged Dec. 23, 2026)
 
 ### Sources not reached
 
+- List 1 (frus-1961-03-1): Dayal, *Mission for Hammarskjöld*, 224-225 (a telegram from Hammarskjöld); who "Chiriboga" (X, doc. 52) and "Fernandes" (XIII, doc. 324) are; Embtel 2154 (XXIII, doc. 143) and the New Guinea seven-point program; what Rubottom means by the "Palacios triumph and UCRI defeats" in the last two Argentine elections; the unprinted attachments listed under Read.
+- List 3: Embassy telegrams 652 and 653 from Tegucigalpa (doc. 141 notes); telegrams 1186 Phnom Penh, 1509 and 526 Athens, 1895 Leopoldville, 1770 to USUN, 3513 Rome, 1533 Karachi, Topol 1296, Nusup 1083, despatch 422, letter I-18109/61, the Jan. 30 COCOM memorandum (460.509/2-161): registered as witnesses, not held.
+- List 3: Identities and keys not settled: Abbas, Lubuma, Gbenye, Manzikala, Weregemere, Vanni, Pelen, Mulliken, Bacon, Sheppard, Moore, Garst, Reilly, Marshall; Jones of doc. 13 (Deputy Under Secretary for Administration, not G. Lewis Jones).
+- List 3: Documents 206 and 93 named in notes were not read.
+- List 5: Who the DCI of the Barnes checklist is, Marshall, Hughes, Newman and Weiss's first names (VII-IX supp. 371), Maffitt, Dumontet, Abbas, the British and French Ambassadors of Mar. 21: names the pages do not give.
+- List 5: The days of: Quadros's exchange reform approval by the IMF; the Moscow lifting of censorship; Salazar's departure; the Berle meetings with Haitian exiles; the Ayub-Nehru talks in London; Harriman's talk with Daud in Rome; the New Democratic Party's founding and the Assembly's vote on the aid agreement.
+- List 5: Whether Mar. 21 (Kennan's call) is right: the memorandum is dated Mar. 22 and says "yesterday".
+- List 5: X-XII supp. docs. 49 and 249: the volume page for the Made-public year.
+- List 5: Witnesses: the central-file and lot-file records named in the notes are open ("not held"); none is registered beyond the document rows, which gives the printed FRUS text as the copy.
+
+## Laos, 1960 sample (hammarskjold-sample, merged Dec. 23, 2026)
+
+### Sources not reached
+
+- cal.1960-12-11.laos-2: Keesing's, 17976 (six planes, four howitzers).
+### De Gaulle, *Discours et messages*, vol. IV (patches `2026-12-22-discours-4-1-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
+- The speeches and news conferences of 1964 and 1965 (printed pp. 157 on) are not read, those of Jan. 31 and July 23, 1964, and Feb. 4 and Sept. 9, 1965, among them; their entries cite the chronology only.
+- Johnson's announcement of large reinforcements to Vietnam, which the chronology (p. xxiv) dates Apr. 18, 1965: none of that day found; Public Papers 1965 and FRUS 1964-68, II; `cal.1965-04-17.vietnam`.
+- The farm regulations the Council adopted on Dec. 24, 1963 (p. xxi): the Community's Official Journal and *Bulletin*; `cal.1963-12-24.european-community`.
+- The day of the vote of the 1963 law on strike notice in public services (p. 115 n.1): Journal officiel, lois, 1963; `cal.1963-07-29.france-10`.
+- The Council of Ministers' communiqués of Sept. 12, 1962, Sept. 12, 1963, and Oct. 21, 1964, and Peyrefitte's speech of June 27, 1963 (not held): *La politique étrangère de la France* and the press of the day.
+- The king de Gaulle answered at Athens: the volume names Constantine II, the calendar has King Paul reigning in Sept. 1963; the Greek or French press of May 16, 1963; `cal.1963-05-16.france`.
+## FRUS reading list 1966-01-1 (frus-1966-01-1, merged Dec. 23, 2026)
+- Telegram 1073 from Warsaw, Dec. 30, 1965 (FRUS 1964–68, III, 751–753), which Lodge answers in cal.1966-01-01.vietnam-diplomacy: not read.
+- The Kennedy Round's procedures of March, July and Sept. 1965 are told in cal.1966-01-03.trade from Wyndham White's report alone: FRUS 1964–68, VIII's earlier documents for their records.
+- Humphrey to Johnson, Jan. 5, 1966, on Taipei, and telegram 722 from Taipei, Jan. 3 (FRUS 1964–68, XXX, doc. 116 n.2): not read; cal.1966-01-01.taiwan.
+- Shelepin's speeches at Hanoi, Jan. 1966 (FRUS 1964–68, XIV, doc. 146, para 8 and n.5): not read; cal.1966-01-07.vietnam-diplomacy-2.
+- "Ambassador Roosevelt" in FRUS 1964–68, IX, doc. 116: tagged James Roosevelt with a Check; cal.1965-12-08.united-nations.
+- Who Korea's Defense Minister and Deputy Premier were, Jan. 1966 (FRUS 1964–68, XXIX, pt. 1, docs. 69, 71), and which Bernstein (AID, Seoul): cal.1966-01-04.japan-and-korea-korean-troops, cal.1966-01-05.japan-and-korea-korean-troops-2.
+- Which Jiménez was named Dominican Defense Minister (FRUS 1964–68, XXXII, docs. 154, 156): cal.1966-01-05.latin-america-dominican-republic-2, cal.1966-01-06.latin-america-dominican-republic-3.
+## Khrushchev 1964 stenograms (stenog-1964-1, merged Dec. 23, 2026)
+- cal.1964-05-26.soviet-union-agriculture, cal.1964-06-27.soviet-union-agriculture: Pustovoit in *Pravda* and Davtyan in *Sel'skaya zhizn'*, cited by [[w.khrushchev-1964-stenogrammy]], 449 n.4, 450 n.16; not read.
+- cal.1964-08-13.soviet-union-agriculture: the *Sunday Times* account of Thomson's talk (*Pravda*, Aug. 17), 454 n.56; the other *Pravda* reports of the Aug. 4–18 tour (454–55 nn.46, 59–74); not read.
+- cal.1964-07-05: Sidak's appendix (no. 18), not found in RGANI (450 n.18).
+- cal.1964-09-15.japan: the record of the talk of Sept. 15.
+- cal.1964-10-13.soviet-union-2: whether the packet 223 variant is the text Fursenko quotes (register no. 8476).
+- cal.1964-08-19, the Presidium's resolution on border principles: RGANI, f. 3, op. 18, d. 273, l. 1.
+### Units not yet compared
+- [[w.khrushchev-1964-stenogrammy]], 119–20 (the Sept. 18 sitting): none of the run's readers read them; check what the calendar tells of them.
+- cal.1964-07-05, the 92-centner wheat of 1962–63 and Lyuba Li's 2,000 centners (78): neither variety nor crop named.
+- Khrushchev at the Tyuratam range, late Sept. 1964 (175, n.45): told in cal.1964-10-03 by his own word; an entry of its own once dated from another source.
+- Editors' notes: Hammer and Ford or Lenin in the 1920s (n.127) and Przhevalsky's travels (n.80) are outside the span.
+## FRUS of Apr. 6-11, 1961 (frus-1961-04-2, merged Dec. 23, 2026)
 - cal.1961-04-07.defense-3: McNamara to the Joint Chiefs, Feb. 20, 1961 (doc. 23, Tab B) not found; no record of the proposed talk.
 - cal.1961-04-12.cuba-bay-of-pigs: whether Cuba was discussed with the Congressional leaders; the cable attached to Barnes's memorandum (doc. 91) not found.
 - cal.1961-04-10.indonesia-5: whether the Rusk-Luns talk went on "the following day" (doc. 163; cal.1961-04-11.indonesia may be it); the memorandum of Luns with Ball, Nitze and William Bundy, Apr. 11.
@@ -2716,9 +2767,7 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - cal.1961-04-06.united-nations-2: Geneva despatch 175 and UNHCR press release 638.
 - cal.1961-04-06.latin-america: the telegrams and despatches Despatch 576 cites (Deptel 226; Embtels 342, 346; Desps. 330, 513, 642, 685).
 - cal.1961-04-14.thailand: the date of Sarit's letter to Dulles; its extract is withheld.
-
 ### Persons
-
 - Doc. 311: Robert S. McCollum of State, not the register's robert-j; left untagged.
 - Doc. 57: "Abbas" and the Congolese minister "Bahizi" by surname only; doc. 180: the "Martin" of the Apr. 7 memorandum.
 
@@ -2746,3 +2795,26 @@ Not found in the calendar; each from memory, to be found in a source before it i
 ### Persons
 - Names the paper gives only in characters or without a first name, to be matched to Latin forms: Deshmukh (Panjabrao Deshmukh?), Dhebar, Flickinger, the Japanese scientists (`cal.1960-01-22.soviet-union-space-2`), the Burmese party leaders, Marroquín Rojas, Gavrov.
 - cal.1960-01 Japanese scientists on the Soviet rocket (tag `hayashi`): the paper prints the commentator as 林克; perhaps Hayashi Katsuya 林克也, not confirmed.
+## FRUS Oct. 1–4, 1961 (frus-1961-10-1, both readers, merged Dec. 23, 2026)
+- cal.1961-10-02.vietnam: Deptel 337 (FRUS 1961–63, I, doc. 136), its day.
+- cal.1961-10-03.berlin-and-vienna-3 and cal.1961-10-04.berlin-and-vienna-2: Clay's telegrams 601 and 640 (XIV, docs. 159, 161 n.3).
+- cal.1961-10-03.middle-east-syria-2: Damascus 120 and 116 (XVII, docs. 111, 113).
+- cal.1961-10-03.latin-america-dominican-republic-6: Martin's report; [[w.martin-overtaken-by-events]], 64–83.
+### To settle
+- cal.1961-10-02.austria: which Under Secretary of State met Steiner.
+- cal.1961-09-29.taiwan: the telegram prints "Tsiang and Chen" where its note has Shen.
+- A thread for Antarctica (the Antarctic Treaty's entries are under law-of-the-sea).
+### Names
+- cal.1961-09-26.south-asia: Etemadi of the Foreign Office (whether Nur Ahmad Etemadi).
+### Untold, for a fresh pair
+- XII-supp., doc. 273a (CIA Inspector General's survey): sec. B's dated acts beyond those entered, sec. F from par. 5, secs. G–O and the annexes.
+- XIV, doc. 164: Rusk on a UN presence in Berlin and on East–West city cooperation; Gromyko's two variants on the GDR.
+- XII, doc. 322: the CIBAO irrigation project. IX, doc. 227: the enlarged Community's population and exports.
+- XXIII, doc. 420: Thanat on Communist propaganda against SEATO; Kennedy on redefining members' obligations without amendment.
+### De Gaulle, *Lettres, notes et carnets*, tome 8, the year 1960 (patches `2026-12-22-lnc-08-1960-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
+- The day of Prince François's death (the telegram of Oct. 11 only): the press; `cal.1960-10-11.france`.
+- Whether the Six met in Paris on Dec. 5-6, 1960, as the memorandum of Dec. 5 proposes (pp. 417-18; the chronology is silent): FRUS; `cal.1960-12-05.europe-and-the-alliance`.
+- Cyprus's independence (Aug. 1960): no calendar entry found for the act; a record to seek.
+- The "Organisation des États" condemnation of Cuba the chronology dates July 28 (p. 478): which body and resolution.
+- The Abwehr documents, the Delouvrier note of July 27, Debré's letter of Nov. 25 and Boislambert's of Aug. 4: witnesses registered, not read.
+- The dossier behind de Gaulle's note to Tricot on a child named "de Gaulle" (p. 394 n.1): not in the copies read; `cal.1960-09.france-2`.
