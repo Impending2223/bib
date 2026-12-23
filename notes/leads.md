@@ -2624,3 +2624,12 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - The day of the vote of the 1963 law on strike notice in public services (p. 115 n.1): Journal officiel, lois, 1963; `cal.1963-07-29.france-10`.
 - The Council of Ministers' communiqués of Sept. 12, 1962, Sept. 12, 1963, and Oct. 21, 1964, and Peyrefitte's speech of June 27, 1963 (not held): *La politique étrangère de la France* and the press of the day.
 - The king de Gaulle answered at Athens: the volume names Constantine II, the calendar has King Paul reigning in Sept. 1963; the Greek or French press of May 16, 1963; `cal.1963-05-16.france`.
+
+### De Gaulle, *Lettres, notes et carnets*, tome 8, the year 1960 (patches `2026-12-22-lnc-08-1960-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
+
+- The day of Prince François's death (the telegram of Oct. 11 only): the press; `cal.1960-10-11.france`.
+- Whether the Six met in Paris on Dec. 5-6, 1960, as the memorandum of Dec. 5 proposes (pp. 417-18; the chronology is silent): FRUS; `cal.1960-12-05.europe-and-the-alliance`.
+- Cyprus's independence (Aug. 1960): no calendar entry found for the act; a record to seek.
+- The "Organisation des États" condemnation of Cuba the chronology dates July 28 (p. 478): which body and resolution.
+- The Abwehr documents, the Delouvrier note of July 27, Debré's letter of Nov. 25 and Boislambert's of Aug. 4: witnesses registered, not read.
+- The dossier behind de Gaulle's note to Tricot on a child named "de Gaulle" (p. 394 n.1): not in the copies read; `cal.1960-09.france-2`.
