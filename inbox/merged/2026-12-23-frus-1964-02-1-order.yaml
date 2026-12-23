@@ -1,0 +1,29 @@
+patch: frus-1964-02-1-order
+by: 'the merger of frus-1964-02-1: the order of the days (C15)'
+ops:
+- follows:
+    id: cal.1964-01-18.testing
+    add:
+    - cal.1964-01-18.testing-5
+    basis: '[FRUS 1964–68, XI, doc. 5](https://history.state.gov/historicaldocuments/frus1964-68v11/d5) ("Later Saturday afternoon")'
+- follows:
+    id: cal.1964-02-03.latin-america-panama-2
+    add:
+    - cal.1964-02-03.latin-america-panama
+    basis: the order of the call as [FRUS 1964–68, XXXI, doc. 387](https://history.state.gov/historicaldocuments/frus1964-68v31/d387) prints it
+- follows:
+    id: cal.1964-02-03.testing-3
+    add:
+    - cal.1964-02-03.testing
+    - cal.1964-02-03.testing-2
+    basis: '[FRUS 1964–68, XI, doc. 5](https://history.state.gov/historicaldocuments/frus1964-68v11/d5) (Keeny sums up both)'
+- follows:
+    id: cal.1964-02-05.cyprus
+    add:
+    - cal.1964-02-05.cyprus-3
+    basis: '[FRUS 1964–68, XXXIII, doc. 451](https://history.state.gov/historicaldocuments/frus1964-68v33/d451) (Komer speaks of Kyprianou’s remarks to Sandys)'
+- follows:
+    id: cal.1964-02-06.cyprus-4
+    remove:
+    - cal.1964-02-06.cyprus-3
+    why: XXXIII, docs. 452 n.4 and 453, give no hour for Ball’s talk and do not show which came first
