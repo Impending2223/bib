@@ -17174,14 +17174,8 @@ entries:
     thread: belgium
     also: [congo]
     c: A new Belgian government under Théodore Lefèvre takes office, Paul-Henri Spaak Vice Premier and Foreign Minister.
-    n: '[FRUS 1961–63, XX, doc. 63](https://history.state.gov/historicaldocuments/frus1961-63v20/d63) (a note to the Brussels embassy''s telegram of May 5). Made public: FRUS 1961–63, XX (1994). Names: Lefèvre, Spaak.'
+    n: '[FRUS 1961–63, XX, doc. 63](https://history.state.gov/historicaldocuments/frus1961-63v20/d63) (a note to the Brussels embassy''s telegram of May 5). [[w.aapd-1961]], no. 89, 430 n.32; no. 138, 613 n.6. Made public: FRUS 1961–63, XX (1994). Names: Lefèvre, Spaak.'
     tags: [name:lefevre-theodore, name:spaak-paul-henri, a:polity:be]
-    conflict:
-      - field: n
-        ours: '[FRUS 1961–63, XX, doc. 63](https://history.state.gov/historicaldocuments/frus1961-63v20/d63) (a note to the Brussels embassy''s telegram of May 5). Made public: FRUS 1961–63, XX (1994). Names: Lefèvre, Spaak.'
-        theirs: '[[w.aapd-1961]], no. 89, 430 n.32. [[w.aapd-1961]], no. 138, 613 n.6. Check: the place. Names: Lefèvre, Spaak.'
-        base: '[[w.aapd-1961]], no. 89, 430 n.32. Check: the place. Names: Lefèvre, Spaak.'
-        from: git merge lists/cal/196104.yaml
   - id: cal.1961-04-25.belgium-2
     when: Apr. 25
     date: '1961-04-25'
@@ -17440,92 +17434,17 @@ entries:
     date: '1961-04-26'
     place: paris
     thread: europe-and-the-alliance
-    c: 'Finletter presents the new policy to the North Atlantic Council: "the US reaffirms its intention to commit five Polaris submarines to NATO," more to follow.{1} Its text, a summary of the NATO policy directive, went to him Apr. 25. He circulates it as a U.S. paper and reports on Apr. 27 that it was generally well received, opening a new stage of NATO talk on strategy.{2}'
+    c: 'Finletter presents the new policy to the North Atlantic Council: "the US reaffirms its intention to commit five Polaris submarines to NATO," more to follow.{1} Its text, a summary of the NATO policy directive, went to him Apr. 25. He circulates it as a U.S. paper and reports on Apr. 27 that it was generally well received, opening a new stage of NATO talk on strategy.{2} The statement is provisional and open to revision in the Council: the defense mission unchanged, balanced forces needed, neglected conventional forces built up first within MC 70, the extra cost made bearable by priorities and common research, production, logistics and training, Norstad''s mobile force first; nuclear equipment on the same balance; Polaris makes a multilateral medium-range force less urgent; an authority able to decide quickly on nuclear release is needed.{3}'
     n: '[FRUS 1961–63, XIII, doc. 105](https://history.state.gov/historicaldocuments/frus1961-63v13/d105) (Finletter’s presentation, late April). [FRUS 1961–63, XIII, doc. 103](https://history.state.gov/historicaldocuments/frus1961-63v13/d103). [[w.poole-joint-chiefs-of-staff]], 189, 195–96. To check: Telegrams Topol 1526, Apr. 25, and Polto 1501, Apr. 27, 1961, Department of State Central Files (cited by FRUS 1961–63, XIII, doc. 103); [[w.aapd-1961]], no. 125, 566-567; [[w.akten-zur-auswartigen-politik]], no. 47, 243 n.13. [[w.akten-zur-auswartigen-politik]], no. 51, 252 n.4. See [[cal.1961-04-20.europe-and-the-alliance]]. Names: Finletter, Norstad.'
     src:
-      c: fb70efd9
       rows:
         - 'w.poole-joint-chiefs-of-staff 189, 195–96: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d103: 2'
+        - 'w.aapd-1961 no. 125, 566-567: 3'
+        - 'w.akten-zur-auswartigen-politik no. 47, 243 n.13: 1'
+        - 'w.akten-zur-auswartigen-politik no. 51, 252 n.4: 3'
+      c: 9f9a9de3
     tags: [name:finletter-thomas-k, name:norstad-lauris]
-    conflict:
-      - field: c
-        ours: 'Finletter presents the new policy to the North Atlantic Council: "the US reaffirms its intention to commit five Polaris submarines to NATO," more to follow. Its text, a summary of the NATO policy directive, went to him Apr. 25. He circulates it as a U.S. paper and reports on Apr. 27 that it was generally well received, opening a new stage of NATO talk on strategy.'
-        theirs: 'Finletter presents the new policy to the North Atlantic Council: "the US reaffirms its intention to commit five Polaris submarines to NATO," more to follow. The statement is provisional and open to revision in the Council: the defense mission unchanged, balanced forces needed, neglected conventional forces built up first within MC 70, the extra cost made bearable by priorities and common research, production, logistics and training, Norstad''s mobile force first; the offer of five Polaris submarines to NATO, more later, confirmed; nuclear equipment on the same balance; Polaris makes a multilateral medium-range force less urgent; an authority able to decide quickly on nuclear release is needed.'
-        base: 'Finletter presents the new policy to the North Atlantic Council: "the US reaffirms its intention to commit five Polaris submarines to NATO," more to follow.'
-        from: git merge lists/cal/196104.yaml
-      - field: cuts
-        ours:
-          -
-            - 156
-            - '1'
-          -
-            - 366
-            - '2'
-        theirs:
-          -
-            - 156
-            - '1'
-          -
-            - 701
-            - '2'
-        base: null
-        from: git merge lists/cal/196104.yaml
-      - field: src
-        ours:
-          c: fb70efd9
-          rows:
-            - 'w.poole-joint-chiefs-of-staff 189, 195–96: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d103: 2'
-        theirs:
-          c: 83d19db4
-          rows:
-            - 'w.poole-joint-chiefs-of-staff 189, 195–96: 1'
-            - 'w.aapd-1961 no. 125, 566-567: 2'
-        base:
-          c: 8d9dcf5c
-          rows:
-            - 'w.poole-joint-chiefs-of-staff 189, 195–96: all'
-        from: git merge lists/cal/196104.yaml
-      - field: c
-        ours: 'Finletter presents the new policy to the North Atlantic Council: "the US reaffirms its intention to commit five Polaris submarines to NATO," more to follow. Its text, a summary of the NATO policy directive, went to him Apr. 25. He circulates it as a U.S. paper and reports on Apr. 27 that it was generally well received, opening a new stage of NATO talk on strategy.'
-        theirs: 'Finletter presents the new policy to the North Atlantic Council: "the US reaffirms its intention to commit five Polaris submarines to NATO," more to follow. By Walther''s report he said balanced forces were needed, the neglected conventional ones to have priority for now within MC 70, the nuclear fitted to that balance, Polaris making a multilateral MRBM force, still under study, less urgent, and an authority able to decide quickly on releasing and using NATO''s nuclear weapons created.'
-        base: 'Finletter presents the new policy to the North Atlantic Council: "the US reaffirms its intention to commit five Polaris submarines to NATO," more to follow.'
-        from: git merge lists/cal/196104.yaml
-      - field: cuts
-        ours:
-          -
-            - 156
-            - '1'
-          -
-            - 366
-            - '2'
-        theirs:
-          -
-            - 156
-            - '1'
-          -
-            - 489
-            - '2'
-        base: null
-        from: git merge lists/cal/196104.yaml
-      - field: src
-        ours:
-          c: fb70efd9
-          rows:
-            - 'w.poole-joint-chiefs-of-staff 189, 195–96: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d103: 2'
-        theirs:
-          c: 9c51a5d7
-          rows:
-            - 'w.poole-joint-chiefs-of-staff 189, 195–96: 1'
-            - 'w.akten-zur-auswartigen-politik no. 47, 243 n.13: 1'
-            - 'w.akten-zur-auswartigen-politik no. 51, 252 n.4: 2'
-        base:
-          c: 8d9dcf5c
-          rows:
-            - 'w.poole-joint-chiefs-of-staff 189, 195–96: all'
-        from: git merge lists/cal/196104.yaml
     time_range:
       - 1961-04-26T08:00Z
       - 1961-04-26T16:00Z

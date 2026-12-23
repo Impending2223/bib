@@ -459,50 +459,15 @@ entries:
     place: havana
     thread: cuba
     also: [communist-parties-abroad]
-    c: At the May Day rally in Havana, Castro states that there has been a socialist revolution and that Cuba is a socialist country.{1} He says Cuba has no further need of an electoral process.{2}
+    c: At the May Day rally in Havana, Castro states that there has been a socialist revolution and that Cuba is a socialist country.{1} After a fourteen-hour May Day march past he announces a socialist constitution, the expulsion of all foreign priests, mainly some 400 Spaniards, and nationalization of all private schools; by the press, the government declared socialist, there will be no more elections, the people already in power through the revolution.{2}
     n: 'Circular telegram 1763, May 10, 1961, 5:31 p.m., [FRUS 1961–63, X, doc. 215](https://history.state.gov/historicaldocuments/frus1961-63v10/d215) (Secret; the circular recalls it). [FRUS 1961–63, X: Cuba, January 1961–September 1962, doc. 189](https://history.state.gov/historicaldocuments/frus1961-63v10/d189). [[w.aapd-1961]], no. 140, 624 n.14. To check: *New York Times*, May 2, 1961 (cited by FRUS 1961–63, X, doc. 189). Names: Castro.'
     src:
-      c: 73d75c09
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d189: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d215: 2'
+        - 'w.aapd-1961 no. 140, 624 n.14: 2'
+      c: d018101d
     tags: [name:castro-fidel]
-    conflict:
-      - field: c
-        ours: At the May Day rally in Havana, Castro states that there has been a socialist revolution and that Cuba is a socialist country. He says Cuba has no further need of an electoral process.
-        theirs: At the May Day rally in Havana, Castro states that there has been a socialist revolution and that Cuba is a socialist country. After a fourteen-hour May Day march past he announces a socialist constitution, the expulsion of all foreign priests, mainly some 400 Spaniards, and nationalization of all private schools; by the press, the government declared socialist, there will be no more elections, the people already in power through the revolution.
-        base: At the May Day rally in Havana, Castro states that there has been a socialist revolution and that Cuba is a socialist country.
-        from: git merge lists/cal/196105.yaml
-      - field: cuts
-        ours:
-          -
-            - 126
-            - '1'
-          -
-            - 184
-            - '2'
-        theirs:
-          -
-            - 126
-            - '1'
-          -
-            - 449
-            - '2'
-        base: null
-        from: git merge lists/cal/196105.yaml
-      - field: src
-        ours:
-          c: 73d75c09
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d189: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d215: 2'
-        theirs:
-          c: d018101d
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d189: 1'
-            - 'w.aapd-1961 no. 140, 624 n.14: 2'
-        base: null
-        from: git merge lists/cal/196105.yaml
   - id: cal.1961-05-01.trade
     when: May 1
     date: '1961-05-01'
