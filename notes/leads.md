@@ -4343,3 +4343,25 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 
 ### Days, places and names to find
 - The day of the Soviet speech in the Assembly of September 1966 (XV, doc. 174 n.3); the day of Adenauer's 1961 briefing; the Soviet item of 1962 on Korea (XXIX, doc. 91).
+
+## FRUS documents of Sept. 26-30, 1966 (frus-1966-09-6, Dec. 23, 2026)
+
+### Records to read
+- FRUS XXXI, doc. 358 n.3, is garbled ("Ambassador Harry Bulletin, January 9, 1967, pp. 70–71)"): Turkel's border study, in the Department of State Bulletin of Jan. 9, 1967 (cal.1966-09-29.latin-america-mexico).
+
+### Sources not reached
+- FRUS XXVI, doc. 223: Parts II and III of the Malik–Rusk memorandum of Sept. 27, not printed there (cal.1966-09-27.indonesia-4).
+- FRUS XXVIII, doc. 253: the five pages of the CIA report past its summary, not printed (cal.1966-09-27.laos-2).
+- FRUS IV, doc. 248: the draft reply for Helms and the organization chart, not printed (cal.1966-09-28.vietnam-pacification-3).
+
+### Days, places and names to find
+- Switchback, the transfer of the tribal programme from CIA to the Army (FRUS IV, doc. 248 n.3): no source read dates it; FRUS 1961–63 and the CIA histories (cal.1966-09-28.vietnam-pacification-2).
+
+## FRUS documents of Oct. 1-5, 1966 (frus-1966-10-1, Dec. 23, 2026)
+
+### Records to read
+- The records behind each "To check:" of the patch.
+
+### Days, places and names to find
+- National: the year of the canceled Firestone deal with Romania (FRUS XVII, doc. 153; `cal.1966-10-05.romania-2`); the day Rusk went to Germany to speak to the Chancellor about American chickens (the same; `cal.1966-10-05.romania-3`).
+- National: full names of the Saigon ministers Truong, Kha and Vien (FRUS IV, doc. 260; `cal.1966-10-03.vietnam-saigon`). FRUS vol. V's list of persons has Nguyen Luu Vien as Deputy Premier in 1967.

@@ -22,10 +22,15 @@ Times are set only where a document gives a clock time or a part of the day. Pla
 - XXX, 209, ref. to State's telegram 83437 (document 204): on another reader's list, frus-1966-11-2.
 - Units already in the calendar: the Assembly's revocation of the South West Africa mandate, Oct. 27 (cal.1966-10-27.africa); Johnson to the OAU ambassadors in May (cal.1966-05-26.africa); the Samu raid of Nov. 13 (cal.1966-11-13.middle-east, with the reactions added here); the Manila communiqué (cal.1966-10-24.vietnam-asian-trip).
 
+## Merger (before the merge)
+
+- The veto of Nov. 4 folded into cal.1966-11-04.israel (frus-1966-10-6; its XVIII, 330 n.6 gives the day and S/7575/Rev.1), and the Oct. 17 talk into cal.1966-10-17.nigeria (frus-1966-10-5), by add-words.
+- Both late additions compared with the text of XVIII, 335.
+- Added: Kohler's talks with Podgorny and Polyansky (XIV, 185, para. 2 and n.3), Kosygin to Harriman in 1965 (para. 7), Kaunda's U.N. speech (XXIV, 546).
+
 ## Leads (C32)
 
 - Unprinted records named by the notes stand under "To check:" in the entries and as unread rows in `inbox/witnesses/2026-12-23-frus-1966-11-3-sonnet.yaml`.
-- The day of the vetoed Security Council resolution on Syria (XVIII, 335) is taken from Sisco's "Nov. 4 SC case": check against the Council's record (cal.1966-11-04.middle-east-samu).
 
 ## People rows added (`sources/people.yaml`)
 
