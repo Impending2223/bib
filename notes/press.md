@@ -19,6 +19,7 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1964-06-27 | *Sel'skaya zhizn'* | article, Davtyan, hydroponics in open ground | an experiment with vegetables | [[w.khrushchev-1964-stenogrammy]], 450 n.16
 1964-09-05 | *Pravda* | decree printed | egg and poultry-meat production on an industrial basis | [[w.khrushchev-1964-stenogrammy]], 454 n.63
 1960-03-10 | *Le Monde* | news report (not said to be front page) | the arrests and internments discussed at the Algerian Affairs Committee of Mar. 9 | de Gaulle, *Lettres, notes et carnets*, VIII, 338
+1965-09-20 | New China News Agency | report | a U.S. F-104 shot down over Hainan, Captain Smith captured | FRUS 1964-68, XXX, doc. 137 n.4 | frus-1966-03-3
 1966-01 | *Foreign Affairs* | article by George Woods | the industrialized world may fumble its chance to answer the underdeveloped world | FRUS 1964-68, XXIV, doc. 207 | frus-1966-03-1
 1966-01-29 | *New York Times* | printing of a letter | Ho Chi Minh's letter of Jan. 24 to heads of state | FRUS 1964-68, IV, doc. 65, n.2 | frus-1966-02-1
 1966-02-13 | *Washington Star* | news report, "informed circles" | Johnson to name Maxwell Taylor DCI; dissatisfaction with Raborn | FRUS 1964-68, XXXIII, doc. 245 n.1 | frus-1966-02-2
@@ -27,6 +28,8 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1966-02-22 | *Pravda* | article | the Sinyavsky-Daniel trial does not touch literary life | FRUS 1964-68, XIV, doc. 152 | frus-1966-02-4
 1966-02-27 | *Sunday Express* (London) | article by Douglas-Home, presumably ghosted | the election issues; vote Conservative against satellite status to the U.S. | FRUS 1964-68, XII, doc. 258 | frus-1966-02-4
 1966-02-28 | *New York Times* | story from Cairo | a desalting plan like the Israeli one may be under consideration | FRUS 1964-68, XXXIV, doc. 146 | frus-1966-02-4
+1966-03 (day not given; before Mar. 16) | *New York Times* | article | a mention of Rusk's confidential talk with Gromyko of autumn 1965 on arms for the Near East | FRUS 1964-68, XVIII, doc. 280 | frus-1966-03-3
 1966-03-02 | Reuters (Paris) | leak | the French action against NATO | FRUS 1964-68, XIII, doc. 134 | frus-1966-03-1
 1966-03-03 | *New York Times*, Lelyveld (day not given; by Mar. 3) | article | the Congo's government and its outlook | FRUS 1964-68, XXIII, doc. 465 | frus-1966-03-1
+1966-03-15 | U.S. newspapers (not named) | the day's papers | Humphrey's television remarks on China highlighted; the administration read as taking "containment, yes; isolation, no" | FRUS 1964-68, XXX, doc. 136 | frus-1966-03-3
 1966-04-01 | *New York Times* | story | Johnson reluctant to give one man Bundy's power; policy-making to shift back to State | FRUS 1964-68, XXXIII, doc. 164 | frus-1966-03-1
