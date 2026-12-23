@@ -69,4 +69,4 @@ After the runs, every agent's transcript is searched for messages passed on from
 
 ## Changes
 
-None yet.
+1. Before any run: every tree starts from commit ea976586 (the last before the trial was written into the owner's words and the queue) with the six list files added, so that no agent can read of the trial in its own tree.

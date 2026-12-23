@@ -23,7 +23,7 @@ import sys
 import time
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
-TRIAL = os.environ.get("REREAD_TRIAL", "/home/user/trial")
+TRIAL = os.environ.get("REREAD_TRIAL", "/home/user/readings")
 OUT = os.path.join(ROOT, "notes", "reread-trial")
 BRIEF_B = "50514ae0"
 DAY = "2026-12-22"
