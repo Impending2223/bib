@@ -3455,3 +3455,13 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - `cal.1963-05-16.guinea`: whether "the Governor" is Williams or Harriman; the Central Files or the Guinea file.
 - `cal.1963-05-17.trade`: FRUS notes "Pelt" of the Dutch embassy as Adrian S. Pelt of the World Federation of U.N. Associations.
 - `cal.1963-05-15.economy-2`: "Simon" in Rostow's memorandum, as printed.
+## FRUS May 18–21, 1963 (frus-1963-05-6, Sonnet reader, merged Dec. 23, 2026)
+### Records and hands to read
+- The unprinted records named in the footnotes, in the witness file and the entries' "To check:".
+- FRUS 1961–63, VI, doc. 102 (Khrushchev on Cooper's flight); IX, doc. 130 (NSC Action 2447); XXV, doc. 438 (NSAM 201); XVIII, doc. 218 (State's report on Iran); VII, docs. 275, 285.
+- [[w.seaborg-kennedy-khrushchev-and-the]], 201–6, for the days of the talks before the Moscow visit.
+### No day in any source read
+- Eisenhower's administration decided not to develop very high yield weapons (VII–IX supp., doc. 185): the year is not given (cal.1963-05-20.defense-4).
+### Identity and names (Check in the entries)
+- "Dang" and "Sy" (province chief and deputy), "Thuong" (police chief): names in full (III, doc. 129).
+- M. Gillet and Mr. Thomson at Ottawa (XV, doc. 189); "Mr. Johnson" at the May 21 meetings (VII, doc. 288; XI, doc. 341).
