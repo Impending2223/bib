@@ -3459,3 +3459,13 @@ Undated in the book, for another source:
 - Senate shelving of the equal-time bill (415): the day, from the Congressional Record; `cal.1968-10.elections-1968-nixon-7`.
 - Not read: transcripts of *Face the Nation*, Oct. 27, and *Meet the Press*, Nov. 3; Nixon's radio talk on the Presidency; the Atlanta panel.
 - Mrs. Chennault's $250,000 raised (441), by her own claim: campaign finance records.
+
+## Buchanan, The Greatest Comeback, pp. 162-288 (b18-buchanan-2, merged Dec. 23, 2026)
+
+- Undated in the source: Nixon gives Buchanan the Wilson volume (191); "For God's sakes, Buchanan, get some lift into it!" and "Why can't I get speechwriters like Wilson's?" in the Oval Office, "years later" (193): the day, from the White House record.
+- Undated: Kahn on when life's beliefs form (189).
+- MacArthur's "Duty, Honor, Country" address at West Point (193), not dated by the book; the calendar has no entry: the address's own text.
+- Carmichael goes to Guinea (249; within the span if 1969); his "smash everything Western civilization has created" (249), undated.
+- Buckley's "Harold Stassen" line and Rowan's Reader's Digest attack on King (240) are entered by year: their days.
+- The Derby day Douglas-Home was bound for (169) would date the London talk.
+- Not read: the Economist's June 1967 issues (171, 185); Alsop's and Just's Post pieces; Novak on *Firing Line* (195); the newspaper columns and editorials Buchanan quotes; the Pageant and Reader's Digest pieces.
