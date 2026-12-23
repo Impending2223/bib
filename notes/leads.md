@@ -3465,3 +3465,10 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 ### Identity and names (Check in the entries)
 - "Dang" and "Sy" (province chief and deputy), "Thuong" (police chief): names in full (III, doc. 129).
 - M. Gillet and Mr. Thomson at Ottawa (XV, doc. 189); "Mr. Johnson" at the May 21 meetings (VII, doc. 288; XI, doc. 341).
+## FRUS documents of May 22-25, 1963 (frus-1963-05-7, merged Dec. 23, 2026)
+- FRUS 1961-63, III, doc. 123 (Harkins to Diệm, about May 18): not in this list; the letter's day to be set from it (`cal.1963-05-18.vietnam-2`).
+- FRUS 1961-63, I, doc. 181: the earlier contingency memorandum III 133 replaces, not in this list.
+- The unprinted records in `inbox/witnesses/2026-12-22-frus-1963-05-7-sonnet.yaml` and the entries' "To check:".
+- Halberstam, *New York Times*, May 14, 1963: that it is the article III 135 means.
+- The day of Ball's approval (X-XII supp., doc. 206; `cal.1963-05-22.latin-america-mexico`) and of the Buddhist leaders' press conference (III 131; `cal.1963-05-18.vietnam-saigon-5`).
+- The days of the Hyannis Port talk of Kennedy and Pearson: the Public Papers; `cal.1963-05-22.canada-4`, dated by Butterworth's report of May 22.
