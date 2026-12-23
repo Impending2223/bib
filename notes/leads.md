@@ -2951,3 +2951,21 @@ Not found in the calendar; each from memory, to be found in a source before it i
 ### Foreign
 - Subandrio's statement planned in Djakarta on the Dutch resolution: whether and when made; `cal.1961-10-13.west-new-guinea`.
 - Extracts of Kennedy's letter in Grewe, *Rückblenden*, 506-07; `cal.1961-10-13.berlin-and-vienna-2`.
+
+## FRUS Jan. 22-24, 1964 (frus-1964-01-5, both readers, merged Dec. 23, 2026)
+### National
+- NSAM 220 (XXXII, doc. 226 n.3; FRUS 1961-63, XI, doc. 277): no calendar entry found; `cal.1964-01-24.cuba-2`.
+- The National Estimates memorandum to McCone of Jan. 2 (Harriman Papers); `cal.1964-01-22.vietnam-34a-5`.
+- The Department of State's Feb. 4 covering memorandum and the full Morocco final report (XXIV, doc. 100), and NSAM 232's text (FRUS 1961-63, XXI, 231-32); `cal.1964-01-24.africa-algeria-morocco-2`, `cal.1963-04-05.morocco-nsam-232`.
+- JCS telegram 4506 and McNamara's Jan. 31 summary (Johnson Library, Panama Riots, Vol. II, Part F); `cal.1964-01-31.latin-america-panama`.
+- *American Foreign Policy: Current Documents, 1964*, 432-34 (the Pearson-Johnson communiqué), 526-27 (the T-39 notes); `cal.1964-01-22.canada-3`, `cal.1964-01-29.soviet-union`.
+### Foreign
+- State to Lisbon, telegram 444 (FRUS 1964-68, XXIV, doc. 414) and telegrams 455 and 605, airgram A-328; `cal.1964-01-24.africa`, `cal.1964-01-30.portugal`.
+- Rusk's information on cross-frontier terrorism in Africa (XII, doc. 147 n.7): not identified; `cal.1964-01-24.portugal-3`.
+- Rusk's meeting with Pak (XXIX, pt. 1, doc. 3); `cal.1964-01-29.korea`.
+- Embassy Moscow telegram 2221 and Bonn's 457 (XV, docs. 5 and 6); `cal.1964-01-24.soviet-union`.
+- Rusk's letter to Butler proposing preliminary talks with Peck (XXVII, doc. 105); `cal.1964-01-24.cambodia-2`.
+- The 303 Committee's records of its June 4 meeting (XII, doc. 92 n.2); `cal.1964-06-04.italy`.
+### Dates to settle
+- The day of U Thant's statement on Portuguese Africa; `cal.1964-01-24.portugal-4`.
+- The day of Venezuela's complaint against Cuba to the OAS (XXXII, doc. 226); `cal.1964-01-24.cuba-6`.

@@ -21,7 +21,6 @@ The list was made by going through each document and footnote for dated acts and
 | XIV, 8 n.4; XII, 147 n.8 | July 10, 1954 | P.L. 480 enacted | outside the span |
 | XXIV, 100 n.1 | Feb. 4, 1964 | Read sends Bundy the Morocco paper under a covering memorandum | covering paper (cited in the note) |
 | XII, 147 n.10 | Jan. 29, 1964 | the memorandum of conversation pouched by airgram | covering paper (cited in the note) |
-| XXXII, 226 n.1 | Apr. 6, 1964 | Scott's memorandum to U. Alexis Johnson naming the drafters | adds nothing to the paper it reports (C8; cited in the note) |
 
 Drafting, clearance, approval, repetition and initialing lines in the source notes are the documents' file and transmission (C9) and are given no rows, except where the note says more (the President's mark on XXIX, pt. 1, doc. 2; Rusk's initials).
 
