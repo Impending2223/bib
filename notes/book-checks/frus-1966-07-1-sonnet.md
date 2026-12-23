@@ -1,6 +1,6 @@
 # FRUS documents of July 1-7, 1966 (`notes/frus-reading/1966-07-1.tsv`): reading note
 
-Sonnet reader, Dec. 23, 2026. Patch `inbox/2026-12-23-frus-1966-07-1-sonnet.yaml`: 110 new entries, 1 place key (dortmund), edits of 2 entries, words added to 2. Witnesses `inbox/witnesses/2026-12-23-frus-1966-07-1-sonnet.yaml` (46 rows: 43 "not held", 3 "not found"). New rows in `sources/people.yaml`: virginia-rusk, attarbashi, adnan-abd-al-jalil, ricardo-illia, rabanal, al-friendly, robert-j-fluker, hashimoto.
+Sonnet reader, Dec. 23, 2026. Patch `inbox/2026-12-23-frus-1966-07-1-sonnet.yaml`: 110 new entries, 1 place key (dortmund), edits of 2 entries, words added to 2. Witnesses `inbox/witnesses/2026-12-23-frus-1966-07-1-sonnet.yaml` (46 rows: 43 "not held", 3 "not found"). New rows in `sources/people.yaml`: virginia-rusk, attarbashi, adnan-abd-al-jalil, ricardo-illia, rabanal, alfred-friendly, robert-j-fluker, hashimoto.
 
 ## The copy
 

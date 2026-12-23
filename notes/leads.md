@@ -4159,3 +4159,13 @@ Undated in the book, for another source:
 - The day of Johnson's approval of the $10 million loan to Ecuador (cal.1966-06-23.latin-america-ecuador).
 - The day of Gandhi's Moscow visit as the telegram of June 24 expects it (cal.1966-06-23.pakistan-3).
 
+
+## FRUS June 28-30, 1966 (frus-1966-06-6, a Sonnet reader, merged Dec. 23, 2026)
+
+### Sources not reached
+- FRUS 1964-68, XXVII, doc. 76: Rusk's combined report to Johnson and Ball on the SEATO and ANZUS meetings and the quadripartite talks (`cal.1966-06-30.australia-new-zealand`).
+- FRUS 1964-68, XXX, doc. 92: the Study Group's Short Range Report of Apr. 30, 1965 (`cal.1965-04-30.china`).
+- W. Herring, ed., Secret Diplomacy, 242-43, 245-47: Goldberg's telegrams of July 6 and 9 (`cal.1966-07-06.vietnam-marigold-3`, `cal.1966-07-09.vietnam-marigold-2`).
+
+### Units no source read dates
+- The U.S. warning to Somalia when it decided to accept Soviet military aid (XXIV, doc. 313, para. 4e; no year given).
