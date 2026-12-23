@@ -3548,3 +3548,15 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - [[w.aapd-1961]], no. 126 (Jansen on Portugal, Apr. 28): only its note 20 is told (`cal.1961-05-03.west-germany`).
 - [[w.aapd-1961]], no. 133 (Duckwitz against aid to Israel): only its notes 14-15 are told (`cal.1961-05-06.west-germany`, `cal.1961-05-23.west-germany`).
 - *Auswärtiger Ausschuß 1957-1961*, 1197-1201 (the secret sitting of Apr. 27; no. 124, 565 n.15): check the card before citing.
+
+## Documents diplomatiques français 1960, tome I, nos. 141-149 (ddf-1960-1e, merged Dec. 23, 2026)
+
+### Not held
+- Unprinted: the Moscow telegrams of Mar. 31, Apr. 1, 5, 22 and June 16 (no. 148 nn.), the NATO mission telegrams 173, 195 and 211 (no. 149 nn.), the instruction of Mar. 29 to Tunis (no. 141 n.3): witness rows filed.
+- The book on Khrushchev's visit to France and its title (no. 148, 406 n.2).
+
+### To settle
+- `cal.1960-04-02.europe-and-the-alliance-france`, `cal.1960-04-02.france-5`: the writer and day of the margin notes on the atomic accord as filed (no. 146, 401 nn.1-2, 402 n.1).
+- `cal.1960-04-01.guinea`: the day of the Guinean money reform and of the Community states' protest on coffee (no. 146, 391; "a month ago", "a few days ago").
+- `cal.1960-03-28.europe-and-the-alliance-france` and `-2` ("no meeting of minds in the first conversation" on Germany): the French record has no Germany talk on Mar. 23, so the first conversation on Germany is Mar. 24's.
+- `cal.1960-04-03.europe-and-the-alliance-france`: the day of the communiqué (the volume prints it dated Apr. 2, no. 146, 396; FRUS 1958-60, IX, doc. 122 n.3 gives Apr. 3).
