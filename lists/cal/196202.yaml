@@ -245,10 +245,10 @@ entries:
     place: moscow
     thread: berlin-and-vienna
     also: [soviet-union]
-    c: Thompson holds his third sounding talk with Gromyko on Berlin.
-    n: '[[w.akten-zur-auswartigen-politik]], no. 28, 161 n.9. [[w.ddf-1962]], I, no. 55, 159 n.1. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Check: the talk''s content; doc. 54. Names: Thompson, Gromyko.'
+    c: 'Thompson and Gromyko''s third talk on Berlin. Gromyko restates the known Soviet positions without giving way. Thompson hands over an aide-mémoire summing up his three instructions, a summary of the access-authority proposal and an all-Berlin solution modeled on the Western plan of May 26, 1959. Gromyko: the authority merits no serious discussion; the West''s fixing on access shows it unrealistic and not ready to negotiate seriously on Berlin; the Soviet government will in due time sign the peace treaty with East Germany. The talks are to go on; Thompson means to leave the Soviets to propose the next date.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 28, 161 n.9; [[w.ddf-1962]], I, no. 55, 159 n.1; [[w.akten-zur-auswartigen-politik]], no. 56, 270–271. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: FRUS 1961–63, XIV, 784–88 (cited by [[w.akten-zur-auswartigen-politik]], no. 54, 261 n.4). Names: Thompson, Gromyko.'
     tags: [name:thompson-llewellyn-e, name:gromyko-andrei]
-    aliases: [cal.1962-02-01.berlin-and-vienna-2]
+    aliases: [cal.1962-02-01.berlin-and-vienna-2, cal.1962-02-01.berlin-and-vienna-3]
   - id: cal.1962-02-01.soviet-union
     when: Feb. 1
     date: '1962-02-01'
@@ -266,6 +266,15 @@ entries:
     also: [morocco]
     c: 'The Algerian–Moroccan talks end in a short joint communiqué: indissoluble solidarity, Moroccan aid to the Algerian people''s struggle for independence, unity and territorial integrity; a permanent ministerial commission for a united Maghreb. Frontiers and Saharan cooperation go unmentioned.'
     n: '[[w.ddf-1962]], I, no. 39, 99–100. Made public: [[w.ddf-1962]] (1998).'
+  - id: cal.1962-02-01.testing
+    when: Feb. 1
+    date: '1962-02-01'
+    place: london
+    thread: testing
+    also: [britain, berlin-and-vienna, europe-and-the-alliance]
+    c: 'In London, officials of the Foreign Office tell Balken of the American–British plans for Geneva: the arms-control proposals are to be detached from the Berlin negotiations (a four-power commission) and fitted to general disarmament, perhaps as a step preceding a first stage.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 62, 327 n.16. Werz notes on Feb. 5 that the British thought the Soviets would reject such measures as an attempt to legalize espionage. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Werz, note of Feb. 5, 1962, VS-Bd. 4016 (302), B 150, Aktenkopien 1962 (cited by [[w.akten-zur-auswartigen-politik]], no. 62, 327 n.16). Names: Balken.'
+    tags: [name:richard-balken]
   - id: cal.1962-02-02.vietnam
     when: Feb. 2
     date: '1962-02-02'
@@ -533,6 +542,89 @@ entries:
     n: '[[w.ddf-1962]], I, no. 35, 85–86. Made public: [[w.ddf-1962]] (1998). See [[cal.1962-02-02.trade]]. Names: Couve de Murville.'
     tags: [name:couve-de-murville-maurice]
     time_zone: Europe/Paris
+  - id: cal.1962-02-02.berlin-and-vienna
+    when: Feb. 2
+    date: '1962-02-02'
+    place: washington
+    thread: berlin-and-vienna
+    also: [soviet-union]
+    follows:
+      - cal.1962-02-02.berlin-and-vienna-4
+    c: 'Grewe to Rusk, with Kohler, on Thompson''s third talk with Gromyko. Rusk, still busy with statements on Punta del Este, has not studied Thompson''s report. Kohler: not yet the full third round, rather two and a half. Rusk: perhaps time for the Western powers to take stock of Soviet motives, of events inside the Soviet Union and between Peking and Moscow; after Grewe''s return, a joint review to set course. Kohler: the Berlin and Soviet experts, meeting weekly, are disoriented and lately reach no clear conclusions.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 54, 261–262. Grewe''s words: heute nachmittag. Schröder marks the passage on the experts with a cross (262 n.7). The cable was laid before Schröder (261 n.1). Sent Feb. 2 at 11 p.m.; arrived Feb. 3 at 6:15 a.m. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Grewe, Rusk, Kohler, Thompson, Gromyko.'
+    tags: [name:grewe-wilhelm, name:rusk-dean, name:kohler-foy-d, name:thompson-llewellyn-e, name:gromyko-andrei]
+    time_range:
+      - 1962-02-02T17:00Z
+      - 1962-02-02T23:00Z
+    time_band: afternoon
+    time_zone: America/New_York
+  - id: cal.1962-02-02.berlin-and-vienna-2
+    when: Feb. 2
+    date: '1962-02-02'
+    place: washington
+    thread: berlin-and-vienna
+    also: [west-germany, soviet-union]
+    part_of: cal.1962-02-02.berlin-and-vienna
+    c: 'Rusk asks about press talk of German-Soviet bilateral talks. Grewe: the two largest parties very skeptical; official statements too, though careful that the government not be charged with never seriously examining the Soviet memorandum, or with burying a direct talk early without compelling cause; a Soviet campaign through separate talks with German politicians and journalists; what matters is what is talked about. Rusk takes it without comment, having tied the question to his proposed review.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 54, 262. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Grewe, Rusk.'
+    tags: [name:grewe-wilhelm, name:rusk-dean]
+    time_range:
+      - 1962-02-02T17:00Z
+      - 1962-02-02T23:00Z
+    time_band: afternoon
+    time_zone: America/New_York
+  - id: cal.1962-02-02.berlin-and-vienna-3
+    when: Feb. 2
+    date: '1962-02-02'
+    place: washington
+    thread: berlin-and-vienna
+    also: [europe-and-the-alliance]
+    part_of: cal.1962-02-02.berlin-and-vienna
+    c: 'Rusk asks about political contingency planning for a Soviet peace conference and separate treaty. Kohler and Grewe recall the notes and draft statements prepared; Grewe: nothing joint for an invitation or signature. Kohler: warn the neutrals in time. Grewe: no state outside the bloc accepted in 1959; remind the new states of the neutrals'' 1959 stand. Kohler: Finland took that line first and can no longer be counted on; agrees. Grewe''s impression: the Americans think the Soviets undecided, have not decided themselves, feel the crisis eased and no time pressure.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 54, 262–264. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Grewe, Rusk, Kohler.'
+    tags: [name:grewe-wilhelm, name:rusk-dean, name:kohler-foy-d]
+    time_range:
+      - 1962-02-02T17:00Z
+      - 1962-02-02T23:00Z
+    time_band: afternoon
+    time_zone: America/New_York
+  - id: cal.1962-02-02.berlin-and-vienna-4
+    when: Feb. 2
+    date: '1962-02-02'
+    place: washington
+    thread: berlin-and-vienna
+    also: [soviet-union]
+    c: 'Kohler briefs the Washington Ambassadorial Group on the third talk: Thompson summarized his instructions and handed over a résumé of a draft statute for an international Berlin access authority and a proposal for an all-Berlin solution; Gromyko could give only a partial answer, the other half of the "third round" still to come. Grewe reports it.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 54, 261 n.2. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Grewe, Drahtbericht Nr. 397, Feb. 2, 1962, VS-Bd. 8452 (Ministerbüro), B 150, Aktenkopien 1962 (cited by [[w.akten-zur-auswartigen-politik]], no. 54, 261 n.2). Names: Kohler, Thompson, Gromyko, Grewe. Check: the day of the briefing; the note dates it by Grewe''s report of Feb. 2 on the talk of "the day before".'
+    tags: [name:kohler-foy-d, name:thompson-llewellyn-e, name:gromyko-andrei, name:grewe-wilhelm]
+  - id: cal.1962-02-02.cuba
+    when: Feb. 2
+    date: '1962-02-02'
+    place: washington
+    thread: cuba
+    c: Rusk reports on radio and television on the meeting of foreign ministers of the Organization of American States, Jan. 22–31.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 54, 261 n.3. To check: [[w.department-of-state-bulletin]], vol. 46 (1962), 267–69 (cited by [[w.akten-zur-auswartigen-politik]], no. 54, 261 n.3). Names: Rusk.'
+    tags: [name:rusk-dean]
+  - id: cal.1962-02-02.berlin-and-vienna-5
+    when: Feb. 2
+    date: '1962-02-02'
+    place: moscow
+    thread: berlin-and-vienna
+    also: [soviet-union]
+    follows:
+      - cal.1962-02-01.berlin-and-vienna-3
+    c: 'Kroll reports Gromyko''s words to Thompson: the Soviet government is not there to play traffic policeman on GDR territory; access must respect GDR sovereignty or there is no chance of agreement; Moscow categorically rejects any recognition of the occupation status of Berlin, refuses all discussion of an all-Berlin statute, and a West Berlin plebiscite is as little possible.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 56, 271 n.17. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Kroll, Drahtbericht Nr. 101, Feb. 2, 1962, VS-Bd. 3489 (AB 700), B 150, Aktenkopien 1962 (cited by [[w.akten-zur-auswartigen-politik]], no. 56, 271 n.17). Names: Kroll, Gromyko, Thompson.'
+    tags: [name:kroll-hans-s, name:gromyko-andrei, name:thompson-llewellyn-e]
+  - id: cal.1962-02-02.europe-and-the-alliance
+    when: Feb. 2
+    date: '1962-02-02'
+    place: paris
+    thread: europe-and-the-alliance
+    also: [defense, west-germany]
+    c: 'Walther sends Hase a note of the NATO Council sitting of Feb. 1: general agreement will probably be reached that the Council obtain American guarantees that the atom warheads now stocked in Europe stay at NATO''s disposal in number and quality, and that the nuclear suppression of the targets in the military plans, above all the Soviet missile bases, stays assured.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 70, 361 n.16. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Walther, note sent by private service letter to Hase, Feb. 2, 1962, VS-Bd. 1997 (201), B 150, Aktenkopien 1962 (cited by [[w.akten-zur-auswartigen-politik]], no. 70, 361 n.16). Names: Walther, Hase.'
+    tags: [name:gebhard-von-walther, name:karl-gunther-von-hase, ok:fields-time]
   - id: cal.1962-02-03.cuba
     when: Feb. 3
     date: '1962-02-03'
@@ -720,6 +812,23 @@ entries:
       - 1962-02-03T10:00Z
     time_band: afternoon
     time_zone: Asia/Shanghai
+  - id: cal.1962-02-03.berlin-and-vienna
+    when: Feb. 3
+    date: '1962-02-03'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [europe-and-the-alliance, west-germany]
+    c: 'A telegram to Washington is drafted on the military planning against obstruction of land access to Berlin: German supply traffic by land or water could be protected by militarily guarded truck or barge convoys, Allied crews on German trains and boats, or declaring it Allied transport; if obstruction goes on, Allied traffic counts as affected, and "Freestyle" or like measures on rail or water begin.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 57, 273–274 and n.4. The telegram was to be signed by Carstens. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Drahterlaß, drafted Feb. 3, 1962, VS-Bd. 3591 (AB 7), B 150, Aktenkopien 1962 (cited by [[w.akten-zur-auswartigen-politik]], no. 57, 273 n.4).'
+  - id: cal.1962-02-03.berlin-and-vienna-2
+    when: Feb. 3
+    date: '1962-02-03'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [west-germany]
+    c: Krapf's paper on land access to Berlin.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 57, 278 n.15. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Krapf, Aufzeichnung "Landzugang nach Berlin", Feb. 3, 1962, VS-Bd. 3591 (AB 7), B 150, Aktenkopien 1962 (cited by [[w.akten-zur-auswartigen-politik]], no. 57, 278 n.15). Names: Krapf.'
+    tags: [name:krapf-franz]
   - id: cal.1962-02-04.china-leadership
     when: Feb. 4
     date: '1962-02-04'
@@ -911,8 +1020,13 @@ entries:
     place: paris
     thread: france
     also: [european-community, africa-algeria-morocco]
-    c: 'Élysée: de Gaulle''s radio and television address, confirming his policy on Europe, the Common Market and Algeria.'
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 414. Names: de Gaulle.'
+    c: 'Élysée: de Gaulle''s radio and television address, confirming his policy on Europe, the Common Market and Algeria.{1} De Gaulle: the old system of conventions, forcing on France the part of an integrated, colorless nation, hampers her will to power and a policy of her own; before the end of next year she will have the first operational unit of a French atomic force, and will go on developing the deterrent as long as others hold such weapons.{2}'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 414; [[w.akten-zur-auswartigen-politik]], no. 70, 363–364 and nn.21, 24. Names: de Gaulle.'
+    src:
+      c: '73393413'
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-1986 414: 1'
+        - 'w.akten-zur-auswartigen-politik no. 70, 363–364 and nn.21, 24: 2'
     tags: [name:de-gaulle-charles]
   - id: cal.1962-02-05.europe-and-the-alliance
     when: Feb. 5–7
@@ -1003,6 +1117,162 @@ entries:
     part_of: cal.1962-02-05.africa-algeria-morocco-2
     c: 'The French note: it would be surprising had frontiers not come up; the provisional government holds that they and Saharan cooperation wait for independence and refuses commitments before. Both sides having doubted a united Maghreb, the plans are probably rather theoretical, needing Tunisia and better Moroccan-Tunisian relations.'
     n: '[[w.ddf-1962]], I, no. 39, 100. Made public: [[w.ddf-1962]] (1998). See [[cal.1962-02-01.africa-algeria-morocco]].'
+  - id: cal.1962-02-05.european-community
+    when: Feb. 5
+    date: '1962-02-05'
+    time: 1962-02-05T16:30Z
+    place: bonn
+    thread: european-community
+    also: [france, britain, west-germany]
+    follows:
+      - cal.1962-02-05.european-community-4
+    c: 'Adenauer receives Monnet, who is worried for political union. Adenauer: urgently necessary. Monnet: Adenauer must at some point take a clear position to de Gaulle; France''s amendments to the draft statute would cut out the whole community past, and the Belgians, Italians and others have made demagogic suggestions; reject both, for both would delay a settlement, and only Adenauer can. Not yet, but join the talks at month''s end, after the study commission of Feb. 19. Begin at once, the heads of government having announced it on July 18 and inaction sure to be taken as failure; before the British negotiations end, so Britain would join, delay risking many problems.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 55, 264–265. Palais Schaumburg, 5:30 p.m. Record made by the interpreter Colette Bouverat on Feb. 6 (264 n.1). Also printed in excerpt in *Dokumente zur Europäischen Sicherheitspolitik*, ch. 6, no. 20 (268). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Adenauer, Monnet, de Gaulle.'
+    tags: [name:adenauer-konrad, name:monnet-jean, name:de-gaulle-charles]
+    time_zone: Europe/Berlin
+  - id: cal.1962-02-05.european-community-2
+    when: Feb. 5
+    date: '1962-02-05'
+    time: 1962-02-05T16:30Z
+    place: bonn
+    thread: european-community
+    also: [europe-and-the-alliance]
+    part_of: cal.1962-02-05.european-community
+    c: 'Monnet: Europe has grown very important to the Americans, the drive shown on agriculture in December having had a considerable effect, so that they begin to feel Europe becoming a world power, and union, binding France and Germany closely, matters to both sides; the administration still wants political union, though many who fear a rival Europe should not be heeded. In two weeks in January he spoke with Kennedy and other leaders, all impressed and seeing Europe as a power to go with them. America will keep this attitude only if Europe is made. Union must make Europe an equal partner, not one divided inside an Atlantic union America dominates; so the administration holds. Adenauer: he shares these views entirely.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 55, 265. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Monnet, Kennedy, Adenauer.'
+    tags: [name:monnet-jean, name:kennedy-john-f, name:adenauer-konrad]
+    time_zone: Europe/Berlin
+  - id: cal.1962-02-05.britain
+    when: Feb. 5
+    date: '1962-02-05'
+    time: 1962-02-05T16:30Z
+    place: bonn
+    thread: britain
+    also: [european-community, economy]
+    part_of: cal.1962-02-05.european-community
+    c: 'Adenauer, after mentioning a talk with Blessing on the Atlantic community, fears it. Asked whether Britain would join political union, Monnet: yes, Britain knows Europe cannot be reversed and that alone it no longer has influence on the United States, as Macmillan''s Washington meeting showed; Heath and Macmillan, in Bermuda and Washington, asked Kennedy what Britain should do and whether a member Britain could keep its old relations with the United States, and Kennedy advised Macmillan to join the Common Market. Adenauer: France and the Federal Republic were much put out by the Bermuda communiqué. Monnet heard this from Kennedy, Ball, Bundy and Englishmen such as Frank Lee; Britain does not want an Atlantic community either.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 55, 265–266. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Adenauer, Blessing, Monnet, Macmillan, Heath, Kennedy, Ball, Bundy, Lee.'
+    tags: [name:adenauer-konrad, name:blessing-karl, name:monnet-jean, name:macmillan-harold, name:heath-edward-r-g, name:kennedy-john-f, name:ball-george-w, name:bundy-mcgeorge, name:lee-frank]
+    time_zone: Europe/Berlin
+  - id: cal.1962-02-05.west-germany
+    when: Feb. 5
+    date: '1962-02-05'
+    time: 1962-02-05T16:30Z
+    place: bonn
+    thread: west-germany
+    also: [europe-and-the-alliance]
+    part_of: cal.1962-02-05.european-community
+    c: 'Adenauer: Kennedy, who has a direct telephone line to Macmillan, once asked whether he wished one too, and, told yes, did nothing.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 55, 266. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Adenauer, Kennedy, Macmillan.'
+    tags: [name:adenauer-konrad, name:kennedy-john-f, name:macmillan-harold]
+    time_zone: Europe/Berlin
+  - id: cal.1962-02-05.european-community-3
+    when: Feb. 5
+    date: '1962-02-05'
+    time: 1962-02-05T16:30Z
+    place: bonn
+    thread: european-community
+    also: [france, britain, west-germany]
+    part_of: cal.1962-02-05.european-community
+    c: 'Adenauer doubts Europe can use the Commonwealth; Monnet: it cannot technically come into the Common Market. He does not know whether de Gaulle will stay, but hopes so. Act fast; reject the new French and Italian proposals; leave the Coal and Steel Community and the EEC alone; the economy stays in the communities and the political authority takes economic questions only exceptionally and by their rules; Adenauer should step in personally at the right time, not yet.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 55, 267. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Monnet, de Gaulle, Adenauer.'
+    tags: [name:monnet-jean, name:de-gaulle-charles, name:adenauer-konrad]
+    time_zone: Europe/Berlin
+  - id: cal.1962-02-05.west-germany-2
+    when: Feb. 5
+    date: '1962-02-05'
+    time: 1962-02-05T16:30Z
+    place: bonn
+    thread: west-germany
+    also: [france, europe-and-the-alliance, european-community]
+    part_of: cal.1962-02-05.european-community
+    c: 'Adenauer: de Gaulle has lately put his old three-power directorate proposals to Kennedy again behind his back, and they were spread in American public opinion; this touched him very unpleasantly. He will think over Monnet''s suggestions and, he believes, act as advised. Blessing spoke of plans for European monetary integration, which he thinks premature; Monnet agrees.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 55, 267. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Adenauer, de Gaulle, Kennedy, Monnet, Blessing.'
+    tags: [name:adenauer-konrad, name:de-gaulle-charles, name:kennedy-john-f, name:monnet-jean, name:blessing-karl]
+    time_zone: Europe/Berlin
+  - id: cal.1962-02-05.european-community-4
+    when: Feb. 5
+    date: '1962-02-05'
+    thread: european-community
+    also: [europe-and-the-alliance, economy]
+    c: Blessing sets out to Adenauer his ideas of an Atlantic community, widespread in business circles, and speaks of plans for European monetary integration.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 55, 265–267. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Blessing, Adenauer.'
+    tags: [name:blessing-karl, name:adenauer-konrad]
+  - id: cal.1962-02-05.berlin-and-vienna
+    when: Feb. 5
+    date: '1962-02-05'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [soviet-union, west-germany]
+    c: 'Ritter''s analysis of the three Thompson–Gromyko talks, drafted by Reinkemeyer: no basis for negotiation; the Soviets take maximum positions; Gromyko insists harder that East German sovereignty is the only basis for access, and after promising to examine the international access authority, the one positive element, rejected it outright in the second and third talks. His draft statute and guarantee protocol are unacceptable, resting on ending the Western powers'' original rights and repeating the demand for a Soviet contingent in West Berlin.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 56, 268–271. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Ritter, Reinkemeyer, Thompson, Gromyko.'
+    tags: [name:joachim-friedrich-ritter, name:hans-albert-reinkemeyer, name:thompson-llewellyn-e, name:gromyko-andrei]
+  - id: cal.1962-02-05.berlin-and-vienna-2
+    when: Feb. 5
+    date: '1962-02-05'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [soviet-union]
+    part_of: cal.1962-02-05.berlin-and-vienna
+    c: 'Ritter: the hardness may be tactics, to test whether the Western positions are firm and draw Thompson into "further questions"; but Moscow probably expects too little to give up the Berlin lever. It will threaten the separate treaty harder; after it, without acute war risk, East Germany would take over the access routes, leaving Allied traffic alone at first and obstructing German traffic, for instance by a passport and visa requirement. Unless the West then gives more, the separate treaty is again possible. It is too early to judge, and sudden Soviet shifts are never excluded, but no final decision yet and no special haste; the West should not break off, nor Thompson raise new subjects; the odium of a break to fall on the Soviets.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 56, 272. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Ritter, Thompson.'
+    tags: [name:joachim-friedrich-ritter, name:thompson-llewellyn-e]
+  - id: cal.1962-02-05.berlin-and-vienna-3
+    when: Feb. 5
+    date: '1962-02-05'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [soviet-union, west-germany]
+    follows:
+      - cal.1962-02-05.berlin-and-vienna
+    c: 'Carstens writes on Ritter''s analysis that he agrees, and adds a further motive: the Soviets may want to steer the talk with the United States into a dead end, so as then to talk with Bonn.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 56, 268 n.1. The paragraph was put into the text on Carstens''s instruction (272 n.20). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Carstens, Ritter.'
+    tags: [name:carstens-karl, name:joachim-friedrich-ritter]
+  - id: cal.1962-02-05.europe-and-the-alliance-5
+    when: Feb. 5
+    date: '1962-02-05'
+    place: paris
+    thread: europe-and-the-alliance
+    also: [berlin-and-vienna, canada, italy]
+    c: 'NATO Council, after the American briefing on Thompson''s talk of Feb. 1: Belgium, Canada, Italy and the Netherlands sharply criticize the late information and lack of consultation; Casardi, in the chair, concludes that the Council feels shut out by the Four and presses closer consultation, already while Western steps are prepared. It charges Stikker to tell the Ambassadorial Group.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 59, 282; [[w.akten-zur-auswartigen-politik]], no. 59, 281 n.3. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Plehwe, Drahtbericht NATO Paris Nr. 156, Feb. 5, 1962, VS-Bd. 3489 (AB 700), B 150, Aktenkopien 1962 (cited by [[w.akten-zur-auswartigen-politik]], no. 59, 281 n.3). Names: Casardi, Stikker, Thompson.'
+    tags: [name:alberico-casardi, name:stikker-dirk-u, name:thompson-llewellyn-e]
+  - id: cal.1962-02-05.cuba-2
+    when: Feb. 5–7
+    date: '1962-02-05'
+    place: washington
+    thread: cuba
+    also: [europe-and-the-alliance]
+    c: The Americans told Stikker they mean to ask the NATO Council that members' trade with Cuba be cut to COCOM terms and that the European powers reduce their imports from Cuba.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 63, 333. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Stikker. Check: the day of the talk.'
+    tags: [name:stikker-dirk-u]
+  - id: cal.1962-02-05.europe-and-the-alliance-2
+    when: Feb. 5–7
+    date: '1962-02-05'
+    place: washington
+    thread: europe-and-the-alliance
+    also: [greece]
+    c: 'Stikker: NATO''s focus on Berlin has let the flank powers Turkey and Greece be somewhat forgotten; the Americans promise plans to show them their problems are not neglected.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 63, 333. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Stikker. Check: the day of the talk.'
+    tags: [name:stikker-dirk-u]
+  - id: cal.1962-02-05.europe-and-the-alliance-3
+    when: Feb. 5–7
+    date: '1962-02-05'
+    place: washington
+    thread: europe-and-the-alliance
+    also: [defense]
+    c: Stikker tells Walther in confidence that in his talks of Feb. 5–7 Kennedy and McNamara seemed favorable to American guarantees to keep the warheads in Europe and strike set targets, and to informing at least the continental members of warhead stocks, targeting, the striking command and yields; Kennedy agreed to guidelines for use, seeming to claim only a veto, said a change in the McMahon Act was not ruled out, and seemed ready to hold release and use for a time in trust for the Council until a rule was found.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 63, 331 n.6. Walther reported on Feb. 12. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Walther, Drahtbericht Nr. 177, Feb. 12, 1962, VS-Bd. 3590 (AB 7), B 150, Aktenkopien 1962 (cited by [[w.akten-zur-auswartigen-politik]], no. 63, 331 n.6); FRUS 1961–63, XIII, 357–64 (cited by no. 63, 331 n.5). Names: Stikker, Walther, Kennedy, McNamara. Check: Kennedy saw Stikker on Feb. 6, by the volume''s note to the cable.'
+    tags: [name:stikker-dirk-u, name:gebhard-von-walther, name:kennedy-john-f, name:mcnamara-robert-s]
+  - id: cal.1962-02-05.europe-and-the-alliance-4
+    when: Feb. 5
+    date: '1962-02-05'
+    place: washington
+    thread: europe-and-the-alliance
+    also: [berlin-and-vienna]
+    c: Stikker talks with Rusk in Washington, and on Feb. 6 with Kennedy.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 63, 331 and n.5; [[w.akten-zur-auswartigen-politik]], no. 63, 334. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: FRUS 1961–63, XIII, 357–64 (cited by [[w.akten-zur-auswartigen-politik]], no. 63, 331 n.5). Names: Stikker, Rusk.'
+    tags: [name:stikker-dirk-u, name:rusk-dean]
   - id: cal.1962-02-06.school-aid
     when: Feb. 6
     date: '1962-02-06'
@@ -1295,6 +1565,136 @@ entries:
     c: Adoula lunches at U Thant's with Bérard among the guests.
     n: '[[w.ddf-1962]], I, no. 45, 127. Made public: [[w.ddf-1962]] (1998). Names: Adoula, U Thant, Bérard.'
     tags: [name:adoula-cyrille, name:u-thant, name:berard-armand]
+  - id: cal.1962-02-06.european-community
+    when: Feb. 6
+    date: '1962-02-06'
+    place: bonn
+    thread: european-community
+    also: [west-germany]
+    follows:
+      - cal.1962-02-05.european-community
+    c: Monnet is to meet Ministerialdirektor Jansen, whom, Adenauer agrees, he will tell what passed with the chancellor.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 55, 267–268. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Monnet, Jansen, Adenauer. Check: whether it met.'
+    tags: [name:monnet-jean, name:josef-jansen, name:adenauer-konrad]
+  - id: cal.1962-02-06.berlin-and-vienna
+    when: Feb. 6
+    date: '1962-02-06'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [west-germany]
+    follows:
+      - cal.1962-02-05.berlin-and-vienna-3
+    c: 'Pfeffer notes for the Germany and Berlin working group that Carstens asks for a new, amended draft of the analysis. Ritter lays the amended analysis before Carstens the same day: twenty further copies ready for Krone, the nine department heads, the ambassadors at large and the participants in the coming ambassadors'' conference.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 56, 268 n.1. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Pfeffer, Carstens, Ritter, Krone.'
+    tags: [name:franz-pfeffer, name:carstens-karl, name:joachim-friedrich-ritter, name:krone-heinrich]
+  - id: cal.1962-02-06.berlin-and-vienna-2
+    when: Feb. 6
+    date: '1962-02-06'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [europe-and-the-alliance, west-germany]
+    c: 'The Germany and Berlin working group, on protecting civilian land traffic: Referat 700 agrees with the American view that all civilian traffic serving the livelihood and jobs of Berliners falls under the three powers'' access rights, which must be kept from being watered down, given British doubts; look beyond trucks to rail, water, cars, buses and rail passengers. Rail needs the Eastern Reichsbahn and water the zone''s locks and tugs, so force cannot push barges through; accustom the other side to soldiers on water and rail by occasional, irregular steps that give no warning of protection to come, guards on freight trains or, as Thomas had proposed, military boats.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 57, 274–275. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Check: who Thomas is.'
+  - id: cal.1962-02-06.berlin-and-vienna-3
+    when: Feb. 6
+    date: '1962-02-06'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [europe-and-the-alliance]
+    part_of: cal.1962-02-06.berlin-and-vienna-2
+    c: 'On the road: civilian traffic to be put under military protection suddenly, Soviet controllers, as for Allied traffic, then being competent for it, and jams at checkpoints forestalled; not every driver may be willing, and no law yet allows conscripting them; German drivers perhaps enrolled in the Allied Labour Service and uniformed, at least given Allied passes, an Allied escort in every vehicle if possible, or the Allies supply drivers.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 57, 275–276. Made public: [[w.akten-zur-auswartigen-politik]] (2010).'
+  - id: cal.1962-02-06.berlin-and-vienna-4
+    when: Feb. 6
+    date: '1962-02-06'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [britain, france, europe-and-the-alliance]
+    part_of: cal.1962-02-06.berlin-and-vienna-2
+    c: 'Britain and France to share: not the Americans alone give military protection; perhaps divide by route or by passenger and freight, as in the airlift; outwardly the three protecting powers take the initiative and carry full responsibility at every stage.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 57, 277. Made public: [[w.akten-zur-auswartigen-politik]] (2010).'
+  - id: cal.1962-02-06.berlin-and-vienna-5
+    when: Feb. 6
+    date: '1962-02-06'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [west-germany, economy]
+    part_of: cal.1962-02-06.berlin-and-vienna-2
+    c: 'Figures: January–September 1961 about 600 trips to and 600 from Berlin a working day, 375 each way through Helmstedt, 9,000 tons to Berlin and 3,600 out; the Helmstedt autobahn 64 to 65 percent of truck trips, 63 percent of goods. Monthly to Berlin: 248,000 tons by road, 176,000 by rail, 242,000 by water; eleven freight trains a day, as printed 6,500 tons west to east and 7,000 east to west (1960: 2.2 million and 0.19 million tons). All land traffic cannot shift to the autobahn: 9.8 million tons in 1960 both ways, about 3.4 million by inland waterway and 2.4 million by rail.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 57, 277–278. Statistics attached to the file (277 n.14). Check: the daily east-west tonnage, printed so, sits ill with the 1960 totals. Made public: [[w.akten-zur-auswartigen-politik]] (2010).'
+  - id: cal.1962-02-06.europe-and-the-alliance
+    when: Feb. 6
+    date: '1962-02-06'
+    place: washington
+    thread: europe-and-the-alliance
+    also: [berlin-and-vienna]
+    follows:
+      - cal.1962-02-05.europe-and-the-alliance-5
+    c: Grewe reports that the Ambassadorial Group will hold an informal session with Stikker on Feb. 7 and asks for instructions.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 59, 281 n.4. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Grewe, Drahtbericht Nr. 409, Feb. 6, 1962, VS-Bd. 2066 (201), B 150, Aktenkopien 1962 (cited by [[w.akten-zur-auswartigen-politik]], no. 59, 281 n.4). Names: Grewe, Stikker.'
+    tags: [name:grewe-wilhelm, name:stikker-dirk-u]
+  - id: cal.1962-02-06.testing-3
+    when: Feb. 6
+    date: '1962-02-06'
+    place: washington
+    thread: testing
+    also: [berlin-and-vienna]
+    c: In the American Arms Control and Disarmament Agency it is said that the arms-control proposals worked out for a Berlin solution are, except the idea of exchanging military missions, part of the American disarmament statement; whether the working papers will be redone or replaced, the official does not say.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 62, 327 n.17. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Lilienfeld, Drahtbericht Nr. 418, Feb. 6, 1962, VS-Bd. 4010 (302/11 8), B 150, Aktenkopien 1962 (cited by [[w.akten-zur-auswartigen-politik]], no. 62, 327 n.17).'
+  - id: cal.1962-02-06.testing-4
+    when: Feb. 6
+    date: '1962-02-06'
+    place: bonn
+    thread: testing
+    also: [berlin-and-vienna, soviet-union, europe-and-the-alliance]
+    c: 'Balken argues that a European security system even partly on Soviet lines would free Moscow from its hardest Berlin problem, separate treaty or not: a separate treaty is no desirable solution for Khrushchev, and opening talks on a zone of limited armament in Central Europe, with its obligations on both parts of Germany, would give him a way out, coming near a peace treaty on the status quo.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 62, 326 n.12. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Aufzeichnung 302-82.01/4-283/62, Feb. 6, 1962, VS-Bd. 4010 (302/11 8), B 150, Aktenkopien 1962 (cited by [[w.akten-zur-auswartigen-politik]], no. 62, 326 n.12). Names: Balken, Khrushchev.'
+    tags: [name:richard-balken, name:khrushchev-nikita-s]
+  - id: cal.1962-02-06.europe-and-the-alliance-2
+    when: Feb. 6
+    date: '1962-02-06'
+    place: washington
+    thread: europe-and-the-alliance
+    also: [france]
+    c: Kennedy lately spoke out sharply to Stikker against the three-power directorate, Osterheld notes beside Werz's paper.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 69, 356 n.6. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Kennedy, Stikker, Osterheld, Werz. Check: the day; the note of Feb. 14–19 says "a few days ago".'
+    tags: [name:kennedy-john-f, name:stikker-dirk-u, name:osterheld-horst, name:luitpold-werz]
+  - id: cal.1962-02-06.testing-5
+    when: Feb. 6
+    date: '1962-02-06'
+    place: washington
+    thread: testing
+    also: [europe-and-the-alliance]
+    c: 'Lilienfeld reports that the five NATO members of the disarmament committee have begun preliminary talks, first on tactics: to agree a common program in the first phase, to June 1, or at least the themes furthest agreed, so initial measures can be discussed; and on the eight neutrals, to avoid making them a third bloc, as would surely follow if the West stood closed against the Soviet bloc, so the five mean to appear outwardly as independent as they can.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 63, 330 n.4. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Lilienfeld, Drahtbericht Nr. 418, Feb. 6, 1962, VS-Bd. 4010 (302/11 8), B 150, Aktenkopien 1962 (cited by [[w.akten-zur-auswartigen-politik]], no. 63, 330 n.4). Names: Lilienfeld.'
+    tags: [name:lilienfeld-georg-von]
+  - id: cal.1962-02-06.europe-and-the-alliance-3
+    when: Feb. 6
+    date: '1962-02-06'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [canada, berlin-and-vienna]
+    c: Ritter writes the Washington embassy that Carstens has spoken with the Canadian ambassador Reid on Canada's outstanding assent to the Stikker formula on economic countermeasures and embargo, and tells of the doubts about the American proposal to outvote Canada in NATO if need be.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 63, 334 n.17. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Drahterlaß, concept of Feb. 6, 1962, VS-Bd. 5056 (III A 6), B 150, Aktenkopien 1962 (cited by [[w.akten-zur-auswartigen-politik]], no. 63, 334 n.17). Names: Ritter, Carstens, Reid.'
+    tags: [name:joachim-friedrich-ritter, name:carstens-karl, name:escott-reid]
+  - id: cal.1962-02-06.berlin-and-vienna-6
+    when: Feb. 6
+    date: '1962-02-06'
+    place: london
+    thread: berlin-and-vienna
+    also: [britain, west-germany]
+    c: 'London. Home to Etzdorf: whether Kroll should not be brought into the Moscow talk, whether the four western ministers ought not discuss the state of the Berlin-German question and future aims, perhaps at Geneva, and that increased contacts with the zone, respect for GDR sovereignty, might be a fit "broader question".'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 72, 368 and n.2; [[w.akten-zur-auswartigen-politik]], no. 72, 370; [[w.akten-zur-auswartigen-politik]], no. 64, 338 n.11. Werz calls it a hint of a foreign ministers'' conference ([[w.akten-zur-auswartigen-politik]], no. 62, 326). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Home, Etzdorf, Kroll. Check: the day and words as the volume''s no. 61, not read, gives them.'
+    tags: [name:douglas-home-alec, name:hasse-von-etzdorf, name:kroll-hans-s]
+  - id: cal.1962-02-06.berlin-and-vienna-7
+    when: Feb. 6
+    date: '1962-02-06'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [europe-and-the-alliance]
+    part_of: cal.1962-02-06.berlin-and-vienna-2
+    c: 'On the road: vehicles from the troop treaty, or a damages guarantee, the Federal Requisitioning Act not applying; Allied plates, perhaps repainting; cars and buses, far easier to disrupt, ideally in Allied military buses. Protest at once any stop by East German controllers; be ready to clear roadblocks, with Allied work crews, the Elbe bridge at Magdeburg above all; all roads to be covered.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 57, 276–277. Scheske marked the sentence on the Requisitioning Act and wrote "Why?" (276 n.13). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-02-06.berlin-and-vienna-2]].'
   - id: cal.1962-02-07.crime-and-hijacking
     when: Feb. 7
     date: '1962-02-07'
@@ -1346,14 +1746,15 @@ entries:
     date: '1962-02-07'
     thread: berlin-and-vienna
     also: [soviet-union, defense]
-    c: The Soviets announce that for three hours Feb. 8, between 3,000 and 8,000 feet, the southern air corridor to Berlin is closed to all but Soviet traffic;{1} never before.{2} On Clay's advice Kennedy orders two unarmed military aircraft through it at 5,000–6,000 feet. Feb. 8, Soviet transports fly it; Feb. 9, the northern corridor reserved too.{3}
-    n: '[FRUS 1961–63, XIV, doc. 281](https://history.state.gov/historicaldocuments/frus1961-63v14/d281) (Kohler, Feb. 7). [[w.fursenko-khrushchevs-cold-war]], 421–22. To check: CIA, Current Intelligence Weekly Review, Feb. 16, 1962, FRUS 1961–63, V, 369–70 (cited by [[w.fursenko-khrushchevs-cold-war]], 421 n.27). Names: Clay, Kennedy.'
+    c: The Soviets announce that for three hours Feb. 8, between 3,000 and 8,000 feet, the southern air corridor to Berlin is closed to all but Soviet traffic;{1} never before.{2} On Clay's advice Kennedy orders two unarmed military aircraft through it at 5,000–6,000 feet. Feb. 8, Soviet transports fly it; Feb. 9, the northern corridor reserved too.{3} Allied flights hold to their registered times and heights; Soviet transports and fighters are seen in the corridor, with heavy radio jamming the first day, but no hindrance.{4}
+    n: '[FRUS 1961–63, XIV, doc. 281](https://history.state.gov/historicaldocuments/frus1961-63v14/d281) (Kohler, Feb. 7). [[w.fursenko-khrushchevs-cold-war]], 421–22; [[w.akten-zur-auswartigen-politik]], no. 66, 347 n.5. To check: CIA, Current Intelligence Weekly Review, Feb. 16, 1962, FRUS 1961–63, V, 369–70 (cited by [[w.fursenko-khrushchevs-cold-war]], 421 n.27). Names: Clay, Kennedy.'
     src:
-      c: 4ff891c1
+      c: 136c8d02
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d281: 2'
         - 'w.fursenko-khrushchevs-cold-war 421–22: 1, 2, 3'
         - 'via w.fursenko-khrushchevs-cold-war 421 n.28: 2'
+        - 'w.akten-zur-auswartigen-politik no. 66, 347 n.5: 4'
     tags: [name:clay-lucius-d, name:kennedy-john-f, a:place:berlin]
   - id: cal.1962-02-07.states-and-cities
     when: Feb. 7
@@ -1535,11 +1936,16 @@ entries:
   - id: cal.1962-02-07.testing-3
     when: Feb. 7
     date: '1962-02-07'
+    place:
+      - washington
+      - london
+      - moscow
     thread: testing
     also: [britain, soviet-union]
-    c: Kennedy and Macmillan propose to Khrushchev that the three foreign ministers meet before the Geneva disarmament conference of Mar. 14, with a view to attending it themselves if progress seems possible.
-    n: '[[w.ddf-1962]], I, no. 50, 149 n.1; no. 54, 154 n.1. Printed: *La Documentation française*, Articles et documents, no. 01210, Feb. 27, 1962. Names: Kennedy, Macmillan, Khrushchev. Check: the place.'
+    c: Kennedy and Macmillan, in a joint letter delivered in Moscow, propose to Khrushchev that the three foreign ministers meet before the disarmament conference opens in Geneva on Mar. 14, to deal with a test-ban agreement, and attend it, the two to attend themselves if progress seems possible; the three powers to pledge to go on until results are reached, and to seek progress on a program of general and complete disarmament as a basis for a treaty, on the measures that could be carried out earliest, and on those whose immediate carrying out would raise international security and the prospects of disarmament.
+    n: '[[w.ddf-1962]], I, no. 50, 149 n.1; no. 54, 154 n.1; [[w.akten-zur-auswartigen-politik]], no. 62, 324–325. Printed: *La Documentation française*, Articles et documents, no. 01210, Feb. 27, 1962. To check: *Documents on Disarmament* 1962, 25–26 (cited by [[w.akten-zur-auswartigen-politik]], no. 62, 325 n.5); Plehwe, Drahtbericht of Feb. 8, 1962, VS-Bd. 4016 (302) (cited by no. 62, 324 n.3). Names: Kennedy, Macmillan, Khrushchev. Check: the place.'
     tags: [name:kennedy-john-f, name:macmillan-harold, name:khrushchev-nikita-s, ok:fields-place]
+    aliases: [cal.1962-02-07.testing-5]
   - id: cal.1962-02-07.testing-4
     when: Feb. 7
     date: '1962-02-07'
@@ -1549,6 +1955,77 @@ entries:
     part_of: cal.1962-02-07.testing
     c: 'The note: secrecy no longer guards against African protest and bars answering charges later. The Union states should be told beforehand, as for the air tests, perhaps later shown the site. A communiqué, full enough not to seem hasty or forced, would give France''s position, the harmlessness of such tests and their peaceful uses, civil works, reviving oil wells, cheap radioisotopes, all results to be published.'
     n: '[[w.ddf-1962]], I, no. 42, 107–108. Made public: [[w.ddf-1962]] (1998). See [[cal.1962-02-07.testing]].'
+  - id: cal.1962-02-07.berlin-and-vienna-2
+    when: Feb. 7
+    date: '1962-02-07'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [west-germany]
+    follows:
+      - cal.1962-02-06.berlin-and-vienna
+    c: Carstens orders the analysis sent to Schröder at once and proposes its distribution to the chancellor, Krone, the nine department heads, the ambassadors at large and the ambassadors in Washington, Paris, London, NATO, Rome and Moscow.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 56, 268 n.1. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Carstens, Schröder, Krone.'
+    tags: [name:carstens-karl, name:schroder-gerhard, name:krone-heinrich]
+  - id: cal.1962-02-07.berlin-and-vienna-3
+    when: Feb. 7
+    date: '1962-02-07'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [west-germany]
+    c: Scheske notes that he has discussed the matter with Bock and Balser of Referat 700, and that Balser is drafting an instruction to Washington, Referat 301 to lead.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 57, 273 n.1. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Scheske, Bock, Balser.'
+    tags: [name:ulrich-scheske, name:bock, name:balser]
+  - id: cal.1962-02-07.berlin-and-vienna-4
+    when: Feb. 7
+    date: '1962-02-07'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [europe-and-the-alliance]
+    follows:
+      - cal.1962-02-03.berlin-and-vienna
+    c: 'Sahm asks that the passage on Live Oak''s "Lucky Strike", operations on the autobahn from Berlin, be widened: military action from Berlin would seem to confirm Soviet propaganda of Berlin as a center of aggressive forces and base for attack, and could give Soviet or East German forces a welcome ground to strike back and occupy West Berlin, the less so as it would not formally aim at clearing access.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 57, 273 n.4. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Sahm, note of Feb. 7, 1962, VS-Bd. 3591 (AB 7), B 150, Aktenkopien 1962 (cited by [[w.akten-zur-auswartigen-politik]], no. 57, 273 n.4). Names: Sahm.'
+    tags: [name:ulrich-sahm]
+  - id: cal.1962-02-07.europe-and-the-alliance
+    when: Feb. 7
+    date: '1962-02-07'
+    place: washington
+    thread: europe-and-the-alliance
+    also: [berlin-and-vienna]
+    follows:
+      - cal.1962-02-06.europe-and-the-alliance
+    c: 'The Ambassadorial Group meets Stikker informally, all seeking to clear up misunderstandings. Stikker: the NATO Council asks timely information and consultation on the Thompson soundings and hopes not to learn of documents first from the press; several members want very far-reaching negotiations; the Four would be well advised to let allies comment on their intended steps and papers, not that they need always follow, but so as not to face them with accomplished facts, for in a crisis they will need all NATO''s support and should avoid bitterness. Some powers are unhappy that the all-Berlin paper goes back only to the 1959 statements, not later, less far-reaching ones.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 59, 281–283. The cable (sent by Lilienfeld Feb. 7 at 10 p.m., arrived Feb. 8 at 5:40 a.m.) reports on information and consultation, the one matter Stikker raised beyond factual questions on the paper on the relations of the three powers and NATO. Stikker was in Washington Feb. 5–7 (281 n.5). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Stikker, Thompson.'
+    tags: [name:stikker-dirk-u, name:thompson-llewellyn-e, ok:fields-time]
+  - id: cal.1962-02-07.europe-and-the-alliance-2
+    when: Feb. 7
+    date: '1962-02-07'
+    place: washington
+    thread: europe-and-the-alliance
+    also: [berlin-and-vienna, press-and-broadcasting]
+    part_of: cal.1962-02-07.europe-and-the-alliance
+    c: 'Alphand, smiling: he has no knowledge of these documents either. Hood: he will pass Stikker''s remarks to London. Kohler, all agreeing: the Four are resolved on the closest cooperation with the Council; the documents cover matters consulted there earlier; State too is often surprised by press reports, mere speculation, for instance on present Soviet aims; the Group will do all for the fullest information and timely consultation.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 59, 283. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Alphand, Hood, Kohler, Stikker.'
+    tags: [name:alphand-herve, name:hood-samuel, name:kohler-foy-d, name:stikker-dirk-u]
+  - id: cal.1962-02-07.europe-and-the-alliance-3
+    when: Feb. 7
+    date: '1962-02-07'
+    place: washington
+    thread: europe-and-the-alliance
+    also: [berlin-and-vienna]
+    part_of: cal.1962-02-07.europe-and-the-alliance
+    c: 'Stikker also brings reservations on the four-power paper "Tripartite–NATO Relationship": he finds it hard to see the political and legal objections to NATO''s taking over all planning, Live Oak included, though the three powers may rightly run the first operations; with the timing proposed for handing over command, NATO could become responsible for operations it neither planned nor approved.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 59, 282 n.7. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Lilienfeld, Drahtbericht Nr. 426, Feb. 7, 1962, VS-Bd. 2066 (201), B 150, Aktenkopien 1962 (cited by [[w.akten-zur-auswartigen-politik]], no. 59, 282 n.7). Names: Stikker.'
+    tags: [name:stikker-dirk-u]
+  - id: cal.1962-02-07.testing-6
+    when: Feb. 7
+    date: '1962-02-07'
+    place: washington
+    thread: testing
+    also: [soviet-union, defense]
+    c: At his press conference Kennedy announces preparations for atmospheric nuclear tests, the Soviet Union having used the tacit moratorium for secret preparation and Western security requiring it, the need of adequate safeguards against secret preparations even under a test-ban treaty, and that a decision on testing in the atmosphere is to be expected this month.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 65, 343 and nn.5–6. To check: Public Papers, Kennedy, 1962, 120 and 126 (cited by [[w.akten-zur-auswartigen-politik]], no. 65, 343 nn.5–6). Names: Kennedy.'
+    tags: [name:kennedy-john-f]
   - id: cal.1962-02-08.vietnam
     when: Feb. 8
     date: '1962-02-08'
@@ -1759,7 +2236,7 @@ entries:
     thread: congo
     c: Adoula and his aides have three long talks with Thant and the officials of the UN's Congo operation in New York.
     n: '[[w.ddf-1962]], I, no. 76, 224 n.4. Reported in the New York telegram of Feb. 8. To check: New York telegrams 424–429, Feb. 8, 1962 (cited by [[w.ddf-1962]], I, 224 n.4). Made public: [[w.ddf-1962]] (1998). Names: Adoula, Thant.'
-    tags: [name:adoula-cyrille, name:u-thant, polity:zr, place:new-york-city]
+    tags: [name:adoula-cyrille, name:u-thant, polity:zr]
   - id: cal.1962-02-08.congo-3
     when: Feb. 8
     date: '1962-02-08'
@@ -1788,6 +2265,52 @@ entries:
     c: 'Bonn. Adenauer tells his cabinet he has decided to answer the Soviet memorandum of Dec. 27 negatively: the Federal Republic must avoid anything that could imperil Western unity; the memorandum proposes separate talks between Bonn and Moscow.'
     n: '[[w.ddf-1962]], I, no. 55, 158 n.2. See [[cal.1961-12-27.berlin-and-vienna]]. Names: Adenauer.'
     tags: [name:adenauer-konrad]
+  - id: cal.1962-02-08.berlin-and-vienna
+    when: Feb. 8
+    date: '1962-02-08'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [west-germany]
+    follows:
+      - cal.1962-02-07.berlin-and-vienna-2
+    c: 'Schröder approves: "Einverstanden." Schmidt-Pauli, in an undated minute, notes for the working group that the analysis has gone to Adenauer and Krone.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 56, 268 n.1. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Schröder, Schmidt-Pauli, Adenauer, Krone.'
+    tags: [name:schroder-gerhard, name:edgar-von-schmidt-pauli, name:adenauer-konrad, name:krone-heinrich]
+  - id: cal.1962-02-08.testing
+    when: Feb. 8
+    date: '1962-02-08'
+    place: paris
+    thread: testing
+    also: [france, britain]
+    follows:
+      - cal.1962-02-08.testing-2
+    c: 'Legendre of the French Foreign Ministry to Knoke: foreign ministers at the conference could let the Soviets use it even more as a platform for their disarmament plans; the offer of far-reaching measures and the mention of security questions come worryingly near certain ideas of the Soviet plan; France has refused to join the initiative, in which British influence was evidently especially strong. The committee''s composition seems very questionable, the eight neutrals having repeatedly backed UN resolutions very troublesome to the West.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 62, 324 n.4. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Knoke, Drahtbericht of Feb. 8, 1962, VS-Bd. 4016 (302), B 150, Aktenkopien 1962 (cited by [[w.akten-zur-auswartigen-politik]], no. 62, 324 n.4). Names: Legendre, Knoke.'
+    tags: [name:michel-legendre, name:karl-hermann-knoke]
+  - id: cal.1962-02-08.testing-2
+    when: Feb. 8
+    date: '1962-02-08'
+    place:
+      - washington
+      - london
+    thread: testing
+    also: [britain]
+    c: A joint American–British statement on preparing new atmospheric atomic tests, at Christmas Island, is issued in Washington and London at about the same time that afternoon.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 62, 324 n.2; [[w.akten-zur-auswartigen-politik]], no. 65, 343 and n.7. To check: Public Papers, Kennedy, 1962, 128 (cited by [[w.akten-zur-auswartigen-politik]], no. 65, 343 n.7); Plehwe, Drahtbericht of Feb. 8, 1962, VS-Bd. 4010 (302/11 8) (cited by no. 62, 324 n.2).'
+    time_range:
+      - 1962-02-08T12:00Z
+      - 1962-02-08T18:00Z
+    time_band: afternoon
+    time_zone: Europe/London
+  - id: cal.1962-02-08.berlin-and-vienna-2
+    when: Feb. 8
+    date: '1962-02-08'
+    place: paris
+    thread: berlin-and-vienna
+    also: [europe-and-the-alliance, west-germany]
+    c: 'Scheske records Plehwe by telephone: the NATO Council shows a growing tendency to advise the Germans to take up a direct talk with the Soviets, on the view that "it would do no harm".'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 64, 339 n.15. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Scheske, note of Feb. 8, 1962, VS-Bd. 1997 (201), B 150, Aktenkopien 1962 (cited by [[w.akten-zur-auswartigen-politik]], no. 64, 339 n.15). Names: Scheske, Plehwe.'
+    tags: [name:ulrich-scheske, name:friedrich-karl-von-plehwe]
   - id: cal.1962-02-09.defense
     when: Feb. 9
     date: '1962-02-09'
@@ -1894,9 +2417,10 @@ entries:
     place: moscow
     thread: berlin-and-vienna
     also: [soviet-union, west-germany]
-    c: 'Moscow. Thompson and Gromyko: Gromyko paraphrases a long written statement. A German peace treaty is best; failing that the four powers should agree on Berlin''s status before a separate treaty with the GDR; frontiers, above all the Oder-Neisse, matter more than access; occupation rights after seventeen years are untenable; the proposed access authority offends GDR sovereignty; East Berlin is part of the GDR; foreign troops in West Berlin are provisional. No basis is found; talks to go on.'
-    n: '[[w.ddf-1962]], I, no. 50, 148 n.3 (Dejean''s telegram of Feb. 10, not printed); no. 55, 159 n.1. Made public: [[w.ddf-1962]] (1998). Names: Thompson, Gromyko. Check: DDF also calls it the Western representatives'' talk with Gromyko.'
+    c: 'Moscow. Thompson and Gromyko, the fourth talk. Gromyko hands over an aide-mémoire and paraphrases a long written statement: a German peace treaty is best, failing that the four powers to agree on Berlin''s status before a separate treaty with the GDR; access is "too narrow a basis"; the borders, the Oder–Neisse above all and that between the German states, matter more than access and must be made clear before views can usefully be exchanged; American rights in West Berlin ended with the first postwar years, occupation rights after seventeen years are untenable, and the Western powers broke all four-power agreements; a plebiscite in West Berlin is unjustified, others'' interests counting too, and under occupation troops unthinkable; foreign troops there are provisional. No basis is found; talks to go on.'
+    n: '[[w.ddf-1962]], I, no. 50, 148 n.3 (Dejean''s telegram of Feb. 10, not printed); no. 55, 159 n.1; [[w.akten-zur-auswartigen-politik]], no. 66, 346 n.3; [[w.akten-zur-auswartigen-politik]], no. 66, 347 n.9. Made public: [[w.ddf-1962]] (1998). To check: Scholl, Drahtbericht Nr. 128, Feb. 10, 1962, VS-Bd. 3490 (AB 700), B 150, Aktenkopien 1962, and Lilienfeld, Drahtbericht Nr. 463, Feb. 10, 1962, VS-Bd. 8452 (cited by [[w.akten-zur-auswartigen-politik]], no. 66, 346 n.3, 347 n.9). Names: Thompson, Gromyko. Check: DDF also calls it the Western representatives'' talk with Gromyko.'
     tags: [name:thompson-llewellyn-e, name:gromyko-andrei]
+    aliases: [cal.1962-02-09.berlin-and-vienna-3]
   - id: cal.1962-02-09.berlin-and-vienna-2
     when: Feb. 9
     date: '1962-02-09'
@@ -1904,9 +2428,115 @@ entries:
     thread: berlin-and-vienna
     also: [soviet-union, west-germany]
     part_of: cal.1962-02-09.berlin-and-vienna
-    c: 'Gromyko also says: the Western fears on access are unfounded, the GDR''s duties to be set in a prior agreement of the Soviet Union with the Western powers; reunifying Berlin is out; he names again the Soviet solutions for foreign troops; dropping a deadline was good will misread; without agreement Moscow signs a separate treaty, and in a test of force it will not give way.'
-    n: '[[w.ddf-1962]], I, no. 50, 148 n.3. Made public: [[w.ddf-1962]] (1998). See [[cal.1962-02-09.berlin-and-vienna]]. Names: Gromyko.'
+    c: 'Gromyko also says: the Western fears on access are unfounded, the GDR''s duties to be set in a prior agreement of the Soviet Union with the Western powers; reunifying Berlin is out; he names again the Soviet solutions for foreign troops; dropping a deadline was good will misread; without agreement Moscow signs a separate treaty, and in a test of force it will not give way; access is to be settled by an international agreement, the state crossed not closing it at will; an access authority or corridor breaks international law and GDR sovereignty, the West seeming to forget that the land and air space are the GDR''s; East Berlin is part of the GDR, and only West Berlin is to be settled.'
+    n: '[[w.ddf-1962]], I, no. 50, 148 n.3; [[w.akten-zur-auswartigen-politik]], no. 66, 346 n.3; [[w.akten-zur-auswartigen-politik]], no. 66, 347 n.9. Made public: [[w.ddf-1962]] (1998). See [[cal.1962-02-09.berlin-and-vienna]]. Names: Gromyko.'
     tags: [name:gromyko-andrei]
+  - id: cal.1962-02-09.testing-5
+    when: Feb. 9
+    date: '1962-02-09'
+    place: bonn
+    thread: testing
+    also: [berlin-and-vienna, britain]
+    c: 'Werz, drafted by Balken: the step comes as a surprise, the other NATO members told only afterward. It likely springs first from wanting to hold Khrushchev back from more tests, or, on a refusal, an argument before their own publics and the neutrals for resuming their atmospheric tests. Letter and timing point further: a three-minister conference could take up Germany and Berlin, the Thompson soundings evidently stalled, as Home hinted to Etzdorf on Feb. 6; especially worrying beside Soviet designs to bring Germany and Berlin into the disarmament conference under European security.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 62, 325–326. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Werz, Balken, Khrushchev, Home, Etzdorf, Thompson.'
+    tags: [name:luitpold-werz, name:richard-balken, name:khrushchev-nikita-s, name:douglas-home-alec, name:hasse-von-etzdorf, name:thompson-llewellyn-e]
+  - id: cal.1962-02-09.testing-2
+    when: Feb. 9
+    date: '1962-02-09'
+    place: bonn
+    thread: testing
+    also: [europe-and-the-alliance, berlin-and-vienna]
+    part_of: cal.1962-02-09.testing-5
+    c: 'Werz: points 2 and 3 open security questions, chiefly the American proposals put in the Ambassadorial Group for Berlin talks (liaison missions, exchange of military information, observation posts, non-spread of atomic weapons), now, the British say, to be fitted to general disarmament; the American spoken to by the Washington embassy, though asked, did not say, calling them old parts of the American disarmament plan. The American–Soviet agreement on the new body cites point 8 of the Zorin–McCloy principles, interim measures. The Americans once, at German, French and Dutch wishes, took regional measures out of their plan; whether that is their real conviction is doubtful, especially since Rusk raised European security unprompted with Gromyko.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 62, 326–329. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Werz, McCloy, Zorin, Rusk, Gromyko.'
+    tags: [name:luitpold-werz, name:mccloy-john-j, name:zorin-valerian, name:rusk-dean, name:gromyko-andrei]
+  - id: cal.1962-02-09.testing-3
+    when: Feb. 9
+    date: '1962-02-09'
+    place: bonn
+    thread: testing
+    also: [europe-and-the-alliance, west-germany]
+    part_of: cal.1962-02-09.testing-5
+    c: 'Werz: Rusk''s hint to Grewe of measures that would, by geography alone, touch the Federal Republic especially shows a line we cannot follow. The initiative may bring serious disagreement with the main ally; the eight neutrals (Brazil, Burma, Ethiopia, India, Mexico, Nigeria, Sweden, the UAR) make prevailing harder; be ready for grave, partly public disputes with Washington and London and, German opinion being mostly emotional on disarmament, loud criticism. Instruct the NATO representative to demand discussion of each Western proposal, last year''s approval not sufficing, for Bonn must know what the West means to do and what its delegations are told in a matter concerning all NATO, after first winning other delegations'' support.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 62, 329–330. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Werz, Rusk, Grewe.'
+    tags: [name:luitpold-werz, name:rusk-dean, name:grewe-wilhelm]
+  - id: cal.1962-02-09.europe-and-the-alliance
+    when: Feb. 9
+    date: '1962-02-09'
+    place: washington
+    thread: europe-and-the-alliance
+    c: 'Lilienfeld, from a State Department official, on Stikker''s visit of Feb. 5–7: the Americans asked in the NATO Council on Jan. 18 for a discussion of the nuclear strategic concept, on which future defense and equipment policy would turn; Stikker and some Europeans, the Federal Republic among them, wanted it handled pragmatically. It is agreed in principle to treat equipment and conventional forces pragmatically and put off theoretical argument on nuclear strategy, members free to advance their own strategic views.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 63, 330–331. Lilienfeld''s cable went Feb. 9 at 11 p.m., arriving Feb. 10 at 3:20 p.m. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Lilienfeld, Stikker.'
+    tags: [name:lilienfeld-georg-von, name:stikker-dirk-u, ok:fields-time]
+  - id: cal.1962-02-09.europe-and-the-alliance-2
+    when: Feb. 9
+    date: '1962-02-09'
+    place: washington
+    thread: europe-and-the-alliance
+    also: [defense]
+    part_of: cal.1962-02-09.europe-and-the-alliance
+    c: 'On control of nuclear use in Europe: Stikker put his proposal for an American commitment to use nuclear weapons in set cases (guidelines); the government views it with sympathy, is examining it seriously and will probably soon propose something of the kind, the question of principle not yet closed within it; the commitment, and informing NATO on the weapons and their Soviet-bloc targets, raise a legal problem in Congress over secret information; hoped solved by the May ministerial meeting.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 63, 331–332. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Stikker.'
+    tags: [name:stikker-dirk-u]
+  - id: cal.1962-02-09.europe-and-the-alliance-3
+    when: Feb. 9
+    date: '1962-02-09'
+    place: washington
+    thread: europe-and-the-alliance
+    also: [defense]
+    part_of: cal.1962-02-09.europe-and-the-alliance
+    c: 'On medium-range missiles: Stikker used the Finletter–Walther memorandum and urged it; no American view yet. Whether SACEUR''s missiles are militarily needed is under study, SACEUR having ignored SACLANT''s capacity; new reports show many Soviet missiles mobile, so bombers stay needed; disarmament plays no great part; the gravest problem is control, the remote control not yet solved, so the Americans go slow. If they take the memorandum, they would say it does not answer SACEUR''s requirement, military validity not admitted; they lean to it more for political than military reasons, knowing Europeans see the matter as political and psychological too.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 63, 332. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Stikker, Finletter, Walther.'
+    tags: [name:stikker-dirk-u, name:finletter-thomas-k, name:gebhard-von-walther]
+  - id: cal.1962-02-09.europe-and-the-alliance-4
+    when: Feb. 9
+    date: '1962-02-09'
+    place: washington
+    thread: europe-and-the-alliance
+    also: [france, britain, west-germany]
+    part_of: cal.1962-02-09.europe-and-the-alliance
+    c: Seagoing missiles, if set up, would need integrated crews, perhaps with a special NATO uniform; the Finletter–Walther financing is welcome, lest only the United States and the Federal Republic pay; France and Britain the problem, the Americans hoping Adenauer can bring de Gaulle round and trying, though that too is very hard, to win Britain themselves, while most other European members are ready to join.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 63, 332–333. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Adenauer, de Gaulle, Finletter, Walther.'
+    tags: [name:adenauer-konrad, name:de-gaulle-charles, name:finletter-thomas-k, name:gebhard-von-walther]
+  - id: cal.1962-02-09.europe-and-the-alliance-5
+    when: Feb. 9
+    date: '1962-02-09'
+    place: washington
+    thread: europe-and-the-alliance
+    also: [defense, economy]
+    part_of: cal.1962-02-09.europe-and-the-alliance
+    c: The Americans made clear to Stikker that nuclear strengthening makes sense only with conventional; the forward line must be established, the great problem in Central Europe being the sector east of Hamburg; the European members together spend $15 billion a year on defense, a third of the American budget, and must do more, the present ratio unhealthy.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 63, 333. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Stikker.'
+    tags: [name:stikker-dirk-u]
+  - id: cal.1962-02-09.europe-and-the-alliance-6
+    when: Feb. 9
+    date: '1962-02-09'
+    place: washington
+    thread: europe-and-the-alliance
+    also: [berlin-and-vienna, canada]
+    part_of: cal.1962-02-09.europe-and-the-alliance
+    c: 'Stikker stresses timely, full information and consultation of the NATO members on the Ambassadorial Group''s decisions; Canada may after all join his formula for an economic embargo; governments cannot yet bind themselves to fixed countermeasures in set contingencies: draw up a list of contingencies and one of measures, make sure members can carry them out legally, and choose when the case arises. His talks with Kennedy, Rusk, Kohler, McNamara, Nitze and the missile group were frank and fruitful; he went back evidently confident and satisfied.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 63, 334. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Stikker, Kennedy, Rusk, Kohler, McNamara, Nitze.'
+    tags: [name:stikker-dirk-u, name:kennedy-john-f, name:rusk-dean, name:kohler-foy-d, name:mcnamara-robert-s, name:nitze-paul]
+  - id: cal.1962-02-09.europe-and-the-alliance-7
+    when: Feb. 9
+    date: '1962-02-09'
+    place: washington
+    thread: europe-and-the-alliance
+    also: [defense, west-germany]
+    part_of: cal.1962-02-09.europe-and-the-alliance
+    c: 'Steinhoff adds, from the Pentagon and the Standing Group: the President called Stikker''s proposals a usable basis for discussion, fit, in the Standing Group''s view, for the NATO Council at last to work out rules of engagement; the American position on Finletter–Walther is unclear; Norstad''s missile requirement for 1966 is disputed in number, range and deployment, many of his targets coverable by Strategic Air Command and SACLANT; no study of a surface missile force yet; the American stance will show in the Standing Group, which took up the German proposal to study deployment; the Defense Department, now briefing State, judges the prospects of remote control favorably.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 63, 334–335. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Steinhoff, Kennedy, Stikker, Finletter, Walther, Norstad.'
+    tags: [name:johannes-steinhoff, name:kennedy-john-f, name:stikker-dirk-u, name:finletter-thomas-k, name:gebhard-von-walther, name:norstad-lauris]
+  - id: cal.1962-02-09.testing-4
+    when: Feb. 9
+    date: '1962-02-09'
+    place: washington
+    thread: testing
+    also: [europe-and-the-alliance]
+    c: 'Lilienfeld reports the five NATO participants'' preparations for Geneva: the Soviets will likely put general and complete disarmament forward, maybe limited measures too, no sure sign yet of European-security proposals; the American view is to meet it with their comprehensive proposal, stressing non-transfer of nuclear weapons to non-atomic states and measures against war risk (observation posts), intercontinental rather than regional. The talks were to exchange information, not fix a common stand.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 65, 342–343 n.3. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Lilienfeld, Drahtbericht Nr. 459, Feb. 9, 1962, VS-Bd. 4010 (302/11 8), B 150, Aktenkopien 1962 (cited by [[w.akten-zur-auswartigen-politik]], no. 65, 342 n.3). Names: Lilienfeld.'
+    tags: [name:lilienfeld-georg-von]
   - id: cal.1962-02-10.berlin-and-vienna
     when: Feb. 10
     date: '1962-02-10'
@@ -1914,12 +2544,13 @@ entries:
     thread: berlin-and-vienna
     also: [soviet-union]
     c: Powers exchanged for Abel on the Glienicke Bridge;{1} Pryor freed at Checkpoint Charlie. Donovan negotiated.{2}
-    n: '[FRUS 1961–63, V, doc. 153](https://history.state.gov/historicaldocuments/frus1961-63v05/d153). [[w.salinger-with-kennedy]], 122 (the exchange of Abel for Powers on the Glienicker Bridge, 8:16 a.m. in Berlin; not Pryor or Donovan). To check: [[w.donovan-strangers-on-a-bridge]]. See [[cal.1961-06-03.berlin-and-vienna]]. Names: Powers, Abel, Pryor, Donovan.'
+    n: '[FRUS 1961–63, V, doc. 153](https://history.state.gov/historicaldocuments/frus1961-63v05/d153). [[w.salinger-with-kennedy]], 122 (the exchange of Abel for Powers on the Glienicker Bridge, 8:16 a.m. in Berlin; not Pryor or Donovan); [[w.akten-zur-auswartigen-politik]], no. 66, 350 n.20 (the exchange, as the press reported on Feb. 12). To check: [[w.donovan-strangers-on-a-bridge]]. See [[cal.1961-06-03.berlin-and-vienna]]. Names: Powers, Abel, Pryor, Donovan.'
     src:
       c: 8c493531
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d153: 1, 2'
         - 'w.salinger-with-kennedy 122: 1'
+        - 'w.akten-zur-auswartigen-politik no. 66, 350 n.20: ?'
     tags: [name:powers-francis-gary, name:abel-rudolf, name:pryor-frederic-l, name:donovan-james-b]
   - id: cal.1962-02-10.governors-mi
     when: Feb. 10
@@ -2052,6 +2683,143 @@ entries:
     c: 'Khrushchev: the committee for once has a definite mandate, the Assembly''s principles, and all three groups of states; herculean efforts are still needed, earlier disarmament bodies having ended ingloriously. Direct contacts of statesmen are now usual and weapons raise their responsibility; history would not forgive missing this forum. He has written all the others alike and hopes de Gaulle will agree.'
     n: '[[w.ddf-1962]], I, no. 54, 155–157. Made public: [[w.ddf-1962]] (1998). See [[cal.1962-02-10.testing]]. Names: Khrushchev, de Gaulle.'
     tags: [name:khrushchev-nikita-s, name:de-gaulle-charles]
+  - id: cal.1962-02-10.testing-3
+    when: Feb. 10
+    date: '1962-02-10'
+    place: bonn
+    thread: testing
+    also: [berlin-and-vienna]
+    follows:
+      - cal.1962-02-09.testing-5
+    c: 'Carstens, on Werz''s paper, marks the passage on Berlin and notes: "Ein Grund mehr, daß wir nicht nach Genf gehen — zu einer westlichen 4-Mächte-Außenminister-Konferenz über Berlin." He forwards it to Schröder for approval; Schröder has it on Feb. 12.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 62, 326 n.10; [[w.akten-zur-auswartigen-politik]], no. 62, 330 n.26. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Carstens, Werz, Schröder. Check: the day of the marginal note; the paper was before him on Feb. 10.'
+    tags: [name:carstens-karl, name:luitpold-werz, name:schroder-gerhard]
+  - id: cal.1962-02-10.berlin-and-vienna-3
+    when: Feb. 10
+    date: '1962-02-10'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [britain, west-germany]
+    c: 'Bonn, the ambassadors'' conference, morning of the 10th. Schröder, from Etzdorf''s report of the day before that Home held the time come to bring something quite new into the East–West talk (Roberts, or Kroll, to be drawn into the Moscow talks lest they peter out): many proposals have been made and refused, the all-German electoral commission hopeless, travel relief and Christmas passes rejected; Home probably means the "broader questions", which Bonn cannot accept, for once the four ministers'' position is left there is no stopping, and Bonn, asked for proposals it cannot make, would only be worse placed.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 64, 335–337. The record is Ritter''s of Feb. 13; he was called out at times to draft instructions for Roberts, Reinkemeyer keeping the minutes (335 n.1). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Schröder, Etzdorf, Home, Roberts, Kroll.'
+    tags: [name:schroder-gerhard, name:hasse-von-etzdorf, name:douglas-home-alec, name:roberts-frank-l, name:kroll-hans-s]
+    time_range:
+      - 1962-02-10T05:00Z
+      - 1962-02-10T11:00Z
+    time_band: morning
+    time_zone: Europe/Berlin
+  - id: cal.1962-02-10.berlin-and-vienna-4
+    when: Feb. 10
+    date: '1962-02-10'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [west-germany, soviet-union]
+    part_of: cal.1962-02-10.berlin-and-vienna-3
+    c: 'Schröder: nothing new could be sustained indefinitely, so take no initiative; keep to answering the memorandum of Dec. 27. Kroll: answer soon, not through the allied consultation machinery. Schröder leaves that open. The reply, its content waiting on the fourth Thompson–Gromyko talk, should be unaggressive, close no door, answer the arguments at length, show the Federal Republic''s sound economy, not crushed by arms, and say no German–Soviet talks for now without ruling them out entirely.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 64, 337. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Schröder, Kroll, Thompson, Gromyko.'
+    tags: [name:schroder-gerhard, name:kroll-hans-s, name:thompson-llewellyn-e, name:gromyko-andrei]
+  - id: cal.1962-02-10.berlin-and-vienna-5
+    when: Feb. 10
+    date: '1962-02-10'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [west-germany, europe-and-the-alliance]
+    part_of: cal.1962-02-10.berlin-and-vienna-3
+    c: 'Schröder: after the answer, consult the allies on Thompson''s talks; best if Rusk proposed in the ambassadors'' steering group a foreign ministers'' conference; Etzdorf to tell Home, Walther the NATO Council. Cabinet line on direct talks: full confidence in Thompson, talks would only weaken his authority, and no concessions Moscow would make to Bonn but not to him; to Home''s idea of bringing in Kroll: "not for now".'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 64, 337–338. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Schröder, Thompson, Rusk, Etzdorf, Home, Walther, Kroll.'
+    tags: [name:schroder-gerhard, name:thompson-llewellyn-e, name:rusk-dean, name:hasse-von-etzdorf, name:douglas-home-alec, name:gebhard-von-walther, name:kroll-hans-s]
+  - id: cal.1962-02-10.berlin-and-vienna-6
+    when: Feb. 10
+    date: '1962-02-10'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [britain, france, testing]
+    part_of: cal.1962-02-10.berlin-and-vienna-3
+    c: 'Schröder: Home has thought of a foreign ministers'' meeting, the French perhaps in; French participation is much to be wished, but the call must not look German, coming from the powers leading on Germany; after the Geneva opening of Mar. 14, best not in Geneva but in Paris, where the British and American ministers could stop on the way home. In the second half of March it would win Bonn time: the reply to the memorandum, then allied talks in Washington, then Paris. It must be clear the allies called it, their responsibility unblurred: in a power struggle of the great four it would be presumptuous to think Bonn could achieve anything alone.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 64, 338. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Schröder, Home.'
+    tags: [name:schroder-gerhard, name:douglas-home-alec]
+  - id: cal.1962-02-10.berlin-and-vienna-7
+    when: Feb. 10
+    date: '1962-02-10'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [west-germany]
+    part_of: cal.1962-02-10.berlin-and-vienna-3
+    c: 'Schröder on Kroll''s proposals of the day before: nothing but a monstrous appeasement; the Soviet memorandum says only accept all we have created, with no give; only higher considerations could justify trying what the allies cannot, and there are none; politically they cannot be carried now, though in a last-moment shock before catastrophe or under an appeal for peace Germany might be forced to such concessions, and only then would the people accept them; only playing for time remains.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 64, 338–339. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Schröder, Kroll.'
+    tags: [name:schroder-gerhard, name:kroll-hans-s]
+  - id: cal.1962-02-10.berlin-and-vienna-8
+    when: Feb. 10
+    date: '1962-02-10'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [west-germany, defense, economy]
+    part_of: cal.1962-02-10.berlin-and-vienna-3
+    c: 'Schröder: two fears against playing for time, that Berlin wastes away by emigration into an empty shell or cannot be held, which the government is resolved to stop with another large economic aid, soon; and that time works against us militarily, hard to judge, though the Americans hold parity not yet reached and are using the time to build conventional forces, so no adverse shift need be feared. Grewe: that is also Kennedy''s policy, especially since Jorden''s visit to Berlin.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 64, 339. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Schröder, Grewe, Kennedy, Jorden.'
+    tags: [name:schroder-gerhard, name:grewe-wilhelm, name:kennedy-john-f, name:jorden-william-j]
+  - id: cal.1962-02-10.berlin-and-vienna-9
+    when: Feb. 10
+    date: '1962-02-10'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [europe-and-the-alliance, west-germany]
+    part_of: cal.1962-02-10.berlin-and-vienna-3
+    c: 'Schröder directs that the NATO Council be told that Bonn is preparing an answer to the Soviet memorandum, holds the Moscow soundings should be consulted among the allies and with it, and, above all, its stand on direct talks: many partners secretly wishing to be rid of responsibility favor them, but Bonn cannot mix in the great four''s quarrel over occupation rights without undercutting the allies'' arguments, so "for the time being" opens none.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 64, 339–340. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Schröder.'
+    tags: [name:schroder-gerhard]
+  - id: cal.1962-02-10.berlin-and-vienna-10
+    when: Feb. 10
+    date: '1962-02-10'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [britain, west-germany]
+    part_of: cal.1962-02-10.berlin-and-vienna-3
+    c: 'After press guidance, Kroll returns to consultation of the reply: absurd to push it through the usual machinery; give it to the allies and no more. Carstens: that sets a precedent to be used against us. Kroll cites Macmillan, who told Bonn his December answer to Khrushchev only after it arrived. Schröder rejects the comparison: we depend on the allies, who would gladly take an omitted consultation to mean that the Germans now took responsibility themselves and they could withdraw. Carstens: not the usual form, but in time before dispatch for them to comment. Schröder: ready in Bonn by the end of next week; the allies will agree the faster the more responsibility Bonn seems to take on.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 64, 340. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Kroll, Carstens, Macmillan, Khrushchev, Schröder.'
+    tags: [name:kroll-hans-s, name:carstens-karl, name:macmillan-harold, name:khrushchev-nikita-s, name:schroder-gerhard]
+  - id: cal.1962-02-10.west-germany
+    when: Feb. 10
+    date: '1962-02-10'
+    place: bonn
+    thread: west-germany
+    also: [european-community, france, europe-and-the-alliance]
+    part_of: cal.1962-02-10.berlin-and-vienna-3
+    c: 'Carstens states the government''s positions: the latest French proposal on European union unacceptable, in its institutions and in weakening the EEC''s organs by moving economic questions to political bodies; wait a few months. It rejects de Gaulle''s three-power directorate as before; Grewe to tell the American government so.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 64, 341. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Carstens, de Gaulle, Grewe.'
+    tags: [name:carstens-karl, name:de-gaulle-charles, name:grewe-wilhelm]
+  - id: cal.1962-02-10.west-germany-2
+    when: Feb. 10
+    date: '1962-02-10'
+    time: 1962-02-10T11:30Z
+    place: bonn
+    thread: west-germany
+    also: [britain, europe-and-the-alliance]
+    part_of: cal.1962-02-10.berlin-and-vienna-3
+    c: 'On foreign-exchange help to Britain, Etzdorf is to leave no doubt in London that the Federal Republic is interested in the highest degree in British troops staying on German soil. The press office is instructed how to brief on the conference; Schröder gives his travel plans to late autumn; Carstens: Knappstein, unable to come, has sent a written paper instead. Schröder closes at 12:30 and means to hold such talks again.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 64, 341–342. 12:30 p.m., the close (342). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Etzdorf, Schröder, Carstens, Knappstein.'
+    tags: [name:hasse-von-etzdorf, name:schroder-gerhard, name:carstens-karl, name:knappstein-heinrich-k]
+    time_zone: Europe/Berlin
+  - id: cal.1962-02-10.testing-4
+    when: Feb. 10
+    date: '1962-02-10'
+    place: moscow
+    thread: testing
+    also: [soviet-union, britain]
+    c: Khrushchev writes Kennedy and Macmillan, proposing that the eighteen-nation disarmament conference open in Geneva on Mar. 14 at the level of heads of state and government.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 65, 343 n.9. To check: *Documents on Disarmament* 1962, 32–36 (cited by [[w.akten-zur-auswartigen-politik]], no. 65, 343 n.9). Names: Khrushchev, Kennedy, Macmillan.'
+    tags: [name:khrushchev-nikita-s, name:kennedy-john-f, name:macmillan-harold]
+  - id: cal.1962-02-10.berlin-and-vienna-11
+    when: Feb. 10
+    date: '1962-02-10'
+    place: washington
+    thread: berlin-and-vienna
+    also: [soviet-union]
+    follows:
+      - cal.1962-02-09.berlin-and-vienna-3
+    c: 'Kohler, on the aide-mémoire: the talks are "very close to a complete impasse", though he leans to try one more round, in which Thompson could hand over a paper again and attack two of the chief Soviet sham arguments, that signing a peace treaty is peace and that whoever resists an infringement of his rights is the aggressor.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 66, 346 n.2. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Lilienfeld, report forwarding the aide-mémoire and Kohler''s words, VS-Bd. 8452 (Ministerbüro), B 150, Aktenkopien 1962 (cited by [[w.akten-zur-auswartigen-politik]], no. 66, 346 n.2). Names: Kohler, Thompson.'
+    tags: [name:kohler-foy-d, name:thompson-llewellyn-e]
   - id: cal.1962-02-11.vietnam
     when: Feb. 11
     date: '1962-02-11'
@@ -2146,6 +2914,54 @@ entries:
     c: Khrushchev's letter of Feb. 10 is delivered to the United States government; the other governments get it Feb. 12.
     n: '[[w.ddf-1962]], I, no. 49, 147; no. 55, 158 n.3. Made public: [[w.ddf-1962]] (1998). Names: Khrushchev.'
     tags: [name:khrushchev-nikita-s]
+  - id: cal.1962-02-11.testing-5
+    when: Feb. 11
+    date: '1962-02-11'
+    place: washington
+    thread: testing
+    also: [soviet-union]
+    c: 'Lilienfeld: American policy on tests and test talks entered a new phase this week: Kennedy''s Feb. 7 statements on preparing atmospheric tests (the Soviets having used the tacit moratorium to prepare in secret) and on safeguards against secret preparations even under a treaty, a decision on them due this month, before Geneva opens, the joint statement on Christmas Island, and the personal appeals to Khrushchev for success at Geneva.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 65, 342–343. Lilienfeld''s cable was sent Feb. 11 at 6:15 p.m., arriving Feb. 12 at 10:50 p.m. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Lilienfeld, Kennedy, Khrushchev.'
+    tags: [name:lilienfeld-georg-von, name:kennedy-john-f, name:khrushchev-nikita-s, ok:fields-time]
+  - id: cal.1962-02-11.testing-2
+    when: Feb. 11
+    date: '1962-02-11'
+    place: washington
+    thread: testing
+    also: [soviet-union]
+    part_of: cal.1962-02-11.testing-5
+    c: 'Lilienfeld: the initiative and the announcement coinciding is surely no accident, yet the Americans seem not to make the decision wait on Khrushchev''s answer or on Geneva; the eighteen-nation body does not treat a test ban. Announcing preparations presses for serious disarmament talks and partial agreements, showing the West will keep its defenses up despite psychological setbacks. Some circles say the decision is already taken, its announcement held back for one more Soviet "confirmation" that no promising test-ban talks can be had.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 65, 343–344. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Lilienfeld, Khrushchev.'
+    tags: [name:lilienfeld-georg-von, name:khrushchev-nikita-s]
+  - id: cal.1962-02-11.testing-3
+    when: Feb. 11
+    date: '1962-02-11'
+    place: washington
+    thread: testing
+    also: [soviet-union, defense]
+    part_of: cal.1962-02-11.testing-5
+    c: 'Lilienfeld: one also hears that the American study of last autumn''s Soviet test series found considerable and surprising progress, so that national defense leaves no choice but new tests (not yet verifiable); the public statements would then chiefly aim to counter harm to opinion by fixing the arms race on the Soviets. The letters to Khrushchev leave out the test ban; in the Arms Control Agency, the ban''s substance is not Geneva''s task, only its link with disarmament, and the three-power test talks are only interrupted.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 65, 344. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Lilienfeld, Khrushchev. Check: that the letters leave out the test ban is Lilienfeld''s; the volume''s no. 62 has them propose the ministers deal with a test-ban agreement.'
+    tags: [name:lilienfeld-georg-von, name:khrushchev-nikita-s]
+  - id: cal.1962-02-11.testing-4
+    when: Feb. 11
+    date: '1962-02-11'
+    place: washington
+    thread: testing
+    also: [soviet-union, china-nuclear]
+    part_of: cal.1962-02-11.testing-5
+    c: 'Lilienfeld: the series has evidently convinced the Americans that an agreement not stopping secret preparations would leave the open West in an intolerable position against the closed Soviet system; it prompted a thorough review, and drafts without such safeguards would likely be unacceptable; the Agency''s staff have no concrete idea yet of the provisions. Most points to atmospheric tests, but some argue that new Western tests would spur the Soviets to close or overtake the remaining American lead, lowering the chances of a test ban and of keeping Red China from further atomic secrets.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 65, 344–345. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Lilienfeld.'
+    tags: [name:lilienfeld-georg-von]
+  - id: cal.1962-02-11.berlin-and-vienna
+    when: Feb. 11
+    date: '1962-02-11'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [britain, europe-and-the-alliance]
+    c: Carstens tells the Washington embassy that Bonn agrees to the British ambassador in Moscow being brought in to support Thompson as intended from the start, after talks in Washington and by the procedure used for Thompson's instructions; no objection to Roberts's instructions on substance, but to the new tactic of raising "broader questions" on his own initiative.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 72, 369–370 n.10. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Drahterlaß Plurex 524, drafted Feb. 10, sent Feb. 11, 1962, VS-Bd. 3490 (AB 700), B 150, Aktenkopien 1962 (cited by [[w.akten-zur-auswartigen-politik]], no. 72, 369 n.10). Names: Carstens, Thompson, Roberts.'
+    tags: [name:carstens-karl, name:thompson-llewellyn-e, name:roberts-frank-l, ok:fields-time]
   - id: cal.1962-02-12.mayors-philadelphia
     when: Feb. 12
     date: '1962-02-12'
@@ -2372,6 +3188,98 @@ entries:
     c: Fanfani is charged with forming the new Italian cabinet.
     n: '[[w.ddf-1962]], I, no. 55, 170 n.1. Names: Fanfani.'
     tags: [name:fanfani-amintore]
+  - id: cal.1962-02-12.berlin-and-vienna
+    when: Feb. 12
+    date: '1962-02-12'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [europe-and-the-alliance]
+    follows:
+      - cal.1962-02-07.berlin-and-vienna-4
+    c: Krapf's telegram on the military planning for obstructed land access goes to the Washington embassy.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 57, 273 n.4. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Drahterlaß Nr. 533, Feb. 12, 1962, VS-Bd. 2054 (201), B 150, Aktenkopien 1962 (cited by [[w.akten-zur-auswartigen-politik]], no. 57, 273 n.4). Names: Krapf.'
+    tags: [name:krapf-franz]
+  - id: cal.1962-02-12.berlin-and-vienna-2
+    when: Feb. 12
+    date: '1962-02-12'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [press-and-broadcasting, west-germany]
+    c: '*Die Welt* reports that the federal government''s answer to the Soviet memorandum was at the center of the ambassadors'' conference of Feb. 9–10, is largely finished and is still to be consulted with the allies.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 64, 340 n.17. To check: "Antwort an Moskau in dieser Woche", *Die Welt*, Feb. 12, 1962, 2 (cited by [[w.akten-zur-auswartigen-politik]], no. 64, 340 n.17).'
+  - id: cal.1962-02-12.britain
+    when: Feb. 12
+    date: '1962-02-12'
+    place: bonn
+    thread: britain
+    also: [west-germany, economy, europe-and-the-alliance]
+    c: 'Lahr sends Etzdorf talking points on currency aid: the federal government is ready to give a maximum and is seeking more, but the British currency difficulties come not from stationing costs but from deeper causes, the unions'' excessive wage policy and industry''s lack of export drive, so the help cannot come from such measures alone; the economically indicated means is the policy of a good creditor toward weak-currency countries, which Bonn has pursued consistently.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 64, 341 n.22. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Drahterlaß Nr. 60, Feb. 12, 1962, B 60 (Referat 410), Bd. 243 (cited by [[w.akten-zur-auswartigen-politik]], no. 64, 341 n.22). Names: Lahr, Etzdorf.'
+    tags: [name:lahr-rolf, name:hasse-von-etzdorf]
+  - id: cal.1962-02-12.berlin-and-vienna-3
+    when: Feb. 12
+    date: '1962-02-12'
+    time: 1962-02-12T16:40Z
+    place: bonn
+    thread: berlin-and-vienna
+    also: [soviet-union, west-germany]
+    follows:
+      - cal.1962-02-09.berlin-and-vienna-3
+    c: 'Carstens to the Washington embassy: agrees with Kohler that the aide-mémoire is "completely unyielding" and "completely negative", its close harsh, with a feigned indifference to war; it is meant for publication, trying to make the West''s access position look unreasonable. Soviets are pressing massively; the corridor demand, a test of Western resolve, can be seen with it. They hardly expect to bend the Americans to an acceptable settlement, but to draw them into "broader questions" and pocket concessions without giving up the Berlin lever, so that the Western positions would be weaker when they later acted alone; hence they would welcome British–Soviet and German–Soviet talks.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 66, 346–347. Sent Feb. 12 at 5:40 p.m.; concept by Reinkemeyer. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Carstens, Kohler.'
+    tags: [name:carstens-karl, name:kohler-foy-d]
+    time_zone: Europe/Berlin
+  - id: cal.1962-02-12.berlin-and-vienna-4
+    when: Feb. 12
+    date: '1962-02-12'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [west-germany, soviet-union]
+    part_of: cal.1962-02-12.berlin-and-vienna-3
+    c: 'Carstens: Gromyko''s stress on the Oder–Neisse line is not to win a concession for which he would give up the lever; he sees it as among the West''s weakest points, where it may yield under pressure. His insistence, since the second talk and especially now, on respect for East German sovereignty may mean he holds the Western stand on recognition weak; the aide-mémoire leaves hardly any hope that any Western formula for it would satisfy him.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 66, 347–348. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Carstens, Gromyko.'
+    tags: [name:carstens-karl, name:gromyko-andrei]
+  - id: cal.1962-02-12.berlin-and-vienna-5
+    when: Feb. 12
+    date: '1962-02-12'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [soviet-union, west-germany]
+    part_of: cal.1962-02-12.berlin-and-vienna-3
+    c: 'Carstens: the talks are very close to an impasse and cannot be made more promising, but go on with them until the Soviets break them off or make them impossible; no "broader questions" next round; press access and all-Berlin, and ask how Moscow would secure wholly free access if Ulbricht brings in the visa requirement threatened in his CBS interview of Jan. 5. Thompson may comment fully on the two drafts, never as a basis, and may hand over another paper, Bonn to see it first.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 66, 348–349. Ulbricht''s words were of Jan. 4; New Germany printed the interview on Jan. 5 (348 n.14). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Carstens, Thompson, Ulbricht.'
+    tags: [name:carstens-karl, name:thompson-llewellyn-e, name:ulbricht-walter]
+  - id: cal.1962-02-12.berlin-and-vienna-6
+    when: Feb. 12
+    date: '1962-02-12'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [soviet-union]
+    part_of: cal.1962-02-12.berlin-and-vienna-3
+    c: 'Carstens: still no final Soviet decision; they seem to work several channels at once, as the overtures to the British and to Bonn show; deciding now to release Powers, no unimportant move in the game, shows they go on working on American and other Western opinion, and suggests they will publish the papers of the Thompson–Gromyko talks.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 66, 349–350. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Carstens, Powers, Thompson, Gromyko.'
+    tags: [name:carstens-karl, name:powers-francis-gary, name:thompson-llewellyn-e, name:gromyko-andrei]
+  - id: cal.1962-02-12.berlin-and-vienna-7
+    when: Feb. 12
+    date: '1962-02-12'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [soviet-union, west-germany]
+    follows:
+      - cal.1962-02-12.berlin-and-vienna-3
+    c: Carstens strikes from the draft of his telegram that the West's solidarity would have suffered, and the question what guarantees there are that Ulbricht will not misuse the position full sovereignty would give him as he did in building the wall.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 66, 347 n.6; [[w.akten-zur-auswartigen-politik]], no. 66, 348 n.15. Carstens also wrote in "den Westen" for "the western positions" and changed words on recognition (347 n.8; 348 nn.11–12). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Carstens, Ulbricht.'
+    tags: [name:carstens-karl, name:ulbricht-walter]
+  - id: cal.1962-02-12.berlin-and-vienna-8
+    when: Feb. 12
+    date: '1962-02-12'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [soviet-union, west-germany]
+    part_of: cal.1962-02-12.berlin-and-vienna-3
+    c: 'Carstens: insist on all-Berlin, where Moscow is very sensitive, even turning on it the aide-mémoire''s argument that life leaves no other choice, and answer the arguments against a plebiscite (others'' interest does not bar one; troops do not, with international control, the Soviets too, and a secret vote).'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 66, 348–349. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-02-12.berlin-and-vienna-3]]. Names: Carstens.'
+    tags: [name:carstens-karl]
   - id: cal.1962-02-13.specials
     when: Feb. 13
     date: '1962-02-13'
@@ -2583,7 +3491,7 @@ entries:
     thread: congo
     c: 'Adoula reshuffles his government: Bolikango and Gbenye become vice premiers, Gbenye leaving the Interior, where Kamitatu succeeds him.'
     n: '[[w.ddf-1962]], I, no. 83, 242 n.4, 243 n.1; no. 84, 244 n.2. [[w.ddf-1962]], I, no. 45, 128 n.2. Made public: [[w.ddf-1962]] (1998). Names: Adoula, Bolikango, Gbenye, Kamitatu.'
-    tags: [name:adoula-cyrille, name:bolikango-jean, name:gbenye-christophe, name:kamitatu-cleophas, polity:zr, place:leopoldville]
+    tags: [name:adoula-cyrille, name:bolikango-jean, name:gbenye-christophe, name:kamitatu-cleophas, polity:zr]
     aliases: [cal.1962-02-13.congo-2]
   - id: cal.1962-02-13.testing
     when: Feb. 13
@@ -2623,6 +3531,146 @@ entries:
     c: 'Moscow, the Chinese Embassy. Reception for the twelfth anniversary of the Sino-Soviet treaty, without Khrushchev or Mao: of the Soviet government only Gromyko, where a year before Khrushchev, Suslov, Mikoyan and Kosygin came; Ambassador Liu Xiao has stayed away from Moscow for months. The chargé, Zhang Dequn, says China holds high the three red banners and has overcome the natural calamities of three years.'
     n: '[[w.ddf-1962]], I, no. 53, 152 n.1, 153. Made public: [[w.ddf-1962]] (1998). Names: Gromyko, Khrushchev, Suslov, Mikoyan, Kosygin, Liu Xiao 刘晓, Zhang Dequn 张德群. Check: that the volume''s "Tchang Te-tchoun" is Zhang Dequn.'
     tags: [name:gromyko-andrei, name:khrushchev-nikita-s, name:suslov-mikhail-a, name:mikoyan-anastas, name:kosygin-aleksei, name:liu-xiao, name:zhang-dequn]
+  - id: cal.1962-02-13.europe-and-the-alliance
+    when: Feb. 13
+    date: '1962-02-13'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [france, britain]
+    c: 'Werz''s paper on the three-power directorate: de Gaulle has pursued it since October 1958, lately in his letter to Kennedy of Jan. 11: that the UN cannot keep the peace, that the worldwide threat needs worldwide political and military steering, that only the United States, Britain and France can give it, and that NATO covers only Europe, so that all Western forces, nuclear weapons above all, need coordinating above it; regular meetings of the three heads of government, foreign and defense ministers. No success so far: three-minister talks have met on French urging, but Washington and London refuse any directorate or even institutionalized three-power talks, as Kohler lately confirmed, and the other NATO members oppose it.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 69, 355–357. Carstens inserted "in his view" (356 n.5) and Schröder ordered it passed to Adenauer on Feb. 14. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Werz, de Gaulle, Kennedy, Kohler.'
+    tags: [name:luitpold-werz, name:de-gaulle-charles, name:kennedy-john-f, name:kohler-foy-d]
+  - id: cal.1962-02-13.europe-and-the-alliance-2
+    when: Feb. 13
+    date: '1962-02-13'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [france, west-germany]
+    part_of: cal.1962-02-13.europe-and-the-alliance
+    c: 'Werz: Bonn has repeatedly told France and others it rejects the directorate, consultations of some members being legitimate but having to flow into NATO and not be institutionalized, lest they endanger its cohesion. De Gaulle will hardly drop it, and need not be refused to his face, resistance being general; Bonn itself has an interest in the special position of the four powers for Germany and Berlin. Perhaps only tell de Gaulle the four-power cooperation works and may be developed, and that the three''s standing in the Standing Group, though it no longer quite matches the balance in the alliance, is accepted for their traditional role; more could not be asked of us. Carstens strikes that last sentence for "More we could not agree to."'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 69, 357. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Werz, de Gaulle, Carstens.'
+    tags: [name:luitpold-werz, name:de-gaulle-charles, name:carstens-karl]
+  - id: cal.1962-02-13.europe-and-the-alliance-3
+    when: Feb. 13
+    date: '1962-02-13'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [defense, west-germany, berlin-and-vienna]
+    c: 'Werz on NATO strategy and nuclear arms: the Americans still lead in long-range strategic weapons but face heavy counterblows, parity likely in time; Soviet medium-range missiles can destroy all Europe; NATO''s tactical weapons cannot reach the launch sites; NATO cannot yet halt a Soviet attack at the zonal border, forward defense not yet existing, Hamburg lost at once, so that only the threat of nuclear weapons deters a conventional thrust; so Europe depends on America risking itself. The old doctrine of massive retaliation and no limited war is held incredible, so Washington wants much stronger conventional forces, a higher nuclear threshold and a "pause", as in its Berlin contingency planning.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 70, 358–359. Submitted to Carstens with the paper on the directorate. Not coordinated with the Defense Ministry, errors possible (358 n.1). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Werz.'
+    tags: [name:luitpold-werz]
+  - id: cal.1962-02-13.europe-and-the-alliance-4
+    when: Feb. 13
+    date: '1962-02-13'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [defense, west-germany]
+    part_of: cal.1962-02-13.europe-and-the-alliance-3
+    c: 'Werz: Norstad asked over a year ago for more than 600 medium-range missiles by 1966; the Americans, supported in it by Bonn, have not answered formally; the Council decided on Jan. 5 to take the question up urgently this year. Kennedy, expressly to put off deciding on those missiles, renewed the offer of five Polaris submarines, apparently to stand as the Sixth Fleet does, under national command held by a NATO commander and free for self-defense, never yet discussed in NATO; the American call for an integrated NATO missile force, Herter''s and Kennedy''s at Ottawa (seaborne, once the conventional goals are met), is undiscussed too, only Bonn having publicly backed it; a first try at a solution is the Finletter–Walther draft memorandum.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 70, 360–361. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Werz, Norstad, Kennedy, Herter, Finletter, Walther.'
+    tags: [name:luitpold-werz, name:norstad-lauris, name:kennedy-john-f, name:herter-christian-a, name:finletter-thomas-k, name:gebhard-von-walther]
+  - id: cal.1962-02-13.europe-and-the-alliance-5
+    when: Feb. 13
+    date: '1962-02-13'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [defense]
+    part_of: cal.1962-02-13.europe-and-the-alliance-3
+    c: 'Werz: the tactical warheads of the European NATO forces are in American custody, mostly on German soil, France having barred stocks on hers. Stikker weighs getting full information to the Europeans on stocks and yields and firm guarantees of numbers and quality, which the Council approved in principle on Feb. 1. Who chooses targets is the source of understanding for the American missile policy and of European distrust; McNamara held in December that most of the nuclear weapons to defeat the Soviet forces must be outside Europe, Europe having only tactical ones; Stikker asks that NATO be told of the targets and agree which are NATO''s and which American.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 70, 361–362. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Werz, Stikker, McNamara.'
+    tags: [name:luitpold-werz, name:stikker-dirk-u, name:mcnamara-robert-s]
+  - id: cal.1962-02-13.europe-and-the-alliance-6
+    when: Feb. 13
+    date: '1962-02-13'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [defense, france]
+    part_of: cal.1962-02-13.europe-and-the-alliance-3
+    c: 'Werz: Europe, not least through de Gaulle''s stand, asks a share in political control of Western nuclear weapons, almost wholly the American President''s till now; Kennedy offered through Finletter guidelines on use and, till agreed, use on unmistakable nuclear or unstoppable non-nuclear attack; Stikker''s paper would make the President trustee to release and use them by agreed guidelines, covering those two cases and others to be considered, consulting allies as far as possible; the President approves it in principle and the Council takes it as a basis.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 70, 362–363. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Werz, de Gaulle, Kennedy, Finletter, Stikker.'
+    tags: [name:luitpold-werz, name:de-gaulle-charles, name:kennedy-john-f, name:finletter-thomas-k, name:stikker-dirk-u]
+  - id: cal.1962-02-13.france-2
+    when: Feb. 13
+    date: '1962-02-13'
+    place: bonn
+    thread: france
+    also: [europe-and-the-alliance, defense]
+    c: 'Werz: de Gaulle''s France has all but stayed out of these discussions; he says the old system of conventions, making France a colorless integrated nation, hampers her will to power and a policy of her own, and means atomic arms for France, not NATO: not a balance with the Soviets but a deterrent of her own, proportional, the more deterrent the more countries do likewise beside the Americans, above all if not only powers off the Continent hold such weapons.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 70, 363–364. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Werz, de Gaulle.'
+    tags: [name:luitpold-werz, name:de-gaulle-charles]
+  - id: cal.1962-02-13.west-germany
+    when: Feb. 13
+    date: '1962-02-13'
+    place: bonn
+    thread: west-germany
+    also: [france, europe-and-the-alliance]
+    c: 'Werz: de Gaulle, expecting large money and perhaps technical help, might welcome German cooperation on nuclear arms, the WEU renunciations not barring joint work in France; if such plans exist in Bonn and the press talk is more than pressure for the NATO force, there are grave objections: it would look like a bid for a national bomb against the government''s declarations, rouse deep distrust, among the Scandinavians, Canada and Benelux above all, strain the alliance, and might bring American and British consequences putting NATO in question; militarily it could not secure Western Europe without the other allies, deterrence needing long-range carriers, space and survivable forces as well as warheads. Ask Strauß about his talk with Messmer.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 70, 364–365. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Werz, de Gaulle, Strauss, Messmer. Check: the date of the Strauß–Messmer talk: the text says Jan. 28, the note Jan. 23.'
+    tags: [name:luitpold-werz, name:de-gaulle-charles, name:strauss-franz-josef, name:messmer-pierre-a]
+  - id: cal.1962-02-13.europe-and-the-alliance-7
+    when: Feb. 13
+    date: '1962-02-13'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [france, defense]
+    part_of: cal.1962-02-13.europe-and-the-alliance-3
+    c: 'Werz concludes: NATO is in a military crisis, caused partly by American defense policy and partly by de Gaulle; the Soviet threats demand that the crisis of confidence be overcome soon, not by dramatic acts, and de Gaulle cannot be turned from his course; he could help by joining in common solutions of NATO''s nuclear problem, allowing French forces into common planning in time, and not hindering an integrated missile force by willing states.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 70, 366. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Werz, de Gaulle.'
+    tags: [name:luitpold-werz, name:de-gaulle-charles]
+  - id: cal.1962-02-13.berlin-and-vienna-5
+    when: Feb. 13
+    date: '1962-02-13'
+    place: london
+    thread: berlin-and-vienna
+    also: [britain, west-germany]
+    c: 'London, afternoon. Etzdorf to Home, with Shuckburgh: Home''s ideas of bringing Kroll into the Moscow talk and of a four-minister talk met great interest and were discussed at the ambassadors'' conference; a direct talk "not for the time being": no advantage, even harm, what could Kroll offer not yet made or refused; a separate line would weaken Thompson''s talk and let the Soviets sow discord, and Thompson says only what is agreed, so Bonn''s affairs are in good hands.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 72, 368–369. Etzdorf''s words: heute nachmittag. The cable was sent Feb. 13 at 9:15 p.m. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Etzdorf, Home, Shuckburgh, Kroll, Thompson.'
+    tags: [name:hasse-von-etzdorf, name:douglas-home-alec, name:shuckburgh-evelyn, name:kroll-hans-s, name:thompson-llewellyn-e]
+    time_range:
+      - 1962-02-13T12:00Z
+      - 1962-02-13T18:00Z
+    time_band: afternoon
+    time_zone: Europe/London
+  - id: cal.1962-02-13.berlin-and-vienna-2
+    when: Feb. 13
+    date: '1962-02-13'
+    place: london
+    thread: berlin-and-vienna
+    also: [britain, west-germany, soviet-union]
+    part_of: cal.1962-02-13.berlin-and-vienna-5
+    c: 'Etzdorf: Schröder likes a meeting of the four ministers to take stock, best in Paris as the other three return from Geneva, not in Geneva, where Bonn has no standing, and Home should give the impulse; Schröder marks beside it "Or Rusk". The memorandum of Dec. 27 will be answered, the text in a few days to the allies; it holds nothing new, no give; the answer keeps the door open. Bonn cannot have Roberts take up the "broader questions", as his second and evidently chief point, which would bring close the danger of shifting the talks from access.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 72, 369–370. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Etzdorf, Schröder, Home, Rusk, Roberts.'
+    tags: [name:hasse-von-etzdorf, name:schroder-gerhard, name:douglas-home-alec, name:rusk-dean, name:roberts-frank-l]
+  - id: cal.1962-02-13.berlin-and-vienna-3
+    when: Feb. 13
+    date: '1962-02-13'
+    place: london
+    thread: berlin-and-vienna
+    also: [britain, soviet-union]
+    part_of: cal.1962-02-13.berlin-and-vienna-5
+    c: 'Home accepts, it seems, the case against bringing in Kroll, then presses: what new substance should the allies bring into the Moscow talk? The ultimatum they refused to negotiate under has lapsed; how long can the gap the talks have won last; is Khrushchev in a hurry to sign with Pankow, or preparing other unpleasant facts, and may break off the Thompson talks at any time, so should the allies not forestall that with new substance; perhaps widening contacts with the zone (respect for GDR sovereignty).'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 72, 370. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Home, Kroll, Khrushchev, Thompson.'
+    tags: [name:douglas-home-alec, name:kroll-hans-s, name:khrushchev-nikita-s, name:thompson-llewellyn-e]
+  - id: cal.1962-02-13.berlin-and-vienna-4
+    when: Feb. 13
+    date: '1962-02-13'
+    place: london
+    thread: berlin-and-vienna
+    also: [britain, west-germany]
+    part_of: cal.1962-02-13.berlin-and-vienna-5
+    c: 'Etzdorf: discussed repeatedly; contacts with Pankow must never amount to recognition. Home closes that the time is really ripe for the four ministers to meet, and asks first to talk with Schröder alone, or better all four; the easiest, NATO''s Athens meeting in early May, too long to wait; Paris perhaps best, though the public would dramatize it; he will see Etzdorf again in a few days. Etzdorf asks instructions on new substance, a Schröder–Home meeting and a four-minister meeting.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 72, 370–371. Schröder marks "Müßte es ''dramatisch'' sein?" beside "Dramatisierung", with a question mark (371 n.16). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Etzdorf, Home, Schröder.'
+    tags: [name:hasse-von-etzdorf, name:douglas-home-alec, name:schroder-gerhard]
+  - id: cal.1962-02-13.france-3
+    when: Feb. 13
+    date: '1962-02-13'
+    place: bonn
+    thread: france
+    also: [europe-and-the-alliance, defense]
+    part_of: cal.1962-02-13.france-2
+    c: 'Werz: de Gaulle will surely keep sole control of French weapons, share in control of others'', and join no integrated force; French positions on missiles and Polaris are not known; on targets he likely wants a say, on warheads for French troops in Germany guarantees. France has just finished testing a bomb to be carried by aircraft and seems only beginning on missile warheads.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 70, 363–364. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Werz, de Gaulle. See [[cal.1962-02-13.france-2]].'
+    tags: [name:luitpold-werz, name:de-gaulle-charles]
   - id: cal.1962-02-14.robert-kennedy-trip
     when: Feb. 14–15
     date: '1962-02-14'
@@ -2878,6 +3926,44 @@ entries:
     c: The editorial adds considerable, disinterested help in education and science, Chinese physicists at the Joint Institute for Nuclear Research, and says the Soviet people and party will spare no effort for friendship and the camp's unity; Dejean finds the tone weary and condescending.
     n: '[[w.ddf-1962]], I, no. 53, 152–153. Made public: [[w.ddf-1962]] (1998). See [[cal.1962-02-14.soviet-union]]. Names: Dejean.'
     tags: [name:dejean-maurice]
+  - id: cal.1962-02-14.berlin-and-vienna-2
+    when: Feb. 14
+    date: '1962-02-14'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [west-germany]
+    c: Ritter notes to Reinkemeyer that the analysis has probably now gone to all its recipients; on Feb. 15 Reinkemeyer records the distribution done, the embassies in Washington, London, Paris (twice) and Moscow having it too.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 56, 268 n.1. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Ritter, Reinkemeyer.'
+    tags: [name:joachim-friedrich-ritter, name:hans-albert-reinkemeyer]
+  - id: cal.1962-02-14.berlin-and-vienna-3
+    when: Feb. 14
+    date: '1962-02-14'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [europe-and-the-alliance, west-germany]
+    c: 'Carstens informs the NATO mission of the draft answer to the Soviet memorandum: once finished it will be sent, for the mission to give its colleagues 24 hours before delivery.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 64, 340 n.16. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Drahterlaß Nr. 571, Feb. 14, 1962, VS-Bd. 318A (Büro Staatssekretär), B 150, Aktenkopien 1962 (cited by [[w.akten-zur-auswartigen-politik]], no. 64, 340 n.16). Names: Carstens.'
+    tags: [name:carstens-karl]
+  - id: cal.1962-02-14.europe-and-the-alliance
+    when: Feb. 14
+    date: '1962-02-14'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [france, defense]
+    follows:
+      - cal.1962-02-13.europe-and-the-alliance
+    c: Carstens marks Werz's two papers "very urgent", proposing that the minister pass them to the chancellor; Schröder orders them forwarded to Adenauer.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 69, 355 n.1. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Carstens, Werz, Schröder, Adenauer.'
+    tags: [name:carstens-karl, name:luitpold-werz, name:schroder-gerhard, name:adenauer-konrad]
+  - id: cal.1962-02-14.berlin-and-vienna-4
+    when: Feb. 14
+    date: '1962-02-14'
+    place: london
+    thread: berlin-and-vienna
+    also: [britain, west-germany]
+    c: 'Etzdorf asks by telephone for oral instruction, having to go to the Foreign Office that afternoon: he has reason to think Home''s proposals of a meeting with Schröder and of a foreign ministers'' conference not very serious, and that Home would rather Bonn were not too eager.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 72, 371 n.17. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Ritter, note of Feb. 15, 1962, VS-Bd. 3490 (AB 700), B 150, Aktenkopien 1962 (cited by [[w.akten-zur-auswartigen-politik]], no. 72, 371 n.17). Names: Etzdorf, Home, Schröder.'
+    tags: [name:hasse-von-etzdorf, name:douglas-home-alec, name:schroder-gerhard, ok:fields-time]
   - id: cal.1962-02-15.vietnam-congress
     when: Feb. 15
     date: '1962-02-15'
@@ -3047,13 +4133,13 @@ entries:
   - id: cal.1962-02-15.european-community
     when: Feb. 15
     date: '1962-02-15'
+    time: '1962-02-15T14:30:00Z'
     place: baden-baden
     thread: european-community
     also: [west-germany]
     c: 'Baden-Baden, de Gaulle and Adenauer, by de Gaulle''s account to Couve: the draft on a union of Europe may name the existing communities so long as political union does not appear to grow from them; the Atlantic alliance to be mentioned; no autonomous secretariat-general and no assembly elected by universal suffrage; Adenauer rather drawn to a European referendum, which would need his constitution amended.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 209; [[w.ddf-1962]], I, no. 55, 163–170 (the record of the talk, 3.30 p.m.). Note to Couve of Feb. 16. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Adenauer, Couve de Murville.'
     tags: [name:de-gaulle-charles, name:adenauer-konrad, name:couve-de-murville-maurice]
-    time: '1962-02-15T14:30:00Z'
     time_zone: Europe/Berlin
   - id: cal.1962-02-15.soviet-union
     when: Feb. 15
@@ -3334,6 +4420,28 @@ entries:
     n: '[[w.ddf-1962]], I, no. 54, 154. Made public: [[w.ddf-1962]] (1998). See [[cal.1962-02-10.testing]]. Names: Couve de Murville, Khrushchev, de Gaulle.'
     tags: [name:couve-de-murville-maurice, name:khrushchev-nikita-s, name:de-gaulle-charles]
     time_zone: Europe/Paris
+  - id: cal.1962-02-15.testing-2
+    when: Feb. 15
+    date: '1962-02-15'
+    place: bonn
+    thread: testing
+    also: [europe-and-the-alliance]
+    follows:
+      - cal.1962-02-09.testing-5
+    c: Werz instructs the permanent representation at NATO.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 62, 330 n.25. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Werz. Check: what the instruction says; the volume''s no. 77, not read.'
+    tags: [name:luitpold-werz]
+  - id: cal.1962-02-15.berlin-and-vienna
+    when: Feb. 15
+    date: '1962-02-15'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [britain, west-germany]
+    follows:
+      - cal.1962-02-14.berlin-and-vienna-4
+    c: Ritter records telling Etzdorf that the instruction is still with Schröder, but that Schröder thinks a conference of the four western foreign ministers in the second half of March desirable, without its seeming called on Bonn's prompting; departing from the draft before Schröder, Ritter has Etzdorf say only that Bonn thinks the idea good, and for now not voice any wish for it.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 72, 371 n.17. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Ritter, note of Feb. 15, 1962, VS-Bd. 3490 (AB 700), B 150, Aktenkopien 1962 (cited by [[w.akten-zur-auswartigen-politik]], no. 72, 371 n.17). Names: Ritter, Etzdorf, Schröder.'
+    tags: [name:joachim-friedrich-ritter, name:hasse-von-etzdorf, name:schroder-gerhard]
   - id: cal.1962-02-16.opinion
     when: Feb. 16
     date: '1962-02-16'
@@ -3579,6 +4687,25 @@ entries:
     c: 'Alphand: Punta del Este ended far better than expected; American keeping of the embargo mattered, a Latin break of trade would have added little; the incompatibility of Marxism-Leninism, clearer than ever, makes the Organization an alliance of like regimes, and the security commission is of evident use. Washington''s theory: the revolution matters only if it spreads; contained, it should collapse of itself, having ignored geography and economics.'
     n: '[[w.ddf-1962]], I, no. 57, 174–176. Made public: [[w.ddf-1962]] (1998). See [[cal.1962-02-16.cuba-3]]. Names: Alphand.'
     tags: [name:alphand-herve]
+  - id: cal.1962-02-16.west-germany
+    when: Feb. 16
+    date: '1962-02-16'
+    place: washington
+    thread: west-germany
+    c: Grewe returns to Washington from the ambassadors' conference in Bonn.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 54, 261 n.6. To check: Bulletin [of the Press and Information Office] 1962, 277 (cited by [[w.akten-zur-auswartigen-politik]], no. 54, 261 n.6). Names: Grewe.'
+    tags: [name:grewe-wilhelm]
+  - id: cal.1962-02-16.europe-and-the-alliance
+    when: Feb. 16
+    date: '1962-02-16'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [canada, berlin-and-vienna]
+    follows:
+      - cal.1962-02-06.europe-and-the-alliance-3
+    c: Carstens tells the NATO mission that, by the Canadian embassy, Léger is instructed to declare acceptance of the Stikker formula before NATO, on condition that Canada joins a total economic embargo only if consulted and consenting at the time, is not expected to pass legislation meanwhile, and that the decision get no publicity.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 63, 334 n.18. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Drahterlaß Nr. 601, Feb. 16, 1962, VS-Bd. 5056 (III A 6), B 150, Aktenkopien 1962 (cited by [[w.akten-zur-auswartigen-politik]], no. 63, 334 n.18). Names: Carstens, Léger.'
+    tags: [name:carstens-karl, name:jules-leger]
   - id: cal.1962-02-17.conservative-movement
     when: Feb. 17
     date: '1962-02-17'
@@ -3780,6 +4907,17 @@ entries:
     n: '[[w.ddf-1962]], I, no. 60, 181. Made public: [[w.ddf-1962]] (1998). See [[cal.1962-02-17.testing]]. Names: Couve de Murville, Dejean, de Gaulle, Khrushchev.'
     tags: [name:couve-de-murville-maurice, name:dejean-maurice, name:de-gaulle-charles, name:khrushchev-nikita-s]
     time_zone: Europe/Paris
+  - id: cal.1962-02-17.berlin-and-vienna
+    when: Feb. 17
+    date: '1962-02-17'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [britain, west-germany]
+    follows:
+      - cal.1962-02-15.berlin-and-vienna
+    c: 'Carstens''s instruction, drafted on Feb. 14, goes to Etzdorf: Bonn is against bringing new substance into the Moscow talks, widening contacts with the zone least of all; Schröder is at any time available for a four-power conference if thought desirable, but would not like to come to Geneva.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 72, 371 n.17. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Drahterlaß Nr. 622, drafted Feb. 14, sent Feb. 17, 1962, VS-Bd. 3490 (AB 700), B 150, Aktenkopien 1962 (cited by [[w.akten-zur-auswartigen-politik]], no. 72, 371 n.17). Names: Carstens, Etzdorf, Schröder.'
+    tags: [name:carstens-karl, name:hasse-von-etzdorf, name:schroder-gerhard, ok:fields-time]
   - id: cal.1962-02-18.vietnam
     when: Feb. 18
     date: '1962-02-18'
@@ -4229,6 +5367,16 @@ entries:
     c: Du Gardier tells Roa of a campaign against France in organs of the Cuban government, a television serial showing all French as assassins, criminals, spies or traitors; Roa says he knew nothing and will try to have it changed. Du Gardier judges the Cuban government very anxious.
     n: '[[w.ddf-1962]], I, no. 62, 186. Made public: [[w.ddf-1962]] (1998). See [[cal.1962-02-19.cuba]]. Names: du Gardier, Roa.'
     tags: [name:roger-robert-du-gardier, name:roa-y-garcia-raul]
+  - id: cal.1962-02-19.europe-and-the-alliance
+    when: Feb. 19
+    date: '1962-02-19'
+    place: bonn
+    thread: europe-and-the-alliance
+    follows:
+      - cal.1962-02-14.europe-and-the-alliance
+    c: Osterheld notes that the paper has been before the chancellor and goes back to the Foreign Office.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 69, 355 n.1. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Osterheld, Adenauer.'
+    tags: [name:osterheld-horst, name:adenauer-konrad]
   - id: cal.1962-02-20.space
     when: Feb. 20
     date: '1962-02-20'
@@ -5033,7 +6181,7 @@ entries:
     also: [europe-and-the-alliance]
     c: 'Kempff reports from West Berlin that the British and French are somewhat annoyed at Clay''s special position: he has no routine talks with their commandants and leaves those to Watson; relations among the three commandants are still good.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 3, 25 n.52. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Clay, Kempff, Watson.'
-    tags: [name:gunther-kempff, name:clay-lucius-d, name:watson-albert-w]
+    tags: [name:gunther-kempff, name:clay-lucius-d, name:albert-watson]
   - id: cal.1962-02-22.europe-and-the-alliance
     when: Feb. 22
     date: '1962-02-22'
@@ -5061,6 +6209,26 @@ entries:
     c: The French embassy at Léopoldville reports by telegram on Soviet policy in the Congo.
     n: '[[w.ddf-1962]], I, no. 83, 242 n.3. To check: Léopoldville telegrams 330–337, Feb. 22, 1962 (cited by [[w.ddf-1962]], I, 242 n.3). Made public: [[w.ddf-1962]] (1998).'
     tags: [polity:fr, polity:ussr, polity:zr]
+  - id: cal.1962-02-22.berlin-and-vienna-3
+    when: Feb. 22
+    date: '1962-02-22'
+    place: london
+    thread: berlin-and-vienna
+    also: [britain, soviet-union]
+    follows:
+      - cal.1962-02-17.berlin-and-vienna
+    c: Etzdorf reports that he has told the Foreign Office's permanent under-secretary; Caccia remarked only that the tactic is not without danger, the Soviets perhaps breaking off the talks for want of material and facing the West with new unpleasant facts, to be borne only if one is sure Khrushchev fears atomic war more than we; and that he sees no sense in a four-minister meeting if neither the French nor Bonn want new substance.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 72, 371 n.17. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Etzdorf, Drahtbericht Nr. 172, Feb. 22, 1962, VS-Bd. 3490 (AB 700), B 150, Aktenkopien 1962 (cited by [[w.akten-zur-auswartigen-politik]], no. 72, 371 n.17). Names: Etzdorf, Caccia, Khrushchev.'
+    tags: [name:hasse-von-etzdorf, name:caccia-harold-a, name:khrushchev-nikita-s]
+  - id: cal.1962-02-22.berlin-and-vienna-2
+    when: Feb. 22
+    date: '1962-02-22'
+    place: washington
+    thread: berlin-and-vienna
+    also: [soviet-union]
+    c: Grewe transmits the draft of a memorandum Thompson is to hand Gromyko at the next talk.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 66, 349 n.19. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Grewe, Drahtbericht Nr. 588, Feb. 22, 1962, VS-Bd. 8452 (Ministerbüro), B 150, Aktenkopien 1962 (cited by [[w.akten-zur-auswartigen-politik]], no. 66, 349 n.19). Names: Grewe, Thompson, Gromyko.'
+    tags: [name:grewe-wilhelm, name:thompson-llewellyn-e, name:gromyko-andrei]
   - id: cal.1962-02-23.opinion
     when: Feb. 23
     date: '1962-02-23'
@@ -5837,7 +7005,7 @@ entries:
     also: [france]
     c: Robert Kennedy arrives in Paris on his world tour.
     n: '[[w.ddf-1962]], I, no. 70, 211 n.3. Made public: [[w.ddf-1962]] (1998). Names: Robert Kennedy.'
-    tags: [name:kennedy-robert-f, polity:us, polity:fr, place:paris]
+    tags: [name:kennedy-robert-f, polity:us, polity:fr]
   - id: cal.1962-02-26.israel
     when: By Feb. 26
     date: '1962-02-26'
@@ -5846,7 +7014,29 @@ entries:
     also: [france]
     c: Raymond Aron's article in the *Figaro littéraire*, on Franco-Israeli relations after an Algerian peace and the tragic fate Arab hostility would leave Israel, draws a sharp reaction from the *Jerusalem Post*, which calls it numerous and perfidious attacks on Israel.
     n: '[[w.ddf-1962]], I, no. 88, 254 n.2. Tel Aviv''s telegram no. 161 of Feb. 26. To check: Aron, Figaro littéraire, late Feb. 1962. Made public: [[w.ddf-1962]] (1998). Names: Aron.'
-    tags: [name:raymond-aron, polity:il, polity:fr, place:tel-aviv]
+    tags: [name:raymond-aron, polity:il, polity:fr]
+  - id: cal.1962-02-26.berlin-and-vienna-3
+    when: Feb. 26
+    date: '1962-02-26'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [soviet-union]
+    follows:
+      - cal.1962-02-22.berlin-and-vienna-2
+    c: Carstens calls the draft a good piece of work, its argument against the free demilitarized city excellent, but in places too resigned, and sends the Washington embassy proposals for rewording.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 66, 349 n.19. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Drahterlaß Nr. 389, Feb. 26, 1962, VS-Bd. 3490 (AB 700), B 150, Aktenkopien 1962 (cited by [[w.akten-zur-auswartigen-politik]], no. 66, 349 n.19). Names: Carstens.'
+    tags: [name:carstens-karl]
+  - id: cal.1962-02-26.berlin-and-vienna-4
+    when: Feb. 26
+    date: '1962-02-26'
+    place: washington
+    thread: berlin-and-vienna
+    also: [soviet-union, britain, testing]
+    follows:
+      - cal.1962-02-26.berlin-and-vienna-3
+    c: Grewe reports the consultations on the requested changes and on British additions, and Kohler's word that before the Geneva conference of Mar. 14 one is really only looking for an occasion to get the new memorandum "on the record"; the time and manner of the talk depend on the level at which the conference opens.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 66, 349 n.19. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Grewe, Drahtbericht Nr. 618, Feb. 26, 1962, VS-Bd. 8452 (Ministerbüro), B 150, Aktenkopien 1962 (cited by [[w.akten-zur-auswartigen-politik]], no. 66, 349 n.19). Names: Grewe, Kohler.'
+    tags: [name:grewe-wilhelm, name:kohler-foy-d]
   - id: cal.1962-02-27.vietnam
     when: Feb. 27
     date: '1962-02-27'
@@ -6308,7 +7498,7 @@ entries:
     also: [france]
     c: Robert Kennedy talks with Couve de Murville and Bernard Chenot, keeper of the seals, before going to de Gaulle.
     n: '[[w.ddf-1962]], I, no. 70, 211 n.3. Made public: [[w.ddf-1962]] (1998). Names: Robert Kennedy, Couve de Murville, Chenot.'
-    tags: [name:kennedy-robert-f, name:couve-de-murville-maurice, name:bernard-chenot, polity:us, polity:fr, place:paris]
+    tags: [name:kennedy-robert-f, name:couve-de-murville-maurice, name:bernard-chenot, polity:us, polity:fr]
   - id: cal.1962-02-27.robert-kennedy-2
     when: Feb. 27
     date: '1962-02-27'
@@ -6319,7 +7509,7 @@ entries:
       - cal.1962-02-27.robert-kennedy
     c: 'De Gaulle receives Robert Kennedy, Gavin present. Kennedy: the wall and the Berliners moved him; he told his hosts, Adenauer above all, that America would not yield on principles and commitments, and the West''s firm unity over Berlin had had its effect on Khrushchev. He asks, for his brother, de Gaulle''s view of negotiating with the Soviets.'
     n: '[[w.ddf-1962]], I, no. 70, 211–12. 10:30 to 11:15, a very secret record. Made public: [[w.ddf-1962]] (1998). Names: Robert Kennedy, de Gaulle, Gavin, Adenauer, Khrushchev.'
-    tags: [name:kennedy-robert-f, name:de-gaulle-charles, name:gavin-james-m, name:adenauer-konrad, name:khrushchev-nikita-s, polity:us, polity:fr, place:paris]
+    tags: [name:kennedy-robert-f, name:de-gaulle-charles, name:gavin-james-m, name:adenauer-konrad, name:khrushchev-nikita-s, polity:us, polity:fr]
     time_range:
       - 1962-02-27T09:30Z
       - 1962-02-27T10:15Z
@@ -7235,3 +8425,23 @@ entries:
     c: The foreign ministers of Ghana, Togo and Dahomey meet.
     n: '[[w.ddf-1962]], I, no. 87, 251 n.3. To check: the note of the Africa-Levant directorate, July 5, 1962 (cited by [[w.ddf-1962]], I, 251 n.3). Made public: [[w.ddf-1962]] (1998).'
     tags: [polity:gh, polity:tg, polity:bj]
+  - id: cal.1962-02.testing-2
+    when: Feb.
+    date: 1962-02
+    thread: testing
+    also: [france, britain]
+    c: France, consulted on the British–American step, raises no objection but keeps its distance, taking no part in the preparatory work in Washington and sending only an embassy member as observer.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 62, 325. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Check: the day of the consultation; dated here by the letter.'
+    tags: [ok:fields-place]
+  - id: cal.1962-02.britain
+    when: Feb., about the 12th
+    date: 1962-02
+    at: before 1962-02-12
+    place: london
+    thread: britain
+    also: [west-germany, economy]
+    follows:
+      - cal.1962-02-12.britain
+    c: Etzdorf spoke to Heath in that sense; Heath was then receptive.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 64, 341 n.22. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Etzdorf, Drahtbericht Nr. 218, Mar. 5, 1962, B 60 (Referat 410), Bd. 243 (cited by [[w.akten-zur-auswartigen-politik]], no. 64, 341 n.22). Names: Etzdorf, Heath. Check: the day; dated here by Etzdorf''s report of Mar. 5, "three weeks ago".'
+    tags: [name:hasse-von-etzdorf, name:heath-edward-r-g]

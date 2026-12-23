@@ -3462,3 +3462,14 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - The OAS exclusion of Cuba: DDF 1962, I, 172 n.1 gives a 17–3 vote, no. 57 says no debate or vote at the Council (`cal.1962-02-14.latin-america`).
 - DDF 1962, I, no. 62 is dated Feb. 19, 7:33 a.m., but speaks of "this afternoon": the day needs a second witness (`cal.1962-02-19.cuba`).
 - Robert Kennedy's Bonn visit of Feb. 24–25, announced as planned (DDF 1962, I, 159 n.3): `cal.1962-02-24.robert-kennedy`.
+
+## Akten zur Auswärtigen Politik 1962, run r03 (aapd-1962-r03, a Sonnet reader, merged Dec. 23, 2026)
+### Sources not reached
+- Adenauer, *Briefe 1961–1963*, 63 and 381 n.7, on the direct telephone line to Washington: `cal.1962-03-16.west-germany`.
+- Osterheld, *Kanzlerjahre*, 104: unread.
+- Macmillan, *At the End of the Day*, 143–51, the letters with Khrushchev of Dec. 1961: `cal.1961-12-13.berlin-and-vienna-2`, `cal.1961-12-22.berlin-and-vienna-3`.
+- *Dokumente zur Deutschlandpolitik*, IV/7, 1166–68 and 1200–2: unread.
+- *Dokumente zur Europäischen Sicherheitspolitik*, ch. 6, no. 20 (part of AAPD 1962, no. 55): unread.
+- PA/AA, Handakten Grewe, vols. 80 and 81: unread.
+### To settle
+- AAPD 1962, nos. 61, 68, 71, 73 and 77 bear on these days and were outside the run.
