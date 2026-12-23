@@ -1,10 +1,9 @@
-"""mkmerge.py DATE [note ...]: the merger's assignment for one issue (both readings)."""
-import os, datetime
-TODAY = datetime.date.today().isoformat()
+"""cq_merge_assign.py DATE OFFSET-SENTENCE [NOTE ...]: the merger's assignment for one issue (both readings)."""
 import sys,json,glob,os
 S = os.environ['CQ_DIR']  # the working folder: readers/, assign/, cq/ocr/ (cq_ocr.py's output)
 d=sys.argv[1]; notes=sys.argv[2:]
 R='/home/user/bib/inbox/'
+TODAY=os.path.basename(glob.glob(R+f'*-cq-{d}-sonnet.yaml')[0])[:10]  # the day the patches bear
 son=f'inbox/{TODAY}-cq-{d}-sonnet.yaml'
 hk=[f'inbox/{os.path.basename(p)}' for p in sorted(glob.glob(R+f'{TODAY}-cq-{d}-*-haiku.yaml'))]
 assert os.path.exists('/home/user/bib/'+son) and hk
