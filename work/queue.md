@@ -9,7 +9,7 @@ Off the queue: `work/shelf.md`, items shelved on the owner's word. Copies for th
 - **This session's readers, Dec. 22**: FRUS September 1961, ten lists (`notes/frus-reading/1961-09-*.tsv`). Merged: the older entries of the eight new threads, FRUS March 1961 lists 1, 3 and 5, hammarskjold-5, FRUS March 1961 lists 4 and 6, hammarskjold-4 and -6 to -9, historians-1, zh-titles-2 (titles of Jan. to July 1960), Chinese titles 1, names-checks-1, Hammarskjöld to July 1960, the Laos lines told twice, Jackson's *Dulles*, FRUS March 1961 list 2, Huntsville, Jan. 1960 names. Last worked: 2026-12-22.
 - **The second reading session** (the owner, Dec. 22), branch `claude/readings-2-from-2026-12-22`: FRUS April to August 1961, *Cankao xiaoxi* beside it; After the chronologies; the Center documents; Chertok. It does not edit this file; it reports here, and this session merges its branch in. Last worked: 2026-12-22.
 
-Reading is by two readers, one Sonnet and one Haiku (FRUS by one Sonnet reader: the owner, Dec. 22), set up and merged with `./bib readers` (S11; `notes/guide/changing.md`); an item of `work/proposals/reading-queue-recovered.md` or the Drive plan is queued once the owner approves it.
+Reading is by two readers, one Sonnet and one Haiku, set up and merged with `./bib readers` (S11; `notes/guide/changing.md`); an item of `work/proposals/reading-queue-recovered.md` or the Drive plan is queued once the owner approves it.
 
 ## Next
 
