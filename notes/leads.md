@@ -2721,3 +2721,12 @@ Not found in the calendar; each from memory, to be found in a source before it i
 
 - Doc. 311: Robert S. McCollum of State, not the register's robert-j; left untagged.
 - Doc. 57: "Abbas" and the Congolese minister "Bahizi" by surname only; doc. 180: the "Martin" of the Apr. 7 memorandum.
+
+## FRUS 1961-63, Apr. 16-18, 1961 (`notes/frus-reading/1961-04-4.tsv`; merged Dec. 23, 2026)
+
+- The unprinted records named in these documents' footnotes: in the witness registry and the entries' "To check".
+- The press accounts of General Trudeau's report that Voutov refers to (`cal.1961-04-17.comecon-3`; FRUS 1961-63, XVI, doc. 3): not sought.
+- FRUS 1961-63, X, doc. 140, XXIII, doc. 164 and XXV, doc. 360 are named by these documents and were not of the list.
+- Subandrio's "recent" speech (`cal.1961-04-18.indonesia-2`) and the Acheson proposal R. H. Johnson answers (`cal.1961-04-18.indonesia-4`): no date given.
+- The day of Robert E. McCann's release (`cal.1961-04-14.china`): not in FRUS 1961-63, XXII, doc. 22.
+- First names not given: Visutr, Wang, Morosov; Admiral Clark is tagged from the tree (`cal.1961-04-10.cuba-bay-of-pigs-7`); Ambassador Ponce of Ecuador (`cal.1961-04-18.latin-america`) is untagged.
