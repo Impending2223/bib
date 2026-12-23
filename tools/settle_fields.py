@@ -8,7 +8,8 @@ STYLE (keep it):
     its own, so that "270." made "270; [[x]], 3." by both sides is two additions. Where both sides changed the same words
     differently, the field is left.
  2. The claim map (`src`): the rows of both sides, less those a side dropped, ours first; the line's hash (`c`) from the
-    side that changed it. Left where both changed it.
+    side that changed it. Left where both changed it, or where the line or its cuts are open: a part number both sides
+    gave may name two parts (cal.1960-01-19.defense: theirs renumbered by hand).
  3. A line (`c`) both sides changed is always left: which words stand is a judgment. So is any other field.
  4. An entry is printed with what was done; the words added at one place by both sides are printed whole, for reading
     (two cites of one document, or one fact told twice, are mended by hand).
@@ -83,7 +84,7 @@ def main(dry):
             if not e.get("conflict"):
                 continue
             eid, new, keep = e["id"], dict(e), []
-            openline = any(c.get("field") == "c" for c in e["conflict"])
+            openline = any(c.get("field") in ("c", "cuts", "cut_from") for c in e["conflict"])
             for c in e["conflict"]:
                 f, got = c.get("field"), None
                 if f == "n" and c.get("base"):
