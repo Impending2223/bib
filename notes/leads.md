@@ -2692,3 +2692,13 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - "Ambassador Roosevelt" in FRUS 1964–68, IX, doc. 116: tagged James Roosevelt with a Check; cal.1965-12-08.united-nations.
 - Who Korea's Defense Minister and Deputy Premier were, Jan. 1966 (FRUS 1964–68, XXIX, pt. 1, docs. 69, 71), and which Bernstein (AID, Seoul): cal.1966-01-04.japan-and-korea-korean-troops, cal.1966-01-05.japan-and-korea-korean-troops-2.
 - Which Jiménez was named Dominican Defense Minister (FRUS 1964–68, XXXII, docs. 154, 156): cal.1966-01-05.latin-america-dominican-republic-2, cal.1966-01-06.latin-america-dominican-republic-3.
+
+## FRUS reading list 1966-01-2 (frus-1966-01-2, merged Dec. 23, 2026)
+- Johnson's reply to Kosygin (FRUS 1964–68, XI, doc. 116) and the Bundy–Dobrynin memorandum of Jan. 18: not read; cal.1966-01-24.testing-npt, cal.1966-01-18.vietnam-pause-2.
+- The Johnson–Udall recording (Tape F66.01), Barrios's letter to Johnson, and whether Barrios came Jan. 18: the Venezuela entries of Jan. 14–19.
+- Telegrams 3897, 3912–3914 and 3992 from Paris (XYZ), and 1781 and 2228 (Moscow): not read.
+- Whether the Lao government's statement on U.S. troops was issued (XXVIII, doc. 219, para. 12): cal.1966-01-13.laos-3.
+- The date of the HU-16 downing and of the ship sinking (XXX, doc. 117); the given names of Generals Hsu and Wilson, Admiral Ni and Gentner.
+- "Sturm" is tagged Paul J. Sturm and "General Harris" Hunter Harris on the surname; Watson of ABC has no given name.
+- Telegram 4054 from Paris on Hornig's comments (XXXIV, doc. 1): not read.
+- For an audit: IV, doc. 16, the Department's view that Bo probably lacks definitive instructions until Shelepin's Hanoi visit ends is in neither reader's entry (cal.1966-01-11.vietnam-diplomacy-2).
