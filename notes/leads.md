@@ -3519,3 +3519,8 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 ### To settle
 - The day Holmes recommended, in Washington, aid geared to Amini's program (XVII, doc. 134): `cal.1961-10-28.iran-3`.
 - The day of Lombardi's speech in the Chamber (the Italian record): `cal.1961-10-18.italy-2`.
+
+## FRUS Sept. 30-Oct. 4, 1961 (frus-1961-10-1b, Sonnet and Haiku readers, merged Dec. 23, 2026)
+
+### Sources not reached
+- The Inspector General's 70-page memorandum of the meeting with the branch's three top officers (cited by X-XII supp., doc. 273a, Attachment of Nov. 20, par. 2), CIA: `cal.1961-04.cuba-bay-of-pigs-20`.
