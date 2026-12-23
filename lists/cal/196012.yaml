@@ -523,15 +523,6 @@ entries:
     c: 'The Department to Vientiane: it concurs in the importance, as a matter of principle, of routing important policy decisions through the Ambassador, particularly given the extreme delicacy of the present situation and the rapid interplay of political and military events throughout the country.'
     n: '[FRUS 1958–60, XVI, doc. 472](https://history.state.gov/historicaldocuments/frus1958-60v16/d472) n.3 (telegram 572; Department of State, Central Files, 751J.00/12–260; not read). Made public: FRUS 1958–60, XVI (1992). The order: after [[cal.1960-12-01.laos-18]], the telegrams'' numbers, 571 and 572 (FRUS 1958–60, XVI, doc. 472). To check: telegram 572.'
     tags: [a:place:vientiane]
-  - id: cal.1960-12-01.laos-11
-    when: Dec. 1
-    date: '1960-12-01'
-    place: hanoi
-    thread: laos
-    also: [soviet-union]
-    c: Five Soviet IL–14s are due at Hanoi for supply flights to Laos; their numbers are those of Soviet planes lately seen in the Congo.
-    n: '[FRUS 1958–60, XVI, doc. 469](https://history.state.gov/historicaldocuments/frus1958-60v16/d469) (Dulles at the NSC, Dec. 1: "due to arrive in Hanoi today"). Made public: FRUS 1958–60, XVI (1992). See [[cal.1960-11-29.laos]]. Check: that they came.'
-    tags: [polity:zr, a:place:hanoi, a:polity:la, a:polity:zr]
   - id: cal.1960-12-01.laos-12
     when: By Dec. 1
     date: '1960-12-01'
@@ -669,11 +660,12 @@ entries:
     date: '1960-12-01'
     place: washington
     thread: laos
-    also: [defense]
+    also: [defense, soviet-union]
     part_of: cal.1960-12-01.transition-and-staff-nsc
     c: 'Dulles, briefing: Laos is moving closer to all-out civil war. Phoumi conducts limited operations from Savannakhet; Souvanna Phouma''s forces are less than 80 miles from Luang Prabang, one column having gone over to Phoumi. Phoui and Phoumi are trying to bring a majority of the Assembly to Luang Prabang to form a government of all the anti-Communists; the King, anti-Communist and for Phoumi, is slow to act. Souvanna sends good-will missions to Hanoi and Peking. The Soviet Ambassador has promised oil and relief supplies; five Soviet IL–14s, their numbers those of planes seen in the Congo, are due at Hanoi today for flights to Laos.'
     n: '[FRUS 1958–60, XVI, doc. 469](https://history.state.gov/historicaldocuments/frus1958-60v16/d469) (editorial note, quoting the memorandum of discussion by Boggs, Dec. 2; Eisenhower Library, Whitman File, NSC Records). Made public: FRUS 1958–60, XVI (1992). To check: the memorandum of discussion. Names: Dulles, Phoumi Nosavan, Souvanna Phouma, Phoui Sananikone, Savang Vatthana, Abramov.'
     tags: [name:dulles-allen-w, name:phoumi-nosavan, name:souvanna-phouma, name:phoui-sananikone, name:savang-vatthana, name:abramov-aleksandr-n, polity:zr, a:polity:la, a:place:savannakhet, a:place:luang-prabang, a:place:hanoi, a:place:peking, a:polity:zr]
+    aliases: [cal.1960-12-01.laos-11]
   - id: cal.1960-12-01.latin-america-4
     when: Dec. 1
     date: '1960-12-01'
@@ -814,8 +806,13 @@ entries:
     date: '1960-12-01'
     thread: defense-soviet-forces
     also: [soviet-union]
-    c: 'National Intelligence Estimate 11–4–60, "Main Trends in Soviet Capabilities and Policies, 1960–1965." In a footnote the Air Force''s intelligence chief dissents: a very critical twenty-four months begin, in which the Soviet Union may sense it has the advantage and press it, offering the United States the choice of war or backing down on a vital issue.'
-    n: '[FRUS 1961–63, VII–IX, microfiche supplement, doc. 229](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d229) (NIE 1–61, Jan. 17, 1961, n.3, quoting the footnote to the estimate "dated 1 December 1960"). Made public: FRUS 1961–63, VII–IX, microfiche supplement (1997). To check: NIE 11–4–60, not printed here. Check: the day of the Intelligence Board''s concurrence; the note gives the estimate''s date only.'
+    c: 'National Intelligence Estimate 11–4–60, "Main Trends in Soviet Capabilities and Policies, 1960–1965." In a footnote the Air Force''s intelligence chief dissents: a very critical twenty-four months begin, in which the Soviet Union may sense it has the advantage and press it, offering the United States the choice of war or backing down on a vital issue.{1} By Jackson''s account the year''s only estimate on the general problem after August, it gives no new figures on Soviet missiles, repeating in an annex those of NIE 11-8-60 with the same dissents.{2}'
+    n: '[FRUS 1961–63, VII–IX, microfiche supplement, doc. 229](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d229) (NIE 1–61, Jan. 17, 1961, n.3, quoting the footnote to the estimate "dated 1 December 1960"). [[w.jackson-allen-welsh-dulles-vol-5]], 123. Made public: FRUS 1961–63, VII–IX, microfiche supplement (1997). To check: NIE 11–4–60, not printed here. Check: the day of the Intelligence Board''s concurrence; the note gives the estimate''s date only.'
+    src:
+      c: 6e04c2f0
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d229: 1'
+        - 'w.jackson-allen-welsh-dulles-vol-5 123: 2'
     tags: [a:polity:ussr, a:polity:us]
   - id: cal.1960-12-01.defense-2
     when: Dec. 1, 1960
@@ -6242,10 +6239,10 @@ entries:
     time: 1960-12-09T01:30Z
     place: vientiane
     thread: laos
-    c: Souvanna Phouma declares Vientiane an open city.{1} Souvanna Phouma ordered all units out of Vientiane at 8:30 a.m. to make it an open city. The order seems to have been carried out; the police keep order, and only the General Staff, the Council of the Presidency and the Defense Ministry buildings are guarded by Kong Le's troops.{2} Kong Le's paratroops tear up their red scarves to pin scraps on their uniforms; road blocks go up between Vientiane and Chinaimo camp, the soldiers of the two sides agreeing to shoot into the air if ordered to attack.{3}
+    c: Souvanna Phouma declares Vientiane an open city;{1} to make it one, he ordered all units out of Vientiane at 8:30 a.m. The order seems to have been carried out; the police keep order, and only the General Staff, the Council of the Presidency and the Defense Ministry buildings are guarded by Kong Le's troops.{2} Kong Le's paratroops tear up their red scarves to pin scraps on their uniforms; road blocks go up between Vientiane and Chinaimo camp, the soldiers of the two sides agreeing to shoot into the air if ordered to attack.{3}
     n: 'Zellweger to the Secretary-General, Vientiane, Dec. 9, 1960, incoming code cable no. 556 (sent 1030Z; received 1835Z), [file p. 19](https://weburn.kb.se/handskrifter/559/004351559,7000004.pdf#page=19), [file p. 20](https://weburn.kb.se/handskrifter/559/004351559,7000004.pdf#page=20) (Hammarskjöld papers, Royal Library, Stockholm). [FRUS 1958–60, XVI, doc. 482](https://history.state.gov/historicaldocuments/frus1958-60v16/d482) (telegram 1102, para. 3). [[w.toye-laos]], 158; [[w.rust-before-the-quagmire]], 242–43 (the declaration of an open city; not the order of 8:30 or its effect). Made public: FRUS 1958–60, XVI (1992). Names: Souvanna Phouma, Kong Le.'
     src:
-      c: 2032c0d1
+      c: 50802ab1
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v16/d482: 1'
         - 'https://weburn.kb.se/handskrifter/559/004351559,7000004.pdf#page=19: 2'
@@ -8641,7 +8638,7 @@ entries:
         - 'https://timesmachine.nytimes.com/timesmachine/1960/12/14/issue.html: 1'
         - 'w.dommen-conflict-in-laos-1964 168: 2'
     tags: [name:phoumi-nosavan, a:place:vientiane, name:kong-le, name:quinim-pholsena, a:polity:la, ok:fields-time]
-    aliases: [cal.1960-12-13.laos-13, cal.1960-12-13.laos-16]
+    aliases: [cal.1960-12-13.laos-13, cal.1960-12-13.laos-16, cal.1960-12-13.laos-15]
     time_range:
       - 1960-12-13T05:00Z
       - 1960-12-13T11:00Z
@@ -8666,14 +8663,6 @@ entries:
     c: After a heavy fusillade of machine-gun fire, troops with red arm bands pour out of the police headquarters area with their hands above their heads; they are given white arm bands and join the attackers.
     n: '"Rightists in Laos Invade Vientiane," [*New York Times*, Dec. 14, 1960](https://timesmachine.nytimes.com/timesmachine/1960/12/14/issue.html), at 1, continued at 19 (the troops near the police headquarters in the centre of the city; the attackers led by a company of the First Paratroop Battalion). See [[cal.1960-12-13.laos-6]].'
     tags: [a:polity:la]
-  - id: cal.1960-12-13.laos-15
-    when: Dec. 13
-    date: '1960-12-13'
-    place: vientiane
-    thread: laos
-    c: At sunset pro-Communist troops, wearing red arm bands, are reported holding a perimeter west of the city's centre and mounting counter-attacks.
-    n: '"Rightists in Laos Invade Vientiane," [*New York Times*, Dec. 14, 1960](https://timesmachine.nytimes.com/timesmachine/1960/12/14/issue.html), at 1 ("At sunset"; casualties "appeared light, but could not be determined"). No time field: the calendar has no band for sunset (about 5:30 p.m. local, Vientiane).'
-    tags: [a:polity:la, ok:fields-time]
   - id: cal.1960-12-13.laos-19
     when: Dec. 13–16
     date: '1960-12-13'
@@ -10448,8 +10437,15 @@ entries:
     date: '1960-12-15'
     place: washington
     thread: intelligence
-    c: 'The Joint Study Group on Foreign Intelligence Activities, Kirkpatrick chairing, submits its 141-page report on the deadline: Erskine, Allan Evans, Lay, Robert Macy, Coyne and Balmer the other members, for the DCI, State, Defense, the Budget Bureau and the Special Assistant. Among its 43 recommendations: military intelligence in Defense under the Joint Chiefs and the Secretary of Defense, in line with the 1958 reorganization; Defense and the JCS, not the Services, on the Intelligence Board, its membership much reduced (30); a coordinating staff for the DCI (29).'
-    n: '[FRUS 1961–63, XXV, doc. 78](https://history.state.gov/historicaldocuments/frus1961-63v25/d78) (editorial note; the study proposed by the Budget Bureau and approved by Eisenhower in the fall of 1959); [FRUS 1961–63, VII–IX, microfiche supp., doc. 226](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d226) (the NSC action: "submitted on December 15, 1960"); [FRUS 1961–63, XXV, doc. 82](https://history.state.gov/historicaldocuments/frus1961-63v25/d82) (recommendations 29 and 30). Made public: FRUS 1961–63, XXV (2001). To check: the report, Eisenhower Library, White House Office Files, Project Clean Up, 1960. Names: Kirkpatrick, Erskine, Evans, Lay, Macy, Coyne, Balmer.'
+    c: 'The Joint Study Group on Foreign Intelligence Activities, Kirkpatrick chairing, submits its 141-page report on the deadline: Erskine, Allan Evans, Lay, Robert Macy, Coyne and Balmer the other members, for the DCI, State, Defense, the Budget Bureau and the Special Assistant. Among its 43 recommendations: military intelligence in Defense under the Joint Chiefs and the Secretary of Defense, in line with the 1958 reorganization; Defense and the JCS, not the Services, on the Intelligence Board, its membership much reduced (30); a coordinating staff for the DCI (29).{1} It recommends a national photographic interpretation center under CIA''s management, and reports that it has found no authoritative CIA opinion that CIA should pre-empt clandestine operations, and abundant opinion to the contrary.{2}'
+    n: '[FRUS 1961–63, XXV, doc. 78](https://history.state.gov/historicaldocuments/frus1961-63v25/d78) (editorial note; the study proposed by the Budget Bureau and approved by Eisenhower in the fall of 1959); [FRUS 1961–63, VII–IX, microfiche supp., doc. 226](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d226) (the NSC action: "submitted on December 15, 1960"); [FRUS 1961–63, XXV, doc. 82](https://history.state.gov/historicaldocuments/frus1961-63v25/d82) (recommendations 29 and 30). [[w.jackson-allen-welsh-dulles-vol-2]], 31, 147–148. Made public: FRUS 1961–63, XXV (2001). Check: Jackson (vol. 2, 178 n.104) dates the report Dec. 12. To check: the report, Eisenhower Library, White House Office Files, Project Clean Up, 1960. Names: Kirkpatrick, Erskine, Evans, Lay, Macy, Coyne, Balmer.'
+    src:
+      c: f4b130bc
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v25/d78: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d226: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v25/d82: 1'
+        - 'w.jackson-allen-welsh-dulles-vol-2 31, 147–148: 2'
     tags: [name:kirkpatrick-lyman-b-jr, name:erskine-graves-b, name:evans-allan, name:lay-james-s-jr, name:macy-robert-m, name:coyne-j-patrick, name:balmer-jesmond-d]
   - id: cal.1960-12-15.laos-7
     when: Dec. 15
@@ -18044,7 +18040,8 @@ entries:
     part_of: cal.1960-12-29.transition-and-staff-nsc
     c: 'NSC, Dulles on Laos. Moscow, Peking and Hanoi still back Kong Le; supplies have reached Sam Neua and Dienbienphu; AN-12s enlarge the airlift. From Khrushchev''s word of Dec. 26 to the British Ambassador, he concludes the Bloc will not intervene openly. Three of Phoumi''s columns move north; Kong Le''s main force is at Xieng Khouang, where the attaché plane was fired on. Phoumi drags his feet on legalizing the Boun Oum government; Souvanna Phouma is in Cambodia with Sihanouk. Merchant: State is shocked at Mansfield''s statement. Eisenhower: Mansfield and Fulbright press State steadily. Merchant: the U.S. urges the provisional government to legitimize itself; the King is with us; the British are to urge Souvanna to resign.'
     n: '[FRUS 1958–60, XVI, doc. 496](https://history.state.gov/historicaldocuments/frus1958-60v16/d496) (editorial note quoting the memorandum of discussion by Boggs). Made public: FRUS 1958–60, XVI (1992). See [[cal.1960-12-29.transition-and-staff-nsc]], [[cal.1960-12-28.laos]]. Names: Dulles, Kong Le, Khrushchev, Phoumi, Boun Oum, Souvanna Phouma, Sihanouk, Merchant, Mansfield, Eisenhower, Fulbright.'
-    tags: [name:dulles-allen-w, name:kong-le, name:khrushchev-nikita-s, name:phoumi-nosavan, name:boun-oum-na-champassak, name:souvanna-phouma, name:norodom-sihanouk, name:mansfield-mike, name:fulbright-j-william, name:merchant-livingston-t, name:eisenhower-dwight-d, a:polity:la, a:place:moscow, a:place:peking, a:place:hanoi, a:place:xieng-khouang, a:polity:kh]
+    tags: [name:dulles-allen-w, name:kong-le, name:khrushchev-nikita-s, name:phoumi-nosavan, name:boun-oum-na-champassak, name:souvanna-phouma, name:norodom-sihanouk, name:mansfield-mike, name:fulbright-j-william, name:merchant-livingston-t, name:eisenhower-dwight-d, a:polity:la, a:place:moscow, a:place:peking, a:place:hanoi, a:place:xieng-khouang, a:polity:kh, ok:fields-place, a:place:vientiane]
+    aliases: [cal.1960-12-29.laos-5]
   - id: cal.1960-12-29.indonesia
     when: Dec. 29
     date: '1960-12-29'
@@ -18310,13 +18307,6 @@ entries:
     c: The U.S. military attaché's plane is fired on at Xieng Khouang, by no known source.
     n: '[FRUS 1958–60, XVI, doc. 496](https://history.state.gov/historicaldocuments/frus1958-60v16/d496) (editorial note quoting the memorandum of the NSC, Dec. 29: Dulles). Made public: FRUS 1958–60, XVI (1992). Check: Lincoln White says Dec. 28 that the firing "could have come" from a Soviet plane ([[w.keesings-contemporary-archives]], 17977; [[cal.1960-12-28.laos-5]]). See [[cal.1960-12-29.laos]]. Check: the day.'
     tags: [a:place:xieng-khouang]
-  - id: cal.1960-12-29.laos-5
-    when: By Dec. 29
-    date: '1960-12-29'
-    thread: laos
-    c: Three columns of Phoumi's forces move north from Vientiane; Kong Le's main force is at Xieng Khouang.
-    n: '[FRUS 1958–60, XVI, doc. 496](https://history.state.gov/historicaldocuments/frus1958-60v16/d496) (editorial note quoting the memorandum of the NSC, Dec. 29: Dulles). Made public: FRUS 1958–60, XVI (1992). See [[cal.1960-12-29.laos]]. Names: Phoumi, Kong Le. Check: the day.'
-    tags: [name:phoumi-nosavan, name:kong-le, ok:fields-place, a:place:vientiane, a:place:xieng-khouang]
   - id: cal.1960-12-29.laos-6
     when: By Dec. 29
     date: '1960-12-29'
@@ -19260,19 +19250,20 @@ entries:
     date: '1960-12-30'
     place: vientiane
     thread: laos
-    c: The Boun Oum Government says in a communiqué that five North Vietnamese battalions with artillery have crossed the frontier and attacked Nong Het, and that two more are marching on Ban Ban.{2} Radio Vientiane's communiqué, from the premier's office, reserves the right to appeal to friendly countries if the aggression does not stop, and says reinforcements have been rushed to Xieng Khouang Province and that a second North Vietnamese soldier captured recently adds proof. Western military experts say there have been unconfirmed reports of four or five Viet Minh battalions along the border for two or three weeks, and observers are surprised at the communiqué's urgency. Bouavan Norasing estimates seven North Vietnamese battalions and warns that Vientiane is threatened.{3}
+    c: The Boun Oum Government says in a communiqué that five North Vietnamese battalions with artillery have crossed the frontier and attacked Nong Het, and that two more are marching on Ban Ban.{2} Radio Vientiane's communiqué, from the premier's office, reserves the right to appeal to friendly countries if the aggression does not stop, and says reinforcements have been rushed to Xieng Khouang Province and that a second North Vietnamese soldier captured recently adds proof. Western military experts say there have been unconfirmed reports of four or five Viet Minh battalions along the mountainous northeast border with North Vietnam for two or three weeks, and observers are surprised at the communiqué's urgency. The experts point out that intelligence from the second military region commander has not always been entirely correct, owing to poor communications. Bouavan Norasing estimates seven North Vietnamese battalions and warns that Vientiane is threatened.{3}
     cut_from:
       '2': '1'
       '3': '1'
     n: '[[w.keesings-contemporary-archives]], 17978 (the communiqué); "Laos Invaded by 7 Red Battalions," [*Los Angeles Times*, Dec. 31, 1960](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1363-1960-12-31-PQ-a-JZW.pdf#page=1), at 1, 4 (the communiqué broadcast by Radio Vientiane; from "Radio Vientiane''s communiqué, from the premier''s office"). [*Asian Recorder*, Feb. 5–11, 1961](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1363-1961-Asian-a-JZW.pdf#page=3), 3780 (the Vientiane Radio bulletins). "Laos: Leftist Advance Reported," [*Facts on File*, Jan. 11, 1961](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1363-1961-01-11-Fof-b-LPP.doc) (the invasion charge). [[w.dommen-conflict-in-laos-1964]], 174–175 (five battalions across near Route 7, attacking Nong Het); [[w.rust-before-the-quagmire]], 250 (the government''s announcement of five North Vietnamese battalions); [[w.dommen-conflict-in-laos-1964]], 174–75 (the communiqué on the five battalions crossing and attacking Nong Het; the artillery and the two battalions for Ban Ban are not on these pages); [[w.rust-before-the-quagmire]], 250 (the communiqué''s five battalions attacking an FAL position; not the places, the artillery or the two more). Check: the day; Dommen (174) dates the communiqué on the five battalions to Dec. 31, and has no artillery and no two battalions marching on Ban Ban. Check: Rust (250) gives the attack as on an FAL position in Xieng Khouang Province near the border, by five battalions totaling 2,500 men or more; the line names Nong Het and Ban Ban. Check: the *Los Angeles Times* of Dec. 31, 1960, p. 1 (Vientiane) gives the premier''s communiqué as seven well-armed North Vietnamese battalions attacking Nonget, with artillery, and an appeal to friendly countries; this entry gives five battalions. To check: the text of the communiqué. See [[cal.1960-12-30.laos]]. Names: Boun Oum, Bouavan Norasing.'
     src:
-      c: 94eb57db
+      c: 9ef44350
       rows:
         - 'w.keesings-contemporary-archives 17978: ?'
         - 'w.dommen-conflict-in-laos-1964 174–175: ?'
         - 'w.rust-before-the-quagmire 250: ?'
         - 'w.dommen-conflict-in-laos-1964 174–75: 2'
     tags: [name:boun-oum-na-champassak, name:bouavan-norasing]
+    aliases: [cal.1960-12-31.laos-10]
   - id: cal.1960-12-30.laos-5
     when: Dec. 30
     date: '1960-12-30'
@@ -19289,17 +19280,17 @@ entries:
     place: new-york-city
     thread: laos
     also: [united-nations]
-    c: Sisouk na Champassak, Laos's Ambassador, calls on Hammarskjöld in the afternoon.{2} By the U.N. spokesman's statement of the next day he presents no request for U.N. assistance and gives no information or comment on alleged military moves in northern Laos; Ambassador James Barco is not present.{3}
+    c: Sisouk na Champassak, Laos's Ambassador, calls on Hammarskjöld in the afternoon.{2}
     cut_from:
       '2': '1'
       '3': '1'
-    n: 'Press Release SG/996, U.N. Office of Public Information, Dec. 31, 1960, [file p. 7](https://weburn.kb.se/handskrifter/559/004351559,7000003.pdf#page=7) (Hammarskjöld papers, Royal Library, Stockholm). The release: "yesterday afternoon, 30 December 1960". [[w.dommen-conflict-in-laos-1964]], 174–75 (the interview with Hammarskjöld, arranged by the U.S., relaying the communiqué; the title is Delegate, and no afternoon is on the page). Check: the day and the title; Dommen (174–75) dates Sisouk''s interview with Hammarskjöld to Dec. 31, arranged by the American side, and calls him Delegate. Names: Sisouk na Champassak, Hammarskjöld, Barco. Check: whether this is the call in which, by Keesing''s (17978), the Laotian representative told Hammarskjöld that day of the Government''s charge of a North Vietnamese attack.'
+    n: 'Press Release SG/996, U.N. Office of Public Information, Dec. 31, 1960, [file p. 7](https://weburn.kb.se/handskrifter/559/004351559,7000003.pdf#page=7) (Hammarskjöld papers, Royal Library, Stockholm). The release: "yesterday afternoon, 30 December 1960". [[w.dommen-conflict-in-laos-1964]], 174–75 (the interview with Hammarskjöld, arranged by the U.S., relaying the communiqué; the title is Delegate, and no afternoon is on the page). Check: the day and the title; Dommen (174–75) dates Sisouk''s interview with Hammarskjöld to Dec. 31, arranged by the American side, and calls him Delegate. See [[cal.1960-12-31.united-nations-2]] (the spokesman''s statement of Dec. 31, from the press release, is told there). Names: Sisouk na Champassak, Hammarskjöld. Check: whether this is the call in which, by Keesing''s (17978), the Laotian representative told Hammarskjöld that day of the Government''s charge of a North Vietnamese attack.'
     src:
       c: 0ca0b1c4
       rows:
-        - 'https://weburn.kb.se/handskrifter/559/004351559,7000003.pdf#page=7: 2, 3'
+        - 'https://weburn.kb.se/handskrifter/559/004351559,7000003.pdf#page=7: 2'
         - 'w.dommen-conflict-in-laos-1964 174–75: 2'
-    tags: [name:sisouk-na-champassak, name:hammarskjold-dag, name:barco-james-w, a:polity:la]
+    tags: [name:sisouk-na-champassak, name:hammarskjold-dag, a:polity:la]
     time_range:
       - 1960-12-30T17:00Z
       - 1960-12-30T23:00Z
@@ -21458,9 +21449,10 @@ entries:
     date: '1960-12-31'
     place: phnom-penh
     thread: laos
-    c: 'Souvanna Phouma tells Dommen in Phnom Penh that he is still prime minister: the censure of Dec. 12 was voted at an extraordinary sitting in neither capital, the King''s dealing with the Revolutionary Committee goes beyond his authority, and he has neither resigned nor sent a telegram offering to.'
-    n: '[[w.dommen-conflict-in-laos-1964]], 174. Check: Dommen, 172, has a Dec. 11 telegram to the Palace placing Souvanna at the King''s disposal. Names: Souvanna Phouma, Dommen.'
-    tags: [name:souvanna-phouma, name:arthur-j-dommen]
+    c: 'Souvanna Phouma tells Dommen in Phnom Penh that he is still prime minister: the censure of Dec. 12 is not valid, voted at an extraordinary sitting at Savannakhet, in neither the royal nor the administrative capital; the King''s dealing with the Revolutionary Committee goes beyond his authority; and he has neither resigned nor sent the King a telegram offering to.'
+    n: '[[w.dommen-conflict-in-laos-1964]], 174 (the interview "nine days after" the Soviet note of Dec. 22). See [[cal.1960-12-11.laos-7]] (the telegram). Check: the place of the interview; Dommen (174) gives none. Check: Dommen, 172, has a Dec. 11 telegram to the Palace placing Souvanna at the King''s disposal. Names: Souvanna Phouma, Dommen.'
+    tags: [name:souvanna-phouma, name:arthur-j-dommen, a:polity:la, ok:fields-place]
+    aliases: [cal.1960-12-31.laos-11]
   - id: cal.1960-12.laos-9
     when: Dec.
     date: 1960-12
@@ -21484,13 +21476,6 @@ entries:
     c: In Cambodia, Souvanna, in an interview, says that Parsons "understood nothing about Asia and nothing about Laos", and calls him the "ignominious architect" of disastrous American policy toward Laos.
     n: '[[w.dommen-conflict-in-laos-1964]], 170 (the interview, undated, "at his refuge in Cambodia"; the words, quoted). To check: New York Times, Jan. 20, 1961 (cited by [[w.dommen-conflict-in-laos-1964]], 170 n.3). Names: Parsons, Souvanna Phouma. Check: the day; Dommen gives none.'
     tags: [name:parsons-j-graham, name:souvanna-phouma, a:polity:la]
-  - id: cal.1960-12-31.laos-11
-    when: Dec. 31
-    date: '1960-12-31'
-    thread: laos
-    c: 'Souvanna, in an interview, says the censure of Dec. 12 is not valid: it was voted at Savannakhet, in neither the royal nor the administrative capital. He says he has not resigned, nor sent the King a telegram offering to resign. He is still Prime Minister.'
-    n: '[[w.dommen-conflict-in-laos-1964]], 174 (the interview "nine days after" the Soviet note of Dec. 22; the 1947 Constitution, Art. 22, on a censure vote). See [[cal.1960-12-11.laos-7]] (the telegram). Names: Souvanna Phouma. Check: the day and the place of the interview; Dommen dates the interview by the note and gives no place.'
-    tags: [name:souvanna-phouma, a:polity:la, ok:fields-place]
   - id: cal.1960-12-31.laos-12
     when: Dec. 31
     date: '1960-12-31'
@@ -21515,13 +21500,6 @@ entries:
     c: Souvanna Phouma asks Zellweger whether an appeal to the United Nations would have any point; Zellweger undertakes to consult Hammarskjöld.
     n: '[[w.urquhart-hammarskjold]], 364 (the question, put "in early December", with the Soviet airlift from Hanoi). Check: the day. Names: Zellweger, Hammarskjöld.'
     tags: [name:zellweger, name:hammarskjold-dag, polity:la]
-  - id: cal.1960-12-31.laos-10
-    when: By Dec. 31
-    date: '1960-12-31'
-    place: vientiane
-    thread: laos
-    c: Western military experts say that for two or three weeks there have been unconfirmed reports of four and possibly five Viet Minh battalions operating along the mountainous northeast border with North Vietnam.
-    n: '"Laos Invaded by 7 Red Battalions," [*Los Angeles Times*, Dec. 31, 1960](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1363-1960-12-31-PQ-a-JZW.pdf#page=1), p. 1 (Vientiane, Dec. 31; the experts'' reports are the paper''s, the day of the report). Intelligence from the second military region commander "not always been entirely correct due to poor communications," the experts point out. Check: the day; the report gives only "the last two or three weeks."'
   - id: cal.1960-12.laos-19
     when: Dec., early
     date: 1960-12
@@ -21547,3 +21525,10 @@ entries:
     c: At Eisenhower's meeting on Laos, Merchant reports further evacuation of mission and third-country staff, and says State and the Pentagon agree on "the paramount necessity of identifying open intervention," on the Assembly's approval of Boun Oum's government and on Souvanna Phouma's resignation; "unfortunately," Souvanna's wealth rules out "bribery." Parsons says the French, who have the most influence with him, will not now urge him to leave.
     n: '[[w.rust-before-the-quagmire]], 251. The order: after [[cal.1960-12-31.laos-13]], the printed order alone ([[w.rust-before-the-quagmire]], 250–251). Names: Merchant, Parsons, Souvanna Phouma, Boun Oum.'
     tags: [name:merchant-livingston-t, name:parsons-j-graham, name:souvanna-phouma, name:boun-oum-na-champassak]
+  - id: cal.1960-12.spain
+    when: Dec.
+    date: 1960-12
+    thread: spain
+    c: Lodge writes Herter that U.S. relations with Spain have prospered greatly since the 1953 agreements.
+    n: 'Letter from the Ambassador to Spain (Lodge) to Secretary of State Rusk, [FRUS 1961–63, XIII, doc. 364](https://history.state.gov/historicaldocuments/frus1961-63v13/d364) (Lodge''s account, "last December"; the letter not identified). Made public: FRUS 1961–63, XIII (1994). Names: Lodge, Herter. Check: the day.'
+    tags: [name:lodge-john, name:herter-christian-a]

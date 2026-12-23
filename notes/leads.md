@@ -2394,6 +2394,13 @@ CQ Weekly Report, 1968-08-16:
   - Press copies: *Asian Recorder* 3779, the start of the Laos article of Feb. 5-11, 1961 (`cal.1960-12-28.china-2`); Keesing's after 17719 (the Soviet economic aid and U.S. aid resumption its headline names); *New York Times*, Jan. 6 and 9, 1961 (behind Facts on File). Siam's change of attitude to Vientiane, which Keesing's gives without a date in its Sept. 28-30 narrative: a dated Siamese statement.
   - Units still to tell are not leads: the lists in the book-check files (Dommen, pp. 139-176 and "Image check"; Urquhart, pp. 358-370).
 
+### FRUS 1961–63, documents of March 1961, second set (Dec. 22–23, 2026; notes/book-checks/frus-1961-03-2.md, frus-1961-03-2-haiku.md)
+
+- Named in the notes, not read (rows in the witness files): Warsaw telegrams 1255, 1262, airgram G-351 and Deptel 931 (XXII, doc. 11); Parsons to McGhee, Mar. 10 (XXII, doc. 12 n.3); Djakarta telegram 2154, Deptel 1368, AIRA C-109 of Oct. 26, 1960 (XXIII, doc. 152); Moscow telegram 2139 (XXIV, doc. 27 n.4); USUN telegram 2373 (XX, doc. 46 n.3); Chaban-Delmas on Algeria, Lot 66 D 149 (XIII, doc. 225 n.1); USUN telegrams and U.N. docs. S/4776, S/4785 on the Jerusalem parade (XVII, doc. 19).
+- [1961 Pub. Papers 176]–81, the message on the Alliance for Progress, Mar. 14: not read (`cal.1961-03-14.latin-america-3`).
+- X, doc. 59, the meeting of Saturday, Mar. 11, on Cuba (named in X, doc. 55 n.1); the Dobrynin and Hammer report of an export license (V, doc. 43).
+- Checks open for another record: the days of the Armistice Commission's finding and of the U.S. approach (`cal.1961-03-16.middle-east-3`, `cal.1961-04-01.middle-east`); the places and days of the Special Group items of Mar. 8; `cal.1960-12.spain`; `cal.1961-02.cuba-bay-of-pigs`; the meeting near Novosibirsk for the talk on crab meat, the Congo and the U.N.
+
 ## The Executive roster
 
 - NSCID No. 1: the texts of 1958, 1964 and 1972 not in the file (`usib.yaml`). Open on archive.org, the CIA's CREST copies (Oct. 23, 2026): the text effective Feb. 17, 1972 (`CIA-RDP87B01034R000700020013-3`); a 1958 draft (`CIA-RDP85S00362R000600150011-7`, "Concurred in by the IAC 21 January"), with the drafts of 1957; for 1964 only Bundy's approval of the revisions, Mar. 27, 1964, "the President's decision of March 5, 1964 on the reorganization of the USIB" (`cia-readingroom-document-cia-rdp80b01676r000400180031-7`; the text exempt). FRUS 1964–68, XXXIII, doc. 196, n. 3: revised Jan. 18, 1961, and Mar. 4, 1964. Lay shown as the Board's Executive Secretary only for Mar. 1964, in a note.
@@ -2568,3 +2575,13 @@ Not found in the calendar; each from memory, to be found in a source before it i
   - `cal.1963-09-08.south-asia`: 闪电报 given as "Blitz" from the sense of the name; the Check on the weekly's Latin name stands.
   - `cal.1963-09-06.latin-america`: the Costa Rican paper 时报 given as "Times"; its Spanish name is not identified.
   - The line of the Luotou 爐頭 brigade entry (May 1961; Yang Jisheng, *Mubei*, I, 479-481) romanizes 爐 as "Luo"; the note's title has "Lutou": check the line's form.
+
+### Jackson, *Allen Welsh Dulles as DCI*, vols. 1, 2 and 5 (patches `2026-12-22-jackson-dulles-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
+
+- Howard Stoertz, "Intelligence Aspects of the Missile Gap" (1968), TCS 11848/68, with its attachments (the Proctor diary, Power's speech, the Penkovsky comments); R. Jack Smith, memorandum on the SAC problem, Aug. 11, 1962 (vol. 5, note 174); Symington, "Where the Missile Gap Went," *Reporter*, Feb. 15, 1962 (`cal.1962-02-15.press-and-broadcasting`).
+- Kirkpatrick, *The Real CIA* (1968) (vol. 1, note 34): the Agency in the span.
+- "NPIC - History of the Johnson Years" (vol. 2, 32 n.*), the NPIC Historical Officer's files, for 1963-69; the draft history of OSI (vol. 2, note 55), 1969; the Joint Study Group's report, Dec. 1960 (vol. 2, note 104; the Check on `cal.1960-12-15.intelligence`).
+- The Director's semiannual report to the President's Board for April-September 1960 carries no date (`cal.1960.intelligence-4`).
+- Dulles's routine and lieutenants are given for the whole term, 1953-61; the entries dated 1960 carry a Check.
+- The press of late January 1960 behind the estimates' attack (vol. 5, 95-99 and notes: the *Washington Post* and *New York Times*, Jan. 23-30): not read.
+- `cal.1960-04-05.soviet-union-u2`: Jackson (vol. 5, 113) has Tyura Tam photographed Apr. 5; whether this is the Apr. 9 flight of `cal.1960-04.soviet-union` (`perhaps:`). `cal.1960-02-05.soviet-union-u2`: whether the British flight of `cal.1960-02-05.europe-and-the-alliance-britain` (`perhaps:`).

@@ -358,3 +358,17 @@ Drive copy (916 pp.), fetched by curl into a scratchpad directory and deleted af
 - The Mar. 3 weekend ("recuperating from my travels"): a unit of travel without a political act; not told (C10).
 ## Leads
 - The family remarks may need a thread decision from the owner.
+
+## Run jan-1960-names (Sonnet reader), Dec. 22, 2026: p. 65 again
+
+Pdf page 83 (printed 65; offset 18), read in the text layer. The three cites of p. 65 (`cal.1960-01-23.elections-1960-nomination`, `-2`, `cal.1960-01-23.democratic-party`, with `-2` of the ADA board) are supported. The page names no list of those at the dinner: Humphrey, Kennedy and Johnson speak; Harriman is dressed for it. Passed over: none (the lines at the head of the page close the Jan. 9 entry, `cal.1960-01-09.elections-1960-nomination`).
+
+## Jan. 23, 1960, the dinner (Haiku reader, patch `2026-12-22-jan-1960-names-haiku`, Dec. 22, 2026)
+
+Read again from the same copy (Drive `1fK_aCoVdR9Tvlx7utpuQitRPaEBrS9Ke`), text layer. Offset: printed page = PDF page less 18 (PDF 83 is printed 65, with its folio). Pages read: printed 65 (Jan. 23: the Congressional Hotel, the speech, Harriman at the Sheraton Park, the dinner) and 66 (the start of May 14, not entered here). The figures of 65 were not checked against the page image in this pass.
+
+Cites held up: `cal.1960-01-23.elections-1960-nomination` (the rewriting of Humphrey's speech, "too crude and direct in its attack on Nixon"; Humphrey uses it "with minor changes") holds; `cal.1960-01-23.elections-1960-nomination-2` (Harriman at about 4:30, "obviously prefers Humphrey," "a rather friendly way" about Kennedy) holds; `cal.1960-01-23.democratic-party` ("Humphrey stole the show in the evening, with Kennedy a close second. Johnson was a flop...") holds. The dinner's attendance: the journal names Humphrey, Kennedy and Johnson in the evening and Harriman at the hotel in his dinner clothes; it does not name anyone else at the dinner, and it does not say Harriman went. The Check on the dinner's day stays (the Official Report, p. 755, has "the dinner tonight" on Friday, Jan. 22).
+
+No new unit on printed 65 beyond those entered. Passed over: none on 65. Left: printed 66 onward, not read in this pass.
+
+Witnesses: the card's edges are not written in this pass.

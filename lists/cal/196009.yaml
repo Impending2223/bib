@@ -1655,7 +1655,8 @@ entries:
         - 'https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=62: 2'
         - 'w.rust-before-the-quagmire 197: 4, 3'
         - 'w.keesings-contemporary-archives 17719: 4'
-    tags: [name:souvanna-phouma, name:phoumi-nosavan, name:leuam-insisiengmay, a:place:vientiane, a:place:luang-prabang, a:place:savannakhet]
+    tags: [name:souvanna-phouma, name:phoumi-nosavan, name:leuam-insisiengmay, a:place:vientiane, a:place:luang-prabang, a:place:savannakhet, ok:fields-time]
+    aliases: [cal.1960-09-02.laos-6]
   - id: cal.1960-09-02.laos-3
     when: Sept. 2
     date: '1960-09-02'
@@ -1717,14 +1718,6 @@ entries:
     c: Hammarskjöld cables Zellweger that he has Zellweger's excellent report of Aug. 25. He noted with special interest paragraph 5 on Zellweger's own activities and the reactions they drew. The French, who continue to live in another world and whose resistance to the present tendencies to use the U.N. will come to sharper expression, did not surprise him. He congratulates Zellweger on his valuable contribution and on the development of a proper U.N. role.
     n: 'the Secretary-General to Zellweger, New York, Sept. 2, 1960, outgoing code cable, [file p. 169](https://weburn.kb.se/handskrifter/559/004351559,7000004.pdf#page=169) (Hammarskjöld papers, Royal Library, Stockholm). Names: Hammarskjöld, Zellweger.'
     tags: [name:hammarskjold-dag, name:zellweger, ok:fields-time]
-  - id: cal.1960-09-02.laos-6
-    when: By Sept. 2
-    date: '1960-09-02'
-    place: savannakhet
-    thread: laos
-    c: Phoumi, who with Leuam Insisiengmay alone of the new Government's members has not returned to Vientiane since the Assembly's session, says the situation at Vientiane is still abnormal. An important personality at Vientiane had warned him of an attempt on his life to be made after his arrival at Savannakhet.
-    n: 'Zellweger to the Secretary-General, Vientiane, Sept. 11, 1960, incoming code cable no. 365 (sent 0400Z, received 1812Z), [file pp. 69–70](https://weburn.kb.se/handskrifter/559/004351559,7000004.pdf#page=69) (Hammarskjöld papers, Royal Library, Stockholm). [[w.dommen-conflict-in-laos-1964]], 150; [[w.toye-laos]], 148–149 (the warning came through American channels); [[w.urquhart-hammarskjold]], 362 (told by the U.S. Embassy of a plot against his life); [[w.rust-before-the-quagmire]], 197 (Phoumi at his headquarters in Savannakhet; not the abnormal-situation words or the warning of an attempt). Names: Phoumi, Leuam Insisiengmay. Check: the day; the cable puts it before his meeting with his Committee on Sept. 2.'
-    tags: [name:phoumi-nosavan, ok:fields-time, a:place:vientiane, a:place:savannakhet, name:leuam-insisiengmay]
   - id: cal.1960-09-02.laos-7
     when: Sept. 2
     date: '1960-09-02'
@@ -3385,8 +3378,13 @@ entries:
     also: [antisubversion]
     follows:
       - cal.1960-09-06.soviet-union
-    c: Washington. Eisenhower, through James C. Hagerty, his press secretary, calls Mitchell and Martin, the NSA defectors who denounced the United States in Moscow, "self-confessed traitors."
-    n: 'Jack Raymond, "President Calls Pair Traitorous," [*New York Times*, Sept. 7, 1960](https://timesmachine.nytimes.com/timesmachine/1960/09/07/issue.html), at 1, 13. See [[cal.1960-09-06.soviet-union]]. Names: Eisenhower, Hagerty.'
+    c: Washington. Eisenhower, through James C. Hagerty, his press secretary, calls Mitchell and Martin, the NSA defectors who denounced the United States in Moscow, "self-confessed traitors."{1}
+    n: 'Jack Raymond, "President Calls Pair Traitorous," [*New York Times*, Sept. 7, 1960](https://timesmachine.nytimes.com/timesmachine/1960/09/07/issue.html), at 1, 13. [[w.jackson-allen-welsh-dulles-vol-1]], 106 (the two defect). See [[cal.1960-09-06.soviet-union]]. Names: Eisenhower, Hagerty.'
+    src:
+      c: c89cc0dd
+      rows:
+        - 'https://timesmachine.nytimes.com/timesmachine/1960/09/07/issue.html: 1'
+        - 'w.jackson-allen-welsh-dulles-vol-1 106: 1'
     tags: [name:eisenhower-dwight-d, name:hagerty-james-c, a:place:washington, a:polity:us, a:place:moscow]
   - id: cal.1960-09-06.intelligence-2
     when: Sept. 6
@@ -8899,8 +8897,8 @@ entries:
     place: savannakhet
     thread: laos
     part_of: cal.1960-09-10.laos
-    c: The revolutionary committee bans listening to Vientiane, Pathet Lao, Hanoi and Peking radio, orders owners of radio and telegraph equipment to report it to Phoumi's headquarters, and requires its approval for any contact with Vientiane, the Pathet Lao or anyone outside the kingdom.
-    n: '[[w.rust-before-the-quagmire]], 203, 204; [[w.dommen-conflict-in-laos-1964]], 154; [[w.keesings-contemporary-archives]], 17719. See [[cal.1960-09-10.laos]]. Names: Phoumi Nosavan.'
+    c: The revolutionary committee bans listening to Vientiane, Pathet Lao, Hanoi and Peking radio on pain of punishment, orders owners of radio and telegraph equipment to report it to Phoumi's headquarters within 24 hours, and requires its approval for any contact with Vientiane, the Pathet Lao or anyone outside the kingdom.
+    n: '[[w.rust-before-the-quagmire]], 203, 204; [[w.dommen-conflict-in-laos-1964]], 154; [[w.keesings-contemporary-archives]], 17719; U Nyun to the Secretary-General, Bangkok, Sept. 13, 1960, incoming code cable no. UNAFE 742, [file p. 60](https://weburn.kb.se/handskrifter/559/004351559,7000004.pdf#page=60) (Hammarskjöld papers, Royal Library, Stockholm) (the *Bangkok World* of Sept. 13: the punishment and the 24 hours). See [[cal.1960-09-10.laos]]. Names: Phoumi Nosavan. Check: the day; the newspaper the cable quotes gives the communiqués no day of their own, and Rust (203) has them on Sept. 10.'
     tags: [name:phoumi-nosavan]
   - id: cal.1960-09-10.laos-12
     when: Sept. 10
@@ -9169,7 +9167,7 @@ entries:
     date: '1960-09-11'
     place: luang-prabang
     thread: laos
-    c: Souvanna confers with the King at Luang Prabang.{3} The King invites the rebels to come to Luang Prabang for further consultations.{4} By Zellweger's cable of Sept. 12, Somsanith and Kou Abhay, of the King's Council, take part; at the end the King has a telegram sent to Boun Oum inviting him and his main associates to a round-table conference at Luang Prabang on a solution to the crisis. By Souvanna's account the King is much saddened by the Boun Oum–Phoumi action and has no precise idea of a solution; Souvanna fears he again avoids taking a position.{2}
+    c: Souvanna confers with the King at Luang Prabang.{3} By Zellweger's cable of Sept. 12, Somsanith and Kou Abhay, of the King's Council, take part; at the end the King has a telegram sent to Boun Oum inviting him and his main associates, the rebels, to a round-table conference at Luang Prabang for further consultations on a solution to the crisis. By Souvanna's account the King is much saddened by the Boun Oum–Phoumi action and has no precise idea of a solution; Souvanna fears he again avoids taking a position.{2}
     cut_from:
       '3': '1'
       '4': '1'
@@ -9177,7 +9175,7 @@ entries:
     src:
       c: 2292e76a
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1958-60v16/d394: 3, 4'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v16/d394: 3, 2'
         - 'https://weburn.kb.se/handskrifter/559/004351559,7000004.pdf#page=63: 2'
         - 'w.keesings-contemporary-archives 17719: 3'
     tags: [name:souvanna-phouma, name:savang-vatthana, name:somsanith, name:kou-abhay, name:boun-oum-na-champassak, name:phoumi-nosavan, name:zellweger, a:place:luang-prabang]
@@ -10164,13 +10162,12 @@ entries:
     place: savannakhet
     thread: laos
     also: [thailand]
-    c: The Revolutionary Government at Savannakhet, formed by Phoumi and headed by Boun Oum, asks foreigners by radio to keep out of Lao affairs and not to show opposition to its acts. Its communiqués, signed by Boun Oum, warn Lao not to listen to Vientiane, Pathet Lao, Peking and Hanoi radio on pain of punishment, ask foreigners to stay calm and avoid dangerous situations while pledging their lives and property, and order anyone with radio receiving or telegraph equipment to report to Revolutionary Headquarters within 24 hours.{1} Contact with Vientiane, the Pathet Lao or anyone outside the kingdom requires explicit approval from the revolutionary committee.{2}
-    n: 'U Nyun to the Secretary-General, Bangkok, Sept. 13, 1960, incoming code cable no. UNAFE 742 (sent 0925Z; received 1707Z), [file p. 60](https://weburn.kb.se/handskrifter/559/004351559,7000004.pdf#page=60), [file p. 61](https://weburn.kb.se/handskrifter/559/004351559,7000004.pdf#page=61) (Hammarskjöld papers, Royal Library, Stockholm). The cable gives the *Bangkok World* of Sept. 13, "yesterday". [[w.rust-before-the-quagmire]], 203. Check: the day. Rust (203; the page image confirms "that same day", the day of the broadcast) dates these communiqués to Sept. 10; this line dates them Sept. 12, from U Nyun''s cable of Sept. 13 (the Bangkok World of "yesterday"). Both readings; the page does not settle it. Names: Phoumi, Boun Oum.'
+    c: The Revolutionary Government at Savannakhet, formed by Phoumi and headed by Boun Oum, asks foreigners by radio to keep out of Lao affairs and not to show opposition to its acts. Its communiqués, signed by Boun Oum, ask foreigners to stay calm and avoid dangerous situations while pledging their lives and property.{1}
+    n: 'U Nyun to the Secretary-General, Bangkok, Sept. 13, 1960, incoming code cable no. UNAFE 742 (sent 0925Z; received 1707Z), [file p. 60](https://weburn.kb.se/handskrifter/559/004351559,7000004.pdf#page=60), [file p. 61](https://weburn.kb.se/handskrifter/559/004351559,7000004.pdf#page=61) (Hammarskjöld papers, Royal Library, Stockholm). The cable gives the *Bangkok World* of Sept. 13, "yesterday". [[w.rust-before-the-quagmire]], 203 (the radio ban and the other orders, on Sept. 10; told at [[cal.1960-09-10.laos-11]]). Check: the day. Names: Phoumi, Boun Oum.'
     src:
       c: 1027d504
       rows:
         - 'https://weburn.kb.se/handskrifter/559/004351559,7000004.pdf#page=60: 1'
-        - 'w.rust-before-the-quagmire 203: 2'
     tags: [name:phoumi-nosavan, name:boun-oum-na-champassak, ok:fields-time, a:place:savannakhet, a:place:vientiane, a:polity:pathet-lao, a:place:peking, a:place:hanoi]
   - id: cal.1960-09-12.thailand
     when: Sept. 12
@@ -11068,6 +11065,7 @@ entries:
   - id: cal.1960-09-13.laos-3
     when: By Sept. 13
     date: '1960-09-13'
+    place: savannakhet
     thread: laos
     c: Phoumi and Boun Oum send emissaries to the King to explain their rebellion against Souvanna. They propose a new government under Boun Oum with Phoumi as armed forces commander; they would "prefer" to keep Souvanna in the cabinet.{1} The Savannakhet committee accepts the King's invitation to a conference at Luang Prabang. Souvanna Phouma sends Inpeng Suryadhay, Nhouy Abhay and Tiao Somsanith to represent the Government.{2}
     n: '[FRUS 1958–60, XVI, doc. 394](https://history.state.gov/historicaldocuments/frus1958-60v16/d394) (synopsis of Sept. 13; the day the emissaries went is not given). [[w.keesings-contemporary-archives]], 17719 (Sept. 13: the committee accepts; the Government''s representatives). Made public: FRUS 1958–60, XVI (1992). Check: the day of the emissaries'' visit; the synopsis reports it with its news of Sept. 13. See [[cal.1960-09-10.laos-2]]. Names: Phoumi, Boun Oum, Souvanna, Savang Vatthana, Inpeng, Nhouy Abhay, Somsanith.'
@@ -11076,7 +11074,8 @@ entries:
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v16/d394: 1'
         - 'w.keesings-contemporary-archives 17719: 2'
-    tags: [name:phoumi-nosavan, name:boun-oum-na-champassak, name:souvanna-phouma, name:savang-vatthana, name:inpeng, name:nhouy-abhay, name:somsanith]
+    tags: [name:phoumi-nosavan, name:boun-oum-na-champassak, name:souvanna-phouma, name:savang-vatthana, name:inpeng, name:nhouy-abhay, name:somsanith, ok:fields-place]
+    aliases: [cal.1960-09-13.laos-9]
   - id: cal.1960-09-13.united-nations-7
     when: Sept. 13
     date: '1960-09-13'
@@ -11281,14 +11280,6 @@ entries:
     c: The United States and the Union of South Africa conclude, by exchange of notes at Pretoria, an agreement on tracking stations. In force the same day.
     n: '[[w.department-of-state-bulletin]], [Feb. 13, 1961, 246](https://archive.org/details/departmentofstat441961unit/page/246/mode/1up) (Recent Releases: TIAS 4562).'
     tags: [a:polity:us, a:polity:za, a:place:pretoria]
-  - id: cal.1960-09-13.laos-9
-    when: Sept. 13
-    date: '1960-09-13'
-    place: savannakhet
-    thread: laos
-    c: The revolutionary committee at Savannakhet announces that it accepts King Savang Vatthana's invitation to a conference at Luang Prabang; Souvanna Phouma says he is sending Inpeng, Nhouy Abhay and Somsanith to represent the Government.
-    n: '[[w.keesings-contemporary-archives]], 17719. Names: Savang Vatthana, Souvanna Phouma, Inpeng, Nhouy Abhay, Somsanith.'
-    tags: [name:savang-vatthana, name:souvanna-phouma, name:inpeng, name:nhouy-abhay, name:somsanith, ok:fields-place]
   - id: cal.1960-09-14.congo
     when: Sept. 14
     date: '1960-09-14'
@@ -15581,10 +15572,10 @@ entries:
     place: bangkok
     thread: thailand
     also: [laos]
-    c: In a communiqué made public Sunday evening the Thai Public Relations Department denies that Thailand has instituted an economic blockade against Laos, and that the Thai Prime Minister in a press interview said Thai merchants doing business at Vientiane would be condemned and punished. It calls the accusations "jets de boue", reaffirms that Thailand regards the troubles in Laos as an internal affair, and says the Premier's warning aimed at traffickers, not good-faith traders. AFP in Bangkok also reports, in the same *Lao Presse* issue, that the Thai Government has given strict orders that no one fire from Thailand toward Laos, even if shells are launched from Laos into Thailand, as the police general Luang Chart Ratanakosol, Under-Secretary of State for the Interior, told the press the day before. Return fire is forbidden until authorization comes from the capital, and the American Shell company has asked leave to carry petrol to Laos, to be taken up by the Council of Ministers Tuesday.{1} Thailand announces at the same time that it would prefer to intervene now rather than later, and that Souvanna would open the way to a Communist take-over.{2}
-    n: '[Gaillard], memorandum, "Firing upon Vientiane at 0300 on September 18, 1960", Sept. 21, 1960, [para. 7](https://weburn.kb.se/handskrifter/555/004351555,7000048.pdf#page=6) (file p. 6; Hammarskjöld papers, Royal Library, Stockholm) and Agence France-Presse, Bangkok, in *Lao Presse*, Sept. 20, 1960. [[w.urquhart-hammarskjold]], 363. Names: Sarit. Check: the date, "dimanche soir" before the *Lao Presse* of Sept. 20, taken as Sept. 18; the second item''s day, "hier" in the paper of Sept. 20, taken as Sept. 19; its place; Luang Chart''s name as printed.'
+    c: In a communiqué made public Sunday evening the Thai Public Relations Department denies that Thailand has instituted an economic blockade against Laos, and that the Thai Prime Minister in a press interview said Thai merchants doing business at Vientiane would be condemned and punished. It calls the accusations "jets de boue", reaffirms that Thailand regards the troubles in Laos as an internal affair, and says the Premier's warning aimed at traffickers, not good-faith traders.{1} Thailand announces at the same time that it would prefer to intervene now rather than later, and that Souvanna would open the way to a Communist take-over.{2}
+    n: '[Gaillard], memorandum, "Firing upon Vientiane at 0300 on September 18, 1960", Sept. 21, 1960, [para. 7](https://weburn.kb.se/handskrifter/555/004351555,7000048.pdf#page=6) (file p. 6; Hammarskjöld papers, Royal Library, Stockholm) and Agence France-Presse, Bangkok, in *Lao Presse*, Sept. 20, 1960. [[w.urquhart-hammarskjold]], 363. See [[cal.1960-09-19.thailand]] (the order not to fire, and Shell). Names: Sarit. Check: the date, "dimanche soir" before the *Lao Presse* of Sept. 20, taken as Sept. 18; its place.'
     src:
-      c: 0e244019
+      c: e47f5a77
       rows:
         - 'https://weburn.kb.se/handskrifter/555/004351555,7000048.pdf#page=6: 1'
         - 'w.urquhart-hammarskjold 363: 2'
@@ -16355,6 +16346,7 @@ entries:
         - 'https://weburn.kb.se/handskrifter/555/004351555,7000048.pdf#page=3: 1'
         - 'w.keesings-contemporary-archives 17719: 2'
     tags: [name:souvanna-phouma, name:zellweger, a:place:vientiane]
+    aliases: [cal.1960-09-23.laos-7]
     time_range:
       - 1960-09-18T23:00Z
       - 1960-09-19T05:00Z
@@ -16375,9 +16367,10 @@ entries:
     place: bangkok
     thread: thailand
     also: [laos]
-    c: 'Police General Luang Chart Ratanakosol, Under-Secretary of State for the Interior, tells the press the Thai Government has given strict orders that no one fire from Thailand toward Laos, even if shells are fired from Laos toward Thailand: "Any reply fire is forbidden unless authorization has been obtained from the capital."'
-    n: 'Zellweger to Hammarskjöld, letter, Vientiane, Nov. 4, 1960, [file p. 14](https://weburn.kb.se/handskrifter/555/004351555,7000050.pdf#page=14) (para. 4: the order after the bombardment of Sept. 18; Hammarskjöld papers, Royal Library, Stockholm). Zellweger to the Secretary-General, Vientiane, Sept. 20, 1960, incoming code cable no. 399 (sent 1040Z; received 1720Z), [file p. 47](https://weburn.kb.se/handskrifter/559/004351559,7000004.pdf#page=47) (Hammarskjöld papers, Royal Library, Stockholm). Names: Luang Chart Ratanakosol.'
+    c: 'Police General Luang Chart Ratanakosol, Under-Secretary of State for the Interior, tells the press the Thai Government has given strict orders that no one fire from Thailand toward Laos, even if shells are fired from Laos toward Thailand: "Any reply fire is forbidden unless authorization has been obtained from the capital." He also announces that the American Shell company has asked leave to carry petrol into Laos, the request to be taken up by the Council of Ministers on Tuesday.'
+    n: 'Zellweger to Hammarskjöld, letter, Vientiane, Nov. 4, 1960, [file p. 14](https://weburn.kb.se/handskrifter/555/004351555,7000050.pdf#page=14) (para. 4: the order after the bombardment of Sept. 18; Hammarskjöld papers, Royal Library, Stockholm). Zellweger to the Secretary-General, Vientiane, Sept. 20, 1960, incoming code cable no. 399 (sent 1040Z; received 1720Z), [file p. 47](https://weburn.kb.se/handskrifter/559/004351559,7000004.pdf#page=47) (Hammarskjöld papers, Royal Library, Stockholm). [Gaillard], memorandum, "Firing upon Vientiane at 0300 on September 18, 1960", Sept. 21, 1960, [para. 7](https://weburn.kb.se/handskrifter/555/004351555,7000048.pdf#page=6) (file p. 6; Hammarskjöld papers, Royal Library, Stockholm; Agence France-Presse, Bangkok, in *Lao Presse*, Sept. 20, 1960: the order and Shell). See [[cal.1960-09-18.thailand]]. Names: Luang Chart Ratanakosol. Check: Luang Chart''s name as printed.'
     tags: [ok:fields-time, name:luang-chart-ratanakosol, a:polity:th, a:polity:la]
+    aliases: [cal.1960-09-20.thailand-4]
   - id: cal.1960-09-19.laos-10
     when: Sept. 19
     date: '1960-09-19'
@@ -17417,14 +17410,6 @@ entries:
     c: The Thai Government denies that Thai elements took part in the shelling of Vientiane on Sept. 18.
     n: 'Zellweger to the Secretary-General, Vientiane, Sept. 20, 1960, incoming code cable no. 399 (sent 1040Z; received 1720Z), [file p. 47](https://weburn.kb.se/handskrifter/559/004351559,7000004.pdf#page=47) (Hammarskjöld papers, Royal Library, Stockholm). [[w.dommen-conflict-in-laos-1964]], 156. Check: the day; the cable gives none.'
     tags: [ok:fields-time, a:place:vientiane]
-  - id: cal.1960-09-20.thailand-4
-    when: By Sept. 20
-    date: '1960-09-20'
-    thread: thailand
-    also: [laos]
-    c: A Thai police general announces that the Thai Cabinet will examine Shell's request for authority to carry oil products into Laos.
-    n: 'Zellweger to the Secretary-General, Vientiane, Sept. 20, 1960, incoming code cable no. 400 (sent 1115Z), [file p. 73](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=73) (Hammarskjöld papers, Royal Library, Stockholm), as *Lao Presse* of Sept. 20 gives it. Check: the day; the general''s name, which the cable does not give.'
-    tags: [ok:fields-time, a:polity:la]
   - id: cal.1960-09-20.laos-7
     when: Sept. 20
     date: '1960-09-20'
@@ -20052,15 +20037,6 @@ entries:
     c: Zorin tells the Austrian delegation the Soviet Union will support Austria on South Tyrol if Austria abstains on the Korean and Hungarian questions. The Austrians refuse, by Kreisky's account to Herter.
     n: '[FRUS 1958–60, IX, doc. 330](https://history.state.gov/historicaldocuments/frus1958-60v09/d330) (Kreisky to Herter, Oct. 6). Made public: FRUS 1958–60, IX (1993). Names: Zorin, Kreisky, Herter. Check: the day: Kreisky puts it before the General Committee debate on inscription, which the note puts at Sept. 23.'
     tags: [name:zorin-valerian, name:kreisky-bruno, name:herter-christian-a, a:polity:ussr, a:polity:at]
-  - id: cal.1960-09-23.laos-7
-    when: By Sept. 23
-    date: '1960-09-23'
-    place: vientiane
-    thread: laos
-    also: [thailand]
-    c: The Lao Government hands the Thai Ambassador an official protest against the firing on Vientiane of the night of Sept. 17–18, citing mortar fragments picked up in the town and Zellweger's own testimony.
-    n: '*Lao Presse*, Sept. 20, 1960, quoted in [Gaillard], memorandum, Sept. 21, 1960, [file p. 4](https://weburn.kb.se/handskrifter/555/004351555,7000048.pdf#page=4) (Hammarskjöld papers, Royal Library, Stockholm). Names: Zellweger. Check: the day of the protest, announced Sept. 19 as to be handed over "incessamment".'
-    tags: [name:zellweger, a:place:vientiane]
   - id: cal.1960-09-23.laos-5
     when: Sept. 23
     date: '1960-09-23'
