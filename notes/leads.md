@@ -3605,3 +3605,13 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - `cal.1968.middle-east`: who came from Lebanon to the Élysée in 1968 and when; the Élysée audiences, *Le Monde*.
 - The July 30 note as published in *Le Figaro*, Aug. 29, 1968: not read.
 - Colonel Rémy's article "Un vœu pour cette nouvelle année, le maréchal Pétain à Verdun" (1968 n.103): not found.
+
+## Akten zur Auswärtigen Politik der Bundesrepublik Deutschland 1961, nos. 164-204 (order 1; aapd-1961-6, Sonnet, merged Dec. 23, 2026; notes/book-checks/aapd-1961-6-sonnet.md)
+
+### Not held
+- PA/AA, B 130, VS-Bd., B 2 and department files cited by the notes: each is a "To check:" on its entry or a witness row.
+- FRUS 1961-63, XIV, docs. 42, 45, 46 and 49, and the Berlin microfiche supplement, doc. 76: named by the notes, not read in this run.
+
+### To settle
+- The hour of several acts of June 1961; the day of Sahm's marginal notes on no. 185.
+- `cal.1961-05-24.belgium`: King Baudouin's visit, May 24-27 (de Gaulle, *Lettres*, t. 9, 410) or May 23-25 (*Akten*, no. 185, 806 n.3).
