@@ -3884,3 +3884,19 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - The volume misdates Erhard's Washington stand (p. 230 n.2, "June 12, 1963"), the putsch against Diem (p. 236 n.1, "July 23, 1963") and Nassau (p. 229 n.4, "Dec. 21, 1965"); Checks on the entries.
 - The day the Franco-Mexican 750-million-franc credit agreement was signed (p. 193 n.5).
 - The day of the King of Laos's expected visit to Paris (p. 173).
+## Akten zur Auswärtigen Politik der Bundesrepublik Deutschland 1961, nos. 209-232 (aapd-1961-7, Sonnet reader, merged Dec. 23, 2026; notes/book-checks/aapd-1961-7-sonnet.md)
+### Records not yet read
+- AAPD 1961, no. 175: Rusk's information to the NATO Council, June 5 (p. 898 n.3; cal.1961-06-05.berlin-and-vienna-4).
+- FRUS 1961-63, XIII, docs. 108 and 110: Stikker in Washington, June 14-16 (p. 902 n.17; cal.1961-06-14.europe-and-the-alliance).
+- DzD IV/6, 1227-30: the West German answer of July 12 (p. 918 n.2; cal.1961-07-12.berlin-and-vienna-3).
+- The American memorandum on Berlin policy of July 21, and Grewe, *Rückblenden*, 484-86 (p. 979 n.3; cal.1961-07-21.berlin-and-vienna-2).
+- FRUS 1961-63, XIV, doc. 89, "Berlin: A Political Program": its day in July not given by the volume (p. 980 n.8; cal.1961-07.berlin-and-vienna-5).
+- Baring, *Außenpolitik in Adenauers Kanzlerdemokratie*, and Bundestag, Stenographische Berichte, XLIX, 9766 (p. 990 n.30).
+- The unread papers, speeches and studies the notes name are rows of the run's witness file.
+## Akten zur Auswärtigen Politik der Bundesrepublik Deutschland 1961, nos. 233-255 (aapd-1961-8, Sonnet reader, merged Dec. 23, 2026; notes/book-checks/aapd-1961-8-sonnet.md)
+### Records not yet read
+- AAPD 1961, no. 248, 1053-1054: Adenauer's note of the Aug. 3 talk at Cadenabbia with Strauss and Carstens (in no list of this run; nos. 258, 259 and 264 carry the sequels).
+- *Besondere Bemühungen*, 39-40: the release of Toussaint, Schmidt and Hitzegrad (cal.1961-12.czechoslovakia).
+- Adenauer, *Briefe 1959-1961*, 76-77 and 299; *Chruschtschows Westpolitik*, III, 314-355; *Ulbricht, Chruschtschow und die Mauer*, 93-94.
+- DDF 1961, II, 242-262, and FRUS 1961-63, XIV, docs. 95-97: the French and American records of the Aug. 5-6 meetings (cal.1961-08-05.berlin-and-vienna).
+- DzD IV/6, 1503 and 1529: the East Berlin decision of Aug. 4 and order of Aug. 9 (cal.1961-08-09.east-germany).
