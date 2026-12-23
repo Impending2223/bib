@@ -3792,3 +3792,22 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - No source read dates: Kennedy's confirmation to the British of Eisenhower's assurance on consultation before nuclear use; de Gaulle's press conference on the U.N. and War College speech on NATO and the army (a press or French source would). cal.1961-05-29.france.
 - No source read dates the earlier U.S. offer of tripartite military talks (XIII, doc. 228). cal.1961-05-27.france-2.
 - No source read dates the Benelux arrangement limiting Japanese textile exports or the informal circulation of the U.S. textile paper (VII-IX supp., doc. 442). cal.1961-05-29.trade-2.
+
+## *Kang Sheng nianpu*, 1964-65, pp. 332-377 (run kang-sheng, three Sonnet readers and a Haiku reader; merged Dec. 23, 2026)
+
+### Sources not reached
+- Wang Zilin guji banbenxue wenji, (3), 84-89: the diary on Kang's China Bookstore visits, `cal.1964-01-02.china-leadership-10` and the like.
+- Li Li, '*Wenwu* yuekan shang de Kang Sheng yinji', and *Wenwu* 1964, no. 1: `cal.1964-01.china-propaganda-2`.
+- Sun Chao and Zhou Yan, *Wenge qian de Kang Sheng*, 262-264: Kang's speech of May 30, `cal.1964-05-30.china-propaganda-3`.
+- "Kang Sheng cang yan liangci cunfang Gugong de qingkuang": the inkstones, `cal.1964-04-27.china-leadership-10`.
+- *Fu Baoshi nianpu* (enlarged), 461: Fu's letter to Kang and Cao, `cal.1964-07-17.china-propaganda`; would settle "Made public".
+- *Jianguo yilai Liu Shaoqi wengao*, XII, 83-84: the June 28, 1964 report and Liu's note.
+- The auction originals of Kang's letters (China Guardian 2009, 2015; Xiling 2019; Huayi 2017) and the houses' catalogues: `cal.1965-02-21.china-leadership-11`, the letters of Apr. 10, Oct. 15-16 and Nov. 7, 1965.
+- Chervonenko's record of Apr. 21, 1965 (Russian collection of Sino-Soviet documents, XI; no card): `cal.1965-04-26.china-moscow`.
+- Mu Xin, *Ban "Guangming ribao" shinian zishu*, 147: `cal.1965-08-17.china-propaganda`.
+- Chen Xiaolu, *Jinian Chen Yi* (1991), 473 (no card): `cal.1965-10-04.china-foreign`.
+
+### Names not settled
+- The Latin forms of 西达尔托约, 曹德崇, 文琴佐·卡洛, 雷克斯·霍利斯, 杰·满生; the readings of 浅川谦次 and 桥本幸男 (printed 桥木幸男 at p. 376).
+
+### Passed over, not judged

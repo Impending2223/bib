@@ -1158,13 +1158,16 @@ entries:
     place: peking
     thread: china-liu
     also: [china-industry]
-    c: Peking 北京. Peng Zhen 彭真, with Liu Shaoqi 刘少奇, Deng Xiaoping 邓小平, Li Xiannian 李先念 and others, receives those at meetings of the State Economic Commission, the Foreign Economic Liaison Commission, the Ministries of Metallurgy, the Fourth and Fifth Machine Building, Posts, Forestry, Materials, the Second Light Industry and Education.
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 412. The words: 下午 (IV, 412). Made public: [[w.peng-zhen-nianpu-1902]], IV, 412 (2012; marking not seen). Names: Peng Zhen, Liu Shaoqi, Deng Xiaoping, Li Xiannian.'
+    c: Peking 北京. Peng Zhen 彭真, with Liu Shaoqi 刘少奇, Deng Xiaoping 邓小平, Li Xiannian 李先念 and others, receives those at meetings of the State Economic Commission, the Foreign Economic Liaison Commission, the Ministries of Metallurgy, the Fourth and Fifth Machine Building, Posts, Forestry, Materials, the Second Light Industry and Education.{1} Kang Sheng 康生 is among them.{2}
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 412; [[w.kang-sheng-nianpu]], 364 (the reception). The words: 下午 (IV, 412). Made public: [[w.peng-zhen-nianpu-1902]], IV, 412 (2012; marking not seen). To check: Xinhua report of 1965-04-03 (新华社讯), cited by [[w.kang-sheng-nianpu]], 364 n.1781. Names: Peng Zhen, Liu Shaoqi, Deng Xiaoping, Li Xiannian, Kang Sheng.'
     src:
-      c: 118f03ab
+      c: 20e8136a
       rows:
-        - 'w.peng-zhen-nianpu-1902 IV, 412: all'
-    tags: [polity:prc, name:peng-zhen, name:liu-shaoqi, name:deng-xiaoping, name:li-xiannian, a:place:peking]
+        - 'w.peng-zhen-nianpu-1902 IV, 412: 1'
+        - 'w.kang-sheng-nianpu 364: 2'
+        - 'w.kang-sheng-nianpu 364: ?'
+        - 'via w.kang-sheng-nianpu 364 n.1781: 1, 2'
+    tags: [polity:prc, name:peng-zhen, name:liu-shaoqi, name:deng-xiaoping, name:li-xiannian, a:place:peking, name:kang-sheng]
     time_range:
       - 1965-04-03T04:00Z
       - 1965-04-03T10:00Z
@@ -1909,17 +1912,20 @@ entries:
     date: '1965-04-06'
     place: peking
     thread: china-zhou
-    c: Zhou reaches Beijing with Chen Yi by the same plane.{1}
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 723 (Apr. 6, 1965); [[w.zhou-enlai-waijiao-huodong]], 446 (Apr. 6, 1965; noon, return to Peking; met at the airport by Liu Shaoqi, Deng Xiaoping and envoys of eight countries); [[w.yang-shangkun-riji]], II, 572 (Apr. 6, 1965; Zhou and Chen Yi back in Peking that day; the words: 恩来、陈毅同志等今天已回到北京); [[w.peng-zhen-nianpu-1902]], IV, 413 (Apr. 6, 1965, at noon; Peng Zhen, with Liu Shaoqi and Deng Xiaoping, at the airport meeting Zhou Enlai''s party back from Gheorghiu-Dej''s funeral and visits to Albania, Algeria, the UAR, Pakistan and Burma, and Chen Yi, back on the same plane from Afghanistan, Pakistan and Nepal); [[w.chen-yi-nianpu]], 1095 (Apr. 6, 1965, noon; Chen Yi back in Peking). Names: Zhou Enlai, Chen Yi.'
+    c: Zhou reaches Beijing with Chen Yi by the same plane.{1} Kang Sheng 康生 is among those at the airport.{2}
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 723 (Apr. 6, 1965); [[w.zhou-enlai-waijiao-huodong]], 446 (Apr. 6, 1965; noon, return to Peking; met at the airport by Liu Shaoqi, Deng Xiaoping and envoys of eight countries); [[w.yang-shangkun-riji]], II, 572 (Apr. 6, 1965; Zhou and Chen Yi back in Peking that day; the words: 恩来、陈毅同志等今天已回到北京); [[w.peng-zhen-nianpu-1902]], IV, 413 (Apr. 6, 1965, at noon; Peng Zhen, with Liu Shaoqi and Deng Xiaoping, at the airport meeting Zhou Enlai''s party back from Gheorghiu-Dej''s funeral and visits to Albania, Algeria, the UAR, Pakistan and Burma, and Chen Yi, back on the same plane from Afghanistan, Pakistan and Nepal); [[w.chen-yi-nianpu]], 1095 (Apr. 6, 1965, noon; Chen Yi back in Peking); [[w.kang-sheng-nianpu]], 364 (the welcome). To check: Xinhua report of 1965-04-06 (新华社讯), cited by [[w.kang-sheng-nianpu]], 364 n.1779. Names: Zhou Enlai, Chen Yi, Kang Sheng.'
     src:
-      c: eac779d6
+      c: 8ab3ff5b
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 723: ?'
         - 'w.zhou-enlai-waijiao-huodong 446: 1'
         - 'w.yang-shangkun-riji II, 572: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 413: ?'
         - 'w.chen-yi-nianpu 1095: ?'
-    tags: [name:zhou-enlai, name:chen-yi, polity:prc]
+        - 'w.kang-sheng-nianpu 364: 2'
+        - 'w.kang-sheng-nianpu 364: ?'
+        - 'via w.kang-sheng-nianpu 364 n.1779: 1, 2'
+    tags: [name:zhou-enlai, name:chen-yi, polity:prc, name:kang-sheng]
     time_range:
       - 1965-04-06T04:00Z
       - 1965-04-06T06:00Z
@@ -3012,10 +3018,10 @@ entries:
     thread: china-organization
     follows:
       - cal.1965-04-09.china-leadership-9
-    c: Ke Qingshi, first secretary of the Shanghai Party committee, dies at Chengdu, convalescing after lung cancer surgery.{1}
-    n: '[[w.macfarquhar-maos-last-revolution]], 16; [[w.macfarquhar-origins-of-the-cultural]], III, 440 (Ke Qingshi dies in April 1965 while visiting Sichuan); [[w.yang-shangkun-riji]], II, 577 (Apr. 9, 1965; by the radio: at 6:30 p.m., aged 62; the editors'' note gives his posts; the words: 据广播: 柯庆施同志于今天下午6时30分，在成都逝世，享年62岁); [[w.yang-jisheng-tiandi-fanfu]], I, 109 (Chen Pixian succeeds him as first secretary); [[w.chen-yi-nianpu]], 1096 (Apr. 9, 1965; Ke Qingshi 柯庆施 dies at Chengdu 成都, aged 63; Chen Yi on the funeral committee); [[w.pu-weihua-zalan-jiu-shijie]], 10 (Ke Qingshi, first secretary of the Shanghai committee and mayor, dies of illness at Chengdu); [[w.qian-xiangli-lishi-de-bianju]], 413–14; [[w.zhisui-private-life-of-chairman]], 442 (his sudden death, April 1965); [[w.zhisui-mao-zedong-siren-yisheng]], 426 (柯於一九六五年四月突然去世). The order: after [[cal.1965-04-09.china-leadership-9]], the printed order alone ([[w.chen-yi-nianpu]], 1096, its order on the page). To check: [[w.pixian-chen-pixian-huiyilu]], 28, 187–191 (cited by [[w.macfarquhar-maos-last-revolution]], 16 n.6); [[w.yonglie-zhang-chunqiao-fuchen-shi]], 134–7 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 440 n.66). Names: Ke Qingshi. Check: MacFarquhar''s note (16 n.6) has him die after overindulging at a banquet.'
+    c: Ke Qingshi, first secretary of the Shanghai Party committee, dies at Chengdu, convalescing after lung cancer surgery.{1} Kang Sheng 康生 is named to the funeral committee. Ke was a Politburo member, vice premier, first secretary of the East China Bureau, first political commissar of the Nanjing Military Region and mayor of Shanghai.{2}
+    n: '[[w.macfarquhar-maos-last-revolution]], 16; [[w.macfarquhar-origins-of-the-cultural]], III, 440 (Ke Qingshi dies in April 1965 while visiting Sichuan); [[w.yang-shangkun-riji]], II, 577 (Apr. 9, 1965; by the radio: at 6:30 p.m., aged 62; the editors'' note gives his posts; the words: 据广播: 柯庆施同志于今天下午6时30分，在成都逝世，享年62岁); [[w.yang-jisheng-tiandi-fanfu]], I, 109 (Chen Pixian succeeds him as first secretary); [[w.chen-yi-nianpu]], 1096 (Apr. 9, 1965; Ke Qingshi 柯庆施 dies at Chengdu 成都, aged 63; Chen Yi on the funeral committee); [[w.pu-weihua-zalan-jiu-shijie]], 10 (Ke Qingshi, first secretary of the Shanghai committee and mayor, dies of illness at Chengdu); [[w.qian-xiangli-lishi-de-bianju]], 413–14; [[w.zhisui-private-life-of-chairman]], 442 (his sudden death, April 1965); [[w.zhisui-mao-zedong-siren-yisheng]], 426 (柯於一九六五年四月突然去世); [[w.kang-sheng-nianpu]], 364 (the death and committee). The order: after [[cal.1965-04-09.china-leadership-9]], the printed order alone ([[w.chen-yi-nianpu]], 1096, its order on the page). To check: [[w.pixian-chen-pixian-huiyilu]], 28, 187–191 (cited by [[w.macfarquhar-maos-last-revolution]], 16 n.6); [[w.yonglie-zhang-chunqiao-fuchen-shi]], 134–7 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 440 n.66); Xinhua report of 1965-04-09 (新华社讯), cited by [[w.kang-sheng-nianpu]], 364 n.1783. Names: Ke Qingshi, Kang Sheng. Check: MacFarquhar''s note (16 n.6) has him die after overindulging at a banquet.'
     src:
-      c: 420ea425
+      c: db853339
       rows:
         - 'w.macfarquhar-maos-last-revolution 16: 1'
         - 'w.macfarquhar-origins-of-the-cultural III, 440: 1'
@@ -3027,7 +3033,10 @@ entries:
         - 'w.qian-xiangli-lishi-de-bianju 413–14: 1'
         - 'w.zhisui-private-life-of-chairman 442: 1'
         - 'w.zhisui-mao-zedong-siren-yisheng 426: 1'
-    tags: [polity:prc, name:ke-qingshi, a:place:shanghai, a:place:chengdu]
+        - 'w.kang-sheng-nianpu 364: 2'
+        - 'w.kang-sheng-nianpu 364: ?'
+        - 'via w.kang-sheng-nianpu 364 n.1783: 1, 2'
+    tags: [polity:prc, name:ke-qingshi, a:place:shanghai, a:place:chengdu, name:kang-sheng]
     variants:
       - unit: '1'
         witness: w.zhisui-private-life-of-chairman
@@ -3465,6 +3474,24 @@ entries:
     c: 'Hồ Chí Minh, at the Assembly, restates the Government''s position: defend independence, sovereignty, unity and territorial integrity. "Nước Việt Nam là một, dân tộc Việt Nam là một" (Vietnam is one, the Vietnamese people are one).'
     n: '[[w.lich-su-khang-chien-chong-my]], V, 323 (from Hồ Chí Minh, *Toàn tập*, XIV, 532). See [[cal.1965-04-10.vietnam-hanoi]]. The history sets it after the Government''s four points of Apr. 8 ([[w.lich-su-khang-chien-chong-my]], V, 322–23); see [[cal.1965-04-08.vietnam-hanoi-3]]. Names: Hồ Chí Minh.'
     tags: [polity:drv, name:ho-chi-minh]
+  - id: cal.1965-04-10.china-propaganda
+    when: Apr. 10
+    date: '1965-04-10'
+    thread: china-propaganda
+    c: 'Kang Sheng 康生 writes Gong Weizhen 宫维桢, secretary general of the Jiangsu committee: thanks for rubbings of Eastern Jin epitaphs (Wang Xingzhi 王兴之, Xie Kun 谢鲲); Guo Moruo 郭沫若, much interested, has written on the four epitaphs (Wang, Song, Xie, Yan) and on whether the Lanting preface 兰亭序 is genuine; the article goes to Gong and the Nanjing cultural relics commission for comment before Wenwu prints it with photographs, and Kang and Guo ask the commission to write on the finds; more finds may lie near Nanjing, perhaps one day a true Wang Xizhi.{1} He asks where, when and how the epitaph of Yan Qian''s wife 颜谦妇志 was found, and for rubbings of any epitaph from the tomb of Wang Xingzhi''s father.{2} Asked to write title slips for Tang steles, he sends two with it, finding the left-handed one the better, and asks Gong''s view.{3}'
+    n: '[[w.kang-sheng-nianpu]], 364; [[w.kang-sheng-nianpu]], 365. Kang: 王兴之、谢鲲等墓志出土，这是书法史料的一个重要的发现 (364). Kang also writes that he has lettered two titles for a Tang stele and finds the left-hand one better (365). Printed from the original at China Guardian''s autumn 2015 auction (n.1787). The words: 六五年四月十日夜 (365). Made public: [[w.kang-sheng-nianpu]] (2023; marking not seen). Check: whether the auction catalogue of 2015 printed the text first. To check: Kang Sheng to Gong Weizhen, letter of Apr. 10, 1965, original at China Guardian''s autumn 2015 auction (cited by [[w.kang-sheng-nianpu]], 364 n.1787). Names: Kang Sheng, Gong Weizhen, Guo Moruo.'
+    src:
+      c: '986f4bf2'
+      rows:
+        - 'w.kang-sheng-nianpu 364: 1'
+        - 'via w.kang-sheng-nianpu 364 n.1787: 1'
+        - 'w.kang-sheng-nianpu 365: 2, 3'
+    tags: [polity:prc, name:kang-sheng, name:gong-weizhen, name:guo-moruo, ok:name-untagged, ok:fields-place]
+    time_range:
+      - 1965-04-10T14:00Z
+      - 1965-04-10T16:00Z
+    time_band: night
+    time_zone: Asia/Shanghai
   - id: cal.1965-04-11.school-aid
     when: Apr. 11
     date: '1965-04-11'
@@ -3722,6 +3749,21 @@ entries:
     c: Chengdu 成都. Zhu De 朱德 inspects the Chengdu gear works 成都齿轮制造厂.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1930. Made public: [[w.zhu-de-nianpu-xinbian]], III, 1930 (2016; marking not seen). Names: Zhu De.'
     tags: [polity:prc, name:zhu-de, a:place:chengdu]
+  - id: cal.1965-04-11.china-organization
+    when: Apr. 11
+    date: '1965-04-11'
+    place: peking
+    thread: china-organization
+    follows:
+      - cal.1965-04-09.china-leadership-3
+    c: Ke Qingshi's ashes reach Peking by special plane from Chengdu; Kang Sheng 康生, with Zhou Enlai 周恩来, Deng Xiaoping 邓小平, Peng Zhen 彭真 and others, meets them at the airport and then pays respects at the Working People's Cultural Palace.
+    n: '[[w.kang-sheng-nianpu]], 364. The order: after [[cal.1965-04-09.china-leadership-3]], [[w.kang-sheng-nianpu]], 364. See [[cal.1965-04-09.china-leadership-3]]. To check: Xinhua report of 1965-04-11 (新华社讯), cited by [[w.kang-sheng-nianpu]], 364 n.1783. Names: Kang Sheng, Zhou Enlai, Deng Xiaoping, Peng Zhen, Ke Qingshi.'
+    src:
+      c: ff5aaabd
+      rows:
+        - 'w.kang-sheng-nianpu 364: all'
+        - 'via w.kang-sheng-nianpu 364 n.1783: all'
+    tags: [polity:prc, name:kang-sheng, name:zhou-enlai, name:deng-xiaoping, name:peng-zhen, name:ke-qingshi]
   - id: cal.1965-04-12.vietnam
     when: Apr. 12
     date: '1965-04-12'
@@ -4375,6 +4417,21 @@ entries:
     c: De Gaulle talks at the Élysée with Ali Aref, vice-president in French Somaliland.
     n: '[[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, Apr. 13, 1965. Names: de Gaulle, Ali Aref. Check: the place.'
     tags: [name:de-gaulle-charles, name:aref-ali-bourhan]
+  - id: cal.1965-04-13.china-organization
+    when: Apr. 13
+    date: '1965-04-13'
+    place: peking
+    thread: china-organization
+    follows:
+      - cal.1965-04-11.china-organization
+    c: 'The public memorial meeting for Ke Qingshi: Liu Shaoqi 刘少奇 presides over the rite, Zhou Enlai 周恩来, Deng Xiaoping 邓小平, Peng Zhen 彭真, Kang Sheng 康生 and others attending.'
+    n: '[[w.kang-sheng-nianpu]], 364. The order: after [[cal.1965-04-11.china-organization]], [[w.kang-sheng-nianpu]], 364. See [[cal.1965-04-09.china-leadership-3]]. To check: Xinhua report of 1965-04-13 (新华社讯), cited by [[w.kang-sheng-nianpu]], 364 n.1783. Names: Liu Shaoqi, Zhou Enlai, Deng Xiaoping, Peng Zhen, Kang Sheng, Ke Qingshi.'
+    src:
+      c: 1d15c035
+      rows:
+        - 'w.kang-sheng-nianpu 364: all'
+        - 'via w.kang-sheng-nianpu 364 n.1783: all'
+    tags: [polity:prc, name:liu-shaoqi, name:zhou-enlai, name:deng-xiaoping, name:peng-zhen, name:kang-sheng, name:ke-qingshi]
   - id: cal.1965-04-14.opinion
     when: Apr. 14
     date: '1965-04-14'
@@ -5267,6 +5324,25 @@ entries:
     thread: france
     c: France asks the United States to close its consulate in Tahiti.
     n: '[[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, Apr. 16, 1965.'
+  - id: cal.1965-04-16.china-foreign
+    when: Apr. 16
+    date: '1965-04-16'
+    place: peking
+    thread: china-foreign
+    also: [africa]
+    c: Kang Sheng 康生, with Lu Dingyi 陆定一 and others, meets at the airport the National People's Congress delegation back in Peking from friendly visits to five African countries.
+    n: '[[w.kang-sheng-nianpu]], 365. The words: 下午 (365). To check: Xinhua report of 1965-04-16 (新华社讯), cited by [[w.kang-sheng-nianpu]], 365 n.1788. Names: Kang Sheng, Lu Dingyi.'
+    src:
+      c: f6a7a869
+      rows:
+        - 'w.kang-sheng-nianpu 365: all'
+        - 'via w.kang-sheng-nianpu 365 n.1788: all'
+    tags: [polity:prc, name:kang-sheng, name:lu-dingyi]
+    time_range:
+      - 1965-04-16T04:00Z
+      - 1965-04-16T10:00Z
+    time_band: afternoon
+    time_zone: Asia/Shanghai
   - id: cal.1965-04-17.students
     when: Apr. 17
     date: '1965-04-17'
@@ -5521,11 +5597,12 @@ entries:
     follows:
       - cal.1965-04-17.china-leadership-6
     c: 'Deng Xiaoping 邓小平 reads the draft toast he is to give on Apr. 18 as acting premier at the Foreign Ministry''s reception for the tenth anniversary of the Bandung Conference 万隆会议. Comment: sent to Old Kang 康老 for revision, since the weight is not enough.'
-    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1857 (Apr. 17, 1965). The words: 审阅 (III, 1857). Made public: 2009 (the nianpu). The order: after [[cal.1965-04-17.china-leadership-6]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1857, its order on the page). Names: Deng Xiaoping.'
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1857 (Apr. 17, 1965); [[w.kang-sheng-nianpu]], 365 (the comment on the draft). The words: 审阅 (III, 1857). Made public: 2009 (the nianpu). The order: after [[cal.1965-04-17.china-leadership-6]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1857, its order on the page). Names: Deng Xiaoping.'
     src:
       c: 9d669eda
       rows:
         - 'w.deng-xiaoping-nianpu-1904 III, 1857: all'
+        - 'w.kang-sheng-nianpu 365: ?'
     tags: [polity:prc, name:deng-xiaoping, vis:only:prc, a:place:bandung]
   - id: cal.1965-04-17.vietnam-hanoi-2
     when: Apr. 17
@@ -5809,13 +5886,16 @@ entries:
     also: [vietnam-hanoi]
     follows:
       - cal.1965-04-18.china-leadership-5
-    c: Peking 北京. Peng Zhen 彭真, with Deng Xiaoping 邓小平, at the airport meets the Vietnamese Party and government delegation under Lê Duẩn, on its way home from the Soviet Union.
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 414. The order: after [[cal.1965-04-18.china-leadership-5]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 413–414, 414). Made public: [[w.peng-zhen-nianpu-1902]], IV, 414 (2012; marking not seen). Names: Peng Zhen, Deng Xiaoping, Lê Duẩn.'
+    c: Peking 北京. Peng Zhen 彭真, with Deng Xiaoping 邓小平, at the airport meets the Vietnamese Party and government delegation under Lê Duẩn, on its way home from the Soviet Union.{1} Kang Sheng 康生 is with them.{2}
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 414; [[w.kang-sheng-nianpu]], 365 (the welcome). The order: after [[cal.1965-04-18.china-leadership-5]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 413–414, 414). Made public: [[w.peng-zhen-nianpu-1902]], IV, 414 (2012; marking not seen). To check: Xinhua report of 1965-04-18 (新华社讯), cited by [[w.kang-sheng-nianpu]], 365 n.1790. Names: Peng Zhen, Deng Xiaoping, Lê Duẩn, Kang Sheng.'
     src:
-      c: 52fd8406
+      c: 057bb962
       rows:
-        - 'w.peng-zhen-nianpu-1902 IV, 414: all'
-    tags: [polity:prc, name:peng-zhen, name:deng-xiaoping, name:le-duan, a:place:peking, a:polity:ussr]
+        - 'w.peng-zhen-nianpu-1902 IV, 414: 1'
+        - 'w.kang-sheng-nianpu 365: 2'
+        - 'w.kang-sheng-nianpu 365: ?'
+        - 'via w.kang-sheng-nianpu 365 n.1790: 1, 2'
+    tags: [polity:prc, name:peng-zhen, name:deng-xiaoping, name:le-duan, a:place:peking, a:polity:ussr, name:kang-sheng]
   - id: cal.1965-04-18.china-leadership-15
     when: Apr. 18
     date: '1965-04-18'
@@ -6005,15 +6085,18 @@ entries:
     date: '1965-04-19'
     thread: china-liu
     also: [vietnam-hanoi, china-foreign]
-    c: Liu Shaoqi, with Deng Xiaoping, receives Lê Duẩn, First Secretary of the Vietnam Workers' Party Central Committee, and the Vietnamese party delegation he heads.{1}
-    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 618 (Apr. 19, 1965); [[w.deng-xiaoping-nianpu-1904]], III, 1857 (Apr. 19 and 22, 1965; Deng with Liu Shaoqi meets the Party and government delegation of Vietnam under Lê Duẩn 黎笋); [[w.peng-zhen-nianpu-1902]], IV, 414 (Apr. 19, 1965; Peng Zhen accompanies Liu Shaoqi and Deng Xiaoping in meeting and giving a dinner for Lê Duẩn''s delegation). Made public: 1996. Names: Liu Shaoqi, Deng Xiaoping, Lê Duẩn.'
+    c: Liu Shaoqi, with Deng Xiaoping, receives Lê Duẩn, First Secretary of the Vietnam Workers' Party Central Committee, and the Vietnamese party delegation he heads.{1} Peng Zhen 彭真, Lu Dingyi 陆定一 and Kang Sheng 康生 join in the meeting and the dinner.{2}
+    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 618 (Apr. 19, 1965); [[w.deng-xiaoping-nianpu-1904]], III, 1857 (Apr. 19 and 22, 1965; Deng with Liu Shaoqi meets the Party and government delegation of Vietnam under Lê Duẩn 黎笋); [[w.peng-zhen-nianpu-1902]], IV, 414 (Apr. 19, 1965; Peng Zhen accompanies Liu Shaoqi and Deng Xiaoping in meeting and giving a dinner for Lê Duẩn''s delegation); [[w.kang-sheng-nianpu]], 365 (the reception and dinner). Made public: 1996. To check: Xinhua report of 1965-04-19 (新华社讯), cited by [[w.kang-sheng-nianpu]], 365 n.1791. Names: Liu Shaoqi, Deng Xiaoping, Lê Duẩn, Peng Zhen, Lu Dingyi, Kang Sheng.'
     src:
-      c: bf712c56
+      c: 503d0590
       rows:
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 618: ?'
         - 'w.deng-xiaoping-nianpu-1904 III, 1857: 1'
         - 'w.peng-zhen-nianpu-1902 IV, 414: ?'
-    tags: [polity:prc, polity:drv, name:liu-shaoqi, name:deng-xiaoping, name:le-duan, vis:only:prc+drv]
+        - 'w.kang-sheng-nianpu 365: 2'
+        - 'w.kang-sheng-nianpu 365: ?'
+        - 'via w.kang-sheng-nianpu 365 n.1791: 1, 2'
+    tags: [polity:prc, polity:drv, name:liu-shaoqi, name:deng-xiaoping, name:le-duan, vis:only:prc+drv, name:peng-zhen, name:lu-dingyi, name:kang-sheng]
   - id: cal.1965-04-19.china-leadership-5
     when: Apr. 19
     date: '1965-04-19'
@@ -6403,6 +6486,25 @@ entries:
     c: De Gaulle admires Henri Troyat's "Les Eygletière", which makes today's people, as strange as our time, live in their setting.
     n: '[[w.gaulle-lettres-notes-et-carnets-2]], Apr. 20, 1965, to Henri Troyat. Names: de Gaulle, Troyat.'
     tags: [name:de-gaulle-charles, name:henri-troyat, ok:fields-place]
+  - id: cal.1965-04-20.china-foreign
+    when: Apr. 20
+    date: '1965-04-20'
+    place: peking
+    thread: china-foreign
+    also: [vietnam-hanoi, china-propaganda]
+    c: Kang Sheng 康生 accompanies Lê Duẩn 黎笋, Võ Nguyên Giáp 武元甲 and others to an evening the Ministry of Culture and the PLA General Political Department hold for the Vietnamese delegation, and sees the General Political troupe's play "Letters from the South" 《南方来信》.
+    n: '[[w.kang-sheng-nianpu]], 365. The words: 晚 (365). See [[cal.1965-04-19.china-leadership-4]]. To check: Xinhua report of 1965-04-20 (新华社讯), cited by [[w.kang-sheng-nianpu]], 365 n.1791. Names: Kang Sheng, Lê Duẩn, Võ Nguyên Giáp.'
+    src:
+      c: 4db4f24d
+      rows:
+        - 'w.kang-sheng-nianpu 365: all'
+        - 'via w.kang-sheng-nianpu 365 n.1791: all'
+    tags: [polity:prc, name:kang-sheng, name:le-duan, name:vo-nguyen-giap]
+    time_range:
+      - 1965-04-20T10:00Z
+      - 1965-04-20T14:00Z
+    time_band: evening
+    time_zone: Asia/Shanghai
   - id: cal.1965-04-21.vietnam
     when: Apr. 21
     date: '1965-04-21'
@@ -6688,13 +6790,16 @@ entries:
     date: '1965-04-21'
     thread: china-liu
     also: [soviet-union, china-foreign]
-    c: Deng Xiaoping 邓小平, with Liu Shaoqi 刘少奇 and others, meets the departing Soviet ambassador, Chervonenko 契尔沃年科.
-    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1858 (Apr. 21, 1965). Made public: 2009 (the nianpu). Names: Deng Xiaoping, Liu Shaoqi, Chervonenko.'
+    c: Deng Xiaoping 邓小平, with Liu Shaoqi 刘少奇 and others, meets the departing Soviet ambassador, Chervonenko 契尔沃年科.{1} Liu Xiao 刘晓 and Kang Sheng 康生 attend, in the Great Hall of the People.{2}
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1858 (Apr. 21, 1965); [[w.kang-sheng-nianpu]], 365 (the meeting). Made public: 2009 (the nianpu). To check: Chervonenko''s record of the talk of Apr. 21, 1965 with Liu Shaoqi and Deng Xiaoping, reported to Moscow Apr. 26, in Russian Declassified Archives: Sino-Soviet Relations, XI (《俄罗斯解密档案选编：中苏关系》第11卷) (cited by [[w.kang-sheng-nianpu]], 365 n.1792). Names: Deng Xiaoping, Liu Shaoqi, Chervonenko, Liu Xiao, Kang Sheng.'
     src:
-      c: 576f133a
+      c: cc1db417
       rows:
-        - 'w.deng-xiaoping-nianpu-1904 III, 1858: all'
-    tags: [polity:prc, name:deng-xiaoping, name:liu-shaoqi, name:chervonenko-stepan-v, vis:only:prc+ussr]
+        - 'w.deng-xiaoping-nianpu-1904 III, 1858: 1'
+        - 'w.kang-sheng-nianpu 365: 2'
+        - 'w.kang-sheng-nianpu 365: ?'
+        - 'via w.kang-sheng-nianpu 365 n.1792: 1, 2'
+    tags: [polity:prc, name:deng-xiaoping, name:liu-shaoqi, name:chervonenko-stepan-v, vis:only:prc+ussr, name:liu-xiao, name:kang-sheng]
   - id: cal.1965-04-21.vietnam-hanoi
     when: Apr. 21
     date: '1965-04-21'
@@ -6738,6 +6843,14 @@ entries:
     c: De Gaulle sends Ambassador d'Ormesson condolences on the death of the comtesse d'Ormesson, who shared so many services and trials with him to France's honor.
     n: '[[w.gaulle-lettres-notes-et-carnets-2]], Apr. 21, 1965, to Wladimir d''Ormesson. Names: de Gaulle, d''Ormesson.'
     tags: [name:de-gaulle-charles, name:wladimir-dormesson, ok:fields-place]
+  - id: cal.1965-04-21.china-polemic
+    when: Apr. 21
+    date: '1965-04-21'
+    thread: china-polemic
+    also: [china-moscow]
+    c: 'Kang Sheng 康生 sends Liu Shaoqi 刘少奇 the draft publisher''s note to the fifth volume of "Khrushchev''s Speeches" 《赫鲁晓夫言论》, writing on it that Deng Xiaoping 邓小平 has seen and agreed it and asks Liu''s review, to be published about the 25th; Liu: seen; very good.'
+    n: '[[w.kang-sheng-nianpu]], 366. Made public: [[w.shaoqi-jianguo-yilai-liu-shaoqi]], XII, 453 (2005–18; marking not seen). Check: that the volume prints it. To check: [[w.shaoqi-jianguo-yilai-liu-shaoqi]], XII, 453 (cited by [[w.kang-sheng-nianpu]], 366 n.1793). Names: Kang Sheng, Liu Shaoqi, Deng Xiaoping.'
+    tags: [polity:prc, name:kang-sheng, name:liu-shaoqi, name:deng-xiaoping, ok:name-untagged]
   - id: cal.1965-04-22.south-carolina-sc
     when: Apr. 22
     date: '1965-04-22'
@@ -7031,6 +7144,22 @@ entries:
     c: De Gaulle tells Pompidou the mission of five officers to SEATO at Bangkok is "absolutely useless" and should be abolished; the money should go to military, naval or air attachés in Latin America.
     n: '[[w.gaulle-lettres-notes-et-carnets-2]], Apr. 22, 1965, note for Georges Pompidou. Names: de Gaulle, Pompidou. Check: the place.'
     tags: [name:de-gaulle-charles, name:pompidou-georges-j-r]
+  - id: cal.1965-04-22.china-foreign
+    when: Apr. 22
+    date: '1965-04-22'
+    place: peking
+    thread: china-foreign
+    also: [vietnam-hanoi]
+    follows:
+      - cal.1965-04-19.china-leadership-4
+    c: Lê Duẩn 黎笋 and others call on Liu Shaoqi 刘少奇 and Deng Xiaoping 邓小平, Kang Sheng 康生 and Peng Zhen 彭真 present; the same day Kang, Deng and others see off the Vietnamese Party and government delegation at the airport, going home.
+    n: '[[w.kang-sheng-nianpu]], 365. The order: after [[cal.1965-04-19.china-leadership-4]], [[w.kang-sheng-nianpu]], 365. See [[cal.1965-04-19.china-leadership-4]]. To check: Xinhua report of 1965-04-22 (新华社讯), cited by [[w.kang-sheng-nianpu]], 365 n.1791. Names: Lê Duẩn, Liu Shaoqi, Deng Xiaoping, Kang Sheng, Peng Zhen.'
+    src:
+      c: 23db3faa
+      rows:
+        - 'w.kang-sheng-nianpu 365: all'
+        - 'via w.kang-sheng-nianpu 365 n.1791: all'
+    tags: [polity:prc, name:le-duan, name:liu-shaoqi, name:deng-xiaoping, name:kang-sheng, name:peng-zhen]
   - id: cal.1965-04-23.opinion
     when: Apr. 23
     date: '1965-04-23'
@@ -8055,6 +8184,21 @@ entries:
     c: Santo Domingo, the civil war full-scale. For the evacuation the Constitutionalists agree that American helicopters may land at the Embajador Hotel and American ships dock at Haina.
     n: '[[w.poole-joint-chiefs-of-staff-2012]], 138. See [[cal.1965-04-25.latin-america-dominican-republic]].'
     tags: [a:place:santo-domingo]
+  - id: cal.1965-04-26.china-moscow
+    when: Apr. 26
+    date: '1965-04-26'
+    thread: china-moscow
+    also: [soviet-union]
+    follows:
+      - cal.1965-04-21.china-leadership-7
+    c: 'Chervonenko 契尔沃年科, the departing Soviet ambassador, reports to Moscow on his meeting of Apr. 21 with Liu Shaoqi 刘少奇 and Deng Xiaoping 邓小平: Kang Sheng 康生 was silent through the whole talk, absorbed and seemingly in thought.'
+    n: '[[w.kang-sheng-nianpu]], 365. The chronology gives the report''s words in Chinese: "康生在整个会谈过程中一直沉默，全神贯注并若有所思" (365). Made public: [[w.kang-sheng-nianpu]] (2023; marking not seen). The order: after [[cal.1965-04-21.china-leadership-7]], [[w.kang-sheng-nianpu]], 365. See [[cal.1965-04-21.china-leadership-7]]. To check: Chervonenko''s record of the talk of Apr. 21, 1965 with Liu Shaoqi and Deng Xiaoping, reported to Moscow Apr. 26, in Russian Declassified Archives: Sino-Soviet Relations, XI (《俄罗斯解密档案选编：中苏关系》第11卷) (cited by [[w.kang-sheng-nianpu]], 365 n.1792). Names: Chervonenko, Liu Shaoqi, Deng Xiaoping, Kang Sheng.'
+    src:
+      c: 5d369202
+      rows:
+        - 'w.kang-sheng-nianpu 365: all'
+        - 'via w.kang-sheng-nianpu 365 n.1792: all'
+    tags: [polity:prc, polity:ussr, name:chervonenko-stepan-v, name:liu-shaoqi, name:deng-xiaoping, name:kang-sheng, ok:fields-place]
   - id: cal.1965-04-27.voting-rights
     when: Apr. 27
     date: '1965-04-27'
@@ -8269,11 +8413,12 @@ entries:
     thread: china-foreign
     also: [soviet-union]
     c: 'Deng Xiaoping 邓小平 reads Kang Sheng''s 康生 and Wu Lengxi''s 吴冷西 proposal that the *Renmin ribao* 人民日报 print two pages exposing the new CPSU leaders, and the Chinese government''s note to the Soviet Union on the expulsion of four Chinese students such as Huang Zhaogeng (黄照庚) from their schools. Comment: print the government''s note a day before, and the next day the two pages. The *Renmin ribao* prints the note May 6.'
-    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1858–1859 (Apr. 27, 1965). The words: 阅 (III, 1858–1859). Deng: 先一天发表我政府照会 (III, 1859). Made public: 2009 (the nianpu). Names: Deng Xiaoping, Kang Sheng, Wu Lengxi.'
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1858–1859 (Apr. 27, 1965); [[w.kang-sheng-nianpu]], 366 (Deng''s comment). The words: 阅 (III, 1858–1859). Deng: 先一天发表我政府照会 (III, 1859). Made public: 2009 (the nianpu). Names: Deng Xiaoping, Kang Sheng, Wu Lengxi.'
     src:
       c: 05174f0f
       rows:
         - 'w.deng-xiaoping-nianpu-1904 III, 1858–1859: all'
+        - 'w.kang-sheng-nianpu 366: ?'
     tags: [polity:prc, name:deng-xiaoping, name:kang-sheng, vis:only:prc, name:wu-lengxi, a:polity:ussr]
   - id: cal.1965-04-27.china-leadership-7
     when: Apr. 27
@@ -8348,6 +8493,24 @@ entries:
     c: Soviet Foreign Minister Gromyko's official visit to France.
     n: '[[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, Apr. 27–30, 1965. Names: Gromyko.'
     tags: [name:gromyko-andrei]
+  - id: cal.1965-04-27.china-foreign
+    when: Apr. 27
+    date: '1965-04-27'
+    thread: china-foreign
+    also: [australia-new-zealand, communist-parties-abroad]
+    c: Kang Sheng 康生 receives "Leikesi Huolisi" 雷克斯·霍利斯, deputy editor of the New Zealand Communist Party's paper People's Voice.
+    n: '[[w.kang-sheng-nianpu]], 366. The words: 下午 (366). Check: the name in Latin letters. To check: Xinhua report of 1965-04-27 (新华社讯), cited by [[w.kang-sheng-nianpu]], 366 n.1794. Names: Kang Sheng, Leikesi Huolisi.'
+    src:
+      c: f0f1fdef
+      rows:
+        - 'w.kang-sheng-nianpu 366: all'
+        - 'via w.kang-sheng-nianpu 366 n.1794: all'
+    tags: [polity:prc, name:kang-sheng, name:leikesi-huolisi]
+    time_range:
+      - 1965-04-27T04:00Z
+      - 1965-04-27T10:00Z
+    time_band: afternoon
+    time_zone: Asia/Shanghai
   - id: cal.1965-04-28.latin-america
     when: Apr. 28
     date: '1965-04-28'
@@ -8701,6 +8864,30 @@ entries:
     c: 'De Gaulle instructs Defense Minister Messmer for NATO''s coming meeting: if the NATO defense plan is questioned, note that the allies too judge NATO no longer serves Europe''s defense, and that France will draw the consequences in due time; if a new alliance organization is studied, France reserves joining the study but will not join any organization with integration.'
     n: '[[w.gaulle-lettres-notes-et-carnets-2]], Apr. 28, 1965, note for Pierre Messmer. With the editor''s note of copies to Couve de Murville, Burin des Roziers and General Fourquet. Names: de Gaulle, Messmer. Check: the place.'
     tags: [name:de-gaulle-charles, name:messmer-pierre-a]
+  - id: cal.1965-04-28.china-polemic
+    when: Apr. 28
+    date: '1965-04-28'
+    thread: china-polemic
+    also: [china-moscow]
+    follows:
+      - cal.1965-04-21.china-polemic
+    c: The Renmin ribao prints the publisher's note to the fifth volume of "Khrushchev's Speeches".
+    n: '[[w.kang-sheng-nianpu]], 366. The order: after [[cal.1965-04-21.china-polemic]], [[w.kang-sheng-nianpu]], 366. See [[cal.1965-04-21.china-polemic]]. To check: [[w.shaoqi-jianguo-yilai-liu-shaoqi]], XII, 453 (cited by [[w.kang-sheng-nianpu]], 366 n.1793).'
+    tags: [polity:prc, ok:name-untagged]
+  - id: cal.1965-04-28.china-foreign
+    when: Apr. 28
+    date: '1965-04-28'
+    place: peking
+    thread: china-foreign
+    also: [italy, communist-parties-abroad]
+    c: Kang Sheng 康生 and Zhao Yimin 赵毅敏 and others meet at the airport the Italian Communist Party delegation, passing through Peking on its way to Vietnam.
+    n: '[[w.kang-sheng-nianpu]], 366. Check: the day of arrival; the Deng Xiaoping chronology has Deng meet an Italian delegation on Apr. 25 ([[cal.1965-04-25.china-leadership-13]]). See [[cal.1965-04-29.china-leadership-14]]. To check: Xinhua report of 1965-04-28 (新华社讯), cited by [[w.kang-sheng-nianpu]], 366 n.1796. Names: Kang Sheng, Zhao Yimin.'
+    src:
+      c: 42229b5d
+      rows:
+        - 'w.kang-sheng-nianpu 366: all'
+        - 'via w.kang-sheng-nianpu 366 n.1796: all'
+    tags: [polity:prc, name:kang-sheng, name:zhao-yimin]
   - id: cal.1965-04-29.africa
     when: Apr. 29
     date: '1965-04-29'
@@ -9117,13 +9304,16 @@ entries:
     date: '1965-04-29'
     thread: china-foreign
     also: [italy, communist-parties-abroad]
-    c: Deng Xiaoping 邓小平 meets again the delegation of the Italian Communist Party, passing through Peking 北京 on its visit to Vietnam.
-    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1858 (Apr. 29, 1965). The words: 4月25日、29日 (III, 1858). Made public: 2009 (the nianpu). See [[cal.1965-04-25.china-leadership-13]]. Names: Deng Xiaoping.'
+    c: Deng Xiaoping 邓小平 meets again the delegation of the Italian Communist Party, passing through Peking 北京 on its visit to Vietnam.{1} Kang Sheng 康生 takes part, and they give the delegation a dinner.{2}
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1858 (Apr. 29, 1965); [[w.kang-sheng-nianpu]], 366 (the meeting and dinner). The words: 4月25日、29日 (III, 1858). Made public: 2009 (the nianpu). To check: Xinhua report of 1965-04-29 (新华社讯), cited by [[w.kang-sheng-nianpu]], 366 n.1796. See [[cal.1965-04-25.china-leadership-13]]. Names: Deng Xiaoping, Kang Sheng.'
     src:
-      c: '61181993'
+      c: 950203f0
       rows:
-        - 'w.deng-xiaoping-nianpu-1904 III, 1858: all'
-    tags: [polity:prc, name:deng-xiaoping, vis:only:prc, a:place:peking]
+        - 'w.deng-xiaoping-nianpu-1904 III, 1858: 1'
+        - 'w.kang-sheng-nianpu 366: 2'
+        - 'w.kang-sheng-nianpu 366: ?'
+        - 'via w.kang-sheng-nianpu 366 n.1796: 1, 2'
+    tags: [polity:prc, name:deng-xiaoping, vis:only:prc, a:place:peking, name:kang-sheng]
   - id: cal.1965-04-29.china-leadership-15
     when: Apr. 29
     date: '1965-04-29'
@@ -9728,14 +9918,17 @@ entries:
     thread: china-zhou
     follows:
       - cal.1965-04-30.china-leadership-11
-    c: Zhou attends the May Day reception given by the All-China Federation of Trade Unions and twelve other bodies.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 453 (Apr. 30, 1965; evening; Beijing); [[w.deng-xiaoping-nianpu-1904]], III, 1859 (Apr. 30, 1965; 晚; Deng attends the reception the All-China Federation of Trade Unions and twelve other bodies give for May Day). The order: after [[cal.1965-04-30.china-leadership-11]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1859, its order on the page). Made public: [[w.zhou-enlai-waijiao-huodong]], 453 (1993; marking not seen). Names: Zhou Enlai.'
+    c: Zhou attends the May Day reception given by the All-China Federation of Trade Unions and twelve other bodies.{1} Liu Shaoqi 刘少奇, Zhu De 朱德, Deng Xiaoping 邓小平 and Kang Sheng 康生 attend too, in the Great Hall of the People.{2}
+    n: '[[w.zhou-enlai-waijiao-huodong]], 453 (Apr. 30, 1965; evening; Beijing); [[w.deng-xiaoping-nianpu-1904]], III, 1859 (Apr. 30, 1965; 晚; Deng attends the reception the All-China Federation of Trade Unions and twelve other bodies give for May Day); [[w.kang-sheng-nianpu]], 366 (the reception). The order: after [[cal.1965-04-30.china-leadership-11]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1859, its order on the page). Made public: [[w.zhou-enlai-waijiao-huodong]], 453 (1993; marking not seen). To check: Xinhua report of 1965-04-30 (新华社讯), cited by [[w.kang-sheng-nianpu]], 366 n.1797. Names: Zhou Enlai, Liu Shaoqi, Zhu De, Deng Xiaoping, Kang Sheng.'
     src:
-      c: e7f4d724
+      c: 2c7d9430
       rows:
-        - 'w.zhou-enlai-waijiao-huodong 453: all'
+        - 'w.zhou-enlai-waijiao-huodong 453: 1'
         - 'w.deng-xiaoping-nianpu-1904 III, 1859: ?'
-    tags: [polity:prc, name:zhou-enlai]
+        - 'w.kang-sheng-nianpu 366: 2'
+        - 'w.kang-sheng-nianpu 366: ?'
+        - 'via w.kang-sheng-nianpu 366 n.1797: 1, 2'
+    tags: [polity:prc, name:zhou-enlai, name:liu-shaoqi, name:zhu-de, name:deng-xiaoping, name:kang-sheng]
     time_range:
       - 1965-04-30T11:00Z
       - 1965-04-30T14:00Z
@@ -10080,3 +10273,38 @@ entries:
     c: De Gaulle talks at the Élysée with Borg Olivier, Prime Minister of Malta.
     n: '[[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, Apr. 30, 1965. Names: de Gaulle, Borg Olivier. Check: the place.'
     tags: [name:de-gaulle-charles, name:borg-olivier-giorgio]
+  - id: cal.1965-04-30.china-foreign
+    when: Apr. 30
+    date: '1965-04-30'
+    place: peking
+    thread: china-foreign
+    also: [italy, communist-parties-abroad]
+    follows:
+      - cal.1965-04-28.china-foreign
+    c: Kang Sheng 康生 and Zhao Yimin 赵毅敏 and others see off the Italian Communist Party delegation at the airport for Hanoi.
+    n: '[[w.kang-sheng-nianpu]], 366. The order: after [[cal.1965-04-28.china-foreign]], [[w.kang-sheng-nianpu]], 366. See [[cal.1965-04-29.china-leadership-14]]. To check: Xinhua report of 1965-04-30 (新华社讯), cited by [[w.kang-sheng-nianpu]], 366 n.1796. Names: Kang Sheng, Zhao Yimin.'
+    src:
+      c: 75319ea4
+      rows:
+        - 'w.kang-sheng-nianpu 366: all'
+        - 'via w.kang-sheng-nianpu 366 n.1796: all'
+    tags: [polity:prc, name:kang-sheng, name:zhao-yimin]
+  - id: cal.1965-04-30.china-foreign-2
+    when: Apr. 30
+    date: '1965-04-30'
+    place: peking
+    thread: china-foreign
+    also: [vietnam-hanoi]
+    c: Kang Sheng 康生, with Lu Dingyi 陆定一 and others, meets at the airport the Vietnamese Party and government delegation stopping at Peking on its way to Germany.
+    n: '[[w.kang-sheng-nianpu]], 366. The words: 下午 (366). See [[cal.1965-05-03.china-leadership]]. To check: Xinhua report of 1965-04-30 (新华社讯), cited by [[w.kang-sheng-nianpu]], 366 n.1797. Names: Kang Sheng, Lu Dingyi.'
+    src:
+      c: 4d2ee2d4
+      rows:
+        - 'w.kang-sheng-nianpu 366: all'
+        - 'via w.kang-sheng-nianpu 366 n.1797: all'
+    tags: [polity:prc, name:kang-sheng, name:lu-dingyi]
+    time_range:
+      - 1965-04-30T04:00Z
+      - 1965-04-30T10:00Z
+    time_band: afternoon
+    time_zone: Asia/Shanghai

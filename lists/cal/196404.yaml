@@ -1242,14 +1242,15 @@ entries:
     place: peking
     thread: japan
     also: [china-foreign, communist-parties-abroad]
-    c: Peking 北京, the Eastern Suburb airport 东郊机场, 9 a.m. Yang Shangkun 杨尚昆 meets the Japanese Communist Party's delegation, back from the Northeast.
-    n: '[[w.yang-shangkun-riji]], II, 366 (Apr. 5, 1964); [[w.peng-zhen-nianpu-1902]], IV, 326 (Apr. 5, 1964, morning; Peng Zhen at the airport meets the Japanese Communist Party''s delegation back from Shenyang). The words: 上午9时去东郊机场接日共代表团由东北归来 (II, 366). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). See [[cal.1964-03-13.china-leadership-2]]. Names: Yang Shangkun.'
+    c: Peking 北京, the Eastern Suburb airport 东郊机场, 9 a.m. Yang Shangkun 杨尚昆 meets the Japanese Communist Party's delegation, back from the Northeast.{1} Peng Zhen and Kang Sheng meet them too.{2}
+    n: '[[w.yang-shangkun-riji]], II, 366 (Apr. 5, 1964); [[w.peng-zhen-nianpu-1902]], IV, 326 (Apr. 5, 1964, morning; Peng Zhen at the airport meets the Japanese Communist Party''s delegation back from Shenyang); [[w.kang-sheng-nianpu]], 340. The words: 上午9时去东郊机场接日共代表团由东北归来 (II, 366). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). To check: Xinhua report (新华社讯) on the Japanese delegation''s departure and return, 1964-03-27 (cited by [[w.kang-sheng-nianpu]], 340 n.1614). See [[cal.1964-03-13.china-leadership-2]]. Names: Yang Shangkun, Peng Zhen, Kang Sheng.'
     src:
-      c: 6e209b94
+      c: e4adab89
       rows:
-        - 'w.yang-shangkun-riji II, 366: all'
+        - 'w.yang-shangkun-riji II, 366: 1'
         - 'w.peng-zhen-nianpu-1902 IV, 326: ?'
-    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:peking]
+        - 'w.kang-sheng-nianpu 340: 2'
+    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:peking, name:peng-zhen, name:kang-sheng]
     time_zone: Asia/Shanghai
   - id: cal.1964-04-05.china-leadership-6
     when: Apr. 5
@@ -1366,6 +1367,15 @@ entries:
     c: Zhu De 朱德 reaches Handan 邯郸, Hebei 河北省.{1} He hears the heads of the Handan prefectural committee 中共邯郸地委.{2}
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1905. Made public: 2016. The order: after [[cal.1964-04-05.china-leadership-12]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1905, its order on the page). Names: Zhu De.'
     tags: [polity:prc, name:zhu-de, vis:only:prc@2, a:place:handan, a:place:hebei]
+  - id: cal.1964-04-05.china-leadership-14
+    when: Apr. 5
+    date: '1964-04-05'
+    time: 1964-04-05T15:00Z
+    thread: china-leadership
+    c: Kang Sheng, Deng Xiaoping and Peng Zhen leave by special train at 11 p.m. with the members of the Central Committee's anti-revisionist drafting group, to inspect the northwest and elsewhere.
+    n: '[[w.kang-sheng-nianpu]], 340. Made public: [[w.kang-sheng-nianpu]], 340 (2023; marking not seen). To check: [[w.peng-zhen-nianpu-1902]], IV, 326 (cited by [[w.kang-sheng-nianpu]], 340 n.1616). Names: Kang Sheng 康生, Deng Xiaoping 邓小平, Peng Zhen 彭真.'
+    tags: [name:kang-sheng, name:deng-xiaoping, name:peng-zhen, polity:prc]
+    time_zone: Asia/Shanghai
   - id: cal.1964-04-06.mississippi
     when: Apr. 6
     date: '1964-04-06'
@@ -2008,13 +2018,14 @@ entries:
     date: '1964-04-07'
     thread: china-models
     also: [china-four-cleanups, china-industry]
-    c: Inner Mongolia 内蒙古. Peng Zhen 彭真 looks into industry's learning from Daqing and the "five antis."
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 326. Made public: 2012. See [[cal.1964-04-07.china-leadership-2]]. Names: Peng Zhen.'
+    c: Inner Mongolia 内蒙古. Peng Zhen 彭真 looks into industry's learning from Daqing and the "five antis."{1} Kang Sheng and Deng Xiaoping look into it too, to Apr. 11, when the party leaves at noon by special train for Gansu.{2}
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 326; [[w.kang-sheng-nianpu]], 340. Made public: 2012. See [[cal.1964-04-07.china-leadership-2]]. Names: Peng Zhen, Kang Sheng, Deng Xiaoping.'
     src:
-      c: 0103d30e
+      c: 4b31b234
       rows:
-        - 'w.peng-zhen-nianpu-1902 IV, 326: all'
-    tags: [polity:prc, name:peng-zhen, vis:only:prc, ok:fields-place, a:place:inner-mongolia, a:place:daqing]
+        - 'w.peng-zhen-nianpu-1902 IV, 326: 1'
+        - 'w.kang-sheng-nianpu 340: 2'
+    tags: [polity:prc, name:peng-zhen, vis:only:prc, ok:fields-place, a:place:inner-mongolia, a:place:daqing, name:kang-sheng, name:deng-xiaoping]
   - id: cal.1964-04-08.farm
     when: Apr. 8
     date: '1964-04-08'
@@ -3270,11 +3281,12 @@ entries:
     place: lanzhou
     thread: china-industry-chemicals
     c: Lanzhou 兰州. Peng Zhen 彭真, with Deng Xiaoping 邓小平, Kang Sheng 康生 and others, inspects the Lanzhou chemical works 兰州化工厂.
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 326. Made public: 2012. See [[cal.1964-04-07.china-leadership-2]]. Names: Peng Zhen, Deng Xiaoping, Kang Sheng.'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 326; [[w.kang-sheng-nianpu]], 340 (the arrival at Lanzhou at 9 a.m. and the works). Made public: 2012. See [[cal.1964-04-07.china-leadership-2]]. Names: Peng Zhen, Deng Xiaoping, Kang Sheng.'
     src:
       c: bee36480
       rows:
         - 'w.peng-zhen-nianpu-1902 IV, 326: all'
+        - 'w.kang-sheng-nianpu 340: ?'
     tags: [polity:prc, name:peng-zhen, name:deng-xiaoping, name:kang-sheng, vis:only:prc, a:place:lanzhou]
   - id: cal.1964-04-12.china-leadership-10
     when: Apr. 12
@@ -3442,16 +3454,20 @@ entries:
     place: changsha
     thread: china-polemic
     also: [soviet-union, china-mao-foreign]
-    c: 'Mao, Changsha, Rong Yuan: calls Deng Xiaoping, Kang Sheng, Wang Renzhong, Zhang Pinghua and Wu Lengxi on the telegram for Khrushchev''s 70th birthday;{1} it is to be printable in the Soviet Union, a united-and-struggling move, saying that in any emergency the two parties will unite. The CPSU''s publication of the February plenum documents looks strong and is empty;{2} the Beijing reply is to be rewritten before sending; the 9th and 10th commentaries to be hurried.{3}'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Apr. 13 and 14, 1964 (Apr. 13). [[w.lengxi-shinian-lunzhan-1956-1966]], 745–747 (Mao''s meeting at Changsha the afternoon of Apr. 12, as soon as lunch was over, with Deng Xiaoping, Kang Sheng and Wu Lengxi, Wang Renzhong and Zhang Pinghua present; the telegram to be printable in the Soviet Union, a "united-and-struggling" move: "dear comrade", and that in any trouble, "to be felt, not said", the two parties would stand together; Khrushchev not the most rightist of the Soviet leaders; the plenum documents "strong in form, base in content", to be printed in the central papers in full; the reply held for rewriting, and then the whole exchange of letters to be published; the ninth and tenth commentaries to be pressed; Mao''s further views on a Soviet-called conference and on preparing a draft programme to meet theirs); [[w.deng-xiaoping-nianpu-1904]], III, 1809 (Apr. 13, 1964; after lunch, 午饭后; Deng at Mao''s forum at Changsha on the draft telegram for Khrushchev''s seventieth birthday and other matters; Mao also asks Deng to tell Zhou Enlai that in the Sino-Soviet trade negotiations imports from the Soviet Union are to be cut and a surplus held to); [[w.mao-zedong-zhuan]], V, ch. 71 (Apr. 13, afternoon, at Changsha, Mao meets Deng, Kang Sheng and Wu Lengxi on four points (Wu''s account): the telegram for Khrushchev''s birthday; the CPSU plenum papers to be printed; the reply postponed and rewritten; the ninth and tenth commentaries pressed). Made public: 1999. To check: [[w.lengxi-shinian-lunzhan-1956-1966]], 745–747 (cited by [[w.mao-zedong-zhuan]], V, ch. 71 n.39). Names: Mao Zedong, Deng Xiaoping, Kang Sheng, Khrushchev, Wang Renzhong, Zhang Pinghua, Wu Lengxi.'
+    follows:
+      - cal.1964-04-13.china-leadership-11
+    c: 'Mao, Changsha, Rong Yuan: calls Deng Xiaoping, Kang Sheng, Wang Renzhong, Zhang Pinghua and Wu Lengxi on the telegram for Khrushchev''s 70th birthday;{1} it is to be printable in the Soviet Union, a united-and-struggling move, saying that in any emergency the two parties will unite. The CPSU''s publication of the February plenum documents looks strong and is empty;{2} the Beijing reply is to be rewritten before sending; the 9th and 10th commentaries to be hurried.{3} Mao: Khrushchev is not the far right and fears the polemic. He has Deng tell Zhou Enlai to cut imports from the Soviet Union in the trade talks and keep a surplus, China else only repaying in goods; if they refuse, leave the debt owing.{4}'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Apr. 13 and 14, 1964 (Apr. 13). [[w.lengxi-shinian-lunzhan-1956-1966]], 745–747 (Mao''s meeting at Changsha the afternoon of Apr. 12, as soon as lunch was over, with Deng Xiaoping, Kang Sheng and Wu Lengxi, Wang Renzhong and Zhang Pinghua present; the telegram to be printable in the Soviet Union, a "united-and-struggling" move: "dear comrade", and that in any trouble, "to be felt, not said", the two parties would stand together; Khrushchev not the most rightist of the Soviet leaders; the plenum documents "strong in form, base in content", to be printed in the central papers in full; the reply held for rewriting, and then the whole exchange of letters to be published; the ninth and tenth commentaries to be pressed; Mao''s further views on a Soviet-called conference and on preparing a draft programme to meet theirs); [[w.deng-xiaoping-nianpu-1904]], III, 1809 (Apr. 13, 1964; after lunch, 午饭后; Deng at Mao''s forum at Changsha on the draft telegram for Khrushchev''s seventieth birthday and other matters; Mao also asks Deng to tell Zhou Enlai that in the Sino-Soviet trade negotiations imports from the Soviet Union are to be cut and a surplus held to); [[w.mao-zedong-zhuan]], V, ch. 71 (Apr. 13, afternoon, at Changsha, Mao meets Deng, Kang Sheng and Wu Lengxi on four points (Wu''s account): the telegram for Khrushchev''s birthday; the CPSU plenum papers to be printed; the reply postponed and rewritten; the ninth and tenth commentaries pressed). [[w.kang-sheng-nianpu]], 340 (Mao''s meeting on the telegram); [[w.kang-sheng-nianpu]], 340–41. Made public: 1999. The order: after [[cal.1964-04-13.china-leadership-11]], [[w.kang-sheng-nianpu]], 340. To check: [[w.lengxi-shinian-lunzhan-1956-1966]], 745–747 (cited by [[w.mao-zedong-zhuan]], V, ch. 71 n.39); [[w.zedong-mao-zedong-nianpu]], V, 338–339 (cited by [[w.kang-sheng-nianpu]], 341 n.1620). Names: Mao Zedong, Deng Xiaoping, Kang Sheng, Khrushchev, Wang Renzhong, Zhang Pinghua, Wu Lengxi, Zhou Enlai.'
     src:
-      c: 8320b025
+      c: 68114d49
       rows:
         - 'w.zedong-mao-zedong-nianpu V, Apr. 13 and 14, 1964: ?'
         - 'w.lengxi-shinian-lunzhan-1956-1966 745–747: 2, 3'
         - 'w.deng-xiaoping-nianpu-1904 III, 1809: ?'
         - 'w.mao-zedong-zhuan V, ch. 71: 3'
-    tags: [name:mao-zedong, name:deng-xiaoping, name:kang-sheng, name:khrushchev-nikita-s, polity:prc, vis:only:prc, name:wang-renzhong, name:wu-lengxi, name:zhang-pinghua, a:place:changsha, a:polity:ussr]
+        - 'w.kang-sheng-nianpu 340: ?'
+        - 'w.kang-sheng-nianpu 340–41: 4'
+    tags: [name:mao-zedong, name:deng-xiaoping, name:kang-sheng, name:khrushchev-nikita-s, polity:prc, vis:only:prc, name:wang-renzhong, name:wu-lengxi, name:zhang-pinghua, a:place:changsha, a:polity:ussr, name:zhou-enlai]
     variants:
       - unit: '1'
         witness: w.lengxi-shinian-lunzhan-1956-1966
@@ -3620,12 +3636,13 @@ entries:
     thread: china-foreign
     also: [soviet-union]
     c: Deng Xiaoping 邓小平, with Kang Sheng 康生 and Wu Lengxi 吴冷西, flies to Changsha 长沙.{1} By way of the military airfield at Wugong, they reach Changsha at noon. Peng Zhen takes the rest of the group on to Xi'an.{2}
-    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1809 (Apr. 13, 1964); [[w.lengxi-shinian-lunzhan-1956-1966]], 745. The words: 上午 (III, 1809). Made public: [[w.lengxi-shinian-lunzhan-1956-1966]], 745 (1999; copyright page seen: no 内部 mark), the flight (dated Apr. 12 there); [[w.deng-xiaoping-nianpu-1904]], III, 1809 (2009; copyright page seen: no 内部 mark), the day and the hour. Check: Wu (745) dates the flight Apr. 12. See [[cal.1964-04-13.china-leadership]]. Names: Deng Xiaoping, Kang Sheng, Wu Lengxi, Peng Zhen.'
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1809 (Apr. 13, 1964); [[w.lengxi-shinian-lunzhan-1956-1966]], 745; [[w.kang-sheng-nianpu]], 340 (the flight to Changsha). The words: 上午 (III, 1809). Made public: [[w.lengxi-shinian-lunzhan-1956-1966]], 745 (1999; copyright page seen: no 内部 mark), the flight (dated Apr. 12 there); [[w.deng-xiaoping-nianpu-1904]], III, 1809 (2009; copyright page seen: no 内部 mark), the day and the hour. Check: Wu (745) dates the flight Apr. 12. See [[cal.1964-04-13.china-leadership]]. Names: Deng Xiaoping, Kang Sheng, Wu Lengxi, Peng Zhen.'
     src:
       c: bb166084
       rows:
         - 'w.deng-xiaoping-nianpu-1904 III, 1809: 1'
         - 'w.lengxi-shinian-lunzhan-1956-1966 745: 2'
+        - 'w.kang-sheng-nianpu 340: ?'
     tags: [polity:prc, name:deng-xiaoping, name:kang-sheng, vis:only:prc, name:wu-lengxi, name:peng-zhen, a:place:changsha, a:place:xian]
     time_range:
       - 1964-04-12T22:00Z
@@ -3964,16 +3981,17 @@ entries:
     place: changsha
     thread: china-mao-foreign
     also: [soviet-union, china-foreign]
-    c: 'Mao, Changsha: approves the first, longer draft of the telegram for Khrushchev''s 70th birthday, adds the last line, and meets with Deng Xiaoping, Kang Sheng, Tao Zhu, Wang Renzhong, Zhang Pinghua and Wu Lengxi at 5 p.m.{1} Deng has the text wired to Peking before supper for Liu Shaoqi and Zhou Enlai to review; Zhou later telephones that both agree.{2} Mao has Deng tell Zhou that no anti-revisionist article is to be printed for a week after the telegram.{3}'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Apr. 13 and 14, 1964 (Apr. 14; 5 p.m.). [[w.lengxi-shinian-lunzhan-1956-1966]], 747–749, 752 (Mao chose the first, longer draft, putting "dear comrade" at its head and adding at its end that imperialism and reaction may tremble before the two peoples'' unity; the text settled at Changsha, "already Apr. 14", and sent to Peking for Liu Shaoqi and Zhou Enlai, who agreed; Mao''s markup of Apr. 14 shown at 749; through Deng he told Zhou that no anti-revisionist article be printed for a week after the telegram, 748); [[w.deng-xiaoping-nianpu-1904]], III, 1809 (Apr. 14, 1964; afternoon, 下午; Deng hears Mao''s changes to the draft telegram of congratulation to Khrushchev; the Renmin ribao prints the telegram Apr. 17); [[w.lengxi-shinian-lunzhan-1956-1966]], 748, 752; [[w.lengxi-shinian-lunzhan-1956-1966]], 748. Made public: 1999. See [[cal.1964-04-13.china-leadership]], [[cal.1964-04-12.china-leadership-6]]. Names: Mao Zedong, Deng Xiaoping, Kang Sheng, Tao Zhu, Khrushchev, Wang Renzhong, Zhang Pinghua, Wu Lengxi, Liu Shaoqi, Zhou Enlai. Check: Wu (747–748) has Mao''s meeting on the two drafts the afternoon after the morning''s redrafting, the 13th by his count, and the text settled "already Apr. 14".'
+    c: 'Mao, Changsha: approves the first, longer draft of the telegram for Khrushchev''s 70th birthday, adds the last line, and meets with Deng Xiaoping, Kang Sheng, Tao Zhu, Wang Renzhong, Zhang Pinghua and Wu Lengxi at 5 p.m.{1} Deng has the text wired to Peking before supper for Liu Shaoqi and Zhou Enlai to review; Zhou later telephones that both agree.{2} Mao has Deng tell Zhou that no anti-revisionist article is to be printed for a week after the telegram.{3} At 3.30 Mao notes the first draft good, a few changes, seven more copies to be printed, a meeting at 5 to pass it; he opens with "Dear comrade." He says it is better to say a little more and not be careless, the step being an important tactic.{4}'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Apr. 13 and 14, 1964 (Apr. 14; 5 p.m.). [[w.lengxi-shinian-lunzhan-1956-1966]], 747–749, 752 (Mao chose the first, longer draft, putting "dear comrade" at its head and adding at its end that imperialism and reaction may tremble before the two peoples'' unity; the text settled at Changsha, "already Apr. 14", and sent to Peking for Liu Shaoqi and Zhou Enlai, who agreed; Mao''s markup of Apr. 14 shown at 749; through Deng he told Zhou that no anti-revisionist article be printed for a week after the telegram, 748); [[w.deng-xiaoping-nianpu-1904]], III, 1809 (Apr. 14, 1964; afternoon, 下午; Deng hears Mao''s changes to the draft telegram of congratulation to Khrushchev; the Renmin ribao prints the telegram Apr. 17); [[w.lengxi-shinian-lunzhan-1956-1966]], 748, 752; [[w.lengxi-shinian-lunzhan-1956-1966]], 748; [[w.kang-sheng-nianpu]], 341 (the note, the meeting and the telegram); [[w.kang-sheng-nianpu]], 341. Made public: 1999. To check: [[w.zedong-mao-zedong-nianpu]], V, 339 (cited by [[w.kang-sheng-nianpu]], 341 n.1622). See [[cal.1964-04-13.china-leadership]], [[cal.1964-04-12.china-leadership-6]]. Names: Mao Zedong, Deng Xiaoping, Kang Sheng, Tao Zhu, Khrushchev, Wang Renzhong, Zhang Pinghua, Wu Lengxi, Liu Shaoqi, Zhou Enlai. Check: Wu (747–748) has Mao''s meeting on the two drafts the afternoon after the morning''s redrafting, the 13th by his count, and the text settled "already Apr. 14".'
     src:
-      c: ef40df3f
+      c: 4fadaa6b
       rows:
         - 'w.zedong-mao-zedong-nianpu V, Apr. 13 and 14, 1964: 1'
         - 'w.lengxi-shinian-lunzhan-1956-1966 747–749, 752: 1'
         - 'w.deng-xiaoping-nianpu-1904 III, 1809: ?'
         - 'w.lengxi-shinian-lunzhan-1956-1966 748, 752: 2'
         - 'w.lengxi-shinian-lunzhan-1956-1966 748: 3'
+        - 'w.kang-sheng-nianpu 341: 4'
     tags: [polity:prc, name:mao-zedong, name:deng-xiaoping, name:kang-sheng, name:tao-zhu, name:khrushchev-nikita-s, vis:only:prc, name:wang-renzhong, name:wu-lengxi, name:zhang-pinghua, name:liu-shaoqi, name:zhou-enlai, ok:note-substance, a:place:changsha, a:place:peking]
     time_zone: Asia/Shanghai
   - id: cal.1964-04-14.china
@@ -4381,13 +4399,14 @@ entries:
     place: xian
     thread: china-leadership
     also: [china]
-    c: Deng Xiaoping 邓小平 flies from Changsha to Xi'an 西安.
-    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1809 (Apr. 15, 1964). Made public: 2009 (the nianpu). Names: Deng Xiaoping.'
+    c: Deng Xiaoping 邓小平 flies from Changsha to Xi'an 西安.{1} Kang Sheng and Wu Lengxi fly with him.{2}
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1809 (Apr. 15, 1964); [[w.kang-sheng-nianpu]], 341. Made public: 2009 (the nianpu). Names: Deng Xiaoping, Kang Sheng, Wu Lengxi.'
     src:
-      c: 2d7e2a01
+      c: f8792021
       rows:
-        - 'w.deng-xiaoping-nianpu-1904 III, 1809: all'
-    tags: [polity:prc, name:deng-xiaoping, vis:only:prc, a:place:changsha, a:place:xian]
+        - 'w.deng-xiaoping-nianpu-1904 III, 1809: 1'
+        - 'w.kang-sheng-nianpu 341: 2'
+    tags: [polity:prc, name:deng-xiaoping, vis:only:prc, a:place:changsha, a:place:xian, name:kang-sheng, name:wu-lengxi]
   - id: cal.1964-04-15.vietnam-hanoi
     when: Apr. 15
     date: '1964-04-15'
@@ -4983,14 +5002,15 @@ entries:
     date: '1964-04-17'
     place: sanmenxia
     thread: china-agriculture-irrigation
-    c: Deng Xiaoping 邓小平 inspects the Sanmenxia 三门峡 reservoir 三门峡水库.
-    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1809 (Apr. 17, 1964); [[w.peng-zhen-nianpu-1902]], IV, 328 (Apr. 17, 1964; Peng Zhen inspects the Sanmenxia reservoir). Made public: 2009 (the nianpu). Names: Deng Xiaoping.'
+    c: Deng Xiaoping 邓小平 inspects the Sanmenxia 三门峡 reservoir 三门峡水库.{1} Kang Sheng goes too.{2}
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1809 (Apr. 17, 1964); [[w.peng-zhen-nianpu-1902]], IV, 328 (Apr. 17, 1964; Peng Zhen inspects the Sanmenxia reservoir); [[w.kang-sheng-nianpu]], 341. Made public: 2009 (the nianpu). Names: Deng Xiaoping, Kang Sheng.'
     src:
-      c: 104b8e3a
+      c: 6f71b043
       rows:
-        - 'w.deng-xiaoping-nianpu-1904 III, 1809: all'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1809: 1'
         - 'w.peng-zhen-nianpu-1902 IV, 328: ?'
-    tags: [polity:prc, name:deng-xiaoping, vis:only:prc, a:place:sanmenxia]
+        - 'w.kang-sheng-nianpu 341: 2'
+    tags: [polity:prc, name:deng-xiaoping, vis:only:prc, a:place:sanmenxia, name:kang-sheng]
   - id: cal.1964-04-17.vietnam-hanoi
     when: Apr. 17
     date: '1964-04-17'
@@ -5373,14 +5393,15 @@ entries:
     date: '1964-04-18'
     place: qufu
     thread: china-leadership
-    c: Deng Xiaoping 邓小平, with Peng Zhen 彭真 and others, goes by train to Yanzhou 兖州, Shandong, and then by car to Qufu 曲阜, where he visits the Kong family mansion, the Confucian temple and the Kong forest.
-    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1809 (Apr. 18, 1964); [[w.peng-zhen-nianpu-1902]], IV, 328 (Apr. 18, 1964, morning; Peng Zhen, with Deng Xiaoping and others, by train to Yanzhou, Shandong, and by car to Qufu, to the Confucius temple). The words: 上午 (III, 1809). Made public: 2009 (the nianpu). Names: Deng Xiaoping, Peng Zhen.'
+    c: Deng Xiaoping 邓小平, with Peng Zhen 彭真 and others, goes by train to Yanzhou 兖州, Shandong, and then by car to Qufu 曲阜, where he visits the Kong family mansion, the Confucian temple and the Kong forest.{1} Kang Sheng goes with them.{2}
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1809 (Apr. 18, 1964); [[w.peng-zhen-nianpu-1902]], IV, 328 (Apr. 18, 1964, morning; Peng Zhen, with Deng Xiaoping and others, by train to Yanzhou, Shandong, and by car to Qufu, to the Confucius temple); [[w.kang-sheng-nianpu]], 341. The words: 上午 (III, 1809). Made public: 2009 (the nianpu). Names: Deng Xiaoping, Peng Zhen, Kang Sheng.'
     src:
-      c: 26c5beba
+      c: c024a505
       rows:
-        - 'w.deng-xiaoping-nianpu-1904 III, 1809: all'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1809: 1'
         - 'w.peng-zhen-nianpu-1902 IV, 328: ?'
-    tags: [polity:prc, name:deng-xiaoping, name:peng-zhen, vis:only:prc, a:place:shandong, a:place:qufu]
+        - 'w.kang-sheng-nianpu 341: 2'
+    tags: [polity:prc, name:deng-xiaoping, name:peng-zhen, vis:only:prc, a:place:shandong, a:place:qufu, name:kang-sheng]
     time_range:
       - 1964-04-17T22:00Z
       - 1964-04-18T04:00Z
@@ -5392,14 +5413,17 @@ entries:
     place: jinan
     thread: china-leadership
     also: [china-propaganda]
-    c: Deng Xiaoping 邓小平 goes by car to Jinan 济南, and in the evening watches the Shandong Lu Opera Troupe's *Banchuang* 《搬窗》.
-    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1809 (Apr. 18, 1964); [[w.peng-zhen-nianpu-1902]], IV, 328 (Apr. 18, 1964, afternoon; Peng Zhen by car to Jinan). The words: 下午……晚上 (III, 1809). The time is the first part''s. Made public: 2009 (the nianpu). Names: Deng Xiaoping.'
+    follows:
+      - cal.1964-04-18.china-leadership-7
+    c: Deng Xiaoping 邓小平 goes by car to Jinan 济南, and in the evening watches the Shandong Lu Opera Troupe's *Banchuang* 《搬窗》.{1} Kang Sheng goes too.{2}
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1809 (Apr. 18, 1964); [[w.peng-zhen-nianpu-1902]], IV, 328 (Apr. 18, 1964, afternoon; Peng Zhen by car to Jinan); [[w.kang-sheng-nianpu]], 341. The words: 下午……晚上 (III, 1809). The time is the first part''s. Made public: 2009 (the nianpu). Check: Yu Ruxin gives the opera''s title as *Banyao* 搬窑. The order: after [[cal.1964-04-18.china-leadership-7]], [[w.kang-sheng-nianpu]], 341. Names: Deng Xiaoping, Kang Sheng.'
     src:
-      c: 861f4a85
+      c: cc818e63
       rows:
-        - 'w.deng-xiaoping-nianpu-1904 III, 1809: all'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1809: 1'
         - 'w.peng-zhen-nianpu-1902 IV, 328: ?'
-    tags: [polity:prc, name:deng-xiaoping, vis:only:prc, a:place:jinan, a:place:shandong]
+        - 'w.kang-sheng-nianpu 341: 2'
+    tags: [polity:prc, name:deng-xiaoping, vis:only:prc, a:place:jinan, a:place:shandong, name:kang-sheng]
     time_range:
       - 1964-04-18T04:00Z
       - 1964-04-18T10:00Z
@@ -5564,13 +5588,14 @@ entries:
     date: '1964-04-19'
     place: jinan
     thread: china-center
-    c: Deng Xiaoping 邓小平, at Jinan, visits Daming Lake 大明湖 and Baotu Spring 趵突泉.
-    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1809 (Apr. 19, 1964). The words: 上午 (III, 1809). Made public: 2009 (the nianpu). Names: Deng Xiaoping.'
+    c: Deng Xiaoping 邓小平, at Jinan, visits Daming Lake 大明湖 and Baotu Spring 趵突泉.{1} Kang Sheng goes too, in the morning.{2}
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1809 (Apr. 19, 1964); [[w.kang-sheng-nianpu]], 341. The words: 上午 (III, 1809). Made public: 2009 (the nianpu). Names: Deng Xiaoping, Kang Sheng.'
     src:
-      c: a3e9af95
+      c: 94f58243
       rows:
-        - 'w.deng-xiaoping-nianpu-1904 III, 1809: all'
-    tags: [polity:prc, name:deng-xiaoping, vis:only:prc, a:place:jinan]
+        - 'w.deng-xiaoping-nianpu-1904 III, 1809: 1'
+        - 'w.kang-sheng-nianpu 341: 2'
+    tags: [polity:prc, name:deng-xiaoping, vis:only:prc, a:place:jinan, name:kang-sheng]
     time_range:
       - 1964-04-18T22:00Z
       - 1964-04-19T04:00Z
@@ -5599,13 +5624,16 @@ entries:
     place: jinan
     thread: china-leadership
     also: [china-propaganda]
-    c: Deng Xiaoping 邓小平 watches the Shandong Lu Opera Troupe's *Jiemei yijia* 《姐妹易嫁》.
-    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1810 (Apr. 19, 1964). The words: 晚 (III, 1810). Made public: 2009 (the nianpu). Names: Deng Xiaoping.'
+    follows:
+      - cal.1964-04-19.china-leadership-4
+    c: Deng Xiaoping 邓小平 watches the Shandong Lu Opera Troupe's *Jiemei yijia* 《姐妹易嫁》.{1} Kang Sheng watches it too, in the evening.{2}
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1810 (Apr. 19, 1964); [[w.kang-sheng-nianpu]], 341. The words: 晚 (III, 1810). Made public: 2009 (the nianpu). The order: after [[cal.1964-04-19.china-leadership-4]], [[w.kang-sheng-nianpu]], 341. Names: Deng Xiaoping, Kang Sheng.'
     src:
-      c: 39fe751f
+      c: 70eaf534
       rows:
-        - 'w.deng-xiaoping-nianpu-1904 III, 1810: all'
-    tags: [polity:prc, name:deng-xiaoping, vis:only:prc, a:place:shandong]
+        - 'w.deng-xiaoping-nianpu-1904 III, 1810: 1'
+        - 'w.kang-sheng-nianpu 341: 2'
+    tags: [polity:prc, name:deng-xiaoping, vis:only:prc, a:place:shandong, name:kang-sheng]
     time_range:
       - 1964-04-19T11:00Z
       - 1964-04-19T14:00Z
@@ -5826,15 +5854,16 @@ entries:
     date: '1964-04-20'
     place: peking
     thread: china-polemic
-    c: Deng Xiaoping and the writers reach Peking, back from their tour.{1} From Changsha, after the telegram, Deng had flown with Wu Lengxi to Xi'an to rejoin Peng Zhen's group, which came home by way of Luoyang, Sanmenxia, Zhengzhou, Xuzhou, Qufu and Jinan.{2}
-    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 769 (the route; "back in Peking on the 20th"; the flight from Changsha after the telegram was settled, Apr. 14, no day); [[w.deng-xiaoping-nianpu-1904]], III, 1810 (Apr. 20, 1964; morning, 上午; Deng returns to Peking, with Peng Zhen''s group which toured Shaanxi, Henan and Shandong (the nianpu: 4月5日—20日, Shanxi, Inner Mongolia, Ningxia, Gansu, Shaanxi, Henan, Shandong)); [[w.peng-zhen-nianpu-1902]], IV, 328 (Apr. 20, 1964, morning; Peng Zhen back in Peking). Made public: 1999. See [[cal.1964-04-12.china-leadership-4]], [[cal.1964-04-07.china-leadership-2]]. Names: Deng Xiaoping, Peng Zhen, Wu Lengxi. Check: the days of the journey.'
+    c: Deng Xiaoping and the writers reach Peking, back from their tour.{1} From Changsha, after the telegram, Deng had flown with Wu Lengxi to Xi'an to rejoin Peng Zhen's group, which came home by way of Luoyang, Sanmenxia, Zhengzhou, Xuzhou, Qufu and Jinan.{2} Kang Sheng returns too, in the morning.{3}
+    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 769 (the route; "back in Peking on the 20th"; the flight from Changsha after the telegram was settled, Apr. 14, no day); [[w.deng-xiaoping-nianpu-1904]], III, 1810 (Apr. 20, 1964; morning, 上午; Deng returns to Peking, with Peng Zhen''s group which toured Shaanxi, Henan and Shandong (the nianpu: 4月5日—20日, Shanxi, Inner Mongolia, Ningxia, Gansu, Shaanxi, Henan, Shandong)); [[w.peng-zhen-nianpu-1902]], IV, 328 (Apr. 20, 1964, morning; Peng Zhen back in Peking); [[w.kang-sheng-nianpu]], 341. Made public: 1999. See [[cal.1964-04-12.china-leadership-4]], [[cal.1964-04-07.china-leadership-2]]. Names: Deng Xiaoping, Peng Zhen, Wu Lengxi, Kang Sheng. Check: the days of the journey.'
     src:
-      c: acb613c7
+      c: '30984850'
       rows:
         - 'w.lengxi-shinian-lunzhan-1956-1966 769: 1, 2'
         - 'w.deng-xiaoping-nianpu-1904 III, 1810: 1'
         - 'w.peng-zhen-nianpu-1902 IV, 328: ?'
-    tags: [polity:prc, name:deng-xiaoping, name:peng-zhen, vis:only:prc, name:wu-lengxi, a:place:peking, a:place:changsha, a:place:xian, a:place:luoyang, a:place:sanmenxia, a:place:zhengzhou, a:place:xuzhou, a:place:qufu, a:place:jinan]
+        - 'w.kang-sheng-nianpu 341: 3'
+    tags: [polity:prc, name:deng-xiaoping, name:peng-zhen, vis:only:prc, name:wu-lengxi, a:place:peking, a:place:changsha, a:place:xian, a:place:luoyang, a:place:sanmenxia, a:place:zhengzhou, a:place:xuzhou, a:place:qufu, a:place:jinan, name:kang-sheng]
     time_range:
       - 1964-04-19T22:00Z
       - 1964-04-20T04:00Z
@@ -7365,17 +7394,18 @@ entries:
     time: 1964-04-25T16:05Z
     thread: china-polemic
     also: [soviet-union, china-mao-foreign, china-propaganda]
-    c: 'Mao, now at Hangzhou, approves the *Renmin ribao*''s editors'' note for the CPSU''s three documents, drafted at Peking, revised by Liu Shaoqi and sent to him. He writes: read, very good, broadcast tonight and print tomorrow.{1} The revised reply to the CPSU letter of Mar. 7 goes to him with it.{2} The note follows the lines Deng Xiaoping 邓小平 had worked out with the drafters on the road from Changsha.{3}'
-    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 769–770 (the note drafted after the return of Apr. 20 on the lines Deng Xiaoping had worked out on the road; Mao "approved it on the 26th", his words); [[w.jianguo-yilai-mao-zedong]], XVII, 242–243 (Apr. 26, 1964; Mao''s note to Kang Sheng and Wu Lengxi on their letter of Apr. 25 sending the draft, written at 12:05 a.m. Apr. 26 (四月二十六日上午零时五分); no place given; the note renamed the note of the editorial department); [[w.mao-zedong-zhuan]], V, ch. 71 (the digest of the CPSU documents, with an editors'' note, printed Apr. 27 with Mao''s approval (n.40)). [[w.lengxi-shinian-lunzhan-1956-1966]], 769. Made public: 1999. To check: Kang Sheng and Wu Lengxi to Mao Zedong, letter of Apr. 25, 1964 sending the draft Renmin ribao editors'' note on the CPSU''s February plenum documents (cited by [[w.jianguo-yilai-mao-zedong]], XVII, 242 n.1). See [[cal.1964-04-26.china-leadership]]. Names: Mao Zedong, Liu Shaoqi, Deng Xiaoping. Check: the place of Mao''s writing; Wu gives only that he had gone from Changsha to Hangzhou. Check: the note as printed (XVII, 242) has "broadcast today" (今日); Wu (769), "tonight" (今晚).'
+    c: 'Mao, now at Hangzhou, approves the *Renmin ribao*''s editors'' note for the CPSU''s three documents, drafted at Peking, revised by Liu Shaoqi and sent to him. He writes: read, very good, broadcast tonight and print tomorrow.{1} The revised reply to the CPSU letter of Mar. 7 goes to him with it.{2} The note follows the lines Deng Xiaoping 邓小平 had worked out with the drafters on the road from Changsha.{3} He addresses it to Kang Sheng and Wu Lengxi.{4}'
+    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 769–770 (the note drafted after the return of Apr. 20 on the lines Deng Xiaoping had worked out on the road; Mao "approved it on the 26th", his words); [[w.jianguo-yilai-mao-zedong]], XVII, 242–243 (Apr. 26, 1964; Mao''s note to Kang Sheng and Wu Lengxi on their letter of Apr. 25 sending the draft, written at 12:05 a.m. Apr. 26 (四月二十六日上午零时五分); no place given; the note renamed the note of the editorial department); [[w.mao-zedong-zhuan]], V, ch. 71 (the digest of the CPSU documents, with an editors'' note, printed Apr. 27 with Mao''s approval (n.40)). [[w.lengxi-shinian-lunzhan-1956-1966]], 769; [[w.kang-sheng-nianpu]], 341 (Mao''s direction on the editors'' note); [[w.kang-sheng-nianpu]], 341. Made public: 1999. To check: Kang Sheng and Wu Lengxi to Mao Zedong, letter of Apr. 25, 1964 sending the draft Renmin ribao editors'' note on the CPSU''s February plenum documents (cited by [[w.jianguo-yilai-mao-zedong]], XVII, 242 n.1); [[w.zedong-mao-zedong-nianpu]], V, 343 (cited by [[w.kang-sheng-nianpu]], 341 n.1628). See [[cal.1964-04-26.china-leadership]]. Names: Mao Zedong, Liu Shaoqi, Deng Xiaoping, Kang Sheng, Wu Lengxi. Check: the place of Mao''s writing; Wu gives only that he had gone from Changsha to Hangzhou. Check: the note as printed (XVII, 242) has "broadcast today" (今日); Wu (769), "tonight" (今晚).'
     src:
-      c: 2ba07785
+      c: 09f9032a
       rows:
         - 'w.lengxi-shinian-lunzhan-1956-1966 769–770: 1, 2'
         - 'via w.jianguo-yilai-mao-zedong XVII, 242 n.1: 1, 2'
         - 'w.mao-zedong-zhuan V, ch. 71: ?'
         - 'w.lengxi-shinian-lunzhan-1956-1966 769: 3'
         - 'w.jianguo-yilai-mao-zedong XVII, 242–243: 1, time'
-    tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:deng-xiaoping, vis:only:prc, a:place:hangzhou, a:place:peking, a:place:changsha]
+        - 'w.kang-sheng-nianpu 341: 4'
+    tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:deng-xiaoping, vis:only:prc, a:place:hangzhou, a:place:peking, a:place:changsha, name:kang-sheng, name:wu-lengxi]
     time_zone: Asia/Shanghai
   - id: cal.1964-04-26.china
     when: Apr. 26
@@ -7685,6 +7715,18 @@ entries:
       - 1964-04-27T14:00Z
     time_band: evening
     time_zone: Asia/Shanghai
+  - id: cal.1964-04-27.china-leadership-10
+    when: Apr. 27
+    date: '1964-04-27'
+    thread: china-leadership
+    c: The research institute of cultural relics and museums borrows for exhibit 125 of Kang Sheng's collected inkstones, deposited at the Palace Museum.{1}
+    n: '[[w.kang-sheng-nianpu]], 342. Made public: [[w.kang-sheng-nianpu]] (2023). Names: Kang Sheng 康生.'
+    src:
+      c: 87065c5c
+      rows:
+        - 'w.kang-sheng-nianpu 342: 1'
+        - 'via w.kang-sheng-nianpu 342 n.1629: 1'
+    tags: [name:kang-sheng, polity:prc, vis:only:prc]
   - id: cal.1964-04-28.elections-1964
     when: Apr. 28
     date: '1964-04-28'
@@ -9169,10 +9211,10 @@ entries:
     place: peking
     thread: china-polemic
     also: [soviet-union, china-mao-foreign]
-    c: 'Mao revises and approves the Central Committee''s letter to the CPSU Central Committee in reply to its letter of Mar. 7 (Kang Sheng and Wu Lengxi''s draft of Apr. 29): sends it to the Standing Committee.{1} The CPSU has lost its way on the date of a meeting; most parties fear a splitting meeting.{2} Mao adds four paragraphs: what talks and a meeting could do but quarrel;{3} China is against a split; two-party talks should be put off to next May; no party may call a world conference against the rule of consultation.{4}'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Apr. 30, 1964. [[w.lengxi-shinian-lunzhan-1956-1966]], 770–771 (Mao, back in Peking "on the eve of May Day", at a meeting at his home Apr. 30 on the revision: the CPSU''s baton no longer works; the Italian, Polish, Swedish and Norwegian parties do not want a meeting, fewer than ten are for it; the conference to be opposed outright, no 17-party committee and no conference without Soviet–Chinese talks and agreement; the preparation to be put at four or five years or more, not two or three; a passage added asking what talks and a conference could be but a quarrel or a split, "do you want to split today?"); [[w.jianguo-yilai-mao-zedong]], XVII, 244–247 (Apr. 30, 1964; the note to Kang Sheng and Wu Lengxi, "and tell the Standing Committee", on their letter of Apr. 29 sending the drafts to the CPSU and the Romanian party; Mao''s marginal note that the letters print best May 8 or 9; printed from [[w.renmin-ribao]], May 9, 1964, with his manuscript and revised copy); [[w.mao-zedong-zhuan]], V, ch. 71 (Apr. 30 Mao revises the reply to the CPSU letter of Mar. 7, adding the points on stopping the polemic and on the conference (n.41); his note to Kang Sheng and Wu Lengxi: the CPSU''s rules are in disorder, most parties fear a splitting meeting (n.42)). Made public: 1999. Check: Wu (770) has Mao, back in Peking "on the eve of May Day", hold a meeting at his home on Apr. 30 on the revision of the reply, and add two passages to it, not four. To check: the letter of May 7, 1964 (named by [[w.zedong-mao-zedong-nianpu]], V, Apr. 30, 1964); the CPSU letter of Mar. 7; Kang Sheng and Wu Lengxi to Mao Zedong, letter of Apr. 29, 1964 sending the draft replies to the CPSU and Romanian Central Committees (cited by [[w.jianguo-yilai-mao-zedong]], XVII, 246 n.1); Mao Zedong 毛泽东, revision of the draft reply of the Central Committee to the CPSU Central Committee''s letter of Mar. 7 (manuscript 手稿), Apr. 30, 1964 (cited by [[w.mao-zedong-zhuan]], V, ch. 71 n.41); Mao Zedong 毛泽东, note to Kang Sheng 康生 and Wu Lengxi 吴冷西, for the Standing Committee members (manuscript 手稿), Apr. 30, 1964 (cited by [[w.mao-zedong-zhuan]], V, ch. 71 n.42). Names: Mao Zedong, Kang Sheng, Wu Lengxi.'
+    c: 'Mao revises and approves the Central Committee''s letter to the CPSU Central Committee in reply to its letter of Mar. 7 (Kang Sheng and Wu Lengxi''s draft of Apr. 29): sends it to the Standing Committee.{1} The CPSU has lost its way on the date of a meeting; most parties fear a splitting meeting.{2} Mao adds four paragraphs: what talks and a meeting could do but quarrel;{3} China is against a split; two-party talks should be put off to next May; no party may call a world conference against the rule of consultation.{4} He writes that the CPSU leaders fear such a meeting themselves, since a split does them no good, and that it cannot be held.{5}'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Apr. 30, 1964. [[w.lengxi-shinian-lunzhan-1956-1966]], 770–771 (Mao, back in Peking "on the eve of May Day", at a meeting at his home Apr. 30 on the revision: the CPSU''s baton no longer works; the Italian, Polish, Swedish and Norwegian parties do not want a meeting, fewer than ten are for it; the conference to be opposed outright, no 17-party committee and no conference without Soviet–Chinese talks and agreement; the preparation to be put at four or five years or more, not two or three; a passage added asking what talks and a conference could be but a quarrel or a split, "do you want to split today?"); [[w.jianguo-yilai-mao-zedong]], XVII, 244–247 (Apr. 30, 1964; the note to Kang Sheng and Wu Lengxi, "and tell the Standing Committee", on their letter of Apr. 29 sending the drafts to the CPSU and the Romanian party; Mao''s marginal note that the letters print best May 8 or 9; printed from [[w.renmin-ribao]], May 9, 1964, with his manuscript and revised copy); [[w.mao-zedong-zhuan]], V, ch. 71 (Apr. 30 Mao revises the reply to the CPSU letter of Mar. 7, adding the points on stopping the polemic and on the conference (n.41); his note to Kang Sheng and Wu Lengxi: the CPSU''s rules are in disorder, most parties fear a splitting meeting (n.42)). [[w.kang-sheng-nianpu]], 342. Made public: 1999. Check: Wu (770) has Mao, back in Peking "on the eve of May Day", hold a meeting at his home on Apr. 30 on the revision of the reply, and add two passages to it, not four. To check: the letter of May 7, 1964 (named by [[w.zedong-mao-zedong-nianpu]], V, Apr. 30, 1964); the CPSU letter of Mar. 7; Kang Sheng and Wu Lengxi to Mao Zedong, letter of Apr. 29, 1964 sending the draft replies to the CPSU and Romanian Central Committees (cited by [[w.jianguo-yilai-mao-zedong]], XVII, 246 n.1); Mao Zedong 毛泽东, revision of the draft reply of the Central Committee to the CPSU Central Committee''s letter of Mar. 7 (manuscript 手稿), Apr. 30, 1964 (cited by [[w.mao-zedong-zhuan]], V, ch. 71 n.41); Mao Zedong 毛泽东, note to Kang Sheng 康生 and Wu Lengxi 吴冷西, for the Standing Committee members (manuscript 手稿), Apr. 30, 1964 (cited by [[w.mao-zedong-zhuan]], V, ch. 71 n.42). Names: Mao Zedong, Kang Sheng, Wu Lengxi.'
     src:
-      c: e68d1e2c
+      c: 567fcc53
       rows:
         - 'w.zedong-mao-zedong-nianpu V, Apr. 30, 1964: 1, 2, 3, 4'
         - 'w.lengxi-shinian-lunzhan-1956-1966 770–771: 2, 3'
@@ -9180,14 +9222,20 @@ entries:
         - 'via w.jianguo-yilai-mao-zedong XVII, 246 n.1: 1, 2, 3, 4'
         - 'w.mao-zedong-zhuan V, ch. 71: 2'
         - 'via w.mao-zedong-zhuan V, ch.71 n.42: 2'
+        - 'w.kang-sheng-nianpu 342: 5'
     tags: [name:mao-zedong, name:kang-sheng, polity:prc, polity:ussr, vis:only:prc, name:wu-lengxi, a:polity:prc]
   - id: cal.1964-04-30.china-leadership-2
     when: Apr. 30
     date: '1964-04-30'
     thread: china-polemic
     also: [soviet-union, china-mao-foreign, comecon, romania]
-    c: 'Mao approves the Central Committee''s letter to the Romanian Workers'' Party in reply to its letter of Mar. 25 (draft of Kang Sheng and Wu Lengxi): China will not join the Romanian appeal to end the open polemic, since the Romanian party, calling for an end, itself names China in public attack.'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Apr. 30, 1964. Made public: 2013. To check: the Romanian letter of Mar. 25, 1964 and China''s reply (named by [[w.zedong-mao-zedong-nianpu]], V, Apr. 30, 1964). Names: Mao Zedong, Kang Sheng, Wu Lengxi.'
+    c: 'Mao approves the Central Committee''s letter to the Romanian Workers'' Party in reply to its letter of Mar. 25 (draft of Kang Sheng and Wu Lengxi): China will not join the Romanian appeal to end the open polemic, since the Romanian party, calling for an end, itself names China in public attack.{1} The letter says it is unreasonable to ask that China, alone or with other parties, appeal for an end to the polemic. The Romanian April plenum passed a statement on the international movement. China attaches its letter to the CPSU and pledges again to strengthen the two parties'' and countries'' friendship.{2}'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Apr. 30, 1964. [[w.kang-sheng-nianpu]], 342. Made public: 2013. To check: the Romanian letter of Mar. 25, 1964 and China''s reply (named by [[w.zedong-mao-zedong-nianpu]], V, Apr. 30, 1964). Names: Mao Zedong, Kang Sheng, Wu Lengxi.'
+    src:
+      c: 7681bca9
+      rows:
+        - 'w.zedong-mao-zedong-nianpu V, Apr. 30, 1964: 1'
+        - 'w.kang-sheng-nianpu 342: 2'
     tags: [name:mao-zedong, name:kang-sheng, polity:prc, polity:ro, vis:only:prc, name:wu-lengxi, a:polity:prc]
   - id: cal.1964-04-30.china-leadership-3
     when: Apr. 30
@@ -9265,16 +9313,18 @@ entries:
     thread: china-zhou
     follows:
       - cal.1964-04-30.china-leadership-5
-    c: Peking. Zhou Enlai attends the May Day reception given by the national federation of trade unions and 11 other bodies.{1} He Long 贺龙, Luo Ruiqing 罗瑞卿 and others attend.{2}
-    n: '[[w.zhou-enlai-waijiao-huodong]], 404 (Apr. 30, 1964); [[w.peng-zhen-nianpu-1902]], IV, 330 (Apr. 30, 1964, evening; Peng Zhen at the reception of the All-China Federation of Trade Unions and eleven other people''s bodies for the foreign friends in Peking on May Day); [[w.chen-yi-nianpu]], 1024 (Apr. 30, 1964, evening; Chen Yi at the reception of the All-China Federation of Trade Unions and eleven other people''s bodies at the Great Hall of the People); [[w.renmin-ribao]], [May 1, 1964, 1](https://cn.govopendata.com/renminribao/1964/05/01/1/). The order: after [[cal.1964-04-30.china-leadership-5]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 404, its order on the page). The words: 今晚 (May 1, 1964, 1). Names: Zhou Enlai, He Long, Luo Ruiqing.'
+    c: Peking. Zhou Enlai attends the May Day reception given by the national federation of trade unions and 11 other bodies.{1} He Long 贺龙, Luo Ruiqing 罗瑞卿 and others attend.{2} Liu Shaoqi, Zhu De, Deng Xiaoping and Kang Sheng attend too.{3}
+    n: '[[w.zhou-enlai-waijiao-huodong]], 404 (Apr. 30, 1964); [[w.peng-zhen-nianpu-1902]], IV, 330 (Apr. 30, 1964, evening; Peng Zhen at the reception of the All-China Federation of Trade Unions and eleven other people''s bodies for the foreign friends in Peking on May Day); [[w.chen-yi-nianpu]], 1024 (Apr. 30, 1964, evening; Chen Yi at the reception of the All-China Federation of Trade Unions and eleven other people''s bodies at the Great Hall of the People); [[w.renmin-ribao]], [May 1, 1964, 1](https://cn.govopendata.com/renminribao/1964/05/01/1/). [[w.kang-sheng-nianpu]], 342. The order: after [[cal.1964-04-30.china-leadership-5]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 404, its order on the page). The words: 今晚 (May 1, 1964, 1). To check: the Xinhua report on the May Day reception of national organizations (cited by [[w.kang-sheng-nianpu]], 342 n.1632). Names: Zhou Enlai, He Long, Luo Ruiqing, Kang Sheng 康生, Liu Shaoqi 刘少奇, Zhu De 朱德, Deng Xiaoping 邓小平.'
     src:
-      c: 3583af48
+      c: a1662949
       rows:
         - 'w.zhou-enlai-waijiao-huodong 404: 1'
         - 'w.peng-zhen-nianpu-1902 IV, 330: ?'
         - 'w.chen-yi-nianpu 1024: ?'
         - 'w.renmin-ribao [May 1, 1964, 1]: 2'
-    tags: [polity:prc, name:zhou-enlai, name:he-long, name:luo-ruiqing, a:place:peking]
+        - 'w.kang-sheng-nianpu 342: 3'
+        - 'via w.kang-sheng-nianpu 342 n.1632: 3'
+    tags: [polity:prc, name:zhou-enlai, name:he-long, name:luo-ruiqing, a:place:peking, name:kang-sheng, name:liu-shaoqi, name:zhu-de, name:deng-xiaoping]
     time_range:
       - 1964-04-30T11:00Z
       - 1964-04-30T14:00Z
