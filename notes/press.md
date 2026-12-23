@@ -104,3 +104,8 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1964-10-15 | *Pravda* | report | Dorticós met at the airport on Oct. 14 | [[w.khrushchev-1964-stenogrammy]], 484 n.75 | stenog-1964-2
 1964-10-16 | *Pravda* | report | the lunch for Dorticós on Oct. 15, Mikoyan speaking | [[w.khrushchev-1964-stenogrammy]], 484 n.75 | stenog-1964-2
 1961-09-22 | *New York Times* | report | Clay, at a reception in his honor, on West Germany accepting two Germanies | FRUS 1961-63, XIV, doc. 162 n.5 (cited); run frus-1961-09-10
+1960-07-18 | *Pravda* | report, "Unity, cordiality, creative inspiration" | the meeting of July 17 with cultural figures | [[w.khrushchev-dva-tsveta-vremeni]], II, 771 n.67 | dva-2c
+1961-06 | *Izvestia*, *Pravda* | reports | the Moscow currency traders' trial | [[w.khrushchev-dva-tsveta-vremeni]], II, 393 | dva-2b
+1961-09-19 | *Literaturnaya gazeta* | poem, Yevtushenko, "Babi Yar" | first printing | [[w.khrushchev-dva-tsveta-vremeni]], II, 772 n.71 | dva-2c
+1962-12-02 | *Pravda* | article, "The high calling of Soviet art" | the leaders at the Manège exhibition; the abstractionists criticized | [[w.khrushchev-dva-tsveta-vremeni]], II, 772 n.72 | dva-2c
+1962-12-17 | *Literaturnaya gazeta* | article, Antokolsky, "Fathers and Sons" | the young writers and their elders | [[w.khrushchev-dva-tsveta-vremeni]], II, 772 n.73 | dva-2c

@@ -3694,3 +3694,16 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - Johnson to Taylor, May 28 (cal.1963-05-28.korea): five pages not declassified; DEF 15 S KOR-US.
 ### National
 - NSAM 247's answers and the June 16 McNamara-Rusk memorandum (cal.1963-06-16.spain): Lot 72 D 316.
+
+## Dva tsveta vremeni, vol. II, pp. 165-231, 386-439, 514-576 (dva-2a, 2b, 2c, Sonnet readers, merged Dec. 23, 2026)
+
+### The Soviet Union
+
+- cal.1962-04-18.soviet-union-agriculture-2: the draft cites an interview in which Kennedy told an American journalist the US might use nuclear weapons first (II, 183-84), undated. From memory, unchecked: Stewart Alsop, *Saturday Evening Post*, late March 1962. Look in that issue and the press conferences after it.
+- cal.1963-03-25.soviet-union-agriculture: comment 33 (II, 761) dates Korolev's attached note Sept. 19, 1963, after Khrushchev's note of Mar. 25. Look in RGANI, f. 52, op. 1, d. 357, ll. 101-11.
+- Brodsky's trial and Khrushchev's promotion of *One Day in the Life of Ivan Denisovich*, named by the editors with no year of their own (II, 439).
+- cal.1963-06.soviet-union-space: the launch day of Vostok-5 (II, 765).
+- Whether *Pravda* printed the Murmansk and Arkhangelsk speeches of July 1962 and the Apr. 12, 1961 resolution.
+- cal.1962-11-27.soviet-union-culture: Romm's explanation to the Central Committee, RGANI, f. 5, op. 55, d. 51, ll. 10-21, not held.
+- cal.1962-12-01.soviet-union-leadership: the Manège visit in [[w.gerchuk-krovoizliyanie-v-moskh-ili]], not read.
+- Ukraine and Belorussia zonal conferences of 1961-62 (II, 775): the comment's Minsk conference of Belorussian farm workers has no day; to check against dva-2e's entries.
