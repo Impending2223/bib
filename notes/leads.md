@@ -2823,3 +2823,20 @@ Not found in the calendar; each from memory, to be found in a source before it i
 
 - CQ, Jan. 8, 1960, 50, prints New Jersey's Senate challenger as "Robert B. Morris" (`cal.1960-01-08.elections-1960-33`); remembered, not checked: the former Internal Security Subcommittee counsel was Robert J. Morris.
 - Whether Byrnes did become the Republicans' chief spokesman on Ways and Means after Simpson's death, which CQ only expects (CQ, Jan. 8, 1960, 54; `cal.1960-01-07.congress-2`): later issues.
+
+## CQ Weekly Report, Jan. 15, 1960 (cq-1960-01-15, Sonnet and Haiku readers, merged Dec. 23, 2026)
+
+### Sources not reached
+
+- The *Washington Post*'s report of Jan. 13 that military authorities at Berlin turn down press requests about Bonn officials accused of Nazi affiliations, told only from the question put to Eisenhower (CQ, Jan. 15, 1960, 85; `cal.1960-01-13.west-germany`): the Post not read.
+- The Senate Foreign Relations Committee's record of Jan. 18: whether the hearing on over-all foreign policy that CQ lists (iii) is Allen Dulles's closed session (`cal.1960-01-18.soviet-union-3`).
+
+### Units no source read dates
+
+- PL 86-326, the 99-year lease for the Agua Caliente reservation: CQ, Jan. 15, 1960, 76, gives no day of enactment (Statutes at Large, vol. 73); to confirm that it falls before the span.
+
+### To settle
+
+- CQ, Jan. 15, 1960, 92, dates Rayburn's words on the convention chairmanship "Jan. 17," after the issue's own date (`cal.1960-01-15.elections-1960-nomination-8`).
+- Gaitskell's visit: CQ gives Jan. 2-25 (Jan. 1, ii), Jan. 9-25 (Jan. 8, ii) and Jan. 16-25 (Jan. 15, iii) (`cal.1960-01-04.europe-and-the-alliance-britain`); a Gaitskell record would settle it.
+- The given name of the O'Brien who offers the resolution on Representative Boyle's death (CQ, Jan. 15, 1960, 89; `cal.1960-01-06.congress-10`, tagged as Thomas J. O'Brien of Illinois).
