@@ -3709,3 +3709,12 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - The Senate's 61–30 vote on technical assistance to desegregated districts and 30–56 vote on the depletion allowance: no day given (cal.1960.voting-rights, cal.1960.economy-tax-adjustment); see the Record.
 - Eisenhower's vetoes and messages of July 6-14 and statements of June 20-July 1 (p. 1260): the *Public Papers*, 1960-61, to be cited first on their entries.
 - The minority report on civil rights (pp. 1249-1250) names "a certain county" of Georgia and no court case: the case is not identified.
+
+## CQ Weekly Report, July 22, 1960 (cq-1960-07-22, two Sonnet readers, merged Dec. 23, 2026)
+
+- Nixon's endorsement of the Percy committee's report (p. 1316): undated there, goes with the October 1959 report; outside the span unless a later date is found.
+- The Security Council's records would settle the hour and sitting behind CQ's "night session" of July 21 (p. 1305; cal.1960-07-21.congo-9).
+- The Stella bill and the other laws of June 27 to July 5: Statutes at Large cites not read (govinfo STATUTE-74).
+- H.R. 12587, 12628, 12706 and 12452: CQ lists bills "similar to" them without giving their matter (the July 8 or 15 issue; the Record).
+- The day of the House vote on the Sugar Act extension on which Curtis voted (cal.1960-07-22.cuba-4).
+- "American Strategy and Strength", the House Republican Policy Committee task force's report: not read (cal.1960-06-20.defense).

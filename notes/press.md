@@ -97,3 +97,4 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1966-03-15 | U.S. newspapers (not named) | the day's papers | Humphrey's television remarks on China highlighted; the administration read as taking "containment, yes; isolation, no" | FRUS 1964-68, XXX, doc. 136 | frus-1966-03-3
 1966-04-01 | *New York Times* | story | Johnson reluctant to give one man Bundy's power; policy-making to shift back to State | FRUS 1964-68, XXXIII, doc. 164 | frus-1966-03-1
 1961-09-22 | *New York Times* | report | Clay, at a reception in his honor, on West Germany accepting two Germanies | FRUS 1961-63, XIV, doc. 162 n.5 (cited); run frus-1961-09-10
+1960-07-12 | *Detroit News* | story | McNamara's July 11 operation was for cancer; his office will not comment | CQ Weekly Report, July 22, 1960, 1308 | cq-1960-07-22
