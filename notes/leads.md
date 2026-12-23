@@ -3010,3 +3010,41 @@ Not found in the calendar; each from memory, to be found in a source before it i
 #### Threads
 
 - Wanted: Belgium ([[cal.1966-03-25.europe-and-the-alliance]]) and Luxembourg ([[cal.1966-01-08.europe-and-the-alliance]]).
+
+## Documents diplomatiques français 1960, tome I, nos. 109-139 (ddf-1960-1d, merged Dec. 23, 2026)
+
+- `cal.1960-03-19.africa-7`: Potekhin's recent interview on Africa; the two *Kommunist* numbers Dejean quotes (no. 3, Feb. 1960, and no. 4, Mar. 1960; `cal.1960-02.soviet-union-4`, `cal.1960-03.soviet-union-2`).
+- `cal.1960-03-19.africa-8`: the General Staff studies on Soviet penetration of Ethiopia (Apr. 4) and Guinea (Apr. 12, 1960), not printed (no. 121 nn.).
+- `cal.1960-03-15.britain`: Tiné's account of Rambouillet on Zulueta's indications, the second record of Mar. 12-13 (no. 128 n.2, not in the file).
+- `cal.1960-03-24.berlin-and-vienna-5`, `cal.1960-03-24.europe-and-the-alliance-3`: the day of Chauvel's talk with Lloyd (nos. 128, 131: "the other day"); Lloyd's or Chauvel's papers.
+- `cal.1960-02-11.europe-and-the-alliance-2`: Norstad's letter of Feb. 11 itself, known here from no. 131 n.1.
+- `cal.1960-03-09.europe-and-the-alliance`: London telegrams 849-852 of Mar. 10, not printed.
+- `cal.1960-03-25.berlin-and-vienna-6`: Alphand's dispatch 472/P.A.N. of Apr. 4 (no. 149, another run's) on the same subcommittee; "Logan", the British delegate (no. 132 n.3), not named in any line.
+- `cal.1960-03-23.africa-algeria-morocco-7`: the Information Minister's communiqué on the Algeria tour, circular 2560/IP of Mar. 8 (no. 125), not printed; compare `cal.1960-03-07.africa-algeria-morocco`.
+- `cal.1960-03-29.soviet-union`: the text of Khrushchev's Reims speech; *L'Année politique 1960*, 425-26.
+- `cal.1960-04-07.ghana`: the Accra conference's proceedings and resolutions.
+- `cal.1960-03-30.morocco`, `cal.1960-03-30.morocco-2`: the Rabat telegrams 1677 and 1680-1681 of Mar. 30, not published.
+- `cal.1960-03-31.morocco`: Aouad's full name.
+- Guinea and Togo have no thread: their entries are filed under `africa`.
+
+## De Gaulle, Lettres, notes et carnets, tome 11, the year 1967 (patches `2026-12-23-lnc-11-1967-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
+
+#### Sources not reached
+
+- The witnesses of nn. 25, 60, 64, 73 and 130 (Peyrefitte, Feb. 24; Wilson, May 24; Bourguiba, June 9; Ayub Khan's message; Ben-Gurion, Dec. 6): none read, none held; Ayub's: a Pakistani record to find (`cal.1967-07-15.middle-east-six-day-war-aftermath-2`).
+- The other letters and messages de Gaulle answers (Wilson, Kosygin, Gowon, Boumediene, Suharto, Tito among their authors), not printed in the volume.
+- Harriman's letter brought by Sainteny (`cal.1967-01-20.vietnam-diplomacy`): the Harriman or Sainteny papers.
+- Roger Barberot's study of Algeria of Mar. 23 (`cal.1967-03-23.africa-algeria-morocco`), not in the volume.
+- The volume's other years.
+
+#### To check
+
+- `cal.1967-03-27.france`: Jacques Chastenet's *En avant vers l'Orient*: the title and date of the book.
+
+#### Persons
+
+- Jusuf, the Indonesian minister of `cal.1967-10-12.indonesia` (row `minister-jusuf`): full name not given.
+
+#### Threads
+
+- Wanted: Andorra (`cal.1967-10-22.france`, `cal.1967-10-23.france`), Belgium (`cal.1967-11-08.france`), India (`cal.1967-05-11.south-asia`).

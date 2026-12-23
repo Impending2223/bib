@@ -179,6 +179,23 @@ entries:
     c: Zhu De 朱德 writes in his notebook a short account of the forty-six years of the Chinese Communist Party's 中国共产党 history.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1963. Made public: 2016. Names: Zhu De.'
     tags: [polity:prc, ok:fields-place, name:zhu-de, vis:only:prc]
+  - id: cal.1967-07-01.soviet-union
+    when: July 1
+    date: '1967-07-01'
+    place: paris
+    thread: soviet-union
+    also: [france]
+    c: De Gaulle receives at the Élysée Kosygin on his way back from the United States.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, July 1, 1967. Names: de Gaulle, Kosygin.'
+    tags: [name:de-gaulle-charles, name:kosygin-aleksei]
+  - id: cal.1967-07-01.european-community
+    when: July 1
+    date: '1967-07-01'
+    place: brussels
+    thread: european-community
+    also: [farm, france]
+    c: The six countries of the European Economic Community decide at Brussels to join in a single market for cereals.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, July 1, 1967, and the year''s introduction.'
   - id: cal.1967-07-02.opinion
     when: July 2
     date: '1967-07-02'
@@ -329,8 +346,18 @@ entries:
     place: nyc
     thread: middle-east-six-day-war-aftermath
     also: [soviet-union, yugoslavia]
-    c: 'The General Assembly''s emergency session on the war. The Yugoslav draft, Israel to withdraw to the lines of June 4, 53–46–20, the United States against; the Latin American draft, withdrawal with an end to belligerency, 57–43–20, the United States for; neither has two-thirds. Resolution 2253 (ES-V), 99–0–20: Israel to rescind its measures altering the status of Jerusalem; the United States abstaining.'
-    n: 'G.A. Res. [2253 (ES-V)](https://undocs.org/A/RES/2253(ES-V)) (July 4, 1967). FRUS 1964–68, XIX, doc. [342](https://history.state.gov/historicaldocuments/frus1964-68v19/d342). Made public: FRUS 1964–68, XIX (2004). See [[cal.1967-06-05.middle-east]]; [[cal.1967-06-19.middle-east]].'
+    c: 'The General Assembly''s emergency session on the war. The Yugoslav draft, Israel to withdraw to the lines of June 4, 53–46–20, the United States against; the Latin American draft, withdrawal with an end to belligerency, 57–43–20, the United States for; neither has two-thirds.{2} Resolution 2253 (ES-V), 99–0–20: Israel to rescind its measures altering the status of Jerusalem;{3} the United States abstaining.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: 'G.A. Res. [2253 (ES-V)](https://undocs.org/A/RES/2253(ES-V)) (July 4, 1967). FRUS 1964–68, XIX, doc. [342](https://history.state.gov/historicaldocuments/frus1964-68v19/d342). [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, July 4–5, 1967. Made public: FRUS 1964–68, XIX (2004). See [[cal.1967-06-05.middle-east]]; [[cal.1967-06-19.middle-east]].'
+    src:
+      c: 7455f4fb
+      rows:
+        - 'https://undocs.org/A/RES/2253(ES-V): 2, 3, 4'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v19/d342: 2, 3, 4'
+        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, July 4–5, 1967: 3'
     tags: [a:polity:il, a:polity:us, a:place:jerusalem]
     short: the General Assembly's emergency session
   - id: cal.1967-07-04.war-opposition
@@ -385,6 +412,15 @@ entries:
     c: Wang Dongxing, director of the Central Committee's General Office, tells Liu Shaoqi that the Party Center wants him to write an examination for the "New August 8 Combat Regiment" of the Peking Architecture and Engineering Institute.
     n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 656 (July 4, 1967). Made public: 1996. Names: Liu Shaoqi, Wang Dongxing.'
     tags: [polity:prc, name:liu-shaoqi, vis:only:prc, name:wang-dongxing, a:place:peking]
+  - id: cal.1967-07-04.middle-east-2
+    when: July 4–5
+    date: '1967-07-04'
+    place: paris
+    thread: middle-east
+    also: [france, africa]
+    c: De Gaulle receives at the Élysée, in turn, King Hussein of Jordan and President Hamani Diori of Niger.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, July 4–5, 1967. Names: de Gaulle, Hussein, Diori.'
+    tags: [name:de-gaulle-charles, name:hussein-i, name:diori-hamani]
   - id: cal.1967-07-05.congo
     when: July 5
     date: '1967-07-05'
@@ -567,6 +603,13 @@ entries:
     n: '[[w.macv-command-history-1967]], 360 ("between 0745 and 1345 on 5 July"). The time is the shelling''s start. Check: whose clock the hours are (the command''s local time, UTC+8, assumed). To check: COMUSMACV, 071010Z Jul 67, "Daily SITREP" (cited by [[w.macv-command-history-1967]], 361 n.20). See [[cal.1967-07-05.vietnam-operations]].'
     tags: [place:con-thien, a:place:buffalo, a:place:con-thien]
     time_zone: Asia/Ho_Chi_Minh
+  - id: cal.1967-07-05.france
+    when: July 5
+    date: '1967-07-05'
+    thread: france
+    c: 'De Gaulle to Giscard d''Estaing, chairman of the Assembly''s finance committee, who sent him his speech: whatever the intention behind it, no surprise to find ideas surely valid and presented with talent.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], July 5, 1967, to Giscard d''Estaing. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: de Gaulle, Giscard d''Estaing.'
+    tags: [name:de-gaulle-charles, name:giscard-destaing-valery]
   - id: cal.1967-07-06.congo
     when: July 6–8
     date: '1967-07-06'
@@ -870,6 +913,13 @@ entries:
         - 'w.gaulle-discours-et-messages-5 the chronology, 1967: 1'
         - 'w.gaulle-discours-et-messages-5 1968 n.68: 2'
     tags: [ok:fields-place]
+  - id: cal.1967-07-07.france
+    when: July 7
+    date: '1967-07-07'
+    thread: france
+    c: 'De Gaulle congratulates Alexandre Renard, archbishop of Lyon, on his elevation to cardinal: a pride for France and its Church and a just homage to his work at Versailles.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], July 7, 1967, to Cardinal Renard. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: de Gaulle, Renard.'
+    tags: [name:de-gaulle-charles, name:alexandre-renard]
   - id: cal.1967-07-08.congo
     when: July 8
     date: '1967-07-08'
@@ -1152,6 +1202,13 @@ entries:
         - 'via w.yang-jisheng-tiandi-fanfu II, 1097 n.17: all'
         - 'w.jian-zhou-enlai 580: ?'
     tags: [polity:prc, vis:only:prc, name:mao-zedong, name:zhou-enlai, ok:fields-place, a:place:hong-kong]
+  - id: cal.1967-07-09.france
+    when: July 9
+    date: '1967-07-09'
+    thread: france
+    c: 'De Gaulle to Philippe, now a commander of the Legion of Honor, the first de Gaulle to hold the grade: his father was an officer, he never received the "cravate"; when they meet, in August, they will talk of public affairs; grandson Charles''s success brightens the stay.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], July 9, 1967, to Philippe de Gaulle, and 1967 n.69. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: de Gaulle, Philippe de Gaulle.'
+    tags: [name:de-gaulle-charles, name:philippe-de-gaulle]
   - id: cal.1967-07-10.congo
     when: July 10
     date: '1967-07-10'
@@ -1523,6 +1580,14 @@ entries:
     c: Chen Yi 陈毅 at the reception of "Xuan Junji" 玄峻极, North Korea's Ambassador, for the sixth anniversary of the Sino-Korean Treaty of Friendship, Cooperation and Mutual Assistance.
     n: '[[w.chen-yi-nianpu]], 1193. The order: after [[cal.1967-07-11.china-leadership-2]], the printed order alone ([[w.chen-yi-nianpu]], 1193, its order on the page). Made public: [[w.chen-yi-nianpu]], 1193 (1995; marking not seen). Names: Chen Yi.'
     tags: [polity:prc, polity:dprk, name:chen-yi, ok:fields-place, a:polity:dprk]
+  - id: cal.1967-07-11.france
+    when: July 11
+    date: '1967-07-11'
+    place: paris
+    thread: france
+    c: De Gaulle asks Pompidou to preside, exceptionally, under article 21 of the Constitution, over the Council of Ministers if one is needed during the Canada visit, the agenda submitted for his approval.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], July 11, 1967, to Pompidou, on the interim presidency of the Council of Ministers. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: de Gaulle, Pompidou. Check: the place.'
+    tags: [name:de-gaulle-charles, name:pompidou-georges-j-r]
   - id: cal.1967-07-12.civil-disorders
     when: July 12–13
     date: '1967-07-12'
@@ -1740,8 +1805,13 @@ entries:
     place: bonn
     thread: france
     also: [west-germany]
-    c: De Gaulle in Bonn under the Jan. 22, 1963 treaty.
-    n: '[[w.gaulle-discours-et-messages-5]], the chronology, 1967. Names: de Gaulle.'
+    c: De Gaulle in Bonn under the Jan. 22, 1963 treaty.{1} The talks with Kiesinger aim "to avoid American preponderance".{2}
+    n: '[[w.gaulle-discours-et-messages-5]], the chronology, 1967; [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, July 12–13, 1967. Names: de Gaulle.'
+    src:
+      c: db5a2c96
+      rows:
+        - 'w.gaulle-discours-et-messages-5 the chronology, 1967: 1'
+        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, July 12–13, 1967: 2'
     tags: [name:de-gaulle-charles]
   - id: cal.1967-07-13.vietnam-program-5
     when: July 13
@@ -2427,6 +2497,13 @@ entries:
     c: Soon after Mao leaves, hundreds of students gather outside Zhongnanhai's west gate in Fuyou Street, shouting for Liu Shaoqi's overthrow; posters cover the walls. The crowd grows through the afternoon and stops traffic. That night they camp outside the gate. Troops of the Central Garrison Corps stand by. By Li Zhisui's account.
     n: '[[w.zhisui-private-life-of-chairman]], 489. Made public: [[w.zhisui-private-life-of-chairman]], 489 (1994). Names: Liu Shaoqi, Mao Zedong, Li Zhisui. Check: the day; Li has it the day Mao left, the calendar has the siege begun July 9.'
     tags: [polity:prc, vis:only:prc, name:liu-shaoqi, name:mao-zedong, name:li-zhisui, ok:fields-time]
+  - id: cal.1967-07-14.france
+    when: July 14
+    date: '1967-07-14'
+    thread: france
+    c: De Gaulle congratulates Jean Mauriac on his engagement to a daughter of the Flipo family of Lille; Mauriac is to go with him to Saint-Pierre-et-Miquelon and French Canada.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], July 14, 1967, to Jean Mauriac, and 1967 n.70, n.71. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: de Gaulle, Mauriac.'
+    tags: [name:de-gaulle-charles, name:jean-mauriac]
   - id: cal.1967-07-15.war-opposition
     when: July 15
     date: '1967-07-15'
@@ -2598,9 +2675,43 @@ entries:
     place: brest
     thread: france
     also: [canada]
-    c: 'Brest: de Gaulle embarks on the cruiser *Colbert* for his official visit to Canada, July 15–26.'
-    n: '[[w.gaulle-discours-et-messages-5]], July 20, 1967, headnote, and the chronology, 1967. Names: de Gaulle.'
+    c: 'Brest: de Gaulle embarks on the cruiser *Colbert* for his official visit to Canada, July 15–26.{1}'
+    n: '[[w.gaulle-discours-et-messages-5]], July 20, 1967, headnote, and the chronology, 1967; [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, July 15–26, 1967. Names: de Gaulle.'
+    src:
+      c: 9ac231d8
+      rows:
+        - 'w.gaulle-discours-et-messages-5 July 20, 1967, headnote, and the chronology, 1967: 1'
+        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, July 15–26, 1967: 1'
     tags: [name:de-gaulle-charles]
+  - id: cal.1967-07-15.middle-east-six-day-war-aftermath
+    when: July 15
+    date: '1967-07-15'
+    place: paris
+    thread: middle-east-six-day-war-aftermath
+    also: [south-asia, france]
+    c: 'De Gaulle to Indira Gandhi: her concerns about the Middle East meet the French government''s; peace can return only if the conquests are not kept, so that the interests and feelings of all the states concerned can be reconciled.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], July 15, 1967, to Indira Gandhi, and 1967 n.72. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: de Gaulle, Indira Gandhi. Check: the place.'
+    tags: [name:de-gaulle-charles, name:gandhi-indira]
+  - id: cal.1967-07-15.middle-east-six-day-war-aftermath-2
+    when: July 15
+    date: '1967-07-15'
+    place: paris
+    thread: middle-east-six-day-war-aftermath
+    also: [south-asia, france, united-nations]
+    follows:
+      - cal.1967-07-15.france-2
+    c: 'De Gaulle to President Ayub, who proposed through France''s ambassador that France back a General Assembly resolution for evacuating Israel''s conquests: no accomplished fact on territorial limits or citizens'' condition to be held settled, France''s position at the Assembly; a real peace needs a freely accepted basis, the victors not keeping their conquests.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], July 15, 1967, to Ayub Khan, and 1967 n.73. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). The order: after [[cal.1967-07-15.france-2]], the printed order alone ([[w.gaulle-lettres-notes-et-carnets-1987]], July 15, 1967). Names: de Gaulle, Ayub. Check: the place.'
+    tags: [name:de-gaulle-charles, name:ayub-khan-mohammad]
+  - id: cal.1967-07-15.france-2
+    when: July 15
+    date: '1967-07-15'
+    thread: france
+    follows:
+      - cal.1967-07-15.middle-east-six-day-war-aftermath
+    c: De Gaulle to Sister Hélène Marie Conil-Lacoste, recalling their families' ties and her brother Henri's death; he will sign the photograph for an eminent Dutchman once it comes.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], July 15, 1967, to Sister Hélène Marie Conil-Lacoste. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). The order: after [[cal.1967-07-15.middle-east-six-day-war-aftermath]], the printed order alone ([[w.gaulle-lettres-notes-et-carnets-1987]], July 15, 1967). Names: de Gaulle, Conil-Lacoste, Henri Conil-Lacoste.'
+    tags: [name:de-gaulle-charles, name:sister-helene-marie-conil-lacoste, name:henri-conil-lacoste]
   - id: cal.1967-07-16.jobs-and-wages
     when: July 16–17
     date: '1967-07-16'
@@ -3294,6 +3405,13 @@ entries:
       text:
         - 'Li Zhisui (1994): "Wang was in a difficult position": he could not report the violence to Mao directly, and did not want "to appear to be siding with" Liu Shaoqi ([[w.zhisui-private-life-of-chairman]], 490).'
     tags: [polity:prc, vis:only:prc, name:yang-dezhong, name:li-zhisui, name:wang-dongxing, ok:fields-time]
+  - id: cal.1967-07-18.france
+    when: July 18
+    date: '1967-07-18'
+    thread: france
+    c: 'De Gaulle, at sea aboard the *Colbert*, telegraphs Malraux: first reading of the *Antimémoires* done, admirable in all three dimensions.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], July 18, 1967, telegram to Malraux, and 1967 n.74. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: de Gaulle, Malraux.'
+    tags: [name:de-gaulle-charles, name:malraux-andre]
   - id: cal.1967-07-19.civil-disorders
     when: July 19
     date: '1967-07-19'
@@ -5111,11 +5229,12 @@ entries:
     follows:
       - cal.1967-07-24.france
     c: 'Montreal, the City Hall balcony, received by Mayor Drapeau, de Gaulle to the crowd, improvised: on his road the air of the Liberation; France, awakened, bound to help; its accords with the Quebec government of "my friend Johnson"; an unforgettable memory: "Vive Montréal! Vive le Québec! Vive le Québec libre!"{1} He ends: "Vive le Canada français et vive la France!"{2}'
-    n: '[[w.gaulle-discours-et-messages-5]], July 24, 1967, at Montreal. The order: after [[cal.1967-07-24.france]], the arrival after the road from Quebec. See [[cal.1967-07-15.france]]. Names: Drapeau, Daniel Johnson, de Gaulle.'
+    n: '[[w.gaulle-discours-et-messages-5]], July 24, 1967, at Montreal; [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, July 15–26, 1967. The order: after [[cal.1967-07-24.france]], the arrival after the road from Quebec. See [[cal.1967-07-15.france]]. Names: Drapeau, Daniel Johnson, de Gaulle.'
     src:
       c: f09e3e9b
       rows:
         - 'w.gaulle-discours-et-messages-5 July 24, 1967, at Montreal: 1, 2'
+        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, July 15–26, 1967: 1, 2'
     tags: [name:jean-drapeau, name:daniel-johnson, name:de-gaulle-charles]
     time_range:
       - 1967-07-24T23:00Z
@@ -5440,8 +5559,13 @@ entries:
     place: montreal
     thread: france
     also: [canada]
-    c: 'Montreal: de Gaulle visits the Exposition.'
-    n: '[[w.gaulle-discours-et-messages-5]], July 26, 1967, headnote. Names: de Gaulle.'
+    c: 'Montreal: de Gaulle visits the Exposition.{1}'
+    n: '[[w.gaulle-discours-et-messages-5]], July 26, 1967, headnote; [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, July 15–26, 1967. Names: de Gaulle.'
+    src:
+      c: 7238b962
+      rows:
+        - 'w.gaulle-discours-et-messages-5 July 26, 1967, headnote: 1'
+        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, July 15–26, 1967: 1'
     tags: [name:de-gaulle-charles]
   - id: cal.1967-07-25.canada
     when: July 25
@@ -5680,12 +5804,16 @@ entries:
     place: montreal
     thread: france
     also: [canada]
-    c: 'The University of Montreal: after the rector, Gaudry, de Gaulle tells the students of French culture kept for 200 years; 5,000 students ten years ago, 16,000 now, 25,000 in five; beside a colossal state, French Canada to build its own development; the universities'' exchanges and accords; the association of French-language universities, founded at Montreal, lately met here.{1} The university, daughter of Laval and founded 26 years after it, was to keep French culture from being gradually submerged.{2}'
-    n: '[[w.gaulle-discours-et-messages-5]], July 26, 1967, at the University of Montreal, and 1967 n.55, n.56. Names: Gaudry, de Gaulle.'
+    c: 'The University of Montreal: after the rector, Gaudry, de Gaulle tells the students of French culture kept for 200 years;{3} 5,000 students ten years ago, 16,000 now, 25,000 in five; beside a colossal state, French Canada to build its own development; the universities'' exchanges and accords; the association of French-language universities, founded at Montreal, lately met here.{4} The university, daughter of Laval and founded 26 years after it, was to keep French culture from being gradually submerged.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: '[[w.gaulle-discours-et-messages-5]], July 26, 1967, at the University of Montreal, and 1967 n.55, n.56; [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, July 15–26, 1967. Names: Gaudry, de Gaulle.'
     src:
       c: 499809e4
       rows:
-        - 'w.gaulle-discours-et-messages-5 July 26, 1967, at the University of Montreal, and 1967 n.55, n.56: 1, 2'
+        - 'w.gaulle-discours-et-messages-5 July 26, 1967, at the University of Montreal, and 1967 n.55, n.56: 3, 4, 2'
+        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, July 15–26, 1967: 3'
     tags: [name:roger-gaudry, name:de-gaulle-charles]
   - id: cal.1967-07-26.france-2
     when: July 26
@@ -5709,12 +5837,16 @@ entries:
     also: [canada]
     follows:
       - cal.1967-07-26.france-2
-    c: 'Montreal, City Hall, Drapeau''s reception: de Gaulle thanks him; the city an example to France; the visit went to the heart of French Canada''s destiny; ties to be tighter in every field; "all that swarms, croaks and scribbles" of no historic weight; greetings to Daniel Johnson, his government and Cardinal Roy; toast to Drapeau.{1} Montreal, he says, is a great economic metropolis and a model of city planning, its metro above all, host of an exposition without precedent, and dearer to France today than it has ever been.{2}'
-    n: '[[w.gaulle-discours-et-messages-5]], July 26, 1967, at Montreal, reply to Drapeau, and 1967 n.57, n.61. The order: after [[cal.1967-07-26.france-2]], the speech: the morning''s visit. Names: Drapeau, Daniel Johnson, Roy, de Gaulle.'
+    c: 'Montreal, City Hall, Drapeau''s reception: de Gaulle thanks him;{3} the city an example to France; the visit went to the heart of French Canada''s destiny; ties to be tighter in every field; "all that swarms, croaks and scribbles" of no historic weight; greetings to Daniel Johnson, his government and Cardinal Roy; toast to Drapeau.{4} Montreal, he says, is a great economic metropolis and a model of city planning, its metro above all, host of an exposition without precedent, and dearer to France today than it has ever been.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: '[[w.gaulle-discours-et-messages-5]], July 26, 1967, at Montreal, reply to Drapeau, and 1967 n.57, n.61; [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, July 15–26, 1967. The order: after [[cal.1967-07-26.france-2]], the speech: the morning''s visit. Names: Drapeau, Daniel Johnson, Roy, de Gaulle.'
     src:
       c: 8eb6757d
       rows:
-        - 'w.gaulle-discours-et-messages-5 July 26, 1967, at Montreal, reply to Drapeau, and 1967 n.57, n.61: 1, 2'
+        - 'w.gaulle-discours-et-messages-5 July 26, 1967, at Montreal, reply to Drapeau, and 1967 n.57, n.61: 3, 4, 2'
+        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, July 15–26, 1967: 3'
     tags: [name:jean-drapeau, name:daniel-johnson, name:cardinal-roy, name:de-gaulle-charles]
   - id: cal.1967-07-26.france-4
     when: July 26
@@ -5726,8 +5858,13 @@ entries:
       - cal.1967-07-25.canada
       - cal.1967-07-26.france-3
       - cal.1967-07-26.france
-    c: De Gaulle leaves Montreal for Paris, without going to Ottawa; the Quebec government protests strongly against the federal attitude, and all the French-language journalists of Canada sign a protest at their English-language colleagues' accounts of the visit.
-    n: '[[w.gaulle-discours-et-messages-5]], 1967 n.54, n.57. The order: after [[cal.1967-07-25.canada]], 1967 n.54, n.57, and the July 26 headnotes. The order: after [[cal.1967-07-26.france-3]], 1967 n.54, n.57, and the July 26 headnotes. The order: after [[cal.1967-07-26.france]], 1967 n.54, n.57, and the July 26 headnotes. Names: de Gaulle. Check: the days of the protests.'
+    c: De Gaulle leaves Montreal for Paris, without going to Ottawa; the Quebec government protests strongly against the federal attitude, and all the French-language journalists of Canada sign a protest at their English-language colleagues' accounts of the visit.{1} He reaches Paris by air on July 27.{2}
+    n: '[[w.gaulle-discours-et-messages-5]], 1967 n.54, n.57; [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, July 15–26, 1967. The order: after [[cal.1967-07-25.canada]], 1967 n.54, n.57, and the July 26 headnotes. The order: after [[cal.1967-07-26.france-3]], 1967 n.54, n.57, and the July 26 headnotes. The order: after [[cal.1967-07-26.france]], 1967 n.54, n.57, and the July 26 headnotes. Names: de Gaulle. Check: the days of the protests.'
+    src:
+      c: f453527e
+      rows:
+        - 'w.gaulle-discours-et-messages-5 1967 n.54, n.57: 1'
+        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, July 15–26, 1967: 2'
     tags: [name:de-gaulle-charles]
   - id: cal.1967-07-27.civil-disorders
     when: July 27
@@ -7704,6 +7841,20 @@ entries:
     place: paris
     thread: france
     also: [canada, press-and-broadcasting]
-    c: The French press's comments on de Gaulle's Quebec visit are almost all hostile.
-    n: '[[w.gaulle-discours-et-messages-5]], 1967 n.105, and Nov. 27, 1967, press conference. Names: de Gaulle. Check: the place.'
+    c: The French press's comments on de Gaulle's Quebec visit are almost all hostile.{1} The Anglo-Saxon world, and many French, disapprove of the Montreal cry without reserve.{2}
+    n: '[[w.gaulle-discours-et-messages-5]], 1967 n.105, and Nov. 27, 1967, press conference. [[w.gaulle-lettres-notes-et-carnets-1987]], the year''s introduction, 1967. Names: de Gaulle. Check: the place.'
+    src:
+      c: 7e3ba899
+      rows:
+        - 'w.gaulle-discours-et-messages-5 1967 n.105, and Nov. 27, 1967, press conference: 1'
+        - 'w.gaulle-lettres-notes-et-carnets-1987 the year''s introduction, 1967: 2'
     tags: [name:de-gaulle-charles, ok:fields-place]
+  - id: cal.1967-07-31.canada
+    when: July 31
+    date: '1967-07-31'
+    place: paris
+    thread: canada
+    also: [france]
+    c: 'French communiqué after the Council of Ministers: de Gaulle reports on Quebec: immense French fervour; French Canadians'' conviction that since 1867 they have lacked liberty, equality and fraternity and their will to dispose of themselves; France means to help them reach their goals, seeks no direction or sovereignty, but cannot be indifferent to 6.5 million, 4.5 million in Quebec; he did not go to Ottawa after the federal government called his wish for a free Quebec "unacceptable".'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], July 31, 1967, communiqué after the Council of Ministers, on the visit to Quebec. See [[cal.1967-07-26.france-4]]. Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
