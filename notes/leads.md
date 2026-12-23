@@ -3473,3 +3473,10 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - PA/AA, Handakten Grewe, vols. 80 and 81: unread.
 ### To settle
 - AAPD 1962, nos. 61, 68, 71, 73 and 77 bear on these days and were outside the run.
+## AAPD 1962, nos. 73-95 (aapd-1962-r04, merged Dec. 23, 2026)
+### Sources not reached
+- Osterheld, *Kanzlerjahre*, and Adenauer, *Teegespräche* 1961-1963: not in the catalogue; both are cited by the volume for unprinted talks.
+- DzD IV/8 prints the memorandum of Feb. 21, the FDP statement of Feb. 12 and the Soviet rejection of Feb. 17.
+- FRUS 1961-63, XIV, 797-852 and XIII, 1059-61: the American records named for Feb. 9 to Mar. 6.
+- Robert Kennedy's own note of the Adenauer talk (Mar. 16, RFK Papers) against the German record.
+- Part III entries to propose: Knoke, Haeften, Walther (NATO), Finletter.
