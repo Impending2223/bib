@@ -3546,3 +3546,15 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - General Peterson's first name: `cal.1966-02.middle-east-iran-arms`.
 - The hour Johnson saw Meyer on May 13: noon (Critchfield) or 1 p.m. (the Diary): `cal.1966-05-13.middle-east-iran-arms`.
 - The day of Pearson's statement on China, "the other day" (XXX, doc. 149): `cal.1966-05-14.canada`.
+
+## FRUS reading list 1966-05-4 (frus-1966-05-4, merged Dec. 23, 2026)
+
+### Sources not reached
+
+- The Hitch Committee's report to Rusk (FRUS 1964–68, XXXIII, doc. 99, not in the list): `cal.1966-05-23.transition-and-staff`.
+- The British aide-mémoire of Thomson's Washington visit (XIII, doc. 168): `cal.1966-05-23.europe-and-the-alliance`.
+- Acheson's memorandum (XIII, doc. 163): `cal.1966-05-18.europe-and-the-alliance-2`.
+- The justification of the Iran sale, not printed (XXII, doc. 141 n.2): `cal.1966-05-21.middle-east-iran-arms-2`.
+- The text of Zhou's four points (*American Foreign Policy: Current Documents, 1966*, 666; XXX, doc. 153 n.2): `cal.1966-04-10.china-leadership-4`.
+- *Renmin ribao*, Mar. 29 and Apr. 6, 1966, as State quotes them (XXX, doc. 153): `cal.1966-03-29.china`, `cal.1966-04-06.china`.
+- The Thompson–Dobrynin memoranda on the other subjects (S/AL Files, Lot 67 D 2; XIV, doc. 160 n.1): `cal.1966-05-19.soviet-union`.

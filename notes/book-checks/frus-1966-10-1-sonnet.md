@@ -34,11 +34,11 @@ Rows are in `inbox/witnesses/2026-12-23-frus-1966-10-1-sonnet.yaml`: 28 read (th
 ### National
 - The year of the canceled Firestone deal with Romania, which XVII, doc. 153 does not date; told in cal.1966-10-05.romania-2 as Manescu recalls it.
 - The day Rusk went to Germany to speak to the Chancellor about American chickens (XVII, doc. 153 gives none); told in cal.1966-10-05.romania-3.
-- Full names of the Saigon ministers Truong, Kha and Vien (IV, doc. 260).
+- Full names of the Saigon ministers Truong, Kha and Vien (IV, doc. 260). Neither the tree's entries of October 1966 nor FRUS's lists of persons settle them; FRUS vol. V's list has Nguyen Luu Vien as Deputy Premier in 1967.
 
 ### Foreign
-- Whether Wilson's note of Aug. 29 is the message of Aug. 28 in the 1966-08-5 patch (XIII, doc. 208; VIII, doc. 103).
-- Whether Spain's May 18 memorandum holds the Gibraltar terms of cal.1966-05.spain (XII, docs. 199, 202).
+- Settled by the merger: Wilson's note of Aug. 29 is the reply that day to Johnson's message of Aug. 26 (XIII, doc. 198 n.3), with the substance of VIII, doc. 103 (cal.1966-08-28.europe-and-the-alliance).
+- Settled by the merger: Spain's May 18 memorandum (XII, doc. 202 n.3) is taken as the terms offered London "last month" (XII, doc. 199, June 18): cal.1966-05.spain to be combined into cal.1966-05-18.spain.
 
 ### Sources not reached
 - The records behind each "To check:" of this patch.

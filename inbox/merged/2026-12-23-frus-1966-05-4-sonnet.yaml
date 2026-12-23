@@ -68,21 +68,6 @@ ops:
       - name:johnson-lyndon-b
 - add:
     entry:
-      id: cal.1966-05-05.pakistan-2
-      when: May 5
-      date: '1966-05-05'
-      thread: pakistan
-      also:
-      - china
-      c: Ayub tells Ambassador McConaughy that there has been and will be no departure from the understandings on Pakistan's relations with China that he reached with Johnson in their Washington talks of Dec. 14 and 15.
-      n: '[FRUS 1964–68, XXV, doc. 338](https://history.state.gov/historicaldocuments/frus1964-68v25/d338) (n.6). Made public: FRUS 1964–68, XXV (2000). To check: telegram 2032 from Karachi, Central Files, POL 15–1 PAK (cited by FRUS 1964–68, XXV, doc. 338 n.6). Names: Ayub, McConaughy, Johnson.'
-      tags:
-      - name:ayub-khan-mohammad
-      - name:mcconaughy-walter-p-jr
-      - name:johnson-lyndon-b
-      - ok:fields-place
-- add:
-    entry:
       id: cal.1966-05-17.pakistan
       when: May 17
       date: '1966-05-17'
@@ -649,7 +634,7 @@ ops:
       - name:smith-ian-douglas
 - add:
     entry:
-      id: cal.1966-05-20.south-asia
+      id: cal.1966-05-20.india
       when: May 20
       date: '1966-05-20'
       thread: india
@@ -1125,7 +1110,7 @@ ops:
       c: 'The same report on programming: the Budget Bureau and Dick Barrett dispute the concept, Barrett for one foreign-affairs system under Assistant Secretaries, the Bureau for agencies planning under State''s review. Crockett and the Bureau propose a summer advisory group under Hitch, with Bell, Rowen, Enthoven, Merchant, Bunker, Stewart Blake, Mosher, Likert and Argyris, backed by Stanford Research Institute, for a system in 1969. The Group to report to Rusk in the fall. Pilot programs, reassessing with alternatives, read like old budget justifications and have not taken hold, save in the Peace Corps; real progress awaits a system that binds the posts.'
       n: '[FRUS 1964–68, XXXIII, doc. 75](https://history.state.gov/historicaldocuments/frus1964-68v33/d75). Made public: FRUS 1964–68, XXXIII (2004). Names: Barrett, Crockett, Hitch, Bell, Rowen, Enthoven, Merchant, Bunker, Blake, Mosher, Likert, Argyris, Rusk.'
       tags:
-      - name:dick-barrett
+      - name:barrett-richard
       - name:crockett-william-j
       - name:hitch-charles-j
       - name:bell-david-e
@@ -1406,3 +1391,12 @@ ops:
     id: cal.1966-05-03.trade
     add:
     - europe-and-the-alliance
+- add-words:
+    id: cal.1966-05-05.pakistan
+    after: end
+    words: Ayub says there has been and will be no departure from the understandings on Pakistan's relations with China that he reached with Johnson in their Washington talks of Dec. 14 and 15.
+    text: '[FRUS 1964–68, XXV, doc. 338](https://history.state.gov/historicaldocuments/frus1964-68v25/d338) (n.6)'
+- also:
+    id: cal.1966-05-05.pakistan
+    add:
+    - china

@@ -10,7 +10,7 @@ No calendar entry cited any of the 30 documents before this patch, so there was 
 
 ## Patch
 
-`inbox/2026-12-23-frus-1966-11-3-sonnet.yaml`: 120 new entries; one thread (sweden); words added to cal.1966-11-15.vietnam (the Tuesday lunch) and cal.1966-10-15.foreign-aid.
+`inbox/2026-12-23-frus-1966-11-3-sonnet.yaml`: 126 new entries (six of them parts split off when the matter in the notes was moved into the lines; no thread: sweden is already in the tree); words added to cal.1966-11-15.vietnam (the Tuesday lunch) and cal.1966-10-15.foreign-aid.
 
 Times are set only where a document gives a clock time or a part of the day. Places marked "Check: the place" are not on the record. Liu and Yang (XXX, 209) are keyed as Liu Chieh and Yang Hsi-kun, with a Check.
 

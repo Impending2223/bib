@@ -26,7 +26,7 @@ The list was made by setting each document and its footnotes beside the lines wr
 | XVI 240 | Jan. 28, 1966 | the Turkish four principles first given | already entered (cal.1966-01-28.cyprus) |
 | XXVIII 255 | 1965 | Souvanna's helicopter request to the Vice President | already entered (cal.1965-10-18.laos) |
 | XIV 177 | Sept. 1966 | Gromyko's statements in the talks with Rusk | already in the tree |
-| XIV 177 | Oct. 4, 1966 | the Soviet outer space proposals | entered (cal.1966-10-04.space-3, new) |
+| XIV 177 | Oct. 4, 1966 | the Soviet outer space proposals | entered (cal.1966-10-04.space, frus-1966-10-1; cited by the merger) |
 
 ## Leads
 
@@ -34,9 +34,13 @@ The list was made by setting each document and its footnotes beside the lines wr
 
 - Unread records behind "To check:" lines: FRUS XVIII doc. 323 (Rusk and Pachachi on the Arab-Israeli problem, Oct. 5); CIA, DDO/IMS Files, Job 78-5505 (memorandum of Nov. 14, 1966); U.N. docs. A/PV.1430 and S/7539.
 - The Rusk-David talk of Oct. 6 has two further parts (Vietnam, Germany) in Conference Files, Lot 67 D 586, CF 85, not printed here; the Péter talk has a trade part (Lot 66 D 347, CF 85).
-- FRUS IX 55 n.4 gives the Foreign Assistance Act amendments as P.L. 89-579, approved Sept. 16, 1966; cal.1966-09-19.foreign-aid dates the signing Sept. 19. Check the number and day against the statute.
+- Settled by the merger from the statutes: the Foreign Assistance Act of 1966 is P.L. 89-583, approved Sept. 19 (80 Stat. 795); FRUS IX 55 n.4 gives P.L. 89-579, Sept. 16. The appropriation, P.L. 89-691, was approved Oct. 15 (80 Stat. 1018); n.2 gives Oct. 5.
 - FRUS XXVII 326 n.6 dates the Department of State Bulletin Oct. 7; the statement is in the issue of Oct. 31, 1966, p. 669.
 
 ## People rows added (sources/people.yaml)
 
 vaclav-david, karel-duda, milan-klusak, abu-asali, sukich-nimmanheminda, kayyali, ivan-i-ippolitov, loginov, werner-marx, etienne-davignon, william-mcafee, fred-green.
+
+## Merger (Dec. 23, 2026)
+
+Folded into other lists' entries: cal.1966-07-08.congo-2 (into cal.1966-07-08.congo), cal.1966-10-04.space-3 (cal.1966-10-04.space), cal.1966-03-25.west-germany-2 (cal.1966-03-25.west-germany), cal.1966-09-28.vietnam-pacification-4 (cal.1966-09-28.vietnam-pacification-3); the Albanian and Arab-Israeli parts of docs 199 and 184 into cal.1966-10-05.albania and cal.1966-10-05.iraq-3. Toncic's Assembly address redated Oct. 5 (cal.1966-10-05.austria-4). The Harmel-Palmer talks filed under congo (cal.1966-10-10.congo-2 to -4), belgium in also.
