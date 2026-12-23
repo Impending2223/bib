@@ -29,7 +29,3 @@ Each reader writes its findings into the work's book-check file (`notes/book-che
 ## Sükhbaatar Square
 
 The Mongolian names now take their marks, so the man is written Su̇khbaatar. One entry names the square in Ulan Bator called after him, "Sükhbaatar Square", which is the square's name in English. Should the square follow the man's spelling? Default meanwhile: the square keeps its English name. Applies to: one entry; `notes/names/russian-romanization.md`. Asked: 2026-12-22.
-
-## White's and Witcover's own reporting
-
-About 140 calendar lines name Theodore White or Jules Witcover as their source ("By Witcover's account."), 108 of them for Robert Kennedy's campaign of 1968, which Witcover travelled with. C27 [10a1] keeps a writer's name in the line only for what the writer did, saw or heard, and calls a journalist's narrative a secondary source. Neither book says, line by line, what its writer saw. Should the names go? Default meanwhile: they go, and the fact is told plainly with the book in the note, except where the writer is a person in the scene (White's talk with Mrs. Kennedy). These lines are mended last. Applies to: the rows for White and Witcover in `notes/leftovers/historians-in-lines.tsv`. Asked: 2026-12-22.
