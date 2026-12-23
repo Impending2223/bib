@@ -3495,3 +3495,22 @@ Undated in the book, for another source:
 
 - Public Papers cites for the Austin speech of Nov. 22, the Nov. 23 mourning proclamation and Kennedy's Sept. 23 letter to Albert Thomas: not read.
 - `cal.1963-11-21.trade-2`: the day the Borisov mission arrived (CQ: Oct. 21); read Ball, 202, 310.
+
+## Gellman, Campaign of the Century, preface and pp. 1-118 (b18-gellman-c-1, merged Dec. 23, 2026)
+
+- p. xv, the book does not date it (vice presidency): Baker's own manner toward Nixon.
+- p. xv, written later, the book does not date it: Baker on Potter's and reporters' loss of skepticism: the writing itself (the remarks are told).
+- p. 32, the book does not date it (Burke, O'Donnell, Salinger, Jacqueline Kennedy): his crutches and brace; the recollections.
+- p. 49, the book does not date it (Reedy, Rowe, Hagerty, Case oral histories): their views of Johnson and Nixon.
+- p. 49, the book does not date it (Nixon oral histories): Johnson as legislative leader and drinker.
+
+- Recollections on pp. 3-59 that the book gives without a date (Sutton, Arnold, Longworth as recalled by Nixon, Saltonstall, Hébert, Trohan, Reedy, Rowe, Hagerty, Case, Nixon's oral histories): tell each once its interview or publication date is read from the source named in the note.
+
+- Nixon's trip (cal.1960-06-20.elections-1960-nixon, -2): Gellman gives June 20 for both North Dakota and St. Louis; the *New York Times* of June 21 and 22, 1960.
+- cal.1960-06-07.elections-1960-rockefeller: Gellman's "Monday, June 7" (June 7 was a Tuesday); the telephone messages, June 7, 1960, Eisenhower Diary, R 26.
+- cal.1960-01-17.elections-1960-nixon-2: the Miami Beach remarks on Kennedy; the note cites a news conference of Jan. 16.
+- cal.1960-06-29.elections-1960-nixon: Robinson's dinner with Nixon and meeting with Kennedy on one day; the schedule of June 29, 1960.
+- cal.1960-06.elections-1960-4: whether Gellman's Sunday-school speech is the Buffalo one; *New York Times*, June 22, 1960.
+
+- Elections of 1960 (cal.1960-05.elections-1960-13): the day of the West Virginia television debate, May 4 by Gellman; the newspapers of May 5, 1960.
+- cal.1961-04-20.republican-party: Gellman dates Kennedy's invitation May 1961; Six Crises 406.

@@ -16,7 +16,7 @@ b18-witcover-res-3 | same | 255-360 | 4 | merged Dec. 22 (80 added)
 b18-witcover-res-4 | same | 361-466 | 4 | merged Dec. 23 (144 added)
 b18-ambrose-2 | `w.ambrose-nixon`, vol. 2 | 11-132 (1963-67) | 20 |
 b18-ambrose-3 | same | 133-245 (1968 to the inauguration) | 20 |
-b18-gellman-c-1, -2, -3 | `w.gellman-campaign-of-the-century` | 1-118; 119-216; 217-323 | 22 | -1 merging; -2 read, to merge; -3 read to 249
+b18-gellman-c-1, -2, -3 | `w.gellman-campaign-of-the-century` | 1-118; 119-216; 217-323 | 22 | -1 merged Dec. 23 (236 added); -2 merging; -3 read to 249
 b18-gellman-a | `w.gellman-president-and-the-apprentice` | from 1960 in chs. 28-34 to the end | 21, 37 |
 b18-farrell | `w.farrell-richard-nixon` | 1960 to the inauguration | 16, 32, 48 |
 b18-aitken | `w.aitken-nixon` | 1960 to the inauguration | the copy prints no page numbers in its text |
@@ -52,3 +52,5 @@ In the folder `1ivc4W2CL2WZCX7zk5PPnEgBV5Dsv_y1r`, beside each PDF, as `<the PDF
 The owner lets every merge go on through the pause; readers and OCR stop. Stopped at a safe point: the readers of CQ Dec. 6, 1963 (`cq-1963-12-a`) and Gellman pp. 217 on (`b18-gellman-c-3`, first mending 217-249); each one's book-check file in its tree says where. To merge, in order: CQ Nov. 29; Gellman 1-118; Gellman 119-216; Witcover 83-170, 171-254; Buchanan 289-end.
 - CQ Dec. 6: entered to p. 2128. This evening's reader begins with what is left on 2110 and 2116-2128: the units the book-check file lists as still to tell, near-pairs, day order, the second look at each page, witnesses, the cite on `cal.1963-12-03.civil-rights-bill` against p. 2118; then 2129-2147.
 - Gellman: 217-249 mended; left there: day order, two adds to compare (`cal.1960-09-30.elections-1960-kennedy`, `cal.1960.elections-1960-nixon-13`), commentary glossed on entries already in; then 250-323.
+- Every *CQ* assignment names `notes/guide/cq-weekly.md` (box scores and Members' scores as data files, race previews by State and race). CQ Dec. 6: the box score of p. 2110 goes to `congress/boxscores/1963-12-06.yaml`; its merger also divides `cal.1963-11-15.elections-1964-15` and `-19` by State and race.
+- Gellman, still to register: the archival witnesses in the notes to pp. 1-59.
