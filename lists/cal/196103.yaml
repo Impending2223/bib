@@ -1910,6 +1910,35 @@ entries:
         - 'w.aapd-1961 no. 78, 369 n.4: 1, 2'
         - 'w.aapd-1961 no. 89, 427-428 nn.21-23: 1, 2'
     tags: [name:adenauer-konrad, a:place:bonn, a:polity:nl, a:place:basel]
+    conflict:
+      - field: n
+        ours: '[FRUS 1961–63, XIV, doc. 9](https://history.state.gov/historicaldocuments/frus1961-63v14/d9) (Mar. 10, 1961). Federal Reserve Board, H.13 releases on FRASER (K–J Adm. II.J). [[w.gavin-gold-dollars-and-power]], 66 (the revaluation, among the German measures Washington pressed for); [[w.aapd-1961]], no. 78, 369 n.4. [[w.aapd-1961]], no. 89, 427-428 nn.21-23. To check: [[w.bundesbank-monatsbericht]] (März 1961); [[w.emminger-d-mark-dollar-wahrungskrisen]]; [[w.doru-kiki-to-1961]]; [[w.coombs-arena-of-international-finance]] (K–J Adm. II.B). Check: Gavin, 66, gives 5 percent, the mark''s rise from 4.20 to 4.00 to the dollar; 4.75 is the dollar''s fall in marks. Names: Adenauer.'
+        theirs: '[FRUS 1961–63, XIV, doc. 9](https://history.state.gov/historicaldocuments/frus1961-63v14/d9) (Mar. 10, 1961). Federal Reserve Board, H.13 releases on FRASER (K–J Adm. II.J). [[w.gavin-gold-dollars-and-power]], 66 (the revaluation, among the German measures Washington pressed for); [[w.akten-zur-auswartigen-politik]], no. 41, 219 n.5. To check: [[w.bundesbank-monatsbericht]] (März 1961); [[w.emminger-d-mark-dollar-wahrungskrisen]]; [[w.doru-kiki-to-1961]]; [[w.coombs-arena-of-international-finance]] (K–J Adm. II.B). Check: Gavin, 66, gives 5 percent, the mark''s rise from 4.20 to 4.00 to the dollar; 4.75 is the dollar''s fall in marks. Names: Adenauer.'
+        base: '[FRUS 1961–63, XIV, doc. 9](https://history.state.gov/historicaldocuments/frus1961-63v14/d9) (Mar. 10, 1961). Federal Reserve Board, H.13 releases on FRASER (K–J Adm. II.J). [[w.gavin-gold-dollars-and-power]], 66 (the revaluation, among the German measures Washington pressed for). To check: [[w.bundesbank-monatsbericht]] (März 1961); [[w.emminger-d-mark-dollar-wahrungskrisen]]; [[w.doru-kiki-to-1961]]; [[w.coombs-arena-of-international-finance]] (K–J Adm. II.B). Check: Gavin, 66, gives 5 percent, the mark''s rise from 4.20 to 4.00 to the dollar; 4.75 is the dollar''s fall in marks. Names: Adenauer.'
+        from: git merge lists/cal/196103.yaml
+      - field: src
+        ours:
+          c: 85e304fc
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d9: 1, 2'
+            - 'w.gavin-gold-dollars-and-power 66: 1'
+            - 'via w.gavin-gold-dollars-and-power 66 n.23: 1'
+            - 'w.aapd-1961 no. 78, 369 n.4: 1, 2'
+            - 'w.aapd-1961 no. 89, 427-428 nn.21-23: 1, 2'
+        theirs:
+          c: 85e304fc
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d9: 1, 2'
+            - 'w.gavin-gold-dollars-and-power 66: 1'
+            - 'via w.gavin-gold-dollars-and-power 66 n.23: 1'
+            - 'w.akten-zur-auswartigen-politik no. 41, 219 n.5: 1, 2'
+        base:
+          c: 85e304fc
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d9: 1, 2'
+            - 'w.gavin-gold-dollars-and-power 66: 1'
+            - 'via w.gavin-gold-dollars-and-power 66 n.23: 1'
+        from: git merge lists/cal/196103.yaml
   - id: cal.1961-03-04.robert-kennedy
     when: Mar. 4
     date: '1961-03-04'
@@ -14198,6 +14227,14 @@ entries:
     c: Bowles tells Menshikov of the decision to release Melekh, to show good will and remove causes of misunderstanding.
     n: 'Department to Moscow, telegram 1786, Apr. 20, [FRUS 1961–63, V, doc. 59](https://history.state.gov/historicaldocuments/frus1961-63v05/d59) (Secret; to Thompson; drafted by McSweeney and Boster, approved by Bowles) and n.2. Made public: FRUS 1961–63, V (1998). To check: memorandum of the Bowles–Menshikov conversation, Mar. 23 (611.61/3–2361; cited by FRUS 1961–63, V, doc. 59 n.2). Names: Bowles, Menshikov, Melekh. Check: the place.'
     tags: [name:bowles-chester, name:menshikov-mikhail, name:igor-y-melekh, polity:ussr]
+  - id: cal.1961-03-23.west-germany
+    when: Mar. 23
+    date: '1961-03-23'
+    thread: west-germany
+    also: [britain, economy]
+    c: Erhard, Etzel, Strauss and Scherpenberg talk with Lloyd, the Chancellor of the Exchequer, on the international payments imbalance; Britain is promised early repayment of £67.5 million of postwar economic aid.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 41, 220 n.7. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Harkort, Drahterlaß Nr. 932, Mar. 25, 1961 (cited by [[w.akten-zur-auswartigen-politik]], no. 41, 220 n.7). Names: Erhard, Etzel, Strauss, Scherpenberg, Lloyd.'
+    tags: [name:erhard-ludwig, name:etzel-franz, name:strauss-franz-josef, name:scherpenberg-albert-h-van, name:lloyd-selwyn]
   - id: cal.1961-03-24.program
     when: Mar. 24
     date: '1961-03-24'
@@ -15746,6 +15783,15 @@ entries:
     c: Klarenaar sums up that pursuing the release looks hopeless for now.
     n: '[[w.aapd-1961]], no. 48, 199 n.7. Made public: [[w.aapd-1961]]. To check: Klarenaar''s summary of Mar. 27, 1961, VS-Bd. 5003 (413); B 150, Aktenkopien 1961, PA/AA (cited by [[w.aapd-1961]], no. 48, 199 n.7). Names: Klarenaar. Check: the place.'
     tags: [name:franz-rudolf-klarenaar]
+  - id: cal.1961-03-27.soviet-union-2
+    when: Mar. 27–29
+    date: '1961-03-27'
+    place: moscow
+    thread: soviet-union
+    also: [africa-algeria-morocco]
+    c: Ahmed Francis is in Moscow, where Kosygin receives him; rumors follow of a Soviet–Algerian cooperation agreement.
+    n: '[[w.ddf-1962]], I, no. 78, 229 and n.4. Made public: [[w.ddf-1962]] (1998). Names: Francis, Kosygin.'
+    tags: [name:ahmed-francis, name:kosygin-aleksei, polity:ussr, polity:dz, place:moscow]
   - id: cal.1961-03-27.africa-algeria-morocco
     when: Mar. 27
     date: '1961-03-27'
@@ -19673,6 +19719,14 @@ entries:
     c: Prado is invited to pay a state visit to the United States.
     n: '[FRUS 1961–63, XII, doc. 413](https://history.state.gov/historicaldocuments/frus1961-63v12/d413) (n.2). Made public: FRUS 1961–63, XII (1996). Names: Prado. Check: the day.'
     tags: [name:prado-y-ugarteche-manuel]
+  - id: cal.1961-03.czechoslovakia
+    when: Mar.
+    date: 1961-03
+    thread: czechoslovakia
+    also: [africa-algeria-morocco, bulgaria]
+    c: Ahmed Francis, the GPRA's finance minister, signs economic cooperation agreements in Prague and Sofia, giving it de facto recognition from both.
+    n: '[[w.ddf-1962]], I, no. 78, 229 n.4, 231. In Prague at the end of March, the protocol on economic collaboration. Made public: [[w.ddf-1962]] (1998). Names: Francis.'
+    tags: [name:ahmed-francis, polity:cs, polity:bg, polity:dz, ok:fields-place]
   - id: cal.1961-03-01.europe-and-the-alliance
     when: Mar. 1
     date: '1961-03-01'

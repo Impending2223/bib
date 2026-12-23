@@ -3976,3 +3976,15 @@ Undated in the book, for another source:
 - The National Planning Association study of U.S. and Latin American economic policies (CQ, 210): not read; `cal.1960-01-31.latin-america`.
 - S. Rept. 1044, Senate Select Small Business Committee's annual report (CQ, 210): not read; `cal.1960-01-28.economy-2`.
 - Joe T. Patterson, "attorney general of Georgia" by CQ, 211: the State whose attorney general testified; `cal.1960-02-01.voting-rights`.
+## Akten zur Auswärtigen Politik 1962, run r02 (aapd-1962-r02, a Sonnet reader, merged Dec. 23, 2026)
+- The "Poodle Blanket" paper and whom it was discussed with (`cal.1961-11-26.berlin-and-vienna`): Paul H. Nitze, *From Hiroshima to Glasnost*, 202-205.
+- The talk with Messmer in New York, Nov. 29, 1961 (`cal.1961-11-29.berlin-and-vienna`): DDF 1961, II, 672-675.
+- Stikker's weighted-vote idea of early 1961 (`cal.1962-01-23.europe-and-the-alliance-2`): Stikker, *Bausteine für eine neue Welt*, 386.
+- Adenauer's letter to Macmillan of Jan. 22, 1962 (`cal.1962-01-22.berlin-and-vienna`): Adenauer, *Briefe 1961-1963*, 80.
+- Strauss's visit of November 1961: Franz Josef Strauß, *Erinnerungen*, 357.
+- The Bundestag's foreign affairs committee on the Soviet memorandum of Dec. 27 (`cal.1962-01-25.west-germany-2`): *Auswärtiger Ausschuss des Deutschen Bundestages 1961-1965*, I, 49-62.
+- The Council of Jan. 17 and the White House talk of Jan. 18, 1962: FRUS 1961-63, XIII, 353-355, and XIV, 767 (XIV, doc. 273, notes on the Berlin meeting of Jan. 18).
+## Documents diplomatiques français, 1962, I, run r03 (ddf-1962-1-r03, a Sonnet reader, merged Dec. 23, 2026)
+- Buron, *Carnets politiques de la guerre d'Algérie* (1965), 191-235, and Malek, *L'Algérie à Évian* (1995), 211-30, on Les Rousses (DDF 1962, I, no. 65, 200 n.1): neither in the series; `cal.1962-02-12.africa-algeria-morocco`.
+- DDF 1961, I, no. 286, and II, no. 54, on the Évian conference and the Lugrin talks (cited by DDF 1962, I, no. 65, 200 n.1), not read: `cal.1961-05-20.africa-algeria-morocco`, `cal.1961-07-20.africa-algeria-morocco`.
+- Which Vance held Central African affairs at State in March 1962: the volume says Cyrus; FRUS 1961-63, XX, doc. 148 has Sheldon B. (persons list): `cal.1962-03-01.congo`.

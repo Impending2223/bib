@@ -4288,9 +4288,20 @@ entries:
     thread: west-germany
     also: [defense]
     part_of: cal.1961-04-09.west-germany
-    c: 'Acheson to Adenauer: a unanimous review, approved by the President, has the U.S. lead broad consultation in the NATO Council, back European integration and British entry to the Six, not help national nuclear forces, and keep OECD coordination; troops and nuclear weapons stay, medium-range missiles to go to sea, faster decisions, stronger conventional forces to raise the nuclear threshold, the MC–70 goals in about five years. Adenauer receives it with complete satisfaction.'
+    c: 'Acheson to Adenauer: a unanimous review, approved by the President, has the U.S. lead broad consultation in the NATO Council, back European integration and British entry to the Six, not help national nuclear forces, and keep OECD coordination; troops and nuclear weapons stay, medium-range missiles to go to sea, faster decisions, stronger conventional forces to raise the nuclear threshold, the MC–70 goals in about five years. Adenauer receives it with complete satisfaction.{1} Acheson also promises that Kennedy will in due course make clear no American forces, atomic weapons included, will leave Europe.{2}'
     n: 'Telegram from the Embassy in Germany to the Department of State, Apr. 10, 1961, [FRUS 1961–63, XIII: Western Europe and Canada, doc. 97](https://history.state.gov/historicaldocuments/frus1961-63v13/d97). [[w.aapd-1961]], no. 103, 479-481. Made public: FRUS 1961–63, XIII (1994). Names: Acheson, Adenauer, Kennedy, Norstad.'
+    src:
+      c: 241d0c05
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d97: 1'
+        - 'w.akten-zur-auswartigen-politik no. 29, 169 n.15: 2'
     tags: [name:acheson-dean-g, name:adenauer-konrad, name:kennedy-john-f, name:norstad-lauris]
+    conflict:
+      - field: n
+        ours: 'Telegram from the Embassy in Germany to the Department of State, Apr. 10, 1961, [FRUS 1961–63, XIII: Western Europe and Canada, doc. 97](https://history.state.gov/historicaldocuments/frus1961-63v13/d97). [[w.aapd-1961]], no. 103, 479-481. Made public: FRUS 1961–63, XIII (1994). Names: Acheson, Adenauer, Kennedy, Norstad.'
+        theirs: 'Telegram from the Embassy in Germany to the Department of State, Apr. 10, 1961, [FRUS 1961–63, XIII: Western Europe and Canada, doc. 97](https://history.state.gov/historicaldocuments/frus1961-63v13/d97). [[w.akten-zur-auswartigen-politik]], no. 29, 169 n.15. Made public: FRUS 1961–63, XIII (1994). Names: Acheson, Adenauer, Kennedy, Norstad.'
+        base: 'Telegram from the Embassy in Germany to the Department of State, Apr. 10, 1961, [FRUS 1961–63, XIII: Western Europe and Canada, doc. 97](https://history.state.gov/historicaldocuments/frus1961-63v13/d97). Made public: FRUS 1961–63, XIII (1994). Names: Acheson, Adenauer, Kennedy, Norstad.'
+        from: git merge lists/cal/196104.yaml
   - id: cal.1961-04-09.berlin-and-vienna
     when: Apr. 9
     date: '1961-04-09'
@@ -17292,6 +17303,13 @@ entries:
       - 1961-04-25T19:00Z
     time_band: evening
     time_zone: Europe/Moscow
+  - id: cal.1961-04-25.west-germany-2
+    when: Apr. 25
+    date: '1961-04-25'
+    thread: west-germany
+    also: [britain, economy]
+    c: By exchanges of notes, early repayment is agreed of £67.5 million to Britain and $587 million to the United States of postwar economic aid.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 41, 220 n.7. Made public: Bulletin 1961, 750. To check: Bulletin 1961, 750 (cited by [[w.akten-zur-auswartigen-politik]], no. 41, 220 n.7).'
   - id: cal.1961-04-25.laos-5
     when: Apr. 25
     date: '1961-04-25'
@@ -17470,6 +17488,50 @@ entries:
           rows:
             - 'w.poole-joint-chiefs-of-staff 189, 195–96: 1'
             - 'w.aapd-1961 no. 125, 566-567: 2'
+        base:
+          c: 8d9dcf5c
+          rows:
+            - 'w.poole-joint-chiefs-of-staff 189, 195–96: all'
+        from: git merge lists/cal/196104.yaml
+      - field: c
+        ours: 'Finletter presents the new policy to the North Atlantic Council: "the US reaffirms its intention to commit five Polaris submarines to NATO," more to follow. Its text, a summary of the NATO policy directive, went to him Apr. 25. He circulates it as a U.S. paper and reports on Apr. 27 that it was generally well received, opening a new stage of NATO talk on strategy.'
+        theirs: 'Finletter presents the new policy to the North Atlantic Council: "the US reaffirms its intention to commit five Polaris submarines to NATO," more to follow. By Walther''s report he said balanced forces were needed, the neglected conventional ones to have priority for now within MC 70, the nuclear fitted to that balance, Polaris making a multilateral MRBM force, still under study, less urgent, and an authority able to decide quickly on releasing and using NATO''s nuclear weapons created.'
+        base: 'Finletter presents the new policy to the North Atlantic Council: "the US reaffirms its intention to commit five Polaris submarines to NATO," more to follow.'
+        from: git merge lists/cal/196104.yaml
+      - field: cuts
+        ours:
+          -
+            - 156
+            - '1'
+          -
+            - 366
+            - '2'
+        theirs:
+          -
+            - 156
+            - '1'
+          -
+            - 489
+            - '2'
+        base: null
+        from: git merge lists/cal/196104.yaml
+      - field: n
+        ours: '[FRUS 1961–63, XIII, doc. 105](https://history.state.gov/historicaldocuments/frus1961-63v13/d105) (Finletter’s presentation, late April). [FRUS 1961–63, XIII, doc. 103](https://history.state.gov/historicaldocuments/frus1961-63v13/d103). [[w.poole-joint-chiefs-of-staff]], 189, 195–96. To check: Telegrams Topol 1526, Apr. 25, and Polto 1501, Apr. 27, 1961, Department of State Central Files (cited by FRUS 1961–63, XIII, doc. 103); [[w.aapd-1961]], no. 125, 566-567. See [[cal.1961-04-20.europe-and-the-alliance]]. Names: Finletter, Norstad.'
+        theirs: '[[w.poole-joint-chiefs-of-staff]], 189, 195–96; [[w.akten-zur-auswartigen-politik]], no. 47, 243 n.13. [[w.akten-zur-auswartigen-politik]], no. 51, 252 n.4. See [[cal.1961-04-20.europe-and-the-alliance]]. Names: Finletter.'
+        base: '[[w.poole-joint-chiefs-of-staff]], 189, 195–96. See [[cal.1961-04-20.europe-and-the-alliance]]. Names: Finletter.'
+        from: git merge lists/cal/196104.yaml
+      - field: src
+        ours:
+          c: fb70efd9
+          rows:
+            - 'w.poole-joint-chiefs-of-staff 189, 195–96: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d103: 2'
+        theirs:
+          c: 9c51a5d7
+          rows:
+            - 'w.poole-joint-chiefs-of-staff 189, 195–96: 1'
+            - 'w.akten-zur-auswartigen-politik no. 47, 243 n.13: 1'
+            - 'w.akten-zur-auswartigen-politik no. 51, 252 n.4: 2'
         base:
           c: 8d9dcf5c
           rows:

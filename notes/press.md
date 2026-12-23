@@ -117,3 +117,14 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1961-05-02 | *The Times* (London) | article | "NATO Under Fire From Inside" | [[w.aapd-1961]], no. 132, 588 n.9 | aapd-1961-4
 1961-05-17 | *Süddeutsche Zeitung* | news report | Hassouna's visit ends | [[w.aapd-1961]], no. 132, 586 n.2 | aapd-1961-4
 1966-04-14 | CBS (Marvin Kalb) | the morning's broadcast | Rusk's statement to the Zablocki subcommittee as evidence China policy is changing; the State Department denies it | FRUS 1964-68, XXX, doc. 139 | frus-1966-04-2
+1961-11-07 | *Süddeutsche Zeitung* | article, p. 6 | the CDU/CSU–FDP coalition agreement printed | AAPD 1962, no. 29, 166 n.8 | aapd-1962-r02
+1961-11-24 | *Süddeutsche Zeitung* | article, p. 1 | Americans hand over a refugee | AAPD 1962, no. 50, 250 n.4 | aapd-1962-r02
+1962-01-05 | *The Times* | article, p. 11 | "Not for NATO": no case for a separate NATO deterrent | AAPD 1962, no. 35, 196 n.15 | aapd-1962-r02
+1962-01-12 | *Die Welt* | article, pp. 1-2 | Stikker with the Chancellor | AAPD 1962, no. 47, 242 n.7 | aapd-1962-r02
+1962-01-22 | *Die Welt* | articles, pp. 2 and 12 | the 90th press and radio ball in West Berlin, Finletter there | AAPD 1962, no. 51, 252 n.2 | aapd-1962-r02
+1962-01-22 | *Frankfurter Allgemeine Zeitung* | article, p. 4 | Italy's coalition breaks despite a confidence vote | AAPD 1962, no. 35, 195 n.12 | aapd-1962-r02
+1962-01-26 | *Frankfurter Allgemeine Zeitung* | article, p. 1 | Berliners angry at the disclosure of an escape route | AAPD 1962, no. 45, 234 n.3 | aapd-1962-r02
+1962-01-26 | *Frankfurter Allgemeine Zeitung* | article, p. 3 | an answer to Moscow expected | AAPD 1962, no. 50, 251 n.9 | aapd-1962-r02
+1962-01-27 | *Die Welt* | article, pp. 1-2 | Mende for ambassadorial talks between Bonn and Moscow | AAPD 1962, no. 50, 251 n.7 | aapd-1962-r02
+1962-01-29 | *Die Welt* | item, p. 2 | Mende: ambassadors not bound to be deaf and dumb | AAPD 1962, no. 50, 251 n.7 | aapd-1962-r02
+1962-01-30 | *Die Welt* | item, p. 4 | Strauss meets Stikker in Paris | AAPD 1962, no. 35, 196 n.14 | aapd-1962-r02
