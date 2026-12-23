@@ -1019,9 +1019,9 @@ entries:
     date: '1960-01-02'
     place: vientiane
     thread: laos
-    c: 'AFP and AP from Vientiane: Laos begins the year without a government but in total calm, helmeted soldiers at a few strategic points of the capital. The King is expected to name a new government on Sunday or Monday. Wholly or partly military, it will probably undo the "neutralist" turn Phoui began after Hammarskjöld''s November visit and align with Thailand''s militant anticommunism. The military chiefs are untroubled by likely reactions in China, North Vietnam and above all Laos, seeing the threats as the surest guarantee of more foreign aid, and count on an appeal to SEATO in grave difficulty.'
-    n: '*Le Monde*, Jan. 3–4, 1960 (a dispatch of Jan. 2, A.F.P., A.P.; typed copy, [file p. 7](https://weburn.kb.se/handskrifter/555/004351555,7000005.pdf#page=7); Hammarskjöld papers, Royal Library, Stockholm). Names: Phoui, Hammarskjöld.'
-    tags: [name:phoui-sananikone, name:hammarskjold-dag, a:place:vientiane, a:polity:la, a:polity:th, a:polity:prc, a:polity:drv]
+    c: 'AFP and AP from Vientiane: Laos begins the year without a government but in total calm, helmeted soldiers at a few strategic points of the capital. The King is expected to name a new government on Sunday or Monday. Wholly or partly military, it will probably undo the "neutralist" turn Phoui began after Hammarskjöld''s November visit and align with Thailand''s militant anticommunism. The military chiefs are untroubled by likely reactions in China, North Vietnam and above all inside Laos, where the rebellion is firmly rooted, seeing the threats as the surest guarantee of more foreign aid, and count on an appeal to SEATO in grave difficulty. It reports a peaceful New Year in the capital.'
+    n: '*Le Monde*, Jan. 3–4, 1960 (a dispatch of Jan. 2, A.F.P., A.P.; typed copy, [file p. 7](https://weburn.kb.se/handskrifter/555/004351555,7000005.pdf#page=7); Hammarskjöld papers, Royal Library, Stockholm). Names: Phoui, Hammarskjöld. The dispatch (file p. 7) is the record: the reactions are feared above all at home. The New Year in the capital, from the same dispatch, is in [[cal.1960-01-02.laos-21]].'
+    tags: [name:phoui-sananikone, name:hammarskjold-dag, a:place:vientiane, a:polity:la, a:polity:th, a:polity:prc, a:polity:drv, name:sounthone]
   - id: cal.1960-01-02.laos-20
     when: Jan. 2
     date: '1960-01-02'
@@ -1060,6 +1060,15 @@ entries:
     c: An African woman is shot dead on a public road in the Grootfontein district, by the account of Kutako and others.
     n: 'U.N. doc. [A/AC.73/3](https://documents.un.org/api/symbol/access?s=A/AC.73/3&l=en&t=pdf), 112 (petition 37, dated Jan. 2, 1960). See [[cal.1960-01-02.africa-2]]. To check: the Grootfontein police record. Check: the day. Names: Kutako.'
     tags: [name:hosea-kutako, ok:fields-time, ok:fields-place]
+  - id: cal.1960-01-02.laos-21
+    when: Jan. 2
+    date: '1960-01-02'
+    place: vientiane
+    thread: laos
+    part_of: cal.1960-01-02.laos-19
+    c: The dance halls of Vientiane are full until dawn on New Year's Eve, resigning ministers beside likely ones in good humour. As another sign that this little palace revolution is peaceful, as the dispatch calls it, former Prime Minister Phoui Sananikone, with Gen. Sounthone Pathammavong, goes to the royal palace to wish the King a happy new year.
+    n: '*Le Monde*, Jan. 3–4, 1960 (a dispatch of Jan. 2, A.F.P., A.P.; typed copy, [file p. 7](https://weburn.kb.se/handskrifter/555/004351555,7000005.pdf#page=7); Hammarskjöld papers, Royal Library, Stockholm). See [[cal.1960-01-02.laos-19]]. Names: Phoui, Sounthone.'
+    tags: [name:phoui-sananikone, name:sounthone, a:place:vientiane]
   - id: cal.1960-01-03.testing
     when: Jan. 3
     date: '1960-01-03'
@@ -2602,8 +2611,13 @@ entries:
     thread: laos
     follows:
       - cal.1960-01-04.laos
-    c: Hammarskjöld, on his African tour, cables Cordier from Brazzaville about the coup in Laos, "I need desperately some basis for decision." His anxiety persists after a reassuring telephone talk with New York from Leopoldville.
-    n: '[[w.urquhart-hammarskjold]], 357–358 (the cable, quoted; the telephone talk). Made public: [[w.urquhart-hammarskjold]] (1972). To check: the cable itself, in the Hammarskjöld papers (Royal Library, Stockholm), which Urquhart cites as unpublished (358 n.91). The order: after [[cal.1960-01-04.laos]], Hammarskjöld''s cable is about the coup announced that day ([[w.urquhart-hammarskjold]], 357–358). Names: Hammarskjöld, Cordier.'
+    c: Hammarskjöld, on his African tour, cables Cordier from Brazzaville about the coup in Laos, "I need desperately some basis for decision." His anxiety persists after a reassuring telephone talk with New York from Leopoldville.{1} For a time he contemplates returning at once to New York.{2}
+    n: '[[w.urquhart-hammarskjold]], 357–358 (the cable, quoted; the telephone talk); [[w.urquhart-hammarskjold]], 357 (the return contemplated). Made public: [[w.urquhart-hammarskjold]] (1972). To check: the cable itself, in the Hammarskjöld papers (Royal Library, Stockholm), which Urquhart cites as unpublished (358 n.91). The order: after [[cal.1960-01-04.laos]], Hammarskjöld''s cable is about the coup announced that day ([[w.urquhart-hammarskjold]], 357–358). Names: Hammarskjöld, Cordier.'
+    src:
+      c: 8fa94ce5
+      rows:
+        - 'w.urquhart-hammarskjold 357–358: ?'
+        - 'w.urquhart-hammarskjold 357: 2'
     tags: [name:hammarskjold-dag, name:cordier-andrew-w, polity:la]
     aliases: [cal.1960-01-04.laos-25]
   - id: cal.1960-01-05.vietnam-hanoi-9
@@ -13926,7 +13940,7 @@ entries:
     place: rawalpindi
     thread: south-asia
     c: Naim of Afghanistan and Ayub meet at Rawalpindi. By Qadir's later account, Naim did not discuss "Pushtunistan" frankly. Ayub and Qadir gave him several openings on economic matters, the railway spur above all; he did not take them, saying only that he hoped existing agreements would be carried out, and could name none not being kept. Qadir was pleased with the atmosphere.
-    n: '[FRUS 1958–60, XV, doc. 156](https://history.state.gov/historicaldocuments/frus1958-60v15/d156) and n.2 (Rountree''s telegram of Feb. 11 giving Qadir''s account; the talks of Jan. 11; three lines not declassified). Made public: FRUS 1958–60, XV (1992). See [[cal.1960-01-10.south-asia-4]]. Names: Naim, Ayub, Qadir.'
+    n: '[FRUS 1961–63, XIX, doc. 11](https://history.state.gov/historicaldocuments/frus1961-63v19/d11) (Ayub to Harriman, Mar. 20, 1961, reviewing his talks with Naim of January 1960 ''along lines previously reported''). Made public: FRUS 1961–63, XIX (1996). [FRUS 1958–60, XV, doc. 156](https://history.state.gov/historicaldocuments/frus1958-60v15/d156) and n.2 (Rountree''s telegram of Feb. 11 giving Qadir''s account; the talks of Jan. 11; three lines not declassified). Made public: FRUS 1958–60, XV (1992). See [[cal.1960-01-10.south-asia-4]]. Names: Naim, Ayub, Qadir.'
     tags: [name:naim-sardar-mohammad, name:ayub-khan-mohammad, name:qadir-manzur, a:polity:af, a:place:rawalpindi]
   - id: cal.1960-01-11.laos-3
     when: Jan. 11
@@ -24294,8 +24308,12 @@ entries:
     date: '1960-01-23'
     place: vientiane
     thread: laos
-    c: 'Tuomioja, with Jakhelln and Gaillard, makes a first courtesy call on Defense Minister Phoumi Nosavan, whom the local paper calls the cabinet''s star. Phoumi is highly satisfied with the border: Phong Saly is much better than four months ago, with Lao army units facing DRV units at the frontier west of Dien Bien Phu, and Sam Neua somewhat better. He says 628 persons, mostly young, were forcibly taken from the northern frontier of Sam Neua to Vietnam for Pathet Lao indoctrination as far back as early December; a reportedly mild protest letter went to the DRV last week, with no reply.'
+    c: 'Tuomioja, with Jakhelln and Gaillard, makes a first courtesy call on Defense Minister Phoumi Nosavan, whom the local paper calls the cabinet''s star. Phoumi is highly satisfied with the border: Phong Saly is much better than four months ago, with Lao army units facing DRV units at the frontier west of Dien Bien Phu, and Sam Neua somewhat better. He says 628 persons, mostly young, were forcibly taken from the northern frontier of Sam Neua to Vietnam for Pathet Lao indoctrination as far back as early December; a reportedly mild protest letter went to the DRV last week, with no reply.{1} The protest, over events of early December, had waited on poor communications and the government crisis.{2}'
     n: 'Tuomioja to Hammarskjöld, Vientiane, Jan. 29, 1960 (Hammarskjöld papers, Royal Library, Stockholm), [para. 1](https://weburn.kb.se/handskrifter/555/004351555,7000018.pdf#page=3) (file p. 3; "on 23 January"). Names: Tuomioja, Jakhelln, Phoumi Nosavan, Gaillard. Check: Gaillard''s name entry.'
+    src:
+      c: 6ddc4b59
+      rows:
+        - 'https://weburn.kb.se/handskrifter/555/004351555,7000018.pdf#page=3: 1, 2'
     tags: [name:tuomioja-sakari-severi, name:carl-j-jakhelln, name:phoumi-nosavan, a:polity:pathet-lao, name:john-p-gaillard]
   - id: cal.1960-01-23.laos-7
     when: Jan. 23
@@ -24378,8 +24396,12 @@ entries:
     date: '1960-01-23'
     thread: laos
     also: [united-nations]
-    c: 'Raschid Ibrahim, deputy executive secretary of ECAFE, in comments on the Tuomioja Report: the Five-Year Plan 1959–64 to be reviewed in its light, the aid agencies, chiefly the United States, to indicate likely amounts, and all development and the annual budgets geared to the Plan.'
+    c: 'Raschid Ibrahim, deputy executive secretary of ECAFE, in comments on the Tuomioja Report: the Five-Year Plan 1959–64 to be reviewed in its light, the aid agencies, chiefly the United States, to indicate likely amounts, and all development and the annual budgets geared to the Plan.{1} The comments also ask priorities, firmer forecasts of resources, each project judged for economic merit and technical feasibility and costed at present prices; the Plan may be changed from time to time, but before any spending, and the budgets must rest on it.{2}'
     n: 'Zellweger to Hammarskjöld, Vientiane, Jan. 14, 1961 (letter, in French), [file p. 6](https://weburn.kb.se/handskrifter/559/004351559,7000009.pdf#page=6) (quoting the comments of Jan. 23, 1960) (Hammarskjöld papers, Royal Library, Stockholm). Names: Raschid Ibrahim, Tuomioja. Check: the comments themselves not seen.'
+    src:
+      c: 6801fb14
+      rows:
+        - 'https://weburn.kb.se/handskrifter/559/004351559,7000009.pdf#page=6: 1, 2'
     tags: [name:raschid-ibrahim, name:tuomioja-sakari-severi, a:polity:us]
   - id: cal.1960-01-23.africa-2
     when: By Jan. 23
@@ -32279,3 +32301,33 @@ entries:
     c: After the death sentence, Herter and Ambassador Jones tell Subandrio of their concern at its severity and the harm its execution might do U.S.–Indonesian relations.
     n: 'Memorandum from Rusk to Kennedy, [FRUS 1961–63, XXIII, doc. 153](https://history.state.gov/historicaldocuments/frus1961-63v23/d153) (enclosure, paragraph 4). Made public: FRUS 1961–63, XXIII (1994). Names: Herter, Jones, Subandrio. Check: the days and places.'
     tags: [name:herter-christian-a, name:jones-howard-p, name:subandrio]
+  - id: cal.1960.latin-america-5
+    when: '1960'
+    date: '1960'
+    place: washington
+    thread: latin-america
+    c: Assistant Secretary Rubottom tells the House Foreign Affairs Committee that the U.S. told the Bolivian Government it could not put its money into the development program and the U.S. would not put in its own.
+    n: 'Memorandum from Schlesinger to Kennedy, [FRUS 1961–63, X–XII, microfiche supp., doc. 2](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d2) (para. III and n.2 (Mutual Security Act of 1960: Hearings, 86 Cong., 2 Sess., 847)) To check: the hearings, 847. See [[cal.1961-03-03.latin-america]]. Names: Rubottom. Check: the day.'
+    tags: [name:rubottom-roy-r-jr]
+  - id: cal.1960.indonesia-3
+    when: 1960, about March
+    date: '1960'
+    at: before 1960-03
+    thread: indonesia
+    c: Australia takes the position that it will not interfere with any arrangement on West New Guinea that the Dutch and the Indonesians reach by peaceful means.
+    n: 'Telegram From the Embassy in Indonesia to the Department of State, [FRUS 1961–63, XXIII, doc. 150](https://history.state.gov/historicaldocuments/frus1961-63v23/d150) (para. 5, "about year ago") Made public: FRUS 1961–63, XXIII (1994). See [[cal.1961-03-03.indonesia]]. Check: the day, "about a year" before Mar. 3, 1961; who spoke.'
+  - id: cal.1960.south-asia-2
+    when: 1960, fall
+    date: '1960'
+    at: before 1960-10
+    thread: south-asia
+    c: Daud sends a large group of tribesmen across the Durand Line in an attempt to keep influence in the tribal areas of Pakistan. They are slaughtered in ambush by the Pakistanis, a great loss of face for Daud and a serious challenge to his remaining head of government.
+    n: 'Telegram from the Embassy in Afghanistan to the Department of State, [FRUS 1961–63, XIX, doc. 9](https://history.state.gov/historicaldocuments/frus1961-63v19/d9) (telegram 859, Mar. 14, 1961, 1 p.m.; Secret; Priority; also sent Niact to Tehran for Harriman; repeated to Moscow, Karachi and London; Department of State, Central Files, 689.90D/3–1461; para. 5) Made public: FRUS 1961–63, XIX (1996). See [[cal.1961-03-14.south-asia]], [[cal.1960-09-23.south-asia-5]]. Check: whether this is the Bajaur fighting of [[cal.1960-09-23.south-asia-5]]. Names: Daud. Check: the season''s days and the day: the telegram says "last fall"; whether the Afghan government sent them or the entry should say Daud''s; the place of the ambush.'
+    tags: [name:daud-mohammed]
+  - id: cal.1960.south-asia-3
+    when: 1960, after the ambush
+    date: '1960'
+    at: before 1960-11
+    thread: south-asia
+    c: Pakistan follows up quickly, stationing political agents and para-military personnel throughout the tribal area and bringing it for the first time under effective control by any government; activity largely stops in winter.
+    n: 'Telegram from the Embassy in Afghanistan to the Department of State, [FRUS 1961–63, XIX, doc. 9](https://history.state.gov/historicaldocuments/frus1961-63v19/d9) (telegram 859, Mar. 14, 1961, 1 p.m.; Secret; Priority; also sent Niact to Tehran for Harriman; repeated to Moscow, Karachi and London; Department of State, Central Files, 689.90D/3–1461; para. 5) Made public: FRUS 1961–63, XIX (1996). See [[cal.1960.south-asia-2]]. Check: the days: the telegram gives none beyond "quickly" and the winter; the season''s days.'

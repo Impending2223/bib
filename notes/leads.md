@@ -583,7 +583,7 @@ CQ Weekly Report, 1968-06-07:
 - cal.1961-02-03.indonesia-2: Pauker's three Rand papers (RM-2619-RC, RM-2637-RC, D-8448) not read; rand.org.
 - cal.1961-03-18.laos: the full memorandum of the Laos conversation, Central Files, 751J.00/3-1861, not printed.
 - cal.1961-03-18.soviet-union-3: the printed text breaks off at "perhaps the w" (V, doc. 47); the rest of Gromyko's remark.
-- cal.1961-03-16.congo-6: Hammarskjöld's letter to Stevenson of Mar. 12 (FRUS 1961-63, XX, doc. 49, of list 3) is not in the calendar; Tabs A-G of XXV, doc. 164 are not printed.
+- cal.1961-03-16.congo-6: Tabs A-G of XXV, doc. 164 are not printed.
 
 
 ### The building trades (Nov. 4, 2026; inbox/2026-11-04-building-trades.yaml)
@@ -2683,3 +2683,23 @@ Not found in the calendar; each from memory, to be found in a source before it i
 ### Sources not reached
 
 - cal.1960-09-28.laos-2: who the "Gen. Sing" at Luang Prabang is; left untagged.
+
+## FRUS of Mar. 1-6, 11-15 and 21-25, 1961 (frus-1961-03-1, -3, -5, merged Dec. 23, 2026)
+
+### Sources not reached
+
+- List 1 (frus-1961-03-1): Dayal, *Mission for Hammarskjöld*, 224-225 (a telegram from Hammarskjöld); who "Chiriboga" (X, doc. 52) and "Fernandes" (XIII, doc. 324) are; Embtel 2154 (XXIII, doc. 143) and the New Guinea seven-point program; what Rubottom means by the "Palacios triumph and UCRI defeats" in the last two Argentine elections; the unprinted attachments listed under Read.
+- List 3: Embassy telegrams 652 and 653 from Tegucigalpa (doc. 141 notes); telegrams 1186 Phnom Penh, 1509 and 526 Athens, 1895 Leopoldville, 1770 to USUN, 3513 Rome, 1533 Karachi, Topol 1296, Nusup 1083, despatch 422, letter I-18109/61, the Jan. 30 COCOM memorandum (460.509/2-161): registered as witnesses, not held.
+- List 3: Identities and keys not settled: Abbas, Lubuma, Gbenye, Manzikala, Weregemere, Vanni, Pelen, Mulliken, Bacon, Sheppard, Moore, Garst, Reilly, Marshall; Jones of doc. 13 (Deputy Under Secretary for Administration, not G. Lewis Jones).
+- List 3: Documents 206 and 93 named in notes were not read.
+- List 5: Who the DCI of the Barnes checklist is, Marshall, Hughes, Newman and Weiss's first names (VII-IX supp. 371), Maffitt, Dumontet, Abbas, the British and French Ambassadors of Mar. 21: names the pages do not give.
+- List 5: The days of: Quadros's exchange reform approval by the IMF; the Moscow lifting of censorship; Salazar's departure; the Berle meetings with Haitian exiles; the Ayub-Nehru talks in London; Harriman's talk with Daud in Rome; the New Democratic Party's founding and the Assembly's vote on the aid agreement.
+- List 5: Whether Mar. 21 (Kennan's call) is right: the memorandum is dated Mar. 22 and says "yesterday".
+- List 5: X-XII supp. docs. 49 and 249: the volume page for the Made-public year.
+- List 5: Witnesses: the central-file and lot-file records named in the notes are open ("not held"); none is registered beyond the document rows, which gives the printed FRUS text as the copy.
+
+## Laos, 1960 sample (hammarskjold-sample, merged Dec. 23, 2026)
+
+### Sources not reached
+
+- cal.1960-12-11.laos-2: Keesing's, 17976 (six planes, four howitzers).
