@@ -2828,3 +2828,24 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - Congo: the place of the Brown memorandum is not given (cal.1966-01-28.congo, "Check: the place").
 - Space: the Enke letter of Jan. 21 from Paris (FRUS XXXIV, doc. 124 n.2; not found) and the economic study (n.3; not found).
 - Foreign aid: Rusk's Jan. 31 memorandum's attachments in the Perkins Committee file, Johnson Library, NSF box 17 (not read).
+
+## FRUS reading list 1966-02-1 (frus-1966-02-1, both readers, merged Dec. 23, 2026)
+
+- The unprinted records named in the footnotes, in the witness file and in the entries' "To check".
+- The Gronouski letter in the Exdis file that XXX 124 answers, and the day of his first meeting with Wang.
+- XXX 124: the names "Wang" and "Sir George" (given no further).
+- Entries with a "Check" for a day or place to be settled from other records.
+- Embtel 2195 (Jan. 31, Djakarta): cited in doc. 190; not in the copy. A copy is needed.
+- McGhee telegram 2343 (Feb. 4): cited in the McGhee run; not read.
+- The Secretary-General's four-power guarantee text, USUN 3340: cited in doc. 222; not read.
+- Stephanopoulos "dark forces" speech (undated, Sept. 1965 context): cited in the Cyprus note (doc. 223); the date is unknown.
+- Wilson–Kaunda agreement of Feb. 15: referred to in doc. 529; the text is not in the copy.
+- Canadian warhead agreement texts: cited by doc. 114; not read.
+- Gronouski first-meeting report and eavesdropping report: cited by doc. 124; not found in the copy.
+- Deptel 629 (Feb. 3): cited in doc. 222.
+- Embtel 858: cited in doc. 222.
+- Hopson remarks: named in the India doc. 289; not in the copy.
+- Humphrey's trip to Delhi: the date is not given in the copy.
+- The Eban/Stephanopoulos Acheson plan of 1964: cited in the Cyprus doc. 223; not read.
+- Johnson's Jan. 31 message text (to De Gaulle): cited in doc. 67; not in the copy.
+- CIA Research Memorandum 0483/66 (cited as "To check" in the Jan. 5 Vietnam entry): not read.

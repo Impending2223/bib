@@ -51,3 +51,7 @@ New people rows (sources/people.yaml, end of file): james-linen, ali-reza, bob-n
 ## Days touched
 
 Mar. 5, 7, 8, 9, 10, 11, 12, 14, 17, 18, 19, 22, 28; Apr. 4, 7; July 14, 16 (the calendar). The libya entries sit in the africa-wheelus thread (no libya thread exists).
+
+## Merger (Dec. 23, 2026)
+
+Paired with the Sonnet patch by document. Kept as entries: `cal.1966-03-05.middle-east` (Tripoli's request), `cal.1965-12-16.trade-2` and `cal.1966-01-13.trade` (the cereals draft and comments, moved from farm), and new `cal.1964-04-15.trade` (the cereals agreement). The other adds of this patch told units the Sonnet entries tell: taken out, their ledger claims released, what they or the text had besides put in as `add-words` on those entries. Witness rows that repeated the Sonnet file's records were taken out. The libya and ghana thread adds of the Sonnet patch were taken out (both threads are in the tree).
