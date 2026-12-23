@@ -3908,3 +3908,8 @@ Undated in the book, for another source:
 ### Dates and facts not settled
 - The day of Gromyko's speech at the Twenty-third Congress: `cal.1966-04.soviet-union`.
 - The day C. K. Yen was elected Vice President: `cal.1966.taiwan`.
+## CQ Weekly Report, Feb. 5, 1960 (Sonnet and Haiku readers, merged Dec. 23, 2026)
+- CED, *Paying for Better Public Schools* (Feb. 1, 1960; CQ, 194): not read; `cal.1960-02-01.school-aid`.
+- The National Planning Association study of U.S. and Latin American economic policies (CQ, 210): not read; `cal.1960-01-31.latin-america`.
+- S. Rept. 1044, Senate Select Small Business Committee's annual report (CQ, 210): not read; `cal.1960-01-28.economy-2`.
+- Joe T. Patterson, "attorney general of Georgia" by CQ, 211: the State whose attorney general testified; `cal.1960-02-01.voting-rights`.
