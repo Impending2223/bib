@@ -105,7 +105,7 @@ Not open (borrow-only on archive.org, or not online), ranked by the calendar's c
 11. Caro, *The Passage of Power* (none): 24; Herring, *The Secret Diplomacy of the Vietnam War* (none): 21 (the Pentagon Papers' negotiating volumes: Check whether NARA's 2011 release holds them, VI.C).
 12. Would settle leads rather than check cites: Bain and Parris, *Convention Decisions and Voting Records* (2d ed. 1973; borrow: every convention roll call by State); CQ, *National Party Conventions, 1831–1972* (borrow: the apportionments); the *Congressional Staff Directory*, 1965, 1967, 1969 (in copyright; the subcommittees of the 89th–91st); the *Military Balance*, 1959–68 (borrow); Thayer, *War Without Fronts* (borrow: the body count by month); New York's *Legislative Manual*, 1965–66 (borrow: 32 New York Checks); the *Pennsylvania Manual*, 1963–68 (borrow: 14); Guthman and Shulman, *Robert Kennedy in His Own Words* (borrow: the oral history's dates).
 
-- ***CQ Weekly Report*, the issues the Drive lacks** (the eighth session's list, Dec. 22, 2026): Aug. 12, 19 and 26, 1960; every regular issue of 1962 (only the supplements of May 4, Oct. 5 and Oct. 26 are there); January to October 1963. Folder "Congressional Quarterly". The reading, in sequence, comes to a stop at the end of 1961 without them.
+- ***CQ Weekly Report*, the issues the Drive lacks** (the eighth session's list, Dec. 22, 2026): Aug. 5 (nos. 32-35; its supplement alone is there), 12, 19 and 26, 1960; every regular issue of 1962 (only the supplements of May 4, Oct. 5 and Oct. 26 are there); January to October 1963. Folder "Congressional Quarterly". The reading, in sequence, comes to a stop at the end of 1961 without them.
 
 ## Not mapped
 
