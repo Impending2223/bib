@@ -20,7 +20,7 @@ All 21 documents of the list, whole, footnotes included: 98, 135, 208, 270, 128,
 ## Passed over
 
 - Truman's letter to King Abdul Aziz, Oct. 31, 1950; Eisenhower's letters to King Saud and his meeting with Faisal, Sept. 1957 (doc. 270): outside the span, C10 and C3.
-- The Keeny cover memorandum of June 10, 1966, transmitting Foster's note on the Dobrynin talk (doc. 136 n.1): its only content is the transmittal; the talk itself is entered from doc. 137.
+- The Keeny cover memorandum of June 10, 1966, transmitting Foster's note on the Dobrynin talk (doc. 135 n.1): its only content is the transmittal; the talk itself is entered from doc. 137.
 - The Syria and Soviet Union discussion at the June 8 IRG meeting (doc. 271): printed only as a bracketed note in the copy ("[Here follows discussion of Syria and the Soviet Union.]"); nothing printed to enter.
 - Ayub's promise in Washington (doc. 348): the Washington visit of December 1965 is told at cal.1965-12-14.india-and-china; this is the same promise.
 - The Kennedy letter of Oct. 25, 1962 to Faisal and the press conference of May 8, 1963 (doc. 270): the calendar tells the press conference at cal.1963-05-08.middle-east; the October 1962 letter is in the calendar's 1962 entries.
@@ -57,5 +57,11 @@ All 21 documents of the list, whole, footnotes included: 98, 135, 208, 270, 128,
 
 ## Register and people
 
-- Rows added to `sources/people.yaml`: felix-elizalde (Félix Elizalde), william-p-yarborough (William P. Yarborough), knowlton (Knowlton), swarup (Swarup). Four rows; each is a man no other source holds under a fuller name.
+- Rows added to `sources/people.yaml`: felix-elizalde (Félix Elizalde), william-p-yarborough (William P. Yarborough), swarup (Swarup). The knowlton row was taken out at the merge: he is Winthrop Knowlton (`knowlton-winthrop`, held in the Executive roster).
 - Existing keys used for forms met in the copy (no row added): alsogaray-julio-r (Julio Alsogaray), davies-rodger-p (Rodger Davies), kirnassovsky-boris-y (Kirnassovsky).
+
+## Merger (Dec. 23, 2026)
+
+- The patch was paired with the Sonnet patch by document: 50 of its 51 adds told units the Sonnet entries tell and were taken out (ledger claims dropped), as were its add-words on 1966-01 and 1966-05-11 economy and 1966-03-23 Saudi Arabia. Kept: cal.1966-06-09.testing-npt, cut to Keeny's debrief. Added: add-words for what the Sonnet entries lacked.
+- "WW" (doc. 319) is Eric Wyndham White (persons list, FRUS 1964-68, IX): the lead on the name is closed. Chou's words of May 10 and Kennedy's instruction of March 1963 are told by the Sonnet patch's add-words; the Memorial Day speech by cal.1966-05-30.vietnam-5.
+- Leads naming this patch's dropped entries (-2, -3 ... ids) now belong to the Sonnet patch's entry of the same document.

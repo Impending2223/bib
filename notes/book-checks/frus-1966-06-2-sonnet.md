@@ -54,4 +54,4 @@ Rows for the unprinted records the footnotes cite are in `inbox/witnesses/2026-1
 - Shaw, Rafi, Pugliese, Swarup: given names to be found.
 
 ### New threads
-- None added. `latin-america-argentina` is not in the tree: the Argentina entries are filed under `latin-america`.
+- None added. The Argentina entries are filed under `latin-america-argentina` (moved at the merge).
