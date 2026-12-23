@@ -2,6 +2,10 @@
 
 Patch: `inbox/2026-12-22-frus-1966-05-2-haiku.yaml`. Witnesses: `inbox/witnesses/2026-12-22-frus-1966-05-2-haiku.yaml`. People rows added to `sources/people.yaml`: Aleksey Nestorenko, U Thant, Daris Jhabvala, Bill Hall, Edmund Getzin, Alexander I. Zinchuk.
 
+## Merger (Dec. 23, 2026)
+
+Paired with the Sonnet patch by document. Every `add` of this patch told a unit a Sonnet entry tells, and was taken out, its further matter now `add-words`, `names`, `check` and `to-check` ops, its ledger claim released; units of the text that neither reader told are among the `add-words`. Its witness rows that doubled a Sonnet row, and the row for the editorial note (doc. 74), taken out. Entry ids named above in this note are the reader's and no longer exist.
+
 ## The copy
 
 The texts file `texts/1966-05-2.txt` (FRUS 1964–68, the document text with its footnotes, 26 documents). No page offset. Cited by volume, document and footnote.

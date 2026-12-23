@@ -2880,3 +2880,10 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - XIV, doc. 152: the days of the Sinyavsky-Daniel trial (cal.1966-02-14.soviet-union-culture).
 - Kintner's appointment: the announcement (cal.1966-02-27.transition-and-staff).
 - Identities not settled: Ambassador Alireza at Cairo, Kurzman, Minister Ton, McGuire of the Paris Embassy.
+
+## FRUS reading list 1966-03-1 (frus-1966-03-1, both readers, merged Dec. 23, 2026)
+
+- The unprinted records the documents' notes name are in the witness registry, not held.
+- The press secretary Robert H. Fleming is tagged `fleming-robert-h`, whose frus-names rows show a vice consul at Accra and a governor of the Canal Zone: whether one key holds more than one man wants a look.
+- XXVIII, doc. 227 is dated Mar. 23, 1966, not Mar. 2 as `notes/frus-reading/1966-03-1.tsv` lists it.
+- Identities not settled: General Ma of the Lao air force (cal.1966-03-23.laos); Barrett of State (XXXIII, doc. 62; cal.1966-03-08.transition-and-staff-3); the Chinese ambassador Wang's full name (cal.1966-03-04.china).

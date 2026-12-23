@@ -1,0 +1,21 @@
+patch: frus-1966-03-1-merger
+by: 'merger of frus-1966-03-1, Dec. 23, 2026: a long line split (C7)'
+ops:
+- add:
+    entry:
+      id: cal.1966-03-02.foreign-aid-2
+      when: Mar. 2
+      date: '1966-03-02'
+      thread: foreign-aid
+      also:
+      - latin-america
+      place: paris
+      part_of: cal.1966-03-02.foreign-aid
+      c: The group's report cites a recent National Industrial Conference Board study and proposes no general study of investment climates, and no further study of the Inter-American Development Bank's access to capital markets; it recalls ADELA, set up by private American, Japanese and European investors for private enterprise in Latin America, and says the group has invited the Business and Industry Advisory Committee, the OECD Development Centre, the World Bank and the IMF to part of its deliberations.
+      n: 'Report by the Development Assistance Committee''s Ad Hoc Group on Private Investment, [FRUS 1964–68, IX, doc. 117](https://history.state.gov/historicaldocuments/frus1964-68v09/d117). Made public: FRUS 1964–68, IX (1997). See [[cal.1966-03-02.foreign-aid]].'
+- edit:
+    id: cal.1966-03-02.foreign-aid
+    base: a9587a7f
+    kind: reword
+    set:
+      c: 'The OECD Development Assistance Committee''s ad hoc group on private investment reports for the Mar. 11 committee meeting: an expert group on private-capital statistics, seeking better knowledge of investment''s economic impact; a pilot survey of firms'' technical assistance; consultative groups to weigh private investment; investment conferences for the Development Centre and business council to try; exchanges on donor finance institutions; the U.S. investment catalogue endorsed; incentives to be reviewed; a continuing working party.{1} It also turns down two studies, recalls ADELA and names the bodies it has invited.{2}'

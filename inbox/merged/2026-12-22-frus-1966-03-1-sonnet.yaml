@@ -362,16 +362,6 @@ ops:
       - name:johnson-lyndon-b
 - add:
     entry:
-      id: cal.1965-12-19.france
-      when: Dec. 19
-      date: '1965-12-19'
-      thread: france
-      c: De Gaulle re-elected President of France on the second ballot.
-      n: 'Circular Telegram from the Department of State to All NATO Missions, [FRUS 1964–68, XII, doc. 55](https://history.state.gov/historicaldocuments/frus1964-68v12/d55) (n.3). Names: de Gaulle.'
-      tags:
-      - name:de-gaulle-charles
-- add:
-    entry:
       id: cal.1966-03-03.france
       when: Mar. 3
       date: '1966-03-03'
@@ -566,20 +556,6 @@ ops:
       - name:pahlavi-mohammed-reza
       - name:nasser-gamal-abdel
       - name:mcnaughton-john-t
-- add:
-    entry:
-      id: cal.1966-01-20.middle-east-iran-arms
-      when: Jan. 20
-      date: '1966-01-20'
-      thread: middle-east-iran-arms
-      also:
-      - middle-east-iran-oil
-      place: tehran
-      c: Meyer reports the Shah's private conversations on arms and oil.
-      n: 'Telegram from the Embassy in Iran to the Department of State, [FRUS 1964–68, XXII, doc. 121](https://history.state.gov/historicaldocuments/frus1964-68v22/d121) (nn.4–5 (Embtels 1040, 1041)). Made public: FRUS 1964–68, XXII (1999). To check: Embtel 1040, DEF 19–9 U.S.-IRAN, and Embtel 1041, PET 6 IRAN, Jan. 20, 1966 (cited by FRUS 1964–68, XXII, doc. 121 nn.4–5). See [[cal.1966-03-02.middle-east-iran-arms]]. Names: Meyer, Pahlavi. Check: what each says.'
-      tags:
-      - name:meyer-armin-h
-      - name:pahlavi-mohammed-reza
 - add:
     entry:
       id: cal.1966-03-02.philippines
@@ -931,7 +907,7 @@ ops:
       id: cal.1966-03-04.south-asia
       when: By Mar. 4
       date: '1966-03-04'
-      thread: south-asia
+      thread: india
       also:
       - india-and-china-food
       c: 'India''s Congress Party convention: delegates from the food-short states, outnumbering the surplus ones about three to one, demand the food zones be abolished; leaders nearly lose control. Kamaraj reprimands Subramaniam for agreeing with an American firm on a fertilizer plant and for letting foreign investors price and market fertilizer, later partly retracting; Subramaniam holds his ground and at one time threatens to resign.'
@@ -944,7 +920,7 @@ ops:
       id: cal.1966-03-04.south-asia-2
       when: By Mar. 4
       date: '1966-03-04'
-      thread: south-asia
+      thread: india
       also:
       - india-and-china-food
       place: kerala
@@ -1535,6 +1511,7 @@ ops:
       - name:georgios-vagenas
       - name:papadopoulos-george
       - name:dimitrios-stamatelopoulos
+      - name:georgios-papadopoulos
 - add:
     entry:
       id: cal.1964.greece
@@ -1559,6 +1536,7 @@ ops:
       - name:papadopoulos-george
       - name:grigorios-spandidakis
       - name:papandreou-george
+      - name:georgios-papadopoulos
 - add:
     entry:
       id: cal.1966-02-23.greece
@@ -1614,7 +1592,7 @@ ops:
       - name:pahlavi-mohammed-reza
 - add:
     entry:
-      id: cal.1966-02-02.middle-east-iran-arms
+      id: cal.1966-02-02.middle-east-iran-arms-2
       when: Feb. 2
       date: '1966-02-02'
       thread: middle-east-iran-arms
@@ -1822,7 +1800,7 @@ ops:
       - name:barrett
 - add:
     entry:
-      id: cal.1966-03-09.transition-and-staff
+      id: cal.1966-03-09.transition-and-staff-2
       when: Mar. 9
       date: '1966-03-09'
       thread: transition-and-staff
@@ -1933,10 +1911,9 @@ ops:
       id: cal.1966-03-02.middle-east
       when: By Mar. 2
       date: '1966-03-02'
-      thread: middle-east
+      thread: egypt
       also:
       - foreign-aid
-      - egypt
       c: The United States resumes aid to Nasser's Egypt though Nasser has put off withdrawing from Yemen.
       n: 'Telegram from the Embassy in Iran to the Department of State, [FRUS 1964–68, XXII, doc. 121](https://history.state.gov/historicaldocuments/frus1964-68v22/d121). See [[cal.1966-03-02.middle-east-iran-arms-2]]. Names: Nasser. Check: the day.'
       tags:
@@ -1987,6 +1964,7 @@ ops:
       - name:papadopoulos-george
       - name:alexandros-natsinas
       - name:nikolaos-farmakis
+      - name:georgios-papadopoulos
 - add:
     entry:
       id: cal.1965.greece
@@ -2099,3 +2077,17 @@ ops:
 - check:
     id: cal.1966-03-02.transition-and-staff
     text: 'Check: the day of Taylor''s briefing, the announcement being given as Mar. 4.'
+- add-words:
+    id: cal.1965-12-19.france
+    after: end
+    words: The election is won on the second ballot.
+    text: '[FRUS 1964–68, XII, doc. 55](https://history.state.gov/historicaldocuments/frus1964-68v12/d55) (n.3)'
+- add-words:
+    id: cal.1966-01-20.middle-east-iran-arms
+    after: end
+    words: Meyer reports the Shah's private conversations on arms and oil.
+    text: '[FRUS 1964–68, XXII, doc. 121](https://history.state.gov/historicaldocuments/frus1964-68v22/d121) (nn.4–5)'
+- to-check:
+    id: cal.1966-01-20.middle-east-iran-arms
+    add:
+    - Embtel 1041 from Tehran, PET 6 IRAN, Jan. 20, 1966 (cited by FRUS 1964–68, XXII, doc. 121 n.5)

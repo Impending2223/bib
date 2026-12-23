@@ -2,6 +2,10 @@
 
 The copy: the full text with footnotes of the 26 documents of `notes/frus-reading/1966-05-2.tsv` (May 6-11, 1966), in `1966-05-2.txt` of the readers' texts (from `sources/frus-text/`); no page offset; cited by volume, document and footnote. All 26 read whole.
 
+## Merger (Dec. 23, 2026)
+
+The `india` add taken out (the thread is in the tree). Claimed also by frus-1966-05-1-sonnet and telling the same unit, so taken out and given as additive ops on that id: cal.1966-05-09.space, cal.1966-05-11.space, cal.1966-05-04.middle-east-iran-arms. Claimed also by another list and telling another unit, renamed: cal.1966-05-06.middle-east-iran-arms to -3, cal.1966-04-28.united-nations (frus-1966-04-4) to -5, cal.1966-05-12.space (frus-1966-05-3) to -3. The May 5 closing session with Mehta (doc. 336 n.3) moved from cal.1966-05-06.india-3 to cal.1966-05-04.india. Long lines split, the parts `part_of` their sitting's entry. Ids named above that the merger took out or renamed are the reader's.
+
 ## Cites already made (C29)
 
 None: no document of the list was cited in the calendar.
