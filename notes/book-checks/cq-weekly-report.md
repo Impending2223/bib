@@ -61,11 +61,7 @@ issue | Drive id of the text
 1960-11-11 | `1O0Wvm0quAS2ccP4K4qqwVmWrHcQl-EXk`
 1960-11-18 | `1QQR5uI8BpXk2U4i94PsS-kPfB61wPQQf`
 1960-11-25 | `1tiCYBBMyfSxLg6JGZBZEYAFxU4ONz0_k`
-<<<<<<< HEAD
 1960-12-02 | `12cCdgwRVGV5jXEXm_Pxzu1mz_fpIBSlE` (the ninth session's; a second, `1hedpj4C67d6R0iKjaoRZcTVcmfuBqH8C`, was uploaded a few minutes after it)
-=======
-1960-12-02 | `12cCdgwRVGV5jXEXm_Pxzu1mz_fpIBSlE`
->>>>>>> origin/claude/readings-9-from-2026-12-23
 1960-12-09 | `1w4jPUZpUlMucE_3X1TfmqJ2vdddJpoMM`
 1960-12-16 | `1hmtn27ha-rjosylcIWXJK1vwpTC87WPH`
 1960-12-23 | `1xvso0RoD1H2vQVPgnGJs_5N0PbrKv9Et`
@@ -79,12 +75,6 @@ issue | Drive id of the text
 1961-02-17 | `1gK_sl6Z6zokcXSgQ1IaLrvdX0jkwpUSz`
 1961-02-24 | `16IOUIEdwdCsBwTrpgkRHa3bEIm69EP_2`
 1961-03-03 | `1gpr4ZrU5Z8FLNdw_WrRJdVolpRdZY9Hu`
-<<<<<<< HEAD
-
-## Read
-
-Whole, by a Sonnet and three Haiku readers, their findings in `cq-weekly-report-<date>.md`: Jan. 1, 8 and 15, 1960.
-=======
 1961-03-10 | `1WtB_X9b7cH3sJL28TKKPNzQElMNzzydU`
 1961-03-17 | `1T26ASG7ROS1moHa0MdqX-XiI-cIjY34b`
 1961-03-24 | `11gTIO3vh3l-d0hXkUMHkwUefW90PnFpU`
@@ -93,7 +83,10 @@ Whole, by a Sonnet and three Haiku readers, their findings in `cq-weekly-report-
 ## Read
 
 Whole, by a Sonnet and three Haiku readers, their findings in `cq-weekly-report-<date>.md`: Jan. 1 and 8, 1960.
->>>>>>> origin/claude/readings-9-from-2026-12-23
+
+## Read
+
+Whole, by a Sonnet and three Haiku readers, their findings in `cq-weekly-report-<date>.md`: Jan. 1, 8 and 15, 1960.
 
 Before that, by the run jan-1960-names: Jan. 15, p. 91; Jan. 29, p. 140. Left: every other page of both issues (contents and thumbnails seen only to find the pages; no unit taken from them). The Morton statement that begins at the foot of p. 140 runs onto p. 141 and is left with it.
 

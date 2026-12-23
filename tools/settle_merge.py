@@ -120,8 +120,9 @@ def main():
         with open(f, "w", encoding="utf-8") as fh:
             fh.write(both(f, s))
         git("add", f)
+    hand = [":!" + f for f in filter(None, git("diff", "--name-only", "--diff-filter=U").split("\n"))]
     split_ids(theirs)
-    git("add", "-u", "lists", "sources", "notes", "inbox")
+    git("add", "-u", "--", "lists", "sources", "notes", "inbox", *hand)      # a file left by hand stays unmerged
     return left
 
 
