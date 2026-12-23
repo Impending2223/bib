@@ -3253,6 +3253,12 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - Phelan on the Hughes loan, *The Reporter*, 1960 (598-99): the article and its date.
 - Greenfield's phrase, *The Reporter*, 1960 (569), and Kennedy's landslide joke (587): no day.
 - The newspapers and papers Ambrose's notes cite for 1960-62: not read.
+
+## CQ Weekly Report, Nov. 8, 1963 (cq-1963-11-b, Sonnet reader, merged Dec. 23, 2026)
+
+- The Oct. 31 news conference entries: add the Public Papers cites (1963 volume).
+- `cal.1963-10-31.defense`, the Senate's Oct. 22 passage of H.R. 6500: CQ's $43,608,000 difference; check the figure.
+- District of Columbia matters have no thread (entries under states-and-cities), nor federal administrative procedure (under transition-and-staff): threads to propose.
 ### FRUS 1961, the uncited documents of Apr. 19-21 (notes/frus-reading/1961-04-5.tsv; patches `2026-12-22-frus-1961-04-5-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
 - Sukarno's Washington talks, Apr. 24-25 (`cal.1961-04-20.indonesia` tells the visit as planned): FRUS 1961-63, XXIII, after doc. 169.
 - The tabs to Bowles's memorandum on the visit (XXIII, doc. 168 n.1): not printed.
