@@ -3840,3 +3840,22 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - Nehru's Lok Sabha figures sum to about 1.2 million rupees against the headline's 120,000 (Feb. 12, 4; Lok Sabha debates, Feb. 9): `cal.1960-02-09.india-4`.
 ### Names not settled
 - The author of the Senate Foreign Relations Committee's Africa study, not named on the page; the reader remembers, unchecked, that Northwestern's head of African studies was Melville Herskovits: `cal.1960-02-01.africa-3`.
+## The Ideological Commissions book, printed pp. 222–383 (ideol-1, Dec. 23, 2026; [[w.ideologicheskiye-komissii-tsk-kpss]])
+- Unpublished speeches of the Dec. 24 and 26, 1962 sittings: Govorov (cal.1962-12-24.soviet-union), Starikov and Kazakova (cal.1962-12-26.soviet-union): RGANI f. 72, op. 1, d. 3, as the book's footnotes give the leaves.
+- p. 255 and n.2: the propaganda resolution is given as of Dec. 30, 1959, and as Jan. 9, 1960 (cal.1960-01-09.soviet-union-17): check against the CPSU resolutions volume.
+- p. 236 n.: the Secretariat date of the book-trade resolution is printed as May 31, 1961, beside a 1960 publication (cal.1960-05-31.soviet-union): check against the archive list.
+- *Voprosy ideologicheskoi raboty* (Moscow, 1961), 293–95: the text of the Smena resolution of Jan. 6, 1960 without items 3–6 (cal.1960-01-06.soviet-union-10): not held.
+- p. 376: Ilyichev's "recently adopted" cinema resolution (cal.1962-12-26.soviet-union-20): not the Mar. 6, 1963 one of note 57; note 44's of 1962 is likely.
+- p. 379 n.25: the Polytechnic Museum poetry evenings resume "in the 1960s": wanted, a source dating it.
+- p. 375: Stravinsky's visit to Leningrad (cal.1962-12-26.soviet-union-19): wanted, its day.
+- p. 353: the Moscow group at Leningrad the stenogram names "Андрей Никонов, Бюргер" (cal.1962-12-26.soviet-union-8) is not identified.
+- Press pieces dated from the book's notes and not read: Katsman, *Pravda*, Dec. 16, 1962; Averchenko's feuilleton, *Pravda*, Dec. 21; Bogoslovsky and L'vov, *Komsomol'skaya pravda*, Nov. 2; Kassil, *Pravda*, Nov. 18; the young people's letter, *Komsomol'skaya pravda*, Dec. 21.
+## The Ideological Commissions book, printed pp. 384–525 (ideol-2, Dec. 23, 2026; [[w.ideologicheskiye-komissii-tsk-kpss]])
+- Unprinted speeches and the Jan. 24, 1964 papers (not in the TsKhSD fund, 459 n.): RGANI f. 72, op. 1, d. 16 (Nov. 27–28, 1963), d. 20 (the draft speech and memorandum; "Iskusstvo i narod"), d. 25 (the unedited stenogram of May 1964).
+- The day of Ilyichev's June 1963 plenum report (cal.1963-06-21.soviet-union; 457 n.3 gives June 21, the plenum sat June 18–21): the plenum stenogram.
+- *Pravda*, Nov. 20 and 27 and Dec. 1, 1963 (457–58 notes): not read.
+- *Oktyabr'*, 1963, no. 2 (Zubkov on Tovstonogov's *Gore ot uma*); the Secretariat decision of May 14, 1963 on the Literary Institute (458 n.23); Hardy in *Ogonek*, 1963, no. 43, and *Teatr*, 1963, no. 5: not held.
+- The ban on the film *Prinimayu boy* (Mikaelyan), said on Nov. 28, 1963 to be days old: the body and date.
+- The Warsaw theatre congress of Surkov's account (439–445): the International Theatre Institute's record.
+- Rozov's *Dorogi* at the Mossovet Theater with the minister Popov (409) and Panfyorov's one staged play (425): no year given.
+- Films named at the sittings and not dated: Karl Formen's *Pobediteli* (1963), the *Fitil'* journal.
