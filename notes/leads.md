@@ -2905,3 +2905,21 @@ Not found in the calendar; each from memory, to be found in a source before it i
 
 - "Professor Rostow" in Norstad's account of the Acheson group (p. 270): which Rostow; [[cal.1961-02-26.europe-and-the-alliance-5]].
 - No row and no tag for Illies (C. Illies & Co., Hamburg): the volume gives no first name.
+
+### De Gaulle, *Lettres, notes et carnets*, tome 10, January to June 1966 (patches `2026-12-23-lnc-10-1966-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
+
+#### To check
+
+- Whether de Gaulle's account of Johnson's message of Dec. 29, 1965 (the editor's n.10) is of the message FRUS 1964-68, III, doc. 278 n.3 says went to Paris as telegram 2899: [[cal.1965-12-31.vietnam]] was added to on that footing.
+- The letters of Jan. 5 and Feb. 5, 1966 to Johnson and the reply the *Discours et messages* volume dates Feb. 9 ([[cal.1966-02-09.france]]): perhaps one unit.
+- The editor's note to the letter of Apr. 27, 1965 (Mar. 10, 1966, for leaving the integrated organization), cited on [[cal.1966-03-07.europe-and-the-alliance]]: in the 1965 part, not reread.
+- Struye, "président du Sénat belge", is tagged as Paul Struye; the chronology gives no first name ([[cal.1966-03-25.europe-and-the-alliance]]).
+- Captain Henri Cailliau: identity against a family source.
+
+#### Witnesses
+
+- The editor's notes name copies of handwritten letters (nn.34, 37-39), a typed text with manuscript changes (n.51) and a procès-verbal with changes (n.53). The Haiku reader's report names a witness file of five rows; it did not reach this tree.
+
+#### Threads
+
+- Wanted: Belgium ([[cal.1966-03-25.europe-and-the-alliance]]) and Luxembourg ([[cal.1966-01-08.europe-and-the-alliance]]).
