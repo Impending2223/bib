@@ -2,7 +2,8 @@
 import os, datetime
 TODAY = datetime.date.today().isoformat()
 import sys,json,glob,os
-S = os.environ['CQ_DIR']  # the working folder: readers/, assign/, cq/ocr/ (cq_ocr.py's output); d=sys.argv[1]; notes=sys.argv[2:]
+S = os.environ['CQ_DIR']  # the working folder: readers/, assign/, cq/ocr/ (cq_ocr.py's output)
+d=sys.argv[1]; notes=sys.argv[2:]
 R='/home/user/bib/inbox/'
 son=f'inbox/{TODAY}-cq-{d}-sonnet.yaml'
 hk=[f'inbox/{os.path.basename(p)}' for p in sorted(glob.glob(R+f'{TODAY}-cq-{d}-*-haiku.yaml'))]
