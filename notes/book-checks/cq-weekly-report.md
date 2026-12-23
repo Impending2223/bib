@@ -36,10 +36,22 @@ issue | Drive id of the text
 1960-05-13 | `1-8Me6-hMfYyn1yQtgOkDsgghmwwNJhX8`
 1960-05-20 | `1g2VBrPlocAxxjV53ZaR-lRmRiVYpCePt`
 1960-05-27 | `1u0Z_1Xz2GmK-7z-jQD8HtoKKtPL3rlGb`
+1960-06-03 | `1D6jF5NPkHReEtb6bBRzMHW63f6WCF1bt`
+1960-06-10 | `1TRclmnYgt8QXqTpo6CuF093OR70a_yTf`
+1960-06-17 | `1aV1wkI_91Kw5uspEzwXZzb6l2LBODabO`
+1960-06-24 | `18PXx2D5xjiPubQeE4AvQn2iv20xuXKul`
+1960-06-24-2 | `1ZC9e9XW0Wv8LS91WhL48K1wWRteaikFT`
+1960-07-01 | `1rbAToeVRjGSETYMAqe0fcPQok7N7nTsF`
+1960-07-08 | `1xUVzP-u3LtKEoEhobNS8OjGabVaWHJj7`
+1960-07-15 | `1QpepHGbJp3zMP71N2YMy965rlIHewMYj`
+1960-07-22 | `16ky5wb30przPezs-rZe8c5DhB_umnWEy`
+1960-07-29 | `1KnjSuFi9TRFU3UnDjC1F3S_QM847qehZ`
 
 ## Read
 
-Jan. 15, p. 91; Jan. 29, p. 140. Left: every other page of both issues (contents and thumbnails seen only to find the pages; no unit taken from them). The Morton statement that begins at the foot of p. 140 runs onto p. 141 and is left with it.
+Whole, by a Sonnet and three Haiku readers, their findings in `cq-weekly-report-<date>.md`: Jan. 1, 1960.
+
+Before that, by the run jan-1960-names: Jan. 15, p. 91; Jan. 29, p. 140. Left: every other page of both issues (contents and thumbnails seen only to find the pages; no unit taken from them). The Morton statement that begins at the foot of p. 140 runs onto p. 141 and is left with it.
 
 ## Cites checked (C29)
 

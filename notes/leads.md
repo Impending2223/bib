@@ -2793,3 +2793,19 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - The "Organisation des États" condemnation of Cuba the chronology dates July 28 (p. 478): which body and resolution.
 - The Abwehr documents, the Delouvrier note of July 27, Debré's letter of Nov. 25 and Boislambert's of Aug. 4: witnesses registered, not read.
 - The dossier behind de Gaulle's note to Tricot on a child named "de Gaulle" (p. 394 n.1): not in the copies read; `cal.1960-09.france-2`.
+
+## CQ Weekly Report, Jan. 1, 1960 (cq-1960-01-01, Sonnet and Haiku readers, merged Dec. 23, 2026)
+
+### Sources not reached
+
+- National Education Association, *Estimates of School Statistics, 1959-60*, the source of the $5,160 teacher salary (CQ, Jan. 1, 1960, 18-20; `cal.1960-01-01.school-aid-5`): not read, not in the series' files.
+
+### To settle
+
+- The House at the opening of the session: CQ (1) gives 281 D, 153 R, 3 vacancies; `cal.1960-01-06.congress` has 280-153-4 (a Check there).
+- The election to succeed Alvin R. Bush: CQ (1) gives April 4; `cal.1960-04-26.specials` has Apr. 26 (a Check there).
+- Lleras Camargo's state visit: CQ (ii) gives Apr. 5-14; `cal.1960-04-05.latin-america` has Apr. 5-8 (a Check there).
+
+### No calendar home
+
+- The 86th Congress's membership rosters as the session opened (CQ, Jan. 1, 1960, 2-4): `congress/` and `committees.yaml` cover the 87th-93rd only; the owner to say whether the 86th is added.
