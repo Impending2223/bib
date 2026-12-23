@@ -3505,3 +3505,21 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - cal.1962-04-02.west-germany: Sulzberger, *The Last of the Giants*, 866-869, and *New York Times*, Apr. 4 and 7, 1962, p. 4.
 - cal.1962-03-19.berlin-and-vienna-3: General von Butler to the Defence Ministry, message 169, Mar. 19, 1962 (no. 132, 634, in the text): no witness edge, as the text gives no note.
 - The Schäfer of no. 152 (Ministerialdirektor, Interior) is tagged hans-schafer on the volume's index of persons alone: a second look.
+
+## Documents diplomatiques français, 1962, I, docs. 130-149 (ddf-1962-1-r06, merged Dec. 23, 2026)
+
+### Checks
+
+- no. 130, 427 n.3 gives Thompson's talks with Gromyko on Jan. 2 and 12; the calendar has the second on Jan. 11.
+- nos. 130 (427 n.3) and 140 (452 n.1) differ on the days of the Rusk-Gromyko talks at Geneva: the second omits Mar. 13.
+- no. 140, 457 prints that the Soviets have a multinational nuclear force in view; the sense may be that the Soviets have the Western plan in view.
+- no. 146, 475 prints "Hoang Van Lao" for the colonel in charge of the Thompson plan.
+- no. 133, 437 n.2 dates the American aid cut Jan. 16; cal.1962-01-10.laos has the cash payments resumed on Jan. 10. To be reconciled.
+
+### Sources to reach
+
+- *Le Monde*, May 5, 1962, pp. 1 and 6 (Stikker's press conference of May 3).
+- *Pravda*, May 3, 1962, on Germany and Berlin.
+- La Documentation française, Articles et documents no. 01245, May 24, 1962 (the Franco-Moroccan communiqué of May 11).
+- Gromyko's speech to the Supreme Soviet, Apr. 24, 1962.
+- no. 146, 475: "Hoang Van Lao" (the line keeps the printed form); identify the colonel.
