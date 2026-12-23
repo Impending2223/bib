@@ -18,7 +18,8 @@ one=f'''- Patch: `{son}` (one Sonnet reader, the whole issue). The source: *CQ W
 body=two if hk else one
 txt=f'''## Assignment
 
-{body}- Every `cite` carries `on:`, the words of the line the page supports, or `on: date`.
+{body}- Threads made since most of these patches were written: `lobbying` (registrations, spending, the law on lobbyists), `veterans`, `social-security` (old-age, survivors and disability insurance; public assistance stays in `welfare`, medical care for the aged where the calendar has it). Before the merge, set them in the patch as the `thread` of its adds on those matters (the thread they had goes to `also` where it still fits); ids stay. Entries already in the calendar keep their thread.
+- Every `cite` carries `on:`, the words of the line the page supports, or `on: date`.
 - A fact the two readers give differently is looked up on the page image, and the line told as the page prints it: text `{S}/cq/ocr/{d}/pages/NNNN.txt` (PDF page), image `pdftoppm -f N -l N -r 96 -png {S}/cq/ocr/{d}/copy.pdf {S}/img/m{d}/p` (make the directory). {off}
 - Flags of kind duplicate are settled one by one, by comparing the two entries whole (`./bib show A B C` takes several ids; `./bib resolve ID --take keep`, or `combine`); no clearing of all at once. Where the calendar already told the event from another source, the CQ entry is combined into it.
 - After the last merge run `python3 tools/survey/cq_tidy.py` (it drops a cite printed twice running).

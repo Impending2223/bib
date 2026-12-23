@@ -61,7 +61,12 @@ entries:
     date: '1960-04-01'
     thread: legislatures
     c: Census Day. The Eighteenth Decennial Census, its count as of this date. One household in four asked the longer questions.
-    n: '[Proclamation 3337](https://www.presidency.ucsb.edu/documents/proclamation-3337-eighteenth-decennial-census) (Mar. 15, 1960). See [[cal.1960-03-15.legislatures]].'
+    n: '[Proclamation 3337](https://www.presidency.ucsb.edu/documents/proclamation-3337-eighteenth-decennial-census) (Mar. 15, 1960). [[w.cq-weekly-report]], Feb. 12, 1960, 223. See [[cal.1960-03-15.legislatures]].'
+    src:
+      c: 7245bf3d
+      rows:
+        - 'https://www.presidency.ucsb.edu/documents/proclamation-3337-eighteenth-decennial-census: all'
+        - 'w.cq-weekly-report Feb. 12, 1960, 223: date'
   - id: cal.1960-04-01.defense
     when: Apr. 1
     date: '1960-04-01'
@@ -668,6 +673,18 @@ entries:
     c: Questions in the House of Commons on the Washington leak, on Macmillan's return; by his account the leak makes a flurry at the time but does no real harm.
     n: '[[w.macmillan-pointing-the-way-1959]], 315 (Macmillan''s account: "occasioned questions in the House of Commons on my return"). To check: Hansard. The order: after [[cal.1960-04-01.european-community-2]] and [[cal.1960-04-01.european-community-4]], questions on the printed accounts. Names: Macmillan. Check: the day and the questioners.'
     tags: [name:macmillan-harold]
+  - id: cal.1960-04-01.elections-1960-primaries
+    when: Apr. 1
+    date: '1960-04-01'
+    place: washington
+    thread: elections-1960-primaries
+    c: The District of Columbia closes filing for the Presidential primary.{1}
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 344. [[w.cq-weekly-report]], Mar. 11, 1960, iii.'
+    src:
+      c: '55725058'
+      rows:
+        - 'w.cq-weekly-report Mar. 4, 1960, 344: 1'
+        - 'w.cq-weekly-report Mar. 11, 1960, iii: 1'
   - id: cal.1960-04-01.congress
     when: Apr. 1
     date: '1960-04-01'
@@ -1350,9 +1367,26 @@ entries:
     date: '1960-04-02'
     thread: elections-1960-primaries
     also: [congress]
-    c: California and Iowa close filing for the Congressional primary.
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. Check: that it took place as announced.'
+    c: California and Iowa close filing for the Congressional primary.{1}
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. [[w.cq-weekly-report]], Mar. 11, 1960, iii. Check: that it took place as announced. Check: CQ Weekly Report, Mar. 11, 1960, iii, gives California''s Congressional filing as closing Apr. 1 and 2, varying by locale.'
+    src:
+      c: ef2e7f96
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 53: 1'
+        - 'w.cq-weekly-report Mar. 11, 1960, iii: 1'
     tags: [state:ca, state:ia]
+  - id: cal.1960-04-02.republican-party
+    when: Apr. 2–5
+    date: '1960-04-02'
+    place: washington
+    thread: republican-party
+    c: A Republican Women's Conference is to meet in Washington.{1} It is to be held at the Sheridan Park Hotel, Apr. 2–5.{2}
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, iii. [[w.cq-weekly-report]], Mar. 11, 1960, iii.'
+    src:
+      c: 5c43f727
+      rows:
+        - 'w.cq-weekly-report Mar. 4, 1960, iii: 1'
+        - 'w.cq-weekly-report Mar. 11, 1960, iii: 1, 2'
   - id: cal.1960-04-02.testing
     when: Apr. 2
     date: '1960-04-02'
@@ -2185,7 +2219,12 @@ entries:
     thread: elections-1960-primaries
     also: [congress]
     c: Maine closes filing for the Congressional primary.
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. Check: that it took place as announced.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. [[w.cq-weekly-report]], Mar. 11, 1960, iii. Check: that it took place as announced.'
+    src:
+      c: 9bfb3ff1
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 53: all'
+        - 'w.cq-weekly-report Mar. 11, 1960, iii: date'
     tags: [state:me]
   - id: cal.1960-04-04.testing-2
     when: Apr. 4
@@ -2211,7 +2250,7 @@ entries:
     place: wisconsin
     thread: elections-1960-primaries
     c: 'Wisconsin primary.{1} Republican: Nixon, unopposed.{2} Democratic: Kennedy over Humphrey, 476,024 to 366,753, 56.5 percent.{3}'
-    n: 'CQ Guide 6th (2010) 404. [[w.humphrey-education-of-a-public-1976]], 209, 211 (Humphrey carries four of the ten districts); [[w.solberg-hubert-humphrey]], 207 (Kennedy 56 percent, six of ten districts); [[w.sorensen-kennedy]], 137 (Kennedy''s win; 56 percent); [[w.mann-walls-of-jericho]], 265–66 (Kennedy 56 percent, Humphrey 43); [[w.white-making-of-the-president]], 94–95 (the primary; 56 per cent); [[w.caro-passage-of-power]], 84 (Kennedy wins Wisconsin, Apr. 5; his margin over Humphrey not decisive, the vote from four Catholic districts, Humphrey''s from four Protestant; not the figures); [[w.gifford-center-cannot-hold]], 43 (Rockefeller "completely ignored by Wisconsin voters in April"; not the vote or Humphrey); [[w.obrien-no-final-victories]], 65 (Kennedy 56.5 per cent and six of the ten congressional districts; not Humphrey''s vote, the totals or the Republican side). Check: Solberg gives 474,024 (207). See [[cal.1960-03-08.elections-1960]]. Names: Humphrey, Kennedy, Nixon.'
+    n: 'CQ Guide 6th (2010) 404. [[w.humphrey-education-of-a-public-1976]], 209, 211 (Humphrey carries four of the ten districts); [[w.solberg-hubert-humphrey]], 207 (Kennedy 56 percent, six of ten districts); [[w.sorensen-kennedy]], 137 (Kennedy''s win; 56 percent); [[w.mann-walls-of-jericho]], 265–66 (Kennedy 56 percent, Humphrey 43); [[w.white-making-of-the-president]], 94–95 (the primary; 56 per cent); [[w.caro-passage-of-power]], 84 (Kennedy wins Wisconsin, Apr. 5; his margin over Humphrey not decisive, the vote from four Catholic districts, Humphrey''s from four Protestant; not the figures); [[w.gifford-center-cannot-hold]], 43 (Rockefeller "completely ignored by Wisconsin voters in April"; not the vote or Humphrey); [[w.obrien-no-final-victories]], 65 (Kennedy 56.5 per cent and six of the ten congressional districts; not Humphrey''s vote, the totals or the Republican side); [[w.cq-weekly-report]], Feb. 12, 1960, 225. [[w.cq-weekly-report]], Mar. 11, 1960, iii (the date). Check: Solberg gives 474,024 (207). See [[cal.1960-03-08.elections-1960]]. Names: Humphrey, Kennedy, Nixon.'
     src:
       c: 1288842d
       rows:
@@ -2224,6 +2263,8 @@ entries:
         - 'w.caro-passage-of-power 84: 1, 3'
         - 'w.gifford-center-cannot-hold 43: ?'
         - 'w.obrien-no-final-victories 65: 1'
+        - 'w.cq-weekly-report Feb. 12, 1960, 225: date'
+        - 'w.cq-weekly-report Mar. 11, 1960, iii: 1'
     tags: [primary:1960-04-05, name:humphrey-hubert-h, name:kennedy-john-f, name:nixon-richard-m, a:place:wisconsin]
     time_range:
       - 1960-04-06T02:00Z
@@ -2452,7 +2493,7 @@ entries:
     place: washington
     thread: latin-america-colombia
     c: Lleras Camargo, President of Colombia, is to make an official visit to Washington, Apr. 5–8, reaching Miami Apr. 4.{1} He spends Apr. 5–8 in Washington in official talks with Eisenhower and other U.S. officials.{2}
-    n: '[FRUS 1958–60, V, microfiche supp., doc. CO–27](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/co_d27) (editorial note). Statements by the President and President Lleras Following Their Discussions, [1960–61 Pub. Papers 340](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=392) (Apr. 8, 1960: "During his four-day visit President Lleras addressed a Joint Meeting of Congress" and conferred with the Vice President, the Secretary of State and members of the Senate Foreign Relations Committee). [FRUS 1958–60, V, microfiche supp., doc. CO–25](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/co_d25) (memorandum of Mar. 25, "Problem"; n.2, citing the editorial note, doc. CO–27); [FRUS 1958–60, V, microfiche supp., doc. CO–26](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/co_d26) (Miami, Apr. 4). Check: CQ, Jan. 1, 1960, ii, listed the state visit for Apr. 5–14. See [[cal.1960-03-25.latin-america]]. FRUS 1958–60, V, microfiche supp., doc. CO–27, gives the visit as made, Apr. 5–8. Names: Lleras Camargo, Eisenhower.'
+    n: '[FRUS 1958–60, V, microfiche supp., doc. CO–27](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/co_d27) (editorial note). Statements by the President and President Lleras Following Their Discussions, [1960–61 Pub. Papers 340](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=392) (Apr. 8, 1960: "During his four-day visit President Lleras addressed a Joint Meeting of Congress" and conferred with the Vice President, the Secretary of State and members of the Senate Foreign Relations Committee). [FRUS 1958–60, V, microfiche supp., doc. CO–25](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/co_d25) (memorandum of Mar. 25, "Problem"; n.2, citing the editorial note, doc. CO–27); [FRUS 1958–60, V, microfiche supp., doc. CO–26](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/co_d26) (Miami, Apr. 4). [[w.cq-weekly-report]], Mar. 11, 1960, iii (the visit to the United States, Apr. 5–14). Check: CQ, Jan. 1, 1960, ii, listed the state visit for Apr. 5–14. See [[cal.1960-03-25.latin-america]]. FRUS 1958–60, V, microfiche supp., doc. CO–27, gives the visit as made, Apr. 5–8. Names: Lleras Camargo, Eisenhower.'
     src:
       c: 72c1dbc9
       rows:
@@ -2460,6 +2501,7 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/co_d25: 1'
         - 'https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/co_d26: 1'
         - 'https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/co_d27: 2'
+        - 'w.cq-weekly-report Mar. 11, 1960, iii: date'
     tags: [name:lleras-camargo-alberto, name:eisenhower-dwight-d, a:polity:co, a:place:washington, a:place:miami]
   - id: cal.1960-04-05.china-economy
     when: Apr. 5
@@ -2874,6 +2916,14 @@ entries:
     c: Phoumi Nosavan tells Zellweger and Gaillard no more Lao are reported taken to the DRV for subversive training since last fall's report of 628, and a mild letter of complaint drew no reply. His map marks areas of insecurity from Luang Prabang to Attopeu, densest in the south, with least activity between Phongsaly and Sam Neua and where Sam Neua meets Xieng Khouang. Gaillard notes unverified reports, from non-Lao sources, that the Army, finding villages deserted, has sometimes burned them as dissident.
     n: 'Gaillard, notes on interview with Phoumi Nosavan, Apr. 5, 1960, enclosure 2 to Zellweger to Hammarskjöld, Vientiane, Apr. 8, 1960 ([file p. 12](https://weburn.kb.se/handskrifter/555/004351555,7000031.pdf#page=12); Hammarskjöld papers, Royal Library, Stockholm). See [[cal.1960-04-05.laos]]. Names: Phoumi Nosavan, Zellweger, Gaillard.'
     tags: [name:phoumi-nosavan, name:zellweger, name:john-p-gaillard, a:polity:drv]
+  - id: cal.1960-04-05.defense-2
+    when: Apr. 5–7
+    date: '1960-04-05'
+    place: washington
+    thread: defense
+    also: [congress, economy]
+    c: A Senate Small Business subcommittee on government procurement is to hold hearings on Defense Department policies.
+    n: '[[w.cq-weekly-report]], Mar. 11, 1960, iii.'
   - id: cal.1960-04-05.elections-1960-nixon
     when: Apr. 5
     date: '1960-04-05'
@@ -6232,6 +6282,13 @@ entries:
     c: '*Nhan Dan*, *Thu Do Hanoi* and *Thoi Moi* all describe the Neo Lao Hak Xat proposals for a suspension of military activity before the Apr. 24 elections as "goodwill proposals". They agree that the proposals conform to the Lao people''s aspirations and condemn the Royal Government''s raids. *Thu Do Hanoi* says in the present era peaceful negotiations are the most effective measure, so the dispute in Laos can be settled so.'
     n: 'USIS Press Summary, Vientiane, Apr. 11, 1960, enclosure 1 to Zellweger to Hammarskjöld, Vientiane, Apr. 14, 1960, Hanoi VNA in English Morse to Europe and Asia, Apr. 10 ([file pp. 9–10](https://weburn.kb.se/handskrifter/555/004351555,7000033.pdf#page=9–10); Hammarskjöld papers, Royal Library, Stockholm). Names: none. Check: the day of the dailies, by the VNA''s "today".'
     tags: [a:polity:la]
+  - id: cal.1960-04-10.economy-2
+    when: Apr. 10–15
+    date: '1960-04-10'
+    place: philadelphia
+    thread: economy
+    c: The Institute of Investment Banking is to hold its eighth annual session at Philadelphia.
+    n: '[[w.cq-weekly-report]], Mar. 11, 1960, iii.'
   - id: cal.1960-04-10.cuba-bay-of-pigs
     when: Apr. 10
     date: '1960-04-10'
@@ -6797,6 +6854,13 @@ entries:
     c: Zellweger asks Engers, answering his cable 109, whether the token contribution requested is in addition to the World Refugee Year stamp contribution the Lao Government has supplied. Lindt's cable of Apr. 8 has just been passed to the Foreign Ministry; the Government asks for additional stamps to meet the demand.
     n: 'Zellweger to Engers, Vientiane, Apr. 11, 1960, cable no. 137 (dated 1316), [file p. 127](https://weburn.kb.se/handskrifter/559/004351559,7000004.pdf#page=127) (Hammarskjöld papers, Royal Library, Stockholm). See [[cal.1960-04-04.united-nations-2]]. Names: Zellweger, Engers. Check: whether the Lao Government''s request for additional stamps is its own or Lindt''s; the cable''s words are "RLG requests additional stamps".'
     tags: [name:zellweger, name:j-f-engers, ok:fields-time]
+  - id: cal.1960-04-11.labor-2
+    when: Apr. 11
+    date: '1960-04-11'
+    place: miami-beach
+    thread: labor
+    c: The AFL-CIO Operating Engineers are to open their convention at Miami Beach.
+    n: '[[w.cq-weekly-report]], Mar. 11, 1960, iii.'
   - id: cal.1960-04-11.elections-1960-nomination
     when: Apr. 11
     date: '1960-04-11'
@@ -6915,13 +6979,18 @@ entries:
     date: '1960-04-12'
     place: illinois
     thread: elections-1960-primaries
-    c: 'Illinois primary. Republican: Nixon over others (write-in), 782,849 to 442, 99.9 percent. Democratic: Kennedy (write-in) over Stevenson (write-in), 34,332 to 8,029, 64.6 percent.'
-    n: '[Ill. *Official Vote*, 1960, p. 65](https://archive.org/details/officialvote1960illi/page/n66). CQ Guide 6th (2010) 404. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). See [[cal.1960-03-08.elections-1960]]. Names: Kennedy, Nixon, Stevenson.'
+    c: 'Illinois primary.{2} Republican: Nixon over others (write-in), 782,849 to 442, 99.9 percent. Democratic: Kennedy (write-in) over Stevenson (write-in), 34,332 to 8,029, 64.6 percent.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[Ill. *Official Vote*, 1960, p. 65](https://archive.org/details/officialvote1960illi/page/n66). CQ Guide 6th (2010) 404. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). [[w.cq-weekly-report]], Feb. 12, 1960, 225. [[w.cq-weekly-report]], Mar. 11, 1960, iii (the date). See [[cal.1960-03-08.elections-1960]]. Names: Kennedy, Nixon, Stevenson.'
     src:
       c: f6cb9b44
       rows:
-        - 'https://archive.org/details/officialvote1960illi/page/n66: all'
+        - 'https://archive.org/details/officialvote1960illi/page/n66: 2, 3'
         - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
+        - 'w.cq-weekly-report Feb. 12, 1960, 225: date'
+        - 'w.cq-weekly-report Mar. 11, 1960, iii: 2'
     tags: [primary:1960-04-12, name:kennedy-john-f, name:nixon-richard-m, name:stevenson-adlai-e, a:place:illinois]
     time_range:
       - 1960-04-13T00:00Z
@@ -8149,7 +8218,12 @@ entries:
     thread: elections-1960-primaries
     also: [congress]
     c: Virginia closes filing for the Congressional primary.
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. Check: that it took place as announced.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. [[w.cq-weekly-report]], Mar. 11, 1960, iii. Check: that it took place as announced.'
+    src:
+      c: 6677ed33
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 53: all'
+        - 'w.cq-weekly-report Mar. 11, 1960, iii: date'
     tags: [state:va]
   - id: cal.1960-04-13.press-and-broadcasting-9
     when: Apr. 13–16
@@ -9691,6 +9765,14 @@ entries:
         - 'w.ddf-1960 I, no. 174, 495: 2'
     tags: [name:de-gaulle-charles, name:nash-walter, name:khrushchev-nikita-s, name:adenauer-konrad]
     time_zone: Europe/Paris
+  - id: cal.1960-04-15.elections-1960
+    when: Apr. 15–16
+    date: '1960-04-15'
+    thread: elections-1960
+    also: [republican-party]
+    c: Georgia Republicans' State convention is to choose delegates at large.
+    n: '[[w.cq-weekly-report]], Feb. 12, 1960, 225. Check: that it took place as announced.'
+    tags: [state:ga]
   - id: cal.1960-04-15.european-community
     when: Apr. 15
     date: '1960-04-15'
@@ -11014,12 +11096,13 @@ entries:
     place: new-jersey
     thread: elections-1960-primaries
     c: 'New Jersey primary. Republican: unpledged delegates, unopposed. Democratic: unpledged delegates, unopposed.'
-    n: '[N.J. *Results of the Primary Election Held April 19th, 1960*, delegates at large](https://www.nj.gov/state/elections/assets/pdf/election-results/1920-1970/1960-primary-election.pdf#page=3). CQ Guide 6th (2010) 404. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). See [[cal.1960-03-08.elections-1960]].'
+    n: '[N.J. *Results of the Primary Election Held April 19th, 1960*, delegates at large](https://www.nj.gov/state/elections/assets/pdf/election-results/1920-1970/1960-primary-election.pdf#page=3). CQ Guide 6th (2010) 404. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). [[w.cq-weekly-report]], Feb. 12, 1960, 225. See [[cal.1960-03-08.elections-1960]].'
     src:
       c: f2405993
       rows:
         - 'https://www.nj.gov/state/elections/assets/pdf/election-results/1920-1970/1960-primary-election.pdf#page=3: all'
         - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
+        - 'w.cq-weekly-report Feb. 12, 1960, 225: date'
     tags: [primary:1960-04-19, a:place:new-jersey]
     time_range:
       - 1960-04-20T01:00Z
@@ -14101,6 +14184,14 @@ entries:
     c: An observer at Sam Neua sees Royal Army soldiers drop progovernment campaign leaflets from planes. The NLHS candidate there tells him he knows the legal opposition has no chance, but will stand in accordance with Souphanouvong's instructions.
     n: '[[w.dommen-conflict-in-laos-1964]], 133 (the observer and the candidate are not named; "two days before the election"). Check: the day; two days before the vote is Apr. 22 only if the vote was Apr. 24 ([[cal.1960-04-24.laos]]). Names: Souphanouvong.'
     tags: [name:souphanouvong, a:polity:la]
+  - id: cal.1960-04-22.elections-1960
+    when: Apr. 22
+    date: '1960-04-22'
+    thread: elections-1960
+    also: [republican-party]
+    c: 'Iowa Republicans choose delegates: at large at their State convention, district delegates at district conventions.'
+    n: '[[w.cq-weekly-report]], Feb. 12, 1960, 225. Check: that it took place as announced.'
+    tags: [state:ia]
   - id: cal.1960-04-22.soviet-union-2
     when: Apr. 22
     date: '1960-04-22'
@@ -14683,6 +14774,14 @@ entries:
     c: Idaho closes filing for the Congressional primary.
     n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. Check: that it took place as announced.'
     tags: [state:id]
+  - id: cal.1960-04-23.elections-1960
+    when: Apr. 23
+    date: '1960-04-23'
+    thread: elections-1960
+    also: [republican-party]
+    c: Arizona Republicans' State committee is to choose delegates.
+    n: '[[w.cq-weekly-report]], Feb. 12, 1960, 225. Check: that it took place as announced.'
+    tags: [state:az]
   - id: cal.1960-04-24.laos
     when: Apr. 24–26
     date: '1960-04-24'
@@ -16050,13 +16149,14 @@ entries:
     date: '1960-04-26'
     thread: elections-1960-primaries
     c: 'Primaries in Massachusetts and Pennsylvania. Republican: Nixon (write-in) in Massachusetts; Nixon in Pennsylvania. Democratic: Kennedy (write-in) in Massachusetts and Pennsylvania.'
-    n: 'Mass. *Election Statistics*, 1960 (P.D. 43), pp. [43](https://archive.org/details/electionstatisti19591960mass/page/n110), [97](https://archive.org/details/electionstatisti19591960mass/page/n164). CQ Guide 6th (2010) 404. [[w.obrien-no-final-victories]], 78 (Pennsylvania: Lawrence a favorite son, Kennedy''s men kept out of the State; the write-in for Kennedy, 183,073 votes; O''Brien wakes Kennedy by telephone with the first returns; not Massachusetts or the Republican side); [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). See [[cal.1960-03-08.elections-1960]]. Names: Kennedy, Nixon.'
+    n: 'Mass. *Election Statistics*, 1960 (P.D. 43), pp. [43](https://archive.org/details/electionstatisti19591960mass/page/n110), [97](https://archive.org/details/electionstatisti19591960mass/page/n164). CQ Guide 6th (2010) 404. [[w.obrien-no-final-victories]], 78 (Pennsylvania: Lawrence a favorite son, Kennedy''s men kept out of the State; the write-in for Kennedy, 183,073 votes; O''Brien wakes Kennedy by telephone with the first returns; not Massachusetts or the Republican side); [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). [[w.cq-weekly-report]], Feb. 12, 1960, 225. See [[cal.1960-03-08.elections-1960]]. Names: Kennedy, Nixon.'
     src:
       c: fe50b2a0
       rows:
         - 'https://archive.org/details/electionstatisti19591960mass/page/n110: all'
         - 'w.obrien-no-final-victories 78: ?'
         - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
+        - 'w.cq-weekly-report Feb. 12, 1960, 225: date'
     tags: [primary:1960-04-26, name:kennedy-john-f, name:nixon-richard-m, a:place:massachusetts, a:place:pennsylvania]
     time_range:
       - 1960-04-27T00:00Z
@@ -18430,6 +18530,14 @@ entries:
     c: Montana closes filing for the Congressional primary.
     n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. Check: that it took place as announced.'
     tags: [state:mt]
+  - id: cal.1960-04-28.elections-1960
+    when: Apr. 28–29
+    date: '1960-04-28'
+    thread: elections-1960
+    also: [republican-party]
+    c: Maine Republicans' State convention is to choose delegates at large.
+    n: '[[w.cq-weekly-report]], Feb. 12, 1960, 225. Check: that it took place as announced.'
+    tags: [state:me]
   - id: cal.1960-04-28.cities-and-housing
     when: Apr. 28
     date: '1960-04-28'
@@ -18792,6 +18900,14 @@ entries:
     c: An Indonesian military tribunal convicts Allen Pope of aiding the enemies of Indonesia and bearing arms against it and sentences him to death.
     n: 'Memorandum from Rusk to Kennedy, [FRUS 1961–63, XXIII, doc. 153](https://history.state.gov/historicaldocuments/frus1961-63v23/d153) (enclosure, paragraph 2; tried December 1959; a military appellate court upheld it in December 1960). Made public: FRUS 1961–63, XXIII (1994). Names: Allen Pope. Check: the place.'
     tags: [name:allen-l-pope]
+  - id: cal.1960-04-29.elections-1960
+    when: Apr. 29–30
+    date: '1960-04-29'
+    thread: elections-1960
+    also: [democratic-party]
+    c: Nevada Democrats' State convention is to choose delegates.
+    n: '[[w.cq-weekly-report]], Feb. 12, 1960, 225. Check: that it took place as announced.'
+    tags: [state:nv]
   - id: cal.1960-04-29.berlin-and-vienna
     when: Apr. 29
     date: '1960-04-29'
