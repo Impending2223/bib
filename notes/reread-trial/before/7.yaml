@@ -25,9 +25,8 @@ ops:
       thread: vietnam-saigon
       place: saigon
       c: Buddhist leaders, after a meeting with Diệm, hold a press conference and make statements.
-      n: '[FRUS 1961–63, III, doc. 131](https://history.state.gov/historicaldocuments/frus1961-63v03/d131). Made
-        public: FRUS 1961–63, III (1991). Names: Diệm. Check: the day of the meeting and the press conference. Check:
-        the place.'
+      n: '[FRUS 1961–63, III, doc. 131](https://history.state.gov/historicaldocuments/frus1961-63v03/d131). Names:
+        Diệm. Check: the day of the meeting and the press conference. Check: the place.'
       tags:
       - name:ngo-dinh-diem
 - add:
@@ -95,12 +94,12 @@ ops:
       - name:wilson-donald-m
       - name:bundy-william
       - name:krulak-victor-h
-      - name:engle
+      - name:engle-f-byron
       - name:poats-rutherford-m
       - name:martin
       - name:koren-henry-l-t
-      - name:heavner
-      - name:maechling
+      - name:heavner-theodore-j-c
+      - name:maechling-charles-w-jr
       - name:serong
 - add:
     entry:
@@ -322,7 +321,7 @@ ops:
       tags:
       - name:ngo-dinh-nhu
       - name:harkins-paul-d
-      - name:timmes
+      - name:timmes-charles-j
       - name:nolting-frederick-e-jr
       - name:warren-unna
 - add:
@@ -406,17 +405,18 @@ ops:
       c: 'The New York Times, Halberstam: Diệm and Nhu have outlined a military philosophy that observers believe
         conflicts with the one American officials espouse.'
       n: '[FRUS 1961–63, III, doc. 135](https://history.state.gov/historicaldocuments/frus1961-63v03/d135) (n.3,
-        "apparently" the article). Made public: FRUS 1961–63, III (1991). To check: New York Times, May 14, 1963,
-        Halberstam''s article on Diem and Nhu (cited by FRUS 1961–63, III, doc. 135 n.3). Names: Halberstam, Diệm,
-        Ngô Đình Nhu. Check: that it is the article meant.'
+        "apparently" the article). To check: New York Times, May 14, 1963, Halberstam''s article on Diem and Nhu
+        (cited by FRUS 1961–63, III, doc. 135 n.3). Names: Halberstam, Diệm, Ngô Đình Nhu. Check: that it is the
+        article meant.'
       tags:
       - name:halberstam-david
       - name:ngo-dinh-diem
       - name:ngo-dinh-nhu
+      - ok:fields-place
 - add:
     entry:
       id: cal.1963-05-18.vietnam
-      when: About May 18
+      when: May 18
       date: '1963-05-18'
       thread: vietnam
       place: saigon
@@ -453,7 +453,7 @@ ops:
       tags:
       - name:ngo-dinh-nhu
       - name:harkins-paul-d
-      - name:weede
+      - name:weede-richard-g
       - name:richardson-john-h
       - name:trueheart-william-c
       - name:nguyen-dinh-thuan
@@ -479,6 +479,7 @@ ops:
       tags:
       - name:ngo-dinh-nhu
       - name:ho-chi-minh
+      - ok:fields-place
 - add:
     entry:
       id: cal.1963-05-19.laos
@@ -499,6 +500,7 @@ ops:
       - name:nghe
       - name:tran-son
       - name:ngo-dinh-nhu
+      - ok:fields-place
 - add:
     entry:
       id: cal.1963-05-24.vietnam-2
@@ -619,7 +621,7 @@ ops:
       when: May 22
       date: '1963-05-22'
       thread: defense-soviet-forces
-      part_of: cal.1963-05-22.soviet-union-3
+      part_of: cal.1963-05-22.soviet-union
       place: washington
       c: 'The Air Force''s Assistant Chief of Staff for Intelligence, dissenting: the estimate does not sufficiently
         describe the basis of Soviet military policy, which includes building toward military superiority over the
@@ -733,7 +735,9 @@ ops:
         and artists reject party authority in the arts, question the leaders'' part in Stalin''s crimes; recantation
         may be refused.'
       n: '[FRUS 1961–63, V, doc. 326](https://history.state.gov/historicaldocuments/frus1961-63v05/d326) (paras.
-        33–37). Made public: FRUS 1961–63, V (1998).'
+        33–37). Made public: FRUS 1961–63, V (1998). Names: Stalin.'
+      tags:
+      - name:stalin-joseph
 - add:
     entry:
       id: cal.1963-05-22.soviet-union-6
@@ -861,7 +865,7 @@ ops:
       - name:tower-john-g
       - name:saltonstall-leverett
       - name:morgan-thomas-e
-      - name:crawford
+      - name:crawford-boyd
       - name:bolton-frances-p
       - name:bow-frank-t
       - name:selden-armistead-i-jr
@@ -872,10 +876,11 @@ ops:
       - name:mann-thomas-c
       - name:friedkin
       - name:ball-george-w
+      - ok:fields-place
 - add:
     entry:
       id: cal.1963-02.latin-america-mexico
-      when: February
+      when: Feb.
       date: 1963-02
       thread: latin-america-mexico
       also:
@@ -919,7 +924,7 @@ ops:
       - name:carrillo-flores-antonio
       - name:ball-george-w
       - name:martin-edwin-m
-      - name:sayre
+      - name:sayre-robert-m
 - add:
     entry:
       id: cal.1963-05-23.latin-america-mexico-2
@@ -1007,7 +1012,7 @@ ops:
       when: By May 21
       date: '1963-05-21'
       thread: iran
-      part_of: cal.1963-05-21.iran
+      part_of: cal.1963-05-21.transition-and-staff-nsc
       place: washington
       c: Before the meeting Talbot sends Harriman a briefing paper on Iran, with Bundy's memorandum and the Department's
         answers.
@@ -1051,10 +1056,11 @@ ops:
       c: Adenauer declares that he and other West German leaders will accompany Kennedy officially on his visit
         to West Berlin, meeting the President there and staying through it.
       n: '[FRUS 1961–63, XV, doc. 190](https://history.state.gov/historicaldocuments/frus1961-63v15/d190) (Zorin''s
-        statement). Made public: FRUS 1961–63, XV (1994). Names: Adenauer, Kennedy. Check: the day of the declaration.'
+        statement). Names: Adenauer, Kennedy. Check: the day of the declaration.'
       tags:
       - name:adenauer-konrad
       - name:kennedy-john-f
+      - ok:fields-place
 - add:
     entry:
       id: cal.1963-05-22.berlin-and-vienna-2
@@ -1138,6 +1144,7 @@ ops:
       time_zone: America/New_York
       follows:
       - cal.1963-05-22.berlin-and-vienna-2
+      - cal.1963-05-25.west-germany
       c: 'Rusk to Kohler: tell Zorin the U.S. is surprised he raises Adenauer''s presence and sees nothing provocative;
         dispute his claim that East Berlin is part of the GDR and quote the Aug. 17, 1961, note rejecting it, sent
         also by Britain and France.'
@@ -1266,9 +1273,9 @@ ops:
 - add:
     entry:
       id: cal.1962.europe-and-the-alliance
-      when: Early 1962
+      when: 1962, early
       date: '1962'
-      at: early
+      at: before 1962-04
       thread: europe-and-the-alliance
       also:
       - west-germany
@@ -1393,14 +1400,14 @@ ops:
 - add:
     entry:
       id: cal.1963-05.canada
-      when: By May 22
+      when: May
       date: 1963-05
       thread: canada
       also:
       - defense
       c: Canada's House debates defense; the government wins a vote of confidence by 11.
-      n: '[FRUS 1961–63, XIII, doc. 450](https://history.state.gov/historicaldocuments/frus1961-63v13/d450). Made
-        public: FRUS 1961–63, XIII (1994). See [[cal.1963-05-22.canada-3]]. Names: Pearson. Check: the day.'
+      n: '[FRUS 1961–63, XIII, doc. 450](https://history.state.gov/historicaldocuments/frus1961-63v13/d450). See
+        [[cal.1963-05-22.canada-3]]. Names: Pearson. Check: the day.'
       tags:
       - name:pearson-lester-b
 - add:
@@ -1415,9 +1422,8 @@ ops:
       c: Averoff and Canellopoulos, before the Greek parliament, say that Greece might ask for changes in the Cyprus
         treaties or constitution through negotiation.
       n: '[FRUS 1961–63, XVI, doc. 282](https://history.state.gov/historicaldocuments/frus1961-63v16/d282) (n.2;
-        Athens telegram 1151, May 11, not printed). Made public: FRUS 1961–63, XVI (1994). To check: Telegram 1151
-        from Athens, May 11, 1963 (cited by FRUS 1961–63, XVI, doc. 282 n.2). Names: Averoff, Canellopoulos. Check:
-        the day.'
+        Athens telegram 1151, May 11, not printed). To check: Telegram 1151 from Athens, May 11, 1963 (cited by
+        FRUS 1961–63, XVI, doc. 282 n.2). Names: Averoff, Canellopoulos. Check: the day.'
       tags:
       - name:averoff-tossizza-evangelos
       - name:canellopoulos-panayiotis
@@ -1588,7 +1594,7 @@ ops:
         Made public: FRUS 1961–63, X–XII, microfiche supplement (1998). See [[cal.1963-05-24.cuba]]. The order:
         after [[cal.1963-05-24.cuba]], the record. Names: Chase, McGeorge Bundy.'
       tags:
-      - name:gordon-chase
+      - name:chase-gordon
       - name:bundy-mcgeorge
 - add:
     entry:
@@ -1608,14 +1614,14 @@ ops:
       n: '[FRUS 1961–63, X–XII, microfiche supp., doc. 679](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d679).
         Made public: FRUS 1961–63, X–XII, microfiche supplement (1998). Names: Chase, Castro.'
       tags:
-      - name:gordon-chase
+      - name:chase-gordon
       - name:castro-fidel
 - add:
     entry:
       id: cal.1963-01.latin-america-mexico
-      when: End of January
+      when: Jan., late
       date: 1963-01
-      at: late
+      at: after 1963-01-20
       thread: latin-america-mexico
       also:
       - cuba
@@ -1727,9 +1733,9 @@ ops:
 - add:
     entry:
       id: cal.1963-05.latin-america
-      when: Early May
+      when: May, early
       date: 1963-05
-      at: early
+      at: before 1963-05-11
       thread: latin-america
       also:
       - soviet-union
@@ -1829,6 +1835,8 @@ ops:
       - name:kennedy-john-f
       - name:u-thant
       - name:stevenson-adlai-e
+      follows:
+      - cal.1963-05-24.middle-east-yemen
 - add:
     entry:
       id: cal.1963-05-24.middle-east-yemen-3
@@ -1840,12 +1848,14 @@ ops:
       part_of: cal.1963-05-24.middle-east-yemen-2
       c: Bundy notes on Komer's paper that the President saw it and called Cleveland.
       n: '[FRUS 1961–63, XVIII, doc. 256](https://history.state.gov/historicaldocuments/frus1961-63v18/d256) (n.1,
-        a handwritten note). Made public: FRUS 1961–63, XVIII (1995). Names: McGeorge Bundy, Kennedy, Cleveland.
+        a handwritten note). Made public: FRUS 1961–63, XVIII (1995). Names: Komer, McGeorge Bundy, Kennedy, Cleveland.
         Check: the day; the note is undated. Check: which Bundy; the note says "Bundy".'
       tags:
       - name:bundy-mcgeorge
       - name:kennedy-john-f
       - name:cleveland-harland
+      - ok:fields-place
+      - name:komer-robert-w
 - add:
     entry:
       id: cal.1963-05-18.laos
@@ -1879,7 +1889,7 @@ ops:
         to Bundy, memoranda of May 21, 22 and 23, 1963 (cited by FRUS 1961–63, XXIV, doc. 472 n.2). Names: Legere,
         McGeorge Bundy, Forrestal, Harriman, Hilsman, Kong Le.'
       tags:
-      - name:legere
+      - name:legere-lawrence-j
       - name:bundy-mcgeorge
       - name:forrestal-michael-v
       - name:harriman-w-averell
@@ -2227,82 +2237,224 @@ ops:
       - name:de-gaulle-charles
 - add-words:
     id: cal.1963-05-18.vietnam-saigon
-    after: reaffirm religious equality.
+    after: end
     words: Two hours go to the Buddhists; he suggests a public declaration, a commission or both. Diệm is noncommittal
       on a commission and would defer a declaration until people have reflected on the statements made; convinced
       that Buddhist leaders provoked the Huế incident, a Viet Cong or other dissident grenade killed, and some leaders
       use it to raise their standing, he thinks it far less serious than the U.S. does. Nolting says his information
       differs.
-    item: '[FRUS 1961–63, III, doc. 131](https://history.state.gov/historicaldocuments/frus1961-63v03/d131) (the
+    text: '[FRUS 1961–63, III, doc. 131](https://history.state.gov/historicaldocuments/frus1961-63v03/d131) (the
       May 18 meeting)'
-- cite:
+- primary:
     id: cal.1963-05-25.economy
-    item: '[FRUS 1961–63, XIII, doc. 271](https://history.state.gov/historicaldocuments/frus1961-63v13/d271)'
+    text: '[FRUS 1961–63, XIII, doc. 271](https://history.state.gov/historicaldocuments/frus1961-63v13/d271)'
     'on': Couve de Murville with Kennedy at the White House, 11 a.m.
 - add-words:
     id: cal.1963-05-25.economy
-    after: only too much export of capital.
+    after: end
     words: 'The rest, to about 12:15, is told in parts: French aims and Europe, the nuclear question, China and
       Southeast Asia, Israel, Africa and Haiti, NATO and trade.'
-    item: '[FRUS 1961–63, XIII, doc. 271](https://history.state.gov/historicaldocuments/frus1961-63v13/d271)'
-- cite:
+    text: '[FRUS 1961–63, XIII, doc. 271](https://history.state.gov/historicaldocuments/frus1961-63v13/d271)'
+- primary:
     id: cal.1963-07-11.vietnam-saigon
-    item: '[FRUS 1961–63, III, doc. 134](https://history.state.gov/historicaldocuments/frus1961-63v03/d134) (n.2:
+    text: '[FRUS 1961–63, III, doc. 134](https://history.state.gov/historicaldocuments/frus1961-63v03/d134) (n.2:
       Nolting returned July 11)'
-    'on': Nolting back in Saigon
-- cite:
-    id: cal.1963-01-16.berlin-and-vienna
-    item: '[FRUS 1961–63, V, doc. 326](https://history.state.gov/historicaldocuments/frus1961-63v05/d326) (para.
-      20, the remarks read as notice to Ulbricht)'
-    'on': 'Khrushchev: the wall'
-- cite:
-    id: cal.1963-01-14.europe-and-the-alliance
-    item: '[FRUS 1961–63, XIII, doc. 271](https://history.state.gov/historicaldocuments/frus1961-63v13/d271) (the
-      press conference as Kennedy recalls it)'
-    'on': De Gaulle's press conference at the Élysée.
-- cite:
-    id: cal.1963-01-22.europe-and-the-alliance
-    item: '[FRUS 1961–63, XIII, doc. 271](https://history.state.gov/historicaldocuments/frus1961-63v13/d271) (and
-      n.1; the pact)'
-    'on': De Gaulle and Adenauer sign the Franco-German treaty at the Élysée.
-- cite:
-    id: cal.1962-12-18.europe-and-the-alliance
-    item: '[FRUS 1961–63, XIII, doc. 271](https://history.state.gov/historicaldocuments/frus1961-63v13/d271) (the
-      door held out to France)'
-    'on': The same offered de Gaulle.
-- cite:
-    id: cal.1963-01-29.europe-and-the-alliance
-    item: '[FRUS 1961–63, XIII, doc. 271](https://history.state.gov/historicaldocuments/frus1961-63v13/d271) (the
-      breakdown, by Couve''s account)'
-    'on': Britain's negotiations with the Six broken off at Brussels
-- cite:
-    id: cal.1960-11-11.vietnam
-    item: '[FRUS 1961–63, III, doc. 133](https://history.state.gov/historicaldocuments/frus1961-63v03/d133) (the
-      attempted coup)'
-    'on': Paratroops under Col. Nguyễn Chánh Thi surround the palace in Saigon
-- cite:
-    id: cal.1962-10-25.south-asia
-    item: '[FRUS 1961–63, V, doc. 326](https://history.state.gov/historicaldocuments/frus1961-63v05/d326) (para.
-      30, Moscow momentarily supporting Peking)'
-    'on': '*Pravda* prints an article in effect accepting the justice of China''s territorial claims against India'
-- cite:
-    id: cal.1960-01-14.soviet-union
-    item: '[FRUS 1961–63, V, doc. 326](https://history.state.gov/historicaldocuments/frus1961-63v05/d326) (para.
-      9, the 1960 military reorganization plan)'
-    'on': 'Khrushchev to the Supreme Soviet:'
-- cite:
-    id: cal.1962-10-23.missile-crisis-quarantine-3
-    item: '[FRUS 1961–63, XII, doc. 166](https://history.state.gov/historicaldocuments/frus1961-63v12/d166) (Mexico''s
-      support, as Ball recalls it)'
-    'on': The Council of the OAS
+    'on': Nolting back in Saigon, for a last try at the policy of support for Diệm.
+- add-words:
+    id: cal.1961-08-17.berlin-and-vienna-3
+    after: end
+    words: The U.S. note rejects the pretension that the Soviet sector of Berlin forms part of the "German Democratic
+      Republic" or that Berlin lies on its territory, a violation of the USSR's word in the occupation agreement;
+      Britain and France send identical notes.
+    text: '[FRUS 1961–63, XV, doc. 191](https://history.state.gov/historicaldocuments/frus1961-63v15/d191) (the
+      note quoted)'
 - add-words:
     id: cal.1962-06-29.latin-america
-    after: Kennedy in Mexico City.
+    after: end
     words: He and López Mateos instruct that the Chamizal dispute be settled, giving effect to the 1911 award as
       nearly as practical.
-    item: '[FRUS 1961–63, X–XII, microfiche supp., doc. 206](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d206)'
+    text: '[FRUS 1961–63, X–XII, microfiche supp., doc. 206](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d206)'
 - names:
     id: cal.1962-06-29.latin-america
     add: López Mateos
     tags:
     - name:lopez-mateos-adolfo
+- edit:
+    id: cal.1963-01-16.berlin-and-vienna
+    base: 627bdd28
+    set:
+      n: '[FRUS 1961–63, V: Soviet Union, doc. 280](https://history.state.gov/historicaldocuments/frus1961-63v05/d280)
+        (the CIA''s weekly review, Jan. 18). [[w.fursenko-khrushchevs-cold-war]], 509–10; [[w.lengxi-shinian-lunzhan-1956-1966]],
+        520–521 (Wu: Khrushchev, in person at the SED''s Sixth Congress (Jan. 15–21), names the CCP in attack for
+        the first time, and asks for an end to open polemic, with Albania''s giving up its views as the condition;
+        the hosts set the Chinese delegation''s greeting for the 18th, after Ulbricht and Khrushchev and some days
+        of speeches); [[w.qian-xiangli-lishi-de-bianju]], 346 (the SED congress, Jan. 15–21); [[w.qian-xiangli-lishi-de-bianju]],
+        346; [[w.qian-xiangli-lishi-de-bianju]], 341 (Khrushchev at the East German party''s Sixth Congress attacks
+        China by name; no day); [[w.mao-zedong-zhuan]], V, ch. 71 (at the SED''s Sixth Congress, Jan. 15–21, Khrushchev
+        for the first time names the CCP in public criticism and proposes an end to the public polemic; not the
+        day of his speech); [FRUS 1961–63, V, doc. 326](https://history.state.gov/historicaldocuments/frus1961-63v05/d326)
+        (para. 20, the remarks read as notice to Ulbricht). Check: Fursenko and Naftali put the speech the day after
+        the State of the Union, Jan. 15 (509); the day by the congress''s record. Check: the CIA''s review of Jan.
+        18 (FRUS V, doc. 280) puts the speech "on 16 January.". Check: Qian Xiangli (337) dates Khrushchev''s giving
+        up a separate treaty with East Germany Jan. 5. Names: Khrushchev.'
+- edit:
+    id: cal.1963-01-14.europe-and-the-alliance
+    base: dbdd838b
+    set:
+      n: '[FRUS 1961–63, XIII, doc. 57](https://history.state.gov/historicaldocuments/frus1961-63v13/d57) (Bohlen,
+        Jan. 15). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 371 (the press conference; France''s own deterrent);
+        [[w.rusk-as-i-saw-it-1990]], 267–68 (the veto, Nassau its excuse, by Rusk''s account); [[w.sorensen-kennedy]],
+        570; [[w.sorensen-kennedy]], 568, 570; [[w.reeves-president-kennedy]], 451 (the veto of Britain''s entry;
+        the Élysée not named); [[w.gaulle-discours-et-messages-vol]], xix; [[w.gaulle-discours-et-messages-vol]],
+        61–79. [[w.ball-past-has-another-pattern]], 270 (the press conference); [FRUS 1961–63, XIII, doc. 271](https://history.state.gov/historicaldocuments/frus1961-63v13/d271)
+        (the press conference as Kennedy recalls it). To check: [[w.gaulle-memoires-despoir]]; [[w.jackson-de-gaulle]];
+        [[w.macmillan-at-the-end-of]]; [[w.adenauer-erinnerungen-1959-1963]]; [[w.bohlen-witness-to-history-1929]];
+        [[w.costigliola-failed-design]]; [[w.winand-eisenhower-kennedy-and-the]]; [[w.ludlow-dealing-with-britain]];
+        [[w.trachtenberg-constructed-peace]]; [[w.bange-eec-crisis-of-1963]]; [[w.mahan-kennedy-de-gaulle-and]].
+        See [[cal.1962-12-18.europe-and-the-alliance]]. Names: de Gaulle, Macmillan.'
+- edit:
+    id: cal.1963-01-22.europe-and-the-alliance
+    base: 2a271921
+    set:
+      n: '[FRUS 1961–63, XIII, doc. 168](https://history.state.gov/historicaldocuments/frus1961-63v13/d168). [[w.kaplan-mcnamara-ascendancy-1961-1965]],
+        404 (the treaty); [[w.sorensen-kennedy]], 570; [[w.reeves-president-kennedy]], 454–55 (the NSC, Jan. 22,
+        on de Gaulle, in other words); [[w.mayer-adenauer-and-kennedy]], 91 (the signing, Jan. 22); [[w.gaulle-discours-et-messages-vol]],
+        xix, 4 n.1. [[w.gavin-gold-dollars-and-power]], 95 (Kennedy to the NSC). [[w.ball-past-has-another-pattern]],
+        271 (the treaty); [FRUS 1961–63, XIII, doc. 271](https://history.state.gov/historicaldocuments/frus1961-63v13/d271)
+        (and n.1; the pact). Check: the words; Reeves, 454–55, has Kennedy at the NSC of Jan. 22: "De Gaulle is
+        there and we have to live with it ... It is our interest to strengthen Europe [as a] concept, and de Gaulle
+        is opposed to this.". To check: [[w.adenauer-erinnerungen-1959-1963]]; [[w.bange-eec-crisis-of-1963]]. See
+        [[cal.1963-01-14.europe-and-the-alliance]]. Names: de Gaulle, Adenauer.'
+- edit:
+    id: cal.1962-12-18.europe-and-the-alliance
+    base: 29c44866
+    set:
+      n: 'Joint Statement Following Discussions With Prime Minister Macmillan - The Nassau Agreement, [1962 Pub.
+        Papers 908](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=968) (Dec. 21,
+        1962). [FRUS 1961–63, XIII, doc. 402](https://history.state.gov/historicaldocuments/frus1961-63v13/d402);
+        [doc. 403](https://history.state.gov/historicaldocuments/frus1961-63v13/d403); [doc. 407](https://history.state.gov/historicaldocuments/frus1961-63v13/d407).
+        [[w.kaplan-mcnamara-ascendancy-1961-1965]], 383–84 (the meeting; the agreement); [[w.poole-joint-chiefs-of-staff]],
+        201–202; [[w.rusk-as-i-saw-it-1990]], 266–67 (Polaris for Britain); [[w.sorensen-kennedy]], 565–67; [[w.taylor-swords-and-plowshares]],
+        283–84 (Dec. 18 to 21; Skybolt jointly and Hound Dog declined; Polaris without warheads; the same offered
+        France); [[w.schwartz-lyndon-johnson-and-europe]], 11 (Kennedy''s decision of December 1962 to supply the
+        British with Polaris; not Nassau, Skybolt or the NATO force; n.12 on the approach to the French); [[w.gaulle-discours-et-messages-vol]],
+        xix, 71 n.2. [[w.reeves-president-kennedy]], 438–40. [[w.ball-past-has-another-pattern]], 265–68 (the meeting;
+        the multilateral force pressed by Ball; the communiqué; the letters to de Gaulle). After the flight: [[w.ball-past-has-another-pattern]],
+        265–66; [FRUS 1961–63, XIII, doc. 271](https://history.state.gov/historicaldocuments/frus1961-63v13/d271)
+        (the door held out to France). To check: [[w.macmillan-at-the-end-of]]; [[w.neustadt-report-to-jfk]]. See
+        [[cal.1961-12-21.europe-and-the-alliance]]. Names: Macmillan, de Gaulle.'
+- edit:
+    id: cal.1963-01-29.europe-and-the-alliance
+    base: 76f585e0
+    set:
+      n: 'Rusk to Schroeder, Jan. 28, [FRUS 1961–63, XIII, doc. 62](https://history.state.gov/historicaldocuments/frus1961-63v13/d62).
+        [[w.ball-past-has-another-pattern]], 271; [[w.gaulle-discours-et-messages-vol]], 71 n.1; [FRUS 1961–63,
+        XIII, doc. 271](https://history.state.gov/historicaldocuments/frus1961-63v13/d271) (the breakdown, by Couve''s
+        account). To check: [[w.macmillan-at-the-end-of]]; [[w.zeiler-american-trade-and-power]]; [[w.ludlow-dealing-with-britain]];
+        [[w.bange-eec-crisis-of-1963]]; the Foreign Office''s record of the Council of Ministers of Jan. 28–29,
+        [[w.aapd-1963]], 203–15 (cited by [[w.kabinettsprotokolle-1963]], 62nd session, n.4). See [[cal.1963-01-14.europe-and-the-alliance]].
+        Names: Rusk, Macmillan, de Gaulle.'
+- edit:
+    id: cal.1960-11-11.vietnam
+    base: 360b8d8c
+    set:
+      n: '[FRUS 1958–60, I, doc. 237](https://history.state.gov/historicaldocuments/frus1958-60v01/d237) (Durbrow,
+        Nov. 15, 2 a.m., on Diệm''s talk of Nov. 14: Đông and Thi probably gone to Cambodia by plane); [FRUS 1958–60,
+        I, doc. 229](https://history.state.gov/historicaldocuments/frus1958-60v01/d229) (McGarr, Nov. 12, 2:34 p.m.:
+        the rebel paratroopers surrender, loyal units in Saigon); [FRUS 1958–60, I, doc. 225](https://history.state.gov/historicaldocuments/frus1958-60v01/d225)
+        (Durbrow, Nov. 12, 7 a.m.: the agreement reached with the committee); [FRUS 1958–60, I, doc. 224](https://history.state.gov/historicaldocuments/frus1958-60v01/d224)
+        (SITREP 1, Nov. 12, 1 a.m.); Department of State, Central Files, 751K.00/11–1260. [FRUS 1958–60, I, doc.
+        215](https://history.state.gov/historicaldocuments/frus1958-60v01/d215) (editorial note: reports of the
+        attempted coup reached Washington late in the afternoon of Nov. 10, by the attachés, the MAAG, the Department
+        and the CIA). FRUS 1958–60, I, docs. [218](https://history.state.gov/historicaldocuments/frus1958-60v01/d218),
+        [228](https://history.state.gov/historicaldocuments/frus1958-60v01/d228), [232](https://history.state.gov/historicaldocuments/frus1958-60v01/d232)
+        (Durbrow), [235](https://history.state.gov/historicaldocuments/frus1958-60v01/d235) (Mendenhall''s letter);
+        [219](https://history.state.gov/historicaldocuments/frus1958-60v01/d219) (Durbrow, Nov. 11, 5 p.m.: loyal
+        armor and troops on the way, his hope the two sides get together); [227](https://history.state.gov/historicaldocuments/frus1958-60v01/d227)
+        (McGarr, Nov. 12: Diệm''s broadcast offering a provisional government); [233](https://history.state.gov/historicaldocuments/frus1958-60v01/d233)
+        (McGarr, Nov. 13: the rebels'' capitulation, about 2 p.m. Nov. 12); [257](https://history.state.gov/historicaldocuments/frus1958-60v01/d257)
+        (Durbrow, Dec. 4: both sides urged to negotiate); [238](https://history.state.gov/historicaldocuments/frus1958-60v01/d238)
+        (Lansdale, Nov. 15: Durbrow urged Diệm "to give in to rebel demands to avoid bloodshed"). [[w.miller-misalliance]],
+        202–04, 207–13 (202–04: the coup and its end; 212–13: Durbrow); [[w.watson-into-the-missile-age]], 648 (the
+        attempt, the night of Nov. 11–12, put down with loyal troops); [[w.marolda-united-states-navy-and]], 142
+        (the attack on the palace, Nov. 11; the talks; the loyal divisions; the surrender the next morning); [[w.schulimson-joint-chiefs-of-staff]],
+        26–27; [[w.gibbons-u-s-government-and]], I, 342 (the attempt; Durbrow pressing Diệm to meet the rebels and
+        avoid bloodshed); [[w.moyar-triumph-forsaken]], 108–13 (the attack, the negotiations, the loyal troops,
+        the leaders'' flight to Cambodia; 110, 112–13: Durbrow''s calls to Thuần and Diệm for a settlement); [[w.schulimson-joint-chiefs-of-staff]],
+        26 (Thi''s three battalions of paratroopers and two companies of marines, the early hours of Nov. 11); [[w.mann-grand-delusion]],
+        219 (mid-November: junior officers storm the palace; Diệm promises political reforms and free elections;
+        troops loyal to him intervene and the coup is put down; not the day, the paratroops or Thi, the surrender
+        of Nov. 12 or Cambodia); [[w.lich-su-khang-chien-chong-my]], II, 385; [[w.lich-su-khang-chien-chong-my]],
+        III, 316 n.1 (the night of Nov. 10–11, paratroop battalions under Col. Nguyễn Chánh Thi, commander of the
+        Saigon paratroop brigade, take some command posts and surround the Palace; the morning of Nov. 12 Khiêm,
+        commanding IV Corps, called by Diệm in secret, brings troops back and ends the revolt; Thi flees to Cambodia);
+        [FRUS 1961–63, III, doc. 133](https://history.state.gov/historicaldocuments/frus1961-63v03/d133) (the attempted
+        coup). Check: McGarr (FRUS 1958–60, I, doc. 233) has the coup leaders flown out at 2 p.m. Nov. 12 on a C-47,
+        "rumored for Phnom Penh" as its destination. To check: [[w.catton-diems-final-failure]]; [[w.jacobs-cold-war-mandarin]];
+        [[w.anderson-trapped-by-success]]; Lieut. Lương Đình Chi''s report on the signals command''s action against
+        the rebels, Nov. 1960, folder 6531, PTTĐNCH, TTLT2 (cited by [[w.miller-misalliance]], 204 n.55); NA Saigon,
+        Joint Weekly Analysis, 47 of 10 Nov 1960 (cited by [[w.marolda-united-states-navy-and]], 142 n.20a); USAF,
+        "Journal of Mutual Security," Dec 1960, Office of Air Force History, p. 149 (cited by [[w.marolda-united-states-navy-and]],
+        142 n.20b). Names: Nguyễn Chánh Thi, Diệm, Durbrow.'
+- edit:
+    id: cal.1962-10-25.south-asia
+    base: 843aaca6
+    set:
+      n: '[[w.prezidium-tsk-kpss-1954]], I, 1107 n.3 (the editors: a step toward Peking in the Cuban crisis; Moscow
+        went back to its neutral line later); [[w.lengxi-shinian-lunzhan-1956-1966]], 498 (Wu: *Pravda*''s editorial
+        of Oct. 25 supports China''s position, holds the McMahon line illegal and backs the proposals of the Chinese
+        statement of Oct. 24 for a peaceful settlement); [[w.macfarquhar-origins-of-the-cultural]], III, 314 (the
+        Pravda editorial says only that the McMahon Line had been imposed on both Indians and Chinese, that the
+        Chinese never recognized it and that Beijing''s statement of the previous day was a satisfactory basis for
+        negotiations; the People''s Daily reports it on the back page, after the stories of press support in North
+        Korea and North Vietnam); [FRUS 1961–63, V, doc. 326](https://history.state.gov/historicaldocuments/frus1961-63v05/d326)
+        (para. 30, Moscow momentarily supporting Peking). To check: [[w.pravda]], Oct. 25, 1962, the article''s
+        title and page (cited by [[w.prezidium-tsk-kpss-1954]], I, 1107 n.3); [[w.whiting-chinese-calculus-of-deterrence]],
+        131–3 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 314 n.98a); [[w.maxwell-indias-china-war]],
+        397–9 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 314 n.98b); [[w.gittings-survey-of-the-sino]],
+        178 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 314 n.98c); Renmin Ribao, Oct. 24, 1962 ([[w.renmin-ribao]])
+        (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 314 n.99a); Renmin Ribao, Oct. 27, 1962 (the North
+        Vietnamese Foreign Minister''s speech and the notice of the Pravda editorial) ([[w.renmin-ribao]]) (cited
+        by [[w.macfarquhar-origins-of-the-cultural]], III, 314 n.99b). See [[cal.1962-10-18.south-asia]].'
+- edit:
+    id: cal.1960-01-14.soviet-union
+    base: 561abf62
+    set:
+      n: '[FRUS 1958–60, X, pt. 1, doc. 140](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d140)
+        (NSC, Jan. 14). [[w.current-digest-of-the-soviet-press]], Feb. 10, 1960, 3–16, 23, for the text. [[w.fursenko-khrushchevs-cold-war]],
+        252–53 (the cut, 1.2 million); [[w.jackson-allen-welsh-dulles-vol-5]], 92 (the cutback in ground forces
+        and bombers; the rocket forces the most important arm); [[w.jackson-allen-welsh-dulles-vol-5]], 92; [FRUS
+        1961–63, V, doc. 326](https://history.state.gov/historicaldocuments/frus1961-63v05/d326) (para. 9, the 1960
+        military reorganization plan). Dulles''s report to the NSC that morning (FRUS 1958–60, X, pt. 1, doc. 140)
+        is entered on its own. Check: whether Khrushchev''s statement on the obsolescence of bombers under present
+        conditions, which FRUS 1961–63, VII, doc. 354, 859 has him name to Harriman on July 26, 1963, is this speech.
+        To check: [[w.taubman-khrushchev]]; [[w.zubok-failed-empire]]. Names: Khrushchev.'
+- edit:
+    id: cal.1962-10-23.missile-crisis-quarantine-3
+    base: 0b6b2bab
+    set:
+      n: 'Recited in [Proclamation No. 3504](https://www.presidency.ucsb.edu/documents/proclamation-3504-interdiction-the-delivery-offensive-weapons-cuba)
+        (Oct. 23, 1962) (the recommendation). [[w.ball-past-has-another-pattern]], 299 (19–0); [[w.fursenko-one-hell-of-a]],
+        255; [[w.rusk-as-i-saw-it-1990]], 236 (the OAS vote); [[w.fursenko-khrushchevs-cold-war]], 482 (the OAS);
+        [[w.sorensen-kennedy]], 706, 708 (the OAS unanimous); [FRUS 1961–63, XII, doc. 166](https://history.state.gov/historicaldocuments/frus1961-63v12/d166)
+        (Mexico''s support, as Ball recalls it). See [[cal.1962-10-16.missile-crisis]]. Names: Ball.'
+- edit:
+    id: cal.1963-05.soviet-union
+    base: bf4c79b6
+    set:
+      n: '[[w.fursenko-khrushchevs-cold-war]], 529; [[w.khrushchev-1964-stenogrammy]], 364 (the Fourth Chief Directorate''s
+        report, read to the plenum of Nov. 16, 1964: a haemorrhage in the brain, Apr. 11, 1963); [[w.macfarquhar-origins-of-the-cultural]],
+        III, 357 (Kozlov put out of politics on Apr. 11 by a severe stroke or heart attack, a day after calling
+        a Presidium meeting in Khrushchev''s absence; Conquest and Beschloss find no proof of foul play); [FRUS
+        1961–63, V, doc. 326](https://history.state.gov/historicaldocuments/frus1961-63v05/d326) (para. 12, Kozlov''s
+        illness). Check: the day. Check: the medical report read to the plenum of Nov. 16, 1964 dates the stroke
+        Apr. 11, 1963 ([[w.khrushchev-1964-stenogrammy]], 364); [[w.schattenberg-brezhnev]], 163, has a heart attack
+        in April 1963. To check: Sergei Khrushchev, *Khrushchev on Khrushchev* (1990), 30–32 (cited by [[w.fursenko-khrushchevs-cold-war]],
+        529 n.1); [[w.conquest-russia-after-khrushchev]], 114–17 (cited by [[w.macfarquhar-origins-of-the-cultural]],
+        III, 357 n.58a); [[w.beschloss-crisis-years]], 585 (cited by [[w.macfarquhar-origins-of-the-cultural]],
+        III, 357 n.58b). Names: Kozlov, Khrushchev.'
+- follows:
+    id: cal.1963-05-18.vietnam-saigon
+    add:
+    - cal.1963-05-18.vietnam-saigon-2
+    basis: Diệm speaking of the press conference at the meeting (FRUS 1961–63, III, doc. 131)

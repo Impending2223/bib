@@ -52,6 +52,10 @@ for o in d['ops']:
     if e:
         for a,b in ((" on a visit of May 2–4, with Nehru"," with Nehru"),("others endorsed U.S. linear plans through 1962, and the","and the")):
             if a in e['c']: e['c']=e['c'].replace(a,b); hit+=1
+now={o['add']['entry']['c'][:60]:o['add']['entry']['id'] for o in fin(2)['ops'] if 'add' in o}
+for o in d['ops']:   # four entries took another id later, their lines the same
+    e=o.get('add',{}).get('entry')
+    if e and e['c'][:60] in now: e['id']=now[e['c'][:60]]
 print(2,'reversed',hit); out(2,d)
 for n,s in ((4,'20261223T065507Z'),(5,'20261223T071137Z')):
     d=Y('/home/user/readings/snapshots/b/frus-1963-05-%d-sonnet/%s.yaml'%(n,s)); out(n,d)
