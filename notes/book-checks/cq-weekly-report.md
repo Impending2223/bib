@@ -61,7 +61,7 @@ issue | Drive id of the text
 1960-11-11 | `1O0Wvm0quAS2ccP4K4qqwVmWrHcQl-EXk`
 1960-11-18 | `1QQR5uI8BpXk2U4i94PsS-kPfB61wPQQf`
 1960-11-25 | `1tiCYBBMyfSxLg6JGZBZEYAFxU4ONz0_k`
-1960-12-02 | `1hedpj4C67d6R0iKjaoRZcTVcmfuBqH8C`
+1960-12-02 | `12cCdgwRVGV5jXEXm_Pxzu1mz_fpIBSlE`
 1960-12-09 | `1w4jPUZpUlMucE_3X1TfmqJ2vdddJpoMM`
 1960-12-16 | `1hmtn27ha-rjosylcIWXJK1vwpTC87WPH`
 1960-12-23 | `1xvso0RoD1H2vQVPgnGJs_5N0PbrKv9Et`
