@@ -217,14 +217,15 @@ entries:
     place: texas
     thread: governors
     also: [elections-1962]
-    c: 'Texas Democratic runoff for governor: Connally over Don Yarborough, 565,174 to 538,924, 51.2 percent.'
-    n: '[Wikipedia, "1962 Texas gubernatorial election"](https://en.wikipedia.org/wiki/1962_Texas_gubernatorial_election). [[w.peirce-great-plains-states-of]], 292. See [[cal.1962-05-05.elections-1962]]. Names: Connally, Don Yarborough.'
+    c: 'Texas Democratic runoff for governor: Connally over Don Yarborough, 565,174 to 538,924, 51.2 percent.{1} The liberals came close to general control of the party; Connally, a moderate-conservative and Johnson''s close ally and former aide, resigned as Navy Secretary to run.{2}'
+    n: '[Wikipedia, "1962 Texas gubernatorial election"](https://en.wikipedia.org/wiki/1962_Texas_gubernatorial_election). [[w.peirce-great-plains-states-of]], 292; [[w.cq-weekly-report]], Nov. 29, 1963, 2071, 2079. See [[cal.1962-05-05.elections-1962]]. Names: Connally, Don Yarborough, Johnson.'
     src:
-      c: 8b5050f4
+      c: c66491d9
       rows:
-        - 'https://en.wikipedia.org/wiki/1962_Texas_gubernatorial_election: all'
-        - 'w.peirce-great-plains-states-of 292: all'
-    tags: [state:tx, name:connally-john, name:yarborough-don, a:place:texas]
+        - 'https://en.wikipedia.org/wiki/1962_Texas_gubernatorial_election: 1'
+        - 'w.peirce-great-plains-states-of 292: 1'
+        - 'w.cq-weekly-report Nov. 29, 1963, 2071, 2079: 2'
+    tags: [state:tx, name:connally-john, name:yarborough-don, a:place:texas, name:johnson-lyndon-b]
     short: Connally over Don Yarborough
     time_range:
       - 1962-06-03T03:00Z
@@ -1835,6 +1836,13 @@ entries:
     c: 'Élysée: de Gaulle opens the Algerian self-determination referendum campaign with a radio and television address.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 417. Names: de Gaulle.'
     tags: [name:de-gaulle-charles]
+  - id: cal.1962-06-08.farm
+    when: June 8
+    date: '1962-06-08'
+    thread: farm
+    c: The Republican Congressional Committee charges that a subcommittee's minority counsel was fired when he found Estes had "chummy contacts" with Johnson; never substantiated; Republican efforts to implicate Johnson fail.
+    n: '[[w.cq-weekly-report]], Nov. 29, 1963, 2078. Names: Estes, Johnson.'
+    tags: [name:billie-sol-estes, name:johnson-lyndon-b]
   - id: cal.1962-06-09.china-leadership
     when: June 9
     date: '1962-06-09'

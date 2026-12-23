@@ -3490,3 +3490,8 @@ Undated in the book, for another source:
 
 - `cal.1963-11-13.medicare`: the President's statement of Nov. 14 on the committee's report, 1963 Pub. Papers 853, not read.
 - Rhetorical illustrations in Kennedy's addresses of Nov. 15-18 and courtesies to hosts (pp. 2051-2058), not yet told.
+
+## CQ Weekly Report, Nov. 29, 1963 (cq-1963-11-f, merged Dec. 23, 2026)
+
+- Public Papers cites for the Austin speech of Nov. 22, the Nov. 23 mourning proclamation and Kennedy's Sept. 23 letter to Albert Thomas: not read.
+- `cal.1963-11-21.trade-2`: the day the Borisov mission arrived (CQ: Oct. 21); read Ball, 202, 310.

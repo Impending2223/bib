@@ -16,7 +16,7 @@ b18-witcover-res-3 | same | 255-360 | 4 | merged Dec. 22 (80 added)
 b18-witcover-res-4 | same | 361-466 | 4 | merged Dec. 23 (144 added)
 b18-ambrose-2 | `w.ambrose-nixon`, vol. 2 | 11-132 (1963-67) | 20 |
 b18-ambrose-3 | same | 133-245 (1968 to the inauguration) | 20 |
-b18-gellman-c-1, -2, -3 | `w.gellman-campaign-of-the-century` | 1-118; 119-216; 217-323 | 22 | -1 and -2 read, to merge; -3: 217-249 being mended, then 250 on
+b18-gellman-c-1, -2, -3 | `w.gellman-campaign-of-the-century` | 1-118; 119-216; 217-323 | 22 | -1 merging; -2 read, to merge; -3 read to 249
 b18-gellman-a | `w.gellman-president-and-the-apprentice` | from 1960 in chs. 28-34 to the end | 21, 37 |
 b18-farrell | `w.farrell-richard-nixon` | 1960 to the inauguration | 16, 32, 48 |
 b18-aitken | `w.aitken-nixon` | 1960 to the inauguration | the copy prints no page numbers in its text |
@@ -36,7 +36,7 @@ cq-1963-11-b | Nov. 8, 1963 | 1891-1931 | merged Dec. 23 (311 added)
 cq-1963-11-c | Nov. 15, 1963, Part I, the special report on the 1964 candidates | 1923-1972 | merged Dec. 23 (357 added)
 cq-1963-11-d | Nov. 15, 1963, the week's issue | 1971-2019 | merged Dec. 23 (382 added)
 cq-1963-11-e | Nov. 22, 1963 | 2017-2065 | merged Dec. 23 (175 added)
-cq-1963-11-f | Nov. 29, 1963 | 2063-2113 | merging
+cq-1963-11-f | Nov. 29, 1963 | 2063-2113 | merged Dec. 23 (157 added)
 cq-1963-12-a | Dec. 6, 1963 | 2109-2149 | reading (one reader)
 
 Two files of Nov. 15, 1963, are two parts, not duplicates: the special report on the 1964 conventions (pp. 1923-1972, `14W4jQA9XhG6_AK3C_OXmSxW47FDrN4e-`) and the week's issue (pp. 1971-2019, `12xGLKeCjauuFNohC9pfv756h1DkXQZhg`). OCR: `tools/survey/ocr.py`, in date order.

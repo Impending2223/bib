@@ -281,3 +281,68 @@ The reader's list, made page by page, not sentence by sentence; the speeches, th
 ### Leads
 
 - cal.1963-11-13.medicare: the President's statement of Nov. 14 on the committee's report, 1963 Pub. Papers 853, not read.
+
+## Nov. 29, 1963
+
+Run cq-1963-11-f, Dec. 23, 2026: one Sonnet reader (the whole issue, in four passes, rereading the pages against the patch); merged Dec. 23, 2026.
+
+Copy: the owner's Drive scan `1PnOD_wMLReRMse3ToBQOyyn0pneqb67A`, 51 PDF pages. Printed page = PDF page plus 2062 to PDF 34 (p. 2096; checked on the printed footers); PDF 35 blank; PDF 36 an unnumbered errata sheet (the Nov. 8 vote chart, p. 1928); from PDF 37 (p. 2097) printed = PDF page plus 2060; PDF 50 is p. iv; the issue ends at p. 2109.
+
+### Read
+
+Pp. ii and iv, 2065-2109. Pp. 2065-2068, 2080-2084, 2086-2088, 2090-2096 and 2098 on page images; 2069-2079 from OCR text with figures and tables on cropped images; 2085 and 2089 looked at again; 2097-2109 on images. The merger looked at p. ii and read the OCR of 2098-2101 and iv. No footnotes; no witnesses registered. Not read: the profile's back references to CQ pages 1924, 1874, 1405, 1853, the 1962 Almanac 1002, 1959 Report 1133, 1958 Almanac 671, and pp. 1117-2039 cited by the later stories.
+
+### Cites held up by outcome (C29)
+
+No calendar entry cited the issue before the run. Cites on pp. 2069-2079 to entries already in are plain supports save those below.
+
+- p. 2065: the oath at 1:39 p.m.; the calendar has 2:38. Check.
+- p. 2067: about 30 governors; the calendar has some forty. Check.
+- pp. 2071, 2076: Kennedy 34,221,349, margin 112,803; the calendar has 34,227,096. Check.
+- p. 2078: Estes's swindling conviction printed Nov. 7, 1961, before the arrest of March 1962. Check.
+- p. 2079: the end of campaigning dated Oct. 23, 1962; the calendar has Johnson's return Oct. 20 (joined there).
+- p. 2068: the Cabinet asked to stay Nov. 24; the calendar has Nov. 23. Check.
+- p. 2097: the caucus nomination Jan. 9, 1962, where `cal.1962-01.congress` has no day. Check.
+- pp. 2100-2101: the Borisov delegation arrives Oct. 21; `cal.1963-11-21.trade-2` has Nov. 21. Both kept, with Checks. CQ also has terms settled with the Russian negotiators by Nov. 8 (p. 2101), and the Daily Digest (D567) says nothing of an arrival; the Nov. 21 wording rests, if on anything, on Ball, 202, 310, not read.
+
+### Merge
+
+- Told already, folded in: Proxmire's 1961 loan limit; Senate Banking's Nov. 8 report of S. 298 and S. 1309; the Joint Committee's Nov. 20 report; the Nov. 20 Banking hearing; Johnson's Mar. 26 television interview; the Lockheed agreement (`cal.1961-05.civil-rights-the-executive-2` combined into `cal.1961-05-25.civil-rights-the-executive`, which dates it).
+- Lines that would have run over 100 words were given entries of their own.
+- The p. ii table is told by stage in `cal.1963-11-29.congress-2` to `-5`.
+- Caldwell B. Esselstyn joined to `caldwell-esselstyn`.
+
+### Passed over
+
+| page | date | unit | ground |
+|---|---|---|---|
+| 2068 | 1942-1958 | the earlier careers of Johnson's associates (Fortas, Clifford, Siegel, Rowe and others) | outside the span |
+| 2069 | 1908-1955 | Johnson's birth, family, schooling, jobs, Kleberg, NYA, marriage, daughters' births | outside the span |
+| 2070 | 1941-1955 | war service; heart attack of July 2, 1955 and recovery; House election 1937 and re-elections; 1941 Senate race | outside the span |
+| 2070 | 1948-1954 | the 1948 runoff and contest; 1954 primary and election | outside the span |
+| 2071 | 1959 | Texas law letting a candidate seek two offices | outside the span |
+| 2071 | 1937-1956 | ties with Roosevelt; Times interview of 1945; 1952 and 1956 Texas party fights, Johnson's Aug. 28, 1952 statement, May 5, 1956 vote | outside the span |
+| 2071 | 1958-1959 | Dec. 13, 1958 disclaimer; CQ voting study of 1957-59; attempts in 1959 to align with the West | outside the span |
+| 2072 | 1948-1959 | 1948 helicopter advertisement; majority whip and leader posts; July 27, 1953 and Sept. 14, 1959 statements; Lehman, Mar. 25, 1958; "What I Believe", spring 1959; June 23, 1959 | outside the span |
+| 2072-2073 | 1953-1959 | State of the Union response; foreign-policy, budget and foreign-aid criticism; 1957 Israel letter; Advisory Council exchanges; Proxmire's attacks and the May 28, 1959 debate; Sept. 14, 1959 | outside the span |
+| 2074 | 1937-1959 | committee assignments; Monitor story of Aug. 21, 1958; July 1959 CQ poll; ADA ratings 1957-59; 1955-59 programs and bills | outside the span |
+| 2075 | 1949-1959 | oil and gas votes and statements; defense and space statements; McCarthy censure; 1955-59 civil rights stands and cloture | outside the span |
+| 2081-2084 | 1941-1959 | Johnson's key votes of those years, subject by subject | outside the span |
+| 2084 | 1945-1959 | CQ's voting scores of Johnson, 79th Congress to 1959 | outside the span |
+| 2097-2098 | 1891-1959 | McCormack's birth, schooling, bar, Massachusetts posts, marriage, House elections, leadership from 1940, votes of 1933-59, the 1939 Spain appeal, 1949 and 1959 school bills, Mrs. McCormack's 1945 medal | outside the span |
+| 2098 | 1945-1947 | Truman's request, the 1947 succession law and the votes on it | outside the span |
+| 2099 | 1953 | Kennedy's coming to the Senate at 35, recalled by Dirksen | outside the span |
+| 2100 | 1934 | the Johnson Act | outside the span |
+| 2102-2104 | 1938-1958 | the 1938 Foreign Agents Act, 1956 Library Services Act, 1958 Small Business Investment Act | outside the span |
+| 2108 | 1946-1959 | earlier offices and races of the Louisiana candidates | outside the span |
+| 2109 | 1963 | members' votes in the chart of CQ votes 199-204 | the vote and party split told; members' votes not told one by one (assignment) |
+
+Entries with no `place:` are statements, conditions or reports for which the pages give no place.
+
+### People rows added
+
+In `sources/people.yaml`: the names new to the register (Johnson's associates, hearing witnesses, the Louisiana candidates and the like).
+
+### Leads
+
+- Public Papers cites for the Austin speech of Nov. 22, the Nov. 23 mourning proclamation and Kennedy's Sept. 23 letter to Albert Thomas: not read; the entries cite CQ alone.
