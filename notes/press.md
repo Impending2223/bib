@@ -128,3 +128,5 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1962-01-27 | *Die Welt* | article, pp. 1-2 | Mende for ambassadorial talks between Bonn and Moscow | AAPD 1962, no. 50, 251 n.7 | aapd-1962-r02
 1962-01-29 | *Die Welt* | item, p. 2 | Mende: ambassadors not bound to be deaf and dumb | AAPD 1962, no. 50, 251 n.7 | aapd-1962-r02
 1962-01-30 | *Die Welt* | item, p. 4 | Strauss meets Stikker in Paris | AAPD 1962, no. 35, 196 n.14 | aapd-1962-r02
+1961-11-22 | *New York Herald Tribune* | article (Joseph Newman) | the United States mouse-trapped on the test talks | FRUS 1961-63, VII, doc. 98 | frus-1961-11-9
+1961-11-22 | a morning paper (not named) | column (Alsop) | de Gaulle, as Kennedy and Adenauer discuss it | FRUS 1961-63, XIV, doc. 221 | frus-1961-11-9
