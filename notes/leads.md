@@ -3646,3 +3646,17 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - Commander Kline (DOD), Mr. Mills (State), Dykes, Pozinsky: identities.
 - XII, 379: "the Secretary General ruled" at the end of the May 8-10 Security Council discussion: whether U Thant; the Council's record.
 - XVIII, 239: the Intelligence Board's concurrence dated April 10 against the May 8 estimate.
+
+## FRUS documents of May 26-29, 1963 (frus-1963-05-8, Sonnet reader, merged Dec. 23, 2026)
+
+### Foreign
+- Kennedy's meeting with Wright, May 27 (cal.1963-05-27.taiwan-2): no record found by FRUS; the Appointment Book (Kennedy Library).
+- The memorandum of the President's May 29 talk with the NATO ministers (cal.1963-05-29.europe-and-the-alliance): Central Files, NATO 8-2.
+- Telegrams 1799 and 1150 (Laos, May 29), 1035 and 1012 (Afghan-Pakistani talks), Madrid 1224 (cal.1963-05-22.spain): not printed; Central Files.
+- The Afghan-Pakistani joint communiqué, planned for May 29 or after (cal.1963-05-28.afghanistan-2): a press or Department record of its issue.
+- The von Hassel interview, *Frankfurter Allgemeine Zeitung*, May 24, 1963 (cal.1963-05-28.europe-and-the-alliance-8): the paper itself.
+- David Halberstam, *New York Times*, May 29, 1963, 5 (cal.1963-05-29.vietnam-saigon-5): TimesMachine.
+- Johnson to Taylor, May 28 (cal.1963-05-28.korea): five pages not declassified; DEF 15 S KOR-US.
+
+### National
+- NSAM 247's answers and the June 16 McNamara-Rusk memorandum (cal.1963-06-16.spain): Lot 72 D 316.
