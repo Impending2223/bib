@@ -494,3 +494,38 @@ def test_a_month_over_budget_is_reported_and_an_old_part_left_out(monkeypatch, t
     assert rows["cal1960-01.html"]["over"] and rows["cal1960-01.html"]["alone"]
     assert not rows["threads-laos-1960.html"]["alone"]
     assert "threads-laos-1960Q4.html" not in rows and "threads-berlin-1961.html" in rows
+
+
+def _dept(k, short, n):
+    return (f'<details class="cgr exu" id="ex196501-{k}"><summary><h4 id="ex196501-{k}-h" class="exuh" data-short="{short}">'
+            f'Department of {short}</h4></summary><details class="cgr" id="ex196501-{k}-sub"><summary>A bureau</summary>'
+            + "d" * n + "</details></details>")
+
+
+def test_departments_over_budget_cut_between_departments(monkeypatch, tmp_path):
+    """A piece of a term with one h3, over budget: cut between its departments, never inside one; cut() makes the pages,
+    the bureaus with their department; a section on two parts stays on the first alone."""
+    depts = _dept("state", "State", 900) + _dept("treasury", "Treasury", 300) + _dept("defense", "Defense", 700)
+    h3 = '<h3 id="t196501-departments" data-short="Departments">Executive departments</h3>'
+    piece = ('<html><head><title>E</title></head><body><main id="doc"><h2 class="pgcont" id="pgc-t196501-departments" '
+             'data-of="t196501" data-short="1965, Departments">1965, continued</h2>' + h3 + depts + '</main></body></html>')
+    full = ('<html><head><title>E</title></head><body><main id="doc"><h2 id="t196501" data-short="1965">1965</h2>'
+            '<p id="ex-head">h</p>' + h3 + depts + '</main></body></html>')
+    c = {"budget": 2200, "fill": 1.0, "executive": {"parts": [
+        {"page": "executive-1965", "label": "1965", "sections": ["t196501"]},
+        {"page": "executive-1965x", "label": "1965", "sections": ["t196501"]},
+        {"page": "executive-1965-departments", "label": "1965, Departments", "sections": ["t196501/t196501-departments"]}]}}
+    conf_(monkeypatch, c)
+    (tmp_path / "executive-1965.html").write_text(EXEC_HEAD, encoding="utf-8")
+    (tmp_path / "executive-1965-departments.html").write_text(piece, encoding="utf-8")
+    parts = pages.propose(str(tmp_path), pages.measure(str(tmp_path)))["executive"]["parts"]
+    assert [p["page"] for p in parts] == ["executive-1965", "executive-1965-departments", "executive-1965-defense"]
+    assert parts[2]["sections"] == ["t196501/ex196501-defense"] and parts[1]["label"].endswith("State–Treasury")
+    conf_(monkeypatch, {"executive": {"parts": parts}})
+    out = pages.cut("executive", full, "E")
+    m = pages.MAPS["executive"]
+    assert m["ex196501-treasury-sub"] == "executive-1965-departments" and m["ex196501-defense-sub"] == "executive-1965-defense"
+    for k in ("departments", "defense"):
+        h = out[f"executive-1965-{k}.html"]
+        assert h.count("<details") == h.count("</details>")
+    pages.reset()
