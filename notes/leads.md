@@ -2938,3 +2938,16 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - The Bogota Embassy's telegram 229 on the Vichada incident, and its day; `cal.1961-09.latin-america-colombia`.
 ### Names
 - "Dato" Fenner, police commissioner in Malaya (I, doc. 159): the full name; `cal.1961-10-12.vietnam-11`.
+
+## FRUS of Oct. 13-15, 1961 (frus-1961-10-5, both readers, merged Dec. 23, 2026)
+### National
+- Adenauer to Kennedy, Oct. 4 (Kennedy Library; XIV, doc. 176 n.3); `cal.1961-10-04.berlin-and-vienna-3`.
+- Seaborg's letter of Oct. 30 and the NSC memorandum of Nov. 2 (VII, 210-14 and 217-22); `cal.1961-10-30.testing-2`, `cal.1961-11-02.testing`.
+- NSAM 94 (XIV, doc. 148); `cal.1961-09-14.berlin-and-vienna-3`.
+- The Leopoldville dispatch of Oct. 12 is XXIII (1964-68), doc. 97; CIA telegrams 2180 and 2273 (Job 78-00435R) unread.
+- The Oct. 13 White House meeting on Taylor's directive: whether the 491st NSC sitting (I, doc. 163 n.2; JFK Log Book); `cal.1961-10-13.vietnam-2`.
+- Bundy's Smilax 3 messages (XXII, doc. 71 n.0 and doc. 72 n.1); `cal.1961-10-11.taiwan`.
+- Estimates 5-20 for the Taylor mission, not printed (I, doc. 168 n.1); `cal.1961-10-15.vietnam-2`.
+### Foreign
+- Subandrio's statement planned in Djakarta on the Dutch resolution: whether and when made; `cal.1961-10-13.west-new-guinea`.
+- Extracts of Kennedy's letter in Grewe, *Rückblenden*, 506-07; `cal.1961-10-13.berlin-and-vienna-2`.

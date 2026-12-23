@@ -87,14 +87,15 @@ ops:
       n: '[FRUS 1961–63, X–XII, microfiche supp., doc. 185](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d185).
         Luis Quintanilla had explained the housing plans; Bowles offered an advance copy of the speech. Made public:
         FRUS 1961–63, X–XII, microfiche supplement (1998). Names: Bowles, Tello, Mann, López Mateos, Quintanilla.
-        Check: the place; FRUS gives none.'
+        Check: the place; the memorandum gives none, and Bowles''s telegram of the day is from Mexico City ([FRUS
+        1961–63, XII, doc. 34](https://history.state.gov/historicaldocuments/frus1961-63v12/d34)).'
       tags:
       - name:bowles-chester
       - name:tello-manuel
       - name:mann-thomas-c
       - name:lopez-mateos-adolfo
       - name:luis-quintanilla
-      - ok:fields-place
+      place: mexico-city
 - add:
     entry:
       id: cal.1961-10-19.cuba
@@ -234,7 +235,7 @@ ops:
       - name:kennedy-john-f
 - add:
     entry:
-      id: cal.1961-10-16.berlin-and-vienna
+      id: cal.1961-10-16.berlin-and-vienna-4
       when: Oct. 16
       date: '1961-10-16'
       place: washington
@@ -286,8 +287,7 @@ ops:
         call Bennett in Friday. Bennett: no word from Washington, and none expected before month''s end.'
       n: '[FRUS 1961–63, XVI, doc. 320](https://history.state.gov/historicaldocuments/frus1961-63v16/d320). "Late
         yesterday" in the telegram of Oct. 19. Made public: FRUS 1961–63, XVI (1994). Names: Arliotis, Bennett,
-        Dovas. Check: who Bennett is beyond the signature; the place. Check: the Prime Minister''s name; the telegram
-        gives the title, and Dovas is named as Prime Minister.'
+        Dovas. Check: who Bennett is beyond the signature; the place.'
       tags:
       - name:arliotis
       - name:bennett
@@ -383,15 +383,15 @@ ops:
       n: '[FRUS 1961–63, XVI, doc. 321](https://history.state.gov/historicaldocuments/frus1961-63v16/d321). Telegram
         600 from Athens. Made public: FRUS 1961–63, XVI (1994). To check: Athens telegram 600, Nov. 6, 1961, Central
         Files 781.13/11–661 (cited by FRUS 1961–63, XVI, doc. 321). Names: Karamanlis, Papaligouras, Averoff, Theotokis,
-        Rallis, Protopapadakis, Pipinelis. Check: the day the cabinet was named.'
+        Protopapadakis. Check: the day the cabinet was named. Check: who Rallis and Pipinelis are; the note gives
+        surnames alone.'
       tags:
       - name:karamanlis-constantine-g
       - name:papaligouras-panayiotis
       - name:averoff-tossizza-evangelos
       - name:theotokis
-      - name:rallis-george
       - name:protopapadakis
-      - name:pipinelis-panayotis
+      - ok:name-untagged
 - add:
     entry:
       id: cal.1961-10-19.middle-east-dimona
@@ -626,13 +626,13 @@ ops:
         through General Dương Văn Minh, holding off the family, perhaps Nhu on a trip; then Nguyễn Đình Thuần; then
         Trương Vĩnh Lễ of the Assembly, weak; Bùi Văn Lương, Võ Văn Hải or Trần Văn Đĩnh; or a military caretaker
         under Minh. No government of anti-Communist oppositionists, or under Diệm''s brothers, though Ngô Đình Cẩn
-        might keep Huế. Later marginal notes, apparently Mendenhall''s, ask of Bửu Hội, Trần Quốc Bửu, Colonel Thảo
-        and Dzu, and say Thuần lacks political support and has made too many enemies.'
+        might keep Huế. Later marginal notes, apparently Mendenhall''s, ask of Bửu Hội, "Tran qui Buu," "Lt. Col.
+        Thao" and "Maitre Dzu," and say Thuần lacks political support and has made too many enemies.'
       n: '[FRUS 1961–63, I, doc. 181](https://history.state.gov/historicaldocuments/frus1961-63v01/d181). Luyện
         as front man ruled out too; the marginal notes also put two question marks on reconsidering Diệm and suggest
         a government "under Kim." Made public: FRUS 1961–63, I (1988). Names: Thơ, Dương Văn Minh, Nhu, Thuần, Trương
-        Vĩnh Lễ, Bùi Văn Lương, Võ Văn Hải, Trần Văn Đĩnh, Diệm, Ngô Đình Cẩn, Mendenhall, Bửu Hội, Trần Quốc Bửu,
-        Thảo, Dzu, Luyện. Check: who "Kim" and "Dzu" are. Check: the names and diacritics of Bùi Văn Lương, printed
+        Vĩnh Lễ, Bùi Văn Lương, Võ Văn Hải, Trần Văn Đĩnh, Diệm, Ngô Đình Cẩn, Mendenhall, Bửu Hội, Luyện. Check:
+        who "Kim," "Tran qui Buu," "Thao" and "Dzu" are. Check: the names and diacritics of Bùi Văn Lương, printed
         "Bui van Long".'
       tags:
       - name:nguyen-ngoc-tho
@@ -647,10 +647,8 @@ ops:
       - name:ngo-dinh-can
       - name:mendenhall-joseph-a
       - name:buu-hoi
-      - name:tran-quoc-buu
-      - name:pham-ngoc-thao
-      - name:truong-dinh-dzu
       - name:ngo-dinh-luyen
+      - ok:name-untagged
 - add:
     entry:
       id: cal.1961-10-20.trade
@@ -1119,7 +1117,7 @@ ops:
       - france
       - defense
       follows:
-      - cal.1961-10-17.africa-algeria-morocco
+      - cal.1961-10-17.africa-algeria-morocco-4
       c: 'William Bundy to Ball, on Mers-el-Kebir and other French bases in Algeria, sending the Joint Chiefs''
         reply: in neutral or, worse, hostile hands a serious menace to the West in North Africa, the Mediterranean
         and the Middle East, above all if the new Algerian state is not pro-Western; watch closely and, on a possible
@@ -1151,7 +1149,7 @@ ops:
       - name:gilpatric-roswell-l
 - add:
     entry:
-      id: cal.1961-10-17.africa-algeria-morocco
+      id: cal.1961-10-17.africa-algeria-morocco-4
       when: Oct. 17
       date: '1961-10-17'
       place: washington
@@ -1394,25 +1392,10 @@ ops:
         954, Oct. 21: "recent". Check: the day; the agreement''s terms.'
       tags:
       - ok:fields-place
-- add:
-    entry:
-      id: cal.1961-10-13.berlin-and-vienna-3
-      when: Oct. 13
-      date: '1961-10-13'
-      place: washington
-      thread: berlin-and-vienna
-      also:
-      - west-germany
-      c: Kennedy writes Adenauer, a letter that, with Grewe's reports, convinces Adenauer they are not very far
-        apart.
-      n: '[FRUS 1961–63, XIV, doc. 182](https://history.state.gov/historicaldocuments/frus1961-63v14/d182). Dowling''s
-        telegram of Oct. 19; the letter is printed as doc. 176 and not read here. Made public: FRUS 1961–63, XIV
-        (1993). To check: [FRUS 1961–63, XIV, doc. 176](https://history.state.gov/historicaldocuments/frus1961-63v14/d176).
-        Names: Kennedy, Adenauer, Grewe. Check: the place.'
-      tags:
-      - name:kennedy-john-f
-      - name:adenauer-konrad
-      - name:grewe-wilhelm
+- primary:
+    id: cal.1961-10-13.berlin-and-vienna-2
+    text: '[FRUS 1961–63, XIV, doc. 182](https://history.state.gov/historicaldocuments/frus1961-63v14/d182) (Adenauer
+      to Dowling on the letter, Oct. 19)'
 - add-words:
     id: cal.1961-10-12.cuba-5
     words: 'Summed up Oct. 13: little operational benefit, Miró using the funds for individuals of his choosing
@@ -1422,4 +1405,5 @@ ops:
       the summary''s last three paragraphs; Miró expects the subsidy at least until June 29, 1962)'
 - check:
     id: cal.1961-10-12.cuba-5
-    text: the Oct. 13 summary has Miró expect the subsidy "at least until 29 June 1962," the report to July 1
+    text: 'Check: the Oct. 13 summary has Miró expect the subsidy "at least until 29 June 1962," the report to July
+      1.'
