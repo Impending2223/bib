@@ -25,9 +25,12 @@ works:
   by: letter
 names:
   a:
-  - page: names-aa-ahma
+  - page: names-aa-aden
     from: a
-    label: Aa–Ahma
+    label: Aa–Aden
+  - page: names-adena-ahma
+    from: adena
+    label: Adena–Ahma
   - page: names-ahme-ali
     from: ahme
     label: Ahme–Ali
@@ -53,9 +56,12 @@ names:
   - page: names-boun-brear
     from: boun
     label: Boun–Brear
-  - page: names-breat-buckleyo
+  - page: names-breat-browng
     from: breat
-    label: Breat–Buckley, O
+    label: Breat–Brown, G
+  - page: names-brownh-buckleyo
+    from: brown-h
+    label: Brown, H–Buckley, O
   - page: names-buckleyw-bung
     from: buckley-w
     label: Buckley, W–Bung
@@ -106,9 +112,12 @@ names:
   - page: names-cliffo-collinsjf
     from: cliffo
     label: Cliffo–Collins, J F
-  - page: names-collinsjl-cz
+  - page: names-collinsjl-cout
     from: collins-j-l
-    label: Collins, J L–Cz
+    label: Collins, J L–Cout
+  - page: names-couv-cz
+    from: couv
+    label: Couv–Cz
   d:
   - page: names-da-degas
     from: d
@@ -211,9 +220,12 @@ names:
   - page: names-hare-harrish
     from: hare
     label: Hare–Harris, H
-  - page: names-harrisl-henn
+  - page: names-harrisl-head
     from: harris-l
-    label: Harris, L–Henn
+    label: Harris, L–Head
+  - page: names-heal-henn
+    from: heal
+    label: Heal–Henn
   - page: names-henr-hers
     from: henr
     label: Henr–Hers
@@ -509,16 +521,22 @@ names:
   - page: names-nit-nixonp
     from: nit
     label: Nit–Nixon, P
-  - page: names-nixonr-nolte
+  - page: names-nixonr-ni
     from: nixon-r
-    label: Nixon, R–Nolte
+    label: Nixon, R–Ni
+  - page: names-nj-nolte
+    from: nj
+    label: Nj–Nolte
   - page: names-nolti-nz
     from: nolti
     label: Nolti–Nz
   p:
-  - page: names-pa-pengm
+  - page: names-pa-pearsonj
     from: p
-    label: Pa–Peng, M
+    label: Pa–Pearson, J
+  - page: names-pearsonl-pengm
+    from: pearson-l
+    label: Pearson, L–Peng, M
   - page: names-pengz-peng
     from: peng-z
     label: Peng Zhen
@@ -566,10 +584,14 @@ names:
     label: Rusk, Dean
     only: rusk-dean
     years:
-    - page: names-ruskdean-1909-66
+    - page: names-ruskdean-1909-63
       from: 1909
+      to: 1963
+      label: Rusk, Dean, 1909–63
+    - page: names-ruskdean-1964-66
+      from: 1964
       to: 1966
-      label: Rusk, Dean, 1909–66
+      label: Rusk, Dean, 1964–66
     - page: names-ruskdean-1967-94
       from: 1967
       to: 1994
@@ -587,9 +609,12 @@ names:
   - page: names-schul-shoo
     from: schul
     label: Schul–Shoo
-  - page: names-shor-songq
+  - page: names-shor-smithhowardk
     from: shor
-    label: Shor–Song, Q
+    label: Shor–Smith, Howard K
+  - page: names-smithhowardw-songq
+    from: smith-howard-w
+    label: Smith, Howard W–Song, Q
   - page: names-songr-span
     from: song-r
     label: Song, R–Span
@@ -836,6 +861,16 @@ threads:
   - page: threads-africa-1964
     from: '1964-01-01'
     label: 1964–1969
+  berlin-and-vienna:
+  - page: threads-berlin-and-vienna-1960
+    from: '1960-01-01'
+    label: '1960'
+  - page: threads-berlin-and-vienna-1961
+    from: '1961-01-01'
+    label: 1961–1968
+  - page: threads-berlin-and-vienna-1969
+    from: '1969-01-01'
+    label: '1969'
   china:
   - page: threads-china-1960
     from: '1960-01-01'
@@ -1046,13 +1081,26 @@ threads:
   - page: threads-defense-1968
     from: '1968-01-01'
     label: 1968–1969
+  france:
+  - page: threads-france-1960
+    from: '1960-01-01'
+    label: 1960–1962
+  - page: threads-france-1963
+    from: '1963-01-01'
+    label: 1963–1967
+  - page: threads-france-1968
+    from: '1968-01-01'
+    label: 1968–1969
   laos:
   - page: threads-laos-1960Q1
     from: '1960-01-01'
     label: Jan.–Sept. 1960
-  - page: threads-laos-1960Q4
+  - page: threads-laos-1960
     from: '1960-10-01'
-    label: Oct. 1960–Dec. 1963
+    label: '1960'
+  - page: threads-laos-1961
+    from: '1961-01-01'
+    label: 1961–1963
   - page: threads-laos-1964
     from: '1964-01-01'
     label: 1964–1969
@@ -1096,6 +1144,13 @@ threads:
   - page: threads-vietnam-hanoi-1969
     from: '1969-01-01'
     label: 1969–1970
+  west-germany:
+  - page: threads-west-germany-1960
+    from: '1960-01-01'
+    label: 1960–1961
+  - page: threads-west-germany-1962
+    from: '1962-01-01'
+    label: 1962–1969
 places:
   cu:
   - from: '1960-01-01'
@@ -1180,6 +1235,13 @@ places:
   - from: '1968-01-01'
     label: 1968–1976
     page: places-new-york-state-1968
+  paris:
+  - from: '1960-01-01'
+    label: 1960–1962
+    page: places-paris-1960
+  - from: '1963-01-01'
+    label: 1963–1969
+    page: places-paris-1963
   peking:
   - from: '1960-01-01'
     label: '1960'
@@ -1567,13 +1629,6 @@ places:
   - from: '1968-10-01'
     label: Oct. 1968–Dec. 1976
     page: places-us-1968Q4
-  us-1961Q3:
-  - page: places-us-1961Q3-1961Q1
-    from: '1961-01-01'
-    label: Jan.–Sept. 1961
-  - page: places-us-1961Q3-1961Q4
-    from: '1961-10-01'
-    label: Oct. 1961–Dec. 1962
   ussr:
   - page: places-ussr-1960Q1
     from: '1960-01-01'
@@ -1640,12 +1695,14 @@ places:
     label: 1968–1972
     page: places-washington-1968
 retired:
+- names-aa-ahma
 - names-aa-ali
 - names-alia-az
 - names-ba-begg
 - names-ba-blanch
 - names-blanck-brear
 - names-blanck-buckleyo
+- names-breat-buckleyo
 - names-buckleyw-bz
 - names-ca-chel
 - names-ca-chenx
@@ -1653,6 +1710,7 @@ retired:
 - names-cheny-collinsjf
 - names-chenyu-christi
 - names-chenyu-cliff
+- names-collinsjl-cz
 - names-da-dengf
 - names-da-deo
 - names-dengx-deng
@@ -1664,6 +1722,7 @@ retired:
 - names-gore-gz
 - names-ha-harrish
 - names-ha-henn
+- names-harrisl-henn
 - names-henr-hofe
 - names-henr-humphreyd
 - names-ja-johnsonlynda
@@ -1689,14 +1748,18 @@ retired:
 - names-na-nguyenkhang
 - names-na-nis
 - names-nit-nz
+- names-nixonr-nolte
+- names-pa-pengm
 - names-pengz-perri
 - names-perro-pz
 - names-ra-rhodesg
 - names-ra-rockefellerm
 - names-rockefellern-rush
 - names-rusk-rz
+- names-ruskdean-1909-66
 - names-sa-schub
 - names-sa-shoo
+- names-shor-songq
 - names-shor-stend
 - names-songr-stend
 - names-stenn-sz
@@ -1707,6 +1770,8 @@ retired:
 - names-za-zhi
 - names-zhous-zz
 - places-us-1960Q4
+- places-us-1961Q3
 - places-ussr-1960
 - places-washington-1960
 - places-washington-1961Q1
+- threads-laos-1960Q4
