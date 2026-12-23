@@ -2770,3 +2770,19 @@ Not found in the calendar; each from memory, to be found in a source before it i
 ### Persons
 - Doc. 311: Robert S. McCollum of State, not the register's robert-j; left untagged.
 - Doc. 57: "Abbas" and the Congolese minister "Bahizi" by surname only; doc. 180: the "Martin" of the Apr. 7 memorandum.
+## FRUS Oct. 1–4, 1961 (frus-1961-10-1, both readers, merged Dec. 23, 2026)
+- cal.1961-10-02.vietnam: Deptel 337 (FRUS 1961–63, I, doc. 136), its day.
+- cal.1961-10-03.berlin-and-vienna-3 and cal.1961-10-04.berlin-and-vienna-2: Clay's telegrams 601 and 640 (XIV, docs. 159, 161 n.3).
+- cal.1961-10-03.middle-east-syria-2: Damascus 120 and 116 (XVII, docs. 111, 113).
+- cal.1961-10-03.latin-america-dominican-republic-6: Martin's report; [[w.martin-overtaken-by-events]], 64–83.
+### To settle
+- cal.1961-10-02.austria: which Under Secretary of State met Steiner.
+- cal.1961-09-29.taiwan: the telegram prints "Tsiang and Chen" where its note has Shen.
+- A thread for Antarctica (the Antarctic Treaty's entries are under law-of-the-sea).
+### Names
+- cal.1961-09-26.south-asia: Etemadi of the Foreign Office (whether Nur Ahmad Etemadi).
+### Untold, for a fresh pair
+- XII-supp., doc. 273a (CIA Inspector General's survey): sec. B's dated acts beyond those entered, sec. F from par. 5, secs. G–O and the annexes.
+- XIV, doc. 164: Rusk on a UN presence in Berlin and on East–West city cooperation; Gromyko's two variants on the GDR.
+- XII, doc. 322: the CIBAO irrigation project. IX, doc. 227: the enlarged Community's population and exports.
+- XXIII, doc. 420: Thanat on Communist propaganda against SEATO; Kennedy on redefining members' obligations without amendment.

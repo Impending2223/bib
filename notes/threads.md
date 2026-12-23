@@ -98,3 +98,7 @@ The general rule for choosing an entry's threads is `rules/content.md`, C4. Thes
 
 - `law-of-the-sea` is a top-level thread: the breadth of the territorial sea, fishing limits and fishery disputes, the continental shelf, the seabed.
 - China's warnings on intrusions into its waters and air space are in it only where they turn on the breadth of the sea claimed or the right to it.
+
+### Afghanistan and Ghana
+
+- `afghanistan` (top level) and `ghana` (under `africa`): country threads, made at the merge of frus-1961-10-1 under C4. An Afghan entry that is as much Pakistan's takes `south-asia` in `also:`.
