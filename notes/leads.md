@@ -3389,3 +3389,27 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - The 303 Committee meeting of Mar. 28, 1966: no record found (XXXII, doc. 163 n.3).
 - The President's choice on Bowdler's proposed message to Peralta is not marked on the copy (XXXI, doc. 88).
 - Identities not settled: the NATO acting Secretary General "Roberts" (XIII, doc. 139); "Ambassador Stewart" (XXXII, doc. 163); "Thompson", who set out the Cambodian invitation for Komer (XXVII, doc. 178 n.2); "General Peterson" of the Iran survey (XXII, doc. 123).
+## CQ Weekly Report, Jan. 1, 1960 (cq-1960-01-01, Sonnet and Haiku readers, merged Dec. 23, 2026)
+- National Education Association, *Estimates of School Statistics, 1959-60*, the source of the $5,160 teacher salary (CQ, Jan. 1, 1960, 18-20; `cal.1960-01-01.school-aid-5`): not read, not in the series' files.
+### To settle
+- The House at the opening of the session: CQ (1) gives 281 D, 153 R, 3 vacancies; `cal.1960-01-06.congress` has 280-153-4 (a Check there).
+- The election to succeed Alvin R. Bush: CQ (1) gives April 4; `cal.1960-04-26.specials` has Apr. 26 (a Check there).
+- Lleras Camargo's state visit: CQ (ii) gives Apr. 5-14; `cal.1960-04-05.latin-america` has Apr. 5-8 (a Check there).
+### No calendar home
+- The 86th Congress's membership rosters as the session opened (CQ, Jan. 1, 1960, 2-4): `congress/` and `committees.yaml` cover the 87th-93rd only; the owner to say whether the 86th is added.
+## CQ Weekly Report, Jan. 8, 1960 (cq-1960-01-08, Sonnet and Haiku readers, merged Dec. 23, 2026)
+- The Jan. 4 report of the Senate special subcommittee on Soviet power (Moss, Gruening, Muskie), told from CQ, 56-57 (`cal.1960-01-04.soviet-union-4`): the report itself not read.
+- The ADA's program statement of Jan. 4, told from CQ, 60 (`cal.1960-01-04.congress`): the statement itself not read.
+- *The Machinist*, Jan. 7, 1960 (`cal.1960-01-07.labor-3`): the issue not at hand.
+- The State provisions barring the eight governors CQ's correction names (CQ, Jan. 8, 1960, 59; `cal.1960-01-01.governors`; `elections/term-limits.yaml`): not read.
+### To settle
+- CQ, Jan. 8, 1960, 50, prints New Jersey's Senate challenger as "Robert B. Morris" (`cal.1960-01-08.elections-1960-33`); remembered, not checked: the former Internal Security Subcommittee counsel was Robert J. Morris.
+- Whether Byrnes did become the Republicans' chief spokesman on Ways and Means after Simpson's death, which CQ only expects (CQ, Jan. 8, 1960, 54; `cal.1960-01-07.congress-2`): later issues.
+## CQ Weekly Report, Jan. 15, 1960 (cq-1960-01-15, Sonnet and Haiku readers, merged Dec. 23, 2026)
+- The *Washington Post*'s report of Jan. 13 that military authorities at Berlin turn down press requests about Bonn officials accused of Nazi affiliations, told only from the question put to Eisenhower (CQ, Jan. 15, 1960, 85; `cal.1960-01-13.west-germany`): the Post not read.
+- The Senate Foreign Relations Committee's record of Jan. 18: whether the hearing on over-all foreign policy that CQ lists (iii) is Allen Dulles's closed session (`cal.1960-01-18.soviet-union-3`).
+- PL 86-326, the 99-year lease for the Agua Caliente reservation: CQ, Jan. 15, 1960, 76, gives no day of enactment (Statutes at Large, vol. 73); to confirm that it falls before the span.
+### To settle
+- CQ, Jan. 15, 1960, 92, dates Rayburn's words on the convention chairmanship "Jan. 17," after the issue's own date (`cal.1960-01-15.elections-1960-nomination-8`).
+- Gaitskell's visit: CQ gives Jan. 2-25 (Jan. 1, ii), Jan. 9-25 (Jan. 8, ii) and Jan. 16-25 (Jan. 15, iii) (`cal.1960-01-04.europe-and-the-alliance-britain`); a Gaitskell record would settle it.
+- The given name of the O'Brien who offers the resolution on Representative Boyle's death (CQ, Jan. 15, 1960, 89; `cal.1960-01-06.congress-10`, tagged as Thomas J. O'Brien of Illinois).

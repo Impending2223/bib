@@ -537,6 +537,25 @@ entries:
         witness: w.urquhart-hammarskjold
         reads: Mar. 4
         at: '359'
+  - id: cal.1960-03-01.trade
+    when: Mar. 1
+    date: '1960-03-01'
+    thread: trade
+    c: The Tariff Commission is to hold hearings on cotton.
+    n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. Check: that it took place as announced.'
+  - id: cal.1960-03-01.elections-1960-primaries
+    when: Mar. 1
+    date: '1960-03-01'
+    thread: elections-1960-primaries
+    also: [elections-1960]
+    c: Florida closes filing for the Presidential and Congressional primaries, and Alabama for the Congressional primary.
+    n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the closing date listed). Check: that it took place as announced.'
+    src:
+      c: 42a38fc0
+      rows:
+        - 'w.cq-weekly-report Jan. 1, 1960, ii: all'
+        - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
+    tags: [state:fl, state:al]
   - id: cal.1960-03-02.latin-america-trip
     when: Mar. 2
     date: '1960-03-02'
@@ -2332,6 +2351,14 @@ entries:
     n: '[[w.rust-before-the-quagmire]], 171–172 and n.37. Made public: [[w.rust-before-the-quagmire]] (2012). To check: Steeves to Parsons, Mar. 4, 1960, JGPP, box 2, folder 56 (cited by [[w.rust-before-the-quagmire]], 172 n.37). Names: Parsons, Smith, Steeves. Check: the place (the memorandum gives none; a Department paper takes Washington).'
     tags: [name:steeves-john-m, name:parsons-j-graham, name:smith-horace-h]
     aliases: [cal.1960-03-04.laos-6]
+  - id: cal.1960-03-04.elections-1960-primaries
+    when: Mar. 4
+    date: '1960-03-04'
+    thread: elections-1960-primaries
+    also: [elections-1960]
+    c: Wisconsin closes filing for the Presidential primary.
+    n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. Check: that it took place as announced.'
+    tags: [state:wi]
   - id: cal.1960-03-05.voting-rights
     when: Mar. 5
     date: '1960-03-05'
@@ -2864,6 +2891,18 @@ entries:
     c: Michael Scott, at Accra, telegraphs the Committee's Chairman asking that a body be appointed to investigate the allegations of Judge Hall's commission on the Windhoek riots and the responsibility of petitioners.
     n: 'U.N. doc. [A/AC.73/3](https://documents.un.org/api/symbol/access?s=A/AC.73/3&l=en&t=pdf), 117 (petition 41, received Mar. 6). Check: the wording, read from a poor copy. Check: the day sent; the record gives the day received. Names: Scott.'
     tags: [name:michael-scott, ok:fields-time, a:place:accra, a:place:windhoek]
+  - id: cal.1960-03-06.elections-1960
+    when: Mar. 6
+    date: '1960-03-06'
+    thread: elections-1960
+    c: New Mexico closes filing for the Congressional primary.
+    n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the closing date listed). Check: that it took place as announced.'
+    src:
+      c: 8c24af86
+      rows:
+        - 'w.cq-weekly-report Jan. 1, 1960, ii: all'
+        - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
+    tags: [state:nm]
   - id: cal.1960-03-06.africa-2
     when: Mar. 6
     date: '1960-03-06'
@@ -3348,6 +3387,35 @@ entries:
         - 'w.gaulle-lettres-notes-et-carnets 335–37: 1'
         - 'w.gaulle-lettres-notes-et-carnets 336: 2'
     tags: [name:de-gaulle-charles, ok:fields-place]
+  - id: cal.1960-03-07.elections-1960
+    when: Mar. 7
+    date: '1960-03-07'
+    thread: elections-1960
+    c: Maryland closes filing for the Congressional primary.
+    n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the closing date listed). Check: that it took place as announced.'
+    src:
+      c: f3ede355
+      rows:
+        - 'w.cq-weekly-report Jan. 1, 1960, ii: all'
+        - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
+    tags: [state:md]
+  - id: cal.1960-03-07.congress-powell
+    when: Mar. 7
+    date: '1960-03-07'
+    place: new-york-city
+    thread: congress-powell
+    also: [crime-and-hijacking]
+    c: Rep. Adam C. Powell Jr. (D, N.Y.) is to go on trial for income tax evasion in the U.S. District Court, New York.{2} His trial was put off on Dec. 31 from an earlier date to let him prepare against added charges by the Government.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, ii, 59. [[w.cq-weekly-report]], Jan. 15, 1960, iii. Names: Powell. Check: that it took place as announced.'
+    src:
+      c: 25da0ec1
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, ii, 59: 2, 3'
+        - 'w.cq-weekly-report Jan. 15, 1960, iii: 2'
+    tags: [name:powell-adam-clayton-jr]
   - id: cal.1960-03-08.cuba
     when: Mar. 8
     date: '1960-03-08'
@@ -3406,7 +3474,7 @@ entries:
     place: new-hampshire
     thread: elections-1960
     c: 'New Hampshire primary.{1} Republican: Nixon over Rockefeller (write-in), 65,204 to 2,745, 89.3 percent.{2} Democratic: Kennedy over others, 43,372 to 7,527, 85.2 percent.{3}'
-    n: 'N.H. *Manual for the General Court*, no. 37 (1961), pp. [284](https://archive.org/details/manualforgeneral37newh/page/n313), [382](https://archive.org/details/manualforgeneral37newh/page/n413). CQ Guide 6th (2010) 404. [[w.sorensen-kennedy]], 132–33 (Kennedy''s record vote); [[w.white-making-of-the-president]], 80 n.1, 118; [[w.gifford-center-cannot-hold]], 43 (Rockefeller''s write-ins in New Hampshire''s March contest; her figures differ: see the Check); [[w.obrien-no-final-victories]], 62, 64 (the first primary, New Hampshire, Mar. 8; Kennedy over Paul Fisher, a California penmaker, "by a nine-to-one margin"; not the totals or the Republican side). Names: Kennedy, Nixon, Nelson Rockefeller. Check: Gifford, [[w.gifford-center-cannot-hold]], 43, gives Nixon 65,077 to Rockefeller''s 2,890 write-ins.'
+    n: 'N.H. *Manual for the General Court*, no. 37 (1961), pp. [284](https://archive.org/details/manualforgeneral37newh/page/n313), [382](https://archive.org/details/manualforgeneral37newh/page/n413). CQ Guide 6th (2010) 404. [[w.sorensen-kennedy]], 132–33 (Kennedy''s record vote); [[w.white-making-of-the-president]], 80 n.1, 118; [[w.gifford-center-cannot-hold]], 43 (Rockefeller''s write-ins in New Hampshire''s March contest; her figures differ: see the Check); [[w.obrien-no-final-victories]], 62, 64 (the first primary, New Hampshire, Mar. 8; Kennedy over Paul Fisher, a California penmaker, "by a nine-to-one margin"; not the totals or the Republican side); [[w.cq-weekly-report]], Jan. 1, 1960, ii, 1. Names: Kennedy, Nixon, Nelson Rockefeller. Check: Gifford, [[w.gifford-center-cannot-hold]], 43, gives Nixon 65,077 to Rockefeller''s 2,890 write-ins.'
     src:
       c: 329a88ed
       rows:
@@ -3415,6 +3483,7 @@ entries:
         - 'w.white-making-of-the-president 80 n.1, 118: 1, 3'
         - 'w.gifford-center-cannot-hold 43: 1'
         - 'w.obrien-no-final-victories 62, 64: 1'
+        - 'w.cq-weekly-report Jan. 1, 1960, ii, 1: date'
     tags: [primary:1960-03-08, name:kennedy-john-f, name:nixon-richard-m, name:rockefeller-nelson, a:place:new-hampshire]
     short: the primaries, Mar. 8 to June 7 (CQ's returns)
     time_range:
@@ -3916,6 +3985,21 @@ entries:
     c: De Gaulle receives Theodor Heuss, former president of the Federal Republic of Germany.
     n: '[[w.gaulle-lettres-notes-et-carnets]], 308. Made public: [[w.gaulle-lettres-notes-et-carnets]] (1985). Names: de Gaulle, Heuss.'
     tags: [name:de-gaulle-charles, name:heuss-theodor]
+  - id: cal.1960-03-08.elections-1960-primaries
+    when: Mar. 8
+    date: '1960-03-08'
+    thread: elections-1960-primaries
+    also: [elections-1960]
+    c: Massachusetts closes filing for the Presidential primary.
+    n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. Check: that it took place as announced.'
+    tags: [state:ma]
+  - id: cal.1960-03-08.space-9
+    when: Mar. 8–10 and Apr. 5–7
+    date: '1960-03-08'
+    place: washington
+    thread: atomic-power
+    c: The Joint Committee on Atomic Energy is to hold authorization hearings.
+    n: '[[w.cq-weekly-report]], Jan. 15, 1960, iii. Check: that it took place as announced.'
   - id: cal.1960-03-09.sit-ins
     when: Mar. 9
     date: '1960-03-09'
@@ -4283,6 +4367,40 @@ entries:
     c: The Department tells Berckemeyer, the Peruvian Ambassador, of its deep concern at demands in Peru for annulment of the La Brea y Pariñas award, which would badly hurt the climate for U.S. investment. The U.S. opposes unilateral annulment of an international award and agreement, but not change by negotiation, and understands the company is more than anxious to convert to a concession under the Petroleum Code.
     n: '[FRUS 1958–60, V, microfiche supp., doc. PE–40](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/pe_d40) n.2 (the Department''s telegram 631 to Lima, Mar. 9; Central Files 823.2553/3–960). Made public: FRUS 1958–60, V, microfiche supp. (1991). To check: telegram 631 (cited by FRUS 1958–60, V, microfiche supp., doc. PE–40 n.2). Names: Berckemeyer. Check: the day of the call.'
     tags: [name:berckemeyer-fernando, a:polity:pe]
+  - id: cal.1960-03-09.elections-1960-primaries
+    when: Mar. 9
+    date: '1960-03-09'
+    thread: elections-1960-primaries
+    also: [elections-1960]
+    c: California closes filing for the Presidential primary.
+    n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. Check: that it took place as announced.'
+    tags: [state:ca]
+  - id: cal.1960-03-10.elections-1960-primaries
+    when: Mar. 10
+    date: '1960-03-10'
+    thread: elections-1960-primaries
+    also: [elections-1960]
+    c: New Jersey closes filing for the Presidential and Congressional primaries.
+    n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the closing date listed). Check: that it took place as announced.'
+    src:
+      c: c5e902a6
+      rows:
+        - 'w.cq-weekly-report Jan. 1, 1960, ii: all'
+        - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
+    tags: [state:nj]
+  - id: cal.1960-03-11.elections-1960-primaries
+    when: Mar. 11
+    date: '1960-03-11'
+    thread: elections-1960-primaries
+    also: [elections-1960]
+    c: Nebraska closes filing for the Presidential and Congressional primaries. Oregon closes filing for the Congressional primary, and for petitions to enter a name in the Presidential primary.
+    n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the closing date listed). Check: that it took place as announced.'
+    src:
+      c: 96600b76
+      rows:
+        - 'w.cq-weekly-report Jan. 1, 1960, ii: all'
+        - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
+    tags: [state:ne, state:or]
   - id: cal.1960-03-09.china-organization
     when: Mar. 9
     date: '1960-03-09'
@@ -6181,6 +6299,13 @@ entries:
     c: Herter receives Ben-Gurion at his home. Ben-Gurion comes away greatly encouraged, by his own account, and takes Herter's reply on anti-aircraft missiles as positive.
     n: '[FRUS 1958–60, XIII, doc. 151](https://history.state.gov/historicaldocuments/frus1958-60v13/d151) (Ben-Gurion''s message of June 9: "our conversation in your home on March 13"). Made public: FRUS 1958–60, XIII (1992). See [[cal.1960-03-13.middle-east]]. Names: Herter, Ben-Gurion. Check: the hour and who else was there.'
     tags: [name:herter-christian-a, name:ben-gurion-david]
+  - id: cal.1960-03-13.farm
+    when: Mar. 13–17
+    date: '1960-03-13'
+    place: denver
+    thread: farm
+    c: The National Farmers Union is to meet in convention at Denver.
+    n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. Check: that it took place as announced.'
   - id: cal.1960-03-14.cuba
     when: Mar. 14
     date: '1960-03-14'
@@ -6888,6 +7013,14 @@ entries:
     c: The British Ambassador confirms to Zellweger, in strict confidence, the substance of item 4 of Zellweger's letter of Mar. 11. Britain's reply to the USSR took the position that there was no reason to follow up the appeal, the ICC having completed its work. On its analysis of the latest Soviet and Chinese DRV statement, Britain thinks the USSR shares its view and considers the appeal a propaganda tactic. On the Prince and his colleagues, Britain favors release at a suitable time, given the lack of evidence, and so told Khamphan, who answered that the matter is not for the caretaker government.
     n: 'Zellweger to the Secretary-General, Vientiane, Mar. 14, 1960, cable no. 108 (dated 0749), [file p. 128](https://weburn.kb.se/handskrifter/559/004351559,7000004.pdf#page=128) (Hammarskjöld papers, Royal Library, Stockholm). Names: Zellweger, Khamphan. Check: the day of the British Ambassador''s talk with Zellweger, between Mar. 11 and 14; whether "the Prince" is Souphanouvong, as it seems; the ambassador, Lincoln, is not named in the cable.'
     tags: [name:zellweger, name:khamphan-panya, ok:fields-time, a:polity:uk]
+  - id: cal.1960-03-14.elections-1960-primaries
+    when: Mar. 14
+    date: '1960-03-14'
+    thread: elections-1960-primaries
+    also: [elections-1960]
+    c: Maryland closes filing for the Presidential primary.
+    n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. Check: that it took place as announced.'
+    tags: [state:md]
   - id: cal.1960-03-15.berlin-and-vienna
     when: Mar. 15
     date: '1960-03-15'
@@ -6911,7 +7044,7 @@ entries:
     follows:
       - cal.1960-03-15.testing-2
     c: 'Ten-Nation Disarmament Committee opens at Geneva: five NATO, five Warsaw Pact.{1} Eaton for the United States.{2}'
-    n: 'Letter to Frederick M. Eaton, [1960–61 Pub. Papers 290](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=342) (Mar. 12, 1960). [[w.watson-into-the-missile-age]], 715 (the conference set for Mar. 15; the five Western powers). The order: after [[cal.1960-03-15.testing-2]], the instructions came "On the morning of the opening," before his remarks of the opening day ([FRUS 1958–60, III, microfiche supp., doc. 545](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d545)). To check: [[w.divine-blowing-on-the-wind]]; [[w.jacobson-diplomats-scientists-and-politicians]]; [[w.kistiakowsky-scientist-at-the-white]]; [[w.hitchcock-age-of-eisenhower]]; the delegation''s briefing papers, "Evolution of U.S. Disarmament Position at Ten Nation Conference" and "U.S. Position for Disarmament Negotiations," Mar. 8, 1960, OASD(ISA) files (cited by [[w.watson-into-the-missile-age]], 715 n.144). Names: Eaton.'
+    n: 'Letter to Frederick M. Eaton, [1960–61 Pub. Papers 290](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=342) (Mar. 12, 1960). [[w.watson-into-the-missile-age]], 715 (the conference set for Mar. 15; the five Western powers); [[w.cq-weekly-report]], Jan. 8, 1960, 44 (the date the Soviets accepted, announced Dec. 28). The order: after [[cal.1960-03-15.testing-2]], the instructions came "On the morning of the opening," before his remarks of the opening day ([FRUS 1958–60, III, microfiche supp., doc. 545](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d545)). To check: [[w.divine-blowing-on-the-wind]]; [[w.jacobson-diplomats-scientists-and-politicians]]; [[w.kistiakowsky-scientist-at-the-white]]; [[w.hitchcock-age-of-eisenhower]]; the delegation''s briefing papers, "Evolution of U.S. Disarmament Position at Ten Nation Conference" and "U.S. Position for Disarmament Negotiations," Mar. 8, 1960, OASD(ISA) files (cited by [[w.watson-into-the-missile-age]], 715 n.144). Names: Eaton.'
     src:
       c: 59712bfe
       rows:
@@ -6919,6 +7052,7 @@ entries:
         - 'w.watson-into-the-missile-age 715: 1'
         - 'via w.watson-into-the-missile-age 715 n.144a: 1'
         - 'via w.watson-into-the-missile-age 715 n.144b: 1'
+        - 'w.cq-weekly-report Jan. 8, 1960, 44: 1, 2'
     tags: [name:eaton-frederick-m, a:place:geneva, a:place:warsaw, a:polity:us]
     short: the Ten-Nation Committee
     time_range:
@@ -10110,6 +10244,14 @@ entries:
         - 'w.gaulle-lettres-notes-et-carnets 341–43: 1'
         - 'w.gaulle-lettres-notes-et-carnets 341–42: 2'
     tags: [name:de-gaulle-charles, name:chaban-delmas-jacques]
+  - id: cal.1960-03-18.elections-1960-primaries
+    when: Mar. 18
+    date: '1960-03-18'
+    thread: elections-1960-primaries
+    also: [congress]
+    c: North Carolina closes filing for the Congressional primary.
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. Check: that it took place as announced.'
+    tags: [state:nc]
   - id: cal.1960-03-19.testing
     when: Mar. 19
     date: '1960-03-19'
@@ -12201,8 +12343,16 @@ entries:
     thread: europe-and-the-alliance
     follows:
       - cal.1960-03-22.testing
-    c: Castiella, Spain's Foreign Minister, arrives in Washington. Herter leaves the principals' meeting on the test talks to greet him.
-    n: '[FRUS 1958–60, VII, pt. 2, doc. 321](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d321) (editorial note; Department of State Press Release No. 136); [FRUS 1958–60, III, microfiche supp., doc. 547](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d547) (Herter "must leave to greet the Foreign Minister of Spain"); [FRUS 1958–60, VII, pt. 2, doc. 322](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d322) (Castiella''s thanks, Mar. 23, for his reception "on their arrival in Washington"). The order: after [[cal.1960-03-22.testing]], Herter leaves that meeting to greet him (FRUS 1958–60, III, microfiche supp., doc. 547). Names: Castiella, Herter. Check: the hour and the place of the arrival.'
+    c: Castiella, Spain's Foreign Minister, arrives in Washington. Herter leaves the principals' meeting on the test talks to greet him.{1} His visit and the ministerial conference are listed for Mar. 22–24.{2}
+    n: '[FRUS 1958–60, VII, pt. 2, doc. 321](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d321) (editorial note; Department of State Press Release No. 136); [FRUS 1958–60, III, microfiche supp., doc. 547](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d547) (Herter "must leave to greet the Foreign Minister of Spain"); [FRUS 1958–60, VII, pt. 2, doc. 322](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d322) (Castiella''s thanks, Mar. 23, for his reception "on their arrival in Washington"). [[w.cq-weekly-report]], Jan. 1, 1960, ii. [[w.cq-weekly-report]], Jan. 8, 1960, ii (the visit listed for Mar. 22–24). The order: after [[cal.1960-03-22.testing]], Herter leaves that meeting to greet him (FRUS 1958–60, III, microfiche supp., doc. 547). Names: Castiella, Herter. Check: the hour and the place of the arrival.'
+    src:
+      c: ac65c316
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v07p2/d321: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d547: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v07p2/d322: 1'
+        - 'w.cq-weekly-report Jan. 1, 1960, ii: 2'
+        - 'w.cq-weekly-report Jan. 8, 1960, ii: date'
     tags: [name:castiella-y-maiz-fernando-maria, name:herter-christian-a, a:polity:es, a:place:washington]
   - id: cal.1960-03-22.united-nations-8
     when: By Mar. 22
@@ -12354,6 +12504,13 @@ entries:
     c: Reinhardt presents his credentials to the United Arab Republic's government.
     n: 'Telegram from the Department of State to the Embassy in the United Arab Republic, [FRUS 1961–63, XVII, doc. 23](https://history.state.gov/historicaldocuments/frus1961-63v17/d23) (n.1). Made public: FRUS 1961–63, XVII (1994). Names: Reinhardt. Check: the place.'
     tags: [name:reinhardt-g-frederick]
+  - id: cal.1960-03-22.space-9
+    when: Mar. 22–24
+    date: '1960-03-22'
+    place: washington
+    thread: atomic-power
+    c: The Joint Committee on Atomic Energy is to hold hearings on the frontiers of atomic energy research.
+    n: '[[w.cq-weekly-report]], Jan. 15, 1960, iii. Check: that it took place as announced.'
   - id: cal.1960-03-24.voting-rights
     when: Mar. 23–24
     date: '1960-03-23'
@@ -13885,6 +14042,14 @@ entries:
     c: 'De Gaulle to General Catroux, grand chancellor of the Legion of Honour, on Catroux''s letter of Mar. 3: he agrees that Mecheri, a Muslim prefect, out of grade and on the Ouenza company''s board, should be used better; he is having a high administrative post studied.'
     n: '[[w.gaulle-lettres-notes-et-carnets]], 343–44. Made public: [[w.gaulle-lettres-notes-et-carnets]] (1985). Names: de Gaulle, Catroux, Mecheri. Check: the place.'
     tags: [name:de-gaulle-charles, name:georges-catroux, name:mecheri]
+  - id: cal.1960-03-24.elections-1960-primaries
+    when: Mar. 24
+    date: '1960-03-24'
+    thread: elections-1960-primaries
+    also: [congress]
+    c: Indiana closes filing for the Congressional primary.
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. Check: that it took place as announced.'
+    tags: [state:in]
   - id: cal.1960-03-25.defense
     when: Mar. 25
     date: '1960-03-25'
@@ -15238,6 +15403,13 @@ entries:
     c: Edwin N. Clark talks with Trujillo in the Dominican Republic. By his report, Trujillo is "in real trouble and he knows it best of all," wants to retire but does not know how, and is disappointed to have had no help from the U.S., though not yet resentful.
     n: '[FRUS 1958–60, V, doc. 305](https://history.state.gov/historicaldocuments/frus1958-60v05/d305) (editorial note: Clark comes back in late March without a promise from Trujillo to retire); [FRUS 1958–60, V, microfiche supp., doc. DR–20](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/dr_d20) (editorial note) (Clark to Eisenhower, Apr. 21; Eisenhower Library, Whitman File, Name Series). Made public: FRUS 1958–60, V, microfiche supp. (1991). Names: Trujillo. Check: the place within the Dominican Republic: FRUS gives only the country.'
     tags: [name:trujillo-molina-rafael-l, a:polity:do]
+  - id: cal.1960-03-27.jobs-and-wages-9
+    when: Mar. 27–Apr. 2
+    date: '1960-03-27'
+    place: washington
+    thread: jobs-and-wages
+    c: The White House Conference on Children and Youth is to meet.
+    n: '[[w.cq-weekly-report]], Jan. 15, 1960, iii. Check: that it took place as announced.'
   - id: cal.1960-03-28.testing
     when: Mar. 28–30
     date: '1960-03-28'
@@ -18735,6 +18907,14 @@ entries:
     c: 'McCollum, Deputy Administrator of the Bureau of Security and Consular Affairs, to the same subcommittee: the High Commissioner''s legal protection must go on, as new cases such as Algerians or Tibetans will arise; the old caseload he hopes closed this year.'
     n: 'Despatch from the Mission at Geneva to the Department of State, Apr. 6, 1961, [FRUS 1961–63, XXV: Organization of Foreign Policy; Information Policy; United Nations; Scientific Matters, doc. 311](https://history.state.gov/historicaldocuments/frus1961-63v25/d311) (II.A; the hearing, 666). Made public: FRUS 1961–63, XXV (2001). Names: McCollum.'
     tags: [name:mccollum-robert-j]
+  - id: cal.1960-03-31.elections-1960-primaries
+    when: Mar. 31
+    date: '1960-03-31'
+    thread: elections-1960-primaries
+    also: [congress]
+    c: Kentucky closes filing for the Congressional primary.
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. Check: that it took place as announced.'
+    tags: [state:ky]
   - id: cal.1960-03.elections-1960-nixon
     when: Mar.
     date: 1960-03
