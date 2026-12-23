@@ -1,0 +1,22 @@
+patch: cq-1960-07-22-merge2
+by: merger of cq-1960-07-22 (w.cq-weekly-report, July 22, 1960), Dec. 23, 2026
+ops:
+- edit:
+    id: cal.1960-07-12.jobs-and-wages
+    base: bc35b09f
+    set: {place: newport}
+- edit:
+    id: cal.1960-06-20.congress-5
+    base: 5f53b64d
+    kind: correct
+    set:
+      c: 'Government operations bills introduced in the Senate, as CQ lists them. June 20: Jackson, with Humphrey, Muskie, Mundt and Javits, S. Res. 338, tenure of administrative and policymaking appointees. June 23: McNamara, Clark of Pennsylvania and Randolph, S. 3726, ending age discrimination by federal contractors and subcontractors. June 24: Byrd of Virginia, S. 3747, certain limits on moving household effects, under the Career Compensation Act.'
+      n: '[[w.cq-weekly-report]], July 22, 1960, 1328. The list''s June 22 bill, S. 3719, is told in [[cal.1960-06-22.economy]] ([[w.cq-weekly-report]], July 15, 1960, 1257). Names: Jackson, Humphrey, Muskie, Mundt, Javits, McNamara, Clark, Randolph, Byrd.'
+      tags: [name:jackson-henry-m, name:humphrey-hubert-h, name:muskie-edmund-s, name:mundt-karl-e, name:javits-jacob-k, name:mcnamara-patrick-v, name:clark-joseph-s, name:randolph-jennings, name:byrd-harry-f]
+- cite:
+    id: cal.1960-06-22.economy
+    item: '[[w.cq-weekly-report]], July 22, 1960, 1328'
+- follows:
+    id: cal.1960-06-20.congress
+    add: [cal.1960-06-20.congress-8]
+    basis: '[[w.cq-weekly-report]], July 22, 1960, 1326 (H.R. 12740 introduced June 20, before its committee reports it)'

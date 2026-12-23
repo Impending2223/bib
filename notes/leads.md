@@ -3759,6 +3759,42 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - Mansfield's statements on two Germanies: days and words (`cal.1961-09-29.berlin-and-vienna-4`).
 - XII, doc. 85 dates the decision to form the team to May 1961, but its talks ran from Apr. 27 (`cal.1961-05.latin-america-6`).
 - XXI, doc. 234: Calhoun's full name, taken as the register's Chad F. Calhoun (`cal.1961-09-29.ghana`).
+
+## CQ Weekly Report, July 8, 1960 (cq-1960-07-08, two Sonnet readers, merged Dec. 23, 2026)
+
+- cal.1960-05-18.foreign-aid: H.R. 5's House vote is not given on p. 1180; look at CQ p. 873 or voteview.
+- cal.1960-07-02.cuba: CQ dates the Finance Committee's report of S.J. Res. 217 July 1 (p. 1182), the calendar July 2; check against S. Rept. 1833.
+- cal.1960-07-06.press-and-broadcasting-2 and its parts: the Public Papers' text (pp. 552-62) should carry these cites too; it also settles cal.1960-07-06.testing-2's "three countries" against CQ's "free countries".
+- Fulbright's speech on the U-2 of June 29 (CQ p. 1166), told only as Wiley's July 1 answer recalls it (cal.1960-07-01.soviet-union-u2): give it its own entry from the July 1 issue or the Record.
+- Albert Lea, Minnesota (cal.1960-02-19.labor-disputes): no gazetteer key.
+
+## CQ Weekly Report, July 15, 1960 (cq-1960-07-15, two Sonnet readers, merged Dec. 23, 2026)
+
+- David, Goldman and Bain, *The Politics of National Party Conventions*, quoted p. 1233; not read.
+- CQ Convention Guide (supplement to the Weekly Report of June 24, 1960), p. 15, the permanent rules (p. 1225); not read.
+- The end of CQ's convention chronology: CQ Weekly Report, July 22, 1960 (p. 1232).
+- The Senate's 61–30 vote on technical assistance to desegregated districts and 30–56 vote on the depletion allowance: no day given (cal.1960.voting-rights, cal.1960.economy-tax-adjustment); see the Record.
+- Eisenhower's vetoes and messages of July 6-14 and statements of June 20-July 1 (p. 1260): the *Public Papers*, 1960-61, to be cited first on their entries.
+- The minority report on civil rights (pp. 1249-1250) names "a certain county" of Georgia and no court case: the case is not identified.
+
+## CQ Weekly Report, July 22, 1960 (cq-1960-07-22, two Sonnet readers, merged Dec. 23, 2026)
+
+- Nixon's endorsement of the Percy committee's report (p. 1316): undated there, goes with the October 1959 report; outside the span unless a later date is found.
+- The Security Council's records would settle the hour and sitting behind CQ's "night session" of July 21 (p. 1305; cal.1960-07-21.congo-9).
+- The Stella bill and the other laws of June 27 to July 5: Statutes at Large cites not read (govinfo STATUTE-74).
+- H.R. 12587, 12628, 12706 and 12452: CQ lists bills "similar to" them without giving their matter (the July 8 or 15 issue; the Record).
+- The day of the House vote on the Sugar Act extension on which Curtis voted (cal.1960-07-22.cuba-4).
+- "American Strategy and Strength", the House Republican Policy Committee task force's report: not read (cal.1960-06-20.defense).
+
+## CQ Weekly Report, July 29, 1960 (cq-1960-07-29, two Sonnet readers, merged Dec. 23, 2026)
+
+- Fletcher Knebel's copyright story of July 15 (cal.1960-07-01.elections-1960-kennedy-2): the Cowles newspapers.
+- The AFL-CIO's "Political Memo from COPE" dated July 18 (cal.1960-07-18.labor-2).
+- Lodge's RB-47 statement of July 25 (cal.1960-07-25.soviet-union): the Security Council's verbatim record (S/PV), for the day and words.
+- Proclamations 3358 and 3359 and Executive Order 10882: 25 Fed. Reg. 6945, 7145, 6869.
+- Rockefeller's July 8 memorandum to the platform committee (text at Weekly Report, July 22, 1960, p. 1312); cal.1960-07-09.elections-1960-5 may be the same paper, dated a day apart.
+- The Boxscore of July 29 gives days a day or more apart from the calendar's for six actions (Checks on cal.1960-03-28.school-aid, cal.1960-03-30.voting-rights, cal.1960-04-25.foreign-aid, cal.1960-06-15.school-aid, cal.1960-06-27.jobs-and-wages, cal.1960-07-02.cuba): the Daily Digest settles them.
+
 ## FRUS May 9-13, 1961 (frus-1961-05-3, Sonnet and Haiku readers, merged Dec. 23, 2026)
 - IX, doc. 110 (Bowles's reply to Freeman) and Freeman's May 5 memorandum in the supplement: not read by these readers: `cal.1961-05-12.foreign-aid`.
 - The NATO communiqué of May 10 (*American Foreign Policy: Current Documents, 1961*, 483-85): `cal.1961-05-08.europe-and-the-alliance`.
@@ -4007,3 +4043,7 @@ Undated in the book, for another source:
 - cal.1960-03-09.space-2: the House vote on H.R. 10809 is 399-10 at CQ, 400, and 398-11 at 432; settle from 106 Cong. Rec.
 - cal.1960-03-11.congress-5: the Teamsters' outlay is $242,951.95 at CQ, 404, and $242,915.95 at 408; settle from the lobby reports as printed in the Congressional Record.
 - cal.1960-03-02.welfare-2: H.R. 10388 (CQ, 421) is probably a misprint for 10838; the Record's list of bills introduced would settle it.
+## CQ Weekly Report, supplement of Aug. 12, 1960 (cq-1960-08-05, a Sonnet reader, merged Dec. 23, 2026)
+### Sources not yet read
+- The days of the Senate's votes tabling the Commission on Equal Job Opportunity (48-38) and the desegregation aid (61-30) (cal.1960-07-29.republican-party-8): Voteview, 86th Congress, 1960.
+- Lodge's St. Patrick's dinner speech of Mar. 17 (cal.1960-03-17.elections-1960-religion) and his June remarks on the United Nations (cal.1960-06.united-nations): the *New York Times* for the days.

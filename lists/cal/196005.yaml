@@ -969,8 +969,9 @@ entries:
     also: [congress]
     follows:
       - cal.1960-05-02.foreign-aid-2
+      - cal.1960-05-02.foreign-aid-5
     c: 'Eisenhower, at a dinner of the Committee for International Economic Growth and the Committee To Strengthen the Frontiers of Freedom, for mutual security. He asked $4.175 billion, a twentieth of the budget, a tenth of defense; Fulbright and Dirksen told him that evening the Senate had acted constructively on the authorizing bill. Others in Congress mean to cut the appropriation by more than a billion, a quarter or more: a crushing defeat in the struggle with communism. The program is bipartisan, begun under Truman, first enacted by the Republican 80th Congress, pledged in both 1956 platforms. It saved Greece, rescued Turkey, helps 42 nations'' forces; in the International Development Association others put up three dollars to two.'
-    n: '*Address at a Dinner Sponsored by the Committee for International Economic Growth and the Committee To Strengthen the Frontiers of Freedom*, [1960–61 Pub. Papers 378](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=430) (May 2, 1960; spoken at 10:30 p.m. at the Statler Hilton Hotel); [FRUS 1958–60, IV, doc. 256](https://history.state.gov/historicaldocuments/frus1958-60v04/d256) (editorial note). The order: after [[cal.1960-05-02.foreign-aid-2]], the Public Papers (the Chamber remarks put the mutual security address "tonight"). See [[cal.1960-05-02.foreign-aid-2]]. Names: Eisenhower, Fulbright, Dirksen.'
+    n: '*Address at a Dinner Sponsored by the Committee for International Economic Growth and the Committee To Strengthen the Frontiers of Freedom*, [1960–61 Pub. Papers 378](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=430) (May 2, 1960; spoken at 10:30 p.m. at the Statler Hilton Hotel); [FRUS 1958–60, IV, doc. 256](https://history.state.gov/historicaldocuments/frus1958-60v04/d256) (editorial note). The order: after [[cal.1960-05-02.foreign-aid-2]], the Public Papers (the Chamber remarks put the mutual security address "tonight"). The order: after [[cal.1960-05-02.foreign-aid-5]], [[w.cq-weekly-report]], July 15, 1960, 1224 (the passage May 2; Fulbright and Dirksen tell Eisenhower of it that evening). See [[cal.1960-05-02.foreign-aid-2]]. Names: Eisenhower, Fulbright, Dirksen.'
     tags: [name:eisenhower-dwight-d, name:fulbright-j-william, name:dirksen-everett, a:polity:gr, a:polity:tr]
     time_zone: America/New_York
   - id: cal.1960-05-02.foreign-aid-4
@@ -1026,15 +1027,33 @@ entries:
     place: washington
     thread: farm
     c: Senate committee reports the wheat bill, S. 2759.
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1116.'
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 15, 1960, 1224.'
+    src:
+      c: 2304ae4d
+      rows:
+        - 'w.cq-weekly-report July 1, 1960, 1116: all'
+        - 'w.cq-weekly-report July 15, 1960, 1224: date'
   - id: cal.1960-05-02.foreign-aid-5
     when: May 2
     date: '1960-05-02'
     place: washington
     thread: foreign-aid
     c: Senate passes the Mutual Security authorization, H.R. 11510. Church votes for it.
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 1, 1960, 1146 (Church). Names: Church.'
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 1, 1960, 1146 (Church); [[w.cq-weekly-report]], July 15, 1960, 1224. Names: Church.'
+    src:
+      c: b2a4ad70
+      rows:
+        - 'w.cq-weekly-report July 1, 1960, 1116: all'
+        - 'w.cq-weekly-report July 1, 1960, 1146: ?'
+        - 'w.cq-weekly-report July 15, 1960, 1224: date'
     tags: [name:church-frank]
+  - id: cal.1960-05-02.foreign-aid-6
+    when: May 2
+    date: '1960-05-02'
+    thread: foreign-aid
+    c: 'Senate, on the 1960 Mutual Security bill (S. 3058): Ellender''s amendment limiting the President''s use of his contingency fund to situations unforeseen, or not foreseen enough to program in advance, fails on a 43–43 tie (D 37–18, R 6–25), Nixon not voting; Nixon''s vote then blocks reconsideration, tied 44–44 (D 17–40, R 27–4).'
+    n: '[[w.cq-weekly-report]], Aug. 12, 1960, supplement, 1402. Names: Ellender, Nixon.'
+    tags: [name:ellender-allen-j, name:nixon-richard-m]
   - id: cal.1960-05-03.elections-1960
     when: May 3
     date: '1960-05-03'
@@ -3054,6 +3073,29 @@ entries:
     c: De Gaulle congratulates Robert Abdesselam, deputy for Algiers, on the coolness by which he escaped an odious attack, and wishes him a quick recovery.
     n: '[[w.gaulle-lettres-notes-et-carnets]], 354. Made public: [[w.gaulle-lettres-notes-et-carnets]] (1985). Names: de Gaulle, Abdesselam. Check: the day of the attack.'
     tags: [name:de-gaulle-charles, name:robert-abdesselam, ok:fields-place]
+  - id: cal.1960-05-05.defense-6
+    when: May 5
+    date: '1960-05-05'
+    place: washington
+    thread: defense
+    c: House passes the fiscal 1961 Defense appropriation, H.R. 11998. It denies the $293 million carrier and all $294 million for Bomarc; adds $250 million for airlift, $215 million for two F-106 squadrons, $115 million to the $85 million asked for an airborne alert, $100 million for antisubmarine war and $37 million to re-equip the Army; approves $75 million for two B-70 prototypes; and cuts procurement 3 percent to compel action against waste.
+    n: '[[w.cq-weekly-report]], July 8, 1960, 1183. See [[cal.1960-06-30.defense-3]].'
+  - id: cal.1960-05-05.elections-1960-nixon
+    when: May 5
+    date: '1960-05-05'
+    place: new-york-city
+    thread: elections-1960-nixon
+    c: 'Mitchell to a Republican meeting: today''s "self-styled conservative" is often "a radical of the right" who would "so inhibit many institutions as to make them powerless to meet the pressing needs of a changing society."'
+    n: '[[w.cq-weekly-report]], July 22, 1960, 1318. Names: Mitchell.'
+    tags: [name:mitchell-james-p]
+  - id: cal.1960-05-05.goldwater
+    when: May 5
+    date: '1960-05-05'
+    thread: goldwater
+    also: [health]
+    c: 'Goldwater on the Administration''s federal-state "Medicare Program for the Aged": "It can be dressed up, painted, pictured as voluntary, but any way it is put, the plan offered by Arthur Flemming is socialized medicine."'
+    n: '[[w.cq-weekly-report]], July 29, 1960, 1340. Names: Goldwater, Flemming.'
+    tags: [name:goldwater-barry-m, name:flemming-arthur-s]
   - id: cal.1960-05-06.voting-rights
     when: May 6
     date: '1960-05-06'
@@ -3063,7 +3105,7 @@ entries:
       '3': '2'
       '4': '2'
       '5': '2'
-    n: 'Statement by the President Upon Signing the Civil Rights Act of 1960, [1960–61 Pub. Papers 398](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=450) (May 6, 1960). [[w.mann-walls-of-jericho]], 260 (the signing); [[w.cq-weekly-report]], July 1, 1960, 1116; [[w.civil-rights-commission-hearings-1963]], 362 (a 1959 recommendation of the Commission, that voting records be preserved five years, records retention being enacted in the Act); [[w.hr-rep-88-914]], 43, 96 (the Act). See [[cal.1960-02-15.voting-rights]]. Names: Eisenhower.'
+    n: 'Statement by the President Upon Signing the Civil Rights Act of 1960, [1960–61 Pub. Papers 398](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=450) (May 6, 1960). [[w.mann-walls-of-jericho]], 260 (the signing); [[w.cq-weekly-report]], July 1, 1960, 1116; [[w.civil-rights-commission-hearings-1963]], 362 (a 1959 recommendation of the Commission, that voting records be preserved five years, records retention being enacted in the Act); [[w.hr-rep-88-914]], 43, 96 (the Act); [[w.cq-weekly-report]], July 8, 1960, 1179; [[w.cq-weekly-report]], July 15, 1960, 1224. See [[cal.1960-02-15.voting-rights]]. Names: Eisenhower.'
     src:
       c: 9e25d34f
       rows:
@@ -3073,6 +3115,8 @@ entries:
         - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=450: 1, 3, 4, 5'
         - 'w.civil-rights-commission-hearings-1963 362: 4'
         - 'w.hr-rep-88-914 43, 96: ?'
+        - 'w.cq-weekly-report July 8, 1960, 1179: date'
+        - 'w.cq-weekly-report July 15, 1960, 1224: date'
     tags: [name:eisenhower-dwight-d]
     short: the Civil Rights Act of 1960
     time_range:
@@ -3461,6 +3505,20 @@ entries:
         - 'w.gaulle-lettres-notes-et-carnets 354–55: 1'
         - 'w.gaulle-lettres-notes-et-carnets 354: 2'
     tags: [name:de-gaulle-charles, name:dillon-c-douglas]
+  - id: cal.1960-05-06.elections-1960-los-angeles
+    when: May 6
+    date: '1960-05-06'
+    thread: elections-1960-los-angeles
+    also: [civil-rights-bill]
+    c: 'Freeman, before an advance hearing of the Democratic platform committee, proposes a "platform for performance": freedom, civil rights and liberties and equal opportunity, as morally right, economically sound, needed for survival and politically wise. He recalls Humphrey''s 1948 civil rights plank and the victory after it: "It will again."'
+    n: '[[w.cq-weekly-report]], July 8, 1960, 1209. Names: Freeman, Humphrey.'
+    tags: [name:freeman-orville-l, name:humphrey-hubert-h, state:mn]
+  - id: cal.1960-05-06.labor
+    when: May 6
+    date: '1960-05-06'
+    thread: labor
+    c: The AFL-CIO Executive Council resolves in support of common-site picketing.
+    n: '[[w.cq-weekly-report]], July 8, 1960, 1212.'
   - id: cal.1960-05-06.elections-1960
     when: May 6–8
     date: '1960-05-06'
@@ -4492,6 +4550,13 @@ entries:
         - 'w.cq-weekly-report Jan. 8, 1960, 53: all'
         - 'w.cq-weekly-report Mar. 4, 1960, 347: date'
     tags: [state:sd]
+  - id: cal.1960-05-08.medicare
+    when: May 8
+    date: '1960-05-08'
+    thread: medicare
+    c: 'Nixon: the Administration''s medical care bill for the aged deserves support over the Forand bill, covering 12.5 million over 65 who lack the means or chance to insure adequately, among them over two million of the four million outside Social Security whom Forand leaves out, with participation voluntary and private insurance kept; the Forand bill would compel all on Social Security, curtail voluntary insurance, open the door to socialized medicine, threaten medical standards and head toward "herding the ill and elderly into institutions."'
+    n: '[[w.cq-weekly-report]], Aug. 12, 1960, supplement, 1416. Names: Nixon.'
+    tags: [name:nixon-richard-m, ok:name-untagged]
   - id: cal.1960-05-09.soviet-union
     when: May 9–11
     date: '1960-05-09'
@@ -5253,7 +5318,7 @@ entries:
     when: May 10
     date: '1960-05-10'
     thread: elections-1960-primaries
-    c: 'Primaries in Nebraska and West Virginia.{1} Republican: Nixon in Nebraska; unpledged delegates in West Virginia.{2} Democratic: Kennedy in Nebraska and West Virginia.{3}'
+    c: 'Primaries in Nebraska and West Virginia.{1} Republican: Nixon in Nebraska; unpledged delegates in West Virginia.{2} Democratic: Kennedy in Nebraska and West Virginia.{3} Charles J. Whiston is the final winner of the Republican House primary in West Virginia''s Second District.{4}'
     n: 'Neb. *Official Report of the Board of State Canvassers*, Primary Election, May 10, 1960, pp. [3](https://govdocs.nebraska.gov/epubs/S1200/S001-1960prim_gen.pdf#page=4), [24](https://govdocs.nebraska.gov/epubs/S1200/S001-1960prim_gen.pdf#page=25); W. Va. *Blue Book*, 1960, pp. [723](https://www.wvlegislature.gov/legisdocs/publications/bluebook/WVS_Bluebook_1960.pdf#page=732), [747](https://www.wvlegislature.gov/legisdocs/publications/bluebook/WVS_Bluebook_1960.pdf#page=756). CQ Guide 6th (2010) 404–405. [[w.sorensen-kennedy]], 146, 147 (West Virginia, 61 to 39; Nebraska); [[w.white-making-of-the-president]], 112–14; [[w.mann-walls-of-jericho]], 267 (Kennedy carries West Virginia); [[w.caro-passage-of-power]], 84, 86 (West Virginia, May 10: Kennedy over Humphrey with more than 60 percent of the vote; not Nebraska nor the unpledged delegates); [[w.kallina-kennedy-v-nixon]], 67 (Kennedy carries Nebraska with 89 percent the day he wins West Virginia, against no organized opposition; 62 has the "sweeping victory of May 10"; not the Republican side or the figures); [[w.obrien-no-final-victories]], 75–76 (West Virginia: Kennedy 61 to 39, forty-eight of the fifty-five counties; Nebraska the same day: Kennedy 89.1 per cent, the largest Democratic vote since Roosevelt in 1940; not the Republican side); [[w.ambrose-nixon-1987]], 545; [[w.cq-weekly-report]], Feb. 12, 1960, 225. See [[cal.1960-03-08.elections-1960]]. Names: Kennedy, Nixon.'
     src:
       c: 8848f44e
@@ -5268,7 +5333,53 @@ entries:
         - 'w.obrien-no-final-victories 75–76: 1, 3'
         - 'w.ambrose-nixon-1987 545: 1, 2, 3'
         - 'w.cq-weekly-report Feb. 12, 1960, 225: date'
-    tags: [primary:1960-05-10, name:kennedy-john-f, name:nixon-richard-m, a:place:nebraska, a:place:west-virginia]
+    tags: [primary:1960-05-10, name:kennedy-john-f, name:nixon-richard-m, a:place:nebraska, a:place:west-virginia, name:charles-j-whiston]
+    conflict:
+      - field: n
+        ours: 'Neb. *Official Report of the Board of State Canvassers*, Primary Election, May 10, 1960, pp. [3](https://govdocs.nebraska.gov/epubs/S1200/S001-1960prim_gen.pdf#page=4), [24](https://govdocs.nebraska.gov/epubs/S1200/S001-1960prim_gen.pdf#page=25); W. Va. *Blue Book*, 1960, pp. [723](https://www.wvlegislature.gov/legisdocs/publications/bluebook/WVS_Bluebook_1960.pdf#page=732), [747](https://www.wvlegislature.gov/legisdocs/publications/bluebook/WVS_Bluebook_1960.pdf#page=756). CQ Guide 6th (2010) 404–405. [[w.sorensen-kennedy]], 146, 147 (West Virginia, 61 to 39; Nebraska); [[w.white-making-of-the-president]], 112–14; [[w.mann-walls-of-jericho]], 267 (Kennedy carries West Virginia); [[w.caro-passage-of-power]], 84, 86 (West Virginia, May 10: Kennedy over Humphrey with more than 60 percent of the vote; not Nebraska nor the unpledged delegates); [[w.kallina-kennedy-v-nixon]], 67 (Kennedy carries Nebraska with 89 percent the day he wins West Virginia, against no organized opposition; 62 has the "sweeping victory of May 10"; not the Republican side or the figures); [[w.obrien-no-final-victories]], 75–76 (West Virginia: Kennedy 61 to 39, forty-eight of the fifty-five counties; Nebraska the same day: Kennedy 89.1 per cent, the largest Democratic vote since Roosevelt in 1940; not the Republican side); [[w.ambrose-nixon-1987]], 545; [[w.cq-weekly-report]], Feb. 12, 1960, 225. See [[cal.1960-03-08.elections-1960]]. Names: Kennedy, Nixon.'
+        theirs: 'Neb. *Official Report of the Board of State Canvassers*, Primary Election, May 10, 1960, pp. [3](https://govdocs.nebraska.gov/epubs/S1200/S001-1960prim_gen.pdf#page=4), [24](https://govdocs.nebraska.gov/epubs/S1200/S001-1960prim_gen.pdf#page=25); W. Va. *Blue Book*, 1960, pp. [723](https://www.wvlegislature.gov/legisdocs/publications/bluebook/WVS_Bluebook_1960.pdf#page=732), [747](https://www.wvlegislature.gov/legisdocs/publications/bluebook/WVS_Bluebook_1960.pdf#page=756). CQ Guide 6th (2010) 404–405. [[w.sorensen-kennedy]], 146, 147 (West Virginia, 61 to 39; Nebraska); [[w.white-making-of-the-president]], 112–14; [[w.mann-walls-of-jericho]], 267 (Kennedy carries West Virginia); [[w.caro-passage-of-power]], 84, 86 (West Virginia, May 10: Kennedy over Humphrey with more than 60 percent of the vote; not Nebraska nor the unpledged delegates); [[w.kallina-kennedy-v-nixon]], 67 (Kennedy carries Nebraska with 89 percent the day he wins West Virginia, against no organized opposition; 62 has the "sweeping victory of May 10"; not the Republican side or the figures); [[w.obrien-no-final-victories]], 75–76 (West Virginia: Kennedy 61 to 39, forty-eight of the fifty-five counties; Nebraska the same day: Kennedy 89.1 per cent, the largest Democratic vote since Roosevelt in 1940; not the Republican side); [[w.ambrose-nixon-1987]], 545; [[w.cq-weekly-report]], July 8, 1960, 1202. See [[cal.1960-03-08.elections-1960]]. Names: Kennedy, Nixon, Whiston.'
+        base: 'Neb. *Official Report of the Board of State Canvassers*, Primary Election, May 10, 1960, pp. [3](https://govdocs.nebraska.gov/epubs/S1200/S001-1960prim_gen.pdf#page=4), [24](https://govdocs.nebraska.gov/epubs/S1200/S001-1960prim_gen.pdf#page=25); W. Va. *Blue Book*, 1960, pp. [723](https://www.wvlegislature.gov/legisdocs/publications/bluebook/WVS_Bluebook_1960.pdf#page=732), [747](https://www.wvlegislature.gov/legisdocs/publications/bluebook/WVS_Bluebook_1960.pdf#page=756). CQ Guide 6th (2010) 404–405. [[w.sorensen-kennedy]], 146, 147 (West Virginia, 61 to 39; Nebraska); [[w.white-making-of-the-president]], 112–14; [[w.mann-walls-of-jericho]], 267 (Kennedy carries West Virginia); [[w.caro-passage-of-power]], 84, 86 (West Virginia, May 10: Kennedy over Humphrey with more than 60 percent of the vote; not Nebraska nor the unpledged delegates); [[w.kallina-kennedy-v-nixon]], 67 (Kennedy carries Nebraska with 89 percent the day he wins West Virginia, against no organized opposition; 62 has the "sweeping victory of May 10"; not the Republican side or the figures); [[w.obrien-no-final-victories]], 75–76 (West Virginia: Kennedy 61 to 39, forty-eight of the fifty-five counties; Nebraska the same day: Kennedy 89.1 per cent, the largest Democratic vote since Roosevelt in 1940; not the Republican side); [[w.ambrose-nixon-1987]], 545. See [[cal.1960-03-08.elections-1960]]. Names: Kennedy, Nixon.'
+        from: git merge lists/cal/196005.yaml
+      - field: src
+        ours:
+          c: 8848f44e
+          rows:
+            - 'https://govdocs.nebraska.gov/epubs/S1200/S001-1960prim_gen.pdf#page=4: 1, 2, 3'
+            - 'https://www.wvlegislature.gov/legisdocs/publications/bluebook/WVS_Bluebook_1960.pdf#page=732: 1, 2, 3'
+            - 'w.sorensen-kennedy 146, 147: 1, 3'
+            - 'w.white-making-of-the-president 112–14: 1, 3'
+            - 'w.mann-walls-of-jericho 267: 3'
+            - 'w.caro-passage-of-power 84, 86: 3'
+            - 'w.kallina-kennedy-v-nixon 67: 1, 3'
+            - 'w.obrien-no-final-victories 75–76: 1, 3'
+            - 'w.ambrose-nixon-1987 545: 1, 2, 3'
+            - 'w.cq-weekly-report Feb. 12, 1960, 225: date'
+        theirs:
+          c: 7dc4fa0f
+          rows:
+            - 'https://govdocs.nebraska.gov/epubs/S1200/S001-1960prim_gen.pdf#page=4: 1, 2, 3'
+            - 'https://www.wvlegislature.gov/legisdocs/publications/bluebook/WVS_Bluebook_1960.pdf#page=732: 1, 2, 3'
+            - 'w.sorensen-kennedy 146, 147: 1, 3'
+            - 'w.white-making-of-the-president 112–14: 1, 3'
+            - 'w.mann-walls-of-jericho 267: 3'
+            - 'w.caro-passage-of-power 84, 86: 3'
+            - 'w.kallina-kennedy-v-nixon 67: 1, 3'
+            - 'w.obrien-no-final-victories 75–76: 1, 3'
+            - 'w.ambrose-nixon-1987 545: 1, 2, 3'
+            - 'w.cq-weekly-report July 8, 1960, 1202: 4'
+        base:
+          c: 8848f44e
+          rows:
+            - 'https://govdocs.nebraska.gov/epubs/S1200/S001-1960prim_gen.pdf#page=4: 1, 2, 3'
+            - 'https://www.wvlegislature.gov/legisdocs/publications/bluebook/WVS_Bluebook_1960.pdf#page=732: 1, 2, 3'
+            - 'w.sorensen-kennedy 146, 147: 1, 3'
+            - 'w.white-making-of-the-president 112–14: 1, 3'
+            - 'w.mann-walls-of-jericho 267: 3'
+            - 'w.caro-passage-of-power 84, 86: 3'
+            - 'w.kallina-kennedy-v-nixon 67: 1, 3'
+            - 'w.obrien-no-final-victories 75–76: 1, 3'
+            - 'w.ambrose-nixon-1987 545: 1, 2, 3'
+        from: git merge lists/cal/196005.yaml
     time_range:
       - 1960-05-11T00:00Z
       - 1960-05-11T09:00Z
@@ -6818,6 +6929,19 @@ entries:
     c: De Gaulle launches the liner *France* at Saint-Nazaire.
     n: '[[w.gaulle-lettres-notes-et-carnets]], 476. Made public: [[w.gaulle-lettres-notes-et-carnets]] (1985). Names: de Gaulle.'
     tags: [name:de-gaulle-charles, ok:fields-place]
+  - id: cal.1960-05-11.elections-1960-4
+    when: May 11
+    date: '1960-05-11'
+    thread: elections-1960
+    also: [republican-party]
+    c: Morton announces Percy as chairman of the convention's platform committee.{1} The committee, of 103, has eight subcommittees, from foreign policy and defense to civil rights and welfare; party leaders and interest groups are invited to testify July 19–21.{2}
+    n: '[[w.cq-weekly-report]], July 22, 1960, 1316; [[w.cq-weekly-report]], July 29, 1960, 1335. Names: Morton, Percy.'
+    src:
+      c: 26eaf238
+      rows:
+        - 'w.cq-weekly-report July 22, 1960, 1316: 1'
+        - 'w.cq-weekly-report July 29, 1960, 1335: 2'
+    tags: [name:morton-thruston-b, name:percy-charles-h]
   - id: cal.1960-05-12.students
     when: May 12–14
     date: '1960-05-12'
@@ -7514,14 +7638,24 @@ entries:
     place: washington
     thread: school-aid
     c: Senate committee reports S. 2929, on the student loyalty affidavit and disclaimer.
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1116.'
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 15, 1960, 1224.'
+    src:
+      c: dc67073f
+      rows:
+        - 'w.cq-weekly-report July 1, 1960, 1116: all'
+        - 'w.cq-weekly-report July 15, 1960, 1224: date'
   - id: cal.1960-05-12.transportation
     when: May 12
     date: '1960-05-12'
     place: washington
     thread: transportation
     c: House passes the highway bill, H.R. 10495, $2,089,000,000 for fiscal 1962–63.
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1121.'
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1121; [[w.cq-weekly-report]], July 8, 1960, 1184.'
+    src:
+      c: ae9d1798
+      rows:
+        - 'w.cq-weekly-report July 1, 1960, 1121: all'
+        - 'w.cq-weekly-report July 8, 1960, 1184: date'
   - id: cal.1960-05-12.taiwan
     when: May 12
     date: '1960-05-12'
@@ -7536,7 +7670,7 @@ entries:
     date: '1960-05-13'
     thread: jobs-and-wages
     c: 'Area redevelopment veto, the second: S. 722, Douglas''s bill, $251 million in loans and grants for depressed areas, passed by the House May 4, [202–184](https://voteview.com/rollcall/RH0860123), and taken by the Senate May 6, [45–32](https://voteview.com/rollcall/RS0860313).{1} Eisenhower: aid where the trouble is temporary; machinery financed; a new agency.{2}'
-    n: 'Veto of the Area Redevelopment Bill, [1960–61 Pub. Papers 417](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=469) (May 13, 1960); Letter to Governor Underwood of West Virginia, [1960–61 Pub. Papers 469](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=521) (released June 12, 1960). [[w.sundquist-politics-and-policy]], 71–72 (the House''s vote, 202–184; the veto); [[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 1, 1960, 1168. To check: [[w.levitan-federal-aid-to-depressed]]; [[w.douglas-in-the-fullness-of]]; [[w.morgan-eisenhower-versus-the-spenders]]. Names: Douglas, Eisenhower.'
+    n: 'Veto of the Area Redevelopment Bill, [1960–61 Pub. Papers 417](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=469) (May 13, 1960); Letter to Governor Underwood of West Virginia, [1960–61 Pub. Papers 469](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=521) (released June 12, 1960). [[w.sundquist-politics-and-policy]], 71–72 (the House''s vote, 202–184; the veto); [[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 1, 1960, 1168; [[w.cq-weekly-report]], July 15, 1960, 1224. To check: [[w.levitan-federal-aid-to-depressed]]; [[w.douglas-in-the-fullness-of]]; [[w.morgan-eisenhower-versus-the-spenders]]. Names: Douglas, Eisenhower.'
     src:
       c: '26122759'
       rows:
@@ -7547,6 +7681,7 @@ entries:
         - 'w.sundquist-politics-and-policy 71–72: 1'
         - 'w.cq-weekly-report July 1, 1960, 1116: 1, 2'
         - 'w.cq-weekly-report July 1, 1960, 1168: 1, 2'
+        - 'w.cq-weekly-report July 15, 1960, 1224: 1'
     tags: [name:douglas-paul-h, name:eisenhower-dwight-d]
     short: the area redevelopment veto
     time_range:
@@ -8170,13 +8305,18 @@ entries:
     place: washington
     thread: foreign-aid
     c: Senate Foreign Relations reports the International Development Association bill, S. 3074.
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1116.'
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 15, 1960, 1224.'
+    src:
+      c: f5e399b3
+      rows:
+        - 'w.cq-weekly-report July 1, 1960, 1116: all'
+        - 'w.cq-weekly-report July 15, 1960, 1224: date'
   - id: cal.1960-05-14.foreign-aid
     when: May 14
     date: '1960-05-14'
     thread: foreign-aid
     c: Mutual Security Act of 1960 signed, [74 Stat. 134](https://www.govinfo.gov/content/pkg/STATUTE-74/pdf/STATUTE-74-Pg134.pdf).{1} The authorization nearly all the President asked.{2}
-    n: '[FRUS 1958–60, IV, doc. 258](https://history.state.gov/historicaldocuments/frus1958-60v04/d258) (editorial note: Eisenhower signs May 14, saying the Act holds "essentially all of the requests I have put forward as necessary for the successful continuation of the Mutual Security Program"). Statement by the President Upon Signing the Mutual Security Act of 1960, [1960–61 Pub. Papers 421](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=473) (released May 16, 1960). [[w.cq-weekly-report]], July 1, 1960, 1116. To check: [[w.kaufman-trade-and-aid]]. Names: Eisenhower.'
+    n: '[FRUS 1958–60, IV, doc. 258](https://history.state.gov/historicaldocuments/frus1958-60v04/d258) (editorial note: Eisenhower signs May 14, saying the Act holds "essentially all of the requests I have put forward as necessary for the successful continuation of the Mutual Security Program"). Statement by the President Upon Signing the Mutual Security Act of 1960, [1960–61 Pub. Papers 421](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=473) (released May 16, 1960). [[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 15, 1960, 1224. To check: [[w.kaufman-trade-and-aid]]. Names: Eisenhower.'
     src:
       c: 157b524b
       rows:
@@ -8184,6 +8324,7 @@ entries:
         - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=473: 1, 2'
         - 'https://www.govinfo.gov/content/pkg/STATUTE-74/pdf/STATUTE-74-Pg134.pdf: 1'
         - 'w.cq-weekly-report July 1, 1960, 1116: 1, 2'
+        - 'w.cq-weekly-report July 15, 1960, 1224: date'
     tags: [name:eisenhower-dwight-d]
     short: the Mutual Security Act of 1960
     time_range:
@@ -8981,6 +9122,15 @@ entries:
     c: De Gaulle, by Berard's account, points out to the three statesmen at Paris that a Soviet satellite passes over France every day, higher than any aircraft; such overflights will become more and more common, "a kind of second nature"; such devices can photograph all countries and do terrible destruction, so the question belongs to general disarmament. France says again that it is ready to make definite proposals on it at once.
     n: 'U.N. doc. [S/PV.858](https://documents.un.org/api/symbol/access?s=S/PV.858&l=en&t=pdf), 4, para. 15 (Berard at the Security Council, May 24, 1960: "at the recent meeting in Paris"). Names: de Gaulle. Check: the day.'
     tags: [name:de-gaulle-charles, ok:fields-time, a:place:paris, a:polity:fr]
+  - id: cal.1960-05-15.elections-1960-nixon
+    when: May 15–17
+    date: '1960-05-15'
+    thread: elections-1960-nixon
+    follows:
+      - cal.1960-05.elections-1960-2
+    c: Nixon says Rockefeller's refusal "should be respected" and is consistent with his not wanting to be considered for Vice President; on May 17 he accepts it as final.
+    n: '[[w.cq-weekly-report]], July 22, 1960, 1311. Names: Nixon, Rockefeller.'
+    tags: [name:nixon-richard-m, name:rockefeller-nelson]
   - id: cal.1960-05-15.states-and-cities
     when: May 15–18
     date: '1960-05-15'
@@ -9744,6 +9894,14 @@ entries:
     c: Hirsch, president of the Euratom Commission, argues before the European Parliament at Strasbourg for merging the executives of the three Communities.
     n: '[[w.aapd-1961]], no. 56, 242 n.32. Names: Hirsch.'
     tags: [name:hirsch-etienne]
+  - id: cal.1960-05-16.elections-1960-nixon
+    when: May 16
+    date: '1960-05-16'
+    thread: elections-1960-nixon
+    also: [soviet-union-u2]
+    c: 'Nixon, asked whether he regrets name-calling alleged in his earlier career: "Every man obviously changes," and he will not say he made no mistakes. Of the U-2 flights: "There never is a right time to make one of these flights if you''re going to get caught."'
+    n: '[[w.cq-weekly-report]], Aug. 12, 1960, supplement, 1404, 1405. Names: Nixon.'
+    tags: [name:nixon-richard-m]
   - id: cal.1960-05-17.elections-1960
     when: May 17
     date: '1960-05-17'
@@ -11306,8 +11464,14 @@ entries:
     place: washington
     thread: foreign-aid
     also: [economy]
-    c: House passes H.R. 5, on foreign investments.
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1116.'
+    c: House passes H.R. 5, on foreign investments.{1} The bill is a tax incentive to spur U.S. private investment in underdeveloped countries; by July 8 Senate Finance has taken no action.{2}
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 8, 1960, 1180; [[w.cq-weekly-report]], July 15, 1960, 1224. Check: how the House voted.'
+    src:
+      c: 89eda3de
+      rows:
+        - 'w.cq-weekly-report July 1, 1960, 1116: 1'
+        - 'w.cq-weekly-report July 8, 1960, 1180: 2'
+        - 'w.cq-weekly-report July 15, 1960, 1224: date'
   - id: cal.1960-05-18.press-and-broadcasting
     when: May 18
     date: '1960-05-18'
@@ -12723,7 +12887,12 @@ entries:
     place: washington
     thread: farm
     c: House Agriculture reports the wheat bill, H.R. 12261.
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1116.'
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 15, 1960, 1224.'
+    src:
+      c: d89e415a
+      rows:
+        - 'w.cq-weekly-report July 1, 1960, 1116: all'
+        - 'w.cq-weekly-report July 15, 1960, 1224: date'
   - id: cal.1960-05-21.elections-1960
     when: May 21–June 27
     date: '1960-05-21'
@@ -13943,8 +14112,16 @@ entries:
     follows:
       - cal.1960-05-23.soviet-union-u2-3
     part_of: cal.1960-05-23.soviet-union
-    c: 'Lodge answers Gromyko: the United States denies aggression and quotes Eisenhower''s statement of May 16 that the flights were suspended before the Paris trip and will not be resumed; he offers an "open skies" treaty, calls the plane one light, unarmed, one-man aircraft, cites Soviet spies and Soviet refusals of earlier U.S. proposals (1955, resolution 914 (X), the 1958 Arctic zone, the Geneva experts'' conference), and the cases of Korea in 1950 and Hungary in 1956, and says the United States will have proposals to make. The President adjourns the meeting to 3 p.m. next day.'
-    n: 'U.N. doc. [S/PV.857](https://documents.un.org/api/symbol/access?s=S/PV.857&l=en&t=pdf), 19–22, paras. 101–119 (Monday, May 23, 1960). The meeting rose at 6.25 p.m. (the record). The order: after [[cal.1960-05-23.soviet-union-u2-3]], S/PV.857, 19 (para. 101, after Gromyko had submitted the draft, para. 99). See [[cal.1960-05-23.soviet-union]]. Names: Lodge, Eisenhower, Gromyko.'
+    c: 'Lodge answers Gromyko: the United States denies aggression and quotes Eisenhower''s statement of May 16 that the flights were suspended before the Paris trip and will not be resumed;{2} he offers an "open skies" treaty, calls the plane one light, unarmed, one-man aircraft, cites Soviet spies and Soviet refusals of earlier U.S. proposals (1955, resolution 914 (X), the 1958 Arctic zone, the Geneva experts'' conference), and the cases of Korea in 1950 and Hungary in 1956, and says the United States will have proposals to make. The President adjourns the meeting to 3 p.m. next day.{3} When such a government, expansionist, armed to the teeth and often using force, insists on secrecy, Lodge says, it in effect insists on keeping its ability to make a surprise attack; a double standard allowing it thousands of spies while it protests one harmless flight would put the free world in great peril.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: 'U.N. doc. [S/PV.857](https://documents.un.org/api/symbol/access?s=S/PV.857&l=en&t=pdf), 19–22, paras. 101–119 (Monday, May 23, 1960). The meeting rose at 6.25 p.m. (the record). [[w.cq-weekly-report]], Aug. 12, 1960, supplement, 1421 (the answer to the Soviet charges). [[w.cq-weekly-report]], Aug. 12, 1960, supplement, 1421. The order: after [[cal.1960-05-23.soviet-union-u2-3]], S/PV.857, 19 (para. 101, after Gromyko had submitted the draft, para. 99). See [[cal.1960-05-23.soviet-union]]. Names: Lodge, Eisenhower, Gromyko.'
+    src:
+      c: 6c7ebafe
+      rows:
+        - 'https://documents.un.org/api/symbol/access?s=S/PV.857&l=en&t=pdf: 2, 3'
+        - 'w.cq-weekly-report Aug. 12, 1960, supplement, 1421: 2, 4'
     tags: [name:lodge-henry-cabot, name:eisenhower-dwight-d, name:gromyko-andrei, ok:fields-time, a:polity:us, a:place:paris, a:place:geneva, a:polity:hu]
   - id: cal.1960-05-23.france
     when: May 23
@@ -13964,7 +14141,12 @@ entries:
     place: washington
     thread: jobs-and-wages
     c: House committee reports the federal pay raise bill, H.R. 9883.
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1116.'
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 15, 1960, 1224.'
+    src:
+      c: de11133c
+      rows:
+        - 'w.cq-weekly-report July 1, 1960, 1116: all'
+        - 'w.cq-weekly-report July 15, 1960, 1224: date'
   - id: cal.1960-05-23.farm
     when: May 23
     date: '1960-05-23'
@@ -13973,6 +14155,14 @@ entries:
     also: [latin-america]
     c: House Agriculture reports H.R. 12176, extending the Mexican farm-labor law two years.
     n: '[[w.cq-weekly-report]], July 1, 1960, 1122.'
+  - id: cal.1960-05-23.railroads
+    when: May 23
+    date: '1960-05-23'
+    place: washington
+    thread: railroads
+    also: [labor-disputes]
+    c: Executive order creating a board on the dispute of the Rock Island and other carriers with the Switchmen's Union, which bars the scheduled strike 60 days.
+    n: '[[w.cq-weekly-report]], July 8, 1960, 1217. Check: the place.'
   - id: cal.1960-05-24.elections-1960
     when: May 24
     date: '1960-05-24'
@@ -13999,7 +14189,7 @@ entries:
     place: washington
     thread: jobs-and-wages
     c: The Senate fails to override the area redevelopment veto, [45–39](https://voteview.com/rollcall/RS0860318).{1} Forty Democrats and five Republicans, Scott among them, vote to override.{2}
-    n: 'S. 722, 86th Cong. The Senate sat from 10 a.m. (by unanimous consent) to 6:44 p.m.: [Daily Digest, D284](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=282), [D288](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=286). [[w.cq-weekly-report]], July 1, 1960, 1168; [[w.cq-weekly-report]], July 1, 1960, 1117. See [[cal.1960-05-13.jobs-and-wages]]. Names: Scott.'
+    n: 'S. 722, 86th Cong. The Senate sat from 10 a.m. (by unanimous consent) to 6:44 p.m.: [Daily Digest, D284](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=282), [D288](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=286). [[w.cq-weekly-report]], July 1, 1960, 1168; [[w.cq-weekly-report]], July 1, 1960, 1117; [[w.cq-weekly-report]], July 8, 1960, 1180. See [[cal.1960-05-13.jobs-and-wages]]. Names: Scott.'
     src:
       c: ebe9ac5c
       rows:
@@ -14007,6 +14197,7 @@ entries:
         - 'https://voteview.com/rollcall/RS0860318: 1'
         - 'w.cq-weekly-report July 1, 1960, 1117: 1'
         - 'w.cq-weekly-report July 1, 1960, 1168: 1, 2'
+        - 'w.cq-weekly-report July 8, 1960, 1180: date'
     tags: [name:scott-hugh-d-jr]
     time_range:
       - 1960-05-24T14:00Z
@@ -14969,16 +15160,21 @@ entries:
     place: albany
     thread: elections-1960-rockefeller
     also: [republican-party]
-    c: 'Rockefeller to a meeting of Republican State leaders: "in all candor," he would accept a draft for the nomination. He may go to the convention after all, if the party accepts that he will not take second place.{1} Thruston Morton welcomes it.{2}'
-    n: '[[w.gifford-center-cannot-hold]], 45–46; [[w.smith-on-his-own-terms]], 338–39 (Morhouse''s emergency meeting of the county chairmen at Albany, Nixon''s upstate tour in the offing; Rockefeller hints he would accept a draft and will go to the convention at the head of an uncommitted delegation). [[w.white-making-of-the-president]], 181 (at Albany, before the State Republican Executive Committee, two days after the statement; New York''s delegation held uncommitted). Check: Smith, 338–39, gives no day for the county chairmen''s meeting at Albany; whether it is this meeting. To check: Congressional Quarterly Weekly Report XVIII (May 27, 1960): 929 (cited by [[w.gifford-center-cannot-hold]], 45 n.62); Congressional Quarterly Weekly Report XVIII (June 3, 1960): 964 (cited by [[w.gifford-center-cannot-hold]], 46 n.63). See [[cal.1960-05-23.elections-1960]]. Names: Rockefeller, Thruston Morton. Check: the day; Gifford gives two days after the statement of May 23, as does White, 181.'
+    c: 'Rockefeller to a meeting of Republican State leaders: "in all candor," he would accept a draft for the nomination.{3} He may go to the convention after all, if the party accepts that he will not take second place.{4} Thruston Morton welcomes it.{2} CQ: he considers a draft unlikely.{5}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: '[[w.gifford-center-cannot-hold]], 45–46; [[w.smith-on-his-own-terms]], 338–39 (Morhouse''s emergency meeting of the county chairmen at Albany, Nixon''s upstate tour in the offing; Rockefeller hints he would accept a draft and will go to the convention at the head of an uncommitted delegation); [[w.cq-weekly-report]], July 22, 1960, 1311; [[w.cq-weekly-report]], July 29, 1960, 1336. [[w.white-making-of-the-president]], 181 (at Albany, before the State Republican Executive Committee, two days after the statement; New York''s delegation held uncommitted). Check: Smith, 338–39, gives no day for the county chairmen''s meeting at Albany; whether it is this meeting. To check: Congressional Quarterly Weekly Report XVIII (May 27, 1960): 929 (cited by [[w.gifford-center-cannot-hold]], 45 n.62); Congressional Quarterly Weekly Report XVIII (June 3, 1960): 964 (cited by [[w.gifford-center-cannot-hold]], 46 n.63). See [[cal.1960-05-23.elections-1960]]. Names: Rockefeller, Thruston Morton. Check: the day; Gifford gives two days after the statement of May 23, as does White, 181.'
     src:
-      c: 7e20deab
+      c: c16196b5
       rows:
-        - 'w.gifford-center-cannot-hold 45–46: 1, 2'
-        - 'via w.gifford-center-cannot-hold 45 n.62: 1'
+        - 'w.gifford-center-cannot-hold 45–46: 3, 4, 2'
+        - 'via w.gifford-center-cannot-hold 45 n.62: 3, 4'
         - 'via w.gifford-center-cannot-hold 46 n.63: 2'
-        - 'w.white-making-of-the-president 181: 1'
+        - 'w.white-making-of-the-president 181: 3, 4'
         - 'w.smith-on-his-own-terms 338–39: ?'
+        - 'w.cq-weekly-report July 22, 1960, 1311: 3, 5'
+        - 'w.cq-weekly-report July 29, 1960, 1336: date'
     tags: [name:rockefeller-nelson, name:morton-thruston-b]
     time_range:
       - 1960-05-25T13:00Z
@@ -15550,20 +15746,31 @@ entries:
       - cal.1960-05-23.laos
     c: 'The Central Intelligence Bulletin: the escape will "give the Pathet Lao insurgency a strong boost, as well as constitute a serious loss of face for the Laotian Government."'
     n: '[[w.rust-before-the-quagmire]], 166. Made public: [[w.rust-before-the-quagmire]] (2012). To check: Central Intelligence Bulletin, May 25, 4 (CREST) (cited by [[w.rust-before-the-quagmire]], 166 n.21). Check: the place.'
+  - id: cal.1960-05-25.conservation
+    when: May 25
+    date: '1960-05-25'
+    place: washington
+    thread: conservation
+    also: [congress]
+    c: House passes the public works appropriation, H.R. 12326.
+    n: '[[w.cq-weekly-report]], July 8, 1960, 1180.'
   - id: cal.1960-05-26.school-aid
     when: May 26
     date: '1960-05-26'
     place: washington
     thread: school-aid
-    c: 'House passes the school construction bill, H.R. 10128, [206–189](https://voteview.com/rollcall/RH0860140): grants, $325 million a year for four years.{1} Powell''s amendment, aid only to schools open to all races, adopted, [218–181](https://voteview.com/rollcall/RH0860136).{2}'
-    n: '[[w.sundquist-politics-and-policy]], 185–86 (the vote, 206–189; the Powell amendment adopted). See [[cal.1960-02-04.school-aid]]. Names: Powell.'
+    c: 'House passes the school construction bill, H.R. 10128, [206–189](https://voteview.com/rollcall/RH0860140): grants, $325 million a year for four years.{1} Powell''s amendment, aid only to schools open to all races, adopted, [218–181](https://voteview.com/rollcall/RH0860136).{2} Curtis of Missouri votes against the bill.{3}'
+    n: '[[w.sundquist-politics-and-policy]], 185–86 (the vote, 206–189; the Powell amendment adopted); [[w.cq-weekly-report]], July 8, 1960, 1179; [[w.cq-weekly-report]], July 15, 1960, 1224; [[w.cq-weekly-report]], July 22, 1960, 1323. See [[cal.1960-02-04.school-aid]]. Names: Powell, Curtis.'
     src:
-      c: 2ed2194d
+      c: b4023aa5
       rows:
         - 'https://voteview.com/rollcall/RH0860140: 1'
         - 'https://voteview.com/rollcall/RH0860136: 2'
         - 'w.sundquist-politics-and-policy 185–86: 1, 2'
-    tags: [name:powell-adam-clayton-jr]
+        - 'w.cq-weekly-report July 8, 1960, 1179: date'
+        - 'w.cq-weekly-report July 15, 1960, 1224: date'
+        - 'w.cq-weekly-report July 22, 1960, 1323: 3'
+    tags: [name:powell-adam-clayton-jr, name:curtis-thomas-b]
     time_range:
       - 1960-05-26T18:00Z
       - 1960-05-26T21:00Z
@@ -16182,8 +16389,17 @@ entries:
     thread: law-of-the-sea
     follows:
       - cal.1960-05-26.law-of-the-sea
-    c: 'Johnson of Texas has the votes on the resolutions of ratification of Executive Calendar Nos. 4 to 9 reconsidered and a separate vote taken on No. 9, Executive N, the Optional Protocol of Signature concerning the Compulsory Settlement of Disputes. During the roll call Goldwater asks whether the vote is to reconsider or to ratify; Gore: the call cannot be interrupted; the Chair: on the resolution of ratification. The Senate rejects it 49–30, less than two-thirds. Afterward Long of Louisiana would ratify it subject to the Connally reservation; Mansfield: the reservation not exactly applicable to that protocol; Cooper voted no because no hearings and no explanation were before the Senate.'
-    n: '[106 Cong. Rec. 11192–93](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt9/pdf/GPO-CRECB-1960-pt9-1-1.pdf#page=56) (Johnson''s request, "subsequently"; the vote, No. 203; the colloquy). The order: after [[cal.1960-05-26.law-of-the-sea]], the Record''s order and its "subsequently." Names: Johnson, Goldwater, Gore, Long, Mansfield, Cooper. Check: the hour of Johnson''s request; the Record prints it after the first vote without one.'
+    c: 'Johnson of Texas has the votes on the resolutions of ratification of Executive Calendar Nos. 4 to 9 reconsidered and a separate vote taken on No. 9, Executive N, the Optional Protocol of Signature concerning the Compulsory Settlement of Disputes. During the roll call Goldwater asks whether the vote is to reconsider or to ratify; Gore: the call cannot be interrupted; the Chair: on the resolution of ratification.{2} The Senate rejects it 49–30, less than two-thirds.{3} Afterward Long of Louisiana would ratify it subject to the Connally reservation; Mansfield: the reservation not exactly applicable to that protocol; Cooper voted no because no hearings and no explanation were before the Senate.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '[106 Cong. Rec. 11192–93](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt9/pdf/GPO-CRECB-1960-pt9-1-1.pdf#page=56) (Johnson''s request, "subsequently"; the vote, No. 203; the colloquy). [[w.cq-weekly-report]], July 15, 1960, 1234. The order: after [[cal.1960-05-26.law-of-the-sea]], the Record''s order and its "subsequently." Names: Johnson, Goldwater, Gore, Long, Mansfield, Cooper. Check: the hour of Johnson''s request; the Record prints it after the first vote without one.'
+    src:
+      c: '78626775'
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt9/pdf/GPO-CRECB-1960-pt9-1-1.pdf#page=56: 2, 3, 4'
+        - 'w.cq-weekly-report July 15, 1960, 1234: 3'
     tags: [name:johnson-lyndon-b, name:goldwater-barry-m, name:gore-albert-sr, name:long-russell-b, name:mansfield-mike, name:cooper-john-sherman, a:place:texas, a:place:louisiana]
   - id: cal.1960-05-26.soviet-union-u2-20
     when: By May 26
@@ -16940,8 +17156,17 @@ entries:
     date: '1960-05-27'
     place: washington
     thread: latin-america-chile
-    c: Eisenhower, in a statement released by the White House, says Americans are appalled at Chile's disaster and the Government is doing all it can; he urges them to give, cash to the American Red Cross and goods through voluntary organizations, and asks Gruenther, the Red Cross president, to coordinate the voluntary material aid.
-    n: '*Exchange of Messages Between the President and President Alessandri Concerning the Disaster in Chile*, [1960–61 Pub. Papers 467](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=519) (the statement, released May 27, 1960); [FRUS 1958–60, V, microfiche supplement, doc. CH–37](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/ch_d37) (memorandum, Dillon to the President, June 2; Whitman File, Dulles–Herter Series) n.3. Made public: FRUS 1958–60, V, microfiche supplement (1991). See [[cal.1960-05-24.latin-america-3]]. Names: Eisenhower, Gruenther.'
+    c: Eisenhower, in a statement released by the White House, says Americans are appalled at Chile's disaster and the Government is doing all it can;{2} he urges them to give, cash to the American Red Cross and goods through voluntary organizations, and asks Gruenther, the Red Cross president, to coordinate the voluntary material aid.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '*Exchange of Messages Between the President and President Alessandri Concerning the Disaster in Chile*, [1960–61 Pub. Papers 467](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=519) (the statement, released May 27, 1960); [FRUS 1958–60, V, microfiche supplement, doc. CH–37](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/ch_d37) (memorandum, Dillon to the President, June 2; Whitman File, Dulles–Herter Series) n.3. [[w.cq-weekly-report]], July 8, 1960, 1217. Made public: FRUS 1958–60, V, microfiche supplement (1991). See [[cal.1960-05-24.latin-america-3]]. Names: Eisenhower, Gruenther.'
+    src:
+      c: afba296e
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=519: 2, 3'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/ch_d37: 2, 3'
+        - 'w.cq-weekly-report July 8, 1960, 1217: 2'
     tags: [name:eisenhower-dwight-d, name:gruenther-alfred-m, a:polity:cl]
   - id: cal.1960-05-27.latin-america-5
     when: May 27
@@ -17021,6 +17246,14 @@ entries:
     c: The Security Council adopts, 9 to 0, the resolution of Argentina, Ceylon, Ecuador and Tunisia (S/4328, from S/4323/Rev.2), noting with regret that the hopes for the Heads of Government meeting were not fulfilled and that the resulting situation may raise tensions. It requests the Governments concerned to continue their efforts toward a constructive solution of general and complete disarmament under effective international control, in accordance with General Assembly resolution 1378 (XIV), the discontinuance of all nuclear weapons tests under an appropriate control system, and negotiations on measures to prevent surprise attack. The Soviet Union and Poland abstain. The Council rejects the Soviet amendments' paragraphs 1 and 2 the same day; the Soviet Union does not press a vote on paragraph 3.
     n: '[*Department of State Bulletin*, June 13, 1960, 961](https://archive.org/details/sim_department-of-state-bulletin_1960-06-13_42_1094) (the text, nn.12, 13 and 15). [*Department of State Bulletin*, July 18, 1960, 89](https://archive.org/details/departmentofstat431960unit/page/89/mode/1up) (the quoted request; the adoption May 27). The order: after [[cal.1960-05-26.soviet-union-u2-11]], S/PV.861, 21 (para. 132: the Council will meet next morning at 10.30 a.m.). Check: the votes and hour of the 862nd meeting of May 27 (S/PV.862, not read); S/PV.861 ends with the adjournment to 10.30 a.m. that day. See [[cal.1960-05-23.soviet-union]], [[cal.1960-05-26.soviet-union-u2-6]].'
     tags: [a:polity:ar, a:polity:lk, a:polity:ec, a:polity:tn, a:polity:ussr, a:polity:pl]
+  - id: cal.1960-05-27.transportation
+    when: May 27
+    date: '1960-05-27'
+    place: washington
+    thread: transportation
+    also: [cities-and-housing]
+    c: House Commerce reports H.R. 2467 with a general substitute for relocation allowances to people whose land the Federal Aviation Agency takes; the agency had objected to the first text, only for Chantilly, Va., residents cleared for Dulles airport, but wants the authority others have. General Services puts Chantilly payments at $200,000 to $250,000.
+    n: '[[w.cq-weekly-report]], July 8, 1960, 1192. See [[cal.1960-07-02.transportation-5]].'
   - id: cal.1960-05-28.king
     when: May 28
     date: '1960-05-28'
@@ -18294,15 +18527,16 @@ entries:
     at: before 1960-05-11
     thread: elections-1960-rockefeller
     also: [republican-party]
-    c: 'Mid-May. Rockefeller turns down Thruston Morton''s offer and will not go to the convention, the one way to keep his name out of the running for Vice President: "Frankly, I could not justify leaving the governorship of the state of New York to become the Vice President." Morhouse: he "should not be ruled out of contention for the Presidency."{1}'
-    n: '[[w.gifford-center-cannot-hold]], 44–45; [[w.smith-on-his-own-terms]], 337 (Rockefeller had suggested staying away from Chicago, the one way to avoid a stampede for second place). [[w.white-making-of-the-president]], 181 (he does not plan to go to the convention; Morhouse, in mid-May, on a draft). Check: Smith, 338–39, has Rockefeller decide, at Morhouse''s meeting of the county chairmen at Albany in mid-May, to go to the convention at the head of an uncommitted delegation. To check: Congressional Quarterly XVII (May 20, 1960): 890 (cited by [[w.gifford-center-cannot-hold]], 45 n.60). See [[cal.1960-05-12.republican-party]]. Names: Rockefeller, Thruston Morton, Morhouse. Check: the day; Gifford''s source is of May 20.'
+    c: 'Mid-May. Rockefeller turns down Thruston Morton''s offer and will not go to the convention, the one way to keep his name out of the running for Vice President: "Frankly, I could not justify leaving the governorship of the state of New York to become the Vice President." Morhouse: he "should not be ruled out of contention for the Presidency."{1} CQ: his letter to Morton, May 14, declined one of the key offices at the convention, and he was not sure he would attend.{2}'
+    n: '[[w.gifford-center-cannot-hold]], 44–45; [[w.smith-on-his-own-terms]], 337 (Rockefeller had suggested staying away from Chicago, the one way to avoid a stampede for second place); [[w.cq-weekly-report]], July 22, 1960, 1311. [[w.white-making-of-the-president]], 181 (he does not plan to go to the convention; Morhouse, in mid-May, on a draft). Check: Smith, 338–39, has Rockefeller decide, at Morhouse''s meeting of the county chairmen at Albany in mid-May, to go to the convention at the head of an uncommitted delegation. To check: Congressional Quarterly XVII (May 20, 1960): 890 (cited by [[w.gifford-center-cannot-hold]], 45 n.60). See [[cal.1960-05-12.republican-party]]. Names: Rockefeller, Thruston Morton, Morhouse. Check: the day; Gifford''s source is of May 20.'
     src:
-      c: d9818304
+      c: 28b120e9
       rows:
         - 'w.gifford-center-cannot-hold 44–45: 1'
         - 'via w.gifford-center-cannot-hold 45 n.60: 1'
         - 'w.white-making-of-the-president 181: 1'
         - 'w.smith-on-his-own-terms 337: ?'
+        - 'w.cq-weekly-report July 22, 1960, 1311: 2'
     tags: [name:rockefeller-nelson, name:morton-thruston-b, name:morhouse-l-judson, state:ny, a:place:new-york-city]
   - id: cal.1960-05-31.soviet-union-u2
     when: May 31
@@ -19683,8 +19917,17 @@ entries:
     place: washington
     thread: thailand
     also: [south-asia]
-    c: 'Nixon opens the SEATO Council''s sixth meeting, the U.S. its first host. Khrushchev''s wrecking of the Paris summit shows the need for collective security; the U.S. renews its pledge. Espionage is a symptom, not a cause, of tension; Khrushchev''s words are bellicose but his deeds restrained; the course is firmness without belligerency. Peking welcomed the breakup and holds to force. SEATO alone is not enough: the answer to Communism is progress with freedom, a war on poverty and disease. Herter honors Dulles and calls SEATO a deterrent that also secures nonmember neighbors.'
-    n: '*Department of State Bulletin*, June 20, 1960, pp. 983–87 (Nixon''s address and Herter''s remarks, May 31); [FRUS 1958–60, XVI, doc. 61](https://history.state.gov/historicaldocuments/frus1958-60v16/d61) (n.2: telegram 3033 to Bangkok, May 31, the report of the opening public session, in the microfiche supplement). See [[cal.1960-05-31.thailand]]. To check: telegram 3033. Names: Nixon, Herter, Dulles, Khrushchev.'
+    c: 'Nixon opens the SEATO Council''s sixth meeting, the U.S. its first host. Khrushchev''s wrecking of the Paris summit shows the need for collective security; the U.S. renews its pledge. Espionage is a symptom, not a cause, of tension; Khrushchev''s words are bellicose but his deeds restrained; the course is firmness without belligerency. Peking welcomed the breakup and holds to force.{2} SEATO alone is not enough: the answer to Communism is progress with freedom, a war on poverty and disease.{3} Herter honors Dulles and calls SEATO a deterrent that also secures nonmember neighbors.{4} As that war on poverty, misery and disease succeeds, Nixon says, Communism will find no soil.{5}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '*Department of State Bulletin*, June 20, 1960, pp. 983–87 (Nixon''s address and Herter''s remarks, May 31); [FRUS 1958–60, XVI, doc. 61](https://history.state.gov/historicaldocuments/frus1958-60v16/d61) (n.2: telegram 3033 to Bangkok, May 31, the report of the opening public session, in the microfiche supplement). [[w.cq-weekly-report]], Aug. 12, 1960, supplement, 1405 (the war on poverty and disease). [[w.cq-weekly-report]], Aug. 12, 1960, supplement, 1405. Check: CQ''s supplement (1405) gives the day alone for Nixon''s words on the war on poverty; that they are of this address. See [[cal.1960-05-31.thailand]]. To check: telegram 3033. Names: Nixon, Herter, Dulles, Khrushchev.'
+    src:
+      c: acab6428
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v16/d61: 2, 3, 4'
+        - 'w.cq-weekly-report Aug. 12, 1960, supplement, 1405: 3, 5'
     tags: [name:nixon-richard-m, name:herter-christian-a, name:dulles-john-foster, name:khrushchev-nikita-s, a:place:paris, a:place:peking]
     time_range:
       - 1960-05-31T10:00Z
@@ -19699,8 +19942,16 @@ entries:
     also: [south-asia]
     follows:
       - cal.1960-05-31.thailand-2
-    c: Eisenhower welcomes the SEATO delegates at a White House luncheon. He recalls urging "united action" for Southeast Asia in 1953 and its realization at Manila in September 1954; the first aim, preventing further Communist domination by aggression or subversion, is met, but vigilance must not slacken. No alliance he belongs to faces a greater challenge. Sarasin and Mansfield, both at Manila in 1954, are present.
-    n: '*Remarks of Welcome to the Delegates of SEATO at a Luncheon Given in Their Honor at the White House*, [1960–61 Pub. Papers 446](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=498) (May 31, 1960). See [[cal.1960-05-31.thailand]]. Names: Eisenhower, Sarasin, Mansfield.'
+    c: 'Eisenhower welcomes the SEATO delegates at a White House luncheon.{3} He recalls urging "united action" for Southeast Asia in 1953 and its realization at Manila in September 1954; the first aim, preventing further Communist domination by aggression or subversion, is met, but vigilance must not slacken. No alliance he belongs to faces a greater challenge. Sarasin and Mansfield, both at Manila in 1954, are present.{4} His greetings to the delegates: SEATO''s "collective security arrangements are indispensable safeguards of freedom with justice in today''s world."{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: '*Remarks of Welcome to the Delegates of SEATO at a Luncheon Given in Their Honor at the White House*, [1960–61 Pub. Papers 446](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=498) (May 31, 1960). [[w.cq-weekly-report]], July 8, 1960, 1217. See [[cal.1960-05-31.thailand]]. Names: Eisenhower, Sarasin, Mansfield.'
+    src:
+      c: 7e13594e
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=498: 3, 4'
+        - 'w.cq-weekly-report July 8, 1960, 1217: 3, 2'
     tags: [name:eisenhower-dwight-d, name:sarasin-pote, name:mansfield-mike, a:place:manila]
     time_range:
       - 1960-05-31T16:00Z
@@ -20105,7 +20356,12 @@ entries:
     thread: economy
     also: [economy-debt-limit]
     c: House Ways and Means reports H.R. 12381, extending the corporate and excise taxes.
-    n: '[[w.cq-weekly-report]], July 1, 1960, 1116.'
+    n: '[[w.cq-weekly-report]], July 1, 1960, 1116; [[w.cq-weekly-report]], July 15, 1960, 1224.'
+    src:
+      c: 99797dfb
+      rows:
+        - 'w.cq-weekly-report July 1, 1960, 1116: all'
+        - 'w.cq-weekly-report July 15, 1960, 1224: date'
   - id: cal.1960-05-31.conservation
     when: May 31
     date: '1960-05-31'
@@ -20123,3 +20379,26 @@ entries:
     c: The Secretariat adopts the resolution on the state of the book trade and measures to improve it (protocol 151); an account appears in *Partiinaya zhizn'* no. 12.
     n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 236 n., 243 n.2. Made public: 1960, in summary (*Partiinaya zhizn''* no. 12). Check: the year of the Secretariat decree, which the note on p. 236 prints as 1961. Check: the place.'
     tags: [polity:ussr]
+  - id: cal.1960-05-31.oil-2
+    when: May 31
+    date: '1960-05-31'
+    place: washington
+    thread: oil
+    c: 'Eighteen House Members from coal and oil areas press Seaton and other Interior officials to cut residual oil import quotas: Saylor, that excess imports have made "grave and terrible problems" in coal areas; Edmondson, for oil States, that state production limits are already very restrictive and more imports would add serious injury.'
+    n: '[[w.cq-weekly-report]], July 8, 1960, 1213. Names: Seaton, Saylor, Edmondson.'
+    tags: [name:seaton-fred-a, name:saylor-john-p, name:edmondson-edmond-a]
+  - id: cal.1960-05.elections-1960-17
+    when: May
+    date: 1960-05
+    thread: elections-1960
+    also: [republican-party]
+    c: 'Morton, in a statement: a "basic issue" of the campaign will be former President Truman''s "sad" performance in office.'
+    n: '[[w.cq-weekly-report]], July 15, 1960, 1264. Names: Morton, Truman.'
+    tags: [name:morton-thruston-b, name:truman-harry-s]
+  - id: cal.1960-05.elections-1960-rockefeller
+    when: May
+    date: 1960-05
+    thread: elections-1960-rockefeller
+    c: 'Rockefeller, asked about Nixon, is correct but not warm: he expects the Republican nominee to win and will campaign for the ticket, but does not say Nixon will win or endorse him.'
+    n: '[[w.cq-weekly-report]], July 22, 1960, 1311. Names: Rockefeller, Nixon. Check: the days.'
+    tags: [name:rockefeller-nelson, name:nixon-richard-m]
