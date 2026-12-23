@@ -3865,3 +3865,22 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - The Soames interview of Feb. 4, Wilson's disclosure of it and Nixon's visit of Feb. 28 to Mar. 2: FRUS 1969-76 (Western Europe), the *Public Papers* and Hansard, not read.
 - The speeches of 1969 (Jan. 31 to Feb. 2 in Brittany, Mar. 11, Apr. 10, Apr. 25): *Discours et messages*, V, not read.
 - Threads wanting: Sudan, Central African Republic, Mauritius, Madagascar (entries filed under Africa).
+## Documents diplomatiques français, 1960, I, nos. 221-235 (ddf-1960-1h, Sonnet reader, merged Dec. 23, 2026; notes/book-checks/ddf-1960-1h-sonnet.md)
+### Dates and figures to fix
+- The day of the sentences on Bachelard and Rossignol in Guinea (cal.1960-05.guinea-2): the Conakry telegrams of Apr. 21 and the July 19 circular (713-714) may give it.
+- The day, about March 1960, of the State Department's published documents on West Berlin (702; cal.1960-03.berlin-and-vienna): the Department's *Bulletin*.
+- The Polish deputy premier in Washington (652; cal.1960-05-15.west-germany-3): who, and when.
+### Sources to read
+- Guinea's answer to the chargé's communication (715): DDF 1960, I or II, later documents.
+## De Gaulle, Discours et messages, vol. IV, 1964 (discours-4-1964, Sonnet reader, merged Dec. 23, 2026; notes/book-checks/discours-4-1964-sonnet.md)
+### Records not yet read
+- Reynaud's letter to the Prime Minister, Jan. 11, 1960 (p. 165 n.4; cal.1960-01-11.france).
+- The Jeanneney commission's report, Dec. 1963 (p. 172 n.1; cal.1963-12.france-2).
+- *L'Express*'s "Monsieur X" articles, autumn 1963 (p. 182 n.1; cal.1963.france-3).
+- *Mémoires de guerre*, I and II, at the pages the volume's notes give (pp. 171, 200, 234, 244, 245).
+### Dates and facts to settle
+- King Hussein's visit: the letters' chronology has Nov. 11-19, the speeches welcome him at Orly Nov. 17 (cal.1964-11-11.middle-east).
+- The day of the Paris anniversary speech: the volume heads it Aug. 26, its headnote twenty years after the return to Paris (cal.1964-08-25.france).
+- The volume misdates Erhard's Washington stand (p. 230 n.2, "June 12, 1963"), the putsch against Diem (p. 236 n.1, "July 23, 1963") and Nassau (p. 229 n.4, "Dec. 21, 1965"); Checks on the entries.
+- The day the Franco-Mexican 750-million-franc credit agreement was signed (p. 193 n.5).
+- The day of the King of Laos's expected visit to Paris (p. 173).

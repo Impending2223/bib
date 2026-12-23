@@ -5274,8 +5274,13 @@ entries:
     when: Dec. 18
     date: '1963-12-18'
     thread: france
-    c: Defferre announces that he will stand in the presidential election due in December 1965.
-    n: '[[w.gaulle-discours-et-messages-vol]], xxi. Names: Defferre.'
+    c: Defferre announces that he will stand in the presidential election due in December 1965.{1} In announcing it he suggests revising the Constitution so that the President and the National Assembly are elected at about the same time.{2}
+    n: '[[w.gaulle-discours-et-messages-vol]], xxi; [[w.gaulle-discours-et-messages-vol]], 167 n.2. Names: Defferre.'
+    src:
+      c: 1b79f4cb
+      rows:
+        - 'w.gaulle-discours-et-messages-vol xxi: 1'
+        - 'w.gaulle-discours-et-messages-vol 167 n.2: 2'
     tags: [name:defferre-gaston]
   - id: cal.1963-12-19.jobs-and-wages
     when: Dec. 19
@@ -7302,7 +7307,7 @@ entries:
     place: brussels
     thread: european-community
     c: Brussels. The Six end their meeting, reaching decisions on a common agricultural policy and agreeing to undertake trade negotiations with outside countries.
-    n: '[FRUS 1964–68, XIII, doc. 1](https://history.state.gov/historicaldocuments/frus1964-68v13/d1) (and n.2; Alphand''s account). To check: FRUS 1961–63, XIII, doc. 90 (cited by FRUS 1964–68, XIII, doc. 1 n.2).'
+    n: '[FRUS 1964–68, XIII, doc. 1](https://history.state.gov/historicaldocuments/frus1964-68v13/d1) (and n.2; Alphand''s account). [[w.gaulle-discours-et-messages-vol]], 174 n.1. To check: FRUS 1961–63, XIII, doc. 90 (cited by FRUS 1964–68, XIII, doc. 1 n.2).'
   - id: cal.1963-12-23.south-asia
     when: Dec. 23
     date: '1963-12-23'
@@ -10909,9 +10914,14 @@ entries:
     place: caracas
     thread: latin-america-venezuela
     also: [cuba]
-    c: Venezuela holds its elections; Cuba's effort to stir armed risings does not stop them, and the exposure of Cuban arms sent to Venezuela embarrasses Castro.
-    n: '[FRUS 1964–68, XXXII, doc. 226](https://history.state.gov/historicaldocuments/frus1964-68v32/d226). See [[cal.1963-11-03.latin-america]]. Names: Castro. Check: the day. Check: the place.'
-    tags: [name:castro-fidel]
+    c: Venezuela holds its elections; Cuba's effort to stir armed risings does not stop them, and the exposure of Cuban arms sent to Venezuela embarrasses Castro.{1} On Dec. 1, despite the far left's orders and threats, 95 percent of registered voters take part in the election that makes Raúl Leoni President.{2}
+    n: '[FRUS 1964–68, XXXII, doc. 226](https://history.state.gov/historicaldocuments/frus1964-68v32/d226). [[w.gaulle-discours-et-messages-vol]], 253 n.1. See [[cal.1963-11-03.latin-america]]. Names: Castro, Leoni. Check: the day. Check: the place.'
+    src:
+      c: '37876339'
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v32/d226: 1'
+        - 'w.gaulle-discours-et-messages-vol 253 n.1: 2'
+    tags: [name:castro-fidel, name:leoni-raul]
   - id: cal.1963-12.voting-rights
     when: Dec.
     date: 1963-12
@@ -10947,3 +10957,15 @@ entries:
     c: Khrushchev sends de Gaulle a message on the peaceful settlement of territorial disputes.
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 428. Names: Khrushchev, de Gaulle. Check: the place.'
     tags: [name:khrushchev-nikita-s, name:de-gaulle-charles]
+  - id: cal.1963-12.france-2
+    when: Dec.
+    date: 1963-12
+    thread: france
+    c: The report of a commission under Jean-Marcel Jeanneney on France's aid to developing countries is published.{1}
+    n: '[[w.gaulle-discours-et-messages-vol]], 172 n.1. To check: the Jeanneney commission''s report on aid, Dec. 1963 (cited by [[w.gaulle-discours-et-messages-vol]], 172 n.1). Names: Jeanneney.'
+    src:
+      c: 5b5422a8
+      rows:
+        - 'w.gaulle-discours-et-messages-vol 172 n.1: 1'
+        - 'via x.1963-12.jeanneney-commission-report-on-aid: 1'
+    tags: [name:jean-marcel-jeanneney]
