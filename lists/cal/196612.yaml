@@ -50,7 +50,7 @@ entries:
     place: bonn
     thread: west-germany
     c: 'Bonn.{1} Kiesinger, Minister-President of Baden-Württemberg, elected Chancellor by the Bundestag: a grand coalition of the CDU/CSU and the Social Democrats, Brandt Foreign Minister and Vice Chancellor.{2} The Free Democrats had left Erhard''s cabinet Oct. 27;{3} Kiesinger the CDU/CSU''s candidate Nov. 10; the coalition agreed Nov. 27; Erhard resigned Nov. 30.{4}'
-    n: 'FRUS 1964–68, XV, docs. [184](https://history.state.gov/historicaldocuments/frus1964-68v15/d184), [188](https://history.state.gov/historicaldocuments/frus1964-68v15/d188). [[w.schwartz-lyndon-johnson-and-europe]], 147, 149 (the Grand Coalition). Schwartz, 132, has the Free Democrats leave and Erhard resign "at the end of October"; FRUS''s editors, the entry''s dates (doc. 184 n. 2). [[w.gavin-gold-dollars-and-power]], 157. To check: [[w.zimmermann-money-and-security]]. See [[cal.1965-12-20.europe-and-the-alliance]]. Names: Brandt, Kiesinger, Erhard.'
+    n: 'FRUS 1964–68, XV, docs. [184](https://history.state.gov/historicaldocuments/frus1964-68v15/d184), [188](https://history.state.gov/historicaldocuments/frus1964-68v15/d188). [[w.schwartz-lyndon-johnson-and-europe]], 147, 149 (the Grand Coalition); [[w.gaulle-discours-et-messages-5]], chronology, 1966; [[w.gaulle-discours-et-messages-5]], chronology, 1966 (Oct. 27); [[w.gaulle-discours-et-messages-5]], Jan. 13, 1967, headnote. Schwartz, 132, has the Free Democrats leave and Erhard resign "at the end of October"; FRUS''s editors, the entry''s dates (doc. 184 n. 2). [[w.gavin-gold-dollars-and-power]], 157. Check: Erhard''s resignation: the work''s chronology gives Nov. 8, the line Nov. 30. Check: Discours et messages (Jan. 13, 1967, headnote) gives Nov. 8 for the Erhard government''s resignation. To check: [[w.zimmermann-money-and-security]]. See [[cal.1965-12-20.europe-and-the-alliance]]. Names: Brandt, Kiesinger, Erhard.'
     src:
       c: e2b4adb7
       rows:
@@ -58,6 +58,9 @@ entries:
         - 'w.schwartz-lyndon-johnson-and-europe 147: 2'
         - 'w.schwartz-lyndon-johnson-and-europe 149: 2'
         - 'w.gavin-gold-dollars-and-power 157: 2, 3'
+        - 'w.gaulle-discours-et-messages-5 chronology, 1966: 1, 2, 3, 4'
+        - 'w.gaulle-discours-et-messages-5 chronology, 1966: ?'
+        - 'w.gaulle-discours-et-messages-5 Jan. 13, 1967, headnote: 1, 2, 3, 4'
     tags: [name:kiesinger-kurt-georg, name:brandt-willy, name:erhard-ludwig, a:place:bonn, a:place:baden-wurttemberg]
     short: Kiesinger Chancellor
     time_range:
@@ -248,6 +251,40 @@ entries:
       - 1966-12-01T04:00Z
     time_band: morning
     time_zone: Asia/Shanghai
+  - id: cal.1966-12-01.soviet-union
+    when: Dec. 1–9
+    date: '1966-12-01'
+    thread: soviet-union
+    also: [france]
+    c: Kosygin makes an official visit to France at de Gaulle's invitation.
+    n: '[[w.gaulle-discours-et-messages-5]], Oct. 28, 1966, on Europe, n.117; [[w.gaulle-discours-et-messages-5]], chronology, 1966. Names: Kosygin, de Gaulle.'
+    tags: [name:kosygin-aleksei, name:de-gaulle-charles, polity:fr]
+  - id: cal.1966-12-01.soviet-union-2
+    when: Dec. 1
+    date: '1966-12-01'
+    place: orly
+    thread: soviet-union
+    also: [france]
+    follows:
+      - cal.1966-12-01.soviet-union
+    c: 'Orly: de Gaulle welcomes Kosygin: the French have not forgotten the Russian people''s and army''s part in the common victory and see the great peaceful effort under way; the visit marks the cooperation being organized.'
+    n: '[[w.gaulle-discours-et-messages-5]], Dec. 1, 1966, at Orly (headnote). Names: de Gaulle, Kosygin.'
+    tags: [name:de-gaulle-charles, name:kosygin-aleksei]
+  - id: cal.1966-12-01.soviet-union-3
+    when: Dec. 1
+    date: '1966-12-01'
+    place: paris
+    thread: soviet-union
+    also: [france, europe-and-the-alliance]
+    follows:
+      - cal.1966-12-01.soviet-union-2
+    c: 'Élysée toast to Kosygin and his daughter, Madame Gvishiani: de Gaulle would multiply scientific, technical and cultural exchange, goods and visitors; détente, then entente, on Germany and security; a united Europe to help the backward peoples, stabilize raw-material prices and guarantee each people''s right to decide: would there have been a Vietnam war?{1} The cooperation was confirmed by the summer''s Kremlin meetings and agreements; France wants more ties with the other peoples of Eastern Europe.{2}'
+    n: '[[w.gaulle-discours-et-messages-5]], Dec. 1, 1966, at the Élysée (n.135–37). He sends greetings to Brezhnev and Podgorny. Names: de Gaulle, Kosygin, Gvishiani.'
+    src:
+      c: 6a435102
+      rows:
+        - 'w.gaulle-discours-et-messages-5 Dec. 1, 1966, at the Élysée: 2'
+    tags: [name:de-gaulle-charles, name:kosygin-aleksei, name:lyudmila-gvishiani]
   - id: cal.1966-12-02.europe-and-the-alliance
     when: Dec. 2–3
     date: '1966-12-02'
@@ -2449,7 +2486,7 @@ entries:
     place: white-sulphur-springs
     thread: elections-1966
     c: Eighteen of the twenty-four Democratic governors at White Sulphur Springs, W. Va., after the midterms.
-    n: '[[w.califano-triumph-and-tragedy-of]], 177 (Hearnes at White Sulphur Springs: should Johnson be the candidate in 1968; the administration''s civil rights policies destroying the party in the South); [[w.shesol-mutual-contempt]], 347 (three hours in private; the governors blame Johnson, his Great Society too fast, and the National Committee cut because Bailey a "Kennedy man"). Check: a record. To check: [[w.savage-jfk-lbj-and-the]]. See [[cal.1966-11-08.elections-1966]].'
+    n: '[[w.califano-triumph-and-tragedy-of]], 177 (Hearnes at White Sulphur Springs: should Johnson be the candidate in 1968; the administration''s civil rights policies destroying the party in the South); [[w.shesol-mutual-contempt]], 347 (three hours in private; the governors blame Johnson, his Great Society too fast, and the National Committee cut because Bailey a "Kennedy man"); [[w.witcover-resurrection-of-richard-nixon]], 271 (the Democratic governors'' revolt, in passing). Check: a record. To check: [[w.savage-jfk-lbj-and-the]]. See [[cal.1966-11-08.elections-1966]].'
     tags: [a:place:white-sulphur-springs]
   - id: cal.1966-12-16.state-and-city-finance-us
     when: Dec. 16–17
@@ -3129,6 +3166,12 @@ entries:
     c: The Peking Aeronautics Institute's 北京航空学院 representatives, back from the Central Cultural Revolution Group's 中央文革小组 reception, at once decide to send men to Chengdu 成都 for Peng Dehuai 彭德怀.
     n: '[[w.peng-dehuai-nianpu]], 797. Made public: 1998. Names: Peng Dehuai.'
     tags: [polity:prc, vis:only:prc, name:peng-dehuai, ok:fields-place, a:place:peking, a:place:chengdu]
+  - id: cal.1966-12-20.france
+    when: Dec. 20
+    date: '1966-12-20'
+    thread: france
+    c: The Communist party and the Federation of the Democratic and Socialist Left agree a mutual withdrawal pact for the legislative elections.
+    n: '[[w.gaulle-discours-et-messages-5]], chronology, 1966; [[w.gaulle-discours-et-messages-5]], 1967 n.2. Check: the place.'
   - id: cal.1966-12-21.opinion
     when: Dec. 21
     date: '1966-12-21'
@@ -3273,6 +3316,19 @@ entries:
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 140–141: all'
     tags: [polity:prc, polity:np, a:polity:prc, a:polity:np, a:place:kathmandu]
+  - id: cal.1966-12-21.europe-and-the-alliance
+    when: Dec. 21
+    date: '1966-12-21'
+    thread: europe-and-the-alliance
+    also: [france, west-germany]
+    c: France and the Federal Republic conclude an agreement on stationing French troops in Germany.{1} Lemnitzer and Ailleret also examine together the technical conditions of those troops' cooperation with Atlantic forces.{2}
+    n: '[[w.gaulle-discours-et-messages-5]], chronology, 1966; [[w.gaulle-discours-et-messages-5]], 1967 n.6. Check: the place. Check: the day of the Lemnitzer and Ailleret examination. Names: Lemnitzer, Ailleret.'
+    src:
+      c: 76574bfa
+      rows:
+        - 'w.gaulle-discours-et-messages-5 chronology, 1966: 1'
+        - 'w.gaulle-discours-et-messages-5 1967 n.6: 2'
+    tags: [polity:fr, polity:de, name:lemnitzer-lyman-l, name:charles-ailleret]
   - id: cal.1966-12-22.india-and-china-food
     when: Dec. 22
     date: '1966-12-22'
@@ -3363,6 +3419,14 @@ entries:
     c: Zhou Enlai receives delegates of the 1965 and 1966 college and technical-school graduates. He does not agree that graduates all go back to their schools to "make revolution" nor that the class of 1965 form an organization cut off from their units.
     n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 101 (Dec. 22, 1966). Made public: 2020. Names: Zhou Enlai.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
+  - id: cal.1966-12-22.france
+    when: Dec. 22, 1966
+    date: '1966-12-22'
+    place: paris
+    thread: france
+    also: [africa]
+    c: A law on consulting the populations of French Somaliland.
+    n: '[[w.gaulle-discours-et-messages-5]], 1967 n.32.'
   - id: cal.1966-12-23.vietnam
     when: Dec. 23
     date: '1966-12-23'
@@ -5874,3 +5938,41 @@ entries:
     c: The inquiry started against Schmelz, the *Spiegel* editor, in the *Spiegel* affair is closed.
     n: '[[w.kabinettsprotokolle-1963]], 95th session ([Oct. 17, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/f3c7dbbb-085f-489b-8f4e-12a2304e3474)), TOP C and n.8 (the editors, citing Schoenbaum, *Landesverrat*, 229). Made public: [[w.kabinettsprotokolle-1963]] (the print volume, Oldenbourg, 2006; the Bundesarchiv''s online edition). See [[cal.1963-10-17.europe-and-the-alliance-federal-republic-3]]. Names: Schmelz. Check: the day.'
     tags: [polity:de, name:hans-schmelz]
+  - id: cal.1966-12.united-nations
+    when: Dec.
+    date: 1966-12
+    thread: united-nations
+    follows:
+      - cal.1966-09.united-nations
+    c: U Thant accepts a new five-year term as Secretary-General.
+    n: '[[w.gaulle-discours-et-messages-5]], Apr. 30, 1966, at the Élysée, n.55. Names: U Thant. Check: the day.'
+    tags: [name:u-thant, org:un]
+  - id: cal.1966-12-31.france
+    when: Dec. 31
+    date: '1966-12-31'
+    thread: france
+    c: Law instituting the Urban Community of Lille.
+    n: '[[w.gaulle-discours-et-messages-5]], Apr. 23, 1966, at Lille, n.51. To check: the law of Dec. 31, 1966. Check: the place.'
+    tags: [ok:fields-place]
+  - id: cal.1966-12-31.france-2
+    when: Dec. 31
+    date: '1966-12-31'
+    place: paris
+    thread: france
+    also: [vietnam-diplomacy, europe-and-the-alliance]
+    c: 'De Gaulle on radio and television from the Élysée: a year of expansion and peace; in 1967 the mutation to an industrial power and workers'' association; the cold war fading; relations with the East; the United States'' intervention in Vietnam an unjust war it should end by bringing its forces home, France then ready to help; the legislative elections in a few weeks to keep or destroy the stable regime.{1} The year brought no social or political upheaval and no economic crisis; the legislature ended its term in cohesion; France is building the Six; "the Future will triumph over the Past."{2}'
+    n: '[[w.gaulle-discours-et-messages-5]], Dec. 31, 1966, at the Élysée (broadcast; headnote; n.138); [[w.gaulle-discours-et-messages-5]], chronology, 1966. [[w.gaulle-discours-et-messages-5]], Dec. 31, 1966, broadcast. Names: de Gaulle.'
+    src:
+      c: b862fd42
+      rows:
+        - 'w.gaulle-discours-et-messages-5 Dec. 31, 1966, at the Élysée: ?'
+        - 'w.gaulle-discours-et-messages-5 chronology, 1966: 1'
+        - 'w.gaulle-discours-et-messages-5 Dec. 31, 1966, broadcast: 2'
+    tags: [name:de-gaulle-charles]
+  - id: cal.1966-12-31.france-3
+    when: Dec. 31
+    date: '1966-12-31'
+    place: paris
+    thread: france
+    c: A law establishes the principle of the urban community of Lyon.
+    n: '[[w.gaulle-discours-et-messages-5]], 1968 n.11.'

@@ -212,6 +212,14 @@ entries:
     time_band: afternoon
     time_zone: America/New_York
     range_basis: record
+  - id: cal.1962-11-01.elections-1962
+    when: Nov. 1
+    date: '1962-11-01'
+    thread: elections-1962
+    also: [press-and-broadcasting]
+    c: 'Headlines: "nixon claims foes plan ''big smear''" and "brown blasts nixon ''for use of fear''" in the *Chronicle*; "better American than nixon, brown declares" in the *Times*; "brown says nixon has no heart" three days later. "nixon predicts final demo smear attack" and "nixon attacks slush fund: says brown tries vote buy" answer them.'
+    n: '[[w.ambrose-nixon-1987]], 665. To check: *San Francisco Chronicle* and *Los Angeles Times*, Nov. 1 and 4, 1962 (headlines). Names: Nixon, Brown. Check: the days of the last two charges.'
+    tags: [name:nixon-richard-m, name:brown-edmund-g, state:ca, ok:fields-place]
   - id: cal.1962-11-02.missile-crisis
     when: Nov. 2
     date: '1962-11-02'
@@ -1007,6 +1015,21 @@ entries:
     c: The current U.S. negotiations with Portugal bring U.S. commitments on contacts with Portuguese revolutionary leaders.
     n: '[FRUS 1961–63, XXI, doc. 360](https://history.state.gov/historicaldocuments/frus1961-63v21/d360) (n.1: McGhee to Williams, Nov. 5). Made public: FRUS 1961–63, XXI (1995). See [[cal.1962-11-05.africa]]. Check: the days; what the commitments are.'
     tags: [a:polity:pt]
+  - id: cal.1962-11-05.elections-1962
+    when: Nov. 5
+    date: '1962-11-05'
+    place: los-angeles
+    thread: elections-1962
+    also: [press-and-broadcasting]
+    c: 'Election eve: Nixon on television in a living-room format, his family at his side, on the pattern of the Checkers speech, denounces "malicious last-minute smears" over the Hughes Tool Company''s loan to his brother.{1} It is a four-hour telethon, Pat and the girls on the sofa, and goes badly: he begins "When I become Pres . . ." for "When I become Governor of the United States." Brown, at his last rally, calls it proof of the stepping-stone charge, then asks to "elect good Democrats like Tommy Kuchel," correcting himself to Richard Richards, Kuchel''s opponent. The papers bury both; the *Times* carries only Nixon''s.{2}'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 31; [[w.ambrose-nixon-1987]], 667. To check: *Los Angeles Herald Examiner*, *Los Angeles Times* and *San Francisco Chronicle*, Nov. 6, 1962 (cited by [[w.ambrose-nixon-1987]], 667 n.60). Names: Nixon, Pat Nixon, Brown, Kuchel, Richards. Ambrose puts the telecast the night before the election.'
+    src:
+      c: 084d48ba
+      rows:
+        - 'w.witcover-resurrection-of-richard-nixon 31: 1'
+        - 'w.ambrose-nixon-1987 667: 2'
+    tags: [name:nixon-richard-m, name:nixon-pat, name:brown-edmund-g, name:kuchel-thomas-h, name:richard-richards, state:ca]
+    aliases: [cal.1962-11-05.elections-1962-4]
   - id: cal.1962-11-06.elections-1962
     when: Nov. 6
     date: '1962-11-06'
@@ -1455,14 +1478,16 @@ entries:
     place: california
     thread: governors
     also: [elections-1962]
-    c: California. Brown (D) re-elected over Nixon (R), 3,037,109 to 2,740,351, 51.9 percent.{1}
-    n: 'Votes: [Cal. *Statement of Vote*, Nov. 6, 1962, p. 4](https://archive.org/details/castatem196264cali/page/n11). [[w.novak-agony-of-the-g]], 86–87 (Brown "breezed home"; Nixon forced to repeat he would not run in 1964). To check: [[w.hill-dancing-bear]]; [[w.schuparra-triumph-of-the-right]]; [[w.farrell-richard-nixon]]. See [[cal.1962-06-05.elections-1962]]. Names: Brown, Nixon.'
+    c: California. Brown (D) re-elected over Nixon (R), 3,037,109 to 2,740,351, 51.9 percent.{1} At least one analysis after the election finds that Nixon won most of the Republican vote, his trouble with Democrats; Nixon later puts the blame chiefly on the primary and on rejecting the Birch Society's support.{2} Nixon loses by 297,000 of 6,000,000 votes, the more painfully as Kuchel wins the Senate seat by more than 100,000.{3}
+    n: 'Votes: [Cal. *Statement of Vote*, Nov. 6, 1962, p. 4](https://archive.org/details/castatem196264cali/page/n11). [[w.novak-agony-of-the-g]], 86–87 (Brown "breezed home"; Nixon forced to repeat he would not run in 1964); [[w.witcover-resurrection-of-richard-nixon]], 30; [[w.ambrose-nixon-1987]], 668. To check: [[w.hill-dancing-bear]]; [[w.schuparra-triumph-of-the-right]]; [[w.farrell-richard-nixon]]. See [[cal.1962-06-05.elections-1962]]. Names: Brown, Nixon, Kuchel.'
     src:
-      c: d8df48f7
+      c: cc2993fe
       rows:
         - 'https://archive.org/details/castatem196264cali/page/n11: 1'
         - 'w.novak-agony-of-the-g 86–87: 1'
-    tags: [state:ca, name:brown-edmund-g, name:nixon-richard-m, a:place:california]
+        - 'w.witcover-resurrection-of-richard-nixon 30: 1, 2'
+        - 'w.ambrose-nixon-1987 668: 3'
+    tags: [state:ca, name:brown-edmund-g, name:nixon-richard-m, a:place:california, name:kuchel-thomas-h]
     short: Brown over Nixon
     time_range:
       - 1962-11-07T04:00Z
@@ -1995,6 +2020,45 @@ entries:
     c: Peking 北京. Zhu De 朱德 inspects the Peking coking and chemical works 北京炼焦化学厂.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1853. Made public: [[w.zhu-de-nianpu-xinbian]], III, 1853 (2016; marking not seen). Names: Zhu De.'
     tags: [polity:prc, name:zhu-de, a:place:peking]
+  - id: cal.1962-11-06.elections-1962-4
+    when: Nov. 6
+    date: '1962-11-06'
+    thread: elections-1962
+    c: 'Election morning Nixon telephones Hess, packing to go East, to thank him: "Yes," he still thinks he will lose, and "I''m not wrong." That night, the result clear by midnight, Hess types a concession statement, gives it to Rose Woods and goes to bed.{1} Hess: "You may be wrong."{2} He reached that view when the missile crisis broke.{3}'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 31; [[w.ambrose-nixon-1987]], 667. Names: Nixon, Hess, Woods.'
+    src:
+      c: 6f0081a7
+      rows:
+        - 'w.witcover-resurrection-of-richard-nixon 31: 1, 2'
+        - 'w.ambrose-nixon-1987 667: 3'
+    tags: [name:nixon-richard-m, name:hess-stephen, name:woods-rose-mary]
+    time_range:
+      - 1962-11-06T15:00Z
+      - 1962-11-07T08:00Z
+  - id: cal.1962-11-06.elections-1962-10
+    when: By Nov. 6
+    date: '1962-11-06'
+    thread: elections-1962
+    c: Nixon tells the *Los Angeles Times* that Brown "cringed and went away like a whipped dog" after the joint press conference.
+    n: '[[w.ambrose-nixon-1987]], 663. To check: *Los Angeles Times*, Nov. 6, 1962 (cited by [[w.ambrose-nixon-1987]], 663 n.50). Names: Nixon, Brown. Check: the day; the note dates the report.'
+    tags: [name:nixon-richard-m, name:brown-edmund-g, state:ca, ok:fields-place]
+  - id: cal.1962-11-06.elections-1962-5
+    when: Nov. 6
+    date: '1962-11-06'
+    place: los-angeles
+    thread: elections-1962
+    c: 'Election Day. Nixon and Pat, up at six-thirty, are sixth and seventh to vote at their polling place, their picture taken; she goes home, he to his office to call friends. Nixon notes "no prediction" and "Only God & people know who is winning," then predicts 50½ to 49½, "by a noze only hope my noze is longer." As the count begins: "Last results showed we are 10,000 votes ahead. No trend as yet however." Brown runs up big margins in Los Angeles, to be overcome in Orange County and San Diego; toward midnight Nixon writes "Never."'
+    n: '[[w.ambrose-nixon-1987]], 667–68. To check: [[w.klein-making-it-perfectly-clear]], 53 (cited by [[w.ambrose-nixon-1987]], 667–68 nn.61–62). Names: Nixon, Pat Nixon, Brown. The call to Hess: [[cal.1962-11-06.elections-1962-4]].'
+    tags: [name:nixon-richard-m, name:nixon-pat, name:hess-stephen, name:brown-edmund-g, state:ca, ok:fields-time]
+  - id: cal.1962-11-06.missile-crisis-diplomacy
+    when: Nov. 6
+    date: '1962-11-06'
+    place: paris
+    thread: missile-crisis-diplomacy
+    also: [britain, france]
+    c: 'De Gaulle to Macmillan: Kennedy''s advantage of Oct. 28 is beyond doubt, born of the American reflex; neither Britain nor France was consulted, and should have been, proof of the need for the organized cooperation of Washington, London and Paris he proposed in vain in 1958; Russia does not press when the West is firm, at least while its national existence is not threatened; keep in touch.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 272. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Macmillan, Kennedy. Check: the place.'
+    tags: [name:de-gaulle-charles, name:macmillan-harold, name:kennedy-john-f]
   - id: cal.1962-11-07.middle-east-yemen
     when: Nov. 7
     date: '1962-11-07'
@@ -2007,10 +2071,13 @@ entries:
     date: '1962-11-07'
     place: beverly-hills
     thread: elections-1962
-    c: 'Nixon at the Beverly Hilton: "You won''t have Nixon to kick around anymore."{1}'
-    n: 'Recording (Opp. II.I). [[w.nixon-rn]], 244–46 (the press conference; the words); [[w.white-making-of-the-president-1969]], 42; [[w.goldberg-barry-goldwater]], 166 (his "last" press conference, Nov. 7, blaming the press); [[w.bernstein-guns-or-butter]], 506 (Witcover''s account); [[w.novak-agony-of-the-g]], 88 (Nov. 7, Los Angeles, nationally televised; "You won''t have Nixon to kick around any more"); [[w.odonnell-johnny-we-hardly-knew]], 392 (Nixon, after losing to Brown, telling the press that it "wouldn''t have Dick Nixon to kick around anymore"; not the place, the day or the words as quoted). See [[cal.1962-06-05.elections-1962]]. Names: Nixon.'
+    follows:
+      - cal.1962-11-07.elections-1962-3
+      - cal.1962-11-07.elections-1962-11
+    c: 'Nixon at the Beverly Hilton: "You won''t have Nixon to kick around anymore."{1} He interrupts Klein: the press, he says, is "so delighted that I have lost"; congratulates Brown; no complaint of the coverage, yet "I would appreciate if you would write what I say"; singles out Carl Greenberg of the Los Angeles *Times*; names the *Times* for unfair coverage; he goes on to 1964, Cuba, his leaving politics and Brown''s slip, and speaks to Klein after.{2} He asks the reporters to write what he says "in the lead — in the lead."{4} The statement ends a press conference that began with his attack on the press and runs through Brown, the national returns, Cuba and his plans (its parts, Nov. 7). Driving home he already discusses his future.{3}'
+    n: 'Recording (Opp. II.I). [[w.nixon-rn]], 244–46 (the press conference; the words); [[w.white-making-of-the-president-1969]], 42; [[w.goldberg-barry-goldwater]], 166 (his "last" press conference, Nov. 7, blaming the press); [[w.bernstein-guns-or-butter]], 506 (Witcover''s account); [[w.novak-agony-of-the-g]], 88 (Nov. 7, Los Angeles, nationally televised; "You won''t have Nixon to kick around any more"); [[w.odonnell-johnny-we-hardly-knew]], 392 (Nixon, after losing to Brown, telling the press that it "wouldn''t have Dick Nixon to kick around anymore"; not the place, the day or the words as quoted); [[w.witcover-resurrection-of-richard-nixon]], 16–22; [[w.ambrose-nixon-1987]], 669–71, 674; [[w.ambrose-nixon-1987]], 670. The order: after [[cal.1962-11-07.elections-1962-3]], [[w.witcover-resurrection-of-richard-nixon]], 13–16. The order: after [[cal.1962-11-07.elections-1962-11]], [[w.ambrose-nixon-1987]], 669 (the elevator, then the press conference). To check: [[w.witcover-resurrection-of-richard-nixon]], 32 (cited by [[w.ambrose-nixon-1987]], 674 n.76). See [[cal.1962-06-05.elections-1962]]. Names: Nixon, Klein, Brown, Greenberg, Kennedy, Kuchel.'
     src:
-      c: 5a153b9b
+      c: f4976a58
       rows:
         - 'w.nixon-rn 244–46: 1'
         - 'w.white-making-of-the-president-1969 42: 1'
@@ -2018,7 +2085,31 @@ entries:
         - 'w.bernstein-guns-or-butter 506: ?'
         - 'w.novak-agony-of-the-g 88: ?'
         - 'w.odonnell-johnny-we-hardly-knew 392: ?'
-    tags: [name:nixon-richard-m]
+        - 'w.witcover-resurrection-of-richard-nixon 16–22: 1, 2'
+        - 'w.ambrose-nixon-1987 669–71, 674: 3'
+        - 'w.ambrose-nixon-1987 670: 4'
+    tags: [name:nixon-richard-m, name:klein-herbert-g, name:brown-edmund-g, name:carl-greenberg, name:kennedy-john-f, name:kuchel-thomas-h]
+    time_range:
+      - 1962-11-07T17:00Z
+      - 1962-11-08T01:00Z
+    time_band: workday daytime
+    time_zone: America/Los_Angeles
+    range_basis: kind
+  - id: cal.1962-11-07.elections-1962-5
+    when: Nov. 7
+    date: '1962-11-07'
+    place: beverly-hills
+    thread: elections-1962
+    also: [missile-crisis, press-and-broadcasting]
+    part_of: cal.1962-11-07.elections-1962
+    c: 'Nixon predicts a revived party in 1964 without his leadership; Kennedy perhaps not tough enough on Cuba; he goes home on a long holiday from politics, "since the Hiss case" having had attacks enough. To Klein after: "I gave it to them right in the behind. It had to be said, godammit." Of Brown, on television the last day, "I hope everybody wins," urging a straight Democratic ticket with the Republican Kuchel on it: a flub the *Times*, Nixon says, did not report.{1} He asks whether Kennedy, lifted by the missile crisis, let Khrushchev "ring an Iron Curtain down around Cuba," and hopes he drops "the woolly heads around him."{2} The *Times*, he says, covered his own "Governor of the United States" slip.{3}'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 16–22; [[w.ambrose-nixon-1987]], 670–71. Names: Nixon, Kennedy, Hiss, Klein, Brown, Kuchel, Khrushchev.'
+    src:
+      c: 7ef46a79
+      rows:
+        - 'w.witcover-resurrection-of-richard-nixon 16–22: 1'
+        - 'w.ambrose-nixon-1987 670–71: 2, 3'
+    tags: [name:nixon-richard-m, name:kennedy-john-f, name:alger-hiss, name:klein-herbert-g, name:brown-edmund-g, name:kuchel-thomas-h, name:khrushchev-nikita-s]
     time_range:
       - 1962-11-07T17:00Z
       - 1962-11-08T01:00Z
@@ -2664,8 +2755,134 @@ entries:
     place: paris
     thread: france
     c: 'Élysée, radio and television, on the legislative elections of Nov. 18 and 25. De Gaulle: the old parties do not represent the nation; the elections not to undo the referendum; a Parliament they dominate would sink the state in a new crisis.'
-    n: '[[w.gaulle-discours-et-messages-vol]], 42–44. Names: de Gaulle.'
+    n: '[[w.gaulle-discours-et-messages-vol]], 42–44; [[w.gaulle-lettres-notes-et-carnets-1986]], 421 (the address). Names: de Gaulle.'
     tags: [name:de-gaulle-charles]
+  - id: cal.1962-11-07.elections-1962-3
+    when: Nov. 7
+    date: '1962-11-07'
+    time: '1962-11-07T18:00:00Z'
+    time_approx: true
+    place: beverly-hills
+    thread: elections-1962
+    also: [republican-party]
+    c: 'About ten a.m., Suite 724 of the Beverly Hilton: Nixon, in a dressing gown, with Haldeman, Finch, Chotiner, Ehrlichman, Hillings, Ziegler, Arbuthnot and Drown; Pat Nixon sobbing alone in the next room. Klein urges a concession: "They''re all waiting." Nixon: "Screw them"; "You make the statement." Klein reads it below; an aide: "Don''t let them bluff you." Nixon storms down to the press.{1} Leaving, in the lobby, he is heard to say that losing California after losing the Presidency is "like being bitten by a mosquito after being bitten by a rattlesnake."{2}'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 13–16; [[w.ambrose-nixon-1987]], 668–69 (the remark "like being bitten"). Nixon had held off conceding, hoping for Orange and San Diego county returns. Names: Nixon, Klein, Haldeman, Finch, Chotiner, Ehrlichman, Hillings, Ziegler, Arbuthnot, Drown, Pat Nixon.'
+    src:
+      c: 53cd0752
+      rows:
+        - 'w.witcover-resurrection-of-richard-nixon 13–16: 1, 2'
+        - 'w.ambrose-nixon-1987 668–69: 1, 2'
+    gloss:
+      title: Commentary
+      text:
+        - 'Hess, by his later account to Witcover: "Losing wasn''t a shock to him. He had expected it." ([[w.witcover-resurrection-of-richard-nixon]], 32).'
+        - 'Witcover (1970): the outburst was "the public act of hara-kiri of the century," though it did not end Nixon ([[w.witcover-resurrection-of-richard-nixon]], 16, 33–35).'
+    tags: [name:nixon-richard-m, name:klein-herbert-g, name:haldeman-h-r, name:finch-robert-h, name:chotiner-murray-m, name:ehrlichman-john-d, name:hillings-patrick-j, name:ziegler-ronald-l, name:ray-arbuthnot, name:jack-drown, name:nixon-pat]
+  - id: cal.1962-11-07.elections-1962-4
+    when: Nov. 7
+    date: '1962-11-07'
+    place: beverly-hills
+    thread: elections-1962
+    also: [republican-party]
+    follows:
+      - cal.1962-11-07.elections-1962
+    c: Leaving the Beverly Hilton for home in Trousdale Estates, Nixon and Chotiner talk of his future and whether to leave California. By Chotiner's later account Nixon felt he was through with politics, "not by choice, but by outcome."{1} Pat Nixon rides in the back seat.{2}
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 22, 32. The order: after [[cal.1962-11-07.elections-1962]], [[w.witcover-resurrection-of-richard-nixon]], 22. Names: Nixon, Chotiner, Pat Nixon.'
+    src:
+      c: 01e42bb2
+      rows:
+        - 'w.witcover-resurrection-of-richard-nixon 22, 32: 1, 2'
+    gloss:
+      title: Commentary
+      text:
+        - 'Nixon, long afterward, to Witcover: "Once you''ve hit the big leagues it''s awfully hard to resign yourself to just puttering around"; and, in a later private interview, "Once you''ve been in the arena you can''t stay out." ([[w.witcover-resurrection-of-richard-nixon]], 32–34).'
+    tags: [name:nixon-richard-m, name:chotiner-murray-m, name:nixon-pat]
+  - id: cal.1962-11-07.elections-1962-10
+    when: Nov. 7
+    date: '1962-11-07'
+    place: los-angeles
+    thread: elections-1962
+    c: 'Election night Nixon sits alone, brooding; Klein, about midnight, persuades him to hold a written telegram of concession to Brown until morning.{2} Klein tells reporters there will be no statement that night, but a press conference at 10 a.m.{4} About 8 a.m. Finch, Haldeman and Klein find him haggard: "Herb, don''t try to talk me into going down and facing the press. Damn it, I am not going to do it." Klein will meet the press and read the telegram. Nixon is philosophical, by Klein''s account, holding he might have won but for the missile crisis, and leaves to thank his staff; secretaries and a television assistant cry.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.ambrose-nixon-1987]], 668. To check: [[w.klein-making-it-perfectly-clear]], 56, and [[w.nixon-rn]], 244 (cited by [[w.ambrose-nixon-1987]], 668 n.63). Names: Nixon, Klein, Brown, Finch, Haldeman.'
+    src:
+      c: 76576a44
+      rows:
+        - 'w.ambrose-nixon-1987 668: 2, 4, 3'
+    gloss:
+      title: Commentary
+      text:
+        - 'Nixon, in *RN* (1978): "Now I knew how Stevenson must have felt when Suez and the Hungarian rebellion flared up in the last days before the election in 1956" (as quoted in [[w.ambrose-nixon-1987]], 668).'
+    tags: [name:nixon-richard-m, name:klein-herbert-g, name:brown-edmund-g, name:finch-robert-h, name:haldeman-h-r, state:ca, ok:fields-time]
+  - id: cal.1962-11-07.elections-1962-11
+    when: Nov. 7
+    date: '1962-11-07'
+    place: los-angeles
+    thread: elections-1962
+    follows:
+      - cal.1962-11-07.elections-1962-10
+    c: 'Why Nixon faces the reporters is told three ways. By Nixon, he hears them on television ask insultingly "Where''s Nixon?" and says "I''m going down there." By Klein, Ray Arbuthnot and Jack Drown say, "You can''t let the press chase you out the back door." By a third, Haldeman, angered by reporters'' snickers, bursts into a diatribe against "the liberal press." In the elevator Nixon: "We fought hard. We fought clean."'
+    n: '[[w.ambrose-nixon-1987]], 668–69. To check: [[w.nixon-rn]], 244–45; [[w.klein-making-it-perfectly-clear]], 56; [[w.brodie-richard-nixon]], 461–62; *Los Angeles Times*, Nov. 8, 1982 (cited by [[w.ambrose-nixon-1987]], 668–69 nn.64–67). Names: Nixon, Klein, Arbuthnot, Drown, Haldeman, Finch. Check: the three accounts differ.'
+    tags: [name:nixon-richard-m, name:klein-herbert-g, name:ray-arbuthnot, name:jack-drown, name:haldeman-h-r, name:finch-robert-h, state:ca]
+  - id: cal.1962-11-07.elections-1962-12
+    when: Nov. 7
+    date: '1962-11-07'
+    place: beverly-hills
+    thread: elections-1962
+    also: [press-and-broadcasting]
+    part_of: cal.1962-11-07.elections-1962
+    c: 'Beverly Hilton. Nixon opens: "Now that Mr. Klein has made a statement, now that all the members of the press are so delighted that I lost, I would just like to make a statement of my own." He appreciates the coverage, has "no complaints" and congratulates Brown, then says Brown has a heart and is a good American though Brown thinks Nixon neither; the papers did not report his defense of Brown''s patriotism. He praises Greenberg as "the only reporter on the Times who wrote every word that I said."{1} Leaving: "I leave you gentlemen now and you will now write it. You will interpret it."{2}'
+    n: '[[w.ambrose-nixon-1987]], 669–71. To check: *New York Times* text, Nov. 8, 1962 (cited by [[w.ambrose-nixon-1987]], 671 n.68). Names: Nixon, Klein, Brown, Greenberg.'
+    src:
+      c: 7b862f92
+      rows:
+        - 'w.ambrose-nixon-1987 669–70: 1'
+        - 'w.ambrose-nixon-1987 670–71: 2'
+    gloss:
+      title: Commentary
+      text:
+        - 'Ambrose (1987): all the California papers had in fact reported the statement on Brown and Communism ([[w.ambrose-nixon-1987]], 669–70).'
+    tags: [name:nixon-richard-m, name:klein-herbert-g, name:brown-edmund-g, name:carl-greenberg, state:ca, ok:fields-place]
+  - id: cal.1962-11-07.elections-1962-6
+    when: Nov. 7
+    date: '1962-11-07'
+    place: beverly-hills
+    thread: elections-1962
+    also: [republican-party]
+    follows:
+      - cal.1962-11-07.elections-1962-12
+    part_of: cal.1962-11-07.elections-1962
+    c: 'He thanks volunteers, outspent two to one; calls the victories of Rockefeller, Scranton, Rhodes and Romney "the most significant result" and a "revitalization"; says the economy must "get going again," and that "A lot of defense contracts have come into California," which is "the way the political game is played." He goes home to his family: "We didn''t win. And I take the responsibility for any mistakes."'
+    n: '[[w.ambrose-nixon-1987]], 669–71 and n.68. Names: Nixon, Rockefeller, Scranton, Rhodes, Romney.'
+    tags: [name:nixon-richard-m, name:rockefeller-nelson, name:scranton-william-w, name:rhodes-james-a, name:romney-george-w, state:ca, ok:fields-place]
+  - id: cal.1962-11-07.press-and-broadcasting
+    when: Nov. 7
+    date: '1962-11-07'
+    place: beverly-hills
+    thread: press-and-broadcasting
+    also: [elections-1962]
+    follows:
+      - cal.1962-11-07.elections-1962-6
+    part_of: cal.1962-11-07.elections-1962
+    c: '"My philosophy with regard to the press has really never gotten through": in sixteen years he has never complained of a reporter to publisher or editor. He thanks God for television and radio, and asks editors "to put a few Greenbergs on the candidate they happen to be against." "Just think how much you''re going to be missing." He takes no questions, hoping for "one lonely reporter" who reports what a candidate says, and stalks out.'
+    n: '[[w.ambrose-nixon-1987]], 671. Names: Nixon, Greenberg.'
+    tags: [name:nixon-richard-m, name:brown-edmund-g, name:kuchel-thomas-h, name:carl-greenberg, state:ca, ok:fields-place]
+  - id: cal.1962-11-07.press-and-broadcasting-2
+    when: Nov. 7
+    date: '1962-11-07'
+    thread: press-and-broadcasting
+    also: [elections-1962]
+    follows:
+      - cal.1962-11-07.elections-1962
+    c: Mary McGrory of the *Washington Star* calls it "exit snarling." Most present think Nixon looked pale and exhausted; reporters write that he babbled, stumbled and wandered; the *Herald Examiner* heads it "nixon says bias cost him election," a reading repeated across the State and nation. Democrats take it as his swan song and are joyful.
+    n: '[[w.ambrose-nixon-1987]], 671–72. Names: McGrory, Nixon. Check: the days of the reports.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Ambrose (1987): the photographs and newsreels show Nixon freshly shaven, in a well-pressed suit and erect, though Nixon writes of no time to shave; the text shows him keeping to the point; Nixon never blamed the press for the defeat, but the missile crisis ([[w.ambrose-nixon-1987]], 671–72).'
+    tags: [name:mcgrory-mary, name:nixon-richard-m, ok:fields-place]
   - id: cal.1962-11-08.testing
     when: Nov. 8
     date: '1962-11-08'
@@ -2938,6 +3155,22 @@ entries:
     c: The Federal Constitutional Court sits on the *Spiegel*'s application for an interim order, for the return of its rooms and objects; the matter is separate from the criminal proceeding.
     n: '[Bundestag, Plenarprotokoll 4/45](https://dserver.bundestag.de/btp/04/04045.pdf) (Nov. 7, 1962), 2008, 2010 (Höcherl: "tomorrow"; Erler: the application for an interim order). To check: the Court''s record. See [[cal.1962-11-07.europe-and-the-alliance-federal-republic]]. Names: Höcherl, Erler. Check: that it took place as announced; the place; the hour.'
     tags: [polity:de, name:hermann-hocherl, name:erler-fritz-k-g, ok:fields-time]
+  - id: cal.1962-11-08.republican-party
+    when: Nov. 8
+    date: '1962-11-08'
+    place: los-angeles
+    thread: republican-party
+    c: 'Rose Woods telephones John S. Davies of the Pacific Telephone and Telegraph Company, the campaign''s communications man, at Los Angeles: Nixon wants him along on a holiday in two days.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 36–37. Names: Nixon, Woods, Davies.'
+    tags: [name:nixon-richard-m, name:woods-rose-mary, name:davies-john-s]
+  - id: cal.1962-11-08.press-and-broadcasting
+    when: Nov. 8
+    date: '1962-11-08'
+    thread: press-and-broadcasting
+    also: [elections-1962]
+    c: 'James Reston, "A Tragic Story": "It was the system that produced Nixon in the beginning and destroyed him in the end. He came to power too early and retired too soon." Reporters wrote only what was obvious; Nixon''s weakness was preoccupation with the machinery of politics: "Everything seemed to be contrived, even the appearance of naturalness. He attacked planning but planned everything." His gifts are lost to the nation; he is "beyond journalism now and will have to be left to the historians and the psychological novelists." The California press is furious, every paper defending its coverage; Greenberg and many of Nixon''s friends are embarrassed.'
+    n: '[[w.ambrose-nixon-1987]], 672. To check: *New York Times*, Nov. 9, 1962 (cited by [[w.ambrose-nixon-1987]], 672 n.70). Names: Reston, Nixon, Greenberg.'
+    tags: [name:reston-james, name:nixon-richard-m, name:carl-greenberg, ok:fields-place]
   - id: cal.1962-11-09.intelligence
     when: Nov. 9
     date: '1962-11-09'
@@ -3400,6 +3633,33 @@ entries:
     n: '[Bundestag, Plenarprotokoll 4/47](https://dserver.bundestag.de/btp/04/04047.pdf) (Nov. 9, 1962), 2091 D. Names: Gerstenmaier.'
     tags: [polity:de, name:gerstenmaier-eugen-k-a]
     time_zone: Europe/Berlin
+  - id: cal.1962-11-09.republican-party
+    when: Nov. 9
+    date: '1962-11-09'
+    place:
+      - los-angeles
+      - miami
+      - nassau
+    thread: republican-party
+    c: Nixon and Davies fly from Los Angeles to Miami, no word between them of the campaign or Nixon's future, and are met by Charles G. "Bebe" Rebozo. At Huntington Hartford's Oceanfront hotel on Paradise Island the three swim and walk the beach, without talk of politics; Hartford and others give small dinners.
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 37–38. Names: Nixon, Davies, Rebozo, Hartford.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Davies, by his later account: on the flight "there were times he obviously was deep in thought, peering out the window" ([[w.witcover-resurrection-of-richard-nixon]], 37).'
+        - 'Smathers, to Witcover: "Nixon''s a little bit of a mystic. He gets all his information together, then he meditates and contemplates. And Bebe sits there." ([[w.witcover-resurrection-of-richard-nixon]], 38).'
+        - 'Hess, then a White House aide, on Rebozo and Davies: "He can be comfortable with them. They don''t want anything from him, and he doesn''t have to be on guard with them. Men like Bebe have an old-shoe quality that helps Nixon relax." ([[w.witcover-resurrection-of-richard-nixon]], 38).'
+        - 'Witcover: others of the kind who go with Nixon at critical times, before and after he reaches the White House, include Hobart Lewis, president and executive editor of the Reader''s Digest, and Robert Abplanalp ([[w.witcover-resurrection-of-richard-nixon]], 38).'
+        - 'Davies, by his later account: "When he wants to talk and chat, that''s fine. When he doesn''t want to, you give him that leeway." ([[w.witcover-resurrection-of-richard-nixon]], 37).'
+    tags: [name:nixon-richard-m, name:davies-john-s, name:rebozo-charles-g, name:huntington-hartford]
+  - id: cal.1962-11-09.japan-2
+    when: Nov. 9
+    date: '1962-11-09'
+    thread: japan
+    also: [france]
+    c: De Gaulle with Ikeda, Premier of Japan.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 421. Names: de Gaulle, Ikeda.'
+    tags: [name:de-gaulle-charles, name:ikeda-hayato]
   - id: cal.1962-11-10.middle-east-yemen
     when: Nov. 10
     date: '1962-11-10'
@@ -3571,14 +3831,16 @@ entries:
     date: '1962-11-11'
     thread: press-and-broadcasting
     also: [elections-1962]
-    c: 'ABC, Howard K. Smith''s half hour, "The Political Obituary of Richard Nixon": Chotiner and Ford for him; Voorhis; Alger Hiss. Hiss: Nixon "less interested in developing the facts objectively than in seeking ways of making a preconceived plan appear plausible." By Nixon''s account, eighty thousand letters and telegrams of protest.'
-    n: '[[w.nixon-rn]], 246; [[w.white-making-of-the-president-1969]], 42 (five days later; Hiss). See [[cal.1962-11-07.elections-1962]]. Names: Howard K. Smith, Chotiner, Ford, Nixon.'
+    c: 'ABC, Howard K. Smith''s half hour, "The Political Obituary of Richard Nixon": Chotiner and Ford for him; Voorhis; Alger Hiss. Hiss: Nixon "less interested in developing the facts objectively than in seeking ways of making a preconceived plan appear plausible." By Nixon''s account, eighty thousand letters and telegrams of protest.{1} Hiss, on the show, says "political motivation played a very real part" in Nixon''s conduct of his case; nearly 80,000 telegrams and letters pour in on the network; Nixon: "What does an attack by one convicted perjurer mean" against the thousands of wires from patriotic Americans; Smith writes to Nixon and gets no reply.{2} Ford regrets the defeat and apparent retirement; Voorhis complains of the 1946 campaign; Hiss says he is bitter at Nixon''s use of him to advance a career at the expense of the truth. Before the program ends the ABC switchboard is jammed with callers protesting a convicted perjurer on television; some eighty thousand letters and telegrams pour in, nearly all critical.{3}'
+    n: '[[w.nixon-rn]], 246; [[w.white-making-of-the-president-1969]], 42 (five days later; Hiss); [[w.witcover-resurrection-of-richard-nixon]], 39; [[w.ambrose-nixon-1987]], 673–74. Check: the day: Witcover, 39, has the program "only five days after" the defeat, which is Nov. 12. See [[cal.1962-11-07.elections-1962]]. Names: Howard K, Hiss, Ford, Voorhis. Smith, Chotiner, Ford, Nixon.'
     src:
-      c: 1138f670
+      c: '36374988'
       rows:
-        - 'w.nixon-rn 246: all'
+        - 'w.nixon-rn 246: 1'
         - 'w.white-making-of-the-president-1969 42: ?'
-    tags: [name:smith-howard-k, name:chotiner-murray-m, name:ford-gerald-r, name:nixon-richard-m]
+        - 'w.witcover-resurrection-of-richard-nixon 39: 1, 2'
+        - 'w.ambrose-nixon-1987 673–74: 3'
+    tags: [name:smith-howard-k, name:chotiner-murray-m, name:ford-gerald-r, name:nixon-richard-m, name:alger-hiss, name:jerry-voorhis]
     short: '"The Political Obituary of Richard Nixon"'
   - id: cal.1962-11-11.india-and-china
     when: Nov. 11
@@ -3639,6 +3901,25 @@ entries:
     c: Peking 北京. Zhu De 朱德 inspects the Peking arts and crafts cooperative 北京工艺美术社.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1854. Made public: [[w.zhu-de-nianpu-xinbian]], III, 1854 (2016; marking not seen). Names: Zhu De.'
     tags: [polity:prc, name:zhu-de, a:place:peking]
+  - id: cal.1962-11-11.republican-party
+    when: Nov. 11
+    date: '1962-11-11'
+    thread: republican-party
+    also: [press-and-broadcasting]
+    c: 'Billy Graham writes Nixon urging another press conference and apology: "Dick, I have thousands of friends but very few close, intimate friends. There are few men whom I have loved as I love you. . . . It would be the greatest tragedy I can think of for you to turn to drink or any of these other escapisms. Millions of Americans admire you as no other man of our time. You have a tremendous responsibility to live up to the confidence they have placed in you."'
+    n: '[[w.ambrose-nixon-1987]], 672–73. To check: Graham to RN, Nov. 11, 1962, Vice Presidential Papers (cited by [[w.ambrose-nixon-1987]], 673 n.71). Names: Graham, Nixon.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Nixon, in *RN* (1978): "I have never regretted what I said at the ''last press conference.'' . . . It was worth it" (as quoted in [[w.ambrose-nixon-1987]], 673).'
+    tags: [name:graham-billy, name:nixon-richard-m]
+  - id: cal.1962-11-11.france
+    when: Nov. 11
+    date: '1962-11-11'
+    thread: france
+    c: 'De Gaulle to General Massu, governor of Metz: "one" does what one can for France; he has charge of her fate and needs the help of the best.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 273. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Massu.'
+    tags: [name:de-gaulle-charles, name:jacques-massu, ok:fields-place]
   - id: cal.1962-11-12.missile-crisis
     when: Nov. 12
     date: '1962-11-12'
@@ -3820,6 +4101,15 @@ entries:
     c: 'The Finance Ministry rejects resuming the NATO compensation payments: a special rule would treat German staff at other bodies unequally and undo the uniform international pay now reached.'
     n: '[[w.kabinettsprotokolle-1963]], 66th session ([Feb. 28, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b77707c1-0585-4571-9e0a-459d96ea657b)), TOP 8, n.36. To check: the paper. Check: the place.'
     tags: [polity:de]
+  - id: cal.1962-11-12.defense
+    when: Nov. 12
+    date: '1962-11-12'
+    place: paris
+    thread: defense
+    also: [france]
+    c: 'De Gaulle to Burin des Roziers and General Dodelier on wartime command: the President commander-in-chief, deciding alone, in the Defense Council or the Council of Ministers, with a chief of the general staff; commanders-in-chief for France, Africa, the Indian Ocean and the Pacific under him; NATO-lent, strategic atomic and high-seas forces kept out of the French theater commander''s hands; he has told Pompidou and Ailleret, who is to draft a decree.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 273. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: Burin des Roziers, Dodelier, de Gaulle, Pompidou, Ailleret. Check: the place.'
+    tags: [name:de-gaulle-charles, name:pompidou-georges-j-r, name:charles-ailleret, name:etienne-burin-des-roziers, name:dodelier]
   - id: cal.1962-11-13.soviet-union
     when: Nov. 13
     date: '1962-11-13'
@@ -4718,6 +5008,14 @@ entries:
     c: 'The Economics Ministry submits to the Cabinet that the 1963 budget carry a new item, promotion of aviation technology: DM 30 million for 1963 and then DM 50 million a year, as interest-free loans repayable on conditions, on condition that industry bear at least 50 percent and that the firms work together closely and lastingly. Erhard bases the need on aviation as an engine of technical progress and the risks too high for single firms. The ministry is to issue general guidelines; a suitable institute is to carry out the payments. The Finance Ministry objects, given the tight budget.'
     n: '[[w.kabinettsprotokolle-1962]], 55th session ([Nov. 28, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b0b7a37c-5a3b-425c-b75c-f6ba98640d96)), TOP 5, n.11. Made public: [[w.kabinettsprotokolle-1962]] (the print volume, Oldenbourg, 2005; the Bundesarchiv''s online edition). To check: the Economics Ministry''s submission of Nov. 15, 1962, B 102/43526 and B 136/7729 (cited there). See [[cal.1962-11-28.europe-and-the-alliance-federal-republic]]. Names: Erhard. Check: the place.'
     tags: [polity:de, name:erhard-ludwig]
+  - id: cal.1962-11-15.press-and-broadcasting
+    when: Nov. 15
+    date: '1962-11-15'
+    thread: press-and-broadcasting
+    also: [republican-party]
+    c: 'Dewey writes Nixon: "It seems to me that Howard K. Smith has been quite helpful, unwittingly. Decent people are outraged. . . . Smith has proved you were right in your comments about the press." Nixon, touched by the rally to him: "What does an attack by one convicted perjurer mean when weighed on the scales against thousands of wires and letters from patriotic Americans?"'
+    n: '[[w.ambrose-nixon-1987]], 673–74. To check: Dewey to RN, Nov. 15, 1962, Vice Presidential Papers (cited by [[w.ambrose-nixon-1987]], 673 n.74); *Los Angeles Times*, Nov. 15, 1962 (cited by [[w.ambrose-nixon-1987]], 674 n.75). Names: Dewey, Nixon, Smith. Check: the day of Nixon''s remark; the report is of Nov. 15.'
+    tags: [name:dewey-thomas-e, name:nixon-richard-m, name:smith-howard-k, ok:fields-place]
   - id: cal.1962-11-16.economy
     when: Nov. 16
     date: '1962-11-16'
@@ -4952,6 +5250,15 @@ entries:
     c: The Interior Ministry submits that the Government consent, under Art. 113 of the Basic Law, to the bill of the 65 CDU/CSU and FDP members on a one-time allowance for federal officials and pensioners, the Budget Committee having found the extra DM 315 million covered in the current budget.
     n: '[[w.kabinettsprotokolle-1962]], 54th session ([Nov. 20, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/d962074e-adcf-4c76-8522-18b0cdc1581e)), TOP D, n.17. Made public: [[w.kabinettsprotokolle-1962]] (the print volume, Oldenbourg, 2005; the Bundesarchiv''s online edition). To check: the Interior Ministry''s submission of Nov. 16, 1962, B 106/19035 and B 136/1980 (cited there). See [[cal.1962-11-20.europe-and-the-alliance-federal-republic]], [[cal.1962-10-23.europe-and-the-alliance-federal-republic]], [[cal.1962-11-20.europe-and-the-alliance-federal-republic-6]]. Check: the place; the day the Budget Committee made its finding.'
     tags: [polity:de]
+  - id: cal.1962-11-16.middle-east-yemen
+    when: Nov. 16
+    date: '1962-11-16'
+    place: paris
+    thread: middle-east-yemen
+    also: [west-germany]
+    c: 'De Gaulle, on a telegram from the Bonn embassy: Bonn was wrong to hurry to recognize the Yemeni insurgents, probably for commercial reasons with Egypt; in weighty matters, long policy is not to be subordinated to the economy of the moment.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 274. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle. Check: the place.'
+    tags: [name:de-gaulle-charles]
   - id: cal.1962-11-17.robert-kennedy
     when: Nov. 17
     date: '1962-11-17'
@@ -5189,13 +5496,18 @@ entries:
     place: nyc
     thread: king
     also: [antisubversion, press-and-broadcasting]
-    c: 'King preaches at Riverside Church, New York. Afterward, to a *Times* reporter, on the Council''s study: "One of the great problems we face with the FBI in the South is that the agents are white Southerners who have been influenced by the mores of the community. ... Every time I saw FBI men in Albany, they were with the local police force." The *Times*, Nov. 19: "Dr. King Says F.B.I. in Albany, Ga., Favors Segregationists."'
-    n: '[[w.branch-parting-the-waters]], 681. To check: [*New York Times*, Nov. 19, 1962](https://timesmachine.nytimes.com/timesmachine/1962/11/19/issue.html), at 21; *Pittsburgh Courier*, Dec. 1, 1962 (cited by [[w.branch-parting-the-waters]], 681 n.1). See [[cal.1962-11-15.georgia-albany]]. Names: Martin Luther King.'
+    c: 'King preaches at Riverside Church, New York.{2} Afterward, to a *Times* reporter, on the Council''s study: "One of the great problems we face with the FBI in the South is that the agents are white Southerners who have been influenced by the mores of the community. ... Every time I saw FBI men in Albany, they were with the local police force."{3} The *Times*, Nov. 19: "Dr. King Says F.B.I. in Albany, Ga., Favors Segregationists."{4} The FBI''s efforts to interview him fail, and the matter lies dormant for a time.{5}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '[[w.branch-parting-the-waters]], 681; [[w.report-of-the-department]], 125. To check: [*New York Times*, Nov. 19, 1962](https://timesmachine.nytimes.com/timesmachine/1962/11/19/issue.html), at 21; *Pittsburgh Courier*, Dec. 1, 1962 (cited by [[w.branch-parting-the-waters]], 681 n.1); FBI file HQ 100-392452 (Levison) (cited by [[w.report-of-the-department]], 125); FBI file HQ 157-6-2 (printed "AQ 157-6-2-965") (cited by [[w.report-of-the-department]], 125). See [[cal.1962-11-15.georgia-albany]]. Names: Martin Luther King.'
     src:
-      c: 2c172f84
+      c: 2aed61f2
       rows:
-        - 'w.branch-parting-the-waters 681: all'
-        - 'via w.branch-parting-the-waters 681 n.1: all'
+        - 'w.branch-parting-the-waters 681: 2, 3, 4'
+        - 'via w.branch-parting-the-waters 681 n.1: 2, 3, 4'
+        - 'w.report-of-the-department 125: 3, 5'
     tags: [name:king-martin-luther-jr, city:nyc, a:place:new-york-city, a:place:albany-ga]
   - id: cal.1962-11-18.china-leadership
     when: Nov. 18
@@ -5262,13 +5574,23 @@ entries:
     when: Nov. 18–25
     date: '1962-11-18'
     thread: france
-    c: 'National Assembly elections, first and second rounds, Nov. 18 and 25. The new Assembly: 233 UNR and allies, 35 Independent Republicans, 41 Communists, 66 SFIO, 39 Democratic Rally, 55 Democratic Center, 13 unaffiliated.{1} The parties of the Cartel des Non are defeated.{2}'
-    n: '[[w.gaulle-discours-et-messages-vol]], xviii, 46–47; [[w.gaulle-discours-et-messages-vol]], 46–47.'
+    c: 'National Assembly elections, first and second rounds, Nov. 18 and 25. The new Assembly: 233 UNR and allies, 35 Independent Republicans, 41 Communists, 66 SFIO, 39 Democratic Rally, 55 Democratic Center, 13 unaffiliated.{1} The parties of the Cartel des Non are defeated.{2} In the first round, Nov. 18, the UNR, Independent Republican and MRP candidates under the "Fifth Republic" label took 36.3 percent.{3}'
+    n: '[[w.gaulle-discours-et-messages-vol]], xviii, 46–47; [[w.gaulle-discours-et-messages-vol]], 46–47; [[w.gaulle-discours-et-messages-5]], Feb. 21, 1966, on the election, n.12. [[w.gaulle-lettres-notes-et-carnets-1986]], 421 (229 of 465 seats for the Gaullists, 84 gained, nearly 41 percent of votes cast). Check: the 1986 volume gives the deputies supporting the President as 237 of 465 ([[w.gaulle-lettres-notes-et-carnets-1986]], 184) and as 229 (421).'
     src:
-      c: e7cde120
+      c: aa018708
       rows:
         - 'w.gaulle-discours-et-messages-vol xviii, 46–47: 1'
         - 'w.gaulle-discours-et-messages-vol 46–47: 2'
+        - 'w.gaulle-discours-et-messages-5 Feb. 21, 1966, on the election, n.12: 3'
+        - 'w.gaulle-lettres-notes-et-carnets-1986 421: ?'
+  - id: cal.1962-11-18.britain
+    when: Nov. 18
+    date: '1962-11-18'
+    thread: britain
+    also: [france]
+    c: 'De Gaulle to Anthony Eden, thanking him for *Facing the Dictators*: its facts show how far those of the period governed in advance the people and actions of the war, and Eden appears a truly eminent statesman, then as now.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 275. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Eden.'
+    tags: [name:de-gaulle-charles, name:eden-anthony]
   - id: cal.1962-11-19.india-and-china
     when: Nov. 19–21
     date: '1962-11-19'
@@ -5685,10 +6007,10 @@ entries:
     follows:
       - cal.1962-11-20.missile-crisis
     part_of: cal.1962-11-20.press-and-broadcasting-2
-    c: The housing order.{1} No discrimination in federally aided housing, prospectively.{2}
-    n: '[1962 Pub. Papers 830](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=890), at 831–32, 835; [Exec. Order No. 11,063](https://www.presidency.ucsb.edu/documents/executive-order-11063-equal-opportunity-housing) (K–J Adm. II.H.2). [[w.sorensen-kennedy]], 482; [[w.mann-walls-of-jericho]], 334–36 (the delay and its reasons; the order''s reach); [[w.branch-parting-the-waters]], 679; [[w.reeves-president-kennedy]], 432 (Executive Order 11063 announced at the news conference); [[w.wofford-of-kennedys-and-kings]], 169–70 (the housing order announced the evening of Nov. 20, 1962, between statements on Soviet bombers leaving Cuba and the India–China border; by Sorensen; "scope more limited" than the Commission asked); [[w.robert-kennedy-in-his]], 368–69 (Martin dates the signing Nov. 20; Kennedy: the order "covered future housing," not all housing; the delay, and the northern Congressmen who did not want it; not the press conference). To check: [[w.graham-civil-rights-era]]; [[w.brauer-john-f-kennedy-and]]; [[w.pritchett-robert-clifton-weaver-and]]. See [[cal.1961-03-06.civil-rights-the-executive]]. Names: Weaver.'
+    c: The housing order.{1} No discrimination in federally aided housing, prospectively.{2} By Howe, signed following the Civil Rights Commission's unanimous recommendation.{3}
+    n: '[1962 Pub. Papers 830](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=890), at 831–32, 835; [Exec. Order No. 11,063](https://www.presidency.ucsb.edu/documents/executive-order-11063-equal-opportunity-housing) (K–J Adm. II.H.2). [[w.sorensen-kennedy]], 482; [[w.mann-walls-of-jericho]], 334–36 (the delay and its reasons; the order''s reach); [[w.branch-parting-the-waters]], 679; [[w.reeves-president-kennedy]], 432 (Executive Order 11063 announced at the news conference); [[w.wofford-of-kennedys-and-kings]], 169–70 (the housing order announced the evening of Nov. 20, 1962, between statements on Soviet bombers leaving Cuba and the India–China border; by Sorensen; "scope more limited" than the Commission asked); [[w.robert-kennedy-in-his]], 368–69 (Martin dates the signing Nov. 20; Kennedy: the order "covered future housing," not all housing; the delay, and the northern Congressmen who did not want it; not the press conference); [[w.civil-rights-commission-hearings-1963]], 263. To check: [[w.graham-civil-rights-era]]; [[w.brauer-john-f-kennedy-and]]; [[w.pritchett-robert-clifton-weaver-and]]. See [[cal.1961-03-06.civil-rights-the-executive]]. Names: Weaver, Howe.'
     src:
-      c: 0b6640c1
+      c: fb3a1eab
       rows:
         - 'https://www.presidency.ucsb.edu/documents/executive-order-11063-equal-opportunity-housing: 1, 2'
         - 'w.sorensen-kennedy 482: 1, 2'
@@ -5697,7 +6019,8 @@ entries:
         - 'w.reeves-president-kennedy 432: 1, 2'
         - 'w.wofford-of-kennedys-and-kings 169–70: ?'
         - 'w.robert-kennedy-in-his 368–69: 2'
-    tags: [name:kennedy-john-f, name:weaver-robert-c]
+        - 'w.civil-rights-commission-hearings-1963 263: 3'
+    tags: [name:kennedy-john-f, name:weaver-robert-c, name:allan-t-howe]
   - id: cal.1962-11-20.missile-crisis-3
     when: Nov. 20
     date: '1962-11-20'
@@ -6233,7 +6556,7 @@ entries:
     place: washington
     thread: missile-crisis-settlement
     c: 'Kennedy''s reply: the quarantine lifted on Khrushchev''s assurance; the negotiators in New York to settle the rest. Castro not persuaded to accept verification, so the United States to rely on its own means of information.'
-    n: 'FRUS 1961–63, VI, doc. [81](https://history.state.gov/historicaldocuments/frus1961-63v06/d81). See [[cal.1962-10-16.missile-crisis]]. Made public: *Problems of Communism*, special ed., Spring 1992. Names: Kennedy, Khrushchev, Castro.'
+    n: 'FRUS 1961–63, VI, doc. [81](https://history.state.gov/historicaldocuments/frus1961-63v06/d81). [[w.gaulle-lettres-notes-et-carnets-1986]], 421 (the blockade lifted Nov. 20, air surveillance kept). Check: the 1986 chronology of the *Lettres, notes et carnets* dates the lifting Nov. 20. See [[cal.1962-10-16.missile-crisis]]. Made public: *Problems of Communism*, special ed., Spring 1992. Names: Kennedy, Khrushchev, Castro.'
     tags: [name:kennedy-john-f, name:khrushchev-nikita-s, name:castro-fidel, a:place:new-york-city, a:polity:us]
     time_range:
       - 1962-11-21T14:00Z
@@ -6735,7 +7058,7 @@ entries:
     place: le-havre
     thread: france
     c: René Coty, President of the Republic from January 1954 to January 1959, dies at Le Havre.
-    n: '[[w.gaulle-discours-et-messages-vol]], 45. Names: Coty.'
+    n: '[[w.gaulle-discours-et-messages-vol]], 45; [[w.gaulle-lettres-notes-et-carnets-1986]], 421 (dies the 22nd). Names: Coty.'
     tags: [name:rene-coty]
   - id: cal.1962-11-23.sit-ins
     when: Nov. 23–25
@@ -6871,6 +7194,23 @@ entries:
     c: The Canvassing Board meets again and signs and files its final report on every office it canvassed except Governor.
     n: '[*Report of the State Canvassing Board, General Election, November 6, 1962*](https://www.lrl.mn.gov/docs/2023/Other/232070/1962.pdf), preface. See [[cal.1962-11-20.governors-mn-recount]].'
     tags: [state:mn]
+  - id: cal.1962-11-23.britain
+    when: Nov. 23
+    date: '1962-11-23'
+    place: paris
+    thread: britain
+    also: [europe-and-the-alliance]
+    c: 'De Gaulle to Macmillan, answering his letter of Nov. 18: time for a thorough talk; he proposes the weekend of Dec. 15–16 at Rambouillet with Lady Dorothy, shooting on Saturday morning.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 275-276. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Macmillan. Check: the place.'
+    tags: [name:de-gaulle-charles, name:macmillan-harold, name:dorothy-macmillan, ok:fields-time]
+  - id: cal.1962-11-23.africa-algeria-morocco
+    when: Nov. 23
+    date: '1962-11-23'
+    thread: africa-algeria-morocco
+    also: [france]
+    c: Ex-General Jouhaud pardoned.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 421. Names: Jouhaud.'
+    tags: [name:edmond-jouhaud]
   - id: cal.1962-11-24.defense
     when: Nov. 24
     date: '1962-11-24'
@@ -7584,7 +7924,7 @@ entries:
     place: le-havre
     thread: france
     c: 'Le Havre, the national funeral of René Coty, who died there Nov. 22. De Gaulle: Coty served man, Republic and France; in May 1958, with the Republic at the abyss, he turned to the deeper legitimacy, and renewal began without a break in the state.'
-    n: '[[w.gaulle-discours-et-messages-vol]], 45–46. Names: de Gaulle, Coty.'
+    n: '[[w.gaulle-discours-et-messages-vol]], 45–46; [[w.gaulle-lettres-notes-et-carnets-1986]], 421. Names: de Gaulle, Coty.'
     tags: [name:de-gaulle-charles, name:rene-coty]
   - id: cal.1962-11-28.legislatures-va
     when: Nov. 28
@@ -7939,8 +8279,17 @@ entries:
     place: paris
     thread: france
     c: De Gaulle accepts the resignation Pompidou gave on Oct. 6 and names him Prime Minister again.
-    n: '[[w.gaulle-discours-et-messages-vol]], xviii, 47. Names: de Gaulle, Pompidou.'
+    n: '[[w.gaulle-discours-et-messages-vol]], xviii, 47; [[w.gaulle-lettres-notes-et-carnets-1986]], 421. Names: de Gaulle, Pompidou.'
     tags: [name:de-gaulle-charles, name:pompidou-georges-j-r]
+  - id: cal.1962-11-28.france-2
+    when: Nov. 28
+    date: '1962-11-28'
+    place: paris
+    thread: france
+    also: [europe-and-the-alliance]
+    c: De Gaulle's condolences to Queen Juliana on Queen Wilhelmina's death, recalling her holding the soul and future of Holland in the war.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 276. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Juliana, Wilhelmina. Check: the place.'
+    tags: [name:de-gaulle-charles, name:juliana, name:queen-wilhelmina]
   - id: cal.1962-11-29.economy
     when: Nov. 29
     date: '1962-11-29'
@@ -8296,6 +8645,22 @@ entries:
     c: An Economics Ministry note puts Turkey's deficit for 1963 still to be covered, after American aid and the international credits to be extended, at DM 560 million, $140 million.
     n: '[[w.kabinettsprotokolle-1962]], special session ([Nov. 29, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/c021277e-1755-4958-82bb-1b77ae6cd04c)), TOP C, n.12. Made public: [[w.kabinettsprotokolle-1962]] (the print volume, Oldenbourg, 2005; the Bundesarchiv''s online edition). To check: the note, B 136/2998 (cited there). See [[cal.1962-11-29.west-germany-6]]. Check: the place.'
     tags: [polity:tr, polity:de, a:polity:tr]
+  - id: cal.1962-11-29.france
+    when: Nov. 29
+    date: '1962-11-29'
+    place: paris
+    thread: france
+    also: [italy]
+    c: 'De Gaulle to Pompidou on naming bishops: the government must be kept informed, as far as possible, of the Secretariat of State''s intentions by the ambassador or the nunciature, and the Interior have better knowledge of the clergy; its office at Place Beauvau to be much enlarged and prefects reminded of the higher clergy''s weight.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 276-277. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Pompidou. Check: the place.'
+    tags: [name:de-gaulle-charles, name:pompidou-georges-j-r]
+  - id: cal.1962-11-29.britain
+    when: Nov. 29
+    date: '1962-11-29'
+    thread: britain
+    also: [france]
+    c: A Franco-British agreement on aircraft manufacture, a supersonic aircraft project among them.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 421.'
   - id: cal.1962-11-30.governors-nm
     when: Nov. 30
     date: '1962-11-30'
@@ -8699,12 +9064,13 @@ entries:
     place: nassau
     thread: republican-party
     c: Nassau, after some days in Miami with Rebozo, Nixon's wife and daughters joining them for Thanksgiving. Elmer Bobst, of Warner-Lambert, urges Nixon to leave California for New York. By Nixon's account, the move would rule him out for 1964 and for any office in New York; his family for it.
-    n: '[[w.nixon-rn]], 247–48. The move: [[cal.1963-05.republican-party-2]]. Check: the days. Names: Nixon, Rebozo.'
+    n: '[[w.nixon-rn]], 247–48; [[w.witcover-resurrection-of-richard-nixon]], 39. The move: [[cal.1963-05.republican-party-2]]. Check: the days. Names: Nixon, Rebozo, Bobst.'
     src:
       c: a9c794b1
       rows:
         - 'w.nixon-rn 247–48: all'
-    tags: [name:nixon-richard-m, name:rebozo-charles-g, ok:loose-at, a:place:nassau, a:place:miami, a:place:california, a:place:new-york-city]
+        - 'w.witcover-resurrection-of-richard-nixon 39: all'
+    tags: [name:nixon-richard-m, name:rebozo-charles-g, ok:loose-at, a:place:nassau, a:place:miami, a:place:california, a:place:new-york-city, name:elmer-bobst]
   - id: cal.1962-11.missile-crisis-settlement-2
     when: Nov.
     date: 1962-11
@@ -9141,3 +9507,44 @@ entries:
     c: The Economics Ministry submits, to carry out the NATO decision of Nov. 21, a draft ordinance that puts exports of large pipe under licence but does not ban them; the Federal Office of Industrial Economy to be told to license no exports to the Eastern bloc.
     n: '[[w.kabinettsprotokolle-1962]], 56th session ([Dec. 5, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/afafdf42-fcd7-4188-af78-05ef891444cf)), TOP B, n.16. Made public: [[w.kabinettsprotokolle-1962]] (the print volume, Oldenbourg, 2005; the Bundesarchiv''s online edition). To check: the submission with the NATO text, B 102/69031 and B 136/1269 (cited there). See [[cal.1962-12-05.west-germany-9]], [[cal.1962-11-21.west-germany]]. Check: the place.'
     tags: [polity:de]
+  - id: cal.1962-11.press-and-broadcasting-2
+    when: Nov.
+    date: 1962-11
+    thread: press-and-broadcasting
+    also: [elections-1962]
+    c: '*Time*: "barring a miracle, Nixon''s public career has ended."'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 25. Names: Nixon.'
+    tags: [name:nixon-richard-m]
+  - id: cal.1962-11.republican-party-5
+    when: Nov., the first week
+    date: 1962-11
+    at: after 1962-11-06
+    thread: republican-party
+    also: [press-and-broadcasting]
+    c: 'Caspar Weinberger, the Republican State chairman: "I don''t think anybody with the record, the accomplishments and the experience Nixon has had can ever be washed up." Brown and Truman are sure the Democrats will face Nixon again. Millions of Republicans, long feeling the press gave their candidates the shaft, are glad the man who had been their spokesman told the reporters off, and Nixon gets thousands of letters of approval.'
+    n: '[[w.ambrose-nixon-1987]], 672–73 and n.73. To check: *New York Times*, Nov. 8, 1962 (cited by [[w.ambrose-nixon-1987]], 673 n.73). Names: Weinberger, Nixon, Brown, Truman. Check: the days.'
+    tags: [name:weinberger-caspar-w, name:nixon-richard-m, name:brown-edmund-g, name:truman-harry-s, ok:fields-place]
+  - id: cal.1962-11.france
+    when: Nov.
+    date: 1962-11
+    place: paris
+    thread: france
+    c: 'De Gaulle''s draft address to the UNESCO executive: a trait of the age is worldwide international contact; yes, if it brings nations together rather than creating domination or bearing on a people''s independence, as UNESCO does for culture.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 271. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle. Check: the place.'
+    tags: [name:de-gaulle-charles]
+  - id: cal.1962-11-30.africa
+    when: Nov. 30
+    date: '1962-11-30'
+    place: paris
+    thread: africa
+    also: [france]
+    c: 'Élysée lunch for the Mwami of Burundi. De Gaulle''s toast: many French minds have long turned to Burundi; a link begins; its assets the dynasty of more than a century, its position open on all sides, a hard-working people; a sympathy at once.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 277-278. Names: de Gaulle, Mwami.'
+    tags: [name:de-gaulle-charles, name:mwambutsa-iv]
+  - id: cal.1962-11-30.united-nations
+    when: Nov. 30
+    date: '1962-11-30'
+    thread: united-nations
+    c: U Thant re-elected U.N. Secretary-General.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 421. Names: Thant.'
+    tags: [name:u-thant]

@@ -1505,13 +1505,14 @@ entries:
     thread: comecon
     also: [europe-and-the-alliance, soviet-union, european-community, west-germany]
     c: 'Johnson to the National Conference of Editorial Writers, New York: from "the narrow concept of coexistence" to "peaceful engagement" with the East;{1} the unification of Germany "in the context of a larger, peaceful, and prosperous Europe."{2} Export controls eased on hundreds of nonstrategic items; the Export-Import Bank to guarantee commercial credits to Poland, Hungary, Bulgaria and Czechoslovakia; action asked on the consular convention with the Soviet Union. A "gradual and balanced revision in force levels on both sides" possible.{3}'
-    n: 'Remarks in New York City Before the National Conference of Editorial Writers, [1966 Pub. Papers 1125](https://www.govinfo.gov/content/pkg/PPP-1966-book2/pdf/PPP-1966-book2.pdf#page=499) (Oct. 7, 1966). [[w.schwartz-lyndon-johnson-and-europe]], 133–36 (the speech; peaceful engagement; Germany). To check: [[w.brands-wages-of-globalism]]. Names: Johnson.'
+    n: 'Remarks in New York City Before the National Conference of Editorial Writers, [1966 Pub. Papers 1125](https://www.govinfo.gov/content/pkg/PPP-1966-book2/pdf/PPP-1966-book2.pdf#page=499) (Oct. 7, 1966). [[w.schwartz-lyndon-johnson-and-europe]], 133–36 (the speech; peaceful engagement; Germany); [[w.gaulle-discours-et-messages-5]], Oct. 28, 1966, n.107. To check: [[w.brands-wages-of-globalism]]. Names: Johnson.'
     src:
       c: e02dd617
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1966-book2/pdf/PPP-1966-book2.pdf#page=499: 1, 2, 3'
         - 'w.schwartz-lyndon-johnson-and-europe 134–35: 1, 2'
         - 'via w.schwartz-lyndon-johnson-and-europe 135 n.143: 2'
+        - 'w.gaulle-discours-et-messages-5 Oct. 28, 1966, n.107: 1, 2, 3'
     tags: [name:johnson-lyndon-b, a:place:new-york-city, a:polity:pl, a:polity:hu, a:polity:bg, a:polity:cs, a:polity:ussr, a:polity:de]
     short: '"peaceful engagement"'
   - id: cal.1966-10-07.opinion
@@ -1682,6 +1683,19 @@ entries:
       - 1966-10-07T14:00Z
     time_band: evening
     time_zone: Asia/Shanghai
+  - id: cal.1966-10-07.france
+    when: Oct. 7
+    date: '1966-10-07'
+    thread: france
+    also: [economy]
+    c: 'De Gaulle at the 150th anniversary of the Caisse des dépôts et consignations, before French and foreign guests studying savings and public equipment: its autonomy and continuity; now the chief lender to the local authorities for towns, housing, hospitals and water; its spirit, joining bodies outside the State to public action, that of the Plan, while the public powers decide.{1} In a century and a half it has had only eleven directors general before Bloch-Lainé; the First Consul set up the Caisse d''amortissement in 1799.{2}'
+    n: '[[w.gaulle-discours-et-messages-5]], Oct. 7, 1966 (speech at the Caisse des dépôts; n.104–05). Addressed to the director general, Bloch-Lainé, sixteen years in office. [[w.gaulle-discours-et-messages-5]], Oct. 7, 1966, at the Caisse des dépôts. Names: de Gaulle, Bloch-Lainé.'
+    src:
+      c: 42036cf9
+      rows:
+        - 'w.gaulle-discours-et-messages-5 Oct. 7, 1966: ?'
+        - 'w.gaulle-discours-et-messages-5 Oct. 7, 1966, at the Caisse des dépôts: 2'
+    tags: [name:de-gaulle-charles, name:francois-bloch-laine]
   - id: cal.1966-10-08.china-leadership
     when: Oct. 8
     date: '1966-10-08'
@@ -2497,6 +2511,37 @@ entries:
         - 'w.yang-jisheng-tiandi-fanfu I, 260: all'
         - 'via w.yang-jisheng-tiandi-fanfu I, 260 n.30: all'
     tags: [polity:prc, a:place:jinan]
+  - id: cal.1966-10-13.bulgaria
+    when: By Oct. 13
+    date: '1966-10-13'
+    place: sofia
+    thread: bulgaria
+    also: [france, comecon]
+    c: Couve de Murville has just visited Sofia, where he was received very warmly.
+    n: '[[w.gaulle-discours-et-messages-5]], Oct. 13, 1966, at the Élysée. Names: Couve de Murville. Check: the days.'
+    tags: [name:couve-de-murville-maurice]
+  - id: cal.1966-10-13.bulgaria-2
+    when: Oct. 13
+    date: '1966-10-13'
+    place: paris
+    thread: bulgaria
+    also: [france, comecon, vietnam-diplomacy]
+    follows:
+      - cal.1966-10-13.bulgaria
+    c: 'Élysée reception for Zhivkov, Bulgaria''s Premier. De Gaulle: Bulgaria made to be France''s friend; a time of détente for Europe, and of a world alarmed by the escalating outside intervention in Southeast Asia; political, economic and cultural cooperation.{1} Bulgaria, the Thrace of antiquity, once linked the Byzantine and Roman worlds.{2}'
+    n: '[[w.gaulle-discours-et-messages-5]], Oct. 13, 1966, at the Élysée. Names: de Gaulle, Zhivkov.'
+    src:
+      c: 18e2e954
+      rows:
+        - 'w.gaulle-discours-et-messages-5 Oct. 13, 1966, at the Élysée: 1, 2'
+    tags: [name:de-gaulle-charles, name:zhivkov-todor]
+  - id: cal.1966-10-13.vietnam-2
+    when: Oct. 13
+    date: '1966-10-13'
+    thread: vietnam
+    c: Johnson, in a statement to the press, puts on Hanoi and Peking alone the responsibility for the war's going on.
+    n: '[[w.gaulle-discours-et-messages-5]], Oct. 28, 1966, on Vietnam, n.107. Names: Johnson. Check: the place; the words.'
+    tags: [name:johnson-lyndon-b, polity:us, ok:fields-place]
   - id: cal.1966-10-14.cities-and-housing
     when: Oct. 14
     date: '1966-10-14'
@@ -3385,7 +3430,7 @@ entries:
     place: washington
     thread: vietnam-congress
     c: 'Aiken in the Senate, as Johnson leaves for Manila: two choices, escalate into a new dimension, or de-escalate; the United States "could well declare unilaterally that this stage of the Vietnam war is over—that we have ''won,''" redeploy its forces around strategic centers and put reconnaissance in place of bombing.{1} By Aiken''s later account, the only time Johnson "ever really got mad at me."{2}'
-    n: '[112 Cong. Rec. 27,523–25](https://www.govinfo.gov/content/pkg/GPO-CRECB-1966-pt20/pdf/GPO-CRECB-1966-pt20-5-1.pdf) (1966). [[w.gibbons-u-s-government-and]], IV, 447–50 (and Aiken''s account, CRS interview, Oct. 19, 1978; Marks''s, of Johnson''s reply to him in 1967: "in my gut I knew that you and George Aiken were right"). The Senate sat from noon to 5:36 p.m.: [Daily Digest, D3](https://www.govinfo.gov/content/pkg/GPO-CRECB-1966-pt23/pdf/GPO-CRECB-1966-pt23-1.pdf#page=1), [D591](https://www.govinfo.gov/content/pkg/GPO-CRECB-1966-pt23/pdf/GPO-CRECB-1966-pt23-1.pdf#page=589). To check: CRS interview with George Aiken, Oct. 19, 1978, Congressional Research Service (cited by [[w.gibbons-u-s-government-and]], IV, 449 n.36). Names: Aiken, Johnson.'
+    n: '[112 Cong. Rec. 27,523–25](https://www.govinfo.gov/content/pkg/GPO-CRECB-1966-pt20/pdf/GPO-CRECB-1966-pt20-5-1.pdf) (1966). [[w.gibbons-u-s-government-and]], IV, 447–50 (and Aiken''s account, CRS interview, Oct. 19, 1978; Marks''s, of Johnson''s reply to him in 1967: "in my gut I knew that you and George Aiken were right"); [[w.witcover-resurrection-of-richard-nixon]], 276–77 (we have ''won,''). The Senate sat from noon to 5:36 p.m.: [Daily Digest, D3](https://www.govinfo.gov/content/pkg/GPO-CRECB-1966-pt23/pdf/GPO-CRECB-1966-pt23-1.pdf#page=1), [D591](https://www.govinfo.gov/content/pkg/GPO-CRECB-1966-pt23/pdf/GPO-CRECB-1966-pt23-1.pdf#page=589). To check: CRS interview with George Aiken, Oct. 19, 1978, Congressional Research Service (cited by [[w.gibbons-u-s-government-and]], IV, 449 n.36). Names: Aiken, Johnson.'
     src:
       c: 941bfab3
       rows:
@@ -3393,6 +3438,7 @@ entries:
         - 'w.gibbons-u-s-government-and IV, 447–50: 1, 2'
         - 'via w.gibbons-u-s-government-and IV, 448 n.35: 1'
         - 'via w.gibbons-u-s-government-and IV, 449 n.36: 2'
+        - 'w.witcover-resurrection-of-richard-nixon 276–77: ?'
     tags: [name:aiken-george-d, name:johnson-lyndon-b, a:place:manila, a:polity:us]
     time_range:
       - 1966-10-19T16:00Z
@@ -4263,7 +4309,7 @@ entries:
     thread: vietnam-asian-trip
     also: [korea, thailand, australia-new-zealand]
     c: 'The Manila conference, at Marcos''s invitation: Holt of Australia, Park of Korea, Holyoake of New Zealand, Marcos, Thanom of Thailand, Thiệu and Kỳ of South Vietnam, Johnson.{1} The communiqué: allied forces "shall be withdrawn, after close consultation, as the other side withdraws its forces to the North, ceases infiltration, and the level of violence thus subsides," and not later than six months after;{2} South Vietnam to finish its constitution by March 1967 and to offer national reconciliation; a Declaration of Goals of Freedom.{3}'
-    n: 'Summary of the President''s Remarks at the Manila Summit Conference, [1966 Pub. Papers 1256](https://www.govinfo.gov/content/pkg/PPP-1966-book2/pdf/PPP-1966-book2.pdf#page=630) (Oct. 24, 1966); Manila Summit Conference Documents, [1966 Pub. Papers 1259](https://www.govinfo.gov/content/pkg/PPP-1966-book2/pdf/PPP-1966-book2.pdf#page=633) (Oct. 25, 1966); Remarks Recorded for Broadcast to the American People Following the Manila Conference, [1966 Pub. Papers 1270](https://www.govinfo.gov/content/pkg/PPP-1966-book2/pdf/PPP-1966-book2.pdf#page=644) (Oct. 27, 1966). FRUS 1964–68, IV, docs. [277](https://history.state.gov/historicaldocuments/frus1964-68v04/d277), [280](https://history.state.gov/historicaldocuments/frus1964-68v04/d280), [281](https://history.state.gov/historicaldocuments/frus1964-68v04/d281), [282](https://history.state.gov/historicaldocuments/frus1964-68v04/d282); XXIX, pt. 1, doc. [94](https://history.state.gov/historicaldocuments/frus1964-68v29p1/d94). [[w.gibbons-u-s-government-and]], IV, 440–44 (the six-month provision, "negotiated personally by the President himself," by McNaughton''s report); [[w.westmoreland-soldier-reports]], 190–91 (the delegations; Johnson wanted Westmoreland, without Wheeler or Sharp, the senior officer there; his and Cao Văn Viên''s review; the withdrawal clause, on which he was not consulted); [[w.berman-lyndon-johnsons-war]], 17, 19 (the seven; the withdrawal within six months); [[w.nixon-rn]], 274 (the joint communiqué of Oct. 25: allied withdrawal within six months, on the North''s withdrawal, an end to its support of infiltration, less violence); [[w.zaroulis-who-spoke-up]], 93 (the Manila Conference convened Oct. 24 with the heads of state of South Vietnam, the United States, Australia, New Zealand, Thailand and South Korea; the promise to withdraw troops within six months once the North abandoned its "aggression," the bombing not mentioned); [[w.johnson-white-house-diary]], 434 (Oct. 25: the six Chiefs of State, Holt, Holyoake, Thanom, Park, Johnson and Marcos, "closeted in Malacanang Palace discussing all the military, civil, and diplomatic dimensions of Vietnam and hammering out a statement" while the wives toured; not the order of business). [[w.clifford-counsel-to-the-president-2]], 440–42 (Clifford third in the American delegation, after Johnson and Rusk; the leaders; little done in the plenary sessions). See [[cal.1966-10-17.vietnam]]. Names: Johnson, Marcos, Holt, Park Chung Hee, Holyoake, Thanom Kittikachorn, Nguyễn Văn Thiệu, Nguyễn Cao Kỳ.'
+    n: 'Summary of the President''s Remarks at the Manila Summit Conference, [1966 Pub. Papers 1256](https://www.govinfo.gov/content/pkg/PPP-1966-book2/pdf/PPP-1966-book2.pdf#page=630) (Oct. 24, 1966); Manila Summit Conference Documents, [1966 Pub. Papers 1259](https://www.govinfo.gov/content/pkg/PPP-1966-book2/pdf/PPP-1966-book2.pdf#page=633) (Oct. 25, 1966); Remarks Recorded for Broadcast to the American People Following the Manila Conference, [1966 Pub. Papers 1270](https://www.govinfo.gov/content/pkg/PPP-1966-book2/pdf/PPP-1966-book2.pdf#page=644) (Oct. 27, 1966). FRUS 1964–68, IV, docs. [277](https://history.state.gov/historicaldocuments/frus1964-68v04/d277), [280](https://history.state.gov/historicaldocuments/frus1964-68v04/d280), [281](https://history.state.gov/historicaldocuments/frus1964-68v04/d281), [282](https://history.state.gov/historicaldocuments/frus1964-68v04/d282); XXIX, pt. 1, doc. [94](https://history.state.gov/historicaldocuments/frus1964-68v29p1/d94). [[w.gibbons-u-s-government-and]], IV, 440–44 (the six-month provision, "negotiated personally by the President himself," by McNaughton''s report); [[w.westmoreland-soldier-reports]], 190–91 (the delegations; Johnson wanted Westmoreland, without Wheeler or Sharp, the senior officer there; his and Cao Văn Viên''s review; the withdrawal clause, on which he was not consulted); [[w.berman-lyndon-johnsons-war]], 17, 19 (the seven; the withdrawal within six months); [[w.nixon-rn]], 274 (the joint communiqué of Oct. 25: allied withdrawal within six months, on the North''s withdrawal, an end to its support of infiltration, less violence); [[w.zaroulis-who-spoke-up]], 93 (the Manila Conference convened Oct. 24 with the heads of state of South Vietnam, the United States, Australia, New Zealand, Thailand and South Korea; the promise to withdraw troops within six months once the North abandoned its "aggression," the bombing not mentioned); [[w.johnson-white-house-diary]], 434 (Oct. 25: the six Chiefs of State, Holt, Holyoake, Thanom, Park, Johnson and Marcos, "closeted in Malacanang Palace discussing all the military, civil, and diplomatic dimensions of Vietnam and hammering out a statement" while the wives toured; not the order of business); [[w.gaulle-discours-et-messages-5]], chronology, 1966, and Oct. 28, 1966, n.108. [[w.clifford-counsel-to-the-president-2]], 440–42 (Clifford third in the American delegation, after Johnson and Rusk; the leaders; little done in the plenary sessions). See [[cal.1966-10-17.vietnam]]. Names: Johnson, Marcos, Holt, Park Chung Hee, Holyoake, Thanom Kittikachorn, Nguyễn Văn Thiệu, Nguyễn Cao Kỳ.'
     src:
       c: a81e839f
       rows:
@@ -4280,6 +4326,7 @@ entries:
         - 'w.nixon-rn 274: 2'
         - 'w.zaroulis-who-spoke-up 93: ?'
         - 'w.johnson-white-house-diary 434: ?'
+        - 'w.gaulle-discours-et-messages-5 chronology, 1966, and Oct. 28, 1966, n.108: 1, 2, 3'
     tags: [name:johnson-lyndon-b, name:marcos-ferdinand-e, name:holt-harold-e, name:park-chung-hee, name:holyoake-keith, name:thanom-kittikachorn, name:nguyen-van-thieu, name:nguyen-cao-ky, a:place:manila, a:polity:au, a:polity:nz, a:polity:th, a:polity:rvn]
   - id: cal.1966-10-24.congress
     when: Oct. 24
@@ -4737,6 +4784,30 @@ entries:
     c: Chen Yi 陈毅 takes Syed Sharifuddin Pirzada to the Great Wall at Badaling 八达岭 and the underground palace of the Dingling 定陵.
     n: '[[w.chen-yi-nianpu]], 1170. Made public: [[w.chen-yi-nianpu]], 1170 (1995; marking not seen). Names: Chen Yi, Pirzada.'
     tags: [polity:prc, polity:pk, name:chen-yi, name:pirzada-sharifuddin, ok:fields-place, a:place:badaling]
+  - id: cal.1966-10-25.south-asia
+    when: Oct. 25
+    date: '1966-10-25'
+    place: orly
+    thread: south-asia
+    also: [france]
+    c: 'Orly: de Gaulle welcomes King Mahendra of Nepal and the Queen on a state visit, the sovereign of a proud, independent Himalayan people wishing modern progress.'
+    n: '[[w.gaulle-discours-et-messages-5]], Oct. 25, 1966, at Orly (headnote). Names: de Gaulle, Mahendra.'
+    tags: [name:de-gaulle-charles, name:mahendra-bir-bikram-shah-deva]
+  - id: cal.1966-10-25.south-asia-2
+    when: Oct. 25
+    date: '1966-10-25'
+    place: paris
+    thread: south-asia
+    also: [france]
+    follows:
+      - cal.1966-10-25.south-asia
+    c: 'Élysée toast: de Gaulle cites Nepal''s fight in both world wars and French climbs of Annapurna and Jannu; fourteen years of relations; France disposed to closer political, cultural, scientific and economic ties; the two countries'' will for peace exemplary. Mahendra has just opened the exhibition of Nepalese art at the Musée Guimet.{1} French scholars and experts were well received in Nepal; France will add to its scientific and economic aid as Nepal wishes, in a world alarmed by the intervention in Southeast Asia.{2}'
+    n: '[[w.gaulle-discours-et-messages-5]], Oct. 25, 1966, at the Élysée. Names: de Gaulle, Mahendra.'
+    src:
+      c: ad327fc7
+      rows:
+        - 'w.gaulle-discours-et-messages-5 Oct. 25, 1966, at the Élysée: 1, 2'
+    tags: [name:de-gaulle-charles, name:mahendra-bir-bikram-shah-deva]
   - id: cal.1966-10-26.europe-and-the-alliance
     when: Oct. 26
     date: '1966-10-26'
@@ -4744,7 +4815,7 @@ entries:
     thread: europe-and-the-alliance
     also: [france]
     c: The North Atlantic Council decides to move from Paris to Brussels. SHAPE to Casteau, Belgium; Allied Forces Central Europe to the Maastricht area, the Netherlands. Check the date of the decision.
-    n: '[FRUS 1964–68, XIII, doc. 214](https://history.state.gov/historicaldocuments/frus1964-68v13/d214) (Leddy to Cleveland and Bohlen, Oct. 28). See [[cal.1966-06-06.europe-and-the-alliance]].'
+    n: '[FRUS 1964–68, XIII, doc. 214](https://history.state.gov/historicaldocuments/frus1964-68v13/d214) (Leddy to Cleveland and Bohlen, Oct. 28). [[w.gaulle-discours-et-messages-5]], 1967 n.6. See [[cal.1966-06-06.europe-and-the-alliance]].'
     tags: [a:place:paris, a:place:brussels, a:place:casteau, a:polity:be, a:polity:nl]
     short: NATO to Brussels
     time_range:
@@ -4993,6 +5064,13 @@ entries:
       rows:
         - 'w.pu-weihua-zalan-jiu-shijie 222: all'
     tags: [polity:prc, a:place:peking]
+  - id: cal.1966-10-27.africa-2
+    when: Oct. 27
+    date: '1966-10-27'
+    thread: africa
+    also: [france]
+    c: The Council of Ministers adopts the bill to organize a referendum in French Somaliland.
+    n: '[[w.gaulle-discours-et-messages-5]], Oct. 28, 1966, on Djibouti, n.120. Check: the place.'
   - id: cal.1966-10-28.vietnam-asian-trip
     when: Oct. 28–30
     date: '1966-10-28'
@@ -5183,6 +5261,127 @@ entries:
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 134–135: all'
     tags: [polity:prc, polity:gh, a:polity:gh, a:polity:prc]
+  - id: cal.1966-10-28.france
+    when: Oct. 28
+    date: '1966-10-28'
+    place: paris
+    thread: france
+    also: [jobs-and-wages-transit]
+    c: A 24-hour strike of the Paris transit authority, the RATP, its staff unanimous, over working conditions that would need many more hired; the government has refused the management the means.
+    n: '[[w.gaulle-discours-et-messages-5]], Oct. 28, 1966, the press conference (the question on the social affair), n.122.'
+  - id: cal.1966-10-28.france-2
+    when: Oct. 28
+    date: '1966-10-28'
+    place: paris
+    thread: france
+    c: 'De Gaulle''s press conference at the Élysée, some three weeks after Parliament resumed and as it appears the March 1967 elections will not be brought forward: foreign policy (Vietnam, Europe, the Alliance), Djibouti, the social question and the elections.'
+    n: '[[w.gaulle-discours-et-messages-5]], Oct. 28, 1966, at the Élysée (headnote and opening); [[w.gaulle-discours-et-messages-5]], chronology, 1966. Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
+  - id: cal.1966-10-28.france-3
+    when: Oct. 28
+    date: '1966-10-28'
+    place: paris
+    thread: france
+    part_of: cal.1966-10-28.france-2
+    c: 'De Gaulle on policy in general: nothing more constant than France''s: an independent nation, deciding for itself with whom to cooperate, for balance, progress and peace; not isolation, but no surrender to Moscow or a supranational Europe, NATO, the IMF or the UN as cover for American hegemony. American friends would do well to want what France says on Vietnam, Europe, NATO and money.'
+    n: '[[w.gaulle-discours-et-messages-5]], Oct. 28, 1966, on French policy. Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
+  - id: cal.1966-10-28.vietnam-diplomacy
+    when: Oct. 28
+    date: '1966-10-28'
+    place: paris
+    thread: vietnam-diplomacy
+    also: [france]
+    part_of: cal.1966-10-28.france-2
+    c: 'De Gaulle on Vietnam: neither side can win; bombing a small people absurd and detestable; no mediation or peace plan, peace being impossible now, as Manila shows. One day: America to bring its forces home, the Vietnamese to decide their own affairs, a neutrality really controlled, help to rebuild, and China a party to any important agreement, with its place at the UN. The war will only cost America more.'
+    n: '[[w.gaulle-discours-et-messages-5]], Oct. 28, 1966, on Vietnam (n.107–09). Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
+  - id: cal.1966-10-28.west-germany
+    when: Oct. 28
+    date: '1966-10-28'
+    place: paris
+    thread: west-germany
+    also: [france, europe-and-the-alliance]
+    part_of: cal.1966-10-28.france-2
+    c: 'De Gaulle on Germany: a frank reconciliation and, at Bonn''s request, the 1963 treaty; its ties with Washington and the preamble Bonn added deprived it of substance. France keeps a large force in Germany for now, would withdraw it if asked, and asks no payment for it.{1} He had himself gone through Germany''s towns, factories and countryside to offer reconciliation.{2}'
+    n: '[[w.gaulle-discours-et-messages-5]], Oct. 28, 1966, on Europe (the Germany part; n.110–11). Names: de Gaulle.'
+    src:
+      c: 1823b9d8
+      rows:
+        - 'w.gaulle-discours-et-messages-5 Oct. 28, 1966, on Europe: 2'
+    tags: [name:de-gaulle-charles]
+  - id: cal.1966-10-28.european-community
+    when: Oct. 28
+    date: '1966-10-28'
+    place: paris
+    thread: european-community
+    also: [france, soviet-union, comecon]
+    follows:
+      - cal.1966-10-28.west-germany
+    part_of: cal.1966-10-28.france-2
+    c: 'De Gaulle on Europe: French firmness saved the Common Market, in 1963 ending Britain''s negotiations, in 1965 breaking off at Brussels, leading to this year''s farm regulations. Political cooperation of the Six still needed; no Europe without East and West agreeing, Germany''s fate included; to Russia his visit, the Soviet leaders'' to follow; relations renewed with Poland, Romania, Yugoslavia, Czechoslovakia, Bulgaria and Hungary.{1} Reversing this year''s farm decisions now takes unanimity, that is France''s assent.{2}'
+    n: '[[w.gaulle-discours-et-messages-5]], Oct. 28, 1966, on Europe (n.112–17). Names: de Gaulle.'
+    src:
+      c: e495fbe0
+      rows:
+        - 'w.gaulle-discours-et-messages-5 Oct. 28, 1966, on Europe: 2'
+    tags: [name:de-gaulle-charles]
+  - id: cal.1966-10-28.europe-and-the-alliance
+    when: Oct. 28
+    date: '1966-10-28'
+    place: paris
+    thread: europe-and-the-alliance
+    also: [france, testing]
+    part_of: cal.1966-10-28.france-2
+    c: 'De Gaulle on the Alliance: France stays in it as of 1949, no subordination; in five months no allied headquarters, unit or base in France, passage case by case. Its atomic force above several thousand kilotons next year, past 100,000 once thermonuclear within four years; no more spent on defense. Two super-states alone armed would paralyze the world; the cold war fades.{1} France''s forces are national again; defense takes no more of the budget than before, and no one thinks invasion more likely.{2}'
+    n: '[[w.gaulle-discours-et-messages-5]], Oct. 28, 1966, on the Alliance (n.118). Names: de Gaulle.'
+    src:
+      c: a85dc5ed
+      rows:
+        - 'w.gaulle-discours-et-messages-5 Oct. 28, 1966, on the Alliance: 2'
+    tags: [name:de-gaulle-charles]
+  - id: cal.1966-10-28.africa
+    when: Oct. 28
+    date: '1966-10-28'
+    place: paris
+    thread: africa
+    also: [france]
+    part_of: cal.1966-10-28.france-2
+    c: 'De Gaulle on Djibouti: 23,000 square kilometers, some 80,000 people, Afars and Issas; 120 million new francs in 1966, 150 planned for 1967; port traffic about 16 million tons. After August''s cries, the population to say by referendum whether it stays; if not, France withdraws its aid and forces, and would not prop up a state it judges unviable; if so, internal government to evolve.{1} Ethiopia and Somalia surround the territory along a 530-kilometer frontier that is only a line in the sand.{2}'
+    n: '[[w.gaulle-discours-et-messages-5]], Oct. 28, 1966, on Djibouti (n.119–21). Names: de Gaulle.'
+    src:
+      c: b29be70a
+      rows:
+        - 'w.gaulle-discours-et-messages-5 Oct. 28, 1966, on Djibouti: 2'
+    tags: [name:de-gaulle-charles]
+  - id: cal.1966-10-28.france-4
+    when: Oct. 28
+    date: '1966-10-28'
+    place: paris
+    thread: france
+    also: [jobs-and-wages, economy]
+    part_of: cal.1966-10-28.france-2
+    c: 'De Gaulle on the social question: the Bourse, too good in 1962, too bad in 1966, does not make French policy. The next reform is workers'' active association in the economy: a legal share in firms'' progress and responsibilities, without shaking investment or managers'' authority; to be undertaken by President, government and parliament in the next legislature.{1} He counts the works committees of 1945, widened in 1966, and the 1959 ordinance on profit-sharing as steps already taken.{2}'
+    n: '[[w.gaulle-discours-et-messages-5]], Oct. 28, 1966, on the social question (n.123–25: the Vallon amendment and the Loichot plan). Names: de Gaulle.'
+    src:
+      c: bb2b2155
+      rows:
+        - 'w.gaulle-discours-et-messages-5 Oct. 28, 1966, on the social question: 2'
+    tags: [name:de-gaulle-charles]
+  - id: cal.1966-10-28.france-5
+    when: Oct. 28
+    date: '1966-10-28'
+    place: paris
+    thread: france
+    also: [rules]
+    part_of: cal.1966-10-28.france-2
+    c: 'De Gaulle on the elections: at stake, whether France goes on or falls back into the old party regime; four or five opposition fractions could form a negative majority that censures every government but none that governs. He asks a majority united for the Fifth Republic, no split within it, and does not doubt the outcome; he speaks as head of State, answerable for the institutions.{1} Asked about proportional representation, he answers that it would, as before, leave no government of any kind.{2}'
+    n: '[[w.gaulle-discours-et-messages-5]], Oct. 28, 1966, on the elections (n.126–29). Names: de Gaulle.'
+    src:
+      c: 3208e5de
+      rows:
+        - 'w.gaulle-discours-et-messages-5 Oct. 28, 1966, on the elections: 2'
+    tags: [name:de-gaulle-charles]
   - id: cal.1966-10-29.elections-1966
     when: Oct. 29
     date: '1966-10-29'
@@ -6394,3 +6593,23 @@ entries:
       rows:
         - 'w.pu-weihua-zalan-jiu-shijie 240: all'
     tags: [polity:prc, vis:only:prc]
+  - id: cal.1966-10.vietnam-diplomacy
+    when: Oct.
+    date: 1966-10
+    at: before 1966-10-28
+    place: new-york-city
+    thread: vietnam-diplomacy
+    also: [france, united-nations]
+    c: By Oct. 28, France has stated at the United Nations General Assembly in New York its conditions for negotiating an end to the Vietnam war, those stated at Phnom Penh.
+    n: '[[w.gaulle-discours-et-messages-5]], Oct. 28, 1966, on Vietnam. Check: the day and speaker.'
+    tags: [polity:fr]
+  - id: cal.1966-10.france
+    when: Oct., late
+    date: 1966-10
+    at: after 1966-10-28
+    thread: france
+    follows:
+      - cal.1966-10-28.france-2
+    c: Commentators take de Gaulle's words on the permanence of institutions, from Article 16 on emergency powers, to mean he intends a kind of dictatorship if the 1967 elections go against him.
+    n: '[[w.gaulle-discours-et-messages-5]], Oct. 28, 1966, on the elections, n.127. Names: de Gaulle. Check: the days.'
+    tags: [name:de-gaulle-charles, polity:fr]

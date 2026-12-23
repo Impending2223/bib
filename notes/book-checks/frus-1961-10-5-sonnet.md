@@ -36,7 +36,7 @@ ann-eckstein, ralph-a-jones, yuri-volsky, albert-w-campbell, james-w-dingman, da
 ### Sources not read
 - cal.1961-10-04.berlin-and-vienna-3: Adenauer's letter of Oct. 4 itself (Kennedy Library, President's Office Files, Germany).
 - cal.1961-10-30.testing-2: Seaborg's letter and the Nov. 2 NSC memorandum, FRUS 1961-63, VII, 210-14 and 217-22.
-- cal.1961-09-14.berlin-and-vienna-3: NSAM 94, FRUS 1961-63, XIV, doc. 148.
+- cal.1961-09-14.berlin-and-vienna-15: NSAM 94, FRUS 1961-63, XIV, doc. 148.
 - cal.1961-10-12.congo: the Oct. 12 station dispatch, FRUS 1964-68, XXIII, doc. 97.
 - cal.1961-10-14.taiwan: Bundy's Smilax 3 messages (XXII, doc. 71 n.1).
 - cal.1961-10-13.vietnam-2: Taylor, *Swords and Plowshares*, 225-26, for the instruction.
