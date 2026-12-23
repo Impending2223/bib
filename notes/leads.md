@@ -3520,3 +3520,16 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 ### Other
 - Mengzi (I, doc. 37) has no gazetteer key: `cal.1964-02-07.vietnam`.
 - Lowenfeld to Ball on Iraq petroleum, Oct. 24, no year given (XXXIV, doc. 177 n.4).
+
+## FRUS Feb. 13-14, 1964 (frus-1964-02-4, Sonnet reader, merged Dec. 23, 2026)
+
+### Sources not reached
+- cal.1964-02-13.vietnam-congress (I, doc. 43) and cal.1964-02-14.vietnam-3 (doc. 44): the Policy Planning Council's draft report and table of contents, State, S/P Files, Lot 70 D 199, Vietnam. Rusk Appointment Book, Johnson Library, for the meeting of Feb. 14.
+- The U-235 entries of Feb. 11 to 14: Seaborg, Journal, VII, 363–400.
+- The Erhard entries of Feb. 13: McGhee, At the Creation of a New Germany, 138–39; telegrams 2883 and 2885 from Bonn.
+- The Kashmir entries of Feb. 13: telegrams 1529 and 1530 from Karachi, Feb. 14.
+- cal.1964-02-14.japan (Reischauer to Hilsman): two pages not declassified.
+- cal.1964-02-13.defense-3 (NSAM 283): the texts of NSAMs 131 and 163.
+
+### Names not settled
+- "Curtis" (with Timmons), "Davidson", Raymond's full name (XXXII, doc. 326); "Dean" with Rusk on Feb. 14 (XVI, doc. 14).
