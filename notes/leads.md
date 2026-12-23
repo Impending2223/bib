@@ -4043,3 +4043,14 @@ Undated in the book, for another source:
 - David, Goldman and Bain, The Politics of National Party Conventions (Brookings, 1960).
 - The State Department memorandum on Halperin, made public by Keating; McCormack's letter to Walter; the Committee on Political Education's voting analysis (Aug. 1960).
 - Voteview rolls for Senate votes 198-207 and House votes 92-93, not linked.
+
+## CQ Weekly Report, Sept. 9, 1960 (cq-1960-09-09, two Sonnet readers, merged Dec. 23, 2026)
+
+### Sources not yet read
+
+- The texts of Eisenhower's requests of Mar. 11 (postal rates), June 1 (to Senator Bennett) and June 3 (veto of an unemployment tax bill), told from CQ's Boxscore Key alone (cal.1960-03-11.congress, cal.1960-06-01.farm, cal.1960-06-03.jobs-and-wages): the *Public Papers* 1960; CQ Weekly Report 1960, pp. 445, 1012.
+- The President's minor statements of Aug. 8-Sept. 6 (pp. 1561-62), CQ's one-line summaries: texts in the *Public Papers* 1960.
+- Where Kennedy said what Khrushchev quotes (p. 1555).
+- Whether the American claims bill the House passed about two weeks before Mar. 15 (cal.1960-03-01.congress) is H.R. 6464 (cal.1960-03-01.congress-2): the Congressional Record, Mar. 1, 1960.
+- S. Rept. 86-1919, 86-1921, 86-1814, H. Rept. 86-2174, 86-2199; Wilkins's telegram (NAACP papers); the State memorandum on Halperin; the American Bar Association committee's study.
+- The Sept. 8 news story on Hays that CQ quotes (p. 1573) names no paper.
