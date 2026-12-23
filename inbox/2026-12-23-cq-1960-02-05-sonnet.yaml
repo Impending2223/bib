@@ -222,19 +222,6 @@ ops:
       - state:nc
 - add:
     entry:
-      id: cal.1960-02-03.program
-      when: Feb. 3
-      date: '1960-02-03'
-      thread: program
-      place: washington
-      c: Eisenhower appoints Henry M. Wriston chairman and Frank Pace Jr. vice chairman of the Committee on National Goals, to outline objectives and programs for coming decades, working through the American Assembly; other members to follow, and a report expected before he leaves office.
-      n: '[[w.cq-weekly-report]], Feb. 5, 1960, 185. Names: Eisenhower, Wriston, Pace.'
-      tags:
-      - name:eisenhower-dwight-d
-      - name:wriston-henry-m
-      - name:pace-frank-jr
-- add:
-    entry:
       id: cal.1960-02-03.conservation
       when: Feb. 3
       date: '1960-02-03'
@@ -862,11 +849,10 @@ ops:
       date: '1960-01-07'
       thread: congress
       place: washington
-      c: 'Lobbying registrations filed: Fred Livingston for Alleghany Corp., against S. 1181 and H.R. 2481 amending the Investment Company Act; John Holden for AMVETS, at $4,750 a year.'
-      n: '[[w.cq-weekly-report]], Feb. 5, 1960, 195–196. Names: Livingston, Holden.'
+      c: Fred Livingston registers as a lobbyist for Alleghany Corp., against S. 1181 and H.R. 2481 amending the Investment Company Act.
+      n: '[[w.cq-weekly-report]], Feb. 5, 1960, 195. Names: Livingston.'
       tags:
       - name:fred-livingston
-      - name:john-r-holden
 - add:
     entry:
       id: cal.1960-01-08.congress-9
@@ -2110,17 +2096,19 @@ ops:
       tags:
       - name:byrnes-john-w
       - name:richard-m-simpson
-- add-words:
-    id: cal.1960-02-02.welfare-2
-    after: end
-    item: '[[w.cq-weekly-report]], Feb. 5, 1960, 201'
-    words: Behind closed doors the committee approves the Treasury plan, outlined by Under Secretary Julian Baird, to pay veterans' life insurance funds (about $7 billion in securities) interest at the rate of outstanding marketable Treasury obligations, about 4⅜ percent on under five years, and tables H.R. 9378 making such increases mandatory; Baird says like changes are considered for other trust funds.
-- names:
-    id: cal.1960-02-02.welfare-2
-    add:
-    - Baird
-    tags:
-    - name:baird-julian-b
+- add:
+    entry:
+      id: cal.1960-02-02.welfare
+      when: Feb. 2
+      date: '1960-02-02'
+      thread: welfare
+      place: washington
+      also:
+      - congress
+      c: The House Veterans' Affairs Committee, behind closed doors, approves the Treasury plan, outlined by Under Secretary Julian Baird, to pay veterans' life insurance funds (about $7 billion in securities) interest at the rate of outstanding marketable Treasury obligations, about 4⅜ percent on under five years, and tables H.R. 9378 making such increases mandatory; Baird says like changes are considered for other trust funds.
+      n: '[[w.cq-weekly-report]], Feb. 5, 1960, 201. Names: Baird.'
+      tags:
+      - name:baird-julian-b
 - add:
     entry:
       id: cal.1960-02-03.middle-east
@@ -2408,15 +2396,20 @@ ops:
     - Celler
     tags:
     - name:celler-emanuel
-- cite:
-    id: cal.1960-02-03.program
-    item: '[[w.cq-weekly-report]], Feb. 5, 1960, 206'
-    'on': date
 - add-words:
-    id: cal.1960-02-03.program
+    id: cal.1960-02-07.program
     after: end
-    item: '[[w.cq-weekly-report]], Feb. 5, 1960, 206'
-    words: CQ's table of presidential commissions gives the group's purpose as a broad outline of long-range national objectives and programs, its first report expected in January 1961.
+    words: Frank Pace Jr., chairman of General Dynamics, is named vice chairman, with the other members to be announced. CQ gives the purpose as a broad outline of long-range national objectives and programs and expects a first report in January 1961; the President expects it before he leaves office.
+    item: '[[w.cq-weekly-report]], Feb. 5, 1960, 185, 206'
+- names:
+    id: cal.1960-02-07.program
+    add:
+    - Pace
+    tags:
+    - name:pace-frank-jr
+- check:
+    id: cal.1960-02-07.program
+    text: 'Check: CQ, Feb. 5, 1960, 185 and 206, dates the White House announcement of Wriston and Pace Feb. 3; this entry dates the naming Feb. 7.'
 - add-words:
     id: cal.1960-01-14.transportation-auto-safety
     after: end
@@ -2572,21 +2565,23 @@ ops:
       n: '[[w.cq-weekly-report]], Feb. 5, 1960, 211. Names: Bass.'
       tags:
       - name:bass-perkins
-- add:
-    entry:
-      id: cal.1960-02-02.crime-and-hijacking
-      when: Feb. 2
-      date: '1960-02-02'
-      thread: crime-and-hijacking
-      place: washington
-      also:
-      - congress
-      - press-and-broadcasting
-      c: 'A House Post Office subcommittee opens hearings on pornography in books and films: Kathryn Granahan says the problem reaches beyond the mails to "motion pictures, magazines and books generally"; Eric Johnston of the Motion Picture Association, surprised to be asked in a mail inquiry, says the production code keeps films and advertising clean and existing law is ample.'
-      n: '[[w.cq-weekly-report]], Feb. 5, 1960, 211. Names: Granahan, Eric Johnston.'
-      tags:
-      - name:granahan-kathryn-ohay
-      - name:johnston-eric-a
+- add-words:
+    id: cal.1960-02-02.press-and-broadcasting
+    after: end
+    words: It opens on pornography in books and films. Kathryn Granahan says the problem reaches beyond the mails to "motion pictures, magazines and books generally"; she reports concern over the film industry's self-policing and "objectionable advertising," and says some films, foreign ones among them, are "perhaps not obscene in the full sense of the word" but "do not meet an acceptable moral and social standard." Eric Johnston of the Motion Picture Association, says that if the inquiry is into obscenity in the mails he is "surprised at your request to us to come here," that the production code keeps films and advertising clean  and existing law is ample.
+    item: '[[w.cq-weekly-report]], Feb. 5, 1960, 211'
+- names:
+    id: cal.1960-02-02.press-and-broadcasting
+    add:
+    - Granahan
+    - Eric Johnston
+    tags:
+    - name:granahan-kathryn-ohay
+    - name:johnston-eric-a
+- also:
+    id: cal.1960-02-02.press-and-broadcasting
+    add:
+    - crime-and-hijacking
 - add:
     entry:
       id: cal.1960-02-03.crime-and-hijacking
@@ -2957,3 +2952,28 @@ ops:
     after: end
     item: '[[w.cq-weekly-report]], Feb. 5, 1960, 212'
     words: CQ writes that he "squelched" Power for his "parochial" views.
+
+- add-words:
+    id: cal.1960-01-06.lobby-9
+    after: end
+    words: John R. Holden is AMVETS's registrant, at $4,750 a year.
+    item: '[[w.cq-weekly-report]], Feb. 5, 1960, 196'
+- names:
+    id: cal.1960-01-06.lobby-9
+    add:
+    - Holden
+    tags:
+    - name:john-r-holden
+- check:
+    id: cal.1960-01-06.lobby-9
+    text: 'Check: CQ, Feb. 5, 1960, 196, gives AMVETS''s filing as Jan. 7.'
+- check:
+    id: cal.1960-02-04.school-aid
+    text: 'Check: CQ''s table, Feb. 5, 1960, 217, gives Democrats 42–9 and Republicans 12–22 on passage; its text''s 42–12 and 9–22 add to the total.'
+- cite:
+    id: cal.1960-02-03.amendments
+    item: '[[w.cq-weekly-report]], Feb. 5, 1960, 181'
+    'on': date
+- check:
+    id: cal.1960-02-02.trade
+    text: 'Check: CQ, Feb. 5, 1960, gives the graphite''s ceiling as $50 a ton or less (182) and as less than $50 (214).'
