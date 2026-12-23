@@ -4552,8 +4552,13 @@ entries:
     date: '1960-02-06'
     thread: italy
     also: [soviet-union]
-    c: Gronchi, President of Italy, visits the Soviet Union.
-    n: '[FRUS 1958–60, IX, doc. 68](https://history.state.gov/historicaldocuments/frus1958-60v09/d68) n.2. Names: Gronchi.'
+    c: Gronchi, President of Italy, visits the Soviet Union.{1} The West German embassy at Rome reports on Feb. 14 that a clash on Berlin in his talks with Khrushchev kept the two from coming closer and damped Italy's idea of acting as a go-between on great questions.{2}
+    n: '[FRUS 1958–60, IX, doc. 68](https://history.state.gov/historicaldocuments/frus1958-60v09/d68) n.2. [[w.aapd-1961]], no. 227, 974 n.30. Names: Gronchi.'
+    src:
+      c: f35a4953
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d68: 1'
+        - 'w.aapd-1961 no. 227, 974 n.30: 2'
     tags: [name:gronchi-giovanni, a:polity:it, a:polity:ussr]
   - id: cal.1960-02-06.thailand
     when: Feb. 6–7
@@ -7683,13 +7688,14 @@ entries:
     thread: cuba
     also: [soviet-union]
     c: 'Soviet–Cuban trade agreement, Mikoyan in Havana: $100 million in credits;{1} five million tons of sugar.{2}'
-    n: 'FRUS 1958–60, VI, doc. [456](https://history.state.gov/historicaldocuments/frus1958-60v06/d456). [[w.fursenko-one-hell-of-a]], 38–39 (the credits and the sugar, five million tons over three years); [[w.paterson-contesting-castro]], 258 (the trade treaty, before March). Check: the sugar''s term in years, and the agreement''s text. See [[cal.1960-02-04.cuba]]. Names: Mikoyan. Check: Fursenko and Naftali give five million tons over three years (39).'
+    n: 'FRUS 1958–60, VI, doc. [456](https://history.state.gov/historicaldocuments/frus1958-60v06/d456). [[w.fursenko-one-hell-of-a]], 38–39 (the credits and the sugar, five million tons over three years); [[w.paterson-contesting-castro]], 258 (the trade treaty, before March); [[w.ddf-1960]], I, no. 208, 589 n.1 (the agreement signed Feb. 13). Check: the sugar''s term in years, and the agreement''s text. See [[cal.1960-02-04.cuba]]. Names: Mikoyan. Check: Fursenko and Naftali give five million tons over three years (39).'
     src:
       c: 370f96fa
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d456: 1, 2'
         - 'w.fursenko-one-hell-of-a 38–39: 1, 2'
         - 'w.paterson-contesting-castro 258: 1'
+        - 'w.ddf-1960 I, no. 208, 589 n.1: ?'
     tags: [name:mikoyan-anastas, a:place:havana]
     time_range:
       - 1960-02-13T14:00Z
@@ -11608,6 +11614,14 @@ entries:
       rows:
         - 'w.ddf-1960 I, no. 83, 200 n.1; 200: 1, 2'
     tags: [name:hammarskjold-dag]
+  - id: cal.1960-02-19.berlin-and-vienna-4
+    when: Feb. 19
+    date: '1960-02-19'
+    thread: berlin-and-vienna
+    also: [west-germany]
+    c: 'The Soviet ambassador in West Germany gives correspondents the communication made to Ollenhauer and Wehner on West Berlin, as an answer to comment on Smirnov''s January talk: a settlement is necessary; merger of West Berlin with the Federal Republic is rejected flatly; a separate treaty with East Germany is recalled.'
+    n: '[[w.ddf-1960]], I, no. 211, 607 n.3 (Moscow telegram 693–703 of Feb. 23, not printed). Made public: [[w.ddf-1960]] (1995). The note: no new element of the Soviet position; a new sign of Soviet hardening. See [[cal.1960-01-13.berlin-and-vienna]]. Names: Ollenhauer, Wehner, Smirnov.'
+    tags: [name:ollenhauer-erich, name:wehner-herbert, name:smirnov-andrei-a, ok:fields-place]
   - id: cal.1960-02-20.voting-rights
     when: Feb. 20
     date: '1960-02-20'
@@ -16864,3 +16878,10 @@ entries:
     also: [france]
     c: Bizerte's governor bans the fencing of the Demna military ground, part of the base; Tunisian national guards try to stop a French unit's exercise there.
     n: '[[w.ddf-1960]], I, no. 141, 342 n.2. Made public: [[w.ddf-1960]] (1995).'
+  - id: cal.1960-02.europe-and-the-alliance-4
+    when: Feb.
+    date: 1960-02
+    thread: europe-and-the-alliance
+    c: At a NATO meeting the question of answering the Western press's criticism meets difficulties.
+    n: '[[w.ddf-1960]], I, no. 208, 592 (Brentano to the Six, May 9, who takes it as proof the matter is not NATO''s). Made public: [[w.ddf-1960]] (1995). Check: the meeting''s date and place, and what was said. Names: Brentano.'
+    tags: [name:brentano-heinrich-von]

@@ -927,7 +927,7 @@ entries:
     thread: soviet-union
     also: [france]
     c: France and the Soviet Union agree on industrial cooperation in color television.
-    n: '[[w.gaulle-discours-et-messages-5]], June 30, 1966, at the Kremlin, n.76. To check: the accord of Mar. 2, 1965. Check: the place.'
+    n: '[[w.gaulle-discours-et-messages-5]], June 30, 1966, at the Kremlin, n.76. To check: the accord of Mar. 2, 1965. Check: the place. Check: vol. IV''s note puts the industrial accord after the communiqué of Mar. 22 ([[w.gaulle-discours-et-messages-vol]], 357 n.4).'
     tags: [polity:fr, polity:ussr]
   - id: cal.1965-03-03.economy
     when: Mar. 3
@@ -9325,8 +9325,13 @@ entries:
     date: '1965-03-22'
     thread: soviet-union
     also: [france, press-and-broadcasting]
-    c: The USSR adopts the French color television process.
-    n: '[[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, Mar. 22, 1965.'
+    c: 'The USSR adopts the French color television process.{1} A Franco-Soviet communiqué: Moscow and Paris will propose a single color-television system for Europe on the SECAM process at the international conference about to open at Vienna; an industrial accord between the Compagnie française de télévision and Soviet bodies follows.{2}'
+    n: '[[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, Mar. 22, 1965. [[w.gaulle-discours-et-messages-vol]], 349 n.1, 357 n.4.'
+    src:
+      c: c3cf210f
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-2 Aide-mémoire chronologique, Mar. 22, 1965: 1'
+        - 'w.gaulle-discours-et-messages-vol 349 n.1, 357 n.4: 2'
   - id: cal.1965-03-23.space
     when: Mar. 23
     date: '1965-03-23'
@@ -9762,6 +9767,17 @@ entries:
     c: 'De Gaulle endorses the Academy of Sciences'' unanimous wish on the use of French at international meetings: it is deplorable that French, so fit for scientific thought, is too often betrayed by those who should uphold it; instructions will be renewed, and he values its members'' action.'
     n: '[[w.gaulle-lettres-notes-et-carnets-2]], Mar. 23, 1965, to Robert Courrier and Louis de Broglie, permanent secretaries. Names: de Gaulle, Courrier, Louis de Broglie. Check: the place.'
     tags: [name:de-gaulle-charles, name:robert-courrier, name:louis-de-broglie]
+  - id: cal.1965-03-23.soviet-union
+    when: Mar. 23
+    date: '1965-03-23'
+    place: paris
+    thread: soviet-union
+    also: [france]
+    follows:
+      - cal.1965-03-22.soviet-union
+    c: 'De Gaulle''s toast at an Élysée reception for Soviet Ambassador Vinogradov, leaving after twelve years in Paris: regret; the two governments now share a growing area of understanding and cooperation, and one conviction of the need for coexistence and peace; the technical accord on television Vinogradov has just signed crowns the mission.'
+    n: '[[w.gaulle-discours-et-messages-vol]], 348–49. The order: after [[cal.1965-03-22.soviet-union]], the toast speaks of the accord just signed ([[w.gaulle-discours-et-messages-vol]], 349). Names: de Gaulle, Vinogradov.'
+    tags: [name:de-gaulle-charles, name:vinogradov-sergei-aleksandrovich]
   - id: cal.1965-03-24.medicare
     when: Mar. 24
     date: '1965-03-24'
@@ -13667,3 +13683,10 @@ entries:
     c: 'In the draft communiqué of the Council of Ministers after Couve de Murville''s Rome talks with Fanfani, the government approves his position: France, as in 1962, is very favorable to political cooperation among the Six and in principle ready for a meeting, which foreign ministers could prepare, its object fixed beforehand so an effective agreement can be reached.'
     n: '[[w.gaulle-lettres-notes-et-carnets-2]], Mar. 31, 1965, "brouillon pour le communiqué d''un Conseil des ministres". With the editor''s note. Names: de Gaulle, Couve de Murville, Fanfani. Check: the place. Check: the communiqué as issued.'
     tags: [name:de-gaulle-charles, name:couve-de-murville-maurice, name:fanfani-amintore]
+  - id: cal.1965-03.latin-america-chile
+    when: Mar.
+    date: 1965-03
+    thread: latin-america-chile
+    c: Chile's congressional elections a success for the Christian Democratic party of President Frei.
+    n: '[[w.gaulle-discours-et-messages-vol]], 369 n.1. Names: Frei. Check: the day; the volume''s note gives Mar. 11.'
+    tags: [name:frei-montalva-eduardo]

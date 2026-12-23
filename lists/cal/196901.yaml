@@ -38,6 +38,24 @@ entries:
     c: 'Zhou Enlai drafts a report to Mao, Lin Biao, the Center and the Cultural Revolution Group: of the State Council''s 62 units, all but a very few achieved great alliance long ago. For the 1969 national economic plan he proposes to strive to reach ahead of time the main production targets set for 1970 in the Third Five-Year Plan. Two oral contraceptives have been trial-made, 99.9 percent effective, to be sold cheap from this year.'
     n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 269 (Jan. 1, 1969). Made public: 2020. Names: Zhou Enlai, Mao Zedong, Lin Biao.'
     tags: [polity:prc, name:zhou-enlai, name:mao-zedong, name:lin-biao, vis:only:prc]
+  - id: cal.1969-01-01.france
+    when: Jan. 1
+    date: '1969-01-01'
+    place: paris
+    thread: france
+    c: 'De Gaulle answers the wishes of the constituted bodies, given by Alexandre Parodi, Vice-President of the Council of State: 1968 proved the State indispensable; the nation, surprised and paralyzed by strange and suspect agitations, recovered when legitimate authority stood up, followed it at the polls with unprecedented unity and, despite economic, budget and monetary shocks, overcame its troubles. In 1969 the State must finish restoring order, above all in the economy and National Education, and reform through participation; the Administration serves by preparing and carrying out its decisions, and the Republic trusts the constituted bodies.'
+    n: '[[w.gaulle-discours-et-messages-5]], Jan. 1, 1969, reply to the wishes of the constituted bodies. Names: de Gaulle, Parodi.'
+    tags: [name:de-gaulle-charles, name:alexandre-parodi]
+  - id: cal.1969-01-01.france-2
+    when: Jan. 1
+    date: '1969-01-01'
+    place: paris
+    thread: france
+    follows:
+      - cal.1969-01-01.france
+    c: 'De Gaulle answers Mgr Bertoli, apostolic nuncio and dean of the diplomatic corps, who gave its wishes, returning them for Pope Paul VI and the heads of state too: conflicts in Asia, the East and Africa; powers intervening in other peoples'' affairs; excessive violence such as one state''s regular forces lately did on a friendly country''s civil airfield; the gulf between rich and poor nations; rival blocs and nuclear dread; a malaise of souls. States, the most powerful first and in agreement, must keep balance and peace, reject conquest, uphold self-determination and practice détente and cooperation; France knows no adversary.'
+    n: '[[w.gaulle-discours-et-messages-5]], Jan. 1, 1969, reply to the wishes of the nuncio; 1969 n.1, n.2. The order: after [[cal.1969-01-01.france]], the printed order alone ([[w.gaulle-discours-et-messages-5]], Jan. 1, 1969). See [[cal.1968-12-28.middle-east]] (n.2: the airfield is Beirut''s). Names: de Gaulle, Bertoli, Paul VI.'
+    tags: [name:de-gaulle-charles, name:paolo-bertoli, name:paul-vi]
   - id: cal.1969-01-02.china-leadership
     when: Jan. 2
     date: '1969-01-02'
@@ -45,6 +63,15 @@ entries:
     c: Zhu De 朱德 writes in his notebook what he has gained from studying philosophy.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1968. Made public: 2016. Names: Zhu De.'
     tags: [polity:prc, ok:fields-place, name:zhu-de, vis:only:prc]
+  - id: cal.1969-01-02.france
+    when: Jan. 2–6
+    date: '1969-01-02'
+    place: paris
+    thread: france
+    also: [soviet-union]
+    c: The Franco-Soviet Grand Commission, set up after de Gaulle's 1966 visit to the USSR to develop exchanges, meets in Paris.
+    n: '[[w.gaulle-discours-et-messages-5]], 1969 n.4. Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
   - id: cal.1969-01-03.congress
     when: Jan. 3
     date: '1969-01-03'
@@ -166,7 +193,13 @@ entries:
     thread: israel
     also: [france]
     c: France embargoes deliveries of military materiel to Israel, after the Israeli raid of Dec. 28 on Beirut.
-    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Jan. 3, 1969. Check: the place.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Jan. 3, 1969. [[w.gaulle-discours-et-messages-5]], chronology, 1969; 1969 n.2. Check: the place. Check: the Discours''s chronology and n.2 give Jan. 6 for the embargo.'
+    variants:
+      - field: date
+        value: '1969-01-06'
+        witness: w.gaulle-discours-et-messages-5
+        reads: 6 Janvier
+        at: chronology, 1969
   - id: cal.1969-01-04.china-leadership
     when: Jan. 4
     date: '1969-01-04'
@@ -445,9 +478,15 @@ entries:
     place: paris
     thread: france
     also: [soviet-union]
-    c: De Gaulle holds a reception at the Élysée for the "Franco-Soviet commission".
-    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Jan. 7, 1969. Names: de Gaulle.'
-    tags: [name:de-gaulle-charles]
+    c: De Gaulle holds a reception at the Élysée for the "Franco-Soviet commission".{1} In a toast to the commission's president, Kirillin, he calls its work important, the closer Soviet-French relations encouraging in Europe's and the world's present state and adding to both countries' chances of joint political action for balance, peace and progress, and sends greetings to Brezhnev, Kosygin and Podgorny.{2}
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Jan. 7, 1969. [[w.gaulle-discours-et-messages-5]], Jan. 7, 1969, toast. [[w.gaulle-discours-et-messages-5]], 1969 n.3, n.4, n.5. Names: de Gaulle, Kirillin, Brezhnev, Kosygin, Podgorny.'
+    src:
+      c: 2f3736c9
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, Jan. 7, 1969: 1'
+        - 'w.gaulle-discours-et-messages-5 Jan. 7, 1969, toast: 2'
+        - 'w.gaulle-discours-et-messages-5 1969 n.3, n.4, n.5: 2'
+    tags: [name:de-gaulle-charles, name:vladimir-kirillin, name:brezhnev-leonid, name:kosygin-aleksei, name:podgorny-nikolai-v]
   - id: cal.1969-01-08.transition-and-staff
     when: Jan. 8
     date: '1969-01-08'
@@ -938,6 +977,15 @@ entries:
     time_band: workday daytime
     time_zone: America/New_York
     range_basis: kind
+  - id: cal.1969-01-15.middle-east
+    when: Jan. 15
+    date: '1969-01-15'
+    place: paris
+    thread: middle-east
+    also: [france]
+    c: The French government proposes a coming meeting of four, the United States, France, Britain and the USSR, on the Middle East.
+    n: '[[w.gaulle-discours-et-messages-5]], chronology, 1969. Check: the place.'
+    tags: [ok:fields-place]
   - id: cal.1969-01-16.rules
     when: Jan. 16
     date: '1969-01-16'
@@ -1038,6 +1086,15 @@ entries:
     c: De Gaulle talks at the Élysée with President Julius Nyerere of Tanzania.
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Jan. 16, 1969. Names: de Gaulle, Nyerere.'
     tags: [name:de-gaulle-charles, name:nyerere-julius-k]
+  - id: cal.1969-01-16.yugoslavia
+    when: Jan. 16
+    date: '1969-01-16'
+    place: paris
+    thread: yugoslavia
+    also: [france]
+    c: 'De Gaulle toasts Mika Špiljak, head of Yugoslavia''s Federal Executive Council, at the Élysée: the two peoples fought together in both world wars and kept their independence; détente, entente and cooperation, not blocs, hegemonies, cold war and iron curtains, which bring shocks like Czechoslovakia''s; both condemn the Vietnam and Middle East conflicts, the peoples'' right to decide for themselves absolute. Their talks will join policies better and tighten economic, scientific, technical and cultural ties. Greetings to Tito, who upheld his country''s cause in its worst danger and whose views and activity answer what France holds just and necessary.'
+    n: '[[w.gaulle-discours-et-messages-5]], Jan. 16, 1969, toast to Špiljak. Names: de Gaulle, Špiljak, Tito.'
+    tags: [name:de-gaulle-charles, name:mika-spiljak, name:tito-josip-broz]
   - id: cal.1969-01-17.congress
     when: Jan. 17
     date: '1969-01-17'
@@ -1202,15 +1259,31 @@ entries:
     place: rome
     thread: france
     c: Pompidou, on a private visit to Rome, declares himself a candidate for the Presidency should de Gaulle leave it.
-    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Jan. 17, 1969; [[w.gaulle-lettres-notes-et-carnets-1987]], the introduction to 1969. Names: de Gaulle, Pompidou.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Jan. 17, 1969; [[w.gaulle-lettres-notes-et-carnets-1987]], the introduction to 1969. [[w.gaulle-discours-et-messages-5]], chronology, 1969. Names: de Gaulle, Pompidou.'
     tags: [name:de-gaulle-charles, name:pompidou-georges-j-r]
+  - id: cal.1969-01-17.italy
+    when: Jan. 17
+    date: '1969-01-17'
+    place: paris
+    thread: italy
+    also: [france]
+    c: 'De Gaulle toasts G. Fornari, Italy''s ambassador, leaving after more than four years: Italy and France are neighbors, cousins and Latin, privileged friends by nature, though their tendencies do not always coincide; European union, becoming in fact the continent''s nature whatever the theories and formulas, first needs harmony between the two. Praise of Fornari and his wife; greetings to President Saragat.'
+    n: '[[w.gaulle-discours-et-messages-5]], Jan. 17, 1969, toast to Fornari. Names: de Gaulle, Fornari, Mme Fornari, Saragat.'
+    tags: [name:de-gaulle-charles, name:giovanni-fornari, name:mme-giovanni-fornari, name:saragat-giuseppe]
   - id: cal.1969-01-18.vietnam-paris
     when: Jan. 18
     date: '1969-01-18'
     place: paris
     thread: vietnam-paris
-    c: 'Paris. The first procedural meeting, at the Majestic: Nguyễn Xuân Phong for Saigon, Vance, Nguyễn Thị Bình for the NLF, Lâu. The first plenary session set for Jan. 25, Lodge for the United States.'
-    n: 'FRUS 1964–68, VII, doc. [286](https://history.state.gov/historicaldocuments/frus1964-68v07/d286). [[w.zaroulis-who-spoke-up]], 203 n. (Jan. 18, the first day of negotiations; "meetings" for the United States and Saigon, "conferences" for North Vietnam and the NLF). [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Jan. 18, 1969 (the first enlarged conference on Vietnam in Paris, which it gives as the United States, North Vietnam, South Vietnam and Algeria). Check: de Gaulle''s chronology names Algeria among the four parties, where the Front is meant. See [[cal.1969-01-15.vietnam]]. Names: Nguyễn Xuân Phong, Vance, Nguyễn Thị Bình, Hà Văn Lâu, Lodge.'
+    c: 'Paris. The first procedural meeting, at the Majestic: Nguyễn Xuân Phong for Saigon, Vance, Nguyễn Thị Bình for the NLF, Lâu. The first plenary session set for Jan. 25, Lodge for the United States.{1} The talks opened in Paris on May 13, 1968 between the United States and North Vietnam are widened to South Vietnam and the National Liberation Front.{2}'
+    n: 'FRUS 1964–68, VII, doc. [286](https://history.state.gov/historicaldocuments/frus1964-68v07/d286). [[w.zaroulis-who-spoke-up]], 203 n. (Jan. 18, the first day of negotiations; "meetings" for the United States and Saigon, "conferences" for North Vietnam and the NLF). [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Jan. 18, 1969 (the first enlarged conference on Vietnam in Paris, which it gives as the United States, North Vietnam, South Vietnam and Algeria). [[w.gaulle-discours-et-messages-5]], chronology, 1969. Check: de Gaulle''s chronology names Algeria among the four parties, where the Front is meant. See [[cal.1969-01-15.vietnam]]. Names: Nguyễn Xuân Phong, Vance, Nguyễn Thị Bình, Hà Văn Lâu, Lodge.'
+    src:
+      c: 42e159bc
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v07/d286: 1'
+        - 'w.zaroulis-who-spoke-up 203 n.: ?'
+        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, Jan. 18, 1969: ?'
+        - 'w.gaulle-discours-et-messages-5 chronology, 1969: 2'
     tags: [name:nguyen-xuan-phong, name:vance-cyrus, name:nguyen-thi-binh, name:ha-van-lau, name:lodge-henry-cabot, a:place:paris, a:place:saigon, a:polity:us]
     short: the first procedural meeting
     time_range:
@@ -1521,6 +1594,8 @@ entries:
     date: '1969-01-19'
     thread: middle-east
     also: [france, soviet-union, united-nations]
+    follows:
+      - cal.1969-01-15.middle-east
     c: The Soviet Union approves the French proposal for consultation of the Four in the Security Council on the Middle East.
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Jan. 19, 1969.'
   - id: cal.1969-01-20.conservation
@@ -1844,8 +1919,14 @@ entries:
     place: paris
     thread: africa
     also: [france]
-    c: De Gaulle talks at the Élysée with Seewoosagur Ramgoolam, Prime Minister of Mauritius.
-    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Jan. 21, 1969. Names: de Gaulle, Ramgoolam.'
+    c: De Gaulle talks at the Élysée with Seewoosagur Ramgoolam, Prime Minister of Mauritius.{1} At a reception for Ramgoolam he recalls the Île de France and Port-Louis, places Mauritius among the Indian Ocean lands that share French language and culture, and says France, well disposed to its young independence, will study with it how to develop relations in every field.{2}
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Jan. 21, 1969. [[w.gaulle-discours-et-messages-5]], Jan. 21, 1969, toast to Ramgoolam. [[w.gaulle-discours-et-messages-5]], 1969 n.8, n.9. Names: de Gaulle, Ramgoolam.'
+    src:
+      c: d9040b1b
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, Jan. 21, 1969: 1'
+        - 'w.gaulle-discours-et-messages-5 Jan. 21, 1969, toast to Ramgoolam: 2'
+        - 'w.gaulle-discours-et-messages-5 1969 n.8, n.9: 2'
     tags: [name:de-gaulle-charles, name:seewoosagur-ramgoolam]
   - id: cal.1969-01-22.soviet-union-leadership
     when: Jan. 22
@@ -1934,6 +2015,15 @@ entries:
     c: Talks at the Élysée with Keith Holyoake, Prime Minister of New Zealand, Jan. 22–24.
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Jan. 22–24, 1969. Names: de Gaulle, Holyoake.'
     tags: [name:de-gaulle-charles, name:holyoake-keith]
+  - id: cal.1969-01-22.canada
+    when: Jan. 22
+    date: '1969-01-22'
+    place: paris
+    thread: canada
+    also: [france]
+    c: 'De Gaulle toasts J.-G. Cardinal, Vice-Premier of Quebec, come in place of Premier Jean-Jacques Bertrand, kept by his health: Quebec and Paris now have direct relations, the French on both sides of the Atlantic have officially found each other, and a wound two centuries old begins to heal; now joint action and preferential mutual help in every modern field, which the two governments will multiply despite shortcomings and delays. Wishes for Bertrand''s recovery.'
+    n: '[[w.gaulle-discours-et-messages-5]], Jan. 22, 1969, toast to Cardinal. Names: de Gaulle, Cardinal, Bertrand.'
+    tags: [name:de-gaulle-charles, name:jean-guy-cardinal, name:jean-jacques-bertrand]
   - id: cal.1969-01-23.china-leadership
     when: Jan. 23
     date: '1969-01-23'
@@ -4090,8 +4180,18 @@ entries:
       - rennes
       - quimper
     thread: france
-    c: 'De Gaulle in Brittany, Jan. 31–Feb. 2: at Rennes he attends a sitting of the regional economic development commission; at Quimper, in Finistère, he sets out the aims of the reform of the regions and the Senate and announces it will go to a referendum. Addresses broadcast.'
-    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Jan. 31–Feb. 2, 1969; [[w.gaulle-lettres-notes-et-carnets-1987]], the introduction to 1969. Names: de Gaulle.'
+    c: 'De Gaulle in Brittany, Jan. 31–Feb. 2: at Rennes he attends a sitting of the regional economic development commission; at Quimper, in Finistère, he sets out the aims of the reform of the regions and the Senate and announces it will go to a referendum. Addresses broadcast.{1} At Quimper on Feb. 2 he says the referendum will come in the spring;{3} the reform is for every region, centralization having once been needed for unity, which now asks that no part of the country waste away; regional councils to join local councillors, economic, social and university delegates and deputies, a regional prefect carrying out; the Senate to join the same kinds of members in preparing the laws.{4}'
+    cut_from:
+      '3': '2'
+      '4': '2'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Jan. 31–Feb. 2, 1969; [[w.gaulle-lettres-notes-et-carnets-1987]], the introduction to 1969. [[w.gaulle-discours-et-messages-5]], Feb. 2, 1969, address at Quimper. [[w.gaulle-discours-et-messages-5]], chronology, 1969. Names: de Gaulle.'
+    src:
+      c: a6642224
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, Jan. 31–Feb. 2, 1969: 1'
+        - 'w.gaulle-lettres-notes-et-carnets-1987 the introduction to 1969: 1'
+        - 'w.gaulle-discours-et-messages-5 Feb. 2, 1969, address at Quimper: 3, 4'
+        - 'w.gaulle-discours-et-messages-5 chronology, 1969: 3'
     tags: [name:de-gaulle-charles]
   - id: cal.1969-01-31.france-2
     when: Jan. 31

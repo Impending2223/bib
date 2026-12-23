@@ -362,8 +362,13 @@ entries:
     date: '1969-03-06'
     place: paris
     thread: france
-    c: Union and employer talks at the Ministry of Social Affairs fail.
-    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Mar. 6, 1969. Check: the place.'
+    c: Union and employer talks at the Ministry of Social Affairs fail.{1} They had met from Mar. 4, the government present, to establish how wage earners' purchasing power had changed since June 1968.{2}
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Mar. 6, 1969. [[w.gaulle-discours-et-messages-5]], 1969 n.19. Check: the place.'
+    src:
+      c: 113f2d37
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, Mar. 6, 1969: 1'
+        - 'w.gaulle-discours-et-messages-5 1969 n.19: 2'
   - id: cal.1969-03-07.china-leadership
     when: Mar. 7
     date: '1969-03-07'
@@ -605,15 +610,25 @@ entries:
     date: '1969-03-11'
     place: paris
     thread: france
-    c: 'De Gaulle speaks on radio and television from the Élysée on the importance of the reforms of the regions and the Senate, to be put to referendum on April 27. The year''s introduction gives the themes of his addresses: the resumption after May 1968, more autonomy for local bodies in an over-centralized state, the Regions, and a Senate representing them and absorbing the Economic and Social Council.'
-    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Mar. 11, 1969. Names: de Gaulle.'
+    c: 'De Gaulle speaks on radio and television from the Élysée on the importance of the reforms of the regions and the Senate, to be put to referendum on April 27. The year''s introduction gives the themes of his addresses: the resumption after May 1968, more autonomy for local bodies in an over-centralized state, the Regions, and a Senate representing them and absorbing the Economic and Social Council.{1} Its parts: the crisis and the economy; participation; the regions and the new Senate.{2}'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Mar. 11, 1969. [[w.gaulle-discours-et-messages-5]], Mar. 11, 1969, broadcast. Names: de Gaulle.'
+    src:
+      c: 14c4f9d4
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, Mar. 11, 1969: 1'
+        - 'w.gaulle-discours-et-messages-5 Mar. 11, 1969, broadcast: 2'
     tags: [name:de-gaulle-charles]
   - id: cal.1969-03-11.france-2
     when: Mar. 11
     date: '1969-03-11'
     thread: france
-    c: A 24-hour general strike in the nationalized and private sectors.
-    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Mar. 11, 1969.'
+    c: A 24-hour general strike in the nationalized and private sectors.{1} The workers' union confederations called it after the talks with the employers failed.{2}
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Mar. 11, 1969. [[w.gaulle-discours-et-messages-5]], 1969 n.19.'
+    src:
+      c: 2a107afe
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, Mar. 11, 1969: 1'
+        - 'w.gaulle-discours-et-messages-5 1969 n.19: 2'
   - id: cal.1969-03-11.france-3
     when: Mar. 11
     date: '1969-03-11'
@@ -623,6 +638,39 @@ entries:
     c: 'De Gaulle to General Massu, commander of French forces in Germany, having seen Messmer on his letter: Messmer intends, and he approves, that Massu stay until the end of July, then be offered work in the state''s service worthy of him, probably on Africa; he will speak of it soon.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Mar. 11, 1969, to Massu. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: de Gaulle, Massu, Messmer. Check: the place.'
     tags: [name:de-gaulle-charles, name:jacques-massu, name:messmer-pierre-a]
+  - id: cal.1969-03-11.france-4
+    when: Mar. 11
+    date: '1969-03-11'
+    place: paris
+    thread: france
+    follows:
+      - cal.1969-03-11.france-2
+    part_of: cal.1969-03-11.france
+    c: 'De Gaulle, Mar. 11: last spring economy and franc were sound; a crisis that stopped work for nearly two months and whose authors sought to seize power and impose totalitarian rule was repulsed by the regime''s cohesion and the people''s confidence, in marches and then at the polls; but its costs broke the balance, and the autumn''s run on the franc was broken. With the budget in order, prices held, unemployment vanishing, trade improving and recovery sure, the same assailants now open a new offensive against money, economy and Republic; these will be firmly defended.'
+    n: '[[w.gaulle-discours-et-messages-5]], Mar. 11, 1969, broadcast; 1969 n.19. The order: after [[cal.1969-03-11.france-2]], the address''s words on the new offensive just begun ([[w.gaulle-discours-et-messages-5]], Mar. 11, 1969, and 1969 n.19). Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
+  - id: cal.1969-03-11.france-5
+    when: Mar. 11
+    date: '1969-03-11'
+    place: paris
+    thread: france
+    follows:
+      - cal.1969-03-11.france-4
+    part_of: cal.1969-03-11.france
+    c: 'De Gaulle: the malaise of souls in mechanized society feeds the troubles; participation, each taking an active part where he works and lives, is the great French reform of the century, against wreckers, would-be totalitarians and those who would clamp down the lid. Universities are forming elected councils of professors and students; a law is to set up regular contact, information and consultation between workers and management in firms, beyond the profit-sharing just won.'
+    n: '[[w.gaulle-discours-et-messages-5]], Mar. 11, 1969, broadcast. The order: after [[cal.1969-03-11.france-4]], the printed order alone ([[w.gaulle-discours-et-messages-5]], Mar. 11, 1969). Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
+  - id: cal.1969-03-11.france-6
+    when: Mar. 11
+    date: '1969-03-11'
+    place: paris
+    thread: france
+    follows:
+      - cal.1969-03-11.france-5
+    part_of: cal.1969-03-11.france
+    c: 'De Gaulle: beside communes and departments, regions, generally the old provinces, whose councils join economic and social representatives to the elected; a Senate of members elected by local councils and delegates of the great interests, seized first and publicly of every bill. The two form a whole, touch the constitution and are for the people to decide, on the government''s proposal: a choice between progress and upheaval.'
+    n: '[[w.gaulle-discours-et-messages-5]], Mar. 11, 1969, broadcast. The order: after [[cal.1969-03-11.france-5]], the printed order alone ([[w.gaulle-discours-et-messages-5]], Mar. 11, 1969). Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
   - id: cal.1969-03-12.china-leadership
     when: Mar. 12
     date: '1969-03-12'
@@ -710,8 +758,13 @@ entries:
     place: paris
     thread: west-germany
     also: [france, europe-and-the-alliance]
-    c: 'Kiesinger at the Élysée: talks with de Gaulle on European problems and those Britain raises.'
-    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Mar. 13, 1969. Names: de Gaulle, Kiesinger.'
+    c: 'Kiesinger at the Élysée: talks with de Gaulle on European problems and those Britain raises.{1} The talks, under the treaty of Jan. 22, 1963, run Mar. 13–14.{2}'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Mar. 13, 1969. [[w.gaulle-discours-et-messages-5]], chronology, 1969. Names: de Gaulle, Kiesinger.'
+    src:
+      c: 09bfbd92
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, Mar. 13, 1969: 1'
+        - 'w.gaulle-discours-et-messages-5 chronology, 1969: 2'
     tags: [name:de-gaulle-charles, name:kiesinger-kurt-georg]
   - id: cal.1969-03-13.west-germany-2
     when: Mar. 13
@@ -1024,8 +1077,13 @@ entries:
     date: '1969-03-17'
     place: paris
     thread: france
-    c: The Council of State gives an unfavorable opinion on the first referendum bill the government sent it.
-    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Mar. 17, 1969. Check: the place.'
+    c: The Council of State gives an unfavorable opinion on the first referendum bill the government sent it.{1} By accounts that leaked, it held referendum regular for ordinary and organic laws but not for a constitutional law, whose parliamentary procedure is in Article 89.{2}
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Mar. 17, 1969. [[w.gaulle-discours-et-messages-5]], 1969 n.21. Check: the place. To check: the opinion of the Conseil d''État on the referendum bill (cited by [[w.gaulle-discours-et-messages-5]], 1969 n.21).'
+    src:
+      c: 830049e2
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, Mar. 17, 1969: 1'
+        - 'w.gaulle-discours-et-messages-5 1969 n.21: 2'
   - id: cal.1969-03-17.france-2
     when: Mar. 17
     date: '1969-03-17'
@@ -1104,6 +1162,16 @@ entries:
     c: 'De Gaulle to André Caron, president of the Lille court and member of the Higher Council of the Magistracy, on his study of judicial reform: it agrees largely with the decisions of a restricted council held on it last October; the measures form a whole to be put into effect, which Capitant, prevented for weeks by his health, has pursued since his return.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Mar. 19, 1969, to Caron, and 1969 n.44. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: de Gaulle, Caron, Capitant. Check: the place.'
     tags: [name:de-gaulle-charles, name:andre-caron, name:rene-capitant]
+  - id: cal.1969-03-19.france-2
+    when: Mar. 19
+    date: '1969-03-19'
+    place: paris
+    thread: france
+    perhaps:
+      - cal.1969-03-17.france-2
+    c: 'The Council of Ministers'' communiqué: de Gaulle told the ministers that before the referendum he will make known publicly what may concern him and explain the weight of the question of confidence so put to the French.'
+    n: '[[w.gaulle-discours-et-messages-5]], chronology, 1969; 1969 n.25. To check: the communiqué of the Council of Ministers, Mar. 19, 1969 (cited by [[w.gaulle-discours-et-messages-5]], 1969 n.25). Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
   - id: cal.1969-03-20.china-leadership
     when: Mar. 20
     date: '1969-03-20'
@@ -1318,8 +1386,13 @@ entries:
     date: '1969-03-24'
     place: paris
     thread: france
-    c: The Council of Ministers adopts the final bill to be put to referendum.
-    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Mar. 24, 1969.'
+    c: The Council of Ministers adopts the final bill to be put to referendum.{1} The bill is made public.{2}
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Mar. 24, 1969. [[w.gaulle-discours-et-messages-5]], chronology, 1969.'
+    src:
+      c: d176f66a
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, Mar. 24, 1969: 1'
+        - 'w.gaulle-discours-et-messages-5 chronology, 1969: 2'
   - id: cal.1969-03-25.china-leadership
     when: Mar. 25
     date: '1969-03-25'
@@ -1409,8 +1482,14 @@ entries:
     place: paris
     thread: congo
     also: [france]
-    c: De Gaulle talks at the Élysée with General Mobutu, President of the Congo (Kinshasa).
-    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Mar. 27, 1969. Names: de Gaulle, Mobutu.'
+    c: 'De Gaulle talks at the Élysée with General Mobutu, President of the Congo (Kinshasa).{1} In a toast: a friendly state of the same language; the Congo draws on outside help, notably Belgium''s, can much strengthen its cooperation with France, and matters greatly for Africa, the states associated with Europe and the Joint African and Malagasy Organization.{2}'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Mar. 27, 1969. [[w.gaulle-discours-et-messages-5]], Mar. 27, 1969, toast to Mobutu. [[w.gaulle-discours-et-messages-5]], 1969 n.20. Names: de Gaulle, Mobutu.'
+    src:
+      c: 0ffc53a0
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, Mar. 27, 1969: 1'
+        - 'w.gaulle-discours-et-messages-5 Mar. 27, 1969, toast to Mobutu: 2'
+        - 'w.gaulle-discours-et-messages-5 1969 n.20: 2'
     tags: [name:de-gaulle-charles, name:mobutu-joseph-d]
   - id: cal.1969-03-28.china-leadership
     when: Mar. 28
@@ -1481,7 +1560,7 @@ entries:
     date: '1969-03-28'
     thread: republican-party
     c: Eisenhower dies.
-    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology Mar. 30. Names: Eisenhower.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology Mar. 30. [[w.gaulle-discours-et-messages-5]], chronology, 1969. Names: Eisenhower.'
     tags: [name:eisenhower-dwight-d]
   - id: cal.1969-03-28.france
     when: Mar. 28
@@ -1587,7 +1666,7 @@ entries:
     thread: france
     also: [white-house]
     c: De Gaulle goes to Washington for Eisenhower's funeral, Mar. 30–31.
-    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Mar. 30–31, 1969. Names: de Gaulle, Eisenhower.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Mar. 30–31, 1969. [[w.gaulle-discours-et-messages-5]], chronology, 1969. Names: de Gaulle, Eisenhower.'
     tags: [name:de-gaulle-charles, name:eisenhower-dwight-d]
   - id: cal.1969-03-31.china-leadership
     when: Mar. 31

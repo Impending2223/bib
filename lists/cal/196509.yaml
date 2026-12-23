@@ -1557,6 +1557,13 @@ entries:
       - 1965-09-06T19:00Z
     time_band: evening
     time_zone: Asia/Damascus
+  - id: cal.1965-09-06.india-and-china-kashmir
+    when: Sept. 6
+    date: '1965-09-06'
+    thread: india-and-china-kashmir
+    also: [france, united-nations]
+    c: France joins a Security Council vote asking the Secretary-General to go to India and Pakistan to try to end the war.
+    n: '[[w.gaulle-discours-et-messages-vol]], 373 n.1.'
   - id: cal.1965-09-07.state-constitutions-tx
     when: Sept. 7
     date: '1965-09-07'
@@ -2182,14 +2189,15 @@ entries:
     when: Sept. 9
     date: '1965-09-09'
     thread: european-community
-    c: 'De Gaulle''s press conference: against the Commission and majority voting.{1} His themes also: the economic and social situation, international politics, the institutions and the President''s role.{2} By Ball''s later account, action against NATO is outlined that month.{3}'
-    n: '[FRUS 1964–68, XIII, doc. 134](https://history.state.gov/historicaldocuments/frus1964-68v13/d134). [[w.gaulle-discours-et-messages-vol]], xxv; [[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, Sept. 9, 1965. Check: the record. Check: that Ball''s "last September" is this press conference. See [[cal.1965-06-30.european-community]]. Names: de Gaulle.'
+    c: 'De Gaulle''s press conference: against the Commission and majority voting.{1} His themes also: the economic and social situation, international politics, the institutions and the President''s role.{2} By Ball''s later account, action against NATO is outlined that month.{3} Asked whether he will stand on Dec. 5, he answers that they will know within two months. On India and Pakistan: the conflict deplorable; the Secretary-General, on the spot, may bring a cease-fire, a provisional solution only. His answers cover the economy and the Fifth Plan, the Common Market, independence and NATO, cooperation abroad, Southeast Asia and the institutions.{4}'
+    n: '[FRUS 1964–68, XIII, doc. 134](https://history.state.gov/historicaldocuments/frus1964-68v13/d134). [[w.gaulle-discours-et-messages-vol]], xxv; [[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, Sept. 9, 1965. [[w.gaulle-discours-et-messages-vol]], 373. Check: the record. Check: that Ball''s "last September" is this press conference. See [[cal.1965-06-30.european-community]]. Names: de Gaulle.'
     src:
-      c: 22d379c9
+      c: 083309ff
       rows:
         - 'w.gaulle-discours-et-messages-vol xxv: 1'
         - 'w.gaulle-lettres-notes-et-carnets-2 Aide-mémoire chronologique, Sept. 9, 1965: 2'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v13/d134: 3'
+        - 'w.gaulle-discours-et-messages-vol 373: 4'
     tags: [name:de-gaulle-charles]
     short: de Gaulle against the Commission
     time_range:
@@ -2460,9 +2468,84 @@ entries:
     when: Sept. 9
     date: '1965-09-09'
     thread: france
-    c: Mitterrand announces his candidacy for President.
-    n: '[[w.gaulle-discours-et-messages-vol]], xxv. Names: Mitterrand.'
+    c: Mitterrand announces his candidacy for President.{1} His candidacy has the support of the Communist, Socialist, Radical and Unified Socialist parties and of the Convention of Republican Institutions, of which he is president.{2}
+    n: '[[w.gaulle-discours-et-messages-vol]], xxv; [[w.gaulle-discours-et-messages-vol]], 401 (headnote). Names: Mitterrand.'
+    src:
+      c: 9726c0c9
+      rows:
+        - 'w.gaulle-discours-et-messages-vol xxv: 1'
+        - 'w.gaulle-discours-et-messages-vol 401: 2'
     tags: [name:mitterrand-francois]
+  - id: cal.1965-09-09.economy-3
+    when: Sept. 9
+    date: '1965-09-09'
+    place: paris
+    thread: france
+    also: [economy]
+    part_of: cal.1965-09-09.european-community
+    c: 'Press conference, on the economy: the Fifth Plan (1966–70) prepared more thoroughly than ever; France, choosing open competition with precautions, to make its productive apparatus competitive by a vast investment: research, communications, technical and vocational training, motorways and telephones first; savings, not consumption, to be encouraged, enterprises concentrated; three High Committees of a very few members to be set up when the Plan begins.'
+    n: '[[w.gaulle-discours-et-messages-vol]], 374–76. Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
+  - id: cal.1965-09-09.european-community-2
+    when: Sept. 9
+    date: '1965-09-09'
+    place: paris
+    thread: european-community
+    also: [france, farm]
+    follows:
+      - cal.1965-09-09.economy-3
+    part_of: cal.1965-09-09.european-community
+    c: 'Press conference, on the Common Market crisis: at Brussels June 30 the partners balked on the farm financing regulation they had pledged; the Commission had sought a budget of its own of up to 20 billion new francs; majority voting from Jan. 1 and irremovable commissioners would override French sovereignty. France will join talks and may resume the negotiation once agriculture truly enters and supranational claims end; it opposes a federation, offering cooperating states toward a confederation.'
+    n: '[[w.gaulle-discours-et-messages-vol]], 377–81. The order: after [[cal.1965-09-09.economy-3]], the order of the questions as the volume prints them. Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
+  - id: cal.1965-09-09.europe-and-the-alliance
+    when: Sept. 9
+    date: '1965-09-09'
+    place: paris
+    thread: europe-and-the-alliance
+    also: [france, economy-gold, united-nations]
+    follows:
+      - cal.1965-09-09.european-community-2
+    part_of: cal.1965-09-09.european-community
+    c: 'Press conference, on independence: the Atlantic alliance kept while Europe''s defense needs it, but NATO''s "integration", which puts France''s fate in foreign hands, to end for France by 1969 at the latest; the Six united without losing free will; no currency privileged over gold; no armed U.N. action France disapproves to bind it. Those who would submit France to Moscow or merge it in an "Atlantic" federation are wrong; France is a people rising.'
+    n: '[[w.gaulle-discours-et-messages-vol]], 382–84. The order: after [[cal.1965-09-09.european-community-2]], the order of the questions as the volume prints them. Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
+  - id: cal.1965-09-09.france-2
+    when: Sept. 9
+    date: '1965-09-09'
+    place: paris
+    thread: france
+    also: [europe-and-the-alliance, foreign-aid, africa]
+    follows:
+      - cal.1965-09-09.europe-and-the-alliance
+    part_of: cal.1965-09-09.european-community
+    c: 'Press conference, on cooperation: France, free of its colonial holds, champions it, with accords with African states, Ruanda, Congo-Léopoldville, Cambodia and Laos, the latest Algeria''s oil; with Latin America, Mexico and Chile joining; with the East from Istanbul to Addis Ababa and Cairo to Kabul; the German treaty still largely virtual; ties with the East, Russia above all, and Romania''s Maurer visit; Poland''s Cyrankiewicz awaited; Europe from the Atlantic to the Urals to settle its problems, Germany first.'
+    n: '[[w.gaulle-discours-et-messages-vol]], 384–86. The order: after [[cal.1965-09-09.europe-and-the-alliance]], the order of the questions as the volume prints them. Names: de Gaulle, Maurer, Cyrankiewicz.'
+    tags: [name:de-gaulle-charles, name:maurer-ion-gheorghe, name:cyrankiewicz-jozef]
+  - id: cal.1965-09-09.vietnam-diplomacy
+    when: Sept. 9
+    date: '1965-09-09'
+    place: paris
+    thread: vietnam-diplomacy
+    also: [france, united-nations, china]
+    follows:
+      - cal.1965-09-09.france-2
+    part_of: cal.1965-09-09.european-community
+    c: 'Press conference, on Asia: the fighting will end only by relations, negotiation and a modus vivendi among China, France, America, Russia and Britain, after all foreign intervention ends and the zone is neutralized under control; not the way things go, so talk of French mediation is moonshine. The same five, founders of the United Nations and atomic powers, could make it the frame for developing the earth, though no chance now; France would help.'
+    n: '[[w.gaulle-discours-et-messages-vol]], 386–87. The order: after [[cal.1965-09-09.france-2]], the order of the questions as the volume prints them. Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
+  - id: cal.1965-09-09.france-3
+    when: Sept. 9
+    date: '1965-09-09'
+    place: paris
+    thread: france
+    also: [elections-1965]
+    follows:
+      - cal.1965-09-09.vietnam-diplomacy
+    part_of: cal.1965-09-09.european-community
+    c: 'Press conference, on the institutions: the President, chosen by the whole people, keystone of the regime, the parties'' system gone; "personal power" means he takes the decisions that fall to him, after consulting widely (302 Councils of Ministers, 420 restricted councils, about 600 hours with foreign leaders), and has used four referendums, one dissolution and Article 16; he has broadcast 30 addresses, held 12 press conferences and seen at least 15 million French. Within three months the country will say whether the new regime goes on.'
+    n: '[[w.gaulle-discours-et-messages-vol]], 388–92. The order: after [[cal.1965-09-09.vietnam-diplomacy]], the order of the questions as the volume prints them. Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
   - id: cal.1965-09-10.economy
     when: Sept. 10
     date: '1965-09-10'
@@ -6078,7 +6161,7 @@ entries:
     follows:
       - cal.1965-09-22.india-and-china-kashmir-2
     c: The India-Pakistan cease-fire takes effect, 6 p.m. Washington time, and is honored without incident.
-    n: '[FRUS 1964–68, XXV, doc. 223](https://history.state.gov/historicaldocuments/frus1964-68v25/d223) (the Situation Room to Johnson, Sept. 23, 7:10 a.m.: "honored without incident at 6:00 PM last evening"); [FRUS 1964–68, XXV, doc. 222](https://history.state.gov/historicaldocuments/frus1964-68v25/d222) (the deadline extended to "6:00 PM today"). [[w.gaulle-discours-et-messages-vol]], xxv; [[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, Sept. 22, 1965. [[w.gaulle-discours-et-messages-5]], 1967 n.85. See [[cal.1965-09-20.india-and-china]].'
+    n: '[FRUS 1964–68, XXV, doc. 223](https://history.state.gov/historicaldocuments/frus1964-68v25/d223) (the Situation Room to Johnson, Sept. 23, 7:10 a.m.: "honored without incident at 6:00 PM last evening"); [FRUS 1964–68, XXV, doc. 222](https://history.state.gov/historicaldocuments/frus1964-68v25/d222) (the deadline extended to "6:00 PM today"). [[w.gaulle-discours-et-messages-vol]], xxv; [[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, Sept. 22, 1965. [[w.gaulle-discours-et-messages-5]], 1967 n.85; [[w.gaulle-discours-et-messages-vol]], 373 n.1. See [[cal.1965-09-20.india-and-china]].'
     tags: [ok:fields-place]
     time_zone: America/New_York
   - id: cal.1965-09-22.taiwan
@@ -8811,6 +8894,11 @@ entries:
     place: paris
     thread: poland
     also: [france]
-    c: Cyrankiewicz, Poland's Prime Minister, on an official visit to France.
-    n: '[[w.gaulle-discours-et-messages-5]], Sept. 6, 1967, reply to Ochab''s toast, and 1967 n.71. Names: Cyrankiewicz.'
-    tags: [name:cyrankiewicz-jozef]
+    c: 'Cyrankiewicz, Poland''s Prime Minister, on an official visit to France.{1} De Gaulle''s toast, Sept. 11: whatever the difference of systems, France and Poland see each other as they are; France ready to develop their cooperation now and later, for Europe and world peace.{2}'
+    n: '[[w.gaulle-discours-et-messages-5]], Sept. 6, 1967, reply to Ochab''s toast, and 1967 n.71. [[w.gaulle-discours-et-messages-vol]], 393–94. Names: Cyrankiewicz, de Gaulle.'
+    src:
+      c: 68ee3c73
+      rows:
+        - 'w.gaulle-discours-et-messages-5 Sept. 6, 1967, reply to Ochab''s toast, and 1967 n.71: 1'
+        - 'w.gaulle-discours-et-messages-vol 393–94: 2'
+    tags: [name:cyrankiewicz-jozef, name:de-gaulle-charles]

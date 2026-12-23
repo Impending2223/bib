@@ -3900,3 +3900,28 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - Adenauer, *Briefe 1959-1961*, 76-77 and 299; *Chruschtschows Westpolitik*, III, 314-355; *Ulbricht, Chruschtschow und die Mauer*, 93-94.
 - DDF 1961, II, 242-262, and FRUS 1961-63, XIV, docs. 95-97: the French and American records of the Aug. 5-6 meetings (cal.1961-08-05.berlin-and-vienna).
 - DzD IV/6, 1503 and 1529: the East Berlin decision of Aug. 4 and order of Aug. 9 (cal.1961-08-09.east-germany).
+
+## De Gaulle, Discours et messages, vol. 5, the year 1969 (discours-5-1969, Sonnet reader, merged Dec. 23, 2026; notes/book-checks/discours-5-1969-sonnet.md)
+
+- The toasts and speeches de Gaulle answers (Parodi, Bertoli, Nixon's replies): the volume gives none of their words.
+- *La Nation*, Feb. 27, 1969; the Council of Ministers' communiqué of Mar. 19; the Council of State's opinion on the referendum bill: registered, not held (`cal.1969-02-27.france-2`, `cal.1969-03-19.france-2`, `cal.1969-03-17.france`).
+- The president of the Franco-Soviet Grand Commission: the editor gives "M. Kirriline" (n.3), no first name (`cal.1969-01-07.france`).
+- The offices of Brezhnev, Kosygin and Podgorny (n.5): not dated by the editor.
+- Boganda and Dacko preceded Bokassa as President of the Central African Republic (n.16): no date given (`cal.1969-02-11.africa`).
+- Threads wanting: Mauritius and the Central African Republic; their entries are filed under `africa`.
+
+## De Gaulle, Discours et messages, vol. IV, 1965 (discours-4-1965, Sonnet reader, merged Dec. 23, 2026; notes/book-checks/discours-4-1965-sonnet.md)
+
+- The Vienna conference on color television: its date and outcome (p. 349 n.1; `cal.1965-03-22.soviet-union`).
+- The adjustment of the Common Market crisis in spring 1966 (p. 381 n.1), for the 1966 reader.
+
+## Documents diplomatiques français 1960, tome I, nos. 208-220 (ddf-1960-1i, Sonnet reader, merged Dec. 23, 2026; notes/book-checks/ddf-1960-1i-sonnet.md)
+### Records not yet read
+- Department of State *Bulletin*: the text of the statement of May 7 (cal.1960-05-07.soviet-union-u2-6).
+- The unprinted papers the notes name (Moscow 693-703, 1874-1879 and 1908-1911; Addis Ababa 338-341 and the Imperial Palace memorandum; the BERCON TRI-D papers, Bonn dispatch 773 and the 1959 airlift plans) are rows of the run's witness file.
+- The Commission's papers: who issued the May 2 note (cal.1960-05-02.european-community).
+- NATO: the date and record of the February meeting (cal.1960-02.europe-and-the-alliance-4).
+- Raoul-Duval's comments on the May 12 talk, promised for a later telegram (cal.1960-05-12.tunisia).
+### Dates and facts to settle
+- The date of the Franco-Ethiopian port and railway accord (no. 210, 606 n.2; cal.1960-05-11.somalia).
+- The Somali premier's name at Mogadishu (cal.1960-04-23.somalia).
