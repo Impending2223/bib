@@ -8,6 +8,7 @@ STYLE (keep it):
  2. One id given on the two branches to two events (an entry whose line is in conflict and has no base): both stand.
     Ours keeps the id; theirs takes the next number no id or alias has, and what their branch wrote to that id (links, `follows:`,
     witnesses, patches, notes) is changed with it. A flagged pair may still be one event: `./bib dupes` tells.
+    A thread made on both is one thread, our row standing.
  3. An entry both sides changed (its conflict has a base) is left for a person.
 """
 import glob
@@ -76,6 +77,10 @@ def split_ids(theirs):
             o, t = block(git("show", f"HEAD:{f}"), i), block(git("show", f"{theirs}:{f}"), i)
             if not o or not t:
                 print("by hand:", i)
+                continue
+            if i.startswith("cal.thread."):
+                s = s.replace(block(s, i), o)
+                print("one thread, our row:", i)
                 continue
             stem, n = re.sub(r"(?<=[a-z])-\d{1,2}$", "", i), 2
             while f"{stem}-{n}" in ids:
