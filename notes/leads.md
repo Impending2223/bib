@@ -3784,3 +3784,9 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - XXXIII, docs. 75 and 80, and Mosher and Harr, *Programming Systems and Foreign Affairs Leadership*, 146-57, on the Hitch Committee: `cal.1966-06.transition-and-staff`.
 - XXX, doc. 142, to which doc. 138 n.3 sends for Cline's own account of the talk with Chiang: `cal.1966-04-05.taiwan`.
 - XXII, docs. 124 and 126, the Shah's and Johnson's letters that doc. 128 sends to: `cal.1966-04-07.middle-east-iran-arms`.
+## Akten zur Auswärtigen Politik 1962, docs. 1-13 (aapd-1962-r01, Sonnet and Haiku readers, merged Dec. 23, 2026)
+- Kroll, *Lebenserinnerungen*, 525-27, 537 f. (quoted in docs. 2 and 9), for Kroll's talks of Nov. 9 and Dec. 1961: `cal.1961-11-09.berlin-and-vienna`, `cal.1961-12-27.berlin-and-vienna`.
+- FRUS 1961-63, XIV, 692 f. (Adenauer to Dowling, Dec. 18, 1961) and 727 (Rusk, Jan. 5, 1962), cited by the volume, not read: `cal.1961-12-18.west-germany-2`, `cal.1962-01-05.berlin-and-vienna-5`.
+- Saliger's undated note on Smirnov's remarks of Dec. 19 (no. 1, 4 n.4), VS-Bd. 318 A: `cal.1961-12-19.west-germany`.
+- The Soviet memorandum of Dec. 27, its text (DzD IV/7, 1211-22).
+- Carstens, Drahterlass Nr. 4, Jan. 2, 1962 (no. 5, 48 n.4): content not printed, no entry yet; VS-Bd. 3489.

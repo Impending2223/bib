@@ -1809,8 +1809,13 @@ entries:
     place: brussels
     thread: european-community
     also: [britain]
-    c: Negotiations on Britain's entry into the Common Market open at Brussels.
-    n: '[[w.gaulle-discours-et-messages-vol]], 54 n.2, 68 n.1.'
+    c: Negotiations on Britain's entry into the Common Market open at Brussels.{1} Ministers' rounds on Nov. 9–10 and Dec. 8 draw up a work program and take up the common external tariff and the Commonwealth.{2}
+    n: '[[w.gaulle-discours-et-messages-vol]], 54 n.2, 68 n.1; [[w.akten-zur-auswartigen-politik]], no. 11, 85 n.73.'
+    src:
+      c: 66dfa399
+      rows:
+        - 'w.gaulle-discours-et-messages-vol 54 n.2, 68 n.1: 1'
+        - 'w.akten-zur-auswartigen-politik no. 11, 85 n.73: 2'
   - id: cal.1961-11-08.law-of-the-sea
     when: Nov. 8
     date: '1961-11-08'
@@ -1975,13 +1980,14 @@ entries:
     date: '1961-11-09'
     thread: berlin-and-vienna
     also: [soviet-union]
-    c: 'Khrushchev to Kroll, the West German Ambassador, of the tanks at Checkpoint Charlie: "I knew Kennedy was looking for a way to back down. I decided therefore that if I removed my tanks first, then he would follow suit; [and] he did."'
-    n: '[[w.fursenko-khrushchevs-cold-war]], 404 and n.72. To check: Khrushchev and Kroll, Nov. 9, 1961, APRF (cited by [[w.fursenko-khrushchevs-cold-war]], 404 n.72). See [[cal.1961-10-27.berlin-and-vienna]]. Names: Khrushchev, Kroll, Kennedy.'
+    c: 'Khrushchev to Kroll, the West German Ambassador, of the tanks at Checkpoint Charlie: "I knew Kennedy was looking for a way to back down. I decided therefore that if I removed my tanks first, then he would follow suit; [and] he did."{1} Kroll puts to him, as his own view: a Berlin accord of the Soviets and the three Western powers securing the city''s freedom, viability and their presence, a Soviet-zone pledge to observe it, technical talks of West Berlin with the zone, a four-power agreement to negotiate on a peace treaty and disarmament, and an end to the propaganda war. Khrushchev calls it constructive and practical, favors a NATO–Warsaw Pact non-aggression treaty and would withdraw Soviet forces from the GDR, Poland and Hungary if American forces go home or at least leave the Federal Republic.{2}'
+    n: '[[w.fursenko-khrushchevs-cold-war]], 404 and n.72; [[w.akten-zur-auswartigen-politik]], no. 9, 59–60 n.4. To check: Khrushchev and Kroll, Nov. 9, 1961, APRF (cited by [[w.fursenko-khrushchevs-cold-war]], 404 n.72). See [[cal.1961-10-27.berlin-and-vienna]]. Names: Khrushchev, Kroll, Kennedy.'
     src:
-      c: 02586c5a
+      c: 100ac93d
       rows:
-        - 'w.fursenko-khrushchevs-cold-war 404 and n.72: all'
-        - 'via w.fursenko-khrushchevs-cold-war 404 n.72: all'
+        - 'w.fursenko-khrushchevs-cold-war 404 and n.72: 1'
+        - 'via w.fursenko-khrushchevs-cold-war 404 n.72: 1'
+        - 'w.akten-zur-auswartigen-politik no. 9, 59–60 n.4: 2'
     tags: [name:khrushchev-nikita-s, name:kroll-hans-s, name:kennedy-john-f, vis:only:ussr+de]
     time_range:
       - 1961-11-09T06:00Z
@@ -2883,6 +2889,15 @@ entries:
     also: [italy]
     c: The Italian Communist Party's Central Committee, after a lively debate on the 22nd Congress, adopts a resolution with a certain partiality for the Soviet line and the CPSU.
     n: '[[w.watt-survey-of-international-affairs]], 280.'
+  - id: cal.1961-11-14.berlin-and-vienna-2
+    when: Nov. 14
+    date: '1961-11-14'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [west-germany]
+    c: Kroll is in Bonn Nov. 14–20 for talks with Adenauer. Kroll tells Adenauer at Bonn that he passed Khrushchev's word that the Wall might vanish to Dejean, Roberts and Thompson; Thompson answered "We will never take up talks about the Wall with Khrushchev", lest Washington have to negotiate another way of stopping the refugees. Adenauer asks if the Americans want the Wall to stand; Kroll says yes.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 3, 18 n.14 and no. 9, 61 n.15. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Adenauer, Dejean, Khrushchev, Kroll, Roberts, Thompson.'
+    tags: [name:kroll-hans-s, name:adenauer-konrad, name:thompson-llewellyn-e, name:dejean-maurice, name:roberts-frank-l, name:khrushchev-nikita-s]
   - id: cal.1961-11-15.vietnam
     when: Nov. 15
     date: '1961-11-15'
@@ -3710,6 +3725,14 @@ entries:
     c: 'Zhou Enlai 周恩來 reports in Peking to Central Committee leaders and to Party leaders above a set rank in the Peking municipal organs on the CPSU''s 22nd Congress. Khrushchev and his core could not accept the defeat of the Moscow struggle of 1960 and try to replace the Moscow documents with the views of the 20th Congress. The line: "point at the mulberry, curse the locust" (Albania, Stalin and the anti-party group for the mulberry; China for the locust); the roots of revisionism at home, a high-salary stratum and the well-off peasants. The talk is recorded; the tape goes to the provinces, to be heard by Party secretaries of county committees and above.'
     n: '[[w.qian-xiangli-lishi-de-bianju]], 256, 260, 291. Made public: [[w.qian-xiangli-lishi-de-bianju]], 256, 260 (2008). Names: Zhou Enlai.'
     tags: [polity:prc, vis:only:prc, name:zhou-enlai, a:place:peking, a:place:moscow, a:polity:al, a:polity:prc]
+  - id: cal.1961-11-19.west-germany
+    when: Nov. 19–22
+    date: '1961-11-19'
+    place: washington
+    thread: west-germany
+    c: Adenauer is in Washington Nov. 19–22, with Schröder and Strauss, and talks with Kennedy alone on Nov. 20 and 21.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 3, 23 n.40 and no. 11, 75 n.33. Names: Adenauer, Kennedy, Schröder, Strauss.'
+    tags: [name:adenauer-konrad, name:schroder-gerhard, name:strauss-franz-josef, name:kennedy-john-f]
   - id: cal.1961-11-20.europe-and-the-alliance-turkey
     when: Nov. 20
     date: '1961-11-20'
@@ -4076,6 +4099,20 @@ entries:
     n: '[[w.watt-survey-of-international-affairs]], 283 and n.3 (Documents, 1962, No. 166; Nehru''s statement dated Nov. 20 by the Survey). See cal.1961-11-20.south-asia. Names: Ajoy Ghosh, Nehru.'
     tags: [name:ajoy-ghosh, name:ghosh, name:nehru-jawaharlal]
     aliases: [cal.1961-11-21.south-asia-2]
+  - id: cal.1961-11-21.europe-and-the-alliance
+    when: Nov. 21
+    date: '1961-11-21'
+    place: washington
+    thread: europe-and-the-alliance
+    also: [west-germany]
+    c: A briefing on the balance of forces of NATO and the USSR is held for Adenauer at Washington in the afternoon.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 11, 79 n.54. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Adenauer.'
+    tags: [name:adenauer-konrad]
+    time_range:
+      - 1961-11-21T17:00Z
+      - 1961-11-21T23:00Z
+    time_band: afternoon
+    time_zone: America/New_York
   - id: cal.1961-11-22.vietnam
     when: Nov. 22
     date: '1961-11-22'
@@ -4709,6 +4746,13 @@ entries:
       - 1961-11-24T10:00Z
     time_band: afternoon
     time_zone: Asia/Shanghai
+  - id: cal.1961-11-24.france
+    when: Nov. 24–25
+    date: '1961-11-24'
+    thread: france
+    c: Macmillan and de Gaulle meet at Birch Grove, Nov. 24–25; de Gaulle had asked that the visit be personal.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 11, 75 and n.33. Names: de Gaulle, Macmillan. Check: the place (Birch Grove).'
+    tags: [name:macmillan-harold, name:de-gaulle-charles]
   - id: cal.1961-11-25.berlin-and-vienna
     when: Nov. 25
     date: '1961-11-25'
@@ -4717,7 +4761,7 @@ entries:
     thread: berlin-and-vienna
     also: [soviet-union]
     c: Adzhubei, Khrushchev's son-in-law, interviews Kennedy at Hyannis Port.{1} *Izvestia* prints it whole, Nov. 28.{2} Adzhubei then holds a press conference.{3} By Alphand, he was "exuberant and rather boastful" in the talk, reciting old records of Soviet propaganda on the USSR's strength.{4} Kennedy there speaks to Adzhubei of fifteen years of peace after a Berlin settlement.{5}
-    n: 'Transcript of Interview With the President by Aleksei Adzhubei, Editor of Izvestia, [1961 Pub. Papers 741](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=799) (Nov. 25, 1961). [[w.sorensen-kennedy]], 556–57; [[w.fursenko-khrushchevs-cold-war]], 417, 419 (asked in September, the interview put off by the Kremlin to late November; Kennedy raises the recognition of the GDR, to Adenauer''s fury); [[w.salinger-with-kennedy]], 202–06 (the interview at Hyannis Port, 10:20 a.m., two hours; Adzhubei''s cable of Nov. 28; printed that day in the Moscow edition of *Izvestia*, in full but for one remark of Adzhubei''s own, changed); [[w.macfarquhar-origins-of-the-cultural]], III, 130 (the Adzhubei interview; the Chinese reaction); [[w.ddf-1962]], I, no. 19, 46 n.1. [[w.ddf-1962]], I, no. 27, 64 n.2. [[w.ddf-1962]], I, no. 19, 46. To check: [[w.beschloss-crisis-years]], 317–19, 335–36, 342–46 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 130 n.66); Washington telegram 640, Jan. 31, 1962 (cited by [[w.ddf-1962]], I, no. 27, 64 n.2). See [[cal.1961-06-03.berlin-and-vienna]]. Names: Adzhubei, Khrushchev, Alphand.'
+    n: 'Transcript of Interview With the President by Aleksei Adzhubei, Editor of Izvestia, [1961 Pub. Papers 741](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=799) (Nov. 25, 1961). [[w.sorensen-kennedy]], 556–57; [[w.fursenko-khrushchevs-cold-war]], 417, 419 (asked in September, the interview put off by the Kremlin to late November; Kennedy raises the recognition of the GDR, to Adenauer''s fury); [[w.salinger-with-kennedy]], 202–06 (the interview at Hyannis Port, 10:20 a.m., two hours; Adzhubei''s cable of Nov. 28; printed that day in the Moscow edition of *Izvestia*, in full but for one remark of Adzhubei''s own, changed); [[w.macfarquhar-origins-of-the-cultural]], III, 130 (the Adzhubei interview; the Chinese reaction); [[w.ddf-1962]], I, no. 19, 46 n.1. [[w.ddf-1962]], I, no. 27, 64 n.2. [[w.ddf-1962]], I, no. 19, 46. [[w.akten-zur-auswartigen-politik]], no. 13, 98 n.14. To check: [[w.beschloss-crisis-years]], 317–19, 335–36, 342–46 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 130 n.66); Washington telegram 640, Jan. 31, 1962 (cited by [[w.ddf-1962]], I, no. 27, 64 n.2). See [[cal.1961-06-03.berlin-and-vienna]]. Names: Adzhubei, Khrushchev, Alphand.'
     src:
       c: e501ec27
       rows:
@@ -4730,6 +4774,7 @@ entries:
         - 'w.ddf-1962 I, no. 19, 46 n.1: 3'
         - 'w.ddf-1962 I, no. 27, 64 n.2: 4'
         - 'w.ddf-1962 I, no. 19, 46: 5'
+        - 'w.akten-zur-auswartigen-politik no. 13, 98 n.14: 1, 2, 3, 4, 5'
     tags: [name:khrushchev-nikita-s, name:kennedy-john-f, name:adzhubei-aleksei, a:place:hyannis-port, name:alphand-herve]
     variants:
       - unit: '2'
@@ -5139,6 +5184,22 @@ entries:
       title: Commentary
       text:
         - 'Jackson (1973): the *Times* disregarded that it had been an active publicist of the missile gap ([[w.jackson-allen-welsh-dulles-vol-5]], 134).'
+  - id: cal.1961-11-27.european-community
+    when: Nov. 27
+    date: '1961-11-27'
+    place: bonn
+    thread: european-community
+    also: [trade]
+    c: Jansen notes that at Brussels, Nov. 22–24, the British would solve the Commonwealth problem by an almost complete association with the EEC, Canada, Australia and New Zealand apart with trade rules of their own; associating the Asian states would turn it into a vast free-trade area and endanger it.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 11, 85 n.74. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Jansen.'
+    tags: [name:josef-jansen]
+  - id: cal.1961-11-27.europe-and-the-alliance
+    when: Nov. 27–28
+    date: '1961-11-27'
+    place: bonn
+    thread: europe-and-the-alliance
+    c: Britain asks the Federal Republic, Nov. 27–28, to offset the foreign-exchange cost of British forces stationed there.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 11, 86 n.79. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Check: who presented the request.'
   - id: cal.1961-11-28.transition-and-staff
     when: Nov. 28
     date: '1961-11-28'
@@ -5310,6 +5371,14 @@ entries:
       - cal.1961-11-14.communist-parties-abroad
     c: A second resolution of the Italian Communist Party, presented in the name of its Secretariat and printed in L'Unità, supersedes that of Nov. 14 and more faithfully reflects the dissent in the party.
     n: '[[w.watt-survey-of-international-affairs]], 280 and n.3. See [[cal.1961-11-14.communist-parties-abroad]]. Check: the place.'
+  - id: cal.1961-11-28.west-germany
+    when: Nov. 28
+    date: '1961-11-28'
+    place: washington
+    thread: west-germany
+    c: Kennedy writes Adenauer that he has had no conversation so good since taking office.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 3, 23 and n.42. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Adenauer, Kennedy. Check: the text of the letter (FRUS 1961–63, XIV, 637 f.).'
+    tags: [name:kennedy-john-f, name:adenauer-konrad]
   - id: cal.1961-11-28.africa-algeria-morocco
     when: Nov. 28
     date: '1961-11-28'
@@ -6350,3 +6419,17 @@ entries:
     c: Kennedy and Mrs. Kennedy are to see Ayub in November.
     n: 'Telegram from the Department of State to the Embassy in Pakistan, [FRUS 1961–63, XIX, doc. 10](https://history.state.gov/historicaldocuments/frus1961-63v19/d10) (Kennedy''s letter, para. 5) Made public: FRUS 1961–63, XIX (1996). See [[cal.1961-03-11.south-asia]]. Names: Kennedy, Ayub. Check: that the meeting took place as planned, and where; Kennedy''s letter says only "to seeing you in November".'
     tags: [name:kennedy-john-f, name:ayub-khan-mohammad]
+  - id: cal.1961-11-30.berlin-and-vienna
+    when: Nov. 30
+    date: '1961-11-30'
+    place: washington
+    thread: berlin-and-vienna
+    also: [west-germany]
+    c: The Draft Charter of the International Access Authority for Berlin, revised after talks in the Washington ambassadorial group.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 5, 49 n.9. Made public: [[w.akten-zur-auswartigen-politik]] (2010).'
+  - id: cal.1961-11.south-asia-2
+    when: Nov.
+    date: 1961-11
+    thread: india
+    c: Shots are fired at Indian ships in the sea off Goa.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 3, 20 n.27. Check: by whom and the day. Check: the place.'

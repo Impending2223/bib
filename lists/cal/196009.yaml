@@ -8155,6 +8155,47 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v07p1/d267: 1'
         - 'w.aapd-1961 no. 56, 245 n.39: 2'
     tags: [ok:fields-place, name:norstad-lauris, name:adenauer-konrad, name:stikker-dirk-u]
+    conflict:
+      - field: c
+        ours: Norstad lunches with Adenauer and talks with him four hours on trends and problems in NATO. Norstad sets out his ideas on arming NATO with nuclear weapons, with Adenauer present, at the house of the Dutch NATO ambassador, Stikker, in Menaggio.
+        theirs: Norstad lunches with Adenauer and talks with him four hours on trends and problems in NATO. At Stikker's house at Menaggio he sets out, Adenauer present, his ideas on arming NATO with atomic weapons.
+        base: Norstad lunches with Adenauer and talks with him four hours on trends and problems in NATO.
+        from: git merge lists/cal/196009.yaml
+      - field: cuts
+        ours:
+          -
+            - 91
+            - '1'
+          -
+            - 243
+            - '2'
+        theirs:
+          -
+            - 91
+            - '1'
+          -
+            - 199
+            - '2'
+        base: null
+        from: git merge lists/cal/196009.yaml
+      - field: n
+        ours: '[FRUS 1958–60, VII, pt. 1, doc. 267](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d267) n.1 (telegram 1024 from Paris, Sept. 10, a summary; Central Files 375/9–1060; Norstad reported orally to the President Sept. 12). [[w.aapd-1961]], no. 56, 245 n.39. Made public: FRUS 1958–60, VII, pt. 1 (1993). See [[cal.1960-08-03.europe-and-the-alliance-2]]. Names: Norstad, Adenauer, Stikker. Check: where.'
+        theirs: '[FRUS 1958–60, VII, pt. 1, doc. 267](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d267) n.1 (telegram 1024 from Paris, Sept. 10, a summary; Central Files 375/9–1060; Norstad reported orally to the President Sept. 12). [[w.akten-zur-auswartigen-politik]], no. 11, 87 n.83. Made public: FRUS 1958–60, VII, pt. 1 (1993). See [[cal.1960-08-03.europe-and-the-alliance-2]]. Names: Norstad, Adenauer, Stikker. Check: where.'
+        base: '[FRUS 1958–60, VII, pt. 1, doc. 267](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d267) n.1 (telegram 1024 from Paris, Sept. 10, a summary; Central Files 375/9–1060; Norstad reported orally to the President Sept. 12). Made public: FRUS 1958–60, VII, pt. 1 (1993). See [[cal.1960-08-03.europe-and-the-alliance-2]]. Names: Norstad, Adenauer. Check: where.'
+        from: git merge lists/cal/196009.yaml
+      - field: src
+        ours:
+          c: 828edd99
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v07p1/d267: 1'
+            - 'w.aapd-1961 no. 56, 245 n.39: 2'
+        theirs:
+          c: 353df574
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v07p1/d267: 1'
+            - 'w.akten-zur-auswartigen-politik no. 11, 87 n.83: 2'
+        base: null
+        from: git merge lists/cal/196009.yaml
   - id: cal.1960-09-09.defense
     when: Sept. 9
     date: '1960-09-09'
@@ -9973,7 +10014,7 @@ entries:
     thread: europe-and-the-alliance
     also: [france]
     c: 'Norstad and Bowie report to Eisenhower, Goodpaster present. Bowie''s NATO study: more conventional strength; no limited nuclear war in Europe; a sea-based, Polaris-type deterrent; national deterrents would be catastrophic. Norstad: the dispute over tactical nuclear weapons is one of degree; turn an agreed number over to NATO, title passing, and build a mobile missile half Polaris''s weight as a command reserve in Europe. Eisenhower favors a multilateral answer, but De Gaulle will obstruct; Congress and the 1954 law bind him, he cannot delegate authority to use atomic weapons to an allied officer, and Polaris submarines are years off. De Gaulle wants a three-power directorate; Bowie opposes special status. Eisenhower will send De Gaulle another suggestion.'
-    n: '[FRUS 1958–60, VII, pt. 1, doc. 267](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d267) (memorandum of conference by Goodpaster, Sept. 16; Top Secret; Eisenhower Library, Whitman File, DDE Diaries). Made public: FRUS 1958–60, VII, pt. 1 (1993). See [[cal.1960-08-16.europe-and-the-alliance-2]]; [[cal.1960-08-25.europe-and-the-alliance]]. Names: Norstad, Bowie, Eisenhower, Goodpaster, De Gaulle. Check: place and hour.'
+    n: '[FRUS 1958–60, VII, pt. 1, doc. 267](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d267) (memorandum of conference by Goodpaster, Sept. 16; Top Secret; Eisenhower Library, Whitman File, DDE Diaries). [[w.akten-zur-auswartigen-politik]], no. 11, 87 n.83. Made public: FRUS 1958–60, VII, pt. 1 (1993). See [[cal.1960-08-16.europe-and-the-alliance-2]]; [[cal.1960-08-25.europe-and-the-alliance]]. Names: Norstad, Bowie, Eisenhower, Goodpaster, De Gaulle. Check: place and hour.'
     tags: [name:norstad-lauris, name:bowie-robert-r, name:eisenhower-dwight-d, name:goodpaster-andrew-j, name:de-gaulle-charles]
   - id: cal.1960-09-12.congo-6
     when: Sept. 12
