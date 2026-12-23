@@ -2615,3 +2615,20 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - The Encyclopedia of Alabama's claim of a federal threat to move Marshall: no official record seen.
 - The date of Johnson's directive behind `cal.1963-06-18.civil-rights-the-executive`.
 - Cummings's later founding of the Huntsville-Madison County Community Action Committee (Dunar and Waring, 131 n.19; year not given).
+
+## Names' Checks, Jan. 1-10, 1960 (names-checks-1, merged Dec. 23, 2026)
+
+### Sources not reached
+
+- cal.1960-01-06.south-asia: the ministers' names rest on the English Wikipedia list; a dated list (Hansard, Ceylon *Daily News*) still needed.
+- cal.1960-01-01.japan-and-korea-treaty: readings of 大山柳子 and 神田朝乃; the National Diet Library authority file.
+- cal.1960-01-10.space-2: readings of 友田正信 and 井口潔; Japanese Wikipedia or the authority file.
+- cal.1960-01-07.cuba-4: 古巴劳工联合会 is presumably the Confederación de Trabajadores de Cuba; not read.
+- cal.1960-01-06.china-agriculture-17: the county printed 西礼县; a Gansu gazetteer.
+- cal.1960-01-06.soviet-union-9: U Chan Tun Aung as Burma's Foreign Minister; no page reached.
+- cal.1960-01-06.japan-2: that Toki Zenmaro headed the Japanese linguistic society and the delegation; a source of the span or a Japanese reference work. cal.1960-03.japan-2 still writes "Toki 土岐".
+- cal.1960-01-10.congress: the given names of the House study group's other members beyond Kelly; the Committee's report or roster.
+
+### Units not yet compared
+
+- The whole items behind the entries of names-checks-1 were read only around the names (C1, C5).
