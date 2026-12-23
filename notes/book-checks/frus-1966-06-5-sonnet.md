@@ -61,3 +61,10 @@ The graver faults:
 - XIV, 162: Bator's own judgment (a forward step) was given as State's.
 - IV, 163; XXI, 14; XXXIV, 86: substance held in a cite's parenthesis or in lines far past 100 words; split.
 - XIII, 180 names the US-France cooperation agreement of July 27, 1961; a search of the tree found no entry telling it. The id cal.1961-07-27.france is claimed by the lnc-09-1961 reading; whether it tells the agreement is not checked.
+
+## Merged, Dec. 23, 2026
+
+- Folded into entries in the tree: the Lucet talk (cal.1966-06-06.france-2), the June 15 desalting meeting (cal.1966-06-15.israel), Shahi's demarche (cal.1966-06-07.pakistan); the 19-cent cocoa compromise was told on June 21 (cal.1966-06-21.trade), the instruction added there.
+- Added: cal.1961-07-27.france-2, the US-French cooperation agreement XIII, 180 names.
+- SEATO entries now under `seato`: cal.1966-06-23.seato, cal.1966-06-23.seato-2, cal.1966-06-27.seato; the ANZUS entry stays cal.1966-06-30.australia-new-zealand. The ids in the section above are the earlier ones.
+

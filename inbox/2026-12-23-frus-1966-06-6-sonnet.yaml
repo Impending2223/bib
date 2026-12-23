@@ -486,7 +486,7 @@ ops:
       time: 1966-06-29T20:00Z
       time_zone: America/New_York
       c: 'Holt and McNamara on Britain. A possible British public refusal to sell the United States or Australia munitions for Vietnam, though none are needed now, would leave America seeming to go it alone, harder to justify at home; McNamara wants wider support. Holt: parliamentary troubles have probably colored British acts; he "jumped Healey in Canberra" and will keep at them; the British fear backing corrupt governments and a drain that would bar being a "big European power"; it is Australia''s first war without them. McNaughton wonders how far Labour''s left and "Europe-First" group move Wilson.'
-      n: '[FRUS 1964–68, XXVII, doc. 15](https://history.state.gov/historicaldocuments/frus1964-68v27/d15) (para. 3). Holt on Australia "the first time at fighting without the British"; McNaughton wondered how far Labour''s left and "Europe-First Group" moved Wilson; the Wilson statement showed displeasure with bombing near populated areas but added two paragraphs backing U.S. policy. Made public: FRUS 1964–68, XXVII (2000). Names: Holt, McNamara, Healey, McNaughton, Wilson.'
+      n: '[FRUS 1964–68, XXVII, doc. 15](https://history.state.gov/historicaldocuments/frus1964-68v27/d15) (para. 3). Holt on Made public: FRUS 1964–68, XXVII (2000). Names: Holt, McNamara, Healey, McNaughton, Wilson.'
       tags:
       - name:holt-harold-e
       - name:mcnamara-robert-s
@@ -619,32 +619,6 @@ ops:
       tags:
       - name:holt-harold-e
       - name:ball-george-w
-- add:
-    entry:
-      id: cal.1966-06-27.australia-new-zealand-5
-      when: June 27–29
-      date: '1966-06-27'
-      thread: australia-new-zealand
-      also:
-      - vietnam-diplomacy
-      place: canberra
-      c: The SEATO Council meets at Canberra before the ANZUS Council.
-      n: '[FRUS 1964–68, XXVII, doc. 16](https://history.state.gov/historicaldocuments/frus1964-68v27/d16). Doc. 17 heads it June 27–28; doc. 16 has June 27–29. Made public: FRUS 1964–68, XXVII (2000). See [[cal.1966-06-28.vietnam]]. Check: whether it ended June 28 or 29.'
-- add:
-    entry:
-      id: cal.1966-06-30.australia-new-zealand-2
-      when: June 30–July 1
-      date: '1966-06-30'
-      thread: australia-new-zealand
-      place: canberra
-      follows:
-      - cal.1966-06-27.australia-new-zealand-5
-      c: 'The fifteenth ANZUS Council holds its annual meeting at Canberra: Rusk heads the American delegation, Holyoake New Zealand''s, Hasluck Australia''s.'
-      n: '[FRUS 1964–68, XXVII, doc. 16](https://history.state.gov/historicaldocuments/frus1964-68v27/d16). Notes on the meeting are in airgram A–2 from Canberra, July 8 (Central Files, DEF 4 ANZUS). Made public: FRUS 1964–68, XXVII (2000). To check: airgram A–2 from Canberra, July 8, 1966, Central Files, DEF 4 ANZUS; verbatim records, S/S-Conference Files, Lot 67 D 305, CF 45 (cited by FRUS 1964–68, XXVII, doc. 16); Rusk’s report to Johnson and Ball, doc. 76. Names: Rusk, Holyoake, Hasluck.'
-      tags:
-      - name:rusk-dean
-      - name:holyoake-keith
-      - name:hasluck-paul-m-c
 - add:
     entry:
       id: cal.1966-06-30.australia-new-zealand-3
@@ -1785,3 +1759,35 @@ ops:
     add:
     - cal.1966-07-13.australia-new-zealand
     basis: the note has them leave at 6:52 for the Sequoia (FRUS 1964–68, XXVII, doc. 18)
+- cite:
+    id: cal.1966-06-27.seato
+    item: '[FRUS 1964–68, XXVII, doc. 16](https://history.state.gov/historicaldocuments/frus1964-68v27/d16)'
+- check:
+    id: cal.1966-06-27.seato
+    text: 'Check: whether it ended June 28 or 29; FRUS 1964–68, XXVII, doc. 17, heads it June 27–28, doc. 16 June 27–29.'
+- also:
+    id: cal.1966-06-27.seato
+    add:
+    - vietnam-diplomacy
+- edit:
+    id: cal.1966-06-30.australia-new-zealand
+    base: 196ee41f
+    kind: correct
+    set:
+      c: 'The fifteenth ANZUS Council holds its annual meeting at Canberra: Rusk heads the American delegation, Holyoake New Zealand''s, Hasluck Australia''s.'
+      n: '[FRUS 1964–68, XXVII, doc. 16](https://history.state.gov/historicaldocuments/frus1964-68v27/d16); [FRUS 1964–68, XXVII, doc. 14](https://history.state.gov/historicaldocuments/frus1964-68v27/d14) (footnote 1). Made public: FRUS 1964–68, XXVII (2000). To check: airgram A–2 from Canberra, July 8, 1966, Central Files, DEF 4 ANZUS; verbatim records, S/S-Conference Files, Lot 67 D 305, CF 45 (cited by FRUS 1964–68, XXVII, doc. 16); Rusk’s report to Johnson and Ball, doc. 76. Names: Rusk, Holyoake, Hasluck.'
+    settles:
+    - 'Check: that it took place as scheduled.'
+- names:
+    id: cal.1966-06-30.australia-new-zealand
+    add:
+    - Holyoake
+    - Hasluck
+    tags:
+    - name:holyoake-keith
+    - name:hasluck-paul-m-c
+- follows:
+    id: cal.1966-06-30.australia-new-zealand
+    add:
+    - cal.1966-06-27.seato
+    basis: the SEATO meeting preceded it (FRUS 1964–68, XXVII, doc. 16)

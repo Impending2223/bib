@@ -4129,3 +4129,33 @@ Undated in the book, for another source:
 - Embtel 1747 from Warsaw (both military staffs): not found, undated (XVII, doc. 122 n.7): `cal.1966-06-20.poland`.
 - *Ramparts*' later revelation about the Asia Foundation (XXVI, doc. 176 n.2, not on the list): `cal.1966-06-22.intelligence`.
 - FRUS 1964-68, XIII, docs. 171 and 173, the Acheson group's two reports, not on the list: `cal.1966-06-22.europe-and-the-alliance`.
+
+## FRUS June 10-16, 1966 (frus-1966-06-3, Sonnet and Haiku readers, merged Dec. 23, 2026)
+
+### Sources not reached or records not found
+- The records behind each "To check:" of the run's entries (June 10-16, 1966 and the days their notes cite).
+- ELDO, without a date in FRUS 1964-68, XXXIV, doc. 48: the American permission for Britain to share Blue Streak technology; the license of UDMH fuel; North American Aviation licensed for hydrogen-oxygen help; separation devices and ground facilities: `cal.1966-06-10.space-3`. Look in the XXXIV space documents and NASA's histories.
+- FRUS 1964-68, XVIII, doc. 298: the sites of the Mar. 31-Apr. 1 Dimona visit: `cal.1966-03-31.middle-east-dimona`.
+- FRUS 1964-68, XV, doc. 153: the day of McNamara's meeting with von Hassel (McNamara's May 1966 talks not searched): `cal.1966-06-14.west-germany`; the article in *Die Welt*, June 14, and the *New York Times* article of June 11, not read.
+- FRUS 1964-68, XXX, doc. 159: Sharp's temporary deployments of F-100s and F-4s to Taiwan; the loss of an APD under tow; the destroyer loan's authorization.
+- FRUS 1964-68, XXV, doc. 350: the $100 million commodity loan "announced by VP in Febr."; check against Humphrey's announcement, `cal.1966-02-10.south-asia-2` and after.
+
+### Names to settle
+- "Gardener" (FRUS 1964-68, IV, doc. 155, perhaps John W. Gardner, or a Gardiner); "Chadhury" (XXV, doc. 351, perhaps Chaudhuri); "Paliser" (XII, doc. 260, in no entry); Major General Johnson and Ambassador Chow (XXX, doc. 159); which General Harris (XXIX, pt. 2, doc. 70).
+
+## FRUS June 23-27, 1966 (frus-1966-06-5, Sonnet and Haiku readers, merged Dec. 23, 2026)
+
+### Sources not reached
+
+- Secto 35 from Canberra, June 29, the fuller account of Rusk's talk with Holt (cal.1966-06-27.australia-new-zealand). Central Files, POL AUSTL-US; cited by FRUS XXVII, doc. 14 n.1.
+- Telegram 8993 from Paris, June 22, De Gaulle on war strategy (cal.1966-06-23.france). RG 59, DEF 4 NATO; cited by FRUS XII, doc. 61 n.2.
+- The other parts of the Rusk-Thanat conversation at Canberra: Conference Files, Lot 67 D 305, CF 47 and 57 (cal.1966-06-28.thailand).
+- Deptel 6653 to Cairo, the Department's view given to Kamel (FRUS XVIII, doc. 303; cal.1966-06-24.egypt-5).
+- FRUS XXXIV, doc. 87, the earth station report as submitted July 28 (cal.1966-07-28.space).
+
+### Dates and facts not settled
+
+- Whether Sainteny met the Cambodian Foreign Office on June 27 (cal.1966-06-25.cambodia-3); the day of Walston's visit to Cambodia.
+- The day of Johnson's approval of the $10 million loan to Ecuador (cal.1966-06-23.latin-america-ecuador).
+- The day of Gandhi's Moscow visit as the telegram of June 24 expects it (cal.1966-06-23.pakistan-3).
+

@@ -16,7 +16,7 @@ Differences found on the way, given a Check on the entry:
 |---|---|
 | cal.1966-06-16.china | FRUS XXX doc. 161 has "increase Peking's interest" where Chang quotes "arouse", and dates the study June 1966 only |
 | cal.1966-06-29.middle-east-south-arabia | XXI doc. 73 cites paragraphs 7 and 8 of a "June 23 resolution"; its note has the Committee of 24's resolution of June 15 |
-| cal.1966-06-27.australia-new-zealand-5 | XXVII doc. 17 heads the Council June 27–28, doc. 16 June 27–29 |
+| cal.1966-06-27.seato | XXVII doc. 17 heads the Council June 27–28, doc. 16 June 27–29 |
 | cal.1966-07-13.australia-new-zealand | XXVII doc. 18 (an editorial note) does not date the second meeting |
 
 ## Merger's preparation
@@ -26,6 +26,8 @@ Argentina's entries moved to `latin-america-argentina`. Long lines split: the ne
 ## Compared again from the page
 
 After the merger's preparation every document was printed again beside its lines and mended in the patch. New parts: cal.1966-06-29.somalia-3, cal.1966-06-29.vietnam-air-war-5, cal.1966-06-29.australia-new-zealand-4, cal.1966-06-29.vietnam-support-4, cal.1966-06-29.cambodia-5, cal.1966-06-16.china-10 to china-13, cal.1966-06-30.trade-5, cal.1966-06-30.britain-4, cal.1966-06-30.australia-new-zealand-9. Chief faults mended: doubts about Lin Biao's poor health told of Mao (XXX 160); "without the British, American support could fall" told as a result of confrontation ending (XXVII 15); the study's forecasts and hedges told flatly (XXX 161); a Foreign Office line told as a British decision (XXI 73).
+
+At the merge the SEATO Council and the ANZUS meeting were folded into 06-5's cal.1966-06-27.seato and cal.1966-06-30.australia-new-zealand.
 
 ## Passed over
 
