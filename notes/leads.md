@@ -3488,3 +3488,16 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - The memoranda on Bernhard's proposal in the Kennedy Library (XXIII, doc. 174 n.3): `cal.1961-05-03.west-new-guinea`.
 ### Names not settled
 - Palmer and Jones (VII-IX supp., doc. 441) and Wade of the NSC Coordinating Staff (XXIII, doc. 69): first names not given; left untagged: `cal.1961-05-11.trade`, `cal.1961-05-09.cambodia`.
+
+## FRUS of May 13-16, 1961, the uncited documents (frus-1961-05-4, Sonnet and Haiku readers, merged Dec. 23, 2026)
+
+### Foreign
+- XIII, doc. 7 (Hallstein with Freeman, May 17), named by XIII, doc. 6 n.0: `cal.1961-05-16.european-community`.
+- Bangkok telegram 2053 of May 14, not printed (XXIII, doc. 407 n.3; Central Files, 751J.00/5-1461): `cal.1961-05-15.thailand`.
+- Secto 116, the co-chairmen's proposed statement, not read (XXIV, doc. 89 n.1): `cal.1961-05-14.laos-2`.
+- Sulzberger's column of April 3 and the days of Nasser's invitations from Cuba, Mexico, Brazil and Venezuela (XVII, doc. 48): no source read gives the days.
+
+### National
+- A presidential directive set the weapons to be transferred to military custody in fiscal 1960 and 1961, leaving less than 10 percent of the stockpile in AEC control (VII-IX supp., doc. 11); no day or year given, and it may be of 1959: `cal.1960-02-03.defense-6`.
+- Whether Heeney delivered the aide-memoire at 6 p.m. on May 15 (XXV, doc. 486 n.1); the time field is unset: `cal.1961-05-15.law-of-the-sea`.
+- *American Foreign Policy: Current Documents, 1961*, 355-57 (the Brazil loan announcement), 947-48 (the Taipei communique), 1003 (the Geneva statement), not read.
