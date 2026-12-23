@@ -2,11 +2,6 @@ patch: frus-1966-08-2-sonnet
 by: frus-1966-08-2 (Sonnet reader), Dec. 23, 2026
 ops:
 - place-key:
-    key: aden
-    name: Aden
-    zone: Asia/Aden
-    in: south-arabia
-- place-key:
     key: nuqub
     name: Nuqub
     zone: Asia/Aden
@@ -193,24 +188,17 @@ ops:
       tags:
       - name:kamal-adham
       - name:eilts-hermann-f
-- add:
-    entry:
-      id: cal.1966-07-06.middle-east-yemen-4
-      when: July 6
-      date: '1966-07-06'
-      thread: middle-east-yemen
-      also:
-      - saudi-arabia
-      - egypt
-      c: 'Faisal to Eilts: to exile the Hamid al-Din before the UAR has withdrawn would reduce the royalist forces to a
-        tribal rabble and give Nasser sole mastery.'
-      n: '[FRUS 1964–68, XXI, doc. 406](https://history.state.gov/historicaldocuments/frus1964-68v21/d406) (para. 3, the
-        July 6 talk, and para. 5, "your excellent presentation"). Made public: FRUS 1964–68, XXI (2000). To check: Jidda
-        telegram 67 (cited by FRUS 1964–68, XXI, doc. 406). Names: Faisal, Eilts, Nasser.'
-      tags:
-      - name:faisal-ibn-abd-al-aziz-al-saud
-      - name:eilts-hermann-f
-      - name:nasser-gamal-abdel
+- add-words:
+    id: cal.1966-07-06.middle-east-yemen-2
+    after: end
+    words: By State's retelling, he fears exiling the Hamid al-Din before the UAR has withdrawn would reduce the royalist
+      forces to a tribal rabble and give Nasser sole mastery.
+    text: '[FRUS 1964–68, XXI, doc. 406](https://history.state.gov/historicaldocuments/frus1964-68v21/d406) (para. 3, the
+      July 6 talk, Jidda telegram 67).'
+- to-check:
+    id: cal.1966-07-06.middle-east-yemen-2
+    add:
+    - Jidda telegram 67 (cited by FRUS 1964–68, XXI, doc. 406)
 - add:
     entry:
       id: cal.1966-08-03.middle-east-yemen
@@ -245,6 +233,8 @@ ops:
         public: FRUS 1964–68, XXI (2000). See [[cal.1966-03-12.middle-east-yemen-2]]. Names: al-Aini.'
       tags:
       - name:aini-muhsin-al
+      perhaps:
+      - cal.1966-08-03.middle-east-yemen-3
 - add:
     entry:
       id: cal.1966-08-05.middle-east-yemen
@@ -432,10 +422,11 @@ ops:
         Farid if he wishes, but the talks would offer little; the Federation should look chiefly to London, its long-time
         friend. State tells the British of the visit and the reply.'
       n: '[FRUS 1964–68, XXI, doc. 74](https://history.state.gov/historicaldocuments/frus1964-68v21/d74) (sent 3:48 p.m.).
-        Made public: FRUS 1964–68, XXI (2000). See [[cal.1966-08-03.middle-east-south-arabia]]. Names: Rusk, Farid.'
+        Made public: FRUS 1964–68, XXI (2000). See [[cal.1966-08-03.middle-east-south-arabia]]. Names: Rusk, Farid, Kennedy.'
       tags:
       - name:rusk-dean
       - name:muhammad-farid
+      - name:kennedy-john-f
 - add:
     entry:
       id: cal.1966-08-04.middle-east-south-arabia

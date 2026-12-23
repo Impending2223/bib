@@ -33,16 +33,6 @@ ops:
       n: 'Memorandum from Roth to Johnson, Aug. 2, 1966, [FRUS 1964–68, VIII, doc. 316](https://history.state.gov/historicaldocuments/frus1964-68v08/d316) ("for a year and a half"); memorandum from Bator to Johnson, Aug. 2, 1966, [FRUS 1964–68, VIII, doc. 317](https://history.state.gov/historicaldocuments/frus1964-68v08/d317) ("for two years"). Check: the month.'
 - add:
     entry:
-      id: cal.1966-07-23.european-community
-      when: By July 23
-      date: '1966-07-23'
-      thread: european-community
-      also:
-      - trade
-      c: The Six agree a common agricultural policy for most major products and agree to table their farm offers in the Kennedy Round; their new internal support prices, on many products, are at least half again the United States' levels.
-      n: 'Memorandum from Roth to Johnson, Aug. 2, 1966, [FRUS 1964–68, VIII, doc. 316](https://history.state.gov/historicaldocuments/frus1964-68v08/d316) ("ten days ago"); memorandum from Freeman to Johnson, Aug. 1, 1966, [FRUS 1964–68, VIII, doc. 315](https://history.state.gov/historicaldocuments/frus1964-68v08/d315) (the prices). Check: the day.'
-- add:
-    entry:
       id: cal.1966-07-29.trade
       when: July 29
       date: '1966-07-29'
@@ -58,7 +48,7 @@ ops:
       when: Aug. 1
       date: '1966-08-01'
       thread: trade
-      also: &id001
+      also:
       - farm
       - european-community
       place: washington
@@ -73,7 +63,9 @@ ops:
       when: Aug. 1
       date: '1966-08-01'
       thread: trade
-      also: *id001
+      also:
+      - farm
+      - european-community
       place: washington
       part_of: cal.1966-08-01.trade
       c: 'Freeman: the Community''s shallow cuts would protect more, its variable levy and new high prices shutting outsiders out; it will not say on tobacco until November; offers once tabled are hard to withdraw, poor countries would resent it, Australia and New Zealand would press to keep them, and withdrawals could unravel the negotiation.'
@@ -86,7 +78,7 @@ ops:
       when: Aug. 2
       date: '1966-08-02'
       thread: trade
-      also: &id002
+      also:
       - farm
       - european-community
       place: washington
@@ -106,7 +98,9 @@ ops:
       when: Aug. 2
       date: '1966-08-02'
       thread: trade
-      also: *id002
+      also:
+      - farm
+      - european-community
       place: washington
       time: 1966-08-02T18:45Z
       part_of: cal.1966-08-02.trade
@@ -122,7 +116,7 @@ ops:
       date: '1966-08-02'
       thread: trade
       place: washington
-      time_range: &id003
+      time_range:
       - 1966-08-02T13:00Z
       - 1966-08-02T21:00Z
       follows:
@@ -147,7 +141,9 @@ ops:
       date: '1966-08-02'
       thread: trade
       place: washington
-      time_range: *id003
+      time_range:
+      - 1966-08-02T13:00Z
+      - 1966-08-02T21:00Z
       part_of: cal.1966-08-02.trade-3
       c: 'Bator: all agree to press the Community, Britain, Canada and Japan and to call the offers conditional. Freeman doubts the Community will move and that the will to withdraw will hold. No publicity trouble has come from the September offers; only after item-by-item bargaining will the President judge whether the bargain beats none. He also fears a leak and farm flak. Herter and company think it worth a hard try.'
       n: 'Memorandum from Bator to Johnson, [FRUS 1964–68, VIII, doc. 317](https://history.state.gov/historicaldocuments/frus1964-68v08/d317). Made public: FRUS 1964–68, VIII (1998). Names: Bator, Freeman, Herter, Johnson.'
@@ -238,12 +234,12 @@ ops:
       - name:pahlavi-mohammed-reza
 - add:
     entry:
-      id: cal.1966-08-01.testing
+      id: cal.1966-08-01.india
       when: Aug. 1
       date: '1966-08-01'
-      thread: testing
+      thread: india
       also:
-      - india
+      - testing-npt
       place: washington
       c: 'Rostow to Johnson: Rusk''s agreed paper on India and the bomb sees no dramatic step worth its cost; it would press India with the costs, share intelligence on China''s threat, seek Soviet help in a UN assurance, pursue arms control, reward states that refrain, seek to tie any larger aid to a pledge against the bomb, gather intelligence, and study Chinese blackmail, private assurances and an Indian bomb. Johnson approves.'
       n: 'Memorandum from Rostow to Johnson, [FRUS 1964–68, XXV, doc. 363](https://history.state.gov/historicaldocuments/frus1964-68v25/d363) (Johnson checks "Approve"; Rusk''s paper is his memorandum of July 25, asked at the NSC, June 9). Made public: FRUS 1964–68, XXV (2000). See [[cal.1966-06-09.testing]]. Names: Rostow, Johnson, Rusk.'
@@ -253,15 +249,15 @@ ops:
       - name:rusk-dean
 - add:
     entry:
-      id: cal.1966-08-01.testing-2
+      id: cal.1966-08-01.india-2
       when: Aug. 1
       date: '1966-08-01'
-      thread: testing
+      thread: india
       also:
-      - india
+      - testing-npt
       place: washington
       follows:
-      - cal.1966-08-01.testing
+      - cal.1966-08-01.india
       c: 'NSAM 355: Johnson approves Rusk''s July 25 recommendations on India''s nuclear weapons problem; Rusk to carry them out, delegating as fit, to report who does what within a month, and first progress by Nov. 1.'
       n: 'National Security Action Memorandum 355, signed by Rostow, [FRUS 1964–68, XXV, doc. 364](https://history.state.gov/historicaldocuments/frus1964-68v25/d364) (copies to McNamara, ACDA, CIA and USIA). Made public: FRUS 1964–68, XXV (2000). Names: Johnson, Rusk, Rostow, McNamara.'
       tags:
@@ -271,12 +267,12 @@ ops:
       - name:mcnamara-robert-s
 - add:
     entry:
-      id: cal.1966-10-31.testing
+      id: cal.1966-10-31.india
       when: Oct. 31
       date: '1966-10-31'
-      thread: testing
+      thread: india
       also:
-      - india
+      - testing-npt
       place: washington
       c: 'Read sends Rostow the first progress report on NSAM 355: an interdepartmental working group set up, data gathered, studies under way.'
       n: '[FRUS 1964–68, XXV, doc. 364](https://history.state.gov/historicaldocuments/frus1964-68v25/d364) (n.4). Made public: FRUS 1964–68, XXV (2000). To check: Read to Rostow, Oct. 31, 1966, NSF, NSAM 355 (cited by FRUS 1964–68, XXV, doc. 364 n.4). Names: Read, Rostow.'
@@ -285,12 +281,12 @@ ops:
       - name:rostow-walt-w
 - add:
     entry:
-      id: cal.1966-11-04.testing
+      id: cal.1966-11-04.india
       when: Nov. 4
       date: '1966-11-04'
-      thread: testing
+      thread: india
       also:
-      - india
+      - testing-npt
       place: washington
       c: 'Wriggins to Rostow: nothing in the progress report on India and the bomb important enough to pass to the President.'
       n: '[FRUS 1964–68, XXV, doc. 364](https://history.state.gov/historicaldocuments/frus1964-68v25/d364) (n.4). Made public: FRUS 1964–68, XXV (2000). To check: Wriggins to Rostow, Nov. 4, 1966, NSF, NSAM 355 (cited by FRUS 1964–68, XXV, doc. 364 n.4). Names: Wriggins, Rostow, Johnson.'
@@ -321,18 +317,6 @@ ops:
       place: tokyo
       c: The informal "Aid to Indonesia Club" meets at Tokyo on rescheduling and stabilization; another meeting is planned for mid-September.
       n: 'Enclosure to Rusk''s memorandum to Johnson, Aug. 1, 1966, [FRUS 1964–68, XXVI, doc. 215](https://history.state.gov/historicaldocuments/frus1964-68v26/d215) (the meeting; the United States and Japan work toward a multilateral approach, the IMF and World Bank to play a key part). Check: whether the September meeting was held.'
-- add:
-    entry:
-      id: cal.1966-07-25.indonesia-3
-      when: July 25
-      date: '1966-07-25'
-      thread: indonesia
-      place: jakarta
-      c: 'A new cabinet under Suharto, purged of the remaining pro-Sukarno figures, takes office: strong in the political and social ministries, weak in the economic ones.'
-      n: 'Enclosure to Rusk''s memorandum to Johnson, Aug. 1, 1966, [FRUS 1964–68, XXVI, doc. 215](https://history.state.gov/historicaldocuments/frus1964-68v26/d215) (the judgment of the ministries is State''s). Names: Suharto, Sukarno.'
-      tags:
-      - name:suharto
-      - name:sukarno
 - add:
     entry:
       id: cal.1966-07-25.indonesia-4
@@ -368,12 +352,12 @@ ops:
       when: Aug. 1
       date: '1966-08-01'
       thread: indonesia
-      also: &id004
+      also:
       - foreign-aid
       place: washington
       part_of: cal.1966-08-01.indonesia
-      c: 'State proposes for Indonesia: food and cotton under PL-480, perhaps CCC credit, some sales for rupiahs to spare dollar debt; a presidential determination for training, spare parts, books and advice; later perhaps $50 million in a multilateral program, debt rescheduled and stabilization first; the Peace Corps only when wanted. Aid to be paced with Indonesian performance; key members of Congress are favorable.'
-      n: 'Enclosure to Rusk''s memorandum to Johnson, Aug. 1, 1966, [FRUS 1964–68, XXVI, doc. 215](https://history.state.gov/historicaldocuments/frus1964-68v26/d215) (the Hickenlooper bar to be cleared first; training in American universities and service schools; rice 50,000 tons and the cotton already sold; Japan, Britain, Australia and West Germany have given emergency credits or grants; a supplementary appropriation may be needed; regional technical programs if Indonesia wishes). Made public: FRUS 1964–68, XXVI (2000). Names: Johnson, Malik.'
+      c: 'State proposes for Indonesia, once the Hickenlooper bar is cleared: food and cotton under PL-480 beyond the rice and cotton sold, perhaps CCC credit, some sales for rupiahs to spare dollar debt; a presidential determination for training at American universities and service schools, spare parts, books and advice; later perhaps $50 million in a multilateral program, with a supplement perhaps asked of Congress, debt rescheduled and stabilization first; regional programs if wished, the Peace Corps only when wanted. Aid to be paced with performance; key members of Congress are favorable.'
+      n: 'Enclosure to Rusk''s memorandum to Johnson, Aug. 1, 1966, [FRUS 1964–68, XXVI, doc. 215](https://history.state.gov/historicaldocuments/frus1964-68v26/d215) (rice 50,000 tons). Made public: FRUS 1964–68, XXVI (2000). Names: Johnson, Malik.'
       tags:
       - name:malik-adam
 - add:
@@ -395,7 +379,8 @@ ops:
       when: Aug. 1
       date: '1966-08-01'
       thread: indonesia
-      also: *id004
+      also:
+      - foreign-aid
       place: washington
       part_of: cal.1966-08-01.indonesia
       c: 'State: Japan, Britain, Australia and West Germany have given emergency grants and credits; an IMF mission has visited and been formally invited to help with a stabilization plan; the IMF and World Bank must have a key part; Malik and the Sultan back the multilateral approach, though requests for large bilateral aid are to be expected. Malik is told more cotton may be sold. Other friends are urged to give emergency help.'
@@ -413,7 +398,7 @@ ops:
       - foreign-aid
       place: washington
       part_of: cal.1966-08-01.indonesia
-      c: 'State: the Army will rule for the foreseeable future, united behind Suharto, at risk of turning to military rule as in Burma; it takes most of the budget and holds Soviet arms it cannot maintain; its officers talk of hundreds of millions in U.S. aid, to be deflected while ties are kept. It has preferred working with civilians but distrusts them and democratic freedoms, and wants good terms with Moscow; service ties give Washington some influence.'
+      c: 'State: the new cabinet is strong in the political and social ministries, its economic ones weak, some portfolios corrupt or incompetent; the Army will rule for the foreseeable future, united behind Suharto, at risk of turning to military rule as in Burma; it takes most of the budget and holds Soviet arms it cannot maintain; its officers talk of hundreds of millions in U.S. aid, to be deflected while ties are kept. It has preferred working with civilians but distrusts them and democratic freedoms, and wants good terms with Moscow; service ties give Washington some influence.'
       n: 'Enclosure to Rusk''s memorandum to Johnson, Aug. 1, 1966, [FRUS 1964–68, XXVI, doc. 215](https://history.state.gov/historicaldocuments/frus1964-68v26/d215) (60 to 70% of the budget for six years; over 300,000 men; $110 million of Soviet credit unused; many officers trained in U.S. service schools). Made public: FRUS 1964–68, XXVI (2000). Names: Suharto.'
       tags:
       - name:suharto
@@ -489,8 +474,8 @@ ops:
       time: 1966-08-01T20:30Z
       follows:
       - cal.1966-08-01.philippines-2
-      c: 'Thomson to Rostow, before a 4:30 meeting with Eduardo Romualdez: Marcos, led by visiting Americans and aides to expect $100 million in aid this year and $500 million over five, sends Benjamin Romualdez, Mapa and Melchor too. He delivered late on Vietnam aid; the economy is dreadful. Promise no large aid before joint planning; some $8 million for irrigation, and veterans'' benefits, base tenure and military support. Marcos has promise, and will look good, if less than he hoped.'
-      n: 'Memorandum from Thomson to Rostow, [FRUS 1964–68, XXVI, doc. 333](https://history.state.gov/historicaldocuments/frus1964-68v26/d333) (Romualdez here to push for money as icing for the state visit; Benjamin Romualdez, Marcos'' brother-in-law, probably the next ambassador; the package also a Special Fund for Education). Thomson reports the Rusk talk of that afternoon. Made public: FRUS 1964–68, XXVI (2000). Names: Thomson, Rostow, Eduardo Romualdez, Benjamin Romualdez, Marcos, Mapa, Melchor. Check: whether the meeting was held.'
+      c: 'Thomson to Rostow, before a 4:30 meeting with Eduardo Romualdez, here to push for money to ice the state visit: Marcos, led by visiting Americans and aides to expect $100 million in aid this year and $500 million over five, sends Benjamin Romualdez, his brother-in-law and probably next ambassador, Mapa and Melchor too. He delivered late on Vietnam aid; the economy is dreadful. Promise no large aid before joint planning; some $8 million for irrigation, a Special Fund for Education, veterans'' benefits, base tenure and military support. Marcos has promise, and will look good, if less than he hoped.'
+      n: 'Memorandum from Thomson to Rostow, [FRUS 1964–68, XXVI, doc. 333](https://history.state.gov/historicaldocuments/frus1964-68v26/d333). Made public: FRUS 1964–68, XXVI (2000). Names: Thomson, Rostow, Eduardo Romualdez, Benjamin Romualdez, Marcos, Mapa, Melchor. Check: whether the meeting was held.'
       tags:
       - name:thomson-james-c-jr
       - name:rostow-walt-w
@@ -534,8 +519,8 @@ ops:
       thread: vietnam
       place: washington
       time: 1966-08-02T21:30Z
-      c: 'Rostow to Johnson, with Goure''s Rand report of falling Viet Cong morale: 20% of defectors and captives now expect the Viet Cong to win, 60% Saigon (at first 65% and 25%), more hard-core defectors; push Saigon to appeal to the Viet Cong and Northern troops to rally and end the killing, Americans to go home with peace, all to turn to development. Goure may be brought in.'
-      n: 'Memorandum from Rostow to Johnson, [FRUS 1964–68, IV, doc. 198](https://history.state.gov/historicaldocuments/frus1964-68v04/d198) (5:30 p.m.; Rostow had spent an hour with Goure that day; Jorden put to work with State on a scenario; the figures being refined in Saigon; Johnson marks neither "Bring Goure in" nor "Not necessary", and the Diary shows no meeting with Goure in August). Made public: FRUS 1964–68, IV (1998). To check: Goure, "Some Findings of the Viet Cong Motivation and Morale Study, January–June 1966," Rand, Aug. 1, 1966 (cited by FRUS 1964–68, IV, doc. 198 n.2). See [[cal.1966-08-02.vietnam-3]]. Names: Rostow, Johnson, Goure, Jorden.'
+      c: 'Rostow to Johnson, after an hour with Goure, with the Rand report of falling Viet Cong morale and an estimate not in it, being refined in Saigon: 20% of defectors and captives now expect the Viet Cong to win, 60% Saigon (at first 65% and 25%), more hard-core defectors. Push Saigon to appeal to the Viet Cong and Northern troops to rally and end the killing, Americans to go home with peace, all to turn to development; Jorden is working up a scenario with State. Goure may be brought in.'
+      n: 'Memorandum from Rostow to Johnson, [FRUS 1964–68, IV, doc. 198](https://history.state.gov/historicaldocuments/frus1964-68v04/d198) (5:30 p.m.; Johnson marks neither "Bring Goure in" nor "Not necessary", and the Diary shows no meeting with Goure in August). Made public: FRUS 1964–68, IV (1998). To check: Goure, "Some Findings of the Viet Cong Motivation and Morale Study, January–June 1966," Rand, Aug. 1, 1966 (cited by FRUS 1964–68, IV, doc. 198 n.2). See [[cal.1966-08-02.vietnam-3]]. Names: Rostow, Johnson, Goure, Jorden.'
       tags:
       - name:rostow-walt-w
       - name:johnson-lyndon-b
@@ -615,12 +600,12 @@ ops:
       when: Aug. 3
       date: '1966-08-03'
       thread: laos
-      also: &id005
+      also:
       - vietnam-air-war
       place: vientiane
       time: 1966-08-03T05:21Z
-      c: 'Swank from Vientiane: enemy battalions in northern Laos up from 39 to 63 in a year; their offensive from November 1965 took Houa Phan sites; since April, with integrated air support, friendly forces have regained 90% of the ground; enemy killed 1,359 in ground clashes and some 4,300 by air since November; morale and supplies down. Commend the air units.'
-      n: 'Telegram 641 from Vientiane, [FRUS 1964–68, XXVIII, doc. 244](https://history.state.gov/historicaldocuments/frus1964-68v28/d244). The battalions on July 1, 1966: 13 North Vietnamese infantry, 10 engineer, 15 Pathet Lao with advisers, 25 mixed (1965: 1, 0, 15, 23). Nov. 1965–June 1966: in 952 clashes enemy 1,359 killed, 783 wounded, friendly 517 and 678; May–June, 348 clashes, 556 and 134; air strikes, about 4,300 killed, 700 wounded. About 32 jet sorties a day scheduled; A-1Es as airborne controllers; the operations tie down North Vietnamese troops away from the South. Made public: FRUS 1964–68, XXVIII (1998). Names: Swank.'
+      c: 'Swank from Vientiane: enemy battalions in northern Laos up from 39 to 63 in a year to July 1 (now 13 North Vietnamese infantry, 10 engineer, 15 Pathet Lao with advisers, 25 mixed); their offensive from November 1965 took Houa Phan sites; since April, with integrated air support, friendly forces have regained 90% of the ground. November to June, 952 clashes, enemy 1,359 killed and 783 wounded, friendly 517 and 678 (May–June, 348 clashes, 556 and 134); air strikes killed some 4,300 and wounded 700; enemy morale and supplies down. Commend the air units.'
+      n: 'Telegram 641 from Vientiane, [FRUS 1964–68, XXVIII, doc. 244](https://history.state.gov/historicaldocuments/frus1964-68v28/d244). Made public: FRUS 1964–68, XXVIII (1998). Names: Swank.'
       tags:
       - name:swank-emory-c
 - add:
@@ -629,7 +614,8 @@ ops:
       when: Aug. 3
       date: '1966-08-03'
       thread: laos
-      also: *id005
+      also:
+      - vietnam-air-war
       place: vientiane
       time: 1966-08-03T05:21Z
       part_of: cal.1966-08-03.laos
@@ -684,8 +670,8 @@ ops:
       place: washington
       time: 1966-08-02T16:46Z
       part_of: cal.1966-08-02.israel
-      c: 'Johnson to Shazar: no troops or money for Vietnam, only understanding; friends of Israel who would have him quit Vietnam cannot pick which small states to defend. Shazar: the principle is understood, as Eban has lately said; he has no control over Jews abroad. The Israelis see he means Rabbi Weinstein and Jewish groups, and that their government should make its view known.'
-      n: 'Memorandum of conversation, drafted by Symmes, [FRUS 1964–68, XVIII, doc. 314](https://history.state.gov/historicaldocuments/frus1964-68v18/d314) ("if ... we did not fulfill our commitments to the 16 million people in Vietnam, how we could be expected to fulfill our commitments to 2 million Israelis?"; Johnson had a recent statement of Eban''s from the Israeli Embassy; Shazar had praised U.S. policy toward small states on arriving, before Johnson raised it). Made public: FRUS 1964–68, XVIII (2000). Names: Johnson, Shazar, Eban, Weinstein.'
+      c: 'Johnson to Shazar: no troops or money for Vietnam, only understanding: if the United States did not keep its commitment to 16 million Vietnamese, how could it be expected to keep one to 2 million Israelis? Friends of Israel who would have him quit Vietnam cannot pick which small states to defend. Shazar: the principle is understood; he said so on landing, unprompted, and Eban lately has (Johnson holds the Embassy''s copy); he cannot control Jews abroad. Israelis take him to mean Rabbi Weinstein and Jewish groups, and want their government''s view known.'
+      n: 'Memorandum of conversation, drafted by Symmes, [FRUS 1964–68, XVIII, doc. 314](https://history.state.gov/historicaldocuments/frus1964-68v18/d314). Made public: FRUS 1964–68, XVIII (2000). Names: Johnson, Shazar, Eban, Weinstein.'
       tags:
       - name:johnson-lyndon-b
       - name:shazar-zalman
@@ -728,7 +714,7 @@ ops:
       when: Aug. 2
       date: '1966-08-02'
       thread: middle-east-yemen
-      also: &id006
+      also:
       - egypt
       - saudi-arabia
       place: washington
@@ -745,7 +731,9 @@ ops:
       when: Aug. 2
       date: '1966-08-02'
       thread: middle-east-yemen
-      also: *id006
+      also:
+      - egypt
+      - saudi-arabia
       place: washington
       part_of: cal.1966-08-02.middle-east-yemen
       c: 'Hare: Rusk should favor Yemen''s mastery of its own house and the Kuwait talks. Since January State has tried to get food to all hungry Yemenis; Sanaa refused the Red Cross, and the World Food Program has not decided. The Sanaa water works would strain AID; Al-Aini is to see Macomber on Aug. 4. Al-Aini may raise famine relief.'
@@ -810,25 +798,11 @@ ops:
       - name:mcnamara-robert-s
 - add:
     entry:
-      id: cal.1966-07-23.congo-3
-      when: July 23
-      date: '1966-07-23'
-      thread: congo
-      c: Katangan units of the Congolese army mutiny at Kisangani, over arrears, homesickness, discrimination and an order to disarm them; with rebels holding the city, Mobutu sends Prime Minister Mulamba and Katanga's governor Munongo, a Tshombe supporter, to negotiate; no progress.
-      n: 'Circular telegram, Aug. 2, 1966, [FRUS 1964–68, XXIII, doc. 478](https://history.state.gov/historicaldocuments/frus1964-68v23/d478) (other factors besides the disarming order). Made public: FRUS 1964–68, XXIII (2013). Names: Mobutu, Mulamba, Munongo, Tshombe. Check: the day of the mission.'
-      tags:
-      - name:mobutu-joseph-d
-      - name:mulamba-leonard
-      - name:munongo-godefroid
-      - name:tshombe-moise
-      - ok:fields-place
-- add:
-    entry:
       id: cal.1966-08-02.congo
       when: Aug. 2
       date: '1966-08-02'
       thread: congo
-      also: &id007
+      also:
       - belgium
       place: washington
       time: 1966-08-03T00:21Z
@@ -843,7 +817,8 @@ ops:
       when: Aug. 2
       date: '1966-08-02'
       thread: congo
-      also: *id007
+      also:
+      - belgium
       place: washington
       time: 1966-08-03T00:21Z
       part_of: cal.1966-08-02.congo
@@ -861,8 +836,8 @@ ops:
       - belgium
       place: washington
       time: 1966-08-05T02:04Z
-      c: 'State, on Brussels'' report of Aug. 3 that *La Libre Belgique* says the CIA assured Mobutu that Americans would replace Belgians: Mobutu may be bargaining, courting the Soviet bloc or deluded; Godley and Devlin to tell him the United States will not substitute for Belgium in whole or part, to settle with Brussels, and that a turn to Soviet aid would do no good. Tell other key ministers too.'
-      n: 'Telegram 22145 to Kinshasa, drafted by Brown and Palmer, approved by Ball, [FRUS 1964–68, XXIII, doc. 479](https://history.state.gov/historicaldocuments/frus1964-68v23/d479) (without naming Davignon; Belgian technicians could have overheard Mobutu''s calls to Mulamba and Munongo; he may be bargaining, or holding offers from the bloc). Made public: FRUS 1964–68, XXIII (2013). To check: telegram 573 from Brussels, Aug. 3, 1966 (cited by FRUS 1964–68, XXIII, doc. 479 n.2). Names: Ball, Mobutu, Godley, Devlin, Davignon, Mulamba, Munongo.'
+      c: 'State, on Brussels'' report of Aug. 3 that *La Libre Belgique* says the CIA assured Mobutu that Americans would replace Belgians: Mobutu may be bargaining, holding offers from the Soviet bloc as an alternative or deluded, Belgian technicians perhaps having overheard his calls to Mulamba and Munongo. Godley and Devlin to tell him, without naming Davignon, that the United States will not substitute for Belgium in whole or part, to settle with Brussels, and that a turn to Soviet aid would do no good. Tell other key ministers too.'
+      n: 'Telegram 22145 to Kinshasa, drafted by Brown and Palmer, approved by Ball, [FRUS 1964–68, XXIII, doc. 479](https://history.state.gov/historicaldocuments/frus1964-68v23/d479). Made public: FRUS 1964–68, XXIII (2013). To check: telegram 573 from Brussels, Aug. 3, 1966 (cited by FRUS 1964–68, XXIII, doc. 479 n.2). Names: Ball, Mobutu, Godley, Devlin, Davignon, Mulamba, Munongo.'
       tags:
       - name:ball-george-w
       - name:mobutu-joseph-d
@@ -944,12 +919,27 @@ ops:
       - vietnam-diplomacy
       place: new-delhi
       part_of: cal.1966-08-04.cambodia
-      c: 'Kimny: the Soviets have not answered the June 25 request for a bigger control commission, which Cambodia will still press; visits by Russell Johnson''s group, Harriman and three senators would show no Viet Cong on Cambodian soil, lessening the need for it. Bowles: Sihanouk seems inclined to rebuild bridges and may want a U.S. mission as observers; find a formula on frontiers, pressing Thais and Vietnamese a little. Bowles is soon to tour Southeast Asia.'
-      n: '[FRUS 1964–68, XXVII, doc. 189](https://history.state.gov/historicaldocuments/frus1964-68v27/d189). Bowles takes it that Kimny spoke with Phnom Penh''s leave, though not under instructions, the Soviets having rebuffed him on the commission. Kimny hopes Bowles will judge in Thailand and Vietnam each side''s sincerity, and that Harriman will have the benefit. Made public: FRUS 1964–68, XXVII (2000). Names: Nong Kimny, Russell Johnson, Harriman, Bowles, Sihanouk.'
+      c: 'Kimny: the Soviets have not answered the June 25 request for a bigger control commission, which Cambodia will still press; visits by Russell Johnson''s group of seven, Harriman and three senators would show no Viet Cong on Cambodian soil, lessening the need for it. He hopes Bowles, in Thailand and Vietnam, will judge each side''s sincerity, and that Harriman will have the benefit.'
+      n: '[FRUS 1964–68, XXVII, doc. 189](https://history.state.gov/historicaldocuments/frus1964-68v27/d189). Made public: FRUS 1964–68, XXVII (2000). Names: Nong Kimny, Russell Johnson, Harriman, Bowles.'
       tags:
       - name:nong-kimny
       - name:russell-johnson
       - name:harriman-w-averell
+      - name:bowles-chester
+- add:
+    entry:
+      id: cal.1966-08-04.cambodia-3
+      when: Aug. 4
+      date: '1966-08-04'
+      thread: cambodia
+      also:
+      - vietnam-diplomacy
+      place: new-delhi
+      part_of: cal.1966-08-04.cambodia
+      c: 'Bowles: Kimny, though not speaking under instructions, would not have taken the initiative without Phnom Penh''s leave; Sihanouk, rebuffed by the Soviets on the commission, seems inclined to rebuild bridges and may want a U.S. mission as observers. If the compensation condition is eased, find a formula on frontiers, pressing Thais and Vietnamese a little. Bowles is soon to tour Southeast Asia.'
+      n: '[FRUS 1964–68, XXVII, doc. 189](https://history.state.gov/historicaldocuments/frus1964-68v27/d189). Made public: FRUS 1964–68, XXVII (2000). Names: Nong Kimny, Bowles, Sihanouk.'
+      tags:
+      - name:nong-kimny
       - name:bowles-chester
       - name:norodom-sihanouk
 - add:
@@ -958,7 +948,7 @@ ops:
       when: Aug. 4
       date: '1966-08-04'
       thread: china
-      also: &id008
+      also:
       - trade
       place: washington
       c: 'Thomson to Rostow: State is preparing to ask Rusk to license transactions for Americans allowed to travel to China, end the sixteen-year bunkering controls, and prepare unilateral trade relaxation, food, medicines and art first: the first interagency review of China trade since Korea.'
@@ -975,7 +965,8 @@ ops:
       when: Aug. 4
       date: '1966-08-04'
       thread: china
-      also: *id008
+      also:
+      - trade
       place: washington
       part_of: cal.1966-08-04.china-2
       c: 'Thomson: Johnson''s July 12 speech went far and drew good response, little criticism even from Taiwan; action should follow to back mainland pragmatists and confuse Peking''s "theologians"; the risk is worth it while firm in Vietnam. Expecting resistance on State''s seventh floor, the White House should step in. Modest steps on an embargo in place since 1950, whatever Peking says, would show allies confidence.'
@@ -992,8 +983,8 @@ ops:
       thread: latin-america-british-guiana
       place: washington
       time: 1966-07-22T21:11Z
-      c: 'Johnson with Prime Minister Burnham of Guyana, privately, joined after twenty minutes by Carter, Gordon and Carlson: thanks for Burnham''s cable on Gemini 10; Burnham backs him on Vietnam, praises civil rights, and raises West Indian migration to Guyana to Burnham''s electoral gain; Johnson asks Gordon whether they are "on top" of it and tells Burnham he has a friend in him.'
-      n: 'Letter from Carlson to Gordon, Aug. 4, 1966, [FRUS 1964–68, XXXII, doc. 420](https://history.state.gov/historicaldocuments/frus1964-68v32/d420) (n.3: 5:11 p.m.; joined 5:32 to 6 by Sir John Carter; Rostow and Bowdler said there was no substantive reason for the meeting; no other record found). Johnson said, in Burnham''s account, something like: "Remember you have one friend in this corner going for you and his name is Lyndon Johnson." Made public: FRUS 1964–68, XXXII (2005). Names: Johnson, Burnham, Carter, Gordon, Carlson, Rostow, Bowdler.'
+      c: 'Johnson with Prime Minister Burnham of Guyana, privately, joined after twenty minutes by Carter, Gordon and Carlson: thanks for Burnham''s cable on Gemini 10; Burnham backs him on Vietnam, praises civil rights, and raises West Indian migration to Guyana to Burnham''s electoral gain; Johnson asks Gordon whether they are "on top" of it and tells him, by Burnham''s account, something like "Remember you have one friend in this corner going for you and his name is Lyndon Johnson." Rostow and Bowdler saw no substantive reason for the meeting.'
+      n: 'Letter from Carlson to Gordon, Aug. 4, 1966, [FRUS 1964–68, XXXII, doc. 420](https://history.state.gov/historicaldocuments/frus1964-68v32/d420) (n.3: 5:11 p.m.; joined 5:32 to 6 by Sir John Carter; no other record found). Made public: FRUS 1964–68, XXXII (2005). Names: Johnson, Burnham, Carter, Gordon, Carlson, Rostow, Bowdler.'
       tags:
       - name:johnson-lyndon-b
       - name:burnham-forbes
@@ -1026,8 +1017,8 @@ ops:
       thread: transition-and-staff
       place: washington
       time: 1966-08-04T16:30Z
-      c: 'Bator to Johnson: if Rusk shifts the No. 2 Under Secretaryship from economics to politics, State will bargain weakly with Commerce, Agriculture, Interior, Treasury, Congress and unions, its chiefs taken up with crises; Ball''s idea, converting Alexis Johnson''s deputy post, might do it, with Solomon in it and Cooper, 32, after him. Rostow concurs: keep Solomon, and effective.'
-      n: 'Memorandum from Bator to Johnson, 12:30 p.m., marked seen by the President, [FRUS 1964–68, XXXIII, doc. 85](https://history.state.gov/historicaldocuments/frus1964-68v33/d85) (Mann more valuable on Congress, business and unions than he knew; Yale pressing Cooper to return in September, Brewster might be persuaded; Ackley, Schultze, Fowler, Deming, Komer, Bell, Kermit Gordon and Heller for Cooper; Rostow''s words in hand). Made public: FRUS 1964–68, XXXIII (2004). Names: Bator, Johnson, Rusk, Ball, Alexis Johnson, Solomon, Cooper, Mann, Brewster, Ackley, Schultze, Fowler, Deming, Komer, Bell, Kermit Gordon, Heller, Rostow.'
+      c: 'Bator to Johnson: if Rusk shifts the No. 2 Under Secretaryship from economics to politics, State will bargain weakly with Commerce, Agriculture, Interior, Treasury, Congress, industry and labor, its chiefs taken up with crises; Mann served far better on that front than he knew. Ball''s idea, converting Alexis Johnson''s deputy post, might do it, with Solomon, skillful and loyal, in it. Rostow concurs: keep Solomon, and effective.'
+      n: 'Memorandum from Bator to Johnson, 12:30 p.m., marked seen by the President, [FRUS 1964–68, XXXIII, doc. 85](https://history.state.gov/historicaldocuments/frus1964-68v33/d85) (Rostow''s words in hand). Made public: FRUS 1964–68, XXXIII (2004). Names: Bator, Johnson, Rusk, Ball, Alexis Johnson, Solomon, Mann, Rostow.'
       tags:
       - name:bator-francis-m
       - name:johnson-lyndon-b
@@ -1035,9 +1026,24 @@ ops:
       - name:ball-george-w
       - name:johnson-u-alexis
       - name:solomon-anthony-m
-      - name:cooper-richard-n
       - name:mann-thomas-c
+      - name:rostow-walt-w
+- add:
+    entry:
+      id: cal.1966-08-04.transition-and-staff-4
+      when: Aug. 4
+      date: '1966-08-04'
+      thread: transition-and-staff
+      place: washington
+      time: 1966-08-04T16:30Z
+      c: 'Bator: Solomon''s post could then keep Cooper, his deputy, 32, whom Yale is forcing back in September; Brewster, told State wants him enough to promote him, might relent, and Cooper even resign his chair. Ball and Solomon would be for him, as would Ackley, Schultze, Fowler, Deming, Komer, Bell, Kermit Gordon and Heller.'
+      n: 'Memorandum from Bator to Johnson, [FRUS 1964–68, XXXIII, doc. 85](https://history.state.gov/historicaldocuments/frus1964-68v33/d85) (Fowler lately tried to hire Cooper; Cooper has helped Komer on Vietnam). Made public: FRUS 1964–68, XXXIII (2004). Names: Bator, Solomon, Cooper, Brewster, Ball, Ackley, Schultze, Fowler, Deming, Komer, Bell, Kermit Gordon, Heller.'
+      tags:
+      - name:bator-francis-m
+      - name:solomon-anthony-m
+      - name:cooper-richard-n
       - name:kingman-brewster
+      - name:ball-george-w
       - name:ackley-gardner
       - name:schultze-charles-l
       - name:fowler-henry-h
@@ -1046,7 +1052,7 @@ ops:
       - name:bell-david-e
       - name:gordon-kermit
       - name:heller-walter-w
-      - name:rostow-walt-w
+      part_of: cal.1966-08-04.transition-and-staff
 - add:
     entry:
       id: cal.1966-08-04.transition-and-staff-2
@@ -1124,11 +1130,11 @@ ops:
       when: Aug. 2
       date: '1966-08-02'
       thread: defense-abm
-      also: &id009
+      also:
       - defense-soviet-forces
       place: washington
-      c: 'Foster to McNamara, with a penetration study he asked for May 21: a simple Soviet defense leaves American missiles their effect through 1973; a coordinated, preferential one could limit Soviet deaths sharply; estimates rest on uncertain threats; no payload now penetrates singly; MIRV buses for Minuteman III and Poseidon would suit new payloads quickly. McNamara asks if all the calculations assume full SIOP use. Foster offers to discuss it.'
-      n: 'Memorandum from Foster to McNamara, [FRUS 1964–68, X, doc. 137](https://history.state.gov/historicaldocuments/frus1964-68v10/d137) (the study, two volumes dated Aug. 1, with CIA and DIA volumes; approach set out June 8; key numbers not declassified; agrees with the systems analysts'' draft memorandum; assumes decoys work, no unknown mobile interceptors, and changes to the war plan for nearly full missile use by 1970; McNamara writes "Soviet" in and a question in the margin, undated; the meeting offered with McNamara is to include Vance, Enthoven and Brown). Made public: FRUS 1964–68, X (2001). Names: Foster, McNamara, Vance, Enthoven, Brown. Check: the July 26 draft memorandum it may refer to.'
+      c: 'Foster to McNamara, with a penetration study he asked for May 21, two volumes of Aug. 1 with CIA and DIA volumes: a simple Soviet defense leaves American missiles their effect through 1973, as the systems analysts'' draft memorandum found; a coordinated, preferential one could limit Soviet deaths sharply; no payload now penetrates singly; MIRV buses for Minuteman III and Poseidon would suit new payloads quickly. He offers to discuss it with McNamara, Vance, Enthoven and Brown.'
+      n: 'Memorandum from Foster to McNamara, [FRUS 1964–68, X, doc. 137](https://history.state.gov/historicaldocuments/frus1964-68v10/d137) (key numbers not declassified). Made public: FRUS 1964–68, X (2001). Names: Foster, McNamara, Vance, Enthoven, Brown. Check: the July 26 draft memorandum it may refer to.'
       tags:
       - name:foster-john-s-jr
       - name:mcnamara-robert-s
@@ -1141,13 +1147,15 @@ ops:
       when: Aug. 2
       date: '1966-08-02'
       thread: defense-abm
-      also: *id009
+      also:
+      - defense-soviet-forces
       place: washington
       part_of: cal.1966-08-02.defense-abm
-      c: 'Foster: the findings turn on which Soviet system carries the ABM, how fast interceptors come, how they fight, and the Soviet first strike; they lean toward Soviet strength. Tactics that penetrate, once the defense is better known, will be cheaper than exhausting it.'
-      n: 'Memorandum from Foster to McNamara, [FRUS 1964–68, X, doc. 137](https://history.state.gov/historicaldocuments/frus1964-68v10/d137) (MIRV and terminally guided reentry vehicles among the first-strike questions; penetration concepts in exploratory development under ABRES; changes in key assumptions could lower Soviet fatalities significantly). Made public: FRUS 1964–68, X (2001). Names: Foster.'
+      c: 'Foster: the findings turn on which Soviet system carries the ABM, how fast interceptors come, how they fight, the Soviet first strike and intelligence of deployment; they lean toward Soviet strength. They assume decoys work, no unknown mobile interceptors and a war-plan option for nearly full missile use by 1970 (McNamara asks in the margin whether all the calculations rest on this). Small warheads will later lessen the need for decoys. Tactics that penetrate, once the defense is better known, will be cheaper than exhausting it.'
+      n: 'Memorandum from Foster to McNamara, [FRUS 1964–68, X, doc. 137](https://history.state.gov/historicaldocuments/frus1964-68v10/d137) (McNamara''s note undated; MIRV and terminally guided reentry vehicles among the first-strike questions; penetration concepts in exploratory development under ABRES; changes in key assumptions could lower Soviet fatalities significantly). Made public: FRUS 1964–68, X (2001). Names: Foster, McNamara.'
       tags:
       - name:foster-john-s-jr
+      - name:mcnamara-robert-s
 - add:
     entry:
       id: cal.1966-05-20.defense
@@ -1313,32 +1321,6 @@ ops:
       n: 'Telegram 1931 from New Delhi, Aug. 4, 1966, [FRUS 1964–68, XXVII, doc. 189](https://history.state.gov/historicaldocuments/frus1964-68v27/d189) (Nong Kimny to Bowles). Made public: FRUS 1964–68, XXVII (2000).'
 - add:
     entry:
-      id: cal.1966-07-22.vietnam-3
-      when: July 22
-      date: '1966-07-22'
-      thread: vietnam
-      place: saigon
-      c: Ky, talking with Lodge, shows himself much more concerned about pacification.
-      n: 'Telegram 20533 to Saigon, Aug. 3, 1966, [FRUS 1964–68, IV, doc. 200](https://history.state.gov/historicaldocuments/frus1964-68v04/d200). Made public: FRUS 1964–68, IV (1998). Names: Nguyễn Cao Kỳ, Lodge.'
-      tags:
-      - name:nguyen-cao-ky
-      - name:lodge-henry-cabot
-- add:
-    entry:
-      id: cal.1966-07-25.testing
-      when: July 25
-      date: '1966-07-25'
-      thread: testing
-      also:
-      - india
-      place: washington
-      c: Rusk sends Johnson the agreed paper answering NSAM 351 on the Indian nuclear weapons problem, with its recommendations.
-      n: 'Memorandum from Rostow to Johnson, Aug. 1, 1966, [FRUS 1964–68, XXV, doc. 363](https://history.state.gov/historicaldocuments/frus1964-68v25/d363); [FRUS 1964–68, XXV, doc. 364](https://history.state.gov/historicaldocuments/frus1964-68v25/d364). Made public: FRUS 1964–68, XXV (2000). To check: Rusk to Johnson, July 25, 1966, NSF, NSAM 355 (cited by FRUS 1964–68, XXV, doc. 363 n.2). Names: Rusk, Johnson.'
-      tags:
-      - name:rusk-dean
-      - name:johnson-lyndon-b
-- add:
-    entry:
       id: cal.1966-03-04.transition-and-staff-6
       when: Mar. 4
       date: '1966-03-04'
@@ -1375,13 +1357,13 @@ ops:
 - primary:
     id: cal.1966-06-03.indonesia
     text: '[FRUS 1964–68, XXVI, doc. 215](https://history.state.gov/historicaldocuments/frus1964-68v26/d215) (enclosure, para. 5: "In June," a preliminary agreement)'
-    'on': Delegations under Malik and Razak reach a draft agreement to end confrontation
+    'on': 'Delegations under Malik and Razak reach a draft agreement to end confrontation;'
 - primary:
-    id: cal.1966-06-08.indonesia-3
+    id: cal.1966-06-08.indonesia-8
     text: '[FRUS 1964–68, XXVI, doc. 215](https://history.state.gov/historicaldocuments/frus1964-68v26/d215) (enclosure, para. 10: the sale "in June", on generous terms)'
-    'on': a sale of 75,000 bales of cotton begun
+    'on': 'a sale of 75,000 bales of cotton begun, at 3½ percent over 15 years;'
 - add-words:
-    id: cal.1966-06-08.indonesia-3
+    id: cal.1966-06-08.indonesia-8
     after: end
     words: Before March the anti-Communists were given private encouragement and small amounts of urgently needed supplies.
     text: '[FRUS 1964–68, XXVI, doc. 215](https://history.state.gov/historicaldocuments/frus1964-68v26/d215) (enclosure, para. 10)'
@@ -1415,3 +1397,57 @@ ops:
 - check:
     id: cal.1966-04-18.indonesia-3
     text: 'Check: the day; State''s paper of Aug. 1 (XXVI, doc. 215) puts the Sultan''s announcement early in April.'
+- add-words:
+    id: cal.1966-07-22.vietnam-saigon
+    after: end
+    words: By State's reading of the talk, Ky is becoming much more concerned about pacification.
+    text: '[FRUS 1964–68, IV, doc. 200](https://history.state.gov/historicaldocuments/frus1964-68v04/d200)'
+- add-words:
+    id: cal.1966-07-23.congo
+    after: end
+    words: 'State: the mutiny, of Katangan units of the army, over arrears, homesickness, discrimination and an ill-advised order to disarm them; the mutineers hold the city, and Mobutu sends Prime Minister Mulamba and Katanga''s governor Munongo, a Tshombe supporter, to negotiate, no progress reported.'
+    text: '[FRUS 1964–68, XXIII, doc. 478](https://history.state.gov/historicaldocuments/frus1964-68v23/d478)'
+- names:
+    id: cal.1966-07-23.congo
+    add:
+    - Mobutu
+    - Mulamba
+    - Munongo
+    - Tshombe
+    tags:
+    - name:mobutu-joseph-d
+    - name:mulamba-leonard
+    - name:munongo-godefroid
+    - name:tshombe-moise
+- check:
+    id: cal.1966-07-23.congo
+    text: 'Check: the mercenaries'' part and the day of the mission; FRUS 1964–68, XXIII, doc. 478 has the mercenaries in the city neutral.'
+- add-words:
+    id: cal.1966-07-25.indonesia
+    after: end
+    words: The cabinet, purged of the remaining pro-Sukarno figures, is inaugurated the same day.
+    text: '[FRUS 1964–68, XXVI, doc. 215](https://history.state.gov/historicaldocuments/frus1964-68v26/d215) (enclosure)'
+- check:
+    id: cal.1966-07-25.indonesia
+    text: 'Check: the day of the inauguration; State''s paper of Aug. 1 (XXVI, doc. 215) gives July 25.'
+- primary:
+    id: cal.1966-07-25.india
+    text: '[FRUS 1964–68, XXV, doc. 364](https://history.state.gov/historicaldocuments/frus1964-68v25/d364) (NSAM 355: the recommendations in Rusk''s memorandum of July 25)'
+- primary:
+    id: cal.1966-07-25.india
+    text: '[FRUS 1964–68, XXV, doc. 363](https://history.state.gov/historicaldocuments/frus1964-68v25/d363)'
+- to-check:
+    id: cal.1966-07-25.india
+    add: Rusk to Johnson, July 25, 1966, NSF, NSAM 355 (cited by FRUS 1964–68, XXV, doc. 363 n.2)
+- add-words:
+    id: cal.1966-07-24.european-community
+    after: end
+    words: By the American account the Six agree a common farm policy for most major products, their new internal support prices on many at least half again the United States' levels.
+    text: '[FRUS 1964–68, VIII, doc. 316](https://history.state.gov/historicaldocuments/frus1964-68v08/d316) ("ten days ago"); [FRUS 1964–68, VIII, doc. 315](https://history.state.gov/historicaldocuments/frus1964-68v08/d315) (the prices)'
+- also:
+    id: cal.1966-07-24.european-community
+    add:
+    - trade
+- check:
+    id: cal.1966-07-24.european-community
+    text: 'Check: the day; FRUS 1964–68, VIII, doc. 316''s "ten days ago" (Aug. 2) puts the agreement about July 23.'

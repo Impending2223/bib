@@ -4216,3 +4216,22 @@ Undated in the book, for another source:
 - The day of Topaloglu's talk with Cleveland (XIII, doc. 189 says July 24 and gives telegram 1153, which n.2 dates June 23): `cal.1966-07-26.europe-and-the-alliance-2`.
 - The record of Lewandowski's meeting of July 9 and its questions (IV, doc. 189 para 4; doc. 173 n.4): `cal.1966-07-09.vietnam-marigold`.
 - The diacritics of Le Van Truong, Quynh and Mai Tho Truyen.
+
+## FRUS documents of July 27-30, 1966 (frus-1966-07-6, Dec. 23, 2026)
+
+- The unprinted records its footnotes name are in the witness registry and the entries' "To check".
+- Not read: the report on the Nuclear Planning Working Group's ministers' meeting beyond FRUS XIII, doc. 189: `cal.1966-07-25.europe-and-the-alliance`.
+- The day of Ho Chi Minh's statement that volunteers were unnecessary (XIV, doc. 169): `cal.1966-07-28.soviet-union-3`.
+- The day of the Zambia-Angola border incident (XXIV, doc. 439): `cal.1966-07-23.zambia`.
+- The diacritics of Dang Van Sung, La Thanh Nghe, Pham Dang Lan and Le Van Truong.
+- The given names of Breakfield, El Sayah, Puati, Nzeza, Malve, Bihin and Salimei.
+
+## FRUS documents of Aug. 1-4, 1966 (frus-1966-08-1, Dec. 23, 2026)
+
+- Harriman's letter to Sihanouk, carried by Shaplen, not found (XXVII, doc. 189 n.3): `cal.1966-07-18.cambodia`.
+- No record found of the Trade Expansion Act Advisory Committee meeting (VIII, doc. 316 n.5): `cal.1966-07-29.trade`.
+- No record of the 6 p.m. meeting (VIII, doc. 317 n.7): `cal.1966-08-04.trade`.
+- No record of the Aug. 2 lunch discussion (IV, doc. 200 n.4): `cal.1966-08-02.vietnam-3`.
+- No other record of the Johnson-Burnham talk (XXXII, doc. 420 n.3): `cal.1966-07-22.latin-america-british-guiana`.
+- Whether and what the Community tabled at Geneva on Aug. 6 (FRUS VIII, the press): `cal.1966-08-02.trade`.
+- Whether al-Aini saw Macomber on Aug. 4: `cal.1966-08-02.middle-east-yemen-2`.

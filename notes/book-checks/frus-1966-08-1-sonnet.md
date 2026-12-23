@@ -60,3 +60,7 @@ To do once the earlier patches are in the tree (same unit, so words and a cite o
 For the mergers of later lists (same or nearly the same unit as an entry here):
 - 08-2: `middle-east-yemen-2` of Aug. 3 (al-Aini with a Department officer) may be the call in `middle-east-yemen-3` here (Rusk receives al-Aini, 11:05 a.m.): read XXI, docs. 405, 406; else `perhaps`.
 - 08-3: `laos` of Nov. 1965 (`laos-2` of Nov. 1965 here); `laos` of Apr. 1966 (`laos-2` of Apr. 1966 here, the close air support).
+
+## Merged (Dec. 23, 2026)
+
+The preparation's to-dos are done: `vietnam-3` into `cal.1966-07-22.vietnam-saigon`, `congo-3` into `cal.1966-07-23.congo`, `indonesia-3` into `cal.1966-07-25.indonesia`, `testing` of July 25 into `cal.1966-07-25.india`, `european-community` into `cal.1966-07-24.european-community`; the India-bomb entries filed under `india`; substance moved from long notes into the lines, with `cambodia-3` and `transition-and-staff-4` split off.
