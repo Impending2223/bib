@@ -1360,80 +1360,20 @@ entries:
     date: '1960-06-02'
     thread: testing
     also: [soviet-union]
-    c: 'Khrushchev, by letter, sends a new Soviet disarmament proposal. As the Joint Chiefs read it: immediate nuclear disarmament, the U.S. nuclear capability and foreign bases dismantled before any controlled cut in Sino-Soviet conventional forces; control only at declared plants and sites, with no inspection for clandestine activity. Khrushchev writes that the West is "not ready to implement it," and credits the immediate nuclear step to French insistence on early limits on delivery systems.{1} The Soviet Government makes the text public, having sent it to the heads of all governments with representatives in Moscow, Eisenhower among them, and to the United Nations (A/4374/Rev.1); it revises the Soviet proposals of Sept. 18, 1959.{2} It sets general and complete disarmament in three stages under international control.{3} CQ: the first stage also bans space flights that might deliver nuclear weapons, under international control; the second cuts Soviet and American forces to 1.7 million each and destroys nuclear and chemical-biological stockpiles.{4}'
+    c: 'Khrushchev, by letter, sends a new Soviet disarmament proposal.{4} As the Joint Chiefs read it: immediate nuclear disarmament, the U.S. nuclear capability and foreign bases dismantled before any controlled cut in Sino-Soviet conventional forces; control only at declared plants and sites, with no inspection for clandestine activity. Khrushchev writes that the West is "not ready to implement it," and credits the immediate nuclear step to French insistence on early limits on delivery systems.{5} The Soviet Government makes the text public, having sent it to the heads of all governments with representatives in Moscow, Eisenhower among them, and to the United Nations (A/4374/Rev.1); it revises the Soviet proposals of Sept. 18, 1959.{2} It sets general and complete disarmament in three stages under international control.{3} CQ: the first stage also bans space flights that might deliver nuclear weapons, under international control; the second cuts Soviet and American forces to 1.7 million each and destroys nuclear and chemical-biological stockpiles.{6}'
     cut_from:
       '4': '1'
       '5': '1'
     n: '[FRUS 1958–60, III, microfiche supp., doc. 567](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d567) paras. 1–2 (the Chiefs'' memorandum of June 10: "the Soviet disarmament proposal of 2 June 1960"). [[w.department-of-state-bulletin]], June 27, 1960, 1018 and n.1 (the U.S. note of June 7 answering the letter of June 2 to the President; n.1: the Soviet note made public June 2); [[w.aapd-1961]], no. 2, 17 n.14. [[w.cq-weekly-report]], July 8, 1960, 1197. [[w.ddf-1960]], I, no. 248, 754–757 (the letter to de Gaulle). Names: Khrushchev, Eisenhower. Check: whether it is the proposal tabled at Geneva June 7.'
     src:
-      c: '43207327'
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d567: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d567: 4, 5'
         - 'w.department-of-state-bulletin June 27, 1960, 1018 and n.1: 2'
         - 'w.aapd-1961 no. 2, 17 n.14: 3'
-        - 'w.cq-weekly-report July 8, 1960, 1197: 4, date'
+        - 'w.ddf-1960 I, no. 248, 754–757: 4'
+        - 'w.cq-weekly-report July 8, 1960, 1197: 6, date'
+      c: '43207327'
     tags: [name:khrushchev-nikita-s, name:eisenhower-dwight-d, a:place:moscow]
-    conflict:
-      - field: cuts
-        ours:
-          -
-            - 491
-            - '1'
-          -
-            - 731
-            - '2'
-          -
-            - 817
-            - '3'
-          -
-            - 1046
-            - '4'
-        theirs:
-          -
-            - 63
-            - '4'
-          -
-            - 491
-            - '5'
-          -
-            - 731
-            - '2'
-          -
-            - 817
-            - '3'
-        base:
-          -
-            - 491
-            - '1'
-          -
-            - 731
-            - '2'
-          -
-            - 817
-            - '3'
-        from: git merge lists/cal/196006.yaml
-      - field: src
-        ours:
-          c: '43207327'
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d567: 1'
-            - 'w.department-of-state-bulletin June 27, 1960, 1018 and n.1: 2'
-            - 'w.aapd-1961 no. 2, 17 n.14: 3'
-            - 'w.cq-weekly-report July 8, 1960, 1197: 4, date'
-        theirs:
-          c: c799ea7b
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d567: 4, 5'
-            - 'w.department-of-state-bulletin June 27, 1960, 1018 and n.1: 2'
-            - 'w.aapd-1961 no. 2, 17 n.14: 3'
-            - 'w.ddf-1960 I, no. 248, 754–757: 4'
-        base:
-          c: c799ea7b
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d567: 1'
-            - 'w.department-of-state-bulletin June 27, 1960, 1018 and n.1: 2'
-            - 'w.aapd-1961 no. 2, 17 n.14: 3'
-        from: git merge lists/cal/196006.yaml
   - id: cal.1960-06-02.china-moscow-1960
     when: June 2
     date: '1960-06-02'
@@ -3557,10 +3497,9 @@ entries:
     when: June 7
     date: '1960-06-07'
     thread: elections-1960-primaries
-    c: 'Primaries in California and South Dakota. Republican: Nixon in California; unpledged delegates in South Dakota. Democratic: Brown in California; Humphrey in South Dakota.{1} South Dakota, official: the unopposed Humphrey slate 23,287 votes, the unopposed Republican slate 45,512.{2} Final returns make Norman H. Martell winner of the Democratic House primary in California''s Fifteenth District and Norman Hass in the Twenty-fourth.{3}'
+    c: 'Primaries in California and South Dakota. Republican: Nixon in California; unpledged delegates in South Dakota. Democratic: Brown in California; Humphrey in South Dakota.{1} South Dakota, official: the unopposed Humphrey slate 23,287 votes, the unopposed Republican slate 45,512.{2} Final returns make Norman H. Martell winner of the Democratic House primary in California''s Fifteenth District and Norman Hass in the Twenty-fourth.{3} CQ: in California, Brown 1,354,031, 67.7 percent, over the slate of George H. McLain, the old-age pension advocate, 646,387; Nixon 1,517,652.{4}'
     n: 'Cal. *Statement of Vote*, June 7, 1960, [pp. 4–6](https://archive.org/details/stateofcaliforn195262cali/page/n295); [S.D. *Official Vote by Counties, Primary Election, June 7, 1960*, p. 208](https://sdsos.gov/elections-voting/assets/historicalelectiondata/1960P.pdf). CQ Guide 6th (2010) 405. [[w.cq-weekly-report]], July 1, 1960, 1141; [[w.cq-weekly-report]], July 8, 1960, 1202. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). [[w.cq-weekly-report]], Feb. 12, 1960, 225. [[w.cq-weekly-report]], Nov. 15, 1963, 1958, 1959, 1966, 1972, 1996. See [[cal.1960-03-08.elections-1960]]. Names: Humphrey, Nixon, Brown, Martell, Hass, McLain, George McLain.'
     src:
-      c: 164d1c6f
       rows:
         - 'https://archive.org/details/stateofcaliforn195262cali/page/n295: 1'
         - 'https://sdsos.gov/elections-voting/assets/historicalelectiondata/1960P.pdf: 1'
@@ -3568,60 +3507,9 @@ entries:
         - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
         - 'w.cq-weekly-report Feb. 12, 1960, 225: date'
         - 'w.cq-weekly-report July 8, 1960, 1202: 3'
+        - 'w.cq-weekly-report Nov. 15, 1963, 1958, 1959, 1966, 1972, 1996: 1, 2, 4'
+      c: ca539467
     tags: [primary:1960-06-07, name:brown-edmund-g, name:humphrey-hubert-h, name:nixon-richard-m, a:place:california, a:place:south-dakota, name:norman-h-martell, name:norman-hass, name:george-h-mclain]
-    conflict:
-      - field: c
-        ours: 'Primaries in California and South Dakota. Republican: Nixon in California; unpledged delegates in South Dakota. Democratic: Brown in California; Humphrey in South Dakota. South Dakota, official: the unopposed Humphrey slate 23,287 votes, the unopposed Republican slate 45,512. Final returns make Norman H. Martell winner of the Democratic House primary in California''s Fifteenth District and Norman Hass in the Twenty-fourth.'
-        theirs: 'Primaries in California and South Dakota. Republican: Nixon in California; unpledged delegates in South Dakota. Democratic: Brown in California; Humphrey in South Dakota. CQ: California Brown 1,354,031, 67.7 percent, over McLain''s old-age pension slate 646,387, Nixon 1,517,652; South Dakota Humphrey slate 23,287, Nixon slate 45,512. In California, Gov. Brown''s slate takes 67.7 percent, 1,354,031 votes, to 32.3 for that of George H. McLain, the old-age pension advocate, 646,387.'
-        base: 'Primaries in California and South Dakota. Republican: Nixon in California; unpledged delegates in South Dakota. Democratic: Brown in California; Humphrey in South Dakota.'
-        from: git merge lists/cal/196006.yaml
-      - field: cuts
-        ours:
-          -
-            - 170
-            - '1'
-          -
-            - 276
-            - '2'
-          -
-            - 425
-            - '3'
-        theirs:
-          -
-            - 170
-            - '1'
-          -
-            - 334
-            - '2'
-          -
-            - 482
-            - '3'
-        base: null
-        from: git merge lists/cal/196006.yaml
-      - field: src
-        ours:
-          c: 164d1c6f
-          rows:
-            - 'https://archive.org/details/stateofcaliforn195262cali/page/n295: 1'
-            - 'https://sdsos.gov/elections-voting/assets/historicalelectiondata/1960P.pdf: 1'
-            - 'w.cq-weekly-report July 1, 1960, 1141: 2'
-            - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
-            - 'w.cq-weekly-report Feb. 12, 1960, 225: date'
-            - 'w.cq-weekly-report July 8, 1960, 1202: 3'
-        theirs:
-          c: 3cdcb535
-          rows:
-            - 'https://archive.org/details/stateofcaliforn195262cali/page/n295: 1'
-            - 'https://sdsos.gov/elections-voting/assets/historicalelectiondata/1960P.pdf: 1'
-            - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
-            - 'w.cq-weekly-report Nov. 15, 1963, 1958, 1959, 1966, 1972, 1996: 1, 2, 3'
-        base:
-          c: b39126b0
-          rows:
-            - 'https://archive.org/details/stateofcaliforn195262cali/page/n295: all'
-            - 'https://sdsos.gov/elections-voting/assets/historicalelectiondata/1960P.pdf: all'
-            - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
-        from: git merge lists/cal/196006.yaml
     time_range:
       - 1960-06-08T02:00Z
       - 1960-06-08T09:00Z

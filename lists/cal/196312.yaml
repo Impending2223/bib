@@ -11074,50 +11074,15 @@ entries:
     place: caracas
     thread: latin-america-venezuela
     also: [cuba]
-    c: Venezuela holds its elections; Cuba's effort to stir armed risings does not stop them, and the exposure of Cuban arms sent to Venezuela embarrasses Castro.{1} On Dec. 1, despite the far left's orders and threats, 95 percent of registered voters take part in the election that makes Raúl Leoni President.{2}
+    c: Venezuela holds its elections; Cuba's effort to stir armed risings does not stop them, and the exposure of Cuban arms sent to Venezuela embarrasses Castro.{1} On Dec. 1, despite the far left's orders and threats, 95 percent of registered voters take part in the election that makes Raúl Leoni President.{2} The voters turn out in overwhelming numbers, the FALN's attacks few and ineffectual; the terrorists are relatively quiet after.{3}
     n: '[FRUS 1964–68, XXXI, doc. 522](https://history.state.gov/historicaldocuments/frus1964-68v31/d522) (para. 12). [FRUS 1964–68, XXXII, doc. 226](https://history.state.gov/historicaldocuments/frus1964-68v32/d226). [[w.gaulle-discours-et-messages-vol]], 253 n.1. See [[cal.1963-11-03.latin-america]]. Names: Castro, Leoni. Check: the day. Check: the place.'
     src:
-      c: '37876339'
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v32/d226: 1'
         - 'w.gaulle-discours-et-messages-vol 253 n.1: 2'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v31/d522: 3'
+      c: daec231c
     tags: [name:castro-fidel, name:leoni-raul]
-    conflict:
-      - field: c
-        ours: Venezuela holds its elections; Cuba's effort to stir armed risings does not stop them, and the exposure of Cuban arms sent to Venezuela embarrasses Castro. On Dec. 1, despite the far left's orders and threats, 95 percent of registered voters take part in the election that makes Raúl Leoni President.
-        theirs: Venezuela holds its elections; Cuba's effort to stir armed risings does not stop them, and the exposure of Cuban arms sent to Venezuela embarrasses Castro. On Dec. 1 the voters turn out in overwhelming numbers, the FALN's attacks few and ineffectual; the terrorists are relatively quiet after.
-        base: Venezuela holds its elections; Cuba's effort to stir armed risings does not stop them, and the exposure of Cuban arms sent to Venezuela embarrasses Castro.
-        from: git merge lists/cal/196312.yaml
-      - field: cuts
-        ours:
-          -
-            - 155
-            - '1'
-          -
-            - 300
-            - '2'
-        theirs:
-          -
-            - 155
-            - '1'
-          -
-            - 293
-            - '2'
-        base: null
-        from: git merge lists/cal/196312.yaml
-      - field: src
-        ours:
-          c: '37876339'
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1964-68v32/d226: 1'
-            - 'w.gaulle-discours-et-messages-vol 253 n.1: 2'
-        theirs:
-          c: c4b6e73c
-          rows:
-            - 'https://history.state.gov/historicaldocuments/frus1964-68v32/d226: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1964-68v31/d522: 2'
-        base: null
-        from: git merge lists/cal/196312.yaml
   - id: cal.1963-12.voting-rights
     when: Dec.
     date: 1963-12

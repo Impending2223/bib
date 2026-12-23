@@ -5845,10 +5845,9 @@ entries:
     when: May 10
     date: '1960-05-10'
     thread: elections-1960-primaries
-    c: 'Primaries in Nebraska and West Virginia.{1} Republican: Nixon in Nebraska; unpledged delegates in West Virginia.{2} Democratic: Kennedy in Nebraska and West Virginia.{3} Charles J. Whiston is the final winner of the Republican House primary in West Virginia''s Second District.{4}'
+    c: 'Primaries in Nebraska and West Virginia.{1} Republican: Nixon in Nebraska; unpledged delegates in West Virginia.{2} Democratic: Kennedy in Nebraska and West Virginia.{3} Charles J. Whiston is the final winner of the Republican House primary in West Virginia''s Second District.{4} CQ: West Virginia Kennedy 236,510, 60.8 percent, Humphrey 152,187; Nebraska Kennedy 80,408, 88.7 percent, Nixon 74,356, 93.8 percent. Kennedy met the Catholic issue head-on, his well-financed organization against Humphrey''s hand-to-mouth one.{5}'
     n: 'Neb. *Official Report of the Board of State Canvassers*, Primary Election, May 10, 1960, pp. [3](https://govdocs.nebraska.gov/epubs/S1200/S001-1960prim_gen.pdf#page=4), [24](https://govdocs.nebraska.gov/epubs/S1200/S001-1960prim_gen.pdf#page=25); W. Va. *Blue Book*, 1960, pp. [723](https://www.wvlegislature.gov/legisdocs/publications/bluebook/WVS_Bluebook_1960.pdf#page=732), [747](https://www.wvlegislature.gov/legisdocs/publications/bluebook/WVS_Bluebook_1960.pdf#page=756). CQ Guide 6th (2010) 404–405. [[w.sorensen-kennedy]], 146, 147 (West Virginia, 61 to 39; Nebraska); [[w.white-making-of-the-president]], 112–14; [[w.mann-walls-of-jericho]], 267 (Kennedy carries West Virginia); [[w.caro-passage-of-power]], 84, 86 (West Virginia, May 10: Kennedy over Humphrey with more than 60 percent of the vote; not Nebraska nor the unpledged delegates); [[w.kallina-kennedy-v-nixon]], 67 (Kennedy carries Nebraska with 89 percent the day he wins West Virginia, against no organized opposition; 62 has the "sweeping victory of May 10"; not the Republican side or the figures); [[w.obrien-no-final-victories]], 75–76 (West Virginia: Kennedy 61 to 39, forty-eight of the fifty-five counties; Nebraska the same day: Kennedy 89.1 per cent, the largest Democratic vote since Roosevelt in 1940; not the Republican side); [[w.ambrose-nixon-1987]], 545; [[w.cq-weekly-report]], Feb. 12, 1960, 225; [[w.cq-weekly-report]], July 8, 1960, 1202; [[w.cq-weekly-report]], Nov. 15, 1963, 1958, 1959, 1964, 1972. Check: CQ''s table on 1972 gives Kennedy 89.1 percent in Nebraska, against 88.7 on 1964. See [[cal.1960-03-08.elections-1960]]. Names: Kennedy, Nixon, Whiston.'
     src:
-      c: 7dc4fa0f
       rows:
         - 'https://govdocs.nebraska.gov/epubs/S1200/S001-1960prim_gen.pdf#page=4: 1, 2, 3'
         - 'https://www.wvlegislature.gov/legisdocs/publications/bluebook/WVS_Bluebook_1960.pdf#page=732: 1, 2, 3'
@@ -5861,92 +5860,9 @@ entries:
         - 'w.ambrose-nixon-1987 545: 1, 2, 3'
         - 'w.cq-weekly-report Feb. 12, 1960, 225: date'
         - 'w.cq-weekly-report July 8, 1960, 1202: 4'
+        - 'w.cq-weekly-report Nov. 15, 1963, 1958, 1959, 1964, 1972: 1, 2, 3, 5'
+      c: 04036afb
     tags: [primary:1960-05-10, name:kennedy-john-f, name:nixon-richard-m, a:place:nebraska, a:place:west-virginia, name:charles-j-whiston]
-    conflict:
-      - field: c
-        ours: 'Primaries in Nebraska and West Virginia. Republican: Nixon in Nebraska; unpledged delegates in West Virginia. Democratic: Kennedy in Nebraska and West Virginia. Charles J. Whiston is the final winner of the Republican House primary in West Virginia''s Second District.'
-        theirs: 'Primaries in Nebraska and West Virginia. Republican: Nixon in Nebraska; unpledged delegates in West Virginia. Democratic: Kennedy in Nebraska and West Virginia. CQ: West Virginia Kennedy 236,510, 60.8 percent, Humphrey 152,187; Nebraska Kennedy 80,408, 88.7 percent, Nixon 74,356, 93.8 percent. Kennedy met the Catholic issue head-on, his well-financed organization against Humphrey''s hand-to-mouth one.'
-        base: 'Primaries in Nebraska and West Virginia. Republican: Nixon in Nebraska; unpledged delegates in West Virginia. Democratic: Kennedy in Nebraska and West Virginia.'
-        from: git merge lists/cal/196005.yaml
-      - field: cuts
-        ours:
-          -
-            - 40
-            - '1'
-          -
-            - 109
-            - '2'
-          -
-            - 160
-            - '3'
-          -
-            - 267
-            - '4'
-        theirs:
-          -
-            - 40
-            - '1'
-          -
-            - 109
-            - '2'
-          -
-            - 160
-            - '3'
-          -
-            - 403
-            - '4'
-        base:
-          -
-            - 40
-            - '1'
-          -
-            - 109
-            - '2'
-          -
-            - 160
-            - '3'
-        from: git merge lists/cal/196005.yaml
-      - field: src
-        ours:
-          c: 7dc4fa0f
-          rows:
-            - 'https://govdocs.nebraska.gov/epubs/S1200/S001-1960prim_gen.pdf#page=4: 1, 2, 3'
-            - 'https://www.wvlegislature.gov/legisdocs/publications/bluebook/WVS_Bluebook_1960.pdf#page=732: 1, 2, 3'
-            - 'w.sorensen-kennedy 146, 147: 1, 3'
-            - 'w.white-making-of-the-president 112–14: 1, 3'
-            - 'w.mann-walls-of-jericho 267: 3'
-            - 'w.caro-passage-of-power 84, 86: 3'
-            - 'w.kallina-kennedy-v-nixon 67: 1, 3'
-            - 'w.obrien-no-final-victories 75–76: 1, 3'
-            - 'w.ambrose-nixon-1987 545: 1, 2, 3'
-            - 'w.cq-weekly-report Feb. 12, 1960, 225: date'
-            - 'w.cq-weekly-report July 8, 1960, 1202: 4'
-        theirs:
-          c: ccc0ce59
-          rows:
-            - 'https://govdocs.nebraska.gov/epubs/S1200/S001-1960prim_gen.pdf#page=4: 1, 2, 3'
-            - 'https://www.wvlegislature.gov/legisdocs/publications/bluebook/WVS_Bluebook_1960.pdf#page=732: 1, 2, 3'
-            - 'w.sorensen-kennedy 146, 147: 1, 3'
-            - 'w.white-making-of-the-president 112–14: 1, 3'
-            - 'w.mann-walls-of-jericho 267: 3'
-            - 'w.caro-passage-of-power 84, 86: 3'
-            - 'w.kallina-kennedy-v-nixon 67: 1, 3'
-            - 'w.obrien-no-final-victories 75–76: 1, 3'
-            - 'w.ambrose-nixon-1987 545: 1, 2, 3'
-            - 'w.cq-weekly-report Nov. 15, 1963, 1958, 1959, 1964, 1972: 1, 2, 3, 4'
-        base:
-          c: 8848f44e
-          rows:
-            - 'https://govdocs.nebraska.gov/epubs/S1200/S001-1960prim_gen.pdf#page=4: 1, 2, 3'
-            - 'https://www.wvlegislature.gov/legisdocs/publications/bluebook/WVS_Bluebook_1960.pdf#page=732: 1, 2, 3'
-            - 'w.sorensen-kennedy 146, 147: 1, 3'
-            - 'w.white-making-of-the-president 112–14: 1, 3'
-            - 'w.mann-walls-of-jericho 267: 3'
-            - 'w.caro-passage-of-power 84, 86: 3'
-            - 'w.kallina-kennedy-v-nixon 67: 1, 3'
-            - 'w.obrien-no-final-victories 75–76: 1, 3'
-            - 'w.ambrose-nixon-1987 545: 1, 2, 3'
-        from: git merge lists/cal/196005.yaml
     time_range:
       - 1960-05-11T00:00Z
       - 1960-05-11T09:00Z
@@ -16126,25 +16042,12 @@ entries:
     c: 'Florida primary. Republican: Nixon, unopposed. Democratic: Smathers, unopposed.{1} Smathers''s slate a favorite-son candidacy.{2}'
     n: 'Fla. *Tabulation of Official Vote, Florida Primary Elections*, 1960, pp. [15](https://archive.org/details/TabulationofofficialvoteFloridaprimaryelections1960/page/n14), [18](https://archive.org/details/TabulationofofficialvoteFloridaprimaryelections1960/page/n17). CQ Guide 6th (2010) 405. [[w.cq-weekly-report]], Feb. 12, 1960, 225. [[w.cq-weekly-report]], Nov. 15, 1963, 1958, 1965, 1972. See [[cal.1960-03-08.elections-1960]]. Names: Smathers, Nixon.'
     src:
-      c: 69d934e8
       rows:
-        - 'https://archive.org/details/TabulationofofficialvoteFloridaprimaryelections1960/page/n14: all'
+        - 'https://archive.org/details/TabulationofofficialvoteFloridaprimaryelections1960/page/n14: 1'
         - 'w.cq-weekly-report Feb. 12, 1960, 225: date'
+        - 'w.cq-weekly-report Nov. 15, 1963, 1958, 1965, 1972: 1, 2'
+      c: e6b8c2c5
     tags: [primary:1960-05-24, name:smathers-george-a, name:nixon-richard-m, a:place:florida]
-    conflict:
-      - field: src
-        ours:
-          c: 69d934e8
-          rows:
-            - 'https://archive.org/details/TabulationofofficialvoteFloridaprimaryelections1960/page/n14: all'
-            - 'w.cq-weekly-report Feb. 12, 1960, 225: date'
-        theirs:
-          c: e6b8c2c5
-          rows:
-            - 'https://archive.org/details/TabulationofofficialvoteFloridaprimaryelections1960/page/n14: 1'
-            - 'w.cq-weekly-report Nov. 15, 1963, 1958, 1965, 1972: 1, 2'
-        base: null
-        from: git merge lists/cal/196005.yaml
     time_range:
       - 1960-05-25T01:00Z
       - 1960-05-25T08:00Z
