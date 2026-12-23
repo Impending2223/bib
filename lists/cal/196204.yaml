@@ -2151,7 +2151,7 @@ entries:
     thread: africa-algeria-morocco
     also: [france]
     c: 'Referendum on Algeria''s independence: yes 90.6 percent.{1} The French approve the Évian accords, by more than 90 percent of votes cast.{2}'
-    n: '[[w.gaulle-discours-et-messages-5]], Feb. 21, 1966, on the election, n.6. [[w.gaulle-lettres-notes-et-carnets-1986]], 416; [[w.gaulle-discours-et-messages-vol]], 165 n.3; [[w.gaulle-discours-et-messages-5]], 1969 n.29. Check: the count.'
+    n: '[[w.gaulle-discours-et-messages-5]], Feb. 21, 1966, on the election, n.6. [[w.gaulle-lettres-notes-et-carnets-1986]], 416; [[w.gaulle-discours-et-messages-vol]], 165 n.3; [[w.gaulle-discours-et-messages-5]], 1969 n.29; [[w.ddf-1962]], I, no. 91, 301 n.1. [[w.akten-zur-auswartigen-politik]], no. 148, 710 n.29 (the vote). [[w.akten-zur-auswartigen-politik]], no. 163, 772 n.21. Check: the count. Check: Blankenhorn gives 90.7 percent yes on a turnout of 75.6 percent ([[w.akten-zur-auswartigen-politik]], no. 148, 710 n.29).'
     src:
       c: d4d8b5c6
       rows:
@@ -2159,35 +2159,10 @@ entries:
         - 'w.gaulle-lettres-notes-et-carnets-1986 416: 2'
         - 'w.gaulle-discours-et-messages-vol 165 n.3: 1, 2'
         - 'w.gaulle-discours-et-messages-5 1969 n.29: 1, 2'
+        - 'w.ddf-1962 I, no. 91, 301 n.1: 1, 2'
+        - 'w.akten-zur-auswartigen-politik no. 148, 710 n.29: ?'
+        - 'w.akten-zur-auswartigen-politik no. 163, 772 n.21: 1, 2'
     tags: [polity:fr]
-    conflict:
-      - field: n
-        ours: '[[w.gaulle-discours-et-messages-5]], Feb. 21, 1966, on the election, n.6. [[w.gaulle-lettres-notes-et-carnets-1986]], 416; [[w.gaulle-discours-et-messages-vol]], 165 n.3; [[w.gaulle-discours-et-messages-5]], 1969 n.29. Check: the count.'
-        theirs: '[[w.gaulle-discours-et-messages-5]], Feb. 21, 1966, on the election, n.6. [[w.gaulle-lettres-notes-et-carnets-1986]], 416; [[w.ddf-1962]], I, no. 91, 301 n.1. [[w.akten-zur-auswartigen-politik]], no. 148, 710 n.29 (the vote). [[w.akten-zur-auswartigen-politik]], no. 163, 772 n.21. Check: the count. Check: Blankenhorn gives 90.7 percent yes on a turnout of 75.6 percent ([[w.akten-zur-auswartigen-politik]], no. 148, 710 n.29).'
-        base: '[[w.gaulle-discours-et-messages-5]], Feb. 21, 1966, on the election, n.6. [[w.gaulle-lettres-notes-et-carnets-1986]], 416. Check: the count.'
-        from: git merge lists/cal/196204.yaml
-      - field: src
-        ours:
-          c: d4d8b5c6
-          rows:
-            - 'w.gaulle-discours-et-messages-5 Feb. 21, 1966, on the election, n.6: 1'
-            - 'w.gaulle-lettres-notes-et-carnets-1986 416: 2'
-            - 'w.gaulle-discours-et-messages-vol 165 n.3: 1, 2'
-            - 'w.gaulle-discours-et-messages-5 1969 n.29: 1, 2'
-        theirs:
-          c: d4d8b5c6
-          rows:
-            - 'w.gaulle-discours-et-messages-5 Feb. 21, 1966, on the election, n.6: 1'
-            - 'w.gaulle-lettres-notes-et-carnets-1986 416: 2'
-            - 'w.ddf-1962 I, no. 91, 301 n.1: 1, 2'
-            - 'w.akten-zur-auswartigen-politik no. 148, 710 n.29: ?'
-            - 'w.akten-zur-auswartigen-politik no. 163, 772 n.21: 1, 2'
-        base:
-          c: d4d8b5c6
-          rows:
-            - 'w.gaulle-discours-et-messages-5 Feb. 21, 1966, on the election, n.6: 1'
-            - 'w.gaulle-lettres-notes-et-carnets-1986 416: 2'
-        from: git merge lists/cal/196204.yaml
   - id: cal.1962-04-08.west-germany
     when: Apr. 8
     date: '1962-04-08'
@@ -4778,7 +4753,7 @@ entries:
     cut_from:
       '2': '1'
       '3': '1'
-    n: '[FRUS 1964–68, XIII, doc. 5](https://history.state.gov/historicaldocuments/frus1964-68v13/d5) (para 5: the three criteria on which the Fouchet proposal "floundered"). FRUS 1961–63, XIII, docs. [22](https://history.state.gov/historicaldocuments/frus1961-63v13/d22) (circular, Nov. 3, 1961), [24](https://history.state.gov/historicaldocuments/frus1961-63v13/d24) (Spaak, Nov. 29, 1961), [35](https://history.state.gov/historicaldocuments/frus1961-63v13/d35) (circular, Apr. 27). [[w.gaulle-discours-et-messages-vol]], 5 n.1, 49 n.1; [[w.gaulle-discours-et-messages-5]], Feb. 21, 1966, on Europe, n.38, and Oct. 28, 1966, n.116. [[w.gaulle-discours-et-messages-5]], 1967 n.33; [[w.gaulle-lettres-notes-et-carnets-1986]], 416 (the ministers reject the second French plan, the Fouchet plan); [[w.gaulle-discours-et-messages-vol]], 177 n.2; [[w.gaulle-discours-et-messages-vol]], 229 n.1; [[w.gaulle-discours-et-messages-vol]], 379 n.1, 427 n.2. Check: the volume says Italy, too, rejected the proposals on Apr. 17, 1962. To check: [[w.camps-britain-and-the-european]]; [[w.vaisse-la-grandeur]]; [[w.giauque-grand-designs-and-visions]]. Names: Fouchet.'
+    n: '[FRUS 1964–68, XIII, doc. 5](https://history.state.gov/historicaldocuments/frus1964-68v13/d5) (para 5: the three criteria on which the Fouchet proposal "floundered"). FRUS 1961–63, XIII, docs. [22](https://history.state.gov/historicaldocuments/frus1961-63v13/d22) (circular, Nov. 3, 1961), [24](https://history.state.gov/historicaldocuments/frus1961-63v13/d24) (Spaak, Nov. 29, 1961), [35](https://history.state.gov/historicaldocuments/frus1961-63v13/d35) (circular, Apr. 27). [[w.gaulle-discours-et-messages-vol]], 5 n.1, 49 n.1; [[w.gaulle-discours-et-messages-5]], Feb. 21, 1966, on Europe, n.38, and Oct. 28, 1966, n.116. [[w.gaulle-discours-et-messages-5]], 1967 n.33; [[w.gaulle-lettres-notes-et-carnets-1986]], 416 (the ministers reject the second French plan, the Fouchet plan); [[w.gaulle-discours-et-messages-vol]], 177 n.2; [[w.gaulle-discours-et-messages-vol]], 229 n.1; [[w.gaulle-discours-et-messages-vol]], 379 n.1, 427 n.2. Check: the volume says Italy, too, rejected the proposals on Apr. 17, 1962; [[w.ddf-1962]], I, no. 118, 390 n.1. [[w.ddf-1962]], I, no. 132, 433–35. To check: [[w.camps-britain-and-the-european]]; [[w.vaisse-la-grandeur]]; [[w.giauque-grand-designs-and-visions]]. Names: Fouchet.'
     src:
       c: 43d036c4
       rows:
@@ -4790,12 +4765,6 @@ entries:
         - 'w.ddf-1962 I, no. 118, 390 n.1: 2'
         - 'w.ddf-1962 I, no. 132, 433–35: 4'
     tags: [name:fouchet-christian, a:place:paris, a:polity:be, a:polity:nl, a:polity:uk, a:polity:us]
-    conflict:
-      - field: n
-        ours: '[FRUS 1964–68, XIII, doc. 5](https://history.state.gov/historicaldocuments/frus1964-68v13/d5) (para 5: the three criteria on which the Fouchet proposal "floundered"). FRUS 1961–63, XIII, docs. [22](https://history.state.gov/historicaldocuments/frus1961-63v13/d22) (circular, Nov. 3, 1961), [24](https://history.state.gov/historicaldocuments/frus1961-63v13/d24) (Spaak, Nov. 29, 1961), [35](https://history.state.gov/historicaldocuments/frus1961-63v13/d35) (circular, Apr. 27). [[w.gaulle-discours-et-messages-vol]], 5 n.1, 49 n.1; [[w.gaulle-discours-et-messages-5]], Feb. 21, 1966, on Europe, n.38, and Oct. 28, 1966, n.116. [[w.gaulle-discours-et-messages-5]], 1967 n.33; [[w.gaulle-lettres-notes-et-carnets-1986]], 416 (the ministers reject the second French plan, the Fouchet plan); [[w.gaulle-discours-et-messages-vol]], 177 n.2; [[w.gaulle-discours-et-messages-vol]], 229 n.1; [[w.gaulle-discours-et-messages-vol]], 379 n.1, 427 n.2. Check: the volume says Italy, too, rejected the proposals on Apr. 17, 1962. To check: [[w.camps-britain-and-the-european]]; [[w.vaisse-la-grandeur]]; [[w.giauque-grand-designs-and-visions]]. Names: Fouchet.'
-        theirs: '[FRUS 1964–68, XIII, doc. 5](https://history.state.gov/historicaldocuments/frus1964-68v13/d5) (para 5: the three criteria on which the Fouchet proposal "floundered"). FRUS 1961–63, XIII, docs. [22](https://history.state.gov/historicaldocuments/frus1961-63v13/d22) (circular, Nov. 3, 1961), [24](https://history.state.gov/historicaldocuments/frus1961-63v13/d24) (Spaak, Nov. 29, 1961), [35](https://history.state.gov/historicaldocuments/frus1961-63v13/d35) (circular, Apr. 27). [[w.gaulle-discours-et-messages-vol]], 5 n.1, 49 n.1; [[w.gaulle-discours-et-messages-5]], Feb. 21, 1966, on Europe, n.38, and Oct. 28, 1966, n.116. [[w.gaulle-discours-et-messages-5]], 1967 n.33; [[w.gaulle-lettres-notes-et-carnets-1986]], 416 (the ministers reject the second French plan, the Fouchet plan); [[w.ddf-1962]], I, no. 118, 390 n.1. [[w.ddf-1962]], I, no. 132, 433–35. To check: [[w.camps-britain-and-the-european]]; [[w.vaisse-la-grandeur]]; [[w.giauque-grand-designs-and-visions]]. Names: Fouchet.'
-        base: '[FRUS 1964–68, XIII, doc. 5](https://history.state.gov/historicaldocuments/frus1964-68v13/d5) (para 5: the three criteria on which the Fouchet proposal "floundered"). FRUS 1961–63, XIII, docs. [22](https://history.state.gov/historicaldocuments/frus1961-63v13/d22) (circular, Nov. 3, 1961), [24](https://history.state.gov/historicaldocuments/frus1961-63v13/d24) (Spaak, Nov. 29, 1961), [35](https://history.state.gov/historicaldocuments/frus1961-63v13/d35) (circular, Apr. 27). [[w.gaulle-discours-et-messages-vol]], 5 n.1, 49 n.1; [[w.gaulle-discours-et-messages-5]], Feb. 21, 1966, on Europe, n.38, and Oct. 28, 1966, n.116. [[w.gaulle-discours-et-messages-5]], 1967 n.33; [[w.gaulle-lettres-notes-et-carnets-1986]], 416 (the ministers reject the second French plan, the Fouchet plan). To check: [[w.camps-britain-and-the-european]]; [[w.vaisse-la-grandeur]]; [[w.giauque-grand-designs-and-visions]]. Names: Fouchet.'
-        from: git merge lists/cal/196204.yaml
     short: the Fouchet plan fails
     time_range:
       - 1962-04-17T08:00Z
