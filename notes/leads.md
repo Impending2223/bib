@@ -3202,6 +3202,10 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - The Oct. 31 news conference entries: add the Public Papers cites (1963 volume).
 - `cal.1963-10-31.defense`, the Senate's Oct. 22 passage of H.R. 6500: CQ's $43,608,000 difference; check the figure.
 - District of Columbia matters have no thread (entries under states-and-cities), nor federal administrative procedure (under transition-and-staff): threads to propose.
+- p. 1918, Connally's "against the lynching of any man ... also against a lynching of the Constitution": no day or year on the page (entered on `cal.1963-10-28.congress-3`): date it from a record.
+- p. 1925, the table of public laws: the Haiku reader did not read it on the image; check each October signing day against the image.
+- p. 1919, the 1960 Philadelphia figures (Kennedy's 331,544; the three Negro wards' 39,542, 81.4 percent): not checked against the 1960 entries.
+- `cal.1963-10-31.elections-1964` is about 250 words over several topics: divide or cut (C8, C9).
 ### FRUS 1961, the uncited documents of Apr. 19-21 (notes/frus-reading/1961-04-5.tsv; patches `2026-12-22-frus-1961-04-5-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
 - Sukarno's Washington talks, Apr. 24-25 (`cal.1961-04-20.indonesia` tells the visit as planned): FRUS 1961-63, XXIII, after doc. 169.
 - The tabs to Bowles's memorandum on the visit (XXIII, doc. 168 n.1): not printed.
