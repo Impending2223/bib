@@ -2751,6 +2751,31 @@ Not found in the calendar; each from memory, to be found in a source before it i
 ### Persons
 - Doc. 311: Robert S. McCollum of State, not the register's robert-j; left untagged.
 - Doc. 57: "Abbas" and the Congolese minister "Bahizi" by surname only; doc. 180: the "Martin" of the Apr. 7 memorandum.
+
+## FRUS 1961-63, Apr. 16-18, 1961 (`notes/frus-reading/1961-04-4.tsv`; merged Dec. 23, 2026)
+
+- The unprinted records named in these documents' footnotes: in the witness registry and the entries' "To check".
+- The press accounts of General Trudeau's report that Voutov refers to (`cal.1961-04-17.comecon-3`; FRUS 1961-63, XVI, doc. 3): not sought.
+- FRUS 1961-63, X, doc. 140, XXIII, doc. 164 and XXV, doc. 360 are named by these documents and were not of the list.
+- Subandrio's "recent" speech (`cal.1961-04-18.indonesia-2`) and the Acheson proposal R. H. Johnson answers (`cal.1961-04-18.indonesia-4`): no date given.
+- The day of Robert E. McCann's release (`cal.1961-04-14.china`): not in FRUS 1961-63, XXII, doc. 22.
+- First names not given: Visutr, Wang, Morosov; Admiral Clark is tagged from the tree (`cal.1961-04-10.cuba-bay-of-pigs-7`); Ambassador Ponce of Ecuador (`cal.1961-04-18.latin-america`) is untagged.
+
+## Cankao xiaoxi, Jan. 22-24, 1960 (patches `2026-12-22-ckxx-1960-01-22-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
+
+### Sources not reached
+- The date of the Saionji article in *Japan-China Trade* 日中贸易 (Jan. 22, 4; `cal.1960-01-17.china-foreign-2`): the magazine.
+- The Japan-China talks broken off in 1958 and their $196 million (`cal.1960-01-19.japan-5`): the Kyodo or PRC record.
+- The drilling contractors' meeting at Oklahoma City where GE shows its rig, and its day (`cal.1960-01-23.oil`): *The New York Times*.
+- The National Airlines crash of Jan. 6, the airline and the place, and Julian Frank's insurance (`cal.1960-01-06.transportation`): the CAB report.
+- The State Statistical Bureau's communiqué of Jan. 22 (`cal.1960-01-22.china-economy-2`): *Renmin ribao*, Jan. 23, is the primary record; it settles the output figure the two readers give differently.
+
+### Units no source read dates
+- Rayburn's remark on American forces radio (`cal.1960-01-22.defense`), *Time*'s cover issue (`cal.1960-01-19.japan-and-korea-treaty-8`) and the Taipei meat-ban statement (`cal.1960-01-22.taiwan`): the day.
+
+### Persons
+- Names the paper gives only in characters or without a first name, to be matched to Latin forms: Deshmukh (Panjabrao Deshmukh?), Dhebar, Flickinger, the Japanese scientists (`cal.1960-01-22.soviet-union-space-2`), the Burmese party leaders, Marroquín Rojas, Gavrov.
+- cal.1960-01 Japanese scientists on the Soviet rocket (tag `hayashi`): the paper prints the commentator as 林克; perhaps Hayashi Katsuya 林克也, not confirmed.
 ## FRUS Oct. 1–4, 1961 (frus-1961-10-1, both readers, merged Dec. 23, 2026)
 - cal.1961-10-02.vietnam: Deptel 337 (FRUS 1961–63, I, doc. 136), its day.
 - cal.1961-10-03.berlin-and-vienna-3 and cal.1961-10-04.berlin-and-vienna-2: Clay's telegrams 601 and 640 (XIV, docs. 159, 161 n.3).
@@ -2966,3 +2991,74 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - Phelan on the Hughes loan, *The Reporter*, 1960 (598-99): the article and its date.
 - Greenfield's phrase, *The Reporter*, 1960 (569), and Kennedy's landslide joke (587): no day.
 - The newspapers and papers Ambrose's notes cite for 1960-62: not read.
+### FRUS 1961, the uncited documents of Apr. 19-21 (notes/frus-reading/1961-04-5.tsv; patches `2026-12-22-frus-1961-04-5-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
+- Sukarno's Washington talks, Apr. 24-25 (`cal.1961-04-20.indonesia` tells the visit as planned): FRUS 1961-63, XXIII, after doc. 169.
+- The tabs to Bowles's memorandum on the visit (XXIII, doc. 168 n.1): not printed.
+- Komer's memorandum to Rostow on Communist China (XXIII, doc. 169): "Not found" by the editors (n.4); Kennedy Library, NSF. `cal.1961-04-21.indonesia-2`.
+- Ball's study of aid to India and Pakistan (XIX, doc. 14): not printed. `cal.1961-04-19.foreign-aid`.
+- Who "FAMau" is, in the approval of the India aid recommendations: `cal.1961-04-22.foreign-aid`.
+- Embtel 1533 from Karachi and the American officials' remarks Ayub cites, undated (XIX, doc. 15): `cal.1961-04-19.south-asia-2`.
+- Whether Henry Raymont's reported execution was denied, and whether the Human Rights Commission met on Apr. 21 (X, doc. 160): `cal.1961-04-20.cuba-bay-of-pigs-16` and `-17`.
+- Who "Dean" of the U.S. Mission is in USUN telegram 2944 (XXV, doc. 168 n.2): `cal.1961-04-20.united-nations`.
+### FRUS 1961, the uncited documents of Apr. 22-26 (notes/frus-reading/1961-04-6.tsv; patches `2026-12-22-frus-1961-04-6-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
+#### Sources not reached
+- Kennedy Library, National Security Files, USIA, box 290: who Edgar D. Brooke's deputy director of policy and plans was (XXV, doc. 121).
+- Circular telegram 1662, Central Files 737.00/4-2361 (X, doc. 171).
+- COMSECONDFLT telegram 232129Z, Apr. 23; Lisbon telegram 795, Apr. 25; the Nitze memorandum of Apr. 26 (RG 330, Cuba 381); King's report of May 3; Rome telegram 4320; the June 8 memorandum of the Schlesinger, Knight and Blue talk; Komer's memorandum of June 9: cited, none read.
+- The Kohler one-page memorandum of Apr. 21 (XIV, doc. 21 n.3); the Congo notes of Apr. 22 (XX, doc. 60 n.2).
+- XXI, doc. 254: the matter of Ball's memorandum to Dulles, not declassified (870B.2569/4-2661).
+- XIII, doc. 102: General de Gaulle's statement on national defense, which the source does not identify; the French record.
+#### Units no source read dates
+- When Menzies told Sukarno he wanted West Irian settled peacefully (XXIII, doc. 172).
+- The day of King's meetings in Italy (`cal.1961-04.italy-2`).
+- The day of Echandi's two conversations reported in despatch 625 (`cal.1961-04-25.latin-america-costa-rica`).
+- The day of Kasavubu's request to stop arms to Tshombe (`cal.1961-04-25.congo-2`).
+#### To check
+- The dated acts of the CIA chronology (X-XII supplement, doc. 259) and of the air narrative (X, doc. 180) against the calendar's entries of their days: not checked act by act.
+- The printing year of the FRUS 1961-63, X-XII microfiche supplement: the tree gives 1998 and 2021, and neither `tools/bib/vis.py` nor `sources/provenance.yaml` settles it.
+### FRUS 1961, the uncited documents of Apr. 27-30 (notes/frus-reading/1961-04-7.tsv; patches `2026-12-22-frus-1961-04-7-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
+#### Sources not reached
+- The records of the Monrovia conference (May 8-12) and the Coquilhatville round table: FRUS XX, XXI for May (`cal.1961-05-08.africa`, `cal.1961-04-28.congo`).
+- *Documents on Disarmament, 1961*, 142-143: the words of the President's May 5 statement (`cal.1961-05-05.testing`).
+- *Public Papers, 1961*, 345-346: the May 2 textile statement (`cal.1961-05-02.trade`).
+- The approved SNIE 85-61: not found, told from the draft (`cal.1961-04-28.cuba-3`).
+- The Bronez memorandum: not declassified (`cal.1961-04-27.japan`).
+- The five papers for the Apr. 27 NSC, Lot 66 D 95 and RG 330: not held (`cal.1961-04-27.cuba`).
+- The final of Kennedy's reply to Macmillan drafted May 16: not found (`cal.1961-05-16.testing`).
+#### To check
+- Who the Plimpton, Strong, Ludlow and Palmer of the Apr. 27 refugee meeting were (Strong tagged as Robert C. Strong, Director of Near Eastern Affairs, FRUS names index, not the document's own identification; Palmer not tagged) (`cal.1961-04-27.middle-east`).
+## FRUS 1961, the uncited documents of May 1-4 (`notes/frus-reading/1961-05-1.tsv`; patches `2026-12-22-frus-1961-05-1-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
+- Telegrams 1659 and 1673 (Saigon, May 2), 1368 (Phnom Penh, May 4) and 1979 (Bangkok, May 5), and the Harriman-Nehru memorandum of May 5: not printed (`cal.1961-05-02.laos-5`, `cal.1961-05-04.laos-2`, `cal.1961-05-05.laos-2`).
+- The Chiefs' and service secretaries' memoranda attached to FRUS 1961-63, XXIV, doc. 75, and Lemnitzer's telegram 021215Z: not printed (`cal.1961-05-02.laos-7`, `-8`).
+- The minutes of the 482d NSC meeting (`cal.1961-05-02.laos-9`); USUN telegram 3069, May 9 (`cal.1961-05-09.middle-east`).
+- Harman's memorandum of Feb. 27, Tab A to FRUS 1961-63, XVII, doc. 39: not printed (`cal.1961-02-27.israel`).
+- The Ball-Bowles telephone conversation of May 2, FRUS 1961-63, X, doc. 191 n.3 (`cal.1961-05-02.cuba-8`).
+- *Pravda* of Apr. 28, 30 and May 1 and the Warsaw communique of Apr. 28: not read (`cal.1961-04-28.soviet-union`, `cal.1961-05-01.soviet-union`, `cal.1961-04-28.poland`).
+- The President's textile statement in the *Public Papers, 1961*: its day (`cal.1961-05-02.trade`).
+- Rusk's and Kennedy's appointment books, May 5 (`cal.1961-05.china`).
+- FRUS 1961-63, X, doc. 182 (the Apr. 27 "Plan for Cuba") and I, doc. 42 (the task-force drafts): not of this list.
+### To check
+- Kroll's visit to Khrushchev, Apr. 23 or 24: the German or Soviet record (`cal.1961-04-23.berlin-and-vienna`).
+- The *Times* correspondent who knew of the Gribble and Kirsch marriages (`cal.1961-05-02.soviet-union-culture`).
+- The full name of Jeanneny (`cal.1961-05-03.cuba-bay-of-pigs-4`).
+## *Cankao xiaoxi*, Jan. 26, 1960 (patches `2026-12-22-ckxx-1960-01-26-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
+- The originals of the translated items: *Newsweek*, Jan. 4, "Hound Dog" (`cal.1960-01-04.defense-2`; SAC's commander); *New York Times*, Jan. 11 (Truman), Jan. 21 editorial, the Hong Kong dispatches and Durdin; *L'Humanité*, Jan. 5-9 (Vidal) and Jan. 22-23; *The Times*, Husain's letter of Jan. 19 and Han Suyin's of December.
+- The Indian press on Ne Win's visit (*Hindustan Times*, *Statesman*, *Indian Express*; `cal.1960-01-23.south-asia`) and the Rangoon *Guardian* (`cal.1960-01-23.burma`).
+- Subandrio's reply to Chen Yi, its text promised for Jan. 27: the paper's Feb. 1 issue (`cal.1960-01-23.indonesia`).
+- The U.S. or Peking record of the Quemoy shelling of Jan. 21 (`cal.1960-01-21.china-foreign-2`); the State Department record of the Jan. 19 principals' meeting on Peking and disarmament (`cal.1960-01-23.testing-5`).
+### Units no source read dates
+- Amritananda's visit to China, before Jan. 18 (`cal.1960-01-18.china-foreign-4`).
+### To check
+- Iseki Yūjirō's section chief (远藤藤又男) against a Japanese source (`cal.1960-01-19.japan-6`).
+## *Cankao xiaoxi*, Jan. 27 and Feb. 1, 1960 (patches `2026-12-23-ckxx-1960-01-27-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
+- Eisenhower's address to the "Dinner With Ike" rallies, Jan. 27: the [American Presidency Project text](https://www.presidency.ucsb.edu/documents/address-los-angeles-the-nationwide-republican-dinner-with-ike-rallies), not read (`cal.1960-01-27.republican-party`).
+- The Commons debates at Ottawa (Green, Jan. 22) and London (Rodgers to Atkins, Jan. 27); the *Congressional Record*, Jan. 29 (Mansfield, Javits).
+- Subandrio's letter of Jan. 23 in the Indonesian release (`cal.1960-01-23.indonesia`); the Soviet text of Gromyko's memorandum to Japan (`cal.1960-01-27.japan-and-korea-treaty`); the originals of the translated items.
+### To check
+- The Japanese readings of 细川隆元 (Asahi Broadcasting, `cal.1960-01-22.testing-4`) and 秦正流 (*Asahi*, Moscow, `cal.1960-01-05.soviet-union-space`), against an authority.
+- The Latin forms of 门胁, Japan's ambassador at Moscow (`cal.1960-01-27.japan-and-korea-treaty`), 加亚·阿马加 (`cal.1960-01-23.indonesia-2`) and 比斯基罗里 (`cal.1960-01-05.soviet-union-4`); the Indian paper 甘露市场报 (`cal.1960-01-27.south-asia-3`).
+## *Cankao xiaoxi*, Feb. 2 and 3, 1960 (patches `2026-12-23-ckxx-1960-02-02-sonnet`, `-haiku`, `-merge`, `-merge-threads`; merged Dec. 23, 2026)
+- The *Renmin ribao* editorials of Jan. 31 and Feb. 1, 1960 on the Burma agreements, to read against [[cal.1960-01-31.china-foreign]] and [[cal.1960-02-01.china-foreign]].
+- *Esquire*, January 1960, the forecasts for the sixties ([[cal.1960-01.space-2]], [[cal.1960-01.transportation]], [[cal.1960-01.health]]).
+### Persons
+- Names not identified: 埃瓦德 (NASA Lewis; the second reader gives Ewald), 安赫利尼 (Buenos Aires police), 克伦普 and 奥巴克 (doctors), 德腊雅特 (Jakarta), 门胁 (Ambassador Kadowaki, given name).

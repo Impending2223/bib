@@ -25,3 +25,20 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1964-06-27 | *Sel'skaya zhizn'* | article, Davtyan, hydroponics in open ground | an experiment with vegetables | [[w.khrushchev-1964-stenogrammy]], 450 n.16
 1964-09-05 | *Pravda* | decree printed | egg and poultry-meat production on an industrial basis | [[w.khrushchev-1964-stenogrammy]], 454 n.63
 1960-03-10 | *Le Monde* | news report (not said to be front page) | the arrests and internments discussed at the Algerian Affairs Committee of Mar. 9 | de Gaulle, *Lettres, notes et carnets*, VIII, 338
+1960-01-04 | *Newsweek* | article, "Hound Dog" | the Air Force's missile strike force built on Hound Dog and the B-52G | [[w.cankao-xiaoxi]], Jan. 26, 1960, 3
+1960-01-05 | *L'Humanité* | series, Vidal, Jan. 5-9 | "Dawn on the Roof of the World", five full pages from Tibet | [[w.cankao-xiaoxi]], Jan. 26, 1960, 4
+1960-01-11 | *New York Times* | article by Truman | a bipartisan approach to the summit | [[w.cankao-xiaoxi]], Jan. 26, 1960, 3
+1960-01-21 | *New York Times* | editorial, "The Russians in India" | India wishes friendship with both | [[w.cankao-xiaoxi]], Jan. 26, 1960, 2
+1960-01-23 | *New York Times* | front page | the Hong Kong dispatch on Peking's 1959 figures | [[w.cankao-xiaoxi]], Jan. 26, 1960, 1
+1960-01-23 | Rangoon dailies | front pages | Ne Win's visit to China | [[w.cankao-xiaoxi]], Jan. 26, 1960, 2
+1960-01-23 | Delhi dailies | front pages | Ne Win's visit to China; the McMahon Line | [[w.cankao-xiaoxi]], Jan. 26, 1960, 2
+1960-01-23 | Paris dailies (*L'Humanité*) | comment | the Élysée communiqué on Algeria | [[w.cankao-xiaoxi]], Jan. 26, 1960, 3
+1960-01-24 | Peking papers | editorials | welcome to Ne Win | [[w.cankao-xiaoxi]], Jan. 26, 1960, 1
+1960-01-20 | *Rongyu bao* 荣誉报 (Bangkok) | article | China's gift of a radio station to Sihanouk | [[w.cankao-xiaoxi]], Feb. 2, 1960, 2
+1960-01-29 | *Asahi*, *Mainichi* (Tokyo) | front pages | the Soviet memorandum on the security treaty | [[w.cankao-xiaoxi]], Feb. 2, 1960, 2
+1960-01-30 | *Times of India* | report from London | India negotiating for British missiles | [[w.cankao-xiaoxi]], Feb. 3, 1960, 2
+1960-01-31 | *Guardian* (Rangoon) | editorial | the Burma settlement's spirit for India and Indonesia | [[w.cankao-xiaoxi]], Feb. 2, 1960, 1
+1960-01-31 | *The Hindu* | Rangaswami's report | India's reply to China; a China-Nepal pact | [[w.cankao-xiaoxi]], Feb. 3, 1960, 1
+1960-01-31 | *Washington Post* and *Times Herald* | editorial | Gates's intelligence rule | [[w.cankao-xiaoxi]], Feb. 3, 1960, 3
+1960-02-01 | *Renmin ribao* | editorial | the China-Burma agreement a guide for Asian states | [[w.cankao-xiaoxi]], Feb. 3, 1960, 1
+1960-02-01 | *Hindustan Standard*, *Amrita Bazar Patrika* | comment | the Burma pact and the border | [[w.cankao-xiaoxi]], Feb. 3, 1960, 1
