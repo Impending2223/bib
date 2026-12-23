@@ -9048,6 +9048,7 @@ entries:
   - id: cal.1963.crime-and-hijacking
     when: '1963'
     date: '1963'
+    at: before 1963-11
     place: washington
     thread: crime-and-hijacking
     c: McCulloch introduces H.R. 3696, a sports bribery bill, referred to House Judiciary; no hearings scheduled.
@@ -9062,14 +9063,11 @@ entries:
     n: '[FRUS 1964–68, XXXII, doc. 371](https://history.state.gov/historicaldocuments/frus1964-68v32/d371) (point 3; the agreement’s day not given). Made public: FRUS 1964–68, XXXII (2005). Names: Macmillan, Kennedy, Jagan. Check: the day and place.'
     tags: [name:macmillan-harold, name:kennedy-john-f, name:jagan-cheddi-b]
   - id: cal.1963.space-2
-    when: 1963, after the ITU conference of October
+    when: '1963'
     date: '1963'
     thread: space
-    follows:
-      - cal.1963-10.space-2
-    c: Kennedy states the results of the ITU Space Communication Conference.
-    n: '[FRUS 1964–68, XXXIV, doc. 63](https://history.state.gov/historicaldocuments/frus1964-68v34/d63) (section I, “the President’s statement on the results”). Names: Kennedy. Check: the day, and that the President was Kennedy (before Nov. 22).'
-    tags: [name:kennedy-john-f, ok:fields-at]
+    c: 'On the NASA budget, Pastore, manager of the 1962 bill, complains "we were led to believe that practically all this work would be done by a private corporation", and continued public spending could reopen the "giveaway" debate, though synchronous satellites "may provide the most useful and economical worldwide satellite communications system". Monroney: the corporation gets a "free ride".'
+    n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1912. Names: Pastore, Monroney. Check: the day.'
   - id: cal.1963.space-3
     when: '1963'
     date: '1963'
@@ -9078,9 +9076,19 @@ entries:
     c: 'On the NASA budget, Pastore, manager of the 1962 bill, complains Congress was led to believe a private corporation would do practically all the development, and continued public spending could reopen the "giveaway" debate. Monroney: the corporation gets a "free ride".'
     n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1912. Names: Pastore, Monroney. Check: the day.'
     tags: [name:pastore-john-o, name:monroney-almer-s]
+  - id: cal.1963.space-4
+    when: 1963, after the ITU conference of October
+    date: '1963'
+    thread: space
+    follows:
+      - cal.1963-10.space-4
+    c: Kennedy states the results of the ITU Space Communication Conference.
+    n: '[FRUS 1964–68, XXXIV, doc. 63](https://history.state.gov/historicaldocuments/frus1964-68v34/d63) (section I, “the President’s statement on the results”). Names: Kennedy. Check: the day, and that the President was Kennedy (before Nov. 22).'
+    tags: [name:kennedy-john-f, ok:fields-at]
   - id: cal.1963.elections-1963
     when: '1963'
     date: '1963'
+    at: before 1963-11
     thread: elections-1963
     c: 'Kentucky''s campaign for governor: Nunn pledges to rescind Combs''s June 26 order against discrimination in licensed businesses, calling it "dictatorial" and a bid to deliver Kentucky to Kennedy in 1964; Breathitt, first endorsing it, later pledges to leave the issue to the legislature and accuses Nunn of promoting hate and discord; Nunn attacks Breathitt''s ties to the Kennedys and the "mess in Frankfort", Breathitt defends Combs''s economic and education policies.'
     n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1904. Names: Nunn, Breathitt, Combs, Kennedy. Check: the days.'
@@ -9088,19 +9096,41 @@ entries:
   - id: cal.1963.elections-1963-2
     when: '1963'
     date: '1963'
+    at: before 1963-11
     thread: elections-1963
     also: [mississippi]
-    c: 'Mississippi''s campaign: Johnson relies on his 1962 stand against Meredith''s enrollment, warns a two-party system would end "our way of life" and benefit "the 92,000 Negroes", pledges to work for Kennedy''s defeat and endorses free electors, with Barnett''s backing. Phillips pledges segregation and a conservative President in 1964, posts "Rubel ''63, Barry ''64" without Goldwater''s endorsement, and charges Johnson and Barnett made a "secret deal" with Robert Kennedy to admit Meredith.'
+    c: 'Mississippi''s campaign: Johnson relies on his 1962 stand against Meredith''s enrollment, warns a two-party system would end "our way of life" and benefit "the 92,000 Negroes", pledges to work for Kennedy''s defeat and endorses free electors, with Barnett''s backing. Phillips pledges segregation and a conservative President in 1964, posts "Rubel ''63, Barry ''64" without Goldwater''s endorsement, and charges Johnson and Barnett made a "secret deal" with Robert Kennedy to admit Meredith.{1} Phillips cites transcripts of reported telephone calls.{2}'
     n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1904. Names: Johnson, Phillips, Barnett, Meredith, Robert Kennedy, Goldwater. Check: the days.'
+    src:
+      c: 2fed229c
+      rows:
+        - 'w.cq-weekly-report Nov. 8, 1963, 1904: 1, 2'
     tags: [name:johnson-paul-b-jr, name:phillips-rubel, name:barnett-ross-r, name:meredith-james-h, name:kennedy-robert-f, name:goldwater-barry-m]
   - id: cal.1963.mayors
     when: '1963'
     date: '1963'
+    at: before 1963-11
+    place: philadelphia
     thread: mayors
     also: [elections-1963]
     c: 'Philadelphia''s campaign, a test of white reaction to racial disturbances and the administration''s civil rights policy: McDermott stresses safety "to the city streets" and says government may be going too far against the right to choose neighborhood and schools.'
     n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1906. Names: McDermott. Check: the days.'
     tags: [name:mcdermott-james-t]
+  - id: cal.1963.elections-1964-3
+    when: '1963'
+    date: '1963'
+    thread: elections-1964
+    also: [press-and-broadcasting]
+    c: 'James Reston in the *New York Times*: Rockefeller has as much chance of losing the Republican nomination as of going broke.'
+    n: '[[w.buchanan-greatest-comeback]], 40. Names: Reston, Rockefeller.'
+    tags: [name:reston-james, name:rockefeller-nelson]
+  - id: cal.1963.elections-1964-2
+    when: '1963'
+    date: '1963'
+    thread: elections-1964
+    c: 'Eisenhower to Mazo, of Nixon: "We wouldn''t have any God damned Bay of Pigs with Dick in that damn place"; Nixon disliked because "he ain''t ''pretty''" on television; Eisenhower thinks Nixon far above Kennedy, "Little Boy Blue."'
+    n: '[[w.buchanan-greatest-comeback]], 158. Names: Eisenhower, Mazo, Nixon, Kennedy. Check: the year; Buchanan says as 1964 approached.'
+    tags: [name:eisenhower-dwight-d, name:earl-mazo, name:nixon-richard-m, name:kennedy-john-f, ok:fields-place]
   - id: cal.1963.desegregation-schools
     when: '1963'
     date: '1963'
@@ -9175,3 +9205,20 @@ entries:
     c: The Soviets try and execute Penkovsky, who had given American and British intelligence information on Soviet missile forces and technology since 1961.
     n: '[FRUS 1964–68, X, doc. 13](https://history.state.gov/historicaldocuments/frus1964-68v10/d13) (n.2). See [[cal.1962-10-22.intelligence-2]]. Names: Penkovsky. Check: the days; the note also puts the arrest in 1963, the calendar has it Oct. 22, 1962.'
     tags: [name:oleg-penkovsky]
+  - id: cal.1963.soviet-union-8
+    when: '1963'
+    date: '1963'
+    place: moscow
+    thread: soviet-union-culture
+    c: Shostakovich's *Katerina Izmailova*, taken off the stage in the mid-1930s, plays again in many Soviet theatres in a new authorial version.
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 380 n.43. Names: Shostakovich. Check: the place.'
+    tags: [polity:ussr, name:shostakovich]
+  - id: cal.1963.soviet-union-7
+    when: 1963, summer
+    date: '1963'
+    at: before 1963-06-21
+    place: warsaw
+    thread: soviet-union-culture
+    c: 'Warsaw: the UNESCO theater institute''s congress. The Soviet delegation, Surkov, Tsarev and Markov among it, with the socialist states'' carries a resolution against Venezuela''s discrimination against delegates from Cuba and Latin America and one keeping a West German out of the institute''s executive; a young Cuban director backs the Soviet line on Stanislavsky with an argument from Freud that Surkov puts down to misunderstanding.'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 443–444 (Surkov). Names: Ye. D. Surkov, Tsarev, Markov. Check: the month; the congress''s own record of the votes. The volume''s index gives this Surkov as Ye. D. Surkov (439, 443–445).'
+    tags: [name:ye-d-surkov, name:m-i-tsarev, name:p-a-markov, polity:ussr]

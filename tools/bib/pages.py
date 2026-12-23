@@ -63,6 +63,7 @@ import html
 import json
 import os
 import re
+import sys
 
 from . import store
 
@@ -904,9 +905,13 @@ def measure(out):
     """[{page, bytes, units, unit, budget, over, exempt, stub, family}] for every built page, largest first: the
     HTML alone (a calendar page's days' month files load when opened, lazydays.py)."""
     rows = []
+    live = live_pages()
     for name, path in built(out).items():
         text = open(path, encoding="utf-8").read()
         fam = family(name)
+        if left_over(name, fam, live) and not stubbed(text):
+            print(f"left by an earlier build, not measured (delete it): {path}", file=sys.stderr)
+            continue
         rx, unit = UNITS.get(fam, (ANCHOR, "anchors"))
         n = os.path.getsize(path)
         b = budget(name)
@@ -914,8 +919,16 @@ def measure(out):
         over = n > b and not exempt(name)
         rows.append({"page": name, "bytes": n, "units": units, "unit": unit, "budget": b,
                      "over": over, "exempt": exempt(name), "stub": stubbed(text), "family": fam,
-                     "alone": over and fam == "names" and units == 1 and one_year(name)})   # no split divides it
+                     "alone": over and (fam == "names" and units == 1 and one_year(name)     # no split divides it
+                                        or bool(re.match(r"^cal\d{4}-\d\d\.html$", name)))})   # nor a month's
     return sorted(rows, key=lambda r: -r["bytes"])
+
+
+def left_over(name, fam, live):
+    """A part of a thread or a place that the plan no longer builds: an earlier build's page, which a plan would take
+    for a thread of its own (threads-laos-1960Q4, threads "laos-1960Q4") and split."""
+    m = re.match(r"^(?:threads|places)-(.+?)-\d{4}(?:Q\d|-\d\d)?x*$", name[:-5])
+    return bool(m) and name[:-5] not in live and m.group(1) in (conf().get(name.split("-")[0]) or {})
 
 
 def one_year(name):
@@ -1461,15 +1474,16 @@ def report(rows, prop=None):
     for r in rows:
         if r["stub"]:
             continue
-        mark = ("OVER, one year of one person: no split by years divides it" if r.get("alone") else "OVER") if r["over"] else (
+        mark = (("OVER, one month: the calendar's least part" if r["family"] == "cal" else
+                 "OVER, one year of one person: no split by years divides it") if r.get("alone") else "OVER") if r["over"] else (
             "exempt" if r["exempt"] else "")
         out.append(f"{r['page']:<36} {mb(r['bytes']):>9} {r['units']:>8,} {r['unit']:<7}  {mb(r['budget']):>6} {mark}")
     stubs = [r["page"] for r in rows if r["stub"]]
     over = [r for r in rows if r["over"]]
     out.append(f"{len(rows) - len(stubs)} pages, {sum(r['bytes'] for r in rows if not r['stub']) / MB:.0f} MB; "
                f"{len(stubs)} forwarding stubs; {len(over)} over budget"
-               + (f" ({sum(1 for r in over if r.get('alone'))} a single year of one person's Names entry, which no split "
-                  "by years divides)"
+               + (f" ({sum(1 for r in over if r.get('alone'))} a single month of the calendar or a single year of one "
+                  "person's Names entry, which no split divides)"
                   if any(r.get("alone") for r in over) else ""))
     for r in rows:
         if r["exempt"] and not r["stub"]:

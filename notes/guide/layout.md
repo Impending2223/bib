@@ -16,6 +16,7 @@ inbox/                    patch files waiting to be merged
 congress/<NN>.yaml        each Congress at its opening (87–93), on build/congress.html ("Elections"): House by state and
                           district (0 = at large), Senate by state and class
 congress/religion-1960.yaml  each Member's religion, 86th Congress, from CQ (kept by hand; tools/bib/religion.py)
+congress/scores/<issue>.yaml  CQ's scores of the Members, a table an issue (kept by hand; schema in tools/bib/scores.py)
 congress/geo.json         district and state shapes, projected and simplified
 elections/<YYYY>.yaml     President, House and Senate returns, 1956–74 (generated; never edit)
 elections/readings/<YYYY>.yaml  figures read by eye from the Clerk's pages, with a note on each ruling
@@ -136,6 +137,8 @@ tools/threads/file_sorted.py  files older entries under a newer thread from sort
 tools/works/quote_check.py  a book's quotations in the calendar, looked for in its text
 tools/congress/           one-time scripts that made congress/ (see below)
 tools/executive/          the one-time script that seeded executive/ from POCOM
+tools/daybook/beside.py    a newspaper issue's text set beside the lines a patch made from it, a page at a time, for the
+                          reader's last comparison (S11); reads only
 ```
 
 | key  | cited as  | list                                         |

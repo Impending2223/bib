@@ -60,7 +60,7 @@ GOVDOC = re.compile(r"Manual|Statistics|Journal|Laws|Acts|Yearbook|Report|Bullet
                     r"Hearings?|Proceedings|Digest|Record|Systems Analysis|Statistical|Minerals|Census|Session")
 TABLE_TAGS = {"primary", "primaries", "election", "governors", "special", "legislatures", "statefin", "budget", "bill",
               "appropriations", "debt-limits", "oilworld", "oilprice", "conventions", "rollcall", "congress",
-              "committees", "executive", "wardead", "religion"}
+              "committees", "executive", "wardead", "religion", "scores"}
 LISTREF = re.compile(r"\b(?:K–J Adm\.|K–J Cong\.|Opp\.|1968|Adm\.|Cong\.|Wg\.|Viet\.)\s+II\b")
 # words that are surnames in Part III but also places or things; a hit on one is marked "?"
 AMBIG = {"Temple", "Alcorn", "Armstrong", "Kelly", "White", "Black", "Brown", "Green", "Long", "King", "Young", "Little", "Rich", "Washington", "Jackson",

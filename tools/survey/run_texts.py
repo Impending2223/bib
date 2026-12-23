@@ -1,7 +1,7 @@
 """The runs of a volume of diplomatic papers: its list of documents cut into short runs, and each run's own text.
 
     python3 tools/survey/run_texts.py cut  LIST.tsv OUTDIR --pages 65 [--order 1] [--prefix 1962-1]
-    python3 tools/survey/run_texts.py text RUN.tsv VOLUME.txt OUT.txt [--name "DDF 1962, I"]
+    python3 tools/survey/run_texts.py text RUN.tsv VOLUME.txt OUT.txt [--name "DDF 1962, I"] [--tail]
 
 LIST.tsv is a list made by `document_lists.py`; VOLUME.txt is `pdftotext -layout` of the volume.
 
@@ -12,6 +12,8 @@ STYLE (keep it):
  2. `text` writes only the pages of the run's documents, each page once, headed "=== NAME: PDF page 168, printed p. 62 ==="
     (the printed page from the row's own offset), blank lines and runs of spaces closed up. The next document's opening on
     the last page stays: it is the page's text. The text finds and reads; what C2 names is checked against the image.
+ 3. `--tail` adds the page after each document: a list whose pages are counted from one opening to the next (AAPD) leaves
+    out the page on which a document ends and the next begins.
 """
 import argparse
 import csv
@@ -36,11 +38,11 @@ def cut(rs, pages):
     return runs
 
 
-def text(rs, vol, name):
+def text(rs, vol, name, tail=False):
     out, seen = [], set()
     for r in rs:
         first = int(r["pdf"])
-        for p in range(first, first + int(r["pages"] or 1)):
+        for p in range(first, first + int(r["pages"] or 1) + tail):
             if p in seen or p > len(vol):
                 continue
             seen.add(p)
@@ -64,6 +66,7 @@ def main():
     t.add_argument("volume")
     t.add_argument("out")
     t.add_argument("--name", default="")
+    t.add_argument("--tail", action="store_true")
     o = a.parse_args()
     if o.cmd == "cut":
         cols, rs = rows(o.list)
@@ -74,7 +77,7 @@ def main():
             print(p, len(run), "documents,", sum(int(r["pages"] or 1) for r in run), "pages,", run[0]["date"], "to", run[-1]["date"])
     else:
         vol = open(o.volume, encoding="utf-8", errors="replace").read().split("\f")
-        open(o.out, "w", encoding="utf-8").write(text(rows(o.run)[1], vol, o.name))
+        open(o.out, "w", encoding="utf-8").write(text(rows(o.run)[1], vol, o.name, o.tail))
 
 
 if __name__ == "__main__":
