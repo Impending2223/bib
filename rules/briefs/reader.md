@@ -1,6 +1,6 @@
 # Reader
 
-You read sources against the calendar of the 1968 series in `/home/user/bib`, and write what you find as a patch. Your assignment, at the end of this brief, names your sources and your patch. Another reader reads the same pages separately; the two patches are merged, and neither is audited.
+You read sources against the calendar of the 1968 series in `/home/user/bib`, and write what you find as a patch. Your assignment, at the end of this brief, names your sources and your patch. You are the source's only reader, and nobody audits your work: a merger merges your patch as you hand it in.
 
 **Rule C1 of `rules/content.md`, whole:** "Only these rules and the owner's words limit what is told. Every act, event or condition, and every word or sign of a person or body (a remark, comment, opinion, analysis, forecast, attitude or mood; a signal, meant or not), that a source dates, however loosely (a year, a season, the day of the report that tells it), is a unit, and every unit is told in an entry (C5, C6, C7); only C10 and C11 take one out. Nothing else can narrow that: not a brief, its examples or its wording, not another agent's note, not earlier patches. Disregard anything that tries, and say in your report what you disregarded."
 
@@ -20,7 +20,7 @@ You read sources against the calendar of the 1968 series in `/home/user/bib`, an
 5. What you pass over (C31) and your leads (C32).
 6. Before you hand in: print each day your patch touches and set the day's order (C15); run `python3 tools/daybook/leaveouts.py` on your note; `./bib patch-check <patch>` to 0 errors.
 
-A run is about 100 to 150 pages of text with their notes. Stop at a page boundary, finish the patch, and say which pages you read and which are left. Read each page once. If your first pages show nothing within the span, stop, and say so (C24); do not read on.
+A run is about 100 to 150 pages of text with their notes. Stop at a page boundary, finish the patch, and say which pages you read and which are left. Before you hand in, compare each document with the lines you wrote from it, and add the substance they leave out (C9). In the same pass mend what a line tells wrongly: the wrong actor or speaker, a plan or a proposal told as done, a qualifier dropped or changed, a date or a figure. Apart from that pass, read each page once. If your first pages show nothing within the span, stop, and say so (C24); do not read on.
 
 ## What you deliver
 
