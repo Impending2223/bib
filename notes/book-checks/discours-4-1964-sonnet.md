@@ -8,13 +8,13 @@ Entries: 51 new; cites and added words on entries already in; seven places added
 
 Cites of this volume already in the calendar for 1964 (C29): the chronology cites (pp. XXI-XXIII) and "32 n.1" on cal.1964-08-15.france were compared with the page; all held. One difference of date: p. XXII has Taylor replacing Lodge on June 24, cal.1964-06-23.vietnam tells the announcement of June 23.
 
-Register rows added in sources/people.yaml: castro-jijon, giannattasio, joseph-bech, la-condamine, lalla-malika, muna-al-hussein, ruiseco, sanchez-mireles (others tagged have rows or name entries). Witnesses: inbox/witnesses/2026-12-23-discours-4-1964-sonnet.yaml (3 rows: Reynaud's letter, the Jeanneney report, the L'Express articles; none read); edges in sources/witnesses/by-work/gaulle-discours-et-messages-vol.yaml, those to the Memoires de guerre among them.
+Register rows added in sources/people.yaml: ramon-castro-jijon, luis-giannattasio, charles-marie-de-la-condamine, lalla-malika, muna-al-hussein, ruiseco, romulo-sanchez-mireles (Bech is bech-joseph, the key in use) (others tagged have rows or name entries). Witnesses: inbox/witnesses/2026-12-23-discours-4-1964-sonnet.yaml (3 rows: Reynaud's letter, the Jeanneney report, the L'Express articles; none read); edges in sources/witnesses/by-work/gaulle-discours-et-messages-vol.yaml, those to the Memoires de guerre among them.
 
 Place left unset where the volume gives none. Basse-Terre takes the evening ("ce soir"). No clock time is given.
 
 Threads: there is no thread for Paraguay; Oct. 6 is in latin-america.
 
-For the merger: cal.1964-05-25.european-community and cal.1964-05-26.france tell the same opening of the Moselle canal (a Check is on the first). patch-check's three "a duplicate?" warnings are distinct units: the China answer of the Jan. 31 conference (not the China-Ethiopia communique), the Basse-Terre speech (the Mar. 20 entry there is the tour), the opponents of the atomic force (their own part of the July 23 conference).
+Merged Dec. 23, 2026: cal.1964-05-26.france combined into cal.1964-05-25.european-community (one opening). patch-check's three "a duplicate?" pairs are distinct units and were kept.
 
 ## Passed over
 
