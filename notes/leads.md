@@ -590,6 +590,18 @@ CQ Weekly Report, 1968-06-07:
 - The "planning for peace" resolutions: 17 Senators at p. 1887, 19 in the summary at p. 1892.
 - cal.1963-10-22.program: the place of the Academy of Sciences address (Public Papers 1963).
 
+### Rules hearings on H.R. 7152, pt. 1, pp. 1, 88-307 (Dec. 23, 2026; notes/book-checks/rules-1a-sonnet.md, -1b-sonnet, -1a-haiku, -1b-haiku, -1c-haiku)
+- cal.1961-07-19.voting-rights: the Louisiana parish of the voting suit, its court and parties (p. 91).
+- cal.1964-01-09.women: the day of the McDonough amendment adding sex, put at 1957 or 1960 and at the 84th Congress (pp. 125-126).
+- Indiana: a Senate committee on Indianapolis elections "several years ago"; no year (pp. 165-166).
+- cal.1964-01-14.civil-rights-bill-14: the days of Meany's and Reuther's testimony (p. 192); hearings of Subcommittee No. 5.
+- The Virginia separate-ballot statute, "recently passed" (p. 162); the Nelson case on preemption (p. 182).
+- cal.1964-01-15.civil-rights-bill-3: the day of Powell's statement that he rewrote the bill at the White House (p. 207).
+- cal.1964-01-15: the days of Celebrezze's testimony on 128 programs (p. 248), Scherer's letter to McCulloch (p. 250), the Attorney General's refusal of Rules' or Judiciary's invitation (p. 283).
+- The Ohio barbershop case of "last month" (p. 219) and the Jacksonville golf course case (p. 222): names and days.
+- What Colmer read "a few weeks ago" of Russia's "great chief" (p. 240); Willis's bill on Supreme Court jurisdiction, number and date (p. 304); the Federal judges' session on sentencing (p. 303).
+- Marches planned on Albany, N.Y. (p. 204): days. Segni's address to Congress (p. 217): the Record.
+
 ### The building trades (Nov. 4, 2026; inbox/2026-11-04-building-trades.yaml)
 - The Cleveland Plan, 1966-67: the OFCC's pre-award manning requirements on federally assisted construction in Cleveland, and their suspension; the days not found. Upheld in the State courts after the span: *Weiner v. Cuyahoga Community College Dist.*, 19 Ohio St. 2d 35 (1969) (recalled; the page to check). Graham, *Civil Rights Era*; Sugrue, *Affirmative Action from Below*.
 - The common-situs bills after the hearings of June 1965: whether House Education and Labor reported one in the 89th or 90th Congress, and any floor action (the Daily Digest; CQ Almanac 1965-67).
