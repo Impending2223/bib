@@ -8813,8 +8813,14 @@ entries:
     date: '1964-01-29'
     time: 1964-01-29T16:25Z
     thread: space
-    c: Saturn I, two stages, puts some 37,000 pounds in orbit, the largest payload yet; liquid hydrogen proved as a fuel.
-    n: 'Statement by the President Following the Launching of the First Satellite by Saturn I, [1963–64 Pub. Papers 248](https://www.govinfo.gov/content/pkg/PPP-1963-book2/pdf/PPP-1963-book2.pdf#page=332) (Jan. 29, 1964). [John F. Kennedy Space Center, *Summary of Major NASA Launchings* (1973), PDF p. 98](https://ntrs.nasa.gov/api/citations/19740015280/downloads/19740015280.pdf#page=98) (the time: 11:25 a.m. EST). See [[cal.1963-11-29.space]]. Names: Johnson.'
+    c: 'Saturn I, two stages, puts some 37,000 pounds in orbit, the largest payload yet; liquid hydrogen proved as a fuel.{1} NASA''s releases and the press hail Marshall as closing the "missile gap": "Out-Rocketing the Russians," "We''re No. 1 with Saturn I."{2}'
+    n: 'Statement by the President Following the Launching of the First Satellite by Saturn I, [1963–64 Pub. Papers 248](https://www.govinfo.gov/content/pkg/PPP-1963-book2/pdf/PPP-1963-book2.pdf#page=332) (Jan. 29, 1964). [John F. Kennedy Space Center, *Summary of Major NASA Launchings* (1973), PDF p. 98](https://ntrs.nasa.gov/api/citations/19740015280/downloads/19740015280.pdf#page=98) (the time: 11:25 a.m. EST). [[w.dunar-power-to-explore]], 93. See [[cal.1963-11-29.space]]. Names: Johnson.'
+    src:
+      c: d7a26e68
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/PPP-1963-book2/pdf/PPP-1963-book2.pdf#page=332: 1'
+        - 'https://ntrs.nasa.gov/api/citations/19740015280/downloads/19740015280.pdf#page=98: 1'
+        - 'w.dunar-power-to-explore 93: 2'
     tags: [name:johnson-lyndon-b]
     short: Saturn I
   - id: cal.1964-01-29.vietnam-saigon
@@ -12200,3 +12206,45 @@ entries:
     c: Mao 毛泽东 plans a scholarly expedition to the source of the Yellow River in Qinghai, to trace Chinese civilization to its roots. Wang Dongxing 汪东兴 is put in charge of logistics, assembles historians, geographers, geologists, water specialists and engineers, and gets horses from Inner Mongolia and supplies and equipment from the army; Mao and Li Zhisui 李志绥 practise horseback riding together. The trip is set to begin Aug. 10. By Li Zhisui's account.
     n: '[[w.zhisui-private-life-of-chairman]], 123 ("in 1964"; the team, the horses, the riding; "scheduled to begin on August 10, 1964"). Made public: 1994. Names: Mao Zedong, Wang Dongxing, Li Zhisui. Check: the days of the planning; Li gives the year and Aug. 10 only.'
     tags: [polity:prc, vis:only:prc, name:mao-zedong, name:wang-dongxing, name:li-zhisui]
+  - id: cal.1964.civil-rights-the-executive
+    when: '1964'
+    date: '1964'
+    place: huntsville
+    thread: civil-rights-the-executive
+    also: [space, jobs-and-wages, alabama]
+    c: Marshall starts a cooperative education program recruiting at Negro colleges; Smoot, seeking engineers to come south, finds them homes with Huntsville's Negro families, apartments and hotels being closed to them.
+    n: '[NASA, "NASA Helped Kick-start Diversity in Employment Opportunities"](https://www.nasa.gov/people-of-nasa/nasa-helped-kick-start-diversity-in-employment-opportunities/) (July 2014). Names: Smoot.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Clyde Foster (Apr. 1990): A&M''s rules kept Marshall''s qualified white people from teaching there, and the Wallace image made it very hard to recruit Negroes to Alabama ([[w.dunar-power-to-explore]], 120).'
+    tags: [name:charlie-smoot, state:al, city:huntsville]
+  - id: cal.1964.civil-rights-the-executive-2
+    when: '1964'
+    date: '1964'
+    place: huntsville
+    thread: civil-rights-the-executive
+    also: [space, voting-rights, alabama]
+    perhaps:
+      - cal.1965.civil-rights-the-executive
+    c: 'Von Braun to the contractors'' association against discrimination, above all poll taxes and the other bars to Negro voting, which he likens to the Berlin Wall. Fred Schultz of General Electric: the speech gave members backing for further drives.'
+    n: '[NASA, "NASA Helped Kick-start Diversity in Employment Opportunities"](https://www.nasa.gov/people-of-nasa/nasa-helped-kick-start-diversity-in-employment-opportunities/) (July 2014). See [[cal.1964-12-08.civil-rights-the-executive]]. Names: von Braun, Schultz. Check: the day.'
+    tags: [name:von-braun-wernher, name:fred-schultz, state:al, city:huntsville]
+  - id: cal.1964.desegregation-public-places
+    when: 1964, late
+    date: '1964'
+    at: before 1964-12
+    place: huntsville
+    thread: desegregation-public-places
+    also: [alabama, open-housing]
+    c: Mayor Glenn Hearn sets up a biracial Human Relations Committee to better race relations, above all in housing and jobs, and a civil rights complaint department; Marshall keeps working through the contractors, its advisory committee and the Chamber of Commerce.
+    n: '[[w.dunar-power-to-explore]], 122. Names: Hearn. Check: the month; Dunar gives it after Webb''s October visit.'
+    tags: [name:glenn-hearn, state:al, city:huntsville]
+  - id: cal.1964.press-and-broadcasting
+    when: '1964'
+    date: '1964'
+    thread: press-and-broadcasting
+    also: [space, alabama]
+    c: News that prisoners at Peenemünde were starved and tortured in the war begins to reach the Western press, by von Braun's biographer Michael Neufeld.
+    n: '[Steven Moss and Richard Paul, "Wernher von Braun''s Record on Civil Rights," PBS, *American Experience*](https://www.pbs.org/wgbh/americanexperience/features/chasing-moon-von-braun-record-on-civil-rights) (May 11, 2019). Names: von Braun. Check: the reports themselves, none read.'
+    tags: [name:von-braun-wernher, state:al]

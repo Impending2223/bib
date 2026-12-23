@@ -685,8 +685,14 @@ entries:
     thread: elections-1960-kennedy
     follows:
       - cal.1960-10-02.elections-1960-kennedy-4
-    c: 'St. Louis, the Chase Hotel. Kennedy, with Truman, Symington, Governor Blair and Mayor Tucker: Nixon dismissed him as "another Truman"; "I think it will be 1948 all over again." He quotes Churchill''s Fulton speech of 1946 on the Iron Curtain.'
-    n: '[Speech of Senator John F. Kennedy, Chase Hotel, St. Louis, MO](https://www.presidency.ucsb.edu/documents/speech-senator-john-f-kennedy-chase-hotel-st-louis-mo) (Oct. 2, 1960). [[w.communications-freedom-of-communications-part]], 445–450. The order: after [[cal.1960-10-02.elections-1960-kennedy-4]], the printed order alone ([[w.communications-freedom-of-communications-part]], 442–45). Names: Kennedy, Truman, Symington, Tucker, Nixon, Churchill.'
+    c: 'St. Louis, the Chase Hotel. Kennedy, with Truman, Symington, Governor Blair and Mayor Tucker: Nixon dismissed him as "another Truman"; "I think it will be 1948 all over again." He quotes Churchill''s Fulton speech of 1946 on the Iron Curtain.{1} He also: "I have confidence in our ability to close the missile gap ... to give this country the kind of defensive strength that Stuart Symington has been warning for years we will need if we are going to remain free."{2}'
+    n: '[Speech of Senator John F. Kennedy, Chase Hotel, St. Louis, MO](https://www.presidency.ucsb.edu/documents/speech-senator-john-f-kennedy-chase-hotel-st-louis-mo) (Oct. 2, 1960). [[w.communications-freedom-of-communications-part]], 445–450; [[w.jackson-allen-welsh-dulles-vol-5]], 122. The order: after [[cal.1960-10-02.elections-1960-kennedy-4]], the printed order alone ([[w.communications-freedom-of-communications-part]], 442–45). Check: Jackson (vol. 5, 122) puts these St. Louis words "later" than the American Legion speech of Oct. 18; the speech''s text has them Oct. 2. Names: Kennedy, Truman, Symington, Tucker, Nixon, Churchill.'
+    src:
+      c: c057b585
+      rows:
+        - 'https://www.presidency.ucsb.edu/documents/speech-senator-john-f-kennedy-chase-hotel-st-louis-mo: 1'
+        - 'w.communications-freedom-of-communications-part 445–450: 1'
+        - 'w.jackson-allen-welsh-dulles-vol-5 122: 2'
     tags: [name:kennedy-john-f, name:truman-harry-s, name:symington-william-s, name:tucker-raymond-r, name:nixon-richard-m, name:churchill-winston-s, state:mo, city:st-louis, a:place:st-louis]
   - id: cal.1960-10-02.elections-1960-kennedy-6
     when: Oct. 2
@@ -4048,14 +4054,15 @@ entries:
     follows:
       - cal.1960-10-06.defense-3
     part_of: cal.1960-10-06.transition-and-staff-nsc
-    c: 'NSC, on Laos. Dulles: the truce between Kong Le and Phoumi has failed, as Kong Le did not feel bound by it; the Pathet Lao gain strength, Souvanna is ready to negotiate with them, and Phoumi''s force near Sam Neua has gone over or been beaten. Merchant: the United States will get local currency into Laos to pay Phoumi''s forces; Souvanna is a willing accomplice or a captive of Kong Le; Brown is urging the King, under threat of withdrawing aid, to form a coalition, and the answer may force a choice of all-out support for Phoumi. Dulles: Phoumi is the way to recoup.{1} A CIA assessment, cited with the NSC briefing paper of Oct. 5, has Phoumi appearing "to be nearing the end of his rope."{2}'
-    n: '[FRUS 1958–60, XVI, doc. 418](https://history.state.gov/historicaldocuments/frus1958-60v16/d418) (item 3; memorandum of discussion by Boggs). [[w.rust-before-the-quagmire]], 212. Made public: FRUS 1958–60, XVI (1992). See [[cal.1960-09-29.transition-and-staff-nsc]]. Names: Dulles, Kong Le, Phoumi Nosavan, Souvanna Phouma, Merchant, Brown.'
+    c: 'NSC, on Laos. Dulles: the truce between Kong Le and Phoumi has failed, as Kong Le did not feel bound by it; the Pathet Lao gain strength, Souvanna is ready to negotiate with them, and Phoumi''s force near Sam Neua has gone over or been beaten. Merchant: it is agreed the United States will get local currency into Laos to pay Phoumi''s forces; Souvanna is a willing accomplice or a captive of Kong Le; Brown is urging the King, under threat of withdrawing aid, to form a coalition, and the answer may force a choice of all-out support for Phoumi. Dulles: Phoumi is the way to recoup.{1} A CIA assessment, cited with the NSC briefing paper of Oct. 5, has Phoumi appearing "to be nearing the end of his rope."{2}'
+    n: '[FRUS 1958–60, XVI, doc. 418](https://history.state.gov/historicaldocuments/frus1958-60v16/d418) (item 3; memorandum of discussion by Boggs). [[w.rust-before-the-quagmire]], 212. Made public: FRUS 1958–60, XVI (1992). See [[cal.1960-09-29.transition-and-staff-nsc]]. Names: Dulles, Kong Le, Phoumi Nosavan, Souvanna Phouma, Merchant, Brown. Check: who agreed on the local currency, and when.'
     src:
       c: 8045715a
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v16/d418: 1'
         - 'w.rust-before-the-quagmire 212: 2'
     tags: [name:dulles-allen-w, name:kong-le, name:phoumi-nosavan, name:souvanna-phouma, name:merchant-livingston-t, name:brown-winthrop-g, a:polity:la, a:polity:pathet-lao, a:polity:us]
+    aliases: [cal.1960-10-06.laos-12]
   - id: cal.1960-10-06.congo-2
     when: Oct. 6
     date: '1960-10-06'
@@ -4323,14 +4330,6 @@ entries:
     c: The Lao government borrows about 200 million kip from the National Bank, against the kip's stability, as Souvanna Phouma knows, by Brown's account to the King.
     n: '[FRUS 1958–60, XVI, doc. 420](https://history.state.gov/historicaldocuments/frus1958-60v16/d420) (Brown to the King, Oct. 6). Made public: FRUS 1958–60, XVI (1992). Names: Souvanna Phouma, Brown. Check: the day.'
     tags: [name:souvanna-phouma, name:brown-winthrop-g]
-  - id: cal.1960-10-06.laos-12
-    when: By Oct. 6
-    date: '1960-10-06'
-    place: washington
-    thread: laos
-    c: It is agreed that the United States will get local currency into Laos to pay Phoumi's forces, by Merchant's account to the NSC.
-    n: '[FRUS 1958–60, XVI, doc. 418](https://history.state.gov/historicaldocuments/frus1958-60v16/d418) (Merchant to the NSC, Oct. 6). Made public: FRUS 1958–60, XVI (1992). Names: Merchant, Phoumi Nosavan. Check: the day; who agreed.'
-    tags: [name:merchant-livingston-t, name:phoumi-nosavan, a:polity:us, a:polity:la]
   - id: cal.1960-10-06.vietnam-2
     when: By Oct. 6
     date: '1960-10-06'
@@ -12482,14 +12481,15 @@ entries:
     follows:
       - cal.1960-10-18.elections-1960-kennedy-3
       - cal.1960-10-18.elections-1960-kennedy-8
-    c: Miami Beach, the American Legion's convention.{1} Kennedy on national defense; Goodwin's last draft is handed to him at a toll gate on the causeway forty-five minutes before he gives it.{2}
-    n: 'Speech of Senator John F. Kennedy, American Legion Convention, Miami Beach, FL, [APP](https://www.presidency.ucsb.edu/documents/speech-senator-john-f-kennedy-american-legion-convention-miami-beach-fl) (Oct. 18, 1960). [[w.white-making-of-the-president]], 325–26 (the toll gate); [[w.communications-freedom-of-communications-part]], 649–54 (the speech to the American Legion convention, Miami Beach, Oct. 18, on the "erosion of American power" and the military balance; not the nonmilitary side of the cold war added that morning, nor the draft). The order: after [[cal.1960-10-18.elections-1960-kennedy-3]], the printed order alone ([[w.communications-freedom-of-communications-part]], 647–49). Split under R25b and R18 (the preparation of a speech is an entry): the drafting through the night is [[cal.1960-10-18.elections-1960-kennedy-6]], Kennedy''s changes at eight [[cal.1960-10-18.elections-1960-kennedy-7]], the last draft from 8:30 [[cal.1960-10-18.elections-1960-kennedy-8]]. The order: after [[cal.1960-10-18.elections-1960-kennedy-8]], [[w.white-making-of-the-president]], 325–26 (Goodwin, the last draft finished, intercepts the caravan at the toll gate "forty-five minutes before he was to adopt it"). See [[cal.1960-10-01.elections-1960]]. Names: Kennedy, Goodwin.'
+    c: 'Miami Beach, the American Legion''s convention.{1} Kennedy on national defense; Goodwin''s last draft is handed to him at a toll gate on the causeway forty-five minutes before he gives it.{2} Kennedy: "no amount of oratory" can hide that American strength has been slipping; the country is moving into a period when the Soviet Union will outproduce it two or three to one in missiles, "the period of the missile gap."{3}'
+    n: 'Speech of Senator John F. Kennedy, American Legion Convention, Miami Beach, FL, [APP](https://www.presidency.ucsb.edu/documents/speech-senator-john-f-kennedy-american-legion-convention-miami-beach-fl) (Oct. 18, 1960). [[w.white-making-of-the-president]], 325–26 (the toll gate); [[w.communications-freedom-of-communications-part]], 649–54 (the speech to the American Legion convention, Miami Beach, Oct. 18, on the "erosion of American power" and the military balance; not the nonmilitary side of the cold war added that morning, nor the draft); [[w.jackson-allen-welsh-dulles-vol-5]], 121–122. The order: after [[cal.1960-10-18.elections-1960-kennedy-3]], the printed order alone ([[w.communications-freedom-of-communications-part]], 647–49). Split under R25b and R18 (the preparation of a speech is an entry): the drafting through the night is [[cal.1960-10-18.elections-1960-kennedy-6]], Kennedy''s changes at eight [[cal.1960-10-18.elections-1960-kennedy-7]], the last draft from 8:30 [[cal.1960-10-18.elections-1960-kennedy-8]]. The order: after [[cal.1960-10-18.elections-1960-kennedy-8]], [[w.white-making-of-the-president]], 325–26 (Goodwin, the last draft finished, intercepts the caravan at the toll gate "forty-five minutes before he was to adopt it"). See [[cal.1960-10-01.elections-1960]]. Names: Kennedy, Goodwin.'
     src:
-      c: c20adcf4
+      c: f1de5563
       rows:
         - 'https://www.presidency.ucsb.edu/documents/speech-senator-john-f-kennedy-american-legion-convention-miami-beach-fl: 1'
         - 'w.white-making-of-the-president 325–26: 1, 2'
         - 'w.communications-freedom-of-communications-part 649–54: 1'
+        - 'w.jackson-allen-welsh-dulles-vol-5 121–122: 3'
     tags: [name:kennedy-john-f, name:goodwin-richard-n, a:place:miami-beach]
   - id: cal.1960-10-18.latin-america
     when: Oct. 18
@@ -15861,10 +15861,10 @@ entries:
     place: nyc
     thread: elections-1960-debates
     also: [cuba]
-    c: Fourth debate, New York, ABC;{1} Quincy Howe moderating;{2} foreign policy only.{3} Nixon calls Kennedy's proposals on Castro "probably the most dangerously irresponsible recommendations that he's made during the course of this campaign."{4}
-    n: '[Presidential Debate in New York](https://www.presidency.ucsb.edu/documents/presidential-debate-new-york) (Oct. 21, 1960). [[w.kallina-kennedy-v-nixon]], 130 (Nixon''s answer on Cuba); [[w.nixon-rn]], 220–21 (the foreign policy debate; Nixon against Kennedy''s proposals on Cuba); [[w.sorensen-kennedy]], 205–06 (Cuba); [[w.white-making-of-the-president]], 290, 292, 294–95, 299 (the second, third and fourth debates; Schwerin''s and Gallup''s scores, 293–94); [[w.wofford-of-kennedys-and-kings]], 64 (Oct. 21, the fourth television debate, Nixon chastises Kennedy for suggesting an illegal intervention in Cuba; not the words, the place or the network); [[w.gifford-center-cannot-hold]], 190 (Nixon calls Kennedy''s hard-line proposal on Cuba "dangerously irresponsible"; not the debate, the day or the moderator); [[w.pfeiffer-official-history-of-the]], III, 270–72, and 271 n.26 (Nixon''s opposing Kennedy on Cuba in the debate, by his account; not the place, the network, the moderator or the words). [[w.nixon-six-crises]], 351, 353, 355 (Oct. 21, New York; foreign policy the only subject; Nixon''s words on Cuba). The hour: NBC radio, Oct. 20: the fourth debate "Tomorrow night," broadcast "beginning at 10 p.m., eastern time" ([[w.freedom-of-communications-part]], 259). See [[cal.1960-09-26.elections-1960]]; Kennedy''s statement, [[cal.1960-10-20.cuba]]. Names: Kennedy, Nixon, Castro, Howe.'
+    c: Fourth debate, New York, ABC;{1} Quincy Howe moderating;{2} foreign policy only.{3} Nixon calls Kennedy's proposals on Castro "probably the most dangerously irresponsible recommendations that he's made during the course of this campaign."{4} Kennedy says the United States may be the strongest today but was far stronger relative to the Communists five years ago; the Russians have made a breakthrough in missiles and will outnumber it by 1961 to 1963.{5}
+    n: '[Presidential Debate in New York](https://www.presidency.ucsb.edu/documents/presidential-debate-new-york) (Oct. 21, 1960). [[w.kallina-kennedy-v-nixon]], 130 (Nixon''s answer on Cuba); [[w.nixon-rn]], 220–21 (the foreign policy debate; Nixon against Kennedy''s proposals on Cuba); [[w.sorensen-kennedy]], 205–06 (Cuba); [[w.white-making-of-the-president]], 290, 292, 294–95, 299 (the second, third and fourth debates; Schwerin''s and Gallup''s scores, 293–94); [[w.wofford-of-kennedys-and-kings]], 64 (Oct. 21, the fourth television debate, Nixon chastises Kennedy for suggesting an illegal intervention in Cuba; not the words, the place or the network); [[w.gifford-center-cannot-hold]], 190 (Nixon calls Kennedy''s hard-line proposal on Cuba "dangerously irresponsible"; not the debate, the day or the moderator); [[w.pfeiffer-official-history-of-the]], III, 270–72, and 271 n.26 (Nixon''s opposing Kennedy on Cuba in the debate, by his account; not the place, the network, the moderator or the words); [[w.jackson-allen-welsh-dulles-vol-5]], 123. [[w.nixon-six-crises]], 351, 353, 355 (Oct. 21, New York; foreign policy the only subject; Nixon''s words on Cuba). The hour: NBC radio, Oct. 20: the fourth debate "Tomorrow night," broadcast "beginning at 10 p.m., eastern time" ([[w.freedom-of-communications-part]], 259). See [[cal.1960-09-26.elections-1960]]; Kennedy''s statement, [[cal.1960-10-20.cuba]]. Names: Kennedy, Nixon, Castro, Howe.'
     src:
-      c: 9ba39995
+      c: 185b79eb
       rows:
         - 'https://www.presidency.ucsb.edu/documents/presidential-debate-new-york: 1, 2, 3, 4'
         - 'w.kallina-kennedy-v-nixon 130: 4'
@@ -15877,6 +15877,7 @@ entries:
         - 'w.wofford-of-kennedys-and-kings 64: ?'
         - 'w.gifford-center-cannot-hold 190: ?'
         - 'w.pfeiffer-official-history-of-the III, 270–72, and 271 n.26: ?'
+        - 'w.jackson-allen-welsh-dulles-vol-5 123: 5'
     tags: [name:kennedy-john-f, name:nixon-richard-m, name:howe-quincy, name:castro-fidel, a:place:new-york-city]
     time_zone: America/New_York
   - id: cal.1960-10-21.elections-1960-2
@@ -19813,6 +19814,14 @@ entries:
     n: '[[w.rust-before-the-quagmire]], 227 and nn.77–78 (the words, quoted). Made public: FRUS 1958–60, XVI (1992). To check: Corcoran to State, Oct. 26, 1960 (FRUS 1958–60, XVI, microfiche supplement) (cited by [[w.rust-before-the-quagmire]], 227 nn.77–78). See [[cal.1960-10-24.laos]]. Names: Corcoran, Phoumi Nosavan, Souvanna Phouma.'
     tags: [name:corcoran-thomas-j, name:phoumi-nosavan, name:souvanna-phouma]
     aliases: [cal.1960-10-26.laos-4]
+  - id: cal.1960-10-26.indonesia
+    when: By Oct. 26
+    date: '1960-10-26'
+    thread: indonesia
+    also: [foreign-aid]
+    c: Nurtanio describes the jet fighter aircraft Indonesia wants, the air attaché reports.
+    n: 'Telegram from the Embassy in Indonesia to the Department of State, [FRUS 1961–63, XXIII, doc. 152](https://history.state.gov/historicaldocuments/frus1961-63v23/d152) (citing AIRA C-109, DTG 260339Z Oct.; the report not printed). Made public: FRUS 1961–63, XXIII (1994). To check: AIRA C-109, Oct. 26, 1960, Central Files, 798.56/10–2660 (cited by FRUS 1961–63, XXIII, doc. 152 n.4). Names: Nurtanio. Check: the day of the account.'
+    tags: [name:nurtanio]
   - id: cal.1960-10-27.laos
     when: Oct. 27
     date: '1960-10-27'
