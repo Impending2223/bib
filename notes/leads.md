@@ -4203,3 +4203,8 @@ Undated in the book, for another source:
 - The date of the draft Bethe Report (VII, doc. 96, cited by doc. 100): `cal.1961-11-22.testing-3`.
 - The Nov. 21 talks and military briefing, only recalled in XIV, doc. 221: `cal.1961-11-22.berlin-and-vienna-10`.
 - The 1965 median (340) of the Nov. 9 missile estimate lies above its range (250-325) in VIII, doc. 57, Annex I: `cal.1961-11-09.defense-soviet-forces`.
+
+## FRUS of Nov. 23-27, 1961 (frus-1961-11-10, Sonnet reader, merged Dec. 23, 2026)
+- The day and place of the Kekkonen-Khrushchev talks and luncheon, and the communiqué's text (New York Times, Nov. 26, 1961): `cal.1961-11-25.finland`.
+- The content of the Hong Kong Observer article of Nov. 8, 1961 that Diệm read from (FRUS 1961-63, I, doc. 278): `cal.1961-11-25.vietnam-7`.
+- Gilpatric's defoliant memorandum: Declassified Documents, 1978, p. 50B (FRUS 1961-63, I, doc. 275, n.2): `cal.1961-11-21.vietnam-2`.

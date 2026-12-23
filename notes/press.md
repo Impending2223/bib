@@ -130,3 +130,6 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1962-01-30 | *Die Welt* | item, p. 4 | Strauss meets Stikker in Paris | AAPD 1962, no. 35, 196 n.14 | aapd-1962-r02
 1961-11-22 | *New York Herald Tribune* | article (Joseph Newman) | the United States mouse-trapped on the test talks | FRUS 1961-63, VII, doc. 98 | frus-1961-11-9
 1961-11-22 | a morning paper (not named) | column (Alsop) | de Gaulle, as Kennedy and Adenauer discuss it | FRUS 1961-63, XIV, doc. 221 | frus-1961-11-9
+1961-11-24 | *Washington Evening Star* | article (Earl Voss) | the United States urges Diệm to broaden his government | FRUS 1961-63, I, doc. 276 | frus-1961-11-10
+1961-11-24 | *Washington Post* | interview (Vũ Văn Thái) | critical of Diệm | FRUS 1961-63, I, doc. 276 | frus-1961-11-10
+1961-11-24 | *Thoi Bao* (Saigon) | editorial | Nolting's démarche infringes sovereignty | FRUS 1961-63, I, doc. 276, n.2 | frus-1961-11-10
