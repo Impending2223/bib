@@ -3841,3 +3841,11 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - Airgram A-212 from Bucharest, Feb. 28, 1964: Crawford's full report (cal.1964-02-24.romania).
 - *Documents on Disarmament, 1964*, pp. 53-55: the Polish plan (cal.1964-02-24.testing).
 - *Department of State Bulletin*, Mar. 16, 1964: Rusk's press conference of Feb. 27 (cal.1964-02-27.cuba).
+
+## FRUS Feb. 28 and 29, 1964 (frus-1964-02-9, Sonnet reader, merged Dec. 23, 2026)
+- The unread records the footnotes cite (witness rows of this patch), above all Moscow telegrams 2690 and 2693 (cal.1964-02-28.soviet-union).
+- FRUS 1964-68, XVI, docs. 15-20, on the Inonu-Papandreou plan (cal.1964-02-29.cyprus-2).
+- The day of McCloy's vague word from Nasser that the UAR planned no extensive missile force (XVIII, doc. 22): McCloy's missions to Cairo (cal.1964-02-29.egypt-3).
+- When CINCSTRIKE/USCINCMEAFSA was designated and CINCARIB redesignated USCINCSO; X, doc. 16 gives neither day (cal.1964.defense-2).
+- The day of Johnson's approval of Bundy's memorandum, XIV, doc. 13 (cal.1964-02-29.space).
+- cal.1963-10-17.space dates the General Assembly's resolution on weapons in orbit Oct. 17; XI, doc. 15 n.3 has Resolution 1884 adopted Oct. 18 (the identification "apparently"). Where to look: a third record.
