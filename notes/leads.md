@@ -4107,3 +4107,19 @@ Undated in the book, for another source:
 - FRUS 1964-68, XXIV, doc. 619: only the conclusions of SNIE 70-66 printed: `cal.1966-06-02.south-africa`.
 - FRUS 1964-68, XXXIII, doc. 383 n.2: Saunders's "Forward Planning: United Nations" (Apr. 25), not printed: `cal.1966-04-25.united-nations`.
 - FRUS 1964-68, XXXIV, doc. 47 n.3: Deptel 1285 to Brussels on ELDO, not found: `cal.1966-05-16.space`; doc. 84, the INTELSAT resolution of May 27, not printed: `cal.1966-05-27.space`.
+
+## FRUS June 7-9, 1966 (frus-1966-06-2, Sonnet and Haiku readers, merged Dec. 23, 2026)
+
+### Sources not reached
+- The records behind each "To check:" of the run's entries (June 7-9, 1966 and the days their notes cite).
+- FRUS 1964-68, XXXI, doc. 127 (Martin's telegram 1836), cited by doc. 128: `cal.1966-06-07.latin-america-argentina`.
+- FRUS 1964-68, IX, doc. 290 (TAGG 3506), cited by doc. 319: `cal.1966-06-07.trade`.
+- FRUS 1964-68, VIII, doc. 96 (the approaches the embassies were told of), cited by doc. 98 n.4: `cal.1966-06-07.economy-4`.
+- FRUS 1964-68, XIII, doc. 156 (McCloy's visit to Bonn), cited by doc. 176 n.3: `cal.1966-06-09.europe-and-the-alliance-2`.
+- Mosher and Harr, Programming Systems and Foreign Affairs Leadership, 146-171 (the Hitch committee's meetings and report): `cal.1966-06.transition-and-staff`.
+- FRUS 1961-63, XVIII, doc. 203 ("Bunker's instructions, Mar. 30"), perhaps Kennedy's instruction of March 1963: `cal.1963-03-01.middle-east`.
+- *Atlántida* (Buenos Aires), June 1966, the article on three coup plans: `cal.1966-06.latin-america-argentina`.
+
+### Names and identifications
+- "Zhukov, Secretary General of Foreign Office, and former Ambassador to China" (XXVIII, doc. 236): who, and whose Foreign Office; not in the volume's persons list: `cal.1966-05-16.laos`.
+- Given names of General Shaw, General Rafi, Pugliese and Swarup: not in the documents or the persons lists.

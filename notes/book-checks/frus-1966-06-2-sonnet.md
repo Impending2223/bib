@@ -54,7 +54,7 @@ Rows for the unprinted records the footnotes cite are in `inbox/witnesses/2026-1
 - Shaw, Rafi, Pugliese, Swarup: given names to be found.
 
 ### New threads
-- None added. The Argentina entries are filed under `latin-america-argentina` (moved at the merge).
+- None added. The Argentina entries are filed under `latin-america-argentina`, ids included (moved at the merge); cal.1966-06-09.pakistan-4 was folded into 06-1's cal.1966-06-09.pakistan.
 
 ## Checked from the page, Dec. 23, 2026
 
