@@ -4196,3 +4196,11 @@ Undated in the book, for another source:
 - Whether the note recognizing Argentina was delivered July 15 (XXXI, doc. 141 n.3): `cal.1966-07-14.latin-america-argentina`.
 - Whether the review committee met Aug. 29 (XXXIV, doc. 278 n.5): `cal.1966-08-26.program`.
 - The days and titles of Alfred Friendly's articles on Iran, and Brady's (XXII, doc. 153): `cal.1966-07-11.middle-east-iran-arms-4`.
+
+## FRUS documents of July 16-22, 1966 (frus-1966-07-4, Dec. 23, 2026)
+
+- Taiwan: the day of the Foreign Ministry's aide-memoire on Rusk's testimony before the Zablocki committee, not in the calendar (FRUS XXX, doc. 169; look in FRUS XXX, spring 1966): `cal.1966-07-19.taiwan`.
+- The contact with Khanh and Le Van Truong after Aug. 11 (FRUS IV, doc. 195 and later): `cal.1966-08-11.vietnam-diplomacy`.
+- Not read: the CIA memoranda of July 7 and 20 to William Bundy (Chipwood Memos-FE): `cal.1966-07-07.vietnam-diplomacy-3`.
+- The outcome of Operation Prasane at Nam Bac after July 19: `cal.1966-07-19.laos-2`.
+- Not read: Ankara telegram 433 of July 27, known from a footnote (XVI, doc. 235 n.2): `cal.1966-07-27.cyprus`.
