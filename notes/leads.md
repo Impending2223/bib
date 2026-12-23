@@ -2774,3 +2774,10 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - The Jan. 1964 Minnesota Poll and Harris Survey (70; `cal.1964-01.opinion-2`, `-3`): the polls' own releases.
 - Named by Witcover, not read: U.S. News & World Report's interview (56), the Saturday Evening Post article (75), the Dallas Morning News of Nov. 22, 1963 (59-60); Wise and Ross, *The Invisible Government* (48 n.; `cal.1960.cuba-bay-of-pigs-25`).
 
+
+### Ambrose, *Nixon*, vol. I, pp. 535-674 (patches `2026-12-22-b18-ambrose-1-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
+
+- Eisenhower's suggestion of Gruenther (546 n.48): the diary date, 7/29/59 or 1960; `cal.1960-07.elections-1960-21`.
+- Phelan on the Hughes loan, *The Reporter*, 1960 (598-99): the article and its date.
+- Greenfield's phrase, *The Reporter*, 1960 (569), and Kennedy's landslide joke (587): no day.
+- The newspapers and papers Ambrose's notes cite for 1960-62: not read.

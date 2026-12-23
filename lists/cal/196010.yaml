@@ -4619,8 +4619,12 @@ entries:
     date: '1960-10-06'
     thread: press-and-broadcasting
     also: [elections-1960-nixon]
-    c: 'Joseph Alsop, privately to a friend: Alsop has liked and admired Nixon and helped build Nixon up as a man grown great with experience, but the campaign talks are "a steady diet of pap and soothing syrup" with "the approximate content of a television commercial."'
+    c: 'Joseph Alsop, privately to a friend: Alsop has liked and admired Nixon and helped build Nixon up as a man grown great with experience, but the campaign talks are "a steady diet of pap and soothing syrup" with "the approximate content of a television commercial."{1} The friend is Paul Miller.{2}'
     n: '[[w.ambrose-nixon-1987]], 569. To check: Alsop to Paul Miller, Oct. 6, 1960, Alsop Papers (cited by [[w.ambrose-nixon-1987]], 569 n.42). Names: Alsop, Nixon.'
+    src:
+      c: 1de2f707
+      rows:
+        - 'w.ambrose-nixon-1987 569: 1, 2'
     tags: [name:alsop-joseph, name:nixon-richard-m]
   - id: cal.1960-10-07.elections-1960
     when: Oct. 7
@@ -4679,7 +4683,7 @@ entries:
     follows:
       - cal.1960-10-07.elections-1960
     c: Washington, the second debate. Nixon's men have the studio kept cold; Robert Kennedy storms into the control room and demands the heat turned up.{1} Against his advisers, who want rest, Nixon speaks in Ohio the day before and is back in Washington at midnight; he lets an expert apply makeup. His aides have the air turned down to 64 degrees, and floodlights throw four lights into Kennedy's eyes and one into Nixon's; Kennedy complains and the adjustments are made.{2} By now, drinking milk shakes, Nixon has put on five pounds, to 165, still more than five below normal; after the first debate Nixon uses makeup on television.{3}
-    n: '[[w.thomas-robert-kennedy]], 106; [[w.ambrose-nixon-1987]], 577; [[w.ambrose-nixon-1987]], 575. The order: after [[cal.1960-10-07.elections-1960]], [[w.thomas-robert-kennedy]], 106 ("During the next debate in Washington"). See [[cal.1960-10-07.elections-1960]]. Names: Nixon, Robert Kennedy.'
+    n: '[[w.thomas-robert-kennedy]], 106; [[w.ambrose-nixon-1987]], 575, 577. The order: after [[cal.1960-10-07.elections-1960]], [[w.thomas-robert-kennedy]], 106 ("During the next debate in Washington"). See [[cal.1960-10-07.elections-1960]]. Names: Nixon, Robert Kennedy.'
     src:
       c: 618d87a6
       rows:
@@ -5738,11 +5742,9 @@ entries:
     date: '1960-10-07'
     place: washington
     thread: elections-1960-debates
-    follows:
-      - cal.1960-10-07.elections-1960-2
     part_of: cal.1960-10-07.elections-1960
     c: 'Second debate. Paul Niven of CBS asks on Cuba: Nixon will not agree that Cuba is lost, cites the OAS treaty barring interference, then: "there isn''t any question but that the free people of Cuba ... are going to be supported and that they will attain their freedom," and charges Kennedy with defeatist talk. On the U-2, Kennedy having faulted Eisenhower for not apologizing to Khrushchev, Nixon: a President doing right to defend against surprise attack "can never express regrets or apologize."'
-    n: '[[w.ambrose-nixon-1987]], 577–78. The order: after [[cal.1960-10-07.elections-1960-2]], [[w.ambrose-nixon-1987]], 577 (the room cooled before the debate). To check: Kraus, ed., *The Great Debates*, 370–76 (cited by [[w.ambrose-nixon-1987]], 578 n.71). Names: Niven, Nixon, Kennedy, Eisenhower, Khrushchev.'
+    n: '[[w.ambrose-nixon-1987]], 577–78. To check: Kraus, ed., *The Great Debates*, 370–76 (cited by [[w.ambrose-nixon-1987]], 578 n.71). Names: Niven, Nixon, Kennedy, Eisenhower, Khrushchev.'
     tags: [name:paul-niven, name:nixon-richard-m, name:kennedy-john-f, name:eisenhower-dwight-d, name:khrushchev-nikita-s]
   - id: cal.1960-10-07.elections-1960-debates-3
     when: Oct. 7
@@ -10773,7 +10775,7 @@ entries:
     date: '1960-10-14'
     thread: elections-1960-debates
     c: Eisenhower, by telephone, advises Nixon now and then not to appear so glib, to ponder and seem to think before answering.
-    n: '[[w.ambrose-nixon-1987]], 575. To check: Whitman Diary, Oct. 14, 1960, Eisenhower Library (cited by [[w.ambrose-nixon-1987]], 575 n.63). Names: Eisenhower, Nixon. Check: the day; Ambrose gives the advice among the first debate''s aftermath, the note Oct. 14.'
+    n: '[[w.ambrose-nixon-1987]], 575, 576 n.63. To check: Whitman Diary, Oct. 14, 1960, Eisenhower Library (cited by [[w.ambrose-nixon-1987]], 575 n.63). Names: Eisenhower, Nixon. Check: the day; Ambrose gives the advice among the first debate''s aftermath, the note Oct. 14.'
     tags: [name:eisenhower-dwight-d, name:nixon-richard-m]
   - id: cal.1960-10-15.elections-1960
     when: Oct. 15
@@ -17778,6 +17780,13 @@ entries:
     c: 'Nixon reiterates that it would be "immoral and dangerous" to aid the anti-Castro rebels: "We do not break our treaties," "We do not work against the United Nations"; American involvement would bring Soviet intervention, "a civil war in Cuba that could easily spread into a conflict, into a world war."'
     n: '[[w.ambrose-nixon-1987]], 594–95. To check: Beck, "Necessary Lies, Hidden Truths," 50–53 (cited by [[w.ambrose-nixon-1987]], 595 n.30). Names: Nixon.'
     tags: [name:nixon-richard-m]
+  - id: cal.1960-10-22.elections-1960-religion
+    when: Oct. 22
+    date: '1960-10-22'
+    thread: elections-1960-religion
+    c: The New York Times reports a rumor that H. L. Hunt of Texas is financing the Nixon campaign. Nixon has not spoken about religion since the Meet the Press appearance of Sept. 11.
+    n: '[[w.ambrose-nixon-1987]], 567 n.35. Made public: [[w.ambrose-nixon-1987]] (1987). To check: *New York Times*, 10/22/60 (cited by [[w.ambrose-nixon-1987]], 567 n.35). Names: Hunt.'
+    tags: [ok:fields-place, ok:name-untagged]
   - id: cal.1960-10-23.republican-party
     when: Oct. 23
     date: '1960-10-23'
@@ -19833,8 +19842,18 @@ entries:
     also: [king]
     follows:
       - cal.1960-10-26.elections-1960-king
-    c: 'New York, late at night, on landing. Kennedy to reporters: he telephoned Mrs. King; "She is a friend of mine and I was concerned about the situation." Of King''s imprisonment, he may issue a statement later.'
-    n: '[Statement by Senator John F. Kennedy on Telephone Call To Mrs. Martin Luther King, at Impromptu Press Conference, New York, NY](https://www.presidency.ucsb.edu/documents/statement-senator-john-f-kennedy-telephone-call-mrs-martin-luther-king-impromptu-press) (Oct. 26, 1960) (from the *New York Post*). [[w.wofford-of-kennedys-and-kings]], 20 ("Late that night when the Senator landed in New York, a newsman asked him"; "publicly he confirmed the call"; not the statement promised). The hour: "Late that night" ([[w.wofford-of-kennedys-and-kings]], 20). See [[cal.1960-10-26.elections-1960-king]]. Names: Kennedy, Coretta Scott King, Martin Luther King.'
+    c: 'New York, late at night, on landing.{2} Kennedy to reporters: he telephoned Mrs. King; "She is a friend of mine and I was concerned about the situation."{3} Of King''s imprisonment, he may issue a statement later.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '[Statement by Senator John F. Kennedy on Telephone Call To Mrs. Martin Luther King, at Impromptu Press Conference, New York, NY](https://www.presidency.ucsb.edu/documents/statement-senator-john-f-kennedy-telephone-call-mrs-martin-luther-king-impromptu-press) (Oct. 26, 1960) (from the *New York Post*). [[w.wofford-of-kennedys-and-kings]], 20 ("Late that night when the Senator landed in New York, a newsman asked him"; "publicly he confirmed the call"; not the statement promised); [[w.ambrose-nixon-1987]], 596. The hour: "Late that night" ([[w.wofford-of-kennedys-and-kings]], 20). See [[cal.1960-10-26.elections-1960-king]]. Names: Kennedy, Coretta Scott King, Martin Luther King.'
+    src:
+      c: 337695c8
+      rows:
+        - 'https://www.presidency.ucsb.edu/documents/statement-senator-john-f-kennedy-telephone-call-mrs-martin-luther-king-impromptu-press: 2, 3, 4'
+        - 'w.wofford-of-kennedys-and-kings 20: ?'
+        - 'w.ambrose-nixon-1987 596: 3'
     tags: [name:kennedy-john-f, name:king-coretta-scott, name:king-martin-luther-jr, city:nyc, a:place:new-york-city]
     time_band: night
     time_range:
