@@ -5807,7 +5807,7 @@ entries:
     thread: france
     also: [africa-algeria-morocco, united-nations, europe-and-the-alliance]
     c: 'De Gaulle''s news conference at the Élysée: Algeria, the United Nations, atomic arms, the Atlantic alliance, the Constitution and the Franco-African Community.'
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 409 (the chronology). Names: de Gaulle.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 409 (the chronology); [[w.gaulle-discours-et-messages-3]], 307–08. Names: de Gaulle.'
     tags: [name:de-gaulle-charles]
   - id: cal.1961-04-11.france-2
     when: Apr. 11
@@ -5815,8 +5815,13 @@ entries:
     place: paris
     thread: france
     also: [europe-and-the-alliance]
-    c: 'De Gaulle, at a press conference, on NATO, by Sahm''s summary: the organization is necessary but must be changed; the continental European powers have the duty and the right to a national defense of their own; the use of the Western nuclear weapons and other arms must be settled; the danger of war is now worldwide and NATO must be directed to it, or lose the solidarity of its members.'
-    n: '[[w.aapd-1961]], no. 147, 657–58 (given by Sahm as de Gaulle''s theses, stated most recently at the press conference of Apr. 11). To check: [[w.gaulle-discours-et-messages-3]], 299–300 (cited by [[w.aapd-1961]], no. 147, 657 n.7). Names: de Gaulle, Sahm. Check: the place.'
+    c: 'De Gaulle, at a press conference, on NATO, by Sahm''s summary: the organization is necessary but must be changed; the continental European powers have the duty and the right to a national defense of their own; the use of the Western nuclear weapons and other arms must be settled; the danger of war is now worldwide and NATO must be directed to it, or lose the solidarity of its members.{1} In his own words: it is the organization, not the alliance itself, that is in question; he will speak of it with Kennedy.{2}'
+    n: '[[w.aapd-1961]], no. 147, 657–58 (given by Sahm as de Gaulle''s theses, stated most recently at the press conference of Apr. 11). [[w.gaulle-discours-et-messages-3]], 320–21. Names: de Gaulle, Sahm. Check: the place.'
+    src:
+      c: 57f17b01
+      rows:
+        - 'w.aapd-1961 no. 147, 657–58: ?'
+        - 'w.gaulle-discours-et-messages-3 320–21: 2'
     tags: [name:de-gaulle-charles, name:ulrich-sahm]
   - id: cal.1961-04-11.israel
     when: Apr. 11
@@ -5827,6 +5832,87 @@ entries:
     c: The trial of Eichmann, former SS-Obersturmbannführer and head of the Jewish affairs desk of the Reich Security Main Office, abducted from Argentina by Israeli intelligence in 1960, opens in Jerusalem.
     n: '[[w.aapd-1961]], no. 178, 789 n.13. Names: Eichmann.'
     tags: [name:adolf-eichmann]
+  - id: cal.1961-04-11.africa-algeria-morocco
+    when: Apr. 11
+    date: '1961-04-11'
+    place: paris
+    thread: africa-algeria-morocco
+    also: [france]
+    part_of: cal.1961-04-11.france
+    c: 'De Gaulle on Algeria: France has no interest in holding under its law an Algeria that chooses another destiny, nor in carrying it once self-governing with nothing in return, Algeria costing more than it brings; it sees no objection to an Algerian state, sovereign within and without. Rebel attacks now kill seven or eight a day, against some fifty before. Decolonization, begun at Brazzaville, is its interest and policy.'
+    n: '[[w.gaulle-discours-et-messages-3]], 308–12. Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
+  - id: cal.1961-04-11.africa-algeria-morocco-2
+    when: Apr. 11
+    date: '1961-04-11'
+    place: paris
+    thread: africa-algeria-morocco
+    also: [france]
+    follows:
+      - cal.1961-04-11.africa-algeria-morocco
+    part_of: cal.1961-04-11.france
+    c: 'De Gaulle: if Algerians break with France, it will stop its spending, invite out its nationals at too great risk, send home Algerians who cease to be French and regroup those who wish to stay French. If they choose a sovereign Algeria associated with France, it will help on conditions of cooperation of the communities, preferential exchange and defense bases. The rebellion''s leaders, in exile, have not answered; they may yet play an eminent part in the new Algeria.'
+    n: '[[w.gaulle-discours-et-messages-3]], 312–16. The order: after [[cal.1961-04-11.africa-algeria-morocco]], the printed order alone ([[w.gaulle-discours-et-messages-3]], 312–16). Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
+  - id: cal.1961-04-11.united-nations
+    when: Apr. 11
+    date: '1961-04-11'
+    place: paris
+    thread: united-nations
+    also: [congo]
+    follows:
+      - cal.1961-04-11.africa-algeria-morocco-2
+    part_of: cal.1961-04-11.france
+    c: 'De Gaulle on the United Nations: the Assembly of over a hundred states has taken all power from the Security Council, and no one can now enforce the Charter, made to keep the organization out of states'' affairs; its meetings are tumultuous and scandalous, its officials and contingents meddle in the Congo. France will give neither men nor money to its present or possible undertakings; better may come if Europe organizes itself.'
+    n: '[[w.gaulle-discours-et-messages-3]], 316–18. The order: after [[cal.1961-04-11.africa-algeria-morocco-2]], the printed order alone ([[w.gaulle-discours-et-messages-3]], 316–18). Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
+  - id: cal.1961-04-11.testing
+    when: Apr. 11
+    date: '1961-04-11'
+    place: paris
+    thread: testing
+    also: [france]
+    follows:
+      - cal.1961-04-11.united-nations
+    part_of: cal.1961-04-11.france
+    c: 'De Gaulle on atomic arms: the Anglo-Saxons and the Soviets no longer need tests and now compete in delivery, and none protests; France, for its defense and others'', has been obliged to arm. No harm to anyone''s health has been found from France''s three Sahara tests, and why should they be more dangerous than 120 at least by the two sides; France will keep the most rigorous care in further tests, and must be able to defend itself while others can destroy it.'
+    n: '[[w.gaulle-discours-et-messages-3]], 318–20. The order: after [[cal.1961-04-11.united-nations]], the printed order alone ([[w.gaulle-discours-et-messages-3]], 318–20). Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
+  - id: cal.1961-04-11.france-3
+    when: Apr. 11
+    date: '1961-04-11'
+    place: paris
+    thread: france
+    follows:
+      - cal.1961-04-11.testing
+    part_of: cal.1961-04-11.france
+    c: 'De Gaulle on the Constitution: it works and is applied in spirit and letter, at once parliamentary and presidential; the head of state answers in the last resort for France. The election of his successor by an electoral college of elected officials would be inadequate: universal suffrage may be considered, and, given time, he may put it on the agenda himself.'
+    n: '[[w.gaulle-discours-et-messages-3]], 322–24. The order: after [[cal.1961-04-11.testing]], the printed order alone ([[w.gaulle-discours-et-messages-3]], 322–24). Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
+  - id: cal.1961-04-11.africa-algeria-morocco-3
+    when: Apr. 11
+    date: '1961-04-11'
+    place: paris
+    thread: africa-algeria-morocco
+    also: [morocco]
+    follows:
+      - cal.1961-04-11.france-3
+    part_of: cal.1961-04-11.france
+    c: 'De Gaulle on Ben Bella: he has spoken of him with Bourguiba and, before, with Mohammed V and then with Hassan II. If talks open, Ben Bella and his companions will have a much more liberal regime; once a cease-fire ends the fighting they will be sent back to Rabat, there being no prisoners.'
+    n: '[[w.gaulle-discours-et-messages-3]], 324–25. The order: after [[cal.1961-04-11.france-3]], the printed order alone ([[w.gaulle-discours-et-messages-3]], 324–25). Names: de Gaulle, Ben Bella, Bourguiba, Mohammed V, Hassan II.'
+    tags: [name:de-gaulle-charles, name:ben-bella-ahmed, name:bourguiba-habib-ben-ali, name:mohammed-v, name:hassan-ii]
+  - id: cal.1961-04-11.africa-4
+    when: Apr. 11
+    date: '1961-04-11'
+    place: paris
+    thread: africa
+    also: [france]
+    follows:
+      - cal.1961-04-11.africa-algeria-morocco-3
+    part_of: cal.1961-04-11.france
+    c: 'De Gaulle on the Community: France has followed the Yaoundé conference with the greatest interest and welcomes the African and Malagasy states joining their economic, political and, no doubt, military efforts; accords with those outside the Community are to be signed shortly. The Community''s Senate has no reason to exist in its old form; an organized parliamentary link is wanted.'
+    n: '[[w.gaulle-discours-et-messages-3]], 325–26. The order: after [[cal.1961-04-11.africa-algeria-morocco-3]], the printed order alone ([[w.gaulle-discours-et-messages-3]], 325–26). Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
   - id: cal.1961-04-12.space
     when: Apr. 12
     date: '1961-04-12'
@@ -12930,8 +13016,13 @@ entries:
     date: '1961-04-19'
     thread: africa
     also: [france]
-    c: President Senghor of Senegal on an official visit to France, Apr. 19-22.
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 409 (the chronology). Names: Senghor, de Gaulle.'
+    c: 'President Senghor of Senegal on an official visit to France, Apr. 19-22.{1} At the Élysée de Gaulle toasts Senghor: France and Senegal have never fought or been at odds in three centuries; France is resolved to help the new state.{2}'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 409 (the chronology); [[w.gaulle-discours-et-messages-3]], 326–27. Names: Senghor, de Gaulle.'
+    src:
+      c: 056eeadc
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-1986 409: ?'
+        - 'w.gaulle-discours-et-messages-3 326–27: 2'
     tags: [name:senghor-leopold-sedar, name:de-gaulle-charles]
   - id: cal.1961-04-19.europe-and-the-alliance-4
     when: By Apr. 19
@@ -15622,16 +15713,18 @@ entries:
     place: algiers
     thread: africa-algeria-morocco
     also: [france]
-    c: French officers in Algeria seize Algiers and revolt against De Gaulle's Algerian policy; the French Cabinet decrees a state of emergency and De Gaulle imposes a blockade.{1} The insurrection is launched with four units of the Foreign Legion and paratroops, the latter mostly conscript volunteers, joined by elements of the Territorial Units, mainly local Europeans; the rebels seize the radio and the main centers of decision and capture civil and military authorities, the commander in chief (General Gambiez), the delegate general and General Vezinet among them.{2}
-    n: '[FRUS 1961–63, XXI, doc. 43](https://history.state.gov/historicaldocuments/frus1961-63v21/d43) (and n.1); [FRUS 1961–63, XIII, doc. 226](https://history.state.gov/historicaldocuments/frus1961-63v13/d226) (n.1). [[w.gaulle-lettres-notes-et-carnets-1986]], 409 (the chronology); [[w.gaulle-lettres-notes-et-carnets-1986]], 13, 73 n.1. Names: De Gaulle, Gambiez, Vezinet.'
+    c: French officers in Algeria seize Algiers and revolt against De Gaulle's Algerian policy; the French Cabinet decrees a state of emergency and De Gaulle imposes a blockade.{1} The insurrection is launched with four units of the Foreign Legion and paratroops, the latter mostly conscript volunteers, joined by elements of the Territorial Units, mainly local Europeans; the rebels seize the radio and the main centers of decision and capture civil and military authorities, the commander in chief (General Gambiez), the delegate general and General Vezinet among them.{2} The four generals, Challe, Salan, Zeller and Jouhaud, set themselves up as a "high command", meaning, with Colonels Godard, Argoud and Lacheroy, to end the policy of self-determination approved on Jan. 8; the 1st Foreign Parachute Regiment backs them, and Buron, Minister of Public Works, is among those arrested. The Council of Ministers refers the leaders to military justice.{3}
+    n: '[FRUS 1961–63, XXI, doc. 43](https://history.state.gov/historicaldocuments/frus1961-63v21/d43) (and n.1); [FRUS 1961–63, XIII, doc. 226](https://history.state.gov/historicaldocuments/frus1961-63v13/d226) (n.1). [[w.gaulle-lettres-notes-et-carnets-1986]], 409 (the chronology); [[w.gaulle-lettres-notes-et-carnets-1986]], 13, 73 n.1; [[w.gaulle-discours-et-messages-3]], 328; [[w.gaulle-discours-et-messages-3]], chronology, 1961. Names: De Gaulle, Gambiez, Vezinet, Morin, Buron, Zeller, Challe, Salan, Jouhaud, Godard, Argoud, Lacheroy.'
     src:
-      c: ca2c5d94
+      c: 8a819bc2
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v21/d43: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d226: 1'
         - 'w.gaulle-lettres-notes-et-carnets-1986 409: ?'
         - 'w.gaulle-lettres-notes-et-carnets-1986 13, 73 n.1: 2'
-    tags: [name:de-gaulle-charles, name:gambiez-louis-charles-fernand, name:general-vezinet]
+        - 'w.gaulle-discours-et-messages-3 328: 3'
+        - 'w.gaulle-discours-et-messages-3 chronology, 1961: 1, 2, 3'
+    tags: [name:de-gaulle-charles, name:gambiez-louis-charles-fernand, name:general-vezinet, name:jean-morin, name:robert-buron, name:andre-zeller, name:maurice-challe, name:raoul-salan, name:edmond-jouhaud, name:yves-godard, name:colonel-argoud, name:charles-lacheroy]
   - id: cal.1961-04-22.laos-3
     when: Apr. 22
     date: '1961-04-22'
@@ -15937,8 +16030,16 @@ entries:
     also: [france]
     follows:
       - cal.1961-04-22.africa-algeria-morocco-2
-    c: De Gaulle assumes special emergency powers under Article 16; the government prepares against an invasion of France by rebel paratroops, and that night reduces its chances.
-    n: '[FRUS 1961–63, XXI, doc. 43](https://history.state.gov/historicaldocuments/frus1961-63v21/d43) (n.2 and the text). [[w.gaulle-lettres-notes-et-carnets-1986]], 409 (the chronology: the broadcast from the Élysée condemning the insurrection); [[w.gaulle-discours-et-messages-vol]], 165 n.3. Names: De Gaulle.'
+    c: De Gaulle assumes special emergency powers under Article 16; the government prepares against an invasion of France by rebel paratroops, and that night reduces its chances.{1} He consults the Prime Minister, the presidents of the two houses and the Constitutional Council, and by radio and television calls the putsch the work of "a quartet of retired generals" and a group of fanatical officers, orders all means, "all means", to bar their way, forbids any soldier to obey them and asks the French to help him. A wide movement of opinion in metropolitan France, the workers' unions in it, turns against the putschists.{2}
+    n: '[FRUS 1961–63, XXI, doc. 43](https://history.state.gov/historicaldocuments/frus1961-63v21/d43) (n.2 and the text). [[w.gaulle-lettres-notes-et-carnets-1986]], 409 (the chronology: the broadcast from the Élysée condemning the insurrection); [[w.gaulle-discours-et-messages-vol]], 165 n.3; [[w.gaulle-discours-et-messages-3]], 328–30; [[w.gaulle-discours-et-messages-3]], chronology, 1961. Names: De Gaulle.'
+    src:
+      c: 8e3dc257
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v21/d43: 1'
+        - 'w.gaulle-lettres-notes-et-carnets-1986 409: ?'
+        - 'w.gaulle-discours-et-messages-vol 165 n.3: 1'
+        - 'w.gaulle-discours-et-messages-3 328–30: 2'
+        - 'w.gaulle-discours-et-messages-3 chronology, 1961: 1, 2'
     tags: [name:de-gaulle-charles, ok:fields-time]
   - id: cal.1961-04-23.africa-algeria-morocco-2
     when: Apr. 23
@@ -16693,6 +16794,14 @@ entries:
     c: 'The Frankfurter Allgemeine reports Eisenhower''s call to back Kennedy, and that the inquiry after the Cuban fiasco is not meant to pillory the CIA or find a scapegoat: Kennedy has made clear he wants no resignation by Dulles.'
     n: '[[w.aapd-1961]], no. 164, 738 n.10. To check: "Eisenhower ruft zur Unterstützung Kennedys auf," Frankfurter Allgemeine Zeitung, Apr. 24, 1961, 1 (cited by [[w.aapd-1961]], no. 164, 738 n.10). Names: Eisenhower, Kennedy, Dulles.'
     tags: [name:eisenhower-dwight-d, name:kennedy-john-f, name:dulles-allen-w, ok:fields-place]
+  - id: cal.1961-04-24.africa-2
+    when: Apr. 24
+    date: '1961-04-24'
+    place: paris
+    thread: africa
+    also: [ivory-coast, dahomey, niger, france]
+    c: France signs at Paris cooperation accords with Côte d'Ivoire, Dahomey, Upper Volta and Niger, joined in the Conseil de l'Entente.
+    n: '[[w.gaulle-discours-et-messages-3]], 345 n.1.'
   - id: cal.1961-04-25.space
     when: Apr. 25
     date: '1961-04-25'
@@ -17498,8 +17607,13 @@ entries:
     place: paris
     thread: france
     also: [africa-algeria-morocco, congress]
-    c: De Gaulle sends a presidential message to the two houses of Parliament.
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 409 (the chronology). Names: de Gaulle.'
+    c: 'De Gaulle sends a presidential message to the two houses of Parliament.{1} The message, read to the houses by their presidents as the spring session opens: the military rebellion threatens the Republic gravely and immediately; he has applied Article 16; Parliament sits by right and goes on with its legislation and control as in normal conditions, save the measures under Article 16; he counts on its support.{2}'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 409 (the chronology); [[w.gaulle-discours-et-messages-3]], 330–31. Names: de Gaulle.'
+    src:
+      c: 4c83b28c
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-1986 409: ?'
+        - 'w.gaulle-discours-et-messages-3 330–31: 2'
     tags: [name:de-gaulle-charles]
   - id: cal.1961-04-25.testing-6
     when: Apr. 25
@@ -17507,7 +17621,7 @@ entries:
     thread: testing
     also: [france, africa-algeria-morocco]
     c: The fourth French atomic test, in the Sahara, during the generals' rising in Algeria.
-    n: '[[w.aapd-1961]], no. 147, 660 and n.16 (Süddeutsche Zeitung, Apr. 26, 1961, "Atomversuch in der Sahara").'
+    n: '[[w.aapd-1961]], no. 147, 660 and n.16 (Süddeutsche Zeitung, Apr. 26, 1961, "Atomversuch in der Sahara"). [[w.gaulle-discours-et-messages-3]], chronology, 1961.'
   - id: cal.1961-04-26.laos
     when: Apr. 26
     date: '1961-04-26'
@@ -18191,9 +18305,16 @@ entries:
     date: '1961-04-26'
     thread: africa-algeria-morocco
     also: [france]
-    c: Generals Challe and Zeller surrender.
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 410 (the chronology: Challe); [[w.gaulle-lettres-notes-et-carnets-1986]], 14 (the year''s introduction). Names: Challe, Zeller. Check: Zeller''s day; the chronology names Challe alone on Apr. 26.'
-    tags: [name:maurice-challe, name:andre-zeller]
+    c: General Challe gives himself up.{1} The coup collapses in the night of Apr. 25-26, nowhere do conscripts obey the rebel officers, and the navy stays loyal; Jouhaud and Salan disappear.{2}
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 410 (the chronology: Challe); [[w.gaulle-lettres-notes-et-carnets-1986]], 14 (the year''s introduction); [[w.gaulle-discours-et-messages-3]], 332; [[w.gaulle-discours-et-messages-3]], chronology, 1961. Names: Challe, Jouhaud, Salan. The headnote in *Discours et messages* dates Zeller''s surrender May 6.'
+    src:
+      c: 1ea27cf2
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-1986 410: ?'
+        - 'w.gaulle-lettres-notes-et-carnets-1986 14: ?'
+        - 'w.gaulle-discours-et-messages-3 332: 1, 2'
+        - 'w.gaulle-discours-et-messages-3 chronology, 1961: 1, 2'
+    tags: [name:maurice-challe, name:edmond-jouhaud, name:raoul-salan]
   - id: cal.1961-04-26.berlin-and-vienna
     when: Apr. 26
     date: '1961-04-26'
@@ -18839,6 +18960,14 @@ entries:
     c: 'De Gaulle''s note for Debré and Couve on the May 19 meeting at Bonn: it must lead to something positive, the start of organization he proposed in Paris, a periodic concert of heads of state or government with a secretariat apart from and above the Communities, and it must take up Europe''s defense and its aid and attitude toward Africa; without guarantees from the ministers'' conference he would go to Bonn only to visit Adenauer.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 76. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Debré, Couve de Murville, Adenauer. Check: the place.'
     tags: [name:de-gaulle-charles, name:debre-michel, name:couve-de-murville-maurice, name:adenauer-konrad]
+  - id: cal.1961-04-27.africa-algeria-morocco-3
+    when: Apr. 27
+    date: '1961-04-27'
+    thread: africa-algeria-morocco
+    also: [france]
+    c: The 1st Foreign Parachute Regiment, which has left Algiers, is dissolved.
+    n: '[[w.gaulle-discours-et-messages-3]], 332.'
+    tags: [ok:fields-place]
   - id: cal.1961-04-28.opinion
     when: Apr. 28–May 3
     date: '1961-04-28'

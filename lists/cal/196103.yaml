@@ -1178,8 +1178,13 @@ entries:
     date: '1961-03-22'
     thread: africa
     also: [france]
-    c: President Léon M'Ba of Gabon on an official visit to France, Mar. 22-25.
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 408 (the chronology). Names: M''Ba, de Gaulle.'
+    c: 'President Léon M''Ba of Gabon on an official visit to France, Mar. 22-25.{1} At the Élysée de Gaulle toasts M''Ba: Gabon''s friendship with France dates from 1839; the Community is their cooperation and concerted action.{2}'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 408 (the chronology); [[w.gaulle-discours-et-messages-3]], 306–07. Names: M''Ba, de Gaulle.'
+    src:
+      c: 9b17efb0
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-1986 408: ?'
+        - 'w.gaulle-discours-et-messages-3 306–07: 2'
     tags: [name:leon-mba, name:de-gaulle-charles]
   - id: cal.1961-03-23.laos-5
     when: Mar. 23
@@ -1222,6 +1227,13 @@ entries:
     c: Belgium elects a new parliament.
     n: '[[w.aapd-1961]], no. 89, 430 n.32. Check: the returns.'
     tags: [ok:fields-place]
+  - id: cal.1961-03-26.africa
+    when: Mar. 26–28
+    date: '1961-03-26'
+    place: yaounde
+    thread: africa
+    c: At Yaoundé the heads of state of Cameroon, the Central African Republic, Congo (Brazzaville), Côte d'Ivoire, Dahomey, Gabon, Upper Volta, Madagascar, Mauritania, Niger, Senegal and Chad adopt a treaty creating the African and Malagasy Organization for Economic Cooperation; Togo, Guinea and Mali stay out.
+    n: '[[w.gaulle-discours-et-messages-3]], 325 n.1; [[w.gaulle-discours-et-messages-3]], chronology, 1961.'
   - id: cal.1961-03-27.europe-and-the-alliance-2
     when: Mar. 27
     date: '1961-03-27'
@@ -17944,7 +17956,7 @@ entries:
     date: '1961-03-30'
     thread: africa-algeria-morocco
     c: The French Government and the Provisional Algerian Government issue communiqués announcing the decision to open talks at Evian, France, on April 7.
-    n: '[FRUS 1961–63, XXI, doc. 42](https://history.state.gov/historicaldocuments/frus1961-63v21/d42) (the April 7 schedule at Evian; "official" negotiations). Memorandum from Robert W. Komer of the National Security Council Staff to Bundy, [FRUS 1961–63, XXI, doc. 41](https://history.state.gov/historicaldocuments/frus1961-63v21/d41) (n.1). [[w.gaulle-lettres-notes-et-carnets-1986]], 408 (the chronology). Made public: FRUS 1961–63, XXI (1995). Check: the place of each communiqué.'
+    n: '[FRUS 1961–63, XXI, doc. 42](https://history.state.gov/historicaldocuments/frus1961-63v21/d42) (the April 7 schedule at Evian; "official" negotiations). Memorandum from Robert W. Komer of the National Security Council Staff to Bundy, [FRUS 1961–63, XXI, doc. 41](https://history.state.gov/historicaldocuments/frus1961-63v21/d41) (n.1). [[w.gaulle-lettres-notes-et-carnets-1986]], 408 (the chronology); [[w.gaulle-discours-et-messages-3]], chronology, 1961. Made public: FRUS 1961–63, XXI (1995). Check: the place of each communiqué.'
     tags: [a:polity:fr]
   - id: cal.1961-03-30.laos
     when: Mar. 30
@@ -19765,9 +19777,15 @@ entries:
     thread: africa-algeria-morocco
     follows:
       - cal.1961-03-30.africa-algeria-morocco-2
-    c: Yazid, the Algerian provisional government's information minister, says negotiations with the "valets of colonialism" call the Evian talks into question; "under present conditions" it will not go.
-    n: '[FRUS 1961–63, XXI, doc. 42](https://history.state.gov/historicaldocuments/frus1961-63v21/d42) (n.1, and the text of the telegram (the statement as reported in the press)). [[w.gaulle-lettres-notes-et-carnets-1986]], 408 (the chronology). Made public: FRUS 1961–63, XXI (1995). See [[cal.1961-03-30.africa-algeria-morocco-2]]. Names: Yazid. Check: the place.'
-    tags: [name:yazid-mohammed]
+    c: Yazid, the Algerian provisional government's information minister, says negotiations with the "valets of colonialism" call the Evian talks into question; "under present conditions" it will not go.{1} It goes back on the agreement, Joxe having said he would meet the Mouvement National Algérien of Messali Hadj as well as the F.L.N.{2}
+    n: '[FRUS 1961–63, XXI, doc. 42](https://history.state.gov/historicaldocuments/frus1961-63v21/d42) (n.1, and the text of the telegram (the statement as reported in the press)). [[w.gaulle-lettres-notes-et-carnets-1986]], 408 (the chronology); [[w.gaulle-discours-et-messages-3]], 308 n.1. Made public: FRUS 1961–63, XXI (1995). See [[cal.1961-03-30.africa-algeria-morocco-2]]. Names: Yazid, Joxe, Messali Hadj. Check: the place.'
+    src:
+      c: 0a1f0307
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v21/d42: 1'
+        - 'w.gaulle-lettres-notes-et-carnets-1986 408: ?'
+        - 'w.gaulle-discours-et-messages-3 308 n.1: 2'
+    tags: [name:yazid-mohammed, name:louis-joxe, name:messali-hadj]
   - id: cal.1961-03-31.africa-algeria-morocco-2
     when: By Mar. 31
     date: '1961-03-31'

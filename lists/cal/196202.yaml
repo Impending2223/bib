@@ -816,8 +816,45 @@ entries:
     place: paris
     thread: france
     also: [european-community, africa-algeria-morocco]
-    c: 'Élysée: de Gaulle''s radio and television address, confirming his policy on Europe, the Common Market and Algeria.'
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 414. Names: de Gaulle.'
+    c: 'Élysée: de Gaulle''s radio and television address, confirming his policy on Europe, the Common Market and Algeria.{1} Never, he says, has France produced, built or taught so much or had fewer unemployed; the Plan now beginning is to raise its power and prosperity by a quarter in four years, and it lends to the richest instead of borrowing. The troubles are passing stirs: the helm is held firm.{2}'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 414; [[w.gaulle-discours-et-messages-3]], 408–10. Names: de Gaulle.'
+    src:
+      c: ad867f55
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-1986 414: 1'
+        - 'w.gaulle-discours-et-messages-3 408–10: 2'
+    tags: [name:de-gaulle-charles]
+  - id: cal.1962-02-05.europe-and-the-alliance-france
+    when: Feb. 5
+    date: '1962-02-05'
+    place: paris
+    thread: france
+    also: [berlin-and-vienna, defense]
+    part_of: cal.1962-02-05.france-2
+    c: 'De Gaulle: threatened and with others able to destroy it in an instant, France must be armed so that no state can think of killing it without risking death, and be America''s effective ally as America must be its own. The major part of the army will be in Europe before the year ends, a first operational atomic force before the end of 1963. By refusing to negotiate on Berlin and Germany under threat it has spared the allies retreat, rupture or a tragicomic bog.'
+    n: '[[w.gaulle-discours-et-messages-3]], 410–11. Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
+  - id: cal.1962-02-05.european-community
+    when: Feb. 5
+    date: '1962-02-05'
+    place: paris
+    thread: european-community
+    also: [france]
+    follows:
+      - cal.1962-02-05.europe-and-the-alliance-france
+    part_of: cal.1962-02-05.france-2
+    c: 'De Gaulle: with the old grievances among its neighbors gone, France must help build Western Europe into an organized union of states, on both sides of the Rhine and the Alps, perhaps the Channel, the most powerful whole in the world. It would not extend a Common Market without agriculture and has had the omission in the Treaty of Rome essentially repaired; it proposes an organization for the states'' cooperation, without which a united Europe is only dreams.'
+    n: '[[w.gaulle-discours-et-messages-3]], 411–12. The order: after [[cal.1962-02-05.europe-and-the-alliance-france]], the printed order alone ([[w.gaulle-discours-et-messages-3]], 411–12). Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
+  - id: cal.1962-02-05.africa-algeria-morocco
+    when: Feb. 5
+    date: '1962-02-05'
+    place: paris
+    thread: africa-algeria-morocco
+    also: [france]
+    part_of: cal.1962-02-05.france-2
+    c: 'De Gaulle on Algeria: the O.A.S. plotters try to seize power by blackmail, theft and murder, now carried into France, and will fail as at the barricades and in April; the nation condemns them. The aim is peace soon, a provisional executive and recognition of the sovereign state self-determination will produce, with cooperation and guarantees for the European minority and help for those who move to France. France will shortly publish in detail what it proposes and offers.'
+    n: '[[w.gaulle-discours-et-messages-3]], 409, 412–13. Names: de Gaulle.'
     tags: [name:de-gaulle-charles]
   - id: cal.1962-02-06.school-aid
     when: Feb. 6
@@ -1967,7 +2004,7 @@ entries:
     thread: africa-algeria-morocco
     also: [france]
     c: 'Les Rousses, Jura, near the Swiss border: Franco-Algerian talks, Feb. 12–18.'
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 414.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 414; [[w.gaulle-discours-et-messages-3]], chronology, 1962.'
   - id: cal.1962-02-13.specials
     when: Feb. 13
     date: '1962-02-13'
@@ -2883,11 +2920,12 @@ entries:
     thread: testing
     also: [soviet-union, france]
     c: 'De Gaulle to Khrushchev, answering his disarmament message of Feb. 10: talks should be among powers with nuclear arms or soon to have them, not limited to test bans, which would leave the monopoly; first destroy, ban and control the means of delivery; France ready for talks of the Soviet Union, United States, Britain and France on this.{1} On its solution hang the security and life of mankind, a renewal of international relations and aid to the less developed countries. The means of delivery: launching ramps, aircraft, submarines.{2}'
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 212. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Khrushchev. Check: the place.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 212; [[w.gaulle-discours-et-messages-3]], chronology, 1962. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Khrushchev. Check: the place.'
     src:
       c: e7b7895a
       rows:
         - 'w.gaulle-lettres-notes-et-carnets-1986 212: 1, 2'
+        - 'w.gaulle-discours-et-messages-3 chronology, 1962: 1, 2'
     tags: [name:de-gaulle-charles, name:khrushchev-nikita-s]
   - id: cal.1962-02-17.italy
     when: Feb. 17

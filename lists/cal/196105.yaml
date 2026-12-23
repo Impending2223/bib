@@ -4046,6 +4046,14 @@ entries:
     c: Pravda reprints Lippmann's column under the head "A revision of American policy is unavoidable".
     n: '[[w.aapd-1961]], no. 162, 726 n.23 (Pravda, May 6, 1961, 3, "Neobchodim peresmotr politiki SŠA"). Names: Lippmann.'
     tags: [name:lippmann-walter, ok:fields-place]
+  - id: cal.1961-05-06.africa-algeria-morocco
+    when: May 6
+    date: '1961-05-06'
+    thread: africa-algeria-morocco
+    also: [france]
+    c: General Zeller gives himself up.
+    n: '[[w.gaulle-discours-et-messages-3]], 332. Names: Zeller. See [[cal.1961-04-26.africa-algeria-morocco-3]].'
+    tags: [name:andre-zeller]
   - id: cal.1961-05-07.china-leadership
     when: May 7
     date: '1961-05-07'
@@ -5403,8 +5411,13 @@ entries:
     place: paris
     thread: france
     also: [africa-algeria-morocco]
-    c: De Gaulle's radio and television address from the Élysée commemorating the 1945 victory and confirming his Algerian policy.
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 410 (the chronology). Names: de Gaulle.'
+    c: 'De Gaulle''s radio and television address from the Élysée commemorating the 1945 victory and confirming his Algerian policy.{1} On the sixteenth anniversary of the 1945 victory: the putsch fell before the authority of the State, the nation''s unity and the loyalty of army and administration; those who failed their duty are being removed and punished, the leaders tried; the Article 16 measures are to strengthen the Republic''s authority over its servants. He speaks of the Algerian question and of national development.{2}'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 410 (the chronology); [[w.gaulle-discours-et-messages-3]], 332–34. Names: de Gaulle.'
+    src:
+      c: 709142af
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-1986 410: ?'
+        - 'w.gaulle-discours-et-messages-3 332–34: 2'
     tags: [name:de-gaulle-charles]
   - id: cal.1961-05-08.israel
     when: May 8
@@ -5479,6 +5492,27 @@ entries:
     c: 'The paper on armed forces radio: it may stir resentment of U.S. troops and takes scarce frequencies, AFN in Germany several the Voice wants; the Voice carries it 79:45 transmitter hours a day, 9 percent, unreimbursed, about $386,000 a year by proration, $85,000 saved if ended. German stations want the frequencies; ceding one might buy a longer Voice agreement. Radio Free Europe''s and Liberty''s host agreements make the Voice''s harder.'
     n: '[FRUS 1961–63, XXV, doc. 122](https://history.state.gov/historicaldocuments/frus1961-63v25/d122) USIA paper. Made public: FRUS 1961–63, XXV (2001). See [[cal.1961-05-08.press-and-broadcasting]]. Names: Murrow.'
     tags: [name:murrow-edward-r]
+  - id: cal.1961-05-08.africa-algeria-morocco
+    when: May 8
+    date: '1961-05-08'
+    place: paris
+    thread: africa-algeria-morocco
+    also: [france]
+    part_of: cal.1961-05-08.france
+    c: 'De Gaulle: Algeria must be settled. Its people are to decide whether it is a sovereign state and whether associated with France, which would accept for effective cooperation; if they choose secession, France will not oppose it, will regroup those who wish to stay French and end its aid. The Évian meetings are to discuss the future and the terms of the vote; failing agreement, Algerians are to take over all responsibilities, government included.'
+    n: '[[w.gaulle-discours-et-messages-3]], 334–36. Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
+  - id: cal.1961-05-08.france-2
+    when: May 8
+    date: '1961-05-08'
+    place: paris
+    thread: france
+    follows:
+      - cal.1961-05-08.africa-algeria-morocco
+    part_of: cal.1961-05-08.france
+    c: 'De Gaulle: what binds the French is a great national task, the development of France. The Plan, sixteen years at work, must become an essential institution, stronger, open to science, the economy, technique and labor, its aims for country, regions and living standards an "ardent obligation"; "French people, forward!"'
+    n: '[[w.gaulle-discours-et-messages-3]], 336–37. The order: after [[cal.1961-05-08.africa-algeria-morocco]], the printed order alone ([[w.gaulle-discours-et-messages-3]], 336–37). Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
   - id: cal.1961-05-09.press-and-broadcasting
     when: May 9
     date: '1961-05-09'
@@ -6402,8 +6436,13 @@ entries:
     place: paris
     thread: france
     also: [africa-algeria-morocco, morocco]
-    c: De Gaulle's speech on the esplanade of the Invalides for the return of Marshal Lyautey's ashes from Morocco; talks planned at Evian from May 20 are announced.
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 410 (the chronology and 89 n.1). Names: de Gaulle, Lyautey.'
+    c: 'De Gaulle''s speech on the esplanade of the Invalides for the return of Marshal Lyautey''s ashes from Morocco; talks planned at Evian from May 20 are announced.{1} De Gaulle honors Lyautey: the work of a great romantic of thought and action, human and French, that sought the rise and freeing of the lands France had taken under its wing, with firmness, culture, economy and arms; Lyautey foresaw in 1920 that North Africa would one day separate from France.{2}'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 410 (the chronology and 89 n.1); [[w.gaulle-discours-et-messages-3]], 337–39. Names: de Gaulle, Lyautey.'
+    src:
+      c: f1ef15fb
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-1986 410: ?'
+        - 'w.gaulle-discours-et-messages-3 337–39: 2'
     tags: [name:de-gaulle-charles, name:hubert-lyautey]
   - id: cal.1961-05-10.europe-and-the-alliance
     when: May 10–12
@@ -10066,8 +10105,15 @@ entries:
     place: evian
     thread: africa-algeria-morocco
     also: [france]
-    c: The Evian conference with the Algerian rebellion's representatives opens.
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 410 (the chronology); [[w.aapd-1961]], no. 198, 862 n.15; 178, 788 n.10.'
+    c: The Evian conference with the Algerian rebellion's representatives opens.{1} As it opens the French government unilaterally halts all offensive operations against the rebels.{2}
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 410 (the chronology); [[w.aapd-1961]], no. 198, 862 n.15; 178, 788 n.10. [[w.gaulle-discours-et-messages-3]], chronology, 1961; [[w.gaulle-discours-et-messages-3]], 354 n.1.'
+    src:
+      c: 380b8f06
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-1986 410: ?'
+        - 'w.aapd-1961 no. 198, 862 n.15: 1'
+        - 'w.gaulle-discours-et-messages-3 chronology, 1961: 1'
+        - 'w.gaulle-discours-et-messages-3 354 n.1: 2'
   - id: cal.1961-05-20.europe-and-the-alliance-2
     when: May 20
     date: '1961-05-20'
@@ -11928,8 +11974,14 @@ entries:
     date: '1961-05-24'
     thread: belgium
     also: [france]
-    c: King Baudouin of the Belgians on an official visit to France, May 24-27.
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 410 (the chronology); [[w.aapd-1961]], no. 185, 806 n.3 (the visit). Names: Baudouin, de Gaulle. Check: *Akten* (no. 185, 806 n.3) gives the visit as May 23–25.'
+    c: 'King Baudouin of the Belgians on an official visit to France, May 24-27.{1} At the Louvre de Gaulle toasts King Baudouin and the Queen: the two states'' alliance in two wars and the brotherhood of Belgians and French; in the Six, which others are to join, no peoples are closer.{2}'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 410 (the chronology); [[w.aapd-1961]], no. 185, 806 n.3 (the visit). [[w.gaulle-discours-et-messages-3]], 340–41. Names: Baudouin, de Gaulle. Check: *Akten* (no. 185, 806 n.3) gives the visit as May 23–25.'
+    src:
+      c: 32cd0b9b
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-1986 410: ?'
+        - 'w.aapd-1961 no. 185, 806 n.3: ?'
+        - 'w.gaulle-discours-et-messages-3 340–41: 2'
     tags: [name:baudouin, name:de-gaulle-charles]
   - id: cal.1961-05-24.soviet-union-culture
     when: May 24
@@ -15257,3 +15309,19 @@ entries:
     c: The WEU Assembly voices concern at the still inadequate state of NATO's conventional forces and the strength of NATO forces in Europe, and hopes the members can bring their forces to the levels they have undertaken (Recommendation no. 64).
     n: '[[w.aapd-1961]], no. 258, 1099 n.22. To check: *Europa-Archiv* 1961, D 404 f. (cited by [[w.aapd-1961]], no. 258, 1099 n.22).'
     tags: [ok:fields-place]
+  - id: cal.1961-05-31.europe-and-the-alliance-3
+    when: May 31
+    date: '1961-05-31'
+    place: paris
+    thread: europe-and-the-alliance
+    also: [france]
+    c: 'At the Élysée, on Kennedy''s state visit (May 31-June 2), de Gaulle toasts him: never have the United States stood against France in a conflict; totalitarian ambitions press America and France with hard problems, which Kennedy has come to examine, peace in freedom needing full mutual knowledge and concord of action.'
+    n: '[[w.gaulle-discours-et-messages-3]], 342–43; [[w.gaulle-discours-et-messages-3]], chronology, 1961 (the visit). Names: de Gaulle, Kennedy.'
+    tags: [name:de-gaulle-charles, name:kennedy-john-f]
+  - id: cal.1961-05.africa-algeria-morocco-3
+    when: May and June, early
+    date: 1961-05
+    thread: africa-algeria-morocco
+    also: [france]
+    c: Under Article 16 decisions are taken to strengthen the State's authority over those who serve it in administrative, military or judicial roles in Algeria; its continuance gives rise to some unease in metropolitan political circles.
+    n: '[[w.gaulle-discours-et-messages-3]], 351. Check: the days.'

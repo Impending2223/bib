@@ -3964,3 +3964,12 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 ### Dates and facts to settle
 - Le Brun: the editor's note has him leave the Economic and Social Council in January 1966, but the letter of May 29, 1969, heads him a member; a list of the Council's members (cal.1966-01.france).
 - The day the *Mémorial des compagnons de la Libération* appeared; the book (cal.1961-06-18.france).
+
+## De Gaulle, Discours et messages, vol. 3, 1961 to July 1962 (discours-3-1961, Sonnet reader, merged Dec. 23, 2026; notes/book-checks/discours-3-1961-sonnet.md)
+
+- Records not yet read: the witnesses the editors' notes name, registered in the witness file (among them Debré's answer to Reynaud of Jan. 20, 1961, the Yaoundé treaty and the Entente accords of Apr. 24, 1961).
+- To settle: the day Salan left for Spain, Oct. 11 (p. 328) or Oct. 31, 1960 (p. 282) (cal.1960-10-31.africa-algeria-morocco).
+- To settle: the year of Reynaud's letter of Jan. 11, 1960 or 1961 (cal.1960-01-11.france, cal.1961-01-20.france); the letter and the answer.
+- To settle: the day Article 16 ended, Sept. 30 or Oct. 1, 1961 (cal.1961-09-30.france).
+- To settle: abstentions on the Pompidou program, 149 (headnote) or 119 (chronology) (cal.1962-04-27.france).
+- To settle: the day of the Senate's rejection of the 1962 finance bill (cal.1961-12-15.france-2).

@@ -1247,8 +1247,13 @@ entries:
     date: '1962-03-05'
     thread: africa-algeria-morocco
     also: [france]
-    c: The opening of official Évian talks between the French government and the organization of the Algerian rebellion is announced.
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 414.'
+    c: The opening of official Évian talks between the French government and the organization of the Algerian rebellion is announced.{1} They run to Mar. 18.{2}
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 414; [[w.gaulle-discours-et-messages-3]], 417.'
+    src:
+      c: 8ff14ae6
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-1986 414: 1'
+        - 'w.gaulle-discours-et-messages-3 417: 2'
     tags: [ok:fields-place]
   - id: cal.1962-03-06.state-constitutions-mo
     when: Mar. 6
@@ -2789,7 +2794,7 @@ entries:
     thread: testing
     also: [berlin-and-vienna]
     c: Eighteen-Nation Disarmament Committee opens at Geneva.{1} Rusk and Gromyko on Berlin there.{2} Seventeen states take part, not France.{3}
-    n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 334 (the conference, Mar. 14); [[w.poole-joint-chiefs-of-staff]], 85 (the opening); [[w.gaulle-discours-et-messages-vol]], 127 n.1; [[w.gaulle-lettres-notes-et-carnets-1986]], 415; [[w.gaulle-discours-et-messages-vol]], 232 n.1. FRUS vols. [7](https://history.state.gov/historicaldocuments/frus1961-63v07) and [15](https://history.state.gov/historicaldocuments/frus1961-63v15). [[w.rusk-as-i-saw-it-1990]], 226, 352 (the talks with Gromyko; Rusk''s opening speech). To check: [[w.seaborg-kennedy-khrushchev-and-the]]. Names: Rusk, Gromyko. Check: Rusk gives his talks with Gromyko at Geneva as Mar. 11–27, almost daily (226).'
+    n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 334 (the conference, Mar. 14); [[w.poole-joint-chiefs-of-staff]], 85 (the opening); [[w.gaulle-discours-et-messages-vol]], 127 n.1; [[w.gaulle-lettres-notes-et-carnets-1986]], 415; [[w.gaulle-discours-et-messages-vol]], 232 n.1; [[w.gaulle-discours-et-messages-3]], chronology, 1962. FRUS vols. [7](https://history.state.gov/historicaldocuments/frus1961-63v07) and [15](https://history.state.gov/historicaldocuments/frus1961-63v15). [[w.rusk-as-i-saw-it-1990]], 226, 352 (the talks with Gromyko; Rusk''s opening speech). To check: [[w.seaborg-kennedy-khrushchev-and-the]]. Names: Rusk, Gromyko. Check: Rusk gives his talks with Gromyko at Geneva as Mar. 11–27, almost daily (226).'
     src:
       c: 83540b2b
       rows:
@@ -2802,6 +2807,7 @@ entries:
         - 'w.gaulle-discours-et-messages-vol 127 n.1: 1, 2'
         - 'w.gaulle-lettres-notes-et-carnets-1986 415: 3'
         - 'w.gaulle-discours-et-messages-vol 232 n.1: 1, 2, 3'
+        - 'w.gaulle-discours-et-messages-3 chronology, 1962: 1, 2, 3'
     tags: [name:gromyko-andrei, name:rusk-dean, a:place:geneva, a:place:berlin]
     short: the Eighteen-Nation Committee
     time_range:
@@ -2994,9 +3000,14 @@ entries:
     date: '1962-03-14'
     thread: africa
     also: [france]
-    c: Tombalbaye, President of Chad, on an official visit to France, Mar. 14–17.
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 415. Names: Tombalbaye.'
-    tags: [name:tombalbaye-francois, ok:name-untagged]
+    c: 'Tombalbaye, President of Chad, on an official visit to France, Mar. 14–17.{1} At Bry-sur-Marne and at the Élysée de Gaulle welcomes him: Chad gave Free France courage and hope, joining it on Aug. 27, 1940, under Éboué, Pleven and Marchand, and was the base of Leclerc''s forces; it is now an independent state and a friend, at the heart of Africa.{2}'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 415; [[w.gaulle-discours-et-messages-3]], 414–16. Names: Tombalbaye, de Gaulle.'
+    src:
+      c: 640ba02a
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-1986 415: 1'
+        - 'w.gaulle-discours-et-messages-3 414–16: 2'
+    tags: [name:tombalbaye-francois, ok:name-untagged, name:de-gaulle-charles]
   - id: cal.1962-03-15.program
     when: Mar. 15
     date: '1962-03-15'
@@ -3784,6 +3795,16 @@ entries:
         - 'w.jin-chongji-chen-yun-zhuan III, 1319–20 and 1320 n.1: ?'
         - 'w.jin-chongji-chen-yun-zhuan III, 1319–20: 2'
     tags: [polity:prc, name:chen-yun, name:li-xiannian, name:li-fuchun, vis:only:prc, name:liu-shaoqi]
+  - id: cal.1962-03-18.africa-algeria-morocco
+    when: Mar. 18
+    date: '1962-03-18'
+    place: paris
+    thread: africa-algeria-morocco
+    also: [france]
+    part_of: cal.1962-03-18.africa
+    c: 'De Gaulle on radio and television: the cease-fire and self-determination satisfy France''s reason. Its interest requires that Algeria dispose of itself; Algeria''s needs and the French community there require association; and ties of 132 years make the peoples fit to walk together. The settlement is due to the Republic, the army and above all the French people; its approval must now be asked.'
+    n: '[[w.gaulle-discours-et-messages-3]], 417–19. Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
   - id: cal.1962-03-19.european-community
     when: Mar. 19
     date: '1962-03-19'
@@ -3934,7 +3955,7 @@ entries:
     thread: africa-algeria-morocco
     also: [france]
     c: Provisional institutions and executive set up in Algeria under Christian Fouchet, named High Commissioner.
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 415. Names: Fouchet.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 415; [[w.gaulle-discours-et-messages-3]], chronology, 1962. Names: Fouchet.'
     tags: [name:fouchet-christian]
   - id: cal.1962-03-19.africa
     when: Mar. 19
@@ -4342,8 +4363,13 @@ entries:
     date: '1962-03-20'
     thread: africa-algeria-morocco
     also: [france]
-    c: De Gaulle's message to Parliament, in extraordinary session, announcing a referendum on the Évian accords.
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 415. Names: de Gaulle.'
+    c: De Gaulle's message to Parliament, in extraordinary session, announcing a referendum on the Évian accords.{1} He refers to the referendum, under Article 11, a bill approving the government's declarations of Mar. 19, letting the President conclude the acts of cooperation and, until Algerian public powers exist, legislate by ordinance or decree; he says the difficulties of application need these means.{2}
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 415; [[w.gaulle-discours-et-messages-3]], 420–21. Names: de Gaulle.'
+    src:
+      c: ad0bb623
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-1986 415: 1'
+        - 'w.gaulle-discours-et-messages-3 420–21: 2'
     tags: [name:de-gaulle-charles, ok:fields-place]
   - id: cal.1962-03-21.defense
     when: Mar. 21
@@ -5522,8 +5548,14 @@ entries:
     place: paris
     thread: africa-algeria-morocco
     also: [france]
-    c: 'Élysée: de Gaulle on radio and television announces a referendum on Algeria for Apr. 8.'
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 415. Names: de Gaulle.'
+    c: 'Élysée: de Gaulle on radio and television announces a referendum on Algeria for Apr. 8.{1} Apr. 8''s vote means peace and a common work of civilization: for the new state only development or chaos, and only France can give steady aid. The "Yes" he asks is also an answer to himself as head of state; the criminals who try to force the state by attacks have no future but punishment.{2}'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 415; [[w.gaulle-discours-et-messages-3]], 422–24; [[w.gaulle-discours-et-messages-3]], chronology, 1962. Names: de Gaulle.'
+    src:
+      c: b3b518fd
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-1986 415: 1'
+        - 'w.gaulle-discours-et-messages-3 422–24: 2'
+        - 'w.gaulle-discours-et-messages-3 chronology, 1962: 1, 2'
     tags: [name:de-gaulle-charles]
   - id: cal.1962-03-26.africa-algeria-morocco-2
     when: Mar. 26
@@ -5746,6 +5778,13 @@ entries:
       rows:
         - 'w.gaulle-lettres-notes-et-carnets-1986 224: 1, 2'
     tags: [name:de-gaulle-charles, name:etienne-burin-des-roziers, name:fouchet-christian, ok:fields-time]
+  - id: cal.1962-03-27.africa-algeria-morocco-2
+    when: Mar. 27
+    date: '1962-03-27'
+    thread: africa-algeria-morocco
+    c: The provisional executive of Algeria is formed under Abderrahmane Farès.
+    n: '[[w.gaulle-discours-et-messages-3]], chronology, 1962. Names: Farès.'
+    tags: [name:abderrahmane-fares]
   - id: cal.1962-03-28.opinion
     when: Mar. 28
     date: '1962-03-28'

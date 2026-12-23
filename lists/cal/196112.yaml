@@ -1765,11 +1765,12 @@ entries:
     thread: berlin-and-vienna
     also: [france, europe-and-the-alliance]
     c: 'Kennedy telephones de Gaulle, on Rusk''s recommendation from Paris, for the text the four Foreign Ministers had agreed: the NATO Council to approve diplomatic contacts with the Soviet Union, to find on what basis formal negotiation might be possible. De Gaulle objects: contacts by whom, and no agreed Western positions.'
-    n: '[FRUS 1961–63, XIV, doc. 239](https://history.state.gov/historicaldocuments/frus1961-63v14/d239). See [[cal.1961-06-03.berlin-and-vienna]]. Names: Kennedy, de Gaulle, Rusk.'
+    n: '[FRUS 1961–63, XIV, doc. 239](https://history.state.gov/historicaldocuments/frus1961-63v14/d239). [[w.gaulle-discours-et-messages-3]], 437 n.3. See [[cal.1961-06-03.berlin-and-vienna]]. Names: Kennedy, de Gaulle, Rusk.'
     src:
       c: b9efd054
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d239: all'
+        - 'w.gaulle-discours-et-messages-3 437 n.3: all'
     tags: [name:kennedy-john-f, name:de-gaulle-charles, name:rusk-dean, a:place:paris, a:polity:ussr]
     time_range:
       - 1961-12-12T14:00Z
@@ -2767,6 +2768,13 @@ entries:
     c: 'De Gaulle to Dr. André Lichtwitz: he knows all is very well; his thought is with Lichtwitz; till soon.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1997]], Dec. 15, 1961, to Lichtwitz. Made public: [[w.gaulle-lettres-notes-et-carnets-1997]] (1997). Names: de Gaulle, Lichtwitz.'
     tags: [name:de-gaulle-charles, name:andre-lichtwitz]
+  - id: cal.1961-12-15.france-2
+    when: Dec. 15
+    date: '1961-12-15'
+    place: paris
+    thread: france
+    c: A censure motion in the National Assembly gets fewer than 200 votes; the Senate rejects the finance bill for 1962, a sign of hardening parliamentary opposition.
+    n: '[[w.gaulle-discours-et-messages-3]], 397. Check: the day of the Senate''s vote.'
   - id: cal.1961-12-16.latin-america
     when: Dec. 16–17
     date: '1961-12-16'
@@ -5164,8 +5172,57 @@ entries:
     date: '1961-12-29'
     place: paris
     thread: france
-    c: De Gaulle's radio and television address from the Élysée, a balance of the year and the principles of his action, with New Year wishes to the French.
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 414 (the chronology). Names: de Gaulle.'
+    c: De Gaulle's radio and television address from the Élysée, a balance of the year and the principles of his action, with New Year wishes to the French.{1} France, by the institutions, has had one government nearly four years, against twenty-two cabinets in the eleven years before; strikes fell from 7 million working days a year to 1 million; the external balance has been in surplus since 1959; the country has found its balance and will keep it.{2}
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 414 (the chronology); [[w.gaulle-discours-et-messages-3]], 397–99. Names: de Gaulle.'
+    src:
+      c: 5a697c7d
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-1986 414: ?'
+        - 'w.gaulle-discours-et-messages-3 397–99: 2'
+    tags: [name:de-gaulle-charles]
+  - id: cal.1961-12-29.berlin-and-vienna-2
+    when: Dec. 29
+    date: '1961-12-29'
+    place: paris
+    thread: berlin-and-vienna
+    part_of: cal.1961-12-29.france
+    c: 'De Gaulle: France would take a constructive part in negotiation by the Western great powers and Russia on Germany once the Kremlin''s demands and threats had stopped, to rebalance Europe, not to tighten Moscow''s hold.'
+    n: '[[w.gaulle-discours-et-messages-3]], 400. Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
+  - id: cal.1961-12-29.european-community
+    when: Dec. 29
+    date: '1961-12-29'
+    place: paris
+    thread: european-community
+    also: [france]
+    follows:
+      - cal.1961-12-29.berlin-and-vienna-2
+    part_of: cal.1961-12-29.france
+    c: 'De Gaulle: France wants the union taking shape among the Six to go on developing, in politics, economy, culture and defense, with industrial and farm interests alike served and the nation remaining itself within it.'
+    n: '[[w.gaulle-discours-et-messages-3]], 400. The order: after [[cal.1961-12-29.berlin-and-vienna-2]], the printed order alone ([[w.gaulle-discours-et-messages-3]], 400). Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
+  - id: cal.1961-12-29.africa-algeria-morocco
+    when: Dec. 29
+    date: '1961-12-29'
+    place: paris
+    thread: africa-algeria-morocco
+    also: [france]
+    follows:
+      - cal.1961-12-29.european-community
+    part_of: cal.1961-12-29.france
+    c: 'De Gaulle: the present engagement in Algeria must end one way or another; once fighting and attacks stop France would cooperate with a sovereign Algerian state born of free vote, its essential interests guaranteed; agreement now seems possible.'
+    n: '[[w.gaulle-discours-et-messages-3]], 400. The order: after [[cal.1961-12-29.european-community]], the printed order alone ([[w.gaulle-discours-et-messages-3]], 400). Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
+  - id: cal.1961-12-29.france-2
+    when: Dec. 29
+    date: '1961-12-29'
+    place: paris
+    thread: france
+    follows:
+      - cal.1961-12-29.africa-algeria-morocco
+    part_of: cal.1961-12-29.france
+    c: 'De Gaulle: 1962 will bring the regrouping in Europe and modernizing of most of the army; in January two divisions and several air formations begin coming back from Algeria, after others lately moved; fewer men will pay for modern arms. The great Plan begins.'
+    n: '[[w.gaulle-discours-et-messages-3]], 401. The order: after [[cal.1961-12-29.africa-algeria-morocco]], the printed order alone ([[w.gaulle-discours-et-messages-3]], 401). Names: de Gaulle.'
     tags: [name:de-gaulle-charles]
   - id: cal.1961-12-30.congo
     when: Dec. 30

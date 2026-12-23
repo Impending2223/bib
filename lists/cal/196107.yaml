@@ -2690,10 +2690,20 @@ entries:
   - id: cal.1961-07-12.berlin-and-vienna-2
     when: July 12
     date: '1961-07-12'
+    place: paris
     thread: berlin-and-vienna
     also: [france, europe-and-the-alliance]
-    c: De Gaulle makes a very firm speech.
-    n: '[[w.survey-of-international-affairs]], 239 (Documentation française, July 22, 1961); [[w.gaulle-lettres-notes-et-carnets-1986]], 411 (the chronology: the broadcast on France and the O.A.S. attacks). See cal.1961-07-14.berlin-and-vienna-5. Names: de Gaulle. Check: the place and the words; the Survey gives only "a very firm speech of 12 July".'
+    follows:
+      - cal.1961-07-12.africa-algeria-morocco
+    part_of: cal.1961-07-12.france
+    c: 'De Gaulle makes a very firm speech.{1} On Berlin: the Soviets again claim to settle Berlin unilaterally, threatening its access and the Western troops there; "there is no chance that this will be accepted", as he told Khrushchev in Paris the year before; if the Soviets want détente, let them first stop threatening.{2}'
+    n: '[[w.survey-of-international-affairs]], 239 (Documentation française, July 22, 1961); [[w.gaulle-lettres-notes-et-carnets-1986]], 411 (the chronology: the broadcast on France and the O.A.S. attacks); [[w.gaulle-discours-et-messages-3]], 355–56. The order: after [[cal.1961-07-12.africa-algeria-morocco]], the printed order alone ([[w.gaulle-discours-et-messages-3]], 355–56). See [[cal.1961-07-14.berlin-and-vienna-5]]. Names: de Gaulle.'
+    src:
+      c: 103eb133
+      rows:
+        - 'w.survey-of-international-affairs 239: 1'
+        - 'w.gaulle-lettres-notes-et-carnets-1986 411: 1'
+        - 'w.gaulle-discours-et-messages-3 355–56: 2'
     tags: [name:de-gaulle-charles]
   - id: cal.1961-07-12.tunisia
     when: July 12
@@ -2779,6 +2789,35 @@ entries:
     c: Granow reports Fouché telling him on July 11 that, with Bonn under Soviet pressure over Berlin, he had dropped all visits to German arms works and at first meant to make no official visit, so as not to embarrass it, but Verwoerd insisted on a goodwill visit to show South Africa's friendship.
     n: '[[w.aapd-1961]], no. 272, 1158 n.8. Made public: [[w.aapd-1961]] (2018). To check: B 34 (Referat 307), Bd. 283 (cited by [[w.aapd-1961]], no. 272, 1158 n.8). Names: Granow, Fouché, Verwoerd.'
     tags: [name:hans-ulrich-granow, name:jacobus-johannes-fouche, name:verwoerd-hendrik-f, ok:fields-place]
+  - id: cal.1961-07-12.france
+    when: July 12
+    date: '1961-07-12'
+    place: paris
+    thread: france
+    c: 'De Gaulle, in a radio and television address from the Élysée: France has married its century and is transforming itself; industrial output rose 11.4 percent in 1960, among the world''s leaders; schooling is being enlarged, about 1,000 billion old francs for it in 1962; 322,000 dwellings will be built in 1961; the country must be remodelled. Ministers, above all the Premier, have a hard task; Parliament''s work in three years is the largest of any legislature of the Republic.'
+    n: '[[w.gaulle-discours-et-messages-3]], 351–57. Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
+  - id: cal.1961-07-12.france-2
+    when: July 12
+    date: '1961-07-12'
+    place: paris
+    thread: france
+    part_of: cal.1961-07-12.france
+    c: 'De Gaulle on farming: small holdings to be grouped into paying units, quality and collective markets, farmers to take a large part of the trade and industry of their produce; delays in the professions'' initiatives and in administrative aid are regrettable, the breaches of public order in the demonstrations guilty.'
+    n: '[[w.gaulle-discours-et-messages-3]], 352–53. Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
+  - id: cal.1961-07-12.africa-algeria-morocco
+    when: July 12
+    date: '1961-07-12'
+    place: paris
+    thread: africa-algeria-morocco
+    also: [france]
+    follows:
+      - cal.1961-07-12.france-2
+    part_of: cal.1961-07-12.france
+    c: 'De Gaulle: the army''s success gives France freedom of decision; it can take measures of appeasement, bring large units home, and from September consider cutting military service by several weeks. It accepts an Algeria wholly independent, will arrange self-determination with political elements, the insurrection''s among them, and keep aid if cooperation of the communities is assured; otherwise it will regroup those who refuse the new state and stop spending there.'
+    n: '[[w.gaulle-discours-et-messages-3]], 353–55. The order: after [[cal.1961-07-12.france-2]], the printed order alone ([[w.gaulle-discours-et-messages-3]], 353–55). Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
   - id: cal.1961-07-13.electoral-college
     when: July 13
     date: '1961-07-13'
@@ -4699,7 +4738,7 @@ entries:
     date: '1961-07-18'
     thread: tunisia
     also: [africa-algeria-morocco]
-    c: 'By de Gaulle''s account of 1970, Bourguiba launches an offensive incursion into the Sahara while having the French garrison at Bizerte attacked.'
+    c: By de Gaulle's account of 1970, Bourguiba launches an offensive incursion into the Sahara while having the French garrison at Bizerte attacked.
     n: '[[w.gaulle-lettres-notes-et-carnets-1988]], 1970, May 14, to François Goguel. Made public: [[w.gaulle-lettres-notes-et-carnets-1988]] (1988). De Gaulle''s recollection of 1970, asking Goguel to mention it in the exposé of the third volume of the *Discours et messages*. See [[cal.1961-07-19.africa]]. Names: Bourguiba.'
     tags: [name:bourguiba-habib-ben-ali, ok:fields-place]
   - id: cal.1961-07-19.africa
@@ -4708,15 +4747,16 @@ entries:
     place: bizerte
     thread: tunisia
     also: [france, united-nations]
-    c: 'Bizerte. Tunisia blockades the French naval base; French paratroops land, and the town is fought over.{1} The United States and Britain urge a cease-fire on France and Tunisia. Security Council, July 22, Resolution 164, 10–0, France not voting: an immediate cease-fire, the forces back to their former positions.{2}'
-    n: '[S.C. Res. 164](https://undocs.org/S/RES/164(1961)) (July 22, 1961). FRUS 1961–63, XXI, docs. [165](https://history.state.gov/historicaldocuments/frus1961-63v21/d165), [166](https://history.state.gov/historicaldocuments/frus1961-63v21/d166), [167](https://history.state.gov/historicaldocuments/frus1961-63v21/d167). [[w.sorensen-kennedy]], 293 (July 19, fighting between France and Tunisia over the base at Bizerte); [[w.gaulle-lettres-notes-et-carnets-1986]], 411 (the chronology: the Tunisian army tries to take Bizerte July 18-19). To check: [[w.muehlenbeck-betting-on-the-africans]].'
+    c: 'Bizerte. Tunisia blockades the French naval base; French paratroops land, and the town is fought over.{1} The United States and Britain urge a cease-fire on France and Tunisia. Security Council, July 22, Resolution 164, 10–0, France not voting: an immediate cease-fire, the forces back to their former positions.{2} The garrison, reinforced by paratroops, repulses the attacks and the French command orders the cease-fire; a Tunisian incursion into the Sahara is repulsed.{3}'
+    n: '[S.C. Res. 164](https://undocs.org/S/RES/164(1961)) (July 22, 1961). FRUS 1961–63, XXI, docs. [165](https://history.state.gov/historicaldocuments/frus1961-63v21/d165), [166](https://history.state.gov/historicaldocuments/frus1961-63v21/d166), [167](https://history.state.gov/historicaldocuments/frus1961-63v21/d167). [[w.sorensen-kennedy]], 293 (July 19, fighting between France and Tunisia over the base at Bizerte); [[w.gaulle-lettres-notes-et-carnets-1986]], 411 (the chronology: the Tunisian army tries to take Bizerte July 18-19); [[w.gaulle-discours-et-messages-3]], chronology, 1961. To check: [[w.muehlenbeck-betting-on-the-africans]].'
     src:
-      c: fc2d7554
+      c: 93ffd37b
       rows:
         - 'https://undocs.org/S/RES/164(1961): 1, 2'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v21/d165: 1, 2'
         - 'w.sorensen-kennedy 293: 1'
         - 'w.gaulle-lettres-notes-et-carnets-1986 411: ?'
+        - 'w.gaulle-discours-et-messages-3 chronology, 1961: 1, 2, 3'
     tags: [a:place:bizerte, a:polity:tn, a:polity:us, a:polity:uk, a:polity:fr]
     short: Bizerte
   - id: cal.1961-07-19.press-and-broadcasting
@@ -5298,7 +5338,7 @@ entries:
     thread: africa-algeria-morocco
     also: [france]
     c: Franco-Algerian negotiations resume at Lugrin in Haute-Savoie.
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 411 (the chronology); [[w.aapd-1961]], no. 198, 862 n.15. [[w.aapd-1961]], no. 227, 973 n.28. To check: [[w.ddf-1961]], II, 162–218 (cited by [[w.aapd-1961]], no. 198, 862 n.15).'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 411 (the chronology); [[w.aapd-1961]], no. 198, 862 n.15. [[w.aapd-1961]], no. 227, 973 n.28. [[w.gaulle-discours-et-messages-3]], chronology, 1961. To check: [[w.ddf-1961]], II, 162–218 (cited by [[w.aapd-1961]], no. 198, 862 n.15).'
   - id: cal.1961-07-20.britain
     when: By July 20
     date: '1961-07-20'
@@ -7384,8 +7424,13 @@ entries:
     place: paris
     thread: tunisia
     also: [united-nations, france]
-    c: 'De Gaulle to Hammarskjöld, who wrote on July 25 from Tunis, as Bourguiba''s guest, on the Security Council''s July 22 call for a ceasefire: French forces had already reached their objectives, and France had proposed ending the fighting from the start; the government will publish a statement of the facts, sent herewith.'
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 113-114. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Hammarskjöld, Bourguiba. Check: the place.'
+    c: 'De Gaulle to Hammarskjöld, who wrote on July 25 from Tunis, as Bourguiba''s guest, on the Security Council''s July 22 call for a ceasefire: French forces had already reached their objectives, and France had proposed ending the fighting from the start; the government will publish a statement of the facts, sent herewith.{1} The French government does not appreciate the personal part Hammarskjöld tried to play in Tunis.{2}'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 113-114; [[w.gaulle-discours-et-messages-3]], 369 n.1. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Hammarskjöld, Bourguiba. Check: the place.'
+    src:
+      c: 3b8136b3
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-1986 113-114: 1'
+        - 'w.gaulle-discours-et-messages-3 369 n.1: 2'
     tags: [name:de-gaulle-charles, name:hammarskjold-dag, name:bourguiba-habib-ben-ali]
   - id: cal.1961-07-26.tunisia-2
     when: July 26
@@ -8027,8 +8072,15 @@ entries:
     date: '1961-07-28'
     thread: africa-algeria-morocco
     also: [france]
-    c: The F.L.N. suspends the Lugrin negotiations.
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 411 (the chronology); [[w.aapd-1961]], no. 198, 862 n.15.'
+    c: The F.L.N. suspends the Lugrin negotiations.{1} The Algerian delegation asks for the interruption.{2}
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 411 (the chronology); [[w.aapd-1961]], no. 198, 862 n.15. [[w.gaulle-discours-et-messages-3]], 364 n.1; [[w.gaulle-discours-et-messages-3]], chronology, 1961.'
+    src:
+      c: c4771c5a
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-1986 411: ?'
+        - 'w.aapd-1961 no. 198, 862 n.15: 1'
+        - 'w.gaulle-discours-et-messages-3 364 n.1: 2'
+        - 'w.gaulle-discours-et-messages-3 chronology, 1961: 1, 2'
   - id: cal.1961-07-28.berlin-and-vienna-2
     when: July 28–Aug. 4
     date: '1961-07-28'
@@ -8520,7 +8572,7 @@ entries:
     place: london
     thread: european-community
     c: 'Macmillan to the Commons: Britain to apply under Article 237 of the Rome Treaty, to learn whether the special interests of Britain, the Commonwealth and the EFTA can be met.'
-    n: 'HC Deb, [July 31, 1961](https://api.parliament.uk/historic-hansard/commons/1961/jul/31/european-economic-community-government), vol. 645, cc. 928–42. FRUS 1961–63, XIII, doc. [14](https://history.state.gov/historicaldocuments/frus1961-63v13/d14) (Macmillan to Kennedy, July 28). [[w.gaulle-discours-et-messages-vol]], 68 n.1; [[w.gaulle-discours-et-messages-5]], 1967 n.37. To check: [[w.camps-britain-and-the-european]]; [[w.macmillan-at-the-end-of]]; [[w.zeiler-american-trade-and-power]]; [[w.winand-eisenhower-kennedy-and-the]]; [[w.ludlow-dealing-with-britain]]; [[w.young-this-blessed-plot]]; [[w.milward-uk-and-the-european]]. See [[cal.1961-04-05.european-community]]. Names: Macmillan.'
+    n: 'HC Deb, [July 31, 1961](https://api.parliament.uk/historic-hansard/commons/1961/jul/31/european-economic-community-government), vol. 645, cc. 928–42. FRUS 1961–63, XIII, doc. [14](https://history.state.gov/historicaldocuments/frus1961-63v13/d14) (Macmillan to Kennedy, July 28). [[w.gaulle-discours-et-messages-vol]], 68 n.1; [[w.gaulle-discours-et-messages-5]], 1967 n.37; [[w.gaulle-discours-et-messages-3]], chronology, 1961. To check: [[w.camps-britain-and-the-european]]; [[w.macmillan-at-the-end-of]]; [[w.zeiler-american-trade-and-power]]; [[w.winand-eisenhower-kennedy-and-the]]; [[w.ludlow-dealing-with-britain]]; [[w.young-this-blessed-plot]]; [[w.milward-uk-and-the-european]]. See [[cal.1961-04-05.european-community]]. Names: Macmillan.'
     tags: [name:macmillan-harold, name:kennedy-john-f, a:polity:uk, a:place:rome]
     short: Macmillan applies
     time_range:
@@ -9485,3 +9537,12 @@ entries:
       - 1961-07-31T17:00Z
     time_band: afternoon
     time_zone: Europe/Paris
+  - id: cal.1961-07.tunisia-2
+    when: July, early
+    date: 1961-07
+    at: before 1961-07-11
+    thread: tunisia
+    also: [france]
+    c: The Tunisian government abruptly calls into question the status of the Bizerte base, still held by the French navy under the agreement of June 17, 1958.
+    n: '[[w.gaulle-discours-et-messages-3]], 366 n.1. Check: the day.'
+    tags: [ok:fields-place]
