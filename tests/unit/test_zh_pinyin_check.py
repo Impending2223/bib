@@ -29,8 +29,8 @@ def test_a_patch(tmp_path, capsys):
     f = tmp_path / "p.yaml"
     f.write_text("""by: x
 ops:
-- edit: {id: cal.a, base: '0', set: {n: 'To check: "Shengchan ziji" 生產自救 ("Self-help"), *Bainian chao* 百年潮 1999 (3).'}}
+- edit: {id: cal.a, base: '0', set: {n: 'To check: "Shengchan ziji" 生產自救 ("Self-help"), "Shuiku (taolun gao)" 水庫(討論稿) ("Draft"), *Bainian chao* 百年潮 1999 (3), "Outline on labor" 关于按劳分配提纲.'}}
 """, encoding="utf-8")
     assert Z.main([str(f)]) == 1
     out = capsys.readouterr().out
-    assert "cal.a\tShengchan ziji" in out and out.endswith("2 titles, 1 to look at\n")
+    assert "cal.a\tShengchan ziji" in out and out.endswith("3 titles, 1 to look at\n")

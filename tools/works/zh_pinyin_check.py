@@ -9,18 +9,21 @@ STYLE
    ü may be written ü, u or v.
 2. A character passes with any of its readings in pypinyin (行 hang, xing), so a wrong reading of such a character is
    not caught. A number in figures passes in figures or in words (30周年 "sanshi zhounian"). The first place the letters part from the characters is printed, with the machine's pinyin.
-3. A foreign name in its own spelling before characters (*Blitz* 闪电报) is printed too, where it looks like pinyin at
-   its first letters or not: a reader settles it. Exit 1 where anything is printed.
+3. A title in English before its characters (the line's form, L4 [5232]) is not looked at: words of which fewer than
+   four in five are pinyin syllables. A title wholly in another language is passed over with it. Exit 1 where anything
+   is printed.
 Needs pypinyin (requirements-dev.txt)."""
+import functools
 import re
 import sys
 import unicodedata
 
 import yaml
 from pypinyin import Style, lazy_pinyin, pinyin
+from pypinyin.pinyin_dict import pinyin_dict
 
 H = "㐀-䶿一-鿿々〇"
-PAIR = re.compile(rf"(?:\"([^\"\n]+)\"|\*([^*\n]+)\*) ([《〈“]?[{H}][{H}\d、，。：；·・“”‘’「」『』《》〈〉（）()！？!?—－\-〇%％—… ]*)")
+PAIR = re.compile(rf"(?:\"([^\"\n]+)\"|\*([^*\n]+)\*) ([《〈“「『]?[{H}](?:[{H}\d、，。：；·・“”‘’「」『』《》〈〉（）！？!?—－\-%％… ]*[{H}\d》〉”’」』）])?(?: ?\([{H}]+\))?)")
 
 
 def flat(s):
@@ -57,6 +60,24 @@ def parts_at(latin, zh):
     return None if len(text) in at else len(chars)
 
 
+@functools.lru_cache(None)
+def syllables():
+    return frozenset(flat(r) for c, v in pinyin_dict.items() if 0x4E00 <= c < 0x9FA6 for r in v.split(","))
+
+
+def is_pinyin(latin):
+    """Four in five of the words divide into pinyin syllables (STYLE 3)."""
+    ws = [w for w in re.findall(r"[^\W\d_]+", latin.replace("'", "").replace("’", ""))]
+
+    def ok(w):
+        at = {0}
+        for i in range(len(w)):
+            if i in at:
+                at |= {i + k for k in range(1, 7) if w[i:i + k] in syllables() and i + k <= len(w)}
+        return len(w) in at
+    return bool(ws) and sum(ok(flat(w)) for w in ws) >= 0.8 * len(ws)
+
+
 def words(x):
     if isinstance(x, str):
         yield x
@@ -76,7 +97,9 @@ def main(paths):
             eid = body.get("id") or (body.get("entry") or {}).get("id")
             for t in words(body):
                 for m in PAIR.finditer(t):
-                    latin, zh = m.group(1) or m.group(2), re.sub(r"[ (（]+\d*$", "", m.group(3))
+                    latin, zh = m.group(1) or m.group(2), re.sub(r" \d+$", "", m.group(3))
+                    if not is_pinyin(latin):
+                        continue
                     seen += 1
                     i = parts_at(latin, zh)
                     if i is not None:
