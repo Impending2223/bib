@@ -2,6 +2,7 @@
 
     python3 tools/daybook/frus_reid.py inbox/2026-12-22-frus-1966-01-2-sonnet.yaml              the adds whose id the tree has
     python3 tools/daybook/frus_reid.py inbox/2026-12-22-frus-1966-01-2-sonnet.yaml ID [ID...]   each to its next free suffix
+    python3 tools/daybook/frus_reid.py inbox/2026-12-22-frus-1966-03-1-haiku.yaml --by-thread    the adds whose id is not cal.<date>.<thread> given that form
 
 Lists read at once start from one tree, so two may claim one id; when the first is merged, `./bib patch-check` refuses
 the other's `add`. First compare the two entries: where they tell one unit, the `add` becomes words and a cite on the
@@ -54,10 +55,19 @@ def main(argv):
         held |= set(re.findall(r"cal\.[\w.-]*[\w]", read(p)))
     files = [f for f in (patch, os.path.join(ROOT, "inbox/witnesses", name + ".yaml"),
                          os.path.join(ROOT, "notes/book-checks", short + ".md")) if os.path.exists(f)]
-    for old in argv[1:]:
+    want = {}
+    if argv[1:] == ["--by-thread"]:
+        import yaml
+        for o in yaml.safe_load(read(patch))["ops"]:
+            e = (o.get("add") or {}).get("entry") or {}
+            if e.get("thread") and re.sub(r"-\d{1,2}$", "", e["id"].split(".", 2)[2]) != e["thread"]:
+                want[e["id"]] = "cal.%s.%s" % (e["id"].split(".")[1], e["thread"])
+    for old in want or [a for a in argv[1:] if a != "--by-thread"]:
         if old not in adds:
             sys.exit("%s: this patch does not add it" % old)
-        new = next_free(old, held)
+        new = want.get(old, "")
+        if not new or new in held:
+            new = next_free(new or old, held)
         held.add(new)
         print("%s -> %s" % (old, new))
         for f in files:
