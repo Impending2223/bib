@@ -3476,3 +3476,17 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 ### Names not settled
 - "Colonel Lam" (I, doc. 20): FRUS's editors take him to be Lâm Văn Phát: `cal.1964-01-29.vietnam-saigon-3`.
 - "Wang" at Warsaw (XXX, doc. 10), "Wilson" at Saigon (I, doc. 20), "Richard Murphy" (XXI, doc. 222), "Assistant Secretary Johnson" (VIII, doc. 2): `cal.1964-01-29.china`, `cal.1964-01-30.vietnam-saigon`, `cal.1964-01-20.middle-east`, `cal.1964-03-30.economy`.
+
+## FRUS Feb. 1-6, 1964 (frus-1964-02-1, Sonnet and Haiku readers, merged Dec. 23, 2026)
+
+### Sources not reached
+- The telegrams, memoranda, recordings and letters the footnotes name, all unread: registered as witnesses and behind "To check:" in their entries; Herter's talk with Freeman and Ball of Feb. 5 has no record found (VIII, doc. 226 n.2): `cal.1964-02-05.trade`.
+- Webb's four-page letter on space cooperation (XXXIV, doc. 22, read by another run): `cal.1964-02-04.space`.
+- The GATT Ministers' decision that cereals, meats and dairy go into commodity agreements (VIII, doc. 226), not dated there: `cal.1964-02-06.trade-2`.
+- The agenda and minutes of the Special Group (CI) of Feb. 7 (XXXI, doc. 72 nn.2, 4): `cal.1964-02-07.honduras-special-group`.
+- Rusk's statement on Panama of Feb. 7, *Department of State Bulletin*, Feb. 24, 1964, 274-75: `cal.1964-02-07.latin-america-panama`.
+
+### To settle
+- Whether Sandys's talk with Kyprianou (XXXIII, doc. 452) is that of Feb. 3: `cal.1964-02-05.cyprus-3`.
+- Whether Kohler's approach to Gromyko "in November" (XXXIV, doc. 63) is the talk of Dec. 3: `cal.1963-11.space`.
+- IX, doc. 200, prints "Buddy" for the man on the telephone; taken as McGeorge Bundy, whom the editors list and no Buddy: `cal.1964-02-04.trade`.
