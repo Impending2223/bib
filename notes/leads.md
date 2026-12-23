@@ -3495,3 +3495,21 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - The day of the Arab defense ministers' meeting in Cairo (before May 13) and whether Nasser gave the May Day speech: `cal.1966-04-29.israel`.
 - The day of the Ottawa consultations (May 16 or 17): `cal.1966-04-27.united-nations-3`, `cal.1966-04-28.united-nations`.
 - The day of 303 Committee reference B (Document 157): `cal.1966-04-30.latin-america-dominican-republic`.
+
+## FRUS May 1-5, 1966 (frus-1966-05-1, Sonnet and Haiku readers, merged Dec. 23, 2026)
+
+### Sources not reached
+
+- The unprinted records behind "To check:" on this list's entries, with their rows in the witness registry.
+- The text of Nasser's May Day speech (and its place; the Cairo press, FBIS), XXI, docs. 266 and 401: `cal.1966-05-01.middle-east-yemen`.
+- The body of NIE 60-66 (XXIV, doc. 1, not printed): `cal.1966-05-05.africa`.
+- The dates of the Kuwaiti foreign minister's visits to Saudi Arabia and the UAR, and of the Saudi defense minister's visit to the U.S. (XXI, doc. 400): `cal.1966-04-30.saudi-arabia`.
+- The Pope's English account of the Gromyko talk (XII, doc. 304 n.2: not found): `cal.1966-04-27.soviet-union`.
+
+### Dates and facts not settled
+
+- Whether Barnes or Adams saw Prime Minister Tell on May 1 (XVIII, doc. 287 n.2 against para. 2; telegram 665 from Amman): `cal.1966-05-01.jordan`.
+- Adams's full name and Sir Roderick's surname (XVIII, doc. 287): `cal.1966-05-02.jordan-2`, `cal.1966-05-02.jordan-4`.
+- The days of the military survey team's visit to Iran (XXII, doc. 133 n.3; the Komer Files): `cal.1966-03-22.middle-east-iran-arms`.
+- The OAS committee's days at Panama (XXXI, doc. 39; the *Bulletin*): `cal.1966-02.latin-america`.
+- Whether the Fisher letter to Kosygin was sent (XI, doc. 126): `cal.1966-05-02.testing-missile-talks`.
