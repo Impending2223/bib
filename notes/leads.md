@@ -2879,6 +2879,17 @@ Not found in the calendar; each from memory, to be found in a source before it i
 
 - Guinea has no thread (C4): entries on Sékou Touré's government are filed under `africa`.
 
+## Documents diplomatiques français 1960, tome I, nos. 75-106 (ddf-1960-1c, merged Dec. 23, 2026)
+
+- `cal.1960-02.soviet-union-2`, `cal.1960-02.indonesia`: *L'Année politique 1960*, 13ff, 387, 408-409, 421-427 (the Algiers sequels, the summit preparation, the test talks, Khrushchev's tour); the day of the Ambon stone and press conference.
+- `cal.1960-03-02.africa-algeria-morocco`: no. 98 n.2 prints the Belgrade telegram as "29 mars", after the telegram that retransmits it; the archive.
+- `cal.1960-02-16.tunisia-2`, `cal.1960-02-25.tunisia-2`: the date of French note 401 (Feb. 5 in the Tunisian note, Feb. 3 in the reply, Feb. 4 at no. 51).
+- `cal.1960-02-13.tunisia`, `cal.1960-02-23.tunisia`: the names of Tunisia's ambassadors at Paris and The Hague.
+- Full names not given: Belle (ambassador at Djakarta), Ben Ammar (Tunisia, Bonn), Dr. Frank (Auswärtiges Amt), de la Chevalerie (chargé at Tunis).
+- `cal.1960-03-10.west-germany`: which Sulzberger (*New York Times*).
+- `cal.1960-03-08.berlin-and-vienna-3`: the tripartite document of Apr. 4, 1959 (no. 102 n.2), not held.
+- *Le Monde*, Jan. 5, Feb. 16-19 and 26, Mar. 6-7 and 12, 1960: cited by the volume, not read.
+
 ## De Gaulle, Lettres, notes et carnets, tome 9, the year 1963 (lnc-09-1963, merged Dec. 23, 2026)
 
 - `cal.1963-02-07.philippines`: the volume prints "Peilhez, vice-président des Philippines" (pp. 423); written as Emmanuel Pelaez on the merger's assignment; check a Philippine source.
