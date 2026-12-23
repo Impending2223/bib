@@ -58,12 +58,13 @@ entries:
     when: Dec. 1
     date: '1961-12-01'
     thread: defense
-    c: 'The second Hickey report: a controlled-response strategy not to be carried out before the late 1960s; a list of strategic targets and their growth over ten years, the planned weapons'' performance, the missiles needed.'
-    n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 317–18. To check: Hitch to McNamara, "Review of the Hickey Study," Dec. 22, 1961, OSD Hist (cited by [[w.kaplan-mcnamara-ascendancy-1961-1965]], 317 n.78); [[w.enthoven-how-much-is-enough]], 172–73 (cited by [[w.kaplan-mcnamara-ascendancy-1961-1965]], 317 n.78).'
+    c: 'The second Hickey report: a controlled-response strategy not to be carried out before the late 1960s; a list of strategic targets and their growth over ten years, the planned weapons'' performance, the missiles needed.{1} Needed weapons, Advanced Minuteman and a manned reconnaissance-strike aircraft among them, would not be ready until then.{2}'
+    n: '[FRUS 1961–63, VIII, doc. 54](https://history.state.gov/historicaldocuments/frus1961-63v08/d54) (n.5). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 317–18. To check: Hitch to McNamara, "Review of the Hickey Study," Dec. 22, 1961, OSD Hist (cited by [[w.kaplan-mcnamara-ascendancy-1961-1965]], 317 n.78); [[w.enthoven-how-much-is-enough]], 172–73 (cited by [[w.kaplan-mcnamara-ascendancy-1961-1965]], 317 n.78).'
     src:
-      c: 96dfe2be
+      c: d620aa78
       rows:
-        - 'w.kaplan-mcnamara-ascendancy-1961-1965 317–18: all'
+        - 'w.kaplan-mcnamara-ascendancy-1961-1965 317–18: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v08/d54: 2'
     time_range:
       - 1961-12-01T14:00Z
       - 1961-12-01T22:00Z
@@ -229,6 +230,15 @@ entries:
     c: Jones writes Rusk a memorandum on the reorganization of the State Department.
     n: '[FRUS 1961–63, XXV, doc. 47](https://history.state.gov/historicaldocuments/frus1961-63v25/d47) (editorial note: the memorandum listed; its substance not given). To check: Jones to Rusk, Dec. 1, 1961, RG 59, Central Files 110.10/12-161 (cited by FRUS 1961–63, XXV, doc. 47). Made public: FRUS 1961–63, XXV (2001). Names: Jones, Rusk. Check: the place, taken from the government.'
     tags: [name:jones-roger-w, name:rusk-dean]
+  - id: cal.1961-12-01.testing
+    when: Dec. 1
+    date: '1961-12-01'
+    thread: testing
+    follows:
+      - cal.1961-11-22.testing-2
+    c: 'NSAM 116: Kennedy approves Seaborg''s 27 atmospheric tests for preparations, the list to be reviewed to cut the number of tests, the length of the series and the fallout; he reserves judgment on resuming them.'
+    n: '[FRUS 1961–63, V, doc. 133](https://history.state.gov/historicaldocuments/frus1961-63v05/d133). Made public: FRUS 1961–63, V (1998). To check: FRUS 1961–63, VII, 252–253. See [[cal.1961-11.testing]], [[cal.1961-11-22.testing-2]]. Names: Kennedy, Seaborg.'
+    tags: [name:kennedy-john-f, name:seaborg-glenn-t]
   - id: cal.1961-12-02.cuba
     when: Dec. 2
     date: '1961-12-02'
@@ -4655,6 +4665,13 @@ entries:
     c: 'Grewe reports on the draft of a British supplement on maritime countermeasures if access is blocked, shown in confidence to the Americans: procedural concessions, the refusal in substance kept. By Carstens''s account the British questionnaire was withdrawn late in December on American representations and a British statement promised for early 1962.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 26, 154 and n.7. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Grewe, Drahtbericht Nr. 3720 from Washington, Dec. 22, 1961 (cited by [[w.akten-zur-auswartigen-politik]], no. 26, 154 n.7). Names: Grewe, Carstens.'
     tags: [name:grewe-wilhelm, name:carstens-karl]
+  - id: cal.1961-12-22.defense
+    when: Dec. 22
+    date: '1961-12-22'
+    thread: defense
+    c: 'Hitch sends McNamara a 17-page evaluation of the Hickey report: it overstates what controlled response requires and understates its feasibility; a satisfactory posture can be had by 1964 if not sooner, without all its advanced capabilities before the "spasm war" concept is dropped; nothing changes the fiscal 1963 procurement decisions.'
+    n: '[FRUS 1961–63, VIII, doc. 54](https://history.state.gov/historicaldocuments/frus1961-63v08/d54) (n.5). Made public: FRUS 1961–63, VIII (1996). To check: Washington National Records Center, RG 330, FRC 65 A 3463, 381 Hickey Report. See [[cal.1961-12-01.defense-2]]. Names: Hitch, McNamara.'
+    tags: [name:hitch-charles-j, name:mcnamara-robert-s]
   - id: cal.1961-12-23.china-leadership
     when: Dec. 23
     date: '1961-12-23'
