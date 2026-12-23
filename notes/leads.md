@@ -4096,3 +4096,15 @@ Undated in the book, for another source:
 - The calendar has no section for November 1971: the officers' service statute of Nov. 18, 1971 (w.brezhnev-rabochie-i-dnevnikovye, I, 122 n.65) is told in `cal.1967-10-12.defense-soviet-forces`; give it its own entry if a section is made.
 - No 1974 section: the Vilyui station's second stage, 1974-76 (I, n.121), told in `cal.1968-12.soviet-union-2`; give it its own entry if one is made.
 - Works the editors' notes cite and the series has not (witness rows, unread): *Никита Хрущев. 1964* (Moscow, 2007); *Молотов, Маленков, Каганович. 1957* (1998); *Декреты советской власти*, XI. The legends' archival files (RGANI, f. 80, op. 1) are not held.
+
+## Brezhnev, Rabochie i dnevnikovye zapisi, I, pp. 132-181 (brezh1b, a Sonnet reader, merged Dec. 23, 2026)
+- Protocols of the Politburo, 1966 (RGANI), the sittings of May 4, May 16, June 16, July 15, Sept. 3 and 8-9, cited through the editors only.
+- Ulbricht's written statement left with Brezhnev, Sept. 10, 1966 (I, 155): not held.
+- The MID materials for de Gaulle, May 30, 1966 (I, 173 n.35): not held.
+
+## Brezhnev, Rabochie i dnevnikovye zapisi, I, pp. 293-347 (brezh1c, a Sonnet reader, merged Dec. 23, 2026)
+- cal.1968-11-26.soviet-union-leadership-2: the Czech deputy premier "F. Gomouz" (p. 332), perhaps František Hamouz; a Czechoslovak government list.
+- The "Operation Tumor" of No. 72 (p. 307) is not identified by the editors; the Politburo protocol of May 16, 1968 (RGANI, not held).
+- Who talked with Goldberg (p. 301): the editors say probably Gromyko; the Gromyko-Goldberg record (FRUS 1964-68, XI).
+- I, 336 n.2 dates the Politburo decision on the Hungarian delegation Aug. 30, 1968, after the visit (June 27-July 4): a misprint, the decision's day not told; the protocol.
+- cal.1968-04-11.soviet-union-leadership-2: which Borodin, of the secretaries received (I, 303); not the ZIL director of the register's row.

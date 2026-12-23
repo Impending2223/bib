@@ -528,8 +528,13 @@ entries:
     place: paris
     thread: vietnam-paris
     also: [vietnam-hanoi]
-    c: Paris. The American representative meets the DRV delegation and proposes that the two sides meet Nov. 6 to arrange the "substantive meeting in a new form." The delegation agrees but says it must be a four-party meeting. The Americans are at a loss, Saigon having sent no delegation.
-    n: '[[w.lich-su-khang-chien-chong-my]], V, 341. See [[cal.1968-11-06.vietnam-paris]]. The history says the dispute over the meeting''s name and the shape of the table ran through 14 sessions; the American side called it two-sided and proposed first a rectangular table, then three other shapes. Check: whether Nov. 3 is the day; the history says "the same day" as Hồ Chí Minh''s appeal.'
+    c: Paris. The American representative meets the DRV delegation and proposes that the two sides meet Nov. 6 to arrange the "substantive meeting in a new form." The delegation agrees but says it must be a four-party meeting. The Americans are at a loss, Saigon having sent no delegation.{1} By the Soviet editors, a first four-party meeting was set for Nov. 6; none was held in 1968.{2}
+    n: '[[w.lich-su-khang-chien-chong-my]], V, 341; [[w.brezhnev-rabochie-i-dnevnikovye]], I, 345 n.137 (the editors). See [[cal.1968-11-06.vietnam-paris]]. The history says the dispute over the meeting''s name and the shape of the table ran through 14 sessions; the American side called it two-sided and proposed first a rectangular table, then three other shapes. Check: whether Nov. 3 is the day; the history says "the same day" as Hồ Chí Minh''s appeal.'
+    src:
+      c: 492ec052
+      rows:
+        - 'w.lich-su-khang-chien-chong-my V, 341: 1'
+        - 'w.brezhnev-rabochie-i-dnevnikovye I, 345 n.137: 2'
     tags: [polity:drv, polity:us, polity:rvn, a:place:paris, a:place:saigon]
   - id: cal.1968-11-03.vietnam-hanoi
     when: Nov. 3
@@ -647,8 +652,13 @@ entries:
     date: '1968-11-04'
     place: moscow
     thread: soviet-union-leadership
-    c: Moscow. Brezhnev directs the negotiations, Nov. 4, 3 to 10 p.m., of the Central Committee's delegation (Kirilenko, Suslov, Ponomarev) with the French party's, led by Waldeck Rochet with Duclos, Guyot, Marchais and Kanapa; a dinner Nov. 5; he sees them off Nov. 6.
-    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 296–297 (Nov. 4–6). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 296–297 (2016). Names: Brezhnev, Kirilenko, Suslov, Ponomarev, Rochet, Duclos, Guyot, Marchais, Kanapa.'
+    c: 'Moscow. Brezhnev directs the negotiations, Nov. 4, 3 to 10 p.m., of the Central Committee''s delegation (Kirilenko, Suslov, Ponomarev) with the French party''s, led by Waldeck Rochet with Duclos, Guyot, Marchais and Kanapa; a dinner Nov. 5; he sees them off Nov. 6.{1} Rochet, by Brezhnev''s notes: the French knew the post-January events had bad sides too; they differ on assessing them and on the method of solving the problem; their proposal for a European conference they withdrew on learning the Soviet, Czech and others'' attitude.{2}'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 296–297 (Nov. 4–6); [[w.brezhnev-rabochie-i-dnevnikovye]], I, 327–28 (№ 80, Brezhnev''s notes of the talks; 344 nn.126–28, the editors). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 296–297 (2016). Names: Brezhnev, Kirilenko, Suslov, Ponomarev, Rochet, Duclos, Guyot, Marchais, Kanapa.'
+    src:
+      c: 471ed733
+      rows:
+        - 'w.brezhnev-rabochie-i-dnevnikovye II, 296–297: ?'
+        - 'w.brezhnev-rabochie-i-dnevnikovye I, 327–28: 2'
     tags: [name:brezhnev-leonid, name:kirilenko-andrei-p, name:suslov-mikhail-a, name:ponomarev-boris-n, name:marchais-georges, polity:ussr, polity:fr, name:rochet-waldeck, name:duclos, name:kanapa, a:place:moscow]
     time_range:
       - 1968-11-04T12:00Z
@@ -2467,6 +2477,13 @@ entries:
       rows:
         - 'w.jianguo-yilai-mao-zedong XIX, 366: all'
     tags: [polity:prc, name:mao-zedong, vis:only:prc]
+  - id: cal.1968-11-14.czechoslovakia
+    when: Nov. 14–17
+    date: '1968-11-14'
+    thread: czechoslovakia
+    c: The Czechoslovak party's Central Committee puts off the Fourteenth Congress, creates a bureau for party work in the Czech regions, approves Husák's election as Slovak first secretary, sets up an Executive Committee and decides personnel.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 346 n.149 (the editors). Names: Husák.'
+    tags: [polity:cs, name:husak-gustav]
   - id: cal.1968-11-15.transition-and-staff
     when: Nov. 15
     date: '1968-11-15'
@@ -2732,6 +2749,14 @@ entries:
       rows:
         - 'w.yang-jisheng-tiandi-fanfu I, 487: all'
     tags: [polity:prc, vis:only:prc, ok:fields-place, a:place:guizhou, a:place:yunnan, a:place:guiyang]
+  - id: cal.1968-11-18.czechoslovakia
+    when: Nov. 18
+    date: '1968-11-18'
+    thread: czechoslovakia
+    also: [students]
+    c: Students at Czechoslovak universities begin strikes against the November plenum's decisions.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 346 n.147 (the editors).'
+    tags: [polity:cs]
   - id: cal.1968-11-19.republican-party
     when: Nov. 19
     date: '1968-11-19'
@@ -2910,6 +2935,29 @@ entries:
     c: Thạnh Trị district seat, Sóc Trăng. Battalion Phú Lợi, with district troops and guerrillas, destroys the 7 bunkers guarding the subsector and Security Company 127 and takes many weapons and supplies.
     n: '[[w.lich-su-khang-chien-chong-my]], V, 253. The figures are the history''s.'
     tags: [polity:drv, polity:rvn, a:place:thanh-tri, a:place:soc-trang]
+  - id: cal.1968-11-20.soviet-union-leadership-2
+    when: Nov. 20
+    date: '1968-11-20'
+    time: 1968-11-20T07:00Z
+    place: moscow
+    thread: soviet-union-leadership
+    also: [vietnam]
+    part_of: cal.1968-11-20.soviet-union-leadership
+    c: 'Moscow, 10 a.m. Phạm Văn Đồng reports to Brezhnev, Kosygin, Kirilenko, Ustinov, Zakharov, Novikov, Gromyko and Ambassador Shcherbakov: a first, unfirm victory, Nixon will act from strength; more than half of South Vietnam and 10 million people controlled; struggle in cities; the Thiệu–Kỳ regime will not last; the Alliance, influential and nationalist; the American soldiers'' spirit fallen since the bombing halt.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 328–30 (№ 80), 345 nn.130–35 (the editors). Made public: 2016. Names: Phạm Văn Đồng, Brezhnev, Kosygin, Kirilenko, Ustinov, Zakharov, Novikov, Gromyko, Shcherbakov, Nixon, Nguyễn Văn Thiệu, Nguyễn Cao Kỳ. Check: Novikov''s initials; the note writes "Захаров – Новиков".'
+    tags: [polity:ussr, polity:drv, name:pham-van-dong, name:brezhnev-leonid, name:kosygin-aleksei, name:kirilenko-andrei-p, name:ustinov-dmitriy-f, name:zakharov-matvei-vasileevich, name:gromyko-andrei, name:shcherbakov, name:nixon-richard-m, name:nguyen-van-thieu, name:nguyen-cao-ky, vis:only:ussr+drv]
+  - id: cal.1968-11-20.soviet-union-leadership-3
+    when: Nov. 20
+    date: '1968-11-20'
+    place: moscow
+    thread: soviet-union-leadership
+    also: [vietnam]
+    follows:
+      - cal.1968-11-20.soviet-union-leadership-2
+    part_of: cal.1968-11-20.soviet-union-leadership
+    c: 'Đồng''s diplomacy: press the Americans into four-party talks; they may raise the demarcation line and a cut in the fighting in the South; Hanoi asks withdrawal of American troops and bases within six months of signing, and a coalition government; it will consult on Paris. Hanoi needs food, 500,000 tons; military aid to strengthen defense.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 330–31 (№ 80), 345 nn.136–39 (the editors). Made public: 2016. See [[cal.1968-11-20.soviet-union-leadership-2]]. Names: Phạm Văn Đồng.'
+    tags: [polity:ussr, polity:drv, name:pham-van-dong, vis:only:ussr+drv]
   - id: cal.1968-11-21.program
     when: Nov. 21
     date: '1968-11-21'
@@ -3228,6 +3276,14 @@ entries:
     also: [france]
     c: France restores exchange control.
     n: '[[w.gaulle-discours-et-messages-5]], chronology, 1968; 1968 n.95. See [[cal.1968-11-24.economy-franc-3]].'
+  - id: cal.1968-11-25.soviet-union-leadership
+    when: Nov. 25
+    date: '1968-11-25'
+    thread: soviet-union-leadership
+    also: [czechoslovakia]
+    c: 'Brezhnev''s notes: receive Koucký, on Czechoslovakia; receive Sholokhov; receive Tsedenbal; no one makes implements for the Kharkov tractor: give the task to the minister and the Central Committee''s agriculture department.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 331 (№ 80), 345 nn.140–43 (the editors). Made public: 2016. Names: Brezhnev, Koucký, Sholokhov, Tsedenbal. Check: the editors date the note probably to Nov. 25.'
+    tags: [polity:ussr, polity:cs, name:brezhnev-leonid, name:koucky, name:sholokhov, name:tsedenbal, vis:only:ussr]
   - id: cal.1968-11-26.vietnam
     when: Nov. 26
     date: '1968-11-26'
@@ -3350,6 +3406,23 @@ entries:
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 205–206: all'
     tags: [polity:prc, polity:us, a:polity:pl, a:polity:prc, a:polity:roc]
+  - id: cal.1968-11-26.soviet-union-leadership-2
+    when: Nov. 26
+    date: '1968-11-26'
+    thread: soviet-union-leadership
+    also: [czechoslovakia, soviet-union-czechoslovakia]
+    c: 'Brezhnev''s notes of a talk with Gomouz: rightists who will not keep step must be isolated and neutralized; a show of unity with them hampers normalization; many leaders want big posts and pay and keep out of serious questions; a social-democratic club; federalization with no one knowing who answers for what; the party split on the national question.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 331–32 (№ 80). Made public: 2016. Names: Brezhnev, Gomouz. Check: the editors write F. Gomouz (Гомоуз), perhaps František Hamouz.'
+    tags: [polity:ussr, polity:cs, name:brezhnev-leonid, name:gomouz, vis:only:ussr]
+  - id: cal.1968-11-26.soviet-union-leadership-3
+    when: Nov. 26
+    date: '1968-11-26'
+    thread: soviet-union-leadership
+    also: [czechoslovakia, soviet-union-czechoslovakia, defense-soviet-forces]
+    part_of: cal.1968-11-26.soviet-union-leadership-2
+    c: 'The notes go on: the army''s political state bad and worsening; in disorder, it may be lost, by many letters and statements; party decisions and the Defense Minister''s orders are not carried out, as the students'' events and the use of the army show; Dzúr does not restore order.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 332 (№ 80). Made public: 2016. Names: Brezhnev, Dzúr.'
+    tags: [polity:ussr, polity:cs, name:brezhnev-leonid, name:martin-dzur, vis:only:ussr]
   - id: cal.1968-11-27.middle-east
     when: Nov. 27
     date: '1968-11-27'
@@ -3397,6 +3470,23 @@ entries:
     c: The Su Zhenhua 苏振华 case group and the Rao Zhengxi 饶正锡 case group 专案组 interrogate Peng Dehuai 彭德怀 four times on his visit to the Soviet Union 苏联. After the sessions he writes his material, his head in his hands, slumped on the table, sighing; three days without a moment's sleep.
     n: '[[w.peng-dehuai-nianpu]], 820. Made public: 1998. Names: Peng Dehuai.'
     tags: [polity:prc, vis:only:prc, name:peng-dehuai, a:polity:ussr]
+  - id: cal.1968-11-27.soviet-union-leadership
+    when: Nov. 27
+    date: '1968-11-27'
+    thread: soviet-union-leadership
+    also: [czechoslovakia]
+    c: '*Pravda* reports Kirilenko''s talk with Koucký, Czechoslovakia''s ambassador.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 345 n.140 (the editors). Names: Kirilenko, Koucký. Check: whether Nov. 27 is the day of the talk or of the report.'
+    tags: [polity:ussr, polity:cs, name:kirilenko-andrei-p, name:koucky]
+  - id: cal.1968-11-27.soviet-union-leadership-2
+    when: Nov. 27
+    date: '1968-11-27'
+    place: moscow
+    thread: soviet-union-leadership
+    also: [mongolia]
+    c: 'Brezhnev with Tsedenbal: cancel the debts; build a number of projects for the fiftieth anniversary; a new interest-free credit. He informs the Politburo of the talks. Tsedenbal gives him papers asking a 1,200-million-ruble credit and goods.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 332 (№ 80), 345 nn.142, 144 (the editors). Made public: 2016. Names: Brezhnev, Tsedenbal. Check: the place.'
+    tags: [polity:ussr, polity:mn, name:brezhnev-leonid, name:tsedenbal, vis:only:ussr]
   - id: cal.1968-11-28.laos
     when: Nov. 28
     date: '1968-11-28'
@@ -3469,6 +3559,23 @@ entries:
         - 'w.yang-jisheng-tiandi-fanfu II, 697: all'
         - 'via w.yang-jisheng-tiandi-fanfu II, 697 n.14: all'
     tags: [polity:prc, vis:only:prc, ok:fields-place, a:place:shandong]
+  - id: cal.1968-11-28.soviet-union-leadership
+    when: Nov. 28
+    date: '1968-11-28'
+    place: moscow
+    thread: soviet-union-leadership
+    also: [mongolia]
+    c: The Politburo hears Brezhnev on Tsedenbal's requests and sets a commission under M. T. Yefremov, deputy chairman of the Council of Ministers, to study them.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 345–46 n.145 (the editors). Made public: 2016. Names: Brezhnev, Tsedenbal, Yefremov. Check: the place.'
+    tags: [polity:ussr, polity:mn, name:brezhnev-leonid, name:tsedenbal, name:m-t-yefremov, vis:only:ussr]
+  - id: cal.1968-11-28.soviet-union-leadership-2
+    when: Nov. 28
+    date: '1968-11-28'
+    thread: soviet-union-leadership
+    also: [czechoslovakia]
+    c: 'Brezhnev''s note: on Nov. 28 a detachment of the workers'' militia fraternizes with students.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 333 (№ 80), 346 nn.146–47 (the editors). Made public: 2016. Names: Brezhnev.'
+    tags: [polity:ussr, polity:cs, name:brezhnev-leonid, vis:only:ussr]
   - id: cal.1968-11-29.china
     when: Nov. 29
     date: '1968-11-29'
@@ -3999,3 +4106,11 @@ entries:
     c: Nixon, immediately after his victory, directs Harlow to drop the hammer on Bliss; Bliss, told, is by Harlow's account nearly heartbroken.
     n: '[[w.buchanan-greatest-comeback]], 57. Made public: 2014 ([[w.buchanan-greatest-comeback]], 57). Names: Nixon, Harlow, Bliss.'
     tags: [name:nixon-richard-m, name:harlow-bryce-n, name:bliss-ray-c]
+  - id: cal.1968-11.soviet-union-leadership
+    when: Nov.–Dec.
+    date: 1968-11
+    at: before 1968-11-11
+    thread: soviet-union-leadership
+    c: 'Brezhnev''s current notes: Bel''skikh, of a state-farm management department in Voronezh Oblast; 186 persons awarded.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 327–28 (№ 80). Made public: 2016. Names: Brezhnev, Belskikh. Check: the editors date № 80 by content. Check: the note writes "Бельская", which the editors correct to Bel''skikh.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:belskikh, vis:only:ussr]
