@@ -26854,16 +26854,20 @@ entries:
     place: washington
     thread: congress
     also: [elections-1960]
-    c: 'Senate, on Hennings''s bill to revise the Corrupt Practices Act.{1} His and Keating''s amendment for reports of contributions and spending in primaries and conventions, [50–39](https://voteview.com/rollcall/RS0860216).{2} The amendment carries by Democrats 34–21 and Republicans 16–18. Dirksen, against Hennings''s amendment making intrastate committees report: there is no county committee "in any one of the 3,109 counties" outside its reach. Curtis: it would drive busy citizens from politics. Hennings: it is to stop the "unholy, outrageous proliferation" of one-State committees that report nothing.{3} By CQ, Southern Democrats 4–17, Northern Democrats 30–4.{4}'
-    n: 'S. 2436, 86th Cong. The Senate sat from noon to 7:04 p.m.: [Daily Digest, D3](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=1), [D16](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=14). [[w.cq-weekly-report]], Jan. 22, 1960, 135–136. [[w.cq-weekly-report]], Jan. 29, 1960, 173. [[w.cq-weekly-report]], Sept. 30, 1960, 1628. To check: [[w.heard-costs-of-democracy]]. Names: Hennings, Keating, Dirksen, Curtis.'
+    c: 'Senate, on Hennings''s bill to revise the Corrupt Practices Act.{1} His and Keating''s amendment for reports of contributions and spending in primaries and conventions, [50–39](https://voteview.com/rollcall/RS0860216).{2} The amendment carries by Democrats 34–21 and Republicans 16–18.{5} Dirksen, against Hennings''s amendment making intrastate committees report: there is no county committee "in any one of the 3,109 counties" outside its reach. Curtis: it would drive busy citizens from politics. Hennings: it is to stop the "unholy, outrageous proliferation" of one-State committees that report nothing.{6} By CQ, Southern Democrats 4–17, Northern Democrats 30–4.{4}'
+    cut_from:
+      '5': '3'
+      '6': '3'
+    n: 'S. 2436, 86th Cong. The Senate sat from noon to 7:04 p.m.: [Daily Digest, D3](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=1), [D16](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=14). [[w.cq-weekly-report]], Jan. 22, 1960, 135–136. [[w.cq-weekly-report]], Jan. 29, 1960, 173. [[w.cq-weekly-report]], Sept. 30, 1960, 1628. [[w.cq-weekly-report]], Oct. 7, 1960, 1663 (50–39; D 34–21, R 16–18; Jan. 19). To check: [[w.heard-costs-of-democracy]]. Names: Hennings, Keating, Dirksen, Curtis.'
     src:
       c: 36dd5d70
       rows:
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=1: 1'
         - 'https://voteview.com/rollcall/RS0860216: 2'
-        - 'w.cq-weekly-report Jan. 22, 1960, 135–136: 3'
+        - 'w.cq-weekly-report Jan. 22, 1960, 135–136: 5, 6'
         - 'w.cq-weekly-report Jan. 29, 1960, 173: date'
         - 'w.cq-weekly-report Sept. 30, 1960, 1628: 2, 4'
+        - 'w.cq-weekly-report Oct. 7, 1960, 1663: 5'
     tags: [name:keating-kenneth-b, name:hennings-thomas-c-jr, name:dirksen-everett, name:curtis-carl-t]
     short: Hennings's corrupt practices bill through the Senate
     time_range:
@@ -47666,3 +47670,11 @@ entries:
     c: Nixon urges that the Administration propose a medical care assistance program for the aged as an alternative to the Forand bill. It is reported that without his strong support the Administration would not have backed the compromise Javits bill.
     n: '[[w.cq-weekly-report]], Sept. 16, 1960, 1578. Names: Nixon, Javits.'
     tags: [name:nixon-richard-m, name:javits-jacob-k]
+  - id: cal.1960.elections-1960-9
+    when: '1960'
+    date: '1960'
+    thread: elections-1960
+    also: [conservative-movement]
+    c: Americans for Constitutional Action makes its first cash campaign contribution, to Robert Morris, the conservative seeking to unseat Senator Case in New Jersey's Apr. 19 Republican primary.
+    n: '[[w.cq-weekly-report]], Oct. 7, 1960, 1657. Names: Morris, Case. Check: whether the gift was made before the primary.'
+    tags: [name:robert-b-morris, name:case-clifford-p, state:nj]

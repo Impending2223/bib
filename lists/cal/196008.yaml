@@ -660,16 +660,17 @@ entries:
     place: michigan
     thread: governors
     also: [elections-1960]
-    c: 'Michigan, Democratic primary for governor, Williams retiring after six terms: Swainson, lieutenant governor, over Hare, secretary of state, 274,743 to 205,086, 50.8 percent;{1} a Detroit councilman 60,895, 11.3 percent. The Republican nominee of 1958 again, unopposed.{2} House nominations the early returns left open go, by CQ, to Burns (4th District, Democrat), McCarthy (12th, Democrat), Lee H. Clark (16th, Republican) and Gladys E. Smith (17th, Republican).{3}'
-    n: 'Votes: [Wikipedia, "1960 Michigan gubernatorial election"](https://en.wikipedia.org/wiki/1960_Michigan_gubernatorial_election), from the [*Michigan Manual 1961–1962*, pp. 399–400](https://babel.hathitrust.org/cgi/pt?id=mdp.39015071179231&view=1up&seq=471) (Check: not read here). [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). [[w.cq-weekly-report]], Jan. 29, 1960, 156. [[w.cq-weekly-report]], Sept. 9, 1960, 1557. Check: CQ''s "Presidential ''60" supplement first printed Aug. 22 for Michigan (corrected Jan. 29, 1960, 156). To check: [[w.glazer-wounded-warrior]]; [[w.noer-soapy]]. Names: Swainson, Hare, Williams, Burns, McCarthy, Clark, Smith.'
+    c: 'Michigan, Democratic primary for governor, Williams retiring after six terms: Swainson, lieutenant governor, over Hare, secretary of state, 274,743 to 205,086, 50.8 percent;{1} a Detroit councilman 60,895, 11.3 percent. The Republican nominee of 1958 again, unopposed.{2} House nominations the early returns left open go, by CQ, to Burns (4th District, Democrat), McCarthy (12th, Democrat), Lee H. Clark (16th, Republican) and Gladys E. Smith (17th, Republican).{3} CQ later corrects the 17th District Republican to Richard E. Morrell of Detroit.{4}'
+    n: 'Votes: [Wikipedia, "1960 Michigan gubernatorial election"](https://en.wikipedia.org/wiki/1960_Michigan_gubernatorial_election), from the [*Michigan Manual 1961–1962*, pp. 399–400](https://babel.hathitrust.org/cgi/pt?id=mdp.39015071179231&view=1up&seq=471) (Check: not read here). [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). [[w.cq-weekly-report]], Jan. 29, 1960, 156. [[w.cq-weekly-report]], Sept. 9, 1960, 1557. [[w.cq-weekly-report]], Oct. 7, 1960, 1679. Check: CQ''s "Presidential ''60" supplement first printed Aug. 22 for Michigan (corrected Jan. 29, 1960, 156). To check: [[w.glazer-wounded-warrior]]; [[w.noer-soapy]]. Names: Swainson, Hare, Williams, Burns, McCarthy, Clark, Smith, Morrell.'
     src:
-      c: 94c97278
+      c: e23db333
       rows:
         - 'https://en.wikipedia.org/wiki/1960_Michigan_gubernatorial_election: 1'
         - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
         - 'w.cq-weekly-report Jan. 29, 1960, 156: date'
         - 'w.cq-weekly-report Sept. 9, 1960, 1557: 3'
-    tags: [state:mi, name:swainson-john-b, name:hare-james-m, name:williams-g-mennen, a:place:michigan, a:place:detroit, name:edward-burns, name:robert-c-mccarthy, name:lee-h-clark, name:gladys-e-smith]
+        - 'w.cq-weekly-report Oct. 7, 1960, 1679: 4'
+    tags: [state:mi, name:swainson-john-b, name:hare-james-m, name:williams-g-mennen, a:place:michigan, a:place:detroit, name:edward-burns, name:robert-c-mccarthy, name:lee-h-clark, name:gladys-e-smith, name:richard-e-morrell]
     time_range:
       - 1960-08-03T02:00Z
       - 1960-08-03T08:00Z
@@ -3076,8 +3077,14 @@ entries:
     date: '1960-08-04'
     thread: elections-1960
     also: [congress]
-    c: 'Tennessee holds its Congressional primary. In the Democratic Senate primary, watched for post-convention discontent: Kefauver soundly defeats Andrew T. (Tip) Taylor, a segregationist who calls him "too liberal," and a third candidate. Kefauver: an answer to "the detractors of the South, who tried to say we are a backward people"; the Democratic Presidential ticket "will win the allegiance of Americans everywhere."'
-    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1523. [[w.cq-weekly-report]], Jan. 8, 1960, 53. Names: Kefauver, Taylor. Check: the day of Kefauver''s words.'
+    c: 'Tennessee holds its Congressional primary. In the Democratic Senate primary, watched for post-convention discontent: Kefauver soundly defeats Andrew T. (Tip) Taylor, a segregationist who calls him "too liberal," and a third candidate. Kefauver: an answer to "the detractors of the South, who tried to say we are a backward people"; the Democratic Presidential ticket "will win the allegiance of Americans everywhere."{1} Many take Kefauver''s victory as a sign that Democrats would not do as badly in the South as some had feared from the party''s civil rights plank.{2}'
+    n: '[[w.cq-weekly-report]], Sept. 2, 1960, 1523. [[w.cq-weekly-report]], Jan. 8, 1960, 53. [[w.cq-weekly-report]], Oct. 7, 1960, 1678. Names: Kefauver, Taylor. Check: the day of Kefauver''s words.'
+    src:
+      c: 4df4aa08
+      rows:
+        - 'w.cq-weekly-report Sept. 2, 1960, 1523: 1'
+        - 'w.cq-weekly-report Jan. 8, 1960, 53: 1'
+        - 'w.cq-weekly-report Oct. 7, 1960, 1678: 2'
     tags: [name:kefauver-estes, name:andrew-w-taylor, state:tn]
     aliases: [cal.1960-08-04.elections-1960]
   - id: cal.1960-08-04.elections-3
@@ -11232,8 +11239,11 @@ entries:
     date: '1960-08-18'
     place: washington
     thread: jobs-and-wages
-    c: 'Senate passes Kennedy''s minimum wage bill, [62–34](https://voteview.com/rollcall/RS0860402): $1.25 by the third year;{1} coverage to about four million more workers, after hotels, motels, restaurants, and auto and farm implement dealers are excluded, [87–8](https://voteview.com/rollcall/RS0860400).{2} The House bill of June 30, Kitchin''s substitute: $1.15, [341–72](https://voteview.com/rollcall/RH0860163).{3} Morse''s motion tables Monroney''s limit of new coverage to retail and service employees of chains in two or more States, whatever the employer''s volume of business, [50–48](https://voteview.com/rollcall/RS0860399) (Southern Democrats 5–19, Northern Democrats 37–4, Republicans 8–25); Cooper''s keeping overtime exemptions for workers processing farm commodities is accepted, [50–46](https://voteview.com/rollcall/RS0860401) (17–7, 2–37, 31–2); passage, 11–13, 36–3, 15–18.{4}'
-    n: 'H.R. 12677, 86th Cong. [Press Release of Senator John F. Kennedy, on Minimum Wage Bill](https://www.presidency.ucsb.edu/documents/press-release-senator-john-f-kennedy-minimum-wage-bill-washington-dc). The Senate sat from noon to 9:49 p.m.: [Daily Digest, D3](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=1), [D448](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=446). [[w.communications-freedom-of-communications-part]], 23–24, 38 (Kennedy''s release on the Senate''s vote of 62 to 34: $1.15, $1.20, then $1.25; coverage of about four million more employees; the exemptions voted for hotels, motels, restaurants, and automobile and farm equipment dealers, not the vote of 87–8 or the House bill; Kennedy at 38: "I brought to the floor and passed a bill for $1.25 minimum wage"); [[w.cq-weekly-report]], Sept. 2, 1960, 1505. [[w.cq-weekly-report]], Sept. 30, 1960, 1630. Check: CQ, 1505, puts the rise to $1.25 over four years. To check: [[w.kallina-kennedy-v-nixon]]. Names: Kennedy, Kitchin, Morse, Monroney, Cooper.'
+    c: 'Senate passes Kennedy''s minimum wage bill, [62–34](https://voteview.com/rollcall/RS0860402): $1.25 by the third year;{1} coverage to about four million more workers, after hotels, motels, restaurants, and auto and farm implement dealers are excluded, [87–8](https://voteview.com/rollcall/RS0860400).{2} The House bill of June 30, Kitchin''s substitute: $1.15, [341–72](https://voteview.com/rollcall/RH0860163).{3} Morse''s motion tables Monroney''s limit of new coverage to retail and service employees of chains in two or more States, whatever the employer''s volume of business, [50–48](https://voteview.com/rollcall/RS0860399) (Southern Democrats 5–19, Northern Democrats 37–4, Republicans 8–25);{5} Cooper''s keeping overtime exemptions for workers processing farm commodities is accepted, [50–46](https://voteview.com/rollcall/RS0860401) (17–7, 2–37, 31–2); passage, 11–13, 36–3, 15–18.{6}'
+    cut_from:
+      '5': '4'
+      '6': '4'
+    n: 'H.R. 12677, 86th Cong. [Press Release of Senator John F. Kennedy, on Minimum Wage Bill](https://www.presidency.ucsb.edu/documents/press-release-senator-john-f-kennedy-minimum-wage-bill-washington-dc). The Senate sat from noon to 9:49 p.m.: [Daily Digest, D3](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=1), [D448](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=446). [[w.communications-freedom-of-communications-part]], 23–24, 38 (Kennedy''s release on the Senate''s vote of 62 to 34: $1.15, $1.20, then $1.25; coverage of about four million more employees; the exemptions voted for hotels, motels, restaurants, and automobile and farm equipment dealers, not the vote of 87–8 or the House bill; Kennedy at 38: "I brought to the floor and passed a bill for $1.25 minimum wage"); [[w.cq-weekly-report]], Sept. 2, 1960, 1505. [[w.cq-weekly-report]], Sept. 30, 1960, 1630. [[w.cq-weekly-report]], Oct. 7, 1960, 1662. Check: CQ, 1505, puts the rise to $1.25 over four years. To check: [[w.kallina-kennedy-v-nixon]]. Names: Kennedy, Kitchin, Morse, Monroney, Cooper.'
     src:
       c: df18bbfd
       rows:
@@ -11243,7 +11253,8 @@ entries:
         - 'https://voteview.com/rollcall/RH0860163: 3'
         - 'w.communications-freedom-of-communications-part 23–24, 38: 1'
         - 'w.cq-weekly-report Sept. 2, 1960, 1505: 2'
-        - 'w.cq-weekly-report Sept. 30, 1960, 1630: 1, 4'
+        - 'w.cq-weekly-report Sept. 30, 1960, 1630: 1, 5, 6'
+        - 'w.cq-weekly-report Oct. 7, 1960, 1662: 5'
     tags: [name:kennedy-john-f, name:kitchin-alvin-p, name:morse-wayne, name:monroney-almer-s, name:cooper-john-sherman]
     short: the minimum wage held over
     time_range:
@@ -13270,6 +13281,13 @@ entries:
     c: 'District of Columbia, Indians and territories bills introduced, as CQ lists them. Aug. 20: Kerr with Monroney, S. 3871, to amend sec. 2 of an act amending sec. 9 of the act of May 27, 1908.'
     n: '[[w.cq-weekly-report]], Sept. 9, 1960, 1568. Names: Kerr, Monroney.'
     tags: [name:kerr-robert-s, name:monroney-almer-s, ok:fields-place]
+  - id: cal.1960-08-20.elections-1960-kennedy-2
+    when: Aug. 20
+    date: '1960-08-20'
+    thread: elections-1960-kennedy
+    c: Byron White announces a national drive to enroll the first million Citizens for Kennedy and Johnson "from among Republicans, Independents and Democrats who are not active in regular party organizations."
+    n: '[[w.cq-weekly-report]], Oct. 7, 1960, 1670. Names: White.'
+    tags: [name:white-byron-r]
   - id: cal.1960-08-21.elections-1960-kennedy
     when: Aug. 21
     date: '1960-08-21'
@@ -13278,12 +13296,17 @@ entries:
     also: [farm]
     follows:
       - cal.1960-08-21.elections-1960-nixon-2
-    c: 'Des Moines, Iowa. The Kennedy–Johnson Midwest Farm Conference, Loveless its organizer, Humphrey presiding; Johnson, Symington, Kefauver and Freeman there. Kennedy: farm purchasing power cut some 20 percent in Nixon''s eight years; the family farm "the No. 1 domestic issue"; "I would rather be accused of breaking precedents than breaking promises."'
-    n: '[[w.communications-freedom-of-communications-part]], 29–32 (the prepared remarks), 36–38 (Humphrey, Johnson and Kennedy at the conference). The hour: "this afternoon" (Kennedy at the conference, [[w.communications-freedom-of-communications-part]], 38; "earlier this afternoon," 32). [[w.cq-weekly-report]], Sept. 16, 1960, 1585. Names: Kennedy, Johnson, Humphrey, Symington, Kefauver, Freeman, Loveless, Nixon.'
+    c: 'Des Moines, Iowa.{2} The Kennedy–Johnson Midwest Farm Conference, Loveless its organizer, Humphrey presiding;{3} Johnson, Symington, Kefauver and Freeman there. Kennedy: farm purchasing power cut some 20 percent in Nixon''s eight years; the family farm "the No. 1 domestic issue"; "I would rather be accused of breaking precedents than breaking promises."{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '[[w.communications-freedom-of-communications-part]], 29–32 (the prepared remarks), 36–38 (Humphrey, Johnson and Kennedy at the conference). The hour: "this afternoon" (Kennedy at the conference, [[w.communications-freedom-of-communications-part]], 38; "earlier this afternoon," 32). [[w.cq-weekly-report]], Sept. 16, 1960, 1585. [[w.cq-weekly-report]], Oct. 7, 1960, 1678 (the day and place). Names: Kennedy, Johnson, Humphrey, Symington, Kefauver, Freeman, Loveless, Nixon.'
     src:
       c: 5f865e03
       rows:
         - 'w.cq-weekly-report Sept. 16, 1960, 1585: date'
+        - 'w.cq-weekly-report Oct. 7, 1960, 1678: 3'
     tags: [name:kennedy-john-f, name:johnson-lyndon-b, name:humphrey-hubert-h, name:symington-william-s, name:kefauver-estes, name:freeman-orville-l, name:loveless-herschel-c, name:nixon-richard-m, state:ia, a:place:des-moines, a:place:iowa]
     time_band: afternoon
     time_range:
@@ -13409,6 +13432,13 @@ entries:
     n: '[[w.rust-before-the-quagmire]], 189 and n.39. Made public: [[w.rust-before-the-quagmire]] (2012). To check: Ahern, *Undercover Armies*, 14 (cited by [[w.rust-before-the-quagmire]], 189 n.39). Names: Hasey, Kong Le, Phoumi Nosavan.'
     tags: [name:hasey-john-f, name:phoumi-nosavan, name:kong-le, a:polity:la]
     aliases: [cal.1960-08-21.laos-5]
+  - id: cal.1960-08-21.elections-1960-nixon-3
+    when: Aug. 21
+    date: '1960-08-21'
+    thread: elections-1960-nixon
+    c: Nixon releases a "position paper," "The Meaning of Communism to Americans", in a series setting out his stands on national problems.
+    n: '[[w.cq-weekly-report]], Oct. 7, 1960, 1678. Names: Nixon.'
+    tags: [name:nixon-richard-m]
   - id: cal.1960-08-22.cuba
     when: Aug. 22
     date: '1960-08-22'
@@ -14091,6 +14121,14 @@ entries:
     c: 'Tax and tariff bills introduced, as CQ lists them. Aug. 22: Rhodes, H.R. 13071, to exempt certain nonprofit benefit clubs from income tax; Santangelo, H.R. 13072, to equalize the retirement income credit; Santangelo, H.R. 13073, to let taxpayers deduct education costs for self, spouse or dependents (alike: Harmon, H.R. 13101, Aug. 23). Aug. 23: Mills, H.R. 13104, to amend the tax code on corporate distributions and loss carryovers (alike: Mason, H.R. 13105; Forand, H.R. 13106). Aug. 24: Baker, H.R. 13132, to amend the bracket method of depreciation; Bennett of Michigan, H.R. 13133, to move wood charcoal to the dutiable list.'
     n: '[[w.cq-weekly-report]], Sept. 9, 1960, 1570. Names: Rhodes, Santangelo, Harmon, Mills, Mason, Forand, Baker, Bennett.'
     tags: [name:rhodes-george-m, name:santangelo-alfred-e, name:randall-s-harmon, name:mills-wilbur-d, name:mason-noah-m, name:forand-aime-j, name:baker-howard-h, name:bennett-john-b]
+  - id: cal.1960-08-22.elections-1960-nixon-3
+    when: Aug. 22
+    date: '1960-08-22'
+    place: washington
+    thread: elections-1960-nixon
+    c: Charles Rhyne, a Washington attorney and former president of the American Bar Association, is named national chairman of the Nixon-Lodge Volunteers.
+    n: '[[w.cq-weekly-report]], Oct. 7, 1960, 1670. Rhyne has given money to candidates of both parties and was never before active in politics (1672). Names: Rhyne. Check: CQ prints "Charles F. Rhyne" here (1670) and "Charles S. Rhyne" in the box (1672).'
+    tags: [name:charles-s-rhyne]
   - id: cal.1960-08-23.medicare
     when: Aug. 23
     date: '1960-08-23'
@@ -14099,8 +14137,12 @@ entries:
     also: [welfare]
     follows:
       - cal.1960-08-23.elections-1960-kennedy-2
-    c: 'Senate rejects the Anderson–Kennedy amendment, hospital care for the aged through Social Security, [44–51](https://voteview.com/rollcall/RS0860407);{1} Javits''s, federal-state matching, [28–67](https://voteview.com/rollcall/RS0860406).{2} Passes the Kerr–Mills bill, grants for the medically needy aged, [91–2](https://voteview.com/rollcall/RS0860409).{3} The Anderson amendment: up to 120 days'' hospitalization a year and other services for all 68 and over eligible for old-age insurance, the payroll tax up a quarter of 1 percent on employees and three-eighths on employers. For it, 43 Democrats and Case; against, 28 Republicans and 19 Southern and border Democrats.{4} The Finance Committee''s bill was reported Aug. 19.{5} Eisenhower, against the Social Security way, is reportedly agreeable to Javits''s plan, without endorsing it.{6} By CQ, on the Anderson amendment Southern Democrats 4–18, Northern Democrats 39–1, Republicans 1–32; CQ counts the President against it.{7}'
-    n: 'Javits, [106 Cong. Rec. 17,213](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt13/pdf/GPO-CRECB-1960-pt13-4-1.pdf#page=70) (1960) (Aug. 23, 1960): against the Anderson amendment "at this time, under the intensely political circumstances of this brief session.". H.R. 12580, 86th Cong. [Statement by Senator John F. Kennedy on the Senate Floor on Medical Care for the Aged](https://www.presidency.ucsb.edu/documents/statement-senator-john-f-kennedy-the-senate-floor-medical-care-for-the-aged). [[w.sundquist-politics-and-policy]], 307 (Javits''s amendment and the Anderson–Kennedy amendment beaten); [[w.sundquist-politics-and-policy]], 307; [[w.mcpherson-political-education]], 179 (medical care for the aged, a major initiative of the Democratic platform, "put to an early test" in the session and failed); [[w.communications-freedom-of-communications-part]], 40–41 (Kennedy''s Senate statement for the Anderson amendment, which he cosponsored: insurance for nine million of the aged through Social Security; not the votes or their counts); [[w.cq-weekly-report]], Sept. 2, 1960, 1505. The Senate sat from noon to 8:30 p.m.: [Daily Digest, D3](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=1), [D455](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=453). [[w.cq-weekly-report]], Sept. 2, 1960, ii. [[w.cq-weekly-report]], Sept. 2, 1960, 1506. [[w.cq-weekly-report]], Sept. 16, 1960, ii. [[w.cq-weekly-report]], Sept. 23, 1960, 1622. [[w.cq-weekly-report]], Sept. 30, 1960, 1630. Check: Sundquist, 307 n.56, dates Javits''s words Aug. 20; the Record prints them Aug. 23, 17213. The order: after [[cal.1960-08-23.elections-1960-kennedy-2]], the printed order alone ([[w.communications-freedom-of-communications-part]], 39–40). To check: [[w.morgan-robert-s-kerr]]. See [[cal.1960-03-31.medicare]]. Names: Anderson, Kerr, Kennedy, Javits, Mills, Case, Eisenhower.'
+    c: 'Senate rejects the Anderson–Kennedy amendment, hospital care for the aged through Social Security, [44–51](https://voteview.com/rollcall/RS0860407);{1} Javits''s, federal-state matching, [28–67](https://voteview.com/rollcall/RS0860406).{2} Passes the Kerr–Mills bill, grants for the medically needy aged, [91–2](https://voteview.com/rollcall/RS0860409).{3} The Anderson amendment: up to 120 days'' hospitalization a year and other services for all 68 and over eligible for old-age insurance, the payroll tax up a quarter of 1 percent on employees and three-eighths on employers.{8} For it, 43 Democrats and Case;{9} against, 28 Republicans and 19 Southern and border Democrats.{10} The Finance Committee''s bill was reported Aug. 19.{5} Eisenhower, against the Social Security way, is reportedly agreeable to Javits''s plan, without endorsing it.{6} By CQ, on the Anderson amendment Southern Democrats 4–18, Northern Democrats 39–1, Republicans 1–32; CQ counts the President against it.{7}'
+    cut_from:
+      '8': '4'
+      '9': '4'
+      '10': '4'
+    n: 'Javits, [106 Cong. Rec. 17,213](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt13/pdf/GPO-CRECB-1960-pt13-4-1.pdf#page=70) (1960) (Aug. 23, 1960): against the Anderson amendment "at this time, under the intensely political circumstances of this brief session.". H.R. 12580, 86th Cong. [Statement by Senator John F. Kennedy on the Senate Floor on Medical Care for the Aged](https://www.presidency.ucsb.edu/documents/statement-senator-john-f-kennedy-the-senate-floor-medical-care-for-the-aged). [[w.sundquist-politics-and-policy]], 307 (Javits''s amendment and the Anderson–Kennedy amendment beaten); [[w.sundquist-politics-and-policy]], 307; [[w.mcpherson-political-education]], 179 (medical care for the aged, a major initiative of the Democratic platform, "put to an early test" in the session and failed); [[w.communications-freedom-of-communications-part]], 40–41 (Kennedy''s Senate statement for the Anderson amendment, which he cosponsored: insurance for nine million of the aged through Social Security; not the votes or their counts); [[w.cq-weekly-report]], Sept. 2, 1960, 1505. The Senate sat from noon to 8:30 p.m.: [Daily Digest, D3](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=1), [D455](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=453). [[w.cq-weekly-report]], Sept. 2, 1960, ii. [[w.cq-weekly-report]], Sept. 2, 1960, 1506. [[w.cq-weekly-report]], Sept. 16, 1960, ii. [[w.cq-weekly-report]], Sept. 23, 1960, 1622. [[w.cq-weekly-report]], Sept. 30, 1960, 1630. [[w.cq-weekly-report]], Oct. 7, 1960, 1662 (44–51). Check: Sundquist, 307 n.56, dates Javits''s words Aug. 20; the Record prints them Aug. 23, 17213. The order: after [[cal.1960-08-23.elections-1960-kennedy-2]], the printed order alone ([[w.communications-freedom-of-communications-part]], 39–40). To check: [[w.morgan-robert-s-kerr]]. See [[cal.1960-03-31.medicare]]. Names: Anderson, Kerr, Kennedy, Javits, Mills, Case, Eisenhower.'
     src:
       c: 5c5a153d
       rows:
@@ -14111,12 +14153,13 @@ entries:
         - 'w.sundquist-politics-and-policy 307: 1, 2'
         - 'w.mcpherson-political-education 179: 1'
         - 'w.communications-freedom-of-communications-part 40–41: ?'
-        - 'w.cq-weekly-report Sept. 2, 1960, 1505: 4'
+        - 'w.cq-weekly-report Sept. 2, 1960, 1505: 8, 9, 10'
         - 'w.cq-weekly-report Sept. 2, 1960, ii: 5'
         - 'w.cq-weekly-report Sept. 2, 1960, 1506: 6'
         - 'w.cq-weekly-report Sept. 16, 1960, ii: 5'
         - 'w.cq-weekly-report Sept. 23, 1960, 1622: 3'
         - 'w.cq-weekly-report Sept. 30, 1960, 1630: 1, 7'
+        - 'w.cq-weekly-report Oct. 7, 1960, 1662: 9'
     tags: [name:anderson-clinton-p, name:kennedy-john-f, name:javits-jacob-k, name:kerr-robert-s, name:mills-wilbur-d, name:case-clifford-p, name:eisenhower-dwight-d]
     short: Anderson–Kennedy refused
     time_range:
