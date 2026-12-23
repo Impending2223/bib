@@ -3513,3 +3513,18 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 ### Names not settled
 - Chinese-only forms carried in pinyin with a Check (Wikipedia or Wikidata matching not done): Moorman, Bohannon (surgeon), Lessing, the Toronto and auto-contract names, the Burmese ministers and National United Front leaders.
 - `sources/people.yaml` and the tree hold both `sekou-toure` and `toure-ahmed-sekou` for one man: `cal.1960-01-30.guinea`.
+
+## *Cankao xiaoxi*, Feb. 11 and 12, 1960 (patch `2026-12-23-ckxx-1960-02-11-sonnet`; merger's copy, Dec. 23, 2026)
+
+### Sources not reached
+- Herter's news conference of Feb. 8, the transcript in the *Department of State Bulletin*, not read: `cal.1960-02-08.berlin-and-vienna-3`.
+
+### Units no source read dates
+- The publication day of Suzanne Labin's book (Feb. 12, 4; original French title not checked): `cal.1960-02-12.china-foreign`.
+
+### Figures
+- The Secretary and Chief of Staff of the Air Force backing Power are not named (Feb. 11, 3; House testimony published Feb. 8): `cal.1960-02-08.defense-6`.
+- Nehru's Lok Sabha figures sum to about 1.2 million rupees against the headline's 120,000 (Feb. 12, 4; Lok Sabha debates, Feb. 9): `cal.1960-02-09.india-4`.
+
+### Names not settled
+- The author of the Senate Foreign Relations Committee's Africa study, not named on the page; the reader remembers, unchecked, that Northwestern's head of African studies was Melville Herskovits: `cal.1960-02-01.africa-3`.
