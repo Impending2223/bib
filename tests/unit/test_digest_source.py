@@ -193,3 +193,12 @@ def test_names_source_only_the_new_words(tmp_path):
     assert len(patchcheck.names_source(s, dict(e, c=old + " It stops, by Dommen's count."), old)) == 1
     op = f"  - add-words: {{id: {EID}, after: end, words: 'The army moves, Dommen writes.', item: '[[w.fx-dommen]], 3'}}\n"
     assert len(warned(tmp_path, op, "names-source")) == 1
+
+
+def test_names_source_a_paper_is_no_book(tmp_path, monkeypatch):
+    s = series()
+    e = {"c": "*Fx Paper* says the army moves.", "n": "[[w.fx-white]], 3."}
+    monkeypatch.setattr(s.works, "fields", lambda cid: {"kind": "periodical", "title": "Fx Paper"})
+    assert patchcheck.names_source(s, e) == []
+    monkeypatch.setattr(patchcheck, "_DIGESTS", {"w.fx-white"})
+    assert len(patchcheck.names_source(s, e)) == 1

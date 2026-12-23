@@ -101,8 +101,9 @@ STYLE
     person's `name:` tag. An author is found by the whole name or, where the card gives it surname last, by the
     surname standing alone (not "White" in "White House"); a name in its own order (Vietnamese, or with characters)
     only whole; a corporate author not at all. A title is its main title, in italics or quotation
-    marks as a line prints one (a life of him is no title where the line has "Robert Kennedy"). A name the line held before as often is not the patch's. The tag ok:names-source silences an entry (a
-    paper that is itself what the line tells of).
+    marks as a line prints one (a life of him is no title where the line has "Robert Kennedy"). A periodical's title is
+    none, since a paper of the time may be what the line tells of; a news digest's is (_DIGESTS). A name the line held
+    before as often is not the patch's. The tag ok:names-source silences an entry.
 """
 import collections
 import os
@@ -373,6 +374,9 @@ def _named(text, spec):
     return n
 
 
+_DIGESTS = {"w.keesings-contemporary-archives"}   # news digests: told plainly, as a book is (C27)
+
+
 def _own_names(series, cid):
     """[(what to say, what _named looks for, the words a `name:` tag holds for that person, or None for a title)] of a card's
     authors and title (STYLE 21)."""
@@ -391,6 +395,8 @@ def _own_names(series, cid):
             out.append((bare, (whole, None, None), set(store.fold(bare).split())))
         else:                                 # the surname alone, or after its own first name; no part of a longer name
             out.append((sur, (whole, sur, bare.split()[0]), set(store.fold(sur).split())))
+    if f.get("kind") == "periodical" and cid not in _DIGESTS:
+        return out                            # a paper of the time may be what the line tells of
     title = f.get("title") or ""
     if not title:
         m = re.search(r"\*([^*]+)\*", f.get("c") or f.get("short") or "")
