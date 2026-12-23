@@ -3559,3 +3559,14 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - *Public Papers* 1963-64, II, 1117-1122: Johnson at Chamizal, cited by XXXI, doc. 346 n.3 (cal.1964-09-25.latin-america).
 - *Public Papers* 1963-64, I, 81-83: the Johnson-Goulart letters, for their days and words (cal.1963-12.latin-america-brazil).
 - *Public Papers* 1963-64, I: Johnson's and López Mateos's remarks at Los Angeles, Feb. 21, beyond the Vietnam passage (cal.1964-02-21.vietnam).
+
+## FRUS Feb. 22-25, 1964 (frus-1964-02-7, Sonnet reader, merged Dec. 23, 2026)
+
+### Sources not reached
+
+- The Saturday Evening Post column by Stewart Alsop saying Hilsman opposed attacks on the North (cal.1964-02-24.press-and-broadcasting): issue and day. Where to look: the magazine, Feb. 1964.
+- The Saigon stadium bombing in which Americans were killed and wounded (mentioned in I, 59): a search of February's entries for the stadium found none. Where to look: FRUS 1964-68, I; the Saigon press of Feb. 1964.
+- cal.1964-02-24.cyprus-5: what U.N. doc. S/5554 (Feb. 15) prints; FRUS calls it the Thant Plan's text, though cal.1964-02-15.cyprus has Britain going to the Council that day. Where to look: the Security Council's documents.
+- NSAM 256 is July 31, 1963 in XXVIII, 5 and July 30 in an existing witness row (x.1963-07-30.nsam-256-july-30-1963). Where to look: the NSAM itself.
+- cal.1964-02-21.syria: the day and words of Hafiz's statement on shelling Israeli installations. Where to look: the Damascus press and FBIS.
+- FRUS 1964-68, I, doc. 62 (an editorial note) prints the year of William Bundy's appointment as 1966.
