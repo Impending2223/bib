@@ -2827,3 +2827,23 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - Embtel 1533 from Karachi and the American officials' remarks Ayub cites, undated (XIX, doc. 15): `cal.1961-04-19.south-asia-2`.
 - Whether Henry Raymont's reported execution was denied, and whether the Human Rights Commission met on Apr. 21 (X, doc. 160): `cal.1961-04-20.cuba-bay-of-pigs-16` and `-17`.
 - Who "Dean" of the U.S. Mission is in USUN telegram 2944 (XXV, doc. 168 n.2): `cal.1961-04-20.united-nations`.
+
+### FRUS 1961, the uncited documents of Apr. 22-26 (notes/frus-reading/1961-04-6.tsv; patches `2026-12-22-frus-1961-04-6-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
+
+#### Sources not reached
+- Kennedy Library, National Security Files, USIA, box 290: who Edgar D. Brooke's deputy director of policy and plans was (XXV, doc. 121).
+- Circular telegram 1662, Central Files 737.00/4-2361 (X, doc. 171).
+- COMSECONDFLT telegram 232129Z, Apr. 23; Lisbon telegram 795, Apr. 25; the Nitze memorandum of Apr. 26 (RG 330, Cuba 381); King's report of May 3; Rome telegram 4320; the June 8 memorandum of the Schlesinger, Knight and Blue talk; Komer's memorandum of June 9: cited, none read.
+- The Kohler one-page memorandum of Apr. 21 (XIV, doc. 21 n.3); the Congo notes of Apr. 22 (XX, doc. 60 n.2).
+- XXI, doc. 254: the matter of Ball's memorandum to Dulles, not declassified (870B.2569/4-2661).
+- XIII, doc. 102: General de Gaulle's statement on national defense, which the source does not identify; the French record.
+
+#### Units no source read dates
+- When Menzies told Sukarno he wanted West Irian settled peacefully (XXIII, doc. 172).
+- The day of King's meetings in Italy (`cal.1961-04.italy-2`).
+- The day of Echandi's two conversations reported in despatch 625 (`cal.1961-04-25.latin-america-costa-rica`).
+- The day of Kasavubu's request to stop arms to Tshombe (`cal.1961-04-25.congo-2`).
+
+#### To check
+- The dated acts of the CIA chronology (X-XII supplement, doc. 259) and of the air narrative (X, doc. 180) against the calendar's entries of their days: not checked act by act.
+- The printing year of the FRUS 1961-63, X-XII microfiche supplement: the tree gives 1998 and 2021, and neither `tools/bib/vis.py` nor `sources/provenance.yaml` settles it.
