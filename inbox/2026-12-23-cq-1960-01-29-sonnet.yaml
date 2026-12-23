@@ -58,17 +58,10 @@ ops:
       - name:bridges-henry-s
       - name:goldwater-barry-m
       - name:javits-jacob-k
-- add:
-    entry:
-      id: cal.1960-01-02.elections-1960-nomination-2
-      when: Jan. 2
-      date: '1960-01-02'
-      thread: elections-1960-nomination
-      c: Kennedy announces for the Democratic Presidential nomination; he says, as Humphrey did on Dec. 30, that he would not accept the Vice Presidential nomination.
-      n: '[[w.cq-weekly-report]], Jan. 29, 1960, 137. Names: Kennedy, Humphrey.'
-      tags:
-      - name:kennedy-john-f
-      - name:humphrey-hubert-h
+- cite:
+    id: cal.1960-01-02.elections-1960-kennedy
+    item: '[[w.cq-weekly-report]], Jan. 29, 1960, 137'
+    'on': Senator Kennedy announces for the Presidency, saying his candidacy rests on the conviction that he can win both the nomination and the election.
 - add:
     entry:
       id: cal.1960-01-22.elections-1960
@@ -832,26 +825,20 @@ ops:
       - congress
       c: 'The Senate Permanent Subcommittee on Investigations reports (S. Rept. 1032), on its 1958–59 hearings, that no new law is needed against "advance fee" real estate rackets and other frauds: present statutes are enough and the Federal Trade Commission and Post Office do a good job.'
       n: '[[w.cq-weekly-report]], Jan. 29, 1960, 158.'
-- add:
-    entry:
-      id: cal.1960-05-31.elections-1960-2
-      when: May 31
-      date: '1960-05-31'
-      thread: elections-1960
-      c: Alabama is to hold its Congressional runoff primary (Congressional Quarterly corrects its May 29).
-      n: '[[w.cq-weekly-report]], Jan. 29, 1960, 156. Check: that it was held then.'
-      tags:
-      - state:al
-- add:
-    entry:
-      id: cal.1960-08-02.elections-1960-4
-      when: Aug. 2
-      date: '1960-08-02'
-      thread: elections-1960
-      c: Michigan is to hold its Congressional primary (Congressional Quarterly corrects its Aug. 22).
-      n: '[[w.cq-weekly-report]], Jan. 29, 1960, 156. Check: that it was held then.'
-      tags:
-      - state:mi
+- cite:
+    id: cal.1960-05-31.alabama-al
+    item: '[[w.cq-weekly-report]], Jan. 29, 1960, 156'
+    'on': date
+- check:
+    id: cal.1960-05-31.alabama-al
+    text: 'Check: CQ''s "Presidential ''60" supplement first printed May 29 (corrected Jan. 29, 1960, 156).'
+- cite:
+    id: cal.1960-08-02.governors-mi
+    item: '[[w.cq-weekly-report]], Jan. 29, 1960, 156'
+    'on': date
+- check:
+    id: cal.1960-08-02.governors-mi
+    text: 'Check: CQ''s "Presidential ''60" supplement first printed Aug. 22 for Michigan (corrected Jan. 29, 1960, 156).'
 - add:
     entry:
       id: cal.1960-01-22.congress-15
@@ -909,7 +896,8 @@ ops:
         title: The record
         text:
         - The 186 marked in *Congressional Quarterly*'s chart, by State and party, their names as it gives them, Democrats in roman there and Republicans in italics ([[w.cq-weekly-report]], Jan. 29, 1960, 166–167). Its heading counts 154 Democrats and 32 Republicans; the marked names, counted by its typefaces, are 153 and 33. Boyle had died and Dollinger left the House since signing; their names count until successors are chosen. The five more reported are not named.
-        - 'Democrats: Alaska: Rivers; Arizona: Udall; California: Cohelan, Hagen, Johnson, McFall, C. W. Miller, G. P. Miller, Moss, Saund, Shelley, Sisk, Doyle, Holifield, Kasem, King, Roosevelt; Colorado: Johnson, Rogers; Connecticut: Bowles, Daddario, Giaimo, Irwin, Kowalski, Monagan; Delaware: McDowell; Hawaii: Inouye; Idaho: Pfost; Illinois: Gray, Mack, Price, Shipley, Boyle, Dawson, Kluczynski, Libonati, Murphy, O''Brien, O''Hara, Pucinski, Yates; Indiana: Barr, Brademas, Denton, Hogan, Madden, Roush, Wampler; Iowa: Smith, Wolf; Kansas: Breeding, George, Hargis; Kentucky: Burke; Maine: Coffin, Oliver; Maryland: Brewster, Fallon, Foley, Friedel; Massachusetts: Boland, Burke, Donohue, Lane, Macdonald, Philbin; Michigan: O''Hara, Diggs, Dingell, Griffiths, Lesinski, Machrowicz, Rabaut; Minnesota: Blatnik, Karth, Wier; Missouri: Bolling, Brown, Karsten, Sullivan; Montana: Anderson, Metcalf; Nebraska: Brock, McGinley; Nevada: Baring; New Jersey: Addonizio, Daniels, Gallagher, Rodino, Thompson; New Mexico: Montoya, Morris; New York: Dulski, O''Brien, Stratton, Anfuso, Buckley, Celler, Delaney, Dollinger, Farbstein, Healey, Holtzman, Kelly, Keogh, Multer, Powell, Rooney, Santangelo, Teller, Zelenko; North Dakota: Burdick; Ohio: Ashley, Cook, Feighan, Hays, Kirwan, Levering, Moeller, Vanik; Oregon: Green, Porter, Ullman; Pennsylvania: Clark, Dent, Flood, Holland, Moorhead, Morgan, Prokop, Quigley, Rhodes, Barrett, Byrne, Granahan, Green, Nix, Toll; Rhode Island: Fogarty, Forand; South Dakota: McGovern; Utah: King; Vermont: Meyer; Washington: Magnuson; West Virginia: Bailey, Hechler, Kee, Slack, Staggers; Wisconsin: Flynn, Kastenmeier, Reuss, Zablocki.'
+        - 'Democrats: Alaska: Rivers; Arizona: Udall; California: Cohelan, Hagen, Johnson, McFall, C. W. Miller, G. P. Miller, Moss, Saund, Shelley, Sisk, Doyle, Holifield, Kasem, King, Roosevelt; Colorado: Johnson, Rogers; Connecticut: Bowles, Daddario, Giaimo, Irwin, Kowalski, Monagan; Delaware: McDowell; Hawaii: Inouye; Idaho: Pfost; Illinois: Gray, Mack, Price, Shipley, Boyle, Dawson, Kluczynski, Libonati, Murphy, O''Brien, O''Hara, Pucinski, Yates; Indiana: Barr, Brademas, Denton, Hogan, Madden, Roush, Wampler; Iowa: Smith, Wolf; Kansas: Breeding, George, Hargis; Kentucky: Burke; Maine: Coffin, Oliver; Maryland: Brewster, Fallon, Foley, Friedel; Massachusetts: Boland, Burke, Donohue, Lane, Macdonald, Philbin; Michigan: O''Hara, Diggs, Dingell, Griffiths, Lesinski, Machrowicz, Rabaut; Minnesota: Blatnik, Karth, Wier; Missouri: Bolling, Brown, Karsten, Sullivan; Montana: Anderson, Metcalf; Nebraska: Brock, McGinley; Nevada: Baring; New Jersey: Addonizio, Daniels, Gallagher, Rodino, Thompson;
+          New Mexico: Montoya, Morris; New York: Dulski, O''Brien, Stratton, Anfuso, Buckley, Celler, Delaney, Dollinger, Farbstein, Healey, Holtzman, Kelly, Keogh, Multer, Powell, Rooney, Santangelo, Teller, Zelenko; North Dakota: Burdick; Ohio: Ashley, Cook, Feighan, Hays, Kirwan, Levering, Moeller, Vanik; Oregon: Green, Porter, Ullman; Pennsylvania: Clark, Dent, Flood, Holland, Moorhead, Morgan, Prokop, Quigley, Rhodes, Barrett, Byrne, Granahan, Green, Nix, Toll; Rhode Island: Fogarty, Forand; South Dakota: McGovern; Utah: King; Vermont: Meyer; Washington: Magnuson; West Virginia: Bailey, Hechler, Kee, Slack, Staggers; Wisconsin: Flynn, Kastenmeier, Reuss, Zablocki.'
         - 'Republicans: California: Baldwin, Gubser; Illinois: Springer, Church; Iowa: Gross, Schwengel; Massachusetts: Conte, Curtis; Michigan: Broomfield; Minnesota: Judd; Nebraska: Cunningham; New Hampshire: Bass, Merrow; New Jersey: Cahill, Canfield, Dwyer, Glenn, Osmers, Wallhauser; New York: Goodell, Dorn, Fino, Halpern, Lindsay; Ohio: Bolton; Oregon: Norblad; Pennsylvania: Corbett, Fulton; Washington: Pelly, Tollefson; West Virginia: Moore; Wisconsin: O''Konski, Withrow.'
 - add:
     entry:
@@ -1272,45 +1260,29 @@ ops:
       - republican-party-congress
       c: 'The six Republicans'' report: the 4.5 percent figure "simply slick statistical prestidigitation"; they agree on large surpluses, stronger stabilizers, a tax overhaul and less burden on monetary policy, doubt automatic tax cuts, leave Federal Reserve reforms to the monetary authorities and call refusing to lift the rate ceiling "political blackmail."'
       n: '[[w.cq-weekly-report]], Jan. 29, 1960, 172.'
-- add:
-    entry:
-      id: cal.1960-01-20.congress-18
-      when: Jan. 20
-      date: '1960-01-20'
-      thread: congress
-      also:
-      - elections-1960
-      c: 'Senate, on S. 2436: Hennings''s amendment requiring committees working within one State, as well as in several, to report contributions and spending is adopted, 53–37; by voice, his requiring reports from persons spending $100 or more for congressional candidates in two or more States.'
-      n: '[[w.cq-weekly-report]], Jan. 29, 1960, 173. Names: Hennings.'
-      tags:
-      - name:hennings-thomas-c-jr
-- add:
-    entry:
-      id: cal.1960-01-21.congress-20
-      when: Jan. 21
-      date: '1960-01-21'
-      thread: congress
-      also:
-      - elections-1960
-      c: 'Senate, on S. 2436, by voice: Hennings''s limit of $10,000 on any one person''s political contributions a year, ending the ban on single gifts over $5,000; Dirksen''s dropping the requirement that candidates list all committees working for them; and Gore''s setting the Presidential spending ceiling at 20 cents a vote, half that for nomination.'
-      n: '[[w.cq-weekly-report]], Jan. 29, 1960, 173. Names: Hennings, Dirksen, Gore.'
-      tags:
-      - name:hennings-thomas-c-jr
-      - name:dirksen-everett
-      - name:gore-albert-sr
-- add:
-    entry:
-      id: cal.1960-01-21.congress-21
-      when: Jan. 21
-      date: '1960-01-21'
-      thread: congress
-      also:
-      - elections-1960
-      c: 'Senate rejects, on a standing vote, Dirksen''s amendment to let any number of $10,000 gifts be made, unlimited to committees; and by voice Curtis''s to hold committees to the same $10,000. Curtis: "treat everyone alike," the chamber of commerce and COPE.'
-      n: '[[w.cq-weekly-report]], Jan. 29, 1960, 174. Names: Dirksen, Curtis.'
-      tags:
-      - name:dirksen-everett
-      - name:curtis-carl-t
+- cite:
+    id: cal.1960-01-20.congress-2
+    item: '[[w.cq-weekly-report]], Jan. 29, 1960, 173'
+    'on': to one making any person who gives over $100 a year directly to candidates in two or more States file reports
+- check:
+    id: cal.1960-01-20.congress-2
+    text: 'Check: CQ, Jan. 29, 1960, 173, words the second amendment as persons who spend $100 or more a year to influence congressional elections in two or more States.'
+- add-words:
+    id: cal.1960-01-21.congress-2
+    after: end
+    words: By voice the Senate also adopts Dirksen's dropping the requirement that House and Senate candidates list all committees working for them. Hennings's limit ends the ban on single gifts over $5,000; Gore's sets the ceiling for a Presidential ticket at 20 cents a vote, half that for nomination.
+    item: '[[w.cq-weekly-report]], Jan. 29, 1960, 173'
+- add-words:
+    id: cal.1960-01-21.congress-2
+    after: end
+    words: 'Dirksen''s amendment to allow any number of gifts up to $10,000 each, without limit to committees, fails on a standing vote; Curtis''s, to hold committees other than national and State party committees to $10,000, by voice. Curtis: "let us treat everyone alike," the chamber of commerce and COPE.'
+    item: '[[w.cq-weekly-report]], Jan. 29, 1960, 174'
+- names:
+    id: cal.1960-01-21.congress-2
+    add:
+    - Curtis
+    tags:
+    - name:curtis-carl-t
 - add:
     entry:
       id: cal.1960-01-22.congress-16
@@ -1733,99 +1705,45 @@ ops:
     after: No House action. Check.
     words: ' CQ: D 38–15, R 21–7, the President taking no position; paired or announced for it, Curtis, Engle, Church, Dworshak, Beall, Kennedy, Humphrey, Symington, Murray, Jackson, Randolph and O''Mahoney, against it Goldwater and Ellender.'
     item: '[[w.cq-weekly-report]], Jan. 29, 1960, 176'
-- add:
-    entry:
-      id: cal.1960-01-30.defense-3
-      when: Jan. 30
-      date: '1960-01-30'
-      thread: defense
-      also:
-      - congress
-      c: The Joint Economic Committee's defense procurement subcommittee is to open hearings.
-      n: '[[w.cq-weekly-report]], Jan. 29, 1960, iii. Check: that it took place as scheduled.'
-- add:
-    entry:
-      id: cal.1960-02-01.economy-4
-      when: Feb. 1
-      date: '1960-02-01'
-      thread: economy
-      also:
-      - congress
-      c: The Joint Economic Committee is to hold hearings on the President's Economic Report.
-      n: '[[w.cq-weekly-report]], Jan. 29, 1960, iii. Check: that it took place as scheduled.'
-- add:
-    entry:
-      id: cal.1960-02-01.economy-2
-      when: Feb. 1–5
-      date: '1960-02-01'
-      thread: economy
-      also:
-      - congress
-      c: House Ways and Means is to hear testimony, Feb. 1–5, on the taxation of cooperatives.
-      n: '[[w.cq-weekly-report]], Jan. 29, 1960, iii. Check: that it took place as scheduled.'
-- add:
-    entry:
-      id: cal.1960-02-01.space
-      when: Feb. 1–29
-      date: '1960-02-01'
-      thread: space
-      also:
-      - congress
-      c: The House Science and Astronautics Committee is to hold hearings on space progress through February.
-      n: '[[w.cq-weekly-report]], Jan. 29, 1960, iii. Check: that it took place as scheduled.'
-- add:
-    entry:
-      id: cal.1960-02-02.press-and-broadcasting-3
-      when: Feb. 2
-      date: '1960-02-02'
-      thread: press-and-broadcasting
-      also:
-      - congress
-      c: The Senate Commerce communications subcommittee is to hear testimony on television channel allocations.
-      n: '[[w.cq-weekly-report]], Jan. 29, 1960, iii. Check: that it took place as scheduled.'
-- add:
-    entry:
-      id: cal.1960-02-02.welfare-2
-      when: Feb. 2
-      date: '1960-02-02'
-      thread: welfare
-      also:
-      - congress
-      c: The House Veterans' Affairs Committee is to hold a hearing on veterans' life insurance funds.
-      n: '[[w.cq-weekly-report]], Jan. 29, 1960, iii. Check: that it took place as scheduled.'
-- add:
-    entry:
-      id: cal.1960-02-02.antisubversion
-      when: Feb. 2–5
-      date: '1960-02-02'
-      thread: antisubversion
-      also:
-      - congress
-      c: The House Un-American Activities Committee is to hold hearings, Feb. 2–5, on the Vienna youth festival.
-      n: '[[w.cq-weekly-report]], Jan. 29, 1960, iii. Check: that it took place as scheduled.'
-      tags:
-      - ok:fields-place
-- add:
-    entry:
-      id: cal.1960-02-02.space
-      when: Feb. 2–4, 9
-      date: '1960-02-02'
-      thread: space
-      also:
-      - congress
-      - defense
-      c: The Senate space committee and the Preparedness Subcommittee are to hold joint hearings on the space lag, Feb. 2–4 and 9.
-      n: '[[w.cq-weekly-report]], Jan. 29, 1960, iii. Check: that it took place as scheduled.'
-- add:
-    entry:
-      id: cal.1960-02-08.press-and-broadcasting-2
-      when: Feb. 8
-      date: '1960-02-08'
-      thread: press-and-broadcasting
-      also:
-      - congress
-      c: The House legislative oversight subcommittee is to open hearings on payola.
-      n: '[[w.cq-weekly-report]], Jan. 29, 1960, iii. Check: that it took place as scheduled.'
+- add-words:
+    id: cal.1960-01-28.defense
+    after: end
+    words: CQ's list of Jan. 29 gives a sitting on Jan. 30.
+    item: '[[w.cq-weekly-report]], Jan. 29, 1960, iii'
+- cite:
+    id: cal.1960-02-01.congress
+    item: '[[w.cq-weekly-report]], Jan. 29, 1960, iii'
+    'on': Feb. 1, the Economic Report (Joint Economic)
+- add-words:
+    id: cal.1960-02-01.congress
+    after: end
+    words: The cooperatives hearing runs Feb. 1–5.
+    item: '[[w.cq-weekly-report]], Jan. 29, 1960, iii'
+- add-words:
+    id: cal.1960-01-20.space-9
+    after: end
+    words: The hearings run through February.
+    item: '[[w.cq-weekly-report]], Jan. 29, 1960, iii'
+- cite:
+    id: cal.1960-02-01.congress
+    item: '[[w.cq-weekly-report]], Jan. 29, 1960, iii'
+    'on': TV channels (Senate Commerce)
+- cite:
+    id: cal.1960-02-01.congress
+    item: '[[w.cq-weekly-report]], Jan. 29, 1960, iii'
+    'on': veterans' life insurance funds (House Veterans' Affairs)
+- cite:
+    id: cal.1960-02-01.congress
+    item: '[[w.cq-weekly-report]], Jan. 29, 1960, iii'
+    'on': the Vienna youth festival (House Un-American Activities)
+- cite:
+    id: cal.1960-02-01.congress
+    item: '[[w.cq-weekly-report]], Jan. 29, 1960, iii'
+    'on': the space lag (Senate Space and Preparedness)
+- cite:
+    id: cal.1960-02-01.congress
+    item: '[[w.cq-weekly-report]], Jan. 29, 1960, iii'
+    'on': payola (Legislative Oversight)
 - add:
     entry:
       id: cal.1960-02-11.foreign-aid-2
@@ -1856,36 +1774,19 @@ ops:
       - congress
       c: The House Veterans' Affairs Committee is to hold a hearing on veterans' education benefits.
       n: '[[w.cq-weekly-report]], Jan. 29, 1960, iii. Check: that it took place as scheduled.'
-- add:
-    entry:
-      id: cal.1960-02-16.crime-and-hijacking
-      when: Feb. 16
-      date: '1960-02-16'
-      thread: crime-and-hijacking
-      also:
-      - congress
-      c: The Senate Judiciary constitutional rights subcommittee is to hold a hearing on wiretapping.
-      n: '[[w.cq-weekly-report]], Jan. 29, 1960, iii. Check: that it took place as scheduled.'
-- add:
-    entry:
-      id: cal.1960-02-25.transportation-2
-      when: Feb. 25–26
-      date: '1960-02-25'
-      thread: transportation
-      also:
-      - congress
-      c: The Senate Commerce surface transportation subcommittee is to hold hearings on railroad track motorcars, Feb. 25–26.
-      n: '[[w.cq-weekly-report]], Jan. 29, 1960, iii. Check: that it took place as scheduled.'
-- add:
-    entry:
-      id: cal.1960-02-05.democratic-party-3
-      when: Feb. 5–7
-      date: '1960-02-05'
-      thread: democratic-party
-      c: Pennsylvania Democrats are to hold a leadership conference at Swarthmore, Feb. 5–7.
-      n: '[[w.cq-weekly-report]], Jan. 29, 1960, iii. Check: that it took place as scheduled.'
-      tags:
-      - state:pa
+- cite:
+    id: cal.1960-02-01.congress
+    item: '[[w.cq-weekly-report]], Jan. 29, 1960, iii'
+    'on': wiretapping (Senate Constitutional Rights)
+- cite:
+    id: cal.1960-02-01.congress
+    item: '[[w.cq-weekly-report]], Jan. 29, 1960, iii'
+    'on': railroad track motor cars (Senate Commerce)
+- add-words:
+    id: cal.1960-02-05.democratic-party
+    after: end
+    words: It runs Feb. 5–7.
+    item: '[[w.cq-weekly-report]], Jan. 29, 1960, iii'
 - add:
     entry:
       id: cal.1960-02-05.democratic-party-2
@@ -1920,39 +1821,21 @@ ops:
       tags:
       - state:co
       place: denver
-- add:
-    entry:
-      id: cal.1960-02-03.latin-america-4
-      when: Feb. 3–10
-      date: '1960-02-03'
-      thread: latin-america
-      c: The governors of the Inter-American Development Bank are to meet at San Salvador, Feb. 3–10, Treasury Secretary Robert B. Anderson attending.
-      n: '[[w.cq-weekly-report]], Jan. 29, 1960, iii. Names: Anderson. Check: that it took place as scheduled.'
-      tags:
-      - name:anderson-robert-b
-      place: san-salvador
-- add:
-    entry:
-      id: cal.1960-02-17.desegregation-schools-3
-      when: Feb. 17–19
-      date: '1960-02-17'
-      thread: desegregation-schools
-      also:
-      - civil-rights-organizations
-      c: The National Organization of Women is to hold a conference on school integration in Washington, Feb. 17–19.
-      n: '[[w.cq-weekly-report]], Jan. 29, 1960, iii. Check: that it took place as scheduled.'
-      place: washington
-- add:
-    entry:
-      id: cal.1960-02-22.cities-and-housing
-      when: Feb. 22–25
-      date: '1960-02-22'
-      thread: cities-and-housing
-      also:
-      - conservation
-      c: The National Rural Electric Cooperative Association is to hold its annual meeting at St. Louis, Feb. 22–25.
-      n: '[[w.cq-weekly-report]], Jan. 29, 1960, iii. Check: that it took place as scheduled.'
-      place: st-louis
+- add-words:
+    id: cal.1960-02-03.latin-america-9
+    after: end
+    words: The meeting runs to Feb. 10.
+    item: '[[w.cq-weekly-report]], Jan. 29, 1960, iii'
+- add-words:
+    id: cal.1960-02-17.desegregation-schools
+    after: end
+    words: It runs Feb. 17–19.
+    item: '[[w.cq-weekly-report]], Jan. 29, 1960, iii'
+- add-words:
+    id: cal.1960-02-22.farm
+    after: end
+    words: It runs Feb. 22–25.
+    item: '[[w.cq-weekly-report]], Jan. 29, 1960, iii'
 - cite:
     id: cal.1960-03-01.elections-1960-primaries
     item: '[[w.cq-weekly-report]], Jan. 29, 1960, iii'
@@ -1989,36 +1872,19 @@ ops:
     id: cal.1960-03-14.elections-1960-primaries
     item: '[[w.cq-weekly-report]], Jan. 29, 1960, iii'
     'on': date
-- add:
-    entry:
-      id: cal.1960-03-18.elections-1960-primaries-4
-      when: Mar. 18
-      date: '1960-03-18'
-      thread: elections-1960-primaries
-      c: North Carolina closes filing for the Congressional primary.
-      n: '[[w.cq-weekly-report]], Jan. 29, 1960, iii. Check: that it took place as scheduled.'
-      tags:
-      - state:nc
-- add:
-    entry:
-      id: cal.1960-03-24.elections-1960-primaries-4
-      when: Mar. 24
-      date: '1960-03-24'
-      thread: elections-1960-primaries
-      c: Indiana closes filing for the Presidential and Congressional primaries.
-      n: '[[w.cq-weekly-report]], Jan. 29, 1960, iii. Check: that it took place as scheduled.'
-      tags:
-      - state:in
-- add:
-    entry:
-      id: cal.1960-03-31.elections-1960-primaries-4
-      when: Mar. 31
-      date: '1960-03-31'
-      thread: elections-1960-primaries
-      c: Kentucky closes filing for the Congressional primary.
-      n: '[[w.cq-weekly-report]], Jan. 29, 1960, iii. Check: that it took place as scheduled.'
-      tags:
-      - state:ky
+- cite:
+    id: cal.1960-03-18.elections-1960-primaries
+    item: '[[w.cq-weekly-report]], Jan. 29, 1960, iii'
+    'on': date
+- add-words:
+    id: cal.1960-03-24.elections-1960-primaries
+    after: end
+    words: Filing for the Presidential primary closes the same day.
+    item: '[[w.cq-weekly-report]], Jan. 29, 1960, iii'
+- cite:
+    id: cal.1960-03-31.elections-1960-primaries
+    item: '[[w.cq-weekly-report]], Jan. 29, 1960, iii'
+    'on': date
 - cite:
     id: cal.1960-02-16.congress
     item: '[[w.cq-weekly-report]], Jan. 29, 1960, iii'

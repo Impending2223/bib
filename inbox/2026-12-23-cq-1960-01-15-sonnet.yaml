@@ -295,9 +295,10 @@ ops:
         tags: [name:thompson-frank-jr]}
   - add:
       entry: {id: cal.1960-01-06.welfare-5, when: 'Jan. 6', date: '1960-01-06', thread: welfare, place: washington,
-        c: 'Social Security bills: Harrison (HR 9323), dropping the age-50 rule and waiting period for disability benefits and allowing trial work; Hemphill on the meaning of disability (HR 9325); Herlong, to raise the earnings limit from $1,200 to $2,400 (HR 9327); Ostertag, no age-50 rule (HR 9359); Reuss, higher benefits and disability at any age (HR 9372).',
-        n: '[[w.cq-weekly-report]], Jan. 15, 1960, 88. Names: Harrison, Hemphill, Herlong, Ostertag, Reuss.',
-        tags: [name:harrison-burr-p, name:hemphill-robert-w, name:herlong-a-sydney-jr, name:ostertag-harold-c, name:reuss-henry-s]}
+        c: 'Social Security bills: Harrison (HR 9323), dropping the age-50 rule and waiting period for disability benefits and allowing trial work; Hemphill on the meaning of disability (HR 9325); Herlong, to raise the earnings limit from $1,200 to $2,400 (HR 9327); Ostertag, no age-50 rule (HR 9359).',
+        n: '[[w.cq-weekly-report]], Jan. 15, 1960, 88. Names: Harrison, Hemphill, Herlong, Ostertag.',
+        tags: [name:harrison-burr-p, name:hemphill-robert-w, name:herlong-a-sydney-jr, name:ostertag-harold-c]}
+  - add-words: {id: cal.1960-01-06.welfare, after: end, words: 'HR 9372: higher benefit amounts and disability insurance without regard to age.', item: '[[w.cq-weekly-report]], Jan. 15, 1960, 88'}
   - add:
       entry: {id: cal.1960-01-06.welfare-7, when: 'Jan. 6', date: '1960-01-06', thread: welfare, place: washington,
         c: 'Other welfare bills: Kilburn on liens under Railroad Unemployment Insurance (HR 9335); Multer, railroad retirement after 40 years at any age (HR 9354); Van Zandt, spouses and survivors to draw both railroad and social security benefits (HR 9384); Hoffman of Michigan on public health and safety (HR 9328).',
@@ -831,10 +832,7 @@ ops:
         c: 'The Commerce Department recommends to Congress that the Interstate Highway System take in Hawaii, with 50 miles, but not Alaska, where "neither the present conditions nor anticipated further developments during the next 15 to 20 years" warrant it.',
         n: '[[w.cq-weekly-report]], Jan. 15, 1960, 100.'}
   # p. iii, What's Ahead: items new or changed since the Jan. 1 issue
-  - add:
-      entry: {id: cal.1960-01-18.congress-9, when: 'Jan. 18', date: '1960-01-18', thread: congress, place: washington,
-        c: 'Senate Foreign Relations is to begin hearings on over-all foreign policy.',
-        n: '[[w.cq-weekly-report]], Jan. 15, 1960, iii. Check: that it took place as announced.'}
+  - cite: {id: cal.1960-01-18.foreign-policy-hearings, item: '[[w.cq-weekly-report]], Jan. 15, 1960, iii', on: 'The Senate Foreign Relations Committee opens hearings on over-all foreign policy.'}
   - add:
       entry: {id: cal.1960-01-20.space-9, when: 'Jan. 20–Feb. 29', date: '1960-01-20', thread: space, place: washington,
         c: 'The House Science and Astronautics Committee is to hold hearings on space progress.',
@@ -843,10 +841,7 @@ ops:
       entry: {id: cal.1960-01-21.defense-9, when: 'Jan. 21–29', date: '1960-01-21', thread: defense, place: washington,
         c: 'The House Armed Services Committee is to hear a defense posture briefing.',
         n: '[[w.cq-weekly-report]], Jan. 15, 1960, iii. Check: that it took place as announced.'}
-  - add:
-      entry: {id: cal.1960-01-21.health-9, when: 'Jan. 21–29', date: '1960-01-21', thread: health, also: [consumers], place: washington,
-        c: 'The Senate antitrust subcommittee is to hear testimony on the drug industry''s tranquilizers on Jan. 21, 26, 27 and 29.',
-        n: '[[w.cq-weekly-report]], Jan. 15, 1960, iii. Check: that it took place as announced.'}
+  - cite: {id: cal.1960-01-21.consumers, item: '[[w.cq-weekly-report]], Jan. 15, 1960, iii', on: 'The Senate Judiciary Committee''s antitrust and monopoly subcommittee is to hear testimony on tranquilizers, in its inquiry into the drug industry, on Jan. 21, 26, 27 and 29.'}
   - add:
       entry: {id: cal.1960-01-25.cities-and-housing-9, when: 'Jan. 25–29', date: '1960-01-25', thread: cities-and-housing, place: washington,
         c: 'The House Banking housing subcommittee is to hold hearings on tight money in housing.',
@@ -855,46 +850,26 @@ ops:
       entry: {id: cal.1960-01-27.space-9, when: 'Jan. 27', date: '1960-01-27', thread: space, also: [defense], place: washington,
         c: 'The Senate space committee and Preparedness Subcommittee are to hold hearings on the space lag.',
         n: '[[w.cq-weekly-report]], Jan. 15, 1960, iii. Check: that it took place as announced.'}
+  - cite: {id: cal.1960-01-28.defense, item: '[[w.cq-weekly-report]], Jan. 15, 1960, iii', on: 'The Joint Economic Committee''s new Defense Procurement Subcommittee, Douglas its chairman, is to open public hearings.'}
   - add:
-      entry: {id: cal.1960-01-28.defense-9, when: 'Jan. 28–30', date: '1960-01-28', thread: defense, place: washington,
-        c: 'The Joint Economic Committee''s defense procurement subcommittee is to hold hearings.',
-        n: '[[w.cq-weekly-report]], Jan. 15, 1960, iii. Check: that it took place as announced.'}
-  - add:
-      entry: {id: cal.1960-03-08.space-9, when: 'Mar. 8–10 and Apr. 5–7', date: '1960-03-08', thread: space, place: washington,
+      entry: {id: cal.1960-03-08.space-9, when: 'Mar. 8–10 and Apr. 5–7', date: '1960-03-08', thread: atomic-power, place: washington,
         c: 'The Joint Committee on Atomic Energy is to hold authorization hearings.',
         n: '[[w.cq-weekly-report]], Jan. 15, 1960, iii. Check: that it took place as announced.'}
   - add:
-      entry: {id: cal.1960-03-22.space-9, when: 'Mar. 22–24', date: '1960-03-22', thread: space, place: washington,
+      entry: {id: cal.1960-03-22.space-9, when: 'Mar. 22–24', date: '1960-03-22', thread: atomic-power, place: washington,
         c: 'The Joint Committee on Atomic Energy is to hold hearings on the frontiers of atomic energy research.',
         n: '[[w.cq-weekly-report]], Jan. 15, 1960, iii. Check: that it took place as announced.'}
-  - add:
-      entry: {id: cal.1960-01-16.britain-9, when: 'Jan. 16–25', date: '1960-01-16', thread: britain, place: washington,
-        c: 'Gaitskell, the British Labour leader, is to visit the United States and the West Indies; the Jan. 1 list put the start on Jan. 2.',
-        n: '[[w.cq-weekly-report]], Jan. 15, 1960, iii. Names: Gaitskell. Check: that it took place as announced.',
-        tags: [name:gaitskell-hugh]}
-  - add:
-      entry: {id: cal.1960-01-17.cities-and-housing-9, when: 'Jan. 17–21', date: '1960-01-17', thread: cities-and-housing, place: chicago,
-        c: 'The National Association of Home Builders is to hold its annual convention in Chicago, at the Hilton, Sherman and Coliseum hotels.',
-        n: '[[w.cq-weekly-report]], Jan. 15, 1960, iii. Check: that it took place as announced.'}
-  - add:
-      entry: {id: cal.1960-01-25.defense-10, when: 'Jan. 25', date: '1960-01-25', thread: defense, place: washington,
-        c: 'A presidential conference on fallout protection is to meet in Washington; the National Governors'' civil defense committee is to confer with the President.',
-        n: '[[w.cq-weekly-report]], Jan. 15, 1960, iii. Check: that it took place as announced.'}
-  - add:
-      entry: {id: cal.1960-01-28.trade-9, when: 'Jan. 28', date: '1960-01-28', thread: trade, place: washington,
-        c: 'Speaker Rayburn is to receive the Cordell Hull Award of the Committee for a National Trade Policy.',
-        n: '[[w.cq-weekly-report]], Jan. 15, 1960, iii. Names: Rayburn. Check: that it took place as announced.',
-        tags: [name:rayburn-sam]}
+  - cite: {id: cal.1960-01-04.europe-and-the-alliance-britain, item: '[[w.cq-weekly-report]], Jan. 15, 1960, iii', on: 'His visit to the United States and the West Indies runs Jan. 2–25, as listed.'}
+  - check: {id: cal.1960-01-04.europe-and-the-alliance-britain, text: 'Check: CQ, Jan. 15, 1960, iii, lists the visit as Jan. 16–25.'}
+  - cite: {id: cal.1960-01-17.cities-and-housing, item: '[[w.cq-weekly-report]], Jan. 15, 1960, iii', on: 'The National Association of Home Builders is to hold its annual convention at the Hilton, Sherman and Coliseum hotels, Chicago.'}
+  - cite: {id: cal.1960-01-25.defense, item: '[[w.cq-weekly-report]], Jan. 15, 1960, iii', on: 'A Presidential conference on fallout protection is to meet in Washington; the civil defense committee of the National Governors'' Conference is to confer with Eisenhower.'}
+  - cite: {id: cal.1960-01-28.trade, item: '[[w.cq-weekly-report]], Jan. 15, 1960, iii', on: 'Rayburn, the Speaker, is to receive the Cordell Hull Award from the Committee for a National Trade Policy, Washington.'}
   - add:
       entry: {id: cal.1960-02-03.latin-america-9, when: 'Feb. 3–10', date: '1960-02-03', thread: latin-america, place: san-salvador,
         c: 'The governors of the Inter-American Development Bank are to meet at San Salvador, Treasury Secretary Anderson attending.',
         n: '[[w.cq-weekly-report]], Jan. 15, 1960, iii. Names: Anderson. Check: that it took place as announced.',
         tags: [name:anderson-robert-b]}
-  - add:
-      entry: {id: cal.1960-03-07.congress-9, when: 'Mar. 7', date: '1960-03-07', thread: congress-powell, also: [court], place: new-york-city,
-        c: 'Representative Adam Clayton Powell is to be tried for income tax evasion in federal court in New York.',
-        n: '[[w.cq-weekly-report]], Jan. 15, 1960, iii. Names: Powell. Check: that it took place as announced.',
-        tags: [name:powell-adam-clayton-jr]}
+  - cite: {id: cal.1960-03-07.congress-powell, item: '[[w.cq-weekly-report]], Jan. 15, 1960, iii', on: 'Rep. Adam C. Powell Jr. (D, N.Y.) is to go on trial for income tax evasion in the U.S. District Court, New York.'}
   - add:
       entry: {id: cal.1960-03-27.jobs-and-wages-9, when: 'Mar. 27–Apr. 2', date: '1960-03-27', thread: jobs-and-wages, place: washington,
         c: 'The White House Conference on Children and Youth is to meet.',
@@ -903,11 +878,8 @@ ops:
       entry: {id: cal.1960-04-13.press-and-broadcasting-9, when: 'Apr. 13–16', date: '1960-04-13', thread: press-and-broadcasting, place: white-sulphur-springs,
         c: 'The American Public Relations Association is to hold its convention at the Greenbrier, White Sulphur Springs, W. Va.',
         n: '[[w.cq-weekly-report]], Jan. 15, 1960, iii. Check: that it took place as announced.'}
-  - add:
-      entry: {id: cal.1960-01-16.democratic-party-9, when: 'Jan. 16–17', date: '1960-01-16', thread: democratic-party, place: ann-arbor,
-        c: 'Michigan Democrats are to hold a leadership conference at Ann Arbor.',
-        n: '[[w.cq-weekly-report]], Jan. 15, 1960, iii. Check: that it took place as announced.',
-        tags: [state:mi]}
+  - cite: {id: cal.1960-01-15.democratic-party, item: '[[w.cq-weekly-report]], Jan. 15, 1960, iii', on: 'A Michigan Democratic leadership conference is to meet at Ann Arbor.'}
+  - check: {id: cal.1960-01-15.democratic-party, text: 'Check: CQ, Jan. 15, 1960, iii, gives the dates as Jan. 16–17.'}
   - add-words:
       id: cal.1960-01-06.latin-america
       after: 'Colombia''s President, Lleras Camargo, is to make a state visit to Washington in April.'

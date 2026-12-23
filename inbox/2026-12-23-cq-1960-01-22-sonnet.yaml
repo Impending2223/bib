@@ -2,14 +2,10 @@ patch: cq-1960-01-22-sonnet
 by: cq-1960-01-22 (Sonnet reader; w.cq-weekly-report, Jan. 22, 1960), Dec. 23, 2026
 ops:
 # ii
-- add:
-    entry:
-      id: cal.1960-01-22.congress-3
-      when: 'Jan. 22'
-      date: '1960-01-22'
-      thread: congress
-      c: 'Congress''s party lineups: the Senate 65 Democrats and 35 Republicans; the House 280 Democrats and 152 Republicans, with five seats vacant.'
-      n: '[[w.cq-weekly-report]], Jan. 22, 1960, ii.'
+- cite:
+    id: cal.1960-01-15.congress-30
+    item: '[[w.cq-weekly-report]], Jan. 22, 1960, ii'
+    'on': the Senate at 65 Democrats and 35 Republicans with no vacancy, the House at 280 and 152 with five
 # 101
 - cite: {id: cal.1960-01-18.economy, item: '[[w.cq-weekly-report]], Jan. 22, 1960, 101', on: 'Budget for fiscal 1961: receipts $84 billion, expenditures $79.8 billion, a surplus of $4.2 billion.'}
 - cite: {id: cal.1960-01-18.economy, item: '[[w.cq-weekly-report]], Jan. 22, 1960, 101', on: 'The message asks that the surplus pay down the debt.'}
@@ -477,16 +473,10 @@ ops:
       c: 'Morse says he is a "serious candidate for the Presidential office" and will enter primaries in any State "from which there is an invitation upon substantial backing."'
       n: '[[w.cq-weekly-report]], Jan. 22, 1960, 115. Names: Morse.'
       tags: ['name:morse-wayne']
-- add:
-    entry:
-      id: cal.1960-01-11.elections-1960-primaries-3
-      when: 'Jan. 11'
-      date: '1960-01-11'
-      thread: elections-1960-primaries
-      also: [elections-1960]
-      c: 'Morse announces he will enter the District of Columbia primary.'
-      n: '[[w.cq-weekly-report]], Jan. 22, 1960, 115. Names: Morse.'
-      tags: ['ok:fields-place', 'name:morse-wayne', 'state:dc']
+- cite:
+    id: cal.1960-01-11.elections-1960-primaries-8
+    item: '[[w.cq-weekly-report]], Jan. 22, 1960, 115'
+    'on': Senator Morse says he will enter the District of Columbia presidential primary
 - add:
     entry:
       id: cal.1960-01-17.elections-1960-rockefeller
@@ -496,15 +486,11 @@ ops:
       c: 'Javits, who backed Rockefeller: he does not think the Governor is waiting for a draft; Rockefeller expects to be taken at his word, "especially in view of the fact that Vice President Nixon is well known to be the candidate whom the party will probably nominate."'
       n: '[[w.cq-weekly-report]], Jan. 22, 1960, 115. Names: Javits, Rockefeller, Nixon.'
       tags: ['name:javits-jacob-k', 'name:rockefeller-nelson', 'name:nixon-richard-m']
-- add:
-    entry:
-      id: cal.1960-01-04.elections-1960-rockefeller-4
-      when: 'Jan. 4'
-      date: '1960-01-04'
-      thread: elections-1960-rockefeller
-      c: 'Rockefeller says he expects to lead New York''s delegation to the Republican convention, will not say whom it will back, and will go on speaking outside the State on national issues; asked about a draft: "There have been a lot of drafts in this country."'
-      n: '[[w.cq-weekly-report]], Jan. 22, 1960, 115. Names: Rockefeller.'
-      tags: ['ok:fields-place', 'name:rockefeller-nelson', 'state:ny']
+- add-words:
+    id: cal.1960-01-04.elections-1960-rockefeller-2
+    after: end
+    words: He will go on speaking outside the State on national issues.
+    item: '[[w.cq-weekly-report]], Jan. 22, 1960, 115'
 - add:
     entry:
       id: cal.1960-01-05.elections-1960-rockefeller
@@ -593,16 +579,14 @@ ops:
       c: 'Sen. Stephen Young''s office says the American Veterans'' Committee will give him its "citizen of the year" award at its convention on June 11, for "an effective blow in favor of individual freedom."'
       n: '[[w.cq-weekly-report]], Jan. 22, 1960, 116. Names: Young.'
       tags: ['name:young-stephen-m', 'state:oh']
-- add:
-    entry:
-      id: cal.1960-01-18.republican-party
-      when: 'Jan. 18'
-      date: '1960-01-18'
-      thread: republican-party
-      also: [elections-1960]
-      c: 'The Republican National Committee says the Jan. 27 "Dinners with Ike", the campaign''s fund-raising kickoff, will be about 80 dinners in 42 States and the District, some 65 leaders speaking, linked by closed-circuit television with Eisenhower at Los Angeles and Nixon at Chicago from 7 p.m. Pacific time, the money for the national and congressional campaign committees.'
-      n: '[[w.cq-weekly-report]], Jan. 22, 1960, 116. Names: Eisenhower, Nixon.'
-      tags: ['ok:fields-place', 'name:eisenhower-dwight-d', 'name:nixon-richard-m', 'ok:fields-time']
+- add-words:
+    id: cal.1960-01-27.republican-party
+    after: end
+    words: On Jan. 18 the Republican National Committee says the "Dinners with Ike", the campaign's fund-raising
+      kickoff, will be about 80 dinners in 42 States and the District of Columbia, some 65 leaders speaking, linked
+      by closed-circuit television with Eisenhower at Los Angeles and Nixon at Chicago from 7 p.m. Pacific time,
+      the money for the national and congressional campaign committees.
+    item: '[[w.cq-weekly-report]], Jan. 22, 1960, 116'
 - add:
     entry:
       id: cal.1960-01-14.elections-1960-3
@@ -932,23 +916,31 @@ ops:
 - add:
     entry:
       id: cal.1960-01-15.testing-and-arms-control
-      when: 'Jan. 15'
+      when: Jan. 15
       date: '1960-01-15'
-      thread: testing
-      also: [congress]
-      c: 'Sen. Anderson, chairman of the Joint Committee on Atomic Energy, calls the International Atomic Energy Agency a "failure" and Euratom "also foundering": the United States has sent the agency "not one single kilogram" of U-235, partly because bilateral agreements with 45 nations bypass it.'
+      thread: atomic-power
+      also:
+      - congress
+      c: 'Sen. Anderson, chairman of the Joint Committee on Atomic Energy, calls the International Atomic Energy
+        Agency a "failure" and Euratom "also foundering": the United States has sent the agency "not one single
+        kilogram" of U-235, partly because bilateral agreements with 45 nations bypass it.'
       n: '[[w.cq-weekly-report]], Jan. 22, 1960, 134. Names: Anderson.'
-      tags: ['name:anderson-clinton-p']
+      tags:
+      - name:anderson-clinton-p
 - add:
     entry:
       id: cal.1960-01-19.energy
-      when: 'Jan. 19'
+      when: Jan. 19
       date: '1960-01-19'
-      thread: conservation
-      also: [congress]
-      c: 'Rep. Holifield of the Joint Committee calls for a planned program of peaceful atomic power, lest the United States find itself second or third; "another $100 or $150 million" a year now is well affordable; AEC officials foresaw 2 million kilowatts of nuclear capacity by 1960, the outlook is under 40,000.'
+      thread: atomic-power
+      also:
+      - congress
+      c: Rep. Holifield of the Joint Committee calls for a planned program of peaceful atomic power, lest the United
+        States find itself second or third; "another $100 or $150 million" a year now is well affordable; AEC officials
+        foresaw 2 million kilowatts of nuclear capacity by 1960, the outlook is under 40,000.
       n: '[[w.cq-weekly-report]], Jan. 22, 1960, 134. Names: Holifield.'
-      tags: ['name:holifield-chet']
+      tags:
+      - name:holifield-chet
 - add:
     entry:
       id: cal.1960-01-14.soviet-union-14
@@ -963,14 +955,20 @@ ops:
 - add:
     entry:
       id: cal.1960-01-13.cities-and-housing
-      when: 'Jan. 13'
+      when: Jan. 13
       date: '1960-01-13'
       thread: cities-and-housing
       place: washington
-      also: [congress]
-      c: 'Teague''s HR 9601 would keep veterans'' direct home loans, due to end July 25, in another form: the VA to borrow $5 billion a year from private investors on 10- to 30-year debentures at 4 1/2 percent and lend at 5 1/4 percent, instead of up to $150 million a year from the Treasury. Eisenhower''s budget asks to end the program, over $1 billion being out.'
-      n: '[[w.cq-weekly-report]], Jan. 22, 1960, 134. Names: Teague, Eisenhower.'
-      tags: ['name:teague-olin-e', 'name:eisenhower-dwight-d']
+      also:
+      - congress
+      c: 'Teague''s HR 9601 would extend the veterans'' home loan program to Feb. 1, 1965, keeping direct loans,
+        due to end July 25, in another form: the VA to borrow $5 billion a year from private investors on 10- to
+        30-year debentures at 4 1/2 percent and lend at 5 1/4 percent, instead of up to $150 million a year from
+        the Treasury. Eisenhower''s budget asks to end the program, over $1 billion being out.'
+      n: '[[w.cq-weekly-report]], Jan. 22, 1960, 126, 134. Names: Teague, Eisenhower.'
+      tags:
+      - name:teague-olin-e
+      - name:eisenhower-dwight-d
 - add:
     entry:
       id: cal.1960-01-18.court-2
@@ -1036,53 +1034,81 @@ ops:
       tags: ['name:burleson-omar-t']
 - add:
     entry:
-      id: cal.1960-01-25.congress-2
-      when: 'Jan. 25'
-      date: '1960-01-25'
+      id: cal.1960-01-26.congress-3
+      when: Jan. 26–29
+      date: '1960-01-26'
       thread: congress
       place: washington
-      c: 'Scheduled hearings from late January, as listed: Jan. 25–29, defense posture (House Armed Services) and tight money in housing (HR 9371, House Banking); Jan. 25–Feb. 29, space progress (House Science); Jan. 26, 27, 29, the drug industry and tranquilizers (Senate Antitrust); Jan. 26–28, food additives (House Commerce); Jan. 26, Mexican border narcotics (Senate juvenile delinquency); Jan. 27, World Court jurisdiction (S Res 94, Senate Foreign Relations); Jan. 28–29, resources and conservation (Senate Interior); Jan. 28–30, defense procurement (Joint Economic).'
+      c: 'Scheduled hearings in late January, as listed: Jan. 26–28, food additives (House Commerce); Jan. 26, Mexican
+        border narcotics (Senate juvenile delinquency); Jan. 27, World Court jurisdiction (S Res 94, Senate Foreign
+        Relations); Jan. 28–29, resources and conservation (Senate Interior).'
       n: '[[w.cq-weekly-report]], Jan. 22, 1960, iii.'
+- add-words:
+    id: cal.1960-01-21.defense-9
+    after: end
+    words: CQ's list of Jan. 22 gives the briefing for Jan. 25–29.
+    item: '[[w.cq-weekly-report]], Jan. 22, 1960, iii'
+- add-words:
+    id: cal.1960-01-20.space-9
+    after: end
+    words: The hearings are listed for Jan. 25 to Feb. 29.
+    item: '[[w.cq-weekly-report]], Jan. 22, 1960, iii'
+- add-words:
+    id: cal.1960-01-25.cities-and-housing-9
+    after: end
+    words: The hearings, on HR 9371, are listed for Jan. 25–29.
+    item: '[[w.cq-weekly-report]], Jan. 22, 1960, iii'
+- cite:
+    id: cal.1960-01-21.consumers
+    item: '[[w.cq-weekly-report]], Jan. 22, 1960, iii'
+    'on': date
+- add-words:
+    id: cal.1960-01-28.defense
+    after: end
+    words: CQ's list of Jan. 22 gives Jan. 28–30.
+    item: '[[w.cq-weekly-report]], Jan. 22, 1960, iii'
 - add:
     entry:
       id: cal.1960-02-01.congress
-      when: 'Feb. 1'
+      when: Feb. 1
       date: '1960-02-01'
       thread: congress
       place: washington
-      c: 'Scheduled hearings in February, as listed: Feb. 1, the Economic Report (Joint Economic) and taxation of cooperatives (Ways and Means); Feb. 2, veterans'' life insurance funds (House Veterans'' Affairs) and TV channels (Senate Commerce); Feb. 2–5, the Vienna youth festival (House Un-American Activities); Feb. 8, payola (Legislative Oversight); Feb. 16, wiretapping (Senate Constitutional Rights); Feb. 16–19 and 23–25, the atomic energy industry (Joint Committee); Feb. 25–26, railroad track motor cars (Senate Commerce); Jan. 29, Feb. 2–4 and 9, the space lag (Senate Space and Preparedness).'
+      c: 'Scheduled hearings in February, as listed: Feb. 1, the Economic Report (Joint Economic) and taxation of
+        cooperatives (Ways and Means); Feb. 2, veterans'' life insurance funds (House Veterans'' Affairs) and TV
+        channels (Senate Commerce); Feb. 2–5, the Vienna youth festival (House Un-American Activities); Feb. 8,
+        payola (Legislative Oversight); Feb. 16, wiretapping (Senate Constitutional Rights); Feb. 25–26, railroad
+        track motor cars (Senate Commerce).'
       n: '[[w.cq-weekly-report]], Jan. 22, 1960, iii.'
       tags: []
-- add:
-    entry:
-      id: cal.1960-03-08.congress-3
-      when: 'Mar. 8–10'
-      date: '1960-03-08'
-      thread: congress
-      place: washington
-      also: [testing]
-      c: 'The Joint Committee on Atomic Energy is to hold authorization hearings March 8–10 and April 5–7, and on atomic energy research March 22–24.'
-      n: '[[w.cq-weekly-report]], Jan. 22, 1960, iii.'
-- add:
-    entry:
-      id: cal.1960-01-28.trade-2
-      when: 'Jan. 28'
-      date: '1960-01-28'
-      thread: trade
-      place: washington
-      c: 'Rayburn is to receive the Cordell Hull Award of the Committee for a National Trade Policy in Washington.'
-      n: '[[w.cq-weekly-report]], Jan. 22, 1960, iii. Names: Rayburn.'
-      tags: ['name:rayburn-sam']
-- add:
-    entry:
-      id: cal.1960-02-03.latin-america-2
-      when: 'Feb. 3–10'
-      date: '1960-02-03'
-      thread: latin-america
-      place: san-salvador
-      c: 'The governors of the Inter-American Development Bank are to meet at San Salvador, Anderson, Secretary of the Treasury, attending.'
-      n: '[[w.cq-weekly-report]], Jan. 22, 1960, iii. Names: Anderson.'
-      tags: ['name:anderson-robert-b']
+- cite:
+    id: cal.1960-02-16.congress
+    item: '[[w.cq-weekly-report]], Jan. 22, 1960, iii'
+    'on': date
+- add-words:
+    id: cal.1960-01-27.space-9
+    after: end
+    words: CQ's list of Jan. 22 gives the hearings for Jan. 29, Feb. 2–4 and Feb. 9.
+    item: '[[w.cq-weekly-report]], Jan. 22, 1960, iii'
+- add-words:
+    id: cal.1960-03-08.space-9
+    after: end
+    words: They are listed for March 8–10 and April 5–7.
+    item: '[[w.cq-weekly-report]], Jan. 22, 1960, iii'
+- add-words:
+    id: cal.1960-03-22.space-9
+    after: end
+    words: They are listed for March 22–24.
+    item: '[[w.cq-weekly-report]], Jan. 22, 1960, iii'
+- cite:
+    id: cal.1960-01-28.trade
+    item: '[[w.cq-weekly-report]], Jan. 22, 1960, iii'
+    'on': date
+- add-words:
+    id: cal.1960-02-03.latin-america-9
+    after: end
+    words: The meeting is listed for Feb. 3–10.
+    item: '[[w.cq-weekly-report]], Jan. 22, 1960, iii'
 - add:
     entry:
       id: cal.1960-02-17.desegregation-schools
@@ -1101,16 +1127,10 @@ ops:
       place: st-louis
       c: 'The National Rural Electric Cooperative Association is to hold its annual meeting at St. Louis.'
       n: '[[w.cq-weekly-report]], Jan. 22, 1960, iii.'
-- add:
-    entry:
-      id: cal.1960-03-07.court-2
-      when: 'Mar. 7'
-      date: '1960-03-07'
-      thread: court
-      place: new-york
-      c: 'Rep. Adam C. Powell''s trial for income tax evasion is to open in U.S. District Court in New York.'
-      n: '[[w.cq-weekly-report]], Jan. 22, 1960, iii. Names: Powell.'
-      tags: ['name:powell-adam-clayton-jr']
+- cite:
+    id: cal.1960-03-07.congress-powell
+    item: '[[w.cq-weekly-report]], Jan. 22, 1960, iii'
+    'on': date
 - add:
     entry:
       id: cal.1960-03-07.conservation
@@ -1129,23 +1149,16 @@ ops:
       place: washington
       c: 'The National Association of Attorneys General is to hold a conference on consumer protection in Washington.'
       n: '[[w.cq-weekly-report]], Jan. 22, 1960, iii.'
-- add:
-    entry:
-      id: cal.1960-03-27.welfare
-      when: 'Mar. 27–Apr. 2'
-      date: '1960-03-27'
-      thread: welfare
-      c: 'The White House Conference on Children and Youth is to be held.'
-      n: '[[w.cq-weekly-report]], Jan. 22, 1960, iii.'
-- add:
-    entry:
-      id: cal.1960-04-13.economy
-      when: 'Apr. 13–16'
-      date: '1960-04-13'
-      thread: economy
-      place: white-sulphur-springs
-      c: 'The American Public Relations Association is to hold its convention at the Greenbrier, White Sulphur Springs, W.Va.'
-      n: '[[w.cq-weekly-report]], Jan. 22, 1960, iii.'
+- add-words:
+    id: cal.1960-03-27.jobs-and-wages-9
+    after: end
+    words: It is listed for March 27 to April 2.
+    item: '[[w.cq-weekly-report]], Jan. 22, 1960, iii'
+- add-words:
+    id: cal.1960-04-13.press-and-broadcasting-9
+    after: end
+    words: It is listed for April 13–16.
+    item: '[[w.cq-weekly-report]], Jan. 22, 1960, iii'
 - add:
     entry:
       id: cal.1960-01-22.economy-3
@@ -1219,14 +1232,32 @@ ops:
 - add:
     entry:
       id: cal.1960-01-11.defense-5
-      when: 'Jan. 11–14'
+      when: Jan. 11–14
       date: '1960-01-11'
       thread: defense
       place: washington
-      also: [welfare]
-      c: 'Veterans'' bills introduced, as CQ lists them. Jan. 11: Kowalski, HR 9500, motorized wheelchairs for veterans who lost both legs; Morris, HR 9506, World War I pensions at Spanish War rates; O''Konski, HR 9509, on service life insurance, and HR 9510, pensions for survivors of the disabled. Jan. 13: Denton, HR 9572, and Hogan, HR 9575, World War I pensions; Teague, by request, HR 9590 to 9594: hospital ratings, a veterans'' appeals court, awards to former prisoners, multiple sclerosis as service-connected, and compensation with pension; Teague, HR 9601, veterans'' home loans to 1965. Jan. 14: Devine, HR 9632, a Court of Veterans'' Appeals; Mitchell, HR 9634, and Sisk, HR 9640, the loan extension; Price, HR 9637, the pensions bill.'
-      n: '[[w.cq-weekly-report]], Jan. 22, 1960, 125–126. Names: Kowalski, Morris, O''Konski, Denton, Hogan, Teague, Devine, Mitchell, Sisk, Price.'
-      tags: ['name:kowalski-frank', 'name:morris-thomas-g', 'name:okonski-alvin-e', 'name:denton-winfield-k', 'name:earl-hogan', 'name:teague-olin-e', 'name:devine-samuel-l', 'name:erwin-mitchell', 'name:sisk-bernice-f', 'name:melvin-price']
+      also:
+      - welfare
+      c: 'Veterans'' bills introduced, as CQ lists them. Jan. 11: Kowalski, HR 9500, motorized wheelchairs for veterans
+        who lost both legs; Morris, HR 9506, World War I pensions at Spanish War rates; O''Konski, HR 9509, on service
+        life insurance, and HR 9510, pensions for survivors of the disabled. Jan. 13: Denton, HR 9572, and Hogan,
+        HR 9575, World War I pensions; Teague, by request, HR 9590 to 9594: hospital ratings, a veterans'' appeals
+        court, awards to former prisoners, multiple sclerosis as service-connected, and compensation with pension.
+        Jan. 14: Devine, HR 9632, a Court of Veterans'' Appeals; Mitchell, HR 9634, and Sisk, HR 9640, the loan
+        extension; Price, HR 9637, the pensions bill.'
+      n: '[[w.cq-weekly-report]], Jan. 22, 1960, 125–126. Names: Kowalski, Morris, O''Konski, Denton, Hogan, Teague,
+        Devine, Mitchell, Sisk, Price.'
+      tags:
+      - name:kowalski-frank
+      - name:morris-thomas-g
+      - name:okonski-alvin-e
+      - name:denton-winfield-k
+      - name:earl-hogan
+      - name:teague-olin-e
+      - name:devine-samuel-l
+      - name:erwin-mitchell
+      - name:sisk-bernice-f
+      - name:melvin-price
 - add:
     entry:
       id: cal.1960-01-11.congress-22
@@ -1240,15 +1271,27 @@ ops:
       tags: ['name:brooks-overton', 'name:baring-walter-s-jr', 'name:kefauver-estes', 'name:johnson-lyndon-b', 'name:rains-albert-m', 'ok:name-untagged']
 - add:
     entry:
-      id: cal.1960-01-11.civil-rights-bill
-      when: 'Jan. 11–14'
-      date: '1960-01-11'
+      id: cal.1960-01-14.civil-rights-bill-3
+      when: Jan. 14
+      date: '1960-01-14'
       thread: civil-rights-bill
       place: washington
-      also: [voting-rights]
-      c: 'Civil rights and election bills introduced, as CQ lists them. Jan. 11: Javits, S 2782 to 2786: more protection of the federal vote; federal registrars appointed by the President; lynching; preservation of election records; U.S. intervention in equal protection cases. Jan. 14: Humphrey, Hart, McNamara and Douglas, S 2814, the right to register for federal elections; Neuberger, S 2823, federal help for campaign costs with disclosure and pamphlets.'
-      n: '[[w.cq-weekly-report]], Jan. 22, 1960, 126. Names: Javits, Humphrey, Hart, McNamara, Douglas, Neuberger.'
-      tags: ['name:javits-jacob-k', 'name:humphrey-hubert-h', 'name:hart-philip-a', 'name:mcnamara-patrick-v', 'name:douglas-paul-h', 'name:richard-l-neuberger']
+      also:
+      - voting-rights
+      c: 'Civil rights and election bills introduced, as CQ lists them: Humphrey, Hart, McNamara and Douglas, S
+        2814, the right to register for federal elections; Neuberger, S 2823, federal help for campaign costs with
+        disclosure and pamphlets.'
+      n: '[[w.cq-weekly-report]], Jan. 22, 1960, 126. Names: Humphrey, Hart, McNamara, Douglas, Neuberger.'
+      tags:
+      - name:humphrey-hubert-h
+      - name:hart-philip-a
+      - name:mcnamara-patrick-v
+      - name:douglas-paul-h
+      - name:richard-l-neuberger
+- cite:
+    id: cal.1960-01-11.voting-rights-9
+    item: '[[w.cq-weekly-report]], Jan. 22, 1960, 126'
+    'on': Javits introduces five civil rights bills
 - add:
     entry:
       id: cal.1960-01-11.congress-5
@@ -1262,13 +1305,36 @@ ops:
 - add:
     entry:
       id: cal.1960-01-11.congress-6
-      when: 'Jan. 11–14'
+      when: Jan. 11–14
       date: '1960-01-11'
       thread: congress
       place: washington
-      c: 'House bills and resolutions on Congress and elections, as CQ lists them. Jan. 11: Chamberlain, HR 9487, a free Capitol guide service. Jan. 12: Chamberlain, H J Res 545, on the House''s office machines; Inouye, H J Res 546, a 50-star flag to Hawaii''s Senators and Representative. Jan. 13: Karth, HR 9578, to let federal employees take part in politics; Monagan, HR 9584 and H J Res 547, qualifications for President and Vice President; Mills, H Res 417, electing George Shipley to Appropriations, agreed; McCormack, H Res 418, on the press gallery''s assistant superintendent, agreed. Jan. 14: Patman, H Res 419, funds for the Small Business committee.'
-      n: '[[w.cq-weekly-report]], Jan. 22, 1960, 126–127. Names: Chamberlain, Inouye, Karth, Monagan, Mills, McCormack, Patman.'
-      tags: ['name:chamberlain-charles-e', 'name:inouye-daniel-k', 'name:karth-joseph-e', 'name:monagan-john-s', 'name:mills-wilbur-d', 'name:mccormack-john-w', 'name:patman-wright']
+      c: 'House bills and resolutions on Congress and elections, as CQ lists them. Jan. 11: Chamberlain, HR 9487,
+        a free Capitol guide service. Jan. 12: Chamberlain, H J Res 545, on the House''s office machines; Inouye,
+        H J Res 546, a 50-star flag to Hawaii''s Senators and Representative. Jan. 13: Karth, HR 9578, to let federal
+        employees take part in politics; Monagan, HR 9584 and H J Res 547, qualifications for President and Vice
+        President; McCormack, H Res 418, on the press gallery''s assistant superintendent, agreed. Jan. 14: Patman,
+        H Res 419, funds for the Small Business committee.'
+      n: '[[w.cq-weekly-report]], Jan. 22, 1960, 126–127. Names: Chamberlain, Inouye, Karth, Monagan, McCormack,
+        Patman.'
+      tags:
+      - name:chamberlain-charles-e
+      - name:inouye-daniel-k
+      - name:karth-joseph-e
+      - name:monagan-john-s
+      - name:mccormack-john-w
+      - name:patman-wright
+- add-words:
+    id: cal.1960-01-13.congress-9
+    after: end
+    words: Mills offers H Res 417 to elect him, and it is agreed to.
+    item: '[[w.cq-weekly-report]], Jan. 22, 1960, 127'
+- names:
+    id: cal.1960-01-13.congress-9
+    add:
+    - Mills
+    tags:
+    - name:mills-wilbur-d
 - add:
     entry:
       id: cal.1960-01-11.congress-7
@@ -1408,4 +1474,8 @@ ops:
 - cite: {id: cal.1960-01-18.soviet-union-3, item: '[[w.cq-weekly-report]], Jan. 22, 1960, 133', on: 'Allen Dulles, Director of Central Intelligence, gives a long report to the Senate Foreign Relations Committee in a closed session of two hours and fifty minutes, reviewing developments and Soviet strength in every part of the world.'}
 - add-words: {id: cal.1960-01-18.congress, after: end, words: 'CQ has him say that Dulles did not "gloss over the hard facts of life, like some have done in their public statements."', item: '[[w.cq-weekly-report]], Jan. 22, 1960, 133'}
 - cite: {id: cal.1960-03-22.europe-and-the-alliance, item: '[[w.cq-weekly-report]], Jan. 22, 1960, iii', on: 'His visit and the ministerial conference are listed for Mar. 22–24.'}
-- cite: {id: cal.1960-02-02.press-and-broadcasting, item: '[[w.cq-weekly-report]], Jan. 22, 1960, iii', on: 'The postal operations subcommittee of the House Post Office and Civil Service Committee is to hold a hearing on codes of the movie and publishing industries.'}
+- cite:
+    id: cal.1960-02-02.press-and-broadcasting
+    item: '[[w.cq-weekly-report]], Jan. 22, 1960, iii'
+    'on': The postal operations subcommittee of the House Post Office and Civil Service Committee is to hold a hearing
+      on codes of the movie and publishing industries.

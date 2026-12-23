@@ -811,7 +811,8 @@ entries:
   - id: cal.1960-01-01.congress-7
     when: By Jan. 1
     date: '1960-01-01'
-    thread: congress
+    thread: atomic-power
+    also: [congress]
     c: 'CQ: Joint Atomic Energy Democrats remain at odds with the Administration and the Budget Bureau on the pace of economic nuclear power, the Commission preferring subsidies to private builders, the Democrats federal demonstration reactors; another clash is due on the construction authorization.{1} Rising costs have dampened private industry''s early enthusiasm; faster progress will need subsidies or Commission-built reactors.{2}'
     n: '[[w.cq-weekly-report]], Jan. 1, 1960, 8. Check: the day.'
     src:
@@ -1190,8 +1191,17 @@ entries:
     when: By Jan. 1
     date: '1960-01-01'
     thread: governors
-    c: 'CQ''s list of governors: 34 Democrats, 16 Republicans; 27 governorships to be filled in 1960, Maine''s by special election; Delaware, Florida, Indiana, Missouri, North Carolina and West Virginia''s governors barred from succeeding themselves.'
-    n: '[[w.cq-weekly-report]], Jan. 1, 1960, 36. Check: the day.'
+    c: 'CQ''s list of governors: 34 Democrats, 16 Republicans; 27 governorships to be filled in 1960, Maine''s by special election;{2} Delaware, Florida, Indiana, Missouri, North Carolina and West Virginia''s governors barred from succeeding themselves.{3} On Jan. 8 CQ adds Patterson of Alabama, Vandiver of Georgia, Long of Louisiana, Edmondson of Oklahoma, Lawrence of Pennsylvania, Hollings of South Carolina, Ellington of Tennessee and Almond of Virginia to those barred.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Jan. 1, 1960, 36. [[w.cq-weekly-report]], Jan. 8, 1960, 45. [[w.cq-weekly-report]], Jan. 8, 1960, 45 (Boggs, Collins, Handley, Blair, Hodges and Underwood). [[w.cq-weekly-report]], Jan. 8, 1960, 59. Check: the day.'
+    src:
+      c: 4b3ce350
+      rows:
+        - 'w.cq-weekly-report Jan. 1, 1960, 36: 2, 3'
+        - 'w.cq-weekly-report Jan. 8, 1960, 45: 2, 3'
+        - 'w.cq-weekly-report Jan. 8, 1960, 59: 3, 4'
   - id: cal.1960-01-01.state-legislatures
     when: By Jan. 1
     date: '1960-01-01'
@@ -1220,6 +1230,21 @@ entries:
     thread: farm
     c: Farm balance sheet, in CQ's fact sheet on agriculture. Farm assets, debts and equities rose in 1959, the rising value of farm real estate accounting for more than half the increase. On Jan. 1, 1960, estimated farm assets were $208.2 billion, up 2.5 percent from $203.1 billion a year earlier; real estate debt was $12.0 billion; debt to the Commodity Credit Corporation fell 44 percent, to $1.4 billion, and debt to other institutions rose 11.6 percent, to $10.6 billion; and equities were $184.2 billion.
     n: '[[w.cq-weekly-report]], Jan. 1, 1960, 15. Check: the Jan. 1 figures are the Department of Agriculture''s estimates.'
+  - id: cal.1960-01-01.economy-10
+    when: Jan. 1
+    date: '1960-01-01'
+    thread: economy
+    c: Commerce Secretary Mueller, in his annual forecast, expects economic growth in 1960 to surpass that of the record year 1959, with gross national product about $500 billion, $22 billion above the preliminary 1959 estimate; he puts 1959's at 8 percent above 1958.
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 44. Names: Mueller.'
+    tags: [name:mueller-frederick-h]
+  - id: cal.1960-01-01.republican-party
+    when: Jan. 1
+    date: '1960-01-01'
+    thread: republican-party
+    also: [elections-1960-nixon, elections-1960]
+    c: The Associated Press reports that Nixon favors keeping Senator Morton as Republican National Chairman through the campaign, pleased with his organizing since he took the post on April 11, 1959.
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 58. Names: Nixon, Morton.'
+    tags: [name:nixon-richard-m, name:morton-thruston-b]
   - id: cal.1960-01-02.comecon
     when: Jan. 2
     date: '1960-01-02'
@@ -1726,6 +1751,18 @@ entries:
     c: The dance halls of Vientiane are full until dawn on New Year's Eve, resigning ministers beside likely ones in good humour. As another sign that this little palace revolution is peaceful, as the dispatch calls it, former Prime Minister Phoui Sananikone, with Gen. Sounthone Pathammavong, goes to the royal palace to wish the King a happy new year.
     n: '*Le Monde*, Jan. 3–4, 1960 (a dispatch of Jan. 2, A.F.P., A.P.; typed copy, [file p. 7](https://weburn.kb.se/handskrifter/555/004351555,7000005.pdf#page=7); Hammarskjöld papers, Royal Library, Stockholm). See [[cal.1960-01-02.laos-19]]. Names: Phoui, Sounthone.'
     tags: [name:phoui-sananikone, name:sounthone, a:place:vientiane]
+  - id: cal.1960-01-02.elections-1960-kennedy
+    when: Jan. 2
+    date: '1960-01-02'
+    thread: elections-1960-kennedy
+    also: [elections-1960, democratic-party, elections-1960-primaries]
+    c: Senator Kennedy announces for the Presidency, saying his candidacy rests on the conviction that he can win both the nomination and the election. Any Democratic aspirant, he says, should be willing to submit to primaries; he will file for New Hampshire's of March 8; Stevenson, he says later, is excepted. He will not accept the Vice Presidency "under any circumstances," and does not expect a deadlocked convention.{1} He says he has toured every State in the past three and a half years, and will announce his plans for other primaries as their filing dates near.{2}
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 58. Names: Kennedy, Stevenson.'
+    src:
+      c: 0099f9c0
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 58: 1, 2'
+    tags: [name:kennedy-john-f, name:stevenson-adlai-e, state:ma, state:nh]
   - id: cal.1960-01-03.testing
     when: Jan. 3
     date: '1960-01-03'
@@ -2101,8 +2138,13 @@ entries:
     date: '1960-01-03'
     thread: latin-america
     also: [republican-party-congress, cuba]
-    c: Hosmer, Republican of California, says he will introduce a resolution that the United States reaffirm the Monroe Doctrine and tell the Communists to keep their hands off Latin America, and that he has written the President asking his support.
-    n: '[FRUS 1958–60, VI, doc. 420](https://history.state.gov/historicaldocuments/frus1958-60v06/d420) (Belk''s question 4; n.2, the letter not identified). Names: Hosmer. Check: where and in what form Hosmer said it.'
+    c: Hosmer, Republican of California, says he will introduce a resolution that the United States reaffirm the Monroe Doctrine and tell the Communists to keep their hands off Latin America, and that he has written the President asking his support.{1} CQ has him say the joint resolution would authorize "immediate individual or collective self-defense action by the American nations" against subversion by international communism anywhere in the Americas.{2} He is to introduce it early in 1960.{3}
+    n: '[FRUS 1958–60, VI, doc. 420](https://history.state.gov/historicaldocuments/frus1958-60v06/d420) (Belk''s question 4; n.2, the letter not identified). [[w.cq-weekly-report]], Jan. 8, 1960, 57. Names: Hosmer. Check: where and in what form Hosmer said it.'
+    src:
+      c: cba8ad25
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d420: 1'
+        - 'w.cq-weekly-report Jan. 8, 1960, 57: 1, 2, 3'
     tags: [name:hosmer-craig, state:ca, a:place:california, a:polity:us]
   - id: cal.1960-01-03.laos-5
     when: Jan. 3
@@ -2281,6 +2323,14 @@ entries:
     thread: france
     c: The law on aid to private education is promulgated.
     n: '[[w.gaulle-lettres-notes-et-carnets]], 472. Made public: [[w.gaulle-lettres-notes-et-carnets]] (1985). Check: the day, set against that of the signature.'
+  - id: cal.1960-01-03.congress-powell
+    when: Jan. 3
+    date: '1960-01-03'
+    thread: congress-powell
+    also: [crime-and-hijacking, congress]
+    c: Representative Powell, Democrat of New York, says that from Jan. 18 he will put into the Congressional Record, one a week, the names of white numbers operators running games in Harlem unhindered by the police, who, he says, raid only Negroes' games.
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 59. Names: Powell.'
+    tags: [name:powell-adam-clayton-jr, state:ny]
   - id: cal.1960-01-04.comecon
     when: Jan. 4
     date: '1960-01-04'
@@ -2431,12 +2481,13 @@ entries:
     place: washington
     thread: britain
     c: Gaitskell, Labour leader, confers at the State Department on Jan. 4 with Under Secretary of State Merchant on the coming summit and other foreign-policy questions.{1} His visit to the United States and the West Indies runs Jan. 2–25, as listed.{2}
-    n: '"Gaici Ke''er tongmai Qian Te huitan" 盖茨克尔同麦钱特会谈 ("Gaitskell Talks with Merchant"), [[w.cankao-xiaoxi]], [Jan. 7, 1960, 2](https://cn.govopendata.com/cankaoxiaoxi/1960/01/07/2/). [[w.cq-weekly-report]], Jan. 1, 1960, ii. Names: Gaitskell, Merchant.'
+    n: '"Gaici Ke''er tongmai Qian Te huitan" 盖茨克尔同麦钱特会谈 ("Gaitskell Talks with Merchant"), [[w.cankao-xiaoxi]], [Jan. 7, 1960, 2](https://cn.govopendata.com/cankaoxiaoxi/1960/01/07/2/). [[w.cq-weekly-report]], Jan. 1, 1960, ii. [[w.cq-weekly-report]], Jan. 8, 1960, ii (the visit, listed for Jan. 9–25). Check: CQ, Jan. 8, 1960, ii, lists the visit for Jan. 9–25. Names: Gaitskell, Merchant.'
     src:
       c: 2b8abf95
       rows:
         - 'https://cn.govopendata.com/cankaoxiaoxi/1960/01/07/2/: 1'
         - 'w.cq-weekly-report Jan. 1, 1960, ii: 2'
+        - 'w.cq-weekly-report Jan. 8, 1960, ii: 1, 2'
     tags: [name:gaitskell-hugh, name:merchant-livingston-t]
   - id: cal.1960-01-04.europe-and-the-alliance
     when: Jan. 4
@@ -2525,8 +2576,16 @@ entries:
     place: washington
     thread: steel
     also: [labor-disputes]
-    c: 'Labor Secretary Mitchell announces on Jan. 4 that the United Steelworkers and the steel industry have "voluntarily" accepted the terms he and Vice President Nixon proposed, ending the eight-month steel dispute. AFP: the settlement means higher steel prices, a personal defeat for Eisenhower, who said it should not feed inflation, and a trump card for Nixon in the campaign. Cooper, for the companies, says the compromise costs more than they had meant to offer; unofficial reports from Pittsburgh give 39 cents an hour over 30 months, against the 30 cents offered before; the companies appear to yield on changing work rules, which the union fought.'
-    n: '"Miqi''er xuanbu Mei gangtie tanpan dacheng xieyi" 密契尔宣布美钢铁谈判达成协议 ("Mitchell Announces Agreement in American Steel Talks"), [[w.cankao-xiaoxi]], [Jan. 7, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/01/07/3/). Names: Mitchell, Nixon, Eisenhower.'
+    c: 'Labor Secretary Mitchell announces on Jan. 4 that the United Steelworkers and the steel industry have "voluntarily" accepted the terms he and Vice President Nixon proposed, ending the eight-month steel dispute.{2} AFP: the settlement means higher steel prices, a personal defeat for Eisenhower, who said it should not feed inflation, and a trump card for Nixon in the campaign. Cooper, for the companies, says the compromise costs more than they had meant to offer; unofficial reports from Pittsburgh give 39 cents an hour over 30 months, against the 30 cents offered before; the companies appear to yield on changing work rules, which the union fought.{3} Nixon and Mitchell had been meeting secretly with union and management negotiators and are widely credited with an important part in the settlement.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '"Miqi''er xuanbu Mei gangtie tanpan dacheng xieyi" 密契尔宣布美钢铁谈判达成协议 ("Mitchell Announces Agreement in American Steel Talks"), [[w.cankao-xiaoxi]], [Jan. 7, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/01/07/3/). [[w.cq-weekly-report]], Jan. 8, 1960, 42. Names: Mitchell, Nixon, Eisenhower.'
+    src:
+      c: 36dfcada
+      rows:
+        - 'https://cn.govopendata.com/cankaoxiaoxi/1960/01/07/3/: 2, 3'
+        - 'w.cq-weekly-report Jan. 8, 1960, 42: 2, 4'
     tags: [name:eisenhower-dwight-d, name:mitchell-james-p, name:nixon-richard-m, name:cooper-chester-l, a:place:pittsburgh]
   - id: cal.1960-01-04.economy
     when: Jan. 4
@@ -2961,8 +3020,16 @@ entries:
     place: washington
     thread: foreign-aid
     also: [program]
-    c: 'Secretary of State Herter presents to Congress the State Department''s plan, asked by Congress at the end of 1959, for a center for East-West cultural and technical exchange at the University of Hawaii: an international college and an international training center, with scholarships for Asian, Pacific and American students in the first three years. Senator Fong of Hawaii releases the report; it puts the first three years'' cost at $8.3 million beyond what Hawaii can supply.'
-    n: '"Wei jiajin dui Yazhou jinxing wenhua qinlüe Mei jiang jianli ''dongxifang wenhua jishu jiaoliu zhongxin''" 为加紧对亚洲进行文化侵略美将建立“东西方文化技术交流中心” ("To Step Up Cultural Aggression in Asia, the U.S. Will Set Up an ''East-West Cultural and Technical Exchange Center''"), [[w.cankao-xiaoxi]], [Jan. 9, 1960, 4](https://cn.govopendata.com/cankaoxiaoxi/1960/01/09/4/). Check: the day; the report is a Monday''s release, Jan. 4. Names: Herter, Fong.'
+    c: 'Secretary of State Herter presents to Congress the State Department''s plan, asked by Congress at the end of 1959, for a center for East-West cultural and technical exchange at the University of Hawaii: an international college and an international training center, with scholarships for Asian, Pacific and American students in the first three years.{2} Senator Fong of Hawaii releases the report; it puts the first three years'' cost at $8.3 million beyond what Hawaii can supply.{3} The money would build a dormitory and pay two-year scholarships for 75 students from Pacific and Asian countries and 25 Americans, with grants to established scholars; the Department recommends no appropriation and says Mutual Security funds would not be available. Hawaii''s congressional delegation indicates it will back the financing in Congress.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '"Wei jiajin dui Yazhou jinxing wenhua qinlüe Mei jiang jianli ''dongxifang wenhua jishu jiaoliu zhongxin''" 为加紧对亚洲进行文化侵略美将建立“东西方文化技术交流中心” ("To Step Up Cultural Aggression in Asia, the U.S. Will Set Up an ''East-West Cultural and Technical Exchange Center''"), [[w.cankao-xiaoxi]], [Jan. 9, 1960, 4](https://cn.govopendata.com/cankaoxiaoxi/1960/01/09/4/). [[w.cq-weekly-report]], Jan. 8, 1960, 44. Check: the day; the report is a Monday''s release, Jan. 4. Names: Herter, Fong.'
+    src:
+      c: 25c97320
+      rows:
+        - 'https://cn.govopendata.com/cankaoxiaoxi/1960/01/09/4/: 2, 3'
+        - 'w.cq-weekly-report Jan. 8, 1960, 44: 2, 4'
     tags: [name:herter-christian-a, name:fong-hiram-l, a:place:hawaii]
   - id: cal.1960-01-04.space
     when: Jan. 4
@@ -3318,6 +3385,77 @@ entries:
     also: [congress]
     c: The Senate Judiciary Committee's juvenile delinquency subcommittee is to hear testimony on juvenile courts.
     n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. Check: that it took place as announced.'
+  - id: cal.1960-01-04.economy-3
+    when: Jan. 4
+    date: '1960-01-04'
+    place: washington
+    thread: economy
+    also: [defense]
+    c: The Office of Civil and Defense Mobilization announces that the program of fast tax writeoffs for defense-connected plants, begun in October 1950 and ended by law as of Dec. 31, 1959, is over; it had permitted writeoffs on $40 billion of new construction in 22,303 projects.
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 44.'
+  - id: cal.1960-01-04.elections-1960
+    when: Jan. 4
+    date: '1960-01-04'
+    thread: elections-1960
+    also: [congress]
+    c: Martin, 66, is reported to have announced that he does not plan to seek a second Senate term.
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 48, 59. Names: Martin.'
+    tags: [name:thomas-e-martin, state:ia]
+  - id: cal.1960-01-04.soviet-union-4
+    when: Jan. 4
+    date: '1960-01-04'
+    thread: soviet-union
+    also: [congress]
+    c: A special Senate subcommittee of Moss, Gruening and Muskie, from a month's tour of the Soviet Union in October 1959, reports that by 1975 the Soviet Union could overtake the United States in electric power; it urges full development of American water resources and more Federal transmission lines.{1} Above all, they say, water "wasting into the seas" should be developed. The Soviet Union is still behind but catching up; it means to develop its rivers, with three times the hydroelectric potential of the United States, has an 80,000-mile inland waterway linking the four seas of European Russia and is building more dams than the United States.{2}
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 56–57. Names: Moss, Gruening, Muskie.'
+    src:
+      c: ecedd453
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 56–57: 1, 2'
+    tags: [name:moss-frank-e, name:gruening-ernest, name:muskie-edmund-s]
+  - id: cal.1960-01-04.elections-1960-rockefeller-2
+    when: Jan. 4
+    date: '1960-01-04'
+    thread: elections-1960-rockefeller
+    also: [elections-1960, republican-party]
+    c: Asked at a press conference whether he would accept a draft, Rockefeller says "There have been a lot of drafts in this country"; he will go on traveling, expects to head the 192-man New York delegation, and will not say whether it will back Nixon or him as favorite son. His campaign staff of 70 or more has been kept.{1} His associates say the staff will help with his duties as governor and his speeches.{2}
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 58. Names: Rockefeller, Nixon.'
+    src:
+      c: 79e90dc2
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 58: 1, 2'
+    tags: [name:rockefeller-nelson, name:nixon-richard-m, state:ny]
+  - id: cal.1960-01-04.republican-party
+    when: Jan. 4
+    date: '1960-01-04'
+    thread: republican-party
+    also: [elections-1960-rockefeller, elections-1960]
+    c: Senator Javits, a declared Rockefeller supporter, opening a foreign policy speech, says Rockefeller's withdrawal requires full debate of platform and policy in the party, which will bear on Nixon's campaign and his Democratic opponent's.{1} The party's new leadership, Javits says, must be of the "highest caliber" to face the economic struggle between the Communist bloc and the free world.{2}
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 58. Names: Javits, Rockefeller, Nixon.'
+    src:
+      c: 959ee530
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 58: 1, 2'
+    tags: [name:javits-jacob-k, name:rockefeller-nelson, name:nixon-richard-m]
+  - id: cal.1960-01-04.democratic-party
+    when: Jan. 4
+    date: '1960-01-04'
+    thread: democratic-party
+    also: [congress, elections-1960]
+    c: Americans for Democratic Action issue a five-point program and warn Democratic leaders that they must "perform better" than in 1959 or be "fatally handicapped" in November; its chairman, Samuel H. Beer, says appeasement and compromise have profited only conservatives, and "Richard Nixon specifically."
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 60. Names: Beer, Nixon.'
+    tags: [name:samuel-h-beer, name:nixon-richard-m]
+  - id: cal.1960-01-04.congress
+    when: Jan. 4
+    date: '1960-01-04'
+    thread: congress
+    also: [democratic-party, school-aid, jobs-and-wages, economy, civil-rights-bill, poverty, foreign-aid]
+    c: 'The ADA asks for a budget big enough for national needs, the Murray-Metcalf school aid bill, civil rights with Federal registrars and Attorney General suits for desegregation, a $1.25 minimum wage, medical care for the aged under social security, and an International Development Association.{1} On the budget: the smallest, "shorn of waste," that meets the most pressing needs, several billion above recent ones and balanceable at that level; tax "loopholes" closed, dividends and interest withheld on, enforcement tightened. On schools: the Murray–Metcalf bill (S. 2, H.R. 22), about $4 billion a year in full operation, McNamara''s S. 8 an emergency stop-gap; 100,000 federal scholarships; the Defense Education Act''s loyalty oath repealed. Also aid to districts willing to desegregate; "millions" more workers under the minimum wage; migrant farm workers under the wage and child-labor rules; the depressed areas bill (S. 722); unemployment pay standards. Abroad: $1.5 billion a year for five years for the Development Loan Fund, food surpluses used for development, no "buy American" law and no tariffs or quotas tied to wage differences.{2}'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 60.'
+    src:
+      c: 30024e9f
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 60: 1, 2'
   - id: cal.1960-01-05.vietnam-hanoi-9
     when: Jan. 5
     date: '1960-01-05'
@@ -3403,8 +3541,16 @@ entries:
     place: washington
     thread: steel
     also: [labor-disputes]
-    c: 'The United Steelworkers and eleven large steel companies sign on Jan. 5 a new contract of two and a half years: wages and benefits up 39 cents an hour, pay tied to living costs, the companies'' work-rules proposal sent to a joint committee without binding force, and a "special labor peace committee" of labor, management and public members to seek ways to avoid strikes, as McDonald says. The agreement comes after mediation by Nixon and Mitchell and ends the strike begun July 15.'
-    n: '"Meiguo gangtie gongren douzheng huode shengli" 美国钢铁工人斗争获得胜利 ("American Steelworkers'' Struggle Wins"), [[w.renmin-ribao]], [Jan. 7, 1960, 6](https://cn.govopendata.com/renminribao/1960/01/07/6/). See also the *Cankao xiaoxi* item of Jan. 7 at 3 (the signing, Cooper and McDonald, Mitchell present). Names: McDonald, Nixon, Mitchell.'
+    c: 'The United Steelworkers and eleven large steel companies sign on Jan. 5 a new contract of two and a half years: wages and benefits up 39 cents an hour, pay tied to living costs, the companies'' work-rules proposal sent to a joint committee without binding force, and a "special labor peace committee" of labor, management and public members to seek ways to avoid strikes, as McDonald says.{2} The agreement comes after mediation by Nixon and Mitchell and ends the strike begun July 15.{3} By its terms, with 3 cents of living-cost pay due at once and no more before July 1, then at most 3 cents in each of the next two years, the increase comes to 39 or 40 cents; management bears the full cost of insurance; minimum monthly pension credits rise to $2.50 for each year worked before Jan. 1 and $2.60 after, for up to 40 years; the work-rules committee is to recommend changes by Nov. 30, 1960. The terms are reportedly more favorable to the union.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '"Meiguo gangtie gongren douzheng huode shengli" 美国钢铁工人斗争获得胜利 ("American Steelworkers'' Struggle Wins"), [[w.renmin-ribao]], [Jan. 7, 1960, 6](https://cn.govopendata.com/renminribao/1960/01/07/6/). See also the *Cankao xiaoxi* item of Jan. 7 at 3 (the signing, Cooper and McDonald, Mitchell present). [[w.cq-weekly-report]], Jan. 8, 1960, 42. Names: McDonald, Nixon, Mitchell.'
+    src:
+      c: 47d4297c
+      rows:
+        - 'https://cn.govopendata.com/renminribao/1960/01/07/6/: 2, 3'
+        - 'w.cq-weekly-report Jan. 8, 1960, 42: 2, 4'
     tags: [name:mcdonald-david-l, name:nixon-richard-m, name:mitchell-james-p]
   - id: cal.1960-01-05.jewish-diaspora-2
     when: Jan. 5
@@ -3940,8 +4086,16 @@ entries:
     date: '1960-01-05'
     place: chicago
     thread: latin-america
-    c: Stevenson says at Chicago that he will begin on Feb. 9 a two-month tour of eleven Central and South American countries, with former Senator Benton and Smith of New York University; Mexico, Costa Rica, Panama, Colombia, Ecuador, Peru, Chile, Argentina, Uruguay, Brazil and Venezuela, and perhaps Bolivia.
-    n: '"Aisenhaoweier xiayue jiang fang Nanmei siguo" 艾森豪威尔下月将访南美四国 ("Eisenhower to visit four South American countries next month"), [[w.cankao-xiaoxi]], [Jan. 8, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/3/). Names: Stevenson.'
+    c: Stevenson says at Chicago that he will begin on Feb. 9 a two-month tour of eleven Central and South American countries, with former Senator Benton and Smith of New York University;{2} Mexico, Costa Rica, Panama, Colombia, Ecuador, Peru, Chile, Argentina, Uruguay, Brazil and Venezuela, and perhaps Bolivia.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '"Aisenhaoweier xiayue jiang fang Nanmei siguo" 艾森豪威尔下月将访南美四国 ("Eisenhower to visit four South American countries next month"), [[w.cankao-xiaoxi]], [Jan. 8, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/3/). [[w.cq-weekly-report]], Jan. 8, 1960, 44. Check: CQ, Jan. 8, 1960, 44, dates Stevenson''s announcement Jan. 4. Names: Stevenson.'
+    src:
+      c: 391f8abd
+      rows:
+        - 'https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/3/: 2, 3'
+        - 'w.cq-weekly-report Jan. 8, 1960, 44: 2'
     tags: [name:stevenson-adlai-e, state:il, city:chicago, a:place:chicago, a:place:new-york-city, a:polity:mx, a:polity:cr, a:polity:pa, a:polity:co, a:polity:ec, a:polity:pe, a:polity:cl, a:polity:ar, a:polity:uy, a:polity:br, a:polity:ve, a:polity:bo]
   - id: cal.1960-01-05.economy
     when: Jan. 5
@@ -4400,24 +4554,110 @@ entries:
     thread: farm
     c: The National Council of Farmer Cooperatives is to hold its thirty-first annual meeting at the Biltmore Hotel, Atlanta.
     n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. Check: that it took place as announced.'
+  - id: cal.1960-01-05.space
+    when: Jan. 5
+    date: '1960-01-05'
+    thread: space
+    also: [soviet-union, congress]
+    c: Rep. Anfuso, chairman of the House Science and Astronautics subcommittee on international cooperation, announces that the Soviet government has told him it is willing to make a bilateral agreement with the United States on peaceful uses of outer space; he had written Khrushchev and Eisenhower proposing that the two pool their information to speed space research, and has no reply yet from Eisenhower.
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 44. Names: Anfuso, Khrushchev, Eisenhower.'
+    tags: [name:anfuso-victor-l, name:khrushchev-nikita-s, name:eisenhower-dwight-d]
+  - id: cal.1960-01-05.congress
+    when: Jan. 5
+    date: '1960-01-05'
+    place: washington
+    thread: congress
+    c: 'The new $2 million electric subway between the New Senate Office Building and the Capitol is formally dedicated: four 18-passenger cars make the 1,000-foot run in 52 seconds.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 44.'
+  - id: cal.1960-01-05.soviet-union-4
+    when: Jan. 5
+    date: '1960-01-05'
+    thread: soviet-union
+    also: [congress]
+    c: 'Senator Bennett, Republican of Utah, on the report on Soviet power: "We are not only far ahead (in power production), but are actually widening the gap"; its authors, he says, wish to push the country far down the road to nationalized transmission.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 57. Names: Bennett.'
+    tags: [name:bennett-wallace-f]
+  - id: cal.1960-01-05.press-and-broadcasting
+    when: Jan. 5
+    date: '1960-01-05'
+    thread: press-and-broadcasting
+    also: [congress]
+    c: The Senate Judiciary subcommittee on constitutional rights approves a revised freedom of information bill by its chairman, Hennings, which would set "a precise standard" for what agencies must make public and may keep confidential, exempting information given them voluntarily in confidence.{1} Information of limited public interest need not be printed in the Federal Register if otherwise available to those interested.{2} Hennings says it is "carefully tailored to make available the maximum information reasonably possible" while protecting national security and the individual's traditionally recognized rights of privacy.{3}
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 57. Names: Hennings.'
+    src:
+      c: 7d15f698
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 57: 1, 2, 3'
+    tags: [name:hennings-thomas-c-jr]
+  - id: cal.1960-01-05.press-and-broadcasting-2
+    when: Jan. 5
+    date: '1960-01-05'
+    thread: press-and-broadcasting
+    also: [congress]
+    c: Oren Harris, chairman of the House Legislative Oversight subcommittee, says Attorney General Rogers's proposal on payola does not "satisfy the requirements" and the law should reach everyone involved; Rogers, reporting on Dec. 31, would make it a crime for station employees and let the FCC suspend or put stations on probation.
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 56. Names: Harris, Rogers.'
+    tags: [name:harris-oren, name:rogers-william-p]
+  - id: cal.1960-01-05.press-and-broadcasting-3
+    when: Jan. 5
+    date: '1960-01-05'
+    thread: press-and-broadcasting
+    c: The Federal Communications Commission resumes its hearings on broadcasting practices, begun in December; Rod Serling charges sponsors with "ludicrous and timorous" interference with his plays, and Peter W. Allport of the national advertisers answers that they must be reasonably certain of value for their money.
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 56. Names: Serling, Allport.'
+    tags: [name:rod-serling, name:peter-w-allport]
+  - id: cal.1960-01-05.elections-1960-primaries
+    when: Jan. 5
+    date: '1960-01-05'
+    thread: elections-1960-primaries
+    also: [elections-1960, elections-1960-kennedy, democratic-party]
+    c: Governor DiSalle announces he will enter the Ohio primary as a favorite son pledged to Kennedy, which assures Kennedy most of the State's 64 votes; his delegates, he says, will stay with Kennedy until he is nominated or withdraws.
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 58. Names: DiSalle, Kennedy.'
+    tags: [name:disalle-michael-v, name:kennedy-john-f, state:oh]
+  - id: cal.1960-01-05.elections-1960-primaries-2
+    when: Jan. 5
+    date: '1960-01-05'
+    thread: elections-1960-primaries
+    also: [elections-1960, democratic-party]
+    c: Philleo Nash, lieutenant governor of Wisconsin, says he will support Humphrey, the only candidate yet announced for the April 5 primary.
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 58. CQ prints "Phileo." Names: Nash, Humphrey.'
+    tags: [name:nash-philleo, name:humphrey-hubert-h, state:wi]
+  - id: cal.1960-01-05.congress-powell
+    when: Jan. 5
+    date: '1960-01-05'
+    thread: congress-powell
+    also: [crime-and-hijacking]
+    c: The New York police say Powell refused them the names of the numbers operators, claiming he would rather give them from the House floor, "where I am immune from libel."{1} Powell, CQ adds, has long been on unfriendly terms with the regular Democratic party of New York City and State.{2}
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 59. Names: Powell.'
+    src:
+      c: b1155e04
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 59: 1, 2'
+    tags: [name:powell-adam-clayton-jr, state:ny]
   - id: cal.1960-01-06.congress
     when: Jan. 6
     date: '1960-01-06'
     place: washington
     thread: congress
-    c: 86th Congress, second session, convenes.{1} Senate 65 D–35 R; House 280 D–153 R, four seats vacant. Nixon presides over the Senate. Johnson and Mansfield lead the Senate Democrats, Dirksen and Kuchel the Republicans; Rayburn Speaker, McCormack majority leader, Halleck minority leader.{2} Hayden is President pro tempore; Mansfield and Kuchel are the Senate whips, Albert and Arends the House whips.{5} The Senate informs the President by resolution that Congress is in session, and swears in Brunsdale of North Dakota; the House swears in Kyl of Iowa. Rayburn, in his sixteenth year as Speaker, brings down the gavel at noon; it is his seventy-eighth birthday, and the House spends much of its three-hour session on speeches for him.{3} Neither house plans formal business before Eisenhower speaks on Jan. 7.{4}
-    n: '"Mei di 86 jie guohui di''er ci huiyi kaimu" 美第８６届国会第二次会议开幕 ("The second session of the 86th U.S. Congress opens"), [[w.cankao-xiaoxi]], [Jan. 8, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/3/) (the convening; the routine and ceremony of the first sittings). [106 Cong. Rec. 1](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt1/pdf/GPO-CRECB-1960-pt1-1-1.pdf) (1960). The Senate sat from noon to 12:24 p.m.: [Daily Digest, D3](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=1). The House sat from noon to 3 p.m.: [Daily Digest, D4](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=2). Russell Baker, "Congress Chiefs Emphasize Amity as Session Opens," [*New York Times*, Jan. 7, 1960](https://timesmachine.nytimes.com/timesmachine/1960/01/07/issue.html), at 1, 13 (the convening; Brunsdale and Kyl sworn in; the House''s birthday speeches). "Washington Proceedings," [*New York Times*, Jan. 7, 1960](https://timesmachine.nytimes.com/timesmachine/1960/01/07/issue.html), at 13 (the Senate''s resolution; Brunsdale and Kyl sworn in; the hours of the sitting). "The Man of the House: Sam Rayburn," [*New York Times*, Jan. 7, 1960](https://timesmachine.nytimes.com/timesmachine/1960/01/07/issue.html) (the gavel at noon; his sixteenth year as Speaker). [[w.cq-weekly-report]], Jan. 1, 1960, 1–4. [[w.cq-weekly-report]], Jan. 1, 1960, 1. Check: the House count, from the changes since the opening of 1959. Check: CQ, Jan. 1, 1960, 1, gives the House as 281 Democrats, 153 Republicans, 3 vacancies. To check: [[w.caro-master-of-the-senate]]; [[w.dallek-lone-star-rising]]; [[w.evans-lyndon-b-johnson]]; [[w.hardeman-rayburn]]. Names: Nixon, Johnson, Mansfield, Dirksen, Kuchel, Rayburn, McCormack, Halleck, Kyl, Hayden, Albert, Arends.'
+    c: 86th Congress, second session, convenes.{1} Senate 65 D–35 R;{6} House 280 D–153 R, four seats vacant. Nixon presides over the Senate. Johnson and Mansfield lead the Senate Democrats, Dirksen and Kuchel the Republicans; Rayburn Speaker, McCormack majority leader, Halleck minority leader.{7} Hayden is President pro tempore;{8} Mansfield and Kuchel are the Senate whips, Albert and Arends the House whips.{9} The Senate informs the President by resolution that Congress is in session, and swears in Brunsdale of North Dakota; the House swears in Kyl of Iowa.{10} Rayburn, in his sixteenth year as Speaker, brings down the gavel at noon; it is his seventy-eighth birthday, and the House spends much of its three-hour session on speeches for him.{11} Neither house plans formal business before Eisenhower speaks on Jan. 7.{4} Senator Joseph C. O'Mahoney, away since his stroke of June 19, 1959, is applauded on the floor.{12}
+    cut_from:
+      '6': '2'
+      '7': '2'
+      '8': '5'
+      '9': '5'
+      '10': '3'
+      '11': '3'
+    n: '"Mei di 86 jie guohui di''er ci huiyi kaimu" 美第８６届国会第二次会议开幕 ("The second session of the 86th U.S. Congress opens"), [[w.cankao-xiaoxi]], [Jan. 8, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/3/) (the convening; the routine and ceremony of the first sittings). [106 Cong. Rec. 1](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt1/pdf/GPO-CRECB-1960-pt1-1-1.pdf) (1960). The Senate sat from noon to 12:24 p.m.: [Daily Digest, D3](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=1). The House sat from noon to 3 p.m.: [Daily Digest, D4](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=2). Russell Baker, "Congress Chiefs Emphasize Amity as Session Opens," [*New York Times*, Jan. 7, 1960](https://timesmachine.nytimes.com/timesmachine/1960/01/07/issue.html), at 1, 13 (the convening; Brunsdale and Kyl sworn in; the House''s birthday speeches). "Washington Proceedings," [*New York Times*, Jan. 7, 1960](https://timesmachine.nytimes.com/timesmachine/1960/01/07/issue.html), at 13 (the Senate''s resolution; Brunsdale and Kyl sworn in; the hours of the sitting). "The Man of the House: Sam Rayburn," [*New York Times*, Jan. 7, 1960](https://timesmachine.nytimes.com/timesmachine/1960/01/07/issue.html) (the gavel at noon; his sixteenth year as Speaker). [[w.cq-weekly-report]], Jan. 1, 1960, 1–4. [[w.cq-weekly-report]], Jan. 1, 1960, 1. [[w.cq-weekly-report]], Jan. 8, 1960, 41. Check: the House count, from the changes since the opening of 1959. Check: CQ, Jan. 1, 1960, 1, gives the House as 281 Democrats, 153 Republicans, 3 vacancies. Check: CQ, Jan. 8, 1960, 41, counts this the start of Rayburn''s 17th year as Speaker. To check: [[w.caro-master-of-the-senate]]; [[w.dallek-lone-star-rising]]; [[w.evans-lyndon-b-johnson]]; [[w.hardeman-rayburn]]. Names: Nixon, Johnson, Mansfield, Dirksen, Kuchel, Rayburn, McCormack, Halleck, Kyl, Hayden, Albert, Arends, O''Mahoney.'
     src:
-      c: 503dc27a
+      c: 464e815c
       rows:
-        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt1/pdf/GPO-CRECB-1960-pt1-1-1.pdf: 1, 2'
+        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt1/pdf/GPO-CRECB-1960-pt1-1-1.pdf: 1, 6, 7'
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=1: 1'
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=2: 1'
-        - 'https://timesmachine.nytimes.com/timesmachine/1960/01/07/issue.html: 1, 2, 3'
+        - 'https://timesmachine.nytimes.com/timesmachine/1960/01/07/issue.html: 1, 6, 7, 10, 11'
         - 'https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/3/: 4'
-        - 'w.cq-weekly-report Jan. 1, 1960, 1–4: 1, 2'
-        - 'w.cq-weekly-report Jan. 1, 1960, 1: 5'
-    tags: [executive:1957-01-20, name:nixon-richard-m, name:johnson-lyndon-b, name:mansfield-mike, name:dirksen-everett, name:kuchel-thomas-h, name:rayburn-sam, name:mccormack-john-w, name:halleck-charles-a, name:kyl-john-h, a:place:north-dakota, a:place:iowa, name:hayden-carl, name:albert-carl, name:arends-leslie-c]
+        - 'w.cq-weekly-report Jan. 1, 1960, 1–4: 1, 6, 7'
+        - 'w.cq-weekly-report Jan. 1, 1960, 1: 8, 9'
+        - 'w.cq-weekly-report Jan. 8, 1960, 41: 1, 6, 9, 10, 12'
+    tags: [executive:1957-01-20, name:nixon-richard-m, name:johnson-lyndon-b, name:mansfield-mike, name:dirksen-everett, name:kuchel-thomas-h, name:rayburn-sam, name:mccormack-john-w, name:halleck-charles-a, name:kyl-john-h, a:place:north-dakota, a:place:iowa, name:hayden-carl, name:albert-carl, name:arends-leslie-c, name:omahoney-joseph-c]
     short: the 86th's second session
     time_range:
       - 1960-01-06T17:00Z
@@ -4573,18 +4813,21 @@ entries:
     date: '1960-01-06'
     place: washington
     thread: latin-america-trip
-    c: 'White House announces Eisenhower''s ten-day trip to Brazil, Argentina, Chile and Uruguay, with Mrs. Eisenhower: Brazil Feb. 23–26, Argentina Feb. 26–29, Chile Feb. 29–Mar. 2, Uruguay Mar. 2–3, with stops at Ramey Air Force Base, Puerto Rico.{2} Milton Eisenhower, Herter, Rubottom and five members of the National Advisory Committee on Inter-American Affairs (Donnelly, Holland, Knight, Meyer and Munro) will go.{3} The trip is to "publicly reflect" his "deep interest in all the countries of the New World." Hagerty: the Puerto Rico stops are to refuel and rest; the President may stay overnight at Ramey but will not go into San Juan.{4}'
+    c: 'White House announces Eisenhower''s ten-day trip to Brazil, Argentina, Chile and Uruguay, with Mrs. Eisenhower: Brazil Feb. 23–26, Argentina Feb. 26–29, Chile Feb. 29–Mar. 2, Uruguay Mar. 2–3, with stops at Ramey Air Force Base, Puerto Rico.{2} Milton Eisenhower, Herter, Rubottom and five members of the National Advisory Committee on Inter-American Affairs (Donnelly, Holland, Knight, Meyer and Munro) will go.{3} The trip is to "publicly reflect" his "deep interest in all the countries of the New World."{5} Hagerty: the Puerto Rico stops are to refuel and rest; the President may stay overnight at Ramey but will not go into San Juan.{6}'
     cut_from:
       '2': '1'
       '3': '1'
       '4': '1'
-    n: '"Aisenhaoweier jiang fang Nanmei" 艾森豪威尔将访南美 ("Eisenhower to visit South America"), [[w.renmin-ribao]], [Jan. 8, 1960, 6](https://cn.govopendata.com/renminribao/1960/01/08/6/) (the announcement by Hagerty; the dates; the countries; the purpose). "Aisenhaoweier xiayue jiang fang Nanmei siguo" 艾森豪威尔下月将访南美四国 ("Eisenhower to visit four South American countries next month"), [[w.cankao-xiaoxi]], [Jan. 8, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/3/) (the announcement, the dates and the countries; the President''s words on the purpose; Herter and the committee''s members). E. W. Kenworthy, "President Weighs Stops in Far East After Soviet Trip," [*New York Times*, Jan. 7, 1960](https://timesmachine.nytimes.com/timesmachine/1960/01/07/issue.html), at 1, 4. "Washington Proceedings," [*New York Times*, Jan. 7, 1960](https://timesmachine.nytimes.com/timesmachine/1960/01/07/issue.html), at 13. Names: Dwight D. Eisenhower, Milton Eisenhower, Herter, Rubottom, Hagerty.'
+      '5': '4'
+      '6': '4'
+    n: '"Aisenhaoweier jiang fang Nanmei" 艾森豪威尔将访南美 ("Eisenhower to visit South America"), [[w.renmin-ribao]], [Jan. 8, 1960, 6](https://cn.govopendata.com/renminribao/1960/01/08/6/) (the announcement by Hagerty; the dates; the countries; the purpose). "Aisenhaoweier xiayue jiang fang Nanmei siguo" 艾森豪威尔下月将访南美四国 ("Eisenhower to visit four South American countries next month"), [[w.cankao-xiaoxi]], [Jan. 8, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/3/) (the announcement, the dates and the countries; the President''s words on the purpose; Herter and the committee''s members). E. W. Kenworthy, "President Weighs Stops in Far East After Soviet Trip," [*New York Times*, Jan. 7, 1960](https://timesmachine.nytimes.com/timesmachine/1960/01/07/issue.html), at 1, 4. "Washington Proceedings," [*New York Times*, Jan. 7, 1960](https://timesmachine.nytimes.com/timesmachine/1960/01/07/issue.html), at 13. [[w.cq-weekly-report]], Jan. 8, 1960, 44. Names: Dwight D. Eisenhower, Milton Eisenhower, Herter, Rubottom, Hagerty.'
     src:
       c: 3fe475c4
       rows:
-        - 'https://cn.govopendata.com/renminribao/1960/01/08/6/: 2, 3, 4'
-        - 'https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/3/: 2, 3, 4'
-        - 'https://timesmachine.nytimes.com/timesmachine/1960/01/07/issue.html: 2, 3, 4'
+        - 'https://cn.govopendata.com/renminribao/1960/01/08/6/: 2, 3, 5, 6'
+        - 'https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/3/: 2, 3, 5, 6'
+        - 'https://timesmachine.nytimes.com/timesmachine/1960/01/07/issue.html: 2, 3, 5, 6'
+        - 'w.cq-weekly-report Jan. 8, 1960, 44: 2, 3, 5'
     tags: [name:eisenhower-dwight-d, name:eisenhower-milton-s, name:herter-christian-a, name:rubottom-roy-r-jr, name:hagerty-james-c, ok:fields-time, a:polity:br, a:polity:ar, a:polity:cl, a:polity:uy, a:place:puerto-rico, a:place:san-juan]
     variants:
       - unit: '3'
@@ -4772,8 +5015,16 @@ entries:
     place: washington
     thread: elections-1960-primaries
     also: [elections-1960-kennedy, democratic-party]
-    c: Senator Lausche says he will fight Gov. DiSalle's plan to commit Ohio's sixty-four Democratic convention votes to Kennedy by running in the May 3 primary as a favorite son pledged to him, calling it undemocratic and with "no sense of democracy." He may enter a slate of delegates committed to himself, depending on whether he can line one up before the Feb. 3 filing deadline; he has not said whom he supports, and is widely assumed to favor Johnson.
-    n: '"Lausche Opposes Plan on Kennedy," [*New York Times*, Jan. 7, 1960](https://timesmachine.nytimes.com/timesmachine/1960/01/07/issue.html). Names: Lausche, DiSalle, Kennedy, Johnson.'
+    c: Senator Lausche says he will fight Gov. DiSalle's plan to commit Ohio's sixty-four Democratic convention votes to Kennedy by running in the May 3 primary as a favorite son pledged to him, calling it undemocratic and with "no sense of democracy."{2} He may enter a slate of delegates committed to himself, depending on whether he can line one up before the Feb. 3 filing deadline; he has not said whom he supports, and is widely assumed to favor Johnson.{3} An aide to Humphrey says the same day that Humphrey too might enter a slate against DiSalle's.{4}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '"Lausche Opposes Plan on Kennedy," [*New York Times*, Jan. 7, 1960](https://timesmachine.nytimes.com/timesmachine/1960/01/07/issue.html). [[w.cq-weekly-report]], Jan. 8, 1960, 58. Names: Lausche, DiSalle, Kennedy, Johnson.'
+    src:
+      c: 2a634007
+      rows:
+        - 'https://timesmachine.nytimes.com/timesmachine/1960/01/07/issue.html: 2, 3'
+        - 'w.cq-weekly-report Jan. 8, 1960, 58: 2, 4'
     tags: [name:lausche-frank-j, name:disalle-michael-v, name:kennedy-john-f, name:johnson-lyndon-b, state:oh, a:place:ohio]
   - id: cal.1960-01-06.elections-1960-nixon-2
     when: Jan. 6
@@ -4822,8 +5073,17 @@ entries:
     place: washington
     thread: congress
     also: [voting-rights, farm]
-    c: Rayburn, at a news conference, says a House majority for a civil rights bill has only to sign a petition to discharge the Rules Committee from the bill the Judiciary Committee approved in 1959; 219 signatures are needed. He has never signed one and does not advocate it, but calls it "an easy way" to get the bill before the House. He expects no tax cut, a minimum wage between $1.10 and $1.25, and "farm legislation of some sort," and pledges to cooperate with Eisenhower "on everything he advocates that we think is right."
-    n: 'John D. Morris, "Democrats Seek to Force Action on Civil Rights Bill," [*New York Times*, Jan. 7, 1960](https://timesmachine.nytimes.com/timesmachine/1960/01/07/issue.html), at 1, 14. Russell Baker, "Congress Chiefs Emphasize Amity as Session Opens," [*New York Times*, Jan. 7, 1960](https://timesmachine.nytimes.com/timesmachine/1960/01/07/issue.html), at 1, 13. Names: Rayburn, Eisenhower.'
+    c: Rayburn, at a news conference, says a House majority for a civil rights bill has only to sign a petition to discharge the Rules Committee from the bill the Judiciary Committee approved in 1959;{2} 219 signatures are needed. He has never signed one and does not advocate it, but calls it "an easy way" to get the bill before the House. He expects no tax cut, a minimum wage between $1.10 and $1.25, and "farm legislation of some sort," and pledges to cooperate with Eisenhower "on everything he advocates that we think is right."{3} He and Johnson agree on an agenda of civil rights, school construction aid, a higher minimum wage and wider coverage, housing, farm and social security bills; Rayburn predicts strong efforts to raise the rate on long-term bonds and to pass depressed-areas and community-facilities bills, and no tax cut, though perhaps some closing of loopholes; the party should neither trim bills to be veto-proof nor shape them in hope of a veto.{4} He says the House could pass a civil rights bill "in some form" if H.R. 8601, in Rules since Aug. 20, 1959, reached the floor; the petition had reportedly over 100 signatures at adjournment in 1959.{5} Both he and Johnson discount reports that politics will dominate the session; Rayburn says the President and Congress must cooperate to produce the best legislation possible.{6}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: 'John D. Morris, "Democrats Seek to Force Action on Civil Rights Bill," [*New York Times*, Jan. 7, 1960](https://timesmachine.nytimes.com/timesmachine/1960/01/07/issue.html), at 1, 14. Russell Baker, "Congress Chiefs Emphasize Amity as Session Opens," [*New York Times*, Jan. 7, 1960](https://timesmachine.nytimes.com/timesmachine/1960/01/07/issue.html), at 1, 13. [[w.cq-weekly-report]], Jan. 8, 1960, 41. [[w.cq-weekly-report]], Jan. 8, 1960, 42. [[w.cq-weekly-report]], Jan. 8, 1960, 41. Names: Rayburn, Eisenhower.'
+    src:
+      c: fe702edb
+      rows:
+        - 'https://timesmachine.nytimes.com/timesmachine/1960/01/07/issue.html: 2, 3'
+        - 'w.cq-weekly-report Jan. 8, 1960, 42: 2, 5'
+        - 'w.cq-weekly-report Jan. 8, 1960, 41: 2, 4, 6'
     tags: [name:rayburn-sam, name:eisenhower-dwight-d]
   - id: cal.1960-01-06.congress-3
     when: Jan. 6
@@ -4831,8 +5091,16 @@ entries:
     place: washington
     thread: congress
     also: [democratic-party]
-    c: Johnson, at a news conference, calls the last session one of the most productive he has served in, and says this one will be as well. "Of course, you wouldn't be candid if you didn't say people were actuated by political motives in an election year," he says, but reports that it will concern only politics are "grossly exaggerated."
-    n: 'Russell Baker, "Congress Chiefs Emphasize Amity as Session Opens," [*New York Times*, Jan. 7, 1960](https://timesmachine.nytimes.com/timesmachine/1960/01/07/issue.html), at 1, 13. Names: Johnson, Rayburn.'
+    c: Johnson, at a news conference, calls the last session one of the most productive he has served in, and says this one will be as well.{2} "Of course, you wouldn't be candid if you didn't say people were actuated by political motives in an election year," he says, but reports that it will concern only politics are "grossly exaggerated."{3} He adds highways, a constitutional amendment banning poll taxes, water projects and mine safety, and expects no legislation out of the steel strike, "water over the dam."{4}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: 'Russell Baker, "Congress Chiefs Emphasize Amity as Session Opens," [*New York Times*, Jan. 7, 1960](https://timesmachine.nytimes.com/timesmachine/1960/01/07/issue.html), at 1, 13. [[w.cq-weekly-report]], Jan. 8, 1960, 41. Names: Johnson, Rayburn.'
+    src:
+      c: e470503d
+      rows:
+        - 'https://timesmachine.nytimes.com/timesmachine/1960/01/07/issue.html: 2, 3'
+        - 'w.cq-weekly-report Jan. 8, 1960, 41: 2, 4'
     tags: [name:johnson-lyndon-b, name:rayburn-sam]
   - id: cal.1960-01-06.voting-rights
     when: Jan. 6
@@ -4849,15 +5117,17 @@ entries:
     date: '1960-01-06'
     place: washington
     thread: congress
-    also: [democratic-party]
-    c: Johnson calls on Senate committee chairmen to give up the usual leisurely pace of the winter months and put their machinery at full speed, and says the Senate will keep longer hours than usual at the start of a session. He and Rayburn say they want to end the session before the Democratic convention opens in Los Angeles July 11, and oppose continuing it after the conventions.{1} He predicts a very full calendar until Congress finishes its plan by July 10.{2}
-    n: '"Mei di 86 jie guohui di''er ci huiyi kaimu" 美第８６届国会第二次会议开幕 ("The second session of the 86th U.S. Congress opens"), [[w.cankao-xiaoxi]], [Jan. 8, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/3/) (Johnson''s forecast of a crowded calendar until the work is done by July 10). Russell Baker, "Congress Chiefs Emphasize Amity as Session Opens," [*New York Times*, Jan. 7, 1960](https://timesmachine.nytimes.com/timesmachine/1960/01/07/issue.html), at 1, 13. Names: Johnson, Rayburn.'
+    also: [democratic-party, republican-party-congress]
+    c: Johnson calls on Senate committee chairmen to give up the usual leisurely pace of the winter months and put their machinery at full speed, and says the Senate will keep longer hours than usual at the start of a session. He and Rayburn say they want to end the session before the Democratic convention opens in Los Angeles July 11, and oppose continuing it after the conventions.{1} He predicts a very full calendar until Congress finishes its plan by July 10.{2} At news conferences that day the Republican leaders too hope Congress will finish the year's business before the conventions, theirs on July 25, and say they will wait for the State of the Union.{3}
+    n: '"Mei di 86 jie guohui di''er ci huiyi kaimu" 美第８６届国会第二次会议开幕 ("The second session of the 86th U.S. Congress opens"), [[w.cankao-xiaoxi]], [Jan. 8, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/3/) (Johnson''s forecast of a crowded calendar until the work is done by July 10). Russell Baker, "Congress Chiefs Emphasize Amity as Session Opens," [*New York Times*, Jan. 7, 1960](https://timesmachine.nytimes.com/timesmachine/1960/01/07/issue.html), at 1, 13. [[w.cq-weekly-report]], Jan. 8, 1960, 41. Names: Johnson, Rayburn.'
     src:
-      c: f621c660
+      c: 541faa8e
       rows:
         - 'https://timesmachine.nytimes.com/timesmachine/1960/01/07/issue.html: 1'
         - 'https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/3/: 1, 2'
+        - 'w.cq-weekly-report Jan. 8, 1960, 41: 3'
     tags: [name:johnson-lyndon-b, name:rayburn-sam, a:place:los-angeles]
+    aliases: [cal.1960-01-06.congress-9]
   - id: cal.1960-01-06.congress-5
     when: Jan. 6
     date: '1960-01-06'
@@ -7140,20 +7410,53 @@ entries:
     also: [congress]
     c: The House Science and Astronautics Committee is to hold a hearing on the space lag.
     n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. Check: that it took place as announced.'
+  - id: cal.1960-01-06.congress-8
+    when: Jan. 6
+    date: '1960-01-06'
+    thread: congress
+    also: [democratic-party]
+    c: The Democratic Study Group is to meet again immediately after Congress convenes.
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 39. Check: whether it met.'
+  - id: cal.1960-01-06.civil-rights-bill
+    when: Jan. 6
+    date: '1960-01-06'
+    thread: civil-rights-bill
+    also: [voting-rights, congress]
+    c: Dirksen says he does not think the Administration will send any new civil rights proposals in 1960.
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 42. Names: Dirksen.'
+    tags: [name:dirksen-everett]
+  - id: cal.1960-01-06.welfare-2
+    when: Jan. 6
+    date: '1960-01-06'
+    thread: welfare
+    also: [congress]
+    c: Two reports recommending changes in federally aided welfare programs, of the Advisory Councils on Public Assistance and on Child Welfare Services, temporary bodies under the 1958 social security amendments, await Congress as it reconvenes.
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 43.'
   - id: cal.1960-01-07.program
     when: Jan. 7
     date: '1960-01-07'
     place: washington
     thread: program
-    c: 'Eisenhower''s State of the Union, in person.{1} A balanced budget for fiscal 1961: expenditures $79.8 billion, a surplus of $4.2 billion for the debt. Atlas operational; Polaris submarines this year. Again asks for the voting proposals of 1959, a farm bill, and an end to the interest ceiling on bonds.{2} The UPI reports he asks the industrial free nations to join in aid to the poorer countries, long-term planning of military aid, a doubling of space spending and unconditional U.S. acceptance of the International Court''s jurisdiction; he promises "quite serious" talks with the Russians on disarmament and says test-ban talks reopen Jan. 12.{3} Nearly half the message concerns foreign matters, the AP says, and it assures allies in SEATO, NATO and CENTO that long-term military aid will not be cut.{4}'
-    n: '"Aisenhaoweier xiang guohui tichu guoqing ziwen" 艾森豪威尔向国会提出国情咨文 ("Eisenhower Presents the State of the Union to Congress"), [[w.cankao-xiaoxi]], [Jan. 9, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/01/09/3/). "Aisenhaoweier fabiao guoqing ziwen" 艾森豪威尔发表国情咨文 ("Eisenhower Delivers the State of the Union: Empty Talk of ''Peace,'' Trumpeting ''Strength''"), [[w.renmin-ribao]], [Jan. 10, 1960, 4](https://cn.govopendata.com/renminribao/1960/01/10/4/) (the joint session; the $79.8 billion; not the balance or the surplus). Annual Message to the Congress on the State of the Union, [1960–61 Pub. Papers 3](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=55) (Jan. 7, 1960). The House sat from noon to 3:34 p.m.: [Daily Digest, D4](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=2), [D5](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=3). To check: [[w.eisenhower-white-house-years]]; [[w.ambrose-eisenhower]]; [[w.pach-presidency-of-dwight-d]]; [[w.greenstein-hidden-hand-presidency]]; [[w.hitchcock-age-of-eisenhower]]; [[w.smith-eisenhower-in-war-and]]; [[w.hughes-ordeal-of-power]]; [[w.morgan-eisenhower-versus-the-spenders]]. Names: Eisenhower.'
+    c: 'Eisenhower''s State of the Union, in person.{1} A balanced budget for fiscal 1961: expenditures $79.8 billion, a surplus of $4.2 billion for the debt.{5} Atlas operational; Polaris submarines this year.{9} Again asks for the voting proposals of 1959, a farm bill, and an end to the interest ceiling on bonds.{10} The UPI reports he asks the industrial free nations to join in aid to the poorer countries, long-term planning of military aid, a doubling of space spending and unconditional U.S. acceptance of the International Court''s jurisdiction;{11} he promises "quite serious" talks with the Russians on disarmament and says test-ban talks reopen Jan. 12.{12} Nearly half the message concerns foreign matters, the AP says, and it assures allies in SEATO, NATO and CENTO that long-term military aid will not be cut.{4} Cutting parts of the text, he interpolates that no sum is properly a surplus while the Nation is in debt and that applying $4.2 billion to it saves some $200 million a year in interest; earlier reports had put spending near $81 billion and the surplus at $2 billion. Recent Soviet conduct suggests a somewhat less strained period, to be tested by actions; strong defenses are kept up.{7} He would encourage regular talks of management and labor, without proposing legislation on national strikes, asks restraint in spending and stable prices, calls protecting the right to vote "our first duty," and appeals to Democratic leaders for a close association with Congress, free of "irrelevant inter-branch wrangling."{8} The official text sent to Congress says he will send the Antarctic Treaty to the Senate, will propose changes in the space law, puts the 1959 balance of payments deficit at nearly $4 billion and the debt at about $290 billion, expects a $200 million surplus on June 30, and backs repeal of the reservation by which the United States judges for itself what the International Court may not hear.{13} His interpolation runs: "I repeat, this budget will be a balanced one," and the surplus, he says, should be thought of as "a reduction of our children''s inherited mortgage"; the earlier reports had also put receipts at about $83 billion.{14}'
+    cut_from:
+      '5': '2'
+      '6': '2'
+      '9': '6'
+      '10': '6'
+      '11': '3'
+      '12': '3'
+    n: '"Aisenhaoweier xiang guohui tichu guoqing ziwen" 艾森豪威尔向国会提出国情咨文 ("Eisenhower Presents the State of the Union to Congress"), [[w.cankao-xiaoxi]], [Jan. 9, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/01/09/3/). "Aisenhaoweier fabiao guoqing ziwen" 艾森豪威尔发表国情咨文 ("Eisenhower Delivers the State of the Union: Empty Talk of ''Peace,'' Trumpeting ''Strength''"), [[w.renmin-ribao]], [Jan. 10, 1960, 4](https://cn.govopendata.com/renminribao/1960/01/10/4/) (the joint session; the $79.8 billion; not the balance or the surplus). Annual Message to the Congress on the State of the Union, [1960–61 Pub. Papers 3](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=55) (Jan. 7, 1960). The House sat from noon to 3:34 p.m.: [Daily Digest, D4](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=2), [D5](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=3). [[w.cq-weekly-report]], Jan. 8, 1960, 41. [[w.cq-weekly-report]], Jan. 8, 1960, 42 (his hope that they and the Civil Rights Commission''s be seriously considered). [[w.cq-weekly-report]], Jan. 8, 1960, 64–67 (the official text). [[w.cq-weekly-report]], Jan. 8, 1960, 65–67. [[w.cq-weekly-report]], Jan. 8, 1960, 41. To check: [[w.eisenhower-white-house-years]]; [[w.ambrose-eisenhower]]; [[w.pach-presidency-of-dwight-d]]; [[w.greenstein-hidden-hand-presidency]]; [[w.hitchcock-age-of-eisenhower]]; [[w.smith-eisenhower-in-war-and]]; [[w.hughes-ordeal-of-power]]; [[w.morgan-eisenhower-versus-the-spenders]]. Names: Eisenhower.'
     src:
-      c: 2849c48b
+      c: d16bbd09
       rows:
-        - 'https://cn.govopendata.com/renminribao/1960/01/10/4/: 1, 2'
-        - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=55: 1, 2'
+        - 'https://cn.govopendata.com/renminribao/1960/01/10/4/: 1, 5, 9, 10'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=55: 1, 5, 9, 10'
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=2: 1'
-        - 'https://cn.govopendata.com/cankaoxiaoxi/1960/01/09/3/: 3, 4'
+        - 'https://cn.govopendata.com/cankaoxiaoxi/1960/01/09/3/: 11, 12, 4'
+        - 'w.cq-weekly-report Jan. 8, 1960, 42: 10, 11'
+        - 'w.cq-weekly-report Jan. 8, 1960, 64–67: date'
+        - 'w.cq-weekly-report Jan. 8, 1960, 65–67: 13'
+        - 'w.cq-weekly-report Jan. 8, 1960, 41: 1, 5, 7, 8, 14'
     tags: [name:eisenhower-dwight-d]
     short: State of the Union
     to:
@@ -7223,14 +7526,18 @@ entries:
     place: washington
     thread: congress
     also: [democratic-party]
-    c: 'Senate Democrats in conference, Johnson in the chair, 3:30 to 5:12 p.m. Clark moves that the conference meet every two weeks or on the request of fifteen members; Russell: it "would destroy the Conference system after the second week." Clark withdraws it. Gore moves that Policy Committee vacancies be filled by the conference, and withdraws it until the next meeting. Hayden: Cannon has called him; Rayburn wants to adjourn July 2.{1} Johnson gives no "state of the union" message of his own, as in past years; after the meeting he says he expects more conferences in 1960, though not a "great deal" is to be gained from them.{2}'
-    n: '[[w.ritchie-minutes-of-the-senate]], 515–22 (the meeting; the motions; Russell''s words, 517; Hayden''s report, 522; no vote taken); [[w.cq-weekly-report]], Jan. 15, 1960, 91. Names: Johnson, Clark, Russell, Gore, Hayden, Cannon, Rayburn.'
+    c: 'Senate Democrats in conference, Johnson in the chair, 3:30 to 5:12 p.m.{3} Clark moves that the conference meet every two weeks or on the request of fifteen members; Russell: it "would destroy the Conference system after the second week." Clark withdraws it. Gore moves that Policy Committee vacancies be filled by the conference, and withdraws it until the next meeting. Hayden: Cannon has called him; Rayburn wants to adjourn July 2.{4} Johnson gives no "state of the union" message of his own, as in past years; after the meeting he says he expects more conferences in 1960, though not a "great deal" is to be gained from them.{2} Douglas, Humphrey, McNamara, Gore and Proxmire join Clark''s motion; he withdraws it on Johnson''s assurance that he will call the majority together on any Senator''s request. Gore approves the present Policy Committee: Johnson, chairman, Mansfield, Hennings, Theodore F. Green, Hill, Russell, Kerr, James E. Murray and Hayden.{5}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: '[[w.ritchie-minutes-of-the-senate]], 515–22 (the meeting; the motions; Russell''s words, 517; Hayden''s report, 522; no vote taken); [[w.cq-weekly-report]], Jan. 15, 1960, 91. [[w.cq-weekly-report]], Jan. 8, 1960, 43. Names: Johnson, Clark, Russell, Gore, Hayden, Cannon, Rayburn, Douglas, Humphrey, McNamara, Proxmire, Mansfield, Hennings, Green, Hill, Kerr, Murray.'
     src:
-      c: '88036516'
+      c: 110addea
       rows:
         - 'w.ritchie-minutes-of-the-senate 515–22: ?'
         - 'w.cq-weekly-report Jan. 15, 1960, 91: 2'
-    tags: [name:johnson-lyndon-b, name:clark-joseph-s, name:russell-richard-b, name:gore-albert-sr, name:hayden-carl, name:rayburn-sam, name:cannon-clarence]
+        - 'w.cq-weekly-report Jan. 8, 1960, 43: 3, 5'
+    tags: [name:johnson-lyndon-b, name:clark-joseph-s, name:russell-richard-b, name:gore-albert-sr, name:hayden-carl, name:rayburn-sam, name:cannon-clarence, name:douglas-paul-h, name:humphrey-hubert-h, name:mcnamara-patrick-v, name:proxmire-william, name:mansfield-mike, name:hennings-thomas-c-jr, name:green-theodore-f, name:hill-lister, name:kerr-robert-s, name:james-e-murray]
     time_range:
       - 1960-01-07T20:30Z
       - 1960-01-07T22:12Z
@@ -8871,9 +9178,15 @@ entries:
     when: Jan. 7
     date: '1960-01-07'
     thread: congress
-    c: Rep. Richard M. Simpson, Republican of Pennsylvania, dies.
-    n: '[[w.cq-weekly-report]], Jan. 29, 1960, 140. Names: Simpson.'
-    tags: [name:richard-m-simpson]
+    c: Rep. Richard M. Simpson, Republican of Pennsylvania, dies.{1} With Rep. Isidore Dollinger's resignation of Dec. 31, 1959, the House stands at 280 Democrats, 152 Republicans and five vacancies.{2} Aged 59, after 23 years in the House, he dies at the Naval Medical Center, Bethesda, where he had brain surgery Dec. 14. Mason succeeds him by seniority as ranking Republican on Ways and Means; John W. Byrnes seems likely to take his place as the committee's chief Republican spokesman.{3}
+    n: '[[w.cq-weekly-report]], Jan. 29, 1960, 140. [[w.cq-weekly-report]], Jan. 8, 1960, 41. [[w.cq-weekly-report]], Jan. 8, 1960, 54. Names: Simpson, Dollinger, Mason, Byrnes.'
+    src:
+      c: '24492949'
+      rows:
+        - 'w.cq-weekly-report Jan. 29, 1960, 140: 1'
+        - 'w.cq-weekly-report Jan. 8, 1960, 41: 1, 2'
+        - 'w.cq-weekly-report Jan. 8, 1960, 54: 1, 3'
+    tags: [name:richard-m-simpson, name:isidore-dollinger, name:mason-noah-m, name:byrnes-john-w]
   - id: cal.1960-01-07.france
     when: Jan. 7
     date: '1960-01-07'
@@ -8881,6 +9194,107 @@ entries:
     c: De Gaulle thanks General Raoul Salan, military governor of Paris, for his sympathy in his bereavement.
     n: '[[w.gaulle-lettres-notes-et-carnets]], 312. Made public: [[w.gaulle-lettres-notes-et-carnets]] (1985). Names: de Gaulle, Salan.'
     tags: [name:de-gaulle-charles, name:salan-general-raoul, ok:fields-place]
+  - id: cal.1960-01-07.civil-rights-bill
+    when: Jan. 7
+    date: '1960-01-07'
+    thread: civil-rights-bill
+    also: [voting-rights, congress]
+    c: Hennings, chairman of Senate Rules and Administration, announces hearings for late January, two or three days expected, on Humphrey's S. 2684 and Morse's S. 2719, to forestall Southern complaint, when the floor debate opens about mid-February, that the registrar proposal had not been heard in committee.
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 42. Names: Hennings, Humphrey, Morse. Check: whether the hearings were held.'
+    tags: [name:hennings-thomas-c-jr, name:humphrey-hubert-h, name:morse-wayne]
+  - id: cal.1960-01-07.civil-rights-bill-2
+    when: Jan. 7
+    date: '1960-01-07'
+    thread: civil-rights-bill
+    also: [voting-rights, congress]
+    c: Celler says he will introduce a federal registrar bill in the House and offer it as a floor amendment to the civil rights bill.
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 42. Names: Celler. Check: that it was introduced.'
+    tags: [name:celler-emanuel]
+  - id: cal.1960-01-07.congress-3
+    when: Jan. 7
+    date: '1960-01-07'
+    thread: congress
+    follows:
+      - cal.1960-01-07.congress-2
+    c: 'Deaths in 1959 and 1960 leave committee seats unfilled: one Republican vacancy each on Senate Judiciary, Foreign Relations and Post Office and Civil Service; in the House one Democratic on Appropriations and one Republican each on Interstate and Foreign Commerce and Ways and Means.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 55. The order: after [[cal.1960-01-07.congress-2]], [[w.cq-weekly-report]], Jan. 8, 1960, 55, which counts the Ways and Means seat vacated by Simpson''s death.'
+  - id: cal.1960-01-07.press-and-broadcasting-3
+    when: Jan. 7
+    date: '1960-01-07'
+    thread: press-and-broadcasting
+    c: Morton J. Simon, counsel for the Advertising Federation of America, says self-policing and present Federal rules are ample to correct broadcasting abuses.
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 56. Names: Simon.'
+    tags: [name:morton-j-simon]
+  - id: cal.1960-01-07.press-and-broadcasting-4
+    when: By Jan. 7
+    date: '1960-01-07'
+    thread: press-and-broadcasting
+    also: [consumers]
+    c: The Federal Trade Commission, pressing the drive against payola it began in December, has by now charged 23 recording firms with paying radio and television disc jockeys.
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 56. Check: the day of the last charges.'
+  - id: cal.1960-01-07.labor-3
+    when: Jan. 7
+    date: '1960-01-07'
+    thread: labor
+    also: [congress, medicare, jobs-and-wages]
+    c: '*The Machinist*, the International Association of Machinists'' weekly, urges members to write Congress for the Forand health insurance bill, school construction and teachers'' salaries, the depressed areas bill and a $1.25 minimum wage.{1} The minimum wage bill would also extend coverage to 10 million more workers.{2}'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 60.'
+    src:
+      c: 58ac1209
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 60: 1, 2'
+  - id: cal.1960-01-07.program-3
+    when: Jan. 7
+    date: '1960-01-07'
+    thread: testing
+    part_of: cal.1960-01-07.program
+    c: 'Eisenhower in the State of the Union: with both sides of the divided world holding "unbelievably destructive weapons," mutual annihilation becomes a possibility. The closing statement of the Soviet scientists at the Geneva test-ban meetings gives "the clear impression" that their conclusions were politically guided. The Soviets profess readiness to negotiate disarmament but have not made clear any plans for mutual inspection and verification.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 64. Names: Eisenhower.'
+    tags: [name:eisenhower-dwight-d, ok:fields-place]
+  - id: cal.1960-01-07.program-4
+    when: Jan. 7
+    date: '1960-01-07'
+    thread: foreign-aid
+    part_of: cal.1960-01-07.program
+    c: 'Eisenhower on the underdeveloped nations: America''s progress comes of principles consonant with its religious philosophy, hard work, sacrifice, courage and intellectual honesty; the new technological age can make poverty and misery obsolete. Their desire for a better life must not be frustrated by withholding technical and investment help; a rich nation given to self-indulgence will in the long term come to disaster. In South Asia two nations alone hold almost 500 million people, to be helped through the World Bank and otherwise. The OEEC could make initial studies for a common meeting ground of the nations ready to help.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 64–65. Names: Eisenhower.'
+    tags: [name:eisenhower-dwight-d, ok:fields-place]
+  - id: cal.1960-01-07.program-5
+    when: Jan. 7
+    date: '1960-01-07'
+    thread: defense
+    also: [space]
+    part_of: cal.1960-01-07.program
+    c: 'Eisenhower on defense and space: in 14 recent test launchings at over 5,000 miles the Atlas has struck on average within two miles of the target. The military missile program does not suffer from the lack of very large rocket engines, which are being developed; weather, relay and navigation satellites are in development.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 65–66. Names: Eisenhower.'
+    tags: [name:eisenhower-dwight-d, ok:fields-place]
+  - id: cal.1960-01-07.program-6
+    when: Jan. 7
+    date: '1960-01-07'
+    thread: farm
+    also: [economy]
+    part_of: cal.1960-01-07.program
+    c: 'Eisenhower on the farm and the debt: the basic farm laws, written 27 years ago, are "woefully out of date, ineffective and expensive," have failed to protect farm income and have heaped up surpluses. Interest on the debt costs about $9.5 billion, and the debt''s growth must stop.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 66. Names: Eisenhower.'
+    tags: [name:eisenhower-dwight-d, ok:fields-place]
+  - id: cal.1960-01-07.program-7
+    when: Jan. 7
+    date: '1960-01-07'
+    thread: civil-rights-bill
+    also: [school-aid, cities-and-housing]
+    part_of: cal.1960-01-07.program
+    c: 'Eisenhower on civil rights, schools and cities: bias still deprives some persons of equal protection of the laws. The Administration''s school program stimulates classroom construction by incentives to State and local effort, not by putting Federal dollars in their place; he urges Congress to act on it. By 1975 the metropolitan areas will occupy twice their territory, their problems to be met within the Federal system''s divided powers. He salutes Alaska and Hawaii as States.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 67. Names: Eisenhower.'
+    tags: [name:eisenhower-dwight-d, ok:fields-place]
+  - id: cal.1960-01-07.program-8
+    when: Jan. 7
+    date: '1960-01-07'
+    thread: united-nations
+    also: [congress]
+    part_of: cal.1960-01-07.program
+    c: 'Eisenhower on law and his last year: if the Senate repeals the self-judging reservation, he will urge every United Nations member to accept the World Court''s jurisdiction likewise. On his recent trip one statesman after another told him what their governments had borrowed from the American Constitution. Police states are called "people''s democracies" and armed conquest "liberation." He will give his last year''s full energies to travel, negotiation and communication with Congress and the people.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 67. Names: Eisenhower.'
+    tags: [name:eisenhower-dwight-d, ok:fields-place]
   - id: cal.1960-01-08.cuba
     when: Jan. 8
     date: '1960-01-08'
@@ -10913,6 +11327,874 @@ entries:
     also: [congress]
     c: The Senate Special Committee on Unemployment Problems is to hold field hearings at Schenectady.
     n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. Check: that it took place as announced.'
+  - id: cal.1960-01-08.congress-2
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: congress
+    also: [democratic-party]
+    c: 'From 125 to 150 liberal House Democrats, by the issue, mostly from the North and West, act together as the Democratic Study Group, formed Sept. 9, 1959, to promote common legislation and reach the House leadership: staff memoranda go to members; no membership lists or formal records; meetings called when members see need; participants have written their interest to the temporary officers. Metcalf is temporary chairman, Thompson temporary secretary.{1} Its memoranda go also to other Members who ask for them.{2} CQ''s week summary puts the group at about 120 Northern and Western Democrats and calls the move a direct challenge to Speaker Rayburn''s firm grip.{3}'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 39–40. [[w.cq-weekly-report]], Jan. 8, 1960, 39. [[w.cq-weekly-report]], Jan. 8, 1960, iv. Names: Metcalf, Thompson. Check: the day.'
+    src:
+      c: acaf2938
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 39–40: 1'
+        - 'w.cq-weekly-report Jan. 8, 1960, 39: 2'
+        - 'w.cq-weekly-report Jan. 8, 1960, iv: 3'
+    tags: [name:metcalf-lee-w, name:thompson-frank-jr]
+  - id: cal.1960-01-08.congress-3
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: congress
+    also: [democratic-party]
+    c: 'The Democratic Study Group''s policy committee: Reps. LeRoy H. Anderson, Bowles, Brademas, Coad, Coffin, Denton, Edith Green, Griffiths, Byron L. Johnson, Karth, McGovern, Clement W. Miller, Moss, Multer, Reuss, George M. Rhodes, Sisk, Thompson, Udall, Vanik and Yates. Whips are to be appointed to keep members informed and alert them for roll calls.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 40. Names: Anderson, Bowles, Brademas, Coad, Coffin, Denton, Green, Griffiths, Johnson, Karth, McGovern, Miller, Moss, Multer, Reuss, Rhodes, Sisk, Thompson, Udall, Vanik, Yates. Check: the day.'
+    tags: [name:leroy-h-anderson, name:bowles-chester, name:brademas-john, name:coad-merwin, name:coffin-frank-m, name:denton-winfield-k, name:green-edith, name:griffiths-martha-w, name:byron-l-johnson, name:karth-joseph-e, name:mcgovern-george, name:miller-clement-w, name:moss-john-e, name:multer-abraham-j, name:reuss-henry-s, name:rhodes-george-m, name:sisk-bernice-f, name:thompson-frank-jr, name:udall-stewart-l, name:vanik-charles-a, name:yates-sidney-r]
+  - id: cal.1960-01-08.elections-1960-2
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960
+    also: [democratic-party, congress]
+    c: The Democratic Study Group is to repeat, in the 1960 congressional elections, its 1958 help with literature to liberal Democratic candidates; one member says a high proportion of those aided won their seats and now take part.
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 39. Check: the day.'
+  - id: cal.1960-01-08.congress-4
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: congress
+    also: [democratic-party]
+    c: 'Freshmen who have taken part with the Democratic Study Group: Reps. Bowles, Brademas, Cohelan, Daddario, Daniels, Flynn, Foley, Hechler, Byron L. Johnson, Karth, Kasem, Kastenmeier, David S. King, Kowalski, Levering, McDowell, Meyer, Clement W. Miller, Moeller, Moorhead, James G. O''Hara, Oliver, Quigley, Rivers, Roush, Slack, Neal Smith, Toll and Wolf.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 40. Names: Bowles, Brademas, Cohelan, Daddario, Daniels, Flynn, Foley, Hechler, Johnson, Karth, Kasem, Kastenmeier, King, Kowalski, Levering, McDowell, Meyer, Miller, Moeller, Moorhead, O''Hara, Oliver, Quigley, Rivers, Roush, Slack, Smith, Toll, Wolf. Check: the day.'
+    tags: [name:bowles-chester, name:brademas-john, name:cohelan-jeffery, name:daddario-emilio-q, name:daniels-dominick-v, name:gerald-t-flynn, name:john-r-foley, name:ken-hechler, name:byron-l-johnson, name:karth-joseph-e, name:george-a-kasem, name:kastenmeier-robert-w, name:king-david-s, name:kowalski-frank, name:robert-w-levering, name:mcdowell-harris-b-jr, name:william-h-meyer, name:miller-clement-w, name:moeller-walter-h, name:moorhead-william-s, name:ohara-james-g, name:james-c-oliver, name:quigley-james-m, name:rivers-ralph-j, name:roush-john-e, name:slack-john-m-jr, name:smith-neal-e, name:toll-herman, name:leonard-g-wolf]
+  - id: cal.1960-01-08.congress-5
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: congress
+    also: [democratic-party]
+    c: 'Expected to take part in the Study Group, by CQ: those still in the House who announced a Democratic program Jan. 8, 1957, Reps. Addonizio, Ashley, Aspinall, Blatnik, Edith Green, Hays, Holifield, Karsten, Cecil R. King, Machrowicz, Madden, Metcalf, Moss, Perkins, Pfost, Price, Reuss, Rhodes, Rodino, Byron G. Rogers, James Roosevelt, Sisk, Thompson, Udall, Vanik and Yates.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 40. Names: Addonizio, Ashley, Aspinall, Blatnik, Green, Hays, Holifield, Karsten, King, Machrowicz, Madden, Metcalf, Moss, Perkins, Pfost, Price, Reuss, Rhodes, Rodino, Rogers, Roosevelt, Sisk, Thompson, Udall, Vanik, Yates. Check: the day.'
+    tags: [name:addonizio-hugh-j, name:ashley-thomas-l, name:aspinall-wayne-n, name:blatnik-john-a, name:green-edith, name:hays-wayne-l, name:holifield-chet, name:karsten-frank-m, name:king-cecil-r, name:machrowicz-thaddeus-m, name:madden-ray-j, name:metcalf-lee-w, name:moss-john-e, name:perkins-carl-d, name:pfost-gracie-b, name:melvin-price, name:reuss-henry-s, name:rhodes-george-m, name:rodino-peter-w-jr, name:rogers-byron-g, name:roosevelt-james, name:sisk-bernice-f, name:thompson-frank-jr, name:udall-stewart-l, name:vanik-charles-a, name:yates-sidney-r]
+  - id: cal.1960-01-08.congress-6
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: congress
+    also: [democratic-party]
+    c: 'Expected also, by CQ, the other signers of the 1957 program: Reps. LeRoy H. Anderson, Anfuso, Barrett, Boland, Breeding, Byrne, Carnahan, Celler, Dawson, Denton, Diggs, Dingell, Doyle, Farbstein, Granahan, William J. Green, Griffiths, Healey, Holland, Holtzman, Lester R. Johnson, Kelly, Keogh, Kluczynski, Lesinski, McFall, McGovern, Don Magnuson, George P. Miller, Multer, Leo W. O''Brien, Thomas J. O''Brien, Barratt O''Hara, Porter, Rabaut, Rooney, Santangelo, Saund, Shelley, Sullivan, Teller, Udall, Ullman, Wier and Zelenko.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 40–41. Names: Anderson, Anfuso, Barrett, Boland, Breeding, Byrne, Carnahan, Celler, Dawson, Denton, Diggs, Dingell, Doyle, Farbstein, Granahan, Green, Griffiths, Healey, Holland, Holtzman, Johnson, Kelly, Keogh, Kluczynski, Lesinski, McFall, McGovern, Magnuson, Miller, Multer, O''Brien, O''Hara, Porter, Rabaut, Rooney, Santangelo, Saund, Shelley, Sullivan, Teller, Udall, Ullman, Wier, Zelenko. Check: the day.'
+    tags: [name:leroy-h-anderson, name:anfuso-victor-l, name:barrett-william-a, name:boland-edward-p, name:breeding-james-f, name:byrne-james-a, name:carnahan-a-s-j, name:celler-emanuel, name:dawson-william-l, name:denton-winfield-k, name:diggs-charles-c-jr, name:dingell-john-d, name:doyle-clyde-g, name:farbstein-leonard, name:granahan-kathryn-ohay, name:green-william-j-jr, name:griffiths-martha-w, name:healey-james-c, name:holland-elmer-j, name:holtzman-lester, name:johnson-lester-r, name:kelly-edna-f, name:keogh-eugene-j, name:kluczynski-john-c, name:lesinski-john-jr, name:mcfall-john-j, name:mcgovern-george, name:don-magnuson, name:miller-george-p, name:multer-abraham-j, name:obrien-leo-w, name:obrien-thomas-j, name:ohara-barratt, name:porter-charles-o, name:rabaut-louis-c, name:rooney-john-j, name:santangelo-alfred-e, name:saund-dalip-s, name:shelley-john-f, name:sullivan-leonor-k, name:ludwig-teller, name:udall-stewart-l, name:ullman-albert-c, name:roy-w-wier, name:zelenko-herbert]
+  - id: cal.1960-01-08.steel
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: steel
+    also: [labor-disputes, elections-1960]
+    c: 'Dirksen: Nixon''s efforts in the steel settlement bring him great credit and should enhance his stature in the country. Democrats say the Administration should have acted sooner; a number of them that the contract will raise steel prices and inflate. Rep. Madden calls the credit given Nixon "the most shallow piece of political propaganda," the companies having settled because a survey showed the workers would reject their last offer. New labor legislation in 1960, predicted by many members, is now much less likely.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 42. Names: Dirksen, Nixon, Madden. Check: the day.'
+    tags: [name:dirksen-everett, name:nixon-richard-m, name:madden-ray-j]
+  - id: cal.1960-01-08.steel-2
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: steel
+    also: [labor-disputes, economy]
+    c: Roger M. Blough, U.S. Steel's chairman, says after the settlement that the company will "continue the general level of its prices for the immediate future," and puts the new contract's cost to the industry at "well over a billion dollars."
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 42. Names: Blough. Check: the day.'
+    tags: [name:blough-roger-m]
+  - id: cal.1960-01-08.civil-rights-bill-2
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: civil-rights-bill
+    also: [voting-rights, congress]
+    c: The Administration reportedly looks with disfavor on the Civil Rights Commission's proposal that the President send federal registrars to replace state registrars who deny equal voting rights in a federal election; Dirksen likens it to waving "a red flag" in the Southerners' faces.
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 42. Names: Dirksen. Check: the day.'
+    tags: [name:dirksen-everett]
+  - id: cal.1960-01-08.elections-1960-3
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960
+    also: [congress, governors]
+    c: The Nov. 8 election is to choose a President and Vice President, 33 Senators, 27 governors and all 437 Representatives; Louisiana elects a governor Apr. 19 and North Dakota a Senator June 28 for the unexpired term of the late William Langer.
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 45. Names: Langer. Check: the day.'
+    tags: [name:langer-william-l]
+  - id: cal.1960-01-08.elections-1960-4
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960
+    also: [congress]
+    c: 'Senate outlook: Democrats, 65 to 35, are all but sure of keeping the majority. Of the 33 seats at stake, 22 Democratic and 11 Republican, 13 Democratic ones are almost certain to stay Democratic: Sparkman, Bartlett, McClellan, Russell, Ellender, Eastland, Anderson, Jordan, Kerr, Thurmond, Kefauver, Johnson and Robertson.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 45. Names: Sparkman, Bartlett, McClellan, Russell, Ellender, Eastland, Anderson, Jordan, Kerr, Thurmond, Kefauver, Johnson, Robertson. Check: the day.'
+    tags: [name:sparkman-john, name:bartlett-edward-l, name:mcclellan-john-l, name:russell-richard-b, name:ellender-allen-j, name:eastland-james-o, name:anderson-clinton-p, name:jordan-benjamin-e, name:kerr-robert-s, name:thurmond-strom, name:kefauver-estes, name:johnson-lyndon-b, name:robertson-absalom-w, state:al, state:ak, state:ar, state:ga, state:la, state:ms, state:nm, state:nc, state:ok, state:sc, state:tn, state:tx, state:va]
+  - id: cal.1960-01-08.elections-1960-5
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960
+    also: [congress]
+    c: 'Republican gains in the Senate must come from nine other Democratic seats: Frear, Douglas, McNamara, Humphrey, Murray, Neuberger, Green, Randolph and O''Mahoney.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 45. Names: Frear, Douglas, McNamara, Humphrey, Murray, Neuberger, Green, Randolph, O''Mahoney. Check: the day.'
+    tags: [name:frear-j-allen-jr, name:douglas-paul-h, name:mcnamara-patrick-v, name:humphrey-hubert-h, name:james-e-murray, name:richard-l-neuberger, name:green-theodore-f, name:randolph-jennings, name:omahoney-joseph-c, state:de, state:il, state:mi, state:mn, state:mt, state:or, state:ri, state:wv, state:wy]
+  - id: cal.1960-01-08.elections-1960-6
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960
+    also: [congress]
+    c: 'Few of the 11 Republican Senate seats are safe: Allott, Dworshak, Martin, Schoeppel, Cooper, Smith, Saltonstall, Curtis, Bridges, Case and Mundt.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 45. Names: Allott, Dworshak, Martin, Schoeppel, Cooper, Smith, Saltonstall, Curtis, Bridges, Case, Mundt. Check: the day.'
+    tags: [name:allott-gordon-l, name:dworshak-henry-c, name:thomas-e-martin, name:schoeppel-andrew-f, name:cooper-john-sherman, name:smith-margaret-chase, name:saltonstall-leverett, name:curtis-carl-t, name:bridges-henry-s, name:case-clifford-p, name:mundt-karl-e, state:co, state:id, state:ia, state:ks, state:ky, state:me, state:ma, state:ne, state:nh, state:nj, state:sd]
+  - id: cal.1960-01-08.elections-1960-7
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960
+    also: [congress]
+    c: 'Of the 33 incumbent Senators, only Martin of Iowa has said he will not run again; Green and O''Mahoney are in doubt. Humphrey and Johnson are both contenders for the Democratic nomination: Humphrey would not seek reelection if he won it, but Texas law lets Johnson run for Senator and President at once.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 45. Names: Martin, Green, O''Mahoney, Humphrey, Johnson. Check: the day.'
+    tags: [name:thomas-e-martin, name:green-theodore-f, name:omahoney-joseph-c, name:humphrey-hubert-h, name:johnson-lyndon-b, state:ia, state:ri, state:wy, state:mn, state:tx]
+  - id: cal.1960-01-08.governors
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: governors
+    also: [elections-1960]
+    c: 'Democrats lead the Republicans 34 to 16 in governorships and are likely to keep a majority after November; 15 of the 27 at stake are Democratic and 12 Republican. Five Democratic ones are almost certain to stay so: Faubus, Collins, Blair, Hodges and Daniel.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 45. Names: Faubus, Collins, Blair, Hodges, Daniel. Check: the day.'
+    tags: [name:faubus-orval-e, name:collins-leroy, name:james-t-blair-jr, name:hodges-luther-h, name:daniel-price, state:ar, state:fl, state:mo, state:nc, state:tx]
+  - id: cal.1960-01-08.governors-2
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: governors
+    also: [elections-1960]
+    c: 'The other ten Democratic governorships at stake: Loveless, Docking, Furcolo, Williams, Freeman, Brooks, Burroughs, Herseth, Rosellini and Nelson.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 45. Names: Loveless, Docking, Furcolo, Williams, Freeman, Brooks, Burroughs, Herseth, Rosellini, Nelson. Check: the day.'
+    tags: [name:loveless-herschel-c, name:docking-george, name:furcolo-foster, name:williams-g-mennen, name:freeman-orville-l, name:ralph-g-brooks, name:burroughs-john, name:herseth-ralph, name:rosellini-albert-d, name:nelson-gaylord-a, state:ia, state:ks, state:ma, state:mi, state:mn, state:ne, state:nm, state:sd, state:wa, state:wi]
+  - id: cal.1960-01-08.governors-3
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: governors
+    also: [elections-1960]
+    c: 'Few if any of the 12 Republican governorships at stake are safe: Fannin, Boggs, Stratton, Handley, Reed, Aronson, Powell, Davis, Del Sesto, Clyde, Stafford and Underwood.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 45. Names: Fannin, Boggs, Stratton, Handley, Reed, Aronson, Powell, Davis, Del Sesto, Clyde, Stafford, Underwood. Check: the day.'
+    tags: [name:fannin-paul-j, name:boggs-james-c, name:stratton-william-g, name:harold-w-handley, name:reed-john-h, name:j-hugo-aronson, name:powell-wesley, name:davis-john-e, name:del-sesto-christopher, name:clyde-george-d, name:stafford-robert-t, name:underwood-cecil-h, state:az, state:de, state:il, state:in, state:me, state:mt, state:nh, state:nd, state:ri, state:ut, state:vt, state:wv]
+  - id: cal.1960-01-08.governors-5
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: governors
+    also: [elections-1960]
+    c: Governors held possible candidates for the Senate or other offices include Boggs, Loveless, Docking, Furcolo, Freeman (if Humphrey does not run for the Senate again), Brooks, Davis, Stafford and Underwood.
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 45. Names: Boggs, Loveless, Docking, Furcolo, Freeman, Humphrey, Brooks, Davis, Stafford, Underwood. Check: the day.'
+    tags: [name:boggs-james-c, name:loveless-herschel-c, name:docking-george, name:furcolo-foster, name:freeman-orville-l, name:humphrey-hubert-h, name:ralph-g-brooks, name:davis-john-e, name:stafford-robert-t, name:underwood-cecil-h, state:de, state:ia, state:ks, state:ma, state:mn, state:ne, state:nd, state:vt, state:wv]
+  - id: cal.1960-01-08.elections-1960-8
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960
+    also: [congress]
+    c: 'Alabama: Sparkman, 60, first elected in 1946, is running for a third full term, so far with no declared primary opponent. Newspapers speculate on Public Service Commissioner Ralph Smith of Guntersville, once legal adviser to Gov. Patterson, his close friend, who appointed him in 1959; Patterson has said he would not want any major office to go uncontested.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 45. Names: Sparkman, Smith, Patterson. Check: the day.'
+    tags: [name:sparkman-john, name:ralph-smith, name:patterson-john, state:al]
+  - id: cal.1960-01-08.elections-1960-9
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960
+    also: [congress]
+    c: 'Alabama: before talk turned to Ralph Smith, Sparkman''s likeliest opponent appeared to be George C. Wallace, former circuit judge of Clayton and runner-up to Patterson in the 1958 primary for governor.{1} Wallace had drawn national attention in 1959 by refusing to turn over voting registration records to the Civil Rights Commission.{2}'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 45. Names: Sparkman, Wallace, Patterson. Check: the day.'
+    src:
+      c: 4af3d842
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 45: 1, 2'
+    tags: [name:sparkman-john, name:wallace-george-c, name:patterson-john, state:al]
+  - id: cal.1960-01-08.elections-1960-10
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960
+    also: [congress]
+    c: 'Alaska: Bartlett, 55, has announced for his first full Senate term; no serious opposition is foreseen.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 45. Names: Bartlett. Check: the day.'
+    tags: [name:bartlett-edward-l, state:ak]
+  - id: cal.1960-01-08.governors-6
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: governors
+    also: [elections-1960]
+    c: 'Arizona: Gov. Fannin, 53, elected in an upset in 1958, is expected to seek a second term, with no primary opposition likely. Lee Ackerman, a wealthy Phoenix land developer who served one term in the state house, appears the leading Democratic prospect; it would be his first statewide campaign.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 45, 47. Names: Fannin, Ackerman. Check: the day.'
+    tags: [name:fannin-paul-j, state:az, name:lee-ackerman]
+  - id: cal.1960-01-08.elections-1960-11
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960
+    also: [congress]
+    c: 'Arkansas: McClellan, 63, means to run for a fourth term, and no one has yet come forward against him; Faubus said in January 1959 he was "firmly committed not to run" if McClellan sought reelection.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 47. Names: McClellan, Faubus. Check: the day.'
+    tags: [name:mcclellan-john-l, name:faubus-orval-e, state:ar]
+  - id: cal.1960-01-08.governors-7
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: governors
+    also: [elections-1960]
+    c: 'Arkansas: Faubus keeps his 1960 plans a mystery but is generally expected to run again. Ex-Rep. Brooks Hays, a TVA director who blamed Faubus for his 1958 write-in defeat, is held a natural rival; Attorney General Bruce Bennett is reportedly interested; Winthrop Rockefeller, head of the state industrial development commission, has shown interest but ruled out a primary race against Faubus.{1} Bennett must choose between seeking reelection and the governorship.{2}'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 47. Names: Faubus, Hays, Bennett, Rockefeller. Check: the day.'
+    src:
+      c: 40c9a0f9
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 47: 1, 2'
+    tags: [name:faubus-orval-e, name:hays-brooks, name:bennett-bruce, name:rockefeller-winthrop, state:ar]
+  - id: cal.1960-01-08.elections-1960-12
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960
+    also: [congress]
+    c: 'Colorado: Allott, 53, is certain to seek a second term, with no primary opposition. Gov. McNichols is the Democrats'' favorite against him but has kept his counsel; if he does not run, they might turn to Lt. Gov. Robert Lee Knous or Charles F. Brannan, Truman''s Agriculture Secretary, who lost the 1956 bid for the nomination. All three are from Denver, as is Sen. Carroll.{1} Colorado has never had both Senators from Denver.{2} Allott comes from Lamar.{3}'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 47. Names: Allott, McNichols, Knous, Brannan, Carroll. Check: the day.'
+    src:
+      c: 5122c948
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 47: 1, 2, 3'
+    tags: [name:allott-gordon-l, name:mcnichols-stephen-l-r, name:robert-lee-knous, name:brannan-charles-f, name:carroll-john-a, state:co]
+  - id: cal.1960-01-08.elections-1960-13
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960
+    also: [congress]
+    c: 'Delaware: Frear, 56, will seek a third term; Republicans hope Gov. J. Caleb Boggs, who may not succeed himself, will run against him.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 47. Names: Frear, Boggs. Check: the day.'
+    tags: [name:frear-j-allen-jr, name:boggs-james-c, state:de]
+  - id: cal.1960-01-08.governors-8
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: governors
+    also: [elections-1960]
+    c: 'Delaware: a Republican contest for governor is expected between former Lt. Gov. John W. Rollins, already announced, and Lt. Gov. Davis P. Buckson. Democratic talk centers on ex-Gov. Elbert Carvel, J. H. Tyler McConnell, Wilmington chairman James Latchum and National Committeeman William S. Potter. Nominations are by party convention.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 47. Names: Rollins, Buckson, Carvel, McConnell, Latchum, Potter. Check: the day.'
+    tags: [name:john-w-rollins, name:davis-p-buckson, name:carvel-elbert-n, name:j-h-tyler-mcconnell, name:james-latchum, name:william-s-potter, state:de]
+  - id: cal.1960-01-08.governors-9
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: governors
+    also: [elections-1960]
+    c: 'Florida: a usual large Democratic field for governor. Announced: John McCarty, brother of the late Gov. Dan McCarty, who resigned as circuit judge to run; Senate President Dewey M. Johnson; state Sen. Harvie J. Belser; the Rev. George Downs.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 47. Names: McCarty, Johnson, Belser, Downs. Check: the day.'
+    tags: [name:john-mccarty, name:dewey-m-johnson, name:harvie-j-belser, name:george-downs, state:fl]
+  - id: cal.1960-01-08.governors-10
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: governors
+    also: [elections-1960]
+    c: 'Florida: prospective but unannounced Democrats include state Sens. Doyle E. Carlton Jr. and Fred O. Dickinson Jr., House Speaker Thomas Beasley, former Speakers C. Farris Bryant and Thomas E. David, Jacksonville Mayor Haydon Burns and Miami attorney Earl Faircloth.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 47. Names: Carlton, Dickinson, Beasley, Bryant, David, Burns, Faircloth. Check: the day.'
+    tags: [name:carlton-doyle-e-jr, name:fred-o-dickinson-jr, name:thomas-beasley, name:bryant-farris, name:thomas-e-david, name:burns-w-haydon, name:earl-faircloth, state:fl]
+  - id: cal.1960-01-08.governors-11
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: governors
+    also: [elections-1960]
+    c: Florida Republicans, who have elected no governor this century, are expected to field a stronger candidate than usual; talk is of Rep. William C. Cramer, state chairman G. Harold Alexander, former Ambassador to Cuba Earl E. T. Smith, Broward County Commission chairman George Peterson and Arnold Lund of Daytona Beach.
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 47. Names: Cramer, Alexander, Smith, Peterson, Lund. Check: the day.'
+    tags: [name:cramer-william-c, name:g-harold-alexander, name:smith-earl-e-t, name:george-peterson, name:arnold-lund, state:fl]
+  - id: cal.1960-01-08.elections-1960-14
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960
+    also: [congress]
+    c: 'Georgia: Russell, 61, a Senator since 1932, is so far unopposed for reelection.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 47. Names: Russell. Check: the day.'
+    tags: [name:russell-richard-b, state:ga]
+  - id: cal.1960-01-08.elections-1960-15
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960
+    also: [congress]
+    c: 'Idaho: Dworshak, 65, will seek a second full term, with no primary opposition in sight. The one announced Democrat is state Rep. Joseph R. Garry, a Coeur d''Alene who heads the National Congress of American Indians; others mentioned are Gregg Potvin, former state chairman A. W. Brunt, C. H. Higer and Ray McNichols.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 47. Names: Dworshak, Garry, Potvin, Brunt, Higer, McNichols. Check: the day.'
+    tags: [name:dworshak-henry-c, name:joseph-r-garry, name:gregg-potvin, name:a-w-brunt, name:c-h-higer, name:ray-mcnichols, state:id]
+  - id: cal.1960-01-08.elections-1960-16
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960
+    also: [congress]
+    c: 'Illinois: Douglas, 67, runs for a third term with no primary opposition expected. Rep. Marguerite Stitt Church turned down the Republican organization''s bid to oppose him; the Cook County organization now favors Samuel W. Witwer; William H. Rentschler, a former state Young Republican president, had already announced, and a primary fight is expected.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 47. Names: Douglas, Church, Witwer, Rentschler. Check: the day.'
+    tags: [name:douglas-paul-h, name:church-marguerite-s, name:samuel-w-witwer, name:william-h-rentschler, state:il]
+  - id: cal.1960-01-08.governors-12
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: governors
+    also: [elections-1960]
+    c: 'Illinois: Gov. Stratton, against State tradition, has announced for a third term. Parts of the State organization grumble but have settled on no rival; former Treasurer Warren E. Wright, an independent Republican, is talked of for governor or senator.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 47. Names: Stratton, Wright. Check: the day.'
+    tags: [name:stratton-william-g, name:warren-e-wright, state:il]
+  - id: cal.1960-01-08.governors-13
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: governors
+    also: [elections-1960]
+    c: Illinois Democrats are divided on the governorship. Stephen A. Mitchell, the former national chairman, entered the race months ago but is at odds with Mayor Daley's organization and will not have its endorsement. Daley has indicated he may be its candidate in the primary; if not, it might back State Treasurer Joseph D. Lohman, Cook County Judge Otto Kerner Jr. or County Clerk Edward J. Barrett.
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 48. Names: Mitchell, Daley, Lohman, Kerner, Barrett. Check: the day.'
+    tags: [name:mitchell-stephen-a, name:daley-richard-j, name:lohman-joseph-d, name:kerner-otto, name:edward-j-barrett, state:il]
+  - id: cal.1960-01-08.governors-14
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: governors
+    also: [elections-1960]
+    c: 'Indiana: Lt. Gov. Crawford F. Parker seems to have the inside track for the Republican nomination for governor, Handley being barred. State Senate minority leader Matthew E. Welsh leads the Democrats, Auditor Albert A. Steinwedel has announced and Secretary of State John R. Walsh is expected to challenge; Mayor Ralph Tucker, state Sen. Marshall Kizer and Roger D. Branigin are possibles. Conventions nominate.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 48. Names: Parker, Handley, Welsh, Steinwedel, Walsh, Tucker, Kizer, Branigin. Check: the day.'
+    tags: [name:crawford-f-parker, name:harold-w-handley, name:welsh-matthew-e, name:albert-a-steinwedel, name:john-r-walsh, name:tucker-raymond-r, name:kizer-marshall-f, name:branigin-roger-d, state:in]
+  - id: cal.1960-01-08.elections-1960-17
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960
+    also: [congress]
+    c: 'Iowa: state Sen. Jack Miller and state Rep. Kenneth J. Stringer have announced for the Republican Senate nomination, with Rep. Fred Schwengel a possible entrant. Democrats look to Gov. Loveless as their strongest candidate, but he has not disclosed his plans; failing him the nomination might go to Lt. Gov. Edward J. McManus or Rep. Merwin Coad.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 48. Names: Miller, Stringer, Schwengel, Loveless, McManus, Coad. Check: the day.'
+    tags: [name:miller-jack-r, name:kenneth-j-stringer, name:schwengel-frederick-d, name:loveless-herschel-c, name:mcmanus-edward-j, name:coad-merwin, state:ia]
+  - id: cal.1960-01-08.governors-15
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: governors
+    also: [elections-1960]
+    c: 'Iowa: state Commerce Commissioner Harold Hughes has announced for the Democratic nomination for governor, assuming Loveless runs for the Senate, and McManus would probably oppose him. Republicans Norman A. Erbe, the Attorney General, and state Sen. Jack Schroeder have announced.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 48. Names: Hughes, Loveless, McManus, Erbe, Schroeder. Check: the day.'
+    tags: [name:hughes-harold-e, name:loveless-herschel-c, name:mcmanus-edward-j, name:erbe-norman-a, name:schroeder-jack, state:ia]
+  - id: cal.1960-01-08.elections-1960-18
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960
+    also: [congress]
+    c: 'Kansas: Schoeppel, 65, will seek a third term, with no primary opposition in sight. Gov. Docking may seek a third term or run against him; if he stays, state chairman Frank Theis, State Treasurer George Hart and former U.S. Treasurer Georgia Neese Clark Gray are likely to be drawn to the Senate race.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 48. Names: Schoeppel, Docking, Theis, Hart, Gray. Check: the day.'
+    tags: [name:schoeppel-andrew-f, name:docking-george, name:frank-theis, name:george-hart, name:georgia-neese-clark-gray, state:ks]
+  - id: cal.1960-01-08.governors-16
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: governors
+    also: [elections-1960]
+    c: 'Kansas: if Docking takes the Senate nomination, Theis and Hart are likely rivals for the Democratic nomination for governor, with state Sen. Joseph McDowell. State Rep. William Addington Jr. has announced as a Republican; ex-Sen. Harry Darby is the favorite if he runs and has done nothing to quiet talk of it; otherwise Attorney General John Anderson, Turnpike Authority director Gale Moss or Senate majority leader Paul Wunch might seek it.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 48. Names: Docking, Theis, Hart, McDowell, Addington, Darby, Anderson, Moss, Wunch. Check: the day.'
+    tags: [name:docking-george, name:frank-theis, name:george-hart, name:joseph-mcdowell, name:william-addington-jr, name:harry-darby, name:anderson-john-jr, name:gale-moss, name:paul-wunch, state:ks]
+  - id: cal.1960-01-08.elections-1960-19
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960
+    also: [congress]
+    c: 'Kentucky: Cooper, 58, is expected to face no primary opposition in his third bid for a full term. Democrats discussed: ex-Lt. Gov. Harry Lee Waterfield, backed by A. B. Chandler in his 1959 race for governor; and Reps. William H. Natcher and John C. Watts and ex-Gov. Keen Johnson, close to Gov. Combs''s anti-Chandler faction, of whom just one is likely to run.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 48. Names: Cooper, Waterfield, Chandler, Natcher, Watts, Johnson, Combs. Check: the day.'
+    tags: [name:cooper-john-sherman, name:waterfield-harry-lee, name:chandler-a-b, name:natcher-william-h, name:watts-john-c, name:keen-johnson, name:combs-bert-t, state:ky]
+  - id: cal.1960-01-08.elections-1960-20
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960
+    also: [congress]
+    c: 'Louisiana: Ellender, 68, has announced for a fifth term and has no opposition in sight.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 48. Names: Ellender. Check: the day.'
+    tags: [name:ellender-allen-j, state:la]
+  - id: cal.1960-01-08.elections-1960-21
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960
+    also: [congress]
+    c: 'Maine: Sen. Margaret Chase Smith, 61, has announced for a third term, with no declared primary opponent.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 48. Names: Smith. Check: the day.'
+    tags: [name:smith-margaret-chase, state:me]
+  - id: cal.1960-01-08.elections-1960-22
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960
+    also: [congress]
+    c: 'Maine Democrats are in some confusion since Gov. Clauson''s death: Rep. Frank M. Coffin, thought their strongest Senate candidate but uncommitted, is now also a possible candidate for governor; House minority leader Lucia Cormier and state chairman Alton A. Lessard are mentioned.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 48. Names: Clauson, Coffin, Cormier, Lessard. Check: the day.'
+    tags: [name:clauson-clinton-a, name:coffin-frank-m, name:lucia-cormier, name:alton-a-lessard, state:me]
+  - id: cal.1960-01-08.governors-17
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: governors
+    also: [elections-1960]
+    c: 'Maine: it is not yet known whether Gov. John H. Reed, 38, will run in the Nov. 8 election for the two years left of Clauson''s term, or which Democrats will seek the nomination.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 48. Names: Reed, Clauson. Check: the day.'
+    tags: [name:reed-john-h, name:clauson-clinton-a, state:me]
+  - id: cal.1960-01-08.elections-1960-23
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960
+    also: [congress]
+    c: 'Massachusetts: Saltonstall, 67, in the Senate since 1945, will run for a third full term, with no primary opposition expected.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 48. Names: Saltonstall. Check: the day.'
+    tags: [name:saltonstall-leverett, state:ma]
+  - id: cal.1960-01-08.elections-1960-24
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960
+    also: [congress]
+    c: Massachusetts Democrats await word from Gov. Foster Furcolo, who has indicated he will run for the Senate but not flatly declared; he lost to Saltonstall in 1954.
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 49. Names: Furcolo, Saltonstall. Check: the day.'
+    tags: [name:furcolo-foster, name:saltonstall-leverett, state:ma]
+  - id: cal.1960-01-08.governors-18
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: governors
+    also: [elections-1960]
+    c: 'Massachusetts: if Furcolo takes the Senate nomination, the Democrats'' nomination for governor will probably go to one of Lt. Gov. Robert F. Murphy, Reps. Thomas P. O''Neill Jr. and Torbert H. Macdonald, Secretary of State Joseph D. Ward, Attorney General Edward J. McCormack Jr. or State Treasurer John F. Kennedy, no relation to the Senator.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 49. Names: Furcolo, Murphy, O''Neill, Macdonald, Ward, McCormack, Kennedy. Check: the day.'
+    tags: [name:furcolo-foster, name:robert-f-murphy, name:oneill-thomas-p-jr, name:macdonald-torbert-h, name:ward-joseph-d, name:mccormack-edward-j-jr, name:john-f-kennedy-2, state:ma]
+  - id: cal.1960-01-08.governors-19
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: governors
+    also: [elections-1960]
+    c: 'Massachusetts Republican possibles for governor: Rep. Laurence Curtis; John Volpe, former Public Roads Commissioner; Christian A. Herter Jr., defeated for attorney general in 1958; House minority leader Frank Giles; Bruce Crane, a former Governor''s Councillor; and state Sen. Phillip Graham.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 49. Names: Curtis, Volpe, Herter, Giles, Crane, Graham. Check: the day.'
+    tags: [name:curtis-laurence, name:volpe-john-a, name:christian-a-herter-jr, name:frank-giles, name:bruce-crane, name:phillip-graham, state:ma]
+  - id: cal.1960-01-08.elections-1960-25
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960
+    also: [congress]
+    c: 'Michigan: McNamara, 65, runs for a second term. He has never had all the party behind him, but Gov. Williams, its leader, has said repeatedly he will try to block any primary opposition.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 49. Names: McNamara, Williams. Check: the day.'
+    tags: [name:mcnamara-patrick-v, name:williams-g-mennen, state:mi]
+  - id: cal.1960-01-08.elections-1960-26
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960
+    also: [congress]
+    c: 'Michigan Republicans are clouded by the war between the "old guard," represented by Postmaster General Summerfield, and the "liberals," by state chairman Lawrence B. Lindemer and titular leader Paul D. Bagwell. Most often heard for the Senate: Reps. Robert P. Griffin, lifted by the publicity of the Landrum–Griffin bill though not known to want a statewide race, and Alvin M. Bentley; Paul Gobel, former mayor of Grand Rapids, is also discussed.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 49. Names: Summerfield, Lindemer, Bagwell, Griffin, Bentley, Gobel. Check: the day.'
+    tags: [name:summerfield-arthur-e, name:lawrence-b-lindemer, name:paul-d-bagwell, name:griffin-robert-p, name:alvin-m-bentley, name:paul-gobel, state:mi]
+  - id: cal.1960-01-08.governors-20
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: governors
+    also: [elections-1960]
+    c: 'Michigan: many in politics think Williams, after six terms, is ready to retire as governor, but he is silent on his plans. If he steps aside or gets a place on the national ticket, the likeliest Democrats are Lt. Gov. John B. Swainson, Secretary of State James M. Hare and Supreme Court Justice George Edwards; Bagwell, of the Michigan State faculty, leads for the Republican nomination after his strong 1958 race.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 49. Names: Williams, Swainson, Hare, Edwards, Bagwell. Check: the day.'
+    tags: [name:williams-g-mennen, name:swainson-john-b, name:hare-james-m, name:george-c-edwards-jr, name:paul-d-bagwell, state:mi]
+  - id: cal.1960-01-08.elections-1960-27
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960
+    also: [congress]
+    c: 'Minnesota: the Democratic nomination turns on Humphrey''s national campaign; his second term expires this year, and the DFL convention is expected to make no Senate endorsement until after the national convention. If he wins no place on the ticket the nomination is his for the asking; if he does, Gov. Freeman would likely seek it, and Rep. John A. Blatnik is talked of.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 49–50. Names: Humphrey, Freeman, Blatnik. Check: the day.'
+    tags: [name:humphrey-hubert-h, name:freeman-orville-l, name:blatnik-john-a, state:mn]
+  - id: cal.1960-01-08.elections-1960-28
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960
+    also: [congress]
+    c: 'Minnesota Republicans have not settled on a Senate candidate: Rep. Walter H. Judd has rejected talk of it each time, as has Carleton College president Laurence M. Gould; State Treasurer Val Bjornson, beaten by Humphrey in 1954, is another prospect.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 50. Names: Judd, Gould, Bjornson, Humphrey. Check: the day.'
+    tags: [name:judd-walter-h, name:laurence-m-gould, name:val-bjornson, name:humphrey-hubert-h, state:mn]
+  - id: cal.1960-01-08.governors-21
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: governors
+    also: [elections-1960]
+    c: 'Minnesota: Freeman is expected to seek a fourth term unless Humphrey''s Senate seat falls open, when Lt. Gov. Karl F. Rolvaag would probably run for governor. Republican possibles are former state Sen. Elmer L. Anderson, Minneapolis Mayor P. Kenneth Peterson and Bjornson.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 50. Names: Freeman, Humphrey, Rolvaag, Anderson, Peterson, Bjornson. Check: the day.'
+    tags: [name:freeman-orville-l, name:humphrey-hubert-h, name:rolvaag-karl-f, name:andersen-elmer-l, name:peterson-p-kenneth, name:val-bjornson, state:mn]
+  - id: cal.1960-01-08.elections-1960-29
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960
+    also: [congress]
+    c: 'Mississippi: Eastland, 55, is expected to be unopposed for a fourth term.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 50. Names: Eastland. Check: the day.'
+    tags: [name:eastland-james-o, state:ms]
+  - id: cal.1960-01-08.governors-22
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: governors
+    also: [elections-1960]
+    c: 'Missouri: Attorney General John M. Dalton seems to have a firm grip on the Democratic nomination to succeed Blair; Republicans, who have elected no governor since 1940, have no major contender.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 50. Names: Dalton, Blair. Check: the day.'
+    tags: [name:dalton-john-m, name:james-t-blair-jr, state:mo]
+  - id: cal.1960-01-08.elections-1960-30
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960
+    also: [congress]
+    c: 'Montana: Murray, 83, in the Senate since 1934, has announced for another term; John W. Mahan, a former national commander of the Veterans of Foreign Wars, opposes him for the Democratic nomination. State Rep. Sumner Gerard apparently has most of the Republican organization''s support; rancher Wayne Montgomery has also announced.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 50. Names: Murray, Mahan, Gerard, Montgomery. Check: the day.'
+    tags: [name:james-e-murray, name:mahan-john-w, name:gerard-sumner, name:wayne-montgomery, state:mt]
+  - id: cal.1960-01-08.governors-23
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: governors
+    also: [elections-1960]
+    c: 'Montana: Aronson has said he will retire from public life when his term ends; state and national Republican leaders urge him to reverse the decision. Other Republican possibles are state chairman Donald G. Nutter, ex-Rep. Wesley A. D''Ewart and ex-Lt. Gov. George M. Gosman; Democrats include Lt. Gov. Paul Cannon, Attorney General Forrest Anderson, Jack Toole and ex-Attorney General Arnold H. Olsen; Rep. Metcalf, also discussed, has indicated he will not run.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 45, 50. Names: Aronson, Nutter, D''Ewart, Gosman, Cannon, Anderson, Toole, Olsen, Metcalf. Check: the day.'
+    tags: [name:j-hugo-aronson, name:nutter-donald-g, name:dewart-wesley-a, name:george-m-gosman, name:cannon-paul, name:anderson-forrest-h, name:toole-jack, name:olsen-arnold, name:metcalf-lee-w, state:mt]
+    aliases: [cal.1960-01-08.governors-4]
+  - id: cal.1960-01-08.elections-1960-31
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960
+    also: [congress]
+    c: 'Nebraska: Curtis, 54, expects no primary opposition for a second term; his probable opponent is Gov. Ralph G. Brooks, whose 1958 election was a great upset and who has not yet formally decided, after a light stroke early in 1959.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 50. Names: Curtis, Brooks. Check: the day.'
+    tags: [name:curtis-carl-t, name:ralph-g-brooks, state:ne]
+  - id: cal.1960-01-08.governors-24
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: governors
+    also: [elections-1960]
+    c: 'Nebraska: if Brooks runs for the Senate, his executive assistant Robert B. Conrad is a likely Democratic candidate for governor; Frank B. Morrison has already put in a bid. State Sen. John Cooper has announced as a Republican; ex-Govs. Victor E. Anderson and Val Peterson, now Ambassador to Denmark, and Interior Secretary Fred A. Seaton are considered possible.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 50. Names: Brooks, Conrad, Morrison, Cooper, Anderson, Peterson, Seaton. Check: the day.'
+    tags: [name:ralph-g-brooks, name:conrad-robert-b, name:morrison-frank-b, name:john-cooper, name:victor-e-anderson, name:peterson-val, name:seaton-fred-a, state:ne]
+  - id: cal.1960-01-08.elections-1960-32
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960
+    also: [congress]
+    c: 'New Hampshire: Bridges, 61, means to seek a fifth term, with only nominal primary opposition from Albert Levitt, a former federal judge; the Democrats have no prospects against him and concede an uphill struggle.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 50. Names: Bridges, Levitt. Check: the day.'
+    tags: [name:bridges-henry-s, name:albert-levitt, state:nh]
+  - id: cal.1960-01-08.governors-25
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: governors
+    also: [elections-1960]
+    c: 'New Hampshire: Gov. Wesley Powell is expected to seek a second term; still controversial in his party after beating ex-Gov. Hugh Gregg by 396 votes of more than 79,000 in 1958, he may be forced into another primary fight. National Committeeman Bernard L. Boutin appears the leading Democrat.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 50. Names: Powell, Gregg, Boutin. Check: the day.'
+    tags: [name:powell-wesley, name:gregg-hugh, name:boutin-bernard-l, state:nh]
+  - id: cal.1960-01-08.elections-1960-33
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960
+    also: [congress]
+    c: 'New Jersey: Case, 55, is expected to seek a second term but has not announced. His candidacy divides the Republicans between "liberals" and "conservatives," and rival businessmen have organized funds for the primary, where Robert B. Morris, former chief counsel of the Senate Internal Security Subcommittee, is his declared opponent.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 50. Names: Case, Morris. Check: the day.'
+    tags: [name:case-clifford-p, name:robert-b-morris, state:nj]
+  - id: cal.1960-01-08.elections-1960-34
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960
+    also: [congress]
+    c: 'New Jersey: Gov. Robert B. Meyner is not expected to run for the Senate, which would give Republicans the governorship for at least a year; Democratic possibles include Hoboken Mayor John J. Grogan, state Sen. Donal C. Fox, Thorn Lord, Grover C. Richman and Rep. Frank Thompson Jr.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 50. Names: Meyner, Grogan, Fox, Lord, Richman, Thompson. Check: the day.'
+    tags: [name:robert-b-meyner, name:john-j-grogan, name:donal-c-fox, name:thorn-lord, name:grover-c-richman, name:thompson-frank-jr, state:nj]
+  - id: cal.1960-01-08.elections-1960-35
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960
+    also: [congress]
+    c: 'New Mexico: Clinton Anderson, 64, is expected to seek a third term barring ill health, with no primary opposition; the one announced Republican is Joe Rendon of Albuquerque.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 50. Names: Anderson, Rendon. Check: the day.'
+    tags: [name:anderson-clinton-p, name:joe-rendon, state:nm]
+  - id: cal.1960-01-08.governors-26
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: governors
+    also: [elections-1960]
+    c: 'New Mexico: Gov. Burroughs is expected to seek a second term against strong opposition, long at odds with organized labor and the faction of Sen. Chavez. Joseph A. Bursey, second to him in the 1958 primary, runs again for the Democratic nomination; Lt. Gov. Ed V. Mead may; oil man and ex-convict LaMarr Bailey says he is after it.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 51. Names: Burroughs, Chavez, Bursey, Mead, Bailey. Check: the day.'
+    tags: [name:burroughs-john, name:chavez-dennis, name:bursey-joseph-a, name:mead-ed-v, name:lamarr-bailey, state:nm]
+  - id: cal.1960-01-08.governors-27
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: governors
+    also: [elections-1960]
+    c: New Mexico Republicans are pressing ex-Gov. Edwin L. Mechem to make a comeback; other possibles are Roswell oil man Robert O. Anderson, also mentioned for the Senate, state Sen. Richard Pousma and ex-state Rep. Tom Bolack.
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 51. Names: Mechem, Anderson, Pousma, Bolack. Check: the day.'
+    tags: [name:mechem-edwin-l, name:robert-o-anderson, name:richard-pousma, name:bolack-tom, state:nm]
+  - id: cal.1960-01-08.elections-1960-36
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960
+    also: [congress]
+    c: 'North Carolina: Sen. B. Everett Jordan, 63, elected in 1958 to finish W. Kerr Scott''s term, runs for a first full term, with no organized opposition in sight.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 51. Names: Jordan. Check: the day.'
+    tags: [name:jordan-benjamin-e, state:nc]
+  - id: cal.1960-01-08.governors-28
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: governors
+    also: [elections-1960]
+    c: 'North Carolina: three Democrats are in the race to succeed Gov. Hodges, ex-state Sen. Terry Sanford, campaign manager for the late Sen. Scott, House Speaker Addison Hewlett and National Committeeman John Larkins; a fourth is said to be considering it, and State Treasurer Edmund Gill is reported interested.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 51. Names: Hodges, Sanford, Hewlett, Larkins, Gill. Check: the day.'
+    tags: [name:hodges-luther-h, name:sanford-terry, name:addison-hewlett, name:larkins-john-d-jr, name:edmund-gill, state:nc]
+  - id: cal.1960-01-08.elections-1960-37
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960
+    also: [congress]
+    c: 'North Dakota: Brunsdale, the interim Senator, has said he will not run in the June 28 special election for the 4 1/2 years left of Langer''s term; Gov. John E. Davis is the Republican favorite.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 51. Names: Brunsdale, Davis, Langer. Check: the day.'
+    tags: [name:c-norman-brunsdale, name:davis-john-e, name:langer-william-l, state:nd]
+  - id: cal.1960-01-08.elections-1960-38
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960
+    also: [congress]
+    c: 'North Dakota: Democratic and Nonpartisan League committees seek agreement on one candidate, there being no primary before the special election; the favorites appear to be Rep. Quentin N. Burdick, of the NPL, and Raymond G. Vendsel, of the regular Democrats.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 51. Names: Burdick, Vendsel. Check: the day.'
+    tags: [name:burdick-quentin-n, name:raymond-g-vendsel, state:nd]
+  - id: cal.1960-01-08.governors-29
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: governors
+    also: [elections-1960]
+    c: 'North Dakota: if Davis runs for the Senate, Lt. Gov. C. P. Dahl is likely to seek the Republican nomination for governor; John F. Lord, the Democrats'' 1958 candidate, may run again, and Fargo Mayor Herschel Lashkowitz is mentioned for governor or Senator.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 51. Names: Davis, Dahl, Lord, Lashkowitz. Check: the day.'
+    tags: [name:davis-john-e, name:dahl-clarence-p, name:john-f-lord, name:herschel-lashkowitz, state:nd]
+  - id: cal.1960-01-08.elections-1960-39
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960
+    also: [congress]
+    c: 'Oklahoma: Kerr, 63, has no opposition in sight in his expected bid for a third Senate term.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 51. Names: Kerr. Check: the day.'
+    tags: [name:kerr-robert-s, state:ok]
+  - id: cal.1960-01-08.elections-1960-40
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960
+    also: [congress]
+    c: 'Oregon: Neuberger, 47, recovered from cancer, expects to seek a second term, though Morse has broken with him and said he would oppose his renomination; his only declared Democratic opponent is Woodrow Wilson Smith, a gas station operator, most prominent possible rivals having ruled themselves out.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 51. Names: Neuberger, Morse, Smith. Check: the day.'
+    tags: [name:richard-l-neuberger, name:morse-wayne, name:woodrow-wilson-smith, state:or]
+  - id: cal.1960-01-08.elections-1960-41
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960
+    also: [congress]
+    c: 'Oregon Republicans: the strongest candidate against Neuberger would be Gov. Mark Hatfield, who prefers to remain governor but has not ruled out the race; R. F. Cook has announced, and ex-state Sen. Rudy Wilhelm, Robert Mautz and state chairman Peter Gunnar are possible if Hatfield stays out.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 51. Names: Neuberger, Hatfield, Cook, Wilhelm, Mautz, Gunnar. Check: the day.'
+    tags: [name:richard-l-neuberger, name:hatfield-mark-o, name:r-f-cook, name:rudy-wilhelm, name:robert-mautz, name:peter-gunnar, state:or]
+  - id: cal.1960-01-08.elections-1960-42
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960
+    also: [congress]
+    c: 'Rhode Island: Green, 92, the oldest man ever to serve in Congress, has not said whether he will seek a fifth term; if he steps aside, Reps. John E. Fogarty or Aime J. Forand or ex-Gov. Dennis J. Roberts might seek the Democratic nomination.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 51. Names: Green, Fogarty, Forand, Roberts. Check: the day.'
+    tags: [name:green-theodore-f, name:fogarty-john-e, name:forand-aime-j, name:dennis-j-roberts, state:ri]
+  - id: cal.1960-01-08.elections-1960-43
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960
+    also: [congress]
+    c: Rhode Island Republicans apparently have their Senate candidate in Raoul Archambault Jr., who left the Budget Bureau in December to campaign and has pledges from the State's top Republicans.
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 51. Names: Archambault. Check: the day.'
+    tags: [name:archambault-raoul-jr, state:ri]
+  - id: cal.1960-01-08.governors-30
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: governors
+    also: [elections-1960]
+    c: 'Rhode Island: Gov. Del Sesto means to run for a second term, probably unopposed in his primary; Lt. Gov. John A. Notte Jr. has announced for the Democrats, and Roberts is possible if there is no Senate vacancy.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 51. Names: Del Sesto, Notte, Roberts. Check: the day.'
+    tags: [name:del-sesto-christopher, name:notte-john-a-jr, name:dennis-j-roberts, state:ri]
+  - id: cal.1960-01-08.elections-1960-44
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960
+    also: [congress]
+    c: 'South Carolina: Thurmond, 57, is expected to meet no serious opposition in primary or general election.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 51. Names: Thurmond. Check: the day.'
+    tags: [name:thurmond-strom, state:sc]
+  - id: cal.1960-01-08.elections-1960-45
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960
+    also: [congress]
+    c: 'South Dakota: Mundt, 59, is an unannounced but hard-running candidate for a third term, with no primary opposition expected; Rep. McGovern now seems to have the inside track to oppose him, ahead of Kenneth Holum, the 1956 candidate.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 51. Names: Mundt, McGovern, Holum. Check: the day.'
+    tags: [name:mundt-karl-e, name:mcgovern-george, name:holum-kenneth, state:sd]
+  - id: cal.1960-01-08.governors-31
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: governors
+    also: [elections-1960]
+    c: 'South Dakota: Gov. Herseth will run for a second term; House Speaker Archie Gubbrud appears the Republican favorite.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 51. Names: Herseth, Gubbrud. Check: the day.'
+    tags: [name:herseth-ralph, name:gubbrud-archie, state:sd]
+  - id: cal.1960-01-08.elections-1960-46
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960
+    also: [congress]
+    c: 'Tennessee: Kefauver, 56, means to run for a third term; no one has announced against him, but there is much talk of ex-Gov. Frank G. Clement and Circuit Judge Andrew W. Taylor. Kefauver, thought shaky after 1956, is reported to have mended fences on an exhaustive tour and may escape the hard primary once expected.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 51–52. Names: Kefauver, Clement, Taylor. Check: the day.'
+    tags: [name:kefauver-estes, name:clement-frank-g, name:andrew-w-taylor, state:tn]
+  - id: cal.1960-01-08.elections-1960-47
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960
+    also: [congress]
+    c: 'Texas: Johnson, 51, campaigned through the State during the recess for a third term; a new law would let him stand in November for both the Senate and the Presidency, and his renomination seems assured.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 52. Names: Johnson. Check: the day.'
+    tags: [name:johnson-lyndon-b, state:tx]
+  - id: cal.1960-01-08.governors-32
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: governors
+    also: [elections-1960]
+    c: 'Texas: Gov. Price Daniel is expected to seek a third term but has not announced; Attorney General Will Wilson has been discussed as a rival in the Democratic primary.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 52. Names: Daniel, Wilson. Check: the day.'
+    tags: [name:daniel-price, name:wilson-will-r, state:tx]
+  - id: cal.1960-01-08.governors-33
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: governors
+    also: [elections-1960]
+    c: 'Utah: Gov. George D. Clyde is expected to seek a second term. J. Bracken Lee, whom he beat in the 1956 primary, now mayor of Salt Lake City, may run, though most observers think he would rather try for the Senate in 1962.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 52. Names: Clyde, Lee. Check: the day.'
+    tags: [name:clyde-george-d, name:lee-j-bracken, state:ut]
+  - id: cal.1960-01-08.governors-34
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: governors
+    also: [elections-1960]
+    c: 'Utah Democrats: Mayor William Barlocker of St. George has announced; House Speaker Sheldon Brewster is touring the State, undeclared; attorney Ira Huggins, state Rep. Frank Browning and state Sen. Alonzo F. Hopkin are also mentioned.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 52. Names: Barlocker, Brewster, Huggins, Browning, Hopkin. Check: the day.'
+    tags: [name:barlocker-william-a, name:sheldon-brewster, name:huggins-ira-a, name:frank-browning, name:alonzo-f-hopkin, state:ut]
+  - id: cal.1960-01-08.governors-35
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: governors
+    also: [elections-1960]
+    c: 'Vermont: interest centers on the one House seat, which Republicans are anxious to win back from Meyer, the first Democrat to hold it in 106 years (1958). Gov. Stafford may run for it instead of a second term, announcing only after the 1960 legislature; then Lt. Gov. Robert S. Babcock would be in line for the Republican nomination for governor.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 52. Names: Meyer, Stafford, Babcock. Check: the day.'
+    tags: [name:william-h-meyer, name:stafford-robert-t, name:babcock-robert-s, state:vt]
+  - id: cal.1960-01-08.governors-36
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: governors
+    also: [elections-1960]
+    c: Vermont Democrats wait on Stafford; their possibles for governor include Bernard J. Leddy, who ran him close in 1958, and state Sen. Russell Niquette.
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 52. Names: Stafford, Leddy, Niquette. Check: the day.'
+    tags: [name:stafford-robert-t, name:bernard-j-leddy, name:niquette-russell-f, state:vt]
+  - id: cal.1960-01-08.elections-1960-48
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960
+    also: [congress]
+    c: 'Virginia: A. Willis Robertson, 71, has announced for another term, with no opposition in sight.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 52. Names: Robertson. Check: the day.'
+    tags: [name:robertson-absalom-w, state:va]
+  - id: cal.1960-01-08.governors-37
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: governors
+    also: [elections-1960]
+    c: 'Washington: Rosellini appears to have a clear path to renomination; Superintendent of Public Instruction Lloyd J. Andrews leads for the Republicans, with Chuck Carroll, Zeke Clark and Terry Woodall mentioned.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 52. Names: Rosellini, Andrews, Carroll, Clark, Woodall. Check: the day.'
+    tags: [name:rosellini-albert-d, name:andrews-lloyd-j, name:chuck-carroll, name:zeke-clark, name:terry-woodall, state:wa]
+  - id: cal.1960-01-08.elections-1960-49
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960
+    also: [congress]
+    c: 'West Virginia: Randolph, 57, has announced for a full term. The State organization and national Republican leaders favor Gov. Underwood to oppose him; Underwood has not said whether he will.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 52. Names: Randolph, Underwood. Check: the day.'
+    tags: [name:randolph-jennings, name:underwood-cecil-h, state:wv]
+  - id: cal.1960-01-08.governors-38
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: governors
+    also: [elections-1960]
+    c: 'West Virginia: four Democrats have filed for governor, Attorney General W. W. Barron, House Speaker Harry R. Pauley, state chairman Hulett C. Smith and State Treasurer Orel Skeen; Senate President Ralph Bean is reportedly considering it.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 52. Names: Barron, Pauley, Smith, Skeen, Bean. Check: the day.'
+    tags: [name:barron-w-w, name:harry-r-pauley, name:smith-hulett-c, name:orel-skeen, name:ralph-bean, state:wv]
+  - id: cal.1960-01-08.governors-39
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: governors
+    also: [elections-1960]
+    c: 'West Virginia: no Republican has yet filed for governor; Harold Neely, Rep. Arch A. Moore Jr. and ex-Sens. Chapman Revercomb and John D. Hoblitzell Jr. are mentioned, and the last three also for the Senate if Underwood declines it.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 52. Names: Neely, Moore, Revercomb, Hoblitzell, Underwood. Check: the day.'
+    tags: [name:neely-harold-e, name:moore-arch-a-jr, name:revercomb-chapman, name:john-d-hoblitzell-jr, name:underwood-cecil-h, state:wv]
+  - id: cal.1960-01-08.governors-40
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: governors
+    also: [elections-1960]
+    c: 'Wisconsin: Gov. Nelson means to run for a second term; businessman Philip G. Kuehn, a former state Republican chairman, is expected to seek the nomination against him, and ex-Rep. Glenn R. Davis, Sen. Wiley and ex-Gov. Vernon W. Thomson have been mentioned.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 52. Names: Nelson, Kuehn, Davis, Wiley, Thomson. Check: the day.'
+    tags: [name:nelson-gaylord-a, name:kuehn-philip-g, name:davis-glenn-r, name:wiley-alexander, name:thomson-vernon-w, state:wi]
+  - id: cal.1960-01-08.elections-1960-50
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960
+    also: [congress]
+    c: 'Wyoming: O''Mahoney, 75, is a doubtful candidate, having neither declared nor withdrawn his 1954 word that this would be his last term; he is reported recovering from his June 1959 stroke but not at full strength. Hepburn T. Armstrong has declared for the seat.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 52. Names: O''Mahoney, Armstrong. Check: the day.'
+    tags: [name:omahoney-joseph-c, name:hepburn-t-armstrong, state:wy]
+  - id: cal.1960-01-08.elections-1960-51
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960
+    also: [congress]
+    c: 'Wyoming: if O''Mahoney retires, Democrats who might enter include Raymond B. Whitaker, state school superintendent Velma Linford and Secretary of State Jack R. Gage.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 52. Names: O''Mahoney, Whitaker, Linford, Gage. Check: the day.'
+    tags: [name:omahoney-joseph-c, name:raymond-b-whitaker, name:velma-linford, name:gage-jack-r, state:wy]
+  - id: cal.1960-01-08.elections-1960-52
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960
+    also: [congress]
+    c: Wyoming Republicans expect a primary contest between ex-Sen. Frank A. Barrett, counsel of the Agriculture Department, who says only that he is considering it, and Rep. Keith Thomson, who says only that he will not seek reelection to the House.
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 52. Names: Barrett, Thomson. Check: the day.'
+    tags: [name:barrett-frank-a, name:thomson-keith, state:wy]
+  - id: cal.1960-01-08.elections-1960-primaries
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960-primaries
+    also: [congress]
+    c: Filing deadlines for Congress are not set in Georgia and Pennsylvania, and Georgia's primary date is not set; South Carolina's deadline is to follow its State convention by two weeks. Connecticut nominates Representatives by party convention, a candidate with 20 percent of its vote able to force a primary; Delaware nominates by convention; Utah's conventions name its primary candidates.
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. Check: the day.'
+    tags: [state:ga, state:pa, state:sc, state:ct, state:de, state:ut]
+  - id: cal.1960-01-08.elections-1960-53
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960
+    also: [congress]
+    c: 'CQ''s election guide gives each State''s House delegation by party, vacancies counted to the party that last held the seat: New York, 24 Republicans to 19 Democrats; California and Pennsylvania, 14 to 16; Texas, 1 to 21.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. The House delegations, Republicans/Democrats: AL 0/9, AK 0/1, AZ 1/1, AR 0/6, CA 14/16, CO 1/3, CT 0/6, DE 0/1, FL 1/7, GA 0/10, HI 0/1, ID 1/1, IL 11/14, IN 3/8, IA 5/3, KS 3/3, KY 1/7, LA 0/8, ME 1/2, MD 0/7, MA 6/8, MI 11/7, MN 5/4, MS 0/6, MO 1/10, MT 0/2, NE 2/2, NV 0/1, NH 2/0, NJ 9/5, NM 0/2, NY 24/19, NC 1/11, ND 1/1, OH 14/9, OK 1/5, OR 1/3, PA 14/16, RI 0/2, SC 0/6, SD 1/1, TN 2/7, TX 1/21, UT 1/1, VT 0/1, VA 2/8, WA 1/6, WV 1/5, WI 5/5, WY 1/0. Check: the day.'
+    tags: [state:ny, state:ca, state:pa, state:tx]
+  - id: cal.1960-01-08.congress-7
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: congress
+    c: Noah M. Mason, 77, Simpson's successor as ranking Republican on Ways and Means, keeps calling for loopholes to be plugged, "Let's tax the untaxed to ease the tax load upon the overtaxed," and warns that the country is being taxed into socialism; for 14 years he has quit on July 31 rather than sit in August, breaking the boycott in 1959.
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 54–55. Names: Mason, Simpson. Check: the day.'
+    tags: [name:mason-noah-m, name:richard-m-simpson]
+  - id: cal.1960-01-08.congress-8
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: congress
+    also: [republican-party-congress]
+    c: Byrnes, 46, chairman of the House Republican Policy Committee, which coordinates the party's congressional strategy with the White House, calls himself an economy-minded conservative; he is generally held the Republicans' top authority on tax matters and is a personal friend of Nixon.
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 55. Names: Byrnes, Nixon. Check: the day.'
+    tags: [name:byrnes-john-w, name:nixon-richard-m]
+  - id: cal.1960-01-08.defense-9
+    when: Jan. 8
+    date: '1960-01-08'
+    thread: defense
+    also: [congress]
+    c: 'Paul Douglas, chairman of the Joint Economic Committee, names a Defense Procurement Subcommittee to open public hearings on Jan. 28: Douglas, O''Mahoney and Javits, and Representatives Patman, Bolling, Curtis of Missouri and Widnall.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 57. Names: Douglas, O''Mahoney, Javits, Patman, Bolling, Curtis, Widnall.'
+    tags: [name:douglas-paul-h, name:omahoney-joseph-c, name:javits-jacob-k, name:patman-wright, name:bolling-richard, name:curtis-thomas-b, name:widnall-william-b]
+  - id: cal.1960-01-08.elections-1960-religion
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: elections-1960-religion
+    also: [congress]
+    c: 'CQ, from the Library of Congress, tallies the 86th Congress by faith: Protestants 413 (85 senators, 328 representatives), Methodists 98, Presbyterians 67, Baptists and Episcopalians 64 each; Roman Catholics 102 (12 and 90); Jewish 12; one Sikh, in the House. The twelve Catholic senators: Dodd, Muskie, Kennedy, Hart, McNamara, McCarthy, Mansfield, Murray, Chavez, Lausche, Pastore and O''Mahoney.{1} The count is the Library of Congress''s Legislative Reference Service''s: Congregationalists 27, Lutherans 22; of the Jews, 2 are senators and 10 representatives; no faith is given for four (1 senator, 3 representatives), and five House seats are vacant.{2}'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 61–63. [[w.cq-weekly-report]], Jan. 8, 1960, 61. Names: Dodd, Muskie, Kennedy, Hart, McNamara, McCarthy, Mansfield, Murray, Chavez, Lausche, Pastore, O''Mahoney. Check: the day.'
+    src:
+      c: cea3b83a
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 61–63: 1'
+        - 'w.cq-weekly-report Jan. 8, 1960, 61: 2'
+    tags: [name:dodd-thomas-j, name:muskie-edmund-s, name:kennedy-john-f, name:hart-philip-a, name:mcnamara-patrick-v, name:mccarthy-eugene-j, name:james-e-murray, name:mansfield-mike, name:chavez-dennis, name:lausche-frank-j, name:pastore-john-o, name:omahoney-joseph-c]
+  - id: cal.1960-01-08.states-and-cities
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: states-and-cities
+    c: Mayor Wagner and Governor Rockefeller call for a full report on the redecorating of Manhattan borough president Hulan Jack's apartment, paid for by Sidney J. Ungar, a real estate operator who was then seeking a slum-clearance contract from the city board of estimate, of which Jack is a member.
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 59. Before the span: Jack''s grand-jury testimony of Dec. 21–23, 1959, and the support of Dec. 19. Check: the day (CQ gives none for the calls). Names: Wagner, Rockefeller, Jack, Ungar.'
+    tags: [name:wagner-robert-f-jr, name:rockefeller-nelson, name:hulan-jack, name:sidney-j-ungar]
+  - id: cal.1960-01-08.congress-mcculloch
+    when: By Jan. 8
+    date: '1960-01-08'
+    thread: congress
+    c: McCulloch, Republican of Ohio, acting chairman of the National Republican Congressional Committee, the House campaign committee, since Simpson named him on Dec. 31, is also its vice chairman and legal adviser, and the senior Republican on the House Judiciary and Select Small Business Committees.
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 59. Names: McCulloch, Simpson. Check: the day.'
+    tags: [name:mcculloch-william-m, name:richard-m-simpson]
   - id: cal.1960-01-09.elections-1960
     when: Jan. 9
     date: '1960-01-09'
@@ -10939,17 +12221,20 @@ entries:
     place: louisiana
     thread: governors
     also: [elections-1960]
-    c: 'Louisiana''s Democratic runoff for governor: Davis, governor 1944–48, over Morrison, mayor of New Orleans, 487,681 to 414,110, 54.1 percent.{3} First primary, Dec. 5: Morrison over Davis, 278,956 to 213,551, 33.1 percent; a segregationist State senator 143,095, 17.0 percent, who then endorses Davis. The runoff fought over Morrison''s Negro vote.{4} Long and State Sen. William Rainach, third in the first primary, back Davis, who promises a State sovereignty commission on segregation with Rainach at its head. Morrison, a Catholic from downstate who also campaigned as a segregationist, won little upstate; Davis''s lead came from the segregationist Protestant parishes of the north and center. Davis faces the Republican Grevemberg and the States'' Rights candidate Kent Courtney on Apr. 19 and is to take office May 10. Morrison had backed Kennedy; a number of Davis''s backers reportedly favor Johnson.{2}'
+    c: 'Louisiana''s Democratic runoff for governor: Davis, governor 1944–48, over Morrison, mayor of New Orleans, 487,681 to 414,110, 54.1 percent.{3} First primary, Dec. 5: Morrison over Davis, 278,956 to 213,551, 33.1 percent;{5} a segregationist State senator 143,095, 17.0 percent, who then endorses Davis. The runoff fought over Morrison''s Negro vote.{6} Long and State Sen. William Rainach, third in the first primary, back Davis, who promises a State sovereignty commission on segregation with Rainach at its head. Morrison, a Catholic from downstate who also campaigned as a segregationist, won little upstate; Davis''s lead came from the segregationist Protestant parishes of the north and center. Davis faces the Republican Grevemberg and the States'' Rights candidate Kent Courtney on Apr. 19 and is to take office May 10. Morrison had backed Kennedy; a number of Davis''s backers reportedly favor Johnson.{2}'
     cut_from:
       '3': '1'
       '4': '1'
-    n: 'The figures as [Wikipedia](https://en.wikipedia.org/wiki/1960_Louisiana_gubernatorial_election) gives them. [[w.cq-weekly-report]], Jan. 15, 1960, 91. [[w.cq-weekly-report]], Jan. 1, 1960, ii. Check: La. Secretary of State, *Primary Election Returns*, 1959–60 (HathiTrust, search only). To check: [[w.fairclough-race-and-democracy]]; [[w.haas-delesseps-s-morrison-and]]; [[w.liebling-earl-of-louisiana]]; [[w.black-southern-governors-and-civil]]; [[w.bartley-southern-elections]]. Names: Jimmie Davis, deLesseps Morrison, Long, Rainach, Grevemberg, Courtney, Kennedy, Johnson.'
+      '5': '4'
+      '6': '4'
+    n: 'The figures as [Wikipedia](https://en.wikipedia.org/wiki/1960_Louisiana_gubernatorial_election) gives them. [[w.cq-weekly-report]], Jan. 15, 1960, 91. [[w.cq-weekly-report]], Jan. 1, 1960, ii. [[w.cq-weekly-report]], Jan. 8, 1960, 48 (the runoff, and the Apr. 19 election against Grevemberg). Check: La. Secretary of State, *Primary Election Returns*, 1959–60 (HathiTrust, search only). To check: [[w.fairclough-race-and-democracy]]; [[w.haas-delesseps-s-morrison-and]]; [[w.liebling-earl-of-louisiana]]; [[w.black-southern-governors-and-civil]]; [[w.bartley-southern-elections]]. Names: Jimmie Davis, deLesseps Morrison, Long, Rainach, Grevemberg, Courtney, Kennedy, Johnson.'
     src:
       c: 3be5d8d7
       rows:
-        - 'https://en.wikipedia.org/wiki/1960_Louisiana_gubernatorial_election: 3, 4'
+        - 'https://en.wikipedia.org/wiki/1960_Louisiana_gubernatorial_election: 3, 5, 6'
         - 'w.cq-weekly-report Jan. 15, 1960, 91: 2'
         - 'w.cq-weekly-report Jan. 1, 1960, ii: date'
+        - 'w.cq-weekly-report Jan. 8, 1960, 48: 3, 5'
     tags: [name:davis-jimmie-h, name:morrison-delesseps-s, state:la, city:new-orleans, a:place:louisiana, a:place:new-orleans, name:earl-k-long, name:william-m-rainach, name:grevemberg-francis, name:kent-courtney, name:kennedy-john-f, name:johnson-lyndon-b]
     short: Davis over Morrison
     time_range:
@@ -14276,12 +15561,13 @@ entries:
     place: washington
     thread: soviet-union
     c: Soviet Ambassador Menshikov and Charles Bohlen, former U.S. Ambassador to Moscow, begin meetings at Washington on the Soviet repayment of its World War II debt to the United States.{1} Menshikov insists that a settlement of lend-lease come with a trade agreement on a most-favored-nation basis and long-term credits on acceptable terms.{2}
-    n: '[FRUS 1958–60, X, pt. 1, doc. 142](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d142) (Herter to Eisenhower, Jan. 20: the Soviet note of Dec. 22, 1959, "prepared to begin negotiations in Washington on January 11"; n.2, Bohlen the U.S. negotiator; n.3, Menshikov the Soviet representative). "Su-Mei kaishi taolun zhanshi zhaiwu wenti" 苏美开始讨论战时债务问题 ("Soviet Union and U.S. Begin Discussing the Wartime Debt Problem"), [[w.cankao-xiaoxi]], [Jan. 13, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/01/13/3/). Check: FRUS gives Menshikov''s demands for the first two meetings, Jan. 11 and 15, together. To check: telegram 1499 to Moscow, Jan. 12, 1960, Department of State, Central Files, 711.56/1–1260 (cited by FRUS 1958–60, X, pt. 1, doc. 142 n.4). Names: Menshikov, Bohlen.'
+    n: '[FRUS 1958–60, X, pt. 1, doc. 142](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d142) (Herter to Eisenhower, Jan. 20: the Soviet note of Dec. 22, 1959, "prepared to begin negotiations in Washington on January 11"; n.2, Bohlen the U.S. negotiator; n.3, Menshikov the Soviet representative). "Su-Mei kaishi taolun zhanshi zhaiwu wenti" 苏美开始讨论战时债务问题 ("Soviet Union and U.S. Begin Discussing the Wartime Debt Problem"), [[w.cankao-xiaoxi]], [Jan. 13, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/01/13/3/). [[w.cq-weekly-report]], Jan. 8, 1960, 44 (talks announced Dec. 24 to begin Jan. 11). Check: FRUS gives Menshikov''s demands for the first two meetings, Jan. 11 and 15, together. To check: telegram 1499 to Moscow, Jan. 12, 1960, Department of State, Central Files, 711.56/1–1260 (cited by FRUS 1958–60, X, pt. 1, doc. 142 n.4). Names: Menshikov, Bohlen.'
     src:
       c: 6d21b0d2
       rows:
         - 'https://cn.govopendata.com/cankaoxiaoxi/1960/01/13/3/: 1'
         - 'https://history.state.gov/historicaldocuments/frus1958-60v10p1/d142: 1, 2'
+        - 'w.cq-weekly-report Jan. 8, 1960, 44: 1, 2'
     tags: [name:menshikov-mikhail, name:bohlen-charles-e, polity:ussr, polity:us, a:place:moscow, a:place:washington, a:polity:us]
   - id: cal.1960-01-11.africa
     when: Jan. 11
@@ -15043,6 +16329,15 @@ entries:
     thread: labor
     c: A labor legislative conference under AFL-CIO auspices is to meet at the Willard Hotel, Washington.
     n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. Check: that it took place as announced.'
+  - id: cal.1960-01-11.jobs-and-wages
+    when: Jan. 11
+    date: '1960-01-11'
+    place: lynn
+    thread: jobs-and-wages
+    also: [congress]
+    c: The Senate Special Committee on Unemployment Problems is to hold field hearings at Lynn, Mass.
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, ii. Check: that it took place as announced.'
+    tags: [state:ma]
   - id: cal.1960-01-12.economy
     when: Jan. 12
     date: '1960-01-12'
@@ -15062,15 +16357,19 @@ entries:
     place: paris
     thread: european-community
     also: [trade]
-    c: 'Paris.{1} Dillon to the Special Economic Committee, thirteen governments and the EEC Commission, set up by the Western heads of government Dec. 21, 1959. The American aims, all agreed: the OEEC remade, the United States and Canada full members; a committee, the United States in it, on the trade of the Six and the Seven; a group of capital-exporting countries on aid. The Seven had signed the Stockholm Convention, the European Free Trade Association, Jan. 4.{2} Dutch Foreign Minister Luns is chosen chairman of the two-day meeting. Dillon''s proposals are procedural: a study of whether a successor to the OEEC is advisable, a matter for the twenty governments in or tied to the OEEC (the United States and Canada as observers or associates) after full discussion by senior officials, with working papers drafted by a group of three, one for the Seven, one for the Six and one for the other OEEC members and associates; for aid, in the eighteen months before the new body forms, an informal group of countries able to make effective, long-term, bilateral contributions, consulting the World Bank, the OEEC and others; and an agreement to meet on the European trade questions named in the Dec. 21 communiqué, the thirteen-nation committee to go on meeting for this.{3} The Development Assistance Group is established at Paris Jan. 14.{4}'
-    n: '[FRUS 1961–63, IX, doc. 102](https://history.state.gov/historicaldocuments/frus1961-63v09/d102) (n.5: the reference may be to the U.S. draft on the Development Assistance Group and its terms of reference, circulated Jan. 12). [FRUS 1958–60, IV, doc. 31](https://history.state.gov/historicaldocuments/frus1958-60v04/d31) (Kohler, Dec. 7, 1960: the ministerial meeting at Paris, Jan. 14, agreed to set up a group of four experts on remaking the OEEC); [FRUS 1958–60, IV, doc. 206](https://history.state.gov/historicaldocuments/frus1958-60v04/d206) (Current Economic Developments, Oct. 11) n.2. "Xifang shisan guo jingji huiyi kaimu Meiguo tichu jiaqiang kongzhi Xi''ou de sandian jianyi" 西方十三国经济会议开幕美国提出加强控制西欧的三点建议 ("Western Thirteen-Nation Economic Conference Opens; U.S. Makes Three Proposals to Tighten Control of Western Europe"), [[w.cankao-xiaoxi]], [Jan. 14, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/01/14/3/). FRUS 1958–60, VII, pt. 1, docs. [95](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d95), [97](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d97), [98](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d98) (Dillon to Eisenhower, Jan. 14). Dillon''s address: [[w.department-of-state-bulletin]], [Feb. 1, 1960, 140–145](https://archive.org/details/departmentofstat421960unit/page/140/mode/1up). To check: [[w.camps-britain-and-the-european]]; [[w.lundestad-empire-by-integration]]; [[w.winand-eisenhower-kennedy-and-the]]; [[w.giauque-grand-designs-and-visions]]; [[w.ball-discipline-of-power]]. Names: Dillon, Luns.'
+    c: 'Paris.{1} Dillon to the Special Economic Committee, thirteen governments and the EEC Commission, set up by the Western heads of government Dec. 21, 1959.{5} The American aims, all agreed: the OEEC remade, the United States and Canada full members; a committee, the United States in it, on the trade of the Six and the Seven; a group of capital-exporting countries on aid. The Seven had signed the Stockholm Convention, the European Free Trade Association, Jan. 4.{6} Dutch Foreign Minister Luns is chosen chairman of the two-day meeting. Dillon''s proposals are procedural: a study of whether a successor to the OEEC is advisable, a matter for the twenty governments in or tied to the OEEC (the United States and Canada as observers or associates) after full discussion by senior officials, with working papers drafted by a group of three, one for the Seven, one for the Six and one for the other OEEC members and associates; for aid, in the eighteen months before the new body forms, an informal group of countries able to make effective, long-term, bilateral contributions, consulting the World Bank, the OEEC and others; and an agreement to meet on the European trade questions named in the Dec. 21 communiqué, the thirteen-nation committee to go on meeting for this.{3} The Development Assistance Group is established at Paris Jan. 14.{4}'
+    cut_from:
+      '5': '2'
+      '6': '2'
+    n: '[FRUS 1961–63, IX, doc. 102](https://history.state.gov/historicaldocuments/frus1961-63v09/d102) (n.5: the reference may be to the U.S. draft on the Development Assistance Group and its terms of reference, circulated Jan. 12). [FRUS 1958–60, IV, doc. 31](https://history.state.gov/historicaldocuments/frus1958-60v04/d31) (Kohler, Dec. 7, 1960: the ministerial meeting at Paris, Jan. 14, agreed to set up a group of four experts on remaking the OEEC); [FRUS 1958–60, IV, doc. 206](https://history.state.gov/historicaldocuments/frus1958-60v04/d206) (Current Economic Developments, Oct. 11) n.2. "Xifang shisan guo jingji huiyi kaimu Meiguo tichu jiaqiang kongzhi Xi''ou de sandian jianyi" 西方十三国经济会议开幕美国提出加强控制西欧的三点建议 ("Western Thirteen-Nation Economic Conference Opens; U.S. Makes Three Proposals to Tighten Control of Western Europe"), [[w.cankao-xiaoxi]], [Jan. 14, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/01/14/3/). FRUS 1958–60, VII, pt. 1, docs. [95](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d95), [97](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d97), [98](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d98) (Dillon to Eisenhower, Jan. 14). Dillon''s address: [[w.department-of-state-bulletin]], [Feb. 1, 1960, 140–145](https://archive.org/details/departmentofstat421960unit/page/140/mode/1up). [[w.cq-weekly-report]], Jan. 8, 1960, ii (the meeting at Paris, Jan. 12–14, Dillon to attend). To check: [[w.camps-britain-and-the-european]]; [[w.lundestad-empire-by-integration]]; [[w.winand-eisenhower-kennedy-and-the]]; [[w.giauque-grand-designs-and-visions]]; [[w.ball-discipline-of-power]]. Names: Dillon, Luns.'
     src:
       c: 8a882216
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1958-60v07p1/d95: 1, 2'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v07p1/d95: 1, 5, 6'
         - 'https://archive.org/details/departmentofstat421960unit/page/140/mode/1up: 1'
         - 'https://cn.govopendata.com/cankaoxiaoxi/1960/01/14/3/: 3'
         - 'https://history.state.gov/historicaldocuments/frus1958-60v04/d206: 4'
+        - 'w.cq-weekly-report Jan. 8, 1960, ii: 1, 5'
     tags: [name:dillon-c-douglas, name:luns-joseph-m-a-h, a:place:paris, a:polity:us, a:polity:ca, a:place:stockholm]
     short: the OEEC remade
   - id: cal.1960-01-12.elections-1960
@@ -16258,6 +17557,13 @@ entries:
     c: 'De Gaulle to the Count of Paris: his brother''s death has put him in mourning, and his New Year wishes join those for France "of always"; with Yvonne de Gaulle he congratulates the Count and Countess on the engagement of Princess Diane and Duke Carl of Württemberg.'
     n: '[[w.gaulle-lettres-notes-et-carnets]], 314–15. Made public: [[w.gaulle-lettres-notes-et-carnets]] (1985). Names: de Gaulle, the Count of Paris, Princess Diane, Duke Carl, Yvonne de Gaulle.'
     tags: [name:de-gaulle-charles, name:henri-dorleans, name:princess-diane-of-france, name:carl-of-wurttemberg, name:yvonne-de-gaulle, ok:fields-place]
+  - id: cal.1960-01-12.farm
+    when: Jan. 12
+    date: '1960-01-12'
+    thread: farm
+    also: [congress]
+    c: A special investigating subcommittee of the Senate Agriculture and Forestry Committee is to hold a hearing on grain storage.
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, ii. Check: that it took place as announced.'
   - id: cal.1960-01-13.cuba-bay-of-pigs
     when: Jan. 13
     date: '1960-01-13'
@@ -19064,6 +20370,14 @@ entries:
     c: Madrid. The American Embassy gives out the plan of the conference on aid to the new states of Africa, to open on Monday. AP.
     n: '"Wei jinyibu dajin Feizhou kailu Meiguowuyuan guanyuan jiang zai Madeli kaihui" 为进一步打入非洲开路美国务院官员将在马德里开会 ("To Pave the Way for Further Penetration of Africa, State Department Officials Will Meet at Madrid"), [[w.cankao-xiaoxi]], [Jan. 21, 1960, 4](https://cn.govopendata.com/cankaoxiaoxi/1960/01/21/4/). The words: 今天公布 (4).'
     tags: [a:place:madrid]
+  - id: cal.1960-01-15.democratic-party
+    when: Jan. 15–17
+    date: '1960-01-15'
+    place: ann-arbor
+    thread: democratic-party
+    c: A Michigan Democratic leadership conference is to meet at Ann Arbor.
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, ii. Check: that it took place as announced.'
+    tags: [state:mi]
   - id: cal.1960-01-16.china-leadership
     when: Jan. 16
     date: '1960-01-16'
@@ -20129,13 +21443,20 @@ entries:
     c: Bogotá. The paper *El Tiempo* 时代报 prints an article on the role of the United Nations by Indalecio Prieto 因达莱西奥·普烈托, a leader of the Spanish Socialist Party. On China's exclusion he says that persisting in it is an illegal act done under American pressure to wipe out a negative vote in the Security Council; it means not only the anomaly of Chiang Kai-shek's taking China's seat there, he having neither territory nor influence on the great mainland and holding the island of Taiwan under the shelter of the American fleet and army, but a pretext made up that China attacked South Korea. How can 650 million people, a quarter of mankind, be kept out of peaceful cooperation? Xinhua, Bogotá.
     n: '"Xibanya shehuidang lingdaoren Pulietuo qianze Meiguo feifa zuonao huifu wo Lianheguo xiwei" 西班牙社会党领导人普烈托谴责美国非法阻挠恢复我联合国席位 ("Spanish Socialist Leader Prieto Condemns the U.S. for Illegally Obstructing the Restoration of Our U.N. Seat"), [[w.cankao-xiaoxi]], [Jan. 22, 1960, 1](https://cn.govopendata.com/cankaoxiaoxi/1960/01/22/1/). The words: 今天 (1). Names: Chiang Kai-shek. Check: the paper''s name, given on the page as 时代报 and by Xinhua''s dateline at Bogotá, so *El Tiempo* by inference; Prieto''s name as the page gives it.'
     tags: [name:chiang-kai-shek, a:place:bogota, a:polity:prc, a:polity:roc, a:polity:rok]
+  - id: cal.1960-01-17.cities-and-housing
+    when: Jan. 17–21
+    date: '1960-01-17'
+    place: chicago
+    thread: cities-and-housing
+    c: The National Association of Home Builders is to hold its annual convention at the Hilton, Sherman and Coliseum hotels, Chicago.
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, ii. Check: that it took place as announced.'
   - id: cal.1960-01-18.economy
     when: Jan. 18
     date: '1960-01-18'
     thread: economy
     also: [defense]
     c: 'Budget for fiscal 1961: receipts $84 billion, expenditures $79.8 billion, a surplus of $4.2 billion.{1} Defense: new appropriations of $40.6 billion, expenditures of $41 billion.{2} The message asks that the surplus pay down the debt. It puts new mutual security appropriations at nearly $4.2 billion, some $950 million more than this year, with expenditures $100 million higher; spending on the civil space program under NASA is nearly doubled; Corps of Engineers and Reclamation water resources programs come to $1.2 billion, a record; research and development, $8.4 billion; and active forces are to stay at about 2,489,000 men and women at year end. It asks quick action to raise highway and aviation fuel taxes and postal rates, and to keep the present corporate income and excise tax rates one more year. The Defense Department''s military functions take $40,577 million in new appropriations and $40,995 million in expenditures, not counting the Saturn space program. USIS, Washington, Jan. 18.{3}'
-    n: '"Meixinchu fabiao aisenhaoweier de yusuan ziwen guchui jiajin beizhan dali fazhan daodan he huojian" 美新处发表艾森豪威尔的预算咨文鼓吹加紧备战大力发展导弹和火箭 ("USIS Publishes Eisenhower''s Budget Message, Which Preaches Stepped-Up War Preparation and Vigorous Development of Missiles and Rockets"), [[w.cankao-xiaoxi]], [Jan. 19, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/3/). Annual Budget Message to the Congress: Fiscal Year 1961, [1960–61 Pub. Papers 37](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=89) (Jan. 18, 1960). [[w.watson-into-the-missile-age]], 348–49; [[w.stein-fiscal-revolution-in-america]], 349, 357–58 (the receipts, expenditures and surplus). [[w.sundquist-politics-and-policy]], 33–34 (the surplus, $4.2 billion). To check: [[w.morgan-eisenhower-versus-the-spenders]]; [[w.budget-of-the-united]], M4–M6, M16, M20–M23, 440–42 (cited by [[w.watson-into-the-missile-age]], 349 n.126). Names: Eisenhower.'
+    n: '"Meixinchu fabiao aisenhaoweier de yusuan ziwen guchui jiajin beizhan dali fazhan daodan he huojian" 美新处发表艾森豪威尔的预算咨文鼓吹加紧备战大力发展导弹和火箭 ("USIS Publishes Eisenhower''s Budget Message, Which Preaches Stepped-Up War Preparation and Vigorous Development of Missiles and Rockets"), [[w.cankao-xiaoxi]], [Jan. 19, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/3/). Annual Budget Message to the Congress: Fiscal Year 1961, [1960–61 Pub. Papers 37](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=89) (Jan. 18, 1960). [[w.watson-into-the-missile-age]], 348–49; [[w.stein-fiscal-revolution-in-america]], 349, 357–58 (the receipts, expenditures and surplus); [[w.cq-weekly-report]], Jan. 8, 1960, ii (the Budget Message listed for the day). [[w.sundquist-politics-and-policy]], 33–34 (the surplus, $4.2 billion). To check: [[w.morgan-eisenhower-versus-the-spenders]]; [[w.budget-of-the-united]], M4–M6, M16, M20–M23, 440–42 (cited by [[w.watson-into-the-missile-age]], 349 n.126). Names: Eisenhower.'
     src:
       c: 83aec22c
       rows:
@@ -20145,6 +21466,7 @@ entries:
         - 'via w.watson-into-the-missile-age 349 n.126: 1, 2'
         - 'w.sundquist-politics-and-policy 33–34: 1'
         - 'https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/3/: 1, 2, 3'
+        - 'w.cq-weekly-report Jan. 8, 1960, ii: date'
     tags: [name:eisenhower-dwight-d, budget:1961, a:place:washington]
     time_range:
       - 1960-01-18T14:00Z
@@ -20995,8 +22317,17 @@ entries:
     place: washington
     thread: soviet-union
     also: [intelligence, congress]
-    c: Washington. Allen Dulles, Director of Central Intelligence, gives a long report to the Senate Foreign Relations Committee in a closed session of two hours and fifty minutes, reviewing developments and Soviet strength in every part of the world. The report is wholly off the record; no one present will give reporters any detail of it. UPI; Reuters.
-    n: '"Zai Mei can yuan waiwei hui mimi huiyi shang Ailun Dulesi tan dong-xi shili" 在美参院外委会秘密会议上艾伦·杜勒斯谈东西方实力 ("At the U.S. Senate Foreign Relations Committee''s Secret Meeting Allen Dulles Speaks of East and West Strength"), [[w.cankao-xiaoxi]], [Jan. 21, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/01/21/3/). The words: 今天 (3). Names: Dulles.'
+    c: Washington.{2} Allen Dulles, Director of Central Intelligence, gives a long report to the Senate Foreign Relations Committee in a closed session of two hours and fifty minutes, reviewing developments and Soviet strength in every part of the world.{3} The report is wholly off the record; no one present will give reporters any detail of it. UPI; Reuters.{4}
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '"Zai Mei can yuan waiwei hui mimi huiyi shang Ailun Dulesi tan dong-xi shili" 在美参院外委会秘密会议上艾伦·杜勒斯谈东西方实力 ("At the U.S. Senate Foreign Relations Committee''s Secret Meeting Allen Dulles Speaks of East and West Strength"), [[w.cankao-xiaoxi]], [Jan. 21, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/01/21/3/). The words: 今天 (3). [[w.cq-weekly-report]], Jan. 8, 1960, ii (a Foreign Relations hearing on over-all foreign policy listed for the day). Names: Dulles.'
+    src:
+      c: 94e774c6
+      rows:
+        - 'https://cn.govopendata.com/cankaoxiaoxi/1960/01/21/3/: 2, 3, 4'
+        - 'w.cq-weekly-report Jan. 8, 1960, ii: 3'
     tags: [name:dulles-allen-w, a:place:washington]
   - id: cal.1960-01-18.congress
     when: Jan. 18
@@ -21154,6 +22485,14 @@ entries:
     c: The Supreme Court is to hear the appeal of the Shreveport ruling that the Civil Rights Commission's investigating procedures were not authorized; the Commission has suspended its voting investigations pending it.
     n: '[[w.cq-weekly-report]], Jan. 1, 1960, 28–29. Check: that it took place as announced.'
     tags: [ok:fields-place]
+  - id: cal.1960-01-18.congress-powell
+    when: Jan. 18
+    date: '1960-01-18'
+    thread: congress-powell
+    also: [crime-and-hijacking, congress]
+    c: Powell's announced day to begin putting the names of alleged numbers operators into the Congressional Record, one a week.
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 59. Names: Powell. Check: whether he did.'
+    tags: [name:powell-adam-clayton-jr]
   - id: cal.1960-01-19.japan-and-korea
     when: Jan. 19
     date: '1960-01-19'
@@ -21198,16 +22537,20 @@ entries:
     date: '1960-01-19'
     place: washington
     thread: defense
-    c: 'Senate Armed Services, Russell in the chair, opens executive hearings on the defense posture: Gates, Secretary-designate, and Twining.{1} Their case, by Fursenko and Naftali: the Soviets may have more ICBMs, but American bombers and submarines carry more nuclear firepower; a missile gap, no deterrence gap.{2} Russell: "I can''t accept the statement that there is no missile gap. I think there is."{3} Before the Preparedness Investigating and Aeronautical and Space Sciences Committees, in joint meetings, Gates and Twining testify that the Soviets may soon have more operational ICBMs, but that other American strategic systems ensure no deterrence gap; Gates explains that estimates now give the probable Soviet program, not raw capabilities.{4}'
-    n: '[Daily Digest, 106 Cong. Rec. D16](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=14) (Jan. 19, 1960). [[w.fursenko-khrushchevs-cold-war]], 253 (the testimony; Russell); [[w.jackson-allen-welsh-dulles-vol-5]], 93–94. Check: the day: the work gives Russell''s words and the testimony only as on the 1961 defense budget (253); the Digest has Gates and Twining before Senate Armed Services Jan. 19, before House Armed Services Jan. 21–22 and before the Senate Appropriations subcommittee Feb. 1. See [[cal.1960-01-26.defense]]. Names: Russell, Gates, Twining.'
+    c: 'Senate Armed Services, Russell in the chair, opens executive hearings on the defense posture: Gates, Secretary-designate, and Twining.{1} Their case, by Fursenko and Naftali: the Soviets may have more ICBMs, but American bombers and submarines carry more nuclear firepower;{5} a missile gap, no deterrence gap.{6} Russell: "I can''t accept the statement that there is no missile gap. I think there is."{3} Before the Preparedness Investigating and Aeronautical and Space Sciences Committees, in joint meetings, Gates and Twining testify that the Soviets may soon have more operational ICBMs, but that other American strategic systems ensure no deterrence gap; Gates explains that estimates now give the probable Soviet program, not raw capabilities.{4}'
+    cut_from:
+      '5': '2'
+      '6': '2'
+    n: '[Daily Digest, 106 Cong. Rec. D16](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=14) (Jan. 19, 1960). [[w.fursenko-khrushchevs-cold-war]], 253 (the testimony; Russell); [[w.jackson-allen-welsh-dulles-vol-5]], 93–94; [[w.cq-weekly-report]], Jan. 8, 1960, ii (a briefing on the defense posture, listed for the day). Check: the day: the work gives Russell''s words and the testimony only as on the 1961 defense budget (253); the Digest has Gates and Twining before Senate Armed Services Jan. 19, before House Armed Services Jan. 21–22 and before the Senate Appropriations subcommittee Feb. 1. See [[cal.1960-01-26.defense]]. Names: Russell, Gates, Twining.'
     src:
       c: feec3c6f
       rows:
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=14: 1'
-        - 'w.fursenko-khrushchevs-cold-war 253: 1, 2, 3'
-        - 'via w.fursenko-khrushchevs-cold-war 253 n.40: 2'
+        - 'w.fursenko-khrushchevs-cold-war 253: 1, 5, 6, 3'
+        - 'via w.fursenko-khrushchevs-cold-war 253 n.40: 5, 6'
         - 'via w.fursenko-khrushchevs-cold-war 253 n.41: 3'
         - 'w.jackson-allen-welsh-dulles-vol-5 93–94: 4'
+        - 'w.cq-weekly-report Jan. 8, 1960, ii: 1, 5'
     gloss:
       title: Commentary
       text:
@@ -22273,7 +23616,12 @@ entries:
     date: '1960-01-20'
     thread: economy
     c: Economic Report. Output in the fourth quarter of 1959 at an annual rate of $482 billion, despite the steel strike; employment a record 66.2 million. The surplus to retire debt; prices and wages to be held by "informed public opinion," not controls.
-    n: 'Annual Message Presenting the Economic Report to the Congress, [1960–61 Pub. Papers 117](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=169) (Jan. 20, 1960). *Economic Report of the President, 1960*, on FRASER. See [[cal.1960-01-18.economy]]. Names: Eisenhower.'
+    n: 'Annual Message Presenting the Economic Report to the Congress, [1960–61 Pub. Papers 117](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=169) (Jan. 20, 1960). *Economic Report of the President, 1960*, on FRASER. [[w.cq-weekly-report]], Jan. 8, 1960, ii (the Economic Report listed for the day). See [[cal.1960-01-18.economy]]. Names: Eisenhower.'
+    src:
+      c: ff755990
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=169: all'
+        - 'w.cq-weekly-report Jan. 8, 1960, ii: date'
     tags: [name:eisenhower-dwight-d]
     time_range:
       - 1960-01-20T14:00Z
@@ -23752,6 +25100,13 @@ entries:
     c: 'De Gaulle to Guillaumat, minister of the armed forces: the state''s authority has been publicly disputed by General Massu, in de Gaulle''s own person; Massu is not to return to Algiers. Local eddies can only be limited; the state''s abasement and de Gaulle''s consent would be irreparable.'
     n: '[[w.gaulle-lettres-notes-et-carnets]], 318. Made public: [[w.gaulle-lettres-notes-et-carnets]] (1985). Names: de Gaulle, Guillaumat, Massu. Check: the place.'
     tags: [name:de-gaulle-charles, name:guillaumat-pierre, name:jacques-massu]
+  - id: cal.1960-01-21.consumers
+    when: Jan. 21
+    date: '1960-01-21'
+    thread: consumers
+    also: [congress, health]
+    c: The Senate Judiciary Committee's antitrust and monopoly subcommittee is to hear testimony on tranquilizers, in its inquiry into the drug industry, on Jan. 21, 26, 27 and 29.
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, ii. Check: that it took place as announced.'
   - id: cal.1960-01-22.voting-rights
     when: Jan. 22
     date: '1960-01-22'
@@ -26150,8 +27505,22 @@ entries:
     thread: elections-1960-primaries
     also: [elections-1960]
     c: Illinois closes filing for the Presidential and Congressional primaries.
-    n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. Check: that it took place as announced.'
+    n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the closing date listed). Check: that it took place as announced.'
+    src:
+      c: a635ebe9
+      rows:
+        - 'w.cq-weekly-report Jan. 1, 1960, ii: all'
+        - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
     tags: [state:il]
+  - id: cal.1960-01-25.defense
+    when: Jan. 25
+    date: '1960-01-25'
+    place: washington
+    thread: defense
+    also: [governors]
+    c: A Presidential conference on fallout protection is to meet in Washington; the civil defense committee of the National Governors' Conference is to confer with Eisenhower.
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, ii. Names: Eisenhower. Check: that it took place as announced.'
+    tags: [name:eisenhower-dwight-d]
   - id: cal.1960-01-26.cuba
     when: Jan. 26
     date: '1960-01-26'
@@ -27786,6 +29155,22 @@ entries:
     c: New Hampshire closes filing for the Presidential primary.
     n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. Check: that it took place as announced.'
     tags: [state:nh]
+  - id: cal.1960-01-28.trade
+    when: Jan. 28
+    date: '1960-01-28'
+    place: washington
+    thread: trade
+    c: Rayburn, the Speaker, is to receive the Cordell Hull Award from the Committee for a National Trade Policy, Washington.
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, ii. Names: Rayburn. Check: that it took place as announced.'
+    tags: [name:rayburn-sam]
+  - id: cal.1960-01-28.defense
+    when: Jan. 28
+    date: '1960-01-28'
+    thread: defense
+    also: [congress]
+    c: The Joint Economic Committee's new Defense Procurement Subcommittee, Douglas its chairman, is to open public hearings.
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 57. Names: Douglas. Check: that they opened as announced.'
+    tags: [name:douglas-paul-h]
   - id: cal.1960-01-29.state-and-city-finance-ky
     when: Jan. 29
     date: '1960-01-29'
@@ -33436,3 +34821,19 @@ entries:
     c: At the opening of the 1960 session Flemming is to submit another report on medical care for the aged, and to ask Congress for a "positive plan" for medical care for social security recipients, not yet announced, and for a self-care program for the infirm on the public assistance rolls.
     n: '[[w.cq-weekly-report]], Jan. 1, 1960, 24 ("Administration''s Position": Flemming''s statements of July 13 and Dec. 2, 1959, of what he would do). Check: that it took place as announced. See [[cal.1960-01-01.medicare-2]]. Names: Flemming.'
     tags: [name:flemming-arthur-s]
+  - id: cal.1960-01-31.congress
+    when: Jan. 31
+    date: '1960-01-31'
+    thread: congress
+    also: [labor]
+    c: The Senate select committee on improper activities in the labor or management field, McClellan's, is to go out of existence.
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 57. Names: McClellan. Check: that it did.'
+    tags: [name:mcclellan-john-l]
+  - id: cal.1960.congress-kansas-contest
+    when: 1960, early
+    date: '1960'
+    at: before 1960-01
+    thread: congress
+    c: The House Administration Elections Subcommittee will hold public hearings in the contested election of Rep. Wint Smith (R), Kansas 6th District. Democrat Elmo J. Mahoney, who lost to Smith by 233 votes, is contesting the election.
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 59. The subcommittee gave the plan on Dec. 30, 1959, before the span. Check: that the hearings were held as announced. Names: Smith, Mahoney.'
+    tags: [name:wint-smith, name:elmo-j-mahoney]

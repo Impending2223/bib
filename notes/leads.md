@@ -2809,3 +2809,17 @@ Not found in the calendar; each from memory, to be found in a source before it i
 ### No calendar home
 
 - The 86th Congress's membership rosters as the session opened (CQ, Jan. 1, 1960, 2-4): `congress/` and `committees.yaml` cover the 87th-93rd only; the owner to say whether the 86th is added.
+
+## CQ Weekly Report, Jan. 8, 1960 (cq-1960-01-08, Sonnet and Haiku readers, merged Dec. 23, 2026)
+
+### Sources not reached
+
+- The Jan. 4 report of the Senate special subcommittee on Soviet power (Moss, Gruening, Muskie), told from CQ, 56-57 (`cal.1960-01-04.soviet-union-4`): the report itself not read.
+- The ADA's program statement of Jan. 4, told from CQ, 60 (`cal.1960-01-04.congress`): the statement itself not read.
+- *The Machinist*, Jan. 7, 1960 (`cal.1960-01-07.labor-3`): the issue not at hand.
+- The State provisions barring the eight governors CQ's correction names (CQ, Jan. 8, 1960, 59; `cal.1960-01-01.governors`; `elections/term-limits.yaml`): not read.
+
+### To settle
+
+- CQ, Jan. 8, 1960, 50, prints New Jersey's Senate challenger as "Robert B. Morris" (`cal.1960-01-08.elections-1960-33`); remembered, not checked: the former Internal Security Subcommittee counsel was Robert J. Morris.
+- Whether Byrnes did become the Republicans' chief spokesman on Ways and Means after Simpson's death, which CQ only expects (CQ, Jan. 8, 1960, 54; `cal.1960-01-07.congress-2`): later issues.
