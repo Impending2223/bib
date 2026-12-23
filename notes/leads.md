@@ -3437,3 +3437,13 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - Saliger's undated note on Smirnov's remarks of Dec. 19 (no. 1, 4 n.4), VS-Bd. 318 A: `cal.1961-12-19.west-germany`.
 - The Soviet memorandum of Dec. 27, its text (DzD IV/7, 1211-22).
 - Carstens, Drahterlass Nr. 4, Jan. 2, 1962 (no. 5, 48 n.4): content not printed, no entry yet; VS-Bd. 3489.
+
+## Akten zur Auswärtigen Politik 1962, run r02 (aapd-1962-r02, a Sonnet reader, merged Dec. 23, 2026)
+
+- The "Poodle Blanket" paper and whom it was discussed with (`cal.1961-11-26.berlin-and-vienna`): Paul H. Nitze, *From Hiroshima to Glasnost*, 202-205.
+- The talk with Messmer in New York, Nov. 29, 1961 (`cal.1961-11-29.berlin-and-vienna`): DDF 1961, II, 672-675.
+- Stikker's weighted-vote idea of early 1961 (`cal.1962-01-23.europe-and-the-alliance-2`): Stikker, *Bausteine für eine neue Welt*, 386.
+- Adenauer's letter to Macmillan of Jan. 22, 1962 (`cal.1962-01-22.berlin-and-vienna`): Adenauer, *Briefe 1961-1963*, 80.
+- Strauss's visit of November 1961: Franz Josef Strauß, *Erinnerungen*, 357.
+- The Bundestag's foreign affairs committee on the Soviet memorandum of Dec. 27 (`cal.1962-01-25.west-germany-2`): *Auswärtiger Ausschuss des Deutschen Bundestages 1961-1965*, I, 49-62.
+- The Council of Jan. 17 and the White House talk of Jan. 18, 1962: FRUS 1961-63, XIII, 353-355, and XIV, 767 (XIV, doc. 273, notes on the Berlin meeting of Jan. 18).

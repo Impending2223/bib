@@ -98,3 +98,14 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1962-01-03 | *Der Tagesspiegel* | article, p. 1 | Kroll got ahead of Thompson | AAPD 1962, no. 9, 59 n.2 | aapd-1962-r01
 1962-01-03 | *Westdeutsche Allgemeine Zeitung* | article, p. 1 | Kroll acts alone again | AAPD 1962, no. 9, 59 n.2 | aapd-1962-r01
 1962-01-04 | *The Times* | article, p. 6 | Bonn denies an independent move by its Moscow envoy | AAPD 1962, no. 9, 59 n.2 | aapd-1962-r01
+1961-11-07 | *Süddeutsche Zeitung* | article, p. 6 | the CDU/CSU–FDP coalition agreement printed | AAPD 1962, no. 29, 166 n.8 | aapd-1962-r02
+1961-11-24 | *Süddeutsche Zeitung* | article, p. 1 | Americans hand over a refugee | AAPD 1962, no. 50, 250 n.4 | aapd-1962-r02
+1962-01-05 | *The Times* | article, p. 11 | "Not for NATO": no case for a separate NATO deterrent | AAPD 1962, no. 35, 196 n.15 | aapd-1962-r02
+1962-01-12 | *Die Welt* | article, pp. 1-2 | Stikker with the Chancellor | AAPD 1962, no. 47, 242 n.7 | aapd-1962-r02
+1962-01-22 | *Die Welt* | articles, pp. 2 and 12 | the 90th press and radio ball in West Berlin, Finletter there | AAPD 1962, no. 51, 252 n.2 | aapd-1962-r02
+1962-01-22 | *Frankfurter Allgemeine Zeitung* | article, p. 4 | Italy's coalition breaks despite a confidence vote | AAPD 1962, no. 35, 195 n.12 | aapd-1962-r02
+1962-01-26 | *Frankfurter Allgemeine Zeitung* | article, p. 1 | Berliners angry at the disclosure of an escape route | AAPD 1962, no. 45, 234 n.3 | aapd-1962-r02
+1962-01-26 | *Frankfurter Allgemeine Zeitung* | article, p. 3 | an answer to Moscow expected | AAPD 1962, no. 50, 251 n.9 | aapd-1962-r02
+1962-01-27 | *Die Welt* | article, pp. 1-2 | Mende for ambassadorial talks between Bonn and Moscow | AAPD 1962, no. 50, 251 n.7 | aapd-1962-r02
+1962-01-29 | *Die Welt* | item, p. 2 | Mende: ambassadors not bound to be deaf and dumb | AAPD 1962, no. 50, 251 n.7 | aapd-1962-r02
+1962-01-30 | *Die Welt* | item, p. 4 | Strauss meets Stikker in Paris | AAPD 1962, no. 35, 196 n.14 | aapd-1962-r02
