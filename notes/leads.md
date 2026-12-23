@@ -3759,5 +3759,16 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 
 ### Foreign
 - SNIE 22-2-61 (XXI, doc. 45): only the heading is printed, three pages not declassified, the subject not given. cal.1961-05-23.africa-algeria-morocco.
-- Rusk to Kennedy, May 25 (V, doc. 53), on a direct telephone line: not on the list read. cal.1961-05-25.berlin-and-vienna-4.
 - The appendixes to the strike force memorandum (X-XII supp., doc. 263): the CIA paper of Nov. 3, 1960 and the minutes of Dec. 8, 1960, not printed with it.
+
+## FRUS 1961-63, May 25-27, 1961 (`notes/frus-reading/1961-05-8.tsv`; frus-1961-05-8, merged Dec. 23, 2026)
+
+### National
+- Freeman to Bowles, June 30 (VII-IX supp., doc. 385; named in IX, doc. 111 n.3): on `notes/frus-reading/1961-06-9.tsv`, for that batch.
+- McCloy's May 25 memorandum to Rusk; Coerr to Rusk, June 26 (738.00/6-2661); the Haiti contingency paper of May 26-29 (Lot 61 D 298); the Arab leaders' replies in the Supplement's Arab-Israeli compilation (XVII, doc. 54 n.1): not read.
+
+### Foreign
+- Telegrams 1414, 1433, 1752, 1788, 1794, 2306 and Bonn 1971, and KRA 309: not read; told only as the footnotes report them.
+- The Staebler-Croach written report on Dimona (XVII, doc. 53 n.1): not found.
+- Rostow to Kennedy, May 26 (I, pp. 157-158): not read; its words are given from V, doc. 78.
+- Whether the May 24 talk on China (XXII, doc. 28) is the private talk of cal.1961-05.china (cal.1961-05-24.united-nations, `perhaps`).
