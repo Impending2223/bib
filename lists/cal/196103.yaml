@@ -1022,6 +1022,7 @@ entries:
     time: 1961-03-02T16:00Z
     place: leopoldville
     thread: congo
+    also: [united-nations]
     follows:
       - cal.1961-03-02.congo-2
       - cal.1961-03-02.congo-3
@@ -1031,7 +1032,18 @@ entries:
       - cal.1961-03-02.congo-9
     c: 'Timberlake to the Department: an explosive atmosphere between the UN and the Congolese; a spark could set it off. There has long been serious antipathy between Dayal and the Government; talk in the Security Council of forcibly disarming the ANC has led it to dig trenches and fortify camps, and the UN command to go on alert. Adoula calls UN policy "bankrupt". The UN would win a battle, but the ANC''s units would retaliate on isolated UN men and on Europeans, worse than last July and August. He urges an immediate effort to cut tension, and fears the Secretary-General, conditioned by Dayal''s reports, will take any incident for the "final straw" and order a "display of force".'
     n: 'Telegram From the Embassy in the Congo to the Department of State, [FRUS 1961–63, XX, doc. 40](https://history.state.gov/historicaldocuments/frus1961-63v20/d40) (telegram 1832, Mar. 2, 1961, 5 p.m.; Confidential; Niact; repeated to Brussels, Paris, USUN, London, Tunis) Made public: FRUS 1961–63, XX (1994). Names: Timberlake, Dayal, Adoula. Check: General MacEoin''s first name and key; Dayal''s direct orders: [[cal.1961-03-02.congo-9]].'
-    tags: [name:timberlake-clare-h, name:dayal-rajeshwar, name:adoula-cyrille]
+    tags: [name:timberlake-clare-h, name:dayal-rajeshwar, name:adoula-cyrille, name:hammarskjold-dag, name:tshombe-moise]
+    conflict:
+      - field: c
+        ours: 'Timberlake to the Department: an explosive atmosphere between the UN and the Congolese; a spark could set it off. There has long been serious antipathy between Dayal and the Government; talk in the Security Council of forcibly disarming the ANC has led it to dig trenches and fortify camps, and the UN command to go on alert. Adoula calls UN policy "bankrupt". The UN would win a battle, but the ANC''s units would retaliate on isolated UN men and on Europeans, worse than last July and August. He urges an immediate effort to cut tension, and fears the Secretary-General, conditioned by Dayal''s reports, will take any incident for the "final straw" and order a "display of force".'
+        theirs: Hammarskjöld messages Tshombe on carrying out the Security Council's resolution of Feb. 21.
+        base: null
+        from: git merge lists/cal/196103.yaml
+      - field: n
+        ours: 'Telegram From the Embassy in the Congo to the Department of State, [FRUS 1961–63, XX, doc. 40](https://history.state.gov/historicaldocuments/frus1961-63v20/d40) (telegram 1832, Mar. 2, 1961, 5 p.m.; Confidential; Niact; repeated to Brussels, Paris, USUN, London, Tunis) Made public: FRUS 1961–63, XX (1994). Names: Timberlake, Dayal, Adoula. Check: General MacEoin''s first name and key; Dayal''s direct orders: [[cal.1961-03-02.congo-9]].'
+        theirs: 'Telegram from the Embassy in the Congo to the Department of State, Apr. 6, 1961, [FRUS 1961–63, XX: Congo Crisis, doc. 57](https://history.state.gov/historicaldocuments/frus1961-63v20/d57) n.3 (U.N. doc. S/4752/Add.1). Made public: FRUS 1961–63, XX (1994). To check: U.N. doc. S/4752/Add.1; *Public Papers of the Secretaries-General*, V, 381–84 (cited by FRUS 1961–63, XX, doc. 57 n.3). Names: Hammarskjöld, Tshombe.'
+        base: null
+        from: git merge lists/cal/196103.yaml
     time_zone: Africa/Kinshasa
   - id: cal.1961-03-02.congo-2
     when: Mar. 2
@@ -6747,7 +6759,7 @@ entries:
     time: 1961-03-13T23:00Z
     place: washington
     thread: latin-america
-    c: The Alliance for Progress proposed to the Latin American diplomatic corps at the White House. The diplomatic corps and a bipartisan group of congressional leaders gather in the East Room at 5 p.m.; Kennedy speaks at 6. That afternoon Goodwin corrects his Spanish. The program runs ten years and has ten points.
+    c: The Alliance for Progress proposed to the Latin American diplomatic corps at the White House. The diplomatic corps and a bipartisan group of congressional leaders gather in the East Room at 5 p.m.; Kennedy speaks at 6. That afternoon Goodwin corrects his Spanish. The program runs ten years and has ten points. The speech names ex-President Figueres of Costa Rica.
     cuts:
       -
         - 93
@@ -6758,9 +6770,12 @@ entries:
       -
         - 310
         - '3'
-    n: 'Memorandum by Smith, [FRUS 1961–63, XII, doc. 9](https://history.state.gov/historicaldocuments/frus1961-63v12/d9) (the information program to be built around the speech). [FRUS 1961–63, XII, doc. 8](https://history.state.gov/historicaldocuments/frus1961-63v12/d8). Address at a White House Reception for Members of Congress and for the Diplomatic Corps of the Latin American Republics, [1961 Pub. Papers 170](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=228) (Mar. 13, 1961). [FRUS vol. 12](https://history.state.gov/historicaldocuments/frus1961-63v12). [[w.schlesinger-thousand-days-1965]], 202–05; [[w.sorensen-kennedy]], 533; [[w.goodwin-remembering-america]], 156–59 (that afternoon Kennedy in the Oval Office practices "techo ... techo; trabajo ... trabajo ... obero," Goodwin correcting him to "obrero"; the diplomatic corps and congressional leaders in the East Room at 5 p.m., the address at 6, quoted at length; to Goodwin after: "How was my Spanish?"; the ambassadors'' reaction, "El Plan Kennedy"); [[w.goodwin-remembering-america]], 156–57. [[w.reeves-president-kennedy]], 73. To check: [[w.levinson-alliance-that-lost-its]]; [[w.rabe-most-dangerous-area-in]]; [[w.taffet-foreign-aid-as-foreign]]; [[w.latham-modernization-as-ideology]] (K–J Adm. II.D). Names: Goodwin, Dungan.'
+      -
+        - 364
+        - '4'
+    n: 'Memorandum by Smith, [FRUS 1961–63, XII, doc. 9](https://history.state.gov/historicaldocuments/frus1961-63v12/d9) (the information program to be built around the speech). [FRUS 1961–63, XII, doc. 8](https://history.state.gov/historicaldocuments/frus1961-63v12/d8). Address at a White House Reception for Members of Congress and for the Diplomatic Corps of the Latin American Republics, [1961 Pub. Papers 170](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=228) (Mar. 13, 1961). [FRUS vol. 12](https://history.state.gov/historicaldocuments/frus1961-63v12). [[w.schlesinger-thousand-days-1965]], 202–05; [[w.sorensen-kennedy]], 533; [[w.goodwin-remembering-america]], 156–59 (that afternoon Kennedy in the Oval Office practices "techo ... techo; trabajo ... trabajo ... obero," Goodwin correcting him to "obrero"; the diplomatic corps and congressional leaders in the East Room at 5 p.m., the address at 6, quoted at length; to Goodwin after: "How was my Spanish?"; the ambassadors'' reaction, "El Plan Kennedy"); [[w.goodwin-remembering-america]], 156–57. [[w.reeves-president-kennedy]], 73. [FRUS 1961–63, X–XII, microfiche supplement, doc. 68](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d68) (Despatch 576: the naming of Figueres). To check: [[w.levinson-alliance-that-lost-its]]; [[w.rabe-most-dangerous-area-in]]; [[w.taffet-foreign-aid-as-foreign]]; [[w.latham-modernization-as-ideology]] (K–J Adm. II.D). Names: Goodwin, Dungan, Figueres.'
     src:
-      c: 175b9a8a
+      c: bb4216ef
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=228: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v12: 1'
@@ -6770,7 +6785,7 @@ entries:
         - 'w.goodwin-remembering-america 156–59: 1'
         - 'w.goodwin-remembering-america 156–57: 2'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v12/d8: 3'
-    tags: [name:kennedy-john-f, name:goodwin-richard-n, name:dungan-ralph-a]
+    tags: [name:kennedy-john-f, name:goodwin-richard-n, name:dungan-ralph-a, name:figueres-ferrer-jose-pepe]
     short: the Alliance proposed
     time_zone: America/New_York
   - id: cal.1961-03-13.foreign-aid
@@ -9427,6 +9442,14 @@ entries:
     c: 'The special committee (Sheppard of ICA, Steeves of State, James Cooley of ICA) reports to Labouisse: the problems Farley describes are serious but well known; the diagnosis too centered on corruption, the remedies too sweeping and likely to backfire; the committee cannot agree with the extent, nature or timing of the measures.'
     n: 'Memorandum from Ball to Rostow, [FRUS 1961–63, XXII, doc. 205](https://history.state.gov/historicaldocuments/frus1961-63v22/d205) (n.1; the memorandum of Mar. 16). Made public: FRUS 1961–63, XXII (1996). To check: Special Executive Committee to Labouisse, Mar. 16, 1961 (cited by FRUS 1961–63, XXII, doc. 205 n.1). Names: Sheppard, Steeves, Cooley, Labouisse, Farley. Check: the place.'
     tags: [name:sheppard, name:steeves-john-m, name:james-cooley, name:labouisse-henry-r-jr, name:farley-hugh-d]
+  - id: cal.1961-03-16.latin-america
+    when: Mar. 16
+    date: '1961-03-16'
+    place: san-jose-cr
+    thread: latin-america-costa-rica
+    c: San José. Embassy officers give a large reception to introduce the new deputy chief of mission; neither Echandi nor his closest ministers comes or answers the invitations, though the Education Minister attends. The President had made a point of the Spanish Embassy's reception the same week, on the evening before his wife left for Guatemala.
+    n: 'Despatch from the Embassy at San José to the Department of State, Apr. 6, 1961, [FRUS 1961–63, X–XII, microfiche supplement, doc. 68](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d68) n.2 (the Education Minister). Made public: FRUS 1961–63, X–XII, microfiche supplement (1998). Names: Echandi.'
+    tags: [name:echandi-jimenez-mario, ok:fields-time]
   - id: cal.1961-03-16.middle-east-5
     when: Mar. 16
     date: '1961-03-16'
@@ -11633,10 +11656,46 @@ entries:
     date: '1961-03-21'
     place: washington
     thread: congo
-    also: [united-nations]
+    also: [united-nations, soviet-union-un]
     c: The Department suggests to USUN that Stevenson reply to Hammarskjöld, orally or in writing, that the U.S. will continue its support for UN operations in the Congo and agrees with his view of the UN's purpose there. Orally he should point out that the U.S. has sought to reinforce UN actions "through every diplomatic means at its disposal", but that there can be no substitute for direct relations between Congolese officials and UN officials who enjoy their trust and confidence.
     n: 'Telegram from the Mission to the United Nations to the Department of State, [FRUS 1961–63, XX, doc. 49](https://history.state.gov/historicaldocuments/frus1961-63v20/d49) (n.2, on telegram 1770, Mar. 21, 1961) Made public: FRUS 1961–63, XX (1994). To check: telegram 1770 to USUN, Mar. 21, 1961, Department of State, Central Files, 770G.00/3–1361 (cited by FRUS 1961–63, XX, doc. 49 n.2). See [[cal.1961-03-12.congo-7]]. Names: Stevenson, Hammarskjöld. Check: the place (the Department); whether Stevenson replied as suggested, and when.'
-    tags: [name:stevenson-adlai-e, name:hammarskjold-dag]
+    tags: [name:stevenson-adlai-e, name:hammarskjold-dag, name:gromyko-andrei]
+    conflict:
+      - field: place
+        ours: washington
+        theirs: new-york-city
+        base: null
+        from: git merge lists/cal/196103.yaml
+      - field: c
+        ours: The Department suggests to USUN that Stevenson reply to Hammarskjöld, orally or in writing, that the U.S. will continue its support for UN operations in the Congo and agrees with his view of the UN's purpose there. Orally he should point out that the U.S. has sought to reinforce UN actions "through every diplomatic means at its disposal", but that there can be no substitute for direct relations between Congolese officials and UN officials who enjoy their trust and confidence.
+        theirs: In the General Assembly, Gromyko calls for ending U.N. operations in the Congo within a month and repeats the September demand for a three-person executive in Hammarskjöld's place.
+        base: null
+        from: git merge lists/cal/196103.yaml
+      - field: n
+        ours: 'Telegram from the Mission to the United Nations to the Department of State, [FRUS 1961–63, XX, doc. 49](https://history.state.gov/historicaldocuments/frus1961-63v20/d49) (n.2, on telegram 1770, Mar. 21, 1961) Made public: FRUS 1961–63, XX (1994). To check: telegram 1770 to USUN, Mar. 21, 1961, Department of State, Central Files, 770G.00/3–1361 (cited by FRUS 1961–63, XX, doc. 49 n.2). See [[cal.1961-03-12.congo-7]]. Names: Stevenson, Hammarskjöld. Check: the place (the Department); whether Stevenson replied as suggested, and when.'
+        theirs: 'Editorial Note, [FRUS 1961–63, XX: Congo Crisis, doc. 59](https://history.state.gov/historicaldocuments/frus1961-63v20/d59). Made public: FRUS 1961–63, XX (1994). To check: [[w.department-of-state-bulletin]], Apr. 10, 1961, 532–34 (cited by FRUS 1961–63, XX, doc. 59). Names: Gromyko, Hammarskjöld.'
+        base: null
+        from: git merge lists/cal/196103.yaml
+  - id: cal.1961-03-21.congo-2
+    when: Mar. 21
+    date: '1961-03-21'
+    place: new-york-city
+    thread: congo
+    also: [united-nations]
+    follows:
+      - cal.1961-03-21.congo
+    c: Stevenson to the General Assembly opposes the Soviet demands and urges it to go cautiously so as not to impede Congolese conciliation and the Feb. 21 resolution.
+    n: 'Editorial Note, [FRUS 1961–63, XX: Congo Crisis, doc. 59](https://history.state.gov/historicaldocuments/frus1961-63v20/d59). Made public: FRUS 1961–63, XX (1994). To check: [[w.department-of-state-bulletin]], Apr. 10, 1961, 532–34; *American Foreign Policy: Current Documents, 1961*, 799–800 (the statement; cited by FRUS 1961–63, XX, doc. 59). Names: Stevenson.'
+    tags: [name:stevenson-adlai-e]
+  - id: cal.1961-03-21.thailand
+    when: Mar. 21
+    date: '1961-03-21'
+    place: bangkok
+    thread: thailand
+    also: [foreign-aid]
+    c: 'Sarit writes Kennedy: heartened by the U.S. appreciation, Thailand needs sympathetic understanding and concrete, tangible support and more basic economic strength; it welcomes joint exploration of development, hoping it will not stay academic but give positive, concrete results.'
+    n: 'Memorandum of Conversation, Apr. 6, 1961, [FRUS 1961–63, XXIII: Southeast Asia, doc. 400](https://history.state.gov/historicaldocuments/frus1961-63v23/d400) n.1. Made public: FRUS 1961–63, XXIII (1994). Names: Sarit, Kennedy.'
+    tags: [name:sarit-thanarat, name:kennedy-john-f]
   - id: cal.1961-03-21.vietnam
     when: Mar. 21
     date: '1961-03-21'
@@ -13880,6 +13939,14 @@ entries:
     c: State lets the aide-mémoire go to Sarit with small changes, but will give no written assurance that the United States would act promptly against a Communist attack on Thailand if other SEATO members would not; Johnson may give one by word of mouth instead.
     n: 'Despatch from the Embassy in Thailand to the Department of State, "Assurances to Thailand", [FRUS 1961–63, XXIII, doc. 399](https://history.state.gov/historicaldocuments/frus1961-63v23/d399) (n.1: telegram 1473, Mar. 24). Made public: FRUS 1961–63, XXIII (1994). To check: Department telegram 1473, Department of State, Central Files, 792.5/4–361 (cited by FRUS 1961–63, XXIII, doc. 399, n.1). Names: Sarit, Johnson.'
     tags: [name:sarit-thanarat, name:johnson-u-alexis, ok:fields-place]
+  - id: cal.1961-03-24.latin-america
+    when: By Mar. 24
+    date: '1961-03-24'
+    place: san-jose-cr
+    thread: latin-america-costa-rica
+    c: 'The embassy at San José: Kennedy''s direct citation of Figueres in his Mar. 13 speech rankled deeply; Otilio Ulate, a prominent presidential candidate, reacted even more violently (despatch of Mar. 24).'
+    n: 'Despatch from the Embassy at San José to the Department of State, Apr. 6, 1961, [FRUS 1961–63, X–XII, microfiche supplement, doc. 68](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d68). Made public: FRUS 1961–63, X–XII, microfiche supplement (1998). Names: Kennedy, Figueres, Ulate. Check: the day of Ulate''s reaction.'
+    tags: [name:kennedy-john-f, name:figueres-ferrer-jose-pepe, name:otilio-ulate]
   - id: cal.1961-03-24.middle-east
     when: Mar. 24
     date: '1961-03-24'
@@ -15124,6 +15191,23 @@ entries:
     c: William Bundy tells Gilpatric that the Joint Chiefs refuse to concur in the message to Seoul as State and Defense had revised it to meet their objections.
     n: 'Telegram from the Department of State to the Embassy in Korea, [FRUS 1961–63, XXII, doc. 209](https://history.state.gov/historicaldocuments/frus1961-63v22/d209) (n.2: William Bundy''s memorandum of Mar. 27). Made public: FRUS 1961–63, XXII (1996). To check: William Bundy to Gilpatric, Mar. 27, 1961, Washington National Records Center (cited by FRUS 1961–63, XXII, doc. 209, n.2). Names: William Bundy, Gilpatric. Check: the Chiefs'' memorandum of Mar. 30 follows this.'
     tags: [name:bundy-william, name:gilpatric-roswell-l]
+  - id: cal.1961-03-27.indonesia-4
+    when: Mar. 27
+    date: '1961-03-27'
+    place: washington
+    thread: west-new-guinea
+    c: Bowles tells Ambassador van Roijen the U.S. will not send a representative to the inaugural sitting of West New Guinea's representative council, contrary to earlier indications; Van Roijen calls it appeasement of Indonesia. Bowles assures him no U.S. proposal will be made without first consulting the Dutch.
+    n: 'Memorandum from Kohler to Rusk, Apr. 6, 1961, [FRUS 1961–63, XXIII: Southeast Asia, doc. 160](https://history.state.gov/historicaldocuments/frus1961-63v23/d160) n.1. Made public: FRUS 1961–63, XXIII (1994). To check: memorandum of conversation, Mar. 27, 1961 (656.9813/3–2761; cited by FRUS 1961–63, XXIII, doc. 160 n.1). Names: Bowles, van Roijen.'
+    tags: [name:bowles-chester, name:roijen-jean-herman-van]
+  - id: cal.1961-03-27.trade
+    when: Mar. 27
+    date: '1961-03-27'
+    place: washington
+    thread: trade
+    also: [soviet-union, comecon, poland]
+    c: Bowles writes Hodges appealing Commerce's intent to deny three licences (a Van de Graaff accelerator for Poland, nylon 66 and carbon bisulphide data for the Soviet Union), citing the wish for more normal relations with Moscow and wider economic ties with Poland.
+    n: 'Memorandum from Bohlen to Bowles, Apr. 7, 1961, [FRUS 1961–63, IX: Foreign Economic Policy, doc. 298](https://history.state.gov/historicaldocuments/frus1961-63v09/d298) n.2. Made public: FRUS 1961–63, IX (1995). To check: Bowles to Hodges, Mar. 27, 1961 (cited by FRUS 1961–63, IX, doc. 298 n.2). Names: Bowles, Hodges.'
+    tags: [name:bowles-chester, name:hodges-luther-h]
   - id: cal.1961-03-27.congo-2
     when: Mar. 27
     date: '1961-03-27'
@@ -15770,6 +15854,14 @@ entries:
     c: Ravndal puts to the Czechoslovak Foreign Ministry, in a note summing up Ravndal's oral protests, the case of Kadainkova, a local employee of the Embassy, asking a favorable answer.
     n: 'Telegram from the Embassy in Czechoslovakia to the Department of State, [FRUS 1961–63, XVI, doc. 2](https://history.state.gov/historicaldocuments/frus1961-63v16/d2) (the Kadainkova note of Mar. 28, pouched Apr. 1; also spelled Kadainkora). Made public: FRUS 1961–63, XVI (1994). Names: Ravndal, Kadainkova. Check: the name. Check: the place.'
     tags: [name:ravndal-christian-m, name:mrs-kadainkova]
+  - id: cal.1961-03-28.latin-america
+    when: Mar. 28
+    date: '1961-03-28'
+    place: san-jose-cr
+    thread: latin-america-costa-rica
+    c: The Army Attaché at San José proposes that the U.S. award Echandi the Legion of Merit.
+    n: 'Despatch from the Embassy at San José to the Department of State, Apr. 6, 1961, [FRUS 1961–63, X–XII, microfiche supplement, doc. 68](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d68) (annex A). Made public: FRUS 1961–63, X–XII, microfiche supplement (1998). Names: Echandi.'
+    tags: [name:echandi-jimenez-mario]
   - id: cal.1961-03-28.congo
     when: Mar. 28
     date: '1961-03-28'
@@ -16121,6 +16213,14 @@ entries:
     also: [european-community]
     c: 'London: the Development Assistance Group, ending its meeting of Mar. 27–29, adopts a communiqué and two resolutions: aid to grow in volume and effectiveness, with grants or long easy loans where needed and too much short-term credit avoided; a study of equitable shares; the U.S. to name the group''s chairman, France its vice-chairman; the next meeting in Tokyo, July 11–13.'
     n: '[[w.department-of-state-bulletin]], [Apr. 17, 1961, 553](https://archive.org/details/departmentofstat4461unit/page/553/mode/1up)–55 (press release 172, Mar. 30: the communiqué and resolutions). Editorial Note, [FRUS 1961–63, IX, doc. 99](https://history.state.gov/historicaldocuments/frus1961-63v09/d99) (the days of the meeting; the communiqué dated Mar. 30). Made public: FRUS 1961–63, IX (1995). See [[cal.1961-03-27.foreign-aid]]. Check: the day of the communiqué; the second reader gives Mar. 30, the Editorial Note''s date.'
+  - id: cal.1961-03-29.middle-east
+    when: Mar. 29
+    date: '1961-03-29'
+    place: washington
+    thread: middle-east
+    c: Greenhill of the British Embassy and G. Lewis Jones discuss CENTO's military organization along these lines.
+    n: 'Airgram from the Department of State to the Embassy in Turkey, Apr. 8, 1961, [FRUS 1961–63, XVII: Near East, 1961–1962, doc. 30](https://history.state.gov/historicaldocuments/frus1961-63v17/d30) (para. 6) and n.1. Made public: FRUS 1961–63, XVII (1994). To check: memorandum of conversation, Mar. 29, 1961 (378.75/3–2961; cited by FRUS 1961–63, XVII, doc. 30 n.1). Names: Greenhill, Jones.'
+    tags: [name:greenhill-denis-a, name:jones-g-lewis]
   - id: cal.1961-03-29.congo-6
     when: Mar. 29
     date: '1961-03-29'
@@ -16718,6 +16818,13 @@ entries:
     c: 'The Joint Chiefs to McNamara: no talks on criminal jurisdiction until South Korea shows a stable government able to administer it; if State insists on a full agreement, take it to the President.'
     n: 'Telegram from the Department of State to the Embassy in Korea, [FRUS 1961–63, XXII, doc. 209](https://history.state.gov/historicaldocuments/frus1961-63v22/d209) (n.2: JCSM-195-61). Made public: FRUS 1961–63, XXII (1996). To check: JCSM-195-61, Washington National Records Center, RG 330, OSD Files: FRC 66 A 3542, Korea 013 (cited by FRUS 1961–63, XXII, doc. 209, n.2). Names: McNamara.'
     tags: [name:mcnamara-robert-s, name:kennedy-john-f]
+  - id: cal.1961-03-30.laos-4
+    when: Mar. 30
+    date: '1961-03-30'
+    place: vientiane
+    thread: laos
+    c: The Royal Lao Government's Minister for National Security asks a higher troop ceiling for six special battalions, a parachute battalion, replacements and service troops.
+    n: 'Memorandum from the Joint Chiefs of Staff to Secretary of Defense McNamara, Apr. 11, 1961, [FRUS 1961–63, XXIV: Laos Crisis, doc. 50](https://history.state.gov/historicaldocuments/frus1961-63v24/d50). Made public: FRUS 1961–63, XXIV (1994).'
   - id: cal.1961-03-30.middle-east
     when: By Mar. 30
     date: '1961-03-30'
@@ -17034,12 +17141,20 @@ entries:
     date: '1961-03-31'
     place: washington
     thread: laos
-    c: 'The Joint Chiefs ask McNamara to approve Trapnell''s proposals: sixteen B-26s to bomb the Plain of Jars, the PEO made a MAAG; the rest to wait on Felt''s comments.'
-    n: '[[w.poole-joint-chiefs-of-staff]], 127. See [[cal.1961-03-28.laos-2]]. Names: McNamara, Felt. Check: the place.'
+    c: 'The Joint Chiefs ask McNamara to approve Trapnell''s proposals: sixteen B-26s to bomb the Plain of Jars, the PEO made a MAAG; the rest to wait on Felt''s comments. The reserve and the staff advisers go to CINCPAC for action.'
+    cuts:
+      -
+        - 161
+        - '1'
+      -
+        - 222
+        - '2'
+    n: 'Memorandum from the Joint Chiefs of Staff to Secretary of Defense McNamara, Apr. 11, 1961, [FRUS 1961–63, XXIV: Laos Crisis, doc. 50](https://history.state.gov/historicaldocuments/frus1961-63v24/d50) (para. 2; the approval dated Mar. 31). [[w.poole-joint-chiefs-of-staff]], 127. See [[cal.1961-03-28.laos-2]]. Names: McNamara, Felt. Check: the place.'
     src:
-      c: f057481a
+      c: 2cb56813
       rows:
-        - 'w.poole-joint-chiefs-of-staff 127: all'
+        - 'w.poole-joint-chiefs-of-staff 127: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d50: 2'
     tags: [name:mcnamara-robert-s, name:felt-harry-d, a:place:plain-of-jars]
     time_range:
       - 1961-03-31T14:00Z
@@ -18514,6 +18629,31 @@ entries:
     c: Colonel Flesch visits Vietnam to review the Viet Cong threat, and reports in 13 pages.
     n: 'Memorandum from Rostow to Kennedy, "Counter-Guerrilla Programs," with its attachment, [FRUS 1961–63, I, doc. 24](https://history.state.gov/historicaldocuments/frus1961-63v01/d24) (the attachment''s n.3). Made public: FRUS 1961–63, I (1988). To check: Flesch''s report, Washington National Records Center, RG 330, OASD/ISA Files: FRC 64 A 2382, VN 1961, 310.1333 (cited by FRUS 1961–63, I, doc. 24, n.3). Names: Flesch.'
     tags: [name:flesch-j-m, ok:fields-place]
+  - id: cal.1961-03-31.trade
+    when: Mar. 31
+    date: '1961-03-31'
+    place: washington
+    thread: trade
+    also: [soviet-union, comecon, poland]
+    c: Hodges writes Bowles proposing the Secretaries of Commerce, Defense and State and Bundy meet Apr. 7 on licences for the Soviet Union and Poland.
+    n: 'Memorandum from Bohlen to Bowles, Apr. 7, 1961, [FRUS 1961–63, IX: Foreign Economic Policy, doc. 298](https://history.state.gov/historicaldocuments/frus1961-63v09/d298) n.1. Made public: FRUS 1961–63, IX (1995). To check: Hodges to Bowles, Mar. 31, 1961 (461.119/3–3161; cited by FRUS 1961–63, IX, doc. 298 n.1). Names: Hodges, Bowles, McGeorge Bundy.'
+    tags: [name:hodges-luther-h, name:bowles-chester, name:bundy-mcgeorge]
+  - id: cal.1961-03.comecon
+    when: Mar.
+    date: 1961-03
+    place: warsaw
+    thread: poland
+    c: Spasowski in Warsaw, about a month, reviews relations with Foreign Minister Rapacki, Politburo member Ochab and other high officials.
+    n: 'Memorandum of Conversation, Apr. 10, 1961, [FRUS 1961–63, XVI: Eastern Europe; Cyprus; Greece; Turkey, doc. 34](https://history.state.gov/historicaldocuments/frus1961-63v16/d34). Made public: FRUS 1961–63, XVI (1994). Names: Spasowski, Rapacki, Ochab. Check: the days (a month before Apr. 10).'
+    tags: [name:spasowski-romuald, name:rapacki-adam, name:ochab-edward]
+  - id: cal.1961-03-31.vietnam-2
+    when: Mar. 31
+    date: '1961-03-31'
+    place: washington
+    thread: vietnam
+    c: The Joint Chiefs approve Trapnell's recommendations to support the counterinsurgency plan and press Saigon to accept it, to run military matters through military channels and not to cut MAAG, asking McNamara to act; four go to CINCPAC for comment and three for action.
+    n: 'Memorandum from the Joint Chiefs of Staff to Secretary of Defense McNamara, Apr. 11, 1961, [FRUS 1961–63, I: Vietnam, 1961, doc. 26](https://history.state.gov/historicaldocuments/frus1961-63v01/d26) (para. 2; JCSM–202–61) and n.3. Made public: FRUS 1961–63, I (1988). To check: JCSM–202–61, Mar. 31, 1961 (FRC 71 A 6489, VN(Sensitive); cited by FRUS 1961–63, I, doc. 26 n.3). Names: Trapnell, McNamara.'
+    tags: [name:trapnell-thomas-j-h, name:mcnamara-robert-s]
   - id: cal.1961-03.congo-2
     when: Mar., after the 2nd
     date: 1961-03

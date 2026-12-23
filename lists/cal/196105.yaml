@@ -2112,13 +2112,30 @@ entries:
     when: May 5
     date: '1961-05-05'
     thread: korea
-    c: The NSC orders a State-led task force to review policy on Korea. Eleven days later officers overthrow Chang Myon's government.
-    n: '[[w.poole-joint-chiefs-of-staff]], 284. Names: Chang Myon.'
+    c: The NSC orders a State-led task force to review policy on Korea. The President attends; the report is due May 15, for discussion May 19. Burke notes that Bowles, who had planned to go to Korea, gives way to "a Senator". Eleven days later officers overthrow Chang Myon's government. The task force to take in Defense (tentatively William P. Bundy), Treasury, State and the CIA.
+    cuts:
+      -
+        - 64
+        - '2'
+      -
+        - 219
+        - '4'
+      -
+        - 281
+        - '3'
+      -
+        - 376
+        - '5'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: 'Editorial Note, [FRUS 1961–63, XXII: Northeast Asia, doc. 212](https://history.state.gov/historicaldocuments/frus1961-63v22/d212) (the 483rd meeting). [[w.poole-joint-chiefs-of-staff]], 284. To check: Kennedy Library, National Security Files, NSC Meetings, No. 483; Naval Historical Center, Burke Papers, Bumpy Road (cited by FRUS 1961–63, XXII, doc. 212). Names: Chang Myon, Kennedy, Burke, Bowles, William Bundy.'
     src:
-      c: f712df98
+      c: 4c348e8c
       rows:
-        - 'w.poole-joint-chiefs-of-staff 284: all'
-    tags: [name:chang-myon]
+        - 'w.poole-joint-chiefs-of-staff 284: 2, 3'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v22/d212: 4'
+    tags: [name:chang-myon, name:kennedy-john-f, name:burke-arleigh-a, name:bowles-chester, name:bundy-william]
     time_range:
       - 1961-05-05T13:00Z
       - 1961-05-05T21:00Z
@@ -3365,6 +3382,15 @@ entries:
     n: '[[w.zhou-enlai-nianpu-1949]], II, 410 (May 8, 1961; 出席中共中央书记处会议，就中国政府对苏联政府五月五日来的《关于和平解决老挝问题的扩大的日内瓦会议的备忘录》的答复问题作了说明。会议同意周恩来关于…的工作部署); [[w.yang-shangkun-riji]], II, 3 (May 8, 1961; 12时总理由邯郸回来参加了会议，谈陈总等明天飞莫斯科转赴日内瓦问题). The hour: noon (12时, Yang, II, 3). Made public: 1997. The order: after [[cal.1961-05-08.china-leadership-3]], the morning session (Yang, II, 3: 上午书记处会议; 12时 the Premier joins), and after [[cal.1961-05-08.china-leadership-2]], his return (Yang, II, 3: 12时总理由邯郸回来参加了会议). Split under R25b: the morning session is [[cal.1961-05-08.china-leadership-3]]. The order: after [[cal.1961-05-08.china-leadership-15]] and [[cal.1961-05-08.china-leadership-16]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 410, its order on the page). See [[cal.1961-05-08.china-leadership-3]]. Names: Zhou Enlai, Chen Yi.'
     tags: [polity:prc, polity:ussr, name:zhou-enlai, name:chen-yi, vis:only:prc, a:place:handan, a:polity:prc, a:place:geneva, a:polity:la, a:place:moscow]
     time_zone: Asia/Shanghai
+  - id: cal.1961-05-08.trade
+    when: May 8
+    date: '1961-05-08'
+    place: washington
+    thread: trade
+    also: [soviet-union, laos]
+    c: 'Martin to U. Alexis Johnson: dismay that Defense is holding up licences for exports to the Soviet Union, allegedly partly over Laos; Johnson, the new coordinator with Defense, may wish to look into the hold-ups.'
+    n: 'Memorandum from Bohlen to Bowles, Apr. 7, 1961, [FRUS 1961–63, IX: Foreign Economic Policy, doc. 298](https://history.state.gov/historicaldocuments/frus1961-63v09/d298) n.0 (the source note). Made public: FRUS 1961–63, IX (1995). Names: Martin, Johnson.'
+    tags: [name:martin-edwin-m, name:johnson-u-alexis]
   - id: cal.1961-05-08.yugoslavia
     when: May 8
     date: '1961-05-08'
@@ -3974,6 +4000,14 @@ entries:
     c: 'Ball to Labouisse, by memorandum: the task force to study Latin America''s needs and capacity for capital for the supplemental request.'
     n: '[FRUS 1961–63, IX, doc. 103](https://history.state.gov/historicaldocuments/frus1961-63v09/d103) (editorial note; the memorandum in the *Bulletin*, June 12, 1961, 918, not read). Made public: FRUS 1961–63, IX (1995). See [[cal.1961-05-05.cuba]]. Names: Ball, Labouisse. Check: the place.'
     tags: [name:ball-george-w, name:labouisse-henry-r-jr]
+  - id: cal.1961-05-09.korea
+    when: May 9
+    date: '1961-05-09'
+    place: washington
+    thread: korea
+    c: Avery Peterson tells McConaughy, from White House staffers, that Kennedy is concerned Korea might be a case of real trouble and wants to plan to head it off, and reportedly that the task force study keep to important problems and action within known limits.
+    n: 'Editorial Note, [FRUS 1961–63, XXII: Northeast Asia, doc. 212](https://history.state.gov/historicaldocuments/frus1961-63v22/d212). Made public: FRUS 1961–63, XXII (1996). To check: Peterson to McConaughy, May 9, 1961 (FE/EA Files, Lot 65 D 235; cited by FRUS 1961–63, XXII, doc. 212). Names: Peterson, McConaughy, Kennedy.'
+    tags: [name:peterson-avery-f, name:mcconaughy-walter-p-jr, name:kennedy-john-f]
   - id: cal.1961-05-10.opinion
     when: May 10
     date: '1961-05-10'
@@ -6305,6 +6339,16 @@ entries:
     c: Kennan presents his credentials as Ambassador to Yugoslavia.
     n: 'Telegram from the Embassy in Yugoslavia to the Department of State, [FRUS 1961–63, XVI, doc. 88](https://history.state.gov/historicaldocuments/frus1961-63v16/d88) (n.2). Made public: FRUS 1961–63, XVI (1994). Names: Kennan. Check: the place.'
     tags: [name:kennan-george-f, a:polity:yu]
+  - id: cal.1961-05-16.korea
+    when: May 16
+    date: '1961-05-16'
+    place: washington
+    thread: korea
+    follows:
+      - cal.1961-05-05.korea
+    c: The President approves National Security Action 2421, the NSC's Korea task force.
+    n: 'Editorial Note, [FRUS 1961–63, XXII: Northeast Asia, doc. 212](https://history.state.gov/historicaldocuments/frus1961-63v22/d212). Made public: FRUS 1961–63, XXII (1996). Names: Kennedy.'
+    tags: [name:kennedy-john-f]
   - id: cal.1961-05-17.europe-and-the-alliance
     when: May 17
     date: '1961-05-17'
@@ -9361,6 +9405,14 @@ entries:
     c: 'The Center 中共中央 approves the "Guanyu tingjian xiangmu de chuli banfa" 关于停建项目的处理办法 ("Measures for dealing with stopped projects") that the Party groups of the State Planning Commission 国家计委 and the Ministry of Finance 财政部 proposed on May 19, to be carried out: the men, equipment and materials of stopped projects to go to the building in the state plan, the work done by the end of June; the cities over-full, most of their people, technicians apart, to be sent back to farm in the villages.'
     n: '[[w.jianguo-yilai-zhongyao-wenxian]], XIV, 350–355 (the Center''s comment, May 25, and the measures, May 19; printed from the Central Committee''s document). Made public: 1997. See [[cal.1961-05-19.china-leadership-8]], [[cal.1961-04-09.china-leadership-8]].'
     tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-05-25.united-nations
+    when: May 25
+    date: '1961-05-25'
+    place: geneva
+    thread: united-nations
+    c: The Fifth Session of the UNHCR Executive Committee is due to begin at Geneva.
+    n: '[FRUS 1961–63, XXV, doc. 311](https://history.state.gov/historicaldocuments/frus1961-63v25/d311) (planned, in the despatch of Apr. 6). Made public: not needed. See [[cal.1961-04-06.united-nations-2]]. Check: whether it met.'
+    tags: [a:polity:us]
   - id: cal.1961-05-26.vietnam
     when: May 26
     date: '1961-05-26'
