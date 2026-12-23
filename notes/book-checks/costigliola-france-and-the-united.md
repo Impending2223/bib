@@ -1,0 +1,3 @@
+# Costigliola, *France and the United States* (`w.costigliola-france-and-the-united`)
+
+**The OCR text.** `France and the United States_ The Cold Alliance Since World War II -- Costigliola, Frank, 1946-.ocr.txt`, Drive id `1EpJ-vGC_BrYW9gjR6Tze356Mgp64swLj`, in the folder beside the copy (Drive id `1VpauSesi2mzqBNjprnwDVMpxlY-ReCTP`, 342 PDF pages): OCR (tesseract eng, pdftoppm at the scan's own resolution), made Dec. 23, 2026 by `tools/survey/ocr.py`. Each page under a line "==== PDF p. N | printed p. M ===="; 115 printed numbers read on the page, 143 inferred from the pages around, 84 none. Use it to find a passage; read the page image for the words (reading-a-copy.md, section 6).

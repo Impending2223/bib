@@ -25,3 +25,4 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1963-08-02 | *New York Times* | article, Leonard Buder, "Suit for White Pupils Charges Discrimination" | the Brooklyn parents' suit against the zoning of Junior High 275 | *Civil Rights: The President's Program, 1963*, 316 (reprinted); run s1731-3
 1963-08-07 | Associated Press | dispatch from Stanford, "School Desegregation Seen Harming Students" | Hillson against busing to break segregation | *Civil Rights: The President's Program, 1963*, 300 (reprinted); run s1731-3
 1963-09-07 | *Washington Star* | report, "School Racial Balance Plan Upset by Court" | Justice Baker's ruling and the Malverne order | *Civil Rights: The President's Program, 1963*, 393-94 (reprinted); run s1731-3
+1960-03-10 | *Le Monde* | news report (not said to be front page) | the arrests and internments discussed at the Algerian Affairs Committee of Mar. 9 | de Gaulle, *Lettres, notes et carnets*, VIII, 338
