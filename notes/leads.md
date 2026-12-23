@@ -2810,3 +2810,22 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - The instruction Thompson carried out on Sept. 7 (Deptel 660, XIV, doc. 138): `cal.1961-09-07.berlin-and-vienna-3`.
 - The Soviet ambassador at Belgrade, not named (XXIV, doc. 175 n.2); `cal.1961-09-06.laos`.
 - Untold, for the audit: Gavin's warning to Couve that Moscow may charge the French would test for the U.S., Couve's answer, and Couve's assurance that the views would go to de Gaulle (VII-IX supp., doc. 49; `cal.1961-09-05.testing-4`).
+
+## FRUS of Sept. 8-9, 1961 (frus-1961-09-3, both readers, merged Dec. 23, 2026)
+
+### National
+- The full SNIE 11-11-61 is read (VII-IX supp., doc. 50, `cal.1961-09-07.testing-3`); the brief's added points are joined there (VII, doc. 69).
+- 26 Fed. Reg. 8425, the G.S.A. tin disposal plan (IX, doc. 343 n.3); `cal.1961-09-06.trade`.
+- The initial report on NSAM 101's item D (IX, doc. 191): not in this reading; `cal.1961-10-06.united-nations`.
+
+### Foreign
+- *Department of State Bulletin*, Aug. 28, 1961, 356-60 (Dillon at Punta del Este); T.I.A.S. 4908; despatch 338 from Tokyo.
+- Sulzberger, *The Last of the Giants*, 788-805, and Salinger, *With Kennedy*, 191-94, against XIV, doc. 146; `cal.1961-09-10.berlin-and-vienna`, `cal.1961-09.berlin-and-vienna`.
+- Rio: despatch 140 (Aug. 22), telegram 1499 (Apr. 27), telegrams 696 and 702 (Sept. 6), not printed (XII, doc. 214).
+- Laos: London telegrams 956 (Sept. 5) and 1093 (Aug. 31), telegram 283 to Bangkok (Sept. 2), not printed (XXIV, doc. 177).
+- Schlesinger's memorandum of Sept. 7 is told (`cal.1961-09-07.latin-america`); the Aug. 31 Burnstan memorandum and Foley's of Aug. 30 are not printed.
+- Williams's visit to Northern Rhodesia (XXI, doc. 323): its day not given.
+- Names given by surname only: Bond (Rio, XII, doc. 214), Saleh (XXIII, doc. 186), Johnson (XXIV, doc. 177); the German Ambassador in Moscow, unnamed (XIV, doc. 145).
+
+### Threads
+- `somalia` and `latin-america-brazil` come from another session: the Somali entries wait in `africa`, the Brazilian in `latin-america`.
