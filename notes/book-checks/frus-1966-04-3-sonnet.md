@@ -37,6 +37,9 @@ Transmission lines (repeated to, passed to, copies sent, drafted and cleared by)
 - Appropriation acts 77 Stat. 857 and 80 Stat. 1018 behind cal.1964-01-06.foreign-aid and cal.1966-10-15.foreign-aid: govinfo.
 - Documents on Disarmament, 1965, 115-16 (cal.1965-04-29.testing).
 
+### Links to the days (merger)
+- Gromyko's speech (cal.1966-04.soviet-union): the Congress's days, cal.1966-03-29.soviet-union-leadership-2; the day of the speech still open.
+- The cultural exchange agreement: signed Mar. 19 (cal.1966-03-19.soviet-union, in the frus-1966-03-2 patch). The reader's cal.1966.soviet-union-4 taken out; Dobrynin's word joined to cal.1966-04-18.soviet-union-consular. To do when the Mar. 19 entry is in the tree: "See [[cal.1966-03-19.soviet-union]]" on that entry.
+
 ### Units no source read dates
-- The Twenty-third Congress day of Gromyko's speech (cal.1966-04.soviet-union).
-- The day C. K. Yen was elected Vice President (cal.1966.taiwan) and the day the US-Soviet cultural exchange agreement was signed (cal.1966.soviet-union-4).
+- The day C. K. Yen was elected Vice President (cal.1966.taiwan); no entry of the tree found for it.

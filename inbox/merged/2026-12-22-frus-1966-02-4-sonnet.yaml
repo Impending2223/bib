@@ -821,21 +821,6 @@ ops:
       - name:sultan-ibn-abd-al-aziz-al-saud
 - add:
     entry:
-      id: cal.1966-02-21.saudi-arabia-4
-      when: Feb. 21
-      date: '1966-02-21'
-      thread: saudi-arabia
-      place: washington
-      c: Prince Sultan delivers Faisal's letter to Johnson, and has talks with the President, members of the Cabinet and the staff, explaining Faisal's views.
-      n: '[FRUS 1964–68, XXI, doc. 262](https://history.state.gov/historicaldocuments/frus1964-68v21/d262) (the heading of the letter; the Johnson letter on the meetings). Made public: FRUS 1964–68, XXI (2000). Names: Sultan ibn Abd al-Aziz, Johnson, Faisal.'
-      tags:
-      - name:sultan-ibn-abd-al-aziz-al-saud
-      - name:johnson-lyndon-b
-      - name:faisal-ibn-abd-al-aziz-al-saud
-      follows:
-      - cal.1966-02-16.saudi-arabia
-- add:
-    entry:
       id: cal.1966-02-24.saudi-arabia
       when: Feb. 24
       date: '1966-02-24'
@@ -1237,19 +1222,6 @@ ops:
       - name:wilson-harold
       follows:
       - cal.1966-02-27.britain
-- add:
-    entry:
-      id: cal.1966-02-21.france-3
-      when: Feb. 21
-      date: '1966-02-21'
-      thread: france
-      also:
-      - europe-and-the-alliance
-      place: paris
-      c: De Gaulle says at a press conference that the changes France wants will be made progressively and that its allies will not suddenly be inconvenienced.
-      n: '[FRUS 1964–68, XII, doc. 54](https://history.state.gov/historicaldocuments/frus1964-68v12/d54) (Bohlen, Feb. 25, recalling it). Names: de Gaulle. Check: the day; the telegram has it "since press conference", five days before.'
-      tags:
-      - name:de-gaulle-charles
 - add:
     entry:
       id: cal.1966-02-25.france
@@ -1748,3 +1720,21 @@ ops:
     after: end
     words: Harriman is on a tour of capitals to discuss Vietnam.
     text: '[FRUS 1964–68, XVIII, doc. 274](https://history.state.gov/historicaldocuments/frus1964-68v18/d274) (n.3)'
+- primary:
+    id: cal.1966-02-21.saudi-arabia
+    text: '[FRUS 1964–68, XXI, doc. 262](https://history.state.gov/historicaldocuments/frus1964-68v21/d262) (Faisal''s letter of Feb. 16, delivered Feb. 21; Johnson''s reply of Feb. 24)'
+- follows:
+    id: cal.1966-02-21.saudi-arabia
+    add:
+    - cal.1966-02-16.saudi-arabia
+- add-words:
+    id: cal.1966-02-21.france-2
+    after: end
+    words: Bohlen recalls the word that the changes France wants would be made progressively and its allies not suddenly inconvenienced.
+    text: '[FRUS 1964–68, XII, doc. 54](https://history.state.gov/historicaldocuments/frus1964-68v12/d54) (Bohlen, Feb. 25, on the press conference)'
+- names:
+    id: cal.1966-02-21.france-2
+    add:
+    - Bohlen
+    tags:
+    - name:bohlen-charles-e

@@ -46,3 +46,9 @@ Checked against the copy's own source notes and cross-references:
 - Mehta's second meeting with Rusk on May 4 (d325, n.11): the entry is not written; it is named in the Apr. 25 entry as planned, and the May 4 meeting is not an entry of its own.
 
 Witness rows are in `inbox/witnesses/2026-12-22-frus-1966-04-3-haiku.yaml`: 26 rows; read false for d197, d146 and d322.
+
+## Merger (pairing with the Sonnet patch)
+
+- Of the reader's adds, only cal.1966-04-19.cyprus (the Turkish aide-mémoire) stands, rewritten to that act alone. The others told units the Sonnet patch tells: taken out, ledger claims released, what they had more joined by add-words; units neither reader told are add-words in the same patch.
+- The reader's 26 witness rows repeat the Sonnet reader's: taken out.
+- Doc. 265's cancelled flight and Rostow's transmission of Cline's notes are told in the Sonnet patch, not passed over.

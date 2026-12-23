@@ -2865,6 +2865,18 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - XIII, doc. 132: the press release, *Department of State Bulletin*, Mar. 7, 1966, 368 (cal.1966-02-18.europe-and-the-alliance-2).
 - NIE 36-66 and NIE 80/90-66: the Discussion sections are not printed (cal.1966-02-17.middle-east-2, cal.1966-02-17.latin-america).
 - FRUS XXIII, doc. 464: the 303 Committee's other subjects are omitted (cal.1966-02-17.congo).
-- FRUS XXI, doc. 262: Faisal's letter and Johnson's reply: not read (cal.1966-02-21.saudi-arabia-3).
 - Herz's letter gives no date for Mansur's assassination and names a colleague only as "Alan" (FRUS XXII, doc. 120; cal.1966-02-21.iran).
 - Identities not settled: the JUSMG chief in Spain, Gen. Wilson and General Prado (XII, doc. 195); George of G/PM and Baker of EUR (X, doc. 115).
+
+## FRUS reading list 1966-02-4 (frus-1966-02-4, both readers, merged Dec. 23, 2026)
+
+- The unprinted records the documents' notes name are in the witness registry, not held (among them Bowdler to Johnson, Feb. 10; Cutter to Jones, Feb. 21; circular telegram 1531; telegrams 379, 405, 496 and 525 on Jordan).
+- XXXI, doc. 479 n.3: the Eder article, *New York Times*, Feb. 10, 1966, to be read (cal.1966-02-10.latin-america-peru-3). The day Belaúnde's letter came, and its text (cal.1966-02-21.latin-america-peru-2).
+- XII, doc. 258: Douglas-Home's article, *Sunday Express*, Feb. 27, 1966, to be read (cal.1966-02-27.britain-2).
+- XXXIV, doc. 146: the *New York Times* story from Cairo, Feb. 28, 1966, to be read (cal.1966-02-28.middle-east-2); Goldberg's talk with the Egyptian ambassador, no day; the U.S.-Israel desalting announcement Wiesner recalls, its day.
+- XXX, doc. 127: Koren's memorandum is not declassified; its subject not known (cal.1966-02-23.china).
+- XI, doc. 118 n.4: the changes in the U.S. draft non-proliferation treaty (cal.1966-02-25.testing-npt).
+- XII, doc. 256 n.2 (not on this list): Wilson's two messages of the week of Feb. 14-18 on aircraft sales and the defence review.
+- XIV, doc. 152: the days of the Sinyavsky-Daniel trial (cal.1966-02-14.soviet-union-culture).
+- Kintner's appointment: the announcement (cal.1966-02-27.transition-and-staff).
+- Identities not settled: Ambassador Alireza at Cairo, Kurzman, Minister Ton, McGuire of the Paris Embassy.

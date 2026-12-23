@@ -12,6 +12,8 @@ Merger (Dec. 23, 2026): the add cal.1966-01-04.egypt became words and a cite on 
 
 Fields left unset: no place for Nasser's speech of Feb. 22 (the source gives none) nor for the 1964 and 1965 units; no hour where the record gives none.
 
+At the merge (Dec. 23, 2026): Sultan's delivery of Faisal's letter and de Gaulle's press conference of Feb. 21 are told by cal.1966-02-21.saudi-arabia and cal.1966-02-21.france-2 (frus-1966-02-3), so the two adds became a cite and words there.
+
 ## Passed over
 
 The list was made by going through each document and its footnotes unit by unit against the patch. Source notes, drafting and clearance lines and file locations are covering matter (C10), kept in the cites or the witnesses.
