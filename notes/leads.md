@@ -4169,3 +4169,11 @@ Undated in the book, for another source:
 
 ### Units no source read dates
 - The U.S. warning to Somalia when it decided to accept Soviet military aid (XXIV, doc. 313, para. 4e; no year given).
+
+## FRUS documents of July 1-7, 1966 (frus-1966-07-1, Dec. 23, 2026)
+
+- The unprinted records its footnotes name are in the witness registry and the entries' "To check".
+- Not read: FRUS 1964-68, IV, doc. 181 (Helms's answer to Komer; IV, doc. 174 n.4): `cal.1966-07-07.vietnam-pacification`.
+- Not read: CA 11684 of Apr. 18, 1963, on arms for Iraq (FRUS XVIII, 216): `cal.1966-07-01.iraq`.
+- Not read: the bilaterals memorandum enclosed with XIII, doc. 181 (XIII, doc. 185 n.2): `cal.1966-06-28.france`.
+- When Macapagal showed Kennedy the "discourtesy" Rusk recalls (XXVII, doc. 76) is to be found: `cal.1966-07-01.philippines`.

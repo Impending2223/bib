@@ -26,6 +26,10 @@ The entries these documents bear on that were already in the tree:
 
 The seven Argentine entries moved to `latin-america-argentina`, ids renamed. Four lines split (cal.1966-06-30.taiwan-4, cal.1966-07-03.taiwan-5, cal.1966-07-02.middle-east-iran-arms-3, cal.1966-07-07.middle-east-iran-arms-4): 114 new entries. cal.1966-06-30.vietnam: Gibbons's reading (flight back from Omaha, speech July 7) kept as a Check.
 
+## Merged (Dec. 23, 2026)
+
+135 entries added, 4 changed. 06-6's cal.1966-07-06.vietnam-marigold-3 combined into cal.1966-07-06.vietnam-marigold-2. Renumbered or refiled: cal.1966-07-05.france-2, cal.1966-06-29.seato. Press key alfred-friendly.
+
 ## Passed over
 
 | Item | Ground |
