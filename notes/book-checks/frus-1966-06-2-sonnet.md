@@ -55,3 +55,20 @@ Rows for the unprinted records the footnotes cite are in `inbox/witnesses/2026-1
 
 ### New threads
 - None added. The Argentina entries are filed under `latin-america-argentina` (moved at the merge).
+
+## Checked from the page, Dec. 23, 2026
+
+Documents: all 21, printed whole with their notes beside the ops of both patches.
+
+Entries compared: 86 (66 new, 20 already in the tree). Corrected: 39 new entries rewritten and 2 ops on entries in the tree (a few notes besides, mostly a parenthetical that narrowed a cite). Added: 19, most of them parts split from lines past 100 words (C7); one new unit (cal.1966-06-10.testing-npt, Keeny's cover note on McNamara's letter, XI, doc. 135 n.1). Add-words that swelled a new entry were folded into it or its parts and removed. The Sonnet and Haiku patches referred to each other, so the Haiku add of cal.1966-06-09.testing-npt and its follows were moved into the Sonnet patch.
+
+The graver faults:
+
+- XI, doc. 137 (n.2): what Dobrynin said of the Germans and of replacing older ambassadors was given as Ball's report.
+- XIII, doc. 176: Erhard's "exactly the German attitude" answered Rusk on the Communist disarray, not on the Fourteen's "continue what we need to do".
+- XXI, doc. 271: what Critchfield proposed that Washington say (loath to drop ties with every Arab state) was given as Washington's position.
+- XI, doc. 136: Goldberg's "premature last fall" on a General Assembly resolution was garbled; Ball's backing of it was missing.
+- XXXI, doc. 128: pending legislation that might be amended to ban aid to de facto governments read as a law against aid already pending.
+- XXVI, doc. 210: the cabinet forced on Sukarno in March was missing; America's long-held and present aims were run together.
+- XXI, doc. 208 and doc. 271: points dropped or blurred (Kuwait turning to America for defense; Nasser and Yemen).
+- XXV, doc. 348 and XXVIII, doc. 236: the spare-parts complaint and the exchange of charges in Moscow were garbled.
