@@ -54,7 +54,7 @@ def twice_given(s):
     """The ids of a section file whose line is in conflict and has no base (STYLE 2)."""
     out = []
     for m in re.finditer(r"(?ms)^  - id: (\S+)\n.*?(?=^  - id: |^\S|\Z)", s):
-        if re.search(r"(?ms)^      - field: c\n(?:        .*\n)*?        base: null\n", m[0]):
+        if re.search(r"(?m)^      - field: c\n(?:        .*\n)*?        base: null\n", m[0]):
             out.append(m[1])
     return out
 
