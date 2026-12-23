@@ -280,8 +280,16 @@ entries:
     date: '1962-07-01'
     thread: africa-algeria-morocco
     also: [france]
-    c: Algeria votes for independence in referendum, 99 percent of votes cast; most Europeans abstain.
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 180, 418.'
+    c: Algeria votes for independence in referendum, 99 percent of votes cast;{2} most Europeans abstain.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 180, 418; [[w.ddf-1962]], I, no. 149, 483 n.1.'
+    src:
+      c: 27b5551c
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-1986 180, 418: 2, 3'
+        - 'w.ddf-1962 I, no. 149, 483 n.1: 2'
     gloss: 'The editor of the 1986 volume: at the end of a war of seven years and eight months, the French army a little over 550,000 strong, its evacuation lasting to mid-1964; some 180,000 Muslim lives lost counting both sides, and about 55,000 Europeans killed, nearly 25,000 of them in accidents; almost all the 850,000 Europeans left, often in panic, and 138,000 Muslim *harkis* chose France, about 650,000 people with families; thousands of *harkis* and families left behind fell victim to the new state''s upheavals. Mers el-Kébir kept, in fact, to 1968 ([[w.gaulle-lettres-notes-et-carnets-1986]], 180-182).'
   - id: cal.1962-07-01.india
     when: July 1
@@ -291,6 +299,14 @@ entries:
     c: Bidhan Chandra Roy, chief minister of West Bengal, dies suddenly of a heart attack on his 80th birthday.
     n: '[[w.akten-zur-auswartigen-politik]], no. 275, 1221 n.4. To check: Schriftbericht Nr. 332 of Ruete, July 6, 1962, B 12 (Referat 709), Bd. 1245 (cited by [[w.akten-zur-auswartigen-politik]], no. 275, 1221 n.4). Names: Roy. Check: the place.'
     tags: [name:bidhan-chandra-roy]
+  - id: cal.1962-07-01.berlin-and-vienna-2
+    when: July 1
+    date: '1962-07-01'
+    thread: berlin-and-vienna
+    also: [soviet-union]
+    c: Life publishes an interview with Gromyko, which Kohler cites as raising frontiers, nuclear arms and a non-aggression pact.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 284, 1274. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-11.berlin-and-vienna-5]]. Names: Gromyko, Kohler. Check: the day is the issue''s date as the volume gives it.'
+    tags: [name:gromyko-andrei, name:kohler-foy-d, polity:ussr]
   - id: cal.1962-07-02.republican-party
     when: July 2
     date: '1962-07-02'
@@ -454,6 +470,24 @@ entries:
     c: Ye Jianying 叶剑英 speaks to the cadres of the Academy of Military Science 军事科学院 of deputy department head and above, on the Academy's Party committee's unified leadership and its chiefs' division of responsibility.
     n: '[[w.liu-jixian-ye-jianying-nianpu]], II, 895. Made public: 2007. Names: Ye Jianying.'
     tags: [polity:prc, ok:fields-place, name:ye-jianying, vis:only:prc]
+  - id: cal.1962-07-02.berlin-and-vienna
+    when: July 2
+    date: '1962-07-02'
+    place: moscow
+    thread: berlin-and-vienna
+    also: [soviet-union, east-germany]
+    c: 'Kroll on Ulbricht: not to be taken as Khrushchev''s Gauleiter nor as head of a wholly independent state. He has used East-West tension, the bloc''s creeping disintegration and East Germany''s economic weight to win a voice in Soviet policy on Germany. Khrushchev probably does not much like him and distrusts the "unpredictable German" and "last Stalinist", but sees in him the guarantor of the East German regime and of fairly loyal work with Moscow.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 284, 1272 n.13 (telegram 530, B 12 (Arbeitsgruppe Berlin), vol. 1678; Krapf sends it on, July 3). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Kroll, Ulbricht, Khrushchev.'
+    tags: [name:kroll-hans-s, name:ulbricht-walter, name:khrushchev-nikita-s, name:krapf-franz, polity:ddr, polity:ussr]
+  - id: cal.1962-07-02.foreign-aid
+    when: July 2
+    date: '1962-07-02'
+    place: bonn
+    thread: foreign-aid
+    also: [west-germany]
+    c: 'The American embassy hands Bonn a paper on closer coordination of aid through the OECD''s Development Assistance Committee: donors would keep their own funds but pledge part of them to objectives agreed there, the committee deciding only the strategy. Tuthill, the American ambassador to the OECD, wants to discuss it with the ministries soon.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 292, 1300 n.3 (B 58 (Abteilung 8), vol. 34; the paper of July 2; Keiser tells the finance, economics and development ministries on July 5 of a proposal "said to come from the Italian side"). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Tuthill, Keiser. Check: the place.'
+    tags: [name:tuthill-john-w, name:rolf-von-keiser, polity:us, polity:de]
   - id: cal.1962-07-03.states-and-cities-us
     when: July 3
     date: '1962-07-03'
@@ -479,17 +513,21 @@ entries:
     when: July 3
     date: '1962-07-03'
     thread: africa
-    c: 'Algeria independent: France recognizes it after the referendum of July 1. Kennedy''s statement.{1} De Gaulle''s declaration, signed at Paris, solemnly recognizes it on the referendums of Jan. 8, 1961, Apr. 8 and July 1, 1962, Algeria cooperating with France on the terms of Mar. 19.{2} The mandate of Algeria''s deputies and senators ends.{3} Algiers: Fouchet hands his powers to the Provisional Executive''s president; in the afternoon Ben Khedda arrives from Tunis with nine ministers of the exile government.{4}'
-    n: 'Statement by the President on the Occasion of Algerian Independence, [1962 Pub. Papers 536](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=596) (July 3, 1962). [[w.friedman-shadow-cold-war]], 116 (Algerian independence, July 1962, removes an obstacle to China''s relations with several African states); [[w.gaulle-lettres-notes-et-carnets-1986]], 242; [[w.gaulle-lettres-notes-et-carnets-1986]], 418; [[w.akten-zur-auswartigen-politik]], no. 271, 1198 n.20 (independence recognized). [[w.akten-zur-auswartigen-politik]], no. 272, 1205 n.5. To check: Drahtbericht Nr. 67 of Nostitz, July 4, 1962, B 12 (Referat 708/205), Bd. 929 (cited by [[w.akten-zur-auswartigen-politik]], no. 272, 1205 n.5). See [[cal.1962-03-18.africa]]. Names: de Gaulle, Fouchet, Ben Khedda.'
+    c: 'Algeria independent: France recognizes it after the referendum of July 1.{5} Kennedy''s statement.{6} De Gaulle''s declaration, signed at Paris, solemnly recognizes it on the referendums of Jan. 8, 1961, Apr. 8 and July 1, 1962, Algeria cooperating with France on the terms of Mar. 19.{2} The mandate of Algeria''s deputies and senators ends.{3} Algiers: Fouchet hands his powers to the Provisional Executive''s president; in the afternoon Ben Khedda arrives from Tunis with nine ministers of the exile government.{4}'
+    cut_from:
+      '5': '1'
+      '6': '1'
+    n: 'Statement by the President on the Occasion of Algerian Independence, [1962 Pub. Papers 536](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=596) (July 3, 1962). [[w.friedman-shadow-cold-war]], 116 (Algerian independence, July 1962, removes an obstacle to China''s relations with several African states); [[w.gaulle-lettres-notes-et-carnets-1986]], 242; [[w.gaulle-lettres-notes-et-carnets-1986]], 418; [[w.akten-zur-auswartigen-politik]], no. 271, 1198 n.20 (independence recognized). [[w.akten-zur-auswartigen-politik]], no. 272, 1205 n.5. [[w.ddf-1962]], I, no. 149, 483 n.1. To check: Drahtbericht Nr. 67 of Nostitz, July 4, 1962, B 12 (Referat 708/205), Bd. 929 (cited by [[w.akten-zur-auswartigen-politik]], no. 272, 1205 n.5). See [[cal.1962-03-18.africa]]. Names: de Gaulle, Fouchet, Ben Khedda.'
     src:
       c: 40a0df68
       rows:
-        - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=596: 1'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=596: 5, 6'
         - 'w.friedman-shadow-cold-war 116: ?'
         - 'w.gaulle-lettres-notes-et-carnets-1986 242: 2'
         - 'w.gaulle-lettres-notes-et-carnets-1986 418: 3'
         - 'w.akten-zur-auswartigen-politik no. 271, 1198 n.20: ?'
         - 'w.akten-zur-auswartigen-politik no. 272, 1205 n.5: 4'
+        - 'w.ddf-1962 I, no. 149, 483 n.1: 5'
     tags: [name:kennedy-john-f, polity:dz, a:polity:dz, a:polity:fr, name:de-gaulle-charles, name:fouchet-christian, name:ben-khedda-benyoussef]
   - id: cal.1962-07-03.republican-party
     when: July 3
@@ -1233,6 +1271,15 @@ entries:
     c: Adenauer goes by boat on the Seine to the Paris city hall, where Taittinger, chairman of the city council, receives him.
     n: '[[w.akten-zur-auswartigen-politik]], no. 277, 1239 and n.34. To check: *Bulletin* 1962, 1050 (cited by [[w.akten-zur-auswartigen-politik]], no. 277, 1239 n.34). Names: Adenauer, Taittinger.'
     tags: [name:adenauer-konrad, name:pierre-christian-taittinger]
+  - id: cal.1962-07-04.berlin-and-vienna-2
+    when: July 4
+    date: '1962-07-04'
+    place: moscow
+    thread: berlin-and-vienna
+    also: [soviet-union, austria]
+    c: 'Khrushchev to Kreisky, Austria''s foreign minister: the 12,000 Western troops in West Berlin have no military weight, so the West means to keep the bridgehead for aggressive acts against the East; if the three powers stay, the Soviets will pursue a policy expressing their dissatisfaction. Talks can go on a while longer, but the ground for them is very narrow. "We shall sign the peace treaty" and cut the military link with West Berlin, without declaring a blockade: food and supplies will keep moving, and whoever broke through would be the aggressor. By the Foreign Office''s later account he even demanded that every state using the routes to Berlin be party to an agreement with East Germany.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 284, 1269–1270 n.3 (the record Kreisky gave the German ambassador, as telegram 109 from Vienna, VS-Bd. 3492); no. 288, 1289 and n.8 (July 4 at Moscow; the demand on the states using the routes). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-06-28.austria]]. Names: Khrushchev, Kreisky. Check: the English is this entry''s from the German.'
+    tags: [name:khrushchev-nikita-s, name:kreisky-bruno, polity:ussr, polity:at, polity:de]
   - id: cal.1962-07-05.civil-rights-the-executive
     when: July 5
     date: '1962-07-05'
@@ -1257,12 +1304,13 @@ entries:
     thread: berlin-and-vienna
     also: [soviet-union, east-germany]
     c: 'Khrushchev to Kennedy, between his talks with Raúl Castro: further delay on a German settlement "would involve such a threat to peace which must be averted already now when it is not too late." The Western garrison in Berlin to be cut by half at once, replaced by Warsaw Pact, neutral and small NATO countries'' troops;{1} the eleven thousand under the UN flag, all out in four years. Ulbricht, July 11, told only of serious negotiations ahead, and to tighten the border now if he wishes.{2}'
-    n: '[[w.fursenko-khrushchevs-cold-war]], 445. To check: Khrushchev to Kennedy, July 5, 1962, FRUS 1961–63, XV, 207–12 (cited by [[w.fursenko-khrushchevs-cold-war]], 445 n.21); Khrushchev to Ulbricht, July 11, 1962, APRF (cited 445 n.22). See [[cal.1962-07-01.berlin-and-vienna]]. Names: Khrushchev, Kennedy, Ulbricht.'
+    n: '[[w.fursenko-khrushchevs-cold-war]], 445; [[w.akten-zur-auswartigen-politik]], no. 288, 1287 n.2 (Dobrynin carried it to Kennedy). To check: Khrushchev to Kennedy, July 5, 1962, FRUS 1961–63, XV, 207–12 (cited by [[w.fursenko-khrushchevs-cold-war]], 445 n.21); Khrushchev to Ulbricht, July 11, 1962, APRF (cited 445 n.22). See [[cal.1962-07-01.berlin-and-vienna]]. Names: Khrushchev, Kennedy, Ulbricht.'
     src:
       c: 492aef6a
       rows:
         - 'w.fursenko-khrushchevs-cold-war 445: 1, 2'
         - 'via w.fursenko-khrushchevs-cold-war 445 n.21: 1'
+        - 'w.akten-zur-auswartigen-politik no. 288, 1287 n.2: ?'
     tags: [name:khrushchev-nikita-s, name:kennedy-john-f, name:ulbricht-walter, a:place:berlin, a:place:warsaw]
     time_range:
       - 1962-07-05T06:00Z
@@ -1605,6 +1653,24 @@ entries:
     c: 'Lilienfeld reports, as explained at State: if the military need is granted but no multilateral way found for medium-range missiles, pressure for national ones will grow and use the American admission of the need; that was to be prevented.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 279, 1245 n.5. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Drahtbericht Nr. 1973, VS-Bd. 1989 (201) (cited by [[w.akten-zur-auswartigen-politik]], no. 279, 1245 n.5). Names: Lilienfeld.'
     tags: [name:lilienfeld-georg-von]
+  - id: cal.1962-07-05.west-germany-7
+    when: July 5
+    date: '1962-07-05'
+    place: the-hague
+    thread: west-germany
+    also: [east-germany, europe-and-the-alliance]
+    c: 'Schenck and the Dutch deputy legal adviser, van Santen, settle the text on East German accessions. Van Santen argues chiefly from the boomerang effect: if WEU depositories expressly reject such declarations, others accepting them will stand out the more, and the members'' attitude is well enough known without it. He asks only drafting changes.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 283, 1265–1266 and n.11 (Schenck''s note of July 7, VS-Bd. 5595). The talk was on the WEU legal adviser''s suggestion that Bonn first seek agreement with the Dutch (1265 and n.10, S. Frey). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-05-04.west-germany]]. Names: Schenck, Santen, Frey.'
+    tags: [name:dedo-von-schenck, name:cornelis-willem-van-santen, name:s-frey, polity:de, polity:nl]
+  - id: cal.1962-07-05.europe-and-the-alliance-5
+    when: July 5
+    date: '1962-07-05'
+    place: paris
+    thread: europe-and-the-alliance
+    also: [defense]
+    c: Finletter cables Washington the unfavorable impression his statement of June 15 made in the NATO Council, and the allies' worry about the American strategic concept raised by McNamara's public speeches, and asks how to end the uncertainty.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 307, 1364 (as Walther had it from Finletter). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-06-16.defense]] and [[cal.1962-07-19.europe-and-the-alliance-2]]. Names: Finletter, McNamara.'
+    tags: [name:finletter-thomas-k, name:mcnamara-robert-s, polity:us]
   - id: cal.1962-07-06.defense-soviet-forces
     when: July 6
     date: '1962-07-06'
@@ -2591,6 +2657,24 @@ entries:
     c: 'Krapf advises reviewing the use of the India credits already pledged: should the DM 1.7 billion be largely bound by treaty during the coming visits of Desai and Lübke, nothing will hold Nehru from recognizing Pankow, which would shake economic cooperation.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 275, 1227 n.23. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: the Krapf note, VS-Bd. 2317 (I B 5) (cited by [[w.akten-zur-auswartigen-politik]], no. 275, 1227 n.23). Names: Krapf, Nehru, Desai, Lübke. Check: the place.'
     tags: [name:krapf-franz, name:nehru-jawaharlal, name:desai-morarji-ranchhodji, name:lubke-heinrich]
+  - id: cal.1962-07-09.austria
+    when: By July 9
+    date: '1962-07-09'
+    place: vienna
+    thread: austria
+    also: [berlin-and-vienna]
+    c: Kreisky gives Janz, the German ambassador at Vienna, a record of his talk with Khrushchev, rendering it nearly word for word.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 284, 1269 n.3 (Janz reports on July 9, telegram 109, VS-Bd. 3492). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-04.berlin-and-vienna-2]]. Names: Kreisky, Janz, Khrushchev. Check: the day of the handing over.'
+    tags: [name:kreisky-bruno, name:friedrich-janz, name:khrushchev-nikita-s, polity:at, polity:de]
+  - id: cal.1962-07-09.berlin-and-vienna-6
+    when: July 9
+    date: '1962-07-09'
+    place: moscow
+    thread: berlin-and-vienna
+    also: [soviet-union, european-community]
+    c: 'Kroll from Moscow: the Soviet government has tended to overrate the West''s divisions, but America''s firmness on Berlin, the military build-up and European integration have left Soviet interlocutors uneasy and thoughtful. They now expect an economic and political anti-Soviet coalition alongside NATO as imminent, having dismissed European unity not long ago as illusory; Moscow will surely go on trying to disrupt it.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 284, 1271–1272 n.12 (telegram 548, B 12 (Referat II A 4), vol. 518 E; Groepper sends it on, July 10). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Kroll. Check: the English of the quoted words is this entry''s from the German.'
+    tags: [name:kroll-hans-s, name:groepper-horst, polity:ussr, polity:us, polity:eec]
   - id: cal.1962-07-10.space
     when: July 10
     date: '1962-07-10'
@@ -2877,9 +2961,9 @@ entries:
     thread: european-community
     also: [italy]
     c: 'De Gaulle to Fanfani, answering his letter of June 28 urging a new effort on political union before the British Common Market talks end: he and Adenauer agree it would be a pity to leave it; if Fanfani will hold the Six heads in Rome, early autumn, he would go, once positions are close enough.{1} Adenauer, by a letter of his own of the same day, proposes Rome likewise.{2}'
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 246-247; [[w.akten-zur-auswartigen-politik]], no. 271, 1197 n.16. Made public: *Lettres, notes et carnets*, t. 9 (1986). To check: Adenauer, *Briefe 1961–1963*, 125 (cited by [[w.akten-zur-auswartigen-politik]], no. 271, 1197 n.16). Names: de Gaulle, Fanfani, Adenauer. Check: the place.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 246-247; [[w.akten-zur-auswartigen-politik]], no. 271, 1197 n.16. [[w.akten-zur-auswartigen-politik]], no. 303, 1346 n.15 (Adenauer''s letter). Made public: *Lettres, notes et carnets*, t. 9 (1986). To check: Adenauer, *Briefe 1961–1963*, 125 (cited by [[w.akten-zur-auswartigen-politik]], no. 271, 1197 n.16). Names: de Gaulle, Fanfani, Adenauer. Check: the place.'
     src:
-      c: c3540421
+      c: d9f2d2a8
       rows:
         - 'w.gaulle-lettres-notes-et-carnets-1986 246-247: 1'
         - 'w.akten-zur-auswartigen-politik no. 271, 1197 n.16: 2'
@@ -2922,6 +3006,26 @@ entries:
     c: 'Müller notes for Schröder on the Bercon/Marcon telegram: translate it and lay it before the Chancellor? On July 11 Schröder writes yes to the translation, no to laying it before him.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 281, 1253 n.1. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Müller, Schröder. Check: the place.'
     tags: [name:kurt-muller, name:schroder-gerhard]
+  - id: cal.1962-07-10.berlin-and-vienna
+    when: July 10
+    date: '1962-07-10'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [west-germany, soviet-union]
+    follows:
+      - cal.1962-07-09.austria
+    c: 'Krapf sends the embassies Janz''s report with the Foreign Office''s reading: Khrushchev will presumably not carry out in full his threat to sign the treaty and cut the military link with West Berlin; the threat is to be taken seriously, but no acute crisis is expected very soon.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 284, 1270 n.4 and 1271 n.11 (VS-Bd. 3492). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-09.austria]]. Names: Krapf, Janz, Khrushchev. Check: the place.'
+    tags: [name:krapf-franz, name:friedrich-janz, name:khrushchev-nikita-s, polity:de]
+  - id: cal.1962-07-10.berlin-and-vienna-2
+    when: July 10
+    date: '1962-07-10'
+    place: moscow
+    thread: berlin-and-vienna
+    also: [soviet-union]
+    c: Khrushchev, at the World Congress for General Disarmament and Peace, calls for a peace treaty with the two German states and on that basis an end to the explosive situation in West Berlin, and makes public the proposal of NATO and Warsaw Pact troops in Berlin in place of the Three Powers'.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 284, 1273 n.20 and 1274 n.24 (DzD IV/8, 828). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Khrushchev.'
+    tags: [name:khrushchev-nikita-s, polity:ussr, polity:de, polity:ddr]
   - id: cal.1962-07-11.laos
     when: July 11
     date: '1962-07-11'
@@ -3239,6 +3343,79 @@ entries:
     also: [europe-and-the-alliance, west-germany]
     c: The Washington Ambassadorial Group decides to push planning on Bercon and Marcon, allied land access, NATO economic countermeasures, legal preparation against restrictions on movement from the zone (a bill for securing Berlin's freedom), and political, economic and military measures should a separate treaty be signed and implemented step by step.
     n: '[[w.akten-zur-auswartigen-politik]], no. 281, 1259 n.26. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Drahtbericht Nr. 2033 of Lilienfeld, July 12, 1962, VS-Bd. 3504 (AB 700) (cited by [[w.akten-zur-auswartigen-politik]], no. 281, 1259 n.26).'
+  - id: cal.1962-07-11.berlin-and-vienna-7
+    when: July 11
+    date: '1962-07-11'
+    place: washington
+    thread: berlin-and-vienna
+    also: [soviet-union]
+    c: The Washington ambassadorial group takes up, on British initiative, Soviet intentions on Berlin and Germany. No acute crisis is expected soon; Soviet intentions for the coming months are unclear, and the West must reckon more and more with Soviet uneasiness. Contingency planning is to be pressed and widened, for instance to the Western attitude to a separate treaty taking effect only step by step.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 284, 1269–1270 (Lilienfeld''s telegram 2047 of July 12, VS-Bd. 3504; the sitting, 1269 n.1). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-18.berlin-and-vienna]].'
+    tags: [name:lilienfeld-georg-von, polity:us, polity:uk, polity:fr, polity:de]
+  - id: cal.1962-07-11.berlin-and-vienna-2
+    when: July 11
+    date: '1962-07-11'
+    place: washington
+    thread: berlin-and-vienna
+    also: [soviet-union]
+    part_of: cal.1962-07-11.berlin-and-vienna-7
+    c: 'The British view: Soviet patience is wearing while pressure from Moscow and East Germany for visible results grows, the talks with Gorbach and Kreisky showed it; yet refugees do not force Soviet hands as in 1961, unless Ulbricht loses control, a break in East Germany''s trade with West Germany and the West would cost it more than expected, neutral support for a separate treaty has not grown and the West''s military position is better. London expects Khrushchev to go on cautiously, with some harassment, and wants talks continued so that he can offer compromises in confidence.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 284, 1270–1271 (Ormsby-Gore and the British in the sitting). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-11.berlin-and-vienna-7]]. Names: Gorbach, Kreisky, Ulbricht, Khrushchev.'
+    tags: [name:ormsby-gore-david, name:alfons-gorbach, name:kreisky-bruno, name:ulbricht-walter, name:khrushchev-nikita-s, polity:uk, polity:ussr, polity:ddr]
+  - id: cal.1962-07-11.berlin-and-vienna-3
+    when: July 11
+    date: '1962-07-11'
+    place: washington
+    thread: berlin-and-vienna
+    also: [soviet-union]
+    follows:
+      - cal.1962-07-11.berlin-and-vienna-2
+    part_of: cal.1962-07-11.berlin-and-vienna-7
+    c: 'Alphand, for Paris: much as London, with Khrushchev warning in his talk with Kreisky that if the exploratory talks fail the Soviets will maneuver the West into the role of aggressor unless it respects East German sovereignty; he knows the West''s nuclear superiority and moves carefully. Moscow wants successes to show the Chinese, but the satellites would not die for Berlin, and price rises and fears of the Common Market count. France neither backs the exploratory talks nor opposes them. He asks whether the talks with Dobrynin led the Soviets to hope for concessions on frontiers, non-proliferation, a NATO-Warsaw Pact non-aggression pact and recognizing East Germany.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 284, 1271. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-11.berlin-and-vienna-7]]. Names: Alphand, Khrushchev, Kreisky, Dobrynin.'
+    tags: [name:alphand-herve, name:khrushchev-nikita-s, name:kreisky-bruno, name:dobrynin-anatoly, polity:fr, polity:ussr]
+  - id: cal.1962-07-11.berlin-and-vienna-4
+    when: July 11
+    date: '1962-07-11'
+    place: washington
+    thread: berlin-and-vienna
+    also: [soviet-union]
+    follows:
+      - cal.1962-07-11.berlin-and-vienna-3
+    part_of: cal.1962-07-11.berlin-and-vienna-7
+    c: 'For the Americans: Khrushchev wants to avoid both an acute crisis and a diplomatic dead end, but unrest shows; 1962 has not been a good year for him, and his recent speeches on Berlin after long silence, with insoluble troubles at home, could prompt spectacular moves. Kohler, backed by Nitze: Khrushchev''s claims of Soviet military strength are unfounded, Western superiority stands; he quotes Bohlen, "Chruschtschow likes to deal in the future." Khrushchev''s words to Kreisky bear out the latest American reading that a separate treaty would likely be signed and then carried out in stages.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 284, 1272–1274. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-11.berlin-and-vienna-7]]. Names: Khrushchev, Kohler, Nitze, Bohlen, Kreisky.'
+    tags: [name:khrushchev-nikita-s, name:kohler-foy-d, name:nitze-paul, name:bohlen-charles-e, name:kreisky-bruno, polity:us, polity:ussr]
+  - id: cal.1962-07-11.berlin-and-vienna-5
+    when: July 11
+    date: '1962-07-11'
+    place: washington
+    thread: berlin-and-vienna
+    also: [soviet-union]
+    follows:
+      - cal.1962-07-11.berlin-and-vienna-4
+    part_of: cal.1962-07-11.berlin-and-vienna-7
+    c: Answering Alphand, Kohler says the Soviets have lately dwelt only on the Western troops in Berlin; seeing no progress there, as Khrushchev's making public his plan for NATO and Warsaw Pact troops shows, they may return to frontiers, nuclear arms and a non-aggression pact, as in Gromyko's interview in Life and Ulbricht's in Junge Welt. A peace conference called at no notice is unlikely; Germany's guess that the next Soviet step will be decided in September is fairly convincing, though he has a vague feeling, alone in the State Department, that something will happen on Aug. 13.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 284, 1274 and n.24–25. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-11.berlin-and-vienna-4]]. Names: Kohler, Alphand, Khrushchev, Gromyko, Ulbricht.'
+    tags: [name:kohler-foy-d, name:alphand-herve, name:khrushchev-nikita-s, name:gromyko-andrei, name:ulbricht-walter, polity:us, polity:ussr, polity:ddr]
+  - id: cal.1962-07-11.berlin-and-vienna-6
+    when: July 11
+    date: '1962-07-11'
+    place: washington
+    thread: berlin-and-vienna
+    also: [soviet-union]
+    c: Lilienfeld reports that Khrushchev is said, by the American ambassador in Vienna, to have told Kreisky that the West would accept a separate treaty and its effects on Allied access to West Berlin as it accepted the Wall; and that Rusk means to tell Dobrynin that the Wall touched no vital Western interest, but closing Allied access would, and call for quite other Western reactions.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 284, 1273–1274 n.22 (telegram 2032, VS-Bd. 3504; the passage is not in the record Kreisky gave Janz). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-04.berlin-and-vienna-2]]. Names: Lilienfeld, Khrushchev, Kreisky, Rusk, Dobrynin.'
+    tags: [name:lilienfeld-georg-von, name:khrushchev-nikita-s, name:kreisky-bruno, name:rusk-dean, name:dobrynin-anatoly, polity:us, polity:at]
+  - id: cal.1962-07-11.west-germany
+    when: July 11
+    date: '1962-07-11'
+    place: bonn
+    thread: west-germany
+    also: [foreign-aid]
+    c: 'Schröder sends Wickert''s assessment to Scheel, minister for economic cooperation: it shows what a part aid plays in how Bonn is judged abroad, often unfavorably, above all that promise and performance, in substance and timing, do not match. That may be excused as teething troubles, but it must be put right as fast and thoroughly as possible.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 292, 1302 n.7 (B 1 (Ministerbüro), vol. 381). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-06-29.west-germany]]. Names: Schröder, Wickert, Scheel. Check: the place.'
+    tags: [name:schroder-gerhard, name:scheel-walter, name:erwin-wickert, polity:de]
   - id: cal.1962-07-11.economy
     when: July 12
     date: '1962-07-12'
@@ -3658,9 +3835,77 @@ entries:
     place: bonn
     thread: west-germany
     also: [defense, europe-and-the-alliance]
-    c: 'Bonn: Norstad talks with Strauss and with Lübke on military-political questions, above all the American demand to raise the Bundeswehr to at least 500,000, and returns to Paris in the afternoon.'
-    n: '[[w.akten-zur-auswartigen-politik]], no. 282, 1260 n.2. To check: "Norstad bei Lübke", *Süddeutsche Zeitung*, July 13, 1962, 2 (cited by [[w.akten-zur-auswartigen-politik]], no. 282, 1260 n.2). Names: Norstad, Strauss, Lübke.'
-    tags: [name:norstad-lauris, name:strauss-franz-josef, name:lubke-heinrich, ok:fields-time]
+    c: 'Bonn: Norstad, on an official visit to Federal President Lübke, talks with him and with Strauss on military-political questions, above all the American demand to raise the Bundeswehr to at least 500,000, and returns to Paris in the afternoon.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 282, 1260 n.2; [[w.akten-zur-auswartigen-politik]], no. 313, 1389 and n.13 (the official visit to Lübke). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: "Norstad bei Lübke", *Süddeutsche Zeitung*, July 13, 1962, 2 (cited by [[w.akten-zur-auswartigen-politik]], no. 282, 1260 n.2). See [[cal.1962-08-02.europe-and-the-alliance-3]]. Names: Norstad, Strauss, Lübke.'
+    tags: [name:norstad-lauris, name:strauss-franz-josef, name:lubke-heinrich, ok:fields-time, polity:de, polity:us]
+    aliases: [cal.1962-07-12.west-germany-3]
+  - id: cal.1962-07-12.west-germany-4
+    when: July 12
+    date: '1962-07-12'
+    place: bonn
+    thread: west-germany
+    also: [east-germany, europe-and-the-alliance]
+    c: 'Haeften, head of the Foreign Office''s legal department, asks Carstens to approve a new draft of the WEU Council''s 1956 recommendations for keeping East Germany out of multilateral treaties and international organizations. The Dutch had objected in January; Schenck and van Santen agreed a text at The Hague on July 5, save two bracketed sentences. Haeften: the best solution obtainable; pressing for more would risk the agreement with the Dutch.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 283, 1264–1267 (Haeften''s memorandum of July 12, 500-80-355/62 secret, VS-Bd. 5595; drafted by Schenck). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-28.west-germany]]. Names: Haeften, Carstens, Schenck, Santen. Check: the place.'
+    tags: [name:gerrit-von-haeften, name:carstens-karl, name:dedo-von-schenck, name:cornelis-willem-van-santen, polity:de, polity:ddr, polity:nl, ok:polity-tag]
+  - id: cal.1962-07-12.west-germany-2
+    when: July 12
+    date: '1962-07-12'
+    place: bonn
+    thread: west-germany
+    also: [east-germany, europe-and-the-alliance]
+    part_of: cal.1962-07-12.west-germany-4
+    c: 'The draft WEU recommendation: a depository state performing its duties implies no recognition. Statements sent to it directly by East Germany are to be ignored and passed to no one, though Bonn is told; those passed by a state it recognizes go on with its note that it does not recognize the "so-called" German Democratic Republic; members answer that they have no legal value; East German bids to join international organizations are to be met jointly; the Council is consulted as needed.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 283, 1267–1269 (annex 4, the text agreed at The Hague on July 5; two sentences bracketed). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-12.west-germany-4]]. Check: the place.'
+    tags: [polity:de, polity:ddr]
+  - id: cal.1962-07-12.berlin-and-vienna-4
+    when: July 12
+    date: '1962-07-12'
+    place: moscow
+    thread: berlin-and-vienna
+    also: [soviet-union]
+    c: TASS issues a statement on the proposal for NATO and Warsaw Pact troops in West Berlin.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 284, 1274 n.24 (DzD IV/8, 835). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-10.berlin-and-vienna-2]].'
+    tags: [polity:ussr]
+  - id: cal.1962-07-12.berlin-and-vienna-2
+    when: July 12
+    date: '1962-07-12'
+    place: washington
+    thread: berlin-and-vienna
+    also: [soviet-union]
+    perhaps:
+      - cal.1962-07-13.soviet-union
+    c: Dobrynin lays a new Soviet proposal for Berlin before Rusk. The occupation ends; United Nations police units stay in West Berlin four years, half American, British and French, half from neutrals, a Warsaw Pact power or two (Poland, Czechoslovakia) and smaller NATO states, no more than the Western troops of July 1, 1962, cut by a quarter a year; then UN guarantees without troops; West Berlin a "free city". Rusk answers that it only varies earlier proposals, all aimed at ending the Western troops there.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 288, 1287–1288 (Ritter''s memorandum of July 16, AB-84.33/2-1008/62 secret, VS-Bd. 3504) and 1287 n.2 (Lilienfeld''s telegram 2059 of July 13, from Kohler). To check: FRUS 1961–63, XV, 215–22 (cited by [[w.akten-zur-auswartigen-politik]], no. 288, 1287 n.2). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-05.berlin-and-vienna]]. Names: Dobrynin, Rusk.'
+    tags: [name:dobrynin-anatoly, name:rusk-dean, polity:ussr, polity:us, polity:de]
+  - id: cal.1962-07-12.berlin-and-vienna-3
+    when: July 12
+    date: '1962-07-12'
+    place: washington
+    thread: berlin-and-vienna
+    also: [soviet-union]
+    part_of: cal.1962-07-12.berlin-and-vienna-2
+    c: 'The rest of the proposal: subversion from West Berlin against East Germany and the bloc stopped; Bonn''s claims on West Berlin rejected as "aggressive and revanchist"; an access agreement duly respecting East German sovereignty, disputes to an international arbitral body; the German borders, the one between the two states too, settled in law; no nuclear weapons for either German state; a NATO-Warsaw Pact non-aggression pact; all to go into the separate peace treaty.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 288, 1287–1288. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-12.berlin-and-vienna-2]].'
+    tags: [name:dobrynin-anatoly, polity:ussr, polity:de, polity:ddr]
+  - id: cal.1962-07-12.soviet-union
+    when: July 12
+    date: '1962-07-12'
+    place: washington
+    thread: soviet-union
+    also: [testing]
+    c: Rusk and Dobrynin also discuss nuclear tests, the "American policy of preventive atomic strike", Soviet trade with the United States and the EEC, and Kennedy's proclamation of Captive Nations Week.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 288, 1287 n.2 (Lilienfeld''s telegram 2062 of July 14, VS-Bd. 3504). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-12.berlin-and-vienna-2]]. Names: Rusk, Dobrynin, Kennedy.'
+    tags: [name:rusk-dean, name:dobrynin-anatoly, name:kennedy-john-f, polity:us, polity:ussr]
+  - id: cal.1962-07-12.foreign-aid
+    when: By July 12
+    date: '1962-07-12'
+    place: bonn
+    thread: foreign-aid
+    also: [west-germany]
+    c: 'Tuthill tells Vialon, state secretary for economic cooperation, of the American idea of a pool of $1 billion at the Development Assistance Committee: no special fund with automatic contributions is meant, but a formula to draw in capable countries, such as Italy, Denmark, Norway, the Netherlands and Belgium, that give too little; otherwise the American aid program would meet great difficulty in Congress next year.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 292, 1300–1301 n.4 (Vialon''s note of the talk, sent to the Foreign Office July 12, B 58 (Abteilung 8), vol. 34). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-02.foreign-aid]]. Names: Tuthill, Vialon. Check: the day of the talk. Check: the place.'
+    tags: [name:tuthill-john-w, name:friedrich-karl-vialon, polity:us, polity:de]
   - id: cal.1962-07-13.laos
     when: July 13
     date: '1962-07-13'
@@ -3874,6 +4119,44 @@ entries:
     c: Carstens answers Lilienfeld's telegram on the Berlin plans.
     n: '[[w.akten-zur-auswartigen-politik]], no. 281, 1259 n.27. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: the volume''s no. 286 n.8 (cited by [[w.akten-zur-auswartigen-politik]], no. 281, 1259 n.27). Names: Carstens, Lilienfeld. Check: the place.'
     tags: [name:carstens-karl, name:lilienfeld-georg-von]
+  - id: cal.1962-07-13.europe-and-the-alliance
+    when: July 13
+    date: '1962-07-13'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [defense, west-germany]
+    c: 'Krapf''s memorandum on the American paper: its political and military conclusions can largely be agreed to, and it shows both the limits on Western action over Berlin and America''s readiness to risk a great nuclear war for West Berlin''s freedom. The defense ministry corrects the balance: 28 to 31 divisions in central Europe is the force goal for the end of 1966, not attainable this year, and the more than a hundred divisions in Poland and the three western military districts of the Soviet Union must count.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 286, 1277–1283 (drafted by Scheske; VS-Bd. 12309). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-06-07.europe-and-the-alliance-9]] and [[cal.1962-07-13.europe-and-the-alliance-3]]. Names: Krapf, Scheske. Check: the place.'
+    tags: [name:krapf-franz, name:ulrich-scheske, polity:de, polity:us]
+  - id: cal.1962-07-13.europe-and-the-alliance-2
+    when: July 13
+    date: '1962-07-13'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [defense, berlin-and-vienna]
+    part_of: cal.1962-07-13.europe-and-the-alliance
+    c: 'Krapf''s remarks: "without significant withdrawal" supports the view that the Americans will not give up vital parts of West Germany in its defense, though the concept overrates NATO''s present conventional capacity; reading their own force as an "instrument of policy" is welcome; the restraints point to tactical nuclear use fairly early; and Bonn cannot treat the Western interest in West Berlin and the Soviet interest in East Europe as equal, since the alliance puts Berlin''s defense first.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 286, 1281–1283 (the bracketed remarks). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-13.europe-and-the-alliance]]. Names: Krapf. Check: the place.'
+    tags: [name:krapf-franz, polity:de, polity:us]
+  - id: cal.1962-07-13.europe-and-the-alliance-3
+    when: July 13
+    date: '1962-07-13'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [defense, berlin-and-vienna]
+    perhaps:
+      - cal.1962-07-13.west-germany-2
+    c: 'Carstens tells the Washington embassy that Bonn welcomes and backs the paper''s course, but cannot let the two interests stand level so that the West would give up defending Berlin whenever the bloc sees its rule in East Europe endangered: if Berlin''s freedom can be held only in a way touching a Soviet interest, the West must face Moscow with giving it up or with escalation to a great nuclear war that would very likely destroy the socialist camp. He thinks it especially dangerous should the third counsel become known to the Soviets, and finds too little weight on non-nuclear war in Europe: even an attack of divisional strength could scarcely be met without nuclear arms.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 286, 1284 n.8 (telegram 2454, VS-Bd. 12309). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-13.europe-and-the-alliance]]. Names: Carstens. Check: the place; the English of the quoted words is this entry''s from the German.'
+    tags: [name:carstens-karl, polity:de, polity:us]
+  - id: cal.1962-07-13.britain
+    when: July 13
+    date: '1962-07-13'
+    place: london
+    thread: britain
+    c: 'Seven members of Macmillan''s government resign and ministries are reshuffled: Maudling becomes Chancellor of the Exchequer, Thorneycroft moves from aviation to defense and Sandys takes the Colonial Office with the Commonwealth.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 303, 1350–1351 n.38. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-14.britain]] and [[cal.1962-07-17.britain-2]]. Names: Macmillan, Maudling, Thorneycroft, Sandys.'
+    tags: [name:macmillan-harold, name:maudling-reginald, name:thorneycroft-peter, name:sandys-duncan-e, polity:uk]
   - id: cal.1962-07-14.transition-and-staff-cleveland
     when: July 14
     date: '1962-07-14'
@@ -4004,6 +4287,26 @@ entries:
     c: 'Duckwitz reports the Ladakh conflict at a new peak: a larger Indian force pushed into the Galwan valley is surrounded by about 500 Chinese, no shooting yet; sharp notes on both sides; the positions seem to lie on Indian ground even by China''s map of 1956.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 275, 1226 n.18. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Drahtbericht Nr. 258, B 12 (Referat 709), Bd. 1321 (cited by [[w.akten-zur-auswartigen-politik]], no. 275, 1226 n.18). Names: Duckwitz.'
     tags: [name:duckwitz-georg-ferdinand]
+  - id: cal.1962-07-14.europe-and-the-alliance
+    when: July 14
+    date: '1962-07-14'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [defense]
+    follows:
+      - cal.1962-07-13.europe-and-the-alliance
+    c: Carstens reads Krapf's memorandum, orders the telegram sent and the minister informed, and writes "That is doubtful" against its point that losing rule over East Europe could still be, for the Soviets, a possible alternative to certain destruction of their country in a nuclear war.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 286, 1283 n.7 and 1284 n.9 (VS-Bd. 12309; Schröder saw it). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-13.europe-and-the-alliance]]. Names: Carstens, Krapf. Check: the place; the day of the marginal note.'
+    tags: [name:carstens-karl, name:krapf-franz, polity:de, polity:ussr]
+  - id: cal.1962-07-14.britain
+    when: July 14
+    date: '1962-07-14'
+    place: london
+    thread: britain
+    also: [european-community]
+    c: Etzdorf reports from London that Macmillan has made the change to have now the strongest team for the election campaign; Maudling is surely a gain for European policy despite his EFTA "escapade", and the promotions of Thorneycroft and Sandys should add drive to joining the Communities.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 303, 1350–1351 n.38 (telegram 654, B 31 (Referat 304), vol. 230). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-13.britain]]. Names: Etzdorf, Macmillan, Maudling, Thorneycroft, Sandys.'
+    tags: [name:hasse-von-etzdorf, name:macmillan-harold, name:maudling-reginald, name:thorneycroft-peter, name:sandys-duncan-e, polity:uk, polity:de]
   - id: cal.1962-07-15.program
     when: July 15
     date: '1962-07-15'
@@ -4211,6 +4514,15 @@ entries:
     c: 'De Gaulle to Adenauer: his visit''s effect in France excellent, a historic fact accomplished; now a political result. September will be decisive: either the Six conclude in Rome a union on the basis the two fixed, or France and Germany organize their solidarity for themselves, the four free to join; he looks forward to visiting Germany.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 248. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Adenauer. Check: the place.'
     tags: [name:de-gaulle-charles, name:adenauer-konrad]
+  - id: cal.1962-07-15.european-community
+    when: July 15–16
+    date: '1962-07-15'
+    place: brussels
+    thread: european-community
+    also: [britain]
+    c: 'The Socialist International''s European conference at Brussels: Gaitskell sets five conditions for British entry: meeting obligations to EFTA partners, safeguards for British farming, the Commonwealth''s interests secured, equal vote and veto with the Federal Republic, France and Italy, and no joining a political union for now. Spaak calls them "conditions for the EEC''s joining the Commonwealth".'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 303, 1350 n.37 (Süddeutsche Zeitung, July 17, 2). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Gaitskell, Spaak. Check: the English of the quoted words is this entry''s from the German.'
+    tags: [name:gaitskell-hugh, name:spaak-paul-henri, polity:uk, polity:be, polity:eec]
   - id: cal.1962-07-16.king
     when: July 16
     date: '1962-07-16'
@@ -4430,6 +4742,15 @@ entries:
     also: [soviet-union, united-nations]
     c: The eighteen-power disarmament conference at Geneva, in recess since June 14, resumes.
     n: '[[w.akten-zur-auswartigen-politik]], no. 276, 1229 n.8. To check: the volume''s no. 239 (cited by [[w.akten-zur-auswartigen-politik]], no. 276, 1229 n.8).'
+  - id: cal.1962-07-16.berlin-and-vienna
+    when: July 16
+    date: '1962-07-16'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [soviet-union, west-germany]
+    c: 'Ritter of the Foreign Office judges the proposal as unacceptable as those before: after four years West Berlin would have only verbal UN guarantees, the occupation rights would vanish, the East could interfere in the city and Bonn''s ties to it could be attacked, and the arbitral body would not keep East Germany out. The Soviets might still be bargained down from their maximum demands, but it starts from premises Bonn cannot accept.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 288, 1287–1289 (VS-Bd. 3504; Carstens and Schröder see it July 18). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-12.berlin-and-vienna-2]]. Names: Ritter. Check: the place.'
+    tags: [name:joachim-friedrich-ritter, polity:de]
   - id: cal.1962-07-17.medicare
     when: July 17
     date: '1962-07-17'
@@ -4481,7 +4802,7 @@ entries:
     follows:
       - cal.1962-07-17.medicare
     c: 'Kennedy hands Dobrynin his reply to Khrushchev''s letter of July 5: the troops in West Berlin a "vital interest of the United States";{1} "none of the Soviet proposals for alternative arrangements could be accepted"; to accept would be "a major victory for the Soviet Union and a major defeat for the West."{2}'
-    n: '[FRUS 1961–63, XV, doc. 77](https://history.state.gov/historicaldocuments/frus1961-63v15/d77) (the conversation); [doc. 78](https://history.state.gov/historicaldocuments/frus1961-63v15/d78) (the letter). [[w.fursenko-khrushchevs-cold-war]], 446; [[w.dobrynin-in-confidence]], 68–70 (alone at the White House: "If we are forced out of Berlin in any way, all our guarantees to Western Europe will lose any sense"; the crisis of last year cost "over three billion dollars"; "I wish I were able to get rid of Castro''s Cuba"; a test ban in the atmosphere?). After the Senate rose, 5:33 p.m.: [Daily Digest, D378](https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt19/pdf/GPO-CRECB-1962-pt19-1.pdf#page=376). Check: Dobrynin dates this meeting June 17 (68). See [[cal.1962-07-05.berlin-and-vienna]]. Names: Kennedy, Dobrynin, Khrushchev.'
+    n: '[FRUS 1961–63, XV, doc. 77](https://history.state.gov/historicaldocuments/frus1961-63v15/d77) (the conversation); [doc. 78](https://history.state.gov/historicaldocuments/frus1961-63v15/d78) (the letter). [[w.fursenko-khrushchevs-cold-war]], 446; [[w.dobrynin-in-confidence]], 68–70 (alone at the White House: "If we are forced out of Berlin in any way, all our guarantees to Western Europe will lose any sense"; the crisis of last year cost "over three billion dollars"; "I wish I were able to get rid of Castro''s Cuba"; a test ban in the atmosphere?); [[w.akten-zur-auswartigen-politik]], no. 299, 1329 and n.6. After the Senate rose, 5:33 p.m.: [Daily Digest, D378](https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt19/pdf/GPO-CRECB-1962-pt19-1.pdf#page=376). Check: Dobrynin dates this meeting June 17 (68). See [[cal.1962-07-05.berlin-and-vienna]]. Names: Kennedy, Dobrynin, Khrushchev.'
     src:
       c: 91c3e2ce
       rows:
@@ -4489,6 +4810,7 @@ entries:
         - 'w.fursenko-khrushchevs-cold-war 446: 1, 2'
         - 'via w.fursenko-khrushchevs-cold-war 446 n.24: 1, 2'
         - 'w.dobrynin-in-confidence 68–70: 1'
+        - 'w.akten-zur-auswartigen-politik no. 299, 1329 and n.6: 1, 2'
     tags: [name:kennedy-john-f, name:dobrynin-anatoly, name:khrushchev-nikita-s, a:place:west-berlin, a:polity:us, a:polity:ussr]
   - id: cal.1962-07-17.missile-crisis
     when: July 17
@@ -4628,6 +4950,32 @@ entries:
     also: [european-community]
     c: Talks on British entry into the Coal and Steel Community open.
     n: '[[w.akten-zur-auswartigen-politik]], no. 272, 1208 n.18. Check: the place.'
+  - id: cal.1962-07-17.european-community
+    when: July 17–19
+    date: '1962-07-17'
+    place: rome
+    thread: european-community
+    also: [italy]
+    c: Luns in Rome sees Segni, Fanfani and Piccioni. The Dutch and Italians hold that before a summit of the Six there must be a clearer picture of British entry and careful preparation, perhaps a secret foreign ministers' meeting with Britain given a chance to comment, and no premature, fruitless summit; a summit still in September is doubted.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 303, 1348 n.28 (Tannstein''s telegram 276 of July 19, from the Dutch chargé Van Walt van Praag, VS-Bd. 2101). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-20.european-community]]. Names: Luns, Segni, Fanfani, Piccioni.'
+    tags: [name:luns-joseph-m-a-h, name:segni-antonio, name:fanfani-amintore, name:piccioni-attilio, name:kurt-von-tannstein, polity:nl, polity:it]
+  - id: cal.1962-07-17.european-community-2
+    when: July 17
+    date: '1962-07-17'
+    place: london
+    thread: european-community
+    also: [britain]
+    c: 'In the Commons Gaitskell asks Macmillan to confirm that Britain will accept no commitment to political union before joining the Common Market beyond the Treaty of Rome''s preamble. Macmillan: the two negotiations are separate; "What we are doing is to negotiate for the Common Market. When we see what happens there we can see whether there is any further degree of co-operation at which we wish to aim."'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 303, 1350 n.36 (Hansard, Commons, vol. 663, cols. 227–28). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Gaitskell, Macmillan.'
+    tags: [name:gaitskell-hugh, name:macmillan-harold, polity:uk]
+  - id: cal.1962-07-17.britain-2
+    when: July 17
+    date: '1962-07-17'
+    place: london
+    thread: britain
+    c: Etzdorf reports that a further round of the sensational government reshuffle has brought 24 new appointments and nine more dismissals.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 303, 1351 n.38 (telegram 660, B 31 (Referat 304), vol. 230). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-13.britain]]. Names: Etzdorf.'
+    tags: [name:hasse-von-etzdorf, polity:uk]
   - id: cal.1962-07-18.latin-america
     when: July 18
     date: '1962-07-18'
@@ -4888,6 +5236,41 @@ entries:
     c: 'De Gaulle asks Pompidou for measures to keep government going over the summer: the Council of Ministers to sit only twice in August, those concerned by the agenda present and others in reasonable numbers.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 249. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Pompidou. Check: the place.'
     tags: [name:de-gaulle-charles, name:pompidou-georges-j-r]
+  - id: cal.1962-07-18.berlin-and-vienna
+    when: July 18
+    date: '1962-07-18'
+    place: washington
+    thread: berlin-and-vienna
+    also: [soviet-union]
+    c: The Washington ambassadorial group resumes its discussion of Soviet intentions on Germany and Berlin.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 284, 1274 n.26 (Lilienfeld''s telegram 2089, VS-Bd. 3492, which this volume does not give). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-11.berlin-and-vienna-7]].'
+    tags: [name:lilienfeld-georg-von, polity:us]
+  - id: cal.1962-07-18.west-germany
+    when: July 18
+    date: '1962-07-18'
+    place: bonn
+    thread: west-germany
+    also: [foreign-aid]
+    c: 'Lahr, state secretary at the Foreign Office, advises against pooling development aid in an international body, as Americans chiefly suggest, though pooling would use funds better, spread the burden more fairly and spare bilateral relations the friction. A recent meeting of state secretaries found scarcely any prospect Bonn would come to like the idea: bilateral benefit likely outweighs the harm; public opinion, already disappointed, would not give it up; a world organization would mean a huge apparatus, large German payments and little say; and the developing countries might organize against it.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 292, 1300–1303 (St.S. 586/62, a copy kept as draft, B 2 (Büro Staatssekretär), vol. 88; for Schröder; Lahr initialed it July 20). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-18.west-germany-2]]. Names: Lahr. Check: the place.'
+    tags: [name:lahr-rolf, name:schroder-gerhard, polity:de, polity:us]
+  - id: cal.1962-07-18.west-germany-2
+    when: July 18
+    date: '1962-07-18'
+    place: bonn
+    thread: west-germany
+    also: [foreign-aid, east-germany]
+    part_of: cal.1962-07-18.west-germany
+    c: 'Lahr''s weightiest point: the Hallstein doctrine has held as much because developing countries fear losing German aid if they recognize East Germany as by itself; aid is an instrument of foreign policy toward a third of the world''s people, which Bonn cannot give up for the foreseeable future, and German money in an international fund would largely vanish into anonymity. Bonn gives some multilateral aid already, but more would cut the bilateral.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 292, 1301–1303. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-18.west-germany]]. Names: Lahr. Check: the place.'
+    tags: [name:lahr-rolf, polity:de, polity:ddr]
+  - id: cal.1962-07-18.europe-and-the-alliance
+    when: July 18
+    date: '1962-07-18'
+    thread: europe-and-the-alliance
+    c: Eisenhower sails on the Queen Elizabeth on a purely private tour of Sweden, Germany, France, Ireland and England.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 313, 1387 n.2 (Werz''s note of July 18, B 32 (Referat II A 6), vol. 177). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-08-02.europe-and-the-alliance]]. Names: Eisenhower.'
+    tags: [name:eisenhower-dwight-d, polity:us]
   - id: cal.1962-07-19.vietnam
     when: July 19
     date: '1962-07-19'
@@ -5262,6 +5645,24 @@ entries:
     c: 'De Gaulle to Mme André Lichtwitz on Dr. Lichtwitz''s death: a great doctor and man, his companion and friend, who helped him morally and physically.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 251. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Lichtwitz.'
     tags: [name:de-gaulle-charles, name:andre-lichtwitz]
+  - id: cal.1962-07-19.europe-and-the-alliance
+    when: July 19
+    date: '1962-07-19'
+    place: washington
+    thread: europe-and-the-alliance
+    also: [west-germany, defense]
+    c: Washington tells Bonn that Norstad means to retire on Oct. 1 and that, should the NATO Council ask the President for an American successor, he would propose Lemnitzer.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 297, 1321 n.4. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-20.defense-2]] and [[cal.1962-07-21.europe-and-the-alliance-5]]. Names: Norstad, Lemnitzer. Check: the place.'
+    tags: [name:norstad-lauris, name:lemnitzer-lyman-l, polity:us, polity:de]
+  - id: cal.1962-07-19.europe-and-the-alliance-2
+    when: July 19
+    date: '1962-07-19'
+    place: washington
+    thread: europe-and-the-alliance
+    also: [defense]
+    c: 'Rusk instructs Finletter: the United States holds to the indivisibility of Western defense and so still favors a multilateral medium-range missile force, on two conditions, close ties to the other national nuclear forces and no serious harm to the conventional effort. Control is the main question and political; unlike France, Washington thinks multilateral control workable, would delegate release, on a clear Soviet attack, to a suitable body, perhaps of four or five nations, and does not rule out changing the McMahon law.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 307, 1364–1365 n.7 (Rosenthal''s note of July 25 summarizing it, VS-Bd. 1998). To check: FRUS 1961–63, XIII, 435–38 (cited by [[w.akten-zur-auswartigen-politik]], no. 307, 1364 n.4). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-24.europe-and-the-alliance]]. Names: Rusk, Finletter. Check: the place.'
+    tags: [name:rusk-dean, name:finletter-thomas-k, polity:us]
   - id: cal.1962-07-20.albany
     when: July 20
     date: '1962-07-20'
@@ -5410,14 +5811,16 @@ entries:
     date: '1962-07-20'
     place: washington
     thread: defense
-    c: The White House announces Taylor, the President's military representative, to be Chairman of the Joint Chiefs when Lemnitzer is reassigned;{1} Lemnitzer's term ends Sept. 20.{2} Norstad, at odds with his government over Europe's nuclear arms, resigns as Supreme Allied Commander from Jan. 1, 1963, by the editors of de Gaulle's speeches.{3}
-    n: '[[w.schulimson-joint-chiefs-of-staff]], 251; [[w.taylor-swords-and-plowshares]], 251–52 (Taylor named; Lemnitzer to NATO; effective Oct. 1); [[w.gaulle-discours-et-messages-vol]], 51. Check: Taylor dates the announcement of the changes July 19, Norstad''s retirement July 20 ([[w.taylor-swords-and-plowshares]], 251–52). Names: Taylor, Lemnitzer, Norstad.'
+    c: The White House announces Taylor, the President's military representative, to be Chairman of the Joint Chiefs when Lemnitzer is reassigned;{1} Lemnitzer's term ends Sept. 20.{2} Norstad, at odds with his government over Europe's nuclear arms, resigns as Supreme Allied Commander from Jan. 1, 1963, by the editors of de Gaulle's speeches.{3} Lemnitzer is named the same day to succeed him as commander of the American forces in Europe.{4} The press puts Norstad's going down to differences with McNamara over nuclear strategy.{5}
+    n: '[[w.schulimson-joint-chiefs-of-staff]], 251; [[w.taylor-swords-and-plowshares]], 251–52 (Taylor named; Lemnitzer to NATO; effective Oct. 1); [[w.gaulle-discours-et-messages-vol]], 51; [[w.akten-zur-auswartigen-politik]], no. 297, 1321 n.4. [[w.akten-zur-auswartigen-politik]], no. 303, 1353 n.48 (Frankfurter Allgemeine Zeitung and New York Times International Edition, July 23, 1). Check: Taylor dates the announcement of the changes July 19, Norstad''s retirement July 20 ([[w.taylor-swords-and-plowshares]], 251–52). Names: Taylor, Lemnitzer, Norstad.'
     src:
-      c: b0e60b7b
+      c: 054cc7c6
       rows:
         - 'w.schulimson-joint-chiefs-of-staff 251: 1, 2'
         - 'w.taylor-swords-and-plowshares 251–52: 1'
         - 'w.gaulle-discours-et-messages-vol 51: 3'
+        - 'w.akten-zur-auswartigen-politik no. 297, 1321 n.4: 4'
+        - 'w.akten-zur-auswartigen-politik no. 303, 1353 n.48: 5'
     tags: [name:taylor-maxwell, name:lemnitzer-lyman-l, name:norstad-lauris]
     time_range:
       - 1962-07-20T13:00Z
@@ -5713,6 +6116,15 @@ entries:
     c: 'Duckwitz reports calm: the Indians, outnumbered ten to fifteen times, kept cool and did not open fire; the Chinese withdrew on higher orders, apparently having underrated India''s firmness and not wanting an armed conflict.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 275, 1226 n.18. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Schriftbericht Nr. 1204, B 12 (Referat 709), Bd. 1321 (cited by [[w.akten-zur-auswartigen-politik]], no. 275, 1226 n.18). Names: Duckwitz.'
     tags: [name:duckwitz-georg-ferdinand]
+  - id: cal.1962-07-20.european-community
+    when: July 20
+    date: '1962-07-20'
+    place: rome
+    thread: european-community
+    also: [italy, britain]
+    c: 'Cattani, chairman of the study commission, confirms the account to the Germans: there is no firm idea yet how to consult Britain, but it is "unthinkable" to face such a power with a finished treaty text, take it or leave it.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 303, 1348–1349 n.28 (Tannstein''s telegram 279, VS-Bd. 2101). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-17.european-community]]. Names: Cattani.'
+    tags: [name:attilio-cattani, name:kurt-von-tannstein, polity:it, polity:uk]
   - id: cal.1962-07-21.alabama-al
     when: July 21
     date: '1962-07-21'
@@ -6073,19 +6485,151 @@ entries:
     when: July 21
     date: '1962-07-21'
     place: geneva
-    thread: europe-and-the-alliance
-    also: [berlin-and-vienna, laos]
-    c: 'Geneva: Schröder, Couve, Home and Rusk meet.'
-    n: '[[w.akten-zur-auswartigen-politik]], no. 274, 1220 n.14. To check: the volume''s no. 299 (cited by [[w.akten-zur-auswartigen-politik]], no. 274, 1220 n.14). Names: Schröder, Couve de Murville, Home, Rusk.'
-    tags: [name:schroder-gerhard, name:couve-de-murville-maurice, name:douglas-home-alec, name:rusk-dean]
+    thread: berlin-and-vienna
+    also: [europe-and-the-alliance, laos, west-germany]
+    follows:
+      - cal.1962-07-21.berlin-and-vienna
+      - cal.1962-07-21.berlin-and-vienna-2
+    c: 'The four Western foreign ministers dine at Geneva; Couve and then Rusk report their talks with Gromyko. They agree it is fairly likely a separate treaty is nearing, but do not believe the Soviets will run a real risk of war. All agree the planned Western note for a peace conference or separate treaty should perhaps also state that no such treaty can have certain consequences; Rusk asks whether to answer the Soviet troop demands with a new all-Berlin proposal; Schröder urges stressing in public that a separate treaty cannot touch Western rights. The four agree to issue such statements. Schröder reports Rusk''s welcome firmness: the Americans are far surer of themselves toward Soviet policy than a year before.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 299, 1328–1331 (Schröder''s telegram 467 of July 22, VS-Bd. 8498); [[w.akten-zur-auswartigen-politik]], no. 274, 1220 n.14. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-21.berlin-and-vienna]], [[cal.1962-07-21.berlin-and-vienna-2]] and [[cal.1962-07-21.berlin-and-vienna-6]]. Names: Couve de Murville, Rusk, Gromyko, Schröder, Home.'
+    tags: [name:schroder-gerhard, name:couve-de-murville-maurice, name:douglas-home-alec, name:rusk-dean, name:gromyko-andrei, polity:us, polity:uk, polity:fr, polity:de]
+    aliases: [cal.1962-07-21.berlin-and-vienna-5]
+    time_range:
+      - 1962-07-21T18:00Z
+      - 1962-07-21T21:00Z
+    time_band: evening
+    time_zone: Europe/Zurich
   - id: cal.1962-07-21.berlin-and-vienna
-    when: July 21–24
+    when: July 21
     date: '1962-07-21'
     place: geneva
     thread: berlin-and-vienna
-    c: 'Geneva: Rusk and Gromyko continue the Berlin soundings, July 21, 22 and 24.'
-    n: '[[w.akten-zur-auswartigen-politik]], no. 274, 1220 n.13. To check: the volume''s no. 299 n.10 and no. 302 (cited by [[w.akten-zur-auswartigen-politik]], no. 274, 1220 n.13). Names: Rusk, Gromyko.'
-    tags: [name:rusk-dean, name:gromyko-andrei]
+    also: [soviet-union]
+    c: 'Rusk and Gromyko at Geneva, late in the afternoon. After about an hour and a half of the known arguments Gromyko reads from a paper he does not hand over: the Soviets'' many proposals have met no reply or only a negative one, the occupation troops are the stumbling block, threats leave them unmoved. Rusk voices keen disappointment: if they fix on the troops no compromise is possible, as Kennedy made clear to Dobrynin; it is the Soviets who keep threatening.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 299, 1328–1329 (Rusk''s account at dinner; Schröder''s telegram 467 of July 22, VS-Bd. 8498); [[w.akten-zur-auswartigen-politik]], no. 274, 1220 n.13. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: FRUS 1961–63, XV, 236–37 (cited by [[w.akten-zur-auswartigen-politik]], no. 299, 1328 n.2); the volume''s no. 299 n.10 and no. 302 (cited by [[w.akten-zur-auswartigen-politik]], no. 274, 1220 n.13). See [[cal.1962-07-21.berlin-and-vienna-4]], [[cal.1962-07-17.berlin-and-vienna]], [[cal.1962-07-22.berlin-and-vienna]] and [[cal.1962-07-24.berlin-and-vienna]]. Names: Rusk, Gromyko, Kennedy, Dobrynin.'
+    tags: [name:rusk-dean, name:gromyko-andrei, name:kennedy-john-f, name:dobrynin-anatoly, polity:us, polity:ussr]
+    aliases: [cal.1962-07-21.berlin-and-vienna-3]
+    time_range:
+      - 1962-07-21T11:00Z
+      - 1962-07-21T17:00Z
+    time_band: afternoon
+    time_zone: Europe/Zurich
+  - id: cal.1962-07-21.europe-and-the-alliance-5
+    when: July 21
+    date: '1962-07-21'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [west-germany, defense]
+    c: Bonn tells its embassies in the NATO states it has no objection to Lemnitzer and hopes he will show the same grasp of Europe's defense as Norstad has so outstandingly.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 297, 1321 n.4 (Werz''s circular, B 32 (Referat II A 6), vol. 195). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-19.europe-and-the-alliance]]. Names: Werz, Lemnitzer, Norstad. Check: the place.'
+    tags: [name:luitpold-werz, name:lemnitzer-lyman-l, name:norstad-lauris, polity:de]
+  - id: cal.1962-07-21.berlin-and-vienna-8
+    when: July 21
+    date: '1962-07-21'
+    time: '1962-07-21T14:00:00Z'
+    place: geneva
+    thread: berlin-and-vienna
+    also: [west-germany, europe-and-the-alliance]
+    c: 'Schröder and Rusk at Geneva, with Carstens, Krapf, Kohler and Hillenbrand, on Berlin, East Germany''s wish for credit, the change in the NATO command and American poultry. Rusk: should Gromyko bring nothing new, Berlin would give no more to talk about in the coming days; East German requests for long-term credit sit oddly with a new sharpening of the crisis, so it might pay to stall rather than refuse outright.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 297, 1321–1325 (Kusterer''s record of July 24, 115-82 JV/62 top secret, VS-Bd. 8418) and 1321 n.6 (Carstens''s telegram 461, VS-Bd. 8498). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-21.economy]] and [[cal.1962-07-21.europe-and-the-alliance-2]]. Names: Schröder, Rusk, Carstens, Krapf, Kohler, Hillenbrand, Gromyko. Check: the talk ran from 3 to about 4 p.m.'
+    tags: [name:schroder-gerhard, name:rusk-dean, name:carstens-karl, name:krapf-franz, name:kohler-foy-d, name:hillenbrand-martin-j, name:gromyko-andrei, polity:de, polity:us, polity:ddr]
+    time_zone: Europe/Zurich
+  - id: cal.1962-07-21.economy
+    when: July 21
+    date: '1962-07-21'
+    place: geneva
+    thread: economy
+    also: [west-germany, european-community]
+    part_of: cal.1962-07-21.berlin-and-vienna-8
+    c: Schröder tells Rusk that Bonn has decided to cut the levy on poultry by 38 pfennigs, which should in practice make American birds competitive, provided the EEC Commission so decides.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 297, 1321–1322 n.6 (Carstens''s telegram 462, VS-Bd. 8498). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-08-04.economy]]. Names: Schröder, Rusk.'
+    tags: [name:schroder-gerhard, name:rusk-dean, polity:de, polity:us, polity:eec]
+  - id: cal.1962-07-21.europe-and-the-alliance-2
+    when: July 21
+    date: '1962-07-21'
+    place: geneva
+    thread: europe-and-the-alliance
+    also: [defense, france]
+    follows:
+      - cal.1962-07-21.economy
+    part_of: cal.1962-07-21.berlin-and-vienna-8
+    c: 'Schröder to Rusk: the change of command will revive public argument on nuclear arms, a harder problem after the talks in France; if Washington goes on saying a multilateral missile force has no military use and offers no substitute, France''s ideas may become those of the future, while a good multilateral system would satisfy Bonn. He had put to French ministers that France''s argument, that America fights only where its own interests are touched, holds for Germany too: no one can say France would risk Paris for Berlin, and American divisions in Berlin and Europe make them present there. Adenauer, he reports, answered that the Americans understood Europe''s problem ever better and a satisfactory solution could be expected.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 297, 1322–1323. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-21.berlin-and-vienna-8]] and [[cal.1962-07-21.europe-and-the-alliance-3]]. Names: Schröder, Rusk, Adenauer.'
+    tags: [name:schroder-gerhard, name:rusk-dean, name:adenauer-konrad, name:de-gaulle-charles, polity:de, polity:fr, polity:us]
+  - id: cal.1962-07-21.europe-and-the-alliance-3
+    when: July 21
+    date: '1962-07-21'
+    place: geneva
+    thread: europe-and-the-alliance
+    also: [defense, france]
+    follows:
+      - cal.1962-07-21.europe-and-the-alliance-2
+    part_of: cal.1962-07-21.berlin-and-vienna-8
+    c: 'Rusk: West Europe''s security is as central to America as the East Coast''s, as de Gaulle would see were he American, and a small independent European force cannot act apart from the alliance''s. On the multilateral force: not urgent militarily, the targets being more than covered, but of military and above all political use, and Washington has no wish to delay it; some members would not join before the Common Market talks are over, so the Germans in NATO should keep raising it.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 297, 1323–1324. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-21.europe-and-the-alliance-2]]. Names: Rusk, de Gaulle.'
+    tags: [name:rusk-dean, name:de-gaulle-charles, polity:us, polity:fr]
+  - id: cal.1962-07-21.europe-and-the-alliance-4
+    when: July 21
+    date: '1962-07-21'
+    place: geneva
+    thread: europe-and-the-alliance
+    also: [defense]
+    follows:
+      - cal.1962-07-21.europe-and-the-alliance-3
+    part_of: cal.1962-07-21.berlin-and-vienna-8
+    c: 'Schröder, playing de Gaulle: in the long run America has no interest in tying forces to Europe, and even a small nuclear power can deter by the wounds it can inflict. Schröder warns that some are putting it that Washington cools on the multilateral force so as not to be bound to Europe, so Europe must find its own; Germany must not seem shut out of the nuclear question. Rusk agrees the impression should be lessened, and adds, laughing, that America sees no gain in belonging to the atomic club, which means chains on freedom of action.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 297, 1323–1325. Schröder adds that Sorin too had spoken of four atomic powers. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-21.europe-and-the-alliance-2]]. Names: Schröder, de Gaulle, Rusk, Sorin.'
+    tags: [name:schroder-gerhard, name:de-gaulle-charles, name:rusk-dean, name:zorin-valerian, polity:de, polity:us]
+  - id: cal.1962-07-21.berlin-and-vienna-2
+    when: July 21
+    date: '1962-07-21'
+    place: geneva
+    thread: berlin-and-vienna
+    also: [france, soviet-union]
+    c: Couve de Murville and Gromyko at Geneva, in an "unfriendly" atmosphere. Gromyko voices irritation at good German-French relations; Couve answers that a separate peace treaty would create new facts for which the Soviets would bear the consequences, and that they have needlessly made Berlin a trial of strength.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 299, 1328 n.1 (Couve to Schröder the next day; Carstens''s telegram 466, VS-Bd. 3492). To check: DDF 1962, II, 83–88 (cited by [[w.akten-zur-auswartigen-politik]], no. 299, 1328 n.1). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-21.europe-and-the-alliance]]. Names: Couve, Gromyko, Schröder. Check: the English of the quoted word is this entry''s from the German.'
+    tags: [name:couve-de-murville-maurice, name:gromyko-andrei, name:schroder-gerhard, polity:fr, polity:ussr, polity:de]
+  - id: cal.1962-07-21.berlin-and-vienna-4
+    when: July 21
+    date: '1962-07-21'
+    place: geneva
+    thread: berlin-and-vienna
+    also: [soviet-union]
+    part_of: cal.1962-07-21.berlin-and-vienna
+    c: 'Gromyko: the Soviets have offered guarantees for a "free city" again and again, and gave the Americans a paper on access and respect for East German sovereignty they have not answered; after a separate treaty its signatories will treat West Berlin as an independent free city. Kohler adds that Gromyko said the Soviets prefer an agreed solution and do not mean to impair the Western powers'' vital interests, yet threatens the treaty and "measures necessary to protect the GDR".'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 299, 1328–1330. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-21.berlin-and-vienna]] and [[cal.1962-03-19.berlin-and-vienna]]. Names: Gromyko, Kohler. Check: the English of the quoted words is this entry''s from the German.'
+    tags: [name:gromyko-andrei, name:kohler-foy-d, polity:ussr, polity:ddr]
+  - id: cal.1962-07-21.berlin-and-vienna-6
+    when: July 21
+    date: '1962-07-21'
+    place: geneva
+    thread: berlin-and-vienna
+    also: [soviet-union]
+    part_of: cal.1962-07-21.europe-and-the-alliance
+    c: 'Rusk at dinner: the Soviets want the West to lose face and leave Berlin, and there is no room to negotiate the Western presence, which they cannot end without war. After a separate treaty they might sign a new Bolz-Zorin agreement, apply it in practice, use salami tactics in small slices or give the treaty full effect, the worst case; perhaps undecided, they see how much they can get now. No unusual Eastern military activity shows. He expected more aggressive conclusions from Gromyko, and Couve agrees. They also have some military matters to finish before serious steps, and could conclude a milder treaty.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 299, 1329–1330 (the Bolz-Zorin exchange of Sept. 20, 1955, 1329 n.7). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-21.europe-and-the-alliance]]. Names: Rusk, Gromyko, Couve.'
+    tags: [name:rusk-dean, name:gromyko-andrei, name:couve-de-murville-maurice, polity:us, polity:ussr, polity:ddr]
+    time_range:
+      - 1962-07-21T18:00Z
+      - 1962-07-21T21:00Z
+    time_band: evening
+    time_zone: Europe/Zurich
+  - id: cal.1962-07-21.berlin-and-vienna-7
+    when: July 21
+    date: '1962-07-21'
+    place: geneva
+    thread: berlin-and-vienna
+    follows:
+      - cal.1962-07-21.berlin-and-vienna-6
+    part_of: cal.1962-07-21.europe-and-the-alliance
+    c: 'To Home''s questions Rusk insists the Soviets have had every chance to show they would respect Western vital interests; and asked what they would get for living with the Western presence, says it is no object of trade. His instruction is to make one thing very clear: the West is in Berlin by right and will not be pushed out.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 299, 1329–1330. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-21.europe-and-the-alliance]]. Names: Home, Rusk.'
+    tags: [name:home-alec-douglas, name:rusk-dean, polity:uk, polity:us]
+    time_range:
+      - 1962-07-21T18:00Z
+      - 1962-07-21T21:00Z
+    time_band: evening
+    time_zone: Europe/Zurich
   - id: cal.1962-07-22.laos
     when: July 22
     date: '1962-07-22'
@@ -6441,6 +6985,15 @@ entries:
     thread: testing
     c: Moscow announces that the Soviet Union will resume nuclear tests.
     n: '[[w.akten-zur-auswartigen-politik]], no. 202, 913 n.20.'
+  - id: cal.1962-07-22.berlin-and-vienna
+    when: July 22
+    date: '1962-07-22'
+    place: geneva
+    thread: berlin-and-vienna
+    also: [soviet-union]
+    c: 'Rusk gives Gromyko dinner; they talk more than four hours. Rusk finds nothing in the Soviet statement of July 21 answering to Western interests and recalls Western proposals for a lasting German settlement with freedom and self-determination; the Western presence and access are facts, changeable only with reunification. Gromyko: no one can deprive the Soviets of the right to conclude a peace treaty and normalize West Berlin, after which the West would have to settle all arrangements, access too, with the East German government.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 299, 1331 and n.10 (Kohler''s account of July 23, in Reinkemeyer''s telegram 471, VS-Bd. 8498). To check: FRUS 1961–63, XV, 237–38 (cited by [[w.akten-zur-auswartigen-politik]], no. 299, 1331 n.10). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Rusk, Gromyko, Kohler.'
+    tags: [name:rusk-dean, name:gromyko-andrei, name:kohler-foy-d, polity:us, polity:ussr, polity:de, polity:ddr]
   - id: cal.1962-07-23.laos
     when: July 23
     date: '1962-07-23'
@@ -6901,6 +7454,15 @@ entries:
     c: 'Knoke, from Paris: he has again pressed Lucet on France''s part in the Berlin exhibition; Lucet says the Foreign Ministry is trying to move the Finance Ministry to supplementary credits, doubtful for 1962, likelier for 1963.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 274, 1219–20 n.11. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Drahtbericht Nr. 859, B 53/3 (Referat 403), Bd. 204 (cited by [[w.akten-zur-auswartigen-politik]], no. 274, 1220 n.11). Names: Knoke, Lucet.'
     tags: [name:karl-hermann-knoke, name:lucet-charles-e]
+  - id: cal.1962-07-23.berlin-and-vienna-2
+    when: July 23
+    date: '1962-07-23'
+    place: geneva
+    thread: berlin-and-vienna
+    also: [soviet-union, britain]
+    c: 'Home and Gromyko at Geneva. Gromyko: the decisive question now is the Western troops in West Berlin, whose presence cannot go on indefinitely; he takes great care over his wording, breaking in to correct the Soviet interpreter''s "cannot go on".'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 302, 1339 n.7 (Shuckburgh to Reinkemeyer, telegram 472 of July 24, VS-Bd. 8498). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Home, Gromyko.'
+    tags: [name:home-alec-douglas, name:gromyko-andrei, name:shuckburgh-evelyn, name:hans-albert-reinkemeyer, polity:uk, polity:ussr]
   - id: cal.1962-07-24.georgia-albany
     when: July 24
     date: '1962-07-24'
@@ -7168,6 +7730,106 @@ entries:
     c: 'Élysée: de Gaulle with Souvanna Phouma, at the head of Laos''s three-part government.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 418. Names: de Gaulle, Souvanna Phouma.'
     tags: [name:de-gaulle-charles, name:souvanna-phouma]
+  - id: cal.1962-07-24.berlin-and-vienna
+    when: July 24
+    date: '1962-07-24'
+    place: geneva
+    thread: berlin-and-vienna
+    also: [soviet-union]
+    c: 'Gromyko gives Rusk lunch; they talk almost four hours and nothing new comes of it. Rusk offers two ways on: the Soviets make entirely clear that after a separate treaty East Germany will not interfere in West Berlin or free access, as the Western powers kept rights in West Germany; or both face that they cannot agree without letting it come to conflict, for which the draft principles are meant. In the long run the German question must be settled for good if peace is to hold.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 302, 1338–1342 (Reinkemeyer''s telegram 477 of July 25, VS-Bd. 8498, from Hillenbrand) and 1338 n.2 (telegram 476 of July 24: almost four hours, no new elements; the delegations to be in touch next morning). To check: FRUS 1961–63, XV, 243–52 (cited by [[w.akten-zur-auswartigen-politik]], no. 302, 1338 n.3). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-24.berlin-and-vienna-2]] and [[cal.1962-07-24.berlin-and-vienna-5]]. Names: Rusk, Gromyko.'
+    tags: [name:rusk-dean, name:gromyko-andrei, name:hillenbrand-martin-j, name:hans-albert-reinkemeyer, polity:us, polity:ussr, polity:de, polity:ddr]
+  - id: cal.1962-07-24.berlin-and-vienna-2
+    when: July 24
+    date: '1962-07-24'
+    place: geneva
+    thread: berlin-and-vienna
+    also: [soviet-union]
+    part_of: cal.1962-07-24.berlin-and-vienna
+    c: 'Gromyko: Washington''s unyielding stand on the troops shows it means to keep the occupation and West Berlin as a NATO base, which Moscow will never accept for ever; tying a peace treaty to reunification wastes time, for only the two German states can settle that, and the treaty must not be put off without limit. With an understanding on a peace settlement, access would be kept on the basis of respect for East German sovereignty; a treaty without the West would leave the West to settle everything, transit too, with East Germany, and end Soviet responsibility.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 302, 1338–1340. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-24.berlin-and-vienna]]. Names: Gromyko.'
+    tags: [name:gromyko-andrei, polity:ussr, polity:ddr]
+  - id: cal.1962-07-24.berlin-and-vienna-3
+    when: July 24
+    date: '1962-07-24'
+    place: geneva
+    thread: berlin-and-vienna
+    also: [soviet-union]
+    follows:
+      - cal.1962-07-24.berlin-and-vienna-2
+    part_of: cal.1962-07-24.berlin-and-vienna
+    c: Gromyko says that when Rusk asked in March about the Soviet flights in the air corridors he passed the wish to Khrushchev, who at once said to meet the Americans halfway and stop them, though Moscow denies they were illegal; a Soviet Union wanting conflict for its own sake would act otherwise, but its and East Germany's legitimate security is another matter.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 302, 1340. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-03-11.berlin-and-vienna]] and [[cal.1962-07-24.berlin-and-vienna]]. Names: Gromyko, Rusk, Khrushchev.'
+    tags: [name:gromyko-andrei, name:rusk-dean, name:khrushchev-nikita-s, polity:ussr, polity:us, polity:ddr]
+  - id: cal.1962-07-24.berlin-and-vienna-4
+    when: July 24
+    date: '1962-07-24'
+    place: geneva
+    thread: berlin-and-vienna
+    also: [soviet-union]
+    follows:
+      - cal.1962-07-24.berlin-and-vienna-3
+    part_of: cal.1962-07-24.berlin-and-vienna
+    c: 'Rusk: the Western stand on the troops has long been clear, as Kennedy said at Vienna in 1961 that no American government would give up Western rights; the West cannot "play dead" when its own security is at stake. He recalls that the Soviets declared for reunification until 1955, a commitment not to be pushed aside; they cannot hand East Germany the responsibility for war and peace, and seem to mean it to be more sovereign than West Germany, which would be very dangerous. Both sides have used up their instructions; they will be in touch again.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 302, 1340–1341 (the 1955 commitment, the Geneva directive, 1340 n.14). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-24.berlin-and-vienna]]. Names: Rusk, Kennedy.'
+    tags: [name:rusk-dean, name:kennedy-john-f, polity:us, polity:ussr, polity:ddr, polity:de]
+  - id: cal.1962-07-24.berlin-and-vienna-5
+    when: July 24
+    date: '1962-07-24'
+    place: geneva
+    thread: berlin-and-vienna
+    also: [soviet-union]
+    follows:
+      - cal.1962-07-24.berlin-and-vienna-4
+    part_of: cal.1962-07-24.berlin-and-vienna
+    c: Rusk brings up the idea of having deputies of the four foreign ministers go on with talks on Germany and Berlin, tying it to Gromyko's remark at lunch that it was important to talk these matters over with the United States, better still with it, Britain and France. Gromyko says he does not know what is meant and cannot take a position; Rusk says the allies have not finished discussing what the deputies would take up.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 302, 1341 (the body, and Rusk''s report of July 24, FRUS 1961–63, XV, 240, quoted at 1341). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-24.berlin-and-vienna]]. Names: Rusk, Gromyko.'
+    tags: [name:rusk-dean, name:gromyko-andrei, polity:us, polity:ussr, polity:uk, polity:fr]
+    time_range:
+      - 1962-07-24T11:00Z
+      - 1962-07-24T13:00Z
+    time_band: workday midday
+    time_zone: Europe/Zurich
+  - id: cal.1962-07-24.berlin-and-vienna-6
+    when: July 24
+    date: '1962-07-24'
+    place: geneva
+    thread: berlin-and-vienna
+    also: [soviet-union]
+    follows:
+      - cal.1962-07-24.berlin-and-vienna-5
+    part_of: cal.1962-07-24.berlin-and-vienna
+    c: 'Gromyko closes that East Germany''s interests cannot be weighed against other states'', being its own vital affairs, and denies that Soviet security will be handed to it: it stays in Soviet hands. Rusk had answered that East German interests do not come before those of the Western powers, the German people, West Berlin, or above all the two great powers, and had set out the allies'' reserved rights in the Paris agreements; an East Germany accepting a Bolz-Zorin agreement would be exercising sovereignty.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 302, 1341. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-24.berlin-and-vienna]]. Names: Gromyko, Rusk.'
+    tags: [name:gromyko-andrei, name:rusk-dean, polity:ussr, polity:us, polity:ddr, polity:de]
+  - id: cal.1962-07-24.european-community
+    when: July 24
+    date: '1962-07-24'
+    place: brussels
+    thread: european-community
+    c: Spaak writes to de Gaulle that he cannot accept the Fouchet plan as it stands, finding it inadequate and ineffective, and asks, building on de Gaulle's May 15 remark about other commissions for special tasks, whether a political European commission could be set up within it, its members named jointly, independent, and representing and defending the Community interest toward governments.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 303, 1354 n.50 (from Spaak, Memoiren, 543–44). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-30.european-community]] and [[cal.1962-07-27.european-community]]. Names: Spaak, de Gaulle. Check: the place; the English of the quoted words is this entry''s from the German.'
+    tags: [name:spaak-paul-henri, name:de-gaulle-charles, polity:be, polity:fr]
+  - id: cal.1962-07-24.european-community-2
+    when: July 24–27
+    date: '1962-07-24'
+    place: brussels
+    thread: european-community
+    also: [britain]
+    c: The tenth ministerial meeting on British entry into the EEC, resumed Aug. 1–5 after a break; it has reached the farm goods of the Commonwealth countries.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 303, 1345 and n.12. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-06-27.european-community]].'
+    tags: [polity:uk, polity:eec]
+  - id: cal.1962-07-24.europe-and-the-alliance
+    when: July 24
+    date: '1962-07-24'
+    place: paris
+    thread: europe-and-the-alliance
+    also: [defense, west-germany]
+    follows:
+      - cal.1962-07-19.europe-and-the-alliance-2
+    c: Finletter shows Rosenthal Rusk's instruction; the next day Rosenthal lays it before Carstens in person.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 307, 1364 n.7. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-19.europe-and-the-alliance-2]]. Names: Finletter, Rosenthal, Rusk, Carstens.'
+    tags: [name:finletter-thomas-k, name:wilfried-von-rosenthal, name:carstens-karl, name:rusk-dean, polity:de, polity:us]
   - id: cal.1962-07-25.georgia-albany
     when: July 25
     date: '1962-07-25'
@@ -7489,9 +8151,57 @@ entries:
     place: rome
     thread: italy
     also: [european-community, west-germany]
-    c: Fanfani answers Adenauer's and de Gaulle's letters of July 10.
-    n: '[[w.akten-zur-auswartigen-politik]], no. 271, 1197 n.17. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: the volume''s no. 303, nn.29–30 (cited by [[w.akten-zur-auswartigen-politik]], no. 271, 1197 n.17). Names: Fanfani, Adenauer, de Gaulle. Check: the place.'
-    tags: [name:fanfani-amintore, name:adenauer-konrad, name:de-gaulle-charles]
+    c: 'Fanfani, answering Adenauer''s and de Gaulle''s letters of July 10, writes to both: he too wants a summit of the Six as the crowning of union, but first the foreign ministers, meeting on the side of a coming EEC Council, should see whether positions have drawn closer, and the best way found to tell Britain the draft political treaty officially.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 303, 1349 n.29 and n.30 (to Adenauer, VS-Bd. 8424; to de Gaulle, Knoke''s telegram 872 of July 26); [[w.akten-zur-auswartigen-politik]], no. 271, 1197 n.17. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-27.european-community-2]] and [[cal.1962-07-10.european-community]]. Names: Fanfani, Adenauer, de Gaulle. Check: the place; the English of the quoted words is this entry''s from the German.'
+    tags: [name:fanfani-amintore, name:adenauer-konrad, name:de-gaulle-charles, polity:it, polity:de, polity:fr]
+    aliases: [cal.1962-07-25.european-community-2]
+  - id: cal.1962-07-25.foreign-aid
+    when: July 25–26
+    date: '1962-07-25'
+    place: paris
+    thread: foreign-aid
+    also: [west-germany]
+    c: The Development Assistance Committee meets in Paris; the American delegation proposes first binding 1 billion marks to the committee's decisions.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 292, 1301 n.4. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-09-20.foreign-aid]]. Check: the currency; the same note gives the American pool earlier as $1 billion.'
+    tags: [polity:us, polity:fr]
+  - id: cal.1962-07-25.europe-and-the-alliance
+    when: July 25
+    date: '1962-07-25'
+    place: paris
+    thread: europe-and-the-alliance
+    also: [defense]
+    c: The NATO Permanent Council names Lemnitzer Supreme Allied Commander in Europe.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 297, 1321 n.4 (Europa-Archiv 1962, Z 168 and Z 170). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-20.defense-2]]. Names: Lemnitzer.'
+    tags: [name:lemnitzer-lyman-l, polity:us]
+  - id: cal.1962-07-25.berlin-and-vienna-2
+    when: July 25
+    date: '1962-07-25'
+    place: geneva
+    thread: berlin-and-vienna
+    also: [soviet-union]
+    c: Kohler, having telephoned that there were no new elements for another talk, goes on Rusk's instruction to give Gromyko a copy of the 1954 Germany Treaty, with its Western reservations on Berlin, a peace settlement and Germany as a whole, urging the Soviets to do the like in a separate treaty with East Germany, and points to the standing conference of foreign ministers' deputies in the American draft. The Americans leave Geneva.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 302, 1342 and n.17 (Kohler to the Washington ambassadorial group, July 27; Schnippenkötter''s telegram 2173 of July 29, VS-Bd. 3514). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-24.berlin-and-vienna]]. Names: Kohler, Rusk, Gromyko.'
+    tags: [name:kohler-foy-d, name:rusk-dean, name:gromyko-andrei, polity:us, polity:ussr, polity:de]
+  - id: cal.1962-07-25.berlin-and-vienna-3
+    when: July 25
+    date: '1962-07-25'
+    place: geneva
+    thread: berlin-and-vienna
+    also: [soviet-union]
+    c: 'Reinkemeyer, after talking with Kohler and Hillenbrand: the Soviets can hardly have doubted the Western stand on the troops; why they made it central cannot be said for sure. They may mean to trade the demand later for concessions on West Berlin''s status or East German sovereignty, or may be weighing a separate treaty more seriously and testing the West once more first; Moscow has probably not yet decided.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 302, 1342 (VS-Bd. 8498). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-24.berlin-and-vienna]]. Names: Reinkemeyer, Kohler, Hillenbrand.'
+    tags: [name:hans-albert-reinkemeyer, name:kohler-foy-d, name:hillenbrand-martin-j, polity:de, polity:us, polity:ussr]
+  - id: cal.1962-07-25.europe-and-the-alliance-2
+    when: July 25
+    date: '1962-07-25'
+    place: paris
+    thread: europe-and-the-alliance
+    also: [defense]
+    follows:
+      - cal.1962-07-19.europe-and-the-alliance-2
+    c: Plehwe reports that Finletter has told him and de Staercke, the Belgian ambassador to NATO, of Rusk's instruction. De Staercke does not believe the Americans favor a multilateral force only because they count on practical difficulties or European disunity to sink it, nor that agreeing on multilateral control is squaring the circle.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 307, 1364 n.3 (telegram 774, VS-Bd. 1998). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-27.europe-and-the-alliance]]. Names: Plehwe, Finletter, de Staercke, Rusk.'
+    tags: [name:friedrich-karl-von-plehwe, name:finletter-thomas-k, name:de-staercke-andre-marie, name:rusk-dean, polity:be, polity:us]
   - id: cal.1962-07-26.economy
     when: July 26
     date: '1962-07-26'
@@ -7797,21 +8507,181 @@ entries:
   - id: cal.1962-07-26.west-germany-2
     when: July 26
     date: '1962-07-26'
+    place: moscow
     thread: west-germany
-    also: [soviet-union, trade]
+    also: [soviet-union, trade, berlin-and-vienna]
     follows:
       - cal.1960-12-31.trade
-    c: The Federal Republic and the Soviet Union exchange the ratifications of the Dec. 31, 1960 protocol extending their 1958 agreement on trade and shipping.
-    n: '[[w.akten-zur-auswartigen-politik]], no. 208, 944 n.11.'
+    c: 'The Federal Republic and the Soviet Union exchange the ratifications of the Dec. 31, 1960 protocol extending their 1958 agreement on trade and shipping. Semyonov, deputy foreign minister, tries to hand Kroll an aide-mémoire: the Soviet government has learned that Bonn attached a note extending the agreement to Berlin, which was never part of the Federal Republic, so it cannot apply there. Kroll refuses to take it; Semyonov says it will come by post.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 310, 1376 n.2 (Kroll''s telegram 598, VS-Bd. 5057); [[w.akten-zur-auswartigen-politik]], no. 208, 944 n.11. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1960-12-31.berlin-and-vienna]] and [[cal.1962-07-26.west-germany-5]]. Names: Semyonov, Kroll. Check: the English of the quoted words is this entry''s from the German.'
+    tags: [name:semenov-vladimir-s, name:kroll-hans-s, polity:ussr, polity:de]
+    aliases: [cal.1962-07-26.west-germany-4]
+    time_range:
+      - 1962-07-26T03:00Z
+      - 1962-07-26T09:00Z
+    time_band: morning
+    time_zone: Europe/Moscow
   - id: cal.1962-07-26.west-germany-3
     when: July 26
     date: '1962-07-26'
+    time: '1962-07-26T10:00:00Z'
     place: bonn
+    thread: european-community
+    also: [belgium, west-germany]
+    c: 'Adenauer and Spaak, Schröder present, on political union and British entry. Spaak: nobody at Rome foresaw applications from Britain, Norway, Denmark and Ireland and requests for association from Austria, Switzerland and Sweden; the choice is a larger, less united Europe or an effort to save the European ideal. Adenauer: the beginning was highly political, not commercial, as Schuman wrote him when proposing coal and steel control.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 303, 1343–1355 (Kusterer''s record of July 30, 115-84.A/62 secret, VS-Bd. 2222; from 11 a.m. to 1:30 p.m.); [[w.akten-zur-auswartigen-politik]], no. 274, 1219 n.9 and no. 277, 1233 n.10. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: the volume''s no. 304 (cited by [[w.akten-zur-auswartigen-politik]], no. 274, 1219 n.9). See [[cal.1962-07-26.european-community-3]], [[cal.1962-07-26.european-community-4]], [[cal.1962-07-26.european-community-6]], [[cal.1962-07-26.european-community-8]] and [[cal.1962-07-26.europe-and-the-alliance]]. Names: Adenauer, Spaak, Schröder.'
+    tags: [name:spaak-paul-henri, name:adenauer-konrad, name:schroder-gerhard, polity:de, polity:be]
+    aliases: [cal.1962-07-26.european-community-2]
+    time_zone: Europe/Berlin
+  - id: cal.1962-07-26.european-community-3
+    when: July 26
+    date: '1962-07-26'
+    place: bonn
+    thread: european-community
+    also: [britain]
+    part_of: cal.1962-07-26.west-germany-3
+    c: 'Spaak: British entry dominates all, with what place Britain will take in a political union, and Norway, Denmark, Ireland and the neutrals, whose presence he fears would brake progress; having always said the Community stood open, the Six could not refuse to negotiate. The talks now turn to Commonwealth farm goods; the decisive point will be the Commonwealth meeting of Sept. 10, and if the prime ministers object and Macmillan goes on, the Socialists will make an issue of it, Gaitskell posing as defender of the Empire.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 303, 1344–1345. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-26.west-germany-3]]. Names: Spaak, Macmillan, Gaitskell.'
+    tags: [name:spaak-paul-henri, name:macmillan-harold, name:gaitskell-hugh, polity:uk, polity:be, polity:eec]
+  - id: cal.1962-07-26.european-community-4
+    when: July 26
+    date: '1962-07-26'
+    place: bonn
+    thread: european-community
+    also: [europe-and-the-alliance]
+    follows:
+      - cal.1962-07-26.european-community-3
+    part_of: cal.1962-07-26.west-germany-3
+    c: 'Spaak was never much taken with the Fouchet plan, the bare minimum, which with Britain, Norway and Denmark in would be an end point, little more than an alliance. A government summit in Rome after Sept. 10 is talked of. His new idea: a European political committee for foreign, defense and cultural policy, of independent officials, playing the part the EEC Commission plays, at first with no power of decision, one day perhaps merged with the other executives into one European commission; it would end the quarrel over a supranational Europe and carry the seed of growth.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 303, 1345–1347. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-26.west-germany-3]] and [[cal.1962-07-24.european-community]]. Names: Spaak.'
+    tags: [name:spaak-paul-henri, polity:be, polity:eec]
+  - id: cal.1962-07-26.european-community-5
+    when: July 26
+    date: '1962-07-26'
+    place: bonn
+    thread: european-community
+    follows:
+      - cal.1962-07-26.european-community-4
+    part_of: cal.1962-07-26.west-germany-3
+    c: 'Spaak asks whether every EEC member must join the political union, fearing that with Norway, Denmark, Ireland, later Greece and Turkey (Adenauer: and Spain and Portugal) it would take in countries that do not feel European and leave only Canada and the United States out of NATO''s consultation. Adenauer: the six foreign ministers'' December decision was wrong; nothing says all EEC members must be in; NATO''s trouble is too many round the table; Iceland wants to join the EEC if Britain does, and, he says, has two Communists in its government, another reason to keep the union small (the edition''s note: it had two in 1956–58).'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 303, 1347–1348 (the decision of the six foreign ministers, Paris, Dec. 15, 1961, 1347 n.19; the Icelandic Communists sat from 1956 to 1958, 1348 n.21). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-26.west-germany-3]] and [[cal.1961-12-15.european-community]]. Names: Spaak, Adenauer.'
+    tags: [name:spaak-paul-henri, name:adenauer-konrad, polity:de, polity:be, polity:is]
+  - id: cal.1962-07-26.european-community-6
+    when: July 26
+    date: '1962-07-26'
+    place: bonn
+    thread: european-community
+    also: [france, italy]
+    follows:
+      - cal.1962-07-26.european-community-5
+    part_of: cal.1962-07-26.west-germany-3
+    c: 'Adenauer tells the union''s history: glad when de Gaulle proposed it at Bad Godesberg, he removed de Gaulle''s objections to the Fouchet plan at Baden-Baden, saw some step back at Turin, which Fanfani reported at Cadenabbia, and put in Paris that heads of government overcome petty obstacles more easily than foreign ministers; de Gaulle, reluctant at first, agreed to suggest a summit at Rome in September. Now Luns has been to Fanfani, and Fanfani proposes the foreign ministers first meet in Brussels on another occasion.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 303, 1348–1349. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-26.west-germany-3]] and [[cal.1962-07-25.italy]]. Names: Adenauer, de Gaulle, Fanfani, Luns.'
+    tags: [name:adenauer-konrad, name:de-gaulle-charles, name:fanfani-amintore, name:luns-joseph-m-a-h, polity:de, polity:fr, polity:it, ok:name-untagged]
+  - id: cal.1962-07-26.european-community-7
+    when: July 26
+    date: '1962-07-26'
+    place: bonn
+    thread: european-community
+    follows:
+      - cal.1962-07-26.european-community-6
+    part_of: cal.1962-07-26.west-germany-3
+    c: Adenauer dislikes so weighty a matter being met by foreign ministers on the margin of another conference and holds to a free exchange among heads of government rather than letter-writing; the Council opening in Rome in early October explains the second half of September. He is surprised, as Fanfani told him at Cadenabbia he had agreed fully with de Gaulle at Turin; de Gaulle will now say Adenauer was wrong, which strengthens de Gaulle in his view.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 303, 1349 (the council is to open Oct. 11, 1349 n.31). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-26.european-community-6]]. Names: Adenauer, Fanfani, de Gaulle.'
+    tags: [name:adenauer-konrad, name:fanfani-amintore, name:de-gaulle-charles, polity:de, polity:it, ok:name-untagged]
+  - id: cal.1962-07-26.european-community-8
+    when: July 26
+    date: '1962-07-26'
+    place: bonn
+    thread: european-community
+    also: [britain]
+    follows:
+      - cal.1962-07-26.european-community-7
+    part_of: cal.1962-07-26.west-germany-3
+    c: 'Adenauer: Labour''s resistance to political union is now absolute; Macmillan turned to the EEC in November with an eye to the next election, as he said to a person Adenauer trusts, but polls have fallen from 48 percent for entry to 27 and the Conservatives have won no by-election since. Gaitskell and George Brown, whose New York lecture Adenauer hands Spaak, are opposed; Labour will probably win the next election, and Macmillan, who changes course quickly, as the reshuffle showed, may not hold out.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 303, 1349–1350 (the election was held on Oct. 15, 1964, 1349 n.33). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-26.west-germany-3]]. Names: Adenauer, Macmillan, Gaitskell, Brown, Spaak.'
+    tags: [name:adenauer-konrad, name:macmillan-harold, name:gaitskell-hugh, name:brown-george-a, name:spaak-paul-henri, polity:uk, polity:de]
+  - id: cal.1962-07-26.european-community-9
+    when: July 26
+    date: '1962-07-26'
+    place: bonn
+    thread: european-community
+    also: [britain]
+    follows:
+      - cal.1962-07-26.european-community-8
+    part_of: cal.1962-07-26.west-germany-3
+    c: 'British entry, Adenauer says, must be examined seriously for its good or ill to the Federal Republic and to what the Common Market has achieved, not for Britain''s advantage; he told de Gaulle so, who agrees. Hallstein told him weeks ago the entry talks would run deep into 1963, and political union cannot wait so long: it should come as fast as possible, even with a sentence one dislikes, so that America and Russia see the peoples in Europe''s heart stand together.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 303, 1351–1352. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-26.west-germany-3]] and [[cal.1962-06-26.european-community]]. Names: Adenauer, de Gaulle, Hallstein.'
+    tags: [name:adenauer-konrad, name:de-gaulle-charles, name:hallstein-walter, polity:de, polity:uk]
+  - id: cal.1962-07-26.europe-and-the-alliance
+    when: July 26
+    date: '1962-07-26'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [defense, west-germany]
+    follows:
+      - cal.1962-07-26.european-community-9
+    part_of: cal.1962-07-26.west-germany-3
+    c: 'Adenauer: American policy has changed; Norstad''s early removal surprised even him, and what matters is less Lemnitzer than Taylor, who wrote that a nuclear strike is justified only for America''s bare existence. The French Communist press calls the change a visible sign to the Soviets to ease pressure on Berlin. He has not been so uneasy about America for a long time: Taylor left under Eisenhower and Dulles for opposing all-out nuclear war, and America''s holding back from a nuclear strike need not mean the Soviets will.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 303, 1351–1352 (The Uncertain Trumpet, 1960, 1351 n.41). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-26.europe-and-the-alliance-2]], [[cal.1962-07-26.europe-and-the-alliance-3]] and [[cal.1962-07-20.defense-2]]. Names: Adenauer, Norstad, Lemnitzer, Taylor, Eisenhower, Dulles.'
+    tags: [name:adenauer-konrad, name:norstad-lauris, name:lemnitzer-lyman-l, name:taylor-maxwell, name:eisenhower-dwight-d, name:dulles-john-foster, polity:de, polity:us]
+  - id: cal.1962-07-26.europe-and-the-alliance-2
+    when: July 26
+    date: '1962-07-26'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [defense]
+    follows:
+      - cal.1962-07-26.europe-and-the-alliance
+    part_of: cal.1962-07-26.west-germany-3
+    c: 'Spaak, surprised: America''s line on nuclear arms has never been better. At Athens it reaffirmed use not only against a nuclear attack on Europe but even if Europe were being beaten in a conventional war, proposed a NATO nuclear committee and, vaguely, a NATO nuclear force; Rusk stood by it when Spaak was in Washington. Norstad''s quarrel with Washington, he thinks, is over the technique, Norstad never having wanted a sea-based NATO weapon but stronger land-based ones; he himself has long favored a NATO force.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 303, 1352–1353. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-05-04.europe-and-the-alliance]] and [[cal.1962-06-09.europe-and-the-alliance]]. Names: Spaak, Rusk, Norstad.'
+    tags: [name:spaak-paul-henri, name:rusk-dean, name:norstad-lauris, polity:us, polity:be]
+  - id: cal.1962-07-26.europe-and-the-alliance-3
+    when: July 26
+    date: '1962-07-26'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [defense]
+    follows:
+      - cal.1962-07-26.europe-and-the-alliance-2
+    part_of: cal.1962-07-26.west-germany-3
+    c: 'Adenauer: what worries him is the new chief of staff''s theories; he would still press for a union of the Six, and one must not voice the unease publicly but act as if believing firmly in the Athens line. He had once asked Foster Dulles whether the President, with a first Soviet H-bomb on New York, Washington or Chicago, would press the button and draw the rest; Dulles said America would then fight more bravely than before. Spaak had not remembered why Taylor left, and grants some unease remains; he does not think Norstad''s going as weighty as the press does, never got on well with Finletter, and says Norstad''s plan does not fit McNamara''s at Athens. Europe''s task, Spaak says, is to clarify the Athens proposals and turn them into firm commitments; the Common Market''s success has raised respect for Europe in America, and Kennedy now treats it, economically at least, as an equal partner.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 303, 1353. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-26.europe-and-the-alliance]]. Names: Adenauer, Dulles, Spaak, Taylor, Norstad, Finletter, McNamara.'
+    tags: [name:adenauer-konrad, name:spaak-paul-henri, name:dulles-john-foster, name:taylor-maxwell, name:norstad-lauris, name:finletter-thomas-k, name:mcnamara-robert-s, polity:de, polity:us]
+  - id: cal.1962-07-26.european-community-10
+    when: July 26
+    date: '1962-07-26'
+    place: bonn
+    thread: european-community
+    follows:
+      - cal.1962-07-26.europe-and-the-alliance-3
+    part_of: cal.1962-07-26.west-germany-3
+    c: Spaak proposes letting the economic talks run, the political union waiting on their success or failure; with Britain in, one must decide whether to stay six, take Britain alone or take all. He would work out his commission with German experts in two weeks, so the governments could still meet in the second half of September and decide in early October; he wrote de Gaulle of it yesterday. Britain should be informed, not faced with a finished text, and Gaitskell has told him the Fouchet plan would suit him.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 303, 1354–1355. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-26.west-germany-3]] and [[cal.1962-07-24.european-community]]. Names: Spaak, de Gaulle, Gaitskell.'
+    tags: [name:spaak-paul-henri, name:de-gaulle-charles, name:gaitskell-hugh, polity:be, polity:uk]
+  - id: cal.1962-07-26.european-community-11
+    when: July 26
+    date: '1962-07-26'
+    place: bonn
+    thread: european-community
+    follows:
+      - cal.1962-07-26.european-community-10
+    part_of: cal.1962-07-26.west-germany-3
+    c: Adenauer will first talk it over with Schröder, but says already that EEC members need not all belong to the political union, finds Spaak's political commission interesting, and says Britain has been kept informed loyally and had every text.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 303, 1355. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-26.west-germany-3]]. Names: Adenauer, Schröder, Spaak.'
+    tags: [name:adenauer-konrad, name:schroder-gerhard, name:spaak-paul-henri, polity:de]
+  - id: cal.1962-07-26.west-germany-5
+    when: July 26
+    date: '1962-07-26'
+    place: moscow
     thread: west-germany
-    also: [belgium, european-community]
-    c: Spaak comes to Bonn for talks with Adenauer and Schröder.
-    n: '[[w.akten-zur-auswartigen-politik]], no. 274, 1219 n.9 and no. 277, 1233 n.10. To check: the volume''s nos. 303 and 304 (cited by [[w.akten-zur-auswartigen-politik]], no. 274, 1219 n.9). Names: Spaak, Adenauer, Schröder.'
-    tags: [name:spaak-paul-henri, name:adenauer-konrad, name:schroder-gerhard]
+    also: [soviet-union]
+    follows:
+      - cal.1962-07-26.west-germany-2
+    c: The aide-mémoire reaches the embassy by messenger; Kroll reports it with a rough translation and asks instructions. Carstens orders it sent straight back to the Soviet foreign ministry without any German comment, and it goes back the same way it came.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 310, 1376 and n.2 (telegram 600 of the embassy; Carstens''s instruction, VS-Bd. 5057). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-26.west-germany-2]] and [[cal.1962-07-30.west-germany]]. Names: Kroll, Carstens.'
+    tags: [name:kroll-hans-s, name:carstens-karl, polity:de, polity:ussr]
   - id: cal.1962-07-27.albany
     when: July 27
     date: '1962-07-27'
@@ -8074,6 +8944,79 @@ entries:
     c: 'Duckwitz sets out India''s view: a Muslim-majority Kashmir firm within the Union would prove the secular state; a choice for Pakistan by religion would discredit it and set off communal upheaval among 50 to 60 million Muslims; it touches the two-nation foundation of Pakistan.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 275, 1222 n.7. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Schriftbericht Nr. 1237, B 12 (Referat 709), Bd. 1322 (cited by [[w.akten-zur-auswartigen-politik]], no. 275, 1222 n.7). Names: Duckwitz.'
     tags: [name:duckwitz-georg-ferdinand]
+  - id: cal.1962-07-27.european-community
+    when: July 27
+    date: '1962-07-27'
+    place: paris
+    thread: european-community
+    also: [france]
+    c: Knoke reports from Paris that de Gaulle rejects Spaak's proposal as wholly incompatible with his "Europe of states" and will not even consider it.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 303, 1354 n.51 (telegram 873, VS-Bd. 8424). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-24.european-community]] and [[cal.1962-07-30.european-community]]. Names: Knoke, de Gaulle, Spaak. Check: the English of the quoted words is this entry''s from the German.'
+    tags: [name:karl-hermann-knoke, name:de-gaulle-charles, name:spaak-paul-henri, polity:fr]
+  - id: cal.1962-07-27.european-community-2
+    when: July 27
+    date: '1962-07-27'
+    place: paris
+    thread: european-community
+    also: [france]
+    c: Knoke reports de Gaulle "very displeased" with Fanfani's letter, taking the answer as the fruit of Luns and Fanfani playing together.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 303, 1349 n.30 (telegram 873, VS-Bd. 8424). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-25.italy]]. Names: Knoke, de Gaulle, Fanfani, Luns.'
+    tags: [name:karl-hermann-knoke, name:de-gaulle-charles, name:fanfani-amintore, name:luns-joseph-m-a-h, polity:fr]
+  - id: cal.1962-07-27.china-bomb
+    when: July 27
+    date: '1962-07-27'
+    place: bonn
+    thread: china-bomb
+    also: [west-germany]
+    c: Pappenheim sets out the American report for Carstens; the Foreign Office's third division has sent copies to the interested ministries, missions and desks. Carstens sees it July 30 and passes it to Schröder, who sees it July 31.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 305, 1360–1361 (drafted by Schwartze). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-05-09.china-bomb]]. Names: Pappenheim, Carstens, Schröder. Check: the place.'
+    tags: [name:georg-graf-zu-pappenheim, name:carstens-karl, name:schroder-gerhard, polity:de, polity:prc]
+  - id: cal.1962-07-27.europe-and-the-alliance
+    when: July 27
+    date: '1962-07-27'
+    place: paris
+    thread: europe-and-the-alliance
+    also: [defense, west-germany]
+    c: Walther and Finletter on the NATO missile force. McNamara's Athens and later statements start from present conditions and fix no long-term plan; Western defense is one, so the force must be Atlantic, not merely European. No national contingents, which their governments might withdraw; Britain and France would not have to give up their own nuclear forces but could share in the force, perhaps giving it warheads; control means release and the order to fire, which Washington would delegate in advance to a person or group the NATO Council named.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 307, 1364–1365 (Walther''s telegram 789, VS-Bd. 1998). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-27.europe-and-the-alliance-2]] and [[cal.1962-07-19.europe-and-the-alliance-2]]. Names: Walther, Finletter, McNamara.'
+    tags: [name:gebhard-von-walther, name:finletter-thomas-k, name:mcnamara-robert-s, polity:us, polity:fr, polity:uk, polity:de]
+  - id: cal.1962-07-27.europe-and-the-alliance-2
+    when: July 27
+    date: '1962-07-27'
+    place: paris
+    thread: europe-and-the-alliance
+    also: [defense]
+    part_of: cal.1962-07-27.europe-and-the-alliance
+    c: 'Finletter: American admirals think mixed ship crews quite possible, even on Polaris submarines, against Walther''s strong doubts. Congress could be moved to change the McMahon law if a clear Council majority asks and the Europeans pay far more for defense, in proportion to their national product. The force should have a new, truly integrated special command, its commander holding no national command; a purely European force is to be rejected. Talks should go on informally among the most interested ambassadors, not in a new NATO subcommittee, since leaks would be unavoidable and secrecy matters with Congress. A multilateral Atlantic force, he says, would matter greatly to the whole alliance and help European unity.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 307, 1365–1366. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-27.europe-and-the-alliance]]. Names: Finletter, Walther.'
+    tags: [name:finletter-thomas-k, name:gebhard-von-walther, polity:us]
+  - id: cal.1962-07-27.europe-and-the-alliance-3
+    when: July 27
+    date: '1962-07-27'
+    place: paris
+    thread: europe-and-the-alliance
+    also: [france]
+    c: De Staercke tells Walther that Spaak came back from Bonn very satisfied and thinks he found a unifying formula, and that the French chargé at NATO, Jurgensen, was surprisingly positive on the missile force, Couve de Murville, keenly interested, having told him to say France is ready to take a constructive part in the coming talks. The British answer positively but vaguely; Italians, Dutch and even Canadians will cooperate. He repeats his trust in American motives. De Staercke has shown him the outline of the opening remarks on the force he means to make in the Council in early September, and Jurgensen agreed with its line.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 307, 1366–1367. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: de Staercke, Walther, Spaak, Jurgensen, Couve de Murville.'
+    tags: [name:de-staercke-andre-marie, name:gebhard-von-walther, name:spaak-paul-henri, name:jean-jurgensen, name:couve-de-murville-maurice, polity:be, polity:fr, polity:uk]
+  - id: cal.1962-07-27.europe-and-the-alliance-4
+    when: July 27
+    date: '1962-07-27'
+    place: paris
+    thread: europe-and-the-alliance
+    also: [defense]
+    c: 'Walther has a long talk with Norstad: a small but powerful circle of Kennedy''s advisers still opposes giving Europeans custody and control of medium-range missiles, though the back-room men are coming nearer the European view; Norstad shows him a letter in which Kennedy, three months earlier, explicitly favored bringing them into the European NATO forces to replace the F-104.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 307, 1367. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-27.europe-and-the-alliance-5]]. Names: Walther, Norstad, Kennedy.'
+    tags: [name:gebhard-von-walther, name:norstad-lauris, name:kennedy-john-f, polity:us]
+  - id: cal.1962-07-27.europe-and-the-alliance-5
+    when: July 27
+    date: '1962-07-27'
+    place: paris
+    thread: europe-and-the-alliance
+    also: [west-germany, defense]
+    c: 'Walther''s judgment: Rusk may mean his instruction sincerely, but a number of advisers will do everything to stop it being carried out; the moment is very favorable to harness Finletter and de Staercke to European wishes and to lay European distrust to rest in serious talks on the multilateral force. Walther suggests an unshowy meeting of Finletter with a German minister or state secretary after his leave ends on Aug. 21.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 307, 1367. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-27.europe-and-the-alliance-4]]. Names: Walther, Rusk, Finletter, de Staercke.'
+    tags: [name:gebhard-von-walther, name:rusk-dean, name:finletter-thomas-k, name:de-staercke-andre-marie, polity:de]
   - id: cal.1962-07-28.georgia-albany
     when: July 28
     date: '1962-07-28'
@@ -8254,6 +9197,15 @@ entries:
     c: The Joint Chiefs send McNamara a detailed comparison of the American and estimated Soviet nuclear stockpiles.
     n: '[FRUS 1961–63, VIII, doc. 49](https://history.state.gov/historicaldocuments/frus1961-63v08/d49) (n.2; the memorandum not printed). Made public: FRUS 1961–63, VIII (1996). To check: Joint Chiefs to McNamara, July 28, 1962, RG 218, JMF 2210 (3 April 62) Sec. 3 (cited by FRUS 1961–63, VIII, doc. 49 n.2). Names: McNamara.'
     tags: [name:mcnamara-robert-s]
+  - id: cal.1962-07-28.west-germany
+    when: July 28
+    date: '1962-07-28'
+    place: bonn
+    thread: west-germany
+    also: [east-germany, europe-and-the-alliance]
+    c: Carstens writes "agreed" on the short version of the memorandum, which Haeften sent him on July 25 with the same recommendation.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 283, 1267 n.13 (VS-Bd. 5595). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-12.west-germany-4]]. Names: Carstens, Haeften. Check: the place.'
+    tags: [name:carstens-karl, name:gerrit-von-haeften, polity:de]
   - id: cal.1962-07-29.georgia-albany
     when: July 29
     date: '1962-07-29'
@@ -8488,9 +9440,53 @@ entries:
     place: paris
     thread: european-community
     also: [belgium]
+    follows:
+      - cal.1962-07-24.european-community
     c: 'De Gaulle to Spaak, answering his letter of July 24: feels close to Spaak in giving up, for the present, a federal and even supranational Europe, and in holding that British entry would gravely compromise political union; rejects an "independent" commission opposite the states to set common policy, which would set the views of a few without political responsibility against states answering for peoples; a commission of government representatives instead.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 256-258. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Spaak. Check: the place.'
     tags: [name:de-gaulle-charles, name:spaak-paul-henri]
+  - id: cal.1962-07-30.west-germany
+    when: July 30
+    date: '1962-07-30'
+    place: moscow
+    thread: west-germany
+    also: [soviet-union, berlin-and-vienna]
+    follows:
+      - cal.1962-07-26.west-germany-5
+    c: 'Semyonov calls in Kroll and, for his government, voices surprise at the return of the aide-mémoire, an unusual step that could burden already strained relations; he repeats that the trade agreement does not apply to Berlin and asks him to pass this to Bonn. Kroll says he returned it on express instructions and will not reopen the matter: Bonn''s stand is well known, and Scherpenberg''s letter to Smirnov was accepted without objection.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 310, 1376–1377 (Kroll''s telegram 610, VS-Bd. 5057). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-30.west-germany-2]] and [[cal.1962-07-26.west-germany-5]]. Names: Semyonov, Kroll, Scherpenberg, Smirnov.'
+    tags: [name:semenov-vladimir-s, name:kroll-hans-s, name:scherpenberg-albert-h-van, name:smirnov-andrei-a, polity:ussr, polity:de]
+    time_range:
+      - 1962-07-30T03:00Z
+      - 1962-07-30T09:00Z
+    time_band: morning
+    time_zone: Europe/Moscow
+  - id: cal.1962-07-30.west-germany-2
+    when: July 30
+    date: '1962-07-30'
+    place: moscow
+    thread: west-germany
+    also: [soviet-union]
+    part_of: cal.1962-07-30.west-germany
+    c: Semyonov calls Scherpenberg's letter a one-sided German declaration the Soviets merely noted, asks again for a promise to report his statement, which Kroll refuses, and says Moscow reserves the right to make its view public and will decide within three days. He lets it be seen that it would rather not, if Kroll says Bonn has been told. Kroll judges the aim was to get the paper or a promise accepted, and it failed.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 310, 1377. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-30.west-germany]]. Names: Semyonov, Scherpenberg, Kroll.'
+    tags: [name:semenov-vladimir-s, name:kroll-hans-s, name:scherpenberg-albert-h-van, polity:ussr, polity:de]
+    time_range:
+      - 1962-07-30T03:00Z
+      - 1962-07-30T09:00Z
+    time_band: morning
+    time_zone: Europe/Moscow
+  - id: cal.1962-07-30.west-germany-3
+    when: July 30
+    date: '1962-07-30'
+    place: bonn
+    thread: west-germany
+    also: [soviet-union]
+    follows:
+      - cal.1962-07-30.west-germany
+    c: 'Lahr instructs Moscow to tell a senior Soviet official that the aide-mémoire was not brought to the Federal government''s notice, though it knows the Soviet stand: the area of application nearly wrecked the talks in 1960, the one-sided declaration saved them, and trying to change the result eighteen months on amounts to deliberately torpedoing the agreement and endangering economic relations; a Soviet statement would force a German counter-statement.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 310, 1377–1378 n.6 (telegram 309, VS-Bd. 5057). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-30.west-germany]] and [[cal.1962-07-31.west-germany]]. Names: Lahr. Check: the place.'
+    tags: [name:lahr-rolf, polity:de, polity:ussr]
   - id: cal.1962-07-31.transition-and-staff
     when: July 31
     date: '1962-07-31'
@@ -9472,17 +10468,18 @@ entries:
     date: 1962-07
     thread: west-germany
     also: [france]
-    c: Adenauer visits France officially, Paris and the provinces.{1} The visit runs July 2–8; he goes to Reims with de Gaulle.{2} After the Paris talks he goes to Rouen, Beauvais, Bordeaux and Reims, Schröder with him.{3}
-    n: '[[w.gaulle-discours-et-messages-vol]], 3 n.2, 77; [[w.gaulle-lettres-notes-et-carnets-1986]], 418; [[w.akten-zur-auswartigen-politik]], no. 232, 1048 n.44. [[w.akten-zur-auswartigen-politik]], no. 271, 1194 n.2. [[w.akten-zur-auswartigen-politik]], no. 282, 1260 n.5. Names: Adenauer, de Gaulle, Schröder.'
+    c: Adenauer visits France officially, Paris and the provinces.{1} The visit runs July 2–8; he goes to Reims with de Gaulle.{2} After the Paris talks he goes to Rouen, Beauvais, Bordeaux and Reims, Schröder with him.{3} At Rouen on the 6th the French ministers Joxe, Dusseaulx and Maziol accompany the delegation, and to Bordeaux on the 7th Palewski and Pisani.{4}
+    n: '[[w.gaulle-discours-et-messages-vol]], 3 n.2, 77; [[w.gaulle-lettres-notes-et-carnets-1986]], 418; [[w.akten-zur-auswartigen-politik]], no. 232, 1048 n.44. [[w.akten-zur-auswartigen-politik]], no. 271, 1194 n.2. [[w.akten-zur-auswartigen-politik]], no. 282, 1260 n.5. [[w.akten-zur-auswartigen-politik]], no. 297, 1322 n.10 (from Kusterer, Kanzler, 245). Names: Adenauer, de Gaulle, Schröder, Joxe, Dusseaulx, Maziol, Palewski, Pisani.'
     src:
-      c: 7996679d
+      c: 3a4ec159
       rows:
         - 'w.gaulle-discours-et-messages-vol 3 n.2, 77: 1'
         - 'w.gaulle-lettres-notes-et-carnets-1986 418: 2'
         - 'w.akten-zur-auswartigen-politik no. 232, 1048 n.44: 1, 2'
         - 'w.akten-zur-auswartigen-politik no. 271, 1194 n.2: 1, 2'
         - 'w.akten-zur-auswartigen-politik no. 282, 1260 n.5: 3'
-    tags: [name:adenauer-konrad, ok:fields-place, name:de-gaulle-charles, name:schroder-gerhard]
+        - 'w.akten-zur-auswartigen-politik no. 297, 1322 n.10: 4'
+    tags: [name:adenauer-konrad, ok:fields-place, name:de-gaulle-charles, name:schroder-gerhard, name:louis-joxe, name:roger-dusseaulx, name:jacques-maziol, name:palewski-gaston, name:edgard-pisani]
   - id: cal.1962-07.france
     when: July
     date: 1962-07
@@ -9507,3 +10504,35 @@ entries:
     c: '*Zvezda* (no. 7) prints V. Nazarenko''s ''Advance or retreat?'''
     n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 381 n.49. Names: Nazarenko.'
     tags: [polity:ussr, name:nazarenko]
+  - id: cal.1962-07-31.european-community
+    when: July 31
+    date: '1962-07-31'
+    place: bonn
+    thread: european-community
+    also: [west-germany]
+    follows:
+      - cal.1962-07-26.west-germany-3
+    c: Adenauer has the record of the talk sent to the Foreign Office for comment, above all whether Spaak's account matches the letter he sent de Gaulle, a copy of which Schröder has had. The ministry finds the letter not registered and unseen by the minister's office.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 303, 1343 n.1 (Schmitt of the Chancellery to Simon; Pfeffer''s notes of Aug. 2 and 3, VS-Bd. 2222). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-26.west-germany-3]]. Names: Adenauer, Spaak, de Gaulle, Schröder. Check: the place.'
+    tags: [name:adenauer-konrad, name:spaak-paul-henri, name:de-gaulle-charles, name:schroder-gerhard, polity:de]
+  - id: cal.1962-07.china-bomb
+    when: July, mid
+    date: 1962-07
+    at: after 1962-07-13
+    place: paris
+    thread: china-bomb
+    also: [europe-and-the-alliance]
+    c: The American delegate distributes the intelligence report on China's nuclear weapons in NATO's Political Committee.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 305, 1360. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-05-09.china-bomb]].'
+    tags: [polity:us, polity:prc]
+  - id: cal.1962-07-31.west-germany
+    when: July 31
+    date: '1962-07-31'
+    place: moscow
+    thread: west-germany
+    also: [soviet-union]
+    follows:
+      - cal.1962-07-30.west-germany-3
+    c: Kroll reports that after the talk with Semyonov he has the impression the matter is settled.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 310, 1378 n.6 (telegram 615, VS-Bd. 5057). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-30.west-germany-3]]. Names: Kroll, Semyonov.'
+    tags: [name:kroll-hans-s, name:semenov-vladimir-s, polity:de, polity:ussr]

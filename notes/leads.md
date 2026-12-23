@@ -4129,3 +4129,11 @@ Undated in the book, for another source:
 - *Documents diplomatiques français* 1962, I, 381–398: de Gaulle and Fanfani at Turin, Apr. 4.
 - Adenauer, *Teegespräche 1961–1963*, 561 n.20: the meeting with Hallstein of June 26.
 - *Süddeutsche Zeitung*, July 13, 1962, p. 2: "Norstad bei Lübke".
+
+## AAPD 1962, docs. 283-314, part (aapd-1962-r12, merged Dec. 23, 2026)
+
+- Docs. 230, 243, 259 and 290 of the volume: Khrushchev on the EEC (May 28 and 30), Rusk's talks with Dobrynin and Alphand, the EEC Council on farm policy of June 20; read them against the entries already in.
+- FRUS 1961-63, XIII, 435-438, and XV, 207-252, and DDF 1962, II, 83-91 and 107-111: records of the talks and instructions entered from this run.
+- cal.1961-12-12.european-community: AAPD dates the Swedish, Austrian and Swiss applications 1962; the entry carries a Check.
+- Norstad's ideas of September 1960 (AAPD 1962, doc. 11, n.83), which Adenauer and Spaak's talk of July 26, 1962 turns on.
+- cal.1962-07-13.europe-and-the-alliance-3 and cal.1962-07-13.west-germany-2: whether telegram 2454 (AAPD 1962, no. 286, 1284 n.8) is also the answer to Lilienfeld on the Berlin plans (no. 281, 1259 n.27).
