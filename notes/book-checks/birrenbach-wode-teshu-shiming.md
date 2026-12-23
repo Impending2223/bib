@@ -1,0 +1,3 @@
+# Kurt Birrenbach, 我的特殊使命 (the Chinese translation of *Meine Sondermissionen*; `w.birrenbach-wode-teshu-shiming`)
+
+**The OCR text.** `我的特殊使命 -- (德)库尔特·比伦巴赫(Kurt Birrenbach)著;潘琪昌,马灿荣译, (联邦德国)比伦巴赫著 , 潘琪...昌文出版社.ocr.txt`, Drive id `1RzvIuS0GfJbgA6uGveTEBFhMXOTEIPaX`, in the folder beside the copy (Drive id `1Vj92G_fn1amywdTRG7U0qZBpzHZOCqCi`, 464 PDF pages): OCR (tesseract chi_sim, pdftoppm at the scan's own resolution), made Dec. 23, 2026 by `tools/survey/ocr.py`. Each page under a line "==== PDF p. N | printed p. M ===="; 3 printed numbers read on the page, 0 inferred from the pages around, 461 none. Use it to find a passage; read the page image for the words (reading-a-copy.md, section 6).

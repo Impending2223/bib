@@ -1,0 +1,125 @@
+"""What git leaves open when the sessions' branches are joined, settled: run after `git merge BRANCH`, before the commit.
+
+    python3 tools/settle_merge.py          then `git commit --no-edit`, `./bib conflicts`, `./bib check`
+
+STYLE (keep it):
+ 1. A file of rows both sides added to (ROWS) keeps both sides' rows, a row once; a register of witnesses, an id once,
+    our row standing. A file only the queue session edits (OURS) keeps our side. Any other file is named, not touched.
+ 2. One id given on the two branches to two events (an entry whose line is in conflict and has no base): both stand.
+    Ours keeps the id; theirs takes the next free number, and what their branch wrote to that id (links, `follows:`,
+    witnesses, patches, notes) is changed with it. A flagged pair may still be one event: `./bib dupes` tells.
+ 3. An entry both sides changed (its conflict has a base) is left for a person.
+"""
+import glob
+import os
+import re
+import subprocess
+import sys
+from collections import Counter
+
+ROWS = ("inbox/new-entries.tsv", "rules/owner-words/", "sources/people.yaml", "sources/witnesses/",
+        "sources/places.yaml", "notes/leads.md", "notes/press.md", "notes/procurement.md")
+OURS = ("notes/threads.md", "work/", "notes/proposals/frus-survey.tsv")
+MARK = re.compile(r"(?ms)^<<<<<<< [^\n]*\n(.*?)^=======\n(.*?)^>>>>>>> [^\n]*\n")
+WID = re.compile(r"(?m)^- id: (\S+)")
+
+
+def git(*a):
+    return subprocess.run(["git", *a], capture_output=True, text=True).stdout
+
+
+def both(f, s):
+    """The text with every open place settled by keeping both sides (STYLE 1)."""
+    def one(m):
+        a, b = m[1], m[2]
+        if f.startswith(OURS):
+            return a
+        if f.startswith("rules/"):
+            return a.rstrip("\n") + "\n\n" + b.lstrip("\n")
+        if f.startswith("sources/witnesses/") and "/by-work/" not in f:
+            have = set(WID.findall(s[:m.start()] + a + s[m.end():]))
+            parts = [p for p in re.split(r"(?m)^(?=- id: )", b) if p]
+            return a + "".join(p for p in parts if not (WID.match(p) and WID.match(p)[1] in have))
+        have = set(a.split("\n"))
+        return a + "".join(x + "\n" for x in b.rstrip("\n").split("\n") if x not in have)
+    return MARK.sub(one, s)
+
+
+def block(s, i):
+    m = re.search(r"(?ms)^  - id: " + re.escape(i) + r"\n.*?(?=^  - id: |^\S|\Z)", s)
+    return m and m[0]
+
+
+def twice_given(s):
+    """The ids of a section file whose line is in conflict and has no base (STYLE 2)."""
+    out = []
+    for m in re.finditer(r"(?ms)^  - id: (\S+)\n.*?(?=^  - id: |^\S|\Z)", s):
+        if re.search(r"(?m)^      - field: c\n(?:        .*\n)*?        base: null\n", m[0]):
+            out.append(m[1])
+    return out
+
+
+def split_ids(theirs):
+    files = sorted(glob.glob("lists/cal/*.yaml"))
+    text = {f: open(f, encoding="utf-8").read() for f in files}
+    ids = {i for s in text.values() for i in re.findall(r"(?m)^  - id: (\S+)", s)}
+    new = {}
+    for f, s in text.items():
+        for i in twice_given(s):
+            o, t = block(git("show", f"HEAD:{f}"), i), block(git("show", f"{theirs}:{f}"), i)
+            if not o or not t:
+                print("by hand:", i)
+                continue
+            stem, n = re.sub(r"(?<=[a-z])-\d{1,2}$", "", i), 2
+            while f"{stem}-{n}" in ids:
+                n += 1
+            new[i] = f"{stem}-{n}"
+            ids.add(new[i])
+            s = s.replace(block(s, i), o + t.replace("id: " + i, "id: " + new[i], 1))
+            print(f"two events: {i}; theirs is now {new[i]}")
+        if s != text[f]:
+            with open(f, "w", encoding="utf-8") as fh:
+                fh.write(s)
+    if not new:
+        return
+    pat = re.compile("(?:" + "|".join(map(re.escape, new)) + r")(?![\w-])")
+    named = git("grep", "-lE", "|".join(map(re.escape, new)), theirs, "--", "lists", "sources/witnesses", "notes",
+                "inbox").split("\n")
+    for f in filter(None, named):
+        f = f.split(":", 1)[1]
+        if not os.path.exists(f):
+            continue
+        had = Counter(git("show", f"HEAD:{f}").split("\n"))
+        want = {x for x in git("show", f"{theirs}:{f}").split("\n")
+                if not had[x] and pat.search(x) and not x.startswith("  - id: ")}
+        with open(f, encoding="utf-8") as fh:
+            lines = fh.read().split("\n")
+        lines = [pat.sub(lambda m: new[m[0]], x) if x in want else x for x in lines]
+        with open(f, "w", encoding="utf-8") as fh:
+            fh.write("\n".join(lines))
+        for x in want:
+            print(f"  {f}: {x.strip()[:100]}")
+
+
+def main():
+    theirs = git("rev-parse", "-q", "--verify", "MERGE_HEAD").strip()
+    if not theirs:
+        sys.exit("no merge is open")
+    left = 0
+    for f in filter(None, git("diff", "--name-only", "--diff-filter=U").split("\n")):
+        if not f.startswith(ROWS + OURS):
+            print("by hand:", f)
+            left = 1
+            continue
+        with open(f, encoding="utf-8") as fh:
+            s = fh.read()
+        with open(f, "w", encoding="utf-8") as fh:
+            fh.write(both(f, s))
+        git("add", f)
+    split_ids(theirs)
+    git("add", "-u", "lists", "sources", "notes", "inbox")
+    return left
+
+
+if __name__ == "__main__":
+    sys.exit(main())

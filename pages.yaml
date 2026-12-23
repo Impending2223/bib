@@ -31,9 +31,12 @@ names:
   - page: names-ahme-ali
     from: ahme
     label: Ahme–Ali
-  - page: names-alia-az
+  - page: names-alia-aristot
     from: alia
-    label: Alia–Az
+    label: Alia–Aristot
+  - page: names-aristov-az
+    from: aristov
+    label: Aristov–Az
   b:
   - page: names-ba-begg
     from: b
@@ -104,9 +107,12 @@ names:
     from: collins-j-l
     label: Collins, J L–Cz
   d:
-  - page: names-da-dengf
+  - page: names-da-deo
     from: d
-    label: Da–Deng, F
+    label: Da–De, O
+  - page: names-dep-dengf
+    from: de-p
+    label: De, P–Deng, F
   - page: names-dengx-dengx
     from: deng-x
     label: Deng Xiaoping
@@ -258,9 +264,15 @@ names:
     from: johnson-m
     label: Johnson, M–Jz
   k:
-  - page: names-ka-katz
+  - page: names-ka-kangr
     from: k
-    label: Ka–Katz
+    label: Ka–Kang, R
+  - page: names-kangs-kangyi
+    from: kang-s
+    label: Kang, S–Kang, Yi
+  - page: names-kangyo-katz
+    from: kang-yo
+    label: Kang, Yo–Katz
   - page: names-katze-kennedyja
     from: katze
     label: Katze–Kennedy, Ja
@@ -304,9 +316,22 @@ names:
   - page: names-kennedyw-kho
     from: kennedy-w
     label: Kennedy, W–Kho
-  - page: names-khr-kh
+  - page: names-khr-khr
     from: khr
-    label: Khr–Kh
+    label: Khrushchev, Nikita S.
+    only: khrushchev-nikita-s
+    years:
+    - page: names-khrushchevnikitas-1960-61
+      from: 1960
+      to: 1961
+      label: Khrushchev, Nikita S., 1960–61
+    - page: names-khrushchevnikitas-1962-70
+      from: 1962
+      to: 1970
+      label: Khrushchev, Nikita S., 1962–70
+  - page: names-khv-kh
+    from: khv
+    label: Khv–Kh
   - page: names-ki-killh
     from: ki
     label: Ki–Killh
@@ -432,6 +457,15 @@ names:
     from: mcnamara-robert-s
     label: McNamara, Robert S.
     only: mcnamara-robert-s
+    years:
+    - page: names-mcnamararoberts-1960-65
+      from: 1960
+      to: 1965
+      label: McNamara, Robert S., 1960–65
+    - page: names-mcnamararoberts-1966-69
+      from: 1966
+      to: 1969
+      label: McNamara, Robert S., 1966–69
   - page: names-mcnar-med
     from: mcnar
     label: Mcnar–Med
@@ -511,7 +545,17 @@ names:
     label: Ronni–Rush
   - page: names-rusk-ruskd
     from: rusk
-    label: Rusk–Rusk, D
+    label: Rusk, Dean
+    only: rusk-dean
+    years:
+    - page: names-ruskdean-1909-66
+      from: 1909
+      to: 1966
+      label: Rusk, Dean, 1909–66
+    - page: names-ruskdean-1967-94
+      from: 1967
+      to: 1994
+      label: Rusk, Dean, 1967–94
   - page: names-ruskh-rz
     from: rusk-h
     label: Rusk, H–Rz
@@ -534,9 +578,12 @@ names:
   - page: names-spar-stend
     from: spar
     label: Spar–Stend
-  - page: names-stenn-sz
+  - page: names-stenn-sullivanwilliamc
     from: stenn
-    label: Stenn–Sz
+    label: Stenn–Sullivan, William C
+  - page: names-sullivanwilliamh-sz
+    from: sullivan-william-h
+    label: Sullivan, William H–Sz
   t:
   - page: names-ta-taylork
     from: t
@@ -646,6 +693,15 @@ names:
     from: zhu-de
     label: Zhu De
     only: zhu-de
+    years:
+    - page: names-zhude-1960-63
+      from: 1960
+      to: 1963
+      label: Zhu De, 1960–63
+    - page: names-zhude-1964-69
+      from: 1964
+      to: 1969
+      label: Zhu De, 1964–69
   - page: names-zhug-zz
     from: zhu-g
     label: Zhu, G–Zz
@@ -970,6 +1026,13 @@ threads:
   - page: threads-soviet-union-1965
     from: '1965-01-01'
     label: 1965–1969
+  united-nations:
+  - page: threads-united-nations-1960Q1
+    from: '1960-01-01'
+    label: Jan.–Sept. 1960
+  - page: threads-united-nations-1960Q4
+    from: '1960-10-01'
+    label: Oct. 1960–Dec. 1969
   vietnam:
   - page: threads-vietnam-1960
     from: '1960-01-01'
@@ -1001,6 +1064,13 @@ places:
   - from: '1968-01-01'
     label: 1968–1969
     page: places-cu-1968
+  de:
+  - page: places-de-1960
+    from: '1960-01-01'
+    label: 1960–1961
+  - page: places-de-1962
+    from: '1962-01-01'
+    label: 1962–1969
   drv:
   - from: '1960-01-01'
     label: 1960–1962
@@ -1032,16 +1102,22 @@ places:
     label: 1963–1970
     page: places-la-1963
   moscow:
-  - from: '1960-01-01'
-    label: 1960–1963
-    page: places-moscow-1960
+  - page: places-moscow-1960
+    from: '1960-01-01'
+    label: 1960–1961
+  - page: places-moscow-1962
+    from: '1962-01-01'
+    label: 1962–1963
   - from: '1964-01-01'
     label: 1964–1970
     page: places-moscow-1964
   new-york-city:
-  - from: '1960-01-01'
-    label: 1960–1963
-    page: places-new-york-city-1960
+  - page: places-new-york-city-1960
+    from: '1960-01-01'
+    label: '1960'
+  - page: places-new-york-city-1961
+    from: '1961-01-01'
+    label: 1961–1963
   - from: '1964-01-01'
     label: 1964–1976
     page: places-new-york-city-1964
@@ -1271,15 +1347,25 @@ places:
     label: Oct. 1969–Dec. 1970
     page: places-prc-1969Q4
   rvn:
-  - from: '1960-01-01'
-    label: 1960–1964
-    page: places-rvn-1960
+  - page: places-rvn-1960
+    from: '1960-01-01'
+    label: 1960–1962
+  - page: places-rvn-1963
+    from: '1963-01-01'
+    label: 1963–1964
   - from: '1965-01-01'
     label: 1965–1966
     page: places-rvn-1965
   - from: '1967-01-01'
     label: 1967–1969
     page: places-rvn-1967
+  saigon:
+  - page: places-saigon-1960
+    from: '1960-01-01'
+    label: 1960–1965
+  - page: places-saigon-1966
+    from: '1966-01-01'
+    label: 1966–1969
   uk:
   - from: '1960-01-01'
     label: '1960'
@@ -1458,9 +1544,12 @@ places:
   - page: places-washington-1960Q4
     from: '1960-10-01'
     label: Oct.–Dec. 1960
-  - page: places-washington-1961Q1
+  - page: places-washington-1961-01
     from: '1961-01-01'
-    label: Jan.–June 1961
+    label: Jan.–Feb. 1961
+  - page: places-washington-1961-03
+    from: '1961-03-01'
+    label: Mar.–June 1961
   - page: places-washington-1961Q3
     from: '1961-07-01'
     label: July–Dec. 1961
@@ -1487,6 +1576,7 @@ places:
     page: places-washington-1968
 retired:
 - names-aa-ali
+- names-alia-az
 - names-ba-blanch
 - names-blanck-brear
 - names-blanck-buckleyo
@@ -1497,6 +1587,7 @@ retired:
 - names-cheny-collinsjf
 - names-chenyu-christi
 - names-chenyu-cliff
+- names-da-dengf
 - names-dengx-deng
 - names-dengx-dip
 - names-dir-dz
@@ -1507,8 +1598,10 @@ retired:
 - names-henr-hofe
 - names-henr-humphreyd
 - names-ja-johnsonlynda
+- names-ka-katz
 - names-ka-kennedyja
 - names-kennedyjos-kho
+- names-khr-kh
 - names-khr-killh
 - names-khr-kissic
 - names-kissin-kz
@@ -1535,6 +1628,7 @@ retired:
 - names-sa-shoo
 - names-shor-stend
 - names-songr-stend
+- names-stenn-sz
 - names-ta-thomsong
 - names-thomsonj-tz
 - names-wa-whitee
@@ -1545,3 +1639,4 @@ retired:
 - places-us-1961Q1
 - places-ussr-1960
 - places-washington-1960
+- places-washington-1961Q1
