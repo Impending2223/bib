@@ -2701,4 +2701,10 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - The date of the HU-16 downing and of the ship sinking (XXX, doc. 117); the given names of Generals Hsu and Wilson, Admiral Ni and Gentner.
 - "Sturm" is tagged Paul J. Sturm and "General Harris" Hunter Harris on the surname; Watson of ABC has no given name.
 - Telegram 4054 from Paris on Hornig's comments (XXXIV, doc. 1): not read.
-- For an audit: IV, doc. 16, the Department's view that Bo probably lacks definitive instructions until Shelepin's Hanoi visit ends is in neither reader's entry (cal.1966-01-11.vietnam-diplomacy-2).
+
+## FRUS reading list 1966-01-3 (frus-1966-01-3, merged Dec. 23, 2026)
+- The days of the Haradh Conference and of Faisal's visit to Iran (FRUS 1964–68, XXI, doc. 386): the volume's Yemen chapter; Mecca radio and the Cairo press, Nov.–Dec. 1965; cal.1965-08-24.middle-east-yemen, cal.1966-01-20.middle-east-yemen.
+- The date of the report of the White House Conference on International Cooperation, with its "challenge inspections" (XI, doc. 112).
+- The days of Shelepin's visit to Hanoi and the text of the communiqué (IV, docs. 29, 30): Nhân Dân and the Soviet press, Jan. 1966; cal.1966-01.vietnam-diplomacy-3.
+- Taylor's Rusk–Gromyko record of Oct. 1, 1965 (XI, doc. 97), and the drafts of NSAM 341 (National Defense University, Taylor Papers, Box 63, Folder E): not read.
+- Which Vu was the DRV consul general at Rangoon (IV, doc. 33); whether "Pak" of XXIX, pt. 1, doc. 73 is Park Chung Hee (the register's tag, not confirmed by the copy).
