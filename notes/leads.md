@@ -4365,3 +4365,13 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 ### Days, places and names to find
 - National: the year of the canceled Firestone deal with Romania (FRUS XVII, doc. 153; `cal.1966-10-05.romania-2`); the day Rusk went to Germany to speak to the Chancellor about American chickens (the same; `cal.1966-10-05.romania-3`).
 - National: full names of the Saigon ministers Truong, Kha and Vien (FRUS IV, doc. 260; `cal.1966-10-03.vietnam-saigon`). FRUS vol. V's list of persons has Nguyen Luu Vien as Deputy Premier in 1967.
+
+## FRUS documents of Oct. 6-10, 1966 (frus-1966-10-2, Dec. 23, 2026)
+
+### Records to read
+- FRUS XVIII, doc. 323 (Rusk and Pachachi on the Arab-Israeli problem, Oct. 5); CIA, DDO/IMS Files, Job 78-5505 (memorandum of Nov. 14, 1966); U.N. docs. A/PV.1430 and S/7539 (`cal.1966-10-05.austria-4`, `cal.1966-10-14.congo-2`).
+- The Rusk-David talk of Oct. 6, its parts on Vietnam and Germany (Conference Files, Lot 67 D 586, CF 85; `cal.1966-10-06.czechoslovakia`); the Péter talk's trade part (Lot 66 D 347, CF 85; `cal.1966-10-06.hungary`).
+
+### Days, places and names to find
+- Fred Green of INR/RFE, so printed (FRUS XXVII, doc. 195 n.1): perhaps Fred Greene (`cal.1966-10-05.cambodia`).
+- FRUS XXVII, doc. 326 n.6 dates the Department of State Bulletin Oct. 7; the statement is in the issue of Oct. 31, 1966, 669 (`cal.1966-10-07.thailand`).

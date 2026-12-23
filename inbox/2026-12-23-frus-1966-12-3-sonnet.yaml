@@ -29,20 +29,6 @@ ops:
       - cal.1966-10-26.consumers
 - add:
     entry:
-      id: cal.1966-12-06.defense-abm-2
-      when: Dec. 6
-      date: '1966-12-06'
-      thread: defense-abm
-      also:
-      - soviet-union
-      c: Thompson has a discussion with Dobrynin that overlaps McNamara's question of the Soviet reaction to a missile defense; he reports it to McNamara's meeting next day.
-      n: 'FRUS 1964–68, X, [doc. 152](https://history.state.gov/historicaldocuments/frus1964-68v10/d152). Made public: FRUS 1964–68, X (2001). Thompson''s account. To check: FRUS 1964–68, XI, doc. 168 n.2 (cited by FRUS 1964–68, X, doc. 152 n.5); the memcons enclosed with Thompson''s letter, not attached. Check: the subject of the talk. Names: Thompson, Dobrynin, McNamara.'
-      tags:
-      - name:thompson-llewellyn-e
-      - name:dobrynin-anatoly
-      - name:mcnamara-robert-s
-- add:
-    entry:
       id: cal.1966-12-07.defense-abm-3
       when: Dec. 7
       date: '1966-12-07'
@@ -50,7 +36,7 @@ ops:
       also:
       - soviet-union
       c: McNamara shows Katzenbach, Kohler, Helms, Hornig, Vance and Thompson his long memorandum to Johnson on producing and deploying Nike-X. Johnson, having studied it, has asked each to write what the Soviets would do against a light defense covering 25 large cities and a heavier one covering 50. Thompson reports his Dobrynin talk and is authorized by the President to pursue it with Dobrynin.
-      n: 'FRUS 1964–68, X, [doc. 152](https://history.state.gov/historicaldocuments/frus1964-68v10/d152). Made public: FRUS 1964–68, X (2001). Thompson''s account; no other record of the meeting has been found (n.3). To check: McNamara''s memorandum to Johnson, FRUS 1964–68, X, doc. 150 (n.4); XI, doc. 168 n.4 (the authorization, n.6). Names: McNamara, Johnson, Katzenbach, Kohler, Helms, Hornig, Vance, Thompson, Dobrynin.'
+      n: 'FRUS 1964–68, X, [doc. 152](https://history.state.gov/historicaldocuments/frus1964-68v10/d152). Made public: FRUS 1964–68, X (2001). Thompson''s account; no other record of the meeting has been found (n.3). To check: McNamara''s memorandum to Johnson, FRUS 1964–68, X, doc. 150 (n.4); XI, doc. 168 n.4 (the authorization, n.6). See [[cal.1966-12-07.defense-abm]] (the authorization). Names: McNamara, Johnson, Katzenbach, Kohler, Helms, Hornig, Vance, Thompson, Dobrynin.'
       tags:
       - name:mcnamara-robert-s
       - name:johnson-lyndon-b
@@ -62,7 +48,7 @@ ops:
       - name:thompson-llewellyn-e
       - name:dobrynin-anatoly
       follows:
-      - cal.1966-12-06.defense-abm-2
+      - cal.1966-12-06.defense-abm
 - add:
     entry:
       id: cal.1966-12-08.defense-abm
@@ -84,19 +70,6 @@ ops:
       - cal.1966-12-07.defense-abm-3
 - add:
     entry:
-      id: cal.1966-11-17.testing
-      when: Nov. 17
-      date: '1966-11-17'
-      thread: testing
-      also:
-      - defense
-      place: washington
-      c: McNamara sends State a Defense draft NSAM on chemical and biological warfare policy, and suggests talking over the issues left.
-      n: 'FRUS 1964–68, X, [doc. 153](https://history.state.gov/historicaldocuments/frus1964-68v10/d153). Made public: FRUS 1964–68, X (2001). By Katzenbach''s reply of Dec. 8, which names the letter. To check: the draft NSAM, FRUS 1964–68, X, doc. 145. Check: whom the letter is addressed to. Names: McNamara.'
-      tags:
-      - name:mcnamara-robert-s
-- add:
-    entry:
       id: cal.1966-12-08.testing
       when: Dec. 8
       date: '1966-12-08'
@@ -114,7 +87,7 @@ ops:
       - name:helms-richard
       - name:marks-leonard-h
       follows:
-      - cal.1966-11-17.testing
+      - cal.1966-11-17.defense
 - add:
     entry:
       id: cal.1966-12-05.testing
@@ -137,11 +110,25 @@ ops:
       also:
       - defense
       place: washington
-      c: 'Hornig to Johnson: the Science Advisory Committee concludes the U.S. should formalize no first use of biological weapons in a public statement ("the United States has never made military use of biological weapons" and will not unless they are first used against it). Officials have disavowed first use of chemicals but not of biological weapons; the U.S., alone of the major powers not to sign the Protocol, is open to charges; public doubt and concern mount. The risks and uncertainties outweigh military value, and initiating use is extremely unlikely. The risks are unpredictable (new endemic infection, ecology, mutation), incapacitating agents unreliable and possibly lethal in mass doses, and no scenario shows significant value.'
+      c: 'Hornig to Johnson: the Science Advisory Committee concludes the U.S. should formalize no first use of biological weapons in a public statement ("the United States has never made military use of biological weapons" and will not unless they are first used against it). Officials have disavowed first use of chemicals but not of biological weapons; the U.S., alone of the major powers not to sign the Protocol, is open to charges; public doubt and concern mount.'
       n: 'FRUS 1964–68, X, [doc. 154](https://history.state.gov/historicaldocuments/frus1964-68v10/d154) (Tab A). Made public: FRUS 1964–68, X (2001). Names: Hornig, Johnson.'
       tags:
       - name:hornig-donald-f
       - name:johnson-lyndon-b
+- add:
+    entry:
+      id: cal.1966-12-08.testing-3
+      when: Dec. 8
+      date: '1966-12-08'
+      thread: testing
+      also:
+      - defense
+      place: washington
+      c: 'The Science Advisory Committee, by Hornig: the risks and uncertainties outweigh military value, and initiating use is extremely unlikely. The risks are unpredictable (new endemic infection, ecology, mutation), incapacitating agents unreliable and possibly lethal in mass doses, and no scenario shows significant value.'
+      n: '[FRUS 1964–68, X, doc. 154](https://history.state.gov/historicaldocuments/frus1964-68v10/d154) (Tab A). Made public: FRUS 1964–68, X (2001). Names: Hornig.'
+      tags:
+      - name:hornig-donald-f
+      part_of: cal.1966-12-08.testing-2
 - add:
     entry:
       id: cal.1966-12-09.testing
@@ -273,14 +260,30 @@ ops:
       - britain
       - west-germany
       place: washington
-      c: 'Eugene Rostow and MacArthur brief Mansfield, in his office, on McCloy''s tripartite talks on troop strength and offset: Rostow: to avoid a serious unravelling of NATO, $35 million more procurement in Britain buys time to settle the problem with Britain and Germany; ways are sought to offset the payments cost, with British commitments in return. Mansfield, impassive: his resolution to cut forces in Europe is serious and widely supported, moved not only by the balance of payments or Vietnam; only the U.S. meets its NATO commitments; so many troops 20 years after the war grate on Europeans; the time has come to cut. It strengthens the President''s hand. He will not "subsidize the British" unless it strengthens security, the dollar and sterling, which he doubts; glad to be informed, "we understand each other''s viewpoint."'
-      n: 'FRUS 1964–68, XIII, [doc. 224](https://history.state.gov/historicaldocuments/frus1964-68v13/d224). Made public: FRUS 1964–68, XIII (1995). MacArthur''s memorandum of conversation. Names: Eugene Rostow, MacArthur, Mansfield, McCloy, Johnson.'
+      c: 'Eugene Rostow, MacArthur with him, briefs Mansfield, in Mansfield''s office, on McCloy''s tripartite talks on troop strength and offset: to avoid a serious unravelling of NATO, $35 million more procurement in Britain buys time to settle the problem with Britain and Germany; ways are sought to offset the payments cost of the troops, with British commitments in return.'
+      n: 'FRUS 1964–68, XIII, [doc. 224](https://history.state.gov/historicaldocuments/frus1964-68v13/d224). Made public: FRUS 1964–68, XIII (1995). MacArthur''s memorandum of conversation. Names: Eugene Rostow, MacArthur, Mansfield, McCloy.'
       tags:
       - name:rostow-eugene
       - name:macarthur-douglas-ii
       - name:mansfield-mike
       - name:mccloy-john-j
+- add:
+    entry:
+      id: cal.1966-12-09.europe-and-the-alliance-2
+      when: Dec. 9
+      date: '1966-12-09'
+      thread: europe-and-the-alliance
+      also:
+      - britain
+      - west-germany
+      place: washington
+      c: 'Mansfield, impassive, to Eugene Rostow: his resolution to cut forces in Europe is serious and widely supported, moved not only by the balance of payments or Vietnam; only the U.S. meets its NATO commitments; so many troops 20 years after the war grate on Europeans; the time has come to cut. It strengthens the President''s hand. He will not "subsidize the British" unless that strengthens security, the dollar and sterling, which he doubts; glad to be informed, "we understand each other''s viewpoint."'
+      n: '[FRUS 1964–68, XIII, doc. 224](https://history.state.gov/historicaldocuments/frus1964-68v13/d224). Made public: FRUS 1964–68, XIII (1995). MacArthur''s memorandum of conversation. Names: Mansfield, Eugene Rostow, Johnson.'
+      tags:
+      - name:mansfield-mike
+      - name:rostow-eugene
       - name:johnson-lyndon-b
+      part_of: cal.1966-12-09.europe-and-the-alliance
 - add:
     entry:
       id: cal.1966-12-08.iran
@@ -293,7 +296,7 @@ ops:
       time: '1966-12-08T13:15:00Z'
       time_zone: Asia/Tehran
       c: 'Meyer, Tehran, to Rusk for Rusk''s talk with the Shah: the Shah has no illusions on Communist aims; East European visits, a steel mill and more Soviet-bloc trade were hailed as a new look, its glamour wearing off as Moscow roils the oil consortium talks; Soviet-bloc surveillance is intensive, frictions developing. Commend his caution, a relaxation that keeps the U.S. tie serving the U.S. Stability at a new high on the boom; good marks for Literacy and Health Corps and land reform; he means to modernize on European lines, hopefully not biting off too much, with political progress too.'
-      n: 'FRUS 1964–68, XXII, [doc. 182](https://history.state.gov/historicaldocuments/frus1964-68v22/d182) (paras. 1–4). Made public: FRUS 1964–68, XXII (1999). Sent to the embassy at Bangkok, 1315Z. To check: Tehran 2435, Dec. 7, on the oil consortium (n.2). Names: Meyer, Rusk, the Shah.'
+      n: 'FRUS 1964–68, XXII, [doc. 182](https://history.state.gov/historicaldocuments/frus1964-68v22/d182) (paras. 1–2). Made public: FRUS 1964–68, XXII (1999). Sent to the embassy at Bangkok, 1315Z. To check: Tehran 2435, Dec. 7, on the oil consortium (n.2). Names: Meyer, Rusk, the Shah.'
       tags:
       - name:meyer-armin-h
       - name:rusk-dean
@@ -311,7 +314,7 @@ ops:
       time: '1966-12-08T13:15:00Z'
       time_zone: Asia/Tehran
       c: 'Meyer: the Shah, heavily influenced by Vietnam and Pakistan''s plight last fall, means to deter or meet regional threats; publicly critical of CENTO (unfairly), he will stay until a replacement, more regional cooperation, perhaps with Afghanistan. Remind him that CENTO brought $800 million in U.S. military aid and peaceful development, and a shift in Soviet tactics; on credit sales, that last summer Iran got F-4s, first after Britain, on fairly reasonable terms despite tight aid funds.'
-      n: 'FRUS 1964–68, XXII, [doc. 182](https://history.state.gov/historicaldocuments/frus1964-68v22/d182) (paras. 5–7). Made public: FRUS 1964–68, XXII (1999). Names: Meyer, the Shah.'
+      n: 'FRUS 1964–68, XXII, [doc. 182](https://history.state.gov/historicaldocuments/frus1964-68v22/d182) (para. 5). Made public: FRUS 1964–68, XXII (1999). Names: Meyer, the Shah.'
       tags:
       - name:meyer-armin-h
       - name:pahlavi-mohammed-reza
@@ -344,7 +347,7 @@ ops:
       - iraq
       place: baghdad
       c: Iran's Foreign Minister Aram to be in Baghdad during Rusk's visit to Tehran.
-      n: 'FRUS 1964–68, XXII, [doc. 182](https://history.state.gov/historicaldocuments/frus1964-68v22/d182) (para. 8). Made public: FRUS 1964–68, XXII (1999). Meyer''s telegram of Dec. 8 (planned). Check: that he went. Names: Aram, Rusk.'
+      n: 'FRUS 1964–68, XXII, [doc. 182](https://history.state.gov/historicaldocuments/frus1964-68v22/d182) (para. 8). Made public: FRUS 1964–68, XXII (1999). Meyer''s telegram of Dec. 8 (planned). Check: that he went; FRUS 1964–68, XXII, doc. 184, on the visit, has Aram at the dinner with Rusk in Tehran. Names: Aram, Rusk.'
       tags:
       - name:aram-abbas
       - name:rusk-dean
@@ -368,14 +371,29 @@ ops:
       also:
       - egypt
       - middle-east-yemen
-      - middle-east-south-arabia
       place: washington
-      c: 'NIE 36.6-66, submitted by Helms and concurred in by the U.S. Intelligence Board: contention with the UAR dominates Saudi foreign policy, mainly in Yemen, where each backs the other''s foes but shuns renewed large war; Faisal looks to the U.S. for protection against unprovoked aggression. He believes the UAR means to dominate Aden and South Arabia after Britain leaves in 1968, and will help anti-Nasser elements; he may take over Britain''s role in Qatar and the Trucial sheikhdoms, even annex them. Poor prospects of accommodation with Nasser: Faisal will push Islamic solidarity and seek U.S. and Western support; Nasser will look to the Soviets and blame the U.S. and urge it to curb Faisal.'
-      n: 'FRUS 1964–68, XXI, [doc. 283](https://history.state.gov/historicaldocuments/frus1964-68v21/d283) (conclusions A–C). Made public: FRUS 1964–68, XXI (2000). Only the conclusions printed. Check: the place. Names: Faisal, Nasser, Helms.'
+      c: 'NIE 36.6-66, submitted by Helms and concurred in by the U.S. Intelligence Board: contention with the UAR dominates Saudi foreign policy, mainly in Yemen, where each backs the other''s foes but shuns renewed large war; Faisal looks to the U.S. for protection against unprovoked aggression.'
+      n: 'FRUS 1964–68, XXI, [doc. 283](https://history.state.gov/historicaldocuments/frus1964-68v21/d283) (conclusion A). Made public: FRUS 1964–68, XXI (2000). Only the conclusions printed. Check: the place. Names: Faisal, Helms.'
+      tags:
+      - name:faisal-ibn-abd-al-aziz-al-saud
+      - name:helms-richard
+- add:
+    entry:
+      id: cal.1966-12-08.saudi-arabia-3
+      when: Dec. 8
+      date: '1966-12-08'
+      thread: saudi-arabia
+      also:
+      - egypt
+      - middle-east-south-arabia
+      - middle-east-gulf
+      place: washington
+      c: 'NIE 36.6-66: Faisal believes the UAR means to dominate Aden and South Arabia after Britain leaves in 1968, and will help anti-Nasser elements; he may take over Britain''s role in Qatar and the Trucial sheikhdoms, even annex them. Poor prospects of accommodation with Nasser: Faisal will push Islamic solidarity and seek U.S. and Western support; Nasser will look to the Soviets and blame the U.S. and urge it to curb Faisal.'
+      n: '[FRUS 1964–68, XXI, doc. 283](https://history.state.gov/historicaldocuments/frus1964-68v21/d283) (conclusions B–C). Made public: FRUS 1964–68, XXI (2000). Check: the place. Names: Faisal, Nasser.'
       tags:
       - name:faisal-ibn-abd-al-aziz-al-saud
       - name:nasser-gamal-abdel
-      - name:helms-richard
+      part_of: cal.1966-12-08.saudi-arabia
 - add:
     entry:
       id: cal.1966-12-08.saudi-arabia-2
@@ -485,7 +503,7 @@ ops:
       thread: india-and-china-food
       also:
       - india
-      c: 'Johnson authorizes Walt Rostow to tell B. K. Nehru: leaking to the press and pressing him on food is counter-productive, as he is India''s best friend, and makes it harder to do what he did last year and may have to again; India should give buying U.S. wheat equal priority, it ill becoming India to buy more elsewhere while the U.S. carries the concessional burden (Rostow confirms the President knows India means to buy 50,000 tons); he cannot move until the Congressional group returns Dec. 23 or 24, but has Agriculture lining up fast ships; January is covered, February likelier on a favorable report; no commitment, so keep quiet and have faith.'
+      c: 'Johnson authorizes Walt Rostow to tell B. K. Nehru: leaking to the press and pressing him on food is counter-productive, as he is India''s best friend, and makes it harder to do what he did last year and may have to again; India should give buying U.S. wheat equal priority, it ill becoming India to buy more elsewhere while the U.S. carries the concessional burden (Rostow confirms the President knows India means to buy 50,000 tons).'
       n: 'FRUS 1964–68, XXV, [doc. 399](https://history.state.gov/historicaldocuments/frus1964-68v25/d399). Made public: FRUS 1964–68, XXV (2000). Saunders''s memorandum for the record, Dec. 9 ("last night"). Names: Johnson, Walt Rostow, B. K. Nehru, Saunders.'
       tags:
       - name:johnson-lyndon-b
@@ -494,6 +512,21 @@ ops:
       - name:saunders-harold-h
       follows:
       - cal.1966-12-08.india-and-china-food
+- add:
+    entry:
+      id: cal.1966-12-08.india-and-china-food-3
+      when: Dec. 8
+      date: '1966-12-08'
+      thread: india-and-china-food
+      also:
+      - india
+      c: 'Johnson, by Walt Rostow for B. K. Nehru: he cannot move until the Congressional group returns Dec. 23 or 24, but has Agriculture lining up fast ships; January is covered, February likelier on a favorable report; no commitment, so keep quiet and have faith.'
+      n: '[FRUS 1964–68, XXV, doc. 399](https://history.state.gov/historicaldocuments/frus1964-68v25/d399) (points 3–4). Made public: FRUS 1964–68, XXV (2000). Saunders''s memorandum for the record, Dec. 9. Names: Johnson, Walt Rostow, B. K. Nehru.'
+      tags:
+      - name:johnson-lyndon-b
+      - name:rostow-walt-w
+      - name:nehru-braj-kumar
+      part_of: cal.1966-12-08.india-and-china-food-2
 - add:
     entry:
       id: cal.1966-12-09.india-and-china-food
@@ -541,7 +574,7 @@ ops:
       - congress
       place: new-delhi
       c: Senator Jack Miller and Representatives Poage and Dole due in India to assess the food situation.
-      n: 'FRUS 1964–68, XXV, [doc. 400](https://history.state.gov/historicaldocuments/frus1964-68v25/d400) (n.2). Made public: FRUS 1964–68, XXV (2000). A scheduled arrival (n.2). Check: that it took place; the place. Names: Jack Miller, Poage, Dole.'
+      n: 'FRUS 1964–68, XXV, [doc. 400](https://history.state.gov/historicaldocuments/frus1964-68v25/d400) (n.2). Made public: FRUS 1964–68, XXV (2000). A scheduled arrival (n.2). Check: that it took place; the place; FRUS 1964–68, XXV, doc. 410, has the mission briefed before it leaves, Dec. 14. Names: Jack Miller, Poage, Dole.'
       tags:
       - name:miller-jack-r
       - name:poage-william-r
@@ -708,13 +741,28 @@ ops:
       - china
       - china-nuclear
       place: taipei
-      c: 'Chiang: Peking sees him as its enemy number one, and in the "past few days" he has feared a nuclear strike of "ten or twelve weapons" reducing Taiwan to ashes, reckoning Peking would expect perhaps no American retaliation, as bombing its own territory, and to survive it anyway. Rusk: he would not comment offhand; he does not think it will happen, though none can guarantee it; it is in the realm of the insane, but the Mutual Security Treaty stands. Rusk does not draw Chiang out, expecting a call for a first strike on China''s nuclear plants. Chiang expects Mao and Lin Biao to win control and follow a militant policy dangerous to all.'
-      n: 'FRUS 1964–68, XXX, [doc. 224](https://history.state.gov/historicaldocuments/frus1964-68v30/d224). Made public: FRUS 1964–68, XXX (1998). Rusk''s telegram of Dec. 10. Names: Chiang Kai-shek, Rusk, Mao, Lin Biao.'
+      c: 'Chiang: Peking sees him as its enemy number one, and in the "past few days" he has feared a nuclear strike of "ten or twelve weapons" reducing Taiwan to ashes, reckoning Peking would expect perhaps no American retaliation, as bombing its own territory, and to survive it anyway. Chiang expects Mao and Lin Biao to win control and follow a militant policy dangerous to all.'
+      n: 'FRUS 1964–68, XXX, [doc. 224](https://history.state.gov/historicaldocuments/frus1964-68v30/d224). Made public: FRUS 1964–68, XXX (1998). Rusk''s telegram of Dec. 10. Names: Chiang Kai-shek, Mao, Lin Biao.'
       tags:
       - name:chiang-kai-shek
-      - name:rusk-dean
       - name:mao-zedong
       - name:lin-biao
+      part_of: cal.1966-12-07.taiwan
+- add:
+    entry:
+      id: cal.1966-12-07.taiwan-4
+      when: Dec. 7–9
+      date: '1966-12-07'
+      thread: taiwan
+      also:
+      - china
+      - china-nuclear
+      place: taipei
+      c: 'Rusk, answering Chiang''s fear of a nuclear strike: he would not comment offhand; he does not think it will happen, though none can guarantee it; it is in the realm of the insane, but the Mutual Security Treaty stands. Rusk does not draw Chiang out, expecting a call for a first strike on China''s nuclear plants.'
+      n: '[FRUS 1964–68, XXX, doc. 224](https://history.state.gov/historicaldocuments/frus1964-68v30/d224). Made public: FRUS 1964–68, XXX (1998). Rusk''s telegram of Dec. 10. Names: Rusk, Chiang Kai-shek.'
+      tags:
+      - name:rusk-dean
+      - name:chiang-kai-shek
       part_of: cal.1966-12-07.taiwan
 - add:
     entry:
@@ -812,7 +860,7 @@ ops:
       - vietnam
       place: washington
       c: 'Walt Rostow to Johnson on Black''s second Asian trip as Johnson''s representative (Laos to Japan, with Fowler at the Asian Development Bank''s inaugural governors'' meeting): high interest in regional cooperation and foreign capital and great hopes for the Bank; Asians want help to steady raw-material prices, open markets and cover exchange swings; Thailand, Indonesia and Malaysia watch U.S. acts on rubber and tin, and all resent curbs on their textiles. Black will also tell of a long conversation with Nasser.'
-      n: 'FRUS 1964–68, XXVII, [doc. 83](https://history.state.gov/historicaldocuments/frus1964-68v27/d83). Made public: FRUS 1964–68, XXVII (2000). Black''s written report to the President is dated Dec. 9 (n.2). To check: that report, NSF Country File, Vietnam, SEA Development Program, Vol. II, Johnson Library. Names: Walt Rostow, Johnson, Black, Fowler, Nasser.'
+      n: 'FRUS 1964–68, XXVII, [doc. 83](https://history.state.gov/historicaldocuments/frus1964-68v27/d83). Made public: FRUS 1964–68, XXVII (2000). Black''s written report to the President is dated Dec. 9 (n.2). To check: that report, NSF Country File, Vietnam, SEA Development Program, Vol. II, Johnson Library. See [[cal.1966-12-09.foreign-aid]] (Black''s report). Names: Walt Rostow, Johnson, Black, Fowler, Nasser.'
       tags:
       - name:rostow-walt-w
       - name:johnson-lyndon-b
@@ -878,11 +926,10 @@ ops:
       - vietnam
       - soviet-union
       place: algiers
-      c: 'Harriman in Algiers for three days: three hours and lunch with Bouteflika (direct, forceful, critical of U.S. Vietnam policy; non-alignment, against communism, but free to speak), franker than before, by Ambassador Jernegan; talks with Boumediene, who seemed a figurehead, and whom he pressed on Soviet arms: Boumediene objected hotly to being classed with Nasser, Iraq and Syria, Jernegan saying he had never seen him react so.'
-      n: 'FRUS 1964–68, XXIV, [doc. 31](https://history.state.gov/historicaldocuments/frus1964-68v24/d31). Made public: FRUS 1964–68, XXIV (1999). Harriman''s memorandum of Dec. 12. Check: the days of the visit. Names: Harriman, Bouteflika, Boumediene, Jernegan, Nasser.'
+      c: Harriman, in Algiers for three days, talks with Boumediene, who seems a figurehead; pressed on Soviet arms, Boumediene objects hotly to being classed with Nasser, Iraq and Syria, as Jernegan has never seen him react. Harriman finds him frank on policy, asserting independence of outside influence and set on development.
+      n: 'FRUS 1964–68, XXIV, [doc. 31](https://history.state.gov/historicaldocuments/frus1964-68v24/d31). Made public: FRUS 1964–68, XXIV (1999). Harriman''s memorandum of Dec. 12. See [[cal.1966-12-09.vietnam-diplomacy-2]] (Bouteflika). Check: the days of the visit. Names: Harriman, Boumediene, Jernegan, Nasser.'
       tags:
       - name:harriman-w-averell
-      - name:bouteflika-abdel-aziz
       - name:boumediene-houari
       - name:jernegan-john-d
       - name:nasser-gamal-abdel
@@ -907,26 +954,6 @@ ops:
       - cal.1966-12-12.africa-algeria-morocco
 - add:
     entry:
-      id: cal.1966-12-07.vietnam-marigold-6
-      when: Dec. 7
-      date: '1966-12-07'
-      thread: vietnam-marigold
-      also:
-      - comecon
-      - poland
-      place: warsaw
-      time_range:
-      - 1966-12-07T11:00Z
-      - 1966-12-07T17:00Z
-      time_band: afternoon
-      time_zone: Europe/Warsaw
-      c: 'Rapacki to Gronouski, Wednesday afternoon: raises the bombing of North Vietnam and implies the Poles may break off the effort.'
-      n: 'FRUS 1964–68, IV, [doc. 335](https://history.state.gov/historicaldocuments/frus1964-68v04/d335). Made public: FRUS 1964–68, IV (1998). Gronouski''s references on Dec. 9 ("the question you raised Wednesday"; "the threat to break off talks that was implied Dec 7"). To check: FRUS 1964–68, IV, doc. 332, Warsaw 1394. Names: Rapacki, Gronouski.'
-      tags:
-      - name:rapacki-adam
-      - name:gronouski-john-a
-- add:
-    entry:
       id: cal.1966-12-09.vietnam-marigold
       when: Dec. 9
       date: '1966-12-09'
@@ -947,7 +974,7 @@ ops:
       - name:lewandowski-janusz
       - name:lodge-henry-cabot
       follows:
-      - cal.1966-12-07.vietnam-marigold-6
+      - cal.1966-12-07.vietnam-marigold-2
 - add:
     entry:
       id: cal.1966-12-09.vietnam-marigold-2
@@ -1048,13 +1075,28 @@ ops:
       also:
       - vietnam-saigon
       place: saigon
-      c: 'Thiệu to Rusk: the Popular Forces cannot be paid at adequate levels, deal poorly with villagers, are harder to recruit and too few for all hamlets; he would arm villagers under 18 and over 45, a sort of Combat Youth; Lodge cites I Corps'' combined action teams. Defectors: 32,000 of 40,000 have gone home uncontrolled; progress is small while hardship, not appeal, drives them; offer jobs, keep them from reverting, and military pressure will raise defections; defections would rise if a strong government held 60–70 percent by 1968; Kỳ the same; Rusk suggests monthly reporting. Rusk stresses 1967 progress and reconciliation with Chieu Hoi, noting East European interest in amnesty in place of coalition; Kỳ seems to agree, plans not discussed. Rusk surmises a political design in Thiệu''s harking back to 1963.'
-      n: 'FRUS 1964–68, IV, [doc. 337](https://history.state.gov/historicaldocuments/frus1964-68v04/d337) (paras. 4–7). Made public: FRUS 1964–68, IV (1998). Names: Nguyễn Văn Thiệu, Nguyễn Cao Kỳ, Rusk, Lodge.'
+      c: 'Thiệu to Rusk: the Popular Forces cannot be paid at adequate levels, deal poorly with villagers, are harder to recruit and too few for all hamlets; he would arm villagers under 18 and over 45, a sort of Combat Youth; Lodge cites I Corps'' combined action teams.'
+      n: 'FRUS 1964–68, IV, [doc. 337](https://history.state.gov/historicaldocuments/frus1964-68v04/d337) (para. 4). Made public: FRUS 1964–68, IV (1998). Names: Nguyễn Văn Thiệu, Rusk, Lodge.'
+      tags:
+      - name:nguyen-van-thieu
+      - name:lodge-henry-cabot
+      - name:rusk-dean
+      part_of: cal.1966-12-09.vietnam-saigon
+- add:
+    entry:
+      id: cal.1966-12-09.vietnam-pacification-3
+      when: Dec. 9–11
+      date: '1966-12-09'
+      thread: vietnam-pacification
+      also:
+      - vietnam-saigon
+      place: saigon
+      c: 'Thiệu to Rusk on defectors: 32,000 of 40,000 have gone home uncontrolled; progress is small while hardship, not appeal, drives them; offer jobs, keep them from reverting, and military pressure will raise defections; defections would rise if a strong government held 60–70 percent by 1968; Kỳ the same; Rusk suggests monthly reporting. Rusk stresses 1967 progress and reconciliation with Chieu Hoi, noting East European interest in amnesty in place of coalition; Kỳ seems to agree, plans not discussed. Rusk surmises a political design in Thiệu''s harking back to 1963.'
+      n: '[FRUS 1964–68, IV, doc. 337](https://history.state.gov/historicaldocuments/frus1964-68v04/d337) (paras. 5–7). Made public: FRUS 1964–68, IV (1998). Names: Nguyễn Văn Thiệu, Nguyễn Cao Kỳ, Rusk.'
       tags:
       - name:nguyen-van-thieu
       - name:nguyen-cao-ky
       - name:rusk-dean
-      - name:lodge-henry-cabot
       part_of: cal.1966-12-09.vietnam-saigon
 - add:
     entry:
@@ -1064,7 +1106,7 @@ ops:
       thread: vietnam-saigon
       place: saigon
       c: 'Thiệu (Kỳ agreeing) on the war''s end: Ho may hope for victory until 1968; if the U.S. holds firm he may then fade out, say infiltration has stopped and pull divisions to get the U.S. out, leaving years of low conflict, more subversives or a bid for coalition or a "pink" Assembly. South Vietnam must not cut forces sharply as in 1954, though unable to keep them at full strength; veterans should get civilian jobs. Rusk: a long transition; U.S. forces leave if the Manila conditions are met but help reconstruction; no sharp cut until Hanoi''s attitude is clear.'
-      n: 'FRUS 1964–68, IV, [doc. 337](https://history.state.gov/historicaldocuments/frus1964-68v04/d337) (paras. 8–10). Made public: FRUS 1964–68, IV (1998). Names: Nguyễn Văn Thiệu, Nguyễn Cao Kỳ, Rusk, Hồ Chí Minh.'
+      n: 'FRUS 1964–68, IV, [doc. 337](https://history.state.gov/historicaldocuments/frus1964-68v04/d337) (para. 8). Made public: FRUS 1964–68, IV (1998). Names: Nguyễn Văn Thiệu, Nguyễn Cao Kỳ, Rusk, Hồ Chí Minh.'
       tags:
       - name:nguyen-van-thieu
       - name:nguyen-cao-ky
@@ -1082,7 +1124,7 @@ ops:
       - soviet-union
       place: saigon
       c: 'Rusk to Thiệu: no sign from Hanoi, none of what would follow a bombing halt. Kosygin in Paris added little, but U.S.–Soviet relations are not stymied (air and space agreements), and the Bucharest reference to Geneva matters; Moscow and East Europe would accept Geneva but, perhaps for Peking, do not press Hanoi. Rusk warns Kỳ against betrayal in the Christmas truce and holds firm on bombing; Kỳ calls peace talk futile, a Communist game bad for morale, and welcomes the firm stands of Honolulu, Manila and now.'
-      n: 'FRUS 1964–68, IV, [doc. 337](https://history.state.gov/historicaldocuments/frus1964-68v04/d337) (paras. 11–14). Made public: FRUS 1964–68, IV (1998). Rusk''s telegram of Dec. 11. Names: Rusk, Nguyễn Văn Thiệu, Nguyễn Cao Kỳ, Kosygin.'
+      n: 'FRUS 1964–68, IV, [doc. 337](https://history.state.gov/historicaldocuments/frus1964-68v04/d337) (paras. 11–12). Made public: FRUS 1964–68, IV (1998). Rusk''s telegram of Dec. 11. Names: Rusk, Nguyễn Văn Thiệu, Nguyễn Cao Kỳ, Kosygin.'
       tags:
       - name:rusk-dean
       - name:nguyen-van-thieu
@@ -1122,6 +1164,7 @@ ops:
       - name:nguyen-bao-tri
       - name:nguyen-van-thieu
       - name:nguyen-cao-ky
+      - ok:name-untagged
 - add:
     entry:
       id: cal.1966-12-12.vietnam-pacification-2
@@ -1276,15 +1319,31 @@ ops:
       - jordan
       - israel
       place: amman
-      c: 'Hussein gives three courses if refused: turn East, which he will not do (it would take another ruler); fight all his enemies at once, though he does not care about his own fate, the deck is stacked and he may not doom the loyal; or, best, make the West Bank a "military directorate," call on the Arab states and PLO to garrison it, keep a pro-rata Jordanian force and withdraw the rest to make a redoubt of the East Bank, announced not offered, "one last chance to serve my cause." Prime Minister Tell sees it as calling a bluff; Hussein means it, judging things worse than Tell does; Israel might act, a chance all Arabs must take; the status quo cannot last if Washington says no. Burns: a Palestine entity is not new to him; he turned one over last summer in political terms.'
-      n: 'FRUS 1964–68, XVIII, [doc. 362](https://history.state.gov/historicaldocuments/frus1964-68v18/d362) (paras. 7–10, 14). Made public: FRUS 1964–68, XVIII (2000). Names: Hussein, Burns, Tell.'
+      c: 'Hussein gives three courses if refused: turn East, which he will not do (it would take another ruler); fight all his enemies at once, though he does not care about his own fate, the deck is stacked and he may not doom the loyal; or, best, make the West Bank a "military directorate," call on the Arab states and PLO to garrison it, keep a pro-rata Jordanian force and withdraw the rest to make a redoubt of the East Bank, announced not offered, "one last chance to serve my cause."'
+      n: 'FRUS 1964–68, XVIII, [doc. 362](https://history.state.gov/historicaldocuments/frus1964-68v18/d362) (paras. 7–10). Made public: FRUS 1964–68, XVIII (2000). Names: Hussein, Burns.'
+      tags:
+      - name:hussein-ibn-talal
+      - name:burns-findley-jr
+      part_of: cal.1966-12-10.middle-east-samu
+      follows:
+      - cal.1966-12-10.middle-east-samu-7
+- add:
+    entry:
+      id: cal.1966-12-10.middle-east-samu-8
+      when: Dec. 10
+      date: '1966-12-10'
+      thread: middle-east-samu
+      also:
+      - jordan
+      - israel
+      place: amman
+      c: 'On the "military directorate", Hussein to Burns: Prime Minister Tell sees it as calling a bluff; Hussein means it, judging things worse than Tell does; Israel might act, a chance all Arabs must take; the status quo cannot last if Washington says no. Burns: a Palestine entity is not new to Hussein, who turned one over last summer in political terms.'
+      n: '[FRUS 1964–68, XVIII, doc. 362](https://history.state.gov/historicaldocuments/frus1964-68v18/d362) (paras. 10, 14). Made public: FRUS 1964–68, XVIII (2000). Names: Hussein, Burns, Tell.'
       tags:
       - name:hussein-ibn-talal
       - name:burns-findley-jr
       - name:tell-wasfi
       part_of: cal.1966-12-10.middle-east-samu
-      follows:
-      - cal.1966-12-10.middle-east-samu-7
 - add:
     entry:
       id: cal.1966-12-10.middle-east-samu-3
@@ -1294,11 +1353,9 @@ ops:
       also:
       - jordan
       - israel
-      - saudi-arabia
-      - iraq
       place: amman
-      c: 'Burns: the King suspects U.S. motives, put out that no answer came in Khammash''s first week, thinks Washington too tied to Israel to answer and unaware of the danger from those who would replace or liquidate Jordan; take him at his word on Wednesday. Asked, Hussein supposes he might still head off the Arab troops if the U.S. answers, and dislikes the instructions he sent to Cairo. Burns cannot say what would satisfy, Washington being better placed to probe Khammash, but thinks the package he urged on Dec. 6 is the least, perhaps less than Khammash and the King expect, and relays the King''s wish that his views reach the President. Rostow, sending Johnson a copy: he will want to read "this rather ominous cable."'
-      n: 'FRUS 1964–68, XVIII, [doc. 362](https://history.state.gov/historicaldocuments/frus1964-68v18/d362) (paras. 6, 11–13, 15). Made public: FRUS 1964–68, XVIII (2000). Burns''s comment in telegram 1456, 1320Z Dec. 11; Rostow''s covering memorandum, Johnson Library (n.1). The package: [[cal.1966-12-06.middle-east-samu]]. Names: Burns, Hussein, Khammash, Johnson, Walt Rostow.'
+      c: 'Burns: the King suspects U.S. motives, put out that no answer came in Khammash''s first week, thinks Washington too tied to Israel to answer and unaware of the danger from those who would replace or liquidate Jordan; take him at his word on Wednesday. Burns cannot say what would satisfy, Washington being better placed to probe Khammash, but thinks the package he urged on Dec. 6 is the least, perhaps less than Khammash and the King expect, and relays the King''s wish that his views reach the President. Rostow, sending Johnson a copy: he will want to read "this rather ominous cable."'
+      n: 'FRUS 1964–68, XVIII, [doc. 362](https://history.state.gov/historicaldocuments/frus1964-68v18/d362) (paras. 11–13, 15). Made public: FRUS 1964–68, XVIII (2000). Burns''s comment in telegram 1456, 1320Z Dec. 11; Rostow''s covering memorandum, Johnson Library (n.1). The package: [[cal.1966-12-06.middle-east-samu]]. Names: Burns, Hussein, Khammash, Johnson, Walt Rostow.'
       tags:
       - name:burns-findley-jr
       - name:hussein-ibn-talal
@@ -1308,6 +1365,23 @@ ops:
       part_of: cal.1966-12-10.middle-east-samu
       follows:
       - cal.1966-12-10.middle-east-samu-2
+- add:
+    entry:
+      id: cal.1966-12-10.middle-east-samu-9
+      when: Dec. 10
+      date: '1966-12-10'
+      thread: middle-east-samu
+      also:
+      - jordan
+      - saudi-arabia
+      - iraq
+      place: amman
+      c: Asked by Burns, Hussein supposes he might still head off the Saudi and Iraqi troops if the U.S. answers his request, and says he dislikes the instructions he had to send to Cairo.
+      n: '[FRUS 1964–68, XVIII, doc. 362](https://history.state.gov/historicaldocuments/frus1964-68v18/d362) (para. 6). Made public: FRUS 1964–68, XVIII (2000). Names: Hussein, Burns.'
+      tags:
+      - name:hussein-ibn-talal
+      - name:burns-findley-jr
+      part_of: cal.1966-12-10.middle-east-samu
 - add:
     entry:
       id: cal.1966-12-10.middle-east-samu-4
@@ -1358,16 +1432,34 @@ ops:
       - israel
       - defense
       place: washington
-      c: 'Walt Rostow to Johnson: Hussein''s $200 million request can''t be met and would ruin Jordan''s economy. McNamara''s small package for army morale adds $4.7 million to $3.5 million in FY 1967 aid: pay, mobility, organization, not bigger forces. A start on tough talks over all aid, perhaps giving a little, after former Ambassador Macomber tries to talk Hussein back to reason. McNamara to give it to Khammash Tuesday; then brief Congress and tell Israel once Jordan is told; Israel''s concerns are weighed, though its raid made the mess (the Chiefs: no effect on the balance). Rostow recommends approval; Johnson marks neither box but writes: "Check this out thru UN & Goldberg." McNamara had approved the material on Dec. 9.'
-      n: 'FRUS 1964–68, XVIII, [doc. 361](https://history.state.gov/historicaldocuments/frus1964-68v18/d361). Made public: FRUS 1964–68, XVIII (2000). Apparently drafted by Wriggins. To check: Hoopes to McNamara, Dec. 9, RG 330, FRC 70 A 6648 (n.2). Names: Walt Rostow, Johnson, McNamara, Katzenbach, Macomber, Khammash, Hussein.'
+      c: 'Walt Rostow to Johnson: Hussein''s $200 million request can''t be met and would ruin Jordan''s economy. McNamara''s small package for army morale adds $4.7 million to $3.5 million in FY 1967 aid: pay, mobility, organization, not bigger forces. A start on tough talks over all aid, perhaps giving a little, after former Ambassador Macomber tries to talk Hussein back to reason.'
+      n: 'FRUS 1964–68, XVIII, [doc. 361](https://history.state.gov/historicaldocuments/frus1964-68v18/d361). Made public: FRUS 1964–68, XVIII (2000). Apparently drafted by Wriggins. To check: Hoopes to McNamara, Dec. 9, RG 330, FRC 70 A 6648 (n.2). Names: Walt Rostow, Johnson, McNamara, Macomber, Hussein.'
       tags:
       - name:rostow-walt-w
       - name:johnson-lyndon-b
       - name:mcnamara-robert-s
-      - name:katzenbach-nicholas
       - name:macomber-william-b-jr
-      - name:khammash-amer
       - name:hussein-ibn-talal
+- add:
+    entry:
+      id: cal.1966-12-10.middle-east-samu-10
+      when: Dec. 10
+      date: '1966-12-10'
+      thread: middle-east-samu
+      also:
+      - jordan
+      - israel
+      - defense
+      place: washington
+      c: 'Walt Rostow to Johnson on the Jordan package: McNamara to give it to Khammash Tuesday; then brief Congress and tell Israel once Jordan is told; Israel''s concerns are weighed, though its raid made the mess (the Chiefs: no effect on the balance). Rostow recommends approval; Johnson marks neither box but writes: "Check this out thru UN & Goldberg." McNamara had approved the material on Dec. 9.'
+      n: '[FRUS 1964–68, XVIII, doc. 361](https://history.state.gov/historicaldocuments/frus1964-68v18/d361). Made public: FRUS 1964–68, XVIII (2000). Names: Walt Rostow, Johnson, McNamara, Khammash, Goldberg.'
+      tags:
+      - name:rostow-walt-w
+      - name:johnson-lyndon-b
+      - name:mcnamara-robert-s
+      - name:khammash-amer
+      - name:goldberg-arthur-j
+      part_of: cal.1966-12-10.middle-east-samu-5
 - add:
     entry:
       id: cal.1966-12-10.middle-east-samu-6
@@ -1563,10 +1655,22 @@ ops:
       date: '1966-12-09'
       thread: vietnam-saigon
       place: saigon
-      c: 'On the constitution Thiệu tells Rusk the Directorate still holds to Article 20 but hopes amendment rules will not be much used; the Assembly is progressing on an executive form nearly agreed, at least half its members able, few extremists, sharing responsibility with the Directorate, and the military mean to give up power. Rusk urges a smooth transition and asks of local councils. Local elections are due soon. Kỳ: most favor a strong President and Prime Minister on the Korean model; finished by end of February, elections within six months, big turnout vital; the constitution means little to common people, but the political process matters for unity and the world''s view, and one unifying leader most.'
-      n: 'FRUS 1964–68, IV, [doc. 337](https://history.state.gov/historicaldocuments/frus1964-68v04/d337) (paras. 9–10). Made public: FRUS 1964–68, IV (1998). Rusk''s telegram of Dec. 11. Names: Nguyễn Văn Thiệu, Nguyễn Cao Kỳ, Rusk.'
+      c: On the constitution Thiệu tells Rusk the Directorate still holds to Article 20 but hopes amendment rules will not be much used; the Assembly is progressing on an executive form nearly agreed, at least half its members able, few extremists, sharing responsibility with the Directorate, and the military mean to give up power. Rusk urges a smooth transition and asks of local councils. Local elections are due soon.
+      n: 'FRUS 1964–68, IV, [doc. 337](https://history.state.gov/historicaldocuments/frus1964-68v04/d337) (paras. 9–10). Made public: FRUS 1964–68, IV (1998). Rusk''s telegram of Dec. 11. Names: Nguyễn Văn Thiệu, Rusk.'
       tags:
       - name:nguyen-van-thieu
+      - name:rusk-dean
+      part_of: cal.1966-12-09.vietnam-saigon
+- add:
+    entry:
+      id: cal.1966-12-09.vietnam-saigon-5
+      when: Dec. 9–11
+      date: '1966-12-09'
+      thread: vietnam-saigon
+      place: saigon
+      c: 'Kỳ to Rusk on the constitution: most favor a strong President and Prime Minister on the Korean model; finished by end of February, elections within six months, big turnout vital; the constitution means little to common people, but the political process matters for unity and the world''s view, and one unifying leader most.'
+      n: '[FRUS 1964–68, IV, doc. 337](https://history.state.gov/historicaldocuments/frus1964-68v04/d337) (paras. 9–10). Made public: FRUS 1964–68, IV (1998). Rusk''s telegram of Dec. 11. Names: Nguyễn Cao Kỳ, Rusk.'
+      tags:
       - name:nguyen-cao-ky
       - name:rusk-dean
       part_of: cal.1966-12-09.vietnam-saigon
@@ -1648,6 +1752,7 @@ ops:
       - name:nguyen-van-thieu
       - name:nguyen-cao-ky
       - name:rusk-dean
+      part_of: cal.1966-12-09.vietnam-saigon
 - add:
     entry:
       id: cal.1966-12-10.middle-east-samu-7
@@ -1695,3 +1800,27 @@ ops:
     after: end
     words: Walt Rostow, in December 1966, gives the terms of U.S. military sales to Malaysia that year as 3 percent over ten years.
     text: '[FRUS 1964–68, XXVI, doc. 277](https://history.state.gov/historicaldocuments/frus1964-68v26/d277)'
+- cite:
+    id: cal.1966-12-06.defense-abm
+    item: '[FRUS 1964–68, X, doc. 152](https://history.state.gov/historicaldocuments/frus1964-68v10/d152) (Thompson to Rusk, Dec. 8: the talk overlapped McNamara''s question of the Soviet reaction; he reported it next day)'
+    'on': Thompson and Dobrynin at lunch, Thompson raising ABMs.
+- add-words:
+    id: cal.1966-11-17.defense
+    after: end
+    words: By Katzenbach's reply of Dec. 8, McNamara's letter to State with the draft suggests talking over the issues left.
+    item: '[FRUS 1964–68, X, doc. 153](https://history.state.gov/historicaldocuments/frus1964-68v10/d153)'
+- cite:
+    id: cal.1966-12-07.vietnam-marigold-2
+    item: '[FRUS 1964–68, IV, doc. 335](https://history.state.gov/historicaldocuments/frus1964-68v04/d335) (Gronouski''s references of Dec. 9 to Wednesday''s bombing question and the implied threat to break off)'
+    'on': Poland cannot go on in its role unless convinced the bombing has been or will be ended
+- add-words:
+    id: cal.1966-12-09.vietnam-diplomacy-2
+    after: end
+    words: 'Then lunch. Harriman is more impressed than he expected: Bouteflika forceful, more direct than before by Ambassador Jernegan''s account, critical of U.S. policy on Vietnam but taking criticism in return; non-aligned and claiming to oppose communism, but holding Algeria free to speak.'
+    item: '[FRUS 1964–68, XXIV, doc. 31](https://history.state.gov/historicaldocuments/frus1964-68v24/d31)'
+- names:
+    id: cal.1966-12-09.vietnam-diplomacy-2
+    add:
+    - Jernegan
+    tags:
+    - name:jernegan-john-d
