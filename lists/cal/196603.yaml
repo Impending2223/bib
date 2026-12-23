@@ -2166,8 +2166,13 @@ entries:
     place: washington
     thread: israel
     also: [conservation]
-    c: The State Department, the Atomic Energy Commission, the Interior Department and Israel's government announce completion of the joint study for a proposed desalting plant in Israel.
-    n: '[FRUS 1964–68, XXXIV, doc. 146](https://history.state.gov/historicaldocuments/frus1964-68v34/d146) (n.2). To check: American Foreign Policy: Current Documents, 1966, 539–54 (cited by FRUS 1964–68, XXXIV, doc. 146 n.2). Check: the place.'
+    c: 'The State Department, the Atomic Energy Commission, the Interior Department and Israel''s government announce completion of the joint study for a proposed desalting plant in Israel.{1} The study: for 200 MW and 100 million gallons of water a day, nuclear steam beats a fossil-fueled source; its 28.6 cents per 1,000 gallons leaves out transmission, conveyance and land.{2}'
+    n: '[FRUS 1964–68, XXXIV, doc. 149](https://history.state.gov/historicaldocuments/frus1964-68v34/d149). [FRUS 1964–68, XXXIV, doc. 146](https://history.state.gov/historicaldocuments/frus1964-68v34/d146) (n.2). Check: FRUS 1964–68, XXXIV, doc. 149, puts the study''s completion in late March 1966. To check: American Foreign Policy: Current Documents, 1966, 539–54 (cited by FRUS 1964–68, XXXIV, doc. 146 n.2). Check: the place.'
+    src:
+      c: c9e2c2c9
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v34/d146: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v34/d149: 2'
   - id: cal.1966-03-07.transition-and-staff
     when: Mar. 7
     date: '1966-03-07'
@@ -6081,6 +6086,14 @@ entries:
     c: 'Leddy warns against any impression of a triumvirate or quadrumvirate and asks whether Ministers would take up the issues in June or earlier; Rusk thinks some cannot wait, but opposes a ministerial meeting before June. Bendall: the powers must choose between excluding France and easing its fullest association; Ball would avoid French bilateral arrangements; Leddy names NADGE, Dean security. London will study and hopes to exchange notes soon.'
     n: '[FRUS 1964–68, XIII, doc. 145](https://history.state.gov/historicaldocuments/frus1964-68v13/d145). Made public: FRUS 1964–68, XIII (1995). Names: Leddy, Rusk, Bendall, Ball, Dean.'
     tags: [name:leddy-john-m, name:rusk-dean, name:david-bendall, name:ball-george-w, name:dean-patrick]
+  - id: cal.1966-03-17.israel
+    when: Mar. 17
+    date: '1966-03-17'
+    place: washington
+    thread: israel
+    c: Udall and Ramey report the desalting study to Johnson by memorandum.
+    n: '[FRUS 1964–68, XXXIV, doc. 149](https://history.state.gov/historicaldocuments/frus1964-68v34/d149) (the study''s quotations cited to their memorandum). Made public: FRUS 1964–68, XXXIV (1999). To check: Udall and Ramey to the President, Mar. 17, 1966, RG 59, Central Files 1964–66, E 11–3 (cited by FRUS 1964–68, XXXIV, doc. 149). Names: Udall, Ramey, Johnson. Check: the place.'
+    tags: [name:udall-stewart-l, name:ramey-james-t, name:johnson-lyndon-b]
   - id: cal.1966-03-18.europe-and-the-alliance-france
     when: Mar. 18
     date: '1966-03-18'
@@ -8242,6 +8255,14 @@ entries:
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v21/d396: 1, 2'
     tags: [name:eilts-hermann-f, name:faisal-ibn-abd-al-aziz-al-saud, name:nasser-gamal-abdel]
+  - id: cal.1966-03-23.israel
+    when: Mar. 23
+    date: '1966-03-23'
+    place: washington
+    thread: israel
+    c: Pollack advises Rusk to send the desalting report to the White House without the Department's approval, given "a host of political, economic, and financial considerations."
+    n: '[FRUS 1964–68, XXXIV, doc. 149](https://history.state.gov/historicaldocuments/frus1964-68v34/d149). Made public: FRUS 1964–68, XXXIV (1999). To check: Pollack to Rusk, Mar. 23, 1966 (cited by FRUS 1964–68, XXXIV, doc. 149). Names: Pollack, Rusk. Check: the place.'
+    tags: [name:pollack-herman, name:rusk-dean]
   - id: cal.1966-03-24.court
     when: Mar. 24
     date: '1966-03-24'
@@ -10185,6 +10206,21 @@ entries:
     c: 'A *People''s Daily* observer: the "blasts of good will" from Washington, while U.S. imperialism concentrates its aggression on China, are absurd; "without isolation" and "more contact" are only pretenses for intensifying containment.'
     n: '[FRUS 1964–68, XXX, doc. 153](https://history.state.gov/historicaldocuments/frus1964-68v30/d153) (paragraph 11, as State''s guidance quotes it). To check: [[w.renmin-ribao]], Mar. 29, 1966.'
     tags: [polity:prc, polity:us]
+  - id: cal.1966-03-29.israel
+    when: Mar. 29
+    date: '1966-03-29'
+    place: washington
+    thread: israel
+    follows:
+      - cal.1966-03-23.israel
+    c: Rusk transmits the desalting report to the White House.
+    n: '[FRUS 1964–68, XXXIV, doc. 149](https://history.state.gov/historicaldocuments/frus1964-68v34/d149). Made public: FRUS 1964–68, XXXIV (1999). Names: Rusk. Check: the place.'
+    tags: [name:rusk-dean]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1966-03-29.india-and-china-food
+        from: frus-1966-05-6-sonnet
   - id: cal.1966-03-30.state-and-city-finance-md
     when: Mar. 30
     date: '1966-03-30'
