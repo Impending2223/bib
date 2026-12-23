@@ -1,6 +1,6 @@
 # Batch 18 and *CQ Weekly* from November 1963: the runs
 
-Kept by the fifth reading session (branch `claude/readings-5-from-2026-12-22`). Two readers a run (S11), then one merger. The books, with Drive ids, are in `archive/briefs/batch18-nixon-1968.md`; the *CQ* files in `notes/proposals/drive-reading-plan.tsv`. Printed page = PDF page less the offset.
+Kept by the fifth reading session (branch `claude/readings-5-from-2026-12-22`). Two readers a run (S11), then one merger. The books, with Drive ids, are in `archive/briefs/batch18-nixon-1968.md`; the *CQ* files in `notes/proposals/drive-reading-plan.tsv`. Printed page = PDF page less the offset. The batch reads each book to the inauguration, Jan. 20, 1969 (the owner, Nov. 14); a later unit on the pages read, to Jan. 19, 1970, is told (C3).
 
 ## Batch 18, in order
 
@@ -10,8 +10,8 @@ b18-ambrose-1 | `w.ambrose-nixon-1987` | 535-674 (1960-62) | 20 | reading
 b18-buchanan-1 | `w.buchanan-greatest-comeback` | 1-161 | 12, 20, 28 by place | reading
 b18-buchanan-2 | same | 162-288 | |
 b18-buchanan-3 | same | 289-end, with the postscript and appendix | |
-b18-witcover-res-1 | `w.witcover-resurrection-of-richard-nixon` | 13-121 | 4 |
-b18-witcover-res-2 | same | 122-254 | 4 |
+b18-witcover-res-1 | `w.witcover-resurrection-of-richard-nixon` | 13-82 | 4 | reading
+b18-witcover-res-2 | same | 83-254, in two or three runs | 4 |
 b18-witcover-res-3 | same | 255-360 | 4 | reading
 b18-witcover-res-4 | same | 361-466 | 4 |
 b18-ambrose-2 | `w.ambrose-nixon`, vol. 2 | 11-132 (1963-67) | 20 |
