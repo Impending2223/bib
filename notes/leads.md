@@ -3476,3 +3476,13 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 ### Names not settled
 - "Colonel Lam" (I, doc. 20): FRUS's editors take him to be Lâm Văn Phát: `cal.1964-01-29.vietnam-saigon-3`.
 - "Wang" at Warsaw (XXX, doc. 10), "Wilson" at Saigon (I, doc. 20), "Richard Murphy" (XXI, doc. 222), "Assistant Secretary Johnson" (VIII, doc. 2): `cal.1964-01-29.china`, `cal.1964-01-30.vietnam-saigon`, `cal.1964-01-20.middle-east`, `cal.1964-03-30.economy`.
+
+## FRUS Oct. 22-25, 1961 (frus-1961-10-8, Sonnet and Haiku readers, merged Dec. 23, 2026)
+
+### Sources not reached
+- The telegrams, memoranda and letters FRUS cites and no run has read are behind "To check:" in their entries and in the witness registry.
+
+### Names not settled
+- Libya's Prime Minister, not named (XXI, doc. 93): `cal.1961-10-20.africa`.
+- "Deputy Fleiderer" (XIV, doc. 188): `cal.1961-10-24.berlin-and-vienna-4`.
+- The U.S. political adviser at Berlin, not named (XIV, doc. 192): `cal.1961-10-17.berlin-and-vienna-2`.
