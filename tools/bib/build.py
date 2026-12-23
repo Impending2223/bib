@@ -21,6 +21,7 @@ from . import permalink
 from . import conventions
 from . import oilworld
 from . import religion
+from . import scores
 from . import budgets
 from . import bills
 from . import appropriations
@@ -1814,6 +1815,7 @@ def _run(series, which=None, state=None):
                 page = legislatures.inject(page, series)
                 page = oilworld.inject(page, series)
                 page = religion.inject(page, series)
+                page = scores.inject(page, series)
                 page = statefin.inject(page, series)
                 page = budgets.inject(page, series)
                 page = bills.inject(page, series)
