@@ -3422,3 +3422,11 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - The Washington Assessment Team's report on Central America (XII, doc. 84 n.2, not found): `cal.1961-04.latin-america-2`.
 ### Names not settled
 - "Moore of Wilson Packing Co.", de la Torre (XII, doc. 173) and Sengier (XX, doc. 125): first names not given; `cal.1961-09-26.latin-america-2`, `cal.1961-09-27.latin-america-3`, `cal.1961-09-27.congo`.
+## FRUS reading list 1963-05-1 (frus-1963-05-1, merged Dec. 23, 2026)
+- Vietnam: the reaction of Phillips and his staff to the agreement on control of counterinsurgency financing (III, doc. 101 n.5, pointed to by doc. 102 n.3); not in this list. cal.1963-05-01.vietnam-pacification.
+- Vietnam: the regional reports attached to Phillips's memorandum, not found (III, doc. 102 n.2; Hoover Institution, Lansdale Papers).
+- China: NIE 13-63's Discussion and annexes, not printed; the text of SNIE 13-2-63 (FRUS 1961–63, VIII). cal.1963-05-01.china, cal.1963-07-24.china-nuclear.
+- Africa: the body of the Defense paper on Africa and any record of the Georgetown discussion of May 25, 1963. cal.1963.africa-8.
+- Guinea: Sékou Touré's letter to Kennedy (XXI, doc. 266). cal.1963-05-01.guinea.
+- White House: the other items of the staff meeting of May 1 and of the Special Group (CI) of May 2 (National Defense University, Taylor Papers; Special Group files, Lot 68 D 51).
+- Trade: Rey's time as a Belgian minister (IX, doc. 275, which calls Rey a former Minister).
