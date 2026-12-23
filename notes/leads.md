@@ -2828,3 +2828,9 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - Jacques Tauraa and Gaston Flosse (French Polynesia): for the people register's next pass.
 - The gazetteer's rows for French territories (Djibouti, Nouméa, Papeete, Pirae, Taravao, Port-Vila) carry `in: fr`; the territory parents in `sources/polities.yaml` are for the session.
 
+## Documents diplomatiques français 1960, tome I, nos. 1-42 (ddf-1960-1a, merged Dec. 23, 2026)
+
+- `cal.1960-01-21.africa-7`: the day of the Ladgham talk (the Tunisian note of Jan. 28 gives Jan. 21, Boegner Jan. 22); look in Tunisian records.
+- `cal.1960-01.africa-algeria-morocco-2`: the day of Massu's and Challe's denials; *Le Monde*, Jan. 19-20, 1960.
+- `cal.1960-01-13.africa-algeria-morocco-2`: the Libyan prime minister's name; not in the pages read.
+
