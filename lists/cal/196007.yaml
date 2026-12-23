@@ -1112,12 +1112,13 @@ entries:
     cut_from:
       '2': '1'
       '3': '1'
-    n: '[[w.cq-weekly-report]], July 15, 1960, 1255; [[w.cq-weekly-report]], Sept. 2, 1960, 1504.'
+    n: '[[w.cq-weekly-report]], July 15, 1960, 1255; [[w.cq-weekly-report]], Sept. 2, 1960, 1504. [[w.cq-weekly-report]], Sept. 16, 1960, 1576.'
     src:
       c: 8984c742
       rows:
         - 'w.cq-weekly-report July 15, 1960, 1255: 2, 3'
         - 'w.cq-weekly-report Sept. 2, 1960, 1504: 2'
+        - 'w.cq-weekly-report Sept. 16, 1960, 1576: date'
   - id: cal.1960-07-01.consumers
     when: July 1
     date: '1960-07-01'
@@ -1485,7 +1486,7 @@ entries:
     cut_from:
       '3': '1'
       '4': '1'
-    n: 'Russell Baker, "Congress Recess Delayed by Fight over Cuba Sugar," [*New York Times*, July 3, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/03/issue.html), at 1, 20. [[w.cq-weekly-report]], July 8, 1960, 1182; [[w.cq-weekly-report]], July 8, 1960, 1181; [[w.cq-weekly-report]], July 8, 1960, 1219; [[w.cq-weekly-report]], Sept. 2, 1960, 1504. Check: CQ''s Boxscore (July 29, 1960, inside cover) gives July 1 for the Senate report on H.R. 12311. Check: CQ, 1504, gives the Senate committee''s report as July 1. To check: 106 Cong. Rec. (1960), the day''s pages. Reply: [[cal.1960-07-02.cuba-2]]. See [[cal.1960-06-29.cuba]].'
+    n: 'Russell Baker, "Congress Recess Delayed by Fight over Cuba Sugar," [*New York Times*, July 3, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/03/issue.html), at 1, 20. [[w.cq-weekly-report]], July 8, 1960, 1182; [[w.cq-weekly-report]], July 8, 1960, 1181; [[w.cq-weekly-report]], July 8, 1960, 1219; [[w.cq-weekly-report]], Sept. 2, 1960, 1504. [[w.cq-weekly-report]], Sept. 16, 1960, 1576. Check: CQ''s Boxscore (July 29, 1960, inside cover) gives July 1 for the Senate report on H.R. 12311. Check: CQ, 1504, gives the Senate committee''s report as July 1. Check: CQ''s Boxscore, p. 1576, dates the Senate committee''s report of H.R. 12311 July 1. To check: 106 Cong. Rec. (1960), the day''s pages. Reply: [[cal.1960-07-02.cuba-2]]. See [[cal.1960-06-29.cuba]].'
     src:
       c: ab2645a9
       rows:
@@ -1494,6 +1495,7 @@ entries:
         - 'w.cq-weekly-report July 8, 1960, 1182: 2, 5'
         - 'w.cq-weekly-report July 8, 1960, 1219: 6'
         - 'w.cq-weekly-report Sept. 2, 1960, 1504: date'
+        - 'w.cq-weekly-report Sept. 16, 1960, 1576: date'
     tags: [a:polity:cu]
   - id: cal.1960-07-02.cuba-2
     when: July 2
@@ -1519,8 +1521,17 @@ entries:
     place: washington
     thread: confirmations
     also: [civil-rights-the-executive]
-    c: Senate confirms Robert S. Rankin, of Duke, to the Civil Rights Commission, over Southern noes; Winthrop G. Brown ambassador to Laos, Andrew G. Lynch to the Somali Republic, Clare H. Timberlake to the Congo; Jacob Mishler and Frederick W. Kaess district judges; Edward C. Sweeney to the Subversive Activities Control Board; Carl J. Stephens general counsel of Agriculture. Earlier, 247 postmasters.
-    n: '"Rights'' Board Aide Approved by Senate," [*New York Times*, July 3, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/03/issue.html). To check: Senate Executive Journal (1960). The time: evening. Names: Brown.'
+    c: Senate confirms Robert S. Rankin, of Duke, to the Civil Rights Commission, over Southern noes; Winthrop G. Brown ambassador to Laos, Andrew G. Lynch to the Somali Republic, Clare H. Timberlake to the Congo; Jacob Mishler and Frederick W. Kaess district judges;{2} Edward C. Sweeney to the Subversive Activities Control Board;{3} Carl J. Stephens general counsel of Agriculture. Earlier, 247 postmasters.{4}
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '"Rights'' Board Aide Approved by Senate," [*New York Times*, July 3, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/03/issue.html). [[w.cq-weekly-report]], Sept. 16, 1960, 1593. Check: CQ, p. 1593, lists Robert S. Rankin''s July 2 confirmation as a reappointment to the Subversive Activities Control Board, not the Civil Rights Commission. To check: Senate Executive Journal (1960). The time: evening. Names: Brown.'
+    src:
+      c: 5f4b0eb8
+      rows:
+        - 'https://timesmachine.nytimes.com/timesmachine/1960/07/03/issue.html: 2, 3, 4'
+        - 'w.cq-weekly-report Sept. 16, 1960, 1593: 3'
     tags: [ok:name-untagged, name:brown-winthrop-g, polity:so, polity:zr, a:polity:la, a:polity:zr]
     time_range:
       - 1960-07-02T23:00Z
@@ -18291,13 +18302,14 @@ entries:
     follows:
       - cal.1960-07-01.conservation
     c: H.R. 7634, the rivers and harbors bill, signed.{1} A $1.4 million water-projects authorization, like bills he vetoed in 1956 and 1958.{2} It is Pub. L. 86-645.{3}
-    n: '[[w.cq-weekly-report]], July 15, 1960, 1224; [[w.cq-weekly-report]], July 15, 1960, 1252; [[w.cq-weekly-report]], Sept. 2, 1960, 1504. CQ''s Boxscore gives the day. The table''s page is unnumbered; 1224 by the run. Check: the place. Check: CQ (1252) prints ''$1.4-million''; H.R. 7634 as cleared is $1,441,194,300 ([[cal.1960-07-01.conservation]]). The order: after [[cal.1960-07-01.conservation]], [[w.cq-weekly-report]], July 15, 1960, 1252 (the signing of H.R. 7634 after it cleared).'
+    n: '[[w.cq-weekly-report]], July 15, 1960, 1224; [[w.cq-weekly-report]], July 15, 1960, 1252; [[w.cq-weekly-report]], Sept. 2, 1960, 1504. CQ''s Boxscore gives the day. The table''s page is unnumbered; 1224 by the run. [[w.cq-weekly-report]], Sept. 16, 1960, 1576. Check: the place. Check: CQ (1252) prints ''$1.4-million''; H.R. 7634 as cleared is $1,441,194,300 ([[cal.1960-07-01.conservation]]). The order: after [[cal.1960-07-01.conservation]], [[w.cq-weekly-report]], July 15, 1960, 1252 (the signing of H.R. 7634 after it cleared).'
     src:
       c: '46003054'
       rows:
         - 'w.cq-weekly-report July 15, 1960, 1224: 1'
         - 'w.cq-weekly-report July 15, 1960, 1252: 2'
         - 'w.cq-weekly-report Sept. 2, 1960, 1504: 3'
+        - 'w.cq-weekly-report Sept. 16, 1960, 1576: date'
   - id: cal.1960-07-14.latin-america-5
     when: July 14
     date: '1960-07-14'
@@ -23656,10 +23668,10 @@ entries:
     follows:
       - cal.1960-07-22.elections-1960-2
       - cal.1960-07-22.elections-1960-5
-    c: 'Nixon flies to New York to see Rockefeller at his Fifth Avenue apartment, the night of July 22.{1} Their statement, July 23, fourteen points: the platform''s civil rights and defense planks redrawn in Chicago.{2} The defense text: "There must be no ceiling on America''s security."{7} By Nixon''s account, he offers Rockefeller second place;{5} declined.{6} By Kissinger''s account, Nixon adds control of foreign policy and all New York State patronage.{8} Rockefeller brings a statement of principles of his own; Rockefeller gives way on several points, Nixon refusing health insurance for the aged financed by Social Security payments and compulsory arbitration in labor disputes; on defense Rockefeller had asked $3.5 billion more, about 9 percent a year, and Nixon, not necessarily taking the figure, agrees in general; the sentence that there must be no price ceiling is Nixon''s.{9} Nixon telephones Rockefeller early on July 22; they meet from 7:30 p.m. into the morning, and consult Percy and other members of the platform committee by telephone. Nixon''s statement concurs: there was by the day before general agreement, among the platform committee and between the two, on the basic philosophy, the differences more of specifics than of principle.{10} On July 23 Nixon says he accepts Rockefeller''s statement that he does not want second place.{11} By CQ the accord appears to unite the two, and through them the party''s liberals and moderates.{12} CQ calls Nixon''s approach an apparent move to come to grips with Rockefeller''s independent stand, after a series of Rockefeller''s attacks on Administration programs.{13}'
-    n: 'The convention: [[w.white-making-of-the-president]]. [[w.perlstein-before-the-storm]], 81–85; [[w.young-two-suns-of-the]], 27 (the meeting at Rockefeller''s New York home, July 22); [[w.nixon-six-crises]], 314–16 (the meeting, arranged through Brownell; Nixon flies to New York the afternoon of Friday, July 22; the statement argued from about ten to 4:30 the next morning); [[w.white-making-of-the-president]], 196–99, 388–90 (Nixon''s call to Brownell; Rockefeller''s terms; Nixon at 810 Fifth Avenue at 7:30; an hour and a half at dinner on second place, refused; the four-way telephone to Chicago; done at 3:20 a.m.; released by five; the text, Appendix B, 388–90); [[w.goldberg-barry-goldwater]], 145 (Nixon leaves Washington July 22, the convention three days off; the Fifth Avenue apartment; Nixon offers Rockefeller the Vice Presidency, declined; the details telephoned to Chicago early the next morning); [[w.smith-on-his-own-terms]], 343–45 (Nixon''s call to Brownell; Rockefeller''s terms, the meeting at his apartment at Nixon''s asking; Nixon by Eastern Airlines in the late afternoon, there after 7:30; second place offered, declined, "standby equipment," by Kissinger''s account foreign policy and the State''s patronage promised too; Percy on the telephone three hours; fourteen points, half on defense; "There must be no ceiling on America''s security"); [[w.smith-on-his-own-terms]], 346 (the predawn release, "the Treaty of Fifth Avenue"); [[w.novak-agony-of-the-g]], 22–23 (Nixon''s telephone call from Washington; dinner at the apartment; civil rights, medical care, national defense; the conservatives on "the sellout of Fifth Avenue"); [[w.smith-on-his-own-terms]], 345; [[w.smith-on-his-own-terms]], 344–45; [[w.ambrose-nixon-1987]], 551; [[w.cq-weekly-report]], July 29, 1960, 1344; [[w.cq-weekly-report]], July 29, 1960, 1337; [[w.cq-weekly-report]], July 29, 1960, 1335; [[w.buchanan-greatest-comeback]], 22. [[w.kallina-kennedy-v-nixon]], 91–92 (the meeting; the fourteen points); [[w.nixon-rn]], 215 (the meeting in New York, July 22; the offer). [[w.gifford-center-cannot-hold]], 52–53, 76, 154–55 (the meeting, at Nixon''s asking; the fourteen points, seven domestic and seven foreign; the statement on the wire the morning of July 23). [[w.kabaservice-rule-and-ruin]], 28–29 (Nixon to New York, July 22, unknown to several of his aides; the night at Rockefeller''s Fifth Avenue apartment; the fourteen-point statement the next morning; the civil rights plank redrawn). Check: Kabaservice, 28, has Rockefeller not want second place and Nixon later say he did not offer it. Rockefeller''s statement in the morning, Nixon''s flight that afternoon: [[w.white-making-of-the-president]], 196; [[w.nixon-six-crises]], 314. Check: Kallina, [[w.kallina-kennedy-v-nixon]], 94, puts the conference at which Nixon raises second place on July 23. Check: CQ (July 29, 1960, 1344) prints the defense text "There must be no price ceiling on America''s security.". To check: [[w.persico-imperial-rockefeller]]; [[w.pietrusza-1960]]; [[w.gellman-president-and-the-apprentice]]; [[w.frank-ike-and-dick]]. Names: Nixon, Rockefeller, Kissinger. Check: Gifford, 52, has the meeting "the Saturday before the convention opened"; 76, July 22, a Friday. Check: White, 22, puts Nixon''s visit on "Saturday, July 23," and a seven-hour meeting. Check: in *Six Crises*, 314, Nixon does not offer Rockefeller second place, and Rockefeller says he does not want it; [[w.nixon-rn]], 215, has the offer.'
+    c: 'Nixon flies to New York to see Rockefeller at his Fifth Avenue apartment, the night of July 22.{1} Their statement, July 23, fourteen points: the platform''s civil rights and defense planks redrawn in Chicago.{2} The defense text: "There must be no ceiling on America''s security."{7} By Nixon''s account, he offers Rockefeller second place;{5} declined.{6} By Kissinger''s account, Nixon adds control of foreign policy and all New York State patronage.{8} Rockefeller brings a statement of principles of his own; Rockefeller gives way on several points, Nixon refusing health insurance for the aged financed by Social Security payments and compulsory arbitration in labor disputes; on defense Rockefeller had asked $3.5 billion more, about 9 percent a year, and Nixon, not necessarily taking the figure, agrees in general; the sentence that there must be no price ceiling is Nixon''s.{9} Nixon telephones Rockefeller early on July 22; they meet from 7:30 p.m. into the morning, and consult Percy and other members of the platform committee by telephone. Nixon''s statement concurs: there was by the day before general agreement, among the platform committee and between the two, on the basic philosophy, the differences more of specifics than of principle.{10} On July 23 Nixon says he accepts Rockefeller''s statement that he does not want second place.{11} By CQ the accord appears to unite the two, and through them the party''s liberals and moderates.{12} CQ calls Nixon''s approach an apparent move to come to grips with Rockefeller''s independent stand, after a series of Rockefeller''s attacks on Administration programs.{13} The statement calls for a reorganized government; on organization Nixon subscribes to the "creation of a post to assist the President in the whole area of national security and international affairs."{14}'
+    n: 'The convention: [[w.white-making-of-the-president]]. [[w.perlstein-before-the-storm]], 81–85; [[w.young-two-suns-of-the]], 27 (the meeting at Rockefeller''s New York home, July 22); [[w.nixon-six-crises]], 314–16 (the meeting, arranged through Brownell; Nixon flies to New York the afternoon of Friday, July 22; the statement argued from about ten to 4:30 the next morning); [[w.white-making-of-the-president]], 196–99, 388–90 (Nixon''s call to Brownell; Rockefeller''s terms; Nixon at 810 Fifth Avenue at 7:30; an hour and a half at dinner on second place, refused; the four-way telephone to Chicago; done at 3:20 a.m.; released by five; the text, Appendix B, 388–90); [[w.goldberg-barry-goldwater]], 145 (Nixon leaves Washington July 22, the convention three days off; the Fifth Avenue apartment; Nixon offers Rockefeller the Vice Presidency, declined; the details telephoned to Chicago early the next morning); [[w.smith-on-his-own-terms]], 343–45 (Nixon''s call to Brownell; Rockefeller''s terms, the meeting at his apartment at Nixon''s asking; Nixon by Eastern Airlines in the late afternoon, there after 7:30; second place offered, declined, "standby equipment," by Kissinger''s account foreign policy and the State''s patronage promised too; Percy on the telephone three hours; fourteen points, half on defense; "There must be no ceiling on America''s security"); [[w.smith-on-his-own-terms]], 346 (the predawn release, "the Treaty of Fifth Avenue"); [[w.novak-agony-of-the-g]], 22–23 (Nixon''s telephone call from Washington; dinner at the apartment; civil rights, medical care, national defense; the conservatives on "the sellout of Fifth Avenue"); [[w.smith-on-his-own-terms]], 345; [[w.smith-on-his-own-terms]], 344–45; [[w.ambrose-nixon-1987]], 551; [[w.cq-weekly-report]], July 29, 1960, 1344; [[w.cq-weekly-report]], July 29, 1960, 1337; [[w.cq-weekly-report]], July 29, 1960, 1335; [[w.buchanan-greatest-comeback]], 22; [[w.cq-weekly-report]], Sept. 16, 1960, 1580. [[w.kallina-kennedy-v-nixon]], 91–92 (the meeting; the fourteen points); [[w.nixon-rn]], 215 (the meeting in New York, July 22; the offer). [[w.gifford-center-cannot-hold]], 52–53, 76, 154–55 (the meeting, at Nixon''s asking; the fourteen points, seven domestic and seven foreign; the statement on the wire the morning of July 23). [[w.kabaservice-rule-and-ruin]], 28–29 (Nixon to New York, July 22, unknown to several of his aides; the night at Rockefeller''s Fifth Avenue apartment; the fourteen-point statement the next morning; the civil rights plank redrawn). Check: Kabaservice, 28, has Rockefeller not want second place and Nixon later say he did not offer it. Rockefeller''s statement in the morning, Nixon''s flight that afternoon: [[w.white-making-of-the-president]], 196; [[w.nixon-six-crises]], 314. Check: Kallina, [[w.kallina-kennedy-v-nixon]], 94, puts the conference at which Nixon raises second place on July 23. Check: CQ (July 29, 1960, 1344) prints the defense text "There must be no price ceiling on America''s security.". To check: [[w.persico-imperial-rockefeller]]; [[w.pietrusza-1960]]; [[w.gellman-president-and-the-apprentice]]; [[w.frank-ike-and-dick]]. Names: Nixon, Rockefeller, Kissinger. Check: Gifford, 52, has the meeting "the Saturday before the convention opened"; 76, July 22, a Friday. Check: White, 22, puts Nixon''s visit on "Saturday, July 23," and a seven-hour meeting. Check: in *Six Crises*, 314, Nixon does not offer Rockefeller second place, and Rockefeller says he does not want it; [[w.nixon-rn]], 215, has the offer.'
     src:
-      c: 1aad0092
+      c: fabd8bb1
       rows:
         - 'w.perlstein-before-the-storm 81–84: 1, 2'
         - 'via w.perlstein-before-the-storm 84 n.1: 2'
@@ -23684,6 +23696,7 @@ entries:
         - 'w.cq-weekly-report July 29, 1960, 1344: 10, 12'
         - 'w.cq-weekly-report July 29, 1960, 1335: 13'
         - 'w.buchanan-greatest-comeback 22: 1, 2, 7, 5, 6, 8, 9'
+        - 'w.cq-weekly-report Sept. 16, 1960, 1580: 14'
     tags: [name:nixon-richard-m, name:rockefeller-nelson, name:kissinger-henry-a, a:place:new-york-city, a:place:chicago]
     short: the Treaty of Fifth Avenue
   - id: cal.1960-07-22.elections-1960-2
@@ -29240,13 +29253,13 @@ entries:
     thread: elections-1960-chicago
     follows:
       - cal.1960-07-27.elections-1960-chicago-17
-    c: 'Chicago, Wednesday evening.{2} Mark Hatfield, Oregon''s governor, places Nixon''s name in nomination before the convention.{3} Hatfield opens with an attack on Kennedy: "Ladies and gentlemen, the White House is not for sale"; his speech, of four minutes, on Nixon''s experience: "Our country has a man to match the momentous need."{4}'
+    c: 'Chicago, Wednesday evening.{2} Mark Hatfield, Oregon''s governor, places Nixon''s name in nomination before the convention.{3} Hatfield opens with an attack on Kennedy: "Ladies and gentlemen, the White House is not for sale"; his speech, of four minutes, on Nixon''s experience: "Our country has a man to match the momentous need."{4} Hatfield, nominating, says Nixon has been "a full participant in the making of national policy" and "has known what it is to bear the executive burden."{5}'
     cut_from:
       '2': '1'
       '3': '1'
-    n: '[[w.nixon-six-crises]], 316–17 ("On Wednesday"); [[w.white-making-of-the-president]], 206 (Nixon''s name placed in nomination "on Wednesday evening, July 27th"); [[w.committee-official-report-of-the-1960]], [272–273](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=278) (Halleck presents him, 272; the speech, "The White House is not for sale," 272–73). [[w.cq-weekly-report]], July 22, 1960, 1306; [[w.cq-weekly-report]], July 29, 1960, 1336; [[w.cq-weekly-report]], July 29, 1960, 1358 (9:03 p.m.; eight seconding speeches follow). See [[cal.1960-07-27.elections-1960-chicago-3]], the roll call. Names: Hatfield, Nixon, Kennedy.'
+    n: '[[w.nixon-six-crises]], 316–17 ("On Wednesday"); [[w.white-making-of-the-president]], 206 (Nixon''s name placed in nomination "on Wednesday evening, July 27th"); [[w.committee-official-report-of-the-1960]], [272–273](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=278) (Halleck presents him, 272; the speech, "The White House is not for sale," 272–73). [[w.cq-weekly-report]], July 22, 1960, 1306; [[w.cq-weekly-report]], July 29, 1960, 1336; [[w.cq-weekly-report]], July 29, 1960, 1358 (9:03 p.m.; eight seconding speeches follow); [[w.cq-weekly-report]], Sept. 16, 1960, 1577. See [[cal.1960-07-27.elections-1960-chicago-3]], the roll call. Names: Hatfield, Nixon, Kennedy.'
     src:
-      c: d518bd4b
+      c: 519298b5
       rows:
         - 'w.nixon-six-crises 316–17: ?'
         - 'w.white-making-of-the-president 206: ?'
@@ -29254,6 +29267,7 @@ entries:
         - 'w.cq-weekly-report July 22, 1960, 1306: 3'
         - 'w.cq-weekly-report July 29, 1960, 1336: 4'
         - 'w.cq-weekly-report July 29, 1960, 1358: 3'
+        - 'w.cq-weekly-report Sept. 16, 1960, 1577: 5'
     tags: [name:hatfield-mark-o, name:nixon-richard-m, city:chicago, state:il, a:place:chicago, a:place:oregon, name:kennedy-john-f]
     time_range:
       - 1960-07-28T00:00Z
@@ -31817,8 +31831,13 @@ entries:
     thread: elections-1960-chicago
     perhaps:
       - cal.1960-07-28.elections-1960-chicago-26
-    c: 'Eisenhower telegraphs Nixon, congratulating him on the nomination: delighted that Nixon is "at last free to speak freely and frankly" on the country''s present and future.'
-    n: '[[w.cq-weekly-report]], Aug. 12, 1960, supplement, 1396. Names: Eisenhower, Nixon.'
+    c: 'Eisenhower telegraphs Nixon, congratulating him on the nomination: delighted that Nixon is "at last free to speak freely and frankly" on the country''s present and future.{1} His telegram: "To your hands I pray that I shall pass the responsibility of the office of the Presidency and shall be glad to do so."{2}'
+    n: '[[w.cq-weekly-report]], Aug. 12, 1960, supplement, 1396. [[w.cq-weekly-report]], Sept. 16, 1960, 1580. Check: CQ, p. 1580, dates the telegram July 27. Names: Eisenhower, Nixon.'
+    src:
+      c: 1a59a8d2
+      rows:
+        - 'w.cq-weekly-report Aug. 12, 1960, supplement, 1396: 1'
+        - 'w.cq-weekly-report Sept. 16, 1960, 1580: 2'
     tags: [name:eisenhower-dwight-d, name:nixon-richard-m]
   - id: cal.1960-07-29.elections-1960
     when: July 29
@@ -32279,8 +32298,16 @@ entries:
     when: July 29
     date: '1960-07-29'
     thread: elections-1960-nixon
-    c: 'Nixon: Lodge will have "very great responsibilities" in the campaign for the major foreign policy speeches and pronouncements; if elected he would have the Vice President coordinate and direct an executive body controlling all nonmilitary agencies dealing with cold war problems, Lodge''s fitness for it a primary reason for choosing him.'
-    n: '[[w.cq-weekly-report]], Aug. 12, 1960, supplement, 1396. Names: Nixon, Lodge.'
+    c: 'Nixon: Lodge will have "very great responsibilities" in the campaign for the major foreign policy speeches and pronouncements;{2} if elected he would have the Vice President coordinate and direct an executive body controlling all nonmilitary agencies dealing with cold war problems, Lodge''s fitness for it a primary reason for choosing him.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Aug. 12, 1960, supplement, 1396. [[w.cq-weekly-report]], Sept. 16, 1960, 1580. Names: Nixon, Lodge.'
+    src:
+      c: 42842f7e
+      rows:
+        - 'w.cq-weekly-report Aug. 12, 1960, supplement, 1396: 2, 3'
+        - 'w.cq-weekly-report Sept. 16, 1960, 1580: 3'
     tags: [name:nixon-richard-m, name:lodge-henry-cabot]
   - id: cal.1960-07-30.elections-1960
     when: July 30
