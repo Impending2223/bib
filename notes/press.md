@@ -98,3 +98,5 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1966-03-02 | Reuters (Paris) | leak | the French action against NATO | FRUS 1964-68, XIII, doc. 134 | frus-1966-03-1
 1966-03-03 | *New York Times*, Lelyveld (day not given; by Mar. 3) | article | the Congo's government and its outlook | FRUS 1964-68, XXIII, doc. 465 | frus-1966-03-1
 1966-04-01 | *New York Times* | story | Johnson reluctant to give one man Bundy's power; policy-making to shift back to State | FRUS 1964-68, XXXIII, doc. 164 | frus-1966-03-1
+1964-10-15 | *Pravda* | report | Dorticós met at the airport on Oct. 14 | [[w.khrushchev-1964-stenogrammy]], 484 n.75 | stenog-1964-2
+1964-10-16 | *Pravda* | report | the lunch for Dorticós on Oct. 15, Mikoyan speaking | [[w.khrushchev-1964-stenogrammy]], 484 n.75 | stenog-1964-2

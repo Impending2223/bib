@@ -3521,6 +3521,10 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - The French Communist Politburo's communiqué as published Oct. 22 (299): *L'Humanité*.
 - RGANI, f. 2, op. 1, d. 749, l. 79 (477–78 n.218): the edited report.
 - Zhou Enlai's year and more of work with Zakharov in Peking (352): the page gives no date.
-- p. 484 n.75: Dorticós in the USSR Oct. 14–17, 1964, met at the airport on Oct. 14, a lunch with Mikoyan's speech on Oct. 15 (*Pravda*, Oct. 15 and 16): not told; no entry found in the calendar. To enter.
-- p. 485 n.92–93: the Presidium of Nov. 12 (Rumyantsev to edit *Pravda*; protocol no. 173) and of Nov. 13 (Polyakov out, Kulakov in; no. 174): the calendar has these only as the Nov. 16 plenum's acts (cal.1964-11-16.soviet-union-leadership-2). To enter.
-- Pages 313–314, 339–340 and 412–414 were not in the run's assignments: check that the calendar tells them.
+
+## Khrushchev 1964 stenograms (stenog-1964-2, the Haiku readers' patches and the merger's pages, merged Dec. 23, 2026)
+
+- cal.1964-04.poland: the day of the April 1964 An-2 talk and the specialists' note ([[w.khrushchev-1964-stenogrammy]], 475 n.185): not given.
+- cal.1964-10-15.cuba, cal.1964-10-14.cuba: *Pravda*, Oct. 15 and 16, 1964, not read (484 n.75).
+- The Hungarian press of Oct. 19, 1964, for Kádár's words at the Budapest station (298): *Népszabadság*.
+- The consultative meeting of Mar. 1–5, 1965 and the refusals to take part ([[w.khrushchev-1964-stenogrammy]], 485 n.96): check that the calendar tells them.
