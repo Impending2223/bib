@@ -2730,3 +2730,19 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - Subandrio's "recent" speech (`cal.1961-04-18.indonesia-2`) and the Acheson proposal R. H. Johnson answers (`cal.1961-04-18.indonesia-4`): no date given.
 - The day of Robert E. McCann's release (`cal.1961-04-14.china`): not in FRUS 1961-63, XXII, doc. 22.
 - First names not given: Visutr, Wang, Morosov; Admiral Clark is tagged from the tree (`cal.1961-04-10.cuba-bay-of-pigs-7`); Ambassador Ponce of Ecuador (`cal.1961-04-18.latin-america`) is untagged.
+
+## Cankao xiaoxi, Jan. 22-24, 1960 (patches `2026-12-22-ckxx-1960-01-22-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
+
+### Sources not reached
+- The date of the Saionji article in *Japan-China Trade* 日中贸易 (Jan. 22, 4; `cal.1960-01-17.china-foreign-2`): the magazine.
+- The Japan-China talks broken off in 1958 and their $196 million (`cal.1960-01-19.japan-5`): the Kyodo or PRC record.
+- The drilling contractors' meeting at Oklahoma City where GE shows its rig, and its day (`cal.1960-01-23.oil`): *The New York Times*.
+- The National Airlines crash of Jan. 6, the airline and the place, and Julian Frank's insurance (`cal.1960-01-06.transportation`): the CAB report.
+- The State Statistical Bureau's communiqué of Jan. 22 (`cal.1960-01-22.china-economy-2`): *Renmin ribao*, Jan. 23, is the primary record; it settles the output figure the two readers give differently.
+
+### Units no source read dates
+- Rayburn's remark on American forces radio (`cal.1960-01-22.defense`), *Time*'s cover issue (`cal.1960-01-19.japan-and-korea-treaty-8`) and the Taipei meat-ban statement (`cal.1960-01-22.taiwan`): the day.
+
+### Persons
+- Names the paper gives only in characters or without a first name, to be matched to Latin forms: Deshmukh (Panjabrao Deshmukh?), Dhebar, Flickinger, the Japanese scientists (`cal.1960-01-22.soviet-union-space-2`), the Burmese party leaders, Marroquín Rojas, Gavrov.
+- cal.1960-01 Japanese scientists on the Soviet rocket (tag `hayashi`): the paper prints the commentator as 林克; perhaps Hayashi Katsuya 林克也, not confirmed.
