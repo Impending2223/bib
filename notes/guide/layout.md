@@ -131,6 +131,8 @@ tools/bib/                the code behind ./bib
                           firsts.py, and shares the pages over the processors, par.py; BIB_JOBS=1 uses one)
 tools/congress/           one-time scripts that made congress/ (see below)
 tools/executive/          the one-time script that seeded executive/ from POCOM
+tools/daybook/beside.py    a newspaper issue's text set beside the lines a patch made from it, a page at a time, for the
+                          reader's last comparison (S11); reads only
 ```
 
 | key  | cited as  | list                                         |
