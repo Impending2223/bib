@@ -1,0 +1,44 @@
+# FRUS reading 1966-10-1 (Sonnet reader), Dec. 23, 2026
+
+The copy: the full text with footnotes of the 30 documents of `notes/frus-reading/1966-10-1.tsv` (Oct. 1-5, 1966), in `1966-10-1.txt` of the readers' texts (from `sources/frus-text/`); no page offset; cited by volume, document and footnote. All 30 read whole. Before handing in, each document was printed again beside the lines written from it and the lines mended from the page (33 entries mended, 6 split out).
+
+## Cites already made (C29)
+
+None: no document of the list was cited in the calendar.
+
+## Added to entries already in (add-words, names, edit)
+
+- cal.1966-10-01.vietnam-pacification (IV, doc. 252). Its line has "Overtaken by events" from Gibbons; the FRUS text of the memorandum does not (a Check).
+- cal.1966-10-03.vietnam-asian-trip (IV, doc. 256): the rest of Rostow's terms; the hour and place.
+- cal.1966-06-06.europe-and-the-alliance (XIII, doc. 209): Couve's words at Brussels on French air defense units, as Rusk recalls them (a Check for the sitting).
+
+## Passed over (C31)
+
+The list was made document by document: heading, text, enclosures, attachments and footnotes.
+
+| doc. | date | unit | ground |
+|---|---|---|---|
+| IV 259 n.3 | Dec. 19, 1966 | JCS telegram 1752, which quotes Rusk's letter and cites telegram 91707 | a transmittal of two units told, adding nothing of its own (C10); cited in the note |
+| VIII 324 nn.3-4 | 1966 | the editor's notes that the data are not printed and the signatures typed | editor's references (C9) |
+
+Units recounted in these documents and already entered in the calendar are not told again: the Sept. 26-27 Erhard visit; the Sept. 22 Goldberg speech and the July 28, 1965, statement; the ASPAC meeting at Seoul; the January and July 1966 coups in Nigeria; Shining Brass's approval of Sept. 1965 and first missions of Oct. 1965; the five-year Malaysia plan's foreign credit need (cal.1966-03-14.malaya); Kosygin's May visit to Cairo; the Korry report.
+
+Drafting, clearance and repetition lines are transmission and stand in the cites (C9).
+
+## Witnesses
+
+Rows are in `inbox/witnesses/2026-12-23-frus-1966-10-1-sonnet.yaml`: 28 read (the FRUS documents; docs. IV 260 and XII 203 are editorial notes and have none), 24 unread (records the footnotes and notes cite).
+
+## Leads (C32)
+
+### National
+- The year of the canceled Firestone deal with Romania, which XVII, doc. 153 does not date; told in cal.1966-10-05.romania-2 as Manescu recalls it.
+- The day Rusk went to Germany to speak to the Chancellor about American chickens (XVII, doc. 153 gives none); told in cal.1966-10-05.romania-3.
+- Full names of the Saigon ministers Truong, Kha and Vien (IV, doc. 260).
+
+### Foreign
+- Whether Wilson's note of Aug. 29 is the message of Aug. 28 in the 1966-08-5 patch (XIII, doc. 208; VIII, doc. 103).
+- Whether Spain's May 18 memorandum holds the Gibraltar terms of cal.1966-05.spain (XII, docs. 199, 202).
+
+### Sources not reached
+- The records behind each "To check:" of this patch.

@@ -44,3 +44,9 @@ Units of the span that a document only recalls and that the calendar already tel
 ## SEATO
 
 The thread `seato` is not in this tree. None of the 27 documents treats the Organization itself; XXVI 337 only names engagements under SEATO. No ids belong there.
+
+## Merger's preparation
+
+- The Aug. 1 State–Defense memorandum is told by 08-2's `cal.1966-08-01.south-asia` (cite added); the July 14 napalm raid by 07-4's `cal.1966-07-14.syria` (words and cite added). The Aug. 15 incident moved to the thread `syria`.
+- Lines split: the Dominican memorandum, the Pompidou meeting, Talib on the Kurds and Iran, the Campobello meeting, McGhee's grounds.
+- Keys held elsewhere: wriggins-w-howard, khouli-hassan-sabri-al, yahya-taher, smith-rufus-z, driss-rachid, pharaon-rashad, shullaw-j-harold, saqqaf-sayyid-omar, vanden-boeynants-paul.

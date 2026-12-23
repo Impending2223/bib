@@ -3513,3 +3513,18 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - The days of the military survey team's visit to Iran (XXII, doc. 133 n.3; the Komer Files): `cal.1966-03-22.middle-east-iran-arms`.
 - The OAS committee's days at Panama (XXXI, doc. 39; the *Bulletin*): `cal.1966-02.latin-america`.
 - Whether the Fisher letter to Kosygin was sent (XI, doc. 126): `cal.1966-05-02.testing-missile-talks`.
+
+## FRUS reading list 1966-05-2 (frus-1966-05-2, merged Dec. 23, 2026)
+
+### Sources not reached
+
+- FRUS 1964–68, XXXII, doc. 172 (the 303 proposal on Balaguer), not in the reading that cites it: `cal.1966-05-05.latin-america-dominican-republic`.
+- The sentence on Cuba omitted from the 303 Committee minutes (FRUS 1964–68, XXXII, doc. 173); to be found in the Johnson Library record of the committee.
+- Madame Chiang's efforts in the United States (FRUS 1964–68, XXX, doc. 146), undated in the cable; FCT 9218 and 9219, "not found".
+- The Hamilton–Bator report (FRUS 1964–68, XXXIII, doc. 75), referred to in doc. 74: not read.
+- The covering memorandum under which Helms sent the CIA paper of FRUS 1964–68, IV, doc. 132: not in the copy.
+
+### Dates and facts not settled
+
+- Whether the 303 Committee met May 5 or May 9 (FRUS 1964–68, XXXII, doc. 173: the minutes' "held on May 9" against their date): `cal.1966-05-05.latin-america-dominican-republic`.
+- Whether the Pakistani ambassador "Ahmed" is Ghulam Ahmed, and AID's Bill Hall is William O. Hall: `cal.1966-05-07.pakistan`, `cal.1966-05-09.civil-rights-the-executive`.
