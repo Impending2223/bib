@@ -106,3 +106,8 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1962-01-03 | *Der Tagesspiegel* | article, p. 1 | Kroll got ahead of Thompson | AAPD 1962, no. 9, 59 n.2 | aapd-1962-r01
 1962-01-03 | *Westdeutsche Allgemeine Zeitung* | article, p. 1 | Kroll acts alone again | AAPD 1962, no. 9, 59 n.2 | aapd-1962-r01
 1962-01-04 | *The Times* | article, p. 6 | Bonn denies an independent move by its Moscow envoy | AAPD 1962, no. 9, 59 n.2 | aapd-1962-r01
+1961-04-21 | *Izvestiya* | comment by "Observer" | Adenauer's Washington talks; the peace treaty can wait no longer | [[w.aapd-1961]], no. 124, 563 n.7 | aapd-1961-4
+1961-04-26 | *Frankfurter Allgemeine Zeitung* | news report | French troops leave the Federal Republic | [[w.aapd-1961]], no. 118, 539 n.6 | aapd-1961-4
+1961-04-27 | *Süddeutsche Zeitung* | news report | Tshombe's arrest | [[w.aapd-1961]], no. 138, 613 n.9 | aapd-1961-4
+1961-05-02 | *The Times* (London) | article | "NATO Under Fire From Inside" | [[w.aapd-1961]], no. 132, 588 n.9 | aapd-1961-4
+1961-05-17 | *Süddeutsche Zeitung* | news report | Hassouna's visit ends | [[w.aapd-1961]], no. 132, 586 n.2 | aapd-1961-4

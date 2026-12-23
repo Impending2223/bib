@@ -39040,9 +39040,27 @@ entries:
     place: paris
     thread: africa-algeria-morocco
     also: [france]
-    c: 'De Gaulle, in uniform, on radio and television from the Élysée during the Algiers insurrection. Self-determination stands, and he will not go back on it: once the fighting ends and a long calm follows, the Algerians will choose. He will neither treat first with the rebel organization nor renounce self-determination, as some Europeans of Algeria demand. To them: France keeps 500,000 men there and spends some 1,000 billion old francs this year; return to order. To the army: no soldier may join the insurrection, even passively; public order must be restored, and he gives the order. He asks the French to support him whatever happens.'
+    c: 'De Gaulle, in uniform, on radio and television from the Élysée during the Algiers insurrection.{2} Self-determination stands, and he will not go back on it: once the fighting ends and a long calm follows, the Algerians will choose.{3} He will neither treat first with the rebel organization nor renounce self-determination, as some Europeans of Algeria demand. To them: France keeps 500,000 men there and spends some 1,000 billion old francs this year; return to order. To the army: no soldier may join the insurrection, even passively; public order must be restored, and he gives the order. He asks the French to support him whatever happens.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
     n: '[FRUS 1958–60, VII, pt. 2, doc. 157](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d157) (editorial note: the Algiers rebellion of Jan. 24, de Gaulle''s call of Jan. 29, the end of the uprising Feb. 1). Allocution radiodiffusée et télévisée prononcée au Palais de l''Élysée, Jan. 29, 1960, [[w.gaulle-memoires-de-guerre-et]], Discours et messages, Jan. 29, 1960. [FRUS 1958–60, XIII, doc. 417](https://history.state.gov/historicaldocuments/frus1958-60v13/d417) n.3 (the address on Algerian policy and its day). [[w.ddf-1960]], I, no. 47, 121. [[w.cankao-xiaoxi]], [Feb. 1, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/02/01/3/) (UPI, Washington, Jan. 29) (the renewed pledge of self-government). [[w.ddf-1960]], I, no. 47, 121. To check: the hour. Names: de Gaulle.'
+    src:
+      c: 024a32a5
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v07p2/d157: 2, 3, 4'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v13/d417: 2, 3, 4'
+        - 'w.ddf-1960 I, no. 47, 121: 2, 3, 4'
+        - 'https://cn.govopendata.com/cankaoxiaoxi/1960/02/01/3/ (UPI, Washington, Jan. 29): ?'
+        - 'w.ddf-1960 I, no. 146, 390 n.2: 3'
     tags: [name:de-gaulle-charles, a:place:algiers, a:polity:dz, a:polity:fr]
+    conflict:
+      - field: n
+        ours: '[FRUS 1958–60, VII, pt. 2, doc. 157](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d157) (editorial note: the Algiers rebellion of Jan. 24, de Gaulle''s call of Jan. 29, the end of the uprising Feb. 1). Allocution radiodiffusée et télévisée prononcée au Palais de l''Élysée, Jan. 29, 1960, [[w.gaulle-memoires-de-guerre-et]], Discours et messages, Jan. 29, 1960. [FRUS 1958–60, XIII, doc. 417](https://history.state.gov/historicaldocuments/frus1958-60v13/d417) n.3 (the address on Algerian policy and its day). [[w.ddf-1960]], I, no. 47, 121. [[w.cankao-xiaoxi]], [Feb. 1, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/02/01/3/) (UPI, Washington, Jan. 29) (the renewed pledge of self-government). [[w.ddf-1960]], I, no. 47, 121. To check: the hour. Names: de Gaulle.'
+        theirs: '[FRUS 1958–60, VII, pt. 2, doc. 157](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d157) (editorial note: the Algiers rebellion of Jan. 24, de Gaulle''s call of Jan. 29, the end of the uprising Feb. 1). Allocution radiodiffusée et télévisée prononcée au Palais de l''Élysée, Jan. 29, 1960, [[w.gaulle-memoires-de-guerre-et]], Discours et messages, Jan. 29, 1960. [FRUS 1958–60, XIII, doc. 417](https://history.state.gov/historicaldocuments/frus1958-60v13/d417) n.3 (the address on Algerian policy and its day). [[w.ddf-1960]], I, no. 47, 121. [[w.cankao-xiaoxi]], [Feb. 1, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/02/01/3/) (UPI, Washington, Jan. 29) (the renewed pledge of self-government). [[w.ddf-1960]], I, no. 146, 390 n.2. To check: the hour. Names: de Gaulle.'
+        base: '[FRUS 1958–60, VII, pt. 2, doc. 157](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d157) (editorial note: the Algiers rebellion of Jan. 24, de Gaulle''s call of Jan. 29, the end of the uprising Feb. 1). Allocution radiodiffusée et télévisée prononcée au Palais de l''Élysée, Jan. 29, 1960, [[w.gaulle-memoires-de-guerre-et]], Discours et messages, Jan. 29, 1960. [FRUS 1958–60, XIII, doc. 417](https://history.state.gov/historicaldocuments/frus1958-60v13/d417) n.3 (the address on Algerian policy and its day). [[w.ddf-1960]], I, no. 47, 121. [[w.cankao-xiaoxi]], [Feb. 1, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/02/01/3/) (UPI, Washington, Jan. 29) (the renewed pledge of self-government). To check: the hour. Names: de Gaulle.'
+        from: git merge lists/cal/196001.yaml
   - id: cal.1960-01-29.africa
     when: Jan. 29
     date: '1960-01-29'
