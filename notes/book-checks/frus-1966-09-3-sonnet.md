@@ -14,7 +14,7 @@ cal.1966-09-15.vietnam-3 (Cooper's draft paper), cal.1966-09.united-nations (Tha
 
 ## Second pass from the page
 
-Ten documents (XV 167, XVI 238, XXVI 346, XXVIII 251 and 252, XXX 184 and 185, XXXIII 93, 94 and 397) had not been printed again in the first check; each is now printed whole, footnotes too, beside its lines. 13 entries mended; 6 added (cal.1962.philippines, cal.1965.united-nations-2 to -6). XV 167 needed no change.
+Ten documents (XV 167, XVI 238, XXVI 346, XXVIII 251 and 252, XXX 184 and 185, XXXIII 93, 94 and 397) had not been printed again in the first check; each is now printed whole, footnotes too, beside its lines. 13 entries mended; 6 added (cal.1962-01-21.philippines, first cal.1962.philippines, cal.1965.united-nations-2 to -6). XV 167 needed no change.
 
 ## Passed over
 
@@ -37,3 +37,14 @@ Other earlier units the documents recall, each with its telling place: the 1964 
 
 ### Press and other figures
 - The reporting Rostow answers on Sept. 16, of the Philippine aid as a "pay off" (cal.1966-09-16.philippines-3), and the reports Johnson disliked of the Marcos talks: the papers of Sept. 16.
+
+## Merger
+
+- cal.1966-09-15.united-nations-2 (Ball, Brown; thread africa) is now cal.1966-09-15.africa-2.
+- The peso is dated by FRUS 1961-63, XXIII, docs. 364 and 366, read for the day alone (cal.1962-01-21.philippines).
+- The five acts of 1965 (cal.1965.united-nations-2 to -6): no entry in the tree tells them under their days; left at the year.
+- 09-2's op on cal.1966-09-15.united-nations-3 (FRUS XXX, doc. 183) is folded into the add, and taken out of 09-2's patch.
+
+### Records to read
+- FRUS 1961-63, XXIII, docs. 364-366: the Jan. 16, 1962 talk of Rusk and Sison and what follows it are units not told here; they belong to a reading of that volume.
+- FRUS 1964-68, XXXIII, doc. 343 (Mar. 11, 1965): the Charter amendments to go to the Senate (cal.1965.united-nations-2).
