@@ -2879,3 +2879,23 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 
 ### To identify
 - Schwulst of the Bowery Savings Bank (p. 242); the "William White" of p. 272 (taken as William S. White; column and date); "Mr. Hancock", Attorney General of Maine (pp. 288-89); Miss Rosenberg (p. 309).
+
+## Civil Rights Commission hearings, S. 1117 and S. 1219, the appendix, pp. 335-471 (crc-3, three readers, merged Dec. 23, 2026)
+
+Page cites are of w.civil-rights-commission-hearings-1963.
+
+### Sources not reached
+- *Equal Protection of the Laws in Public Higher Education*: its release month, and its year (cal.1961.civil-rights-the-executive-2: p. 354 heads it 1960).
+- The 1961 report's volumes (w.rights-1961-report): their months of release (the 1961 parts of cal.1961.civil-rights-the-executive).
+- Kornegay's sources (pp. 456-63): *Michigan Chronicle*, Jan. 25, 1961; *Detroit News*, Oct. 15 and 16, 1962; Brown's *Profile* (Feb. 1961); Henderson's hospital study (Oct. 1962); the Detroit Board of Education's *Equal Educational Opportunity* (Mar. 1962); the Commission on Community Relations study (June 1962); the Welfare Department's 1961 report.
+- The volume of State Advisory Committees' reports for 1961 (cal.1961.civil-rights-the-executive-5): its title and month.
+
+### Units no source read dates
+- Churchill's speech on housing, as Kornegay quotes it (p. 459).
+- The National Association of Real Estate Boards' code of ethics (p. 367).
+- The assistant attorney general's naming the North Carolina advisory group the best (p. 466; cal.1963-05-23.civil-rights-bill-23): who, and the day.
+- The President's definition of the Commission as "a national civil rights clearing house" (p. 467): occasion.
+
+### To identify
+- The second and third conferences on schools in transition: the page dates the second Mar. 1961 and the third Feb. 1961 (p. 358).
+- "M.E.C.", the assistant who signs Gremillion's letter (p. 339); Virginia's attorney general (p. 344); Willner's given name (p. 376).

@@ -40,3 +40,9 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1963-05 | *Le Monde*; *Paris Match*; *Oxford Mail* | news and pictures | Birmingham; "U.S. Race Trouble Spreads" | *Civil Rights Commission: Hearings on S. 1117 and S. 1219*, 280-81 (Cooke); run crc-2
 1963-06-11 | *New York Times* | news | "Forty-Six Lawyers Urge Wallace To Stand Aside in Alabama University" | *Civil Rights Commission: Hearings on S. 1117 and S. 1219*, 329 (Bloch); run crc-2
 1963-06-11 | *Wall Street Journal* | editorial | a law to demolish housing segregation would coerce ferociously | *Civil Rights Commission: Hearings on S. 1117 and S. 1219*, 327 (Ervin); run crc-2
+1961-01-25 | *Michigan Chronicle* | editorial | Kornegay, "Un-Met Social Problems": migration across State lines | *Civil Rights Commission: Hearings on S. 1117 and S. 1219*, 456 n.3; run crc-3
+1962-10-15 | *Detroit News* | column | Ralph McGill prints a Vicksburg businessman on Mississippi's lack of leadership | the same, 463 n.14; run crc-3
+1962-10-16 | *Detroit News* | series, article III | William C. Matney on Negro leadership in Detroit | the same, 463 n.15; run crc-3
+1963-05-23 | *Greensboro Daily News* | editorial | "Prolong the Civil Rights Commission" | the same, 466; run crc-3
+1963-05-27 | *New York Times* | editorial | "Civil Rights Commission": extend it, and make it permanent | the same, 467; run crc-3
+1963-05-28 | *Washington Post* | editorial | "Civil Rights Pilot" | the same, 465; run crc-3
