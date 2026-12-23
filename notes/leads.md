@@ -3501,3 +3501,15 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - A presidential directive set the weapons to be transferred to military custody in fiscal 1960 and 1961, leaving less than 10 percent of the stockpile in AEC control (VII-IX supp., doc. 11); no day or year given, and it may be of 1959: `cal.1960-02-03.defense-6`.
 - Whether Heeney delivered the aide-memoire at 6 p.m. on May 15 (XXV, doc. 486 n.1); the time field is unset: `cal.1961-05-15.law-of-the-sea`.
 - *American Foreign Policy: Current Documents, 1961*, 355-57 (the Brazil loan announcement), 947-48 (the Taipei communique), 1003 (the Geneva statement), not read.
+
+## *Cankao xiaoxi*, Feb. 9 and 10, 1960 (patch `2026-12-23-ckxx-1960-02-09-sonnet`; merger's copy, Dec. 23, 2026)
+
+### National
+- Eisenhower's remarks at the Veterans of Foreign Wars building, Public Papers 1960-61, not read: `cal.1960-02-08.white-house`.
+- The House Appropriations defense subcommittee hearings, fiscal 1961, not read: `cal.1960-02-08.defense-2`, `cal.1960-02-08.defense-3`, `cal.1960-01-29.defense-3`.
+- The House Science and Astronautics Committee hearing, not read: `cal.1960-02-03.defense-7`.
+- The Committee on Un-American Activities' annual report, not read: `cal.1960-02-07.antisubversion`.
+
+### Names not settled
+- Chinese-only forms carried in pinyin with a Check (Wikipedia or Wikidata matching not done): Moorman, Bohannon (surgeon), Lessing, the Toronto and auto-contract names, the Burmese ministers and National United Front leaders.
+- `sources/people.yaml` and the tree hold both `sekou-toure` and `toure-ahmed-sekou` for one man: `cal.1960-01-30.guinea`.
