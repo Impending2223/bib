@@ -79,3 +79,23 @@ def test_printing_an_entry_leaves_nothing_changed():
         today.html(v)
         assert (vispage.c_html, daybook.SERIES, calsplit.CUR["half"], dict(P.placepages._C["each"])) == before
         assert today.eid is None
+
+
+def test_a_version_is_printed_once_and_as_it_is_alone(monkeypatch):
+    import yaml
+    today = P.Today()
+    blocks = ["  " + yaml.safe_dump([e], allow_unicode=True, width=10_000).replace("\n", "\n  ").rstrip()
+              for _, e in today.lst.entries() if not e["id"].startswith("cal.thread.")][:6]
+    alone = [today.html(today.parse(b)) for b in blocks]
+    calls, html = [], today.html
+    monkeypatch.setattr(today, "html", lambda e: calls.append(e["id"]) or html(e))
+    versions = P.Versions(today)
+    for _ in range(2):
+        assert [versions.printed(b) for b in blocks] == [(h, None) for h in alone]
+    assert len(calls) == len(blocks)
+
+
+def test_a_section_files_entries_are_read_by_id():
+    text = "entries:\n  - id: cal.1961-04-15.x\n    c: One.\n  - id: 'cal.1961-04-16.y'\n    c: Two.\n"
+    assert P.blocks(text) == {"cal.1961-04-15.x": "  - id: cal.1961-04-15.x\n    c: One.",
+                              "cal.1961-04-16.y": "  - id: 'cal.1961-04-16.y'\n    c: Two."}

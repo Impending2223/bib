@@ -60,6 +60,7 @@ polities:
   cs: {name: 'Czechoslovakia', tag: 'CS', aliases: [czechoslovakia]}
   dy: {name: 'Dahomey', tag: 'DY', aliases: [dahomey], hand: true}
   dk: {name: 'Denmark', tag: 'DK', aliases: [denmark]}
+  jm: {name: 'Jamaica', tag: 'JM', aliases: [jamaica]}
   do: {name: 'Dominican Republic', tag: 'DO', aliases: [dominican-republic]}
   ec: {name: 'Ecuador', tag: 'EC', aliases: [ecuador]}
   sv: {name: 'El Salvador', tag: 'SV', aliases: [el-salvador]}
@@ -498,10 +499,10 @@ places:
     - {polity: mw, from: '1964-07-06', name: 'Malawi', src: 'Malawi Independence Act 1964, c. 46, s. 1 (https://www.legislation.gov.uk/ukpga/1964/46/section/1)'}
   west-indies:
     - {polity: uk, until: '1962-05-31', name: 'West Indies', src: 'HC Deb. 31 May 1962, vol. 660, c. 1635: "the day that the Act dissolving the Federation comes into force" (https://api.parliament.uk/historic-hansard/commons/1962/may/31/jamaica-independence-bill); the Order, S.I. 1962/1084, art. 3, leaves the day to the Commissioner to appoint (https://www.legislation.gov.uk/uksi/1962/1084/pdfs/uksi_19621084_en.pdf)'}
-  jamaica:
+  jm:
     - {polity: west-indies, name: 'Jamaica'}
     - {polity: uk, from: '1962-05-31', src: 'HC Deb. 31 May 1962, vol. 660, c. 1635: "the day that the Act dissolving the Federation comes into force" (https://api.parliament.uk/historic-hansard/commons/1962/may/31/jamaica-independence-bill); the Order, S.I. 1962/1084, art. 3, leaves the day to the Commissioner to appoint (https://www.legislation.gov.uk/uksi/1962/1084/pdfs/uksi_19621084_en.pdf)'}
-    - {polity: jamaica, from: '1962-08-06', src: 'Jamaica Independence Act 1962, 10 & 11 Eliz. 2, c. 40, s. 1 (https://www.legislation.gov.uk/ukpga/Eliz2/10-11/40/section/1)'}
+    - {polity: jm, from: '1962-08-06', src: 'Jamaica Independence Act 1962, 10 & 11 Eliz. 2, c. 40, s. 1 (https://www.legislation.gov.uk/ukpga/Eliz2/10-11/40/section/1)'}
   tt:
     - {polity: west-indies, name: 'Trinidad and Tobago'}
     - {polity: uk, from: '1962-05-31', src: 'HC Deb. 31 May 1962, vol. 660, c. 1635: "the day that the Act dissolving the Federation comes into force" (https://api.parliament.uk/historic-hansard/commons/1962/may/31/jamaica-independence-bill); the Order, S.I. 1962/1084, art. 3, leaves the day to the Commissioner to appoint (https://www.legislation.gov.uk/uksi/1962/1084/pdfs/uksi_19621084_en.pdf)'}

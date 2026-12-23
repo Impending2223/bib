@@ -195,11 +195,16 @@ def in_words(pl):
     return f"the {n}" if pl["kind"] == "nation" and THE.match(n) else n
 
 
+_STATES = {}
+
+
 def states():
     """{postal code: gazetteer row}: the States (gazetteer rows `kind: state`)."""
     from . import places
     rows, _ = places._load()
-    return {str(r["st"]).upper(): r for r in rows if r.get("kind") == "state" and r.get("st")}
+    if _STATES.get("of") is not rows:                # once a reading of the gazetteer: every entry asks
+        _STATES.update(of=rows, by={str(r["st"]).upper(): r for r in rows if r.get("kind") == "state" and r.get("st")})
+    return _STATES["by"]
 
 
 def provinces():
