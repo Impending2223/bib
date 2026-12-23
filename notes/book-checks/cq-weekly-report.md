@@ -4,7 +4,7 @@ Card `w.cq-weekly-report`. The owner's Drive scans (no text layer): XVIII no. 3,
 
 ## The copies, Jan. 1960 to Oct. 1963
 
-Listed on the Drive, Dec. 23, 2026 (folder "Congressional Quarterly", `1ivc4W2CL2WZCX7zk5PPnEgBV5Dsv_y1r`; the ids: `notes/drive-inventory.tsv` and the inventories of Nov. 25 and Dec. 1). 1960: every issue but three, Aug. 12, 19 and 26, with supplements of Apr. 1, May 6, June 24 and Aug. 5. 1961: all 52. 1962: four supplements only (May 4, Oct. 5 in two files, Oct. 26). 1963: nothing before Nov. 1. Missing: Aug. 12, 19 and 26, 1960; every regular issue of 1962; January to October 1963.
+Listed on the Drive, Dec. 23, 2026 (folder "Congressional Quarterly", `1ivc4W2CL2WZCX7zk5PPnEgBV5Dsv_y1r`; the ids: `notes/drive-inventory.tsv` and the inventories of Nov. 25 and Dec. 1). 1960: every issue but four, Aug. 5, 12, 19 and 26 (nos. 32-35; of Aug. 5 only the supplement), with supplements of Apr. 1, May 6, June 24 and Aug. 5. The second copy of Sept. 23, 1960 (named 1960-09-23a), is another number, the Special Report "Congress - 1960." 1961: all 52. 1962: four supplements only (May 4, Oct. 5 in two files, Oct. 26). 1963: nothing before Nov. 1. Missing: Aug. 5 (the regular issue), 12, 19 and 26, 1960; every regular issue of 1962; January to October 1963.
 
 ## The OCR texts
 
@@ -18,10 +18,73 @@ issue | Drive id of the text
 1960-01-22 | `1KDVaOVKq0nR37NMvhaD8hrtMOVxRcqnx`
 1960-01-29 | `1phpIyneHvNUWYzo9nRNzFImxFTy7jwyj`
 1960-02-05 | `1RKjQRXYwxRs90sXDpDgpkD-aRN4JugNX`
+1960-02-12 | `1fW8540_w4WlHEYEMADUJqR9Teyh1jwTm`
+1960-02-19 | `1WbDfxMQ1BKA7QFUYyV4CHPBJ6KZRdbv5`
+1960-02-26 | `1D4p91kLLWRSaDSrX59p8BWPpLZizOspC`
+1960-03-04 | `1I6p2RfofWKk-bDIsYHPpALekaMXp6OGY`
+1960-03-11 | `1tTQBjgjXlgxYV4XeNaAJ5xGEgFA2ntUd`
+1960-03-18 | `1MxFRZGL7S4gNsudegpkA8_2m_8gTu8uy`
+1960-03-25 | `1-bjQNYxBLTW2D6Wy319UVQm-shN4iist`
+1960-04-01 | `1ARAtd4BznNagS5C9igfXydoTIheDx3Z4`
+1960-04-01 (supplement) | `161HgfhfqPOqJ1xaqgny8o28bmVweybi2`
+1960-04-08 | `1-tnot7LFKhh-MyMQ4wHMn-STsy9aU7WB`
+1960-04-15 | `1h8TlZIL9dafZNI2rcx2RECQYHGG_11d9`
+1960-04-22 | `1tqLuYRGOtsRYtk3YC_RXPiIDq3eb-Gbb`
+1960-04-29 | `1p7XgjfTYEapB3vME2nlaIUuYsAI_Fjox`
+1960-05-06 | `1Jpx9G_Id3eYNTYB64r1Pw4KfFNzwMWP-`
+1960-05-06 (supplement) | `1Uo_gMaEQD6mjeCD1dZ8Cuj80uN6G80Eu`
+1960-05-13 | `1-8Me6-hMfYyn1yQtgOkDsgghmwwNJhX8`
+1960-05-20 | `1g2VBrPlocAxxjV53ZaR-lRmRiVYpCePt`
+1960-05-27 | `1u0Z_1Xz2GmK-7z-jQD8HtoKKtPL3rlGb`
+1960-06-03 | `1D6jF5NPkHReEtb6bBRzMHW63f6WCF1bt`
+1960-06-10 | `1TRclmnYgt8QXqTpo6CuF093OR70a_yTf`
+1960-06-17 | `1aV1wkI_91Kw5uspEzwXZzb6l2LBODabO`
+1960-06-24 | `18PXx2D5xjiPubQeE4AvQn2iv20xuXKul`
+1960-06-24-2 | `1ZC9e9XW0Wv8LS91WhL48K1wWRteaikFT`
+1960-07-01 | `1rbAToeVRjGSETYMAqe0fcPQok7N7nTsF`
+1960-07-08 | `1xUVzP-u3LtKEoEhobNS8OjGabVaWHJj7`
+1960-07-15 | `1QpepHGbJp3zMP71N2YMy965rlIHewMYj`
+1960-07-22 | `16ky5wb30przPezs-rZe8c5DhB_umnWEy`
+1960-07-29 | `1KnjSuFi9TRFU3UnDjC1F3S_QM847qehZ`
+1960-08-05-supplement | `12Yye_LAYQB6JZZVKG1t0NVMUD0bV4fyW`
+1960-09-02 | `10h8JVrMWz74mMLkOgjk3gxAgWzj8KQjT`
+1960-09-09 | `1tcdodTpOODTBNJS19hMMZHo5tOQcU9k0`
+1960-09-16 | `1mhMryzSAz1-UEQfwG1h1bUx43O3DiDC1`
+1960-09-23 | `1CKbxWkQpzjr0A88XRrKTt1mQPdP_IsqI`
+1960-09-23a | `1lty5IfWUafudusyHp8CPkLOX2rf-ljN8`
+1960-09-30 | `1vlmJVzGG5UrjOPScgxbgC_SKN4Mk-ZhX`
+1960-10-07 | `1RUs3xuHlcAlLnRbqNF3RO0DOskgeXqHG`
+1960-10-14 | `1a0i0OGAUfkK__3DQ3zHqOamMgCzYhGd0`
+1960-10-21 | `12CjdNtlSFZ20BHzF7qJiYqXvohXaTbZ1`
+1960-10-28 | `1wQBaEQQCnIJVvfNXTRW7BW26rzr0Hdd_`
+1960-11-04 | `1VQT6iNiCyNjkG7ZtH9twSarSK-wJkBn5`
+1960-11-11 | `1O0Wvm0quAS2ccP4K4qqwVmWrHcQl-EXk`
+1960-11-18 | `1QQR5uI8BpXk2U4i94PsS-kPfB61wPQQf`
+1960-11-25 | `1tiCYBBMyfSxLg6JGZBZEYAFxU4ONz0_k`
+1960-12-02 | `12cCdgwRVGV5jXEXm_Pxzu1mz_fpIBSlE` (the ninth session's; a second, `1hedpj4C67d6R0iKjaoRZcTVcmfuBqH8C`, was uploaded a few minutes after it)
+1960-12-09 | `1w4jPUZpUlMucE_3X1TfmqJ2vdddJpoMM`
+1960-12-16 | `1hmtn27ha-rjosylcIWXJK1vwpTC87WPH`
+1960-12-23 | `1xvso0RoD1H2vQVPgnGJs_5N0PbrKv9Et`
+1960-12-30 | `1lVRfajPTUoHcc39QNv-7rsCvKEHqfXVl`
+1961-01-06 | `1H0uiniIJReyTOZeunkucIrBCiXdFPjlt`
+1961-01-13 | `1Vjx0uC2DhXpUk-lV1z-wVYgV6xV3sZCK`
+1961-01-20 | `1bItnS4VdhO3A1XTFgkwLAToUwYsE3THY`
+1961-01-27 | `1OaKrtD0vX0gEp06EGIR52hOUY0-TvTto`
+1961-02-03 | `1rAz_is_fxHondYEU_L7A4v3hQfJR3vxR`
+1961-02-10 | `10emPGHnJKNCYsgIvUwB7u-cSLGoGiFg3`
+1961-02-17 | `1gK_sl6Z6zokcXSgQ1IaLrvdX0jkwpUSz`
+1961-02-24 | `16IOUIEdwdCsBwTrpgkRHa3bEIm69EP_2`
+1961-03-03 | `1gpr4ZrU5Z8FLNdw_WrRJdVolpRdZY9Hu`
+1961-03-10 | `1WtB_X9b7cH3sJL28TKKPNzQElMNzzydU`
+1961-03-17 | `1T26ASG7ROS1moHa0MdqX-XiI-cIjY34b`
+1961-03-24 | `11gTIO3vh3l-d0hXkUMHkwUefW90PnFpU`
+1961-03-31 | `1JKcrB8TJc8b-o29cvRJLiirh6EDRRM8G`
 
 ## Read
 
-Jan. 15, p. 91; Jan. 29, p. 140. Left: every other page of both issues (contents and thumbnails seen only to find the pages; no unit taken from them). The Morton statement that begins at the foot of p. 140 runs onto p. 141 and is left with it.
+Whole, by a Sonnet and three Haiku readers, their findings in `cq-weekly-report-<date>.md`: Jan. 1, 8 and 15, 1960.
+
+Before that, by the run jan-1960-names: Jan. 15, p. 91; Jan. 29, p. 140. Left: every other page of both issues (contents and thumbnails seen only to find the pages; no unit taken from them). The Morton statement that begins at the foot of p. 140 runs onto p. 141 and is left with it.
 
 ## Cites checked (C29)
 

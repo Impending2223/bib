@@ -388,9 +388,15 @@ entries:
     date: '1962-12-03'
     place: washington
     thread: japan
-    c: 'Second meeting of the Joint Committee, Washington. Kennedy at lunch, Dec. 3: Japan''s growth "the most extraordinary, modern industrial miracle"; the two to work as partners against a Chinese domination of Asia. Rusk and Dillon to Ōhira, apart: Japanese purchases of American arms to offset the dollars spent on the bases.'
-    n: 'Remarks at a Luncheon in Honor of a Japanese Trade Delegation, [1962 Pub. Papers 850](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=910) (Dec. 3, 1962). FRUS 1961–63, XXII, docs. [361](https://history.state.gov/historicaldocuments/frus1961-63v22/d361), [362](https://history.state.gov/historicaldocuments/frus1961-63v22/d362). See [[cal.1961-11-02.japan-and-korea]]. Names: Kennedy, Rusk, Dillon, Ōhira.'
-    tags: [name:kennedy-john-f, name:rusk-dean, name:dillon-c-douglas, name:ohira-masayoshi, a:place:washington, a:polity:jp]
+    c: 'Second meeting of the Joint Committee, Washington. Kennedy at lunch, Dec. 3: Japan''s growth "the most extraordinary, modern industrial miracle"; the two to work as partners against a Chinese domination of Asia. Rusk and Dillon to Ōhira, apart: Japanese purchases of American arms to offset the dollars spent on the bases.{1} By Dillon''s letter of 1964, he and Rusk also took up Japan''s defense budget and offsets for American spending there with Ōhira and Tanaka.{2}'
+    n: '[FRUS 1964–68, XXIX, pt. 2, doc. 6](https://history.state.gov/historicaldocuments/frus1964-68v29p2/d6). Remarks at a Luncheon in Honor of a Japanese Trade Delegation, [1962 Pub. Papers 850](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=910) (Dec. 3, 1962). FRUS 1961–63, XXII, docs. [361](https://history.state.gov/historicaldocuments/frus1961-63v22/d361), [362](https://history.state.gov/historicaldocuments/frus1961-63v22/d362). See [[cal.1961-11-02.japan-and-korea]]. Names: Kennedy, Rusk, Dillon, Ōhira.'
+    src:
+      c: a7e3beee
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=910: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v22/d361: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v29p2/d6: 2'
+    tags: [name:kennedy-john-f, name:rusk-dean, name:dillon-c-douglas, name:ohira-masayoshi, a:place:washington, a:polity:jp, name:tanaka-kakeui]
   - id: cal.1962-12-03.governors-mn-recount
     when: Dec. 3
     date: '1962-12-03'
@@ -3714,13 +3720,18 @@ entries:
     date: '1962-12-15'
     thread: mississippi
     also: [civil-rights-the-executive]
-    c: 'Robert Kennedy to Hannah: the Civil Rights Commission''s hearings in Mississippi, already put off from October and December, to be put off again. If Barnett''s and Paul Johnson''s contempt case goes to a jury, "the claim will be made that the Civil Rights Commission is working with the Department of Justice publicly to prejudice the State of Mississippi and its officials in the minds of the jury." A report "could be prepared, without any need for public hearings in the state."'
-    n: '[[w.dittmer-local-people]], 195 (the letter; Hannah''s reply, Jan. 2: "this decision is difficult for us"). To check: Robert Kennedy to Hannah, Dec. 15, 1962, and Hannah to Kennedy, Jan. 2, 1963, Marshall Papers, box 30, JFK Library (cited by [[w.dittmer-local-people]], 195 n.3). Names: Robert Kennedy, Hannah, Barnett, Paul Johnson.'
+    c: 'Robert Kennedy to Hannah: the Civil Rights Commission''s hearings in Mississippi, already put off from October and December, to be put off again.{2} If Barnett''s and Paul Johnson''s contempt case goes to a jury, "the claim will be made that the Civil Rights Commission is working with the Department of Justice publicly to prejudice the State of Mississippi and its officials in the minds of the jury." A report "could be prepared, without any need for public hearings in the state."{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.dittmer-local-people]], 195 (the letter; Hannah''s reply, Jan. 2: "this decision is difficult for us"); [[w.civil-rights-commission-hearings-1963]], 32 (the October hearing put off and canceled); [[w.hr-rep-88-914]], pt. 2, 23. To check: Robert Kennedy to Hannah, Dec. 15, 1962, and Hannah to Kennedy, Jan. 2, 1963, Marshall Papers, box 30, JFK Library (cited by [[w.dittmer-local-people]], 195 n.3). Names: Robert Kennedy, Hannah, Barnett, Paul Johnson.'
     src:
       c: 2590c272
       rows:
-        - 'w.dittmer-local-people 195: all'
-        - 'via w.dittmer-local-people 195 n.3a: all'
+        - 'w.dittmer-local-people 195: 2, 3'
+        - 'via w.dittmer-local-people 195 n.3a: 2, 3'
+        - 'w.civil-rights-commission-hearings-1963 32: 2'
+        - 'w.hr-rep-88-914 pt. 2, 23: 2, 3'
     tags: [name:kennedy-robert-f, name:hannah-john-a, name:barnett-ross-r, name:johnson-paul-b-jr, state:ms, a:place:mississippi]
     time_range:
       - 1962-12-15T14:00Z
@@ -7956,6 +7967,24 @@ entries:
       rows:
         - 'w.gaulle-discours-et-messages-vol 55: 1, 2'
     tags: [name:de-gaulle-charles]
+  - id: cal.1962-12.republican-party-4
+    when: Dec.
+    date: 1962-12
+    thread: republican-party
+    c: 'Offers and feelers to Nixon after the defeat: the presidency of a Midwestern university and of one in Southern California; chairman of Chrysler; commissioner of baseball. Hess and Chotiner suggest the Republican National Committee''s chairmanship; he does not seriously consider it. By December old Nixon hands are conferring on his future.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 40. Names: Nixon, Hess, Chotiner. Check: the days of the offers.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Finch, by his later account: "there never was any question of his withdrawal from the political arena, at least as party unifier"; he would not run again ([[w.witcover-resurrection-of-richard-nixon]], 40).'
+    tags: [name:nixon-richard-m, name:hess-stephen, name:chotiner-murray-m]
+  - id: cal.1962-12.elections-1962
+    when: Dec.
+    date: 1962-12
+    thread: elections-1962
+    c: 'A month after the election the two parties admit to spending about the same in California: $1,421,000 for the Republicans, $1,482,000 for the Democrats.'
+    n: '[[w.ambrose-nixon-1987]], 670. Check: the day.'
+    tags: [state:ca, ok:fields-place]
   - id: cal.1962-12-31.france-3
     when: Dec. 31
     date: '1962-12-31'
