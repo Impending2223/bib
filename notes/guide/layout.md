@@ -122,6 +122,8 @@ build/                    generated pages (git-ignored); build/days/, the calend
                           the last check passed; build-<page>.pickle and build-<page>/, the stages a build finished;
                           prcheck.json, ./bib prcheck's steps; lock. Safe to delete: the next run starts from the beginning
 tools/bib/                the code behind ./bib
+                          (a build makes each calendar entry once for all the pages that show it the same, build.py ONCE and
+                          firsts.py, and shares the pages over the processors, par.py; BIB_JOBS=1 uses one)
 tools/congress/           one-time scripts that made congress/ (see below)
 tools/executive/          the one-time script that seeded executive/ from POCOM
 ```
