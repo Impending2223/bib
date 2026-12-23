@@ -3533,3 +3533,18 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 
 ### Names not settled
 - "Curtis" (with Timmons), "Davidson", Raymond's full name (XXXII, doc. 326); "Dean" with Rusk on Feb. 14 (XVI, doc. 14).
+
+## FRUS Feb. 15-19, 1964 (frus-1964-02-5, Sonnet reader, merged Dec. 23, 2026)
+
+### Sources not reached
+
+- XXXIII, doc. 464: the questions and answers of Ball's background briefing, Feb. 18, not printed (cal.1964-02-18.cyprus).
+- XXXI, doc. 522: the estimate's last section, "The Outlook for the Leoni Administration," left out of the print, cited in the document (cal.1964-02-19.latin-america-venezuela).
+- *Department of State Bulletin*, Feb. 10 and Mar. 16, 1964: Alexis Johnson's Jan. 20 speech and Rusk's Feb. 27 news conference (cal.1964-01-20.middle-east-2, cal.1964-02-27.cuba).
+- Komer, "The UAR/Israeli Missile Problem," cited in XVIII, doc. 13 as attached, not printed (cal.1964-02-15.israel; witness row).
+- State's paper on Portuguese African Territories, cited in XII, doc. 149 n.2 (cal.1964-02-18.africa-3; witness row).
+- Tokyo telegrams 2390 and 2400 on the ROK-Japan settlement, cited in XXIX, pt. 1, doc. 337 n.3.
+
+### Names not settled
+
+- "WW", who opens the GATT agriculture committee at Geneva, Feb. 18; the telegram gives initials only (cal.1964-02-18.trade; FRUS 1964-68, VIII, doc. 228).
