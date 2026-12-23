@@ -26,7 +26,7 @@ None. Every dated unit in the 30 documents has an entry, a join to an existing e
 - The Penfield letter to Bundy (doc. 199, file 770.5411/1-3161): day not given in the note; cal.1961-09-05.africa-3 carries a Check on its day.
 - NIE 11-4-61 (Aug. 24, 1961; cited at doc. 240 n.2): not held; "To check" in cal.1961-09-06.defense-soviet-forces-5.
 - NIE 11-8-61 (day not given; cited at doc. 240 n.2): not held.
-- SNIE 11-9-61 (Apr. 25, 1961): the entry cal.1961-04-25.testing-2 is "To check"; the text was not in the copy.
+- SNIE 11-9-61 (Apr. 25, 1961): the entry cal.1961-04-25.testing-5 is "To check"; the text was not in the copy.
 - Telegram 164 from Kabul, Sept. 7 (doc. 39 n.2): not held; "To check" in cal.1961-09-06.south-asia-3.
 - Telegram 295 from Elisabethville, Sept. 2, and American Foreign Policy: Current Documents, 1961, 829–30 (doc. 103 nn.2–3): not held; "To check" in cal.1961-09-06.congo-4.
 - The Soviet ambassador at Belgrade (doc. 175 n.2): not named in the telegram; "Check".

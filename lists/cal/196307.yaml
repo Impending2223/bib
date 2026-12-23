@@ -43,6 +43,7 @@ entries:
     date: '1963-07-01'
     place: washington
     thread: middle-east-yemen
+    also: [saudi-arabia]
     c: 'Kennedy to Faisal: the air unit dispatched.'
     n: '[FRUS 1961–63, XVIII, doc. 286](https://history.state.gov/historicaldocuments/frus1961-63v18/d286). See [[cal.1963-06-13.middle-east]]. Names: Kennedy, Faisal ibn Abd al-Aziz Al Saud.'
     tags: [name:kennedy-john-f, name:faisal-ibn-abd-al-aziz-al-saud]
@@ -71,8 +72,8 @@ entries:
   - id: cal.1963-07-01.africa
     when: July 1
     date: '1963-07-01'
-    thread: africa
-    also: [robert-kennedy]
+    thread: south-africa
+    also: [robert-kennedy, portugal]
     c: 'Schlesinger to Robert Kennedy, before the UN votes on Portugal and South Africa: is Defense right that the Azores bases and the South African tracking stations are "so indispensable to us that they must determine our African policy"? Kennedy underlines it: "Have me speak to Bob M about this Wed."'
     n: '[[w.schlesinger-robert-kennedy-and-his]], 561. To check: Schlesinger to Robert Kennedy, July 1, 1963, RFK Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 561 n.8). Names: Schlesinger, Robert Kennedy, McNamara.'
     src:
@@ -175,7 +176,7 @@ entries:
     date: '1963-07-01'
     place: peking
     thread: china-zhou-foreign
-    also: [africa, china-foreign]
+    also: [china-foreign, ghana]
     follows:
       - cal.1963-07-01.china-leadership-9
     c: Peking. Zhou Enlai attends the national day reception given by the Ghanaian Ambassador, Mercer.
@@ -305,6 +306,13 @@ entries:
     also: [defense]
     c: The representative of the Joint Staff leaves the Intelligence Board.
     n: '[[w.jackson-allen-welsh-dulles-vol-2]], 171. Made public: [[w.jackson-allen-welsh-dulles-vol-2]] (released by the CIA''s Historical Review Program, Apr. 26, 1994). Printed for internal circulation: [[w.jackson-allen-welsh-dulles-vol-2]] (CIA Historical Staff, 1973). Check: the place.'
+  - id: cal.1963-07-01.israel
+    when: July 1
+    date: '1963-07-01'
+    thread: israel
+    c: Hart answers Talbot on the proposed guarantee to Israel.
+    n: '[FRUS 1961–63, XVIII, doc. 253](https://history.state.gov/historicaldocuments/frus1961-63v18/d253) (n.1). Made public: FRUS 1961–63, XVIII (1995). To check: Hart to Talbot, July 1, 1963, Central Files, POL ARAB-ISR (cited by FRUS 1961–63, XVIII, doc. 253 n.1). See [[cal.1963-05-27.israel]]. Names: Hart, Talbot. Check: what Hart said.'
+    tags: [name:hart-parker-t, name:talbot-phillips]
   - id: cal.1963-07-02.march-on-washington
     when: July 2
     date: '1963-07-02'
@@ -461,7 +469,7 @@ entries:
     time: 1963-07-02T08:00Z
     place: peking
     thread: china-zhou-foreign
-    also: [south-asia, china-foreign]
+    also: [china-foreign, ghana, india]
     follows:
       - cal.1963-07-02.china-leadership-2
     c: Zhou Enlai tells Ghana's Ambassador, Mercer, that, India being unwilling to negotiate and some states against a meeting, another Colombo meeting of the six, of heads or of foreign ministers, is not needed, the six can keep in touch by letter;{1} if the foreign ministers must meet China does not object, on one condition, that China and India send responsible persons to sit in and state their views directly, so there is no misunderstanding. The Sino-Indian boundary can be settled only by the two sides, with no third party.{2}
@@ -580,6 +588,21 @@ entries:
     c: 'De Gaulle''s memo for coming Councils of Ministers: the economy, chiefly the farm regulations; politics, chiefly relations with England and a possible revival of political union; military affairs (strategy, the multilateral force, production); education; youth.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 346. Made public: [[w.gaulle-lettres-notes-et-carnets-1986]] (1986). Names: de Gaulle. Check: the place.'
     tags: [name:de-gaulle-charles]
+  - id: cal.1963-07-02.desegregation-public-places
+    when: July 2
+    date: '1963-07-02'
+    place: washington
+    thread: desegregation-public-places
+    also: [robert-kennedy]
+    c: The Justice Department files a brief in the federal court for western Virginia, and an AP dispatch from Washington attributes to Robert Kennedy charges that Judge Aiken of Danville runs a court of rancor where Negroes get no fair trial.{1}
+    n: '[[w.civil-rights-rules-hearings-hr-7152]], 396, 400 (Tuck and the Danville bar''s telegram, July 3, 1963). To check: the Justice Department''s brief, U.S. District Court, W.D. Va. (1963); the AP dispatch, Washington, July 2, 1963 (both cited by [[w.civil-rights-rules-hearings-hr-7152]], 400). Names: Kennedy, Aiken. Check: the brief and the dispatch are known from the bar''s answer alone.'
+    src:
+      c: 0c272094
+      rows:
+        - 'w.civil-rights-rules-hearings-hr-7152 396, 400: ?'
+        - 'via x.1963-07-02.justice-department-brief-danville: 1'
+        - 'via x.1963-07-02.ap-dispatch-washington-on-judge-aiken: 1'
+    tags: [name:kennedy-robert-f, name:a-m-aiken, state:va, a:place:danville, city:danville, ok:city-tag]
   - id: cal.1963-07-03.king
     when: July 3
     date: '1963-07-03'
@@ -771,6 +794,24 @@ entries:
     c: 'De Gaulle drafts a communiqué: Le Monde reports what he is said to have told parliamentarians the day before, in private talks no journalist attended, falsely and tendentiously; the public is again warned against papers claiming to know the head of state''s thought.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 347. Made public: [[w.gaulle-lettres-notes-et-carnets-1986]] (1986). The order: after [[cal.1963-07-02.europe-and-the-alliance-federal-republic]], the communiqué of July 3 denies Le Monde''s report of the remarks of the day before to parliamentarians ([[w.gaulle-lettres-notes-et-carnets-1986]], 347). Names: de Gaulle. Check: the place.'
     tags: [name:de-gaulle-charles]
+  - id: cal.1963-07-03.desegregation-public-places
+    when: July 3
+    date: '1963-07-03'
+    place: danville
+    thread: desegregation-public-places
+    follows:
+      - cal.1963-07-02.desegregation-public-places
+    c: The Danville Bar Association, in special session, unanimously calls the Justice Department's charges against Judge Aiken false and irresponsible and censures those behind them, the Attorney General among them;{2} its president, George B. Anderson, telegraphs Tuck.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.civil-rights-rules-hearings-hr-7152]], 396–97, 400 (the telegram with its resolution). See [[cal.1963-07-02.desegregation-public-places]]. Names: Anderson, Aiken, Kennedy, Tuck.'
+    src:
+      c: 494da47e
+      rows:
+        - 'w.civil-rights-rules-hearings-hr-7152 396–97, 400: ?'
+        - 'via x.1963-07-03.anderson-to-tuck: 3'
+    tags: [name:george-b-anderson, name:a-m-aiken, name:kennedy-robert-f, name:tuck-william-m, state:va, city:danville, a:place:danville]
   - id: cal.1963-07-04.elections-1964
     when: July 4
     date: '1963-07-04'
@@ -847,7 +888,7 @@ entries:
     thread: civil-rights-organizations
     also: [mayors, march-on-washington]
     c: Chicago, the NAACP's fifty-fourth convention.{1} Daley, who had said at its opening "there are no ghettos in Chicago," leads ten thousand delegates down State Street; in Grant Park twenty minutes of boos drive him from the microphone;{2} he blames "the Republicans." The Reverend J. H. Jackson of the National Baptist Convention, just out against the March on Washington, booed; hecklers pin him to a wall, "Kill him!", until police take him off.{3}
-    n: '[[w.branch-parting-the-waters]], 848; [[w.ralph-northern-protest]], 18–19 (Daley heckled; Jackson: "Uncle Tom must go!"); [[w.anderson-confronting-the-color-line]], 111–12 (Daley in the march; a caucus of about a hundred keeps him from speaking at the rally); [[w.cohen-american-pharaoh]], 302–4. Check: Cohen and Taylor give 50,000 marchers (303) and fifteen minutes of boos (304). To check: The Crisis, Aug.-Sept. 1963, 389–400; *Chicago Sun-Times*, July 5, 1963, at 4; *Chicago Defender*, July 6, 1963, at 1; *New York Times*, July 5, 1, July 6, 1963, 1; *Newsweek*, July 15, 1963, at 20 (cited by [[w.branch-parting-the-waters]], 848 n.1). Check: the day of Daley''s "no ghettos" and of Jackson''s statement. See [[cal.1963-07-02.march-on-washington]]. Names: Daley.'
+    n: '[[w.branch-parting-the-waters]], 848; [[w.ralph-northern-protest]], 18–19 (Daley heckled; Jackson: "Uncle Tom must go!"); [[w.anderson-confronting-the-color-line]], 111–12 (Daley in the march; a caucus of about a hundred keeps him from speaking at the rally); [[w.cohen-american-pharaoh]], 302–4; [[w.civil-rights-rules-hearings-hr-7152]], 497 (Abernethy: a speaker urging work and saving was booed). Check: Cohen and Taylor give 50,000 marchers (303) and fifteen minutes of boos (304). To check: The Crisis, Aug.-Sept. 1963, 389–400; *Chicago Sun-Times*, July 5, 1963, at 4; *Chicago Defender*, July 6, 1963, at 1; *New York Times*, July 5, 1, July 6, 1963, 1; *Newsweek*, July 15, 1963, at 20 (cited by [[w.branch-parting-the-waters]], 848 n.1). Check: the day of Daley''s "no ghettos" and of Jackson''s statement. See [[cal.1963-07-02.march-on-washington]]. Names: Daley.'
     src:
       c: 9b75bb9f
       rows:
@@ -858,6 +899,7 @@ entries:
         - 'w.ralph-northern-protest 18–19: ?'
         - 'w.anderson-confronting-the-color-line 111–12: 2'
         - 'w.cohen-american-pharaoh 302–4: 1, 3'
+        - 'w.civil-rights-rules-hearings-hr-7152 497: ?'
     tags: [name:daley-richard-j, state:il, city:chicago, a:place:chicago, a:place:washington]
   - id: cal.1963-07-04.civil-rights-bill
     when: July 4
@@ -1308,6 +1350,7 @@ entries:
     when: July 5
     date: '1963-07-05'
     thread: middle-east-yemen
+    also: [saudi-arabia]
     c: Hard Surface, the fighter unit for Saudi Arabia, arrives, UN observers there and Saudi adherence to the disengagement agreement near certain. To leave by Sept. 15; kept through the autumn at State's wish.
     n: '[[w.poole-joint-chiefs-of-staff]], 244.'
     src:
@@ -2069,6 +2112,24 @@ entries:
     c: 'Adenauer writes Kennedy: the BBC and the *New York Times* spread "incorrect information" about the talks with de Gaulle.'
     n: '[[w.granieri-ambivalent-alliance]], 179, n.83 (AAPD 1963, 728–29). To check: AAPD 1963. Names: Adenauer, Kennedy, de Gaulle.'
     tags: [polity:de, name:adenauer-konrad, name:kennedy-john-f]
+  - id: cal.1963-07-08.civil-rights-the-executive
+    when: July 8
+    date: '1963-07-08'
+    place: washington
+    thread: civil-rights-the-executive
+    also: [africa]
+    c: 'Kaysen sends Kennedy State''s status report of African reactions to civil rights in the United States: direct approaches at the highest levels have won a greater understanding and were appreciated; federal limits on progress are better grasped, though not fully; the President''s words and acts are clearly understood and appreciated, but several posts report a latent concern that could surface if things worsen.'
+    n: 'Editorial Note, [FRUS 1961–63, XXI, doc. 221](https://history.state.gov/historicaldocuments/frus1961-63v21/d221). Made public: FRUS 1961–63, XXI (1995). To check: Kaysen to Kennedy, July 8, 1963, Kennedy Library, National Security Files, Countries Series, Africa (cited by FRUS 1961–63, XXI, doc. 221). See [[cal.1963-06-19.civil-rights-the-executive-2]]. Names: Kaysen, Kennedy. Check: the place.'
+    tags: [name:kaysen-carl, name:kennedy-john-f]
+  - id: cal.1963-07-08.space
+    when: July 8
+    date: '1963-07-08'
+    place: washington
+    thread: space
+    also: [soviet-union-space]
+    c: Dryden writes Blagonravov on the cooperative space agreement.
+    n: '[FRUS 1961–63, XXV, doc. 400](https://history.state.gov/historicaldocuments/frus1961-63v25/d400) (the Editorial Note gives the date only). Made public: FRUS 1961–63, XXV (2001). To check: Department of State Bulletin, Sept. 9, 1963, 405 (cited by FRUS 1961–63, XXV, doc. 400). Names: Dryden, Blagonravov.'
+    tags: [name:dryden-hugh-l, name:blagonravov-anatoli-a]
   - id: cal.1963-07-09.railroads
     when: July 9
     date: '1963-07-09'
@@ -2455,7 +2516,7 @@ entries:
     when: July 10
     date: '1963-07-10'
     thread: china-liu
-    also: [africa, china-foreign]
+    also: [china-foreign, guinea]
     c: Liu Shaoqi replies by letter to President Sékou Touré of Guinea, warmly welcoming the positive results of the conference of African heads of state in strengthening African unity and opposing old and new colonialism, and wishing the friendly cooperation of China and Guinea ever greater strength.
     n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 288 (July 10, 1963). Made public: [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 288 (2001; marking not seen). Names: Liu Shaoqi, Toure.'
     src:
@@ -2579,7 +2640,7 @@ entries:
     when: July 11
     date: '1963-07-11'
     thread: africa
-    also: [defense]
+    also: [defense, portugal]
     c: 'McNamara to Rusk, a cost-benefit analysis discounting the strategic case for the Azores and the tracking stations: "I believe the decisions on these issues should be based on general considerations of foreign policy."'
     n: '[[w.schlesinger-robert-kennedy-and-his]], 561. To check: Robert McNamara to Dean Rusk, July 11, 1963, RFK Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 561 n.8). See [[cal.1963-07-01.africa]]. Names: McNamara, Rusk.'
     src:
@@ -2599,12 +2660,16 @@ entries:
     date: '1963-07-11'
     place: saigon
     thread: vietnam-saigon
-    c: 'Nolting back in Saigon, for a last try at the policy of support for Diệm. By Schlesinger''s account: the Buddhists unappeasable; American pressure, above all a public disavowal, would only incite Diệm to repression or his opponents to a coup; separating Diệm from the Nhus "would be like separating Siamese twins."'
-    n: '[[w.schlesinger-thousand-days-1965]], 989. Names: Nolting, Ngô Đình Diệm.'
+    c: 'Nolting back in Saigon, for a last try at the policy of support for Diệm.{2} By Schlesinger''s account: the Buddhists unappeasable; American pressure, above all a public disavowal, would only incite Diệm to repression or his opponents to a coup; separating Diệm from the Nhus "would be like separating Siamese twins."{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[FRUS 1961–63, III, doc. 134](https://history.state.gov/historicaldocuments/frus1961-63v03/d134) (n.2: Nolting returned July 11). [[w.schlesinger-thousand-days-1965]], 989. Names: Nolting, Ngô Đình Diệm.'
     src:
       c: 1f09b16f
       rows:
-        - 'w.schlesinger-thousand-days-1965 989: all'
+        - 'w.schlesinger-thousand-days-1965 989: 2, 3'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v03/d134: 2'
     tags: [name:nolting-frederick-e-jr, name:ngo-dinh-diem, place:saigon, a:place:saigon]
   - id: cal.1963-07-11.civil-rights-bill
     when: July 11
@@ -2765,6 +2830,13 @@ entries:
       rows:
         - 'w.gaulle-lettres-notes-et-carnets-1986 351: 1, 2'
     tags: [name:de-gaulle-charles]
+  - id: cal.1963-07-11.transportation
+    when: July 11
+    date: '1963-07-11'
+    place: washington
+    thread: transportation
+    c: House Public Works reports H.R. 7195, the highway amendments.
+    n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1925.'
   - id: cal.1963-07-12.civil-rights-bill
     when: July 12
     date: '1963-07-12'
@@ -3018,6 +3090,13 @@ entries:
     c: 'De Gaulle to Auguste Lecœur on Le Partisan: what gives a life its reason is to have believed, willed and done something at risk; some think the best they did was to fight together when it was hard.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 352. Made public: [[w.gaulle-lettres-notes-et-carnets-1986]] (1986). Names: de Gaulle, Lecœur. Check: the place.'
     tags: [name:de-gaulle-charles, name:auguste-lec-ur]
+  - id: cal.1963-07-12.civil-rights-the-executive
+    when: July 12
+    date: '1963-07-12'
+    thread: civil-rights-the-executive
+    c: Louis F. Fetterly, a Los Angeles attorney, asks the Commission on Civil Rights for a copy of its questionnaire to colleges on fraternities' admission policies, and how these private groups concern its study.
+    n: '[[w.civil-rights-rules-hearings-hr-7152]], pt. 2, 567, 572. Exhibit F-1. Names: Fetterly.'
+    tags: [name:louis-f-fetterly, ok:fields-place]
   - id: cal.1963-07-13.europe-and-the-alliance
     when: July 13–14
     date: '1963-07-13'
@@ -3403,7 +3482,7 @@ entries:
     date: '1963-07-15'
     time: 1963-07-15T15:30Z
     place: washington
-    thread: africa
+    thread: tanzania
     also: [peace-corps]
     c: 'Nyerere, President of Tanganyika, at the White House: the Addis Ababa conference, and an East African federation. The Peace Corps to send 80 teachers to Tanganyika in November.'
     n: 'Remarks of Welcome at the White House to President Nyerere of Tanganyika, [1963 Pub. Papers 561](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=619) (July 15, 1963); Joint Statement Following Discussions With President Nverere of Tanganyika, [1963 Pub. Papers 565](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=623) (July 16, 1963). The time is the first day''s. To check: [[w.muehlenbeck-betting-on-the-africans]]. See [[cal.1963-05-22.africa]]. Names: Nyerere.'
@@ -3608,7 +3687,7 @@ entries:
     when: July 15
     date: '1963-07-15'
     thread: china
-    also: [africa]
+    also: [south-africa]
     c: 'Xinhua, by authority, issues a statement: the Chinese government will go on having no economic or trade relations with the South African colonial authorities, and firmly supports the just struggle of the South African people.'
     n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 288–289 (July 15, 1963).'
     src:
@@ -3644,7 +3723,7 @@ entries:
     cut_from:
       '2': '1'
       '3': '1'
-    n: '[FRUS 1961–63, VII, doc. 326](https://history.state.gov/historicaldocuments/frus1961-63v07/d326) (Washington, July 15, 1963, 9:01 p.m.). [[w.chang-friends-and-enemies]], 242–43 ("the same evening"; drafted in longhand); [[w.qian-xiangli-lishi-de-bianju]], 357 (the cable to Harriman of July 15, on China); [[w.qian-xiangli-lishi-de-bianju]], 447 (Kennedy''s instruction to Harriman on his arrival at Moscow: a nuclear China, even with little capacity, "very dangerous to all of us"; to learn Khrushchev''s view of limiting or ending China''s program and whether he would let the United States act). Made public: 1990 ([[w.chang-friends-and-enemies]], 243). Names: Kennedy, Harriman, Khrushchev, Read.'
+    n: '[FRUS 1961–63, XXII, doc. 180](https://history.state.gov/historicaldocuments/frus1961-63v22/d180) (the message as quoted there). [FRUS 1961–63, VII, doc. 326](https://history.state.gov/historicaldocuments/frus1961-63v07/d326) (Washington, July 15, 1963, 9:01 p.m.). [[w.chang-friends-and-enemies]], 242–43 ("the same evening"; drafted in longhand); [[w.qian-xiangli-lishi-de-bianju]], 357 (the cable to Harriman of July 15, on China); [[w.qian-xiangli-lishi-de-bianju]], 447 (Kennedy''s instruction to Harriman on his arrival at Moscow: a nuclear China, even with little capacity, "very dangerous to all of us"; to learn Khrushchev''s view of limiting or ending China''s program and whether he would let the United States act). Made public: 1990 ([[w.chang-friends-and-enemies]], 243). Names: Kennedy, Harriman, Khrushchev, Read.'
     src:
       c: 2d1fb368
       rows:
@@ -3659,7 +3738,7 @@ entries:
     when: July 15
     date: '1963-07-15'
     place: washington
-    thread: africa
+    thread: tunisia
     also: [testing]
     c: 'Washington. Rusk with Mongi Slim, Tunisia''s foreign minister, Ambassador Bourguiba with him: five conversations, by Stackhouse''s memoranda. On Tunisia''s relations with France, Slim: the Bizerte problem "on the way to solution," de Gaulle still "mysterious," France holding to rights of a colonial character from the Protectorate. Rusk: de Gaulle has decided to put France''s relations with all the Arab states on a solid, friendly basis.'
     n: '[FRUS 1961–63, XXI, doc. 185](https://history.state.gov/historicaldocuments/frus1961-63v21/d185) (Washington, July 15, 1963, "Tunisian Relations with France," drafted by Stackhouse July 18, the third of five memoranda of the day''s talks; the others filed under Portugal, Ethiopia, the Soviet test ban and aid to Tunisia). [[w.chang-friends-and-enemies]], 241 n.25 (a Stackhouse memorandum of the meeting, cited, with the record of Harriman''s talk with the Danish ambassador of July 1, for the administration''s outward caution before the Moscow talks: the Soviets might yet give up an East-West accord to settle their dispute with China). Made public: 1990 ([[w.chang-friends-and-enemies]], 241 n.25); the memorandum on France, FRUS 1961–63, XXI (1995). To check: Stackhouse memo, meeting of Rusk and Mongi Slim, July 15, 1963, FOIA release in Chang''s possession (cited by [[w.chang-friends-and-enemies]], 241 n.25b). See [[cal.1963-07-01.testing]]. Names: Rusk, Slim, Bourguiba, de Gaulle, Stackhouse.'
@@ -3670,6 +3749,14 @@ entries:
         - 'w.chang-friends-and-enemies 241 n.25: ?'
         - 'via x.1963-07-15.stackhouse-memo-rusk-slim: ?'
     tags: [polity:us, polity:tn, vis:only:us+tn, name:rusk-dean, name:slim-mongi, name:bourguiba-habib-jr, name:de-gaulle-charles, name:stackhouse-h-h, a:place:washington, a:polity:tn, a:polity:fr, a:place:bizerte]
+  - id: cal.1963-07-15.health
+    when: July 15
+    date: '1963-07-15'
+    place: washington
+    thread: health
+    c: Mills introduces H.R. 7544, to raise federal aid under the maternal and child health program.
+    n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1925. Names: Mills.'
+    tags: [name:mills-wilbur-d]
   - id: cal.1963-07-16.economy
     when: July 16–17
     date: '1963-07-16'
@@ -4449,7 +4536,7 @@ entries:
   - id: cal.1963-07-18.latin-america
     when: July 18
     date: '1963-07-18'
-    thread: latin-america
+    thread: latin-america-mexico
     c: Chamizal settled with Mexico, the 1911 arbitral award given effect. Convention, [15 U.S.T. 21](https://tile.loc.gov/storage-services/service/ll/lltreaties//lltreaties-15-1/lltreaties-15-1.pdf#page=29), [505 U.N.T.S. 185](https://treaties.un.org/doc/Publication/UNTS/Volume%20505/volume-505-I-7374-English.pdf), signed in Mexico City, Aug. 29.
     n: 'Statement by the President on the Solution of the Chamizal Border Dispute With Mexico, [1963 Pub. Papers 584](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=642) (July 18, 1963). Convention for the Solution of the Problem of the Chamizal (K–J Cong. II.J.2). To check: [[w.liss-century-of-disagreement]]; [[w.lamborn-statecraft-domestic-politics-and]]. See [[cal.1962-06-29.latin-america]].'
     tags: [name:kennedy-john-f, a:polity:mx, a:place:mexico-city]
@@ -4870,6 +4957,21 @@ entries:
     thread: civil-rights-bill
     c: House Judiciary Subcommittee No. 5 holds the fifteenth day of its hearings on the civil rights bills.
     n: '[[w.hr-rep-88-914]], 17 (the hearing days). To check: [[w.civil-rights-hearings-subcomm-5-pt-1]]. Check: the witnesses. See [[cal.1963-05-08.civil-rights-bill]].'
+  - id: cal.1963-07-18.congress
+    when: July 18
+    date: '1963-07-18'
+    place: washington
+    thread: congress
+    c: Senate District of Columbia reports H.R. 2485, on communicable disease.
+    n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1925.'
+  - id: cal.1963-07-18.civil-rights-the-executive-2
+    when: July 18
+    date: '1963-07-18'
+    place: washington
+    thread: civil-rights-the-executive
+    c: 'Cornelius P. Cotter, the Commission''s assistant staff director for programs, answers Fetterly: it conducts no study of fraternities; a questionnaire going about comes from elsewhere; asks help if one is being passed off as the Commission''s.'
+    n: '[[w.civil-rights-rules-hearings-hr-7152]], pt. 2, 567, 572. Exhibit F-2. Names: Cotter, Fetterly.'
+    tags: [name:cornelius-p-cotter, name:louis-f-fetterly]
   - id: cal.1963-07-19.opinion
     when: July 19
     date: '1963-07-19'
@@ -5900,12 +6002,28 @@ entries:
     place: washington
     thread: civil-rights-bill
     c: House Education and Labor reports HR 405, the Fair Employment Opportunities Commission bill, with cease-and-desist orders, the Commission's findings conclusive in court, and review in the appeals courts only.
-    n: '[[w.cq-weekly-report]], Nov. 1, 1963, 1877 (the subcommittee bill of Oct. 29 takes its text). [[w.hr-rep-88-914]], 57. See [[cal.1963-07-31.civil-rights-bill]].'
+    n: '[[w.cq-weekly-report]], Nov. 1, 1963, 1877 (the subcommittee bill of Oct. 29 takes its text). [[w.hr-rep-88-914]], 57; [[w.civil-rights-rules-hearings-hr-7152]], 332. See [[cal.1963-07-31.civil-rights-bill]].'
     src:
       c: ac6f7d65
       rows:
         - 'w.cq-weekly-report Nov. 1, 1963, 1877: ?'
         - 'w.hr-rep-88-914 57: date'
+        - 'w.civil-rights-rules-hearings-hr-7152 332: all'
+  - id: cal.1963-07-22.consumers
+    when: July 22
+    date: '1963-07-22'
+    place: washington
+    thread: consumers
+    c: House Interstate and Foreign Commerce reports H.R. 3669, quality stabilization.
+    n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1902. H. Rept. 566.'
+  - id: cal.1963-07-22.congress
+    when: July 22
+    date: '1963-07-22'
+    place: washington
+    thread: congress
+    c: Pastore, with Pell, introduces S. 1936, to let Rhode Island keep and run the Mount Hope Bay bridge; the Senate passes H.R. 2485, on communicable disease, amended.
+    n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1925. Names: Pastore, Pell.'
+    tags: [name:pastore-john-o, name:pell-claiborne-d]
   - id: cal.1963-07-23.program
     when: July 23
     date: '1963-07-23'
@@ -6151,7 +6269,7 @@ entries:
     date: '1963-07-23'
     place: conakry
     thread: china-foreign
-    also: [africa, soviet-union]
+    also: [soviet-union, guinea]
     c: 'The Chinese Ambassador in Guinea to the Foreign Ministry: the Guinean Foreign Minister, on the split: "we are not willing to see one country consider itself above others."'
     n: '[[w.friedman-shadow-cold-war]], 115. Made public: 2015. To check: ambassador in Guinea to MFA, July 23, 1963, CFMA doc. 109-03342-03, 9 (cited by [[w.friedman-shadow-cold-war]], 115 n.57a); PRC embassy Algeria to MFA, July 23, 1963, CFMA doc. 109-03342-09, 10 (cited by [[w.friedman-shadow-cold-war]], 115 n.57b).'
     src:
@@ -6274,6 +6392,14 @@ entries:
     c: Kennedy writes Adenauer that the test-ban negotiations at Moscow are about to end.
     n: '[[w.granieri-ambivalent-alliance]], 180, n.86 (the letter of July 23, *Akten zur Auswärtigen Politik der Bundesrepublik Deutschland* 1963, 776–777). To check: *AAP* 1963, 776–777. Names: Kennedy, Adenauer. Check: the place.'
     tags: [polity:us, polity:de, name:kennedy-john-f, name:adenauer-konrad, ok:fields-place, a:place:moscow]
+  - id: cal.1963-07-23.transportation
+    when: July 23
+    date: '1963-07-23'
+    place: washington
+    thread: transportation
+    c: 'Halaby to House Appropriations'' independent offices subcommittee: of 175 companies encouraging a supersonic program, not all favor the FAA''s plan, the Concorde''s lead giving them pause; paying the whole bill would be "a subtle form of nationalization"; how much development will cost is not known.'
+    n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1909. Names: Halaby.'
+    tags: [name:halaby-najeeb-e]
   - id: cal.1963-07-24.opinion-5
     when: July 24
     date: '1963-07-24'
@@ -6631,6 +6757,14 @@ entries:
     c: '*The Evening Bulletin* (Philadelphia), Laurence H. Eldredge, "The ''Right to Be Nasty''": sympathetic to the Negro''s grievances, but a national law compelling every seller and server to serve all comers would be a revolutionary change; it cannot be enforced without community support, as prohibition showed; resting it on commerce is intellectual dishonesty. Private owners have a right to be unreasonable. The Senate Judiciary Committee has invited Eldredge to present views. Eldredge, reporter of the Supreme Court of Pennsylvania, holds the Fourteenth Amendment the only rational basis, and deep prejudice curable only by education and persuasion.'
     n: '[[w.civil-rights-presidents-program-1963]], 233–35 (the article reprinted, put in by Ervin). The newspaper''s own printing not read. Names: Eldredge.'
     tags: [name:laurence-h-eldredge]
+  - id: cal.1963-07-24.china-nuclear
+    when: July 24
+    date: '1963-07-24'
+    place: washington
+    thread: china-nuclear
+    also: [china]
+    c: The special estimate on China's advanced weapons program, foreshadowed May 1, is issued.
+    n: 'National Intelligence Estimate 13-63, [FRUS 1961–63, XXII, doc. 176](https://history.state.gov/historicaldocuments/frus1961-63v22/d176) (n.1: published as SNIE 13-2-63, "Communist China''s Advanced Weapons Program"). Made public: FRUS 1961–63, XXII (1996). To check: SNIE 13-2-63, July 24, 1963 (FRUS 1961–63, VIII, pp. 492–494). See [[cal.1963-05-01.china-2]]. Check: the place.'
   - id: cal.1963-07-24.voting-rights-5
     when: July 24
     date: '1963-07-24'
@@ -6655,6 +6789,21 @@ entries:
     thread: civil-rights-bill
     c: House Judiciary Subcommittee No. 5 holds the seventeenth day of its hearings on the civil rights bills.
     n: '[[w.hr-rep-88-914]], 17 (the hearing days). To check: [[w.civil-rights-hearings-subcomm-5-pt-1]]. Check: the witnesses. See [[cal.1963-05-08.civil-rights-bill]].'
+  - id: cal.1963-07-24.space
+    when: July 24
+    date: '1963-07-24'
+    place: washington
+    thread: space
+    c: 'The FCC approves $600,000 more of the satellite corporation''s credit line but warns it may approve no more until there are definite stock plans. Henry: Congress meant the owners'' elected directors, not the incorporators, to make the system''s vital decisions.'
+    n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1913. Names: Henry.'
+    tags: [name:henry-e-william]
+  - id: cal.1963-07-24.transportation
+    when: July 24
+    date: '1963-07-24'
+    place: washington
+    thread: transportation
+    c: House passes H.R. 7195, the highway amendments.
+    n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1925.'
   - id: cal.1963-07-25.testing
     when: July 25
     date: '1963-07-25'
@@ -7459,7 +7608,7 @@ entries:
     date: '1963-07-26'
     place: moscow
     thread: berlin-and-vienna
-    also: [west-germany]
+    also: [west-germany, east-germany]
     part_of: cal.1963-07-26.china-nuclear-diplomacy
     c: 'On Germany: Khrushchev holds a NATO–Warsaw Pact nonaggression pact ripe, opposed only by Adenauer, whom de Gaulle backs; a German peace treaty must come before disarmament; if the United States keeps the Germans from one, another Rapallo, in five or ten years. The wall stays until a unified socialist Germany, even after a treaty. Three "corns" he may tread on: civil flights to West Berlin, which would be forced down; the Allies'' low tariffs on cargo; their near-free use of East German cables. Harriman ties access to West Berlin to a nonaggression arrangement, for Rusk to take up; Khrushchev: no result on that basis. Kohler: the United States has said only that force will not change the borders, not recognized them.'
     n: '[FRUS 1961–63, XV: Berlin Crisis, 1962–1963, doc. 201](https://history.state.gov/historicaldocuments/frus1961-63v15/d201) (Harriman to the Department, telegram 365, Moscow, July 27, 1963, noon: its Germany passages). Made public: FRUS 1961–63, XV (1994). See [[cal.1963-07-26.china-nuclear-diplomacy]]. Names: Khrushchev, Adenauer, de Gaulle, Harriman, Rusk, Kohler.'
@@ -7491,7 +7640,7 @@ entries:
     when: By July 26
     date: '1963-07-26'
     thread: berlin-and-vienna
-    also: [europe-and-the-alliance]
+    also: [europe-and-the-alliance, belgium]
     c: Khrushchev talks with Spaak. By Khrushchev's word to Harriman, Spaak favors a NATO–Warsaw Pact nonaggression pact; by Harriman's, Khrushchev tells Spaak that the Soviets will tread on the President's corns, and will take off his hat and bow in apology after.
     n: '[FRUS 1961–63, XV: Berlin Crisis, 1962–1963, doc. 201](https://history.state.gov/historicaldocuments/frus1961-63v15/d201) (Harriman''s telegram 365 from Moscow, July 27, 1963, noon, on the meeting of July 26; Khrushchev: "He had spoken with Spaak and Wilson"; Harriman: the corns simile used "in conversation with Spaak", the hat and the bow; Secret, Eyes Only). Made public: FRUS 1961–63, XV (1994). See [[cal.1963-07-26.china-nuclear-diplomacy]]. Names: Khrushchev, Spaak. Check: the day; the record dates the talk only by its report on July 26, and gives no place; whether the pact and the corns were one conversation.'
     tags: [polity:ussr, name:khrushchev-nikita-s, name:spaak-paul-henri, polity:be, ok:fields-place, a:place:warsaw]
@@ -7665,7 +7814,7 @@ entries:
     when: By July 26
     date: '1963-07-26'
     thread: berlin-and-vienna
-    also: [europe-and-the-alliance, soviet-union]
+    also: [europe-and-the-alliance, soviet-union, belgium]
     c: Norway, the Netherlands and Belgium hold the stand on the existing borders to be the most reasonable, by Khrushchev's account to Harriman.
     n: '[FRUS 1961–63, XV: Berlin Crisis, 1962–1963, doc. 201](https://history.state.gov/historicaldocuments/frus1961-63v15/d201), 541 (Harriman''s telegram 365 from Moscow, July 27, 1963, noon, on the meeting of July 26; Secret, Eyes Only; Khrushchev: "Norway, Holland and Belgium believed this was most reasonable position"). Made public: FRUS 1961–63, XV (1994). See [[cal.1963-07-26.europe-and-the-alliance-britain]]. Names: Khrushchev, Harriman. Check: the day, the occasion and the speakers; the record gives none, so by July 26; to whom the three governments said it.'
     tags: [polity:no, polity:nl, polity:be, polity:ussr, polity:us, name:khrushchev-nikita-s, name:harriman-w-averell, ok:fields-place, a:polity:no, a:polity:nl, a:polity:be]
@@ -7767,8 +7916,8 @@ entries:
   - id: cal.1963-07-26.berlin-and-vienna-9
     when: By July 26
     date: '1963-07-26'
-    thread: berlin-and-vienna
-    also: [soviet-union]
+    thread: east-germany
+    also: [soviet-union, berlin-and-vienna]
     c: East Germans eat somewhat more meat per head than West Germans, something like 63 kg against 60, and more butter, by Khrushchev's word to Harriman.
     n: '[FRUS 1961–63, XV: Berlin Crisis, 1962–1963, doc. 201](https://history.state.gov/historicaldocuments/frus1961-63v15/d201), 542 (Harriman''s telegram 365 from Moscow, July 27, 1963, noon, on the meeting of July 26; Secret, Eyes Only; Khrushchev: consumption of meat per capita "somewhat greater" in the GDR, "something like 63 kg. versus 60 kg. Same went for consumption of butter"; the record gives no period or source for the figures). Made public: FRUS 1961–63, XV (1994). See [[cal.1963-07-26.china-nuclear-diplomacy]]. Names: Khrushchev, Harriman. Check: the period of the figures and their source; the record gives no day, so by July 26.'
     tags: [polity:ussr, polity:ddr, polity:de, polity:us, name:khrushchev-nikita-s, name:harriman-w-averell, ok:fields-place]
@@ -7832,7 +7981,7 @@ entries:
     when: July 26
     date: '1963-07-26'
     place: paris
-    thread: africa
+    thread: tanzania
     also: [france, tanzania, uganda]
     c: De Gaulle answers President Nyerere of Tanganyika on Africa's future after the Addis Ababa conference, in whose success France rejoices; notes the possible federation with Uganda and Kenya; France favours cooperation with African states and holds to non-interference in others' affairs, in Africa as elsewhere.
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 354–55. Made public: [[w.gaulle-lettres-notes-et-carnets-1986]] (1986). Names: de Gaulle, Nyerere. Check: the place.'
@@ -7875,8 +8024,8 @@ entries:
     when: July 27
     date: '1963-07-27'
     place: peking
-    thread: china
-    also: [south-asia]
+    thread: india
+    also: [china]
     c: The Foreign Ministry sends a note to the Indian embassy, a strong protest at Prime Minister Nehru's and other senior Indian officials' openly receiving personnel of the Chiang Kai-shek clique.
     n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 291 (July 27, 1963). Made public: [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 291 (2001; marking not seen). Names: Chiang Kai-shek, Nehru.'
     src:
@@ -7970,7 +8119,7 @@ entries:
     when: July 27
     date: '1963-07-27'
     thread: west-germany
-    also: [testing]
+    also: [testing, east-germany]
     c: 'Krone in his diary on the test-ban treaty: "Through this agreement, Ulbricht gets a place at the table."'
     n: '[[w.granieri-ambivalent-alliance]], 180, n.86 (Krone, *Aufzeichnungen*, 176, July 27). To check: Krone, *Aufzeichnungen*, 176. Names: Krone, Ulbricht. Check: the place.'
     tags: [polity:de, name:krone-heinrich, name:ulbricht-walter]
@@ -8178,8 +8327,14 @@ entries:
     date: '1963-07-28'
     thread: latin-america-peru
     also: [oil]
-    c: Belaúnde, in his inaugural address, says that legislation ending the privileged status of the International Petroleum Company, a subsidiary of Standard Oil of New Jersey, will be submitted to Congress within three months.
-    n: '[[w.keesings-contemporary-archives]], 19776 (item A, weekly issue Nov. 30–Dec. 7, 1963). Mann to Johnson, Feb. 19, 1966, [FRUS 1964–68, XXXI, doc. 478](https://history.state.gov/historicaldocuments/frus1964-68v31/d478) (a settlement within 90 days). Check: the place; whether July 28 is the day of the address, as Keesing''s says. Names: Belaúnde.'
+    c: Belaúnde, in his inaugural address, says that legislation ending the privileged status of the International Petroleum Company, a subsidiary of Standard Oil of New Jersey, will be submitted to Congress within three months.{1}
+    n: 'Editorial Note, [FRUS 1961–63, XII, doc. 432](https://history.state.gov/historicaldocuments/frus1961-63v12/d432) (the promise to resolve the long-standing controversy). [[w.keesings-contemporary-archives]], 19776 (item A, weekly issue Nov. 30–Dec. 7, 1963). Mann to Johnson, Feb. 19, 1966, [FRUS 1964–68, XXXI, doc. 478](https://history.state.gov/historicaldocuments/frus1964-68v31/d478) (a settlement within 90 days). Check: the place; whether July 28 is the day of the address, as Keesing''s says. Names: Belaúnde.'
+    src:
+      c: aef67e92
+      rows:
+        - 'w.keesings-contemporary-archives 19776: ?'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v31/d478: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v12/d432: 1'
     tags: [name:belaunde-terry-fernando]
   - id: cal.1963-07-29.economy
     when: July 29
@@ -8363,7 +8518,7 @@ entries:
     date: '1963-07-29'
     place: algiers
     thread: china-polemic
-    also: [africa-algeria-morocco, soviet-union, china-nuclear-diplomacy, china-army]
+    also: [africa-algeria-morocco, soviet-union, china-nuclear-diplomacy, china-army, ghana]
     c: 'The Chinese Embassy in Algeria to the Foreign Ministry: the Ghanaian Ambassador calls the test ban treaty "three big businessmen doing business in a café"; an official of the Algerian Defense Ministry: the Open Letter says the Soviet Union gave Algeria aid, "I can''t think of any from the Soviet Union."'
     n: '[[w.friedman-shadow-cold-war]], 115; [[w.friedman-shadow-cold-war]], 136 (Algerian officials tell Chinese diplomats they want to follow China''s path of "raising oneself on one''s own forces," by the report, 136 n.161). Made public: 2015. To check: PRC embassy Algeria to MFA, July 29, 1963, CFMA doc. 109-03342-09, 17 (cited by [[w.friedman-shadow-cold-war]], 115 n.58); PRC embassy Algeria to MFA, July 29, 1963, CFMA doc. 109-03342-09, 18 (cited by [[w.friedman-shadow-cold-war]], 115 n.61).'
     src:
@@ -8513,18 +8668,34 @@ entries:
     also: [european-community]
     c: By the volume's editors, American proposals on trade with the Six, above all for American farm exports, have grown insistent for some months, with a threat of retaliatory tariffs.
     n: '[[w.gaulle-discours-et-messages-vol]], 124 n.1. Check: when the proposals were made.'
+  - id: cal.1963-07-29.congress
+    when: July 29
+    date: '1963-07-29'
+    place: washington
+    thread: congress
+    c: House Agriculture reports H.J. Res. 192, the rice allotments.
+    n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1925.'
+  - id: cal.1963-07-29.civil-rights-organizations
+    when: July 29
+    date: '1963-07-29'
+    place: washington
+    thread: civil-rights-organizations
+    c: The *Congressional Record* prints some thirty pages of small type listing the Communist-front citations of NAACP leaders, by Waggonner's account.
+    n: '[[w.civil-rights-rules-hearings-hr-7152]], 488 (Waggonner, Jan. 23, 1964). Names: Waggonner. Check: who inserted it, in the Record.'
+    tags: [name:waggonner-joseph-d-jr]
   - id: cal.1963-07-30.defense
     when: July 30
     date: '1963-07-30'
     thread: defense
     c: Anderson leaves as Chief of Naval Operations after one two-year term, for Lisbon as ambassador.{1} McDonald succeeds him, Aug. 1.{2}
-    n: 'Remarks Upon Presenting the Distinguished Service Medal to Adm. George W. Anderson, Jr, [1963 Pub. Papers 606](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=664) (July 30, 1963). [[w.sorensen-kennedy]], 608 (Anderson not reappointed, named Ambassador to Portugal; LeMay''s term extended one year); [[w.poole-joint-chiefs-of-staff]], 4, 299. Check: Poole (4, 299) gives Aug. 1 for Andersons leaving and McDonalds succeeding. See [[cal.1961-02-06.defense]]. Names: George Anderson, McDonald.'
+    n: 'Remarks Upon Presenting the Distinguished Service Medal to Adm. George W. Anderson, Jr, [1963 Pub. Papers 606](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=664) (July 30, 1963). [[w.sorensen-kennedy]], 608 (Anderson not reappointed, named Ambassador to Portugal; LeMay''s term extended one year); [[w.poole-joint-chiefs-of-staff]], 4, 299; [[w.cq-weekly-report]], Nov. 8, 1963, 1901 (Anderson''s term). Check: Poole (4, 299) gives Aug. 1 for Andersons leaving and McDonalds succeeding. See [[cal.1961-02-06.defense]]. Names: George Anderson, McDonald.'
     src:
       c: c0abacfe
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=664: 1, 2'
         - 'w.sorensen-kennedy 608: 1'
         - 'w.poole-joint-chiefs-of-staff 4, 299: 1'
+        - 'w.cq-weekly-report Nov. 8, 1963, 1901: ?'
     tags: [name:anderson-george-w-jr, name:mcdonald-david-l, name:kennedy-john-f, a:place:lisbon]
   - id: cal.1963-07-30.specials
     when: July 30
@@ -8816,11 +8987,18 @@ entries:
     when: July 30
     date: '1963-07-30'
     place: paris
-    thread: africa
+    thread: ivory-coast
     also: [france]
     c: De Gaulle receives Houphouët-Boigny, President of the Ivory Coast, at the Élysée.
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 425. Names: de Gaulle, Houphouët-Boigny.'
     tags: [name:de-gaulle-charles, name:houphouet-boigny-felix]
+  - id: cal.1963-07-30.congress
+    when: July 30
+    date: '1963-07-30'
+    place: washington
+    thread: congress
+    c: House Public Works reports H.R. 1696, on reservoirs.
+    n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1925.'
   - id: cal.1963-07-31.opinion-5
     when: July 31
     date: '1963-07-31'
@@ -8833,7 +9011,8 @@ entries:
     when: July 31
     date: '1963-07-31'
     place: nyc
-    thread: africa
+    thread: portugal
+    also: [africa]
     c: 'Security Council, Resolution 180, 8–0: Portugal''s claim that its African territories are part of Portugal contrary to the Charter; self-determination; all states to deny it arms for use there. The United States abstains, with Britain and France.{1}'
     n: '[S.C. Res. 180](https://undocs.org/S/RES/180(1963)) (July 31, 1963). FRUS 1961–63, XXI, docs. [366](https://history.state.gov/historicaldocuments/frus1961-63v21/d366), [367](https://history.state.gov/historicaldocuments/frus1961-63v21/d367), [368](https://history.state.gov/historicaldocuments/frus1961-63v21/d368), [369](https://history.state.gov/historicaldocuments/frus1961-63v21/d369). [[w.poole-joint-chiefs-of-staff]], 254. To check: [[w.schneidman-engaging-africa]]; [[w.noer-cold-war-and-black]]. See [[cal.1961-06-09.africa]].'
     src:
@@ -9921,7 +10100,7 @@ entries:
     date: 1963-07
     at: after 1963-07-25
     thread: west-germany
-    also: [testing]
+    also: [testing, east-germany]
     c: The test-ban agreement announced on July 25 surprises Bonn. Its broad accession clause would let the GDR sign as a separate state; fearing legal recognition of the East German regime, the Federal government hesitates to endorse the treaty.
     n: '[[w.granieri-ambivalent-alliance]], 180. Check: the day.'
     tags: [polity:de, polity:ddr, ok:fields-place, a:place:bonn]
@@ -10115,3 +10294,27 @@ entries:
     c: 'Ervin: between equality coerced by law and a man''s right to choose customers he stands for liberty; the commerce theory would reach husband and wife, or births, since babies wear shipped clothes. Kennedy: no property right is absolute, some three dozen commerce statutes already touch it, the minimum wage met such arguments; the owner must first decide to refuse a Negro; the wrong is old, better remedied locally, but "I don''t think we can wait any longer." Ervin: you would rob all Americans for one segment.'
     n: '[[w.civil-rights-presidents-program-1963]], 227–32. The order: after [[cal.1963-07-31.civil-rights-bill-7]], the hearing transcript ([[w.civil-rights-presidents-program-1963]], 227). Names: Ervin, Kennedy.'
     tags: [name:ervin-sam-j-jr, name:kennedy-robert-f]
+  - id: cal.1963-07.desegregation-public-places
+    when: July, after the 3rd
+    date: 1963-07
+    at: after 1963-07-03
+    place: danville
+    thread: desegregation-public-places
+    follows:
+      - cal.1963-07-03.desegregation-public-places
+    c: An American Legion post of Danville, headed by W. C. Daniel, resolves that Justice's intrusion was unwise and unbecoming, commends Mayor Stinson, City Manager Temple, the police and FBI, backs the bar in defense of Judge Aiken, and condemns the metropolitan press and CBS.{1}
+    n: '[[w.civil-rights-rules-hearings-hr-7152]], 396, 399–400 (Tuck calls Daniel a past national commander of the American Legion, 396; Tuck and the resolution, undated; it asks that copies go to the city manager, Tuck and the press). See [[cal.1963-07-03.desegregation-public-places]]. Names: Daniel, Stinson, Temple, Aiken. Check: the day; the resolution is undated and follows the bar''s of July 3.'
+    src:
+      c: 6bbbf852
+      rows:
+        - 'w.civil-rights-rules-hearings-hr-7152 396, 399–400: ?'
+        - 'via x.1963.american-legion-danville-resolution: 1'
+    tags: [name:daniel-wilbur-c, name:julian-r-stinson, name:t-edward-temple, name:a-m-aiken, state:va, city:danville, a:place:danville]
+  - id: cal.1963-07.civil-rights-bill-2
+    when: July
+    date: 1963-07
+    place: washington
+    thread: civil-rights-bill
+    c: 'Halpern testifies before the House Judiciary subcommittee: the discontent over segregation and token integration an upheaval like a moral revolution, North and South, from sit-ins and freedom rides to mass demonstrations, lawful protest against an injustice Americans took for granted. He asks the bill strengthened.'
+    n: '[[w.civil-rights-rules-hearings-hr-7152]], pt. 2, 603–04. Halpern: "last July". See [[cal.1963-06-20.civil-rights-bill]]. Names: Halpern.'
+    tags: [name:halpern-seymour]

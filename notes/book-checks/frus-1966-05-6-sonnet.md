@@ -40,3 +40,12 @@ Drafting, clearance, distribution and transmission lines, and archive descriptio
 ### Units no source read dates
 - Johnson's comment to the NSC staff that the hard line on Cambodia did not wholly satisfy him (told in cal.1966-05-28.cambodia).
 - The State memorandum "Downplaying Faisal's Visit" (told in cal.1966-05-30.saudi-arabia).
+
+## Merger (Dec. 23, 2026)
+
+- The two patches paired by document. 74 of the Haiku reader's claims released; three of its adds kept (Acheson to Ball, May 24; the IMF team's visit; Saunders to Rostow, May 31); its other particulars, and units neither reader told, are add-words and checks in the Haiku patch.
+- The thread adds of `latin-america-bolivia` and `nigeria` taken out of both patches (both threads are in the tree).
+- London telegram 7266 (June 3) taken as the Wilson message of `cal.1966-06-03.vietnam-air-war`: same day, sender, addressee and matter. Its witness row is an amendment to the one in the registry.
+- Settled from the FRUS persons lists: the Chargé at Léopoldville, Robert O. Blake; Williams (deputy director) and Morris (director), Office of Bolivian-Chilean Affairs; the acting Chairman, Gen. Harold K. Johnson.
+- Haiku differs on the devaluation (surcharges with 120); the text gives them with the lesser rate, 80.
+- Its passed-over row and leads stand; the May 21 message of its leads is the letter the calendar has at May 20 (FRUS XIII, doc. 168).
