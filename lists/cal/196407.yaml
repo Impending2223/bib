@@ -1454,7 +1454,7 @@ entries:
     date: '1964-07-03'
     place: peking
     thread: china-foreign
-    also: [comecon]
+    also: [comecon, albania]
     c: Peking 北京. Peng Zhen 彭真 meets the Albanian Ambassador, Nesti Nase.
     n: '[[w.peng-zhen-nianpu-1902]], IV, 342. The words: 晚 (IV, 342). Made public: [[w.peng-zhen-nianpu-1902]], IV, 342 (2012; marking not seen). Names: Peng Zhen, Nesti Nase.'
     src:
@@ -1492,6 +1492,15 @@ entries:
     c: 'Siping reports its rebuilding: 12,000 houses repaired and over 500,000 square meters built, its floor space double that before 1949; over 20 new factories, among them the Siping union chemical works and Jilin''s largest farm-machinery plant, of over 70 products; middle schools up from 2 to 8, primary schools from over 20 to over 50.'
     n: '"Siping" 四平 ("Siping"), [[w.renmin-ribao]], [July 4, 1964, 2](https://cn.govopendata.com/renminribao/1964/07/04/2/). Check: the day.'
     tags: [polity:prc, ok:fields-time, a:place:siping, a:place:jilin, a:place:jilin-province]
+  - id: cal.1964-07-03.france
+    when: July 3–4
+    date: '1964-07-03'
+    place: bonn
+    thread: france
+    also: [west-germany]
+    c: De Gaulle's official visit to Bonn, July 3–4.
+    n: '[[w.gaulle-discours-et-messages-vol]], xxii. Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
   - id: cal.1964-07-04.alabama
     when: July 4
     date: '1964-07-04'
@@ -2026,6 +2035,34 @@ entries:
     c: Shenyang 沈阳. Zhu De 朱德 visits the Liaoning industrial exhibition hall 辽宁省工业展览馆.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1912. Made public: [[w.zhu-de-nianpu-xinbian]], III, 1912 (2016; marking not seen). Names: Zhu De.'
     tags: [polity:prc, name:zhu-de, a:place:shenyang, a:place:liaoning]
+  - id: cal.1964-07-05.soviet-union-leadership-2
+    when: July 5
+    date: '1964-07-05'
+    thread: soviet-union-agriculture
+    part_of: cal.1964-07-05.soviet-union-leadership
+    c: 'Khrushchev in the note: the cattle directorate to answer for feed; dual milk-and-meat breeds, after Denmark and England, Lysenko''s cows and the Gorky oblast''s red ones, giving 4.5 percent fat; artificial insemination for the ministry; pure beef breeds perhaps in the Kalmyk and Kazakh steppes; a sheep directorate, against the view that sheep cannot thrive in a humid zone; pork on American or English lines. Polyakov, Shevchenko and Sidak are to finish editing the note; in Denmark and Sweden he saw each cow''s yearly butter posted.'
+    n: '[[w.khrushchev-1964-stenogrammy]], 45–47 (doc. 3). Made public: 2007. Names: Khrushchev, Polyakov, Shevchenko, Sidak, Lysenko.'
+    tags: [name:khrushchev-nikita-s, name:v-i-polyakov, name:a-s-shevchenko, name:sidak, name:lysenko, polity:ussr, vis:only:ussr]
+  - id: cal.1964-07-05.soviet-union-leadership-3
+    when: July 5
+    date: '1964-07-05'
+    thread: soviet-union-agriculture
+    follows:
+      - cal.1964-07-05.soviet-union-leadership-2
+    part_of: cal.1964-07-05.soviet-union-leadership
+    c: 'Khrushchev: broilers and eggs as an industry, a sugar board and a potato-and-vegetable board; the USSR bought onions from the United Arab Republic in 1963; seed work, storage of fresh potatoes and vegetables, and hydroponics, on which Davtyan wrote in Selskaya zhizn on June 27; a variety giving 92 centners a hectare in 1962–63; political heavyweights to head the boards, not a specialist such as Kruglyak with clipped wings; Sidak''s note on Denmark, Sweden and Norway, done at his asking, goes as an appendix.'
+    n: '[[w.khrushchev-1964-stenogrammy]], 47–49 (doc. 3). Made public: 2007. Names: Khrushchev, Sidak, Kruglyak, Davtyan. Check: whether Sidak''s appendix (no. 18) survives; not found in RGANI (450 n.18).'
+    tags: [name:khrushchev-nikita-s, name:sidak, name:kruglyak, name:g-s-davtyan, polity:ussr, vis:only:ussr]
+  - id: cal.1964-07-05.soviet-union-agriculture
+    when: July 5
+    date: '1964-07-05'
+    thread: soviet-union-agriculture
+    follows:
+      - cal.1964-07-05.soviet-union-leadership-3
+    part_of: cal.1964-07-05.soviet-union-leadership
+    c: 'Khrushchev also: a first deputy for irrigated farming, and in Central Asia one for cotton; his postwar model cowshed at the Puzanchikov kolkhoz spent the money on tiling the dairy; a dual-purpose cow calves 12 to 14 times; fresh milk keeps 36 days and could be exported; irrigated sugar beet should give 300 centners; Finland exports lamb and every peasant once kept sheep, so losing one or two million head a year is unthinkable; a good variety yields two or three times what fertilizer adds; tomatoes to be stored or made into paste.'
+    n: '[[w.khrushchev-1964-stenogrammy]], 44–49 (doc. 3). Made public: 2007. Names: Khrushchev, Puzanchikov.'
+    tags: [name:khrushchev-nikita-s, name:puzanchikov, polity:ussr, vis:only:ussr, ok:fields-place]
   - id: cal.1964-07-06.desegregation-schools
     when: July 6
     date: '1964-07-06'
@@ -5694,6 +5731,14 @@ entries:
     c: 'Nanjing 南京, evening. Jiang Weiqing 江渭清 and his wife call on Liu Shaoqi 刘少奇 and Wang Guangmei 王光美. Liu, alone with Jiang, says gravely that the three views Jiang gave the day before are wrong: that the rural four clean-ups and the urban five-antis have results; that most grass-roots cadres are good; that Wang''s report is not to be carried out blindly. Jiang holds to them. Liu loses his temper.'
     n: '[[w.qian-xiangli-lishi-de-bianju]], 322. Made public: [[w.qian-xiangli-lishi-de-bianju]], 322 (2008). See [[cal.1964-07-15.china-four-cleanups]]. Names: Liu Shaoqi, Jiang Weiqing, Wang Guangmei. Check: the day: the book has "the evening of the next day, before Liu left Nanjing"; Liu reached Shanghai July 18.'
     tags: [polity:prc, name:liu-shaoqi, name:jiang-weiqing, name:wang-guangmei, ok:fields-time, a:place:nanjing]
+  - id: cal.1964-07-16.soviet-union-leadership-2
+    when: July 16
+    date: '1964-07-16'
+    thread: soviet-union-leadership
+    part_of: cal.1964-07-16.soviet-union-leadership
+    c: 'Khrushchev on the new constitution: the fundamental law of state and society under the full victory of socialism, with the role of party and public organizations and a section on society, personality and the state: rights to labor protection, health, culture and creative work, and new duties, against national strife and shirkers. Rename the soviets people''s soviets or soviets of working people; the people''s direct part in running affairs written in; chapters on the economy, union republics'' rights, science and education, and foreign policy.'
+    n: '[[w.khrushchev-1964-stenogrammy]], 67–68 (doc. 10). Made public: 1997. Names: Khrushchev.'
+    tags: [name:khrushchev-nikita-s, polity:ussr, vis:only:ussr]
   - id: cal.1964-07-17.legislatures-ne
     when: July 17
     date: '1964-07-17'
@@ -5935,7 +5980,7 @@ entries:
     time: 1964-07-17T08:00Z
     place: peking
     thread: china-zhou-foreign
-    also: [soviet-union, china-foreign, comecon]
+    also: [soviet-union, china-foreign, comecon, romania]
     c: Peking, the Great Hall of the People, Fujian Hall. Zhou Enlai receives the Romanian Ambassador, Dumitru Gheorghiu.
     n: '[[w.zhou-enlai-waijiao-huodong]], 414 (July 17, 1964; 下午4时). Made public: [[w.zhou-enlai-waijiao-huodong]], 414 (1993; marking not seen). Names: Zhou Enlai, Dumitru Gheorghiu.'
     src:
@@ -7252,7 +7297,7 @@ entries:
     when: July 21
     date: '1964-07-21'
     thread: china-mao-foreign
-    also: [china-liu, china-zhou-foreign, china-foreign, comecon]
+    also: [china-liu, china-zhou-foreign, china-foreign, comecon, poland]
     follows:
       - cal.1964-07-21.china-leadership-3
     c: 'Mao, Liu Shaoqi 刘少奇, Zhu De 朱德 and Zhou Enlai 周恩来 telegraph Gomułka, Zawadzki and Cyrankiewicz on the twentieth anniversary of Poland''s rebirth: China supports Poland against West German militarism and revanchism.'
@@ -7335,7 +7380,7 @@ entries:
     when: July 21
     date: '1964-07-21'
     thread: china-foreign
-    also: [comecon]
+    also: [comecon, poland]
     c: Chen Yi 陈毅 cables Adam Rapacki 亚当·腊帕茨基, Poland's Foreign Minister, on the twentieth anniversary of Poland's rebirth.
     n: '[[w.chen-yi-nianpu]], 1040. Made public: [[w.chen-yi-nianpu]], 1040 (1995; marking not seen). Names: Chen Yi, Rapacki.'
     tags: [polity:prc, polity:pl, name:chen-yi, name:rapacki-adam, ok:fields-place, a:polity:pl]
@@ -7790,12 +7835,13 @@ entries:
     thread: france
     also: [vietnam]
     c: 'De Gaulle''s news conference: no military solution in South Vietnam; "since war cannot bring a solution, one must make peace." The Geneva conference reconvened, "in principle the same participants" as in 1954, without preconditions; the United States, China, the Soviet Union and France to leave Indochina, neutralized, with aid for its development.'
-    n: '[[w.logevall-choosing-war]], 187–88 (the news conference; the quotations). To check: [*New York Times*, July 24, 1964](https://timesmachine.nytimes.com/timesmachine/1964/07/24/issue.html); [[w.vietnam-reader]] (cited by [[w.logevall-choosing-war]], 188 n.69). Names: de Gaulle.'
+    n: '[[w.logevall-choosing-war]], 187–88 (the news conference; the quotations); [[w.gaulle-discours-et-messages-vol]], xxii. To check: [*New York Times*, July 24, 1964](https://timesmachine.nytimes.com/timesmachine/1964/07/24/issue.html); [[w.vietnam-reader]] (cited by [[w.logevall-choosing-war]], 188 n.69). Names: de Gaulle.'
     src:
       c: 266dbe30
       rows:
         - 'w.logevall-choosing-war 187–88: all'
         - 'via w.logevall-choosing-war 188 n.69: all'
+        - 'w.gaulle-discours-et-messages-vol xxii: all'
     tags: [name:de-gaulle-charles, a:polity:rvn, a:place:geneva, a:polity:us, a:polity:prc, a:polity:ussr, a:polity:fr]
     time_range:
       - 1964-07-23T08:00Z
@@ -8006,7 +8052,7 @@ entries:
     date: '1964-07-23'
     place: peking
     thread: china-zhou-foreign
-    also: [middle-east, china-foreign]
+    also: [middle-east, china-foreign, egypt]
     c: Peking. Zhou Enlai attends the national day reception given by the UAR Ambassador, Imam.
     n: '[[w.zhou-enlai-waijiao-huodong]], 415 (July 23, 1964; 下午). Made public: [[w.zhou-enlai-waijiao-huodong]], 415 (1993; marking not seen). Names: Zhou Enlai.'
     src:
@@ -8442,6 +8488,54 @@ entries:
     c: The administrative agreement between the Finnish Ministry of Trade and Industry and the Transport Ministry on the use, operation and upkeep of the icebreaker, and the supply contract between the Federal Republic and the yard commissioned, are signed.
     n: '[[w.kabinettsprotokolle-1963]], 94th session ([Oct. 9, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/d1343d42-3864-4ab4-be6f-c0dfdeb417b2)), n.10 (the editors: *Bulletin* no. 118 of July 28, 1964, 1129; drafts, B 108/7257 and 7258). To check: *Bulletin* no. 118 (July 28, 1964), 1129 (cited by [[w.kabinettsprotokolle-1963]], 94th session, n.10). See [[cal.1963-10-01.west-germany-2]]. Check: the place; the signers.'
     tags: [polity:de, a:polity:de]
+  - id: cal.1964-07-24.soviet-union-leadership-2
+    when: July 24
+    date: '1964-07-24'
+    thread: soviet-union-leadership
+    part_of: cal.1964-07-24.soviet-union-leadership
+    c: 'Khrushchev: quality before quantity in heavy industry; Soviet engines last 500 hours against 5,000 abroad; after driving with Erlander in a lighter, thriftier Swedish car, buy licenses; Velikanov''s note on small cars was adopted; a cord license for conveyor belts; stop selling ingots and buying rolled metal at three or four times the price; casting and stamping shops per economic council and welding, as the Paton institute showed.'
+    n: '[[w.khrushchev-1964-stenogrammy]], 71–72 (doc. 11). Made public: 2007. Names: Khrushchev, Erlander, Velikanov.'
+    tags: [name:khrushchev-nikita-s, name:erlander-tage, name:d-p-velikanov, polity:ussr, vis:only:ussr]
+  - id: cal.1964-07-24.soviet-union-leadership-3
+    when: July 24
+    date: '1964-07-24'
+    thread: soviet-union-leadership
+    follows:
+      - cal.1964-07-24.soviet-union-leadership-4
+    part_of: cal.1964-07-24.soviet-union-leadership
+    c: 'Khrushchev: houses to stand a thousand years; hostel-type houses with common dining rooms and crèches to free women, crèches in the five-year plan; a meeting of builders and architects, Novikov to talk with Posokhin; no compulsory higher education, children''s camps on fruit state farms. "Not beautiful corners but pies": food and clothing first, though 108 million have been rehoused; let savers buy five-room cooperative flats.'
+    n: '[[w.khrushchev-1964-stenogrammy]], 74–77 (doc. 11). Made public: 2007. Names: Khrushchev. Check: which Novikov.'
+    tags: [name:khrushchev-nikita-s, polity:ussr, vis:only:ussr]
+  - id: cal.1964-07-24.soviet-union-leadership-4
+    when: July 24
+    date: '1964-07-24'
+    thread: soviet-union-leadership
+    follows:
+      - cal.1964-07-24.soviet-union-leadership-2
+    part_of: cal.1964-07-24.soviet-union-leadership
+    c: 'Khrushchev: build concrete docks, having seen Soviet ships repaired in Egypt; buy chemical licenses, the first chemistry plenum having got little; abroad a plant is built in two years against five here; Demichev is to bring in the republics'' central committees; fiberglass replaces metals; Novikov''s report of American nonwoven fabrics, to be bought or got by intelligence; Denmark sold the United States six fertilizer plants; Leningrad''s concrete pressure pipes, and their director Mamontov, to be sent to Sweden.'
+    n: '[[w.khrushchev-1964-stenogrammy]], 72–74 (doc. 11). Made public: 2007. Names: Khrushchev, Demichev, Mamontov.'
+    tags: [name:khrushchev-nikita-s, name:demichev-pyotr-n, name:mamontov, polity:ussr, vis:only:ussr, ok:fields-place]
+  - id: cal.1964-07-24.soviet-union-leadership-5
+    when: July 24
+    date: '1964-07-24'
+    thread: soviet-union-agriculture
+    follows:
+      - cal.1964-07-24.soviet-union-leadership-3
+    part_of: cal.1964-07-24.soviet-union-leadership
+    c: 'Khrushchev: irrigate all vegetables, above all cabbage, and potatoes; hydroponics to be planned; capital storehouses, since a quarter of stored potatoes is lost by spring (Polyansky: Belgium keeps them three years); fatten cattle at sugar and spirit works with irrigated maize; Lyuba Li harvests 2,000 centners where the Donbas gets 300.'
+    n: '[[w.khrushchev-1964-stenogrammy]], 77–78 (doc. 11). Made public: 2007. Names: Khrushchev, Polyansky, Lyuba Li.'
+    tags: [name:khrushchev-nikita-s, name:polyansky-dmitri-s, polity:ussr, vis:only:ussr, name:lyuba-li]
+  - id: cal.1964-07-24.soviet-union-leadership-6
+    when: July 24
+    date: '1964-07-24'
+    thread: soviet-union-leadership
+    follows:
+      - cal.1964-07-24.soviet-union-leadership-5
+    part_of: cal.1964-07-24.soviet-union-leadership
+    c: 'Khrushchev also: doing everything at home, from "Stalin''s senile brain", is paid for dearly; works to be built as complexes on one schedule; unused farm machines returned as scrap; concrete for water mains and underground works; the 10 million tons of grain laid by are a quarter-year''s reserve, a year''s needed; restaurant prices to be cut; an extended school day, as Iceland''s children work; defense and chemistry cannot be cut; Moscow builds in three years what took 800; hay to be dried on racks, as in Latvia.'
+    n: '[[w.khrushchev-1964-stenogrammy]], 72–78 (doc. 11). Made public: 2007. Names: Khrushchev, Stalin.'
+    tags: [name:khrushchev-nikita-s, name:stalin-joseph, polity:ussr, vis:only:ussr, ok:fields-place]
   - id: cal.1964-07-25.elections-1964
     when: July 25
     date: '1964-07-25'
@@ -10517,10 +10611,10 @@ entries:
     at: before 1964-07-30
     place: washington
     thread: elections-1964-vice-presidency
-    c: 'Rowe, at Johnson''s direction, has Humphrey to his house in Cleveland Park and questions him on the porch: his view of Johnson, his loyalty, any disagreement with his policies;{1} his debts, mortgages, "other women";{2} "any skeletons in your closet?"{3} Humphrey answers, by both men''s accounts.{4} White adds his war record, the Navy''s rejection for color blindness, the draft''s for a hernia: none. From then Humphrey the leading choice, Johnson''s 90 percent firm at the end of July, by White''s account.{5}'
+    c: 'Rowe, at Johnson''s direction, has Humphrey to his house in Cleveland Park and questions him on the porch: his view of Johnson, his loyalty, any disagreement with his policies;{1} his debts, mortgages, "other women";{2} "any skeletons in your closet?"{3} Humphrey answers, by both men''s accounts.{4} His war record, the Navy''s rejection for color blindness, the draft''s for a hernia: none. From then Humphrey the leading choice, Johnson''s 90 percent firm at the end of July.{5}'
     n: '[[w.humphrey-education-of-a-public-1976]], 298; [[w.solberg-hubert-humphrey]], 243–44 (Rowe''s account: "the horse shedding"; Humphrey: "My God, I''ve been in public life twenty years"; before the ban on the Cabinet); [[w.white-making-of-the-president-1965]], 274–75 (a weekend at Rowe''s home; the debts, the war record; Johnson''s choice); [[w.bernstein-guns-or-butter]], 140 ("A week later" than July 30). Check: Humphrey gives no month ("Early on," 298); White a weekend a week after Johnson ruled out the Cabinet, July 30 (274). To check: James Rowe, interview; Rowe, interview with Connell, n.d., Connell files; Hugh Sidey, "The Horse-Shedding of Hubert Humphrey" (cited by [[w.solberg-hubert-humphrey]], 244, its note). Check: the day; White has it in August, a weekend. Names: Rowe, Johnson, Humphrey.'
     src:
-      c: db48b254
+      c: 58154a1e
       rows:
         - 'w.humphrey-education-of-a-public-1976 298: 1, 2, 3, 4'
         - 'w.solberg-hubert-humphrey 243–44: 1, 2, 3, 4'
@@ -10646,10 +10740,10 @@ entries:
     date: 1964-07
     at: after 1964-07-02
     thread: civil-rights-bill
-    c: 'After the signing, Russell: "As long as it is there, it must be obeyed."{1} Russell, by Risen: it "becomes our duty as good citizens to learn to live with it."{2}'
+    c: 'After the signing, Russell: "As long as it is there, it must be obeyed."{1} Russell: it "becomes our duty as good citizens to learn to live with it."{2}'
     n: '[[w.branch-pillar-of-fire]], 388; [[w.risen-bill-of-the-century]], 246 & n.20 (Russell: "it becomes our duty as good citizens to learn to live with it as long as it is there"; Ellender: "the laws enacted by the Congress must be respected"; Talmadge and Fulbright likewise; by n.20, Ellender''s radio address recorded July 4, Fulbright''s release of July 8; not Russell''s words in the entry); [[w.risen-bill-of-the-century]], 246. Check: the days. To check: [[w.stern-calculating-visions]], 185 (cited by [[w.branch-pillar-of-fire]], 388); *Congressional Quarterly Weekly Report*, July 10, 1964, 1454; *Reporter*, Aug. 13, 1964, 44; Fulbright, press release, July 8, 1964; Ellender, radio address recorded July 4, 1964, box 110, part 1, Leadership Conference on Civil Rights Records, Library of Congress (cited by [[w.risen-bill-of-the-century]], 246 nn.19–20). See [[cal.1964-07-02.civil-rights-bill]]. Ellender''s words are his radio address recorded July 4 (Risen, 246 n.20), entered on that day. Names: Russell.'
     src:
-      c: 793b5350
+      c: 49e7cea5
       rows:
         - 'w.branch-pillar-of-fire 388: 1'
         - 'w.risen-bill-of-the-century 246 & n.20: ?'
