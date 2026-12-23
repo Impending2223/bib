@@ -824,7 +824,7 @@ def git_merge_driver(base_path, ours_path, theirs_path, name=""):
     theirs = [norm(e) for e in (B.get(key) or [])]
     merged = merge_entry_lists(base, ours, theirs, f"git merge {name}".strip())
     doc = dict(A)
-    doc[key] = merged
+    doc[key] = merged if key == "cards" else store.file_form(merged)      # a line's cuts back in the line
     header = []
     with open(ours_path, encoding="utf-8") as f:
         for line in f:
