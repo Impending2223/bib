@@ -4086,3 +4086,13 @@ Undated in the book, for another source:
 - Buron, *Carnets politiques de la guerre d'Algérie* (1965), 191-235, and Malek, *L'Algérie à Évian* (1995), 211-30, on Les Rousses (DDF 1962, I, no. 65, 200 n.1): neither in the series; `cal.1962-02-12.africa-algeria-morocco`.
 - DDF 1961, I, no. 286, and II, no. 54, on the Évian conference and the Lugrin talks (cited by DDF 1962, I, no. 65, 200 n.1), not read: `cal.1961-05-20.africa-algeria-morocco`, `cal.1961-07-20.africa-algeria-morocco`.
 - Which Vance held Central African affairs at State in March 1962: the volume says Cyrus; FRUS 1961-63, XX, doc. 148 has Sheldon B. (persons list): `cal.1962-03-01.congo`.
+## FRUS May 28-31, 1966 (frus-1966-05-6, Sonnet and Haiku readers, merged Dec. 23, 2026)
+- FRUS 1964-68, XXV, doc. 337 (Gandhi's letter Johnson answers): `cal.1966-05-30.india`.
+- FRUS 1964-68, XVI, doc. 232, on the Greek-Turkish talks; XVIII, doc. 291 (Goldberg's refugee proposal): `cal.1966-05-31.cyprus`, `cal.1966-05-31.middle-east`.
+- FRUS 1964-68, XII, doc. 252 (the December meeting Wilson recalls): `cal.1966-05-24.vietnam-air-war-3`.
+- Johnson's remark to the NSC staff on the "hard line" toward Cambodia: no source read gives its day (`cal.1966-05-28.cambodia`).
+- The State memorandum "Downplaying Faisal's Visit", unsigned and undated: `cal.1966-05-30.saudi-arabia`.
+- The 17 paragraphs of XVIII, doc. 295, not printed: `cal.1966-05-28.egypt`.
+- Wiesner's letter to Johnson on linking the two desalting projects (XXXIV, doc. 148): no date given.
+- Goldberg's approach to the Israelis on the refugees: no record found (`cal.1966-06-03.middle-east`).
+- The given names of the Falange's Romero and General Thắng.
