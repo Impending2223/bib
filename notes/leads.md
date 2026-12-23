@@ -4092,3 +4092,7 @@ Undated in the book, for another source:
 - Buron, *Carnets politiques de la guerre d'Algérie* (1965), 191-235, and Malek, *L'Algérie à Évian* (1995), 211-30, on Les Rousses (DDF 1962, I, no. 65, 200 n.1): neither in the series; `cal.1962-02-12.africa-algeria-morocco`.
 - DDF 1961, I, no. 286, and II, no. 54, on the Évian conference and the Lugrin talks (cited by DDF 1962, I, no. 65, 200 n.1), not read: `cal.1961-05-20.africa-algeria-morocco`, `cal.1961-07-20.africa-algeria-morocco`.
 - Which Vance held Central African affairs at State in March 1962: the volume says Cyrus; FRUS 1961-63, XX, doc. 148 has Sheldon B. (persons list): `cal.1962-03-01.congo`.
+## Brezhnev, Rabochie i dnevnikovye zapisi, I, pp. 38-131 (brezh1a, a Sonnet reader, merged Dec. 23, 2026)
+- The calendar has no section for November 1971: the officers' service statute of Nov. 18, 1971 (w.brezhnev-rabochie-i-dnevnikovye, I, 122 n.65) is told in `cal.1967-10-12.defense-soviet-forces`; give it its own entry if a section is made.
+- No 1974 section: the Vilyui station's second stage, 1974-76 (I, n.121), told in `cal.1968-12.soviet-union-2`; give it its own entry if one is made.
+- Works the editors' notes cite and the series has not (witness rows, unread): *Никита Хрущев. 1964* (Moscow, 2007); *Молотов, Маленков, Каганович. 1957* (1998); *Декреты советской власти*, XI. The legends' archival files (RGANI, f. 80, op. 1) are not held.
