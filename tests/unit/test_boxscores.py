@@ -46,3 +46,19 @@ def test_the_table_is_drawn_open(monkeypatch):
     assert '<td class="bxs" colspan="2">Hearings completed</td>' in h
     assert "July 1, 1960, ii. Dates are of 1960 but where the year is given." in h
     assert boxscores.title("1960-07-01") == "CQ’s box score, July 1, 1960"
+
+
+R = {"congress": 86, "date": "1960-09-01", "card": "w.cq-weekly-report", "issue": "1960-09-09", "page": "1549–54",
+     "president": "Eisenhower", "subjects": [["Agriculture", 20, 2], ["Labor", 7, 1]], "total": [27, 3]}
+
+
+def test_a_presidents_requests_by_subject(monkeypatch):
+    k = "1960-09-01-requests"
+    monkeypatch.setattr(boxscores, "load", lambda: {k: R})
+    assert boxscores.problems(S([{"id": "cal.a", "tags": ["boxscore:" + k]}])) == []
+    h = boxscores.block(k)
+    assert "<td>Agriculture</td><td>20</td><td>2</td><td>10.0</td>" in h
+    assert '<tr class="bxsum"><td>All</td><td>27</td><td>3</td><td>11.1</td>' in h
+    assert boxscores.title(k) == "Eisenhower’s requests of 1960: CQ’s box score"
+    monkeypatch.setattr(boxscores, "load", lambda: {k: dict(R, total=[28, 3])})
+    assert ["come to 27 and 3" in m for _, m in boxscores.problems()] == [True]

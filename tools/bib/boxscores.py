@@ -20,6 +20,19 @@ The owner's words are in rules/owner-words/2026-12.md (Dec. 23, 2026); what a re
         status: {what: Vetoed, date: '1960-05-13', entry: cal.1960-05-13.jobs-and-wages}
     note: 'What the source says of the whole table, or errs in.'
 
+A President's requests ("Presidential Boxscore"), congress/boxscores/<date>-requests.yaml, tag boxscore:<date>-requests:
+the totals by subject, counted from CQ's list of the requests (its "final outcome" column), not the list itself:
+
+    congress: 86
+    date: '1960-09-01'
+    card: w.cq-weekly-report
+    issue: '1960-09-09'
+    page: 1549–54
+    president: Eisenhower
+    subjects:                              # in CQ's order: the subject, requests, approved
+      - [Agriculture, 20, 2]
+    total: [183, 56]                       # as CQ gives it; the check holds the subjects to it
+
 STYLE (the owner, Dec. 23, 2026, on the mock-up of July 1, 1960; the look is a bill's course, bills.py):
  1. A row a bill, its numbers under its name; House and Senate, two steps each, and Status, ruled off from one another.
     A step is its word, muted, over its date; the date goes to our entry where the row names one.
@@ -27,6 +40,8 @@ STYLE (the owner, Dec. 23, 2026, on the mock-up of July 1, 1960; the look is a b
  3. The dates' year is given only where it is not the box score's own; the source line says so.
  4. Shown open, never folded ("Don't fold them shut."). The party totals stand in the entry's line, not in the table.
  5. On a narrow screen the table scrolls within itself, the bills' names staying in place.
+ 6. The President's requests: a row a subject, requests, approved and the percentage (reckoned here, to a tenth), the
+    total last (the owner, Dec. 23, 2026: "Totals by subject, as you recommend.").
 """
 import os
 import re
@@ -36,12 +51,16 @@ from .congress import esc, fmt_date
 
 DIR = os.path.join(store.ROOT, "congress", "boxscores")
 KEY = r"\d{4}-\d{2}-\d{2}"
+REQ = "-requests"
 STYLE_BLOCK = """<style id="bxstyle">
 .bl .bxt td{padding-right:.5rem}
 .bl .bxt .bxs{border-left:1px solid var(--rule);padding-left:.5rem}
 .bl .bxt td.bxb{font-weight:600;min-width:8.5rem}
 .bl .bxn{display:block;font-weight:400;color:var(--muted);font-size:.72rem}
 .bl .bxw{display:block;color:var(--muted);font-size:.72rem}
+.bl table.bxr{width:auto}
+.bl .bxr th+th,.bl .bxr td+td{text-align:right;padding-left:1.1rem}
+.bl .bxr tr.bxsum td{font-weight:600}
 @media (max-width:600px){.bl .bxt td.bxb,.bl .bxt th:first-child{position:sticky;left:0;background:var(--bg);width:7.2rem;min-width:7.2rem;max-width:7.2rem}}
 </style>"""
 _C = {}
@@ -56,6 +75,9 @@ def load():
 
 
 def title(key):
+    if key.endswith(REQ):
+        D = load().get(key) or {}
+        return f"{D.get('president') or 'The President'}’s requests of {key[:4]}: CQ’s box score"
     return f"CQ’s box score, {fmt_date(key)}"
 
 
@@ -97,11 +119,26 @@ def _chamber(steps, year):
     return f'<td class="bxs">{_step(a, year)}</td><td>{_step(b, year)}</td>'
 
 
+def _requests(D):
+    """The President's requests by subject (STYLE 6)."""
+    from .smart import smarten
+
+    def row(name, n, ok, cls=""):
+        return f'<tr{cls}><td>{esc(smarten(name))}</td><td>{n}</td><td>{ok}</td><td>{100 * ok / n:.1f}</td></tr>'
+    rows = "".join(row(*s) for s in D["subjects"]) + row("All", *D["total"], ' class="bxsum"')
+    note = f'<p class="bln">{esc(smarten(D["note"].rstrip()))}</p>' if D.get("note") else ""
+    return ('<div class="bl"><div class="blw"><table class="bxr"><thead><tr><th>Subject</th><th>Requests</th><th>Approved</th>'
+            f'<th>Percent</th></tr></thead><tbody>{rows}</tbody></table></div>{note}<p class="blsrc"><i>CQ Weekly Report</i>, '
+            f'{fmt_date(str(D["issue"]))}, {esc(str(D["page"]))}.</p></div>')
+
+
 def block(key):
     from .smart import smarten
     D = load().get(key)
     if not D:
         return ""
+    if key.endswith(REQ):
+        return _requests(D)
     year, rows = key[:4], []
     for r in D["rows"]:
         nums = f' <span class="bxn">{", ".join(_tie(b) for b in r["bills"])}</span>' if r.get("bills") else ""
@@ -141,11 +178,22 @@ def problems(series=None):
         ids = {e["id"] for lst in series.lists.values() if lst.kind == "calendar" for _, e in lst.entries()}
     for key, D in load().items():
         where = f"congress/boxscores/{key}.yaml"
-        if not re.fullmatch(KEY, key) or key != str(D.get("date")):
+        req = key.endswith(REQ)
+        if not re.fullmatch(KEY, key.removesuffix(REQ)) or key.removesuffix(REQ) != str(D.get("date")):
             out.append((where, "the file's name is not its date"))
-        missing = [k for k in ("congress", "date", "card", "issue", "page", "parties", "rows") if not D.get(k)]
+        missing = [k for k in ("congress", "date", "card", "issue", "page",
+                               *(("president", "subjects", "total") if req else ("parties", "rows"))) if not D.get(k)]
         if missing:
             out.append((where, "no " + ", ".join(missing)))
+            continue
+        if req:
+            bad = [s for s in [["All", *D["total"]], *D["subjects"]]
+                   if not (len(s) == 3 and all(isinstance(x, int) for x in s[1:]) and 0 <= s[2] <= s[1] and s[1])]
+            out += [(where, f"{s[0]}: a subject, its requests and those approved wanted") for s in bad]
+            if not bad:
+                got = [sum(s[k] for s in D["subjects"]) for k in (1, 2)]
+                if got != list(D["total"]):
+                    out.append((where, f"the subjects come to {got[0]} and {got[1]}, the total is {D['total'][0]} and {D['total'][1]}"))
             continue
         for ch in ("Senate", "House"):
             v = D["parties"].get(ch)
