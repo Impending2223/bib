@@ -7,6 +7,10 @@ of several issues, at work at once from one commit, may still give one id to two
 the id, and in every file of the later issue (its patches, its readers' book-check files; then the ledger) the id
 takes the next number free in the calendar, the ledger and the inbox. Run it after `readers merge` and before a merger
 starts on the later issue.
+
+What it does that `readers merge` does not: it compares every waiting issue with every other, renames in the Sonnet
+reader's patch too, and writes again the ledger's claims (inbox/new-entries.tsv, one row an id) of the waiting CQ
+patches, which a rename leaves under the wrong patch. The two could be joined.
 """
 import collections
 import glob
