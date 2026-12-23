@@ -6,7 +6,7 @@ Off the queue: `work/shelf.md`, items shelved on the owner's word. Copies for th
 
 ## Running
 
-- **This session's readers, Dec. 22**: reading, names-checks-1, FRUS March 1961 lists 4 and 6, hammarskjold-4, -7 and -9 (Aug. 1-22, Oct., Dec. 1960); to start, hammarskjold-5, -6 and -8. Merged: Chinese titles 1, Hammarskjöld to July 1960, the Laos lines told twice, Jackson's *Dulles*, FRUS March 1961 list 2, Huntsville, Jan. 1960 names. Last worked: 2026-12-22.
+- **This session's readers, Dec. 22**: reading or merging, FRUS March 1961 lists 4 and 6, hammarskjold-4 to -9 (Aug. to Dec. 1960), historians-1, zh-titles-2 (titles of Jan. to July 1960). Merged: Chinese titles 1, names-checks-1, Hammarskjöld to July 1960, the Laos lines told twice, Jackson's *Dulles*, FRUS March 1961 list 2, Huntsville, Jan. 1960 names. Last worked: 2026-12-22.
 - **The second reading session** (the owner, Dec. 22), branch `claude/readings-2-from-2026-12-22`: FRUS April to August 1961, *Cankao xiaoxi* beside it; After the chronologies; *CQ Weekly* to October 1963; the Center documents; Chertok. It does not edit this file; it reports here, and this session merges its branch in. Last worked: 2026-12-22.
 
 Reading is by two readers, one Sonnet and one Haiku, set up and merged with `./bib readers` (S11; `notes/guide/changing.md`); an item of `work/proposals/reading-queue-recovered.md` or the Drive plan is queued once the owner approves it.
