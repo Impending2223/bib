@@ -2843,3 +2843,15 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - Not printed: USUN telegram 580, Aug. 30 (XXI, doc. 177 n.4); Brussels telegram 328 (XX, doc. 102 n.2); Djakarta telegram 370 (XXIII, doc. 185 n.1).
 - The British Guiana action program pouched to London, Sept. 2, not found (XII, doc. 253 n.2); `cal.1961-09-04.latin-america`.
 - Visits planned: Saleh, Sept. 24-27 (`cal.1961-09-02.indonesia-2`); Stahr to Spain in November (`cal.1961-09-01.spain-2`).
+
+## FRUS Sept. 10-13, 1961 (frus-1961-09-4, Sonnet and Haiku readers, merged Dec. 23, 2026)
+
+### National
+- XIV, doc. 147 n.4: *Declassified Documents*, 1980, 320C and 321A (Bundy's draft and the paper on the peace conference); `cal.1961-09-12.berlin-and-vienna-5`.
+- XIX, doc. 42 n.1: Bowles to Gilpatric, July 22, 1961, not found; `cal.1961-09-13.south-asia`.
+
+### Foreign
+- *American Foreign Policy: Current Documents, 1961*, 647-48 (the Belgrade appeal) and 656-58 (Khrushchev's reply of Sept. 16); `cal.1961-09-12.berlin-and-vienna-3`, `cal.1961-09-16.berlin-and-vienna-3`.
+- Mahoney, *JFK: Ordeal in Africa* (1983), 172, the assurance to Gbedemah; `cal.1961-09.ghana`.
+- Greece: the elections of Oct. 29 (XVI, doc. 318), for another reader.
+- Names to identify: Shah Wali (XIX, doc. 41); the Greek Foreign Minister of XVI, doc. 317; Seki of the Japanese Foreign Office.
