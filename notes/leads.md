@@ -3648,3 +3648,19 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - A presidential directive set the weapons to be transferred to military custody in fiscal 1960 and 1961, leaving less than 10 percent of the stockpile in AEC control (VII-IX supp., doc. 11); no day or year given, and it may be of 1959: `cal.1960-02-03.defense-6`.
 - Whether Heeney delivered the aide-memoire at 6 p.m. on May 15 (XXV, doc. 486 n.1); the time field is unset: `cal.1961-05-15.law-of-the-sea`.
 - *American Foreign Policy: Current Documents, 1961*, 355-57 (the Brazil loan announcement), 947-48 (the Taipei communique), 1003 (the Geneva statement), not read.
+## FRUS documents of May 30-31, 1963 (frus-1963-05-9, Sonnet reader, merged Dec. 23, 2026)
+### Sources not reached
+- FRUS 1961–63, III, docs. 131 and 138 (Nolting's suggestion of a public declaration to Diệm, and the day of it: cal.1963-05-30.vietnam-saigon-2; the Department's telegram 1159).
+- FRUS 1961–63, XII, doc. 430: Rusk and Berckemeyer, May 10.
+- FRUS 1961–63, XII, doc. 168 n.2 (the Lavalle Committee).
+- American Foreign Policy: Current Documents, 1963, 855–856: the text of the May 29 communiqué.
+- FRUS 1964–68, XXI, doc. 51 (the April 1963 Gulf talks, cal.1963-04.middle-east-3).
+### Units no source read dates
+- Trueheart's and Nolting's approaches to the Papal Nuncio and to Diệm's confessor (told by the May 31 report).
+- The arrest of the students entering Peru from Bolivia with arms (cal.1963-05-31.latin-america-peru-3).
+- Adoula's letter asking bilateral aid, which the editors say has not been found (cal.1963-05-31.congo).
+## FRUS documents of May 7-10, 1963 (frus-1963-05-3, Sonnet reader, merged Dec. 23, 2026)
+- The request to the ambassadors on peacekeeping rates (circular 1526, CA-9150; XXV, 254): told within the May 10 line; its day is in FRUS 1961-63, XXV, docs. 250 and 243, not read.
+- Commander Kline (DOD), Mr. Mills (State), Dykes, Pozinsky: identities.
+- XII, 379: "the Secretary General ruled" at the end of the May 8-10 Security Council discussion: whether U Thant; the Council's record.
+- XVIII, 239: the Intelligence Board's concurrence dated April 10 against the May 8 estimate.
