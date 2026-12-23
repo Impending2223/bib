@@ -1,0 +1,96 @@
+patch: s1731-3b-haiku
+by: s1731-3b (Haiku reader), Dec. 23, 2026; w.civil-rights-presidents-program-1963, printed pp. 333-392 (the sitting of Aug. 23, 1963); reduced by the merger to what the first reader's patch lacks
+ops:
+- add:
+    entry:
+      id: cal.1963-08-22.civil-rights-bill
+      when: Aug. 22
+      date: '1963-08-22'
+      place: washington
+      thread: civil-rights-bill
+      c: Robert Kennedy furnishes the Senate Judiciary Committee a revised draft of title VI of S. 1731.
+      n: '[[w.civil-rights-presidents-program-1963]], 333, 335 (Ervin saw it the day before the sitting), 341. Check: the day; Ervin speaks of its submission "on the 23d day of August". Names: Robert Kennedy.'
+      tags:
+      - name:kennedy-robert-f
+- add:
+    entry:
+      id: cal.1963-08-23.civil-rights-bill-15
+      when: Aug. 23
+      date: '1963-08-23'
+      place: washington
+      thread: civil-rights-bill
+      part_of: cal.1963-08-23.civil-rights-bill-3
+      c: 'Ervin: section 701 leaves to the President the rules, whom they cover, offenses and penalties, and could let him nullify civil service laws. Kennedy: the bill gives a sitting committee statutory authority, courts decide, and civil service rules stand; Ervin''s reading is way out in left field. Keating: right field.'
+      n: '[[w.civil-rights-presidents-program-1963]], 388–91. Names: Ervin, Robert Kennedy, Keating.'
+      tags:
+      - name:ervin-sam-j-jr
+      - name:kennedy-robert-f
+      - name:keating-kenneth-b
+- add-words:
+    id: cal.1963-08-20.civil-rights-bill
+    after: end
+    words: Keating hopes Kennedy will look favorably on it.
+    item: '[[w.civil-rights-presidents-program-1963]], 352'
+- add-words:
+    id: cal.1963-08-23.civil-rights-bill-3
+    after: end
+    words: 'Present: Johnston, Ervin, Edward Kennedy, Dirksen, Hruska, Keating, Fong; also Gore; Davis, clerk; Lipscomb and Young, staff. Dirksen defers questions on public accommodations; Robert Kennedy urges title VI into the Civil Rights Act and has a 12:40 plane; section 701''s powers are also taken up.'
+    item: '[[w.civil-rights-presidents-program-1963]], 333–34, 385'
+- names:
+    id: cal.1963-08-23.civil-rights-bill-3
+    add:
+    - Edward Kennedy
+    - Dirksen
+    - Hruska
+    - Fong
+    - Gore
+    - Davis
+    - Lipscomb
+    - Young
+    tags:
+    - name:kennedy-edward-m
+    - name:dirksen-everett
+    - name:hruska-roman-l
+    - name:fong-hiram-l
+    - name:gore-albert-sr
+    - name:joseph-a-davis
+    - name:l-p-b-lipscomb
+    - name:robert-young
+- add-words:
+    id: cal.1963-08-23.civil-rights-bill
+    after: end
+    words: Titles VI and VII it calls 'The Trojan Horse of 1963,' enforceable without judicial process or jury.
+    item: '[[w.civil-rights-presidents-program-1963]], 353–60'
+- add-words:
+    id: cal.1963-08-23.civil-rights-bill-2
+    after: end
+    words: He calls it 'economic blackmail.'
+    item: '[[w.civil-rights-presidents-program-1963]], 341–49'
+- add-words:
+    id: cal.1963-08-23.civil-rights-bill-5
+    after: end
+    words: 'Kennedy: under five years'' schooling at 25 and over, Louisiana 21 percent, North Carolina 16, Massachusetts 6; ''The Negro has not been treated equally.'' Ervin could as well infer discrimination against Massachusetts whites.'
+    item: '[[w.civil-rights-presidents-program-1963]], 337, 339'
+- add-words:
+    id: cal.1963-08-23.civil-rights-bill-6
+    after: end
+    words: 'Kennedy denies the first draft broke the bar on delegation or due process; Ervin: the new one needs a study of administrative law and has ''too many serious defects.'''
+    item: '[[w.civil-rights-presidents-program-1963]], 340–41, 349'
+- add-words:
+    id: cal.1963-08-23.civil-rights-bill-8
+    after: end
+    words: 'Kennedy: the stipulations would reach a cement seller, who would know them beforehand.'
+    item: '[[w.civil-rights-presidents-program-1963]], 385'
+- follows:
+    id: cal.1963-08-23.civil-rights-bill-3
+    add:
+    - cal.1963-08-22.civil-rights-bill
+    basis: '[[w.civil-rights-presidents-program-1963]], 333 (Kennedy has furnished the draft)'
+- follows:
+    id: cal.1963-08-23.civil-rights-bill-15
+    add:
+    - cal.1963-08-23.civil-rights-bill-8
+    basis: '[[w.civil-rights-presidents-program-1963]], 388 (the order of the transcript)'
+- check:
+    id: cal.1963-08-23.robert-kennedy-2
+    text: 'Check: the hour. Robert Kennedy is before the Senate Judiciary Committee in Washington till 12:10 p.m., with a plane at 12:40 ([[w.civil-rights-presidents-program-1963]], 385, 391), so nothing in Chicago before the afternoon.'

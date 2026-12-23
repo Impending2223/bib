@@ -1,0 +1,63 @@
+patch: ddf-1960-1f-order
+by: the merger of ddf-1960-1f
+ops:
+- follows:
+    id: cal.1960-04-05.testing-5
+    add:
+    - cal.1960-04-05.berlin-and-vienna-4
+    basis: '[[w.ddf-1960]], I, no. 153, 416 (the order of the conversation''s record)'
+- follows:
+    id: cal.1960-04-05.european-community
+    add:
+    - cal.1960-04-05.testing-5
+    basis: '[[w.ddf-1960]], I, no. 153, 417 (the order of the conversation''s record)'
+- follows:
+    id: cal.1960-04-05.europe-and-the-alliance-2
+    add:
+    - cal.1960-04-05.european-community
+    basis: '[[w.ddf-1960]], I, no. 153, 417 (the order of the conversation''s record)'
+- follows:
+    id: cal.1960-04-05.soviet-union-leadership
+    add:
+    - cal.1960-04-05.europe-and-the-alliance-2
+    basis: '[[w.ddf-1960]], I, no. 153, 418 (the order of the conversation''s record)'
+- follows:
+    id: cal.1960-04-05.west-germany
+    add:
+    - cal.1960-04-05.europe-and-the-alliance-3
+    basis: '[[w.ddf-1960]], I, no. 153, 420 (the order of the conversation''s record)'
+- follows:
+    id: cal.1960-04-05.berlin-and-vienna-5
+    add:
+    - cal.1960-04-05.west-germany
+    basis: '[[w.ddf-1960]], I, no. 153, 421 (the order of the conversation''s record)'
+- follows:
+    id: cal.1960-04-05.european-community-2
+    add:
+    - cal.1960-04-05.berlin-and-vienna-5
+    basis: '[[w.ddf-1960]], I, no. 153, 421 (the order of the conversation''s record)'
+- follows:
+    id: cal.1960-04-05.testing-6
+    add:
+    - cal.1960-04-05.european-community-2
+    basis: '[[w.ddf-1960]], I, no. 153, 422 (the order of the conversation''s record)'
+- follows:
+    id: cal.1960-04-06.berlin-and-vienna-4
+    add:
+    - cal.1960-04-06.europe-and-the-alliance-9
+    basis: '[[w.ddf-1960]], I, no. 153, 424 (the order of the conversation''s record)'
+- follows:
+    id: cal.1960-04-06.testing
+    add:
+    - cal.1960-04-06.berlin-and-vienna-4
+    basis: '[[w.ddf-1960]], I, no. 153, 425 (the order of the conversation''s record)'
+- follows:
+    id: cal.1960-04-06.africa-4
+    add:
+    - cal.1960-04-06.testing
+    basis: '[[w.ddf-1960]], I, no. 153, 425 (the order of the conversation''s record)'
+- follows:
+    id: cal.1960-04-05.testing-2
+    add:
+    - cal.1960-04-04.testing-2
+    basis: '[[w.ddf-1960]], I, no. 152, 414 n.2 (the Department''s agreement with Alphand)'
