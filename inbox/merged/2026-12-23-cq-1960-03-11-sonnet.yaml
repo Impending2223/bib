@@ -1,18 +1,14 @@
 patch: 2026-12-23-cq-1960-03-11-sonnet
 by: cq-1960-03-11 (Sonnet reader; w.cq-weekly-report, Mar. 11, 1960), Dec. 23, 2026
 ops:
-- place-key:
-    key: gatlinburg
-    name: Gatlinburg, Tenn.
-    zone: America/New_York
-    st: TN
 - add:
     entry:
       id: cal.1960-03-11.congress-4
       when: Mar. 11
       date: '1960-03-11'
       thread: congress
-      c: Major bills of the 86th Congress as of Mar. 11, as CQ sets them out. Civil rights is in floor debate in both chambers. The Senate has passed school aid (S. 8, Feb. 4), depressed areas, veterans' benefits, clean elections and the youth conservation corps, the House Supreme Court powers and passports; the student-affidavit repeal is ordered reported, the bond-rate bill reported Feb. 29, housing approved in committee Mar. 8, foreign investments shelved, its debate suspended. The House has finished hearings on school aid and on health insurance for the aged, the Senate on the minimum wage, Supreme Court powers and the International Court resolution; hearings are under way in both on the farm bill, in the House on veterans' benefits and mutual security, in the Senate on passports and regulatory agency rules; the House has scheduled them on postal rates and agency rules, and reported depressed areas (May 14, 1959). Senate 64 D, 35 R, one vacancy; House 279, 152, six. From Jan. 6, 1959, through Mar. 4, 3,685 measures, public and private, were introduced in the Senate, 12,622 in the House.
+      c: Major bills of the 86th Congress as of Mar. 11, as CQ sets them out. Civil rights is in floor debate in both chambers. The Senate has passed school aid (S. 8, Feb. 4), depressed areas, veterans' benefits, clean elections and the youth conservation corps, the House Supreme Court powers and passports; the student-affidavit repeal is ordered reported, the bond-rate bill reported Feb. 29, housing approved in committee Mar. 8, foreign investments shelved, its debate suspended. The House has finished hearings on school aid and on health insurance for the aged, the Senate on the minimum wage, Supreme Court powers and the International Court resolution; hearings are under way in both on the farm bill, in the House on veterans' benefits and mutual security, in the Senate on passports and regulatory agency rules; the House has scheduled them on postal rates and agency rules, and reported depressed areas (May 14, 1959). Senate 64 D, 35 R, one vacancy; House 279, 152, six. From Jan. 6, 1959,
+        through Mar. 4, 3,685 measures, public and private, were introduced in the Senate, 12,622 in the House.
       n: '[[w.cq-weekly-report]], Mar. 11, 1960, ii; 420.'
       place: washington
 - add:
@@ -149,8 +145,8 @@ ops:
       date: '1960-03-09'
       thread: space
       place: washington
-      c: 'The House passes H.R. 10809, 399–10 (the vote chart has 398–11, Democrats 256–6, Republicans 142–5), without amendment: $915 million for NASA in fiscal 1961 ($170,760,000 salaries and expenses, $621,453,000 research and development, $122,787,000 construction and equipment), $391,425,000 over fiscal 1960. $238,123,000 is for the Huntsville facility under Wernher von Braun, due to pass from the Army to NASA; $134.3 million for its group''s Saturn rocket; $107.8 million for manned flight, Project Mercury.'
-      n: '[[w.cq-weekly-report]], Mar. 11, 1960, 400. Names: von Braun. Also p. 432. Check: p. 400 gives the vote as 399–10, the chart on p. 432 as 398–11.'
+      c: 'The House passes H.R. 10809, 399–10, without amendment: $915 million for NASA in fiscal 1961 ($170,760,000 salaries and expenses, $621,453,000 research and development, $122,787,000 construction and equipment), $391,425,000 over fiscal 1960. $238,123,000 is for the Huntsville facility under Wernher von Braun, due to pass from the Army to NASA; $134.3 million for its group''s Saturn rocket; $107.8 million for manned flight, Project Mercury.'
+      n: '[[w.cq-weekly-report]], Mar. 11, 1960, 400; 432 (the vote chart). Names: von Braun. Check: p. 400 gives the vote as 399–10, the chart on p. 432 as 398–11 (Democrats 256–6, Republicans 142–5).'
       tags:
       - name:von-braun-wernher
 - add:
@@ -195,29 +191,15 @@ ops:
       - name:thornberry-william-h
       - name:thomson-keith
       - name:davis-james-c
-- add:
-    entry:
-      id: cal.1960.trade-2
-      when: 1960, early
-      date: '1960'
-      at: before 1960-01
-      thread: trade
-      also:
-      - economy
-      place: washington
-      c: Ways and Means amends H.R. 5, above all striking a provision granting tax deductions on foreign-earned profits.
-      n: '[[w.cq-weekly-report]], Mar. 11, 1960, 400.'
-- add:
-    entry:
-      id: cal.1960-02-19.trade-3
-      when: Feb. 19
-      date: '1960-02-19'
-      thread: trade
-      also:
-      - economy
-      place: washington
-      c: Ways and Means reports H.R. 5 (H. Rept. 1282); its Republican members list objections in a separate statement.
-      n: '[[w.cq-weekly-report]], Mar. 11, 1960, 400.'
+- add-words:
+    id: cal.1960-02-09.trade
+    after: end
+    words: The committee's amendments, early in 1960, include above all striking a provision granting tax deductions on foreign-earned profits.
+    item: '[[w.cq-weekly-report]], Mar. 11, 1960, 400'
+- cite:
+    id: cal.1960-02-19.foreign-aid
+    item: '[[w.cq-weekly-report]], Mar. 11, 1960, 400 (the report and the Republicans'' separate statement)'
+    'on': House committee reports H.R. 5, on foreign investments.
 - add:
     entry:
       id: cal.1960-03-04.congress-powell
@@ -267,6 +249,9 @@ ops:
       - cal.1960-03-07.congress-powell
       tags:
       - name:powell-adam-clayton-jr
+- check:
+    id: cal.1960-03-07.congress-powell
+    text: 'Check: CQ Weekly Report, Mar. 11, 1960, 401, has the trial begin Mar. 8.'
 - add:
     entry:
       id: cal.1960-03-01.immigration
@@ -285,15 +270,13 @@ ops:
       place: washington
       c: 'The House passes H.R. 10419 by voice: special non-quota visas for Portuguese victims of an Azores earthquake up from 1,500 to 2,000; for Netherlands nationals expelled from Indonesia, one year''s quota of 3,136 added and issue extended to June 30, 1962; the alien orphan program extended to June 30, 1961.'
       n: '[[w.cq-weekly-report]], Mar. 11, 1960, 401.'
-- add:
-    entry:
-      id: cal.1960-02-04.defense-8
-      when: Feb. 4
-      date: '1960-02-04'
-      thread: defense
-      place: washington
-      c: The Defense Department asks Congress to authorize $1,142,122,000 of military construction for fiscal 1961, $992,053,000 of it new.
-      n: '[[w.cq-weekly-report]], Mar. 11, 1960, 401.'
+- cite:
+    id: cal.1960-02-04.defense-7
+    item: '[[w.cq-weekly-report]], Mar. 11, 1960, 401 (the request)'
+    'on': The Defense Department asks Congress to authorize $1,141,925,000 in military construction, $1,034,161,000 of it new and the rest for deficiencies.
+- check:
+    id: cal.1960-02-04.defense-7
+    text: 'Check: CQ Weekly Report, Mar. 11, 1960, 401, gives the request as $1,142,122,000, $992,053,000 of it new.'
 - add:
     entry:
       id: cal.1960-03-02.defense
@@ -377,17 +360,11 @@ ops:
       n: '[[w.cq-weekly-report]], Mar. 11, 1960, 402. Names: Humphrey.'
       tags:
       - name:humphrey-hubert-h
-- add:
-    entry:
-      id: cal.1960-02-04.testing-4
-      when: Feb. 4
-      date: '1960-02-04'
-      thread: testing
-      place: washington
-      c: Humphrey introduces S. 2989, for a "Manhattan-type" National Peace Agency to work out arms control measures.
-      n: '[[w.cq-weekly-report]], Mar. 11, 1960, 402. Names: Humphrey.'
-      tags:
-      - name:humphrey-hubert-h
+- add-words:
+    id: cal.1960-02-04.foreign-aid-3
+    after: end
+    words: The agency of S. 2989 is to be of a "Manhattan-type," to work out arms control measures.
+    item: '[[w.cq-weekly-report]], Mar. 11, 1960, 402'
 - add:
     entry:
       id: cal.1960-03-08.testing-2
@@ -568,26 +545,14 @@ ops:
       n: '[[w.cq-weekly-report]], Mar. 11, 1960, 403. Names: Byrd.'
       tags:
       - name:byrd-harry-f
-- add:
-    entry:
-      id: cal.1960-02.economy
-      when: Feb.
-      date: 1960-02
-      thread: economy
-      place: washington
-      c: House Appropriations, reporting the Treasury–Post Office bill, H.R. 10569, denies the Post Office 7,000 new employees.
-      n: '[[w.cq-weekly-report]], Mar. 11, 1960, 403. Check: CQ calls it the fiscal 1960 bill.'
-- add:
-    entry:
-      id: cal.1960-02-23.economy-6
-      when: Feb. 23
-      date: '1960-02-23'
-      thread: economy
-      place: washington
-      c: The House passes H.R. 10569, cutting $82 million from the postal requests, the largest postal cut ever made.
-      n: '[[w.cq-weekly-report]], Mar. 11, 1960, 403.'
-      follows:
-      - cal.1960-02.economy
+- cite:
+    id: cal.1960-02-19.congress-3
+    item: '[[w.cq-weekly-report]], Mar. 11, 1960, 403 (the 7,000 new employees refused the Post Office)'
+    'on': 'House Appropriations reports H.R. 10569 (H. Rept. 1281), Treasury, Post Office and Tax Court funds for fiscal 1961: room for about 16,000 of the 25,500 new employees asked, 7,000 refused to the Post Office and over 2,000 to the Treasury;'
+- cite:
+    id: cal.1960-02-23.congress
+    item: '[[w.cq-weekly-report]], Mar. 11, 1960, 403 (the postal cut)'
+    'on': 'House passes H.R. 10569 by voice: $4,795,414,000 for the Treasury, Post Office and Tax Court, $102,439,000 below the request, with the largest postal cut ever made, $82 million, and $9,625,421,245 in indefinite appropriations, $9.5 billion of it debt interest.'
 - add:
     entry:
       id: cal.1960-03-09.health
@@ -609,7 +574,7 @@ ops:
       thread: lobbying
       place: washington
       c: 'CQ tabulates the reports of 275 registered lobbies: $4,101,287 spent to influence Congress in 1959, over $4 million a second year. The Teamsters, registered June 29, lead with $242,951.95, the biggest total for one group since 1953; then the mutual life insurers'' tax committee ($140,565.76, the fourth quarter unfiled through Mar. 8), AFL-CIO ($132,053.95), NEA ($106,399.15), Farm Bureau ($105,038), American Legion ($102,132.68), the American Steamship Committee ($99,598.50), a Machinists lodge ($90,696.40), Farmers Union, National Housing Conference and the Savings and Loan League. Business groups (149) spent $1,609,187.87, labor (34) $1,206,860.38, citizens'' $501,849.38, professional $340,022.95, farm $312,615.18, veterans'' $130,751.81. CQ: the act lets groups decide what to report.'
-      n: '[[w.cq-weekly-report]], Mar. 11, 1960, 404–408. Check: the Teamsters figure, $242,915.95 in CQ''s list (408). Check: the day.'
+      n: '[[w.cq-weekly-report]], Mar. 11, 1960, 404–408; iv (the biggest total since 1953). Check: the Teamsters figure, $242,915.95 in CQ''s list (408). Check: the day.'
       also:
       - congress
 - add:
@@ -648,15 +613,15 @@ ops:
 - cite:
     id: cal.1960-01-20.school-aid-2
     item: '[[w.cq-weekly-report]], Mar. 11, 1960, 413 (January)'
-    'on': Williams introduces S. 2864 and 2865
+    'on': 'Williams introduces S. 2864 and 2865: school aid for migrant farm workers'' children and grants to educate the adults.'
 - cite:
     id: cal.1960-01-27.cities-and-housing-3
     item: '[[w.cq-weekly-report]], Mar. 11, 1960, 413 (January)'
-    'on': Williams of New Jersey introduces S. 2928
+    'on': Williams of New Jersey introduces S. 2928, aid for migratory farm workers' housing.
 - cite:
     id: cal.1960-02-01.space-2
     item: '[[w.cq-weekly-report]], Mar. 11, 1960, 400 (the sum and the request)'
-    'on': Eisenhower asks Congress for another $113 million to speed the Saturn booster
+    'on': Eisenhower asks Congress for another $113 million to speed the Saturn booster, beyond the $802 million budgeted for NASA.
 - check:
     id: cal.1960-02-01.space-2
     text: 'Check: CQ Weekly Report, Mar. 11, 1960, 400, dates the request Feb. 8.'
@@ -683,7 +648,7 @@ ops:
       - elections-1960
       - specials
       c: Senator Richard L. Neuberger (D, Ore.), 47, dies in Portland, Ore., of a cerebral hemorrhage; back in the Senate since Feb. 12, 1959, after cancer surgery, he had lately been pronounced fit. The Senate stands 64 to 35 with a vacancy. Governor Hatfield is to appoint a successor to January 1961; a 1953 Oregon law requires one of Neuberger's party, its validity perhaps open, state courts having struck laws adding qualifications for Congress.
-      n: '[[w.cq-weekly-report]], Mar. 11, 1960, 414. Names: Neuberger, Hatfield. Also p. iv (Portland).'
+      n: '[[w.cq-weekly-report]], Mar. 11, 1960, 414; iv (Portland). Names: Neuberger, Hatfield.'
       tags:
       - name:richard-l-neuberger
       - name:hatfield-mark-o
@@ -739,19 +704,10 @@ ops:
       tags:
       - name:williams-g-mennen
       - ok:fields-place
-- add:
-    entry:
-      id: cal.1960-03-03.governors-2
-      when: Mar. 3
-      date: '1960-03-03'
-      thread: governors
-      also:
-      - elections-1960
-      c: Governor G. Mennen Williams of Michigan announces he will not run for reelection.
-      n: '[[w.cq-weekly-report]], Mar. 11, 1960, 415. Names: Williams.'
-      tags:
-      - name:williams-g-mennen
-      - ok:fields-place
+- cite:
+    id: cal.1960-03-03.governors
+    item: '[[w.cq-weekly-report]], Mar. 11, 1960, 415 (the announcement)'
+    'on': G. Mennen Williams says he will not seek a seventh term as governor of Michigan;
 - add:
     entry:
       id: cal.1960-03-07.elections-1960-3
@@ -763,18 +719,10 @@ ops:
       tags:
       - name:william-h-meyer
       - ok:fields-place
-- add:
-    entry:
-      id: cal.1960-02-18.elections-1960-3
-      when: Feb. 18
-      date: '1960-02-18'
-      thread: elections-1960
-      c: Vermont Governor Robert T. Stafford announces that he will seek the Republican nomination for Meyer's House seat.
-      n: '[[w.cq-weekly-report]], Mar. 11, 1960, 415. Names: Stafford, Meyer.'
-      tags:
-      - name:stafford-robert-t
-      - name:william-h-meyer
-      - ok:fields-place
+- cite:
+    id: cal.1960-02-18.elections-1960-2
+    item: '[[w.cq-weekly-report]], Mar. 11, 1960, 415 (the announcement)'
+    'on': Gov. Stafford, 46, says he will enter the Republican primary for Vermont's House seat, against state Representatives Claude Dern and Robert T. Gannett; the winner meets William H. Meyer, in 1958 the first Democrat Vermont sent to the House in more than a century.
 - add:
     entry:
       id: cal.1960-03-02.elections-1960-primaries-3
@@ -1281,7 +1229,7 @@ ops:
       also:
       - congress
       c: Albert Thomas introduces H.R. 10743, supplemental appropriations for fiscal 1960.
-      n: '[[w.cq-weekly-report]], Mar. 11, 1960, 420. Names: Thomas.'
+      n: '[[w.cq-weekly-report]], Mar. 11, 1960, 420. Names: Thomas. Check: CQ Weekly Report, Mar. 4, 1960, 333, has House Appropriations report the bill Feb. 26; see [[cal.1960-02-26.congress-5]].'
       tags:
       - name:thomas-albert
 - add:
@@ -2198,7 +2146,8 @@ ops:
       - space
       - congress
       place: washington
-      c: 'Thomas G. Lanphier Jr., who resigned a $60,000 job as a Convair vice president in February "in order to unclutter my opinions from charges of bias," tells the House Science and Astronautics Committee, closing its hearings on the space program: "I believe we are losing World War III," for want of a sufficient ICBM program, submarine defense, limited-war weapons, space program and recognition of the fact; $4 billion to $5 billion more a year would be needed, and the U.S. is, he believes, "in jeopardy of physical destruction and likely to remain so for the next three years." He faults those who told Eisenhower there is no race with Russia and no need of rockets as powerful, when thrust means bigger warheads and less need of guidance; he agrees the U.S. can destroy any aggressor, but says the President has not acknowledged that "a revolution in arms has occurred on both sides of the Iron Curtain." He urges part of SAC on constant airborne alert "no matter what it costs," hardened Atlas and Titan bases, faster Polaris, Minuteman, Midas and Samos, more B-52s and B-58s, the B-70 restored, airlift and civil defense shelters; Symington, whose views "and mine coincide," he will support if nominated, though he is a Republican.'
+      c: 'Thomas G. Lanphier Jr., who resigned a $60,000 job as a Convair vice president in February "in order to unclutter my opinions from charges of bias," tells the House Science and Astronautics Committee, closing its hearings on the space program: "I believe we are losing World War III," for want of a sufficient ICBM program, submarine defense, limited-war weapons, space program and recognition of the fact; $4 billion to $5 billion more a year would be needed, and the U.S. is, he believes, "in jeopardy of physical destruction and likely to remain so for the next three years." He faults those who told Eisenhower there is no race with Russia and no need of rockets as powerful, when thrust means bigger warheads and less need of guidance; he agrees the U.S. can destroy any aggressor, but says the President has not acknowledged that "a revolution in arms has occurred on both sides of the Iron Curtain." He urges part of SAC on constant airborne alert "no matter what it costs," hardened Atlas
+        and Titan bases, faster Polaris, Minuteman, Midas and Samos, more B-52s and B-58s, the B-70 restored, airlift and civil defense shelters; Symington, whose views "and mine coincide," he will support if nominated, though he is a Republican.'
       n: '[[w.cq-weekly-report]], Mar. 11, 1960, 424. Names: Lanphier, Symington, Eisenhower.'
       tags:
       - name:thomas-g-lanphier
@@ -2218,16 +2167,10 @@ ops:
       tags:
       - name:vinson-carl
       - name:hebert-felix-e
-- add:
-    entry:
-      id: cal.1960-02-22.congress-7
-      when: Feb. 22
-      date: '1960-02-22'
-      thread: congress
-      c: The New York City Bar Association submits a proposed Executive Conflict of Interest Act.
-      n: '[[w.cq-weekly-report]], Mar. 11, 1960, 424.'
-      tags:
-      - ok:fields-place
+- cite:
+    id: cal.1960-02-22.transition-and-staff
+    item: '[[w.cq-weekly-report]], Mar. 11, 1960, 424 (the proposed Act)'
+    'on': 'A ten-member special committee of the New York City Bar Association releases a two-year study of the federal conflict of interest laws with a proposed Executive Conflict of Interest Act: the laws are "obsolete, inadequate for the protection of the Government" and a deterrent to recruiting executive and consultative talent; it calls for "a new program of controls," administered and written as a unit.'
 - add:
     entry:
       id: cal.1960-03-03.congress-4
@@ -2283,7 +2226,7 @@ ops:
       date: '1960-02-25'
       thread: press-and-broadcasting
       c: 'Doerfer tells State broadcasting association presidents that the subcommittee''s Feb. 6 recommendations are too severe: some "reprehensible deceptions and practices," but no greater indiscretions than in other industries. The FCC agrees rigged quiz shows should be punishable but opposes program monitoring and local license hearings.'
-      n: '[[w.cq-weekly-report]], Mar. 11, 1960, 425. Names: Doerfer. See [[cal.1960-02-06.press-and-broadcasting-5]].'
+      n: '[[w.cq-weekly-report]], Mar. 11, 1960, 425. Names: Doerfer. See [[cal.1960-02-06.press-and-broadcasting]].'
       tags:
       - name:doerfer-john-c
       - ok:fields-place
@@ -2354,11 +2297,15 @@ ops:
       - congress
       - united-nations
       place: washington
-      c: 'Mutual security hearings at House Foreign Affairs: John C. Lynn of the Farm Bureau would cut the $4.2 billion request by nearly $1.2 billion, other industrial countries paying more; Margaret F. Stone, for a citizens'' committee and 13 organizations, backs the $12 million for UNICEF and would add $1 million.'
-      n: '[[w.cq-weekly-report]], Mar. 11, 1960, 426. Names: Lynn, Stone.'
+      c: At House Foreign Affairs' mutual security hearings, Margaret F. Stone, for a citizens' committee and 13 organizations, backs the $12 million for UNICEF and would add $1 million.
+      n: '[[w.cq-weekly-report]], Mar. 11, 1960, 426. Names: Stone.'
       tags:
-      - name:john-c-lynn
       - name:margaret-f-stone
+- add-words:
+    id: cal.1960-02-29.foreign-aid-3
+    after: end
+    words: John Lynn would have other industrial countries take a greater share of the cost of collective defense.
+    item: '[[w.cq-weekly-report]], Mar. 11, 1960, 426'
 - add:
     entry:
       id: cal.1960-03-01.foreign-aid-2
@@ -2452,7 +2399,7 @@ ops:
       - congress
       place: washington
       c: 'A House Judiciary subcommittee approves H.R. 6159, after hearings Feb. 2 and 29, 45 new federal judges, five circuit and 40 district; Celler says Deputy Attorney General Walsh has assured it the appointments will be split between the parties: "I nailed down the point that they didn''t mean Eisenhower Democrats."'
-      n: '[[w.cq-weekly-report]], Mar. 11, 1960, 426. Names: Celler, Walsh. See [[cal.1960-02-02.court-2]].'
+      n: '[[w.cq-weekly-report]], Mar. 11, 1960, 426. Names: Celler, Walsh. See [[cal.1960-02-02.court]].'
       tags:
       - name:celler-emanuel
       - name:walsh-lawrence-e
@@ -2675,40 +2622,21 @@ ops:
       n: '[[w.cq-weekly-report]], Mar. 11, 1960, iii. Names: Wilson.'
       tags:
       - name:wilson-robert-e
-- add:
-    entry:
-      id: cal.1960-03-15.welfare-3
-      when: Mar. 15
-      date: '1960-03-15'
-      thread: veterans
-      also:
-      - congress
-      place: washington
-      c: House Veterans' Affairs is to hold hearings on veterans' legislation.
-      n: '[[w.cq-weekly-report]], Mar. 11, 1960, iii.'
-- add:
-    entry:
-      id: cal.1960-03-15.consumers-3
-      when: Mar. 15
-      date: '1960-03-15'
-      thread: consumers
-      also:
-      - congress
-      - economy
-      place: washington
-      c: A Senate Banking subcommittee is to hear S. 2755, on credit finance charges.
-      n: '[[w.cq-weekly-report]], Mar. 11, 1960, iii.'
-- add:
-    entry:
-      id: cal.1960-03-15.trade-5
-      when: Mar. 15–18
-      date: '1960-03-15'
-      thread: trade
-      also:
-      - congress
-      place: washington
-      c: Senate Commerce is to hold hearings on U.S. exports and world trade.
-      n: '[[w.cq-weekly-report]], Mar. 11, 1960, iii.'
+- cite:
+    id: cal.1960-03-15.defense-2
+    item: '[[w.cq-weekly-report]], Mar. 11, 1960, iii'
+    'on': House Veterans' Affairs is to hold hearings on veterans legislation.
+- cite:
+    id: cal.1960-03-15.consumers
+    item: '[[w.cq-weekly-report]], Mar. 11, 1960, iii'
+    'on': A Senate Banking subcommittee on production and stabilization is to hold a hearing on credit finance charges.
+- cite:
+    id: cal.1960-03-15.trade-2
+    item: '[[w.cq-weekly-report]], Mar. 11, 1960, iii (the hearings)'
+    'on': The Senate Commerce Committee is to hold hearings on U.S. exports and world trade, Mar. 15–17.
+- check:
+    id: cal.1960-03-15.trade-2
+    text: 'Check: CQ Weekly Report, Mar. 11, 1960, iii, lists the hearings for Mar. 15–18.'
 - add:
     entry:
       id: cal.1960-03-16.conservation-3
@@ -2720,17 +2648,10 @@ ops:
       place: washington
       c: A House Agriculture subcommittee is to hear H.R. 10572 and 10465, on national forests.
       n: '[[w.cq-weekly-report]], Mar. 11, 1960, iii.'
-- add:
-    entry:
-      id: cal.1960-03-16.africa-2
-      when: Mar. 16
-      date: '1960-03-16'
-      thread: africa
-      also:
-      - congress
-      place: washington
-      c: Senate Foreign Relations is to hold a hearing on U.S. policy in Africa.
-      n: '[[w.cq-weekly-report]], Mar. 11, 1960, iii.'
+- cite:
+    id: cal.1960-03-16.africa
+    item: '[[w.cq-weekly-report]], Mar. 11, 1960, iii'
+    'on': Senate Foreign Relations is to hold a hearing on U.S. policy toward Africa.
 - add:
     entry:
       id: cal.1960-03-21.medicare
@@ -2743,17 +2664,10 @@ ops:
       place: washington
       c: The Senate Subcommittee on Problems of the Aged and Aging is to hold hearings.
       n: '[[w.cq-weekly-report]], Mar. 11, 1960, iii.'
-- add:
-    entry:
-      id: cal.1960-03-21.trade-4
-      when: Mar. 21–22
-      date: '1960-03-21'
-      thread: trade
-      also:
-      - congress
-      place: washington
-      c: Senate Commerce is to hold hearings on Sino-Soviet bloc trade.
-      n: '[[w.cq-weekly-report]], Mar. 11, 1960, iii.'
+- cite:
+    id: cal.1960-03-21.trade-3
+    item: '[[w.cq-weekly-report]], Mar. 11, 1960, iii'
+    'on': The Senate Commerce Committee is to hold hearings on trade with the Sino-Soviet bloc.
 - add:
     entry:
       id: cal.1960-03-21.school-aid-2
@@ -2765,18 +2679,10 @@ ops:
       place: washington
       c: A House Education and Labor subcommittee is to hear H.R. 4267, federal aid to higher education.
       n: '[[w.cq-weekly-report]], Mar. 11, 1960, iii.'
-- add:
-    entry:
-      id: cal.1960-03-24.transportation-5
-      when: Mar. 24
-      date: '1960-03-24'
-      thread: transportation
-      also:
-      - congress
-      - cities-and-housing
-      place: washington
-      c: Senate Commerce is to hear S. 3020, on commuter service.
-      n: '[[w.cq-weekly-report]], Mar. 11, 1960, iii.'
+- cite:
+    id: cal.1960-03-24.transportation
+    item: '[[w.cq-weekly-report]], Mar. 11, 1960, iii'
+    'on': Senate Interstate and Foreign Commerce is to hear S. 3020, on commuter service.
 - add:
     entry:
       id: cal.1960-03-28.economy-2
@@ -2789,18 +2695,10 @@ ops:
       place: washington
       c: Ways and Means is to hear H.R. 10589, on "gross-ups" of the foreign tax credit.
       n: '[[w.cq-weekly-report]], Mar. 11, 1960, iii.'
-- add:
-    entry:
-      id: cal.1960-03-29.trade-3
-      when: Mar. 29–30
-      date: '1960-03-29'
-      thread: trade
-      also:
-      - congress
-      - european-community
-      place: washington
-      c: Senate Commerce is to hold hearings on U.S. trade and common markets.
-      n: '[[w.cq-weekly-report]], Mar. 11, 1960, iii.'
+- cite:
+    id: cal.1960-03-29.trade-2
+    item: '[[w.cq-weekly-report]], Mar. 11, 1960, iii'
+    'on': The Senate Commerce Committee is to hold hearings on U.S. trade and the common markets.
 - add:
     entry:
       id: cal.1960-04-05.defense-2
@@ -2813,66 +2711,36 @@ ops:
       place: washington
       c: A Senate Small Business subcommittee on government procurement is to hold hearings on Defense Department policies.
       n: '[[w.cq-weekly-report]], Mar. 11, 1960, iii.'
-- add:
-    entry:
-      id: cal.1960-03-25.democratic-party-5
-      when: Mar. 25–27
-      date: '1960-03-25'
-      thread: democratic-party
-      also:
-      - elections-1960
-      place: detroit
-      c: The Democratic Midwest Conference is to meet at the Sheridan Cadillac Hotel, Detroit.
-      n: '[[w.cq-weekly-report]], Mar. 11, 1960, iii.'
-- add:
-    entry:
-      id: cal.1960-04-01.elections-1960-primaries-5
-      when: Apr. 1
-      date: '1960-04-01'
-      thread: elections-1960-primaries
-      place: washington
-      c: The District of Columbia closes filing for the Presidential primary.
-      n: '[[w.cq-weekly-report]], Mar. 11, 1960, iii.'
-- add:
-    entry:
-      id: cal.1960-04-02.republican-party-3
-      when: Apr. 2–5
-      date: '1960-04-02'
-      thread: republican-party
-      place: washington
-      c: The Republican Women's Conference is to meet at the Sheridan Park Hotel, Washington.
-      n: '[[w.cq-weekly-report]], Mar. 11, 1960, iii.'
-- add:
-    entry:
-      id: cal.1960-03-20.desegregation-schools
-      when: Mar. 20
-      date: '1960-03-20'
-      thread: desegregation-schools
-      also:
-      - civil-rights-organizations
-      c: The Commission on Civil Rights is to meet at Gatlinburg, Tenn.
-      n: '[[w.cq-weekly-report]], Mar. 11, 1960, iii.'
-      place: gatlinburg
-- add:
-    entry:
-      id: cal.1960-03-21.desegregation-schools-4
-      when: Mar. 21–22
-      date: '1960-03-21'
-      thread: desegregation-schools
-      c: The Commission on Civil Rights is to hold a conference on problems of school integration at Gatlinburg, Tenn.
-      n: '[[w.cq-weekly-report]], Mar. 11, 1960, iii.'
-      place: gatlinburg
-- add:
-    entry:
-      id: cal.1960-03-21.american-indians-3
-      when: Mar. 21
-      date: '1960-03-21'
-      thread: american-indians
-      also:
-      - conservation
-      place: washington
-      c: The Federal Power Commission is to take up the case of Mountain Sheep against the Nez Percé.
-      n: '[[w.cq-weekly-report]], Mar. 11, 1960, iii.'
+- add-words:
+    id: cal.1960-03-04.elections-1960-2
+    after: end
+    words: It is to meet at the Sheridan Cadillac Hotel.
+    item: '[[w.cq-weekly-report]], Mar. 11, 1960, iii'
+- cite:
+    id: cal.1960-04-01.elections-1960-primaries
+    item: '[[w.cq-weekly-report]], Mar. 11, 1960, iii'
+    'on': The District of Columbia closes filing for the Presidential primary.
+- add-words:
+    id: cal.1960-04-02.republican-party
+    after: end
+    words: It is to be held at the Sheridan Park Hotel, Apr. 2–5.
+    item: '[[w.cq-weekly-report]], Mar. 11, 1960, iii'
+- cite:
+    id: cal.1960-04-02.republican-party
+    item: '[[w.cq-weekly-report]], Mar. 11, 1960, iii'
+    'on': A Republican Women's Conference is to meet in Washington.
+- cite:
+    id: cal.1960-03-20.civil-rights-the-executive
+    item: '[[w.cq-weekly-report]], Mar. 11, 1960, iii'
+    'on': The Civil Rights Commission is to meet at Gatlinburg, Tenn.
+- cite:
+    id: cal.1960-03-21.desegregation-schools
+    item: '[[w.cq-weekly-report]], Mar. 11, 1960, iii'
+    'on': The Civil Rights Commission is to hold a conference on school integration problems at Gatlinburg, Tenn., Mar. 21–22.
+- cite:
+    id: cal.1960-03-21.american-indians
+    item: '[[w.cq-weekly-report]], Mar. 11, 1960, iii'
+    'on': The Federal Power Commission is to take up Mountain Sheep against Nez Perce.
 - add:
     entry:
       id: cal.1960-03-21.democratic-party
@@ -2952,11 +2820,11 @@ ops:
 - cite:
     id: cal.1960-03-18.democratic-party
     item: '[[w.cq-weekly-report]], Mar. 11, 1960, iii'
-    'on': are to hold a leadership conference at Spokane
+    'on': Washington State Democrats are to hold a leadership conference at Spokane, Mar. 18–20.
 - cite:
     id: cal.1960-03-25.democratic-party
     item: '[[w.cq-weekly-report]], Mar. 11, 1960, iii'
-    'on': are to hold a leadership conference at Denver
+    'on': Colorado Democrats are to hold a leadership conference at Denver, Mar. 25–27.
 - cite:
     id: cal.1960-04-05.elections-1960
     item: '[[w.cq-weekly-report]], Mar. 11, 1960, iii (the date)'
@@ -2972,54 +2840,32 @@ ops:
 - check:
     id: cal.1960-04-02.elections-1960-primaries
     text: 'Check: CQ Weekly Report, Mar. 11, 1960, iii, gives California''s Congressional filing as closing Apr. 1 and 2, varying by locale.'
-- add:
-    entry:
-      id: cal.1960-02-09.congress-3
-      when: Feb. 9
-      date: '1960-02-09'
-      thread: congress
-      also:
-      - consumers
-      place: washington
-      c: 'The House Legislative Oversight subcommittee reports (H. Rept. 1258) troubles common to the regulatory agencies: "excessive delay and expense in procedures; inefficiencies; practices and conditions which are conducive to the use of improper ex parte pressures; overlapping of functions," reliance on the regulated industry''s word without independent investigation, alleged discriminatory enforcement, and failure to make its rules of decision known to the industry in time.'
-      n: '[[w.cq-weekly-report]], Mar. 11, 1960, 428.'
+- add-words:
+    id: cal.1960-02-06.press-and-broadcasting
+    after: end
+    words: Problems common to all the regulatory agencies, the subcommittee's report says, include "excessive delay and expense in procedures; inefficiencies; practices and conditions which are conducive to the use of improper ex parte pressures; overlapping of functions," reliance on the regulated industry's word without independent investigation, alleged discriminatory enforcement, and failure to make its rules of decision known to the industry in time.
+    item: '[[w.cq-weekly-report]], Mar. 11, 1960, 428'
+- check:
+    id: cal.1960-02-06.press-and-broadcasting
+    text: 'Check: CQ Weekly Report, Mar. 11, 1960, 428, dates the report H. Rept. 1258 Feb. 9.'
 - cite:
     id: cal.1960-03-17.united-nations-6
     item: '[[w.cq-weekly-report]], Mar. 11, 1960, iii (the opening day, as listed)'
     'on': date
-- add:
-    entry:
-      id: cal.1960-02-02.court-2
-      when: Feb. 2
-      date: '1960-02-02'
-      thread: court
-      also:
-      - congress
-      place: washington
-      c: House Judiciary Subcommittee No. 5 holds hearings on H.R. 6159, to create more federal judgeships.
-      n: '[[w.cq-weekly-report]], Mar. 11, 1960, 426.'
-- add:
-    entry:
-      id: cal.1960-02-29.court-8
-      when: Feb. 29
-      date: '1960-02-29'
-      thread: court
-      also:
-      - congress
-      place: washington
-      c: House Judiciary Subcommittee No. 5 holds further hearings on H.R. 6159, to create more federal judgeships.
-      n: '[[w.cq-weekly-report]], Mar. 11, 1960, 426.'
-- add:
-    entry:
-      id: cal.1960-02-06.press-and-broadcasting-5
-      when: Feb. 6
-      date: '1960-02-06'
-      thread: press-and-broadcasting
-      also:
-      - congress
-      place: washington
-      c: The House Legislative Oversight subcommittee's recommendations seek tighter FCC control over radio and television, among them punishing rigged quiz shows, program monitoring and license hearings in the station's own area.
-      n: '[[w.cq-weekly-report]], Mar. 11, 1960, 425.'
+- cite:
+    id: cal.1960-02-02.court
+    item: '[[w.cq-weekly-report]], Mar. 11, 1960, 426 (the day of the hearing)'
+    'on': House Judiciary's subcommittee hears H.R. 6159, 45 new district and four circuit judgeships.
+- add-words:
+    id: cal.1960-02-29.court-5
+    after: end
+    words: House Judiciary Subcommittee No. 5 holds further hearings on the bill the same day.
+    item: '[[w.cq-weekly-report]], Mar. 11, 1960, 426'
+- add-words:
+    id: cal.1960-02-06.press-and-broadcasting
+    after: end
+    words: The subcommittee recommends tighter FCC control over radio and television, among it punishment for rigged quiz shows, program monitoring and license hearings in the station's own area.
+    item: '[[w.cq-weekly-report]], Mar. 11, 1960, 425'
 - add:
     entry:
       id: cal.1960-02-23.cuba-4
@@ -3031,11 +2877,10 @@ ops:
       place: washington
       c: A Defense Department report reveals U.S. military aid to Cuba and the Dominican Republic in fiscal 1960.
       n: '[[w.cq-weekly-report]], Mar. 11, 1960, 426.'
-- add-words:
+- cite:
     id: cal.1960-02-04.cities-and-housing
-    after: end
-    item: '[[w.cq-weekly-report]], Mar. 11, 1960, 427'
-    words: It approves H.R. 10213, a clean bill replacing H.R. 9371.
+    item: '[[w.cq-weekly-report]], Mar. 11, 1960, 427 (the day of the approval)'
+    'on': The House Banking housing subcommittee approves H.R. 9371, 7–3, all Democrats for and all Republicans against; Perkins Bass is absent.
 - check:
     id: cal.1960-02-04.cities-and-housing
     text: 'Check: CQ Weekly Report, Mar. 11, 1960, 427, calls the bill approved H.R. 10213, a clean bill replacing H.R. 9371.'

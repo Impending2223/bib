@@ -2926,3 +2926,8 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - The Congressional Record pages for the civil rights debate quotations CQ gives (Feb. 15-Mar. 3; CQ, 331-332) are not given in the issue.
 - cal.1960-03-02.voting-rights: CQ's text (331) and its chart (374) differ on the Long tabling; the Record roll call would settle it.
 - cal.1960-03-04.elections-1960-primaries-7: CQ, Mar. 18, 444, also reports one Morse district delegate and four self-pledged in Cleveland, for that issue's reading.
+## CQ Weekly Report, Mar. 11, 1960 (Sonnet reader, merged Dec. 23, 2026)
+- H. Rept. 1258, dated Feb. 9 by CQ, 428, against a Feb. 6 release: the report itself not read (the Serial Set); `cal.1960-02-06.press-and-broadcasting`.
+- cal.1960-03-09.space-2: the House vote on H.R. 10809 is 399-10 at CQ, 400, and 398-11 at 432; settle from 106 Cong. Rec.
+- cal.1960-03-11.congress-5: the Teamsters' outlay is $242,951.95 at CQ, 404, and $242,915.95 at 408; settle from the lobby reports as printed in the Congressional Record.
+- cal.1960-03-02.welfare-2: H.R. 10388 (CQ, 421) is probably a misprint for 10838; the Record's list of bills introduced would settle it.

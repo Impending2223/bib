@@ -649,13 +649,14 @@ entries:
     thread: space
     also: [congress, economy]
     c: Eisenhower asks Congress for another $113 million to speed the Saturn booster, beyond the $802 million budgeted for NASA.{1}
-    n: '[[w.cq-weekly-report]], Feb. 5, 1960, 212. [[w.cq-weekly-report]], Feb. 12, 1960, 246 (the $113 million for the Saturn booster). [[w.cq-weekly-report]], Feb. 19, 1960, 279. Check: CQ, Feb. 12, 1960, 246, dates the request Feb. 8. Names: Eisenhower.'
+    n: '[[w.cq-weekly-report]], Feb. 5, 1960, 212. [[w.cq-weekly-report]], Feb. 12, 1960, 246 (the $113 million for the Saturn booster). [[w.cq-weekly-report]], Feb. 19, 1960, 279. [[w.cq-weekly-report]], Mar. 11, 1960, 400 (the sum and the request). Check: CQ, Feb. 12, 1960, 246, dates the request Feb. 8. Check: CQ Weekly Report, Mar. 11, 1960, 400, dates the request Feb. 8. Names: Eisenhower.'
     src:
       c: '12109873'
       rows:
         - 'w.cq-weekly-report Feb. 5, 1960, 212: 1'
         - 'w.cq-weekly-report Feb. 12, 1960, 246: 1'
         - 'w.cq-weekly-report Feb. 19, 1960, 279: 1'
+        - 'w.cq-weekly-report Mar. 11, 1960, 400: 1'
     tags: [name:eisenhower-dwight-d]
   - id: cal.1960-02-01.defense-2
     when: Feb. 1
@@ -869,6 +870,14 @@ entries:
     c: 'Lobbying registration filed: W. O. Reed, a Dallas attorney, for the Texas railroads, on national transportation policy.'
     n: '[[w.cq-weekly-report]], Feb. 19, 1960, 271. Names: Reed.'
     tags: [name:w-o-reed]
+  - id: cal.1960-02-01.congress-6
+    when: Feb. 1
+    date: '1960-02-01'
+    place: washington
+    thread: lobbying
+    also: [congress]
+    c: The American Seafood Distributors Association registers as a lobby, against any bill restricting the free flow of fishery products in international trade.
+    n: '[[w.cq-weekly-report]], Mar. 11, 1960, 417.'
   - id: cal.1960-02-02.states-and-cities
     when: Feb. 2
     date: '1960-02-02'
@@ -1978,8 +1987,16 @@ entries:
     date: '1960-02-02'
     place: washington
     thread: court
-    c: House Judiciary's subcommittee hears H.R. 6159, 45 new district and four circuit judgeships. Celler says Democrats oppose it less since the Administration's Aug. 27, 1959, promise to give them half; asked whether these would be "true Democrats or Democrats across party lines," Walsh says he believes everyone would be satisfied.
-    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 366. Names: Celler, Walsh.'
+    c: House Judiciary's subcommittee hears H.R. 6159, 45 new district and four circuit judgeships.{2} Celler says Democrats oppose it less since the Administration's Aug. 27, 1959, promise to give them half; asked whether these would be "true Democrats or Democrats across party lines," Walsh says he believes everyone would be satisfied.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 366. [[w.cq-weekly-report]], Mar. 11, 1960, 426 (the day of the hearing). Names: Celler, Walsh.'
+    src:
+      c: 0081d28c
+      rows:
+        - 'w.cq-weekly-report Mar. 4, 1960, 366: 2, 3'
+        - 'w.cq-weekly-report Mar. 11, 1960, 426: 2'
     tags: [name:celler-emanuel, name:walsh-lawrence-e]
   - id: cal.1960-02-03.state-and-city-finance-ky
     when: Feb. 3
@@ -3496,8 +3513,13 @@ entries:
     place: washington
     thread: cities-and-housing
     also: [congress]
-    c: The House Banking housing subcommittee approves H.R. 9371, 7–3, all Democrats for and all Republicans against; Perkins Bass is absent.
-    n: '[[w.cq-weekly-report]], Feb. 5, 1960, 211. Names: Bass.'
+    c: The House Banking housing subcommittee approves H.R. 9371, 7–3, all Democrats for and all Republicans against; Perkins Bass is absent.{1}
+    n: '[[w.cq-weekly-report]], Feb. 5, 1960, 211. [[w.cq-weekly-report]], Mar. 11, 1960, 427 (the day of the approval). Check: CQ Weekly Report, Mar. 11, 1960, 427, calls the bill approved H.R. 10213, a clean bill replacing H.R. 9371. Names: Bass.'
+    src:
+      c: 3d18e46d
+      rows:
+        - 'w.cq-weekly-report Feb. 5, 1960, 211: 1'
+        - 'w.cq-weekly-report Mar. 11, 1960, 427: 1'
     tags: [name:bass-perkins]
   - id: cal.1960-02-04.voting-rights
     when: Feb. 4
@@ -3567,8 +3589,13 @@ entries:
     place: washington
     thread: foreign-aid
     also: [congress]
-    c: Humphrey introduces S. 2989, a National Peace Agency; Morgan, H.R. 10209, payment of claims against the U.S. (by request).
-    n: '[[w.cq-weekly-report]], Feb. 12, 1960, 229. Names: Humphrey, Morgan.'
+    c: Humphrey introduces S. 2989, a National Peace Agency; Morgan, H.R. 10209, payment of claims against the U.S. (by request).{1} The agency of S. 2989 is to be of a "Manhattan-type," to work out arms control measures.{2}
+    n: '[[w.cq-weekly-report]], Feb. 12, 1960, 229. [[w.cq-weekly-report]], Mar. 11, 1960, 402. Names: Humphrey, Morgan.'
+    src:
+      c: a3b9b4c0
+      rows:
+        - 'w.cq-weekly-report Feb. 12, 1960, 229: 1'
+        - 'w.cq-weekly-report Mar. 11, 1960, 402: 2'
     tags: [name:humphrey-hubert-h, name:morgan-thomas-e]
   - id: cal.1960-02-04.labor
     when: Feb. 4
@@ -3752,8 +3779,13 @@ entries:
     place: washington
     thread: defense
     also: [congress]
-    c: The Defense Department asks Congress to authorize $1,141,925,000 in military construction, $1,034,161,000 of it new and the rest for deficiencies.
-    n: '[[w.cq-weekly-report]], Feb. 12, 1960, 246.'
+    c: The Defense Department asks Congress to authorize $1,141,925,000 in military construction, $1,034,161,000 of it new and the rest for deficiencies.{1}
+    n: '[[w.cq-weekly-report]], Feb. 12, 1960, 246. [[w.cq-weekly-report]], Mar. 11, 1960, 401 (the request). Check: CQ Weekly Report, Mar. 11, 1960, 401, gives the request as $1,142,122,000, $992,053,000 of it new.'
+    src:
+      c: 22133e70
+      rows:
+        - 'w.cq-weekly-report Feb. 12, 1960, 246: 1'
+        - 'w.cq-weekly-report Mar. 11, 1960, 401: 1'
   - id: cal.1960-02-04.farm-3
     when: Feb. 4
     date: '1960-02-04'
@@ -4301,13 +4333,14 @@ entries:
     date: '1960-02-05'
     place: albuquerque
     thread: democratic-party
-    c: Western Democratic leaders are to confer at the Western Skies Hotel, Albuquerque, Feb. 5–7.{1} It meets to discuss Western issues before the platform is written; Johnson, Humphrey and Kennedy go to speak, and Symington and Stevenson send representatives too. Johnson and Humphrey stress their affinity with the West; Kennedy says great Eastern Presidents, Theodore and Franklin Roosevelt among them, did most to develop it.{2}
-    n: '[[w.cq-weekly-report]], Jan. 29, 1960, iii. [[w.cq-weekly-report]], Feb. 12, 1960, 224. Check: that it took place as scheduled. Names: Johnson, Humphrey, Kennedy, Symington, Stevenson.'
+    c: 'Western Democratic leaders are to confer at the Western Skies Hotel, Albuquerque, Feb. 5–7.{1} It meets to discuss Western issues before the platform is written; Johnson, Humphrey and Kennedy go to speak, and Symington and Stevenson send representatives too. Johnson and Humphrey stress their affinity with the West; Kennedy says great Eastern Presidents, Theodore and Franklin Roosevelt among them, did most to develop it.{2} It outlines a resources and energy program it hopes the party platform will take: a Council of Natural Resources Advisors to the President, a TVA-like agency for the Pacific Northwest, "regional giant power systems," low-interest rural electric loans, the antimonopoly preference clause, public protection of federal atomic research against patent monopoly, and federal atomic power plants.{3}'
+    n: '[[w.cq-weekly-report]], Jan. 29, 1960, iii. [[w.cq-weekly-report]], Feb. 12, 1960, 224. [[w.cq-weekly-report]], Mar. 11, 1960, 415. Check: that it took place as scheduled. Names: Johnson, Humphrey, Kennedy, Symington, Stevenson.'
     src:
-      c: e51f94c3
+      c: 42036de8
       rows:
         - 'w.cq-weekly-report Jan. 29, 1960, iii: 1'
         - 'w.cq-weekly-report Feb. 12, 1960, 224: 2'
+        - 'w.cq-weekly-report Mar. 11, 1960, 415: 3'
     tags: [state:nm, name:johnson-lyndon-b, name:humphrey-hubert-h, name:kennedy-john-f, name:symington-william-s, name:stevenson-adlai-e]
   - id: cal.1960-02-05.congress
     when: By Feb. 5
@@ -5047,12 +5080,14 @@ entries:
     place: washington
     thread: press-and-broadcasting
     also: [congress]
-    c: The House Legislative Oversight subcommittee releases an interim report (H. Rept. 1258), from its quiz-show inquiry, finding some advertisers and producers would "wring the last possible dollar of profit" from the airwaves and stations surrender control of programming; signed by Democrats Harris, Mack, Walter Rogers, Flynt and Moss; Republicans Springer, Derounian and Devine agree generally but find the FTC lacks jurisdiction over program content; Bennett signs neither but calls the majority's a "fair appraisal."{1} Stations, it says, surrender "control of programming to the networks, who in turn have often abdicated control to advertisers." The minority agrees with FTC Chairman Kintner's testimony that the Commission lacks jurisdiction over deceptive practices in the content of programs.{2}
-    n: '[[w.cq-weekly-report]], Feb. 12, 1960, 238. Names: Harris, Mack, Rogers, Flynt, Moss, Springer, Derounian, Devine, Bennett, Kintner.'
+    c: The House Legislative Oversight subcommittee releases an interim report (H. Rept. 1258), from its quiz-show inquiry, finding some advertisers and producers would "wring the last possible dollar of profit" from the airwaves and stations surrender control of programming; signed by Democrats Harris, Mack, Walter Rogers, Flynt and Moss; Republicans Springer, Derounian and Devine agree generally but find the FTC lacks jurisdiction over program content; Bennett signs neither but calls the majority's a "fair appraisal."{1} Stations, it says, surrender "control of programming to the networks, who in turn have often abdicated control to advertisers." The minority agrees with FTC Chairman Kintner's testimony that the Commission lacks jurisdiction over deceptive practices in the content of programs.{2} Problems common to all the regulatory agencies, the subcommittee's report says, include "excessive delay and expense in procedures; inefficiencies; practices and conditions which are conducive to the use of improper ex parte pressures; overlapping of functions," reliance on the regulated industry's word without independent investigation, alleged discriminatory enforcement, and failure to make its rules of decision known to the industry in time.{3} The subcommittee recommends tighter FCC control over radio and television, among it punishment for rigged quiz shows, program monitoring and license hearings in the station's own area.{4}
+    n: '[[w.cq-weekly-report]], Feb. 12, 1960, 238. [[w.cq-weekly-report]], Mar. 11, 1960, 428. [[w.cq-weekly-report]], Mar. 11, 1960, 425. Check: CQ Weekly Report, Mar. 11, 1960, 428, dates the report H. Rept. 1258 Feb. 9. Names: Harris, Mack, Rogers, Flynt, Moss, Springer, Derounian, Devine, Bennett, Kintner.'
     src:
-      c: 2e91f087
+      c: 961d4299
       rows:
         - 'w.cq-weekly-report Feb. 12, 1960, 238: 1, 2'
+        - 'w.cq-weekly-report Mar. 11, 1960, 428: 3'
+        - 'w.cq-weekly-report Mar. 11, 1960, 425: 4'
     tags: [name:harris-oren, name:mack-peter-f-jr, name:rogers-walter-e, name:flynt-john-j-jr, name:moss-john-e, name:springer-william-l, name:derounian-steven-b, name:devine-samuel-l, name:bennett-john-b, name:kintner-earl-w]
   - id: cal.1960-02-06.press-and-broadcasting-2
     when: Feb. 6
@@ -6873,8 +6908,13 @@ entries:
     place: washington
     thread: trade
     also: [congress, economy]
-    c: House Ways and Means orders reported Boggs's H.R. 5, deferring U.S. tax on foreign business corporations' earnings until brought home, and approves Machrowicz's H.R. 10087, letting firms claim foreign tax credits country by country or over all.
-    n: '[[w.cq-weekly-report]], Feb. 12, 1960, 243. Names: Boggs, Machrowicz.'
+    c: House Ways and Means orders reported Boggs's H.R. 5, deferring U.S. tax on foreign business corporations' earnings until brought home, and approves Machrowicz's H.R. 10087, letting firms claim foreign tax credits country by country or over all.{1} The committee's amendments, early in 1960, include above all striking a provision granting tax deductions on foreign-earned profits.{2}
+    n: '[[w.cq-weekly-report]], Feb. 12, 1960, 243. [[w.cq-weekly-report]], Mar. 11, 1960, 400. Names: Boggs, Machrowicz.'
+    src:
+      c: 0db565aa
+      rows:
+        - 'w.cq-weekly-report Feb. 12, 1960, 243: 1'
+        - 'w.cq-weekly-report Mar. 11, 1960, 400: 2'
     tags: [name:boggs-hale, name:machrowicz-thaddeus-m]
   - id: cal.1960-02-09.farm-2
     when: Feb. 9
@@ -9940,11 +9980,6 @@ entries:
     c: 'Rockefeller tells the American Association of School Administrators the Federal Government should fund public school construction and "has a clear responsibility to increase its aid to education," and States should raise theirs, helped if Washington gave up the 10 percent telephone tax. CQ: he does not say whether he means direct grants or the administration''s underwriting of school bonds.'
     n: '[[w.cq-weekly-report]], Feb. 19, 1960, 269. Names: Rockefeller.'
     tags: [name:rockefeller-nelson]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-02-14.china-leadership-4
-        from: 2026-12-23-cq-1960-02-19-sonnet
   - id: cal.1960-02-14.school-aid-2
     when: By Feb. 14
     date: '1960-02-14'
@@ -10485,11 +10520,6 @@ entries:
     c: 'Senate debate on civil rights. Lyndon Johnson: "We are going to do what is right in this matter, even though we do not satisfy the extremists on either side"; to satisfy them would put "some people" completely out of business. Russell: Johnson''s method is "a lynching of orderly procedure in the Senate." Kuchel: the administration bill is "a reasonable and decent measure" to help all Americans exercise their right to vote.'
     n: '[[w.cq-weekly-report]], Feb. 19, 1960, 249. Names: Johnson, Russell, Kuchel.'
     tags: [name:johnson-lyndon-b, name:russell-richard-b, name:kuchel-thomas-h]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-02-15.transportation
-        from: 2026-12-23-cq-1960-02-19-sonnet
   - id: cal.1960-02-15.farm
     when: Feb. 15
     date: '1960-02-15'
@@ -10497,11 +10527,6 @@ entries:
     thread: farm
     c: 'Senate passes by voice and sends to the President H.R. 9664 to steady tobacco price supports: 1960 supports at the 1959 level, later years adjusted from 1959 by the change in the parity index on a three-year moving average. An identical S. 2845 was reported Feb. 8.'
     n: '[[w.cq-weekly-report]], Feb. 19, 1960, 250.'
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-02-15.transportation
-        from: 2026-12-23-cq-1960-02-19-sonnet
   - id: cal.1960-02-15.conservation
     when: Feb. 15
     date: '1960-02-15'
@@ -10515,16 +10540,6 @@ entries:
         - 'w.cq-weekly-report Feb. 19, 1960, 250: all'
         - 'w.cq-weekly-report Feb. 26, 1960, 293: date'
     tags: [name:blatnik-john-a]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-02-15.china-leadership-3
-          - cal.1960-02-15.latin-america
-          - cal.1960-02-15.latin-america-dominican-republic
-          - cal.1960-02-15.testing
-          - cal.1960-02-15.transportation
-          - cal.1960-02-15.farm
-        from: 2026-12-23-cq-1960-02-19-sonnet
   - id: cal.1960-02-15.conservation-2
     when: Feb. 15
     date: '1960-02-15'
@@ -10534,11 +10549,6 @@ entries:
     c: 'Senate debate. Dirksen, against: communities will not build sewage plants of their own if they think "federal funds will be available." Aiken: a polluted stream runs from community to community and State to State, and he is "very sorry" the administration opposes more federal aid. Chavez: no bill more popular save the rural electrification bills.'
     n: '[[w.cq-weekly-report]], Feb. 19, 1960, 250. Names: Dirksen, Aiken, Chavez.'
     tags: [name:dirksen-everett, name:aiken-george-d, name:chavez-dennis]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-02-15.transportation
-        from: 2026-12-23-cq-1960-02-19-sonnet
   - id: cal.1960-02-15.economy
     when: Feb. 15
     date: '1960-02-15'
@@ -10551,13 +10561,6 @@ entries:
       rows:
         - 'w.cq-weekly-report Feb. 19, 1960, 251: 1, 2'
     tags: [name:aspinall-wayne-n, name:bailey-cleveland-m, name:flood-daniel-j, name:eisenhower-dwight-d]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-02-15.latin-america-2
-          - cal.1960-02-15.transportation
-          - cal.1960-02-15.farm
-        from: 2026-12-23-cq-1960-02-19-sonnet
   - id: cal.1960-02-15.economy-2
     when: Feb. 15
     date: '1960-02-15'
@@ -10567,11 +10570,6 @@ entries:
     c: House Ways and Means begins on Eisenhower's request to lift the 4¼ percent interest ceiling on long-term Government bonds. The Treasury says the ceiling bars long bonds and forces inflationary short borrowing; Democrats, that the Treasury forced rates up and lifting it would raise them more.
     n: '[[w.cq-weekly-report]], Feb. 19, 1960, 253. Names: Eisenhower.'
     tags: [name:eisenhower-dwight-d]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-02-15.latin-america-2
-        from: 2026-12-23-cq-1960-02-19-sonnet
   - id: cal.1960-02-15.economy-3
     when: Feb. 15
     date: '1960-02-15'
@@ -10580,11 +10578,6 @@ entries:
     also: [labor]
     c: 'The AFL-CIO Council, predicting a recession in 1961, offers six points against it: an end to tight money, more public works and services, more defense spending, "economic balance," purchasing power through a higher minimum wage, and tax revision.'
     n: '[[w.cq-weekly-report]], Feb. 19, 1960, 269.'
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-02-15.latin-america-dominican-republic-3
-        from: 2026-12-23-cq-1960-02-19-sonnet
   - id: cal.1960-02-15.jobs-and-wages
     when: Feb. 15
     date: '1960-02-15'
@@ -10598,11 +10591,6 @@ entries:
         - 'w.cq-weekly-report Feb. 19, 1960, 269: 1'
         - 'w.cq-weekly-report Feb. 26, 1960, 296: 2'
     tags: [name:meany-george, name:nixon-richard-m, name:irving-ferman, ok:fields-place]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-02-15.economy-3
-        from: 2026-12-23-cq-1960-02-19-sonnet
   - id: cal.1960-02-15.press-and-broadcasting
     when: Feb. 15
     date: '1960-02-15'
@@ -10620,11 +10608,6 @@ entries:
     c: Anderson, chairman of the Joint Atomic Energy Committee, discloses that the Budget Bureau has agreed to restore some, not all, of the money the AEC asked for Project Rover, its nuclear rocket.
     n: '[[w.cq-weekly-report]], Feb. 19, 1960, 287. Names: Anderson.'
     tags: [name:anderson-clinton-p]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-02-15.european-community-3
-        from: 2026-12-23-cq-1960-02-19-sonnet
   - id: cal.1960-02-15.farm-2
     when: Feb. 15
     date: '1960-02-15'
@@ -11328,12 +11311,6 @@ entries:
     thread: testing
     c: At Geneva the Soviet Union rejects the Feb. 11 proposal for a partial test ban and counters with mobile inspection teams to visit the site of almost any recorded tremor for evidence of testing, the total of inspections a year limited.
     n: '[[w.cq-weekly-report]], Feb. 19, 1960, 252.'
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-02-16.china-leadership-5
-          - cal.1960-02-16.testing-2
-        from: 2026-12-23-cq-1960-02-19-sonnet
   - id: cal.1960-02-16.voting-rights-4
     when: Feb. 16
     date: '1960-02-16'
@@ -11350,11 +11327,6 @@ entries:
     c: Walsh sends House Judiciary a new draft of the referee bill with those provisions and technical changes; the department also proposes that the court be required, not merely permitted, to appoint referees when the Attorney General asks.
     n: '[[w.cq-weekly-report]], Feb. 19, 1960, 255. See [[cal.1960-02-09.voting-rights-2]]. Names: Walsh. Check: when the department proposed the mandatory appointment; CQ says "later."'
     tags: [name:walsh-lawrence-e]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-02-16.voting-rights-2
-        from: 2026-12-23-cq-1960-02-19-sonnet
   - id: cal.1960-02-16.elections-1960-primaries
     when: Feb. 16
     date: '1960-02-16'
@@ -11402,11 +11374,6 @@ entries:
     also: [states-and-cities]
     c: The House adopts S. Con. Res. 82, extending the Joint Committee on Washington Metropolitan Problems through Sept. 30, 1960.
     n: '[[w.cq-weekly-report]], Feb. 19, 1960, 286. See [[cal.1960-02-09.states-and-cities]].'
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-02-16.welfare
-        from: 2026-12-23-cq-1960-02-19-sonnet
   - id: cal.1960-02-16.atomic-power
     when: Feb. 16
     date: '1960-02-16'
@@ -11439,13 +11406,6 @@ entries:
     c: McCone sees utilities likely to build many plants largely on their own, Westinghouse and General Electric offering 300,000-kilowatt pressurized and boiling water plants at about $200 a kilowatt with fuel life guaranteed, two California utilities negotiating; the AEC's program would average about $200,000,000 a year through 1969.
     n: '[[w.cq-weekly-report]], Feb. 19, 1960, 289. The order: after [[cal.1960-02-16.atomic-power-2]], the article''s order. Names: McCone.'
     tags: [name:mccone-john-a]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-02-16.foreign-aid-3
-          - cal.1960-02-16.canada
-          - cal.1960-02-16.atomic-power
-        from: 2026-12-23-cq-1960-02-19-sonnet
   - id: cal.1960-02-16.atomic-power-4
     when: Feb. 16
     date: '1960-02-16'
@@ -11455,15 +11415,6 @@ entries:
     c: Before McCone testifies, Anderson notes "a big gap in prototype construction with no starts from now until fiscal 1962" and asks what becomes of the equipment makers meanwhile.
     n: '[[w.cq-weekly-report]], Feb. 19, 1960, 289. Names: Anderson, McCone.'
     tags: [name:anderson-clinton-p, name:mccone-john-a]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-02-16.foreign-aid-2
-          - cal.1960-02-16.canada
-          - cal.1960-02-16.economy
-          - cal.1960-02-16.atomic-power
-          - cal.1960-02-16.atomic-power-3
-        from: 2026-12-23-cq-1960-02-19-sonnet
   - id: cal.1960-02-16.elections-1960
     when: Feb. 16
     date: '1960-02-16'
@@ -12694,18 +12645,6 @@ entries:
     c: House passes, 222–160 (Democrats 172–73, Republicans 50–87, the President taking no position), and sends the Senate H.R. 3151 to let the Federal Government withhold city payroll taxes from employees in or within five miles of cities levying them, about 20 cities in Alabama, Kentucky, Missouri, Ohio and Pennsylvania; cities of 50,000, not 75,000. Schenck's amendment adding federal installations near them carries 45–30; Milliken's for any political subdivision fails 20–25, Curtin's barring withholding from non-residents 34–50. New Jersey and Pennsylvania members whose constituents pay Philadelphia's tax lead the opposition.
     n: '[[w.cq-weekly-report]], Feb. 19, 1960, 251, 290–291. Names: Schenck, Milliken, Curtin.'
     tags: [name:schenck-paul-f, name:milliken-william-h-jr, name:curtin-willard-s]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-02-17.voting-rights
-          - cal.1960-02-17.voting-rights-3
-          - cal.1960-02-17.china-leadership
-          - cal.1960-02-17.trade
-          - cal.1960-02-17.canada-2
-          - cal.1960-02-17.latin-america-panama
-          - cal.1960-02-17.china-propaganda
-          - cal.1960-02-17.laos-5
-        from: 2026-12-23-cq-1960-02-19-sonnet
   - id: cal.1960-02-17.intelligence
     when: Feb. 17
     date: '1960-02-17'
@@ -12726,12 +12665,6 @@ entries:
     c: Asked whether the Navy's discouraging of American ships in trade with Israel, the Arabs refusing them at their ports, serves the boycott, Eisenhower says discrimination is "certainly not within our policy," cites the U.S. stand on free passage through Suez, knows nothing of the incident and refers the question to the Navy.
     n: '[[w.cq-weekly-report]], Feb. 19, 1960, 272. The order: after [[cal.1960-02-17.latin-america-2]], the order of the questions, 1960–61 Pub. Papers 189–99. Names: Eisenhower.'
     tags: [name:eisenhower-dwight-d]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-02-17.latin-america-2
-          - cal.1960-02-17.defense
-        from: 2026-12-23-cq-1960-02-19-sonnet
   - id: cal.1960-02-17.defense-8
     when: Feb. 17
     date: '1960-02-17'
@@ -12791,11 +12724,6 @@ entries:
     c: 'On France''s first bomb: it is "only natural" that first Britain and then France have done this, though pride and prestige at times impel what is not necessary; Eisenhower hopes for agreement among the powers that have tested to keep others from the expense of the race and "stop the thing where it is."'
     n: '[[w.cq-weekly-report]], Feb. 19, 1960, 273. The order: after [[cal.1960-02-17.elections-1960]], the order of the questions, 1960–61 Pub. Papers 189–99. Names: Eisenhower.'
     tags: [name:eisenhower-dwight-d]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-02-17.berlin-and-vienna
-        from: 2026-12-23-cq-1960-02-19-sonnet
   - id: cal.1960-02-17.testing-3
     when: Feb. 17
     date: '1960-02-17'
@@ -12807,30 +12735,6 @@ entries:
     c: 'On the Soviet counter of the day before: the U.S. proposal was "a very good one"; the Soviet one does seem to change their criteria for inspection, but a "limited number" opens "the old numbers racket"; it does seem "a move away" from a position that looked "completely rigid," and will be studied.'
     n: '[[w.cq-weekly-report]], Feb. 19, 1960, 273. The order: after [[cal.1960-02-17.testing-2]], the order of the questions, 1960–61 Pub. Papers 189–99. Names: Eisenhower.'
     tags: [name:eisenhower-dwight-d]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-02-17.cuba-3
-          - cal.1960-02-17.cuba-5
-          - cal.1960-02-17.defense-3
-          - cal.1960-02-17.canada
-          - cal.1960-02-17.trade
-          - cal.1960-02-17.trade-2
-          - cal.1960-02-17.trade-3
-          - cal.1960-02-17.trade-4
-          - cal.1960-02-17.canada-2
-          - cal.1960-02-17.canada-3
-          - cal.1960-02-17.south-asia
-          - cal.1960-02-17.thailand
-          - cal.1960-02-17.laos
-          - cal.1960-02-17.middle-east-4
-          - cal.1960-02-17.middle-east-5
-          - cal.1960-02-17.japan-and-korea-rhee
-          - cal.1960-02-17.vietnam
-          - cal.1960-02-17.intelligence
-          - cal.1960-02-17.israel
-          - cal.1960-02-17.berlin-and-vienna
-        from: 2026-12-23-cq-1960-02-19-sonnet
   - id: cal.1960-02-17.economy
     when: Feb. 17
     date: '1960-02-17'
@@ -12843,13 +12747,6 @@ entries:
     c: Asked about Meany's charge that business and the administration raise "the phantom of run-away inflation" to hold down wages, Eisenhower will not answer a speech he has not read, calls imputing bad faith no way to argue, and holds inflation an ever-present risk to be met with sound fiscal arrangements and no deficits passed to children.
     n: '[[w.cq-weekly-report]], Feb. 19, 1960, 273–274. The order: after [[cal.1960-02-17.testing-3]], the order of the questions, 1960–61 Pub. Papers 189–99. Names: Eisenhower, Meany.'
     tags: [name:eisenhower-dwight-d, name:meany-george]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-02-17.israel
-          - cal.1960-02-17.antisubversion
-          - cal.1960-02-17.elections-1960
-        from: 2026-12-23-cq-1960-02-19-sonnet
   - id: cal.1960-02-17.middle-east-6
     when: Feb. 17
     date: '1960-02-17'
@@ -12862,11 +12759,6 @@ entries:
     c: 'On Javits''s call for a defense pact with Israel: the U.S. has never been and does not mean to be a major arms supplier to Israel or any country there; Israel has long had British and French arms as the Arabs have Soviet; "we''re sending arms to enough nations," and others may carry some of it. He recalls offering at the U.N. to join a regional development plan.'
     n: '[[w.cq-weekly-report]], Feb. 19, 1960, 274. The order: after [[cal.1960-02-17.economy]], the order of the questions, 1960–61 Pub. Papers 189–99. Names: Eisenhower, Javits.'
     tags: [name:eisenhower-dwight-d, name:javits-jacob-k]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-02-17.testing-3
-        from: 2026-12-23-cq-1960-02-19-sonnet
   - id: cal.1960-02-17.foreign-aid-2
     when: Feb. 17
     date: '1960-02-17'
@@ -12879,30 +12771,6 @@ entries:
     c: 'On the March meeting on pooling foreign aid: he has not read its charter; the whole free world should work to raise the world economy, the smallest country contributing, and in the long run "a congress of all the free nations" is needed. He is ready to strengthen and use the U.N. more; mutual security, "the whipping boy," serves the U.S. as much as any program it has.'
     n: '[[w.cq-weekly-report]], Feb. 19, 1960, 274. The order: after [[cal.1960-02-17.elections-1960-nixon]], the order of the questions, 1960–61 Pub. Papers 189–99. Names: Eisenhower.'
     tags: [name:eisenhower-dwight-d]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-02-17.cuba-3
-          - cal.1960-02-17.canada
-          - cal.1960-02-17.trade
-          - cal.1960-02-17.trade-2
-          - cal.1960-02-17.trade-3
-          - cal.1960-02-17.trade-4
-          - cal.1960-02-17.canada-2
-          - cal.1960-02-17.canada-3
-          - cal.1960-02-17.south-asia
-          - cal.1960-02-17.thailand
-          - cal.1960-02-17.laos
-          - cal.1960-02-17.middle-east-4
-          - cal.1960-02-17.middle-east-5
-          - cal.1960-02-17.japan-and-korea-rhee
-          - cal.1960-02-17.vietnam
-          - cal.1960-02-17.intelligence
-          - cal.1960-02-17.israel
-          - cal.1960-02-17.berlin-and-vienna
-          - cal.1960-02-17.testing-3
-          - cal.1960-02-17.middle-east-6
-        from: 2026-12-23-cq-1960-02-19-sonnet
   - id: cal.1960-02-17.cuba-8
     when: Feb. 17
     date: '1960-02-17'
@@ -12915,11 +12783,6 @@ entries:
     c: On an Air Force safety crew boarding Mikoyan's plane at Newfoundland on the way to Cuba, Eisenhower says he has not heard of it and refers the questioner to Secretary of the Air Force Sharp.
     n: '[[w.cq-weekly-report]], Feb. 19, 1960, 274. The order: after [[cal.1960-02-17.foreign-aid-2]], the order of the questions, 1960–61 Pub. Papers 189–99. Names: Eisenhower, Mikoyan, Sharp.'
     tags: [name:eisenhower-dwight-d, name:mikoyan-anastas, name:sharp-dudley-c]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-02-17.defense-8
-        from: 2026-12-23-cq-1960-02-19-sonnet
   - id: cal.1960-02-17.antisubversion-2
     when: Feb. 17
     date: '1960-02-17'
@@ -12929,12 +12792,6 @@ entries:
     c: After the National Council of Churches protests, Defense Secretary Gates publicly apologizes to it for the manual; Air Force Secretary Sharp apologizes, orders it withdrawn and appoints a board to find its origin.
     n: '[[w.cq-weekly-report]], Feb. 19, 1960, 284. Names: Gates, Sharp.'
     tags: [name:gates-thomas-s-jr, name:sharp-dudley-c]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-02-17.defense-2
-          - cal.1960-02-17.cuba-8
-        from: 2026-12-23-cq-1960-02-19-sonnet
   - id: cal.1960-02-17.antisubversion-3
     when: Feb. 17
     date: '1960-02-17'
@@ -13994,11 +13851,6 @@ entries:
     c: 'Benson puts to House Agriculture a draft wheat bill: acreage allotments ended with the 1961 crop; supports at 75 percent of the previous three years'' average for 1961–63 and 90 percent from 1964; no sales of government wheat below that average. He would take stricter controls that neither raise supports nor cause overproduction.'
     n: '[[w.cq-weekly-report]], Feb. 19, 1960, 287. Names: Benson.'
     tags: [name:benson-ezra-taft]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-02-18.vietnam-2
-        from: 2026-12-23-cq-1960-02-19-sonnet
   - id: cal.1960-02-18.farm-2
     when: Feb. 18
     date: '1960-02-18'
@@ -14241,8 +14093,13 @@ entries:
     date: '1960-02-18'
     place: vermont
     thread: elections-1960
-    c: Gov. Stafford, 46, says he will enter the Republican primary for Vermont's House seat, against state Representatives Claude Dern and Robert T. Gannett; the winner meets William H. Meyer, in 1958 the first Democrat Vermont sent to the House in more than a century.
-    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 363. Names: Stafford, Dern, Gannett, Meyer.'
+    c: Gov. Stafford, 46, says he will enter the Republican primary for Vermont's House seat, against state Representatives Claude Dern and Robert T. Gannett; the winner meets William H. Meyer, in 1958 the first Democrat Vermont sent to the House in more than a century.{1}
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 363. [[w.cq-weekly-report]], Mar. 11, 1960, 415 (the announcement). Names: Stafford, Dern, Gannett, Meyer.'
+    src:
+      c: 7d628655
+      rows:
+        - 'w.cq-weekly-report Mar. 4, 1960, 363: 1'
+        - 'w.cq-weekly-report Mar. 11, 1960, 415: 1'
     tags: [name:stafford-robert-t, name:claude-dern, name:robert-t-gannett, name:william-h-meyer, state:vt]
   - id: cal.1960-02-19.crime-and-hijacking-ca
     when: Feb. 19
@@ -14754,11 +14611,6 @@ entries:
     also: [congress]
     c: With House debate tentatively set for Mar. 10, Senate leaders are reported planning not to press for final Senate action until the House sends over its civil rights bill. The Senate's first week ends with no substantive action, Southern opponents armed with lengthy speeches.
     n: '[[w.cq-weekly-report]], Feb. 19, 1960, 249. Check: the day.'
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-02-19.europe-and-the-alliance-2
-        from: 2026-12-23-cq-1960-02-19-sonnet
   - id: cal.1960-02-19.economy
     when: By Feb. 19
     date: '1960-02-19'
@@ -14788,11 +14640,6 @@ entries:
       rows:
         - 'w.cq-weekly-report Feb. 19, 1960, 256–257: 1, 2'
     tags: [ok:fields-place]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-02-19.laos-5
-        from: 2026-12-23-cq-1960-02-19-sonnet
   - id: cal.1960-02-19.voting-rights-5
     when: By Feb. 19
     date: '1960-02-19'
@@ -14862,12 +14709,6 @@ entries:
     c: 'CQ corrects its primary calendar: Wisconsin''s Apr. 5 primary is Presidential only, its Congressional primary Sept. 13; Alaska''s Congressional primary Aug. 2; Arkansas July 26, not July 31; Louisiana Aug. 27, not July 27; Illinois Apr. 12 for both. Connecticut''s House candidates are chosen by party conventions (Republicans June 11 and Democrats June 25 for districts, June 6–7 and 17–18 at large), a loser with 20 percent able to force a challenge primary (Republicans July 27, Democrats Aug. 10).'
     n: '[[w.cq-weekly-report]], Feb. 19, 1960, 264.'
     tags: [ok:fields-place]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-02-19.economy
-          - cal.1960-02-19.voting-rights-4
-        from: 2026-12-23-cq-1960-02-19-sonnet
   - id: cal.1960-02-19.congress
     when: Feb. 19
     date: '1960-02-19'
@@ -14876,11 +14717,6 @@ entries:
     also: [economy]
     c: 'Appropriations of the session: the House has passed Commerce (HR 10234), $760,522,235 of $799,615,000 asked; the District of Columbia (HR 10233), a Federal payment of $27,533,000 of $34,533,000; and Interior (HR 10401), $531,558,600 of $538,513,300. The Senate has passed none.'
     n: '[[w.cq-weekly-report]], Feb. 19, 1960, 279. Check: the day; CQ''s table is as of the issue.'
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-02-19.voting-rights-2
-        from: 2026-12-23-cq-1960-02-19-sonnet
   - id: cal.1960-02-19.press-and-broadcasting
     when: By Feb. 19
     date: '1960-02-19'
@@ -14894,11 +14730,6 @@ entries:
     thread: atomic-power
     c: 'CQ judges the party quarrel over civilian nuclear power cooled: Soviet and Euratom plans scaled back, the AEC with a ten-year program of large federal outlays and private prospects brighter; Democrats may press for a faster pace, but the acrid debate of Strauss''s time is unlikely to return.'
     n: '[[w.cq-weekly-report]], Feb. 19, 1960, 288–289. Check: the day.'
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-02-19.economy
-        from: 2026-12-23-cq-1960-02-19-sonnet
   - id: cal.1960-02-19.atomic-power-2
     when: By Feb. 19
     date: '1960-02-19'
@@ -14906,11 +14737,6 @@ entries:
     c: 'Power reactors as CQ lists them: pressurized water, Shippingport (60,000 electric kilowatts) running, Rowe, Mass. (110,000), to go critical this year, Indian Point (151,000) due 1961, Saxton (5,000) 1962; boiling water, Dresden at Morris, Ill. (180,000) and Elk River, Minn. (16,000) due 1960, Humboldt Bay (48,000) 1962.'
     n: '[[w.cq-weekly-report]], Feb. 19, 1960, 288–289. Check: the day.'
     tags: [ok:fields-place]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-02-19.laos-2
-        from: 2026-12-23-cq-1960-02-19-sonnet
   - id: cal.1960-02-19.atomic-power-3
     when: By Feb. 19
     date: '1960-02-19'
@@ -14919,24 +14745,12 @@ entries:
     c: Superheat plants at Sioux Falls (62,000) and in Puerto Rico (16,000) are due 1962–63; organic, a test reactor in Idaho 1963 and Piqua, Ohio (11,000) 1961; sodium, Monroe, Mich. (94,000) critical in 1960 and Hallam, Neb. (75,000) due 1962; gas, Oak Ridge (22,300) 1962 and Philadelphia Electric (40,000) 1963; little over a million kilowatts by 1965, against the 5 million forecast in 1955.
     n: '[[w.cq-weekly-report]], Feb. 19, 1960, 289. Check: the day.'
     tags: [ok:fields-place]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-02-19.laos-2
-        from: 2026-12-23-cq-1960-02-19-sonnet
   - id: cal.1960-02-19.congress-2
     when: By Feb. 19
     date: '1960-02-19'
     thread: congress
     c: 'CQ''s status of major bills of the 86th Congress: Senate 65 Democrats, 35 Republicans; House 279, 152, six vacancies. The Senate has passed school aid (S. 8), depressed areas (S. 722), veterans'' benefits (S. 1138), clean elections (S. 2436) and the Youth Conservation Corps (S. 812); the House, Supreme Court powers (H.R. 3) and passports (H.R. 9069). Reported in the House: depressed areas, civil rights (debate scheduled), foreign investments (H.R. 5); ordered reported in the Senate, the student disclaimer affidavit (S. 2929). The Senate is debating civil rights; hearings are under way or done on housing, health insurance for the aged, minimum wage, the farm bill, mutual security, Supreme Court powers, passports and World Court powers.'
     n: '[[w.cq-weekly-report]], Feb. 19, 1960, ii. Check: the day; CQ''s table is as of the issue.'
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-02-19.laos-5
-          - cal.1960-02-19.voting-rights-2
-          - cal.1960-02-19.economy
-        from: 2026-12-23-cq-1960-02-19-sonnet
   - id: cal.1960-02-19.foreign-aid
     when: Feb. 19
     date: '1960-02-19'
@@ -14944,23 +14758,13 @@ entries:
     thread: foreign-aid
     also: [congress, trade]
     c: House committee reports H.R. 5, on foreign investments.{1} Ways and Means (H. Rept. 1282) would defer tax on U.S. firms' foreign earnings until brought home, costing about $85 million the first year. Its ten Republicans, some for it as a "modest step," others against pending study, doubt it helps enough and warn it may push firms, and then their research, abroad, high wages and low tariffs already favoring manufacture there.{2}
-    n: '[[w.cq-weekly-report]], Feb. 19, 1960, ii. [[w.cq-weekly-report]], Feb. 26, 1960, 325.'
+    n: '[[w.cq-weekly-report]], Feb. 19, 1960, ii. [[w.cq-weekly-report]], Feb. 26, 1960, 325. [[w.cq-weekly-report]], Mar. 11, 1960, 400 (the report and the Republicans'' separate statement).'
     src:
       c: 8bc0f6d6
       rows:
         - 'w.cq-weekly-report Feb. 19, 1960, ii: 1'
         - 'w.cq-weekly-report Feb. 26, 1960, 325: 1, 2'
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-02-19.europe-and-the-alliance-2
-          - cal.1960-02-19.voting-rights
-          - cal.1960-02-19.voting-rights-2
-          - cal.1960-02-19.conservation-2
-          - cal.1960-02-19.elections-1960-primaries
-          - cal.1960-02-19.congress
-          - cal.1960-02-19.congress-2
-        from: 2026-12-23-cq-1960-02-19-sonnet
+        - 'w.cq-weekly-report Mar. 11, 1960, 400: 1'
   - id: cal.1960-02-19.republican-party
     when: Feb. 19
     date: '1960-02-19'
@@ -14974,8 +14778,16 @@ entries:
     date: '1960-02-19'
     place: washington
     thread: congress
-    c: 'House Appropriations reports H.R. 10569 (H. Rept. 1281), Treasury, Post Office and Tax Court funds for fiscal 1961: room for about 16,000 of the 25,500 new employees asked, 7,000 refused to the Post Office and over 2,000 to the Treasury; $15 million cut from Internal Revenue, still $13,750,000 above fiscal 1960; it urges the Post Office to weigh its program for "bigger and better service," and approves franked mail to "Occupant" if the Department extends that privilege. It recommends about 900 added Internal Revenue employees on average against 2,900 asked; "Occupant" mail now goes only on rural and star routes.'
-    n: '[[w.cq-weekly-report]], Feb. 26, 1960, 294.'
+    c: 'House Appropriations reports H.R. 10569 (H. Rept. 1281), Treasury, Post Office and Tax Court funds for fiscal 1961: room for about 16,000 of the 25,500 new employees asked, 7,000 refused to the Post Office and over 2,000 to the Treasury;{2} $15 million cut from Internal Revenue, still $13,750,000 above fiscal 1960; it urges the Post Office to weigh its program for "bigger and better service," and approves franked mail to "Occupant" if the Department extends that privilege. It recommends about 900 added Internal Revenue employees on average against 2,900 asked; "Occupant" mail now goes only on rural and star routes.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Feb. 26, 1960, 294. [[w.cq-weekly-report]], Mar. 11, 1960, 403 (the 7,000 new employees refused the Post Office).'
+    src:
+      c: 6ec9e30b
+      rows:
+        - 'w.cq-weekly-report Feb. 26, 1960, 294: 2, 3'
+        - 'w.cq-weekly-report Mar. 11, 1960, 403: 2'
   - id: cal.1960-02-19.space
     when: Feb. 19
     date: '1960-02-19'
@@ -15128,6 +14940,15 @@ entries:
     c: Secretary of Defense Gates orders a review of all armed service manuals.
     n: '[[w.cq-weekly-report]], Mar. 4, 1960, 364. Names: Gates.'
     tags: [name:gates-thomas-s-jr]
+  - id: cal.1960-02-19.congress-4
+    when: Feb. 19
+    date: '1960-02-19'
+    place: washington
+    thread: lobbying
+    also: [taiwan, congress]
+    c: 'Lobbying registrations filed: C. Frank Reifsnyder and Charles W. Halleck of Hogan & Hartson for China Merchants Steam Navigation Co., on H.R. 8042, resale of four ships to the Republic of China; Agnes E. Kelso, a public relations woman, on S. 474, from her family''s New Mexico homestead of 1924.'
+    n: '[[w.cq-weekly-report]], Mar. 11, 1960, 417. Names: Reifsnyder, Halleck, Kelso.'
+    tags: [name:c-frank-reifsnyder, name:charles-w-halleck, name:agnes-e-kelso]
   - id: cal.1960-02-20.voting-rights
     when: Feb. 20
     date: '1960-02-20'
@@ -15590,6 +15411,13 @@ entries:
     c: 'Eisenhower signs five laws: exempting California durum wheat from quotas (P.L. 86-385, S. 623), giving federal land to the Nez Perce Tribe of Idaho (86-386, S. 2379), revising Zion National Park''s boundaries (86-387, S. 713), a San Francisco Bay rail crossing measure (86-388, H.R. 8171) and stabilizing tobacco prices (86-389, H.R. 9664).'
     n: '[[w.cq-weekly-report]], Mar. 4, 1960, 358. Names: Eisenhower, Kuchel, Engle, Church, Dworshak, Bennett of Utah, Moss, Baldwin, Abbitt.'
     tags: [name:eisenhower-dwight-d, name:kuchel-thomas-h, name:engle-clair, name:church-frank, name:dworshak-henry-c, name:bennett-wallace-f, name:moss-frank-e, name:baldwin-john-f-jr, name:abbitt-watkins-m]
+  - id: cal.1960-02-20.europe-and-the-alliance-2
+    when: Feb. 20
+    date: '1960-02-20'
+    thread: europe-and-the-alliance
+    c: Eisenhower writes King Frederik of Denmark his sympathy on the death of Prime Minister Hansen.
+    n: '[[w.cq-weekly-report]], Mar. 11, 1960, 419. Names: Hansen, Eisenhower, Frederik.'
+    tags: [name:eisenhower-dwight-d, name:frederik-ix, ok:fields-place, name:hansen-hans-c-s]
   - id: cal.1960-02-21.china-leadership
     when: Feb. 21
     date: '1960-02-21'
@@ -16307,8 +16135,13 @@ entries:
     date: '1960-02-22'
     place: new-york
     thread: transition-and-staff
-    c: 'A ten-member special committee of the New York City Bar Association releases a two-year study of the federal conflict of interest laws with a proposed Executive Conflict of Interest Act: the laws are "obsolete, inadequate for the protection of the Government" and a deterrent to recruiting executive and consultative talent; it calls for "a new program of controls," administered and written as a unit.'
-    n: '[[w.cq-weekly-report]], Feb. 26, 1960, 297.'
+    c: 'A ten-member special committee of the New York City Bar Association releases a two-year study of the federal conflict of interest laws with a proposed Executive Conflict of Interest Act: the laws are "obsolete, inadequate for the protection of the Government" and a deterrent to recruiting executive and consultative talent; it calls for "a new program of controls," administered and written as a unit.{1}'
+    n: '[[w.cq-weekly-report]], Feb. 26, 1960, 297. [[w.cq-weekly-report]], Mar. 11, 1960, 424 (the proposed Act).'
+    src:
+      c: 0889e86b
+      rows:
+        - 'w.cq-weekly-report Feb. 26, 1960, 297: 1'
+        - 'w.cq-weekly-report Mar. 11, 1960, 424: 1'
   - id: cal.1960-02-22.transition-and-staff-2
     when: Feb. 22
     date: '1960-02-22'
@@ -17005,8 +16838,16 @@ entries:
     thread: congress
     follows:
       - cal.1960-02-23.congress-2
-    c: 'House passes H.R. 10569 by voice: $4,795,414,000 for the Treasury, Post Office and Tax Court, $102,439,000 below the request, with the largest postal cut ever made, $82 million, and $9,625,421,245 in indefinite appropriations, $9.5 billion of it debt interest. It adopts H. R. Gross''s ban on funds to propagandize Congress and rejects Marguerite Church''s move to strike franked "Occupant" mail, 26–80. The bill gives the Treasury $822,849,000 ($20,421,000 under the estimates), the Post Office $3,971,000,000 and the Tax Court $1,565,000.'
-    n: '[[w.cq-weekly-report]], Feb. 26, 1960, 294. Names: Gross, Church.'
+    c: 'House passes H.R. 10569 by voice: $4,795,414,000 for the Treasury, Post Office and Tax Court, $102,439,000 below the request, with the largest postal cut ever made, $82 million, and $9,625,421,245 in indefinite appropriations, $9.5 billion of it debt interest.{2} It adopts H. R. Gross''s ban on funds to propagandize Congress and rejects Marguerite Church''s move to strike franked "Occupant" mail, 26–80. The bill gives the Treasury $822,849,000 ($20,421,000 under the estimates), the Post Office $3,971,000,000 and the Tax Court $1,565,000.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Feb. 26, 1960, 294. [[w.cq-weekly-report]], Mar. 11, 1960, 403 (the postal cut). Names: Gross, Church.'
+    src:
+      c: 60fa2931
+      rows:
+        - 'w.cq-weekly-report Feb. 26, 1960, 294: 2, 3'
+        - 'w.cq-weekly-report Mar. 11, 1960, 403: 2'
     tags: [name:gross-h-r, name:church-marguerite-s]
   - id: cal.1960-02-23.congress-2
     when: Feb. 23
@@ -17350,6 +17191,47 @@ entries:
     c: Mills and Mason, chairman and ranking Republican of Ways and Means, introduce the American Bar Association's tax amendments (H.R. 10591, 10592), Mills says to put them before lawyers, accountants and citizens.
     n: '[[w.cq-weekly-report]], Mar. 4, 1960, 372. Names: Mills, Mason.'
     tags: [name:mills-wilbur-d, name:mason-noah-m]
+  - id: cal.1960-02-23.congress-6
+    when: Feb. 23
+    date: '1960-02-23'
+    place: washington
+    thread: lobbying
+    also: [school-aid, congress]
+    c: 'Lobbying registrations filed: former Rep. Fritz G. Lanham for Quality Brands Associates of America, for H.R. 9692 on trademark owners'' rights in goods sold; the National Student Committee for the Loyalty Oath, to keep section 1001(f) of the National Defense Education Act and defeat S. 2929 and other repeals.'
+    n: '[[w.cq-weekly-report]], Mar. 11, 1960, 417. Names: Lanham.'
+    tags: [name:fritz-g-lanham]
+  - id: cal.1960-02-23.egypt
+    when: Feb. 23
+    date: '1960-02-23'
+    thread: egypt
+    c: Eisenhower writes Nasser congratulating him on the United Arab Republic's second anniversary.
+    n: '[[w.cq-weekly-report]], Mar. 11, 1960, 419. Names: Eisenhower, Nasser.'
+    tags: [name:eisenhower-dwight-d, name:nasser-gamal-abdel, ok:fields-place]
+  - id: cal.1960-02-23.white-house
+    when: Feb. 23
+    date: '1960-02-23'
+    thread: white-house
+    also: [congress]
+    c: Eisenhower writes Hermann Hagedorn of the Theodore Roosevelt Centennial Commission that a memorial to Roosevelt in the capital is "eminently desirable" and he hopes Congress will authorize it; Keating, who had the letter from Hagedorn, releases it.
+    n: '[[w.cq-weekly-report]], Mar. 11, 1960, 419. Names: Theodore Roosevelt, Eisenhower, Hagedorn, Keating.'
+    tags: [name:eisenhower-dwight-d, name:hermann-hagedorn, name:keating-kenneth-b, ok:fields-place, name:theodore-roosevelt]
+  - id: cal.1960-02-23.welfare-2
+    when: Feb. 23–26
+    date: '1960-02-23'
+    place: washington
+    thread: veterans
+    also: [congress, school-aid, defense]
+    c: 'House Veterans'' Affairs hearings on the Cold War GI bill, S. 1138, for those serving 1955–63: Multer backs it (Feb. 23); Derthick, the Education Commissioner, prefers the National Defense Education Act, and Stephen S. Jackson of Defense says it would draw men out of the services (Feb. 24); G.W. Driver of the Veterans Administration says peacetime service earns no such benefits (Feb. 25); Phillip S. Hughes of the Budget Bureau calls the $3 billion unjustified (Feb. 26).'
+    n: '[[w.cq-weekly-report]], Mar. 11, 1960, 427. Names: Multer, Derthick, Jackson, Driver, Hughes.'
+    tags: [name:multer-abraham-j, name:derthick-lawrence-g, name:stephen-s-jackson, name:g-w-driver, name:hughes-phillip-s]
+  - id: cal.1960-02-23.cuba-4
+    when: Feb. 23
+    date: '1960-02-23'
+    place: washington
+    thread: cuba
+    also: [defense]
+    c: A Defense Department report reveals U.S. military aid to Cuba and the Dominican Republic in fiscal 1960.
+    n: '[[w.cq-weekly-report]], Mar. 11, 1960, 426.'
   - id: cal.1960-02-24.vietnam-hanoi
     when: Feb. 24
     date: '1960-02-24'
@@ -18097,6 +17979,23 @@ entries:
     c: The subcommittee's economist John Blair reports from 1958 figures on 51 drugs, two-thirds of prescriptions, that one company made all of 27 and two made all of seven more; Smith says this shows only "the companies are producing what is needed," and later calls the report "grossly misleading."
     n: '[[w.cq-weekly-report]], Mar. 4, 1960, 365. Names: John Blair, Austin Smith.'
     tags: [name:john-m-blair, name:austin-smith]
+  - id: cal.1960-02-24.congress
+    when: Feb. 24
+    date: '1960-02-24'
+    place: washington
+    thread: lobbying
+    also: [united-nations, testing, congress]
+    c: 'J. Stuart Innerst registers as lobbyist for the Friends Committee on National Legislation: a stronger United Nations, disarmament, opposition to militarism and conscription, foreign aid, civil liberties, the rights of minorities and American Indians, conscientious objection.'
+    n: '[[w.cq-weekly-report]], Mar. 11, 1960, 417. Names: Innerst.'
+    tags: [name:j-stuart-innerst]
+  - id: cal.1960-02-24.space-2
+    when: Feb. 24
+    date: '1960-02-24'
+    thread: space
+    also: [congress]
+    c: Eisenhower sends Congress the second annual report on federal aeronautics and space activities, under the Space Act of 1958.
+    n: '[[w.cq-weekly-report]], Mar. 11, 1960, 419. Names: Eisenhower.'
+    tags: [name:eisenhower-dwight-d, ok:fields-place]
   - id: cal.1960-02-25.sit-ins
     when: Feb. 25
     date: '1960-02-25'
@@ -18664,12 +18563,6 @@ entries:
     thread: railroads
     c: The Senate Commerce surface transportation subcommittee is to hold hearings on railroad track motorcars, Feb. 25–26.
     n: '[[w.cq-weekly-report]], Feb. 19, 1960, iii.'
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-02-25.china-united-front
-          - cal.1960-02-25.china-economy
-        from: 2026-12-23-cq-1960-02-19-sonnet
   - id: cal.1960-02-25.defense
     when: Feb. 25
     date: '1960-02-25'
@@ -18818,6 +18711,29 @@ entries:
     c: Keating, with Case of New Jersey, Fong, Javits and Scott, offers S. 3096, a General Services Administration office to inform the public about federal organization.
     n: '[[w.cq-weekly-report]], Mar. 4, 1960, 360. Names: Javits, Keating, Case, Fong, Scott.'
     tags: [name:javits-jacob-k, name:keating-kenneth-b, name:case-clifford-p, name:fong-hiram-l, name:scott-hugh-d-jr]
+  - id: cal.1960-02-25.jobs-and-wages-farm-workers
+    when: Feb. 25
+    date: '1960-02-25'
+    thread: jobs-and-wages-farm-workers
+    c: Harrison Williams, chairman of Senate Labor's special subcommittee on migratory labor, says he hopes for Senate action in 1960 on several migrant worker bills he sponsors.
+    n: '[[w.cq-weekly-report]], Mar. 11, 1960, 409. Names: Williams.'
+    tags: [name:williams-harrison-a-jr]
+  - id: cal.1960-02-25.congress
+    when: Feb. 25
+    date: '1960-02-25'
+    place: washington
+    thread: lobbying
+    also: [farm, economy, congress]
+    c: 'Lobbying registrations filed: the Association of Real Estate Syndicators, for special taxation of real estate investment trusts and H.R. 3477 with revisions; the Western Cotton Growers Association of California and John Arthur Reynolds for it, on the Agricultural Adjustment Act of 1933 as amended.'
+    n: '[[w.cq-weekly-report]], Mar. 11, 1960, 417. Names: Reynolds.'
+    tags: [name:john-arthur-reynolds]
+  - id: cal.1960-02-25.press-and-broadcasting
+    when: Feb. 25
+    date: '1960-02-25'
+    thread: press-and-broadcasting
+    c: 'Doerfer tells State broadcasting association presidents that the subcommittee''s Feb. 6 recommendations are too severe: some "reprehensible deceptions and practices," but no greater indiscretions than in other industries. The FCC agrees rigged quiz shows should be punishable but opposes program monitoring and local license hearings.'
+    n: '[[w.cq-weekly-report]], Mar. 11, 1960, 425. Names: Doerfer. See [[cal.1960-02-06.press-and-broadcasting]].'
+    tags: [name:doerfer-john-c, ok:fields-place]
   - id: cal.1960-02-26.latin-america-trip
     when: Feb. 26–29
     date: '1960-02-26'
@@ -19539,6 +19455,22 @@ entries:
     c: The Association of American Railroads' board opposes S. 3020, Magnuson's bill of Feb. 11 to repeal the 1958 power to drop money-losing passenger trains on short notice, saying it "could sabotage" passenger service and that only 86 trains and two ferries of 3,600 trains have been wholly dropped since Aug. 1958.
     n: '[[w.cq-weekly-report]], Mar. 4, 1960, 372. Names: Magnuson.'
     tags: [name:magnuson-warren-g]
+  - id: cal.1960-02-26.consumers
+    when: Feb. 26
+    date: '1960-02-26'
+    place: washington
+    thread: consumers
+    also: [health]
+    c: The Senate Antitrust and Monopoly Subcommittee concludes the third phase of its hearings on drug prices.
+    n: '[[w.cq-weekly-report]], Mar. 11, 1960, 416.'
+  - id: cal.1960-02-26.cuba-3
+    when: Feb. 26
+    date: '1960-02-26'
+    place: washington
+    thread: cuba
+    also: [latin-america, defense, foreign-aid]
+    c: The State Department says U.S. military aid to Cuba ($249,000 in fiscal 1960, training six air cadets at Corpus Christi) and the Dominican Republic ($445,000, equipment, not weapons) will end June 30 (the cadets among 122,000 men from other countries trained over a decade); a Defense report of Feb. 23 had revealed it.
+    n: '[[w.cq-weekly-report]], Mar. 11, 1960, 426.'
   - id: cal.1960-02-27.sit-ins
     when: Feb. 27
     date: '1960-02-27'
@@ -19827,6 +19759,24 @@ entries:
     c: Diggs charges that the Air Force has been circulating a manual saying racial integration had hurt the armed forces; the Air Force says the same day it has withdrawn it.
     n: '[[w.cq-weekly-report]], Mar. 4, 1960, 364. Names: Diggs.'
     tags: [name:diggs-charles-c-jr]
+  - id: cal.1960-02-27.congress
+    when: Feb. 27
+    date: '1960-02-27'
+    place: washington
+    thread: lobbying
+    also: [conservation, congress]
+    c: John E. Cleary registers as lobbyist for the Atlantic, Gulf and Midwest Water Development Association, for water projects on the Pecos at Carlsbad, the Rio Grande at Socorro, the waterway from Jacksonville to Miami, Palm Beach, the Delaware anchorage and the Mohawk.
+    n: '[[w.cq-weekly-report]], Mar. 11, 1960, 417. Names: Cleary.'
+    tags: [name:john-e-cleary]
+  - id: cal.1960-02-27.press-and-broadcasting
+    when: Feb. 27
+    date: '1960-02-27'
+    place: washington
+    thread: press-and-broadcasting
+    also: [congress]
+    c: The Legislative Oversight Subcommittee asks for a kinescope of Jack Paar's Jan. 12 show, said to be over pictures of a Florida development where Paar had bought a house; a spokesman calls it routine. Paar, in Tokyo, denies a reduced price for showing them and invites the subcommittee to call him.
+    n: '[[w.cq-weekly-report]], Mar. 11, 1960, 425. Names: Paar.'
+    tags: [name:jack-paar]
   - id: cal.1960-02-28.china-leadership
     when: Feb. 28
     date: '1960-02-28'
@@ -21425,11 +21375,6 @@ entries:
     thread: farm
     c: House Agriculture is to hear testimony on the farm program.
     n: '[[w.cq-weekly-report]], Feb. 19, 1960, iii.'
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-02-29.china-leadership-2
-        from: 2026-12-23-cq-1960-02-19-sonnet
   - id: cal.1960-02-29.trade
     when: Feb. 29
     date: '1960-02-29'
@@ -21437,11 +21382,6 @@ entries:
     thread: trade
     c: House Ways and Means is to hold hearings on wool import duties (H.R. 9322).
     n: '[[w.cq-weekly-report]], Feb. 19, 1960, iii.'
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-02-29.farm
-        from: 2026-12-23-cq-1960-02-19-sonnet
   - id: cal.1960-02-29.farm-2
     when: Feb. 29–Mar. 4
     date: '1960-02-29'
@@ -21450,13 +21390,6 @@ entries:
     also: [consumers]
     c: A House Agriculture dairy and poultry subcommittee is to hold hearings on egg prices, Feb. 29–Mar. 4.
     n: '[[w.cq-weekly-report]], Feb. 19, 1960, iii.'
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-02-29.china-leadership-2
-          - cal.1960-02-29.farm
-          - cal.1960-02-29.trade
-        from: 2026-12-23-cq-1960-02-19-sonnet
   - id: cal.1960-02-29.congress
     when: Feb. 29
     date: '1960-02-29'
@@ -21553,8 +21486,13 @@ entries:
     date: '1960-02-29'
     place: washington
     thread: court
-    c: 'Bernard G. Segal of the American Bar Association supports H.R. 6159: district judges cannot keep up with the growing work.'
-    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 366. Names: Segal.'
+    c: 'Bernard G. Segal of the American Bar Association supports H.R. 6159: district judges cannot keep up with the growing work.{1} House Judiciary Subcommittee No. 5 holds further hearings on the bill the same day.{2}'
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 366. [[w.cq-weekly-report]], Mar. 11, 1960, 426. Names: Segal.'
+    src:
+      c: a20fdf56
+      rows:
+        - 'w.cq-weekly-report Mar. 4, 1960, 366: 1'
+        - 'w.cq-weekly-report Mar. 11, 1960, 426: 2'
     tags: [name:bernard-g-segal]
   - id: cal.1960-02-29.confirmations
     when: Feb. 29
@@ -21603,6 +21541,231 @@ entries:
     date: '1960-02-29'
     place: washington
     thread: foreign-aid
-    c: The Farm Bureau tells Congress to cut almost $1.2 billion from the $4.175 billion mutual security request; John Lynn says the balance of payments calls for holding fiscal 1961 to $3 billion, against about $3.2 billion for 1960.
-    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 372. Names: Lynn.'
+    c: The Farm Bureau tells Congress to cut almost $1.2 billion from the $4.175 billion mutual security request; John Lynn says the balance of payments calls for holding fiscal 1961 to $3 billion, against about $3.2 billion for 1960.{1} John Lynn would have other industrial countries take a greater share of the cost of collective defense.{2}
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 372. [[w.cq-weekly-report]], Mar. 11, 1960, 426. Names: Lynn.'
+    src:
+      c: ed27e3e7
+      rows:
+        - 'w.cq-weekly-report Mar. 4, 1960, 372: 1'
+        - 'w.cq-weekly-report Mar. 11, 1960, 426: 2'
     tags: [name:john-c-lynn]
+  - id: cal.1960-02-29.congress-4
+    when: Feb. 29
+    date: '1960-02-29'
+    place: washington
+    thread: lobbying
+    also: [congress]
+    c: 'Lobbying registrations filed: Joseph A. Todd Associates for American Cable & Radio Corp., for letting international telegraph carriers merge, and for Aris Gloves Inc., on S. 3008, claims against Czechoslovakia; the Charles Patrick Clark law firm for B. Rapaport & Son, shade tobacco, of Windsor, Conn.'
+    n: '[[w.cq-weekly-report]], Mar. 11, 1960, 417. Names: Todd, Clark.'
+    tags: [name:joseph-a-todd, name:charles-patrick-clark]
+  - id: cal.1960-02-29.railroads
+    when: Feb. 29
+    date: '1960-02-29'
+    place: washington
+    thread: railroads
+    also: [labor-disputes]
+    c: An executive order under the Railway Labor Act sets a three-man board of inquiry on the strike of the Order of Railway Conductors and Brakemen against the New York Central due Mar. 2, holding it off 60 days.
+    n: '[[w.cq-weekly-report]], Mar. 11, 1960, 419.'
+  - id: cal.1960-02-29.white-house
+    when: Feb. 29
+    date: '1960-02-29'
+    place: washington
+    thread: white-house
+    c: The White House names Andrew Barr (SEC), Hugh L. Dryden (NASA), William J. Hopkins (White House), Winfred Overholser (St. Elizabeths) and Robert M. Page (Naval Research Laboratory) for the President's Award for Distinguished Federal Civilian Service.
+    n: '[[w.cq-weekly-report]], Mar. 11, 1960, 419. Names: Barr, Dryden, Hopkins, Overholser, Page.'
+    tags: [name:andrew-barr, name:dryden-hugh-l, name:hopkins-william-j, name:winfred-overholser, name:robert-m-page]
+  - id: cal.1960-02-29.farm-4
+    when: Feb. 29
+    date: '1960-02-29'
+    place: washington
+    thread: farm
+    also: [congress]
+    c: 'House farm bills: Hechler, H.R. 10754; Mack of Washington, 10763; Rogers of Colorado, 10773; Van Pelt, 10776; Westland, 10778; Dixon, 10780; and Rivers, 10783, all like H.R. 10572; Jensen, 10757, payment in kind for corn; Quie, 10770, payment in kind for wheat, corn and other grains, soybeans and flaxseed; Thomson of Wyoming, 10774, to restore the balance of wheat production and demand, and 10775 (like 10572); Schwengel, 10784, payment on a deferred basis for lands under the act of Sept. 9, 1959; Randall, 10786 (like 10675).'
+    n: '[[w.cq-weekly-report]], Mar. 11, 1960, 420. Names: Hechler, Mack, Rogers, Van Pelt, Westland, Dixon, Rivers, Jensen, Quie, Thomson, Schwengel, Randall.'
+    tags: [name:hechler-kenneth-w, name:russell-v-mack, name:rogers-byron-g, name:van-pelt-william-k, name:westland-alfred-j, name:henry-aldous-dixon, name:rivers-ralph-j, name:jensen-benton-f, name:quie-albert-h, name:thomson-keith, name:schwengel-frederick-d, name:randall-william-j]
+  - id: cal.1960-02-29.economy-3
+    when: Feb. 29
+    date: '1960-02-29'
+    place: washington
+    thread: economy
+    also: [congress]
+    c: Albert Thomas introduces H.R. 10743, supplemental appropriations for fiscal 1960.
+    n: '[[w.cq-weekly-report]], Mar. 11, 1960, 420. Names: Thomas. Check: CQ Weekly Report, Mar. 4, 1960, 333, has House Appropriations report the bill Feb. 26; see [[cal.1960-02-26.congress-5]].'
+    tags: [name:thomas-albert]
+  - id: cal.1960-02-29.school-aid
+    when: Feb. 29
+    date: '1960-02-29'
+    place: washington
+    thread: school-aid
+    also: [congress]
+    c: 'House education bills: Jonas, H.R. 10758, direct aid to the States for educational purposes only; Metcalf, 10764, federal aid for school construction and teachers'' salaries.'
+    n: '[[w.cq-weekly-report]], Mar. 11, 1960, 420. Names: Jonas, Metcalf.'
+    tags: [name:jonas-charles-r, name:metcalf-lee-w]
+  - id: cal.1960-02-29.welfare
+    when: Feb. 29
+    date: '1960-02-29'
+    place: washington
+    thread: social-security
+    also: [congress]
+    c: 'Bills on Social Security: Stephen Young, S. 3123, higher benefits and a $6,000 ceiling on covered earnings, up from $4,800; Avery, H.R. 10744, dropping the age-50 rule for disability insurance; Elliott, 10750 (like 10622); Montoya, H.J. Res. 633 (like 610).'
+    n: '[[w.cq-weekly-report]], Mar. 11, 1960, 420–421. Names: Young, Avery, Elliott, Montoya.'
+    tags: [name:young-stephen-m, name:avery-william-h, name:elliott-carl-a, name:montoya-joseph-m]
+  - id: cal.1960-02-29.testing
+    when: Feb. 29
+    date: '1960-02-29'
+    place: washington
+    thread: testing
+    also: [congress]
+    c: 'Bills for a National Peace Agency: Burdick, H.R. 10747; Cohelan, 10749, and Lane, 10760 (both like 10747).'
+    n: '[[w.cq-weekly-report]], Mar. 11, 1960, 421. Names: Burdick, Cohelan, Lane.'
+    tags: [name:burdick-quentin-n, name:cohelan-jeffery, name:lane-thomas-j]
+  - id: cal.1960-02-29.defense-3
+    when: Feb. 29
+    date: '1960-02-29'
+    place: washington
+    thread: defense
+    also: [congress]
+    c: Bartlett, with Gruening, Yarborough, Fong, Capehart, Cooper, Young of North Dakota, Church, Moss, Hartke, Randolph, Kennedy, Humphrey, Byrd of West Virginia and Pastore, introduces S. 3122, an Air Rescue Service in the Air Force.
+    n: '[[w.cq-weekly-report]], Mar. 11, 1960, 421. Names: Bartlett, Gruening, Yarborough, Fong, Capehart, Cooper, Young, Church, Moss, Hartke, Randolph, Kennedy, Humphrey, Byrd, Pastore.'
+    tags: [name:bartlett-edward-l, name:gruening-ernest, name:yarborough-ralph, name:fong-hiram-l, name:capehart-homer-e, name:cooper-john-sherman, name:young-milton-r, name:church-frank, name:moss-frank-e, name:hartke-rupert-v, name:randolph-jennings, name:kennedy-john-f, name:humphrey-hubert-h, name:byrd-robert-c, name:pastore-john-o]
+  - id: cal.1960-02-29.defense-2
+    when: Feb. 29
+    date: '1960-02-29'
+    place: washington
+    thread: defense
+    also: [congress]
+    c: 'House defense bills: Vinson, H.R. 10777, military construction; Hébert, 10781, conveying federal property to Plaquemines Parish, La.'
+    n: '[[w.cq-weekly-report]], Mar. 11, 1960, 421. Names: Vinson, Hébert.'
+    tags: [name:vinson-carl, name:hebert-felix-e]
+  - id: cal.1960-02-29.welfare-2
+    when: Feb. 29
+    date: '1960-02-29'
+    place: washington
+    thread: veterans
+    also: [congress]
+    c: 'Veterans'' bills: Giaimo, H.R. 10751, World War I pensions; Jarman, 10756, and Clem Miller, 10766 (like it), changing how federal aid goes to state veterans'' homes; Montoya, 10767, pensions for World War I veterans, widows and children at Spanish-American War rates; Oliver, 10769, World War I benefits for service in Haiti, 1915–17.'
+    n: '[[w.cq-weekly-report]], Mar. 11, 1960, 421. Names: Giaimo, Jarman, Miller, Montoya, Oliver.'
+    tags: [name:giaimo-robert-n, name:jarman-john, name:miller-clement-w, name:montoya-joseph-m, name:james-c-oliver]
+  - id: cal.1960-02-29.space
+    when: Feb. 29
+    date: '1960-02-29'
+    place: washington
+    thread: space
+    also: [congress]
+    c: Brooks of Louisiana introduces H.R. 10746, amending section 307 of the Space Act of 1958.
+    n: '[[w.cq-weekly-report]], Mar. 11, 1960, 421. Names: Brooks.'
+    tags: [name:brooks-overton]
+  - id: cal.1960-02-29.atomic-power
+    when: Feb. 29
+    date: '1960-02-29'
+    place: washington
+    thread: atomic-power
+    also: [congress]
+    c: Celler introduces H.R. 10748, amending the Atomic Energy Act of 1954.
+    n: '[[w.cq-weekly-report]], Mar. 11, 1960, 421. Names: Celler.'
+    tags: [name:celler-emanuel]
+  - id: cal.1960-02-29.testing-2
+    when: Feb. 29
+    date: '1960-02-29'
+    place: washington
+    thread: testing
+    also: [congress, atomic-power]
+    c: 'Giaimo, H. Con. Res. 606, with Porter (608) and Rivers (609) alike: the sense of Congress on giving other nations nuclear weapons and their secrets.'
+    n: '[[w.cq-weekly-report]], Mar. 11, 1960, 421. Names: Giaimo, Porter, Rivers.'
+    tags: [name:giaimo-robert-n, name:porter-charles-o, name:rivers-ralph-j]
+  - id: cal.1960-02-29.congress-5
+    when: Feb. 29
+    date: '1960-02-29'
+    place: washington
+    thread: congress
+    c: 'Commemorative measures: King of California, H.J. Res. 632, May as Senior Citizens Month; Moss of California, 634, a 1960 Pony Express Year; Pfost, 635 (like 632).'
+    n: '[[w.cq-weekly-report]], Mar. 11, 1960, 421. Names: King, Moss, Pfost.'
+    tags: [name:king-cecil-r, name:moss-john-e, name:pfost-gracie-b]
+  - id: cal.1960-02-29.congress-3
+    when: Feb. 29
+    date: '1960-02-29'
+    place: washington
+    thread: congress
+    c: 'Bills on the running of Congress: Dirksen, S. Res. 283, daily prayers by the Chaplain during continuous session, agreed to; Patman, H. Con. Res. 607, printing "Our American Government"; Boland, H. Res. 464, an investigation of the textile industry.'
+    n: '[[w.cq-weekly-report]], Mar. 11, 1960, 421–422. Names: Dirksen, Patman, Boland.'
+    tags: [name:dirksen-everett, name:patman-wright, name:boland-edward-p]
+  - id: cal.1960-02-29.jobs-and-wages
+    when: Feb. 29
+    date: '1960-02-29'
+    place: washington
+    thread: jobs-and-wages
+    also: [congress]
+    c: Javits introduces S. 3121, a Bureau of Productivity Councils in the executive branch.
+    n: '[[w.cq-weekly-report]], Mar. 11, 1960, 422. Names: Javits.'
+    tags: [name:javits-jacob-k]
+  - id: cal.1960-02-29.states-and-cities
+    when: Feb. 29
+    date: '1960-02-29'
+    place: washington
+    thread: states-and-cities
+    also: [congress]
+    c: McMillan introduces H.R. 10761, representation for indigents in District of Columbia courts.
+    n: '[[w.cq-weekly-report]], Mar. 11, 1960, 422. Names: McMillan.'
+    tags: [name:mcmillan-john-l]
+  - id: cal.1960-02-29.court-7
+    when: Feb. 29
+    date: '1960-02-29'
+    place: washington
+    thread: court
+    also: [congress]
+    c: Rodino introduces H.R. 10771, incorporating the Legion of Guardsmen.
+    n: '[[w.cq-weekly-report]], Mar. 11, 1960, 422. Names: Rodino.'
+    tags: [name:rodino-peter-w-jr]
+  - id: cal.1960-02-29.conservation
+    when: Feb. 29
+    date: '1960-02-29'
+    place: washington
+    thread: conservation
+    also: [congress]
+    c: 'House lands and works bills: Hosmer, H.R. 10755, the Bridge Canyon project; Macdonald, 10762, national transportation system; Clem Miller, 10765, a survey of Marin County streams for flood control; Whitten, 10779, surveys of Mississippi rivers for recreation; Rivers, 10787, the Snettisham project''s Crater–Long Lakes division in Alaska.'
+    n: '[[w.cq-weekly-report]], Mar. 11, 1960, 422. Names: Hosmer, Macdonald, Miller, Whitten, Rivers.'
+    tags: [name:hosmer-craig, name:macdonald-torbert-h, name:miller-clement-w, name:whitten-jamie-l, name:rivers-ralph-j]
+  - id: cal.1960-02-29.jobs-and-wages-2
+    when: Feb. 29
+    date: '1960-02-29'
+    place: washington
+    thread: jobs-and-wages
+    also: [congress]
+    c: 'Post office and pay bills: Green of Pennsylvania, H.R. 10752, pay rates of certain federal employees; Murray, 10768, making temporary postal field increases permanent; Irwin, 10785, overtime for employees up to grade GS-15.'
+    n: '[[w.cq-weekly-report]], Mar. 11, 1960, 422. Names: Green, Murray, Irwin.'
+    tags: [name:green-william-j-jr, name:tom-murray, name:irwin-donald-j]
+  - id: cal.1960-02-29.consumers-2
+    when: Feb. 29
+    date: '1960-02-29'
+    place: washington
+    thread: consumers
+    also: [congress]
+    c: 'House business bills: Hechler, H.R. 10753, no natural gas rate increase while an earlier one is pending; Kearns, 10759, Port Erie Airport at Erie, Pa., a port of entry; Byron Rogers, 10772, fair competitive practices under the FTC Act; Peter Mack, 10782, against false claims of gold and silver quality.'
+    n: '[[w.cq-weekly-report]], Mar. 11, 1960, 423. Names: Hechler, Kearns, Rogers, Mack.'
+    tags: [name:hechler-kenneth-w, name:kearns-carroll-d, name:rogers-byron-g, name:mack-peter-f-jr]
+  - id: cal.1960-02-29.economy-4
+    when: Feb. 29
+    date: '1960-02-29'
+    place: washington
+    thread: economy
+    also: [congress]
+    c: Bosch introduces H.R. 10745, amending the Internal Revenue Code.
+    n: '[[w.cq-weekly-report]], Mar. 11, 1960, 423. Names: Bosch.'
+    tags: [name:albert-h-bosch]
+  - id: cal.1960-02-29.press-and-broadcasting
+    when: Feb. 29
+    date: '1960-02-29'
+    thread: press-and-broadcasting
+    also: [congress]
+    c: Harris, to a meeting of Columbia Broadcasting System people, asks how a high standard "of morality and ethics" can be kept if what Doerfer describes is acceptable business; Doerfer, in the audience, answers at a recess that only a few had "hands (got) in the till," who should not smear the whole industry.
+    n: '[[w.cq-weekly-report]], Mar. 11, 1960, 425. Names: Harris, Doerfer.'
+    tags: [name:harris-oren, name:doerfer-john-c, ok:fields-place]
+  - id: cal.1960-02-29.foreign-aid-4
+    when: Feb. 29
+    date: '1960-02-29'
+    place: washington
+    thread: foreign-aid
+    also: [congress, united-nations]
+    c: At House Foreign Affairs' mutual security hearings, Margaret F. Stone, for a citizens' committee and 13 organizations, backs the $12 million for UNICEF and would add $1 million.
+    n: '[[w.cq-weekly-report]], Mar. 11, 1960, 426. Names: Stone.'
+    tags: [name:margaret-f-stone]
