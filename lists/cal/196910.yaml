@@ -530,6 +530,14 @@ entries:
       rows:
         - 'w.yang-jisheng-tiandi-fanfu II, 737: all'
     tags: [polity:prc, vis:only:prc, name:lin-biao, name:huang-yongsheng, name:wu-faxian, a:place:zhangjiakou]
+  - id: cal.1969-10-05.czechoslovakia
+    when: Oct. 5–7
+    date: '1969-10-05'
+    thread: czechoslovakia
+    also: [soviet-union-czechoslovakia]
+    c: A Soviet military delegation under Grechko attends the Czechoslovak People's Army's twenty-fifth anniversary.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 450 n.253 (the editors: the delegation decided Sept. 30; the visit Oct. 5–7). Names: Grechko.'
+    tags: [polity:cs, name:grechko-andrei-a]
   - id: cal.1969-10-06.china-leadership
     when: Oct. 6
     date: '1969-10-06'
@@ -813,6 +821,25 @@ entries:
       - 1969-10-13T15:00Z
       - 1969-10-13T16:32Z
     time_zone: Europe/Moscow
+  - id: cal.1969-10-13.soviet-union-leadership-2
+    when: Oct. 13–20
+    date: '1969-10-13'
+    thread: soviet-union-leadership
+    also: [vietnam]
+    follows:
+      - cal.1969-09-29.soviet-union-leadership
+    c: A North Vietnamese party and government delegation under Phạm Văn Đồng visits the USSR.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 448 n.218 (the editors: the delegation, Oct. 13–20). Names: Phạm Văn Đồng.'
+    tags: [polity:ussr, name:pham-van-dong]
+  - id: cal.1969-10-13.soviet-union-leadership-3
+    when: Oct. 13
+    date: '1969-10-13'
+    place: moscow
+    thread: soviet-union-leadership
+    also: [soviet-union-czechoslovakia]
+    c: The Politburo, by a minuted decision, charges the defence ministry to finish within three days and give the Central Committee its proposals on the Soviet troops in Czechoslovakia.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 449 n.225 (the editors: the Politburo, Oct. 13). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016).'
+    tags: [polity:ussr, vis:only:ussr]
   - id: cal.1969-10-14.soviet-union-leadership
     when: Oct. 14
     date: '1969-10-14'
@@ -886,6 +913,24 @@ entries:
     c: 'The case group 专案组 ranks its prisoners 案犯排队: Peng Dehuai 彭德怀, of the nature of enemy and ourselves 敌我性质, to be handled as a contradiction between the enemy and ourselves; Pu Anxiu 浦安修, one who has made mistakes, who carried out the bourgeois reactionary line in education and drew no clear line politically with Peng.'
     n: '[[w.peng-dehuai-nianpu]], 826. Made public: 1998. Names: Peng Dehuai, Pu Anxiu.'
     tags: [polity:prc, vis:only:prc, name:peng-dehuai, name:pu-anxiu]
+  - id: cal.1969-10-14.soviet-union-leadership-2
+    when: Oct. 14
+    date: '1969-10-14'
+    thread: soviet-union-leadership
+    also: [vietnam]
+    part_of: cal.1969-10-14.soviet-union-leadership
+    c: 'Phạm Văn Đồng, in the notes, after the order of work is agreed: thanks the Soviet party for help and says Vietnam will always be with it, on the road of its revolution; the Americans are Vietnamizing the war, strengthening Saigon''s army, which the North puts at 500,000; American losses in 1969 are greater than before; the North is as if at peace and turns to restoring its economy, a hard task.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 415–16 (№ 89, Brezhnev''s notes, Oct. 14); [[w.brezhnev-rabochie-i-dnevnikovye]], I, 448 nn.218–219 (the editors: the delegation''s visit, Oct. 13–20). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). See [[cal.1969-10-14.soviet-union-leadership]]. Names: Phạm Văn Đồng.'
+    tags: [polity:ussr, name:pham-van-dong, vis:only:ussr+drv, ok:fields-place]
+  - id: cal.1969-10-14.soviet-union-leadership-3
+    when: Oct. 14
+    date: '1969-10-14'
+    thread: soviet-union-leadership
+    also: [vietnam]
+    part_of: cal.1969-10-14.soviet-union-leadership
+    c: Phạm Văn Đồng asks first food aid, 400,000 tons of flour; agriculture first, light and food industry, and only some heavy industry; coal, power and cement; restoring transport, the port of Haiphong; a group of experts to help set the lines of recovery; the USSR to coordinate the socialist countries' aid; the people should feel socialism's benefits soon.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 417–18 (№ 89, Brezhnev''s notes, Oct. 14). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). See [[cal.1969-10-14.soviet-union-leadership]]. Names: Phạm Văn Đồng.'
+    tags: [polity:ussr, name:pham-van-dong, vis:only:ussr+drv, ok:fields-place]
   - id: cal.1969-10-15.china-leadership
     when: Oct. 15
     date: '1969-10-15'
@@ -1028,6 +1073,17 @@ entries:
         witness: w.teiwes-tragedy-of-lin-biao
         reads: Lin Biao departs for Suzhou on Oct. 17
         at: '113'
+  - id: cal.1969-10-16.soviet-union-leadership
+    when: Oct. 16
+    date: '1969-10-16'
+    place: moscow
+    thread: soviet-union-leadership
+    also: [soviet-union-czechoslovakia, china]
+    follows:
+      - cal.1969-10-13.soviet-union-leadership-3
+    c: The Politburo, at Brezhnev's motion, withdraws the charge to the defence ministry on the troops in Czechoslovakia; it considers the papers for the delegation to the boundary talks with China under V. V. Kuznetsov.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 449 n.225, 450 n.255 (the editors: the Politburo, Oct. 16). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). Names: Brezhnev, Kuznetsov.'
+    tags: [polity:ussr, name:brezhnev-leonid, vis:only:ussr, name:kuznetsov-vasily-v]
   - id: cal.1969-10-17.china-leadership
     when: Oct. 17
     date: '1969-10-17'
@@ -1111,6 +1167,17 @@ entries:
         witness: w.liu-jixian-ye-jianying-nianpu
         reads: afternoon
         at: II, 985
+  - id: cal.1969-10-17.soviet-union-leadership
+    when: Oct. 17
+    date: '1969-10-17'
+    place: moscow
+    thread: soviet-union-leadership
+    also: [egypt]
+    follows:
+      - cal.1969-09-29.soviet-union-leadership-2
+    c: The Politburo takes its decision on the added air-defence and other military supplies for the UAR.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 451 n.259 (the editors: the decision, Oct. 17). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). Check: the question decided, by the editors probably Nasser''s request.'
+    tags: [polity:ussr, vis:only:ussr]
   - id: cal.1969-10-18.china-leadership
     when: Oct. 18
     date: '1969-10-18'
@@ -1487,6 +1554,34 @@ entries:
     c: Zhou Enlai 周恩来 answers Nie Rongzhen 聂荣臻 that he is to go instead to Handan 邯郸, Hebei 河北.
     n: '[[w.liu-jixian-ye-jianying-nianpu]], II, 986. Made public: 2007. Names: Zhou Enlai, Nie Rongzhen.'
     tags: [polity:prc, name:zhou-enlai, name:nie-rongzhen, vis:only:prc, ok:fields-place, a:place:handan, a:place:hebei]
+  - id: cal.1969-10-21.soviet-union-leadership
+    when: Oct. 21
+    date: '1969-10-21'
+    thread: soviet-union-leadership
+    also: [soviet-union-czechoslovakia, czechoslovakia]
+    follows:
+      - cal.1969-10-20.soviet-union-leadership
+    c: 'Husák, in the notes: in the main agreed on the joint statement; something done on the media; the party is being cleared from the Central Committee down, with passive members and meetings attended by 30–40 percent; re-registration within half a year, then the congress; organs of state to be strengthened; the troops stand in Czechoslovakia within the Warsaw Pact, protecting its independence.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 418, 418 n.b (№ 89, Brezhnev''s notes of Husák''s statement, Oct. 21); [[w.brezhnev-rabochie-i-dnevnikovye]], I, 448 nn.220–223 (the editors: the delegation, Oct. 20–28; the joint statement signed Oct. 27). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). Names: Husák.'
+    tags: [polity:ussr, name:husak-gustav, vis:only:ussr+cs, ok:fields-place]
+  - id: cal.1969-10-21.soviet-union-leadership-2
+    when: Oct. 21
+    date: '1969-10-21'
+    thread: soviet-union-leadership
+    also: [soviet-union-czechoslovakia, czechoslovakia]
+    follows:
+      - cal.1969-10-20.soviet-union-leadership
+    c: 'Husák, in the notes, goes on: we bring up the people in friendship and will mark broadly the twenty-fifth anniversary of liberation; the political line is clear, the economy worse, with shortages of goods and rumours; planning is being strengthened; temporary Soviet help would be a serious aid.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 418–19 (№ 89, Brezhnev''s notes of Husák''s statement); [[w.brezhnev-rabochie-i-dnevnikovye]], I, 449 n.224 (the editors: the anniversary of May 1970). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). Names: Husák.'
+    tags: [polity:ussr, name:husak-gustav, vis:only:ussr+cs]
+  - id: cal.1969-10-21.soviet-union-leadership-3
+    when: Oct. 21
+    date: '1969-10-21'
+    thread: soviet-union-leadership
+    also: [soviet-union-czechoslovakia, czechoslovakia]
+    c: 'Brezhnev jots for a talk alone with Husák after the delegations'': Erban and his use; the interior ministry, Krček, Jakeš, Kapek, Grösser; release the state secretary J. Majer, Pavel''s appointee and a rightist; keep the Czech–Slovak balance of cadres from becoming a conflict; federalization; the ministry lost its professional line and legal base under Pavel; a statement on troops within the Warsaw Pact; a corps headquarters in Czechoslovakia.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 419–20 (№ 89, Brezhnev''s notes); [[w.brezhnev-rabochie-i-dnevnikovye]], I, 419 n.a, 449 nn.225–226 (the editors: apparently for a talk one to one after the talks of Oct. 21). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). Names: Brezhnev, Husák, Erban, Krček, Jakeš, Grösser, Majer, Pavel. Check: whether the talk took place.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:husak-gustav, name:erban, vis:only:ussr+cs, ok:fields-place]
   - id: cal.1969-10-22.china-leadership
     when: Oct. 22
     date: '1969-10-22'
@@ -1559,6 +1654,33 @@ entries:
     c: 'The Central Case Examination Group 中央专案审查小组 discusses the disposal of the prisoners: nine (so printed; eight are named) to be held and reformed by labor 关押、劳动改造, Peng Dehuai 彭德怀, Huang Kecheng 黄克诚, Liu Zhen 刘震, Li Jukui 李聚奎, Wu Zili 吴自立, Wang Ping 王平, Rao Zhengxi 饶正锡 and Li Rui 李锐; two to be handed to their units, Tang Dihua 唐棣华 and Pu Anxiu 浦安修.'
     n: '[[w.peng-dehuai-nianpu]], 826. Made public: 1998. Names: Peng Dehuai, Huang Kecheng, Pu Anxiu.'
     tags: [polity:prc, vis:only:prc, name:peng-dehuai, name:huang-kecheng, name:pu-anxiu]
+  - id: cal.1969-10-22.soviet-union-space
+    when: Oct. 22–24
+    date: '1969-10-22'
+    place: baikonur
+    thread: soviet-union-space
+    also: [soviet-union-leadership]
+    c: Brezhnev visits the Baikonur cosmodrome.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 449 n.227 (the editors: the visit, Oct. 22–24). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). Names: Brezhnev.'
+    tags: [polity:ussr, name:brezhnev-leonid]
+  - id: cal.1969-10-22.soviet-union-space-2
+    when: Oct. 22
+    date: '1969-10-22'
+    place: baikonur
+    thread: soviet-union-space
+    also: [space]
+    part_of: cal.1969-10-22.soviet-union-space
+    c: A UR-500K rocket with an automatic station to bring back lunar soil fails; it is announced as the satellite Kosmos-305.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 449 n.227 (the editors: the launch of Oct. 22). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). See [[cal.1969-10-22.soviet-union-space]].'
+    tags: [polity:ussr]
+  - id: cal.1969-10-22.soviet-union-space-3
+    when: Oct. 22–24
+    date: '1969-10-22'
+    thread: soviet-union-space
+    part_of: cal.1969-10-22.soviet-union-space
+    c: 'Brezhnev notes: the engineering and defence ministries turn to new rockets but too little protected ones; accuracy is worth eight times the charge; NII-4, Sokolov, deputy Zhitkov; discipline in making and testing for reliability; the Central Committee to look at the N-1; keep the line of automatic craft; settle the attitude to the space programme; a space committee?'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 420–21, 420 n.b (№ 89, Brezhnev''s notes, apparently at Baikonur); [[w.brezhnev-rabochie-i-dnevnikovye]], I, 449 nn.227–230 (the editors: the launches; decrees of 1968–70 on rocket and space work). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). See [[cal.1969-10-22.soviet-union-space]]. Names: Brezhnev, Sokolov, Zhitkov. Check: the day.'
+    tags: [polity:ussr, name:brezhnev-leonid, vis:only:ussr]
   - id: cal.1969-10-23.china-leadership
     when: Oct. 23
     date: '1969-10-23'
@@ -1639,6 +1761,17 @@ entries:
       rows:
         - 'w.deng-xiaoping-nianpu-1904 III, 1950: all'
     tags: [polity:prc, name:deng-xiaoping, vis:only:prc, a:place:jiangxi, a:place:nanchang, a:place:xinjian]
+  - id: cal.1969-10-24.soviet-union-space
+    when: Oct. 24
+    date: '1969-10-24'
+    place: baikonur
+    thread: soviet-union-space
+    also: [space]
+    follows:
+      - cal.1969-10-22.soviet-union-space
+    c: A Voskhod rocket puts up a modernized Zenit-2M reconnaissance spacecraft, announced as Kosmos-306.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 449 n.227 (the editors: the launch of Oct. 24). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016).'
+    tags: [polity:ussr]
   - id: cal.1969-10-25.china-leadership
     when: Oct. 25
     date: '1969-10-25'

@@ -4113,3 +4113,8 @@ Undated in the book, for another source:
 - The Soviet note to Bonn printed Feb. 8, 1967 (I, 272 n.56) and the Pravda article of May 27 (I, 278 n.134): the prints.
 - Brezhnev's letter to Castro, June 23, 1967 (I, 292 n.328), and Polyansky's note of Nov. 2 (I, 289 n.282): not read.
 - cal.1967-05-22.soviet-union-leadership-4: which Seebohm (I, 219); the page gives no first name.
+
+## Brezhnev, Rabochie i dnevnikovye zapisi, I, pp. 348-452 (brezh1d, a Sonnet reader, merged Dec. 23, 2026)
+- The Central Committee's cipher telegram to Gottwald on Svoboda (I, 439 n.57), drafted by Molotov, corrected by Stalin: no date given.
+- Kosmos-305 and Kosmos-306 (I, 449 n.227): the Soviet announcements in the press (`cal.1969-10-22.soviet-union-space-2`, `cal.1969-10-24.soviet-union-space`).
+- The Politburo of Sept. 9, 1969 (I, 448 n.220) and the joint statement of Oct. 27: Pravda's print.
