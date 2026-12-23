@@ -61,3 +61,5 @@ The list was made by going through each document with its footnotes after the en
 - The bishop Gaud called (cal.1966-12-05.health).
 
 09-2's cite and Check on `cal.1966-09-09.somalia` went into frus-1966-09-4, which adds that entry.
+
+Merger (frus-1966-09-5): the two XIV, doc. 174 cites on `cal.1966-09-22.space` and `cal.1966-09-24.vietnam-diplomacy` moved into the frus-1966-09-5 patch, which adds those entries; their ops taken out of this patch.

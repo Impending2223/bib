@@ -52,3 +52,10 @@ The list was made document by document: heading, text, enclosures, footnotes.
 
 ### To check
 - The day of the Soviet Assembly speech of September 1966 (XV, doc. 174 n.3); the year's day of Adenauer's 1961 briefing; the Soviet item of 1962 on Korea (XXIX, doc. 91).
+
+## Merger (before the merge)
+
+- Rusk-Martin: the talk was Sept. 20, 5:30 p.m. (XXX, doc. 189), not the telegram's Sept. 21. Representation is told on frus-1966-09-4's `cal.1966-09-20.china-3` to `-5` (words and cites added); the fishing limits are `cal.1966-09-20.law-of-the-sea`, the NATO Council `cal.1966-09-20.europe-and-the-alliance-2`.
+- Told on waiting entries, the `add` taken out: South Africa July 15 (08-3); the Legal Subcommittee July 12 to Aug. 4 and Sept. 12-16 (08-2); Plaza's word to Chalmers (09-4); Brown's warning to Ball (09-3, `cal.1966-09-15.africa-2`).
+- XIV, doc. 174 cites taken over from the 09-2 patch.
+- Tags: `hase-karl-guenther-von` for von Hase. `bavis-jack` is the Air Line Pilots Association man, not the CIA's: tag removed. To do once `sources/people.yaml` is free: row `bavis: {name: Bavis, polity: us, apart: [bavis-jack]}`, tag `name:bavis` on `cal.1966-08-11.intelligence` and `cal.1966-09-08.intelligence`.
