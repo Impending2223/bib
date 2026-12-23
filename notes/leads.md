@@ -4020,3 +4020,11 @@ Undated in the book, for another source:
 ## CQ Weekly Report, Apr. 1, 1960, supplement (Sonnet reader, merged Dec. 23, 2026)
 - cal.1960-02-12.specials-2: the day of Dollinger's resignation (CQ supplement p. 521 gives Jan. 1, 1960); Biographical Directory, Congressional Record.
 - cal.1960-03-26.medicare-2: the day Cooper became a sponsor (supplement p. 533 has Mar. 27); Congressional Record.
+
+## CQ Weekly Report, Apr. 8, 1960 (Sonnet reader, merged Dec. 23, 2026)
+- Not read: S. Rept. 1139, the McClellan committee's Part IV (cal.1960-03-31.labor-2).
+- Not read: H. Rept. 1415 (cal.1960-04-04.trade-2), 1416 (cal.1960-04-04.economy-3), 1429 (cal.1960-04-04.narcotics) and 1433 (cal.1960-04-04.immigration-3).
+- Not read: the Tariff Commission's lead and zinc report of Mar. 31 (cal.1960-03-31.trade).
+- Not read: Gates's letter to Mahon on the Polaris submarines (cal.1960-04-06.defense-9; CQ p. 609).
+- Not read: Kennedy's letter to Eisenhower of Mar. 30 on a test moratorium (cal.1960-03-30.testing-9; CQ p. 608).
+- Not read: *Oil Daily*, Apr. 4, 1960 (cal.1960-04-04.oil; CQ p. 613).
