@@ -740,6 +740,21 @@ def combine(series, keep_id, drop_id, source, report, touched):
                 if e.get(f) and f"[[{drop_id}" in e[f]:
                     e[f] = e[f].replace(f"[[{drop_id}]]", f"[[{keep_id}]]").replace(f"[[{drop_id}|", f"[[{keep_id}|")
                     changed = True
+            if e.get("part_of") == drop_id:             # a part of DROP is a part of KEEP, or of KEEP's own whole
+                whole = new.get("part_of") or keep_id
+                if e["id"] in (keep_id, whole):
+                    del e["part_of"]
+                else:
+                    e["part_of"] = whole
+                changed = True
+            if drop_id in [str(x) for x in store.as_list(e.get("follows"))]:
+                fs = [keep_id if str(x) == drop_id else str(x) for x in store.as_list(e["follows"])]
+                fs = [x for i, x in enumerate(fs) if x != e.get("id") and x not in fs[:i]]
+                if fs:
+                    e["follows"] = fs
+                else:
+                    del e["follows"]
+                changed = True
             if drop_id in [str(x) for x in store.as_list(e.get("perhaps"))]:    # perhaps.py, STYLE 1
                 ps = [keep_id if str(x) == drop_id else str(x) for x in store.as_list(e["perhaps"])]
                 ps = [x for i, x in enumerate(ps) if x != e.get("id") and x not in ps[:i]]

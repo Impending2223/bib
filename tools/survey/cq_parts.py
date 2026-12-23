@@ -39,8 +39,6 @@ How the brief's steps are carried out here:
 - Work page by page: read one, claim, compare, and write its ops into the patch file, with their names and tags, before you read the next. Finish every page: nothing is left "for the merger". Report once, after your last page.
 """
 
-REREAD = """- You are the source's only reader. Before you hand in, compare each article with the lines you wrote from it, and add the substance they leave out (C9). In the same pass mend what a line tells wrongly: the wrong actor or speaker, a plan or a proposal told as done, a qualifier dropped or changed, a date or a figure. (This stands in place of the brief's words on another reader.)
-"""
 
 MERGE = """# Assignment: merge cq-{date}
 
@@ -95,6 +93,7 @@ def main():
     ap.add_argument("--day", required=True, help="the day the patches are dated")
     ap.add_argument("--sonnet", nargs="+", default=[])
     ap.add_argument("--haiku", nargs="+", default=[])
+    ap.add_argument("--cite", help="the cite's form of the issue where it is not its day alone (Aug. 5, 1960, supplement)")
     ap.add_argument("--merge", action="store_true")
     a = ap.parse_args()
     base = os.path.abspath(a.readers)
@@ -103,7 +102,7 @@ def main():
         return merge(a, base, issue)
     heads = re.findall(r"^==== PDF p\. (\d+) \| printed p\. (\S+)", open(os.path.join(issue, "text.txt"), encoding="utf-8").read(), re.M)
     folio = {int(p): f for p, f in heads}
-    short = short_day(a.date)
+    short = a.cite or short_day(a.date)
     m = datetime.date.fromisoformat(a.day)
     os.makedirs(os.path.join(base, "assign"), exist_ok=True)
     for model, ranges in (("sonnet", a.sonnet), ("haiku", a.haiku)):
@@ -122,11 +121,10 @@ def main():
                 + ". Use the ledger, and touch no file of theirs.")
             path = os.path.join(base, "assign", run + ".md")
             with open(path, "w", encoding="utf-8") as f:
-                f.write(TEXT.format(run=run, Model=model.capitalize(), tree=tree, work=work, day=short, short=short, a=lo, b=hi,
+                f.write(TEXT.format(run=run, Model=model.capitalize(), tree=tree, work=work, day=short_day(a.date), short=short, a=lo, b=hi,
                                     printed=f"printed pp. {nums[0]} to {nums[-1]}" if nums else "no printed numbers read",
                                     pdf=os.path.join(issue, "copy.pdf"), text=os.path.join(issue, "text.txt"),
-                                    stamp=a.day, made=f"{m.strftime('%b')}. {m.day}, {m.year}", others=others)
-                        + (REREAD if model == "sonnet" and not a.haiku else ""))
+                                    stamp=a.day, made=f"{m.strftime('%b')}. {m.day}, {m.year}", others=others))
             mark = os.path.join(tree, "inbox", ".require-dupes")
             have = open(mark, encoding="utf-8").read().split() if os.path.exists(mark) else []
             if f"{a.day}-{run}" not in have:         # the patch's file name: dupes.forced_for

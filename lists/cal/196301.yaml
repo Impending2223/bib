@@ -9052,6 +9052,14 @@ entries:
     thread: india-and-china-kashmir
     c: In the spring the India-Pakistan talks on Kashmir fail and both reject the American-British mediation proposal; each goes back to its old position and Pakistan looks for new ways of "leaning on India." In the talks Pakistan signified it would consider other than a plebiscite, and India that the status was disputed and territory might have to be adjusted.
     n: '[FRUS 1964–68, XXV, doc. 10](https://history.state.gov/historicaldocuments/frus1964-68v25/d10). Check: the days.'
+  - id: cal.1963.latin-america-british-guiana
+    when: '1963'
+    date: '1963'
+    thread: latin-america-british-guiana
+    also: [britain]
+    c: Macmillan and Kennedy agree that British Guiana should not become independent under Jagan and that a change of government must be sought.
+    n: '[FRUS 1964–68, XXXII, doc. 371](https://history.state.gov/historicaldocuments/frus1964-68v32/d371) (point 3; the agreement’s day not given). Made public: FRUS 1964–68, XXXII (2005). Names: Macmillan, Kennedy, Jagan. Check: the day and place.'
+    tags: [name:macmillan-harold, name:kennedy-john-f, name:jagan-cheddi-b]
   - id: cal.1963.school-aid
     when: 1963, spring
     date: '1963'
@@ -9062,6 +9070,7 @@ entries:
   - id: cal.1963.crime-and-hijacking
     when: '1963'
     date: '1963'
+    at: before 1963-11
     place: washington
     thread: crime-and-hijacking
     c: McCulloch introduces H.R. 3696, a sports bribery bill, referred to House Judiciary; no hearings scheduled.
@@ -9072,12 +9081,32 @@ entries:
     date: '1963'
     place: washington
     thread: space
-    c: 'On the NASA budget, Pastore, manager of the 1962 bill, complains Congress was led to believe a private corporation would do practically all the development, and continued public spending could reopen the "giveaway" debate. Monroney: the corporation gets a "free ride".'
+    c: 'On the NASA budget, Pastore, manager of the 1962 bill, complains "we were led to believe that practically all this work would be done by a private corporation", and continued public spending could reopen the "giveaway" debate, though synchronous satellites "may provide the most useful and economical worldwide satellite communications system". Monroney: the corporation gets a "free ride".'
     n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1912. Names: Pastore, Monroney. Check: the day.'
     tags: [name:pastore-john-o, name:monroney-almer-s]
+  - id: cal.1963.space-3
+    when: 1963, after the ITU conference of October
+    date: '1963'
+    thread: space
+    follows:
+      - cal.1963-10.space-3
+    c: Kennedy states the results of the ITU Space Communication Conference.
+    n: '[FRUS 1964–68, XXXIV, doc. 63](https://history.state.gov/historicaldocuments/frus1964-68v34/d63) (section I, “the President’s statement on the results”). Names: Kennedy. Check: the day, and that the President was Kennedy (before Nov. 22).'
+    tags: [name:kennedy-john-f, ok:fields-at]
+  - id: cal.1963.trade
+    when: 1963, early
+    date: '1963'
+    at: before 1963-04
+    place: geneva
+    thread: trade
+    also: [european-community, farm]
+    c: 'At the first meeting of the GATT working party on the Kennedy Round, the United States states its farm aim: the linear cut for fixed-tariff items, a comparable degree of freeing for the rest.'
+    n: '[FRUS 1964–68, VIII, doc. 226](https://history.state.gov/historicaldocuments/frus1964-68v08/d226) (“about a year ago”; three kinds of product recognized: variable levies, mixed protection, fixed tariffs). Made public: FRUS 1964–68, VIII (1998). Check: the month and place.'
+    tags: [ok:fields-at]
   - id: cal.1963.elections-1963
     when: '1963'
     date: '1963'
+    at: before 1963-11
     thread: elections-1963
     c: 'Kentucky''s campaign for governor: Nunn pledges to rescind Combs''s June 26 order against discrimination in licensed businesses, calling it "dictatorial" and a bid to deliver Kentucky to Kennedy in 1964; Breathitt, first endorsing it, later pledges to leave the issue to the legislature and accuses Nunn of promoting hate and discord; Nunn attacks Breathitt''s ties to the Kennedys and the "mess in Frankfort", Breathitt defends Combs''s economic and education policies.'
     n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1904. Names: Nunn, Breathitt, Combs, Kennedy. Check: the days.'
@@ -9085,19 +9114,41 @@ entries:
   - id: cal.1963.elections-1963-2
     when: '1963'
     date: '1963'
+    at: before 1963-11
     thread: elections-1963
     also: [mississippi]
-    c: 'Mississippi''s campaign: Johnson relies on his 1962 stand against Meredith''s enrollment, warns a two-party system would end "our way of life" and benefit "the 92,000 Negroes", pledges to work for Kennedy''s defeat and endorses free electors, with Barnett''s backing. Phillips pledges segregation and a conservative President in 1964, posts "Rubel ''63, Barry ''64" without Goldwater''s endorsement, and charges Johnson and Barnett made a "secret deal" with Robert Kennedy to admit Meredith.'
+    c: 'Mississippi''s campaign: Johnson relies on his 1962 stand against Meredith''s enrollment, warns a two-party system would end "our way of life" and benefit "the 92,000 Negroes", pledges to work for Kennedy''s defeat and endorses free electors, with Barnett''s backing. Phillips pledges segregation and a conservative President in 1964, posts "Rubel ''63, Barry ''64" without Goldwater''s endorsement, and charges Johnson and Barnett made a "secret deal" with Robert Kennedy to admit Meredith.{1} Phillips cites transcripts of reported telephone calls.{2}'
     n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1904. Names: Johnson, Phillips, Barnett, Meredith, Robert Kennedy, Goldwater. Check: the days.'
+    src:
+      c: 2fed229c
+      rows:
+        - 'w.cq-weekly-report Nov. 8, 1963, 1904: 1, 2'
     tags: [name:johnson-paul-b-jr, name:phillips-rubel, name:barnett-ross-r, name:meredith-james-h, name:kennedy-robert-f, name:goldwater-barry-m]
   - id: cal.1963.mayors
     when: '1963'
     date: '1963'
+    at: before 1963-11
+    place: philadelphia
     thread: mayors
     also: [elections-1963]
     c: 'Philadelphia''s campaign, a test of white reaction to racial disturbances and the administration''s civil rights policy: McDermott stresses safety "to the city streets" and says government may be going too far against the right to choose neighborhood and schools.'
     n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1906. Names: McDermott. Check: the days.'
     tags: [name:mcdermott-james-t]
+  - id: cal.1963.elections-1964-3
+    when: '1963'
+    date: '1963'
+    thread: elections-1964
+    also: [press-and-broadcasting]
+    c: 'James Reston in the *New York Times*: Rockefeller has as much chance of losing the Republican nomination as of going broke.'
+    n: '[[w.buchanan-greatest-comeback]], 40. Names: Reston, Rockefeller.'
+    tags: [name:reston-james, name:rockefeller-nelson]
+  - id: cal.1963.elections-1964-2
+    when: '1963'
+    date: '1963'
+    thread: elections-1964
+    c: 'Eisenhower to Mazo, of Nixon: "We wouldn''t have any God damned Bay of Pigs with Dick in that damn place"; Nixon disliked because "he ain''t ''pretty''" on television; Eisenhower thinks Nixon far above Kennedy, "Little Boy Blue."'
+    n: '[[w.buchanan-greatest-comeback]], 158. Names: Eisenhower, Mazo, Nixon, Kennedy. Check: the year; Buchanan says as 1964 approached.'
+    tags: [name:eisenhower-dwight-d, name:earl-mazo, name:nixon-richard-m, name:kennedy-john-f, ok:fields-place]
   - id: cal.1963.desegregation-schools
     when: '1963'
     date: '1963'

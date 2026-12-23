@@ -39,7 +39,7 @@ Transmission lines (repeated to, passed to, copies sent, drafted and cleared by)
 
 ### Links to the days (merger)
 - Gromyko's speech (cal.1966-04.soviet-union): the Congress's days, cal.1966-03-29.soviet-union-leadership-2; the day of the speech still open.
-- The cultural exchange agreement: signed Mar. 19 (cal.1966-03-19.soviet-union, in the frus-1966-03-2 patch). The reader's cal.1966.soviet-union-4 taken out; Dobrynin's word joined to cal.1966-04-18.soviet-union-consular. To do when the Mar. 19 entry is in the tree: "See [[cal.1966-03-19.soviet-union]]" on that entry.
+- The cultural exchange agreement: signed Mar. 19 (cal.1966-03-19.soviet-union). The reader's cal.1966.soviet-union-4 taken out; Dobrynin's word joined to cal.1966-04-18.soviet-union-consular. The consular entry points back to it.
 
 ### Units no source read dates
 - The day C. K. Yen was elected Vice President (cal.1966.taiwan); no entry of the tree found for it.

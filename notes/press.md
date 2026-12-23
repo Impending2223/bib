@@ -112,3 +112,29 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1962-12-17 | *Pravda* | article, Muradeli | on music; Khrushchev agrees with it | [[w.khrushchev-dva-tsveta-vremeni]], II, 597-98 | dva-2d
 1963-03-28 | *Pravda* | article | a Hungarian herbicide; Khrushchev wants the method studied | [[w.khrushchev-dva-tsveta-vremeni]], II, 720 | dva-2f
 
+1961-12-20 | *Stuttgarter Zeitung* | article, p. 4 | Smirnov threatens new measures in Berlin; attacks on Heusinger | AAPD 1962, no. 1, 5 n.8 | aapd-1962-r01
+1961-12-21 | *Stuttgarter Zeitung* | article, p. 1 | Bonn consternation at Smirnov | AAPD 1962, no. 1, 5 nn.5, 8 | aapd-1962-r01
+1961-12-21 | *Neue Zürcher Zeitung* (Fernausgabe) | article, p. 1 | Khrushchev's intransigent Berlin policy; Smirnov's remarks | AAPD 1962, no. 1, 5 n.7 | aapd-1962-r01
+1961-12-21 | *Bild-Zeitung* | comment, p. 1 | Smirnov "a swearing communist in a tailcoat" | AAPD 1962, no. 1, 5 n.9 | aapd-1962-r01
+1962-01-02 | *Die Welt* | item, p. 2 | Adenauer's New Year telegram to Khrushchev | AAPD 1962, no. 1, 6 n.12 | aapd-1962-r01
+1962-01-02 | *Frankfurter Allgemeine Zeitung* | report from a high source | Kennedy on force against the Wall | AAPD 1962, no. 3, 18 n.15 | aapd-1962-r01
+1962-01-03 | *Der Tagesspiegel* | article, p. 1 | Kroll got ahead of Thompson | AAPD 1962, no. 9, 59 n.2 | aapd-1962-r01
+1962-01-03 | *Westdeutsche Allgemeine Zeitung* | article, p. 1 | Kroll acts alone again | AAPD 1962, no. 9, 59 n.2 | aapd-1962-r01
+1962-01-04 | *The Times* | article, p. 6 | Bonn denies an independent move by its Moscow envoy | AAPD 1962, no. 9, 59 n.2 | aapd-1962-r01
+1961-04-21 | *Izvestiya* | comment by "Observer" | Adenauer's Washington talks; the peace treaty can wait no longer | [[w.aapd-1961]], no. 124, 563 n.7 | aapd-1961-4
+1961-04-26 | *Frankfurter Allgemeine Zeitung* | news report | French troops leave the Federal Republic | [[w.aapd-1961]], no. 118, 539 n.6 | aapd-1961-4
+1961-04-27 | *Süddeutsche Zeitung* | news report | Tshombe's arrest | [[w.aapd-1961]], no. 138, 613 n.9 | aapd-1961-4
+1961-05-02 | *The Times* (London) | article | "NATO Under Fire From Inside" | [[w.aapd-1961]], no. 132, 588 n.9 | aapd-1961-4
+1961-05-17 | *Süddeutsche Zeitung* | news report | Hassouna's visit ends | [[w.aapd-1961]], no. 132, 586 n.2 | aapd-1961-4
+1966-04-14 | CBS (Marvin Kalb) | the morning's broadcast | Rusk's statement to the Zablocki subcommittee as evidence China policy is changing; the State Department denies it | FRUS 1964-68, XXX, doc. 139 | frus-1966-04-2
+1961-11-07 | *Süddeutsche Zeitung* | article, p. 6 | the CDU/CSU–FDP coalition agreement printed | AAPD 1962, no. 29, 166 n.8 | aapd-1962-r02
+1961-11-24 | *Süddeutsche Zeitung* | article, p. 1 | Americans hand over a refugee | AAPD 1962, no. 50, 250 n.4 | aapd-1962-r02
+1962-01-05 | *The Times* | article, p. 11 | "Not for NATO": no case for a separate NATO deterrent | AAPD 1962, no. 35, 196 n.15 | aapd-1962-r02
+1962-01-12 | *Die Welt* | article, pp. 1-2 | Stikker with the Chancellor | AAPD 1962, no. 47, 242 n.7 | aapd-1962-r02
+1962-01-22 | *Die Welt* | articles, pp. 2 and 12 | the 90th press and radio ball in West Berlin, Finletter there | AAPD 1962, no. 51, 252 n.2 | aapd-1962-r02
+1962-01-22 | *Frankfurter Allgemeine Zeitung* | article, p. 4 | Italy's coalition breaks despite a confidence vote | AAPD 1962, no. 35, 195 n.12 | aapd-1962-r02
+1962-01-26 | *Frankfurter Allgemeine Zeitung* | article, p. 1 | Berliners angry at the disclosure of an escape route | AAPD 1962, no. 45, 234 n.3 | aapd-1962-r02
+1962-01-26 | *Frankfurter Allgemeine Zeitung* | article, p. 3 | an answer to Moscow expected | AAPD 1962, no. 50, 251 n.9 | aapd-1962-r02
+1962-01-27 | *Die Welt* | article, pp. 1-2 | Mende for ambassadorial talks between Bonn and Moscow | AAPD 1962, no. 50, 251 n.7 | aapd-1962-r02
+1962-01-29 | *Die Welt* | item, p. 2 | Mende: ambassadors not bound to be deaf and dumb | AAPD 1962, no. 50, 251 n.7 | aapd-1962-r02
+1962-01-30 | *Die Welt* | item, p. 4 | Strauss meets Stikker in Paris | AAPD 1962, no. 35, 196 n.14 | aapd-1962-r02
