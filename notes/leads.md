@@ -3524,3 +3524,18 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 
 ### Sources not reached
 - The Inspector General's 70-page memorandum of the meeting with the branch's three top officers (cited by X-XII supp., doc. 273a, Attachment of Nov. 20, par. 2), CIA: `cal.1961-04.cuba-bay-of-pigs-20`.
+
+## FRUS Nov. 1-2, 1961 (frus-1961-11-1, Sonnet and Haiku readers, merged Dec. 23, 2026)
+
+### Sources not reached
+- The U.S. statement on the Soviet note to Finland, its day (*Department of State Bulletin*, Nov. 20, 1961, 866), and telegram 182 from Helsinki with the note's text: `cal.1961-10-30.finland`.
+- Ball's address of Nov. 1 (*Department of State Bulletin*, Nov. 20, 1961, 831-37): `cal.1961-11-01.trade`.
+- Ball's statement of Nov. 16 and the communique of Nov. 17 (*Department of State Bulletin*, Dec. 18, 1961, 1014-20): `cal.1961-11-16.foreign-aid`.
+- Seaborg, *Journal*, II, 348-52; Burris's notes of Nov. 2 (Johnson Library, Vice President's National Security File): `cal.1961-11-01.testing-2`, `cal.1961-11-02.testing-3` and on.
+- The President's statement of Nov. 2 (*Documents on Disarmament, 1961*, 566-67): `cal.1961-11-02.testing`.
+- The Thai white paper on relations with Cambodia (not found by FRUS): `cal.1961-11-02.thailand`.
+- Remarks on U Thant's appointment (*American Foreign Policy: Current Documents, 1961*, 82-86): `cal.1961-11-03.congo`.
+- Airgram A-324 from Rome: `cal.1961-11-01.italy`.
+### To settle
+- The day of Kennedy's assurance to Fanfani on a center-left coalition (XIII, doc. 292): `cal.1961-09.italy`.
+- The U. Alexis Johnson-Harriman telephone call of Nov. 1, no record found (XXIV, doc. 215 n.1): `cal.1961-11-01.laos-3`.
