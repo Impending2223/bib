@@ -3722,3 +3722,10 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - cal.1964-03-27.soviet-union-agriculture: RGANI, f. 52, op. 1, d. 362, ll. 134-35, the draft on liquid fertilizers (II, 777 n.24), not held.
 - The reference comparing the Japanese and Dutch urea plants, attached to the note of Sept. 22, 1964, and not in the file (II, 746).
 
+
+### H. Res. 789, Rules, June 30, 1964 (Dec. 23, 2026; notes/book-checks/rules789-sonnet.md)
+
+- The executive sessions of June 30, 1:42-1:50 and from 5 p.m. (`cal.1964-06-30.civil-rights-bill`): not printed in the hearing; Whalen cites a transcript in the National Archives.
+- McCulloch's comparative analysis of the House and Senate bills and the *Chicago Tribune*'s page setting out the Senate's changes (the hearing, 16; `cal.1964-06-30.civil-rights-bill-17`, `-18`): neither held.
+- Smith's House floor amendment that McCulloch would back only if openly offered (`cal.1964-02-10.civil-rights-bill`, a Check): the day and the amendment; the Record, Jan. 31-Feb. 10.
+- The Rules Committee members' protest at the wheat-cotton procedure (`cal.1964-04-08.farm`, a Check): the day; the Record and the Rules minutes, Mar. 24-Apr. 8.
