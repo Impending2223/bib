@@ -526,8 +526,13 @@ entries:
     place: new-york-city
     thread: congo
     also: [united-nations]
-    c: Hammarskjöld speaks to the Security Council in the afternoon, first after the opening courtesies.
-    n: '[FRUS 1961–63, XX, doc. 15](https://history.state.gov/historicaldocuments/frus1961-63v20/d15) (Jan. 31: "His statement scheduled first thing after opening amenities tomorrow afternoon"). Made public: FRUS 1961–63, XX (1994). See [[cal.1961-01-31.congo]]. Names: Hammarskjöld. Check: that he spoke then, and what he said.'
+    c: Hammarskjöld speaks to the Security Council in the afternoon, first after the opening courtesies.{1} He says the so-called national army is breaking into groups obeying no political direction or authority, so it must be reorganized, cautiously letting it be seen that this may mean disarming it, and asks wider powers to restore political order.{2}
+    n: '[FRUS 1961–63, XX, doc. 15](https://history.state.gov/historicaldocuments/frus1961-63v20/d15) (Jan. 31: "His statement scheduled first thing after opening amenities tomorrow afternoon"). [[w.aapd-1961]], no. 44, 177 n.6. Made public: FRUS 1961–63, XX (1994). See [[cal.1961-01-31.congo]]. Names: Hammarskjöld. Check: that he spoke then, and what he said.'
+    src:
+      c: 559d7395
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v20/d15: 1'
+        - 'w.aapd-1961 no. 44, 177 n.6: 2'
     tags: [name:hammarskjold-dag]
     time_range:
       - 1961-02-01T17:00Z
@@ -891,13 +896,149 @@ entries:
     c: Schnyder's office, in press release Ref. 638, notes a shift in emphasis to groups on other continents and says the "good offices" idea is elastic enough for him to help, when asked, nearly any refugee group with enough international interest and support. Schnyder had taken up his post that day.
     n: 'Despatch from the Mission at Geneva to the Department of State, Apr. 6, 1961, [FRUS 1961–63, XXV: Organization of Foreign Policy; Information Policy; United Nations; Scientific Matters, doc. 311](https://history.state.gov/historicaldocuments/frus1961-63v25/d311) (III) and n.4 (not found). Made public: FRUS 1961–63, XXV (2001). Names: Schnyder.'
     tags: [name:felix-schnyder]
+  - id: cal.1961-02-01.cuba-bay-of-pigs
+    when: Feb. 1
+    date: '1961-02-01'
+    thread: cuba-bay-of-pigs
+    c: The Defense Department says policy will not permit American military personnel in Nicaragua.
+    n: '[FRUS 1961–63, X–XII, microfiche supp., doc. 259](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d259) (the CIA chronology). Made public: FRUS 1961–63, X–XII, microfiche supplement (1998).'
+  - id: cal.1961-02-01.europe-and-the-alliance-10
+    when: Feb. 1
+    date: '1961-02-01'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [defense]
+    follows:
+      - cal.1961-01-26.europe-and-the-alliance-5
+    c: 'Werz tells Carstens the NATO mission''s answer: the telegram''s "guidance" meant dispersion, at the full 1,500 miles under ten miles in length and three in breadth.'
+    n: '[[w.aapd-1961]], no. 28, 117 n.6. Made public: [[w.aapd-1961]]. To check: Werz''s note to Carstens, Feb. 1, 1961, on the missile''s dispersion, B 130, Bd. 1987 A (201), PA/AA (cited by [[w.aapd-1961]], no. 28, 117 n.6). The order: after [[cal.1961-01-26.europe-and-the-alliance-5]], it answers Carstens''s query ([[w.aapd-1961]], no. 28, 117 n.6). Names: Werz, Carstens. Check: the place.'
+    tags: [name:luitpold-werz, name:carstens-karl]
+  - id: cal.1961-02-01.indonesia
+    when: Feb. 1
+    date: '1961-02-01'
+    place: jakarta
+    thread: indonesia
+    also: [west-germany]
+    c: Duckwitz, of the Foreign Office, talks at length alone with Subandrio, who regrets Brentano's illness, hopes for his visit later, says misunderstandings from calling it off are cleared and that Merkatz has filled the gap excellently, winning his partners' trust in the talks.
+    n: '[[w.aapd-1961]], no. 33, 138-139 (the day, the telegram of Feb. 2: yesterday). Made public: [[w.aapd-1961]]. Names: Duckwitz, Subandrio, Brentano, Merkatz.'
+    tags: [name:duckwitz-georg-ferdinand, name:subandrio, name:brentano-heinrich-von, name:merkatz-hans-joachim-von]
+  - id: cal.1961-02-01.indonesia-2
+    when: Feb. 1
+    date: '1961-02-01'
+    place: jakarta
+    thread: indonesia
+    part_of: cal.1961-02-01.indonesia
+    c: 'Subandrio to Duckwitz on guided democracy: each country must find its own form, neither Western nor Eastern; Indonesia still seeks itself, mistakes are unavoidable, but it will find its own way; the village election of trusted men is the basis, and since illiterates cannot do parliamentary work the government reserves to "steer" parliamentary elections.'
+    n: '[[w.aapd-1961]], no. 33, 139-140. Made public: [[w.aapd-1961]]. Names: Subandrio, Duckwitz.'
+    tags: [name:subandrio, name:duckwitz-georg-ferdinand]
+  - id: cal.1961-02-01.indonesia-3
+    when: Feb. 1
+    date: '1961-02-01'
+    place: jakarta
+    thread: indonesia
+    follows:
+      - cal.1961-02-01.indonesia-2
+    part_of: cal.1961-02-01.indonesia
+    c: 'Subandrio: communism is no serious danger, the party fully controlled and let organize so as to be watched; to call Sukarno a communist is absurd and malicious, he a convinced Muslim who holds the system alien to Indonesians.'
+    n: '[[w.aapd-1961]], no. 33, 140. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-01.indonesia-2]], the printed order alone ([[w.aapd-1961]], no. 33, 140). Names: Subandrio, Sukarno.'
+    tags: [name:subandrio, name:sukarno]
+  - id: cal.1961-02-01.indonesia-4
+    when: Feb. 1
+    date: '1961-02-01'
+    place: jakarta
+    thread: indonesia
+    also: [china-foreign, south-asia]
+    follows:
+      - cal.1961-02-01.indonesia-3
+    part_of: cal.1961-02-01.indonesia
+    c: 'Subandrio: Indonesia must take East-bloc arms because the West refuses the modern ones it needs for self-defence. In strict confidence: West New Guinea is only a welcome pretext for a fast, broad build-up, since it could be taken with present means; the arming is from fear of China, which will expand into Southeast Asia and meet little resistance, least in India, ripe for revolution as Nehru''s hold slips; Indonesia is determined to fight it.'
+    n: '[[w.aapd-1961]], no. 33, 140. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-01.indonesia-3]], the printed order alone ([[w.aapd-1961]], no. 33, 140). Names: Subandrio, Nehru.'
+    tags: [name:subandrio, name:nehru-jawaharlal]
+  - id: cal.1961-02-01.indonesia-5
+    when: Feb. 1
+    date: '1961-02-01'
+    place: jakarta
+    thread: indonesia
+    also: [china-foreign]
+    follows:
+      - cal.1961-02-01.indonesia-4
+    part_of: cal.1961-02-01.indonesia
+    c: 'Subandrio tells of a talk with Zhou Enlai he will never forget: Zhou threatened to send warships to protect the Chinese minority on Java at its request; Subandrio took it as a barely veiled threat that proved Indonesia''s course against the Chinese right, and marvels that a leading statesman of China, which claims to fight imperialism, could speak so.'
+    n: '[[w.aapd-1961]], no. 33, 140-141. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-01.indonesia-4]], the printed order alone ([[w.aapd-1961]], no. 33, 140). Names: Subandrio, Zhou Enlai.'
+    tags: [name:subandrio, name:zhou-enlai]
+  - id: cal.1961-02-01.indonesia-6
+    when: Feb. 1
+    date: '1961-02-01'
+    place: jakarta
+    thread: indonesia
+    also: [united-nations, malaya]
+    follows:
+      - cal.1961-02-01.indonesia-5
+    part_of: cal.1961-02-01.indonesia
+    c: 'Subandrio on West New Guinea: the Dutch bound themselves by treaty to hand Indonesia all their territory there; Indonesia claims no more; their refusal holds a pledge for Dutch economic privileges, Luns above all; the premier is thought inclined to give up. The best solution is a UN trusteeship handing the land over in two years; Indonesia will not be petty on the UN''s men; other schemes, Malaya''s premier''s among them, are unreal.'
+    n: '[[w.aapd-1961]], no. 33, 141. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-01.indonesia-5]], the printed order alone ([[w.aapd-1961]], no. 33, 141). Names: Subandrio, Luns, de Quay, Abdul Rahman.'
+    tags: [name:subandrio, name:luns-joseph-m-a-h, name:de-quay-jan-edward, name:abdul-rahman-tunku-ibni-al-marhum]
+  - id: cal.1961-02-01.indonesia-7
+    when: Feb. 1
+    date: '1961-02-01'
+    place: jakarta
+    thread: indonesia
+    also: [west-germany, australia-new-zealand]
+    follows:
+      - cal.1961-02-01.indonesia-6
+    part_of: cal.1961-02-01.indonesia
+    c: 'Subandrio asks German help to persuade the Dutch their position is untenable: the great powers'' interests meet in West Irian and the conflict can hardly be localized if the West backs Holland, when Indonesia must appeal to those ready to back it. As proof of good will he would, after taking the land, conclude a friendship and defence pact with Australia: "Indonesia is Australia''s umbrella." Duckwitz undertakes only to report it in confidence.'
+    n: '[[w.aapd-1961]], no. 33, 142. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-01.indonesia-6]], the printed order alone ([[w.aapd-1961]], no. 33, 142). Names: Subandrio, Duckwitz.'
+    tags: [name:subandrio, name:duckwitz-georg-ferdinand]
+  - id: cal.1961-02-01.indonesia-8
+    when: Feb. 1
+    date: '1961-02-01'
+    place: jakarta
+    thread: indonesia
+    also: [europe-and-the-alliance]
+    follows:
+      - cal.1961-02-01.indonesia-7
+    part_of: cal.1961-02-01.indonesia
+    c: 'Subandrio regrets the West draws so little on its ties with the leading Indonesians: arrogance fed by Dutch slanders clouds Western judgment, the East-bloc envoys learn the language and seek the people, and the more active East will push the West back step by step.'
+    n: '[[w.aapd-1961]], no. 33, 142. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-01.indonesia-7]], the printed order alone ([[w.aapd-1961]], no. 33, 142). Names: Subandrio.'
+    tags: [name:subandrio]
+  - id: cal.1961-02-01.indonesia-9
+    when: Feb. 1
+    date: '1961-02-01'
+    place: jakarta
+    thread: indonesia
+    also: [berlin-and-vienna, west-germany, soviet-union]
+    follows:
+      - cal.1961-02-01.indonesia-8
+    part_of: cal.1961-02-01.indonesia
+    c: 'Answering Duckwitz''s remark on the East Zone, Subandrio reserves one point: it was agreed to open a mission in Pankow in due course; Jakarta does not mean to now, but may one day be forced to, he hinting at Soviet pressure.'
+    n: '[[w.aapd-1961]], no. 33, 142. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-01.indonesia-8]], the printed order alone ([[w.aapd-1961]], no. 33, 142). Names: Subandrio, Duckwitz.'
+    tags: [name:subandrio, name:duckwitz-georg-ferdinand]
+  - id: cal.1961-02-01.indonesia-10
+    when: Feb. 1
+    date: '1961-02-01'
+    place: jakarta
+    thread: indonesia
+    also: [west-germany]
+    c: 'Duckwitz reports the talks of Merkatz with Subandrio and other ministers: West New Guinea and Indonesia''s relations with the GDR, and a series of economic agreements.'
+    n: '[[w.aapd-1961]], no. 33, 139 n.5. Made public: [[w.aapd-1961]]. To check: Duckwitz, Drahtbericht Nr. 32, Feb. 1, 1961, on Merkatz''s talks, VS-Bd. 2986 (Abteilung 7), PA/AA (cited by [[w.aapd-1961]], no. 33, 139 n.5). Names: Duckwitz, Merkatz, Subandrio. Check: whether the talks were held that day.'
+    tags: [name:duckwitz-georg-ferdinand, name:merkatz-hans-joachim-von, name:subandrio]
+  - id: cal.1961-02-01.berlin-and-vienna
+    when: Feb. 1
+    date: '1961-02-01'
+    place: washington
+    thread: berlin-and-vienna
+    also: [west-germany]
+    c: 'Kennedy, asked at his press conference about the silence on Germany and Berlin: "There is no change in our view on Berlin."'
+    n: '[[w.aapd-1961]], no. 51, 208 n.8. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
   - id: cal.1961-02-02.program
     when: Feb. 2
     date: '1961-02-02'
     thread: jobs-and-wages
     also: [welfare]
     c: Special message on economic recovery and growth.{1} Temporary unemployment benefits, aid to children of the unemployed, minimum wage, area redevelopment, housing, Social Security.{2} No tax cut yet.{3}
-    n: 'Special Message to the Congress: Program for Economic Recovery and Growth, [1961 Pub. Papers 41](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=99) (Feb. 2, 1961). CQ Almanac 1961 (K–J Cong. II.L). [[w.stein-fiscal-revolution-in-america]], 386, 391 (spending first; no tax cut); [[w.sundquist-politics-and-policy]], 35, 126 (the message; aid to children of the unemployed, 126). [[w.sorensen-kennedy]], 397. To check: [[w.heller-new-dimensions-of-political]]; [[w.bernstein-promises-kept]]. Names: Heller, Tobin, Gordon.'
+    n: 'Special Message to the Congress: Program for Economic Recovery and Growth, [1961 Pub. Papers 41](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=99) (Feb. 2, 1961). CQ Almanac 1961 (K–J Cong. II.L). [[w.stein-fiscal-revolution-in-america]], 386, 391 (spending first; no tax cut); [[w.sundquist-politics-and-policy]], 35, 126 (the message; aid to children of the unemployed, 126); [[w.aapd-1961]], no. 53, 220 n.20. [[w.sorensen-kennedy]], 397. To check: [[w.heller-new-dimensions-of-political]]; [[w.bernstein-promises-kept]]. Names: Heller, Tobin, Gordon.'
     src:
       c: 00a05913
       rows:
@@ -907,6 +1048,7 @@ entries:
         - 'w.sorensen-kennedy 397: 1, 2, 3'
         - 'w.sundquist-politics-and-policy 35: 1, 2, 3'
         - 'w.sundquist-politics-and-policy 126: 2'
+        - 'w.aapd-1961 no. 53, 220 n.20: 1, 2, 3'
     tags: [name:kennedy-john-f, name:heller-walter-w, name:tobin-james, name:gordon-kermit]
     short: Recovery message
     to:
@@ -1441,6 +1583,36 @@ entries:
     c: Nitze, Assistant Secretary of Defense (ISA), asks the Chairman of the Joint Chiefs for "practical" advice on strengthening the UN and Congolese forces, and for an assessment of U.S. capability for military intervention in the Congo.
     n: '[[w.poole-joint-chiefs-of-staff]], 257 and n.22 (memorandum, ASD(ISA) to CJCS, Feb. 2, JCS 2262/76). Made public: 2011. To check: the memorandum, JCS 2262/76, JMF 9111/9105 (30 Jan 61) (cited by [[w.poole-joint-chiefs-of-staff]], 257 n.22). See [[cal.1961-01-31.congo-6]]. Names: Nitze, Lemnitzer.'
     tags: [name:nitze-paul, name:lemnitzer-lyman-l, a:polity:zr]
+  - id: cal.1961-02-02.west-germany
+    when: Feb. 2
+    date: '1961-02-02'
+    place: bonn
+    thread: west-germany
+    also: [economy-gold]
+    follows:
+      - cal.1961-01-30.west-germany
+    c: Erhard hands Ambassador Dowling a memorandum of the German proposals.
+    n: '[[w.aapd-1961]], no. 29, 124 n.33. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-01-30.west-germany]], the Cabinet''s decision it carries. Names: Erhard, Dowling. Check: the place.'
+    tags: [name:erhard-ludwig, name:dowling-walter-c]
+  - id: cal.1961-02-02.west-germany-2
+    when: Feb. 2
+    date: '1961-02-02'
+    place: prague
+    thread: west-germany
+    also: [czechoslovakia]
+    c: 'In Prague, at an arranged meeting during the economic talks, Klarenaar, with Steidle, asks Goetz, the German-affairs officer of the Czechoslovak Foreign Ministry, to free six war convicts, three generals and three of the SS or Gestapo: the generals are 70 or more and long punished; Germans would take it as generosity; no other state known still holds such; it would draw a line under the war.'
+    n: '[[w.aapd-1961]], no. 48, 197-198. Made public: [[w.aapd-1961]]. Names: Klarenaar, Steidle, Goetz.'
+    tags: [name:franz-rudolf-klarenaar, name:walter-steidle, name:jiri-goetz]
+  - id: cal.1961-02-02.west-germany-3
+    when: Feb. 2
+    date: '1961-02-02'
+    place: prague
+    thread: west-germany
+    also: [czechoslovakia]
+    part_of: cal.1961-02-02.west-germany-2
+    c: Goetz answers that other states' releases do not compare, General Toussaint having kept up senseless resistance in Prague after May 8, 1945, and so caused countless deaths; he understands the human side, told his minister the wish three years ago, will put and support it again, and denies Prague ties release to diplomatic relations. The talk seemed to have some effect.
+    n: '[[w.aapd-1961]], no. 48, 198. Made public: [[w.aapd-1961]]. Names: Goetz, Toussaint.'
+    tags: [name:jiri-goetz, name:rudolf-toussaint]
   - id: cal.1961-02-03.immigration
     when: Feb. 3
     date: '1961-02-03'
@@ -2097,6 +2269,15 @@ entries:
   - id: cal.1961-02-03.indonesia-2
     when: Feb. 3
     date: '1961-02-03'
+    place: bonn
+    thread: indonesia
+    also: [laos, malaya]
+    c: 'Jansen tells the London and Washington embassies of Luns''s account of West New Guinea, which Duckwitz''s report from Kuala Lumpur confirms: Ghazali, of the Malayan Foreign Ministry, told him Jan. 30 his government holds the New Guinea crisis much more dangerous than Laos. The embassies are to advise moderation on Jakarta, without a formal démarche.'
+    n: '[[w.aapd-1961]], no. 32, 138 n.28. Made public: [[w.aapd-1961]]. To check: Jansen, Drahterlass Nr. 301, Feb. 3, 1961, on Luns''s account, B 130, Bd. 2097 (I A 1), PA/AA (cited by [[w.aapd-1961]], no. 32, 138 n.28). Names: Jansen, Luns, Ghazali, Duckwitz. Check: the place.'
+    tags: [name:josef-jansen, name:luns-joseph-m-a-h, name:muhammad-ghazali, name:duckwitz-georg-ferdinand]
+  - id: cal.1961-02-03.indonesia-3
+    when: Feb. 3
+    date: '1961-02-03'
     thread: indonesia
     c: Pauker's Rand paper "Indonesia's Drift Toward the Soviet Bloc" (D-8448) argues that Sukarno, anti-Western, sees a future as a world leader only as the Soviet bloc's spokesman, and believes Communism the wave of the future.
     n: 'Memorandum from Johnson to Rostow, [FRUS 1961–63, XXIII, doc. 154](https://history.state.gov/historicaldocuments/frus1961-63v23/d154) (n.1; the paper''s length 21, 65 or 42 pages, respectively). Made public: FRUS 1961–63, XXIII (1994). Names: Pauker, Sukarno. Check: the place.'
@@ -2118,6 +2299,15 @@ entries:
     c: The U.S. representative at NATO answers Hooper that the key factor is the areas the Communists seek to penetrate, and says the U.S. would not let a Soviet airline fly Moscow–New York–Havana; he names points needing clarification, among them consultation with NATO members before routes with intermediate stops, and transit rights under the Two Freedoms Agreement.
     n: 'Circular Airgram From the Department of State to the Embassy in France, [FRUS 1961–63, V, doc. 39](https://history.state.gov/historicaldocuments/frus1961-63v05/d39) (paras. 2, 7–9 and n.1 (Polto 1059, Feb. 3)) Made public: FRUS 1961–63, V (1998). To check: Polto 1059 (Central Files 611.6194/2–361, cited by FRUS 1961–63, V, doc. 39 n.1). See [[cal.1961-02-03.soviet-union-6]]. Names: Hooper. Check: the day; the place; who the representative is.'
     tags: [name:hooper-robin-william-john, ok:fields-place]
+  - id: cal.1961-02-03.west-germany
+    when: Feb. 3
+    date: '1961-02-03'
+    place: washington
+    thread: west-germany
+    also: [comecon]
+    c: 'Grewe reports the State Department follows Beitz''s Warsaw trips with great interest: Vedeler, head of its eastern European desk, says the new administration will go on helping the Poles toward independence, and any improvement of German-Polish relations is welcome.'
+    n: '[[w.aapd-1961]], no. 53, 218 n.10. Made public: [[w.aapd-1961]]. To check: Grewe, Drahtbericht Nr. 237, Feb. 3, 1961, VS-Bd. 2991 (705); B 150, Aktenkopien 1961, PA/AA (cited by [[w.aapd-1961]], no. 53, 218 n.10). Names: Grewe, Beitz, Vedeler.'
+    tags: [name:grewe-wilhelm, name:berthold-beitz, name:vedeler-harold-c]
   - id: cal.1961-02-04.defense
     when: Feb. 4–5
     date: '1961-02-04'
@@ -2671,6 +2861,24 @@ entries:
     c: Canup, by telegram, argues that his withdrawal would give Tshombe the impression that he had won a victory over the Consulate, and that the U.S. position would be stronger if he remained, at least for a time.
     n: 'Telegram from the Department of State to the Consulate in Elisabethville, [FRUS 1961–63, XX, doc. 31](https://history.state.gov/historicaldocuments/frus1961-63v20/d31) (Feb. 16, 1961, n.2: telegram 482 from Elisabethville) Made public: FRUS 1961–63, XX (1994). To check: telegram 482 from Elisabethville (cited by FRUS 1961–63, XX, doc. 31 n.2). See [[cal.1961-02-04.congo-6]]. Check: the day of telegram 482, between Feb. 4 and 7. Names: Canup, Tshombe.'
     tags: [name:canup-william-c, name:tshombe-moise]
+  - id: cal.1961-02-04.european-community
+    when: Feb. 4
+    date: '1961-02-04'
+    place: bonn
+    thread: european-community
+    also: [france, west-germany]
+    c: 'Carstens tells Brentano of the French draft communiqué for the heads of government, which Couve de Murville handed Blankenhorn: Adenauer finds the references to a confederation and a secretariat unacceptable and will propose a much weaker text. The French draft speaks of a political construction that might lead to a European confederation and of a study group.'
+    n: '[[w.aapd-1961]], no. 40, 164 n.15. Made public: [[w.aapd-1961]]. To check: Carstens to Brentano, Feb. 4, 1961, on the French draft communiqué, B 130, Bd. 8431 A, PA/AA (cited by [[w.aapd-1961]], no. 40, 164 n.15). Names: Carstens, Brentano, Couve de Murville, Blankenhorn, Adenauer. Check: the place.'
+    tags: [name:carstens-karl, name:brentano-heinrich-von, name:couve-de-murville-maurice, name:blankenhorn-herbert, name:adenauer-konrad]
+  - id: cal.1961-02-04.west-germany
+    when: Feb. 4
+    date: '1961-02-04'
+    place: copenhagen
+    thread: west-germany
+    also: [comecon, trade]
+    c: 'Berger passes on Dobrowolski''s answer: Warsaw will send Struś of its trade ministry to negotiate a multi-year trade agreement with Stalmann of the Agriculture Ministry, at Warsaw, not under the Foreign Office; present conditions are not ripe for a cultural agreement, though exchanges may go on; Dobrowolski calls his mission ended.'
+    n: '[[w.aapd-1961]], no. 53, 218-219 n.15. Made public: [[w.aapd-1961]]. To check: Berger, Drahtbericht Nr. 21 from Copenhagen, Feb. 4, 1961, B 2-VS, Bd. 319 A, PA/AA (cited by [[w.aapd-1961]], no. 53, 218 n.15). Names: Dobrowolski, Struś, Stalmann, Berger.'
+    tags: [name:stanis-aw-wincenty-dobrowolski, name:stanis-aw-strus, name:otto-stalmann, name:hans-berger]
   - id: cal.1961-02-05.china-leadership
     when: Feb. 5
     date: '1961-02-05'
@@ -2929,13 +3137,14 @@ entries:
     date: '1961-02-06'
     thread: economy-gold
     c: Special message on gold and the balance of payments deficit. The basic deficit about $1.5 billion in 1960, the over-all $3.8 billion; the gold reserve $17.5 billion.{1} "The United States official dollar price of gold can and will be maintained at $35 an ounce";{2} no exchange controls; the drawing rights in the Fund to be used "if and when appropriate"; the Treasury to study how the Fund may be strengthened.{3} It gives tasks to the Treasury, State, Defense, Commerce and Agriculture, the Bureau of the Budget and the Export-Import Bank, for export promotion, burden-sharing in defense and foreign aid, and restraints and incentives on foreign dollar investment.{4} In the GATT negotiations the United States will seek the fullest possible tariff reductions by other countries.{5}
-    n: 'Report from Dillon to Kennedy, [FRUS 1961–63, IX, doc. 3](https://history.state.gov/historicaldocuments/frus1961-63v09/d3) (the progress of the message''s measures). Memorandum from Rusk to Kennedy, [FRUS 1961–63, IX, doc. 208](https://history.state.gov/historicaldocuments/frus1961-63v09/d208) (the February 6 message). [FRUS 1961–63, IX, doc. 2](https://history.state.gov/historicaldocuments/frus1961-63v09/d2) (editorial note). Special Message to the Congress on Gold and the Balance of Payments Deficit, [1961 Pub. Papers 57](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=115) (Feb. 6, 1961). [[w.meltzer-history-of-the-federal]], 342 (the commitment to $35 renewed). To check: [[w.roosa-dollar-and-world-liquidity]]; [[w.solomon-international-monetary-system-1945]]; [[w.coombs-arena-of-international-finance]]; [[w.james-international-monetary-cooperation-since]]. See [[cal.1960-10-31.economy]]. Names: Kennedy.'
+    n: '[FRUS 1961–63, XIX, doc. 16](https://history.state.gov/historicaldocuments/frus1961-63v19/d16) (n.2). Report from Dillon to Kennedy, [FRUS 1961–63, IX, doc. 3](https://history.state.gov/historicaldocuments/frus1961-63v09/d3) (the progress of the message''s measures). Memorandum from Rusk to Kennedy, [FRUS 1961–63, IX, doc. 208](https://history.state.gov/historicaldocuments/frus1961-63v09/d208) (the February 6 message). [FRUS 1961–63, IX, doc. 2](https://history.state.gov/historicaldocuments/frus1961-63v09/d2) (editorial note). Special Message to the Congress on Gold and the Balance of Payments Deficit, [1961 Pub. Papers 57](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=115) (Feb. 6, 1961). [[w.meltzer-history-of-the-federal]], 342 (the commitment to $35 renewed); [[w.aapd-1961]], no. 53, 220 n.20. To check: [[w.roosa-dollar-and-world-liquidity]]; [[w.solomon-international-monetary-system-1945]]; [[w.coombs-arena-of-international-finance]]; [[w.james-international-monetary-cooperation-since]]. See [[cal.1960-10-31.economy]]. Names: Kennedy.'
     src:
       c: fc158fb6
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=115: 1, 2, 3'
         - 'w.meltzer-history-of-the-federal 342: 2'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v09/d2: 4'
+        - 'w.aapd-1961 no. 53, 220 n.20: 1, 2, 3, 4'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v09/d208: 5'
     tags: [name:kennedy-john-f, a:polity:us]
     time_range:
@@ -3783,13 +3992,102 @@ entries:
     c: 'Kohler to Parsons, by memorandum: the U.S. should again reiterate to the Indonesians its opposition to the use of force in settling international disputes, with specific reference to West New Guinea.'
     n: 'Memorandum from the Assistant Secretary of State for Far Eastern Affairs (Parsons) to the Deputy Under Secretary of State for Political Affairs (Hare), [FRUS 1961–63, XXIII, doc. 146](https://history.state.gov/historicaldocuments/frus1961-63v23/d146) (n.1: Kohler to Parsons, Feb. 6). Made public: FRUS 1961–63, XXIII (1994). To check: Kohler to Parsons, Feb. 6, 1961 (cited by FRUS 1961–63, XXIII, doc. 146 n.1; Department of State, Central Files, 656.9813/2–661). Names: Kohler, Parsons. Check: the memorandum''s text, from n.1 and Parsons''s reply only.'
     tags: [name:kohler-foy-d, name:parsons-j-graham]
+  - id: cal.1961-02-06.cuba-bay-of-pigs-6
+    when: Feb. 6
+    date: '1961-02-06'
+    thread: cuba-bay-of-pigs
+    c: Lemnitzer sends the DCI the Joint Chiefs' favorable evaluation of the strike plan, with suggestions.
+    n: '[FRUS 1961–63, X–XII, microfiche supp., doc. 259](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d259) (the CIA chronology). Made public: FRUS 1961–63, X–XII, microfiche supplement (1998). Names: Lemnitzer, Dulles.'
+    tags: [name:lemnitzer-lyman-l, name:dulles-allen-w]
+  - id: cal.1961-02-06.west-germany
+    when: Feb. 6
+    date: '1961-02-06'
+    place: bonn
+    thread: west-germany
+    also: [soviet-union, berlin-and-vienna]
+    follows:
+      - cal.1961-01-17.west-germany-2
+    c: 'Timoshchenko proposes to Carstens cultural talks in Bonn in late February, signature in Moscow; Carstens: German proposals not before the end of February, at latest Mar. 1. Timoshchenko: Berlin cannot be included directly or indirectly; both agree it should not be made a precondition.'
+    n: '[[w.aapd-1961]], no. 19, 81 n.12. Made public: [[w.aapd-1961]]. To check: Carstens''s memorandum of his talk with Timoshchenko, Feb. 6, 1961, B 130, Bd. 8509 A, PA/AA (cited by [[w.aapd-1961]], no. 19, 81 n.12). See [[cal.1961-01-17.west-germany]]. The order: after [[cal.1961-01-17.west-germany-2]], the later talk ([[w.aapd-1961]], no. 19, 81 n.12). Names: Timoshchenko, Carstens. Check: the place.'
+    tags: [name:andrei-mikhailovich-timoshchenko, name:carstens-karl]
+  - id: cal.1961-02-06.berlin-and-vienna
+    when: Feb. 6
+    date: '1961-02-06'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [west-germany, europe-and-the-alliance]
+    c: Northe asks Grewe's view on whether, in answering the American aide-mémoire and the like British and French notes, Bonn should again seek full part in all Berlin contingency planning. It takes full part in planning diplomatic steps against a separate Soviet-GDR treaty, stockpiling Berlin, an airlift and non-military countermeasures; it has been informed, though belatedly, of the general plan and convoy tests; it knows nothing of later planning, the military planning or the orders to Allied personnel.
+    n: '[[w.aapd-1961]], no. 36, 148-150. Made public: [[w.aapd-1961]]. Names: Northe, Grewe. Check: the place.'
+    tags: [name:heinrich-northe, name:grewe-wilhelm]
+  - id: cal.1961-02-06.berlin-and-vienna-2
+    when: Feb. 6
+    date: '1961-02-06'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [west-germany, europe-and-the-alliance]
+    follows:
+      - cal.1961-02-06.berlin-and-vienna
+    c: 'Northe: the three powers, under American leadership, are well prepared for a new Berlin crisis, a Soviet withdrawal or a separate treaty. Since full part is resisted, at least by Britain and France, Bonn should be content in military matters to be as fully informed as possible, and ask for a seat in the Washington ambassadors'' group coordinating the planning, to propose measures to secure civil access on the Bonn expert group''s report.'
+    n: '[[w.aapd-1961]], no. 36, 150-151. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-06.berlin-and-vienna]], one telegram, its order. Names: Northe.'
+    tags: [name:heinrich-northe]
+  - id: cal.1961-02-06.berlin-and-vienna-3
+    when: Feb. 6
+    date: '1961-02-06'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [west-germany]
+    follows:
+      - cal.1961-02-06.berlin-and-vienna-2
+    c: 'Northe on the proposed public statement and the "agent theory" ("solution C", set aside in 1959 and 1960): it may go beyond the theory, cannot be judged without the planned démarche, and strengthens Bonn''s April 1960 doubts about points 2 and 3 of the basic plan.'
+    n: '[[w.aapd-1961]], no. 36, 151-152. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-06.berlin-and-vienna-2]], one telegram, its order. Names: Northe.'
+    tags: [name:heinrich-northe]
+  - id: cal.1961-02-06.congo-17
+    when: Feb. 6
+    date: '1961-02-06'
+    place: brussels
+    thread: congo
+    also: [europe-and-the-alliance]
+    c: Wigny tells Oppler that the American government has given its new Congo plan not only to ambassadors of friendly Western European states but also to some Afro-Asian ones, against the principle of prior confidential consultation among NATO partners; it must decide whether to settle the African problem by agreement among the Atlantic allies or leave it to UN majorities.
+    n: '[[w.aapd-1961]], no. 44, 177 n.8. Made public: [[w.aapd-1961]]. To check: Oppler, Drahtbericht Nr. 34, Feb. 6, 1961, on Wigny''s words, B 130, Bd. 2289 A (I B 3), PA/AA (cited by [[w.aapd-1961]], no. 44, 177 n.8). Names: Wigny, Oppler.'
+    tags: [name:wigny-pierre, name:kurt-oppler]
+  - id: cal.1961-02-06.congo-18
+    when: Feb. 6
+    date: '1961-02-06'
+    place: washington
+    thread: congo
+    also: [united-nations]
+    c: 'Rusk at his press conference officially announces the new American Congo policy: wide UN powers, all Congolese forces under UN command with UN instructors, UN advisers in administration and economy, outside military and economic intervention barred through the Security Council, and a Kasavubu government on the broadest base, with politicians close to Lumumba. Grewe reports it on Feb. 7.'
+    n: '[[w.aapd-1961]], no. 44, 176 n.2. Made public: [[w.aapd-1961]]. To check: Grewe, Drahtbericht Nr. 252, Feb. 7, 1961, on Rusk''s press conference, B 130, Bd. 2187 A (I B 3), PA/AA (cited by [[w.aapd-1961]], no. 44, 176 n.2). Names: Rusk, Grewe, Kasavubu, Lumumba.'
+    tags: [name:rusk-dean, name:grewe-wilhelm, name:kasavubu-joseph, name:lumumba-patrice]
+  - id: cal.1961-02-06.europe-and-the-alliance-4
+    when: Feb. 6
+    date: '1961-02-06'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [britain, west-germany]
+    follows:
+      - cal.1961-01-25.europe-and-the-alliance-9
+    c: Etzdorf informs the London and Washington embassies of the British memorandum of Jan. 25 on NATO strategy and nuclear weapons.
+    n: '[[w.aapd-1961]], no. 45, 183 n.14. Made public: [[w.aapd-1961]]. To check: Etzdorf, Drahterlass Nr. 323, Feb. 6, 1961, to London and Washington, B 130, Bd. 1995 A (201), PA/AA (cited by [[w.aapd-1961]], no. 45, 183 n.14). The order: after [[cal.1961-01-25.europe-and-the-alliance-9]], it reports it. Names: Etzdorf. Check: the place.'
+    tags: [name:hasse-von-etzdorf]
+  - id: cal.1961-02-06.west-germany-2
+    when: Feb. 6
+    date: '1961-02-06'
+    place: bonn
+    thread: west-germany
+    also: [soviet-union, trade]
+    follows:
+      - cal.1961-01-24.west-germany-2
+    c: Carstens tells Timoshchenko of the government's consent to the 1962 industrial exhibition in Moscow.
+    n: '[[w.aapd-1961]], no. 54, 226 n.10. Made public: [[w.aapd-1961]]. To check: Carstens''s note of Feb. 6, 1961 of his talk with Timoshchenko, B 2 (Büro Staatssekretär), Bd. 85, PA/AA (cited by [[w.aapd-1961]], no. 54, 226 n.10). See [[cal.1961-02-06.west-germany]]. The order: after [[cal.1961-01-24.west-germany-2]], it conveys that consent. Names: Carstens, Timoshchenko. Check: the place.'
+    tags: [name:carstens-karl, name:andrei-mikhailovich-timoshchenko]
   - id: cal.1961-02-07.king
     when: Feb. 7
     date: '1961-02-07'
     thread: king
     also: [intelligence]
     c: 'The FBI''s first notice of King.{1} *The Nation*''s issue of Feb. 4 prints his "Equality Now": "If, for instance, the law-enforcement personnel in the FBI were integrated, many persons who now defy federal law might come under restraints."{2} M. A. Jones to DeLoach: not to "call his hand," as he "obviously would only welcome any controversy or resulting publicity."{3}'
-    n: '[[w.branch-parting-the-waters]], 403–04. Made public: Check. To check: [[w.garrow-fbi-and-martin-luther]]; [[w.king-equality-now]], 91 (cited by [[w.branch-parting-the-waters]], 404 n.1); M. A. Jones to DeLoach, Feb. 7, 1961 (cited in Garrow, The FBI and Martin Luther King, Jr., 24) (cited by [[w.branch-parting-the-waters]], 404 n.2). Names: Martin Luther King, DeLoach.'
+    n: '[[w.branch-parting-the-waters]], 403–04; [[w.report-of-the-department]], 164. Made public: Check. To check: [[w.garrow-fbi-and-martin-luther]]; [[w.king-equality-now]], 91 (cited by [[w.branch-parting-the-waters]], 404 n.1); M. A. Jones to DeLoach, Feb. 7, 1961 (cited in Garrow, The FBI and Martin Luther King, Jr., 24) (cited by [[w.branch-parting-the-waters]], 404 n.2). Names: Martin Luther King, DeLoach.'
     src:
       c: 76f36baa
       rows:
@@ -3797,6 +4095,7 @@ entries:
         - 'via w.branch-parting-the-waters 404 n.1: 2'
         - 'via w.branch-parting-the-waters 404 n.2: 3'
         - 'via w.branch-parting-the-waters 404 n.2b: 3'
+        - 'w.report-of-the-department 164: 1, 2, 3'
     tags: [name:king-martin-luther-jr, name:deloach-cartha]
   - id: cal.1961-02-07.cuba
     when: Feb. 7
@@ -3805,7 +4104,7 @@ entries:
     place: washington
     thread: cuba-bay-of-pigs
     c: 'Mann''s office, 10 a.m. to 1 p.m., Berle in the chair, with Bissell, Barnes, King, Gray, Goodwin and others. A blockade set aside.{1} No Americans to land; a few contract fliers in the strike. Gray: the force could hold six days and reach the mountains. Mann: once it lands the United States is committed, "would have to underwrite the success of the venture."{2} Berle has thought considerably of a naval blockade of Cuba as a weapon against Castro; Haydn Williams of Defense reports it physically feasible but, to be effective, requiring the stopping, boarding and searching of all vessels bound for Cuba whatever their flag, and thinks the Soviet Government would take such treatment of its vessels as an act of war.{3}'
-    n: 'Editorial Note, [FRUS 1961–63, V, doc. 24](https://history.state.gov/historicaldocuments/frus1961-63v05/d24) (Berle on a naval blockade; Haydn Williams for Defense). [FRUS 1961–63, X, doc. 38](https://history.state.gov/historicaldocuments/frus1961-63v10/d38). Made public: FRUS 1961–63, X (1997). [[w.jones-bay-of-pigs]], 52 (the contract pilots; Mann). See [[cal.1961-01-28.cuba]]. Names: Mann, Berle, Bissell, Barnes, David Gray, Goodwin, Haydn Williams.'
+    n: '[FRUS 1961–63, X–XII, microfiche supp., doc. 259](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d259) (the CIA chronology). Editorial Note, [FRUS 1961–63, V, doc. 24](https://history.state.gov/historicaldocuments/frus1961-63v05/d24) (Berle on a naval blockade; Haydn Williams for Defense). [FRUS 1961–63, X, doc. 38](https://history.state.gov/historicaldocuments/frus1961-63v10/d38). Made public: FRUS 1961–63, X (1997). [[w.jones-bay-of-pigs]], 52 (the contract pilots; Mann). See [[cal.1961-01-28.cuba]]. Names: Mann, Berle, Bissell, Barnes, David Gray, Goodwin, Haydn Williams.'
     src:
       c: 1ae94a89
       rows:
@@ -4658,15 +4957,16 @@ entries:
     place: washington
     thread: defense
     also: [desegregation-schools]
-    c: 'News conference, the third.{1} The missile gap: the studies not complete, "it would be premature to reach a judgment as to whether there is a gap or not a gap." New Orleans: "all students should be given the opportunity to attend public schools regardless of their race"; what to do there "a matter which we are carefully considering."{2} He expects the Defense studies to be completed by Feb. 20.{3}'
-    n: 'The President''s News Conference of February 8, 1961, [1961 Pub. Papers 66](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=124). [[w.reeves-president-kennedy]], 59, 61; [[w.jackson-allen-welsh-dulles-vol-5]], 124–125. To check: Kennedy to Bundy, Feb. 8, 1961, President''s Office Files, box 62, Kennedy Library (cited by [[w.reeves-president-kennedy]], 59). See [[cal.1961-02-06.defense]]. Names: Kennedy.'
+    c: 'News conference, the third.{1} The missile gap: the studies not complete, "it would be premature to reach a judgment as to whether there is a gap or not a gap." New Orleans: "all students should be given the opportunity to attend public schools regardless of their race"; what to do there "a matter which we are carefully considering."{2} He expects the Defense studies to be completed by Feb. 20.{3} Kennedy calls the German proposals of Feb. 2 on the payments balance not adequate to the problem.{4}'
+    n: 'The President''s News Conference of February 8, 1961, [1961 Pub. Papers 66](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=124). [[w.reeves-president-kennedy]], 59, 61; [[w.jackson-allen-welsh-dulles-vol-5]], 124–125; [[w.aapd-1961]], no. 53, 221 n.24. To check: Kennedy to Bundy, Feb. 8, 1961, President''s Office Files, box 62, Kennedy Library (cited by [[w.reeves-president-kennedy]], 59). See [[cal.1961-02-06.defense]]. Names: Kennedy.'
     src:
-      c: bc544da6
+      c: 7fafc76f
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=124: 1, 2'
         - 'w.reeves-president-kennedy 59, 61: 1, 2'
         - 'via w.reeves-president-kennedy 59 n.could-you-let-me-know: 1'
         - 'w.jackson-allen-welsh-dulles-vol-5 124–125: 3'
+        - 'w.aapd-1961 no. 53, 221 n.24: 4'
     tags: [name:kennedy-john-f, a:place:new-orleans]
   - id: cal.1961-02-08.civil-rights-the-executive
     when: Feb. 8
@@ -4994,8 +5294,13 @@ entries:
     place: bonn
     thread: west-germany
     also: [europe-and-the-alliance]
-    c: 'Dowling gives the President''s message to Adenauer, who interrupts a Cabinet meeting to see him: he appreciates it and stresses that without vigorous American leadership all else would fail, "no matter how well conceived or carried out."'
-    n: 'Telegram from the Department of State to the Embassy in Germany, [FRUS 1961–63, XIII, doc. 94](https://history.state.gov/historicaldocuments/frus1961-63v13/d94) (n.3: telegram 1214 from Bonn, Feb. 8). Made public: FRUS 1961–63, XIII (1994). See [[cal.1961-02-07.europe-and-the-alliance-federal-republic]]. Names: Dowling, Adenauer, Kennedy. Check: the day of the call, reported Feb. 8; the hour.'
+    c: 'Dowling gives the President''s message to Adenauer, who interrupts a Cabinet meeting to see him: he appreciates it and stresses that without vigorous American leadership all else would fail, "no matter how well conceived or carried out."{1} The message, on better military and non-military cooperation in NATO, is put in writing for simplicity''s sake.{2}'
+    n: 'Telegram from the Department of State to the Embassy in Germany, [FRUS 1961–63, XIII, doc. 94](https://history.state.gov/historicaldocuments/frus1961-63v13/d94) (n.3: telegram 1214 from Bonn, Feb. 8). [[w.aapd-1961]], no. 53, 216 n.3. Made public: FRUS 1961–63, XIII (1994). See [[cal.1961-02-07.europe-and-the-alliance-federal-republic]]. Names: Dowling, Adenauer, Kennedy. Check: the day of the call, reported Feb. 8; the hour.'
+    src:
+      c: 9cdf244b
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d94: 1'
+        - 'w.aapd-1961 no. 53, 216 n.3: 2'
     tags: [name:dowling-walter-c, name:adenauer-konrad, name:kennedy-john-f]
   - id: cal.1961-02-08.yugoslavia
     when: Feb. 8
@@ -5284,6 +5589,32 @@ entries:
     c: 'Engers sends Hammarskjöld Hunt''s memo on the Lao administration: the report of a Canadian expert, it ties in "very much" with Hammarskjöld''s position paper.'
     n: 'Engers to the Secretary-General, routing slip, Feb. 8, 1961 ("8.II.61"), [file p. 3](https://weburn.kb.se/handskrifter/559/004351559,7000017.pdf#page=3) (Hammarskjöld papers, Royal Library, Stockholm). See [[cal.1961-02-01.laos-5]]. Names: Engers, Hammarskjöld, Hunt.'
     tags: [name:j-f-engers, name:hammarskjold-dag, name:l-a-c-o-hunt]
+  - id: cal.1961-02-08.congo-2
+    when: Feb. 8
+    date: '1961-02-08'
+    place: bonn
+    thread: congo
+    also: [west-germany, united-nations]
+    c: 'Etzdorf to the NATO mission: the West should not interfere and should back the UN more firmly; a collapse of the action would play into Soviet hands; a constructive solution needs the approval of most Afro-Asian states.'
+    n: '[[w.aapd-1961]], no. 12, 50 n.11. Made public: [[w.aapd-1961]]. To check: Etzdorf, Drahterlass Nr. 118 to the NATO mission, Feb. 8, 1961, VS-Bd. 2183 (I B 3), PA/AA (cited by [[w.aapd-1961]], no. 12, 50 n.11). Names: von Etzdorf. Check: the place.'
+    tags: [name:hasse-von-etzdorf]
+  - id: cal.1961-02-08.european-community
+    when: Feb. 8
+    date: '1961-02-08'
+    place: bonn
+    thread: european-community
+    also: [france, west-germany]
+    c: 'Carstens sends Blankenhorn the communiqué draft Adenauer approved: the economic union, whose goal is political union, and the heads'' intention to tie their states in other fields to bring that nearer.'
+    n: '[[w.aapd-1961]], no. 40, 165 n.17. Made public: [[w.aapd-1961]]. To check: Carstens, Drahterlass Nr. 71, Feb. 8, 1961, to Blankenhorn, B 2 (Büro Staatssekretär), Bd. 284, PA/AA (cited by [[w.aapd-1961]], no. 40, 165 n.17). Names: Carstens, Blankenhorn, Adenauer. Check: the place.'
+    tags: [name:carstens-karl, name:blankenhorn-herbert, name:adenauer-konrad]
+  - id: cal.1961-02-08.europe-and-the-alliance
+    when: By Feb. 8
+    date: '1961-02-08'
+    place: paris
+    thread: europe-and-the-alliance
+    c: Spaak circulates two memoranda, on the conclusions of the Council's Jan. 26 sitting with SHAPE and on questions raised by the American concept of a multilateral NATO nuclear force.
+    n: '[[w.aapd-1961]], no. 45, 181 n.3. Made public: [[w.aapd-1961]]. To check: Spaak''s two memoranda (TYP (61) 2 and 3), sent with a report of Feb. 8, 1961, B 130, Bd. 1995 A (201), PA/AA (cited by [[w.aapd-1961]], no. 45, 181 n.3). Names: Spaak. Check: the day.'
+    tags: [name:spaak-paul-henri]
   - id: cal.1961-02-09.medicare
     when: Feb. 9
     date: '1961-02-09'
@@ -5969,8 +6300,13 @@ entries:
     place: washington
     thread: cuba-bay-of-pigs
     also: [latin-america]
-    c: The CIA prepares a paper on the danger that a number of countries will go over the watershed if the Cuban operation is abandoned, for Rusk.
-    n: 'Memorandum from the Chairman of the Task Force on Latin America (Berle) to Secretary of State Rusk, [FRUS 1961–63, X, doc. 41](https://history.state.gov/historicaldocuments/frus1961-63v10/d41) (Berle: "are preparing and sending over"). Made public: FRUS 1961–63, X (1997). See [[cal.1961-02-08.cuba]]. Check: the day; the paper.'
+    c: The CIA prepares a paper on the danger that a number of countries will go over the watershed if the Cuban operation is abandoned, for Rusk.{1} It gives Berle at his request a paper on the bad effects of disbanding the strike force, and Bundy one on air and sea infiltration instead; Bundy says the President's decision will be delayed.{2}
+    n: '[FRUS 1961–63, X–XII, microfiche supp., doc. 259](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d259) (the CIA chronology). Memorandum from the Chairman of the Task Force on Latin America (Berle) to Secretary of State Rusk, [FRUS 1961–63, X, doc. 41](https://history.state.gov/historicaldocuments/frus1961-63v10/d41) (Berle: "are preparing and sending over"). Made public: FRUS 1961–63, X (1997). See [[cal.1961-02-08.cuba]]. Check: the day; the paper.'
+    src:
+      c: 2ec6f4c3
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d41: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d259: 2'
   - id: cal.1961-02-09.congo-4
     when: Feb. 9
     date: '1961-02-09'
@@ -6038,12 +6374,13 @@ entries:
     date: '1961-02-09'
     thread: congo
     c: Kasavubu establishes a new provisional government, with Ileo as Prime Minister.{1} He ends the functions of the Council of Commissioners-General.{2}
-    n: '[Report of the United Nations Conciliation Commission for the Congo, UN doc. A/4711 (Mar. 20, 1961), par. 35, p. 13](https://documents.un.org/api/symbol/access?s=A/4711&l=en&t=pdf). Telegram from the Mission to the United Nations to the Department of State, [FRUS 1961–63, XX, doc. 26](https://history.state.gov/historicaldocuments/frus1961-63v20/d26) (n.4: "On February 9, Kasavubu had established a new provisional government with Ileo as Prime Minister"). Made public: FRUS 1961–63, XX (1994). Names: Kasavubu, Ileo. Check: the place and the form of the act.'
+    n: '[Report of the United Nations Conciliation Commission for the Congo, UN doc. A/4711 (Mar. 20, 1961), par. 35, p. 13](https://documents.un.org/api/symbol/access?s=A/4711&l=en&t=pdf). Telegram from the Mission to the United Nations to the Department of State, [FRUS 1961–63, XX, doc. 26](https://history.state.gov/historicaldocuments/frus1961-63v20/d26) (n.4: "On February 9, Kasavubu had established a new provisional government with Ileo as Prime Minister"). [[w.aapd-1961]], no. 44, 178 n.9. Made public: FRUS 1961–63, XX (1994). Names: Kasavubu, Ileo. Check: the place and the form of the act.'
     src:
       c: 3e3083e2
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v20/d26: 1'
         - 'https://documents.un.org/api/symbol/access?s=A/4711&l=en&t=pdf: 2'
+        - 'w.aapd-1961 no. 44, 178 n.9: 1, 2'
     tags: [name:kasavubu-joseph, name:ileo-joseph]
   - id: cal.1961-02-09.foreign-aid
     when: Feb. 9
@@ -6080,6 +6417,276 @@ entries:
     c: Albert Kalonji's representatives at Brazzaville tell a CIA staff agent from Léopoldville that Lumumba was executed.
     n: 'Memorandum Prepared in the Central Intelligence Agency, [FRUS 1961–63, XX, doc. 44](https://history.state.gov/historicaldocuments/frus1961-63v20/d44) (para. b) Made public: FRUS 1961–63, XX (1994). See [[cal.1961-03-07.congo-lumumba-2]]; [[cal.1961-02-09.congo-lumumba-3]]. Names: Kalonji, Lumumba. Check: whether the same report as [[cal.1961-02-09.congo-lumumba-3]] (telegram 0797); the place and the staff agent.'
     tags: [name:kalonji-albert, name:lumumba-patrice]
+  - id: cal.1961-02-09.congo-3
+    when: Feb. 9
+    date: '1961-02-09'
+    place: bonn
+    thread: congo
+    also: [united-nations]
+    c: 'The Foreign Office''s Congo desk: Dayal holds Lumumba still the lawful head of government on a vote of parliament; Kasavubu therefore has blocked the UN conciliation committee and demands Dayal''s replacement, which Hammarskjöld refuses.'
+    n: '[[w.aapd-1961]], no. 12, 49 n.9. Made public: [[w.aapd-1961]]. Names: Dayal, Lumumba, Kasavubu, Hammarskjöld. Check: the place.'
+    tags: [name:dayal-rajeshwar, name:lumumba-patrice, name:kasavubu-joseph, name:hammarskjold-dag]
+  - id: cal.1961-02-09.france
+    when: Feb. 9
+    date: '1961-02-09'
+    time: 1961-02-09T15:00Z
+    place: paris
+    thread: france
+    also: [west-germany, europe-and-the-alliance]
+    c: 'Adenauer and de Gaulle talk at the Élysée at 4 p.m., Jean Meyer interpreting for the French. Adenauer: nothing has changed on the communist side; the great western event is the change of American government; he does not know Kennedy, is well impressed by his words, but expects a hard time at home and abroad and "many prima donnas" around him. De Gaulle does not know Kennedy either, but knows the prima donnas.'
+    n: '[[w.aapd-1961]], no. 40, 161 and n.1-2. Made public: [[w.aapd-1961]]. Names: Adenauer, de Gaulle, Meyer, Kennedy.'
+    tags: [name:adenauer-konrad, name:de-gaulle-charles, name:jean-meyer, name:kennedy-john-f]
+    time_zone: Europe/Paris
+  - id: cal.1961-02-09.europe-and-the-alliance
+    when: Feb. 9
+    date: '1961-02-09'
+    place: paris
+    thread: europe-and-the-alliance
+    also: [france, west-germany]
+    part_of: cal.1961-02-09.france
+    c: 'Adenauer: Kennedy''s press conference came out firmly for NATO; the new NATO ambassador seems good for the West, and Acheson, set to advise him on reorganization, matters in deeds; if Acheson acts on his views of the last German-American meeting NATO will leave its stagnation, which the European questions share, so he welcomes de Gaulle''s invitation to the five.'
+    n: '[[w.aapd-1961]], no. 40, 161-162. Made public: [[w.aapd-1961]]. Names: Adenauer, Kennedy, Acheson, Finletter, de Gaulle.'
+    tags: [name:adenauer-konrad, name:kennedy-john-f, name:acheson-dean-g, name:finletter-thomas-k, name:de-gaulle-charles]
+  - id: cal.1961-02-09.france-2
+    when: Feb. 9
+    date: '1961-02-09'
+    place: paris
+    thread: france
+    also: [europe-and-the-alliance]
+    follows:
+      - cal.1961-02-09.europe-and-the-alliance
+    part_of: cal.1961-02-09.france
+    c: 'De Gaulle on America: the home situation will push it toward coexistence with Russia, at great cost if need be, given its financial and economic troubles, and may weigh on Europe; it professes NATO, but engaged in Africa, Asia, the Caribbean and South America it will find Europe less interesting. Kennedy is well-meaning and no isolationist, but his attitude to Europe, above all in material help, will change fast; if so, Europe must be ready.'
+    n: '[[w.aapd-1961]], no. 40, 162. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-09.europe-and-the-alliance]], the printed order alone ([[w.aapd-1961]], no. 40, 162). Names: de Gaulle, Kennedy.'
+    tags: [name:de-gaulle-charles, name:kennedy-john-f]
+  - id: cal.1961-02-09.france-3
+    when: Feb. 9
+    date: '1961-02-09'
+    place: paris
+    thread: france
+    also: [europe-and-the-alliance, africa-algeria-morocco]
+    follows:
+      - cal.1961-02-09.france-2
+    part_of: cal.1961-02-09.france
+    c: Adenauer has watched American home developments with growing worry for years, social, administrative and educational more than economic, and the race question; the Russians know Kennedy's task and hope to tire the United States; if they do, they grow stronger and Western Europe is first. He hopes de Gaulle solves Algeria so as to act more freely; one must force oneself to optimism.
+    n: '[[w.aapd-1961]], no. 40, 162-163. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-09.france-2]], the printed order alone ([[w.aapd-1961]], no. 40, 162). Names: Adenauer, Kennedy, de Gaulle.'
+    tags: [name:adenauer-konrad, name:kennedy-john-f, name:de-gaulle-charles]
+  - id: cal.1961-02-09.european-community
+    when: Feb. 9
+    date: '1961-02-09'
+    place: paris
+    thread: european-community
+    also: [france, europe-and-the-alliance]
+    follows:
+      - cal.1961-02-09.france-3
+    part_of: cal.1961-02-09.france
+    c: 'De Gaulle: America is not finished, but Europe can now stand on its own feet and strengthen it; this is perhaps the last chance, given America''s home situation and the Soviet threat, to decide to organize; split, Europe will always depend on an America that cannot and may one day not want to support it. Adenauer: they agree wholly on the important points; he welcomes the invitation, and each country might send three or four of its best heads to a meeting on what Europe should do.'
+    n: '[[w.aapd-1961]], no. 40, 163. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-09.france-3]], the printed order alone ([[w.aapd-1961]], no. 40, 163). Names: de Gaulle, Adenauer.'
+    tags: [name:de-gaulle-charles, name:adenauer-konrad]
+  - id: cal.1961-02-09.european-community-2
+    when: Feb. 9
+    date: '1961-02-09'
+    place: paris
+    thread: european-community
+    also: [france]
+    follows:
+      - cal.1961-02-09.european-community
+    part_of: cal.1961-02-09.france
+    c: 'De Gaulle prefers a referendum, as he said at Rambouillet, to talks of persons without responsibility; the EEC will take ten years and will hardly live long without political steps: centrifugal forces among the Six, and in the German government itself, would dissolve it, and France and Germany could do without it, so the historic chance would be lost.'
+    n: '[[w.aapd-1961]], no. 40, 163-164. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-09.european-community]], the printed order alone ([[w.aapd-1961]], no. 40, 163). Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
+  - id: cal.1961-02-09.european-community-3
+    when: Feb. 9
+    date: '1961-02-09'
+    place: paris
+    thread: european-community
+    also: [france, europe-and-the-alliance]
+    follows:
+      - cal.1961-02-09.european-community-2
+    part_of: cal.1961-02-09.france
+    c: Adenauer knows Couve de Murville's draft communiqué with its commission of government representatives; he would have some wise political minds give their views first, the other Six having to act closely with parliament, and contact with the public suffering if officials alone did it; he distrusts bureaucracy. "Confederation" in the draft could be misunderstood.
+    n: '[[w.aapd-1961]], no. 40, 164-165. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-09.european-community-2]], the printed order alone ([[w.aapd-1961]], no. 40, 164). Names: Adenauer, Couve de Murville.'
+    tags: [name:adenauer-konrad, name:couve-de-murville-maurice]
+  - id: cal.1961-02-09.european-community-4
+    when: Feb. 9
+    date: '1961-02-09'
+    place: paris
+    thread: european-community
+    also: [france, west-germany]
+    follows:
+      - cal.1961-02-09.european-community-3
+    part_of: cal.1961-02-09.france
+    c: 'On Adenauer''s remark that he surely meant Erhard by the centrifugal forces, de Gaulle voices great respect for Erhard: he only stated facts, and some German business circles look beyond the Six, so the EEC needs political extension. Politicians may be involved, but he proposes only the start of organized cooperation; if nothing is done he fears the worst for Europe, above all for Germany and France, whose joint course is the core.{1} Adenauer would not disturb America now, lest Europe seem to be providing against its tiring, but something must be done; his politicians spring partly from distrust of officials left alone.{2}'
+    n: '[[w.aapd-1961]], no. 40, 165. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-09.european-community-3]], the printed order alone ([[w.aapd-1961]], no. 40, 165). Names: de Gaulle, Erhard, Adenauer.'
+    src:
+      c: b05e2715
+      rows:
+        - 'w.aapd-1961 no. 40, 165: 1, 2'
+    tags: [name:de-gaulle-charles, name:erhard-ludwig, name:adenauer-konrad]
+  - id: cal.1961-02-09.european-community-5
+    when: Feb. 9
+    date: '1961-02-09'
+    place: paris
+    thread: european-community
+    also: [france, europe-and-the-alliance, west-germany]
+    follows:
+      - cal.1961-02-09.european-community-4
+    part_of: cal.1961-02-09.france
+    c: 'De Gaulle: the coal and steel community and Euratom are no confederation; "organized cooperation" may replace the word. He would start with regular meetings of heads of government, foreign, farm, education and information ministers, with a commission preparing them; defence ministers left out so as not to disturb Acheson and Kennedy; next meeting in Bonn in early May if agreed next day; it can be dropped if useless; it must rest on a strong unity of France and Germany and of the two men. Adenauer agrees.'
+    n: '[[w.aapd-1961]], no. 40, 166. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-09.european-community-4]], the printed order alone ([[w.aapd-1961]], no. 40, 166). Names: de Gaulle, Adenauer, Acheson, Kennedy.'
+    tags: [name:de-gaulle-charles, name:adenauer-konrad, name:acheson-dean-g, name:kennedy-john-f]
+  - id: cal.1961-02-09.congo-12
+    when: Feb. 9
+    date: '1961-02-09'
+    place: paris
+    thread: congo
+    also: [europe-and-the-alliance, united-nations]
+    c: 'The NATO Council debates the Congo. Burgess opens: the worsening, the Security Council debate and Hammarskjöld''s idea of neutralizing the armed forces made Washington consult at once; all aid to the Congo must go through the UN to keep third states out, and the UN action, less successful than hoped, is the only way to prevent an East-West clash and must be widened. His principles: a broad government so Kasavubu can be recognized, a new mandate to neutralize and control all armed forces and train the Congolese troops (this not meaning their disarming), better civil help. How to get the mandate is not yet settled.'
+    n: '[[w.aapd-1961]], no. 44, 176-177. Made public: [[w.aapd-1961]]. Names: Burgess, Hammarskjöld, Kasavubu.'
+    tags: [name:burgess-w-randolph, name:hammarskjold-dag, name:kasavubu-joseph]
+  - id: cal.1961-02-09.congo-13
+    when: Feb. 9
+    date: '1961-02-09'
+    place: paris
+    thread: congo
+    also: [europe-and-the-alliance]
+    part_of: cal.1961-02-09.congo-12
+    c: 'De Staercke, for Belgium, sharply: Burgess''s statement comes eight days late and is less detailed than the bilateral talks; Washington consulted allies, neutrals and foes alike, so the West stands divided and Moscow is pleased by the precedent of secret two-power talks. UN action is necessary but must suit the West; Kasavubu, the one lawful authority, must broaden his government and come to terms with Tshombe, and could never agree to have his troops neutralized.'
+    n: '[[w.aapd-1961]], no. 44, 177-178. Made public: [[w.aapd-1961]]. Names: de Staercke, Burgess, Kasavubu, Tshombe.'
+    tags: [name:de-staercke-andre-marie, name:burgess-w-randolph, name:kasavubu-joseph, name:tshombe-moise]
+  - id: cal.1961-02-09.congo-14
+    when: Feb. 9
+    date: '1961-02-09'
+    place: paris
+    thread: congo
+    also: [europe-and-the-alliance, france, united-nations]
+    follows:
+      - cal.1961-02-09.congo-13
+    part_of: cal.1961-02-09.congo-12
+    c: De Leusse, for France, objects that the allies were consulted at the same time as the Casablanca states; the East-West conflict must not be fought out in the Congo; the UN must support Kasavubu, not replace him or take over army and administration, and neutralization would need force and make a UN neocolonialism. Portugal supports Belgium and France.
+    n: '[[w.aapd-1961]], no. 44, 178-179. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-09.congo-13]], the printed order alone ([[w.aapd-1961]], no. 44, 178). Names: de Leusse, de Faria, Kasavubu.'
+    tags: [name:pierre-de-leusse, name:antonio-de-faria, name:kasavubu-joseph]
+  - id: cal.1961-02-09.congo-15
+    when: Feb. 9
+    date: '1961-02-09'
+    place: paris
+    thread: congo
+    also: [europe-and-the-alliance]
+    follows:
+      - cal.1961-02-09.congo-14
+    part_of: cal.1961-02-09.congo-12
+    c: Stikker finds the American starting point right but the methods doubtful, asking whether the army can be neutralized against Kasavubu, whether a constructive policy is possible with Lumumba and whether the West would bind its hands while Moscow keeps its own; Mason defends the plan as flexible and a whole, Washington having had to move fast; Léger, Alessandrini and Boyesen agree in principle, Alessandrini that Kasavubu's is not the only de facto government and only the UN can reach a balance, Boyesen for more UN civil work and doubting neutralization.
+    n: '[[w.aapd-1961]], no. 44, 179. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-09.congo-14]], the printed order alone ([[w.aapd-1961]], no. 44, 179). Names: Lumumba, Stikker, Mason, Léger, Alessandrini, Boyesen, Kasavubu.'
+    tags: [name:stikker-dirk-u, name:paul-mason, name:jules-leger, name:alessandrini-adolfo, name:jens-m-boyesen, name:kasavubu-joseph, name:lumumba-patrice]
+  - id: cal.1961-02-09.europe-and-the-alliance-2
+    when: Feb. 9
+    date: '1961-02-09'
+    place: paris
+    thread: europe-and-the-alliance
+    also: [congo]
+    follows:
+      - cal.1961-02-09.congo-15
+    part_of: cal.1961-02-09.congo-12
+    c: 'Belgium, Canada, Italy and Turkey call political consultation on the Congo insufficient and ask more work of the Africa committee. Spaak sharply criticizes American consultation: Belgium itself neglected it before June 30, 1960; a standing Africa committee is indispensable; letting the UN make a government and run the Congo sets a dangerous precedent; need a government have parliament''s confidence when all deputies are venal; the West has no interest in asking Lumumba''s release and should have his backers free their own political prisoners first; an American-Soviet settlement that France and perhaps Britain could not accept would throw NATO into a Suez-like crisis, which only full consultation can prevent.'
+    n: '[[w.aapd-1961]], no. 44, 179-180. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-09.congo-15]], the printed order alone ([[w.aapd-1961]], no. 44, 179). Names: Spaak, Birgi.'
+    tags: [name:spaak-paul-henri, name:birgi-m-nuri]
+  - id: cal.1961-02-09.congo-16
+    when: Feb. 9
+    date: '1961-02-09'
+    place: leopoldville
+    thread: congo
+    c: Jovy, at Léopoldville, reports unrest and anger among pro-Western politicians at the American proposals; the army is on highest alert; Mobutu has left for Équateur with 400 soldiers and much materiel, to keep them from the UN or force a military decision in Orientale; Tshombe announced at Élisabethville that he will arm the Katangan people and resist to the last man.
+    n: '[[w.aapd-1961]], no. 44, 178 n.10. Made public: [[w.aapd-1961]]. To check: Jovy, Drahtbericht Nr. 52 from Léopoldville, Feb. 9, 1961, B 34 (Referat 307), Bd. 160, PA/AA (cited by [[w.aapd-1961]], no. 44, 178 n.10). Names: Jovy, Mobutu, Tshombe.'
+    tags: [name:michael-jovy, name:mobutu-joseph-d, name:tshombe-moise]
+  - id: cal.1961-02-09.europe-and-the-alliance-3
+    when: Feb. 9
+    date: '1961-02-09'
+    place: paris
+    thread: europe-and-the-alliance
+    c: The NATO ambassadors, the afternoon, discuss long-term military planning on the British defence minister's memorandum and Spaak's two. Burgess has no instructions whether SACEUR's and SACLANT's missile demands for 1962-66 include those offered under Herter's plan. The British ambassador, Mason, holds that control of nuclear use cannot be parted from strategy, so Norstad should not yet be asked for guidelines; none objects, and Spaak puts the matter off.
+    n: '[[w.aapd-1961]], no. 45, 181-182. Made public: [[w.aapd-1961]]. Names: Burgess, Mason, Spaak, Norstad, Herter.'
+    tags: [name:burgess-w-randolph, name:paul-mason, name:spaak-paul-henri, name:norstad-lauris, name:herter-christian-a]
+    time_range:
+      - 1961-02-09T11:00Z
+      - 1961-02-09T17:00Z
+    time_band: afternoon
+    time_zone: Europe/Paris
+  - id: cal.1961-02-09.europe-and-the-alliance-4
+    when: Feb. 9
+    date: '1961-02-09'
+    place: paris
+    thread: europe-and-the-alliance
+    also: [defense]
+    part_of: cal.1961-02-09.europe-and-the-alliance-3
+    c: 'Asked by Stikker and de Leusse how use of nuclear weapons is decided, Burgess: every commander needs the President''s release and order, a specific order, no general authority. Spaak: release of warheads for NATO commanders is also the President''s, and who orders use and how the Council comes in needs settling. De Staercke, citing General Power, asks for the American list of situations calling for Strategic Air Command''s use; Spaak and Léger think it unlikely to be given, Léger holding that in a multilateral decision political considerations weigh far more than military.'
+    n: '[[w.aapd-1961]], no. 45, 182. Made public: [[w.aapd-1961]]. Names: Burgess, Stikker, de Leusse, Spaak, de Staercke, Power, Léger.'
+    tags: [name:burgess-w-randolph, name:stikker-dirk-u, name:pierre-de-leusse, name:spaak-paul-henri, name:de-staercke-andre-marie, name:power-thomas-s, name:jules-leger]
+  - id: cal.1961-02-09.europe-and-the-alliance-5
+    when: Feb. 9
+    date: '1961-02-09'
+    place: paris
+    thread: europe-and-the-alliance
+    follows:
+      - cal.1961-02-09.europe-and-the-alliance-4
+    part_of: cal.1961-02-09.europe-and-the-alliance-3
+    c: 'Wassard, for Denmark, asks whether the United States would use atomic weapons outside the NATO area without consulting; Burgess does not answer. Spaak sets three cases: nuclear attack needs automatic retaliation; in the Pacific, the duty to consult is unsettled; a conventional attack NATO could only meet with nuclear arms leaves open who gives the order.'
+    n: '[[w.aapd-1961]], no. 45, 182-183. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-09.europe-and-the-alliance-4]], the printed order alone ([[w.aapd-1961]], no. 45, 182). Names: Wassard, Burgess, Spaak.'
+    tags: [name:mathias-aagaard-wassard, name:burgess-w-randolph, name:spaak-paul-henri]
+  - id: cal.1961-02-09.europe-and-the-alliance-6
+    when: Feb. 9
+    date: '1961-02-09'
+    place: paris
+    thread: europe-and-the-alliance
+    also: [britain]
+    follows:
+      - cal.1961-02-09.europe-and-the-alliance-5
+    part_of: cal.1961-02-09.europe-and-the-alliance-3
+    c: 'Mason presents Watkinson''s memorandum, saying Watkinson proposed new priorities nearly a year ago: nuclear equipoise, each side able to destroy the other; how to keep the Soviets from assuming NATO cannot meet a conventional attack conventionally and will shrink from nuclear war; Part II to be taken first, all allies to answer. Alessandrini asks what the shield forces mean, Italy taking them to be all NATO forces; Stikker asks whether Britain wants a new version of the 1957 Political Directive, finds it flexible enough and would at most look at interpreting it, as do France and Belgium.'
+    n: '[[w.aapd-1961]], no. 45, 183-184. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-09.europe-and-the-alliance-5]], the printed order alone ([[w.aapd-1961]], no. 45, 183). Names: Mason, Watkinson, Alessandrini, Stikker.'
+    tags: [name:paul-mason, name:watkinson-harold, name:alessandrini-adolfo, name:stikker-dirk-u]
+  - id: cal.1961-02-09.europe-and-the-alliance-7
+    when: Feb. 9
+    date: '1961-02-09'
+    place: paris
+    thread: europe-and-the-alliance
+    also: [britain, west-germany]
+    follows:
+      - cal.1961-02-09.europe-and-the-alliance-6
+    part_of: cal.1961-02-09.europe-and-the-alliance-3
+    c: 'De Staercke says the British memorandum has confused his government more than cleared and Britain should answer its own questions, NATO having held in 1954 that atomic weapons were indispensable in limited war, and asks whether Britain returns to the 100 divisions of the early years. Léger: a Directive flexible enough to cover all the omissions of recent years is worth little and needs revision. Walther: the real question is what arms the shield forces get.'
+    n: '[[w.aapd-1961]], no. 45, 184-185. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-09.europe-and-the-alliance-6]], the printed order alone ([[w.aapd-1961]], no. 45, 184). Names: de Staercke, Léger, Walther.'
+    tags: [name:de-staercke-andre-marie, name:jules-leger, name:gebhard-von-walther]
+  - id: cal.1961-02-09.europe-and-the-alliance-8
+    when: Feb. 9
+    date: '1961-02-09'
+    place: paris
+    thread: europe-and-the-alliance
+    follows:
+      - cal.1961-02-09.europe-and-the-alliance-7
+    part_of: cal.1961-02-09.europe-and-the-alliance-3
+    c: 'Boyesen alone strongly supports the British memorandum: deterrence by self-destructive weapons is no longer the absolute shield, and NATO cannot rest on the 1957 Directive. Spaak welcomes it: the commands have said for three years they cannot carry out the Directive unless governments meet MC 70; but review would reopen all NATO strategy, hard and risky work, so governments must first say they wish it.'
+    n: '[[w.aapd-1961]], no. 45, 185-186. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-09.europe-and-the-alliance-7]], the printed order alone ([[w.aapd-1961]], no. 45, 185). Names: Boyesen, Spaak.'
+    tags: [name:jens-m-boyesen, name:spaak-paul-henri]
+  - id: cal.1961-02-09.europe-and-the-alliance-9
+    when: Feb. 9
+    date: '1961-02-09'
+    place: paris
+    thread: europe-and-the-alliance
+    follows:
+      - cal.1961-02-09.europe-and-the-alliance-8
+    part_of: cal.1961-02-09.europe-and-the-alliance-3
+    c: 'The Standing Group''s representative answers de Leusse that it has the British memorandum for information and will not comment unless the Council asks. Mason: Britain seeks no revision of the Directive, only answers, and a revision if they require one; what the shield forces should be waits on paragraphs 16 and 17, and governments should first say whether the questions are rightly put and the assumptions agreed. Spaak: first settle whether NATO needs a theory of limited war in Europe, which he doubts; he will circulate a paper, and debate resumes on it.'
+    n: '[[w.aapd-1961]], no. 45, 186. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-09.europe-and-the-alliance-8]], the printed order alone ([[w.aapd-1961]], no. 45, 186). Names: de Leusse, Mason, Spaak.'
+    tags: [name:pierre-de-leusse, name:paul-mason, name:spaak-paul-henri]
+  - id: cal.1961-02-09.economy-gold
+    when: Feb. 9
+    date: '1961-02-09'
+    place: washington
+    thread: economy-gold
+    also: [west-germany, foreign-aid]
+    c: Dillon, by American newspapers as Grewe reports them, criticizes at a press conference the 10 million dollars for NATO as Germany's only long-term commitment, and says the aid programme is slow in starting and, worst, not continuous.
+    n: '[[w.aapd-1961]], no. 53, 221 n.24. To check: Grewe, Drahtbericht Nr. 281, Feb. 10, 1961, B 32 (Referat 305), Bd. 124, PA/AA (cited by [[w.aapd-1961]], no. 53, 221 n.24). Names: Dillon, Grewe.'
+    tags: [name:dillon-c-douglas, name:grewe-wilhelm]
   - id: cal.1961-02-10.opinion
     when: Feb. 10–15
     date: '1961-02-10'
@@ -6454,7 +7061,7 @@ entries:
     place: paris
     thread: european-community
     c: 'The heads of state and government of the six EEC members meet in Paris. Aims: closer political cooperation and a single European market.'
-    n: 'Memorandum of Conversation, Jan. 26, 1961, [FRUS 1961–63, XIII, doc. 278](https://history.state.gov/historicaldocuments/frus1961-63v13/d278), n.3. Made public: FRUS 1961–63, XIII (1994). To check: the communiqué and the six governments'' accounts.'
+    n: 'Memorandum of Conversation, Jan. 26, 1961, [FRUS 1961–63, XIII, doc. 278](https://history.state.gov/historicaldocuments/frus1961-63v13/d278), n.3. [[w.gaulle-discours-et-messages-5]], May 16, 1967, press conference. Made public: FRUS 1961–63, XIII (1994). To check: the communiqué and the six governments'' accounts.'
     tags: [a:place:paris]
   - id: cal.1961-02-10.defense
     when: By Feb. 10
@@ -6988,6 +7595,14 @@ entries:
     c: McNamara asks the Assistant Secretary (International Security Affairs), in consultation with the Joint Chiefs, to examine means of placing more emphasis on the development of counterguerrilla forces.
     n: 'Memorandum from Gen. Lemnitzer to Clifton, [FRUS 1961–63, VII–IX, microfiche supp., doc. 232](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d232) (JCSM-126-61, Mar. 3, 1961, para. 1) Made public: FRUS 1961–63, VII–IX, microfiche supplement (1997). See [[cal.1961-03.defense]]; [[cal.1961-02-01.defense]]. Names: McNamara.'
     tags: [name:mcnamara-robert-s]
+  - id: cal.1961-02-10.west-germany
+    when: Feb. 10
+    date: '1961-02-10'
+    place: bonn
+    thread: west-germany
+    also: [press-and-broadcasting, economy-gold, foreign-aid]
+    c: 'The General-Anzeiger, under "The Americans now speak out", reports deep American annoyance: they think the Germans stingy, are nearly wild over development aid, which they say Germans treat as business, not an obligation.'
+    n: '[[w.aapd-1961]], no. 53, 221 n.24.'
   - id: cal.1961-02-11.soviet-union
     when: Feb. 11–13
     date: '1961-02-11'
@@ -7558,6 +8173,20 @@ entries:
     c: 'To hearten the Shah now: decide Defense Support for FY 1962, preferably $20 million, tell him before his budget year of Mar. 21, make it available by fall. The Joint Chiefs, it notes, want to "assist" him by joining CENTO and stationing atomic weapons, of only temporary effect or counterproductive without much more military aid.'
     n: '[FRUS 1961–63, XVII, doc. 27](https://history.state.gov/historicaldocuments/frus1961-63v17/d27) (attachment 1). Made public: FRUS 1961–63, XVII (1994). See [[cal.1961-02-11.middle-east]]. Names: Mohammed Reza Pahlavi.'
     tags: [name:pahlavi-mohammed-reza]
+  - id: cal.1961-02-11.cuba-bay-of-pigs-2
+    when: Feb. 11
+    date: '1961-02-11'
+    thread: cuba-bay-of-pigs
+    c: The CIA reviews General Gray's outline for a field trip, suggesting that the Nicaragua base not be visited.
+    n: '[FRUS 1961–63, X–XII, microfiche supp., doc. 259](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d259) (the CIA chronology). Made public: FRUS 1961–63, X–XII, microfiche supplement (1998). Names: Gray.'
+    tags: [name:gray-david-w]
+  - id: cal.1961-02-11.cuba-bay-of-pigs-3
+    when: Feb. 11
+    date: '1961-02-11'
+    thread: cuba-bay-of-pigs
+    c: A meeting with Bissell on forming a Cuban Revolutionary Council.
+    n: '[FRUS 1961–63, X–XII, microfiche supp., doc. 259](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d259) (the CIA chronology). Made public: FRUS 1961–63, X–XII, microfiche supplement (1998). Names: Bissell.'
+    tags: [name:bissell-richard-m-jr]
   - id: cal.1961-02-12.opinion
     when: Feb. 12
     date: '1961-02-12'
@@ -7767,6 +8396,14 @@ entries:
     c: McGovern and Schlesinger lead a Food for Peace mission to Argentina.
     n: 'Telegram From the Embassy in Argentina to the Department of State, [FRUS 1961–63, X, doc. 52](https://history.state.gov/historicaldocuments/frus1961-63v10/d52) (n.3) Made public: FRUS 1961–63, X (1997). To check: telegram 944 from Buenos Aires, Feb. 16, 1961 (Central Files 800.03/2-1661, cited by FRUS 1961–63, X, doc. 52 n.3). Names: McGovern, Schlesinger. Check: the places.'
     tags: [name:mcgovern-george, name:schlesinger-arthur-m-jr]
+  - id: cal.1961-02-12.berlin-and-vienna
+    when: Feb. 12
+    date: '1961-02-12'
+    place: berlin
+    thread: berlin-and-vienna
+    also: [west-germany]
+    c: East German police turn back at the Brandenburg Gate bishops and synod members from the Federal Republic on their way to a service in St. Mary's in East Berlin, refusing passes and telling them curtly their presence is unwanted, though the Evangelical Church had agreed with the East Berlin police that they would drive in.
+    n: '[[w.aapd-1961]], no. 52, 212 and n.6. To check: Kempff, Drahtbericht Nr. 23 from West Berlin, Feb. 14, 1961, B 12 (Referat 700), Bd. 219, PA/AA (cited by [[w.aapd-1961]], no. 52, 212 n.6).'
   - id: cal.1961-02-13.congo
     when: Feb. 13
     date: '1961-02-13'
@@ -7792,14 +8429,15 @@ entries:
     date: '1961-02-13'
     place: saigon
     thread: vietnam
-    c: 'Durbrow, with McGarr and Gen. Isaac D. White, gives Diệm an abridged Counterinsurgency Plan under a covering letter, an hour and forty-five minutes, Thuần present.{1} Diệm and Thuần: how to pay the piaster costs of 20,000 more men.{2}'
-    n: '[FRUS 1961–63, I, doc. 11](https://history.state.gov/historicaldocuments/frus1961-63v01/d11) (Durbrow, Feb. 13). [[w.miller-misalliance]], 224 (the plan presented in February; the 20,000; the reforms; Diệm''s wariness). See [[cal.1961-01-28.vietnam]]. Names: Durbrow, McGarr, Diệm, Nguyễn Đình Thuần, White.'
+    c: 'Durbrow, with McGarr and Gen. Isaac D. White, gives Diệm an abridged Counterinsurgency Plan under a covering letter, an hour and forty-five minutes, Thuần present.{1} Diệm and Thuần: how to pay the piaster costs of 20,000 more men.{2} When Durbrow told Diệm of the approval of the 20,000, by McGarr''s account of Oct. 12, his reaction was cool: it only let him spend his own money, which he did not have.{3}'
+    n: '[FRUS 1961–63, I, doc. 159](https://history.state.gov/historicaldocuments/frus1961-63v01/d159) (McGarr to Lemnitzer, Oct. 12). [FRUS 1961–63, I, doc. 11](https://history.state.gov/historicaldocuments/frus1961-63v01/d11) (Durbrow, Feb. 13). [[w.miller-misalliance]], 224 (the plan presented in February; the 20,000; the reforms; Diệm''s wariness). See [[cal.1961-01-28.vietnam]]. Names: Durbrow, McGarr, Diệm, Nguyễn Đình Thuần, White.'
     src:
-      c: c0093ab9
+      c: 296f282b
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v01/d11: 1, 2'
         - 'w.miller-misalliance 224: 1'
         - 'via w.miller-misalliance 224 n.24b: 1, 2'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v01/d159: 3'
     tags: [name:durbrow-elbridge, name:mcgarr-lionel-c, name:ngo-dinh-diem, name:nguyen-dinh-thuan, place:saigon, name:white-isaac-d]
     time_range:
       - 1961-02-13T01:00Z
@@ -8422,6 +9060,59 @@ entries:
     c: Dillon, Under Secretary of State, submits to Congress the fourteenth report under the Mutual Defense Assistance Control Act of 1951, *A Survey of the Strategic Trade Control Program, 1957–1960*, summarizing trade-control activities for the period.
     n: '[[w.department-of-state-bulletin]], [Feb. 13, 1961, 246](https://archive.org/details/departmentofstat441961unit/page/246/mode/1up) (Recent Releases: Pub. 7088, 50 pp.). To check: the report. Names: Dillon. Check: the day. Check: the place.'
     tags: [name:dillon-c-douglas]
+  - id: cal.1961-02-13.greece
+    when: Feb. 13–15
+    date: '1961-02-13'
+    thread: greece
+    also: [britain]
+    c: Karamanlis in the United Kingdom sees Macmillan; they agree, by Karamanlis's account, on consultation.
+    n: '[FRUS 1961–63, XVI, doc. 312](https://history.state.gov/historicaldocuments/frus1961-63v16/d312) and n.5 (Karamanlis on Apr. 19: "about two months ago"). Made public: FRUS 1961–63, XVI (1994). The time is the first day''s. Names: Karamanlis, Macmillan. Check: the day of the meeting.'
+    tags: [name:karamanlis-constantine-g, name:macmillan-harold, polity:gr, ok:fields-place]
+  - id: cal.1961-02-13.berlin-and-vienna
+    when: Feb. 13
+    date: '1961-02-13'
+    place: berlin
+    thread: berlin-and-vienna
+    also: [west-germany]
+    c: Lemmer, Federal minister for all-German affairs, says on Sender Freies Berlin that the turn-back tries, in flagrant breach of the four-power status still in force, to make a state border at Potsdamer Platz and the Brandenburg Gate.
+    n: '[[w.aapd-1961]], no. 52, 212 n.7. Names: Lemmer.'
+    tags: [name:lemmer-ernst]
+  - id: cal.1961-02-13.berlin-and-vienna-2
+    when: Feb. 13
+    date: '1961-02-13'
+    place: west-berlin
+    thread: berlin-and-vienna
+    also: [west-germany]
+    c: The Berlin commandants, Delacombe of Britain, Lacomme of France and Osborne of the United States, declare on the turn-back.
+    n: '[[w.aapd-1961]], no. 52, 212 n.8. Names: Delacombe, Lacomme, Osborne.'
+    tags: [name:rohan-delacombe, name:jean-lacomme, name:ralph-m-osborne]
+  - id: cal.1961-02-13.berlin-and-vienna-3
+    when: Feb. 13
+    date: '1961-02-13'
+    place: west-berlin
+    thread: berlin-and-vienna
+    also: [west-germany]
+    c: Mayor Brandt thanks Osborne for the commandants' declaration on the "outrageous events" of the day before; the four-power status is grossly violated and the Senat must protest most sharply the hindering of free traffic between the parts of the city.
+    n: '[[w.aapd-1961]], no. 52, 212 n.9. Names: Brandt, Osborne.'
+    tags: [name:brandt-willy, name:ralph-m-osborne]
+  - id: cal.1961-02-13.berlin-and-vienna-4
+    when: Feb. 13
+    date: '1961-02-13'
+    place: berlin
+    thread: berlin-and-vienna
+    also: [west-germany, trade]
+    c: Leopold, at his talk with Behrendt, shows his disappointment at the zone's conduct and at the unmet expectations of the Dec. 29 agreement; Behrendt promises Mar. 1 as a firm date for the new procedure for goods traffic.
+    n: '[[w.aapd-1961]], no. 52, 212 n.5. Made public: [[w.aapd-1961]]. To check: Ritter''s summary of Feb. 14, 1961 of the Leopold-Behrendt talk, VS-Bd. 3485 (AB 7); B 150, Aktenkopien 1961, PA/AA (cited by [[w.aapd-1961]], no. 52, 212 n.5). Names: Leopold, Behrendt.'
+    tags: [name:leopold-kurt, name:behrendt-heinz]
+  - id: cal.1961-02-13.berlin-and-vienna-5
+    when: Feb. 13
+    date: '1961-02-13'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [west-germany, europe-and-the-alliance]
+    c: Ritter tells the American, British and French embassies that after the turn-back and the tightened checks nothing would justify lifting the travel-document ban. Tyler says the American decision to advise the NATO Council to drop the tightened rules must be revised.
+    n: '[[w.aapd-1961]], no. 52, 214 n.15. Made public: [[w.aapd-1961]]. To check: Lahn''s note of Feb. 15, 1961 on Ritter''s talk with the three embassies, VS-Bd. 3480 (AB 7); B 150, Aktenkopien 1961, PA/AA (cited by [[w.aapd-1961]], no. 52, 214 n.15). Names: Ritter, Tyler.'
+    tags: [name:joachim-friedrich-ritter, name:tyler-william-r]
   - id: cal.1961-02-14.state-and-city-finance-wv
     when: Feb. 14
     date: '1961-02-14'
@@ -8681,7 +9372,7 @@ entries:
     thread: soviet-union-un
     also: [congo, united-nations]
     c: 'The Soviet Government''s statement, by TASS: the Soviet Union will no longer recognize Hammarskjöld as a U.N. officer, attacks the Secretary-General, demands the withdrawal of the U.N. from the Congo and promises all possible help and support to the Gizenga government. Five Soviet demands.'
-    n: 'Telegram from the Mission to the United Nations to the Department of State, [FRUS 1961–63, XX, doc. 28](https://history.state.gov/historicaldocuments/frus1961-63v20/d28) (n.3: the statement of Feb. 14, U.N. doc. S/4704; extracts in American Foreign Policy: Current Documents, 1961, 765–66. FRUS 1961–63, V, doc. 28 (the TASS statement "just received" before 3 p.m.)). Made public: FRUS 1961–63, XX (1994). To check: U.N. doc. S/4704 (cited by FRUS 1961–63, XX, doc. 28 n.3 and FRUS 1961–63, V, doc. 28 n.1). Names: Hammarskjöld, Gizenga. Check: the hour and place of issue; the five demands.'
+    n: '[FRUS 1961–63, XXV, doc. 169](https://history.state.gov/historicaldocuments/frus1961-63v25/d169) (recalling the statement). Telegram from the Mission to the United Nations to the Department of State, [FRUS 1961–63, XX, doc. 28](https://history.state.gov/historicaldocuments/frus1961-63v20/d28) (n.3: the statement of Feb. 14, U.N. doc. S/4704; extracts in American Foreign Policy: Current Documents, 1961, 765–66. FRUS 1961–63, V, doc. 28 (the TASS statement "just received" before 3 p.m.)). Made public: FRUS 1961–63, XX (1994). To check: U.N. doc. S/4704 (cited by FRUS 1961–63, XX, doc. 28 n.3 and FRUS 1961–63, V, doc. 28 n.1). Names: Hammarskjöld, Gizenga. Check: the hour and place of issue; the five demands.'
     tags: [name:hammarskjold-dag, name:gizenga-antoine, ok:fields-time, a:polity:ussr, a:polity:zr]
   - id: cal.1961-02-14.congo-3
     when: Feb. 14
@@ -9545,8 +10236,52 @@ entries:
     place: washington
     thread: latin-america
     c: 'Berle to Rusk: the State Department and the CIA conclude that the Haitian Government "may linger along for awhile, but it might dissolve into anarchy almost any time." Berle proposes cautious contact with the principal members of the Haitian opposition, making no commitments.'
-    n: '[FRUS 1961–63, XII, doc. 365](https://history.state.gov/historicaldocuments/frus1961-63v12/d365) n.2 (n.2; Berle to Rusk, Feb. 14, 1961; Latin America Task Force Files: Lot 61 D 298, Haiti) Made public: FRUS 1961–63, XII (1996). See [[cal.1961-03-01.latin-america]]. Names: Berle, Rusk.'
+    n: '[FRUS 1961–63, XII, doc. 365](https://history.state.gov/historicaldocuments/frus1961-63v12/d365) n.2 (n.2; Berle to Rusk, Feb. 14, 1961; Latin America Task Force Files: Lot 61 D 298, Haiti) Made public: FRUS 1961–63, XII (1996). See [[cal.1961-03-01.latin-america-2]]. Names: Berle, Rusk.'
     tags: [name:berle-adolf-a, name:rusk-dean]
+  - id: cal.1961-02-14.berlin-and-vienna-7
+    when: Feb. 14
+    date: '1961-02-14'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [west-germany]
+    c: The Foreign Office's referat 704 lays out an analysis of the present state of East-West relations.
+    n: '[[w.aapd-1961]], no. 23, 100 n.37. Made public: [[w.aapd-1961]]. Check: the day''s author; what it says.'
+  - id: cal.1961-02-14.berlin-and-vienna-8
+    when: Feb. 14
+    date: '1961-02-14'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [west-germany]
+    c: Duckwitz plans a meeting with the Justice and Interior directors Roemer and Schäfer on whether a plebiscite in the Federal Republic alone, against a separate treaty, is constitutional and politically wise given the risk of renewed nationalism.
+    n: '[[w.aapd-1961]], no. 23, 96 n.23 (Rouget''s note). Made public: [[w.aapd-1961]]. To check: Rouget''s note on a plebiscite, Feb. 14, 1961, VS-Bd. 3868 (704), PA/AA (cited by [[w.aapd-1961]], no. 23, 96 n.23). See [[cal.1961-01-20.berlin-and-vienna-5]]. Names: Duckwitz, Roemer, Schäfer. Check: whether it met.'
+    tags: [name:duckwitz-georg-ferdinand, name:walter-roemer, name:hans-schafer]
+  - id: cal.1961-02-14.west-germany
+    when: Feb. 14
+    date: '1961-02-14'
+    place: bonn
+    thread: west-germany
+    also: [comecon, czechoslovakia]
+    c: Klarenaar writes that the Czechoslovak military mission had by Feb. 7, as the Minister's office noted that day, withdrawn, with no reason, its offer to let Toussaint's son travel from Berlin to Prague, perhaps linked to the German wish to put off the economic talks, so that Prague may make release depend on economic concessions; the son is to come to Bonn soon.
+    n: '[[w.aapd-1961]], no. 48, 199. Made public: [[w.aapd-1961]]. Names: Klarenaar, Rolf Toussaint, Toussaint. Check: the place.'
+    tags: [name:franz-rudolf-klarenaar, name:rolf-toussaint, name:rudolf-toussaint]
+  - id: cal.1961-02-14.berlin-and-vienna-9
+    when: Feb. 14
+    date: '1961-02-14'
+    place: west-berlin
+    thread: berlin-and-vienna
+    also: [west-germany]
+    c: Kempff reports that the Evangelical Church feels outright deceived by the zone's authorities.
+    n: '[[w.aapd-1961]], no. 52, 212 n.6. Made public: [[w.aapd-1961]]. To check: Kempff, Drahtbericht Nr. 23 from West Berlin, Feb. 14, 1961, B 12 (Referat 700), Bd. 219, PA/AA (cited by [[w.aapd-1961]], no. 52, 212 n.6). Names: Kempff.'
+    tags: [name:gunther-kempff]
+  - id: cal.1961-02-14.berlin-and-vienna-10
+    when: Feb. 14
+    date: '1961-02-14'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [west-germany]
+    c: Tyler suggests Leopold mention casually to Behrendt that the three powers had weighed lifting the travel-document ban but put it off for the latest measures.
+    n: '[[w.aapd-1961]], no. 52, 214 n.15. Made public: [[w.aapd-1961]]. To check: Lahn''s note of Feb. 15, 1961 on Ritter''s talk with the three embassies, VS-Bd. 3480 (AB 7); B 150, Aktenkopien 1961, PA/AA (cited by [[w.aapd-1961]], no. 52, 214 n.15). Names: Tyler, Leopold, Behrendt.'
+    tags: [name:tyler-william-r, name:leopold-kurt, name:behrendt-heinz]
   - id: cal.1961-02-15.latin-america
     when: Feb. 15
     date: '1961-02-15'
@@ -10208,6 +10943,120 @@ entries:
     c: Frondizi meets Schlesinger and McGovern of the Food for Peace mission. He tells them, by Musich's account, that Castro's overthrow by anti-Castro Cubans from the U.S. or Guatemala would probably bring criticism that would worsen Latin American relations.
     n: 'Telegram From the Embassy in Argentina to the Department of State, [FRUS 1961–63, X, doc. 52](https://history.state.gov/historicaldocuments/frus1961-63v10/d52) (n.3, telegram 944, Feb. 16, 1961) Made public: FRUS 1961–63, X (1997). To check: telegram 944 (Central Files 800.03/2-1661). See [[cal.1961-03-04.cuba-bay-of-pigs-2]]. Names: Frondizi, Schlesinger, McGovern. Check: the place.'
     tags: [name:frondizi-arturo, name:schlesinger-arthur-m-jr, name:mcgovern-george]
+  - id: cal.1961-02-15.cuba-bay-of-pigs
+    when: Feb. 15
+    date: '1961-02-15'
+    thread: cuba-bay-of-pigs
+    c: The CIA meets Bissell on Cuban civil-military relations, the Cuban political organization and the paramilitary section's relations with the Joint Staff.
+    n: '[FRUS 1961–63, X–XII, microfiche supp., doc. 259](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d259) (the CIA chronology). Made public: FRUS 1961–63, X–XII, microfiche supplement (1998). Names: Bissell.'
+    tags: [name:bissell-richard-m-jr]
+  - id: cal.1961-02-15.europe-and-the-alliance-2
+    when: Feb. 15
+    date: '1961-02-15'
+    place: washington
+    thread: europe-and-the-alliance
+    c: 'Grewe reports the Acheson group reviewing American NATO policy: Bowles, Ball, McGhee, Rostow and Nitze sit on it, specialists are called, Bowie and Kissinger among them, and a fairly short paper of recommendations for Kennedy is expected.'
+    n: '[[w.aapd-1961]], no. 40, 161 n.7. Made public: [[w.aapd-1961]]. To check: Grewe, Drahtbericht Nr. 423, Feb. 15, 1961, on the Acheson group, B 130, Bd. 4024 A (302), PA/AA (cited by [[w.aapd-1961]], no. 40, 161 n.7). Names: Grewe, Acheson, Bowles, Ball, McGhee, Rostow, Nitze, Bowie, Kissinger, Kennedy.'
+    tags: [name:grewe-wilhelm, name:acheson-dean-g, name:bowles-chester, name:ball-george-w, name:mcghee-george-c, name:rostow-walt-w, name:nitze-paul, name:bowie-robert-r, name:kissinger-henry-a, name:kennedy-john-f]
+  - id: cal.1961-02-15.congo-14
+    when: Feb. 15
+    date: '1961-02-15'
+    place: paris
+    thread: congo
+    also: [europe-and-the-alliance, united-nations]
+    c: The NATO Council takes up the Congo again, the day after Lumumba's murder becomes known. Spaak says the UN evidently cannot restore order, is a plaything of rival national interests and itself falling into crisis, so alternatives must be thought of. Walther objects that shutting out the UN would bring Western near-intervention and provoke an Eastern one, and with Spaak argues for a standing Africa committee.
+    n: '[[w.aapd-1961]], no. 44, 180 n.22. Made public: [[w.aapd-1961]]. To check: Walther, Drahtbericht Nr. 128, Feb. 16, 1961, on the NATO Council of Feb. 15, VS-Bd. 2183 (I B 3); B 150, Aktenkopien 1961, PA/AA (cited by [[w.aapd-1961]], no. 44, 180 n.22). Names: Spaak, Walther, Lumumba.'
+    tags: [name:spaak-paul-henri, name:gebhard-von-walther, name:lumumba-patrice]
+  - id: cal.1961-02-15.europe-and-the-alliance-3
+    when: Feb. 15
+    date: '1961-02-15'
+    place: new-york
+    thread: europe-and-the-alliance
+    also: [west-germany]
+    c: Brentano speaks in New York to the Council on Foreign Relations on the future of NATO.
+    n: '[[w.aapd-1961]], no. 51, 206 n.2. Names: Brentano.'
+    tags: [name:brentano-heinrich-von]
+  - id: cal.1961-02-15.berlin-and-vienna
+    when: Feb. 15
+    date: '1961-02-15'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [west-germany, trade]
+    c: 'The interministerial committee on interzonal trade, chaired by Krautwig at the Economics Ministry, with Duckwitz, Ritter, Vialon, Müller, Woratz and Kleindienst, readies a meeting of Feb. 20: Krautwig had heard Berlin would come before the Cabinet on the 16th. It takes stock of the zone''s keeping of the Dec. 29 agreement, the synod turn-back and what to do.'
+    n: '[[w.aapd-1961]], no. 52, 211. Made public: [[w.aapd-1961]]. Names: Krautwig, Duckwitz, Ritter, Vialon, Müller, Woratz, Kleindienst.'
+    tags: [name:carl-krautwig, name:duckwitz-georg-ferdinand, name:joachim-friedrich-ritter, name:friedrich-karl-vialon, name:udo-muller, name:gerhard-woratz, name:willi-kleindienst]
+  - id: cal.1961-02-15.berlin-and-vienna-2
+    when: Feb. 15
+    date: '1961-02-15'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [west-germany, trade]
+    part_of: cal.1961-02-15.berlin-and-vienna
+    c: 'Krautwig''s balance: traffic with West Berlin runs smoothly; the pass order is still law but handled generously; the lighter checks and sealing of goods are bindingly promised for Mar. 1; stamping of goods documents stopped Jan. 20; the zone is coming to accept the revocation clause but has signed no contract for sensitive goods since Jan. 1; the synod turn-back is part of making the zone and sector boundary a state border, not a breach.'
+    n: '[[w.aapd-1961]], no. 52, 211-212. Made public: [[w.aapd-1961]]. Names: Krautwig, Leopold, Behrendt.'
+    tags: [name:carl-krautwig, name:leopold-kurt, name:behrendt-heinz]
+  - id: cal.1961-02-15.berlin-and-vienna-3
+    when: Feb. 15
+    date: '1961-02-15'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [west-germany, trade]
+    follows:
+      - cal.1961-02-15.berlin-and-vienna-2
+    part_of: cal.1961-02-15.berlin-and-vienna
+    c: 'All agree it was right to call the turn-back a breach of the agreement''s spirit, but whether it breaks it stays open: the Economics Ministry and Vialon say no, Müller that his minister is right that it is flagrant. No countermeasure exists: the Leipzig fair boycott cannot be resumed and no contract can be revoked; Vialon, Müller and Krautwig warn against hasty steps, loud government statements among them, Vialon holding to act next time.'
+    n: '[[w.aapd-1961]], no. 52, 212-213. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-15.berlin-and-vienna-2]], the printed order alone ([[w.aapd-1961]], no. 52, 212). Names: Vialon, Müller, Lemmer, Krautwig, Duckwitz.'
+    tags: [name:friedrich-karl-vialon, name:udo-muller, name:lemmer-ernst, name:carl-krautwig, name:duckwitz-georg-ferdinand]
+  - id: cal.1961-02-15.berlin-and-vienna-4
+    when: Feb. 15
+    date: '1961-02-15'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [west-germany, trade]
+    follows:
+      - cal.1961-02-15.berlin-and-vienna-3
+    part_of: cal.1961-02-15.berlin-and-vienna
+    c: 'Duckwitz: the NATO partners, who at Bonn''s request left the travel-document ban unrelaxed, expect Bonn to act too. Krautwig: trade can no longer counter political acts, the zone slipping away, and it will be all but meaningless by about 1962. Krautwig asks whether rallies such as church days and returnees'' meetings need be held in Berlin; all agree to avoid what East Berlin could call provocation.'
+    n: '[[w.aapd-1961]], no. 52, 213-214. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-15.berlin-and-vienna-3]], the printed order alone ([[w.aapd-1961]], no. 52, 213). Names: Duckwitz, Krautwig.'
+    tags: [name:duckwitz-georg-ferdinand, name:carl-krautwig]
+  - id: cal.1961-02-15.berlin-and-vienna-5
+    when: Feb. 15
+    date: '1961-02-15'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [west-germany, trade]
+    follows:
+      - cal.1961-02-15.berlin-and-vienna-4
+    part_of: cal.1961-02-15.berlin-and-vienna
+    c: Müller recalls his ministry's proposal of an interministerial Berlin working group; Krautwig and Vialon like it, Vialon wanting the lead with the All-German Ministry, not the Foreign Office. As the three embassies proposed, Leopold is to hint privately to Behrendt that the weekend's measures may have cost the zone the lifting of the travel-document ban.
+    n: '[[w.aapd-1961]], no. 52, 214. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-15.berlin-and-vienna-4]], the printed order alone ([[w.aapd-1961]], no. 52, 214). Names: Müller, Vialon, Krautwig, Leopold, Behrendt.'
+    tags: [name:udo-muller, name:friedrich-karl-vialon, name:carl-krautwig, name:leopold-kurt, name:behrendt-heinz]
+  - id: cal.1961-02-15.berlin-and-vienna-6
+    when: Feb. 15
+    date: '1961-02-15'
+    place: east-berlin
+    thread: berlin-and-vienna
+    also: [west-germany]
+    c: 'The president of the East Berlin People''s Police announces easier entry for West Germans, from midnight: walkers need no pass; drivers still do but need not leave their cars, showing only identity cards, the pass being issued with the number; no more turn-backs, it is expressly promised.'
+    n: '[[w.aapd-1961]], no. 52, 214-215. Krautwig read the notice to the committee from a telegram of Leopold''s (p. 214-215).'
+    tags: [ok:fields-time]
+  - id: cal.1961-02-15.berlin-and-vienna-7
+    when: Feb. 15
+    date: '1961-02-15'
+    place: berlin
+    thread: berlin-and-vienna
+    also: [west-germany, trade]
+    c: Vockel reports that the trade office told the East the situation is very serious and obliges Bonn to review interzonal trade, noting other promised measures not carried out; the East German trade ministry answers that it will carry out the agreement correctly, the pass rules to be changed at once so that in practice there is no control, the rest speeded and waterway-fee talks soon; no confiscations or penalties are found in Berlin traffic.
+    n: '[[w.aapd-1961]], no. 52, 212-213 n.10. Made public: [[w.aapd-1961]]. To check: Vockel, Drahtbericht Nr. 24, Feb. 15, 1961, B 130, Bd. 8464 A, PA/AA (cited by [[w.aapd-1961]], no. 52, 212 n.10). Names: Vockel.'
+    tags: [name:vockel-heinrich]
+  - id: cal.1961-02-15.europe-and-the-alliance-4
+    when: Feb. 15
+    date: '1961-02-15'
+    place: paris
+    thread: europe-and-the-alliance
+    also: [berlin-and-vienna]
+    c: The declaration the three powers agreed with Bonn, that the travel-document ban is not to be relaxed after the turn-back, is made in the NATO Council; no further debate.
+    n: '[[w.aapd-1961]], no. 52, 213 n.12. Made public: [[w.aapd-1961]]. To check: Ritter, Drahterlass Nr. 464, Feb. 17, 1961, VS-Bd. 3485 (AB 7); B 150, Aktenkopien 1961, PA/AA (cited by [[w.aapd-1961]], no. 52, 213 n.12).'
   - id: cal.1961-02-16.latin-america
     when: Feb. 16
     date: '1961-02-16'
@@ -10439,7 +11288,7 @@ entries:
     follows:
       - cal.1961-02-16.cuba-bay-of-pigs-3
     c: 'Mann to Rusk, by memorandum, with Berle concurring, on the CIA''s request to move Cuban trainees from the Canal Zone to Louisiana: they feel Rusk should decide. The 32 are the remainder of a group of about 50 trained in radio and demolition. The CIA says the move has become necessary and all would finish training within 60 days of arrival and be re-exported in staggered groups on missions. He recommends Rusk authorize him to tell the CIA the Department has no objection.'
-    n: 'Memorandum from Thomas C. Mann to Rusk, [FRUS 1961–63, X–XII, microfiche supp., doc. 243](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d243) (Feb. 16, 1961; "Proposed Transfer of Cuban Trainees from Panama Canal Zone to the United States"; Secret; 1 p.; INR/IL Historical Files, Cuba Program, Jan. 21, 1961—) Made public: FRUS 1961–63, X–XII, microfiche supplement (2021). Names: Mann, Rusk, Berle. Check: the site in the Canal Zone, not given.'
+    n: 'Memorandum from Thomas C. Mann to Rusk, [FRUS 1961–63, X–XII, microfiche supp., doc. 243](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d243) (Feb. 16, 1961; "Proposed Transfer of Cuban Trainees from Panama Canal Zone to the United States"; Secret; 1 p.; INR/IL Historical Files, Cuba Program, Jan. 21, 1961—) Made public: FRUS 1961–63, X–XII, microfiche supplement (1998). Names: Mann, Rusk, Berle. Check: the site in the Canal Zone, not given.'
     tags: [name:mann-thomas-c, name:rusk-dean, name:berle-adolf-a, a:place:canal-zone, a:place:louisiana]
   - id: cal.1961-02-16.cuba-bay-of-pigs-2
     when: Feb. 16
@@ -10449,7 +11298,7 @@ entries:
     follows:
       - cal.1961-02-16.cuba-bay-of-pigs
     c: Rusk approves Mann's recommendation on the transfer of the Cuban trainees, marking 'Approve' with his initials, 'DR'.
-    n: 'Memorandum from Thomas C. Mann to Rusk, [FRUS 1961–63, X–XII, microfiche supp., doc. 243](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d243) (Feb. 16, 1961; the approval line, Approve DR) Made public: FRUS 1961–63, X–XII, microfiche supplement (2021). See [[cal.1961-02-16.cuba-bay-of-pigs]]. Names: Rusk, Mann. Check: the day: no date on the approval, the transfer being set for Feb. 19.'
+    n: 'Memorandum from Thomas C. Mann to Rusk, [FRUS 1961–63, X–XII, microfiche supp., doc. 243](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d243) (Feb. 16, 1961; the approval line, Approve DR) Made public: FRUS 1961–63, X–XII, microfiche supplement (1998). See [[cal.1961-02-16.cuba-bay-of-pigs]]. Names: Rusk, Mann. Check: the day: no date on the approval, the transfer being set for Feb. 19.'
     tags: [name:rusk-dean, name:mann-thomas-c]
   - id: cal.1961-02-16.economy-gold
     when: Feb. 16
@@ -10707,20 +11556,20 @@ entries:
     date: '1961-02-16'
     thread: cuba-bay-of-pigs
     c: The CIA asks the Department of State to clear the transfer on Sunday, Feb. 19, of 32 Cuban trainees and some 18 CIA training personnel from a training site in the Canal Zone to the Bell Chase Naval Ammunition Depot, a surplus military property in Louisiana.
-    n: 'Memorandum from Thomas C. Mann to Rusk, [FRUS 1961–63, X–XII, microfiche supp., doc. 243](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d243) (Feb. 16, 1961, first paragraph) Made public: FRUS 1961–63, X–XII, microfiche supplement (2021). The record: [[cal.1961-02-16.cuba-bay-of-pigs]]. Check: the day and the means of the request.'
+    n: 'Memorandum from Thomas C. Mann to Rusk, [FRUS 1961–63, X–XII, microfiche supp., doc. 243](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d243) (Feb. 16, 1961, first paragraph) Made public: FRUS 1961–63, X–XII, microfiche supplement (1998). The record: [[cal.1961-02-16.cuba-bay-of-pigs]]. Check: the day and the means of the request.'
     tags: [ok:fields-place, a:place:canal-zone, a:place:louisiana]
   - id: cal.1961-02-16.cuba-bay-of-pigs-4
     when: By Feb. 16
     date: '1961-02-16'
     thread: cuba-bay-of-pigs
     c: Some 50 Cubans are being trained in landing-craft operation at Vieques.
-    n: 'Memorandum from Thomas C. Mann to Rusk, [FRUS 1961–63, X–XII, microfiche supp., doc. 243](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d243) (Feb. 16, 1961: "some 50 Cubans are already being trained in landing-craft operation at Vieques") Made public: FRUS 1961–63, X–XII, microfiche supplement (2021). The record: [[cal.1961-02-16.cuba-bay-of-pigs]]. Check: the days of the training; the place key for Vieques.'
+    n: 'Memorandum from Thomas C. Mann to Rusk, [FRUS 1961–63, X–XII, microfiche supp., doc. 243](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d243) (Feb. 16, 1961: "some 50 Cubans are already being trained in landing-craft operation at Vieques") Made public: FRUS 1961–63, X–XII, microfiche supplement (1998). The record: [[cal.1961-02-16.cuba-bay-of-pigs]]. Check: the days of the training; the place key for Vieques.'
   - id: cal.1961-02-16.cuba-bay-of-pigs-5
     when: By Feb. 16
     date: '1961-02-16'
     thread: cuba-bay-of-pigs
     c: Twenty-five Cubans are being given tank training at Fort Knox.
-    n: 'Memorandum from Thomas C. Mann to Rusk, [FRUS 1961–63, X–XII, microfiche supp., doc. 243](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d243) (Feb. 16, 1961: "25 more are being given tank training at Fort Knox") Made public: FRUS 1961–63, X–XII, microfiche supplement (2021). The record: [[cal.1961-02-16.cuba-bay-of-pigs]]. Check: the days of the training; the place key for Fort Knox.'
+    n: 'Memorandum from Thomas C. Mann to Rusk, [FRUS 1961–63, X–XII, microfiche supp., doc. 243](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d243) (Feb. 16, 1961: "25 more are being given tank training at Fort Knox") Made public: FRUS 1961–63, X–XII, microfiche supplement (1998). The record: [[cal.1961-02-16.cuba-bay-of-pigs]]. Check: the days of the training; the place key for Fort Knox.'
   - id: cal.1961-02-16.foreign-aid
     when: Feb. 16
     date: '1961-02-16'
@@ -10740,12 +11589,19 @@ entries:
   - id: cal.1961-02-16.europe-and-the-alliance-federal-republic-2
     when: Feb. 16
     date: '1961-02-16'
+    time: 1961-02-16T21:45Z
     place: washington
     thread: west-germany
     also: [berlin-and-vienna, france]
-    c: Rusk and Brentano talk in the afternoon on French–German relations and Berlin.
-    n: '[FRUS 1961–63, XIV, doc. 5](https://history.state.gov/historicaldocuments/frus1961-63v14/d5), n.1 (memoranda in Central Files 651.62A/2-1661 and Secretary''s Memoranda of Conversation: Lot 65 D 330, not read). Made public: FRUS 1961–63, XIV (1993). To check: the memoranda. See [[cal.1961-02-16.europe-and-the-alliance-federal-republic]]. Names: Rusk, Brentano. Check: the hour.'
-    tags: [name:rusk-dean, name:brentano-heinrich-von, ok:fields-time, a:place:berlin]
+    c: Rusk and Brentano talk in the afternoon on French–German relations and Berlin.{1} The talk begins at 4:45 p.m., with van Scherpenberg, Etzdorf and Grewe on the German side and Kohler, Dowling and Hillenbrand on the American, and ends at 5:25.{2}
+    n: '[FRUS 1961–63, XIV, doc. 5](https://history.state.gov/historicaldocuments/frus1961-63v14/d5), n.1 (memoranda in Central Files 651.62A/2-1661 and Secretary''s Memoranda of Conversation: Lot 65 D 330, not read). [[w.aapd-1961]], no. 51, 206 and 211. Made public: FRUS 1961–63, XIV (1993). To check: the memoranda. See [[cal.1961-02-16.europe-and-the-alliance-federal-republic]]. Names: Rusk, Brentano, Scherpenberg, Etzdorf, Grewe, Kohler, Dowling, Hillenbrand. Check: the hour.'
+    src:
+      c: 23c03d3d
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d5: 1'
+        - 'w.aapd-1961 no. 51, 206 and 211: 2'
+    tags: [name:rusk-dean, name:brentano-heinrich-von, ok:fields-time, a:place:berlin, name:scherpenberg-albert-h-van, name:hasse-von-etzdorf, name:grewe-wilhelm, name:kohler-foy-d, name:dowling-walter-c, name:hillenbrand-martin-j]
+    time_zone: America/New_York
   - id: cal.1961-02-16.vietnam
     when: Feb. 16
     date: '1961-02-16'
@@ -10840,6 +11696,105 @@ entries:
     c: 'Kennedy appoints members of his Cabinet to a committee to study the problems of the US textile industry and propose solutions: the Secretaries of the Treasury, Commerce, Agriculture and Labor and Under Secretary of State Ball.'
     n: '[FRUS 1961–63, IX, doc. 209](https://history.state.gov/historicaldocuments/frus1961-63v09/d209) n.1 (n.1; Current Economic Documents, no. 618, Feb. 2, 1961 [sic], pp. 1–4) Made public: FRUS 1961–63, IX (1995). See [[cal.1961-03-22.trade]]. Names: Kennedy, Ball. Check: the day Feb. 16 against the cited issue dated Feb. 2; the place.'
     tags: [name:kennedy-john-f, name:ball-george-w]
+  - id: cal.1961-02-16.indonesia
+    when: Feb. 16
+    date: '1961-02-16'
+    place: jakarta
+    thread: indonesia
+    also: [west-germany]
+    c: 'Mirbach, the German Ambassador, sums up that Merkatz''s visit, prepared under hard birth pangs, became a success: Brentano''s cancellation first brought a prestige-driven reserve, and only after Jakarta was told of his illness, of Merkatz''s mission and warned off needless strain was the wish for postponement dropped.'
+    n: '[[w.aapd-1961]], no. 33, 139 n.4. Made public: [[w.aapd-1961]]. To check: Mirbach, Schriftbericht Nr. 138, Feb. 16, 1961, on Merkatz''s visit, B 24 (Referat 204), Bd. 418, PA/AA (cited by [[w.aapd-1961]], no. 33, 139 n.4). Names: Mirbach, Merkatz, Brentano.'
+    tags: [name:dietrich-freiherr-von-mirbach, name:merkatz-hans-joachim-von, name:brentano-heinrich-von]
+  - id: cal.1961-02-16.france-3
+    when: Feb. 16
+    date: '1961-02-16'
+    place: washington
+    thread: france
+    also: [west-germany, europe-and-the-alliance]
+    part_of: cal.1961-02-16.europe-and-the-alliance-federal-republic-2
+    c: 'Rusk asks about French relations. Brentano: they are the core of European policy; Bonn thinks de Gaulle was in 1958 the only alternative to military dictatorship or popular front, differs from him on NATO, wanting integration and doubting national independence; de Gaulle has learned, the Paris talks were very good, and Germany agrees to anything that does not disturb NATO. De Gaulle accepts American leadership less openly than Bonn but holds NATO and American forces necessary.'
+    n: '[[w.aapd-1961]], no. 51, 206-207. Made public: [[w.aapd-1961]]. Names: Rusk, Brentano, de Gaulle.'
+    tags: [name:rusk-dean, name:brentano-heinrich-von, name:de-gaulle-charles]
+  - id: cal.1961-02-16.france-2
+    when: Feb. 16
+    date: '1961-02-16'
+    place: washington
+    thread: france
+    also: [berlin-and-vienna, africa-algeria-morocco, europe-and-the-alliance]
+    follows:
+      - cal.1961-02-16.france-3
+    part_of: cal.1961-02-16.europe-and-the-alliance-federal-republic-2
+    c: Brentano says they agreed that no concession be made on Berlin, the first step to capitulation; de Gaulle wants no German support on Algeria and will not ask it, shows extraordinary courage, has strengthened by the referendum, and holds the army firmly; consolidation of NATO was not discussed. His atom bomb is a bad thing at the cost of conventional arms, as Germans have said plainly, probably meant to give the French something while he settles Algeria.
+    n: '[[w.aapd-1961]], no. 51, 207-208. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-16.france-3]], the printed order alone ([[w.aapd-1961]], no. 51, 207). Names: Brentano, de Gaulle, Rusk.'
+    tags: [name:brentano-heinrich-von, name:de-gaulle-charles, name:rusk-dean]
+  - id: cal.1961-02-16.berlin-and-vienna
+    when: Feb. 16
+    date: '1961-02-16'
+    place: washington
+    thread: berlin-and-vienna
+    also: [west-germany, soviet-union]
+    follows:
+      - cal.1961-02-16.france-2
+    part_of: cal.1961-02-16.europe-and-the-alliance-federal-republic-2
+    c: 'Rusk: the silence of the first statements on Berlin means no change or indifference; the other side is not now playing it up either, and it was not raised in talks with the Soviets since Jan. 20. Brentano: the zone talks were unpolitical and only about trade, Leopold told to avoid politics and Berlin; the zone conceded because it needs deliveries, but will keep pressing Moscow for a fait accompli, Berlin being a stake in its own flesh.'
+    n: '[[w.aapd-1961]], no. 51, 208. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-16.france-2]], the printed order alone ([[w.aapd-1961]], no. 51, 208). Names: Rusk, Brentano, Leopold.'
+    tags: [name:rusk-dean, name:brentano-heinrich-von, name:leopold-kurt]
+  - id: cal.1961-02-16.berlin-and-vienna-2
+    when: Feb. 16
+    date: '1961-02-16'
+    place: washington
+    thread: berlin-and-vienna
+    also: [west-germany]
+    follows:
+      - cal.1961-02-16.berlin-and-vienna
+    part_of: cal.1961-02-16.europe-and-the-alliance-federal-republic-2
+    c: 'Brentano: in free elections 90 per cent of the zone would vote against the regime, and pressure to take in Berlin comes from functionaries; no rising like Poland''s or Hungary''s is to be expected under its pure Stalinism, but refugees answer it, many scientists, teachers and young people leaving from conscience. Van Scherpenberg: some return disappointed, and leaving the Federal Republic is free; Brentano adds that some are criminals and puts return between 1 in 10 and 1 in 5.'
+    n: '[[w.aapd-1961]], no. 51, 208-209. The note gives 143,917 refugees from the GDR and East Berlin in 1959 and 199,188 in 1960 (p. 209 n.12). Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-16.berlin-and-vienna]], the printed order alone ([[w.aapd-1961]], no. 51, 208). Names: Brentano, Scherpenberg, Rusk.'
+    tags: [name:brentano-heinrich-von, name:scherpenberg-albert-h-van, name:rusk-dean]
+  - id: cal.1961-02-16.europe-and-the-alliance
+    when: Feb. 16
+    date: '1961-02-16'
+    place: washington
+    thread: europe-and-the-alliance
+    also: [west-germany]
+    follows:
+      - cal.1961-02-16.berlin-and-vienna-2
+    part_of: cal.1961-02-16.europe-and-the-alliance-federal-republic-2
+    c: 'Rusk: Acheson''s group, Kohler and Finletter in it, works quickly on strategy and nuclear arms, in the hands of convinced NATO men. Kohler reports talking with Brentano of Spaak''s successor, Americans thinking also of Stikker; the views are nearly the same.'
+    n: '[[w.aapd-1961]], no. 51, 209-210. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-16.berlin-and-vienna-2]], the printed order alone ([[w.aapd-1961]], no. 51, 209). Names: Rusk, Acheson, Kohler, Finletter, Spaak, Stikker, Brentano.'
+    tags: [name:rusk-dean, name:acheson-dean-g, name:kohler-foy-d, name:finletter-thomas-k, name:spaak-paul-henri, name:stikker-dirk-u, name:brentano-heinrich-von]
+  - id: cal.1961-02-16.europe-and-the-alliance-2
+    when: Feb. 16
+    date: '1961-02-16'
+    place: washington
+    thread: europe-and-the-alliance
+    also: [west-germany]
+    follows:
+      - cal.1961-02-16.europe-and-the-alliance
+    part_of: cal.1961-02-16.europe-and-the-alliance-federal-republic-2
+    c: 'Rusk on NATO consultation, above all outside its area, wants unanimity as near as may be. Brentano: it can improve but sometimes only information is possible, and it would be foolish to expect consultation on the Far East. Rusk: the new government''s problems are Congress and the world-wide commitments; it asks Bonn to give its views early and unprompted and will not be rigid with allies.'
+    n: '[[w.aapd-1961]], no. 51, 210. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-16.europe-and-the-alliance]], the printed order alone ([[w.aapd-1961]], no. 51, 210). Names: Rusk, Brentano.'
+    tags: [name:rusk-dean, name:brentano-heinrich-von]
+  - id: cal.1961-02-16.europe-and-the-alliance-3
+    when: Feb. 16
+    date: '1961-02-16'
+    place: washington
+    thread: europe-and-the-alliance
+    also: [west-germany, defense]
+    follows:
+      - cal.1961-02-16.europe-and-the-alliance-2
+    part_of: cal.1961-02-16.europe-and-the-alliance-federal-republic-2
+    c: Brentano cannot see 15 states sharing a right of disposal of NATO's nuclear arms, Iceland holding a veto, nor only three or five; no solution may be worse than now, and without trust that America decides in the common interest NATO would be useless; new proposals must secure the other partners' share in the decision.
+    n: '[[w.aapd-1961]], no. 51, 210-211. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-16.europe-and-the-alliance-2]], the printed order alone ([[w.aapd-1961]], no. 51, 210). Names: Brentano.'
+    tags: [name:brentano-heinrich-von]
+  - id: cal.1961-02-16.berlin-and-vienna-3
+    when: Feb. 16
+    date: '1961-02-16'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [west-germany]
+    c: The Federal Cabinet discusses traffic across the sector boundary in Berlin.
+    n: '[[w.aapd-1961]], no. 52, 211 n.2. To check: Kabinettsprotokolle 1961, 100, on traffic across the sector boundary, Kabinettsprotokolle 1961, 100 (cited by [[w.aapd-1961]], no. 52, 211 n.2). Check: the place.'
   - id: cal.1961-02-17.economy
     when: Feb. 17
     date: '1961-02-17'
@@ -10847,10 +11802,10 @@ entries:
     place: washington
     thread: economy
     also: [europe-and-the-alliance, berlin-and-vienna, west-germany]
-    c: 'Brentano with Kennedy and Rusk, 11:30 a.m.: Berlin, Poland, the balance of payments.{1} The points drafted for the President, Feb. 16: a short-term reserve problem and a long-term basic deficit, the deficit "only because the U.S. is carrying such heavy burdens of defense for the whole free world"; Bonn''s proposals touch only the first.{2} The draft aide-mémoire: a sustained accumulation of reserves by any one country "disruptive to the international community."{3}'
-    n: '[FRUS 1961–63, XIV, doc. 5](https://history.state.gov/historicaldocuments/frus1961-63v14/d5) (the meeting; its pages on the balance of payments not printed). [[w.gavin-gold-dollars-and-power]], 65–66 (the points; the aide-mémoire); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 146 (Berlin: the United States would not retreat from its pledge for West Berlin). [[w.rusk-as-i-saw-it-1990]], 219 (Brentano''s fears for Berlin; Rusk''s assurances). To check: Rusk to Kennedy, "German Balance of Payments Proposals and Your Meeting with German Foreign Minister von Brentano on February 17"; "Points which the President may wish to emphasize," Feb. 16, 1961; "Draft Aide Memoire for Brentano," Feb. 16, 1961, President''s Office Files, Kennedy Library (cited by [[w.gavin-gold-dollars-and-power]], 65–66 nn.20–22). Names: Brentano, Kennedy, Rusk. Check: Rusk puts the meeting in early February (219).'
+    c: 'Brentano with Kennedy and Rusk, 11:30 a.m.: Berlin, Poland, the balance of payments.{1} The points drafted for the President, Feb. 16: a short-term reserve problem and a long-term basic deficit, the deficit "only because the U.S. is carrying such heavy burdens of defense for the whole free world"; Bonn''s proposals touch only the first.{2} The draft aide-mémoire: a sustained accumulation of reserves by any one country "disruptive to the international community."{3} With Brentano are van Scherpenberg, Etzdorf, Grewe and von Hase; with Kennedy are Rusk, Dowling, Kohler and Salinger. Kennedy asks that Adenauer be told of American admiration for him and hopes they can meet soon, in the spring; Brentano thanks him for the message Dowling brought. A communiqué is agreed and the talk ends about 12:40.{4}'
+    n: '[FRUS 1961–63, XIV, doc. 5](https://history.state.gov/historicaldocuments/frus1961-63v14/d5) (the meeting; its pages on the balance of payments not printed). [[w.gavin-gold-dollars-and-power]], 65–66 (the points; the aide-mémoire); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 146 (Berlin: the United States would not retreat from its pledge for West Berlin); [[w.aapd-1961]], no. 53, 215-216 and 223. [[w.rusk-as-i-saw-it-1990]], 219 (Brentano''s fears for Berlin; Rusk''s assurances). To check: Rusk to Kennedy, "German Balance of Payments Proposals and Your Meeting with German Foreign Minister von Brentano on February 17"; "Points which the President may wish to emphasize," Feb. 16, 1961; "Draft Aide Memoire for Brentano," Feb. 16, 1961, President''s Office Files, Kennedy Library (cited by [[w.gavin-gold-dollars-and-power]], 65–66 nn.20–22). Names: Brentano, Kennedy, Rusk, Scherpenberg, Etzdorf, Grewe, von Hase, Dowling, Kohler, Salinger, Adenauer. Check: Rusk puts the meeting in early February (219).'
     src:
-      c: 6ff3ee03
+      c: 0636771d
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d5: 1'
         - 'w.gavin-gold-dollars-and-power 65–66: 2, 3'
@@ -10860,7 +11815,8 @@ entries:
         - 'w.rusk-as-i-saw-it-1990 219: 1'
         - 'via x.1984.rusk-interviews-with-richard-rusk: 1'
         - 'w.kaplan-mcnamara-ascendancy-1961-1965 146: 1'
-    tags: [name:brentano-heinrich-von, name:kennedy-john-f, name:rusk-dean, a:place:berlin, a:polity:pl, a:place:bonn]
+        - 'w.aapd-1961 no. 53, 215-216 and 223: 4'
+    tags: [name:brentano-heinrich-von, name:kennedy-john-f, name:rusk-dean, a:place:berlin, a:polity:pl, a:place:bonn, name:scherpenberg-albert-h-van, name:hasse-von-etzdorf, name:grewe-wilhelm, name:von-hase, name:dowling-walter-c, name:kohler-foy-d, name:salinger-pierre, name:adenauer-konrad]
   - id: cal.1961-02-17.latin-america
     when: Feb. 17
     date: '1961-02-17'
@@ -10889,23 +11845,21 @@ entries:
   - id: cal.1961-02-17.berlin-and-vienna
     when: Feb. 17
     date: '1961-02-17'
+    time: 1961-02-17T17:00Z
+    place: bonn
     thread: berlin-and-vienna
-    c: Soviet aide-mémoire to the Federal Republic.{1} Without a peace treaty ending the occupation, a separate treaty with East Germany; West Berlin a demilitarized "free city," the access routes, air and land, under East German control.{2} Smirnov, the Soviet Ambassador, delivers it to Adenauer.{3}
-    n: '[FRUS 1961–63, XIV, doc. 5](https://history.state.gov/historicaldocuments/frus1961-63v14/d5), n.3. [FRUS 1961–63, XIV, doc. 73](https://history.state.gov/historicaldocuments/frus1961-63v14/d73) (the aide-mémoire; Bonn''s reply, July 12). [[w.rusk-as-i-saw-it-1990]], 219. Check: the aide-mémoire''s text not read. Names: Smirnov, Adenauer.'
+    c: Soviet aide-mémoire to the Federal Republic.{1} Without a peace treaty ending the occupation, a separate treaty with East Germany; West Berlin a demilitarized "free city," the access routes, air and land, under East German control.{2} Smirnov, the Soviet Ambassador, delivers it to Adenauer.{3} Adenauer receives him at 6 p.m. in his study, with Globke and Carstens. Smirnov brings Khrushchev's greetings and says he saw him on arriving in Moscow and before returning, with long talks on German-Soviet relations; he hands over Khrushchev's reply on repatriation. Adenauer thanks him for coming at once. The talk ends at 7:30.{4}
+    n: '[FRUS 1961–63, XIV, doc. 5](https://history.state.gov/historicaldocuments/frus1961-63v14/d5), n.3. [FRUS 1961–63, XIV, doc. 73](https://history.state.gov/historicaldocuments/frus1961-63v14/d73) (the aide-mémoire; Bonn''s reply, July 12). [[w.rusk-as-i-saw-it-1990]], 219; [[w.aapd-1961]], no. 54, 224 and 227. Check: the aide-mémoire''s text not read. Names: Smirnov, Adenauer, Globke, Carstens, Khrushchev.'
     src:
-      c: e99f08a6
+      c: 9fc15574
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d73: 1'
         - 'w.rusk-as-i-saw-it-1990 219: 1, 2'
         - 'via x.1984.rusk-interviews-with-richard-rusk: 1, 2'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d5: 3'
-    tags: [name:smirnov-andrei-a, name:adenauer-konrad, a:polity:de, a:polity:ddr, a:place:west-berlin]
-    time_range:
-      - 1961-02-17T06:00Z
-      - 1961-02-17T14:00Z
-    time_band: workday daytime
-    time_zone: Europe/Moscow
-    range_basis: kind
+        - 'w.aapd-1961 no. 54, 224 and 227: 4'
+    tags: [name:smirnov-andrei-a, name:adenauer-konrad, a:polity:de, a:polity:ddr, a:place:west-berlin, name:globke-hans, name:carstens-karl, name:khrushchev-nikita-s]
+    time_zone: Europe/Berlin
   - id: cal.1961-02-17.defense
     when: Feb. 17
     date: '1961-02-17'
@@ -11267,8 +12221,13 @@ entries:
     place: bonn
     thread: berlin-and-vienna
     also: [west-germany, soviet-union]
-    c: The Soviet Ambassador, Smirnov, delivers to Adenauer a letter from Khrushchev on repatriation.
-    n: '[FRUS 1961–63, XIV, doc. 5](https://history.state.gov/historicaldocuments/frus1961-63v14/d5), n.3. Made public: FRUS 1961–63, XIV (1993). To check: the letter. See [[cal.1961-02-17.berlin-and-vienna]]; [[cal.1961-02-23.berlin-and-vienna]]. Names: Smirnov, Adenauer, Khrushchev. Check: the place (Adenauer''s office).'
+    c: The Soviet Ambassador, Smirnov, delivers to Adenauer a letter from Khrushchev on repatriation.{1} Khrushchev writes on Feb. 13 that all who applied under the repatriation agreement of Apr. 8, 1958 have left for the Federal Republic, but that Moscow still has no intention of holding back ethnic Germans, once German citizens, who wish to leave for either German state.{2}
+    n: '[FRUS 1961–63, XIV, doc. 5](https://history.state.gov/historicaldocuments/frus1961-63v14/d5), n.3. [[w.aapd-1961]], no. 54, 224 and n.4. Made public: FRUS 1961–63, XIV (1993). To check: the letter. See [[cal.1961-02-17.berlin-and-vienna]]; [[cal.1961-02-23.berlin-and-vienna]]. Names: Smirnov, Adenauer, Khrushchev. Check: the place (Adenauer''s office).'
+    src:
+      c: a86c3c54
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d5: 1'
+        - 'w.aapd-1961 no. 54, 224 and n.4: 2'
     tags: [name:smirnov-andrei-a, name:adenauer-konrad, name:khrushchev-nikita-s]
   - id: cal.1961-02-17.canada
     when: By Feb. 17
@@ -11333,6 +12292,186 @@ entries:
     c: Kennedy sends the Senate the nomination of Frederick E. Nolting, Jr., Deputy Permanent Representative to NATO, as Ambassador to Viet-Nam.
     n: 'Memorandum from Clifton to Bundy, [FRUS 1961–63, I, doc. 19](https://history.state.gov/historicaldocuments/frus1961-63v01/d19) (n.2) Made public: FRUS 1961–63, I (1988). See [[cal.1961-03-15.vietnam]]. Names: Kennedy, Nolting. Check: the place; the office nominated to, which the note implies (the new Ambassador); the Senate Journal.'
     tags: [name:kennedy-john-f, name:nolting-frederick-e-jr]
+  - id: cal.1961-02-17.soviet-union-4
+    when: Feb. 17
+    date: '1961-02-17'
+    place: washington
+    thread: soviet-union
+    c: The Soviet Embassy informally asks the Department to release Igor Melekh, held on espionage charges, as a gesture to help relations.
+    n: 'Department to Moscow, telegram 1786, Apr. 20, [FRUS 1961–63, V, doc. 59](https://history.state.gov/historicaldocuments/frus1961-63v05/d59) (Secret; to Thompson; drafted by McSweeney and Boster, approved by Bowles), recounting. Made public: FRUS 1961–63, V (1998). To check: telegram 1431 to Moscow, Mar. 4 (711.6261/3–461; cited by FRUS 1961–63, V, doc. 59 n.2). See [[cal.1960-10-27.soviet-union-un]]. Names: Melekh. Check: the place.'
+    tags: [name:igor-y-melekh, polity:ussr]
+  - id: cal.1961-02-17.cuba-bay-of-pigs
+    when: Feb. 17
+    date: '1961-02-17'
+    thread: cuba-bay-of-pigs
+    c: A paper from the Deputy Director (Plans) is presented to the President, outlining courses open to the CIA.
+    n: '[FRUS 1961–63, X–XII, microfiche supp., doc. 259](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d259) (the CIA chronology). Made public: FRUS 1961–63, X–XII, microfiche supplement (1998).'
+  - id: cal.1961-02-17.west-germany
+    when: Feb. 17
+    date: '1961-02-17'
+    place: bonn
+    thread: west-germany
+    also: [soviet-union]
+    c: 'Ostermann von Roth: the Länder must consent to the cultural agreement with Moscow before signature, and neither their treaty commission nor the education ministers'' conference can stand in for them.'
+    n: '[[w.aapd-1961]], no. 19, 77 n.5. Made public: [[w.aapd-1961]]. Names: Ostermann von Roth. Check: the place.'
+    tags: [name:ernst-ludwig-ostermann-von-roth]
+  - id: cal.1961-02-17.berlin-and-vienna-3
+    when: Feb. 17
+    date: '1961-02-17'
+    place: washington
+    thread: berlin-and-vienna
+    also: [west-germany, soviet-union]
+    part_of: cal.1961-02-17.economy
+    c: 'Kennedy asks Brentano how Berlin will develop and whether new pressure, direct or indirect, is likely. Brentano: the silence was not misread; the Soviets will press again, the zone regime urging them, but will not blockade while they know the three would not accept it, nor sign a separate treaty unless tension rises elsewhere; after one, pressure step by step is possible, a latent and imminent danger.{1} Kennedy says Berlin went unnamed in his inaugural and message to Congress because it should not be raised artificially now, which means no less support; Brentano says Bonn had no doubt and sees no need to raise it.{2}'
+    n: '[[w.aapd-1961]], no. 53, 216-217. Made public: [[w.aapd-1961]]. Names: Kennedy, Brentano, Rusk.'
+    src:
+      c: 8ede4af8
+      rows:
+        - 'w.aapd-1961 no. 53, 216-217: 1'
+        - 'w.aapd-1961 no. 53, 216: 2'
+    tags: [name:kennedy-john-f, name:brentano-heinrich-von, name:rusk-dean]
+  - id: cal.1961-02-17.berlin-and-vienna-4
+    when: Feb. 17
+    date: '1961-02-17'
+    place: washington
+    thread: berlin-and-vienna
+    also: [west-germany, soviet-union]
+    follows:
+      - cal.1961-02-17.berlin-and-vienna-3
+    part_of: cal.1961-02-17.economy
+    c: Brentano tells Kennedy that Smirnov, not expected back till late March, has returned early and sees Adenauer that day with a message from Khrushchev; he guesses it answers Adenauer on repatriation and may propose bilateral talks, which Bonn is not ready for.
+    n: '[[w.aapd-1961]], no. 53, 217-218. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-17.berlin-and-vienna-3]], the printed order alone ([[w.aapd-1961]], no. 53, 217). Names: Brentano, Kennedy, Smirnov, Adenauer, Khrushchev.'
+    tags: [name:brentano-heinrich-von, name:kennedy-john-f, name:smirnov-andrei-a, name:adenauer-konrad, name:khrushchev-nikita-s]
+  - id: cal.1961-02-17.west-germany-2
+    when: Feb. 17
+    date: '1961-02-17'
+    place: washington
+    thread: west-germany
+    also: [comecon]
+    follows:
+      - cal.1961-02-17.berlin-and-vienna-4
+    part_of: cal.1961-02-17.economy
+    c: 'On Poland, Brentano names two burdens: the Oder-Neisse line, which millions of expellees will not now accept, and the rule against relations with states that recognize the zone, applied to Yugoslavia. Bonn wants better ties and has thought of a trade mission in Warsaw, Poland being the freest satellite; talks in Copenhagen between the ambassadors have so far met a negative Polish attitude.'
+    n: '[[w.aapd-1961]], no. 53, 218. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-17.berlin-and-vienna-4]], the printed order alone ([[w.aapd-1961]], no. 53, 218). Names: Brentano, Kennedy.'
+    tags: [name:brentano-heinrich-von, name:kennedy-john-f]
+  - id: cal.1961-02-17.west-germany-3
+    when: Feb. 17
+    date: '1961-02-17'
+    place: washington
+    thread: west-germany
+    also: [comecon, trade]
+    follows:
+      - cal.1961-02-17.west-germany-2
+    part_of: cal.1961-02-17.economy
+    c: 'Kennedy asks whether Beitz''s trips were known to the government: Brentano says Beitz told Adenauer and him of his plans and was optimistic, the government less so. Kennedy wants cordial relations with Poland and Bonn''s view; Brentano wants talks and contacts and awaits the Polish reaction; van Scherpenberg says a long trade treaty is being weighed; Rusk asks of Polish students, who are few.'
+    n: '[[w.aapd-1961]], no. 53, 219. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-17.west-germany-2]], the printed order alone ([[w.aapd-1961]], no. 53, 219). Names: Kennedy, Brentano, Beitz, Scherpenberg, Rusk, Adenauer.'
+    tags: [name:kennedy-john-f, name:brentano-heinrich-von, name:berthold-beitz, name:scherpenberg-albert-h-van, name:rusk-dean, name:adenauer-konrad]
+  - id: cal.1961-02-17.economy-gold-2
+    when: Feb. 17
+    date: '1961-02-17'
+    place: washington
+    thread: economy-gold
+    also: [europe-and-the-alliance, west-germany, foreign-aid]
+    follows:
+      - cal.1961-02-17.west-germany-3
+    part_of: cal.1961-02-17.economy
+    c: 'Kennedy on the payments balance: the gap comes from heavy, long commitments, NATO, SEATO, the UN and aid; the gold outflow brings calls to withdraw troops and cut aid; a recovered Germany and a strong America must solve it together. The troops will stay whatever the settlement, not as bargaining counters; Germany''s surplus comes largely from American or British money, and 350 million dollars a year go there for the forces. He wants a "happy agreement" soon; Americans find the German offer inadequate.'
+    n: '[[w.aapd-1961]], no. 53, 219-221. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-17.west-germany-3]], the printed order alone ([[w.aapd-1961]], no. 53, 219). Names: Kennedy, Brentano.'
+    tags: [name:kennedy-john-f, name:brentano-heinrich-von]
+  - id: cal.1961-02-17.economy-gold-3
+    when: Feb. 17
+    date: '1961-02-17'
+    place: washington
+    thread: economy-gold
+    also: [west-germany, foreign-aid]
+    follows:
+      - cal.1961-02-17.economy-gold-2
+    part_of: cal.1961-02-17.economy
+    c: 'Brentano: Germans know the American burden and will not shirk a common task; they thought their proposals would ease the foreign-exchange difficulty and will talk of more, in the OECD too and of Article 3 of the Treaty; development aid must counter communist inroads in the new states, the first German plan being adopted.'
+    n: '[[w.aapd-1961]], no. 53, 221-222. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-17.economy-gold-2]], the printed order alone ([[w.aapd-1961]], no. 53, 221). Names: Brentano, Kennedy.'
+    tags: [name:brentano-heinrich-von, name:kennedy-john-f]
+  - id: cal.1961-02-17.economy-gold-4
+    when: Feb. 17
+    date: '1961-02-17'
+    place: washington
+    thread: economy-gold
+    also: [west-germany, foreign-aid]
+    follows:
+      - cal.1961-02-17.economy-gold-3
+    part_of: cal.1961-02-17.economy
+    c: 'Brentano proposes OECD coordination of aid but keeping the bilateral talks, lest the world think the two countries at odds and the Soviets exploit it. Kennedy agrees: Dowling resumes the talks in Bonn and Ball takes the matter up in the OECD, to be settled before the German elections; Brentano suggests German experts in Washington for eight to ten days; Kennedy proposes taking it up that afternoon with Dillon and Ball, and speaks of Ball''s coming to Bonn in March.'
+    n: '[[w.aapd-1961]], no. 53, 222-223. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-17.economy-gold-3]], the printed order alone ([[w.aapd-1961]], no. 53, 222). Names: Brentano, Kennedy, Dowling, Ball, Dillon.'
+    tags: [name:brentano-heinrich-von, name:kennedy-john-f, name:dowling-walter-c, name:ball-george-w, name:dillon-c-douglas, ok:fields-time]
+  - id: cal.1961-02-17.testing
+    when: Feb. 17
+    date: '1961-02-17'
+    place: washington
+    thread: testing
+    also: [west-germany, europe-and-the-alliance]
+    follows:
+      - cal.1961-02-17.economy-gold-4
+    part_of: cal.1961-02-17.economy
+    c: 'Kennedy raises disarmament as of special concern to Adenauer: there must be subjects besides Berlin and Germany for talking with Khrushchev; McCloy''s group works first on a test ban, his deputy, Gullion, on disarmament, proposals soon. Brentano: it matches Adenauer''s view, the West should take the initiative, this being the one matter to discuss without touching others and progress the premise for the rest; the proposals must have all NATO''s support.'
+    n: '[[w.aapd-1961]], no. 53, 223. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-17.economy-gold-4]], the printed order alone ([[w.aapd-1961]], no. 53, 223). Names: Kennedy, Brentano, Adenauer, Khrushchev, McCloy, Gullion.'
+    tags: [name:kennedy-john-f, name:brentano-heinrich-von, name:adenauer-konrad, name:khrushchev-nikita-s, name:mccloy-john-j, name:gullion-edmund-a]
+  - id: cal.1961-02-17.west-germany-4
+    when: Feb. 17
+    date: '1961-02-17'
+    place: bonn
+    thread: west-germany
+    also: [soviet-union]
+    part_of: cal.1961-02-17.berlin-and-vienna
+    c: 'Smirnov: Khrushchev dictated parts of the memorandum himself and it was discussed in the Council of Ministers, so it is authentic; he reads it, then says for Khrushchev that he strives sincerely to improve relations and hopes for lasting friendly cooperation, to which Adenauer and his government should contribute.'
+    n: '[[w.aapd-1961]], no. 54, 224-225. Made public: [[w.aapd-1961]]. Names: Smirnov, Khrushchev, Adenauer.'
+    tags: [name:smirnov-andrei-a, name:khrushchev-nikita-s, name:adenauer-konrad]
+  - id: cal.1961-02-17.berlin-and-vienna-5
+    when: Feb. 17
+    date: '1961-02-17'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [soviet-union, west-germany]
+    follows:
+      - cal.1961-02-17.west-germany-4
+    part_of: cal.1961-02-17.berlin-and-vienna
+    c: 'Adenauer: the memorandum will be closely studied. The Western interests on Germany happily coincide with Bonn''s; the German question is international, a peace treaty needing the three Western powers and tied to disarmament and détente; Bonn has none with them either and has lived well without for 16 years, and has relations with Moscow, two trade agreements and an industrial exhibition planned, so the old view that a treaty must come first needs review.'
+    n: '[[w.aapd-1961]], no. 54, 225-226. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-17.west-germany-4]], the printed order alone ([[w.aapd-1961]], no. 54, 225). Names: Adenauer, Smirnov.'
+    tags: [name:adenauer-konrad, name:smirnov-andrei-a]
+  - id: cal.1961-02-17.west-germany-5
+    when: Feb. 17
+    date: '1961-02-17'
+    place: bonn
+    thread: west-germany
+    also: [soviet-union]
+    follows:
+      - cal.1961-02-17.berlin-and-vienna-5
+    part_of: cal.1961-02-17.berlin-and-vienna
+    c: 'Adenauer: Bonn sets great store by good relations with Moscow, as when he signed in 1955, and wishes to build on that; above all it wants a relaxation in the world, and will study the paper and seek a new exchange. He asks Smirnov to thank Khrushchev and send good wishes.'
+    n: '[[w.aapd-1961]], no. 54, 226-227. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-17.berlin-and-vienna-5]], the printed order alone ([[w.aapd-1961]], no. 54, 226). Names: Adenauer, Smirnov, Khrushchev.'
+    tags: [name:adenauer-konrad, name:smirnov-andrei-a, name:khrushchev-nikita-s]
+  - id: cal.1961-02-17.berlin-and-vienna-6
+    when: Feb. 17
+    date: '1961-02-17'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [soviet-union, west-germany]
+    follows:
+      - cal.1961-02-17.west-germany-5
+    part_of: cal.1961-02-17.berlin-and-vienna
+    c: 'Smirnov: after both wars the West helped Germany rearm and turn against the Soviet Union, not real German interests; Adenauer says he meant only the one point. Smirnov: the Geneva proposals aim at a treaty of all the wartime powers with both German states, though one between the Federal Republic and the Soviet Union, if Adenauer now means that, could be examined; no treaty makes Central Europe a standing danger. Moscow values what relations have brought, and Khrushchev wants them closer.'
+    n: '[[w.aapd-1961]], no. 54, 226-227. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-17.west-germany-5]], the printed order alone ([[w.aapd-1961]], no. 54, 226). Names: Smirnov, Adenauer, Khrushchev.'
+    tags: [name:smirnov-andrei-a, name:adenauer-konrad, name:khrushchev-nikita-s]
+  - id: cal.1961-02-17.west-germany-6
+    when: Feb. 17
+    date: '1961-02-17'
+    place: bonn
+    thread: west-germany
+    also: [soviet-union]
+    follows:
+      - cal.1961-02-17.berlin-and-vienna-6
+    part_of: cal.1961-02-17.berlin-and-vienna
+    c: A press communiqué on the Adenauer-Smirnov talk is agreed.
+    n: '[[w.aapd-1961]], no. 54, 227. The order: after [[cal.1961-02-17.berlin-and-vienna-6]], the printed order alone ([[w.aapd-1961]], no. 54, 227). Names: Adenauer, Smirnov.'
+    tags: [name:adenauer-konrad, name:smirnov-andrei-a]
   - id: cal.1961-02-18.transition-and-staff
     when: Feb. 18
     date: '1961-02-18'
@@ -11618,6 +12757,15 @@ entries:
     c: Kennedy asks for a paper on the Republic of China's support of the Chinese irregulars on the Burma–Laos border, treating in detail U.S. efforts to stop it; Kohler and Bundy pass the request to the Bureau of Far Eastern Affairs.
     n: '[FRUS 1961–63, XXIII, doc. 44](https://history.state.gov/historicaldocuments/frus1961-63v23/d44) (Rusk: "your request of Saturday, communicated ... by Mr. Kohler and Mr. Bundy"), and n.0 (Parsons: Kohler and Bundy told him the President wanted the paper). Made public: FRUS 1961–63, XXIII (1994). See [[cal.1961-02-20.burma]]. Names: Kennedy, Kohler, Bundy. Check: the place.'
     tags: [name:kennedy-john-f, name:kohler-foy-d, name:bundy-mcgeorge, a:polity:roc, a:polity:bu, a:polity:la]
+  - id: cal.1961-02-18.west-germany
+    when: Feb. 18
+    date: '1961-02-18'
+    place: bonn
+    thread: west-germany
+    also: [soviet-union, berlin-and-vienna]
+    c: Sattler proposes for the preamble of the cultural agreement that both governments further exchanges for persons they name regardless of residence.
+    n: '[[w.aapd-1961]], no. 19, 80 n.11. Made public: [[w.aapd-1961]]. Names: Sattler. Check: the place.'
+    tags: [name:sattler]
   - id: cal.1961-02-19.china-leadership
     when: Feb. 19
     date: '1961-02-19'
@@ -11849,7 +12997,7 @@ entries:
     thread: cuba-bay-of-pigs
     also: [intelligence]
     c: The CIA is to transfer 32 Cuban trainees and some 18 of its training personnel from a Canal Zone training site to the Bell Chase Naval Ammunition Depot in Louisiana.
-    n: 'Memorandum from Thomas C. Mann to Rusk, [FRUS 1961–63, X–XII, microfiche supp., doc. 243](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d243) (Feb. 16, 1961, the discussion) Made public: FRUS 1961–63, X–XII, microfiche supplement (2021). See [[cal.1961-02-16.cuba-bay-of-pigs]]. Check: that the transfer took place as announced.'
+    n: 'Memorandum from Thomas C. Mann to Rusk, [FRUS 1961–63, X–XII, microfiche supp., doc. 243](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d243) (Feb. 16, 1961, the discussion) Made public: FRUS 1961–63, X–XII, microfiche supplement (1998). See [[cal.1961-02-16.cuba-bay-of-pigs]]. Check: that the transfer took place as announced.'
     tags: [a:place:canal-zone, a:place:louisiana]
   - id: cal.1961-02-19.china
     when: Feb. 19
@@ -12237,7 +13385,7 @@ entries:
     place: washington
     thread: latin-america
     c: 'Rusk receives the Chilean Ambassador, Walter Mueller, on a courtesy call. Mueller mentions the credits Chile''s financial mission negotiated with the IMF and U.S. official and private lenders, and hopes the pending $100 million appropriation for Chilean reconstruction will be available soon. Rusk: a legislative logjam, but the request will be presented promptly; he asks about housing and agriculture. Mueller describes the Caja Central, the agrarian colonization, the new 10-year plan, and urges better coordination of lenders, project credits that cover local costs, and ICA training tied to projects. Rusk: the recipient may best coordinate; a plan to integrate U.S. official lending is under study.'
-    n: 'Memorandum of conversation, [FRUS 1961–63, X–XII, microfiche supp., doc. 23](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d23) (Feb. 20, 1961; Rusk, Mueller, Soto, Lane, Phillips; Central Files 725.5-MSP/2-2061; Official Use Only). Made public: FRUS 1961–63, X–XII, microfiche supplement (2021). Names: Rusk, Mueller, Soto, Lane, Phillips. Check: the place (the memorandum gives none); the supplement''s year.'
+    n: 'Memorandum of conversation, [FRUS 1961–63, X–XII, microfiche supp., doc. 23](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d23) (Feb. 20, 1961; Rusk, Mueller, Soto, Lane, Phillips; Central Files 725.5-MSP/2-2061; Official Use Only). Made public: FRUS 1961–63, X–XII, microfiche supplement (1998). Names: Rusk, Mueller, Soto, Lane, Phillips. Check: the place (the memorandum gives none); the supplement''s year.'
     tags: [name:rusk-dean, name:walter-mueller, name:fausto-soto, name:lane-samuel-o, name:phillips-robert-m, a:polity:cl]
   - id: cal.1961-02-20.space
     when: Feb. 20
@@ -12596,7 +13744,7 @@ entries:
     thread: latin-america
     also: [foreign-aid]
     c: By Feb. 20 Mueller, the Chilean Ambassador, has discussed with Ball the pending request for a $100 million appropriation for Chilean reconstruction, hoping it will be available as soon as possible.
-    n: '[FRUS 1961–63, X–XII, microfiche supp., doc. 23](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d23) (Mueller to Rusk, Feb. 20). Made public: FRUS 1961–63, X–XII, microfiche supplement (2021). See [[cal.1961-02-20.latin-america-2]]. Names: Mueller, Ball. Check: the day.'
+    n: '[FRUS 1961–63, X–XII, microfiche supp., doc. 23](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d23) (Mueller to Rusk, Feb. 20). Made public: FRUS 1961–63, X–XII, microfiche supplement (1998). See [[cal.1961-02-20.latin-america-2]]. Names: Mueller, Ball. Check: the day.'
     tags: [name:walter-mueller, name:ball-george-w]
   - id: cal.1961-02-20.latin-america-4
     when: By Feb. 20
@@ -12604,7 +13752,7 @@ entries:
     thread: latin-america
     also: [foreign-aid]
     c: By Feb. 20 Chile's financial mission has negotiated credits with the International Monetary Fund and U.S. official and private lenders.
-    n: '[FRUS 1961–63, X–XII, microfiche supp., doc. 23](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d23) (Mueller to Rusk, Feb. 20: "recently negotiated"). Made public: FRUS 1961–63, X–XII, microfiche supplement (2021). See [[cal.1961-02-20.latin-america-2]]. Check: the days, the amounts and the place.'
+    n: '[FRUS 1961–63, X–XII, microfiche supp., doc. 23](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d23) (Mueller to Rusk, Feb. 20: "recently negotiated"). Made public: FRUS 1961–63, X–XII, microfiche supplement (1998). See [[cal.1961-02-20.latin-america-2]]. Check: the days, the amounts and the place.'
     tags: [ok:fields-place, a:polity:cl]
   - id: cal.1961-02-20.space-2
     when: By Feb. 20
@@ -12819,6 +13967,49 @@ entries:
     c: McNamara asks the Joint Chiefs for their views on the Secretary of State's memorandum on foreign-policy considerations for defense budgets.
     n: 'Memorandum from Nitze to McNamara, Apr. 7, 1961, [FRUS 1961–63, VIII: National Security Policy, doc. 23](https://history.state.gov/historicaldocuments/frus1961-63v08/d23) and n.2 (not found). Made public: FRUS 1961–63, VIII (1996). Names: McNamara, Rusk.'
     tags: [name:mcnamara-robert-s, name:rusk-dean]
+  - id: cal.1961-02-20.united-nations
+    when: Feb. 20–Mar. 17
+    date: '1961-02-20'
+    place: nyc
+    thread: united-nations
+    c: The U.N. Commission on Human Rights holds its seventeenth session in New York, its eighteen members passing three votes unanimously. India, Pakistan and Afghanistan propose a World Freedom from Prejudice Year, which the U.S. backs strongly, knowing of American groups working toward the same in 1963, while the Europeans lack enthusiasm. Morosov of the Soviet Union agrees to do a Russian dance on the rostrum for a fourth unanimous vote, which does not come; on the other votes the Soviet bloc abstains rather than vote against principles the U.S. supports.
+    n: 'As Marietta Tree, the U.S. Representative, tells it, [FRUS 1961–63, XXV, doc. 292](https://history.state.gov/historicaldocuments/frus1961-63v25/d292) (Tree to Rusk, New York, Apr. 17; the session Feb. 20 to Mar. 17). Names: Morosov, Tree. Check: the days of the votes.'
+    tags: [name:morozov, name:tree-marietta-f]
+  - id: cal.1961-02-20.united-nations-2
+    when: Feb. 20–Mar. 17
+    date: '1961-02-20'
+    place: nyc
+    thread: united-nations
+    also: [jewish-diaspora]
+    part_of: cal.1961-02-20.united-nations
+    c: At the session the U.S. supports France in keeping "Anti-Semitism" in a resolution's title. Iraq, Afghanistan and Pakistan had voted with the Russians to drop it, for a return in kind, but the Communist bloc votes with the U.S. to keep it, to their evident chagrin. Tree cites anti-Semitic outrages in Russia from a B'nai B'rith document held by the U.N., which the Russians do not enjoy. Mrs. Roosevelt visits and suggests the U.S. might reconsider ratifying conventions on their merits; the Communist bloc professes delight, dismayed.
+    n: '[FRUS 1961–63, XXV, doc. 292](https://history.state.gov/historicaldocuments/frus1961-63v25/d292) (the personal-political notes). See [[cal.1961-02-20.united-nations]]. Names: Tree, Eleanor Roosevelt. Check: the days.'
+    tags: [name:tree-marietta-f, name:roosevelt-eleanor]
+  - id: cal.1961-02-20.united-nations-3
+    when: Feb. 20–Mar. 17
+    date: '1961-02-20'
+    place: nyc
+    thread: united-nations
+    part_of: cal.1961-02-20.united-nations
+    c: 'At the session U.S. initiatives isolate the three Soviet bloc members on several issues: Poland, the Ukrainian SSR and the USSR abstain on resolutions on advisory services, periodic reports and arbitrary arrest, and the members repeatedly reject bloc moves to delete references to the Secretary General. Afghanistan, Austria, France, India and Panama co-sponsor with the U.S. on periodic reporting, after much negotiation; Pakistan and the Philippines on information media; Venezuela on an amendment for study of the right of the arrested to counsel.'
+    n: '[FRUS 1961–63, XXV, doc. 292](https://history.state.gov/historicaldocuments/frus1961-63v25/d292) (the last paragraphs) (the amendment also asked for draft principles on arbitrary arrest). See [[cal.1961-02-20.united-nations]]. Check: the days.'
+  - id: cal.1961-02-20.cuba-bay-of-pigs
+    when: Feb. 20
+    date: '1961-02-20'
+    thread: cuba-bay-of-pigs
+    c: After a meeting with the President it is understood that at least two weeks will pass before a decision on using force; the force is not expanded to 1,000.
+    n: '[FRUS 1961–63, X–XII, microfiche supp., doc. 259](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d259) (the CIA chronology). Made public: FRUS 1961–63, X–XII, microfiche supplement (1998).'
+  - id: cal.1961-02-20.berlin-and-vienna-2
+    when: Feb. 20
+    date: '1961-02-20'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [soviet-union, west-germany]
+    follows:
+      - cal.1961-02-17.berlin-and-vienna
+    c: 'Duckwitz''s first analysis of the memorandum: nothing new in substance; the policy still rests on the Jan. 10, 1959 proposal; if Bonn resists a treaty, a separate one with the GDR ends the West Berlin occupation regime, access to be agreed with the GDR, only madmen starting a great war over it; an interim solution is offered vaguely; disarmament is not to be linked; its aim is bilateral German-Soviet talks on Germany.'
+    n: '[[w.aapd-1961]], no. 54, 225 n.7. Made public: [[w.aapd-1961]]. To check: Duckwitz''s first analysis of the Soviet memorandum, Feb. 20, 1961, VS-Bd. 2997 (704); B 150, Aktenkopien 1961, PA/AA (cited by [[w.aapd-1961]], no. 54, 225 n.7). The order: after [[cal.1961-02-17.berlin-and-vienna]], it analyses that paper. Names: Duckwitz. Check: the place.'
+    tags: [name:duckwitz-georg-ferdinand]
   - id: cal.1961-02-21.africa
     when: Feb. 21
     date: '1961-02-21'
@@ -13539,6 +14730,15 @@ entries:
     date: '1961-02-21'
     place: leopoldville
     thread: congo
+    also: [west-germany]
+    c: Munzel, the German Ambassador, presents his credentials to Kasavubu at Léopoldville.
+    n: '[[w.aapd-1961]], no. 32, 136 n.18. Names: Munzel, Kasavubu.'
+    tags: [name:kurt-munzel, name:kasavubu-joseph]
+  - id: cal.1961-02-21.congo-13
+    when: Feb. 21
+    date: '1961-02-21'
+    place: leopoldville
+    thread: congo
     c: The Embassy at Léopoldville reports to the Department on averting inflation, among the studies and recommendations Williams cites on Mar. 4.
     n: 'Telegram From the Embassy in the Congo to the Department of State, [FRUS 1961–63, XX, doc. 42](https://history.state.gov/historicaldocuments/frus1961-63v20/d42) (para. 3 and n.7) Made public: FRUS 1961–63, XX (1994). To check: telegram 1775 (Central Files 770G.00/2–2161, cited by FRUS 1961–63, XX, doc. 42 n.7). See [[cal.1961-03-04.congo-2]]. Check: the content.'
   - id: cal.1961-02-22.berlin-and-vienna
@@ -13957,6 +15157,24 @@ entries:
     thread: korea
     c: The Embassy at Seoul reports growing public pressure for a status of forces agreement and recommends high-level exploratory talks with the ROK before negotiations.
     n: 'Letter From Secretary of State Rusk to Secretary of Defense McNamara, [FRUS 1961–63, XXII, doc. 201](https://history.state.gov/historicaldocuments/frus1961-63v22/d201) (n.1 (Central Files 611.95B7/2–2261)) Made public: FRUS 1961–63, XXII (1996). To check: telegram 1063 (cited by FRUS 1961–63, XXII, doc. 201 n.1). See [[cal.1961-03-02.korea]]. Check: the hour.'
+  - id: cal.1961-02-22.berlin-and-vienna-3
+    when: Feb. 22
+    date: '1961-02-22'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [west-germany]
+    c: Janz takes a position on whether a plebiscite is compatible with the Basic Law.
+    n: '[[w.aapd-1961]], no. 23, 96 n.23. Made public: [[w.aapd-1961]]. To check: Janz''s opinion of Feb. 22, 1961 on a plebiscite and the Basic Law, with Reinkemeyer''s note of Mar. 3, VS-Bd. 3868 (704), PA/AA (cited by [[w.aapd-1961]], no. 23, 96 n.23). See [[cal.1961-01-20.berlin-and-vienna-5]]. Names: Janz. Check: what he says.'
+    tags: [name:friedrich-janz]
+  - id: cal.1961-02-22.indonesia-3
+    when: Feb. 22
+    date: '1961-02-22'
+    place: bonn
+    thread: indonesia
+    also: [west-germany]
+    c: 'Jansen sets out the history of West New Guinea: the Linggadjati agreement of Nov. 15, 1946 gave Indonesia the whole Netherlands Indies, with special status for areas refusing to join; in 1949 at The Hague sovereignty passed, the Dutch holding West New Guinea part of their kingdom until the Papuans decide.'
+    n: '[[w.aapd-1961]], no. 33, 141 n.8. Made public: [[w.aapd-1961]]. To check: Jansen''s note of Feb. 22, 1961 on West New Guinea, B 24 (Referat 204), Bd. 418, PA/AA (cited by [[w.aapd-1961]], no. 33, 141 n.8). Names: Jansen. Check: the place.'
+    tags: [name:josef-jansen]
   - id: cal.1961-02-23.conservation
     when: Feb. 23
     date: '1961-02-23'
@@ -14544,7 +15762,7 @@ entries:
     date: '1961-02-23'
     thread: cuba-bay-of-pigs
     c: Nitze tells Barnes that, as far as he is concerned, the Agency should "go ahead and do it."
-    n: 'Memorandum from Barnes to the Deputy Director (Plans), [FRUS 1961–63, X–XII, microfiche supp., doc. 244](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d244) (Mar. 1, 1961, para. 1b: "a comment by Paul Nitze to me on 23 February") Made public: FRUS 1961–63, X–XII, microfiche supplement (2021). See [[cal.1961-03-01.cuba-bay-of-pigs]]. Names: Nitze, Barnes. Check: the place; what "it" is (the project is withheld).'
+    n: 'Memorandum from Barnes to the Deputy Director (Plans), [FRUS 1961–63, X–XII, microfiche supp., doc. 244](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d244) (Mar. 1, 1961, para. 1b: "a comment by Paul Nitze to me on 23 February") Made public: FRUS 1961–63, X–XII, microfiche supplement (1998). See [[cal.1961-03-01.cuba-bay-of-pigs]]. Names: Nitze, Barnes. Check: the place; what "it" is (the project is withheld).'
     tags: [name:nitze-paul, name:barnes-c-tracy]
   - id: cal.1961-02-23.middle-east-2
     when: Feb. 23
@@ -14554,6 +15772,15 @@ entries:
     c: 'William Bundy, Deputy Assistant Secretary of Defense (ISA), writes the Under Secretary of State raising questions of interest to the Joint Chiefs of Staff on possible internal disturbances in Iran: what the U.S. reaction would be to the Shah''s request for help against a sizeable insurrection in the Iranian Army; whether U.S. forces should be sent to protect American lives if the Government lost control of rioting mobs; what course to take if anarchy followed the sudden removal of the Shah; and what faction or personality the U.S. prefers to succeed him on his death, abdication or overthrow.'
     n: 'Letter from the Assistant Secretary of State for Near Eastern and South Asian Affairs (Jones) to the Deputy Assistant Secretary of Defense for International Security Affairs (Bundy), [FRUS 1961–63, XVII, doc. 20](https://history.state.gov/historicaldocuments/frus1961-63v17/d20) (para. 1 and the four questions; n.1: letter I-18109/61, Feb. 23, 1961, not printed) Made public: FRUS 1961–63, XVII (1994). To check: William Bundy to the Under Secretary of State, letter I-18109/61, Feb. 23, 1961, Department of State, Central Files, 611.88/2–2361, and Washington National Records Center, RG 330, OSD Files, FRC 64 A 2382, Iran 000.1 (cited by FRUS 1961–63, XVII, doc. 20 n.1). See [[cal.1961-03-13.middle-east]]. Names: the Shah, William Bundy. Check: the place; that the questions are as Jones restates them; the Under Secretary''s name.'
     tags: [name:bundy-william, name:pahlavi-mohammed-reza]
+  - id: cal.1961-02-23.white-house-2
+    when: Feb. 23
+    date: '1961-02-23'
+    place: washington
+    thread: white-house
+    c: 'Rusk asks Bowles to look into publication of Foreign Relations of the United States: volumes in a regular chronological sequence, avoiding any look of politics or propaganda; perhaps after 15 years, though some would call that too soon. He cites the last administration''s interest in publishing China records of 1942–49.'
+    n: '[FRUS 1961–63, XXV, doc. 41](https://history.state.gov/historicaldocuments/frus1961-63v25/d41) (n.1). Made public: FRUS 1961–63, XXV (2001). To check: Rusk to Bowles, on publication of Foreign Relations, Department of State, Rusk Papers, Lot 72 D 192, Chron Files, Feb. 1961 (cited by FRUS 1961–63, XXV, doc. 41 n.1). Names: Rusk, Bowles. Check: the place; the thread.'
+    tags: [name:rusk-dean, name:bowles-chester]
+    aliases: [cal.1961-02-23.white-house-3]
   - id: cal.1961-02-24.crime-and-hijacking
     when: Feb. 24
     date: '1961-02-24'
@@ -15449,6 +16676,24 @@ entries:
     c: 'The Department instructs the Embassy at Tehran to tell the Shah that Harriman could visit Tehran between Mar. 12 and 14, after stops in several European countries, if the Shah wishes to invite him: "Highest levels in Washington have been concerned by the flagging morale of Shah in recent months and we believe it would be useful for Harriman to proceed to Tehran with personal greetings of President and to have general exchange of views with Shah without, of course, making any definite program commitments."'
     n: 'Telegram from the Embassy in Iran to the Department of State, [FRUS 1961–63, XVII, doc. 21](https://history.state.gov/historicaldocuments/frus1961-63v17/d21) (telegram 1164, Mar. 14, 1961, 2 p.m.; Secret; "Eyes only for President and Secretary. From Harriman"; Department of State, Central Files, 888.00/3–1461; n.1) Made public: FRUS 1961–63, XVII (1994). To check: Department of State telegram to Tehran, Feb. 24, 1961, Department of State, Central Files, 123-Harriman, W. Averell (cited by FRUS 1961–63, XVII, doc. 21 n.1). See [[cal.1961-03-13.middle-east-3]]. Names: the Shah, Harriman. Check: the telegram''s number and hour; the place: Washington by the Department.'
     tags: [name:harriman-w-averell, name:pahlavi-mohammed-reza]
+  - id: cal.1961-02-24.west-germany
+    when: Feb. 24
+    date: '1961-02-24'
+    place: bonn
+    thread: west-germany
+    also: [congo, united-nations, berlin-and-vienna]
+    c: Etzdorf notes that German share in the Congo fund was in doubt because the UN's first formula excluded the Federal Republic and a compromise risked admitting East Germany; the UN Secretariat has since removed the difficulty by an administrative rule.
+    n: '[[w.aapd-1961]], no. 32, 136 n.17. Made public: [[w.aapd-1961]]. To check: Etzdorf''s note of Feb. 24, 1961 on the Congo fund, B 130, Bd. 4777 B (300), PA/AA (cited by [[w.aapd-1961]], no. 32, 136 n.17). Names: Etzdorf. Check: the place.'
+    tags: [name:hasse-von-etzdorf]
+  - id: cal.1961-02-24.west-germany-2
+    when: Feb. 24
+    date: '1961-02-24'
+    place: bonn
+    thread: west-germany
+    also: [comecon]
+    c: Boss notes for van Scherpenberg and Duckwitz that Kennedy raised Poland with Brentano but did not pursue it, and that Brentano asks for a draft memorandum to the State Department setting out briefly and clearly Bonn's position on Poland and its problems.
+    n: '[[w.aapd-1961]], no. 53, 219 n.17. Made public: [[w.aapd-1961]]. To check: Boss''s note of Feb. 24, 1961 for van Scherpenberg and Duckwitz, VS-Bd. 8471 (Ministerbüro); B 150, Aktenkopien 1961, PA/AA (cited by [[w.aapd-1961]], no. 53, 219 n.17). Names: Brentano, Kennedy, Boss, Scherpenberg, Duckwitz. Check: the place.'
+    tags: [name:brentano-heinrich-von, name:kennedy-john-f, name:walter-boss, name:scherpenberg-albert-h-van, name:duckwitz-georg-ferdinand]
   - id: cal.1961-02-25.vietnam
     when: Feb. 25
     date: '1961-02-25'
@@ -15494,7 +16739,7 @@ entries:
     date: '1961-02-25'
     thread: cuba
     c: Three Joint Staff officers visit two training areas in Guatemala and the air base in Nicaragua. Colonel John R. Wright, the ground force evaluator, favorably impressed by Brigade 2506.
-    n: '[[w.poole-joint-chiefs-of-staff]], 110.'
+    n: '[[w.poole-joint-chiefs-of-staff]], 110. Check: the CIA chronology (FRUS 1961–63, X–XII, microfiche supp., doc. 259) dates the visit Feb. 25–27.'
     src:
       c: 62c65aa4
       rows:
@@ -16003,6 +17248,13 @@ entries:
     c: Kennedy's letter to Sihanouk of Feb. 20 and Sihanouk's rejoinder of Feb. 24 are both published in the Cambodian official press.
     n: 'Memorandum From Secretary of State Rusk to President Kennedy, [FRUS 1961–63, XXIV, doc. 21](https://history.state.gov/historicaldocuments/frus1961-63v24/d21) (Mar. 1, 1961, para. 3) See [[cal.1961-02-20.laos-3]]; [[cal.1961-02-24.cambodia]]. Names: Kennedy, Sihanouk. Check: the place; the paper.'
     tags: [name:kennedy-john-f, name:norodom-sihanouk]
+  - id: cal.1961-02-25.desegregation-schools
+    when: Feb. 25–26
+    date: '1961-02-25'
+    place: williamsburg-va
+    thread: desegregation-schools
+    c: Commission on Civil Rights' conference on schools in transition, called its third, at Williamsburg, Va.; its hearings printed.
+    n: '[[w.civil-rights-commission-hearings-1963]], 358. Check: the year and the order, the second being dated Mar. 1961.'
   - id: cal.1961-02-26.africa
     when: Feb. 26
     date: '1961-02-26'
@@ -16678,6 +17930,14 @@ entries:
     c: Bundy tasks the Department of State with a report for the President on the problem of Berlin.
     n: '[FRUS 1961–63, XIV, doc. 12](https://history.state.gov/historicaldocuments/frus1961-63v14/d12) (n.1: "At the end of February"). Made public: FRUS 1961–63, XIV (1993). See [[cal.1961-02-27.berlin-and-vienna]]. Names: Bundy. Check: the day.'
     tags: [name:bundy-mcgeorge]
+  - id: cal.1961-02-27.israel
+    when: Feb. 27
+    date: '1961-02-27'
+    place: washington
+    thread: israel
+    c: Harman's covering memorandum, with a memorandum on "Some Aspects of the Arab-Israeli Situation" under a note of Feb. 24; State's reply of May 1 answers it.
+    n: '[FRUS 1961–63, XVII, doc. 39](https://history.state.gov/historicaldocuments/frus1961-63v17/d39), n.1 (Harman''s memorandum, Tab A to Talbot''s paper). Made public: FRUS 1961–63, XVII (1994). To check: the memorandum of Feb. 27 itself, not printed. Names: Harman, Rusk.'
+    tags: [name:harman-avraham, name:rusk-dean]
   - id: cal.1961-02-28.open-housing-pa
     when: Feb. 28
     date: '1961-02-28'
@@ -18516,6 +19776,14 @@ entries:
     thread: european-community
     c: 'The Hague, telegram G–364: the Embassy reports conversations with Netherlands officials on EEC political consultations.'
     n: '[FRUS 1961–63, XIII, doc. 2](https://history.state.gov/historicaldocuments/frus1961-63v13/d2) n.1 (n.1; The Hague G–364, Feb. 28, 1961; Department of State, Central Files, 756.00/2–2861) Made public: FRUS 1961–63, XIII (1994). See [[cal.1961-03-24.european-community]], [[cal.1961-03-23.european-community]].'
+  - id: cal.1961-02.civil-rights-organizations-2
+    when: Feb.
+    date: 1961-02
+    place: detroit
+    thread: civil-rights-organizations
+    c: 'Ernest L. Brown Jr., Detroit Urban League, *Profile of Critical Social and Economic Problems Facing Negroes in Detroit*: employers and unions still conservative, if not reluctant, to promote Negroes to supervise white workers.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 457. To check: Brown, *Profile*, Feb. 1961, 3 (cited by [[w.civil-rights-commission-hearings-1963]], 458 n.*). Names: Ernest Brown.'
+    tags: [name:ernest-l-brown-jr, state:mi, city:detroit]
   - id: cal.1961-02.republican-party-3
     when: Feb., early
     date: 1961-02
@@ -18546,3 +19814,12 @@ entries:
         - 'w.ambrose-nixon-1987 626–27, 629: 1'
         - 'w.ambrose-nixon-1987 626 n.1: 2'
     tags: [name:nixon-richard-m, name:abplanalp-robert, name:annenberg-walter-h, name:dewey-thomas-e, name:nixon-pat, ok:fields-place]
+  - id: cal.1961-02-28.west-germany
+    when: Feb. 28
+    date: '1961-02-28'
+    place: bonn
+    thread: west-germany
+    also: [soviet-union, berlin-and-vienna]
+    c: Van Scherpenberg tells Brentano he agrees with Sattler's wording after thorough discussion with the other state secretary; it goes furthest in the preamble, its place in the treaty still open (exchange of letters, secret protocol and the like).
+    n: '[[w.aapd-1961]], no. 19, 80 n.11. Made public: [[w.aapd-1961]]. See [[cal.1961-02-18.west-germany]]. Names: van Scherpenberg, Brentano, Sattler.'
+    tags: [name:scherpenberg-albert-h-van, name:brentano-heinrich-von, name:sattler]

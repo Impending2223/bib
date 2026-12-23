@@ -5,20 +5,23 @@
 DIR is the session's directory under ~/.claude/projects/ (default: the newest one with a `subagents` directory). A row
 an agent: the assignment it was given, its model, its turns; tokens written out, sent afresh (written to the cache) and
 sent again (read from it), in thousands; the lapses, turns at which a context of over 60,000 tokens was sent afresh
-because the wait before them outlasted the cache; and the cost in units of one plain input token: 5 for a token written
-out, 1.25 for one sent afresh, 0.1 for one sent again. Units of two models are not the same money. Divide by the
-entries added to compare readings: a FRUS list of March 1961 cost a Sonnet reader 29,000 to 48,000 units an entry.
+because the wait before them outlasted the cache; and the dollars at list price, each reply priced by its own model
+(`tools/workflow/usage.py`, PRICES). Divide by the entries added to compare readings.
 """
 import argparse
 import glob
 import json
 import os
 import re
+import sys
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'workflow'))
+import usage as prices  # noqa: E402
 
 
 def rows(directory):
     for path in glob.glob(os.path.join(directory, 'subagents', '**', '*.jsonl'), recursive=True):
-        turns, first, model = {}, '', ''
+        turns, dollars, first, model = {}, {}, '', ''
         with open(path, encoding='utf-8') as handle:
             for line in handle:
                 try:
@@ -33,16 +36,18 @@ def rows(directory):
                 usage = message.get('usage')
                 if usage and message.get('id'):
                     model = message.get('model', '')
+                    key = prices.model_key(model)
+                    dollars[message['id']] = prices.price(usage, key)[0] if key else 0.0
                     turns[message['id']] = [usage.get(key) or 0 for key in (
-                        'output_tokens', 'cache_creation_input_tokens', 'cache_read_input_tokens', 'input_tokens')]
+                        'output_tokens', 'cache_creation_input_tokens', 'cache_read_input_tokens')]
         if not turns:
             continue
         seen = list(turns.values())
-        out, fresh, again, plain = (sum(turn[k] for turn in seen) for k in range(4))
+        out, fresh, again = (sum(turn[k] for turn in seen) for k in range(3))
         lapses = [turn[1] for turn in seen[1:] if turn[1] > 60000 and turn[1] > turn[2]]
         name = re.search(r'assign/([\w.-]+)\.md', first)
         yield (name[1] if name else ' '.join(first.split())[:44], model.replace('claude-', ''), len(seen), out, fresh,
-               again, len(lapses), 5 * out + 1.25 * fresh + 0.1 * again + plain)
+               again, len(lapses), sum(dollars.values()))
 
 
 def main():
@@ -54,11 +59,11 @@ def main():
     directory = args.dir or (os.path.dirname(max(found, key=os.path.getmtime)) if found else '')
     if not directory:
         raise SystemExit('no session with agents found under ~/.claude/projects')
-    print(f"{'agent':44} {'model':12} {'turns':>5} {'out k':>6} {'fresh k':>8} {'again k':>8} {'lapses':>6} {'units k':>8}")
-    for name, model, turns, out, fresh, again, lapses, units in sorted(rows(directory)):
+    print(f"{'agent':44} {'model':12} {'turns':>5} {'out k':>6} {'fresh k':>8} {'again k':>8} {'lapses':>6} {'dollars':>8}")
+    for name, model, turns, out, fresh, again, lapses, cost in sorted(rows(directory)):
         if args.grep.lower() in name.lower():
             print(f'{name[:44]:44} {model[:12]:12} {turns:5} {out / 1e3:6.0f} {fresh / 1e3:8.0f} {again / 1e3:8.0f} '
-                  f'{lapses:6} {units / 1e3:8.0f}')
+                  f'{lapses:6} {cost:8.2f}')
 
 
 if __name__ == '__main__':

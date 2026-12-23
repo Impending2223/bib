@@ -4,9 +4,9 @@
 
 STYLE (keep it):
  1. A file of rows both sides added to (ROWS) keeps both sides' rows, a row once; a register of witnesses, an id once,
-    our row standing. A file only the queue session edits (OURS) keeps our side. Any other file is named, not touched.
+    our row standing; so a key of the registers of people, polities and provenance (KEYED). A file only the queue session edits (OURS) keeps our side. Any other file is named, not touched.
  2. One id given on the two branches to two events (an entry whose line is in conflict and has no base): both stand.
-    Ours keeps the id; theirs takes the next free number, and what their branch wrote to that id (links, `follows:`,
+    Ours keeps the id; theirs takes the next number no id or alias has, and what their branch wrote to that id (links, `follows:`,
     witnesses, patches, notes) is changed with it. A flagged pair may still be one event: `./bib dupes` tells.
  3. An entry both sides changed (its conflict has a base) is left for a person.
 """
@@ -17,8 +17,9 @@ import subprocess
 import sys
 from collections import Counter
 
-ROWS = ("inbox/new-entries.tsv", "rules/owner-words/", "sources/people.yaml", "sources/witnesses/",
+ROWS = ("inbox/new-entries.tsv", "rules/owner-words/", "sources/witnesses/",
         "sources/places.yaml", "notes/leads.md", "notes/press.md", "notes/procurement.md")
+KEYED = ("sources/people.yaml", "sources/polities.yaml", "sources/provenance.yaml")
 OURS = ("notes/threads.md", "work/", "notes/proposals/frus-survey.tsv")
 MARK = re.compile(r"(?ms)^<<<<<<< [^\n]*\n(.*?)^=======\n(.*?)^>>>>>>> [^\n]*\n")
 WID = re.compile(r"(?m)^- id: (\S+)")
@@ -40,6 +41,9 @@ def both(f, s):
             have = set(WID.findall(s[:m.start()] + a + s[m.end():]))
             parts = [p for p in re.split(r"(?m)^(?=- id: )", b) if p]
             return a + "".join(p for p in parts if not (WID.match(p) and WID.match(p)[1] in have))
+        if f in KEYED:
+            have = {x.split(": ")[0] for x in (s[:m.start()] + a + s[m.end():]).split("\n")}
+            return a + "".join(x + "\n" for x in b.rstrip("\n").split("\n") if x and x.split(": ")[0] not in have)
         have = set(a.split("\n"))
         return a + "".join(x + "\n" for x in b.rstrip("\n").split("\n") if x not in have)
     return MARK.sub(one, s)
@@ -54,7 +58,7 @@ def twice_given(s):
     """The ids of a section file whose line is in conflict and has no base (STYLE 2)."""
     out = []
     for m in re.finditer(r"(?ms)^  - id: (\S+)\n.*?(?=^  - id: |^\S|\Z)", s):
-        if re.search(r"(?ms)^      - field: c\n(?:        .*\n)*?        base: null\n", m[0]):
+        if re.search(r"(?m)^      - field: c\n(?:        .*\n)*?        base: null\n", m[0]):
             out.append(m[1])
     return out
 
@@ -63,6 +67,9 @@ def split_ids(theirs):
     files = sorted(glob.glob("lists/cal/*.yaml"))
     text = {f: open(f, encoding="utf-8").read() for f in files}
     ids = {i for s in text.values() for i in re.findall(r"(?m)^  - id: (\S+)", s)}
+    ids |= {i for s in text.values() for a in re.findall(r"(?m)^    aliases: \[(.*)\]$", s) for i in a.split(", ")}
+    ids |= {i for s in text.values() for a in re.findall(r"(?m)^    aliases:\n((?:      - .*\n)+)", s)
+            for i in re.findall(r"- (\S+)", a)}
     new = {}
     for f, s in text.items():
         for i in twice_given(s):
@@ -107,7 +114,7 @@ def main():
         sys.exit("no merge is open")
     left = 0
     for f in filter(None, git("diff", "--name-only", "--diff-filter=U").split("\n")):
-        if not f.startswith(ROWS + OURS):
+        if not f.startswith(ROWS + KEYED + OURS):
             print("by hand:", f)
             left = 1
             continue
@@ -116,8 +123,9 @@ def main():
         with open(f, "w", encoding="utf-8") as fh:
             fh.write(both(f, s))
         git("add", f)
+    hand = [":!" + f for f in filter(None, git("diff", "--name-only", "--diff-filter=U").split("\n"))]
     split_ids(theirs)
-    git("add", "-u", "lists", "sources", "notes", "inbox")
+    git("add", "-u", "--", "lists", "sources", "notes", "inbox", *hand)      # a file left by hand stays unmerged
     return left
 
 
