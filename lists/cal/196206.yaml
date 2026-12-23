@@ -698,15 +698,17 @@ entries:
     place: california
     thread: governors
     also: [elections-1962]
-    c: 'California primaries for governor. Republican: Nixon over Shell, 1,285,151 to 656,542, 65.4 percent.{1} Democratic: Governor Brown renominated over Stuart, 1,739,792 to 103,654, 81.4 percent.{2}'
-    n: '[*Statement of Vote, Consolidated Primary Election, June 5, 1962*](https://archive.org/details/stateofcaliforn195262cali/page/n364) (Cal. Secretary of State), 6–7. Brown''s share and Stuart''s count: [Wikipedia, "1962 California gubernatorial election"](https://en.wikipedia.org/wiki/1962_California_gubernatorial_election). [[w.nixon-rn]], 241 (Nixon over Shell, Shell over a third of the vote); [[w.novak-agony-of-the-g]], 86 (Knight withdrawn with hepatitis; Shell, from the right, the stronger threat: Rubel raising funds for him, the Los Angeles County Committee and Gaston''s Young Republicans his). To check: [[w.rarick-california-rising]]. Names: Nixon, Shell, Brown.'
+    c: 'California primaries for governor. Republican: Nixon over Shell, 1,285,151 to 656,542, 65.4 percent.{1} Democratic: Governor Brown renominated over Stuart, 1,739,792 to 103,654, 81.4 percent.{2} The contest with Shell, and Nixon''s break with the John Birch Society, shift many ultraconservatives to Shell and leave scars through the general election.{3}'
+    n: '[*Statement of Vote, Consolidated Primary Election, June 5, 1962*](https://archive.org/details/stateofcaliforn195262cali/page/n364) (Cal. Secretary of State), 6–7. Brown''s share and Stuart''s count: [Wikipedia, "1962 California gubernatorial election"](https://en.wikipedia.org/wiki/1962_California_gubernatorial_election). [[w.nixon-rn]], 241 (Nixon over Shell, Shell over a third of the vote); [[w.novak-agony-of-the-g]], 86 (Knight withdrawn with hepatitis; Shell, from the right, the stronger threat: Rubel raising funds for him, the Los Angeles County Committee and Gaston''s Young Republicans his); [[w.witcover-resurrection-of-richard-nixon]], 30; [[w.ambrose-nixon-1987]], 659 (Nixon over Shell, two to one). To check: [[w.rarick-california-rising]]. Names: Nixon, Shell, Brown.'
     src:
-      c: bd2d29f8
+      c: 5d771b32
       rows:
         - 'https://archive.org/details/stateofcaliforn195262cali/page/n364: 1, 2'
         - 'https://en.wikipedia.org/wiki/1962_California_gubernatorial_election: 1, 2'
         - 'w.nixon-rn 241: 1'
         - 'w.novak-agony-of-the-g 86: 1'
+        - 'w.witcover-resurrection-of-richard-nixon 30: 3'
+        - 'w.ambrose-nixon-1987 659: ?'
     tags: [name:nixon-richard-m, name:shell-joseph-c, state:ca, name:brown-edmund-g, a:place:california]
     time_range:
       - 1962-06-06T03:00Z
@@ -1216,6 +1218,14 @@ entries:
     c: '*Swift v. Fourth National Bank*, U.S. District Court for the Middle District of Georgia, Judge Elliott: lawyers and state judges in private estate litigation are not state officers acting under color of law within the civil rights acts, which reach no private invasion of rights; the complaint against the bank dismissed for want of jurisdiction.'
     n: '[*Swift v. Fourth National Bank*, 205 F. Supp. 563](https://static.case.law/f-supp/205/case-pdfs/0563-01.pdf) (M.D. Ga. 1962). [[w.civil-rights-presidents-program-1963]], 161 (Ervin cites it on July 25, 1963). Names: Elliott. Check: that the judge is J. Robert Elliott.'
     tags: [name:elliott-j-robert, state:ga]
+  - id: cal.1962-06-06.press-and-broadcasting
+    when: June 6
+    date: '1962-06-06'
+    thread: press-and-broadcasting
+    also: [republican-party]
+    c: 'C. R. Foster, in the *Christian Century*: *Six Crises* shows Nixon to be "sensitive and intelligent rather than cynical."'
+    n: '[[w.ambrose-nixon-1987]], 640. To check: *Christian Century*, June 6, 1962 (cited by [[w.ambrose-nixon-1987]], 640 n.60). Names: Foster, Nixon.'
+    tags: [name:c-r-foster, name:nixon-richard-m]
   - id: cal.1962-06-06.comecon
     when: June 6–7
     date: '1962-06-06'
@@ -2917,6 +2927,14 @@ entries:
     c: Zhu De 朱德 flies to Wuhan 武汉, Hubei 湖北省.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1843. Made public: [[w.zhu-de-nianpu-xinbian]], III, 1843 (2016; marking not seen). Names: Zhu De.'
     tags: [polity:prc, name:zhu-de, a:place:wuhan, a:place:hubei]
+  - id: cal.1962-06-14.elections-1960
+    when: June 14
+    date: '1962-06-14'
+    thread: elections-1960
+    also: [republican-party]
+    c: 'John Eisenhower writes Nixon why his father did not do more in 1960: "He was beginning to develop physical symptoms, such as heart flutters"; the President did not meet Nixon the night after the election because John had "practically shoved him on the airplane" to Augusta to rest; Eisenhower was "more tired and more discouraged than any of us had seen him," saying, "The whole thing has been useless; I might as well have been having fun these last eight years."'
+    n: '[[w.ambrose-nixon-1987]], 655. To check: John Eisenhower to RN, June 14, 1962, Vice Presidential Papers (cited by [[w.ambrose-nixon-1987]], 655 n.17). Names: John Eisenhower, Nixon, Eisenhower.'
+    tags: [name:eisenhower-john-s-d, name:nixon-richard-m, name:eisenhower-dwight-d, ok:fields-time]
   - id: cal.1962-06-14.france
     when: June 14–17
     date: '1962-06-14'
@@ -6581,3 +6599,11 @@ entries:
       text:
         - 'Jackson (1973): one useful result of the controversy was that SAC''s analysts and the rest of the community established good relations and, at the working level, something like a meeting of minds ([[w.jackson-allen-welsh-dulles-vol-5]], 137).'
     tags: [name:lawrence-a-hyland]
+  - id: cal.1962-06.elections-1962-2
+    when: June, after the primary
+    date: 1962-06
+    at: after 1962-06-05
+    thread: elections-1962
+    c: Having beaten Shell two to one, Nixon prepares to fight Brown, whom he badly underrates, interoffice memos calling the governor "Patsy Brown," and plans a campaign peaking on the eve of the election.
+    n: '[[w.ambrose-nixon-1987]], 659. Names: Nixon, Shell, Brown. Check: the days of the memos.'
+    tags: [name:nixon-richard-m, name:shell-joseph-c, name:brown-edmund-g, state:ca, ok:fields-place]

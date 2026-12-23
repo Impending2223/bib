@@ -11,12 +11,13 @@ entries:
     thread: defense-clifford
     also: [transition-and-staff]
     c: 'Clifford sworn in as Secretary of Defense in the East Room;{1} McNamara gone to the World Bank.{2} Chief Justice Warren gives the oath. Johnson: "After a very long and sometimes secret courtship, we are finally making an honest man out of him."{3}'
-    n: 'Remarks at the Swearing In of Clark Clifford as Secretary of Defense, [1968–69 Pub. Papers 301](https://www.govinfo.gov/content/pkg/PPP-1968-book1/pdf/PPP-1968-book1.pdf#page=379) (Mar. 1, 1968). [[w.clifford-counsel-to-the-president-2]], 489 (noon, Warren giving the oath; Johnson: "making an honest man out of him"). See [[cal.1968-01-19.defense]]. Names: Clifford, McNamara, Johnson, Warren.'
+    n: 'Remarks at the Swearing In of Clark Clifford as Secretary of Defense, [1968–69 Pub. Papers 301](https://www.govinfo.gov/content/pkg/PPP-1968-book1/pdf/PPP-1968-book1.pdf#page=379) (Mar. 1, 1968). [[w.clifford-counsel-to-the-president-2]], 489 (noon, Warren giving the oath; Johnson: "making an honest man out of him"); [[w.witcover-resurrection-of-richard-nixon]], 277 (Clifford sworn in as Secretary of Defense). See [[cal.1968-01-19.defense]]. Names: Clifford, McNamara, Johnson, Warren.'
     src:
       c: b1998c74
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1968-book1/pdf/PPP-1968-book1.pdf#page=379: 1, 2'
         - 'w.clifford-counsel-to-the-president-2 489: 1, 3'
+        - 'w.witcover-resurrection-of-richard-nixon 277: ?'
     tags: [name:clifford-clark, name:mcnamara-robert-s, name:johnson-lyndon-b, name:warren-earl, ok:note-substance]
   - id: cal.1968-03-01.open-housing
     when: Mar. 1
@@ -69,9 +70,14 @@ entries:
     when: Mar. 1
     date: '1968-03-01'
     thread: elections-1968-republican-nomination
-    c: Rockefeller "ready and willing" to run "if called."
-    n: '[[w.cq-weekly-report]], Aug. 16, 1968, 2187 To check: CQ''s report at the time, Weekly Report p. 485 (cited by [[w.cq-weekly-report]], Aug. 16, 1968, 2187). Names: Rockefeller.'
-    tags: [name:rockefeller-nelson]
+    c: 'Rockefeller "ready and willing" to run "if called."{1} After a round of talks with fellow governors at their meeting, where Romney withdrew: the party "wants to remain united" and to nominate someone who can win independents and Democrats; he will not create dissension by contending.{2}'
+    n: '[[w.cq-weekly-report]], Aug. 16, 1968, 2187; [[w.witcover-resurrection-of-richard-nixon]], 255. To check: CQ''s report at the time, Weekly Report p. 485 (cited by [[w.cq-weekly-report]], Aug. 16, 1968, 2187). Names: Rockefeller, Romney.'
+    src:
+      c: a4cae320
+      rows:
+        - 'w.cq-weekly-report Aug. 16, 1968, 2187: 1'
+        - 'w.witcover-resurrection-of-richard-nixon 255: 1, 2'
+    tags: [name:rockefeller-nelson, name:romney-george-w]
     time_range:
       - 1968-03-01T14:00Z
       - 1968-03-01T22:00Z
@@ -233,7 +239,7 @@ entries:
     thread: vietnam-205000
     also: [defense-clifford]
     c: 'The Clifford task force''s first meeting, on a draft memorandum from Gelb''s staff in International Security Affairs: more troops alone will not gain the objectives; the enemy will match them;{1} "total Americanization."{2} Clifford''s questions to the military: will 205,000 do it?{3} No assurance.{4}'
-    n: '[FRUS 1964–68, VI, doc. 100](https://history.state.gov/historicaldocuments/frus1964-68v06/d100) (the editorial note). [[w.clifford-counsel-to-the-president-2]], 493–94 (Clifford''s questions, by his account; no record of them); [[w.bernstein-guns-or-butter]], 479 (Clifford''s questions to Wheeler and their answers); [[w.zaroulis-who-spoke-up]], 159 (Clifford, the new Secretary of Defense, makes his own study of the request for 206,000 more troops; the Pentagon''s "hidden doves"; undated). See [[cal.1968-02-28.vietnam-205000]]. Names: Clifford, Gelb.'
+    n: '[FRUS 1964–68, VI, doc. 100](https://history.state.gov/historicaldocuments/frus1964-68v06/d100) (the editorial note). [[w.clifford-counsel-to-the-president-2]], 493–94 (Clifford''s questions, by his account; no record of them); [[w.bernstein-guns-or-butter]], 479 (Clifford''s questions to Wheeler and their answers); [[w.zaroulis-who-spoke-up]], 159 (Clifford, the new Secretary of Defense, makes his own study of the request for 206,000 more troops; the Pentagon''s "hidden doves"; undated); [[w.witcover-resurrection-of-richard-nixon]], 276–78 (task force; the military''s request, "in the aftermath of Tet"). Check: the figure. Witcover gives 206,000 more troops, bringing the American presence to "more than 714,000" (276); this entry has 205,000. See [[cal.1968-02-28.vietnam-205000]]. Names: Clifford, Gelb.'
     src:
       c: dd334894
       rows:
@@ -241,6 +247,7 @@ entries:
         - 'w.clifford-counsel-to-the-president-2 493–94: 2, 3'
         - 'w.bernstein-guns-or-butter 479: 3, 4'
         - 'w.zaroulis-who-spoke-up 159: ?'
+        - 'w.witcover-resurrection-of-richard-nixon 276–78: ?'
     tags: [name:clifford-clark, name:gelb-leslie-h]
     time_range:
       - 1968-03-02T14:00Z
@@ -761,6 +768,14 @@ entries:
       - 1968-03-04T14:00Z
     time_band: evening
     time_zone: Asia/Shanghai
+  - id: cal.1968-03-04.elections-1968-nixon
+    when: By Mar. 4
+    date: '1968-03-04'
+    place: nyc
+    thread: elections-1968-nixon
+    c: 'New York, a Nixon staff strategy meeting without Nixon. Brownell: Nixon must say he would end the war; "Ike did it in 1952." Others think it a terrible idea; some younger aides do not bother to argue it.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 257–58. Check: the day. Names: Nixon, Brownell.'
+    tags: [name:nixon-richard-m, name:brownell-herbert-jr]
   - id: cal.1968-03-05.students-los-angeles
     when: Mar. 5–8
     date: '1968-03-05'
@@ -790,15 +805,16 @@ entries:
     place: washington
     thread: robert-kennedy-campaign-decision
     also: [elections-1968]
-    c: 'Robert Kennedy and Edward Kennedy with Dutton and O''Donnell.{1} Edward Kennedy: "I think Bob is going to run."{2} Dutton leaves feeling the decision made. By Dutton''s account.{3}'
-    n: '[[w.schlesinger-robert-kennedy-and-his]], 846; [[w.thomas-robert-kennedy]], 358 (Kennedy asks Dutton to sound Edward Kennedy; Edward Kennedy: "I think Bobby is going to run. The thing to do is to make sense of it"); [[w.witcover-85-days]], 54–55 (Tuesday, Mar. 5, Dutton with Edward Kennedy in his Senate office: "Bob''s just about made up his mind to run. The thing now is to make sense of it"; then to Robert Kennedy''s office for a three-hour lunch on the when and how; announcement discussed for Thursday, Mar. 7; not O''Donnell). Check: Thomas dates it Monday, Mar. 4 (358). To check: [[w.newfield-robert-kennedy]], 211–12 (cited by [[w.schlesinger-robert-kennedy-and-his]], 846 n.23). Names: Robert Kennedy, Edward Kennedy, Dutton, O''Donnell.'
+    c: 'Robert Kennedy and Edward Kennedy with Dutton and O''Donnell.{1} Edward Kennedy: "I think Bob is going to run."{2} Dutton leaves feeling the decision made. By Dutton''s account.{3} Kennedy considers announcing before the primary; it is agreed that a move would look "ruthless," and he waits.{4}'
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 846; [[w.thomas-robert-kennedy]], 358 (Kennedy asks Dutton to sound Edward Kennedy; Edward Kennedy: "I think Bobby is going to run. The thing to do is to make sense of it"); [[w.witcover-85-days]], 54–55 (Tuesday, Mar. 5, Dutton with Edward Kennedy in his Senate office: "Bob''s just about made up his mind to run. The thing now is to make sense of it"; then to Robert Kennedy''s office for a three-hour lunch on the when and how; announcement discussed for Thursday, Mar. 7; not O''Donnell); [[w.witcover-resurrection-of-richard-nixon]], 262. Check: Thomas dates it Monday, Mar. 4 (358). To check: [[w.newfield-robert-kennedy]], 211–12 (cited by [[w.schlesinger-robert-kennedy-and-his]], 846 n.23). Names: Robert Kennedy, Edward Kennedy, Dutton, O''Donnell.'
     src:
-      c: 0fedc22b
+      c: 46bb436a
       rows:
         - 'w.schlesinger-robert-kennedy-and-his 846: 1, 2, 3'
         - 'w.thomas-robert-kennedy 358: 1, 2'
         - 'via w.thomas-robert-kennedy 358 n.i-think-bobby-is-going-to-run: 1, 2'
         - 'w.witcover-85-days 54–55: ?'
+        - 'w.witcover-resurrection-of-richard-nixon 262: 1, 2, 3, 4'
     tags: [name:kennedy-robert-f, name:kennedy-edward-m, name:dutton-frederick-g, name:odonnell-kenneth-p]
     variants:
       - unit: '2'
@@ -824,9 +840,14 @@ entries:
     date: '1968-03-05'
     place: new-hampshire
     thread: elections-1968-nixon
-    c: 'New Hampshire, a week before the primary: Nixon''s tour of six towns of the south, Hampton, Exeter, Raymond, Plaistow, Nashua and Salem. "We ended that war, we will end this one and win the peace"; "End the War and Win the Peace."'
-    n: '[[w.white-making-of-the-president-1969]], 130. Check: the day. Names: Nixon.'
-    tags: [name:nixon-richard-m, state:nh, a:place:new-hampshire, a:place:nashua]
+    c: 'New Hampshire, a week before the primary: Nixon''s tour of six towns of the south, Hampton, Exeter, Raymond, Plaistow, Nashua and Salem. "We ended that war, we will end this one and win the peace"; "End the War and Win the Peace."{1} At Hampton: "If in November this war is not over," the people will be justified in electing new leadership, "and I pledge to you that new leadership will end the war and win the peace in the Pacific." Reporters press him on how; Democrats say he is bound to give Johnson any answer now.{2}'
+    n: '[[w.white-making-of-the-president-1969]], 130; [[w.witcover-resurrection-of-richard-nixon]], 258. Check: the day. Check: Witcover dates the Hampton speech Mar. 4. Names: Nixon, Johnson.'
+    src:
+      c: fe032965
+      rows:
+        - 'w.white-making-of-the-president-1969 130: 1'
+        - 'w.witcover-resurrection-of-richard-nixon 258: 2'
+    tags: [name:nixon-richard-m, state:nh, a:place:new-hampshire, a:place:nashua, name:johnson-lyndon-b]
   - id: cal.1968-03-05.king-memphis
     when: Mar. 5
     date: '1968-03-05'
@@ -1046,14 +1067,15 @@ entries:
     place: new-hampshire
     thread: elections-1968-johnson
     also: [democratic-party]
-    c: 'New Hampshire.{1} Johnson''s write-in campaign, Boutin its organizer, a full-page advertisement in the State''s newspapers: "the Communists in Vietnam are watching the New Hampshire primary."{2} Its radio spots against "fuzzy thinking and surrender";{3} Governor King: McCarthy "a champion of appeasement and surrender"; McIntyre: McCarthy the friend of "draft-dodgers and deserters."{4}'
-    n: '[[w.chester-american-melodrama]], 98 (the advertisement, Mar. 6; the spots and the Governor''s and McIntyre''s words not dated). To check: The Johnson write-in''s full-page advertisement in the New Hampshire newspapers, Mar. 6, 1968 (cited by [[w.chester-american-melodrama]], 98); The Johnson write-in''s radio spots, New Hampshire, March 1968 (cited by [[w.chester-american-melodrama]], 98). See [[cal.1968-01-03.elections-1968]]. Names: Boutin, John W. King, McIntyre, McCarthy, Johnson.'
+    c: 'New Hampshire.{1} Johnson''s write-in campaign, Boutin its organizer, a full-page advertisement in the State''s newspapers: "the Communists in Vietnam are watching the New Hampshire primary."{2} Its radio spots against "fuzzy thinking and surrender";{3} Governor King: McCarthy "a champion of appeasement and surrender"; McIntyre: McCarthy the friend of "draft-dodgers and deserters."{4} King, in print and on radio: a McCarthy victory would produce "dancing in the streets of Hanoi." Boutin, by early March: anything under 40 percent would be disastrous for McCarthy.{5}'
+    n: '[[w.chester-american-melodrama]], 98 (the advertisement, Mar. 6; the spots and the Governor''s and McIntyre''s words not dated); [[w.witcover-resurrection-of-richard-nixon]], 256. To check: The Johnson write-in''s full-page advertisement in the New Hampshire newspapers, Mar. 6, 1968 (cited by [[w.chester-american-melodrama]], 98); The Johnson write-in''s radio spots, New Hampshire, March 1968 (cited by [[w.chester-american-melodrama]], 98). See [[cal.1968-01-03.elections-1968]]. Names: Boutin, John W. King, McIntyre, McCarthy, Johnson.'
     src:
-      c: 2fadd9e2
+      c: a88c6634
       rows:
         - 'w.chester-american-melodrama 98: 1, 2, 3, 4'
         - 'via x.1968-03-06.the-johnson-write-ins-full-page-advertisement-in: 2'
         - 'via x.1968-03.the-johnson-write-ins-radio-spots-new-hampshire: 3'
+        - 'w.witcover-resurrection-of-richard-nixon 256: 1, 2, 3, 4, 5'
     tags: [name:boutin-bernard-l, name:king-john-w, name:mcintyre-thomas-j, name:mccarthy-eugene-j, name:johnson-lyndon-b, state:nh, a:place:new-hampshire]
   - id: cal.1968-03-06.republican-party
     when: Mar. 6
@@ -1061,11 +1083,12 @@ entries:
     thread: republican-party
     also: [elections-1968]
     c: Agnew chairman of the national Draft Rockefeller headquarters, set up by Al Abrahams a few days after Agnew's own Draft Rockefeller movement in Maryland, at the end of February.
-    n: '[[w.chester-american-melodrama]], 220. Names: Agnew, Rockefeller.'
+    n: '[[w.chester-american-melodrama]], 220; [[w.witcover-resurrection-of-richard-nixon]], 265, 268 (Agnew chairman of the national Draft Rockefeller headquarters). Names: Agnew, Rockefeller.'
     src:
       c: e91ccaaa
       rows:
         - 'w.chester-american-melodrama 220: all'
+        - 'w.witcover-resurrection-of-richard-nixon 265, 268: ?'
     tags: [name:agnew-spiro-t, name:rockefeller-nelson, state:md, a:place:maryland]
   - id: cal.1968-03-06.king-poor-peoples
     when: Mar. 6
@@ -1920,7 +1943,7 @@ entries:
     thread: robert-kennedy-campaign-decision
     also: [elections-1968, democratic-party]
     c: 'Des Moines, Iowa, a dinner for Governor Hughes;{1} late in the evening with Hughes and the Democratic Governors of Missouri, Kansas and North Dakota.{2} They criticize Johnson and doubt he can carry their States;{3} none promises support.{4} At the dinner, on the Johnson campaign''s advertisements in New Hampshire that a McCarthy victory would be "greeted with cheers in Hanoi": McCarthy "setting forth his honest views on what is best for our nation, just as President Johnson is carrying out policies which he believes are best for our nation. The motives of neither should be impugned."{5}'
-    n: '[[w.schlesinger-robert-kennedy-and-his]], 846; [[w.palermo-in-his-own-right]], 132–33 (E: the dinner''s words); [[w.thomas-robert-kennedy]], 358–59 (Saturday, Mar. 9, the Iowa Democrats'' Jefferson-Jackson Day dinner, Democratic Senators and governors of the neighboring States; no one pins them down; after, to Reilly and Seigenthaler: "What the hell were you guys doing in there?"); [[w.witcover-85-days]], 61 (Saturday, the Des Moines dinner for Governor Hughes, Edelman with him; afterward a room of some thirty, Hughes and the Governors of Kansas, North Dakota and Missouri among them, grumbling at Johnson and fearing he would go down in the Midwest; nobody urged him to run; not the dinner remarks). To check: Associated Press, "RFK Denounces Attacks on McCarthy''s Loyalty," Mar. 9, 1968, Watson Papers, LBJ Library (cited by [[w.palermo-in-his-own-right]], 133 n.14). Names: Robert Kennedy, Harold Hughes, Hearnes, Robert Docking, Guy, Johnson.'
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 846; [[w.palermo-in-his-own-right]], 132–33 (E: the dinner''s words); [[w.thomas-robert-kennedy]], 358–59 (Saturday, Mar. 9, the Iowa Democrats'' Jefferson-Jackson Day dinner, Democratic Senators and governors of the neighboring States; no one pins them down; after, to Reilly and Seigenthaler: "What the hell were you guys doing in there?"); [[w.witcover-85-days]], 61 (Saturday, the Des Moines dinner for Governor Hughes, Edelman with him; afterward a room of some thirty, Hughes and the Governors of Kansas, North Dakota and Missouri among them, grumbling at Johnson and fearing he would go down in the Midwest; nobody urged him to run; not the dinner remarks); [[w.witcover-resurrection-of-richard-nixon]], 268 (the campaign''s first days). To check: Associated Press, "RFK Denounces Attacks on McCarthy''s Loyalty," Mar. 9, 1968, Watson Papers, LBJ Library (cited by [[w.palermo-in-his-own-right]], 133 n.14). Names: Robert Kennedy, Harold Hughes, Hearnes, Robert Docking, Guy, Johnson.'
     src:
       c: bcecd3cb
       rows:
@@ -1930,6 +1953,7 @@ entries:
         - 'w.thomas-robert-kennedy 358-59: 1, 2, 4'
         - 'via w.thomas-robert-kennedy 358 n.march-9-trip-to-iowa: 1, 2, 4'
         - 'w.witcover-85-days 61: 1, 3'
+        - 'w.witcover-resurrection-of-richard-nixon 268: ?'
     tags: [name:kennedy-robert-f, name:hughes-harold-e, name:hearnes-warren-e, name:docking-robert, name:guy-william-l, name:johnson-lyndon-b, state:ia, name:mccarthy-eugene-j, ok:note-substance, a:place:des-moines, a:place:iowa, a:place:missouri, a:place:kansas, a:place:north-dakota, a:place:new-hampshire, a:place:hanoi]
     time_range:
       - 1968-03-09T23:00Z
@@ -2078,7 +2102,7 @@ entries:
     thread: vietnam-205000
     also: [press-and-broadcasting]
     c: '*New York Times*, front page: "Westmoreland Requests 206,000 More Men, Stirring Debate in Administration."{1} A call-up of reserves under study;{2} some officials for a change of strategy.{3} The dispatch is by Hedrick Smith and Neil Sheehan, with Max Frankel and Edwin Dale Jr. High civilian officials at the Pentagon call Vietnam "a bottomless pit"; one: "all we thought we had constructed was built on sand."{4}'
-    n: '[*New York Times*, Mar. 10, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/10/issue.html). [[w.cosmas-joint-chiefs-of-staff]], 165 (the story; the debates); [[w.drea-mcnamara-clifford-and-the-2011]], 187 (the article of Mar. 10); [[w.poole-joint-chiefs-of-staff-2012]], 59 (the story); [[w.westmoreland-soldier-reports]], 358 (the story; Westmoreland: no request made for 206,000); [[w.califano-triumph-and-tragedy-of]], 265 (Wheeler''s request in the *New York Times*; Foreign Relations questions Rusk the next two days); [[w.branch-at-canaans-edge]], 710; [[w.berman-lyndon-johnsons-war]], 184 (Smith and Sheehan, with Frankel and Dale; "a bottomless pit"; "all we thought we had constructed was built on sand"); [[w.bernstein-guns-or-butter]], 479–80 (Sheehan and Hedrick Smith; Johnson "furious"); [[w.barrett-uncertain-warriors]], 135 (the *Times* of Mar. 10: 206,000 troops considered, the administration "deeply divided"; the leak); [[w.zaroulis-who-spoke-up]], 156 (Sunday, March 10: the *Times* report of the request, 206,000 men, under a four-column headline on page one; Beecher''s story of Feb. 29 had foreshadowed it); [[w.berman-lyndon-johnsons-war]], 184. [[w.longley-lbjs-1968]], 74 (the story). [[w.clifford-counsel-to-the-president-2]], 499–501 (Goulding''s warning, Mar. 8; Bradlee at the Gridiron dinner, Mar. 9; the headline; Johnson''s call next morning; Christian: "no specific request"). To check: [[w.schandler-unmaking-of-a-president]]; [[w.braestrup-big-story]]; [[w.hammond-public-affairs]]; [*New York Times*, March 10, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/10/issue.html), at 1 (cited by [[w.branch-at-canaans-edge]], 710). See [[cal.1968-01-30.vietnam]]. Names: Westmoreland, Sheehan.'
+    n: '[*New York Times*, Mar. 10, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/10/issue.html). [[w.cosmas-joint-chiefs-of-staff]], 165 (the story; the debates); [[w.drea-mcnamara-clifford-and-the-2011]], 187 (the article of Mar. 10); [[w.poole-joint-chiefs-of-staff-2012]], 59 (the story); [[w.westmoreland-soldier-reports]], 358 (the story; Westmoreland: no request made for 206,000); [[w.califano-triumph-and-tragedy-of]], 265 (Wheeler''s request in the *New York Times*; Foreign Relations questions Rusk the next two days); [[w.branch-at-canaans-edge]], 710; [[w.berman-lyndon-johnsons-war]], 184 (Smith and Sheehan, with Frankel and Dale; "a bottomless pit"; "all we thought we had constructed was built on sand"); [[w.bernstein-guns-or-butter]], 479–80 (Sheehan and Hedrick Smith; Johnson "furious"); [[w.barrett-uncertain-warriors]], 135 (the *Times* of Mar. 10: 206,000 troops considered, the administration "deeply divided"; the leak); [[w.zaroulis-who-spoke-up]], 156 (Sunday, March 10: the *Times* report of the request, 206,000 men, under a four-column headline on page one; Beecher''s story of Feb. 29 had foreshadowed it); [[w.berman-lyndon-johnsons-war]], 184; [[w.witcover-resurrection-of-richard-nixon]], 276 (206,000 More Men). [[w.longley-lbjs-1968]], 74 (the story). [[w.clifford-counsel-to-the-president-2]], 499–501 (Goulding''s warning, Mar. 8; Bradlee at the Gridiron dinner, Mar. 9; the headline; Johnson''s call next morning; Christian: "no specific request"). To check: [[w.schandler-unmaking-of-a-president]]; [[w.braestrup-big-story]]; [[w.hammond-public-affairs]]; [*New York Times*, March 10, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/10/issue.html), at 1 (cited by [[w.branch-at-canaans-edge]], 710). See [[cal.1968-01-30.vietnam]]. Names: Westmoreland, Sheehan.'
     src:
       c: 0187e392
       rows:
@@ -2099,6 +2123,7 @@ entries:
         - 'w.barrett-uncertain-warriors 135: 1'
         - 'w.zaroulis-who-spoke-up 156: ?'
         - 'w.berman-lyndon-johnsons-war 184: 4'
+        - 'w.witcover-resurrection-of-richard-nixon 276: ?'
     tags: [name:westmoreland-william, name:sheehan-neil]
     time_range:
       - 1968-03-10T10:00Z
@@ -2184,14 +2209,15 @@ entries:
     date: '1968-03-10'
     thread: elections-1968-nixon
     also: [republican-party, vietnam]
-    c: 'Nixon, to the *New York Times*, before the New Hampshire primary: for "keeping the pressure on militarily," but "too much emphasis" on the military; "Unless you go forward politically and economically in South Vietnam, you could be there another 10 years."{1} The Soviet Union "very possibly the key" to a settlement.{2}'
-    n: '[[w.mann-grand-delusion]], 593. To check: [*New York Times*, Mar. 11, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/11/issue.html) (cited by [[w.mann-grand-delusion]], 593 n.13). Names: Nixon.'
+    c: 'Nixon, to the *New York Times*, before the New Hampshire primary: for "keeping the pressure on militarily," but "too much emphasis" on the military; "Unless you go forward politically and economically in South Vietnam, you could be there another 10 years."{1} The Soviet Union "very possibly the key" to a settlement.{2} Asked what he would give North Vietnam: no one seeking office should give away bargaining positions; "no magic formula"; it is vital to get out honorably.{3} "Under no circumstances should a man say what he will do in January"; he will not be tied to anything Johnson has said except the commitment.{4}'
+    n: '[[w.mann-grand-delusion]], 593; [[w.witcover-resurrection-of-richard-nixon]], 258. To check: [*New York Times*, Mar. 11, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/11/issue.html) (cited by [[w.mann-grand-delusion]], 593 n.13). Names: Nixon, Johnson.'
     src:
-      c: 036c208f
+      c: 839cbbb9
       rows:
         - 'w.mann-grand-delusion 593: 1, 2'
         - 'via w.mann-grand-delusion 593 n.13: 1'
-    tags: [name:nixon-richard-m, a:place:new-hampshire, a:polity:rvn, a:polity:ussr]
+        - 'w.witcover-resurrection-of-richard-nixon 258: 3, 4'
+    tags: [name:nixon-richard-m, a:place:new-hampshire, a:polity:rvn, a:polity:ussr, name:johnson-lyndon-b]
   - id: cal.1968-03-10.elections-1968-2
     when: Mar. 10
     date: '1968-03-10'
@@ -2742,7 +2768,7 @@ entries:
     place: new-hampshire
     thread: elections-1968
     c: 'New Hampshire primary.{1} Republican: Nixon over Rockefeller (write-in), 80,666 to 11,241, 77.6 percent.{2} Democratic: Johnson (write-in) over McCarthy, 27,520 to 23,263, 49.6 percent.{3}'
-    n: 'N.H., [*Manual for the General Court*, No. 41 (1969), 318–319, 441](https://archive.org/details/manualforgeneral41newh/page/n350). CQ Guide 6th (2010) 409. [[w.nixon-rn]], 299 (Nixon''s 78 percent; McCarthy''s 42.4); [[w.white-making-of-the-president-1969]], 89, 131 (the primary); [[w.califano-triumph-and-tragedy-of]], 265 (McCarthy''s 42 percent); [[w.branch-at-canaans-edge]], 710 (the Johnson advertisements); [[w.woods-j-william-fulbright-vietnam]], 172 (McCarthy 42.2 percent, twenty of twenty-four delegates); [[w.zelizer-fierce-urgency-of-now]], 285 (McCarthy 42.2 percent, Johnson 49.4); [[w.bernstein-guns-or-butter]], 484, 507 (Johnson 29,021, McCarthy 28,791 with the Republican write-ins; Nixon 84,000, Rockefeller under 12,000); [[w.mann-walls-of-jericho]], 488 (McCarthy a strong second to Johnson); [[w.zaroulis-who-spoke-up]], 157 (McCarthy more than 40 percent of the Democratic vote; run against the incumbent); [[w.clifford-counsel-to-the-president-2]], 502 (Johnson''s write-in campaign wins the Democratic primary, 49 percent to 42 for McCarthy; not the Republican returns or the votes); [[w.obrien-no-final-victories]], 221 (the Johnson people''s radio advertisements in the last days, implying a vote for McCarthy a vote for Hanoi; McCarthy wins more than 40 per cent, losing to Johnson by only a narrow margin; O''Brien "in no way involved" in the primary; not the Republican side or the totals). [[w.chester-american-melodrama]], 79 (McCarthy 42 percent of the Democratic vote, Johnson 49). Check: White gives Johnson 27,243, 49.5 percent, McCarthy 23,280, 42.4, and with the Republicans'' write-ins McCarthy 28,791 to Johnson''s 29,021; Nixon 80,667, seven to one over Rockefeller. Check: Bernstein, 484, gives Johnson 29,021 and McCarthy 28,791, counting the Republican write-ins. Check: Mann, 488, puts the primary in February. To check: Powers, *The WaratHome* (1973), 290–91 (cited by [[w.branch-at-canaans-edge]], 710); transcript of nine LBJ ads run in New Hampshire, McCarthy for President, n.d., March 1968, Lowenstein Papers, Box 54, Folder 106, UNC (cited by [[w.branch-at-canaans-edge]], 710). Names: McCarthy, Johnson, Rockefeller, Nixon.'
+    n: 'N.H., [*Manual for the General Court*, No. 41 (1969), 318–319, 441](https://archive.org/details/manualforgeneral41newh/page/n350). CQ Guide 6th (2010) 409. [[w.nixon-rn]], 299 (Nixon''s 78 percent; McCarthy''s 42.4); [[w.white-making-of-the-president-1969]], 89, 131 (the primary); [[w.califano-triumph-and-tragedy-of]], 265 (McCarthy''s 42 percent); [[w.branch-at-canaans-edge]], 710 (the Johnson advertisements); [[w.woods-j-william-fulbright-vietnam]], 172 (McCarthy 42.2 percent, twenty of twenty-four delegates); [[w.zelizer-fierce-urgency-of-now]], 285 (McCarthy 42.2 percent, Johnson 49.4); [[w.bernstein-guns-or-butter]], 484, 507 (Johnson 29,021, McCarthy 28,791 with the Republican write-ins; Nixon 84,000, Rockefeller under 12,000); [[w.mann-walls-of-jericho]], 488 (McCarthy a strong second to Johnson); [[w.zaroulis-who-spoke-up]], 157 (McCarthy more than 40 percent of the Democratic vote; run against the incumbent); [[w.clifford-counsel-to-the-president-2]], 502 (Johnson''s write-in campaign wins the Democratic primary, 49 percent to 42 for McCarthy; not the Republican returns or the votes); [[w.obrien-no-final-victories]], 221 (the Johnson people''s radio advertisements in the last days, implying a vote for McCarthy a vote for Hanoi; McCarthy wins more than 40 per cent, losing to Johnson by only a narrow margin; O''Brien "in no way involved" in the primary; not the Republican side or the totals); [[w.witcover-resurrection-of-richard-nixon]], 259. [[w.chester-american-melodrama]], 79 (McCarthy 42 percent of the Democratic vote, Johnson 49). Check: White gives Johnson 27,243, 49.5 percent, McCarthy 23,280, 42.4, and with the Republicans'' write-ins McCarthy 28,791 to Johnson''s 29,021; Nixon 80,667, seven to one over Rockefeller. Check: Bernstein, 484, gives Johnson 29,021 and McCarthy 28,791, counting the Republican write-ins. Check: Mann, 488, puts the primary in February. Check: Witcover gives Nixon 84,005 votes, 79 percent, and Rockefeller 11,691, 11 percent; McCarthy 42.2 percent to Johnson''s 49.4. To check: Powers, *The WaratHome* (1973), 290–91 (cited by [[w.branch-at-canaans-edge]], 710); transcript of nine LBJ ads run in New Hampshire, McCarthy for President, n.d., March 1968, Lowenstein Papers, Box 54, Folder 106, UNC (cited by [[w.branch-at-canaans-edge]], 710). Names: McCarthy, Johnson, Rockefeller, Nixon.'
     src:
       c: 5559e8f0
       rows:
@@ -2761,6 +2787,7 @@ entries:
         - 'w.zaroulis-who-spoke-up 157: ?'
         - 'w.clifford-counsel-to-the-president-2 502: ?'
         - 'w.obrien-no-final-victories 221: ?'
+        - 'w.witcover-resurrection-of-richard-nixon 259: 2'
     tags: [primary:1968-03-12, name:mccarthy-eugene-j, name:johnson-lyndon-b, name:rockefeller-nelson, name:nixon-richard-m, a:place:new-hampshire]
     short: New Hampshire
     variants:
@@ -2796,10 +2823,10 @@ entries:
     place: new-hampshire
     thread: elections-1968-mccarthy
     also: [robert-kennedy-campaign]
-    c: 'New Hampshire.{1} McCarthy wins twenty of the State''s twenty-four delegates to the convention;{2} Johnson, not on the ballot, his name written in.{3} Mar. 13, Robert Kennedy: he is "reassessing" whether to run (Check the word).{4}'
-    n: '[*New York Times*, Mar. 13, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/13/issue.html); [Mar. 14, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/14/issue.html). FRUS 1964–68, VI, doc. [123](https://history.state.gov/historicaldocuments/frus1964-68v06/d123). [[w.chester-american-melodrama]], 94 (twenty of the twenty-four delegates; McCarthy''s slate of twenty-four, Johnson''s of more than forty); [[w.berman-lyndon-johnsons-war]], 186 (Johnson not on the ballot, a write-in campaign); [[w.zaroulis-who-spoke-up]], 157 (the New Hampshire primary, the day of Rusk''s hearing: McCarthy emerges with twenty of the twenty-four delegates); [[w.schlesinger-journals]], 279 (McCarthy 42 percent of the popular vote and "at least 20 out of 24 delegates"; not the write-in or Kennedy''s word of Mar. 13); [[w.witcover-85-days]], 67 (McCarthy 42.2 percent to Johnson''s 49.4, twenty of the twenty-four delegates; Kennedy, who had asked his supporters not to write him in, 600 votes, 1.1 percent). Check: Berman, 186, gives twenty of twenty-six delegate votes. The time is the first day''s. To check: [[w.herzog-mccarthy-for-president]]; [[w.larner-nobody-knows]]; [[w.mccarthy-year-of-the-people]]. See [[cal.1968-03-12.elections-1968]]; [[cal.1967-11-30.elections-1968]]. Names: McCarthy, Johnson, Kennedy.'
+    c: 'New Hampshire.{1} McCarthy wins twenty of the State''s twenty-four delegates to the convention;{2} Johnson, not on the ballot, his name written in.{3} Mar. 13, Robert Kennedy: he is "reassessing" whether to run (Check the word).{4} Primary day, a blizzard; McCarthy''s student army gets out the vote and watches the returns at the Sheraton-Wayfarer in Manchester.{5}'
+    n: '[*New York Times*, Mar. 13, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/13/issue.html); [Mar. 14, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/14/issue.html). FRUS 1964–68, VI, doc. [123](https://history.state.gov/historicaldocuments/frus1964-68v06/d123). [[w.chester-american-melodrama]], 94 (twenty of the twenty-four delegates; McCarthy''s slate of twenty-four, Johnson''s of more than forty); [[w.berman-lyndon-johnsons-war]], 186 (Johnson not on the ballot, a write-in campaign); [[w.zaroulis-who-spoke-up]], 157 (the New Hampshire primary, the day of Rusk''s hearing: McCarthy emerges with twenty of the twenty-four delegates); [[w.schlesinger-journals]], 279 (McCarthy 42 percent of the popular vote and "at least 20 out of 24 delegates"; not the write-in or Kennedy''s word of Mar. 13); [[w.witcover-85-days]], 67 (McCarthy 42.2 percent to Johnson''s 49.4, twenty of the twenty-four delegates; Kennedy, who had asked his supporters not to write him in, 600 votes, 1.1 percent); [[w.witcover-resurrection-of-richard-nixon]], 259. Check: Berman, 186, gives twenty of twenty-six delegate votes. The time is the first day''s. To check: [[w.herzog-mccarthy-for-president]]; [[w.larner-nobody-knows]]; [[w.mccarthy-year-of-the-people]]. See [[cal.1968-03-12.elections-1968]]; [[cal.1967-11-30.elections-1968]]. Names: McCarthy, Johnson, Kennedy.'
     src:
-      c: 33f87e62
+      c: a5cef2a9
       rows:
         - 'https://timesmachine.nytimes.com/timesmachine/1968/03/13/issue.html: 1, 2, 3, 4'
         - 'https://timesmachine.nytimes.com/timesmachine/1968/03/14/issue.html: 1, 2, 3, 4'
@@ -2809,6 +2836,7 @@ entries:
         - 'w.zaroulis-who-spoke-up 157: ?'
         - 'w.schlesinger-journals 279: ?'
         - 'w.witcover-85-days 67: 2'
+        - 'w.witcover-resurrection-of-richard-nixon 259: 5'
     tags: [name:mccarthy-eugene-j, name:johnson-lyndon-b, name:kennedy-robert-f, state:nh, a:place:new-hampshire]
     variants:
       - unit: '2'
@@ -3090,6 +3118,33 @@ entries:
     c: 'Fulbright to reporters, after Rusk''s two days before Foreign Relations: Rusk would not commit himself to consulting Congress; "He never did answer us."'
     n: '[[w.zaroulis-who-spoke-up]], 157. Check: the day; Zaroulis gives the hearing as of Mar. 11 and 12 and the remark after it. See [[cal.1968-03-11.vietnam]]. Names: Fulbright, Rusk.'
     tags: [name:fulbright-j-william, name:rusk-dean]
+  - id: cal.1968-03-12.elections-1968-nixon
+    when: Mar. 12
+    date: '1968-03-12'
+    time: 1968-03-13T02:00Z
+    time_approx: true
+    place: nyc
+    thread: elections-1968-nixon
+    c: 'New York, shortly before 9 p.m., a statement from Nixon''s Park Avenue headquarters on New Hampshire: "we are going to win in August"; "the first referendum on Lyndon B. Johnson"; Rockefeller''s small write-in shows voters "don''t like absentee candidates." Rockefeller: "There was no competition."{1} The vote means "that America is going to get a new leadership in November"; it should show Rockefeller "it would be very hazardous to stay out of the race."{2}'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 259. Names: Nixon, Rockefeller, Johnson.'
+    src:
+      c: 3e1c8193
+      rows:
+        - 'w.witcover-resurrection-of-richard-nixon 259: 1, 2'
+    tags: [name:nixon-richard-m, name:rockefeller-nelson, name:johnson-lyndon-b]
+    time_zone: America/New_York
+  - id: cal.1968-03-12.elections-1968-nixon-2
+    when: Mar. 12
+    date: '1968-03-12'
+    place: michigan
+    thread: elections-1968-nixon
+    c: Michigan, the day of New Hampshire's primary. Ellsworth persuades Lockwood, the State Senate's majority leader, to head Nixon for President in Michigan; Lockwood gets nineteen of the State's twenty state senators to sign a petition for Nixon.{1} Governor Romney straddles the fence, refusing to come out for Rockefeller.{2}
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 294. Check: the number of Republican senators signing, as Witcover gives it. Names: Ellsworth, Lockwood, Nixon, Romney, Rockefeller.'
+    src:
+      c: 0f321bf9
+      rows:
+        - 'w.witcover-resurrection-of-richard-nixon 294: 1, 2'
+    tags: [name:ellsworth-robert, name:emil-lockwood, name:nixon-richard-m, name:romney-george-w, name:rockefeller-nelson]
   - id: cal.1968-03-13.opinion
     when: Mar. 13
     date: '1968-03-13'
@@ -3106,7 +3161,7 @@ entries:
     thread: robert-kennedy-campaign-decision
     also: [elections-1968]
     c: 'Robert Kennedy at the airport: "I am actively reassessing the possibility of whether I will run against President Johnson."{1} In Washington he calls on McCarthy: they might work together;{2} Kennedy offers to support him in Wisconsin;{3} McCarthy will not get out, would serve one term. By Kennedy''s accounts.{4} To Sam Donaldson of ABC at the airport: "I am actively reconsidering the possibilities that are available to me, and I imagine that other people around the country are doing the same."{5} The meeting is in Edward Kennedy''s office, shortly after the taping of the Cronkite interview; Kennedy tells McCarthy he probably will run.{6}'
-    n: '[[w.schlesinger-robert-kennedy-and-his]], 850; [[w.cq-weekly-report]], Aug. 16, 1968, 2187 (the day, Mar. 13). [[w.shesol-mutual-contempt]], 418 ("I am actively reassessing the possibility of whether I will run against President Johnson"); [[w.thomas-robert-kennedy]], 360 (at noon Wednesday Kennedy tells reporters he is "actively reconsidering"); [[w.goodwin-remembering-america]], 517 (by Blair Clark''s report to Goodwin around midday: Kennedy, seen by reporters at the Washington airport on his way to the New York shuttle; Kennedy''s words otherwise worded; nothing of his call on McCarthy); [[w.schlesinger-journals]], 281–82 (Kennedy''s account to Schlesinger: friendly, "did not go very far"; Kennedy''s congratulations, his own situation reassessed; McCarthy would not get out, would serve one term only, Kennedy, "while I''m not making an offer," the logical successor; the day the editors'', "[the next day]," after the meeting at Smith''s; the journal gives none; not the airport, Washington or Wisconsin); [[w.witcover-85-days]], 68, 72 (Wednesday noon, National Airport, to Donaldson of ABC: "I am actively reconsidering the possibilities that are available to me, and I imagine that other people around the country are doing the same"; to another reporter, "reassessing the possibility of whether I will run against President Johnson"; the five reasons; later, after the taping, the meeting with McCarthy in Edward Kennedy''s office, curt and cool, McCarthy to pursue his own course; not Kennedy''s offer to support him in Wisconsin or the one term). Check: CQ has Kennedy "actively reconsidering" ([[w.cq-weekly-report]], Aug. 16, 1968, 2187). Check: Thomas gives "actively reconsidering" (360), from Witcover, *85 Days*, 66. To check: Schlesinger, journal, Mar. 13, 1968 (cited by [[w.schlesinger-robert-kennedy-and-his]], 850 n.35); [[w.newfield-robert-kennedy]], 218–19 (cited by [[w.schlesinger-robert-kennedy-and-his]], 850 n.36). Names: Robert Kennedy, Johnson, Eugene McCarthy, Edward Kennedy.'
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 850; [[w.cq-weekly-report]], Aug. 16, 1968, 2187 (the day, Mar. 13). [[w.shesol-mutual-contempt]], 418 ("I am actively reassessing the possibility of whether I will run against President Johnson"); [[w.thomas-robert-kennedy]], 360 (at noon Wednesday Kennedy tells reporters he is "actively reconsidering"); [[w.goodwin-remembering-america]], 517 (by Blair Clark''s report to Goodwin around midday: Kennedy, seen by reporters at the Washington airport on his way to the New York shuttle; Kennedy''s words otherwise worded; nothing of his call on McCarthy); [[w.schlesinger-journals]], 281–82 (Kennedy''s account to Schlesinger: friendly, "did not go very far"; Kennedy''s congratulations, his own situation reassessed; McCarthy would not get out, would serve one term only, Kennedy, "while I''m not making an offer," the logical successor; the day the editors'', "[the next day]," after the meeting at Smith''s; the journal gives none; not the airport, Washington or Wisconsin); [[w.witcover-85-days]], 68, 72 (Wednesday noon, National Airport, to Donaldson of ABC: "I am actively reconsidering the possibilities that are available to me, and I imagine that other people around the country are doing the same"; to another reporter, "reassessing the possibility of whether I will run against President Johnson"; the five reasons; later, after the taping, the meeting with McCarthy in Edward Kennedy''s office, curt and cool, McCarthy to pursue his own course; not Kennedy''s offer to support him in Wisconsin or the one term); [[w.witcover-resurrection-of-richard-nixon]], 262. Check: CQ has Kennedy "actively reconsidering" ([[w.cq-weekly-report]], Aug. 16, 1968, 2187). Check: Thomas gives "actively reconsidering" (360), from Witcover, *85 Days*, 66. To check: Schlesinger, journal, Mar. 13, 1968 (cited by [[w.schlesinger-robert-kennedy-and-his]], 850 n.35); [[w.newfield-robert-kennedy]], 218–19 (cited by [[w.schlesinger-robert-kennedy-and-his]], 850 n.36). Names: Robert Kennedy, Johnson, Eugene McCarthy, Edward Kennedy.'
     src:
       c: 54074ca1
       rows:
@@ -3118,6 +3173,7 @@ entries:
         - 'w.goodwin-remembering-america 517: ?'
         - 'w.schlesinger-journals 281–82: 4'
         - 'w.witcover-85-days 68, 72: 5, 6'
+        - 'w.witcover-resurrection-of-richard-nixon 262: 1'
     tags: [name:kennedy-robert-f, name:johnson-lyndon-b, name:mccarthy-eugene-j, name:kennedy-edward-m, ok:note-substance, a:place:washington, a:place:wisconsin]
     variants:
       - unit: '1'
@@ -3917,7 +3973,7 @@ entries:
     place: nyc
     thread: vietnam-205000
     c: 'Goldberg, from New York, for Rusk, Clifford and the President: a new and fresh move toward a political solution now.{1} Stop the bombing of the North without conditions or time limit, under the San Antonio formula, for the time needed to see whether Hanoi will negotiate in good faith.{2} Forwarded to Johnson at the Ranch the next morning.{3}'
-    n: '[FRUS 1964–68, VI, doc. 131](https://history.state.gov/historicaldocuments/frus1964-68v06/d131). [[w.johnson-vantage-point]], 408 (the formula; the forwarding); [[w.berman-lyndon-johnsons-war]], 187–88 ("a new and fresh move toward a political solution"; Johnson to his aides: "I''m not going to stop the bombing"); [[w.barrett-uncertain-warriors]], 140–41 (Goldberg''s proposal of Mar. 16: stop the bombing "for the limited time necessary to determine whether Hanoi will negotiate in good faith"; Rostow forwarded it that day); [[w.mann-grand-delusion]], 596 (Goldberg advises against escalation and proposes a total bombing halt, going further than Rusk; undated; not the San Antonio formula, the time needed or the forwarding to the Ranch). Made public: FRUS 1964–68, VI (2002). See [[cal.1968-02-27.vietnam]]. Names: Goldberg, Rusk, Clifford, Johnson.'
+    n: '[FRUS 1964–68, VI, doc. 131](https://history.state.gov/historicaldocuments/frus1964-68v06/d131). [[w.johnson-vantage-point]], 408 (the formula; the forwarding); [[w.berman-lyndon-johnsons-war]], 187–88 ("a new and fresh move toward a political solution"; Johnson to his aides: "I''m not going to stop the bombing"); [[w.barrett-uncertain-warriors]], 140–41 (Goldberg''s proposal of Mar. 16: stop the bombing "for the limited time necessary to determine whether Hanoi will negotiate in good faith"; Rostow forwarded it that day); [[w.mann-grand-delusion]], 596 (Goldberg advises against escalation and proposes a total bombing halt, going further than Rusk; undated; not the San Antonio formula, the time needed or the forwarding to the Ranch); [[w.witcover-resurrection-of-richard-nixon]], 278 (Stop the bombing of the North without conditions; the memorandum, "in mid-March"). Made public: FRUS 1964–68, VI (2002). See [[cal.1968-02-27.vietnam]]. Names: Goldberg, Rusk, Clifford, Johnson.'
     src:
       c: 6f356ee3
       rows:
@@ -3926,6 +3982,7 @@ entries:
         - 'w.berman-lyndon-johnsons-war 187–88: ?'
         - 'w.barrett-uncertain-warriors 140–41: 3'
         - 'w.mann-grand-delusion 596: ?'
+        - 'w.witcover-resurrection-of-richard-nixon 278: ?'
     tags: [name:goldberg-arthur-j, name:rusk-dean, name:johnson-lyndon-b, name:clifford-clark, a:place:new-york-city, a:place:san-antonio, a:place:hanoi]
   - id: cal.1968-03-15.economy-surcharge
     when: Mar. 15
@@ -4258,6 +4315,14 @@ entries:
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 190–191: all'
     tags: [polity:prc, polity:uk, a:place:hong-kong]
+  - id: cal.1968-03-15.elections-1968-nixon
+    when: Mar. 15
+    date: '1968-03-15'
+    place: portland
+    thread: elections-1968-nixon
+    c: 'Portland, Ore., three days after New Hampshire. Nixon: if Rockefeller entered Oregon he would be the favorite, having won there in 1964; a loss there would not finish Nixon, a win over Rockefeller would give him the nomination.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 264. Names: Nixon, Rockefeller.'
+    tags: [name:nixon-richard-m, name:rockefeller-nelson]
   - id: cal.1968-03-15.france
     when: Mar. 15
     date: '1968-03-15'
@@ -4272,7 +4337,7 @@ entries:
     place: son-my-my-lai
     thread: vietnam
     c: Quảng Ngãi Province.{1} Charlie Company, 1st Battalion, 20th Infantry, of the Americal Division's Task Force Barker, in the hamlets of Sơn Mỹ village, Mỹ Lai 4 among them, kills some 350 to 500 unarmed villagers, most of them women, children and old men;{2} Calley's platoon among the first. Thompson, an Army helicopter pilot, lands between the soldiers and a group of villagers.{3} The task force reports 128 of the enemy killed.{4}
-    n: '[[w.peers-report-of-the-dept]], [2-1 to 2–4](https://tile.loc.gov/storage-services/service/ll/llmlp/RDAR-Vol-I/RDAR-Vol-I.pdf#page=29) (the Library of Congress''s copy) (the operation of Mar. 16 by Task Force Barker, of the Americal Division''s 11th Brigade, in Sơn Mỹ; C/1-20 Infantry in Mỹ Lai (4); the dead almost all old men, women and children; Thompson''s complaints). [[w.branch-at-canaans-edge]], 713–15 (Thompson''s helicopter; the *New York Times*, Mar. 17, "128 enemy soldiers"); [[w.macv-command-history-1968]], 1038 (MACV''s chronology records the day as Task Force Barker''s one-day search-and-destroy operation in Muscatine nine kilometers northeast of Quảng Ngãi city: 128 of the enemy killed, six weapons taken; friendly, two killed and ten wounded); [[w.zaroulis-who-spoke-up]], 159 (Mar. 16: a company searching for Viet Cong in the Mekong Delta comes upon Mỹ Lai; the report to Westmoreland''s headquarters: 128 Viet Cong killed, three weapons captured). Made public: Ridenhour''s letter to members of Congress, Mar. 29, 1969; the Army''s charge against Calley, Sept. 1969; Hersh''s story for the Dispatch News Service, Nov. 13, 1969. To check: [[w.hersh-my-lai-4]]; [[w.hersh-cover-up]]; [[w.bilton-four-hours-in-my]]; [[w.belknap-vietnam-war-on-trial]]; [[w.angers-forgotten-hero-of-my]]; [[w.allison-my-lai]]; [[w.jones-my-lai]]; [[w.langguth-our-vietnam]], 495–502, 579–80 (cited by [[w.branch-at-canaans-edge]], 714); [[w.appy-patriots]], 343–53 (cited by [[w.branch-at-canaans-edge]], 714); [*New York Times*, March 17, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/17/issue.html), at 1 (cited by [[w.branch-at-canaans-edge]], 715). Names: Calley, Thompson. Check: Peers, 2–3, has at least 175–200 killed by C Company in Mỹ Lai (4), the CID''s estimates over 400 in all of Sơn Mỹ.'
+    n: '[[w.peers-report-of-the-dept]], [2-1 to 2–4](https://tile.loc.gov/storage-services/service/ll/llmlp/RDAR-Vol-I/RDAR-Vol-I.pdf#page=29) (the Library of Congress''s copy) (the operation of Mar. 16 by Task Force Barker, of the Americal Division''s 11th Brigade, in Sơn Mỹ; C/1-20 Infantry in Mỹ Lai (4); the dead almost all old men, women and children; Thompson''s complaints). [[w.branch-at-canaans-edge]], 713–15 (Thompson''s helicopter; the *New York Times*, Mar. 17, "128 enemy soldiers"); [[w.macv-command-history-1968]], 1038 (MACV''s chronology records the day as Task Force Barker''s one-day search-and-destroy operation in Muscatine nine kilometers northeast of Quảng Ngãi city: 128 of the enemy killed, six weapons taken; friendly, two killed and ten wounded); [[w.zaroulis-who-spoke-up]], 159 (Mar. 16: a company searching for Viet Cong in the Mekong Delta comes upon Mỹ Lai; the report to Westmoreland''s headquarters: 128 Viet Cong killed, three weapons captured); [[w.witcover-resurrection-of-richard-nixon]], 263 (Mỹ Lai; the day; the killing of old men and women, children and babies). Made public: Ridenhour''s letter to members of Congress, Mar. 29, 1969; the Army''s charge against Calley, Sept. 1969; Hersh''s story for the Dispatch News Service, Nov. 13, 1969. To check: [[w.hersh-my-lai-4]]; [[w.hersh-cover-up]]; [[w.bilton-four-hours-in-my]]; [[w.belknap-vietnam-war-on-trial]]; [[w.angers-forgotten-hero-of-my]]; [[w.allison-my-lai]]; [[w.jones-my-lai]]; [[w.langguth-our-vietnam]], 495–502, 579–80 (cited by [[w.branch-at-canaans-edge]], 714); [[w.appy-patriots]], 343–53 (cited by [[w.branch-at-canaans-edge]], 714); [*New York Times*, March 17, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/17/issue.html), at 1 (cited by [[w.branch-at-canaans-edge]], 715). Names: Calley, Thompson. Check: Peers, 2–3, has at least 175–200 killed by C Company in Mỹ Lai (4), the CID''s estimates over 400 in all of Sơn Mỹ.'
     src:
       c: 6a728f8f
       rows:
@@ -4281,6 +4346,7 @@ entries:
         - 'via x.1968-03-17.new-york-times-march-17-1968: 1, 2, 3, 4'
         - 'w.macv-command-history-1968 1038: 1, 4'
         - 'w.zaroulis-who-spoke-up 159: ?'
+        - 'w.witcover-resurrection-of-richard-nixon 263: ?'
     tags: [name:calley-william-l-jr, name:thompson-hugh-jr, place:son-my-my-lai, a:place:quang-ngai]
     short: Mỹ Lai
     variants:
@@ -4390,10 +4456,10 @@ entries:
     also: [elections-1968]
     follows:
       - cal.1968-03-16.robert-kennedy-campaign-2
-    c: 'New York.{1} Robert Kennedy marches down Fifth Avenue in the St. Patrick''s Day parade, the day of his announcement;{2} from the crowd, "Go back to Boston, ya bum!"{3} Fifth Avenue from 48th to 86th Street: a few boos and catcalls in nearly every block, the cheers more. He shakes hands with Archbishop Cooke on the cathedral steps and waves to Mayor Lindsay at the reviewing stand at 63rd Street.{5} He comes from Charley O''s, a bar on West 48th Street, where a St. Patrick''s Day party greets him, and a pipe band marches him out.{4}'
-    n: '[[w.schlesinger-robert-kennedy-and-his]], 859; [[w.white-making-of-the-president-1969]], 166–67 (a St. Patrick''s Day lunch at Charley O''s; Rockefeller watching from his window at Fifth Avenue and 62nd Street); [[w.thomas-robert-kennedy]], 360–61 (after the announcement, to New York for the parade; Jacqueline Kennedy wishes him well first; Guthman puts Maas and other friendly newsmen beside him as a shield); [[w.zaroulis-who-spoke-up]], 158 (the announcement of Mar. 16 for the "disastrous, divisive policies"; the St. Patrick''s Day parade the following day, catcalls of "coward" and "opportunist"); [[w.schlesinger-journals]], 284 (after the announcement Kennedy "went off to the St. Patrick''s parade in New York"; not Fifth Avenue or the crowd); [[w.witcover-85-days]], 93 (Fifth Avenue from 48th to 86th Street, boos and catcalls in nearly every block; "You''ll never make it, ya bum!"); [[w.witcover-85-days]], 92–93; [[w.witcover-85-days]], 93. Check: the day (Schlesinger: the day of the announcement). Names: Robert Kennedy, Lindsay.'
+    c: 'New York.{1} Robert Kennedy marches down Fifth Avenue in the St. Patrick''s Day parade, the day of his announcement;{2} from the crowd, "Go back to Boston, ya bum!"{3} Fifth Avenue from 48th to 86th Street: a few boos and catcalls in nearly every block, the cheers more. He shakes hands with Archbishop Cooke on the cathedral steps and waves to Mayor Lindsay at the reviewing stand at 63rd Street.{5} He comes from Charley O''s, a bar on West 48th Street, where a St. Patrick''s Day party greets him, and a pipe band marches him out.{4} Too late for the Wisconsin ballot.{6}'
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 859; [[w.white-making-of-the-president-1969]], 166–67 (a St. Patrick''s Day lunch at Charley O''s; Rockefeller watching from his window at Fifth Avenue and 62nd Street); [[w.thomas-robert-kennedy]], 360–61 (after the announcement, to New York for the parade; Jacqueline Kennedy wishes him well first; Guthman puts Maas and other friendly newsmen beside him as a shield); [[w.zaroulis-who-spoke-up]], 158 (the announcement of Mar. 16 for the "disastrous, divisive policies"; the St. Patrick''s Day parade the following day, catcalls of "coward" and "opportunist"); [[w.schlesinger-journals]], 284 (after the announcement Kennedy "went off to the St. Patrick''s parade in New York"; not Fifth Avenue or the crowd); [[w.witcover-85-days]], 93 (Fifth Avenue from 48th to 86th Street, boos and catcalls in nearly every block; "You''ll never make it, ya bum!"); [[w.witcover-85-days]], 92–93; [[w.witcover-85-days]], 93; [[w.witcover-resurrection-of-richard-nixon]], 263–64. Check: the day (Schlesinger: the day of the announcement). Names: Robert Kennedy, Lindsay.'
     src:
-      c: 22c9a66e
+      c: da279d1b
       rows:
         - 'w.schlesinger-robert-kennedy-and-his 859: 1, 2, 3'
         - 'w.white-making-of-the-president-1969 166–67: ?'
@@ -4403,6 +4469,7 @@ entries:
         - 'w.schlesinger-journals 284: ?'
         - 'w.witcover-85-days 92–93: 4'
         - 'w.witcover-85-days 93: 1, 2, 5'
+        - 'w.witcover-resurrection-of-richard-nixon 263–64: 6'
     tags: [name:kennedy-robert-f, state:ny, city:nyc, name:lindsay-john-v, a:place:new-york-city, a:place:boston]
     short: the announcement
     variants:
@@ -4623,7 +4690,7 @@ entries:
     thread: robert-kennedy-campaign
     also: [elections-1968]
     c: 'The Senate Caucus Room, where his brother had announced in 1960: Robert Kennedy a candidate for the Democratic nomination.{1} "I do not run for the Presidency merely to oppose any man but to propose new policies."{2}'
-    n: '[*New York Times*, Mar. 17, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/17/issue.html). [[w.schlesinger-robert-kennedy-and-his]], 851–57 (the Caucus Room; not the quotation); [[w.dallek-flawed-giant]], 527–28 (the announcement); [[w.clifford-counsel-to-the-president-2]], 502–05 (the announcement, Mar. 16); [[w.white-making-of-the-president-1969]], 166 (the Caucus Room); [[w.shesol-mutual-contempt]], 422–23 (the announcement: "I do not run for the Presidency merely to oppose any man but to propose new policies"; "My decision reflects no personal animosity or disrespect toward President Johnson"; at the press conference after: "it''s been put in the context of a personal struggle between myself and President Johnson"); [[w.bernstein-guns-or-butter]], 501 (the Caucus Room; "I do not run for the Presidency merely to oppose any man"); [[w.thomas-robert-kennedy]], 360 (the Senate Caucus Room reserved; "I do not run for the presidency merely to oppose any man, but to propose new policies"); [[w.nixon-rn]], 299 (four days after New Hampshire, Robert Kennedy announces his candidacy); [[w.mann-walls-of-jericho]], 488 (Kennedy announces his candidacy "four days later" than the New Hampshire primary, which Mann puts in February; not the place nor the words); [[w.schlesinger-journals]], 284 (the announcement "in the Caucus Room in the Old Senate Office Building—where JFK had announced at the same age, eight years earlier"; Schlesinger, Dutton and vanden Heuvel watch on television in Edward Kennedy''s office; not the words of the statement); [[w.obrien-no-final-victories]], 222 (O''Brien, in Massachusetts, watches Kennedy''s televised announcement Saturday morning; not the Caucus Room or the words); [[w.witcover-85-days]], 86–88 (10 a.m. Saturday, the Caucus Room; the opening sentences). [[w.berman-lyndon-johnsons-war]], 187 (the announcement, Mar. 16). [[w.longley-lbjs-1968]], 76–78 (the announcement); [[w.palermo-in-his-own-right]], 143–44 (the Caucus Room and the quotation). Check: Bernstein dates the announcement Mar. 15 (501) and Mar. 16 (480, 505). To check: [[w.newfield-robert-kennedy]]; [[w.clarke-last-campaign]]; "Statement of Senator Robert F. Kennedy, Washington, DC, March 16, 1968," Edelman Papers, box 11, JFK Library; "Transcript, 3/16 RFK Announcement, Senate Caucus," 1968 Presidential Campaign Files, Media Division, box 3, JFK Library (cited by [[w.shesol-mutual-contempt]], 422). See [[cal.1968-03-14.robert-kennedy]]. Names: Robert Kennedy.'
+    n: '[*New York Times*, Mar. 17, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/17/issue.html). [[w.schlesinger-robert-kennedy-and-his]], 851–57 (the Caucus Room; not the quotation); [[w.dallek-flawed-giant]], 527–28 (the announcement); [[w.clifford-counsel-to-the-president-2]], 502–05 (the announcement, Mar. 16); [[w.white-making-of-the-president-1969]], 166 (the Caucus Room); [[w.shesol-mutual-contempt]], 422–23 (the announcement: "I do not run for the Presidency merely to oppose any man but to propose new policies"; "My decision reflects no personal animosity or disrespect toward President Johnson"; at the press conference after: "it''s been put in the context of a personal struggle between myself and President Johnson"); [[w.bernstein-guns-or-butter]], 501 (the Caucus Room; "I do not run for the Presidency merely to oppose any man"); [[w.thomas-robert-kennedy]], 360 (the Senate Caucus Room reserved; "I do not run for the presidency merely to oppose any man, but to propose new policies"); [[w.nixon-rn]], 299 (four days after New Hampshire, Robert Kennedy announces his candidacy); [[w.mann-walls-of-jericho]], 488 (Kennedy announces his candidacy "four days later" than the New Hampshire primary, which Mann puts in February; not the place nor the words); [[w.schlesinger-journals]], 284 (the announcement "in the Caucus Room in the Old Senate Office Building—where JFK had announced at the same age, eight years earlier"; Schlesinger, Dutton and vanden Heuvel watch on television in Edward Kennedy''s office; not the words of the statement); [[w.obrien-no-final-victories]], 222 (O''Brien, in Massachusetts, watches Kennedy''s televised announcement Saturday morning; not the Caucus Room or the words); [[w.witcover-85-days]], 86–88 (10 a.m. Saturday, the Caucus Room; the opening sentences); [[w.witcover-resurrection-of-richard-nixon]], 263 (Robert Kennedy a candidate for the Democratic nomination). [[w.berman-lyndon-johnsons-war]], 187 (the announcement, Mar. 16). [[w.longley-lbjs-1968]], 76–78 (the announcement); [[w.palermo-in-his-own-right]], 143–44 (the Caucus Room and the quotation). Check: Bernstein dates the announcement Mar. 15 (501) and Mar. 16 (480, 505). To check: [[w.newfield-robert-kennedy]]; [[w.clarke-last-campaign]]; "Statement of Senator Robert F. Kennedy, Washington, DC, March 16, 1968," Edelman Papers, box 11, JFK Library; "Transcript, 3/16 RFK Announcement, Senate Caucus," 1968 Presidential Campaign Files, Media Division, box 3, JFK Library (cited by [[w.shesol-mutual-contempt]], 422). See [[cal.1968-03-14.robert-kennedy]]. Names: Robert Kennedy.'
     src:
       c: aff67afb
       rows:
@@ -4645,6 +4712,7 @@ entries:
         - 'w.schlesinger-journals 284: 1'
         - 'w.obrien-no-final-victories 222: ?'
         - 'w.witcover-85-days 86–88: ?'
+        - 'w.witcover-resurrection-of-richard-nixon 263: ?'
     tags: [name:kennedy-robert-f]
     time_zone: America/New_York
   - id: cal.1968-03-16.robert-kennedy-campaign-3
@@ -4730,6 +4798,14 @@ entries:
     c: 'CBS, Roger Mudd, a special bulletin: "According to the Administration version," Kennedy demanded as his price of withdrawal that the President go on television to say a complete revision of the war policy was needed, and that the commission be chosen from a list he supplied.'
     n: '[[w.shesol-mutual-contempt]], 423. Check: the day; Shesol gives the bulletin after the announcement of Mar. 16. The order: after [[cal.1968-03-16.elections-1968-4]], the leak first (Shesol, 423). See [[cal.1968-03-16.elections-1968-4]]. Names: Robert Kennedy.'
     tags: [name:kennedy-robert-f]
+  - id: cal.1968-03-16.vietnam-air-war
+    when: Mar. 16
+    date: '1968-03-16'
+    place: washington
+    thread: vietnam-air-war
+    c: 'The White House. The day after Goldberg''s memorandum urging a halt to the bombing, and the day Kennedy announces: Johnson to his chief Vietnam advisers, "I''m telling you now I am not going to stop the bombing. Now I don''t want to hear any more about it."'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 278 (the words Johnson "is said to have" spoken; Witcover names no source for them). Check: the words and their record. Names: Johnson, Goldberg.'
+    tags: [name:johnson-lyndon-b, name:goldberg-arthur-j]
   - id: cal.1968-03-17.opinion
     when: Mar. 17
     date: '1968-03-17'
@@ -5118,10 +5194,10 @@ entries:
     place: manhattan-ks
     thread: robert-kennedy-campaign
     also: [elections-1968]
-    c: 'Manhattan, Kan.{1} Robert Kennedy, two days a candidate, gives the Landon Lecture at Kansas State University, some fifteen thousand in the fieldhouse: "Can we ordain to ourselves the awful majesty of God—to decide what cities and villages are to be destroyed, who will live and who will die."{2} The University of Kansas in the afternoon.{3} On the Vietnam commission: "I wanted Senator Mansfield, Senator Fulbright, and Senator Morse. ... the President, in his own inimitable style, wanted to appoint General Westmoreland, John Wayne, and Martha Raye."{4} Some 17,000 at the University of Kansas.{5}'
-    n: 'Kennedy, "Conflict in Vietnam and at Home," Landon Lecture, Mar. 18, 1968, [transcript](https://www.k-state.edu/landon/speakers/robert-kennedy/transcript.html) (Kansas State University, Landon Lecture Series) (the lecture; its words). [[w.schlesinger-robert-kennedy-and-his]], 862–63; [[w.white-making-of-the-president-1969]], 167; [[w.shesol-mutual-contempt]], 424–25 ("I wanted Senator Mansfield, Senator Fulbright, and Senator Morse. ... the President ... wanted to appoint General Westmoreland, John Wayne, and Martha Raye"; "If no one else will stand up for Beaumont, Texas, I will"); [[w.thomas-robert-kennedy]], 362 (the day after the announcement, the Landon Lecture, the Kansas State field house packed with 15,000; then 17,000 at the University of Kansas); [[w.witcover-85-days]], 100–03, 105 (Kansas State University, Manhattan, 14,500 in the field house; the University of Kansas at Lawrence in the afternoon; not the Landon Lecture or the quotation). Check: Thomas puts the Landon Lecture "the day after he announced" (362). To check: John R. Cauley, "No Punches Pulled by Kennedy," *Kansas City Star*, Mar. 18, 1968 (cited by [[w.shesol-mutual-contempt]], 424). See [[cal.1968-03-14.robert-kennedy]]. Names: Robert Kennedy, Mansfield, Fulbright, Morse, Westmoreland.'
+    c: 'Manhattan, Kan.{1} Robert Kennedy, two days a candidate, gives the Landon Lecture at Kansas State University, some fifteen thousand in the fieldhouse: "Can we ordain to ourselves the awful majesty of God—to decide what cities and villages are to be destroyed, who will live and who will die."{2} The University of Kansas in the afternoon.{3} On the Vietnam commission: "I wanted Senator Mansfield, Senator Fulbright, and Senator Morse. ... the President, in his own inimitable style, wanted to appoint General Westmoreland, John Wayne, and Martha Raye."{4} Some 17,000 at the University of Kansas.{5} "Past error is no excuse for its own perpetuation"; the course "deeply wrong"; "They made a desert and called it peace."{6}'
+    n: 'Kennedy, "Conflict in Vietnam and at Home," Landon Lecture, Mar. 18, 1968, [transcript](https://www.k-state.edu/landon/speakers/robert-kennedy/transcript.html) (Kansas State University, Landon Lecture Series) (the lecture; its words). [[w.schlesinger-robert-kennedy-and-his]], 862–63; [[w.white-making-of-the-president-1969]], 167; [[w.shesol-mutual-contempt]], 424–25 ("I wanted Senator Mansfield, Senator Fulbright, and Senator Morse. ... the President ... wanted to appoint General Westmoreland, John Wayne, and Martha Raye"; "If no one else will stand up for Beaumont, Texas, I will"); [[w.thomas-robert-kennedy]], 362 (the day after the announcement, the Landon Lecture, the Kansas State field house packed with 15,000; then 17,000 at the University of Kansas); [[w.witcover-85-days]], 100–03, 105 (Kansas State University, Manhattan, 14,500 in the field house; the University of Kansas at Lawrence in the afternoon; not the Landon Lecture or the quotation); [[w.witcover-resurrection-of-richard-nixon]], 269. Check: Thomas puts the Landon Lecture "the day after he announced" (362). To check: John R. Cauley, "No Punches Pulled by Kennedy," *Kansas City Star*, Mar. 18, 1968 (cited by [[w.shesol-mutual-contempt]], 424). See [[cal.1968-03-14.robert-kennedy]]. Names: Robert Kennedy, Mansfield, Fulbright, Morse, Westmoreland.'
     src:
-      c: cdf79ad9
+      c: 6f00611c
       rows:
         - 'https://www.k-state.edu/landon/speakers/robert-kennedy/transcript.html: 1, 2'
         - 'w.schlesinger-robert-kennedy-and-his 862–63: 1, 2, 3'
@@ -5130,6 +5206,7 @@ entries:
         - 'w.witcover-85-days 100–03, 105: 1'
         - 'w.shesol-mutual-contempt 424–25: 4'
         - 'w.thomas-robert-kennedy 362: 1, 2, 3, 5'
+        - 'w.witcover-resurrection-of-richard-nixon 269: 1, 2, 3, 4, 5, 6'
     tags: [name:kennedy-robert-f, name:mansfield-mike, name:fulbright-j-william, name:morse-wayne, name:westmoreland-william, ok:note-substance, a:place:manhattan-ks, a:place:kansas]
   - id: cal.1968-03-18.vietnam-2
     when: Mar. 18
@@ -5910,10 +5987,10 @@ entries:
     date: '1968-03-21'
     place: nyc
     thread: elections-1968-republican-nomination
-    c: 'New York.{1} Rockefeller, at a news conference: he will not campaign, directly or indirectly, for the Republican nomination, but would answer a draft.{2} As Nixon quotes him: "I am not a candidate campaigning directly or indirectly for the presidency of the United States";{3} he will "do nothing in the future by word or deed to encourage" a draft.{4} Agnew, a sponsor of the National Draft Rockefeller Committee, watching in Annapolis: "tremendously surprised and greatly disappointed."{5} The West Ballroom of the New York Hilton, some 300 newsmen. Asked what would make him accept a draft: "I suppose it would have to be the vote of the majority of the delegates."{6}'
-    n: '[*New York Times*, Mar. 22, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/22/issue.html). FRUS 1964–68, VI, doc. [149](https://history.state.gov/historicaldocuments/frus1964-68v06/d149). [[w.nixon-rn]], 299–300 (his words; Agnew); [[w.cq-weekly-report]], Aug. 16, 1968, 2187 (Rockefeller not a candidate, Mar. 21). [[w.chester-american-melodrama]], 222–23 (the telecast; Hinman''s calls to Morton, LeVander and Agnew never made; Agnew watching with the press in Annapolis); [[w.kabaservice-rule-and-ruin]], 236 (the news conference, Mar. 21, the day before Oregon''s deadline; "campaign directly or indirectly"; Agnew watching in Annapolis); [[w.white-making-of-the-president-1969]], 231 (the West Ballroom of the New York Hilton, some 300 newsmen; "I have decided today to reiterate unequivocally that I am not a candidate campaigning directly or indirectly for the Presidency of the United States"; a draft by "the vote of the majority of the delegates"; Agnew, a television set wheeled into his office); [[w.smith-on-his-own-terms]], 517 (the ballroom of the New York Hilton; "I have decided today to reiterate unequivocally that I am not a candidate campaigning directly or indirectly for the presidency of the United States"; hours before Oregon''s filing deadline; Agnew watching with reporters in his office at Annapolis, not called beforehand; McCall "shocked and dismayed"); [[w.witcover-85-days]], 109 (Rockefeller, to a nationwide television audience: he will not enter any primaries or become an active candidate). To check: [[w.persico-imperial-rockefeller]]. Names: Rockefeller, Agnew. Check: whether he said he would answer a draft; the words Nixon quotes (299) say only that he will do nothing to encourage one. The range is the afternoon: the announcement "that afternoon" (Chester, 222).'
+    c: 'New York.{1} Rockefeller, at a news conference: he will not campaign, directly or indirectly, for the Republican nomination, but would answer a draft.{2} As Nixon quotes him: "I am not a candidate campaigning directly or indirectly for the presidency of the United States";{3} he will "do nothing in the future by word or deed to encourage" a draft.{4} Agnew, a sponsor of the National Draft Rockefeller Committee, watching in Annapolis: "tremendously surprised and greatly disappointed."{5} The West Ballroom of the New York Hilton, some 300 newsmen. Asked what would make him accept a draft: "I suppose it would have to be the vote of the majority of the delegates."{6} The *New York Times* had reported the day before he would run. A "considerable majority" of the party appears to want Nixon and to fear a divisive contest; he asks, "How should a responsible Republican act in a period of such crisis?" Agnew, giving his own conference, had two sets brought in and is humiliated before the press.{7} Before Kennedy''s entry he had planned to announce that day.{8}'
+    n: '[*New York Times*, Mar. 22, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/22/issue.html). FRUS 1964–68, VI, doc. [149](https://history.state.gov/historicaldocuments/frus1964-68v06/d149). [[w.nixon-rn]], 299–300 (his words; Agnew); [[w.cq-weekly-report]], Aug. 16, 1968, 2187 (Rockefeller not a candidate, Mar. 21). [[w.chester-american-melodrama]], 222–23 (the telecast; Hinman''s calls to Morton, LeVander and Agnew never made; Agnew watching with the press in Annapolis); [[w.kabaservice-rule-and-ruin]], 236 (the news conference, Mar. 21, the day before Oregon''s deadline; "campaign directly or indirectly"; Agnew watching in Annapolis); [[w.white-making-of-the-president-1969]], 231 (the West Ballroom of the New York Hilton, some 300 newsmen; "I have decided today to reiterate unequivocally that I am not a candidate campaigning directly or indirectly for the Presidency of the United States"; a draft by "the vote of the majority of the delegates"; Agnew, a television set wheeled into his office); [[w.smith-on-his-own-terms]], 517 (the ballroom of the New York Hilton; "I have decided today to reiterate unequivocally that I am not a candidate campaigning directly or indirectly for the presidency of the United States"; hours before Oregon''s filing deadline; Agnew watching with reporters in his office at Annapolis, not called beforehand; McCall "shocked and dismayed"); [[w.witcover-85-days]], 109 (Rockefeller, to a nationwide television audience: he will not enter any primaries or become an active candidate); [[w.witcover-resurrection-of-richard-nixon]], 264–66. To check: [[w.persico-imperial-rockefeller]]. Names: Rockefeller, Agnew, Nixon. Check: whether he said he would answer a draft; the words Nixon quotes (299) say only that he will do nothing to encourage one. The range is the afternoon: the announcement "that afternoon" (Chester, 222).'
     src:
-      c: 0c9fa759
+      c: 0cdd6fb3
       rows:
         - 'https://timesmachine.nytimes.com/timesmachine/1968/03/22/issue.html: 1, 2, 3, 4, 5'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v06/d149: 1, 2, 3, 4, 5'
@@ -5924,7 +6001,8 @@ entries:
         - 'w.smith-on-his-own-terms 517: 2, 3, 5'
         - 'w.witcover-85-days 109: ?'
         - 'w.white-making-of-the-president-1969 231: 1, 2, 6'
-    tags: [name:rockefeller-nelson, name:agnew-spiro-t, ok:note-substance, a:place:new-york-city, a:polity:us]
+        - 'w.witcover-resurrection-of-richard-nixon 264–66: 2, 7, 8'
+    tags: [name:rockefeller-nelson, name:agnew-spiro-t, ok:note-substance, a:place:new-york-city, a:polity:us, name:nixon-richard-m]
     time_range:
       - 1968-03-21T17:00Z
       - 1968-03-21T23:00Z
@@ -5977,7 +6055,7 @@ entries:
     thread: robert-kennedy-campaign
     also: [elections-1968, alabama]
     c: 'Tuscaloosa, Ala., the University of Alabama, five days after the announcement, an integrated audience: "any who seek high office this year must go before all Americans: Not just those who agree with them, but also those who disagree";{1} "this is why I have come at the outset of my campaign, not to New York or Chicago or Boston, but here to Alabama."{2} Governor Lurleen Wallace wires her welcome to "the ''heart of Dixie.''"{3}'
-    n: '[[w.palermo-in-his-own-right]], 172; [[w.shesol-mutual-contempt]], 425 ("I said I was for a coalition government in Saigon, not here"); [[w.witcover-85-days]], 109 (the stops at Atlanta, the University of Alabama at Tuscaloosa and Vanderbilt; not the quotations or the wire). To check: [[w.rfk]], 334 (cited by [[w.palermo-in-his-own-right]], 172 n.56); Lurleen Wallace to Robert Kennedy, telegram, Mar. 21, 1968, RFK Papers, JFK Library (cited by [[w.palermo-in-his-own-right]], 172 n.55). See [[cal.1966-03-19.alabama]]. Names: Robert Kennedy, Lurleen Wallace.'
+    n: '[[w.palermo-in-his-own-right]], 172; [[w.shesol-mutual-contempt]], 425 ("I said I was for a coalition government in Saigon, not here"); [[w.witcover-85-days]], 109 (the stops at Atlanta, the University of Alabama at Tuscaloosa and Vanderbilt; not the quotations or the wire); [[w.witcover-resurrection-of-richard-nixon]], 268 (University of Alabama). To check: [[w.rfk]], 334 (cited by [[w.palermo-in-his-own-right]], 172 n.56); Lurleen Wallace to Robert Kennedy, telegram, Mar. 21, 1968, RFK Papers, JFK Library (cited by [[w.palermo-in-his-own-right]], 172 n.55). See [[cal.1966-03-19.alabama]]. Names: Robert Kennedy, Lurleen Wallace.'
     src:
       c: a7fd8468
       rows:
@@ -5985,6 +6063,7 @@ entries:
         - 'via w.palermo-in-his-own-right 172 n.55: 2'
         - 'w.shesol-mutual-contempt 425: ?'
         - 'w.witcover-85-days 109: ?'
+        - 'w.witcover-resurrection-of-richard-nixon 268: ?'
     tags: [name:kennedy-robert-f, name:wallace-lurleen-b, state:al, a:place:tuscaloosa, a:place:alabama, a:place:new-york-city, a:place:chicago, a:place:boston]
   - id: cal.1968-03-21.robert-kennedy-3
     when: Mar. 21
@@ -6139,6 +6218,20 @@ entries:
     time_band: morning
     time_zone: America/New_York
     range_basis: record
+  - id: cal.1968-03-21.elections-1968-nixon
+    when: Mar. 21
+    date: '1968-03-21'
+    place: nyc
+    thread: elections-1968-nixon
+    follows:
+      - cal.1968-03-21.elections-1968
+    c: 'New York, the Hotel Pierre. Nixon, who had expected Rockefeller to enter, has Buchanan and Chapin watch the telecast. Astonished, he tells aides Rockefeller''s entry would have pinned everything on Oregon, where "we could lose something or win everything." In public: Rockefeller "has set an example for all Republicans to follow"; only "my own mistakes" bar the nomination.{1} To aides also: "Rockefeller could win something or lose everything"; in public, "I believe when we get to Miami, the decision will be in my favor."{2}'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 266–67. The order: after [[cal.1968-03-21.elections-1968]], the telecast ([[w.witcover-resurrection-of-richard-nixon]], 266). Names: Nixon, Rockefeller, Buchanan, Chapin.'
+    src:
+      c: 42111e45
+      rows:
+        - 'w.witcover-resurrection-of-richard-nixon 266–67: 1, 2'
+    tags: [name:nixon-richard-m, name:rockefeller-nelson, name:buchanan-patrick-j, name:chapin-dwight-l]
   - id: cal.1968-03-22.congress
     when: Mar. 22
     date: '1968-03-22'
@@ -6668,7 +6761,7 @@ entries:
     place: washington
     thread: vietnam-205000
     c: 'McPherson to Johnson, 12:20 p.m.: a sequence.{1} Announce the bombing halted north of the 20th parallel and representatives sent to Geneva and Rangoon; when Hanoi asks a full halt, offer it if they spare the bases, the cities of I Corps and Saigon and stop shelling from the DMZ.{2} "Purpose of the exercise: to show the American people that we are willing to do every reasonable thing." Johnson: "Walt—For Rostow, Rusk, Clifford, comments at once."{3}'
-    n: 'FRUS 1964–68, VI, doc. [152](https://history.state.gov/historicaldocuments/frus1964-68v06/d152). [[w.mcpherson-political-education]], 432–33 (the memorandum; the President sends for more copies); [[w.white-making-of-the-president-1969]], 111; [[w.drea-mcnamara-clifford-and-the-2011]], 224 (McPherson''s memorandum: all bombing stopped if Hanoi does not attack the cities); [[w.barrett-uncertain-warriors]], 145 (McPherson''s memorandum of Saturday, Mar. 23, a sequence beginning with the halt north of the 20th parallel; Johnson to Rostow: "For Rostow, Rusk, Clifford comments at once"). Made public: FRUS 1964–68, VI (2002). See [[cal.1968-03-22.vietnam-205000]]. Names: McPherson, Johnson, Rostow, Rusk, Clifford.'
+    n: 'FRUS 1964–68, VI, doc. [152](https://history.state.gov/historicaldocuments/frus1964-68v06/d152). [[w.mcpherson-political-education]], 432–33 (the memorandum; the President sends for more copies); [[w.white-making-of-the-president-1969]], 111; [[w.drea-mcnamara-clifford-and-the-2011]], 224 (McPherson''s memorandum: all bombing stopped if Hanoi does not attack the cities); [[w.barrett-uncertain-warriors]], 145 (McPherson''s memorandum of Saturday, Mar. 23, a sequence beginning with the halt north of the 20th parallel; Johnson to Rostow: "For Rostow, Rusk, Clifford comments at once"); [[w.witcover-resurrection-of-richard-nixon]], 278 (a halt short of the whole North; the compromise; no day given). Made public: FRUS 1964–68, VI (2002). Check: whether this is the compromise memorandum Witcover describes (278), which cuts the bombing "to an area just north of the demilitarized zone"; this entry has the 20th parallel. See [[cal.1968-03-22.vietnam-205000]]. Names: McPherson, Johnson, Rostow, Rusk, Clifford.'
     src:
       c: a3f1dff0
       rows:
@@ -6678,6 +6771,7 @@ entries:
         - 'via x.1968-03-23.mcpherson-to-johnson-sequence: 1, 2'
         - 'w.drea-mcnamara-clifford-and-the-2011 224: 1'
         - 'w.barrett-uncertain-warriors 145: 1, 3'
+        - 'w.witcover-resurrection-of-richard-nixon 278: ?'
     tags: [name:mcpherson-harry, name:johnson-lyndon-b, name:rostow-walt-w, name:rusk-dean, name:clifford-clark, a:place:geneva, a:place:rangoon, a:place:hanoi, a:place:saigon, a:place:dmz]
   - id: cal.1968-03-23.robert-kennedy-campaign
     when: Mar. 23
@@ -7624,10 +7718,10 @@ entries:
     place: wisconsin
     thread: elections-1968-johnson
     also: [democratic-party]
-    c: Wisconsin.{1} O'Brien, sent out to look at Johnson's campaign, Tuesday to Friday, Mar. 29;{2} back, he tells Johnson "it didn't look good."{3} The campaign's professionals, Staebler, Birkhead and Burkhardt with Asplin, on the telephone each night to Rowe or Watson with bad news.{4}
-    n: '[[w.chester-american-melodrama]], 8, 137; [[w.white-making-of-the-president-1969]], 113, 118 (O''Brien to Johnson from New York, Friday); [[w.shesol-mutual-contempt]], 437 (O''Brien to Johnson, the night before his withdrawal: McCarthy about to beat him two to one in Wisconsin); [[w.kotz-judgment-days]], 398 (O''Brien: "I think you are going to be badly defeated"); [[w.bernstein-guns-or-butter]], 485–86 (Johnson''s headquarters in Milwaukee dark; O''Brien to Johnson by telephone: a "substantial" defeat); [[w.obrien-no-final-victories]], 228–30 (the Milwaukee rally; Johnson''s headquarters dark, McCarthy''s busy; O''Brien to Johnson by telephone from the Plaza on Friday: "I think you are going to be badly defeated," "Sixty-forty ... Maybe two to one"; Johnson: "You were there only one day"; not the professionals'' reports). To check: The professionals'' nightly telephone reports to the White House from Wisconsin, Mar. 1968 (cited by [[w.chester-american-melodrama]], 8). Names: O''Brien, Johnson, Staebler, Rowe, Watson.'
+    c: Wisconsin.{1} O'Brien, sent out to look at Johnson's campaign, Tuesday to Friday, Mar. 29;{2} back, he tells Johnson "it didn't look good."{3} The campaign's professionals, Staebler, Birkhead and Burkhardt with Asplin, on the telephone each night to Rowe or Watson with bad news.{4} Representative Zablocki, not Johnson, had asked O'Brien in; O'Brien paints Johnson as a man who "did not betray his trust" after Kennedy's death.{5}
+    n: '[[w.chester-american-melodrama]], 8, 137; [[w.white-making-of-the-president-1969]], 113, 118 (O''Brien to Johnson from New York, Friday); [[w.shesol-mutual-contempt]], 437 (O''Brien to Johnson, the night before his withdrawal: McCarthy about to beat him two to one in Wisconsin); [[w.kotz-judgment-days]], 398 (O''Brien: "I think you are going to be badly defeated"); [[w.bernstein-guns-or-butter]], 485–86 (Johnson''s headquarters in Milwaukee dark; O''Brien to Johnson by telephone: a "substantial" defeat); [[w.obrien-no-final-victories]], 228–30 (the Milwaukee rally; Johnson''s headquarters dark, McCarthy''s busy; O''Brien to Johnson by telephone from the Plaza on Friday: "I think you are going to be badly defeated," "Sixty-forty ... Maybe two to one"; Johnson: "You were there only one day"; not the professionals'' reports); [[w.witcover-resurrection-of-richard-nixon]], 271–72. Check: the name. Witcover gives "Leslie Aspin," a Pentagon economist from Wisconsin, drafted by Watson and the Democratic National Committee to run Johnson''s campaign there (272); this entry has "Asplin.". To check: The professionals'' nightly telephone reports to the White House from Wisconsin, Mar. 1968 (cited by [[w.chester-american-melodrama]], 8). Names: O''Brien, Johnson, Staebler, Rowe, Watson, Zablocki.'
     src:
-      c: 49f6e532
+      c: 0a8fed08
       rows:
         - 'w.chester-american-melodrama 8: 2'
         - 'w.chester-american-melodrama 137: 1, 2, 3, 4'
@@ -7638,7 +7732,8 @@ entries:
         - 'via x.1968-03.the-professionals-nightly-telephone-reports-to-t: 4'
         - 'via x.undated.neil-staebler-to-chester-hodgson-and-page: 4'
         - 'w.obrien-no-final-victories 228–30: ?'
-    tags: [name:obrien-lawrence-f, name:johnson-lyndon-b, name:staebler-neil-o, name:rowe-james-h-jr, name:watson-w-marvin, state:wi, a:place:wisconsin]
+        - 'w.witcover-resurrection-of-richard-nixon 271–72: 1, 2, 3, 4, 5'
+    tags: [name:obrien-lawrence-f, name:johnson-lyndon-b, name:staebler-neil-o, name:rowe-james-h-jr, name:watson-w-marvin, state:wi, a:place:wisconsin, name:zablocki-clement-j]
     variants:
       - unit: '2'
         witness: w.obrien-no-final-victories
@@ -8170,6 +8265,17 @@ entries:
       rows:
         - 'w.peng-zhen-nianpu-1902 IV, 499: all'
     tags: [polity:prc, name:peng-zhen, vis:only:prc, ok:fields-place]
+  - id: cal.1968-03-27.elections-1968-nixon
+    when: Mar. 27–28
+    date: '1968-03-27'
+    thread: elections-1968-nixon
+    c: 'Nixon''s headquarters announces a nationwide radio talk on Vietnam for Mar. 31. Asked whether he would wait for the nomination to say how he would end the war, Nixon: no "gimmicks or secret plans"; "If I had any way to end the war, I would pass it on to President Johnson." After a speech in Milwaukee, Mar. 28, to New York, two days with his writers on the talk.{1} With his writers he weighs a speech to pull him back to "a less vulnerable posture": political and diplomatic energy turned to a settlement, above all by persuading the Soviet Union that a continued war is against its interest in detente; some strategists would have him seem less rigid on the war.{2}'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 274–75. Names: Nixon, Johnson.'
+    src:
+      c: f47a5801
+      rows:
+        - 'w.witcover-resurrection-of-richard-nixon 274–75: 1, 2'
+    tags: [name:nixon-richard-m, name:johnson-lyndon-b, ok:fields-place]
   - id: cal.1968-03-28.vietnam
     when: Mar. 28
     date: '1968-03-28'
@@ -9283,6 +9389,14 @@ entries:
     c: Tà Cơn, post 3. Two American and two Saigon companies, with tanks and artillery, attack the post a second time; after half a day by the history's count 300 of them are killed.
     n: '[[w.lich-su-khang-chien-chong-my]], V, 155. See [[cal.1968-03-28.vietnam-khe-sanh]]. The figures are the history''s.'
     tags: [polity:drv, polity:us, polity:rvn, a:place:ta-con, a:place:saigon]
+  - id: cal.1968-03-30.elections-1968-republican-nomination
+    when: Mar. 30–31
+    date: '1968-03-30'
+    place: wisconsin
+    thread: elections-1968-republican-nomination
+    c: Wisconsin. A special documentary on Reagan is shown on television four times on the final weekend of the primary campaign.
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 263, 272, 281. Check: the days of the four showings. Names: Reagan.'
+    tags: [name:reagan-ronald]
   - id: cal.1968-03-31.elections-1968
     when: Mar. 31
     date: '1968-03-31'
@@ -9295,7 +9409,7 @@ entries:
       - cal.1968-03-31.elections-1968-4
       - cal.1968-03-31.elections-1968-johnson-5
       - cal.1968-03-31.elections-1968-johnson-16
-    c: 'Address to the nation, 9 p.m.{1} No attacks on North Vietnam, "unilaterally, and at once," but in "the area north of the demilitarized zone" where the enemy''s buildup threatens allied positions;{2} Clifford''s order to the Joint Chiefs, effective 7 p.m.: no strikes north of the 20th parallel.{3} Harriman to represent the United States at talks, Thompson to join him "at Geneva or any other suitable place."{4} About 13,500 more support troops in five months, some from reserve units called up;{5} $2.5 billion more in fiscal 1968, $2.6 billion in 1969;{6} the surcharge urged.{7} "I shall not seek, and I will not accept, the nomination of my party for another term as your President."{8} "I have concluded that I should not permit the Presidency to become involved in the partisan divisions that are developing in this political year."{9} The Oval Office: Lady Bird Johnson, Lynda, Clifford and Busby there.{10} The text given out an hour before, without the withdrawal.{11} By Califano''s account Johnson''s final edit of the draft changes "would not accept" to "will not accept."{12}'
+    c: 'Address to the nation, 9 p.m.{1} No attacks on North Vietnam, "unilaterally, and at once," but in "the area north of the demilitarized zone" where the enemy''s buildup threatens allied positions;{2} Clifford''s order to the Joint Chiefs, effective 7 p.m.: no strikes north of the 20th parallel.{3} Harriman to represent the United States at talks, Thompson to join him "at Geneva or any other suitable place."{4} About 13,500 more support troops in five months, some from reserve units called up;{5} $2.5 billion more in fiscal 1968, $2.6 billion in 1969;{6} the surcharge urged.{7} "I shall not seek, and I will not accept, the nomination of my party for another term as your President."{8} "I have concluded that I should not permit the Presidency to become involved in the partisan divisions that are developing in this political year."{9} The Oval Office: Lady Bird Johnson, Lynda, Clifford and Busby there.{10} The text given out an hour before, without the withdrawal.{11} By Califano''s account Johnson''s final edit of the draft changes "would not accept" to "will not accept."{12} Johnson ends the address: "Accordingly, I shall not seek, and I will not accept, the nomination of my party for another term as your President."{13}'
     n: 'The President''s Address to the Nation Announcing Steps To Limit the War in Vietnam and Reporting His Decision Not To Seek Reelection, [1968–69 Pub. Papers 469](https://www.govinfo.gov/content/pkg/PPP-1968-book1/pdf/PPP-1968-book1.pdf#page=547); The President''s News Conference, [1968–69 Pub. Papers 476](https://www.govinfo.gov/content/pkg/PPP-1968-book1/pdf/PPP-1968-book1.pdf#page=554) (Mar. 31, 1968). FRUS 1964–68, VI, docs. [168](https://history.state.gov/historicaldocuments/frus1964-68v06/d168), [169](https://history.state.gov/historicaldocuments/frus1964-68v06/d169); [Johnson and Rockefeller, 11:59 p.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-nelson-rockefeller-april-1-1968), Conversation WH6803-06-12859 (Miller Center); [President''s Daily Diary, Mar. 31, 1968](https://catalog.archives.gov/id/192475), images 10, 17 (LBJ Library; National Archives Catalog). [[w.frankum-like-rolling-thunder]], 59, 61 (the address; the strikes north of the 20th ended; not to run); [[w.cosmas-joint-chiefs-of-staff]], 171–172 (the address; Harriman; the troops and the cost); [[w.drea-mcnamara-clifford-and-the-2011]], 190, 225 (the address, the bombing limited, part of the reinforcement from the reserves, no other term); [[w.poole-joint-chiefs-of-staff-2012]], 59 (the bombing curtailed; the 13,500; not to run); [[w.johnson-vantage-point]], 425–37; [[w.dallek-flawed-giant]], 513, 529 (the address: the bombing, Harriman, the tax; not to run); [[w.herring-lbj-and-vietnam]], 151, 161, 163 (the address; the bombing stopped above the 20th parallel; Harriman; 13,500 more troops; not to run); [[w.chester-american-melodrama]], 4–5 (the withdrawal at 9:35 p.m.); [[w.clifford-counsel-to-the-president-2]], 522–24 (the ending shown Clifford in Johnson''s bedroom before the address); [[w.white-making-of-the-president-1969]], 117–19, 123–24 (the bombing held back below the 20th parallel; "I shall not seek and I will not accept the nomination of my party for another term as your President"); [[w.califano-triumph-and-tragedy-of]], 270 ("I shall not seek and would not accept" changed by Johnson''s hand to "will not accept"; Gaither and Robson in Califano''s office at work on campaign materials); [[w.branch-at-canaans-edge]], 748–49 (Clifford, "Nothing in my career ever surprised me so much"); [[w.berman-lyndon-johnsons-war]], 200–201 (the partial halt; "I shall not seek, and I will not accept"; Harris, approval 57 percent in April, 43 in March); [[w.shesol-mutual-contempt]], 435–37 (an hour before, to the Signal Corps man: "I''m not going to know probably until I get in there whether I''m going to use that speech"; after, asked whether Kennedy affected the timing: he "added to the general situation"); [[w.kotz-judgment-days]], 410–11 (9 p.m., the Oval Office; "a house that cannot stand"; "I shall not seek, and I will not accept"); [[w.zelizer-fierce-urgency-of-now]], 293 (the address at 9 p.m., its words; the text circulated an hour before without the withdrawal; Gallup''s low that day); [[w.bernstein-guns-or-butter]], 490–91 (9:01 p.m.; "I shall not seek, and I will not accept the nomination of my party"); [[w.taylor-swords-and-plowshares]], 391–92 (Rusk for the halt north of the 20th parallel in the drafting; Taylor reviews an early text); [[w.mann-walls-of-jericho]], 488 (the steps to de-escalate; "I shall not seek"); [[w.nixon-rn]], 300 (by Buchanan''s report to Nixon: "I shall not seek, and I will not accept, the nomination of my party"); [[w.zaroulis-who-spoke-up]], 162 (Sunday evening, Mar. 31: the address; the bombing ended except north of the DMZ; the invitation to negotiate; "I shall not seek, and I will not accept"); [[w.rusk-as-i-saw-it-1990]], 483 (the address: the bombing sharply curtailed; a 13,500-man increase against Westmoreland''s 206,000; peace talks proposed; the withdrawal at the end; not the hour, Harriman, the cost or the surcharge); [[w.johnson-white-house-diary]], 642, 645–46 (Mar. 31: "At 9 in the evening, Lyndon was to make his talk to the nation about the war" (642); Mrs. Johnson in the Oval Office with Clifford and Busby, Lynda joining; "Remember—pacing and drama"; the end quoted, "I have concluded that I should not permit the Presidency to become involved in the partisan divisions that are developing in this political year" and "Accordingly, I shall not seek, and I will not accept, the nomination of my party for another term as your President"; Luci and Lynda embrace him, Pat shakes hands; Clifford outside the door "with the oddest, most faraway expression"; nothing of the bombing, the troops or the surtax); [[w.witcover-85-days]], 128 (the closing words, which Sorensen watched on television at the apartment: "I shall not seek, and I will not accept, the nomination of my party for another term as your President"); [[w.khoo-collateral-damage]], 39, 41 (Johnson''s announcement of Mar. 31: a partial end to the bombing, a settlement on the Geneva accords of 1954); [[w.califano-triumph-and-tragedy-of]], 270; [[w.gaulle-discours-et-messages-5]], chronology, 1968. [[w.longley-lbjs-1968]], 99–103 (the address; the news conference). [[w.mcpherson-political-education]], 437–39 (the last drafting, Mar. 30: Katzenbach''s language on the bombing, the 13,500 replacements, a new peroration; Johnson''s own ending). To check: [[w.schandler-unmaking-of-a-president]]; [[w.christian-president-steps-down]]; [[w.hoopes-limits-of-intervention]]; [[w.woods-lbj]]; [[w.lafeber-deadly-bet]]; [[w.gould-1968]]; [[w.kaiser-1968-in-america]]; [[w.miller-lyndon]], 619 (cited by [[w.branch-at-canaans-edge]], 747); [*New York Times*, March 31, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/31/issue.html), at 50 (cited by [[w.branch-at-canaans-edge]], 748); President''s Daily Diary, March 31, 1968, p. 8, LBJ (cited by [[w.branch-at-canaans-edge]], 748); FRUS, *Vol. 6* (n.d.), 494–95 (cited by [[w.branch-at-canaans-edge]], 748); [*New York Times*, April 1, 1968](https://timesmachine.nytimes.com/timesmachine/1968/04/01/issue.html), at 1, 26 (cited by [[w.branch-at-canaans-edge]], 748); "Move Called ''Completely Irrevocable, " [*New York Times*, April 1, 1968](https://timesmachine.nytimes.com/timesmachine/1968/04/01/issue.html), at 28 (cited by [[w.branch-at-canaans-edge]], 749); President''s Daily Diary, March 31, 1968, p. 13, LBJ (cited by [[w.branch-at-canaans-edge]], 749); [[w.busby-thirty-first-of-march]], 226–29 (cited by [[w.branch-at-canaans-edge]], 749). After [[cal.1968-03-31.vietnam-205000-3]] (the sources above). After [[cal.1968-03-31.elections-1968-4]] (the sources above). See [[cal.1968-01-30.vietnam]]. Names: Johnson, Clifford, Harriman, Thompson, Lady Bird Johnson, Lynda Bird Johnson, Busby.'
     src:
       c: 4587baba
@@ -9349,6 +9463,166 @@ entries:
         - 'w.califano-triumph-and-tragedy-of 270: 12'
         - 'w.gaulle-discours-et-messages-5 chronology, 1968: 8'
     tags: [name:johnson-lyndon-b, name:clifford-clark, name:harriman-w-averell, name:thompson-llewellyn-e, name:johnson-lady-bird, name:busby-horace, name:johnson-lynda-bird, ok:note-substance, a:polity:drv, a:polity:us, a:place:geneva]
+    conflict:
+      - field: n
+        ours: 'The President''s Address to the Nation Announcing Steps To Limit the War in Vietnam and Reporting His Decision Not To Seek Reelection, [1968–69 Pub. Papers 469](https://www.govinfo.gov/content/pkg/PPP-1968-book1/pdf/PPP-1968-book1.pdf#page=547); The President''s News Conference, [1968–69 Pub. Papers 476](https://www.govinfo.gov/content/pkg/PPP-1968-book1/pdf/PPP-1968-book1.pdf#page=554) (Mar. 31, 1968). FRUS 1964–68, VI, docs. [168](https://history.state.gov/historicaldocuments/frus1964-68v06/d168), [169](https://history.state.gov/historicaldocuments/frus1964-68v06/d169); [Johnson and Rockefeller, 11:59 p.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-nelson-rockefeller-april-1-1968), Conversation WH6803-06-12859 (Miller Center); [President''s Daily Diary, Mar. 31, 1968](https://catalog.archives.gov/id/192475), images 10, 17 (LBJ Library; National Archives Catalog). [[w.frankum-like-rolling-thunder]], 59, 61 (the address; the strikes north of the 20th ended; not to run); [[w.cosmas-joint-chiefs-of-staff]], 171–172 (the address; Harriman; the troops and the cost); [[w.drea-mcnamara-clifford-and-the-2011]], 190, 225 (the address, the bombing limited, part of the reinforcement from the reserves, no other term); [[w.poole-joint-chiefs-of-staff-2012]], 59 (the bombing curtailed; the 13,500; not to run); [[w.johnson-vantage-point]], 425–37; [[w.dallek-flawed-giant]], 513, 529 (the address: the bombing, Harriman, the tax; not to run); [[w.herring-lbj-and-vietnam]], 151, 161, 163 (the address; the bombing stopped above the 20th parallel; Harriman; 13,500 more troops; not to run); [[w.chester-american-melodrama]], 4–5 (the withdrawal at 9:35 p.m.); [[w.clifford-counsel-to-the-president-2]], 522–24 (the ending shown Clifford in Johnson''s bedroom before the address); [[w.white-making-of-the-president-1969]], 117–19, 123–24 (the bombing held back below the 20th parallel; "I shall not seek and I will not accept the nomination of my party for another term as your President"); [[w.califano-triumph-and-tragedy-of]], 270 ("I shall not seek and would not accept" changed by Johnson''s hand to "will not accept"; Gaither and Robson in Califano''s office at work on campaign materials); [[w.branch-at-canaans-edge]], 748–49 (Clifford, "Nothing in my career ever surprised me so much"); [[w.berman-lyndon-johnsons-war]], 200–201 (the partial halt; "I shall not seek, and I will not accept"; Harris, approval 57 percent in April, 43 in March); [[w.shesol-mutual-contempt]], 435–37 (an hour before, to the Signal Corps man: "I''m not going to know probably until I get in there whether I''m going to use that speech"; after, asked whether Kennedy affected the timing: he "added to the general situation"); [[w.kotz-judgment-days]], 410–11 (9 p.m., the Oval Office; "a house that cannot stand"; "I shall not seek, and I will not accept"); [[w.zelizer-fierce-urgency-of-now]], 293 (the address at 9 p.m., its words; the text circulated an hour before without the withdrawal; Gallup''s low that day); [[w.bernstein-guns-or-butter]], 490–91 (9:01 p.m.; "I shall not seek, and I will not accept the nomination of my party"); [[w.taylor-swords-and-plowshares]], 391–92 (Rusk for the halt north of the 20th parallel in the drafting; Taylor reviews an early text); [[w.mann-walls-of-jericho]], 488 (the steps to de-escalate; "I shall not seek"); [[w.nixon-rn]], 300 (by Buchanan''s report to Nixon: "I shall not seek, and I will not accept, the nomination of my party"); [[w.zaroulis-who-spoke-up]], 162 (Sunday evening, Mar. 31: the address; the bombing ended except north of the DMZ; the invitation to negotiate; "I shall not seek, and I will not accept"); [[w.rusk-as-i-saw-it-1990]], 483 (the address: the bombing sharply curtailed; a 13,500-man increase against Westmoreland''s 206,000; peace talks proposed; the withdrawal at the end; not the hour, Harriman, the cost or the surcharge); [[w.johnson-white-house-diary]], 642, 645–46 (Mar. 31: "At 9 in the evening, Lyndon was to make his talk to the nation about the war" (642); Mrs. Johnson in the Oval Office with Clifford and Busby, Lynda joining; "Remember—pacing and drama"; the end quoted, "I have concluded that I should not permit the Presidency to become involved in the partisan divisions that are developing in this political year" and "Accordingly, I shall not seek, and I will not accept, the nomination of my party for another term as your President"; Luci and Lynda embrace him, Pat shakes hands; Clifford outside the door "with the oddest, most faraway expression"; nothing of the bombing, the troops or the surtax); [[w.witcover-85-days]], 128 (the closing words, which Sorensen watched on television at the apartment: "I shall not seek, and I will not accept, the nomination of my party for another term as your President"); [[w.khoo-collateral-damage]], 39, 41 (Johnson''s announcement of Mar. 31: a partial end to the bombing, a settlement on the Geneva accords of 1954); [[w.califano-triumph-and-tragedy-of]], 270; [[w.gaulle-discours-et-messages-5]], chronology, 1968. [[w.longley-lbjs-1968]], 99–103 (the address; the news conference). [[w.mcpherson-political-education]], 437–39 (the last drafting, Mar. 30: Katzenbach''s language on the bombing, the 13,500 replacements, a new peroration; Johnson''s own ending). To check: [[w.schandler-unmaking-of-a-president]]; [[w.christian-president-steps-down]]; [[w.hoopes-limits-of-intervention]]; [[w.woods-lbj]]; [[w.lafeber-deadly-bet]]; [[w.gould-1968]]; [[w.kaiser-1968-in-america]]; [[w.miller-lyndon]], 619 (cited by [[w.branch-at-canaans-edge]], 747); [*New York Times*, March 31, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/31/issue.html), at 50 (cited by [[w.branch-at-canaans-edge]], 748); President''s Daily Diary, March 31, 1968, p. 8, LBJ (cited by [[w.branch-at-canaans-edge]], 748); FRUS, *Vol. 6* (n.d.), 494–95 (cited by [[w.branch-at-canaans-edge]], 748); [*New York Times*, April 1, 1968](https://timesmachine.nytimes.com/timesmachine/1968/04/01/issue.html), at 1, 26 (cited by [[w.branch-at-canaans-edge]], 748); "Move Called ''Completely Irrevocable, " [*New York Times*, April 1, 1968](https://timesmachine.nytimes.com/timesmachine/1968/04/01/issue.html), at 28 (cited by [[w.branch-at-canaans-edge]], 749); President''s Daily Diary, March 31, 1968, p. 13, LBJ (cited by [[w.branch-at-canaans-edge]], 749); [[w.busby-thirty-first-of-march]], 226–29 (cited by [[w.branch-at-canaans-edge]], 749). After [[cal.1968-03-31.vietnam-205000-3]] (the sources above). After [[cal.1968-03-31.elections-1968-4]] (the sources above). See [[cal.1968-01-30.vietnam]]. Names: Johnson, Clifford, Harriman, Thompson, Lady Bird Johnson, Lynda Bird Johnson, Busby.'
+        theirs: 'The President''s Address to the Nation Announcing Steps To Limit the War in Vietnam and Reporting His Decision Not To Seek Reelection, [1968–69 Pub. Papers 469](https://www.govinfo.gov/content/pkg/PPP-1968-book1/pdf/PPP-1968-book1.pdf#page=547); The President''s News Conference, [1968–69 Pub. Papers 476](https://www.govinfo.gov/content/pkg/PPP-1968-book1/pdf/PPP-1968-book1.pdf#page=554) (Mar. 31, 1968). FRUS 1964–68, VI, docs. [168](https://history.state.gov/historicaldocuments/frus1964-68v06/d168), [169](https://history.state.gov/historicaldocuments/frus1964-68v06/d169); [Johnson and Rockefeller, 11:59 p.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-nelson-rockefeller-april-1-1968), Conversation WH6803-06-12859 (Miller Center); [President''s Daily Diary, Mar. 31, 1968](https://catalog.archives.gov/id/192475), images 10, 17 (LBJ Library; National Archives Catalog). [[w.frankum-like-rolling-thunder]], 59, 61 (the address; the strikes north of the 20th ended; not to run); [[w.cosmas-joint-chiefs-of-staff]], 171–172 (the address; Harriman; the troops and the cost); [[w.drea-mcnamara-clifford-and-the-2011]], 190, 225 (the address, the bombing limited, part of the reinforcement from the reserves, no other term); [[w.poole-joint-chiefs-of-staff-2012]], 59 (the bombing curtailed; the 13,500; not to run); [[w.johnson-vantage-point]], 425–37; [[w.dallek-flawed-giant]], 513, 529 (the address: the bombing, Harriman, the tax; not to run); [[w.herring-lbj-and-vietnam]], 151, 161, 163 (the address; the bombing stopped above the 20th parallel; Harriman; 13,500 more troops; not to run); [[w.chester-american-melodrama]], 4–5 (the withdrawal at 9:35 p.m.); [[w.clifford-counsel-to-the-president-2]], 522–24 (the ending shown Clifford in Johnson''s bedroom before the address); [[w.white-making-of-the-president-1969]], 117–19, 123–24 (the bombing held back below the 20th parallel; "I shall not seek and I will not accept the nomination of my party for another term as your President"); [[w.califano-triumph-and-tragedy-of]], 270 ("I shall not seek and would not accept" changed by Johnson''s hand to "will not accept"; Gaither and Robson in Califano''s office at work on campaign materials); [[w.branch-at-canaans-edge]], 748–49 (Clifford, "Nothing in my career ever surprised me so much"); [[w.berman-lyndon-johnsons-war]], 200–201 (the partial halt; "I shall not seek, and I will not accept"; Harris, approval 57 percent in April, 43 in March); [[w.shesol-mutual-contempt]], 435–37 (an hour before, to the Signal Corps man: "I''m not going to know probably until I get in there whether I''m going to use that speech"; after, asked whether Kennedy affected the timing: he "added to the general situation"); [[w.kotz-judgment-days]], 410–11 (9 p.m., the Oval Office; "a house that cannot stand"; "I shall not seek, and I will not accept"); [[w.zelizer-fierce-urgency-of-now]], 293 (the address at 9 p.m., its words; the text circulated an hour before without the withdrawal; Gallup''s low that day); [[w.bernstein-guns-or-butter]], 490–91 (9:01 p.m.; "I shall not seek, and I will not accept the nomination of my party"); [[w.taylor-swords-and-plowshares]], 391–92 (Rusk for the halt north of the 20th parallel in the drafting; Taylor reviews an early text); [[w.mann-walls-of-jericho]], 488 (the steps to de-escalate; "I shall not seek"); [[w.nixon-rn]], 300 (by Buchanan''s report to Nixon: "I shall not seek, and I will not accept, the nomination of my party"); [[w.zaroulis-who-spoke-up]], 162 (Sunday evening, Mar. 31: the address; the bombing ended except north of the DMZ; the invitation to negotiate; "I shall not seek, and I will not accept"); [[w.rusk-as-i-saw-it-1990]], 483 (the address: the bombing sharply curtailed; a 13,500-man increase against Westmoreland''s 206,000; peace talks proposed; the withdrawal at the end; not the hour, Harriman, the cost or the surcharge); [[w.johnson-white-house-diary]], 642, 645–46 (Mar. 31: "At 9 in the evening, Lyndon was to make his talk to the nation about the war" (642); Mrs. Johnson in the Oval Office with Clifford and Busby, Lynda joining; "Remember—pacing and drama"; the end quoted, "I have concluded that I should not permit the Presidency to become involved in the partisan divisions that are developing in this political year" and "Accordingly, I shall not seek, and I will not accept, the nomination of my party for another term as your President"; Luci and Lynda embrace him, Pat shakes hands; Clifford outside the door "with the oddest, most faraway expression"; nothing of the bombing, the troops or the surtax); [[w.witcover-85-days]], 128 (the closing words, which Sorensen watched on television at the apartment: "I shall not seek, and I will not accept, the nomination of my party for another term as your President"); [[w.khoo-collateral-damage]], 39, 41 (Johnson''s announcement of Mar. 31: a partial end to the bombing, a settlement on the Geneva accords of 1954); [[w.califano-triumph-and-tragedy-of]], 270; [[w.witcover-resurrection-of-richard-nixon]], 276, 279. [[w.longley-lbjs-1968]], 99–103 (the address; the news conference). [[w.mcpherson-political-education]], 437–39 (the last drafting, Mar. 30: Katzenbach''s language on the bombing, the 13,500 replacements, a new peroration; Johnson''s own ending). To check: [[w.schandler-unmaking-of-a-president]]; [[w.christian-president-steps-down]]; [[w.hoopes-limits-of-intervention]]; [[w.woods-lbj]]; [[w.lafeber-deadly-bet]]; [[w.gould-1968]]; [[w.kaiser-1968-in-america]]; [[w.miller-lyndon]], 619 (cited by [[w.branch-at-canaans-edge]], 747); [*New York Times*, March 31, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/31/issue.html), at 50 (cited by [[w.branch-at-canaans-edge]], 748); President''s Daily Diary, March 31, 1968, p. 8, LBJ (cited by [[w.branch-at-canaans-edge]], 748); FRUS, *Vol. 6* (n.d.), 494–95 (cited by [[w.branch-at-canaans-edge]], 748); [*New York Times*, April 1, 1968](https://timesmachine.nytimes.com/timesmachine/1968/04/01/issue.html), at 1, 26 (cited by [[w.branch-at-canaans-edge]], 748); "Move Called ''Completely Irrevocable, " [*New York Times*, April 1, 1968](https://timesmachine.nytimes.com/timesmachine/1968/04/01/issue.html), at 28 (cited by [[w.branch-at-canaans-edge]], 749); President''s Daily Diary, March 31, 1968, p. 13, LBJ (cited by [[w.branch-at-canaans-edge]], 749); [[w.busby-thirty-first-of-march]], 226–29 (cited by [[w.branch-at-canaans-edge]], 749). After [[cal.1968-03-31.vietnam-205000-3]] (the sources above). After [[cal.1968-03-31.elections-1968-4]] (the sources above). See [[cal.1968-01-30.vietnam]]. Names: Johnson, Clifford, Harriman, Thompson, Lady Bird Johnson, Lynda Bird Johnson, Busby.'
+        base: 'The President''s Address to the Nation Announcing Steps To Limit the War in Vietnam and Reporting His Decision Not To Seek Reelection, [1968–69 Pub. Papers 469](https://www.govinfo.gov/content/pkg/PPP-1968-book1/pdf/PPP-1968-book1.pdf#page=547); The President''s News Conference, [1968–69 Pub. Papers 476](https://www.govinfo.gov/content/pkg/PPP-1968-book1/pdf/PPP-1968-book1.pdf#page=554) (Mar. 31, 1968). FRUS 1964–68, VI, docs. [168](https://history.state.gov/historicaldocuments/frus1964-68v06/d168), [169](https://history.state.gov/historicaldocuments/frus1964-68v06/d169); [Johnson and Rockefeller, 11:59 p.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-nelson-rockefeller-april-1-1968), Conversation WH6803-06-12859 (Miller Center); [President''s Daily Diary, Mar. 31, 1968](https://catalog.archives.gov/id/192475), images 10, 17 (LBJ Library; National Archives Catalog). [[w.frankum-like-rolling-thunder]], 59, 61 (the address; the strikes north of the 20th ended; not to run); [[w.cosmas-joint-chiefs-of-staff]], 171–172 (the address; Harriman; the troops and the cost); [[w.drea-mcnamara-clifford-and-the-2011]], 190, 225 (the address, the bombing limited, part of the reinforcement from the reserves, no other term); [[w.poole-joint-chiefs-of-staff-2012]], 59 (the bombing curtailed; the 13,500; not to run); [[w.johnson-vantage-point]], 425–37; [[w.dallek-flawed-giant]], 513, 529 (the address: the bombing, Harriman, the tax; not to run); [[w.herring-lbj-and-vietnam]], 151, 161, 163 (the address; the bombing stopped above the 20th parallel; Harriman; 13,500 more troops; not to run); [[w.chester-american-melodrama]], 4–5 (the withdrawal at 9:35 p.m.); [[w.clifford-counsel-to-the-president-2]], 522–24 (the ending shown Clifford in Johnson''s bedroom before the address); [[w.white-making-of-the-president-1969]], 117–19, 123–24 (the bombing held back below the 20th parallel; "I shall not seek and I will not accept the nomination of my party for another term as your President"); [[w.califano-triumph-and-tragedy-of]], 270 ("I shall not seek and would not accept" changed by Johnson''s hand to "will not accept"; Gaither and Robson in Califano''s office at work on campaign materials); [[w.branch-at-canaans-edge]], 748–49 (Clifford, "Nothing in my career ever surprised me so much"); [[w.berman-lyndon-johnsons-war]], 200–201 (the partial halt; "I shall not seek, and I will not accept"; Harris, approval 57 percent in April, 43 in March); [[w.shesol-mutual-contempt]], 435–37 (an hour before, to the Signal Corps man: "I''m not going to know probably until I get in there whether I''m going to use that speech"; after, asked whether Kennedy affected the timing: he "added to the general situation"); [[w.kotz-judgment-days]], 410–11 (9 p.m., the Oval Office; "a house that cannot stand"; "I shall not seek, and I will not accept"); [[w.zelizer-fierce-urgency-of-now]], 293 (the address at 9 p.m., its words; the text circulated an hour before without the withdrawal; Gallup''s low that day); [[w.bernstein-guns-or-butter]], 490–91 (9:01 p.m.; "I shall not seek, and I will not accept the nomination of my party"); [[w.taylor-swords-and-plowshares]], 391–92 (Rusk for the halt north of the 20th parallel in the drafting; Taylor reviews an early text); [[w.mann-walls-of-jericho]], 488 (the steps to de-escalate; "I shall not seek"); [[w.nixon-rn]], 300 (by Buchanan''s report to Nixon: "I shall not seek, and I will not accept, the nomination of my party"); [[w.zaroulis-who-spoke-up]], 162 (Sunday evening, Mar. 31: the address; the bombing ended except north of the DMZ; the invitation to negotiate; "I shall not seek, and I will not accept"); [[w.rusk-as-i-saw-it-1990]], 483 (the address: the bombing sharply curtailed; a 13,500-man increase against Westmoreland''s 206,000; peace talks proposed; the withdrawal at the end; not the hour, Harriman, the cost or the surcharge); [[w.johnson-white-house-diary]], 642, 645–46 (Mar. 31: "At 9 in the evening, Lyndon was to make his talk to the nation about the war" (642); Mrs. Johnson in the Oval Office with Clifford and Busby, Lynda joining; "Remember—pacing and drama"; the end quoted, "I have concluded that I should not permit the Presidency to become involved in the partisan divisions that are developing in this political year" and "Accordingly, I shall not seek, and I will not accept, the nomination of my party for another term as your President"; Luci and Lynda embrace him, Pat shakes hands; Clifford outside the door "with the oddest, most faraway expression"; nothing of the bombing, the troops or the surtax); [[w.witcover-85-days]], 128 (the closing words, which Sorensen watched on television at the apartment: "I shall not seek, and I will not accept, the nomination of my party for another term as your President"); [[w.khoo-collateral-damage]], 39, 41 (Johnson''s announcement of Mar. 31: a partial end to the bombing, a settlement on the Geneva accords of 1954); [[w.califano-triumph-and-tragedy-of]], 270. [[w.longley-lbjs-1968]], 99–103 (the address; the news conference). [[w.mcpherson-political-education]], 437–39 (the last drafting, Mar. 30: Katzenbach''s language on the bombing, the 13,500 replacements, a new peroration; Johnson''s own ending). To check: [[w.schandler-unmaking-of-a-president]]; [[w.christian-president-steps-down]]; [[w.hoopes-limits-of-intervention]]; [[w.woods-lbj]]; [[w.lafeber-deadly-bet]]; [[w.gould-1968]]; [[w.kaiser-1968-in-america]]; [[w.miller-lyndon]], 619 (cited by [[w.branch-at-canaans-edge]], 747); [*New York Times*, March 31, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/31/issue.html), at 50 (cited by [[w.branch-at-canaans-edge]], 748); President''s Daily Diary, March 31, 1968, p. 8, LBJ (cited by [[w.branch-at-canaans-edge]], 748); FRUS, *Vol. 6* (n.d.), 494–95 (cited by [[w.branch-at-canaans-edge]], 748); [*New York Times*, April 1, 1968](https://timesmachine.nytimes.com/timesmachine/1968/04/01/issue.html), at 1, 26 (cited by [[w.branch-at-canaans-edge]], 748); "Move Called ''Completely Irrevocable, " [*New York Times*, April 1, 1968](https://timesmachine.nytimes.com/timesmachine/1968/04/01/issue.html), at 28 (cited by [[w.branch-at-canaans-edge]], 749); President''s Daily Diary, March 31, 1968, p. 13, LBJ (cited by [[w.branch-at-canaans-edge]], 749); [[w.busby-thirty-first-of-march]], 226–29 (cited by [[w.branch-at-canaans-edge]], 749). After [[cal.1968-03-31.vietnam-205000-3]] (the sources above). After [[cal.1968-03-31.elections-1968-4]] (the sources above). See [[cal.1968-01-30.vietnam]]. Names: Johnson, Clifford, Harriman, Thompson, Lady Bird Johnson, Lynda Bird Johnson, Busby.'
+        from: git merge lists/cal/196803.yaml
+      - field: src
+        ours:
+          c: 4587baba
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1968-book1/pdf/PPP-1968-book1.pdf#page=547: 1, 2, 3, 4, 5, 6, 7, 8, 9'
+            - 'https://www.govinfo.gov/content/pkg/PPP-1968-book1/pdf/PPP-1968-book1.pdf#page=554: 1, 2, 3, 4, 5, 6, 7, 8'
+            - 'https://history.state.gov/historicaldocuments/frus1964-68v06/d168: 1, 2, 3, 4, 5, 6, 7, 8'
+            - 'https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-nelson-rockefeller-april-1-1968: 1, 2, 3, 4, 5, 6, 7, 8'
+            - 'https://catalog.archives.gov/id/192475: 1, 2, 3, 4, 5, 6, 7, 8'
+            - 'w.frankum-like-rolling-thunder 59, 61: 1, 3, 8'
+            - 'w.drea-mcnamara-clifford-and-the-2011 190: 5'
+            - 'w.drea-mcnamara-clifford-and-the-2011 225: 1, 2, 8'
+            - 'via w.drea-mcnamara-clifford-and-the-2011 190 n.68c: 5'
+            - 'via w.drea-mcnamara-clifford-and-the-2011 225 n.90a: 1, 2, 8'
+            - 'w.johnson-vantage-point 425–37: 1, 2, 8'
+            - 'w.dallek-flawed-giant 513, 529: 1, 2, 4, 7, 8'
+            - 'w.cosmas-joint-chiefs-of-staff 171–172: 1, 2, 4, 5, 6, 8'
+            - 'via w.cosmas-joint-chiefs-of-staff 172 n.62: 1, 2, 4, 5, 6, 8'
+            - 'w.poole-joint-chiefs-of-staff-2012 59: 2, 5, 8'
+            - 'via w.poole-joint-chiefs-of-staff-2012 59 n.78: 5'
+            - 'w.herring-lbj-and-vietnam 151: 2, 3, 4, 8'
+            - 'w.herring-lbj-and-vietnam 161: 5'
+            - 'w.herring-lbj-and-vietnam 163: 1, 2, 4, 8'
+            - 'via w.herring-lbj-and-vietnam 163 n.38b: 1, 2, 4, 8'
+            - 'w.longley-lbjs-1968 99–101: 1, 2, 8'
+            - 'w.mcpherson-political-education 437–39: 2, 5, 8'
+            - 'w.chester-american-melodrama 4–5: 1, 8'
+            - 'w.clifford-counsel-to-the-president-2 522–24: 1, 8'
+            - 'w.white-making-of-the-president-1969 117–19, 123–24: 3, 8'
+            - 'w.branch-at-canaans-edge 748–49: ?'
+            - 'via x.1968-03-31.new-york-times-march-31-1968: 1, 2, 3, 4, 5, 6, 7, 8'
+            - 'via x.1968-03-31.presidents-daily-diary-march-31-1968-2: 1, 2, 3, 4, 5, 6, 7, 8'
+            - 'via x.undated.frus-vol-6: 1, 2, 3, 4, 5, 6, 7, 8'
+            - 'via x.1968-04-01.new-york-times-april-1-1968-3: 1, 2, 3, 4, 5, 6, 7, 8'
+            - 'via x.1968-04-01.move-called-completely-irrevocable-nyt-april: 1, 2, 3, 4, 5, 6, 7, 8'
+            - 'via x.1968-03-31.presidents-daily-diary-march-31-1968-3: 1, 2, 3, 4, 5, 6, 7, 8'
+            - 'w.berman-lyndon-johnsons-war 200–201: ?'
+            - 'w.shesol-mutual-contempt 435–37: ?'
+            - 'w.kotz-judgment-days 410–11: 1, 8, 10'
+            - 'w.zelizer-fierce-urgency-of-now 293: 1, 11'
+            - 'w.bernstein-guns-or-butter 490–91: ?'
+            - 'via x.1968-03-31.the-presidents-address-mar-31-1968: 8'
+            - 'w.taylor-swords-and-plowshares 391–92: 1, 2, 8'
+            - 'w.mann-walls-of-jericho 488: 1, 8'
+            - 'w.nixon-rn 300: 1, 8'
+            - 'w.zaroulis-who-spoke-up 162: ?'
+            - 'w.rusk-as-i-saw-it-1990 483: ?'
+            - 'w.johnson-white-house-diary 642, 645–46: 1, 8, 9, 10'
+            - 'w.witcover-85-days 128: 8'
+            - 'w.khoo-collateral-damage 39, 41: ?'
+            - 'w.califano-triumph-and-tragedy-of 270: 12'
+            - 'w.gaulle-discours-et-messages-5 chronology, 1968: 8'
+        theirs:
+          c: df7b1a4a
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1968-book1/pdf/PPP-1968-book1.pdf#page=547: 1, 2, 3, 4, 5, 6, 7, 8, 9'
+            - 'https://www.govinfo.gov/content/pkg/PPP-1968-book1/pdf/PPP-1968-book1.pdf#page=554: 1, 2, 3, 4, 5, 6, 7, 8'
+            - 'https://history.state.gov/historicaldocuments/frus1964-68v06/d168: 1, 2, 3, 4, 5, 6, 7, 8'
+            - 'https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-nelson-rockefeller-april-1-1968: 1, 2, 3, 4, 5, 6, 7, 8'
+            - 'https://catalog.archives.gov/id/192475: 1, 2, 3, 4, 5, 6, 7, 8'
+            - 'w.frankum-like-rolling-thunder 59, 61: 1, 3, 8'
+            - 'w.drea-mcnamara-clifford-and-the-2011 190: 5'
+            - 'w.drea-mcnamara-clifford-and-the-2011 225: 1, 2, 8'
+            - 'via w.drea-mcnamara-clifford-and-the-2011 190 n.68c: 5'
+            - 'via w.drea-mcnamara-clifford-and-the-2011 225 n.90a: 1, 2, 8'
+            - 'w.johnson-vantage-point 425–37: 1, 2, 8'
+            - 'w.dallek-flawed-giant 513, 529: 1, 2, 4, 7, 8'
+            - 'w.cosmas-joint-chiefs-of-staff 171–172: 1, 2, 4, 5, 6, 8'
+            - 'via w.cosmas-joint-chiefs-of-staff 172 n.62: 1, 2, 4, 5, 6, 8'
+            - 'w.poole-joint-chiefs-of-staff-2012 59: 2, 5, 8'
+            - 'via w.poole-joint-chiefs-of-staff-2012 59 n.78: 5'
+            - 'w.herring-lbj-and-vietnam 151: 2, 3, 4, 8'
+            - 'w.herring-lbj-and-vietnam 161: 5'
+            - 'w.herring-lbj-and-vietnam 163: 1, 2, 4, 8'
+            - 'via w.herring-lbj-and-vietnam 163 n.38b: 1, 2, 4, 8'
+            - 'w.longley-lbjs-1968 99–101: 1, 2, 8'
+            - 'w.mcpherson-political-education 437–39: 2, 5, 8'
+            - 'w.chester-american-melodrama 4–5: 1, 8'
+            - 'w.clifford-counsel-to-the-president-2 522–24: 1, 8'
+            - 'w.white-making-of-the-president-1969 117–19, 123–24: 3, 8'
+            - 'w.branch-at-canaans-edge 748–49: ?'
+            - 'via x.1968-03-31.new-york-times-march-31-1968: 1, 2, 3, 4, 5, 6, 7, 8'
+            - 'via x.1968-03-31.presidents-daily-diary-march-31-1968-2: 1, 2, 3, 4, 5, 6, 7, 8'
+            - 'via x.undated.frus-vol-6: 1, 2, 3, 4, 5, 6, 7, 8'
+            - 'via x.1968-04-01.new-york-times-april-1-1968-3: 1, 2, 3, 4, 5, 6, 7, 8'
+            - 'via x.1968-04-01.move-called-completely-irrevocable-nyt-april: 1, 2, 3, 4, 5, 6, 7, 8'
+            - 'via x.1968-03-31.presidents-daily-diary-march-31-1968-3: 1, 2, 3, 4, 5, 6, 7, 8'
+            - 'w.berman-lyndon-johnsons-war 200–201: ?'
+            - 'w.shesol-mutual-contempt 435–37: ?'
+            - 'w.kotz-judgment-days 410–11: 1, 8, 10'
+            - 'w.zelizer-fierce-urgency-of-now 293: 1, 11'
+            - 'w.bernstein-guns-or-butter 490–91: ?'
+            - 'via x.1968-03-31.the-presidents-address-mar-31-1968: 8'
+            - 'w.taylor-swords-and-plowshares 391–92: 1, 2, 8'
+            - 'w.mann-walls-of-jericho 488: 1, 8'
+            - 'w.nixon-rn 300: 1, 8'
+            - 'w.zaroulis-who-spoke-up 162: ?'
+            - 'w.rusk-as-i-saw-it-1990 483: ?'
+            - 'w.johnson-white-house-diary 642, 645–46: 1, 8, 9, 10'
+            - 'w.witcover-85-days 128: 8'
+            - 'w.khoo-collateral-damage 39, 41: ?'
+            - 'w.califano-triumph-and-tragedy-of 270: 12'
+            - 'w.witcover-resurrection-of-richard-nixon 276, 279: 13'
+        base:
+          c: 4587baba
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1968-book1/pdf/PPP-1968-book1.pdf#page=547: 1, 2, 3, 4, 5, 6, 7, 8, 9'
+            - 'https://www.govinfo.gov/content/pkg/PPP-1968-book1/pdf/PPP-1968-book1.pdf#page=554: 1, 2, 3, 4, 5, 6, 7, 8'
+            - 'https://history.state.gov/historicaldocuments/frus1964-68v06/d168: 1, 2, 3, 4, 5, 6, 7, 8'
+            - 'https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-nelson-rockefeller-april-1-1968: 1, 2, 3, 4, 5, 6, 7, 8'
+            - 'https://catalog.archives.gov/id/192475: 1, 2, 3, 4, 5, 6, 7, 8'
+            - 'w.frankum-like-rolling-thunder 59, 61: 1, 3, 8'
+            - 'w.drea-mcnamara-clifford-and-the-2011 190: 5'
+            - 'w.drea-mcnamara-clifford-and-the-2011 225: 1, 2, 8'
+            - 'via w.drea-mcnamara-clifford-and-the-2011 190 n.68c: 5'
+            - 'via w.drea-mcnamara-clifford-and-the-2011 225 n.90a: 1, 2, 8'
+            - 'w.johnson-vantage-point 425–37: 1, 2, 8'
+            - 'w.dallek-flawed-giant 513, 529: 1, 2, 4, 7, 8'
+            - 'w.cosmas-joint-chiefs-of-staff 171–172: 1, 2, 4, 5, 6, 8'
+            - 'via w.cosmas-joint-chiefs-of-staff 172 n.62: 1, 2, 4, 5, 6, 8'
+            - 'w.poole-joint-chiefs-of-staff-2012 59: 2, 5, 8'
+            - 'via w.poole-joint-chiefs-of-staff-2012 59 n.78: 5'
+            - 'w.herring-lbj-and-vietnam 151: 2, 3, 4, 8'
+            - 'w.herring-lbj-and-vietnam 161: 5'
+            - 'w.herring-lbj-and-vietnam 163: 1, 2, 4, 8'
+            - 'via w.herring-lbj-and-vietnam 163 n.38b: 1, 2, 4, 8'
+            - 'w.longley-lbjs-1968 99–101: 1, 2, 8'
+            - 'w.mcpherson-political-education 437–39: 2, 5, 8'
+            - 'w.chester-american-melodrama 4–5: 1, 8'
+            - 'w.clifford-counsel-to-the-president-2 522–24: 1, 8'
+            - 'w.white-making-of-the-president-1969 117–19, 123–24: 3, 8'
+            - 'w.branch-at-canaans-edge 748–49: ?'
+            - 'via x.1968-03-31.new-york-times-march-31-1968: 1, 2, 3, 4, 5, 6, 7, 8'
+            - 'via x.1968-03-31.presidents-daily-diary-march-31-1968-2: 1, 2, 3, 4, 5, 6, 7, 8'
+            - 'via x.undated.frus-vol-6: 1, 2, 3, 4, 5, 6, 7, 8'
+            - 'via x.1968-04-01.new-york-times-april-1-1968-3: 1, 2, 3, 4, 5, 6, 7, 8'
+            - 'via x.1968-04-01.move-called-completely-irrevocable-nyt-april: 1, 2, 3, 4, 5, 6, 7, 8'
+            - 'via x.1968-03-31.presidents-daily-diary-march-31-1968-3: 1, 2, 3, 4, 5, 6, 7, 8'
+            - 'w.berman-lyndon-johnsons-war 200–201: ?'
+            - 'w.shesol-mutual-contempt 435–37: ?'
+            - 'w.kotz-judgment-days 410–11: 1, 8, 10'
+            - 'w.zelizer-fierce-urgency-of-now 293: 1, 11'
+            - 'w.bernstein-guns-or-butter 490–91: ?'
+            - 'via x.1968-03-31.the-presidents-address-mar-31-1968: 8'
+            - 'w.taylor-swords-and-plowshares 391–92: 1, 2, 8'
+            - 'w.mann-walls-of-jericho 488: 1, 8'
+            - 'w.nixon-rn 300: 1, 8'
+            - 'w.zaroulis-who-spoke-up 162: ?'
+            - 'w.rusk-as-i-saw-it-1990 483: ?'
+            - 'w.johnson-white-house-diary 642, 645–46: 1, 8, 9, 10'
+            - 'w.witcover-85-days 128: 8'
+            - 'w.khoo-collateral-damage 39, 41: ?'
+            - 'w.califano-triumph-and-tragedy-of 270: 12'
+        from: git merge lists/cal/196803.yaml
     short: Address of Mar. 31
     to:
       - vietnam
@@ -9420,7 +9694,7 @@ entries:
     thread: robert-kennedy-campaign
     also: [elections-1968]
     c: 'Robert Kennedy, landing at La Guardia shortly before ten, hears from Burns that Johnson will not run.{1} That night, from his apartment, calls to party leaders and a telegram to Johnson proposing a meeting.{2} The telegram, 11:43 p.m.: "Your decision regarding the Presidency subordinates self to country and is truly magnanimous. I respectfully and earnestly request an opportunity to visit you as soon as possible."{3} Burns, with Dall Forsythe, boards the plane: "The President is not going to run!"{4} Kennedy: "I wonder if he would have done it if I hadn''t come in."{5} At 870 United Nations Plaza, Dutton, Sorensen, vanden Heuvel and Walinsky;{6} calls by him, Edward Kennedy and Smith to Daley, governors, senators and mayors;{7} to O''Brien: "Here we go again, Larry."{8} Sorensen writes the telegram.{9}'
-    n: '[[w.schlesinger-robert-kennedy-and-his]], 867–68; [[w.palermo-in-his-own-right]], 155–56 (C; Kennedy''s advisers at his apartment into the morning); [[w.shesol-mutual-contempt]], 436, 439–40 (on the plane, Burns: "Johnson isn''t running"; "I wonder if he would have done it if I hadn''t come in"; at United Nations Plaza: "The joy is premature"; calls to Daley, who will not come to the telephone, and to governors, senators and mayors; to O''Brien before midnight: "Here we go again, Larry"); [[w.zelizer-fierce-urgency-of-now]], 293–94 (Burns to Kennedy on the plane: "Johnson isn''t running"; vanden Heuvel: "This sure solves a lot of our troubles"); [[w.thomas-robert-kennedy]], 365 (Burns boards the plane: "The president is not going to run"; Kennedy: "You''re kidding"; on the drive in: "I wonder if he would have done this if I hadn''t come in"); [[w.sorensen-counselor]], 461 (Sorensen''s account, written in 2008: that night at Robert Kennedy''s New York apartment, with other friends and advisers, he watches Johnson''s address; astonished at the withdrawal, he urges a friendly farewell meeting with Johnson, seeking at the least his neutrality; Kennedy asks him to arrange it and attend; not La Guardia, the calls or the telegram); [[w.schlesinger-journals]], 285 (the night of Mar. 31, Schlesinger finds at the apartment Dutton, Sorensen, vanden Heuvel, Walinsky and others; Sorensen has written a telegram to Johnson requesting a meeting; Kennedy on the telephone with political figures around the country; Kennedy "supposed to arrive in New York that evening at 9:45"; not the landing, Burns or the telegram''s text or time); [[w.witcover-85-days]], 126–32 (the plane at John F. Kennedy International, not La Guardia; Burns and Dall Forsythe come aboard: "The President is not going to run!"; the apartment at 870 United Nations Plaza; calls from the apartment by Kennedy, Edward Kennedy and Smith to leaders in the nonprimary States and the mayors; the telegram "truly magnanimous," dispatched "in the early hours"). Check: Shesol, 436, has the flight from Phoenix land at Kennedy International at about 9:50 p.m. Check: Zelizer, 293–94, has Burns come up the aisle of the plane, Kennedy just back from Phoenix. To check: Schlesinger, journal, Mar. 31, 1968 (cited by [[w.schlesinger-robert-kennedy-and-his]], 868 n.50); Robert Kennedy to Johnson, telegram, Mar. 31, 1968, 11:43 p.m., RFK Papers, JFK Library (cited by [[w.palermo-in-his-own-right]], 156 n.122). See [[cal.1968-03-31.elections-1968]]. The meeting: [[cal.1968-04-03.robert-kennedy]]. Names: Robert Kennedy, Johnson, Dutton, Sorensen, vanden Heuvel, Walinsky, Edward Kennedy, Smith, Daley, O''Brien.'
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 867–68; [[w.palermo-in-his-own-right]], 155–56 (C; Kennedy''s advisers at his apartment into the morning); [[w.shesol-mutual-contempt]], 436, 439–40 (on the plane, Burns: "Johnson isn''t running"; "I wonder if he would have done it if I hadn''t come in"; at United Nations Plaza: "The joy is premature"; calls to Daley, who will not come to the telephone, and to governors, senators and mayors; to O''Brien before midnight: "Here we go again, Larry"); [[w.zelizer-fierce-urgency-of-now]], 293–94 (Burns to Kennedy on the plane: "Johnson isn''t running"; vanden Heuvel: "This sure solves a lot of our troubles"); [[w.thomas-robert-kennedy]], 365 (Burns boards the plane: "The president is not going to run"; Kennedy: "You''re kidding"; on the drive in: "I wonder if he would have done this if I hadn''t come in"); [[w.sorensen-counselor]], 461 (Sorensen''s account, written in 2008: that night at Robert Kennedy''s New York apartment, with other friends and advisers, he watches Johnson''s address; astonished at the withdrawal, he urges a friendly farewell meeting with Johnson, seeking at the least his neutrality; Kennedy asks him to arrange it and attend; not La Guardia, the calls or the telegram); [[w.schlesinger-journals]], 285 (the night of Mar. 31, Schlesinger finds at the apartment Dutton, Sorensen, vanden Heuvel, Walinsky and others; Sorensen has written a telegram to Johnson requesting a meeting; Kennedy on the telephone with political figures around the country; Kennedy "supposed to arrive in New York that evening at 9:45"; not the landing, Burns or the telegram''s text or time); [[w.witcover-85-days]], 126–32 (the plane at John F. Kennedy International, not La Guardia; Burns and Dall Forsythe come aboard: "The President is not going to run!"; the apartment at 870 United Nations Plaza; calls from the apartment by Kennedy, Edward Kennedy and Smith to leaders in the nonprimary States and the mayors; the telegram "truly magnanimous," dispatched "in the early hours"); [[w.witcover-resurrection-of-richard-nixon]], 279 (hears from Burns that Johnson will not run; news from John Burns, aboard his plane at Kennedy Airport). Check: Shesol, 436, has the flight from Phoenix land at Kennedy International at about 9:50 p.m. Check: Zelizer, 293–94, has Burns come up the aisle of the plane, Kennedy just back from Phoenix. To check: Schlesinger, journal, Mar. 31, 1968 (cited by [[w.schlesinger-robert-kennedy-and-his]], 868 n.50); Robert Kennedy to Johnson, telegram, Mar. 31, 1968, 11:43 p.m., RFK Papers, JFK Library (cited by [[w.palermo-in-his-own-right]], 156 n.122). See [[cal.1968-03-31.elections-1968]]. The meeting: [[cal.1968-04-03.robert-kennedy]]. Names: Robert Kennedy, Johnson, Dutton, Sorensen, vanden Heuvel, Walinsky, Edward Kennedy, Smith, Daley, O''Brien.'
     src:
       c: c4439dbe
       rows:
@@ -9434,6 +9708,7 @@ entries:
         - 'w.sorensen-counselor 461: 2, 6'
         - 'w.schlesinger-journals 285: 2, 6, 9'
         - 'w.witcover-85-days 126–32: 2, 4, 6, 7'
+        - 'w.witcover-resurrection-of-richard-nixon 279: ?'
     tags: [name:kennedy-robert-f, name:johnson-lyndon-b, state:ny, city:nyc, name:dutton-frederick-g, name:sorensen-theodore-c, name:vanden-heuvel-william-j, name:walinsky-adam, name:kennedy-edward-m, name:smith-stephen-e, name:daley-richard-j, name:obrien-lawrence-f]
     variants:
       - unit: '1'
@@ -9449,27 +9724,32 @@ entries:
     date: 1968-03
     at: after 1968-03-21
     thread: elections-1968-nixon
-    c: 'The week after Rockefeller''s statement, by Nixon''s account: Nixon and Agnew, two hours. Agnew to reporters after: he still likes Rockefeller, not ready to endorse; of Nixon, "He''s the front-runner."'
-    n: '[[w.nixon-rn]], 300. See [[cal.1968-03-21.elections-1968]]. Names: Nixon, Agnew, Rockefeller. Check: the day.'
+    c: 'The week after Rockefeller''s statement, by Nixon''s account: Nixon and Agnew, two hours.{3} Agnew to reporters after: he still likes Rockefeller, not ready to endorse; of Nixon, "He''s the front-runner."{4} Sears, in Alaska for Hickel''s endorsement, telephones Nixon to field Agnew at once; Ellsworth goes to Baltimore, finds Agnew bitter and arranges the meeting of Mar. 29. Aides hear Nixon remark how impressed he is.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: '[[w.nixon-rn]], 300; [[w.witcover-resurrection-of-richard-nixon]], 267. Check: the day; Witcover gives Mar. 29. See [[cal.1968-03-21.elections-1968]]. Names: Nixon, Agnew, Rockefeller, Sears, Ellsworth, Hickel.'
     src:
-      c: 2d8690de
+      c: 67f66dc7
       rows:
-        - 'w.nixon-rn 300: all'
-    tags: [name:nixon-richard-m, name:agnew-spiro-t, name:rockefeller-nelson]
+        - 'w.nixon-rn 300: 3, 4'
+        - 'w.witcover-resurrection-of-richard-nixon 267: 2, 3'
+    tags: [name:nixon-richard-m, name:agnew-spiro-t, name:rockefeller-nelson, name:sears-john-p, name:ellsworth-robert, name:hickel-walter-j]
   - id: cal.1968-03-31.elections-1968-2
     when: Mar. 31
     date: '1968-03-31'
     thread: elections-1968-nixon
     follows:
       - cal.1968-03-31.elections-1968
-    c: 'Nixon''s radio address on Vietnam, set for the evening, put off on Mar. 30 when Johnson asks the networks for time. Nixon campaigning in Milwaukee; at La Guardia, told of Johnson''s withdrawal: "the year of the dropouts," Romney, Rockefeller, Johnson.'
-    n: '[[w.nixon-rn]], 300; [[w.white-making-of-the-president-1969]], 119, 372. Check: White has the radio time booked for Saturday, Mar. 30. See [[cal.1968-03-31.elections-1968]]. Names: Nixon, Johnson, Romney, Rockefeller.'
+    c: 'Nixon''s radio address on Vietnam, set for the evening, put off on Mar. 30 when Johnson asks the networks for time. Nixon campaigning in Milwaukee; at La Guardia, told of Johnson''s withdrawal: "the year of the dropouts," Romney, Rockefeller, Johnson.{1} He had not expected Johnson to quit; Kennedy is now the favorite, Humphrey the administration''s candidate, and Rockefeller may have to decide again. Before Wisconsin he gives the Associated Press an interview: "Had it not been for events, I would have been dead."{2} Nixon''s talk, set for two and a half hours before the President''s, is canceled "in deference to the President''s plans."{3} Of the Democrats: "I''d be very surprised if President Johnson lets Bobby Kennedy have it on a platter."{4}'
+    n: '[[w.nixon-rn]], 300; [[w.white-making-of-the-president-1969]], 119, 372; [[w.witcover-resurrection-of-richard-nixon]], 275–76, 280–81. Check: White has the radio time booked for Saturday, Mar. 30. Check: the place of the remark. Witcover has Nixon on his chartered plane when Johnson speaks, his comment given when the plane lands (280); this entry has him told at La Guardia. See [[cal.1968-03-31.elections-1968]]. Names: Nixon, Johnson, Romney, Rockefeller, Robert Kennedy, Humphrey.'
     src:
-      c: c19ec0fb
+      c: bf114d37
       rows:
-        - 'w.nixon-rn 300: all'
-        - 'w.white-making-of-the-president-1969 119, 372: all'
-    tags: [name:nixon-richard-m, name:johnson-lyndon-b, name:romney-george-w, name:rockefeller-nelson, a:place:milwaukee]
+        - 'w.nixon-rn 300: 1'
+        - 'w.white-making-of-the-president-1969 119, 372: 1'
+        - 'w.witcover-resurrection-of-richard-nixon 275–76, 280–81: 2, 3, 4'
+    tags: [name:nixon-richard-m, name:johnson-lyndon-b, name:romney-george-w, name:rockefeller-nelson, a:place:milwaukee, name:kennedy-robert-f, name:humphrey-hubert-h]
   - id: cal.1968-03-31.elections-1968-3
     when: Mar. 31
     date: '1968-03-31'
@@ -9761,7 +10041,7 @@ entries:
     follows:
       - cal.1968-03-31.elections-1968
     c: 'Waukesha, Wis., the evening: McCarthy at a students'' meeting as Johnson withdraws. Abigail McCarthy telephones the President: the campaign never a matter of friendship. Johnson: "No one man can stand in the way of history." At the Schroeder in Milwaukee, McCarthy: perhaps Johnson decided he could not make peace and run at once; "five million college kids just shouting for peace."'
-    n: '[[w.white-making-of-the-president-1969]], 124–25 (Goodwin, watching: "It only took six weeks"). Check: who spoke with whom. [[w.goodwin-remembering-america]], 524, has McCarthy, at Goodwin''s suggestion, call Johnson, and McCarthy''s wife speak with Lady Bird Johnson. Check: whether the call to the President is the call to Mrs. Johnson of [[cal.1968-03-31.elections-1968-mccarthy-2]]. See [[cal.1968-03-31.elections-1968]]. Names: McCarthy, Johnson, Goodwin.'
+    n: '[[w.white-making-of-the-president-1969]], 124–25 (Goodwin, watching: "It only took six weeks"); [[w.witcover-resurrection-of-richard-nixon]], 279 (Waukesha; McCarthy in Waukesha, when the news reaches him). Check: who spoke with whom. [[w.goodwin-remembering-america]], 524, has McCarthy, at Goodwin''s suggestion, call Johnson, and McCarthy''s wife speak with Lady Bird Johnson. Check: whether the call to the President is the call to Mrs. Johnson of [[cal.1968-03-31.elections-1968-mccarthy-2]]. See [[cal.1968-03-31.elections-1968]]. Names: McCarthy, Johnson, Goodwin.'
     tags: [name:mccarthy-eugene-j, name:johnson-lyndon-b, name:goodwin-richard-n, state:wi, a:place:waukesha, a:place:milwaukee]
     time_range:
       - 1968-03-31T23:00Z
@@ -10248,12 +10528,13 @@ entries:
     thread: elections-1968-humphrey
     also: [latin-america]
     c: Mexico City, Ambassador Fulton Freeman's residence. Humphrey hosts a dinner for President Díaz Ordaz. For Johnson's address, the two and their wives in the library, the guests in other rooms, the press outside. By Humphrey's account.
-    n: '[[w.humphrey-education-of-a-public-1976]], 358–59, 359 n. (by his note, the first time a Mexican President set foot in the American Embassy since the Revolution). [[w.mann-walls-of-jericho]], 488 (Humphrey in Mexico City weeps as he hears Johnson''s closing words on a radio in the American Embassy; not the dinner nor the library). To check: [[w.miller-lyndon]], 511 (cited by [[w.mann-walls-of-jericho]], 488). See [[cal.1968-03-31.elections-1968-4]]; [[cal.1968-03-31.elections-1968-6]]. Names: Humphrey, Díaz Ordaz, Johnson, Freeman.'
+    n: '[[w.humphrey-education-of-a-public-1976]], 358–59, 359 n. (by his note, the first time a Mexican President set foot in the American Embassy since the Revolution). [[w.mann-walls-of-jericho]], 488 (Humphrey in Mexico City weeps as he hears Johnson''s closing words on a radio in the American Embassy; not the dinner nor the library); [[w.witcover-resurrection-of-richard-nixon]], 279 (Mexico City). To check: [[w.miller-lyndon]], 511 (cited by [[w.mann-walls-of-jericho]], 488). See [[cal.1968-03-31.elections-1968-4]]; [[cal.1968-03-31.elections-1968-6]]. Names: Humphrey, Díaz Ordaz, Johnson, Freeman.'
     src:
       c: 79f370cb
       rows:
         - 'w.humphrey-education-of-a-public-1976 358–59, 359 n.: ?'
         - 'w.mann-walls-of-jericho 488: ?'
+        - 'w.witcover-resurrection-of-richard-nixon 279: ?'
     tags: [name:humphrey-hubert-h, name:diaz-ordaz-gustavo, name:johnson-lyndon-b, name:freeman-fulton, a:place:mexico-city]
   - id: cal.1968-03.japan-and-korea-pueblo
     when: Mar.
@@ -10323,12 +10604,13 @@ entries:
     date: 1968-03
     thread: elections-1968-nixon
     also: [robert-kennedy-campaign]
-    c: 'Nixon, on Robert Kennedy''s entry, to Richard Whalen: the Democratic split a "great, historic opportunity"; Kennedy will not beat the President, "Johnson could take the war away from him in a minute"; twice Johnson''s "poor health": "Bobby may kill him." If Kennedy is nominated, "We can beat that little S.O.B."'
-    n: '[[w.schlesinger-robert-kennedy-and-his]], 858. Check: the day. To check: [[w.whalen-catch-the-falling-flag]], 96–97 (cited by [[w.schlesinger-robert-kennedy-and-his]], 858 n.2). See [[cal.1968-03-15.robert-kennedy-campaign-2]]. Names: Nixon, Robert Kennedy, Whalen, Johnson.'
+    c: 'Nixon, on Robert Kennedy''s entry, to Richard Whalen: the Democratic split a "great, historic opportunity"; Kennedy will not beat the President, "Johnson could take the war away from him in a minute"; twice Johnson''s "poor health": "Bobby may kill him." If Kennedy is nominated, "We can beat that little S.O.B."{1} On the stump Nixon calls him "Bobby," the spoiled rich boy who would do anything, using the "ruthless" label.{2}'
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 858; [[w.witcover-resurrection-of-richard-nixon]], 262. Check: the day. To check: [[w.whalen-catch-the-falling-flag]], 96–97 (cited by [[w.schlesinger-robert-kennedy-and-his]], 858 n.2). See [[cal.1968-03-15.robert-kennedy-campaign-2]]. Names: Nixon, Robert Kennedy, Whalen, Johnson.'
     src:
-      c: 887dbf93
+      c: d8497e21
       rows:
-        - 'w.schlesinger-robert-kennedy-and-his 858: all'
+        - 'w.schlesinger-robert-kennedy-and-his 858: 1'
+        - 'w.witcover-resurrection-of-richard-nixon 262: 2'
     tags: [name:nixon-richard-m, name:kennedy-robert-f, name:whalen-richard-j, name:johnson-lyndon-b]
   - id: cal.1968-03.robert-kennedy-campaign-8
     when: Mar., late
@@ -10912,3 +11194,77 @@ entries:
         witness: w.branch-at-canaans-edge
         reads: Clifford and his wife arrive "at 8:25"; Johnson shows him the coda as he dresses
         at: '748'
+  - id: cal.1968-03.elections-1968-republican-nomination
+    when: Mar.
+    date: 1968-03
+    thread: elections-1968-republican-nomination
+    also: [elections-1968]
+    c: 'Rockefeller''s plan: skip Nebraska''s primary, run in Oregon, announcing after Nebraska''s deadline of Mar. 15 and before Oregon''s of Mar. 22. Nixon aides press Nebraska''s officials to extend the deadline and list Rockefeller; they refuse. Robert Kennedy''s lieutenants persuade them it does not apply to Presidential candidates, putting Kennedy on the ballot; under Nixon camp pressure they then hold the Republican list open for Rockefeller.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 264. Names: Rockefeller, Nixon, Robert Kennedy.'
+    tags: [name:rockefeller-nelson, name:nixon-richard-m, name:kennedy-robert-f]
+  - id: cal.1968-03.elections-1968-6
+    when: Mar., late
+    date: 1968-03
+    at: before 1968-03-21
+    place: wisconsin
+    thread: elections-1968
+    c: Wisconsin, Democrats. Senators Proxmire and Nelson neutral, as are La Follette, the attorney general, and two of the three Democratic Representatives. Watson and the National Committee draft Aspin, a young Pentagon economist, to head Johnson's campaign; late, Humphrey, Freeman, Weaver, Ramsey Clark and Betty Furness are sent in. Humphrey fails to fill a small hall.
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 272. Names: Proxmire, Nelson, La Follette, Watson, Aspin, Humphrey, Freeman, Weaver, Ramsey Clark, Furness.'
+    tags: [name:proxmire-william, name:nelson-gaylord-a, name:la-follette-bronson-c, name:watson-w-marvin, name:aspin-leslie, name:humphrey-hubert-h, name:freeman-orville-l, name:weaver-robert-c, name:clark-ramsey, name:furness-betty]
+  - id: cal.1968-03.elections-1968-nixon-2
+    when: Mar., late
+    date: 1968-03
+    at: before 1968-03-21
+    place: wisconsin
+    thread: elections-1968-nixon
+    c: 'Wisconsin. Nixon goes in for about seven days, about $600,000 committed; his organization ready to canvass some 400,000 households: strike at Johnson by nominating a Republican, not by crossing over for McCarthy. He confers with Governor Knowles and says he will visit all the other 25 Republican governors before the convention: "I am thinking—as I really have before—in terms of November."'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 273. Names: Nixon, Knowles, Johnson, McCarthy.'
+    tags: [name:nixon-richard-m, name:knowles-warren-p, name:johnson-lyndon-b, name:mccarthy-eugene-j]
+  - id: cal.1968-03.elections-1968-republican-nomination-2
+    when: Mar., about the 19th
+    date: 1968-03
+    at: before 1968-03-20
+    thread: elections-1968-republican-nomination
+    also: [press-and-broadcasting]
+    c: 'The *New York Times*: Rockefeller, privately, thinks Nixon''s war "pledge" a major tactical blunder, and mocks it, patting his suit pocket as holding a peace plan "while hundreds of Americans die each week." Nixon strategists tell the *Times* the pledge was "misrepresented": no "plan," only that a new administration could settle the war. Nixon gives interviews: more help could be had from the Russians.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 274. About two weeks before Wisconsin''s vote of Apr. 2. Check: the day. Names: Rockefeller, Nixon.'
+    tags: [name:rockefeller-nelson, name:nixon-richard-m]
+  - id: cal.1968-03.elections-1968-nixon-3
+    when: Mar.
+    date: 1968-03
+    place: south-carolina
+    thread: elections-1968-nixon
+    c: 'South Carolina''s Republican convention. Kleindienst, Sears and LaRue meet Thurmond at a hotel across from the State House. Thurmond on what he needs in a nominee: above all national defense; he expects no satisfaction on civil rights from a man running nationwide. His book *The Faith We Have Not Kept* shows the weight he gives an antiballistic missile system; Nixon writes him in the following weeks that it is a helluva book, and they talk often by telephone.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 310–11. Names: Kleindienst, Sears, LaRue, Thurmond, Nixon.'
+    tags: [name:kleindienst-richard-g, name:sears-john-p, name:larue-frederick-c, name:thurmond-strom, name:nixon-richard-m]
+  - id: cal.1968-03.elections-1968-republican-nomination-3
+    when: Mar., before the primary
+    date: 1968-03
+    at: before 1968-03-31
+    place: wisconsin
+    thread: elections-1968-republican-nomination
+    c: Wisconsin. The Reagan committee there, at work for several months, has touched base with Reagan's aides in California; it is making little headway.
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 263. Names: Reagan.'
+    tags: [name:reagan-ronald]
+  - id: cal.1968-03.vietnam-205000-7
+    when: Mar.
+    date: 1968-03
+    thread: vietnam-205000
+    c: 'Clifford, the new Secretary of Defense, heads a task force on the troop request. He finds a body of doubt in the government, the Pentagon among it: "a nest of hidden doves," Deputy Secretary Nitze among them (an administration official''s phrase). Clifford comes to see that the administration should stop chasing "victory" and take the turn toward negotiations and disengagement.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 277–78 (Witcover''s account, undated within March). Check: the day Clifford reaches that conclusion. Names: Clifford, Nitze.'
+    tags: [name:clifford-clark, name:nitze-paul]
+  - id: cal.1968-03.elections-1968-johnson-3
+    when: Mar.
+    date: 1968-03
+    thread: elections-1968-johnson
+    c: 'Through March Johnson is "spent," undergoing "a private agony": frustrated on the battlefield, jolted by Tet into facing stalemate.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 276. Names: Johnson.'
+    tags: [name:johnson-lyndon-b]
+  - id: cal.1968-03.robert-kennedy-campaign-9
+    when: Mar., the first days
+    date: 1968-03
+    at: after 1968-03-16
+    thread: robert-kennedy-campaign
+    c: Robert Kennedy's attacks on Johnson draw wildly receptive crowds in Kansas, Georgia, Alabama and Tennessee; Nixon is crowded off the front pages and television screens. Frank Mankiewicz, Kennedy's press secretary, lays the excesses of the first days to "the free-at-last syndrome."
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 268, 270. Check: the days in each State. Names: Robert Kennedy, Johnson, Nixon, Mankiewicz.'
+    tags: [name:johnson-lyndon-b, name:kennedy-robert-f, name:mankiewicz-frank, name:nixon-richard-m]
