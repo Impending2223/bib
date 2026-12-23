@@ -3413,3 +3413,12 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - CQ, Jan. 15, 1960, 92, dates Rayburn's words on the convention chairmanship "Jan. 17," after the issue's own date (`cal.1960-01-15.elections-1960-nomination-8`).
 - Gaitskell's visit: CQ gives Jan. 2-25 (Jan. 1, ii), Jan. 9-25 (Jan. 8, ii) and Jan. 16-25 (Jan. 15, iii) (`cal.1960-01-04.europe-and-the-alliance-britain`); a Gaitskell record would settle it.
 - The given name of the O'Brien who offers the resolution on Representative Boyle's death (CQ, Jan. 15, 1960, 89; `cal.1960-01-06.congress-10`, tagged as Thomas J. O'Brien of Illinois).
+## FRUS Sept. 27-28, 1961 (frus-1961-09-9, Sonnet and Haiku readers, merged Dec. 23, 2026)
+### Sources not reached
+- [1961 Pub. Papers 627-29](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf), the Kennedy-Frondizi communiqué, the primary record: `cal.1961-09-26.latin-america`. Pp. 618-26, the Sept. 25 address: `cal.1961-09-28.berlin-and-vienna-2`.
+- XX, doc. 111, n.1, to which doc. 125 sends for Brussels telegram 453: `cal.1961-09-27.congo`.
+- Embassy telegrams 180, 181, 220, 229 and 230 from South Africa (XXI, doc. 387 n.2): contents not given: `cal.1961-09-28.africa`.
+- Goodwin's Northern Virginia Sun column (XII, doc. 33, not attached): its date and what it says: `cal.1961-09-28.latin-america-2`.
+- The Washington Assessment Team's report on Central America (XII, doc. 84 n.2, not found): `cal.1961-04.latin-america-2`.
+### Names not settled
+- "Moore of Wilson Packing Co.", de la Torre (XII, doc. 173) and Sengier (XX, doc. 125): first names not given; `cal.1961-09-26.latin-america-2`, `cal.1961-09-27.latin-america-3`, `cal.1961-09-27.congo`.
