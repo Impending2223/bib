@@ -4123,3 +4123,9 @@ Undated in the book, for another source:
 ### Names and identifications
 - "Zhukov, Secretary General of Foreign Office, and former Ambassador to China" (XXVIII, doc. 236): who, and whose Foreign Office; not in the volume's persons list: `cal.1966-05-16.laos`.
 - Given names of General Shaw, General Rafi, Pugliese and Swarup: not in the documents or the persons lists.
+
+## FRUS June 17-22, 1966 (frus-1966-06-4, Sonnet and Haiku readers, merged Dec. 23, 2026)
+- IDA Study S-235, "Special Nike-X Warhead Study": no source read dates it (FRUS 1964-68, XI, doc. 138 n.7): `cal.1966-06-16.testing`.
+- Embtel 1747 from Warsaw (both military staffs): not found, undated (XVII, doc. 122 n.7): `cal.1966-06-20.poland`.
+- *Ramparts*' later revelation about the Asia Foundation (XXVI, doc. 176 n.2, not on the list): `cal.1966-06-22.intelligence`.
+- FRUS 1964-68, XIII, docs. 171 and 173, the Acheson group's two reports, not on the list: `cal.1966-06-22.europe-and-the-alliance`.

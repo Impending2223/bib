@@ -44,7 +44,7 @@ List made by going through each document and its footnotes in order.
 
 ## Merger
 
-- SEATO and ANZUS entries, kept as filed: cal.1966-06-23.thailand (SEATO's economic role), cal.1966-06-27.australia-new-zealand-2 (the SEATO Council), cal.1966-06-30.australia-new-zealand (the ANZUS ministers).
+- SEATO and ANZUS entries, kept as filed: cal.1966-06-23.seato (SEATO's economic role), cal.1966-06-27.seato (the SEATO Council), cal.1966-06-30.australia-new-zealand (the ANZUS ministers).
 - No entry waits on an unmade thread (latin-america-el-salvador, east-germany).
 - Fixed before the merge: XIII, 179, Thompson's "considerable reduction" is of the French troops, not of American ones; tags to the held keys ahmed-ghulam and wriggins-w-howard; cocoa entries' `also` to ghana and nigeria; middle-east dropped from beside israel.
 
