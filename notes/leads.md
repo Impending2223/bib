@@ -3692,3 +3692,11 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - Mansfield's statements on two Germanies: days and words (`cal.1961-09-29.berlin-and-vienna-4`).
 - XII, doc. 85 dates the decision to form the team to May 1961, but its talks ran from Apr. 27 (`cal.1961-05.latin-america-6`).
 - XXI, doc. 234: Calhoun's full name, taken as the register's Chad F. Calhoun (`cal.1961-09-29.ghana`).
+
+## CQ Weekly Report, July 8, 1960 (cq-1960-07-08, two Sonnet readers, merged Dec. 23, 2026)
+
+- cal.1960-05-18.foreign-aid: H.R. 5's House vote is not given on p. 1180; look at CQ p. 873 or voteview.
+- cal.1960-07-02.cuba: CQ dates the Finance Committee's report of S.J. Res. 217 July 1 (p. 1182), the calendar July 2; check against S. Rept. 1833.
+- cal.1960-07-06.press-and-broadcasting-2 and its parts: the Public Papers' text (pp. 552-62) should carry these cites too; it also settles cal.1960-07-06.testing-2's "three countries" against CQ's "free countries".
+- Fulbright's speech on the U-2 of June 29 (CQ p. 1166), told only as Wiley's July 1 answer recalls it (cal.1960-07-01.soviet-union-u2): give it its own entry from the July 1 issue or the Record.
+- Albert Lea, Minnesota (cal.1960-02-19.labor-disputes): no gazetteer key.
