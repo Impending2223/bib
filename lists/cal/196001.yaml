@@ -1202,13 +1202,14 @@ entries:
     cut_from:
       '2': '1'
       '3': '1'
-    n: '[[w.cq-weekly-report]], Jan. 1, 1960, 36. [[w.cq-weekly-report]], Jan. 8, 1960, 45. [[w.cq-weekly-report]], Jan. 8, 1960, 45 (Boggs, Collins, Handley, Blair, Hodges and Underwood). [[w.cq-weekly-report]], Jan. 8, 1960, 59. Check: the day.'
+    n: '[[w.cq-weekly-report]], Jan. 1, 1960, 36. [[w.cq-weekly-report]], Jan. 8, 1960, 45. [[w.cq-weekly-report]], Jan. 8, 1960, 45 (Boggs, Collins, Handley, Blair, Hodges and Underwood). [[w.cq-weekly-report]], Jan. 8, 1960, 59. [[w.cq-weekly-report]], Apr. 1, 1960, 511. Check: the day.'
     src:
       c: 4b3ce350
       rows:
         - 'w.cq-weekly-report Jan. 1, 1960, 36: 2, 3'
         - 'w.cq-weekly-report Jan. 8, 1960, 45: 2, 3'
         - 'w.cq-weekly-report Jan. 8, 1960, 59: 3, 4'
+        - 'w.cq-weekly-report Apr. 1, 1960, 511: 3'
   - id: cal.1960-01-01.state-legislatures
     when: By Jan. 1
     date: '1960-01-01'
@@ -1264,8 +1265,13 @@ entries:
     date: '1960-01-01'
     thread: elections-1960
     also: [republican-party]
-    c: Governor Cecil Underwood of West Virginia announces he will seek the Republican nomination for the Senate against Jennings Randolph.
-    n: '[[w.cq-weekly-report]], Feb. 5, 1960, 193. Names: Underwood, Jennings Randolph. Check: CQ, Jan. 8 and 15, has Underwood undeclared; the month may be a misprint.'
+    c: Governor Cecil Underwood of West Virginia announces he will seek the Republican nomination for the Senate against Jennings Randolph.{1}
+    n: '[[w.cq-weekly-report]], Feb. 5, 1960, 193. [[w.cq-weekly-report]], Apr. 1, 1960, 518. Names: Underwood, Jennings Randolph. Check: CQ, Jan. 8 and 15, has Underwood undeclared; the month may be a misprint.'
+    src:
+      c: c5c12ecc
+      rows:
+        - 'w.cq-weekly-report Feb. 5, 1960, 193: 1'
+        - 'w.cq-weekly-report Apr. 1, 1960, 518: 1'
     tags: [name:underwood-cecil-h, state:wv, name:randolph-jennings]
   - id: cal.1960-01-01.japan-3
     when: Jan. 1
@@ -3575,8 +3581,13 @@ entries:
     date: '1960-01-04'
     thread: elections-1960
     also: [congress]
-    c: Martin, 66, is reported to have announced that he does not plan to seek a second Senate term.
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 48, 59. Names: Martin.'
+    c: Martin, 66, is reported to have announced that he does not plan to seek a second Senate term.{1}
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 48, 59. [[w.cq-weekly-report]], Apr. 1, 1960, 513. Check: CQ''s supplement gives Martin as 67 (Apr. 1, 1960, 513). Names: Martin.'
+    src:
+      c: 82302aba
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 48, 59: 1'
+        - 'w.cq-weekly-report Apr. 1, 1960, 513: 1'
     tags: [name:thomas-e-martin, state:ia]
   - id: cal.1960-01-04.soviet-union-4
     when: Jan. 4
@@ -5495,12 +5506,13 @@ entries:
     place: mitchell-sd
     thread: elections-1960
     c: Representative McGovern, Democrat of South Dakota, announces he will be a candidate for the Senate, opposing Mundt, a Republican in his second term who has not announced but is regarded as almost certain to seek re-election.{1} He will enter South Dakota's June 7 primary for the Democratic nomination.{2}
-    n: '"Opponent for Mundt," [*New York Times*, Jan. 7, 1960](https://timesmachine.nytimes.com/timesmachine/1960/01/07/issue.html). [[w.cq-weekly-report]], Feb. 12, 1960, 224. Names: McGovern, Mundt.'
+    n: '"Opponent for Mundt," [*New York Times*, Jan. 7, 1960](https://timesmachine.nytimes.com/timesmachine/1960/01/07/issue.html). [[w.cq-weekly-report]], Feb. 12, 1960, 224. [[w.cq-weekly-report]], Apr. 1, 1960, 517. Names: McGovern, Mundt.'
     src:
       c: 056841d4
       rows:
         - 'https://timesmachine.nytimes.com/timesmachine/1960/01/07/issue.html: 1'
         - 'w.cq-weekly-report Feb. 12, 1960, 224: 2'
+        - 'w.cq-weekly-report Apr. 1, 1960, 517: 1'
     tags: [name:mcgovern-george, name:mundt-karl-e, state:sd, a:place:south-dakota]
   - id: cal.1960-01-06.elections-1960-2
     when: Jan. 6
@@ -8240,6 +8252,13 @@ entries:
     c: 'Malik, in Rabat''s *L''Opinion*, from Washington, "The Franco-American Struggle for Influence in Africa": it has begun in North and Black Africa and will sharpen, American leaders refusing to see them as France''s sphere alone. A U.S. diplomat with Eisenhower: de Gaulle wanted a firm promise that Americans would limit or drop their aims where France has strategic interest, in exchange for concessions on NATO, economic aims in the Community and new states such as Congo and Cameroon included. A senior State Department official says Eisenhower gave none, Africa being tied to the East-West balance, a vacuum there a danger the Soviets or China would fill; America''s cards matter chiefly because of French and British anti-popular policies.'
     n: '"Fa Mei jiajin zhengduo dui Bei Fei he Xi Fei de kongzhiquan" 法美加紧争夺对北非和西非的控制权 ("France and America Step Up Their Struggle for Control of North and West Africa"), [[w.cankao-xiaoxi]], [Feb. 4, 1960, 4](https://cn.govopendata.com/cankaoxiaoxi/1960/02/04/4/) (*L''Opinion*, Jan. 6). Names: Malik, Eisenhower, de Gaulle. Check: the writer, given as 马利克.'
     tags: [name:malik, name:eisenhower-dwight-d, name:de-gaulle-charles]
+  - id: cal.1960-01-06.congress-13
+    when: Jan. 6
+    date: '1960-01-06'
+    thread: congress
+    c: Jean Crouch Thurmond, wife of Senator Thurmond of South Carolina and formerly his secretary, dies at 33 after a second operation for a brain tumor.
+    n: '[[w.cq-weekly-report]], Apr. 1, 1960, 553. Names: Thurmond.'
+    tags: [name:thurmond-strom, state:sc]
   - id: cal.1960-01-07.program
     when: Jan. 7
     date: '1960-01-07'
@@ -12557,80 +12576,145 @@ entries:
     date: '1960-01-08'
     thread: elections-1960
     also: [congress, governors]
-    c: The Nov. 8 election is to choose a President and Vice President, 33 Senators, 27 governors and all 437 Representatives; Louisiana elects a governor Apr. 19 and North Dakota a Senator June 28 for the unexpired term of the late William Langer.
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 45. Names: Langer. Check: the day.'
+    c: The Nov. 8 election is to choose a President and Vice President, 33 Senators, 27 governors and all 437 Representatives;{2} Louisiana elects a governor Apr. 19 and North Dakota a Senator June 28 for the unexpired term of the late William Langer.{3} Hawaii has no race for either in 1960.{4}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 45. [[w.cq-weekly-report]], Apr. 1, 1960, 510. [[w.cq-weekly-report]], Apr. 1, 1960, 511. [[w.cq-weekly-report]], Apr. 1, 1960, 513. [[w.cq-weekly-report]], Apr. 1, 1960, 515. Names: Langer. Check: the day.'
+    src:
+      c: '49223962'
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 45: 2, 3'
+        - 'w.cq-weekly-report Apr. 1, 1960, 510: 3'
+        - 'w.cq-weekly-report Apr. 1, 1960, 511: 2, 3'
+        - 'w.cq-weekly-report Apr. 1, 1960, 513: 4'
+        - 'w.cq-weekly-report Apr. 1, 1960, 515: 3'
     tags: [name:langer-william-l]
   - id: cal.1960-01-08.elections-1960-4
     when: By Jan. 8
     date: '1960-01-08'
     thread: elections-1960
     also: [congress]
-    c: 'Senate outlook: Democrats, 65 to 35, are all but sure of keeping the majority. Of the 33 seats at stake, 22 Democratic and 11 Republican, 13 Democratic ones are almost certain to stay Democratic: Sparkman, Bartlett, McClellan, Russell, Ellender, Eastland, Anderson, Jordan, Kerr, Thurmond, Kefauver, Johnson and Robertson.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 45. Names: Sparkman, Bartlett, McClellan, Russell, Ellender, Eastland, Anderson, Jordan, Kerr, Thurmond, Kefauver, Johnson, Robertson. Check: the day.'
+    c: 'Senate outlook: Democrats, 65 to 35, are all but sure of keeping the majority.{2} Of the 33 seats at stake, 22 Democratic and 11 Republican, 13 Democratic ones are almost certain to stay Democratic: Sparkman, Bartlett, McClellan, Russell, Ellender, Eastland, Anderson, Jordan, Kerr, Thurmond, Kefauver, Johnson and Robertson.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 45. [[w.cq-weekly-report]], Apr. 1, 1960, 511. Names: Sparkman, Bartlett, McClellan, Russell, Ellender, Eastland, Anderson, Jordan, Kerr, Thurmond, Kefauver, Johnson, Robertson. Check: the day.'
+    src:
+      c: cb0d4dd1
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 45: 2, 3'
+        - 'w.cq-weekly-report Apr. 1, 1960, 511: 2, 3'
     tags: [name:sparkman-john, name:bartlett-edward-l, name:mcclellan-john-l, name:russell-richard-b, name:ellender-allen-j, name:eastland-james-o, name:anderson-clinton-p, name:jordan-benjamin-e, name:kerr-robert-s, name:thurmond-strom, name:kefauver-estes, name:johnson-lyndon-b, name:robertson-absalom-w, state:al, state:ak, state:ar, state:ga, state:la, state:ms, state:nm, state:nc, state:ok, state:sc, state:tn, state:tx, state:va]
   - id: cal.1960-01-08.elections-1960-5
     when: By Jan. 8
     date: '1960-01-08'
     thread: elections-1960
     also: [congress]
-    c: 'Republican gains in the Senate must come from nine other Democratic seats: Frear, Douglas, McNamara, Humphrey, Murray, Neuberger, Green, Randolph and O''Mahoney.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 45. Names: Frear, Douglas, McNamara, Humphrey, Murray, Neuberger, Green, Randolph, O''Mahoney. Check: the day.'
+    c: 'Republican gains in the Senate must come from nine other Democratic seats: Frear, Douglas, McNamara, Humphrey, Murray, Neuberger, Green, Randolph and O''Mahoney.{1} By Mar. 30 Lusk, appointed to Neuberger''s seat, stands in Neuberger''s place on the list.{2}'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 45. [[w.cq-weekly-report]], Apr. 1, 1960, 511. Names: Frear, Douglas, McNamara, Humphrey, Murray, Neuberger, Green, Randolph, O''Mahoney. Check: the day.'
+    src:
+      c: 410312a2
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 45: 1'
+        - 'w.cq-weekly-report Apr. 1, 1960, 511: 2'
     tags: [name:frear-j-allen-jr, name:douglas-paul-h, name:mcnamara-patrick-v, name:humphrey-hubert-h, name:james-e-murray, name:richard-l-neuberger, name:green-theodore-f, name:randolph-jennings, name:omahoney-joseph-c, state:de, state:il, state:mi, state:mn, state:mt, state:or, state:ri, state:wv, state:wy]
   - id: cal.1960-01-08.elections-1960-6
     when: By Jan. 8
     date: '1960-01-08'
     thread: elections-1960
     also: [congress]
-    c: 'Few of the 11 Republican Senate seats are safe: Allott, Dworshak, Martin, Schoeppel, Cooper, Smith, Saltonstall, Curtis, Bridges, Case and Mundt.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 45. Names: Allott, Dworshak, Martin, Schoeppel, Cooper, Smith, Saltonstall, Curtis, Bridges, Case, Mundt. Check: the day.'
+    c: 'Few of the 11 Republican Senate seats are safe: Allott, Dworshak, Martin, Schoeppel, Cooper, Smith, Saltonstall, Curtis, Bridges, Case and Mundt.{1}'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 45. [[w.cq-weekly-report]], Apr. 1, 1960, 511. Names: Allott, Dworshak, Martin, Schoeppel, Cooper, Smith, Saltonstall, Curtis, Bridges, Case, Mundt. Check: the day.'
+    src:
+      c: 47c503c4
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 45: 1'
+        - 'w.cq-weekly-report Apr. 1, 1960, 511: 1'
     tags: [name:allott-gordon-l, name:dworshak-henry-c, name:thomas-e-martin, name:schoeppel-andrew-f, name:cooper-john-sherman, name:smith-margaret-chase, name:saltonstall-leverett, name:curtis-carl-t, name:bridges-henry-s, name:case-clifford-p, name:mundt-karl-e, state:co, state:id, state:ia, state:ks, state:ky, state:me, state:ma, state:ne, state:nh, state:nj, state:sd]
   - id: cal.1960-01-08.elections-1960-7
     when: By Jan. 8
     date: '1960-01-08'
     thread: elections-1960
     also: [congress]
-    c: 'Of the 33 incumbent Senators, only Martin of Iowa has said he will not run again; Green and O''Mahoney are in doubt. Humphrey and Johnson are both contenders for the Democratic nomination: Humphrey would not seek reelection if he won it, but Texas law lets Johnson run for Senator and President at once.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 45. Names: Martin, Green, O''Mahoney, Humphrey, Johnson. Check: the day.'
-    tags: [name:thomas-e-martin, name:green-theodore-f, name:omahoney-joseph-c, name:humphrey-hubert-h, name:johnson-lyndon-b, state:ia, state:ri, state:wy, state:mn, state:tx]
+    c: 'Of the 33 incumbent Senators, only Martin of Iowa has said he will not run again; Green and O''Mahoney are in doubt.{2} Humphrey and Johnson are both contenders for the Democratic nomination: Humphrey would not seek reelection if he won it, but Texas law lets Johnson run for Senator and President at once.{3} By Mar. 30 three of the 33 are not to seek reelection: Martin, Green and Lusk.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 45. [[w.cq-weekly-report]], Apr. 1, 1960, 511. Names: Martin, Green, O''Mahoney, Humphrey, Johnson, Lusk. Check: the day.'
+    src:
+      c: 8e356bff
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 45: 2, 3'
+        - 'w.cq-weekly-report Apr. 1, 1960, 511: 3, 4'
+    tags: [name:thomas-e-martin, name:green-theodore-f, name:omahoney-joseph-c, name:humphrey-hubert-h, name:johnson-lyndon-b, state:ia, state:ri, state:wy, state:mn, state:tx, name:hall-s-lusk]
   - id: cal.1960-01-08.governors
     when: By Jan. 8
     date: '1960-01-08'
     thread: governors
     also: [elections-1960]
-    c: 'Democrats lead the Republicans 34 to 16 in governorships and are likely to keep a majority after November; 15 of the 27 at stake are Democratic and 12 Republican. Five Democratic ones are almost certain to stay so: Faubus, Collins, Blair, Hodges and Daniel.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 45. Names: Faubus, Collins, Blair, Hodges, Daniel. Check: the day.'
+    c: 'Democrats lead the Republicans 34 to 16 in governorships and are likely to keep a majority after November; 15 of the 27 at stake are Democratic and 12 Republican. Five Democratic ones are almost certain to stay so: Faubus, Collins, Blair, Hodges and Daniel.{1}'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 45. [[w.cq-weekly-report]], Apr. 1, 1960, 511. Names: Faubus, Collins, Blair, Hodges, Daniel. Check: the day.'
+    src:
+      c: 1f90abb5
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 45: 1'
+        - 'w.cq-weekly-report Apr. 1, 1960, 511: 1'
     tags: [name:faubus-orval-e, name:collins-leroy, name:james-t-blair-jr, name:hodges-luther-h, name:daniel-price, state:ar, state:fl, state:mo, state:nc, state:tx]
   - id: cal.1960-01-08.governors-2
     when: By Jan. 8
     date: '1960-01-08'
     thread: governors
     also: [elections-1960]
-    c: 'The other ten Democratic governorships at stake: Loveless, Docking, Furcolo, Williams, Freeman, Brooks, Burroughs, Herseth, Rosellini and Nelson.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 45. Names: Loveless, Docking, Furcolo, Williams, Freeman, Brooks, Burroughs, Herseth, Rosellini, Nelson. Check: the day.'
+    c: 'The other ten Democratic governorships at stake: Loveless, Docking, Furcolo, Williams, Freeman, Brooks, Burroughs, Herseth, Rosellini and Nelson.{1}'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 45. [[w.cq-weekly-report]], Apr. 1, 1960, 511. Names: Loveless, Docking, Furcolo, Williams, Freeman, Brooks, Burroughs, Herseth, Rosellini, Nelson. Check: the day.'
+    src:
+      c: 44a7660e
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 45: 1'
+        - 'w.cq-weekly-report Apr. 1, 1960, 511: 1'
     tags: [name:loveless-herschel-c, name:docking-george, name:furcolo-foster, name:williams-g-mennen, name:freeman-orville-l, name:ralph-g-brooks, name:burroughs-john, name:herseth-ralph, name:rosellini-albert-d, name:nelson-gaylord-a, state:ia, state:ks, state:ma, state:mi, state:mn, state:ne, state:nm, state:sd, state:wa, state:wi]
   - id: cal.1960-01-08.governors-3
     when: By Jan. 8
     date: '1960-01-08'
     thread: governors
     also: [elections-1960]
-    c: 'Few if any of the 12 Republican governorships at stake are safe: Fannin, Boggs, Stratton, Handley, Reed, Aronson, Powell, Davis, Del Sesto, Clyde, Stafford and Underwood.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 45. Names: Fannin, Boggs, Stratton, Handley, Reed, Aronson, Powell, Davis, Del Sesto, Clyde, Stafford, Underwood. Check: the day.'
+    c: 'Few if any of the 12 Republican governorships at stake are safe: Fannin, Boggs, Stratton, Handley, Reed, Aronson, Powell, Davis, Del Sesto, Clyde, Stafford and Underwood.{1}'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 45. [[w.cq-weekly-report]], Apr. 1, 1960, 511. Names: Fannin, Boggs, Stratton, Handley, Reed, Aronson, Powell, Davis, Del Sesto, Clyde, Stafford, Underwood. Check: the day.'
+    src:
+      c: f9e4fc8d
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 45: 1'
+        - 'w.cq-weekly-report Apr. 1, 1960, 511: 1'
     tags: [name:fannin-paul-j, name:boggs-james-c, name:stratton-william-g, name:harold-w-handley, name:reed-john-h, name:j-hugo-aronson, name:powell-wesley, name:davis-john-e, name:del-sesto-christopher, name:clyde-george-d, name:stafford-robert-t, name:underwood-cecil-h, state:az, state:de, state:il, state:in, state:me, state:mt, state:nh, state:nd, state:ri, state:ut, state:vt, state:wv]
   - id: cal.1960-01-08.governors-5
     when: By Jan. 8
     date: '1960-01-08'
     thread: governors
     also: [elections-1960]
-    c: Governors held possible candidates for the Senate or other offices include Boggs, Loveless, Docking, Furcolo, Freeman (if Humphrey does not run for the Senate again), Brooks, Davis, Stafford and Underwood.
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 45. Names: Boggs, Loveless, Docking, Furcolo, Freeman, Humphrey, Brooks, Davis, Stafford, Underwood. Check: the day.'
-    tags: [name:boggs-james-c, name:loveless-herschel-c, name:docking-george, name:furcolo-foster, name:freeman-orville-l, name:humphrey-hubert-h, name:ralph-g-brooks, name:davis-john-e, name:stafford-robert-t, name:underwood-cecil-h, state:de, state:ia, state:ks, state:ma, state:mn, state:ne, state:nd, state:vt, state:wv]
+    c: Governors held possible candidates for the Senate or other offices include Boggs, Loveless, Docking, Furcolo, Freeman (if Humphrey does not run for the Senate again), Brooks, Davis, Stafford and Underwood.{1} By Mar. 30 the list also names McNichols of Colorado and Hickey of Wyoming.{2}
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 45. [[w.cq-weekly-report]], Apr. 1, 1960, 511. Names: Boggs, Loveless, Docking, Furcolo, Freeman, Humphrey, Brooks, Davis, Stafford, Underwood, McNichols, Hickey. Check: the day.'
+    src:
+      c: 1ce96115
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 45: 1'
+        - 'w.cq-weekly-report Apr. 1, 1960, 511: 1, 2'
+    tags: [name:boggs-james-c, name:loveless-herschel-c, name:docking-george, name:furcolo-foster, name:freeman-orville-l, name:humphrey-hubert-h, name:ralph-g-brooks, name:davis-john-e, name:stafford-robert-t, name:underwood-cecil-h, state:de, state:ia, state:ks, state:ma, state:mn, state:ne, state:nd, state:vt, state:wv, name:mcnichols-stephen-l-r, name:hickey-john-j]
   - id: cal.1960-01-08.elections-1960-8
     when: By Jan. 8
     date: '1960-01-08'
     thread: elections-1960
     also: [congress]
-    c: 'Alabama: Sparkman, 60, first elected in 1946, is running for a third full term, so far with no declared primary opponent. Newspapers speculate on Public Service Commissioner Ralph Smith of Guntersville, once legal adviser to Gov. Patterson, his close friend, who appointed him in 1959; Patterson has said he would not want any major office to go uncontested.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 45. Names: Sparkman, Smith, Patterson. Check: the day.'
+    c: 'Alabama: Sparkman, 60, first elected in 1946, is running for a third full term, so far with no declared primary opponent.{2} Newspapers speculate on Public Service Commissioner Ralph Smith of Guntersville, once legal adviser to Gov. Patterson, his close friend, who appointed him in 1959; Patterson has said he would not want any major office to go uncontested.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 45. [[w.cq-weekly-report]], Apr. 1, 1960, 512. Names: Sparkman, Smith, Patterson. Check: the day.'
+    src:
+      c: 50dc11d9
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 45: 2, 3'
+        - 'w.cq-weekly-report Apr. 1, 1960, 512: 2'
     tags: [name:sparkman-john, name:ralph-smith, name:patterson-john, state:al]
   - id: cal.1960-01-08.elections-1960-9
     when: By Jan. 8
@@ -12649,24 +12733,42 @@ entries:
     date: '1960-01-08'
     thread: elections-1960
     also: [congress]
-    c: 'Alaska: Bartlett, 55, has announced for his first full Senate term; no serious opposition is foreseen.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 45. Names: Bartlett. Check: the day.'
+    c: 'Alaska: Bartlett, 55, has announced for his first full Senate term; no serious opposition is foreseen.{1}'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 45. [[w.cq-weekly-report]], Apr. 1, 1960, 512. Names: Bartlett. Check: the day.'
+    src:
+      c: d09202f4
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 45: 1'
+        - 'w.cq-weekly-report Apr. 1, 1960, 512: 1'
     tags: [name:bartlett-edward-l, state:ak]
   - id: cal.1960-01-08.governors-6
     when: By Jan. 8
     date: '1960-01-08'
     thread: governors
     also: [elections-1960]
-    c: 'Arizona: Gov. Fannin, 53, elected in an upset in 1958, is expected to seek a second term, with no primary opposition likely. Lee Ackerman, a wealthy Phoenix land developer who served one term in the state house, appears the leading Democratic prospect; it would be his first statewide campaign.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 45, 47. Names: Fannin, Ackerman. Check: the day.'
+    c: 'Arizona: Gov. Fannin, 53, elected in an upset in 1958, is expected to seek a second term, with no primary opposition likely. Lee Ackerman, a wealthy Phoenix land developer who served one term in the state house, appears the leading Democratic prospect; it would be his first statewide campaign.{1}'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 45, 47. [[w.cq-weekly-report]], Apr. 1, 1960, 512. Names: Fannin, Ackerman. Check: the day.'
+    src:
+      c: dde626e3
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 45, 47: 1'
+        - 'w.cq-weekly-report Apr. 1, 1960, 512: 1'
     tags: [name:fannin-paul-j, state:az, name:lee-ackerman]
   - id: cal.1960-01-08.elections-1960-11
     when: By Jan. 8
     date: '1960-01-08'
     thread: elections-1960
     also: [congress]
-    c: 'Arkansas: McClellan, 63, means to run for a fourth term, and no one has yet come forward against him; Faubus said in January 1959 he was "firmly committed not to run" if McClellan sought reelection.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 47. Names: McClellan, Faubus. Check: the day.'
+    c: 'Arkansas: McClellan, 63, means to run for a fourth term, and no one has yet come forward against him;{2} Faubus said in January 1959 he was "firmly committed not to run" if McClellan sought reelection.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 47. [[w.cq-weekly-report]], Apr. 1, 1960, 512. Check: CQ''s supplement gives McClellan as 64 (Apr. 1, 1960, 512). Names: McClellan, Faubus. Check: the day.'
+    src:
+      c: 9942d9cd
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 47: 2, 3'
+        - 'w.cq-weekly-report Apr. 1, 1960, 512: 2'
     tags: [name:mcclellan-john-l, name:faubus-orval-e, state:ar]
   - id: cal.1960-01-08.governors-7
     when: By Jan. 8
@@ -12685,28 +12787,39 @@ entries:
     date: '1960-01-08'
     thread: elections-1960
     also: [congress]
-    c: 'Colorado: Allott, 53, is certain to seek a second term, with no primary opposition. Gov. McNichols is the Democrats'' favorite against him but has kept his counsel; if he does not run, they might turn to Lt. Gov. Robert Lee Knous or Charles F. Brannan, Truman''s Agriculture Secretary, who lost the 1956 bid for the nomination. All three are from Denver, as is Sen. Carroll.{1} Colorado has never had both Senators from Denver.{2} Allott comes from Lamar.{3}'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 47. Names: Allott, McNichols, Knous, Brannan, Carroll. Check: the day.'
+    c: 'Colorado: Allott, 53, is certain to seek a second term, with no primary opposition. Gov. McNichols is the Democrats'' favorite against him but has kept his counsel; if he does not run, they might turn to Lt. Gov. Robert Lee Knous or Charles F. Brannan, Truman''s Agriculture Secretary, who lost the 1956 bid for the nomination. All three are from Denver, as is Sen. Carroll.{1} Colorado has never had both Senators from Denver.{2} Allott comes from Lamar.{3} McNichols''s own term as governor runs to 1963.{4}'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 47. [[w.cq-weekly-report]], Apr. 1, 1960, 512. Names: Allott, McNichols, Knous, Brannan, Carroll. Check: the day.'
     src:
-      c: 5122c948
+      c: c92bbe45
       rows:
         - 'w.cq-weekly-report Jan. 8, 1960, 47: 1, 2, 3'
+        - 'w.cq-weekly-report Apr. 1, 1960, 512: 1, 2, 3, 4'
     tags: [name:allott-gordon-l, name:mcnichols-stephen-l-r, name:robert-lee-knous, name:brannan-charles-f, name:carroll-john-a, state:co]
   - id: cal.1960-01-08.elections-1960-13
     when: By Jan. 8
     date: '1960-01-08'
     thread: elections-1960
     also: [congress]
-    c: 'Delaware: Frear, 56, will seek a third term; Republicans hope Gov. J. Caleb Boggs, who may not succeed himself, will run against him.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 47. Names: Frear, Boggs. Check: the day.'
+    c: 'Delaware: Frear, 56, will seek a third term; Republicans hope Gov. J. Caleb Boggs, who may not succeed himself, will run against him.{1}'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 47. [[w.cq-weekly-report]], Apr. 1, 1960, 512. Names: Frear, Boggs. Check: the day.'
+    src:
+      c: 3c21b0f9
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 47: 1'
+        - 'w.cq-weekly-report Apr. 1, 1960, 512: 1'
     tags: [name:frear-j-allen-jr, name:boggs-james-c, state:de]
   - id: cal.1960-01-08.governors-8
     when: By Jan. 8
     date: '1960-01-08'
     thread: governors
     also: [elections-1960]
-    c: 'Delaware: a Republican contest for governor is expected between former Lt. Gov. John W. Rollins, already announced, and Lt. Gov. Davis P. Buckson. Democratic talk centers on ex-Gov. Elbert Carvel, J. H. Tyler McConnell, Wilmington chairman James Latchum and National Committeeman William S. Potter. Nominations are by party convention.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 47. Names: Rollins, Buckson, Carvel, McConnell, Latchum, Potter. Check: the day.'
+    c: 'Delaware: a Republican contest for governor is expected between former Lt. Gov. John W. Rollins, already announced, and Lt. Gov. Davis P. Buckson. Democratic talk centers on ex-Gov. Elbert Carvel, J. H. Tyler McConnell, Wilmington chairman James Latchum and National Committeeman William S. Potter. Nominations are by party convention.{1}'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 47. [[w.cq-weekly-report]], Apr. 1, 1960, 512. Names: Rollins, Buckson, Carvel, McConnell, Latchum, Potter. Check: the day.'
+    src:
+      c: c33c6869
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 47: 1'
+        - 'w.cq-weekly-report Apr. 1, 1960, 512: 1'
     tags: [name:john-w-rollins, name:davis-p-buckson, name:carvel-elbert-n, name:j-h-tyler-mcconnell, name:james-latchum, name:william-s-potter, state:de]
   - id: cal.1960-01-08.governors-9
     when: By Jan. 8
@@ -12729,112 +12842,224 @@ entries:
     date: '1960-01-08'
     thread: governors
     also: [elections-1960]
-    c: Florida Republicans, who have elected no governor this century, are expected to field a stronger candidate than usual; talk is of Rep. William C. Cramer, state chairman G. Harold Alexander, former Ambassador to Cuba Earl E. T. Smith, Broward County Commission chairman George Peterson and Arnold Lund of Daytona Beach.
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 47. Names: Cramer, Alexander, Smith, Peterson, Lund. Check: the day.'
+    c: Florida Republicans, who have elected no governor this century, are expected to field a stronger candidate than usual;{2} talk is of Rep. William C. Cramer, state chairman G. Harold Alexander, former Ambassador to Cuba Earl E. T. Smith, Broward County Commission chairman George Peterson and Arnold Lund of Daytona Beach.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 47. [[w.cq-weekly-report]], Apr. 1, 1960, 512. Names: Cramer, Alexander, Smith, Peterson, Lund. Check: the day.'
+    src:
+      c: 45c9af05
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 47: 2, 3'
+        - 'w.cq-weekly-report Apr. 1, 1960, 512: 2'
     tags: [name:cramer-william-c, name:g-harold-alexander, name:smith-earl-e-t, name:george-peterson, name:arnold-lund, state:fl]
   - id: cal.1960-01-08.elections-1960-14
     when: By Jan. 8
     date: '1960-01-08'
     thread: elections-1960
     also: [congress]
-    c: 'Georgia: Russell, 61, a Senator since 1932, is so far unopposed for reelection.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 47. Names: Russell. Check: the day.'
+    c: 'Georgia: Russell, 61, a Senator since 1932, is so far unopposed for reelection.{1}'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 47. [[w.cq-weekly-report]], Apr. 1, 1960, 512. Names: Russell. Check: the day.'
+    src:
+      c: d6008397
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 47: 1'
+        - 'w.cq-weekly-report Apr. 1, 1960, 512: 1'
     tags: [name:russell-richard-b, state:ga]
   - id: cal.1960-01-08.elections-1960-15
     when: By Jan. 8
     date: '1960-01-08'
     thread: elections-1960
     also: [congress]
-    c: 'Idaho: Dworshak, 65, will seek a second full term, with no primary opposition in sight. The one announced Democrat is state Rep. Joseph R. Garry, a Coeur d''Alene who heads the National Congress of American Indians; others mentioned are Gregg Potvin, former state chairman A. W. Brunt, C. H. Higer and Ray McNichols.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 47. Names: Dworshak, Garry, Potvin, Brunt, Higer, McNichols. Check: the day.'
+    c: 'Idaho: Dworshak, 65, will seek a second full term, with no primary opposition in sight.{2} The one announced Democrat is state Rep. Joseph R. Garry, a Coeur d''Alene who heads the National Congress of American Indians; others mentioned are Gregg Potvin, former state chairman A. W. Brunt, C. H. Higer and Ray McNichols.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 47. [[w.cq-weekly-report]], Apr. 1, 1960, 512. Names: Dworshak, Garry, Potvin, Brunt, Higer, McNichols. Check: the day.'
+    src:
+      c: 9b0c31be
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 47: 2, 3'
+        - 'w.cq-weekly-report Apr. 1, 1960, 512: 2'
     tags: [name:dworshak-henry-c, name:joseph-r-garry, name:gregg-potvin, name:a-w-brunt, name:c-h-higer, name:ray-mcnichols, state:id]
   - id: cal.1960-01-08.elections-1960-16
     when: By Jan. 8
     date: '1960-01-08'
     thread: elections-1960
     also: [congress]
-    c: 'Illinois: Douglas, 67, runs for a third term with no primary opposition expected. Rep. Marguerite Stitt Church turned down the Republican organization''s bid to oppose him; the Cook County organization now favors Samuel W. Witwer; William H. Rentschler, a former state Young Republican president, had already announced, and a primary fight is expected.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 47. Names: Douglas, Church, Witwer, Rentschler. Check: the day.'
+    c: 'Illinois: Douglas, 67, runs for a third term with no primary opposition expected.{2} Rep. Marguerite Stitt Church turned down the Republican organization''s bid to oppose him;{4} the Cook County organization now favors Samuel W. Witwer; William H. Rentschler, a former state Young Republican president, had already announced, and a primary fight is expected.{5}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '3'
+      '5': '3'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 47. [[w.cq-weekly-report]], Apr. 1, 1960, 513. [[w.cq-weekly-report]], Apr. 1, 1960, 534. Check: CQ''s supplement gives Douglas as 68 (Apr. 1, 1960, 512). Names: Douglas, Church, Witwer, Rentschler. Check: the day.'
+    src:
+      c: c0876d11
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 47: 2, 4, 5'
+        - 'w.cq-weekly-report Apr. 1, 1960, 513: 2'
+        - 'w.cq-weekly-report Apr. 1, 1960, 534: 2, 4'
     tags: [name:douglas-paul-h, name:church-marguerite-s, name:samuel-w-witwer, name:william-h-rentschler, state:il]
   - id: cal.1960-01-08.governors-12
     when: By Jan. 8
     date: '1960-01-08'
     thread: governors
     also: [elections-1960]
-    c: 'Illinois: Gov. Stratton, against State tradition, has announced for a third term. Parts of the State organization grumble but have settled on no rival; former Treasurer Warren E. Wright, an independent Republican, is talked of for governor or senator.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 47. Names: Stratton, Wright. Check: the day.'
+    c: 'Illinois: Gov. Stratton, against State tradition, has announced for a third term.{2} Parts of the State organization grumble but have settled on no rival; former Treasurer Warren E. Wright, an independent Republican, is talked of for governor or senator.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 47. [[w.cq-weekly-report]], Apr. 1, 1960, 513. Names: Stratton, Wright. Check: the day.'
+    src:
+      c: b1f5be44
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 47: 2, 3'
+        - 'w.cq-weekly-report Apr. 1, 1960, 513: 2'
     tags: [name:stratton-william-g, name:warren-e-wright, state:il]
   - id: cal.1960-01-08.governors-13
     when: By Jan. 8
     date: '1960-01-08'
     thread: governors
     also: [elections-1960]
-    c: Illinois Democrats are divided on the governorship. Stephen A. Mitchell, the former national chairman, entered the race months ago but is at odds with Mayor Daley's organization and will not have its endorsement. Daley has indicated he may be its candidate in the primary; if not, it might back State Treasurer Joseph D. Lohman, Cook County Judge Otto Kerner Jr. or County Clerk Edward J. Barrett.
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 48. Names: Mitchell, Daley, Lohman, Kerner, Barrett. Check: the day.'
+    c: Illinois Democrats are divided on the governorship.{2} Stephen A. Mitchell, the former national chairman, entered the race months ago but is at odds with Mayor Daley's organization and will not have its endorsement. Daley has indicated he may be its candidate in the primary; if not, it might back State Treasurer Joseph D. Lohman, Cook County Judge Otto Kerner Jr. or County Clerk Edward J. Barrett.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 48. [[w.cq-weekly-report]], Apr. 1, 1960, 513. Names: Mitchell, Daley, Lohman, Kerner, Barrett. Check: the day.'
+    src:
+      c: '25425038'
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 48: 2, 3'
+        - 'w.cq-weekly-report Apr. 1, 1960, 513: 2'
     tags: [name:mitchell-stephen-a, name:daley-richard-j, name:lohman-joseph-d, name:kerner-otto, name:edward-j-barrett, state:il]
   - id: cal.1960-01-08.governors-14
     when: By Jan. 8
     date: '1960-01-08'
     thread: governors
     also: [elections-1960]
-    c: 'Indiana: Lt. Gov. Crawford F. Parker seems to have the inside track for the Republican nomination for governor, Handley being barred. State Senate minority leader Matthew E. Welsh leads the Democrats, Auditor Albert A. Steinwedel has announced and Secretary of State John R. Walsh is expected to challenge; Mayor Ralph Tucker, state Sen. Marshall Kizer and Roger D. Branigin are possibles. Conventions nominate.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 48. Names: Parker, Handley, Welsh, Steinwedel, Walsh, Tucker, Kizer, Branigin. Check: the day.'
+    c: 'Indiana: Lt. Gov. Crawford F. Parker seems to have the inside track for the Republican nomination for governor, Handley being barred.{2} State Senate minority leader Matthew E. Welsh leads the Democrats, Auditor Albert A. Steinwedel has announced and Secretary of State John R. Walsh is expected to challenge;{4} Mayor Ralph Tucker, state Sen. Marshall Kizer and Roger D. Branigin are possibles.{6} Conventions nominate.{7}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '3'
+      '5': '3'
+      '6': '5'
+      '7': '5'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 48. [[w.cq-weekly-report]], Apr. 1, 1960, 513. Names: Parker, Handley, Welsh, Steinwedel, Walsh, Tucker, Kizer, Branigin. Check: the day.'
+    src:
+      c: 23d14e14
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 48: 2, 4, 6, 7'
+        - 'w.cq-weekly-report Apr. 1, 1960, 513: 2, 4, 7'
     tags: [name:crawford-f-parker, name:harold-w-handley, name:welsh-matthew-e, name:albert-a-steinwedel, name:john-r-walsh, name:tucker-raymond-r, name:kizer-marshall-f, name:branigin-roger-d, state:in]
   - id: cal.1960-01-08.elections-1960-17
     when: By Jan. 8
     date: '1960-01-08'
     thread: elections-1960
     also: [congress]
-    c: 'Iowa: state Sen. Jack Miller and state Rep. Kenneth J. Stringer have announced for the Republican Senate nomination, with Rep. Fred Schwengel a possible entrant. Democrats look to Gov. Loveless as their strongest candidate, but he has not disclosed his plans; failing him the nomination might go to Lt. Gov. Edward J. McManus or Rep. Merwin Coad.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 48. Names: Miller, Stringer, Schwengel, Loveless, McManus, Coad. Check: the day.'
+    c: 'Iowa: state Sen. Jack Miller and state Rep. Kenneth J. Stringer have announced for the Republican Senate nomination, with Rep. Fred Schwengel a possible entrant.{2} Democrats look to Gov. Loveless as their strongest candidate, but he has not disclosed his plans; failing him the nomination might go to Lt. Gov. Edward J. McManus or Rep. Merwin Coad.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 48. [[w.cq-weekly-report]], Apr. 1, 1960, 513. Names: Miller, Stringer, Schwengel, Loveless, McManus, Coad. Check: the day.'
+    src:
+      c: b8a9ed72
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 48: 2, 3'
+        - 'w.cq-weekly-report Apr. 1, 1960, 513: 2'
     tags: [name:miller-jack-r, name:kenneth-j-stringer, name:schwengel-frederick-d, name:loveless-herschel-c, name:mcmanus-edward-j, name:coad-merwin, state:ia]
   - id: cal.1960-01-08.governors-15
     when: By Jan. 8
     date: '1960-01-08'
     thread: governors
     also: [elections-1960]
-    c: 'Iowa: state Commerce Commissioner Harold Hughes has announced for the Democratic nomination for governor, assuming Loveless runs for the Senate, and McManus would probably oppose him. Republicans Norman A. Erbe, the Attorney General, and state Sen. Jack Schroeder have announced.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 48. Names: Hughes, Loveless, McManus, Erbe, Schroeder. Check: the day.'
+    c: 'Iowa: state Commerce Commissioner Harold Hughes has announced for the Democratic nomination for governor, assuming Loveless runs for the Senate, and McManus would probably oppose him.{2} Republicans Norman A. Erbe, the Attorney General, and state Sen. Jack Schroeder have announced.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 48. [[w.cq-weekly-report]], Apr. 1, 1960, 513. Names: Hughes, Loveless, McManus, Erbe, Schroeder. Check: the day.'
+    src:
+      c: e6a4ca9b
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 48: 2, 3'
+        - 'w.cq-weekly-report Apr. 1, 1960, 513: 3'
     tags: [name:hughes-harold-e, name:loveless-herschel-c, name:mcmanus-edward-j, name:erbe-norman-a, name:schroeder-jack, state:ia]
   - id: cal.1960-01-08.elections-1960-18
     when: By Jan. 8
     date: '1960-01-08'
     thread: elections-1960
     also: [congress]
-    c: 'Kansas: Schoeppel, 65, will seek a third term, with no primary opposition in sight. Gov. Docking may seek a third term or run against him; if he stays, state chairman Frank Theis, State Treasurer George Hart and former U.S. Treasurer Georgia Neese Clark Gray are likely to be drawn to the Senate race.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 48. Names: Schoeppel, Docking, Theis, Hart, Gray. Check: the day.'
+    c: 'Kansas: Schoeppel, 65, will seek a third term, with no primary opposition in sight.{2} Gov. Docking may seek a third term or run against him; if he stays, state chairman Frank Theis, State Treasurer George Hart and former U.S. Treasurer Georgia Neese Clark Gray are likely to be drawn to the Senate race.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 48. [[w.cq-weekly-report]], Apr. 1, 1960, 513. Names: Schoeppel, Docking, Theis, Hart, Gray. Check: the day.'
+    src:
+      c: 5761158f
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 48: 2, 3'
+        - 'w.cq-weekly-report Apr. 1, 1960, 513: 2'
     tags: [name:schoeppel-andrew-f, name:docking-george, name:frank-theis, name:george-hart, name:georgia-neese-clark-gray, state:ks]
   - id: cal.1960-01-08.governors-16
     when: By Jan. 8
     date: '1960-01-08'
     thread: governors
     also: [elections-1960]
-    c: 'Kansas: if Docking takes the Senate nomination, Theis and Hart are likely rivals for the Democratic nomination for governor, with state Sen. Joseph McDowell. State Rep. William Addington Jr. has announced as a Republican; ex-Sen. Harry Darby is the favorite if he runs and has done nothing to quiet talk of it; otherwise Attorney General John Anderson, Turnpike Authority director Gale Moss or Senate majority leader Paul Wunch might seek it.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 48. Names: Docking, Theis, Hart, McDowell, Addington, Darby, Anderson, Moss, Wunch. Check: the day.'
+    c: 'Kansas: if Docking takes the Senate nomination, Theis and Hart are likely rivals for the Democratic nomination for governor, with state Sen. Joseph McDowell.{2} State Rep. William Addington Jr. has announced as a Republican;{3} ex-Sen. Harry Darby is the favorite if he runs and has done nothing to quiet talk of it; otherwise Attorney General John Anderson, Turnpike Authority director Gale Moss or Senate majority leader Paul Wunch might seek it.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 48. [[w.cq-weekly-report]], Apr. 1, 1960, 514. Names: Docking, Theis, Hart, McDowell, Addington, Darby, Anderson, Moss, Wunch. Check: the day.'
+    src:
+      c: 012c938b
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 48: 2, 3, 4'
+        - 'w.cq-weekly-report Apr. 1, 1960, 514: 3'
     tags: [name:docking-george, name:frank-theis, name:george-hart, name:joseph-mcdowell, name:william-addington-jr, name:harry-darby, name:anderson-john-jr, name:gale-moss, name:paul-wunch, state:ks]
   - id: cal.1960-01-08.elections-1960-19
     when: By Jan. 8
     date: '1960-01-08'
     thread: elections-1960
     also: [congress]
-    c: 'Kentucky: Cooper, 58, is expected to face no primary opposition in his third bid for a full term. Democrats discussed: ex-Lt. Gov. Harry Lee Waterfield, backed by A. B. Chandler in his 1959 race for governor; and Reps. William H. Natcher and John C. Watts and ex-Gov. Keen Johnson, close to Gov. Combs''s anti-Chandler faction, of whom just one is likely to run.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 48. Names: Cooper, Waterfield, Chandler, Natcher, Watts, Johnson, Combs. Check: the day.'
+    c: 'Kentucky: Cooper, 58, is expected to face no primary opposition in his third bid for a full term.{2} Democrats discussed: ex-Lt. Gov. Harry Lee Waterfield, backed by A. B. Chandler in his 1959 race for governor; and Reps. William H. Natcher and John C. Watts and ex-Gov. Keen Johnson, close to Gov. Combs''s anti-Chandler faction, of whom just one is likely to run.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 48. [[w.cq-weekly-report]], Apr. 1, 1960, 514. Names: Cooper, Waterfield, Chandler, Natcher, Watts, Johnson, Combs. Check: the day.'
+    src:
+      c: 0356c238
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 48: 2, 3'
+        - 'w.cq-weekly-report Apr. 1, 1960, 514: 2'
     tags: [name:cooper-john-sherman, name:waterfield-harry-lee, name:chandler-a-b, name:natcher-william-h, name:watts-john-c, name:keen-johnson, name:combs-bert-t, state:ky]
   - id: cal.1960-01-08.elections-1960-20
     when: By Jan. 8
     date: '1960-01-08'
     thread: elections-1960
     also: [congress]
-    c: 'Louisiana: Ellender, 68, has announced for a fifth term and has no opposition in sight.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 48. Names: Ellender. Check: the day.'
+    c: 'Louisiana: Ellender, 68, has announced for a fifth term and has no opposition in sight.{1}'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 48. [[w.cq-weekly-report]], Apr. 1, 1960, 514. [[w.cq-weekly-report]], Apr. 1, 1960, 537. Check: CQ''s supplement gives Ellender as 69 in the State review and 68 in his biography (Apr. 1, 1960, 514, 537). Names: Ellender. Check: the day.'
+    src:
+      c: 55db088c
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 48: 1'
+        - 'w.cq-weekly-report Apr. 1, 1960, 514: 1'
+        - 'w.cq-weekly-report Apr. 1, 1960, 537: 1'
     tags: [name:ellender-allen-j, state:la]
   - id: cal.1960-01-08.elections-1960-21
     when: By Jan. 8
     date: '1960-01-08'
     thread: elections-1960
     also: [congress]
-    c: 'Maine: Sen. Margaret Chase Smith, 61, has announced for a third term, with no declared primary opponent.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 48. Names: Smith. Check: the day.'
+    c: 'Maine: Sen. Margaret Chase Smith, 61, has announced for a third term, with no declared primary opponent.{1}'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 48. [[w.cq-weekly-report]], Apr. 1, 1960, 514. Names: Smith. Check: the day.'
+    src:
+      c: 1f3dfa44
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 48: 1'
+        - 'w.cq-weekly-report Apr. 1, 1960, 514: 1'
     tags: [name:smith-margaret-chase, state:me]
   - id: cal.1960-01-08.elections-1960-22
     when: By Jan. 8
@@ -12857,16 +13082,29 @@ entries:
     date: '1960-01-08'
     thread: elections-1960
     also: [congress]
-    c: 'Massachusetts: Saltonstall, 67, in the Senate since 1945, will run for a third full term, with no primary opposition expected.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 48. Names: Saltonstall. Check: the day.'
+    c: 'Massachusetts: Saltonstall, 67, in the Senate since 1945, will run for a third full term, with no primary opposition expected.{1}'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 48. [[w.cq-weekly-report]], Apr. 1, 1960, 514. Names: Saltonstall. Check: the day.'
+    src:
+      c: c261de58
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 48: 1'
+        - 'w.cq-weekly-report Apr. 1, 1960, 514: 1'
     tags: [name:saltonstall-leverett, state:ma]
   - id: cal.1960-01-08.elections-1960-24
     when: By Jan. 8
     date: '1960-01-08'
     thread: elections-1960
     also: [congress]
-    c: Massachusetts Democrats await word from Gov. Foster Furcolo, who has indicated he will run for the Senate but not flatly declared; he lost to Saltonstall in 1954.
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 49. Names: Furcolo, Saltonstall. Check: the day.'
+    c: Massachusetts Democrats await word from Gov. Foster Furcolo, who has indicated he will run for the Senate but not flatly declared;{2} he lost to Saltonstall in 1954.{3} By Mar. 30 he still refuses to say whether he will run for the Senate or again for governor.{4}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 49. [[w.cq-weekly-report]], Apr. 1, 1960, 514. Names: Furcolo, Saltonstall. Check: the day.'
+    src:
+      c: ef1860ff
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 49: 2, 3'
+        - 'w.cq-weekly-report Apr. 1, 1960, 514: 3, 4'
     tags: [name:furcolo-foster, name:saltonstall-leverett, state:ma]
   - id: cal.1960-01-08.governors-18
     when: By Jan. 8
@@ -12889,8 +13127,16 @@ entries:
     date: '1960-01-08'
     thread: elections-1960
     also: [congress]
-    c: 'Michigan: McNamara, 65, runs for a second term. He has never had all the party behind him, but Gov. Williams, its leader, has said repeatedly he will try to block any primary opposition.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 49. Names: McNamara, Williams. Check: the day.'
+    c: 'Michigan: McNamara, 65, runs for a second term.{2} He has never had all the party behind him, but Gov. Williams, its leader, has said repeatedly he will try to block any primary opposition.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 49. [[w.cq-weekly-report]], Apr. 1, 1960, 514. Names: McNamara, Williams. Check: the day.'
+    src:
+      c: d142a049
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 49: 2, 3'
+        - 'w.cq-weekly-report Apr. 1, 1960, 514: 2'
     tags: [name:mcnamara-patrick-v, name:williams-g-mennen, state:mi]
   - id: cal.1960-01-08.elections-1960-26
     when: By Jan. 8
@@ -12913,56 +13159,104 @@ entries:
     date: '1960-01-08'
     thread: elections-1960
     also: [congress]
-    c: 'Minnesota: the Democratic nomination turns on Humphrey''s national campaign; his second term expires this year, and the DFL convention is expected to make no Senate endorsement until after the national convention. If he wins no place on the ticket the nomination is his for the asking; if he does, Gov. Freeman would likely seek it, and Rep. John A. Blatnik is talked of.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 49–50. Names: Humphrey, Freeman, Blatnik. Check: the day.'
+    c: 'Minnesota: the Democratic nomination turns on Humphrey''s national campaign; his second term expires this year, and the DFL convention is expected to make no Senate endorsement until after the national convention.{2} If he wins no place on the ticket the nomination is his for the asking; if he does, Gov. Freeman would likely seek it, and Rep. John A. Blatnik is talked of.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 49–50. [[w.cq-weekly-report]], Apr. 1, 1960, 514. Names: Humphrey, Freeman, Blatnik. Check: the day.'
+    src:
+      c: 82e1c345
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 49–50: 2, 3'
+        - 'w.cq-weekly-report Apr. 1, 1960, 514: 3'
     tags: [name:humphrey-hubert-h, name:freeman-orville-l, name:blatnik-john-a, state:mn]
   - id: cal.1960-01-08.elections-1960-28
     when: By Jan. 8
     date: '1960-01-08'
     thread: elections-1960
     also: [congress]
-    c: 'Minnesota Republicans have not settled on a Senate candidate: Rep. Walter H. Judd has rejected talk of it each time, as has Carleton College president Laurence M. Gould; State Treasurer Val Bjornson, beaten by Humphrey in 1954, is another prospect.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 50. Names: Judd, Gould, Bjornson, Humphrey. Check: the day.'
+    c: 'Minnesota Republicans have not settled on a Senate candidate: Rep. Walter H. Judd has rejected talk of it each time, as has Carleton College president Laurence M. Gould; State Treasurer Val Bjornson, beaten by Humphrey in 1954, is another prospect.{1} By Mar. 30 they have still not focused on a candidate.{2}'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 50. [[w.cq-weekly-report]], Apr. 1, 1960, 514. Names: Judd, Gould, Bjornson, Humphrey. Check: the day.'
+    src:
+      c: bb126997
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 50: 1'
+        - 'w.cq-weekly-report Apr. 1, 1960, 514: 2'
     tags: [name:judd-walter-h, name:laurence-m-gould, name:val-bjornson, name:humphrey-hubert-h, state:mn]
   - id: cal.1960-01-08.governors-21
     when: By Jan. 8
     date: '1960-01-08'
     thread: governors
     also: [elections-1960]
-    c: 'Minnesota: Freeman is expected to seek a fourth term unless Humphrey''s Senate seat falls open, when Lt. Gov. Karl F. Rolvaag would probably run for governor. Republican possibles are former state Sen. Elmer L. Anderson, Minneapolis Mayor P. Kenneth Peterson and Bjornson.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 50. Names: Freeman, Humphrey, Rolvaag, Anderson, Peterson, Bjornson. Check: the day.'
+    c: 'Minnesota: Freeman is expected to seek a fourth term unless Humphrey''s Senate seat falls open, when Lt. Gov. Karl F. Rolvaag would probably run for governor.{2} Republican possibles are former state Sen. Elmer L. Anderson, Minneapolis Mayor P. Kenneth Peterson and Bjornson.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 50. [[w.cq-weekly-report]], Apr. 1, 1960, 514. Names: Freeman, Humphrey, Rolvaag, Anderson, Peterson, Bjornson. Check: the day.'
+    src:
+      c: 2e5cdefe
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 50: 2, 3'
+        - 'w.cq-weekly-report Apr. 1, 1960, 514: 2'
     tags: [name:freeman-orville-l, name:humphrey-hubert-h, name:rolvaag-karl-f, name:andersen-elmer-l, name:peterson-p-kenneth, name:val-bjornson, state:mn]
   - id: cal.1960-01-08.elections-1960-29
     when: By Jan. 8
     date: '1960-01-08'
     thread: elections-1960
     also: [congress]
-    c: 'Mississippi: Eastland, 55, is expected to be unopposed for a fourth term.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 50. Names: Eastland. Check: the day.'
+    c: 'Mississippi: Eastland, 55, is expected to be unopposed for a fourth term.{1}'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 50. [[w.cq-weekly-report]], Apr. 1, 1960, 514. Names: Eastland. Check: the day.'
+    src:
+      c: a200e2f3
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 50: 1'
+        - 'w.cq-weekly-report Apr. 1, 1960, 514: 1'
     tags: [name:eastland-james-o, state:ms]
   - id: cal.1960-01-08.governors-22
     when: By Jan. 8
     date: '1960-01-08'
     thread: governors
     also: [elections-1960]
-    c: 'Missouri: Attorney General John M. Dalton seems to have a firm grip on the Democratic nomination to succeed Blair; Republicans, who have elected no governor since 1940, have no major contender.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 50. Names: Dalton, Blair. Check: the day.'
+    c: 'Missouri: Attorney General John M. Dalton seems to have a firm grip on the Democratic nomination to succeed Blair; Republicans, who have elected no governor since 1940, have no major contender.{1}'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 50. [[w.cq-weekly-report]], Apr. 1, 1960, 514. Names: Dalton, Blair. Check: the day.'
+    src:
+      c: 9a614648
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 50: 1'
+        - 'w.cq-weekly-report Apr. 1, 1960, 514: 1'
     tags: [name:dalton-john-m, name:james-t-blair-jr, state:mo]
   - id: cal.1960-01-08.elections-1960-30
     when: By Jan. 8
     date: '1960-01-08'
     thread: elections-1960
     also: [congress]
-    c: 'Montana: Murray, 83, in the Senate since 1934, has announced for another term; John W. Mahan, a former national commander of the Veterans of Foreign Wars, opposes him for the Democratic nomination. State Rep. Sumner Gerard apparently has most of the Republican organization''s support; rancher Wayne Montgomery has also announced.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 50. Names: Murray, Mahan, Gerard, Montgomery. Check: the day.'
-    tags: [name:james-e-murray, name:mahan-john-w, name:gerard-sumner, name:wayne-montgomery, state:mt]
+    c: 'Montana: Murray, 83, in the Senate since 1934, has announced for another term; John W. Mahan, a former national commander of the Veterans of Foreign Wars, opposes him for the Democratic nomination.{2} State Rep. Sumner Gerard apparently has most of the Republican organization''s support; rancher Wayne Montgomery has also announced.{3} By Mar. 30 J. Albert Wilson of Kremlin, a former International Cooperation Administration adviser in Southeast Asia, has also announced; Metcalf is 49, Anderson 54 and Mahan 36.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 50. [[w.cq-weekly-report]], Apr. 1, 1960, 514. Names: Murray, Mahan, Gerard, Montgomery, Wilson, Metcalf, Anderson. Check: the day.'
+    src:
+      c: ab01d126
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 50: 2, 3'
+        - 'w.cq-weekly-report Apr. 1, 1960, 514: 2, 3, 4'
+    tags: [name:james-e-murray, name:mahan-john-w, name:gerard-sumner, name:wayne-montgomery, state:mt, name:j-albert-wilson, name:metcalf-lee-w, name:leroy-h-anderson]
   - id: cal.1960-01-08.governors-23
     when: By Jan. 8
     date: '1960-01-08'
     thread: governors
     also: [elections-1960]
-    c: 'Montana: Aronson has said he will retire from public life when his term ends; state and national Republican leaders urge him to reverse the decision. Other Republican possibles are state chairman Donald G. Nutter, ex-Rep. Wesley A. D''Ewart and ex-Lt. Gov. George M. Gosman; Democrats include Lt. Gov. Paul Cannon, Attorney General Forrest Anderson, Jack Toole and ex-Attorney General Arnold H. Olsen; Rep. Metcalf, also discussed, has indicated he will not run.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 45, 50. Names: Aronson, Nutter, D''Ewart, Gosman, Cannon, Anderson, Toole, Olsen, Metcalf. Check: the day.'
+    c: 'Montana: Aronson has said he will retire from public life when his term ends; state and national Republican leaders urge him to reverse the decision.{2} Other Republican possibles are state chairman Donald G. Nutter, ex-Rep. Wesley A. D''Ewart and ex-Lt. Gov. George M. Gosman; Democrats include Lt. Gov. Paul Cannon, Attorney General Forrest Anderson, Jack Toole and ex-Attorney General Arnold H. Olsen; Rep. Metcalf, also discussed, has indicated he will not run.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 45, 50. [[w.cq-weekly-report]], Apr. 1, 1960, 511. [[w.cq-weekly-report]], Apr. 1, 1960, 515. Names: Aronson, Nutter, D''Ewart, Gosman, Cannon, Anderson, Toole, Olsen, Metcalf. Check: the day.'
+    src:
+      c: 29a6f65f
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 45, 50: 2, 3'
+        - 'w.cq-weekly-report Apr. 1, 1960, 511: 2'
+        - 'w.cq-weekly-report Apr. 1, 1960, 515: 2'
     tags: [name:j-hugo-aronson, name:nutter-donald-g, name:dewart-wesley-a, name:george-m-gosman, name:cannon-paul, name:anderson-forrest-h, name:toole-jack, name:olsen-arnold, name:metcalf-lee-w, state:mt]
     aliases: [cal.1960-01-08.governors-4]
   - id: cal.1960-01-08.elections-1960-31
@@ -12970,40 +13264,78 @@ entries:
     date: '1960-01-08'
     thread: elections-1960
     also: [congress]
-    c: 'Nebraska: Curtis, 54, expects no primary opposition for a second term; his probable opponent is Gov. Ralph G. Brooks, whose 1958 election was a great upset and who has not yet formally decided, after a light stroke early in 1959.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 50. Names: Curtis, Brooks. Check: the day.'
+    c: 'Nebraska: Curtis, 54, expects no primary opposition for a second term;{2} his probable opponent is Gov. Ralph G. Brooks, whose 1958 election was a great upset and who has not yet formally decided, after a light stroke early in 1959.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 50. [[w.cq-weekly-report]], Apr. 1, 1960, 515. [[w.cq-weekly-report]], Apr. 1, 1960, 533. Check: CQ''s supplement gives Curtis as 55 (Apr. 1, 1960, 515). Names: Curtis, Brooks. Check: the day.'
+    src:
+      c: 6b84af86
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 50: 2, 3'
+        - 'w.cq-weekly-report Apr. 1, 1960, 515: 2, 3'
+        - 'w.cq-weekly-report Apr. 1, 1960, 533: 2'
     tags: [name:curtis-carl-t, name:ralph-g-brooks, state:ne]
   - id: cal.1960-01-08.governors-24
     when: By Jan. 8
     date: '1960-01-08'
     thread: governors
     also: [elections-1960]
-    c: 'Nebraska: if Brooks runs for the Senate, his executive assistant Robert B. Conrad is a likely Democratic candidate for governor; Frank B. Morrison has already put in a bid. State Sen. John Cooper has announced as a Republican; ex-Govs. Victor E. Anderson and Val Peterson, now Ambassador to Denmark, and Interior Secretary Fred A. Seaton are considered possible.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 50. Names: Brooks, Conrad, Morrison, Cooper, Anderson, Peterson, Seaton. Check: the day.'
+    c: 'Nebraska: if Brooks runs for the Senate, his executive assistant Robert B. Conrad is a likely Democratic candidate for governor; Frank B. Morrison has already put in a bid. State Sen. John Cooper has announced as a Republican;{2} ex-Govs. Victor E. Anderson and Val Peterson, now Ambassador to Denmark, and Interior Secretary Fred A. Seaton are considered possible.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 50. [[w.cq-weekly-report]], Apr. 1, 1960, 515. Names: Brooks, Conrad, Morrison, Cooper, Anderson, Peterson, Seaton. Check: the day.'
+    src:
+      c: 57621f0f
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 50: 2, 3'
+        - 'w.cq-weekly-report Apr. 1, 1960, 515: 2'
     tags: [name:ralph-g-brooks, name:conrad-robert-b, name:morrison-frank-b, name:john-cooper, name:victor-e-anderson, name:peterson-val, name:seaton-fred-a, state:ne]
   - id: cal.1960-01-08.elections-1960-32
     when: By Jan. 8
     date: '1960-01-08'
     thread: elections-1960
     also: [congress]
-    c: 'New Hampshire: Bridges, 61, means to seek a fifth term, with only nominal primary opposition from Albert Levitt, a former federal judge; the Democrats have no prospects against him and concede an uphill struggle.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 50. Names: Bridges, Levitt. Check: the day.'
+    c: 'New Hampshire: Bridges, 61, means to seek a fifth term, with only nominal primary opposition from Albert Levitt, a former federal judge; the Democrats have no prospects against him and concede an uphill struggle.{1}'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 50. [[w.cq-weekly-report]], Apr. 1, 1960, 515. Names: Bridges, Levitt. Check: the day.'
+    src:
+      c: 3f88d283
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 50: 1'
+        - 'w.cq-weekly-report Apr. 1, 1960, 515: 1'
     tags: [name:bridges-henry-s, name:albert-levitt, state:nh]
   - id: cal.1960-01-08.governors-25
     when: By Jan. 8
     date: '1960-01-08'
     thread: governors
     also: [elections-1960]
-    c: 'New Hampshire: Gov. Wesley Powell is expected to seek a second term; still controversial in his party after beating ex-Gov. Hugh Gregg by 396 votes of more than 79,000 in 1958, he may be forced into another primary fight. National Committeeman Bernard L. Boutin appears the leading Democrat.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 50. Names: Powell, Gregg, Boutin. Check: the day.'
+    c: 'New Hampshire: Gov. Wesley Powell is expected to seek a second term; still controversial in his party after beating ex-Gov. Hugh Gregg by 396 votes of more than 79,000 in 1958, he may be forced into another primary fight.{2} National Committeeman Bernard L. Boutin appears the leading Democrat.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 50. [[w.cq-weekly-report]], Apr. 1, 1960, 515. Names: Powell, Gregg, Boutin. Check: the day.'
+    src:
+      c: 92bd00be
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 50: 2, 3'
+        - 'w.cq-weekly-report Apr. 1, 1960, 515: 2, 3'
     tags: [name:powell-wesley, name:gregg-hugh, name:boutin-bernard-l, state:nh]
   - id: cal.1960-01-08.elections-1960-33
     when: By Jan. 8
     date: '1960-01-08'
     thread: elections-1960
     also: [congress]
-    c: 'New Jersey: Case, 55, is expected to seek a second term but has not announced. His candidacy divides the Republicans between "liberals" and "conservatives," and rival businessmen have organized funds for the primary, where Robert B. Morris, former chief counsel of the Senate Internal Security Subcommittee, is his declared opponent.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 50. Names: Case, Morris. Check: the day.'
+    c: 'New Jersey: Case, 55, is expected to seek a second term but has not announced.{2} His candidacy divides the Republicans between "liberals" and "conservatives," and rival businessmen have organized funds for the primary, where Robert B. Morris, former chief counsel of the Senate Internal Security Subcommittee, is his declared opponent.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 50. [[w.cq-weekly-report]], Apr. 1, 1960, 515. Names: Case, Morris. Check: the day.'
+    src:
+      c: 9aff55b7
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 50: 2, 3'
+        - 'w.cq-weekly-report Apr. 1, 1960, 515: 3'
     tags: [name:case-clifford-p, name:robert-b-morris, state:nj]
   - id: cal.1960-01-08.elections-1960-34
     when: By Jan. 8
@@ -13018,16 +13350,32 @@ entries:
     date: '1960-01-08'
     thread: elections-1960
     also: [congress]
-    c: 'New Mexico: Clinton Anderson, 64, is expected to seek a third term barring ill health, with no primary opposition; the one announced Republican is Joe Rendon of Albuquerque.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 50. Names: Anderson, Rendon. Check: the day.'
+    c: 'New Mexico: Clinton Anderson, 64, is expected to seek a third term barring ill health, with no primary opposition;{2} the one announced Republican is Joe Rendon of Albuquerque.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 50. [[w.cq-weekly-report]], Apr. 1, 1960, 515. Names: Anderson, Rendon. Check: the day.'
+    src:
+      c: c0cc88ae
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 50: 2, 3'
+        - 'w.cq-weekly-report Apr. 1, 1960, 515: 2'
     tags: [name:anderson-clinton-p, name:joe-rendon, state:nm]
   - id: cal.1960-01-08.governors-26
     when: By Jan. 8
     date: '1960-01-08'
     thread: governors
     also: [elections-1960]
-    c: 'New Mexico: Gov. Burroughs is expected to seek a second term against strong opposition, long at odds with organized labor and the faction of Sen. Chavez. Joseph A. Bursey, second to him in the 1958 primary, runs again for the Democratic nomination; Lt. Gov. Ed V. Mead may; oil man and ex-convict LaMarr Bailey says he is after it.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 51. Names: Burroughs, Chavez, Bursey, Mead, Bailey. Check: the day.'
+    c: 'New Mexico: Gov. Burroughs is expected to seek a second term against strong opposition, long at odds with organized labor and the faction of Sen. Chavez. Joseph A. Bursey, second to him in the 1958 primary, runs again for the Democratic nomination;{2} Lt. Gov. Ed V. Mead may; oil man and ex-convict LaMarr Bailey says he is after it.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 51. [[w.cq-weekly-report]], Apr. 1, 1960, 515. Names: Burroughs, Chavez, Bursey, Mead, Bailey. Check: the day.'
+    src:
+      c: 330ba5e3
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 51: 2, 3'
+        - 'w.cq-weekly-report Apr. 1, 1960, 515: 2'
     tags: [name:burroughs-john, name:chavez-dennis, name:bursey-joseph-a, name:mead-ed-v, name:lamarr-bailey, state:nm]
   - id: cal.1960-01-08.governors-27
     when: By Jan. 8
@@ -13042,48 +13390,88 @@ entries:
     date: '1960-01-08'
     thread: elections-1960
     also: [congress]
-    c: 'North Carolina: Sen. B. Everett Jordan, 63, elected in 1958 to finish W. Kerr Scott''s term, runs for a first full term, with no organized opposition in sight.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 51. Names: Jordan. Check: the day.'
+    c: 'North Carolina: Sen. B. Everett Jordan, 63, elected in 1958 to finish W. Kerr Scott''s term, runs for a first full term, with no organized opposition in sight.{1}'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 51. [[w.cq-weekly-report]], Apr. 1, 1960, 515. Names: Jordan. Check: the day.'
+    src:
+      c: 44f3b322
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 51: 1'
+        - 'w.cq-weekly-report Apr. 1, 1960, 515: 1'
     tags: [name:jordan-benjamin-e, state:nc]
   - id: cal.1960-01-08.governors-28
     when: By Jan. 8
     date: '1960-01-08'
     thread: governors
     also: [elections-1960]
-    c: 'North Carolina: three Democrats are in the race to succeed Gov. Hodges, ex-state Sen. Terry Sanford, campaign manager for the late Sen. Scott, House Speaker Addison Hewlett and National Committeeman John Larkins; a fourth is said to be considering it, and State Treasurer Edmund Gill is reported interested.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 51. Names: Hodges, Sanford, Hewlett, Larkins, Gill. Check: the day.'
+    c: 'North Carolina: three Democrats are in the race to succeed Gov. Hodges, ex-state Sen. Terry Sanford, campaign manager for the late Sen. Scott, House Speaker Addison Hewlett and National Committeeman John Larkins;{2} a fourth is said to be considering it, and State Treasurer Edmund Gill is reported interested.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 51. [[w.cq-weekly-report]], Apr. 1, 1960, 515. Names: Hodges, Sanford, Hewlett, Larkins, Gill. Check: the day.'
+    src:
+      c: e664841e
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 51: 2, 3'
+        - 'w.cq-weekly-report Apr. 1, 1960, 515: 2'
     tags: [name:hodges-luther-h, name:sanford-terry, name:addison-hewlett, name:larkins-john-d-jr, name:edmund-gill, state:nc]
   - id: cal.1960-01-08.elections-1960-37
     when: By Jan. 8
     date: '1960-01-08'
     thread: elections-1960
     also: [congress]
-    c: 'North Dakota: Brunsdale, the interim Senator, has said he will not run in the June 28 special election for the 4 1/2 years left of Langer''s term; Gov. John E. Davis is the Republican favorite.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 51. Names: Brunsdale, Davis, Langer. Check: the day.'
+    c: 'North Dakota: Brunsdale, the interim Senator, has said he will not run in the June 28 special election for the 4 1/2 years left of Langer''s term;{2} Gov. John E. Davis is the Republican favorite.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 51. [[w.cq-weekly-report]], Apr. 1, 1960, 515. Names: Brunsdale, Davis, Langer. Check: the day.'
+    src:
+      c: e62c8ce4
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 51: 2, 3'
+        - 'w.cq-weekly-report Apr. 1, 1960, 515: 2'
     tags: [name:c-norman-brunsdale, name:davis-john-e, name:langer-william-l, state:nd]
   - id: cal.1960-01-08.elections-1960-38
     when: By Jan. 8
     date: '1960-01-08'
     thread: elections-1960
     also: [congress]
-    c: 'North Dakota: Democratic and Nonpartisan League committees seek agreement on one candidate, there being no primary before the special election; the favorites appear to be Rep. Quentin N. Burdick, of the NPL, and Raymond G. Vendsel, of the regular Democrats.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 51. Names: Burdick, Vendsel. Check: the day.'
+    c: 'North Dakota: Democratic and Nonpartisan League committees seek agreement on one candidate, there being no primary before the special election; the favorites appear to be Rep. Quentin N. Burdick, of the NPL, and Raymond G. Vendsel, of the regular Democrats.{1}'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 51. [[w.cq-weekly-report]], Apr. 1, 1960, 515. Names: Burdick, Vendsel. Check: the day.'
+    src:
+      c: 2e8bf333
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 51: 1'
+        - 'w.cq-weekly-report Apr. 1, 1960, 515: 1'
     tags: [name:burdick-quentin-n, name:raymond-g-vendsel, state:nd]
   - id: cal.1960-01-08.governors-29
     when: By Jan. 8
     date: '1960-01-08'
     thread: governors
     also: [elections-1960]
-    c: 'North Dakota: if Davis runs for the Senate, Lt. Gov. C. P. Dahl is likely to seek the Republican nomination for governor; John F. Lord, the Democrats'' 1958 candidate, may run again, and Fargo Mayor Herschel Lashkowitz is mentioned for governor or Senator.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 51. Names: Davis, Dahl, Lord, Lashkowitz. Check: the day.'
+    c: 'North Dakota: if Davis runs for the Senate, Lt. Gov. C. P. Dahl is likely to seek the Republican nomination for governor;{2} John F. Lord, the Democrats'' 1958 candidate, may run again, and Fargo Mayor Herschel Lashkowitz is mentioned for governor or Senator.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 51. [[w.cq-weekly-report]], Apr. 1, 1960, 515. [[w.cq-weekly-report]], Apr. 1, 1960, 517. Names: Davis, Dahl, Lord, Lashkowitz. Check: the day.'
+    src:
+      c: 1eff0119
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 51: 2, 3'
+        - 'w.cq-weekly-report Apr. 1, 1960, 515: 2'
+        - 'w.cq-weekly-report Apr. 1, 1960, 517: 2'
     tags: [name:davis-john-e, name:dahl-clarence-p, name:john-f-lord, name:herschel-lashkowitz, state:nd]
   - id: cal.1960-01-08.elections-1960-39
     when: By Jan. 8
     date: '1960-01-08'
     thread: elections-1960
     also: [congress]
-    c: 'Oklahoma: Kerr, 63, has no opposition in sight in his expected bid for a third Senate term.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 51. Names: Kerr. Check: the day.'
+    c: 'Oklahoma: Kerr, 63, has no opposition in sight in his expected bid for a third Senate term.{1}'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 51. [[w.cq-weekly-report]], Apr. 1, 1960, 517. Names: Kerr. Check: the day.'
+    src:
+      c: 591b548c
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 51: 1'
+        - 'w.cq-weekly-report Apr. 1, 1960, 517: 1'
     tags: [name:kerr-robert-s, state:ok]
   - id: cal.1960-01-08.elections-1960-40
     when: By Jan. 8
@@ -13106,120 +13494,221 @@ entries:
     date: '1960-01-08'
     thread: elections-1960
     also: [congress]
-    c: 'Rhode Island: Green, 92, the oldest man ever to serve in Congress, has not said whether he will seek a fifth term; if he steps aside, Reps. John E. Fogarty or Aime J. Forand or ex-Gov. Dennis J. Roberts might seek the Democratic nomination.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 51. Names: Green, Fogarty, Forand, Roberts. Check: the day.'
+    c: 'Rhode Island: Green, 92, the oldest man ever to serve in Congress, has not said whether he will seek a fifth term;{2} if he steps aside, Reps. John E. Fogarty or Aime J. Forand or ex-Gov. Dennis J. Roberts might seek the Democratic nomination.{3} By Mar. 30 Fogarty is held the most likely nominee, if he decides to run.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 51. [[w.cq-weekly-report]], Apr. 1, 1960, 517. Names: Green, Fogarty, Forand, Roberts. Check: the day.'
+    src:
+      c: 157bf78f
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 51: 2, 3'
+        - 'w.cq-weekly-report Apr. 1, 1960, 517: 3, 4'
     tags: [name:green-theodore-f, name:fogarty-john-e, name:forand-aime-j, name:dennis-j-roberts, state:ri]
   - id: cal.1960-01-08.elections-1960-43
     when: By Jan. 8
     date: '1960-01-08'
     thread: elections-1960
     also: [congress]
-    c: Rhode Island Republicans apparently have their Senate candidate in Raoul Archambault Jr., who left the Budget Bureau in December to campaign and has pledges from the State's top Republicans.
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 51. Names: Archambault. Check: the day.'
+    c: Rhode Island Republicans apparently have their Senate candidate in Raoul Archambault Jr., who left the Budget Bureau in December to campaign and has pledges from the State's top Republicans.{1}
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 51. [[w.cq-weekly-report]], Apr. 1, 1960, 517. Names: Archambault. Check: the day.'
+    src:
+      c: a9d4fe68
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 51: 1'
+        - 'w.cq-weekly-report Apr. 1, 1960, 517: 1'
     tags: [name:archambault-raoul-jr, state:ri]
   - id: cal.1960-01-08.governors-30
     when: By Jan. 8
     date: '1960-01-08'
     thread: governors
     also: [elections-1960]
-    c: 'Rhode Island: Gov. Del Sesto means to run for a second term, probably unopposed in his primary; Lt. Gov. John A. Notte Jr. has announced for the Democrats, and Roberts is possible if there is no Senate vacancy.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 51. Names: Del Sesto, Notte, Roberts. Check: the day.'
+    c: 'Rhode Island: Gov. Del Sesto means to run for a second term, probably unopposed in his primary; Lt. Gov. John A. Notte Jr. has announced for the Democrats, and Roberts is possible if there is no Senate vacancy.{1}'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 51. [[w.cq-weekly-report]], Apr. 1, 1960, 517. Names: Del Sesto, Notte, Roberts. Check: the day.'
+    src:
+      c: 9cd1ba98
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 51: 1'
+        - 'w.cq-weekly-report Apr. 1, 1960, 517: 1'
     tags: [name:del-sesto-christopher, name:notte-john-a-jr, name:dennis-j-roberts, state:ri]
   - id: cal.1960-01-08.elections-1960-44
     when: By Jan. 8
     date: '1960-01-08'
     thread: elections-1960
     also: [congress]
-    c: 'South Carolina: Thurmond, 57, is expected to meet no serious opposition in primary or general election.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 51. Names: Thurmond. Check: the day.'
+    c: 'South Carolina: Thurmond, 57, is expected to meet no serious opposition in primary or general election.{1}'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 51. [[w.cq-weekly-report]], Apr. 1, 1960, 517. Names: Thurmond. Check: the day.'
+    src:
+      c: 405b1cb7
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 51: 1'
+        - 'w.cq-weekly-report Apr. 1, 1960, 517: 1'
     tags: [name:thurmond-strom, state:sc]
   - id: cal.1960-01-08.elections-1960-45
     when: By Jan. 8
     date: '1960-01-08'
     thread: elections-1960
     also: [congress]
-    c: 'South Dakota: Mundt, 59, is an unannounced but hard-running candidate for a third term, with no primary opposition expected; Rep. McGovern now seems to have the inside track to oppose him, ahead of Kenneth Holum, the 1956 candidate.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 51. Names: Mundt, McGovern, Holum. Check: the day.'
+    c: 'South Dakota: Mundt, 59, is an unannounced but hard-running candidate for a third term, with no primary opposition expected;{2} Rep. McGovern now seems to have the inside track to oppose him, ahead of Kenneth Holum, the 1956 candidate.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 51. [[w.cq-weekly-report]], Apr. 1, 1960, 517. Names: Mundt, McGovern, Holum. Check: the day.'
+    src:
+      c: dc02aee4
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 51: 2, 3'
+        - 'w.cq-weekly-report Apr. 1, 1960, 517: 2'
     tags: [name:mundt-karl-e, name:mcgovern-george, name:holum-kenneth, state:sd]
   - id: cal.1960-01-08.governors-31
     when: By Jan. 8
     date: '1960-01-08'
     thread: governors
     also: [elections-1960]
-    c: 'South Dakota: Gov. Herseth will run for a second term; House Speaker Archie Gubbrud appears the Republican favorite.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 51. Names: Herseth, Gubbrud. Check: the day.'
+    c: 'South Dakota: Gov. Herseth will run for a second term; House Speaker Archie Gubbrud appears the Republican favorite.{1}'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 51. [[w.cq-weekly-report]], Apr. 1, 1960, 517. Names: Herseth, Gubbrud. Check: the day.'
+    src:
+      c: 16b46331
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 51: 1'
+        - 'w.cq-weekly-report Apr. 1, 1960, 517: 1'
     tags: [name:herseth-ralph, name:gubbrud-archie, state:sd]
   - id: cal.1960-01-08.elections-1960-46
     when: By Jan. 8
     date: '1960-01-08'
     thread: elections-1960
     also: [congress]
-    c: 'Tennessee: Kefauver, 56, means to run for a third term; no one has announced against him, but there is much talk of ex-Gov. Frank G. Clement and Circuit Judge Andrew W. Taylor. Kefauver, thought shaky after 1956, is reported to have mended fences on an exhaustive tour and may escape the hard primary once expected.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 51–52. Names: Kefauver, Clement, Taylor. Check: the day.'
+    c: 'Tennessee: Kefauver, 56, means to run for a third term;{2} no one has announced against him, but there is much talk of ex-Gov. Frank G. Clement and Circuit Judge Andrew W. Taylor.{4} Kefauver, thought shaky after 1956, is reported to have mended fences on an exhaustive tour and may escape the hard primary once expected.{5}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '3'
+      '5': '3'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 51–52. [[w.cq-weekly-report]], Apr. 1, 1960, 517. Check: the supplement gives Circuit Judge Andrew T. (Tip) Taylor of Jackson (Apr. 1, 1960, 517). Names: Kefauver, Clement, Taylor. Check: the day.'
+    src:
+      c: ed87dbcd
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 51–52: 2, 4, 5'
+        - 'w.cq-weekly-report Apr. 1, 1960, 517: 2, 4'
     tags: [name:kefauver-estes, name:clement-frank-g, name:andrew-w-taylor, state:tn]
   - id: cal.1960-01-08.elections-1960-47
     when: By Jan. 8
     date: '1960-01-08'
     thread: elections-1960
     also: [congress]
-    c: 'Texas: Johnson, 51, campaigned through the State during the recess for a third term; a new law would let him stand in November for both the Senate and the Presidency, and his renomination seems assured.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 52. Names: Johnson. Check: the day.'
+    c: 'Texas: Johnson, 51, campaigned through the State during the recess for a third term; a new law would let him stand in November for both the Senate and the Presidency, and his renomination seems assured.{1}'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 52. [[w.cq-weekly-report]], Apr. 1, 1960, 517. Names: Johnson. Check: the day.'
+    src:
+      c: 656006b3
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 52: 1'
+        - 'w.cq-weekly-report Apr. 1, 1960, 517: 1'
     tags: [name:johnson-lyndon-b, state:tx]
   - id: cal.1960-01-08.governors-32
     when: By Jan. 8
     date: '1960-01-08'
     thread: governors
     also: [elections-1960]
-    c: 'Texas: Gov. Price Daniel is expected to seek a third term but has not announced; Attorney General Will Wilson has been discussed as a rival in the Democratic primary.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 52. Names: Daniel, Wilson. Check: the day.'
+    c: 'Texas: Gov. Price Daniel is expected to seek a third term but has not announced;{2} Attorney General Will Wilson has been discussed as a rival in the Democratic primary.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 52. [[w.cq-weekly-report]], Apr. 1, 1960, 517. Names: Daniel, Wilson. Check: the day.'
+    src:
+      c: 239bfc54
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 52: 2, 3'
+        - 'w.cq-weekly-report Apr. 1, 1960, 517: 2'
     tags: [name:daniel-price, name:wilson-will-r, state:tx]
   - id: cal.1960-01-08.governors-33
     when: By Jan. 8
     date: '1960-01-08'
     thread: governors
     also: [elections-1960]
-    c: 'Utah: Gov. George D. Clyde is expected to seek a second term. J. Bracken Lee, whom he beat in the 1956 primary, now mayor of Salt Lake City, may run, though most observers think he would rather try for the Senate in 1962.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 52. Names: Clyde, Lee. Check: the day.'
+    c: 'Utah: Gov. George D. Clyde is expected to seek a second term.{2} J. Bracken Lee, whom he beat in the 1956 primary, now mayor of Salt Lake City, may run, though most observers think he would rather try for the Senate in 1962.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 52. [[w.cq-weekly-report]], Apr. 1, 1960, 517. Names: Clyde, Lee. Check: the day.'
+    src:
+      c: 04f3ed87
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 52: 2, 3'
+        - 'w.cq-weekly-report Apr. 1, 1960, 517: 2'
     tags: [name:clyde-george-d, name:lee-j-bracken, state:ut]
   - id: cal.1960-01-08.governors-34
     when: By Jan. 8
     date: '1960-01-08'
     thread: governors
     also: [elections-1960]
-    c: 'Utah Democrats: Mayor William Barlocker of St. George has announced; House Speaker Sheldon Brewster is touring the State, undeclared; attorney Ira Huggins, state Rep. Frank Browning and state Sen. Alonzo F. Hopkin are also mentioned.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 52. Names: Barlocker, Brewster, Huggins, Browning, Hopkin. Check: the day.'
+    c: 'Utah Democrats: Mayor William Barlocker of St. George has announced;{2} House Speaker Sheldon Brewster is touring the State, undeclared; attorney Ira Huggins, state Rep. Frank Browning and state Sen. Alonzo F. Hopkin are also mentioned.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 52. [[w.cq-weekly-report]], Apr. 1, 1960, 517. Names: Barlocker, Brewster, Huggins, Browning, Hopkin. Check: the day.'
+    src:
+      c: 7ced405a
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 52: 2, 3'
+        - 'w.cq-weekly-report Apr. 1, 1960, 517: 2'
     tags: [name:barlocker-william-a, name:sheldon-brewster, name:huggins-ira-a, name:frank-browning, name:alonzo-f-hopkin, state:ut]
   - id: cal.1960-01-08.governors-35
     when: By Jan. 8
     date: '1960-01-08'
     thread: governors
     also: [elections-1960]
-    c: 'Vermont: interest centers on the one House seat, which Republicans are anxious to win back from Meyer, the first Democrat to hold it in 106 years (1958). Gov. Stafford may run for it instead of a second term, announcing only after the 1960 legislature; then Lt. Gov. Robert S. Babcock would be in line for the Republican nomination for governor.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 52. Names: Meyer, Stafford, Babcock. Check: the day.'
+    c: 'Vermont: interest centers on the one House seat, which Republicans are anxious to win back from Meyer, the first Democrat to hold it in 106 years (1958).{2} Gov. Stafford may run for it instead of a second term, announcing only after the 1960 legislature; then Lt. Gov. Robert S. Babcock would be in line for the Republican nomination for governor.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 52. [[w.cq-weekly-report]], Apr. 1, 1960, 517. Names: Meyer, Stafford, Babcock. Check: the day.'
+    src:
+      c: 0f52e8b4
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 52: 2, 3'
+        - 'w.cq-weekly-report Apr. 1, 1960, 517: 2'
     tags: [name:william-h-meyer, name:stafford-robert-t, name:babcock-robert-s, state:vt]
   - id: cal.1960-01-08.governors-36
     when: By Jan. 8
     date: '1960-01-08'
     thread: governors
     also: [elections-1960]
-    c: Vermont Democrats wait on Stafford; their possibles for governor include Bernard J. Leddy, who ran him close in 1958, and state Sen. Russell Niquette.
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 52. Names: Stafford, Leddy, Niquette. Check: the day.'
+    c: Vermont Democrats wait on Stafford;{2} their possibles for governor include Bernard J. Leddy, who ran him close in 1958, and state Sen. Russell Niquette.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 52. [[w.cq-weekly-report]], Apr. 1, 1960, 517. Names: Stafford, Leddy, Niquette. Check: the day.'
+    src:
+      c: 6d69bad1
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 52: 2, 3'
+        - 'w.cq-weekly-report Apr. 1, 1960, 517: 3'
     tags: [name:stafford-robert-t, name:bernard-j-leddy, name:niquette-russell-f, state:vt]
   - id: cal.1960-01-08.elections-1960-48
     when: By Jan. 8
     date: '1960-01-08'
     thread: elections-1960
     also: [congress]
-    c: 'Virginia: A. Willis Robertson, 71, has announced for another term, with no opposition in sight.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 52. Names: Robertson. Check: the day.'
+    c: 'Virginia: A. Willis Robertson, 71, has announced for another term, with no opposition in sight.{1}'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 52. [[w.cq-weekly-report]], Apr. 1, 1960, 518. Check: CQ''s supplement gives Robertson as 72 (Apr. 1, 1960, 518). Names: Robertson. Check: the day.'
+    src:
+      c: b850b8f1
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 52: 1'
+        - 'w.cq-weekly-report Apr. 1, 1960, 518: 1'
     tags: [name:robertson-absalom-w, state:va]
   - id: cal.1960-01-08.governors-37
     when: By Jan. 8
     date: '1960-01-08'
     thread: governors
     also: [elections-1960]
-    c: 'Washington: Rosellini appears to have a clear path to renomination; Superintendent of Public Instruction Lloyd J. Andrews leads for the Republicans, with Chuck Carroll, Zeke Clark and Terry Woodall mentioned.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 52. Names: Rosellini, Andrews, Carroll, Clark, Woodall. Check: the day.'
+    c: 'Washington: Rosellini appears to have a clear path to renomination; Superintendent of Public Instruction Lloyd J. Andrews leads for the Republicans, with Chuck Carroll, Zeke Clark and Terry Woodall mentioned.{1}'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 52. [[w.cq-weekly-report]], Apr. 1, 1960, 518. Names: Rosellini, Andrews, Carroll, Clark, Woodall. Check: the day.'
+    src:
+      c: 51d635cd
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 52: 1'
+        - 'w.cq-weekly-report Apr. 1, 1960, 518: 1'
     tags: [name:rosellini-albert-d, name:andrews-lloyd-j, name:chuck-carroll, name:zeke-clark, name:terry-woodall, state:wa]
   - id: cal.1960-01-08.elections-1960-49
     when: By Jan. 8
@@ -13230,20 +13719,29 @@ entries:
     cut_from:
       '2': '1'
       '3': '1'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 52. [[w.cq-weekly-report]], Feb. 5, 1960, 193. Names: Randolph, Underwood. Check: the day.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 52. [[w.cq-weekly-report]], Feb. 5, 1960, 193. [[w.cq-weekly-report]], Apr. 1, 1960, 518. Check: CQ''s supplement gives Randolph as 58 (Apr. 1, 1960, 518). Names: Randolph, Underwood. Check: the day.'
     src:
       c: 47f386a0
       rows:
         - 'w.cq-weekly-report Jan. 8, 1960, 52: 2, 3'
         - 'w.cq-weekly-report Feb. 5, 1960, 193: 2'
+        - 'w.cq-weekly-report Apr. 1, 1960, 518: 2'
     tags: [name:randolph-jennings, name:underwood-cecil-h, state:wv]
   - id: cal.1960-01-08.governors-38
     when: By Jan. 8
     date: '1960-01-08'
     thread: governors
     also: [elections-1960]
-    c: 'West Virginia: four Democrats have filed for governor, Attorney General W. W. Barron, House Speaker Harry R. Pauley, state chairman Hulett C. Smith and State Treasurer Orel Skeen; Senate President Ralph Bean is reportedly considering it.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 52. Names: Barron, Pauley, Smith, Skeen, Bean. Check: the day.'
+    c: 'West Virginia: four Democrats have filed for governor, Attorney General W. W. Barron, House Speaker Harry R. Pauley, state chairman Hulett C. Smith and State Treasurer Orel Skeen;{2} Senate President Ralph Bean is reportedly considering it.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 52. [[w.cq-weekly-report]], Apr. 1, 1960, 518. Names: Barron, Pauley, Smith, Skeen, Bean. Check: the day.'
+    src:
+      c: ea844768
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 52: 2, 3'
+        - 'w.cq-weekly-report Apr. 1, 1960, 518: 2'
     tags: [name:barron-w-w, name:harry-r-pauley, name:smith-hulett-c, name:orel-skeen, name:ralph-bean, state:wv]
   - id: cal.1960-01-08.governors-39
     when: By Jan. 8
@@ -13258,25 +13756,46 @@ entries:
     date: '1960-01-08'
     thread: governors
     also: [elections-1960]
-    c: 'Wisconsin: Gov. Nelson means to run for a second term; businessman Philip G. Kuehn, a former state Republican chairman, is expected to seek the nomination against him, and ex-Rep. Glenn R. Davis, Sen. Wiley and ex-Gov. Vernon W. Thomson have been mentioned.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 52. Names: Nelson, Kuehn, Davis, Wiley, Thomson. Check: the day.'
+    c: 'Wisconsin: Gov. Nelson means to run for a second term;{2} businessman Philip G. Kuehn, a former state Republican chairman, is expected to seek the nomination against him, and ex-Rep. Glenn R. Davis, Sen. Wiley and ex-Gov. Vernon W. Thomson have been mentioned.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 52. [[w.cq-weekly-report]], Apr. 1, 1960, 518. Names: Nelson, Kuehn, Davis, Wiley, Thomson. Check: the day.'
+    src:
+      c: f6aa04bd
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 52: 2, 3'
+        - 'w.cq-weekly-report Apr. 1, 1960, 518: 2, 3'
     tags: [name:nelson-gaylord-a, name:kuehn-philip-g, name:davis-glenn-r, name:wiley-alexander, name:thomson-vernon-w, state:wi]
   - id: cal.1960-01-08.elections-1960-50
     when: By Jan. 8
     date: '1960-01-08'
     thread: elections-1960
     also: [congress]
-    c: 'Wyoming: O''Mahoney, 75, is a doubtful candidate, having neither declared nor withdrawn his 1954 word that this would be his last term; he is reported recovering from his June 1959 stroke but not at full strength. Hepburn T. Armstrong has declared for the seat.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 52. Names: O''Mahoney, Armstrong. Check: the day.'
+    c: 'Wyoming: O''Mahoney, 75, is a doubtful candidate, having neither declared nor withdrawn his 1954 word that this would be his last term; he is reported recovering from his June 1959 stroke but not at full strength.{2} Hepburn T. Armstrong has declared for the seat.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 52. [[w.cq-weekly-report]], Apr. 1, 1960, 518. Names: O''Mahoney, Armstrong. Check: the day.'
+    src:
+      c: 9b93f95d
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 52: 2, 3'
+        - 'w.cq-weekly-report Apr. 1, 1960, 518: 2'
     tags: [name:omahoney-joseph-c, name:hepburn-t-armstrong, state:wy]
   - id: cal.1960-01-08.elections-1960-51
     when: By Jan. 8
     date: '1960-01-08'
     thread: elections-1960
     also: [congress]
-    c: 'Wyoming: if O''Mahoney retires, Democrats who might enter include Raymond B. Whitaker, state school superintendent Velma Linford and Secretary of State Jack R. Gage.'
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 52. Names: O''Mahoney, Whitaker, Linford, Gage. Check: the day.'
-    tags: [name:omahoney-joseph-c, name:raymond-b-whitaker, name:velma-linford, name:gage-jack-r, state:wy]
+    c: 'Wyoming: if O''Mahoney retires, Democrats who might enter include Raymond B. Whitaker, state school superintendent Velma Linford and Secretary of State Jack R. Gage.{1} By Mar. 30 Governor J. J. Hickey is another possible; Hepburn T. Armstrong of Lander, a wealthy uranium mine operator, has announced that he will seek the seat if O''Mahoney retires.{2}'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 52. [[w.cq-weekly-report]], Apr. 1, 1960, 518. Names: O''Mahoney, Whitaker, Linford, Gage, Hickey, Armstrong. Check: the day.'
+    src:
+      c: c35e4f0b
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 52: 1'
+        - 'w.cq-weekly-report Apr. 1, 1960, 518: 1, 2'
+    tags: [name:omahoney-joseph-c, name:raymond-b-whitaker, name:velma-linford, name:gage-jack-r, state:wy, name:hickey-john-j, name:hepburn-t-armstrong]
   - id: cal.1960-01-08.elections-1960-52
     when: By Jan. 8
     date: '1960-01-08'
@@ -17810,8 +18329,16 @@ entries:
     date: '1960-01-11'
     thread: congress
     also: [elections-1960]
-    c: Senator Theodore Green, 92, says he will not run again in 1960, not feeling "well enough" for a fifth term; Green is the third Senator to announce retirement. Twelve Republican Representatives and one Democrat have announced theirs.
-    n: '[[w.cq-weekly-report]], Jan. 15, 1960, 92. Names: Green.'
+    c: Senator Theodore Green, 92, says he will not run again in 1960, not feeling "well enough" for a fifth term;{2} Green is the third Senator to announce retirement. Twelve Republican Representatives and one Democrat have announced theirs.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Jan. 15, 1960, 92. [[w.cq-weekly-report]], Apr. 1, 1960, 517. Names: Green.'
+    src:
+      c: 2aa7fd1d
+      rows:
+        - 'w.cq-weekly-report Jan. 15, 1960, 92: 2, 3'
+        - 'w.cq-weekly-report Apr. 1, 1960, 517: 2'
     tags: [name:green-theodore-f, state:ri]
   - id: cal.1960-01-11.labor-9
     when: Jan. 11
@@ -31677,6 +32204,13 @@ entries:
     c: 'Lobbying registrations filed: the Apache Tribe of the Mescalero Reservation for its claim to Fort Stanton, N.M.; J. Taylor Soop for the Electrical Workers, on rail workers; O. R. Lundborg for the Order of Railroad Conductors and Brakemen, on carrier labor law.'
     n: '[[w.cq-weekly-report]], Feb. 19, 1960, 271. Names: Soop, Lundborg.'
     tags: [name:j-taylor-soop, name:o-r-lundborg]
+  - id: cal.1960-01-21.foreign-aid-3
+    when: Jan. 21
+    date: '1960-01-21'
+    thread: foreign-aid
+    c: 'Senator Cooper: "I have stood in favor of every issue connected with foreign aid...against thousands of letters in opposition to foreign aid which have come to me from my own state."'
+    n: '[[w.cq-weekly-report]], Apr. 1, 1960, 533. Names: Cooper.'
+    tags: [name:cooper-john-sherman, state:ky]
   - id: cal.1960-01-22.voting-rights
     when: Jan. 22
     date: '1960-01-22'
@@ -32637,13 +33171,17 @@ entries:
     when: Jan. 22
     date: '1960-01-22'
     thread: congress
-    c: Rep. Barden of North Carolina announces that he will not run again in 1960; speculation follows on a fight for the chairmanship of the House Education and Labor Committee, where Powell, passed over for a subcommittee chairmanship in 1957 and 1959 despite seniority, is next in line.{1} Powell is chairman of the Mines and Mining Subcommittee of the Interior and Insular Affairs Committee.{2}
-    n: '[[w.cq-weekly-report]], Jan. 29, 1960, 140. [[w.cq-weekly-report]], Jan. 29, 1960, 169. Names: Barden, Powell.'
+    c: Rep. Barden of North Carolina announces that he will not run again in 1960;{3} speculation follows on a fight for the chairmanship of the House Education and Labor Committee, where Powell, passed over for a subcommittee chairmanship in 1957 and 1959 despite seniority, is next in line.{4} Powell is chairman of the Mines and Mining Subcommittee of the Interior and Insular Affairs Committee.{2}
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: '[[w.cq-weekly-report]], Jan. 29, 1960, 140. [[w.cq-weekly-report]], Jan. 29, 1960, 169. [[w.cq-weekly-report]], Apr. 1, 1960, 527. Names: Barden, Powell.'
     src:
       c: 68c28e2e
       rows:
-        - 'w.cq-weekly-report Jan. 29, 1960, 140: 1'
+        - 'w.cq-weekly-report Jan. 29, 1960, 140: 3, 4'
         - 'w.cq-weekly-report Jan. 29, 1960, 169: 2, date'
+        - 'w.cq-weekly-report Apr. 1, 1960, 527: 3'
     tags: [name:graham-a-barden, name:powell-adam-clayton-jr]
   - id: cal.1960-01-22.taiwan
     when: By Jan. 22
@@ -35438,14 +35976,15 @@ entries:
     date: '1960-01-25'
     thread: elections-1960-primaries
     also: [elections-1960]
-    c: Illinois closes filing for the Presidential and Congressional primaries.
-    n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the closing date listed). [[w.cq-weekly-report]], Mar. 4, 1960, 343. Check: that it took place as announced.'
+    c: Illinois closes filing for the Presidential and Congressional primaries.{1}
+    n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the closing date listed). [[w.cq-weekly-report]], Mar. 4, 1960, 343. [[w.cq-weekly-report]], Apr. 1, 1960, 510. Check: that it took place as announced.'
     src:
       c: a635ebe9
       rows:
-        - 'w.cq-weekly-report Jan. 1, 1960, ii: all'
+        - 'w.cq-weekly-report Jan. 1, 1960, ii: 1'
         - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
         - 'w.cq-weekly-report Mar. 4, 1960, 343: date'
+        - 'w.cq-weekly-report Apr. 1, 1960, 510: 1'
     tags: [state:il]
   - id: cal.1960-01-25.defense
     when: Jan. 25

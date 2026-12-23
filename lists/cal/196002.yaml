@@ -535,14 +535,19 @@ entries:
     when: Feb. 1
     date: '1960-02-01'
     thread: elections-1960
-    c: Texas closes filing for the Congressional primary.{1} No Democrat having entered against Johnson, his renomination for a third Senate term is assured; there may be Republican opposition, but the Democratic nomination is tantamount to election.{2}
-    n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the closing date listed). [[w.cq-weekly-report]], Feb. 12, 1960, 224. Check: that it took place as announced. Names: Johnson.'
+    c: Texas closes filing for the Congressional primary.{1} No Democrat having entered against Johnson, his renomination for a third Senate term is assured;{3} there may be Republican opposition, but the Democratic nomination is tantamount to election.{4}
+    cut_from:
+      '3': '2'
+      '4': '2'
+    n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the closing date listed). [[w.cq-weekly-report]], Feb. 12, 1960, 224. [[w.cq-weekly-report]], Apr. 1, 1960, 510. [[w.cq-weekly-report]], Apr. 1, 1960, 517. Check: that it took place as announced. Names: Johnson.'
     src:
       c: e4f8a9db
       rows:
         - 'w.cq-weekly-report Jan. 1, 1960, ii: 1'
         - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
-        - 'w.cq-weekly-report Feb. 12, 1960, 224: 2'
+        - 'w.cq-weekly-report Feb. 12, 1960, 224: 3, 4'
+        - 'w.cq-weekly-report Apr. 1, 1960, 510: 1'
+        - 'w.cq-weekly-report Apr. 1, 1960, 517: 3'
     tags: [state:tx, name:johnson-lyndon-b]
   - id: cal.1960-02-01.congress
     when: Feb. 1
@@ -3412,14 +3417,15 @@ entries:
     date: '1960-02-03'
     thread: elections-1960-primaries
     also: [elections-1960]
-    c: Ohio closes filing for the Presidential and Congressional primaries.
-    n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the closing date listed). [[w.cq-weekly-report]], Mar. 4, 1960, 345 (the deadline). Check: that it took place as announced.'
+    c: Ohio closes filing for the Presidential and Congressional primaries.{1}
+    n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the closing date listed). [[w.cq-weekly-report]], Mar. 4, 1960, 345 (the deadline). [[w.cq-weekly-report]], Apr. 1, 1960, 510. Check: that it took place as announced.'
     src:
       c: 5bc46328
       rows:
-        - 'w.cq-weekly-report Jan. 1, 1960, ii: all'
+        - 'w.cq-weekly-report Jan. 1, 1960, ii: 1'
         - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
         - 'w.cq-weekly-report Mar. 4, 1960, 345: date'
+        - 'w.cq-weekly-report Apr. 1, 1960, 510: 1'
     tags: [state:oh]
   - id: cal.1960-02-03.latin-america-9
     when: Feb. 3–10
@@ -7102,13 +7108,14 @@ entries:
     thread: elections-1960-primaries
     also: [elections-1960]
     c: West Virginia closes filing for the Presidential and Congressional primaries.{1} Kennedy and Humphrey both enter the Democratic preference poll; no Republican does.{2}
-    n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the closing date listed). [[w.cq-weekly-report]], Mar. 4, 1960, 346 (the deadline). [[w.cq-weekly-report]], Mar. 4, 1960, 346. Check: that it took place as announced.'
+    n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the closing date listed). [[w.cq-weekly-report]], Mar. 4, 1960, 346 (the deadline). [[w.cq-weekly-report]], Mar. 4, 1960, 346. [[w.cq-weekly-report]], Apr. 1, 1960, 510. Check: that it took place as announced.'
     src:
       c: 8a48c83e
       rows:
         - 'w.cq-weekly-report Jan. 1, 1960, ii: 1'
         - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
         - 'w.cq-weekly-report Mar. 4, 1960, 346: 2, date'
+        - 'w.cq-weekly-report Apr. 1, 1960, 510: 1'
     tags: [state:wv]
   - id: cal.1960-02-06.tunisia
     when: Feb. 6
@@ -10382,6 +10389,14 @@ entries:
     thread: trade
     c: House Ways and Means directs the Tariff Commission to find in three months whether shrimp imports cause or threaten serious injury, and what duty would remedy it, shrimp being on the free list; hearing Mar. 16.
     n: '[[w.cq-weekly-report]], Mar. 4, 1960, 369.'
+  - id: cal.1960-02-09.republican-party-congress
+    when: Feb. 9
+    date: '1960-02-09'
+    thread: republican-party-congress
+    also: [elections-1960]
+    c: Miller, chairman of the National Republican Congressional Committee, reiterates the aim to regain the House in 1960; the committee will "select and screen candidates, and see that they have organization and financial support."
+    n: '[[w.cq-weekly-report]], Apr. 1, 1960, 520. Names: Miller.'
+    tags: [name:miller-william-e]
   - id: cal.1960-02-10.cuba
     when: Feb. 10
     date: '1960-02-10'
@@ -11929,8 +11944,13 @@ entries:
     when: Feb. 11
     date: '1960-02-11'
     thread: elections-1960
-    c: Alvin Bentley announces for the Aug. 2 Michigan Republican primary for the Senate, the only Republican announced so far, against Sen. McNamara, running for a second term.
-    n: '[[w.cq-weekly-report]], Feb. 19, 1960, 263. Names: Bentley, McNamara.'
+    c: Alvin Bentley announces for the Aug. 2 Michigan Republican primary for the Senate, the only Republican announced so far, against Sen. McNamara, running for a second term.{1}
+    n: '[[w.cq-weekly-report]], Feb. 19, 1960, 263. [[w.cq-weekly-report]], Apr. 1, 1960, 514. Names: Bentley, McNamara.'
+    src:
+      c: 254c6682
+      rows:
+        - 'w.cq-weekly-report Feb. 19, 1960, 263: 1'
+        - 'w.cq-weekly-report Apr. 1, 1960, 514: 1'
     tags: [name:alvin-m-bentley, name:mcnamara-patrick-v, state:mi, ok:fields-place]
   - id: cal.1960-02-11.elections-1960-nomination
     when: Feb. 11
@@ -12679,7 +12699,7 @@ entries:
     thread: specials
     also: [elections-1960]
     c: New York Democrats choose State Sen. Jacob H. Gilbert, 40, a lawyer, as their candidate for the Mar. 8 special election to the 23rd District seat that Isidore Dollinger left on Dec. 31, 1959.
-    n: '[[w.cq-weekly-report]], Feb. 12, 1960, 224. Names: Gilbert, Dollinger. Check: the day.'
+    n: '[[w.cq-weekly-report]], Feb. 12, 1960, 224. Check: CQ''s supplement gives Dollinger''s resignation as Jan. 1, 1960 (Apr. 1, 1960, 521). Names: Gilbert, Dollinger. Check: the day.'
     tags: [name:gilbert-jacob-h, name:isidore-dollinger, state:ny]
   - id: cal.1960-02-12.elections-1960
     when: By Feb. 12
@@ -17991,13 +18011,17 @@ entries:
     date: '1960-02-18'
     place: vermont
     thread: elections-1960
-    c: Gov. Stafford, 46, says he will enter the Republican primary for Vermont's House seat, against state Representatives Claude Dern and Robert T. Gannett; the winner meets William H. Meyer, in 1958 the first Democrat Vermont sent to the House in more than a century.{1}
-    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 363. [[w.cq-weekly-report]], Mar. 11, 1960, 415 (the announcement). Names: Stafford, Dern, Gannett, Meyer.'
+    c: Gov. Stafford, 46, says he will enter the Republican primary for Vermont's House seat, against state Representatives Claude Dern and Robert T. Gannett;{2} the winner meets William H. Meyer, in 1958 the first Democrat Vermont sent to the House in more than a century.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 363. [[w.cq-weekly-report]], Mar. 11, 1960, 415 (the announcement). [[w.cq-weekly-report]], Apr. 1, 1960, 517. Names: Stafford, Dern, Gannett, Meyer.'
     src:
       c: 7d628655
       rows:
-        - 'w.cq-weekly-report Mar. 4, 1960, 363: 1'
-        - 'w.cq-weekly-report Mar. 11, 1960, 415: 1'
+        - 'w.cq-weekly-report Mar. 4, 1960, 363: 2, 3'
+        - 'w.cq-weekly-report Mar. 11, 1960, 415: 2, 3'
+        - 'w.cq-weekly-report Apr. 1, 1960, 517: 2'
     tags: [name:stafford-robert-t, name:claude-dern, name:robert-t-gannett, name:william-h-meyer, state:vt]
   - id: cal.1960-02-18.consumers-2
     when: Feb. 18
@@ -18627,8 +18651,17 @@ entries:
     when: By Feb. 19
     date: '1960-02-19'
     thread: elections-1960-primaries
-    c: 'CQ corrects its primary calendar: Wisconsin''s Apr. 5 primary is Presidential only, its Congressional primary Sept. 13; Alaska''s Congressional primary Aug. 2; Arkansas July 26, not July 31; Louisiana Aug. 27, not July 27; Illinois Apr. 12 for both. Connecticut''s House candidates are chosen by party conventions (Republicans June 11 and Democrats June 25 for districts, June 6–7 and 17–18 at large), a loser with 20 percent able to force a challenge primary (Republicans July 27, Democrats Aug. 10).'
-    n: '[[w.cq-weekly-report]], Feb. 19, 1960, 264.'
+    c: 'CQ corrects its primary calendar: Wisconsin''s Apr. 5 primary is Presidential only, its Congressional primary Sept. 13; Alaska''s Congressional primary Aug. 2; Arkansas July 26, not July 31;{2} Louisiana Aug. 27, not July 27;{3} Illinois Apr. 12 for both. Connecticut''s House candidates are chosen by party conventions (Republicans June 11 and Democrats June 25 for districts, June 6–7 and 17–18 at large), a loser with 20 percent able to force a challenge primary (Republicans July 27, Democrats Aug. 10).{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '[[w.cq-weekly-report]], Feb. 19, 1960, 264. [[w.cq-weekly-report]], Apr. 1, 1960, 510.'
+    src:
+      c: 28d99e66
+      rows:
+        - 'w.cq-weekly-report Feb. 19, 1960, 264: 2, 3, 4'
+        - 'w.cq-weekly-report Apr. 1, 1960, 510: 3'
     tags: [ok:fields-place]
   - id: cal.1960-02-19.congress
     when: Feb. 19
@@ -19370,8 +19403,13 @@ entries:
     place: washington
     thread: congress
     also: [farm, american-indians, conservation, transportation]
-    c: 'Eisenhower signs five laws: exempting California durum wheat from quotas (P.L. 86-385, S. 623), giving federal land to the Nez Perce Tribe of Idaho (86-386, S. 2379), revising Zion National Park''s boundaries (86-387, S. 713), a San Francisco Bay rail crossing measure (86-388, H.R. 8171) and stabilizing tobacco prices (86-389, H.R. 9664).'
-    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 358. Names: Eisenhower, Kuchel, Engle, Church, Dworshak, Bennett of Utah, Moss, Baldwin, Abbitt.'
+    c: 'Eisenhower signs five laws: exempting California durum wheat from quotas (P.L. 86-385, S. 623), giving federal land to the Nez Perce Tribe of Idaho (86-386, S. 2379), revising Zion National Park''s boundaries (86-387, S. 713), a San Francisco Bay rail crossing measure (86-388, H.R. 8171) and stabilizing tobacco prices (86-389, H.R. 9664).{1}'
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 358. [[w.cq-weekly-report]], Apr. 1, 1960, 536. Names: Eisenhower, Kuchel, Engle, Church, Dworshak, Bennett of Utah, Moss, Baldwin, Abbitt.'
+    src:
+      c: e4844f01
+      rows:
+        - 'w.cq-weekly-report Mar. 4, 1960, 358: 1'
+        - 'w.cq-weekly-report Apr. 1, 1960, 536: 1'
     tags: [name:eisenhower-dwight-d, name:kuchel-thomas-h, name:engle-clair, name:church-frank, name:dworshak-henry-c, name:bennett-wallace-f, name:moss-frank-e, name:baldwin-john-f-jr, name:abbitt-watkins-m]
   - id: cal.1960-02-20.europe-and-the-alliance-2
     when: Feb. 20
@@ -19738,8 +19776,16 @@ entries:
     date: '1960-02-21'
     thread: elections-1960
     also: [congress]
-    c: Rep. Erwin Mitchell of Georgia, 35, one of the few Southerners to oppose substituting the Landrum-Griffin bill in 1959, says he will not run in November, retiring for his health; he hopes to hold office again when recovered.
-    n: '[[w.cq-weekly-report]], Feb. 26, 1960, 321. Names: Mitchell. Check: the place.'
+    c: Rep. Erwin Mitchell of Georgia, 35, one of the few Southerners to oppose substituting the Landrum-Griffin bill in 1959, says he will not run in November, retiring for his health;{2} he hopes to hold office again when recovered.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Feb. 26, 1960, 321. [[w.cq-weekly-report]], Apr. 1, 1960, 527. Names: Mitchell. Check: the place.'
+    src:
+      c: e9154505
+      rows:
+        - 'w.cq-weekly-report Feb. 26, 1960, 321: 2, 3'
+        - 'w.cq-weekly-report Apr. 1, 1960, 527: 2'
     tags: [name:erwin-mitchell]
   - id: cal.1960-02-21.elections-1960-primaries
     when: Feb. 21
@@ -20844,12 +20890,13 @@ entries:
     date: '1960-02-23'
     thread: elections-1960-primaries
     c: Pennsylvania closes filing for the primaries.{1}
-    n: '[[w.cq-weekly-report]], Feb. 19, 1960, 264. [[w.cq-weekly-report]], Mar. 4, 1960, 344.'
+    n: '[[w.cq-weekly-report]], Feb. 19, 1960, 264. [[w.cq-weekly-report]], Mar. 4, 1960, 344. [[w.cq-weekly-report]], Apr. 1, 1960, 510.'
     src:
       c: fb9ad548
       rows:
         - 'w.cq-weekly-report Feb. 19, 1960, 264: 1'
         - 'w.cq-weekly-report Mar. 4, 1960, 344: 1'
+        - 'w.cq-weekly-report Apr. 1, 1960, 510: 1'
     tags: [state:pa, ok:fields-place]
   - id: cal.1960-02-23.transportation
     when: Feb. 23
@@ -22129,8 +22176,17 @@ entries:
     date: '1960-02-24'
     place: maine
     thread: elections-1960
-    c: Lucia Cormier of Rumford, Democratic leader in the Maine House, announces for the Senate nomination, raising the chance of the first Senate race between two women; Margaret Chase Smith seeks reelection with no primary opponent to date, and Thomas L. Maynard, a Portland salesman, has announced against Cormier.
-    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 363. Names: Lucia Cormier, Margaret Chase Smith, Maynard.'
+    c: Lucia Cormier of Rumford, Democratic leader in the Maine House, announces for the Senate nomination, raising the chance of the first Senate race between two women;{2} Margaret Chase Smith seeks reelection with no primary opponent to date, and Thomas L. Maynard, a Portland salesman, has announced against Cormier.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 363. [[w.cq-weekly-report]], Apr. 1, 1960, 514. [[w.cq-weekly-report]], Apr. 1, 1960, 551. Names: Lucia Cormier, Margaret Chase Smith, Maynard.'
+    src:
+      c: 7fae987a
+      rows:
+        - 'w.cq-weekly-report Mar. 4, 1960, 363: 2, 3'
+        - 'w.cq-weekly-report Apr. 1, 1960, 514: 2, 3'
+        - 'w.cq-weekly-report Apr. 1, 1960, 551: 2'
     tags: [name:lucia-cormier, name:smith-margaret-chase, name:thomas-l-maynard, state:me]
   - id: cal.1960-02-24.defense-6
     when: Feb. 24
@@ -25886,8 +25942,17 @@ entries:
     date: '1960-02-29'
     place: washington
     thread: economy
-    c: 'The Joint Economic Committee splits by party on the Economic Report (S. Rept. 1152). Douglas''s majority calls the "status quo" budget and report inadequate for growth: a $510 billion GNP would be $20–30 billion below potential, with unemployment near 5 percent; it faults "undue emphasis on fighting inflation" and would reorder priorities, close loopholes worth $4–5 billion, ease money and curb business and labor market power.'
-    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 365. Names: Douglas.'
+    c: 'The Joint Economic Committee splits by party on the Economic Report (S. Rept. 1152).{2} Douglas''s majority calls the "status quo" budget and report inadequate for growth: a $510 billion GNP would be $20–30 billion below potential, with unemployment near 5 percent;{3} it faults "undue emphasis on fighting inflation" and would reorder priorities, close loopholes worth $4–5 billion, ease money and curb business and labor market power.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 365. [[w.cq-weekly-report]], Apr. 1, 1960, 535. Names: Douglas.'
+    src:
+      c: 6e063a7d
+      rows:
+        - 'w.cq-weekly-report Mar. 4, 1960, 365: 2, 3, 4'
+        - 'w.cq-weekly-report Apr. 1, 1960, 535: 3'
     tags: [name:douglas-paul-h]
   - id: cal.1960-02-29.economy-5
     when: Feb. 29
@@ -26317,3 +26382,11 @@ entries:
     c: Vinson sets up a special military airlift subcommittee of House Armed Services under Rivers, with Price, Fisher, Hardy, Gavin, Bray and Becker.
     n: '[[w.cq-weekly-report]], Mar. 25, 1960, 500. Names: Vinson, Rivers, Price, Fisher, Hardy, Gavin, Bray, Becker.'
     tags: [name:vinson-carl, name:rivers-l-mendel, name:melvin-price, name:fisher-ovie-c, name:hardy-porter-jr, name:gavin-leon-h, name:bray-william-g, name:becker-frank-j]
+  - id: cal.1960-02.defense-5
+    when: Feb.
+    date: 1960-02
+    thread: defense
+    also: [congress]
+    c: Senator Saltonstall wins the Defense Department's assurance that prime contractors receiving its advance payments will have to pass some of the money on to smaller subcontractors.
+    n: '[[w.cq-weekly-report]], Apr. 1, 1960, 549. Names: Saltonstall.'
+    tags: [name:saltonstall-leverett, state:ma]

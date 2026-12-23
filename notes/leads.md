@@ -4016,3 +4016,7 @@ Undated in the book, for another source:
 - cal.1960-03-30.voting-rights-2: the day of the 68-20 vote, in the Congressional Record.
 - cal.1960-03-24.cuba-5: the amendment's text and vote, in the Congressional Record.
 - cal.1960-04-02.republican-party and the other convention and primary dates of CQ pp. 564-565: that each took place as listed.
+
+## CQ Weekly Report, Apr. 1, 1960, supplement (Sonnet reader, merged Dec. 23, 2026)
+- cal.1960-02-12.specials-2: the day of Dollinger's resignation (CQ supplement p. 521 gives Jan. 1, 1960); Biographical Directory, Congressional Record.
+- cal.1960-03-26.medicare-2: the day Cooper became a sponsor (supplement p. 533 has Mar. 27); Congressional Record.

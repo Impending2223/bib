@@ -1548,7 +1548,7 @@ entries:
     thread: elections-1960-primaries
     also: [congress]
     c: California and Iowa close filing for the Congressional primary.{1}
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. [[w.cq-weekly-report]], Mar. 11, 1960, iii. [[w.cq-weekly-report]], Mar. 25, 1960, iii. [[w.cq-weekly-report]], Apr. 1, 1960, 564. Check: that it took place as announced. Check: CQ Weekly Report, Mar. 11, 1960, iii, gives California''s Congressional filing as closing Apr. 1 and 2, varying by locale. Check: CQ, Mar. 25, iii, gives California''s filing as April 1 and 2, varying by locale.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. [[w.cq-weekly-report]], Mar. 11, 1960, iii. [[w.cq-weekly-report]], Mar. 25, 1960, iii. [[w.cq-weekly-report]], Apr. 1, 1960, 564. [[w.cq-weekly-report]], Apr. 1, 1960, 510. Check: that it took place as announced. Check: CQ Weekly Report, Mar. 11, 1960, iii, gives California''s Congressional filing as closing Apr. 1 and 2, varying by locale. Check: CQ, Mar. 25, iii, gives California''s filing as April 1 and 2, varying by locale.'
     src:
       c: ef2e7f96
       rows:
@@ -1556,6 +1556,7 @@ entries:
         - 'w.cq-weekly-report Mar. 11, 1960, iii: 1'
         - 'w.cq-weekly-report Mar. 25, 1960, iii: date'
         - 'w.cq-weekly-report Apr. 1, 1960, 564: date'
+        - 'w.cq-weekly-report Apr. 1, 1960, 510: 1'
     tags: [state:ca, state:ia]
   - id: cal.1960-04-02.testing
     when: Apr. 2
@@ -2412,15 +2413,16 @@ entries:
     date: '1960-04-04'
     thread: elections-1960-primaries
     also: [congress]
-    c: Maine closes filing for the Congressional primary.
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. [[w.cq-weekly-report]], Mar. 11, 1960, iii. [[w.cq-weekly-report]], Mar. 25, 1960, iii. [[w.cq-weekly-report]], Apr. 1, 1960, 564. Check: that it took place as announced.'
+    c: Maine closes filing for the Congressional primary.{1}
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. [[w.cq-weekly-report]], Mar. 11, 1960, iii. [[w.cq-weekly-report]], Mar. 25, 1960, iii. [[w.cq-weekly-report]], Apr. 1, 1960, 564. [[w.cq-weekly-report]], Apr. 1, 1960, 510. Check: that it took place as announced.'
     src:
       c: 9bfb3ff1
       rows:
-        - 'w.cq-weekly-report Jan. 8, 1960, 53: all'
+        - 'w.cq-weekly-report Jan. 8, 1960, 53: 1'
         - 'w.cq-weekly-report Mar. 11, 1960, iii: date'
         - 'w.cq-weekly-report Mar. 25, 1960, iii: date'
         - 'w.cq-weekly-report Apr. 1, 1960, 564: date'
+        - 'w.cq-weekly-report Apr. 1, 1960, 510: 1'
     tags: [state:me]
   - id: cal.1960-04-04.testing-2
     when: Apr. 4
@@ -8482,15 +8484,16 @@ entries:
     date: '1960-04-13'
     thread: elections-1960-primaries
     also: [congress]
-    c: Virginia closes filing for the Congressional primary.
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. [[w.cq-weekly-report]], Mar. 11, 1960, iii. [[w.cq-weekly-report]], Mar. 25, 1960, iii. [[w.cq-weekly-report]], Apr. 1, 1960, 564. Check: that it took place as announced.'
+    c: Virginia closes filing for the Congressional primary.{1}
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. [[w.cq-weekly-report]], Mar. 11, 1960, iii. [[w.cq-weekly-report]], Mar. 25, 1960, iii. [[w.cq-weekly-report]], Apr. 1, 1960, 564. [[w.cq-weekly-report]], Apr. 1, 1960, 510. Check: that it took place as announced.'
     src:
       c: 6677ed33
       rows:
-        - 'w.cq-weekly-report Jan. 8, 1960, 53: all'
+        - 'w.cq-weekly-report Jan. 8, 1960, 53: 1'
         - 'w.cq-weekly-report Mar. 11, 1960, iii: date'
         - 'w.cq-weekly-report Mar. 25, 1960, iii: date'
         - 'w.cq-weekly-report Apr. 1, 1960, 564: date'
+        - 'w.cq-weekly-report Apr. 1, 1960, 510: 1'
     tags: [state:va]
   - id: cal.1960-04-13.press-and-broadcasting-9
     when: Apr. 13–16
@@ -11421,14 +11424,18 @@ entries:
     place: louisiana
     thread: governors
     also: [elections-1960]
-    c: 'Louisiana, general election for governor: Davis (D) over Grevemberg (R), a former superintendent of State police, 407,907 to 86,135, 80.5 percent; a States'' Rights candidate 12,515, 2.5 percent. The first Republican nominee for governor since 1952.'
-    n: '[Wikipedia](https://en.wikipedia.org/wiki/1960_Louisiana_gubernatorial_election). [[w.cq-weekly-report]], Jan. 8, 1960, 45 (Louisiana to elect a governor Apr. 19). [[w.cq-weekly-report]], Jan. 8, 1960, 59. Check: La. Secretary of State, *General Election Returns*, 1960. The shares computed from the article''s votes (it prints 81.52 for Davis). See [[cal.1960-01-09.governors-la]]. Names: Jimmie Davis, Grevemberg.'
+    c: 'Louisiana, general election for governor: Davis (D) over Grevemberg (R), a former superintendent of State police, 407,907 to 86,135, 80.5 percent;{2} a States'' Rights candidate 12,515, 2.5 percent. The first Republican nominee for governor since 1952.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[Wikipedia](https://en.wikipedia.org/wiki/1960_Louisiana_gubernatorial_election). [[w.cq-weekly-report]], Jan. 8, 1960, 45 (Louisiana to elect a governor Apr. 19). [[w.cq-weekly-report]], Jan. 8, 1960, 59. [[w.cq-weekly-report]], Apr. 1, 1960, 510. Check: La. Secretary of State, *General Election Returns*, 1960. The shares computed from the article''s votes (it prints 81.52 for Davis). See [[cal.1960-01-09.governors-la]]. Names: Jimmie Davis, Grevemberg.'
     src:
       c: 911a0b25
       rows:
-        - 'https://en.wikipedia.org/wiki/1960_Louisiana_gubernatorial_election: all'
+        - 'https://en.wikipedia.org/wiki/1960_Louisiana_gubernatorial_election: 2, 3'
         - 'w.cq-weekly-report Jan. 8, 1960, 45: date'
         - 'w.cq-weekly-report Jan. 8, 1960, 59: date'
+        - 'w.cq-weekly-report Apr. 1, 1960, 510: 2'
     tags: [name:davis-jimmie-h, name:grevemberg-francis, state:la, a:place:louisiana]
     time_range:
       - 1960-04-20T02:00Z
@@ -15067,14 +15074,15 @@ entries:
     date: '1960-04-23'
     thread: elections-1960-primaries
     also: [congress]
-    c: Idaho closes filing for the Congressional primary.
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. [[w.cq-weekly-report]], Mar. 25, 1960, iii. [[w.cq-weekly-report]], Apr. 1, 1960, 564. Check: that it took place as announced.'
+    c: Idaho closes filing for the Congressional primary.{1}
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. [[w.cq-weekly-report]], Mar. 25, 1960, iii. [[w.cq-weekly-report]], Apr. 1, 1960, 564. [[w.cq-weekly-report]], Apr. 1, 1960, 510. Check: that it took place as announced.'
     src:
       c: 5f3eee92
       rows:
-        - 'w.cq-weekly-report Jan. 8, 1960, 53: all'
+        - 'w.cq-weekly-report Jan. 8, 1960, 53: 1'
         - 'w.cq-weekly-report Mar. 25, 1960, iii: date'
         - 'w.cq-weekly-report Apr. 1, 1960, 564: date'
+        - 'w.cq-weekly-report Apr. 1, 1960, 510: 1'
     tags: [state:id]
   - id: cal.1960-04-23.elections-1960
     when: Apr. 23
@@ -16378,14 +16386,15 @@ entries:
     date: '1960-04-25'
     thread: elections-1960-primaries
     also: [congress]
-    c: Oklahoma closes filing for the Congressional primary.
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. [[w.cq-weekly-report]], Mar. 25, 1960, iii. [[w.cq-weekly-report]], Apr. 1, 1960, 564. Check: that it took place as announced.'
+    c: Oklahoma closes filing for the Congressional primary.{1}
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. [[w.cq-weekly-report]], Mar. 25, 1960, iii. [[w.cq-weekly-report]], Apr. 1, 1960, 564. [[w.cq-weekly-report]], Apr. 1, 1960, 510. Check: that it took place as announced.'
     src:
       c: f505e5b1
       rows:
-        - 'w.cq-weekly-report Jan. 8, 1960, 53: all'
+        - 'w.cq-weekly-report Jan. 8, 1960, 53: 1'
         - 'w.cq-weekly-report Mar. 25, 1960, iii: date'
         - 'w.cq-weekly-report Apr. 1, 1960, 564: date'
+        - 'w.cq-weekly-report Apr. 1, 1960, 510: 1'
     tags: [state:ok]
   - id: cal.1960-04-25.foreign-aid
     when: Apr. 25
@@ -16501,11 +16510,12 @@ entries:
     place: pennsylvania
     thread: specials
     c: Pennsylvania 17th, special. Herman T. Schneebeli (R) holds the seat over Fisher (D), 52.5 percent.{1} Set for the day of the State's primaries to fill the seat of Alvin R. Bush, who died Nov. 5, 1959, it pits Schneebeli, 53, a Williamsport businessman and banker, against Dean R. Fisher, a Williamsport attorney who lost to Bush in 1956, 52,900 votes to 74,748.{2}
-    n: 'Shares: Wikipedia. [[w.cq-weekly-report]], Jan. 8, 1960, 59. The date: [[w.cq-weekly-report]], Jan. 8, 1960, 59, corrects the April 4 that the Jan. 1 issue gave (p. 1). Check: *Pa. Manual*, 1961–62. Check: the count. See [[cal.1960-03-08.specials]]. Names: Schneebeli, Fisher.'
+    n: 'Shares: Wikipedia. [[w.cq-weekly-report]], Jan. 8, 1960, 59. The date: [[w.cq-weekly-report]], Jan. 8, 1960, 59, corrects the April 4 that the Jan. 1 issue gave (p. 1). [[w.cq-weekly-report]], Apr. 1, 1960, 511. Check: *Pa. Manual*, 1961–62. Check: the count. See [[cal.1960-03-08.specials]]. Names: Schneebeli, Fisher.'
     src:
       c: 493bed62
       rows:
         - 'w.cq-weekly-report Jan. 8, 1960, 59: 2, date'
+        - 'w.cq-weekly-report Apr. 1, 1960, 511: date'
     tags: [special:1960-04-26-h-PA-17, name:schneebeli-herman-t, a:place:pennsylvania, name:dean-r-fisher]
     time_range:
       - 1960-04-27T00:00Z
@@ -16519,11 +16529,12 @@ entries:
     place: pennsylvania
     thread: specials
     c: Pennsylvania 18th, special. Douglas Elliott (R) holds the seat over Meyers (D), 61.2 percent.{1} The election was set for Apr. 26, the day of the regular primary, to succeed Rep. Simpson, who died Jan. 7.{2}
-    n: 'Shares: Wikipedia. [[w.cq-weekly-report]], Jan. 22, 1960, 116. Check: *Pa. Manual*, 1961–62. Check: the count. See [[cal.1960-03-08.specials]]. Names: Elliott.'
+    n: 'Shares: Wikipedia. [[w.cq-weekly-report]], Jan. 22, 1960, 116. [[w.cq-weekly-report]], Apr. 1, 1960, 511. Check: *Pa. Manual*, 1961–62. Check: the count. See [[cal.1960-03-08.specials]]. Names: Elliott.'
     src:
       c: 8b91f37d
       rows:
         - 'w.cq-weekly-report Jan. 22, 1960, 116: 2'
+        - 'w.cq-weekly-report Apr. 1, 1960, 511: date'
     tags: [special:1960-04-26-h-PA-18, name:elliott-douglas-h, a:place:pennsylvania]
     time_range:
       - 1960-04-27T00:00Z
@@ -17116,14 +17127,15 @@ entries:
     date: '1960-04-26'
     thread: elections-1960-primaries
     also: [congress]
-    c: Missouri closes filing for the Congressional primary.
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. [[w.cq-weekly-report]], Mar. 25, 1960, iii. [[w.cq-weekly-report]], Apr. 1, 1960, 564. Check: that it took place as announced.'
+    c: Missouri closes filing for the Congressional primary.{1}
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. [[w.cq-weekly-report]], Mar. 25, 1960, iii. [[w.cq-weekly-report]], Apr. 1, 1960, 564. [[w.cq-weekly-report]], Apr. 1, 1960, 510. Check: that it took place as announced.'
     src:
       c: b9744f66
       rows:
-        - 'w.cq-weekly-report Jan. 8, 1960, 53: all'
+        - 'w.cq-weekly-report Jan. 8, 1960, 53: 1'
         - 'w.cq-weekly-report Mar. 25, 1960, iii: date'
         - 'w.cq-weekly-report Apr. 1, 1960, 564: date'
+        - 'w.cq-weekly-report Apr. 1, 1960, 510: 1'
     tags: [state:mo]
   - id: cal.1960-04-26.republican-party
     when: Apr. 26
@@ -17687,13 +17699,14 @@ entries:
     date: '1960-04-27'
     thread: elections-1960-primaries
     also: [congress]
-    c: Arkansas closes filing for the Congressional primary.
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. [[w.cq-weekly-report]], Apr. 1, 1960, 564. Check: that it took place as announced.'
+    c: Arkansas closes filing for the Congressional primary.{1}
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. [[w.cq-weekly-report]], Apr. 1, 1960, 564. [[w.cq-weekly-report]], Apr. 1, 1960, 510. Check: that it took place as announced.'
     src:
       c: 3bb41b09
       rows:
-        - 'w.cq-weekly-report Jan. 8, 1960, 53: all'
+        - 'w.cq-weekly-report Jan. 8, 1960, 53: 1'
         - 'w.cq-weekly-report Apr. 1, 1960, 564: date'
+        - 'w.cq-weekly-report Apr. 1, 1960, 510: 1'
     tags: [state:ar]
   - id: cal.1960-04-27.testing-5
     when: Apr. 27
@@ -18877,13 +18890,14 @@ entries:
     date: '1960-04-28'
     thread: elections-1960-primaries
     also: [congress]
-    c: Montana closes filing for the Congressional primary.
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. [[w.cq-weekly-report]], Apr. 1, 1960, 564. Check: that it took place as announced.'
+    c: Montana closes filing for the Congressional primary.{1}
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. [[w.cq-weekly-report]], Apr. 1, 1960, 564. [[w.cq-weekly-report]], Apr. 1, 1960, 510. Check: that it took place as announced.'
     src:
       c: 1c148dbc
       rows:
-        - 'w.cq-weekly-report Jan. 8, 1960, 53: all'
+        - 'w.cq-weekly-report Jan. 8, 1960, 53: 1'
         - 'w.cq-weekly-report Apr. 1, 1960, 564: date'
+        - 'w.cq-weekly-report Apr. 1, 1960, 510: 1'
     tags: [state:mt]
   - id: cal.1960-04-28.cities-and-housing
     when: Apr. 28
