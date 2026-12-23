@@ -2969,3 +2969,17 @@ Not found in the calendar; each from memory, to be found in a source before it i
 ### Dates to settle
 - The day of U Thant's statement on Portuguese Africa; `cal.1964-01-24.portugal-4`.
 - The day of Venezuela's complaint against Cuba to the OAS (XXXII, doc. 226); `cal.1964-01-24.cuba-6`.
+
+## FRUS of Oct. 16-18, 1961 (frus-1961-10-6, both readers, merged Dec. 23, 2026)
+### National
+- Told by neither reader, found at the merge: Western support to the RLG cannot be given if Defense or Interior goes to the Pathet Lao (XXIV, doc. 209); `cal.1961-10-18.laos`.
+- Told by neither reader: telegram 393 of Oct. 18 instructing Jones to urge flexibility on Sukarno (XXIII, doc. 199 n.1); `cal.1961-10-18.west-new-guinea`.
+- General Craig of the Taylor mission (I, doc. 173): the given name; the calendar has William A. Craig (`cal.1961-08-14.laos`), the Defense roster William H. Craig; `cal.1961-10-18.vietnam-3`.
+- Which Mr. Smith of the mission (I, doc. 173); `cal.1961-10-18.vietnam-3`.
+- Kennedy's dinner of Oct. 17: FRUS (XVI, doc. 189 n.4) has a State dinner at the Finnish Embassy, Schlesinger's journal a dinner alone at the White House; `cal.1961-10-17.finland`, `cal.1961-10-17.program`.
+- The foreign aid criteria paper issued Oct. 26 (IX, doc. 124); `cal.1961-10-17.foreign-aid-2`.
+### Foreign
+- Told by neither reader: by Nolting's account Diem is thinking about inviting Chinese troops as well as American (I, doc. 171); `cal.1961-10-16.vietnam-4`.
+- Cline's Smilax 6, the verbatim presentation, in the FRUS microfiche supplement; `cal.1961-10-16.taiwan`.
+- The joint communique, Department of State Bulletin, Nov. 6, 1961, 761; `cal.1961-10-16.finland`.
+- Rusk's news conference of Oct. 18, where the Algerian question was expected (the *Bulletin*); `cal.1961-10-18.africa-algeria-morocco`.
