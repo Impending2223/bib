@@ -1,6 +1,6 @@
 # FRUS 1964–68, Sept. 8–14, 1966 (frus-1966-09-2, Sonnet reader, Dec. 23, 2026)
 
-Patch: `inbox/2026-12-23-frus-1966-09-2-sonnet.yaml` (126 new entries, the place `campobello`, additive ops on entries already in; patch-check 0 errors; the warnings are all "also holds" or "a duplicate at the merge?" pairs, read and kept as distinct units). Witnesses: `inbox/witnesses/2026-12-23-frus-1966-09-2-sonnet.yaml` (38 rows, none read).
+Patch: `inbox/2026-12-23-frus-1966-09-2-sonnet.yaml` (121 new entries, additive ops on entries already in or claimed by other runs; patch-check 0 errors once 08-4 and 09-1 are in (three links point to their entries); the warnings are all "also holds" or "a duplicate at the merge?" pairs, read and kept as distinct units). Witnesses: `inbox/witnesses/2026-12-23-frus-1966-09-2-sonnet.yaml` (38 rows, none read).
 
 ## Copy and offset
 
@@ -21,6 +21,10 @@ mrs-everett-n-case, j-george-harrar, william-r-hewlett, edward-s-mason, c-tyler-
 ## Fields left unset
 
 No place where the document and the act give none and the act is not a paper of one government (the Iraq arms contract, the U.S. air attacks of July 31, the Population Council's draft, U Thant's views and timetable); times only where the record gives them.
+
+## The merger's changes before the merge
+
+Five of the reader's adds that another run tells were turned into cites on that run's entry (the ops wait until it lands): Campobello fishing talk, 08-4 (cal.1966-08-21.canada-3); the Mogadishu proposal, 09-4 (cal.1966-09-09.somalia, with a Check: Hamilton gives the proposal as the Soviet Ambassador's); the Rusk and Gromyko talks of Sept. 22 and 24, 09-5 (cal.1966-09-22.space, cal.1966-09-24.vietnam-diplomacy); the NSC of Sept. 15, 09-3 (cal.1966-09-15.united-nations-3). The place-key `campobello` is left to 08-4. China's disarmament letter is 09-1's cal.1966-09-06.china-2 (FRUS XXX, doc. 181 n.2), which settles the Check on its day. Held keys: mason-edward-s, wood-c-tyler, marcos-imelda-romualdez.
 
 ## Passed over
 
@@ -52,6 +56,6 @@ The list was made by going through each document with its footnotes after the en
 
 ### Days, places and names to find
 - The day of China's letter on disarmament (cal.1966-09-08.china-2).
-- The two ambassadors in Mogadishu (cal.1966-09-09.africa); what Haile Selassie said of Nyerere's speech, and the speech's day (cal.1966-09-11.africa).
+- What Haile Selassie said of Nyerere's speech, and the speech's day (cal.1966-09-11.africa).
 - The Secretary of Agriculture and Upper Volta's President are named by office in the minutes (cal.1966-09-13.foreign-aid-4); the two soldiers of the Medals of Honor (cal.1966-09-13.foreign-aid-5).
 - The bishop Gaud called (cal.1966-12-05.health).

@@ -3528,3 +3528,21 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 
 - Whether the 303 Committee met May 5 or May 9 (FRUS 1964–68, XXXII, doc. 173: the minutes' "held on May 9" against their date): `cal.1966-05-05.latin-america-dominican-republic`.
 - Whether the Pakistani ambassador "Ahmed" is Ghulam Ahmed, and AID's Bill Hall is William O. Hall: `cal.1966-05-07.pakistan`, `cal.1966-05-09.civil-rights-the-executive`.
+
+## FRUS reading list 1966-05-3 (frus-1966-05-3, merged Dec. 23, 2026)
+
+### Sources not reached
+
+- Johnson's "second Presidential letter" to Turkey's prime minister (FRUS 1964–68, XVI, doc. 232 n.4: not found), its date and text: `cal.1966-05-14.cyprus`.
+- Turkey's aide-mémoire on Cyprus to the U.S. and Britain, and Britain's reply (FRUS 1964–68, XVI, docs. 230, 232): `cal.1966-05-14.cyprus`. Thant's four-power guarantee proposal (XVI, doc. 220 n.2).
+- The German note to France on French troops (*American Foreign Policy: Current Documents, 1966*, 340–342): `cal.1966-05-13.europe-and-the-alliance-5`.
+- McCoy, *The Politics of Heroin*, 293–294, and Stevenson, *The End of Nowhere*, 219, on Ma's removal: `cal.1966-05-14.laos`.
+- Church's report to Johnson of May 19 (Johnson Library; XIII, doc. 163 n.3): `cal.1966-05-19.europe-and-the-alliance-2`.
+- The records of McNaughton's and Yarmolinsky's talks with Blair (I-23466/66) and telegram 2122 to Manila (XXVI, doc. 331 n.2): `cal.1966-05-12.philippines-2`, `cal.1966-05-13.philippines`.
+
+### Dates and facts not settled
+
+- Which Senator Long agreed to serve on the veterans commission panel (XXVI, doc. 331): `cal.1966-05-12.philippines`.
+- General Peterson's first name: `cal.1966-02.middle-east-iran-arms`.
+- The hour Johnson saw Meyer on May 13: noon (Critchfield) or 1 p.m. (the Diary): `cal.1966-05-13.middle-east-iran-arms`.
+- The day of Pearson's statement on China, "the other day" (XXX, doc. 149): `cal.1966-05-14.canada`.

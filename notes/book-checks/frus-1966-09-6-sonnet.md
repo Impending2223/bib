@@ -10,6 +10,10 @@ The session's text of the documents (history.state.gov; no page offset, so cites
 
 The calendar cited none of the 26 documents before this run, so there was no cite to check. Entries already in that take a cite from them: 13 primary ops and 3 expansions (Sept. 30 Moyers, Sept. 30 intelligence, Oct. 15 Brezhnev).
 
+## Second pass from the page
+
+Asked for by the session: the 16 documents not printed again whole after the first reading (IV 248; IX 327; XIV 175; XXIII 480; XXIV 365; XXV 378, 379; XXVI 224; XXVII 193, 325; XXVIII 253; XXX 191; XXXI 358, 537; XXXIII 255, 398) were each printed whole with notes beside their lines. All 16 were printed. Mended the words of 24 entries; added 5 (vietnam-pacification-5, nigeria-4, latin-america-venezuela-4, trade-5, thailand-4, mostly split out so lines stay near 100 words). The tag al-amri, no longer a name key in the tree, was reset to amri-hassan-al.
+
 ## Passed over
 
 The list was made by setting each document and each of its notes beside the patch's lines, then searching the calendar for each recounted act.
@@ -46,3 +50,5 @@ a-sani, m-jusuf, sudjono, e-tobing, michael-harriz, muhammad-al-ruaini, james-ga
 - patch-check's "duplicate at the merge" warnings are between parts of one document or distinct units (thailand, pakistan, soviet-union, venezuela, Chamizal Nov. 8): keep both.
 - cal.1966-09-27.thailand-2 recalls Rusk's words to Thanat at Canberra; the meeting itself has its entry in the pending patch 2026-12-23-frus-1966-06-5-sonnet.
 - The Oct. 13 military aid decision named in the Martin lines may also be told by the reader of XXVII, 329.
+- The pending patch 2026-12-23-frus-1966-10-2-sonnet has cal.1966-09-28.vietnam-pacification-4, Carver's recommendation as FRUS IV, 263 reports it: the same unit as this patch's cal.1966-09-28.vietnam-pacification-3. Fold it into -3.
+- The Taipei talk with Chiang Ching-kuo behind FRUS XXX, 191 (doc. 186) is in the pending patch 2026-12-23-frus-1966-09-4-sonnet.

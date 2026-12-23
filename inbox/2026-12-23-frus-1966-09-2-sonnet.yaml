@@ -1,11 +1,6 @@
 patch: frus-1966-09-2-sonnet
 by: frus-1966-09-2 (Sonnet reader), Dec. 23, 2026
 ops:
-- place-key:
-    key: campobello
-    name: Campobello Island
-    zone: America/Moncton
-    in: ca
 - add:
     entry:
       id: cal.1966-09-04.vietnam-marigold
@@ -447,7 +442,7 @@ ops:
       thread: philippines
       place: washington
       c: 'Rostow on arms and bases: Marcos welcomed the engineer compromise, put by Blair; Manila''s complaint of too small a share and old equipment, though it used much poorly; it has had six Swiftcraft, M-14s and a squadron of F-5s. The 1953 aid agreement may be renegotiated. After talks June 9, July 13 and Aug. 29, Rusk and Ramos will exchange notes cutting base tenure to 25 years, with consultation on other-than-Philippine and SEATO use and long-range missiles. Parity ends 1974; talks on a new trade treaty; a Bermuda air agreement would win Manila the route.'
-      n: '[FRUS 1964–68, XXVI, doc. 342](https://history.state.gov/historicaldocuments/frus1964-68v26/d342) (items 3, 6, 7 and 9; n.6). Items 3, 6, 7 and 9. Made public: FRUS 1964–68, XXVI (2000). To check: *Department of State Bulletin*, Oct. 10, 1966, 547–548, the notes (cited by FRUS 1964–68, XXVI, doc. 342 n.6); airgram A-180 from Manila, Sept. 9, 1966, the minutes of June 9, July 13 and Aug. 29 (cited by the same). See [[cal.1966-09-14.philippines]]. Names: Rostow, Marcos, Blair, Rusk, Ramos.'
+      n: '[FRUS 1964–68, XXVI, doc. 342](https://history.state.gov/historicaldocuments/frus1964-68v26/d342) (items 3, 6, 7 and 9; n.6). Made public: FRUS 1964–68, XXVI (2000). To check: *Department of State Bulletin*, Oct. 10, 1966, 547–548, the notes (cited by FRUS 1964–68, XXVI, doc. 342 n.6); airgram A-180 from Manila, Sept. 9, 1966, the minutes of June 9, July 13 and Aug. 29 (cited by the same). See [[cal.1966-09-14.philippines]]. Names: Rostow, Marcos, Blair, Rusk, Ramos.'
       tags:
       - name:rostow-walt-w
       - name:marcos-ferdinand-e
@@ -481,7 +476,7 @@ ops:
       - name:rostow-walt-w
       - name:marcos-ferdinand-e
       - name:blair-william-m-jr
-      - name:mrs-marcos
+      - name:marcos-imelda-romualdez
       part_of: cal.1966-09-14.philippines
 - add:
     entry:
@@ -581,8 +576,10 @@ ops:
       date: '1966-09-08'
       thread: china
       place: washington
+      follows:
+      - cal.1966-09-06.china-2
       c: State tells the Warsaw embassy to return China's letter on disarmament, calling the U.S. proposal a "sheer swindle" to cover "crimes of aggression", its language too abusive to accept and at variance with diplomatic norms.
-      n: '[FRUS 1964–68, XXX, doc. 181](https://history.state.gov/historicaldocuments/frus1964-68v30/d181) (n.2, telegram 43393, Sept. 8). Made public: FRUS 1964–68, XXX (1998). Check: the day of China''s letter.'
+      n: '[FRUS 1964–68, XXX, doc. 181](https://history.state.gov/historicaldocuments/frus1964-68v30/d181) (n.2, telegram 43393, Sept. 8). Made public: FRUS 1964–68, XXX (1998). See [[cal.1966-09-06.china-2]] (the letter; FRUS 1964–68, XXX, doc. 181 n.2).'
 - add:
     entry:
       id: cal.1966-09-09.china
@@ -797,17 +794,6 @@ ops:
       n: '[FRUS 1964–68, XXI, doc. 15](https://history.state.gov/historicaldocuments/frus1964-68v21/d15) (item 4). Made public: FRUS 1964–68, XXI (2000). Check: the day of the signing.'
 - add:
     entry:
-      id: cal.1966-09-09.africa
-      when: By Sept. 9
-      date: '1966-09-09'
-      thread: africa
-      also:
-      - somalia
-      place: mogadishu
-      c: The Soviet ambassador to Somalia proposes to the U.S. ambassador a "Gentlemen's Agreement" against arms to Ethiopia and Somalia.
-      n: '[FRUS 1964–68, XXIV, doc. 218](https://history.state.gov/historicaldocuments/frus1964-68v24/d218) (the text and n.3, telegram 596 from Mogadiscio, Sept. 9). Made public: FRUS 1964–68, XXIV (1999). Check: who the two ambassadors are.'
-- add:
-    entry:
       id: cal.1966-09-12.africa
       when: Sept. 12
       date: '1966-09-12'
@@ -825,8 +811,6 @@ ops:
       - name:kenyatta-jomo
       - name:haile-selassie-i
       - name:red-duggan
-      follows:
-      - cal.1966-09-09.africa
 - add:
     entry:
       id: cal.1966-09-11.africa
@@ -966,12 +950,12 @@ ops:
       - name:j-george-harrar
       - name:william-r-hewlett
       - name:linowitz-sol-m
-      - name:edward-s-mason
+      - name:mason-edward-s
       - name:rockefeller-david
       - name:william-j-zellerbach
       - name:rostow-walt-w
       - name:gaud-william-s
-      - name:c-tyler-wood
+      - name:wood-c-tyler
       - name:george-p-scurria
       time: '1966-09-13T16:00:00Z'
       time_zone: America/New_York
@@ -988,7 +972,7 @@ ops:
       - name:perkins-james-a
       - name:dwayne-andreas
       - name:rockefeller-david
-      - name:edward-s-mason
+      - name:mason-edward-s
       time: '1966-09-13T16:00:00Z'
       time_zone: America/New_York
       part_of: cal.1966-09-13.foreign-aid
@@ -1034,7 +1018,7 @@ ops:
       - vietnam
       place: washington
       c: Johnson, urging the committee to carry on and saying Rostow will send his further thoughts, tells it he has just awarded the Medal of Honor posthumously to the wives of two soldiers killed in Vietnam, and calls the members, who can reach many people, in some respects more important even than those men.
-      n: '[FRUS 1964–68, IX, doc. 53](https://history.state.gov/historicaldocuments/frus1964-68v09/d53) (the President''s remarks). See [[cal.1966-09-13.foreign-aid]]. Names: Rostow, Johnson. Check: the soldiers'' names.'
+      n: '[FRUS 1964–68, IX, doc. 53](https://history.state.gov/historicaldocuments/frus1964-68v09/d53) (the President''s remarks). Made public: FRUS 1964–68, IX (1997). See [[cal.1966-09-13.foreign-aid]]. Names: Rostow, Johnson. Check: the soldiers'' names.'
       tags:
       - name:rostow-walt-w
       - name:johnson-lyndon-b
@@ -1107,37 +1091,6 @@ ops:
       - cal.1966-09-13.soviet-union-3
 - add:
     entry:
-      id: cal.1966-09-22.soviet-union
-      when: Sept. 22
-      date: '1966-09-22'
-      thread: soviet-union
-      also:
-      - united-nations
-      place: new-york-city
-      c: Rusk and Gromyko talk in New York, at the opening of the 21st General Assembly.
-      n: '[FRUS 1964–68, XIV, doc. 174](https://history.state.gov/historicaldocuments/frus1964-68v14/d174). Made public: FRUS 1964–68, XIV (2001). Names: Rusk, Gromyko. Check: the memoranda''s text (FRUS 1964–68, XI, docs. 151–153; IV, doc. 247).'
-      tags:
-      - name:rusk-dean
-      - name:gromyko-andrei
-- add:
-    entry:
-      id: cal.1966-09-24.soviet-union
-      when: Sept. 24
-      date: '1966-09-24'
-      thread: soviet-union
-      also:
-      - testing-npt
-      - vietnam-diplomacy
-      place: new-york-city
-      c: Rusk and Gromyko talk again in New York, on outer space, nonproliferation and Vietnam.
-      n: '[FRUS 1964–68, XIV, doc. 174](https://history.state.gov/historicaldocuments/frus1964-68v14/d174). Made public: FRUS 1964–68, XIV (2001). Names: Rusk, Gromyko.'
-      tags:
-      - name:rusk-dean
-      - name:gromyko-andrei
-      follows:
-      - cal.1966-09-22.soviet-union
-- add:
-    entry:
       id: cal.1966-09-25.soviet-union
       when: Sept. 25
       date: '1966-09-25'
@@ -1153,8 +1106,6 @@ ops:
       - name:rostow-walt-w
       - name:johnson-lyndon-b
       - name:gromyko-andrei
-      follows:
-      - cal.1966-09-24.soviet-union
 - add:
     entry:
       id: cal.1966-08-17.middle-east-iran-arms
@@ -1232,21 +1183,6 @@ ops:
       time_zone: America/New_York
       follows:
       - cal.1966-09-13.united-nations
-- add:
-    entry:
-      id: cal.1966-09-15.united-nations
-      when: Sept. 15
-      date: '1966-09-15'
-      thread: united-nations
-      also:
-      - china
-      place: washington
-      c: 'The National Security Council on the coming General Assembly: Goldberg touches briefly on disarmament, Chinese representation, Korea and peacekeeping; McNamara has no comment, and Johnson closes.'
-      n: '[FRUS 1964–68, XXX, doc. 183](https://history.state.gov/historicaldocuments/frus1964-68v30/d183) (Nathaniel Davis''s brief, undated memorandum). Made public: FRUS 1964–68, XXX (1998). Names: Goldberg, McNamara, Johnson.'
-      tags:
-      - name:goldberg-arthur-j
-      - name:mcnamara-robert-s
-      - name:johnson-lyndon-b
 - add:
     entry:
       id: cal.1966-09-12.united-nations
@@ -1580,22 +1516,6 @@ ops:
       - name:rusk-dean
 - add:
     entry:
-      id: cal.1966-08-21.canada-2
-      when: Aug. 21
-      date: '1966-08-21'
-      thread: canada
-      also:
-      - law-of-the-sea
-      place: campobello
-      c: At Campobello, Pearson raises the fishing question with Johnson and says he wants to look into the U.S. suggestion of a friendly suit in the International Court before his government acts.
-      n: '[FRUS 1964–68, XII, doc. 336](https://history.state.gov/historicaldocuments/frus1964-68v12/d336) (the letter; n.3). Made public: FRUS 1964–68, XII (2001). Names: Pearson, Johnson.'
-      tags:
-      - name:pearson-lester-b
-      - name:johnson-lyndon-b
-      follows:
-      - cal.1966-08-10.law-of-the-sea
-- add:
-    entry:
       id: cal.1966-09-14.law-of-the-sea
       when: Sept. 14
       date: '1966-09-14'
@@ -1613,7 +1533,7 @@ ops:
       time: '1966-09-14T21:30:00Z'
       time_zone: America/New_York
       follows:
-      - cal.1966-08-21.canada-2
+      - cal.1966-08-21.canada-3
 - add:
     entry:
       id: cal.1966-09-07.israel
@@ -1810,7 +1730,7 @@ ops:
       tags:
       - name:rostow-walt-w
       - name:marcos-ferdinand-e
-      - name:mrs-marcos
+      - name:marcos-imelda-romualdez
       - name:blair-william-m-jr
       part_of: cal.1966-09-14.philippines
 - add:
@@ -1957,3 +1877,25 @@ ops:
     after: end
     words: The statement raises doubts in the White House about signing the Population Council's declaration.
     item: '[[w.foreign-relations-of-the]], [FRUS 1964–68, XXXIV, doc. 279](https://history.state.gov/historicaldocuments/frus1964-68v34/d279) (n.5)'
+- primary:
+    id: cal.1966-08-21.canada-3
+    text: '[FRUS 1964–68, XII, doc. 336](https://history.state.gov/historicaldocuments/frus1964-68v12/d336) (Rusk''s letter of Sept. 14: the Campobello meeting, the suit; n.3)'
+- follows:
+    id: cal.1966-08-21.canada-3
+    add:
+    - cal.1966-08-10.law-of-the-sea
+- primary:
+    id: cal.1966-09-09.somalia
+    text: '[FRUS 1964–68, XXIV, doc. 218](https://history.state.gov/historicaldocuments/frus1964-68v24/d218) (the text and n.3)'
+- check:
+    id: cal.1966-09-09.somalia
+    text: 'Check: Hamilton (FRUS 1964–68, XXIV, doc. 218) gives the suggestion of a "Gentlemen''s Agreement" as the Soviet Ambassador''s to the American.'
+- primary:
+    id: cal.1966-09-22.space
+    text: '[FRUS 1964–68, XIV, doc. 174](https://history.state.gov/historicaldocuments/frus1964-68v14/d174) (that the two talked, Sept. 22 and 24)'
+- primary:
+    id: cal.1966-09-24.vietnam-diplomacy
+    text: '[FRUS 1964–68, XIV, doc. 174](https://history.state.gov/historicaldocuments/frus1964-68v14/d174) (that the two talked, Sept. 22 and 24)'
+- primary:
+    id: cal.1966-09-15.united-nations-3
+    text: '[FRUS 1964–68, XXX, doc. 183](https://history.state.gov/historicaldocuments/frus1964-68v30/d183) (Goldberg on disarmament, China, Korea and peacekeeping; McNamara no comment)'

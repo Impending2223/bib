@@ -3,26 +3,19 @@ by: frus-1966-10-3 (Sonnet reader), Dec. 23, 2026
 ops:
 - add:
     entry:
-      id: cal.thread.vatican
-      s: Vatican
-      c: 'The Holy See: its diplomacy, and other governments'' relations with it.'
-    section: th
-    after: cal.thread.united-nations
-- add:
-    entry:
       id: cal.1966-10-11.vietnam-3
       when: Oct. 11
       date: '1966-10-11'
       place: washington
       thread: vietnam
-      c: 'Denney''s Intelligence and Research memorandum to Rusk, for the Under Secretary: before the U.S. intervention
-        of 1965 the GVN''s military response was virtually ineffective; the intervention blunted the Communists''
-        offensive, raised their costs, reassured the South and insulated its government against its weaknesses.
-        The GVN''s control of the countryside has not risen appreciably.'
+      c: 'Denney''s Intelligence and Research memorandum to Rusk, asked for by the Under Secretary: the Communists
+        rebuff peace proposals in apparent confidence of victory despite heavy losses. Before the 1965 intervention
+        the GVN''s military response was virtually ineffective and hope of holding the country together dim. U.S.
+        mobility and fire power blunted the Communist offensive, raised its costs, cut its chances of surprise,
+        opened its base areas to attack, and reassured and insulated the South.'
       n: 'Research Memorandum RFE–41, [FRUS 1964–68, IV, doc. 265](https://history.state.gov/historicaldocuments/frus1964-68v04/d265)
-        (the abstract; the 13-page body not printed): the Communists'' "apparent confidence in ultimate victory";
-        before the intervention the response was "virtually ineffective". Made public: FRUS 1964–68, IV (1998).
-        Names: Denney, Rusk.'
+        (the summary and abstract; the 13-page body not printed). Made public: FRUS 1964–68, IV (1998). Names: Denney,
+        Rusk.'
       tags:
       - name:denney-george-c-jr
       - name:rusk-dean
@@ -35,13 +28,13 @@ ops:
       thread: vietnam
       part_of: cal.1966-10-11.vietnam-3
       c: 'The same memorandum on the Communists: they keep the capability and, by all evidence, the will to prolong
-        the war, can still multiply small actions, hold their political apparatus, cut lines of communication and
-        supply themselves, and field a force almost equal to the allies''. Trusting that pressures will drive the
-        U.S. out, they may misread it, but may well hold much of the countryside and penetrate the cities until
-        the American presence is intolerable there.'
-      n: '[FRUS 1964–68, IV, doc. 265](https://history.state.gov/historicaldocuments/frus1964-68v04/d265) (the abstract:
-        they may be "closer to the mark" about the countryside and cities than about the U.S.). Made public: FRUS
-        1964–68, IV (1998).'
+        the war, multiply small actions, keep their political apparatus, cut communications, supply themselves,
+        use or deny much of the countryside and field a force almost equal to the allies''; the GVN''s control has
+        not appreciably grown. Counting on pressures to drive the U.S. out, they may misjudge it, but may be nearer
+        right that they can hold much countryside and penetrate the cities until the American presence and the fighting
+        become intolerable to the South''s people.'
+      n: '[FRUS 1964–68, IV, doc. 265](https://history.state.gov/historicaldocuments/frus1964-68v04/d265) (the abstract).
+        Made public: FRUS 1964–68, IV (1998).'
       tags:
       - name:denney-george-c-jr
 - add:
@@ -52,18 +45,33 @@ ops:
       place: washington
       thread: vietnam
       also:
-      - china
       - vietnam-hanoi
       part_of: cal.1966-10-11.vietnam-3
-      c: 'The same memorandum on the North and China: the war''s impact there severe but not unbearable, the people
-        somewhat weary but not disaffected; strategy debated, policy and the balance between Moscow and Peking unchanged;
-        bombing has not materially hurt the lines of communication the war needs. Peking''s purge has not raised
-        its militancy; China will not openly intervene at the present level of war.'
-      n: '[FRUS 1964–68, IV, doc. 265](https://history.state.gov/historicaldocuments/frus1964-68v04/d265) (the abstract:
-        the small modern industrial sector and seaborne trade seriously disrupted, basic supplies adequate, some
-        evacuation of Hanoi lately; the Chinese see the conflict as essentially Vietnamese and may think their aid
-        enough to wear out American patience; fear of U.S. retaliation weighs; n.2, the conclusion parallels SNIE
-        13–66, Aug. 4). Made public: FRUS 1964–68, IV (1998).'
+      c: 'The same memorandum on the North: the war''s impact severe but not unbearable, the people somewhat weary
+        but not disaffected, control effective; strategy in the South has been debated, but goals and the balance
+        between Moscow and Peking are unchanged. Bombing has seriously disrupted the small modern industry and seaborne
+        trade, not the communications the war needs; basic supplies, food included, seem adequate, some consumer
+        goods short; Hanoi has lately been partly evacuated.'
+      n: '[FRUS 1964–68, IV, doc. 265](https://history.state.gov/historicaldocuments/frus1964-68v04/d265) (the abstract).
+        Made public: FRUS 1964–68, IV (1998).'
+      tags:
+      - name:denney-george-c-jr
+- add:
+    entry:
+      id: cal.1966-10-11.vietnam-6
+      when: Oct. 11
+      date: '1966-10-11'
+      place: washington
+      thread: vietnam
+      also:
+      - china
+      part_of: cal.1966-10-11.vietnam-3
+      c: 'The same memorandum on China: Peking''s purge has not yet made it more militant; it sees the war as essentially
+        Vietnamese and may think its aid, Hanoi''s resources and other Communist help enough to wear out American
+        patience; fear of U.S. retaliation weighs. Without a threat of invasion or of Hanoi''s destruction, China
+        will not openly fight.'
+      n: '[FRUS 1964–68, IV, doc. 265](https://history.state.gov/historicaldocuments/frus1964-68v04/d265) (the abstract;
+        n.2, the conclusion parallels SNIE 13–66, Aug. 4, 1966). Made public: FRUS 1964–68, IV (1998).'
       tags:
       - name:denney-george-c-jr
 - add:
@@ -73,20 +81,36 @@ ops:
       date: '1966-10-11'
       place: washington
       thread: defense-abm
-      c: 'Keeny to Rostow: he shares Henry Owen''s concern about deploying an ABM, but Defense is studying it with
-        sophistication, not being forced into a decision; since McNamara will not propose a deployment in the fiscal
-        1968 budget, a new "Wise Man''s Group" is of doubtful use now, though one might serve before a final commitment,
-        perhaps next year. A science advisory panel has worked on it with him six years.'
+      c: 'Keeny to Rostow: he shares Henry Owen''s serious concern on ABM deployment but says Owen grossly underestimates
+        the government''s study of it: OSD''s analysis has been sophisticated, Defense is not being forced to decide
+        without serious attention, and the issue has been central to arms control thinking in ACDA and elsewhere.
+        Owen, he says, "has obviously been talking to the wrong people."'
       n: '[FRUS 1964–68, X, doc. 141](https://history.state.gov/historicaldocuments/frus1964-68v10/d141) (on Owen''s
-        memo, attached: Owen has been "talking to the wrong people"; the proposal recalls the Gaither Panel of 1957;
-        Keeny is unsure what the group would do or who could serve full time; the issue has been central in ACDA
-        and elsewhere for some years and OSD''s analysis impressed him; useful advice needs specific government
-        alternatives framed in advance; n.4, the panel apparently PSAC''s Strategic Military Panel). Made public:
-        FRUS 1964–68, X (2001). Names: Keeny, Rostow, Owen, McNamara. Check: the date of Owen''s memo (doc. 140
-        as cited by doc. 141 n.2).'
+        memorandum, attached; Keeny has followed the question six or eight years). Made public: FRUS 1964–68, X
+        (2001). Names: Keeny, Rostow, Owen. Check: the date of Owen''s memo (doc. 140 as cited by doc. 141 n.2).'
       tags:
       - name:keeny-spurgeon-m-jr
       - name:rostow-walt-w
+      - name:owen-henry-d
+      - name:mcnamara-robert-s
+- add:
+    entry:
+      id: cal.1966-10-11.defense-abm-2
+      when: Oct. 11
+      date: '1966-10-11'
+      place: washington
+      thread: defense-abm
+      part_of: cal.1966-10-11.defense-abm
+      c: 'Keeny on Owen''s "Wise Man''s Group": unsure what it would do or who could serve full time, he finds it
+        reminiscent of the 1957 Gaither Panel; a science advisory panel with him has reviewed the problem six years,
+        and advice is hard to get without specific proposals. Since McNamara will not propose a deployment in the
+        fiscal 1968 budget, a group now is doubtful, though useful perhaps before a final commitment next year,
+        if carefully planned.'
+      n: '[FRUS 1964–68, X, doc. 141](https://history.state.gov/historicaldocuments/frus1964-68v10/d141) (n.4, the
+        panel apparently the Strategic Military Panel of the President''s Science Advisory Committee). Made public:
+        FRUS 1964–68, X (2001). Names: Keeny, Owen, McNamara.'
+      tags:
+      - name:keeny-spurgeon-m-jr
       - name:owen-henry-d
       - name:mcnamara-robert-s
 - add:
@@ -98,16 +122,14 @@ ops:
       thread: defense
       also:
       - testing-npt
-      c: 'McNamara telephones Johnson: after the nonproliferation treaty, the services'' fiscal 1968 estimates total
-        $98 billion, "just unbelievable"; with Vance he can get it down to a reasonable level by Christmas. Johnson:
-        "Hold on and let me get my hat"; McNamara: "a storm shelter." Last year the military asked about $75 or
-        $72 billion.'
+      c: 'McNamara, telephoning Johnson, after the nonproliferation treaty reports the services'' fiscal 1968 estimates:
+        $98 billion, "just unbelievable and there''s no damned reason in the world for it." Johnson: "Hold on and
+        let me get my hat"; McNamara: "a storm shelter." Last year''s request was about $75 or $72 billion; Johnson
+        says $10 billion was added, McNamara that it will be reduced. With Vance he can get it down by Christmas:
+        "The next 60 days are just going to have to be budget cutting days."'
       n: 'Editorial Note, [FRUS 1964–68, X, doc. 142](https://history.state.gov/historicaldocuments/frus1964-68v10/d142)
-        (the recording, Oct. 16, 7:03 p.m., Tape F66.29, Side A; McNamara: "there''s no damned reason in the world
-        for it and it won''t come out that way"; the President said $10 billion had been added, McNamara that it
-        would be reduced; McNamara: "I''ve just got a helluva task on my hands"; "The next 60 days are just going
-        to have to be budget cutting days"; on the treaty, FRUS 1964–68, XI, doc. 162, n.4, as cited). Made public:
-        FRUS 1964–68, X (2001). Names: McNamara, Johnson, Vance.'
+        (from the recording, 7:03 p.m., Tape F66.29, Side A; on the treaty, FRUS 1964–68, XI, doc. 162, n.4, as
+        cited). Made public: FRUS 1964–68, X (2001). Names: McNamara, Johnson, Vance.'
       tags:
       - name:mcnamara-robert-s
       - name:johnson-lyndon-b
@@ -428,17 +450,14 @@ ops:
       also:
       - soviet-union
       - vietnam
-      c: 'Rostow to Johnson, for Thursday''s meeting with Souvanna: regret last year''s missed meeting; note the
-        flood and promise help; let him give his views, and reassure him on Soviet cooperation, no wider war and
-        more aid from others; reaffirm the 1962 agreements, U.S. aid and his risks in helping operations against
-        infiltration; tell him of Manila. Hear him on the coalition without comment; refer the overflight and exchange-fund
-        questions to Rusk.'
-      n: '[FRUS 1964–68, XXVIII, doc. 256](https://history.state.gov/historicaldocuments/frus1964-68v28/d256) (9:30
-        a.m. in New York; the meeting to buttress his leadership; he sees neutrality and his balance with the Soviets
-        endangered by seeming dependent; he has no official knowledge of Shining Brass, limited of Arc Light; Rusk''s
-        memorandum of Oct. 11 with a biography attached, not printed). Made public: FRUS 1964–68, XXVIII (1998).
-        To check: Rusk to Johnson, Oct. 11, 1966, POL 7 LAOS (cited by FRUS 1964–68, XXVIII, doc. 259 n.2). Names:
-        Rostow, Johnson, Souvanna, Rusk.'
+      c: 'Rostow to Johnson, for Thursday''s 9:30 meeting with Souvanna in New York, which will buttress his leadership:
+        regret the meeting missed last year, promise help after the Mekong''s worst flood in 40 years, hear him
+        on peace in Vietnam, and reassure him that the U.S. still hopes to work with the Soviets, will not widen
+        the war and will urge others to aid Laos, lest dependence on the U.S. endanger its neutrality and balance.'
+      n: '[FRUS 1964–68, XXVIII, doc. 256](https://history.state.gov/historicaldocuments/frus1964-68v28/d256) (Rusk
+        elaborates in a memorandum of the same day, with a biography, attached, not printed). Made public: FRUS
+        1964–68, XXVIII (1998). To check: Rusk to Johnson, Oct. 11, 1966, POL 7 LAOS (cited by FRUS 1964–68, XXVIII,
+        doc. 259 n.2). Names: Rostow, Johnson, Souvanna, Rusk.'
       tags:
       - name:rostow-walt-w
       - name:johnson-lyndon-b
@@ -446,6 +465,25 @@ ops:
       - name:rusk-dean
       - name:savang-vatthana
       - name:sullivan-william-h
+      - ok:fields-time
+      - ok:fields-place
+- add:
+    entry:
+      id: cal.1966-10-11.laos-6
+      when: Oct. 11
+      date: '1966-10-11'
+      place: washington
+      thread: laos
+      part_of: cal.1966-10-11.laos-2
+      c: 'Rostow further: reaffirm the 1962 Geneva agreements and economic and military aid, understand Souvanna''s
+        difficulties, thank him for the political risks he runs in helping operations against infiltration (he has
+        no official knowledge of Shining Brass and little of Arc Light), and tell him of Manila and the Asian trip.
+        Refer Soviet overflights and the exchange-fund shortfall to State; hear him on the coalition without comment.'
+      n: '[FRUS 1964–68, XXVIII, doc. 256](https://history.state.gov/historicaldocuments/frus1964-68v28/d256). Made
+        public: FRUS 1964–68, XXVIII (1998). Names: Souvanna, Rostow.'
+      tags:
+      - name:rostow-walt-w
+      - name:souvanna-phouma
       - ok:fields-time
       - ok:fields-place
 - add:
@@ -459,16 +497,17 @@ ops:
       - soviet-union
       - vietnam
       part_of: cal.1966-10-11.laos-2
-      c: 'The same memorandum on Laos: Souvanna, openly neutral, privately backs U.S. action against North Vietnam
-        and is expected to name Hanoi aggressor at the U.N. on Oct. 18; King Savang has told Sullivan U.S. policy
-        is "exactly right". The Soviets ask to overfly to Hanoi; the exchange fund is short for 1966; Souvanna and
-        others doubt the tripartite coalition. Laos observed at ASPAC and joined the Asian Development Bank; the
-        Mekong flood was the worst in 40 years.'
+      c: 'The same memorandum on Laos: Souvanna, openly neutral, privately backs U.S. action against North Vietnam,
+        sees Hanoi as the source of Indochina''s troubles and is expected to name it aggressor at the U.N. on Oct.
+        18; King Savang has told Sullivan U.S. policy is "exactly right". Souvanna has long seen a tacit U.S.–Soviet
+        détente as the best bulwark against China. The Soviets ask to fly to Hanoi over Laos; he and others doubt
+        the tripartite coalition.'
       n: '[FRUS 1964–68, XXVIII, doc. 256](https://history.state.gov/historicaldocuments/frus1964-68v28/d256) (the
-        King hopes Laotian policy "useful" to the larger U.S. purposes in Asia; Souvanna has deferred an answer
-        on the overflights pending talk with Washington; the fund backed with Britain, France, Australia and Japan;
-        an avowed neutralist prime minister might still satisfy the Soviets; he may condemn "wars of liberation";
-        the ASPAC meeting at Seoul). Made public: FRUS 1964–68, XXVIII (1998). Names: Souvanna, Savang, Sullivan.'
+        King hopes Laotian policy "useful" to U.S. purposes in Asia; Souvanna''s UN speech would by implication
+        condemn "wars of liberation"; an avowed neutralist prime minister might still satisfy the Soviets; Laos
+        observed at ASPAC in Seoul, has joined the Asian Development Bank and cooperates in regional programs as
+        politically feasible; the exchange fund backed with Britain, France, Australia and Japan is short for 1966).
+        Made public: FRUS 1964–68, XXVIII (1998). Names: Souvanna, Savang, Sullivan.'
       tags:
       - name:souvanna-phouma
       - name:savang-vatthana
@@ -479,11 +518,11 @@ ops:
       when: By Oct. 11
       date: '1966-10-11'
       thread: laos
-      c: Laos's National Assembly rejects the government's new budget, in effect no confidence, and is dissolved;
-        elections are likely early in 1967 and the coalition of the 1962 Geneva agreements is shaken.
+      c: Laos's National Assembly rejects the government's new budget, "tantamount to a vote of 'no confidence,'"
+        and is dissolved; elections are likely early in 1967, and the coalition of the 1962 Geneva agreements is
+        shaken.
       n: '[FRUS 1964–68, XXVIII, doc. 256](https://history.state.gov/historicaldocuments/frus1964-68v28/d256) (Rostow,
-        Oct. 11: "tantamount to a vote of ''no confidence''"). Made public: FRUS 1964–68, XXVIII (1998). Check:
-        the day of the dissolution.'
+        Oct. 11). Made public: FRUS 1964–68, XXVIII (1998). Check: the day of the dissolution.'
       tags:
       - ok:fields-place
 - add:
@@ -1018,19 +1057,33 @@ ops:
       date: '1966-10-12'
       place: washington
       thread: middle-east-south-arabia
-      also:
+      also: &id001
       - soviet-union
       - egypt
-      c: 'CIA memorandum: the USSR''s options in South Arabia depend on the successor to the British. A federation
-        under a strong man, its survival chances not bright, would stay conservative and Western-leaning, giving
-        Moscow little field; more likely it splits into conservative and radical groupings, Aden going alone or
-        into a greater Yemen; rule of the whole by radicals is unlikely.'
+      c: 'CIA memorandum: Soviet moves in South Arabia turn on the successor the British leave, which Moscow will
+        little shape, and on the Saudi–Egyptian dispute, Egypt''s hold on Yemen and rivalry with China. A federation
+        under a strong man, its survival doubtful though possible, would stay conservative and friendly to the West
+        while aided, as Britain promises until 1971, under Saudi sway and hostile to a radical Yemen, leaving Moscow
+        little field.'
       n: '[FRUS 1964–68, XXI, doc. 78](https://history.state.gov/historicaldocuments/frus1964-68v21/d78) (Office
-        of National Estimates with Current Intelligence, for the IRG/NEA; Britain has promised aid to 1971; Saudi
-        influence over a federation, which would likely be antagonistic to a radical Yemen; Chinese rivalry may
-        affect Soviet moves; Adeni nationalists, many close to Yemenis ousted and jailed by the UAR, seek freedom
-        from foreigners, not Egypt, and may be wary of Soviet arms through the UAR; read with NIE 30-1-66, Sept.
-        8). Made public: FRUS 1964–68, XXI (2000). Check: the place of issue.'
+        of National Estimates, coordinated with Current Intelligence, for the IRG/NEA; to be read with NIE 30-1-66,
+        Sept. 8). Made public: FRUS 1964–68, XXI (2000). Check: the place of issue.'
+- add:
+    entry:
+      id: cal.1966-10-12.middle-east-south-arabia-3
+      when: Oct. 12
+      date: '1966-10-12'
+      place: washington
+      thread: middle-east-south-arabia
+      also: *id001
+      part_of: cal.1966-10-12.middle-east-south-arabia
+      c: 'The same memorandum: more likely the federation splits into conservative and radical groupings, Aden going
+        alone or into a greater Yemen; Adeni nationalists, many close to Yemenis Egypt has ousted and jailed, want
+        freedom from foreign rule, not Egypt''s, and may be wary of Soviet arms through it. Radicals are unlikely
+        to take all South Arabia, the military power being mostly conservative; such a regime would be weak and
+        seek outside aid, the USSR an obvious source.'
+      n: '[FRUS 1964–68, XXI, doc. 78](https://history.state.gov/historicaldocuments/frus1964-68v21/d78). Made public:
+        FRUS 1964–68, XXI (2000).'
 - add:
     entry:
       id: cal.1966-10-12.middle-east-south-arabia-2
@@ -1043,15 +1096,15 @@ ops:
       - egypt
       - china
       part_of: cal.1966-10-12.middle-east-south-arabia
-      c: 'The same memorandum: almost any successor state gives the Communists a diplomatic presence and cover for
-        clandestine work; a radical one would seek Soviet aid, possibly some tens of millions a year. The Soviets
-        would likely work with Egypt at first, not displace it, seek no Western-style bases and shun any clash that
-        might bring in the United States.'
-      n: '[FRUS 1964–68, XXI, doc. 78](https://history.state.gov/historicaldocuments/frus1964-68v21/d78) (Aden alone
-        tiny and of little value, a "Greater Yemen" more attractive but besieged and costly to support; military
-        aid and a training mission possible; long castigating Western "imperialist" presence, Moscow can hardly
-        take over Western bases; a Saudi-influenced conservative federation might have no Communist presence; Chinese
-        rivalry may bear on Soviet activity). Made public: FRUS 1964–68, XXI (2000).'
+      c: 'The same memorandum on Moscow: almost any successor gives the Communists a diplomatic presence and cover
+        for clandestine work; a radical or progressive state would likely seek its aid, perhaps some tens of millions
+        of dollars a year, if one effective enough were found. Aden alone is of little value. The Soviets would
+        likely work with Egypt at first rather than risk relations, seek no Western-style bases and avoid any clash
+        that might bring in the United States.'
+      n: '[FRUS 1964–68, XXI, doc. 78](https://history.state.gov/historicaldocuments/frus1964-68v21/d78) (a greater
+        Yemen more attractive but besieged and costly; military aid and a training mission possible; a conservative
+        federation under Saudi sway the remote exception to a Communist presence). Made public: FRUS 1964–68, XXI
+        (2000).'
 - add:
     entry:
       id: cal.1966-10-12.ethiopia
@@ -1063,17 +1116,17 @@ ops:
       also:
       - somalia
       - soviet-union
-      c: 'Rostow to Johnson: decline Haile Selassie''s request for an early meeting and offer a personal representative,
-        as Katzenbach advised Oct. 7. The Emperor fears Somali rule of French Somaliland and Soviet arms to Somalia;
-        Korry has handled him well. The message keeps off a crash visit that would stir the Somalis, pushes him
-        to restraint and notes a regional disarmament plan, which Nyerere has proposed. Johnson approves.'
+      c: 'Rostow to Johnson: approve a message declining Selassie''s early meeting and offering a representative.
+        The Emperor fears Somali rule of French Somaliland, holding Ethiopia''s main outlet to the sea, with some
+        cause, and better Soviet arms to Somalia, mainly to get more U.S. military aid: an old blood feud like India
+        and Pakistan''s. The message avoids stirring the Somalis, urges restraint and notes regional disarmament,
+        which Nyerere has proposed. Johnson approves.'
       n: '[FRUS 1964–68, XXIV, doc. 318](https://history.state.gov/historicaldocuments/frus1964-68v24/d318) (8:30
-        a.m.; Tab B the proposed message, Tab C Korry''s cables, telegram 1162 from Addis Ababa, Sept. 22; French
-        Somaliland holds Ethiopia''s chief outlet to the sea; the fear of Soviet weapons chiefly a tactic for more
-        military aid; the old feud of Ethiopians and Somalis recalls India and Pakistan; the Soviets seem to agree
-        at least on averting an arms race; "Approve" checked). Made public: FRUS 1964–68, XXIV (1999). To check:
-        Katzenbach to Johnson, Oct. 7, 1966; telegram 1162 from Addis Ababa, Sept. 22 (both cited by FRUS 1964–68,
-        XXIV, doc. 318). Names: Rostow, Johnson, Haile Selassie, Katzenbach, Korry, Nyerere.'
+        a.m.; Tab B the message, Tab C Korry''s cables, telegram 1162 from Addis Ababa, Sept. 22; Rostow says Korry
+        has handled the Emperor very well and the aim is to avert violence and an arms race, on which the Soviets
+        seem to agree; "Approve" checked). Made public: FRUS 1964–68, XXIV (1999). To check: telegram 1162 from
+        Addis Ababa, Sept. 22 (cited by FRUS 1964–68, XXIV, doc. 318). Names: Rostow, Johnson, Haile Selassie, Korry,
+        Nyerere.'
       tags:
       - name:rostow-walt-w
       - name:johnson-lyndon-b
@@ -1081,6 +1134,23 @@ ops:
       - name:katzenbach-nicholas
       - name:korry-edward-m
       - name:nyerere-julius-k
+      follows:
+      - cal.1966-10-07.ethiopia
+- add:
+    entry:
+      id: cal.1966-10-07.ethiopia
+      when: Oct. 7
+      date: '1966-10-07'
+      thread: ethiopia
+      c: Katzenbach advises Johnson to decline politely Haile Selassie's request for an early meeting in Washington.
+      n: '[FRUS 1964–68, XXIV, doc. 318](https://history.state.gov/historicaldocuments/frus1964-68v24/d318) (Rostow,
+        Oct. 12; the memorandum not printed). Made public: FRUS 1964–68, XXIV (1999). To check: Katzenbach to Johnson,
+        Oct. 7, 1966. Names: Katzenbach, Johnson, Haile Selassie.'
+      tags:
+      - name:johnson-lyndon-b
+      - name:haile-selassie-i
+      - name:katzenbach-nicholas
+      - ok:fields-place
 - add:
     entry:
       id: cal.1966-10-12.thailand
@@ -1091,13 +1161,15 @@ ops:
       also:
       - vietnam-asian-trip
       - intelligence
-      c: 'CIA memorandum on Thailand for the President''s trip: rapid growth and nine years of stable military rule,
-        but a nascent insurgency backed by Peking and Hanoi, held in check so far; factional fighting in the Thanom–Praphat
-        government could flare, and its weakness is lack of popular support.'
+      c: 'CIA memorandum on Thailand for the President''s trip: skilled economic leadership, rapid growth and nine
+        years of stable rule by an autocratic but benevolent military oligarchy. A nascent insurgency backed by
+        Peking and Hanoi is held in check by long independence and an aroused government; but factional infighting
+        in the Thanom–Praphat government could flare without warning and hurt the fight, and its chief weakness
+        is lack of popular support.'
       n: '[FRUS 1964–68, XXVII, doc. 328](https://history.state.gov/historicaldocuments/frus1964-68v27/d328) (the
-        summary; prepared by Current Intelligence with National Estimates and Research; Thailand never colonized;
-        the government in its third year of stable rule; the body not printed). Made public: FRUS 1964–68, XXVII
-        (2000). Names: Thanom, Praphat, Johnson. Check: the place of issue.'
+        summary; the body not printed; one of a series for the countries on Johnson''s tour, by Current Intelligence
+        with National Estimates and Research and Reports). Made public: FRUS 1964–68, XXVII (2000). Names: Thanom,
+        Praphat, Johnson. Check: the place of issue.'
       tags:
       - name:thanom-kittikachorn
       - name:praphat-charusthein-rta
@@ -1112,15 +1184,15 @@ ops:
       also:
       - italy
       - britain
-      c: 'Fenoaltea to Rostow, emotionally: a NATO nuclear committee without a permanent Italian seat would endanger
-        Italy''s tie to NATO and its politics, the Italians reacting toward neutralism or Fascism; a 3–3 formula,
-        which he had heard Cleveland was told to fall back to, would leave Italy out. State assures the White House
-        it will hold to four permanent and two rotating members and change nothing without the President; Rostow
-        thinks Fenoaltea right on the danger.'
+      c: 'Fenoaltea to Rostow, in the most emotional representations Rostow has had from a diplomat in long: a NATO
+        nuclear committee without a permanent Italian seat, on top of the tripartite talks, would endanger Italy''s
+        ties to NATO and its politics; Italians, a proud people, expect equality with Britain, France and Germany
+        and might turn neutralist or Fascist. A 3–3 formula would leave Italy odd man out. State assures the White
+        House it will hold to four permanent and two rotating seats unless Johnson decides.'
       n: '[FRUS 1964–68, XII, doc. 126](https://history.state.gov/historicaldocuments/frus1964-68v12/d126) (memorandum,
-        Oct. 13, 2 p.m.; Italy expects equality with Britain, France and Germany, not the company of Belgium or
-        the Netherlands; the matter may arise with George Brown the next day). Made public: FRUS 1964–68, XII (2001).
-        Names: Fenoaltea, Rostow, Cleveland, Johnson. Check: the day of the call.'
+        Oct. 13, 2 p.m.; Fenoaltea had heard Cleveland was told to fall back to 3–3; Rostow thinks him basically
+        correct on the danger; the matter may arise with George Brown next day). Made public: FRUS 1964–68, XII
+        (2001). Names: Fenoaltea, Rostow, Cleveland, Johnson. Check: the day of the call.'
       tags:
       - name:fenoaltea-sergio
       - name:rostow-walt-w
@@ -1175,22 +1247,38 @@ ops:
       - vietnam-diplomacy
       follows:
       - cal.1966-10-03.vatican
-      c: 'Davis, giving Rostow the pros and cons asked for, on relations with the Vatican: it presses for Vietnam
-        peace talks; ties would ease quiet diplomacy, help America''s peace image, end an anomaly shared with the
-        Soviets and China, please Catholics and many Protestants, help on cases like Mindszenty''s and give information,
-        a historic step; after November Johnson would be as well placed to do it as any President for a long time.
-        He thinks the case for them the stronger.'
-      n: '[FRUS 1964–68, XII, doc. 306](https://history.state.gov/historicaldocuments/frus1964-68v12/d306) (it would
-        be a historic act of the administration, a welcome step by a Protestant President removing a long-standing
-        indignity, and give access to a great diplomatic capital, though not a world intelligence net; Goldberg''s
-        two publicized visits worried a member of the Curia for the Vatican''s impartiality; support from the churches
-        of the National Council, not the Southern Baptists or fundamentalists; the United States never severed relations
-        with the Papal States, Congress merely cut off the money a century ago; the Year Book lists the United States
-        with a blank). Made public: FRUS 1964–68, XII (2001). Names: Davis, Rostow, Mindszenty.'
+      c: 'Davis gives Rostow, at his request, pros and cons of relations with the Vatican. For: it presses for Vietnam
+        peace talks; a mission would coordinate and ease quiet diplomacy, all the more as a Curia member worries
+        that Goldberg''s publicized visits could cloud its impartiality; strengthen America''s peace image; end
+        an anomaly shared with the Soviets and China; and find support among National Council churches, though not
+        Southern Baptists or fundamentalists.'
+      n: '[FRUS 1964–68, XII, doc. 306](https://history.state.gov/historicaldocuments/frus1964-68v12/d306) (on foreign
+        policy grounds Davis finds the case for relations the stronger; the request and Melady''s memoranda). Made
+        public: FRUS 1964–68, XII (2001). Names: Davis, Rostow, Goldberg.'
       tags:
       - name:davis-nathaniel
       - name:rostow-walt-w
       - name:goldberg-arthur-j
+      - name:mindszenty-joseph
+- add:
+    entry:
+      id: cal.1966-10-13.vatican-3
+      when: Oct. 13
+      date: '1966-10-13'
+      place: washington
+      thread: vatican
+      part_of: cal.1966-10-13.vatican
+      c: 'Davis further for: American Catholics would welcome a Protestant President''s removing a long, senseless
+        indignity; relations would help in cases like Mindszenty''s and give information on Eastern Europe and a
+        great diplomatic capital, though no world intelligence net; the decision would be historic, and after November
+        Johnson would be as well placed to take it as any President for long. The U.S. never broke with the Papal
+        States: Congress only cut the mission''s money. On foreign policy he finds the case for stronger.'
+      n: '[FRUS 1964–68, XII, doc. 306](https://history.state.gov/historicaldocuments/frus1964-68v12/d306) (the
+        Vatican Year Book still lists the United States, with a blank). Made public: FRUS 1964–68, XII (2001). Names:
+        Davis, Mindszenty, Johnson.'
+      tags:
+      - name:davis-nathaniel
+      - name:rostow-walt-w
       - name:mindszenty-joseph
 - add:
     entry:
@@ -1200,18 +1288,18 @@ ops:
       place: washington
       thread: vatican
       part_of: cal.1966-10-13.vatican
-      c: 'Davis''s reasons against: opposition in the South and border states, loudest where white backlash works;
-        discreet channels exist already, the apostolic delegate and Reinhardt in Rome; relations might cost the
-        Vatican its impartiality; a Cardinal thinks them against the trend of history; some American bishops might
-        mind; the legation would have some 65,000 papal audiences to arrange.'
-      n: '[FRUS 1964–68, XII, doc. 306](https://history.state.gov/historicaldocuments/frus1964-68v12/d306) (opposition
-        noise out of all proportion to numbers; relations already normalizing, the religious issue quiescent, not
-        to be stirred up; since Pope John the Holy See moving from temporal and political involvement to a spiritual
-        role; the delegate''s accreditation to the hierarchy, whose central place relations might lessen; the North
-        American College now takes most of the heat). Made public: FRUS 1964–68, XII (2001). Names: Davis, Reinhardt.'
+      c: 'Davis against: opposition, out of proportion to its numbers, in the South and border states where white
+        backlash works; discreet channels exist already through the apostolic delegate and Reinhardt, and the religious
+        issue is quiet; relations might cost the Vatican its Cold War impartiality; a Cardinal thinks them against
+        the trend of history since Pope John''s turn to the spiritual; some American bishops might mind losing their
+        central place; a mission would have some 65,000 papal audiences to arrange.'
+      n: '[FRUS 1964–68, XII, doc. 306](https://history.state.gov/historicaldocuments/frus1964-68v12/d306) (the
+        delegate is accredited to the American hierarchy; the North American College now takes most of the heat
+        over audiences). Made public: FRUS 1964–68, XII (2001). Names: Davis, Reinhardt.'
       tags:
       - name:davis-nathaniel
       - name:reinhardt-g-frederick
+      - ok:name-untagged
 - add:
     entry:
       id: cal.1966-07-09.vatican
@@ -1236,26 +1324,44 @@ ops:
       time: 1966-10-13T22:45Z
       place: washington
       thread: west-germany
-      also:
+      also: &id002
       - europe-and-the-alliance
       follows:
       - cal.1966-10-07.europe-and-the-alliance
-      c: 'Lilienfeld, with Staden, gives Rusk, Puhan present, Carstens''s observations on Johnson''s Oct. 7 speech:
-        welcome, but new formulas may make Moscow think the U.S. opts for the status quo; reunification now read
-        as the end of détente, not its companion; Four-Power responsibility, self-determination and sole representation
-        absent; the border question left open to doubt; security must not leave the German question behind.'
+      c: 'Lilienfeld, with Staden, gives Rusk the Germans'' view of Johnson''s Oct. 7 speech: they welcome its avowal
+        of U.S. responsibilities to Europe, Atlantic interdependence and partnership with a united Europe, the wish
+        for understanding with the East, no secure peace while Germany is divided, and troop levels set by the threat,
+        Western cuts contingent on Soviet ones.'
       n: '[FRUS 1964–68, XV, doc. 182](https://history.state.gov/historicaldocuments/frus1964-68v15/d182) (6:45
-        p.m.; the U.S. had until now held that Germany''s borders await a peace settlement; in the German view security
-        and the German question are linked; Carstens welcomed the avowal of American responsibilities, the Atlantic
-        partnership with a united Europe, the wish to understand the East, no peace while Germany is cruelly divided,
-        and troop cuts tied to Soviet ones). Made public: FRUS 1964–68, XV (1999). Names: Lilienfeld, Staden, Carstens,
-        Rusk, Puhan, Johnson.'
+        p.m., in Rusk''s office; Puhan present). Made public: FRUS 1964–68, XV (1999). Names: Lilienfeld, Staden,
+        Carstens, Rusk, Puhan, Johnson.'
       tags:
       - name:lilienfeld-georg-von
       - name:berndt-von-staden
       - name:carstens-karl
       - name:rusk-dean
       - name:puhan-alfred
+      - name:johnson-lyndon-b
+- add:
+    entry:
+      id: cal.1966-10-13.west-germany-3
+      when: Oct. 13
+      date: '1966-10-13'
+      time: 1966-10-13T22:45Z
+      place: washington
+      thread: west-germany
+      also: *id002
+      part_of: cal.1966-10-13.west-germany
+      c: 'Carstens, through Lilienfeld, fears new formulas may let Moscow think the U.S. has opted for the status
+        quo: reunification now reads as détente''s end result, not its companion; Four-Power responsibility, self-determination
+        and sole representation are unmentioned; it is unclear whether borders still await a peace settlement; and
+        overcoming the two pacts'' confrontation on the status quo, with German progress no condition, worries Bonn,
+        which holds the two irrevocably linked.'
+      n: '[FRUS 1964–68, XV, doc. 182](https://history.state.gov/historicaldocuments/frus1964-68v15/d182). Made
+        public: FRUS 1964–68, XV (1999). Names: Carstens, Lilienfeld, Johnson.'
+      tags:
+      - name:lilienfeld-georg-von
+      - name:carstens-karl
       - name:johnson-lyndon-b
 - add:
     entry:
@@ -1267,12 +1373,12 @@ ops:
       also:
       - europe-and-the-alliance
       part_of: cal.1966-10-13.west-germany
-      c: 'Rusk to Lilienfeld: the President stressed reunification unusually; that it cannot come before a détente
-        is what Europeans, Germans included, have long said, and they are ahead of the U.S. in seeking the Eastern
-        Europeans; a short speech could not be complete. A fuller reply to come.'
-      n: '[FRUS 1964–68, XV, doc. 182](https://history.state.gov/historicaldocuments/frus1964-68v15/d182) (Rusk
-        promises to study the observations and comment in due time). Made public: FRUS 1964–68, XV (1999). Names:
-        Rusk, Lilienfeld.'
+      c: 'Rusk promises to study the observations and comment, and answers at once: the President stressed reunification
+        unusually; that it cannot come before a détente is what Europeans, Germans included, have long told the
+        U.S., and they are ahead of it in seeking the Eastern Europeans; a short speech could not be complete. A
+        fuller reply will come.'
+      n: '[FRUS 1964–68, XV, doc. 182](https://history.state.gov/historicaldocuments/frus1964-68v15/d182). Made
+        public: FRUS 1964–68, XV (1999). Names: Rusk, Lilienfeld.'
       tags:
       - name:rusk-dean
       - name:lilienfeld-georg-von
@@ -1302,18 +1408,35 @@ ops:
       thread: tunisia
       follows:
       - cal.1966-10-05.tunisia
-      c: 'Saunders to Rostow: clear up with Rusk what the President approved on Tunisian arms; Rusk has committed
-        the U.S. One course is the full year''s program, fancy hardware first; the other a slow start, training
-        and simple equipment, avoiding a splashy arms race with Algeria, which was Rusk''s line before he reversed.'
-      n: '[FRUS 1964–68, XXIV, doc. 167](https://history.state.gov/historicaldocuments/frus1964-68v24/d167) (AF
-        is preparing the paper; the Budget Bureau does not know whether to fight to keep the options open; the first
-        course argued for because Tunisians will be disappointed not to get all five years; neither option checked).
-        Made public: FRUS 1964–68, XXIV (1999). Names: Saunders, Rostow, Rusk, Johnson.'
+      c: 'Saunders asks Rostow to clear up with Rusk what Johnson approved on Tunisian arms, AF drafting and neither
+        NSC staff nor Budget knowing whether the choice is open. Rusk has told Bourguiba Jr. of a one-year program,
+        implicitly $5.2 million, a slice of the survey team''s five-year program, and so committed the U.S.: "maybe
+        all we can do is lie down and roll over."'
+      n: '[FRUS 1964–68, XXIV, doc. 167](https://history.state.gov/historicaldocuments/frus1964-68v24/d167). Made
+        public: FRUS 1964–68, XXIV (1999). Names: Saunders, Rostow, Rusk, Johnson, Bourguiba Jr.'
       tags:
       - name:saunders-harold-h
       - name:rostow-walt-w
       - name:rusk-dean
       - name:johnson-lyndon-b
+      - name:bourguiba-habib-jr
+- add:
+    entry:
+      id: cal.1966-10-13.tunisia-2
+      when: Oct. 13
+      date: '1966-10-13'
+      place: washington
+      thread: tunisia
+      part_of: cal.1966-10-13.tunisia
+      c: 'Saunders''s choices, if room remains: go all out this year, the fancy hardware first to make the program
+        palatable to Tunisians disappointed not to get all five years, Rusk''s present line; or go slow, training
+        and simple equipment, avoiding a splashy arms race with Algeria that moves the U.S. into Tunisia rather
+        than out, Rusk''s line before he reversed. Saunders would like to see the second worked out.'
+      n: '[FRUS 1964–68, XXIV, doc. 167](https://history.state.gov/historicaldocuments/frus1964-68v24/d167) (neither
+        choice checked). Made public: FRUS 1964–68, XXIV (1999). Names: Saunders, Rusk.'
+      tags:
+      - name:saunders-harold-h
+      - name:rusk-dean
 - add:
     entry:
       id: cal.1966-10-13.thailand-7
@@ -1541,10 +1664,10 @@ ops:
       when: Oct. 10
       date: '1966-10-10'
       thread: united-nations
-      c: 'U Thant is still thinking of another full term but for tactical reasons would defer the decision past
-        Nov. 3: he wants an extension to year''s end, recommended by the Security Council and granted without a
-        vote, and would say about the end of November he will accept, assuming progress on voluntary contributions
-        and perhaps Vietnam.'
+      c: 'U Thant is still thinking of another full term but for tactical reasons would put off deciding past Nov.
+        3: he wants an extension to year''s end, recommended by the Security Council and granted by the Assembly
+        without a vote on its President''s announcement that it accords with his wishes; about the end of November
+        he would tell the Council he will accept, assuming progress on voluntary contributions and perhaps Vietnam.'
       n: 'CIA Intelligence Information Special Report CSDB–312/02855–66, [FRUS 1964–68, XXXIII, doc. 401](https://history.state.gov/historicaldocuments/frus1964-68v33/d401)
         (report of Oct. 13, information dated Oct. 10; the source not declassified). Made public: FRUS 1964–68,
         XXXIII (2004). See [[cal.1966-12.united-nations]]. Names: U Thant. Check: that this is the information''s

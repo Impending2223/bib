@@ -1,6 +1,6 @@
 # FRUS, reading list 1966-10-3 (Oct. 11-13, 1966), Sonnet reader, Dec. 23, 2026
 
-The copy: the full text with footnotes of the 22 documents of `notes/frus-reading/1966-10-3.tsv`, in `1966-10-3.txt` of the readers' texts (from `sources/frus-text/`); no page offset; cited by volume, document and footnote. All 22 read whole. Before handing in, each document was printed again beside the lines written from it and the lines mended from the page (27 entries), and the richest records split into parts.
+The copy: the full text with footnotes of the 22 documents of `notes/frus-reading/1966-10-3.tsv`, in `1966-10-3.txt` of the readers' texts (from `sources/frus-text/`); no page offset; cited by volume, document and footnote. All 22 read whole. The first pass mended 27 entries from the page and split the richest records into parts, but had not printed again, or only in part, 13 of the 22 documents (this note first said all had been). Second pass, Dec. 23: those 13 (IV 265; VIII 325; X 141, 142; XII 126, 306; XV 182; XXI 78; XXIV 167, 318; XXVII 328; XXVIII 256; XXXIII 401) were each printed again whole, footnotes too, beside their lines: 19 entries mended and 8 added.
 
 ## Cites held up (C29)
 
