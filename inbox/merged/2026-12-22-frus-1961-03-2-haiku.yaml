@@ -1,0 +1,274 @@
+patch: frus-1961-03-2-haiku
+by: frus-1961-03-2 (Haiku reader), Dec. 22, 2026
+ops:
+- add:
+    entry:
+      id: cal.thread.iraq
+      s: Iraq
+      parent: middle-east
+    section: th
+    after: cal.thread.middle-east-yemen
+- add:
+    entry:
+      id: cal.thread.israel
+      s: Israel
+      parent: middle-east
+    section: th
+    after: cal.thread.iraq
+- add:
+    entry:
+      id: cal.thread.ethiopia
+      s: Ethiopia
+      parent: africa
+    section: th
+    after: cal.thread.africa-wheelus
+- edit:
+    id: cal.1961-03-01.middle-east
+    base: 64d25e44
+    set:
+      thread: iraq
+- edit:
+    id: cal.1961-03-02.middle-east
+    base: 1bc56401
+    set:
+      thread: iraq
+- edit:
+    id: cal.1961-03-07.middle-east
+    base: f63a8716
+    set:
+      thread: iraq
+- edit:
+    id: cal.1961-03-10.middle-east
+    base: dae524b1
+    set:
+      thread: israel
+- edit:
+    id: cal.1961-03-16.middle-east-3
+    base: ac0829a2
+    set:
+      thread: israel
+- edit:
+    id: cal.1961-04-01.middle-east
+    base: a7878073
+    set:
+      thread: israel
+- edit:
+    id: cal.1961-04-04.middle-east
+    base: 94603fa2
+    set:
+      thread: israel
+- edit:
+    id: cal.1961-04-11.middle-east
+    base: 8fb800e3
+    set:
+      thread: israel
+- edit:
+    id: cal.1961-04-13.middle-east
+    base: 1a51887f
+    set:
+      thread: israel
+- edit:
+    id: cal.1961-04-20.middle-east
+    base: 3e48d712
+    set:
+      thread: israel
+- edit:
+    id: cal.1961-02-21.africa-3
+    base: a12f4990
+    set:
+      thread: ethiopia
+- edit:
+    id: cal.1961-03-07.africa
+    base: 4c28a59d
+    set:
+      thread: ethiopia
+- edit:
+    id: cal.1961-03-08.canada
+    base: c572d0be
+    set:
+      when: Mar. 8, morning
+- add-words:
+    id: cal.1961-03-09.trade-2
+    after: end
+    words: By Dobrynin, the Soviets had assumed the license was for the grinding machines.
+    text: '[FRUS 1961–63, V, doc. 43](https://history.state.gov/historicaldocuments/frus1961-63v05/d43)'
+- add-words:
+    id: cal.1961-03-08.testing-3
+    after: end
+    words: A treaty honestly sought, McCloy adds, would gain the United States credit in responsible world opinion and could firm up its alliances.
+    text: '[FRUS 1961–63, VII, doc. 5](https://history.state.gov/historicaldocuments/frus1961-63v07/d5)'
+- add-words:
+    id: cal.1961-03-04.testing-9
+    after: end
+    words: '"You have my wholehearted confidence and support."'
+    text: '[FRUS 1961–63, VII, doc. 6](https://history.state.gov/historicaldocuments/frus1961-63v07/d6)'
+- add-words:
+    id: cal.1961-03-10.foreign-aid-3
+    after: end
+    words: The public effort would come between the aid message and the presentation of the detailed program.
+    text: '[FRUS 1961–63, IX, doc. 95](https://history.state.gov/historicaldocuments/frus1961-63v09/d95)'
+- to-check:
+    id: cal.1961-03-10.cuba-bay-of-pigs-6
+    add:
+    - JCSM-57-61, Feb. 3, 1961 (cited by FRUS 1961–63, X, doc. 57 n.1)
+- add-words:
+    id: cal.1961-03-10.cuba-bay-of-pigs-2
+    after: end
+    words: He sends two copies; the points do not call for immediate action. The Cuban force volunteered for plans No. 1 and No. 5, anything else to be cleared with its leaders; an alternative should be more than a haphazard suggestion.
+    text: '[FRUS 1961–63, X–XII, microfiche supp., doc. 247](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d247)'
+- add-words:
+    id: cal.1961-03-08.latin-america
+    after: end
+    words: Stress on illiteracy would offend unless offset by recognizing that Costa Rica and Uruguay are 90 percent literate, Chile and Argentina 80.
+    text: '[FRUS 1961–63, XII, doc. 6](https://history.state.gov/historicaldocuments/frus1961-63v12/d6)'
+- add-words:
+    id: cal.1961-03-10.spain
+    after: end
+    words: Many anti-Franco elements are anti-American, and democracy as Americans know it does not seem practicable for Spain now. The paper has the Country Team's unanimous support.
+    text: '[FRUS 1961–63, XIII, doc. 364](https://history.state.gov/historicaldocuments/frus1961-63v13/d364)'
+- add-words:
+    id: cal.1961-03-08.congo-3
+    after: end
+    words: He feels that practically all Afro-Asian states support Hammarskjöld.
+    text: '[FRUS 1961–63, XX, doc. 45](https://history.state.gov/historicaldocuments/frus1961-63v20/d45)'
+- add-words:
+    id: cal.1961-03-09.congo
+    after: end
+    words: The Department fully concurs in Stevenson's views.
+    text: '[FRUS 1961–63, XX, doc. 46](https://history.state.gov/historicaldocuments/frus1961-63v20/d46)'
+- add-words:
+    id: cal.1961-03-09.congo-2
+    after: end
+    words: He holds Hammarskjöld personally responsible, and says only Parliament could dismiss Lumumba.
+    text: '[FRUS 1961–63, XX, doc. 47](https://history.state.gov/historicaldocuments/frus1961-63v20/d47)'
+- add-words:
+    id: cal.1961-03-06.taiwan
+    after: end
+    words: It argues that a new administration can most easily alter policies while it is new, and that the two governments should reach a basic understanding sooner rather than later.
+    text: '[FRUS 1961–63, XXII, doc. 12](https://history.state.gov/historicaldocuments/frus1961-63v22/d12) (n.2)'
+- add-words:
+    id: cal.1961-03-10.taiwan
+    after: end
+    words: Ending the confrontation around the offshores could turn the civil war into a period of de facto peace.
+    text: '[FRUS 1961–63, XXII, doc. 12](https://history.state.gov/historicaldocuments/frus1961-63v22/d12)'
+- to-check:
+    id: cal.1961-03-10.taiwan-2
+    add:
+    - Parsons to McGhee, memorandum, Mar. 10, 1961 (cited by FRUS 1961–63, XXII, doc. 12 n.3)
+- add-words:
+    id: cal.1961-03-07.indonesia-2
+    after: end
+    words: Of the loans, $510 million is economic.
+    text: '[FRUS 1961–63, XXIII, doc. 151](https://history.state.gov/historicaldocuments/frus1961-63v23/d151)'
+- add-words:
+    id: cal.1961-03-07.indonesia-4
+    after: end
+    words: The Indonesians are willing to pay hard currency for some of the equipment.
+    text: '[FRUS 1961–63, XXIII, doc. 152](https://history.state.gov/historicaldocuments/frus1961-63v23/d152)'
+- to-check:
+    id: cal.1961-03-07.indonesia-3
+    add:
+    - Embassy telegram 2154 from Djakarta (cited by FRUS 1961–63, XXIII, doc. 152 n.1)
+- to-check:
+    id: cal.1961-03-07.china-2
+    add:
+    - Department of State to Warsaw, telegram 931 (cited by FRUS 1961–63, XXII, doc. 11 n.2)
+- add-words:
+    id: cal.1961-03-10.laos-5
+    after: end
+    words: Talk of military hardware forgets that the situation is in essence political.
+    text: '[FRUS 1961–63, XXIV, doc. 28](https://history.state.gov/historicaldocuments/frus1961-63v24/d28)'
+- add-words:
+    id: cal.1961-03-10.laos-6
+    after: end
+    words: The step would come before any decision to go all the way.
+    text: '[FRUS 1961–63, XXIV, doc. 29](https://history.state.gov/historicaldocuments/frus1961-63v24/d29)'
+- to-check:
+    id: cal.1961-03-10.press-and-broadcasting
+    add:
+    - Murrow to Bundy, Mar. 10, 1961 (cited by FRUS 1961–63, XXV, doc. 120 n.1)
+- add-words:
+    id: cal.1961-03-08.space
+    after: end
+    words: The U.N., Rusk says, is the place for that exchange, not for arranging cooperation among the producers.
+    text: '[FRUS 1961–63, XXV, doc. 358](https://history.state.gov/historicaldocuments/frus1961-63v25/d358)'
+- add-words:
+    id: cal.1961-03-08.space-3
+    after: end
+    words: Much, he says, can be done with the free countries apart from the Soviet Union and the U.N.; NASA would be glad to cooperate with a multilateral European venture.
+    text: '[FRUS 1961–63, XXV, doc. 358](https://history.state.gov/historicaldocuments/frus1961-63v25/d358)'
+- follows:
+    id: cal.1961-03-07.laos
+    add:
+    - cal.1961-03-07.laos-4
+    basis: the printed order alone ([FRUS 1961–63, XXIV, doc. 23](https://history.state.gov/historicaldocuments/frus1961-63v24/d23) before doc. 24)
+- follows:
+    id: cal.1961-03-07.indonesia-3
+    add:
+    - cal.1961-03-07.indonesia
+    basis: the printed order alone ([FRUS 1961–63, XXIII, doc. 151](https://history.state.gov/historicaldocuments/frus1961-63v23/d151) before doc. 152)
+- follows:
+    id: cal.1961-03-08.testing-4
+    add:
+    - cal.1961-03-08.testing-2
+    basis: the printed order alone ([FRUS 1961–63, VII, doc. 5](https://history.state.gov/historicaldocuments/frus1961-63v07/d5) before doc. 6)
+- follows:
+    id: cal.1961-03-02.middle-east
+    add:
+    - cal.1961-03-01.middle-east
+- follows:
+    id: cal.1961-03-07.middle-east
+    add:
+    - cal.1961-03-01.middle-east
+- follows:
+    id: cal.1961-03-16.middle-east-3
+    add:
+    - cal.1961-03-10.middle-east
+- follows:
+    id: cal.1961-04-01.middle-east
+    add:
+    - cal.1961-03-16.middle-east-3
+- follows:
+    id: cal.1961-04-04.middle-east
+    add:
+    - cal.1961-04-01.middle-east
+- follows:
+    id: cal.1961-04-11.middle-east
+    add:
+    - cal.1961-04-04.middle-east
+- follows:
+    id: cal.1961-03-09.testing
+    add:
+    - cal.1961-03-08.testing-2
+- follows:
+    id: cal.1961-03-23.testing
+    add:
+    - cal.1961-03-08.testing-4
+- follows:
+    id: cal.1961-03-18.soviet-union
+    add:
+    - cal.1961-03-17.press-and-broadcasting
+- follows:
+    id: cal.1961-03-09.congo
+    add:
+    - cal.1961-03-08.congo-2
+- follows:
+    id: cal.1961-03-10.laos-5
+    add:
+    - cal.1961-03-09.laos
+- follows:
+    id: cal.1961-03-10.laos-6
+    add:
+    - cal.1961-03-09.laos
+- follows:
+    id: cal.1961-03-07.africa
+    add:
+    - cal.1961-02-21.africa-3
+- follows:
+    id: cal.1961-03-10.taiwan
+    add:
+    - cal.1961-03-06.taiwan
+- follows:
+    id: cal.1961-03-13.foreign-aid-3
+    add:
+    - cal.1961-03-10.foreign-aid-3
