@@ -2842,6 +2842,19 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - Pisani's vote on the censure motion: note 52 gives May 22, note 13 and the chronology May 18; the calendar keeps May 18.
 - No thread for Ireland or Dahomey: the entries of Nov. 3 (Lynch) and Nov. 21 (Soglo) stand under `france`.
 
+### De Gaulle, *Discours et messages*, vol. 5, the year 1968 (patches `2026-12-22-discours-5-1968-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
+- Ceaușescu's welcome, toast and addresses of May 14-18, which de Gaulle answers (`cal.1968-05-14.comecon` and after): their words are not in the source; look in *Scînteia* and Agerpres.
+- Demirel's toast of Oct. 26 (`cal.1968-10-26.turkey`) and Lübke's of Feb. 3 (`cal.1968-02-03.west-germany`): not in the source.
+- El Baccouche (`cal.1968-04-04.france`): the Libyan premier's name as usually spelled.
+- Exchange control (`cal.1968-05.economy-franc`): the day it began, May 29 (note 66) or May 31 (chronology).
+- March of May 29 (`cal.1968-05-29.france-2`): the route, Bastille to Saint-Lazare (note 46) or Nation to République (the May 30 headnote).
+- The days of the four recognitions of Biafra (Ivory Coast, Gabon, Tanzania, Zambia), undated in note 68 (`cal.1968-09-09.france-8`).
+- Note 96 gives Oct. 12-22, 1968 for Apollo 8's flight round the moon: the flight of those weeks is Apollo 7 (`cal.1968-10-11.space`, Oct. 11-22); nothing told from the note.
+- The Viansson-Ponté article of Mar. 15 and the other witnesses the notes name (`inbox/witnesses/2026-12-22-discours-5-1968-*.yaml`): none read.
+- Mémoires de guerre (notes 14, 15, 40, 41, 70, 71): no card.
+- Name entries (Part III) proposed: Michel Droit, Pierre Viansson-Ponté.
+- No thread for Madagascar, Zambia or Nigeria: their entries stand under `france`, `africa`.
+
 ## Documents diplomatiques français 1960, tome I, nos. 1-42 (ddf-1960-1a, merged Dec. 23, 2026)
 
 - `cal.1960-01-21.africa-7`: the day of the Ladgham talk (the Tunisian note of Jan. 28 gives Jan. 21, Boegner Jan. 22); look in Tunisian records.

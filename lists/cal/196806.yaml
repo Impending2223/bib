@@ -1698,6 +1698,12 @@ entries:
     n: '[[w.cq-weekly-report]], June 7, 1968, 1434; [[w.cq-weekly-report]], June 7, 1968, 1369, 1433 (the conference refused, June 5). The time is CQ''s: about twelve hours after the shooting (1434). Check: the day of Ford''s and Poff''s words; CQ gives them in the debate on a conference without a day (1434). Names: Robert Kennedy, Celler, Albert, Boggs, Ford, Poff.'
     tags: [name:kennedy-robert-f, name:celler-emanuel, name:albert-carl, name:boggs-hale, name:ford-gerald-r, name:poff-richard-h]
     time_zone: America/New_York
+  - id: cal.1968-06-05.france
+    when: June 5–7
+    date: '1968-06-05'
+    thread: france
+    c: 'Work resumes: June 5 at Électricité de France, the coal mines and steel, June 6 on the railways, June 7 at the posts and telecommunications; from June 4 to 18 it resumes, first in the public services, then in industry.'
+    n: '[[w.gaulle-discours-et-messages-5]], June 7, 1968, headnote; chronology, 1968.'
   - id: cal.1968-06-06.europe-and-the-alliance-france
     when: June 6
     date: '1968-06-06'
@@ -1951,8 +1957,16 @@ entries:
     time_approx: true
     place: los-angeles
     thread: assassination
-    c: 'Los Angeles, Good Samaritan, the press room, twenty-five hours and forty-seven minutes after the shooting. Mankiewicz: "Senator Robert Francis Kennedy died at 1:44 A.M. today, June 6, 1968. With Senator Kennedy at the time of his death were his wife, Ethel; his sisters, Mrs. Stephen Smith and Patricia Lawford; brother-in-law Stephen Smith; and Mrs. John F. Kennedy. He was forty-two years old." Asked the cause: "the gunfire attack ... the bullet that went into the head near the right ear." Edward Kennedy''s name later added.'
-    n: '[[w.witcover-85-days]], 290. See [[cal.1968-06-05.robert-kennedy]]. Names: Mankiewicz, Robert Kennedy, Edward Kennedy.'
+    c: 'Los Angeles, Good Samaritan, the press room, twenty-five hours and forty-seven minutes after the shooting.{2} Mankiewicz: "Senator Robert Francis Kennedy died at 1:44 A.M. today, June 6, 1968. With Senator Kennedy at the time of his death were his wife, Ethel; his sisters, Mrs. Stephen Smith and Patricia Lawford; brother-in-law Stephen Smith; and Mrs. John F. Kennedy. He was forty-two years old." Asked the cause: "the gunfire attack ... the bullet that went into the head near the right ear." Edward Kennedy''s name later added.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.witcover-85-days]], 290; [[w.gaulle-discours-et-messages-5]], 1968 n.49. See [[cal.1968-06-05.robert-kennedy]]. Names: Mankiewicz, Robert Kennedy, Edward Kennedy.'
+    src:
+      c: f4ec40c3
+      rows:
+        - 'w.witcover-85-days 290: 2, 3'
+        - 'w.gaulle-discours-et-messages-5 1968 n.49: 2'
     tags: [name:mankiewicz-frank, name:kennedy-robert-f, name:kennedy-edward-m, state:ca, city:los-angeles, a:place:los-angeles]
     time_zone: America/Los_Angeles
   - id: cal.1968-06-06.robert-kennedy-3
@@ -2166,6 +2180,142 @@ entries:
     c: Saigon, Districts 5, 6, 1 and 2. June 7 to 14 dozens of uneven fights between the forces' infantry detachments and the Saigon 5th and 9th Airborne, 4th and 6th Ranger and 81st Commando Battalions, backed by tanks, armored cars and hundreds of sorties. By the history's count two battalions of Subregions 1 and 2 lose nearly all their company and battalion commanders; Companies 1 and 2 of Battalion Phú Lợi are down to one or two men. The forces' guns also fire on Tân Sơn Nhứt, the port, the Navy command, the city hall and the American embassy. The second phase of the second wave ends June 13.
     n: '[[w.lich-su-khang-chien-chong-my]], V, 193–94. See [[cal.1968-05-27.vietnam-may-offensive]]. The history gives the phase ending "June 13". Check: the days of the gunfire. The figures are the history''s.'
     tags: [polity:drv, polity:rvn, polity:us, a:place:saigon, a:place:tan-son-nhut]
+  - id: cal.1968-06-07.france
+    when: June 7
+    date: '1968-06-07'
+    place: paris
+    thread: france
+    c: 'De Gaulle to Michel Droit on radio and television: on May 29 he was tempted to retire, as after Dakar in 1940, in London in March 1942, in 1946, when he left, in 1954 and on the evening of the first ballot of 1965; he stayed lest subversion sweep away the Republic, and the answer of May 30 confirmed him.'
+    n: '[[w.gaulle-discours-et-messages-5]], June 7, 1968, radio and television interview with Droit. Names: de Gaulle, Droit.'
+    tags: [name:de-gaulle-charles, name:michel-droit, ok:fields-time]
+    time_range:
+      - 1968-06-07T18:00Z
+      - 1968-06-07T21:00Z
+    time_band: evening
+    time_zone: Europe/Paris
+  - id: cal.1968-06-07.france-2
+    when: June 7
+    date: '1968-06-07'
+    place: paris
+    thread: france
+    also: [europe-and-the-alliance]
+    follows:
+      - cal.1968-06-07.france
+    c: 'De Gaulle: the Romanian visit was essential for East-West relations and peace; he risked something for five days, the situation at home still impossible to grasp, but was in touch with Paris hour by hour.'
+    n: '[[w.gaulle-discours-et-messages-5]], June 7, 1968, radio and television interview with Droit. See [[cal.1968-05-14.france]]. The order: after [[cal.1968-06-07.france]], the order of the record as printed ([[w.gaulle-discours-et-messages-5]], June 7, 1968, radio and television interview with Droit). Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
+    time_range:
+      - 1968-06-07T18:00Z
+      - 1968-06-07T21:00Z
+    time_band: evening
+    time_zone: Europe/Paris
+  - id: cal.1968-06-07.france-3
+    when: June 7
+    date: '1968-06-07'
+    place: paris
+    thread: france
+    also: [communist-parties-abroad]
+    follows:
+      - cal.1968-06-07.france-2
+    c: 'De Gaulle: the explosion came in the university from groups revolting against the mechanical, consumer society, East or West; the "totalitarian" Communist enterprise, furious at a revolution outside it, drowned it in a general strike with pickets prepared in advance, to get an apparent wage rise and then the President''s abdication; 10 to 13 percent would have come anyway in 1968–69. The government kept the street limiting injuries and the police did its duty; no other regime would have stayed so coherent. By Droit''s account, neither government, opinion, opposition nor unions saw the crisis coming.'
+    n: '[[w.gaulle-discours-et-messages-5]], June 7, 1968, radio and television interview with Droit. See [[cal.1968-06-07.france]]. The order: after [[cal.1968-06-07.france-2]], the order of the record as printed ([[w.gaulle-discours-et-messages-5]], June 7, 1968, radio and television interview with Droit). Names: de Gaulle, Droit.'
+    tags: [name:de-gaulle-charles, name:michel-droit]
+    time_range:
+      - 1968-06-07T18:00Z
+      - 1968-06-07T21:00Z
+    time_band: evening
+    time_zone: Europe/Paris
+  - id: cal.1968-06-07.france-4
+    when: June 7
+    date: '1968-06-07'
+    place: paris
+    thread: france
+    follows:
+      - cal.1968-06-07.france-3
+    c: 'De Gaulle on the reshuffle, many French disappointed by Droit''s account: natural to relieve men in such a crisis; Couve de Murville and Debré both eminent, economy and foreign affairs now closely bound.{1} The Premier proposed the change and he accepted it.{2}'
+    n: '[[w.gaulle-discours-et-messages-5]], June 7, 1968, radio and television interview with Droit. See [[cal.1968-05-31.france-2]]. The order: after [[cal.1968-06-07.france-3]], the order of the record as printed ([[w.gaulle-discours-et-messages-5]], June 7, 1968, radio and television interview with Droit). Names: de Gaulle, Droit, Couve de Murville, Debré.'
+    src:
+      c: cd287dd4
+      rows:
+        - 'w.gaulle-discours-et-messages-5 June 7, 1968, radio and television interview with Droit: 1, 2'
+    tags: [name:de-gaulle-charles, name:michel-droit, name:couve-de-murville-maurice, name:debre-michel]
+    time_range:
+      - 1968-06-07T18:00Z
+      - 1968-06-07T21:00Z
+    time_band: evening
+    time_zone: Europe/Paris
+  - id: cal.1968-06-07.france-5
+    when: June 7
+    date: '1968-06-07'
+    place: paris
+    thread: france
+    follows:
+      - cal.1968-06-07.france-4
+    c: 'De Gaulle: a society swept by the machine from country to town, shaken by two wars and the end of empires, in a world stirred to its depths, witness yesterday''s drama in America, by absurd conflicts, under a nuclear mortgage and media set on the sensational, cannot be placid; mechanical civilization lifts living standards but grips the individual, under communism the most, under capitalism too.'
+    n: '[[w.gaulle-discours-et-messages-5]], June 7, 1968, radio and television interview with Droit. The drama in America: Robert Kennedy''s assassination (note 49, June 6). See [[cal.1968-06-07.france]]. The order: after [[cal.1968-06-07.france-4]], the order of the record as printed ([[w.gaulle-discours-et-messages-5]], June 7, 1968, radio and television interview with Droit). Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
+    time_range:
+      - 1968-06-07T18:00Z
+      - 1968-06-07T21:00Z
+    time_band: evening
+    time_zone: Europe/Paris
+  - id: cal.1968-06-07.france-6
+    when: June 7
+    date: '1968-06-07'
+    place: paris
+    thread: france
+    follows:
+      - cal.1968-06-07.france-5
+    c: 'De Gaulle: communism''s answer is constraint, capitalism''s leaves the non-owners alienated; participation gives all in a firm a share of its gains and investment, information and elected representatives, the line he opened with the works councils of 1945 and the ordinances of 1959 and 1967, and the shake should now let it be carried out; a firm still needs a head; a revolution if that means changing deeply the workers'' dignity and condition, not tumults. Agriculture''s change to take ten years more. Droit: workers'' spokesmen have more or less always held participation to be wind and bluff.{1} No one, himself included, could make the reform alone; structures and circles, labor''s above all, had resisted it, and he is very resolved to go on. Farm participation societies are forming everywhere.{2}'
+    n: '[[w.gaulle-discours-et-messages-5]], June 7, 1968, radio and television interview with Droit. See [[cal.1968-06-07.france]]. The order: after [[cal.1968-06-07.france-5]], the order of the record as printed ([[w.gaulle-discours-et-messages-5]], June 7, 1968, radio and television interview with Droit). Names: de Gaulle, Droit.'
+    src:
+      c: 830429fd
+      rows:
+        - 'w.gaulle-discours-et-messages-5 June 7, 1968, radio and television interview with Droit: 1, 2'
+    tags: [name:de-gaulle-charles, name:michel-droit]
+    time_range:
+      - 1968-06-07T18:00Z
+      - 1968-06-07T21:00Z
+    time_band: evening
+    time_zone: Europe/Paris
+  - id: cal.1968-06-07.france-7
+    when: June 7
+    date: '1968-06-07'
+    place: paris
+    thread: france
+    follows:
+      - cal.1968-06-07.france-6
+    c: 'De Gaulle: the university, its old Napoleonic form collapsed, to be rebuilt completely; disciplines tied to practical fields and careers, regional in character, open to students who mean to study, run with the participation of all teachers and students through representatives chosen by all, not small groups. Droit: students felt they were not taken seriously.{1} Students'' anguish in the consumer society comes of its offering no ideal, which they can find in participation.{2}'
+    n: '[[w.gaulle-discours-et-messages-5]], June 7, 1968, radio and television interview with Droit. See [[cal.1968-06-07.france]]. The order: after [[cal.1968-06-07.france-6]], the order of the record as printed ([[w.gaulle-discours-et-messages-5]], June 7, 1968, radio and television interview with Droit). Names: de Gaulle, Droit.'
+    src:
+      c: da09c996
+      rows:
+        - 'w.gaulle-discours-et-messages-5 June 7, 1968, radio and television interview with Droit: 1, 2'
+    tags: [name:de-gaulle-charles, name:michel-droit]
+    time_range:
+      - 1968-06-07T18:00Z
+      - 1968-06-07T21:00Z
+    time_band: evening
+    time_zone: Europe/Paris
+  - id: cal.1968-06-07.france-8
+    when: June 7
+    date: '1968-06-07'
+    place: paris
+    thread: france
+    follows:
+      - cal.1968-06-07.france-7
+    c: 'De Gaulle: the Assembly, its majority only two or three votes and mortgaged by a few dissidents, was bound to be dissolved; elections June 23 and 30, everything at stake; a wider government base to follow good results, to Droit''s question whether men never yet in government should join; the referendum, set for June 16, to be held in its time.{1} He calls on the French to unite by their vote around the President.{2}'
+    n: '[[w.gaulle-discours-et-messages-5]], June 7, 1968, radio and television interview with Droit. See [[cal.1968-06-07.france]]. The order: after [[cal.1968-06-07.france-7]], the order of the record as printed ([[w.gaulle-discours-et-messages-5]], June 7, 1968, radio and television interview with Droit). Names: de Gaulle, Droit.'
+    src:
+      c: 3406fb3f
+      rows:
+        - 'w.gaulle-discours-et-messages-5 June 7, 1968, radio and television interview with Droit: 1, 2'
+    tags: [name:de-gaulle-charles, name:michel-droit]
+    time_range:
+      - 1968-06-07T18:00Z
+      - 1968-06-07T21:00Z
+    time_band: evening
+    time_zone: Europe/Paris
   - id: cal.1968-06-08.robert-kennedy
     when: June 8
     date: '1968-06-08'
@@ -4893,6 +5043,12 @@ entries:
       rows:
         - 'w.yang-jisheng-tiandi-fanfu I, 509–510: all'
     tags: [polity:prc, a:place:nanning]
+  - id: cal.1968-06-23.france
+    when: June 23
+    date: '1968-06-23'
+    thread: france
+    c: 'First round of the French legislative elections: candidates of the Union pour la Défense de la République over 46 percent, up nearly 8 points on Mar. 5, 1967; the Communists down nearly 2½ points, the Center more than 5; of 154 seats filled, 144 to government supporters, 6 to Communists, 4 to Center men who had not voted censure.'
+    n: '[[w.gaulle-discours-et-messages-5]], June 29, 1968, headnote.'
   - id: cal.1968-06-24.crime-and-hijacking-guns
     when: June 24
     date: '1968-06-24'
@@ -5584,6 +5740,15 @@ entries:
         - 'w.macfarquhar-maos-last-revolution 264–267: all'
         - 'via x.1968-06-28.nanjing-caimao-report-on-shijiazhuang: all'
     tags: [polity:prc, vis:only:prc, name:mao-zedong, a:place:nanjing, a:place:shijiazhuang]
+  - id: cal.1968-06-28.west-germany
+    when: June 28
+    date: '1968-06-28'
+    place: paris
+    thread: west-germany
+    also: [france]
+    c: 'Élysée, the farewell to the West German ambassador, Klaiber, leaving for the Foreign Ministry to coordinate Franco-German affairs under the 1963 treaty. De Gaulle: relations good, friendly and fruitful for nearly five years; Lübke, Kiesinger and Brandt privileged friends; Adenauer''s name attached to the cooperation.'
+    n: '[[w.gaulle-discours-et-messages-5]], June 28, 1968, toast to Klaiber; 1968 n.53. Names: de Gaulle, Klaiber, Lübke, Kiesinger, Brandt, Adenauer.'
+    tags: [name:de-gaulle-charles, name:manfred-klaiber, name:lubke-heinrich, name:kiesinger-kurt-georg, name:brandt-willy, name:adenauer-konrad]
   - id: cal.1968-06-29.court-fortas
     when: June 29
     date: '1968-06-29'
@@ -5677,6 +5842,18 @@ entries:
     n: '[[w.lich-su-khang-chien-chong-my]], V, 196–97. The team''s names are Dương, Trung and Bảy. Check: the clock, whose it is.'
     tags: [polity:drv, polity:rvn, a:place:ben-luc, a:place:saigon]
     time_zone: Asia/Ho_Chi_Minh
+  - id: cal.1968-06-29.france
+    when: June 29
+    date: '1968-06-29'
+    place: paris
+    thread: france
+    c: 'De Gaulle''s broadcast on the eve of the second round: last month all was going; his appeal of May 30 broke the spell; vote for a Parliament with a strong, coherent majority. A hard effort of production and work ahead to stop inflation and unemployment; above all the social mutation, participation the rule, in firms and universities.{1} The effort is of productivity too, to keep price rises from eating wages and family allowances, with cooperation in the Common Market and wider trade.{2}'
+    n: '[[w.gaulle-discours-et-messages-5]], June 29, 1968, radio and television allocution. See [[cal.1968-06-23.france]]. Names: de Gaulle.'
+    src:
+      c: 1dbdbae1
+      rows:
+        - 'w.gaulle-discours-et-messages-5 June 29, 1968, radio and television allocution: 1, 2'
+    tags: [name:de-gaulle-charles]
   - id: cal.1968-06-30.opinion
     when: June 30
     date: '1968-06-30'
@@ -5693,8 +5870,12 @@ entries:
     when: June 30
     date: '1968-06-30'
     thread: france
-    c: France. The Gaullists win a majority of the Assembly (Check the seats).
-    n: 'See [[cal.1968-05-22.europe-and-the-alliance]]. Names: de Gaulle.'
+    c: 'France. The Gaullists win a majority of the Assembly (Check the seats).{1} The new Assembly: Union des Démocrates pour la République 292, Independent Republicans 61, Progress and Modern Democracy 33, FGDS 57, Communists 34, unattached 9.{2}'
+    n: '[[w.gaulle-discours-et-messages-5]], 1968 n.56. See [[cal.1968-05-22.europe-and-the-alliance]]. Names: de Gaulle.'
+    src:
+      c: 5faa49ac
+      rows:
+        - 'w.gaulle-discours-et-messages-5 1968 n.56: 2'
     tags: [name:de-gaulle-charles, a:polity:fr]
   - id: cal.1968-06-30.state-and-city-finance-us
     when: June 30
@@ -6386,3 +6567,12 @@ entries:
     c: 'A few days after Moyers''s radio interview of June 14, Mondale: for Humphrey as the most liberal of the three.'
     n: '[[w.chester-american-melodrama]], 154. See [[cal.1968-06-14.elections-1968-3]]. Names: Mondale, Moyers, Humphrey. Check: the day.'
     tags: [name:mondale-walter-f, name:humphrey-hubert-h, name:moyers-bill]
+  - id: cal.1968-06.france
+    when: June
+    date: 1968-06
+    at: after 1968-06-01
+    place: paris
+    thread: france
+    c: By June 7 the government announces financial aid to small and middle-sized firms, their treasuries drained by the crisis; Droit calls the damage the more dramatic with the Common Market's July 1 step near.
+    n: '[[w.gaulle-discours-et-messages-5]], June 7, 1968, radio and television interview with Droit (Droit''s question). Names: Droit. Check: the day.'
+    tags: [name:michel-droit]
