@@ -1,0 +1,133 @@
+patch: 2026-12-23-b18-ambrose-1-merge-a
+by: merger part A, b18-ambrose-1 (w.ambrose-nixon-1987; w.witcover-resurrection-of-richard-nixon)
+ops:
+- add-words:
+    id: cal.1960-11.elections-1960-2
+    after: end
+    words: His daughters, friends, many supporters and the President urge him to demand a recount in Texas and Illinois, where charges of fraud are widespread and persistent.
+    item: '[[w.ambrose-nixon-1987]], 606'
+- names:
+    id: cal.1960-11.elections-1960-2
+    add:
+    - Eisenhower
+    tags:
+    - name:eisenhower-dwight-d
+- add-words:
+    id: cal.1962-03.republican-party-2
+    after: end
+    words: It stays on the list half a year, sells more than a quarter of a million copies and earns more than $200,000 in royalties; Nixon is proud of this first book.
+    item: '[[w.ambrose-nixon-1987]], 640'
+- add-words:
+    id: cal.1962-11-05.elections-1962
+    after: end
+    words: 'It is a four-hour telethon, Pat and the girls on the sofa, and goes badly: he begins "When I become Pres . . ." for "When I become Governor of the United States." Brown, at his last rally, calls it proof of the stepping-stone charge, then asks to "elect good Democrats like Tommy Kuchel," correcting himself to Richard Richards, Kuchel''s opponent. The papers bury both; the *Times* carries only Nixon''s.'
+    item: '[[w.ambrose-nixon-1987]], 667'
+- to-check:
+    id: cal.1962-11-05.elections-1962
+    add: '*Los Angeles Herald Examiner*, *Los Angeles Times* and *San Francisco Chronicle*, Nov. 6, 1962 (cited by [[w.ambrose-nixon-1987]], 667 n.60)'
+- names:
+    id: cal.1962-11-05.elections-1962
+    add:
+    - Pat Nixon
+    - Brown
+    - Kuchel
+    - Richards
+- add-words:
+    id: cal.1962-11-06.elections-1962-4
+    after: end
+    words: He reached that view when the missile crisis broke.
+    item: '[[w.ambrose-nixon-1987]], 667'
+- edit:
+    id: cal.1962-11-06.elections-1962-5
+    base: 251e5b77
+    set:
+      c: Election Day. Nixon and Pat vote at six-thirty rising, sixth and seventh at their polling place. Nixon notes "Only God & people know who is winning," then predicts 50½ to 49½, "by a noze only hope my noze is longer." In the count Brown runs up big margins in Los Angeles, to be overcome in Orange County and San Diego; toward midnight Nixon writes "Never."
+      n: '[[w.ambrose-nixon-1987]], 667–68. To check: Witcover, *The Resurrection of Richard Nixon*, 31, and Klein, *Making It Perfectly Clear*, 53 (cited by [[w.ambrose-nixon-1987]], 667–68 nn.61–62). Names: Nixon, Pat Nixon, Brown. The call to Hess: [[cal.1962-11-06.elections-1962-4]].'
+    kind: correct
+- edit:
+    id: cal.1962-11-07.elections-1962-11
+    base: f8be9009
+    set:
+      c: 'Why Nixon faces the reporters is told three ways. By Nixon, he hears them on television ask insultingly "Where''s Nixon?" and says "I''m going down there." By Klein, Ray Arbuthnot and Jack Drown say, "You can''t let the press chase you out the back door." By a third, Haldeman, angered by reporters'' snickers, bursts into a diatribe against "the liberal press." In the elevator Nixon: "We fought hard. We fought clean."'
+    kind: reword
+- cite:
+    id: cal.1962-11-07.elections-1962-3
+    item: '[[w.ambrose-nixon-1987]], 668–69 (the remark "like being bitten")'
+- edit:
+    id: cal.1962-11-07.elections-1962-6
+    base: aff43d35
+    set:
+      c: 'He thanks volunteers, outspent two to one; calls the victories of Rockefeller, Scranton, Rhodes and Romney "the most significant result" and a "revitalization"; says the economy must "get going again," and that defense contracts are "the way the political game is played." He goes home to his family: "We didn''t win. And I take the responsibility for any mistakes."'
+      n: '[[w.ambrose-nixon-1987]], 670–71. Names: Nixon, Rockefeller, Scranton, Rhodes, Romney.'
+      also:
+      - republican-party
+    kind: correct
+- tag:
+    id: cal.1962-11-07.elections-1962-6
+    remove:
+    - name:kennedy-john-f
+    - name:khrushchev-nikita-s
+    - name:brown-edmund-g
+- add-words:
+    id: cal.1962-11-07.elections-1962-5
+    after: end
+    words: He asks whether Kennedy, lifted by the missile crisis, let Khrushchev "ring an Iron Curtain down around Cuba," and hopes he drops "the woolly heads around him."
+    item: '[[w.ambrose-nixon-1987]], 670–71'
+- names:
+    id: cal.1962-11-07.elections-1962-5
+    add:
+    - Khrushchev
+    tags:
+    - name:khrushchev-nikita-s
+- also:
+    id: cal.1962-11-07.elections-1962-5
+    add:
+    - missile-crisis
+    - press-and-broadcasting
+- add-words:
+    id: cal.1962-11-07.elections-1962-5
+    after: end
+    words: The *Times*, he says, covered his own "Governor of the United States" slip.
+    item: '[[w.ambrose-nixon-1987]], 671'
+- edit:
+    id: cal.1962-11-07.press-and-broadcasting
+    base: be2a779e
+    set:
+      c: '"My philosophy with regard to the press has really never gotten through": in sixteen years he has never complained of a reporter to publisher or editor. He thanks God for television and radio, and asks editors "to put a few Greenbergs on the candidate they happen to be against." "Just think how much you''re going to be missing." He takes no questions, hoping for "one lonely reporter" who reports what a candidate says, and stalks out.'
+      n: '[[w.ambrose-nixon-1987]], 671. Names: Nixon, Greenberg.'
+    kind: correct
+- add-words:
+    id: cal.1961.republican-party
+    after: end
+    words: 'By Mazo: "He never goes near a typewriter, but with the facts and data gathered for him by his researchers, he scribbles notes and phrases on a large, yellow lawyer''s pad, then dictates the finished product into a machine".'
+    item: '[[w.ambrose-nixon-1987]], 638'
+- names:
+    id: cal.1961.republican-party
+    add:
+    - Mazo
+- to-check:
+    id: cal.1961.republican-party
+    add: Mazo, "The Nixons Now," 164 (cited by [[w.ambrose-nixon-1987]], 638 n.51)
+- edit:
+    id: cal.1961.republican-party-6
+    base: 837eff2d
+    set:
+      c: 'Writing *Six Crises*, Nixon often goes off alone for a week or so to Apple Valley or Trancus Beach to dictate, takes long walks, forgets his front-door key and climbs a fence, and takes Checkers for company, once almost losing her on Trancus Beach: "I don''t remember ever being happier to see that dog."'
+      n: '[[w.ambrose-nixon-1987]], 638. The method: [[cal.1961.republican-party]]. Names: Nixon.'
+    kind: correct
+    settles: []
+- check:
+    id: cal.1962-04-01.republican-party-2
+    text: 'Check: [[w.witcover-resurrection-of-richard-nixon]], 28, dates the publication to March.'
+- edit:
+    id: cal.1960-05-09.elections-1960
+    base: 597c162a
+    set:
+      n: '[[w.kallina-kennedy-v-nixon]], 88; [[w.ambrose-nixon-1987]], 540 (the suggestion; not the words). To check: Eisenhower to Oveta Culp Hobby, May 9, 1960, Eisenhower Library (cited by [[w.kallina-kennedy-v-nixon]], 88 n.19). Names: Eisenhower, Hobby, Anderson.'
+- edit:
+    id: cal.1962-08-06.republican-party
+    base: ada759c7
+    set:
+      c: George Fuller of Washington writes Rose Woods that "the Boss' good friend Judge John Sirica will be in San Francisco," one of the "strong Republicans" of the District before Eisenhower made him a judge and who "has always been a real admirer of Dick"; Nixon, who still makes time for Republican leaders in California and keeps up a correspondence that detracts from his campaign, cannot arrange a meeting.
+      n: '[[w.ambrose-nixon-1987]], 655 (its words: "has always been"). To check: Fuller to Woods, Aug. 6, 1962, Vice Presidential Papers (cited by [[w.ambrose-nixon-1987]], 655 n.18). Names: Fuller, Woods, Sirica, Eisenhower, Nixon.'
+    kind: correct
