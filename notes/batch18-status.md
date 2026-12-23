@@ -1,0 +1,36 @@
+# Batch 18 and *CQ Weekly* from November 1963: the runs
+
+Kept by the fifth reading session (branch `claude/readings-5-from-2026-12-22`). Two readers a run (S11), then one merger. The books, with Drive ids, are in `archive/briefs/batch18-nixon-1968.md`; the *CQ* files in `notes/proposals/drive-reading-plan.tsv`. Printed page = PDF page less the offset.
+
+## Batch 18, in order
+
+run | work | printed pages | offset | status
+--- | --- | --- | --- | ---
+b18-ambrose-1 | `w.ambrose-nixon`, vol. 1 | 535-674 (1960-62) | 20 | reading
+b18-buchanan-1 | `w.buchanan-greatest-comeback` | 1-161 | 12, 20, 28 by place | reading
+b18-buchanan-2 | same | 162-288 | |
+b18-buchanan-3 | same | 289-end, with the postscript and appendix | |
+b18-witcover-res-1 | `w.witcover-resurrection-of-richard-nixon` | 13-121 | 4 |
+b18-witcover-res-2 | same | 122-254 | 4 |
+b18-witcover-res-3 | same | 255-360 | 4 | reading
+b18-witcover-res-4 | same | 361-466 | 4 |
+b18-ambrose-2 | `w.ambrose-nixon`, vol. 2 | 11-132 (1963-67) | 20 |
+b18-ambrose-3 | same | 133-245 (1968 to the inauguration) | 20 |
+b18-gellman-c-1, -2, -3 | `w.gellman-campaign-of-the-century` | 1-118; 119-216; 217-323 | 22, 30 |
+b18-gellman-a | `w.gellman-president-and-the-apprentice` | from 1960 in chs. 28-34 to the end | 21, 37 |
+b18-farrell | `w.farrell-richard-nixon` | 1960 to the inauguration | 16, 32, 48 |
+b18-aitken | `w.aitken-nixon` | 1960 to the inauguration | the copy prints no page numbers in its text |
+b18-black-1, -2 | `w.black-richard-m-nixon` | 376-508; 509-576 | 11 |
+b18-wicker | `w.wicker-one-of-us` | 207-386, the years 1960 on | 22 |
+then | Price, Klein, Safire, Garment, Whalen | to the inauguration | |
+then | Wills, McGinniss, Nelson, Cohen, Goudsouzian, Nichter, Hendershot, Eisele | | |
+then | Rarick, HoSang; *White Knight*; Agnew, *Go Quietly* (not shared by link: the owner to move it into the shared folder) | | |
+then | *Freedom of Communications*, pts. 2, 3 and 4 | | 17, 19, 19 |
+
+## *CQ Weekly*
+
+run | issues | printed pages | status
+--- | --- | --- | ---
+cq-1963-11-a | Nov. 1 and 8, 1963 | 1869-1893; 1891-1931 | reading
+
+Two files of Nov. 15, 1963, are two parts, not duplicates: the special report on the 1964 conventions (pp. 1923-1972, `14W4jQA9XhG6_AK3C_OXmSxW47FDrN4e-`) and the week's issue (pp. 1971-2019, `12xGLKeCjauuFNohC9pfv756h1DkXQZhg`). OCR: `tools/survey/ocr.py`, in date order.
