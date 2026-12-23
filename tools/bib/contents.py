@@ -198,6 +198,11 @@ def anchor_id(kind, key):
 LI = re.compile(r"<li\b|</li>")
 
 
+def holds(page, eid):
+    """Whether the page shows the calendar entry: asked before its block is made (put gives it no place otherwise)."""
+    return f'<li id="{eid}"' in page
+
+
 def put(page, eid, blk, kind, key, nav=None):
     """The block at the end of the calendar entry eid's <li> (its own </li>, nested lists counted), with its anchor
     where the kind is listed: (page, 1), or (page, 0) where the page has no such entry. nav: the title's chevrons to
