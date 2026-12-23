@@ -3751,3 +3751,13 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 
 ### Names not settled
 - Names carried from Chinese with a Check: the consul general Gaur, Ujčić, the Austrian actress (艾伦丝德拉莎), Kumykin, Zayas, Arteaga, Francisco Lima, the Puno province 安卡内, the Japanese patent institute; no Wikipedia or Wikidata matching done.
+
+## FRUS 1961-63, May 23-25, 1961 (`notes/frus-reading/1961-05-7.tsv`; frus-1961-05-7, merged Dec. 23, 2026)
+
+### National
+- Telegram 1579 from Seoul (XXII, doc. 222 and n.2): Green's proposed lines; not printed there, its day not given. cal.1961-05-24.korea; Central Files 795B.00.
+
+### Foreign
+- SNIE 22-2-61 (XXI, doc. 45): only the heading is printed, three pages not declassified, the subject not given. cal.1961-05-23.africa-algeria-morocco.
+- Rusk to Kennedy, May 25 (V, doc. 53), on a direct telephone line: not on the list read. cal.1961-05-25.berlin-and-vienna-4.
+- The appendixes to the strike force memorandum (X-XII supp., doc. 263): the CIA paper of Nov. 3, 1960 and the minutes of Dec. 8, 1960, not printed with it.
