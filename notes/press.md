@@ -130,3 +130,5 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1962-01-30 | *Die Welt* | item, p. 4 | Strauss meets Stikker in Paris | AAPD 1962, no. 35, 196 n.14 | aapd-1962-r02
 1966-06-11 | *New York Times* | article, European Saturday-Sunday edition, under a Reuters byline | Erhard's statement on American troops and the offset | FRUS 1964-68, XV, doc. 153, para. 2 (article not read) | frus-1966-06-3
 1966-06-14 | *Die Welt* | lead article | "McNamara's heavy hand" | FRUS 1964-68, XV, doc. 153, para. 5 (headline only) | frus-1966-06-3
+1966-09-01 | Hearst papers (Kingsbury Smith) | interview, expected | McGhee is told Smith is to report an interview in which Adenauer spoke of Erhard in like terms | FRUS 1964-68, XV, doc. 166, Comment (not read) | frus-1966-09-1
+1966-09-04 | Radio Sanaa and the Yemeni newspapers | broadcasts and articles | attacks on the United States | FRUS 1964-68, XXI, doc. 408 | frus-1966-09-1

@@ -4279,3 +4279,12 @@ Undated in the book, for another source:
 - The full CIA study "The Vietnamese Communists' Will to Persist", not found in the Johnson Library (IV, doc. 219 n.1): `cal.1966-08-26.vietnam-2`.
 - The records behind each "To check:" of the run.
 - The records of the 118th (Nov. 13, 1963) and 127th (Sept. 20, 1965) Warsaw meetings: `cal.1963-11-13.china-foreign`, `cal.1965-09-20.china-foreign`.
+
+## FRUS documents of Sept. 1-7, 1966 (frus-1966-09-1, Dec. 23, 2026)
+
+### Sources not reached
+- FRUS 1964-68, IV, doc. 204, paras. 4-9 and n.3, the beginning of the Thrush operation (cited by doc. 225 n.2): `cal.1966-08-31.vietnam-4`.
+- The records behind "To check:" of the run, chiefly the Thrush telegrams (NSF, Vietnam, Box 143), the Rolling Thunder memoranda (Lot 72 D 219), Rostow's memorandum of Aug. 12, Zwick's of Sept. 1 and Rostow's note to Johnson of Sept. 8: `cal.1966-09-05.vietnam`, `cal.1966-09-06.vietnam-air-war`, `cal.1966-08-12.testing-npt`, `cal.1966-09-01.india-and-china-food`, `cal.1966-09-08.burma-3`.
+- Airgram A-205 from Warsaw, Sept. 8, the full report of the 131st meeting: `cal.1966-09-07.china-2`.
+- *American Foreign Policy: Current Documents, 1966*, 643-644, and the joint statement with Ne Win of Sept. 9 (American Presidency Project): `cal.1966-09-09.burma`.
+- C. L. Sulzberger, *Age of Mediocrity*, 278-282, Adenauer's interview of Aug. 2; no card in the works catalogue: `cal.1966-08-02.west-germany`.
