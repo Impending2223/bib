@@ -3832,3 +3832,18 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - V, doc. 87 nn.5, 9: the Soviet aide-memoires, Department of State Bulletin, July 3, 1961, 22-24, and Aug. 7, 1961, 231-233.
 - V, doc. 82: Khrushchev, The Last Testament, 492-501; Bohlen, Witness to History, 480-482; Salinger, With Kennedy, 175-180; Sorensen, Kennedy, 543-550; Beschloss, The Crisis Years, 192-224.
 - XIII, doc. 107 n.1: de Gaulle, Memoires d'Espoir: Le Renouveau, 267-271.
+
+## *Cankao xiaoxi*, Feb. 20 and 21, 1960 (patch `2026-12-23-ckxx-1960-02-20-sonnet`; merger's copy, Dec. 23, 2026)
+
+
+### Names and figures to check
+- Feb. 20, 2: the Chinese names of two Jakarta papers (青年报, 黎明日报).
+- Feb. 20, 3: Assistant Secretary of Defense "Bryant" (布莱恩特): which; DoD release of Feb. 15.
+- Feb. 20, 3: Canada's January unemployment and employment, garbled on the page: the Dominion Bureau of Statistics release of Feb. 17.
+- Feb. 20, 4: the Paris weekly 国际论坛 and its correspondent 吉耶特; the British weekly 世界新闻.
+- Feb. 21, 1: the Delhi weekly 思潮 and its claim of a Caroe map.
+- Feb. 21, 3: Watkinson's "lightning" missile (闪电), likely Skybolt: Hansard or the British press.
+
+### Days
+- Feb. 21, 4: the day the Montevideo Treaty was signed: the treaty's text.
+- Feb. 20, 2: the day of the U.S. steel mission's arrival at Delhi: the Indian Express, Feb. 3.

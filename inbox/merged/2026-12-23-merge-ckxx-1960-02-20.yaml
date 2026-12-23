@@ -1,0 +1,68 @@
+patch: 2026-12-23-merge-ckxx-1960-02-20
+by: Claude (merger, Cankao xiaoxi Feb. 20-21, 1960), 2026-12-23
+ops:
+- add:
+    entry:
+      id: cal.1960-02-17.foreign-aid-2
+      when: Feb. 17
+      date: '1960-02-17'
+      thread: foreign-aid
+      also:
+      - congress
+      place: washington
+      part_of: cal.1960-02-17.cuba-3
+      c: 'Herter asks the House Foreign Affairs Committee for the full aid request against communist expansion: the Communist masters are dedicated men sure of victory everywhere; many nations of Asia, the Near East and Africa long for material progress and may find communism''s sweet song attractive, so they must have an alternative to it other than the status quo. Early signs are that members are not wholly convinced and some cuts seem certain. Herter''s statement on the Mutual Security Program calls it essential to security and foreign policy. The world is changing; only part of it enjoys both freedom and prosperity, a third lives under Communist dictatorship, and hundreds of millions outside struggle against poverty. Communist leaders hold it inevitable to extend their control by every means, with great military strength, organization and advances in education, and this crusading force is a real threat to security that must be met, ignored only at the gravest peril. The allies'' collective strength has deterred them and must be kept; the task of building strong economies is done in Europe, but Asia and the Near East are harder, some states declared for the West''s ideology, others newly independent and unsure, where the discontented may be drawn to Communist methods, so they must have an alternative in aid. Though the task is far from done, the effort has succeeded, none being drawn into the Communist empire; Africa is gaining independence ever faster and merits support. Herter urges early approval.'
+      n: '"Hetuo wei Aisenhaoweier ''yuanwai'' jihua bangqiang" 赫脱为艾森豪威尔‘援外’计划帮腔 ("Herter Backs Up Eisenhower''s ''Foreign Aid'' Plan"), [[w.cankao-xiaoxi]], [Feb. 19, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/02/19/3/) (United Press International, Washington, Feb. 17) (the request and the members); [[w.cankao-xiaoxi]], [Feb. 20, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/02/20/3/) (*USIS*, Washington, Feb. 17) (the statement). See [[cal.1960-02-17.cuba-3]]. Names: Herter.'
+      tags:
+      - name:herter-christian-a
+      - ok:thread-first
+- add:
+    entry:
+      id: cal.1960-02-18.indonesia-5
+      when: Feb. 18
+      date: '1960-02-18'
+      thread: indonesia
+      also:
+      - soviet-union
+      - communist-parties-abroad
+      place: jakarta
+      part_of: cal.1960-02-18.indonesia
+      c: 'Against the government''s warning that parties make no welcome arrangements of their own, the Communist Party makes a special welcome: its headquarters, off the route, hung with flags and banners, huge portraits of Khrushchev and Sukarno on the roof and a peace dove; columns of khaki-clad young Communists with flags and placards go to the airport despite the ban.'
+      n: '[[w.cankao-xiaoxi]], [Feb. 20, 1960, 2](https://cn.govopendata.com/cankaoxiaoxi/1960/02/20/2/) (AFP, Jakarta, Feb. 18). See [[cal.1960-02-18.indonesia]]. Names: Khrushchev, Sukarno.'
+      tags:
+      - name:khrushchev-nikita-s
+      - name:sukarno
+      - ok:thread-first
+- edit:
+    id: cal.1960-02-17.cuba-3
+    base: 619a2e8a
+    kind: correct
+    set:
+      c: 'Herter, before the House Foreign Affairs Committee, asked whether the American people are happy about subsidizing a country moving "further and further toward communism": much thought is being given to changing the allocations under the Sugar Act. But the act was written to protect the price received by domestic growers, and any change in the subsidy to foreign producers would affect the entire market.{1} In his statement and answers, on the Mutual Security Act of 1960, he also sets out the U.S. position on Germany and Berlin, the coming summit and high-altitude flights to Berlin. His request for the full aid and his statement on the Mutual Security Program are told apart.{2}'
+      n: '[FRUS 1958–60, IX, doc. 101](https://history.state.gov/historicaldocuments/frus1958-60v09/d101) (editorial note) (Herter before the House Foreign Affairs Committee on the Mutual Security Act of 1960, Feb. 17). James Reston, "Capital Considers a Tougher Policy on Castro Regime," [*New York Times*, Feb. 18, 1960](https://timesmachine.nytimes.com/timesmachine/1960/02/18/issue.html), at 1, 2. FRUS 1958–60, IX, doc. 101, dates the testimony Feb. 17. To check: U.S. House of Representatives, *Hearings Before the Committee on Foreign Affairs on the Mutual Security Act of 1960* (Washington, 1960), pp. 1–34, 903–926 passim. See [[cal.1960-02-13.cuba]]. Names: Herter. Divided: the request for the full aid and the statement on the program stand in a part of their own.'
+      src:
+        c: 8d1685b0
+        rows:
+        - 'https://timesmachine.nytimes.com/timesmachine/1960/02/18/issue.html: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d101: 1, 2'
+- edit:
+    id: cal.1960-02-18.indonesia
+    base: d65c0ef3
+    kind: correct
+    set:
+      c: Khrushchev arrives at Jakarta from Rangoon on his four-nation Asian tour. Sukarno leads 1,000 Indonesian officials, dignitaries and diplomats in greeting him. The AP estimates a throng of more than 100,000 in the airport area and many more along the motorcade route; he is to spend twelve days in Indonesia, with a 1,400-mile tour of Java and Bali.{1} The Indonesian Times calls Khrushchev the most important guest the country has received, one who will stress economic aid to the fourteen-year-old republic, whose difficulties have grown since the Dutch left; further aid will likely be announced before he leaves. The AP finds the crowd far larger than at New Delhi and Rangoon, the Indonesian Communists working hard for a warm welcome.{2} The Communist Party's special welcome is told apart. Jakarta is hung with the two countries' flags, wreaths, banners, portraits and lights, hardly a building without them.{3}
+      n: '[FRUS 1961–63, V, doc. 117](https://history.state.gov/historicaldocuments/frus1961-63v05/d117) (n.2: twelve days in Indonesia). "Jakarta Throngs Hail Khrushchev" (AP), [*New York Times*, Feb. 18, 1960](https://timesmachine.nytimes.com/timesmachine/1960/02/18/issue.html). [[w.friedman-shadow-cold-war]], 75 (Khrushchev''s visit of 1960 gives Indonesia a further $250 million credit for the eight-year plan, for ferrous and nonferrous metallurgy and the chemical and textile industries); [[w.friedman-shadow-cold-war]], 140 (Khrushchev and Sukarno exchange visits, 1960–61; aid agreements of 1959 and 1960, the latter for more than $250 million); [[w.cankao-xiaoxi]], [Feb. 20, 1960, 2](https://cn.govopendata.com/cankaoxiaoxi/1960/02/20/2/) (AP, Jakarta, Feb. 18). [[w.cankao-xiaoxi]], [Feb. 20, 1960, 2](https://cn.govopendata.com/cankaoxiaoxi/1960/02/20/2/) (AFP, Jakarta, Feb. 18). To check: Political letter of Soviet embassy Jakarta, “On the Visit of the Chairman of the Council of Ministers of the USSR Comrade N. S. Khrushchev to Indonesia,” March 6, 1960, AVPRF f.091 o.16 papka 18 d.2, 8 (cited by [[w.friedman-shadow-cold-war]], 75 n.58); [[w.boden-die-grenzen-der-weltmacht]], 214 (cited by [[w.friedman-shadow-cold-war]], 140 n.187). Names: Khrushchev, Sukarno. Divided: the Communist Party''s welcome stands in a part of its own, from the same report (AFP).'
+      src:
+        c: bc85ec3c
+        rows:
+        - 'https://timesmachine.nytimes.com/timesmachine/1960/02/18/issue.html: 1'
+        - 'w.friedman-shadow-cold-war 75: ?'
+        - 'via x.1960-03-06.political-letter-soviet-embassy-jakarta-visit-chairman: ?'
+        - 'w.friedman-shadow-cold-war 140: ?'
+        - 'https://cn.govopendata.com/cankaoxiaoxi/1960/02/20/2/ (AP, Jakarta, Feb. 18): 2'
+        - 'https://cn.govopendata.com/cankaoxiaoxi/1960/02/20/2/ (AFP, Jakarta, Feb. 18): 3'
+- follows:
+    id: cal.1960-02-18.cuba-7
+    add:
+    - cal.1960-02-18.cuba-12
+    basis: '[[w.cankao-xiaoxi]], Feb. 21, 1960, 4 (the word that Castro may make the decision known on television that night)'
