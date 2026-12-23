@@ -2730,3 +2730,15 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - The federal hiring survey Kennedy cites (413), and whether Marshall's Birmingham visit "last May" is told in the May 1963 entries.
 - Judge Marovitz (394): the record gives no first name; the register's Abraham L. Marovitz to be confirmed from the Senate's 1963 nominations.
 - The Labor Department's jobless figures Ervin gives (419): check against the monthly figures of mid-1963.
+
+## Department of Justice task force report on the King assassination (doj-king readers, merged Dec. 23, 2026)
+
+- pp. 137-139: the Bureau's surreptitious entries (four or five after one approved at headquarters; a handwriting specimen) are undated: the field memos and the 1975 memorandum to the Director.
+- p. 139: the SCLC informant's embezzlement is undated (HQ 134-11126-56, 57).
+- pp. 129, 131, 135: Hoover's order to transcribe the surveillance at once; the scrutiny of Coretta King's travels; the Atlanta tape: no day given (HQ 100-106670-1024; HQ 44-38861-5654).
+- p. 12, p. 186, p. 190: CBS's "The Assassins"; Haile's criticism and dismissal; Foreman's later commentary: undated.
+- pp. 96-97, 102-103: the Albert J. Pepper money order from prison, John Ray's nine visits, Jerry Ray's loan, the Jimmie Owens sighting in St. Louis, Gonzales at the bartending school, Marie Martin on the funds, the father's overhearing: check which the calendar tells; undated ones need another source.
+- Exhibit 15 (pp. 179-192), Ray's undated accounts: Jerry Ray's resignation, John Ray's arrest and bank-robbery case, McMillan's letters, the Woodbury, Hill and Hooker contacts; after the span's trial events, the Rosen, Oklahoma attorney and Baton Rouge inquiries.
+- Exhibit A receipt (p. 193): the handwritten day does not settle on the image.
+- Exhibit 1 (p. 150): the map carries no day. Exhibit 2 (p. 151): the second Mustang hour is blurred (4:43 or 4:45).
+- The FBI file copy (mkl1a.pdf, mlk1b.pdf) has not been compared page by page with the Drive scan.

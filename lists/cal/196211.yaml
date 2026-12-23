@@ -5179,13 +5179,18 @@ entries:
     place: nyc
     thread: king
     also: [antisubversion, press-and-broadcasting]
-    c: 'King preaches at Riverside Church, New York. Afterward, to a *Times* reporter, on the Council''s study: "One of the great problems we face with the FBI in the South is that the agents are white Southerners who have been influenced by the mores of the community. ... Every time I saw FBI men in Albany, they were with the local police force." The *Times*, Nov. 19: "Dr. King Says F.B.I. in Albany, Ga., Favors Segregationists."'
-    n: '[[w.branch-parting-the-waters]], 681. To check: [*New York Times*, Nov. 19, 1962](https://timesmachine.nytimes.com/timesmachine/1962/11/19/issue.html), at 21; *Pittsburgh Courier*, Dec. 1, 1962 (cited by [[w.branch-parting-the-waters]], 681 n.1). See [[cal.1962-11-15.georgia-albany]]. Names: Martin Luther King.'
+    c: 'King preaches at Riverside Church, New York.{2} Afterward, to a *Times* reporter, on the Council''s study: "One of the great problems we face with the FBI in the South is that the agents are white Southerners who have been influenced by the mores of the community. ... Every time I saw FBI men in Albany, they were with the local police force."{3} The *Times*, Nov. 19: "Dr. King Says F.B.I. in Albany, Ga., Favors Segregationists."{4} The FBI''s efforts to interview him fail, and the matter lies dormant for a time.{5}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '[[w.branch-parting-the-waters]], 681; [[w.report-of-the-department]], 125. To check: [*New York Times*, Nov. 19, 1962](https://timesmachine.nytimes.com/timesmachine/1962/11/19/issue.html), at 21; *Pittsburgh Courier*, Dec. 1, 1962 (cited by [[w.branch-parting-the-waters]], 681 n.1); FBI file HQ 100-392452 (Levison) (cited by [[w.report-of-the-department]], 125); FBI file HQ 157-6-2 (printed "AQ 157-6-2-965") (cited by [[w.report-of-the-department]], 125). See [[cal.1962-11-15.georgia-albany]]. Names: Martin Luther King.'
     src:
-      c: 2c172f84
+      c: 2aed61f2
       rows:
-        - 'w.branch-parting-the-waters 681: all'
-        - 'via w.branch-parting-the-waters 681 n.1: all'
+        - 'w.branch-parting-the-waters 681: 2, 3, 4'
+        - 'via w.branch-parting-the-waters 681 n.1: 2, 3, 4'
+        - 'w.report-of-the-department 125: 3, 5'
     tags: [name:king-martin-luther-jr, city:nyc, a:place:new-york-city, a:place:albany-ga]
   - id: cal.1962-11-18.china-leadership
     when: Nov. 18

@@ -2669,20 +2669,29 @@ entries:
     place: memphis
     thread: king-memphis
     also: [labor-disputes]
-    c: 'Memphis.{1} The city''s sanitation workers, some 1,300, nearly all Negroes, strike for recognition of their union, Local 1733 of AFSCME, after two of them were crushed in a garbage truck''s compactor, Feb. 1.{2} Loeb: the strike illegal; no recognition.{3}'
-    n: '[[w.garrow-bearing-the-cross]], 603–04; [[w.branch-at-canaans-edge]], 693 (930 of 1,100; Loeb, "The garbage is going to be picked up in Memphis"); [[w.bernstein-guns-or-butter]], 493 (Local 1733, AFSCME; 1,300 men; Loeb refuses to deal). To check: [[w.honey-going-down-jericho-road]]; [[w.beifuss-at-the-river-i]]; Henry Loeb to the City Council, Feb. 15, 1968, Henry Loeb Papers, Memphis-Shelby County Public Library; Ozell Sutton to James Madison, on the Memphis sanitation workers'' strike, Feb. 29, 1968, Community Relations Service FOIA (cited by [[w.garrow-bearing-the-cross]], 604 n.34); [[w.mcknight-last-crusade]], 34 (cited by [[w.branch-at-canaans-edge]], 693); Goulden, *Atheneum, 1982.* (n.d.), 148–50 (cited by [[w.branch-at-canaans-edge]], 693); "Loeb Issues Order to Stop Garbage Strike," MCA, Feb. 13, 1968,p.1 (cited by [[w.branch-at-canaans-edge]], 693). See [[cal.1967-11-02.mayors-memphis]]; [[cal.1967-12-04.king]]. Check: Garrow, 604, has the walkout follow the sending home without pay of twenty-two Negro sewer workers, and the city''s refusal of a dues check-off; he does not mention the deaths of Feb. 1. Names: Loeb.'
+    c: 'Memphis.{1} The city''s sanitation workers, some 1,300, nearly all Negroes, strike for recognition of their union, Local 1733 of AFSCME, after two of them were crushed in a garbage truck''s compactor, Feb. 1.{2} Loeb: the strike illegal;{5} no recognition.{6} Their demands: recognition, a grievance procedure, higher wages, a dues checkoff, a promotion system, a pension and insurance.{4}'
+    cut_from:
+      '5': '3'
+      '6': '3'
+    n: '[[w.garrow-bearing-the-cross]], 603–04; [[w.branch-at-canaans-edge]], 693 (930 of 1,100; Loeb, "The garbage is going to be picked up in Memphis"); [[w.bernstein-guns-or-butter]], 493 (Local 1733, AFSCME; 1,300 men; Loeb refuses to deal); [[w.report-of-the-department]], 15. To check: [[w.honey-going-down-jericho-road]]; [[w.beifuss-at-the-river-i]]; Henry Loeb to the City Council, Feb. 15, 1968, Henry Loeb Papers, Memphis-Shelby County Public Library; Ozell Sutton to James Madison, on the Memphis sanitation workers'' strike, Feb. 29, 1968, Community Relations Service FOIA (cited by [[w.garrow-bearing-the-cross]], 604 n.34); [[w.mcknight-last-crusade]], 34 (cited by [[w.branch-at-canaans-edge]], 693); Goulden, *Atheneum, 1982.* (n.d.), 148–50 (cited by [[w.branch-at-canaans-edge]], 693); "Loeb Issues Order to Stop Garbage Strike," MCA, Feb. 13, 1968,p.1 (cited by [[w.branch-at-canaans-edge]], 693); FBI file HQ 157-8428 (cited by [[w.report-of-the-department]], 15); FBI file HQ 157-9146 (Memphis sanitation strike) (cited by [[w.report-of-the-department]], 15). See [[cal.1967-11-02.mayors-memphis]]; [[cal.1967-12-04.king]]. Check: Garrow, 604, has the walkout follow the sending home without pay of twenty-two Negro sewer workers, and the city''s refusal of a dues check-off; he does not mention the deaths of Feb. 1. Names: Loeb.'
     src:
-      c: 00c9431d
+      c: 122c9821
       rows:
-        - 'w.garrow-bearing-the-cross 603–04: 1, 2, 3'
-        - 'via w.garrow-bearing-the-cross 604 n.34a: 3'
-        - 'via w.garrow-bearing-the-cross 604 n.34b: 2, 3'
+        - 'w.garrow-bearing-the-cross 603–04: 1, 2, 5, 6'
+        - 'via w.garrow-bearing-the-cross 604 n.34a: 5, 6'
+        - 'via w.garrow-bearing-the-cross 604 n.34b: 2, 5, 6'
         - 'w.branch-at-canaans-edge 693: ?'
-        - 'via x.undated.goulden-joseph-c-jerry-wurf-labors: 1, 2, 3'
-        - 'via x.1968-02-13.loeb-issues-order-to-stop-garbage: 1, 2, 3'
+        - 'via x.undated.goulden-joseph-c-jerry-wurf-labors: 1, 2, 5, 6'
+        - 'via x.1968-02-13.loeb-issues-order-to-stop-garbage: 1, 2, 5, 6'
         - 'w.bernstein-guns-or-butter 493: ?'
+        - 'w.report-of-the-department 15: 4'
     tags: [name:loeb-henry, state:tn, city:memphis, a:place:memphis]
     short: the Memphis strike
+    variants:
+      - unit: 1.2.5
+        witness: w.report-of-the-department
+        reads: some 1,000
+        at: 15
   - id: cal.1968-02-12.vietnam-congress
     when: Feb. 12
     date: '1968-02-12'
@@ -3141,6 +3150,18 @@ entries:
     c: 'Ye Jianying 叶剑英 presides at the Military Commission''s 军委 hundred-and-tenth standing meeting: the Defense Science Commission''s 国防科委 request on a series of surface-to-air missiles; the Defense Industry Office''s 国防工办 on air-to-air missile production; the General Staff''s 总参 and others'' on torpedo production.'
     n: '[[w.liu-jixian-ye-jianying-nianpu]], II, 974. Made public: 2007. Names: Ye Jianying.'
     tags: [polity:prc, name:ye-jianying, vis:only:prc, ok:fields-place]
+  - id: cal.1968-02-17.king
+    when: Feb. 13–26
+    date: '1968-02-13'
+    place: los-angeles
+    thread: king
+    c: On Feb. 13 Ray's Mustang is serviced in Los Angeles at 34,185 miles; on Feb. 21 he pays $85 rent. Ray sends a photograph to a woman who had advertised in The Local Swinger, one of five letters; on Feb. 26 he orders books, sends money to the Locksmithing Institute and the Locksmith Ledger and orders Japanese handcuffs.{1} The listing costs him $1.{2}
+    n: '[[w.report-of-the-department]], 76, 158 (Feb. 26: $6.44 to Futura Books, $9.98 to Tiffany Enterprises, $7.50 to the Locksmithing Institute, $5.25 for the Locksmith Ledger). Made public: [[w.report-of-the-department]] (1977). To check: FBI file HQ 44-38861 (MURKIN) (cited by [[w.report-of-the-department]], 76). Names: Ray.'
+    src:
+      c: '75dcf1d8'
+      rows:
+        - 'w.report-of-the-department 76, 158: 1, 2'
+    tags: [name:ray-james-earl]
   - id: cal.1968-02-14.opinion
     when: Feb. 14
     date: '1968-02-14'
