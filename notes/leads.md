@@ -3700,3 +3700,12 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - cal.1960-07-06.press-and-broadcasting-2 and its parts: the Public Papers' text (pp. 552-62) should carry these cites too; it also settles cal.1960-07-06.testing-2's "three countries" against CQ's "free countries".
 - Fulbright's speech on the U-2 of June 29 (CQ p. 1166), told only as Wiley's July 1 answer recalls it (cal.1960-07-01.soviet-union-u2): give it its own entry from the July 1 issue or the Record.
 - Albert Lea, Minnesota (cal.1960-02-19.labor-disputes): no gazetteer key.
+
+## CQ Weekly Report, July 15, 1960 (cq-1960-07-15, two Sonnet readers, merged Dec. 23, 2026)
+
+- David, Goldman and Bain, *The Politics of National Party Conventions*, quoted p. 1233; not read.
+- CQ Convention Guide (supplement to the Weekly Report of June 24, 1960), p. 15, the permanent rules (p. 1225); not read.
+- The end of CQ's convention chronology: CQ Weekly Report, July 22, 1960 (p. 1232).
+- The Senate's 61–30 vote on technical assistance to desegregated districts and 30–56 vote on the depletion allowance: no day given (cal.1960.voting-rights, cal.1960.economy-tax-adjustment); see the Record.
+- Eisenhower's vetoes and messages of July 6-14 and statements of June 20-July 1 (p. 1260): the *Public Papers*, 1960-61, to be cited first on their entries.
+- The minority report on civil rights (pp. 1249-1250) names "a certain county" of Georgia and no court case: the case is not identified.
