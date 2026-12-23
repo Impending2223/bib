@@ -2709,3 +2709,21 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - XIV, doc. 164: Rusk on a UN presence in Berlin and on East–West city cooperation; Gromyko's two variants on the GDR.
 - XII, doc. 322: the CIBAO irrigation project. IX, doc. 227: the enlarged Community's population and exports.
 - XXIII, doc. 420: Thanat on Communist propaganda against SEATO; Kennedy on redefining members' obligations without amendment.
+
+## FRUS Jan. 1-8, 1964 (frus-1964-01-1, both readers, merged Dec. 23, 2026)
+
+### Sources not reached
+- The documents its footnotes name and do not print (telegrams to and from Bonn, Tel Aviv, Amman, Kuwait, Tehran, Cairo, Rabat, Djakarta, Manila, Saigon, Beirut, Rio; the memoranda, minutes and recording): each a row of the witness registry and behind "To check:".
+- Komer's memorandum on Nasser's Port Said speech, FRUS 1961-63, XVIII, doc. 395 (cited by XVIII, doc. 4 n.4): `cal.1964-01-03.middle-east-2`.
+
+### Units no source read dates
+- Nasser's Port Said speech, cited by Komer (FRUS 1964-68, XVIII, doc. 4): its day.
+
+### To settle
+- `cal.1963-12-16.foreign-aid`: Bell at the NSC, Jan. 7, gives the act as signed Dec. 18 (FRUS 1964-68, XXVI, doc. 8); doc. 4 n.3 gives it as approved Dec. 16, as the calendar has it.
+- The Special Group's dates for Chile (FRUS 1964-68, XXXI, doc. 245): the text Apr. 19, 1962, and Aug. 30, 1963; n.5 minutes of Apr. 26 and Sept. 6, 1962 (`cal.1962-04-19.latin-america`, `cal.1963-08-30.latin-america`, with a Check).
+
+### Names
+- "Kom," Japanese party figure (FRUS 1964-68, XXIX, pt. 1, doc. 332): `cal.1964-01-03.japan-and-korea-normalization`.
+- Harper, president of the Aluminum Company of America, and Peterson of the Bank of America (FRUS 1964-68, XIV, doc. 2): first names; rows `harper`, `peterson`.
+- Habib, the UAR's press attaché (XVIII, doc. 4): first name.
