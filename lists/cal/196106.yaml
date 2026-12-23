@@ -3712,8 +3712,13 @@ entries:
     place: ottawa
     thread: canada
     also: [defense]
-    c: The United States and Canada sign the Defense Production Sharing Agreement at Ottawa.
-    n: '[FRUS 1961–63, XIII, doc. 449](https://history.state.gov/historicaldocuments/frus1961-63v13/d449) (n.3). To check: 12 UST 723 (cited by FRUS 1961–63, XIII, doc. 449 n.3).'
+    c: The United States and Canada sign the Defense Production Sharing Agreement at Ottawa.{1} They also conclude, by exchange of notes and memorandum, an understanding on joint air defence and aircraft production.{2}
+    n: '[FRUS 1961–63, XIII, doc. 449](https://history.state.gov/historicaldocuments/frus1961-63v13/d449) (n.3). [[w.aapd-1961]], no. 258, 1105 n.37. To check: 12 UST 723 (cited by FRUS 1961–63, XIII, doc. 449 n.3).'
+    src:
+      c: 6cf8260e
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d449: 1'
+        - 'w.aapd-1961 no. 258, 1105 n.37: 2'
   - id: cal.1961-06-12.morocco
     when: June 12
     date: '1961-06-12'
@@ -4360,6 +4365,14 @@ entries:
     c: Stikker in the United States, June 14–16, talks with Kennedy and Rusk.
     n: '[[w.aapd-1961]], no. 199, 864 n.4. [[w.aapd-1961]], no. 210, 902 n.17. Made public: [[w.aapd-1961]] (2018). To check: FRUS 1961–1963, XIII, docs. 108, 110 (cited by [[w.aapd-1961]], no. 199, 864 n.4). Names: Stikker, Kennedy, Rusk.'
     tags: [name:stikker-dirk-u, name:kennedy-john-f, name:rusk-dean]
+  - id: cal.1961-06-14.berlin-and-vienna-7
+    when: June 14
+    date: '1961-06-14'
+    thread: berlin-and-vienna
+    also: [congress]
+    c: Mansfield proposes a Free City taking in all Berlin, held in peaceful trust by an international authority until it is again Germany's capital, the access routes watched by international peace troops and the interim status guaranteed by the NATO and Warsaw Pact states.
+    n: '[[w.aapd-1961]], no. 261, 1113 n.15. To check: DzD IV/6, 907 (cited by [[w.aapd-1961]], no. 261, 1113 n.15). Names: Mansfield.'
+    tags: [name:mansfield-mike]
   - id: cal.1961-06-15.berlin-and-vienna
     when: June 15
     date: '1961-06-15'
@@ -4777,6 +4790,16 @@ entries:
     c: Adenauer writes "agreed" on the letter with the draft memorandum.
     n: '[[w.aapd-1961]], no. 182, 798 n.1. Made public: [[w.aapd-1961]] (2018). Names: Adenauer.'
     tags: [name:adenauer-konrad]
+  - id: cal.1961-06-15.west-germany
+    when: June 15
+    date: '1961-06-15'
+    thread: west-germany
+    also: [berlin-and-vienna, congress]
+    follows:
+      - cal.1961-06-14.berlin-and-vienna-7
+    c: Grewe reports that he has again put to Under Secretary Bowles German concern over Mansfield's speech, Senators Humphrey and Kefauver having meanwhile endorsed Mansfield's ideas.
+    n: '[[w.aapd-1961]], no. 261, 1113 n.16. Made public: [[w.aapd-1961]] (2018). To check: Grewe''s telegram no. 1375, B 130, Bd. 8464 A (cited by [[w.aapd-1961]], no. 261, 1113 n.16). Names: Grewe, Bowles, Mansfield, Humphrey, Kefauver. Check: the day of Grewe''s talk with Bowles.'
+    tags: [name:grewe-wilhelm, name:bowles-chester, name:mansfield-mike, name:humphrey-hubert-h, name:kefauver-estes, ok:fields-place]
   - id: cal.1961-06-16.cuba
     when: June 16
     date: '1961-06-16'
@@ -5433,6 +5456,13 @@ entries:
       - 1961-06-18T16:00Z
     time_band: night
     time_zone: Asia/Shanghai
+  - id: cal.1961-06-18.france
+    when: June 18
+    date: '1961-06-18'
+    thread: france
+    c: 'De Gaulle, in his preface to the *Mémorial des compagnons de la Libération*: the soldiers fallen in deserts, mountains and plains, the sailors drowned, the airmen thrown from the sky, the Resistance fighters killed in the maquis and at execution posts, all who joined France''s name to their last breath, raised courage, hallowed the effort and bound resolutions; they headed the great cohort of sons and daughters who attested France''s greatness; the thought of them was once the sweetness in mourning, their example now the ground of pride, their glory forever the companion of hope.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1997]], June 18, 1961, preface to the Mémorial des compagnons de la Libération. Names: de Gaulle. Check: when the Mémorial appeared.'
+    tags: [name:de-gaulle-charles]
   - id: cal.1961-06-18.africa
     when: June 18–25
     date: '1961-06-18'
