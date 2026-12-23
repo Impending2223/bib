@@ -48,6 +48,7 @@ For every act on the list, one line:
 - real: "no" only if the document does not record it, or the rules make it no unit; else "yes".
 - P, Q: does the set tell the act (C7: a line gives its actor, its substance and its day; the entry's own day, or a day in the line)? "yes"; "part" (named, or its day, actor or substance missing); "no".
 - Pe, Qe: the entries that tell it, wholly or in part. Pp, Qp: the numbers of the act's points that stand in the set's lines, in whatever words, with the same meaning. A point only hinted at does not count. Look for a point in every entry of the set, also where the act is told only in part.
+- The list was made by a reader and can err: where the source allows another day than the list's, an entry with that day still tells the act.
 
 For every entry not marked "context", one line:
 {{"entry": "2P3", "act": "yes", "date": "yes", "facts": "partly", "why": "says 50 where the text has 15"}}
