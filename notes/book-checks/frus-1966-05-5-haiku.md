@@ -66,3 +66,12 @@ Twenty-two rows, one per document read, with kind, form (print), copies (the FRU
 ## Day order and times
 
 Day order: `follows:` ops on the later entries where the copy shows the order (the reply after the telegram it answers; the NSC memorandum before its June 9 meeting; the Peru approval after the memorandum; the Guantanamo incidents and their memorandum). Times: `time:` or `time_range:` with `time_zone:` from the record's clock (Jerusalem, Tehran, Havana, New York), `time_approx:` where the record gives a night or a loose hour; `ok:fields-time` on the Warsaw and EEC entries where the record's clock is the telegram's, not the act's.
+
+## Pairing with the Sonnet patch (merger, Dec. 23, 2026)
+
+The patch was rewritten before any merge: of 56 adds, one stands (cal.1966-03-18.middle-east, Rusk and Dobrynin); the other 55 told units the Sonnet patch, the tree or another May list tells, and their ledger claims are released. What they had that the kept entries lacked, and lesser points neither reader told, are add-words on those entries; `follows:` set for the days touched. All 22 witness rows repeated the Sonnet reader's (or x.1966-05-25.rostow-to-johnson) and were taken out. The sections above describe the patch as the reader left it.
+
+- Told by another list, the add taken out: May 23 approval of the Iran sales (cal.1966-05-23.middle-east-iran-arms-2, frus-1966-05-4); the Apr. 12 A3B (cal.1966-04-12.china-2, frus-1966-05-4); the Mexico City visit (cal.1966-04-14.latin-america, tree); the June 9 NSC (cal.1966-06-09.testing, tree, given add-words).
+- Taken out on the Sonnet line's recall alone (no other entry heads them): the April 1964 missile talks, the Oct. 22 and Nov. 1965 Pakistan alternatives, the Apr. 22 Baltimore speech, the Apr. 7 attack on fishing boats, the Jan. 31 request, the Saudi stages of Dec. 1965 to May 7, 1966 and the June 20 visit, the Chen Yi pressure and the Hanoi mission.
+- Rostow's covering memorandum of May 26 (XXXII, doc. 177 n.1): a covering paper (C10), cited in the May 25 entry.
+- The readers' differences kept as Checks: the given name of Wang at Warsaw, the places of the Eshkol and Shah talks.
