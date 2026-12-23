@@ -2,6 +2,7 @@
 
     python3 tools/daybook/reopened.py LOGS [LIST-PREFIX ...]
     python3 tools/daybook/reopened.py ~/.claude/projects 1961-04 1961-05
+    python3 tools/daybook/reopened.py LOGS --copy ckxx-1960-02-20 ISSUE.txt [ISSUE.txt ...]
 
 LOGS is a directory of agents' logs (.jsonl), searched downward; only a session's own machine has them. A log counts if
 its opening names an assignment "assign/frus-YYYY-MM-N..." for a reader ("You are a reader"). For each document of the
@@ -9,7 +10,9 @@ list notes/frus-reading/YYYY-MM-N.tsv two passages, at 35 and 60 parts in a hund
 the commands printed: a document is OPENED if either is found, TWICE if found in the output of two commands or more.
 Documents too short to test (under 900 letters) are left out of the count ("tested"). One row a log, totals only: no
 text of a log is printed. A list where nearly every document was opened twice had the check of the reader's brief
-before handing in; one where none was did not. Reads only. Test: tests/unit/test_reopened.py.
+before handing in; one where none was did not. With --copy the log is the reader's whose assignment is "assign/NAME...",
+and the documents are the items of a newspaper's copy, as beside.py reads it ("##### ... p. N" opens a page, "=== " an
+item); one of 40 characters or more is tested, and those not opened twice are named by page and headline. Reads only. Test: tests/unit/test_reopened.py.
 """
 import csv
 import glob
@@ -31,9 +34,21 @@ def plain(x):
     return re.sub(r"\W+", "", html.unescape(re.sub(r"<[^>]+>", "", x)))
 
 
-def passages(text):
+def passages(text, short=SHORT, long=LONG):
     t = plain(text)
-    return [] if len(t) < SHORT else [t[int(len(t) * q):int(len(t) * q) + LONG] for q in (.35, .6)]
+    return [] if len(t) < short else [t[int(len(t) * q):int(len(t) * q) + long] for q in (.35, .6)]
+
+
+def items(copy):
+    """{"p. N HEADLINE": text} of a newspaper's copy."""
+    out, page = {}, "?"
+    for part in re.split(r"(?m)^(?=##### |=== )", copy):
+        head, _, body = part.partition("\n")
+        if head.startswith("##### "):
+            page = (re.search(r"p\. \d+", head) or ["?"])[0]
+        elif head.startswith("=== "):
+            out[f"{page} {head[4:]}"] = body
+    return out
 
 
 def results(lines):
@@ -49,15 +64,44 @@ def results(lines):
                 yield " ".join(x.get("text", "") for x in c if isinstance(x, dict)) if isinstance(c, list) else str(c)
 
 
-def count(lines, docs):
-    """docs: {key: text}. -> (tested, opened, twice)"""
-    looked = {k: p for k, p in ((k, passages(t)) for k, t in docs.items()) if p}
+def openings(lines, docs, short=SHORT, long=LONG):
+    """docs: {key: text}. -> {key: in the output of how many commands}, for those long enough to test"""
+    looked = {k: p for k, p in ((k, passages(t, short, long)) for k, t in docs.items()) if p}
     hits = dict.fromkeys(looked, 0)
     for out in results(lines):
         t = plain(out)
         for k, ps in looked.items():
             hits[k] += any(p in t for p in ps)
-    return len(looked), sum(n > 0 for n in hits.values()), sum(n > 1 for n in hits.values())
+    return hits
+
+
+def count(lines, docs, short=SHORT, long=LONG):
+    """-> (tested, opened, twice)"""
+    n = openings(lines, docs, short, long).values()
+    return len(n), sum(x > 0 for x in n), sum(x > 1 for x in n)
+
+
+def logs(where):
+    for path in glob.glob(os.path.join(os.path.expanduser(where), "**", "*.jsonl"), recursive=True):
+        with open(path, encoding="utf-8", errors="replace") as f:
+            head = f.read(6000)
+            if "You are a reader" in head:
+                f.seek(0)
+                yield head, f
+
+
+def newspaper(where, name, copies):
+    docs = {}
+    for c in copies:
+        with open(c, encoding="utf-8") as f:
+            docs.update({f"{os.path.basename(c)[:-4]} {k}": v for k, v in items(f.read()).items()})
+    for head, f in logs(where):
+        if f"assign/{name}" in head:
+            n = openings(f, docs, 40, 20)
+            print(f"{name}: tested {len(n)}, opened {sum(x > 0 for x in n.values())}, twice {sum(x > 1 for x in n.values())}")
+            for k, x in n.items():
+                if x < 2:
+                    print(f"  opened {x}: {k}")
 
 
 def documents(name, store={}):
@@ -74,16 +118,14 @@ def documents(name, store={}):
 def main(argv):
     if not argv:
         sys.exit(__doc__)
+    if argv[1:2] == ["--copy"]:
+        return newspaper(argv[0], argv[2], argv[3:])
     rows = []
-    for path in glob.glob(os.path.join(os.path.expanduser(argv[0]), "**", "*.jsonl"), recursive=True):
-        with open(path, encoding="utf-8", errors="replace") as f:
-            head = f.read(6000)
-            m = ASSIGNED.search(head)
-            if not m or "You are a reader" not in head or (argv[1:] and not m[1].startswith(tuple(argv[1:]))):
-                continue
-            f.seek(0)
+    for head, f in logs(argv[0]):
+        m = ASSIGNED.search(head)
+        if m and (not argv[1:] or m[1].startswith(tuple(argv[1:]))):
             rows.append((m[1], m[0].split("/")[-1][:-3], *count(f, documents(m[1]))))
-    for name, who, tested, opened, twice in sorted(rows):
+    for _, who, tested, opened, twice in sorted(rows):
         print(f"{who}: tested {tested}, opened {opened}, twice {twice}")
     print(f"{len(rows)} logs")
 
