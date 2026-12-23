@@ -3445,3 +3445,22 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - XXXIII, docs. 75 and 80, and Mosher and Harr, *Programming Systems and Foreign Affairs Leadership*, 146-57, on the Hitch Committee: `cal.1966-06.transition-and-staff`.
 - XXX, doc. 142, to which doc. 138 n.3 sends for Cline's own account of the talk with Chiang: `cal.1966-04-05.taiwan`.
 - XXII, docs. 124 and 126, the Shah's and Johnson's letters that doc. 128 sends to: `cal.1966-04-07.middle-east-iran-arms`.
+
+## FRUS Apr. 9-18, 1966 (frus-1966-04-2, Sonnet and Haiku readers, merged Dec. 23, 2026)
+
+### Sources not reached
+
+- Ball to Johnson, Apr. 10, and Bator to Johnson, Apr. 11 and 12, 1966 (LBJ Library): `cal.1966-04-09.france`, `cal.1966-04-12.europe-and-the-alliance-2`.
+- [1966 Pub. Papers 416-424], the joint statement of Apr. 15 (422-424): the statement's substance, for `cal.1966-04-14.latin-america-mexico`.
+- *American Foreign Policy: Current Documents, 1965*, 483-484, the message to the USSR of Apr. 7, 1965: `cal.1965-04-07.west-germany`.
+- XIII, doc. 149 (Wilson's letter to Johnson on the nuclear question), not on this list: `cal.1966-04-12.europe-and-the-alliance-2`.
+- VIII, doc. 90, and the minutes of the principals' meeting of Apr. 19 (not found by FRUS): `cal.1966-04-18.economy`.
+- IV, doc. 126 (Rusk to Johnson, Apr. 24): `cal.1966-04-24.vietnam`.
+
+### Dates and facts not settled
+
+- The days of Sadat's visit to the United States, of the Kuwaiti Ruler's stay in Cairo and of the Bunker mission to Yemen (XXI, doc. 399): `cal.1966-04-12.middle-east-yemen`.
+- Whether the Canberra ministerial talks met at the end of June: `cal.1966-04-11.australia-new-zealand-4`.
+- The day of Gromyko's warning to Rusk (XV, doc. 145): `cal.1966-04-13.west-germany-2`.
+- The day of the Dutch ambassador's call on nuclear sharing (XIII, doc. 155): `cal.1966-04-11.europe-and-the-alliance`.
+
