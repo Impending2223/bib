@@ -2737,6 +2737,16 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - "Ambassador Roosevelt" in FRUS 1964–68, IX, doc. 116: tagged James Roosevelt with a Check; cal.1965-12-08.united-nations.
 - Who Korea's Defense Minister and Deputy Premier were, Jan. 1966 (FRUS 1964–68, XXIX, pt. 1, docs. 69, 71), and which Bernstein (AID, Seoul): cal.1966-01-04.japan-and-korea-korean-troops, cal.1966-01-05.japan-and-korea-korean-troops-2.
 - Which Jiménez was named Dominican Defense Minister (FRUS 1964–68, XXXII, docs. 154, 156): cal.1966-01-05.latin-america-dominican-republic-2, cal.1966-01-06.latin-america-dominican-republic-3.
+
+## FRUS reading list 1966-01-2 (frus-1966-01-2, merged Dec. 23, 2026)
+- Johnson's reply to Kosygin (FRUS 1964–68, XI, doc. 116) and the Bundy–Dobrynin memorandum of Jan. 18: not read; cal.1966-01-24.testing-npt, cal.1966-01-18.vietnam-pause-2.
+- The Johnson–Udall recording (Tape F66.01), Barrios's letter to Johnson, and whether Barrios came Jan. 18: the Venezuela entries of Jan. 14–19.
+- Telegrams 3897, 3912–3914 and 3992 from Paris (XYZ), and 1781 and 2228 (Moscow): not read.
+- Whether the Lao government's statement on U.S. troops was issued (XXVIII, doc. 219, para. 12): cal.1966-01-13.laos-3.
+- The date of the HU-16 downing and of the ship sinking (XXX, doc. 117); the given names of Generals Hsu and Wilson, Admiral Ni and Gentner.
+- "Sturm" is tagged Paul J. Sturm and "General Harris" Hunter Harris on the surname; Watson of ABC has no given name.
+- Telegram 4054 from Paris on Hornig's comments (XXXIV, doc. 1): not read.
+- For an audit: IV, doc. 16, the Department's view that Bo probably lacks definitive instructions until Shelepin's Hanoi visit ends is in neither reader's entry (cal.1966-01-11.vietnam-diplomacy-2).
 ## Khrushchev 1964 stenograms (stenog-1964-1, merged Dec. 23, 2026)
 - cal.1964-05-26.soviet-union-agriculture, cal.1964-06-27.soviet-union-agriculture: Pustovoit in *Pravda* and Davtyan in *Sel'skaya zhizn'*, cited by [[w.khrushchev-1964-stenogrammy]], 449 n.4, 450 n.16; not read.
 - cal.1964-08-13.soviet-union-agriculture: the *Sunday Times* account of Thomson's talk (*Pravda*, Aug. 17), 454 n.56; the other *Pravda* reports of the Aug. 4–18 tour (454–55 nn.46, 59–74); not read.
@@ -3299,3 +3309,83 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 ### Dates to settle
 - The day of U Thant's statement on Portuguese Africa; `cal.1964-01-24.portugal-4`.
 - The day of Venezuela's complaint against Cuba to the OAS (XXXII, doc. 226); `cal.1964-01-24.cuba-6`.
+## FRUS reading list 1966-01-3 (frus-1966-01-3, merged Dec. 23, 2026)
+- The days of the Haradh Conference and of Faisal's visit to Iran (FRUS 1964–68, XXI, doc. 386): the volume's Yemen chapter; Mecca radio and the Cairo press, Nov.–Dec. 1965; cal.1965-08-24.middle-east-yemen, cal.1966-01-20.middle-east-yemen.
+- The date of the report of the White House Conference on International Cooperation, with its "challenge inspections" (XI, doc. 112).
+- The days of Shelepin's visit to Hanoi and the text of the communiqué (IV, docs. 29, 30): Nhân Dân and the Soviet press, Jan. 1966; cal.1966-01.vietnam-diplomacy-3.
+- Taylor's Rusk–Gromyko record of Oct. 1, 1965 (XI, doc. 97), and the drafts of NSAM 341 (National Defense University, Taylor Papers, Box 63, Folder E): not read.
+- Which Vu was the DRV consul general at Rangoon (IV, doc. 33); whether "Pak" of XXIX, pt. 1, doc. 73 is Park Chung Hee (the register's tag, not confirmed by the copy).
+## FRUS reading list 1966-01-4 (frus-1966-01-4, merged Dec. 23, 2026)
+- Bruce Diaries, Jan. 27, 1966 (Lot 64 D 327); the memorandum of the lunch talk, DEF 6 UK: not read.
+- The Investigation of Korean-American Relations, appendixes, vol. I (1978), 544-545: not read.
+- "Lynd Urges Talks With Viet 'Front'," Washington Post, Jan. 25, 1966, A7: not read; it should settle which Lynd and the day.
+- Cong. Rec. vol. 112, 897-898, against the entry's 844.
+- The President's letter of Sept. 1, 1965, on Libya (XXIV/d76): text and addressee not found.
+- Taiwan: telegram 728 (Jan. 19), circulars 1387 and 1390 (Jan. 22–23), telegram 741 (Jan. 23), telegram 813 from Taipei (Jan. 29; the registry row x.1966-01-29.taipei-813 is open, not held, read false). Cited in cal.1966-01-24.taiwan and cal.1966-01-29.taiwan; not printed in the copy.
+- Britain: the lunch memorandum on the Defense Review, Jan. 27 (RG 59, DEF 6 UK; FRUS XII, doc. 255 n.4); Bruce's diary for Jan. 27 (Department of State, Bruce Diaries; cited in doc. 255 n.3, used in cal.1966-01-27.britain-14).
+- NATO: the lunch memorandum, Jan. 27 (RG 59, DEF 6 UK; FRUS XIII, doc. 126 n.4).
+- Bonn and Brussels: Bonn telegram 2185 (Jan. 26) and Ecbus 639 (Jan. 27), both cited in FRUS XIII, doc. 125 n.2.
+- Middle East: the Hare–Hoopes memorandum of Jan. 17 recommending the Jordan and Israel sale, with its draft for the President (FRUS XVIII, doc. 262), and the AID dissent (doc. 265 nn.2–3).
+- Vietnam air war and diplomacy: Bangkok telegram 374 from Rangoon, Jan. 27 (in Herring, Secret Diplomacy of the Vietnam War, p. 139); Herring pp. 138–139 for the Jan. 24 Rangoon telegram 370; Vientiane telegram 870 of Feb. 8 on the charge's demarche (FRUS IV, doc. 51 n.10).
+- Moscow: telegram 1817 (Jan. 24), airgrams A-1132 (Jan. 18), A-1158 (Jan. 21), A-1183 and A-1186 (Jan. 25), telegram 1186 (FRUS XIV, doc. 150 n.2).
+- Cyprus: Ankara telegram 841 (Jan. 26; FRUS XVI, doc. 221 n.2); the USUN telegram 3297 (Jan. 26; FRUS XVI, doc. 220 n.2).
+- Singapore: the Waller–Berger memorandum of Dec. 30, 1965 (not found, FRUS XXVI, doc. 271 n.4); telegram 419 to Singapore, Nov. 17 (doc. 271 n.3).
+- Peru: the IPC guidelines (Tab B, Jan. 28), suggested letter (Tab A) and IPC summary (Tab C) in FRUS XXXI, doc. 475; the Johnson Library's Daily Diary for Feb. 3 (doc. 475 n.6).
+- Congo: the place of the Brown memorandum is not given (cal.1966-01-28.congo, "Check: the place").
+- Space: the Enke letter of Jan. 21 from Paris (FRUS XXXIV, doc. 124 n.2; not found) and the economic study (n.3; not found).
+- Foreign aid: Rusk's Jan. 31 memorandum's attachments in the Perkins Committee file, Johnson Library, NSF box 17 (not read).
+## FRUS reading list 1966-02-1 (frus-1966-02-1, both readers, merged Dec. 23, 2026)
+- The unprinted records named in the footnotes, in the witness file and in the entries' "To check".
+- The Gronouski letter in the Exdis file that XXX 124 answers, and the day of his first meeting with Wang.
+- XXX 124: the names "Wang" and "Sir George" (given no further).
+- Entries with a "Check" for a day or place to be settled from other records.
+- Embtel 2195 (Jan. 31, Djakarta): cited in doc. 190; not in the copy. A copy is needed.
+- McGhee telegram 2343 (Feb. 4): cited in the McGhee run; not read.
+- The Secretary-General's four-power guarantee text, USUN 3340: cited in doc. 222; not read.
+- Stephanopoulos "dark forces" speech (undated, Sept. 1965 context): cited in the Cyprus note (doc. 223); the date is unknown.
+- Wilson–Kaunda agreement of Feb. 15: referred to in doc. 529; the text is not in the copy.
+- Canadian warhead agreement texts: cited by doc. 114; not read.
+- Gronouski first-meeting report and eavesdropping report: cited by doc. 124; not found in the copy.
+- Deptel 629 (Feb. 3): cited in doc. 222.
+- Embtel 858: cited in doc. 222.
+- Hopson remarks: named in the India doc. 289; not in the copy.
+- Humphrey's trip to Delhi: the date is not given in the copy.
+- The Eban/Stephanopoulos Acheson plan of 1964: cited in the Cyprus doc. 223; not read.
+- Johnson's Jan. 31 message text (to De Gaulle): cited in doc. 67; not in the copy.
+- CIA Research Memorandum 0483/66 (cited as "To check" in the Jan. 5 Vietnam entry): not read.
+## FRUS reading list 1966-02-2 (frus-1966-02-2, both readers, merged Dec. 23, 2026)
+- The unprinted records named in the footnotes, in the witness file and in the entries' "To check".
+- Humphrey, Feb. 12-14: the day of the audience with the King (FRUS XXVII, doc. 309 and n.1) and of the northeast stopover; *The Education of a Public Man*, 332 (cal.1966-02-12.thailand, cal.1966-02-16.thailand).
+- Komer to Williams, Feb. 9, on Ethiopia (FRUS XXIV, doc. 309, another list); the date of Haynes's covering memorandum (doc. 310 n.5) is not given (cal.1966-02-11.ethiopia).
+- The passages the volumes cut: FRUS IV, doc. 71 (U.S.-Indian relations, closing remarks), XVIII, doc. 270 (unrelated matters); Johnson Library Tape F66.04.
+- FRUS XXXIII, docs. 254 and 263 (CIA on NSAM 341, Sept. 1966): not read (cal.1966-09.intelligence).
+## FRUS reading list 1966-02-3 (frus-1966-02-3, both readers, merged Dec. 23, 2026)
+- The unprinted records named in the footnotes, in the witness file and in the entries' "To check" (among them Komer to Johnson, Feb. 14; Embassy Bonn 2492; the Bethe Panel report of Feb. 28; Mann to Hooper; FRUS XXIV, doc. 310).
+- De Gaulle's press conference of Feb. 21, the text: *American Foreign Policy: Current Documents*, 1966, 316-17, 381-83; *Discours et messages*, V, 6-23 (cal.1966-02-21.france-7).
+- XIII, doc. 132: the press release, *Department of State Bulletin*, Mar. 7, 1966, 368 (cal.1966-02-18.europe-and-the-alliance-2).
+- NIE 36-66 and NIE 80/90-66: the Discussion sections are not printed (cal.1966-02-17.middle-east-2, cal.1966-02-17.latin-america).
+- FRUS XXIII, doc. 464: the 303 Committee's other subjects are omitted (cal.1966-02-17.congo).
+- Herz's letter gives no date for Mansur's assassination and names a colleague only as "Alan" (FRUS XXII, doc. 120; cal.1966-02-21.iran).
+- Identities not settled: the JUSMG chief in Spain, Gen. Wilson and General Prado (XII, doc. 195); George of G/PM and Baker of EUR (X, doc. 115).
+## FRUS reading list 1966-02-4 (frus-1966-02-4, both readers, merged Dec. 23, 2026)
+- The unprinted records the documents' notes name are in the witness registry, not held (among them Bowdler to Johnson, Feb. 10; Cutter to Jones, Feb. 21; circular telegram 1531; telegrams 379, 405, 496 and 525 on Jordan).
+- XXXI, doc. 479 n.3: the Eder article, *New York Times*, Feb. 10, 1966, to be read (cal.1966-02-10.latin-america-peru-3). The day Belaúnde's letter came, and its text (cal.1966-02-21.latin-america-peru-2).
+- XII, doc. 258: Douglas-Home's article, *Sunday Express*, Feb. 27, 1966, to be read (cal.1966-02-27.britain-2).
+- XXXIV, doc. 146: the *New York Times* story from Cairo, Feb. 28, 1966, to be read (cal.1966-02-28.middle-east-2); Goldberg's talk with the Egyptian ambassador, no day; the U.S.-Israel desalting announcement Wiesner recalls, its day.
+- XXX, doc. 127: Koren's memorandum is not declassified; its subject not known (cal.1966-02-23.china).
+- XI, doc. 118 n.4: the changes in the U.S. draft non-proliferation treaty (cal.1966-02-25.testing-npt).
+- XII, doc. 256 n.2 (not on this list): Wilson's two messages of the week of Feb. 14-18 on aircraft sales and the defence review.
+- XIV, doc. 152: the days of the Sinyavsky-Daniel trial (cal.1966-02-14.soviet-union-culture).
+- Kintner's appointment: the announcement (cal.1966-02-27.transition-and-staff).
+- Identities not settled: Ambassador Alireza at Cairo, Kurzman, Minister Ton, McGuire of the Paris Embassy.
+## FRUS reading list 1966-03-1 (frus-1966-03-1, both readers, merged Dec. 23, 2026)
+- The unprinted records the documents' notes name are in the witness registry, not held.
+- The press secretary Robert H. Fleming is tagged `fleming-robert-h`, whose frus-names rows show a vice consul at Accra and a governor of the Canal Zone: whether one key holds more than one man wants a look.
+- XXVIII, doc. 227 is dated Mar. 23, 1966, not Mar. 2 as `notes/frus-reading/1966-03-1.tsv` lists it.
+- Identities not settled: General Ma of the Lao air force (cal.1966-03-23.laos); Barrett of State (XXXIII, doc. 62; cal.1966-03-08.transition-and-staff-3); the Chinese ambassador Wang's full name (cal.1966-03-04.china).
+## FRUS reading list 1966-03-2 (frus-1966-03-2, both readers, merged Dec. 23, 2026)
+- Cooper's memorandum of March 1965 on a Vietnam "czar", attached to his of Mar. 5, 1966, not printed (FRUS 1964-68, IV, doc. 90 n.5).
+- Bundy's talks with Chiang Kai-shek and Chiang Ching-kuo, Mar. 11-12: telegrams 965 and 972-974 from Taipei, not printed (XXX, doc. 132 n.2).
+- The 303 Committee meeting of Mar. 28, 1966: no record found (XXXII, doc. 163 n.3).
+- The President's choice on Bowdler's proposed message to Peralta is not marked on the copy (XXXI, doc. 88).
+- Identities not settled: the NATO acting Secretary General "Roberts" (XIII, doc. 139); "Ambassador Stewart" (XXXII, doc. 163); "Thompson", who set out the Cambodian invitation for Komer (XXVII, doc. 178 n.2); "General Peterson" of the Iran survey (XXII, doc. 123).

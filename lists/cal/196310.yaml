@@ -14371,6 +14371,12 @@ entries:
         - 'w.keesings-contemporary-archives 19776: ?'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v31/d470: 2'
     tags: [name:carlos-pestana-zevallos]
+    conflict:
+      - field: n
+        ours: '[FRUS 1964–68, XXXI, doc. 470](https://history.state.gov/historicaldocuments/frus1964-68v31/d470) (Jones, Jan. 15, 1964: broken off Oct. 28). [[w.keesings-contemporary-archives]], 19776 (item A; New York Times, Financial Times, Bank of London and South America Fortnightly Review). See cal.1963-07-28.latin-america-peru. Names: Pestana. Check: the place, Lima, which Keesing''s does not give; the royalty figures as read from the printed fractions.'
+        theirs: '[[w.keesings-contemporary-archives]], 19776 (item A; New York Times, Financial Times, Bank of London and South America Fortnightly Review). Mann to Johnson, Feb. 19, 1966, [FRUS 1964–68, XXXI, doc. 478](https://history.state.gov/historicaldocuments/frus1964-68v31/d478) (the two options put to Congress). See cal.1963-07-28.latin-america-peru. Names: Pestana. Check: the place, Lima, which Keesing''s does not give; the royalty figures as read from the printed fractions.'
+        base: '[[w.keesings-contemporary-archives]], 19776 (item A; New York Times, Financial Times, Bank of London and South America Fortnightly Review). See cal.1963-07-28.latin-america-peru. Names: Pestana. Check: the place, Lima, which Keesing''s does not give; the royalty figures as read from the printed fractions.'
+        from: git merge lists/cal/196310.yaml
   - id: cal.1963-10-28.foreign-aid
     when: Oct. 28
     date: '1963-10-28'
@@ -16512,6 +16518,15 @@ entries:
     thread: jobs-and-wages-farm-workers
     c: House, 173–158, passes H.R. 8195, carrying the Mexican farm labor program one year, through December 1964. Republicans 101–41, Democrats 72–117 (Northern 17–99, Southern 55–18).
     n: '[[w.cq-weekly-report]], Nov. 1, 1963, 1890.'
+  - id: cal.1963-10.latin-america-peru
+    when: Oct., late
+    date: 1963-10
+    at: before 1963-10-28
+    thread: latin-america-peru
+    also: [oil, foreign-aid]
+    c: Near the end of Belaúnde's 90 days a solution seeming near, the U.S. ambassador, instructed, officially offers a $64 million aid package; two days later Belaúnde breaks off talks with the company and sends Congress two options, nationalization or a contract taking, by the company's account, over 100% of net earnings.
+    n: 'Mann to Johnson, Feb. 19, 1966, [FRUS 1964–68, XXXI, doc. 478](https://history.state.gov/historicaldocuments/frus1964-68v31/d478). Made public: FRUS 1964–68, XXXI (2004). See [[cal.1963-10-28.latin-america-peru]]. Names: Belaúnde. Check: the day of the offer and of the break.'
+    tags: [name:belaunde-terry-fernando]
   - id: cal.1963-10.india-and-china-kashmir
     when: Oct., early
     date: 1963-10

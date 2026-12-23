@@ -144,13 +144,14 @@ entries:
     when: Sept. 1
     date: '1965-09-01'
     thread: vietnam
-    c: Johnson announces Taylor's appointment as a part-time special consultant to the President, from about Sept. 15.{1}
-    n: '[[w.drea-mcnamara-clifford-and-the-2011]], 65 n.*; [[w.taylor-swords-and-plowshares]], 359 (the President''s letter; mid-September). To check: the Public Papers, 1965, II, 962 (cited by [[w.drea-mcnamara-clifford-and-the-2011]], 65 n.*). Names: Johnson, Taylor.'
+    c: Johnson announces Taylor's appointment as a part-time special consultant to the President, from about Sept. 15.{1} Johnson's letter of the day directs Taylor to review all the government's work in counter-insurgency and recommend how to be ready for situations like South Vietnam's.{2}
+    n: '[FRUS 1964–68, XXXIII, doc. 50](https://history.state.gov/historicaldocuments/frus1964-68v33/d50) (Taylor''s letter of Jan. 17, 1966). [[w.drea-mcnamara-clifford-and-the-2011]], 65 n.*; [[w.taylor-swords-and-plowshares]], 359 (the President''s letter; mid-September). To check: the Public Papers, 1965, II, 962 (cited by [[w.drea-mcnamara-clifford-and-the-2011]], 65 n.*). Names: Johnson, Taylor.'
     src:
-      c: 81a2c82c
+      c: c633ad5b
       rows:
         - 'w.drea-mcnamara-clifford-and-the-2011 65 n.*: 1'
         - 'w.taylor-swords-and-plowshares 359: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v33/d50: 2'
     tags: [name:johnson-lyndon-b, name:taylor-maxwell]
     time_range:
       - 1965-09-01T13:00Z
@@ -356,6 +357,14 @@ entries:
     c: 'Zhu De 朱德 inscribes for the twentieth anniversary of the Central Broadcasting Bureau 中央广播事业局: "Keep close to the masses and to reality; do broadcast propaganda better still; serve the socialist revolution and construction; serve the world revolution."'
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1938. The order: after [[cal.1965-09-01.china-leadership-4]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1938, its order on the page). Names: Zhu De.'
     tags: [polity:prc, ok:fields-place, name:zhu-de]
+  - id: cal.1965-09-01.britain
+    when: Sept. 1
+    date: '1965-09-01'
+    thread: libya
+    also: [britain]
+    c: The President writes Britain on the American commitment in Libya, at a time when the British position was entirely different from the one the 1966 defense review envisages.
+    n: '[FRUS 1964–68, XXIV, doc. 76](https://history.state.gov/historicaldocuments/frus1964-68v24/d76) (Rusk and Stewart on the letter, Jan. 27, 1966). Made public: FRUS 1964–68, XXIV (1999). See [[cal.1966-01-27.britain-13]]. Names: Rusk, Stewart. Check: the letter, its addressee and text.'
+    tags: [name:rusk-dean, name:stewart-michael-n-f]
   - id: cal.1965-09-02.students
     when: Sept. 2
     date: '1965-09-02'
@@ -2180,6 +2189,47 @@ entries:
         - 'w.gaulle-discours-et-messages-vol xxv: 1'
         - 'w.gaulle-lettres-notes-et-carnets-2 Aide-mémoire chronologique, Sept. 9, 1965: 2'
     tags: [name:de-gaulle-charles]
+    conflict:
+      - field: c
+        ours: 'De Gaulle''s press conference: against the Commission and majority voting. His themes also: the economic and social situation, international politics, the institutions and the President''s role.'
+        theirs: 'De Gaulle''s press conference: against the Commission and majority voting. By Ball''s later account, action against NATO is outlined that month.'
+        base: 'De Gaulle''s press conference: against the Commission and majority voting.'
+        from: git merge lists/cal/196509.yaml
+      - field: cuts
+        ours:
+          -
+            - 73
+            - '1'
+          -
+            - 192
+            - '2'
+        theirs:
+          -
+            - 73
+            - '1'
+          -
+            - 142
+            - '2'
+        base: null
+        from: git merge lists/cal/196509.yaml
+      - field: n
+        ours: '[[w.gaulle-discours-et-messages-vol]], xxv; [[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, Sept. 9, 1965. Check: the record. See [[cal.1965-06-30.european-community]]. Names: de Gaulle.'
+        theirs: '[FRUS 1964–68, XIII, doc. 134](https://history.state.gov/historicaldocuments/frus1964-68v13/d134). [[w.gaulle-discours-et-messages-vol]], xxv. Check: the record. Check: that Ball''s "last September" is this press conference. See [[cal.1965-06-30.european-community]]. Names: de Gaulle.'
+        base: '[[w.gaulle-discours-et-messages-vol]], xxv. Check: the record. See [[cal.1965-06-30.european-community]]. Names: de Gaulle.'
+        from: git merge lists/cal/196509.yaml
+      - field: src
+        ours:
+          c: 83490a88
+          rows:
+            - 'w.gaulle-discours-et-messages-vol xxv: 1'
+            - 'w.gaulle-lettres-notes-et-carnets-2 Aide-mémoire chronologique, Sept. 9, 1965: 2'
+        theirs:
+          c: 9d08e245
+          rows:
+            - 'w.gaulle-discours-et-messages-vol xxv: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1964-68v13/d134: 2'
+        base: null
+        from: git merge lists/cal/196509.yaml
     short: de Gaulle against the Commission
     time_range:
       - 1965-09-09T08:00Z
@@ -6061,6 +6111,20 @@ entries:
     n: '[FRUS 1964–68, XXV, doc. 223](https://history.state.gov/historicaldocuments/frus1964-68v25/d223) (the Situation Room to Johnson, Sept. 23, 7:10 a.m.: "honored without incident at 6:00 PM last evening"); [FRUS 1964–68, XXV, doc. 222](https://history.state.gov/historicaldocuments/frus1964-68v25/d222) (the deadline extended to "6:00 PM today"). [[w.gaulle-discours-et-messages-vol]], xxv; [[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, Sept. 22, 1965. [[w.gaulle-discours-et-messages-5]], 1967 n.85. See [[cal.1965-09-20.india-and-china]].'
     tags: [ok:fields-place]
     time_zone: America/New_York
+  - id: cal.1965-09-22.taiwan
+    when: Sept. 22
+    date: '1965-09-22'
+    thread: taiwan
+    also: [china]
+    c: 'Chiang Ching-kuo gives McNamara a proposal to seize five southwest provinces of mainland China, with U.S. cover against Chinese air and naval attack: the basis of Great Torch Five.{1} McNamara says it will be studied carefully.{2}'
+    n: '[FRUS 1964–68, XXX, doc. 121](https://history.state.gov/historicaldocuments/frus1964-68v30/d121). [FRUS 1964–68, XXX, doc. 119](https://history.state.gov/historicaldocuments/frus1964-68v30/d119) (n.2, the date); [FRUS 1964–68, XXX, doc. 120](https://history.state.gov/historicaldocuments/frus1964-68v30/d120) (the content). Made public: FRUS 1964–68, XXX (1998). Check: the place. Names: Chiang Ching-kuo, McNamara.'
+    src:
+      c: be8a5ec7
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v30/d119: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v30/d120: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v30/d121: 1, 2'
+    tags: [name:chiang-ching-kuo, name:mcnamara-robert-s]
   - id: cal.1965-09-22.united-nations
     when: Sept. 22
     date: '1965-09-22'
@@ -6892,6 +6956,14 @@ entries:
     c: The Round City 团城, Beihai 北海, Peking 北京. Zhu De 朱德 at the exhibition of Sichuan handicrafts 四川手工艺品展览.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1939. Made public: [[w.zhu-de-nianpu-xinbian]], III, 1939 (2016; marking not seen). Names: Zhu De.'
     tags: [polity:prc, name:zhu-de, a:place:peking, a:place:sichuan]
+  - id: cal.1965-09-25.burma
+    when: Sept. 25
+    date: '1965-09-25'
+    place: rangoon
+    thread: burma
+    c: Byroade, from Rangoon, weighs a visit by Ne Win to the United States and comes "down definitely on the side of extending an invitation."
+    n: '[FRUS 1964–68, XXVII, doc. 100](https://history.state.gov/historicaldocuments/frus1964-68v27/d100) (n.2). Made public: FRUS 1964–68, XXVII (2000). To check: telegram 149 from Rangoon, Sept. 25, 1965 (cited by FRUS 1964–68, XXVII, doc. 100 n.2). Names: Byroade, Ne Win.'
+    tags: [name:byroade-henry-a, name:ne-win]
   - id: cal.1965-09-26.opinion
     when: Sept. 26
     date: '1965-09-26'
@@ -8725,6 +8797,15 @@ entries:
     c: 'Atlanta, the Airport Hilton Inn: a two-day SCLC staff meeting on the Coordinating Council of Community Organizations'' invitation to Chicago. Bevel for Chicago: "Black Chicago is Mississippi moved north a few hundred miles." Rustin against: "SCLC''s special mission is to transform the eleven Southern states." Andrew Young with Rustin; Hosea Williams against, then for.'
     n: '[[w.young-easy-burden]], 381–84 (Young''s account; those present, 382: Abernathy, Hosea Williams, Dorothy Cotton, James Orange, Bernard Lee, C. T. Vivian, Diane and James Bevel, Rustin, Levison, Harry Wachtel, Cleveland Robinson, Clarence Jones, Chauncey Eskridge; Dora McDonald keeping the record). To check: Dora McDonald''s record of the meeting (cited by [[w.young-easy-burden]], 382). Check: the days; Young gives only September 1965, and the order against [[cal.1965-09-01.king]]. Made public: [[w.young-easy-burden]] (1996). Names: Rustin, Andrew Young, Hosea Williams, Martin Luther King.'
     tags: [name:rustin-bayard, name:young-andrew-j-jr, name:williams-hosea, name:king-martin-luther-jr, state:ga, city:atlanta, a:place:atlanta, a:place:chicago, a:place:mississippi]
+  - id: cal.1965-09.cyprus
+    when: Sept.
+    date: 1965-09
+    place: nicosia
+    thread: cyprus
+    also: [greece]
+    c: Makarios declines to congratulate Stephanopoulos on his elevation to Prime Minister, after Stephanopoulos in Parliament had said "dark forces" obstructed the Acheson plan.
+    n: 'Account in [FRUS 1964–68, XVI, doc. 223](https://history.state.gov/historicaldocuments/frus1964-68v16/d223) para. 2 (Theodoropoulos, as reported). Made public: FRUS 1964–68, XVI (2000). See [[cal.1966-02-05.cyprus]]. Names: Makarios, Stephanopoulos. Check: the place.'
+    tags: [name:makarios-iii, name:stephanopoulos-stephan]
   - id: cal.1965-09.economy-gold
     when: Sept., early
     date: 1965-09

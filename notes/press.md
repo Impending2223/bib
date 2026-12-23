@@ -78,3 +78,14 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1964-01-08 | *New York Times* | summary of a CIA report | Soviet growth over two years at less than half the US rate | FRUS 1964-68, XVII, doc. 1 n.2
 1964-01-16 | *New York Times* | news report | Chiari's broadcast on "negotiate without limitations" | FRUS 1964-68, XXXI, doc. 380
 1961-10-09 | Taipei newspapers (not named) | news and comment | a more flexible policy on Outer Mongolia, let discussed | FRUS 1961-63, XXII, doc. 69
+1966-01 | *Foreign Affairs* | article by George Woods | the industrialized world may fumble its chance to answer the underdeveloped world | FRUS 1964-68, XXIV, doc. 207 | frus-1966-03-1
+1966-01-29 | *New York Times* | printing of a letter | Ho Chi Minh's letter of Jan. 24 to heads of state | FRUS 1964-68, IV, doc. 65, n.2 | frus-1966-02-1
+1966-02-13 | *Washington Star* | news report, "informed circles" | Johnson to name Maxwell Taylor DCI; dissatisfaction with Raborn | FRUS 1964-68, XXXIII, doc. 245 n.1 | frus-1966-02-2
+1966-02 (6-12) | *Tia Sang*, *Tieng Viet*, *Dan Chu*, *Ghanh Do*, *Xay Dung*, *Tieng Vang* (Saigon) | press summary | the Honolulu declaration and Humphrey's visit | FRUS 1964-68, IV, doc. 74 | frus-1966-02-2
+1966-02-10 | *New York Times* | article attributed to Richard G. Eder | the U.S. has quietly reversed its hold on aid to Peru over the IPC case | FRUS 1964-68, XXXI, doc. 479 n.3 | frus-1966-02-4
+1966-02-22 | *Pravda* | article | the Sinyavsky-Daniel trial does not touch literary life | FRUS 1964-68, XIV, doc. 152 | frus-1966-02-4
+1966-02-27 | *Sunday Express* (London) | article by Douglas-Home, presumably ghosted | the election issues; vote Conservative against satellite status to the U.S. | FRUS 1964-68, XII, doc. 258 | frus-1966-02-4
+1966-02-28 | *New York Times* | story from Cairo | a desalting plan like the Israeli one may be under consideration | FRUS 1964-68, XXXIV, doc. 146 | frus-1966-02-4
+1966-03-02 | Reuters (Paris) | leak | the French action against NATO | FRUS 1964-68, XIII, doc. 134 | frus-1966-03-1
+1966-03-03 | *New York Times*, Lelyveld (day not given; by Mar. 3) | article | the Congo's government and its outlook | FRUS 1964-68, XXIII, doc. 465 | frus-1966-03-1
+1966-04-01 | *New York Times* | story | Johnson reluctant to give one man Bundy's power; policy-making to shift back to State | FRUS 1964-68, XXXIII, doc. 164 | frus-1966-03-1
