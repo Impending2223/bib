@@ -3528,3 +3528,19 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 
 ### Names not settled
 - The author of the Senate Foreign Relations Committee's Africa study, not named on the page; the reader remembers, unchecked, that Northwestern's head of African studies was Melville Herskovits: `cal.1960-02-01.africa-3`.
+
+## *Kang Sheng nianpu*, 1960-63, pp. 269-331 (run kang-sheng, two Sonnet readers and a Haiku reader; merged Dec. 23, 2026)
+
+### Sources not reached
+- Kang Sheng yanlun xuanbian, II, 51-52, not held (p. 273 n.1133).
+- Kang Sheng to Wei Wenbo, Aug. 11 and 21, 1960, the originals of the Xiling Seal Society's 2019 auction, not seen: `cal.1960-08-21.china-leadership-2`.
+- Yan Mingfu, "Cong wo qinli de ji jian shi kan Kang Sheng", not held (p. 270 n.1109): `cal.1960-02-05.soviet-union-3`.
+- Li Erzhong's notebooks (2014), the 1961 speech on theory work; no card (p. 295 n.1323).
+- The June 1967 Shanghai rebel pamphlet printing Kang Sheng's remarks on the Liu Zhidan case; no card (p. 308 n.1391).
+- Wu Lengxi's memoir, Liu Shaoqi's report of Feb. 1963, and the Russian record of the session of July 19, 1963 (Shen Zhihua, vol. 10) (pp. 314-24, nn.1440, 1450, 1489).
+- Zhou Lunling, article on Zhou Ruchang and Kang Sheng, *Zhonghua dushu bao*, Aug. 21, 2013 (pp. 299-301).
+- Wang Zilin's writings (2006), III, on Kang Sheng's visits to the China Bookstore; no card (p. 308 and after).
+- The Deng Xiaoping nianpu is cited by the book in a paging unlike `w.deng-xiaoping-nianpu-1904`'s; those cites not checked page for page.
+
+### Units no source read dates
+- The appointments of Wang Li and Fan Ruoyu (1963, 1964) rest on no named record (p. 314 nn.1438-39): `cal.1963-07.china-propaganda-2`, `cal.1964-07.china-foreign`.

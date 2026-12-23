@@ -254,12 +254,13 @@ entries:
     place: fuzhou
     thread: china-leadership
     c: 'Fuzhou 福州, 8 p.m. Yang Shangkun 杨尚昆 arrives by train from Hangzhou 杭州, his first time in Fujian 福建, by the new Yingtan 鹰潭–Fuzhou line, built for the Quemoy 金门 front: too many bends, to be realigned; 50 km an hour at best, so its capacity small. Lodged at the West Lake 西湖 guesthouse.'
-    n: '[[w.yang-shangkun-riji]], I, 649 (Feb. 1, 1961); [[w.deng-xiaoping-nianpu-1904]], III, 1617 (Feb. 1, 1961; 8 p.m.; Deng at Fuzhou; Yang Shangkun not named). The words: 下午8时 (I, 649). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], I, 649 (Feb. 1, 1961); [[w.deng-xiaoping-nianpu-1904]], III, 1617 (Feb. 1, 1961; 8 p.m.; Deng at Fuzhou; Yang Shangkun not named); [[w.kang-sheng-nianpu]], 290. The words: 下午8时 (I, 649). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
     src:
       c: a7018acc
       rows:
         - 'w.yang-shangkun-riji I, 649: all'
         - 'w.deng-xiaoping-nianpu-1904 III, 1617: ?'
+        - 'w.kang-sheng-nianpu 290: all'
     tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:fuzhou, a:place:hangzhou, a:place:fujian, a:place:quemoy]
     time_zone: Asia/Shanghai
   - id: cal.1961-02-01.china-leadership-2
@@ -289,11 +290,12 @@ entries:
     follows:
       - cal.1961-02-01.china-leadership-2
     c: Fuzhou 福州. Ye Fei 叶飞 comes to Yang Shangkun 杨尚昆 on the visit to Xiamen 厦门, for which they must prepare.
-    n: '[[w.yang-shangkun-riji]], I, 649 (Feb. 1, 1961; note 1: Ye Fei then first secretary in Fujian and political commissar of the Fuzhou Military Region). The words: 夜间到 (I, 649). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Ye Fei, Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], I, 649 (Feb. 1, 1961; note 1: Ye Fei then first secretary in Fujian and political commissar of the Fuzhou Military Region); [[w.kang-sheng-nianpu]], 290. The words: 夜间到 (I, 649). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Ye Fei, Yang Shangkun.'
     src:
       c: 09219a9a
       rows:
         - 'w.yang-shangkun-riji I, 649: all'
+        - 'w.kang-sheng-nianpu 290: all'
     tags: [polity:prc, vis:only:prc, name:yang-shangkun, name:ye-fei, a:place:fuzhou, a:place:xiamen]
     time_range:
       - 1961-02-01T14:00Z
@@ -1110,14 +1112,15 @@ entries:
     time: 1961-02-02T01:00Z
     place: fuzhou
     thread: china-industry-light
-    c: Fuzhou 福州, from 9 a.m. Yang Shangkun 杨尚昆 sees the lacquer, wood-carving and stone-carving works and the Yongquan Temple 涌泉寺 on Mount Gu 鼓山.
-    n: '[[w.yang-shangkun-riji]], I, 649 (Feb. 2, 1961); [[w.deng-xiaoping-nianpu-1904]], III, 1617 (Feb. 2, 1961; morning; Deng at the lacquer, wood-carving and stone-carving works and the Yongquan Temple on Mount Gu; Yang Shangkun not named). The words: 9时 (I, 649). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
+    c: Fuzhou 福州, from 9 a.m. Yang Shangkun 杨尚昆 sees the lacquer, wood-carving and stone-carving works and the Yongquan Temple 涌泉寺 on Mount Gu 鼓山.{1} Kang Sheng on the same round.{2}
+    n: '[[w.yang-shangkun-riji]], I, 649 (Feb. 2, 1961); [[w.deng-xiaoping-nianpu-1904]], III, 1617 (Feb. 2, 1961; morning; Deng at the lacquer, wood-carving and stone-carving works and the Yongquan Temple on Mount Gu; Yang Shangkun not named); [[w.kang-sheng-nianpu]], 290. The words: 9时 (I, 649). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Kang Sheng.'
     src:
-      c: ce966f52
+      c: ff92c63e
       rows:
-        - 'w.yang-shangkun-riji I, 649: all'
+        - 'w.yang-shangkun-riji I, 649: 1'
         - 'w.deng-xiaoping-nianpu-1904 III, 1617: ?'
-    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:fuzhou]
+        - 'w.kang-sheng-nianpu 290: 2'
+    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:fuzhou, name:kang-sheng]
     time_zone: Asia/Shanghai
   - id: cal.1961-02-02.china-leadership-3
     when: Feb. 2
@@ -1181,13 +1184,14 @@ entries:
     thread: china-center
     follows:
       - cal.1961-02-02.china-leadership-5
-    c: On the train from Fuzhou 福州. Yang Shangkun 杨尚昆 talks with Han Xianchu 韩先楚 on the situation.
-    n: '[[w.yang-shangkun-riji]], I, 650 (Feb. 2, 1961; note 2: Han, then commander of the Fuzhou Military Region). The words: 8时在车上吃饭后 (I, 650). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Han Xianchu.'
+    c: On the train from Fuzhou 福州. Yang Shangkun 杨尚昆 talks with Han Xianchu 韩先楚 on the situation.{1} Kang Sheng goes north on the same train.{2}
+    n: '[[w.yang-shangkun-riji]], I, 650 (Feb. 2, 1961; note 2: Han, then commander of the Fuzhou Military Region); [[w.kang-sheng-nianpu]], 290. The words: 8时在车上吃饭后 (I, 650). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Han Xianchu, Kang Sheng.'
     src:
-      c: 738591b1
+      c: c05c98f3
       rows:
-        - 'w.yang-shangkun-riji I, 650: all'
-    tags: [polity:prc, vis:only:prc, name:han-xianchu, name:yang-shangkun, a:place:fuzhou]
+        - 'w.yang-shangkun-riji I, 650: 1'
+        - 'w.kang-sheng-nianpu 290: 2'
+    tags: [polity:prc, vis:only:prc, name:han-xianchu, name:yang-shangkun, a:place:fuzhou, name:kang-sheng]
     time_zone: Asia/Shanghai
   - id: cal.1961-02-02.china-leadership-7
     when: Feb. 2
@@ -1711,14 +1715,15 @@ entries:
     place: gulangyu
     thread: china-leadership
     also: [china]
-    c: Yang Shangkun's 杨尚昆 train stops at 10 a.m. at a small station short of the causeway near Jimei 集美, lest the enemy sight it; by car past Tan Kah Kee's 陈嘉庚 tomb at Jimei and through Xiamen 厦门 to the guesthouse on Gulangyu 鼓浪屿.
-    n: '[[w.yang-shangkun-riji]], I, 650 (Feb. 3, 1961; note 3: Tan Kah Kee, d. Aug. 12, 1961); [[w.deng-xiaoping-nianpu-1904]], III, 1617 (Feb. 3, 1961; morning; Deng at Xiamen; Yang Shangkun not named). The words: 上午10时 (I, 650). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Tan Kah Kee.'
+    c: Yang Shangkun's 杨尚昆 train stops at 10 a.m. at a small station short of the causeway near Jimei 集美, lest the enemy sight it; by car past Tan Kah Kee's 陈嘉庚 tomb at Jimei and through Xiamen 厦门 to the guesthouse on Gulangyu 鼓浪屿.{1} Kang Sheng goes the same way.{2}
+    n: '[[w.yang-shangkun-riji]], I, 650 (Feb. 3, 1961; note 3: Tan Kah Kee, d. Aug. 12, 1961); [[w.deng-xiaoping-nianpu-1904]], III, 1617 (Feb. 3, 1961; morning; Deng at Xiamen; Yang Shangkun not named); [[w.kang-sheng-nianpu]], 290. The words: 上午10时 (I, 650). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Tan Kah Kee, Kang Sheng.'
     src:
-      c: ed2fe60f
+      c: 89695e68
       rows:
-        - 'w.yang-shangkun-riji I, 650: all'
+        - 'w.yang-shangkun-riji I, 650: 1'
         - 'w.deng-xiaoping-nianpu-1904 III, 1617: ?'
-    tags: [polity:prc, vis:only:prc, name:tan-kah-kee, name:yang-shangkun, a:place:xiamen, a:place:gulangyu]
+        - 'w.kang-sheng-nianpu 290: 2'
+    tags: [polity:prc, vis:only:prc, name:tan-kah-kee, name:yang-shangkun, a:place:xiamen, a:place:gulangyu, name:kang-sheng]
     time_zone: Asia/Shanghai
   - id: cal.1961-02-03.china-leadership-3
     when: Feb. 3
@@ -1740,13 +1745,14 @@ entries:
     time: 1961-02-03T06:30Z
     place: xiamen
     thread: china-army
-    c: Xiamen 厦门, 2:30 to 5 p.m. Yang Shangkun 杨尚昆 at an artillery position; Big and Little Quemoy 大小金门 plain through the glasses, said to be some 4,000 meters off.
-    n: '[[w.yang-shangkun-riji]], I, 650 (Feb. 3, 1961). The words: 2时半 (I, 650). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
+    c: Xiamen 厦门, 2:30 to 5 p.m. Yang Shangkun 杨尚昆 at an artillery position; Big and Little Quemoy 大小金门 plain through the glasses, said to be some 4,000 meters off.{1} Kang Sheng too climbs to the battery.{2}
+    n: '[[w.yang-shangkun-riji]], I, 650 (Feb. 3, 1961); [[w.kang-sheng-nianpu]], 290. The words: 2时半 (I, 650). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Kang Sheng.'
     src:
-      c: 4731eff6
+      c: 4977db2e
       rows:
-        - 'w.yang-shangkun-riji I, 650: all'
-    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:xiamen, a:place:quemoy]
+        - 'w.yang-shangkun-riji I, 650: 1'
+        - 'w.kang-sheng-nianpu 290: 2'
+    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:xiamen, a:place:quemoy, name:kang-sheng]
     time_zone: Asia/Shanghai
   - id: cal.1961-02-03.china-leadership-5
     when: Feb. 3
@@ -1755,14 +1761,15 @@ entries:
     time_approx: true
     place: zhangzhou
     thread: china-leadership
-    c: Zhangzhou 漳州, 70 km from Xiamen 厦门, about 6 p.m. Yang Shangkun 杨尚昆 walks through the streets and sees the puppet theater 布袋戏; north by train at 9:20 p.m., Lü Zhengcao 吕正操 joining.
-    n: '[[w.yang-shangkun-riji]], I, 650–651 (Feb. 3, 1961; 6 时许; p. 651 n.1: Lü, then vice-minister of railways); [[w.deng-xiaoping-nianpu-1904]], III, 1617 (Feb. 3, 1961; 6 p.m.; Deng at Zhangzhou; Yang Shangkun not named). The words: 6时 (I, 650). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Lü Zhengcao.'
+    c: Zhangzhou 漳州, 70 km from Xiamen 厦门, about 6 p.m. Yang Shangkun 杨尚昆 walks through the streets and sees the puppet theater 布袋戏; north by train at 9:20 p.m., Lü Zhengcao 吕正操 joining.{1} Kang Sheng too.{2}
+    n: '[[w.yang-shangkun-riji]], I, 650–651 (Feb. 3, 1961; 6 时许; p. 651 n.1: Lü, then vice-minister of railways); [[w.deng-xiaoping-nianpu-1904]], III, 1617 (Feb. 3, 1961; 6 p.m.; Deng at Zhangzhou; Yang Shangkun not named); [[w.kang-sheng-nianpu]], 290. The words: 6时 (I, 650). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Lü Zhengcao, Kang Sheng.'
     src:
-      c: 087859ee
+      c: 5e24453d
       rows:
-        - 'w.yang-shangkun-riji I, 650–651: all'
+        - 'w.yang-shangkun-riji I, 650–651: 1'
         - 'w.deng-xiaoping-nianpu-1904 III, 1617: ?'
-    tags: [polity:prc, vis:only:prc, name:lu-zhengcao, name:yang-shangkun, a:place:zhangzhou, a:place:xiamen]
+        - 'w.kang-sheng-nianpu 290: 2'
+    tags: [polity:prc, vis:only:prc, name:lu-zhengcao, name:yang-shangkun, a:place:zhangzhou, a:place:xiamen, name:kang-sheng]
     time_zone: Asia/Shanghai
   - id: cal.1961-02-03.china-leadership-6
     when: Feb. 3
@@ -2444,12 +2451,13 @@ entries:
     date: '1961-02-04'
     thread: china-center
     c: Yang Shangkun's 杨尚昆 train, past Yingtan 鹰潭, in rain all the way; he leaves it only at Shaowu 邵武 and one other station. The night on a siding at Zhuzhou 株洲.
-    n: '[[w.yang-shangkun-riji]], I, 651 (Feb. 4, 1961); [[w.deng-xiaoping-nianpu-1904]], III, 1617 (Feb. 4, 1961; evening; Deng at Zhuzhou; Yang Shangkun not named). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], I, 651 (Feb. 4, 1961); [[w.deng-xiaoping-nianpu-1904]], III, 1617 (Feb. 4, 1961; evening; Deng at Zhuzhou; Yang Shangkun not named); [[w.kang-sheng-nianpu]], 290. Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
     src:
       c: f3e0e1fc
       rows:
         - 'w.yang-shangkun-riji I, 651: all'
         - 'w.deng-xiaoping-nianpu-1904 III, 1617: ?'
+        - 'w.kang-sheng-nianpu 290: all'
     tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:shaowu, a:place:zhuzhou]
   - id: cal.1961-02-04.china-leadership-7
     when: Feb. 4
@@ -2942,11 +2950,12 @@ entries:
     place: zhuzhou
     thread: china-center
     c: Zhuzhou 株洲. Zhang Pinghua 张平化 comes aboard Yang Shangkun's 杨尚昆 train to talk.
-    n: '[[w.yang-shangkun-riji]], I, 651 (Feb. 5, 1961; note 2: Zhang, then first secretary in Hunan). The words: 晨 (I, 651). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Zhang Pinghua, Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], I, 651 (Feb. 5, 1961; note 2: Zhang, then first secretary in Hunan); [[w.kang-sheng-nianpu]], 291. The words: 晨 (I, 651). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Zhang Pinghua, Yang Shangkun.'
     src:
       c: 214441a0
       rows:
         - 'w.yang-shangkun-riji I, 651: all'
+        - 'w.kang-sheng-nianpu 291: all'
     tags: [polity:prc, vis:only:prc, name:yang-shangkun, name:zhang-pinghua, a:place:zhuzhou]
     time_range:
       - 1961-02-04T21:00Z
@@ -2959,14 +2968,15 @@ entries:
     time: 1961-02-05T02:00Z
     place: zhuzhou
     thread: china-industry-defense
-    c: Zhuzhou 株洲, 10 to 12. Yang Shangkun 杨尚昆 visits the military factories 331 and 361, cut short by rain.
-    n: '[[w.yang-shangkun-riji]], I, 651 (Feb. 5, 1961); [[w.deng-xiaoping-nianpu-1904]], III, 1618 (Feb. 5, 1961; morning; Deng at the military factories 331 and 601 (三三一厂, 六〇一厂) at Zhuzhou; Yang Shangkun not named). The words: 10时 (I, 651). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
+    c: Zhuzhou 株洲, 10 to 12. Yang Shangkun 杨尚昆 visits the military factories 331 and 361, cut short by rain.{1} Kang Sheng too.{2}
+    n: '[[w.yang-shangkun-riji]], I, 651 (Feb. 5, 1961); [[w.deng-xiaoping-nianpu-1904]], III, 1618 (Feb. 5, 1961; morning; Deng at the military factories 331 and 601 (三三一厂, 六〇一厂) at Zhuzhou; Yang Shangkun not named); [[w.kang-sheng-nianpu]], 291. The words: 10时 (I, 651). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Check: Yu Ruxin gives the second works as 601, correcting the diary''s 361 by the Deng chronology, III, 284. Names: Yang Shangkun, Kang Sheng.'
     src:
-      c: dd88af21
+      c: b4d12016
       rows:
-        - 'w.yang-shangkun-riji I, 651: all'
+        - 'w.yang-shangkun-riji I, 651: 1'
         - 'w.deng-xiaoping-nianpu-1904 III, 1618: ?'
-    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:zhuzhou]
+        - 'w.kang-sheng-nianpu 291: 2'
+    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:zhuzhou, name:kang-sheng]
     time_zone: Asia/Shanghai
   - id: cal.1961-02-05.china-leadership-6
     when: Feb. 5
@@ -2976,12 +2986,13 @@ entries:
     follows:
       - cal.1961-02-05.china-leadership-5
     c: Hengyang 衡阳. Yang Shangkun 杨尚昆 drives round the city for an hour and goes on south.
-    n: '[[w.yang-shangkun-riji]], I, 651 (Feb. 5, 1961); [[w.deng-xiaoping-nianpu-1904]], III, 1618 (Feb. 5, 1961; afternoon; Deng leaves Zhuzhou for Hengyang, sees the city and goes on south; at Guangzhou early on the 6th; Yang Shangkun not named). The words: 12时回到车上，即开车赴衡阳 (I, 651). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], I, 651 (Feb. 5, 1961); [[w.deng-xiaoping-nianpu-1904]], III, 1618 (Feb. 5, 1961; afternoon; Deng leaves Zhuzhou for Hengyang, sees the city and goes on south; at Guangzhou early on the 6th; Yang Shangkun not named); [[w.kang-sheng-nianpu]], 291. The words: 12时回到车上，即开车赴衡阳 (I, 651). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
     src:
       c: d46f6515
       rows:
         - 'w.yang-shangkun-riji I, 651: all'
         - 'w.deng-xiaoping-nianpu-1904 III, 1618: ?'
+        - 'w.kang-sheng-nianpu 291: all'
     tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:hengyang]
     time_range:
       - 1961-02-05T04:00Z
@@ -3216,12 +3227,13 @@ entries:
     place: canton
     thread: china-leadership
     c: Guangzhou 广州. Yang Shangkun's 杨尚昆 train, at Baiyun 白云 station since 4:20 a.m., is left at 8; lodged in new houses near Dashatou 大沙头.
-    n: '[[w.yang-shangkun-riji]], I, 651 (Feb. 6, 1961); [[w.deng-xiaoping-nianpu-1904]], III, 1618 (Feb. 6, 1961; early morning; Deng at Guangzhou; Yang Shangkun not named). The words: 8时 (I, 651). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], I, 651 (Feb. 6, 1961); [[w.deng-xiaoping-nianpu-1904]], III, 1618 (Feb. 6, 1961; early morning; Deng at Guangzhou; Yang Shangkun not named); [[w.kang-sheng-nianpu]], 291. The words: 8时 (I, 651). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
     src:
       c: 3ab940bd
       rows:
         - 'w.yang-shangkun-riji I, 651: all'
         - 'w.deng-xiaoping-nianpu-1904 III, 1618: ?'
+        - 'w.kang-sheng-nianpu 291: all'
     tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:canton]
     time_zone: Asia/Shanghai
   - id: cal.1961-02-06.china-leadership-5
@@ -3232,11 +3244,12 @@ entries:
     follows:
       - cal.1961-02-06.china-leadership-4
     c: Guangzhou 广州. Yang Shangkun 杨尚昆 sees Li Fuchun 李富春, Wang Jiaxiang 王稼祥 and others, many already in the city.
-    n: '[[w.yang-shangkun-riji]], I, 651 (Feb. 6, 1961). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Li Fuchun, Wang Jiaxiang.'
+    n: '[[w.yang-shangkun-riji]], I, 651 (Feb. 6, 1961); [[w.kang-sheng-nianpu]], 291. Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Li Fuchun, Wang Jiaxiang.'
     src:
       c: f54a0d54
       rows:
         - 'w.yang-shangkun-riji I, 651: all'
+        - 'w.kang-sheng-nianpu 291: all'
     tags: [polity:prc, name:li-fuchun, vis:only:prc, name:wang-jiaxiang, name:yang-shangkun, a:place:canton]
   - id: cal.1961-02-06.china-leadership-6
     when: Feb. 6
@@ -4169,11 +4182,12 @@ entries:
     place: canton
     thread: china-leadership
     c: Guangzhou 广州. Yang Shangkun 杨尚昆 walks with Deng Xiaoping 邓小平 on Yuexiu Hill 越秀山 and at Huanghuagang 黄花岗.
-    n: '[[w.yang-shangkun-riji]], I, 652 (Feb. 7, 1961). The words: 早饭后 (I, 652). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Deng Xiaoping.'
+    n: '[[w.yang-shangkun-riji]], I, 652 (Feb. 7, 1961); [[w.kang-sheng-nianpu]], 291. The words: 早饭后 (I, 652). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Deng Xiaoping.'
     src:
       c: fdaa91fa
       rows:
         - 'w.yang-shangkun-riji I, 652: all'
+        - 'w.kang-sheng-nianpu 291: all'
     tags: [polity:prc, name:deng-xiaoping, vis:only:prc, name:yang-shangkun, a:place:canton]
     time_range:
       - 1961-02-06T22:00Z
@@ -4186,11 +4200,12 @@ entries:
     place: canton
     thread: china-leadership
     c: Guangzhou 广州. Nie Rongzhen 聂荣臻 and Ye Jianying 叶剑英 come to Deng Xiaoping's 邓小平 to talk, until 5:30.
-    n: '[[w.yang-shangkun-riji]], I, 652 (Feb. 7, 1961). The words: 下午 (I, 652). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Nie Rongzhen, Ye Jianying, Deng Xiaoping.'
+    n: '[[w.yang-shangkun-riji]], I, 652 (Feb. 7, 1961); [[w.kang-sheng-nianpu]], 291. The words: 下午 (I, 652). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Nie Rongzhen, Ye Jianying, Deng Xiaoping.'
     src:
       c: a6c166c4
       rows:
         - 'w.yang-shangkun-riji I, 652: all'
+        - 'w.kang-sheng-nianpu 291: all'
     tags: [polity:prc, name:nie-rongzhen, name:ye-jianying, name:deng-xiaoping, vis:only:prc, a:place:canton]
     time_range:
       - 1961-02-07T04:00Z
@@ -5637,6 +5652,16 @@ entries:
     c: Spaak circulates two memoranda, on the conclusions of the Council's Jan. 26 sitting with SHAPE and on questions raised by the American concept of a multilateral NATO nuclear force.
     n: '[[w.aapd-1961]], no. 45, 181 n.3. Made public: [[w.aapd-1961]]. To check: Spaak''s two memoranda (TYP (61) 2 and 3), sent with a report of Feb. 8, 1961, B 130, Bd. 1995 A (201), PA/AA (cited by [[w.aapd-1961]], no. 45, 181 n.3). Names: Spaak. Check: the day.'
     tags: [name:spaak-paul-henri]
+  - id: cal.1961-02-08.china-leadership-12
+    when: Feb. 8
+    date: '1961-02-08'
+    time: 1961-02-08T09:00Z
+    place: canton
+    thread: china-leadership
+    c: Canton, 5 p.m. Zeng Sheng, vice-governor of Guangdong, has the party from Peking, Kang Sheng in it, to dim sum at the Panxi restaurant 泮溪酒家.
+    n: '[[w.kang-sheng-nianpu]], 291. The words: 下午5时 (291). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). To check: [[w.yang-shangkun-riji]], I, 644 (cited by [[w.kang-sheng-nianpu]], 291 n.1285). Names: Zeng Sheng 曾生, Kang Sheng 康生.'
+    tags: [polity:prc, name:zeng-sheng, name:kang-sheng]
+    time_zone: Asia/Shanghai
   - id: cal.1961-02-09.medicare
     when: Feb. 9
     date: '1961-02-09'
@@ -5736,14 +5761,15 @@ entries:
       - canton
       - kunming
     thread: china-leadership
-    c: Yang Shangkun 杨尚昆 flies from Guangzhou 广州 to Kunming 昆明, the morning's start turned back by fog; up at 1:30 p.m., down at 4. The party lodged at the Kunming Hotel 昆明宾馆.
-    n: '[[w.yang-shangkun-riji]], I, 652 (Feb. 9, 1961); [[w.deng-xiaoping-nianpu-1904]], III, 1618 (Feb. 9, 1961; afternoon; Deng flies from Guangzhou to Kunming; Yang Shangkun not named). The words: 下午1时半 (I, 652). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
+    c: Yang Shangkun 杨尚昆 flies from Guangzhou 广州 to Kunming 昆明, the morning's start turned back by fog; up at 1:30 p.m., down at 4. The party lodged at the Kunming Hotel 昆明宾馆.{1} Kang Sheng goes with them.{2}
+    n: '[[w.yang-shangkun-riji]], I, 652 (Feb. 9, 1961); [[w.deng-xiaoping-nianpu-1904]], III, 1618 (Feb. 9, 1961; afternoon; Deng flies from Guangzhou to Kunming; Yang Shangkun not named); [[w.kang-sheng-nianpu]], 291. The words: 下午1时半 (I, 652). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Kang Sheng.'
     src:
-      c: 8e425730
+      c: d8c7ca6c
       rows:
-        - 'w.yang-shangkun-riji I, 652: all'
+        - 'w.yang-shangkun-riji I, 652: 1'
         - 'w.deng-xiaoping-nianpu-1904 III, 1618: ?'
-    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:canton, a:place:kunming]
+        - 'w.kang-sheng-nianpu 291: 1, 2'
+    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:canton, a:place:kunming, name:kang-sheng]
     time_zone: Asia/Shanghai
   - id: cal.1961-02-09.china-leadership-3
     when: Feb. 9
@@ -6875,12 +6901,13 @@ entries:
     place: kunming
     thread: china-center
     c: Kunming 昆明. Yang Shangkun 杨尚昆 sees the Black Dragon Pool 黑龙潭 and the botanical garden.
-    n: '[[w.yang-shangkun-riji]], I, 653 (Feb. 10, 1961); [[w.deng-xiaoping-nianpu-1904]], III, 1618 (Feb. 10–15, 1961; Deng at Kunming: the Black Dragon Pool, the botanical garden, the Daguan Lou, the Stone Forest; Yang Shangkun not named). The words: 上午 (I, 653). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], I, 653 (Feb. 10, 1961); [[w.deng-xiaoping-nianpu-1904]], III, 1618 (Feb. 10–15, 1961; Deng at Kunming: the Black Dragon Pool, the botanical garden, the Daguan Lou, the Stone Forest; Yang Shangkun not named); [[w.kang-sheng-nianpu]], 291. The words: 上午 (I, 653). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
     src:
       c: 518e5cae
       rows:
         - 'w.yang-shangkun-riji I, 653: all'
         - 'w.deng-xiaoping-nianpu-1904 III, 1618: ?'
+        - 'w.kang-sheng-nianpu 291: all'
     tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:kunming]
     time_range:
       - 1961-02-09T22:00Z
@@ -6892,14 +6919,15 @@ entries:
     date: '1961-02-10'
     place: kunming
     thread: china-center
-    c: Kunming 昆明. Yang Shangkun 杨尚昆 at the Daguan Lou 大观楼.
-    n: '[[w.yang-shangkun-riji]], I, 653 (Feb. 10, 1961); [[w.deng-xiaoping-nianpu-1904]], III, 1618 (Feb. 10–15, 1961; Deng at the Daguan Lou; Yang Shangkun not named). The words: 下午 (I, 653). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
+    c: Kunming 昆明. Yang Shangkun 杨尚昆 at the Daguan Lou 大观楼.{1} Kang Sheng, at the Black Dragon Pool and the Daguan Lou that day, sees the Yunnan Peking opera troupe in the evening.{2}
+    n: '[[w.yang-shangkun-riji]], I, 653 (Feb. 10, 1961); [[w.deng-xiaoping-nianpu-1904]], III, 1618 (Feb. 10–15, 1961; Deng at the Daguan Lou; Yang Shangkun not named); [[w.kang-sheng-nianpu]], 291. The words: 下午 (I, 653). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Kang Sheng.'
     src:
-      c: 46b52d9b
+      c: e722a1b8
       rows:
-        - 'w.yang-shangkun-riji I, 653: all'
+        - 'w.yang-shangkun-riji I, 653: 1'
         - 'w.deng-xiaoping-nianpu-1904 III, 1618: ?'
-    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:kunming]
+        - 'w.kang-sheng-nianpu 291: 2'
+    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:kunming, name:kang-sheng]
     time_range:
       - 1961-02-10T04:00Z
       - 1961-02-10T10:00Z
@@ -7684,13 +7712,14 @@ entries:
     date: '1961-02-11'
     place: kunming
     thread: china-center
-    c: Kunming 昆明. Yang Shangkun 杨尚昆 at the Western Hills 西山 and the Dragon Gate 龙门; by launch across the Dian Lake 滇池 in an hour and a half to the Daguan Lou 大观楼, at 2 p.m.
-    n: '[[w.yang-shangkun-riji]], I, 653 (Feb. 11, 1961). The words: 上午 (I, 653). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
+    c: Kunming 昆明. Yang Shangkun 杨尚昆 at the Western Hills 西山 and the Dragon Gate 龙门; by launch across the Dian Lake 滇池 in an hour and a half to the Daguan Lou 大观楼, at 2 p.m.{1} Kang Sheng too, and in a temple there sees *Hentian gao* 恨天高.{2}
+    n: '[[w.yang-shangkun-riji]], I, 653 (Feb. 11, 1961); [[w.kang-sheng-nianpu]], 291. The words: 上午 (I, 653). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Kang Sheng.'
     src:
-      c: 8e4bd3c1
+      c: eb32f2c6
       rows:
-        - 'w.yang-shangkun-riji I, 653: all'
-    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:kunming]
+        - 'w.yang-shangkun-riji I, 653: 1'
+        - 'w.kang-sheng-nianpu 291: 2'
+    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:kunming, name:kang-sheng]
     time_range:
       - 1961-02-10T22:00Z
       - 1961-02-11T04:00Z
@@ -8245,13 +8274,14 @@ entries:
     date: '1961-02-12'
     place: kunming
     thread: china-center
-    c: Kunming 昆明. Yang Shangkun 杨尚昆 and the party visit the Golden Temple 金殿, a copper hall copied from Wudang 武当山, not Wu Sangui's 吴三桂 throne hall.
-    n: '[[w.yang-shangkun-riji]], I, 653 (Feb. 12, 1961; note 1: Wu Sangui). The words: 上午 (I, 653). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
+    c: Kunming 昆明. Yang Shangkun 杨尚昆 and the party visit the Golden Temple 金殿, a copper hall copied from Wudang 武当山, not Wu Sangui's 吴三桂 throne hall.{1} Kang Sheng too; in the evening he sees the Yunnan Peking opera troupe.{2}
+    n: '[[w.yang-shangkun-riji]], I, 653 (Feb. 12, 1961; note 1: Wu Sangui); [[w.kang-sheng-nianpu]], 291. The words: 上午 (I, 653). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Kang Sheng.'
     src:
-      c: 11e8b037
+      c: 082a8c48
       rows:
-        - 'w.yang-shangkun-riji I, 653: all'
-    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:kunming]
+        - 'w.yang-shangkun-riji I, 653: 1'
+        - 'w.kang-sheng-nianpu 291: 2'
+    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:kunming, name:kang-sheng]
     time_range:
       - 1961-02-11T22:00Z
       - 1961-02-12T04:00Z
@@ -8580,14 +8610,15 @@ entries:
     time: 1961-02-13T00:00Z
     place: stone-forest
     thread: china-leadership
-    c: Yang Shangkun 杨尚昆, by train at 8 a.m. to Lunan 路南 and by car to the Stone Forest 石林, his second visit, the first in 1956; two hours there, the Zhiyun Cave 芝云洞 on the way back; at the Kunming 昆明 hotel by 8 p.m.
-    n: '[[w.yang-shangkun-riji]], I, 653–654 (Feb. 13, 1961); [[w.deng-xiaoping-nianpu-1904]], III, 1618 (Feb. 10–15, 1961; Deng at the Stone Forest; Yang Shangkun not named). The words: 8时 (I, 653). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
+    c: Yang Shangkun 杨尚昆, by train at 8 a.m. to Lunan 路南 and by car to the Stone Forest 石林, his second visit, the first in 1956; two hours there, the Zhiyun Cave 芝云洞 on the way back; at the Kunming 昆明 hotel by 8 p.m.{1} Kang Sheng too.{2}
+    n: '[[w.yang-shangkun-riji]], I, 653–654 (Feb. 13, 1961); [[w.deng-xiaoping-nianpu-1904]], III, 1618 (Feb. 10–15, 1961; Deng at the Stone Forest; Yang Shangkun not named); [[w.kang-sheng-nianpu]], 291. The words: 8时 (I, 653). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Kang Sheng.'
     src:
-      c: fae321b2
+      c: f9aaa513
       rows:
-        - 'w.yang-shangkun-riji I, 653–654: all'
+        - 'w.yang-shangkun-riji I, 653–654: 1'
         - 'w.deng-xiaoping-nianpu-1904 III, 1618: ?'
-    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:stone-forest, a:place:kunming]
+        - 'w.kang-sheng-nianpu 291: 2'
+    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:stone-forest, a:place:kunming, name:kang-sheng]
     time_zone: Asia/Shanghai
   - id: cal.1961-02.cuba-2
     when: Feb. 13
@@ -10317,6 +10348,19 @@ entries:
     c: Tyler suggests Leopold mention casually to Behrendt that the three powers had weighed lifting the travel-document ban but put it off for the latest measures.
     n: '[[w.aapd-1961]], no. 52, 214 n.15. Made public: [[w.aapd-1961]]. To check: Lahn''s note of Feb. 15, 1961 on Ritter''s talk with the three embassies, VS-Bd. 3480 (AB 7); B 150, Aktenkopien 1961, PA/AA (cited by [[w.aapd-1961]], no. 52, 214 n.15). Names: Tyler, Leopold, Behrendt.'
     tags: [name:tyler-william-r, name:leopold-kurt, name:behrendt-heinz]
+  - id: cal.1961-02-14.china-leadership-10
+    when: Feb. 14
+    date: '1961-02-14'
+    place: kunming
+    thread: china-leadership
+    c: Kunming. Kang Sheng keeps to the guesthouse all day, resting; in the evening a film there, then Dian opera and song and dance in its small hall.
+    n: '[[w.kang-sheng-nianpu]], 291. The words: 晚间 (291). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). To check: [[w.yang-shangkun-riji]], I, 646 (cited by [[w.kang-sheng-nianpu]], 291 n.1291). Names: Kang Sheng 康生.'
+    tags: [polity:prc, name:kang-sheng]
+    time_range:
+      - 1961-02-14T11:00Z
+      - 1961-02-14T14:00Z
+    time_band: evening
+    time_zone: Asia/Shanghai
   - id: cal.1961-02-15.latin-america
     when: Feb. 15
     date: '1961-02-15'
@@ -10423,11 +10467,12 @@ entries:
     place: kunming
     thread: china-center
     c: Kunming 昆明, the Spring Festival. The Yunnan 云南 provincial committee comes to the hotel for the New Year's greetings 团拜 to Yang Shangkun 杨尚昆 and the party.
-    n: '[[w.yang-shangkun-riji]], I, 654 (Feb. 15, 1961). The words: 上午 (I, 654). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], I, 654 (Feb. 15, 1961); [[w.kang-sheng-nianpu]], 291. The words: 上午 (I, 654). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
     src:
       c: 73ab5b1c
       rows:
         - 'w.yang-shangkun-riji I, 654: all'
+        - 'w.kang-sheng-nianpu 291: all'
     tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:kunming, a:place:yunnan]
     time_range:
       - 1961-02-14T22:00Z
@@ -10459,13 +10504,14 @@ entries:
     thread: china-leadership
     follows:
       - cal.1961-02-15.china-leadership-4
-    c: Kunming 昆明, 5:30 p.m. Yang Shangkun 杨尚昆 and Kang Sheng 康生 visit the history museum.
-    n: '[[w.yang-shangkun-riji]], I, 654 (Feb. 15, 1961). The words: 5时半 (I, 654). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1961-02-15.china-leadership-4]], the diary''s order alone ([[w.yang-shangkun-riji]], I, 654, its order in the item). Names: Yang Shangkun, Kang Sheng.'
+    c: Kunming 昆明, 5:30 p.m. Yang Shangkun 杨尚昆 and Kang Sheng 康生 visit the history museum.{1} In the evening they see Yunnan Peking opera, Guan Sushuang's 关肃霜 *Shiba che* 十八扯.{2}
+    n: '[[w.yang-shangkun-riji]], I, 654 (Feb. 15, 1961); [[w.kang-sheng-nianpu]], 291. The words: 5时半 (I, 654). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1961-02-15.china-leadership-4]], the diary''s order alone ([[w.yang-shangkun-riji]], I, 654, its order in the item). Names: Yang Shangkun, Kang Sheng, Guan Sushuang.'
     src:
-      c: 553593f5
+      c: 18256e5f
       rows:
-        - 'w.yang-shangkun-riji I, 654: all'
-    tags: [polity:prc, name:kang-sheng, vis:only:prc, name:yang-shangkun, a:place:kunming]
+        - 'w.yang-shangkun-riji I, 654: 1'
+        - 'w.kang-sheng-nianpu 291: 2'
+    tags: [polity:prc, name:kang-sheng, vis:only:prc, name:yang-shangkun, a:place:kunming, name:guan-sushuang]
     time_zone: Asia/Shanghai
   - id: cal.1961-02-15.china-leadership-6
     when: Feb. 15
@@ -11204,14 +11250,15 @@ entries:
       - chengdu
     thread: china-leadership
     also: [china-agriculture]
-    c: Yang Shangkun 杨尚昆 flies from Kunming 昆明 at 11 and reaches Chengdu 成都 at 1; lodged at Jinniuba 金牛坝. Rain only lately in Sichuan 四川; drought still near Chengdu.
-    n: '[[w.yang-shangkun-riji]], I, 654 (Feb. 16, 1961); [[w.deng-xiaoping-nianpu-1904]], III, 1618 (Feb. 16, 1961; morning; Deng flies from Kunming to Chengdu; Yang Shangkun not named). The words: 11时 (I, 654). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
+    c: Yang Shangkun 杨尚昆 flies from Kunming 昆明 at 11 and reaches Chengdu 成都 at 1; lodged at Jinniuba 金牛坝. Rain only lately in Sichuan 四川; drought still near Chengdu.{1} Kang Sheng too; he sees Sichuan opera in the evening.{2}
+    n: '[[w.yang-shangkun-riji]], I, 654 (Feb. 16, 1961); [[w.deng-xiaoping-nianpu-1904]], III, 1618 (Feb. 16, 1961; morning; Deng flies from Kunming to Chengdu; Yang Shangkun not named); [[w.kang-sheng-nianpu]], 291. The words: 11时 (I, 654). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Kang Sheng.'
     src:
-      c: beffabde
+      c: ae16b8a4
       rows:
-        - 'w.yang-shangkun-riji I, 654: all'
+        - 'w.yang-shangkun-riji I, 654: 1'
         - 'w.deng-xiaoping-nianpu-1904 III, 1618: ?'
-    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:kunming, a:place:chengdu, a:place:jinniuba, a:place:sichuan]
+        - 'w.kang-sheng-nianpu 291: 2'
+    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:kunming, a:place:chengdu, a:place:jinniuba, a:place:sichuan, name:kang-sheng]
     time_zone: Asia/Shanghai
   - id: cal.1961-02-16.china-leadership-3
     when: Feb. 16
@@ -11948,13 +11995,14 @@ entries:
     time: 1961-02-17T01:00Z
     place: chengdu
     thread: china-center
-    c: Chengdu 成都, 9 to 12. Yang Shangkun 杨尚昆 at Du Fu's Thatched Cottage 草堂 and the Wuhou Temple 武侯祠.
-    n: '[[w.yang-shangkun-riji]], I, 654 (Feb. 17, 1961). The words: 上午9时到12时 (I, 654). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
+    c: Chengdu 成都, 9 to 12. Yang Shangkun 杨尚昆 at Du Fu's Thatched Cottage 草堂 and the Wuhou Temple 武侯祠.{1} Kang Sheng too; in the evening he sees the Sichuan opera *Luobo yuan* 萝卜园.{2}
+    n: '[[w.yang-shangkun-riji]], I, 654 (Feb. 17, 1961); [[w.kang-sheng-nianpu]], 292. The words: 上午9时到12时 (I, 654). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Kang Sheng.'
     src:
-      c: 4ee69460
+      c: 62f348e0
       rows:
-        - 'w.yang-shangkun-riji I, 654: all'
-    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:chengdu]
+        - 'w.yang-shangkun-riji I, 654: 1'
+        - 'w.kang-sheng-nianpu 292: 2'
+    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:chengdu, name:kang-sheng]
     time_zone: Asia/Shanghai
   - id: cal.1961-02-17.china-leadership-3
     when: Feb. 17
@@ -12852,14 +12900,15 @@ entries:
     date: '1961-02-19'
     place: chengdu
     thread: china-center
-    c: Chengdu 成都. Yang Shangkun 杨尚昆 with Deng Xiaoping 邓小平 to the Zhaojue Temple 昭觉寺, then alone to the Wenshu Monastery 文殊院.
-    n: '[[w.yang-shangkun-riji]], I, 655 (Feb. 19, 1961); [[w.deng-xiaoping-nianpu-1904]], III, 1618 (Feb. 17–27, 1961; Deng at Chengdu: the Zhaojue Temple, the People''s Park, the Qingyang Gong, the Erxian''an, the Baoguang Temple, the Gui Lake). The words: 上午 (I, 655). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Deng Xiaoping.'
+    c: Chengdu 成都. Yang Shangkun 杨尚昆 with Deng Xiaoping 邓小平 to the Zhaojue Temple 昭觉寺, then alone to the Wenshu Monastery 文殊院.{1} Kang Sheng, in Chengdu on the 18th and 19th, sees the Sichuan opera *Yuanyang pu* 鸳鸯谱 on the evening of the 19th.{2}
+    n: '[[w.yang-shangkun-riji]], I, 655 (Feb. 19, 1961); [[w.deng-xiaoping-nianpu-1904]], III, 1618 (Feb. 17–27, 1961; Deng at Chengdu: the Zhaojue Temple, the People''s Park, the Qingyang Gong, the Erxian''an, the Baoguang Temple, the Gui Lake); [[w.kang-sheng-nianpu]], 292. The words: 上午 (I, 655). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Deng Xiaoping, Kang Sheng.'
     src:
-      c: ccbb530f
+      c: 43db952a
       rows:
-        - 'w.yang-shangkun-riji I, 655: all'
+        - 'w.yang-shangkun-riji I, 655: 1'
         - 'w.deng-xiaoping-nianpu-1904 III, 1618: ?'
-    tags: [polity:prc, name:deng-xiaoping, vis:only:prc, name:yang-shangkun, a:place:chengdu]
+        - 'w.kang-sheng-nianpu 292: 2'
+    tags: [polity:prc, name:deng-xiaoping, vis:only:prc, name:yang-shangkun, a:place:chengdu, name:kang-sheng]
     time_range:
       - 1961-02-18T22:00Z
       - 1961-02-19T04:00Z
@@ -13270,12 +13319,13 @@ entries:
     place: chengdu
     thread: china-leadership
     c: Chengdu 成都. Yang Shangkun 杨尚昆 with Deng Xiaoping 邓小平 and Kang Sheng 康生 to the People's Park, its museum and a teahouse.
-    n: '[[w.yang-shangkun-riji]], I, 655 (Feb. 20, 1961); [[w.deng-xiaoping-nianpu-1904]], III, 1618 (Feb. 17–27, 1961; Deng at the People''s Park, Chengdu). The words: 上午 (I, 655). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Deng Xiaoping, Kang Sheng.'
+    n: '[[w.yang-shangkun-riji]], I, 655 (Feb. 20, 1961); [[w.deng-xiaoping-nianpu-1904]], III, 1618 (Feb. 17–27, 1961; Deng at the People''s Park, Chengdu); [[w.kang-sheng-nianpu]], 292. The words: 上午 (I, 655). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Deng Xiaoping, Kang Sheng.'
     src:
       c: c9d2a3e2
       rows:
         - 'w.yang-shangkun-riji I, 655: all'
         - 'w.deng-xiaoping-nianpu-1904 III, 1618: ?'
+        - 'w.kang-sheng-nianpu 292: all'
     tags: [polity:prc, name:deng-xiaoping, name:kang-sheng, vis:only:prc, name:yang-shangkun, a:place:chengdu]
     time_range:
       - 1961-02-19T22:00Z
@@ -14175,13 +14225,14 @@ entries:
     date: '1961-02-21'
     place: chengdu
     thread: china-leadership
-    c: Chengdu 成都. Yang Shangkun 杨尚昆 swims.
-    n: '[[w.yang-shangkun-riji]], I, 656 (Feb. 21, 1961). The words: 下午去游泳 (I, 656). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
+    c: Chengdu 成都. Yang Shangkun 杨尚昆 swims.{1} Rain all day; Kang Sheng stays in and in the evening sees a Sichuan troupe's Peking opera.{2}
+    n: '[[w.yang-shangkun-riji]], I, 656 (Feb. 21, 1961); [[w.kang-sheng-nianpu]], 292. The words: 下午去游泳 (I, 656). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Kang Sheng.'
     src:
-      c: 31f24f11
+      c: c174268f
       rows:
-        - 'w.yang-shangkun-riji I, 656: all'
-    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:chengdu]
+        - 'w.yang-shangkun-riji I, 656: 1'
+        - 'w.kang-sheng-nianpu 292: 2'
+    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:chengdu, name:kang-sheng]
     time_range:
       - 1961-02-21T04:00Z
       - 1961-02-21T10:00Z
@@ -14932,12 +14983,13 @@ entries:
     date: '1961-02-22'
     place: chengdu
     thread: china-center
-    c: Chengdu 成都. Yang Shangkun 杨尚昆 and Kang Sheng 康生 buy books in Citang Street 祠堂街; Yang buys three, among them the *Huayang guozhi* 《华阳国志》 and the *Shujian* 《蜀鉴》.
-    n: '[[w.yang-shangkun-riji]], I, 656 (Feb. 22, 1961; the mornings rain "timely", the crops to yield a tenth or a fifth more, it is said). The words: 上午 (I, 656). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Kang Sheng.'
+    c: Chengdu 成都. Yang Shangkun 杨尚昆 and Kang Sheng 康生 buy books in Citang Street 祠堂街; Yang buys three, among them the *Huayang guozhi* 《华阳国志》 and the *Shujian* 《蜀鉴》.{1} In the evening, Sichuan opera with some Sichuan folk arts.{2}
+    n: '[[w.yang-shangkun-riji]], I, 656 (Feb. 22, 1961; the mornings rain "timely", the crops to yield a tenth or a fifth more, it is said); [[w.kang-sheng-nianpu]], 292. The words: 上午 (I, 656). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Kang Sheng.'
     src:
-      c: 39c0820b
+      c: 91b26fe5
       rows:
-        - 'w.yang-shangkun-riji I, 656: all'
+        - 'w.yang-shangkun-riji I, 656: 1'
+        - 'w.kang-sheng-nianpu 292: 2'
     tags: [polity:prc, name:kang-sheng, vis:only:prc, name:yang-shangkun, a:place:chengdu]
     time_range:
       - 1961-02-21T22:00Z
@@ -15343,13 +15395,14 @@ entries:
     date: '1961-02-23'
     place: chengdu
     thread: china-center
-    c: Chengdu 成都. Yang Shangkun 杨尚昆 with Deng Xiaoping 邓小平, Kang Sheng 康生 and Li Fuchun 李富春 to the Qingyang Gong 青羊宫 and the Erxian'an 二仙庵.
-    n: '[[w.yang-shangkun-riji]], I, 656 (Feb. 23, 1961); [[w.deng-xiaoping-nianpu-1904]], III, 1618 (Feb. 17–27, 1961; Deng at the Qingyang Gong and the Erxian''an, Chengdu). The words: 上午 (I, 656). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Deng Xiaoping, Kang Sheng, Li Fuchun.'
+    c: Chengdu 成都. Yang Shangkun 杨尚昆 with Deng Xiaoping 邓小平, Kang Sheng 康生 and Li Fuchun 李富春 to the Qingyang Gong 青羊宫 and the Erxian'an 二仙庵.{1} In the evening, Sichuan opera.{2}
+    n: '[[w.yang-shangkun-riji]], I, 656 (Feb. 23, 1961); [[w.deng-xiaoping-nianpu-1904]], III, 1618 (Feb. 17–27, 1961; Deng at the Qingyang Gong and the Erxian''an, Chengdu); [[w.kang-sheng-nianpu]], 292. The words: 上午 (I, 656). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Deng Xiaoping, Kang Sheng, Li Fuchun.'
     src:
-      c: 90ff71a1
+      c: 57c33b20
       rows:
-        - 'w.yang-shangkun-riji I, 656: all'
+        - 'w.yang-shangkun-riji I, 656: 1'
         - 'w.deng-xiaoping-nianpu-1904 III, 1618: ?'
+        - 'w.kang-sheng-nianpu 292: 2'
     tags: [polity:prc, name:deng-xiaoping, name:kang-sheng, name:li-fuchun, vis:only:prc, name:yang-shangkun, a:place:chengdu]
     time_range:
       - 1961-02-22T22:00Z
@@ -15984,14 +16037,15 @@ entries:
     date: '1961-02-24'
     place: xinfan
     thread: china-center
-    c: 'Xinfan 新繁. Yang Shangkun 杨尚昆, with his wife, at the Baoguang Temple 宝光寺 and the Gui Lake 桂湖, its exhibition hall new. The county committee (Xinfan and Xindu 新都 now merged): two inches of rain the day before last; yields may rise 20 to 30 jin a mu. Back in Chengdu 成都 at 2.'
-    n: '[[w.yang-shangkun-riji]], I, 656–657 (Feb. 24, 1961; note 1: the two Xin counties); [[w.deng-xiaoping-nianpu-1904]], III, 1618 (Feb. 17–27, 1961; Deng at the Baoguang Temple and the Gui Lake; Yang Shangkun not named). The words: 上午 (I, 656). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
+    c: 'Xinfan 新繁. Yang Shangkun 杨尚昆, with his wife, at the Baoguang Temple 宝光寺 and the Gui Lake 桂湖, its exhibition hall new. The county committee (Xinfan and Xindu 新都 now merged): two inches of rain the day before last; yields may rise 20 to 30 jin a mu. Back in Chengdu 成都 at 2.{1} Kang Sheng too; in the evening he sees Sichuan opera.{2}'
+    n: '[[w.yang-shangkun-riji]], I, 656–657 (Feb. 24, 1961; note 1: the two Xin counties); [[w.deng-xiaoping-nianpu-1904]], III, 1618 (Feb. 17–27, 1961; Deng at the Baoguang Temple and the Gui Lake; Yang Shangkun not named); [[w.kang-sheng-nianpu]], 292. The words: 上午 (I, 656). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Kang Sheng.'
     src:
-      c: c2f3a38d
+      c: 7ddcddc2
       rows:
-        - 'w.yang-shangkun-riji I, 656–657: all'
+        - 'w.yang-shangkun-riji I, 656–657: 1'
         - 'w.deng-xiaoping-nianpu-1904 III, 1618: ?'
-    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:xinfan, a:place:xindu, a:place:chengdu]
+        - 'w.kang-sheng-nianpu 292: 2'
+    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:xinfan, a:place:xindu, a:place:chengdu, name:kang-sheng]
     time_range:
       - 1961-02-23T22:00Z
       - 1961-02-24T04:00Z
@@ -16851,13 +16905,14 @@ entries:
     date: '1961-02-25'
     place: chengdu
     thread: china-agriculture
-    c: Chengdu 成都. Yang Shangkun 杨尚昆 visits the Jinniu commune 金牛公社.
-    n: '[[w.yang-shangkun-riji]], I, 657 (Feb. 25, 1961). The words: 上午 (I, 657). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
+    c: Chengdu 成都. Yang Shangkun 杨尚昆 visits the Jinniu commune 金牛公社.{1} Kang Sheng too visits it, and sees Sichuan opera in the evening.{2}
+    n: '[[w.yang-shangkun-riji]], I, 657 (Feb. 25, 1961); [[w.kang-sheng-nianpu]], 292. The words: 上午 (I, 657). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Kang Sheng.'
     src:
-      c: 6f730698
+      c: 82a05b76
       rows:
-        - 'w.yang-shangkun-riji I, 657: all'
-    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:chengdu]
+        - 'w.yang-shangkun-riji I, 657: 1'
+        - 'w.kang-sheng-nianpu 292: 2'
+    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:chengdu, name:kang-sheng]
     time_range:
       - 1961-02-24T22:00Z
       - 1961-02-25T04:00Z
@@ -17386,11 +17441,12 @@ entries:
     place: chengdu
     thread: china-leadership
     c: Chengdu 成都. Kang Sheng's 康生 forum with Sichuan's 四川 cultural figures and actors; Li Bozhao 李伯钊 takes part.
-    n: '[[w.yang-shangkun-riji]], I, 657 (Feb. 26, 1961). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Kang Sheng, Li Bozhao.'
+    n: '[[w.yang-shangkun-riji]], I, 657 (Feb. 26, 1961); [[w.kang-sheng-nianpu]], 292. Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Kang Sheng, Li Bozhao.'
     src:
       c: e4dcc086
       rows:
         - 'w.yang-shangkun-riji I, 657: all'
+        - 'w.kang-sheng-nianpu 292: all'
     tags: [polity:prc, name:kang-sheng, vis:only:prc, name:li-bozhao, a:place:chengdu, a:place:sichuan]
   - id: cal.1961-02-26.china-leadership-5
     when: Feb. 26
@@ -17399,12 +17455,13 @@ entries:
     thread: china-center
     follows:
       - cal.1961-02-26.china-leadership-4
-    c: Chengdu 成都. Li Jingquan 李井泉, Li Fuchun 李富春 and his wife, Kang Sheng 康生 and Li Zonglin 李宗林 come to Yang Shangkun's 杨尚昆 to talk, and lunch with him.
-    n: '[[w.yang-shangkun-riji]], I, 657 (Feb. 26, 1961). The words: 中午 (I, 657). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1961-02-26.china-leadership-4]], the diary''s order and parts of the day ([[w.yang-shangkun-riji]], I, 657: Yang stays in while Li Bozhao is at Kang Sheng''s forum; Kang Sheng to lunch at noon; Yang and Li Bozhao out in the afternoon). Names: Li Jingquan, Li Fuchun, Kang Sheng, Li Zonglin, Yang Shangkun.'
+    c: Chengdu 成都. Li Jingquan 李井泉, Li Fuchun 李富春 and his wife, Kang Sheng 康生 and Li Zonglin 李宗林 come to Yang Shangkun's 杨尚昆 to talk, and lunch with him.{1} After dinner Kang Sheng sees Sichuan opera.{2}
+    n: '[[w.yang-shangkun-riji]], I, 657 (Feb. 26, 1961); [[w.kang-sheng-nianpu]], 292. The words: 中午 (I, 657). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1961-02-26.china-leadership-4]], the diary''s order and parts of the day ([[w.yang-shangkun-riji]], I, 657: Yang stays in while Li Bozhao is at Kang Sheng''s forum; Kang Sheng to lunch at noon; Yang and Li Bozhao out in the afternoon). Names: Li Jingquan, Li Fuchun, Kang Sheng, Li Zonglin, Yang Shangkun.'
     src:
-      c: 13139d03
+      c: b3180799
       rows:
-        - 'w.yang-shangkun-riji I, 657: all'
+        - 'w.yang-shangkun-riji I, 657: 1'
+        - 'w.kang-sheng-nianpu 292: 2'
     tags: [polity:prc, name:li-jingquan, name:li-fuchun, name:kang-sheng, vis:only:prc, name:li-zonglin, name:yang-shangkun, a:place:chengdu]
     time_range:
       - 1961-02-26T04:00Z
@@ -17660,11 +17717,12 @@ entries:
     place: chengdu
     thread: china-leadership
     c: Chengdu 成都. Yang Shangkun 杨尚昆 has some Sichuan opera 川剧 actors to lunch, with Kang Sheng 康生 and Li Zonglin 李宗林, till 2:30.
-    n: '[[w.yang-shangkun-riji]], I, 657 (Feb. 27, 1961). The words: 午间 (I, 657). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Kang Sheng, Li Zonglin.'
+    n: '[[w.yang-shangkun-riji]], I, 657 (Feb. 27, 1961); [[w.kang-sheng-nianpu]], 292. The words: 午间 (I, 657). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Kang Sheng, Li Zonglin.'
     src:
       c: 5973d291
       rows:
         - 'w.yang-shangkun-riji I, 657: all'
+        - 'w.kang-sheng-nianpu 292: all'
     tags: [polity:prc, name:kang-sheng, vis:only:prc, name:li-zonglin, name:yang-shangkun, a:place:chengdu, a:place:sichuan]
     time_range:
       - 1961-02-27T04:00Z
@@ -17691,13 +17749,14 @@ entries:
     time: 1961-02-27T11:00Z
     place: chengdu
     thread: china-leadership
-    c: Chengdu 成都, 7 p.m. The Sichuan 四川 provincial committee's dinner for the visitors, with Sichuan and Peking opera; Yang Shangkun 杨尚昆 present.
-    n: '[[w.yang-shangkun-riji]], I, 657 (Feb. 27, 1961). The words: 7时 (I, 657). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
+    c: Chengdu 成都, 7 p.m. The Sichuan 四川 provincial committee's dinner for the visitors, with Sichuan and Peking opera; Yang Shangkun 杨尚昆 present.{1} Kang Sheng too.{2}
+    n: '[[w.yang-shangkun-riji]], I, 657 (Feb. 27, 1961); [[w.kang-sheng-nianpu]], 292. The words: 7时 (I, 657). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Kang Sheng.'
     src:
-      c: bb102b2e
+      c: 57fff3d7
       rows:
-        - 'w.yang-shangkun-riji I, 657: all'
-    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:chengdu, a:place:sichuan, a:place:peking]
+        - 'w.yang-shangkun-riji I, 657: 1'
+        - 'w.kang-sheng-nianpu 292: 2'
+    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:chengdu, a:place:sichuan, a:place:peking, name:kang-sheng]
     time_zone: Asia/Shanghai
   - id: cal.1961-02-27.china-leadership-9
     when: Feb. 27
@@ -18648,14 +18707,15 @@ entries:
     time: 1961-02-28T08:30Z
     place: chengdu
     thread: china-leadership
-    c: Yang Shangkun 杨尚昆 leaves Chengdu 成都 by train for Peking at 4:30 p.m.
-    n: '[[w.yang-shangkun-riji]], I, 658 (Feb. 28, 1961; seen from the train, rain on the west Sichuan plain 川西坝子, good for the spring crops); [[w.deng-xiaoping-nianpu-1904]], III, 1618 (Feb. 28, 1961; afternoon; Deng leaves Chengdu by train; Yang Shangkun not named). The words: 4时半 (I, 658). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
+    c: Yang Shangkun 杨尚昆 leaves Chengdu 成都 by train for Peking at 4:30 p.m.{1} Kang Sheng goes by the same special train, for Xi'an.{2}
+    n: '[[w.yang-shangkun-riji]], I, 658 (Feb. 28, 1961; seen from the train, rain on the west Sichuan plain 川西坝子, good for the spring crops); [[w.deng-xiaoping-nianpu-1904]], III, 1618 (Feb. 28, 1961; afternoon; Deng leaves Chengdu by train; Yang Shangkun not named); [[w.kang-sheng-nianpu]], 292. The words: 4时半 (I, 658). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Kang Sheng.'
     src:
-      c: d5301468
+      c: de0c7bc0
       rows:
-        - 'w.yang-shangkun-riji I, 658: all'
+        - 'w.yang-shangkun-riji I, 658: 1'
         - 'w.deng-xiaoping-nianpu-1904 III, 1618: ?'
-    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:chengdu, a:place:peking]
+        - 'w.kang-sheng-nianpu 292: 2'
+    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:chengdu, a:place:peking, name:kang-sheng]
     time_zone: Asia/Shanghai
   - id: cal.1961-02-28.china-leadership-6
     when: Feb. 28
