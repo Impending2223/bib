@@ -24,6 +24,13 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1964-05-26 | *Pravda* | article, Pustovoit on the sunflower | best seed and rotation would raise yields by a fifth | [[w.khrushchev-1964-stenogrammy]], 449 n.4
 1964-06-27 | *Sel'skaya zhizn'* | article, Davtyan, hydroponics in open ground | an experiment with vegetables | [[w.khrushchev-1964-stenogrammy]], 450 n.16
 1964-09-05 | *Pravda* | decree printed | egg and poultry-meat production on an industrial basis | [[w.khrushchev-1964-stenogrammy]], 454 n.63
+1961-05-26 | *Wall Street Journal* | article | construction contracts in the Atlanta Federal Reserve district down against a slight national rise | *Civil Rights: The President's Program, 1963*, 424 n.3 (cited); run s1731-3
+1963-07-11 | *New York Herald Tribune* | editorial | racial quotas "as un-American as discrimination itself" | *Civil Rights: The President's Program, 1963*, 301 (quoted); run s1731-3
+1963-07-18 | *New York Times* | editorial on the quota system | quotas in jobs and schools unjust; better schools for Negroes | *Civil Rights: The President's Program, 1963*, 301 (reprinted); run s1731-3
+1963-07-19 | *Evening Star* (Washington) | column, David Lawrence, "False Theories of Integration" | quotas impractical; Northern papers beginning to see it | *Civil Rights: The President's Program, 1963*, 300-01 (reprinted); run s1731-3
+1963-08-02 | *New York Times* | article, Leonard Buder, "Suit for White Pupils Charges Discrimination" | the Brooklyn parents' suit against the zoning of Junior High 275 | *Civil Rights: The President's Program, 1963*, 316 (reprinted); run s1731-3
+1963-08-07 | Associated Press | dispatch from Stanford, "School Desegregation Seen Harming Students" | Hillson against busing to break segregation | *Civil Rights: The President's Program, 1963*, 300 (reprinted); run s1731-3
+1963-09-07 | *Washington Star* | report, "School Racial Balance Plan Upset by Court" | Justice Baker's ruling and the Malverne order | *Civil Rights: The President's Program, 1963*, 393-94 (reprinted); run s1731-3
 1960-03-10 | *Le Monde* | news report (not said to be front page) | the arrests and internments discussed at the Algerian Affairs Committee of Mar. 9 | de Gaulle, *Lettres, notes et carnets*, VIII, 338
 1960-01-04 | *Newsweek* | article, "Hound Dog" | the Air Force's missile strike force built on Hound Dog and the B-52G | [[w.cankao-xiaoxi]], Jan. 26, 1960, 3
 1960-01-05 | *L'Humanité* | series, Vidal, Jan. 5-9 | "Dawn on the Roof of the World", five full pages from Tibet | [[w.cankao-xiaoxi]], Jan. 26, 1960, 4
@@ -42,3 +49,23 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1960-01-31 | *Washington Post* and *Times Herald* | editorial | Gates's intelligence rule | [[w.cankao-xiaoxi]], Feb. 3, 1960, 3
 1960-02-01 | *Renmin ribao* | editorial | the China-Burma agreement a guide for Asian states | [[w.cankao-xiaoxi]], Feb. 3, 1960, 1
 1960-02-01 | *Hindustan Standard*, *Amrita Bazar Patrika* | comment | the Burma pact and the border | [[w.cankao-xiaoxi]], Feb. 3, 1960, 1
+1963-04-19 | *Richmond News Leader* | editorial, "The Extortioners" | the Commission's call an extortion and bill of attainder | *Civil Rights Commission: Hearings on S. 1117 and S. 1219*, 159-61; run crc-1
+1963-04-20 | *Atlanta Constitution* | column, James Reston | Mississippi treated like a foreign power; wrong and would not work | the same, 161
+1963-04-23 | *Lawrence Daily Journal-World* | editorial, "In Perspective" | the President rightly refused the withholding | the same, 156-57
+1963-04-29 | *U.S. News & World Report* | column, David Lawrence, "Cruel and Unusual Punishments" | punishing a whole State's people | the same, 161-63
+1963-04-19 | *New York Times* | editorial, "Wrong Way to Race Harmony" | withholding funds would read Mississippi out of the Union | *Civil Rights Commission: Hearings on S. 1117 and S. 1219*, 74, 158; run crc-1
+1963-04-21 | *Chicago Tribune* | editorial, "Built-In Conflict" | the President rightly cannot accept the Commission's suggestion | the same, 73, 157-58
+1963-04-21 | *Los Angeles Times* | editorial, "Wrong Way With Mississippi" | the cutoff would unbalance the constitutional order | the same, 74, 158-59
+1963-05-19 | *Washington Star* | report | a Negro mother at the Birmingham recorder's court | the same, 17
+1963-05-13 | *New York Herald Tribune*, European edition | news | conditions in Alabama | *Civil Rights Commission: Hearings on S. 1117 and S. 1219*, 281 (Cooke); run crc-2
+1963-05-14 | *Daily Telegraph* | news | the Army moves 3,000 troops in Alabama | *Civil Rights Commission: Hearings on S. 1117 and S. 1219*, 280 (Cooke); run crc-2
+1963-05-16 | *Daily Telegraph* | news | "Police State Conditions in Alabama"; its correspondent Mabel Elliott arrested | *Civil Rights Commission: Hearings on S. 1117 and S. 1219*, 281 (Cooke); run crc-2
+1963-05 | *Le Monde*; *Paris Match*; *Oxford Mail* | news and pictures | Birmingham; "U.S. Race Trouble Spreads" | *Civil Rights Commission: Hearings on S. 1117 and S. 1219*, 280-81 (Cooke); run crc-2
+1963-06-11 | *New York Times* | news | "Forty-Six Lawyers Urge Wallace To Stand Aside in Alabama University" | *Civil Rights Commission: Hearings on S. 1117 and S. 1219*, 329 (Bloch); run crc-2
+1963-06-11 | *Wall Street Journal* | editorial | a law to demolish housing segregation would coerce ferociously | *Civil Rights Commission: Hearings on S. 1117 and S. 1219*, 327 (Ervin); run crc-2
+1961-01-25 | *Michigan Chronicle* | editorial | Kornegay, "Un-Met Social Problems": migration across State lines | *Civil Rights Commission: Hearings on S. 1117 and S. 1219*, 456 n.3; run crc-3
+1962-10-15 | *Detroit News* | column | Ralph McGill prints a Vicksburg businessman on Mississippi's lack of leadership | the same, 463 n.14; run crc-3
+1962-10-16 | *Detroit News* | series, article III | William C. Matney on Negro leadership in Detroit | the same, 463 n.15; run crc-3
+1963-05-23 | *Greensboro Daily News* | editorial | "Prolong the Civil Rights Commission" | the same, 466; run crc-3
+1963-05-27 | *New York Times* | editorial | "Civil Rights Commission": extend it, and make it permanent | the same, 467; run crc-3
+1963-05-28 | *Washington Post* | editorial | "Civil Rights Pilot" | the same, 465; run crc-3

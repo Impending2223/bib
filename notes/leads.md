@@ -597,6 +597,18 @@ CQ Weekly Report, 1968-06-07:
 - The "planning for peace" resolutions: 17 Senators at p. 1887, 19 in the summary at p. 1892.
 - cal.1963-10-22.program: the place of the Academy of Sciences address (Public Papers 1963).
 
+### Rules hearings on H.R. 7152, pt. 1, pp. 1, 88-307 (Dec. 23, 2026; notes/book-checks/rules-1a-sonnet.md, -1b-sonnet, -1a-haiku, -1b-haiku, -1c-haiku)
+- cal.1961-07-19.voting-rights: the Louisiana parish of the voting suit, its court and parties (p. 91).
+- cal.1964-01-09.women: the day of the McDonough amendment adding sex, put at 1957 or 1960 and at the 84th Congress (pp. 125-126).
+- Indiana: a Senate committee on Indianapolis elections "several years ago"; no year (pp. 165-166).
+- cal.1964-01-14.civil-rights-bill-14: the days of Meany's and Reuther's testimony (p. 192); hearings of Subcommittee No. 5.
+- The Virginia separate-ballot statute, "recently passed" (p. 162); the Nelson case on preemption (p. 182).
+- cal.1964-01-15.civil-rights-bill-3: the day of Powell's statement that he rewrote the bill at the White House (p. 207).
+- cal.1964-01-15: the days of Celebrezze's testimony on 128 programs (p. 248), Scherer's letter to McCulloch (p. 250), the Attorney General's refusal of Rules' or Judiciary's invitation (p. 283).
+- The Ohio barbershop case of "last month" (p. 219) and the Jacksonville golf course case (p. 222): names and days.
+- What Colmer read "a few weeks ago" of Russia's "great chief" (p. 240); Willis's bill on Supreme Court jurisdiction, number and date (p. 304); the Federal judges' session on sentencing (p. 303).
+- Marches planned on Albany, N.Y. (p. 204): days. Segni's address to Congress (p. 217): the Record.
+
 ### The building trades (Nov. 4, 2026; inbox/2026-11-04-building-trades.yaml)
 - The Cleveland Plan, 1966-67: the OFCC's pre-award manning requirements on federally assisted construction in Cleveland, and their suspension; the days not found. Upheld in the State courts after the span: *Weiner v. Cuyahoga Community College Dist.*, 19 Ohio St. 2d 35 (1969) (recalled; the page to check). Graham, *Civil Rights Era*; Sugrue, *Affirmative Action from Below*.
 - The common-situs bills after the hearings of June 1965: whether House Education and Labor reported one in the 89th or 90th Congress, and any floor action (the Daily Digest; CQ Almanac 1965-67).
@@ -2737,6 +2749,43 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - cal.1964-07-05, the 92-centner wheat of 1962–63 and Lyuba Li's 2,000 centners (78): neither variety nor crop named.
 - Khrushchev at the Tyuratam range, late Sept. 1964 (175, n.45): told in cal.1964-10-03 by his own word; an entry of its own once dated from another source.
 - Editors' notes: Hammer and Ford or Lenin in the 1920s (n.127) and Przhevalsky's travels (n.80) are outside the span.
+
+## Civil rights hearings, S. 1731, Aug.-Sept. 1963 (s1731-3, merged Dec. 23, 2026)
+
+### Sources not reached
+
+- cal.1963-08-08.civil-rights-bill-7: whether the Judiciary Committee sat on Aug. 9 (recessed to 10:30 a.m.; no sitting printed): the Daily Digest.
+- cal.1963-08-09.civil-rights-bill-2, cal.1963-08-13.civil-rights-bill-2, cal.1963-08-20.civil-rights-bill: the texts of Keating's and Ribicoff's amendments; Ribicoff's statement, 109 Cong. Rec. 14027; the remarks of Aug. 20, pp. 14547-48.
+- cal.1963-08-22.civil-rights-bill: the committee print of the revised title VI, and its day.
+- cal.1963-08-23.civil-rights-bill-2: the day of Ervin's floor speech on titles VI and VII: the Record, August 1963.
+- cal.1963-08-23.civil-rights-bill: the day Satterfield's pamphlet was issued.
+- cal.1963-08-23.civil-rights-bill-8: the builder, authority and day of the cancelled loan guarantee (387): the press, July-Aug. 1963.
+- cal.1961.voting-rights: the Civil Rights Commission's 1961 Report, vol. 6, pp. 15-24, and its day.
+- cal.1963-01-24.civil-rights-the-executive, cal.1963-03-27.civil-rights-the-executive: the New Orleans engineers' directive and revision (read only as Ervin quotes them).
+- cal.1963-08-20.civil-rights-the-executive, cal.1963-08-23.civil-rights-the-executive: the contractor's letter, Ervin's telegram and letter to HHFA, the agency's letter to Sikes, the Elizabeth City specification ("page 6213").
+- cal.1963-09-06.desegregation-schools, cal.1963-09-07.desegregation-schools-2: Baker's opinion; Allen's Malverne order and its day; which union threatened to strike: the New York papers of Sept. 6-7.
+- cal.1963-08-02.desegregation-schools: the day the Balaban-Gottlieb suit was filed and its outcome (answer due Aug. 20).
+- cal.1963-01-29.desegregation-schools: the Gary findings and order, due by Feb. 11, 1963 (315): the court's record.
+- cal.1963-09-26.civil-rights-bill: Greene's letter to Kiernan (not printed).
+
+### Units no source read dates
+
+- *Briggs v. Elliott*, 132 F. Supp. 776, and the *Brown* decree of 1955: outside the span; named only.
+- The federal hiring survey Kennedy cites (413), and whether Marshall's Birmingham visit "last May" is told in the May 1963 entries.
+- Judge Marovitz (394): the record gives no first name; the register's Abraham L. Marovitz to be confirmed from the Senate's 1963 nominations.
+- The Labor Department's jobless figures Ervin gives (419): check against the monthly figures of mid-1963.
+
+## Department of Justice task force report on the King assassination (doj-king readers, merged Dec. 23, 2026)
+
+- pp. 137-139: the Bureau's surreptitious entries (four or five after one approved at headquarters; a handwriting specimen) are undated: the field memos and the 1975 memorandum to the Director.
+- p. 139: the SCLC informant's embezzlement is undated (HQ 134-11126-56, 57).
+- pp. 129, 131, 135: Hoover's order to transcribe the surveillance at once; the scrutiny of Coretta King's travels; the Atlanta tape: no day given (HQ 100-106670-1024; HQ 44-38861-5654).
+- p. 12, p. 186, p. 190: CBS's "The Assassins"; Haile's criticism and dismissal; Foreman's later commentary: undated.
+- pp. 96-97, 102-103: the Albert J. Pepper money order from prison, John Ray's nine visits, Jerry Ray's loan, the Jimmie Owens sighting in St. Louis, Gonzales at the bartending school, Marie Martin on the funds, the father's overhearing: check which the calendar tells; undated ones need another source.
+- Exhibit 15 (pp. 179-192), Ray's undated accounts: Jerry Ray's resignation, John Ray's arrest and bank-robbery case, McMillan's letters, the Woodbury, Hill and Hooker contacts; after the span's trial events, the Rosen, Oklahoma attorney and Baton Rouge inquiries.
+- Exhibit A receipt (p. 193): the handwritten day does not settle on the image.
+- Exhibit 1 (p. 150): the map carries no day. Exhibit 2 (p. 151): the second Mustang hour is blurred (4:43 or 4:45).
+- The FBI file copy (mkl1a.pdf, mlk1b.pdf) has not been compared page by page with the Drive scan.
 ## FRUS of Apr. 6-11, 1961 (frus-1961-04-2, merged Dec. 23, 2026)
 - cal.1961-04-07.defense-3: McNamara to the Joint Chiefs, Feb. 20, 1961 (doc. 23, Tab B) not found; no record of the proposed talk.
 - cal.1961-04-12.cuba-bay-of-pigs: whether Cuba was discussed with the Congressional leaders; the cable attached to Barnes's memorandum (doc. 91) not found.
@@ -2800,13 +2849,79 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - The Abwehr documents, the Delouvrier note of July 27, Debré's letter of Nov. 25 and Boislambert's of Aug. 4: witnesses registered, not read.
 - The dossier behind de Gaulle's note to Tricot on a child named "de Gaulle" (p. 394 n.1): not in the copies read; `cal.1960-09.france-2`.
 
-## FRUS of Sept. 5-7, 1961 (frus-1961-09-2, both readers, merged Dec. 23, 2026)
+## Civil Rights Commission hearings, S. 1117 and S. 1219, May 21-23, 1963 (crc-1, five readers, merged Dec. 23, 2026)
 
+Page cites are of w.civil-rights-commission-hearings-1963.
+
+### Sources not reached
+- The editorials and columns quoted: *New York Times*, Apr. 19; *Chicago Tribune* and *Los Angeles Times*, Apr. 21; *Atlanta Constitution* (Reston), Apr. 20; *Lawrence Daily Journal-World*, Apr. 23; *Richmond News Leader*, Apr. 19; *U.S. News & World Report*, Apr. 29, 1963 (pp. 73-74, 156-63).
+- The Mississippi advisory committee's report of Jan. 1963 and the Jackson ministers' statement of May 15 (pp. 104-106): cal.1963-01.mississippi, cal.1963-05-15.mississippi.
+- The Sunday Times (London) interview with Robert Kennedy (p. 162, "October 22, 1962", a Monday): cal.1962-10-22.mississippi.
+- The Justice Department's statements to House Appropriations (pp. 10, 165).
+- Keating's public-defender bill, "the chairman of this subcommittee and I and others" (p. 11): no day or number; find the bill (cal.1963-05-21.civil-rights-bill-3).
+- The appendix to the hearing (the States' attorneys general's opinions, p. 5; *Hannah v. Larche*, p. 30; *Gong Lum*, *Briggs*, p. 144): not read.
+
+### Units no source read dates
+- *Washington Post* (pp. 7, 163) and Raleigh *News & Observer* (p. 8) editorials on the Mississippi proposal: days.
+- The North Carolina advisory committee's 250-page report (Pemberton, p. 66).
+- The Commission's Newark hearing and the New Jersey committee's Camden and Trenton findings (pp. 61-65); the violence at Princeton (p. 64).
+- H.R. 5456's day (p. 19); Hart's letters to department heads (p. 18); the Michigan AFDC ruling by HEW (pp. 23-24).
+- The Washington policeman shot "within the last month or so" (p. 123); Indiana's social security funds withheld (p. 127); Richmond's ordinance and Kentucky's code (p. 134).
+- The Mortgage Bankers Association's letter to the President (p. 154).
+- Pravda's picture of a police dog (p. 50); Kennedy's campaign promise of a civil rights bill (p. 49).
+
+### To identify
+- "Senator Long" (p. 15); "Mr. White" (p. 85); the witness Courts (p. 107); Spaulding and Wheeler of Durham (p. 83); "Shell Air Force Base" (p. 175); "Harvey Grant" (p. 173); the South Carolina committee's June meeting (p. 172).
+- Ervin's account of a witness "several years ago" (p. 107): the hearing and its day.
+
+## Civil Rights Commission hearings, S. 1117 and S. 1219, June 5, 6 and 12, 1963 (crc-2, five readers, merged Dec. 23, 2026)
+
+Page cites are of w.civil-rights-commission-hearings-1963.
+
+### Sources not reached
+- *New York Times*, June 11, 1963 (the 46 lawyers, p. 329; a New York police official's speech, p. 331) and the *Wall Street Journal* editorial of June 11 (p. 327).
+- Luther Carter's interview with Burke Marshall (pp. 285, 287): paper and day.
+- The American Law Division's letter to Ervin on cross-examination (pp. 322, 324); whether the hearing's appendix prints it (appendix, p. 335 on, not read).
+- Pub. L. No. 87-264's extension of the Commission (75 Stat. 545) has no calendar entry: an entry from the statute, Sept. 21, 1961.
+- The Commission's 1961 report (Voting, p. 139; Justice, pp. 112-13; final chapter, p. 95 on) and its release days.
+- The *Congressional Directory*'s lists of the Commission (pp. 319-20, read by Bloch).
+
+### Units no source read dates
+- The Commission's Newark hearing (Case, p. 182); the Detroit hearing's days (cal.1960.civil-rights-the-executive-2).
+- The President's words that he had no power to cut off aid "in a general way" (pp. 191, 211): occasion, presumably Apr. 24 (cal.1963-04-24.laos).
+- Robert Kennedy's remark on Birmingham and Sanford's Good Neighbor Council (p. 216); the President's May message to the American Jewish Committee (p. 214).
+- The Mississippi lawyer's and circuit clerk's answers to the Commission (pp. 195, 213).
+- The suits in five impacted areas and the base schools in eight (Howe, pp. 262-63).
+- Cooke's consultations on the Prince Edward County case (p. 287); Hannah's Atlanta anecdote (p. 244).
+- Whether the Commission met June 18 (p. 257).
+
+### To identify
+- Schwulst of the Bowery Savings Bank (p. 242); the "William White" of p. 272 (taken as William S. White; column and date); "Mr. Hancock", Attorney General of Maine (pp. 288-89); Miss Rosenberg (p. 309).
+
+## Civil Rights Commission hearings, S. 1117 and S. 1219, the appendix, pp. 335-471 (crc-3, three readers, merged Dec. 23, 2026)
+
+Page cites are of w.civil-rights-commission-hearings-1963.
+
+### Sources not reached
+- *Equal Protection of the Laws in Public Higher Education*: its release month, and its year (cal.1961.civil-rights-the-executive-2: p. 354 heads it 1960).
+- The 1961 report's volumes (w.rights-1961-report): their months of release (the 1961 parts of cal.1961.civil-rights-the-executive).
+- Kornegay's sources (pp. 456-63): *Michigan Chronicle*, Jan. 25, 1961; *Detroit News*, Oct. 15 and 16, 1962; Brown's *Profile* (Feb. 1961); Henderson's hospital study (Oct. 1962); the Detroit Board of Education's *Equal Educational Opportunity* (Mar. 1962); the Commission on Community Relations study (June 1962); the Welfare Department's 1961 report.
+- The volume of State Advisory Committees' reports for 1961 (cal.1961.civil-rights-the-executive-5): its title and month.
+
+### Units no source read dates
+- Churchill's speech on housing, as Kornegay quotes it (p. 459).
+- The National Association of Real Estate Boards' code of ethics (p. 367).
+- The assistant attorney general's naming the North Carolina advisory group the best (p. 466; cal.1963-05-23.civil-rights-bill-23): who, and the day.
+- The President's definition of the Commission as "a national civil rights clearing house" (p. 467): occasion.
+
+### To identify
+- The second and third conferences on schools in transition: the page dates the second Mar. 1961 and the third Feb. 1961 (p. 358).
+- "M.E.C.", the assistant who signs Gremillion's letter (p. 339); Virginia's attorney general (p. 344); Willner's given name (p. 376).
+## FRUS of Sept. 5-7, 1961 (frus-1961-09-2, both readers, merged Dec. 23, 2026)
 ### National
 - Rusk's call to the President after his 2:20 p.m. talk with Bundy, Sept. 5: no record found (FRUS 1961-63, VII, doc. 67 n.1); `cal.1961-09-05.testing-8`.
 - The threads of NSAM 91 and of Rusk's memorandum on *Foreign Relations*: filed under White House; a thread for government records would suit them (`cal.1961-09-06.white-house`, `cal.1961-02-23.white-house-2`).
 - NIE 11-8-61 (day not given; FRUS 1961-63, VII-IX supp., doc. 240): not read; `cal.1961-09-06.defense-soviet-forces-2`.
-
 ### Foreign
 - Chiang's letter of Aug. 26 in its own words (XXII, doc. 59 n.2; the Supplement); `cal.1961-08-26.taiwan`.
 - Macmillan's letters of Aug. 28 and Sept. 5 and his statement of Aug. 26 or 27 (VII, doc. 68).
@@ -2816,14 +2931,11 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - The instruction Thompson carried out on Sept. 7 (Deptel 660, XIV, doc. 138): `cal.1961-09-07.berlin-and-vienna-3`.
 - The Soviet ambassador at Belgrade, not named (XXIV, doc. 175 n.2); `cal.1961-09-06.laos`.
 - Untold, for the audit: Gavin's warning to Couve that Moscow may charge the French would test for the U.S., Couve's answer, and Couve's assurance that the views would go to de Gaulle (VII-IX supp., doc. 49; `cal.1961-09-05.testing-4`).
-
 ## FRUS of Sept. 8-9, 1961 (frus-1961-09-3, both readers, merged Dec. 23, 2026)
-
 ### National
 - The full SNIE 11-11-61 is read (VII-IX supp., doc. 50, `cal.1961-09-07.testing-3`); the brief's added points are joined there (VII, doc. 69).
 - 26 Fed. Reg. 8425, the G.S.A. tin disposal plan (IX, doc. 343 n.3); `cal.1961-09-06.trade`.
 - The initial report on NSAM 101's item D (IX, doc. 191): not in this reading; `cal.1961-10-06.united-nations`.
-
 ### Foreign
 - *Department of State Bulletin*, Aug. 28, 1961, 356-60 (Dillon at Punta del Este); T.I.A.S. 4908; despatch 338 from Tokyo.
 - Sulzberger, *The Last of the Giants*, 788-805, and Salinger, *With Kennedy*, 191-94, against XIV, doc. 146; `cal.1961-09-10.berlin-and-vienna`, `cal.1961-09.berlin-and-vienna`.
@@ -2832,18 +2944,14 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - Schlesinger's memorandum of Sept. 7 is told (`cal.1961-09-07.latin-america`); the Aug. 31 Burnstan memorandum and Foley's of Aug. 30 are not printed.
 - Williams's visit to Northern Rhodesia (XXI, doc. 323): its day not given.
 - Names given by surname only: Bond (Rio, XII, doc. 214), Saleh (XXIII, doc. 186), Johnson (XXIV, doc. 177); the German Ambassador in Moscow, unnamed (XIV, doc. 145).
-
 ### Threads
 - `somalia` and `latin-america-brazil` come from another session: the Somali entries wait in `africa`, the Brazilian in `latin-america`.
-
 ## FRUS Sept. 1-4, 1961 (frus-1961-09-1, Sonnet and Haiku readers, merged Dec. 23, 2026)
-
 ### National
 - *Public Papers, 1961*, 530, dates the communications satellite statement July 24 (told so, `cal.1961-07-24.space`).
 - *Documents on Disarmament, 1961*, 351 (VII, doc. 63); `cal.1961-09-03.testing`.
 - Seaborg, *Journal*, II, 129, 131 (VII, docs. 63-64); `cal.1961-09-02.testing-4`, `cal.1961-09-05.testing-16`.
 - Whether the principals met on Sept. 7 on the forces (XIV, doc. 140); `cal.1961-09-04.berlin-and-vienna-4`.
-
 ### Foreign
 - Beam and Wang, Warsaw, Aug. 15: only as Wang recalls it on Sept. 1 (XXII, doc. 57, and docs. 51-53 of the volume, not read here); `cal.1961-09-01.china-3`.
 - Not printed: USUN telegram 580, Aug. 30 (XXI, doc. 177 n.4); Brussels telegram 328 (XX, doc. 102 n.2); Djakarta telegram 370 (XXIII, doc. 185 n.1).
@@ -3062,3 +3170,11 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - *Esquire*, January 1960, the forecasts for the sixties ([[cal.1960-01.space-2]], [[cal.1960-01.transportation]], [[cal.1960-01.health]]).
 ### Persons
 - Names not identified: 埃瓦德 (NASA Lewis; the second reader gives Ewald), 安赫利尼 (Buenos Aires police), 克伦普 and 奥巴克 (doctors), 德腊雅特 (Jakarta), 门胁 (Ambassador Kadowaki, given name).
+## H. Rept. 88-914 on the civil rights bill (hrep914, a Sonnet and two Haiku readers, merged Dec. 23, 2026)
+- Days and holdings of the cases the report names by year only: Slack, Combined Century Theaters, Dinkens, Kennedy v. Lynd, Kennedy v. Bruce, In re Coleman, U.S. v. U.S. Klans, and the days of Johnson v. Virginia, Wright v. Georgia and NLRB v. Reliance Fuel (the reporters; `cal.1960.court`, `cal.1961.court`, `cal.1962.court`, `cal.1963.court`, `cal.1961.freedom-rides`).
+- Days of the laws given by number: P.L. 86-571, 86-610, 87-276, 87-582, 88-74 (Statutes at Large; `cal.1960.health`, `cal.1960.health-2`, `cal.1961.school-aid`, `cal.1962.health`, `cal.1963.farm`).
+- 109 Cong. Rec. 9586-9603 (June 4, 1963, the floor proceedings Meader cites); `cal.1963-06-04.civil-rights-bill-2`.
+- H.R. Rep. No. 995, 87th Cong., and Kennedy's letter to Celler it quotes (`cal.1961-08-18.civil-rights-the-executive`); Robert Kennedy's statement of Oct. 15, 1963 (`cal.1963-10-15.civil-rights-bill`).
+- Days of testimony the report quotes without one: an NAACP official and Pastore (Senate Commerce), the Teamsters official, Celebrezze and Spottswood Robinson (`cal.1963-12-02.civil-rights-bill-10`, `-11`; the hearing volumes).
+- The witnesses of the Subcommittee No. 5 hearing days entered from the report's list of days alone (pt. 1 of the hearings).
+- Poff and Cramer's "April 17" for the words of the Apr. 24 news conference (`cal.1963-04-24.civil-rights-the-executive-2`).

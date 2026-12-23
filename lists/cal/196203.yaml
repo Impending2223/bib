@@ -489,13 +489,14 @@ entries:
     date: '1962-03-03'
     thread: king
     also: [civil-rights-the-executive]
-    c: 'King in *The Nation*: "While the President has not yet earned unqualified confidence and support, neither has he earned rejection and withdrawal of support."'
-    n: '[[w.branch-parting-the-waters]], 572. To check: *Nation*, Mar. 3, 1962, at 190 (cited by [[w.branch-parting-the-waters]], 572 n.2). Names: Martin Luther King.'
+    c: 'King in *The Nation*: "While the President has not yet earned unqualified confidence and support, neither has he earned rejection and withdrawal of support."{1} In March the FBI tells Robert Kennedy that the article was in fact by another adviser, one it calls a ranking Communist.{2}'
+    n: '[[w.branch-parting-the-waters]], 572; [[w.report-of-the-department]], 123–124. To check: *Nation*, Mar. 3, 1962, at 190 (cited by [[w.branch-parting-the-waters]], 572 n.2); FBI file HQ 100-106670 (King) (cited by [[w.report-of-the-department]], 124); FBI file HQ 100-392452 (Levison) (cited by [[w.report-of-the-department]], 123); FBI file HQ 100-438794 (SCLC) (cited by [[w.report-of-the-department]], 123). Names: Martin Luther King.'
     src:
-      c: 1dd1aaaf
+      c: ece41c98
       rows:
-        - 'w.branch-parting-the-waters 572: all'
-        - 'via w.branch-parting-the-waters 572 n.2: all'
+        - 'w.branch-parting-the-waters 572: 1'
+        - 'via w.branch-parting-the-waters 572 n.2: 1'
+        - 'w.report-of-the-department 123–124: 2'
     tags: [name:king-martin-luther-jr]
   - id: cal.1962-03-03.vietnam
     when: Mar. 3
@@ -2997,13 +2998,14 @@ entries:
     date: '1962-03-15'
     thread: jobs-and-wages
     c: Manpower Development and Training Act signed, [76 Stat. 23](https://www.govinfo.gov/content/pkg/STATUTE-76/pdf/STATUTE-76-Pg23-2.pdf).{1}
-    n: 'Statute (K–J Cong. II.J.2). Statement by the President Upon Signing the Manpower Development and Training Act, [1962 Pub. Papers 233](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=293) (Mar. 15, 1962; "I have today signed S. 1991"). [[w.sundquist-politics-and-policy]], 85–91 (the act). The consumer message, the same day, is entered on its own (1962 Pub. Papers 235). To check: [[w.peterson-restless]]. See [[cal.1961-02-02.program]].'
+    n: 'Statute (K–J Cong. II.J.2). Statement by the President Upon Signing the Manpower Development and Training Act, [1962 Pub. Papers 233](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=293) (Mar. 15, 1962; "I have today signed S. 1991"). [[w.sundquist-politics-and-policy]], 85–91 (the act); [[w.hr-rep-88-914]], 105 (the program the Act set up). The consumer message, the same day, is entered on its own (1962 Pub. Papers 235). To check: [[w.peterson-restless]]. See [[cal.1961-02-02.program]].'
     src:
       c: 9fc8936f
       rows:
         - 'https://www.govinfo.gov/content/pkg/STATUTE-76/pdf/STATUTE-76-Pg23-2.pdf: 1'
         - 'w.sundquist-politics-and-policy 85–91: 1'
         - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=293: 1'
+        - 'w.hr-rep-88-914 105: ?'
     tags: [name:kennedy-john-f]
     short: the manpower training act
     time_range:
@@ -4313,6 +4315,14 @@ entries:
     c: 'Dulles to McCone, his successor, on Nixon''s book: the Cuban situation was dealt with in the briefings he gave Kennedy; the last was over a month before the debate. His briefings were intelligence briefings on the world situation; they did not cover the Government''s own plans for action, overt or covert. An honest misunderstanding.'
     n: '[[w.pfeiffer-official-history-of-the]], III, 273–74; [[w.ambrose-nixon-1987]], 642 (Dulles calls it an "honest misunderstanding" between two honest men). Made public: [[w.pfeiffer-official-history-of-the]], III (released 1998, under the JFK Act). To check: Memorandum from Allen W. Dulles to John A. McCone, Mar. 20, 1962 (cited by [[w.pfeiffer-official-history-of-the]], III, 274 n.31). See [[cal.1962-03-20.cuba-bay-of-pigs]]. Names: Dulles, McCone, Nixon, Kennedy.'
     tags: [name:dulles-allen-w, name:mccone-john-a, name:nixon-richard-m, name:kennedy-john-f]
+  - id: cal.1962-03-20.congress
+    when: Mar. 20
+    date: '1962-03-20'
+    place: washington
+    thread: congress
+    also: [labor]
+    c: Amendments to the Welfare and Pension Plans Disclosure Act become law, with injunctions against improper acts or practices.
+    n: '[[w.hr-rep-88-914]], 49. To check: Public Law 87-420, 76 Stat. 38 (cited by [[w.hr-rep-88-914]], 49).'
   - id: cal.1962-03-20.cuba-bay-of-pigs-3
     when: Mar. 20
     date: '1962-03-20'
@@ -4825,6 +4835,15 @@ entries:
       rows:
         - 'w.peng-zhen-nianpu-1902 IV, 181: all'
     tags: [polity:prc, name:peng-zhen, vis:only:prc, name:liu-ren, name:wan-li, a:place:peking]
+  - id: cal.1962-03-22.civil-rights-the-executive
+    when: Mar. 22
+    date: '1962-03-22'
+    place: washington
+    thread: civil-rights-the-executive
+    also: [voting-rights]
+    c: White, Deputy Attorney General, writes Cramer that election fraud is essentially a matter of law enforcement, while the Civil Rights Commission is not an enforcement agency and is primarily to collect data on civil rights.
+    n: '[[w.hr-rep-88-914]], pt. 2, 23–24. To check: White to Cramer, Mar. 22, 1962 (quoted by [[w.hr-rep-88-914]], pt. 2, 23–24). Names: White, Cramer.'
+    tags: [name:white-byron-r, name:cramer-william-c]
   - id: cal.1962-03-22.africa-algeria-morocco
     when: Mar. 22
     date: '1962-03-22'
@@ -5225,12 +5244,13 @@ entries:
     thread: court
     also: [legislatures]
     c: '*Baker v. Carr*, [369 U.S. 186](https://tile.loc.gov/storage-services/service/ll/usrep/usrep369/usrep369186/usrep369186.pdf).{1} Apportionment justiciable.{2} Brennan for six; Frankfurter and Harlan dissent.{3}'
-    n: 'Opinions (K–J Cong. II.J.1). [[w.schlesinger-robert-kennedy-and-his]], 397 (Baker v. Carr, March 1962: apportionment a justiciable issue, courts able to provide relief; the Solicitor General''s amicus intervention, asked by Seigenthaler, Hooker and Henry; not the day, the opinion or the votes). To check: [[w.smith-on-democracys-doorstep-2014]]. See [[cal.1961-04-19.court]].'
+    n: 'Opinions (K–J Cong. II.J.1). [[w.schlesinger-robert-kennedy-and-his]], 397 (Baker v. Carr, March 1962: apportionment a justiciable issue, courts able to provide relief; the Solicitor General''s amicus intervention, asked by Seigenthaler, Hooker and Henry; not the day, the opinion or the votes); [[w.hr-rep-88-914]], 51 (the case, cited). To check: [[w.smith-on-democracys-doorstep-2014]]. See [[cal.1961-04-19.court]].'
     src:
       c: 1cb840a6
       rows:
         - 'https://tile.loc.gov/storage-services/service/ll/usrep/usrep369/usrep369186/usrep369186.pdf: 1'
         - 'w.schlesinger-robert-kennedy-and-his 397: 2'
+        - 'w.hr-rep-88-914 51: ?'
     tags: [state:tn]
     short: '*Baker v. Carr* decided'
     time_range:
@@ -6374,13 +6394,14 @@ entries:
     when: Mar.
     date: 1962-03
     thread: desegregation-schools
-    c: 'Ribicoff, Secretary of Health, Education and Welfare: under the impacted-area laws of 1950 the government may build schools on federal property where no "suitable" school is near;{1} "suitable" now to mean desegregated. Burke Marshall: suits to desegregate the impacted districts would follow.{2}'
-    n: '[[w.mann-walls-of-jericho]], 327; [[w.graham-uncertain-triumph]], 32 (from September 1963 HEW to withhold impacted-areas funds from segregated schools). Check: the day. Names: Ribicoff, Burke Marshall.'
+    c: 'Ribicoff, Secretary of Health, Education and Welfare: under the impacted-area laws of 1950 the government may build schools on federal property where no "suitable" school is near;{1} "suitable" now to mean desegregated. Burke Marshall: suits to desegregate the impacted districts would follow.{2} From September 1963 segregated schools not to count as suitable for on-base children.{3}'
+    n: '[[w.mann-walls-of-jericho]], 327; [[w.graham-uncertain-triumph]], 32 (from September 1963 HEW to withhold impacted-areas funds from segregated schools); [[w.civil-rights-commission-hearings-1963]], 262 (Howe). Check: the day. Names: Ribicoff, Burke Marshall.'
     src:
-      c: 065a4fb1
+      c: 82eae0da
       rows:
         - 'w.mann-walls-of-jericho 327: 1, 2'
         - 'w.graham-uncertain-triumph 32: 1'
+        - 'w.civil-rights-commission-hearings-1963 262: 3'
     tags: [name:ribicoff-abraham, name:marshall-burke]
   - id: cal.1962-03.cuba
     when: Mar.
@@ -7318,3 +7339,11 @@ entries:
     thread: latin-america-panama
     c: A further draft of the State policy guidelines paper on Panama.
     n: '[FRUS 1961–63, XII, doc. 395 n.3](https://history.state.gov/historicaldocuments/frus1961-63v12/d395) (n.3). Made public: FRUS 1961–63, XII (1996). To check: draft of March 1962, Lot 67 D 396, Panama (cited by FRUS 1961–63, XII, doc. 395 n.3). Check: the day; the place, the government''s capital.'
+  - id: cal.1962-03.desegregation-schools-3
+    when: Mar.
+    date: 1962-03
+    place: detroit
+    thread: desegregation-schools
+    c: 'Detroit Board of Education, *Equal Educational Opportunity*, of a committee that studied two years: "Educational Opportunity must be Equal for All!"; many glaring inequities in the schools, especially the Center District, hurting Negroes.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 460. Check: whether the committee''s report is this March 1962 publication.'
+    tags: [state:mi, city:detroit]

@@ -342,6 +342,18 @@ entries:
     c: Chen Yi 陈毅 receives four guests of the China International Travel Service, among them "Jianzhao Bu'ernan" 菅沼不二男, president of the Japan–China Travel Company, and "Jiubao Zhuanzhi" 久保专治, president of the Kansai International Travel Company.
     n: '[[w.chen-yi-nianpu]], 1200. Made public: [[w.chen-yi-nianpu]], 1200 (1995; marking not seen). Names: Chen Yi.'
     tags: [polity:prc, polity:jp, name:chen-yi, ok:fields-place, a:polity:prc, a:polity:jp]
+  - id: cal.1968-03-02.king
+    when: Mar. 2–11
+    date: '1968-03-02'
+    place: los-angeles
+    thread: king
+    c: Ray graduates from the bartending school on Mar. 2, photographed with closed eyes; by Huie's account he then has plastic surgery, with visits on Mar. 3, 7 and 11. On Mar. 8 he sends $15 to the Locksmithing Institute.{1} By Huie's account, mugged after a racial argument at a bar and his license lost, he telephones Alabama for a duplicate, which reaches him about Mar. 10.{2}
+    n: '[[w.report-of-the-department]], 77, 158. (A duplicate Alabama license came about Mar. 10.) Made public: [[w.report-of-the-department]] (1977). To check: FBI file HQ 44-38861 (MURKIN) (cited by [[w.report-of-the-department]], 77); Huie, *He Slew the Dreamer* (1968) (cited by [[w.report-of-the-department]], 77). Names: Ray, Huie.'
+    src:
+      c: dd6ade35
+      rows:
+        - 'w.report-of-the-department 77, 158: 1, 2'
+    tags: [name:ray-james-earl, name:william-bradford-huie]
   - id: cal.1968-03-03.opinion
     when: Mar. 3
     date: '1968-03-03'
@@ -458,6 +470,14 @@ entries:
         - 'w.chen-yi-nianpu 1200: ?'
     tags: [polity:prc, name:zhou-enlai, name:chen-yi, a:polity:ro, a:place:fujian]
     time_zone: Asia/Shanghai
+  - id: cal.1968-03-03.king-memphis
+    when: Mar. 3
+    date: '1968-03-03'
+    place: memphis
+    thread: king-memphis
+    c: 'Lawson, on WHBQ television: he wants to bring King and other civil rights leaders to Memphis to unify the black community. The city is concerned about racial overtones and violence.'
+    n: '[[w.report-of-the-department]], 16. To check: FBI file HQ 157-9146 (Memphis sanitation strike) (cited by [[w.report-of-the-department]], 16). Names: James Lawson, King.'
+    tags: [name:lawson-james-m-jr, name:king-martin-luther-jr]
   - id: cal.1968-03-04.vietnam
     when: Mar. 4–5
     date: '1968-03-04'
@@ -4940,14 +4960,18 @@ entries:
     when: Mar. 17
     date: '1968-03-17'
     thread: king
-    c: James Earl Ray, escaped from the Missouri State Penitentiary in April 1967, files a change of address to general delivery in Atlanta. A week later he drives into the city with a map marking King's home, his church and SCLC's headquarters.
-    n: '[[w.bernstein-guns-or-butter]], 494. To check: [[w.frank-american-death]] (cited by [[w.bernstein-guns-or-butter]], 499 n.6). Check: the day of his arrival in Atlanta. Names: King, Ray.'
+    c: James Earl Ray, escaped from the Missouri State Penitentiary in April 1967, files a change of address to general delivery in Atlanta.{2} A week later he drives into the city with a map marking King's home, his church and SCLC's headquarters.{3} He leaves a box of clothing in New Orleans for Marie Martin's daughter.{4} The box is left at the house of Theresa Stone, a cousin of Charles Stein.{5}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.bernstein-guns-or-butter]], 494; [[w.report-of-the-department]], 78. To check: [[w.frank-american-death]] (cited by [[w.bernstein-guns-or-butter]], 499 n.6); FBI file HQ 44-38861 (MURKIN) (cited by [[w.report-of-the-department]], 78); Huie, *He Slew the Dreamer* (1968) (cited by [[w.report-of-the-department]], 78). Check: the day of his arrival in Atlanta. Names: King, Ray, Theresa Stone.'
     src:
-      c: 1a6ec31c
+      c: c2f64b04
       rows:
-        - 'w.bernstein-guns-or-butter 494: all'
-        - 'via x.1972.frank-an-american-death: all'
-    tags: [name:king-martin-luther-jr, name:ray-james-earl, a:place:missouri, a:place:atlanta]
+        - 'w.bernstein-guns-or-butter 494: 2, 3'
+        - 'via x.1972.frank-an-american-death: 2, 3'
+        - 'w.report-of-the-department 78: 2, 4, 5'
+    tags: [name:king-martin-luther-jr, name:ray-james-earl, a:place:missouri, a:place:atlanta, name:theresa-stone]
   - id: cal.1968-03-17.elections-1968-johnson-2
     when: Mar. 17
     date: '1968-03-17'
@@ -5159,10 +5183,15 @@ entries:
     place: memphis
     thread: king-memphis
     also: [labor-disputes]
-    c: 'Memphis, the sanitation strike.{1} King at Mason Temple calls for a general strike and a march.{2} Lawson meets King''s plane in the evening. Lawson had promised ten thousand; at least fifteen thousand are in Mason Temple.{3} King: "In a few days you ought to get together and just have a general work stoppage in the city of Memphis." Back at the podium he says he will return Friday to lead a march through the center of Memphis.{4}'
-    n: '[[w.garrow-bearing-the-cross]], 605; [[w.branch-at-canaans-edge]], 718–20 (Lawson''s call to Los Angeles; fifteen thousand at Mason Temple; "a general work stoppage"); [[w.kotz-judgment-days]], 401 (fifteen thousand; a one-day citywide strike pledged); [[w.bernstein-guns-or-butter]], 493 (10,000 at Mason Temple); [[w.young-easy-burden]], 450 (more than ten thousand; a march promised for Mar. 22; not the general strike). To check: [[w.beifuss-at-the-river-i]]; [[w.honey-going-down-jericho-road]]; King, "Address at Mason Temple," Mar. 18, 1968, King Papers, King Center; *Memphis Commercial Appeal*, Mar. 19, 1968, at 15; *Memphis Press-Scimitar*, Mar. 19, 1968, at 17 (cited by [[w.garrow-bearing-the-cross]], 605 n.34); Wiretap transcript of telephone call between Stanley Levison and William Rutherford, 4:15 p.m., March 23, 1968, FLNY-9-1618a (cited by [[w.branch-at-canaans-edge]], 718); Int. James Lawson, Nov. 9, 1983 (Branch) (cited by [[w.branch-at-canaans-edge]], 718); Blackside, Inc., Eyes on the Prize II—America at the Racial Crossroads, 1965 to 1985, Vol. IV, "The Promised Land (1967—68)" (cited by [[w.branch-at-canaans-edge]], 718); James Lawson oral history, July 1, 1968, MVC (cited by [[w.branch-at-canaans-edge]], 718); itinerary for MLK and Andrew Young, March 14–18, 1968, A/SC48f12 (cited by [[w.branch-at-canaans-edge]], 718); [[w.fairclough-to-redeem-the-soul]], 371 (cited by [[w.branch-at-canaans-edge]], 718); [[w.frank-american-death]], 16–17 (cited by [[w.branch-at-canaans-edge]], 718); [[w.frank-american-death]], 16–18 (cited by [[w.branch-at-canaans-edge]], 718); [[w.young-easy-burden]], 450 (cited by [[w.branch-at-canaans-edge]], 718); Goulden, *Atheneum, 1982.* (n.d.), 173 (cited by [[w.branch-at-canaans-edge]], 718); SAC, Memphis, to Director, March 19, 1968, FK-NR (cited by [[w.branch-at-canaans-edge]], 718); MLK address at Mason Temple, March 18, 1968, A/KS (cited by [[w.branch-at-canaans-edge]], 719); [[w.garrow-fbi-and-martin-luther]], 189 (cited by [[w.branch-at-canaans-edge]], 720); [*New York Times*, March 18, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/18/issue.html), at 28 (cited by [[w.branch-at-canaans-edge]], 720). See [[cal.1968-02-12.king]]. The range is the evening: Lawson meets King''s plane "that evening" (Branch, 718). Names: King, Lawson.'
+    c: 'Memphis, the sanitation strike.{1} King at Mason Temple calls for a general strike and a march.{2} Lawson meets King''s plane in the evening. Lawson had promised ten thousand;{6} at least fifteen thousand are in Mason Temple.{7} King: "In a few days you ought to get together and just have a general work stoppage in the city of Memphis."{8} Back at the podium he says he will return Friday to lead a march through the center of Memphis.{9} King stays at the Lorraine Motel.{5}'
+    cut_from:
+      '6': '3'
+      '7': '3'
+      '8': '4'
+      '9': '4'
+    n: '[[w.garrow-bearing-the-cross]], 605; [[w.branch-at-canaans-edge]], 718–20 (Lawson''s call to Los Angeles; fifteen thousand at Mason Temple; "a general work stoppage"); [[w.kotz-judgment-days]], 401 (fifteen thousand; a one-day citywide strike pledged); [[w.bernstein-guns-or-butter]], 493 (10,000 at Mason Temple); [[w.young-easy-burden]], 450 (more than ten thousand; a march promised for Mar. 22; not the general strike); [[w.report-of-the-department]], 16. To check: [[w.beifuss-at-the-river-i]]; [[w.honey-going-down-jericho-road]]; King, "Address at Mason Temple," Mar. 18, 1968, King Papers, King Center; *Memphis Commercial Appeal*, Mar. 19, 1968, at 15; *Memphis Press-Scimitar*, Mar. 19, 1968, at 17 (cited by [[w.garrow-bearing-the-cross]], 605 n.34); Wiretap transcript of telephone call between Stanley Levison and William Rutherford, 4:15 p.m., March 23, 1968, FLNY-9-1618a (cited by [[w.branch-at-canaans-edge]], 718); Int; FBI file HQ 157-9146 (Memphis sanitation strike) (cited by [[w.report-of-the-department]], 16). James Lawson, Nov. 9, 1983 (Branch) (cited by [[w.branch-at-canaans-edge]], 718); Blackside, Inc., Eyes on the Prize II—America at the Racial Crossroads, 1965 to 1985, Vol. IV, "The Promised Land (1967—68)" (cited by [[w.branch-at-canaans-edge]], 718); James Lawson oral history, July 1, 1968, MVC (cited by [[w.branch-at-canaans-edge]], 718); itinerary for MLK and Andrew Young, March 14–18, 1968, A/SC48f12 (cited by [[w.branch-at-canaans-edge]], 718); [[w.fairclough-to-redeem-the-soul]], 371 (cited by [[w.branch-at-canaans-edge]], 718); [[w.frank-american-death]], 16–17 (cited by [[w.branch-at-canaans-edge]], 718); [[w.frank-american-death]], 16–18 (cited by [[w.branch-at-canaans-edge]], 718); [[w.young-easy-burden]], 450 (cited by [[w.branch-at-canaans-edge]], 718); Goulden, *Atheneum, 1982.* (n.d.), 173 (cited by [[w.branch-at-canaans-edge]], 718); SAC, Memphis, to Director, March 19, 1968, FK-NR (cited by [[w.branch-at-canaans-edge]], 718); MLK address at Mason Temple, March 18, 1968, A/KS (cited by [[w.branch-at-canaans-edge]], 719); [[w.garrow-fbi-and-martin-luther]], 189 (cited by [[w.branch-at-canaans-edge]], 720); [*New York Times*, March 18, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/18/issue.html), at 28 (cited by [[w.branch-at-canaans-edge]], 720). See [[cal.1968-02-12.king]]. The range is the evening: Lawson meets King''s plane "that evening" (Branch, 718). Names: King, Lawson.'
     src:
-      c: 519b669e
+      c: 0c984ca2
       rows:
         - 'w.garrow-bearing-the-cross 605: 1, 2'
         - 'via w.garrow-bearing-the-cross 605 n.34b: 2'
@@ -5180,7 +5209,8 @@ entries:
         - 'w.kotz-judgment-days 401: 1'
         - 'w.bernstein-guns-or-butter 493: ?'
         - 'w.young-easy-burden 450: 1, 2'
-        - 'w.branch-at-canaans-edge 718–20: 3, 4'
+        - 'w.branch-at-canaans-edge 718–20: 6, 7, 8, 9'
+        - 'w.report-of-the-department 16: 5'
     tags: [name:king-martin-luther-jr, state:tn, city:memphis, name:lawson-james-m-jr, ok:note-substance, a:place:memphis]
     time_range:
       - 1968-03-19T01:00Z
@@ -5188,6 +5218,11 @@ entries:
     time_band: evening
     time_zone: America/Chicago
     range_basis: record
+    variants:
+      - unit: '7.8'
+        witness: w.report-of-the-department
+        reads: a crowd estimated at 9,000 to 12,000
+        at: 16
   - id: cal.1968-03-18.robert-kennedy
     when: Mar. 18
     date: '1968-03-18'
@@ -5655,10 +5690,10 @@ entries:
     date: '1968-03-19'
     thread: king-poor-peoples
     also: [mississippi]
-    c: 'King recruits through Mississippi: Batesville;{1} Marks, "the poorest county in the United States," where he weeps at the testimony and resolves that the mule train will leave from Marks;{2} Clarksdale; Greenwood; Grenada; Laurel; Hattiesburg after midnight. Mar. 20, Bessemer, Ala.: Williams, the mule train put off to Apr. 27.{3}'
-    n: '[[w.branch-at-canaans-edge]], 720–22; [[w.kotz-judgment-days]], 399 ("Now, where''s our money?"; King: "It''s criminal for people to have to live in these conditions"); [[w.young-easy-burden]], 450 (Marks; King weeps; the campaign to start from Marks by mule train). To check: Itinerary for MLK tour, March 19–23, 1968, A/KP12f67 (cited by [[w.branch-at-canaans-edge]], 720); SAC Jackson to Director, March 19, 1968, FK-|illegible] (cited by [[w.branch-at-canaans-edge]], 720); King, My Life, p606 (cited by [[w.branch-at-canaans-edge]], 720); [*New York Times*, March 20, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/20/issue.html), at 18 (cited by [[w.branch-at-canaans-edge]], 720); MLK rally speech, Marks, Mississippi, March 19, 1968, A/KS (cited by [[w.branch-at-canaans-edge]], 720); Blackside, Inc., Eyes on the Prize [I—America at the Racial Crossroads, 1965 to 1985, Vol. IV, "The Promised Land (1967—68)." (cited by [[w.branch-at-canaans-edge]], 721); [[w.young-easy-burden]], 450–51 (cited by [[w.branch-at-canaans-edge]], 721); MLK rally speech in Greenwood, Mississippi, March 19, 1968, A/KS (cited by [[w.branch-at-canaans-edge]], 721); SAC Jackson to Director, March 20, 1968, FK-3260 (cited by [[w.branch-at-canaans-edge]], 721); *Southern Courier*, March 30—31, 1968, p. I (cited by [[w.branch-at-canaans-edge]], 722). Names: King, Williams.'
+    c: 'King recruits through Mississippi: Batesville;{1} Marks, "the poorest county in the United States," where he weeps at the testimony and resolves that the mule train will leave from Marks;{2} Clarksdale; Greenwood; Grenada; Laurel; Hattiesburg after midnight. Mar. 20, Bessemer, Ala.: Williams, the mule train put off to Apr. 27.{3} He leaves Memphis for it shortly before noon.{4}'
+    n: '[[w.branch-at-canaans-edge]], 720–22; [[w.kotz-judgment-days]], 399 ("Now, where''s our money?"; King: "It''s criminal for people to have to live in these conditions"); [[w.young-easy-burden]], 450 (Marks; King weeps; the campaign to start from Marks by mule train); [[w.report-of-the-department]], 17. To check: Itinerary for MLK tour, March 19–23, 1968, A/KP12f67 (cited by [[w.branch-at-canaans-edge]], 720); SAC Jackson to Director, March 19, 1968, FK-|illegible] (cited by [[w.branch-at-canaans-edge]], 720); King, My Life, p606 (cited by [[w.branch-at-canaans-edge]], 720); [*New York Times*, March 20, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/20/issue.html), at 18 (cited by [[w.branch-at-canaans-edge]], 720); MLK rally speech, Marks, Mississippi, March 19, 1968, A/KS (cited by [[w.branch-at-canaans-edge]], 720); Blackside, Inc., Eyes on the Prize [I—America at the Racial Crossroads, 1965 to 1985, Vol; FBI file HQ 157-9146 (Memphis sanitation strike) (cited by [[w.report-of-the-department]], 17). IV, "The Promised Land (1967—68)." (cited by [[w.branch-at-canaans-edge]], 721); [[w.young-easy-burden]], 450–51 (cited by [[w.branch-at-canaans-edge]], 721); MLK rally speech in Greenwood, Mississippi, March 19, 1968, A/KS (cited by [[w.branch-at-canaans-edge]], 721); SAC Jackson to Director, March 20, 1968, FK-3260 (cited by [[w.branch-at-canaans-edge]], 721); *Southern Courier*, March 30—31, 1968, p. I (cited by [[w.branch-at-canaans-edge]], 722). Names: King, Williams.'
     src:
-      c: fffd6cd0
+      c: c6612eb9
       rows:
         - 'w.branch-at-canaans-edge 720–22: 1, 2, 3'
         - 'via x.1968.itinerary-for-mlk-tour-march-19: 1, 2, 3'
@@ -5672,6 +5707,7 @@ entries:
         - 'via x.1968.southern-courier-march-30-31-1968: 1, 2, 3'
         - 'w.kotz-judgment-days 399: 2'
         - 'w.young-easy-burden 450: 2'
+        - 'w.report-of-the-department 17: 4'
     tags: [name:king-martin-luther-jr, name:williams-hosea, state:ms, a:place:mississippi, a:polity:us, a:place:bessemer]
   - id: cal.1968-03-19.elections-1968-3
     when: Mar. 19
@@ -6471,12 +6507,16 @@ entries:
     date: '1968-03-22'
     place: memphis
     thread: king-memphis
-    c: 'Memphis, sixteen inches of snow on the first day of spring. Lawson to King before dawn: the march put off.'
-    n: '[[w.branch-at-canaans-edge]], 722. To check: [[w.beifuss-at-the-river-i]], 203–4 (cited by [[w.branch-at-canaans-edge]], 722); [[w.beifuss-at-the-river-i]], 203–04 (cited by [[w.branch-at-canaans-edge]], 722); [[w.garrow-fbi-and-martin-luther]], 191 (cited by [[w.branch-at-canaans-edge]], 722); [[w.mcknight-last-crusade]], 52 (cited by [[w.branch-at-canaans-edge]], 722). See [[cal.1968-03-18.king]]. Names: Lawson, King.'
+    c: 'Memphis, sixteen inches of snow on the first day of spring.{2} Lawson to King before dawn: the march put off.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.branch-at-canaans-edge]], 722; [[w.report-of-the-department]], 17. To check: [[w.beifuss-at-the-river-i]], 203–4 (cited by [[w.branch-at-canaans-edge]], 722); [[w.beifuss-at-the-river-i]], 203–04 (cited by [[w.branch-at-canaans-edge]], 722); [[w.garrow-fbi-and-martin-luther]], 191 (cited by [[w.branch-at-canaans-edge]], 722); [[w.mcknight-last-crusade]], 52 (cited by [[w.branch-at-canaans-edge]], 722); FBI file HQ 157-9146 (Memphis sanitation strike) (cited by [[w.report-of-the-department]], 17). See [[cal.1968-03-18.king]]. Names: Lawson, King.'
     src:
       c: 0e29b5a2
       rows:
-        - 'w.branch-at-canaans-edge 722: all'
+        - 'w.branch-at-canaans-edge 722: 2, 3'
+        - 'w.report-of-the-department 17: 2'
     tags: [name:lawson-james-m-jr, name:king-martin-luther-jr, state:tn, city:memphis, a:place:memphis]
   - id: cal.1968-03-22.elections-1968-2
     when: Mar. 22
@@ -6695,6 +6735,18 @@ entries:
       - 1968-03-22T14:00Z
     time_band: evening
     time_zone: Asia/Shanghai
+  - id: cal.1968-03-22.king
+    when: Mar. 22–28
+    date: '1968-03-22'
+    place: selma
+    thread: king
+    c: Ray drives to Selma, Ala., where, by Huie's account of Ray's admission, he begins to stalk King; he goes on by Montgomery and Birmingham to Atlanta and on Mar. 24 takes a room at 113 Fourteenth Street NE. He pays $8 at the Flamingo Motel in Selma (Mar. 23) and $10 for a week's room; he stays until Mar. 28, when he sends the Locksmithing Institute $7.50 from Atlanta.{1} The house's operator is Jimmy Delton Garner.{2}
+    n: '[[w.report-of-the-department]], 78, 158–159. (The landlord was Jimmy Delton Garner.) Made public: [[w.report-of-the-department]] (1977). Check: Exhibit 4 (158–159) lists $10 for a week''s room at 113 Fourteenth Street on Mar. 24 and $10 for a room in Atlanta on Mar. 21. To check: FBI file HQ 44-38861 (MURKIN) (cited by [[w.report-of-the-department]], 78); Huie, *He Slew the Dreamer* (1968) (cited by [[w.report-of-the-department]], 78). Check: the report''s list (p. 159) also dates a $10 room in Atlanta Mar. 21, before Selma. Names: Ray, King, Huie, Garner.'
+    src:
+      c: 24c8100c
+      rows:
+        - 'w.report-of-the-department 78, 158–159: 1, 2'
+    tags: [name:ray-james-earl, name:king-martin-luther-jr, name:william-bradford-huie, name:jimmy-delton-garner]
   - id: cal.1968-03-23.vietnam-abrams
     when: Mar. 23
     date: '1968-03-23'
@@ -7868,6 +7920,14 @@ entries:
     n: '[FRUS 1964–68, VI, doc. 158](https://history.state.gov/historicaldocuments/frus1964-68v06/d158) (summary of notes; n. 1: the meeting "lasted from 3:15 to 4:32 p.m."). The dissenters, and the accounts that differ, are the Checks of the first entry. It follows the meeting of 1:15 to 3:05 p.m. See [[cal.1968-03-25.vietnam]]. Names: Bundy, Acheson, Ball, Dean, Vance, Dillon, Bradley, Taylor, Murphy, Goldberg, Johnson.'
     tags: [name:johnson-lyndon-b, name:bundy-mcgeorge, name:acheson-dean-g, name:ball-george-w, name:dean-arthur-h, name:vance-cyrus, name:dillon-c-douglas, name:bradley-omar-n, name:taylor-maxwell, name:murphy-robert-d, name:goldberg-arthur-j]
     time_zone: America/New_York
+  - id: cal.1968-03-26.king
+    when: Mar. 26
+    date: '1968-03-26'
+    place: washington
+    thread: king
+    c: Hoover informs the White House that Robert Kennedy tried to reach King before announcing for the presidency.
+    n: '[[w.report-of-the-department]], 130–131. Made public: [[w.report-of-the-department]] (1977). To check: FBI file HQ 100-106670 (King) (cited by [[w.report-of-the-department]], 131); R. W. Smith to William Sullivan, June 2, 1968 (cited by [[w.report-of-the-department]], 130); DeLoach to Tolson, May 24, 1968 (cited by [[w.report-of-the-department]], 130). Names: Hoover, Robert Kennedy, King.'
+    tags: [name:hoover-j-edgar, name:kennedy-robert-f, name:king-martin-luther-jr]
   - id: cal.1968-03-27.court
     when: Mar. 27
     date: '1968-03-27'
@@ -8319,40 +8379,44 @@ entries:
     place: memphis
     thread: king-memphis
     also: [civil-disorders]
-    c: Memphis.{1} The march from Clayborn Temple, King at its head, breaks up as windows are smashed and stores looted on Beale and Main Streets; the police with clubs, tear gas and Mace; a youth of sixteen shot dead by a policeman;{2} some sixty hurt and nearly three hundred arrested (Check the counts); Ellington sends the Guard; Loeb a curfew.{3} King, led away, says he will lead another march.{4}
-    n: '[*New York Times*, Mar. 29, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/29/issue.html). [[w.garrow-bearing-the-cross]], 609–11 (the march, the windows and the looting on Beale, the police, a young man shot dead, King led away); [[w.branch-at-canaans-edge]], 730–34 (I AM A MAN; King taken to the Rivermont; a youth of sixteen killed; the legislature''s emergency, 3,800 Guardsmen; King to Levison, of calling off the campaign); [[w.kotz-judgment-days]], 401–02 (from Clayborn Temple, more than five thousand; the sticks through the windows; King to the Holiday Inn Rivermont under motorcycle escort; the Invaders; Larry Payne killed, 3,500 Guardsmen, 150 fires, 300 arrested); [[w.bernstein-guns-or-butter]], 493 (the Invaders; one youth dead, 60 clubbed, almost 300 arrested; a curfew); [[w.young-easy-burden]], 451–55 (Young in Washington; the march as he pieced it together later: some twenty thousand at Clayborn Temple). To check: *Memphis Commercial Appeal*, Mar. 29, 1968, at 1, 10, 25; *Washington Post*, Mar. 31, 1968, at A1; James Turner to Stephen Pollak, "Memphis Disturbance . . .," Apr. 1, 1968, Civil Rights Division, 144-72-658; FBI file 157-9146-45, 47, Mar. 29, 1968 (cited by [[w.garrow-bearing-the-cross]], 610 n.40); [[w.beifuss-at-the-river-i]], 211–42 (cited by [[w.branch-at-canaans-edge]], 730); [[w.garrow-fbi-and-martin-luther]], 191–93 (cited by [[w.branch-at-canaans-edge]], 730); [[w.frank-american-death]], 22–27 (cited by [[w.branch-at-canaans-edge]], 730); [[w.mcknight-last-crusade]], 53–55 (cited by [[w.branch-at-canaans-edge]], 730); [[w.fairclough-to-redeem-the-soul]], 372–75 (cited by [[w.branch-at-canaans-edge]], 730); *Memphis Commercial Appeal*, March 29, 1968, at 1 (cited by [[w.branch-at-canaans-edge]], 730, 733); *Atlanta Constitution*, March 29, 1968, at 1 (cited by [[w.branch-at-canaans-edge]], 730, 733); [*New York Times*, March 29, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/29/issue.html), at 1 (cited by [[w.branch-at-canaans-edge]], 730); *Memphis Tri-State Defender*, April 6, 1968, at 1, 12 (cited by [[w.branch-at-canaans-edge]], 730, 733); [[w.honey-black-workers-remember]], 307–8 (cited by [[w.branch-at-canaans-edge]], 730); Goulden, *Atheneum, 1982.* (n.d.), 174 (cited by [[w.branch-at-canaans-edge]], 730); [[w.bailey-mine-eyes-have-seen]], 80–81 (cited by [[w.branch-at-canaans-edge]], 730); David Caywood oral history, May 20, 1968, MVC (cited by [[w.branch-at-canaans-edge]], 731); "Day''s Log of Police Calls," MCA, March 29, 1968, p. 25 (cited by [[w.branch-at-canaans-edge]], 731); [[w.abernathy-and-the-walls-came]], 417–18 (cited by [[w.branch-at-canaans-edge]], 731); Hearings, House Select Committee on Assassinations, Aug. 14, 1978, Vol. 1, pp. 15—16 (cited by [[w.branch-at-canaans-edge]], 731); *Memphis Commercial Appeal*, March 29, 1968, at 25 (cited by [[w.branch-at-canaans-edge]], 732); [*New York Times*, March 29, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/29/issue.html), at 29 (cited by [[w.branch-at-canaans-edge]], 732); [[w.bailey-mine-eyes-have-seen]], 66 (cited by [[w.branch-at-canaans-edge]], 732); Lux testimony in City ofMemphis v. Martin Luther King, Jr. et al., U.S. District Court for the Western District of Tennessee, Case. No. C-68-80, April 4, 1968, p. 106, transcript courtesy of Charles F.Newman (cited by [[w.branch-at-canaans-edge]], 732); Stokes, *Report* (n.d.), 361–62 (cited by [[w.branch-at-canaans-edge]], 732); [[w.bailey-mine-eyes-have-seen]], 60–61 (cited by [[w.branch-at-canaans-edge]], 732); SAC, Memphis, to Director, 12:56 a.m., March 29, 1968, FBI File 157-1094, Serial 1405 (cited by [[w.branch-at-canaans-edge]], 732); [[w.bailey-mine-eyes-have-seen]], 68–69 (cited by [[w.branch-at-canaans-edge]], 733); Garrow, Bearing, p611 (cited by [[w.branch-at-canaans-edge]], 733); [[w.frank-american-death]], 27–29 (cited by [[w.branch-at-canaans-edge]], 733); Hearings, House Select Committee on Assassinations, Aug. 14, 1978, Vol. 1, p. 16 (cited by [[w.branch-at-canaans-edge]], 733); Wiretap transcript of telephone call between Stanley Levison and Andrew Young, 8:10 p.m., March 28, 1968, FLNY-9-1623a (cited by [[w.branch-at-canaans-edge]], 734); Wiretap transcript of telephone call between MLK and Stanley Levison, 9:15 p.m., March 28, 1968, FLNY-9-1623a (cited by [[w.branch-at-canaans-edge]], 734); New York LHM dated March 29, 1968, FK-3272 (cited by [[w.branch-at-canaans-edge]], 734). Check: Garrow, 611, 613, has the second march resolved that night at the Holiday Inn Rivermont and announced at King''s press conference, Mar. 29. See [[cal.1968-03-18.king]]. Names: King, Ellington, Loeb.'
+    c: Memphis.{1} The march from Clayborn Temple, King at its head, breaks up as windows are smashed and stores looted on Beale and Main Streets;{5} the police with clubs, tear gas and Mace; a youth of sixteen shot dead by a policeman;{6} some sixty hurt and nearly three hundred arrested (Check the counts); Ellington sends the Guard; Loeb a curfew.{3} King, led away, says he will lead another march.{4} His hours in the march and the day's toll.{8}
+    cut_from:
+      '5': '2'
+      '6': '2'
+    n: '[*New York Times*, Mar. 29, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/29/issue.html). [[w.garrow-bearing-the-cross]], 609–11 (the march, the windows and the looting on Beale, the police, a young man shot dead, King led away); [[w.branch-at-canaans-edge]], 730–34 (I AM A MAN; King taken to the Rivermont; a youth of sixteen killed; the legislature''s emergency, 3,800 Guardsmen; King to Levison, of calling off the campaign); [[w.kotz-judgment-days]], 401–02 (from Clayborn Temple, more than five thousand; the sticks through the windows; King to the Holiday Inn Rivermont under motorcycle escort; the Invaders; Larry Payne killed, 3,500 Guardsmen, 150 fires, 300 arrested); [[w.bernstein-guns-or-butter]], 493 (the Invaders; one youth dead, 60 clubbed, almost 300 arrested; a curfew); [[w.young-easy-burden]], 451–55 (Young in Washington; the march as he pieced it together later: some twenty thousand at Clayborn Temple); [[w.report-of-the-department]], 17–18. To check: *Memphis Commercial Appeal*, Mar. 29, 1968, at 1, 10, 25; *Washington Post*, Mar. 31, 1968, at A1; James Turner to Stephen Pollak, "Memphis Disturbance . . .," Apr. 1, 1968, Civil Rights Division, 144-72-658; FBI file 157-9146-45, 47, Mar. 29, 1968 (cited by [[w.garrow-bearing-the-cross]], 610 n.40); [[w.beifuss-at-the-river-i]], 211–42 (cited by [[w.branch-at-canaans-edge]], 730); [[w.garrow-fbi-and-martin-luther]], 191–93 (cited by [[w.branch-at-canaans-edge]], 730); [[w.frank-american-death]], 22–27 (cited by [[w.branch-at-canaans-edge]], 730); [[w.mcknight-last-crusade]], 53–55 (cited by [[w.branch-at-canaans-edge]], 730); [[w.fairclough-to-redeem-the-soul]], 372–75 (cited by [[w.branch-at-canaans-edge]], 730); *Memphis Commercial Appeal*, March 29, 1968, at 1 (cited by [[w.branch-at-canaans-edge]], 730, 733); *Atlanta Constitution*, March 29, 1968, at 1 (cited by [[w.branch-at-canaans-edge]], 730, 733); [*New York Times*, March 29, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/29/issue.html), at 1 (cited by [[w.branch-at-canaans-edge]], 730); *Memphis Tri-State Defender*, April 6, 1968, at 1, 12 (cited by [[w.branch-at-canaans-edge]], 730, 733); [[w.honey-black-workers-remember]], 307–8 (cited by [[w.branch-at-canaans-edge]], 730); Goulden, *Atheneum, 1982.* (n.d.), 174 (cited by [[w.branch-at-canaans-edge]], 730); [[w.bailey-mine-eyes-have-seen]], 80–81 (cited by [[w.branch-at-canaans-edge]], 730); David Caywood oral history, May 20, 1968, MVC (cited by [[w.branch-at-canaans-edge]], 731); "Day''s Log of Police Calls," MCA, March 29, 1968, p. 25 (cited by [[w.branch-at-canaans-edge]], 731); [[w.abernathy-and-the-walls-came]], 417–18 (cited by [[w.branch-at-canaans-edge]], 731); Hearings, House Select Committee on Assassinations, Aug. 14, 1978, Vol. 1, pp. 15—16 (cited by [[w.branch-at-canaans-edge]], 731); *Memphis Commercial Appeal*, March 29, 1968, at 25 (cited by [[w.branch-at-canaans-edge]], 732); [*New York Times*, March 29, 1968](https://timesmachine.nytimes.com/timesmachine/1968/03/29/issue.html), at 29 (cited by [[w.branch-at-canaans-edge]], 732); [[w.bailey-mine-eyes-have-seen]], 66 (cited by [[w.branch-at-canaans-edge]], 732); Lux testimony in City ofMemphis v. Martin Luther King, Jr. et al., U.S. District Court for the Western District of Tennessee, Case; FBI file HQ 157-9146 (Memphis sanitation strike) (cited by [[w.report-of-the-department]], 17–18). No. C-68-80, April 4, 1968, p. 106, transcript courtesy of Charles F.Newman (cited by [[w.branch-at-canaans-edge]], 732); Stokes, *Report* (n.d.), 361–62 (cited by [[w.branch-at-canaans-edge]], 732); [[w.bailey-mine-eyes-have-seen]], 60–61 (cited by [[w.branch-at-canaans-edge]], 732); SAC, Memphis, to Director, 12:56 a.m., March 29, 1968, FBI File 157-1094, Serial 1405 (cited by [[w.branch-at-canaans-edge]], 732); [[w.bailey-mine-eyes-have-seen]], 68–69 (cited by [[w.branch-at-canaans-edge]], 733); Garrow, Bearing, p611 (cited by [[w.branch-at-canaans-edge]], 733); [[w.frank-american-death]], 27–29 (cited by [[w.branch-at-canaans-edge]], 733); Hearings, House Select Committee on Assassinations, Aug. 14, 1978, Vol. 1, p. 16 (cited by [[w.branch-at-canaans-edge]], 733); Wiretap transcript of telephone call between Stanley Levison and Andrew Young, 8:10 p.m., March 28, 1968, FLNY-9-1623a (cited by [[w.branch-at-canaans-edge]], 734); Wiretap transcript of telephone call between MLK and Stanley Levison, 9:15 p.m., March 28, 1968, FLNY-9-1623a (cited by [[w.branch-at-canaans-edge]], 734); New York LHM dated March 29, 1968, FK-3272 (cited by [[w.branch-at-canaans-edge]], 734). Check: Garrow, 611, 613, has the second march resolved that night at the Holiday Inn Rivermont and announced at King''s press conference, Mar. 29. See [[cal.1968-03-18.king]]. Names: King, Ellington, Loeb.'
     src:
-      c: 98380fcc
+      c: 00190e4c
       rows:
-        - 'https://timesmachine.nytimes.com/timesmachine/1968/03/29/issue.html: 1, 2, 3, 4'
-        - 'w.garrow-bearing-the-cross 609–11: 2, 4'
-        - 'via w.garrow-bearing-the-cross 610 n.40a: 2, 4'
-        - 'via w.garrow-bearing-the-cross 610 n.40b: 2'
-        - 'via w.garrow-bearing-the-cross 610 n.40c: 2'
+        - 'https://timesmachine.nytimes.com/timesmachine/1968/03/29/issue.html: 1, 5, 6, 3, 4'
+        - 'w.garrow-bearing-the-cross 609–11: 5, 6, 4'
+        - 'via w.garrow-bearing-the-cross 610 n.40a: 5, 6, 4'
+        - 'via w.garrow-bearing-the-cross 610 n.40b: 5, 6'
+        - 'via w.garrow-bearing-the-cross 610 n.40c: 5, 6'
         - 'w.branch-at-canaans-edge 730–34: ?'
-        - 'via x.1972.frank-gerold-an-american-death-1972: 1, 2, 3, 4'
-        - 'via x.1968-03-29.memphis-commercial-appeal-mar-29-1968: 1, 2, 3, 4'
-        - 'via x.1968-03-29.atlanta-constitution-march-29-1968-p: 1, 2, 3, 4'
-        - 'via x.1968-03-29.new-york-times-march-29-1968: 1, 2, 3, 4'
-        - 'via x.1968-04-06.memphis-tri-state-defender-april-6: 1, 2, 3, 4'
-        - 'via x.1999.honey-michael-keith-black-workers-remember: 1, 2, 3, 4'
-        - 'via x.undated.goulden-joseph-c-jerry-wurf-labors: 1, 2, 3, 4'
-        - 'via x.undated.bailey-ddarmy-mine-eyes-have-seen: 1, 2, 3, 4'
-        - 'via x.1968-05-20.david-caywood-oral-history-may-20: 1, 2, 3, 4'
-        - 'via x.1968-03-29.days-log-of-police-calls-mca: 1, 2, 3, 4'
-        - 'via x.1978-08-14.hearings-house-select-committee-on-assassinations: 1, 2, 3, 4'
-        - 'via x.1968-03-29.new-york-times-march-29-1968-2: 1, 2, 3, 4'
-        - 'via x.1968-04-04.lux-testimony-in-city-ofmemphis-v: 1, 2, 3, 4'
-        - 'via x.undated.stokes-report: 1, 2, 3, 4'
-        - 'via x.1968-03-29.sac-memphis-to-director-12-56: 1, 2, 3, 4'
-        - 'via x.undated.garrow-bearing-p611: 1, 2, 3, 4'
-        - 'via x.1978-08-14.hearings-house-select-committee-on-assassinations-2: 1, 2, 3, 4'
-        - 'via x.1968-03-28.wiretap-transcript-of-telephone-call-between: 1, 2, 3, 4'
-        - 'via x.1968-03-28.wiretap-transcript-of-telephone-call-between-2: 1, 2, 3, 4'
-        - 'via x.1968-03-29.new-york-lhm-dated-march-29: 1, 2, 3, 4'
+        - 'via x.1972.frank-gerold-an-american-death-1972: 1, 5, 6, 3, 4'
+        - 'via x.1968-03-29.memphis-commercial-appeal-mar-29-1968: 1, 5, 6, 3, 4'
+        - 'via x.1968-03-29.atlanta-constitution-march-29-1968-p: 1, 5, 6, 3, 4'
+        - 'via x.1968-03-29.new-york-times-march-29-1968: 1, 5, 6, 3, 4'
+        - 'via x.1968-04-06.memphis-tri-state-defender-april-6: 1, 5, 6, 3, 4'
+        - 'via x.1999.honey-michael-keith-black-workers-remember: 1, 5, 6, 3, 4'
+        - 'via x.undated.goulden-joseph-c-jerry-wurf-labors: 1, 5, 6, 3, 4'
+        - 'via x.undated.bailey-ddarmy-mine-eyes-have-seen: 1, 5, 6, 3, 4'
+        - 'via x.1968-05-20.david-caywood-oral-history-may-20: 1, 5, 6, 3, 4'
+        - 'via x.1968-03-29.days-log-of-police-calls-mca: 1, 5, 6, 3, 4'
+        - 'via x.1978-08-14.hearings-house-select-committee-on-assassinations: 1, 5, 6, 3, 4'
+        - 'via x.1968-03-29.new-york-times-march-29-1968-2: 1, 5, 6, 3, 4'
+        - 'via x.1968-04-04.lux-testimony-in-city-ofmemphis-v: 1, 5, 6, 3, 4'
+        - 'via x.undated.stokes-report: 1, 5, 6, 3, 4'
+        - 'via x.1968-03-29.sac-memphis-to-director-12-56: 1, 5, 6, 3, 4'
+        - 'via x.undated.garrow-bearing-p611: 1, 5, 6, 3, 4'
+        - 'via x.1978-08-14.hearings-house-select-committee-on-assassinations-2: 1, 5, 6, 3, 4'
+        - 'via x.1968-03-28.wiretap-transcript-of-telephone-call-between: 1, 5, 6, 3, 4'
+        - 'via x.1968-03-28.wiretap-transcript-of-telephone-call-between-2: 1, 5, 6, 3, 4'
+        - 'via x.1968-03-29.new-york-lhm-dated-march-29: 1, 5, 6, 3, 4'
         - 'w.kotz-judgment-days 401–02: 1'
         - 'w.bernstein-guns-or-butter 493: ?'
-        - 'w.young-easy-burden 451–55: 1, 2, 4'
+        - 'w.young-easy-burden 451–55: 1, 5, 6, 4'
+        - 'w.report-of-the-department 17–18: 1, 5'
     tags: [name:king-martin-luther-jr, name:ellington-buford, name:loeb-henry, state:tn, city:memphis, a:place:memphis]
   - id: cal.1968-03-28.students-los-angeles
     when: Mar. 28
@@ -8630,6 +8694,18 @@ entries:
     c: The rebels of the Academy of Military Science 军事科学院 issue their Notice No. 1, "Down with Ye Jianying 叶剑英, the black backer of Yang, Yu and Fu" 《打倒杨余傅的黑后台叶剑英》; the rebels of the Higher Military Academy 高等军事学院 march, shouting "Down with Ye Jianying."
     n: '[[w.liu-jixian-ye-jianying-nianpu]], II, 976. The order: after [[cal.1968-03-28.china-leadership]], the printed order alone ([[w.liu-jixian-ye-jianying-nianpu]], II, 976, its order on the page). Made public: [[w.liu-jixian-ye-jianying-nianpu]], II, 976 (2007; marking not seen). Names: Ye Jianying.'
     tags: [polity:prc, name:ye-jianying, ok:fields-place]
+  - id: cal.1968-03-28.king-memphis-3
+    when: Mar. 28
+    date: '1968-03-28'
+    time: 1968-03-28T16:22Z
+    time_approx: true
+    place: memphis
+    thread: king-memphis
+    part_of: cal.1968-03-28.king-memphis
+    c: Memphis. King lands about 10:22 a.m., joins the marchers at Hernando and Beale, leaves at 11:15 and reaches the Rivermont at 11:24; a 7 p.m. curfew is set and about 3,500 Guardsmen are called; four Negroes are shot, one fatally, some 150 fires set and over 300 arrested.
+    n: '[[w.report-of-the-department]], 17–18. Made public: [[w.report-of-the-department]] (1977). Names: King.'
+    tags: [name:king-martin-luther-jr]
+    time_zone: America/Chicago
   - id: cal.1968-03-29.king-memphis
     when: Mar. 29
     date: '1968-03-29'
@@ -8850,12 +8926,13 @@ entries:
     date: '1968-03-29'
     thread: press-and-broadcasting
     also: [king-memphis]
-    c: 'The *St. Louis Globe-Democrat* and the Memphis *Commercial Appeal*, on the lines of the FBI''s items. The *Commercial Appeal*: "Dr. King''s pose as a leader of a nonviolent movement has been shattered"; a cartoon, "Chicken a la King."'
-    n: '[[w.kotz-judgment-days]], 404. To check: Church committee, Final Report, bk. III, 181–82 (cited by [[w.kotz-judgment-days]], 404 n.50). Check: the day ("the following day''s"). See [[cal.1968-03-28.king-2]]. Names: Martin Luther King.'
+    c: 'The *St. Louis Globe-Democrat* and the Memphis *Commercial Appeal*, on the lines of the FBI''s items. The *Commercial Appeal*: "Dr. King''s pose as a leader of a nonviolent movement has been shattered"; a cartoon, "Chicken a la King."{1} The *Commercial Appeal* also reports that many of the looters were black power advocates, several in "Invaders" jackets; police officers say many high-school students had put the name on their jackets for effect.{2}'
+    n: '[[w.kotz-judgment-days]], 404; [[w.report-of-the-department]], 18–19. To check: Church committee, Final Report, bk; FBI file HQ 157-9146 (Memphis sanitation strike) (cited by [[w.report-of-the-department]], 18–19); G. P. Tines, Security and Surveillance Report, Memphis Police Department, July 17, 1968 (cited by [[w.report-of-the-department]], 19). III, 181–82 (cited by [[w.kotz-judgment-days]], 404 n.50). Check: the day ("the following day''s"). See [[cal.1968-03-28.king-2]]. Names: Martin Luther King.'
     src:
-      c: d84be697
+      c: b28442d3
       rows:
-        - 'w.kotz-judgment-days 404: all'
+        - 'w.kotz-judgment-days 404: 1'
+        - 'w.report-of-the-department 18–19: 2'
     tags: [name:king-martin-luther-jr, a:place:memphis]
     time_range:
       - 1968-03-29T11:00Z
@@ -8867,13 +8944,14 @@ entries:
     when: Mar. 29–30
     date: '1968-03-29'
     thread: king
-    c: Ray at the Long-Lewis Hardware Store in Bessemer, Ala.; then buys a Remington .243 at the Aeromarine Supply Company in Birmingham. Mar. 30, he exchanges it for a Remington .30-06.
-    n: '[[w.bernstein-guns-or-butter]], 494. To check: [[w.frank-american-death]] (cited by [[w.bernstein-guns-or-butter]], 499 n.6). See [[cal.1968-03-17.king]].'
+    c: Ray at the Long-Lewis Hardware Store in Bessemer, Ala.; then buys a Remington .243 at the Aeromarine Supply Company in Birmingham. Mar. 30, he exchanges it for a Remington .30-06.{1} He buys as "Harvey Lowmyer", the .243 with a Redfield scope, and returns it saying that his brother did not like it.{2} He pays $8.48 at the Travelodge in Birmingham on Mar. 29.{3} The .243's breech is caked with cosmoline and it cannot be loaded; the scope goes to the .30-06, for which he exchanges it. The price is $248.59.{4}
+    n: '[[w.bernstein-guns-or-butter]], 494; [[w.report-of-the-department]], 53, 79–80, 159. To check: [[w.frank-american-death]] (cited by [[w.bernstein-guns-or-butter]], 499 n.6); FBI file HQ 44-38861 (MURKIN) (cited by [[w.report-of-the-department]], 53, 79); FBI file Memphis 44-1987 (cited by [[w.report-of-the-department]], 53). See [[cal.1968-03-17.king]]. Names: Ray.'
     src:
-      c: 9b9dc868
+      c: '79317167'
       rows:
-        - 'w.bernstein-guns-or-butter 494: all'
-        - 'via x.1972.frank-an-american-death: all'
+        - 'w.bernstein-guns-or-butter 494: 1'
+        - 'via x.1972.frank-an-american-death: 1'
+        - 'w.report-of-the-department 53, 79–80, 159: 1, 2, 3, 4'
     tags: [a:place:bessemer, a:place:birmingham]
   - id: cal.1968-03-29.vietnam-205000-3
     when: Mar. 29
@@ -11035,6 +11113,14 @@ entries:
         witness: w.branch-at-canaans-edge
         reads: Clifford and his wife arrive "at 8:25"; Johnson shows him the coda as he dresses
         at: '748'
+  - id: cal.1968-03-31.king-2
+    when: Mar. 31–Apr. 1
+    date: '1968-03-31'
+    place: atlanta
+    thread: king
+    c: Atlanta. Ray prints the name Eric S. Galt on an old envelope for his landlord, Garner, on Mar. 31, and on Apr. 1 leaves laundry and dry cleaning at the Piedmont Laundry station on Peachtree.
+    n: '[[w.report-of-the-department]], 79–80. Made public: [[w.report-of-the-department]] (1977). To check: FBI file HQ 44-38861 (MURKIN) (cited by [[w.report-of-the-department]], 79–80); Huie, *He Slew the Dreamer* (1968) (cited by [[w.report-of-the-department]], 80). Names: Ray, Garner.'
+    tags: [name:ray-james-earl, name:jimmy-delton-garner]
   - id: cal.1968-03.elections-1968-republican-nomination
     when: Mar.
     date: 1968-03
