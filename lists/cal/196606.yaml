@@ -537,6 +537,25 @@ entries:
     c: Zhu De 朱德 meets Aurel Duma 奥列尔·杜马, Romania's 罗马尼亚 new Ambassador to China.{1} In the talk he tells him of the lines and policies of China's economic construction.{2}
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1953. Made public: 2016. Names: Zhu De.'
     tags: [polity:prc, polity:ro, name:zhu-de, vis:only:prc+ro@2, a:polity:ro, a:polity:prc]
+  - id: cal.1966-06-01.europe-and-the-alliance
+    when: June 1
+    date: '1966-06-01'
+    place: washington
+    thread: europe-and-the-alliance
+    also: [france]
+    follows:
+      - cal.1966-05-27.europe-and-the-alliance
+    c: Bohlen is told that Rusk's questions to Lucet are the U.S. reply to the French aide-mémoire of Apr. 22; no formal reply is ever given.
+    n: '[FRUS 1964–68, XIII, doc. 162](https://history.state.gov/historicaldocuments/frus1964-68v13/d162) (n.4). Made public: FRUS 1964–68, XIII (1995). To check: Telegram 6321 to Paris, June 1, 1966, DEF 4 NATO (cited by FRUS 1964–68, XIII, doc. 162 n.4). See [[cal.1966-05-27.france]]. Names: Bohlen, Rusk, Lucet.'
+    tags: [name:bohlen-charles-e, name:rusk-dean, name:lucet-charles-e]
+  - id: cal.1966-06-01.congo
+    when: June 1
+    date: '1966-06-01'
+    place: washington
+    thread: congo
+    c: 'Harriman to Mobutu, through Léopoldville: show the government''s magnanimity and commute the death sentences.'
+    n: '[FRUS 1964–68, XXIII, doc. 471](https://history.state.gov/historicaldocuments/frus1964-68v23/d471) (n.2, telegram 1266 to Léopoldville). Made public: FRUS 1964–68, XXIII (2013). To check: telegram 1266 to Léopoldville, June 1, 1966, POL 23–9 THE CONGO (cited by FRUS 1964–68, XXIII, doc. 471 n.2). Names: Harriman, Mobutu. Check: the place.'
+    tags: [name:harriman-w-averell, name:mobutu-joseph-d]
   - id: cal.1966-06-02.space
     when: June 2
     date: '1966-06-02'
@@ -941,6 +960,33 @@ entries:
     c: 'De Gaulle''s draft notes on French troops in Germany and American forces in France: with Germany, more precise additions to the 1954 agreement, negotiated by Beaumarchais and an officer; with Lemnitzer, wartime liaison and automatic exchange of information, by Ailleret and a diplomat; the Americans to leave, with mutual facilities in peace and war, negotiated by the Foreign Ministry with an officer, with all the allies.'
     n: '[[w.gaulle-lettres-notes-et-carnets-2]], June 2, 1966, draft notes on French troops in Germany and American troops in France, with editor''s notes 57–59. Names: de Gaulle, Beaumarchais, Lemnitzer, Ailleret. Check: the place.'
     tags: [name:de-gaulle-charles, name:beaumarchais-jacques-de, name:lemnitzer-lyman-l, name:charles-ailleret]
+  - id: cal.1966-06-02.vietnam-air-war-3
+    when: June 2
+    date: '1966-06-02'
+    place: london
+    thread: vietnam-air-war
+    also: [britain]
+    c: Bruce reports that Wilson is anxious for a personal meeting with Johnson, to be held considerably before any bombing raids.
+    n: '[FRUS 1964–68, XII, doc. 259](https://history.state.gov/historicaldocuments/frus1964-68v12/d259) (n.6, London telegram 5767). Made public: FRUS 1964–68, XII (2001). To check: telegram 5767 from London, June 2, 1966, RG 59, Central Files 1964–66, POL 7 UK (cited by FRUS 1964–68, XII, doc. 259 n.6). See [[cal.1966-05-24.vietnam-air-war-3]]. Names: Bruce, Wilson, Johnson.'
+    tags: [name:bruce-david-k-e, name:wilson-harold, name:johnson-lyndon-b]
+  - id: cal.1966-06-02.congo
+    when: June 2
+    date: '1966-06-02'
+    place: leopoldville
+    thread: congo
+    follows:
+      - cal.1966-06-01.congo
+    c: Blake gives Harriman's plea to Bomboko in Mobutu's presence; Bomboko telephones that it was weighed very seriously but the sentences cannot be commuted.{2} Kimba, Anany, Mahamba and Bamba are hanged in public.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[FRUS 1964–68, XXIII, doc. 471](https://history.state.gov/historicaldocuments/frus1964-68v23/d471) (n.2, Léopoldville telegrams 2292 and 2293; the hanging). Made public (the plea and the refusal): FRUS 1964–68, XXIII (2013). To check: telegrams 2292 and 2293 from Léopoldville, June 2, 1966, POL 29 THE CONGO (cited by FRUS 1964–68, XXIII, doc. 471 n.2). See [[cal.1966-06-01.congo]]. Names: Blake, Harriman, Bomboko, Mobutu, Kimba, Anany, Mahamba, Bamba. Check: the place.'
+    src:
+      c: ec6e9d22
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v23/d471: 2, 3'
+        - 'Made public (the plea and the refusal): 2'
+    tags: [name:blake-robert-o, name:harriman-w-averell, name:bomboko-justin-marie, name:mobutu-joseph-d, name:kimba-evariste, name:anany-jerome, name:mahamba, name:emmanuel-bamba]
   - id: cal.1966-06-03.space
     when: June 3–6
     date: '1966-06-03'
@@ -981,13 +1027,14 @@ entries:
     date: '1966-06-03'
     thread: vietnam-air-war
     also: [britain]
-    c: 'Wilson to Johnson on the oil strikes: the military benefits do not outweigh the political costs; in a declared war "clearly ... necessary and right," but where the aim is a negotiated settlement they "may only increase the difficulty"; British opinion and Western Europe''s "disquiet and criticism" reinforced.'
-    n: '[[w.gibbons-u-s-government-and]], IV, 369–70. To check: Wilson to Johnson, June 3, 1966, cited in Pentagon Papers, Gravel ed., IV, 102 (cited by [[w.gibbons-u-s-government-and]], IV, 369 n.57). Names: Wilson, Johnson.'
+    c: 'Wilson to Johnson on the oil strikes: the military benefits do not outweigh the political costs; in a declared war "clearly ... necessary and right," but where the aim is a negotiated settlement they "may only increase the difficulty"; British opinion and Western Europe''s "disquiet and criticism" reinforced.{1} He thanks Johnson for the briefing and restates his concern at bombing near populated areas.{2}'
+    n: '[FRUS 1964–68, XII, doc. 259](https://history.state.gov/historicaldocuments/frus1964-68v12/d259) (n.6, London telegram 7266). [[w.gibbons-u-s-government-and]], IV, 369–70. To check: Wilson to Johnson, June 3, 1966, cited in Pentagon Papers, Gravel ed., IV, 102 (cited by [[w.gibbons-u-s-government-and]], IV, 369 n.57). Names: Wilson, Johnson.'
     src:
-      c: 94dcc6dd
+      c: c17e40cd
       rows:
-        - 'w.gibbons-u-s-government-and IV, 369–70: all'
-        - 'via w.gibbons-u-s-government-and IV, 369 n.57: all'
+        - 'w.gibbons-u-s-government-and IV, 369–70: 1'
+        - 'via w.gibbons-u-s-government-and IV, 369 n.57: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v12/d259: 2'
     tags: [name:wilson-harold, name:johnson-lyndon-b]
     time_range:
       - 1966-06-03T08:00Z
@@ -1188,6 +1235,26 @@ entries:
     also: [european-community, space]
     c: The British government withdraws from the European center for building space launchers (ELDO).
     n: '[[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, June 3, 1966.'
+  - id: cal.1966-06-03.middle-east
+    when: June 3
+    date: '1966-06-03'
+    place: washington
+    thread: middle-east
+    also: [united-nations]
+    follows:
+      - cal.1966-05-31.middle-east
+    c: 'Rostow to Rusk: the President authorizes Goldberg to explore with the Israeli delegation, tentatively, informally and low-key, a new initiative on the refugee deadlock, not to appear a push into something they will not accept.'
+    n: '[FRUS 1964–68, XVIII, doc. 297](https://history.state.gov/historicaldocuments/frus1964-68v18/d297) (n.3; no record of Goldberg''s approach found). Made public: FRUS 1964–68, XVIII (2000). To check: Rostow to Rusk, June 3, 1966, RG 59, Central Files 1964–66, REF 3 UNRWA (cited by FRUS 1964–68, XVIII, doc. 297 n.3). Names: Rostow, Rusk, Johnson, Goldberg. Check: the place. Check: that Goldberg approached the Israelis.'
+    tags: [name:rostow-walt-w, name:rusk-dean, name:johnson-lyndon-b, name:goldberg-arthur-j]
+  - id: cal.1966-06-03.latin-america-bolivia
+    when: June 3
+    date: '1966-06-03'
+    place: washington
+    thread: latin-america-bolivia
+    also: [intelligence]
+    c: 'Williams to Morris on Henderson''s letter: the strategy was approved months ago and confirmed lately in a 303 Committee paper; puzzling that thirty days before the elections Henderson asks Gordon to approve it.'
+    n: '[FRUS 1964–68, XXXI, doc. 159](https://history.state.gov/historicaldocuments/frus1964-68v31/d159) (n.2). Made public: FRUS 1964–68, XXXI (2004). To check: Williams to Morris, June 3, 1966; the 303 Committee paper (cited by FRUS 1964–68, XXXI, doc. 159 n.2). Names: Williams, Morris, Henderson, Gordon. Check: the place. Morris directed, and Williams was deputy director of, the Office of Bolivian-Chilean Affairs.'
+    tags: [name:williams-william-l-s, name:morris-patrick-f, name:henderson-douglas, name:gordon-lincoln]
   - id: cal.1966-06-04.africa
     when: June 4–9
     date: '1966-06-04'
@@ -1386,6 +1453,14 @@ entries:
     c: Tao Zhu 陶鑄, named standing secretary of the Secretariat on May 23, arrives in Peking.
     n: '[[w.zhisui-private-life-of-chairman]], 647 (the note to p. 466: by other sources, not named). [[w.zhisui-mao-zedong-siren-yisheng]], 457 n.2 (其他資料來源則指出，陶於六月四日抵達北京). Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). See [[cal.1966-05-23.china-leadership-2]]. Names: Tao Zhu. Check: the day; the note does not name its sources, and the calendar has Tao in Peking by June 6, when Deng Xiaoping presides at the Secretariat after his arrival. Check: where he comes from; the note does not say.'
     tags: [polity:prc, vis:only:prc, name:tao-zhu, a:place:peking]
+  - id: cal.1966-06-04.laos
+    when: June 4
+    date: '1966-06-04'
+    place: vientiane
+    thread: laos
+    c: Ma returns to Vientiane; acting Prime Minister Leuam, at Sullivan's urging, orders him to his new post. Sullivan asks whether the U.S. would train and teach Ma abroad.
+    n: '[FRUS 1964–68, XXVIII, doc. 233](https://history.state.gov/historicaldocuments/frus1964-68v28/d233) (n.4). Made public: FRUS 1964–68, XXVIII (1998). To check: Telegram 1284 from Vientiane, June 4, 1966, DEF 6-3 LAOS (cited by FRUS 1964–68, XXVIII, doc. 233 n.4). See [[cal.1966-05-15.laos]]. Names: Thao Ma, Leuam Insisiengmay, Sullivan.'
+    tags: [name:ma-thao, name:leuam-insisiengmay, name:sullivan-william-h]
   - id: cal.1966-06-05.vietnam
     when: June 5
     date: '1966-06-05'
@@ -1607,6 +1682,13 @@ entries:
     c: 'Peking 北京. The *Renmin ribao* 《人民日报》 prints "Zuo wuchan jieji gemingpai, haishi zuo zichan jieji baohuangpai?" 做无产阶级革命派，还是做资产阶级保皇派？ ("Be proletarian revolutionaries, or bourgeois royalists?"), calling on the masses in culture and education to rise and fight the bourgeois "royalists." The nianpu: after it some young students in many places rise to "rebel."'
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1954.'
     tags: [polity:prc, a:place:peking]
+  - id: cal.1966-06-05.turkey
+    when: June 5
+    date: '1966-06-05'
+    thread: turkey
+    c: Election day for Turkey's Senate, Çağlayangil standing again; he expects then to attend the NATO ministerial meeting at Brussels.
+    n: '[FRUS 1964–68, XVI, doc. 232](https://history.state.gov/historicaldocuments/frus1964-68v16/d232) (the Embassy, May 14). Made public: FRUS 1964–68, XVI (2000). See [[cal.1966-05-14.cyprus]]. Names: Çağlayangil. Check: that the election was held June 5.'
+    tags: [name:caglayangil-ihsan-sabri, ok:fields-place]
   - id: cal.1966-06-06.mississippi
     when: June 6
     date: '1966-06-06'
@@ -2053,6 +2135,15 @@ entries:
     c: 'De Gaulle under the cupola of the Institute for the tricentenary of the Academy of Sciences, the other Academies present: France''s gratitude, trust and hope for a body whose sciences now govern men''s lives.'
     n: '[[w.gaulle-discours-et-messages-5]], June 6, 1966, at the Institut de France. Addressed to Maurice Roy, presiding (n.61). Names: de Gaulle, Maurice Roy.'
     tags: [name:de-gaulle-charles, name:maurice-roy]
+  - id: cal.1966-06-06.cyprus
+    when: June 6
+    date: '1966-06-06'
+    place: washington
+    thread: cyprus
+    also: [turkey]
+    c: The final text of the reply, endorsed by Nicosia, London and USUN and Athens (June 1) and Ankara (June 3), goes to Rusk at Brussels for delivery to Foreign Minister Caglayangil.
+    n: '[FRUS 1964–68, XVI, doc. 233](https://history.state.gov/historicaldocuments/frus1964-68v16/d233) (n.3, Tosec 97). Made public: FRUS 1964–68, XVI (2000). To check: Tosec 97, June 6, 1966 (cited by FRUS 1964–68, XVI, doc. 233 n.3). See [[cal.1966-05-31.cyprus]]. Names: Rusk, Caglayangil. Check: the place. Check: that Rusk delivered it.'
+    tags: [name:rusk-dean, name:caglayangil-ihsan-sabri]
   - id: cal.1966-06-07.elections-1966
     when: June 7
     date: '1966-06-07'
@@ -2864,14 +2955,31 @@ entries:
       rows:
         - 'w.pu-weihua-zalan-jiu-shijie 157: all'
     tags: [polity:prc, a:place:peking]
+  - id: cal.1966-06-08.laos
+    when: June 8
+    date: '1966-06-08'
+    place: washington
+    thread: laos
+    follows:
+      - cal.1966-06-04.laos
+    c: State answers that training Ma is possible, but fears a long absence from Laos would end his career.
+    n: '[FRUS 1964–68, XXVIII, doc. 233](https://history.state.gov/historicaldocuments/frus1964-68v28/d233) (n.4). Made public: FRUS 1964–68, XXVIII (1998). To check: Telegram 786 to Vientiane, June 8, 1966, DEF 6-3 LAOS (cited by FRUS 1964–68, XXVIII, doc. 233 n.4). See [[cal.1966-06-04.laos]]. Names: Thao Ma.'
+    tags: [name:ma-thao]
   - id: cal.1966-06-09.testing
     when: June 9–10
     date: '1966-06-09'
     place: washington
     thread: testing
     also: [china, india]
-    c: 'The NSC on India and the bomb, June 9, China''s third test the spur. NSAM 351, June 10: Rusk, with McNamara and Foster, to study how far to use economic leverage against an Indian weapon, what arms control agreements might do, and how far to meet India''s security fears.'
-    n: 'FRUS 1964–68, XXV, docs. [346](https://history.state.gov/historicaldocuments/frus1964-68v25/d346), [347](https://history.state.gov/historicaldocuments/frus1964-68v25/d347). Made public: FRUS 1964–68, XXV (2000). See [[cal.1966-05-17.testing]]. Names: Rusk, Foster, McNamara.'
+    follows:
+      - cal.1966-05-25.transition-and-staff-nsc
+    c: 'The NSC on India and the bomb, June 9, China''s third test the spur. NSAM 351, June 10: Rusk, with McNamara and Foster, to study how far to use economic leverage against an Indian weapon, what arms control agreements might do, and how far to meet India''s security fears.{1} At its opening Johnson calls it the first of a series of NSC meetings on complex problems needing careful exploration before they come to him for decision.{2}'
+    n: '[FRUS 1964–68, XXXIII, doc. 170](https://history.state.gov/historicaldocuments/frus1964-68v33/d170) (n.3). FRUS 1964–68, XXV, docs. [346](https://history.state.gov/historicaldocuments/frus1964-68v25/d346), [347](https://history.state.gov/historicaldocuments/frus1964-68v25/d347). Made public: FRUS 1964–68, XXV (2000). The order: after [[cal.1966-05-25.transition-and-staff-nsc]], the meeting on India the memorandum of May 25 proposed, held June 9 ([FRUS 1964–68, XXXIII, doc. 170](https://history.state.gov/historicaldocuments/frus1964-68v33/d170), n.3). See [[cal.1966-05-17.testing]]. Names: Rusk, Foster, McNamara.'
+    src:
+      c: 3e82df44
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v25/d346: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v33/d170: 2'
     tags: [name:rusk-dean, name:mcnamara-robert-s, name:foster-william-c, name:johnson-lyndon-b, a:polity:in, a:polity:prc]
   - id: cal.1966-06-09.opinion
     when: June 9
@@ -2917,7 +3025,7 @@ entries:
     thread: laos
     also: [vietnam-operations]
     c: 'The Joint Chiefs authorize American forces near the Laotian border, in emergencies, to take counteraction "in the exercise of the right of self-defense" against attack from across it: artillery, air strikes, maneuver into Laos while engaged; villages not to be attacked unless fired from.'
-    n: '[[w.cosmas-joint-chiefs-of-staff-2012]], 477. See [[cal.1965-11-21.vietnam-operations]].'
+    n: '[FRUS 1964–68, XXVIII, doc. 234](https://history.state.gov/historicaldocuments/frus1964-68v28/d234) (n.3: promulgated in JCS telegram 4007 to CINCPAC). [[w.cosmas-joint-chiefs-of-staff-2012]], 477. See [[cal.1965-11-21.vietnam-operations]].'
     src:
       c: 92d82b9d
       rows:
@@ -4073,6 +4181,14 @@ entries:
     c: 'De Gaulle to Jacques Fauvet, director of *Le Monde*, on his history of the French Communist Party: much to learn and to think on, the drama going on; reserving judgment on some conclusions, he read it with keen interest.'
     n: '[[w.gaulle-lettres-notes-et-carnets-2]], June 13, 1966, to Jacques Fauvet. Names: de Gaulle, Fauvet.'
     tags: [name:de-gaulle-charles, name:fauvet-jacques]
+  - id: cal.1966-06-13.middle-east-south-arabia
+    when: June 13
+    date: '1966-06-13'
+    place: washington
+    thread: middle-east-south-arabia
+    c: 'State sends press guidance on a newspaper report that the South Arabian Federation would ask a U.S. security guarantee: no request received; Kennedy''s May 8, 1963 words against force in the Near East; hope for a broadly based government at independence in 1968.'
+    n: '[FRUS 1964–68, XXI, doc. 72](https://history.state.gov/historicaldocuments/frus1964-68v21/d72) (n.3). Made public: FRUS 1964–68, XXI (2000). To check: Circular telegram 2452, June 13, 1966, POL 19 ADEN (cited by FRUS 1964–68, XXI, doc. 72 n.3). See [[cal.1966-05-17.middle-east-south-arabia]]. Names: Kennedy. Check: the report''s paper and day.'
+    tags: [name:kennedy-john-f]
   - id: cal.1966-06-14.opinion
     when: June 14
     date: '1966-06-14'
@@ -4372,6 +4488,26 @@ entries:
     also: [trade]
     c: The Six agree on the Kennedy Round tariff reductions.
     n: '[[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, June 14, 1966.'
+  - id: cal.1966-06-14.china
+    when: June 14
+    date: '1966-06-14'
+    place: washington
+    thread: china
+    also: [united-nations, taiwan]
+    follows:
+      - cal.1966-05-24.china
+    c: 'Sisco to Rusk: from the May 24 meeting came a call for a presidential instruction to McConaughy, named ambassador to Taipei early in May and not yet confirmed, to raise the question on arriving, a softening up before Rusk''s talks in Taipei in July.'
+    n: '[FRUS 1964–68, XXX, doc. 154](https://history.state.gov/historicaldocuments/frus1964-68v30/d154). Made public: FRUS 1964–68, XXX (1998). To check: Sisco to Rusk, June 14, 1966, UN 6 CHICOM (cited by FRUS 1964–68, XXX, doc. 154). Names: Sisco, Rusk, McConaughy. Check: the place. Check: the day in May McConaughy was nominated.'
+    tags: [name:sisco-joseph-j, name:rusk-dean, name:mcconaughy-walter-p-jr]
+  - id: cal.1966-06-14.israel
+    when: June 14
+    date: '1966-06-14'
+    place: washington
+    thread: israel
+    also: [middle-east-dimona]
+    c: 'Rostow, briefing Johnson: the debate is between "the desalters and the disarmers"; ask, "If there is no other way, how much is the Israeli project worth to us?"'
+    n: '[FRUS 1964–68, XXXIV, doc. 149](https://history.state.gov/historicaldocuments/frus1964-68v34/d149). Made public: FRUS 1964–68, XXXIV (1999). To check: Rostow''s briefing paper, June 14, 1966, National Security File, Subject File, Desalting Projects, Vol. I (cited by FRUS 1964–68, XXXIV, doc. 149). Names: Rostow, Johnson. Check: the place.'
+    tags: [name:rostow-walt-w, name:johnson-lyndon-b]
   - id: cal.1966-06-15.medicare
     when: June 15
     date: '1966-06-15'
@@ -4543,6 +4679,14 @@ entries:
       rows:
         - 'w.pu-weihua-zalan-jiu-shijie 120: all'
     tags: [polity:prc, vis:only:prc, ok:fields-place]
+  - id: cal.1966-06-15.israel
+    when: June 15
+    date: '1966-06-15'
+    thread: israel
+    also: [middle-east-dimona]
+    c: Johnson calls his key staff to discuss, among other things, a high-level water-projects coordinator. By Saunders' account, he asks Rostow how far the U.S. is committed to the Israelis on the project; told apparently to no specific line, he asks for research into the commitment, "and then 'tell me what I ought to do.'"
+    n: '[FRUS 1964–68, XXXIV, doc. 149](https://history.state.gov/historicaldocuments/frus1964-68v34/d149) (no official record; Saunders'' memorandum of Aug. 10, which misdates the meeting June 22). Made public: FRUS 1964–68, XXXIV (1999). To check: Saunders, memorandum for the record, Aug. 10, 1966 (cited by FRUS 1964–68, XXXIV, doc. 149). Names: Johnson, Saunders, Rostow.'
+    tags: [name:johnson-lyndon-b, name:saunders-harold-h, name:rostow-walt-w]
   - id: cal.1966-06-16.mississippi
     when: June 16
     date: '1966-06-16'
@@ -4941,6 +5085,23 @@ entries:
     c: 'De Gaulle to Erhard: he has had his letter on the eve of the Soviet visit, on de Gaulle''s words at Verdun. Germany has nothing to fear from Moscow; only a rapprochement of the two halves of Europe can bring a solution of the German problem, which will be at the center of his talks, and he will report. France, out of the allied command, will keep forces in Germany as Bonn wishes; talks on their status and cooperation open; they meet at Bonn next month.'
     n: '[[w.gaulle-lettres-notes-et-carnets-2]], June 16, 1966, to Ludwig Erhard. Names: de Gaulle, Erhard. Check: the place.'
     tags: [name:de-gaulle-charles, name:erhard-ludwig]
+  - id: cal.1966-06-16.space
+    when: June 16
+    date: '1966-06-16'
+    thread: space
+    also: [soviet-union-space, united-nations]
+    c: Morozov, Soviet deputy representative at the UN, sends U Thant a Soviet draft treaty of principles for states' activities in exploring and using outer space, the moon and other celestial bodies, for the General Assembly.
+    n: '[FRUS 1964–68, XI, doc. 127](https://history.state.gov/historicaldocuments/frus1964-68v11/d127) (editorial note). To check: *Documents on Disarmament*, 1966, 347–50 (cited by FRUS 1964–68, XI, doc. 127). See [[cal.1966-05-07.space]]. Names: Morozov, U Thant.'
+    tags: [name:morozov-platon-dmitrievich, name:u-thant]
+  - id: cal.1966-06-16.space-2
+    when: June 16
+    date: '1966-06-16'
+    place: new-york-city
+    thread: space
+    also: [united-nations]
+    c: 'Goldberg to Waldheim: the U.S. outline and a draft treaty on the exploration of the moon and other celestial bodies, asking that the Legal Subcommittee of the Outer Space Committee meet July 12; the other members later agree.'
+    n: '[FRUS 1964–68, XI, doc. 127](https://history.state.gov/historicaldocuments/frus1964-68v11/d127) (editorial note). To check: *Documents on Disarmament*, 1966, 350–55 (cited by FRUS 1964–68, XI, doc. 127). See [[cal.1966-05-07.space]]. Names: Goldberg, Waldheim. Check: the place. Check: that the Subcommittee met July 12.'
+    tags: [name:goldberg-arthur-j, name:waldheim-kurt]
   - id: cal.1966-06-17.vietnam-2
     when: June 17
     date: '1966-06-17'
@@ -6366,6 +6527,13 @@ entries:
       rows:
         - 'w.gaulle-discours-et-messages-5 June 20, 1966, at the Kremlin: 2'
     tags: [name:de-gaulle-charles, name:podgorny-nikolai-v]
+  - id: cal.1966-06-20.saudi-arabia
+    when: June 20
+    date: '1966-06-20'
+    thread: saudi-arabia
+    c: King Faisal's visit to the United States, planned to begin; he may well raise the arms purchases.
+    n: '[FRUS 1964–68, XXI, doc. 268](https://history.state.gov/historicaldocuments/frus1964-68v21/d268) (paragraph 1). Made public: FRUS 1964–68, XXI (2000). Check: that it took place as announced. Names: Faisal.'
+    tags: [name:faisal-ibn-abd-al-aziz-al-saud]
   - id: cal.1966-06-21.mississippi
     when: June 21
     date: '1966-06-21'
@@ -8272,6 +8440,15 @@ entries:
       rows:
         - 'w.gaulle-discours-et-messages-5 June 27, 1966, at Leningrad: 2'
     tags: [name:de-gaulle-charles, name:v-y-isayev]
+  - id: cal.1966-06-27.space
+    when: June 27
+    date: '1966-06-27'
+    place: washington
+    thread: space
+    also: [united-nations, congress]
+    c: 'Goldberg briefs Senate Foreign Relations: the draft treaty has no military or security considerations; Symington, for Armed Services, and Anderson back it.'
+    n: '[FRUS 1964–68, XI, doc. 128](https://history.state.gov/historicaldocuments/frus1964-68v11/d128) n.1. Made public: FRUS 1964–68, XI (1997). See [[cal.1966-05-07.space]]. Names: Goldberg, Symington, Anderson.'
+    tags: [name:goldberg-arthur-j, name:symington-william-s, name:anderson-clinton-p]
   - id: cal.1966-06-28.latin-america
     when: June 28–29
     date: '1966-06-28'
@@ -8749,6 +8926,18 @@ entries:
       rows:
         - 'w.gaulle-discours-et-messages-5 June 28, 1966, at Volgograd: 2'
     tags: [name:de-gaulle-charles, name:korolev]
+  - id: cal.1966-06-28.space
+    when: June 28
+    date: '1966-06-28'
+    time: 1966-06-28T21:21Z
+    thread: space
+    also: [united-nations, soviet-union-space]
+    follows:
+      - cal.1966-06-27.space
+    c: 'Goldberg to Johnson by telephone, 5:21 p.m., before leaving for Geneva: the U.S. draft very like the Soviet one, which took the points of Johnson''s statement; an agreement should be possible. Johnson: "good," "sure."'
+    n: '[FRUS 1964–68, XI, doc. 128](https://history.state.gov/historicaldocuments/frus1964-68v11/d128) n.1. Made public: FRUS 1964–68, XI (1997). To check: Johnson Library, Recording of Telephone Conversation between Johnson and Goldberg, June 28, 1966, Tape F66.17, Side B (cited by FRUS 1964–68, XI, doc. 128 n.1). See [[cal.1966-06-27.space]]. Names: Goldberg, Johnson.'
+    tags: [name:goldberg-arthur-j, name:johnson-lyndon-b, ok:fields-place]
+    time_zone: America/New_York
   - id: cal.1966-06-29.vietnam
     when: June 29–30
     date: '1966-06-29'

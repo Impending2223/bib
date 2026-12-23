@@ -4116,6 +4116,104 @@ Undated in the book, for another source:
 ### Dates and facts not settled
 - The day of Gromyko's speech at the Twenty-third Congress: `cal.1966-04.soviet-union`.
 - The day C. K. Yen was elected Vice President: `cal.1966.taiwan`.
+
+## FRUS Apr. 27-30, 1966 (frus-1966-04-4, Sonnet and Haiku readers, merged Dec. 23, 2026)
+
+### Sources not reached
+
+- The unprinted records behind "To check:" on this list's entries, with their rows in the witness registry.
+- FRUS 1964-68, VIII, doc. 87 (the memorandum "Tax on Tourist Travel", date not given by doc. 92), and Humphrey to Fowler, Apr. 19, 1966 (not found by FRUS; perhaps Fowler Papers, Box 46): `cal.1966-04-29.economy`.
+- X, doc. 99 (the August 1965 anti-submarine report): `cal.1966-04-28.defense`.
+- XXIX, pt. 2, doc. 67 (Reischauer to Rusk, three pages not declassified): `cal.1966-04-27.japan`.
+- XXV, doc. 326 n.2 (Rostow's memorandum of Apr. 26 on the Apr. 25 meeting), to settle whether `cal.1966-04-26.south-asia` is `cal.1966-04-25.pakistan-2`.
+
+### Dates and facts not settled
+
+- The day of the Arab defense ministers' meeting in Cairo (before May 13) and whether Nasser gave the May Day speech: `cal.1966-04-29.israel`.
+- The day of the Ottawa consultations (May 16 or 17): `cal.1966-04-27.united-nations-3`, `cal.1966-04-28.united-nations`.
+- The day of 303 Committee reference B (Document 157): `cal.1966-04-30.latin-america-dominican-republic`.
+
+## FRUS May 1-5, 1966 (frus-1966-05-1, Sonnet and Haiku readers, merged Dec. 23, 2026)
+
+### Sources not reached
+
+- The unprinted records behind "To check:" on this list's entries, with their rows in the witness registry.
+- The text of Nasser's May Day speech (and its place; the Cairo press, FBIS), XXI, docs. 266 and 401: `cal.1966-05-01.middle-east-yemen`.
+- The body of NIE 60-66 (XXIV, doc. 1, not printed): `cal.1966-05-05.africa`.
+- The dates of the Kuwaiti foreign minister's visits to Saudi Arabia and the UAR, and of the Saudi defense minister's visit to the U.S. (XXI, doc. 400): `cal.1966-04-30.saudi-arabia`.
+- The Pope's English account of the Gromyko talk (XII, doc. 304 n.2: not found): `cal.1966-04-27.soviet-union`.
+
+### Dates and facts not settled
+
+- Whether Barnes or Adams saw Prime Minister Tell on May 1 (XVIII, doc. 287 n.2 against para. 2; telegram 665 from Amman): `cal.1966-05-01.jordan`.
+- Adams's full name and Sir Roderick's surname (XVIII, doc. 287): `cal.1966-05-02.jordan-2`, `cal.1966-05-02.jordan-4`.
+- The days of the military survey team's visit to Iran (XXII, doc. 133 n.3; the Komer Files): `cal.1966-03-22.middle-east-iran-arms`.
+- The OAS committee's days at Panama (XXXI, doc. 39; the *Bulletin*): `cal.1966-02.latin-america`.
+- Whether the Fisher letter to Kosygin was sent (XI, doc. 126): `cal.1966-05-02.testing-missile-talks`.
+
+## FRUS reading list 1966-05-2 (frus-1966-05-2, merged Dec. 23, 2026)
+
+### Sources not reached
+
+- FRUS 1964–68, XXXII, doc. 172 (the 303 proposal on Balaguer), not in the reading that cites it: `cal.1966-05-05.latin-america-dominican-republic`.
+- The sentence on Cuba omitted from the 303 Committee minutes (FRUS 1964–68, XXXII, doc. 173); to be found in the Johnson Library record of the committee.
+- Madame Chiang's efforts in the United States (FRUS 1964–68, XXX, doc. 146), undated in the cable; FCT 9218 and 9219, "not found".
+- The Hamilton–Bator report (FRUS 1964–68, XXXIII, doc. 75), referred to in doc. 74: not read.
+- The covering memorandum under which Helms sent the CIA paper of FRUS 1964–68, IV, doc. 132: not in the copy.
+
+### Dates and facts not settled
+
+- Whether the 303 Committee met May 5 or May 9 (FRUS 1964–68, XXXII, doc. 173: the minutes' "held on May 9" against their date): `cal.1966-05-05.latin-america-dominican-republic`.
+- Whether the Pakistani ambassador "Ahmed" is Ghulam Ahmed, and AID's Bill Hall is William O. Hall: `cal.1966-05-07.pakistan`, `cal.1966-05-09.civil-rights-the-executive`.
+
+## FRUS reading list 1966-05-3 (frus-1966-05-3, merged Dec. 23, 2026)
+
+### Sources not reached
+
+- Johnson's "second Presidential letter" to Turkey's prime minister (FRUS 1964–68, XVI, doc. 232 n.4: not found), its date and text: `cal.1966-05-14.cyprus`.
+- Turkey's aide-mémoire on Cyprus to the U.S. and Britain, and Britain's reply (FRUS 1964–68, XVI, docs. 230, 232): `cal.1966-05-14.cyprus`. Thant's four-power guarantee proposal (XVI, doc. 220 n.2).
+- The German note to France on French troops (*American Foreign Policy: Current Documents, 1966*, 340–342): `cal.1966-05-13.europe-and-the-alliance-5`.
+- McCoy, *The Politics of Heroin*, 293–294, and Stevenson, *The End of Nowhere*, 219, on Ma's removal: `cal.1966-05-14.laos`.
+- Church's report to Johnson of May 19 (Johnson Library; XIII, doc. 163 n.3): `cal.1966-05-19.europe-and-the-alliance-2`.
+- The records of McNaughton's and Yarmolinsky's talks with Blair (I-23466/66) and telegram 2122 to Manila (XXVI, doc. 331 n.2): `cal.1966-05-12.philippines-2`, `cal.1966-05-13.philippines`.
+
+### Dates and facts not settled
+
+- Which Senator Long agreed to serve on the veterans commission panel (XXVI, doc. 331): `cal.1966-05-12.philippines`.
+- General Peterson's first name: `cal.1966-02.middle-east-iran-arms`.
+- The hour Johnson saw Meyer on May 13: noon (Critchfield) or 1 p.m. (the Diary): `cal.1966-05-13.middle-east-iran-arms`.
+- The day of Pearson's statement on China, "the other day" (XXX, doc. 149): `cal.1966-05-14.canada`.
+
+## FRUS reading list 1966-05-4 (frus-1966-05-4, merged Dec. 23, 2026)
+
+### Sources not reached
+
+- The Hitch Committee's report to Rusk (FRUS 1964–68, XXXIII, doc. 99, not in the list): `cal.1966-05-23.transition-and-staff`.
+- The British aide-mémoire of Thomson's Washington visit (XIII, doc. 168): `cal.1966-05-23.europe-and-the-alliance`.
+- Acheson's memorandum (XIII, doc. 163): `cal.1966-05-18.europe-and-the-alliance-2`.
+- The justification of the Iran sale, not printed (XXII, doc. 141 n.2): `cal.1966-05-21.middle-east-iran-arms-2`.
+- The text of Zhou's four points (*American Foreign Policy: Current Documents, 1966*, 666; XXX, doc. 153 n.2): `cal.1966-04-10.china-leadership-4`.
+- *Renmin ribao*, Mar. 29 and Apr. 6, 1966, as State quotes them (XXX, doc. 153): `cal.1966-03-29.china`, `cal.1966-04-06.china`.
+- The Thompson–Dobrynin memoranda on the other subjects (S/AL Files, Lot 67 D 2; XIV, doc. 160 n.1): `cal.1966-05-19.soviet-union`.
+
+## FRUS reading list 1966-05-5 (frus-1966-05-5, merged Dec. 23, 2026)
+
+### Sources not reached
+
+- Feldman's reports of April 1964 (FRUS 1964–68, XVIII, docs. 36 and 37): `cal.1964-04.israel`.
+- Tehran telegram 1594, May 25, the detailed annual review (XXII, doc. 145 n.3): `cal.1966-05-24.middle-east-iran-arms`.
+- Barbour's memorandum, airgram A-1000, May 27 (XVIII, doc. 293 n.3): `cal.1966-05-24.israel`.
+- Gronouski's record, airgram A-877, May 30, and telegram 2071, May 26 (XXX, doc. 155 nn.2–3): `cal.1966-05-25.china-foreign`.
+- Foster's Geneva cable, Disto 2210, "not found" (XI, doc. 131 n.2): `cal.1966-05-25.testing-npt`.
+- Telegram 6902 to London, "not found" (XXXIV, doc. 46 n.2): `cal.1966-05-24.space-2`.
+- Johnson's calls of Feb. 25 and Mar. 2 (IX, doc. 49 n.2; tapes 6502.07 and 6603.01; "6502.07" for a 1966 call looks a 1965 number): `cal.1966-02-25.foreign-aid`.
+- Bowles's cable on India and the bomb (XXXIII, doc. 170): `cal.1966-05-25.transition-and-staff-nsc`.
+- The Johnson Daily Diary, May 27 (XXXIII, doc. 171): `cal.1966-05-27.transition-and-staff-nsc`.
+
+### Names and identifications
+
+- "Lora" (PR), "Dean" and "Harding" (Warsaw), "Tasmin": who.
+- XXXI, doc. 481 prints the hour as "20 p.m."; none set: `cal.1966-05-27.latin-america-peru`.
 ## CQ Weekly Report, Feb. 5, 1960 (Sonnet and Haiku readers, merged Dec. 23, 2026)
 - CED, *Paying for Better Public Schools* (Feb. 1, 1960; CQ, 194): not read; `cal.1960-02-01.school-aid`.
 - The National Planning Association study of U.S. and Latin American economic policies (CQ, 210): not read; `cal.1960-01-31.latin-america`.
@@ -4217,3 +4315,13 @@ Undated in the book, for another source:
 ### Dates and facts to settle
 - The date of the Franco-Ethiopian port and railway accord (no. 210, 606 n.2; cal.1960-05-11.somalia).
 - The Somali premier's name at Mogadishu (cal.1960-04-23.somalia).
+## FRUS May 28-31, 1966 (frus-1966-05-6, Sonnet and Haiku readers, merged Dec. 23, 2026)
+- FRUS 1964-68, XXV, doc. 337 (Gandhi's letter Johnson answers): `cal.1966-05-30.india`.
+- FRUS 1964-68, XVI, doc. 232, on the Greek-Turkish talks; XVIII, doc. 291 (Goldberg's refugee proposal): `cal.1966-05-31.cyprus`, `cal.1966-05-31.middle-east`.
+- FRUS 1964-68, XII, doc. 252 (the December meeting Wilson recalls): `cal.1966-05-24.vietnam-air-war-3`.
+- Johnson's remark to the NSC staff on the "hard line" toward Cambodia: no source read gives its day (`cal.1966-05-28.cambodia`).
+- The State memorandum "Downplaying Faisal's Visit", unsigned and undated: `cal.1966-05-30.saudi-arabia`.
+- The 17 paragraphs of XVIII, doc. 295, not printed: `cal.1966-05-28.egypt`.
+- Wiesner's letter to Johnson on linking the two desalting projects (XXXIV, doc. 148): no date given.
+- Goldberg's approach to the Israelis on the refugees: no record found (`cal.1966-06-03.middle-east`).
+- The given names of the Falange's Romero and General Thắng.

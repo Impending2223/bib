@@ -47,9 +47,20 @@ The list was made document by document: heading, text, enclosures, footnotes.
 - FRUS 1964-68, VIII, doc. 330, cited by doc. 318 n.3 as evidence that the trade memorandum went to the President; not in this list.
 - FRUS 1964-68, XVIII, docs. 307-308 (Kamel with Rusk, July 13), XV, doc. 156 (July 7) and XXIV, doc. 163 (July 23 memorandum): in other lists.
 
-### Carrying no date in these documents
-- XV, doc. 161: "the old Chancellor" generating crises of confidence by leaks, statements and maneuvering.
-
 ### To check
 - XXVIII, doc. 246: whether the July 1963 "action plan" for Laos is NSAM 249's (cal.1963-06-25.laos); which city "the city" is (Paksé by the context).
 - XXVI, doc. 336: the Philippine troops "will begin arriving" in September, against cal.1966-08-16.vietnam-force-levels (arrival begins Aug. 16).
+
+## Merger's preparation (Dec. 23, 2026)
+
+Folded into entries of earlier waiting patches (words or a cite; the `add` taken out, its ledger row dropped, links repointed):
+- `cal.1966-08-11.philippines` into `cal.1966-08-11.philippines-5` (08-2); `-2` is now its part. After the merge: its "Check: whether it met" is to be settled by XXVI, doc. 336 (an `edit` with `base:`).
+- `cal.1966-08-12.israel-3` into `cal.1966-08-12.israel` (06-5); `israel-2` is now its part.
+- `cal.1965-11.laos` into `cal.1965-11.laos-2`, `cal.1966-04.laos` into `cal.1966-04.laos-2` (08-1).
+- `cal.1966-07-27.south-africa-2` into `cal.1966-07-27.south-africa` (07-5).
+
+For the merger of 09-5: its `cal.1966-07-15.south-africa-2` (XXIV, doc. 626) tells the unit of `cal.1966-07-15.south-africa` here (doc. 624).
+
+Retagged to held keys; rows of `sources/people.yaml` to take out: `paul-h-kreisberg` (kreisberg-paul-h), `harold-l-t-taswell` (taswell-harold-l-t), `majid-rahnema` (rahnema-majid), `sadruddin-khan` (aga-khan-sadruddin; also tagged in lists/cal/196103.yaml), `david-bendall` (d-v-bendall; also lists/cal/196603.yaml), `admiral-henderson` (henderson-nigel; also lists/cal/196601b.yaml: check it is the same man).
+
+`patch-check` now: 8 errors, all links to entries still in waiting patches (08-2's `philippines-5`, 06-5's `israel`, 07-5's `south-africa`); the `sadruddin-khan` warning goes with that row. The additive ops on `laos-2` wait likewise (08-1). Merge after 06-5, 07-5, 08-1, 08-2 and 05-6 (`transition-and-staff` of May 31).

@@ -122,3 +122,8 @@ The general rule for choosing an entry's threads is `rules/content.md`, C4. Thes
 - `jordan` (under `middle-east`), `latin-america-chile` and `latin-america-brazil`: country threads, made at the merge of frus-1964-01-1 under C4.
 - `latin-america-colombia`: a country thread, wanted by the entries of frus-1961-10-4 (Vichada, Lleras), under C4.
 - `seato`: top level: the Organization itself, its councils, its members' part in it and its economic work. The war stays in the `vietnam` threads, Laos in `laos`.
+- `vatican`: top level: the Pope and the Holy See as a government, its dealings abroad.
+- `sweden`: top level: Sweden's government and its dealings abroad; its mediation with Hanoi (Aspen) stays in `vietnam-diplomacy` with `also: sweden`.
+- `middle-east-gulf`: under `middle-east`: the lower Gulf (Bahrain, Qatar, the Trucial States, Muscat and Oman), their rulers and governments, and Britain's place there; Kuwait keeps `middle-east-kuwait`, Aden and South Arabia `middle-east-south-arabia`.
+- `latin-america-nicaragua`: under `latin-america`: Nicaragua: the Somozas, their opponents and elections, and the United States there.
+- `lebanon`: under `middle-east`: Lebanon's government, economy and dealings abroad.
