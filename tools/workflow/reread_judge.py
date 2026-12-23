@@ -51,10 +51,12 @@ For every act on the list, one line:
 - The list was made by a reader and can err: where the source allows another day than the list's, an entry with that day still tells the act.
 
 For every entry not marked "context", one line:
-{{"entry": "2P3", "act": "yes", "date": "yes", "facts": "partly", "why": "says 50 where the text has 15"}}
+{{"entry": "2P3", "act": "yes", "date": "yes", "facts": "partly", "kind": "figure", "why": "says 50 where the text has 15"}}
 - act: does the source record this act, event, condition, word or sign (yes, partly, no)?
 - date: does the source give this day for it (yes; looser: the source dates it less closely; report: dated by the report, C6; no)?
 - facts: do the source's words support who acted and everything the line says (yes, partly, no)? "other" only where a part of the line plainly rests on a source not in the file and the rest is supported.
+  A wish, plan or condition told as a thing done, a wrong speaker or actor, and a dropped qualifier that changes the sense are faults: "partly", or "no" where the main thing said is wrong. Leaving something out is not a fault here.
+- kind: only where an answer is not yes or report: "done" (a wish, plan or condition told as done), "actor" (a wrong speaker or actor), "qualifier" (dropped or changed), "figure", "date", "other".
 - why: a few words, only where an answer is not yes or report.
 
 For every act a set tells that the list lacks, one line, the act once even if both sets tell it:
