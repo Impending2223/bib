@@ -13,7 +13,7 @@ ops:
       - testing-npt
       - united-nations
       place: austin
-      c: 'Johnson at Austin with McNamara, Katzenbach, Harriman, Lodge, Goldberg and Walt Rostow. Johnson asks McNamara to report on the bombing of the North and the NATO meeting. McNamara on NATO: the 14 met without France and proved they could do substantial business; the Permanent Nuclear Committee set up after a year and half of work, the task to drive it forward fast, as discussed with Brosio and Cleveland; it will reduce German pressure for a hardware solution. Goldberg reports on U.N. matters.'
+      c: 'Johnson at Austin with McNamara, Katzenbach, Harriman, Lodge, Goldberg and Walt Rostow. Johnson asks McNamara to report on the bombing of the North and the NATO meeting. McNamara on NATO: the 14 met without France and proved they could do substantial business; the Permanent Nuclear Committee set up after a year and half of work, the task to drive it forward fast, as discussed with Brosio and Cleveland; it will reduce German pressure for a hardware solution. Goldberg reports on U.N. matters. Also told: Brandt on the hardware issue; the offset; NATO planning; the Space Treaty; non-proliferation; the U.N. session; Rhodesia and South West Africa.'
       n: '[FRUS 1964–68, XIII, doc. 231](https://history.state.gov/historicaldocuments/frus1964-68v13/d231) (Rostow, Dec. 19); [FRUS 1964–68, XXXIII, doc. 407](https://history.state.gov/historicaldocuments/frus1964-68v33/d407) (minutes). The Vietnam discussion is omitted from both printings. Made public: FRUS 1964–68, XIII (1995). Names: Johnson, McNamara, Katzenbach, Harriman, Lodge, Goldberg, Rostow, Brosio, Cleveland.'
       tags:
       - name:johnson-lyndon-b
@@ -166,7 +166,7 @@ ops:
       - 1966-12-17T18:00Z
       - 1966-12-17T21:00Z
       time_zone: Europe/Berlin
-      c: 'McCloy with Brandt and Wehner at Brandt''s office in Bonn, for about three hours: asked to talk about the new government''s direction and to hear their view of U.S. policy toward Germany, McCloy wants Brandt''s conception of foreign policy, having talked with Kiesinger and the new Finance Minister. Brandt expects balance of payments; McCloy calls it important but incidental, far less than the direction of Europe and the U.S. relation to it; the talk of "change" makes it necessary to know what is changing and what it means for the security of the Free World.'
+      c: 'McCloy with Brandt and Wehner at Brandt''s office in Bonn, for about three hours: asked to talk about the new government''s direction and to hear their view of U.S. policy toward Germany, McCloy wants Brandt''s conception of foreign policy, having talked with Kiesinger and the new Finance Minister. Brandt expects balance of payments; McCloy calls it important but incidental, far less than the direction of Europe and the U.S. relation to it; the talk of "change" makes it necessary to know what is changing and what it means for the security of the Free World. Also told: Brandt on reunification, France, Europe, Britain, forces in NATO, U.S. force levels, the budget, U.S. influence, non-proliferation and Strauss; Wehner on France, Erhard, closer ties and a Johnson visit; McCloy on the Bundestag speech, U.S. troops, Paris and the offset.'
       n: '[FRUS 1964–68, XV, doc. 193](https://history.state.gov/historicaldocuments/frus1964-68v15/d193) (McCloy, Dec. 22). An S.P.D. member of the Bundestag, Seydak, also present ("who may only have been a party official"). Brandt''s Berlin office, 7 to 10 P.M. Made public: FRUS 1964–68, XV (1999). Names: McCloy, Brandt, Wehner, Seydak, Kiesinger.'
       tags:
       - name:mccloy-john-j
@@ -209,54 +209,56 @@ ops:
       - name:brandt-willy
       - name:mccloy-john-j
       - name:de-gaulle-charles
+- add-words:
+    id: cal.1966-12-14.west-germany
+    after: end
+    words: 'For an hour, cordially, by Brandt''s account to McCloy. Brandt had felt common policies with France possible on technology, the common market and Europe; de Gaulle now absorbed by East-West, almost without his former anti-American references, entente with the Soviets the major development, Kosygin''s visit and those to come of deep significance. De Gaulle had met Rusk, not unpleasantly by Brandt''s impression. Also told: de Gaulle on the Soviets and renouncing force; relations with the satellites; Austria and East-West.'
+    text: '[FRUS 1964–68, XV, doc. 193](https://history.state.gov/historicaldocuments/frus1964-68v15/d193) (McCloy''s memorandum)'
+- check:
+    id: cal.1966-12-14.west-germany
+    text: 'Check: McCloy''s memorandum of Dec. 17 has Brandt say "day before yesterday" (Dec. 15); de Gaulle''s aide-mémoire dates the reception Dec. 14.'
+- names:
+    id: cal.1966-12-14.west-germany
+    add:
+    - McCloy
+    - Kosygin
+    - Rusk
+    tags:
+    - name:mccloy-john-j
+    - name:kosygin-aleksei
+    - name:rusk-dean
 - add:
     entry:
-      id: cal.1966-12-15.west-germany
-      when: Dec. 15
-      date: '1966-12-15'
+      id: cal.1966-12-14.west-germany-5
+      when: Dec. 14
+      date: '1966-12-14'
       thread: west-germany
       also:
       - france
       - soviet-union
-      c: Brandt, by his account to McCloy, talks an hour with de Gaulle, cordially. Brandt had felt common policies with France possible on technology, the common market and Europe, but finds de Gaulle now absorbed by East-West; unlike before, almost no anti-American references; de Gaulle thinks the major development is entente with the Soviets, Kosygin's visit and those to come of deep significance. He had met Rusk, and Brandt has the impression the meeting was not unpleasant.
-      n: '[FRUS 1964–68, XV, doc. 193](https://history.state.gov/historicaldocuments/frus1964-68v15/d193) (McCloy, Dec. 22). "Day before yesterday", McCloy''s memorandum of Dec. 17. Made public: FRUS 1964–68, XV (1999). Names: Brandt, McCloy, de Gaulle, Kosygin, Rusk.'
-      tags:
-      - name:brandt-willy
-      - name:mccloy-john-j
-      - name:de-gaulle-charles
-      - name:kosygin-aleksei
-      - name:rusk-dean
-- add:
-    entry:
-      id: cal.1966-12-15.west-germany-2
-      when: Dec. 15
-      date: '1966-12-15'
-      thread: west-germany
-      also:
-      - france
-      - soviet-union
-      part_of: cal.1966-12-15.west-germany
+      part_of: cal.1966-12-14.west-germany
       c: 'De Gaulle to Brandt, as Brandt reports: no Soviet threat for now, though not excluded later; U.S. troops in Germany he has no objection to, only not on French soil; the Soviets, preoccupied with China and internal problems, are now open to discussion of trade and culture, not reunification. Brandt contemplates, and de Gaulle urges, a formal agreement renouncing all force in solving the German problem, made to appear a treaty of far-reaching importance, which might normalize relations.'
-      n: '[FRUS 1964–68, XV, doc. 193](https://history.state.gov/historicaldocuments/frus1964-68v15/d193) (McCloy, Dec. 22). Made public: FRUS 1964–68, XV (1999). See [[cal.1966-12-15.west-germany]]. Names: de Gaulle, Brandt, McCloy.'
+      n: '[FRUS 1964–68, XV, doc. 193](https://history.state.gov/historicaldocuments/frus1964-68v15/d193) (McCloy, Dec. 22). Made public: FRUS 1964–68, XV (1999). See [[cal.1966-12-14.west-germany]]. Names: de Gaulle, Brandt, McCloy.'
       tags:
       - name:de-gaulle-charles
       - name:brandt-willy
       - name:mccloy-john-j
+      place: paris
 - add:
     entry:
-      id: cal.1966-12-15.west-germany-3
-      when: Dec. 15
-      date: '1966-12-15'
+      id: cal.1966-12-14.west-germany-6
+      when: Dec. 14
+      date: '1966-12-14'
       thread: west-germany
       also:
       - france
       - poland
       - soviet-union
-      part_of: cal.1966-12-15.west-germany
+      part_of: cal.1966-12-14.west-germany
       follows:
-      - cal.1966-12-15.west-germany-2
+      - cal.1966-12-14.west-germany-5
       c: 'Brandt on the talk with de Gaulle: Germany wishes diplomatic relations with the satellites, Poland proving difficult, in line with Johnson''s Oct. 7 speech, as Couve de Murville was careful to point out. The Oder–Neisse line could not be mentioned, but Kiesinger''s statement had gone as far as possible; the Sudetens might go into the agreement but are already clearly renounced. De Gaulle told Kosygin reunification was a historical necessity, nothing to be done now.'
-      n: '[FRUS 1964–68, XV, doc. 193](https://history.state.gov/historicaldocuments/frus1964-68v15/d193) (McCloy, Dec. 22). Made public: FRUS 1964–68, XV (1999). See [[cal.1966-12-15.west-germany]]. Names: Brandt, de Gaulle, Couve de Murville, Kiesinger, Kosygin, Johnson, McCloy.'
+      n: '[FRUS 1964–68, XV, doc. 193](https://history.state.gov/historicaldocuments/frus1964-68v15/d193) (McCloy, Dec. 22). Made public: FRUS 1964–68, XV (1999). See [[cal.1966-12-14.west-germany]]. Names: Brandt, de Gaulle, Couve de Murville, Kiesinger, Kosygin, Johnson, McCloy.'
       tags:
       - name:brandt-willy
       - name:de-gaulle-charles
@@ -265,6 +267,7 @@ ops:
       - name:kosygin-aleksei
       - name:johnson-lyndon-b
       - name:mccloy-john-j
+      place: paris
 - add:
     entry:
       id: cal.1966-12-17.west-germany-6
@@ -433,13 +436,12 @@ ops:
       follows:
       - cal.1966-12-17.west-germany-13
       c: 'Wehner, in McCloy''s account: Erhard made a real contribution but could not get good relations with France, Britain or the U.S.; the new government will, having authority Erhard lacked. The S.P.D. had supported Schroeder, the M.L.F. and the Kennedy test ban, then thought U.S. interest had gone once Germany was committed; the new government will be more satisfactory to deal with than the obsequious Hassel and can work on a broader basis; the U.S. view had been too easily accepted.'
-      n: '[FRUS 1964–68, XV, doc. 193](https://history.state.gov/historicaldocuments/frus1964-68v15/d193) (McCloy, Dec. 22). Made public: FRUS 1964–68, XV (1999). See [[cal.1966-12-17.west-germany-3]]. Names: Wehner, McCloy, Erhard, Schroeder, Kennedy, Hassel. Check: the speaker; the memorandum names none for this paragraph, which follows Wehner''s remarks.'
+      n: '[FRUS 1964–68, XV, doc. 193](https://history.state.gov/historicaldocuments/frus1964-68v15/d193) (McCloy, Dec. 22). Made public: FRUS 1964–68, XV (1999). See [[cal.1966-12-17.west-germany-3]]. Names: Wehner, McCloy, Erhard, Schroeder, Hassel. Check: the speaker; the memorandum names none for this paragraph, which follows Wehner''s remarks.'
       tags:
       - name:wehner-herbert
       - name:mccloy-john-j
       - name:erhard-ludwig
       - name:schroder-gerhard
-      - name:kennedy-john-f
       - name:von-hassel-kai-uwe
 - add:
     entry:
@@ -555,24 +557,23 @@ ops:
       - name:mccloy-john-j
       - name:brandt-willy
       - name:erhard-ludwig
-- add:
-    entry:
-      id: cal.1966-12-17.iran
-      when: By Dec. 17
-      date: '1966-12-17'
-      thread: iran
-      place: tehran
-      c: 'Rusk, with William Bundy, on a short visit to Tehran, has three hours with the Shah at dinner, Aram, Alam and Hoveyda there: no thorny issues, no record of grievances, not even the dates of the Shah''s coming visit; the two on almost the same wavelength, the talk all on thwarting communist efforts everywhere, Iran included, with never a mention of "independent policy". Rusk and Bundy come away impressed with the Shah''s dedication and detailed knowledge, down to tons of rice per hectare, few chiefs of state knowing their country and the world as well.'
-      n: '[FRUS 1964–68, XXII, doc. 184](https://history.state.gov/historicaldocuments/frus1964-68v22/d184) (Meyer). The Embassy file''s title dates the visit Dec. 12. Made public: FRUS 1964–68, XXII (1999). Names: Rusk, Bundy, Shah, Aram, Alam, Hoveyda, Meyer. Check: the day; Rusk was in Paris on Dec. 12 (FRUS 1964–68, XV, doc. 193 n.2).'
-      tags:
-      - name:rusk-dean
-      - name:bundy-william
-      - name:pahlavi-mohammed-reza
-      - name:aram-abbas
-      - name:alam-assadollah
-      - name:hoveyda-amir-abbas
-      - name:meyer-armin-h
-      - ok:fields-time
+- add-words:
+    id: cal.1966-12-12.iran-7
+    after: end
+    words: 'By Meyer, at dinner, Aram, Alam and Hoveyda there: no thorny issues, no record of grievances, not even the dates of the Shah''s coming visit; the two on almost the same wavelength, all on thwarting communist efforts everywhere, Iran included, never a mention of "independent policy".'
+    text: '[FRUS 1964–68, XXII, doc. 184](https://history.state.gov/historicaldocuments/frus1964-68v22/d184) (Meyer to Eliot, Dec. 17)'
+- names:
+    id: cal.1966-12-12.iran-7
+    add:
+    - Meyer
+    - Aram
+    - Alam
+    - Hoveyda
+    tags:
+    - name:meyer-armin-h
+    - name:aram-abbas
+    - name:alam-assadollah
+    - name:hoveyda-amir-abbas
 - add:
     entry:
       id: cal.1966-12-17.iran-2
@@ -583,9 +584,9 @@ ops:
       - soviet-union
       place: tehran
       follows:
-      - cal.1966-12-17.iran
-      c: 'Meyer to Eliot: Rusk''s visit a complete success, more in form than substance. Aram and Alam needed no shoring up, but the dinner dialogue was good to remind Hoveyda, sometimes carried away by street plaudits for palsiness with the Eastern bloc, that Iranian and U.S. policies are in step. The Shah''s welcome belied talk of cooling; Iranians now see détente with the North has not greatly changed the relationship. Problems remain, but after the oil settlement there is a turmoil gap to be prolonged. The Secretary''s impression, with Iran''s progress, should stand the Embassy in good stead.'
-      n: '[FRUS 1964–68, XXII, doc. 184](https://history.state.gov/historicaldocuments/frus1964-68v22/d184). Meyer adds that the Shah prefers not to harangue the Secretary as he does the Secretary''s ambassador. Made public: FRUS 1964–68, XXII (1999). Names: Meyer, Eliot, Rusk, Shah, Aram, Alam, Hoveyda.'
+      - cal.1966-12-12.iran-7
+      c: 'Meyer to Eliot: Rusk''s visit a complete success, more in form than substance. Aram and Alam needed no shoring up, but the dinner dialogue was good to remind Hoveyda, sometimes carried away by street plaudits for palsiness with the Eastern bloc, that Iranian and U.S. policies are in step. The Shah''s welcome belied talk of cooling; Iranians now see détente with the North has not greatly changed the relationship. Problems remain, but after the oil settlement there is a turmoil gap to be prolonged. The Secretary''s impression, with Iran''s progress, should stand the Embassy in good stead. Rusk and William Bundy came away impressed with the Shah''s dedication and detailed knowledge, down to tons of rice per hectare, few chiefs of state knowing their country and the world as well.'
+      n: '[FRUS 1964–68, XXII, doc. 184](https://history.state.gov/historicaldocuments/frus1964-68v22/d184). Meyer adds that the Shah prefers not to harangue the Secretary as he does the Secretary''s ambassador. Made public: FRUS 1964–68, XXII (1999). Names: Meyer, Eliot, Rusk, Shah, Aram, Alam, Hoveyda, Bundy.'
       tags:
       - name:meyer-armin-h
       - name:eliot-theodore-l-jr
@@ -594,6 +595,7 @@ ops:
       - name:aram-abbas
       - name:alam-assadollah
       - name:hoveyda-amir-abbas
+      - name:bundy-william
 - add:
     entry:
       id: cal.1966-12-17.africa
@@ -603,7 +605,7 @@ ops:
       also:
       - foreign-aid
       place: washington
-      c: 'Katzenbach to Johnson: Palmer, designated by Rusk under NSAM 356, has drawn up with State, AID, ten agencies and Rostow''s staff an action program on each of the Korry Report''s forty-two recommendations, agreed alternatives with their own programs where agencies disagreed, many already under way. The strategy: stronger multilateral donor coordination; assistance on key functional sectors and regional bodies; more U.S. private investment; major development aid where best used; a modest annual rise in AID and more IDA; revised AID procedures; a cocoa agreement; arms limitation.'
+      c: 'Katzenbach to Johnson: Palmer, designated by Rusk under NSAM 356, has drawn up with State, AID, ten agencies and Rostow''s staff an action program on each of the Korry Report''s forty-two recommendations, agreed alternatives with their own programs where agencies disagreed, many already under way. The strategy: stronger multilateral donor coordination; assistance on key functional sectors and regional bodies; more U.S. private investment; major development aid where best used; a modest annual rise in AID and more IDA; revised AID procedures; a cocoa agreement; arms limitation. Also told: follow-up and public presentation.'
       n: '[FRUS 1964–68, XXIV, doc. 222](https://history.state.gov/historicaldocuments/frus1964-68v24/d222). Made public: FRUS 1964–68, XXIV (1999). See [[cal.1966-10-05.africa]]. Names: Katzenbach, Johnson, Palmer, Rusk, Rostow, Korry. Check: Katzenbach says Johnson approved the report in principle last August; NSAM 356 is Oct. 5.'
       tags:
       - name:katzenbach-nicholas
@@ -631,23 +633,24 @@ ops:
       - name:korry-edward-m
 - add:
     entry:
-      id: cal.1966-12-15.west-germany-4
-      when: Dec. 15
-      date: '1966-12-15'
+      id: cal.1966-12-14.west-germany-7
+      when: Dec. 14
+      date: '1966-12-14'
       thread: west-germany
       also:
       - france
       - austria
       - soviet-union
-      part_of: cal.1966-12-15.west-germany
+      part_of: cal.1966-12-14.west-germany
       follows:
-      - cal.1966-12-15.west-germany-3
+      - cal.1966-12-14.west-germany-6
       c: 'De Gaulle, Brandt tells McCloy, surprised him by raising a renunciation of an Anschluss with Austria, of interest to no one but perhaps useful toward the Soviets; limited moves can be made, which Germany means to study. He is no longer interested in military matters or strategy: French troops in Germany being on the proper basis, experts can take care of trade and military technology, and "We can deal with the fundamentals", East-West.'
-      n: '[FRUS 1964–68, XV, doc. 193](https://history.state.gov/historicaldocuments/frus1964-68v15/d193) (McCloy, Dec. 22). Made public: FRUS 1964–68, XV (1999). See [[cal.1966-12-15.west-germany]]. Names: de Gaulle, Brandt, McCloy.'
+      n: '[FRUS 1964–68, XV, doc. 193](https://history.state.gov/historicaldocuments/frus1964-68v15/d193) (McCloy, Dec. 22). Made public: FRUS 1964–68, XV (1999). See [[cal.1966-12-14.west-germany]]. Names: de Gaulle, Brandt, McCloy.'
       tags:
       - name:de-gaulle-charles
       - name:brandt-willy
       - name:mccloy-john-j
+      place: paris
 - add:
     entry:
       id: cal.1966-12-17.iraq
@@ -658,7 +661,7 @@ ops:
       - syria
       - oil
       place: baghdad
-      c: 'Strong from Baghdad on the IPC shutdown: Syria moved against IPC after very careful calculation, to strike Eastern [Western?] interests and encourage extremists, claim a leading Arab role, bring Iraq into the radical camp and get more money. The regime may not back down unless Iraq pays an acceptable political price and the Communists cannot buy and market much oil; a successor may be bound too. Kirkuk-in Zala output may stay shut long.'
+      c: 'Strong from Baghdad on the IPC shutdown: Syria moved against IPC after very careful calculation, to strike Eastern [Western?] interests and encourage extremists, claim a leading Arab role, bring Iraq into the radical camp and get more money. The regime may not back down unless Iraq pays an acceptable political price and the Communists cannot buy and market much oil; a successor may be bound too. Kirkuk-in Zala output may stay shut long. Also told: oil revenue; the IPC agreements; the radicals; outside help; advice on IPC.'
       n: '[FRUS 1964–68, XXXIV, doc. 197](https://history.state.gov/historicaldocuments/frus1964-68v34/d197) (Strong). Answering State 102651 of Dec. 14. Made public: FRUS 1964–68, XXXIV (1999). Names: Strong.'
       tags:
       - name:strong-robert-c
@@ -763,7 +766,7 @@ ops:
       also:
       - saudi-arabia
       - oil
-      c: 'Yamani tells Brougham of Aramco that reports of the Consortium–NIOC settlement disturb and embarrass him; others in the Saudi government ask whether Iran is helped at Saudi expense and what he will do. Brougham: OPEC programming gave Iran a strong case; in 1965 Saudi Arabia was the preferred source for extra crude, and with a late European winter early December liftings fell; Saudi Arabia is not losing, only gaining less than hoped.'
+      c: 'Yamani tells Brougham of Aramco that reports of the Consortium–NIOC settlement disturb and embarrass him; others in the Saudi government ask whether Iran is helped at Saudi expense and what he will do. Brougham: OPEC programming gave Iran a strong case; in 1965 Saudi Arabia was the preferred source for extra crude, and with a late European winter early December liftings fell; Saudi Arabia is not losing, only gaining less than hoped. Also told: barter oil; Yamani''s warning.'
       n: '[FRUS 1964–68, XXXIV, doc. 198](https://history.state.gov/historicaldocuments/frus1964-68v34/d198) (Allen, Dec. 19). Brougham used backgrounder sent by Aramco''s parent companies. Made public: FRUS 1964–68, XXXIV (1999). Names: Yamani, Brougham.'
       tags:
       - name:yamani-ahmad-zaki
@@ -839,7 +842,7 @@ ops:
       - comecon
       place: warsaw
       time: 1966-12-19T13:00Z
-      c: 'Gronouski gives Rapacki a full statement of the U.S. position, recapitulating: Lewandowski, having had it in full before going to Hanoi, outlined it on Dec. 1; Lodge confirmed it, subject to interpretation, meaning greater precision in negotiating; Lewandowski proposed, and the U.S. agreed, to meet North Vietnam in Warsaw, and it answered quickly on Dec. 3. War went on meanwhile, bombing, infiltration and Viet Cong terror, and nothing related it to the talks meant to end it, hence the Phase A and B package for early de-escalation. He had first cabled briefly about the meeting set for later that day.'
+      c: 'Gronouski gives Rapacki a full statement of the U.S. position, recapitulating: Lewandowski, having had it in full before going to Hanoi, outlined it on Dec. 1; Lodge confirmed it, subject to interpretation, meaning greater precision in negotiating; Lewandowski proposed, and the U.S. agreed, to meet North Vietnam in Warsaw, and it answered quickly on Dec. 3. War went on meanwhile, bombing, infiltration and Viet Cong terror, and nothing related it to the talks meant to end it, hence the Phase A and B package for early de-escalation. He had first cabled briefly about the meeting set for later that day. Also told: new terms, the bombing targets and Yen Vien; the outburst and the part passed over; the offer of direct talks; Rapacki''s answers, the ICC report and his close.'
       n: '[FRUS 1964–68, IV, doc. 345](https://history.state.gov/historicaldocuments/frus1964-68v04/d345) (the advance text); [FRUS 1964–68, IV, doc. 346](https://history.state.gov/historicaldocuments/frus1964-68v04/d346) (the meeting). The advance text went before the 1400 Dec. 19 meeting; the report is telegram 1513. Made public: FRUS 1964–68, IV (1998). Names: Gronouski, Rapacki, Lewandowski, Lodge.'
       tags:
       - name:gronouski-john-a
@@ -1111,7 +1114,7 @@ ops:
       time: 1966-12-21T17:00Z
       follows:
       - cal.1966-12-20.vietnam-marigold
-      c: Gronouski tells Rapacki he goes to Washington, economic talks the cover, the deputy chief of mission fully briefed to continue. Asked Hanoi's part, Rapacki says the reply Lewandowski brought Lodge, "three sentences" accepting Warsaw talks, the warning after Dec. 3 and the breaking off were Hanoi's decisions; the fear of seeming to press Hanoi was Poland's, borne out by Hanoi; there were other exchanges, and Poles are confident they reflected its view.
+      c: 'Gronouski tells Rapacki he goes to Washington, economic talks the cover, the deputy chief of mission fully briefed to continue. Asked Hanoi''s part, Rapacki says the reply Lewandowski brought Lodge, "three sentences" accepting Warsaw talks, the warning after Dec. 3 and the breaking off were Hanoi''s decisions; the fear of seeming to press Hanoi was Poland''s, borne out by Hanoi; there were other exchanges, and Poles are confident they reflected its view. Also told: Rapacki on the Dec. 3 terms and Hanoi.'
       n: '[FRUS 1964–68, IV, doc. 348](https://history.state.gov/historicaldocuments/frus1964-68v04/d348). At 1800. Made public: FRUS 1964–68, IV (1998). Names: Gronouski, Rapacki, Lewandowski, Lodge.'
       tags:
       - name:gronouski-john-a
@@ -1165,7 +1168,7 @@ ops:
       - japan
       place: geneva
       time: 1966-12-19T18:07Z
-      c: 'Geneva: Aoki, back from consultations, gives, uninstructed, Tokyo''s views on the offers. Sato: the round at its eleventh hour, aim at a fair agreement. Agriculture cannot see why the U.S. has not assessed Japan''s cereals offer, hard to keep up given the poor EEC offer. MITI is very disturbed that the Nov. 30 U.S. modification list hits Japan more than the EEC, the U.S. not buying Japan''s view that zero bindings have value; textiles, where Japan has cooperated, are hit too. Aoki urged his Minister to keep the cereals offer on the table; he agreed to study.'
+      c: 'Geneva: Aoki, back from consultations, gives, uninstructed, Tokyo''s views on the offers. Sato: the round at its eleventh hour, aim at a fair agreement. Agriculture cannot see why the U.S. has not assessed Japan''s cereals offer, hard to keep up given the poor EEC offer. MITI is very disturbed that the Nov. 30 U.S. modification list hits Japan more than the EEC, the U.S. not buying Japan''s view that zero bindings have value; textiles, where Japan has cooperated, are hit too. Aoki urged his Minister to keep the cereals offer on the table; he agreed to study. Also told: Aoki on nontariff barriers and steel; the U.S. answer.'
       n: '[FRUS 1964–68, VIII, doc. 328](https://history.state.gov/historicaldocuments/frus1964-68v08/d328) (Mace). Telegram to Herter from Blumenthal, 1807Z. Made public: FRUS 1964–68, VIII (1998). Names: Aoki, Sato, Blumenthal, Herter.'
       tags:
       - name:aoki
@@ -1228,7 +1231,7 @@ ops:
       also:
       - vietnam
       place: washington
-      c: 'Joint Chiefs to McNamara: Viet Cong and North Vietnamese exploitation of Cambodia''s pseudo-neutrality has become serious, a recent DIA assessment and the SEACOORD meeting of Nov. 10 bear it out; the sanctuary is a clear and present danger, ties down friendly forces on the border, impedes the land campaign and costs unnecessary casualties, as Attleboro and other 1966 operations show. Authorized actions are inadequate.'
+      c: 'Joint Chiefs to McNamara: Viet Cong and North Vietnamese exploitation of Cambodia''s pseudo-neutrality has become serious, a recent DIA assessment and the SEACOORD meeting of Nov. 10 bear it out; the sanctuary is a clear and present danger, ties down friendly forces on the border, impedes the land campaign and costs unnecessary casualties, as Attleboro and other 1966 operations show. Authorized actions are inadequate. Also told: the need for intelligence; the measures recommended.'
       n: '[FRUS 1964–68, XXVII, doc. 198](https://history.state.gov/historicaldocuments/frus1964-68v27/d198) (JCSM-779-66). SEACOORD''s conclusions of Nov. 10 and the DIA assessment (Appendix A) attached. Made public: FRUS 1964–68, XXVII (2000). Names: McNamara, Wheeler.'
       tags:
       - name:mcnamara-robert-s
@@ -1288,7 +1291,7 @@ ops:
       - japan
       - vietnam
       place: washington
-      c: 'Lee Tong Won, Korea''s foreign minister, with Ambassador Kim Hyun Chul, to Rusk: defeat of the Korean item at the U.N. would have hurt the government badly; neither Yu Chin-o nor Yun Po-sun has much chance against President Park, but "an election is an election"; Vietnam and relations with Japan will be the main issues, and the smuggling case matters, given Park''s insistence on legal treatment and the public''s interest in effective government. The U.S.-ROK-UNC resolutions on the Korean items were all upheld.'
+      c: 'Lee Tong Won, Korea''s foreign minister, with Ambassador Kim Hyun Chul, to Rusk: defeat of the Korean item at the U.N. would have hurt the government badly; neither Yu Chin-o nor Yun Po-sun has much chance against President Park, but "an election is an election"; Vietnam and relations with Japan will be the main issues, and the smuggling case matters, given Park''s insistence on legal treatment and the public''s interest in effective government. The U.S.-ROK-UNC resolutions on the Korean items were all upheld. Also told: annual ministerial meetings; a gesture for Park.'
       n: '[FRUS 1964–68, XXIX, pt. 1, doc. 106](https://history.state.gov/historicaldocuments/frus1964-68v29p1/d106) (memorandum of conversation, Part I). Also present: Pak Kun, William Bundy, Fleck. Fleck drafted, approved in S Jan. 4. Made public: FRUS 1964–68, XXIX, pt. 1 (2000). Names: Lee Tong Won, Kim Hyun Chul, Rusk, Yu Chin-o, Yun Po-sun, Park.'
       tags:
       - name:lee-tong-won
@@ -1366,7 +1369,7 @@ ops:
       when: Dec. 13
       date: '1966-12-13'
       thread: greece
-      c: 'The rightist officers'' conspiracy, now loosely the "Revolutionary Council", meets secretly at Ladas''s home: Lieutenant Colonels Papadopoulos, Ladas, Stamatelopoulos, Ioannidis, Lekkas, Roufogalis and Mexis, with one or two the source does not know, one a brigadier or major general. They talk over the politics but do not decide on a dictatorship, keep the leadership with the Council, not one man, and will go on removing or isolating leftists and other unreliable persons in the army.'
+      c: 'The rightist officers'' conspiracy, now loosely the "Revolutionary Council", meets secretly at Ladas''s home: Lieutenant Colonels Papadopoulos, Ladas, Stamatelopoulos, Ioannidis, Lekkas, Roufogalis and Mexis, with one or two the source does not know, one a brigadier or major general. They talk over the politics but do not decide on a dictatorship, keep the leadership with the Council, not one man, and will go on removing or isolating leftists and other unreliable persons in the army. Also told: suspicion of Roufogalis.'
       n: '[FRUS 1964–68, XVI, doc. 245](https://history.state.gov/historicaldocuments/frus1964-68v16/d245) (CIA field report, Dec. 20). The source: information on the group "fairly reliable"; acquired Dec. 15. Made public: FRUS 1964–68, XVI (2000). Names: Ladas, Papadopoulos, Stamatelopoulos, Ioannidis, Lekkas, Roufogalis, Mexis.'
       tags:
       - name:ioannis-ladas
@@ -1418,7 +1421,7 @@ ops:
       also:
       - middle-east-samu
       place: washington
-      c: 'Wriggins to Rostow: Hussein and Macomber bargaining hard. Hussein welcomes the McNamara package, the airlift and six F-104s in advance; he will do all to keep non-Jordanian Arab troops out and stay moderate toward Israel. Force level open: Macomber wants quality, no increase; Khammash 60,000 from 50,000; Macomber thinks Hussein pressed by generals, and 2,000 reasonable, or else 5,000 for one year. United Arab Command plans implied 75,000 with an 8,500 national guard; Jordan authorized 55,000 but never passed 50,000, never formally agreed by the U.S.'
+      c: 'Wriggins to Rostow: Hussein and Macomber bargaining hard. Hussein welcomes the McNamara package, the airlift and six F-104s in advance; he will do all to keep non-Jordanian Arab troops out and stay moderate toward Israel. Force level open: Macomber wants quality, no increase; Khammash 60,000 from 50,000; Macomber thinks Hussein pressed by generals, and 2,000 reasonable, or else 5,000 for one year. United Arab Command plans implied 75,000 with an 8,500 national guard; Jordan authorized 55,000 but never passed 50,000, never formally agreed by the U.S. Also told: the defense budget and U.S. support.'
       n: '[FRUS 1964–68, XVIII, doc. 372](https://history.state.gov/historicaldocuments/frus1964-68v18/d372) (Wriggins). Made public: FRUS 1964–68, XVIII (2000). Names: Wriggins, Rostow, Hussein, Macomber, McNamara, Khammash.'
       tags:
       - name:wriggins-w-howard
@@ -1460,7 +1463,7 @@ ops:
       - 1966-12-21T10:00Z
       - 1966-12-21T16:00Z
       time_zone: Asia/Amman
-      c: 'Macomber concludes talks with Hussein, afternoon: the King does not agree Israeli policy is unchanged but understands the U.S. response aims at easing the present situation; he sees the U.S. difficulty if Arab troops enter as the army is strengthened, also thinks them against Jordan''s interest, and guarantees, not absolutely, to do all to keep them out. He will hold the increase over 50,000 to 3,000, some increase being essential, review it in a year and cut when he can.'
+      c: 'Macomber concludes talks with Hussein, afternoon: the King does not agree Israeli policy is unchanged but understands the U.S. response aims at easing the present situation; he sees the U.S. difficulty if Arab troops enter as the army is strengthened, also thinks them against Jordan''s interest, and guarantees, not absolutely, to do all to keep them out. He will hold the increase over 50,000 to 3,000, some increase being essential, review it in a year and cut when he can. Also told: policies, sales and visits; pay, budget support and delivery; the F-104s and the announcement.'
       n: '[FRUS 1964–68, XVIII, doc. 373](https://history.state.gov/historicaldocuments/frus1964-68v18/d373) (Macomber). Telegram 1570 sent Dec. 22, 0001Z, signed Burns. Made public: FRUS 1964–68, XVIII (2000). Names: Macomber, Hussein.'
       tags:
       - name:macomber-william-b-jr
@@ -1530,7 +1533,7 @@ ops:
       place: amman
       follows:
       - cal.1966-12-21.jordan-8
-      c: 'Prime Minister Tell and Khammash, at the Embassy residence, make a two-hour last try for more: the U.S. response is not enough and denies Jordan the minimum it needs; the King''s courtesy hides his disappointment and theirs is many times greater. Tell says the pay raise, all but committed by the King after meeting officers the night before, would now be impossible; better have refused the package and taken foreign troops.'
+      c: 'Prime Minister Tell and Khammash, at the Embassy residence, make a two-hour last try for more: the U.S. response is not enough and denies Jordan the minimum it needs; the King''s courtesy hides his disappointment and theirs is many times greater. Tell says the pay raise, all but committed by the King after meeting officers the night before, would now be impossible; better have refused the package and taken foreign troops. Also told: Khammash and Tell on the King; Macomber''s judgment.'
       n: '[FRUS 1964–68, XVIII, doc. 373](https://history.state.gov/historicaldocuments/frus1964-68v18/d373) (Macomber). Macomber showed figures that the pay raise would be possible. Made public: FRUS 1964–68, XVIII (2000). Names: Tell, Khammash, Macomber, Hussein.'
       tags:
       - name:tell-wasfi
@@ -1610,7 +1613,7 @@ ops:
       - foreign-aid
       place: washington
       time: 1966-12-20T21:40Z
-      c: 'State and AID to Taiz: in sympathy with the Embassy''s problem, but the tight budget, Yemen''s instability and UAR domination of its government rule out a larger FY 1968 allotment; holding $2.4 million in FY 1967 was fortunate, Yemen the only Near East and South Asia country spared a cut. With world funds sure to shrink, the Sanaa watershed and Taiz institute surveys, Mocha dredging and Mocha-Sanaa paving as projects are out, and the aid level is not to be raised with the government, as never before.'
+      c: 'State and AID to Taiz: in sympathy with the Embassy''s problem, but the tight budget, Yemen''s instability and UAR domination of its government rule out a larger FY 1968 allotment; holding $2.4 million in FY 1967 was fortunate, Yemen the only Near East and South Asia country spared a cut. With world funds sure to shrink, the Sanaa watershed and Taiz institute surveys, Mocha dredging and Mocha-Sanaa paving as projects are out, and the aid level is not to be raised with the government, as never before. Also told: self-help projects.'
       n: '[FRUS 1964–68, XXI, doc. 418](https://history.state.gov/historicaldocuments/frus1964-68v21/d418) (Rusk). Sent 4:40 p.m., joint State/AID, answering Taiz 844. Drafted by Korn, Flint and Hemmerich, approved by Brewer. Made public: FRUS 1964–68, XXI (2000).'
 - add:
     entry:
@@ -1732,7 +1735,7 @@ ops:
       - india
       place: washington
       time: 1966-12-21T20:53Z
-      c: 'Rostow to Johnson in Texas, on related decisions for when Johnson takes up Indian food: first the $25 million CARE special nutrition program for expectant mothers and children in the worst drought areas, reaching 5 to 7 million, which could be coupled with the major feeding announcement; Rostow sent a memo and draft release Friday.'
+      c: 'Rostow to Johnson in Texas, on related decisions for when Johnson takes up Indian food: first the $25 million CARE special nutrition program for expectant mothers and children in the worst drought areas, reaching 5 to 7 million, which could be coupled with the major feeding announcement; Rostow sent a memo and draft release Friday. Also told: Pakistan''s agreement and loan.'
       n: '[FRUS 1964–68, XXV, doc. 406](https://history.state.gov/historicaldocuments/frus1964-68v25/d406) (Rostow, 2053Z). Received at the LBJ Ranch at 3:51 p.m. The Friday memo is FRUS 1964–68, XXV, doc. 403 (n.2). Made public: FRUS 1964–68, XXV (2000). Names: Rostow, Johnson.'
       tags:
       - name:rostow-walt-w
@@ -1794,7 +1797,7 @@ ops:
       - space
       place: washington
       time: 1966-12-21T21:00Z
-      c: 'Ambassador Dean asks Kohler about US-Soviet prospects: the Soviets are holding, trying to keep relations from going down the drain until Vietnam is settled, wanting no new bilateral initiatives except where overwhelmingly in their interest, as the civil air agreement and the space treaty, the latter with a U.N. cover, a space arms race unaffordable.'
+      c: 'Ambassador Dean asks Kohler about US-Soviet prospects: the Soviets are holding, trying to keep relations from going down the drain until Vietnam is settled, wanting no new bilateral initiatives except where overwhelmingly in their interest, as the civil air agreement and the space treaty, the latter with a U.N. cover, a space arms race unaffordable. Also told: non-proliferation; ABMs.'
       n: '[FRUS 1964–68, XIV, doc. 189](https://history.state.gov/historicaldocuments/frus1964-68v14/d189) (Judd). At 4 p.m. in Kohler''s office, with Bendall and Judd; part 3 of 5. Judd drafted, approved in G Jan. 9. Made public: FRUS 1964–68, XIV (2001). Names: Dean, Kohler, Bendall.'
       tags:
       - name:dean-patrick
@@ -1843,7 +1846,7 @@ ops:
       also:
       - europe-and-the-alliance
       place: bonn
-      c: 'McGhee, at his own request, an hour with Kiesinger, only Osterheld present: his first call since Kiesinger took office Dec. 1. Recalling their ties from Kiesinger''s days as Baden-Württemberg''s Minister-President, he voices confidence in him, hands him Johnson''s Dec. 19 letter and Christmas card, a U.S. policy statement approved for Brandt and a New York Times editorial, and reads the Dec. 12 statement on a spring visit to Europe.'
+      c: 'McGhee, at his own request, an hour with Kiesinger, only Osterheld present: his first call since Kiesinger took office Dec. 1. Recalling their ties from Kiesinger''s days as Baden-Württemberg''s Minister-President, he voices confidence in him, hands him Johnson''s Dec. 19 letter and Christmas card, a U.S. policy statement approved for Brandt and a New York Times editorial, and reads the Dec. 12 statement on a spring visit to Europe. Also told: France and the United States; the non-proliferation draft; Eastern policy; reunification and a Johnson visit.'
       n: '[FRUS 1964–68, XV, doc. 194](https://history.state.gov/historicaldocuments/frus1964-68v15/d194) (McGhee). McGhee calls it "late yesterday" (Dec. 21 telegram); the initial reception for ambassadors the previous day had put Kiesinger in business. McGhee drafted, Thompson cleared, Rusk approved. Made public: FRUS 1964–68, XV (1999). Names: McGhee, Kiesinger, Osterheld, Johnson, Brandt.'
       tags:
       - name:mcghee-george-c
@@ -1962,7 +1965,7 @@ ops:
       thread: czechoslovakia
       place: washington
       time: 1966-12-21T21:30Z
-      c: 'Rusk, in his office, tells Ambassador Duda of disappointment that the Kazan case is unsettled. Duda reads Prague''s reply: Kazan is charged under a 1963 court order with crimes punishable anywhere and will be tried, U.S. citizenship notwithstanding, the date unknown; consular access granted, visas ready for Mrs. Kazan and her father-in-law, a visit likely to be allowed; it protests the exaggerated U.S. handling, visa withholding and discouraged travel; publicity and pressure only complicate. It will treat the case as consular and let the courts act, without letting it undermine relations.'
+      c: 'Rusk, in his office, tells Ambassador Duda of disappointment that the Kazan case is unsettled. Duda reads Prague''s reply: Kazan is charged under a 1963 court order with crimes punishable anywhere and will be tried, U.S. citizenship notwithstanding, the date unknown; consular access granted, visas ready for Mrs. Kazan and her father-in-law, a visit likely to be allowed; it protests the exaggerated U.S. handling, visa withholding and discouraged travel; publicity and pressure only complicate. It will treat the case as consular and let the courts act, without letting it undermine relations. Also told: Duda''s complaints; the landing at Prague; Congress and a word from David.'
       n: '[FRUS 1964–68, XVII, doc. 46](https://history.state.gov/historicaldocuments/frus1964-68v17/d46) (Schiffman). At 4:30 p.m.; also present Pribyl and Schiffman. Approved in S Dec. 28. Made public: FRUS 1964–68, XVII (1996). Names: Rusk, Duda, Kazan, Pribyl.'
       tags:
       - name:rusk-dean
@@ -2095,3 +2098,8 @@ ops:
 - primary:
     id: cal.1966-10-13.transition-and-staff
     text: '[FRUS 1964–68, XIV, doc. 189](https://history.state.gov/historicaldocuments/frus1964-68v14/d189) (n.1)'
+- add-words:
+    id: cal.1966-12-20.india-and-china-food
+    after: end
+    words: 'Also told: the grain asked as a donation; their reasons; terms for new agreements.'
+    text: '[FRUS 1964–68, XXV, doc. 405](https://history.state.gov/historicaldocuments/frus1964-68v25/d405)'
