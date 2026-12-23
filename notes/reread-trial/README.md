@@ -70,3 +70,5 @@ After the runs, every agent's transcript is searched for messages passed on from
 ## Changes
 
 1. Before any run: every tree starts from commit ea976586 (the last before the trial was written into the owner's words and the queue) with the six list files added, so that no agent can read of the trial in its own tree.
+2. Before any result: the points of an act are listed chief ones first, so substance is also reported for the first three points of each act alone. This tells the main substance from added detail. (The queue session asked, from its own runs, that the judging be able to say how much of the added detail is worth having. A detail that is in no act's points counts for nothing.)
+3. Before any result, a rule made plain: an older entry that either arm cites for a document is shown in both sets, each with that arm's line, since the calendar tells it in both.
