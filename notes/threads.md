@@ -123,3 +123,4 @@ The general rule for choosing an entry's threads is `rules/content.md`, C4. Thes
 - `latin-america-colombia`: a country thread, wanted by the entries of frus-1961-10-4 (Vichada, Lleras), under C4.
 - `seato`: top level: the Organization itself, its councils, its members' part in it and its economic work. The war stays in the `vietnam` threads, Laos in `laos`.
 - `vatican`: top level: the Pope and the Holy See as a government, its dealings abroad.
+- `sweden`: top level: Sweden's government and its dealings abroad; its mediation with Hanoi (Aspen) stays in `vietnam-diplomacy` with `also: sweden`.
