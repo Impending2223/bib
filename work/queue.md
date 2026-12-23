@@ -10,7 +10,7 @@ Off the queue: `work/shelf.md`, items shelved on the owner's word. Copies for th
 - **The second reading session** (the owner, Dec. 22), branch `claude/readings-2-from-2026-12-22`: FRUS April to August 1961, *Cankao xiaoxi* beside it; After the chronologies; the Center documents; Chertok. It does not edit this file; it reports here, and this session merges its branch in. Last worked: 2026-12-22.
 - **Trial: one Sonnet reader that rereads, against two readers**: end to end, cost and accuracy, on FRUS May 1963 (240 documents), which no other session reads until the trial gives it back. Its own session, branch `claude/reread-trial-from-2026-12-22`. From: the owner, 2026-12-22. Last worked: 2026-12-22. Status: started; nothing waits on it.
 
-Reading is by two readers, one Sonnet and one Haiku, set up and merged with `./bib readers` (S11; `notes/guide/changing.md`); an item of `work/proposals/reading-queue-recovered.md` or the Drive plan is queued once the owner approves it.
+Reading is by one Sonnet reader, set up and merged with `./bib readers` (S11; `notes/guide/changing.md`); an item of `work/proposals/reading-queue-recovered.md` or the Drive plan is queued once the owner approves it.
 
 ## Next
 
