@@ -257,8 +257,11 @@ def ocr_page(pdf, p, ppi, lang, d):
 
 
 def text_layer(pdf, n):
-    return [subprocess.run(["pdftotext", "-layout", "-f", str(p), "-l", str(p), pdf, "-"],
-                           capture_output=True, text=True).stdout for p in range(1, n + 1)]
+    # One pass, its pages parted by form feeds: a call a page opens a large copy anew each time (an hour for 340 pages).
+    out = subprocess.run(["pdftotext", "-layout", "-f", "1", "-l", str(n), pdf, "-"],
+                         capture_output=True, text=True).stdout
+    pages = out.split("\f")[:n]
+    return pages + [""] * (n - len(pages))
 
 
 def run(a):

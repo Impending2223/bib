@@ -4159,14 +4159,15 @@ entries:
     date: '1962-07-20'
     place: washington
     thread: defense
-    c: The White House announces Taylor, the President's military representative, to be Chairman of the Joint Chiefs when Lemnitzer is reassigned;{1} Lemnitzer's term ends Sept. 20.{2}
-    n: '[[w.schulimson-joint-chiefs-of-staff]], 251; [[w.taylor-swords-and-plowshares]], 251–52 (Taylor named; Lemnitzer to NATO; effective Oct. 1). Check: Taylor dates the announcement of the changes July 19, Norstad''s retirement July 20 ([[w.taylor-swords-and-plowshares]], 251–52). Names: Taylor, Lemnitzer.'
+    c: The White House announces Taylor, the President's military representative, to be Chairman of the Joint Chiefs when Lemnitzer is reassigned;{1} Lemnitzer's term ends Sept. 20.{2} Norstad, at odds with his government over Europe's nuclear arms, resigns as Supreme Allied Commander from Jan. 1, 1963, by the editors of de Gaulle's speeches.{3}
+    n: '[[w.schulimson-joint-chiefs-of-staff]], 251; [[w.taylor-swords-and-plowshares]], 251–52 (Taylor named; Lemnitzer to NATO; effective Oct. 1); [[w.gaulle-discours-et-messages-vol]], 51. Check: Taylor dates the announcement of the changes July 19, Norstad''s retirement July 20 ([[w.taylor-swords-and-plowshares]], 251–52). Names: Taylor, Lemnitzer, Norstad.'
     src:
-      c: e69ebccb
+      c: b0e60b7b
       rows:
         - 'w.schulimson-joint-chiefs-of-staff 251: 1, 2'
         - 'w.taylor-swords-and-plowshares 251–52: 1'
-    tags: [name:taylor-maxwell, name:lemnitzer-lyman-l]
+        - 'w.gaulle-discours-et-messages-vol 51: 3'
+    tags: [name:taylor-maxwell, name:lemnitzer-lyman-l, name:norstad-lauris]
     time_range:
       - 1962-07-20T13:00Z
       - 1962-07-20T21:00Z
@@ -7986,3 +7987,18 @@ entries:
     thread: space
     c: Marshall acquires the Slidell computer facility, Louisiana, to serve Michoud.
     n: '[[w.dunar-power-to-explore]], 608.'
+  - id: cal.1962-07.west-germany
+    when: July
+    date: 1962-07
+    thread: west-germany
+    also: [france]
+    c: Adenauer visits France officially, Paris and the provinces.
+    n: '[[w.gaulle-discours-et-messages-vol]], 3 n.2, 77. Names: Adenauer.'
+    tags: [name:adenauer-konrad, ok:fields-place]
+  - id: cal.1962-07.france
+    when: July
+    date: 1962-07
+    at: before 1962-07-21
+    thread: france
+    c: The censure motion against a supplementary finance bill, which carried credits for the strategic nuclear force, fails in the National Assembly; some signers of the June 13 manifesto do not vote it, by the volume, likely to avoid a dissolution.
+    n: '[[w.gaulle-discours-et-messages-vol]], 19.'
