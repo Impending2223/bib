@@ -4235,3 +4235,13 @@ Undated in the book, for another source:
 - No other record of the Johnson-Burnham talk (XXXII, doc. 420 n.3): `cal.1966-07-22.latin-america-british-guiana`.
 - Whether and what the Community tabled at Geneva on Aug. 6 (FRUS VIII, the press): `cal.1966-08-02.trade`.
 - Whether al-Aini saw Macomber on Aug. 4: `cal.1966-08-02.middle-east-yemen-2`.
+
+## FRUS documents of Aug. 5-11, 1966 (frus-1966-08-2, Dec. 23, 2026)
+
+- The unprinted records its footnotes name are in the witness registry and the entries' "To check".
+- Which Sibley was the Joint Chiefs' member of the interregional group for the Near East (XXI, doc. 76 n.1): `cal.1966-08-09.middle-east-south-arabia`.
+- The first names of Moroncew (ACDA), Sohier (NASA) and Captain Cole (DOD), of the space treaty delegation (XI, doc. 143): `cal.1966-08-05.space`.
+- The day of the UAR raid on Nuqub ("last week" in a memorandum of Aug. 8; XXI, doc. 75): `cal.1966-08-04.middle-east-south-arabia`.
+- The Aug. 18, 1965, exchange of notes with Iran, not found by the FRUS editors (XXII, doc. 171 n.3): `cal.1965-08-18.middle-east-iran-arms`.
+- Kuwait's telegram 79 of Aug. 2, 1966, its contents not given (XXI, doc. 406 n.2): `cal.1966-08-05.middle-east-yemen`.
+- No record found of the deputy chief's two talks with Andreas Papandreou (XVI, doc. 236 n.3): `cal.1966-08-11.greece`.
