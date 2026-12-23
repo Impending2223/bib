@@ -24,7 +24,7 @@ b18-black-1, -2 | `w.black-richard-m-nixon` | 376-508; 509-576 | 11 |
 b18-wicker | `w.wicker-one-of-us` | 207-386, the years 1960 on | 22 |
 then | Price, Klein, Safire, Garment, Whalen | to the inauguration | |
 then | Wills, McGinniss, Nelson, Cohen, Goudsouzian, Nichter, Hendershot, Eisele | | |
-then | Rarick, HoSang; *White Knight*; Agnew, *Go Quietly* (not shared by link: the owner to move it into the shared folder) | | |
+then | Rarick, HoSang; *White Knight*; Agnew, *Go Quietly* (the copy in the shared folder, `18ZPx5NE6RxdqtuBryQlF9DaDTYuPpIV-`) | | |
 then | *Freedom of Communications*, pts. 2, 3 and 4 | | 17, 19, 19 |
 
 ## *CQ Weekly*
