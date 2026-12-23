@@ -3493,6 +3493,23 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - The 303 Committee meeting of Mar. 28, 1966: no record found (XXXII, doc. 163 n.3).
 - The President's choice on Bowdler's proposed message to Peralta is not marked on the copy (XXXI, doc. 88).
 - Identities not settled: the NATO acting Secretary General "Roberts" (XIII, doc. 139); "Ambassador Stewart" (XXXII, doc. 163); "Thompson", who set out the Cambodian invitation for Komer (XXVII, doc. 178 n.2); "General Peterson" of the Iran survey (XXII, doc. 123).
+
+## FRUS reading list 1966-03-3 (frus-1966-03-3, both readers, merged Dec. 23, 2026)
+- The draft statement before Johnson on NATO and France on the morning of Mar. 16 is not found, probably a draft of doc. 146 (XIII, doc. 143 n.2); no record of the 11:05 a.m. meeting (cal.1966-03-16.france-2).
+- Valenti's handwritten notes, the only record of the Mar. 17 meeting on the reply to de Gaulle (XIII, doc. 143): LBJ Library (cal.1966-03-17.france).
+- Not declassified: Taylor to U. Alexis Johnson, Mar. 22 (XXXIII, doc. 248); Komer to Johnson, Mar. 23 (XXV, doc. 302).
+- Given by surname or title alone: General Chae and General Rhee (XXIX, pt. 1, doc. 82); Shami (XXI, doc. 394). The Sultan of XXVI, doc. 204 is taken for Hamengkubuwono IX, which the document does not say.
+
+## FRUS reading list 1966-03-4 (frus-1966-03-4, both readers, merged Dec. 23, 2026)
+
+- The day of the Crown Prince's birth: FRUS XXII, doc. 127 gives only the age, told in the note of cal.1966-03-30.iran; a record of 1960.
+- Nasser's speech of Mar. 22, 1966: text and place (the press; FBIS) (cal.1966-03-22.middle-east-yemen-2).
+- State's telegram 5347 of Mar. 24 on Yemen: not printed (XXI, doc. 396 n.4; cal.1966-03-24.middle-east-yemen).
+- Papers of Mar. 29-31 not declassified in the print: Wilson to Johnson, Mar. 29 (XIII, doc. 149); State to Madrid, Mar. 30 (XII, doc. 196); Raborn to Johnson, Mar. 31 (XXXII, doc. 167).
+- Johnson's drafted reply to Ankrah (Apr. 8-11): Johnson Library (cal.1966-04-11.ghana).
+- Colombia, Mar. 20, 1966: the final count (cal.1966-03-20.latin-america-colombia).
+- Wyndham White's last statement to the Contracting Parties before Mar. 30: day not given (VIII, doc. 308 n.2).
+- The strategy and talking-points papers for the Gandhi visit (XXV, doc. 304 n.2) and the Vice President's report on his talk with Woods (doc. 306 n.3, "Not found").
 ## CQ Weekly Report, Jan. 1, 1960 (cq-1960-01-01, Sonnet and Haiku readers, merged Dec. 23, 2026)
 - National Education Association, *Estimates of School Statistics, 1959-60*, the source of the $5,160 teacher salary (CQ, Jan. 1, 1960, 18-20; `cal.1960-01-01.school-aid-5`): not read, not in the series' files.
 ### To settle
