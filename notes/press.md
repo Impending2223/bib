@@ -18,3 +18,4 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1964-05-26 | *Pravda* | article, Pustovoit on the sunflower | best seed and rotation would raise yields by a fifth | [[w.khrushchev-1964-stenogrammy]], 449 n.4
 1964-06-27 | *Sel'skaya zhizn'* | article, Davtyan, hydroponics in open ground | an experiment with vegetables | [[w.khrushchev-1964-stenogrammy]], 450 n.16
 1964-09-05 | *Pravda* | decree printed | egg and poultry-meat production on an industrial basis | [[w.khrushchev-1964-stenogrammy]], 454 n.63
+1960-03-10 | *Le Monde* | news report (not said to be front page) | the arrests and internments discussed at the Algerian Affairs Committee of Mar. 9 | de Gaulle, *Lettres, notes et carnets*, VIII, 338

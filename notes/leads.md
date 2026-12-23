@@ -2786,3 +2786,10 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - XIV, doc. 164: Rusk on a UN presence in Berlin and on East–West city cooperation; Gromyko's two variants on the GDR.
 - XII, doc. 322: the CIBAO irrigation project. IX, doc. 227: the enlarged Community's population and exports.
 - XXIII, doc. 420: Thanat on Communist propaganda against SEATO; Kennedy on redefining members' obligations without amendment.
+### De Gaulle, *Lettres, notes et carnets*, tome 8, the year 1960 (patches `2026-12-22-lnc-08-1960-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
+- The day of Prince François's death (the telegram of Oct. 11 only): the press; `cal.1960-10-11.france`.
+- Whether the Six met in Paris on Dec. 5-6, 1960, as the memorandum of Dec. 5 proposes (pp. 417-18; the chronology is silent): FRUS; `cal.1960-12-05.europe-and-the-alliance`.
+- Cyprus's independence (Aug. 1960): no calendar entry found for the act; a record to seek.
+- The "Organisation des États" condemnation of Cuba the chronology dates July 28 (p. 478): which body and resolution.
+- The Abwehr documents, the Delouvrier note of July 27, Debré's letter of Nov. 25 and Boislambert's of Aug. 4: witnesses registered, not read.
+- The dossier behind de Gaulle's note to Tricot on a child named "de Gaulle" (p. 394 n.1): not in the copies read; `cal.1960-09.france-2`.
