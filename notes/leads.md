@@ -3821,3 +3821,14 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - Originals of the foreign press items (*Borba*, *Frankfurter Allgemeine Zeitung*, the Delhi papers and others): not read.
 - Names read from Chinese only (Anderson of *Combat*, Sipuweilajie, the Burmese ministers, Lenuomeng, the papers 呼声报 and 新印度时报): their Latin forms.
 - `cal.1960-02-11.burma` carries a Check that the visit took place; the Feb. 16-17 Burma entries of this patch answer it.
+
+## FRUS 1961-63, June 1-4, 1961 (`notes/frus-reading/1961-06-1.tsv`; frus-1961-06-1, merged Dec. 23, 2026)
+
+- XXIII, doc. 70 n.3: Phnom Penh despatch 284, March 20, which the editors say concerns an unrelated matter and was not found.
+- XII, doc. 307 (the Dominican contingency paper approved May 24), cited at doc. 310 n.2.
+- XIII, doc. 230 n.1: Berlin memoranda of the Paris visit, vol. XIV, pp. 80-86; n.2: Laos, vol. XXIV, pp. 214-220.
+- V, docs. 88-89 (the June 4 lunch and afternoon), not on this list.
+- V, doc. 85 n.0 and doc. 87 n.0: summaries Secto 16 (600.001/6-461) and Secto 25 (751J.00/6-561); doc. 82: the Bureau of European Affairs "Transcript of the Vienna Meeting", 711.11/KE/6-461.
+- V, doc. 87 nn.5, 9: the Soviet aide-memoires, Department of State Bulletin, July 3, 1961, 22-24, and Aug. 7, 1961, 231-233.
+- V, doc. 82: Khrushchev, The Last Testament, 492-501; Bohlen, Witness to History, 480-482; Salinger, With Kennedy, 175-180; Sorensen, Kennedy, 543-550; Beschloss, The Crisis Years, 192-224.
+- XIII, doc. 107 n.1: de Gaulle, Memoires d'Espoir: Le Renouveau, 267-271.
