@@ -22,7 +22,7 @@ The ledger held 103 claims under this patch name from an earlier pass whose date
 |---|---|---|
 | cal.1960-01-27.soviet-union | Feb. 3, 3 | supports: the AP report (Jan. 29) that the Lend-Lease talks broke down; the entry has the fourth and last meeting |
 | cal.1960-01-14.foreign-aid | Feb. 3, 3 | supports: Eisenhower's mutual-security report to Congress of Jan. 14, as cited in Kyodo |
-| cal.1960-01-21.testing | Feb. 3, 3 | supports: the State Department statement of Jan. 21 on including China in disarmament |
+| cal.1960-01-21.testing-4 | Feb. 3, 3 | supports: the State Department statement of Jan. 21 on including China in disarmament |
 | cal.1960-01-30.defense-2 | Feb. 2, 3 | supports: Johnson's remarks on the Soviet missile lead (AP, Jan. 29) |
 | cal.1960-02-01.africa-algeria-morocco | Feb. 3, 3 | supports: the surrender of the Algiers rebels on Feb. 1 (Reuters, AFP) |
 | cal.1960-01-31.laos | Feb. 3, 2 | supports: the Laos election set for Apr. 24 (Australian radio, Feb. 2) |

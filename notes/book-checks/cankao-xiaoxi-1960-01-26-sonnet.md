@@ -30,7 +30,7 @@ A search of `lists/cal` for `cankaoxiaoxi/1960/01/26/` found nothing. Cites adde
 |---|---|
 | Reuters, Rangoon, Jan. 22, sources on the border (burma, Jan. 22); AFP background (burma, Jan. 22) | sonnet cal.1960-01-22.burma, haiku cal.1960-01-22.burma-ne-win-visit (the announcement) |
 | Dahanayake on the ministry, Jan. 21; the parties, Jan. 22 | sonnet cal.1960-01-20.south-asia-5, haiku cal.1960-01-20.ceylon-security-department |
-| Taipei dismay, Jan. 23-24 (White's words) | sonnet cal.1960-01-21.testing, haiku cal.1960-01-21.disarmament-state-white |
+| Taipei dismay, Jan. 23-24 (White's words) | sonnet cal.1960-01-21.testing-4, haiku cal.1960-01-21.disarmament-state-white |
 | *New York Times* on the 1959 communiqué, Jan. 23, and Durdin | sonnet cal.1960-01-22.china-economy-2, haiku cal.1960-01-22.china-economy-1959-bulletin (the communiqué) |
 | L'Humanité on the Élysée communiqué, Jan. 23 | sonnet cal.1960-01-22.africa-algeria-morocco-2 (the communiqué) |
 

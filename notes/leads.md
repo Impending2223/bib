@@ -2893,7 +2893,7 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - The originals of the translated items: *Newsweek*, Jan. 4, "Hound Dog" (`cal.1960-01-04.defense-2`; SAC's commander); *New York Times*, Jan. 11 (Truman), Jan. 21 editorial, the Hong Kong dispatches and Durdin; *L'Humanité*, Jan. 5-9 (Vidal) and Jan. 22-23; *The Times*, Husain's letter of Jan. 19 and Han Suyin's of December.
 - The Indian press on Ne Win's visit (*Hindustan Times*, *Statesman*, *Indian Express*; `cal.1960-01-23.south-asia`) and the Rangoon *Guardian* (`cal.1960-01-23.burma`).
 - Subandrio's reply to Chen Yi, its text promised for Jan. 27: the paper's Feb. 1 issue (`cal.1960-01-23.indonesia`).
-- The U.S. or Peking record of the Quemoy shelling of Jan. 21 (`cal.1960-01-21.china-foreign-2`); the State Department record of the Jan. 19 principals' meeting on Peking and disarmament (`cal.1960-01-23.testing-3`).
+- The U.S. or Peking record of the Quemoy shelling of Jan. 21 (`cal.1960-01-21.china-foreign-2`); the State Department record of the Jan. 19 principals' meeting on Peking and disarmament (`cal.1960-01-23.testing-5`).
 
 ### Units no source read dates
 - Amritananda's visit to China, before Jan. 18 (`cal.1960-01-18.china-foreign-4`).
@@ -2909,7 +2909,7 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - Subandrio's letter of Jan. 23 in the Indonesian release (`cal.1960-01-23.indonesia`); the Soviet text of Gromyko's memorandum to Japan (`cal.1960-01-27.japan-and-korea-treaty`); the originals of the translated items.
 
 ### To check
-- The Japanese readings of 细川隆元 (Asahi Broadcasting, `cal.1960-01-22.testing`) and 秦正流 (*Asahi*, Moscow, `cal.1960-01-05.soviet-union-space`), against an authority.
+- The Japanese readings of 细川隆元 (Asahi Broadcasting, `cal.1960-01-22.testing-4`) and 秦正流 (*Asahi*, Moscow, `cal.1960-01-05.soviet-union-space`), against an authority.
 - The Latin forms of 门胁, Japan's ambassador at Moscow (`cal.1960-01-27.japan-and-korea-treaty`), 加亚·阿马加 (`cal.1960-01-23.indonesia-2`) and 比斯基罗里 (`cal.1960-01-05.soviet-union-4`); the Indian paper 甘露市场报 (`cal.1960-01-27.south-asia-3`).
 
 ## *Cankao xiaoxi*, Feb. 2 and 3, 1960 (patches `2026-12-23-ckxx-1960-02-02-sonnet`, `-haiku`, `-merge`, `-merge-threads`; merged Dec. 23, 2026)
@@ -3081,7 +3081,7 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - `cal.1960-01-07.united-nations-2` and the other Hammarskjöld itinerary entries: DDF 124 n.1 and the UN cables differ on the days at Brazzaville, Usumbura and Nairobi.
 - `cal.1960-01.testing`: the day and occasion of Macmillan's words at Accra on the tests.
 - `cal.1960-02-12.austria`: the premier who received Kreisky, not named in the note (Debré assumed).
-- `cal.1960-01-25.testing-3`: the days of the demonstrations in Tunisia, Libya and Ghana around the Tunis conference (DDF no. 53 gives a day, Jan. 31, for Morocco only).
+- `cal.1960-01-25.testing-2`: the days of the demonstrations in Tunisia, Libya and Ghana around the Tunis conference (DDF no. 53 gives a day, Jan. 31, for Morocco only).
 - `cal.1960-02-11.ghana`: the Accra telegrams 157-160 and 166-167 of Feb. 13, not printed; the only source seen for the threats at the Arena.
 - `cal.1960-02-02.berlin-and-vienna-3`: the West German memorandum of Feb. 2 itself, known here through the Quai's note of Feb. 11; German archives.
 - `cal.1960-02-05.congo-3`: the Belgian interior minister is "Lefèvre" in the text (141, 144), "Lefèbvre (René)" in the volume's index.
