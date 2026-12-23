@@ -75,7 +75,7 @@ def test_kept_forms_come_first():
     assert C.settled("Горький, Максим") == "Gorky, Maksim"
     assert C.settled("Город Киев", kind="title") == "Gorod Kiyev"          # a title is romanized
     assert C.settled("Известия", kind="title") == "Izvestia"               # but where the list has the whole of it
-    assert not {f for f, _ in C.changes()} & C.kept_forms()                # both of Byelorussia and Belorussia stay
+    assert not {f for f, _ in C.changes()} & C.kept_forms()                # a kept form never changes
 
 
 def test_the_file_settles_at_once():
@@ -107,7 +107,7 @@ def test_forms_that_wait(monkeypatch):
 
 def test_the_owners_ruling_of_dec_21():
     """English forms kept, the Mongolians by the table with its marks, the strays of Izvestia brought to it."""
-    t = "Ehrenburg and Tchaikovsky in Moscow; Bolshakov, Menshikov, Georgi Bolshakov; Byelorussia, Belorussia; Ulan Bator"
+    t = "Ehrenburg and Tchaikovsky in Moscow; Bolshakov, Menshikov, Georgi Bolshakov; Byelorussia; Ulan Bator"
     assert C.write_in(t) == t
     assert C.write_in("Il'ichev, Ilichev, Ilyichev") == "Ilyichev, Ilyichev, Ilyichev"
     assert C.write_in("*Izvestiya* and *Izvestiia*; Izvestiya reacts") == "*Izvestia* and *Izvestia*; Izvestia reacts"
@@ -117,8 +117,21 @@ def test_the_owners_ruling_of_dec_21():
                      "Shagdarsuren": "Shagdarsu̇rėn", "Shagdarsüren": "Shagdarsu̇rėn"}.items():
         assert C.write_in(old) == new == unicodedata.normalize("NFC", new)
         assert store.fold(new) in C.folded().get(store.fold(old), {store.fold(old)})     # ./bib find, both ways
-    assert C.write_in("the Sükhbaatar–Choibalsan mausoleum") == "the Su̇khbaatar–Choibalsan mausoleum"
+    assert C.write_in("the Sükhbaatar–Choibalsan mausoleum") == "the Su̇khbaatar–Choĭbalsan mausoleum"
     assert C.write_in("Sükhbaatar Square") == "Sükhbaatar Square"
+
+
+def test_the_owners_ruling_of_dec_22():
+    """Four more Mongolians take the marks; one spelling of Byelorussia and of Tchaikovsky; three forms stay."""
+    for old, new in {"Choibalsan": "Choĭbalsan", "Maidar": "Maĭdar", "Tumur-Ochir": "Tȯmȯr-Ochir",
+                     "Delgerjav": "Dėlgėrzhav"}.items():
+        assert C.write_in(old) == new == unicodedata.normalize("NFC", new)
+    assert C.write_in("Belorussia, the Belorussian party; the Tschaikovsky Competition") == \
+        "Byelorussia, the Byelorussian party; the Tchaikovsky Competition"
+    t = "the Belorussky station; the Komsomolskaya station; Georgi Bolshakov; *Komsomol'skaya Pravda*"
+    assert C.write_in(t) == t
+    t = "Check: the names, as the paper spells them (Tumur-Ochir, Maidar)."
+    assert C.write_in(t) == t
 
 
 def test_where_a_name_is_left():

@@ -1,27 +1,29 @@
-# Russian and the other names in Cyrillic: what the script would change
+# Russian and the other names in Cyrillic: what the script changed
 
-A job of Dec. 21 and 22, 2026, under L9 [990a], L10 [0776] and L11 [a261] of `rules/languages.md`. Nothing in the calendar, the cards, the lists or the register has been changed. The script `tools/names/russian.py` was run dry on the tree, and with `--write` on a copy.
+Carried out on Dec. 23, 2026, under L9 [990a], L10 [0776] and L11 [a261] of `rules/languages.md`, on the branch `claude/russian-romanization`. The script is `tools/names/russian.py`. The parts below headed "Forty changes" and "How the names were found and checked" were written on Dec. 21 and 22, before the change, and their counts are of the tree as it then stood.
 
 The full table is `notes/names/russian-romanization.tsv`: every old form and its new form, with the count of its uses by place; then the forms waiting for the owner; then the uses left as printed.
 
 ## The counts
 
-The script would change 406 uses of 105 forms, in 227 entries, cards and rows.
+The script changed 417 uses of 112 forms, in 233 entries, cards and rows.
 
 | Kind of change | Forms | Uses |
 |---|---|---|
-| Names of people, places and bodies | 75 | 363 |
+| Names of people, places and bodies | 82 | 374 |
 | Titles in italics the file lists (newspapers, journals, archive papers) | 22 | 35 |
 | Titles written again from the Cyrillic beside them | 8 | 8 |
 
 | Where | Uses |
 |---|---|
-| Calendar lines | 202 |
-| Calendar notes | 170 |
-| The lists | 5 |
+| Calendar lines | 211 |
+| Calendar notes | 171 |
+| The lists | 6 |
 | The cards | 14 |
 | The people register | 15 |
 | The gazetteer | 0 |
+
+The gazetteer's row for Kiev also gained the alias `kyiv`, so that the old spelling still finds it.
 
 The most used:
 
@@ -40,7 +42,7 @@ The most used:
 | Tsend | Tsėnd | 8 |
 | Epishev | Yepishev | 7 |
 
-Of the 18 cards with a Cyrillic title, 8 titles change. The other 10 already stand as the table writes them.
+Of the 18 cards with a Cyrillic title, 8 titles changed. The other 10 already stood as the table writes them.
 
 "Kyiv" stood four times in three entries (cal.1965-10-25.soviet-union-leadership, cal.1966-09-19.soviet-union-leadership and cal.1968-12-06.soviet-union-leadership, twice). Each was looked at. All four are in the series' own words, not in a quotation or a title, so they become Kiev. The time zone name `Europe/Kyiv` is an address and stays.
 
@@ -58,20 +60,14 @@ How it is carried out:
 - Melekh, Rembiyevskyi and Shirovskii stay as they are, for a reader (below).
 - `./bib find` takes the old and the new spelling, with or without marks. The names table has a row for each spelling of a person the entries tag or the register holds. The page sorts by the letters without marks.
 
-## For the owner: what the ruling leaves open
+## The owner's ruling of Dec. 22, 2026
 
-| Form now | By the table | Cyrillic | Uses | Why it waits |
-|---|---|---|---|---|
-| Maidar | Maĭdar | Майдар | 3 | a Mongolian not among the forms put to the owner |
-| Choibalsan | Choĭbalsan | Чойбалсан | 2 | a Mongolian not among the forms put to the owner |
-| Tumur-Ochir | Tȯmȯr-Ochir | Төмөр-Очир | 2 | a Mongolian not among the forms put to the owner |
-| Delgerjav | Dėlgėrzhav | Дэлгэржав | 1 | a Mongolian not among the forms put to the owner |
-| Sükhbaatar Square | Su̇khbaataryn talbaĭ | Сүхбаатарын талбай | 1 | the square's name in English; the man takes the marks |
+- Choibalsan, Maidar, Tumur-Ochir and Delgerjav take the marks: Choĭbalsan, Maĭdar, Tȯmȯr-Ochir and Dėlgėrzhav. Their Cyrillic in `sources/cyrillic-names.tsv` was written from knowledge; Wikipedia and Wikidata refused the lookup on Dec. 23, so no source has been compared.
+- Byelorussia and Tchaikovsky are written so throughout. "Belorussian" became "Byelorussian" in two entries (cal.1963-05-16.soviet-union-leadership and cal.1968-12-26.soviet-union-leadership). The owner's words name the country, and the adjective was taken to follow it.
+- *Komsomol'skaya Pravda*, the Komsomolskaya station and Bolshakov's "Georgi" stay as they are. The Belorussky station in Moscow, by the table already, stays too.
+- The note of cal.1960-07-04.soviet-union-3 says "as the paper spells them (Tumur-Ochir, ...)". The names in such a parenthesis are left as the paper prints them.
 
-- Byelorussia and Belorussia are both on the kept list, since both were among the forms put to the owner. One country stands in two spellings. The same holds for Tchaikovsky and Tschaikovsky, one use each.
-- The station Komsomolskaya is kept, and the newspaper becomes *Komsomol'skaya Pravda*, as in the first dry run.
-- Bolshakov's given name stays Georgi, while other men of the name are Georgy.
-- cal.1960-05-27.china-zhou-foreign will read "the Su̇khbaatar–Choibalsan mausoleum", one name with its mark and one without, until Choibalsan is settled.
+Still open: Sükhbaatar Square (one use). It is the square's name in English. The man is now written Su̇khbaatar.
 
 ## What a reader has to settle
 

@@ -30,8 +30,8 @@ STYLE
    in the spelling the tree has or had, with its Cyrillic. The Cyrillic is what is kept; the settled form is worked out.
 6. The settled form (`settled`), by L11: the kept list (sources/romanized-names-kept.tsv) for the whole of it, then for
    each word, then the table. A name with a comma ("Гагарин, Юрий") is looked up in its own order too. A form that is
-   itself on the kept list never changes: where the list has two for one Cyrillic word (Byelorussia, Belorussia), both
-   stay, and any other spelling goes to the first. The marks are precomposed (NFC) where Unicode has the letter: ė, ȯ,
+   itself on the kept list never changes; every other spelling of its Cyrillic goes to it (Belorussia to Byelorussia,
+   Tschaikovsky to Tchaikovsky: the owner, Dec. 22, 2026). The marks are precomposed (NFC) where Unicode has the letter: ė, ȯ,
    ĭ; u̇ has none and is u with the dot after it.
 7. `ask`: a form that looks as if it should be kept waits for the owner; `reader`: a name waits for a reader, no source
    having been found that prints its Cyrillic. Neither is changed or warned of, until a row of the kept list has its
@@ -42,7 +42,7 @@ STYLE
    (the words after its | are the series' own); nor, outside a calendar line, in a cite of a work printed in Latin
    letters, whose author keeps the printed form (`AUTHOR`: a name before a title, or before "ed.", "trans." or "comps."
    in a parenthesis; a name in the list after "Names:" is none); nor in a "To check" sentence with "(cited by ...)", which gives a document as the citing book
-   prints it; nor in a paragraph whose quotation marks do not pair, which a reader sees; nor inside a longer form of
+   prints it; nor in the parenthesis of "as the paper spells them (...)"; nor in a paragraph whose quotation marks do not pair, which a reader sees; nor inside a longer form of
    the file that stays (Sükhbaatar Square). A title is changed only where it is the whole of an italic run.
 10. check: [script-card] a card whose title in Latin letters is not its Cyrillic by the table; [cyrillic-form] a form in
    the calendar that is not the settled one, a line a form with its first entries. Both come from exact forms in the
@@ -303,6 +303,7 @@ def card_problems(series):
 # ---------------------------------------------------------------- the names in a text (STYLE 9)
 MASK = re.compile(r'"[^"\n]*"|“[^”\n]*”|\[\[[^\]\n|]*(?:\]\]|\|)|\[[^\]\n]*\]\([^)\n]*\)|\*[^*\n]+\*|https?://\S+')
 CITED = re.compile(r"To check: (?:(?!Names: |Made public: |Check: ).)*?\(cited by [^\n]*?(?=Names: |Made public: |Check: |\n|$)")
+SPELT = re.compile(r"as (?:the|he|she|it)\b[\w ]* (?:spells|prints) (?:it|them) \([^()\n]*\)")
 AUTHOR = re.compile(r"(?:(?: and|,)(?: [A-ZÀ-Ž][\w.'’-]*){1,4}){0,2}, (?:[\"“*]|\[[*\"“])"
                     r"|[^()\n]{0,40} (?:eds?\.|trans\.|comps?\.)[,)]")
 ITALIC = re.compile(r"\*([^*\n]+)\*")
@@ -332,6 +333,7 @@ def spans(text, prose=True, line=False):
         return out, left
     masks = [(m.start(), m.end(), "quotation, title or link") for m in MASK.finditer(text)]
     masks += [(m.start(), m.end(), "a document as the citing book prints it") for m in CITED.finditer(text)]
+    masks += [(m.start(), m.end(), "a name as the paper spells it") for m in SPELT.finditer(text)]
     for m in hits:
         if m.group(0) not in plain or any(s <= m.start() < t for s, t, _ in out if text[s - 1:s] == "*"):
             continue                                     # a longer form that stays; a title changed already
