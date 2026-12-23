@@ -1337,80 +1337,18 @@ entries:
     when: Sept. 4
     date: '1961-09-04'
     thread: foreign-aid
-    c: Foreign Assistance Act signed, [75 Stat. 424](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg424-2.pdf).{1} AID created; Congress denies the Treasury borrowing, granting long-term authorizations instead.{2} Kennedy, signing, hopes Congress will provide the funds to meet the commitments it undertook.{3}
+    c: 'Foreign Assistance Act signed, [75 Stat. 424](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg424-2.pdf).{1} AID created; Congress denies the Treasury borrowing, granting long-term authorizations instead.{2} Kennedy, signing, hopes Congress will provide the funds to meet the commitments it undertook.{3} The act bars aid to Cuba and lets the President embargo all trade with it, drops the Hays–Douglas amendment aimed at Egypt''s Suez ban, and widens investment guaranties. The guaranty authority against political risks: $1 billion.{4}'
     n: '[FRUS 1961–63, IX, doc. 116](https://history.state.gov/historicaldocuments/frus1961-63v09/d116) (editorial note). Statement by the President Upon Signing the Foreign Assistance Act, [1961 Pub. Papers 588](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=646) (Sept. 4, 1961). Statute (K–J Cong. II.J.2). [[w.sorensen-kennedy]], 538 (the signing statement, after Belgrade); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 424. [FRUS 1961–63, VII–IX, microfiche supp., doc. 395](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d395) (Cuba, Suez, guaranties). See [[cal.1961-03-22.foreign-aid]]. Names: Kennedy.'
     src:
-      c: df64958a
+      c: 2f1fc973
       rows:
         - 'https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg424-2.pdf: 1'
         - 'w.sorensen-kennedy 538: 1'
         - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=646: 1'
         - 'w.kaplan-mcnamara-ascendancy-1961-1965 424: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v09/d116: 3'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d395: 4'
     tags: [name:kennedy-john-f, ok:name-untagged]
-    conflict:
-      - field: c
-        ours: Foreign Assistance Act signed, [75 Stat. 424](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg424-2.pdf). AID created; Congress denies the Treasury borrowing, granting long-term authorizations instead. Kennedy, signing, hopes Congress will provide the funds to meet the commitments it undertook.
-        theirs: 'Foreign Assistance Act signed, [75 Stat. 424](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg424-2.pdf). AID created; Congress denies the Treasury borrowing, granting long-term authorizations instead. The act bars aid to Cuba and lets the President embargo all trade with it, drops the Hays–Douglas amendment aimed at Egypt''s Suez ban, and widens investment guaranties. The guaranty authority against political risks: $1 billion.'
-        base: Foreign Assistance Act signed, [75 Stat. 424](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg424-2.pdf). AID created; Congress denies the Treasury borrowing, granting long-term authorizations instead.
-        from: git merge lists/cal/196109.yaml
-      - field: cuts
-        ours:
-          -
-            - 121
-            - '1'
-          -
-            - 217
-            - '2'
-          -
-            - 311
-            - '3'
-        theirs:
-          -
-            - 121
-            - '1'
-          -
-            - 217
-            - '2'
-          -
-            - 386
-            - '3'
-          -
-            - 446
-            - '4'
-        base:
-          -
-            - 121
-            - '1'
-          -
-            - 217
-            - '2'
-        from: git merge lists/cal/196109.yaml
-      - field: src
-        ours:
-          c: df64958a
-          rows:
-            - 'https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg424-2.pdf: 1'
-            - 'w.sorensen-kennedy 538: 1'
-            - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=646: 1'
-            - 'w.kaplan-mcnamara-ascendancy-1961-1965 424: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v09/d116: 3'
-        theirs:
-          c: 6ff48a23
-          rows:
-            - 'https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg424-2.pdf: 1'
-            - 'w.sorensen-kennedy 538: 1'
-            - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=646: 1'
-            - 'w.kaplan-mcnamara-ascendancy-1961-1965 424: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d395: 4'
-        base:
-          c: a8773258
-          rows:
-            - 'https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg424-2.pdf: 1'
-            - 'w.sorensen-kennedy 538: 1'
-            - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=646: 1'
-            - 'w.kaplan-mcnamara-ascendancy-1961-1965 424: 1'
-        from: git merge lists/cal/196109.yaml
     short: AID created, long-term borrowing denied
     time_range:
       - 1961-09-04T13:00Z
@@ -1750,10 +1688,10 @@ entries:
     place: moscow
     thread: soviet-union
     also: [press-and-broadcasting, berlin-and-vienna]
-    c: 'Moscow.{1} Khrushchev with Sulzberger of the *New York Times*, five hours, invited by Yuri Zhukov''s cable of Aug. 26.{2} Material for front-page articles, and a note for Kennedy alone: "some sort of informal contact . . . to find a means of settling the crisis without damaging the prestige of the United States"; agreement "in principle with the peace treaty and a free city." Sulzberger mails it Sept. 10.{3} He gives a preliminary answer to the American and British testing proposal; the *Times* prints the interview Sept. 8.{4} The message: if Kennedy agrees in principle he might say, through informal contacts, how to solve the problem, by what forms and stages, and how to prepare opinion without endangering his prestige or the United States''; otherwise contacts are useless.{5} By the CIA''s review, he tells Sulzberger that a peace treaty would legalize free access with its substance unchanged; without a treaty with both Germanys, communications would need agreement with East Germany; the UN could take up Berlin if the four powers failed; super-powerful bombs would make "aggressors think twice," the Soviet Union obliged to have no lesser capability than the United States, Britain and France, and to go on testing.{6}'
+    c: 'Moscow.{1} Khrushchev with Sulzberger of the *New York Times*, five hours, invited by Yuri Zhukov''s cable of Aug. 26.{2} Material for front-page articles, and a note for Kennedy alone: "some sort of informal contact . . . to find a means of settling the crisis without damaging the prestige of the United States"; agreement "in principle with the peace treaty and a free city." Sulzberger mails it Sept. 10.{3} He gives a preliminary answer to the American and British testing proposal; the *Times* prints the interview Sept. 8.{4} The message: if Kennedy agrees in principle he might say, through informal contacts, how to solve the problem, by what forms and stages, and how to prepare opinion without endangering his prestige or the United States''; otherwise contacts are useless.{5} By the CIA''s review, he tells Sulzberger that a peace treaty would legalize free access with its substance unchanged; without a treaty with both Germanys, communications would need agreement with East Germany; the UN could take up Berlin if the four powers failed; super-powerful bombs would make "aggressors think twice," the Soviet Union obliged to have no lesser capability than the United States, Britain and France, and to go on testing.{6} It would be untimely, he tells him also, to say atomic weapons would not be used in war; a losing side with them would "undoubtedly" use them.{7}'
     n: '[FRUS 1961–63, V, doc. 118](https://history.state.gov/historicaldocuments/frus1961-63v05/d118). [FRUS 1961–63, V, doc. 122](https://history.state.gov/historicaldocuments/frus1961-63v05/d122) ("It would be untimely at present to say that in the event of war, atomic weapons would not be employed"; if both pledged and kept stockpiles and the imperialists attacked, "any side" losing would use its bombs; "past years" he had favored a no-first-use agreement); [FRUS 1961–63, VII, doc. 67](https://history.state.gov/historicaldocuments/frus1961-63v07/d67) (n.2); [FRUS 1961–63, XIV, doc. 146](https://history.state.gov/historicaldocuments/frus1961-63v14/d146) (the message quoted in the Editorial Note). [[w.fursenko-khrushchevs-cold-war]], 388, 390; [[w.guan-vietnamese-communists-relations-with]], 199 (by Sulzberger: Khrushchev asks him to take Kennedy a message proposing direct contact on Berlin; a Laotian settlement, he thinks, would appeal to Kennedy and better the air for Berlin). Made public: [[w.guan-vietnamese-communists-relations-with]], 199 (1997). Check: Survey 1961, 262, dates the Sulzberger interview Sept. 6 and the altered transcript Sept. 7 (see cal.1961-09-07.soviet-union). To check: [[w.sulzberger-last-of-the-giants]], 786, 801–2 (cited by [[w.fursenko-khrushchevs-cold-war]], 388 n.1, 390 n.12); C. L. Sulzberger, "The Two K''s and Germany," New York Times, Nov. 6, 1966, 10 (cited by Slusser, 209–210) (cited by [[w.guan-vietnamese-communists-relations-with]], 199 n.78a); FO 371/159947, DF 2231/381, Aug. 11, 1961, Foreign Office minutes: extract of Moscow telegram 1447 on a private communication from Khrushchev to Macmillan (cited by [[w.guan-vietnamese-communists-relations-with]], 199 n.78b); [[w.burr-new-sources-on-the]], 21–24, 32, 21–24 (cited by [[w.guan-vietnamese-communists-relations-with]], 199 n.78c). See [[cal.1961-08-29.berlin-and-vienna]]. Names: Khrushchev, Sulzberger, Kennedy.'
     src:
-      c: d44cd0ec
+      c: a1c319b0
       rows:
         - 'w.fursenko-khrushchevs-cold-war 388, 390: 1, 2, 3'
         - 'via w.fursenko-khrushchevs-cold-war 390 n.12: 2'
@@ -1761,97 +1699,8 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d67: 4'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d146: 5'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d118: 6'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d122: 7'
     tags: [name:khrushchev-nikita-s, name:sulzberger-c-l, name:kennedy-john-f, a:place:moscow, a:polity:us]
-    conflict:
-      - field: c
-        ours: 'Moscow. Khrushchev with Sulzberger of the *New York Times*, five hours, invited by Yuri Zhukov''s cable of Aug. 26. Material for front-page articles, and a note for Kennedy alone: "some sort of informal contact . . . to find a means of settling the crisis without damaging the prestige of the United States"; agreement "in principle with the peace treaty and a free city." Sulzberger mails it Sept. 10. He gives a preliminary answer to the American and British testing proposal; the *Times* prints the interview Sept. 8. The message: if Kennedy agrees in principle he might say, through informal contacts, how to solve the problem, by what forms and stages, and how to prepare opinion without endangering his prestige or the United States''; otherwise contacts are useless. By the CIA''s review, he tells Sulzberger that a peace treaty would legalize free access with its substance unchanged; without a treaty with both Germanys, communications would need agreement with East Germany; the UN could take up Berlin if the four powers failed; super-powerful bombs would make "aggressors think twice," the Soviet Union obliged to have no lesser capability than the United States, Britain and France, and to go on testing.'
-        theirs: 'Moscow. Khrushchev with Sulzberger of the *New York Times*, five hours, invited by Yuri Zhukov''s cable of Aug. 26. Material for front-page articles, and a note for Kennedy alone: "some sort of informal contact . . . to find a means of settling the crisis without damaging the prestige of the United States"; agreement "in principle with the peace treaty and a free city." Sulzberger mails it Sept. 10. He gives a preliminary answer to the American and British testing proposal; the *Times* prints the interview Sept. 8. The message: if Kennedy agrees in principle he might say, through informal contacts, how to solve the problem, by what forms and stages, and how to prepare opinion without endangering his prestige or the United States''; otherwise contacts are useless. Early in September he tells Sulzberger it would be untimely to say atomic weapons would not be used in war, and that a losing side with them would "undoubtedly" use them.'
-        base: 'Moscow. Khrushchev with Sulzberger of the *New York Times*, five hours, invited by Yuri Zhukov''s cable of Aug. 26. Material for front-page articles, and a note for Kennedy alone: "some sort of informal contact . . . to find a means of settling the crisis without damaging the prestige of the United States"; agreement "in principle with the peace treaty and a free city." Sulzberger mails it Sept. 10. He gives a preliminary answer to the American and British testing proposal; the *Times* prints the interview Sept. 8. The message: if Kennedy agrees in principle he might say, through informal contacts, how to solve the problem, by what forms and stages, and how to prepare opinion without endangering his prestige or the United States''; otherwise contacts are useless.'
-        from: git merge lists/cal/196109.yaml
-      - field: cuts
-        ours:
-          -
-            - 7
-            - '1'
-          -
-            - 114
-            - '2'
-          -
-            - 401
-            - '3'
-          -
-            - 519
-            - '4'
-          -
-            - 771
-            - '5'
-          -
-            - 1214
-            - '6'
-        theirs:
-          -
-            - 7
-            - '1'
-          -
-            - 114
-            - '2'
-          -
-            - 401
-            - '3'
-          -
-            - 519
-            - '4'
-          -
-            - 771
-            - '5'
-          -
-            - 942
-            - '6'
-        base:
-          -
-            - 7
-            - '1'
-          -
-            - 114
-            - '2'
-          -
-            - 401
-            - '3'
-          -
-            - 519
-            - '4'
-          -
-            - 771
-            - '5'
-        from: git merge lists/cal/196109.yaml
-      - field: src
-        ours:
-          c: d44cd0ec
-          rows:
-            - 'w.fursenko-khrushchevs-cold-war 388, 390: 1, 2, 3'
-            - 'via w.fursenko-khrushchevs-cold-war 390 n.12: 2'
-            - 'w.guan-vietnamese-communists-relations-with 199: ?'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d67: 4'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d146: 5'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d118: 6'
-        theirs:
-          c: a9769785
-          rows:
-            - 'w.fursenko-khrushchevs-cold-war 388, 390: 1, 2, 3'
-            - 'via w.fursenko-khrushchevs-cold-war 390 n.12: 2'
-            - 'w.guan-vietnamese-communists-relations-with 199: ?'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d122: 6'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d146: 5'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d67: 4'
-        base:
-          c: c18bf03d
-          rows:
-            - 'w.fursenko-khrushchevs-cold-war 388, 390: 1, 2, 3'
-            - 'via w.fursenko-khrushchevs-cold-war 390 n.12: 2'
-            - 'w.guan-vietnamese-communists-relations-with 199: ?'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d67: 4'
-            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d146: 5'
-        from: git merge lists/cal/196109.yaml
     time_range:
       - 1961-09-05T06:00Z
       - 1961-09-05T14:00Z
