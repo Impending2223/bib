@@ -3447,3 +3447,10 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - Strauss's visit of November 1961: Franz Josef Strauß, *Erinnerungen*, 357.
 - The Bundestag's foreign affairs committee on the Soviet memorandum of Dec. 27 (`cal.1962-01-25.west-germany-2`): *Auswärtiger Ausschuss des Deutschen Bundestages 1961-1965*, I, 49-62.
 - The Council of Jan. 17 and the White House talk of Jan. 18, 1962: FRUS 1961-63, XIII, 353-355, and XIV, 767 (XIV, doc. 273, notes on the Berlin meeting of Jan. 18).
+
+## Documents diplomatiques français, 1962, I, run r03 (ddf-1962-1-r03, a Sonnet reader, merged Dec. 23, 2026)
+### Sources not reached
+- Buron, *Carnets politiques de la guerre d'Algérie* (1965), 191-235, and Malek, *L'Algérie à Évian* (1995), 211-30, on Les Rousses (DDF 1962, I, no. 65, 200 n.1): neither in the series; `cal.1962-02-12.africa-algeria-morocco`.
+- DDF 1961, I, no. 286, and II, no. 54, on the Évian conference and the Lugrin talks (cited by DDF 1962, I, no. 65, 200 n.1), not read: `cal.1961-05-20.africa-algeria-morocco`, `cal.1961-07-20.africa-algeria-morocco`.
+### To settle
+- Which Vance held Central African affairs at State in March 1962: the volume says Cyrus; FRUS 1961-63, XX, doc. 148 has Sheldon B. (persons list): `cal.1962-03-01.congo`.
