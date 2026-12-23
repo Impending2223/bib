@@ -51,9 +51,9 @@ The queue's item stays a separate job, after this one. The check takes about 5 m
 
 ## What was built
 
-Steps 1, 2, 3, 5, 6 and 7 are done, on `claude/build-design`. Step 4, the browser's part, is not, and waits on the owner's word.
+Steps 1, 2, 3, 5, 6 and 7 are done, on `claude/build-design`. Step 4, the browser's part, is left out, by the owner's word that evening.
 
-- **Why step 4 waits.** With the other steps done, it has little left to save. The calendar, Threads and Places pages show entries 435,569 times, and only 114,061 of those differ. An entry is now made once for all the pages on which the same of its citations and characters are first, so the firsts cost about 30,000 entries made again, well under a minute of the build. The pages stay as they were, and need no script.
+- **Why step 4 is left out.** With the other steps done, it has little left to save. The calendar, Threads and Places pages show entries 435,569 times, and only 114,061 of those differ. An entry is now made once for all the pages on which the same of its citations and characters are first, so the firsts cost about 30,000 entries made again, well under a minute of the build. The pages stay as they were, and need no script.
 - **The time.** The whole build took 6 minutes 49 seconds on a machine with four processors, against about 35 minutes for the old code there. The old code took 57 on the publishing machine, so the build there may take 11 to 14; the first publication will show.
 - **The proof.** Of the 1,846 files a build writes, 1,836 are the same as the old code's, byte for byte, in runs with different `PYTHONHASHSEED`. The other 10 (eight feeds, their list, the calendar's ebook) differ only in the time of building they carry.
 - **Step 1.** The old build, watched for the files it opened, read none under `rules/`, `work/`, `archive/`, `notes/guide/` or `.claude/`, nor `CLAUDE.md`.
