@@ -1,89 +1,82 @@
-"""STYLE: each document of a FRUS reading list printed whole, with the lines a patch tells from it under it.
+"""STYLE: FRUS documents of a reading list, each printed whole beside every entry that cites it, for the check from the page.
 
-    python3 tools/daybook/frus_beside.py TEXT PATCH [PATCH...] [--from N] [--to M]
-    python3 tools/daybook/frus_beside.py TEXT --calendar [--from N] [--to M]
+    python3 tools/daybook/frus_beside.py notes/frus-reading/1966-06-1.tsv              the documents, numbered, with their sizes
+    python3 tools/daybook/frus_beside.py notes/frus-reading/1966-06-1.tsv 1 2 3        documents 1 to 3, beside the calendar's entries
+    python3 tools/daybook/frus_beside.py notes/frus-reading/1966-06-1.tsv 1 --in P...  beside the ops of these patches instead
 
-For the reader's check before handing in (rules/briefs/reader.md): the page is before the eye again beside its lines,
-not remembered. TEXT is the copy tools/daybook/frus_text.py made for the list; PATCH the reader's patch. --from and
---to take a stretch of the list's documents by their place in it (1 is the first), so that the whole can be read in
-parts. Under each document, every op whose text links the document's address: the id, day and hour, the line (`c`) and
-the note (`n`), or for another op its fields. A document no op cites is marked "NO LINE CITES THIS DOCUMENT". The
-persons listed at a document's foot are left out. With --calendar the lines are those of the calendar as it stands,
-for a list already merged that never had the check. Reads only, and writes no file. Test: tests/unit/test_frus_beside.py.
+A print is cut into parts of at most LIMIT characters at a line's end, so that no terminal cuts it: `--part 2` gives the
+next. An op or entry belongs to a document when its text holds the document's link. Links are shortened in the print.
+Reads only; the text is frus_texts.py's.
 """
+import argparse
 import glob
 import os
 import re
+import subprocess
 import sys
-
-import yaml
+import tempfile
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
-
-HEAD = re.compile(r"^(?:=== |frus:).*historicaldocuments/(\S+)\s*$", re.M)
-
-
-def documents(text):
-    """[(address, the document's text)] in the order of the copy."""
-    at = list(HEAD.finditer(text))
-    return [(m.group(1), text[m.start():(at[i + 1].start() if i + 1 < len(at) else len(text))].split("\n-- persons,")[0].rstrip())
-            for i, m in enumerate(at)]
+LIMIT = 27000
+URL = re.compile(r"\]\(https://history\.state\.gov/[^)]*\)")
 
 
-def lines_of(op):
-    """An op as printed: what it tells, without its tags and threads."""
-    kind = next(iter(op))
-    body = op[kind]
-    e = body.get("entry", body) if isinstance(body, dict) else {"": body}
-    head = " ".join(str(e[k]) for k in ("id", "when", "time") if e.get(k))
-    rest = [k for k in e if k not in ("id", "when", "time", "date", "tags", "thread", "also", "place", "base", "src")]
-    return "\n".join(["[%s] %s" % (kind, head)] + ["  %s: %s" % (k, e[k]) for k in rest])
+def documents(tsv):
+    with tempfile.TemporaryDirectory() as d:
+        subprocess.run([sys.executable, os.path.join(ROOT, "tools/daybook/frus_texts.py"), tsv, d], check=True, stdout=subprocess.DEVNULL)
+        with open(os.path.join(d, os.path.basename(tsv)[:-4] + ".txt"), encoding="utf-8") as f:
+            parts = f.read().split("=" * 100 + "\n")[1:]
+    return [(p.split(" | ")[0].split(":", 1)[1], p.strip()) for p in parts]
 
 
-def cites(op, address):
-    return re.search(re.escape(address) + r"(?!\w)", yaml.safe_dump(op, allow_unicode=True, width=10 ** 9)) is not None
-
-
-def calendar(addresses, root=ROOT):
-    """The calendar's entries whose note links one of the addresses, as `add` ops."""
-    out = []
-    for p in sorted(glob.glob(os.path.join(root, "lists", "cal", "1*.yaml"))):
+def pieces(paths):
+    """Every op of the patches, or every entry of the calendar, as the text of its file."""
+    if paths:
+        for p in paths:
+            with open(p, encoding="utf-8") as f:
+                for x in re.split(r"(?m)^(?= *- (?:add|edit|cite|add-words|primary|to-check|check|src|names|also|follows|tag|variant|combine|delete|move|perhaps)\b)", f.read()):
+                    yield x.rstrip()
+        return
+    for p in sorted(glob.glob(os.path.join(ROOT, "lists/cal/*.yaml"))):
         with open(p, encoding="utf-8") as f:
-            text = f.read()
-        if any(a in text for a in addresses):
-            es = yaml.load(text, getattr(yaml, "CSafeLoader", yaml.SafeLoader)).get("entries") or []
-            out += [{"add": {"entry": e}} for e in es if any(a in (e.get("n") or "") for a in addresses)]
-    return out
+            for x in re.split(r"(?m)^(?= *- id: )", f.read()):
+                yield x.rstrip()
 
 
 def main(argv):
-    lo, hi, files = 1, None, []
-    it = iter(argv)
-    for a in it:
-        if a == "--from":
-            lo = int(next(it))
-        elif a == "--to":
-            hi = int(next(it))
-        else:
-            files.append(a)
-    if "--calendar" in files:
-        files = [files[0], None]
-    if len(files) < 2:
-        sys.exit(__doc__)
-    with open(files[0], encoding="utf-8") as f:
-        docs = documents(f.read())
-    ops = []
-    if files[1] is None:
-        ops = calendar([a for a, _ in docs])
-    for p in filter(None, files[1:]):
-        with open(p, encoding="utf-8") as f:
-            ops += yaml.safe_load(f).get("ops") or []
-    for i, (address, text) in enumerate(docs[lo - 1:hi], lo):
-        mine = [lines_of(o) for o in ops if cites(o, address)]
-        print("%s\n\n--- %d of %d: THE LINES TOLD FROM IT ---\n%s\n" % (
-            text, i, len(docs), "\n".join(mine) or "NO LINE CITES THIS DOCUMENT"))
-    return 0
+    a = argparse.ArgumentParser()
+    a.add_argument("list")
+    a.add_argument("number", nargs="*", type=int)
+    a.add_argument("--in", dest="patches", nargs="+")
+    a.add_argument("--part", type=int, default=1)
+    a = a.parse_intermixed_args(argv)
+    docs = documents(a.list)
+    if not a.number:
+        for n, (key, text) in enumerate(docs, 1):
+            print("%3d  %-24s %7d characters  %s" % (n, key, len(text), text.split("\n")[3][:90] if text.count("\n") > 3 else ""))
+        return
+    want = [docs[n - 1] for n in a.number]
+    found = {key: [] for key, _ in want}
+    for x in pieces(a.patches):
+        for key in found:
+            if re.search(re.escape(key) + r"(?!\d)", x):
+                found[key].append(x)
+    out = []
+    for key, text in want:
+        out.append("=" * 80 + "\n" + text + "\n" + "-" * 30 + " %d entries of %s " % (len(found[key]), key) + "-" * 30)
+        out += [URL.sub("]", x) for x in found[key]]
+    parts, now = [], ""
+    for line in "\n".join(out).split("\n"):
+        for bit in [line[i:i + LIMIT] for i in range(0, len(line), LIMIT)] or [""]:
+            if len(now) + len(bit) + 1 > LIMIT:
+                parts.append(now)
+                now = ""
+            now += bit + "\n"
+    parts.append(now)
+    if not 1 <= a.part <= len(parts):
+        sys.exit("parts 1 to %d" % len(parts))
+    print(parts[a.part - 1] + "[part %d of %d%s]" % (a.part, len(parts), "; next: --part %d" % (a.part + 1) if a.part < len(parts) else ""))
 
 
 if __name__ == "__main__":
-    sys.exit(main(sys.argv[1:]))
+    main(sys.argv[1:])
