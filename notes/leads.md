@@ -3422,3 +3422,19 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - The Washington Assessment Team's report on Central America (XII, doc. 84 n.2, not found): `cal.1961-04.latin-america-2`.
 ### Names not settled
 - "Moore of Wilson Packing Co.", de la Torre (XII, doc. 173) and Sengier (XX, doc. 125): first names not given; `cal.1961-09-26.latin-america-2`, `cal.1961-09-27.latin-america-3`, `cal.1961-09-27.congo`.
+
+## FRUS Sept. 29-30, 1961 (frus-1961-09-10, Sonnet and Haiku readers, merged Dec. 23, 2026)
+
+- FRUS 1961-63, VI, doc. 21, the full text of Khrushchev's letter of Sept. 29, with the seven paragraphs on Laos that XIV, doc. 162 and VII, doc. 76 do not print (`cal.1961-09-29.soviet-union`).
+- *United States-Vietnam Relations*, bk. 11, 258-290, the INR paper of Sept. 29 (`cal.1961-09-29.vietnam-4`).
+- *Declassified Documents*, 1984, 232, and 1978, 144B and C: the Paris talk of Sept. 30 (`cal.1961-09-30.berlin-and-vienna-4`).
+- Luns's speech on West New Guinea (FRUS 1961-63, XXIII, doc. 194): its day and text (`cal.1961-09-29.west-new-guinea`).
+- NIE 11-61 on the USSR (VII, doc. 78): date not declassified (`cal.1961-09.soviet-union-4`).
+- The Panofsky panel's report: its date and text (VII, doc. 77; `cal.1961-09-29.testing-3`).
+- Thompson's border-control system: FRUS 1961-63, I, doc. 132 (`cal.1961-09-29.vietnam-3`).
+- Bowles to Kennedy, paras. 7-12 and the enclosed statement, not printed (XII, doc. 85), and the Internal Security Assessment and Programming Team's report (`cal.1961-04-27.latin-america`).
+- Department telegrams 767-769 to Brussels (XX, doc. 128); Gullion's telegrams 814 and 823 (XX, doc. 127).
+- Rusk-Meyer telephone memorandum, Sept. 29, 7:51 p.m. (XVII, doc. 113 n.2).
+- Mansfield's statements on two Germanies: days and words (`cal.1961-09-29.berlin-and-vienna-4`).
+- XII, doc. 85 dates the decision to form the team to May 1961, but its talks ran from Apr. 27 (`cal.1961-05.latin-america-6`).
+- XXI, doc. 234: Calhoun's full name, taken as the register's Chad F. Calhoun (`cal.1961-09-29.ghana`).
