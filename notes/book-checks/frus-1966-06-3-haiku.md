@@ -46,3 +46,7 @@ None. Every act or meeting the copy reports is told, as planned where the copy g
 ## Name keys not found
 
 Morell (CIA), Givens, Coward, Cowherd, Oliver (Fuels & Energy; no first name in the copy), Chow, Yasukawa, Hamilton (only William L. Hamilton is on file; Tom Hamilton stays in `n:`), Shapley, Peyrefitte, Stoltenberg, Fanfani, Huigens, Von Merkatz. These are in `n:` or `c:` as printed, with no tag.
+
+## Merger (Dec. 23, 2026): paired with the Sonnet reader's patch by document
+
+The counts above are the reader's own, before pairing. 103 of the reader's claims are released and the `zambia` thread is taken out (the tree has it). Four `add`s stand, each a unit of its own: cal.1966-06-01.vietnam-air-war (the CIA and DIA report), cal.1965-09.vietnam-air-war (Hanoi to the Egyptian journalists), cal.1965-09-16.taiwan (Chiang's memorandum), cal.1966-06-07.india (the World Bank meeting). The rest of what these `add`s had that the kept entries lacked, and units neither reader told, are `add-words` on the Sonnet entries and on cal.1960-09-10.middle-east, cal.1966-02-14.space and cal.1966-06-09.china-leadership-6. Witness rows that repeated the Sonnet reader's are taken out; two remain. The Saunders memorandum of July 27, 1967 stays in the gloss of cal.1966-08-19.israel (C16).

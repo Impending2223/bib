@@ -2693,12 +2693,13 @@ entries:
     thread: france
     also: [press-and-broadcasting]
     c: De Gaulle's broadcast interviews with Michel Droit.{1} Three times, on television, between the two ballots.{2}
-    n: '[[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, Dec. 13–15, 1965. [[w.gaulle-discours-et-messages-5]], June 7, 1968, radio and television interview with Droit, and 1968 n.39. Names: de Gaulle, Droit.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, Dec. 13–15, 1965. [[w.gaulle-discours-et-messages-5]], June 7, 1968, radio and television interview with Droit, and 1968 n.39; [[w.gaulle-lettres-notes-et-carnets-2]], editor''s note 60 to the letter of June 13, 1966, to Michel Droit (the interviews of December 1965). Names: de Gaulle, Droit.'
     src:
       c: 4dd9bc63
       rows:
         - 'w.gaulle-lettres-notes-et-carnets-2 Aide-mémoire chronologique, Dec. 13–15, 1965: 1'
         - 'w.gaulle-discours-et-messages-5 June 7, 1968, radio and television interview with Droit, and 1968 n.39: 2'
+        - 'w.gaulle-lettres-notes-et-carnets-2 editor''s note 60 to the letter of June 13, 1966, to Michel Droit: ?'
     tags: [name:de-gaulle-charles, name:michel-droit]
   - id: cal.1965-12-13.soviet-union
     when: Dec. 13
@@ -3940,6 +3941,15 @@ entries:
       - 1965-12-17T22:00Z
       - 1965-12-18T07:00Z
     range_basis: record
+  - id: cal.1965-12-18.space
+    when: Dec. 18
+    date: '1965-12-18'
+    place: new-york-city
+    thread: space
+    also: [united-nations]
+    c: New York. Goldberg tells the General Assembly's First Committee that the United States will make a definite proposal for a treaty governing activities on celestial bodies.
+    n: '[FRUS 1964–68, XI, doc. 124](https://history.state.gov/historicaldocuments/frus1964-68v11/d124) (n.4). To check: Department of State *Bulletin*, Jan. 31, 1966, 163-67 (cited by FRUS 1964–68, XI, doc. 124 n.4). Names: Goldberg.'
+    tags: [name:goldberg-arthur-j]
   - id: cal.1965-12-19.vietnam-pause
     when: Dec. 19
     date: '1965-12-19'
@@ -6202,17 +6212,18 @@ entries:
     date: '1965-12-31'
     place: paris
     thread: vietnam-pause
-    c: Goldberg with de Gaulle at Paris, on the pause.{2} Johnson has a personal message handed to de Gaulle; neither it nor de Gaulle's reply is to be published.{4} Check.{3}
+    c: 'Goldberg with de Gaulle at Paris, on the pause.{2} Johnson has a personal message handed to de Gaulle; neither it nor de Gaulle''s reply is to be published.{4} Check.{3} Johnson''s message of Dec. 29: the United States seeks a solution to end the war and has stopped bombing since Christmas, but cannot stop its other operations while North Vietnam''s against the South go on.{5}'
     cut_from:
       '2': '1'
       '3': '1'
-    n: '[FRUS 1964–68, III, doc. 278](https://history.state.gov/historicaldocuments/frus1964-68v03/d278). [[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, Dec. 31, 1965. [[w.gaulle-discours-et-messages-5]], Feb. 21, 1966, on Vietnam and n.41. See [[cal.1965-12-24.vietnam]]. Names: Goldberg, de Gaulle.'
+    n: '[FRUS 1964–68, III, doc. 278](https://history.state.gov/historicaldocuments/frus1964-68v03/d278). [[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, Dec. 31, 1965. [[w.gaulle-discours-et-messages-5]], Feb. 21, 1966, on Vietnam and n.41. [[w.gaulle-lettres-notes-et-carnets-2]], Jan. 5, 1966, to Lyndon B. Johnson, with editor''s note 10. See [[cal.1965-12-24.vietnam]]. Names: Goldberg, de Gaulle.'
     src:
-      c: 0358fb79
+      c: 5c94e28a
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v03/d278: 2, 3'
         - 'w.gaulle-lettres-notes-et-carnets-2 Aide-mémoire chronologique, Dec. 31, 1965: 2, 3'
         - 'w.gaulle-discours-et-messages-5 Feb. 21, 1966, on Vietnam and n.41: 4'
+        - 'w.gaulle-lettres-notes-et-carnets-2 Jan. 5, 1966, to Lyndon B. Johnson, with editor''s note 10: 5'
     tags: [name:goldberg-arthur-j, name:de-gaulle-charles, a:place:paris]
     time_range:
       - 1965-12-31T08:00Z
@@ -7254,3 +7265,74 @@ entries:
     also: [economy]
     c: The National Assembly approves the V Plan of modernization and equipment, for 1966–70.
     n: '[[w.gaulle-discours-et-messages-5]], Feb. 21, 1966, on economic policy, n.15. Check: the day; the place.'
+  - id: cal.1965-12.elections-1968-nixon
+    when: By Dec.
+    date: 1965-12
+    at: before 1965-12-01
+    thread: elections-1968-nixon
+    also: [republican-party]
+    c: 'Nixon the favorite for 1968 in every poll of Republican county chairmen; the rank and file hesitate: "He can''t win. . . . Nixon is a loser."'
+    n: '[[w.buchanan-greatest-comeback]], 21. Names: Nixon. Check: the polls Buchanan means.'
+    tags: [name:nixon-richard-m]
+  - id: cal.1965-12.elections-1968
+    when: Dec., early
+    date: 1965-12
+    at: before 1965-12-11
+    place: belleville-il
+    thread: elections-1968
+    also: [elections-1966]
+    c: 'By Buchanan''s account: Belleville, Ill. Nixon speaks at a Republican gathering, filling in for an ailing Dirksen; at the reception in the cartoonist Hesse''s kitchen Buchanan, losing enthusiasm after three years of editorials and sure Nixon will run, Romney his only serious rival, asks to get aboard his 1968 campaign early. Nixon: 1968 hinges on the party''s recouping its 1964 losses, his energies on 1966; he asks what Buchanan writes.'
+    n: '[[w.buchanan-greatest-comeback]], 25–26. Made public: 2014 ([[w.buchanan-greatest-comeback]], 25–26). Names: Nixon, Buchanan, Dirksen, Hesse, Romney.'
+    tags: [name:nixon-richard-m, name:buchanan-patrick-j, name:dirksen-everett, name:don-hesse, name:romney-george-w]
+  - id: cal.1965-12.elections-1968-2
+    when: Dec., early
+    date: 1965-12
+    at: before 1965-12-11
+    place:
+      - belleville-il
+      - st-louis
+    thread: elections-1968
+    follows:
+      - cal.1965-12.elections-1968
+    c: Driving from Belleville to the St. Louis airport the next morning, Nixon questions Hesse intently about Buchanan.
+    n: '[[w.buchanan-greatest-comeback]], 26. Made public: 2014 ([[w.buchanan-greatest-comeback]], 26). Names: Nixon, Hesse, Buchanan.'
+    tags: [name:nixon-richard-m, name:don-hesse, name:buchanan-patrick-j]
+  - id: cal.1965-12.elections-1968-3
+    when: Dec.
+    date: 1965-12
+    place:
+      - new-york-city
+      - st-louis
+    thread: elections-1968
+    also: [press-and-broadcasting]
+    follows:
+      - cal.1965-12.elections-1968-2
+    c: Nixon telephones Buchanan from New York to come and talk further, then asks Amberg, publisher of the *Globe-Democrat*, leave for the visit; Amberg gives it.
+    n: '[[w.buchanan-greatest-comeback]], 26. Made public: 2014 ([[w.buchanan-greatest-comeback]], 26). Names: Nixon, Buchanan, Amberg.'
+    tags: [name:nixon-richard-m, name:buchanan-patrick-j, name:richard-h-amberg]
+  - id: cal.1965-12.elections-1968-4
+    when: Dec.
+    date: 1965-12
+    place: new-york-city
+    thread: elections-1968
+    also: [elections-1966, economy-tax-adjustment]
+    follows:
+      - cal.1965-12.elections-1968-3
+    c: 'By Buchanan''s account: New York. After hours of waiting in Woods''s office, Buchanan is interviewed by Nixon for three hours on the war, the conservative movement, civil rights and ideology: "You''re not as conservative as Bill Buckley, are you?" Nixon takes a call from Senator Williams of Delaware on strategy for the tax legislation. He offers a year at $13,500 ($12,000 rate for six months, $15,000 for six) to handle mail, help with a monthly column for the North American Newspaper Alliance and work in the 1966 elections; Buchanan accepts, and Nixon calls the publisher.'
+    n: '[[w.buchanan-greatest-comeback]], 26–27. Made public: 2014 ([[w.buchanan-greatest-comeback]], 26–27). Names: Buchanan, Nixon, Woods, Williams, Buckley.'
+    tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:woods-rose-mary, name:williams-john-j, name:buckley-william-f-jr]
+  - id: cal.1965-12.cambodia
+    when: Dec.
+    date: 1965-12
+    thread: cambodia
+    c: Sihanouk's government asks the ICC and the Geneva Co-Chairmen to control Cambodia's frontiers. The British and Canadians, encouraged by Washington, react favorably.
+    n: '[FRUS 1964–68, XXVII, doc. 180](https://history.state.gov/historicaldocuments/frus1964-68v27/d180). Made public: FRUS 1964–68, XXVII (2000). Names: Sihanouk. Check: the day.'
+    tags: [name:norodom-sihanouk, ok:fields-place]
+  - id: cal.1965-12.canada
+    when: Dec., early
+    date: 1965-12
+    at: before 1965-12-01
+    thread: canada
+    also: [economy]
+    c: Canada agrees to lower its reserves in 1966 to slightly below July 1963's $2.7 billion, to buy its own obligations held in the U.S. if need be, and to sell the U.S. $200 million of gold; the U.S. keeps its market open to new Canadian long-term issues.
+    n: '[FRUS 1964–68, VIII, doc. 91](https://history.state.gov/historicaldocuments/frus1964-68v08/d91) (section 2). Made public: FRUS 1964–68, VIII (1998). See [[cal.1966-04-26.canada]].'

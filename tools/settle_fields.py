@@ -11,7 +11,11 @@ STYLE (keep it):
     side that changed it. Left where both changed it, or where the line or its cuts are open: a part number both sides
     gave may name two parts (cal.1960-01-19.defense: theirs renumbered by hand).
  3. A line (`c`) both sides changed is always left: which words stand is a judgment. So is any other field.
- 4. An entry is printed with what was done; the words added at one place by both sides are printed whole, for reading
+ 4. Numbered parts (`cuts`) both sides gave to one line, where the line itself is not open: one side numbered the old
+    line's parts, the other took the old line as one part and put new words after it. The first side's parts stand, each
+    new part takes the next number, and the second side's rows follow (join_cuts). Any other case is left. An open line
+    whose cuts do not fit it cannot be saved, and stops the run at its file: settle that entry by hand and run again.
+ 5. An entry is printed with what was done; the words added at one place by both sides are printed whole, for reading
     (two cites of one document, or one fact told twice, are mended by hand).
 """
 import difflib
@@ -75,6 +79,37 @@ def merge_src(base, ours, theirs):
     return {**ours, "c": tc if oc == bc else oc, "rows": [r for r in o if r not in gone] + new}
 
 
+def join_cuts(line, base_src, ours, theirs):
+    """STYLE 4. ours, theirs: (cuts, src). (cuts, src) joined, or None."""
+    whole = [x for x in (ours, theirs) if x[0] and x[0][-1][0] == len(line)]
+    if len(whole) != 1 or not ours[0] or not theirs[0]:
+        return None
+    long, short = whole[0], theirs if whole[0] is ours else ours
+    end = short[0][-1][0]
+    old = [n for at, n in long[0] if at <= end]
+    if len(old) != 1 or end not in [at for at, _ in long[0]] or not isinstance(long[1], dict) or not isinstance(short[1], dict):
+        return None
+    cuts, to = [list(x) for x in short[0]], {old[0]: [n for _, n in short[0]]}
+    for at, n in long[0]:
+        if at > end:
+            new = str(max(int(m) for _, m in cuts) + 1)
+            cuts.append([at, new])
+            to[n] = [new]
+    rows, had = list(short[1].get("rows") or []), (base_src or {}).get("rows") or []
+    for r in long[1].get("rows") or []:
+        k, spec = r.rsplit(": ", 1)
+        if r in had or r in rows:
+            continue
+        if any(x.rsplit(": ", 1)[0] == k for x in rows):
+            if set(spec.split(", ")) <= set(old):                    # the old line's own source: the other side's row stands
+                continue
+            return None
+        if spec not in ("?", "all") and not all(x in to for x in spec.split(", ")):
+            return None
+        rows.append(f"{k}: {spec if spec in ('?', 'all') else ', '.join(y for x in spec.split(', ') for y in to[x])}")
+    return cuts, {"c": long[1].get("c"), "rows": rows}
+
+
 def main(dry):
     from bib import merge, store
     series = store.Series()
@@ -83,7 +118,16 @@ def main(dry):
         for sec, e in list(lst.entries()):
             if not e.get("conflict"):
                 continue
-            eid, new, keep = e["id"], dict(e), []
+            eid, new, keep, joined = e["id"], dict(e), [], False
+            by = {c.get("field"): c for c in e["conflict"]}
+            if "cuts" in by and "src" in by and not {"c", "cut_from"} & set(by):
+                j = join_cuts(e["c"], by["src"].get("base"), *((by["cuts"][k], by["src"][k]) for k in ("ours", "theirs")))
+                if j:
+                    e["conflict"] = [c for c in e["conflict"] if c.get("field") not in ("cuts", "src")]
+                    new.update(cuts=j[0], src=j[1])
+                    new["conflict"] = e["conflict"]
+                    print(f"settled: {eid}, its numbered parts")
+                    joined = True
             openline = any(c.get("field") in ("c", "cuts", "cut_from") for c in e["conflict"])
             for c in e["conflict"]:
                 f, got = c.get("field"), None
@@ -105,7 +149,7 @@ def main(dry):
                 else:
                     new[f] = got
             left += len(keep)
-            if len(keep) == len(e["conflict"]):
+            if len(keep) == len(e["conflict"]) and not joined:
                 continue
             new["conflict"] = keep
             if not keep:

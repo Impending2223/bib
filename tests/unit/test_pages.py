@@ -481,3 +481,16 @@ def test_life_chunks_years():
     assert [y for y, _ in got] == [1898, 1898, 1949, 1949, 1961]
     assert lives.life_html(s + [c]) == "".join(h for _, h in got)
     assert got[-1][1].startswith('<div class="day')
+
+
+def test_a_month_over_budget_is_reported_and_an_old_part_left_out(monkeypatch, tmp_path):
+    """A calendar page of one month over budget is marked, no split asked; a part of a thread the plan no longer
+    builds, left in build/ by an earlier build, is not measured, so no plan splits it as a thread of its own."""
+    monkeypatch.setattr(pages, "conf", lambda: {"budget": 10, "budgets": {"cal": 10},
+                                                "threads": {"laos": [{"page": "threads-laos-1960", "from": "1960-01-01"}]}})
+    for n in ("cal1960-01", "threads-laos-1960", "threads-laos-1960Q4", "threads-berlin-1961"):
+        (tmp_path / f"{n}.html").write_text("<main id=\"doc\">" + "x" * 50, encoding="utf-8")
+    rows = {r["page"]: r for r in pages.measure(str(tmp_path))}
+    assert rows["cal1960-01.html"]["over"] and rows["cal1960-01.html"]["alone"]
+    assert not rows["threads-laos-1960.html"]["alone"]
+    assert "threads-laos-1960Q4.html" not in rows and "threads-berlin-1961.html" in rows

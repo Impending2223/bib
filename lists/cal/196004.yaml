@@ -88,15 +88,19 @@ entries:
   - id: cal.1960-04-01.testing
     when: Apr. 1
     date: '1960-04-01'
+    time: '1960-04-01T05:00:00Z'
+    place: reggane
     thread: testing
-    c: France's second nuclear test, in the Algerian Sahara.
-    n: '[FRUS 1958–60, VII, pt. 2, doc. 201](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d201) (INR report no. 8374, Dec. 6, 1960: a second successful French explosion, April 1). [[w.watson-into-the-missile-age]], 577. To check: [*New York Times*, Apr. 2, 1960](https://timesmachine.nytimes.com/timesmachine/1960/04/02/issue.html) (cited by [[w.watson-into-the-missile-age]], 577 n.203). See [[cal.1960-02-13.testing]].'
+    c: France's second nuclear test, in the Algerian Sahara.{1} A small bomb, a third as powerful as that of Feb. 13, fired at 6 a.m. at Reggane.{2}
+    n: '[FRUS 1958–60, VII, pt. 2, doc. 201](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d201) (INR report no. 8374, Dec. 6, 1960: a second successful French explosion, April 1). [[w.watson-into-the-missile-age]], 577; [[w.ddf-1960]], I, no. 146, 371 and 371 n.1. To check: [*New York Times*, Apr. 2, 1960](https://timesmachine.nytimes.com/timesmachine/1960/04/02/issue.html) (cited by [[w.watson-into-the-missile-age]], 577 n.203). See [[cal.1960-02-13.testing]].'
     src:
-      c: 879bd2fa
+      c: 9ee11d59
       rows:
-        - 'w.watson-into-the-missile-age 577: all'
-        - 'via x.1960-04-02.new-york-times-french-test: all'
+        - 'w.watson-into-the-missile-age 577: 1'
+        - 'via x.1960-04-02.new-york-times-french-test: 1'
+        - 'w.ddf-1960 I, no. 146, 371 and 371 n.1: 2'
     tags: [a:polity:fr]
+    time_zone: Africa/Algiers
   - id: cal.1960-04-01.elections-1960-nixon
     when: Apr. 1
     date: '1960-04-01'
@@ -556,8 +560,14 @@ entries:
       - paris
     thread: europe-and-the-alliance
     also: [defense]
-    c: 'Gates, at the morning session of the Defense Ministers'' conference, sets out two U.S. proposals on medium-range ballistic missiles for NATO for 1963–65: U.S. production of MRBMs for deployment under SACEUR, which he prefers; or U.S. help to European multilateral production under NATO aegis, the U.S. sharing on a limited basis the cost of technical information and items needed to start production in Europe.'
-    n: '[FRUS 1958–60, VII, pt. 1, doc. 252](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d252) (editorial note); [FRUS 1958–60, VII, pt. 1, doc. 254](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d254) n.6 (the text in Polto 1970, Mar. 31; the changes as delivered in Polto 1978, Apr. 1). Made public: FRUS 1958–60, VII, pt. 1 (1993). To check: the texts. See [[cal.1960-03-31.europe-and-the-alliance]]. Names: Gates.'
+    c: 'Gates, at the morning session of the Defense Ministers'' conference, sets out two U.S. proposals on medium-range ballistic missiles for NATO for 1963–65: U.S. production of MRBMs for deployment under SACEUR, which he prefers; or U.S. help to European multilateral production under NATO aegis, the U.S. sharing on a limited basis the cost of technical information and items needed to start production in Europe.{1} Warheads would stay American, in American custody; SHAPE would plan use and siting and states commit to it in advance, depot sites included; the missile mobile, of Polaris type; Gates prefers U.S. production, a European line meaning long delay.{2}'
+    n: '[FRUS 1958–60, VII, pt. 1, doc. 252](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d252) (editorial note); [FRUS 1958–60, VII, pt. 1, doc. 254](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d254) n.6 (the text in Polto 1970, Mar. 31; the changes as delivered in Polto 1978, Apr. 1). [[w.ddf-1960]], I, no. 149, 407 n.3. [[w.akten-zur-auswartigen-politik]], no. 35, 194 n.8. Made public: FRUS 1958–60, VII, pt. 1 (1993). To check: the texts. See [[cal.1960-03-31.europe-and-the-alliance]]. Names: Gates.'
+    src:
+      c: '97364882'
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v07p1/d252: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v07p1/d254: 1'
+        - 'w.ddf-1960 I, no. 149, 407 n.3: 2'
     tags: [name:gates-thomas-s-jr]
     time_range:
       - 1960-04-01T08:00Z
@@ -665,6 +675,310 @@ entries:
     c: The Postmaster General orders the airlift of first-class mail, as Gary later charges.
     n: '[[w.cq-weekly-report]], July 1, 1960, 1132. Check: the order''s terms. Names: Gary.'
     tags: [ok:fields-place, name:gary-julian-v]
+  - id: cal.1960-04-01.europe-and-the-alliance-6
+    when: Apr. 1
+    date: '1960-04-01'
+    place: paris
+    thread: europe-and-the-alliance
+    also: [testing, west-germany]
+    c: Norstad discusses with Strauss his plan for an inspection zone against surprise attack in Central Europe.
+    n: '[[w.aapd-1961]], no. 109, 513 n.3. Names: Norstad, Strauss.'
+    tags: [name:norstad-lauris, name:strauss-franz-josef]
+  - id: cal.1960-04-01.testing-3
+    when: Apr. 1
+    date: '1960-04-01'
+    place: rambouillet
+    thread: testing
+    also: [france]
+    c: Rambouillet. De Gaulle tells Khrushchev the second French bomb, a small one, went off in the Sahara at 6 a.m.; an American correspondent had asked Khrushchev of it on Mar. 30, too soon. Neither Russians, Americans nor British rejoice, nor in part the French; France wants disarmament. Khrushchev understands the joy, but the test talks forbid congratulating; offers cooperation in the peaceful atom, if some NATO body pooling test results does not bar it. De Gaulle is ready and to publish it; Euratom has so far been of no use and cannot stop it, and France does not want Germany atomically armed.
+    n: '[[w.ddf-1960]], I, no. 146, 371–72 (10 a.m.–12:15 p.m.). Made public: [[w.ddf-1960]] (1995). Names: de Gaulle, Khrushchev.'
+    tags: [name:de-gaulle-charles, name:khrushchev-nikita-s]
+    time_range:
+      - 1960-04-01T09:00Z
+      - 1960-04-01T11:15Z
+    range_basis: record
+    time_zone: Europe/Paris
+  - id: cal.1960-04-01.africa-algeria-morocco
+    when: Apr. 1
+    date: '1960-04-01'
+    place: rambouillet
+    thread: africa-algeria-morocco
+    also: [france, africa]
+    part_of: cal.1960-04-01.testing-3
+    c: 'De Gaulle on Africa: after the war a general will to be free; France favors it, with it if possible; the Community, Morocco and Tunisia free. Algeria: a rising much lessened; a new destiny, by cease-fire and choice, secede, be French, or "Algerian Algeria" tied to France; he foresees an Algerian government associated with France. It never had a state; a million French live there, many Muslims want France; no solution while the rising lasts; withdrawal would bring chaos and East–West rivalry. France has chosen and will not change.'
+    n: '[[w.ddf-1960]], I, no. 146, 372–74. Made public: [[w.ddf-1960]] (1995). Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
+    time_range:
+      - 1960-04-01T09:00Z
+      - 1960-04-01T11:15Z
+    range_basis: record
+    time_zone: Europe/Paris
+  - id: cal.1960-04-01.africa-algeria-morocco-2
+    when: Apr. 1
+    date: '1960-04-01'
+    place: rambouillet
+    thread: africa-algeria-morocco
+    also: [france, soviet-union]
+    follows:
+      - cal.1960-04-01.africa-algeria-morocco
+    part_of: cal.1960-04-01.testing-3
+    c: 'Khrushchev: the Soviets have held back; better France than one of its allies take its place in Algeria, though indecision has cost chances. His government took de Gaulle''s September declaration as a basis and had weighed good offices; days before he left, the Algerian government tried to reach Moscow for help. De Gaulle: the war has much weakened in two years; there is no Algerian government, only men who call themselves so; it was he who offered talks on a cease-fire, and they stayed away. Khrushchev: the Soviets have not recognized it, only chance contacts; good offices would suit neither side, the rebels fearing that cease-fire and vote under the army would not be free; the war will drag on and harm France. De Gaulle: ten Muslims murdered for each Frenchman; a civil war; he asks nothing.'
+    n: '[[w.ddf-1960]], I, no. 146, 373–75. Made public: [[w.ddf-1960]] (1995). The order: after [[cal.1960-04-01.africa-algeria-morocco]], the record''s order ([[w.ddf-1960]], I, no. 146). Names: Khrushchev, de Gaulle.'
+    tags: [name:khrushchev-nikita-s, name:de-gaulle-charles]
+    time_range:
+      - 1960-04-01T09:00Z
+      - 1960-04-01T11:15Z
+    range_basis: record
+    time_zone: Europe/Paris
+  - id: cal.1960-04-01.foreign-aid-4
+    when: Apr. 1
+    date: '1960-04-01'
+    place: rambouillet
+    thread: foreign-aid
+    also: [middle-east]
+    follows:
+      - cal.1960-04-01.africa-algeria-morocco-2
+    part_of: cal.1960-04-01.testing-3
+    c: 'De Gaulle asks for a common European line toward the Arabs on development. Khrushchev: coordinate aid, a share of disarmament savings for poor lands; ready to talk arms sales again on a wider footing: in 1955 Lloyd wanted them banned to Egypt, Syria and Yemen only, not to Turkey, Iraq and Iran. De Gaulle: put it on the summit agenda; the East and West might work together, on the Nile, on disease, instead of against one another. Khrushchev accepts.'
+    n: '[[w.ddf-1960]], I, no. 146, 375–76. Made public: [[w.ddf-1960]] (1995). The order: after [[cal.1960-04-01.africa-algeria-morocco-2]], the record''s order ([[w.ddf-1960]], I, no. 146). Names: de Gaulle, Khrushchev, Lloyd.'
+    tags: [name:de-gaulle-charles, name:khrushchev-nikita-s, name:lloyd-selwyn]
+    time_range:
+      - 1960-04-01T09:00Z
+      - 1960-04-01T11:15Z
+    range_basis: record
+    time_zone: Europe/Paris
+  - id: cal.1960-04-01.china-moscow
+    when: Apr. 1
+    date: '1960-04-01'
+    place: rambouillet
+    thread: china-moscow
+    also: [soviet-union, africa]
+    follows:
+      - cal.1960-04-01.foreign-aid-4
+    part_of: cal.1960-04-01.testing-3
+    c: 'De Gaulle: where is China going, what when it is very strong? Khrushchev: it advances in giant strides; the Soviets give much aid, it pays fairly regularly, relations very good; its land along Siberia lies empty; it should take its place and be recognized; he is as hopeful of India. De Gaulle: Britain''s relations with it are hollow; Africans and Malagasy fear the Chinese and Indians will pour in. Khrushchev: African envoys told him so at the Élysée reception; they misjudge China; science can bring abundance.'
+    n: '[[w.ddf-1960]], I, no. 146, 376–78 ("à pas de géant", 376). Made public: [[w.ddf-1960]] (1995). The order: after [[cal.1960-04-01.foreign-aid-4]], the record''s order ([[w.ddf-1960]], I, no. 146). Names: de Gaulle, Khrushchev.'
+    tags: [name:de-gaulle-charles, name:khrushchev-nikita-s]
+    time_range:
+      - 1960-04-01T09:00Z
+      - 1960-04-01T11:15Z
+    range_basis: record
+    time_zone: Europe/Paris
+  - id: cal.1960-04-01.soviet-union
+    when: Apr. 1
+    date: '1960-04-01'
+    place: rambouillet
+    thread: soviet-union
+    also: [foreign-aid]
+    follows:
+      - cal.1960-04-01.china-moscow
+    part_of: cal.1960-04-01.testing-3
+    c: 'De Gaulle: surpluses beside want are a scandal for the great powers to deal with; cooperation must begin step by step, as the two systems grow alike, the East giving more room to liberty. Khrushchev: agrees things change; Westerners know Soviet life badly and Western broadcasts are laughed at; Soviet peoples have every democratic freedom; let ordinary people meet. He asks to take up Germany again, without harming the old allies though with Adenauer quarrel is certain; after lunch.'
+    n: '[[w.ddf-1960]], I, no. 146, 378–79. Made public: [[w.ddf-1960]] (1995). The order: after [[cal.1960-04-01.china-moscow]], the record''s order ([[w.ddf-1960]], I, no. 146). Names: de Gaulle, Khrushchev, Adenauer.'
+    tags: [name:de-gaulle-charles, name:khrushchev-nikita-s, name:adenauer-konrad]
+    time_range:
+      - 1960-04-01T09:00Z
+      - 1960-04-01T11:15Z
+    range_basis: record
+    time_zone: Europe/Paris
+  - id: cal.1960-04-01.berlin-and-vienna
+    when: Apr. 1
+    date: '1960-04-01'
+    place: rambouillet
+    thread: berlin-and-vienna
+    also: [france]
+    c: 'Rambouillet, alone. Khrushchev: reunification, or the Eastern confederation, is the Germans'' own affair and unlikely; the West has broken Potsdam and rearms Germany against the Soviets; sign peace with both states, and use your influence on Bonn; else he signs with East Germany. Or an interim accord on West Berlin, on present conditions, ending subversion there, perhaps with a token troop cut; two years for the four to press the Germans, then they are free of obligations. Or each side signs with its own Germany. West Berlin a guaranteed free city under the UN and the powers; a treaty with East Germany would end Western occupation rights; no border changes; Adenauer would suffer a moral defeat; he would rather agree with the old allies.'
+    n: '[[w.ddf-1960]], I, no. 146, 379–81 (3–4:20 p.m.; interpreters Stakhovitch and Busarov). Made public: [[w.ddf-1960]] (1995). See [[cal.1960-03-24.europe-and-the-alliance-france]]. Names: Khrushchev, Adenauer.'
+    tags: [name:khrushchev-nikita-s, name:adenauer-konrad]
+    time_range:
+      - 1960-04-01T14:00Z
+      - 1960-04-01T15:20Z
+    range_basis: record
+    time_zone: Europe/Paris
+  - id: cal.1960-04-01.berlin-and-vienna-2
+    when: Apr. 1
+    date: '1960-04-01'
+    place: rambouillet
+    thread: berlin-and-vienna
+    also: [france]
+    part_of: cal.1960-04-01.berlin-and-vienna
+    c: 'De Gaulle thanks him for the calm tone. A free city would be part of neither Germany; the West cannot stop a treaty and would not fight over it, but would not approve it or give up its place in West Berlin; it might show good will by conditions and a troop cut, never recognize the "Pankow Republic" or leave. Instead set Germany aside and work at détente, a confederation and a free city perhaps one day. Khrushchev: the free city would belong to neither state, with free links; two years'' accord on West Berlin, then the treaty question anew. De Gaulle: it turns on what the accord changes and what it is said to lead to; the eastern frontier is right; no Anschluss, no German move on Czechoslovakia.'
+    n: '[[w.ddf-1960]], I, no. 146, 381–83. Made public: [[w.ddf-1960]] (1995). Names: de Gaulle, Khrushchev.'
+    tags: [name:de-gaulle-charles, name:khrushchev-nikita-s]
+    time_range:
+      - 1960-04-01T14:00Z
+      - 1960-04-01T15:20Z
+    range_basis: record
+    time_zone: Europe/Paris
+  - id: cal.1960-04-01.europe-and-the-alliance-8
+    when: Apr. 1
+    date: '1960-04-01'
+    place: rambouillet
+    thread: europe-and-the-alliance
+    also: [france, berlin-and-vienna]
+    follows:
+      - cal.1960-04-01.berlin-and-vienna-2
+    part_of: cal.1960-04-01.berlin-and-vienna
+    c: 'Khrushchev: their real positions on Germany are closer than their words; he understands France in its alliance and will do nothing against it. De Gaulle: a solid Western Europe could deal with the East without passing through the United States; West Germany must stay in it; else a scattered West must tie itself wholly to America; the aim is one Europe. Khrushchev accepts Western Europe''s economic union, which would keep America from pressing its allies. De Gaulle: take it up with Eisenhower and Macmillan.'
+    n: '[[w.ddf-1960]], I, no. 146, 383–84. Made public: [[w.ddf-1960]] (1995). The order: after [[cal.1960-04-01.berlin-and-vienna-2]], the record''s order ([[w.ddf-1960]], I, no. 146). Names: de Gaulle, Khrushchev, Eisenhower, Macmillan.'
+    tags: [name:de-gaulle-charles, name:khrushchev-nikita-s, name:eisenhower-dwight-d, name:macmillan-harold]
+    time_range:
+      - 1960-04-01T14:00Z
+      - 1960-04-01T15:20Z
+    range_basis: record
+    time_zone: Europe/Paris
+  - id: cal.1960-04-01.berlin-and-vienna-3
+    when: Apr. 1
+    date: '1960-04-01'
+    place: rambouillet
+    thread: berlin-and-vienna
+    also: [france]
+    follows:
+      - cal.1960-04-01.berlin-and-vienna
+    c: 'Rambouillet, with Debré and Kosygin. Germany, cut in two, with no capital, "no longer" (Debré); Khrushchev says it got off lightly, de Gaulle that it was deeply wounded. Khrushchev fears no German attack but a provocation that sets off a war, so wants the state of war ended. De Gaulle: two years could be won to make a better climate; Khrushchev and Kosygin agree, an interim accord at the summit with its provisional nature stressed. Debré: the present situation is in a way a guarantee to both. Khrushchev: positions near, only the need to put the facts in order. De Gaulle: a Europe East and West, with a West Germany not destroyed.'
+    n: '[[w.ddf-1960]], I, no. 146, 384–85 (5–7:15 p.m.). Made public: [[w.ddf-1960]] (1995). The order: after [[cal.1960-04-01.berlin-and-vienna]], the record''s order ([[w.ddf-1960]], I, no. 146). Names: de Gaulle, Khrushchev, Debré, Kosygin.'
+    tags: [name:de-gaulle-charles, name:khrushchev-nikita-s, name:debre-michel, name:kosygin-aleksei]
+    time_range:
+      - 1960-04-01T16:00Z
+      - 1960-04-01T18:15Z
+    range_basis: record
+    time_zone: Europe/Paris
+  - id: cal.1960-04-01.foreign-aid-5
+    when: Apr. 1
+    date: '1960-04-01'
+    place: rambouillet
+    thread: foreign-aid
+    also: [middle-east]
+    part_of: cal.1960-04-01.berlin-and-vienna-3
+    c: 'Aid and arms. De Gaulle notes Khrushchev''s share of disarmament savings for poor lands; Debré: de Gaulle proposed it first. De Gaulle recalls the 1955 British bid on arms to Egypt, Yemen and Syria but not Iran, Turkey and Iraq. Debré: ending the deliveries is disarmament, and aid in arms incites attacks on neighbors; Kosygin: it ruins the receivers. Khrushchev would join if both sides were equal and the British kept it. De Gaulle: old states like Turkey differ from unstable ones, but all the East could be examined. The summit''s Western working groups had debated the aid idea, America unfavorable from distrust of the Soviets.'
+    n: '[[w.ddf-1960]], I, no. 146, 385–86 (385 n.1: de Gaulle''s news conference of Mar. 25, 1959). Made public: [[w.ddf-1960]] (1995). Names: de Gaulle, Khrushchev, Debré, Kosygin.'
+    tags: [name:de-gaulle-charles, name:khrushchev-nikita-s, name:debre-michel, name:kosygin-aleksei]
+    time_range:
+      - 1960-04-01T16:00Z
+      - 1960-04-01T18:15Z
+    range_basis: record
+    time_zone: Europe/Paris
+  - id: cal.1960-04-01.turkey
+    when: Apr. 1
+    date: '1960-04-01'
+    place: rambouillet
+    thread: turkey
+    also: [soviet-union]
+    follows:
+      - cal.1960-04-01.foreign-aid-5
+    part_of: cal.1960-04-01.berlin-and-vienna-3
+    c: 'Khrushchev: Turkey''s policy is aimed at the Soviets, who wish better relations; its prime minister has agreed to visit in July, and Khrushchev wonders why it is not published. He and his colleagues hold that Stalin erred: the old friendship treaty should not have been denounced, Georgian nationalists not encouraged, claims on Erzurum not suggested; a public disapproval could help.'
+    n: '[[w.ddf-1960]], I, no. 146, 386–87 (386 n.1: the communiqué of Apr. 12). Made public: [[w.ddf-1960]] (1995). The order: after [[cal.1960-04-01.foreign-aid-5]], the record''s order ([[w.ddf-1960]], I, no. 146). Names: Khrushchev, Stalin. Check: that the visit took place.'
+    tags: [name:khrushchev-nikita-s, name:stalin-joseph]
+    time_range:
+      - 1960-04-01T16:00Z
+      - 1960-04-01T18:15Z
+    range_basis: record
+    time_zone: Europe/Paris
+  - id: cal.1960-04-01.testing-4
+    when: Apr. 1
+    date: '1960-04-01'
+    place: rambouillet
+    thread: testing
+    also: [france]
+    follows:
+      - cal.1960-04-01.turkey
+    part_of: cal.1960-04-01.berlin-and-vienna-3
+    c: 'De Gaulle: a great power with satellites worries others; the remedy is a European balance. Khrushchev: balance tips easily; an airman or a rocket crew may disobey. De Gaulle: disarmament is needed; he means to propose at the summit nuclear arms and their carriers and bases first, and France arms only because others do, for its autonomy. Khrushchev: missiles are cheaper than bombers, yet humanity is why he wants disarmament; the French order is sound. He offers to show de Gaulle films of Soviet tests in the Soviet Union; Kosygin: any surprise attack would be answered devastatingly.'
+    n: '[[w.ddf-1960]], I, no. 146, 387–88. Made public: [[w.ddf-1960]] (1995). The order: after [[cal.1960-04-01.turkey]], the record''s order ([[w.ddf-1960]], I, no. 146). Names: de Gaulle, Khrushchev, Kosygin.'
+    tags: [name:de-gaulle-charles, name:khrushchev-nikita-s, name:kosygin-aleksei]
+    time_range:
+      - 1960-04-01T16:00Z
+      - 1960-04-01T18:15Z
+    range_basis: record
+    time_zone: Europe/Paris
+  - id: cal.1960-04-01.africa-2
+    when: Apr. 1
+    date: '1960-04-01'
+    place: rambouillet
+    thread: africa
+    also: [france, vietnam]
+    follows:
+      - cal.1960-04-01.testing-4
+    part_of: cal.1960-04-01.berlin-and-vienna-3
+    c: 'De Gaulle has Debré set out the policy. Debré: change needs a stable power; stage one from late 1958 built institutions in eleven states and Madagascar; stage two, a year more, gives independence by treaties, Mali and Madagascar first, the Community becoming one of equals; de Gaulle would group states in West and Equatorial Africa; without it they would fall under new protectors, as Morocco did. Khrushchev: the Soviets oppose colonialism but accept a power that forestalls the explosion; Russia itself once colonized Central Asia (Chaban-Delmas saw the change); France erred with Ho Chi Minh, who wanted the French Union, and lost Vietnam; its African policy will be judged in practice.'
+    n: '[[w.ddf-1960]], I, no. 146, 388–91. Made public: [[w.ddf-1960]] (1995). The order: after [[cal.1960-04-01.testing-4]], the record''s order ([[w.ddf-1960]], I, no. 146). Names: de Gaulle, Debré, Khrushchev, Chaban-Delmas, Ho Chi Minh.'
+    tags: [name:de-gaulle-charles, name:debre-michel, name:khrushchev-nikita-s, name:chaban-delmas-jacques, name:ho-chi-minh]
+    time_range:
+      - 1960-04-01T16:00Z
+      - 1960-04-01T18:15Z
+    range_basis: record
+    time_zone: Europe/Paris
+  - id: cal.1960-04-01.guinea
+    when: Apr. 1
+    date: '1960-04-01'
+    place: rambouillet
+    thread: guinea
+    also: [france, soviet-union]
+    follows:
+      - cal.1960-04-01.africa-2
+    part_of: cal.1960-04-01.berlin-and-vienna-3
+    c: 'Guinea. Debré: Touré declined the Community; France never refused contacts, contrary to what Touré said in Washington and Moscow; it fears a foreign power and quarrels. Khrushchev: met him once on the Caucasus coast; France''s reprisals after the referendum pushed Guinea away, which the Soviets had not opposed in the Community (as they had Ho in the French Union); Touré says he seeks better relations; buying above world price is unreasonable. De Gaulle: France teaches, buys and invests (Péchiney), and Touré asks much help. Debré: a month ago Guinea''s money reform seized much French money; lately Community states protested French coffee buying. Khrushchev: Soviet aid is tractors, a polytechnic and a factory; he would gladly let France pay it.'
+    n: '[[w.ddf-1960]], I, no. 146, 389–92 (390 n.1: Touré''s tour from Oct. 25, 1959). Made public: [[w.ddf-1960]] (1995). The order: after [[cal.1960-04-01.africa-2]], the record''s order ([[w.ddf-1960]], I, no. 146). Names: Debré, de Gaulle, Khrushchev, Sékou Touré.'
+    tags: [name:debre-michel, name:de-gaulle-charles, name:khrushchev-nikita-s, name:sekou-toure]
+    time_range:
+      - 1960-04-01T16:00Z
+      - 1960-04-01T18:15Z
+    range_basis: record
+    time_zone: Europe/Paris
+  - id: cal.1960-04-01.france
+    when: Apr. 1
+    date: '1960-04-01'
+    place: rambouillet
+    thread: france
+    also: [soviet-union]
+    follows:
+      - cal.1960-04-01.guinea
+    part_of: cal.1960-04-01.berlin-and-vienna-3
+    c: 'The atom. Debré: the 1957 Euratom treaty allows accords with others, France only to report them; asked what Euratom gives France, Debré says its worth is what France brings. Khrushchev welcomes scientific accords on equal terms and praises the bomb as feat of skill, the Caravelle and the Flins works, though his view of the blasts is known. Kosygin: by Emelyanov the atomic accord could be ready that evening; Khrushchev: not yet signed but going well.'
+    n: '[[w.ddf-1960]], I, no. 146, 392. Made public: [[w.ddf-1960]] (1995). The order: after [[cal.1960-04-01.guinea]], the record''s order ([[w.ddf-1960]], I, no. 146). Names: Debré, Kosygin, Khrushchev, Emelyanov.'
+    tags: [name:debre-michel, name:kosygin-aleksei, name:khrushchev-nikita-s, name:emelyanov-v-s]
+    time_range:
+      - 1960-04-01T16:00Z
+      - 1960-04-01T18:15Z
+    range_basis: record
+    time_zone: Europe/Paris
+  - id: cal.1960-04-01.berlin-and-vienna-4
+    when: Apr. 1
+    date: '1960-04-01'
+    place: rambouillet
+    thread: berlin-and-vienna
+    also: [france]
+    follows:
+      - cal.1960-04-01.france
+    part_of: cal.1960-04-01.berlin-and-vienna-3
+    c: 'De Gaulle sets the next day: Versailles with Malraux, lunch, then a talk to settle the communiqué, and Khrushchev''s Saturday press conference and broadcast. Khrushchev suggests hearing both Germanies at the summit. De Gaulle: it is a conference of four; Grotewohl beside Adenauer would not help. Debré: West Germany will be consulted beforehand, not take part. Khrushchev does not insist. The talk ends at 7:15 p.m.'
+    n: '[[w.ddf-1960]], I, no. 146, 393. Made public: [[w.ddf-1960]] (1995). The order: after [[cal.1960-04-01.france]], the record''s order ([[w.ddf-1960]], I, no. 146). Names: de Gaulle, Khrushchev, Debré, Malraux, Grotewohl, Adenauer. Check: that the program and the press conference took place as announced.'
+    tags: [name:de-gaulle-charles, name:khrushchev-nikita-s, name:debre-michel, name:malraux-andre, name:grotewohl-otto, name:adenauer-konrad]
+    time_range:
+      - 1960-04-01T16:00Z
+      - 1960-04-01T18:15Z
+    range_basis: record
+    time_zone: Europe/Paris
+  - id: cal.1960-04-01.soviet-union-2
+    when: By Apr. 1
+    date: '1960-04-01'
+    thread: soviet-union
+    also: [france]
+    c: Khrushchev, at a press conference on the train between Lille and Rouen, discusses with the journalists the journalist's trade and the press's role.
+    n: '[[w.ddf-1960]], I, no. 148, 406 n.1 (telegram 1313 from Moscow, not printed). To check: Moscow telegram 1313, Apr. 1, 1960 (cited by [[w.ddf-1960]], I, no. 148, 406 n.1). Names: Khrushchev. Check: the day.'
+    tags: [name:khrushchev-nikita-s, ok:fields-place]
+  - id: cal.1960-04-01.europe-and-the-alliance-7
+    when: Apr. 1
+    date: '1960-04-01'
+    place: paris
+    thread: europe-and-the-alliance
+    also: [france, defense]
+    follows:
+      - cal.1960-04-01.europe-and-the-alliance-4
+    c: 'Messmer takes note of Gates''s two proposals: they need close study, their political, military and financial bearing to be made precise, and the states'' own responsibility and power to dispose of the arms weighed; France does not refuse to work with SHAPE on satisfactory terms; he reserves its final position.'
+    n: '[[w.ddf-1960]], I, no. 149, 407 n.3 (telegram REPAN 211, not printed). Made public: [[w.ddf-1960]] (1995). To check: French NATO mission telegram 211, Apr. 1, 1960 (cited by [[w.ddf-1960]], I, no. 149, 407 n.3). The order: after [[cal.1960-04-01.europe-and-the-alliance-4]], the record''s order ([[w.ddf-1960]], I, no. 149). Names: Messmer, Gates. Check: the hour.'
+    tags: [name:messmer-pierre-a, name:gates-thomas-s-jr]
   - id: cal.1960-04-02.china-leadership
     when: Apr. 2
     date: '1960-04-02'
@@ -924,9 +1238,16 @@ entries:
     place: paris
     thread: france
     also: [soviet-union, atomic-power]
-    c: 'France and the Soviet Union sign at Paris an agreement on cooperation in the peaceful uses of atomic energy: exchanges of specialists and research workers in 1960–61 and of information on unclassified subjects, and mutual publication of scientific information in technical journals. The exchanged scientists are to stay six to twelve months, by Couture''s account.'
-    n: '[FRUS 1958–60, VII, pt. 2, doc. 163](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d163) n.3 (the agreement) and the text (Perrin''s summary to McCone, Apr. 11; Couture on the length of stay). To check: the agreement.'
-    tags: [a:polity:fr, a:polity:ussr, a:place:paris]
+    c: 'France and the Soviet Union sign at Paris an agreement on cooperation in the peaceful uses of atomic energy: exchanges of specialists and research workers in 1960–61 and of information on unclassified subjects, and mutual publication of scientific information in technical journals. The exchanged scientists are to stay six to twelve months, by Couture''s account.{1} Couture and Emelyanov sign it.{2} It is limited largely to exchanges of scientists, much like the U.S.–USSR program.{3}'
+    n: '[FRUS 1958–60, III, microfiche supp., doc. 608](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d608) (enclosure, ¶9). [FRUS 1958–60, VII, pt. 2, doc. 163](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d163) n.3 (the agreement) and the text (Perrin''s summary to McCone, Apr. 11; Couture on the length of stay). [[w.ddf-1960]], I, no. 146, 401–03. Made public: FRUS 1958–60, III, microfiche supp. (1998) (the program review''s comment). To check: the agreement. See [[cal.1960-12-16.foreign-aid]]. Names: Couture, Emelyanov.'
+    src:
+      c: 72cbef5b
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v07p2/d163: 1'
+        - 'w.ddf-1960 I, no. 146, 401–03: 2'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d608: 3'
+    tags: [a:polity:fr, a:polity:ussr, a:place:paris, name:pierre-couture, name:emelyanov-v-s]
+    aliases: [cal.1960-04-02.foreign-aid]
   - id: cal.1960-04-02.china-foreign-5
     when: By Apr. 2
     date: '1960-04-02'
@@ -1000,17 +1321,6 @@ entries:
     c: Rubottom to Herter, on the Inter-American Peace Committee's special report on violations of human rights and the nonexercise of representative democracy as sources of tension.
     n: '[FRUS 1958–60, V, doc. 105](https://history.state.gov/historicaldocuments/frus1958-60v05/d105) (editorial note) (memorandum, Apr. 2; Department of State, Central Files, 371.041/4–260). Made public: FRUS 1958–60, V (1991). To check: the memorandum, Central Files, 371.041/4–260. Names: Rubottom, Herter. Check: what the memorandum recommends: FRUS cites it only as the record of Herter''s authorization of Apr. 6.'
     tags: [name:rubottom-roy-r-jr, name:herter-christian-a]
-  - id: cal.1960-04-02.foreign-aid
-    when: Apr. 2
-    date: '1960-04-02'
-    place:
-      - paris
-      - moscow
-    thread: france
-    also: [soviet-union, atomic-power]
-    c: France and the Soviet Union sign an agreement on the peaceful uses of atomic energy, limited largely to exchanges of scientists, much like the U.S.–USSR program.
-    n: '[FRUS 1958–60, III, microfiche supp., doc. 608](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d608) (enclosure, ¶9) Made public: FRUS 1958–60, III, microfiche supp. (1998). See [[cal.1960-12-16.foreign-aid]]. Check: the place of signing.'
-    tags: [a:polity:fr, a:polity:ussr]
   - id: cal.1960-04-02.laos
     when: Apr. 2
     date: '1960-04-02'
@@ -1043,6 +1353,70 @@ entries:
     c: California and Iowa close filing for the Congressional primary.
     n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. Check: that it took place as announced.'
     tags: [state:ca, state:ia]
+  - id: cal.1960-04-02.testing
+    when: Apr. 2
+    date: '1960-04-02'
+    place: rambouillet
+    thread: testing
+    also: [soviet-union, france]
+    c: Khrushchev, at a press conference at Rambouillet, accepts destroying atomic stocks and ending production but holds that suspending tests is a necessary first step, and warns that signing the test treaty would make it harder for France to go on testing.
+    n: '[[w.ddf-1960]], I, no. 159, 443 (and n.1; Le Monde, Apr. 5, 4, as the editors cite it). Names: Khrushchev. Check: the place; the note puts the warning at Rambouillet, the editors the conference in the afternoon of Apr. 2.'
+    tags: [name:khrushchev-nikita-s]
+  - id: cal.1960-04-02.france
+    when: Apr. 2
+    date: '1960-04-02'
+    place: rambouillet
+    thread: france
+    also: [soviet-union, berlin-and-vienna, testing]
+    c: 'Rambouillet, with ministers (Debré, Couve de Murville, Dejean; Kosygin, Gromyko, Vinogradov). De Gaulle and Khrushchev sum up: on Germany positions not opposed for good; Khrushchev would hold back a treaty with East Germany two years under a West Berlin regime, and offers to send France his draft, confidentially; on disarmament their views nearly coincide; Africa and Algeria, no conflict, the colonial age over; aid from disarmament savings and arms deliveries to be taken up. De Gaulle: France will back Khrushchev as the man of détente. Khrushchev: the Soviets sold, never gave, arms; their power is for peaceful coexistence and trade, culture and science; French African policy as declared, with colonialism over, he does not oppose. Gromyko: cultural and scientific documents signed or nearly.'
+    n: '[[w.ddf-1960]], I, no. 146, 393–95 (3–4:30 p.m.). Made public: [[w.ddf-1960]] (1995). See [[cal.1960-04-03.europe-and-the-alliance-france]]. Names: de Gaulle, Khrushchev, Debré, Couve de Murville, Dejean, Kosygin, Gromyko, Vinogradov.'
+    tags: [name:de-gaulle-charles, name:khrushchev-nikita-s, name:debre-michel, name:couve-de-murville-maurice, name:dejean-maurice, name:kosygin-aleksei, name:gromyko-andrei, name:vinogradov-sergei-aleksandrovich]
+    time_range:
+      - 1960-04-02T14:00Z
+      - 1960-04-02T15:30Z
+    range_basis: record
+    time_zone: Europe/Paris
+  - id: cal.1960-04-02.france-2
+    when: Apr. 2
+    date: '1960-04-02'
+    place: rambouillet
+    thread: france
+    also: [soviet-union, berlin-and-vienna]
+    part_of: cal.1960-04-02.france
+    c: 'The communiqué. Gromyko reports one point unsettled: Couve de Murville would strike "including the peace treaty and the Berlin question" as one side''s formula. De Gaulle: they were discussed, but not only they, the treaty only as a possibility; they agree on "attention to the eventualities of a solution of questions relating to Germany, including a peace treaty and the Berlin question". Khrushchev may speak of it, unquoted, and of de Gaulle''s accepted invitation to the Soviet Union at his press conference.'
+    n: '[[w.ddf-1960]], I, no. 146, 395–96. Made public: [[w.ddf-1960]] (1995). Names: Gromyko, Couve de Murville, de Gaulle, Khrushchev.'
+    tags: [name:gromyko-andrei, name:couve-de-murville-maurice, name:de-gaulle-charles, name:khrushchev-nikita-s]
+    time_range:
+      - 1960-04-02T14:00Z
+      - 1960-04-02T15:30Z
+    range_basis: record
+    time_zone: Europe/Paris
+  - id: cal.1960-04-02.france-3
+    when: Apr. 2
+    date: '1960-04-02'
+    place: paris
+    thread: france
+    also: [soviet-union]
+    c: 'Seydoux and Zhukov sign at Paris a protocol on scientific cooperation: exchanges of information, people, programs and publications in oceanography, mechanisms of biological reactions, neurophysiology, radiation disease, cancer and leukemia, and polymers. A subcommission meets at Moscow on Apr. 21 to fix the programs.'
+    n: '[Scientific accords communiqué and protocol, Apr. 2], in [[w.ddf-1960]], I, no. 146, 398–401. Names: Seydoux, Zhukov. Check: that the subcommission met.'
+    tags: [name:seydoux-de-clausonne-roger, name:zhukov-georgi-a]
+  - id: cal.1960-04-02.france-4
+    when: Apr. 2
+    date: '1960-04-02'
+    place: paris
+    thread: france
+    also: [soviet-union, trade]
+    c: 'France and the Soviet Union also sign a financial accord: trade to be settled day by day on the Paris exchange in convertible francs or currencies, the past Soviet deficit paid off gradually.'
+    n: '[[w.ddf-1960]], I, no. 146, 403 n.1 (a Finance Ministry communiqué). Check: the day. Check: the place.'
+  - id: cal.1960-04-02.france-5
+    when: Apr. 2
+    date: '1960-04-02'
+    place: paris
+    thread: france
+    also: [soviet-union]
+    part_of: cal.1960-04-02.europe-and-the-alliance-france
+    c: 'Under the atomic accord: French fusion researchers at Sukhumi and physicists at Tbilisi, Kiev and a high-energy center, Soviet at Fontenay, Saclay, Grenoble and Orsay, for six to twelve months; seminars on electron accelerators (1960, France) and fusion (1961, Soviet); joint study of fusion theory, radiation disease and labeled molecules; exchanges of instruments, methods, publications and short visits; the two agencies to meet in July or August. Margin notes on the French copy: only one Frenchman in the end at Sukhumi and one at Tbilisi; on the high-energy theorists, "Nothing?"'
+    n: '[[w.ddf-1960]], I, no. 146, 401–03, 401 nn.1–2, 402 n.1. Check: the dates of the margin notes; that the seminars and the meeting took place.'
   - id: cal.1960-04-03.china-leadership
     when: Apr. 3
     date: '1960-04-03'
@@ -1194,9 +1568,14 @@ entries:
     date: '1960-04-03'
     thread: france
     also: [soviet-union]
-    c: The joint Franco-Soviet communiqué closes Khrushchev's visit. In its drafting, by Couve de Murville's account, Gromyko added that disarmament is the world's first problem, which the French gladly accepted, and references to the peace treaty and a European security system, which Couve liked less.
-    n: '[FRUS 1958–60, IX, doc. 122](https://history.state.gov/historicaldocuments/frus1958-60v09/d122) (Couve to Herter, Apr. 12, the drafting; n.3: the communiqué, Apr. 3). Made public: FRUS 1958–60, IX (1993) (the drafting). To check: *American Foreign Policy: Current Documents, 1960*, 396–98; Embree, *Soviet Union and the German Question*, 141–43 (both cited by doc. 122 n.3). See [[cal.1960-03-23.europe-and-the-alliance-france]]. Names: Couve de Murville, Gromyko.'
-    tags: [name:couve-de-murville-maurice, name:gromyko-andrei, name:khrushchev-nikita-s]
+    c: 'The joint Franco-Soviet communiqué closes Khrushchev''s visit. In its drafting, by Couve de Murville''s account, Gromyko added that disarmament is the world''s first problem, which the French gladly accepted, and references to the peace treaty and a European security system, which Couve liked less.{1} The text, dated Apr. 2: disarmament the most urgent problem, with hope of points of agreement at Geneva; Germany, a peace treaty and Berlin included, to be settled progressively by negotiated agreements; European security; trade to grow substantially, experts in 1960 planning exchanges to 1965; more science and atom exchanges; all disputes by peaceful means; de Gaulle accepts a visit to the Soviet Union.{2}'
+    n: '[FRUS 1958–60, IX, doc. 122](https://history.state.gov/historicaldocuments/frus1958-60v09/d122) (Couve to Herter, Apr. 12, the drafting; n.3: the communiqué, Apr. 3). [[w.ddf-1960]], I, no. 146, 396–98. Made public: FRUS 1958–60, IX (1993) (the drafting). Check: the day; the volume prints the communiqué dated Apr. 2. To check: *American Foreign Policy: Current Documents, 1960*, 396–98; Embree, *Soviet Union and the German Question*, 141–43 (both cited by doc. 122 n.3). See [[cal.1960-03-23.europe-and-the-alliance-france]]. Names: Couve de Murville, Gromyko, de Gaulle.'
+    src:
+      c: db675f6c
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d122: 1'
+        - 'w.ddf-1960 I, no. 146, 396–98: 2'
+    tags: [name:couve-de-murville-maurice, name:gromyko-andrei, name:khrushchev-nikita-s, name:de-gaulle-charles]
   - id: cal.1960-04-03.vietnam-2
     when: Apr. 3–8
     date: '1960-04-03'
@@ -1237,6 +1616,13 @@ entries:
     c: 'De Gaulle to Challe, leaving his command: he counts on Challe now and later; the Algiers incidents do not stop him recognizing Challe''s great value of action and command in operations; military success is no longer in doubt.'
     n: '[[w.gaulle-lettres-notes-et-carnets]], 345–46. Made public: [[w.gaulle-lettres-notes-et-carnets]] (1985). Names: de Gaulle, Challe. Check: the place.'
     tags: [name:de-gaulle-charles, name:maurice-challe]
+  - id: cal.1960-04-03.cambodia
+    when: By Apr. 3
+    date: '1960-04-03'
+    thread: cambodia
+    c: King Norodom Suramarit of Cambodia dies, leaving the country facing a constitutional void.
+    n: '[[w.ddf-1960]], I, no. 165, 458 and n.2. See [[cal.1960-04-03.china-leadership-5]]. Names: Norodom Suramarit. Check: w.ddf-1960 gives Apr. 5 (458 n.2); Chen Yi condoled on Apr. 3.'
+    tags: [name:suramarit-norodom]
   - id: cal.1960-04-04.voting-rights
     when: Apr. 4
     date: '1960-04-04'
@@ -1557,8 +1943,17 @@ entries:
     place: paris
     thread: france
     also: [berlin-and-vienna, soviet-union, east-germany]
-    c: 'Couve de Murville tells Houghton of the Khrushchev–de Gaulle talks at Rambouillet. On Germany, Khrushchev raised it himself: a peace treaty with both Germanies, else a treaty with East Germany alone; he gave Berlin more weight than before. De Gaulle: he cannot stop a separate treaty but sees no reason for one; France would not recognize East Germany; the status quo should stand; Germany must be with the West. Both sides want a détente, the French with the German situation left as it is, the Russians on a settlement of the German question. Houghton: fundamental positions unchanged.'
-    n: '[FRUS 1958–60, IX, doc. 108](https://history.state.gov/historicaldocuments/frus1958-60v09/d108) (telegram 4601, Paris, 7 p.m.; Secret; Central Files 751.13/4–460; paras. 2–9, not printed, cover disarmament, Africa, China, aid, non-interference, trade, the communiqué and De Gaulle''s opinion of Khrushchev). Made public: FRUS 1958–60, IX (1993). See [[cal.1960-03-24.europe-and-the-alliance-france]]. Names: Couve de Murville, Houghton, Khrushchev, de Gaulle.'
+    c: 'Couve de Murville tells Houghton of the Khrushchev–de Gaulle talks at Rambouillet.{2} On Germany, Khrushchev raised it himself: a peace treaty with both Germanies, else a treaty with East Germany alone;{3} he gave Berlin more weight than before. De Gaulle: he cannot stop a separate treaty but sees no reason for one; France would not recognize East Germany; the status quo should stand; Germany must be with the West. Both sides want a détente, the French with the German situation left as it is, the Russians on a settlement of the German question. Houghton: fundamental positions unchanged.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '[FRUS 1958–60, IX, doc. 108](https://history.state.gov/historicaldocuments/frus1958-60v09/d108) (telegram 4601, Paris, 7 p.m.; Secret; Central Files 751.13/4–460; paras. 2–9, not printed, cover disarmament, Africa, China, aid, non-interference, trade, the communiqué and De Gaulle''s opinion of Khrushchev). [[w.ddf-1960]], I, no. 146, 379–85. Made public: FRUS 1958–60, IX (1993). See [[cal.1960-03-24.europe-and-the-alliance-france]]. Names: Couve de Murville, Houghton, Khrushchev, de Gaulle.'
+    src:
+      c: f749d8f1
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d108: 2, 3, 4'
+        - 'w.ddf-1960 I, no. 146, 379–85: 3'
     tags: [name:couve-de-murville-maurice, name:houghton-amory, name:khrushchev-nikita-s, name:de-gaulle-charles, a:place:rambouillet, a:polity:ddr, a:place:berlin, a:polity:fr, a:polity:de]
     time_zone: Europe/Paris
     time_range:
@@ -1699,9 +2094,14 @@ entries:
     place: moscow
     thread: soviet-union
     also: [france]
-    c: Khrushchev, at the Lenin Stadium, reports on his trip to France and his talks with de Gaulle; he calls the new French–Soviet atomic agreement the most comprehensive the Soviet Union has with any Western power.
-    n: '[FRUS 1958–60, VII, pt. 2, doc. 163](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d163) n.5 and the text (INR files; Couture''s explanation of the remark, Apr. 11). Made public: FRUS 1958–60, VII, pt. 2 (1993). To check: the speech. Names: Khrushchev, de Gaulle.'
-    tags: [name:khrushchev-nikita-s, name:de-gaulle-charles, a:polity:fr, a:polity:ussr]
+    c: Khrushchev, at the Lenin Stadium, reports on his trip to France and his talks with de Gaulle; he calls the new French–Soviet atomic agreement the most comprehensive the Soviet Union has with any Western power.{1} By La Grandville the hour's speech is courteous to France but laboured and without brio, the audience very subdued. Khrushchev calls the talks sincere, frank and friendly; positions not wholly alike but better understood, notably on Germany, and on disarmament coinciding exactly, worth the journey for that alone; he dwells only on the French union leaders and ends by inviting de Gaulle to Moscow.{2}
+    n: '[FRUS 1958–60, VII, pt. 2, doc. 163](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d163) n.5 and the text (INR files; Couture''s explanation of the remark, Apr. 11). [[w.ddf-1960]], I, no. 148, 406–07. Made public: FRUS 1958–60, VII, pt. 2 (1993). To check: the speech. Names: Khrushchev, de Gaulle, La Grandville.'
+    src:
+      c: 1bc89845
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v07p2/d163: 1'
+        - 'w.ddf-1960 I, no. 148, 406–07: 2'
+    tags: [name:khrushchev-nikita-s, name:de-gaulle-charles, a:polity:fr, a:polity:ussr, name:jean-de-la-chevardiere-de-la-grandville]
   - id: cal.1960-04-04.vietnam-9
     when: Apr. 4
     date: '1960-04-04'
@@ -1789,6 +2189,24 @@ entries:
     c: Maine closes filing for the Congressional primary.
     n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. Check: that it took place as announced.'
     tags: [state:me]
+  - id: cal.1960-04-04.testing-2
+    when: Apr. 4
+    date: '1960-04-04'
+    place: washington
+    thread: testing
+    also: [europe-and-the-alliance, france, west-germany]
+    c: 'Alphand tells Merchant why Paris holds dangerous any proposal whose control leaves out part of Europe: it would loosen Germany''s tie with NATO and lead by steps to a kind of Rapacki plan. The Ten refuse disarmament without control as they do control without disarmament; a plan of the second kind put to Khrushchev would give him a weapon against Western good faith.'
+    n: '[[w.ddf-1960]], I, no. 152, 414 n.2 (Washington telegrams 1885–1887, Apr. 4, not printed). Made public: [[w.ddf-1960]] (1995). Names: Alphand, Merchant, Khrushchev.'
+    tags: [name:alphand-herve, name:merchant-livingston-t, name:khrushchev-nikita-s]
+  - id: cal.1960-04-04.europe-and-the-alliance-2
+    when: Apr. 4
+    date: '1960-04-04'
+    place: london
+    thread: europe-and-the-alliance
+    also: [britain, defense, west-germany]
+    c: 'Chauvel to Couve de Murville: London has decided, with due forms, not to follow Norstad, and is in no hurry for the American proposal; he doubts Britain, with fixed dual-control bases of its own, would take new ones, unless the engines were mobile. Norstad refuses to part tactical arms from retaliation, as he said in London, and being an airman. A ballistic missile, once fired beyond recall, is yet safer against a German pilot carrying a bomb to Moscow. A marginal note: Watkinson did not say quite that on Apr. 1.'
+    n: '[[w.ddf-1960]], I, no. 149, 409 and 409 nn.1–2 (despatch 472/PAN; marginal note: the engines meant are Polaris). Made public: [[w.ddf-1960]] (1995). See [[cal.1960-03-24.europe-and-the-alliance-4]]. Names: Chauvel, Couve de Murville, Norstad, Watkinson.'
+    tags: [name:chauvel-jean, name:couve-de-murville-maurice, name:norstad-lauris, name:watkinson-harold]
   - id: cal.1960-04-04.immigration
     when: Apr. 4
     date: '1960-04-04'
@@ -1886,16 +2304,17 @@ entries:
     place: london
     thread: europe-and-the-alliance
     also: [berlin-and-vienna, testing, britain, france]
-    c: 'London. De Gaulle with Macmillan on his talks with Khrushchev: Khrushchev has accepted the French plan on the means of delivery;{1} a two-year interim agreement on Berlin possible.{2} Macmillan: perhaps Khrushchev would agree to such an arrangement "provided he negotiated it himself."{3} De Gaulle: limits on strategic bombers and missiles agreed in principle at the summit, then a permanent committee, "a great advance."{4} Macmillan, by his diary of Apr. 5, also argues the case against "splitting" Europe on the Six and the Seven; de Gaulle affects not to understand the details. Macmillan says he will send him a memorandum about this, and de Gaulle says he will be glad to study it sympathetically.{5}'
-    n: '[[w.fursenko-khrushchevs-cold-war]], 259–60; [[w.macmillan-pointing-the-way-1959]], 315–16 (the diary of Apr. 5, the note at 316). Check: which of the talks of Apr. 5–6 Macmillan''s diary of Apr. 5 records; he writes only "during de Gaulle''s State Visit in April 1960" ([[w.macmillan-pointing-the-way-1959]], 315). To check: memoranda of conversation, Macmillan and de Gaulle, 6:00 p.m., Apr. 5, and 9:45 a.m., Apr. 6, 1960, PREM 11/3001, National Archives (U.K.) (cited by [[w.fursenko-khrushchevs-cold-war]], 259 nn.54–55). Names: de Gaulle, Macmillan, Khrushchev.'
+    c: 'London. De Gaulle with Macmillan on his talks with Khrushchev: Khrushchev has accepted the French plan on the means of delivery;{1} a two-year interim agreement on Berlin possible.{2} Macmillan: perhaps Khrushchev would agree to such an arrangement "provided he negotiated it himself."{3} De Gaulle: limits on strategic bombers and missiles agreed in principle at the summit, then a permanent committee, "a great advance."{4} Macmillan, by his diary of Apr. 5, also argues the case against "splitting" Europe on the Six and the Seven; de Gaulle affects not to understand the details. Macmillan says he will send him a memorandum about this, and de Gaulle says he will be glad to study it sympathetically.{5} The 6 p.m. talk of Apr. 5 also takes Germany and Berlin, disarmament and testing, the Six and Seven, the summit''s agenda, Soviet affairs, China and Africa.{6}'
+    n: '[[w.fursenko-khrushchevs-cold-war]], 259–60; [[w.macmillan-pointing-the-way-1959]], 315–16 (the diary of Apr. 5, the note at 316); [[w.ddf-1960]], I, no. 153, 415–419. The diary of Apr. 5 records the conversation of 6 p.m. that day: [[w.ddf-1960]], I, no. 153, 417, has Macmillan raise the Six and Seven and promise the memorandum at it. To check: memoranda of conversation, Macmillan and de Gaulle, 6:00 p.m., Apr. 5, and 9:45 a.m., Apr. 6, 1960, PREM 11/3001, National Archives (U.K.) (cited by [[w.fursenko-khrushchevs-cold-war]], 259 nn.54–55). Names: de Gaulle, Macmillan, Khrushchev.'
     src:
-      c: 200aa5f6
+      c: c5bd01d4
       rows:
         - 'w.fursenko-khrushchevs-cold-war 259–60: 1, 2, 3, 4'
         - 'via w.fursenko-khrushchevs-cold-war 259 n.54a: 1'
         - 'via w.fursenko-khrushchevs-cold-war 259 n.55: 2'
         - 'via w.fursenko-khrushchevs-cold-war 260 n.56: 3'
         - 'w.macmillan-pointing-the-way-1959 315–16: 5'
+        - 'w.ddf-1960 I, no. 153, 415–419: 6'
     tags: [name:de-gaulle-charles, name:macmillan-harold, name:khrushchev-nikita-s, a:place:london, a:place:berlin]
   - id: cal.1960-04-05.voting-rights
     when: Apr. 5
@@ -2249,13 +2668,14 @@ entries:
     place: london
     thread: france
     also: [britain]
-    c: De Gaulle pays a State visit to Britain, Apr. 5–8.{1} He hands Elizabeth II the Cross of the Liberation awarded to her father George VI, and calls on the Queen Mother and on Churchill.{2}
-    n: '[FRUS 1958–60, IX, doc. 109](https://history.state.gov/historicaldocuments/frus1958-60v09/d109) n.1. [[w.gaulle-lettres-notes-et-carnets]], 475. See [[cal.1960-04-05.europe-and-the-alliance]]. Names: de Gaulle, Elizabeth II, George VI, Churchill.'
+    c: De Gaulle pays a State visit to Britain, Apr. 5–8.{1} He hands Elizabeth II the Cross of the Liberation awarded to her father George VI, and calls on the Queen Mother and on Churchill.{2} The visit answers the Queen's 1957 visit to France.{3}
+    n: '[FRUS 1958–60, IX, doc. 109](https://history.state.gov/historicaldocuments/frus1958-60v09/d109) n.1. [[w.gaulle-lettres-notes-et-carnets]], 475; [[w.ddf-1960]], I, no. 153, 415 n.1. See [[cal.1960-04-05.europe-and-the-alliance]]. Names: de Gaulle, Elizabeth II, George VI, Churchill.'
     src:
-      c: 18abe0c1
+      c: afbf3e41
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d109: 1'
         - 'w.gaulle-lettres-notes-et-carnets 475: 2'
+        - 'w.ddf-1960 I, no. 153, 415 n.1: 3'
     tags: [name:de-gaulle-charles, a:polity:uk, name:elizabeth-ii, name:george-vi, name:churchill-winston-s]
   - id: cal.1960-04-05.cuba-4
     when: By Apr. 5
@@ -2471,6 +2891,206 @@ entries:
     c: At a Republican leaders' meeting, Nixon urges the party in Congress to force a vote "on every cockeyed item, so that all these candidates are on record," Kennedy above all, who is "pretending to be more conservative than Hubert. It is not true—it's a case of the pot calling the kettle black."
     n: '[[w.ambrose-nixon-1987]], 545. To check: Minnich, legislative leaders'' meeting notes, Apr. 5, 1960 (cited by [[w.ambrose-nixon-1987]], 545 n.42). Names: Nixon, Kennedy, Humphrey.'
     tags: [name:nixon-richard-m, name:kennedy-john-f, name:humphrey-hubert-h]
+  - id: cal.1960-04-05.testing-2
+    when: Apr. 5
+    date: '1960-04-05'
+    place: paris
+    thread: testing
+    also: [europe-and-the-alliance, france]
+    follows:
+      - cal.1960-04-04.testing-2
+    c: 'The French Foreign Ministry tells the Washington embassy it agrees with Alphand: France rejects a zone covering divided Germany, Poland and Czechoslovakia; a security zone in Europe would have to run from the Atlantic to the Urals.'
+    n: '[[w.ddf-1960]], I, no. 152, 414 n.2 (telegram to Washington 4709–4710, Apr. 5, not printed). Made public: [[w.ddf-1960]] (1995). The order: after [[cal.1960-04-04.testing-2]], [[w.ddf-1960]], I, no. 152, 414 n.2 (the Department''s agreement with Alphand). See [[cal.1960-04-04.testing-2]]. Names: Alphand. Check: the place.'
+    tags: [name:alphand-herve]
+  - id: cal.1960-04-05.testing-3
+    when: Apr. 5
+    date: '1960-04-05'
+    place: paris
+    thread: testing
+    also: [france]
+    c: 'A Quai d''Orsay political directorate note for de Gaulle''s file on the U.S. visit: American disarmament policy is a laborious compromise, the Coolidge commission having yielded only negative results, State then improvising between its allies and a hostile Pentagon. Washington shies from nuclear disarmament; prefers conventional cuts (at Geneva, 2,500,000 men each for the U.S. and USSR, over Jules Moch''s objection), controls first and stages; Alphand reports renewed interest in the Norstad inspection zone. It trusts the deterrent more than disarmament, knowing it lags in missiles and satellites, and favors only the military-satellite ban.{1} The first American plan had hardly any real nuclear measure; its amendments for French objections aimed more at French adherence than at changing the position. Partial measures wait on agreed controls, each stage on proof of Soviet good faith, with no delays fixed in advance; the ''geographical zone'' was struck from the first plan at French demand.{2}'
+    n: '[[w.ddf-1960]], I, no. 152, 413–415 (drafted by Jean Morel, secretary of foreign affairs; marked approved by Lucet). Made public: [[w.ddf-1960]] (1995). Names: Morel, Lucet, Coolidge, Moch, Alphand, de Gaulle, Norstad. Check: the place.'
+    src:
+      c: 83d6f23f
+      rows:
+        - 'w.ddf-1960 I, no. 152, 413–415: 1, 2'
+    tags: [name:jean-morel, name:lucet-charles-e, name:coolidge-charles-a, name:moch-jules, name:alphand-herve, name:de-gaulle-charles, name:norstad-lauris]
+  - id: cal.1960-04-05.france
+    when: Apr. 5
+    date: '1960-04-05'
+    place: paris
+    thread: france
+    also: [berlin-and-vienna, soviet-union, europe-and-the-alliance]
+    c: 'Couve de Murville to French posts: the Khrushchev talks turned chiefly on disarmament and on Germany and Berlin; Africa, China, aid and non-interference were only surveyed. Khrushchev pressed Germany: a treaty with both states, Berlin settled. De Gaulle: no evident need; keep the status quo; France will neither recognize East Germany nor let its Berlin rights lapse; Germany must stay with the West, for a balance with the East. Khrushchev evoked 1939, hinting at a policy the USSR had once followed; on Berlin, nothing new, a separate treaty threatened but agreement preferred.{1} De Gaulle: a détente, if Khrushchev wants one, is not to be conditioned on unacceptable demands, but better practised in fact, solutions then perhaps emerging by degrees; the ''German danger'' is no longer thought current in France.{2}'
+    n: '[[w.ddf-1960]], I, no. 151, 412–413 (circular telegram 41, to 27 posts). Made public: [[w.ddf-1960]] (1995). See [[cal.1960-03-23.europe-and-the-alliance-france]]. Names: Couve de Murville, Khrushchev, de Gaulle.'
+    src:
+      c: '21454911'
+      rows:
+        - 'w.ddf-1960 I, no. 151, 412–413: 1, 2'
+    tags: [name:couve-de-murville-maurice, name:khrushchev-nikita-s, name:de-gaulle-charles]
+  - id: cal.1960-04-05.testing-4
+    when: Apr. 5
+    date: '1960-04-05'
+    place: paris
+    thread: testing
+    also: [france, soviet-union, berlin-and-vienna]
+    part_of: cal.1960-04-05.france
+    c: 'Couve de Murville to French posts: de Gaulle restated that real disarmament is nuclear (ending manufacture, destroying stocks, controlling then removing delivery vehicles) rather than stopping tests; Khrushchev said he was quite ready for it. The talks confirmed known positions and the difficulty of bridging them, but the visit''s spirit gives no reason to think the Soviets want a crisis or are less hostile than the West to war; they affect optimism about the summit. The cultural and atomic agreements go by separate telegram.'
+    n: '[[w.ddf-1960]], I, no. 151, 412–413 (circular telegram 41). Made public: [[w.ddf-1960]] (1995). See [[cal.1960-04-05.france]]. Names: Couve de Murville, de Gaulle, Khrushchev.'
+    tags: [name:couve-de-murville-maurice, name:de-gaulle-charles, name:khrushchev-nikita-s]
+  - id: cal.1960-04-05.berlin-and-vienna-4
+    when: Apr. 5
+    date: '1960-04-05'
+    time: 1960-04-05T18:00Z
+    place: london
+    thread: berlin-and-vienna
+    also: [britain, france, west-germany]
+    part_of: cal.1960-04-05.europe-and-the-alliance
+    c: 'De Gaulle to Macmillan: Khrushchev did not ask much; he may seek a two-year interim on Berlin with propaganda guarantees and Allied troops staying, then a settlement. De Gaulle does not rule out an interim, but two years to a German peace treaty is an inadmissible ultimatum; Macmillan says it recalls where Geneva ended. Khrushchev kept attacking Germany, warning that Adenauer or a successor may one day deal with Moscow, but was otherwise moderate save a closing television interview turned propaganda. De Gaulle told him France accepts the status quo in the east, opposes Anschluss and gains at Czechoslovakia''s expense, and needs West Germany in Western Europe.'
+    n: '[[w.ddf-1960]], I, no. 153, 415–416 (Buckingham Palace, 6 p.m.). Made public: [[w.ddf-1960]] (1995). See [[cal.1960-04-05.europe-and-the-alliance]]. Names: de Gaulle, Macmillan, Khrushchev, Adenauer.'
+    tags: [name:de-gaulle-charles, name:macmillan-harold, name:khrushchev-nikita-s, name:adenauer-konrad]
+    time_zone: Europe/London
+  - id: cal.1960-04-05.testing-5
+    when: Apr. 5
+    date: '1960-04-05'
+    time: 1960-04-05T18:00Z
+    place: london
+    thread: testing
+    also: [britain, france]
+    follows:
+      - cal.1960-04-05.berlin-and-vienna-4
+    part_of: cal.1960-04-05.europe-and-the-alliance
+    c: 'De Gaulle: Khrushchev sees disarmament first, thinks an agreement in May could lead to one on Germany in July, and favors controlling delivery vehicles; foreign ministers could take it up. A test stop France would welcome but not join until it has a modest arsenal. The U.S. talks settled Western conduct on tests at Geneva. Macmillan: control is essential, a test ban matters most if others join, and might the U.S. share know-how with France; de Gaulle doubts Americans would let it. Eisenhower wants a stop or moratorium against military opposition, Twining excepted; the number of inspections is still bargained. Macmillan hopes to settle before the summit; de Gaulle thinks Khrushchev sincere, given the arms burden.'
+    n: '[[w.ddf-1960]], I, no. 153, 416–417 (the conversation of 6 p.m.). Made public: [[w.ddf-1960]] (1995). The order: after [[cal.1960-04-05.berlin-and-vienna-4]], [[w.ddf-1960]], I, no. 153, 416 (the order of the conversation''s record). See [[cal.1960-04-05.europe-and-the-alliance]]. Names: de Gaulle, Macmillan, Khrushchev, Eisenhower, Twining.'
+    tags: [name:de-gaulle-charles, name:macmillan-harold, name:khrushchev-nikita-s, name:eisenhower-dwight-d, name:twining-nathan-f]
+    time_zone: Europe/London
+  - id: cal.1960-04-05.european-community
+    when: Apr. 5
+    date: '1960-04-05'
+    time: 1960-04-05T18:00Z
+    place: london
+    thread: european-community
+    also: [britain, france, trade, europe-and-the-alliance]
+    follows:
+      - cal.1960-04-05.testing-5
+    part_of: cal.1960-04-05.europe-and-the-alliance
+    c: 'Macmillan tells de Gaulle that in Washington his words were distorted and he made no threat, only recalled what Europe''s divisions had done. The Six''s speed-up alarms him: a break with the Seven, British tariffs and a precarious balance upset; he asks for time and slowing, and will hand a memorandum. De Gaulle thinks it less grave for Britain, general tariff cuts offsetting; the Market is needed to hold Germany to Western Europe, and why does Britain not join? Macmillan: impossible, but he understands French concern about Germany.'
+    n: '[[w.ddf-1960]], I, no. 153, 417 (the conversation of 6 p.m.). Made public: [[w.ddf-1960]] (1995). The order: after [[cal.1960-04-05.testing-5]], [[w.ddf-1960]], I, no. 153, 417 (the order of the conversation''s record). See [[cal.1960-04-05.europe-and-the-alliance]]. Names: Macmillan, de Gaulle.'
+    tags: [name:macmillan-harold, name:de-gaulle-charles]
+    time_zone: Europe/London
+  - id: cal.1960-04-05.europe-and-the-alliance-2
+    when: Apr. 5
+    date: '1960-04-05'
+    time: 1960-04-05T18:00Z
+    place: london
+    thread: europe-and-the-alliance
+    also: [britain, france, foreign-aid, africa]
+    follows:
+      - cal.1960-04-05.european-community
+    part_of: cal.1960-04-05.europe-and-the-alliance
+    c: 'De Gaulle on the summit: détente, the hardest subjects left aside; disarmament first; limited aid work (the upper Nile, leukemia in Indonesia) and more trade; Khrushchev still means a treaty with East Germany in two years, de Gaulle rejecting his Japan parallel; an inspection proposal on delivery vehicles and launch bases, which he will put to Eisenhower; France''s own tests will likely go underground. Macmillan: Russians have little to sell but gold; Berlin will come last, a limited agreement possible; the West should agree a disarmament plan; go step by step. On South Africa at the UN, France aligns with Britain; Macmillan deplores Pretoria''s intransigence and wants close consultation on Africa.'
+    n: '[[w.ddf-1960]], I, no. 153, 417–418 (the conversation of 6 p.m.). Made public: [[w.ddf-1960]] (1995). The order: after [[cal.1960-04-05.european-community]], [[w.ddf-1960]], I, no. 153, 417 (the order of the conversation''s record). See [[cal.1960-04-05.europe-and-the-alliance]]. Names: de Gaulle, Macmillan, Eisenhower, Khrushchev.'
+    tags: [name:de-gaulle-charles, name:macmillan-harold, name:eisenhower-dwight-d, name:khrushchev-nikita-s]
+    time_zone: Europe/London
+  - id: cal.1960-04-05.soviet-union-leadership
+    when: Apr. 5
+    date: '1960-04-05'
+    time: 1960-04-05T18:00Z
+    place: london
+    thread: soviet-union-leadership
+    also: [britain, france, china, middle-east]
+    follows:
+      - cal.1960-04-05.europe-and-the-alliance-2
+    part_of: cal.1960-04-05.europe-and-the-alliance
+    c: 'De Gaulle''s report to Macmillan of Khrushchev: aid from arms savings; arms deliveries, British ones to Iraq, Iran and Turkey blocking agreement, Stalin wrong to quarrel with Turkey; vague on Africa, denying subversion, Nasser blamed for annexing Syria; China no danger, able to feed itself and with no interest in expanding, Siberia''s resources immense; army important but the party first, a freer climate, Khrushchev needing to hold the party and speaking more freely alone. A sincere man wanting admission among statesmen, proud and a naive chauvinist, with general not detailed command of affairs; in Moscow four days at the office, three at home.'
+    n: '[[w.ddf-1960]], I, no. 153, 417–419 (the conversation of 6 p.m.). Made public: [[w.ddf-1960]] (1995). The order: after [[cal.1960-04-05.europe-and-the-alliance-2]], [[w.ddf-1960]], I, no. 153, 418 (the order of the conversation''s record). See [[cal.1960-04-05.europe-and-the-alliance]]. Names: de Gaulle, Macmillan, Khrushchev, Stalin, Nasser.'
+    tags: [name:de-gaulle-charles, name:macmillan-harold, name:khrushchev-nikita-s, name:stalin-joseph, name:nasser-gamal-abdel]
+    time_zone: Europe/London
+  - id: cal.1960-04-05.europe-and-the-alliance-3
+    when: Apr. 5
+    date: '1960-04-05'
+    time: 1960-04-05T18:00Z
+    place: london
+    thread: europe-and-the-alliance
+    also: [france, britain, west-germany, united-nations]
+    c: 'Couve de Murville with Lloyd at the Foreign Office, 6–7 p.m.: Lloyd would have the Dutch yield the Security Council seat to Portugal, backed for the next turn; Couve proposes to talk to Luns, Lloyd mentions lots. On German requests, Lloyd says both governments reject influence mines but differ on tonnage, British experts allowing 6,000 tons; Couve says French experts would accept the mines, not the tonnage. A joint study; say nothing to Bonn before June. Also Germany, Spain, Berlin, the Six and Seven, disarmament and arms sales, a visa.'
+    n: '[[w.ddf-1960]], I, no. 153, 419–420 (the conversation of 6 to 7 p.m.). Made public: [[w.ddf-1960]] (1995). See [[cal.1960-04-05.west-germany]]. Names: Couve de Murville, Lloyd, Luns. Check: the two accounts of the French position on the mines.'
+    tags: [name:couve-de-murville-maurice, name:lloyd-selwyn, name:luns-joseph-m-a-h]
+    time_zone: Europe/London
+  - id: cal.1960-04-05.west-germany
+    when: Apr. 5
+    date: '1960-04-05'
+    time: 1960-04-05T18:00Z
+    place: london
+    thread: west-germany
+    also: [europe-and-the-alliance, france, britain, berlin-and-vienna, testing]
+    part_of: cal.1960-04-05.europe-and-the-alliance-3
+    c: 'Couve: evolution from the Paris accords is inevitable, but slowly, the limit being nuclear weapons and rockets; Norstad''s letter on IRBMs, sent to all allies, is irregular. Lloyd wants Bonn to declare it will make no forbidden arms abroad. Rumbold says Germans seem not to ask; Couve expects rising demands as the army rebuilds. Rumbold recalls that Norstad revived the treaty''s exemptions a month ago. Lloyd fears public reactions; Couve also Soviet ones. Khrushchev in France dwelt on Germany, not on its rearmament, warned against trusting Bonn and raised a new Russo-German pact, de Gaulle answering that Moscow itself seemed ready for it; French opinion was unmoved. One or both governments might ask Bonn not to raise hard questions.{1} Couve expects no quick sequel to Norstad''s letter.{2}'
+    n: '[[w.ddf-1960]], I, no. 153, 420–421 (the conversation of 6 to 7 p.m.). Made public: [[w.ddf-1960]] (1995). See [[cal.1960-04-05.europe-and-the-alliance-3]]. Names: Couve de Murville, Lloyd, Rumbold, Norstad, Khrushchev, de Gaulle.'
+    src:
+      c: a19df858
+      rows:
+        - 'w.ddf-1960 I, no. 153, 420–421: 1, 2'
+    tags: [name:couve-de-murville-maurice, name:lloyd-selwyn, name:rumbold-horace-anthony-c, name:norstad-lauris, name:khrushchev-nikita-s, name:de-gaulle-charles]
+    time_zone: Europe/London
+  - id: cal.1960-04-05.berlin-and-vienna-5
+    when: Apr. 5
+    date: '1960-04-05'
+    time: 1960-04-05T18:00Z
+    place: london
+    thread: berlin-and-vienna
+    also: [west-germany, spain, britain, france]
+    follows:
+      - cal.1960-04-05.west-germany
+    part_of: cal.1960-04-05.europe-and-the-alliance-3
+    c: 'Lloyd and Couve on the German bases in Spain: relations with Madrid improved, but finding a German to deal with is hard, Brentano, warned by Couve at Rome, seemingly not in it. Adenauer''s West Berlin plebiscite: Couve calls it unfortunate, against the occupation-rights basis and sure to be contested; Hoyer Millar says the U.S. opposes it as dividing the Allies and against Herter''s all-German plebiscite; Rumbold hopes Brandt will shake him on Apr. 6; Lloyd would not use a veto. Khrushchev, Couve says, seemed anxious not to sign with East Germany soon, probably not before autumn, when the U.S. government will be paralyzed.{1} Lloyd wonders which questions would be least dangerous to put to Berliners if Adenauer insists. Couve: Khrushchev will likely not act before or just after Eisenhower''s Moscow visit; the most dangerous period opens in autumn, the American administration paralyzed from October to February.{2}'
+    n: '[[w.ddf-1960]], I, no. 153, 421 (the conversation of 6 to 7 p.m.). Made public: [[w.ddf-1960]] (1995). The order: after [[cal.1960-04-05.west-germany]], [[w.ddf-1960]], I, no. 153, 421 (the order of the conversation''s record). See [[cal.1960-04-05.europe-and-the-alliance-3]]. See [[cal.1960-04-05.berlin-and-vienna]]. Names: Lloyd, Couve de Murville, Brentano, Adenauer, Hoyer Millar, Herter, Rumbold, Brandt, Khrushchev, Eisenhower. Check: Rumbold has Brandt seeing the Chancellor on Apr. 6; the meeting of [[cal.1960-04-05.berlin-and-vienna]] is Apr. 5.'
+    src:
+      c: 899e167c
+      rows:
+        - 'w.ddf-1960 I, no. 153, 421: 1, 2'
+    tags: [name:lloyd-selwyn, name:couve-de-murville-maurice, name:brentano-heinrich-von, name:adenauer-konrad, name:hoyer-millar-frederick-r, name:herter-christian-a, name:rumbold-horace-anthony-c, name:brandt-willy, name:khrushchev-nikita-s, name:eisenhower-dwight-d]
+    time_zone: Europe/London
+  - id: cal.1960-04-05.european-community-2
+    when: Apr. 5
+    date: '1960-04-05'
+    time: 1960-04-05T18:00Z
+    place: london
+    thread: european-community
+    also: [britain, france, trade, europe-and-the-alliance]
+    follows:
+      - cal.1960-04-05.berlin-and-vienna-5
+    part_of: cal.1960-04-05.europe-and-the-alliance-3
+    c: 'Couve answers Lloyd that he is never satisfied when there is trouble with England. Lloyd: speeding the Treaty of Rome would leave less time to negotiate; saying so openly would have looked like sabotage, and he regrets last week''s Washington leaks. Couve: Paris was not stirred, unlike Bonn; the meeting of the Twenty-One went fairly well, discussion to continue with studies of the tariff cuts, whose effects British experts overstate. On the Washington ministers: Lloyd thinks Germany ready, disarmament not yet, East–West relations and a code of conduct fit for talk.'
+    n: '[[w.ddf-1960]], I, no. 153, 421–422 (the conversation of 6 to 7 p.m.). Made public: [[w.ddf-1960]] (1995). The order: after [[cal.1960-04-05.berlin-and-vienna-5]], [[w.ddf-1960]], I, no. 153, 421 (the order of the conversation''s record). See [[cal.1960-04-05.europe-and-the-alliance-3]]. See [[cal.1960-04-01.european-community]]. Names: Couve de Murville, Lloyd.'
+    tags: [name:couve-de-murville-maurice, name:lloyd-selwyn]
+    time_zone: Europe/London
+  - id: cal.1960-04-05.testing-6
+    when: Apr. 5
+    date: '1960-04-05'
+    time: 1960-04-05T18:00Z
+    place: london
+    thread: testing
+    also: [france, britain, africa, middle-east, africa-algeria-morocco]
+    follows:
+      - cal.1960-04-05.european-community-2
+    part_of: cal.1960-04-05.europe-and-the-alliance-3
+    c: 'Couve: French nuclear disarmament was restated to Khrushchev, who added aircraft, which was agreed, and bases, answered that once the carriers are gone the question falls; the Americans are reticent, the Soviets cool to a military-satellite ban. Lloyd wonders if Khrushchev might take first-phase force limits; Couve sees none of weight; Lloyd would study a détente declaration to bind him. Couve doubts it can stop an African arms race, though Khrushchev agreed to discuss a Near East embargo including Turkey and Iran and said Moscow only sells; doubtful for Guinea. Lloyd asks a free hand on Yazid''s visa, pressed by Benn''s friends, and short medical entry if need be; Jebb cites Bonn''s favors to the FLN; Couve will think.{1} Yazid: M.P.s press for his visa, Wedgwood Benn and friends wishing to have him speak; rather than refuse and stir Parliament and press, Lloyd would dissuade him or else grant a short visa on medical grounds, barring conspicuous political activity.{2}'
+    n: '[[w.ddf-1960]], I, no. 153, 422–423 (the conversation of 6 to 7 p.m.). Made public: [[w.ddf-1960]] (1995). The order: after [[cal.1960-04-05.european-community-2]], [[w.ddf-1960]], I, no. 153, 422 (the order of the conversation''s record). See [[cal.1960-04-05.europe-and-the-alliance-3]]. Names: Couve de Murville, Khrushchev, Lloyd, Yazid, Benn, Jebb.'
+    src:
+      c: 941c47a9
+      rows:
+        - 'w.ddf-1960 I, no. 153, 422–423: 1, 2'
+    tags: [name:couve-de-murville-maurice, name:khrushchev-nikita-s, name:lloyd-selwyn, name:yazid-mohammed, name:anthony-wedgwood-benn, name:jebb-hubert-miles-gladwyn]
+    time_zone: Europe/London
+  - id: cal.1960-04-05.soviet-union-3
+    when: By Apr. 5
+    date: '1960-04-05'
+    thread: soviet-union
+    also: [france]
+    c: 'Khrushchev''s impressions, often enthusiastic, of stages of his French journey: the Lacq plant, Renault, Boussac; the landscapes; the French peasants and townspeople.'
+    n: '[[w.ddf-1960]], I, no. 148, 406 n.1 (telegram 1369 from Moscow, not printed). To check: Moscow telegram 1369, Apr. 5, 1960 (cited by [[w.ddf-1960]], I, no. 148, 406 n.1). See [[cal.1960-04-04.soviet-union-2]]. Names: Khrushchev. Check: whether said in the Apr. 4 speech.'
+    tags: [name:khrushchev-nikita-s]
   - id: cal.1960-04-06.elections-1960
     when: Apr. 6
     date: '1960-04-06'
@@ -3470,6 +4090,65 @@ entries:
       rows:
         - 'w.cq-weekly-report July 1, 1960, 1169: 1, 2'
     tags: [name:keating-kenneth-b, name:celler-emanuel]
+  - id: cal.1960-04-06.europe-and-the-alliance-9
+    when: Apr. 6
+    date: '1960-04-06'
+    time: 1960-04-06T09:45Z
+    place: london
+    thread: europe-and-the-alliance
+    also: [testing, france, britain]
+    c: 'De Gaulle and Couve de Murville with Macmillan and Lloyd at Buckingham Palace, 9:45: de Gaulle reports the Khrushchev talks. Disarmament is Khrushchev''s main aim; France would accept a first step of controlling delivery vehicles, keeping its tests free; Macmillan stresses control of what exists, and asks de Gaulle to raise it with Eisenhower. De Gaulle: a formal Western proposal would be well received. Also Germany, the summit, aid, the Middle East, Africa and the Franco-Soviet accords.{1} Khrushchev seemed to understand that France keeps its tests free until there is a disarmament accord.{2}'
+    n: '[[w.ddf-1960]], I, no. 153, 423–424 (the conversation of 9:45 a.m.). Made public: [[w.ddf-1960]] (1995). See [[cal.1960-04-05.europe-and-the-alliance]]. Names: de Gaulle, Couve de Murville, Macmillan, Lloyd, Khrushchev, Eisenhower.'
+    src:
+      c: d78a2644
+      rows:
+        - 'w.ddf-1960 I, no. 153, 423–424: 1, 2'
+    tags: [name:de-gaulle-charles, name:couve-de-murville-maurice, name:macmillan-harold, name:lloyd-selwyn, name:khrushchev-nikita-s, name:eisenhower-dwight-d]
+    time_zone: Europe/London
+  - id: cal.1960-04-06.berlin-and-vienna-4
+    when: Apr. 6
+    date: '1960-04-06'
+    time: 1960-04-06T09:45Z
+    place: london
+    thread: berlin-and-vienna
+    also: [britain, france, west-germany]
+    part_of: cal.1960-04-06.europe-and-the-alliance-9
+    c: 'De Gaulle: Khrushchev, who must save face on Berlin, could take an interim with propaganda guarantees and no use of Berlin as a base for certain operations, troops and status kept; after two years, else a separate treaty. He rejects union with the West, would not press union with the East, prefers international status, will never give up East Germany, and seems to see a confederation of the two Germanies and a free Berlin; he seemed to grasp why West Germany must be in Western security and to accept the frontiers and French opposition to Anschluss and gains at Czechoslovakia''s expense. He wants results, modest at first: disarmament in May, Berlin in July. Put disarmament first, tell Khrushchev of Western talks, seek détente first. Couve notes a declaration of intentions drafted.{1} Union with the West is where, de Gaulle says, Adenauer''s plebiscite would lead.{2}'
+    n: '[[w.ddf-1960]], I, no. 153, 424 (the conversation of 9:45 a.m.). Made public: [[w.ddf-1960]] (1995). See [[cal.1960-04-06.europe-and-the-alliance-9]]. Names: de Gaulle, Khrushchev, Couve de Murville, Adenauer.'
+    src:
+      c: 2375cab8
+      rows:
+        - 'w.ddf-1960 I, no. 153, 424: 1, 2'
+    tags: [name:de-gaulle-charles, name:khrushchev-nikita-s, name:couve-de-murville-maurice, name:adenauer-konrad]
+    time_zone: Europe/London
+  - id: cal.1960-04-06.testing
+    when: Apr. 6
+    date: '1960-04-06'
+    time: 1960-04-06T09:45Z
+    place: london
+    thread: testing
+    also: [france, britain]
+    follows:
+      - cal.1960-04-06.berlin-and-vienna-4
+    part_of: cal.1960-04-06.europe-and-the-alliance-9
+    c: 'Macmillan wants American intentions fixed first: is disarmament wanted or propaganda? Couve and Lloyd find that, for all Eisenhower''s goodwill, strong U.S. opposition holds: armed peace, fear of not containing China without the bomb, distrust that Russians would honor a pact Washington would be bound by; under Dulles some tension served arms spending. Macmillan says Americans would now welcome savings. De Gaulle suggests years of talks; time works for the Russians but the West hopes their regime will liberalize. Macmillan: the West now speaks of nuclear disarmament first, and the world would be better had the bomb never existed.'
+    n: '[[w.ddf-1960]], I, no. 153, 425 (the conversation of 9:45 a.m.). Made public: [[w.ddf-1960]] (1995). The order: after [[cal.1960-04-06.berlin-and-vienna-4]], [[w.ddf-1960]], I, no. 153, 425 (the order of the conversation''s record). See [[cal.1960-04-06.europe-and-the-alliance-9]]. Names: Macmillan, Couve de Murville, Lloyd, Eisenhower, Dulles, de Gaulle.'
+    tags: [name:macmillan-harold, name:couve-de-murville-maurice, name:lloyd-selwyn, name:eisenhower-dwight-d, name:dulles-john-foster, name:de-gaulle-charles]
+    time_zone: Europe/London
+  - id: cal.1960-04-06.africa-4
+    when: Apr. 6
+    date: '1960-04-06'
+    time: 1960-04-06T09:45Z
+    place: london
+    thread: africa
+    also: [middle-east, foreign-aid, france, britain, soviet-union]
+    follows:
+      - cal.1960-04-06.testing
+    part_of: cal.1960-04-06.europe-and-the-alliance-9
+    c: 'De Gaulle: Khrushchev would give a share of disarmament savings to aid; begin modestly, the Nile, leukemia; arms to the Middle East founder on Turkey, which Khrushchev called more advanced than Egypt; he reassured on Africa. Arming new states needs agreement: Couve says they must have police forces; Macmillan suggests a committee like the Middle East''s NEAC and a control accord, which Couve says brings the Russians in, though they are there already; Macmillan wants Africa studied jointly. De Gaulle mentions the Franco-Soviet economic, cultural and scientific accords.'
+    n: '[[w.ddf-1960]], I, no. 153, 425–426 (the conversation of 9:45 a.m.). Made public: [[w.ddf-1960]] (1995). The order: after [[cal.1960-04-06.testing]], [[w.ddf-1960]], I, no. 153, 425 (the order of the conversation''s record). See [[cal.1960-04-06.europe-and-the-alliance-9]]. Names: de Gaulle, Khrushchev, Couve de Murville, Macmillan.'
+    tags: [name:de-gaulle-charles, name:khrushchev-nikita-s, name:couve-de-murville-maurice, name:macmillan-harold]
+    time_zone: Europe/London
   - id: cal.1960-04-07.conservative-movement
     when: Apr. 7
     date: '1960-04-07'
@@ -4129,7 +4808,7 @@ entries:
     thread: france
     also: [britain]
     c: De Gaulle addresses both Houses of Parliament in Westminster Hall.
-    n: '[FRUS 1958–60, IX, doc. 122](https://history.state.gov/historicaldocuments/frus1958-60v09/d122) (n.4; Herter calls the speech excellent, Apr. 12). To check: the text, *The Times*, Apr. 8, 1960, 8 (cited by doc. 122 n.4). See [[cal.1960-04-05.europe-and-the-alliance]]. Names: de Gaulle.'
+    n: '[FRUS 1958–60, IX, doc. 122](https://history.state.gov/historicaldocuments/frus1958-60v09/d122) (n.4; Herter calls the speech excellent, Apr. 12). [[w.ddf-1960]], I, no. 153, 415 n.1. To check: the text, *The Times*, Apr. 8, 1960, 8 (cited by doc. 122 n.4). See [[cal.1960-04-05.europe-and-the-alliance]]. Names: de Gaulle.'
     tags: [name:de-gaulle-charles]
   - id: cal.1960-04-07.latin-america-dominican-republic-2
     when: Apr. 7
@@ -4195,6 +4874,31 @@ entries:
     c: Hans Bidder, the new German Ambassador to Laos, presents his credentials to the King at Luang Prabang. Khamphan Panya, Ouday Souvannavong and other high officials take part. His wife is presented to the Queen. The German Embassy is at Bangkok.
     n: 'USIS Press Summary, Vientiane, Apr. 11, 1960, enclosure 1 to Zellweger to Hammarskjöld, Vientiane, Apr. 14, 1960, Radio Vientiane (Lao), Apr. 8, item 1 ([file p. 7](https://weburn.kb.se/handskrifter/555/004351555,7000033.pdf#page=7); Hammarskjöld papers, Royal Library, Stockholm). Names: Khamphan Panya, Savang Vatthana, Bidder, Ouday Souvannavong. Check: the spelling of Bidder, Ouday Souvannavong and the Queen''s presenter ("Khampha Panya"), as the Press Summary gives them.'
     tags: [name:khamphan-panya, name:savang-vatthana, name:hans-bidder, name:ouday-souvannavong, a:polity:la, a:place:luang-prabang, a:place:bangkok]
+  - id: cal.1960-04-07.ghana
+    when: Apr. 7–9
+    date: '1960-04-07'
+    place: accra
+    thread: ghana
+    c: Pan-African conference at Accra, Apr. 7–9, called by Ghana, for the first time with governments and with parties and organizations together; its main subject the French atomic experiments in the Sahara.
+    n: '[[w.ddf-1960]], I, no. 130, 321 n.3 (the Department''s note of Mar. 24 and the editors'' note). The editors'' note has it sit at Accra, Apr. 7–9. See [[cal.1960-03-24.ghana]]. Check: its resolutions.'
+  - id: cal.1960-04-07.testing-2
+    when: Apr. 7
+    date: '1960-04-07'
+    place: paris
+    thread: testing
+    also: [france, defense]
+    c: 'A paper for de Gaulle''s Apr. 12 audience with McCone on what a nuclear cooperation accord would mean for Franco-American relations: to the McMahon law''s conditions Washington would add suspension of French tests; an accord should be broad enough to open the thermonuclear stage; a France in the club would face long talks to be a founder member; to tie a bilateral accord to joining the Geneva treaty would give the Soviets the means to delay it indefinitely.'
+    n: '[[w.ddf-1960]], I, no. 159, 442 n.1 (one of several notes of Apr. 7, not printed; the editors'' identification is probable). Made public: [[w.ddf-1960]] (1995). Names: de Gaulle, McCone. Check: the place; which of the notes of Apr. 7 this is.'
+    tags: [name:de-gaulle-charles, name:mccone-john-a]
+  - id: cal.1960.european-community-3
+    when: Apr. 7
+    date: '1960-04-07'
+    place: london
+    thread: european-community
+    also: [britain, france, trade, europe-and-the-alliance]
+    c: 'Macmillan writes de Gaulle, as promised at the State visit, that his fears for a Western Europe split into Six and Seven are justified: the Six''s measures will discriminate against British trade, above all in Benelux and Germany, and worse against Switzerland and Austria; with acceleration on July 1 the split will sharpen, with political effects. He asks no acceleration then, time to negotiate, and the heads of government, above all de Gaulle, to lead. An annex gives detailed figures: the Hallstein plan would put 80 percent of Britain''s £500 million of exports to the Six at disadvantage, up to 30 percent and more, on July 1.'
+    n: '[[w.ddf-1960]], I, no. 156, 434–435 (secret letter, in English, with an annex; the letter is dated Apr. 7). [[w.macmillan-pointing-the-way-1959]], 316 (Macmillan''s account: "Accordingly"). Made public: [[w.macmillan-pointing-the-way-1959]] (1972); where printed earlier, not known. Names: Macmillan, de Gaulle, Hallstein.'
+    tags: [name:macmillan-harold, name:de-gaulle-charles, a:polity:uk, name:hallstein-walter]
   - id: cal.1960-04-07.africa-4
     when: Apr. 7–10
     date: '1960-04-07'
@@ -4992,6 +5696,19 @@ entries:
     c: 'The Carstens working group: a separate Soviet-GDR treaty would be legally void, the Soviets lacking the right to conclude it alone and only all Germany able to make peace; even between the two it would have no effect.'
     n: '[[w.aapd-1961]], no. 23, 95 n.22. Made public: [[w.aapd-1961]]. To check: The Carstens working group on a separate treaty, Apr. 8, 1960, B 130, Bd. 3634 A, PA/AA (cited by [[w.aapd-1961]], no. 23, 95 n.22). Names: Carstens.'
     tags: [name:carstens-karl]
+  - id: cal.1960-04-08.testing
+    when: Apr. 8
+    date: '1960-04-08'
+    place: paris
+    thread: testing
+    also: [france, defense]
+    c: 'A political directorate note on a nuclear test stop: U.S. pressure for a pledge of no soon French tests, and talk of recognizing French progress, invite distrust. France gains if the nuclear club stays small, as Khrushchev and Washington also want; its refusal to join the Geneva treaty would open a breach; thermonuclear tests are four or five years off. With sufficient guarantees, joining would pay: to take effect this year an accord would have to be signed early in May, too soon for them, so a general one might be signed and left unratified till January 1961; founder status sought; one or two tests in autumn as a reminder.{1} With enough bilateral guarantees France would be the good trader of an accord whose price shut the ''nuclear club''; Congress will likely adjourn about mid-July.{2}'
+    n: '[[w.ddf-1960]], I, no. 159, 441–443 (the decision of the Mar. 28 defence committee and a note of Apr. 7 as the note recalls them). Made public: [[w.ddf-1960]] (1995). See [[cal.1960-04-07.testing-2]]. Names: Khrushchev. Check: the place.'
+    src:
+      c: 0e67cf96
+      rows:
+        - 'w.ddf-1960 I, no. 159, 441–443: 1, 2'
+    tags: [name:khrushchev-nikita-s]
   - id: cal.1960-04-09.conservative-movement
     when: Apr. 9
     date: '1960-04-09'
@@ -5178,14 +5895,15 @@ entries:
     date: '1960-04-09'
     place: washington
     thread: berlin-and-vienna
-    c: 'The Four Power Working Group on Germany including Berlin, in session at Washington Apr. 4–9, reports to the Foreign Ministers and proposes the report go to the North Atlantic Council for Istanbul. The West''s order at the summit: opening statements, disarmament, Germany and Berlin, East–West relations. If the Soviets press a peace treaty, resubmit the Western Peace Plan, then the plebiscite; perhaps an all-Berlin proposal; if rejected, the present state is tolerable. Seek a tacit standstill, talks remanded to deputy Foreign Ministers, with reciprocal declarations on access and propaganda; failing that, a modus vivendi on the July 28 lines, or unilateral declarations on access.{1} Its final report carries, apart from the peace plan, a proposal to reunite Greater Berlin and essential conditions for a West Berlin settlement.{2}'
-    n: '[FRUS 1958–60, IX, doc. 111](https://history.state.gov/historicaldocuments/frus1958-60v09/d111) (editorial note) (the Working Group on Germany met 16 times, Jan. 25–Apr. 9, and submitted its report to the Foreign Ministers on Apr. 9); [FRUS 1958–60, IX, doc. 115](https://history.state.gov/historicaldocuments/frus1958-60v09/d115) (FMW REF–2/110; Secret; Conference Files: Lot 64 D 559, CF 1628; the summary and the tactics paper printed, Annexes I–III not). [[w.aapd-1961]], no. 23, 96 n.25 and 98 n.33. Made public: FRUS 1958–60, IX (1993). To check: Annexes I–III (the Soviet intentions; the question of Germany, with the plebiscite; the Berlin question, with the all-Berlin and West Berlin papers). See [[cal.1960-03-24.berlin-and-vienna]].'
+    c: 'The Four Power Working Group on Germany including Berlin, in session at Washington Apr. 4–9, reports to the Foreign Ministers and proposes the report go to the North Atlantic Council for Istanbul. The West''s order at the summit: opening statements, disarmament, Germany and Berlin, East–West relations. If the Soviets press a peace treaty, resubmit the Western Peace Plan, then the plebiscite; perhaps an all-Berlin proposal; if rejected, the present state is tolerable. Seek a tacit standstill, talks remanded to deputy Foreign Ministers, with reciprocal declarations on access and propaganda; failing that, a modus vivendi on the July 28 lines, or unilateral declarations on access.{1} Its final report carries, apart from the peace plan, a proposal to reunite Greater Berlin and essential conditions for a West Berlin settlement.{2} The report runs to 37 pages; its plebiscite proposals are in seven points, its all-Berlin proposals in eight. The eight conditions for a modus vivendi are permanent occupation rights, guarantees of West Berlin''s security, no new bar to reunification, unbroken ties with the Federal Republic, the unity of Berlin, free access, constitutional government and acceptance by West Berliners.{3}'
+    n: '[FRUS 1958–60, IX, doc. 111](https://history.state.gov/historicaldocuments/frus1958-60v09/d111) (editorial note) (the Working Group on Germany met 16 times, Jan. 25–Apr. 9, and submitted its report to the Foreign Ministers on Apr. 9); [FRUS 1958–60, IX, doc. 115](https://history.state.gov/historicaldocuments/frus1958-60v09/d115) (FMW REF–2/110; Secret; Conference Files: Lot 64 D 559, CF 1628; the summary and the tactics paper printed, Annexes I–III not). [[w.aapd-1961]], no. 23, 96 n.25 and 98 n.33. [[w.ddf-1960]], I, no. 170, 476 n.3, 477 nn.1–2 and 479 n.2. Made public: FRUS 1958–60, IX (1993). To check: Annexes I–III (the Soviet intentions; the question of Germany, with the plebiscite; the Berlin question, with the all-Berlin and West Berlin papers). See [[cal.1960-03-24.berlin-and-vienna]].'
     src:
-      c: 9c46ad16
+      c: 529c853e
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d111: 1'
         - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d115: 1'
         - 'w.aapd-1961 no. 23, 96 n.25 and 98 n.33: 2'
+        - 'w.ddf-1960 I, no. 170, 476 n.3, 477 nn.1–2 and 479 n.2: 3'
     tags: [a:place:berlin, a:place:washington, a:place:istanbul, a:polity:de]
   - id: cal.1960-04-09.europe-and-the-alliance
     when: Apr. 9
@@ -5354,6 +6072,22 @@ entries:
     c: De Gaulle tells Brouillet, his cabinet director, to convey to the household staff his satisfaction with the service at the recent receptions, among them that of Apr. 6 at the French embassy in London for Elizabeth II and the Duke of Edinburgh.
     n: '[[w.gaulle-lettres-notes-et-carnets]], 346–47. The receptions of Apr. 6: 347 n.1. Made public: [[w.gaulle-lettres-notes-et-carnets]] (1985). Names: de Gaulle, Brouillet, Elizabeth II, Prince Philip. Check: the place.'
     tags: [name:de-gaulle-charles, name:rene-brouillet, name:elizabeth-ii, name:prince-philip]
+  - id: cal.1960-04-09.vietnam-2
+    when: Apr. 9
+    date: '1960-04-09'
+    place: paris
+    thread: vietnam
+    also: [france]
+    c: 'A note, "Situation in South Vietnam": rebel activity has grown since September 1959 and since January stands higher than ever; the Viet Minh staff can field well-armed, well-led units of several hundred; rebels, put at 25,000 in April and growing, press west, southwest and north of Saigon, the highlands, center and towns quiet; terrorism against petty officials erodes provincial government, the gravest fact. Measures to mobilize opinion and tighten control are often police-like: an anti-Communist action committee, rural agrovilles, urban family groups.'
+    n: '[[w.ddf-1960]], I, no. 165, 455 n.2 (the note, Apr. 9, not printed). Made public: [[w.ddf-1960]] (1995). See [[cal.1960-04-11.vietnam-2]]. Check: the place and the author.'
+  - id: cal.1960-04-09.tunisia
+    when: Apr. 9
+    date: '1960-04-09'
+    place: paris
+    thread: tunisia
+    also: [france, africa-algeria-morocco]
+    c: 'The French Foreign Ministry tells its Tunis chargé to press the government: organized Algerian rebel forces on Tunisian soil break international law; attacks and harassing fire on French troops from Tunisia have multiplied, camps near the border grow; if Tunis does not control them French forces fire back, and more reprisals are likely.'
+    n: '[[w.ddf-1960]], I, no. 166, 462 n.2 (Paris telegrams 1384–1387, Apr. 9, not printed). Made public: [[w.ddf-1960]] (1995). Check: the place.'
   - id: cal.1960-04-10.china-leadership
     when: Apr. 10
     date: '1960-04-10'
@@ -5531,6 +6265,15 @@ entries:
     c: 'Nixon to Cushman, his liaison with the CIA officers running the Cuban program: they "ought to get off their tails and do something." On State''s caution, its doubt that Castro is a Communist: "I strongly disagree with their present policy of forbearance," though he will defend it in public; time State showed "some backbone," despite its fear of Herbert Matthews of the *New York Times* "and the other left-wingers who have been dictating American policy toward Latin America." By Cushman''s later account, Nixon asks him how "the boys" are doing and what takes them months; Cushman has his own doubts about the plan.'
     n: '[[w.ambrose-nixon-1987]], 550. To check: Nixon to Cushman, Apr. 10, 1960, Vice Presidential Papers (cited by [[w.ambrose-nixon-1987]], 550 n.56); [[w.wyden-bay-of-pigs]], 29–30 (cited by [[w.ambrose-nixon-1987]], 550 n.57). Names: Nixon, Cushman, Castro, Matthews. Check: the days of Cushman''s account; it gives none.'
     tags: [name:nixon-richard-m, name:cushman-robert-e-jr, name:castro-fidel, name:herbert-matthews]
+  - id: cal.1960-04-10.testing-2
+    when: Apr. 10
+    date: '1960-04-10'
+    place: washington
+    thread: testing
+    also: [france, defense]
+    c: The Washington embassy reports that McCone has drawn back somewhat, tying progress in Franco-American cooperation on nuclear weapons to the failure of the Geneva test-suspension talks; by the American press the U.S. is not disposed to widen atomic cooperation agreements.
+    n: '[[w.ddf-1960]], I, no. 159, 441 n.1 (Washington telegrams 1984–1986, Apr. 10, not printed). Made public: [[w.ddf-1960]] (1995). See [[cal.1960-03-23.testing-3]]. Names: McCone.'
+    tags: [name:mccone-john-a]
   - id: cal.1960-04-11.japan-and-korea
     when: Apr. 11
     date: '1960-04-11'
@@ -6090,6 +6833,108 @@ entries:
       rows:
         - 'w.cq-weekly-report July 1, 1960, 1148: date'
     tags: [name:stevenson-adlai-e]
+  - id: cal.1960-04-11.vietnam-2
+    when: Apr. 11
+    date: '1960-04-11'
+    place: saigon
+    thread: vietnam
+    also: [france]
+    c: 'Fourier-Ruelle, French chargé at Saigon, to Manac''h: things go badly, at the lowest point in four years and falling. Diệm has hunted the Viet Minh for four years with 150,000 men, yet attacks, above all assassinations of officials, were worse than ever in the past three months, leaving a spreading administrative vacuum; regrouping peasants turned them against the regime; the government is almost wholly isolated, the masses and business bourgeoisie gone, senior officials critical, one saying on a tapped line the regime is rotten. Only a radical change of policy could recover it, and none is in sight.'
+    n: '[[w.ddf-1960]], I, no. 165, 455–457 (personal letter; he told Jacques Roux the same on a visit). Made public: [[w.ddf-1960]] (1995). Names: Fourier-Ruelle, Manac''h, Diệm, Roux.'
+    tags: [name:rene-fourier-ruelle, name:manach-etienne-m, name:ngo-dinh-diem, name:jacques-roux]
+  - id: cal.1960-04-11.vietnam-3
+    when: Apr. 11
+    date: '1960-04-11'
+    place: saigon
+    thread: vietnam
+    also: [france]
+    part_of: cal.1960-04-11.vietnam-2
+    c: 'Fourier-Ruelle: commandos and a larger MAAG miss the point, command and troop use need reorganizing; family groups and an anti-Communist rally that has already failed will not help; agrovilles are mostly talk. Diệm told Jacques Roux the governors would have braked the experiment, but he will go on, preparing fifteen of a few thousand people each, some 50,000 of at least two million in contaminated zones. The rains may give a respite. No organized opposition or alternative keeps the regime going; within a year or two one may appear; the Viet Minh seems not ready to escalate. Hanoi will try to block a triumphal reelection next year.{1} The North will seek a doubtful election, or to have the constitution amended, as is talked of, so that an Assembly rid of its one opposition member elects him.{2}'
+    n: '[[w.ddf-1960]], I, no. 165, 457–458. Made public: [[w.ddf-1960]] (1995). See [[cal.1960-04-11.vietnam-2]]. Names: Fourier-Ruelle, Diệm, Roux.'
+    src:
+      c: 3aefdf52
+      rows:
+        - 'w.ddf-1960 I, no. 165, 457–458: 1, 2'
+    tags: [name:rene-fourier-ruelle, name:ngo-dinh-diem, name:jacques-roux]
+  - id: cal.1960-04-11.vietnam-4
+    when: Apr. 11
+    date: '1960-04-11'
+    place: saigon
+    thread: vietnam
+    also: [france, laos, cambodia]
+    part_of: cal.1960-04-11.vietnam-2
+    c: 'Fourier-Ruelle: with Laos troubled and Cambodia attacked by the Viet Minh and without a king, Indochina policy needs review with the Allies; the Americans, very worried, are ripe for talks. Official relations with Saigon are good but its controlled press is hostile, and the Lafarge affair risks the Pinay gains. France is about to guarantee some 25 billion francs (7 the Pinay loan, 11 credit insurance, 6 Coface for a cement works) and cannot watch the regime drown: act discreetly with Britain and the U.S. The Pinay line protects over 100 billion invested, yielding 6 to 7 a year. Americans shaped the army.{1} Pearson''s speech to a Senate committee, he writes, shows the Korean, Formosan and Vietnamese armies built to make an aggressor risk an international war; to loosen this against the rebels'' present danger, France must first agree with the Americans.{2}'
+    n: '[[w.ddf-1960]], I, no. 165, 458–460. Made public: [[w.ddf-1960]] (1995). Check: the name Pearson, as w.ddf-1960, I, no. 165, 459, prints the speaker. See [[cal.1960-04-11.vietnam-2]]. Names: Fourier-Ruelle, Pinay.'
+    src:
+      c: f56d5429
+      rows:
+        - 'w.ddf-1960 I, no. 165, 458–460: 1, 2'
+    tags: [name:rene-fourier-ruelle, name:pinay-antoine]
+  - id: cal.1960-04-11.vietnam-5
+    when: Apr. 11
+    date: '1960-04-11'
+    place: saigon
+    thread: vietnam
+    also: [france]
+    part_of: cal.1960-04-11.vietnam-2
+    c: 'Fourier-Ruelle: France must share every decision its allies take in Asia, for its African interests too, and use its remaining cultural influence. Diệm thinks provincially, cut off since Dien Bien Phu; a trip to Europe would widen him and help reform, either after next April''s reelection or before it, before the year ends if possible; the China question, and with it Southeast Asia, will one day be posed. He asks Manac''h to show Jacques Roux the letter; he is offered a post in oil and would leave with regret, though it may be wiser.'
+    n: '[[w.ddf-1960]], I, no. 165, 460–462. Made public: [[w.ddf-1960]] (1995). See [[cal.1960-04-11.vietnam-2]]. See [[cal.1960-04-12.vietnam-2]]. Names: Fourier-Ruelle, Diệm, Manac''h, Roux.'
+    tags: [name:rene-fourier-ruelle, name:ngo-dinh-diem, name:manach-etienne-m, name:jacques-roux]
+  - id: cal.1960-04-11.tunisia
+    when: Apr. 11
+    date: '1960-04-11'
+    place: paris
+    thread: tunisia
+    also: [france, africa-algeria-morocco]
+    c: Couve de Murville calls in the Tunisian ambassador in the morning and makes the same protest on Algerian attacks from Tunisia.
+    n: '[[w.ddf-1960]], I, no. 166, 466 n.1 (Paris telegrams to Tunis 1396–1398, Apr. 11, not printed). Made public: [[w.ddf-1960]] (1995). See [[cal.1960-04-09.tunisia]]. See [[cal.1960-04-11.tunisia-2]]. Names: Couve de Murville.'
+    tags: [name:couve-de-murville-maurice]
+    time_range:
+      - 1960-04-11T05:00Z
+      - 1960-04-11T11:00Z
+    time_band: morning
+    time_zone: Europe/Paris
+    range_basis: record
+  - id: cal.1960-04-11.tunisia-2
+    when: Apr. 11
+    date: '1960-04-11'
+    thread: tunisia
+    also: [france, africa-algeria-morocco]
+    follows:
+      - cal.1960-04-15.africa-algeria-morocco-3
+    c: 'Raoul-Duval makes the protest in the Cap Bon to Ladgham and Mokaddem, with Bourguiba. Ladgham: as worried; no organized Algerian units, only mobile armed bands without fixed bases, or French troops could destroy them; French forces mine Tunisian ground and booby-trap it, killing soldiers and civilians, raid and drop paratroops, a captured man admitting sabotage, to drive people out. Raoul-Duval reserves and denies it. Tunisia patrols and has dislodged Algerians, as far as its means allow, more easily in the south than the crowded north.'
+    n: '[[w.ddf-1960]], I, no. 166, 462–464 (Tunis telegrams 1388–1405, Apr. 12, received 4:15 p.m.; "yesterday evening"). The protest cites the communiqué of that day. Made public: [[w.ddf-1960]] (1995). See [[cal.1960-04-11.tunisia]]. Names: Raoul-Duval, Ladgham, Mokaddem, Bourguiba. Check: the place: the Cap Bon.'
+    tags: [name:gerard-raoul-duval, name:ladgham-bahi, name:mokaddem-sadok, name:bourguiba-habib-ben-ali]
+    time_range:
+      - 1960-04-11T18:00Z
+      - 1960-04-11T21:00Z
+    time_band: evening
+    time_zone: Africa/Tunis
+    range_basis: record
+  - id: cal.1960-04-11.tunisia-3
+    when: Apr. 11
+    date: '1960-04-11'
+    thread: tunisia
+    also: [france, africa-algeria-morocco]
+    part_of: cal.1960-04-11.tunisia-2
+    c: 'Ladgham: Tunis will not ask civilians to leave the frontier; no heavy weapons known, though Raoul-Duval cites 57s and 81s; war on the FLN is impossible materially and morally, its groups would scatter and turn on French nationals and the embassy, the people would not follow; pressing them back sends French fire after them; keeping them from returning is France''s affair; Tunisia inherited this, unsolved by a French division. Disarming them would bring terrorism. Things are no worse; a French incursion would spread war. Raoul-Duval: Tunis must see its responsibility. Ladgham, moderate, shows weariness of the rebels.'
+    n: '[[w.ddf-1960]], I, no. 166, 464–466 (Raoul-Duval''s telegram of Apr. 12). Made public: [[w.ddf-1960]] (1995). See [[cal.1960-04-11.tunisia-2]]. Names: Ladgham, Raoul-Duval.'
+    tags: [name:ladgham-bahi, name:gerard-raoul-duval, ok:fields-place]
+    time_range:
+      - 1960-04-11T18:00Z
+      - 1960-04-11T21:00Z
+    time_band: evening
+    time_zone: Africa/Tunis
+    range_basis: record
+  - id: cal.1960-04-11.morocco
+    when: Apr. 11
+    date: '1960-04-11'
+    place: rabat
+    thread: morocco
+    also: [france, defense]
+    c: Parodi reports no answer to the French offer, made early in December, to arm five Moroccan light companies; the Americans deny giving more than transport and signals equipment, but their embassy has several times hinted it would be hard to refuse Moroccan requests if France and Morocco reach no arms agreement.
+    n: '[[w.ddf-1960]], I, no. 167, 467 n.4 (Rabat telegrams 1845–1847, Apr. 11, not printed). Made public: [[w.ddf-1960]] (1995). See [[cal.1960-04-13.morocco]]. Names: Parodi.'
+    tags: [name:alexandre-parodi]
   - id: cal.1960-04-12.elections-1960
     when: Apr. 12
     date: '1960-04-12'
@@ -6271,7 +7116,7 @@ entries:
     thread: berlin-and-vienna
     also: [soviet-union]
     c: The foreign ministers of the U.S., Britain and France meet at Washington, Apr. 12–14, with West Germany's for Germany and Berlin, Canada's and Italy's for disarmament and NATO's secretary-general for East–West relations, to prepare the Paris summit; the press accounts reflect the view that the summit should defuse the Berlin threat.
-    n: '[FRUS 1958–60, IX, doc. 116](https://history.state.gov/historicaldocuments/frus1958-60v09/d116) (editorial note) (the Foreign Ministers of the U.S., Britain and France, with Germany''s, Italy''s and Canada''s and NATO''s Secretary General, at Washington, Apr. 11–14); [FRUS 1958–60, IX, doc. 121](https://history.state.gov/historicaldocuments/frus1958-60v09/d121) (Apr. 12, the three, at the Department of State); [FRUS 1958–60, IX, doc. 123](https://history.state.gov/historicaldocuments/frus1958-60v09/d123) (Apr. 13, the four, in the Conference Suite at 1776 Pennsylvania Avenue); [FRUS 1958–60, III, doc. 252](https://history.state.gov/historicaldocuments/frus1958-60v03/d252) (Apr. 13, the five on disarmament; n.1: the five met Apr. 12–14); [FRUS 1958–60, IX, doc. 126](https://history.state.gov/historicaldocuments/frus1958-60v09/d126) (Apr. 14, the three with Spaak, at the Department of State); [FRUS 1958–60, IX, doc. 195](https://history.state.gov/historicaldocuments/frus1958-60v09/d195). The place and those present: docs. 121, 123, 126 of vol. IX and doc. 252 of vol. III. Check: the days: FRUS 1958–60, IX, doc. 116, gives the meetings as Apr. 11–14.'
+    n: '[FRUS 1958–60, IX, doc. 116](https://history.state.gov/historicaldocuments/frus1958-60v09/d116) (editorial note) (the Foreign Ministers of the U.S., Britain and France, with Germany''s, Italy''s and Canada''s and NATO''s Secretary General, at Washington, Apr. 11–14); [FRUS 1958–60, IX, doc. 121](https://history.state.gov/historicaldocuments/frus1958-60v09/d121) (Apr. 12, the three, at the Department of State); [FRUS 1958–60, IX, doc. 123](https://history.state.gov/historicaldocuments/frus1958-60v09/d123) (Apr. 13, the four, in the Conference Suite at 1776 Pennsylvania Avenue); [FRUS 1958–60, III, doc. 252](https://history.state.gov/historicaldocuments/frus1958-60v03/d252) (Apr. 13, the five on disarmament; n.1: the five met Apr. 12–14); [FRUS 1958–60, IX, doc. 126](https://history.state.gov/historicaldocuments/frus1958-60v09/d126) (Apr. 14, the three with Spaak, at the Department of State); [FRUS 1958–60, IX, doc. 195](https://history.state.gov/historicaldocuments/frus1958-60v09/d195). The place and those present: docs. 121, 123, 126 of vol. IX and doc. 252 of vol. III. [[w.ddf-1960]], I, no. 170, 473 n.1. Check: the days: FRUS 1958–60, IX, doc. 116, gives the meetings as Apr. 11–14.'
     tags: [ok:fields-place, a:polity:uk, a:polity:fr, a:place:washington, a:polity:de, a:place:berlin, a:polity:ca, a:polity:it, a:place:paris]
   - id: cal.1960-04-12.china-propaganda
     when: Apr. 12
@@ -6437,8 +7282,13 @@ entries:
     thread: europe-and-the-alliance
     also: [berlin-and-vienna, testing]
     part_of: cal.1960-04-12.europe-and-the-alliance
-    c: 'Schedule. At Istanbul, Sunday, May 1: the four on Germany and Berlin, 10 a.m.; the five on disarmament, 5 p.m.; the three''s working dinner on tactics, 8 p.m. The NATO Council, May 2 to the morning of May 4. To NATO Lloyd reports on disarmament, Herter on Germany and Berlin, Couve on East–West relations; Working Group reports, substance not tactics, due Apr. 22, disarmament''s Apr. 26. The Quadripartite Group, Adenauer to attend the Western heads'' meeting, drafts overall strategy. At Paris the ministers meet May 14, the Western heads May 15.'
-    n: '[FRUS 1958–60, IX, doc. 121](https://history.state.gov/historicaldocuments/frus1958-60v09/d121) (US/MC/9). Made public: FRUS 1958–60, IX (1993). See [[cal.1960-04-12.europe-and-the-alliance]]. Names: Lloyd, Herter, Couve de Murville, Adenauer.'
+    c: 'Schedule. At Istanbul, Sunday, May 1: the four on Germany and Berlin, 10 a.m.; the five on disarmament, 5 p.m.; the three''s working dinner on tactics, 8 p.m. The NATO Council, May 2 to the morning of May 4. To NATO Lloyd reports on disarmament, Herter on Germany and Berlin, Couve on East–West relations; Working Group reports, substance not tactics, due Apr. 22, disarmament''s Apr. 26. The Quadripartite Group, Adenauer to attend the Western heads'' meeting, drafts overall strategy. At Paris the ministers meet May 14, the Western heads May 15.{1} Herter raises Adenauer''s part in the Paris meetings; Couve proposes the ministers meet May 14, the three in the morning and the four in the afternoon, Adenauer joining the heads on the afternoon of May 15, and Lloyd mentions possible Italian and Canadian requests to join.{2}'
+    n: '[FRUS 1958–60, IX, doc. 121](https://history.state.gov/historicaldocuments/frus1958-60v09/d121) (US/MC/9). [[w.ddf-1960]], I, no. 170, 473. Made public: FRUS 1958–60, IX (1993). See [[cal.1960-04-12.europe-and-the-alliance]]. Names: Lloyd, Herter, Couve de Murville, Adenauer.'
+    src:
+      c: 94df8248
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d121: 1'
+        - 'w.ddf-1960 I, no. 170, 473: 2'
     tags: [name:herter-christian-a, name:lloyd-selwyn, name:couve-de-murville-maurice, name:adenauer-konrad, a:place:istanbul, a:place:berlin, a:place:paris, a:polity:de]
     time_zone: America/New_York
   - id: cal.1960-04-12.europe-and-the-alliance-3
@@ -6450,8 +7300,13 @@ entries:
     follows:
       - cal.1960-04-12.europe-and-the-alliance-2
     part_of: cal.1960-04-12.europe-and-the-alliance
-    c: 'Summit procedure. Herter: Eisenhower wants discussion, not negotiation, the ministers taking up detail. Couve: two interpreters to a head, one keeping the record; Lloyd: the heads alone the first time, not as a pattern. Agreed: a formal opening, Lloyd proposing a plenary at noon May 16 and a restricted session at 4; five at the table and five behind; simultaneous translation in enlarged meetings; each delegation its own notes; one formal meal, by the host; no wider participation; a communiqué drafted by the three beforehand. The French see six sessions of heads. Herter will redraft his letter to Khrushchev on procedure.'
-    n: '[FRUS 1958–60, IX, doc. 121](https://history.state.gov/historicaldocuments/frus1958-60v09/d121) (US/MC/9; n.3: the first draft letter to Khrushchev is doc. 110). Made public: FRUS 1958–60, IX (1993). See [[cal.1960-04-12.europe-and-the-alliance]]. Names: Herter, Eisenhower, Couve de Murville, Lloyd, Khrushchev.'
+    c: 'Summit procedure. Herter: Eisenhower wants discussion, not negotiation, the ministers taking up detail. Couve: two interpreters to a head, one keeping the record; Lloyd: the heads alone the first time, not as a pattern. Agreed: a formal opening, Lloyd proposing a plenary at noon May 16 and a restricted session at 4; five at the table and five behind; simultaneous translation in enlarged meetings; each delegation its own notes; one formal meal, by the host; no wider participation; a communiqué drafted by the three beforehand. The French see six sessions of heads. Herter will redraft his letter to Khrushchev on procedure.{1} Couve would open briefly, photographers first, each head speaking some ten minutes. He says Khrushchev suggested at Paris inviting both Germanys but did not press it; Herter says that at later summits invitations may turn on the agenda, the U.S. not wishing small states to charge it with dictating, and Lloyd that this cannot be settled ahead.{2}'
+    n: '[FRUS 1958–60, IX, doc. 121](https://history.state.gov/historicaldocuments/frus1958-60v09/d121) (US/MC/9; n.3: the first draft letter to Khrushchev is doc. 110). [[w.ddf-1960]], I, no. 170, 474–475. Made public: FRUS 1958–60, IX (1993). See [[cal.1960-04-12.europe-and-the-alliance]]. Names: Herter, Eisenhower, Couve de Murville, Lloyd, Khrushchev.'
+    src:
+      c: 1336c904
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d121: 1'
+        - 'w.ddf-1960 I, no. 170, 474–475: 2'
     tags: [name:herter-christian-a, name:eisenhower-dwight-d, name:couve-de-murville-maurice, name:lloyd-selwyn, name:khrushchev-nikita-s]
     time_zone: America/New_York
   - id: cal.1960-04-12.europe-and-the-alliance-4
@@ -6464,8 +7319,13 @@ entries:
     follows:
       - cal.1960-04-12.europe-and-the-alliance-3
     part_of: cal.1960-04-12.europe-and-the-alliance
-    c: 'Length, topics, information. The U.S. wants the summit over by May 21 or 22, Eisenhower leaving for Portugal that Monday; agreed to announce the Portugal visit and leave the end open. The Soviets name disarmament, Germany and Berlin, East–West relations and test suspension; Couve: France will take no part in test talks or host side talks. Herter would take disarmament first; Lloyd, general relations, to commit Khrushchev to détente; Herter: the West would look foolish if talks then broke on Berlin. Left open. Herter''s aims for public information include practical arms control, which Couve would call "controlled disarmament."'
-    n: '[FRUS 1958–60, IX, doc. 121](https://history.state.gov/historicaldocuments/frus1958-60v09/d121) (US/MC/9; n.4: "Pre-Summit Information Policy," FMW D–1/3, Conference Files: Lot 64 D 559, CF 1629). Made public: FRUS 1958–60, IX (1993). See [[cal.1960-04-12.europe-and-the-alliance]]. Names: Eisenhower, Lloyd, Couve de Murville, Herter, Khrushchev.'
+    c: 'Length, topics, information. The U.S. wants the summit over by May 21 or 22, Eisenhower leaving for Portugal that Monday; agreed to announce the Portugal visit and leave the end open. The Soviets name disarmament, Germany and Berlin, East–West relations and test suspension; Couve: France will take no part in test talks or host side talks. Herter would take disarmament first; Lloyd, general relations, to commit Khrushchev to détente; Herter: the West would look foolish if talks then broke on Berlin. Left open. Herter''s aims for public information include practical arms control, which Couve would call "controlled disarmament."{1} Couve holds détente bound up with all the topics and sees five working sessions: one on disarmament, two on Germany and Berlin, one on East–West relations and one to conclude, with detailed minutes of the restricted meetings and verbatim records of the plenaries. Lloyd recalls that opening with détente was suggested in London.{2}'
+    n: '[FRUS 1958–60, IX, doc. 121](https://history.state.gov/historicaldocuments/frus1958-60v09/d121) (US/MC/9; n.4: "Pre-Summit Information Policy," FMW D–1/3, Conference Files: Lot 64 D 559, CF 1629). [[w.ddf-1960]], I, no. 170, 475. Made public: FRUS 1958–60, IX (1993). Check: the number of sessions the French see: five in w.ddf-1960, six in FRUS (the entry before). See [[cal.1960-04-12.europe-and-the-alliance]]. Names: Eisenhower, Lloyd, Couve de Murville, Herter, Khrushchev.'
+    src:
+      c: 7aaf5bdf
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d121: 1'
+        - 'w.ddf-1960 I, no. 170, 475: 2'
     tags: [name:eisenhower-dwight-d, name:lloyd-selwyn, name:couve-de-murville-maurice, name:herter-christian-a, name:khrushchev-nikita-s, a:polity:pt, a:place:berlin, a:polity:fr, a:polity:de]
     time_zone: America/New_York
   - id: cal.1960-04-12.south-asia-2
@@ -6478,8 +7338,13 @@ entries:
     follows:
       - cal.1960-04-12.europe-and-the-alliance-4
     part_of: cal.1960-04-12.europe-and-the-alliance
-    c: 'Nuclear safeguards for India. Herter: India will not accept safeguards on its power reactors and is talking with Soviet, U.S., British and French suppliers; he hopes France keeps a common policy. The IAEA board has provisionally agreed safeguards, which could apply to an Indian reactor from a member, and the U.S.–Euratom agreement calls for consistent ones. Lloyd: Britain sells no reactor without safeguards while others hold the same line. Couve: France has no position on safeguards for bilateral sales outside the IAEA; Bhabha calls safeguards on India, with none on the atomic powers, discriminatory.'
-    n: '[FRUS 1958–60, IX, doc. 121](https://history.state.gov/historicaldocuments/frus1958-60v09/d121) (US/MC/9). Made public: FRUS 1958–60, IX (1993). See [[cal.1960-04-12.europe-and-the-alliance]]. Names: Herter, Lloyd, Couve de Murville, Bhabha.'
+    c: 'Nuclear safeguards for India. Herter: India will not accept safeguards on its power reactors and is talking with Soviet, U.S., British and French suppliers; he hopes France keeps a common policy. The IAEA board has provisionally agreed safeguards, which could apply to an Indian reactor from a member, and the U.S.–Euratom agreement calls for consistent ones. Lloyd: Britain sells no reactor without safeguards while others hold the same line. Couve: France has no position on safeguards for bilateral sales outside the IAEA; Bhabha calls safeguards on India, with none on the atomic powers, discriminatory.{1} Herter says the U.S. is uneasy at the talks between Paris and Delhi and that France agreed at Vienna to a preliminary accord on limiting military use of reactor by-products. Couve confirms India has decided to buy a French reactor, means no military use of its by-products but will sign no control undertaking, and says France is not bound by the Vienna proposals, still drafts.{2}'
+    n: '[FRUS 1958–60, IX, doc. 121](https://history.state.gov/historicaldocuments/frus1958-60v09/d121) (US/MC/9). [[w.ddf-1960]], I, no. 170, 475–476. Made public: FRUS 1958–60, IX (1993). See [[cal.1960-04-12.europe-and-the-alliance]]. Names: Herter, Lloyd, Couve de Murville, Bhabha.'
+    src:
+      c: 8d9d0a84
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d121: 1'
+        - 'w.ddf-1960 I, no. 170, 475–476: 2'
     tags: [name:bhabha-homi-j, name:herter-christian-a, name:lloyd-selwyn, name:couve-de-murville-maurice, a:polity:in, a:polity:fr, a:polity:uk]
     time_zone: America/New_York
   - id: cal.1960-04-12.europe-and-the-alliance-france
@@ -6706,6 +7571,31 @@ entries:
       rows:
         - 'w.cq-weekly-report July 1, 1960, 1150: date'
     tags: [name:stevenson-adlai-e, state:va]
+  - id: cal.1960-04-12.vietnam-2
+    when: Apr. 12
+    date: '1960-04-12'
+    place: saigon
+    thread: vietnam
+    also: [france]
+    c: 'Lalouette sends Manac''h an embassy note backing a Diệm visit to Paris: an invitation of March 1958, which Saigon wants kept and de Gaulle to confirm; it would seal cooperation, open other capitals, offset too visible American influence and draw exiled liberals. Against: propping a regime under growing opposition, his term ending April 1961; answered that he is apart from his family, no other can fight the Viet Minh, he is over his rancor toward France and refused FLN delegates.'
+    n: '[[w.ddf-1960]], I, no. 165, 461 n.1 (the letter and the annexed note, not printed; Lalouette, ambassador). Made public: [[w.ddf-1960]] (1995). See [[cal.1960-04-11.vietnam-5]]. Names: Lalouette, Manac''h, Diệm, de Gaulle. Check: the place.'
+    tags: [name:lalouette-roger, name:manach-etienne-m, name:ngo-dinh-diem, name:de-gaulle-charles]
+  - id: cal.1960-04-12.testing-2
+    when: Apr. 12
+    date: '1960-04-12'
+    place: paris
+    thread: testing
+    also: [france]
+    c: De Gaulle is to receive McCone, chairman of the Atomic Energy Commission, in an audience set for Apr. 12.
+    n: '[[w.ddf-1960]], I, no. 159, 442 n.1 (the notes of Apr. 7, not printed, prepared for the audience). Made public: [[w.ddf-1960]] (1995). See [[cal.1960-04-22.testing-2]]. Names: de Gaulle, McCone. Check: that it took place on Apr. 12.'
+    tags: [name:de-gaulle-charles, name:mccone-john-a]
+  - id: cal.1960-04-12.turkey
+    when: Apr. 12
+    date: '1960-04-12'
+    thread: turkey
+    also: [soviet-union]
+    c: A Turkish–Soviet communiqué announces that the heads of government will exchange official visits, to crown talks on better relations.
+    n: '[[w.ddf-1960]], I, no. 146, 386 n.1.'
   - id: cal.1960-04-13.vietnam-hanoi
     when: Apr. 13
     date: '1960-04-13'
@@ -6882,8 +7772,14 @@ entries:
     place: washington
     thread: berlin-and-vienna
     also: [west-germany]
-    c: 'Herter, Lloyd, Couve de Murville and Brentano, in the Conference Suite at USIA, take up the Working Group''s report of Apr. 9 on Germany including Berlin. Agreed: NATO gets the report as amended, without its tactics section, and no further report from the Four; the Working Group''s approach to summit tactics is approved, Brentano reserving his comments on substance; the West will be ready to propose, at a fitting time at the summit, a plebiscite in all Germany on the Western and Soviet ideas of a peace treaty, which Brentano says the Germans welcome as stressing self-determination.'
-    n: '[FRUS 1958–60, IX, doc. 116](https://history.state.gov/historicaldocuments/frus1958-60v09/d116) (editorial note) (the four Foreign Ministers, Apr. 13, 10 a.m.); [FRUS 1958–60, IX, doc. 123](https://history.state.gov/historicaldocuments/frus1958-60v09/d123) (memorandum of conversation US/MC/8, 10 a.m.; Secret; drafted by McKiernan; Central Files 396.1–WA/4–1360; the report is FMW REF–2/110, doc. 115; a summary went to Bonn by telegram 2214, Apr. 13, 9:46 p.m.). To check: the press release, *American Foreign Policy: Current Documents, 1960*, 399 (cited by doc. 123 n.7). See [[cal.1960-04-12.berlin-and-vienna]]; [[cal.1960-04-09.berlin-and-vienna-2]]. Names: Herter, Lloyd, Couve de Murville, Brentano.'
+    c: 'Herter, Lloyd, Couve de Murville and Brentano, in the Conference Suite at USIA, take up the Working Group''s report of Apr. 9 on Germany including Berlin. Agreed: NATO gets the report as amended, without its tactics section, and no further report from the Four; the Working Group''s approach to summit tactics is approved, Brentano reserving his comments on substance; the West will be ready to propose, at a fitting time at the summit, a plebiscite in all Germany on the Western and Soviet ideas of a peace treaty, which Brentano says the Germans welcome as stressing self-determination.{1} Couve would send the finished documents to the Council, which would have two weeks to study them.{2}'
+    n: '[FRUS 1958–60, IX, doc. 116](https://history.state.gov/historicaldocuments/frus1958-60v09/d116) (editorial note) (the four Foreign Ministers, Apr. 13, 10 a.m.); [FRUS 1958–60, IX, doc. 123](https://history.state.gov/historicaldocuments/frus1958-60v09/d123) (memorandum of conversation US/MC/8, 10 a.m.; Secret; drafted by McKiernan; Central Files 396.1–WA/4–1360; the report is FMW REF–2/110, doc. 115; a summary went to Bonn by telegram 2214, Apr. 13, 9:46 p.m.). [[w.ddf-1960]], I, no. 170, 476–477. To check: the press release, *American Foreign Policy: Current Documents, 1960*, 399 (cited by doc. 123 n.7). See [[cal.1960-04-12.berlin-and-vienna]]; [[cal.1960-04-09.berlin-and-vienna-2]]. Names: Herter, Lloyd, Couve de Murville, Brentano.'
+    src:
+      c: 035b1bbd
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d116: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d123: 1'
+        - 'w.ddf-1960 I, no. 170, 476–477: 2'
     tags: [name:herter-christian-a, name:lloyd-selwyn, name:couve-de-murville-maurice, name:brentano-heinrich-von, a:place:berlin, a:polity:de]
     time_zone: America/New_York
   - id: cal.1960-04-13.berlin-and-vienna-2
@@ -6893,9 +7789,14 @@ entries:
     place: washington
     thread: berlin-and-vienna
     part_of: cal.1960-04-13.berlin-and-vienna
-    c: 'The all-Berlin proposal. Brentano, for Bonn and the Berlin Senat, welcomes it in principle, but wants the preamble to make Berlin''s reunification a first step to Germany''s, a Four-Power pledge to negotiate on the Western Peace Plan, paragraph 8 kept from ending the NATO guarantee, and majority decisions. Couve, reading it for the first time: it points to a "third German state," has nothing to do with reunification, and risks more than it gains; it should not circulate in NATO. Herter: purely tactical, for after reunification is argued. Agreed: revised as a stand-by paper for the NATO report, not for the summit.'
-    n: '[FRUS 1958–60, IX, doc. 123](https://history.state.gov/historicaldocuments/frus1958-60v09/d123) (US/MC/8). Made public: FRUS 1958–60, IX (1993). See [[cal.1960-04-13.berlin-and-vienna]]. Names: Brentano, Couve de Murville, Herter.'
-    tags: [name:brentano-heinrich-von, name:couve-de-murville-maurice, name:herter-christian-a, a:place:bonn, a:place:berlin, a:polity:de]
+    c: 'The all-Berlin proposal. Brentano, for Bonn and the Berlin Senat, welcomes it in principle, but wants the preamble to make Berlin''s reunification a first step to Germany''s, a Four-Power pledge to negotiate on the Western Peace Plan, paragraph 8 kept from ending the NATO guarantee, and majority decisions. Couve, reading it for the first time: it points to a "third German state," has nothing to do with reunification, and risks more than it gains; it should not circulate in NATO. Herter: purely tactical, for after reunification is argued. Agreed: revised as a stand-by paper for the NATO report, not for the summit.{1} Couve would keep the proposal secret and doubts it would impress opinion; Lloyd agrees it should be revised, above all paragraph 8, by which four-power forces would secure Berlin, no other forces would enter and it would join no military arrangement other parts of Germany were in.{2} Herter would use it only if the talks turned to Berlin alone, anything toward reunification helping with opinion.{3}'
+    n: '[FRUS 1958–60, IX, doc. 123](https://history.state.gov/historicaldocuments/frus1958-60v09/d123) (US/MC/8). [[w.ddf-1960]], I, no. 170, 477 and n.3. Made public: FRUS 1958–60, IX (1993). See [[cal.1960-04-13.berlin-and-vienna]]. Names: Brentano, Couve de Murville, Herter, Lloyd.'
+    src:
+      c: 962358e8
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d123: 1'
+        - 'w.ddf-1960 I, no. 170, 477 and n.3: 2, 3'
+    tags: [name:brentano-heinrich-von, name:couve-de-murville-maurice, name:herter-christian-a, a:place:bonn, a:place:berlin, a:polity:de, name:lloyd-selwyn]
     time_zone: America/New_York
   - id: cal.1960-04-13.berlin-and-vienna-3
     when: Apr. 13
@@ -6906,9 +7807,14 @@ entries:
     follows:
       - cal.1960-04-13.berlin-and-vienna-2
     part_of: cal.1960-04-13.berlin-and-vienna
-    c: 'Stand-by tasks. The Working Group asks whether to draft a directive remanding negotiation to a subordinate body, reciprocal declarations, and a modus vivendi paper for West Berlin fit to show the Soviets: a modus vivendi or standing machinery, Kohler explains. Brentano dislikes "modus vivendi" and wants the July 28, 1959 proposal improved on duration and access. Couve opposes ministers'' talks on Germany between summits as useless. Agreed: the tasks go ahead as study, with no commitment, and a better term is sought. "Solution C," East Germans exercising Soviet access functions, is to be refined discreetly, outside the NATO report.'
-    n: '[FRUS 1958–60, IX, doc. 123](https://history.state.gov/historicaldocuments/frus1958-60v09/d123) (US/MC/8). Made public: FRUS 1958–60, IX (1993). See [[cal.1960-04-13.berlin-and-vienna]]. Names: Kohler, Brentano, Couve de Murville.'
-    tags: [name:kohler-foy-d, name:brentano-heinrich-von, name:couve-de-murville-maurice, a:place:west-berlin, a:polity:de]
+    c: 'Stand-by tasks. The Working Group asks whether to draft a directive remanding negotiation to a subordinate body, reciprocal declarations, and a modus vivendi paper for West Berlin fit to show the Soviets: a modus vivendi or standing machinery, Kohler explains. Brentano dislikes "modus vivendi" and wants the July 28, 1959 proposal improved on duration and access. Couve opposes ministers'' talks on Germany between summits as useless. Agreed: the tasks go ahead as study, with no commitment, and a better term is sought. "Solution C," East Germans exercising Soviet access functions, is to be refined discreetly, outside the NATO report.{1} Couve adds that without agreement at the summit further talk with the Soviets on Germany and Berlin would be useless and dangerous. Brentano objects that solution C makes East Germany a partner and brings in U.N. arbitration; for "modus vivendi" he would say essential conditions for exercising Western rights in West Berlin, Herter offers "temporary arrangement" and Lloyd "interim question". Brentano also regrets that the report counts it for the July 28 proposal that the Soviets, who rejected it, already have it, and faults its paragraph 6.{2}'
+    n: '[FRUS 1958–60, IX, doc. 123](https://history.state.gov/historicaldocuments/frus1958-60v09/d123) (US/MC/8). [[w.ddf-1960]], I, no. 170, 477–479. Made public: FRUS 1958–60, IX (1993). See [[cal.1960-04-13.berlin-and-vienna]]. Names: Kohler, Brentano, Couve de Murville, Lloyd, Herter.'
+    src:
+      c: 14e0759e
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d123: 1'
+        - 'w.ddf-1960 I, no. 170, 477–479: 2'
+    tags: [name:kohler-foy-d, name:brentano-heinrich-von, name:couve-de-murville-maurice, a:place:west-berlin, a:polity:de, name:lloyd-selwyn, name:herter-christian-a]
     time_zone: America/New_York
   - id: cal.1960-04-13.berlin-and-vienna-4
     when: Apr. 13
@@ -6919,9 +7825,14 @@ entries:
     follows:
       - cal.1960-04-13.berlin-and-vienna-3
     part_of: cal.1960-04-13.berlin-and-vienna
-    c: 'Peace treaty and all-German talks. Brentano objects to taking up the draft principles of Apr. 30, 1959 now: no freely elected German government could take part, and Germany''s military status would be at risk; if pressed, the West should say a treaty must be negotiated with an all-German government. Couve: no public polemics; the eastern border could arise; not in NATO or at the summit. Herter agrees. Brentano rejects "all-German" talks as dangerous, the SPD having withdrawn its plan; keep to Geneva''s Four-Power talks with Germans invited. The Working Group stays in Washington and may meet in Paris May 9–10.'
-    n: '[FRUS 1958–60, IX, doc. 123](https://history.state.gov/historicaldocuments/frus1958-60v09/d123) (US/MC/8). Made public: FRUS 1958–60, IX (1993). See [[cal.1960-04-13.berlin-and-vienna]]. Names: Brentano, Couve de Murville, Herter.'
-    tags: [name:brentano-heinrich-von, name:couve-de-murville-maurice, name:herter-christian-a, a:place:geneva, a:place:washington, a:place:paris, a:polity:de]
+    c: 'Peace treaty and all-German talks. Brentano objects to taking up the draft principles of Apr. 30, 1959 now: no freely elected German government could take part, and Germany''s military status would be at risk; if pressed, the West should say a treaty must be negotiated with an all-German government. Couve: no public polemics; the eastern border could arise; not in NATO or at the summit. Herter agrees. Brentano rejects "all-German" talks as dangerous, the SPD having withdrawn its plan; keep to Geneva''s Four-Power talks with Germans invited. The Working Group stays in Washington and may meet in Paris May 9–10.{1} Lloyd would revise the papers that allude to treaty principles. Should the Soviets press for talks between the two German states, Brentano would speak of experts rather than advisers, and Couve''s formula, that the West will discuss Germany four-power without excluding qualified German experts, has Lloyd''s support; the Working Group is to meet in Paris on May 10, as Brentano proposes.{2} Couve: such talk would only feed polemic, one cannot both oppose a treaty with two German states and discuss a treaty''s principles before reunification; Herter still sees tactical advantage in it.{3}'
+    n: '[FRUS 1958–60, IX, doc. 123](https://history.state.gov/historicaldocuments/frus1958-60v09/d123) (US/MC/8). [[w.ddf-1960]], I, no. 170, 478–479. Made public: FRUS 1958–60, IX (1993). See [[cal.1960-04-13.berlin-and-vienna]]. Names: Brentano, Couve de Murville, Herter, Lloyd.'
+    src:
+      c: 8d93c065
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d123: 1'
+        - 'w.ddf-1960 I, no. 170, 478–479: 2, 3'
+    tags: [name:brentano-heinrich-von, name:couve-de-murville-maurice, name:herter-christian-a, a:place:geneva, a:place:washington, a:place:paris, a:polity:de, name:lloyd-selwyn]
     time_zone: America/New_York
   - id: cal.1960-04-13.europe-and-the-alliance-federal-republic-3
     when: By Apr. 13
@@ -7247,12 +8158,15 @@ entries:
     place: paris
     thread: europe-and-the-alliance
     also: [european-community, britain, trade]
+    follows:
+      - cal.1960.european-community-3
     c: 'De Gaulle answers Macmillan''s letter of Apr. 7 on speeding up the Common Market: he shares the concern that it should not divide Western Europe, but the memorandum paints British trade''s prospect too darkly; he sends a technical paper. The plan is still being discussed; France will be liberal and expects arrangements with non-members, Britain above all.{1} Practical problems of adjustment for outside countries are to be solved in a friendly and liberal spirit without calling the Treaty of Rome in question.{2}'
-    n: '[[w.gaulle-lettres-notes-et-carnets]], 348–49. The paper, on the effect of acceleration on British exports, is printed in the notes (349 n.1). Made public: [[w.gaulle-lettres-notes-et-carnets]] (1985). Names: de Gaulle, Macmillan. Check: the place.'
+    n: '[[w.gaulle-lettres-notes-et-carnets]], 348–49; [[w.ddf-1960]], I, no. 156, 435 n.1. The paper, on the effect of acceleration on British exports, is printed in the notes (349 n.1). Made public: [[w.gaulle-lettres-notes-et-carnets]] (1985). Names: de Gaulle, Macmillan. Check: the place.'
     src:
       c: b1630778
       rows:
         - 'w.gaulle-lettres-notes-et-carnets 348–49: 1, 2'
+        - 'w.ddf-1960 I, no. 156, 435 n.1: 1, 2'
     tags: [name:de-gaulle-charles, name:macmillan-harold]
   - id: cal.1960-04-13.elections-1960-primaries
     when: Apr. 13
@@ -7274,6 +8188,25 @@ entries:
       rows:
         - 'w.cq-weekly-report Jan. 15, 1960, iii: 1'
         - 'w.cq-weekly-report Jan. 22, 1960, iii: 2'
+  - id: cal.1960-04-13.morocco
+    when: Apr. 13
+    date: '1960-04-13'
+    place: rabat
+    thread: morocco
+    also: [france, foreign-aid]
+    c: 'Parodi, French ambassador at Rabat: shared French culture holds French and Moroccans together despite tension and the Arabic press and radio; American moves in technical and administrative cooperation, above all training officials in the United States, threaten it. His protests and the Washington embassy''s have won only reassurances unmatched by acts. On arms for the intervention companies, Americans raise Moroccan hopes, dissuading them from France, and hint they will yield if France does not deliver.'
+    n: '[[w.ddf-1960]], I, no. 167, 466–467 (Rabat telegrams 1886–1890, received 2:45 p.m.). Made public: [[w.ddf-1960]] (1995). See [[cal.1960-04-13.morocco-2]]. See [[cal.1960-03-28.morocco]]. Names: Parodi.'
+    tags: [name:alexandre-parodi, ok:fields-time]
+  - id: cal.1960-04-13.morocco-2
+    when: Apr. 13
+    date: '1960-04-13'
+    place: rabat
+    thread: morocco
+    also: [france, soviet-union]
+    part_of: cal.1960-04-13.morocco
+    c: 'Parodi: the American efforts yield less than French ones but sap French influence and the unity French training gave Moroccan elites; success would likely bring in the Soviet Union, as in other Arab states where the U.S. got in. The Ministry might use de Gaulle''s U.S. visit to make Washington drop a rivalry harmful to the West.'
+    n: '[[w.ddf-1960]], I, no. 167, 467–468. Made public: [[w.ddf-1960]] (1995). See [[cal.1960-04-13.morocco]]. Names: Parodi, de Gaulle.'
+    tags: [name:alexandre-parodi, name:de-gaulle-charles, ok:fields-time]
   - id: cal.1960-04-14.middle-east
     when: Apr. 14
     date: '1960-04-14'
@@ -7620,8 +8553,14 @@ entries:
     place: washington
     thread: europe-and-the-alliance
     also: [berlin-and-vienna]
-    c: Herter, Lloyd and Couve de Murville, with Spaak, Dillon and Bohlen, at the State Department on East–West relations at the summit, from the Working Group's interim report. The Working Group's paper on Soviet proposals is accepted; it is to watch for more. The agreed papers on Germany and Berlin go to the Council early next week; Ormsby-Gore reports on disarmament to the Council at Paris on Apr. 26; Eaton goes to Istanbul. Herter opposes listing the topics in the press statement, which is redrafted.
-    n: '[FRUS 1958–60, IX, doc. 116](https://history.state.gov/historicaldocuments/frus1958-60v09/d116) (editorial note) (Herter, Lloyd and Couve de Murville with Spaak, Apr. 14, 11 a.m.); [FRUS 1958–60, IX, doc. 126](https://history.state.gov/historicaldocuments/frus1958-60v09/d126) (memorandum of conversation US/MC/26, 11 a.m.; Confidential; drafted by Isham; Central Files 396.1–WA/4–1460; n.15: the paper on the summit went to the British, French and Germans on Apr. 22, doc. 133). To check: the communiqué, *American Foreign Policy: Current Documents, 1960*, 401 (cited by doc. 126 n.16). See [[cal.1960-04-12.berlin-and-vienna]]; [[cal.1960-04-11.europe-and-the-alliance-2]]. Names: Herter, Lloyd, Couve de Murville, Spaak, Dillon, Bohlen, Ormsby-Gore, Eaton.'
+    c: Herter, Lloyd and Couve de Murville, with Spaak, Dillon and Bohlen, at the State Department on East–West relations at the summit, from the Working Group's interim report. The Working Group's paper on Soviet proposals is accepted; it is to watch for more. The agreed papers on Germany and Berlin go to the Council early next week; Ormsby-Gore reports on disarmament to the Council at Paris on Apr. 26; Eaton goes to Istanbul. Herter opposes listing the topics in the press statement, which is redrafted.{1} On culture and trade the ministers agree that little beyond bilateral accords can be done; the working groups' reports stand, a closing sentence of the cultural one being fit for the summit communiqué and the commercial one to end likewise.{2}
+    n: '[FRUS 1958–60, IX, doc. 116](https://history.state.gov/historicaldocuments/frus1958-60v09/d116) (editorial note) (Herter, Lloyd and Couve de Murville with Spaak, Apr. 14, 11 a.m.); [FRUS 1958–60, IX, doc. 126](https://history.state.gov/historicaldocuments/frus1958-60v09/d126) (memorandum of conversation US/MC/26, 11 a.m.; Confidential; drafted by Isham; Central Files 396.1–WA/4–1460; n.15: the paper on the summit went to the British, French and Germans on Apr. 22, doc. 133). [[w.ddf-1960]], I, no. 170, 484. To check: the communiqué, *American Foreign Policy: Current Documents, 1960*, 401 (cited by doc. 126 n.16). See [[cal.1960-04-12.berlin-and-vienna]]; [[cal.1960-04-11.europe-and-the-alliance-2]]. Names: Herter, Lloyd, Couve de Murville, Spaak, Dillon, Bohlen, Ormsby-Gore, Eaton.'
+    src:
+      c: be1c7aca
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d116: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d126: 1'
+        - 'w.ddf-1960 I, no. 170, 484: 2'
     tags: [name:herter-christian-a, name:lloyd-selwyn, name:couve-de-murville-maurice, name:spaak-paul-henri, name:dillon-c-douglas, name:bohlen-charles-e, name:ormsby-gore-david, name:eaton-frederick-m, a:place:berlin, a:place:paris, a:place:istanbul, a:polity:de]
     time_zone: America/New_York
   - id: cal.1960-04-14.europe-and-the-alliance-2
@@ -7631,9 +8570,14 @@ entries:
     place: washington
     thread: europe-and-the-alliance
     part_of: cal.1960-04-14.europe-and-the-alliance
-    c: 'A Western declaration. Couve calls the Working Group''s draft declaration of principles a good start. Spaak: most of the Council want the Western heads to set their own idea of peaceful co-existence against Khrushchev''s, not a four-power paper open to equivocal reading; a joint declaration would be extremely dangerous. Lloyd: if the Soviets accept the draft it becomes a joint declaration, and they will want to work on it. Couve: it would become a conference document, open to Soviet amendment; its ideas would serve the heads with Khrushchev. Agreed: the Working Group refines it for the heads'' use, not as a conference document.'
-    n: '[FRUS 1958–60, IX, doc. 126](https://history.state.gov/historicaldocuments/frus1958-60v09/d126) (US/MC/26; nn.3–4: FMW REF–4/109, 4/101). Made public: FRUS 1958–60, IX (1993). See [[cal.1960-04-14.europe-and-the-alliance]]. Names: Couve de Murville, Spaak, Khrushchev, Lloyd.'
-    tags: [name:couve-de-murville-maurice, name:spaak-paul-henri, name:lloyd-selwyn, name:khrushchev-nikita-s]
+    c: 'A Western declaration. Couve calls the Working Group''s draft declaration of principles a good start. Spaak: most of the Council want the Western heads to set their own idea of peaceful co-existence against Khrushchev''s, not a four-power paper open to equivocal reading; a joint declaration would be extremely dangerous. Lloyd: if the Soviets accept the draft it becomes a joint declaration, and they will want to work on it. Couve: it would become a conference document, open to Soviet amendment; its ideas would serve the heads with Khrushchev. Agreed: the Working Group refines it for the heads'' use, not as a conference document.{1} The draft''s six points are fair, equal and reciprocal competition; tolerance; self-determination for every nation; no one forced into regional defense organizations or pressed for belonging to them; more objective information; and disinterested cooperation against scourges. Herter would accept only a strictly Western declaration, and Spaak strongly agrees.{2}'
+    n: '[FRUS 1958–60, IX, doc. 126](https://history.state.gov/historicaldocuments/frus1958-60v09/d126) (US/MC/26; nn.3–4: FMW REF–4/109, 4/101). [[w.ddf-1960]], I, no. 170, 481–482 and n.1. Made public: FRUS 1958–60, IX (1993). See [[cal.1960-04-14.europe-and-the-alliance]]. Names: Couve de Murville, Spaak, Khrushchev, Lloyd, Herter.'
+    src:
+      c: b64066ea
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d126: 1'
+        - 'w.ddf-1960 I, no. 170, 481–482 and n.1: 2'
+    tags: [name:couve-de-murville-maurice, name:spaak-paul-henri, name:lloyd-selwyn, name:khrushchev-nikita-s, name:herter-christian-a]
     time_zone: America/New_York
   - id: cal.1960-04-14.europe-and-the-alliance-3
     when: Apr. 14
@@ -7645,9 +8589,14 @@ entries:
     follows:
       - cal.1960-04-14.europe-and-the-alliance-2
     part_of: cal.1960-04-14.europe-and-the-alliance
-    c: 'Arms deliveries. Couve would raise limits on arms deliveries under non-interference, a growing problem in the Middle East, Guinea and Latin America, though hard to apply fairly. Herter: more danger than gain; the U.S. cannot press Belgium on the Congo. Bohlen: the Soviets would turn it against U.S. alliances; their 1957 embargo proposal broke on Turkey and Iran. Lloyd: opinion expects it. Spaak: Czechoslovakia would fill any gap. Agreed: the Working Group reviews a self-restraint formula and a pledge to back regional arms-control schemes; the Western heads decide, and meet the subject head on if raised.'
-    n: '[FRUS 1958–60, IX, doc. 126](https://history.state.gov/historicaldocuments/frus1958-60v09/d126) (US/MC/26; n.9: para. 11 of FMW REF–4/102). Made public: FRUS 1958–60, IX (1993). See [[cal.1960-04-14.europe-and-the-alliance]]. Names: Couve de Murville, Herter, Bohlen, Lloyd, Spaak.'
-    tags: [name:couve-de-murville-maurice, name:herter-christian-a, name:bohlen-charles-e, name:lloyd-selwyn, name:spaak-paul-henri, polity:gn, a:polity:gn, a:polity:be, a:polity:zr, a:polity:tr, a:polity:ir, a:polity:cs]
+    c: 'Arms deliveries. Couve would raise limits on arms deliveries under non-interference, a growing problem in the Middle East, Guinea and Latin America, though hard to apply fairly. Herter: more danger than gain; the U.S. cannot press Belgium on the Congo. Bohlen: the Soviets would turn it against U.S. alliances; their 1957 embargo proposal broke on Turkey and Iran. Lloyd: opinion expects it. Spaak: Czechoslovakia would fill any gap. Agreed: the Working Group reviews a self-restraint formula and a pledge to back regional arms-control schemes; the Western heads decide, and meet the subject head on if raised.{1} Couve says the Russians draw Turkey and Iran into any talk of the Near East while the West would keep to the Arab states and Israel, that Switzerland and Sweden export heavily, and that no practical accord with Russia is possible. Lloyd suggests agreed limits on the lines of the 1950 Tripartite Declaration, which Herter says Khrushchev has already called unacceptable; Herter admits only limits recipients accept by contract. Couve would drop the report''s general part on non-interference as academic, and Lloyd agrees.{2} Bohlen: the U.S. has more bilateral commitments than the Soviets, so limits would hamper the West more.{3}'
+    n: '[FRUS 1958–60, IX, doc. 126](https://history.state.gov/historicaldocuments/frus1958-60v09/d126) (US/MC/26; n.9: para. 11 of FMW REF–4/102). [[w.ddf-1960]], I, no. 170, 482–484. Made public: FRUS 1958–60, IX (1993). See [[cal.1960-04-14.europe-and-the-alliance]]. Names: Couve de Murville, Herter, Bohlen, Lloyd, Spaak, Khrushchev.'
+    src:
+      c: 6ca9de0b
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d126: 1'
+        - 'w.ddf-1960 I, no. 170, 482–484: 2, 3'
+    tags: [name:couve-de-murville-maurice, name:herter-christian-a, name:bohlen-charles-e, name:lloyd-selwyn, name:spaak-paul-henri, polity:gn, a:polity:gn, a:polity:be, a:polity:zr, a:polity:tr, a:polity:ir, a:polity:cs, name:khrushchev-nikita-s]
     time_zone: America/New_York
   - id: cal.1960-04-14.europe-and-the-alliance-4
     when: Apr. 14
@@ -7659,8 +8608,13 @@ entries:
     follows:
       - cal.1960-04-14.europe-and-the-alliance-3
     part_of: cal.1960-04-14.europe-and-the-alliance
-    c: 'Non-interference and aid. Spaak: the Council is divided on a non-interference declaration, Italy and Greece for it, Denmark and Norway against; on joint aid to less developed countries most oppose it, Norway alone for it. Dillon gives the U.S. reasons against an initiative: Soviet purposes conflict with the West''s; it opens areas now closed to them; it gives Soviet aid equal standing; they can easily reject it. Couve: the heads should decide, and the West should concert to answer Soviet talk, in ECOSOC and UNESCO, of putting disarmament savings into aid. Herter agrees.'
-    n: '[FRUS 1958–60, IX, doc. 126](https://history.state.gov/historicaldocuments/frus1958-60v09/d126) (US/MC/26; nn.10–12). Made public: FRUS 1958–60, IX (1993). See [[cal.1960-04-14.europe-and-the-alliance]]. Names: Spaak, Dillon, Couve de Murville, Herter.'
+    c: 'Non-interference and aid. Spaak: the Council is divided on a non-interference declaration, Italy and Greece for it, Denmark and Norway against; on joint aid to less developed countries most oppose it, Norway alone for it. Dillon gives the U.S. reasons against an initiative: Soviet purposes conflict with the West''s; it opens areas now closed to them; it gives Soviet aid equal standing; they can easily reject it. Couve: the heads should decide, and the West should concert to answer Soviet talk, in ECOSOC and UNESCO, of putting disarmament savings into aid. Herter agrees.{1} Dillon admits only talk of spending disarmament savings on aid, and only if the Soviets raise it. Couve means particular cases, not a general accord, and would keep the Working Group''s study on the agenda.{2}'
+    n: '[FRUS 1958–60, IX, doc. 126](https://history.state.gov/historicaldocuments/frus1958-60v09/d126) (US/MC/26; nn.10–12). [[w.ddf-1960]], I, no. 170, 484. Made public: FRUS 1958–60, IX (1993). See [[cal.1960-04-14.europe-and-the-alliance]]. Names: Spaak, Dillon, Couve de Murville, Herter.'
+    src:
+      c: 8c21bdfe
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d126: 1'
+        - 'w.ddf-1960 I, no. 170, 484: 2'
     tags: [name:spaak-paul-henri, name:dillon-c-douglas, name:couve-de-murville-maurice, name:herter-christian-a, a:polity:it, a:polity:gr, a:polity:dk, a:polity:no]
     time_zone: America/New_York
   - id: cal.1960-04-14.canada-4
@@ -8110,6 +9064,15 @@ entries:
       text:
         - 'The editors of *Lettres, notes et carnets* (1985): Agence France-Presse was long staffed in great majority by opponents of de Gaulle, who questioned the freedom left to its elected president, though a veteran of Free France ([[w.gaulle-lettres-notes-et-carnets]], 351 n.1).'
     tags: [name:de-gaulle-charles, name:debre-michel, name:jean-marin]
+  - id: cal.1960-04-14.tunisia
+    when: Apr. 14
+    date: '1960-04-14'
+    place: tunis
+    thread: tunisia
+    also: [france, africa-algeria-morocco]
+    c: Ladgham and Mokaddem call in Raoul-Duval. Ladgham grants Algerian groups cross, but France must stop it; lists rising French overflights, linked, he thinks, to aircraft at Bizerte; denies things changed; only a political settlement in Algeria will end it, and it should not be the test of Franco-Tunisian relations. Raoul-Duval cites many incidents, rebel heavy weapons and Tunisian help for arms from Libya.
+    n: '[[w.ddf-1960]], I, no. 166, 466 n.1 (Tunis telegrams 1433–1448, Apr. 14, not printed). Made public: [[w.ddf-1960]] (1995). See [[cal.1960-04-11.tunisia-2]]. Names: Ladgham, Mokaddem, Raoul-Duval.'
+    tags: [name:ladgham-bahi, name:mokaddem-sadok, name:gerard-raoul-duval]
   - id: cal.1960-04-15.civil-rights-organizations
     when: Apr. 15–17
     date: '1960-04-15'
@@ -8585,11 +9548,17 @@ entries:
     n: '[FRUS 1958–60, XIV, doc. 29](https://history.state.gov/historicaldocuments/frus1958-60v14/d29) (Herter to Couve de Murville, Apr. 15: ''earlier in the week''). To check: the speech. Names: Debré, Herter. Check: the day.'
     tags: [name:debre-michel, name:herter-christian-a, a:polity:dz]
   - id: cal.1960-04-15.africa-algeria-morocco-3
-    when: By Apr. 15
-    date: '1960-04-15'
+    when: Apr. 11
+    date: '1960-04-11'
     thread: africa-algeria-morocco
-    c: The FLN issues a call for volunteers.
-    n: '[FRUS 1958–60, XIV, doc. 29](https://history.state.gov/historicaldocuments/frus1958-60v14/d29) (Couve de Murville to Herter, Apr. 15: ''the recent FLN call for volunteers''). To check: the call. Check: the day.'
+    c: The FLN issues a call for volunteers.{1} Its provisional government announces it will accept foreign volunteers, preparing what the FLN calls a spring offensive; Ladgham, seeming surprised, suggests Tunis would not allow foreign fighters on its soil.{2}
+    n: '[FRUS 1958–60, XIV, doc. 29](https://history.state.gov/historicaldocuments/frus1958-60v14/d29) (Couve de Murville to Herter, Apr. 15: ''the recent FLN call for volunteers''). [[w.ddf-1960]], I, no. 166, 465 and n.1 (Tunis telegrams 1406–1407, Apr. 12, not printed: the communiqué "published the day before", which settles the day). To check: the call. Names: Ladgham.'
+    src:
+      c: '43700709'
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v14/d29: 1'
+        - 'w.ddf-1960 I, no. 166, 465 and n.1: 2'
+    tags: [name:ladgham-bahi]
   - id: cal.1960-04-15.testing-2
     when: Apr. 15
     date: '1960-04-15'
@@ -8734,12 +9703,92 @@ entries:
   - id: cal.1960-04-15.australia-new-zealand
     when: Apr. 15
     date: '1960-04-15'
+    time: 1960-04-15T11:00Z
     place: paris
     thread: australia-new-zealand
     also: [france]
-    c: De Gaulle receives Nash, prime minister of New Zealand, at the Élysée.
-    n: '[[w.gaulle-lettres-notes-et-carnets]], 475. Made public: [[w.gaulle-lettres-notes-et-carnets]] (1985). Names: de Gaulle, Nash.'
-    tags: [name:de-gaulle-charles, name:nash-walter]
+    c: De Gaulle receives Nash, prime minister of New Zealand, at the Élysée.{1} Nash has half an hour at noon; soon to have a day with Khrushchev, he asks de Gaulle's impressions, and they speak of Khrushchev and Soviet power, East Germany and Berlin, Adenauer, disarmament, China and New Zealand and France.{2}
+    n: '[[w.gaulle-lettres-notes-et-carnets]], 475; [[w.ddf-1960]], I, no. 174, 495. Made public: [[w.gaulle-lettres-notes-et-carnets]] (1985). Names: de Gaulle, Nash, Khrushchev, Adenauer.'
+    src:
+      c: 967753d0
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets 475: 1'
+        - 'w.ddf-1960 I, no. 174, 495: 2'
+    tags: [name:de-gaulle-charles, name:nash-walter, name:khrushchev-nikita-s, name:adenauer-konrad]
+    time_zone: Europe/Paris
+  - id: cal.1960-04-15.european-community
+    when: Apr. 15
+    date: '1960-04-15'
+    place: paris
+    thread: european-community
+    also: [france, trade, europe-and-the-alliance]
+    c: 'Wormser, director of economic affairs, to the Quai: acceleration of the Treaty of Rome has become political. France, not formally the applicant, only asked whether it accepts the Commission''s proposals, is widely taken to want them, and Hallstein''s plan draws largely on French ideas; failure would strengthen the treaty''s enemies and weaken European policy. Keep the plan simple, so it can pass in time.'
+    n: '[[w.ddf-1960]], I, no. 171, 485 (the note heading the Service of Economic Cooperation''s note 64/CE). Made public: [[w.ddf-1960]] (1995). See [[cal.1960-04-15.european-community-2]]. Names: Wormser, Hallstein. Check: the place.'
+    tags: [name:wormser-olivier-b, name:hallstein-walter]
+  - id: cal.1960-04-15.european-community-2
+    when: Apr. 15
+    date: '1960-04-15'
+    place: paris
+    thread: european-community
+    also: [france, trade, britain]
+    part_of: cal.1960-04-15.european-community
+    c: 'Note 64/CE: of the Six, German industry divides, Bonn welcomes the plan but sets four ministers to study it and may delay some weeks; Belgium approves in principle, Dutch officials assent coolly while the foreign minister works with the Seven to block it, farm clauses giving a pretext; Italy, in a cabinet crisis, has no position, though its officials favor it; France, withdrawing its November proposal for tactical reasons, leans to the Commission''s with reservations; the European Parliament backs it almost unanimously. The Seven campaign against it; the U.S., at Adenauer''s visit, backed it and judges Macmillan''s fears much overdrawn.'
+    n: '[[w.ddf-1960]], I, no. 171, 486–487 (note 64/CE). Made public: [[w.ddf-1960]] (1995). See [[cal.1960-04-15.european-community]]. Names: Adenauer, Macmillan. Check: the place.'
+    tags: [name:adenauer-konrad, name:macmillan-harold]
+  - id: cal.1960-04-15.european-community-3
+    when: Apr. 15
+    date: '1960-04-15'
+    place: paris
+    thread: european-community
+    also: [france, trade, west-germany]
+    part_of: cal.1960-04-15.european-community
+    c: 'Note 64/CE on difficulties: Germany''s 1957 tariff cuts of 20 to 25 percent must be undone, in two steps as Bonn proposes, which is acceptable; farm duties should not be speeded, against Dutch wishes; cutting the common tariff by 20 percent for calculation troubles France and Italy, lowers African preference and may split the Six, the Netherlands and Germany wanting it final; harmonizing policies cannot come before Oct. 1; freedom of choice on the second stage remains.'
+    n: '[[w.ddf-1960]], I, no. 171, 487–488 (note 64/CE). Made public: [[w.ddf-1960]] (1995). See [[cal.1960-04-15.european-community]]. Check: the place.'
+  - id: cal.1960-04-15.european-community-4
+    when: Apr. 15
+    date: '1960-04-15'
+    place: paris
+    thread: european-community
+    also: [france, trade, britain]
+    part_of: cal.1960-04-15.european-community
+    c: 'Note 64/CE: acceleration is desirable and necessary: use good times; France and Italy have so far made the sacrifices; attempts to break up the Market will go on until national duties near the common tariff; agreement among the Six is possible. Open: whether to decide on May 10, between the Bundestag''s May 4 debate and the May 24 Committee of Twenty-One, before the summit or after; either way London will be displeased. Apply the 10 percent cut July 1, the rest by September or October at latest, before the GATT conference and U.S. campaign.'
+    n: '[[w.ddf-1960]], I, no. 171, 489–490 (note 64/CE). Made public: [[w.ddf-1960]] (1995). See [[cal.1960-04-15.european-community]]. Check: the place.'
+  - id: cal.1960-04-15.soviet-union-2
+    when: Apr. 15
+    date: '1960-04-15'
+    time: 1960-04-15T11:00Z
+    place: paris
+    thread: soviet-union
+    also: [australia-new-zealand, france]
+    part_of: cal.1960-04-15.australia-new-zealand
+    c: 'De Gaulle to Nash: Khrushchev is a self-made, able man without grounding, a militant who overstates communism''s superiority even against the truth, but will not go to war and risk Soviet progress; his care is the economy, industry, Siberia''s resources and training. Production is rising fast and with it an opinion wanting more freedom, which he identifies with, meaning to bring prosperity and win markets. Nash: 212 million Soviets, growing by 3,600,000 a year, output 40 percent of America''s; no objection to economic competition without political undermining.'
+    n: '[[w.ddf-1960]], I, no. 174, 495–496 (secret record of Apr. 16; the audience of Apr. 15, at noon, half an hour). Made public: [[w.ddf-1960]] (1995). See [[cal.1960-04-15.australia-new-zealand]]. Names: de Gaulle, Nash, Khrushchev.'
+    tags: [name:de-gaulle-charles, name:nash-walter, name:khrushchev-nikita-s]
+    time_zone: Europe/Paris
+  - id: cal.1960-04-15.berlin-and-vienna-2
+    when: Apr. 15
+    date: '1960-04-15'
+    time: 1960-04-15T11:00Z
+    place: paris
+    thread: berlin-and-vienna
+    also: [france, testing, australia-new-zealand, west-germany]
+    part_of: cal.1960-04-15.australia-new-zealand
+    c: 'De Gaulle to Nash: no Western offer of a wide corridor to Berlin through East German ground would pass; the Russians, struck by the Prussian revolt, will not give land, and Khrushchev aims to have East Germany recognized, the point of the crisis; told of the clash with détente, he seems less in a hurry, and the summit will turn on this. Adenauer keeps Germany with the West, vital to Europe''s balance. Khrushchev favors atomic disarmament to spare the budget and did not object to control of missiles and strategic aircraft (less of A-bombs, for which it is late).'
+    n: '[[w.ddf-1960]], I, no. 174, 496–497 (secret record; the editors: the revolt was June 1953, not two years before). Made public: [[w.ddf-1960]] (1995). See [[cal.1960-04-15.australia-new-zealand]]. Names: de Gaulle, Nash, Khrushchev, Adenauer.'
+    tags: [name:de-gaulle-charles, name:nash-walter, name:khrushchev-nikita-s, name:adenauer-konrad]
+    time_zone: Europe/Paris
+  - id: cal.1960-04-15.australia-new-zealand-2
+    when: Apr. 15
+    date: '1960-04-15'
+    time: 1960-04-15T11:00Z
+    place: paris
+    thread: australia-new-zealand
+    also: [france, china, trade]
+    part_of: cal.1960-04-15.australia-new-zealand
+    c: 'Nash to de Gaulle: China, which he calls three times the Soviet area, over 600 million and growing 50 million a year, will one day spread south and into the Pacific. New Zealand, peaceful, with the world''s highest living standard, needs trade with Europe kept up; French culture stands high there, veterans'' groups spreading it; de Gaulle has restored France to a rank unknown for centuries, a necessity for the world, which France''s return to greatness serves; he admired Flins but found the French stern. De Gaulle: he does not know whether France can hold the rank; Khrushchev found the opposite, though many French keep unawares a nostalgia for past greatness.'
+    n: '[[w.ddf-1960]], I, no. 174, 497–498 (secret record). Made public: [[w.ddf-1960]] (1995). See [[cal.1960-04-15.australia-new-zealand]]. Names: de Gaulle, Nash, Khrushchev. Check: the record makes China three times the area of the Soviet Union.'
+    tags: [name:de-gaulle-charles, name:nash-walter, name:khrushchev-nikita-s]
+    time_zone: Europe/Paris
   - id: cal.1960-04-16.soviet-union-u2
     when: Apr. 16
     date: '1960-04-16'
@@ -9967,6 +11016,23 @@ entries:
     c: 'Nixon to former Senator John Bricker of Ohio, among those pressing him to campaign actively in April: he will step up fund-raising appearances in spring and summer, but intensive campaigning now "would be unwise"; "the time to be fresh and strong" is the month before the election. Eisenhower and other Republicans worry at the press coverage of the Democrats'' primaries while the unopposed Nixon draws little.'
     n: '[[w.ambrose-nixon-1987]], 544. To check: Nixon to Bricker, Apr. 18, 1960, Vice Presidential Papers (cited by [[w.ambrose-nixon-1987]], 544 n.41). Names: Nixon, Bricker, Eisenhower.'
     tags: [name:nixon-richard-m, name:bricker-john-w, name:eisenhower-dwight-d]
+  - id: cal.1960-04-18.soviet-union-3
+    when: Apr. 18
+    date: '1960-04-18'
+    place: moscow
+    thread: soviet-union-publishing
+    c: 'Ilyichev, Kaz''min, Moskovsky (Rybakov signing) and Polikarpov put to the Central Committee a draft on the book trade: books late or unsold, over 300 million rubles of books settling in warehouses and shops each year, 18.7 billion rubles printed in five years against 16.4 billion sold, one shop to 35,000–60,000 people in Tashkent, Kiev, Alma-Ata and Frunze; advance plans by all publishers, single state planning of output and sale from 1961, self-service in two to three years, reports by Dec. 31.'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 236–43. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Names: Ilyichev, Kaz''min, Moskovsky, Rybakov, Polikarpov. Check: the place.'
+    tags: [polity:ussr, name:ilyichev, name:kazmin, name:moskovsky, name:rybakov, name:polikarpov]
+  - id: cal.1960-04-18.soviet-union-4
+    when: Apr. 18
+    date: '1960-04-18'
+    place: moscow
+    thread: soviet-union-publishing
+    part_of: cal.1960-04-18.soviet-union-3
+    c: 'The book-trade note and draft: over 60,000 titles and 1.2 billion copies printed a year; 4 billion rubles sold in 1959, about 19 a head; one shop needed to 10,000–15,000 people; republics'' and regions'' books scarcely sold outside them. Azerbaijan plans 1960 sales up 2.9 per cent against 13.4 more copies printed; Tajikistan''s sales plan is 4.5 per cent below 1959.'
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 236–39. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Check: the place.'
+    tags: [polity:ussr, ok:fields-place]
   - id: cal.1960-04-19.elections-1960
     when: Apr. 19
     date: '1960-04-19'
@@ -10758,6 +11824,15 @@ entries:
     n: '[[w.rust-before-the-quagmire]], 163 and n.13. Made public: FRUS 1958–60, XVI (1992). To check: CIA information report, Apr. 19 (FRUS 1958–60, XVI, microfiche supplement) (cited by [[w.rust-before-the-quagmire]], 163 n.13). Names: Phoui Sananikone, Phoumi Nosavan, Savang Vatthana, Somsanith, Souvanna Phouma. Check: the day of the events ("one week before the election", Rust 163); the date given is the report''s (n.13).'
     tags: [name:phoumi-nosavan, name:somsanith, name:savang-vatthana, name:souvanna-phouma, name:phoui-sananikone]
     aliases: [cal.1960-04-17.laos]
+  - id: cal.1960-04-19.vietnam-6
+    when: Apr. 19
+    date: '1960-04-19'
+    place: paris
+    thread: vietnam
+    also: [france]
+    c: 'Manac''h answers Fourier-Ruelle: see Vietnam clearly; a commitment is useful only if it does not rescue a man without broad support: French help must strengthen the whole country and its resistance to the Viet Minh, require an airing of the regime and a wider base, and not fall into the American error of backing an artificial regime; policy toward Franco''s Spain is the model. Should France not talk first with the Vietnamese and with the Americans?'
+    n: '[[w.ddf-1960]], I, no. 165, 462 n.1 (letter of Apr. 19, not printed). Made public: [[w.ddf-1960]] (1995). See [[cal.1960-04-11.vietnam-2]]. Names: Manac''h, Fourier-Ruelle. Check: the place.'
+    tags: [name:manach-etienne-m, name:rene-fourier-ruelle, name:ngo-dinh-diem]
   - id: cal.1960-04-19.elections-1960-2
     when: Apr. 19
     date: '1960-04-19'
@@ -13072,6 +14147,15 @@ entries:
     c: An observer at Sam Neua sees Royal Army soldiers drop progovernment campaign leaflets from planes. The NLHS candidate there tells him he knows the legal opposition has no chance, but will stand in accordance with Souphanouvong's instructions.
     n: '[[w.dommen-conflict-in-laos-1964]], 133 (the observer and the candidate are not named; "two days before the election"). Check: the day; two days before the vote is Apr. 22 only if the vote was Apr. 24 ([[cal.1960-04-24.laos]]). Names: Souphanouvong.'
     tags: [name:souphanouvong, a:polity:la]
+  - id: cal.1960-04-22.soviet-union-2
+    when: Apr. 22
+    date: '1960-04-22'
+    place: moscow
+    thread: soviet-union
+    also: [france]
+    c: The French Embassy at Moscow reports the official Soviet themes on the results of Khrushchev's visit to France.
+    n: '[[w.ddf-1960]], I, no. 148, 406 n.2 (an unnumbered telegram, not printed). To check: Moscow, unnumbered telegram, Apr. 22, 1960 (cited by [[w.ddf-1960]], I, no. 148, 406 n.2). See [[cal.1960-04-04.soviet-union-2]]. Names: Khrushchev. Check: what they were.'
+    tags: [name:khrushchev-nikita-s]
   - id: cal.1960-04-23.china-leadership
     when: Apr. 23
     date: '1960-04-23'
@@ -14953,6 +16037,17 @@ entries:
       rows:
         - 'w.cq-weekly-report July 1, 1960, 1132: 1, 2'
     tags: [name:williams-john-j]
+  - id: cal.1960-04-25.soviet-union-10
+    when: Apr. 25
+    date: '1960-04-25'
+    place: moscow
+    thread: soviet-union-ideology
+    also: [soviet-union-publishing]
+    follows:
+      - cal.1960-04-18.soviet-union-3
+    c: The commission sends the book-trade draft back to be reworked after its discussion, in three weeks. Prepared by A. Romanov, Furtseva, Mukhitdinov, Mikhailov, Polikarpov and Suslov; Suslov adopts it.
+    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 236. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Names: Romanov, Furtseva, Mukhitdinov, Mikhailov, Polikarpov, Suslov. Check: the place.'
+    tags: [polity:ussr, name:romanov, name:furtseva-yekaterina-a, name:mukhitdinov-nuritdin-a, name:mikhailov, name:polikarpov, name:suslov-mikhail-a]
   - id: cal.1960-04-26.japan-and-korea
     when: Apr. 26–28
     date: '1960-04-26'
@@ -16406,10 +17501,10 @@ entries:
     place: moscow
     thread: soviet-union-leadership
     also: [defense]
-    c: 'The Presidium, Khrushchev absent. Voroshilov against his defense budget: "Is it correct for us to reduce allotments for the construction of [civil air] shelters?" Against the incentives for recycling scrap metal, "a gross mistake."{1} Reported to Khrushchev.{2}'
+    c: 'The Presidium, Khrushchev absent. Voroshilov against his defense budget: "Is it correct for us to reduce allotments for the construction of [civil air] shelters?" He also calls the incentives for recycling scrap metal a gross mistake.{1} Reported to Khrushchev.{2}'
     n: '[[w.fursenko-khrushchevs-cold-war]], 271 and n.27; [[w.prezidium-tsk-kpss-1954]], I, 440–41 (Protocol 277); [[w.prezidium-tsk-kpss-1954]], III, 124–26 (out of the protocol, the Supreme Soviet''s session; P 277/I: the capital released by ending local air defense works redirected, on Kozlov''s note of Apr. 22, Kozlov to edit; P 277/II: the scrap premiums; nothing of Voroshilov''s words). Made public: [[w.prezidium-tsk-kpss-1954]], I, 440–41 (2003). Check: the protocol (I, 440) has Voroshilov on the scrap premiums, "a great misunderstanding"; out of the protocol, whether Khrushchev should speak on foreign and home policy at the Supreme Soviet''s session, no decision. See [[cal.1960-04-07.soviet-union]]. Names: Voroshilov, Khrushchev.'
     src:
-      c: 1e2a9c24
+      c: 38a5e993
       rows:
         - 'w.fursenko-khrushchevs-cold-war 271 and n.27: 1, 2'
         - 'via w.fursenko-khrushchevs-cold-war 271 n.27: 1, 2'
@@ -18960,6 +20055,24 @@ entries:
     c: '*Congressional Quarterly*''s poll of editors: for the Democrats'' strongest candidate Stevenson 40 percent, Kennedy 23, Johnson 17, Symington 17, for second place Kennedy 58; for the Republicans Nixon 72, Rockefeller 27, for second place Rockefeller 56, Nixon 13.'
     n: '[[w.cq-weekly-report]], July 1, 1960, 1133–34. Names: Stevenson, Kennedy, Johnson, Symington, Nixon, Rockefeller.'
     tags: [name:stevenson-adlai-e, name:kennedy-john-f, name:johnson-lyndon-b, name:symington-stuart-s, name:nixon-richard-m, name:rockefeller-nelson]
+  - id: cal.1960-04.europe-and-the-alliance
+    when: Apr.
+    date: 1960-04
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [testing, west-germany]
+    c: 'Etzdorf sets out Norstad''s zone: from the Atlantic to the Urals as far as possible, at least both Germanies, Benelux, part of Denmark, Poland and Czechoslovakia, perhaps the Baltic states, with mobile inspection teams and overlapping radar, against surprise attack.'
+    n: '[[w.aapd-1961]], no. 109, 513 n.3. Made public: [[w.aapd-1961]]. Check: the day and the place. To check: Etzdorf''s undated note of April 1960, B 130, Bd. 8412 A, PA/AA (cited by [[w.aapd-1961]], no. 109, 513 n.3). Names: Etzdorf, Norstad.'
+    tags: [name:hasse-von-etzdorf, name:norstad-lauris]
+  - id: cal.1960-04.latin-america-3
+    when: Apr.
+    date: 1960-04
+    place: havana
+    thread: latin-america-brazil
+    also: [cuba]
+    c: Quadros, a presidential candidate, visits Cuba, praises it and sees no Communist infiltration; later he voices displeasure that it has strayed from its first inspiration to the point of endangering hemispheric security.
+    n: '[FRUS 1961–63, XII, doc. 208](https://history.state.gov/historicaldocuments/frus1961-63v12/d208) ("As a presidential candidate, Quadros visited Cuba in April 1960"). Names: Quadros. Check: the days of the visit and of the later displeasure.'
+    tags: [name:quadros-janio]
   - id: cal.1960-04.labor
     when: Apr.
     date: 1960-04

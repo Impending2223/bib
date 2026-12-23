@@ -10,7 +10,7 @@ No document of the list was cited in the calendar. Entries of the days that the 
 
 ## Witnesses and names
 
-38 rows in `inbox/witnesses/2026-12-22-frus-1966-04-2-sonnet.yaml`, the items the documents' footnotes cite that the registry did not hold (JCSM-216-66, Apr. 6, is already in). The FRUS documents have no cards, so no edge files. New rows in `sources/people.yaml`: rodriguez-adame, marvin-l-goldberger, hamengkubuwono-ix, edwin-hicks, william-g-mcmillan-jr, mario-moreno (William G. McMillan Jr. and Franklin H. Williams as the volumes' lists of persons give them; the Sultan of Djogjakarta as Hamengkubuwono IX, the list's Hamenku Buwono IX and Wikipedia's article). Threads at the merge: tunisia is in the tree (the patch's add taken out); latin-america-mexico, made by another session, is not: its add is taken out and these entries are filed under latin-america, for that thread when it is in: cal.1966-04-14.latin-america-2, -3, -4, -5.
+38 rows in `inbox/witnesses/2026-12-22-frus-1966-04-2-sonnet.yaml`, the items the documents' footnotes cite that the registry did not hold (JCSM-216-66, Apr. 6, is already in). The FRUS documents have no cards, so no edge files. New rows in `sources/people.yaml`: rodriguez-adame, marvin-l-goldberger, hamengkubuwono-ix, edwin-hicks, william-g-mcmillan-jr, mario-moreno (William G. McMillan Jr. and Franklin H. Williams as the volumes' lists of persons give them; the Sultan of Djogjakarta as Hamengkubuwono IX, the list's Hamenku Buwono IX and Wikipedia's article). Threads at the merge: tunisia and latin-america-mexico are in the tree (the patch's adds of them taken out); the Mexico talks are filed under latin-america-mexico.
 
 ## Passed over
 
@@ -29,5 +29,9 @@ The list was made by going back through each document and its footnotes for date
 ### Sources not reached
 
 - Bator to Johnson, Apr. 11 and 12, 1966; Ball to Johnson, Apr. 10 (LBJ Library; `inbox/witnesses/2026-12-22-frus-1966-04-2-sonnet.yaml`).
-- [1966 Pub. Papers 416-424], the Mexico City remarks and the joint statement of Apr. 15: the statement's substance, for cal.1966-04-14.latin-america-2.
+- [1966 Pub. Papers 416-424], the Mexico City remarks and the joint statement of Apr. 15: the statement's substance, for cal.1966-04-14.latin-america-mexico.
 - American Foreign Policy: Current Documents, 1965, 483-484: the words of the message to the USSR, Apr. 7, 1965.
+
+## At the merge
+
+The Apr. 11 letter to the Shah (XXII, doc. 129) is folded into the tree's cal.1966-04-11.middle-east-iran-arms, which had it from doc. 128's note. The parts split off for length stand in the Haiku reader's patch.
