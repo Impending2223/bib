@@ -19,6 +19,14 @@ Differences found on the way, given a Check on the entry:
 | cal.1966-06-27.australia-new-zealand-5 | XXVII doc. 17 heads the Council June 27–28, doc. 16 June 27–29 |
 | cal.1966-07-13.australia-new-zealand | XXVII doc. 18 (an editorial note) does not date the second meeting |
 
+## Merger's preparation
+
+Argentina's entries moved to `latin-america-argentina`. Long lines split: the new parts are cal.1966-06-16.china-9, cal.1966-06-25.china-may-sixteenth-5, cal.1966-06-28.europe-and-the-alliance-3, cal.1966-06-28.vietnam-air-war-2, cal.1966-06-29.middle-east-south-arabia-2, cal.1966-06-29.trade-2, cal.1966-06-29.vietnam-support-3, cal.1966-06-30.britain-3, cal.1966-06-30.testing-npt-2, cal.1966-06-30.trade-4. Added from the text: the kangaroo exchange (XXVII 17 para. 12), Singapore's "dust to settle" (para. 16), the Viet Cong and Berlin allusion (XXVII 15 para. 2), Sihanouk and the Soviet refusal (XXVII 185 para. 5), Japan's slowness (XXVII 15 para. 4), deterrence since Korea and indirect aggression (XXX 161, E.2a). cal.1965.china-2: the second agreeing officer is the Deputy Under Secretary of State for Political Affairs; Chang's nine months and "fall" stay in the note.
+
+## Compared again from the page
+
+After the merger's preparation every document was printed again beside its lines and mended in the patch. New parts: cal.1966-06-29.somalia-3, cal.1966-06-29.vietnam-air-war-5, cal.1966-06-29.australia-new-zealand-4, cal.1966-06-29.vietnam-support-4, cal.1966-06-29.cambodia-5, cal.1966-06-16.china-10 to china-13, cal.1966-06-30.trade-5, cal.1966-06-30.britain-4, cal.1966-06-30.australia-new-zealand-9. Chief faults mended: doubts about Lin Biao's poor health told of Mao (XXX 160); "without the British, American support could fall" told as a result of confrontation ending (XXVII 15); the study's forecasts and hedges told flatly (XXX 161); a Foreign Office line told as a British decision (XXI 73).
+
 ## Passed over
 
 The list was made by reading each document with its footnotes, then comparing each with the lines written from it (second pass).

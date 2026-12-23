@@ -22,15 +22,23 @@ The entries these documents bear on that were already in the tree:
 | cal.1966-06-21.middle-east | words added (XXI 403) |
 | cal.1966-07-05.japan-and-korea, cal.1966-06-29.vietnam-2 | left as they are; the new entries follow them |
 
+## Merger's preparation (Dec. 23, 2026)
+
+The seven Argentine entries moved to `latin-america-argentina`, ids renamed. Four lines split (cal.1966-06-30.taiwan-4, cal.1966-07-03.taiwan-5, cal.1966-07-02.middle-east-iran-arms-3, cal.1966-07-07.middle-east-iran-arms-4): 114 new entries. cal.1966-06-30.vietnam: Gibbons's reading (flight back from Omaha, speech July 7) kept as a Check.
+
 ## Passed over
 
 | Item | Ground |
 |---|---|
 | The 1950 Sino-Soviet Treaty (XXX 165), Eisenhower's speech of April 1953 (IV 176 n.3), the 1954 Geneva Conference | outside the span (C9) |
-| Source notes, drafting and distribution lines of the documents | C3: covering apparatus, its facts used in the entries |
+| Source notes, drafting and distribution lines of the documents | C10, covering matter that adds nothing of its own: its facts are used in the entries |
 
 The list was made by reading each document and footnote for a dated act, word or condition and testing it against C9/C10, then by a second pass of each document against its lines.
 
 ## Leads (C32)
 
 The unprinted records named in the footnotes are in the witness file and the entries' "To check". Not read: FRUS IV 181 (Helms's answer to Komer, IV 174 n.4); FRUS XXI 182's reference CA 11684 of Apr. 18, 1963 (XVIII 216) on arms for Iraq; the bilaterals memorandum enclosed with XIII 181 (XIII 185 n.2). Macapagal's "discourtesy" to Kennedy (XXVII 76) is entered in cal.1966-07-01.philippines; when it happened is to be found.
+
+## Reread from the page (after the merger's preparation)
+
+All 36 documents were printed again beside their lines and compared point by point: 63 of the 118 entries in the patch mended, 21 added. The added ids are claimed in the ledger. One entry here, cal.1966-07-06.vietnam-thant with cal.1966-07-06.vietnam-marigold-2, tells the act that the pending patch frus-1966-06-6-sonnet tells from IV 168 n.3 (its cal.1966-07-06.vietnam-marigold-3): to be combined at the merge.

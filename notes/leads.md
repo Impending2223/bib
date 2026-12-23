@@ -3887,3 +3887,24 @@ Undated in the book, for another source:
 - Whether Sandys's talk with Kyprianou (XXXIII, doc. 452) is that of Feb. 3: `cal.1964-02-05.cyprus-3`.
 - Whether Kohler's approach to Gromyko "in November" (XXXIV, doc. 63) is the talk of Dec. 3: `cal.1963-11.space`.
 - IX, doc. 200, prints "Buddy" for the man on the telephone; taken as McGeorge Bundy, whom the editors list and no Buddy: `cal.1964-02-04.trade`.
+## FRUS Apr. 9-18, 1966 (frus-1966-04-2, Sonnet and Haiku readers, merged Dec. 23, 2026)
+- Ball to Johnson, Apr. 10, and Bator to Johnson, Apr. 11 and 12, 1966 (LBJ Library): `cal.1966-04-09.france-3`, `cal.1966-04-12.europe-and-the-alliance-2`.
+- [1966 Pub. Papers 416-424], the joint statement of Apr. 15 (422-424): the statement's substance, for `cal.1966-04-14.latin-america-mexico`.
+- *American Foreign Policy: Current Documents, 1965*, 483-484, the message to the USSR of Apr. 7, 1965: `cal.1965-04-07.west-germany`.
+- XIII, doc. 149 (Wilson's letter to Johnson on the nuclear question), not on this list: `cal.1966-04-12.europe-and-the-alliance-2`.
+- VIII, doc. 90, and the minutes of the principals' meeting of Apr. 19 (not found by FRUS): `cal.1966-04-18.economy`.
+- IV, doc. 126 (Rusk to Johnson, Apr. 24): `cal.1966-04-24.vietnam`.
+### Dates and facts not settled
+- The days of Sadat's visit to the United States, of the Kuwaiti Ruler's stay in Cairo and of the Bunker mission to Yemen (XXI, doc. 399): `cal.1966-04-12.middle-east-yemen`.
+- Whether the Canberra ministerial talks met at the end of June: `cal.1966-04-11.australia-new-zealand-4`.
+- The day of Gromyko's warning to Rusk (XV, doc. 145): `cal.1966-04-13.west-germany-2`.
+- The day of the Dutch ambassador's call on nuclear sharing (XIII, doc. 155): `cal.1966-04-11.europe-and-the-alliance`.
+## FRUS Apr. 19-26, 1966 (frus-1966-04-3, Sonnet and Haiku readers, merged Dec. 23, 2026)
+- X, doc. 113 (Thompson to McNaughton, the proposed exchange on control of nuclear weapons), not on this list, and the JCS memorandum of Feb. 26 (not found by FRUS): `cal.1966-04-19.testing-2`.
+- 77 Stat. 857 and 80 Stat. 1018 (govinfo): `cal.1964-01-06.foreign-aid`, `cal.1966-10-15.foreign-aid`.
+- *Documents on Disarmament, 1965*, 115-116: `cal.1965-04-29.testing`.
+- Telegrams 3182 and 3188 from Moscow (the Mott case) and Embtel 2939 (Soldatov), cited by XIV, doc. 158: `cal.1966-04-18.soviet-union`.
+- Goldberg's memorandum of Apr. 8 (not found by FRUS, XXX, doc. 141): `cal.1966-04-08.china-2`.
+### Dates and facts not settled
+- The day of Gromyko's speech at the Twenty-third Congress: `cal.1966-04.soviet-union`.
+- The day C. K. Yen was elected Vice President: `cal.1966.taiwan`.

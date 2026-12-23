@@ -116,3 +116,4 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1961-04-27 | *Süddeutsche Zeitung* | news report | Tshombe's arrest | [[w.aapd-1961]], no. 138, 613 n.9 | aapd-1961-4
 1961-05-02 | *The Times* (London) | article | "NATO Under Fire From Inside" | [[w.aapd-1961]], no. 132, 588 n.9 | aapd-1961-4
 1961-05-17 | *Süddeutsche Zeitung* | news report | Hassouna's visit ends | [[w.aapd-1961]], no. 132, 586 n.2 | aapd-1961-4
+1966-04-14 | CBS (Marvin Kalb) | the morning's broadcast | Rusk's statement to the Zablocki subcommittee as evidence China policy is changing; the State Department denies it | FRUS 1964-68, XXX, doc. 139 | frus-1966-04-2
