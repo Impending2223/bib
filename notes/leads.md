@@ -3454,3 +3454,11 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - DDF 1961, I, no. 286, and II, no. 54, on the Évian conference and the Lugrin talks (cited by DDF 1962, I, no. 65, 200 n.1), not read: `cal.1961-05-20.africa-algeria-morocco`, `cal.1961-07-20.africa-algeria-morocco`.
 ### To settle
 - Which Vance held Central African affairs at State in March 1962: the volume says Cyrus; FRUS 1961-63, XX, doc. 148 has Sheldon B. (persons list): `cal.1962-03-01.congo`.
+
+## Documents diplomatiques français, 1962, I, run r02 (ddf-1962-1-r02, a Sonnet reader, merged Dec. 23, 2026)
+### Sources not reached
+- *La Documentation française*, Articles et documents, nos. 01125, 01199, 01209, 01210, 01211 (the Bonn declaration, the Soviet memorandum, the Khrushchev correspondence, the German reply): unread.
+### To settle
+- The OAS exclusion of Cuba: DDF 1962, I, 172 n.1 gives a 17–3 vote, no. 57 says no debate or vote at the Council (`cal.1962-02-14.latin-america`).
+- DDF 1962, I, no. 62 is dated Feb. 19, 7:33 a.m., but speaks of "this afternoon": the day needs a second witness (`cal.1962-02-19.cuba`).
+- Robert Kennedy's Bonn visit of Feb. 24–25, announced as planned (DDF 1962, I, 159 n.3): `cal.1962-02-24.robert-kennedy`.
