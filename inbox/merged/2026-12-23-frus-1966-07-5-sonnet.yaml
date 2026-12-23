@@ -271,22 +271,6 @@ ops:
       n: '[FRUS 1964–68, IV, doc. 188](https://history.state.gov/historicaldocuments/frus1964-68v04/d188) (n.6, "Background on Vietnamese Election Law," an enclosure to airgram CA-4). Made public: FRUS 1964–68, IV (1998). To check: airgram CA-4 to all posts, July 1, 1966, Department of State, Central Files, POL 14 VIET S (cited by FRUS 1964–68, IV, doc. 188 n.6). Check: the place.'
 - add:
     entry:
-      id: cal.1966-07-09.vietnam-marigold-3
-      when: July 9
-      date: '1966-07-09'
-      thread: vietnam-marigold
-      also:
-      - italy
-      - poland
-      place: saigon
-      c: Lodge and D'Orlandi meet Lewandowski, the first meeting of the channel, and the Americans ask three questions.
-      n: '[FRUS 1964–68, IV, doc. 189](https://history.state.gov/historicaldocuments/frus1964-68v04/d189) (para 4, "the three questions which we had asked on July 9"; D''Orlandi calls the meeting encouraging). See [[cal.1966-06-29.vietnam-2]]. Made public: FRUS 1964–68, IV (1998). Names: Lodge, Lewandowski, D''Orlandi. Check: the questions, not given here.'
-      tags:
-      - name:lodge-henry-cabot
-      - name:lewandowski-janusz
-      - name:dorlandi-giovanni
-- add:
-    entry:
       id: cal.1966-07-23.vietnam-marigold
       when: July 23
       date: '1966-07-23'
@@ -318,7 +302,7 @@ ops:
       - poland
       follows:
       - cal.1966-07-23.vietnam-marigold
-      - cal.1966-07-09.vietnam-marigold-3
+      - cal.1966-07-09.vietnam-marigold
       place: saigon
       time: 1966-07-24T08:30Z
       time_zone: Asia/Ho_Chi_Minh
@@ -1472,35 +1456,12 @@ ops:
       - name:foster-william-c
 - add:
     entry:
-      id: cal.1966-06-16.testing-2
-      when: June 16–17
-      date: '1966-06-16'
-      thread: testing
-      follows:
-      - cal.1966-06-09.testing-8
-      place: washington
-      c: The Atomic Energy Commission (June 16) and the CIA (June 17) comment on the draft paper for a threshold test ban.
-      n: '[FRUS 1964–68, XI, doc. 141](https://history.state.gov/historicaldocuments/frus1964-68v11/d141) (n.3; the CIA''s comments are Document 139). Made public: FRUS 1964–68, XI (1997). Check: the place; the comments were not circulated with Rusk''s paper.'
-- add:
-    entry:
-      id: cal.1966-06-17.testing-5
-      when: June 17
-      date: '1966-06-17'
-      thread: testing
-      follows:
-      - cal.1966-06-09.testing-8
-      - cal.1966-06-16.testing-2
-      place: washington
-      c: The Committee of Principals discusses the agency's suggestion that the President propose a new treaty, extending the Limited Test Ban to verifiable underground tests; no consensus on making a threshold proposal now.
-      n: '[FRUS 1964–68, XI, doc. 141](https://history.state.gov/historicaldocuments/frus1964-68v11/d141). Made public: FRUS 1964–68, XI (1997). Check: the place.'
-- add:
-    entry:
       id: cal.1966-06-29.testing
       when: June 29
       date: '1966-06-29'
       thread: testing
       follows:
-      - cal.1966-06-17.testing-5
+      - cal.1966-06-17.testing
       place: washington
       c: The Joint Chiefs of Staff comment on the proposal for a threshold test ban.
       n: '[FRUS 1964–68, XI, doc. 141](https://history.state.gov/historicaldocuments/frus1964-68v11/d141) (n.3, not found). Made public: FRUS 1964–68, XI (1997). Check: the place.'
@@ -2176,3 +2137,43 @@ ops:
     - name:rusk-dean
     - name:mcnamara-robert-s
     - name:johnson-lyndon-b
+- add-words:
+    id: cal.1966-06-17.testing
+    after: end
+    words: By Rusk's memorandum of July 26, on the arms agency's suggestion that the President propose a new treaty extending the limited test ban to verifiable underground tests, no consensus on making the proposal now.
+    text: '[FRUS 1964–68, XI, doc. 141](https://history.state.gov/historicaldocuments/frus1964-68v11/d141)'
+- follows:
+    id: cal.1966-06-17.testing
+    add:
+    - cal.1966-06-09.testing-8
+- add-words:
+    id: cal.1966-06-16.testing
+    after: end
+    words: The commission's comments on the arms agency's draft position paper.
+    text: '[FRUS 1964–68, XI, doc. 141](https://history.state.gov/historicaldocuments/frus1964-68v11/d141) (n.3)'
+- check:
+    id: cal.1966-06-16.testing
+    text: 'Check: that the commission''s comments of June 16 (FRUS 1964–68, XI, doc. 141 n.3) are this letter.'
+- follows:
+    id: cal.1966-06-16.testing
+    add:
+    - cal.1966-06-09.testing-8
+- add-words:
+    id: cal.1966-06-17.testing-4
+    after: end
+    words: The CIA's comments on the arms agency's draft position paper.
+    text: '[FRUS 1964–68, XI, doc. 141](https://history.state.gov/historicaldocuments/frus1964-68v11/d141) (n.3)'
+- add-words:
+    id: cal.1966-07-09.vietnam-marigold
+    after: end
+    words: D'Orlandi takes part; the Americans ask three questions.
+    text: '[FRUS 1964–68, IV, doc. 189](https://history.state.gov/historicaldocuments/frus1964-68v04/d189) (paras 4, 17)'
+- names:
+    id: cal.1966-07-09.vietnam-marigold
+    add:
+    - D'Orlandi
+    tags:
+    - name:dorlandi-giovanni
+- check:
+    id: cal.1966-07-09.vietnam-marigold
+    text: 'Check: doc. 189 gives three questions asked on July 9, doc. 173 n.4 four points.'

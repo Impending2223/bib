@@ -4204,3 +4204,15 @@ Undated in the book, for another source:
 - Not read: the CIA memoranda of July 7 and 20 to William Bundy (Chipwood Memos-FE): `cal.1966-07-07.vietnam-diplomacy-3`.
 - The outcome of Operation Prasane at Nam Bac after July 19: `cal.1966-07-19.laos-2`.
 - Not read: Ankara telegram 433 of July 27, known from a footnote (XVI, doc. 235 n.2): `cal.1966-07-27.cyprus`.
+
+## FRUS documents of July 23-26, 1966 (frus-1966-07-5, Dec. 23, 2026)
+
+- The unprinted records its footnotes name are in the witness registry and the entries' "To check".
+- Not read: Embassy telegram 274 from Kabul, July 18 (XXV, doc. 536 para 5 and n.5): `cal.1966-07-13.afghanistan-3`.
+- The days of NSAM 162 and NSAM 283 (XXXIII, doc. 82 cites them without; FRUS 1961-63, VIII, doc. 91 for NSAM 162): `cal.1966-07-26.transition-and-staff-2`.
+- *United States-Vietnam Relations*, book 12, VI-A, 22-25, the press on peace talks, June-July: `cal.1966-07-24.vietnam-marigold-3`.
+- Whether Johnson saw Locke on July 26 (XXV, doc. 361 n.1): `cal.1966-07-26.pakistan`.
+- Whether Rostow saw Khosrovani on July 26 or 27 (XXII, doc. 162): `cal.1966-07-26.middle-east-iran-arms-2`.
+- The day of Topaloglu's talk with Cleveland (XIII, doc. 189 says July 24 and gives telegram 1153, which n.2 dates June 23): `cal.1966-07-26.europe-and-the-alliance-2`.
+- The record of Lewandowski's meeting of July 9 and its questions (IV, doc. 189 para 4; doc. 173 n.4): `cal.1966-07-09.vietnam-marigold`.
+- The diacritics of Le Van Truong, Quynh and Mai Tho Truyen.
