@@ -2861,3 +2861,21 @@ Not found in the calendar; each from memory, to be found in a source before it i
 
 #### To check
 - Who the Plimpton, Strong, Ludlow and Palmer of the Apr. 27 refugee meeting were (Strong tagged as Robert C. Strong, Director of Near Eastern Affairs, FRUS names index, not the document's own identification; Palmer not tagged) (`cal.1961-04-27.middle-east`).
+
+## FRUS 1961, the uncited documents of May 1-4 (`notes/frus-reading/1961-05-1.tsv`; patches `2026-12-22-frus-1961-05-1-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
+
+### Sources not reached
+- Telegrams 1659 and 1673 (Saigon, May 2), 1368 (Phnom Penh, May 4) and 1979 (Bangkok, May 5), and the Harriman-Nehru memorandum of May 5: not printed (`cal.1961-05-02.laos-5`, `cal.1961-05-04.laos-2`, `cal.1961-05-05.laos-2`).
+- The Chiefs' and service secretaries' memoranda attached to FRUS 1961-63, XXIV, doc. 75, and Lemnitzer's telegram 021215Z: not printed (`cal.1961-05-02.laos-7`, `-8`).
+- The minutes of the 482d NSC meeting (`cal.1961-05-02.laos-9`); USUN telegram 3069, May 9 (`cal.1961-05-09.middle-east`).
+- Harman's memorandum of Feb. 27, Tab A to FRUS 1961-63, XVII, doc. 39: not printed (`cal.1961-02-27.israel`).
+- The Ball-Bowles telephone conversation of May 2, FRUS 1961-63, X, doc. 191 n.3 (`cal.1961-05-02.cuba-8`).
+- *Pravda* of Apr. 28, 30 and May 1 and the Warsaw communique of Apr. 28: not read (`cal.1961-04-28.soviet-union`, `cal.1961-05-01.soviet-union`, `cal.1961-04-28.poland`).
+- The President's textile statement in the *Public Papers, 1961*: its day (`cal.1961-05-02.trade`).
+- Rusk's and Kennedy's appointment books, May 5 (`cal.1961-05.china`).
+- FRUS 1961-63, X, doc. 182 (the Apr. 27 "Plan for Cuba") and I, doc. 42 (the task-force drafts): not of this list.
+
+### To check
+- Kroll's visit to Khrushchev, Apr. 23 or 24: the German or Soviet record (`cal.1961-04-23.berlin-and-vienna`).
+- The *Times* correspondent who knew of the Gribble and Kirsch marriages (`cal.1961-05-02.soviet-union-culture`).
+- The full name of Jeanneny (`cal.1961-05-03.cuba-bay-of-pigs-4`).
