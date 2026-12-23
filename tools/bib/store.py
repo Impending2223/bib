@@ -312,6 +312,18 @@ def polity_canon():
         return None                         # the visibility pass say why
 
 
+def file_form(entries):
+    """Entries in memory form (a line apart from its cuts) as a section's file holds them. An entry whose cuts do not
+    fit its line (a merge's conflict, the line one side's and the cuts the other's) stays as it is, for `check`."""
+    out = []
+    for e in entries:
+        try:
+            out.append(normalize_entry(stored_form(e), marks=True))
+        except ValueError:
+            out.append(e)
+    return out
+
+
 def normalize_entry(e, marks=False, canon=False):
     """Coerce hand-edited values into the canonical shape and order. `marks`: the entry is in its stored form, on its
     way to the file, and a calendar line's cut marks stay in it (tools/bib/cuts.py, STYLE 5). A place tag or a `vis:`
@@ -586,13 +598,14 @@ class Series:
             raise DataError(f"{rel} changed on disk during this run and its loaded form is not known; not overwritten")
         base = [normalize_entry(e) for e in (pickle.loads(loaded[1]) or {}).get("entries") or []]
         theirs = [normalize_entry(e) for e in theirs_doc.get("entries") or []]
+        ours = [normalize_entry(dict(e)) for e in ours]      # all three in the form of memory, cuts apart
         merged = merge_entry_lists(base, ours, theirs, "disk")
         n = sum(any(c.get("from") == "disk" for c in e.get("conflict") or []) for e in merged)
         print(f"{rel}: changed on disk during this run; merged entry by entry, nothing overwritten"
               + (f" ({n} entries with a conflict: ./bib conflicts)" if n else ""), file=sys.stderr)
         sec.entries = merged
         self.invalidate()
-        return merged
+        return file_form(merged)
 
     def save_list_meta(self, lst):
         d = dict(lst.data)
