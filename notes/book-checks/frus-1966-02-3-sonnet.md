@@ -39,7 +39,7 @@ List made by going through each document and its footnotes against the entries.
 ## Leads (C32)
 
 - Documents named in the notes and not held: the witnesses with `read: false` (among them Komer to Johnson, Feb. 14; Embassy Bonn 2492; the Bethe Panel report of Feb. 28; Mann to Hooper; Faisal's letter and Johnson's reply, XXI doc. 262; FRUS XXIV doc. 310).
-- `cal.1966-02-21.france-2`: de Gaulle's press conference text (*American Foreign Policy: Current Documents, 1966*, 316-17, 381-83; *Discours et messages*, V, 6-23).
+- `cal.1966-02-21.france-7`: de Gaulle's press conference text (*American Foreign Policy: Current Documents, 1966*, 316-17, 381-83; *Discours et messages*, V, 6-23).
 - XIII doc. 132: the press release, *Department of State Bulletin*, Mar. 7, 1966, 368.
 - Identities not settled: the JUSMG chief in Spain, Gen. Wilson, General Prado, Bracken, Jones at Lima, Achmad, George of G/PM, Baker of EUR; Alan, a colleague Herz names.
 - X doc. 116 is listed under Feb. 17 but reports a meeting of Feb. 27, a Sunday: the date wants checking.
