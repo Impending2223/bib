@@ -89,3 +89,8 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1966-03-02 | Reuters (Paris) | leak | the French action against NATO | FRUS 1964-68, XIII, doc. 134 | frus-1966-03-1
 1966-03-03 | *New York Times*, Lelyveld (day not given; by Mar. 3) | article | the Congo's government and its outlook | FRUS 1964-68, XXIII, doc. 465 | frus-1966-03-1
 1966-04-01 | *New York Times* | story | Johnson reluctant to give one man Bundy's power; policy-making to shift back to State | FRUS 1964-68, XXXIII, doc. 164 | frus-1966-03-1
+1961-04-21 | *Izvestiya* | comment by "Observer" | Adenauer's Washington talks; the peace treaty can wait no longer | [[w.aapd-1961]], no. 124, 563 n.7 | aapd-1961-4
+1961-04-26 | *Frankfurter Allgemeine Zeitung* | news report | French troops leave the Federal Republic | [[w.aapd-1961]], no. 118, 539 n.6 | aapd-1961-4
+1961-04-27 | *Süddeutsche Zeitung* | news report | Tshombe's arrest | [[w.aapd-1961]], no. 138, 613 n.9 | aapd-1961-4
+1961-05-02 | *The Times* (London) | article | "NATO Under Fire From Inside" | [[w.aapd-1961]], no. 132, 588 n.9 | aapd-1961-4
+1961-05-17 | *Süddeutsche Zeitung* | news report | Hassouna's visit ends | [[w.aapd-1961]], no. 132, 586 n.2 | aapd-1961-4

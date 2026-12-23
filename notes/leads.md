@@ -3531,3 +3531,20 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - Undated in the editor's notes 4, 13, 15, 24, 28, 29, 36, 37: d'Astier a "progressive" journalist; Auburtin's works on de Gaulle; Perroux's standing; Dansette on the ORTF program committee; Levy-Solal the family's doctor; Charles-Roux at *Elle* and *Vogue* and with Druon on *Les Rois maudits*; Conte a former deputy and secretary of state.
 - Given names not in the volume: Dauge, Dlimi, Mondjo, Picquet, Tirant.
 - No thread yet for Denmark (`cal.1966-10-04.france`); Dahomey, Togo, Upper Volta, Chad, the Central African Republic, Senegal, Niger, Cameroon, Madagascar, Gabon and Congo (Brazzaville) wait under Africa.
+
+## Akten zur Auswärtigen Politik der Bundesrepublik Deutschland 1961, nos. 115-140 (aapd-1961-4, Sonnet and Haiku readers, merged Dec. 23, 2026)
+
+### Not held
+- Kroll, *Lebenserinnerungen*, 483-87, and *Chruschtschows Westpolitik*, III, 135-51 (the Gagra talk; [[w.aapd-1961]], no. 124, 562 n.3).
+- Grewe, *Rückblenden*, 464-68, and FRUS 1961-63, XIV, doc. 18 (no. 134, 593 n.2).
+- FRUS 1961-63, XIV, doc. 23; Microfiche Supplement, docs. 1 and 64; DDF 1961, I, 531-35, 578-80, 592-95 (the three powers' planning and the Oslo talk; no. 137, 607 n.2, 608 n.5).
+- DzD IV/6, 550 (Khrushchev to Lippmann; no. 139, 617 n.5).
+- *The Times*, May 2, 1961, 13, "NATO Under Fire From Inside" (no. 132, 588 n.9).
+- Carstens's minute StS 22/61 of Apr. 20 and Ritter's note of May 3 (no. 127, 574 nn.2-3); Grewe's telegrams 991 (May 2) and 1105 (May 17) (no. 137, 607 n.3); Brentano's Drahtbericht 64 from Oslo (no. 139, 617 n.4). Known from the edition's notes only.
+
+### For a later run
+- The day of the American-Soviet agreement to resume the Ten-Nation Committee on July 30 (no. 140, 623 n.7; Dok. 83, n.16): the disarmament entries of Mar. 30 may take it.
+- [[w.aapd-1961]], nos. 141-142 (the sessions of May 9 at Oslo; no. 140, 630 n.33).
+- [[w.aapd-1961]], no. 126 (Jansen on Portugal, Apr. 28): only its note 20 is told (`cal.1961-05-03.west-germany`).
+- [[w.aapd-1961]], no. 133 (Duckwitz against aid to Israel): only its notes 14-15 are told (`cal.1961-05-06.west-germany`, `cal.1961-05-23.west-germany`).
+- *Auswärtiger Ausschuß 1957-1961*, 1197-1201 (the secret sitting of Apr. 27; no. 124, 565 n.15): check the card before citing.
