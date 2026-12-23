@@ -2915,3 +2915,17 @@ Not found in the calendar; each from memory, to be found in a source before it i
 ### Persons
 
 - Names not identified: 埃瓦德 (NASA Lewis; the second reader gives Ewald), 安赫利尼 (Buenos Aires police), 克伦普 and 奥巴克 (doctors), 德腊雅特 (Jakarta), 门胁 (Ambassador Kadowaki, given name).
+
+## *Cankao xiaoxi*, Feb. 4 and 5, 1960 (patches `2026-12-23-ckxx-1960-02-04-sonnet` and `-haiku`; merged Dec. 23, 2026)
+
+### Sources not reached
+
+- The Public Papers, 1960-61, 144 (Feb. 3): check the news conference parts told from UPI ([[cal.1960-02-03.testing-npt]], [[cal.1960-02-03.berlin-and-vienna-3]]).
+- The originals of the articles told from the paper's translation: Lippmann (Jan. 29), Harsch (Jan. 27), Legum (*Observer*, Jan. 3), the *Canadian Tribune* (Jan. 25), *Atlantic* (Feb.), *New York Times* (Feb. 1), *Newsweek* (Feb. 1), Bratislava *Pravda* (Jan. 31).
+- The Nehru interview in the *Neue Ruhr Zeitung* ([[cal.1960-02-02.south-asia-11]]).
+- The final Kerala count and the Communist vote after Feb. 3.
+- The issue of *Missiles and Rockets* with Medaris's article ([[cal.1960-01-30.space]]).
+
+### Names and titles to find
+
+- 塞佩罗 (with Castro at the Havana exhibition); 仲 (Kyodo, Washington); 冈孝 (*Christian Science Monitor*, taken as Takashi Oka); 马利克 (*L'Opinion*); 路茨·沈贝伯 (*Neues Deutschland*); the Burmese papers 新光报 and 公正报; the Kathmandu 祖国报; 新印度时报; the weekly 新政治.
