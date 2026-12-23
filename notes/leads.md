@@ -3706,4 +3706,19 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - Whether *Pravda* printed the Murmansk and Arkhangelsk speeches of July 1962 and the Apr. 12, 1961 resolution.
 - cal.1962-11-27.soviet-union-culture: Romm's explanation to the Central Committee, RGANI, f. 5, op. 55, d. 51, ll. 10-21, not held.
 - cal.1962-12-01.soviet-union-leadership: the Manège visit in [[w.gerchuk-krovoizliyanie-v-moskh-ili]], not read.
-- Ukraine and Belorussia zonal conferences of 1961-62 (II, 775): the comment's Minsk conference of Belorussian farm workers has no day; to check against dva-2e's entries.
+- Ukraine and Belorussia zonal conferences of 1961-62 (II, 775): the Minsk conference of Byelorussian farm workers (cal.1961.soviet-union-agriculture) has no day; RGANI, f. 52, op. 1, dd. 325 ff., or the Minsk press.
+
+## Dva tsveta vremeni, vol. II, pp. 576-757 (dva-2d, 2e, 2f, Sonnet readers, merged Dec. 23, 2026)
+
+### The Soviet Union
+
+- cal.1961-05.soviet-union-culture: comment 97 (II, 774) has Kerbel's Marx monument unveiled in May 1961; from memory, unchecked: October 1961. Look in Pravda or Keesing's.
+- cal.1962-12-17.soviet-union-culture-5: whether the Leger exhibition opened at the Pushkin Museum on Dec. 29, 1962 (Sovetskaya kultura or Pravda, Dec. 30).
+- cal.1963-02-18.soviet-union-culture: the meeting for which the February 1963 drafts were dictated, its day and what Khrushchev delivered (from memory, unchecked: Mar. 7-8, 1963). Look in Pravda and this volume's notes.
+- Apparat TsK KPSS i kul'tura, 1958-1964 (Moscow, 2005), 587, on Yevtushenko abroad (cal.1963-01-08.soviet-union-culture): not held.
+- cal.1962-08-23.soviet-union-leadership: Prezidium TsK KPSS, I, 259, cited by the editors and not read.
+- cal.1962-07-24.soviet-union-leadership: the printing in Istochnik, 2003, no. 6, 139-47, not read.
+- cal.1963-07-18.soviet-union-leadership-2: RGANI, f. 52, op. 1, d. 346, ll. 167-75, the letter on the 1964-65 and 1966-70 plans (II, 777 n.20), not held.
+- cal.1964-03-27.soviet-union-agriculture: RGANI, f. 52, op. 1, d. 362, ll. 134-35, the draft on liquid fertilizers (II, 777 n.24), not held.
+- The reference comparing the Japanese and Dutch urea plants, attached to the note of Sept. 22, 1964, and not in the file (II, 746).
+

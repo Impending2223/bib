@@ -31,8 +31,8 @@ The list was made by going through the page images and text of pp. 514-576 and n
 | 560 | 1918 | Deineka's decorations for the first anniversary of Soviet power; the established painters who refused | C3 |
 | 772 (n.75) | 1959 | The new party history under Ponomaryov | C3 |
 | 772 (n.77) | 1922-41 | The newspaper and journal *Bezbozhnik* | C3 |
-| 771 (n.68) | 1961-10-17 | The Twenty-second Congress, its programme and de-Stalinization: already in the tree (cal.1961-10-17.berlin-and-vienna, cal.1961-10-31.soviet-union) | already in the tree |
-| 772 (n.78) | 1962-11 | Mikoyan's mission to Cuba and return: already in the tree (cal.1962-11.cuba) | already in the tree |
+| 771 (n.68) | 1961-10-17 | The Twenty-second Congress, its programme and de-Stalinization: told in cal.1961-10-17.berlin-and-vienna and cal.1961-10-31.soviet-union, where the second merger cited it and added comment 68's particulars | already entered |
+| 772 (n.78) | 1962-11 | Mikoyan's mission to Cuba and return: told in cal.1962-11.cuba, where the second merger cited it | already entered |
 
 ## Leads
 

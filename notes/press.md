@@ -109,3 +109,6 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1961-09-19 | *Literaturnaya gazeta* | poem, Yevtushenko, "Babi Yar" | first printing | [[w.khrushchev-dva-tsveta-vremeni]], II, 772 n.71 | dva-2c
 1962-12-02 | *Pravda* | article, "The high calling of Soviet art" | the leaders at the Manège exhibition; the abstractionists criticized | [[w.khrushchev-dva-tsveta-vremeni]], II, 772 n.72 | dva-2c
 1962-12-17 | *Literaturnaya gazeta* | article, Antokolsky, "Fathers and Sons" | the young writers and their elders | [[w.khrushchev-dva-tsveta-vremeni]], II, 772 n.73 | dva-2c
+1962-12-17 | *Pravda* | article, Muradeli | on music; Khrushchev agrees with it | [[w.khrushchev-dva-tsveta-vremeni]], II, 597-98 | dva-2d
+1963-03-28 | *Pravda* | article | a Hungarian herbicide; Khrushchev wants the method studied | [[w.khrushchev-dva-tsveta-vremeni]], II, 720 | dva-2f
+

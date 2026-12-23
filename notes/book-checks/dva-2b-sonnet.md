@@ -28,7 +28,7 @@ The list was made by the page check: each page set beside its lines, and what no
 
 | page | date | unit | ground |
 |---|---|---|---|
-| 386, top | undated here | the end of VI, doc. 18 | outside the assigned documents, 19–31, and waits for a Sonnet reader |
+| 385–86 | 1958-09-04 | the end of VI, doc. 18, remarks at the commission on school reform: boarding schools, gifted children, parents' money, material due Oct. 15 (read by the second merger) | outside the span (C3) |
 | 394, 396, 403, 408 footnotes | 1959 | the cuts the editors name: the meeting with Eleanor Roosevelt, Nixon's visit, the harvest by regions | no text printed; the two 1959 matters outside the span (C3) |
 | 399, 403, 425 | 1956, 1910–11 | visit to Eden with Bulganin; the beggar's story read in youth | outside the span (C3); the story's use in 1964 is entered |
 | 436–38 | 1948–57 | the editors' survey of Khrushchev and the intelligentsia | outside the span (C3) |
