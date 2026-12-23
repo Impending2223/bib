@@ -4306,3 +4306,28 @@ Undated in the book, for another source:
 09-2's cite and Check on `cal.1966-09-09.somalia` went into frus-1966-09-4, which adds that entry.
 
 Merger (frus-1966-09-5): the two XIV, doc. 174 cites on `cal.1966-09-22.space` and `cal.1966-09-24.vietnam-diplomacy` moved into the frus-1966-09-5 patch, which adds those entries; their ops taken out of this patch.
+
+## FRUS documents of Sept. 17-20, 1966 (frus-1966-09-4, Dec. 23, 2026)
+
+### Records cited by FRUS and not read
+Registered in sources/witnesses/ (from frus-1966-09-4).
+
+### Entries to look to
+- XXXIII, doc. 253 n.3: Johnson's letter to Raborn is FRUS 1964-68, XXXIII, doc. 233; its date and substance belong to the run that reads that document.
+- XV, doc. 168 n.2: McGhee, At the Creation of a New Germany, 188-89, on the background of Erhard's visit; not read.
+- IV, doc. 237 n.1: Herring, Secret Diplomacy of the Vietnam War, 253-54, prints part of the telegram; not compared.
+- IV, doc. 236: State 27973 and 23182 are cited as references; 27973 is not read.
+- XVI, doc. 239: the memorandum of the Sept. 17 talk was not found.
+- XXVII, doc. 322: the Sept. 17 meeting on Thai aid, 4:35-6:45 p.m., has no record beyond the appointment book.
+- NIE 86.2-66 (Apr. 28, 1966) is in the tree (cal.1966-04-28.latin-america-dominican-republic-2); linked from the SNIE's entry.
+
+## FRUS documents of Sept. 15-16, 1966 (frus-1966-09-3, Dec. 23, 2026)
+
+### Records to read
+- Department of State Bulletin, Oct. 3, 1966, 480: Rusk's answer of Sept. 16 on Marcos's forum (cal.1966-09-16.philippines-2); Oct. 10, 1966, 531-534, the communiqué (cal.1966-09-15.philippines-7).
+- Fall, "Master of the Red Jab", *Saturday Evening Post*, Nov. 24, 1962, 18-21: the article's text and the date of the interviews (cal.1962-11-24.vietnam-hanoi).
+- FRUS 1961-63, XXIII, docs. 364-366: the Jan. 16, 1962 talk of Rusk and Sison and what follows are units not told (cal.1962-01-21.philippines was dated from them).
+- FRUS 1964-68, XXXIII, doc. 343 (Mar. 11, 1965): the Charter amendments to go to the Senate (cal.1965.united-nations-2).
+
+### Sources not reached
+- The reporting Rostow answers on Sept. 16, of the Philippine aid as a "pay off" (cal.1966-09-16.philippines-3), and the reports of the Marcos talks Johnson disliked: the papers of Sept. 16.

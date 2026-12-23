@@ -132,3 +132,7 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1966-06-14 | *Die Welt* | lead article | "McNamara's heavy hand" | FRUS 1964-68, XV, doc. 153, para. 5 (headline only) | frus-1966-06-3
 1966-09-01 | Hearst papers (Kingsbury Smith) | interview, expected | McGhee is told Smith is to report an interview in which Adenauer spoke of Erhard in like terms | FRUS 1964-68, XV, doc. 166, Comment (not read) | frus-1966-09-1
 1966-09-04 | Radio Sanaa and the Yemeni newspapers | broadcasts and articles | attacks on the United States | FRUS 1964-68, XXI, doc. 408 | frus-1966-09-1
+1966-06-06 | *Liberation Army Daily* (Jiefangjun bao) | article | Chiang Kai-shek will return if the Cultural Revolution fails | FRUS 1964-68, XXX, doc. 186 (article not read) | frus-1966-09-4
+1966-09 | (American reporter, not named) | interview with Chiang Ching-kuo | now is the time to return to the mainland | FRUS 1964-68, XXX, doc. 186 (not read) | frus-1966-09-4
+1966-09 | *Pravda* | Gronouski's interview reprinted | on Peking's opening statement in the Warsaw talks | FRUS 1964-68, XXX, doc. 187 (not read) | frus-1966-09-4
+1962-11-24 | *Saturday Evening Post* | article, pp. 18-21 | Fall, "Master of the Red Jab": Hanoi's leaders on a long, inconclusive war | FRUS 1964-68, IV, doc. 232, para. 5 and n.3 (article not read) | frus-1966-09-3
