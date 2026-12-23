@@ -2615,3 +2615,13 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - The Encyclopedia of Alabama's claim of a federal threat to move Marshall: no official record seen.
 - The date of Johnson's directive behind `cal.1963-06-18.civil-rights-the-executive`.
 - Cummings's later founding of the Huntsville-Madison County Community Action Committee (Dunar and Waring, 131 n.19; year not given).
+
+### FRUS 1961–63 documents of Apr. 12–15, 1961 (patches `2026-12-22-frus-1961-04-3-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
+
+- FRUS 1961–63, XXV, doc. 387: the Soviet statement, made "on one occasion", that space meteorology is a welcome field: find the Soviet or State record and its day; `cal.1961-04-13.space-3`.
+- FRUS 1961–63, X–XII supp., doc. 24: the days the Cuban Embassy documents were found in Peru and El Salvador; `cal.1961-04-13.latin-america-2`.
+- FRUS 1961–63, XIV, doc. 17 n.1: the Scope Paper for the Adenauer meeting, *Declassified Documents*, 1978, 403B; `cal.1961-04-13.berlin-and-vienna-2`.
+- FRUS 1961–63, XIV, doc. 19: Kroll, *Lebenserinnerungen eines Botschafters*, 483–489 ([[w.hans-lebenserinnerungen-eines-botschafters]]), for the days of the Crimea visit and Khrushchev's words; `cal.1961-04-23.berlin-and-vienna`.
+- FRUS 1961–63, XIV, doc. 18: [[w.grewe-ruckblenden-1951-1976]], 461–470, on the Washington visit of Apr. 12–13.
+- FRUS 1961–63, XIV, docs. 16 and 17 n.2; XIII, docs. 4 and 97: Acheson's talk with Adenauer at Bonn (Apr. 9) and the Apr. 12 conference at the State Department, not read in this run.
+- FRUS 1961–63, XIV, doc. 98 n.4: memorandum of discussion on NATO and development aid, Apr. 12, Central Files 033.62A11/4-1261: not read.
