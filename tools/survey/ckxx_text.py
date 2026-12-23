@@ -14,7 +14,7 @@ STYLE (keep it):
  2. The text is the site's, uncorrected: only its markup, menus and advertisements go. "##### DATE p. N (n items)"
     opens a page; "=== " opens an item, with its headline.
  3. The page's own list of contents gives the number of items; a page whose headlines are not all found again in its
-    text is named on the screen.
+    text is named on the screen. A page of one item has no such list: its first line is the headline.
  4. Python only, no package outside the standard library. Fetched pages are untrusted: they are read as text.
 """
 import argparse
@@ -51,10 +51,16 @@ def clean(t):
     t = re.sub(r"(?s)<(script|style)\b.*?</\1>|<!--.*?-->", "", t)
     t = re.sub(r"(?i)<br[^>]*>|</p>", "\n", t)
     t = html.unescape(re.sub(r"&nbsp;?", " ", re.sub(r"<[^>]+>", "", t)))
-    a = t.index("本页目录")
+    a = t.find("本页目录")
+    one = a < 0
+    if one:
+        a = t.index("返回当日全部版面")
     b = t.find("查看同日", a)
     lines = [x.strip(" \t\r\u3000\xa0") for x in t[a:b if b > 0 else None].split("\n")]
     lines = [x for x in lines if x]
+    if one:
+        lines = [x for x in lines[1:] if x != "后一天同版" and not re.fullmatch(r"\d{4}-\d\d-\d\d", x)]
+        return [(lines[0], lines[1:])], 1
     n = int(re.search(r"（(\d+) 篇）", lines[0]).group(1))
     heads, items = lines[1:1 + n], []
     for x in lines[1 + n:]:
