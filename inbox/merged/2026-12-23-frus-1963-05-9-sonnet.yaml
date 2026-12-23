@@ -1,5 +1,5 @@
 patch: frus-1963-05-9-sonnet
-by: frus-1963-05-9 (Sonnet reader), Dec. 23, 2026
+by: frus-1963-05-9 (Sonnet reader), Dec. 23, 2026; lines divided and pointers mended by the merger, Dec. 23, 2026
 ops:
 - add:
     entry:
@@ -33,7 +33,7 @@ ops:
       thread: vietnam-saigon
       place: saigon
       c: Saigon. Five hundred bonzes squat in the central city and move out on their own. Bonzes fast in the pagodas, to 2 p.m. June 1.
-      n: 'Trueheart to State, May 31, [FRUS 1961–63, III, doc. 140](https://history.state.gov/historicaldocuments/frus1961-63v03/d140) (the government "yesterday" unlikely to have permitted 500 bonzes to squat indefinitely in central Saigon had they not decided to move on; "Bonzes continuing their fast in pagodas until 1400 tomorrow"). Names: none. Check: the day the fast began.'
+      n: 'Trueheart to State, May 31, [FRUS 1961–63, III, doc. 140](https://history.state.gov/historicaldocuments/frus1961-63v03/d140) (the government "yesterday" unlikely to have permitted 500 bonzes to squat indefinitely in central Saigon had they not decided to move on; "Bonzes continuing their fast in pagodas until 1400 tomorrow"). Check: the day the fast began.'
       tags:
       - a:polity:rvn
       - ok:fields-time
@@ -76,11 +76,24 @@ ops:
       place: saigon
       follows:
       - cal.1963-05-30.vietnam-saigon
-      c: 'Trueheart: no demonstrations last evening or today; Huế, Đà Nẵng and Mỹ Tho quiet. Feeling runs deep among Buddhists; the problem goes well beyond religious freedom, other groups using it as a label and facade to oppose Diệm; the Buddhists have no recognized hierarchy. This complicates the government''s problem and U.S. advice. Those using the agitation will keep the pot boiling if they can. The government is unlikely to back off its stand on responsibility for the Huế incident, and it may be too late for concessions; the May 29 communiqué has had no effect on militants. Dangers: civil servants'' morale; a cleavage in the largely Buddhist army; clashes with police if militancy grows and demonstrations last. The Viet Cong have not overtly exploited it but surely have plans and capability to.'
-      n: 'Trueheart to State, [FRUS 1961–63, III, doc. 140](https://history.state.gov/historicaldocuments/frus1961-63v03/d140) (7 p.m.; both sides restrained to date). Made public: FRUS 1961–63, III (1991). See [[cal.1963-05-29.vietnam-saigon]]. Names: Trueheart, Diệm.'
+      c: 'Trueheart: no demonstrations last evening or today; Huế, Đà Nẵng and Mỹ Tho quiet. Feeling runs deep among Buddhists; the problem goes well beyond religious freedom, other groups using it as a label and facade to oppose Diệm; the Buddhists have no recognized hierarchy. This complicates the government''s problem and U.S. advice.'
+      n: 'Trueheart to State, [FRUS 1961–63, III, doc. 140](https://history.state.gov/historicaldocuments/frus1961-63v03/d140) (7 p.m.). Made public: FRUS 1961–63, III (1991). See [[cal.1963-05-29.vietnam-saigon]]. Names: Trueheart, Diệm.'
       tags:
       - name:trueheart-william-c
       - name:ngo-dinh-diem
+- add:
+    entry:
+      id: cal.1963-05-31.vietnam-saigon-3
+      when: May 31
+      date: '1963-05-31'
+      time: 1963-05-31T11:00Z
+      time_zone: Asia/Ho_Chi_Minh
+      thread: vietnam-saigon
+      place: saigon
+      c: 'Trueheart: those using the agitation will keep the pot boiling if they can. The government is unlikely to back off its stand on responsibility for the Huế incident, and it may be too late for concessions; the May 29 communiqué has had no effect on militants. Dangers: civil servants'' morale; a cleavage in the largely Buddhist army; clashes with police if militancy grows and demonstrations last. The Viet Cong have not overtly exploited it but surely have plans and capability to.'
+      n: 'Trueheart to State, [FRUS 1961–63, III, doc. 140](https://history.state.gov/historicaldocuments/frus1961-63v03/d140) (7 p.m.; both sides restrained to date). Made public: FRUS 1961–63, III (1991). See [[cal.1963-05-29.vietnam-saigon]]; [[cal.1963-05-31.vietnam-saigon]]. Names: Trueheart.'
+      tags:
+      - name:trueheart-william-c
 - add:
     entry:
       id: cal.1963-05-31.vietnam-saigon-2
@@ -339,7 +352,7 @@ ops:
       place: helsinki
       follows:
       - cal.1963-05-29.finland
-      c: 'Rowan, without instructions, asks Max Jakobson, chief of the Foreign Office''s political section, the timing and purpose of Kekkonen''s speech: part of the Finnish press stresses that it came after Khrushchev''s Balkan proposal and the Ottawa NATO meeting. Jakobson: unrelated to Khrushchev; Kekkonen had long meant to speak, decided in Yugoslavia to do it soon, and, with Nilsson''s Soviet visit showing no test-ban agreement in sight, did; he waited past Ottawa so as not to seem to sway Denmark and Norway, knowing "some might think speech indicated collusion with Russians," and expecting "no tangible results." Most sensitive: Finland will never hold anyone''s nuclear weapons, advance notice to the Russians lest the MLF or a new Berlin crisis bring a demand.'
+      c: 'Rowan, without instructions, asks Max Jakobson, chief of the Foreign Office''s political section, the timing and purpose of Kekkonen''s speech: part of the Finnish press stresses that it came after Khrushchev''s Balkan proposal and the Ottawa NATO meeting. Jakobson: unrelated to Khrushchev; Kekkonen had long meant to speak, decided in Yugoslavia to do it soon, and, with Nilsson''s Soviet visit showing no test-ban agreement in sight, did; he waited past Ottawa so as not to seem to sway Denmark and Norway, knowing "some might think speech indicated collusion with Russians," and expecting "no tangible results."'
       n: 'Rowan to State, [FRUS 1961–63, XVI, doc. 241](https://history.state.gov/historicaldocuments/frus1961-63v16/d241) (the source to be protected). Made public: FRUS 1961–63, XVI (1994). See [[cal.1963-05-29.finland]]. Names: Rowan, Jakobson, Kekkonen, Khrushchev, Nilsson.'
       tags:
       - name:rowan-carl-t
@@ -347,6 +360,20 @@ ops:
       - name:khrushchev-nikita-s
       - name:max-jakobson
       - name:nilsson-torsten
+- add:
+    entry:
+      id: cal.1963-05-30.finland-3
+      when: May 30
+      date: '1963-05-30'
+      thread: finland
+      also:
+      - testing
+      place: helsinki
+      c: 'Jakobson, on the point he marks very sensitive: Kekkonen means to make clear that Finland will never hold any power''s nuclear weapons, foreseeing that the MLF or a new Berlin crisis might bring a Soviet demand to station them on Finnish soil; the speech gives the Russians "advance notice."'
+      n: 'Rowan to State, [FRUS 1961–63, XVI, doc. 241](https://history.state.gov/historicaldocuments/frus1961-63v16/d241) (the source to be protected). Made public: FRUS 1961–63, XVI (1994). See [[cal.1963-05-29.finland]]; [[cal.1963-05-30.finland]]. Names: Jakobson, Kekkonen.'
+      tags:
+      - name:max-jakobson
+      - name:kekkonen-urho
 - add:
     entry:
       id: cal.1963-05-30.finland-2
@@ -530,7 +557,7 @@ ops:
       follows:
       - cal.1963-11-14.latin-america-peru
       c: Peru and the International Petroleum Company hold preliminary talks and decide on more formal negotiations after Peru's municipal elections of Dec. 15.
-      n: '[FRUS 1961–63, XII, doc. 432](https://history.state.gov/historicaldocuments/frus1961-63v12/d432). Made public: FRUS 1961–63, XII (1996). To check: State to Lima, telegram 451, Dec. 6, 1963 (cited by FRUS 1961–63, XII, doc. 432). See [[cal.1963-11-14.latin-america-peru]]. Names: none. Check: the place, New York as arranged; that they took place there.'
+      n: '[FRUS 1961–63, XII, doc. 432](https://history.state.gov/historicaldocuments/frus1961-63v12/d432). Made public: FRUS 1961–63, XII (1996). To check: State to Lima, telegram 451, Dec. 6, 1963 (cited by FRUS 1961–63, XII, doc. 432). See [[cal.1963-11-14.latin-america-peru]]. Check: the place, New York as arranged; that they took place there.'
 - add:
     entry:
       id: cal.1963-04-23.middle-east-2
@@ -541,7 +568,7 @@ ops:
       - britain
       place: london
       c: 'The British position at the Gulf talks: Kuwait is the focus, the costly Arabian deployment geared to its 1961 defence agreement (Bahrain the spearhead, Aden the logistic and command post); the commitment from Kuwait to Aden is indivisible. Iraq is still the main threat to Kuwait, a Nasser-led unity movement more insidious; a pro-Nasser revolt in Jordan would be felt. Great-power or UN guarantee and an Iraqi-Saudi pact rejected; a Gulf federation favored, not imposed, some small states perhaps going to Abu Dhabi; even without Kuwait a military commitment would probably still pay, despite its political costs in Arab relations and at home.'
-      n: '[FRUS 1961–63, XVIII, doc. 259](https://history.state.gov/historicaldocuments/frus1961-63v18/d259). Made public: FRUS 1961–63, XVIII (1995). See cal.1963-04.middle-east-3 (the talks). Names: Nasser.'
+      n: '[FRUS 1961–63, XVIII, doc. 259](https://history.state.gov/historicaldocuments/frus1961-63v18/d259). Made public: FRUS 1961–63, XVIII (1995). Names: Nasser.'
       tags:
       - name:nasser-gamal-abdel
 - add:
@@ -570,7 +597,7 @@ ops:
       follows:
       - cal.1963-04-23.middle-east-2
       c: 'The Embassy in London: the talks, producing nothing startlingly new, have given the British a greater sense of security about American intentions in the Gulf; expect them to cite the talks for some time for coordinated Gulf policy.'
-      n: 'Wagner for the Ambassador, [FRUS 1961–63, XVIII, doc. 259](https://history.state.gov/historicaldocuments/frus1961-63v18/d259) (drafted by Eilts, approved by Courtney). Made public: FRUS 1961–63, XVIII (1995). See [[cal.1963-04-23.middle-east-2]]; cal.1963-04.middle-east-3 (the talks). Names: Wagner, Eilts.'
+      n: 'Wagner for the Ambassador, [FRUS 1961–63, XVIII, doc. 259](https://history.state.gov/historicaldocuments/frus1961-63v18/d259) (drafted by Eilts, approved by Courtney). Made public: FRUS 1961–63, XVIII (1995). See [[cal.1963-04-23.middle-east-2]]. Names: Wagner, Eilts.'
       tags:
       - name:eilts-hermann-f
       - name:joseph-j-wagner
@@ -687,16 +714,28 @@ ops:
       thread: congo
       place: washington
       part_of: cal.1963-05-31.congo
-      c: 'Kennedy asks of the Greene Plan. Williams: a UN umbrella will not come; talks with the Belgians, ready to move; the U.S. would supply equipment; Col. Gall says the Army wants maintenance training, has no bilateral agreement or firm needs, and timing turns on production and money. Five states asked (Italy, Belgium, Norway, Israel, Canada), only Belgium firm, Israel willing, its parachute training not yet begun. Kennedy: retraining a matter of years; Harold Johnson has military aid. Mobutu, who counts 22 officers trained in Belgium in maintenance, plans three years; he does not think Tshombe will make trouble, expects Belgians and troops to agree and no trouble when the UN leaves: "If you give me equipment, I''ll be ready." Kennedy: talk is not enough, but the UN must not be undercut; he will look into it, Spaak will help.'
-      n: '[FRUS 1961–63, XX, doc. 423](https://history.state.gov/historicaldocuments/frus1961-63v20/d423) (n.3, General Johnson). Made public: FRUS 1961–63, XX (1994). Names: Kennedy, Williams, Gall, Mobutu, Tshombe, Spaak, Harold Johnson.'
+      c: 'Kennedy asks of the Greene Plan. Williams: a UN umbrella will not come; talks with the Belgians, ready to move; the U.S. would supply equipment; Col. Gall says the Army wants maintenance training, has no bilateral agreement or firm needs, and timing turns on production and money. Five states asked (Italy, Belgium, Norway, Israel, Canada), only Belgium firm, Israel willing, its parachute training not yet begun. Kennedy: retraining a matter of years; Harold Johnson has military aid.'
+      n: '[FRUS 1961–63, XX, doc. 423](https://history.state.gov/historicaldocuments/frus1961-63v20/d423) (n.3, General Johnson). Made public: FRUS 1961–63, XX (1994). Names: Kennedy, Williams, Gall, Harold Johnson.'
       tags:
       - name:kennedy-john-f
       - name:williams-g-mennen
+      - name:william-o-gall
+      - name:johnson-harold-k
+- add:
+    entry:
+      id: cal.1963-05-31.congo-4
+      when: May 31
+      date: '1963-05-31'
+      thread: congo
+      place: washington
+      part_of: cal.1963-05-31.congo
+      c: 'Mobutu, who counts 22 officers trained in Belgium in maintenance, plans three years; he does not think Tshombe will make trouble, expects Belgians and troops to agree and no trouble when the UN leaves: "If you give me equipment, I''ll be ready." Kennedy: talk is not enough, but the UN must not be undercut; he will look into it, Spaak will help.'
+      n: '[FRUS 1961–63, XX, doc. 423](https://history.state.gov/historicaldocuments/frus1961-63v20/d423). Made public: FRUS 1961–63, XX (1994). See [[cal.1963-05-31.congo-2]]. Names: Mobutu, Tshombe, Kennedy, Spaak.'
+      tags:
       - name:mobutu-joseph-d
       - name:tshombe-moise
+      - name:kennedy-john-f
       - name:spaak-paul-henri
-      - name:johnson-harold-k
-      - name:william-o-gall
 - add:
     entry:
       id: cal.1963-05-31.congo-3
@@ -833,8 +872,23 @@ ops:
       also:
       - foreign-aid
       place: washington
-      c: 'Komer to Kennedy: condition Berger to deep cuts in Korean military aid. A slashed aid bill, or even none, would force reprogramming for India; Korea''s $200 million for FY 1964 is the logical source. The investment exceeds the interest: over $5 billion since the Korean War, another billion planned in five years; the South cannot meet even the local costs of its oversized army. A force cut from 19 to 12 divisions might free $50 million a year; perhaps more on development, less on the military; the economy has not been got moving. A cut is delicate, but there is a case for squeezing the ROK military on political grounds; Korea remains "our most expensive military satellite." Berger, State and Defense reportedly agree on a modest cut over two years, saving little. "Is it worth as much as it costs?"'
+      c: 'Komer to Kennedy: condition Berger to deep cuts in Korean military aid. A slashed aid bill, or even none, would force reprogramming for India; Korea''s $200 million for FY 1964 is the logical source. The investment exceeds the interest: over $5 billion since the Korean War, another billion planned in five years; the South cannot meet even the local costs of its oversized army.'
       n: 'Komer to Kennedy, [FRUS 1961–63, XXII, doc. 306](https://history.state.gov/historicaldocuments/frus1961-63v22/d306) (supporting assistance $90 million in FY 1963, perhaps $400 million planned FY 1964–68). Made public: FRUS 1961–63, XXII (1996). Names: Komer, Kennedy, Berger.'
+      tags:
+      - name:komer-robert-w
+      - name:kennedy-john-f
+      - name:berger-samuel-d
+- add:
+    entry:
+      id: cal.1963-05-31.korea-5
+      when: May 31
+      date: '1963-05-31'
+      thread: korea
+      also:
+      - foreign-aid
+      place: washington
+      c: 'Komer to Kennedy: a force cut from 19 to 12 divisions might free $50 million a year; perhaps more on development, less on the military; the economy has not been got moving. A cut is delicate, but there is a case for squeezing the ROK military on political grounds; Korea remains "our most expensive military satellite." Berger, State and Defense reportedly agree on a modest cut over two years, saving little. "Is it worth as much as it costs?"'
+      n: 'Komer to Kennedy, [FRUS 1961–63, XXII, doc. 306](https://history.state.gov/historicaldocuments/frus1961-63v22/d306). Made public: FRUS 1961–63, XXII (1996). See [[cal.1963-05-31.korea-3]]. Names: Komer, Kennedy, Berger.'
       tags:
       - name:komer-robert-w
       - name:kennedy-john-f
@@ -866,8 +920,22 @@ ops:
       - economy
       - france
       place: paris
-      c: 'Paris. Ball, meeting the ambassadors to Europe, on the balance of payments: natural forces (European inflation, slower growth) may bring equilibrium in four or five years, but the U.S. must look hard at easing the burden of its forces in Europe and be very firm on it within a year or two, the French force de frappe and submarines complicating it. Redeployment, if at all, without loss of combat effectiveness or undue political trouble, perhaps in logistic support; European help could make cuts needless. A cut must be argued convincingly in NATO as no loss of combat capability; should governments be consulted? He thinks European use of the U.S. capital market not discussed (Brown says it has been) and asks what European help could be expected for forces around the world.'
+      c: 'Paris. Ball, meeting the ambassadors to Europe, on the balance of payments: natural forces (European inflation, slower growth) may bring equilibrium in four or five years, but the U.S. must look hard at easing the burden of its forces in Europe and be very firm on it within a year or two, the French force de frappe and submarines complicating it. Redeployment, if at all, without loss of combat effectiveness or undue political trouble, perhaps in logistic support; European help could make cuts needless.'
       n: 'Minutes, Embassy Paris, [FRUS 1961–63, VII–IX, microfiche supp., doc. 360](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d360) (the record not cleared by Ball; circulated Sept. 3 by Read). Made public: FRUS 1961–63, VII–IX, microfiche supplement (1997). Names: Ball. Check: the hour.'
+      tags:
+      - name:ball-george-w
+- add:
+    entry:
+      id: cal.1963-05-31.europe-and-the-alliance-6
+      when: May 31
+      date: '1963-05-31'
+      thread: europe-and-the-alliance
+      also:
+      - economy
+      - france
+      place: paris
+      c: 'Ball: a cut must be argued convincingly in NATO as no loss of combat capability; should governments be consulted? He thinks European use of the U.S. capital market not discussed (Brown says it has been) and asks what European help could be expected for forces around the world.'
+      n: 'Minutes, Embassy Paris, [FRUS 1961–63, VII–IX, microfiche supp., doc. 360](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d360) (the record not cleared by Ball; circulated Sept. 3 by Read). Made public: FRUS 1961–63, VII–IX, microfiche supplement (1997). See [[cal.1963-05-31.europe-and-the-alliance]]. Names: Ball. Check: the hour.'
       tags:
       - name:ball-george-w
 - add:
@@ -899,11 +967,25 @@ ops:
       - west-germany
       place: paris
       part_of: cal.1963-05-31.europe-and-the-alliance
-      c: 'On cutting U.S. troops: Bohlen says the French have not pressed for U.S. disengagement, de Gaulle''s remarks being long-term; after the Jupiters left Italy and Turkey a cut would look like a deal with the Russians, would hurt French employment at closed bases and needs ample preparation, best told de Gaulle directly. He calls the early-1950s pledge of six divisions a mistake and would return to the treaty commitment. McGhee: German cuts extremely sensitive, slow, prepared; offsets make savings illusory, and cutting the American division slice while urging the Germans to raise theirs would be awkward. Cronk: German payments barely balance, the outlook not good but thought controllable. Fessenden: no cut politically feasible with 20 Soviet divisions in East Germany.'
-      n: '[FRUS 1961–63, VII–IX, microfiche supp., doc. 360](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d360) (Ball: without Berlin the conventional force needed would be very different). Made public: FRUS 1961–63, VII–IX, microfiche supplement (1997). Names: Bohlen, de Gaulle, McGhee, Cronk, Fessenden, Ball.'
+      c: 'On cutting U.S. troops: Bohlen says the French have not pressed for U.S. disengagement, de Gaulle''s remarks being long-term; after the Jupiters left Italy and Turkey a cut would look like a deal with the Russians, would hurt French employment at closed bases and needs ample preparation, best told de Gaulle directly. He calls the early-1950s pledge of six divisions a mistake and would return to the treaty commitment.'
+      n: '[FRUS 1961–63, VII–IX, microfiche supp., doc. 360](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d360). Made public: FRUS 1961–63, VII–IX, microfiche supplement (1997). Names: Bohlen, de Gaulle.'
       tags:
       - name:bohlen-charles-e
       - name:de-gaulle-charles
+- add:
+    entry:
+      id: cal.1963-05-31.europe-and-the-alliance-7
+      when: May 31
+      date: '1963-05-31'
+      thread: europe-and-the-alliance
+      also:
+      - france
+      - west-germany
+      place: paris
+      part_of: cal.1963-05-31.europe-and-the-alliance
+      c: 'On cutting U.S. troops, McGhee: German cuts extremely sensitive, slow, prepared; offsets make savings illusory, and cutting the American division slice while urging the Germans to raise theirs would be awkward. Cronk: German payments barely balance, the outlook not good but thought controllable. Fessenden: no cut politically feasible with 20 Soviet divisions in East Germany.'
+      n: '[FRUS 1961–63, VII–IX, microfiche supp., doc. 360](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d360) (Ball: without Berlin the conventional force needed would be very different). Made public: FRUS 1961–63, VII–IX, microfiche supplement (1997). See [[cal.1963-05-31.europe-and-the-alliance-3]]. Names: McGhee, Cronk, Fessenden, Ball.'
+      tags:
       - name:mcghee-george-c
       - name:cronk-edwin-m
       - name:fessenden-russell
@@ -937,15 +1019,30 @@ ops:
       - france
       place: paris
       part_of: cal.1963-05-31.europe-and-the-alliance
-      c: 'Brown: glad Washington now has an open mind; the commitment is stronger than in 1961, and how far forces can be cut is hard to tell; military items go by the offset arrangement, which is vulnerable. Bohlen: no pledge to consult Europeans where they are not involved. Bruce: decide before talking publicly; the desperate way decisions are announced is very bad; a cut must be shown not to lessen effectiveness, with careful preparation. MacArthur: best on a credible combat-effectiveness case; he asks if Ball''s approach on European help could be misread. Bohlen: the allies depend on the U.S., and a Soviet change on East Germany could strain the alliance; the French are slow on the offer to sell residual rights in a $4 billion military aid program for $250 million. Adjourned, to go on after dinner.'
-      n: '[FRUS 1961–63, VII–IX, microfiche supp., doc. 360](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d360) (to continue at Bohlen''s residence). Made public: FRUS 1961–63, VII–IX, microfiche supplement (1997). Names: Brown, Bohlen, Bruce, MacArthur, Ball. Check: that the discussion resumed.'
+      c: 'Brown: glad Washington now has an open mind; the commitment is stronger than in 1961, and how far forces can be cut is hard to tell; military items go by the offset arrangement, which is vulnerable. Bohlen: no pledge to consult Europeans where they are not involved. Bruce: decide before talking publicly; the desperate way decisions are announced is very bad; a cut must be shown not to lessen effectiveness, with careful preparation.'
+      n: '[FRUS 1961–63, VII–IX, microfiche supp., doc. 360](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d360). Made public: FRUS 1961–63, VII–IX, microfiche supplement (1997). Names: Brown, Bohlen, Bruce.'
       tags:
+      - ok:fields-time
+      - name:brown
       - name:bohlen-charles-e
       - name:bruce-david-k-e
+- add:
+    entry:
+      id: cal.1963-05-31.europe-and-the-alliance-8
+      when: May 31
+      date: '1963-05-31'
+      thread: europe-and-the-alliance
+      also:
+      - france
+      place: paris
+      part_of: cal.1963-05-31.europe-and-the-alliance
+      c: 'MacArthur: best on a credible combat-effectiveness case; he asks if Ball''s approach on European help could be misread. Bohlen: the allies depend on the U.S., and a Soviet change on East Germany could strain the alliance; the French are slow on the offer to sell residual rights in a $4 billion military aid program for $250 million. Adjourned, to go on after dinner.'
+      n: '[FRUS 1961–63, VII–IX, microfiche supp., doc. 360](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d360) (to continue at Bohlen''s residence). Made public: FRUS 1961–63, VII–IX, microfiche supplement (1997). See [[cal.1963-05-31.europe-and-the-alliance-5]]. Names: MacArthur, Ball, Bohlen. Check: that the discussion resumed.'
+      tags:
+      - ok:fields-time
       - name:macarthur-douglas-ii
       - name:ball-george-w
-      - name:brown
-      - ok:fields-time
+      - name:bohlen-charles-e
 - primary:
     id: cal.1961-03-02.africa
     text: '[FRUS 1961–63, XXI, doc. 220](https://history.state.gov/historicaldocuments/frus1961-63v21/d220) (n.2: the Department refused a like request in March 1961)'
@@ -981,30 +1078,6 @@ ops:
 - check:
     id: cal.1963-10-31.latin-america-peru
     text: 'Check: FRUS 1961–63, XII, doc. 432 has the Congress pass the law Nov. 1.'
-- add-words:
-    id: cal.1963-04.middle-east-3
-    after: end
-    words: 'Talbot and Sir Roger Stevens lead them, Apr. 23–24, the two largely agreed; the British disclaim major concern at U.S. acts in the Gulf. Britain keeps it a vital interest, with the will and means to hold its position: to deter Communism, keep oil coming on reasonable terms and help the Middle East''s peace. Cheap sterling oil is pre-eminent, any disruption a serious threat to the balance of payments; Kuwaiti investment matters less now, though a sudden withdrawal would still worry it.'
-    text: Embassy London to State, airgram, May 31, [FRUS 1961–63, XVIII, doc. 259](https://history.state.gov/historicaldocuments/frus1961-63v18/d259) (Apr. 23–24; memoranda of the talks shown in draft to the Foreign Office, not printed)
-- names:
-    id: cal.1963-04.middle-east-3
-    add:
-    - Talbot
-    - Stevens
-    tags:
-    - name:talbot-phillips
-    - name:roger-stevens
-- also:
-    id: cal.1963-04.middle-east-3
-    add:
-    - britain
-- to-check:
-    id: cal.1963-04.middle-east-3
-    add:
-    - memoranda of the US-UK Persian Gulf talks, Apr. 23–24, 1963, Department of State, Central Files, POL UK-US (cited by FRUS 1961–63, XVIII, doc. 259)
-- check:
-    id: cal.1963-04.middle-east-3
-    text: 'Check: FRUS 1961–63, XVIII, doc. 259 (May 31, 1963) dates the talks Apr. 23–24.'
 - edit:
     id: cal.1963-08-28.latin-america-peru
     base: b7ca13a6
