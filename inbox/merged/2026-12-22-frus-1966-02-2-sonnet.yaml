@@ -3,15 +3,6 @@ by: frus-1966-02-2 (Sonnet reader), Dec. 22, 2026
 ops:
 - add:
     entry:
-      id: cal.thread.morocco
-      s: Morocco
-      c: The King's government and its politics; the Ben Barka affair and relations with France; relations with Spain over the Spanish Sahara; the emissaries and visits to Washington.
-      parent: africa
-      tags: []
-    section: th
-    after: cal.thread.africa-wheelus
-- add:
-    entry:
       id: cal.1966-02-10.vietnam-honolulu
       when: Feb. 10
       date: '1966-02-10'
@@ -53,20 +44,6 @@ ops:
       - name:westmoreland-william
       - name:humphrey-hubert-h
       - name:nehru-braj-kumar
-- add:
-    entry:
-      id: cal.1966-02-10.trade
-      when: Feb. 10
-      date: '1966-02-10'
-      thread: trade
-      also:
-      - foreign-aid
-      place: washington
-      c: Johnson determines under section 103(b) of the Mutual Defense Assistance Control Act of 1951 that U.S. aid to Belgium, France, West Germany, Italy, Japan, the Netherlands, Portugal and the United Kingdom is to continue, on Rusk's recommendation of Jan. 25, concurred in by State, Defense, Commerce and AID, and directs Rusk to inform six congressional committees.
-      n: 'Memorandum from Johnson to Rusk, [FRUS 1964–68, IX, doc. 48](https://history.state.gov/historicaldocuments/frus1964-68v09/d48). Made public: FRUS 1964–68, IX (1997). To check: Rusk to Johnson, Jan. 25, 1966, Department of State, Central Files, STR 6 (cited by FRUS 1964–68, IX, doc. 48 n.3). Names: Johnson, Rusk.'
-      tags:
-      - name:johnson-lyndon-b
-      - name:rusk-dean
 - add:
     entry:
       id: cal.1966-02-10.europe-and-the-alliance
@@ -1025,9 +1002,10 @@ ops:
       id: cal.1966-02-16.middle-east
       when: Feb. 16
       date: '1966-02-16'
-      thread: middle-east
+      thread: saudi-arabia
       also:
       - middle-east-yemen
+      - egypt
       place: washington
       time: 1966-02-16T16:30Z
       time_zone: America/New_York
@@ -1046,7 +1024,7 @@ ops:
       id: cal.1966-02-16.middle-east-2
       when: Feb. 16
       date: '1966-02-16'
-      thread: middle-east
+      thread: saudi-arabia
       also:
       - middle-east-yemen
       place: jidda
@@ -1314,3 +1292,11 @@ ops:
 - primary:
     id: cal.1966-03-02.transition-and-staff
     text: '[FRUS 1964–68, XXXIII, doc. 247](https://history.state.gov/historicaldocuments/frus1964-68v33/d247) (NSAM 341, Mar. 2).'
+- add-words:
+    id: cal.1966-02-10.trade-2
+    after: end
+    words: The determination, under section 103(b), continues aid to Belgium, France, West Germany, Italy, Japan, the Netherlands, Portugal and the United Kingdom, as Rusk recommended on Jan. 25 with the concurrence of State, Defense, Commerce and AID.
+    text: '[FRUS 1964–68, IX, doc. 48](https://history.state.gov/historicaldocuments/frus1964-68v09/d48)'
+- to-check:
+    id: cal.1966-02-10.trade-2
+    add: Rusk to Johnson, Jan. 25, 1966, Department of State, Central Files, STR 6 (cited by FRUS 1964–68, IX, doc. 48 n.3)

@@ -56,3 +56,9 @@ Reader: frus-1966-04-1 (Haiku reader), Dec. 22, 2026. Patch: inbox/2026-12-22-fr
 - The JCS study on withdrawal (doc. 114, n.2; the Joint Staff's terms of reference, not in the copy).
 - Attachments to Saunders's memorandum: the composition of the NSC staff as of March 31, the Bator memoranda to Moyers of March 31 (doc. 167, n.2; not read).
 - The attachment to Bator's memorandum of the NSC staff (doc. 166; not in the copy).
+
+## Merger (Dec. 23, 2026)
+
+- The adds that told units of the Sonnet patch's entries were taken out and their ledger claims released; what they had beyond those entries is in the patch as words or Checks. cal.1966-04-11.iran is now cal.1966-04-11.middle-east-iran-arms. Ids named above this section that are not in the merged calendar are those dropped adds.
+- Dropped, not carried: the primaries and Checks on cal.1966-04-04.vietnam, cal.1966-04-05.vietnam-2, cal.1966-04-04.vietnam-struggle-7 and cal.1966-05-07.space, which the Sonnet patch's ops cover.
+

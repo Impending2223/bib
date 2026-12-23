@@ -20,3 +20,5 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1964-09-05 | *Pravda* | decree printed | egg and poultry-meat production on an industrial basis | [[w.khrushchev-1964-stenogrammy]], 454 n.63
 1960-03-10 | *Le Monde* | news report (not said to be front page) | the arrests and internments discussed at the Algerian Affairs Committee of Mar. 9 | de Gaulle, *Lettres, notes et carnets*, VIII, 338
 1966-01-29 | *New York Times* | printing of a letter | Ho Chi Minh's letter of Jan. 24 to heads of state | FRUS 1964-68, IV, doc. 65, n.2 | frus-1966-02-1
+1966-02-13 | *Washington Star* | news report, "informed circles" | Johnson to name Maxwell Taylor DCI; dissatisfaction with Raborn | FRUS 1964-68, XXXIII, doc. 245 n.1 | frus-1966-02-2
+1966-02 (6-12) | *Tia Sang*, *Tieng Viet*, *Dan Chu*, *Ghanh Do*, *Xay Dung*, *Tieng Vang* (Saigon) | press summary | the Honolulu declaration and Humphrey's visit | FRUS 1964-68, IV, doc. 74 | frus-1966-02-2

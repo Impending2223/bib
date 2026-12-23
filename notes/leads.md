@@ -2849,3 +2849,11 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - The Eban/Stephanopoulos Acheson plan of 1964: cited in the Cyprus doc. 223; not read.
 - Johnson's Jan. 31 message text (to De Gaulle): cited in doc. 67; not in the copy.
 - CIA Research Memorandum 0483/66 (cited as "To check" in the Jan. 5 Vietnam entry): not read.
+
+## FRUS reading list 1966-02-2 (frus-1966-02-2, both readers, merged Dec. 23, 2026)
+
+- The unprinted records named in the footnotes, in the witness file and in the entries' "To check".
+- Humphrey, Feb. 12-14: the day of the audience with the King (FRUS XXVII, doc. 309 and n.1) and of the northeast stopover; *The Education of a Public Man*, 332 (cal.1966-02-12.thailand, cal.1966-02-16.thailand).
+- Komer to Williams, Feb. 9, on Ethiopia (FRUS XXIV, doc. 309, another list); the date of Haynes's covering memorandum (doc. 310 n.5) is not given (cal.1966-02-11.ethiopia).
+- The passages the volumes cut: FRUS IV, doc. 71 (U.S.-Indian relations, closing remarks), XVIII, doc. 270 (unrelated matters); Johnson Library Tape F66.04.
+- FRUS XXXIII, docs. 254 and 263 (CIA on NSAM 341, Sept. 1966): not read (cal.1966-09.intelligence).

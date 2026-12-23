@@ -1,20 +1,11 @@
 patch: frus-1966-02-2-haiku
 by: frus-1966-02-2 (Haiku reader), Dec. 22, 2026
 ops:
-- add:
-    entry:
-      id: cal.1966-02-09.israel-2
-      when: Feb. 9
-      date: '1966-02-09'
-      thread: israel
-      also:
-      - middle-east
-      place: washington
-      c: A meeting at the White House on desalting for Israel, with the President and Komer present and "considerable discussion" of the project. The substance in the call of Feb. 16 (see that entry).
-      n: '[FRUS 1964–68, XXXIV, doc. 145](https://history.state.gov/historicaldocuments/frus1964-68v34/d145) n.2 (the meeting held Feb. 9 at the White House; its documentation is scheduled for FRUS 1964–68, XVIII). Made public: FRUS 1964–68, XXXIV (1999). To check: the substance of the Feb. 9 meeting (FRUS 1964–68, XVIII, not read). See [[cal.1966-02-16.israel]]. Names: Komer, Eban.'
-      tags:
-      - name:komer-robert-w
-      - name:eban-abba-s
+- add-words:
+    id: cal.1966-02-09.israel
+    after: end
+    words: By Komer's account there is "considerable discussion" of desalting.
+    text: '[FRUS 1964–68, XXXIV, doc. 145](https://history.state.gov/historicaldocuments/frus1964-68v34/d145)'
 - add-words:
     id: cal.1966-02-10.vietnam-honolulu
     after: end
@@ -200,10 +191,6 @@ ops:
     after: end
     words: The Pentagon would discourage highly sophisticated arms but grants that air defense in the southwest and a new tank merit thought; an Iranian team recently priced equipment, destroyers among it, in Western Europe.
     text: '[FRUS 1964–68, XXII, doc. 119](https://history.state.gov/historicaldocuments/frus1964-68v22/d119)'
-- also:
-    id: cal.1966-02-16.middle-east
-    add:
-    - egypt
 - follows:
     id: cal.1966-02-11.europe-and-the-alliance
     add:
@@ -259,5 +246,35 @@ ops:
 - follows:
     id: cal.1966-02-16.israel
     add:
-    - cal.1966-02-09.israel-2
+    - cal.1966-02-09.israel
     basis: the call debriefs the meeting ([FRUS 1964–68, XXXIV, doc. 145](https://history.state.gov/historicaldocuments/frus1964-68v34/d145))
+- edit:
+    id: cal.1965-10-29.africa
+    base: 604bae67
+    set:
+      thread: morocco
+- edit:
+    id: cal.1966-01-25.africa
+    base: da9ce7d0
+    set:
+      thread: morocco
+- edit:
+    id: cal.1966-01-28.africa
+    base: 21db25fd
+    set:
+      thread: morocco
+- edit:
+    id: cal.1966-02-10.israel
+    base: f1e396f4
+    set:
+      n: '[FRUS 1964–68, XVIII, doc. 267](https://history.state.gov/historicaldocuments/frus1964-68v18/d267) n.1. Made public: FRUS 1964–68, XVIII (2000). To check: Komer to Johnson, Feb. 10, 1966, on Israel-Jordan (cited by FRUS 1964–68, XVIII, doc. 267 n.1). Names: Komer, Johnson. The meeting was held on Feb. 11 ([FRUS 1964–68, XVIII, doc. 270](https://history.state.gov/historicaldocuments/frus1964-68v18/d270)).'
+    settles:
+    - 'Check: whether the meeting was held on Feb. 11.'
+- follows:
+    id: cal.1966-02-11.israel
+    add:
+    - cal.1966-02-10.israel
+    basis: the meeting Komer proposes the day before ([FRUS 1964–68, XVIII, doc. 270](https://history.state.gov/historicaldocuments/frus1964-68v18/d270))
+- check:
+    id: cal.1966-02-16.thailand
+    text: 'Check: the day of the stopover: "yesterday" in a telegram of Feb. 16, when Humphrey is at Karachi on Feb. 15.'

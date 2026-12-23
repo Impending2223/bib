@@ -48,7 +48,7 @@ Nothing is set aside. Each document's points are in its entries; where a point i
 - Soviet trial (cal.1966-02-26.soviet-union-culture): the exact dates of the trial sessions.
 - Harman–Hoopes conversation of Feb. 19 (doc. 273, n.2): closed archive; the memorandum of it is cited as held in the Johnson Library.
 - Cutter letter (cal.1966-02-21.peru-cutter): the letter's text, not reached in the copy beyond its summary.
-- Bowdler memo on the Peru leak (cal.1966-02-10.latin-america-peru-2): the memo's own text, not in the copy.
+- Bowdler memo on the Peru leak (cal.1966-02-10.latin-america-peru-3): the memo's own text, not in the copy.
 
 ## Made public
 

@@ -23,8 +23,9 @@ The list was made by going through each document and its footnotes unit by unit 
 | XXXI, doc. 319 n.5 | 1953-57 | Rojas Pinilla President of Colombia | outside the span |
 | XXXI, doc. 319 n.6 | Apr. 9, 1948 | Gaitan assassinated | outside the span |
 | XXX, doc. 138 | 1945-50 | Communist and leftist elements' manipulation of U.S. policy, in the GRC's view (recalled in the Hummel line) | outside the span |
+| XXIV, doc. 531 n.1 | Apr. 12 | The fifth Senior Interdepartmental Group meeting on Southern Rhodesia, set for Apr. 5 and put off | already entered, more fully, by the run frus-1966-04-2 (its patch not yet in this tree) |
 
-Recollections told as clauses of the line that makes them, not as separate units: the Mar. 22 speech of Nasser (told by the run frus-1966-03-4, cal.1966-03-22.middle-east-yemen); the March 20 Colombian elections (the same run); Herter's Mar. 25 suggestion (cal.1966-03-25.economy-gold*, the same run's patch); Bourguiba Jr.'s talk with Johnson (cal.1965-04-29.africa); Sihanouk's Jan. 30 invitation to Congressmen (the run frus-1966-03-2).
+Recollections told as clauses of the line that makes them, not as separate units: the Mar. 22 speech of Nasser (told by the run frus-1966-03-4, cal.1966-03-22.middle-east-yemen); the March 20 Colombian elections (the same run); Herter's Mar. 25 suggestion (the merger adds it to cal.1966-03-25.economy-gold, run frus-1966-03-4, by the Haiku patch); Bourguiba Jr.'s talk with Johnson (cal.1965-04-29.africa); Sihanouk's Jan. 30 invitation to Congressmen (the run frus-1966-03-2).
 
 XXII, doc. 129 (the letter to the Shah, sent Apr. 11) belongs to the list 1966-04-2; it is named here only as the reply Rostow submitted.
 
@@ -38,3 +39,9 @@ No place for: the leaks, the appeals and reports the record places nowhere (the 
 
 - XXVII, doc. 180: the memorandum on efforts to reactivate the ICC (not attached): NSF, Memos to the President, Rostow, vol. I. (cal.1966-04-02.cambodia)
 - XXXIII, doc. 70: the Hitch Committee, documents 75 and 80, and Mosher and Harr, *Programming Systems and Foreign Affairs Leadership*, 146-57. (cal.1966-06.transition-and-staff)
+
+## Merger (Dec. 23, 2026)
+
+- Taken out of the patch: the thread adds latin-america-colombia and tunisia (in the tree); cal.1966-04-12.africa-rhodesia-2 (row above).
+- Tags: caglayangil to caglayangil-ihsan-sabri; lleras-restropo-carlos to lleras-restrepo-carlos-a.
+- The Haiku patch is now one add (cal.1966-04-11.middle-east-iran-arms) and words and Checks on this patch's entries, one tree entry and cal.1966-03-25.economy-gold (frus-1966-03-4).
