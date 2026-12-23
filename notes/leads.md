@@ -2887,3 +2887,20 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - The telegrams EMTEL 176 and USARMA CX16 from Quito (X-XII supp., doc. 94); `cal.1961-10-07.latin-america-ecuador`.
 - Makarios's statement of Aug. 21 and the Cyprus government's study (XVI, doc. 251 n.7); `cal.1961-10-06.cyprus`.
 - Nitze's covering memorandum to Rusk, Oct. 9 (I, doc. 149 n.1); `cal.1961-10-09.vietnam-2`.
+
+## FRUS Jan. 17-21, 1964 (frus-1964-01-4, both readers, merged Dec. 23, 2026)
+
+### Records not read
+- Telegrams and airgrams the documents name and do not print (Lisbon, Karachi, Addis Ababa, Mogadiscio, Bonn, London, Saigon, Washington): rows in the witness registry; National Archives, RG 59.
+- Taylor's memorandum of Oct. 15, 1963, on paramilitary programs, not found by the editors (FRUS 1964-68, XXVIII, doc. 1 n.4); `cal.1964-01-17.laos`.
+- Bell's memorandum of Jan. 10 on $20 million more of military aid, not found attached (IX, doc. 2 n.1); `cal.1964-01-17.foreign-aid`.
+- The Chilean proposals Jessup reported approved (XXXI, doc. 246 n.4): the 303 Committee's files; `cal.1964-01-18.latin-america`.
+- Ayub Khan, "Pakistan-American Alliance," *Foreign Affairs*, vol. 42, 195-203; `cal.1964-01-17.south-asia`.
+- *Documents on Disarmament*, 1963, 654-65 and 1964, 5-7: Khrushchev's letter of Dec. 31 and the reply; `cal.1964-01-18.testing-4`.
+- Seaborg, *Journal*, vol. 7, 229-31, 261-62: the Jan. 17 draft and the White House release on the reactors; `cal.1964-01-18.testing`.
+- The conversation of Laotian matters Lodge sent separately, not found (I, doc. 14 n.3); `cal.1964-01-20.vietnam-34a`.
+- SNIE 11-5-65 and NIE 94-63; `cal.1965-01-22.soviet-union`, `cal.1964-01-18.latin-america`.
+
+### Dates to settle
+- Whether the African foreign ministers met in late February on Portugal; `cal.1964-01-17.africa`.
+- The day of the British and Turkish Foreign Ministers' meeting; `cal.1964-01-14.london-turkish-ministers`.
