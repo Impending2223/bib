@@ -3544,3 +3544,20 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 
 ### Units no source read dates
 - The appointments of Wang Li and Fan Ruoyu (1963, 1964) rest on no named record (p. 314 nn.1438-39): `cal.1963-07.china-propaganda-2`, `cal.1964-07.china-foreign`.
+
+## FRUS of May 16-18, 1961, the uncited documents (frus-1961-05-5, Sonnet reader, merged Dec. 23, 2026)
+
+### Foreign
+
+- XXIV, doc. 93 n.1-3 and doc. 94 n.1: Tosec 120, Secto 125, Vientiane 36 and US/MC/21 not printed (Central Files 751J.00; Conference Files CF 1868).
+- XIX, doc. 21 nn.1-2: Kabul telegrams 1048 and 1053; the day of the Byroade-Naim talk (cal.1961-05-13.south-asia-3).
+- XII, doc. 112 n.5: the Venezuelan proposal's day and place (cal.1961-05-09.latin-america-2): New York telegrams 3072 and 3089.
+- VII, doc. 24: the inquiries to embassies on the reaction to a test resumption and their replies, March-May (Central Files 600.0012 and 397.5611-GE).
+- XIII, doc. 421 n.0: the Ottawa memoranda on Southeast Asia, China, the Common Market, civil defense, the Congo, Nasser, West New Guinea, space, Khrushchev, disarmament and Cuban recruitment; only their matters are told.
+- XIII, doc. 421 n.0: Diefenbaker, *One Canada*, 169-171, 182-184 ([[w.diefenbaker-one-canada]]), and the communique in the *Department of State Bulletin*, June 5, 1961, 843.
+
+### National
+
+- IX, doc. 109: Parts I-V (pp. 1-45) of Marshall's report not printed.
+- VII-IX supp., doc. 235: Schlesinger's memorandum of May 18, subject unknown (6 pages not declassified).
+- XVII, doc. 49 n.1: the Iran task force's draft of May 15 (FRUS microfiche supplement).
