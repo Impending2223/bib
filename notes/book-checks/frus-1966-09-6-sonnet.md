@@ -52,3 +52,8 @@ a-sani, m-jusuf, sudjono, e-tobing, michael-harriz, muhammad-al-ruaini, james-ga
 - The Oct. 13 military aid decision named in the Martin lines may also be told by the reader of XXVII, 329.
 - The pending patch 2026-12-23-frus-1966-10-2-sonnet has cal.1966-09-28.vietnam-pacification-4, Carver's recommendation as FRUS IV, 263 reports it: the same unit as this patch's cal.1966-09-28.vietnam-pacification-3. Fold it into -3.
 - The Taipei talk with Chiang Ching-kuo behind FRUS XXX, 191 (doc. 186) is in the pending patch 2026-12-23-frus-1966-09-4-sonnet.
+
+## Merger, before the merge
+
+- The add cal.1966-08.south-asia told the Bunker–Dean report that cal.1966-08-23.south-asia (frus-1966-08-4) tells: now `add-words` on that entry (it waits in the deferred file if 08-4 is not yet merged); ledger claim released.
+- `south-asia` taken out of `also:` beside `pakistan` (six entries). cal.1966-11-08.latin-america-mexico rewritten from the Act itself (80 Stat. 1477, read), now cited first. Small mends from the text: India food (a week or two's gap; the choice put to Johnson), Chamizal date, Thanat, nigeria-2 names, McConaughy named, Venezuela (URD, press speculation), thailand's Oct. 13 recall (told by the XXVII, 329 reader; kept in the note).

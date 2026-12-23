@@ -42,9 +42,12 @@ Other earlier units the documents recall, each with its telling place: the 1964 
 
 - cal.1966-09-15.united-nations-2 (Ball, Brown; thread africa) is now cal.1966-09-15.africa-2.
 - The peso is dated by FRUS 1961-63, XXIII, docs. 364 and 366, read for the day alone (cal.1962-01-21.philippines).
-- The five acts of 1965 (cal.1965.united-nations-2 to -6): no entry in the tree tells them under their days; left at the year.
+- The five acts of 1965 (cal.1965.united-nations-2 to -6): the tree tells none of them under their own days; left at the year.
 - 09-2's op on cal.1966-09-15.united-nations-3 (FRUS XXX, doc. 183) is folded into the add, and taken out of 09-2's patch.
 
 ### Records to read
 - FRUS 1961-63, XXIII, docs. 364-366: the Jan. 16, 1962 talk of Rusk and Sison and what follows it are units not told here; they belong to a reading of that volume.
 - FRUS 1964-68, XXXIII, doc. 343 (Mar. 11, 1965): the Charter amendments to go to the Senate (cal.1965.united-nations-2).
+
+## Long notes mended
+19 notes held substance; it is now in the lines, 20 parts split off (C7). Lines still a little past 100 words: cal.1966-09-15.cyprus-5, cal.1966-09-16.vietnam-pacification.
