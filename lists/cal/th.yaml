@@ -12,6 +12,18 @@ entries:
   - id: cal.thread.africa-algeria-morocco
     s: Algeria and Morocco
     parent: africa
+  - id: cal.thread.angola
+    s: Angola
+    c: 'Angola: the rising and the war there, the nationalist movements, and what other governments did about them.'
+    parent: africa
+  - id: cal.thread.somalia
+    s: Somalia
+    c: 'Somalia: its government, its claims on its neighbors, its arms, and its dealings abroad.'
+    parent: africa
+  - id: cal.thread.south-africa
+    s: South Africa
+    c: 'South Africa: the government, apartheid and its opponents, South West Africa, and their dealings abroad.'
+    parent: africa
   - id: cal.thread.africa-rhodesia
     s: Rhodesia
     parent: africa
@@ -21,6 +33,9 @@ entries:
   - id: cal.thread.albania
     s: Albania
     c: 'Albania: the party, the government and the police, and their dealings abroad.'
+  - id: cal.thread.antarctica
+    s: Antarctica
+    c: 'Antarctica: the Antarctic Treaty, the stations, and the dealings of governments about them.'
   - id: cal.thread.ethiopia
     s: Ethiopia
     parent: africa
@@ -54,6 +69,12 @@ entries:
   - id: cal.thread.assassination-garrison
     s: Garrison
     parent: assassination
+  - id: cal.thread.atomic-power
+    s: 'U.S.: Atomic power'
+    c: 'Civilian atomic power: reactors, the Joint Committee and the Atomic Energy Commission on them, private against public power, the Commission''s authorization, and the industry''s insurance and safety.'
+    see_also:
+      - testing
+      - conservation
   - id: cal.thread.australia-new-zealand
     s: Australia and New Zealand
     c: 'Australia and New Zealand: their governments, parties and elections; ANZUS; their forces in Malaya, Borneo and Vietnam; their trade, and their dealings with Washington, London and Asia.'
@@ -182,6 +203,14 @@ entries:
   - id: cal.thread.china-health
     s: Health
     c: 'Health and medicine: the Health Ministry, the campaigns against disease, Chinese medicine, birth control, doctors and drugs, and the dealings with other countries in them.'
+    parent: china
+  - id: cal.thread.china-tibet
+    s: Tibet
+    c: 'Tibet: the region''s government and its reforms, the rebels, and the Dalai Lama and his dealings abroad.'
+    parent: china
+  - id: cal.thread.hong-kong
+    s: Hong Kong
+    c: 'Hong Kong under British rule: its government and public, Peking''s pressure, American use of the colony and its port.'
     parent: china
   - id: cal.thread.china-afro-asian
     s: Afro-Asian conference
@@ -783,6 +812,30 @@ entries:
     s: Ghana
     c: 'Ghana: Nkrumah and the government, the Volta dam, and their dealings abroad.'
     parent: africa
+  - id: cal.thread.guinea
+    s: Guinea
+    c: 'Guinea: Sékou Touré and his government, and their dealings with France, the West and the Communist states.'
+    parent: africa
+  - id: cal.thread.ivory-coast
+    s: Ivory Coast
+    c: 'Ivory Coast: Houphouët-Boigny and the government, and their dealings abroad.'
+    parent: africa
+  - id: cal.thread.kenya
+    s: Kenya
+    c: 'Kenya: Kenyatta and the government, and their dealings abroad.'
+    parent: africa
+  - id: cal.thread.liberia
+    s: Liberia
+    c: 'Liberia: Tubman and the government, and their dealings abroad.'
+    parent: africa
+  - id: cal.thread.nigeria
+    s: Nigeria
+    c: 'Nigeria: the government, the coups, Biafra and the war.'
+    parent: africa
+  - id: cal.thread.zambia
+    s: Zambia
+    c: 'Zambia: Kaunda and the government, and their dealings abroad.'
+    parent: africa
   - id: cal.thread.libya
     s: Libya
     c: 'Libya: the monarchy, its defense and dealings abroad.'
@@ -794,10 +847,6 @@ entries:
   - id: cal.thread.tunisia
     s: Tunisia
     c: 'Tunisia: Bourguiba and his government, Bizerte and the frontier, and their dealings abroad.'
-    parent: africa
-  - id: cal.thread.guinea
-    s: Guinea
-    c: 'Guinea: Sékou Touré and his government, and their dealings with France, the West and the Communist states.'
     parent: africa
   - id: cal.thread.goldwater
     s: 'U.S.: Goldwater'
@@ -969,12 +1018,20 @@ entries:
     s: Ecuador
     c: 'Ecuador: the government and its dealings with the United States and the inter-American system.'
     parent: latin-america
+  - id: cal.thread.latin-america-colombia
+    s: Colombia
+    c: 'Colombia: the government, the violence in the countryside, its quarrels with its neighbors and its dealings with the United States.'
+    parent: latin-america
   - id: cal.thread.latin-america-trip
     s: Eisenhower in South America
     parent: latin-america
   - id: cal.thread.latin-america-honduras
     s: Honduras
     c: 'Honduras: the government, its parties and army, and Cuba.'
+    parent: latin-america
+  - id: cal.thread.latin-america-el-salvador
+    s: El Salvador
+    c: 'El Salvador: the government, its parties and army, and their dealings abroad.'
     parent: latin-america
   - id: cal.thread.latin-america-argentina
     s: Argentina
@@ -993,6 +1050,18 @@ entries:
     parent: latin-america
   - id: cal.thread.latin-america-peru
     s: Peru
+    parent: latin-america
+  - id: cal.thread.latin-america-venezuela
+    s: Venezuela
+    c: 'Venezuela: its government, its oil and its dealings with the United States.'
+    parent: latin-america
+  - id: cal.thread.latin-america-bolivia
+    s: Bolivia
+    c: 'Bolivia: the government, its mines, railways and oil, and American aid.'
+    parent: latin-america
+  - id: cal.thread.latin-america-brazil
+    s: Brazil
+    c: 'Brazil: its governments, parties and armed forces, and their dealings abroad.'
     parent: latin-america
   - id: cal.thread.law-of-the-sea
     s: Law of the sea
@@ -1052,6 +1121,10 @@ entries:
   - id: cal.thread.middle-east-yemen
     s: Yemen
     parent: middle-east
+  - id: cal.thread.middle-east-south-arabia
+    s: Aden and South Arabia
+    c: Aden and the Federation of South Arabia, the British withdrawal, and Southern Yemen from Nov. 1967.
+    parent: middle-east
   - id: cal.thread.iran
     s: Iran
     c: 'Iran: the Shah and his governments, the reforms, the opposition, and their dealings abroad.'
@@ -1065,6 +1138,14 @@ entries:
     parent: middle-east
   - id: cal.thread.israel
     s: Israel
+    parent: middle-east
+  - id: cal.thread.jordan
+    s: Jordan
+    c: 'Jordan: King Hussein, his government and their dealings abroad.'
+    parent: middle-east
+  - id: cal.thread.saudi-arabia
+    s: Saudi Arabia
+    c: 'Saudi Arabia: the King, his government and their dealings abroad.'
     parent: middle-east
   - id: cal.thread.syria
     s: Syria
@@ -1103,6 +1184,9 @@ entries:
   - id: cal.thread.poland
     s: Poland
     c: 'Poland: the party, the government, the Church and the police, and their dealings abroad.'
+  - id: cal.thread.portugal
+    s: Portugal
+    c: 'Portugal: the government at Lisbon, its bases, and its dealings abroad.'
   - id: cal.thread.poverty
     s: 'U.S.: War on poverty'
     c: 'The war on poverty: the Economic Opportunity Act and its programs. {{1961-05|Executive Order 10940, the President''s Committee on Juvenile Delinquency.}} {{1966-01-17|Shriver full time.}} {{1967-12-04|The Poor People''s Campaign announced.}} {{1968-03-22|Shriver to Paris.}} {{1968-05-13..1968-06-24|The campaign in Washington; Resurrection City cleared.}}'
@@ -1163,6 +1247,14 @@ entries:
     parent: south-asia
   - id: cal.thread.india-and-china-kashmir
     s: Kashmir war
+    parent: south-asia
+  - id: cal.thread.india
+    s: India
+    c: 'India: its government, economy and arms, and its dealings abroad.'
+    parent: south-asia
+  - id: cal.thread.pakistan
+    s: Pakistan
+    c: 'Pakistan: its government, economy and aid, its quarrel with India, its dealings abroad.'
     parent: south-asia
   - id: cal.thread.south-carolina
     s: 'U.S.: South Carolina'
@@ -1475,6 +1567,9 @@ entries:
     s: West Germany
     c: 'The West German government: the Chancellor, the Cabinet, the Bundestag and the parties.'
     aliases: [cal.thread.europe-and-the-alliance-federal-republic]
+  - id: cal.thread.east-germany
+    s: East Germany
+    c: 'The East German government: Ulbricht, the party and the police, the economy, and their dealings abroad.'
   - id: cal.thread.white-house
     s: 'U.S.: White House restoration'
     c: The restoration of the White House's public rooms under Jacqueline Kennedy and its continuance under Lady Bird Johnson; the Fine Arts Committee, the White House Historical Association, the guidebook.
