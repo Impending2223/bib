@@ -13,6 +13,11 @@ Made by `tools/survey/cq_ocr.py` (tesseract, 150 dpi: the scans are about 1,485 
 issue | Drive id of the text
 --- | ---
 1960-01-01 | `1q5JduvjGVldvBvk849InM3mWqVjfSA8E`
+1960-01-08 | `1oXzh4ZtttEd25YhP0KSqlQ0tF_HUsH3E`
+1960-01-15 | `1bKWwjmScJdzcHhUZL5fnfUQ3thzQzh_G`
+1960-01-22 | `1KDVaOVKq0nR37NMvhaD8hrtMOVxRcqnx`
+1960-01-29 | `1phpIyneHvNUWYzo9nRNzFImxFTy7jwyj`
+1960-02-05 | `1RKjQRXYwxRs90sXDpDgpkD-aRN4JugNX`
 
 ## Read
 
