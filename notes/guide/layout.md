@@ -127,6 +127,11 @@ build/                    generated pages (git-ignored); build/days/, the calend
                           the last check passed; build-<page>.pickle and build-<page>/, the stages a build finished;
                           prcheck.json, ./bib prcheck's steps; lock. Safe to delete: the next run starts from the beginning
 tools/bib/                the code behind ./bib
+tools/settle_merge.py, tools/settle_fields.py, tools/joined.py  joining the sessions' branches: what git leaves open,
+                          the fields both sides added to, and a look that no entry was lost (run by hand, in that order)
+tools/agents/cost.py       what each agent of a session cost, in dollars at list price
+tools/threads/file_sorted.py  files older entries under a newer thread from sorters' lists
+tools/works/quote_check.py  a book's quotations in the calendar, looked for in its text
                           (a build makes each calendar entry once for all the pages that show it the same, build.py ONCE and
                           firsts.py, and shares the pages over the processors, par.py; BIB_JOBS=1 uses one)
 tools/congress/           one-time scripts that made congress/ (see below)
