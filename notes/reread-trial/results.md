@@ -47,3 +47,12 @@ A's Sonnet readers also mended their drafts unasked. Sonnet's patches as handed 
 - An act told only in an entry that cites another document can be scored as not told.
 - The machine was overloaded, and some commands were killed, in both arms (`scores/cost.tsv`). That is why the cost as paid is so far above the cost had the cache held.
 - Every agent's messages were searched. They hold the harness's own notices and none from the session.
+
+## Added after the report: how B's readers reread
+
+Asked by the queue session. The brief said: "If you are a source's only reader, compare each document with the lines you wrote from it before you hand in, and add the substance they leave out (C9)." It did not say to print the documents again, and the sentence before it but one said "Read each page once." The transcripts (`tools/workflow/reread_printed.py`):
+
+- Lists 1, 2, 4, 5 and 6: no document was printed again for the reread. At most a scrap was, for one document. The text was printed once, at the start, and still stood in the reader's context when it reread 25 to 66 minutes later; none of the five was compacted.
+- List 7: the reader was compacted at 08:31:35 and at once read all 24 documents again, in three long pieces, not each beside its lines. It then changed eight passages. Its earlier pass, from 06:45, was like the others'.
+
+So the trial tested a reread that is mostly from memory of a text read once. It did not test one with each document printed again beside its lines, which may mend more and will cost more. Neither its gain nor its cost can be read off these results.
