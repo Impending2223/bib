@@ -578,6 +578,13 @@ CQ Weekly Report, 1968-06-07:
 
 ## National
 
+### de Gaulle, *Lettres, notes et carnets*, t. 9, the year 1962 (Dec. 22-23, 2026; notes/book-checks/lnc-09-1962-sonnet.md, -haiku.md)
+- cal.1962-09-28.middle-east: the day of the Shah's visit at which de Gaulle agreed to send a French expert to Iran; the note of Sept. 28 (265) gives none.
+- cal.1962-01-11.europe-and-the-alliance-france and the other letters answered: the incoming letters are registered as witnesses, not read; FRUS holds some (Kennedy, Dec. 31, 1961: FRUS 1961-63, XIV).
+- Gazetteer keys wanted: Baden-Baden, Courmayeur, Champs-sur-Marne, Reims, Les Rousses.
+- First names not given by the volume: Degraeve (cal.1962-01-07.france), Revol (cal.1962-03-06), Boulin, and the ministers of the draft list of Apr. 11 (228: Jacquinot, Fontanet, Bokanowski, Missoffe).
+- cal.1962.south-asia-2 ("Ayub Khan visits France", the year only): whether it is the visit of Sept. 15 (cal.1962-09-15.africa; chronology, 419).
+
 ### FRUS documents of March 1961, list 4 (Dec. 22-23, 2026; notes/book-checks/frus-1961-03-4.md)
 - cal.1960-12-28.indonesia-2: Eisenhower's letter to Sukarno on Pope is not printed in the documents read; FRUS 1958-60, XVII.
 - cal.1961-02-03.indonesia-3: Pauker's three Rand papers (RM-2619-RC, RM-2637-RC, D-8448) not read; rand.org.

@@ -590,11 +590,12 @@ entries:
     place: paris
     thread: france
     c: 'De Gaulle''s message to Parliament, read in the Assembly by its President and in the Senate by its oldest member: the President of the Republic to be elected by universal suffrage, by referendum on a constitutional bill the Government proposed.{1} The institutions have given four years of stability; the head of the State needs the direct and explicit confidence of all citizens.{2}'
-    n: '[[w.gaulle-discours-et-messages-vol]], 28–29. Names: de Gaulle.'
+    n: '[[w.gaulle-discours-et-messages-vol]], 28–29; [[w.gaulle-lettres-notes-et-carnets-1986]], 419 (the message). Names: de Gaulle.'
     src:
       c: 665f1dcf
       rows:
         - 'w.gaulle-discours-et-messages-vol 28–29: 1, 2'
+        - 'w.gaulle-lettres-notes-et-carnets-1986 419: ?'
     tags: [name:de-gaulle-charles]
   - id: cal.1962-10-02.france-2
     when: Oct. 2
@@ -1144,11 +1145,12 @@ entries:
     place: paris
     thread: france
     c: 'Élysée, radio and television, before the censure debate. De Gaulle: the President must have the nation''s direct confidence; attacks on his life oblige him to leave a solid Republic; on Oct. 28 the answers will say whether he can and should go on.{1} Under the Constitution, he says, France has stability and prosperity, and Algeria accedes to cooperation; he asks each Yes.{2}'
-    n: '[[w.gaulle-discours-et-messages-vol]], 30–33. Names: de Gaulle.'
+    n: '[[w.gaulle-discours-et-messages-vol]], 30–33; [[w.gaulle-lettres-notes-et-carnets-1986]], 419 (the address). Names: de Gaulle.'
     src:
       c: 10dd090a
       rows:
         - 'w.gaulle-discours-et-messages-vol 30–33: 1, 2'
+        - 'w.gaulle-lettres-notes-et-carnets-1986 419: ?'
     tags: [name:de-gaulle-charles]
   - id: cal.1962-10-05.georgia-ga
     when: Oct. 5
@@ -1424,12 +1426,13 @@ entries:
     place: paris
     thread: france
     c: The National Assembly censures the Pompidou government, 280 votes.{1} By the editor's note, the 280 votes those of moderate, MRP, Radical, Socialist and Communist deputies.{2}
-    n: '[[w.gaulle-discours-et-messages-vol]], xvii, 34; [[w.gaulle-discours-et-messages-5]], Feb. 21, 1966, on the election, n.4. Names: Pompidou.'
+    n: '[[w.gaulle-discours-et-messages-vol]], xvii, 34; [[w.gaulle-discours-et-messages-5]], Feb. 21, 1966, on the election, n.4. [[w.gaulle-lettres-notes-et-carnets-1986]], 420. Names: Pompidou.'
     src:
       c: 7dcfc791
       rows:
         - 'w.gaulle-discours-et-messages-vol xvii, 34: 1'
         - 'w.gaulle-discours-et-messages-5 Feb. 21, 1966, on the election, n.4: 2'
+        - 'w.gaulle-lettres-notes-et-carnets-1986 420: 1, 2'
     tags: [name:pompidou-georges-j-r]
   - id: cal.1962-10-06.governors-hi
     when: Oct. 6
@@ -1760,6 +1763,15 @@ entries:
     c: Pompidou presents the government's resignation; de Gaulle takes note and asks him to stay on.
     n: '[[w.gaulle-discours-et-messages-vol]], xvii, 34. Names: de Gaulle, Pompidou.'
     tags: [name:de-gaulle-charles, name:pompidou-georges-j-r]
+  - id: cal.1962-10-06.africa
+    when: Oct. 6
+    date: '1962-10-06'
+    place: paris
+    thread: africa
+    also: [france]
+    c: 'Élysée: de Gaulle with Fulbert Youlou.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 420. Names: de Gaulle, Youlou.'
+    tags: [name:de-gaulle-charles, name:youlou]
   - id: cal.1962-10-07.soviet-union
     when: Oct. 7
     date: '1962-10-07'
@@ -1900,6 +1912,13 @@ entries:
       - 1962-10-07T11:00Z
     time_band: afternoon
     time_zone: Asia/Bangkok
+  - id: cal.1962-10-07.france
+    when: Oct. 7
+    date: '1962-10-07'
+    thread: france
+    c: 'De Gaulle thanks the comte de Paris for approving his initiative: the decision asked of the French people conforms to the good of the state.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 266. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, comte de Paris.'
+    tags: [name:de-gaulle-charles, name:comte-de-paris, ok:fields-place]
   - id: cal.1962-10-08.middle-east
     when: Oct. 8
     date: '1962-10-08'
@@ -2673,7 +2692,7 @@ entries:
     place: paris
     thread: france
     c: De Gaulle, after the consultations the Constitution requires, dissolves the National Assembly; elections set for Nov. 18 and 25.
-    n: '[[w.gaulle-discours-et-messages-vol]], xviii, 34. Names: de Gaulle.'
+    n: '[[w.gaulle-discours-et-messages-vol]], xviii, 34; [[w.gaulle-lettres-notes-et-carnets-1986]], 420 (the dissolution). Names: de Gaulle.'
     tags: [name:de-gaulle-charles]
   - id: cal.1962-10-11.trade
     when: Oct. 11
@@ -2962,8 +2981,19 @@ entries:
     place: rome
     thread: italy
     c: Rome. The Second Vatican Council opens.
-    n: '[[w.kabinettsprotokolle-1962]], special session ([Nov. 29, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/c021277e-1755-4958-82bb-1b77ae6cd04c)), TOP B, n.2 ("am 11. Okt. 1962 in Rom eröffnet"). [[w.gaulle-discours-et-messages-vol]], 61 n.1; [[w.gaulle-discours-et-messages-5]], 1967 n.42. See [[cal.1962-11-29.west-germany-5]]. Check: the thread; this patch proposes one for the Holy See and the Council.'
+    n: '[[w.kabinettsprotokolle-1962]], special session ([Nov. 29, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/c021277e-1755-4958-82bb-1b77ae6cd04c)), TOP B, n.2 ("am 11. Okt. 1962 in Rom eröffnet"). [[w.gaulle-discours-et-messages-vol]], 61 n.1; [[w.gaulle-discours-et-messages-5]], 1967 n.42; [[w.gaulle-lettres-notes-et-carnets-1986]], 420. See [[cal.1962-11-29.west-germany-5]]. Check: the thread; this patch proposes one for the Holy See and the Council.'
     tags: [polity:va, a:place:rome, a:polity:va]
+  - id: cal.1962-10-11.italy-2
+    when: Oct. 11
+    date: '1962-10-11'
+    place: paris
+    thread: italy
+    also: [france]
+    follows:
+      - cal.1962-10-11.italy
+    c: 'De Gaulle telegraphs John XXIII as the Twenty-first Ecumenical Council opens: France''s wishes to Rome, to the assembly and above all to the Pope.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 266. The order: after [[cal.1962-10-11.italy]], [[w.gaulle-lettres-notes-et-carnets-1986]], 266 (sent as the Council opens). Names: de Gaulle, John XXIII. Check: the place.'
+    tags: [name:de-gaulle-charles, name:john-xxiii]
   - id: cal.1962-10-12.latin-america-panama
     when: Oct. 12
     date: '1962-10-12'
@@ -3326,6 +3356,15 @@ entries:
         - 'w.friedman-shadow-cold-war 95: all'
         - 'via x.1962-10-13.conversation-between-che-guevara-prc-ambassador-cuba: ?'
     tags: [polity:prc, polity:cu, vis:only:prc+cu, name:guevara-ernesto, a:place:havana, a:polity:cu, a:polity:yu]
+  - id: cal.1962-10-13.africa-algeria-morocco
+    when: Oct. 13
+    date: '1962-10-13'
+    place: paris
+    thread: africa-algeria-morocco
+    also: [france]
+    c: 'De Gaulle to Pompidou: the Algerian authorities press the ambassador for French experts and technicians, which France, bound by Évian, should meet; Jeanneney''s requests to be handled quickly; at the next Council he will ask each minister concerned what he has done.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 267. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Pompidou, Jeanneney. Check: the place.'
+    tags: [name:de-gaulle-charles, name:pompidou-georges-j-r, name:jean-marcel-jeanneney]
   - id: cal.1962-10-14.missile-crisis
     when: Oct. 14
     date: '1962-10-14'
@@ -3457,6 +3496,14 @@ entries:
       rows:
         - 'w.peng-zhen-nianpu-1902 IV, 220: all'
     tags: [polity:prc, name:peng-zhen, vis:only:prc, a:place:peking]
+  - id: cal.1962-10-14.france
+    when: Oct. 14–15
+    date: '1962-10-14'
+    thread: france
+    also: [defense]
+    c: De Gaulle's official visit, Oct. 14–15, to the camps at La Courtine and Grattadour in Creuse and to Clermont-Ferrand.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 420. Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
   - id: cal.1962-10-15.africa
     when: Oct. 15
     date: '1962-10-15'
@@ -3505,12 +3552,13 @@ entries:
     date: '1962-10-15'
     thread: missile-crisis-excomm
     c: Evening. The U-2's film read; Hilsman telephones Rusk at a party, by Rusk's account. By midnight the senior advisers know. Bundy lets Kennedy sleep till morning.
-    n: '[[w.rusk-as-i-saw-it-1990]], 230. See [[cal.1962-10-14.missile-crisis]]. Names: Hilsman, Rusk, Bundy, Kennedy.'
+    n: '[[w.rusk-as-i-saw-it-1990]], 230; [[w.gaulle-lettres-notes-et-carnets-1986]], 420 (missile sites found, begun some two weeks before). See [[cal.1962-10-14.missile-crisis]]. Names: Hilsman, Rusk, Bundy, Kennedy.'
     src:
       c: 154dc62f
       rows:
         - 'w.rusk-as-i-saw-it-1990 230: all'
         - 'via x.1984.rusk-interviews-with-richard-rusk: all'
+        - 'w.gaulle-lettres-notes-et-carnets-1986 420: ?'
     tags: [name:hilsman-roger, name:rusk-dean, name:bundy-mcgeorge, name:kennedy-john-f]
     time_range:
       - 1962-10-15T21:00Z
@@ -3601,6 +3649,14 @@ entries:
     c: A deputy member of the administrative council of the Federal Post leaves on age.
     n: '[[w.kabinettsprotokolle-1962]], 55th session ([Nov. 28, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b0b7a37c-5a3b-425c-b75c-f6ba98640d96)), TOP 4, n.10 ("altersbedingten Ausscheiden eines stellvertretenden Mitglieds zum 15. Okt. 1962"). See [[cal.1962-11-28.west-germany-9]]. Check: who; the place.'
     tags: [polity:de]
+  - id: cal.1962-10-15.africa-2
+    when: Oct. 15
+    date: '1962-10-15'
+    thread: africa
+    also: [france]
+    c: De Gaulle praises Ambassador Paye's address on presenting his credentials to President Senghor at Dakar, and Senghor's reply.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 267. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Paye, Senghor.'
+    tags: [name:de-gaulle-charles, name:paye, name:senghor-leopold-sedar, ok:fields-place]
   - id: cal.1962-10-16.missile-crisis
     when: Oct. 16
     date: '1962-10-16'
@@ -4220,6 +4276,15 @@ entries:
     c: Riese, the German member of the Court of Justice of the European Communities, announces by letter his early resignation, to take effect Jan. 31, 1963.
     n: '[[w.kabinettsprotokolle-1962]], 58th session ([Dec. 19, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/a47e1283-2438-4b68-8b51-3d97a934ab3e)), TOP 2, n.5. Made public: [[w.kabinettsprotokolle-1962]] (the print volume, Oldenbourg, 2005; the Bundesarchiv''s online edition). To check: Riese''s letter of Oct. 17, 1962; the Foreign Office''s note of Oct. 26, 1962, PA AA B 130, vol. 2111 (cited there). See [[cal.1962-12-19.europe-and-the-alliance-federal-republic]], [[cal.1962-12-19.west-germany-2]]. Names: Riese. Check: the place.'
     tags: [polity:de, name:otto-riese]
+  - id: cal.1962-10-17.africa
+    when: Oct. 17
+    date: '1962-10-17'
+    place: paris
+    thread: africa
+    also: [france]
+    c: 'Élysée: de Gaulle with Kayibanda, President of Rwanda.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 420. Names: de Gaulle, Kayibanda.'
+    tags: [name:de-gaulle-charles, name:kayibanda-gregoire]
   - id: cal.1962-10-18.missile-crisis
     when: Oct. 18
     date: '1962-10-18'
@@ -4557,12 +4622,22 @@ entries:
     place: paris
     thread: france
     c: Élysée, radio and television, ten days before the referendum. De Gaulle asks for Yes to election by universal suffrage; if No, or a weak Yes, his task will be over at once and for good.{1} The old parties and all the factious, he says, want No.{2}
-    n: '[[w.gaulle-discours-et-messages-vol]], 34–36. Names: de Gaulle.'
+    n: '[[w.gaulle-discours-et-messages-vol]], 34–36; [[w.gaulle-lettres-notes-et-carnets-1986]], 420 (the address). Names: de Gaulle.'
     src:
       c: ac8e989a
       rows:
         - 'w.gaulle-discours-et-messages-vol 34–36: 1, 2'
+        - 'w.gaulle-lettres-notes-et-carnets-1986 420: ?'
     tags: [name:de-gaulle-charles]
+  - id: cal.1962-10-18.africa-algeria-morocco
+    when: Oct. 18
+    date: '1962-10-18'
+    place: paris
+    thread: africa-algeria-morocco
+    also: [france]
+    c: 'De Gaulle to Burin des Roziers: the cathedral of Algiers belongs to the French state and passes only by agreement of the two states; France cannot approve its deconsecration by the archbishop alone, nor its use by Algeria for a feast that, he says, is bound to be insulting or even hostile to the French; tell Algiers it will affect France''s application of Évian.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 268. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Burin des Roziers. Check: the place.'
+    tags: [name:de-gaulle-charles, name:etienne-burin-des-roziers]
   - id: cal.1962-10-19.missile-crisis
     when: Oct. 19
     date: '1962-10-19'
@@ -5378,11 +5453,12 @@ entries:
       - cal.1962-10-20.india-and-china
       - cal.1962-10-20.china-3
     c: The Defense Ministry's spokesman issues a statement on the Indian invading forces' general attack on the Chinese frontier troops in the eastern and western sectors of the boundary. China's proposals to settle the boundary by talks have been repeatedly refused by the Indian government. The Chinese frontier troops were attacked by the Indian army after long preparation. China has no other choice but to hit back firmly and recover the territory the Indian troops have seized.
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 248 (Oct. 20, 1962). The order: after [[cal.1962-10-20.china-3]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao-2001]], 247–248, its order on the pages). Check: the place.'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 248 (Oct. 20, 1962); [[w.gaulle-lettres-notes-et-carnets-1986]], 420 (a border war, Oct. 20–22). The order: after [[cal.1962-10-20.china-3]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao-2001]], 247–248, its order on the pages). Check: the place.'
     src:
       c: 08cce05f
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 248: all'
+        - 'w.gaulle-lettres-notes-et-carnets-1986 420: ?'
     tags: [polity:prc, polity:in, a:polity:prc]
   - id: cal.1962-10-20.soviet-union-2
     when: Oct. 20
@@ -5862,6 +5938,13 @@ entries:
         - 'w.nongye-jitihua-zhongyao-wenjian 650–55: ?'
         - 'w.nongye-jitihua-zhongyao-wenjian 651–55: 2'
     tags: [polity:prc, vis:only:prc, a:place:hunan, a:place:xinan-hebei, a:place:ningxiang]
+  - id: cal.1962-10-21.france
+    when: Oct. 21
+    date: '1962-10-21'
+    thread: france
+    c: 'De Gaulle thanks Robert Aron for *Les Origines de la guerre d''Algérie*, objective and well founded: History may say the war had to be and had to be ended; and Emmanuel d''Astier for *Sur Saint-Simon*.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 268-269. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Aron, d''Astier.'
+    tags: [name:de-gaulle-charles, name:robert-aron, name:emmanuel-dastier-de-la-vigerie]
   - id: cal.1962-10-22.missile-crisis-2
     when: Oct. 22
     date: '1962-10-22'
@@ -6358,13 +6441,14 @@ entries:
     thread: missile-crisis-diplomacy
     also: [france]
     c: 'Paris, 5 p.m.{1} Acheson, with Lyon, gives de Gaulle the President''s letter and the first part of his address;{2} Sherman Kent ready with the photographs.{3} De Gaulle: no French objection to the blockade, though he doubts it will get the missiles out;{4} Moscow more likely to answer in Berlin; "France will act in accord with you."{5} He appreciates being informed, after the decision.{6}'
-    n: '[FRUS 1961–63, XI: Cuban Missile Crisis and Aftermath, doc. 46](https://history.state.gov/historicaldocuments/frus1961-63v11/d46) (Lyon to Rusk, 9 p.m.). [[w.sorensen-kennedy]], 697, 705 (Acheson the emissary to de Gaulle and NATO; de Gaulle''s backing, no complaint of no advance consultation); [[w.gaulle-discours-et-messages-vol]], xviii. See [[cal.1962-10-22.missile-crisis-8]]. Names: Acheson, de Gaulle, Kent.'
+    n: '[FRUS 1961–63, XI: Cuban Missile Crisis and Aftermath, doc. 46](https://history.state.gov/historicaldocuments/frus1961-63v11/d46) (Lyon to Rusk, 9 p.m.). [[w.sorensen-kennedy]], 697, 705 (Acheson the emissary to de Gaulle and NATO; de Gaulle''s backing, no complaint of no advance consultation); [[w.gaulle-discours-et-messages-vol]], xviii; [[w.gaulle-lettres-notes-et-carnets-1986]], 420 (dates the talks with Acheson and Dixon Oct. 21). Check: the 1986 chronology of the *Lettres, notes et carnets* dates de Gaulle''s talks with Acheson Oct. 21; de Gaulle''s letter of Oct. 22 puts Acheson that afternoon. See [[cal.1962-10-22.missile-crisis-8]]. Names: Acheson, de Gaulle, Kent.'
     src:
       c: f1ab66e8
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v11/d46: 1, 2, 3, 4, 5, 6'
         - 'w.sorensen-kennedy 697, 705: 2, 4, 6'
         - 'w.gaulle-discours-et-messages-vol xviii: 1, 2, 3, 4, 5, 6'
+        - 'w.gaulle-lettres-notes-et-carnets-1986 420: ?'
     tags: [name:acheson-dean-g, name:de-gaulle-charles, name:kent-sherman, a:place:paris, a:place:moscow, a:place:berlin, a:polity:fr]
   - id: cal.1962-10-22.missile-crisis-23
     when: Oct. 22
@@ -6925,6 +7009,17 @@ entries:
     c: Fanfani places a call to London; Macmillan says he will send him a message the next day.
     n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 22). Made public: Wilson Center Digital Archive. Names: Fanfani, Macmillan. Check: the year the Archive posted the document.'
     tags: [name:fanfani-amintore, name:macmillan-harold, a:place:london]
+  - id: cal.1962-10-22.missile-crisis-diplomacy-9
+    when: Oct. 22
+    date: '1962-10-22'
+    place: paris
+    thread: missile-crisis-diplomacy
+    also: [britain]
+    follows:
+      - cal.1962-10-22.missile-crisis-22
+    c: 'De Gaulle to Macmillan: he has seen Dixon and told him what Kennedy wrote and had Acheson say that afternoon, and what he answered; with Macmillan he expects a hard time and close touch between the two governments.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 269. Made public: *Lettres, notes et carnets*, t. 9 (1986). The order: after [[cal.1962-10-22.missile-crisis-22]], [[w.gaulle-lettres-notes-et-carnets-1986]], 269 (Acheson''s message "this afternoon"). Names: de Gaulle, Macmillan, Dixon, Kennedy, Acheson. Check: the place.'
+    tags: [name:de-gaulle-charles, name:macmillan-harold, name:dixon-pierson-john, name:kennedy-john-f, name:acheson-dean-g, ok:fields-time]
   - id: cal.1962-10-23.missile-crisis
     when: Oct. 23
     date: '1962-10-23'
@@ -6975,13 +7070,14 @@ entries:
     place: nyc
     thread: missile-crisis-diplomacy
     c: 'Stevenson to the Security Council from 4 p.m., his text finished as he speaks; the OAS resolution handed to him in the course of it. Kennedy wires him: "It has given our cause a great start."'
-    n: '[[w.department-of-state-bulletin]], [Nov. 12, 1962, 723](https://archive.org/details/departmentofstat4762unit/page/723/mode/1up) (the statement of Oct. 23). [[w.schlesinger-thousand-days-1965]], 813–14. [[w.sorensen-kennedy]], 706. See [[cal.1962-10-16.missile-crisis]]. Names: Stevenson, Kennedy.'
+    n: '[[w.department-of-state-bulletin]], [Nov. 12, 1962, 723](https://archive.org/details/departmentofstat4762unit/page/723/mode/1up) (the statement of Oct. 23). [[w.schlesinger-thousand-days-1965]], 813–14; [[w.gaulle-lettres-notes-et-carnets-1986]], 420 (the United States takes Cuba to the Security Council). [[w.sorensen-kennedy]], 706. See [[cal.1962-10-16.missile-crisis]]. Names: Stevenson, Kennedy.'
     src:
       c: e1aa2a8a
       rows:
         - 'https://archive.org/details/departmentofstat4762unit/page/723/mode/1up: all'
         - 'w.schlesinger-thousand-days-1965 813–14: all'
         - 'w.sorensen-kennedy 706: all'
+        - 'w.gaulle-lettres-notes-et-carnets-1986 420: ?'
     tags: [name:stevenson-adlai-e, name:kennedy-john-f]
   - id: cal.1962-10-23.missile-crisis-5
     when: Oct. 23
@@ -8411,7 +8507,7 @@ entries:
     thread: france
     also: [finland]
     c: 'Orly. De Gaulle welcomes Kekkonen, President of Finland, on a state visit: Finland''s courage to survive and effort to develop; he wishes to talk over Europe''s grave problems.'
-    n: '[[w.gaulle-discours-et-messages-vol]], 37. Names: de Gaulle, Kekkonen.'
+    n: '[[w.gaulle-discours-et-messages-vol]], 37; [[w.gaulle-lettres-notes-et-carnets-1986]], 420 (the visit, Oct. 24–27). Names: de Gaulle, Kekkonen.'
     tags: [name:de-gaulle-charles, name:kekkonen-urho]
   - id: cal.1962-10-24.france-2
     when: Oct. 24
@@ -8428,6 +8524,15 @@ entries:
       rows:
         - 'w.gaulle-discours-et-messages-vol 38–40: 1, 2'
     tags: [name:de-gaulle-charles, name:kekkonen-urho]
+  - id: cal.1962-10-24.missile-crisis-diplomacy-15
+    when: Oct. 24
+    date: '1962-10-24'
+    place: paris
+    thread: missile-crisis-diplomacy
+    also: [france]
+    c: 'Communiqué of the Council of Ministers: France understands Washington''s concern at the recent and growing installation of Soviet offensive weapons in Cuba; notes the measures in the Caribbean; holds Cuba distinct from other regions but, on Europe''s security, the Atlantic alliance''s engagements remain the basis of its policy.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 270. Check: the place.'
+    tags: [name:de-gaulle-charles]
   - id: cal.1962-10-25.missile-crisis
     when: Oct. 25
     date: '1962-10-25'
@@ -9529,7 +9634,7 @@ entries:
     place: paris
     thread: france
     c: 'Élysée, radio and television, two days before the referendum. De Gaulle: the old parties and the factious call for No; if the nation disowns him or gives only a doubtful confidence, his historic task is impossible and ended.'
-    n: '[[w.gaulle-discours-et-messages-vol]], 40–41. Names: de Gaulle.'
+    n: '[[w.gaulle-discours-et-messages-vol]], 40–41; [[w.gaulle-lettres-notes-et-carnets-1986]], 420 (the address). Names: de Gaulle.'
     tags: [name:de-gaulle-charles]
   - id: cal.1962-10-26.france-2
     when: Oct. 26
@@ -9537,6 +9642,15 @@ entries:
     thread: france
     c: The Cartel des Non publishes a common program of action, signed for the CNIP, the Radical Party, the MRP and the Socialist Party.
     n: '[[w.gaulle-discours-et-messages-vol]], 42.'
+  - id: cal.1962-10-26.missile-crisis-diplomacy-7
+    when: Oct. 26
+    date: '1962-10-26'
+    place: paris
+    thread: missile-crisis-diplomacy
+    also: [west-germany]
+    c: 'De Gaulle to Adenauer, answering letters of Oct. 17 and 18: awaiting Bonn''s reply on French cooperation proposals, the more as the crisis calls for closer ties; Cuba shows, for the first time, an elementary American reflex of security; no will to war visible in Moscow or Washington, but the gravest consequences possible; blockade a specifically American affair, but if it touches Europe, Berlin above all, the alliance is France''s firm policy.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 270-271. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Adenauer. Check: the place.'
+    tags: [name:de-gaulle-charles, name:adenauer-konrad]
   - id: cal.1962-10-27.missile-crisis-2
     when: Oct. 27
     date: '1962-10-27'
@@ -10263,7 +10377,7 @@ entries:
     follows:
       - cal.1962-10-28.soviet-union-leadership
     c: 'Radio Moscow: the missiles to be dismantled and returned.{1} Castro refuses inspection.{2}'
-    n: '[FRUS 1961–63, XI, doc. 102](https://history.state.gov/historicaldocuments/frus1961-63v11/d102). Statement by the President Following the Soviet Decision To Withdraw Missiles from Cuba, [1962 Pub. Papers 815](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=875) (Oct. 28, 1962). [[w.reeves-president-kennedy]], 423–24 (the broadcast); [[w.fursenko-one-hell-of-a]], 284–87 (the Presidium at Novo-Ogarevo; Dobrynin''s report read to it; the letter dictated there); [[w.rusk-as-i-saw-it-1990]], 241; [[w.sorensen-kennedy]], 716–17 (the broadcast); [[w.fursenko-khrushchevs-cold-war]], 490, 494 (the broadcast; Castro''s five points: the sanctions, subversion, "piratical attacks," the overflights, Guantánamo; no UN inspectors); [[w.thomas-robert-kennedy]], 230 (Rusk calls Robert Kennedy at the horse show before 10 a.m.; Khrushchev''s retreat broadcast); [[w.sorensen-kennedy]], 720 (Castro, "whoever tries to inspect Cuba must come in battle array," insists on five conditions); [[w.prezidium-tsk-kpss-1954]], III, 374–78 (P 63/I and the text of the message: the arms called offensive to be dismantled, crated and returned to the Soviet Union; not the radio, nor Castro); [[w.salinger-with-kennedy]], 273 (Salinger hears the radio flash driving to work: Khrushchev agrees to withdraw the missiles and tear down the sites for a guarantee against invasion; not Castro); [[w.macfarquhar-origins-of-the-cultural]], III, 316 (Khrushchev agrees on Oct. 28 to remove the missiles and dismantle the installations; the book''s table also dates the stopping of the first ship by the US Navy Oct. 26); [[w.yang-shangkun-riji]], II, 220 (Oct. 28, 1962; as noted at Peking: the Soviet Union has ordered the offensive weapons in Cuba dismantled); [[w.brothers-in-arms]], 382 (Deng Xiaoping''s speech of July 8, 1963, in the Soviet record, quoting Khrushchev''s letters to Kennedy of Oct. 27 and 28 together: "You are working toward the preservation of peace"; his "satisfaction" at Kennedy''s "sense of moderation"); [[w.gaulle-discours-et-messages-vol]], xviii, 52 n.1. [[w.ball-past-has-another-pattern]], 307 (the broadcast). After the Presidium of about noon at the dacha; before 10 a.m. in Washington, when Rusk calls Robert Kennedy: [[w.thomas-robert-kennedy]], 230. To check: [[w.beschloss-crisis-years]], 431–575 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 316 n.106a); [[w.khrushchev-khrushchev-remembers]], 498, 504 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 316 n.106c); Bulletin of the Cold War International History Project, No. 5, Spring 1995 ([[w.scholars-bulletin-of-the-cold]]), 58 ff. (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 316 n.106e). See [[cal.1962-10-16.missile-crisis]]. Names: Khrushchev, Castro.'
+    n: '[FRUS 1961–63, XI, doc. 102](https://history.state.gov/historicaldocuments/frus1961-63v11/d102). Statement by the President Following the Soviet Decision To Withdraw Missiles from Cuba, [1962 Pub. Papers 815](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=875) (Oct. 28, 1962). [[w.reeves-president-kennedy]], 423–24 (the broadcast); [[w.fursenko-one-hell-of-a]], 284–87 (the Presidium at Novo-Ogarevo; Dobrynin''s report read to it; the letter dictated there); [[w.rusk-as-i-saw-it-1990]], 241; [[w.sorensen-kennedy]], 716–17 (the broadcast); [[w.fursenko-khrushchevs-cold-war]], 490, 494 (the broadcast; Castro''s five points: the sanctions, subversion, "piratical attacks," the overflights, Guantánamo; no UN inspectors); [[w.thomas-robert-kennedy]], 230 (Rusk calls Robert Kennedy at the horse show before 10 a.m.; Khrushchev''s retreat broadcast); [[w.sorensen-kennedy]], 720 (Castro, "whoever tries to inspect Cuba must come in battle array," insists on five conditions); [[w.prezidium-tsk-kpss-1954]], III, 374–78 (P 63/I and the text of the message: the arms called offensive to be dismantled, crated and returned to the Soviet Union; not the radio, nor Castro); [[w.salinger-with-kennedy]], 273 (Salinger hears the radio flash driving to work: Khrushchev agrees to withdraw the missiles and tear down the sites for a guarantee against invasion; not Castro); [[w.macfarquhar-origins-of-the-cultural]], III, 316 (Khrushchev agrees on Oct. 28 to remove the missiles and dismantle the installations; the book''s table also dates the stopping of the first ship by the US Navy Oct. 26); [[w.yang-shangkun-riji]], II, 220 (Oct. 28, 1962; as noted at Peking: the Soviet Union has ordered the offensive weapons in Cuba dismantled); [[w.brothers-in-arms]], 382 (Deng Xiaoping''s speech of July 8, 1963, in the Soviet record, quoting Khrushchev''s letters to Kennedy of Oct. 27 and 28 together: "You are working toward the preservation of peace"; his "satisfaction" at Kennedy''s "sense of moderation"); [[w.gaulle-discours-et-messages-vol]], xviii, 52 n.1; [[w.gaulle-lettres-notes-et-carnets-1986]], 420 (the Russians accept withdrawal under American air and sea control). [[w.ball-past-has-another-pattern]], 307 (the broadcast). After the Presidium of about noon at the dacha; before 10 a.m. in Washington, when Rusk calls Robert Kennedy: [[w.thomas-robert-kennedy]], 230. To check: [[w.beschloss-crisis-years]], 431–575 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 316 n.106a); [[w.khrushchev-khrushchev-remembers]], 498, 504 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 316 n.106c); Bulletin of the Cold War International History Project, No. 5, Spring 1995 ([[w.scholars-bulletin-of-the-cold]]), 58 ff. (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 316 n.106e). See [[cal.1962-10-16.missile-crisis]]. Names: Khrushchev, Castro.'
     src:
       c: affedac6
       rows:
@@ -10290,6 +10404,7 @@ entries:
         - 'w.yang-shangkun-riji II, 220: 1'
         - 'w.brothers-in-arms 382: ?'
         - 'w.gaulle-discours-et-messages-vol xviii, 52 n.1: 1, 2'
+        - 'w.gaulle-lettres-notes-et-carnets-1986 420: ?'
     tags: [name:castro-fidel, name:khrushchev-nikita-s, a:place:moscow]
     time_range:
       - 1962-10-28T09:00Z
@@ -10797,7 +10912,7 @@ entries:
     date: '1962-10-28'
     thread: france
     c: The referendum adopts the election of the President by universal suffrage, 13,150,516 Yes to 7,974,538 No, more than three fifths of votes cast.
-    n: '[[w.gaulle-discours-et-messages-vol]], xviii, 42; [[w.gaulle-discours-et-messages-5]], Jan. 8, 1966, at the Élysée, n.3, and Feb. 21, 1966, on the election, n.7. Check: the share: the volume''s note gives 61.7 percent Yes.'
+    n: '[[w.gaulle-discours-et-messages-vol]], xviii, 42; [[w.gaulle-discours-et-messages-5]], Jan. 8, 1966, at the Élysée, n.3, and Feb. 21, 1966, on the election, n.7. [[w.gaulle-lettres-notes-et-carnets-1986]], 420 (more than 62 percent). Check: the share: the volume''s note gives 61.7 percent Yes.'
   - id: cal.1962-10-29.japan-and-korea
     when: Oct. 29
     date: '1962-10-29'
@@ -11587,6 +11702,15 @@ entries:
       - 1962-10-30T10:00Z
     time_band: afternoon
     time_zone: Asia/Shanghai
+  - id: cal.1962-10-30.africa
+    when: Oct. 30
+    date: '1962-10-30'
+    place: paris
+    thread: africa
+    also: [france]
+    c: 'Élysée: de Gaulle with Maurice Yaméogo.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 421. Names: de Gaulle, Yaméogo.'
+    tags: [name:de-gaulle-charles, name:maurice-yameogo]
   - id: cal.1962-10-31.cuba
     when: Oct. 31
     date: '1962-10-31'
@@ -12428,3 +12552,13 @@ entries:
     c: 'Council of Ministers: de Gaulle stresses the great import of the nation''s positive answer.'
     n: '[[w.gaulle-discours-et-messages-vol]], 42. Names: de Gaulle. Check: the place.'
     tags: [name:de-gaulle-charles]
+  - id: cal.1962-10.france-2
+    when: Oct., early
+    date: 1962-10
+    at: before 1962-10-16
+    place: paris
+    thread: france
+    also: [press-and-broadcasting]
+    c: 'De Gaulle to Burin des Roziers on referendum broadcasts: six parties each twelve minutes at one go, three on the 16th and three on the 17th, before he speaks on the 18th; at least the time of himself, Pompidou and Fouchet together; no yielding to opponents'' howls.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 265-266. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Burin des Roziers, Pompidou, Fouchet. Check: the place.'
+    tags: [name:de-gaulle-charles, name:etienne-burin-des-roziers, name:pompidou-georges-j-r, name:fouchet-christian]
