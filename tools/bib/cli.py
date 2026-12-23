@@ -88,8 +88,7 @@ def derived_tags(series, lst, sec, e):
     return t
 
 
-def all_tags(series, lst, sec, e):
-    return list(e.get("tags", [])) + derived_tags(series, lst, sec, e)
+STORED_ONLY = ("name:", "a:", "topic:", "status:", "source:", "ok:")      # never derived (derived_tags)
 
 
 def resolve_list(series, name):
@@ -156,17 +155,23 @@ def cmd_find(series, a):
                 continue
             if a.until and (not d or d[:len(a.until)] > a.until):
                 continue
-            if a.tag:
-                if canon_q is None:                       # a polity asked for by its old id (ruling 67)
-                    f = store.polity_canon() or str
-                    canon_q = [f(t) for t in a.tag]
-                tags = all_tags(series, l, s, e)
-                if not all(any(t == x or t.endswith(":") and x.startswith(t) for x in tags) for t in canon_q):
-                    continue
             if terms:
                 hay = store.fold(" ".join([e["id"]] + [plain(x) for x in [e.get("s"), e.get("r"), e.get("n"), e.get("when")] + store.as_list(e.get("c")) if x]))
                 if not all(any(x in hay for x in t) for t in terms):
                     continue
+            if a.tag:
+                if canon_q is None:                       # a polity asked for by its old id (ruling 67)
+                    f = store.polity_canon() or str
+                    canon_q = [f(t) for t in a.tag]
+                def has(tags, t):
+                    return any(t == x or t.endswith(":") and x.startswith(t) for x in tags)
+                left = [t for t in canon_q if not has(e.get("tags", []), t)]      # the stored tags first: the derived
+                if any(t.startswith(STORED_ONLY) for t in left):                  # ones cost far more
+                    continue
+                if left:
+                    derived = derived_tags(series, l, s, e)
+                    if not all(has(derived, t) for t in left):
+                        continue
             n += 1
             if n > a.limit:
                 continue
