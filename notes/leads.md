@@ -608,6 +608,9 @@ CQ Weekly Report, 1968-06-07:
 - The Ohio barbershop case of "last month" (p. 219) and the Jacksonville golf course case (p. 222): names and days.
 - What Colmer read "a few weeks ago" of Russia's "great chief" (p. 240); Willis's bill on Supreme Court jurisdiction, number and date (p. 304); the Federal judges' session on sentencing (p. 303).
 - Marches planned on Albany, N.Y. (p. 204): days. Segni's address to Congress (p. 217): the Record.
+### CQ Weekly Report, Jan. 29, 1960 (Dec. 23, 2026; notes/book-checks/cq-weekly-report-cq-1960-01-29-*.md)
+- S. Rept. 1032 (Senate Permanent Investigations) and S. Rept. 1043 (Joint Economic Committee), 86th Cong.: named at CQ 158 and 172 (`cal.1960-01-26.economy-2`), not read.
+- The Senators' individual votes on S. 2436, CQ 176: not read from the page image (`cal.1960-01-25.congress` has the tally and CQ's names paired or announced).
 
 ### The building trades (Nov. 4, 2026; inbox/2026-11-04-building-trades.yaml)
 - The Cleveland Plan, 1966-67: the OFCC's pre-award manning requirements on federally assisted construction in Cleveland, and their suspension; the days not found. Upheld in the State courts after the span: *Weiner v. Cuyahoga Community College Dist.*, 19 Ohio St. 2d 35 (1969) (recalled; the page to check). Graham, *Civil Rights Era*; Sugrue, *Affirmative Action from Below*.

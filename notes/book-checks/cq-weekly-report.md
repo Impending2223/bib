@@ -93,10 +93,18 @@ issue | Drive id of the text
 1961-08-25 | `1BQAvoGzo4u2GqqSdmz86iNF00Pw60Wxe`
 1961-09-01 | `1-urpw9MC__khcKTDTkJT9ySfHPFGF3Sh`
 1961-09-08 | `1_TuHjaIocILPo5zpe71Ze0KDWfeFtfwj`
+1961-09-15 | `1s_qTB8HTZSzx_WjZCxwP4vwpCcfHoZv5`
+1961-09-22 | `1YBBtWJmG_lqCt957eiN4FJsH2cgFQ5PO`
+1961-09-29 | `1Q4MEvNzc4qO2FRp46wRnZuWECOlBRufi`
+1961-10-06 | `1c0r-dw_6DZZ7KrV2O0ygrFypiCuBW7w8`
+1961-10-13 | `1PT_DBTdrIF9gSXv7jFFl7qXbvKhv4LgE`
+1961-10-20 | `11_XCpQxSnrfzj5JpwPML1M0ZOYj9-cXH`
+1961-10-27 | `19gEAuO3z87YdHernW3OnLPKf0khPSasY`
+1961-11-03 | `1tIvkx_I0y9hn-sgAD2vkfn7h-4rXJZ-p`
 
 ## Read
 
-Whole, by a Sonnet and three Haiku readers, their findings in `cq-weekly-report-<date>.md`: Jan. 1, 8, 15 and 22, 1960.
+Whole, by a Sonnet and three Haiku readers, their findings in `cq-weekly-report-<date>.md`: Jan. 1, 8, 15, 22 and 29, 1960.
 
 Before that, by the run jan-1960-names: Jan. 15, p. 91; Jan. 29, p. 140. Left: every other page of both issues (contents and thumbnails seen only to find the pages; no unit taken from them). The Morton statement that begins at the foot of p. 140 runs onto p. 141 and is left with it.
 
