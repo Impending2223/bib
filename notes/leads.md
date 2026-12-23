@@ -4288,3 +4288,21 @@ Undated in the book, for another source:
 - Airgram A-205 from Warsaw, Sept. 8, the full report of the 131st meeting: `cal.1966-09-07.china-2`.
 - *American Foreign Policy: Current Documents, 1966*, 643-644, and the joint statement with Ne Win of Sept. 9 (American Presidency Project): `cal.1966-09-09.burma`.
 - C. L. Sulzberger, *Age of Mediocrity*, 278-282, Adenauer's interview of Aug. 2; no card in the works catalogue: `cal.1966-08-02.west-germany`.
+
+
+## FRUS documents of Sept. 8-14, 1966 (frus-1966-09-2, Dec. 23, 2026)
+
+### Sources not reached
+- Herring, *Secret Diplomacy of the Vietnam War*, 249–253, the Marigold telegrams (cal.1966-09-04.vietnam-marigold, -09-08, -09-12, -09-14).
+- FRUS XVIII, doc. 312, Rusk and Rafael (cal.1966-09-13.middle-east-dimona-2); doc. 310, the refugee talk (cal.1966-09-07.israel).
+- INR's note, IV, doc. 231 nn.2–3: the CIA study and the Canadian ICC reports, not identified (cal.1966-09-14.vietnam-hanoi).
+
+### Days, places and names to find
+- The day of China's letter on disarmament (cal.1966-09-08.china-2).
+- What Haile Selassie said of Nyerere's speech, and the speech's day (cal.1966-09-11.africa).
+- The Secretary of Agriculture and Upper Volta's President are named by office in the minutes (cal.1966-09-13.foreign-aid-4); the two soldiers of the Medals of Honor (cal.1966-09-13.foreign-aid-5).
+- The bishop Gaud called (cal.1966-12-05.health).
+
+09-2's cite and Check on `cal.1966-09-09.somalia` went into frus-1966-09-4, which adds that entry.
+
+Merger (frus-1966-09-5): the two XIV, doc. 174 cites on `cal.1966-09-22.space` and `cal.1966-09-24.vietnam-diplomacy` moved into the frus-1966-09-5 patch, which adds those entries; their ops taken out of this patch.

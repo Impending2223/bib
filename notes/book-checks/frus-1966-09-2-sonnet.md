@@ -1,6 +1,6 @@
 # FRUS 1964–68, Sept. 8–14, 1966 (frus-1966-09-2, Sonnet reader, Dec. 23, 2026)
 
-Patch: `inbox/2026-12-23-frus-1966-09-2-sonnet.yaml` (121 new entries, additive ops on entries already in or claimed by other runs; patch-check 0 errors once 08-4 and 09-1 are in (three links point to their entries); the warnings are all "also holds" or "a duplicate at the merge?" pairs, read and kept as distinct units). Witnesses: `inbox/witnesses/2026-12-23-frus-1966-09-2-sonnet.yaml` (38 rows, none read).
+Patch: `inbox/2026-12-23-frus-1966-09-2-sonnet.yaml` (121 new entries, additive ops on entries already in or claimed by other runs; patch-check 0 errors at the merge; the warnings are all "also holds" or "a duplicate at the merge?" pairs, read and kept as distinct units). Witnesses: `inbox/witnesses/2026-12-23-frus-1966-09-2-sonnet.yaml` (38 rows, none read).
 
 ## Copy and offset
 
@@ -24,7 +24,9 @@ No place where the document and the act give none and the act is not a paper of 
 
 ## The merger's changes before the merge
 
-Five of the reader's adds that another run tells were turned into cites on that run's entry (the ops wait until it lands): Campobello fishing talk, 08-4 (cal.1966-08-21.canada-3); the Mogadishu proposal, 09-4 (cal.1966-09-09.somalia, with a Check: Hamilton gives the proposal as the Soviet Ambassador's); the Rusk and Gromyko talks of Sept. 22 and 24, 09-5 (cal.1966-09-22.space, cal.1966-09-24.vietnam-diplomacy); the NSC of Sept. 15, 09-3 (cal.1966-09-15.united-nations-3); that op was then moved into 09-3's add by 09-3's merger and taken out of this patch. The place-key `campobello` is left to 08-4. China's disarmament letter is 09-1's cal.1966-09-06.china-2 (FRUS XXX, doc. 181 n.2), which settles the Check on its day. Held keys: mason-edward-s, wood-c-tyler, marcos-imelda-romualdez.
+Five of the reader's adds that another run tells were turned into cites on that run's entry (the later mergers have since taken these cites into their runs): Campobello fishing talk, 08-4 (cal.1966-08-21.canada-3); the Mogadishu proposal, 09-4 (cal.1966-09-09.somalia, with a Check: Hamilton gives the proposal as the Soviet Ambassador's); the Rusk and Gromyko talks of Sept. 22 and 24, 09-5 (cal.1966-09-22.space, cal.1966-09-24.vietnam-diplomacy); the NSC of Sept. 15, 09-3 (cal.1966-09-15.united-nations-3); that op was then moved into 09-3's add by 09-3's merger and taken out of this patch. The place-key `campobello` is left to 08-4. China's disarmament letter is 09-1's cal.1966-09-06.china-2 (FRUS XXX, doc. 181 n.2), which settles the Check on its day. Held keys: mason-edward-s, wood-c-tyler, marcos-imelda-romualdez.
+
+Merged Dec. 23: 33 duplicate flags, each compared and kept as distinct units; `rafael-gideon` retagged `gideon-rafael`; the rows edward-s-mason, c-tyler-wood and mrs-marcos taken out.
 
 ## Passed over
 
