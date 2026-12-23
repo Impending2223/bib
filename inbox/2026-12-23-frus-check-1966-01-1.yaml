@@ -1,0 +1,302 @@
+patch: frus-check-1966-01-1
+by: frus-check-1966-01-1, Sonnet
+ops:
+  - add:
+      entry:
+        id: cal.1966-01-02.taiwan
+        when: Jan. 2
+        date: '1966-01-02'
+        place: washington
+        thread: taiwan
+        also: [vietnam]
+        follows: [cal.1966-01-01.taiwan]
+        c: 'Humphrey to Johnson: Chiang looks rather old but very healthy, ruddy, in full command, no sign of senility; the talk extremely friendly, with no pressing for decisions and no chagrin at not being consulted lately. All Asian leaders have shown some concern at U.S. intentions, stirred by the peace program. Humphrey gave the Chinese people Johnson''s greetings at the airport, on arrival and departure.'
+        n: '[FRUS 1964–68, XXX, doc. 116](https://history.state.gov/historicaldocuments/frus1964-68v30/d116) (sent Jan. 2, 1745Z). Made public: FRUS 1964–68, XXX (1998). See [[cal.1966-01-01.taiwan]]. Names: Humphrey, Johnson, Chiang.'
+        tags: [name:humphrey-hubert-h, name:johnson-lyndon-b, name:chiang-kai-shek, 'ok:fields-time']
+  - edit:
+      id: cal.1966-01-01.vietnam-diplomacy
+      base: ead54d14
+      kind: expand
+      set:
+        c: 'Lodge to Rusk: the Front should come only within Hanoi''s delegation. Inviting it under any formula would legitimize terror, collapse the Saigon government and send fence-sitters neutralist; Rapacki''s formula worse, equating a "rebel murder group" with bodies such as the Catholic Church. Hanoi itself cares little about the point; conceding it would toughen Hanoi. Seating the Front recalls the 1953 Communist bid to seat the Soviets as neutrals at the Korean conference. Calm before talks is "dangerously unrealistic": pressure before and during. No parallel gesture to expect. Flexibility on the Front "can be fatal"; reaffirm the old stand quickly. He hopes the peace effort succeeds.'
+  - edit:
+      id: cal.1966-01-02.vietnam
+      base: 59f1c753
+      set:
+        when: Jan. 1
+        date: '1966-01-01'
+        n: '[FRUS 1964–68, IV, doc. 1](https://history.state.gov/historicaldocuments/frus1964-68v04/d1) (n.4, on telegram 1865, Jan. 1). [[w.gibbons-u-s-government-and]], IV, 131 n.55. Reply: [[cal.1966-01-04.vietnam]]. FRUS 1964–68, IV, doc. 1 n.4 dates telegram 1865 Jan. 1. Check: Gibbons dates the cable Jan. 1 and Jan. 2. The order: after [[cal.1966-01-01.vietnam-diplomacy]], FRUS 1964–68, IV, doc. 1 n.4, thanking Lodge for telegram 2343. Names: Rusk, Lodge.'
+      unset: [time_range, time_band, time_zone, range_basis]
+      settles: ['Check: FRUS 1964–68, IV, doc. 1 n.4 dates telegram 1865 Jan. 1.']
+  - edit:
+      id: cal.1966-01-01.taiwan
+      base: 8929e4bf
+      kind: expand
+      set:
+        c: 'Humphrey with Chiang Kai-shek, his account to Johnson: the enemy in Southeast Asia, Chiang says, is Communist China, not the Viet Cong or Hanoi; Asian manpower with American logistics, weapons no substitute; the Soviets, committed only against a U.S. attack, would not intervene in a civil war made by a return to the mainland; details of that and of cooperation can wait on agreeing who the enemy is. The peace offensive "wise and effective," Russia''s moves to be watched. Humphrey: no peace leaving friends unprotected; after failure Johnson decides, but all measures to defeat aggression would follow. Johnson''s greetings given; Chiang asks after his health and sends best wishes.'
+  - add:
+      entry:
+        id: cal.1966-01-03.vietnam-diplomacy-5
+        when: Jan. 3
+        date: '1966-01-03'
+        time: 1966-01-03T15:00Z
+        time_zone: Europe/Paris
+        place: paris
+        thread: vietnam-diplomacy
+        part_of: cal.1966-01-03.vietnam-diplomacy-3
+        c: 'Sung asks Sturm why the four points cannot be taken as published; South Vietnam, says Sturm, cannot be bound to the NLF''s program. "Then you ignore wishes of the people"; the Front is far from all the people, Sturm answers, but can be consulted like anyone else, and cites Johnson: everything in the basket of peace except South Vietnam''s liberty. Sung: "all your actions are warlike," McNamara''s word that war would go on after the Haiphong power plant bombing, reinforcements pouring in. Sturm: the military wage war until told to wage peace; the build-up goes on. Sung: does Saigon''s government really exist? Any interested party''s four points can be considered, Sturm says; Sung: the DRV''s must be the basis.'
+        n: '[FRUS 1964–68, IV, doc. 4](https://history.state.gov/historicaldocuments/frus1964-68v04/d4) (at 4 p.m., 6 Rue Vineuse). Made public: FRUS 1964–68, IV (1998). To check: McNamara''s press conference of Dec. 16, 1965 (cited by FRUS 1964–68, IV, doc. 4 n.5). See [[cal.1966-01-03.vietnam-diplomacy-3]]. Names: Sturm, Vo Van Sung, Johnson, McNamara. Check: the day of McNamara''s statement, which the note takes for his press conference.'
+        tags: [name:sturm-paul-j, name:vo-van-sung, name:johnson-lyndon-b, name:mcnamara-robert-s]
+  - edit:
+      id: cal.1966-01-03.vietnam-diplomacy-3
+      base: a67a54c4
+      kind: expand
+      settles: ['Check: the day of McNamara''s statement, which the note takes for his press conference.']
+      set:
+        c: 'Paris: Sturm ("Y") hands Vo Van Sung ("Jean") the Rangoon aide-memoire and, in French, Gullion''s amended version of the DRV''s four points, a "good point of departure" with eventual U.S. military departure and reunification by the free wishes of Vietnamese north and south;{1} the U.S. stays ready for serious talks. He is now an authentic spokesman and the Paris channel, Sturm says, secrecy having dictated Gullion''s role; Sung agrees. The emissaries abroad mean to give Hanoi the chance of a first step to talks; war''s likely resumption without a reply is no ultimatum. Sung only listens, has no message, will pass the papers to Mai Van Bo (ill, "no more than a cold"), gives his own telephone, and says he is from the south, north since 1955, and knows southerners'' thinking.{2}'
+        n: '[FRUS 1964–68, IV, doc. 4](https://history.state.gov/historicaldocuments/frus1964-68v04/d4) (at 4 p.m., 6 Rue Vineuse; Sturm saw no French and no other Vietnamese). Made public: FRUS 1964–68, IV (1998). Names: Sturm, Vo Van Sung, Gullion, Mai Van Bo.'
+        tags: [name:sturm-paul-j, name:vo-van-sung, name:gullion-edmund-a, name:mai-van-bo]
+  - add:
+      entry:
+        id: cal.1966-01-03.trade-2
+        when: Jan. 3
+        date: '1966-01-03'
+        place: geneva
+        thread: trade
+        also: [european-community]
+        part_of: cal.1966-01-03.trade
+        c: 'Wyndham White''s report, industry: the 50 percent linear cut a working hypothesis since May 1964; exceptions tabled Nov. 16, 1964, but some precise offers missing, due by March–April; the full offers will not stand unless others improve. One participant without exceptions finds over half its industrial exports excepted by a major partner; another may lose two-thirds of the items it chiefly supplies a partner to disparity claims, and would withdraw in kind. Positions on Poland, a full participant, and Czechoslovakia are needed by March–April. Excepted ferro-alloys and watches trouble two countries.'
+        n: '[FRUS 1964–68, VIII, doc. 302](https://history.state.gov/historicaldocuments/frus1964-68v08/d302) (the report, paras 6–14, 21–22). Made public: FRUS 1964–68, VIII (1998). See [[cal.1966-01-03.trade]]. Names: Wyndham White.'
+        tags: [name:wyndham-white-eric]
+  - add:
+      entry:
+        id: cal.1966-01-03.trade-3
+        when: Jan. 3
+        date: '1966-01-03'
+        place: geneva
+        thread: trade
+        also: [european-community]
+        part_of: cal.1966-01-03.trade
+        c: 'Wyndham White on the less-developed countries: 23 pledged to take part, 12 now full participants, the rest to join without delay; industrial countries'' exceptions leave a gap between their declared intentions and performance on goods of interest to them, requests and first talks due by the end of February; the poorer countries'' own offers too general; their trade among themselves needs offers and requests by early February. On tropical goods all are to consider cuts deeper than 50 percent or abolition, and jointly perhaps suspending duties in advance.'
+        n: '[FRUS 1964–68, VIII, doc. 302](https://history.state.gov/historicaldocuments/frus1964-68v08/d302) (the report, paras 15–20, 62). Made public: FRUS 1964–68, VIII (1998). See [[cal.1966-01-03.trade]]. Names: Wyndham White.'
+        tags: [name:wyndham-white-eric]
+  - add:
+      entry:
+        id: cal.1966-01-03.trade-4
+        when: Jan. 3
+        date: '1966-01-03'
+        place: geneva
+        thread: trade
+        also: [european-community]
+        part_of: cal.1966-01-03.trade
+        c: 'Wyndham White: chemicals stalled, action on the American Selling Price system made a precondition of talks; the EEC excepts many items and claims disparities, Britain nearly all plastics; the United States offers the full cut, the most its authority allows; Japan excepts much, Canada has made no offer. The United States should pledge to negotiate on ASP, the EEC then on all chemicals, or the sector drops out. In pulp and paper the EEC holds offers pending agreement with the Scandinavians, other suppliers fear a European settlement, and Japan excepts basic items.'
+        n: '[FRUS 1964–68, VIII, doc. 302](https://history.state.gov/historicaldocuments/frus1964-68v08/d302) (the report, paras 25–34). Made public: FRUS 1964–68, VIII (1998). See [[cal.1966-01-03.trade]]. Names: Wyndham White.'
+        tags: [name:wyndham-white-eric]
+  - add:
+      entry:
+        id: cal.1966-01-03.trade-5
+        when: Jan. 3
+        date: '1966-01-03'
+        place: geneva
+        thread: trade
+        also: [european-community]
+        part_of: cal.1966-01-03.trade
+        c: 'Wyndham White on steel: the EEC offers the full cut on Coal and Steel Community items, about 85 percent of its steel imports, but from the higher rates prior to the ECSC (averaging 14.4 percent, against 6.7 in the tariff and about 9 applied), with partial cuts on other steel, and wants harmonized tariffs; others call it an exception, and Britain would presumably drop its offer. The United States and Austria offer the full 50 percent, Japan nearly so, accepting harmonization only if U.S. anti-dumping policy improves. Harmonization proposals are needed soon.'
+        n: '[FRUS 1964–68, VIII, doc. 302](https://history.state.gov/historicaldocuments/frus1964-68v08/d302) (the report, paras 35–41 and n.3). Made public: FRUS 1964–68, VIII (1998). See [[cal.1966-01-03.trade]]. Names: Wyndham White.'
+        tags: [name:wyndham-white-eric]
+  - add:
+      entry:
+        id: cal.1966-01-03.trade-6
+        when: Jan. 3
+        date: '1966-01-03'
+        place: geneva
+        thread: trade
+        also: [european-community]
+        part_of: cal.1966-01-03.trade
+        c: 'Wyndham White: Britain cuts no cotton duty, only mixed ones; the United States and the EEC tie offers to renewal of the Long-Term Arrangement; Canada''s are conditional; exporters care most for access, requests and answers due by the end of February. The EEC and Japan except aluminum in part; initial offers due by March–April. Non-tariff barriers to be taken up by then, instructions on an anti-dumping code in January; fish offers by Apr. 30.'
+        n: '[FRUS 1964–68, VIII, doc. 302](https://history.state.gov/historicaldocuments/frus1964-68v08/d302) (the report, paras 42–50). Made public: FRUS 1964–68, VIII (1998). See [[cal.1966-01-03.trade]]. Names: Wyndham White.'
+        tags: [name:wyndham-white-eric]
+  - add:
+      entry:
+        id: cal.1966-01-03.trade-7
+        when: Jan. 3
+        date: '1966-01-03'
+        place: geneva
+        thread: trade
+        also: [european-community]
+        part_of: cal.1966-01-03.trade
+        c: 'Wyndham White on agriculture: offers not yet or not fully made are to be tabled by Apr. 30 so that talks start well before summer. On cereals, commitments to moderate rising output, perhaps capping the quantity supported; a price system with international minimums and maximums; coordinated non-commercial disposals; directives on these before the March–April meeting. Offers on meat, dairy and other products to give real gains in access, bound tariffs to be reduced.'
+        n: '[FRUS 1964–68, VIII, doc. 302](https://history.state.gov/historicaldocuments/frus1964-68v08/d302) (the report, paras 54–61). Made public: FRUS 1964–68, VIII (1998). See [[cal.1966-01-03.trade]]. Names: Wyndham White.'
+        tags: [name:wyndham-white-eric]
+  - edit:
+      id: cal.1966-01-03.trade
+      base: a7475e67
+      kind: correct
+      set:
+        c: 'Wyndham White, chairman of the Trade Negotiations Committee, sends the Kennedy Round governments his report: the U.S. negotiating authority ends July 1, 1967, its extension politically unrealistic, so talks must close early in 1967;{3} decisions are needed by March–April, and delegates with broad authority continuously in Geneva. Procedures for offers were completed only in July 1965; some major participants cannot yet table them, some will not move. Herter marks the covering letter seen.{4} Agriculture is essential: without a settlement beside industry''s the talks fail. The March 1965 procedure called for offers on individual products; only cereals met the timetable, in May, and on Sept. 16 one major partner could not table, and others held back.{2}'
+        n: '[FRUS 1964–68, VIII, doc. 308](https://history.state.gov/historicaldocuments/frus1964-68v08/d308) (Wyndham White recalls the report of Jan. 3). [FRUS 1964–68, VIII, doc. 302](https://history.state.gov/historicaldocuments/frus1964-68v08/d302) (the letter and the report; dated Geneva, sent Jan. 4 by doc. 303). Made public: FRUS 1964–68, VIII (1998). FRUS 1964–68, VIII, doc. 302, para 54, gives Apr. 30 as the last date for tabling agricultural offers. Check: whether the agricultural offers were tabled by Apr. 30, 1966. See [[cal.1964-05-04.trade]]. Names: Wyndham White, Herter.'
+  - add:
+      entry:
+        id: cal.1965-12-20.united-nations-2
+        when: Dec. 20
+        date: '1965-12-20'
+        place: new-york-city
+        thread: united-nations
+        also: [foreign-aid]
+        part_of: cal.1965-12-20.united-nations
+        c: 'The General Assembly endorses the World Food Program, 93 to 0 with 10 abstaining, with a target of $275 million in voluntary gifts for 1966–68, and asks the Secretary-General to study, with the FAO''s head and others, large-scale multilateral food action; in committee all but the Soviet bloc, abstaining, vote for both. The U.S.: it has reasons to want studies; a World Food Fund, as Argentina proposes, is impractical; it is not committed to such action, and the problems are to be studied first.'
+        n: '[FRUS 1964–68, IX, doc. 116](https://history.state.gov/historicaldocuments/frus1964-68v09/d116) (Current Economic Developments, Jan. 4, 1966) (Resolutions 2095 and 2096 (XX), nn.6, 7). See [[cal.1965-12-20.united-nations]].'
+  - add:
+      entry:
+        id: cal.1965-12-20.united-nations-3
+        when: Dec. 20
+        date: '1965-12-20'
+        place: new-york-city
+        thread: united-nations
+        also: [foreign-aid, trade]
+        part_of: cal.1965-12-20.united-nations
+        c: 'The General Assembly approves UNCTAD''s report, endorsing its work but with serious concern at the lack of progress; a second conference in the first part of 1967; developed countries to speed aid and long-term capital; debt service and private foreign investment, with respect for sovereignty and law, to be weighed. It wants the Development Decade''s goals reached and set, the land-locked states'' transit convention ratified, and access to technology, "essential" to development. Review of the Economic and Social Council asked; decentralization, sovereignty over natural resources, population growth and economic development put off.'
+        n: '[FRUS 1964–68, IX, doc. 116](https://history.state.gov/historicaldocuments/frus1964-68v09/d116) (Current Economic Developments, Jan. 4, 1966) (nn.8, 9). See [[cal.1965-12-20.united-nations]].'
+  - edit:
+      id: cal.1965-12-20.united-nations
+      base: d192a3e2
+      kind: expand
+      set:
+        c: 'The General Assembly creates a UN Organization for Industrial Development, an autonomous body, 51 sponsors, the U.S. among them; this presumably lays to rest the developing countries'' proposals for a specialized agency, which the U.S. had strongly opposed. An Industrial Development Board of 36, a permanent secretariat under an Executive Director, administration from the regular budget and operations from voluntary gifts, which the U.S. says should go through the Development Program; an ad hoc committee of 36 to draw up procedures. Elections enlarge the Economic and Social Council under the Charter amendment.'
+        n: '[FRUS 1964–68, IX, doc. 116](https://history.state.gov/historicaldocuments/frus1964-68v09/d116) (Current Economic Developments, Jan. 4, 1966) (the resolution, 2089 (XX), n.3; adopted unanimously).'
+        also: [foreign-aid]
+  - edit:
+      id: cal.1965-12-08.united-nations
+      base: 9b476a1d
+      kind: expand
+      set:
+        c: 'The General Assembly urges developed countries toward an early UN Capital Development Fund, over opposition that includes the U.S. In Committee Two Roosevelt gives four reasons: disarmament, the condition, not met; existing institutions to be used; no diverting of pre-investment money; the Fund would be run by the recipient countries, where donors'' interests must weigh equally with theirs. A Soviet-bloc amendment to shift the Development Program''s funds to capital investment is rejected.'
+  - add:
+      entry:
+        id: cal.1966-01-04.india-and-china-food-2
+        when: Jan. 4
+        date: '1966-01-04'
+        time: 1966-01-05T00:00Z
+        time_zone: America/New_York
+        place: washington
+        thread: india-and-china-food
+        also: [foreign-aid, farm]
+        part_of: cal.1966-01-04.india-and-china-food
+        c: 'Komer: Freeman sends a technical mission to India Thursday and would like to go briefly about Jan. 20, perhaps on the way to Vietnam; announce it with another 500,000 or a million tons? Put to Johnson to choose: a White House announcement, a paragraph in the aid message, telling the Indians privately of another million tons before Shastri comes. McGeorge Bundy, sending it on: Komer was scared to frame the recommendations, but Johnson is the bolder and admires honest advice. Johnson writes: "See me."'
+        n: '[FRUS 1964–68, XXV, doc. 274](https://history.state.gov/historicaldocuments/frus1964-68v25/d274) (Komer''s memorandum, 7 p.m.; Bundy''s note and the President''s marginal note, nn.3–4). Made public: FRUS 1964–68, XXV (2000). See [[cal.1966-01-04.india-and-china-food]]. Names: Komer, Freeman, Johnson, Shastri, Bundy.'
+        tags: [name:komer-robert-w, name:freeman-orville-l, name:johnson-lyndon-b, name:shastri-lal-bahadur, name:bundy-mcgeorge]
+  - edit:
+      id: cal.1966-01-04.india-and-china-food
+      base: b3545e71
+      kind: correct
+      set:
+        c: 'Komer to Johnson, on Freeman''s report to him of the day: the cheapest way to minimize famine, some of it certain, is grain into Indian ports before the May rains cut their capacity, else costly emergency measures; the 1.5 million tons bought leave a sharp shortfall from a million a month unless at least 500,000 more are authorized, or privately promised so that India can book ships.{1} India urgently asks others for help, with some response, but only the U.S. and Canada, whose ports freeze, have much wheat.{2} Freeman and the staff hesitate to press Johnson so soon again; would his coming messages have a place for a dramatic new announcement?{3}'
+        n: '[FRUS 1964–68, XXV, doc. 274](https://history.state.gov/historicaldocuments/frus1964-68v25/d274) (at 7 p.m.). FRUS 1964–68, XXV, doc. 274 gives the White House announcement and aid-message paragraph as courses for Johnson to choose, not as drafts sent with the memorandum. Made public: FRUS 1964–68, XXV (2000). To check: Freeman to Johnson, Jan. 4, 1966, "Follow up on Indian Food and Agriculture Situation" (cited by FRUS 1964–68, XXV, doc. 274 n.2). Names: Komer, Johnson, Freeman.'
+        tags: [name:komer-robert-w, name:johnson-lyndon-b, name:freeman-orville-l]
+  - add:
+      entry:
+        id: cal.1966-01-04.japan-and-korea-korean-troops-2
+        when: Jan. 4
+        date: '1966-01-04'
+        place: washington
+        thread: japan-and-korea-korean-troops
+        also: [taiwan, vietnam-support]
+        part_of: cal.1966-01-04.philippines
+        c: 'Valenti to Johnson: let Asians take up the burden, in battle and in the fields. Equip two or more Korean divisions and send them to Vietnam, easily in place of 30–40,000 Americans, their equipment a fifth to a tenth the cost of Americans''; the Koreans are competent jungle fighters, ready to fight. By program grants let the Chinese of Taiwan carry agricultural technical aid to Africa and parts of Asia, at a third to a fifth the cost of Americans, competent agronomists who would do it as well.'
+        n: '[FRUS 1964–68, XXVI, doc. 322](https://history.state.gov/historicaldocuments/frus1964-68v26/d322) (suggestions 2a and 2b). Made public: FRUS 1964–68, XXVI (2001). See [[cal.1966-01-04.philippines]]. Names: Valenti, Johnson.'
+        tags: [name:valenti-jack, name:johnson-lyndon-b]
+  - edit:
+      id: cal.1966-01-04.philippines
+      base: ab2f207b
+      kind: expand
+      set:
+        c: 'Valenti to Johnson, from the Far East trip: Asians must lead in Asian affairs, and the best U.S. asset is a strong friendly Asian leader; bet on Marcos, exceptionally bright, holder of a record bar-examination score, an inspiring orator, toughly realistic, willing to do unpalatable things (on smuggling, corruption, finances) to be a great president, a possible rallying point with help within reason.{1} Some at the Manila embassy doubt him, recalling Macapagal; Marcos is no puppet and needs some independence to lead credibly. Invite him after June for Johnson to size him up, an idea Marcos did not raise.{2}'
+      unset: [also]
+  - edit:
+      id: cal.1965-12-31.philippines
+      base: 3f944009
+      kind: expand
+      set:
+        c: 'Manila: on his first day in office Marcos, through his brother-in-law Ben Romualdez, has Valenti and Lloyd Hand to golf, teeing off at 6:30 a.m.; he wants Johnson to know his regard, means to put the Philippines in order: reorganize the army, make the Constabulary independent, mend the finances; he wishes to cooperate with the U.S., not sycophantically. Valenti: Romualdez possibly to be the closest man to him and the one he most heeds; Marcos a professional politician with all a pro''s instincts.'
+  - add:
+      entry:
+        id: cal.1966-01-04.cambodia-3
+        when: Jan. 4
+        date: '1966-01-04'
+        place: washington
+        also: [australia-new-zealand]
+        part_of: cal.1966-01-04.cambodia-2
+        thread: cambodia
+        c: 'Rusk suggests an Australian approach to Sihanouk, speaking for itself: the U.S. wants no armed involvement with Cambodia, having commitments enough in Vietnam; does not believe its government actively supports or collaborates with the Viet Cong, and knows its means to secure its territory are limited; would be receptive to any step to assure its borders, and welcome settling them and regular relations with Saigon; knows claims have been exaggerated, but is convinced the Viet Cong have abused Cambodian soil. Waller''s staff may review the list with Bundy or Unger; Furlonger says later it probably will.'
+        n: '[FRUS 1964–68, XXVII, doc. 174](https://history.state.gov/historicaldocuments/frus1964-68v27/d174) (paras 1–10). Made public: FRUS 1964–68, XXVII (2000). See [[cal.1966-01-04.cambodia-2]]. Names: Rusk, Sihanouk, Waller, William Bundy, Unger, Furlonger.'
+        tags: [name:rusk-dean, name:norodom-sihanouk, name:waller-j-keith, name:bundy-william, name:unger-leonard, name:robert-w-furlonger]
+  - add:
+      entry:
+        id: cal.1966-01-04.cambodia-4
+        when: Jan. 4
+        date: '1966-01-04'
+        place: washington
+        also: [australia-new-zealand]
+        part_of: cal.1966-01-04.cambodia-2
+        thread: cambodia
+        c: 'Rusk to Waller: what remains true are border operations in which the Viet Cong enter Cambodia and shoot across the undemarcated frontier; the U.S. would gladly see the Co-Chairmen and the ICC secure it, though prospects are uncertain and Sihanouk might object to "demarcation." Waller fears an approach would "throw everything into the melting pot"; Unger thinks it worthwhile, perhaps leading to wider ICC powers, and guesses at Sihanouk''s "pathological fear" of Vietnam and Thailand. Rusk: Sihanouk must know the U.S. seeks no chance to hit him; the Chinese are working on him; if he talks sense Saigon will meet him halfway. Waller will look into it.'
+        n: '[FRUS 1964–68, XXVII, doc. 174](https://history.state.gov/historicaldocuments/frus1964-68v27/d174) (paras 1–10). Made public: FRUS 1964–68, XXVII (2000). See [[cal.1966-01-04.cambodia-2]]. Names: Rusk, Sihanouk, Waller, Unger.'
+        tags: [name:rusk-dean, name:norodom-sihanouk, name:waller-j-keith, name:unger-leonard]
+  - add:
+      entry:
+        id: cal.1966-01-04.cambodia-5
+        when: By Jan. 4
+        date: '1966-01-04'
+        place: phnom-penh
+        thread: cambodia
+        c: 'Cambodia appeals to the Geneva Co-Chairmen and the International Control Commission over alleged threats to its borders, as Rusk reads from a press report.'
+        n: '[FRUS 1964–68, XXVII, doc. 174](https://history.state.gov/historicaldocuments/frus1964-68v27/d174) (para 7; n.3, apparently the *New York Times*, Jan. 4). To check: *New York Times*, Jan. 4, 1966. See [[cal.1966-01-04.cambodia-2]]. Check: the day of the appeal. Names: Rusk.'
+        tags: [name:rusk-dean]
+  - edit:
+      id: cal.1966-01-04.cambodia-2
+      base: e06ab5e6
+      kind: expand
+      set:
+        c: 'Waller calls on Rusk with Hasluck''s answer to Rusk''s Dec. 23 suggestion that Australia bring Sihanouk to a more realistic position: Cambodia is not lost; weigh consequences before anything drastic; it is doubtful the Viet Cong use government-held ground; the U.S. may not be trying enough to carry the Cambodians along, the Dec. 21 announcement leaving Australia no time to warn Sihanouk.{1} Rusk grants the point. Hasluck would engage Phnom Penh actively once convinced of Viet Cong use, some military and many Thai allegations having proved untrue, and better carry it along than leave it to read charges in the press.{2}'
+        tags: [name:waller-j-keith, name:rusk-dean, name:hasluck-paul-m-c, name:norodom-sihanouk, name:conlon-thomas-f]
+  - edit:
+      id: cal.1965-12-21.cambodia
+      base: ae60f99e
+      kind: expand
+      set:
+        c: 'The State Department announces that U.S. forces in South Vietnam may fire back across the Cambodian border at Viet Cong who take refuge there and fire on them; by Rusk''s account, distorted versions of the authority had leaked in Saigon, and the statement was needed to clarify.'
+        n: '[FRUS 1964–68, XXVII, doc. 174](https://history.state.gov/historicaldocuments/frus1964-68v27/d174) (para 3, Rusk''s account of the reason). Names: Rusk. Check: the place.'
+        tags: [name:rusk-dean]
+  - add:
+      entry:
+        id: cal.1966-01-04.latin-america-guatemala-2
+        when: Jan. 4
+        date: '1966-01-04'
+        time: 1966-01-04T20:50Z
+        time_zone: America/Guatemala
+        place: guatemala-city
+        part_of: cal.1966-01-04.latin-america-guatemala
+        thread: latin-america-guatemala
+        c: 'Mein: Peralta says he has control, the military united, and elections and the return to constitutionality will keep to timetable; no reason to doubt he can handle political trouble unless the army is more divided than it seems, but serious concern for his will and ability against terrorism, on which the U.S. helps at his request. Elections probably held, unless the army or the Constituent Assembly postpones them, when Peralta might step down rather than alter the timetable. Danger is greater after them: if they are not free, or a candidate is imposed, people and some soldiers may act, the Communists seize on it, and the U.S. face hard problems.'
+        n: '[FRUS 1964–68, XXXI, doc. 86](https://history.state.gov/historicaldocuments/frus1964-68v31/d86) (at 2:50 p.m.). Made public: FRUS 1964–68, XXXI (2004). See [[cal.1966-01-04.latin-america-guatemala]]. Names: Mein, Peralta.'
+        tags: [name:mein-john-g, name:peralta-azurdia-enrique]
+  - add:
+      entry:
+        id: cal.1966-01-04.latin-america-guatemala-3
+        when: Jan. 4
+        date: '1966-01-04'
+        time: 1966-01-04T20:50Z
+        time_zone: America/Guatemala
+        place: guatemala-city
+        part_of: cal.1966-01-04.latin-america-guatemala
+        thread: latin-america-guatemala
+        c: 'Mein''s course for the next six months, a step at a time, U.S. leverage being slight: work for free elections on schedule, letting it be known that a coup could play into Communist hands, with repercussions for the hemisphere; get the results accepted, any of the three mediocre candidates workable; back the new government from July 1, lest it rely on extremists, above all if the left-backed PR candidate wins.'
+        n: '[FRUS 1964–68, XXXI, doc. 86](https://history.state.gov/historicaldocuments/frus1964-68v31/d86) (at 2:50 p.m.). Made public: FRUS 1964–68, XXXI (2004). See [[cal.1966-01-04.latin-america-guatemala]]. Names: Mein.'
+        tags: [name:mein-john-g]
+  - edit:
+      id: cal.1966-01-04.latin-america-guatemala
+      base: 021b04b2
+      kind: expand
+      set:
+        c: 'Mein to Rusk and Vaughn (credentials presented Sept. 22; he had seen Rusk Aug. 31, a day before his nomination): elections Mar. 6 for President, Congress and municipalities; in two months more terrorism, four leading businessmen kidnapped, over $250,000 ransom paid, threats and murders; confidence in the government lost, Peralta''s standing down; the military divided over him and, more gravely, younger against older officers; civil and military groups plot, a coup widely expected before March.{1} The economy slides toward crisis in the first half year, capital fleeing, new investment nearly stopped, business panicked.{2}'
+        tags: [name:mein-john-g, name:peralta-azurdia-enrique, name:rusk-dean, name:vaughn-jack-h]
