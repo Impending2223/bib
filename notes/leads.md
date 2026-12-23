@@ -2828,6 +2828,13 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - Jacques Tauraa and Gaston Flosse (French Polynesia): for the people register's next pass.
 - The gazetteer's rows for French territories (Djibouti, Nouméa, Papeete, Pirae, Taravao, Port-Vila) carry `in: fr`; the territory parents in `sources/polities.yaml` are for the session.
 
+### De Gaulle, *Discours et messages*, vol. 5, the year 1967 (patches `2026-12-22-discours-5-1967-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
+- The witnesses the editor's notes name (`inbox/witnesses/2026-12-22-discours-5-1967-sonnet.yaml`; Populorum progressio and the Ottawa communiqué of July 25 among them): none read.
+- *Populorum Progressio* and the Council of Ministers' communiqué of June 2: texts to check against the entries (`cal.1967-03-26.italy`, `cal.1967-06-02.france`).
+- The day of Lemnitzer's and Ailleret's examination of the troops' cooperation (`cal.1966-12-21.europe-and-the-alliance`; note 6).
+- Pisani's vote on the censure motion: note 52 gives May 22, note 13 and the chronology May 18; the calendar keeps May 18.
+- No thread for Ireland or Dahomey: the entries of Nov. 3 (Lynch) and Nov. 21 (Soglo) stand under `france`.
+
 ## Documents diplomatiques français 1960, tome I, nos. 1-42 (ddf-1960-1a, merged Dec. 23, 2026)
 
 - `cal.1960-01-21.africa-7`: the day of the Ladgham talk (the Tunisian note of Jan. 28 gives Jan. 21, Boegner Jan. 22); look in Tunisian records.

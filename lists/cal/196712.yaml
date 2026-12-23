@@ -2247,6 +2247,19 @@ entries:
       - 1967-12-15T14:00Z
     time_band: evening
     time_zone: Asia/Shanghai
+  - id: cal.1967-12-15.france
+    when: Dec. 15
+    date: '1967-12-15'
+    place: paris
+    thread: syria
+    also: [france, middle-east-six-day-war-aftermath]
+    c: 'The Élysée: de Gaulle''s toast to Zuayyin, Syria''s Prime Minister: more practical cooperation, progress and French language and culture; Middle East peace only without conquests by force, without belligerency, with a humane lot for refugees and minorities, and for each state the same rights as the others, in navigation for example; greetings to President Atassi.{1} Syria and France, he says, have always had exceptional ties, through history, politics, art, letters, teaching, the discovery of antiquities, the economy and travel.{2}'
+    n: '[[w.gaulle-discours-et-messages-5]], Dec. 15, 1967, toast to Zuayyin, and 1967 n.116. The note: the navigation words aim at Israel, which the Arab states would bar from Suez and Akaba. Names: Zuayyin, Atassi, de Gaulle.'
+    src:
+      c: bdf11fd8
+      rows:
+        - 'w.gaulle-discours-et-messages-5 Dec. 15, 1967, toast to Zuayyin, and 1967 n.116: 1, 2'
+    tags: [name:zuayyin, name:atassi-noureddine-el, name:de-gaulle-charles]
   - id: cal.1967-12-16.trade
     when: Dec. 16
     date: '1967-12-16'
@@ -2322,6 +2335,15 @@ entries:
       - 1967-12-16T14:00Z
     time_band: evening
     time_zone: Asia/Shanghai
+  - id: cal.1967-12-16.france
+    when: Dec. 16
+    date: '1967-12-16'
+    place: paris
+    thread: france
+    also: [defense]
+    c: 'The Élysée: de Gaulle''s toast to Admiral Cabanier, leaving as Navy Chief of Staff after seven and a half years: he fought in the war without a day''s break; in peace he helped make the Navy essential to French power; de Gaulle his companion and friend for over 27 years.'
+    n: '[[w.gaulle-discours-et-messages-5]], Dec. 16, 1967, toast to Admiral Cabanier. Names: Cabanier, de Gaulle.'
+    tags: [name:cabanier-georges, name:de-gaulle-charles]
   - id: cal.1967-12-17.vietnam
     when: Dec. 17–18
     date: '1967-12-17'
@@ -2741,8 +2763,13 @@ entries:
     place: brussels
     thread: european-community
     also: [britain, france]
-    c: 'Brussels, the Six''s Council of Ministers: France will not agree to opening negotiations with Britain; Britain''s application stays on the agenda.'
-    n: 'Intelligence Note No. 1020, Dec. 26, [FRUS 1964–68, XIII: Western Europe Region, doc. 283](https://history.state.gov/historicaldocuments/frus1964-68v13/d283) (the meeting of Dec. 18–19; the communiqué: "no agreement had been reached on opening negotiations," the applications "would remain on the Council''s agenda"; no vote taken). Check: the communiqué''s own text. See [[cal.1967-11-27.european-community]].'
+    c: 'Brussels, the Six''s Council of Ministers: France will not agree to opening negotiations with Britain; Britain''s application stays on the agenda.{1} The partners refuse France''s proposal that the Six first study among themselves the problems Britain''s candidacy raises.{2}'
+    n: 'Intelligence Note No. 1020, Dec. 26, [FRUS 1964–68, XIII: Western Europe Region, doc. 283](https://history.state.gov/historicaldocuments/frus1964-68v13/d283) (the meeting of Dec. 18–19; the communiqué: "no agreement had been reached on opening negotiations," the applications "would remain on the Council''s agenda"; no vote taken). [[w.gaulle-discours-et-messages-5]], chronology, 1967. Check: the communiqué''s own text. See [[cal.1967-11-27.european-community]].'
+    src:
+      c: ddb26f87
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v13/d283: 1'
+        - 'w.gaulle-discours-et-messages-5 chronology, 1967: 2'
     tags: [a:place:brussels, a:polity:fr, a:polity:uk]
     short: the Council's refusal
     time_range:
@@ -4845,3 +4872,35 @@ entries:
     c: 'Peking 北京. Chen Yun 陈云 to his son Chen Yuan 陈元: the Center 中央, it seems, will not let him work again, and he will give his time to reading, on a five-year plan: Lenin''s 列宁 *Collected Works* 《列宁全集》 from the volume of the February Revolution on, then the earlier ones. From then, but for his "squatting" in a works, he reads Marx, Engels, Lenin, Stalin and Mao Zedong 毛泽东 piece by piece by his plan.'
     n: '[[w.chen-yun-nianpu-xiuding]], III, 162. Made public: 2015. Names: Chen Yun, Mao Zedong.'
     tags: [polity:prc, name:chen-yun, name:mao-zedong, vis:only:prc, a:place:peking]
+  - id: cal.1967-12-31.france
+    when: Dec. 31
+    date: '1967-12-31'
+    place: paris
+    thread: france
+    also: [economy]
+    c: 'De Gaulle''s New Year broadcast: wishes to all French, those of "the French nation in Canada" among them; confidence in 1968; institutions to work; the end of customs barriers in the Common Market to raise growth and living standards; profit-sharing a step to workers'' share in results, capital and responsibility.'
+    n: '[[w.gaulle-discours-et-messages-5]], Dec. 31, 1967, radio and television address. Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
+  - id: cal.1967-12-31.france-2
+    when: Dec. 31
+    date: '1967-12-31'
+    place: paris
+    thread: france
+    also: [european-community, vietnam-diplomacy, middle-east-six-day-war-aftermath]
+    part_of: cal.1967-12-31.france
+    c: 'De Gaulle, same broadcast: abroad, a united Europe by détente and the Common Market''s strengthening, enlargement one day if candidates can enter without destroying it; development aid, stable raw-material prices; peace above all, to be restored in Vietnam and the Middle East, where the warnings to two states, whom France wishes only well, proved right, and no way out but France''s.'
+    n: '[[w.gaulle-discours-et-messages-5]], Dec. 31, 1967, radio and television address, and 1967 n.117. The note: the two states are the United States and Israel. Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
+  - id: cal.1967-12-31.france-3
+    when: Dec. 31
+    date: '1967-12-31'
+    place: paris
+    thread: france
+    also: [defense]
+    c: 'De Gaulle''s New Year wishes to the armed forces: in 1968 the forces'' renovation in recovered independence, with discipline, pride and will to serve.{1} The wide changes under way in organization, arms and training to be actively pursued.{2}'
+    n: '[[w.gaulle-discours-et-messages-5]], Dec. 31, 1967, wishes to the armed forces. Names: de Gaulle.'
+    src:
+      c: 55476a95
+      rows:
+        - 'w.gaulle-discours-et-messages-5 Dec. 31, 1967, wishes to the armed forces: 1, 2'
+    tags: [name:de-gaulle-charles]
