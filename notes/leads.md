@@ -578,6 +578,14 @@ CQ Weekly Report, 1968-06-07:
 
 ## National
 
+### FRUS documents of March 1961, list 4 (Dec. 22-23, 2026; notes/book-checks/frus-1961-03-4.md)
+- cal.1960-12-28.indonesia-2: Eisenhower's letter to Sukarno on Pope is not printed in the documents read; FRUS 1958-60, XVII.
+- cal.1961-02-03.indonesia-2: Pauker's three Rand papers (RM-2619-RC, RM-2637-RC, D-8448) not read; rand.org.
+- cal.1961-03-18.laos: the full memorandum of the Laos conversation, Central Files, 751J.00/3-1861, not printed.
+- cal.1961-03-18.soviet-union-3: the printed text breaks off at "perhaps the w" (V, doc. 47); the rest of Gromyko's remark.
+- cal.1961-03-16.congo-6: Hammarskjöld's letter to Stevenson of Mar. 12 (FRUS 1961-63, XX, doc. 49, of list 3) is not in the calendar; Tabs A-G of XXV, doc. 164 are not printed.
+
+
 ### The building trades (Nov. 4, 2026; inbox/2026-11-04-building-trades.yaml)
 - The Cleveland Plan, 1966-67: the OFCC's pre-award manning requirements on federally assisted construction in Cleveland, and their suspension; the days not found. Upheld in the State courts after the span: *Weiner v. Cuyahoga Community College Dist.*, 19 Ohio St. 2d 35 (1969) (recalled; the page to check). Graham, *Civil Rights Era*; Sugrue, *Affirmative Action from Below*.
 - The common-situs bills after the hearings of June 1965: whether House Education and Labor reported one in the 89th or 90th Congress, and any floor action (the Daily Digest; CQ Almanac 1965-67).
@@ -2394,6 +2402,13 @@ CQ Weekly Report, 1968-08-16:
   - Press copies: *Asian Recorder* 3779, the start of the Laos article of Feb. 5-11, 1961 (`cal.1960-12-28.china-2`); Keesing's after 17719 (the Soviet economic aid and U.S. aid resumption its headline names); *New York Times*, Jan. 6 and 9, 1961 (behind Facts on File). Siam's change of attitude to Vientiane, which Keesing's gives without a date in its Sept. 28-30 narrative: a dated Siamese statement.
   - Units still to tell are not leads: the lists in the book-check files (Dommen, pp. 139-176 and "Image check"; Urquhart, pp. 358-370).
 
+### FRUS 1961–63, documents of March 1961, second set (Dec. 22–23, 2026; notes/book-checks/frus-1961-03-2.md, frus-1961-03-2-haiku.md)
+
+- Named in the notes, not read (rows in the witness files): Warsaw telegrams 1255, 1262, airgram G-351 and Deptel 931 (XXII, doc. 11); Parsons to McGhee, Mar. 10 (XXII, doc. 12 n.3); Djakarta telegram 2154, Deptel 1368, AIRA C-109 of Oct. 26, 1960 (XXIII, doc. 152); Moscow telegram 2139 (XXIV, doc. 27 n.4); USUN telegram 2373 (XX, doc. 46 n.3); Chaban-Delmas on Algeria, Lot 66 D 149 (XIII, doc. 225 n.1); USUN telegrams and U.N. docs. S/4776, S/4785 on the Jerusalem parade (XVII, doc. 19).
+- [1961 Pub. Papers 176]–81, the message on the Alliance for Progress, Mar. 14: not read (`cal.1961-03-14.latin-america-3`).
+- X, doc. 59, the meeting of Saturday, Mar. 11, on Cuba (named in X, doc. 55 n.1); the Dobrynin and Hammer report of an export license (V, doc. 43).
+- Checks open for another record: the days of the Armistice Commission's finding and of the U.S. approach (`cal.1961-03-16.middle-east-3`, `cal.1961-04-01.middle-east`); the places and days of the Special Group items of Mar. 8; `cal.1960-12.spain`; `cal.1961-02.cuba-bay-of-pigs`; the meeting near Novosibirsk for the talk on crab meat, the Congo and the U.N.
+
 ## The Executive roster
 
 - NSCID No. 1: the texts of 1958, 1964 and 1972 not in the file (`usib.yaml`). Open on archive.org, the CIA's CREST copies (Oct. 23, 2026): the text effective Feb. 17, 1972 (`CIA-RDP87B01034R000700020013-3`); a 1958 draft (`CIA-RDP85S00362R000600150011-7`, "Concurred in by the IAC 21 January"), with the drafts of 1957; for 1964 only Bundy's approval of the revisions, Mar. 27, 1964, "the President's decision of March 5, 1964 on the reorganization of the USIB" (`cia-readingroom-document-cia-rdp80b01676r000400180031-7`; the text exempt). FRUS 1964–68, XXXIII, doc. 196, n. 3: revised Jan. 18, 1961, and Mar. 4, 1964. Lay shown as the Board's Executive Secretary only for Mar. 1964, in a note.
@@ -2568,3 +2583,103 @@ Not found in the calendar; each from memory, to be found in a source before it i
   - `cal.1963-09-08.south-asia`: 闪电报 given as "Blitz" from the sense of the name; the Check on the weekly's Latin name stands.
   - `cal.1963-09-06.latin-america`: the Costa Rican paper 时报 given as "Times"; its Spanish name is not identified.
   - The line of the Luotou 爐頭 brigade entry (May 1961; Yang Jisheng, *Mubei*, I, 479-481) romanizes 爐 as "Luo"; the note's title has "Lutou": check the line's form.
+
+### Jackson, *Allen Welsh Dulles as DCI*, vols. 1, 2 and 5 (patches `2026-12-22-jackson-dulles-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
+
+- Howard Stoertz, "Intelligence Aspects of the Missile Gap" (1968), TCS 11848/68, with its attachments (the Proctor diary, Power's speech, the Penkovsky comments); R. Jack Smith, memorandum on the SAC problem, Aug. 11, 1962 (vol. 5, note 174); Symington, "Where the Missile Gap Went," *Reporter*, Feb. 15, 1962 (`cal.1962-02-15.press-and-broadcasting`).
+- Kirkpatrick, *The Real CIA* (1968) (vol. 1, note 34): the Agency in the span.
+- "NPIC - History of the Johnson Years" (vol. 2, 32 n.*), the NPIC Historical Officer's files, for 1963-69; the draft history of OSI (vol. 2, note 55), 1969; the Joint Study Group's report, Dec. 1960 (vol. 2, note 104; the Check on `cal.1960-12-15.intelligence`).
+- The Director's semiannual report to the President's Board for April-September 1960 carries no date (`cal.1960.intelligence-4`).
+- Dulles's routine and lieutenants are given for the whole term, 1953-61; the entries dated 1960 carry a Check.
+- The press of late January 1960 behind the estimates' attack (vol. 5, 95-99 and notes: the *Washington Post* and *New York Times*, Jan. 23-30): not read.
+- `cal.1960-04-05.soviet-union-u2`: Jackson (vol. 5, 113) has Tyura Tam photographed Apr. 5; whether this is the Apr. 9 flight of `cal.1960-04.soviet-union` (`perhaps:`). `cal.1960-02-05.soviet-union-u2`: whether the British flight of `cal.1960-02-05.europe-and-the-alliance-britain` (`perhaps:`).
+
+### Names and politics of January 1960: Dallek, *Lone Star Rising*; *CQ Weekly*, Jan. 15 and 29 (patches `2026-12-22-jan-1960-names-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
+
+- Johnson's Jan. 6 statement, Jan. 21 and 23 speeches, Jan. 13-14 remarks to Clarence Mitchell and others, Feb. 5 speech, Policy Committee minutes of Jan. 12 and the talk with McCarthy that day (LBJ Library; Dallek, 562 nn.45-47, 564 n.53).
+- The names of the twelve against Johnson, Jan. 12, rest on Douglas's account as *CQ* gives it; the conference minutes attach no roll (`cal.1960-01.congress`).
+- The day of the Jefferson-Jackson Day dinner (`cal.1960-01-23.democratic-party`): the Jan. 23 and 24 newspapers.
+- Whether Leslie Carpenter, the Texas journalist (Dallek, n.54), is the Carpenter of the *Arkansas Gazette* in `lists/cal/196003.yaml`.
+- The North Carolina journalist (Dallek, 562) and Jenkins's New Mexico contact (564) are not named.
+- *CQ Weekly*, Jan. 29, 141 on: Morton's statement of Jan. 21 on Eisenhower as campaign issue, and the pages after.
+- *CQ Weekly*, Jan. 15, 98: a delegation of the Leadership Conference on Civil Rights, Jan. 13-14 (seen only as a thumbnail); 99: a history of the Senate caucus.
+
+### Laos, 1960: the flagged entries and the lines told twice (patches `2026-12-22-hammarskjold-3-sonnet`, `-2-sonnet` and `laos-repeats-sonnet`; merger's copy, Dec. 23, 2026)
+
+- The names in Gaillard's notes of Apr. 2, 1960 are partly poorly printed; "Union Lao party" there is taken to be the Union Nationale Lao (`cal.1960-04-08.laos-14`). Check them against a page image.
+- Thip Southivong Norath (`cal.1960-04-08.laos-14`) and Thong Southivongnorath (`cal.1960-08-18.laos-10`): whether related or one man.
+- U Nyun's cable UNAFE 742 (Hammarskjöld papers, 004351559,7000004, pp. 60-61) has units of Sept. 12, 1960 on p. 61 (Thanat, Pote Sarasin, Konthi, Vientiane radio) not checked against the calendar.
+- Some notes print a cite or a "Check:" twice, left by earlier merges (`cal.1960-08-23.laos-2` among others): a script on `n` would find them. `cal.1960-05-12.laos` cites Rust, 165, twice.
+
+### Huntsville and Marshall (patches `2026-12-22-huntsville-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
+
+- army.mil article 114900 (Kennedy at Redstone, the senators on the flight) and *Air & Space*, "How NASA Joined the Civil Rights Revolution" (the January 1964 hires, the contractors' group): HTTP 403.
+- Global Nonviolent Action Database, Huntsville 1962 (Hank Thomas's arrival Jan. 3; the signs down in June): connection reset; `cal.1962-01.sit-ins`.
+- *Southern School News*, July 1963, 5 (browser check only): Wallace's statement of June 12 on the Huntsville Center; `cal.1963-06-13.desegregation-schools`.
+- Judge Grooms's order of May 21, 1963, on McGlathery: find the order or a newspaper of May 22.
+- King Papers Project, Mar. 19, 1962, not searched; the Clio caption gives King's letter of advice no day; `cal.1962-03-19.king`.
+- Webb and von Braun's recorded conversation before the June 8, 1965, tour (PBS): find the recording or transcript.
+- The Miles College physics building and the *Jet* and *Defender* coverage; George Low's remarks; von Braun's request to the legislature for the university center: the pages read give no day.
+- The Encyclopedia of Alabama's claim of a federal threat to move Marshall: no official record seen.
+- The date of Johnson's directive behind `cal.1963-06-18.civil-rights-the-executive`.
+- Cummings's later founding of the Huntsville-Madison County Community Action Committee (Dunar and Waring, 131 n.19; year not given).
+
+## Names' Checks, Jan. 1-10, 1960 (names-checks-1, merged Dec. 23, 2026)
+
+### Sources not reached
+
+- cal.1960-01-06.south-asia: the ministers' names rest on the English Wikipedia list; a dated list (Hansard, Ceylon *Daily News*) still needed.
+- cal.1960-01-01.japan-and-korea-treaty: readings of 大山柳子 and 神田朝乃; the National Diet Library authority file.
+- cal.1960-01-10.space-2: readings of 友田正信 and 井口潔; Japanese Wikipedia or the authority file.
+- cal.1960-01-07.cuba-4: 古巴劳工联合会 is presumably the Confederación de Trabajadores de Cuba; not read.
+- cal.1960-01-06.china-agriculture-17: the county printed 西礼县; a Gansu gazetteer.
+- cal.1960-01-06.soviet-union-9: U Chan Tun Aung as Burma's Foreign Minister; no page reached.
+- cal.1960-01-06.japan-2: that Toki Zenmaro headed the Japanese linguistic society and the delegation; a source of the span or a Japanese reference work. cal.1960-03.japan-2 still writes "Toki 土岐".
+- cal.1960-01-10.congress: the given names of the House study group's other members beyond Kelly; the Committee's report or roster.
+
+### Units not yet compared
+
+- The whole items behind the entries of names-checks-1 were read only around the names (C1, C5).
+
+## Laos, Aug. 1960 (hammarskjold-4, merged Dec. 23, 2026)
+
+### Units not yet compared
+
+- The Hammarskjöld letters pinned on these days run past them: Zellweger's and Granger's letters and memoranda of Aug. 25, Aug. 31, Sept. 1 and Sept. 30, and the Department's release of Sept. 10 (555-7000043, -7000045, -7000047, -7000048). Their other matter not compared with the calendar (cal.1960-08-19.laos-3, cal.1960-08-19.laos-8, cal.1960-08-18.vietnam-diplomacy, cal.1960-08-22.laos-11).
+
+## FRUS of Mar. 26-31, 1961 (frus-1961-03-6, merged Dec. 23, 2026)
+
+### Sources not reached
+
+- cal.1961-03-25.laos-2: telegram 3950 to Paris, Mar. 25 (Kennedy to de Gaulle), and Tosec 27, de Gaulle's letter of Mar. 26 (FRUS 1961-63, XXIV, doc. 40, nn.1, 2).
+- cal.1961-03-25.laos-3: Tosec 12 to Bangkok, Mar. 25 (XXIV, doc. 42, n.1); cal.1961-03-28.laos-4: Secto 25 (XXIII, doc. 3, n.1).
+- cal.1961-03-25.laos-4: CM-156-61, Lemnitzer to McNamara (XXIV, doc. 45, n.1).
+- cal.1961-04-01.congo: Tweedy's telegram 32898 to Leopoldville (FRUS 1964-68, XXIII, doc. 80).
+- cal.1961-03-22.indonesia-2: the two attachments of Bissell's paper (XXIII, doc. 155), not printed.
+- cal.1961-03-28.africa-algeria-morocco: Williams's paper on the Moroccan bases (XXI, doc. 112, n.1); cal.1961-03-22.africa-algeria-morocco: the memorandum of conversation, 751S.00/3-2261, and the ambassador's name.
+- cal.1961-05-05.cuba: NSC Record of Action 2422-l; cal.1961.foreign-aid-11: the Science Advisory Committee panel's report, in the Supplement (IX, doc. 103).
+- cal.1961-04-12.foreign-aid: 1961 Public Papers 258.
+
+### Units no source read dates
+
+- cal.1961-03-27.middle-east: whether the lunch of Mar. 28 on the two Iran papers met (XVII, doc. 27).
+- cal.1961-03-31.latin-america: the date of the IDB's Rio de Janeiro conference.
+- cal.1961-03-31.united-nations: whether Sadruddin Khan accepted the Deputy post.
+
+## Laos, Oct. 1960 (hammarskjold-7, merged Dec. 23, 2026)
+
+### Sources not reached
+
+- cal.1960-10-24.laos-7: whether "Monsieur Chabert" is Paul Chabert, and the "Gaillard" of the letter (cal.1960-10-24.laos-6) John P. Gaillard.
+
+## Laos, Nov. 1960 (hammarskjold-8, merged Dec. 23, 2026)
+
+### Sources not reached
+
+- cal.1960-11-05.thailand-2: the day Sarit opened negotiations with the Soviet Union; [[w.toye-laos]], 151, may date it.
+
+## Laos, Sept. 1960 (hammarskjold-6, merged Dec. 23, 2026)
+
+### Sources not reached
+
+- cal.1960-09-28.laos-2: who the "Gen. Sing" at Luang Prabang is; left untagged.

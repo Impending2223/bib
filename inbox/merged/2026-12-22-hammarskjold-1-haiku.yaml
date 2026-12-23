@@ -1,0 +1,88 @@
+patch: hammarskjold-1-haiku
+by: hammarskjold-1 (Haiku reader), Dec. 22, 2026
+ops:
+- names:
+    id: cal.1960-01-05.laos-16
+    add:
+    - Cordier
+    tags:
+    - name:cordier-andrew-w
+- edit:
+    id: cal.1960.laos-2
+    base: b58b95be
+    set:
+      c: U.N. technical assistance to Laos for the year. The programme provides an expert to help the Commissariat du Plan organize itself and carry out the Plan; the Government has asked the U.N. for a road engineer, to study economical methods of construction and train the Public Works staff.
+    kind: reword
+- edit:
+    id: cal.1960-01-08.laos-16
+    base: 465bb4cc
+    set:
+      c: 'Tuomioja replies to Cordier''s cable no. 12: the importance of his presence in Geneva is meant; he does not know why. Cordier writes that the reply confirms Gromyko referred to Geneva, not to Laos.'
+      n: 'Tuomioja to Cordier, Vientiane, Jan. 8, 1960, incoming code cable no. 24 (dated 0901), [file p. 139](https://weburn.kb.se/handskrifter/559/004351559,7000004.pdf#page=139) (Hammarskjöld papers, Royal Library, Stockholm). Cordier to Hammarskjöld, New York, Jan. 8, 1960 (Hammarskjöld papers, Royal Library, Stockholm), [p. 1](https://weburn.kb.se/handskrifter/555/004351555,7000008.pdf#page=3) ("This morning I received his reply ... which confirms that Gromyko referred to Geneva and not Laos"). See [[cal.1960-01-07.laos-13]]. Names: Tuomioja, Cordier, Gromyko.'
+    kind: correct
+    settles:
+    - 'Check: the day; the reply''s text and number, which the letter says are attached and the file does not hold.'
+- edit:
+    id: cal.1960-01-05.laos-16
+    base: 75b6fd52
+    set:
+      c: Cordier reports that Herter has written Hammarskjöld a personal letter thanking him for Tuomioja's report. Herter calls it a very interesting approach to a difficult problem and has asked his staff to study it carefully; he feels the contribution of the existing bilateral aid programs is not adequately recognized. He finds the steps Hammarskjöld outlines in the second paragraph of his letter a sound way to proceed, and agrees it would be useful for Hammarskjöld, Herter, Dillon and others to meet for detailed discussions at an appropriate stage.
+    unset:
+    - place
+    kind: reword
+- edit:
+    id: cal.1960-01-05.laos-14
+    base: 3f76ce08
+    set:
+      n: '*Times* (London), Jan. 6, 1960, "Laotian Envoy Sees Mr. Selwyn Lloyd" ([file p. 14](https://weburn.kb.se/handskrifter/555/004351555,7000005.pdf#page=14); copy enclosed with Engers''s memorandum of Jan. 5, file 7000005; Hammarskjöld papers, Royal Library, Stockholm). The Times, of Jan. 6, says the call was "yesterday", so Jan. 5. Names: Khammao, Selwyn Lloyd.'
+    settles:
+    - 'Check: the day.'
+- edit:
+    id: cal.1960.laos-16
+    base: 5b015e93
+    unset:
+    - place
+- edit:
+    id: cal.1960-01-03.laos-9
+    base: 29ad5d17
+    set:
+      c: Heurtematte and Jakhelln report that the King left for Luang Prabang in the late afternoon.
+      n: 'Heurtematte and Jakhelln to Hammarskjöld, Jan. 4, 1960, in Cordier to Hammarskjöld, cable 29, Jan. 4, 1960 (Hammarskjöld papers, Royal Library, Stockholm), [file p. 4](https://weburn.kb.se/handskrifter/555/004351555,7000003.pdf#page=4) ("King, who in late afternoon had left for Luang Prabang"; the message is dated Jan. 4 and tells the meeting of Jan. 3). Names: Savang Vatthana. The King''s audiences of Jan. 4, the generals'' in the morning ([[cal.1960-01-04.laos-10]]) and Gassouin''s at 10 a.m. ([[cal.1960-01-04.laos-6]]), have no place on the pages read; the King writes Sounthone from the Royal Palace at Vientiane on Jan. 6. Tuomioja''s cable 30 of Jan. 10 (file p. 136) puts the King''s departure at Saturday morning, Jan. 9 (see [[cal.1960-01-09.laos-3]]).'
+    kind: correct
+    settles:
+    - 'Check: the King''s departure; cable 30 ([file p. 136](https://weburn.kb.se/handskrifter/559/004351559,7000004.pdf#page=136)) and cable 32 ([file p. 135](https://weburn.kb.se/handskrifter/559/004351559,7000004.pdf#page=135)) have him leave Vientiane for Luang Prabang on Saturday morning, Jan. 9, and cable 8 ([file p. 146](https://weburn.kb.se/handskrifter/559/004351559,7000004.pdf#page=146)) has him still in town Jan. 4.'
+    - 'Check: the departure, which no other record read gives.'
+- edit:
+    id: cal.1960-01-07.laos
+    base: 3298c546
+    set:
+      c: 'Laos.{7} A provisional government is formed, the elder statesman Kou Abhay at its head;{9} the power behind it Gen. Phoumi Nosavan and the CDNI.{10} By *Nhân Dân*''s account, the CDNI''s leaders hold defense, foreign affairs, finance and the economy: Phoumi Nosavan defense, Khamphan Panya foreign affairs.{2} It is received by the King the same day, by Vientiane radio.{3} The King''s office announces it by communiqué: Kou Abhay, the Prime Minister and president of the Council, heads a ten-member cabinet, with Phoumi Nosavan at defense, Khamphan Panya at foreign affairs and Leaum Rajosombat at finance and economy; the government is to prepare general elections.{4} The King names it at 10 a.m. Also in it: Nhouy Abhay, Deputy Prime Minister, education; Ngon Sananikone, justice; Nouphat Chounramany, information; Tiao Somsanith, interior; Chao Souvath Sayavong, health; Oudong Souvannavong, public works and the plan.{5} Phoumi''s ministry controls more than 80 per cent of the budget.{6}'
+    kind: expand
+- edit:
+    id: cal.1960.laos
+    base: b1a44794
+    set:
+      c: A sample agricultural census of Laos is envisaged for 1960, in Tuomioja's report to Hammarskjöld on the country's economy; there is as yet no firm programme for it.
+    kind: expand
+- edit:
+    id: cal.1960.laos-15
+    base: 3e933c4d
+    set:
+      c: The Pentagon and the CIA, in Washington, set in motion the building up of General Phoumi, in the presidential campaign then in full swing.
+    kind: expand
+- edit:
+    id: cal.1960.laos-9
+    base: f9ce40e3
+    set:
+      c: 'The Pathet Lao work to take over village life: cadres live six months in a village, win a young man from the chief, turn rivals against him, send promising recruits to Hanoi or Peking and their children to school there, and sometimes kill a known opponent. Their agents get themselves elected village headmen.'
+      gloss:
+        title: Dommen (1964)
+        text:
+        - 'Dommen (1964): Vientiane''s control over thousands of villages is systematically subverted ([[w.dommen-conflict-in-laos-1964]], 129–131).'
+    kind: expand
+- edit:
+    id: cal.1960.laos-8
+    base: c8a0e19d
+    set:
+      c: A letter from Vientiane, Jan. 14, 1961, reports that the British Ambassador there, in a report to the Foreign Office some months before, has recommended a radical reform of the foreign aid system in Laos.
+    kind: expand
