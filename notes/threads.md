@@ -121,3 +121,4 @@ The general rule for choosing an entry's threads is `rules/content.md`, C4. Thes
 - `antarctica`: top level: the Antarctic Treaty and what governments did about Antarctica. The older entries of these six threads are still to be sorted into them.
 - `jordan` (under `middle-east`), `latin-america-chile` and `latin-america-brazil`: country threads, made at the merge of frus-1964-01-1 under C4.
 - `latin-america-colombia`: a country thread, wanted by the entries of frus-1961-10-4 (Vichada, Lleras), under C4.
+- `seato`: top level: the Organization itself, its councils, its members' part in it and its economic work. The war stays in the `vietnam` threads, Laos in `laos`.
