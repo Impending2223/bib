@@ -769,6 +769,7 @@ entries:
     when: Dec. 3
     date: '1965-12-03'
     thread: china-foreign
+    also: [tanzania]
     c: Zhu De 朱德 meets Waziri Juma 瓦齐里·朱马, Tanzania's 坦桑尼亚 new Ambassador to China.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1944. Made public: [[w.zhu-de-nianpu-xinbian]], III, 1944 (2016; marking not seen). Names: Zhu De.'
     tags: [polity:prc, polity:tz, name:zhu-de, a:polity:tz, a:polity:prc]
@@ -2359,7 +2360,7 @@ entries:
     when: Dec. 10
     date: '1965-12-10'
     thread: india-and-china-food
-    also: [foreign-aid]
+    also: [foreign-aid, india]
     c: Johnson announces a $50 million loan to India for fertilizer.
     n: 'Memorandum from Freeman to Johnson, [FRUS 1964–68, XXV, doc. 298](https://history.state.gov/historicaldocuments/frus1964-68v25/d298) (the memorandum''s "loan you announced on December 10"). See [[cal.1966-03-04.india-and-china-food]]. Names: Johnson.'
     tags: [name:johnson-lyndon-b]
@@ -2570,7 +2571,7 @@ entries:
     date: '1965-12-12'
     place: peking
     thread: china-foreign
-    also: [africa]
+    also: [kenya]
     follows:
       - cal.1965-12.china-leadership-5
     c: Peking 北京. Peng Zhen 彭真 at the reception of Koske, the Kenyan ambassador, for the second anniversary of Kenya's independence.
@@ -2692,13 +2693,22 @@ entries:
     thread: france
     also: [press-and-broadcasting]
     c: De Gaulle's broadcast interviews with Michel Droit.{1} Three times, on television, between the two ballots.{2}
-    n: '[[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, Dec. 13–15, 1965. [[w.gaulle-discours-et-messages-5]], June 7, 1968, radio and television interview with Droit, and 1968 n.39. Names: de Gaulle, Droit.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, Dec. 13–15, 1965. [[w.gaulle-discours-et-messages-5]], June 7, 1968, radio and television interview with Droit, and 1968 n.39; [[w.gaulle-lettres-notes-et-carnets-2]], editor''s note 60 to the letter of June 13, 1966, to Michel Droit (the interviews of December 1965). Names: de Gaulle, Droit.'
     src:
       c: 4dd9bc63
       rows:
         - 'w.gaulle-lettres-notes-et-carnets-2 Aide-mémoire chronologique, Dec. 13–15, 1965: 1'
         - 'w.gaulle-discours-et-messages-5 June 7, 1968, radio and television interview with Droit, and 1968 n.39: 2'
+        - 'w.gaulle-lettres-notes-et-carnets-2 editor''s note 60 to the letter of June 13, 1966, to Michel Droit: ?'
     tags: [name:de-gaulle-charles, name:michel-droit]
+  - id: cal.1965-12-13.soviet-union
+    when: Dec. 13
+    date: '1965-12-13'
+    place: washington
+    thread: soviet-union
+    c: Huizenga drafts, in the Policy Planning Council, a paper on prospects for détente with the Soviet Union.
+    n: '[FRUS 1964–68, XIV, doc. 157](https://history.state.gov/historicaldocuments/frus1964-68v14/d157) n.1. Made public: FRUS 1964–68, XIV (2001). To check: Huizenga, draft of Dec. 13, 1965, S/P Files, Lot 71 D 273, USSR (cited by FRUS 1964–68, XIV, doc. 157 n.1). Names: Huizenga.'
+    tags: [name:huizenga-john-w]
   - id: cal.1965-12-14.india-and-china
     when: Dec. 14
     date: '1965-12-14'
@@ -2826,7 +2836,8 @@ entries:
   - id: cal.1965-12-14.south-asia
     when: Dec. 14
     date: '1965-12-14'
-    thread: south-asia
+    thread: pakistan
+    also: [india]
     follows:
       - cal.1965-12-14.india-and-china
     c: 'The state dinner for Ayub Khan, 137 guests. His toast, to Johnson as "a friend": relations "to a certain extent, been soiled" through lack of understanding of each other''s difficulties; the war with "our big neighbor, India." Bhutto at Mrs. Johnson''s left. After dinner Johnson takes Ayub and some Ministers upstairs for about thirty minutes.'
@@ -3631,6 +3642,15 @@ entries:
     c: De Gaulle's broadcast address at the Élysée, two days before the second ballot.
     n: '[[w.gaulle-lettres-notes-et-carnets-2]], the editor''s note to the draft plan of Dec. 9, 1965. The order: after [[cal.1965-12-09.elections-1965]], the editor: the draft of Dec. 9 is the address delivered Dec. 17. Names: de Gaulle. Check: the place. Check: that and when it was given; the chronology gives broadcasts of Dec. 11 and interviews of Dec. 13 to 15.'
     tags: [name:de-gaulle-charles]
+  - id: cal.1965-12-17.china-tibet
+    when: Dec. 17
+    date: '1965-12-17'
+    place: washington
+    thread: china-tibet
+    also: [south-asia]
+    c: Gyalo Thondup, with U. Alexis Johnson, conveys the Dalai Lama's request that the U.S. re-examine its position and encourage India to treat Tibet politically, not only as a humanitarian matter; the Dalai Lama's near aim is a government-in-exile in India. Johnson says State will pass its views back.
+    n: '[FRUS 1964–68, XXX, doc. 341](https://history.state.gov/historicaldocuments/frus1964-68v30/d341). Recalled by State, Mar. 22, 1966. Made public: FRUS 1964–68, XXX (1998). Names: Thondup, U. Alexis Johnson, Dalai Lama.'
+    tags: [name:gyalo-thondup, name:johnson-u-alexis, name:dalai-lama]
   - id: cal.1965-12-18.japan-and-korea
     when: Dec. 18
     date: '1965-12-18'
@@ -3838,7 +3858,7 @@ entries:
     time: 1965-12-18T09:00Z
     place: peking
     thread: china-zhou-foreign
-    also: [south-asia, china-foreign]
+    also: [china-foreign, pakistan]
     c: Zhou talks with Pakistan's foreign minister Bhutto in Building 7 of the Diaoyutai guesthouse.
     n: '[[w.zhou-enlai-waijiao-huodong]], 487 (Dec. 18, 1965; 5 p.m., Building 7, Diaoyutai guesthouse). The book gives no content. Made public: [[w.zhou-enlai-waijiao-huodong]], 487 (1993; marking not seen). Names: Zhou Enlai, Bhutto.'
     src:
@@ -3921,6 +3941,15 @@ entries:
       - 1965-12-17T22:00Z
       - 1965-12-18T07:00Z
     range_basis: record
+  - id: cal.1965-12-18.space
+    when: Dec. 18
+    date: '1965-12-18'
+    place: new-york-city
+    thread: space
+    also: [united-nations]
+    c: New York. Goldberg tells the General Assembly's First Committee that the United States will make a definite proposal for a treaty governing activities on celestial bodies.
+    n: '[FRUS 1964–68, XI, doc. 124](https://history.state.gov/historicaldocuments/frus1964-68v11/d124) (n.4). To check: Department of State *Bulletin*, Jan. 31, 1966, 163-67 (cited by FRUS 1964–68, XI, doc. 124 n.4). Names: Goldberg.'
+    tags: [name:goldberg-arthur-j]
   - id: cal.1965-12-19.vietnam-pause
     when: Dec. 19
     date: '1965-12-19'
@@ -4926,6 +4955,16 @@ entries:
     c: De Gaulle tells the Comte de Paris the count's testimony is supremely precious for its national weight, engages him in what the count calls his mission, and that he wishes to speak with him of it, Burin des Roziers to ask his convenience; he sends New Year wishes.
     n: '[[w.gaulle-lettres-notes-et-carnets-2]], Dec. 23, 1965, to the Comte de Paris. Names: de Gaulle, the Comte de Paris, Burin des Roziers. Check: the place.'
     tags: [name:de-gaulle-charles, name:comte-de-paris, name:etienne-burin-des-roziers]
+  - id: cal.1965-12-23.soviet-union
+    when: Dec. 23
+    date: '1965-12-23'
+    place: washington
+    thread: soviet-union
+    follows:
+      - cal.1965-12-13.soviet-union
+    c: Komer sends Bundy the draft, "a quite well written essay by John Huizenga (my favorite demonologist) that's worth holiday reading."
+    n: '[FRUS 1964–68, XIV, doc. 157](https://history.state.gov/historicaldocuments/frus1964-68v14/d157) n.1. Made public: FRUS 1964–68, XIV (2001). To check: Komer to Bundy, Dec. 23, 1965, NSF, Komer Files, USSR, LBJ Library (cited by FRUS 1964–68, XIV, doc. 157 n.1). Names: Komer, Bundy, Huizenga.'
+    tags: [name:komer-robert-w, name:bundy-mcgeorge, name:huizenga-john-w]
   - id: cal.1965-12-24.vietnam
     when: Dec. 24–25
     date: '1965-12-24'
@@ -5061,7 +5100,7 @@ entries:
     when: Dec. 24
     date: '1965-12-24'
     thread: china-foreign
-    also: [communist-parties-abroad]
+    also: [communist-parties-abroad, latin-america-venezuela]
     follows:
       - cal.1965-12-24.china-leadership-2
     c: 'Deng Xiaoping 邓小平 meets the delegation of the Venezuelan Communist Party under *Duoming''ai Madingneisiku* 多明艾·马丁内斯库, member of its Politburo 政治局. Deng: revolution does not fear setbacks but fears failure without experience; all past experience, of success and failure, is a precious asset; there is no absolutely correct leadership and no absolutely correct person.'
@@ -5094,7 +5133,7 @@ entries:
     when: Dec. 24
     date: '1965-12-24'
     thread: china-foreign
-    also: [comecon]
+    also: [comecon, east-germany]
     c: Chen Yi 陈毅 and Otto Winzer, the GDR's Foreign Minister, exchange cables on the tenth anniversary of the China–GDR treaty of friendship and cooperation.
     n: '[[w.chen-yi-nianpu]], 1135. Made public: [[w.chen-yi-nianpu]], 1135 (1995; marking not seen). Names: Chen Yi, Winzer.'
     tags: [polity:prc, polity:ddr, name:chen-yi, name:winzer-otto, ok:fields-place, a:polity:prc]
@@ -5156,7 +5195,7 @@ entries:
     time: 1965-12-25T09:00Z
     place: peking
     thread: china-zhou-foreign
-    also: [south-asia, china-foreign]
+    also: [china-foreign, pakistan]
     c: Zhou receives and gives a banquet for Pakistan's foreign minister Bhutto in Building 7 of the Diaoyutai guesthouse.
     n: '[[w.zhou-enlai-waijiao-huodong]], 488 (Dec. 25, 1965; 5 p.m., Building 7, Diaoyutai guesthouse). Made public: [[w.zhou-enlai-waijiao-huodong]], 488 (1993; marking not seen). Names: Zhou Enlai, Bhutto.'
     src:
@@ -5217,7 +5256,7 @@ entries:
     date: '1965-12-26'
     place: peking
     thread: china-zhou-foreign
-    also: [south-asia, china-foreign]
+    also: [china-foreign, pakistan]
     c: Zhou has talks with Pakistan's foreign minister Bhutto, Dec. 26 and 27.{1}
     n: '[[w.zhou-enlai-nianpu-1949]], II, 770 (Dec. 26–27, 1965); [[w.zhou-enlai-waijiao-huodong]], 488 (Dec. 26–27, 1965; Dec. 26, 10 a.m. alone, Building 7, Diaoyutai guesthouse, and 4 p.m.; Dec. 27, 5 p.m., Building 7, military talks with Bhutto, the army chief of staff (the book names him 巴哈杜尔) and others). Made public: 1993. Names: Zhou Enlai, Bhutto.'
     src:
@@ -5425,7 +5464,7 @@ entries:
     date: '1965-12-27'
     place: peking
     thread: china-zhou-foreign
-    also: [south-asia, china-foreign]
+    also: [china-foreign, pakistan]
     c: Zhou gives a banquet for Pakistan's foreign minister Bhutto in Building 17 of the Diaoyutai guesthouse.
     n: '[[w.zhou-enlai-waijiao-huodong]], 488 (Dec. 27, 1965; evening; Building 17, Diaoyutai guesthouse). Made public: [[w.zhou-enlai-waijiao-huodong]], 488 (1993; marking not seen). Names: Zhou Enlai, Bhutto.'
     src:
@@ -6173,17 +6212,18 @@ entries:
     date: '1965-12-31'
     place: paris
     thread: vietnam-pause
-    c: Goldberg with de Gaulle at Paris, on the pause.{2} Johnson has a personal message handed to de Gaulle; neither it nor de Gaulle's reply is to be published.{4} Check.{3}
+    c: 'Goldberg with de Gaulle at Paris, on the pause.{2} Johnson has a personal message handed to de Gaulle; neither it nor de Gaulle''s reply is to be published.{4} Check.{3} Johnson''s message of Dec. 29: the United States seeks a solution to end the war and has stopped bombing since Christmas, but cannot stop its other operations while North Vietnam''s against the South go on.{5}'
     cut_from:
       '2': '1'
       '3': '1'
-    n: '[FRUS 1964–68, III, doc. 278](https://history.state.gov/historicaldocuments/frus1964-68v03/d278). [[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, Dec. 31, 1965. [[w.gaulle-discours-et-messages-5]], Feb. 21, 1966, on Vietnam and n.41. See [[cal.1965-12-24.vietnam]]. Names: Goldberg, de Gaulle.'
+    n: '[FRUS 1964–68, III, doc. 278](https://history.state.gov/historicaldocuments/frus1964-68v03/d278). [[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, Dec. 31, 1965. [[w.gaulle-discours-et-messages-5]], Feb. 21, 1966, on Vietnam and n.41. [[w.gaulle-lettres-notes-et-carnets-2]], Jan. 5, 1966, to Lyndon B. Johnson, with editor''s note 10. See [[cal.1965-12-24.vietnam]]. Names: Goldberg, de Gaulle.'
     src:
-      c: 0358fb79
+      c: 5c94e28a
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v03/d278: 2, 3'
         - 'w.gaulle-lettres-notes-et-carnets-2 Aide-mémoire chronologique, Dec. 31, 1965: 2, 3'
         - 'w.gaulle-discours-et-messages-5 Feb. 21, 1966, on Vietnam and n.41: 4'
+        - 'w.gaulle-lettres-notes-et-carnets-2 Jan. 5, 1966, to Lyndon B. Johnson, with editor''s note 10: 5'
     tags: [name:goldberg-arthur-j, name:de-gaulle-charles, a:place:paris]
     time_range:
       - 1965-12-31T08:00Z
@@ -7172,8 +7212,13 @@ entries:
     when: Dec.
     date: 1965-12
     thread: china
-    c: 'State''s medical travel package: specialists in medicine and public health allowed to travel to Communist China, where all Americans but journalists had been barred.'
-    n: 'Memorandum from Thomson to Valenti, [FRUS 1964–68, XXX, doc. 129](https://history.state.gov/historicaldocuments/frus1964-68v30/d129) (Widespread press support and no Congressional criticism, by Thomson). See [[cal.1966-03-01.china]]. Check: the day and the measure''s record.'
+    c: 'State''s medical travel package: specialists in medicine and public health allowed to travel to Communist China, where all Americans but journalists had been barred.{1} By Thomson''s account of Mar. 15, 1966, Peking will not let them in.{2}'
+    n: '[FRUS 1964–68, XXX, doc. 136](https://history.state.gov/historicaldocuments/frus1964-68v30/d136). Memorandum from Thomson to Valenti, [FRUS 1964–68, XXX, doc. 129](https://history.state.gov/historicaldocuments/frus1964-68v30/d129) (Widespread press support and no Congressional criticism, by Thomson). See [[cal.1966-03-01.china]]. Check: the day and the measure''s record.'
+    src:
+      c: 9f7d7015
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v30/d129: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v30/d136: 2'
   - id: cal.1965-12-31.britain
     when: Dec. 31
     date: '1965-12-31'
@@ -7220,3 +7265,74 @@ entries:
     also: [economy]
     c: The National Assembly approves the V Plan of modernization and equipment, for 1966–70.
     n: '[[w.gaulle-discours-et-messages-5]], Feb. 21, 1966, on economic policy, n.15. Check: the day; the place.'
+  - id: cal.1965-12.elections-1968-nixon
+    when: By Dec.
+    date: 1965-12
+    at: before 1965-12-01
+    thread: elections-1968-nixon
+    also: [republican-party]
+    c: 'Nixon the favorite for 1968 in every poll of Republican county chairmen; the rank and file hesitate: "He can''t win. . . . Nixon is a loser."'
+    n: '[[w.buchanan-greatest-comeback]], 21. Names: Nixon. Check: the polls Buchanan means.'
+    tags: [name:nixon-richard-m]
+  - id: cal.1965-12.elections-1968
+    when: Dec., early
+    date: 1965-12
+    at: before 1965-12-11
+    place: belleville-il
+    thread: elections-1968
+    also: [elections-1966]
+    c: 'By Buchanan''s account: Belleville, Ill. Nixon speaks at a Republican gathering, filling in for an ailing Dirksen; at the reception in the cartoonist Hesse''s kitchen Buchanan, losing enthusiasm after three years of editorials and sure Nixon will run, Romney his only serious rival, asks to get aboard his 1968 campaign early. Nixon: 1968 hinges on the party''s recouping its 1964 losses, his energies on 1966; he asks what Buchanan writes.'
+    n: '[[w.buchanan-greatest-comeback]], 25–26. Made public: 2014 ([[w.buchanan-greatest-comeback]], 25–26). Names: Nixon, Buchanan, Dirksen, Hesse, Romney.'
+    tags: [name:nixon-richard-m, name:buchanan-patrick-j, name:dirksen-everett, name:don-hesse, name:romney-george-w]
+  - id: cal.1965-12.elections-1968-2
+    when: Dec., early
+    date: 1965-12
+    at: before 1965-12-11
+    place:
+      - belleville-il
+      - st-louis
+    thread: elections-1968
+    follows:
+      - cal.1965-12.elections-1968
+    c: Driving from Belleville to the St. Louis airport the next morning, Nixon questions Hesse intently about Buchanan.
+    n: '[[w.buchanan-greatest-comeback]], 26. Made public: 2014 ([[w.buchanan-greatest-comeback]], 26). Names: Nixon, Hesse, Buchanan.'
+    tags: [name:nixon-richard-m, name:don-hesse, name:buchanan-patrick-j]
+  - id: cal.1965-12.elections-1968-3
+    when: Dec.
+    date: 1965-12
+    place:
+      - new-york-city
+      - st-louis
+    thread: elections-1968
+    also: [press-and-broadcasting]
+    follows:
+      - cal.1965-12.elections-1968-2
+    c: Nixon telephones Buchanan from New York to come and talk further, then asks Amberg, publisher of the *Globe-Democrat*, leave for the visit; Amberg gives it.
+    n: '[[w.buchanan-greatest-comeback]], 26. Made public: 2014 ([[w.buchanan-greatest-comeback]], 26). Names: Nixon, Buchanan, Amberg.'
+    tags: [name:nixon-richard-m, name:buchanan-patrick-j, name:richard-h-amberg]
+  - id: cal.1965-12.elections-1968-4
+    when: Dec.
+    date: 1965-12
+    place: new-york-city
+    thread: elections-1968
+    also: [elections-1966, economy-tax-adjustment]
+    follows:
+      - cal.1965-12.elections-1968-3
+    c: 'By Buchanan''s account: New York. After hours of waiting in Woods''s office, Buchanan is interviewed by Nixon for three hours on the war, the conservative movement, civil rights and ideology: "You''re not as conservative as Bill Buckley, are you?" Nixon takes a call from Senator Williams of Delaware on strategy for the tax legislation. He offers a year at $13,500 ($12,000 rate for six months, $15,000 for six) to handle mail, help with a monthly column for the North American Newspaper Alliance and work in the 1966 elections; Buchanan accepts, and Nixon calls the publisher.'
+    n: '[[w.buchanan-greatest-comeback]], 26–27. Made public: 2014 ([[w.buchanan-greatest-comeback]], 26–27). Names: Buchanan, Nixon, Woods, Williams, Buckley.'
+    tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:woods-rose-mary, name:williams-john-j, name:buckley-william-f-jr]
+  - id: cal.1965-12.cambodia
+    when: Dec.
+    date: 1965-12
+    thread: cambodia
+    c: Sihanouk's government asks the ICC and the Geneva Co-Chairmen to control Cambodia's frontiers. The British and Canadians, encouraged by Washington, react favorably.
+    n: '[FRUS 1964–68, XXVII, doc. 180](https://history.state.gov/historicaldocuments/frus1964-68v27/d180). Made public: FRUS 1964–68, XXVII (2000). Names: Sihanouk. Check: the day.'
+    tags: [name:norodom-sihanouk, ok:fields-place]
+  - id: cal.1965-12.canada
+    when: Dec., early
+    date: 1965-12
+    at: before 1965-12-01
+    thread: canada
+    also: [economy]
+    c: Canada agrees to lower its reserves in 1966 to slightly below July 1963's $2.7 billion, to buy its own obligations held in the U.S. if need be, and to sell the U.S. $200 million of gold; the U.S. keeps its market open to new Canadian long-term issues.
+    n: '[FRUS 1964–68, VIII, doc. 91](https://history.state.gov/historicaldocuments/frus1964-68v08/d91) (section 2). Made public: FRUS 1964–68, VIII (1998). See [[cal.1966-04-26.canada]].'

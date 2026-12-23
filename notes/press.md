@@ -9,6 +9,11 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 - *Renmin ribao*, Sept. 11, 1963, 5; Sept. 29, 4-5; Oct. 7, 1 and 3; Oct. 8; Oct. 9, 3-6 (Njoto); Oct. 16, 1964: unread pages. From the run china-chronologies, Dec. 17, 2026.
 1960-07-28 | *Windhoek Advertiser* | news report | Potgieter's alleged assault on Goeiman and Groeneveldt, June 25 (their testimony at his trial) | U.N. doc. A/AC.73/3, 120-122 (enclosure of petition 46/47)
 1960-06 | a local Afrikaans paper (name and date not given; after June 26) | news extracts, translated | the Dakotas and armed Special Service Battalion men at Windhoek airport; police rushed to Ovamboland; the "dark conspiracy" in the north | U.N. doc. A/AC.73/3, 133-134 (enclosed with petition 48)
+1962-11-02 | *Komsomol'skaya pravda* | article | Bogoslovsky and L'vov's article, as Ilyichev gives it | *Ideologicheskie komissii TsK KPSS*, n.56 | ideol-1
+1962-11-18 | *Pravda* | review | Kassil's review, as Ilyichev gives it | *Ideologicheskie komissii TsK KPSS*, n.58 | ideol-1
+1962-12-16 | *Pravda* | article | Katsman's article, named by Nikonov | *Ideologicheskie komissii TsK KPSS*, 379 n.46 | ideol-1
+1962-12-21 | *Komsomol'skaya pravda* | letter | the young people's letter | *Ideologicheskie komissii TsK KPSS*, speeches of Dec. 24 and 26 | ideol-1
+1962-12-21 | *Pravda* | feuilleton | Averchenko, *Krysa na podnose* | *Ideologicheskie komissii TsK KPSS*, 327 n.4 | ideol-1
 1963-09-18 | *Die Welt*, *Frankfurter Rundschau*; *Der Spiegel* no. 40 (Oct. 2) | press reports | the Augsburg wiretap case, Sept. 17 trial (the post-office assistant who overheard a crime arranged) | *Kabinettsprotokolle 1963*, 93rd session (Oct. 2), nn.6, 8; patch `2026-12-17-kabinett-1963`
 1968-04 | *Washington Star* | column (Mary McGrory) | Nixon "has hung out the 'Do Not Disturb' sign on the door of his campaign" | Witcover, *Resurrection of Richard Nixon*, 287
 1968-05 | *Washington Post* | column (Ward Just) | Nixon's seventy percent in Nebraska and the talk of the opponent's twenty-three | Witcover, *Resurrection of Richard Nixon*, 295
@@ -32,6 +37,7 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1963-08-07 | Associated Press | dispatch from Stanford, "School Desegregation Seen Harming Students" | Hillson against busing to break segregation | *Civil Rights: The President's Program, 1963*, 300 (reprinted); run s1731-3
 1963-09-07 | *Washington Star* | report, "School Racial Balance Plan Upset by Court" | Justice Baker's ruling and the Malverne order | *Civil Rights: The President's Program, 1963*, 393-94 (reprinted); run s1731-3
 1960-03-10 | *Le Monde* | news report (not said to be front page) | the arrests and internments discussed at the Algerian Affairs Committee of Mar. 9 | de Gaulle, *Lettres, notes et carnets*, VIII, 338
+1965-09-20 | New China News Agency | report | a U.S. F-104 shot down over Hainan, Captain Smith captured | FRUS 1964-68, XXX, doc. 137 n.4 | frus-1966-03-3
 1960-01-04 | *Newsweek* | article, "Hound Dog" | the Air Force's missile strike force built on Hound Dog and the B-52G | [[w.cankao-xiaoxi]], Jan. 26, 1960, 3
 1960-01-05 | *L'Humanité* | series, Vidal, Jan. 5-9 | "Dawn on the Roof of the World", five full pages from Tibet | [[w.cankao-xiaoxi]], Jan. 26, 1960, 4
 1960-01-11 | *New York Times* | article by Truman | a bipartisan approach to the summit | [[w.cankao-xiaoxi]], Jan. 26, 1960, 3
@@ -69,6 +75,10 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1963-05-23 | *Greensboro Daily News* | editorial | "Prolong the Civil Rights Commission" | the same, 466; run crc-3
 1963-05-27 | *New York Times* | editorial | "Civil Rights Commission": extend it, and make it permanent | the same, 467; run crc-3
 1963-05-28 | *Washington Post* | editorial | "Civil Rights Pilot" | the same, 465; run crc-3
+1963-06-02 | *Greensboro Daily News* | editorial | the civil rights package's greatest fault: sweeping authority to Federal officials | *Civil Rights: Hearings on H.R. 7152 before the House Committee on Rules*, pt. 2, 602-03 (Fountain); run rules-2
+1964-01-16 | David Lawrence | column, "Former Philadelphia Mayor Speaks Plainly to Negroes" | Dilworth's remarks on the Negro and his leaders | *Civil Rights: Hearings on H.R. 7152 before the House Committee on Rules*, pt. 2, 428 (Ashmore); run rules-2
+1964-01-25 | *New York Times* | article, Leonard Buder, "Manhasset Told to End Pupil Bias" | Judge Zavatt's order on de facto segregation | *Civil Rights: Hearings on H.R. 7152 before the House Committee on Rules*, pt. 2, 518-20 (Cramer); run rules-2
+1964-01-27 | Atlanta daily papers | full-page paid statement, Atlanta Restaurant Association | restaurateurs keep the choice of whom they serve | *Civil Rights: Hearings on H.R. 7152 before the House Committee on Rules*, pt. 2, 591-92 (Flynt); run rules-2
 1961-09 | *New York Times* (Sulzberger) | interview | Khrushchev on atomic weapons in war and a pledge against first use | FRUS 1961-63, V, doc. 122
 1961-09-28 | *Neues Deutschland* | article | "everyone realizes now that there will be negotiations" | FRUS 1961-63, V, doc. 122
 1961-09-29 | *Izvestia* | editorial | a treaty by the end of the year | FRUS 1961-63, V, doc. 122
@@ -86,9 +96,12 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1966-02-22 | *Pravda* | article | the Sinyavsky-Daniel trial does not touch literary life | FRUS 1964-68, XIV, doc. 152 | frus-1966-02-4
 1966-02-27 | *Sunday Express* (London) | article by Douglas-Home, presumably ghosted | the election issues; vote Conservative against satellite status to the U.S. | FRUS 1964-68, XII, doc. 258 | frus-1966-02-4
 1966-02-28 | *New York Times* | story from Cairo | a desalting plan like the Israeli one may be under consideration | FRUS 1964-68, XXXIV, doc. 146 | frus-1966-02-4
+1966-03 (day not given; before Mar. 16) | *New York Times* | article | a mention of Rusk's confidential talk with Gromyko of autumn 1965 on arms for the Near East | FRUS 1964-68, XVIII, doc. 280 | frus-1966-03-3
 1966-03-02 | Reuters (Paris) | leak | the French action against NATO | FRUS 1964-68, XIII, doc. 134 | frus-1966-03-1
 1966-03-03 | *New York Times*, Lelyveld (day not given; by Mar. 3) | article | the Congo's government and its outlook | FRUS 1964-68, XXIII, doc. 465 | frus-1966-03-1
+1966-03-15 | U.S. newspapers (not named) | the day's papers | Humphrey's television remarks on China highlighted; the administration read as taking "containment, yes; isolation, no" | FRUS 1964-68, XXX, doc. 136 | frus-1966-03-3
 1966-04-01 | *New York Times* | story | Johnson reluctant to give one man Bundy's power; policy-making to shift back to State | FRUS 1964-68, XXXIII, doc. 164 | frus-1966-03-1
+1961-09-22 | *New York Times* | report | Clay, at a reception in his honor, on West Germany accepting two Germanies | FRUS 1961-63, XIV, doc. 162 n.5 (cited); run frus-1961-09-10
 1961-12-20 | *Stuttgarter Zeitung* | article, p. 4 | Smirnov threatens new measures in Berlin; attacks on Heusinger | AAPD 1962, no. 1, 5 n.8 | aapd-1962-r01
 1961-12-21 | *Stuttgarter Zeitung* | article, p. 1 | Bonn consternation at Smirnov | AAPD 1962, no. 1, 5 nn.5, 8 | aapd-1962-r01
 1961-12-21 | *Neue Zürcher Zeitung* (Fernausgabe) | article, p. 1 | Khrushchev's intransigent Berlin policy; Smirnov's remarks | AAPD 1962, no. 1, 5 n.7 | aapd-1962-r01
@@ -98,6 +111,12 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1962-01-03 | *Der Tagesspiegel* | article, p. 1 | Kroll got ahead of Thompson | AAPD 1962, no. 9, 59 n.2 | aapd-1962-r01
 1962-01-03 | *Westdeutsche Allgemeine Zeitung* | article, p. 1 | Kroll acts alone again | AAPD 1962, no. 9, 59 n.2 | aapd-1962-r01
 1962-01-04 | *The Times* | article, p. 6 | Bonn denies an independent move by its Moscow envoy | AAPD 1962, no. 9, 59 n.2 | aapd-1962-r01
+1961-04-21 | *Izvestiya* | comment by "Observer" | Adenauer's Washington talks; the peace treaty can wait no longer | [[w.aapd-1961]], no. 124, 563 n.7 | aapd-1961-4
+1961-04-26 | *Frankfurter Allgemeine Zeitung* | news report | French troops leave the Federal Republic | [[w.aapd-1961]], no. 118, 539 n.6 | aapd-1961-4
+1961-04-27 | *Süddeutsche Zeitung* | news report | Tshombe's arrest | [[w.aapd-1961]], no. 138, 613 n.9 | aapd-1961-4
+1961-05-02 | *The Times* (London) | article | "NATO Under Fire From Inside" | [[w.aapd-1961]], no. 132, 588 n.9 | aapd-1961-4
+1961-05-17 | *Süddeutsche Zeitung* | news report | Hassouna's visit ends | [[w.aapd-1961]], no. 132, 586 n.2 | aapd-1961-4
+1966-04-14 | CBS (Marvin Kalb) | the morning's broadcast | Rusk's statement to the Zablocki subcommittee as evidence China policy is changing; the State Department denies it | FRUS 1964-68, XXX, doc. 139 | frus-1966-04-2
 1961-11-07 | *Süddeutsche Zeitung* | article, p. 6 | the CDU/CSU–FDP coalition agreement printed | AAPD 1962, no. 29, 166 n.8 | aapd-1962-r02
 1961-11-24 | *Süddeutsche Zeitung* | article, p. 1 | Americans hand over a refugee | AAPD 1962, no. 50, 250 n.4 | aapd-1962-r02
 1962-01-05 | *The Times* | article, p. 11 | "Not for NATO": no case for a separate NATO deterrent | AAPD 1962, no. 35, 196 n.15 | aapd-1962-r02
