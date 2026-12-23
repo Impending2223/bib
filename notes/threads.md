@@ -63,7 +63,7 @@ The general rule for choosing an entry's threads is `rules/content.md`, C4. Thes
 
 - `jewish-diaspora`: Jews outside Israel, their communities and bodies, the acts against them, and what governments, parties and churches did about them.
 - `comecon`: Albania, Bulgaria, Czechoslovakia, the GDR, Hungary, Poland, Romania, and the associate member Yugoslavia. Their governments, parties and churches, and their dealings with Moscow, with one another and with the West. Mongolia and Cuba are not in it. Yugoslavia is in it for the whole span. Albania stays in it after 1961.
-- "Soviet Union: Czechoslovakia" (`soviet-union-czechoslovakia`) stays under the Soviet Union. Its entries take `comecon` in `also:` where the line is Czechoslovakia's own business.
+- `czechoslovakia`: a thread of its own at the top level, for Czechoslovakia's own business: the party, the government, the police, and their dealings abroad. "Soviet Union: Czechoslovakia" (`soviet-union-czechoslovakia`) is apart from it, for Moscow's dealings with Prague. An entry that is strongly both takes the other in `also:`.
 - `comecon` takes an entry wherever a government, party or church of the eight, or one of its officials or delegations, is the actor or the other party, protocol included, whoever the other side is. It does not take an entry where a member is named in passing, is one of many, or is only the place.
 - "One of many" means a crowd or a long list. Two or three named delegations are in.
 - Every step of a visit is in when it happens on a member's soil or with a member's delegation present.
