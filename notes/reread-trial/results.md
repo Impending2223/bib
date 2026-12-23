@@ -45,5 +45,5 @@ A's Sonnet readers also mended their drafts unasked. Sonnet's patches as handed 
 - Six lists. A true difference of up to about nine points in acts found, or four in substance, could be missed.
 - One month of one kind of source. The prose was not judged. The reference and the judges are models.
 - An act told only in an entry that cites another document can be scored as not told.
-- The machine was overloaded, and some commands were killed, in both arms (`scores/cost.tsv`). Most of the gap between the two costs comes from that.
+- The machine was overloaded, and some commands were killed, in both arms (`scores/cost.tsv`). That is why the cost as paid is so far above the cost had the cache held.
 - Every agent's messages were searched. They hold the harness's own notices and none from the session.
