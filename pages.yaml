@@ -104,9 +104,12 @@ names:
     from: collins-j-l
     label: Collins, J L–Cz
   d:
-  - page: names-da-dengf
+  - page: names-da-deo
     from: d
-    label: Da–Deng, F
+    label: Da–De, O
+  - page: names-dep-dengf
+    from: de-p
+    label: De, P–Deng, F
   - page: names-dengx-dengx
     from: deng-x
     label: Deng Xiaoping
@@ -304,9 +307,12 @@ names:
   - page: names-kennedyw-kho
     from: kennedy-w
     label: Kennedy, W–Kho
-  - page: names-khr-kh
+  - page: names-khr-khr
     from: khr
-    label: Khr–Kh
+    label: Khr–Khr
+  - page: names-khv-kh
+    from: khv
+    label: Khv–Kh
   - page: names-ki-killh
     from: ki
     label: Ki–Killh
@@ -511,7 +517,17 @@ names:
     label: Ronni–Rush
   - page: names-rusk-ruskd
     from: rusk
-    label: Rusk–Rusk, D
+    label: Rusk, Dean
+    only: rusk-dean
+    years:
+    - page: names-ruskdean-1909-66
+      from: 1909
+      to: 1966
+      label: Rusk, Dean, 1909–66
+    - page: names-ruskdean-1967-94
+      from: 1967
+      to: 1994
+      label: Rusk, Dean, 1967–94
   - page: names-ruskh-rz
     from: rusk-h
     label: Rusk, H–Rz
@@ -1039,9 +1055,12 @@ places:
     label: 1964–1970
     page: places-moscow-1964
   new-york-city:
-  - from: '1960-01-01'
-    label: 1960–1963
-    page: places-new-york-city-1960
+  - page: places-new-york-city-1960
+    from: '1960-01-01'
+    label: '1960'
+  - page: places-new-york-city-1961
+    from: '1961-01-01'
+    label: 1961–1963
   - from: '1964-01-01'
     label: 1964–1976
     page: places-new-york-city-1964
@@ -1271,9 +1290,12 @@ places:
     label: Oct. 1969–Dec. 1970
     page: places-prc-1969Q4
   rvn:
-  - from: '1960-01-01'
-    label: 1960–1964
-    page: places-rvn-1960
+  - page: places-rvn-1960
+    from: '1960-01-01'
+    label: 1960–1962
+  - page: places-rvn-1963
+    from: '1963-01-01'
+    label: 1963–1964
   - from: '1965-01-01'
     label: 1965–1966
     page: places-rvn-1965
@@ -1497,6 +1519,7 @@ retired:
 - names-cheny-collinsjf
 - names-chenyu-christi
 - names-chenyu-cliff
+- names-da-dengf
 - names-dengx-deng
 - names-dengx-dip
 - names-dir-dz
@@ -1509,6 +1532,7 @@ retired:
 - names-ja-johnsonlynda
 - names-ka-kennedyja
 - names-kennedyjos-kho
+- names-khr-kh
 - names-khr-killh
 - names-khr-kissic
 - names-kissin-kz
