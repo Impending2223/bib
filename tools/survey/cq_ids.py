@@ -22,7 +22,7 @@ import yaml
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 LEDGER = os.path.join(ROOT, "inbox", "new-entries.tsv")
-ISSUE = re.compile(r"-cq-(19\d\d-\d\d-\d\d(?:-2)?)-(?:[a-z]-)?(?:sonnet|haiku)\.yaml$")
+ISSUE = re.compile(r"-cq-(19\d\d-\d\d-\d\d(?:-2|-supplement)?)-(?:[a-z]-)?(?:sonnet|haiku)\.yaml$")
 
 
 def adds(path):

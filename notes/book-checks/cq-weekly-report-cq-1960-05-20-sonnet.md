@@ -10,7 +10,7 @@ Cites of this issue already in the tree: one "To check" of CQ on cal.1960-05.ele
 
 - 244 new entries and 25 other entries cited or added to.
 - The boxscore (ii), the appropriations table (910), House seats by State (882, chart I) and the bill tally (904) are told in entries with their figures; the public laws (907) and bills introduced (904-906) by day and thread, sponsor, number and matter.
-- Senate votes 101-102 (915): the members' positions are in the gloss of cal.1960-05-18.press-and-broadcasting; the counts of the names match 39-38 and 38-36.
+- Senate votes 101-102 (915): the members' positions are in the gloss of cal.1960-05-18.press-and-broadcasting-3; the counts of the names match 39-38 and 38-36.
 - House votes 41-45 (916-917): tallies, party splits and the President's position in the votes' entries; members' positions are not set out (C9, as in the earlier CQ issues), for the caller to settle.
 - Order (C15): follows set where the source shows it (the Senate and press hearings of May 17-18; the San Luis amendment's roll call before H.R. 5's on May 18).
 - No witnesses registered: none of the documents the issue names was read.

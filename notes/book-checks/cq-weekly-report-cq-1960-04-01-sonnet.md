@@ -56,6 +56,6 @@ The list was made page by page from the dated statements in the text that fall b
 ### National
 
 - cal.1960-09-20.elections-1960-primaries (CQ p. 565: Massachusetts Congressional primary Sept. 20) against cal.1960-09-13.governors-ma (State primary Sept. 13): check the Massachusetts date.
-- cal.1960-03-30.voting-rights: the day of the 68-20 vote, in the Congressional Record.
+- cal.1960-03-30.voting-rights-2: the day of the 68-20 vote, in the Congressional Record.
 - cal.1960-03-24.cuba-5: the amendment's text and vote, in the Congressional Record.
 - cal.1960-04-02.republican-party-2 and the other convention and primary dates of CQ pp. 564-565: that each took place as listed.
