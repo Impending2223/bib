@@ -578,6 +578,14 @@ CQ Weekly Report, 1968-06-07:
 
 ## National
 
+### FRUS documents of March 1961, list 4 (Dec. 22-23, 2026; notes/book-checks/frus-1961-03-4.md)
+- cal.1960-12-28.indonesia-2: Eisenhower's letter to Sukarno on Pope is not printed in the documents read; FRUS 1958-60, XVII.
+- cal.1961-02-03.indonesia-2: Pauker's three Rand papers (RM-2619-RC, RM-2637-RC, D-8448) not read; rand.org.
+- cal.1961-03-18.laos: the full memorandum of the Laos conversation, Central Files, 751J.00/3-1861, not printed.
+- cal.1961-03-18.soviet-union-3: the printed text breaks off at "perhaps the w" (V, doc. 47); the rest of Gromyko's remark.
+- cal.1961-03-16.congo-6: Hammarskjöld's letter to Stevenson of Mar. 12 (FRUS 1961-63, XX, doc. 49, of list 3) is not in the calendar; Tabs A-G of XXV, doc. 164 are not printed.
+
+
 ### The building trades (Nov. 4, 2026; inbox/2026-11-04-building-trades.yaml)
 - The Cleveland Plan, 1966-67: the OFCC's pre-award manning requirements on federally assisted construction in Cleveland, and their suspension; the days not found. Upheld in the State courts after the span: *Weiner v. Cuyahoga Community College Dist.*, 19 Ohio St. 2d 35 (1969) (recalled; the page to check). Graham, *Civil Rights Era*; Sugrue, *Affirmative Action from Below*.
 - The common-situs bills after the hearings of June 1965: whether House Education and Labor reported one in the 89th or 90th Congress, and any floor action (the Daily Digest; CQ Almanac 1965-67).
@@ -2634,3 +2642,62 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - FRUS 1961–63, XIV, doc. 14 nn.2–3: Acheson's memorandum of Apr. 3 and Home's of Apr. 4, not printed; `cal.1961-04-03.berlin-and-vienna-2`.
 - FRUS 1961–63, XVI, doc. 2: Dean's letter of Mar. 31 to Tims, not found; Prague telegrams 277 and 333; `cal.1961-04-04.czechoslovakia`.
 - Given names wanted: Lwandowski (perhaps the Lewandowski of Poland's U.N. mission, `cal.1961-04-18`) and Lachs (`cal.1961-03-30.testing-5`); Hajek, Vice Foreign Minister (`cal.1961-04-07.czechoslovakia`).
+## Names' Checks, Jan. 1-10, 1960 (names-checks-1, merged Dec. 23, 2026)
+
+### Sources not reached
+
+- cal.1960-01-06.south-asia: the ministers' names rest on the English Wikipedia list; a dated list (Hansard, Ceylon *Daily News*) still needed.
+- cal.1960-01-01.japan-and-korea-treaty: readings of 大山柳子 and 神田朝乃; the National Diet Library authority file.
+- cal.1960-01-10.space-2: readings of 友田正信 and 井口潔; Japanese Wikipedia or the authority file.
+- cal.1960-01-07.cuba-4: 古巴劳工联合会 is presumably the Confederación de Trabajadores de Cuba; not read.
+- cal.1960-01-06.china-agriculture-17: the county printed 西礼县; a Gansu gazetteer.
+- cal.1960-01-06.soviet-union-9: U Chan Tun Aung as Burma's Foreign Minister; no page reached.
+- cal.1960-01-06.japan-2: that Toki Zenmaro headed the Japanese linguistic society and the delegation; a source of the span or a Japanese reference work. cal.1960-03.japan-2 still writes "Toki 土岐".
+- cal.1960-01-10.congress: the given names of the House study group's other members beyond Kelly; the Committee's report or roster.
+
+### Units not yet compared
+
+- The whole items behind the entries of names-checks-1 were read only around the names (C1, C5).
+
+## Laos, Aug. 1960 (hammarskjold-4, merged Dec. 23, 2026)
+
+### Units not yet compared
+
+- The Hammarskjöld letters pinned on these days run past them: Zellweger's and Granger's letters and memoranda of Aug. 25, Aug. 31, Sept. 1 and Sept. 30, and the Department's release of Sept. 10 (555-7000043, -7000045, -7000047, -7000048). Their other matter not compared with the calendar (cal.1960-08-19.laos-3, cal.1960-08-19.laos-8, cal.1960-08-18.vietnam-diplomacy, cal.1960-08-22.laos-11).
+
+## FRUS of Mar. 26-31, 1961 (frus-1961-03-6, merged Dec. 23, 2026)
+
+### Sources not reached
+
+- cal.1961-03-25.laos-2: telegram 3950 to Paris, Mar. 25 (Kennedy to de Gaulle), and Tosec 27, de Gaulle's letter of Mar. 26 (FRUS 1961-63, XXIV, doc. 40, nn.1, 2).
+- cal.1961-03-25.laos-3: Tosec 12 to Bangkok, Mar. 25 (XXIV, doc. 42, n.1); cal.1961-03-28.laos-4: Secto 25 (XXIII, doc. 3, n.1).
+- cal.1961-03-25.laos-4: CM-156-61, Lemnitzer to McNamara (XXIV, doc. 45, n.1).
+- cal.1961-04-01.congo: Tweedy's telegram 32898 to Leopoldville (FRUS 1964-68, XXIII, doc. 80).
+- cal.1961-03-22.indonesia-2: the two attachments of Bissell's paper (XXIII, doc. 155), not printed.
+- cal.1961-03-28.africa-algeria-morocco: Williams's paper on the Moroccan bases (XXI, doc. 112, n.1); cal.1961-03-22.africa-algeria-morocco: the memorandum of conversation, 751S.00/3-2261, and the ambassador's name.
+- cal.1961-05-05.cuba: NSC Record of Action 2422-l; cal.1961.foreign-aid-11: the Science Advisory Committee panel's report, in the Supplement (IX, doc. 103).
+- cal.1961-04-12.foreign-aid: 1961 Public Papers 258.
+
+### Units no source read dates
+
+- cal.1961-03-27.middle-east: whether the lunch of Mar. 28 on the two Iran papers met (XVII, doc. 27).
+- cal.1961-03-31.latin-america: the date of the IDB's Rio de Janeiro conference.
+- cal.1961-03-31.united-nations: whether Sadruddin Khan accepted the Deputy post.
+
+## Laos, Oct. 1960 (hammarskjold-7, merged Dec. 23, 2026)
+
+### Sources not reached
+
+- cal.1960-10-24.laos-7: whether "Monsieur Chabert" is Paul Chabert, and the "Gaillard" of the letter (cal.1960-10-24.laos-6) John P. Gaillard.
+
+## Laos, Nov. 1960 (hammarskjold-8, merged Dec. 23, 2026)
+
+### Sources not reached
+
+- cal.1960-11-05.thailand-2: the day Sarit opened negotiations with the Soviet Union; [[w.toye-laos]], 151, may date it.
+
+## Laos, Sept. 1960 (hammarskjold-6, merged Dec. 23, 2026)
+
+### Sources not reached
+
+- cal.1960-09-28.laos-2: who the "Gen. Sing" at Luang Prabang is; left untagged.
