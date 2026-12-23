@@ -1389,8 +1389,13 @@ entries:
     date: '1961-06-07'
     place: washington
     thread: defense-soviet-forces
-    c: NIE 11-8-61, Soviet Capabilities for Long Range Attack. Two to four ICBM sites probably begun in 1957–59, probably operational now. Army and Navy intelligence dissent.
-    n: '[FRUS 1961–63, VIII, doc. 29](https://history.state.gov/historicaldocuments/frus1961-63v08/d29) (the annex on the ICBM program alone printed). See [[cal.1960-02-09.defense-soviet-forces]]. Made public: FRUS 1961–63, VIII (1996).'
+    c: 'NIE 11-8-61, Soviet Capabilities for Long Range Attack. Two to four ICBM sites probably begun in 1957–59, probably operational now. Army and Navy intelligence dissent.{1} It gives one program, CIA''s, in ranges: 50–100 operational ICBM launchers in mid-1961, 100–200 in 1962, 150–300 in 1963 and 200–400 in mid-1964; State, the Army and Navy and the Air Force give their differences in the text, the Army and Navy lower, the Air Force considerably higher; the probable figures are generally below those of August 1960. CIA puts two to four site complexes as operational, four to six launchers each; the Air Force believes in ten to fifteen and suspects at least twenty more.{2}'
+    n: '[FRUS 1961–63, VIII, doc. 29](https://history.state.gov/historicaldocuments/frus1961-63v08/d29) (the annex on the ICBM program alone printed). [[w.jackson-allen-welsh-dulles-vol-5]], 130–132. See [[cal.1960-02-09.defense-soviet-forces]]. Made public: FRUS 1961–63, VIII (1996).'
+    src:
+      c: 397dae09
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v08/d29: 1'
+        - 'w.jackson-allen-welsh-dulles-vol-5 130–132: 2'
     tags: [name:dulles-allen-w]
     time_range:
       - 1961-06-07T13:00Z
@@ -2630,13 +2635,14 @@ entries:
     follows:
       - cal.1961-06-13.cuba
     c: 'The Taylor group with the President, 5 p.m. Taylor on the recommendations; Kennedy taken with the Strategic Resources Board for the cold war. Burke: an assistant President, a staff that grows, passive resistance in State and Defense.{1} By Bissell''s account, Taylor faults Cabell for not having put to the President in person the military consequences of the cancelled strike on the airfields.{2}'
-    n: '[FRUS 1961–63, X, doc. 229](https://history.state.gov/historicaldocuments/frus1961-63v10/d229) (Burke''s memorandum). [[w.jackson-allen-welsh-dulles-as]], 142 (the Taylor group''s meeting with the President); [[w.jackson-allen-welsh-dulles-as]], 125. Made public: FRUS 1961–63, X (1997). The order: after [[cal.1961-06-13.cuba]], Taylor to Kennedy, June 13: "We are now prepared to make our final report to you orally," its n.3 pointing to the 5 p.m. meeting ([FRUS 1961–63, X, doc. 230](https://history.state.gov/historicaldocuments/frus1961-63v10/d230)). See [[cal.1961-06-13.cuba]]. Names: Taylor, Kennedy, Burke.'
+    n: '[FRUS 1961–63, X, doc. 229](https://history.state.gov/historicaldocuments/frus1961-63v10/d229) (Burke''s memorandum). [[w.jackson-allen-welsh-dulles-as]], 142 (the Taylor group''s meeting with the President); [[w.jackson-allen-welsh-dulles-as]], 125; [[w.jackson-allen-welsh-dulles-vol-1]], 106 (Taylor reports to the President). Made public: FRUS 1961–63, X (1997). The order: after [[cal.1961-06-13.cuba]], Taylor to Kennedy, June 13: "We are now prepared to make our final report to you orally," its n.3 pointing to the 5 p.m. meeting ([FRUS 1961–63, X, doc. 230](https://history.state.gov/historicaldocuments/frus1961-63v10/d230)). See [[cal.1961-06-13.cuba]]. Names: Taylor, Kennedy, Burke.'
     src:
       c: a41cd1de
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d229: 1'
         - 'w.jackson-allen-welsh-dulles-as 142: ?'
         - 'w.jackson-allen-welsh-dulles-as 125: 2'
+        - 'w.jackson-allen-welsh-dulles-vol-1 106: ?'
     tags: [name:taylor-maxwell, name:kennedy-john-f, name:burke-arleigh-a]
   - id: cal.1961-06-13.vietnam-congress-foreign-relations
     when: June 13–14
@@ -3883,6 +3889,17 @@ entries:
     c: Dulles to Taylor, "Marshall Diggs Proposals on Behalf of Garcia Kohly."
     n: '[[w.pfeiffer-official-history-of-the]], III, 268 n.*, and 268 n.23. Made public: [[w.pfeiffer-official-history-of-the]], III, 268 (released 1998, under the JFK Act). To check: Memorandum for Gen. Maxwell D. Taylor from Allen W. Dulles, June 17, 1961, "Marshall Diggs Proposals on Behalf of Garcia Kohly" (cited by [[w.pfeiffer-official-history-of-the]], III, 268 n.23). See [[cal.1960-10-13.cuba-bay-of-pigs]]. Names: Dulles, Taylor, Garcia Kohly, Diggs. Check: what the proposals were; Pfeiffer says that in the summer of 1961, after Castro''s offer to free the Bay of Pigs prisoners for tractors, Garcia "bounced up" with a plan for the prisoners'' escape, for money.'
     tags: [name:dulles-allen-w, name:taylor-maxwell, ok:fields-place, name:mario-garcia-kohly, name:marshall-diggs]
+  - id: cal.1961-06-17.space
+    when: June 17–19
+    date: '1961-06-17'
+    thread: space
+    also: [defense-soviet-forces, intelligence]
+    c: Satellite mission 9017 gives the first firm identification of a Soviet ICBM deployment site, in a soft configuration much like the test range's, and shows another being built, probably for a second-generation missile, with much on medium- and intermediate-range deployment.
+    n: '[[w.jackson-allen-welsh-dulles-vol-5]], 132. Made public: [[w.jackson-allen-welsh-dulles-vol-5]] (released by the CIA''s Historical Review Program, Apr. 29, 1994). Printed for internal circulation: [[w.jackson-allen-welsh-dulles-vol-5]] (CIA Historical Staff, 1973). See [[cal.1961-06-28.intelligence]].'
+    gloss:
+      title: Commentary
+      text:
+        - 'Jackson (1973): coordination in electronic intelligence, imperfect, developed as collection grew more sophisticated with the U-2 and satellite reconnaissance, often as a by-product of cooperation in managing the devices ([[w.jackson-allen-welsh-dulles-vol-2]], 96).'
   - id: cal.1961-06-18.opinion
     when: June 18
     date: '1961-06-18'
@@ -6113,6 +6130,15 @@ entries:
     c: Peking. The symposium on literary and art work adopts the Ten Articles 《文艺十条》 in principle.
     n: '[[w.lin-yunhui-wutuobang-yundong]], 752. Made public: [[w.lin-yunhui-wutuobang-yundong]], 752 (2008). See [[cal.1961-06-01.china-propaganda]]. Check: the day.'
     tags: [polity:prc, vis:only:prc, a:place:peking]
+  - id: cal.1961-06-28.intelligence
+    when: June 28
+    date: '1961-06-28'
+    place: washington
+    thread: intelligence
+    also: [defense-soviet-forces]
+    c: 'Kent to Dulles: mission 9017 is the most important breakthrough into the Soviet long-range ballistic missile program since radar coverage of the test firings and U-2 coverage of the test range.'
+    n: '[[w.jackson-allen-welsh-dulles-vol-5]], 132. Made public: [[w.jackson-allen-welsh-dulles-vol-5]] (released by the CIA''s Historical Review Program, Apr. 29, 1994). Printed for internal circulation: [[w.jackson-allen-welsh-dulles-vol-5]] (CIA Historical Staff, 1973). To check: Kent to Dulles, June 28, 1961, SC-07626-61-TKH (cited by [[w.jackson-allen-welsh-dulles-vol-5]], 132 n.170). Names: Kent, Dulles. Check: the memorandum''s words, part of them deleted in the copy. Check: the place.'
+    tags: [name:kent-sherman, name:dulles-allen-w]
   - id: cal.1961-06-29.africa
     when: June 29
     date: '1961-06-29'
@@ -7406,3 +7432,10 @@ entries:
     c: The Times reports that the Atomic Energy Commission has proposed a cut in the current production of nuclear weapons, seemingly reversing its position if the report is true.
     n: '[[w.survey-of-international-affairs]], 257 n.2 (Times, June 18, 1961). Check: that the Commission proposed it; the position reversed. Check: the report, which the Survey takes only as "if ... true"; the Commission''s own record is not read.'
     aliases: [cal.1961-06.testing-4]
+  - id: cal.1961-06.foreign-aid
+    when: June
+    date: 1961-06
+    thread: foreign-aid
+    c: 'The Labouisse task force publishes its report, *An Act for International Development: A Summary Presentation*, as a State Department pamphlet.'
+    n: '[FRUS 1961–63, IX, doc. 103](https://history.state.gov/historicaldocuments/frus1961-63v09/d103) (editorial note; Department of State Publication 7205, not read). Made public: FRUS 1961–63, IX (1995). See [[cal.1961-03-30.foreign-aid]]. Names: Labouisse.'
+    tags: [name:labouisse-henry-r-jr]

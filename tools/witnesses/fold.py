@@ -6,7 +6,9 @@ With FILEs (paths under inbox/witnesses/), only those are folded: a merger folds
 merged while other readers are still writing theirs.
 
 Each new row of inbox/witnesses/*.yaml goes to its year's file (witnesses.file_for), the file kept in id order; a new
-row whose id the registry already holds refuses its whole file (printed; kept for the merger to settle). An amendment
+row whose id the registry already holds, or whose `kind` or `form` is not one of the registry's, refuses its whole file
+(printed; kept for the merger to settle). Edges of a kind the registry has not, in the by-work files, are printed too:
+`./bib check` stops on them. An amendment
 row (`amend:`) is applied to its witness on disk (witnesses.apply_amend); one that absorbs another removes the other's
 row and points its edges (by-work files, `from` edges, the entries' `via x.` rows) at the keeper. A file folded whole
 is deleted.
@@ -25,6 +27,12 @@ HEAD = ["The witness registry (tools/bib/witnesses.py, its STYLE; the memo, note
         "Kept by hand or agent."]
 
 
+def wrong_words(rows):
+    """The new rows' ids whose `kind` or `form` the registry does not have, with the word."""
+    return [f"{r.get('id')} ({k}: {r[k]})" for r in rows if isinstance(r, dict) and not r.get("amend")
+            for k, ok in (("kind", witnesses.KINDS), ("form", witnesses.FORMS)) if r.get(k) and r[k] not in ok]
+
+
 def main(dry, only=None):
     rows = {}
     for p in witnesses.files():
@@ -39,7 +47,11 @@ def main(dry, only=None):
         got = store.load_yaml(p) or []
         bad = [r.get("id") for r in got if isinstance(r, dict) and not r.get("amend") and (not r.get("id") or r["id"] in rows)]
         if bad:
-            refused.append((p, bad))
+            refused.append((p, "ids taken or missing", bad))
+            continue
+        odd = wrong_words(got)
+        if odd:
+            refused.append((p, "not the registry's words (tools/bib/witnesses.py, KINDS, FORMS)", odd))
             continue
         for r in got:
             if r.get("amend"):
@@ -54,8 +66,13 @@ def main(dry, only=None):
             witnesses.apply_amend(rows[a["amend"]], a, rows, absorbed)
         else:
             print(f"amend {a['amend']}: no such witness (dropped)")
-    for p, bad in refused:
-        print(f"refused {os.path.relpath(p, ROOT)}: ids taken or missing: {', '.join(map(str, bad[:5]))}")
+    for p, why, bad in refused:
+        print(f"refused {os.path.relpath(p, ROOT)}: {why}: {', '.join(map(str, bad[:5]))}")
+    for path in witnesses.work_files():
+        odd = sorted({str(e.get("kind")) for e in store.load_yaml(path) or []} - witnesses.EDGES)
+        if odd:
+            print(f"mend {os.path.relpath(path, ROOT)}: edges of a kind not in EDGES ({', '.join(sorted(witnesses.EDGES))}): "
+                  + ", ".join(odd))
     print(f"{new} new rows, {len(amends)} amendments, {len(absorbed)} absorbed, from {len(done)} files"
           + (" (dry run)" if dry else ""))
     if dry:
