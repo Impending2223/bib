@@ -7,12 +7,13 @@ entries:
     when: Sept.
     date: 1968-09
     thread: elections-1968-nixon
-    c: 'Agnew in the campaign: Humphrey "squishy soft on communism," a phrase he later withdraws;{1} "Polack";{2} "the fat Jap," of a reporter on his plane.{3} Check the days and places.{4}'
-    n: '[[w.nixon-rn]], 320 (Humphrey "soft on crime" and "soft on communism"; "the fat Jap," of Gene Oishi). To check: [[w.witcover-white-knight]]; [[w.lippman-spiro-agnews-america]]; [[w.holden-republican-populist]]. See [[cal.1968-09-02.elections-1968]]. Names: Agnew, Humphrey.'
+    c: 'Agnew in the campaign: Humphrey "squishy soft on communism," a phrase he later withdraws;{1} "Polack";{2} "the fat Jap," of a reporter on his plane.{3} Check the days and places.{4} In Washington, to a small group of reporters: Humphrey "soft on inflation, soft on Communism and soft on law and order"; he and Nixon "not going to be squishy soft as the administration has been"; Humphrey "begins to look a lot like Neville Chamberlain"; he a counterpuncher. In Chicago in mid-September: "I don''t see there a Negro, there an Italian, there a Polack."{5}'
+    n: '[[w.nixon-rn]], 320 (Humphrey "soft on crime" and "soft on communism"; "the fat Jap," of Gene Oishi); [[w.witcover-resurrection-of-richard-nixon]], 386–87. To check: [[w.witcover-white-knight]]; [[w.lippman-spiro-agnews-america]]; [[w.holden-republican-populist]]. See [[cal.1968-09-02.elections-1968]]. Names: Agnew, Humphrey.'
     src:
-      c: 8493cd08
+      c: cea105b4
       rows:
         - 'w.nixon-rn 320: 1, 3'
+        - 'w.witcover-resurrection-of-richard-nixon 386–87: 5'
     tags: [name:agnew-spiro-t, name:humphrey-hubert-h]
   - id: cal.1968-09-01.opinion
     when: Sept. 1
@@ -278,20 +279,29 @@ entries:
       rows:
         - 'w.yang-jisheng-tiandi-fanfu II, 613: all'
     tags: [polity:prc, ok:fields-place]
+  - id: cal.1968-09-03.elections-1968-nixon
+    when: Sept. 3
+    date: '1968-09-03'
+    place: nyc
+    thread: elections-1968-nixon
+    c: 'New York, before takeoff on "the final" drive. Nixon: speeches timed for afternoon and morning papers and the evening and morning television; few late-night affairs; individual interviews "not properly in the cards," background sessions from time to time. "We want it to be an open campaign," "just as we had an open convention."'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 380. Names: Nixon.'
+    tags: [name:nixon-richard-m, ok:fields-time]
   - id: cal.1968-09-04.elections-1968
     when: Sept. 4
     date: '1968-09-04'
     time: 1968-09-04T17:00Z
     place: chicago
     thread: elections-1968-nixon
-    c: 'Chicago: Nixon''s motorcade through the Loop at noon, an estimated half million out, by Nixon''s account.'
-    n: '[[w.nixon-rn]], 317; [[w.white-making-of-the-president-1969]], 324 (400,000). See [[cal.1968-09-02.elections-1968]]. Names: Nixon.'
+    c: 'Chicago: Nixon''s motorcade through the Loop at noon, an estimated half million out, by Nixon''s account.{1} Police estimate more than 400,000; 40 minutes for nineteen short blocks; Morton and Brooke, lately Rockefeller backers, with him.{2}'
+    n: '[[w.nixon-rn]], 317; [[w.white-making-of-the-president-1969]], 324 (400,000); [[w.witcover-resurrection-of-richard-nixon]], 380–81. See [[cal.1968-09-02.elections-1968]]. Names: Nixon, Morton, Brooke, Rockefeller.'
     src:
-      c: c963a8a9
+      c: f237e858
       rows:
-        - 'w.nixon-rn 317: all'
+        - 'w.nixon-rn 317: 1'
         - 'w.white-making-of-the-president-1969 324: ?'
-    tags: [name:nixon-richard-m, state:il, city:chicago, a:place:chicago]
+        - 'w.witcover-resurrection-of-richard-nixon 380–81: 2'
+    tags: [name:nixon-richard-m, state:il, city:chicago, a:place:chicago, name:morton-thruston-b, name:brooke-edward-w, name:rockefeller-nelson]
   - id: cal.1968-09-04.vietnam-operations
     when: Sept. 4
     date: '1968-09-04'
@@ -378,6 +388,15 @@ entries:
     also: [france]
     c: France ends the exchange control instituted in May; the new government has since taken up a policy of helping firms bear the wage rises of the Grenelle accords.
     n: '[[w.gaulle-discours-et-messages-5]], September 9, 1968, headnote; chronology, 1968. See [[cal.1968-05.economy-franc]].'
+  - id: cal.1968-09-04.elections-1968-nixon
+    when: Sept. 4
+    date: '1968-09-04'
+    place: chicago
+    thread: elections-1968-nixon
+    also: [press-and-broadcasting]
+    c: 'Chicago, WBBM-TV, Studio One, where Nixon debated Kennedy in 1960: a $35,000 three-State live citizen-panel show, one housewife, one businessman, one "ethnic," one Jew, one Negro, two newsmen; Wilkinson moderating, 300 Republicans applauding. Nixon answers on the "new Nixon," Agnew, law and order, declining any partisan attack on the convention violence. Shakespeare bars the press, despite Klein, to a room with a window.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 381. Names: Nixon, Wilkinson, Agnew, Shakespeare, Klein.'
+    tags: [name:nixon-richard-m, name:wilkinson-charles-b, name:agnew-spiro-t, name:shakespeare-frank-jr, name:klein-herbert-g]
   - id: cal.1968-09-05.elections-1968
     when: Sept. 5
     date: '1968-09-05'
@@ -502,6 +521,24 @@ entries:
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 201–202: all'
     tags: [polity:prc, polity:ussr, polity:cs, a:polity:cs, a:polity:prc]
+  - id: cal.1968-09-05.elections-1968-nixon
+    when: Sept. 5
+    date: '1968-09-05'
+    place: chicago
+    thread: elections-1968-nixon
+    c: 'Chicago, before leaving for California, a press conference. Nixon: criticizing the police or the demonstrators would not help; "What happened in Chicago was not the agony of Chicago," "It was not the agony of the Democratic Party. It was the agony of America. It could have happened in any other city."'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 381–82. Names: Nixon.'
+    tags: [name:nixon-richard-m]
+  - id: cal.1968-09-05.elections-1968-nixon-2
+    when: Sept. 5
+    date: '1968-09-05'
+    place: san-francisco
+    thread: elections-1968-nixon
+    follows:
+      - cal.1968-09-05.elections-1968-nixon
+    c: San Francisco, a smaller motorcade through Chinatown, the advance team sure of no banner like the Hughes-loan one of 1962. At Santa Clara University, the "forgotten Americans" speech.
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 382. Names: Nixon. Check: the day.'
+    tags: [name:nixon-richard-m]
   - id: cal.1968-09-06.court
     when: Sept. 6
     date: '1968-09-06'
@@ -1300,8 +1337,13 @@ entries:
     place: houston
     thread: elections-1968-humphrey
     also: [vietnam]
-    c: 'Houston: Humphrey holds up a newspaper headlined "Troops to Come Home" and repeats his forecast that American soldiers will soon begin to leave Vietnam; the story''s second paragraph has a Marine unit routinely replaced by another. In his hotel room: "I guess I just made a mistake."'
-    n: '[[w.solberg-hubert-humphrey]], 376 ("The very next day" after Philadelphia and Denver, Sept. 9, 375). See [[cal.1968-09-09.elections-1968]]. Names: Humphrey.'
+    c: 'Houston: Humphrey holds up a newspaper headlined "Troops to Come Home" and repeats his forecast that American soldiers will soon begin to leave Vietnam; the story''s second paragraph has a Marine unit routinely replaced by another. In his hotel room: "I guess I just made a mistake."{1} The administration at once says it is not so.{2}'
+    n: '[[w.solberg-hubert-humphrey]], 376 ("The very next day" after Philadelphia and Denver, Sept. 9, 375); [[w.witcover-resurrection-of-richard-nixon]], 386. See [[cal.1968-09-09.elections-1968]]. Names: Humphrey.'
+    src:
+      c: 1628fb17
+      rows:
+        - 'w.solberg-hubert-humphrey 376: ?'
+        - 'w.witcover-resurrection-of-richard-nixon 386: 2'
     tags: [name:humphrey-hubert-h, state:tx, city:houston, a:place:houston]
   - id: cal.1968-09-10.britain
     when: Sept. 10
@@ -1435,6 +1477,36 @@ entries:
       rows:
         - 'w.deng-xiaoping-nianpu-1904 III, 1945: all'
     tags: [polity:prc, name:deng-xiaoping, vis:only:prc, name:huang-yongsheng, name:wu-faxian, name:ye-qun, name:li-zuopeng, a:place:shanghai]
+  - id: cal.1968-09-11.elections-1968-nixon
+    when: Sept. 11
+    date: '1968-09-11'
+    place: nyc
+    thread: elections-1968-nixon
+    c: New York, a morning press conference with Javits and Lindsay, party-unity headlines. Then by air to Raleigh and the University of North Carolina at Chapel Hill, and to Charlotte. Brooke leaves the Southern tour, for pressing Senate business.
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 383–85. Names: Nixon, Javits, Lindsay, Brooke.'
+    tags: [name:nixon-richard-m, name:javits-jacob-k, name:lindsay-john-v, name:brooke-edward-w]
+  - id: cal.1968-09-11.elections-1968-nixon-2
+    when: Sept. 11
+    date: '1968-09-11'
+    place: charlotte
+    thread: elections-1968-nixon
+    also: [testing-npt]
+    follows:
+      - cal.1968-09-11.elections-1968-nixon
+    c: Charlotte, on arrival. Nixon's policy statement calls for postponing Senate ratification of the nonproliferation treaty after the Soviet invasion of Czechoslovakia.
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 385. Names: Nixon.'
+    tags: [name:nixon-richard-m]
+  - id: cal.1968-09-11.elections-1968-nixon-3
+    when: Sept. 11
+    date: '1968-09-11'
+    place: charlotte
+    thread: elections-1968-nixon
+    also: [desegregation-schools]
+    follows:
+      - cal.1968-09-11.elections-1968-nixon-2
+    c: 'Charlotte, WBTV, a taped interview closed to the press, by Alvord of WBTV and Whitehurst of WFMY-TV, shown the next night in the Carolinas. Nixon: the 1954 school decision correct; "freedom of choice" plans that are a subterfuge for segregation not to be condoned; withholding federal funds to force desegregation "should be very scrupulously examined and in many cases I think should be rescinded."'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 384–86. Names: Nixon, Alvord, Whitehurst.'
+    tags: [name:nixon-richard-m, name:ken-alvord, name:charles-whitehurst]
   - id: cal.1968-09-12.elections-1968
     when: Sept. 12
     date: '1968-09-12'
@@ -1799,7 +1871,7 @@ entries:
     thread: elections-1968-nixon
     also: [press-and-broadcasting]
     c: 'NBC, *Rowan & Martin''s Laugh-In*: Nixon, on tape, a few seconds: "Sock it to *me*?"'
-    n: 'To check: [[w.nixon-rowan-and-martins-laugh]]; [[w.perlstein-nixonland-2008]]. See [[cal.1968-09-02.elections-1968]]. Names: Nixon.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 375 ("Sock it to me?"). To check: [[w.nixon-rowan-and-martins-laugh]]; [[w.perlstein-nixonland-2008]]. See [[cal.1968-09-02.elections-1968]]. Names: Nixon.'
     tags: [name:nixon-richard-m]
   - id: cal.1968-09-16.space
     when: Sept. 16
@@ -2265,14 +2337,15 @@ entries:
     place: boston
     thread: elections-1968
     also: [war-opposition]
-    c: Boston, a noon rally on Washington Street. Edward Kennedy, introducing Humphrey, booed and catcalled half an hour by opponents of the war.
-    n: '[[w.zaroulis-who-spoke-up]], 201; [[w.obrien-no-final-victories]], 262 (Edward Kennedy''s first political appearance after his brother''s death, a Humphrey rally in Boston at which both are silenced by angry anti-war hecklers; not the day, the hour, the street or the half hour). Names: Edward Kennedy, Humphrey.'
+    c: 'Boston, a noon rally on Washington Street. Edward Kennedy, introducing Humphrey, booed and catcalled half an hour by opponents of the war.{1} Kennedy shouts that "there is no room for anarchy"; "Sellout!" Humphrey, to the chant of "Bullshit!", turns on those who deny free speech and assembly; Kennedy rides with him to the airport in an open convertible; Humphrey to newsmen: the Goldwaterites were "poor, misguided people," these "intentionally mean anarchists . . . just cowards."{2}'
+    n: '[[w.zaroulis-who-spoke-up]], 201; [[w.obrien-no-final-victories]], 262 (Edward Kennedy''s first political appearance after his brother''s death, a Humphrey rally in Boston at which both are silenced by angry anti-war hecklers; not the day, the hour, the street or the half hour); [[w.witcover-resurrection-of-richard-nixon]], 400–01. Check: Witcover (400) gives Sept. 18. Names: Edward Kennedy, Humphrey.'
     src:
-      c: facbed4d
+      c: 990bf37c
       rows:
-        - 'w.zaroulis-who-spoke-up 201: all'
-        - 'via x.1968-09-22.new-york-times-september-22-1968: all'
+        - 'w.zaroulis-who-spoke-up 201: 1'
+        - 'via x.1968-09-22.new-york-times-september-22-1968: 1'
         - 'w.obrien-no-final-victories 262: ?'
+        - 'w.witcover-resurrection-of-richard-nixon 400–01: 2'
     tags: [name:kennedy-edward-m, name:humphrey-hubert-h, state:ma, city:boston, a:place:boston]
   - id: cal.1968-09-19.china-leadership
     when: Sept. 19
@@ -3085,6 +3158,31 @@ entries:
       rows:
         - 'w.yang-jisheng-tiandi-fanfu II, 675: all'
     tags: [polity:prc, vis:only:prc, ok:fields-place, a:place:ruijin]
+  - id: cal.1968-09-26.elections-1968-nixon
+    when: Sept. 26
+    date: '1968-09-26'
+    place: st-louis
+    thread: elections-1968-nixon
+    c: 'St. Louis, Kiel Opera House, a "Youth Wants to Know" forum of 3,700 high school students, taped for commercials, bused in from sixty-eight mostly white suburban districts, few black. Asked about debating, Nixon would not give Wallace a platform; on the "New Politics," Nixon turns it to the "new Nixon": look at the man and answer it yourselves.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 402–03. Names: Nixon, Wallace. Check: the day.'
+    tags: [name:nixon-richard-m, name:wallace-george-c]
+  - id: cal.1968-09-26.elections-1968-nixon-2
+    when: Sept. 26
+    date: '1968-09-26'
+    place: louisville
+    thread: elections-1968-nixon
+    also: [press-and-broadcasting]
+    c: Louisville, a party affair. Ball's resignation from the United Nations to help Humphrey is out; reporters stake out the exits for Nixon's comment, turned away by Ziegler; then the late local news shows an "exclusive interview" taken from a private taping closed to them. Reporters quarrel bitterly with aides over access, on Ball and on Humphrey's telegram.
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 404. Names: Nixon, Ball, Ziegler, Humphrey. Check: the day.'
+    tags: [name:nixon-richard-m, name:ball-george-w, name:ziegler-ronald-l, name:humphrey-hubert-h]
+  - id: cal.1968-09-26.elections-1968-humphrey
+    when: Sept. 26
+    date: '1968-09-26'
+    thread: elections-1968-humphrey
+    also: [press-and-broadcasting]
+    c: 'Humphrey telegraphs Nixon to send a representative to confer with O''Brien on getting round the equal-time rule for debates: the candidates to arrange them, networks covering as they chose, or off television.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 404. Names: Humphrey, Nixon, O''Brien. Check: the day.'
+    tags: [name:humphrey-hubert-h, name:nixon-richard-m, name:obrien-lawrence-f]
   - id: cal.1968-09-27.elections-1968
     when: Sept. 27
     date: '1968-09-27'
@@ -3092,12 +3190,13 @@ entries:
     thread: elections-1968-humphrey
     also: [vietnam]
     c: Portland, Ore. Several hundred students of Reed College and Portland State walk out on Humphrey, "End the War!"
-    n: '[[w.chester-american-melodrama]], 646; [[w.solberg-hubert-humphrey]], 379–80 (Portland, Reed College; Gallup; Ball and Welsh that night). Split under R25b and R17: Chester, 646, gives the night''s work on the speech its own hour ("Shortly after midnight"); it is an entry of Sept. 28. Names: Humphrey.'
+    n: '[[w.chester-american-melodrama]], 646; [[w.solberg-hubert-humphrey]], 379–80 (Portland, Reed College; Gallup; Ball and Welsh that night); [[w.witcover-resurrection-of-richard-nixon]], 406 (Reed College students walk out). Split under R25b and R17: Chester, 646, gives the night''s work on the speech its own hour ("Shortly after midnight"); it is an entry of Sept. 28. Names: Humphrey.'
     src:
+      c: 8d2f772d
       rows:
         - 'w.chester-american-melodrama 646: all'
         - 'w.solberg-hubert-humphrey 379–80: all'
-      c: 8d2f772d
+        - 'w.witcover-resurrection-of-richard-nixon 406: ?'
     tags: [name:humphrey-hubert-h, state:or, a:place:portland]
   - id: cal.1968-09-27.elections-1968-2
     when: Sept. 27
@@ -3243,6 +3342,15 @@ entries:
     c: De Gaulle goes to Bonn, Sept. 27–28, under the treaty of Jan. 22, 1963.
     n: '[[w.gaulle-discours-et-messages-5]], chronology, 1968. Names: de Gaulle.'
     tags: [name:de-gaulle-charles]
+  - id: cal.1968-09-27.elections-1968-nixon
+    when: Sept. 27
+    date: '1968-09-27'
+    place: louisville
+    thread: elections-1968-nixon
+    also: [press-and-broadcasting]
+    c: 'Louisville airport, an impromptu news conference. Nixon calls Humphrey''s telegram "kid stuff" from a man behind, a bid to build up Wallace and throw the election into the House. A television man suggests Nixon is "relieved"; Nixon bristles: "I''m not afraid of anybody. . . . don''t plant any words in my mouth." On the leg to Chattanooga Nixon rides the press plane, talking easily.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 404–05. Names: Nixon, Humphrey, Wallace. Check: the day.'
+    tags: [name:nixon-richard-m, name:humphrey-hubert-h, name:wallace-george-c]
   - id: cal.1968-09-28.vietnam-paris
     when: Sept. 28
     date: '1968-09-28'
@@ -3441,7 +3549,7 @@ entries:
     thread: opinion
     also: [elections-1968-polls]
     c: 'Gallup, Sept. 19–24: Nixon 43 percent, Humphrey 28, Wallace 21, undecided 8. South: Wallace 38, Nixon 31, Humphrey 24. Midwest: Nixon 50, Humphrey 27, Wallace 16.'
-    n: '[[w.gallup-poll]], III, 2162. Names: Nixon, Humphrey, Wallace.'
+    n: '[[w.gallup-poll]], III, 2162; [[w.witcover-resurrection-of-richard-nixon]], 405. Names: Nixon, Humphrey, Wallace.'
     tags: [name:nixon-richard-m, name:humphrey-hubert-h, name:wallace-george-c]
   - id: cal.1968-09-29.elections-1968
     when: Sept. 29
@@ -3697,10 +3805,10 @@ entries:
     place: salt-lake-city
     thread: elections-1968
     also: [vietnam]
-    c: 'Salt Lake City, taped for NBC, broadcast that evening: Humphrey, as President, would stop the bombing of the North "as an acceptable risk for peace," since it could lead to success in the negotiations;{1} before it, "key importance" on evidence, "direct or indirect, by word or deed," of Communist willingness to restore the DMZ;{2} the bombing resumed on a showing of bad faith.{3} Nixon to Johnson by telephone, 6:45 p.m.: any change in policy? Johnson: none; he has not read the speech.{4} Humphrey to Johnson, 7:30, minutes before the broadcast.{5} Johnson to Ball, 8:15: "they would have to give me direct or indirect, word or deed."{6} The half hour costs the national committee $100,000; its appeal for funds brings in $150,000, in gifts averaging $14.{7}'
-    n: '[Johnson and Nixon, 6:45 p.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-richard-nixon-september-30-1968), Conversation WH6809-04-13433 (Miller Center); [Johnson and Humphrey, 7:30 p.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-hubert-humphrey-and-office-secretary-september), Conversation WH6809-04-13435 (Miller Center); [Johnson and Ball, 8:15 p.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-george-ball-october-1-1968), Conversation WH6809-04-13436 (Miller Center). FRUS 1964–68, VII, docs. [38](https://history.state.gov/historicaldocuments/frus1964-68v07/d38), [39](https://history.state.gov/historicaldocuments/frus1964-68v07/d39), [40](https://history.state.gov/historicaldocuments/frus1964-68v07/d40), [41](https://history.state.gov/historicaldocuments/frus1964-68v07/d41), [42](https://history.state.gov/historicaldocuments/frus1964-68v07/d42) (Johnson to Dirksen, Oct. 1). *New York Times*, [Oct. 1, 1968](https://timesmachine.nytimes.com/timesmachine/1968/10/01/issue.html) (the text). [[w.ball-past-has-another-pattern]], 446–47 (Ball''s language; his call to Johnson, Johnson on the line with Nixon); [[w.chester-american-melodrama]], 648–50 (the three paragraphs; Harriman''s spokesman: nothing to upset the negotiations; $150,000 from the appeal); [[w.clifford-counsel-to-the-president-2]], 572 (the key passage quoted; Ball''s proposal behind it; Johnson asks Clifford the next day); [[w.humphrey-education-of-a-public-1976]], 400–403, 493 n.11 (the speech''s making; Ball''s call to Harriman; the call to Johnson about fifteen minutes before: "I gather you''re not asking my advice"; the text); [[w.solberg-hubert-humphrey]], 383–85 (the text, "by deed or word"; the taping, the seal off, the first taping used; Ball''s call to Johnson, the line busy with Nixon; Humphrey''s, later: "You know, we have other qualifications than the DMZ—the infiltration rate and others"; Ball''s "deep briefing"; the *Deseret News*: "HHH to Halt Bombing"; not NBC, the hours, the negotiations or the resumption); [[w.white-making-of-the-president-1969]], 354–56 (the $100,000; the call to Johnson fifteen minutes before); [[w.califano-triumph-and-tragedy-of]], 325 (his aides tell reporters it commits him to a halt without qualification; introduced as the candidate, no flag or seal; not cleared with Johnson); [[w.zelizer-fierce-urgency-of-now]], 311–12; [[w.bernstein-guns-or-butter]], 516–17 (Ball reads it to Johnson; the passage quoted); [[w.mann-walls-of-jericho]], 490 (Sept. 30, a half hour of network time; Humphrey "willing" to stop the bombing); [[w.nixon-rn]], 318 (Salt Lake City, Sept. 30, televised: the bombing stopped "as an acceptable risk for peace"); [[w.zaroulis-who-spoke-up]], 202 (Sept. 30, Salt Lake City, taped: a halt to the bombing if Hanoi gave "some sign" of "serious" negotiations; an "acceptable risk for peace"; Humphrey introduced as the candidate, not the Vice President); [[w.chester-american-melodrama]], 646, 650; [[w.white-making-of-the-president-1969]], 354 (the cost). Check: Bernstein, 516, puts the speech "on the 25th.". Check: Mann, 490, has the campaign raise $100,000 for the half hour. Check: Solberg, 384, prints "by deed or word," the entry "by word or deed.". Check: Solberg, 384, has Ball reach Johnson first, after Johnson''s talk with Nixon, and Humphrey call later. To check: [[w.johns-price-of-loyalty]]. See [[cal.1968-09-02.elections-1968]]. Names: Humphrey, Nixon, Johnson, Ball. Check: Ball has himself telephoning Johnson in the afternoon, Humphrey retaping, to read him the passage.'
+    c: 'Salt Lake City, taped for NBC, broadcast that evening: Humphrey, as President, would stop the bombing of the North "as an acceptable risk for peace," since it could lead to success in the negotiations;{1} before it, "key importance" on evidence, "direct or indirect, by word or deed," of Communist willingness to restore the DMZ;{2} the bombing resumed on a showing of bad faith.{3} Nixon to Johnson by telephone, 6:45 p.m.: any change in policy? Johnson: none; he has not read the speech.{4} Humphrey to Johnson, 7:30, minutes before the broadcast.{5} Johnson to Ball, 8:15: "they would have to give me direct or indirect, word or deed."{6} The half hour costs the national committee $100,000; its appeal for funds brings in $150,000, in gifts averaging $14.{7} Ball, O''Brien and Harris persuaded Humphrey to call for a halt; Connell and Rowe take the conditions as a hawk''s. Money and pledges flow in, enough to plan a second telecast.{8}'
+    n: '[Johnson and Nixon, 6:45 p.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-richard-nixon-september-30-1968), Conversation WH6809-04-13433 (Miller Center); [Johnson and Humphrey, 7:30 p.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-hubert-humphrey-and-office-secretary-september), Conversation WH6809-04-13435 (Miller Center); [Johnson and Ball, 8:15 p.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-george-ball-october-1-1968), Conversation WH6809-04-13436 (Miller Center). FRUS 1964–68, VII, docs. [38](https://history.state.gov/historicaldocuments/frus1964-68v07/d38), [39](https://history.state.gov/historicaldocuments/frus1964-68v07/d39), [40](https://history.state.gov/historicaldocuments/frus1964-68v07/d40), [41](https://history.state.gov/historicaldocuments/frus1964-68v07/d41), [42](https://history.state.gov/historicaldocuments/frus1964-68v07/d42) (Johnson to Dirksen, Oct. 1). *New York Times*, [Oct. 1, 1968](https://timesmachine.nytimes.com/timesmachine/1968/10/01/issue.html) (the text). [[w.ball-past-has-another-pattern]], 446–47 (Ball''s language; his call to Johnson, Johnson on the line with Nixon); [[w.chester-american-melodrama]], 648–50 (the three paragraphs; Harriman''s spokesman: nothing to upset the negotiations; $150,000 from the appeal); [[w.clifford-counsel-to-the-president-2]], 572 (the key passage quoted; Ball''s proposal behind it; Johnson asks Clifford the next day); [[w.humphrey-education-of-a-public-1976]], 400–403, 493 n.11 (the speech''s making; Ball''s call to Harriman; the call to Johnson about fifteen minutes before: "I gather you''re not asking my advice"; the text); [[w.solberg-hubert-humphrey]], 383–85 (the text, "by deed or word"; the taping, the seal off, the first taping used; Ball''s call to Johnson, the line busy with Nixon; Humphrey''s, later: "You know, we have other qualifications than the DMZ—the infiltration rate and others"; Ball''s "deep briefing"; the *Deseret News*: "HHH to Halt Bombing"; not NBC, the hours, the negotiations or the resumption); [[w.white-making-of-the-president-1969]], 354–56 (the $100,000; the call to Johnson fifteen minutes before); [[w.califano-triumph-and-tragedy-of]], 325 (his aides tell reporters it commits him to a halt without qualification; introduced as the candidate, no flag or seal; not cleared with Johnson); [[w.zelizer-fierce-urgency-of-now]], 311–12; [[w.bernstein-guns-or-butter]], 516–17 (Ball reads it to Johnson; the passage quoted); [[w.mann-walls-of-jericho]], 490 (Sept. 30, a half hour of network time; Humphrey "willing" to stop the bombing); [[w.nixon-rn]], 318 (Salt Lake City, Sept. 30, televised: the bombing stopped "as an acceptable risk for peace"); [[w.zaroulis-who-spoke-up]], 202 (Sept. 30, Salt Lake City, taped: a halt to the bombing if Hanoi gave "some sign" of "serious" negotiations; an "acceptable risk for peace"; Humphrey introduced as the candidate, not the Vice President); [[w.chester-american-melodrama]], 646, 650; [[w.white-making-of-the-president-1969]], 354 (the cost); [[w.witcover-resurrection-of-richard-nixon]], 406–07. Check: Bernstein, 516, puts the speech "on the 25th.". Check: Mann, 490, has the campaign raise $100,000 for the half hour. Check: Solberg, 384, prints "by deed or word," the entry "by word or deed.". Check: Solberg, 384, has Ball reach Johnson first, after Johnson''s talk with Nixon, and Humphrey call later. To check: [[w.johns-price-of-loyalty]]. See [[cal.1968-09-02.elections-1968]]. Names: Humphrey, Nixon, Johnson, Ball, O''Brien, Harris. Check: Ball has himself telephoning Johnson in the afternoon, Humphrey retaping, to read him the passage.'
     src:
-      c: 12b16800
+      c: 1e39f9c0
       rows:
         - 'https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-richard-nixon-september-30-1968: 1, 2, 3, 4, 5, 6'
         - 'https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-hubert-humphrey-and-office-secretary-september: 1, 2, 3, 4, 5, 6'
@@ -3722,7 +3830,8 @@ entries:
         - 'w.zaroulis-who-spoke-up 202: 1'
         - 'w.chester-american-melodrama 646, 650: 7'
         - 'w.white-making-of-the-president-1969 354: 7'
-    tags: [name:humphrey-hubert-h, name:nixon-richard-m, name:johnson-lyndon-b, name:ball-george-w, state:ut, city:salt-lake-city, ok:note-substance, a:place:salt-lake-city, a:place:dmz]
+        - 'w.witcover-resurrection-of-richard-nixon 406–07: 1, 2, 3, 4, 5, 6, 7, 8'
+    tags: [name:humphrey-hubert-h, name:nixon-richard-m, name:johnson-lyndon-b, name:ball-george-w, state:ut, city:salt-lake-city, ok:note-substance, a:place:salt-lake-city, a:place:dmz, name:obrien-lawrence-f, name:harris-fred-r]
     short: Salt Lake City
     time_range:
       - 1968-09-30T23:00Z
@@ -3863,11 +3972,12 @@ entries:
     thread: elections-1968-humphrey
     also: [vietnam-paris]
     c: For the Salt Lake City speech, Ball sends Fitzgibbons of Lehman Brothers to Paris to get Harriman's and Vance's assurance that the key passage would not prejudice the negotiations, and that they would say so publicly if Humphrey were attacked for it, by Ball's account.
-    n: '[[w.ball-past-has-another-pattern]], 446. Check: the day. See [[cal.1968-09-30.elections-1968]]. Names: Ball, Harriman, Vance, Humphrey.'
+    n: '[[w.ball-past-has-another-pattern]], 446; [[w.witcover-resurrection-of-richard-nixon]], 406 (Ball and Harriman). Check: the day. See [[cal.1968-09-30.elections-1968]]. Names: Ball, Harriman, Vance, Humphrey.'
     src:
       c: f0f9acbb
       rows:
         - 'w.ball-past-has-another-pattern 446: all'
+        - 'w.witcover-resurrection-of-richard-nixon 406: ?'
     tags: [name:ball-george-w, name:harriman-w-averell, name:vance-cyrus, name:humphrey-hubert-h, a:place:salt-lake-city, a:place:paris]
   - id: cal.1968-09.elections-1968-6
     when: Sept., early
@@ -3899,13 +4009,14 @@ entries:
     when: Sept.
     date: 1968-09
     thread: elections-1968-nixon
-    c: Hess sent to Agnew's staff after "squishy-soft on Communism";{1} Evans and Novak report he is there to look after Agnew.{2}
-    n: '[[w.chester-american-melodrama]], 628–29. To check: Evans and Novak, column on Hess and Agnew, September 1968 (cited by [[w.chester-american-melodrama]], 628). See [[cal.1968-09.elections-1968]]. Names: Hess, Agnew, Evans, Novak. Check: the day.'
+    c: Hess sent to Agnew's staff after "squishy-soft on Communism";{1} Evans and Novak report he is there to look after Agnew.{2} Agnew at first suspicious of the watchdog.{3}
+    n: '[[w.chester-american-melodrama]], 628–29; [[w.witcover-resurrection-of-richard-nixon]], 390 (Hess to watch Agnew); [[w.witcover-resurrection-of-richard-nixon]], 390. To check: Evans and Novak, column on Hess and Agnew, September 1968 (cited by [[w.chester-american-melodrama]], 628). See [[cal.1968-09.elections-1968]]. Names: Hess, Agnew, Evans, Novak. Check: the day.'
     src:
-      c: 78580d68
+      c: f7406ad8
       rows:
         - 'w.chester-american-melodrama 628–29: 1, 2'
         - 'via x.1968-09.evans-and-novak-column-on-hess-and-agnew-septemb: 2'
+        - 'w.witcover-resurrection-of-richard-nixon 390: 3'
     tags: [name:hess-stephen, name:agnew-spiro-t, name:evans-rowland-jr, name:novak-robert-d]
   - id: cal.1968-09.jobs-and-wages
     when: Sept.
@@ -4026,8 +4137,13 @@ entries:
     at: before 1968-09-21
     place: chicago
     thread: elections-1968-wallace
-    c: 'Chicago, four weeks after the convention: Wallace''s motorcade through the Loop, then, in the evening, Cicero, Ill.: the schools, the open housing law to be repealed, "a man''s home is still his castle." A youth with a McCarthy placard set upon in the crowd.'
-    n: '[[w.white-making-of-the-president-1969]], 348–50 (the signs: "POLISH WANT WALLACE"). Check: the day. Names: Wallace.'
+    c: 'Chicago, four weeks after the convention: Wallace''s motorcade through the Loop, then, in the evening, Cicero, Ill.: the schools, the open housing law to be repealed, "a man''s home is still his castle." A youth with a McCarthy placard set upon in the crowd.{1} Sept. 30. The motorcade through the Loop, eight blocks, to chants of "Wallace is a pig!"; hostile signs; at a Western Electric plant in Cicero several thousand, a girl''s antiwar sign torn up and young toughs calling her "New York Jew."{2}'
+    n: '[[w.white-making-of-the-president-1969]], 348–50 (the signs: "POLISH WANT WALLACE"); [[w.witcover-resurrection-of-richard-nixon]], 409–10 (the Loop motorcade, Cicero, the girl with the antiwar sign); [[w.witcover-resurrection-of-richard-nixon]], 409–10. Check: the day. Names: Wallace.'
+    src:
+      c: 9cf49a71
+      rows:
+        - 'w.white-making-of-the-president-1969 348–50: ?'
+        - 'w.witcover-resurrection-of-richard-nixon 409–10: 2'
     tags: [name:wallace-george-c, state:il, city:chicago, a:place:chicago, a:place:cicero]
   - id: cal.1968-09.elections-1968-19
     when: Sept.
@@ -4185,13 +4301,14 @@ entries:
     date: 1968-09
     thread: republican-party
     also: [elections-1968]
-    c: 'Hatfield, in the *Ripon Forum*, on Nixon''s "honorable peace": "voters should not be forced to go to the polls with their fingers crossed."'
-    n: '[[w.zaroulis-who-spoke-up]], 202. Check: the issue; Zaroulis and Sullivan cite the *New York Times* of Sept. 29, 1968. Names: Hatfield, Nixon.'
+    c: 'Hatfield, in the *Ripon Forum*, on Nixon''s "honorable peace": "voters should not be forced to go to the polls with their fingers crossed."{1} Hatfield had agreed to second Nixon''s name and be a surrogate among peace groups on assurances that Nixon would speak on broadening the Saigon government and the Paris talks, de-Americanization and nonmilitary means; disappointed, Hatfield writes: "The Paris peace talks should not become the skirt for timid men to hide behind."{2}'
+    n: '[[w.zaroulis-who-spoke-up]], 202; [[w.witcover-resurrection-of-richard-nixon]], 407–08. Check: the issue; Zaroulis and Sullivan cite the *New York Times* of Sept. 29, 1968. Names: Hatfield, Nixon.'
     src:
-      c: d706c969
+      c: 2eb5209e
       rows:
-        - 'w.zaroulis-who-spoke-up 202: all'
-        - 'via x.1968-09-29.new-york-times-september-29-1968: all'
+        - 'w.zaroulis-who-spoke-up 202: 1'
+        - 'via x.1968-09-29.new-york-times-september-29-1968: 1'
+        - 'w.witcover-resurrection-of-richard-nixon 407–08: 2'
     tags: [name:hatfield-mark-o, name:nixon-richard-m]
   - id: cal.1968-09.war-opposition
     when: Sept.
@@ -4650,3 +4767,226 @@ entries:
     c: Dirksen withdraws his support of Fortas and will not vote to shut off debate. By Califano's account.
     n: '[[w.califano-triumph-and-tragedy-of]], 317. See [[cal.1968-09-13.court-fortas]]. Names: Dirksen, Fortas. Check: the day.'
     tags: [name:dirksen-everett, name:fortas-abe]
+  - id: cal.1968-09.elections-1968-nixon
+    when: Sept., mid-month
+    date: 1968-09
+    at: before 1968-09-11
+    place: nyc
+    thread: elections-1968-nixon
+    c: 'Twenty-two $1,000-a-plate dinners, the campaign''s largest fund-raising event: Nixon speaks from New York on closed-circuit television. $5.5 million, so that nothing need be borrowed.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 367. Names: Nixon, Stans.'
+    tags: [name:nixon-richard-m, name:stans-maurice-h]
+  - id: cal.1968-09.elections-1968-nixon-2
+    when: Sept., early
+    date: 1968-09
+    at: before 1968-09-01
+    thread: elections-1968-nixon
+    c: Texas. Nixon agents, camped on Connally's doorstep once the convention ends, Tower and LaRue among them, woo Connally with persuasion and a spoken or implied promise of a major post. Connally plays ball, soon helping bring oilmen into the Nixon hierarchy in Texas, and other money men and politicians. Nixon wants a prominent Democrat in the Cabinet, Connally for Defense if he can help carry Texas; later in the fall, talking of a bipartisan Cabinet, plans on him.
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 373–74. Names: Connally, Nixon, Tower, LaRue. Check: the days.'
+    tags: [name:connally-john, name:nixon-richard-m, name:tower-john-g, name:larue-frederick-c]
+  - id: cal.1968-09.elections-1968-nixon-3
+    when: Sept.–Oct.
+    date: 1968-09
+    thread: elections-1968-nixon
+    also: [press-and-broadcasting]
+    c: 'The press operation: Klein in the New York headquarters phoning down strategy, Ziegler traveling and carrying out the day''s plays; Ziegler, having no newsman''s hang-up, sides with the Nixon team against the press. Three chartered Boeing 727s: the *Tricia* for candidate and staff, the *Julie* for the writing press, at its expense, and one for radio, television and photographers; few pool reporters aboard the *Tricia*, news conferences few, speech handouts and position papers ground out.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 375–79. Names: Klein, Ziegler, Nixon.'
+    tags: [name:klein-herbert-g, name:ziegler-ronald-l, name:nixon-richard-m, ok:fields-place]
+  - id: cal.1968-09.elections-1968-nixon-4
+    when: Sept., early
+    date: 1968-09
+    at: before 1968-09-01
+    thread: elections-1968-nixon
+    also: [press-and-broadcasting]
+    c: Aboard the *Tricia*. Lisagor, Ottenad and Witcover, pool reporters, greet Nixon uninvited; Nixon, a bit uneasy, talks cordially, telling of a planned whistle-stop in the Midwest. Ziegler takes their pool report to Nixon; Witcover asks what right Ziegler had; Ziegler concedes the point, assures them it will not recur.
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 378–79. Names: Lisagor, Ottenad, Witcover, Nixon, Ziegler.'
+    tags: [name:peter-lisagor, name:tom-ottenad, name:witcover-jules, name:nixon-richard-m, name:ziegler-ronald-l]
+  - id: cal.1968-09.elections-1968-nixon-5
+    when: Sept., early
+    date: 1968-09
+    at: before 1968-09-01
+    place: houston
+    thread: elections-1968-nixon
+    c: 'En route to Houston. Nixon to the pool reporters: "I will not mention Wallace," "but I am going to frontally say what is the difference, what is the diametric difference between Nixon and Humphrey." Before 30,000 Texans at the Miller Memorial Amphitheater, taking up Wallace''s "not a dime''s worth of difference," turns it on Humphrey against the last four years.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 382. Names: Nixon, Wallace, Humphrey. Check: the day, probably Sept. 6.'
+    tags: [name:nixon-richard-m, name:wallace-george-c, name:humphrey-hubert-h]
+  - id: cal.1968-09.elections-1968-nixon-6
+    when: Sept., early
+    date: 1968-09
+    at: before 1968-09-01
+    place: houston
+    thread: elections-1968-nixon
+    c: 'Houston, a press conference. Morton: the candidate must not let "this heady wine" of crowds keep him from being definitive, and Republicans must not "sit on your duffs" as in 1948. Brooke agrees. Both tell Nixon he may be trimming too far and building a negative image.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 382–83. Names: Morton, Brooke, Nixon. Check: the day.'
+    tags: [name:morton-thruston-b, name:brooke-edward-w, name:nixon-richard-m]
+  - id: cal.1968-09.elections-1968-nixon-7
+    when: Sept.
+    date: 1968-09
+    thread: elections-1968-nixon
+    c: 'Nixon, answering the Morton–Brooke concerns spread by the press: "I have now taken positions, completely forthright positions, on one hundred and sixty-seven major issues in this campaign," "more than any of the other candidates . . . I will continue to do so."'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 383. Names: Nixon, Morton, Brooke.'
+    tags: [name:nixon-richard-m, name:morton-thruston-b, name:brooke-edward-w]
+  - id: cal.1968-09.elections-1968-nixon-8
+    when: Sept., after Sept. 11
+    date: 1968-09
+    at: after 1968-09-11
+    thread: elections-1968-nixon
+    also: [desegregation-schools, press-and-broadcasting]
+    c: 'Brooke, on Nixon''s Charlotte words, says he will ask him: "I just wonder what he had in mind," "that would be more effective." Reporters seek a clarifying press conference; aides put them off.{1} After Agnew''s "soft on Communism" too, Nixon declines to hold a press conference; asked whether Nixon is "withdrawing from us," Ziegler: "Not at all, certainly not."{2}'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 386; [[w.witcover-resurrection-of-richard-nixon]], 391. Names: Brooke, Nixon, Agnew, Ziegler.'
+    src:
+      c: ea36a21f
+      rows:
+        - 'w.witcover-resurrection-of-richard-nixon 386: 1'
+        - 'w.witcover-resurrection-of-richard-nixon 391: 2'
+    tags: [name:brooke-edward-w, name:nixon-richard-m, ok:fields-place, name:agnew-spiro-t, name:ziegler-ronald-l]
+  - id: cal.1968-09.elections-1968-nixon-9
+    when: Sept.
+    date: 1968-09
+    at: after 1968-09-08
+    place: rochester
+    thread: elections-1968-nixon
+    c: 'Dirksen and Ford, on Capitol Hill, say they do not think Humphrey soft on Communism. Agnew, told by the strategists to drop the line, calls a press conference in Rochester, N.Y., and backs down: he had not recalled what the words had meant; "If I left the impression that the Vice President is not a loyal American," "I want to rectify that. . . . I said ''squishy soft'' and I''m not proud of it."'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 387. Names: Dirksen, Ford, Agnew, Humphrey.'
+    tags: [name:dirksen-everett, name:ford-gerald-r, name:agnew-spiro-t, name:humphrey-hubert-h]
+  - id: cal.1968-09.elections-1968-nixon-10
+    when: Sept.
+    date: 1968-09
+    at: after 1968-09-11
+    place: hawaii
+    thread: elections-1968-nixon
+    also: [press-and-broadcasting]
+    c: 'The "fat Jap" remark, to Oishi, an old Annapolis press-corps associate dozing on the plane to Hawaii: Oishi, telling his wife, who is furious, lets reporters use it. It runs at the foot of a *Washington Post* story; Matsunaga, Hawaii''s Democratic Congressman, howls.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 387–88. Names: Agnew, Oishi, Matsunaga.'
+    tags: [name:agnew-spiro-t, name:gene-oishi, name:matsunaga-spark-m]
+  - id: cal.1968-09.elections-1968-nixon-11
+    when: Sept.
+    date: 1968-09
+    at: after 1968-09-11
+    place: maui
+    thread: elections-1968-nixon
+    also: [press-and-broadcasting]
+    c: 'Maui. Agnew discards his speech at a luau and apologizes almost tearfully to several hundred Hawaiians: his father a poor Greek immigrant, the remark harmless "locker-room humor." Later to reporters: Polish-Americans call each other "Polacks," and "Some of my best friends are Jewish!" At a get-together in Agnew''s suite, argument over the war, dissent and slurs; Bigart: "Locker-room humor should never be equated with running for Vice President of the United States." Agnew agrees.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 388. Names: Agnew, Bigart.'
+    tags: [name:agnew-spiro-t, name:bigart-homer]
+  - id: cal.1968-09.elections-1968-nixon-12
+    when: Sept.
+    date: 1968-09
+    at: after 1968-09-11
+    place: hawaii
+    thread: elections-1968-nixon
+    also: [press-and-broadcasting]
+    c: 'Kauai. Agnew tries to pass off the "fat Jap" remark as an old statehouse joke: "I referred to him in certain slang they use themselves." Oishi tells colleagues he had never been called that before; leaving Honolulu, as the pilot points out Pearl Harbor, Oishi shouts at an Agnew staffer: "Bombs away!"'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 388–89. Names: Agnew, Oishi.'
+    tags: [name:agnew-spiro-t, name:gene-oishi]
+  - id: cal.1968-09.elections-1968-nixon-13
+    when: Sept.
+    date: 1968-09
+    thread: elections-1968-nixon
+    also: [press-and-broadcasting]
+    c: Charles Quinn of NBC, aboard Agnew's plane, sets the gaffes to "Love and Marriage"; reporters on Nixon's plane have Nixon singing of "Squishy-soft on Communism" to "Can't Keep My Eyes Off of You."
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 389. Names: Quinn, Agnew, Nixon.'
+    tags: [name:charles-quinn, name:agnew-spiro-t, name:nixon-richard-m]
+  - id: cal.1968-09.elections-1968-nixon-15
+    when: Sept., some days after Sept. 11
+    date: 1968-09
+    at: after 1968-09-11
+    thread: elections-1968-nixon
+    also: [desegregation-schools]
+    c: 'A press conference, days after Charlotte. Nixon backs off: as President he would approve withholding federal aid from districts using local subterfuge to avoid integration, not as an economic tool to force integration "in a positive way through bussing and the like."'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 391. Names: Nixon.'
+    tags: [name:nixon-richard-m, ok:fields-place]
+  - id: cal.1968-09.elections-1968-nixon-16
+    when: Sept., some days after Sept. 11
+    date: 1968-09
+    at: after 1968-09-11
+    thread: elections-1968-nixon
+    c: 'The same press conference. Nixon: Agnew has retracted "soft on Communism"; they will question policies, not loyalty. On O''Brien, who charged on a national television panel that Nixon woos the Wallace vote: Humphrey might make O''Brien and his hatchetmen more responsible. His aim is black voters; "law and order" no racist code, since blacks suffer most from street crime. Reports from the South of Humphrey–Wallace collusion to deny Nixon electoral votes and throw the election into the House.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 391–92. Names: Nixon, Agnew, O''Brien, Humphrey, Wallace.'
+    tags: [name:nixon-richard-m, name:agnew-spiro-t, name:obrien-lawrence-f, name:humphrey-hubert-h, name:wallace-george-c]
+  - id: cal.1968-09.elections-1968-nixon-17
+    when: Sept.
+    date: 1968-09
+    thread: elections-1968-nixon
+    also: [press-and-broadcasting]
+    c: 'Nixon: nationally televised debates between the two major candidates are in the public interest, but Congress must vote an equal-time exemption that does not give a third or fourth party equal time: "not a three-way debate in any way." Nixon will not debate Humphrey while ahead; Wallace the excuse. Humphrey wants the debates, two-way or three-way, and sinks in the polls.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 392–93. Names: Nixon, Humphrey, Wallace.'
+    tags: [name:nixon-richard-m, name:humphrey-hubert-h, name:wallace-george-c]
+  - id: cal.1968-09.elections-1968-nixon-18
+    when: Sept.
+    date: 1968-09
+    place: philadelphia
+    thread: elections-1968-nixon
+    also: [press-and-broadcasting]
+    c: 'Philadelphia, a panel show. McKinney, a talk-show host and columnist, asks why Nixon has not faced an uncontrolled network panel for nearly two years. Nixon: "I''ve done those quiz shows," "until they were coming out of my ears"; 240 hand-picked Republicans cheer. McKinney: Nixon asks voters to go to the polls "with a wink and a smile" on Vietnam. Afterward McKinney: the show "very slick."'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 394–95. Names: Nixon, McKinney. Check: the month.'
+    tags: [name:nixon-richard-m, name:jack-mckinney]
+  - id: cal.1968-09.elections-1968-nixon-19
+    when: Sept.
+    date: 1968-09
+    place: philadelphia
+    thread: elections-1968-nixon
+    c: 'The same panel. A Camden reporter raises the Genovese flap of the 1965 New Jersey governor''s race. Nixon: academic freedom, but no state university employee may "call for" an enemy''s victory on campus. McKinney: Genovese had not "called for" it; Nixon quotes him, he would "welcome the impending victory."'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 394. Names: Nixon, McKinney.'
+    tags: [name:nixon-richard-m, name:jack-mckinney]
+  - id: cal.1968-09.elections-1968-nixon-20
+    when: Sept., late
+    date: 1968-09
+    at: before 1968-09-21
+    place: philadelphia
+    thread: elections-1968-nixon
+    c: 'North Philadelphia, an early-morning stop at a new shopping-center site, to see "black capitalism," billed a rally; fewer than thirty blacks come; Ziegler calls it an "education tour." In the white suburbs the same day Nixon: "You are fortunate people, but you know that in the great cities of America there is terrible poverty"; Washington "the crime capital of the world."'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 397. Names: Nixon, Ziegler.'
+    tags: [name:nixon-richard-m, name:ziegler-ronald-l, ok:fields-time]
+  - id: cal.1968-09.elections-1968-humphrey-7
+    when: Sept., late
+    date: 1968-09
+    at: before 1968-09-21
+    place: illinois
+    thread: elections-1968-humphrey
+    c: Springfield, Ill., the Lincoln home steps. Humphrey calls for debates "in the tradition of the Lincoln-Douglas debates," shouting "Mr. Nixon, where do you stand?" on civil rights, farms and the nonproliferation treaty; Nixon, "the fastest-moving target," should come out of his storm cellar.
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 401. Names: Humphrey, Nixon. Check: the day.'
+    tags: [name:humphrey-hubert-h, name:nixon-richard-m]
+  - id: cal.1968-09.elections-1968-humphrey-8
+    when: Sept., late
+    date: 1968-09
+    at: before 1968-09-21
+    place: louisville
+    thread: elections-1968-humphrey
+    c: Louisville. Humphrey on Nixon, "the man who campaigns without running," who evades every major issue, refuses a direct television debate and has not been on a national panel show since 1966.
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 401–02. Names: Humphrey, Nixon. Check: the day.'
+    tags: [name:humphrey-hubert-h, name:nixon-richard-m]
+  - id: cal.1968-09.elections-1968-nixon-21
+    when: Sept.
+    date: 1968-09
+    place: seattle
+    thread: elections-1968-nixon
+    c: 'Nixon''s crowds, organized by Ehrlichman: in Philadelphia he outdraws an earlier Humphrey visit; good turnouts in Milwaukee, Sioux Falls, Boise and Seattle. At Victory Square, Seattle, students shout "Hell, no, we won''t go!"; Nixon invokes "the forgotten Americans" and the crowd drowns them out.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 402. Names: Nixon, Ehrlichman, Humphrey. Check: the days.'
+    tags: [name:nixon-richard-m, name:ehrlichman-john-d, name:humphrey-hubert-h]
+  - id: cal.1968-09.elections-1968-humphrey-9
+    when: Sept., late
+    date: 1968-09
+    at: before 1968-09-21
+    place: seattle
+    thread: elections-1968-humphrey
+    c: Seattle. War protesters led by a youth with a bullhorn shout they will arrest Humphrey for "crimes against humanity," call him a fascist and chant "Dump the Hump!"; Humphrey, almost in tears, shouts "Knock it off!" and goes on.
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 406. Names: Humphrey. Check: the day.'
+    tags: [name:humphrey-hubert-h]
+  - id: cal.1968-09-30.elections-1968-nixon
+    when: Sept. 30
+    date: '1968-09-30'
+    place: detroit
+    thread: elections-1968-nixon
+    also: [vietnam-paris]
+    c: 'Detroit. Nixon on Humphrey''s speech: the "fourth or possibly fifth different position" on a bombing halt, which could be read by Hanoi as offering a concession in January; Humphrey "ought to clarify it and say he is not undercutting the United States position in Paris," not pull the rug out from under the negotiators and their trump card.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 407. Names: Nixon, Humphrey. Check: the day.'
+    tags: [name:nixon-richard-m, name:humphrey-hubert-h]
+  - id: cal.1968-09.elections-1968-nixon-22
+    when: Sept.–Oct.
+    date: 1968-09
+    thread: elections-1968-nixon
+    also: [press-and-broadcasting]
+    c: 'The television campaign: more than forty spots in at least three kinds, Nixon alone, issue montages with Nixon narrating, endorsements, most by Eugene S. Jones, maker of *A Face of War*, set into soap operas and weekend football. Rallies with balloons and bands, show-business promoters such as Tommy Walker of Disneyland; behind them the controlled broadcast campaign, sparing Nixon the press.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 374–75. Names: Nixon, Jones.'
+    tags: [name:nixon-richard-m, name:eugene-s-jones, ok:fields-place]
