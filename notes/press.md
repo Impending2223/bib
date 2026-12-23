@@ -19,3 +19,12 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1964-06-27 | *Sel'skaya zhizn'* | article, Davtyan, hydroponics in open ground | an experiment with vegetables | [[w.khrushchev-1964-stenogrammy]], 450 n.16
 1964-09-05 | *Pravda* | decree printed | egg and poultry-meat production on an industrial basis | [[w.khrushchev-1964-stenogrammy]], 454 n.63
 1960-03-10 | *Le Monde* | news report (not said to be front page) | the arrests and internments discussed at the Algerian Affairs Committee of Mar. 9 | de Gaulle, *Lettres, notes et carnets*, VIII, 338
+1960-01-04 | *Newsweek* | article, "Hound Dog" | the Air Force's missile strike force built on Hound Dog and the B-52G | [[w.cankao-xiaoxi]], Jan. 26, 1960, 3
+1960-01-05 | *L'Humanité* | series, Vidal, Jan. 5-9 | "Dawn on the Roof of the World", five full pages from Tibet | [[w.cankao-xiaoxi]], Jan. 26, 1960, 4
+1960-01-11 | *New York Times* | article by Truman | a bipartisan approach to the summit | [[w.cankao-xiaoxi]], Jan. 26, 1960, 3
+1960-01-21 | *New York Times* | editorial, "The Russians in India" | India wishes friendship with both | [[w.cankao-xiaoxi]], Jan. 26, 1960, 2
+1960-01-23 | *New York Times* | front page | the Hong Kong dispatch on Peking's 1959 figures | [[w.cankao-xiaoxi]], Jan. 26, 1960, 1
+1960-01-23 | Rangoon dailies | front pages | Ne Win's visit to China | [[w.cankao-xiaoxi]], Jan. 26, 1960, 2
+1960-01-23 | Delhi dailies | front pages | Ne Win's visit to China; the McMahon Line | [[w.cankao-xiaoxi]], Jan. 26, 1960, 2
+1960-01-23 | Paris dailies (*L'Humanité*) | comment | the Élysée communiqué on Algeria | [[w.cankao-xiaoxi]], Jan. 26, 1960, 3
+1960-01-24 | Peking papers | editorials | welcome to Ne Win | [[w.cankao-xiaoxi]], Jan. 26, 1960, 1

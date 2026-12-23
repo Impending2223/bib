@@ -2879,3 +2879,17 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - Kroll's visit to Khrushchev, Apr. 23 or 24: the German or Soviet record (`cal.1961-04-23.berlin-and-vienna`).
 - The *Times* correspondent who knew of the Gribble and Kirsch marriages (`cal.1961-05-02.soviet-union-culture`).
 - The full name of Jeanneny (`cal.1961-05-03.cuba-bay-of-pigs-4`).
+
+## *Cankao xiaoxi*, Jan. 26, 1960 (patches `2026-12-22-ckxx-1960-01-26-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
+
+### Sources not reached
+- The originals of the translated items: *Newsweek*, Jan. 4, "Hound Dog" (`cal.1960-01-04.defense-2`; SAC's commander); *New York Times*, Jan. 11 (Truman), Jan. 21 editorial, the Hong Kong dispatches and Durdin; *L'Humanité*, Jan. 5-9 (Vidal) and Jan. 22-23; *The Times*, Husain's letter of Jan. 19 and Han Suyin's of December.
+- The Indian press on Ne Win's visit (*Hindustan Times*, *Statesman*, *Indian Express*; `cal.1960-01-23.south-asia`) and the Rangoon *Guardian* (`cal.1960-01-23.burma`).
+- Subandrio's reply to Chen Yi, its text promised for Jan. 27: the paper's Feb. 1 issue (`cal.1960-01-23.indonesia`).
+- The U.S. or Peking record of the Quemoy shelling of Jan. 21 (`cal.1960-01-21.china-foreign-2`); the State Department record of the Jan. 19 principals' meeting on Peking and disarmament (`cal.1960-01-23.testing-3`).
+
+### Units no source read dates
+- Amritananda's visit to China, before Jan. 18 (`cal.1960-01-18.china-foreign-4`).
+
+### To check
+- Iseki Yūjirō's section chief (远藤藤又男) against a Japanese source (`cal.1960-01-19.japan-6`).
