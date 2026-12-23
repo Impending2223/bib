@@ -2803,7 +2803,6 @@ Not found in the calendar; each from memory, to be found in a source before it i
 
 ### Akten zur Auswärtigen Politik der Bundesrepublik Deutschland 1961, documents 2-54 (patches `2026-12-22-aapd-1961-1-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
 
-- Document 26 (Carstens's record of Jan. 24, 1961: Beitz reports to Adenauer on Warsaw; talks with Poland to go through Copenhagen) is not on the run list; [[w.aapd-1961]], no. 26, 110-111, for a later run.
 - The gazetteer has no Maria Laach (Seehotel), where the meeting of Jan. 20, 1961 was held; [[w.aapd-1961]], no. 23, 91 n.3.
 - The day of the threat Zhou Enlai made to Subandrio, which is entered in the Feb. 1 entry of the talk; [[w.aapd-1961]], no. 33, 140-141. A record of Zhou's talks with him would give it.
 - The day of Rolf Toussaint's talk with van Scherpenberg on sending a Justice Ministry man to the Prague talks; what was weighed is entered in Osterheld's information of Jan. 25, 1961; [[w.aapd-1961]], no. 48, 198 n.4.
@@ -2886,3 +2885,23 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - `cal.1963-03-01.france-2`: the ambassador to Brazil is printed "Baeyers" (p. 319); the calendar writes Baeyens.
 - Surnames only, left without name tags or register rows (no full name in the pages read): Giraud, Gosset, Baynas, Chabrand, Gérard, Damour, Vidal, Montoussé, Paucot, Merceron, Toutée, Vaxelaire, Ponchardier, Millet, Kergaravat, Rossard, de Pampelonne, General Détroyat.
 - Documents the editor's notes of 1963 point to, unread (no witness rows made): the Military Court of Justice's suppression (n.11); the reform of the Paris region, 1964 and 1968 (n.18); page 120 of Garçon's *L'Avocat et la morale* (n.24); the reproduction of the statement on Kennedy by radio, television and press (n.104); the NATO Standing Group (n.86).
+
+### Akten zur Auswärtigen Politik der Bundesrepublik Deutschland 1961, documents 26, 55-78 (patches `2026-12-23-aapd-1961-2-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
+
+#### Sources not reached
+
+- PA/AA files (B 130, VS-Bd. and B 2 among them) cited by the notes of documents 55-78; each is behind "To check:" on its entry and a row in the witness file.
+- Stiftung Bundeskanzler-Adenauer-Haus, Bestand III/25 and III/59: the records of Adenauer's talks with Harriman, Iksel and Steel.
+- Kennedy's letter to Adenauer of Feb. 23, 1961, B 32 (Referat 305), Bd. 135; [[cal.1961-02-23.europe-and-the-alliance-3]] rests on the volume's account.
+- Sihanouk's interview in *Die Zeit*, Feb. 1961: [[cal.1961-02-20.cambodia]] rests on Bidder's telegram as the volume cites it.
+- Dillon's memorandum of Jan. 13 and Rusk's letter of Feb. 1 (FRUS 1961-63, IX, docs. 40-41): [[cal.1961-01-13.europe-and-the-alliance-federal-republic]].
+- Dirk U. Stikker, *Bausteine für eine neue Welt* (1966), p. 388 (Menaggio, Sept. 9, 1960): not in the series.
+
+#### Units not yet compared
+
+- The reopening of the test-ban talks: the volume gives Mar. 21 (p. 326 n.22) and Harriman Mar. 18 (p. 326); [[cal.1961-03-06.testing]].
+
+#### Persons
+
+- "Professor Rostow" in Norstad's account of the Acheson group (p. 270): which Rostow; [[cal.1961-02-26.europe-and-the-alliance-5]].
+- No row and no tag for Illies (C. Illies & Co., Hamburg): the volume gives no first name.
