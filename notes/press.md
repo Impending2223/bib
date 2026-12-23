@@ -118,6 +118,8 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1966-03-03 | *New York Times*, Lelyveld (day not given; by Mar. 3) | article | the Congo's government and its outlook | FRUS 1964-68, XXIII, doc. 465 | frus-1966-03-1
 1966-03-15 | U.S. newspapers (not named) | the day's papers | Humphrey's television remarks on China highlighted; the administration read as taking "containment, yes; isolation, no" | FRUS 1964-68, XXX, doc. 136 | frus-1966-03-3
 1966-04-01 | *New York Times* | story | Johnson reluctant to give one man Bundy's power; policy-making to shift back to State | FRUS 1964-68, XXXIII, doc. 164 | frus-1966-03-1
+1964-10-15 | *Pravda* | report | Dorticós met at the airport on Oct. 14 | [[w.khrushchev-1964-stenogrammy]], 484 n.75 | stenog-1964-2
+1964-10-16 | *Pravda* | report | the lunch for Dorticós on Oct. 15, Mikoyan speaking | [[w.khrushchev-1964-stenogrammy]], 484 n.75 | stenog-1964-2
 1961-09-22 | *New York Times* | report | Clay, at a reception in his honor, on West Germany accepting two Germanies | FRUS 1961-63, XIV, doc. 162 n.5 (cited); run frus-1961-09-10
 1960-07-12 | *Detroit News* | story | McNamara's July 11 operation was for cancer; his office will not comment | CQ Weekly Report, July 22, 1960, 1308 | cq-1960-07-22
 1960-07-15 | Cowles Newspapers, Washington Bureau | copyright story by Fletcher Knebel | Kennedy, interviewed, plans no White House jobs for his family | CQ Weekly Report, July 29, 1960, 1341 | cq-1960-07-29
@@ -165,3 +167,10 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1962-04-13 | *Die Welt* | article, p. 1 | a Kennedy message to Bonn on the Berlin access routes? | AAPD 1962, no. 170, 794 n.10 | aapd-1962-r07
 1962-04-14 | *New York Times* (International Edition) | article, pp. 1-2 | "U.S. Draft Plan on Berlin Asks Peace Pledges" (Gruson) | AAPD 1962, no. 167, 784 n.5 | aapd-1962-r07
 1962-04-21 | *Frankfurter Allgemeine Zeitung* | article, p. 1 | hopes for the NATO meeting at Athens | AAPD 1962, no. 168, 786 n.3 | aapd-1962-r07
+1960-07-18 | *Pravda* | report, "Unity, cordiality, creative inspiration" | the meeting of July 17 with cultural figures | [[w.khrushchev-dva-tsveta-vremeni]], II, 771 n.67 | dva-2c
+1961-06 | *Izvestia*, *Pravda* | reports | the Moscow currency traders' trial | [[w.khrushchev-dva-tsveta-vremeni]], II, 393 | dva-2b
+1961-09-19 | *Literaturnaya gazeta* | poem, Yevtushenko, "Babi Yar" | first printing | [[w.khrushchev-dva-tsveta-vremeni]], II, 772 n.71 | dva-2c
+1962-12-02 | *Pravda* | article, "The high calling of Soviet art" | the leaders at the Manège exhibition; the abstractionists criticized | [[w.khrushchev-dva-tsveta-vremeni]], II, 772 n.72 | dva-2c
+1962-12-17 | *Literaturnaya gazeta* | article, Antokolsky, "Fathers and Sons" | the young writers and their elders | [[w.khrushchev-dva-tsveta-vremeni]], II, 772 n.73 | dva-2c
+1962-12-17 | *Pravda* | article, Muradeli | on music; Khrushchev agrees with it | [[w.khrushchev-dva-tsveta-vremeni]], II, 597-98 | dva-2d
+1963-03-28 | *Pravda* | article | a Hungarian herbicide; Khrushchev wants the method studied | [[w.khrushchev-dva-tsveta-vremeni]], II, 720 | dva-2f

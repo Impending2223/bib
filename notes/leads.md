@@ -3954,6 +3954,36 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - Halberstam, *New York Times*, May 14, 1963: that it is the article III 135 means.
 - The day of Ball's approval (X-XII supp., doc. 206; `cal.1963-05-22.latin-america-mexico`) and of the Buddhist leaders' press conference (III 131; `cal.1963-05-18.vietnam-saigon-5`).
 - The days of the Hyannis Port talk of Kennedy and Pearson: the Public Papers; `cal.1963-05-22.canada-4`, dated by Butterworth's report of May 22.
+## The Ideological Commissions book, printed pp. 222–383 (ideol-1, Dec. 23, 2026; [[w.ideologicheskiye-komissii-tsk-kpss]])
+- Unpublished speeches of the Dec. 24 and 26, 1962 sittings: Govorov (cal.1962-12-24.soviet-union), Starikov and Kazakova (cal.1962-12-26.soviet-union): RGANI f. 72, op. 1, d. 3, as the book's footnotes give the leaves.
+- p. 255 and n.2: the propaganda resolution is given as of Dec. 30, 1959, and as Jan. 9, 1960 (cal.1960-01-09.soviet-union-17): check against the CPSU resolutions volume.
+- p. 236 n.: the Secretariat date of the book-trade resolution is printed as May 31, 1961, beside a 1960 publication (cal.1960-05-31.soviet-union): check against the archive list.
+- *Voprosy ideologicheskoi raboty* (Moscow, 1961), 293–95: the text of the Smena resolution of Jan. 6, 1960 without items 3–6 (cal.1960-01-06.soviet-union-10): not held.
+- p. 376: Ilyichev's "recently adopted" cinema resolution (cal.1962-12-26.soviet-union-20): not the Mar. 6, 1963 one of note 57; note 44's of 1962 is likely.
+- p. 379 n.25: the Polytechnic Museum poetry evenings resume "in the 1960s": wanted, a source dating it.
+- p. 375: Stravinsky's visit to Leningrad (cal.1962-12-26.soviet-union-19): wanted, its day.
+- p. 353: the Moscow group at Leningrad the stenogram names "Андрей Никонов, Бюргер" (cal.1962-12-26.soviet-union-8) is not identified.
+- Press pieces dated from the book's notes and not read: Katsman, *Pravda*, Dec. 16, 1962; Averchenko's feuilleton, *Pravda*, Dec. 21; Bogoslovsky and L'vov, *Komsomol'skaya pravda*, Nov. 2; Kassil, *Pravda*, Nov. 18; the young people's letter, *Komsomol'skaya pravda*, Dec. 21.
+## The Ideological Commissions book, printed pp. 384–525 (ideol-2, Dec. 23, 2026; [[w.ideologicheskiye-komissii-tsk-kpss]])
+- Unprinted speeches and the Jan. 24, 1964 papers (not in the TsKhSD fund, 459 n.): RGANI f. 72, op. 1, d. 16 (Nov. 27–28, 1963), d. 20 (the draft speech and memorandum; "Iskusstvo i narod"), d. 25 (the unedited stenogram of May 1964).
+- The day of Ilyichev's June 1963 plenum report (cal.1963-06-21.soviet-union; 457 n.3 gives June 21, the plenum sat June 18–21): the plenum stenogram.
+- *Pravda*, Nov. 20 and 27 and Dec. 1, 1963 (457–58 notes): not read.
+- *Oktyabr'*, 1963, no. 2 (Zubkov on Tovstonogov's *Gore ot uma*); the Secretariat decision of May 14, 1963 on the Literary Institute (458 n.23); Hardy in *Ogonek*, 1963, no. 43, and *Teatr*, 1963, no. 5: not held.
+- The ban on the film *Prinimayu boy* (Mikaelyan), said on Nov. 28, 1963 to be days old: the body and date.
+- The Warsaw theatre congress of Surkov's account (439–445): the International Theatre Institute's record.
+- Rozov's *Dorogi* at the Mossovet Theater with the minister Popov (409) and Panfyorov's one staged play (425): no year given.
+- Films named at the sittings and not dated: Karl Formen's *Pobediteli* (1963), the *Fitil'* journal.
+## Khrushchev 1964 stenograms (stenog-1964-2, the Sonnet readers' patches, merged Dec. 23, 2026)
+- The Czechoslovak party plenum of Oct. 21–22, 1964, where Novotný was to report ([[w.khrushchev-1964-stenogrammy]], 295; announced only): *Rudé právo*.
+- The Hungarian Politburo of Oct. 21 and Central Committee of Oct. 23, 1964 (297; announced only): *Népszabadság*.
+- The French Communist Politburo's communiqué as published Oct. 22 (299): *L'Humanité*.
+- RGANI, f. 2, op. 1, d. 749, l. 79 (477–78 n.218): the edited report.
+- Zhou Enlai's year and more of work with Zakharov in Peking (352): the page gives no date.
+## Khrushchev 1964 stenograms (stenog-1964-2, the Haiku readers' patches and the merger's pages, merged Dec. 23, 2026)
+- cal.1964-04.poland: the day of the April 1964 An-2 talk and the specialists' note ([[w.khrushchev-1964-stenogrammy]], 475 n.185): not given.
+- cal.1964-10-15.cuba, cal.1964-10-14.cuba: *Pravda*, Oct. 15 and 16, 1964, not read (484 n.75).
+- The Hungarian press of Oct. 19, 1964, for Kádár's words at the Budapest station (298): *Népszabadság*.
+- The consultative meeting of Mar. 1–5, 1965 and the refusals to take part ([[w.khrushchev-1964-stenogrammy]], 485 n.96): check that the calendar tells them.
 ## Documents diplomatiques français, 1962, I, first part (ddf-1962-1-r01, Sonnet and Haiku readers, merged Dec. 23, 2026)
 - DDF 1961, I, no. 8 (Casablanca) and II, nos. 98, 99, 167: named by the volume's notes, not read: `cal.1961-01-03.africa-3`, `cal.1961-09-01.africa-algeria-morocco-2`, `cal.1961-11-08.vietnam-2`.
 - The Cairo meeting preparing Belgrade: DDF 1962, I, no. 2, 5 gives February; remembered, not checked: June 1961 (`cal.1961-02.africa-algeria-morocco-2`; DDF 1961, II, nos. 98-99).
@@ -4648,3 +4678,24 @@ Undated in the book, for another source:
 - Records the notes name (VS-Bde., referat files): registered as witnesses, not held (`cal.1962-04-07.european-community`, `cal.1962-04-13.berlin-and-vienna-5`).
 - FRUS 1961-63, XV, 95-119, and the Berlin microfiche supplement, docs. 326-328: cited by the volume, not read.
 - DDF 1962, I, 381-98: the French record of the Apr. 4 talks, cited by the volume, not read by this run.
+## Dva tsveta vremeni, vol. II, pp. 165-231, 386-439, 514-576 (dva-2a, 2b, 2c, Sonnet readers, merged Dec. 23, 2026)
+### The Soviet Union
+- cal.1962-04-18.soviet-union-agriculture-2: the draft cites an interview in which Kennedy told an American journalist the US might use nuclear weapons first (II, 183-84), undated. From memory, unchecked: Stewart Alsop, *Saturday Evening Post*, late March 1962. Look in that issue and the press conferences after it.
+- cal.1963-03-25.soviet-union-agriculture: comment 33 (II, 761) dates Korolev's attached note Sept. 19, 1963, after Khrushchev's note of Mar. 25. Look in RGANI, f. 52, op. 1, d. 357, ll. 101-11.
+- Brodsky's trial and Khrushchev's promotion of *One Day in the Life of Ivan Denisovich*, named by the editors with no year of their own (II, 439).
+- cal.1963-06.soviet-union-space: the launch day of Vostok-5 (II, 765).
+- Whether *Pravda* printed the Murmansk and Arkhangelsk speeches of July 1962 and the Apr. 12, 1961 resolution.
+- cal.1962-11-27.soviet-union-culture: Romm's explanation to the Central Committee, RGANI, f. 5, op. 55, d. 51, ll. 10-21, not held.
+- cal.1962-12-01.soviet-union-leadership: the Manège visit in [[w.gerchuk-krovoizliyanie-v-moskh-ili]], not read.
+- Ukraine and Belorussia zonal conferences of 1961-62 (II, 775): the Minsk conference of Byelorussian farm workers (cal.1961.soviet-union-agriculture) has no day; RGANI, f. 52, op. 1, dd. 325 ff., or the Minsk press.
+## Dva tsveta vremeni, vol. II, pp. 576-757 (dva-2d, 2e, 2f, Sonnet readers, merged Dec. 23, 2026)
+### The Soviet Union
+- cal.1961-05.soviet-union-culture: comment 97 (II, 774) has Kerbel's Marx monument unveiled in May 1961; from memory, unchecked: October 1961. Look in Pravda or Keesing's.
+- cal.1962-12-17.soviet-union-culture-5: whether the Leger exhibition opened at the Pushkin Museum on Dec. 29, 1962 (Sovetskaya kultura or Pravda, Dec. 30).
+- cal.1963-02-18.soviet-union-culture: the meeting for which the February 1963 drafts were dictated, its day and what Khrushchev delivered (from memory, unchecked: Mar. 7-8, 1963). Look in Pravda and this volume's notes.
+- Apparat TsK KPSS i kul'tura, 1958-1964 (Moscow, 2005), 587, on Yevtushenko abroad (cal.1963-01-08.soviet-union-culture): not held.
+- cal.1962-08-23.soviet-union-leadership: Prezidium TsK KPSS, I, 259, cited by the editors and not read.
+- cal.1962-07-24.soviet-union-leadership: the printing in Istochnik, 2003, no. 6, 139-47, not read.
+- cal.1963-07-18.soviet-union-leadership-2: RGANI, f. 52, op. 1, d. 346, ll. 167-75, the letter on the 1964-65 and 1966-70 plans (II, 777 n.20), not held.
+- cal.1964-03-27.soviet-union-agriculture: RGANI, f. 52, op. 1, d. 362, ll. 134-35, the draft on liquid fertilizers (II, 777 n.24), not held.
+- The reference comparing the Japanese and Dutch urea plants, attached to the note of Sept. 22, 1964, and not in the file (II, 746).
