@@ -2585,3 +2585,20 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - Dulles's routine and lieutenants are given for the whole term, 1953-61; the entries dated 1960 carry a Check.
 - The press of late January 1960 behind the estimates' attack (vol. 5, 95-99 and notes: the *Washington Post* and *New York Times*, Jan. 23-30): not read.
 - `cal.1960-04-05.soviet-union-u2`: Jackson (vol. 5, 113) has Tyura Tam photographed Apr. 5; whether this is the Apr. 9 flight of `cal.1960-04.soviet-union` (`perhaps:`). `cal.1960-02-05.soviet-union-u2`: whether the British flight of `cal.1960-02-05.europe-and-the-alliance-britain` (`perhaps:`).
+
+### Names and politics of January 1960: Dallek, *Lone Star Rising*; *CQ Weekly*, Jan. 15 and 29 (patches `2026-12-22-jan-1960-names-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
+
+- Johnson's Jan. 6 statement, Jan. 21 and 23 speeches, Jan. 13-14 remarks to Clarence Mitchell and others, Feb. 5 speech, Policy Committee minutes of Jan. 12 and the talk with McCarthy that day (LBJ Library; Dallek, 562 nn.45-47, 564 n.53).
+- The names of the twelve against Johnson, Jan. 12, rest on Douglas's account as *CQ* gives it; the conference minutes attach no roll (`cal.1960-01.congress`).
+- The day of the Jefferson-Jackson Day dinner (`cal.1960-01-23.democratic-party`): the Jan. 23 and 24 newspapers.
+- Whether Leslie Carpenter, the Texas journalist (Dallek, n.54), is the Carpenter of the *Arkansas Gazette* in `lists/cal/196003.yaml`.
+- The North Carolina journalist (Dallek, 562) and Jenkins's New Mexico contact (564) are not named.
+- *CQ Weekly*, Jan. 29, 141 on: Morton's statement of Jan. 21 on Eisenhower as campaign issue, and the pages after.
+- *CQ Weekly*, Jan. 15, 98: a delegation of the Leadership Conference on Civil Rights, Jan. 13-14 (seen only as a thumbnail); 99: a history of the Senate caucus.
+
+### Laos, 1960: the flagged entries and the lines told twice (patches `2026-12-22-hammarskjold-3-sonnet`, `-2-sonnet` and `laos-repeats-sonnet`; merger's copy, Dec. 23, 2026)
+
+- The names in Gaillard's notes of Apr. 2, 1960 are partly poorly printed; "Union Lao party" there is taken to be the Union Nationale Lao (`cal.1960-04-08.laos-14`). Check them against a page image.
+- Thip Southivong Norath (`cal.1960-04-08.laos-14`) and Thong Southivongnorath (`cal.1960-08-18.laos-10`): whether related or one man.
+- U Nyun's cable UNAFE 742 (Hammarskjöld papers, 004351559,7000004, pp. 60-61) has units of Sept. 12, 1960 on p. 61 (Thanat, Pote Sarasin, Konthi, Vientiane radio) not checked against the calendar.
+- Some notes print a cite or a "Check:" twice, left by earlier merges (`cal.1960-08-23.laos-2` among others): a script on `n` would find them. `cal.1960-05-12.laos` cites Rust, 165, twice.

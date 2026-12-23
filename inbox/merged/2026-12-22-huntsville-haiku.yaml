@@ -1,0 +1,43 @@
+patch: huntsville-haiku
+by: huntsville (Haiku reader), Dec. 22, 2026; paired with the Sonnet reader's entries by the merger, Dec. 23, 2026
+ops:
+- add:
+    entry:
+      id: cal.1964-10.alabama-3
+      when: Oct., late
+      date: 1964-10
+      at: before 1964-10-21
+      thread: alabama
+      also: [civil-rights-the-executive, space]
+      c: 'At Florence, on his Alabama tour, Webb says NASA has offered a vital post at Marshall to some thirty executives, all of whom turned it down.'
+      n: '[[w.dunar-power-to-explore]], 131 n.32. To check: *New York Times*, Oct. 24, 1964; *Huntsville Times*, Jan. 19, 1967 (cited by [[w.dunar-power-to-explore]], 131 n.32). See [[cal.1964-10.civil-rights-the-executive]]. Names: Webb. Check: the day; which Florence. Check: note 32 is to the October 1964 tour but cites also the *Huntsville Times* of Jan. 19, 1967; the first reader placed the remark on Webb''s visit of January 1967.'
+      tags: [name:webb-james-e, state:al]
+- add-words:
+    id: cal.1963-07-05.civil-rights-the-executive
+    after: end
+    words: 'The group is first called the Huntsville Contractors Equal Employment Opportunity Committee.'
+    item: '[[w.dunar-power-to-explore]], 131 n.19'
+- add-words:
+    id: cal.1964-07-02.program
+    after: end
+    words: 'By Webb''s account to von Braun, the principal topic is effective leadership to carry out the Civil Rights Act.'
+    item: '[[w.dunar-power-to-explore]], 121'
+- names:
+    id: cal.1964-07-02.program
+    add: ['Webb', 'von Braun']
+    tags: ['name:webb-james-e', 'name:von-braun-wernher']
+- check:
+    id: cal.1965-03-10.civil-rights-the-executive-3
+    text: 'Check: the second reader takes "JW", the memorandum''s writer, to be Webb.'
+- edit:
+    id: cal.1967-01-19.civil-rights-the-executive
+    base: d9e3be0f
+    kind: correct
+    set:
+      c: 'Webb in Huntsville, asked again about Alabama''s image: he thinks of the great job Marshall does, not of Wallace''s opposition to desegregation; hiring top managers is still hard. Even this stirs a furor; Huntsville businessmen ask Sparkman to do something about Webb.'
+      n: '[[w.dunar-power-to-explore]], 125, 133 n.48. To check: *Huntsville Times*, Jan. 19, 1967; Webb to Humphrey, Mar. 17, 1967, NASA History Division (cited by [[w.dunar-power-to-explore]], 133 n.48). Names: Webb, Sparkman, Wallace. Check: the day of the visit. The Florence remark is note 32''s, on the October 1964 tour ([[w.dunar-power-to-explore]], 131 n.32).'
+- edit:
+    id: cal.1964.desegregation-public-places
+    base: 54c5f252
+    set:
+      at: before 1964-12

@@ -10,6 +10,10 @@ Jan. 15, p. 91; Jan. 29, p. 140. Left: every other page of both issues (contents
 
 No calendar entry cited either issue.
 
+## Merger's check, p. 91
+
+Page image read (Dec. 23, 2026): the twelve names and the second vote are as `cal.1960-01.congress` has them. One unit on the page is in neither patch and waits for a Sonnet reader: on Jan. 7 Clark withdraws his motion when Johnson says he will call a conference whenever one Senator asks (`cal.1960-01-07.congress` has the withdrawal, not the promise).
+
 ## Passed over
 
 page | date | unit | ground
