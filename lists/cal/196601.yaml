@@ -6570,3 +6570,49 @@ entries:
     thread: space
     c: The INTELSAT Interim Communications Satellite Committee decides to give TRW the contract to build the global system's satellites, after competing proposals from Hughes Aircraft and RCA, and directs Comsat, its manager, to negotiate.
     n: 'O''Connell to Hyde, June 1, in [FRUS 1964–68, XXXIV, doc. 84](https://history.state.gov/historicaldocuments/frus1964-68v34/d84) (enclosure 1). Made public: FRUS 1964–68, XXXIV (1999). Names: none. Check: the day.'
+  - id: cal.1966.foreign-aid
+    when: '1966'
+    date: '1966'
+    place: washington
+    thread: foreign-aid
+    also: [latin-america]
+    follows:
+      - cal.1966-07-19.foreign-aid-3
+    c: The Administration defeats Javits's amendment; Congress adopts Fulbright's, a ceiling of $85 million a year on military aid and sales to Latin America, training and the Inter-American Peace Force aside.
+    n: '[FRUS 1964–68, XXXI, doc. 142](https://history.state.gov/historicaldocuments/frus1964-68v31/d142) (n.3; 80 Stat. 803). See [[cal.1966-09-19.foreign-aid]]. Names: Javits, Fulbright. Check: the days of the two votes and of enactment.'
+    tags: [name:javits-jacob-k, name:fulbright-j-william]
+  - id: cal.1966.soviet-union-4
+    when: '1966'
+    date: '1966'
+    thread: soviet-union
+    follows:
+      - cal.1966-07-20.soviet-union
+    c: The Soviet government agrees to take the American hand tools exhibit, and the question lapses.
+    n: '[FRUS 1964–68, XIV, doc. 168](https://history.state.gov/historicaldocuments/frus1964-68v14/d168) (n.3, "subsequent"). Check: the day, after July 20.'
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1966.europe-and-the-alliance
+          - cal.1966.vietnam-diplomacy-2
+          - cal.1966.vietnam-diplomacy-4
+          - cal.1966.vietnam-diplomacy-5
+          - cal.1966.china-leadership-41
+          - cal.1966.soviet-union-2
+          - cal.1966.china-4
+          - cal.1966.china-propaganda
+          - cal.1966.china-border-war
+          - cal.1966.france-9
+        from: frus-1966-07-4-sonnet
+  - id: cal.1966.latin-america
+    when: '1966'
+    date: '1966'
+    thread: latin-america
+    also: [cuba]
+    c: Intelligence reports put Guevara in South America; American analysts find little to support them, and count seven conflicting rumors of where he is.
+    n: '[FRUS 1964–68, XXXI, doc. 163](https://history.state.gov/historicaldocuments/frus1964-68v31/d163) (editorial note). Made public: FRUS 1964–68, XXXI (2004). Names: Guevara. Check: the month.'
+    tags: [name:guevara-ernesto]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1966.soviet-union-4
+        from: frus-1966-07-4-sonnet

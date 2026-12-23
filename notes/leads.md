@@ -4177,3 +4177,22 @@ Undated in the book, for another source:
 - Not read: CA 11684 of Apr. 18, 1963, on arms for Iraq (FRUS XVIII, 216): `cal.1966-07-01.iraq`.
 - Not read: the bilaterals memorandum enclosed with XIII, doc. 181 (XIII, doc. 185 n.2): `cal.1966-06-28.france`.
 - When Macapagal showed Kennedy the "discourtesy" Rusk recalls (XXVII, doc. 76) is to be found: `cal.1966-07-01.philippines`.
+
+## FRUS documents of July 13-15, 1966 (frus-1966-07-3, Dec. 23, 2026)
+
+- The unprinted records its footnotes name are in the witness registry and the entries' "To check".
+- Khrushchev once remarked that if Communism did not demonstrate its superiority and sweep the world his life would have had no meaning (FRUS 1964-68, XIV, doc. 167; no year given): a dated source for the remark (`cal.1966-07-15.soviet-union`).
+- The Brady article on Iran and Soviet arms (XXII, doc. 156): paper, title and day; the New York Times only by memory (`cal.1966-07-14.middle-east-iran-arms-3`).
+- The Guyana election of 1964 (XXXII, doc. 419): the day and the official count (`cal.1964.latin-america-british-guiana`).
+- The final count of the Bolivian election of July 3, 1966 (XXXI, doc. 161): `cal.1966-07-03.latin-america-bolivia`.
+- XXXIII, doc. 386, gives Waldheim as "Australian rep": the printed text to be checked against the volume (`cal.1964.united-nations`).
+
+## FRUS documents of July 8-12, 1966 (frus-1966-07-2, Dec. 23, 2026)
+
+- The unprinted records its footnotes name are in the witness registry and the entries' "To check".
+- The day of Rusk's talk with Khosrovani and the memorandum of conversation (XXII, doc. 154; RG 59, POL 17 IRAN-US): `cal.1966-07-12.middle-east-iran-arms`.
+- The day of Johnson's note on Rostow's memorandum, from the file (XXIV, doc. 263): `cal.1966-07-11.ghana`.
+- Freeman's days in Pakistan, Afghanistan and India; XXV, doc. 356 n.2 has "April 11", apparently for July: `cal.1966-07.pakistan`.
+- Whether the note recognizing Argentina was delivered July 15 (XXXI, doc. 141 n.3): `cal.1966-07-14.latin-america-argentina`.
+- Whether the review committee met Aug. 29 (XXXIV, doc. 278 n.5): `cal.1966-08-26.program`.
+- The days and titles of Alfred Friendly's articles on Iran, and Brady's (XXII, doc. 153): `cal.1966-07-11.middle-east-iran-arms-4`.
