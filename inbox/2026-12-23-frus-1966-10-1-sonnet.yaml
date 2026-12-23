@@ -180,20 +180,6 @@ ops:
       - name:johnson-lyndon-b
 - add:
     entry:
-      id: cal.1966-09-27.ethiopia
-      when: Sept. 27
-      date: '1966-09-27'
-      thread: ethiopia
-      also:
-      - france
-      place: paris
-      c: Aklilu, Ethiopia's prime minister, sees De Gaulle; State assumes he received some assurance that French Somaliland may choose continued association with France.
-      n: '[FRUS 1964–68, XXIV, doc. 316](https://history.state.gov/historicaldocuments/frus1964-68v24/d316) (recalled in telegram 58209). Made public: FRUS 1964–68, XXIV (1999). Names: Aklilu, De Gaulle. Check: the place, taken as Paris.'
-      tags:
-      - name:aklilu-abte-wold-tsahafi
-      - name:de-gaulle-charles
-- add:
-    entry:
       id: cal.1966-10-01.ethiopia-4
       when: Oct. 1
       date: '1966-10-01'
@@ -704,19 +690,6 @@ ops:
       - name:korry-edward-m
 - add:
     entry:
-      id: cal.1966-08.africa
-      when: Aug.
-      date: 1966-08
-      thread: africa
-      also:
-      - foreign-aid
-      c: Woods, reacting very favorably to Korry's ideas, agrees to discuss them with African finance ministers at the Bank and Fund meetings, Sept. 26–30, if the major Europeans meanwhile support them.
-      n: '[FRUS 1964–68, XXIV, doc. 220](https://history.state.gov/historicaldocuments/frus1964-68v24/d220) (recalled by Rostow). Made public: FRUS 1964–68, XXIV (1999). See [[cal.1966-10-03.africa]]. Names: Woods, Korry.'
-      tags:
-      - name:woods-george-d
-      - name:korry-edward-m
-- add:
-    entry:
       id: cal.1966-09.africa
       when: Sept., early
       date: 1966-09
@@ -739,7 +712,7 @@ ops:
       also:
       - foreign-aid
       follows:
-      - cal.1966-08.africa
+      - cal.1966-08-09.africa
       c: At the Bank and Fund meetings Woods raises the Korry proposals generally with African finance ministers; there is not time to gauge their reaction.
       n: '[FRUS 1964–68, XXIV, doc. 220](https://history.state.gov/historicaldocuments/frus1964-68v24/d220) (recalled by Rostow, "last week"). Made public: FRUS 1964–68, XXIV (1999). See [[cal.1966-10-03.africa]]. Names: Woods, Korry. Check: the day within the meetings.'
       tags:
@@ -850,18 +823,6 @@ ops:
       n: '[FRUS 1964–68, IV, doc. 259](https://history.state.gov/historicaldocuments/frus1964-68v04/d259) (recalled by McNamara, Saigon''s 3601). Made public: FRUS 1964–68, IV (1998). To check: Saigon to State, telegram 3601, Aug. 16, 1966, Department of State, Central Files, POL 27-10 VIET S (cited by FRUS 1964–68, IV, doc. 259 n.2). See [[cal.1966-10-04.vietnam-operations]]. Names: Lodge.'
       tags:
       - name:lodge-henry-cabot
-- add:
-    entry:
-      id: cal.1963-05.vietnam-operations
-      when: May
-      date: 1963-05
-      thread: vietnam-operations
-      also:
-      - vietnam-macv
-      place: washington
-      c: Authority for defoliation within South Vietnam, reviewed by the President, is delegated to the Ambassador in Saigon and COMUSMACV.
-      n: '[FRUS 1964–68, IV, doc. 259](https://history.state.gov/historicaldocuments/frus1964-68v04/d259) (recalled by McNamara on Oct. 4, 1966, "highest authority"). Made public: FRUS 1964–68, IV (1998). Check: "highest authority," taken as the President.'
-      tags: []
 - add:
     entry:
       id: cal.1966-11-18.vietnam-operations
@@ -2055,3 +2016,16 @@ ops:
 - check:
     id: cal.1966-08-28.europe-and-the-alliance
     text: 'Check: FRUS 1964–68, XIII, doc. 198 n.3 dates Wilson''s reply Aug. 29.'
+- add-words:
+    id: cal.1966-09-27.ethiopia
+    after: end
+    words: State assumes Aklilou received some assurance that French Somaliland may choose continued association with France.
+    text: '[FRUS 1964–68, XXIV, doc. 316](https://history.state.gov/historicaldocuments/frus1964-68v24/d316) (recalled in telegram 58209).'
+- add-words:
+    id: cal.1966-08-09.africa
+    after: end
+    words: 'Rostow on Oct. 3: Woods, very favorable, agreed in August to discuss the ideas with African finance ministers at the Bank and Fund meetings, Sept. 26–30, if the major Europeans meanwhile supported them.'
+    text: '[FRUS 1964–68, XXIV, doc. 220](https://history.state.gov/historicaldocuments/frus1964-68v24/d220) (recalled by Rostow).'
+- primary:
+    id: cal.1963-05-07.vietnam-2
+    text: '[FRUS 1964–68, IV, doc. 259](https://history.state.gov/historicaldocuments/frus1964-68v04/d259) (McNamara recalls the delegation on Oct. 4, 1966, as after review by the highest authority)'

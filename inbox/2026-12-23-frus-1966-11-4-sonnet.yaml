@@ -13,8 +13,6 @@ ops:
       date: '1966-11-17'
       time: 1966-11-17T18:30Z
       thread: vietnam-diplomacy
-      also:
-      - vietnam
       place: washington
       c: 'Rostow to Johnson: Hanoi has not yet decided to negotiate, though it may be losing faith that the war will get it better terms; it may accept the proposed end yet not see how to reach it, calling U.S. offers "trickery", seeing no way to stop infiltration and terror without collapsing the Viet Cong and its bargaining position, while the U.S. could bear some de-escalation; Communists rely on
         power, not promises. Guerrilla wars are won or lost clean (China, Malaya, Philippines, Greece), compromises only territorial; Laos no solution.'
@@ -146,13 +144,13 @@ ops:
       part_of: cal.1966-11-17.defense-soviet-forces
 - add:
     entry:
-      id: cal.1966-11-17.middle-east
+      id: cal.1966-11-17.iraq
       when: Nov. 17
       date: '1966-11-17'
       time: 1966-11-17T17:10Z
-      thread: middle-east
+      thread: iraq
       also:
-      - iraq
+      - lebanon
       place: bethesda
       c: Bethesda Naval Hospital. Ambassadors Hani of Iraq and El Ahdab of Lebanon call on Johnson, recuperating, 12:10 to 12:15.
       n: '[FRUS 1964–68, XXI, doc. 186](https://history.state.gov/historicaldocuments/frus1964-68v21/d186) (and n.2, the Daily Diary). Made public: FRUS 1964–68, XXI (2000). Names: Hani, El Ahdab, Johnson.'
@@ -177,17 +175,6 @@ ops:
       - name:aref-abdul-rahman-muhammad
 - add:
     entry:
-      id: cal.1966-11-15.middle-east-yemen-2
-      when: Nov. 15
-      date: '1966-11-15'
-      thread: middle-east-yemen
-      place: cairo
-      c: 'Cairo reports al-Khouli: the only issue left in the Kuwaiti mediation is when the Hamid ad-Dins leave Yemen. Cairo offered their removal when its troops are half out; the Saudis want it when those are down to 3,000, which Cairo refuses as too few to control the military situation.'
-      n: '[FRUS 1964–68, XXI, doc. 417](https://history.state.gov/historicaldocuments/frus1964-68v21/d417) (n.4, telegram 2662 from Cairo). Made public: FRUS 1964–68, XXI (2000). To check: telegram 1871 from Jidda, Nov. 16 (cited by FRUS 1964–68, XXI, doc. 417 n.3). Names: al-Khouli.'
-      tags:
-      - name:al-khouli
-- add:
-    entry:
       id: cal.1966-11-17.middle-east-yemen
       when: Nov. 17
       date: '1966-11-17'
@@ -195,14 +182,16 @@ ops:
       thread: middle-east-yemen
       also:
       - middle-east-kuwait
+      - egypt
+      - saudi-arabia
       place: washington
       c: 'State to Kuwait: the UAR''s concern seems that troops low enough for the Saudis to oust the Hamid ad-Dins are too few to keep order. Kuwait might propose more Arab troops, say two or three thousand from each of three countries rather than 1,000, perhaps matched by Egyptians: a gimmick to keep the door open, to be suggested discreetly, the U.S. wanting no part in details.'
       n: '[FRUS 1964–68, XXI, doc. 417](https://history.state.gov/historicaldocuments/frus1964-68v21/d417) (to Kuwait, repeated to Cairo, Jidda and Taiz; sent 1:12 p.m.). Made public: FRUS 1964–68, XXI (2000). Names: Rusk, al-Khouli.'
       tags:
       - name:rusk-dean
-      - name:al-khouli
+      - name:khouli-hassan-sabri-al
       follows:
-      - cal.1966-11-15.middle-east-yemen-2
+      - cal.1966-11-15.middle-east-yemen
 - add:
     entry:
       id: cal.1966-11-07.middle-east-south-arabia
@@ -232,21 +221,6 @@ ops:
       - name:rusk-dean
       follows:
       - cal.1966-11-07.middle-east-south-arabia
-- add:
-    entry:
-      id: cal.1966-10-11.middle-east-south-arabia-2
-      when: Oct. 11
-      date: '1966-10-11'
-      thread: middle-east-south-arabia
-      also:
-      - britain
-      - united-nations
-      place: nyc
-      c: At the UN General Assembly, Foreign Secretary Brown states categorically that Britain will evacuate South Arabia, and says the same privately to Rusk.
-      n: '[FRUS 1964–68, XXI, doc. 82](https://history.state.gov/historicaldocuments/frus1964-68v21/d82) (para 2: "at that time"). Made public: FRUS 1964–68, XXI (2000). Names: Brown, Rusk. Check: the day of the private talk.'
-      tags:
-      - name:brown-george-a
-      - name:rusk-dean
 - add:
     entry:
       id: cal.1966-12-12.united-nations
@@ -463,7 +437,7 @@ ops:
       - soviet-union
       - britain
       place: vientiane
-      c: UK Ambassador Warner has a further long session with Soviet Ambassador Kirnassovsky, who accepts Warner's account of the Ma and Kong Le incidents and seems ready to ride out new elections, expecting Souvanna to stay non-aligned and to want Soviet support.
+      c: UK Ambassador Warner has a further long session, after an earlier talk that month, with Soviet Ambassador Kirnassovsky, who accepts Warner's account of the Ma and Kong Le incidents and seems ready to ride out new elections, expecting Souvanna to stay non-aligned and to want Soviet support.
       n: '[FRUS 1964–68, XXVIII, doc. 269](https://history.state.gov/historicaldocuments/frus1964-68v28/d269) (para 6). Made public: FRUS 1964–68, XXVIII (1998). Names: Warner, Kirnassovsky, Kong Le, Ma, Souvanna Phouma.'
       tags:
       - name:warner-frederick-a
@@ -538,7 +512,7 @@ ops:
       - name:tai-keoluangkhot
       - name:sisouk-na-champassak
       - name:inpeng
-      - name:outhong-souvannavone
+      - name:outhong-souvannavong
       - name:sisounang-sisaleumsak
       - name:ouane-rattikone
       - name:kouprasith-abhay
@@ -652,50 +626,16 @@ ops:
       - cal.1966-11-18.cuba
 - add:
     entry:
-      id: cal.1966-10.vietnam-diplomacy-2
-      when: Oct., late
-      date: 1966-10
-      at: before 1966-10-21
-      thread: vietnam-diplomacy
-      also:
-      - vietnam-hanoi
-      place: hanoi
-      c: Hanoi. Sweden's Ambassador Petri talks with Foreign Minister Nguyễn Duy Trinh, who names two conditions for negotiation, says "We know what we will have to do", calls the FNL "the most valid" voice of the South, and speaks of conditions there moving toward reunification.
-      n: '[FRUS 1964–68, IV, doc. 314](https://history.state.gov/historicaldocuments/frus1964-68v04/d314) (para 2, "Points for Clarification"). Made public: FRUS 1964–68, IV (1998). Names: Petri, Nguyễn Duy Trinh. Check: the days.'
-      tags:
-      - name:petri-lennart
-      - name:nguyen-duy-trinh
-- add:
-    entry:
-      id: cal.1966-11-11.vietnam-diplomacy-14
-      when: Nov. 11
-      date: '1966-11-11'
-      time_range:
-      - 1966-11-11T17:00Z
-      - 1966-11-11T20:00Z
-      thread: vietnam-diplomacy
-      place: washington
-      c: At lunch Foreign Minister Nilsson, with Bergstrom, gives Rusk an account of Swedish contacts in Warsaw with North Vietnamese, one raising that no military action take place in the demilitarized zone, and of Petri's talks with Trinh.
-      n: '[FRUS 1964–68, IV, doc. 314](https://history.state.gov/historicaldocuments/frus1964-68v04/d314) (paras 1–2). Made public: FRUS 1964–68, IV (1998). Names: Nilsson, Bergstrom, Rusk, Petri, Nguyễn Duy Trinh. Check: the day of the Warsaw contacts.'
-      tags:
-      - name:nilsson-torsten
-      - name:bergstrom
-      - name:rusk-dean
-      - name:petri-lennart
-      - name:nguyen-duy-trinh
-      follows:
-      - cal.1966-10.vietnam-diplomacy-2
-- add:
-    entry:
       id: cal.1966-11-17.vietnam-diplomacy-3
       when: Nov. 17
       date: '1966-11-17'
       thread: vietnam-diplomacy
       also:
       - vietnam-hanoi
+      - sweden
       place: nyc
-      c: 'New York. Unger gives Nilsson Rusk''s thanks, the U.S. analysis and questions for Petri to put to Trinh as Sweden''s own: what Hanoi would do if bombing stops; what the FNL''s standing means; whether elections would decide reunification; whether the demilitarized-zone point means the Geneva Accords with the ICC. If Hanoi asks what Washington knows, Petri may offer to inform it. No significant
-        dialogue yet; the U.S. would welcome one.'
+      c: 'New York. Unger gives Nilsson Rusk''s thanks, the U.S. analysis and questions for Petri to put to Trinh as Sweden''s own: what Hanoi would do if bombing stops; what the FNL''s standing means; whether elections would decide reunification; whether the demilitarized-zone point means the Geneva Accords with the ICC. Of Rusk''s letter: if Hanoi asks what Washington knows, Petri to ask whether it
+        wishes Sweden to inform it. No significant dialogue yet; the U.S. would welcome one.'
       n: '[FRUS 1964–68, IV, doc. 314](https://history.state.gov/historicaldocuments/frus1964-68v04/d314) (para 2: with Bergstrom, Oberg and Ambassador de Besche; reported Nov. 19). Made public: FRUS 1964–68, IV (1998). Names: Unger, Nilsson, Petri, Nguyễn Duy Trinh, Rusk.'
       tags:
       - name:unger-leonard
@@ -704,7 +644,7 @@ ops:
       - name:nguyen-duy-trinh
       - name:rusk-dean
       follows:
-      - cal.1966-11-11.vietnam-diplomacy-14
+      - cal.1966-11-11.vietnam-diplomacy-2
 - add:
     entry:
       id: cal.1966-11-17.vietnam-diplomacy-4
@@ -714,16 +654,18 @@ ops:
       place: nyc
       c: 'Unger and the Swedes: Petri may not prove the intermediary and Hanoi might go direct; he returns when unsuspected, early December likely, reporting through Parsons. Responses to a bombing halt: less infiltration, fighting or terror, some withdrawal; beyond that, perhaps mutual example, with face for Hanoi. A zone arrangement needs detection of violations. NLF contacts go on, silent on this;
         signs of NLF peace talk or splits wanted; absolute secrecy, none to Sweden''s UN mission.'
-      n: '[FRUS 1964–68, IV, doc. 314](https://history.state.gov/historicaldocuments/frus1964-68v04/d314) (paras 3–9; code word "Aspen"). Made public: FRUS 1964–68, IV (1998). Names: Unger, Petri, Nilsson, Parsons, Rusk, Oberg, de Besche. To check: Greene to Unger, Nov. 12, Central Files, POL 27–14 VIET/ASPEN (cited by FRUS 1964–68, IV, doc. 314 n.3).'
+      n: '[FRUS 1964–68, IV, doc. 314](https://history.state.gov/historicaldocuments/frus1964-68v04/d314) (paras 3–9; code word "Aspen"). Made public: FRUS 1964–68, IV (1998). Names: Unger, Petri, Nilsson, Parsons, Rusk, Oberg, de Besche.'
       tags:
       - name:unger-leonard
       - name:petri-lennart
       - name:nilsson-torsten
       - name:parsons-j-graham
       - name:rusk-dean
-      - name:oberg
+      - name:j-c-s-oberg
       - name:hubert-de-besche
       part_of: cal.1966-11-17.vietnam-diplomacy-3
+      also:
+      - sweden
 - add:
     entry:
       id: cal.1966-11-29.vietnam-diplomacy
@@ -738,6 +680,8 @@ ops:
       - name:nguyen-duy-trinh
       follows:
       - cal.1966-11-17.vietnam-diplomacy-3
+      also:
+      - sweden
 - add:
     entry:
       id: cal.1967-01.vietnam-diplomacy-2
@@ -752,6 +696,8 @@ ops:
       - name:petri-lennart
       follows:
       - cal.1966-11-29.vietnam-diplomacy
+      also:
+      - sweden
 - add:
     entry:
       id: cal.1966-11-19.afghanistan
@@ -805,7 +751,6 @@ ops:
       thread: japan-and-korea-korean-troops
       also:
       - vietnam-barrier
-      - korea
       place: washington
       c: 'State and Defense to Brown, eyes only: a barrier south of the DMZ, construction from mid-February to late May 1967, its western part needing a nine-battalion division, about 16,500 men. Pursue with Pak a volunteer anti-infiltration division of veterans, in Vietnam by April 1, 1967, committed by Jan. 1; publicly, to "help prevent infiltration". Korean elections may bar regulars, not perhaps
         volunteers. Extra pay, morale and the 600,000 ceiling are risks.'
@@ -839,7 +784,6 @@ ops:
       thread: japan-and-korea-korean-troops
       also:
       - vietnam-asian-trip
-      - korea
       place: seoul
       c: Seoul. Johnson tells Pak he asks no ally in Vietnam for more troops, but to think what they could do, the question to be taken up after both countries' elections; Pak expects a rough time from the opposition and, on Johnson's suggestion, agrees reservists might be called up for combat there, after elections. Pak also says a division of veterans could easily be reactivated.
       n: '[FRUS 1964–68, XXIX, pt. 1, doc. 101](https://history.state.gov/historicaldocuments/frus1964-68v29p1/d101) (Brown, Nov. 22, paras 5–6). [FRUS 1964–68, XXIX, pt. 1, doc. 100](https://history.state.gov/historicaldocuments/frus1964-68v29p1/d100) (the veterans). Made public: FRUS 1964–68, XXIX, pt. 1 (2000). Names: Johnson, Park. Check: the day of each point.'
@@ -854,8 +798,6 @@ ops:
       when: Nov. 10
       date: '1966-11-10'
       thread: japan-and-korea-korean-troops
-      also:
-      - korea
       place: seoul
       c: Pak, at an informal press conference, says Korea will send no more combat troops to Vietnam; the assurance is welcomed by all parties and sections of opinion.
       n: '[FRUS 1964–68, XXIX, pt. 1, doc. 101](https://history.state.gov/historicaldocuments/frus1964-68v29p1/d101) (para 1 and n.3). Made public: FRUS 1964–68, XXIX, pt. 1 (2000). To check: telegram 2589 from Seoul, Nov. 13 (cited by FRUS 1964–68, XXIX, pt. 1, doc. 101 n.3). Names: Park.'
@@ -867,8 +809,6 @@ ops:
       when: Nov. 14
       date: '1966-11-14'
       thread: japan-and-korea-korean-troops
-      also:
-      - korea
       place: seoul
       c: 'Brown from Seoul: the political trouble over more troops is compounded by more incidents along the DMZ, greatly lessening any chance of more Korean troops.'
       n: '[FRUS 1964–68, XXIX, pt. 1, doc. 101](https://history.state.gov/historicaldocuments/frus1964-68v29p1/d101) (n.4, telegram 2613). Made public: FRUS 1964–68, XXIX, pt. 1 (2000). Names: Brown.'
@@ -881,8 +821,6 @@ ops:
       date: '1966-11-22'
       time: 1966-11-22T03:15Z
       thread: japan-and-korea-korean-troops
-      also:
-      - korea
       place: seoul
       c: 'Brown, Bonesteel concurring: no volunteer division without public knowledge, volunteers being combat troops to Koreans, who already see combat in the rear-guard units now considered; all opinion opposes, Pak has given public assurance, opposition leaders talk of withdrawal, and he faces a May election. A request now would get a flat no, seem unfriendly and prejudice later chances; a commitment
         before the vote would be worthless.'
@@ -916,9 +854,9 @@ ops:
       date: '1966-11-22'
       thread: japan-and-korea-korean-troops
       place: seoul
-      c: 'Brown: at U.S. urging the Korean government has turned to non-combat aid, a larger role now only nonmilitary; more combat troops after the election are beyond possibility. Jorden, sending Brown''s views to Rostow undated, agrees: none of our friends has nearly as good a record, do not push too hard; more would not be unreasonable of Australians, New Zealanders, Filipinos, Thai, Malaysians
-        or "staunch" Europeans.'
-      n: '[FRUS 1964–68, XXIX, pt. 1, doc. 101](https://history.state.gov/historicaldocuments/frus1964-68v29p1/d101) (nn.1, 6, telegram 2760). Made public: FRUS 1964–68, XXIX, pt. 1 (2000). Names: Brown, Jorden, Rostow. Check: the date of Jorden''s memorandum.'
+      c: 'Brown: at U.S. urging the Korean government has turned to non-combat aid, a larger role now only nonmilitary; it is "now beyond the realm of possibility" that this could, after the election, help get further troops. Jorden, sending Brown''s views to Rostow undated, agrees: none of our friends has nearly as good a record, do not push too hard; more would not be unreasonable of Australians,
+        New Zealanders, Filipinos, Thai, Malaysians or "staunch" Europeans.'
+      n: '[FRUS 1964–68, XXIX, pt. 1, doc. 101](https://history.state.gov/historicaldocuments/frus1964-68v29p1/d101) (nn.1, 6, telegram 2760). Made public: FRUS 1964–68, XXIX, pt. 1 (2000). Names: Brown, Jorden, Rostow. Check: the date of Jorden''s memorandum. Check: "now" may be a misprint for "not".'
       tags:
       - name:brown-winthrop-g
       - name:jorden-william-j
@@ -947,6 +885,8 @@ ops:
       - name:rostow-eugene
       - name:solomon-anthony-m
       - name:rusk-dean
+      follows:
+      - cal.1966-11-16.trade
 - add:
     entry:
       id: cal.1966-11-21.trade-2
@@ -1173,7 +1113,8 @@ ops:
       c: El-Farra again ties the U.S. position in the Council to domestic politics; the Embassy, which raised it with Jordan's Foreign Minister, is told to hope instructions were sent him.
       n: '[FRUS 1964–68, XVIII, doc. 342](https://history.state.gov/historicaldocuments/frus1964-68v18/d342) (para 3). Made public: FRUS 1964–68, XVIII (2000). Names: El-Farra.'
       tags:
-      - name:el-farra
+      - name:farra-mohammed-hussein-el
+      - ok:name-untagged
 - add:
     entry:
       id: cal.1966-11-22.middle-east-samu
@@ -1187,7 +1128,8 @@ ops:
       n: '[FRUS 1964–68, XVIII, doc. 342](https://history.state.gov/historicaldocuments/frus1964-68v18/d342) (n.6, telegram 1217). Made public: FRUS 1964–68, XVIII (2000). Names: Tell, El-Farra.'
       tags:
       - name:tell-wasfi
-      - name:el-farra
+      - name:farra-mohammed-hussein-el
+      - ok:name-untagged
       follows:
       - cal.1966-11-21.middle-east-samu-2
 - add:
@@ -1233,7 +1175,7 @@ ops:
       thread: thailand
       place: bangkok
       c: 'Martin: never for U.S. helicopters or troops in the Thai insurgency; wants Thai capability to do the job and quietly carry help in Laos, Project 22 ranked with internal security. Much "expansion" is conversion within the ceiling, airlift essential; the $37 million operating cost was known, then $42 million. Intervening under Plan 8 would be a wholly unnecessary tragedy.'
-      n: '[FRUS 1964–68, XXVII, doc. 337](https://history.state.gov/historicaldocuments/frus1964-68v27/d337) (paras 6, 9–10). Made public: FRUS 1964–68, XXVII (2000). Names: Martin. Check: the day of the Council''s recommendation.'
+      n: '[FRUS 1964–68, XXVII, doc. 337](https://history.state.gov/historicaldocuments/frus1964-68v27/d337) (paras 6, 9–10). Made public: FRUS 1964–68, XXVII (2000). Names: Martin.'
       tags:
       - name:martin-graham-a
       part_of: cal.1966-11-21.thailand
@@ -1291,33 +1233,6 @@ ops:
       - ok:fields-place
 - add:
     entry:
-      id: cal.1966-11.united-nations-2
-      when: Nov., early
-      date: 1966-11
-      at: before 1966-11-11
-      thread: united-nations
-      also:
-      - canada
-      - china
-      place: ottawa
-      c: 'Canada decides on a drastic new initiative on Chinese representation: one China and one Taiwan, Peking seated in the Security Council.'
-      n: '[FRUS 1964–68, XXX, doc. 212](https://history.state.gov/historicaldocuments/frus1964-68v30/d212) (paras 2, 4). Made public: FRUS 1964–68, XXX (1998). Check: the day and place.'
-- add:
-    entry:
-      id: cal.1966-11-08.united-nations-3
-      when: Nov. 8
-      date: '1966-11-08'
-      thread: united-nations
-      also:
-      - taiwan
-      place: washington
-      c: Katzenbach reviews the Canadian threat with Ambassador Chow and says the U.S. must back a study committee resolution that does not prejudge the outcome.
-      n: '[FRUS 1964–68, XXX, doc. 212](https://history.state.gov/historicaldocuments/frus1964-68v30/d212) (para 2, "the Under Secretary"). Made public: FRUS 1964–68, XXX (1998). Names: Katzenbach, Chow. Check: that the Under Secretary is Katzenbach.'
-      tags:
-      - name:katzenbach-nicholas
-      - name:chow-shu-kai
-- add:
-    entry:
       id: cal.1966-11-16.united-nations
       when: Nov. 16
       date: '1966-11-16'
@@ -1331,20 +1246,6 @@ ops:
       n: '[FRUS 1964–68, XXX, doc. 212](https://history.state.gov/historicaldocuments/frus1964-68v30/d212) (n.3). Made public: FRUS 1964–68, XXX (1998). Names: Chiang.'
       tags:
       - name:chiang-kai-shek
-- add:
-    entry:
-      id: cal.1966-11-16.united-nations-2
-      when: Nov. 16
-      date: '1966-11-16'
-      thread: united-nations
-      also:
-      - taiwan
-      place: washington
-      c: Rusk explains the study committee tactic to Foreign Minister Wei, who says Taipei, though publicly opposing, is prepared "to cooperate" with a committee that does not prejudge the outcome.
-      n: '[FRUS 1964–68, XXX, doc. 212](https://history.state.gov/historicaldocuments/frus1964-68v30/d212) (para 2; doc. 211 para 4: "last Wednesday"). [FRUS 1964–68, XXX, doc. 211](https://history.state.gov/historicaldocuments/frus1964-68v30/d211). Made public: FRUS 1964–68, XXX (1998). Names: Rusk, Wei. Check: the place.'
-      tags:
-      - name:rusk-dean
-      - name:wei-tao-ming
 - add:
     entry:
       id: cal.1966-11-20.united-nations
@@ -1376,13 +1277,15 @@ ops:
       - china
       - italy
       place: nyc
-      c: Italy and co-sponsors (Belgium, Chile, Brazil, Bolivia, Trinidad and Tobago, maybe more) file A/L.500 for a study committee without prejudging the solution; Goldberg speaks in the Assembly, cut back to spare Taipei, announcing U.S. support, and sees Wei to hold Taipei firm.
-      n: '[FRUS 1964–68, XXX, doc. 211](https://history.state.gov/historicaldocuments/frus1964-68v30/d211) (paras 2, 4–5 and n.2). Made public: FRUS 1964–68, XXX (1998). Names: Goldberg, Wei. Check: that Goldberg saw Wei as planned.'
+      c: Italy and co-sponsors (Belgium, Chile, Brazil, Bolivia, Trinidad and Tobago, maybe more) file A/L.500 for a study committee without prejudging the solution; Goldberg speaks in the Assembly, cut back to spare Taipei, announcing U.S. support, and sees Wei to hold Taipei firm; Rusk had sent Jacobsen the speech's text late the evening before, he and Goldberg having cut it back.
+      n: '[FRUS 1964–68, XXX, doc. 211](https://history.state.gov/historicaldocuments/frus1964-68v30/d211) (paras 2, 4–5 and n.2). Made public: FRUS 1964–68, XXX (1998). Names: Goldberg, Wei, Rusk, Jacobsen. Check: that Goldberg saw Wei as planned.'
       tags:
       - name:goldberg-arthur-j
       - name:wei-tao-ming
+      - name:rusk-dean
+      - name:jacobsen-jake
       follows:
-      - cal.1966-11-16.united-nations-2
+      - cal.1966-11-15.china-2
 - add:
     entry:
       id: cal.1966-11-21.united-nations-2
@@ -1837,7 +1740,7 @@ ops:
       part_of: cal.1966-11-22.middle-east-samu-4
 - add:
     entry:
-      id: cal.1966-11.bahrain
+      id: cal.1966-11.middle-east-gulf
       when: Nov., mid
       date: 1966-11
       at: before 1966-11-11
@@ -1846,10 +1749,10 @@ ops:
       c: Shaikh Khalifah ibn Salman al-Khalifah, Bahrain's Director of Finance and the Ruler's brother, visits the U.S. privately, sponsored by CALTEX.
       n: '[FRUS 1964–68, XXI, doc. 83](https://history.state.gov/historicaldocuments/frus1964-68v21/d83) (para 1). Made public: FRUS 1964–68, XXI (2000). Names: Khalifah. Check: the days and places.'
       tags:
-      - name:khalifah-ibn-salman-al-khalifah
+      - name:al-khalifa-khalifa-ibn-salman
 - add:
     entry:
-      id: cal.1966-11-17.bahrain
+      id: cal.1966-11-17.middle-east-gulf
       when: Nov. 17
       date: '1966-11-17'
       thread: middle-east-gulf
@@ -1859,14 +1762,14 @@ ops:
       c: 'Khalifah, with Mahmud Allawi, tells Hare Bahrain fears the UAR will take South Arabia after 1968 and menace the Gulf; it wants Britain to stay and fears a sudden departure, then hopes the U.S. takes some responsibility and more interest; the Saudis, building their own defense, cannot be counted on. He leaves a paper. Allawi: the American mission''s hospitals may close; help asked.'
       n: '[FRUS 1964–68, XXI, doc. 83](https://history.state.gov/historicaldocuments/frus1964-68v21/d83) (airgram CA-3933 of Nov. 22). Made public: FRUS 1964–68, XXI (2000). Names: Khalifah, Allawi, Hare.'
       tags:
-      - name:khalifah-ibn-salman-al-khalifah
+      - name:al-khalifa-khalifa-ibn-salman
       - name:mahmud-allawi
       - name:hare-raymond-a
       follows:
-      - cal.1966-11.bahrain
+      - cal.1966-11.middle-east-gulf
 - add:
     entry:
-      id: cal.1966-11-17.bahrain-2
+      id: cal.1966-11-17.middle-east-gulf-2
       when: Nov. 17
       date: '1966-11-17'
       thread: middle-east-gulf
@@ -1876,11 +1779,11 @@ ops:
       n: '[FRUS 1964–68, XXI, doc. 83](https://history.state.gov/historicaldocuments/frus1964-68v21/d83) (para 3). Made public: FRUS 1964–68, XXI (2000). Names: Hare, Khalifah.'
       tags:
       - name:hare-raymond-a
-      - name:khalifah-ibn-salman-al-khalifah
-      part_of: cal.1966-11-17.bahrain
+      - name:al-khalifa-khalifa-ibn-salman
+      part_of: cal.1966-11-17.middle-east-gulf
 - add:
     entry:
-      id: cal.1966-11-22.bahrain
+      id: cal.1966-11-22.middle-east-gulf
       when: Nov. 22
       date: '1966-11-22'
       time: 1966-11-22T21:37Z
@@ -1893,10 +1796,10 @@ ops:
       tags:
       - name:rusk-dean
       follows:
-      - cal.1966-11-17.bahrain
+      - cal.1966-11-17.middle-east-gulf
 - add:
     entry:
-      id: cal.1967-03-03.bahrain
+      id: cal.1967-03-03.middle-east-gulf
       when: Mar. 3, 1967
       date: '1967-03-03'
       thread: middle-east-gulf
@@ -1904,9 +1807,9 @@ ops:
       c: 'Informal reply to Khalifah''s paper: the U.S. backs Britain''s position in the Gulf as the best framework, and Bahrain''s cooperation with its neighbors matters.'
       n: '[FRUS 1964–68, XXI, doc. 83](https://history.state.gov/historicaldocuments/frus1964-68v21/d83) (n.3, circular airgram CA-6646 to Dhahran). Made public: FRUS 1964–68, XXI (2000). Names: Khalifah.'
       tags:
-      - name:khalifah-ibn-salman-al-khalifah
+      - name:al-khalifa-khalifa-ibn-salman
       follows:
-      - cal.1966-11-17.bahrain
+      - cal.1966-11-17.middle-east-gulf
 - add:
     entry:
       id: cal.1966-11-09.morocco
@@ -2241,6 +2144,53 @@ ops:
       - name:rusk-dean
       - name:chiang-kai-shek
       part_of: cal.1966-11-21.united-nations-4
+- add:
+    entry:
+      id: cal.1966-11-15.middle-east-south-arabia
+      when: Nov. 15
+      date: '1966-11-15'
+      thread: middle-east-south-arabia
+      place: washington
+      c: State sends out an outline of some of its current views on South Arabia.
+      n: '[FRUS 1964–68, XXI, doc. 82](https://history.state.gov/historicaldocuments/frus1964-68v21/d82) (para 1 and n.3, Deptel 85204; its content not given). Made public: FRUS 1964–68, XXI (2000). To check: telegram 85204, Nov. 15, 1966 (cited by FRUS 1964–68, XXI, doc. 82 n.3).'
+- add:
+    entry:
+      id: cal.1966-11-16.middle-east-yemen
+      when: Nov. 16
+      date: '1966-11-16'
+      thread: middle-east-yemen
+      also:
+      - saudi-arabia
+      place: jidda
+      c: The Embassy at Jidda reports to State on the Yemen, a report State answers from in its suggestion to Kuwait.
+      n: '[FRUS 1964–68, XXI, doc. 417](https://history.state.gov/historicaldocuments/frus1964-68v21/d417) (heading and n.3, telegram 1871; its content not given). Made public: FRUS 1964–68, XXI (2000). To check: telegram 1871 from Jidda, Nov. 16 (cited by FRUS 1964–68, XXI, doc. 417 n.3).'
+- add:
+    entry:
+      id: cal.1966-11-12.vietnam-diplomacy
+      when: Nov. 12
+      date: '1966-11-12'
+      thread: vietnam-diplomacy
+      also:
+      - sweden
+      place: washington
+      c: Fred Greene of State's intelligence bureau sends Unger a memorandum, apparently the analysis of Hanoi's positions in the Swedish account.
+      n: '[FRUS 1964–68, IV, doc. 314](https://history.state.gov/historicaldocuments/frus1964-68v04/d314) (para 1 and n.3). Made public: FRUS 1964–68, IV (1998). To check: Greene to Unger, Nov. 12, Central Files, POL 27–14 VIET/ASPEN (cited by FRUS 1964–68, IV, doc. 314 n.3). Names: Greene, Unger. Check: that it is the analysis.'
+      tags:
+      - name:greene-fred
+      - name:unger-leonard
+- add:
+    entry:
+      id: cal.1966-11-16.trade
+      when: Nov. 16
+      date: '1966-11-16'
+      thread: trade
+      place: washington
+      c: J. David Stoner of State's legal office asks the Executive Secretariat that Eugene Rostow grant authority to negotiate and sign an extension of the cotton textile arrangement, before Rusk's memorandum to Johnson goes forward.
+      n: '[FRUS 1964–68, IX, doc. 336](https://history.state.gov/historicaldocuments/frus1964-68v09/d336) (n.1). Made public: FRUS 1964–68, IX (1997). Names: Stoner, Rostow, Rusk, Johnson.'
+      tags:
+      - name:rostow-eugene
+      - name:rusk-dean
+      - name:johnson-lyndon-b
 - add-words:
     id: cal.1966-10-15.foreign-aid
     after: end
@@ -2265,3 +2215,34 @@ ops:
 - primary:
     id: cal.1966-06-24.laos
     text: '[FRUS 1964–68, XXVIII, doc. 269](https://history.state.gov/historicaldocuments/frus1964-68v28/d269) (Sullivan''s account of Nov. 18)'
+- add-words:
+    id: cal.1966-10-11.middle-east-south-arabia
+    after: end
+    words: 'Rusk hears the same from the British privately about then. Check: the day of the private talk.'
+    text: '[FRUS 1964–68, XXI, doc. 82](https://history.state.gov/historicaldocuments/frus1964-68v21/d82) (para 2: "at that time")'
+- add-words:
+    id: cal.1966-11-15.middle-east-yemen
+    after: end
+    words: 'Al-Khouli: the only issue left in the Kuwaiti mediation is when the Hamid ad-Dins leave Yemen; Cairo offered their removal when its troops are half out, the Saudis want it when those are down to 3,000, which Cairo refuses as too few to control the military situation.'
+    text: '[FRUS 1964–68, XXI, doc. 417](https://history.state.gov/historicaldocuments/frus1964-68v21/d417) (n.4)'
+- primary:
+    id: cal.1966-11-11.vietnam-diplomacy-2
+    text: '[FRUS 1964–68, IV, doc. 314](https://history.state.gov/historicaldocuments/frus1964-68v04/d314) (paras 1–2, State''s account of Nov. 19)'
+- add-words:
+    id: cal.1966-11-11.vietnam-diplomacy-3
+    after: end
+    words: Petri's visit to Hanoi was in late October, by State's account of Nov. 19.
+    text: '[FRUS 1964–68, IV, doc. 314](https://history.state.gov/historicaldocuments/frus1964-68v04/d314) (para 1)'
+- add-words:
+    id: cal.1966-11-15.china-2
+    after: end
+    words: 'Rusk, Nov. 21, has Wei say that Taipei, though publicly opposing, is prepared "to cooperate" with a study committee that does not prejudge the outcome. Check: Rusk dates Wei''s word "last Wednesday" (Nov. 16).'
+    text: '[FRUS 1964–68, XXX, doc. 211](https://history.state.gov/historicaldocuments/frus1964-68v30/d211) (para 4); [FRUS 1964–68, XXX, doc. 212](https://history.state.gov/historicaldocuments/frus1964-68v30/d212) (para 2)'
+- add-words:
+    id: cal.1966-11-08.united-nations-2
+    after: end
+    words: By Rusk's account of Nov. 21, Katzenbach reviews the whole situation and says the U.S. has had to back a study committee resolution that does not prejudge the outcome.
+    text: '[FRUS 1964–68, XXX, doc. 212](https://history.state.gov/historicaldocuments/frus1964-68v30/d212) (para 2, "The Under Secretary")'
+- primary:
+    id: cal.1966-11-05.canada
+    text: '[FRUS 1964–68, XXX, doc. 212](https://history.state.gov/historicaldocuments/frus1964-68v30/d212) (paras 2, 4; Rusk''s account of Nov. 21)'

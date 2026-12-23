@@ -4331,3 +4331,15 @@ Registered in sources/witnesses/ (from frus-1966-09-4).
 
 ### Sources not reached
 - The reporting Rostow answers on Sept. 16, of the Philippine aid as a "pay off" (cal.1966-09-16.philippines-3), and the reports of the Marcos talks Johnson disliked: the papers of Sept. 16.
+
+## FRUS documents of Sept. 20-25, 1966 (frus-1966-09-5, Dec. 23, 2026)
+
+### Records cited by FRUS and not read
+Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the entry's "To check:".
+
+### Sources not reached
+- FRUS XV, doc. 174 n.4: McGhee's notes of the Americans' remarks to Erhard, not found.
+- FRUS XXXII, doc. 356: the Haitian memorandum, note and attachments, not found.
+
+### Days, places and names to find
+- The day of the Soviet speech in the Assembly of September 1966 (XV, doc. 174 n.3); the day of Adenauer's 1961 briefing; the Soviet item of 1962 on Korea (XXIX, doc. 91).
