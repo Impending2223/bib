@@ -119,6 +119,8 @@ def msetup(arm, lst):
         sha = json.load(f)["commit"]
     t = mtree(arm, lst)
     tree(t, sha)
+    shutil.copy(os.path.join(TRIAL, "bib.new"), os.path.join(t, "bib"))  # five commands at once (README, "Changes", 7)
+    run("git", "update-index", "--skip-worktree", "bib", cwd=t)
     print(run("./bib", "readers", "merge", s, "--dir", DIRS[arm], cwd=t))
     pats = ["`inbox/%s-%s-%s.yaml`" % (DAY, s, w) for w in (("sonnet", "haiku") if arm == "a" else ("sonnet",))]
     readers = "the first is the Sonnet reader's, the second the Haiku reader's." if arm == "a" else "the Sonnet reader's, the source's only reader."
