@@ -3772,3 +3772,9 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - The Staebler-Croach written report on Dimona (XVII, doc. 53 n.1): not found.
 - Rostow to Kennedy, May 26 (I, pp. 157-158): not read; its words are given from V, doc. 78.
 - Whether the May 24 talk on China (XXII, doc. 28) is the private talk of cal.1961-05.china (cal.1961-05-24.united-nations, `perhaps`).
+
+## *Cankao xiaoxi*, Feb. 16 and 17, 1960 (patch `2026-12-23-ckxx-1960-02-16-sonnet`; merger's copy, Dec. 23, 2026)
+
+- Feb. 17, 3: a garbled fragment on melanin and cancer cells is run into the item on the U.S. Embassy at Havana and the *New York Times*; no date or source can be read from it: the Feb. 17 printed issue.
+- Feb. 16, 4: the British scientist Margerison's article on China's atomic program (`cal.1960-02-13.china-nuclear-2`): the London paper of about Feb. 13.
+- Feb. 17, 1: Nehru's letter of Feb. 5 and the note of Feb. 12 (`cal.1960-02-05.china-leadership`): the Indian White Paper.
