@@ -2823,3 +2823,21 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - The talk of Harriman and Pushkin, Geneva, Oct. 9: FRUS 1961-63, XXIV; `cal.1961-10-06.laos-4`.
 - Who Lancaster of ARA/EST is, taken as the roster's Bruce M. Lancaster: the Department's Biographic Register; `cal.1961-10-06.latin-america`.
 - The first day of Chomón's embassy in Moscow and of Núñez Jiménez's loss of industries: `cal.1961-10-06.cuba-6`, `cal.1961-10-06.cuba-7`.
+
+## FRUS Jan. 9-13, 1964 (frus-1964-01-2, both readers, merged Dec. 23, 2026)
+
+### Sources not reached
+- The memorandum of conversation with Robinson, Ottawa, Jan. 4, 1964 (XII, doc. 314 n.3: not found): Canada's Department of External Affairs records; `cal.1964-01-09.canada`.
+- The paper of questions Lodge read to Minh: Lodge II Papers, Box 123, Massachusetts Historical Society; `cal.1964-01-10.vietnam-saigon`.
+- Rabat telegram 947 (not found): RG 59; `cal.1964-01-13.africa-algeria-morocco`.
+- Rostow's memoranda of Nov. 28, 1962, and Nov. 1, 1963, told only as I, doc. 9 gives them: NSF and Policy Planning files; `cal.1964-01-10.vietnam`.
+- The recordings F64.04 and F64.05, not heard (Miller Center, LBJ Library): `cal.1964-01-09.indonesia-2`, `cal.1964-01-10.robert-kennedy`, `cal.1964-01-10.indonesia`, `cal.1964-01-10.latin-america-panama-7`, `cal.1964-01-13.latin-america-panama-10`.
+
+### Documents to read
+- McCone's account of the White House meeting of Jan. 14 (FRUS 1964-68, XXVI, doc. 15): `cal.1964-01-14.robert-kennedy`.
+- Mann's telegram CINCSO 110840Z (XXXI, doc. 372): `cal.1964-01-11.latin-america-panama-2`; and what record there is of Mann's talk with Chiari the night of Jan. 10: `cal.1964-01-10.latin-america-panama-8`.
+- Lodge's 11 points of Jan. 1 (I, doc. 8 n.14): `cal.1964-01-01.vietnam-saigon-3`.
+
+### Names
+- Given names the documents do not give: Terruzzi, Chernev, Fleming, Quang, Lâm, Dao, Krause, York, Bogart (rows of those keys).
+- Which John Richardson was to visit Macapagal (XXVI, doc. 11 n.2): `cal.1964-01-09.indonesia-2`.
