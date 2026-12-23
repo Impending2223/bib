@@ -4099,6 +4099,19 @@ entries:
     c: 'The Élysée: de Gaulle''s toast to Soglo: the African and Malagasy states, sovereign from June to Nov. 1960 after the 1958 vote, are free of civil and foreign war, in their own organization, aided by France; the Guinean leader, who took the opposite road, now wishes, it seems, to find France again; support for Dahomey''s national effort.'
     n: '[[w.gaulle-discours-et-messages-5]], Nov. 21, 1967, toast to Soglo, and 1967 n.91–93. The order: after [[cal.1967-11-21.france]], the arrival and the reception that day. Names: Soglo, de Gaulle, Touré.'
     tags: [name:christophe-soglo, name:de-gaulle-charles, name:sekou-toure]
+  - id: cal.1967-11-21.elections-1968-nixon
+    when: Nov. 21
+    date: '1967-11-21'
+    place: washington
+    thread: elections-1968-nixon
+    also: [trade, congress]
+    c: 'Nixon to a breakfast of the House Republican Conference, a half hour without notes: encourage trade with the Soviet Union and Eastern Europe, though they use it as a weapon; "build our end of the bridge"; no long-term credits or strategic goods to any nation, the Soviet Union included, that aids North Vietnam.'
+    n: '[[w.buchanan-greatest-comeback]], 148. Names: Nixon.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Buchanan (2014): Nixon "had left the door open to trade with the Soviets and the East bloc" in nonstrategic goods on short credits, "while a hundred caskets and body bags were coming home from Vietnam every week from a war that could not continue without Soviet arms and equipment." ([[w.buchanan-greatest-comeback]], 148).'
+    tags: [name:nixon-richard-m]
   - id: cal.1967-11-22.middle-east
     when: Nov. 22
     date: '1967-11-22'
@@ -5013,9 +5026,16 @@ entries:
     date: '1967-11-27'
     place: paris
     thread: france
-    also: [middle-east-six-day-war-aftermath, israel]
+    also: [middle-east-six-day-war-aftermath, israel, middle-east]
     part_of: cal.1967-11-27.france
-    c: 'De Gaulle''s press conference, the Middle East: some feared the Jews, "an elite people, sure of itself and domineering", once gathered, would turn to conquering ambition;{2} Israel since 1956 warlike and bent on enlargement; France had loosened its special ties and refused to approve its installation in part of Jerusalem; after Akaba it urged no first shot; Israel attacked, and now organizes in the lands it took an occupation that cannot go without "oppression, repression, expulsions", meeting a resistance it calls terrorism. Settlement: withdrawal, an end of belligerency, mutual recognition, UN-guaranteed borders, refugees, free navigation, international status for Jerusalem.{3}'
+    c: 'De Gaulle''s press conference, the Middle East: some feared the Jews, "an elite people, sure of itself and domineering", once gathered, would turn to conquering ambition; Israel since 1956 warlike and bent on enlargement; France had loosened its special ties and refused to approve its installation in part of Jerusalem; after Akaba it urged no first shot; Israel attacked, and now organizes in the lands it took an occupation that cannot go without "oppression, repression, expulsions", meeting a resistance it calls terrorism. Settlement: withdrawal, an end of belligerency, mutual recognition, UN-guaranteed borders, refugees, free navigation, international status for Jerusalem. France to supply Israel no more Super Mystère fighter-bombers.'
+    cuts:
+      -
+        - 169
+        - '2'
+      -
+        - 681
+        - '3'
     cut_from:
       '2': '1'
       '3': '1'
@@ -5025,7 +5045,14 @@ entries:
       rows:
         - 'w.gaulle-discours-et-messages-5 Nov. 27, 1967, press conference, and 1967 n.98–101: 2, 3'
         - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, Nov. 27, 1967: 2'
-    tags: [name:de-gaulle-charles]
+    tags: [name:de-gaulle-charles, ok:fields-place]
+    aliases: [cal.1967-11-27.france-6]
+    conflict:
+      - field: n
+        ours: '[[w.gaulle-discours-et-messages-5]], Nov. 27, 1967, press conference, and 1967 n.98–101. [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Nov. 27, 1967. Names: de Gaulle.'
+        theirs: '[[w.gaulle-discours-et-messages-5]], Nov. 27, 1967, press conference, and 1967 n.98–101; [[w.buchanan-greatest-comeback]], 153–154 (the Super Mystères). Names: de Gaulle. Check: whether the supply was stopped that day or earlier.'
+        base: '[[w.gaulle-discours-et-messages-5]], Nov. 27, 1967, press conference, and 1967 n.98–101. Names: de Gaulle.'
+        from: git merge lists/cal/196711.yaml
   - id: cal.1967-11-27.france-3
     when: Nov. 27
     date: '1967-11-27'
@@ -5326,6 +5353,29 @@ entries:
       - 1967-11-28T10:00Z
     time_band: afternoon
     time_zone: Asia/Shanghai
+  - id: cal.1967-11-28.elections-1968
+    when: Nov. 28
+    date: '1967-11-28'
+    place: new-york-city
+    thread: elections-1968
+    also: [goldwater]
+    follows:
+      - cal.1967-11-28.republican-party-2
+    c: 'Buchanan to Nixon, by memo, in alarm at reports of a Goldwater-Romney reconciliation: Burch has said Goldwater, to run for the Senate in 1968, must shed any image as a spoiler and has in mind a lunch with Romney; a bad idea, it would look as though Goldwater were begging forgiveness.{1} Burch has in mind, Buchanan writes, "a Romney-Barry lunch of understanding and friendship."{2}'
+    n: '[[w.buchanan-greatest-comeback]], 46. Made public: 2014 ([[w.buchanan-greatest-comeback]], 46). Names: Buchanan, Nixon, Goldwater, Romney, Burch.'
+    src:
+      c: 9cafa9c0
+      rows:
+        - 'w.buchanan-greatest-comeback 46: 1, 2'
+    tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:goldwater-barry-m, name:romney-george-w, name:burch-dean]
+  - id: cal.1967-11-28.republican-party-2
+    when: By Nov. 28
+    date: '1967-11-28'
+    thread: republican-party
+    also: [press-and-broadcasting, elections-1968]
+    c: Romney and Goldwater have exchanged testy letters in the *New York Times*.
+    n: '[[w.buchanan-greatest-comeback]], 46. Names: Romney, Goldwater. Check: the day.'
+    tags: [name:romney-george-w, name:goldwater-barry-m]
   - id: cal.1967-11-28.france
     when: Nov. 28
     date: '1967-11-28'
@@ -6402,3 +6452,41 @@ entries:
     c: 'Johnson''s notes on McNamara''s memorandum: "How do we get this conclusion?" where it predicts that a halt in the bombing would lead to talks; "Why believe this?" where it sees a "strong possibility" that the North would stop its military activity across the DMZ after a halt.'
     n: '[[w.herring-lbj-and-vietnam]], 59. Made public: [[w.herring-lbj-and-vietnam]] (1994). To check: Johnson''s notes on McNamara''s memorandum, NSF Country File, Vietnam, box 75, LBJ Library (cited by [[w.herring-lbj-and-vietnam]], 59 n.130). See [[cal.1967-11-01.vietnam]]. Names: Johnson, McNamara.'
     tags: [name:johnson-lyndon-b, name:mcnamara-robert-s, ok:fields-place, a:place:dmz]
+  - id: cal.1967-11.elections-1968-7
+    when: Nov.
+    date: 1967-11
+    thread: elections-1968
+    also: [conservative-movement]
+    c: Buckley endorses Nixon over Reagan.
+    n: '[[w.buchanan-greatest-comeback]], 39. Names: Buckley, Nixon, Reagan.'
+    tags: [name:buckley-william-f-jr, name:nixon-richard-m, name:reagan-ronald]
+  - id: cal.1967-11.elections-1968-8
+    when: Nov.
+    date: 1967-11
+    thread: elections-1968
+    also: [goldwater]
+    c: 'Goldwater to Nixon, "personal and confidential": before New Hampshire or shortly after Wisconsin Romney will withdraw and recommend Rockefeller; Reagan second on the ticket would give at least sixteen years of the White House, but Reagan must know what entering would do to his and the party''s chances; amazed at Wallace''s strength in the South, he fears a third-party run may take Alabama and Mississippi and siphon conservatives in Florida and the Carolinas, re-electing Johnson.'
+    n: '[[w.buchanan-greatest-comeback]], 45–46. Made public: 2014 ([[w.buchanan-greatest-comeback]], 45–46). Names: Goldwater, Nixon, Romney, Rockefeller, Reagan, Wallace, Johnson.'
+    tags: [name:goldwater-barry-m, name:nixon-richard-m, name:romney-george-w, name:rockefeller-nelson, name:reagan-ronald, name:wallace-george-c, name:johnson-lyndon-b, ok:fields-at]
+  - id: cal.1967-11.elections-1968-nixon
+    when: Nov., late
+    date: 1967-11
+    at: after 1967-11-20
+    place: new-york-city
+    thread: elections-1968-nixon
+    also: [republican-party]
+    c: 'Nixon, who has stayed from Republican events on Rockefeller''s ground, appears with his wife as surprise guest at a testimonial for Javits, Rockefeller beside him: "I think Javits should be elected in New York and Goldwater in Arizona." Javits: "I do not feel that Mr. Nixon is a candidate whom in good conscience I couldn''t support as I did not support Barry Goldwater." Novak: Nixon treated as "a leper" by the liberal hierarchy.'
+    n: '[[w.buchanan-greatest-comeback]], 145; [[w.buchanan-greatest-comeback]], plates after 120 (dated December 1967). Names: Nixon, Javits, Rockefeller, Pat Nixon, Novak, Goldwater. Check: the day; the plate''s caption gives December.'
+    tags: [name:nixon-richard-m, name:javits-jacob-k, name:rockefeller-nelson, name:nixon-pat, name:novak-robert-d, name:goldwater-barry-m]
+  - id: cal.1967-11.conservative-movement
+    when: Nov., late, the night after the Javits dinner
+    date: 1967-11
+    at: before 1967-11-21
+    place: new-york-city
+    thread: conservative-movement
+    also: [elections-1968-nixon]
+    follows:
+      - cal.1967-11.elections-1968-nixon
+    c: 'Fifty conservatives dine in New York to honor Liebman. Buchanan sends Nixon Huston''s report: no one surprised or concerned that Nixon would go to the Javits dinner. A *National Review* conservative at the table writes Buchanan that the *Times* report of Nixon''s vote for Javits was "beyond the call of the amenities," a warning against "left-zags" as the right reevaluates: "We''d like to be for him, but Jesus he makes it hard."'
+    n: '[[w.buchanan-greatest-comeback]], 145–146. Made public: 2014 ([[w.buchanan-greatest-comeback]], 145–146). Names: Liebman, Buchanan, Nixon, Huston, Javits, Buckley, McWhorter. Check: the day.'
+    tags: [name:marvin-liebman, name:buchanan-patrick-j, name:nixon-richard-m, name:huston-tom-charles, name:javits-jacob-k, name:buckley-william-f-jr, ok:fields-time, name:charlie-mcwhorter]

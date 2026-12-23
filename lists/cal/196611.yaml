@@ -456,8 +456,13 @@ entries:
     time: 1966-11-03T20:30Z
     place: washington
     thread: succession
-    c: 'News conference. Johnson announces an operation, on his doctors'' advice: a bulge at the scar of last year''s gall bladder operation to be repaired, a polyp removed from his throat. Burkley: no sign of a serious problem.'
-    n: 'The President''s News Conference of November 3, 1966, [1966 Pub. Papers 1310](https://www.govinfo.gov/content/pkg/PPP-1966-book2/pdf/PPP-1966-book2.pdf#page=684) (Nov. 3, 1966). To check: [[w.gilbert-mortal-presidency]]. See [[cal.1965-10-08.succession]]. Names: Johnson, Burkley.'
+    c: 'News conference. Johnson announces an operation, on his doctors'' advice: a bulge at the scar of last year''s gall bladder operation to be repaired, a polyp removed from his throat. Burkley: no sign of a serious problem.{1} The White House press office says Johnson, to have minor surgery, will return to the Ranch for several days and there will be no campaigning for the party.{2}'
+    n: 'The President''s News Conference of November 3, 1966, [1966 Pub. Papers 1310](https://www.govinfo.gov/content/pkg/PPP-1966-book2/pdf/PPP-1966-book2.pdf#page=684) (Nov. 3, 1966). [[w.buchanan-greatest-comeback]], 86. To check: [[w.gilbert-mortal-presidency]]. See [[cal.1965-10-08.succession]]. Names: Johnson, Burkley.'
+    src:
+      c: 5d2588e9
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/PPP-1966-book2/pdf/PPP-1966-book2.pdf#page=684: 1'
+        - 'w.buchanan-greatest-comeback 86: 2'
     tags: [name:johnson-lyndon-b, name:burkley-george-g]
   - id: cal.1966-11-03.middle-east-iran-oil
     when: Nov. 3
@@ -505,14 +510,17 @@ entries:
     place: nyc
     thread: elections-1966
     also: [vietnam-johnson-asia, republican-party]
-    c: 'Nixon''s statement on the Manila communiqué, given the press in New York: mutual withdrawal would "leave the fate of South Vietnam to the Vietcong and the South Vietnamese Army"; tying withdrawal to the level of fighting, "we have offered to surrender a decisive military advantage." Printed in full by the *New York Times*.'
-    n: '[[w.nixon-rn]], 274; [[w.white-making-of-the-president-1969]], 51 (the statement, given the *Times* by six). To check: Nixon''s statement, Nov. 3, 1966, as the *New York Times* printed it (quoted by [[w.nixon-rn]], 274). See [[cal.1966-10-24.vietnam-asian-trip]]. Names: Nixon. Check: the *Times*''s day.'
+    follows:
+      - cal.1966-11-03.elections-1968-nixon
+    c: 'Nixon''s statement on the Manila communiqué, given the press in New York: mutual withdrawal would "leave the fate of South Vietnam to the Vietcong and the South Vietnamese Army"; tying withdrawal to the level of fighting, "we have offered to surrender a decisive military advantage." Printed in full by the *New York Times*.{1} Put as direct questions: it implies that a lessening of the Communist effort will bring a like lessening of the allied one, leaving the initiative to the aggressor, and "Communist victory would most certainly be the result of ''mutual withdrawal''" if the North kept up its logistical support; Eisenhower is quoted. The *Times* runs it in full with a front-page story. On its appearance on Nov. 4 the war had 400,000 American troops and 5,700 dead.{2}'
+    n: '[[w.nixon-rn]], 274; [[w.white-making-of-the-president-1969]], 51 (the statement, given the *Times* by six); [[w.buchanan-greatest-comeback]], 84–86, 94. The order: after [[cal.1966-11-03.elections-1968-nixon]], [[w.buchanan-greatest-comeback]], 86. To check: Nixon''s statement, Nov. 3, 1966, as the *New York Times* printed it (quoted by [[w.nixon-rn]], 274). See [[cal.1966-10-24.vietnam-asian-trip]]. Names: Nixon. Check: the *Times*''s day.'
     src:
-      c: b1f1734a
+      c: 47ef0dfa
       rows:
-        - 'w.nixon-rn 274: all'
-        - 'via w.nixon-rn 274 n.text: all'
+        - 'w.nixon-rn 274: 1'
+        - 'via w.nixon-rn 274 n.text: 1'
         - 'w.white-making-of-the-president-1969 51: ?'
+        - 'w.buchanan-greatest-comeback 84–86, 94: 2'
     tags: [name:nixon-richard-m, a:place:manila, a:place:new-york-city, a:polity:rvn]
     short: Nixon's campaign and Johnson's attack
     time_range:
@@ -589,6 +597,30 @@ entries:
     n: '[[w.lich-su-khang-chien-chong-my]], IV, 243–44. See [[cal.1966-11-02.vietnam-hanoi]]. The time is the first day''s. Check: the clock, whose it is. The figures are the history''s.'
     tags: [polity:drv, polity:us, a:place:tay-ninh, a:place:duong-minh-chau, a:place:trang-bang, a:place:trang-lon, a:place:trang-dai]
     time_zone: Asia/Ho_Chi_Minh
+  - id: cal.1966-11-03.elections-1966-2
+    when: Nov. 3
+    date: '1966-11-03'
+    place: johnson-city-tn
+    thread: elections-1966
+    c: Johnson City, Tenn. Nixon gives a last boost to Howard Baker, running for the Senate.
+    n: '[[w.buchanan-greatest-comeback]], 86. Names: Nixon, Baker. Check: the day; Buchanan dates it by the statement.'
+    tags: [name:nixon-richard-m, name:baker-howard-h-jr]
+  - id: cal.1966-11-03.elections-1968-nixon
+    when: Nov. 3
+    date: '1966-11-03'
+    place: new-york-city
+    thread: elections-1968-nixon
+    also: [press-and-broadcasting, vietnam]
+    follows:
+      - cal.1966-10.elections-1968-nixon-3
+    c: New York. Woods and Buchanan finish the draft; by late afternoon reporters, Kempton among them, gather in the law library to read copies, and Safire calls Salisbury and persuades him to read the Appraisal and consider running its text.
+    n: '[[w.buchanan-greatest-comeback]], 86. Made public: 2014 ([[w.buchanan-greatest-comeback]], 86). Names: Woods, Buchanan, Kempton, Safire, Salisbury, Nixon. Check: the day.'
+    tags: [name:woods-rose-mary, name:buchanan-patrick-j, name:kempton-murray, name:safire-william, name:salisbury-harrison-e, name:nixon-richard-m]
+    time_range:
+      - 1966-11-03T17:00Z
+      - 1966-11-03T22:00Z
+    time_band: afternoon
+    time_zone: Etc/GMT+5
   - id: cal.1966-11-03.laos
     when: Nov. 3
     date: '1966-11-03'
@@ -609,10 +641,11 @@ entries:
     also: [vietnam]
     follows:
       - cal.1966-11-04.elections-1966-3
-    c: 'News conference.{1} Asked of Nixon''s statement of Nov. 3, that the Manila communiqué''s terms for withdrawal would leave South Vietnam to the Viet Cong: "I do not want to get into a debate on a foreign policy meeting in Manila with a chronic campaigner like Mr. Nixon."{2} His habit to find fault with his government "during a period of October every 2 years."{3} On the House, now 295–140: a loss of 40 or 50 seats, the average since 1890, would not stop the program.{4} Asked whether the canceled campaign trip means he will not help Democratic candidates: "when you don''t have plans, you don''t cancel plans."{5}'
-    n: 'The President''s News Conference of November 4, 1966, [1966 Pub. Papers 1316](https://www.govinfo.gov/content/pkg/PPP-1966-book2/pdf/PPP-1966-book2.pdf#page=690) (Nov. 4, 1966). [[w.johns-vietnams-second-front]], 126 (Nixon''s charge; the answer, "chronic campaigner," "October every two years"); [[w.nixon-rn]], 274–75 (the question on Nixon''s statement; the answer); [[w.white-making-of-the-president-1969]], 51 ("a chronic campaigner"); [[w.califano-triumph-and-tragedy-of]], 152 (asked of the canceled trip: "First, we don''t have any plans, so when you don''t have plans, you don''t cancel plans"; Wicker, "the credibility gap"); [[w.califano-triumph-and-tragedy-of]], 291 (beforehand to Califano: "Ol'' Nixon a little attention today"; "a chronic campaigner"; after: "That ought to put him out front!"); [[w.branch-at-canaans-edge]], 544; [[w.califano-triumph-and-tragedy-of]], 152. [[w.hess-republican-establishment]], 195–97 ("a chronic campaigner"; Nixon''s answer on time the party bought). [[w.mcpherson-political-education]], 448 (Johnson to McPherson that afternoon: "a stupid mistake"; "I probably nominated him"). The order: after [[cal.1966-11-04.elections-1966-3]], [[w.califano-triumph-and-tragedy-of]], 291 ("Before a press conference"). To check: [[w.perlstein-nixonland-2008]]; [[w.witcover-resurrection-of-richard-nixon]]; Nixon to Eisenhower, Oct. 4, 1966, and Nixon''s newspaper column, Oct. 16, 1966, Special Names Series, box 14, Eisenhower Post-Presidential Papers, Eisenhower Library; press release, Nov. 4, 1966, Press Secretary File, box D55, Ford Congressional Papers, Ford Library (cited by [[w.johns-vietnams-second-front]], 126 n.24); [*New York Times*, Nov. 5, 1966](https://timesmachine.nytimes.com/timesmachine/1966/11/05/issue.html) (cited by [[w.johns-vietnams-second-front]], 126 n.26); "Nixon Criticizes Manila Results," [*New York Times*, Nov. 4, 1966](https://timesmachine.nytimes.com/timesmachine/1966/11/04/issue.html), pele Powers, Way, p. 131 (cited by [[w.branch-at-canaans-edge]], 544); "Johnson Derides Nixon''s Criticism of Manila Stand," [*New York Times*, Nov. 5, 1966](https://timesmachine.nytimes.com/timesmachine/1966/11/05/issue.html), at 1, 10 (cited by [[w.branch-at-canaans-edge]], 544). See [[cal.1966-10-17.vietnam]]. Names: Nixon, Johnson.'
+      - cal.1966-11-04.elections-1966-6
+    c: 'News conference.{1} Asked of Nixon''s statement of Nov. 3, that the Manila communiqué''s terms for withdrawal would leave South Vietnam to the Viet Cong: "I do not want to get into a debate on a foreign policy meeting in Manila with a chronic campaigner like Mr. Nixon."{2} His habit to find fault with his government "during a period of October every 2 years."{3} On the House, now 295–140: a loss of 40 or 50 seats, the average since 1890, would not stop the program.{4} Asked whether the canceled campaign trip means he will not help Democratic candidates: "when you don''t have plans, you don''t cancel plans."{5} Johnson first attacks the press for inventing a plan to campaign; Chalmers Roberts of the *Washington Post* then asks of Nixon''s charge. Nixon, the President adds, never did recognize what was going on in office; he made a stand in California, crossed to New York, went to San Francisco hoping Goldwater would stumble, and now talks of a conference he is not well informed about. The United States would not stay, the violence ended, as "tourists" marching up and down the runway at Cam Ranh Bay; "Mr. Nixon doesn''t serve his country well" by leaving the impression, in the hope of picking up "a precinct or two."{6}'
+    n: 'The President''s News Conference of November 4, 1966, [1966 Pub. Papers 1316](https://www.govinfo.gov/content/pkg/PPP-1966-book2/pdf/PPP-1966-book2.pdf#page=690) (Nov. 4, 1966). [[w.johns-vietnams-second-front]], 126 (Nixon''s charge; the answer, "chronic campaigner," "October every two years"); [[w.nixon-rn]], 274–75 (the question on Nixon''s statement; the answer); [[w.white-making-of-the-president-1969]], 51 ("a chronic campaigner"); [[w.califano-triumph-and-tragedy-of]], 152 (asked of the canceled trip: "First, we don''t have any plans, so when you don''t have plans, you don''t cancel plans"; Wicker, "the credibility gap"); [[w.califano-triumph-and-tragedy-of]], 291 (beforehand to Califano: "Ol'' Nixon a little attention today"; "a chronic campaigner"; after: "That ought to put him out front!"); [[w.branch-at-canaans-edge]], 544; [[w.califano-triumph-and-tragedy-of]], 152; [[w.buchanan-greatest-comeback]], 86–88. [[w.hess-republican-establishment]], 195–97 ("a chronic campaigner"; Nixon''s answer on time the party bought). [[w.mcpherson-political-education]], 448 (Johnson to McPherson that afternoon: "a stupid mistake"; "I probably nominated him"). The order: after [[cal.1966-11-04.elections-1966-3]], [[w.califano-triumph-and-tragedy-of]], 291 ("Before a press conference"). The order: after [[cal.1966-11-04.elections-1966-6]], [[w.buchanan-greatest-comeback]], 81, 86-87. To check: [[w.perlstein-nixonland-2008]]; [[w.witcover-resurrection-of-richard-nixon]]; Nixon to Eisenhower, Oct. 4, 1966, and Nixon''s newspaper column, Oct. 16, 1966, Special Names Series, box 14, Eisenhower Post-Presidential Papers, Eisenhower Library; press release, Nov. 4, 1966, Press Secretary File, box D55, Ford Congressional Papers, Ford Library (cited by [[w.johns-vietnams-second-front]], 126 n.24); [*New York Times*, Nov. 5, 1966](https://timesmachine.nytimes.com/timesmachine/1966/11/05/issue.html) (cited by [[w.johns-vietnams-second-front]], 126 n.26); "Nixon Criticizes Manila Results," [*New York Times*, Nov. 4, 1966](https://timesmachine.nytimes.com/timesmachine/1966/11/04/issue.html), pele Powers, Way, p. 131 (cited by [[w.branch-at-canaans-edge]], 544); "Johnson Derides Nixon''s Criticism of Manila Stand," [*New York Times*, Nov. 5, 1966](https://timesmachine.nytimes.com/timesmachine/1966/11/05/issue.html), at 1, 10 (cited by [[w.branch-at-canaans-edge]], 544). See [[cal.1966-10-17.vietnam]]. Names: Nixon, Johnson, Roberts.'
     src:
-      c: 536b1efe
+      c: 1382597d
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1966-book2/pdf/PPP-1966-book2.pdf#page=690: 1, 2, 3, 4'
         - 'w.johns-vietnams-second-front 126: 1, 2, 3'
@@ -629,7 +662,8 @@ entries:
         - 'via x.1966-11-04.nixon-criticizes-manila-results-nyt-nov: 1, 2, 3'
         - 'via x.1966-11-05.johnson-derides-nixons-criticism-of-manila: 1, 2, 3'
         - 'w.califano-triumph-and-tragedy-of 152: 5'
-    tags: [name:johnson-lyndon-b, name:nixon-richard-m, a:place:manila, a:polity:rvn]
+        - 'w.buchanan-greatest-comeback 86–88: 6'
+    tags: [name:johnson-lyndon-b, name:nixon-richard-m, a:place:manila, a:polity:rvn, name:roberts-chalmers-m]
   - id: cal.1966-11-04.opinion
     when: Nov. 4
     date: '1966-11-04'
@@ -659,13 +693,23 @@ entries:
     also: [republican-party]
     follows:
       - cal.1966-11-04.elections-1966
-    c: 'Waterville, Me. Nixon, asked of Johnson''s attack: "let''s disagree as gentlemen"; "We need a bipartisan program for Vietnam in which both participate, rather than just a one-party program."'
-    n: '[[w.nixon-rn]], 275–76. After Johnson''s news conference, which Nixon answers (Nixon''s account). See [[cal.1966-11-04.elections-1966]]. Names: Nixon, Johnson.'
+    c: 'Waterville, Me.{3} Nixon, asked of Johnson''s attack: "let''s disagree as gentlemen";{4} "We need a bipartisan program for Vietnam in which both participate, rather than just a one-party program."{5} Wallace, learning of the attack after Nixon took off, hires a jet and catches him; Nixon, "surprised" by its personal character and severity, will "continue to speak out," calls Johnson "probably the hardest-working president in this century," and says he has defended the Administration''s goal of no surrender to aggression, abroad and at home, against members of the President''s own party. Afterward, to Buchanan: "Was I too hard on him?"{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+      '5': '1'
+    n: '[[w.nixon-rn]], 275–76; [[w.buchanan-greatest-comeback]], 89. After Johnson''s news conference, which Nixon answers (Nixon''s account). See [[cal.1966-11-04.elections-1966]]. Names: Nixon, Johnson, Wallace, Buchanan.'
     src:
-      c: 215d93cb
+      c: 688e8d9a
       rows:
-        - 'w.nixon-rn 275–76: all'
-    tags: [name:nixon-richard-m, name:johnson-lyndon-b, a:place:waterville-me]
+        - 'w.nixon-rn 275–76: 3, 4, 5'
+        - 'w.buchanan-greatest-comeback 89: 2'
+    tags: [name:nixon-richard-m, name:johnson-lyndon-b, a:place:waterville-me, name:mike-wallace, name:buchanan-patrick-j]
+    variants:
+      - unit: '4'
+        witness: w.buchanan-greatest-comeback
+        reads: the two debate "like gentlemen"
+        at: '89'
   - id: cal.1966-11-04.vietnam-force-levels
     when: Nov. 4
     date: '1966-11-04'
@@ -821,6 +865,46 @@ entries:
         - 'w.gaulle-discours-et-messages-5 Nov. 4, 1966, at the Unesco anniversary: 2'
         - 'w.gaulle-lettres-notes-et-carnets-1987 Aide-mémoire chronologique, Nov. 4, 1966: 1, 2'
     tags: [name:de-gaulle-charles]
+  - id: cal.1966-11-04.elections-1966-5
+    when: Nov. 4
+    date: '1966-11-04'
+    place: new-york-city
+    thread: elections-1966
+    also: [press-and-broadcasting, elections-1968-nixon]
+    follows:
+      - cal.1966-11-04.elections-1966
+    c: New York, LaGuardia. Bound for Maine and New Hampshire, Nixon tapes an interview with Mike Wallace and has Buchanan watch Johnson's press conference. Aboard, he has Buchanan beside him to report what Johnson said; he knows he has been handed his greatest opening in a decade to return to center stage.
+    n: '[[w.buchanan-greatest-comeback]], 86, 89. Made public: 2014 ([[w.buchanan-greatest-comeback]], 86, 89). Names: Nixon, Buchanan, Wallace, Johnson.'
+    tags: [name:nixon-richard-m, name:buchanan-patrick-j, name:mike-wallace, name:johnson-lyndon-b]
+  - id: cal.1966-11-04.elections-1966-6
+    when: Nov. 4
+    date: '1966-11-04'
+    thread: elections-1966
+    also: [vietnam, elections-1968-nixon]
+    follows:
+      - cal.1966-11-03.elections-1966
+    c: 'Johnson to Humphrey: "That son of a bitch, did you see in the *New York Times* what he said about us this morning?"'
+    n: '[[w.buchanan-greatest-comeback]], 81. Made public: 2014 ([[w.buchanan-greatest-comeback]], 81). Names: Johnson, Humphrey, Nixon.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Jules Witcover, as Buchanan quotes him, of the press conference that followed: "the most brutal verbal bludgeoning ever administered from the White House by Johnson, or any other president for that matter, to a leader of the opposition party" ([[w.buchanan-greatest-comeback]], 81).'
+    tags: [name:johnson-lyndon-b, name:humphrey-hubert-h, name:nixon-richard-m]
+  - id: cal.1966-11-04.elections-1966-7
+    when: Nov. 4
+    date: '1966-11-04'
+    place: manchester
+    thread: elections-1966
+    also: [vietnam, press-and-broadcasting]
+    follows:
+      - cal.1966-11-04.elections-1966-2
+    c: 'Manchester, N.H. Nixon, in a written statement: he is "shocked that President Johnson saw fit to respond to the serious questions" on Asia with a personal attack, respects the office and the man for the energies he gives it, and repeats the questions: answer Communist aggression or resign ourselves to a five-year war, or press the military harder for victory, as Eisenhower urges; keep raising troop numbers or take the Coordinating Committee''s advice to use more air and sea power; pay for the war by raising taxes or cut non-essential spending. A fuller reply is to follow on *Issues and Answers* and on an NBC program.'
+    n: '[[w.buchanan-greatest-comeback]], 90–91. Names: Nixon, Eisenhower, Johnson.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Tom Wicker, as Buchanan quotes him: "Not since the Checkers speech had Nixon more effectively seized the moment" ([[w.buchanan-greatest-comeback]], 89).'
+    tags: [name:johnson-lyndon-b, name:nixon-richard-m, name:eisenhower-dwight-d]
   - id: cal.1966-11-04.egypt
     when: Nov. 4
     date: '1966-11-04'
@@ -955,6 +1039,16 @@ entries:
     n: '[[w.chen-yi-nianpu]], 1172. The words: 下午3时30分 (1172). The order: after [[cal.1966-11-05.china-leadership]], the printed order alone ([[w.chen-yi-nianpu]], 1172, its order on the page). Made public: [[w.chen-yi-nianpu]], 1172 (1995; marking not seen). Names: Chen Yi.'
     tags: [polity:prc, polity:ussr, name:chen-yi, a:place:peking, a:polity:ussr]
     time_zone: Asia/Shanghai
+  - id: cal.1966-11-05.press-and-broadcasting
+    when: Nov. 5
+    date: '1966-11-05'
+    thread: press-and-broadcasting
+    also: [elections-1966, vietnam]
+    follows:
+      - cal.1966-11-04.elections-1966
+    c: 'Eight-column front-page headlines: "Johnson Berates Nixon over Vietnam" (*Washington Post*), "LBJ Rips into Nixon on Viet War" (*Washington Star*). The *New York Times*: Nixon "had asked some pertinent and critical questions—which he had every right to do." Eisenhower, Dirksen, Ford and Javits back him; the press comes down on his side, or on the side of his right to ask.'
+    n: '[[w.buchanan-greatest-comeback]], 91. Names: Nixon, Johnson, Eisenhower, Dirksen, Ford, Javits. Check: the day.'
+    tags: [name:nixon-richard-m, name:johnson-lyndon-b, name:eisenhower-dwight-d, name:dirksen-everett, name:ford-gerald-r, name:javits-jacob-k]
   - id: cal.1966-11-06.transportation
     when: Nov. 6
     date: '1966-11-06'
@@ -978,25 +1072,28 @@ entries:
     date: '1966-11-06'
     thread: elections-1966
     also: [republican-party]
-    c: 'NBC, a half hour of the Republican Congressional Campaign Committee''s time. Nixon on Johnson''s attack: "one of the most savage personal assaults ever leveled by the President of the United States against one of his political opponents"; the right to dissent; the case for a Republican Congress.'
-    n: '[[w.nixon-rn]], 276–77; [[w.white-making-of-the-president-1969]], 51 (a network''s time to reply, the Sunday before the election). See [[cal.1966-11-04.elections-1966]]. Names: Nixon, Johnson. Check: the day; Nixon gives two days before the election.'
+    c: 'NBC, a half hour of the Republican Congressional Campaign Committee''s time. Nixon on Johnson''s attack: "one of the most savage personal assaults ever leveled by the President of the United States against one of his political opponents"; the right to dissent; the case for a Republican Congress.{1} Bliss has ceded him the time after Nixon''s staff vetoed the National Committee''s film *What Goes on Here?* as too crass and partisan. In closing Nixon says he respects Johnson for the energies he gives his office, that his respect has not changed, and that he understands how a man very tired can lose his temper.{2}'
+    n: '[[w.nixon-rn]], 276–77; [[w.white-making-of-the-president-1969]], 51 (a network''s time to reply, the Sunday before the election); [[w.buchanan-greatest-comeback]], 92. See [[cal.1966-11-04.elections-1966]]. Names: Nixon, Johnson, Bliss. Check: the day; Nixon gives two days before the election.'
     src:
-      c: c80314e0
+      c: 70b84727
       rows:
-        - 'w.nixon-rn 276–77: all'
+        - 'w.nixon-rn 276–77: 1'
         - 'w.white-making-of-the-president-1969 51: ?'
-    tags: [name:nixon-richard-m, name:johnson-lyndon-b, a:polity:us]
+        - 'w.buchanan-greatest-comeback 92: 2'
+    tags: [name:nixon-richard-m, name:johnson-lyndon-b, a:polity:us, name:bliss-ray-c]
   - id: cal.1966-11-06.elections-1966-2
     when: Nov. 6
     date: '1966-11-06'
     thread: elections-1966
     also: [elections-1968]
-    c: 'ABC, *Issues and Answers*. Nixon: "I am going to take a holiday from politics for at least six months with no political speeches scheduled whatever."'
-    n: '[[w.nixon-rn]], 278. Names: Nixon. Check: the day; Nixon gives two days before the election.'
+    c: 'ABC, *Issues and Answers*. Nixon: "I am going to take a holiday from politics for at least six months with no political speeches scheduled whatever."{1} He asks again the questions of the Appraisal and charges Johnson with "cheap political demagoguery."{2}'
+    n: '[[w.nixon-rn]], 278; [[w.buchanan-greatest-comeback]], 92; [[w.buchanan-greatest-comeback]], 93 (the holiday). Names: Nixon. Check: the day; Nixon gives two days before the election.'
     src:
-      c: 9e25420f
+      c: 009b7dcb
       rows:
-        - 'w.nixon-rn 278: all'
+        - 'w.nixon-rn 278: 1'
+        - 'w.buchanan-greatest-comeback 92: 2'
+        - 'w.buchanan-greatest-comeback 93: ?'
     tags: [name:nixon-richard-m]
   - id: cal.1966-11-06.vietnam
     when: Nov. 6
@@ -1068,6 +1165,20 @@ entries:
     c: Shanghai, the Shanghai Liaison Station of the Capital Third Headquarters. Worker rebels from seventeen factories meet and form the Shanghai Workers' Revolutionary Rebel General Headquarters; Wang Hongwen, thirty-two, a security guard, is "commander."
     n: '[[w.macfarquhar-maos-last-revolution]], 141. Made public: [[w.macfarquhar-maos-last-revolution]], 141 (2006). Check: the Zhou chronology and Dikötter date the founding Nov. 9 ([[cal.1966-11-09.china-leadership-3]]). Names: Wang Hongwen.'
     tags: [name:wang-hongwen, polity:prc, a:place:shanghai]
+  - id: cal.1966-11-06.elections-1968-nixon
+    when: Nov. 6
+    date: '1966-11-06'
+    thread: elections-1968-nixon
+    also: [elections-1968]
+    follows:
+      - cal.1966-11-06.elections-1966-2
+    c: 'Asked by Buchanan whether to cede the field to Romney for six months, Nixon: "Let ''em chew on him for a little while." He means to back away, lest the press and public tire of him and look for a fresh face, and to take no part as a candidate until the last filing date for the New Hampshire primary.'
+    n: '[[w.buchanan-greatest-comeback]], 93–94; [[w.buchanan-greatest-comeback]], 101, 104 (the moratorium). Made public: 2014 ([[w.buchanan-greatest-comeback]], 93–94). Names: Nixon, Buchanan, Romney.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Buchanan (2014): of letting the press chew on Romney, Nixon "knew whereof he spoke." ([[w.buchanan-greatest-comeback]], 104).'
+    tags: [name:nixon-richard-m, name:buchanan-patrick-j, name:romney-george-w]
   - id: cal.1966-11-07.opinion
     when: Nov. 7
     date: '1966-11-07'
@@ -1349,10 +1460,10 @@ entries:
     date: '1966-11-08'
     thread: elections-1966
     also: [georgia, states-and-cities]
-    c: 'Midterms.{1} House 248 D–187 R, from 295–140 at the 89th''s opening: Republicans up 47.{2} Senate 64 D–36 R, three seats to the Republicans: Percy over Douglas in Illinois, 2,100,449 to 1,678,147, 54.9 percent;{3} Hatfield in Oregon;{4} Baker in Tennessee.{5} Brooke, Massachusetts'' attorney general, over Peabody, 1,213,473 to 774,761, 60.7 percent: the first Negro elected to the Senate by popular vote.{6} Governors: Republicans 25, up eight.{7} Reagan over Brown in California, 3,742,913 to 2,749,174, 57.6 percent.{8} A record 79 percent of the registered vote; Reagan wins by 993,739 of 6.5 million, carrying all but three of 58 counties.{15} Rockefeller a third term in New York over O''Connor, 2,690,626 to 2,298,363, 44.6 percent, in a field of four;{9} Romney re-elected in Michigan over Ferency, 1,490,430 to 963,383, 60.5 percent.{10} Agnew in Maryland;{11} Winthrop Rockefeller in Arkansas and Kirk in Florida, their States'' first Republican governors since Reconstruction;{12} Lurleen Wallace in Alabama.{13} Georgia: Callaway (R) over Maddox (D), 453,665 to 450,626, 46.6 percent, a 3,039-vote margin; write-ins for Arnall 69,025, 7.1 percent (Check): no majority; the General Assembly to choose.{14} In the cities: Romney cuts his Detroit deficit from 207,834 votes in 1962 to 68,382; Brown''s margin in Los Angeles falls from 157,076 to 54,243.{16}'
-    n: '[*Statistics of the Congressional Election of November 8, 1966*](https://clerk.house.gov/member_info/electionInfo/1966election.pdf) (Clerk of the House, 1967). The President''s News Conference at the LBJ Ranch, [1966 Pub. Papers 1357](https://www.govinfo.gov/content/pkg/PPP-1966-book2/pdf/PPP-1966-book2.pdf#page=731) (Nov. 10, 1966): "We thought that we would lose one. We lost three." Governors'' figures: Wikipedia''s tables of each race (Check against the States'' canvasses). [[w.kabaservice-rule-and-ruin]], 187–91 (the House, 187 seats, up forty-seven; the Senate, 64 to 36, three seats taken; Percy over Douglas; Hatfield; Baker; Brooke, 61 percent, the first Negro elected to the Senate by popular vote; twenty-five governors; Reagan; Rockefeller; Romney; Agnew; Winthrop Rockefeller); [[w.white-making-of-the-president-1969]], 51–52 (Republicans up forty-seven in the House, three in the Senate; Nixon at the Delmonico: "We''ll kick their toes off in 1968"); [[w.branch-at-canaans-edge]], 549–50 (net losses: forty-seven House seats, three Senate, eight governors, 677 legislative seats; Reagan by 993,739 of 6.5 million; Brown: "the people want separation of the races"); [[w.goldberg-barry-goldwater]], 246–47 (governors twenty-five of thirty-five, Senate eighteen of thirty-two, forty-seven House seats, two of them in the Northeast; Southern Republicans up nine, to twenty-six; Arizona''s Senate Republican for the first time); [[w.smith-on-his-own-terms]], 493 (Rockefeller over O''Connor; Winthrop Rockefeller, Arkansas''s first Republican governor since Reconstruction); [[w.bernstein-guns-or-butter]], 410–11 (47 seats in the House, 3 in the Senate, 8 governors, 677 legislators; O''Brien expected 32); [[w.zelizer-fierce-urgency-of-now]], 257 (248 Democrats in the House, 64 in the Senate; Republicans up 47 and 3; a net of eight governorships); [[w.graham-uncertain-triumph]], 130–31; [[w.mann-walls-of-jericho]], 481 (Percy over Douglas; the Democrats lose forty-seven House seats); [[w.nixon-rn]], 277 (Republicans up 47 House seats, 3 Senate, 8 governorships, 540 legislative seats; Winthrop Rockefeller and Agnew elected); [[w.dallek-flawed-giant]], 339 (Nov. 8: the Republicans gain 47 House seats, to 248 to 187; three Senate seats, 64 to 36; eight governorships, a 25 to 25 split of the States); [[w.hess-republican-establishment]], 2–4 (the Republican governors from 17 to 25, met at Colorado Springs; Agnew, Governor-elect of Maryland; Baker "the first of his party to be elected by popular vote to the U.S. Senate from Tennessee"); [[w.hess-republican-establishment]], 2, 4–5 (140 House Republicans after 1964 and forty-seven seats added in 1966; the "Republican-Negro-Protestant candidate" elected to the Senate in Massachusetts; Reagan "returning the California state capitol to the G.O.P."; Rockefeller winning a third term in New York; Romney''s Detroit deficit cut from 207,834 to 68,382; Florida''s governorship won for the first time since Reconstruction; no totals, votes or margins); [[w.obrien-no-final-victories]], 193 (O''Brien''s account of the result: forty-seven House seats, four Senate seats and eight governorships lost, against his predictions of Nov. 2; the entry''s House figure, 295 to 248, agrees); [[w.branch-at-canaans-edge]], 549; [[w.hess-republican-establishment]], 5. To check: [[w.dallek-right-moment]]; [[w.cannon-governor-reagan]]; [[w.rarick-california-rising]]; [[w.brooke-bridging-the-divide]]; [[w.douglas-in-the-fullness-of]]; [[w.ward-arkansas-rockefeller]]; [[w.witcover-white-knight]]; [[w.short-everything-is-pickrick]]; [[w.witcover-resurrection-of-richard-nixon]]; [[w.perlstein-nixonland-2008]]; [[w.savage-jfk-lbj-and-the]]; [*New York Times*, Nov. 10, 1966](https://timesmachine.nytimes.com/timesmachine/1966/11/10/issue.html), at 1 (cited by [[w.branch-at-canaans-edge]], 549); Mary White Ovington, "The National Association for the Advancement of Colored People, Journal of Negro History, Vol. 9, 1924, p. 339 (cited by [[w.branch-at-canaans-edge]], 549); [[w.edwards-reagan]], 176 (cited by [[w.branch-at-canaans-edge]], 549, 550); "Wallace Doubts Reagan''s Beliefs," [*New York Times*, Nov. 10, 1966](https://timesmachine.nytimes.com/timesmachine/1966/11/10/issue.html), at 30 (cited by [[w.branch-at-canaans-edge]], 549); "Reagan Emerging in 1968 Spotlight," [*New York Times*, Nov. 10, 1966](https://timesmachine.nytimes.com/timesmachine/1966/11/10/issue.html), at 1 (cited by [[w.branch-at-canaans-edge]], 549); [[w.edwards-reagan]], 171–72 (cited by [[w.branch-at-canaans-edge]], 549); New York Times, Noy. 10, 1966, p29 (cited by [[w.branch-at-canaans-edge]], 549); *Atlanta Constitution*, Nov. 10, 1966, at 7 (cited by [[w.branch-at-canaans-edge]], 549); [*New York Times*, Nov. 19, 1966](https://timesmachine.nytimes.com/timesmachine/1966/11/19/issue.html), at 30 (cited by [[w.branch-at-canaans-edge]], 550); [[w.matusow-unraveling-of-america]], 214 (cited by [[w.branch-at-canaans-edge]], 550); New York Times, Noy. 9, 1966, p29 (cited by [[w.branch-at-canaans-edge]], 550); [*New York Times*, Nov. 6, 1966](https://timesmachine.nytimes.com/timesmachine/1966/11/06/issue.html), at 60 (cited by [[w.branch-at-canaans-edge]], 550). See [[cal.1966-01-04.states-and-cities]]; [[cal.1966-11-04.elections-1966]]. Names: Percy, Hatfield, Brooke, Douglas, Baker, Reagan, Nelson Rockefeller, Romney, Agnew, Winthrop Rockefeller, Kirk, Brown, Maddox, Peabody, Callaway, Lurleen Wallace, Arnall, O''Connor.'
+    c: 'Midterms.{1} House 248 D–187 R, from 295–140 at the 89th''s opening: Republicans up 47.{2} Senate 64 D–36 R, three seats to the Republicans: Percy over Douglas in Illinois, 2,100,449 to 1,678,147, 54.9 percent;{3} Hatfield in Oregon;{4} Baker in Tennessee.{5} Brooke, Massachusetts'' attorney general, over Peabody, 1,213,473 to 774,761, 60.7 percent: the first Negro elected to the Senate by popular vote.{6} Governors: Republicans 25, up eight.{7} Reagan over Brown in California, 3,742,913 to 2,749,174, 57.6 percent.{8} A record 79 percent of the registered vote; Reagan wins by 993,739 of 6.5 million, carrying all but three of 58 counties.{15} Rockefeller a third term in New York over O''Connor, 2,690,626 to 2,298,363, 44.6 percent, in a field of four;{9} Romney re-elected in Michigan over Ferency, 1,490,430 to 963,383, 60.5 percent.{10} Agnew in Maryland;{11} Winthrop Rockefeller in Arkansas and Kirk in Florida, their States'' first Republican governors since Reconstruction;{12} Lurleen Wallace in Alabama.{13} Georgia: Callaway (R) over Maddox (D), 453,665 to 450,626, 46.6 percent, a 3,039-vote margin; write-ins for Arnall 69,025, 7.1 percent (Check): no majority; the General Assembly to choose.{14} In the cities: Romney cuts his Detroit deficit from 207,834 votes in 1962 to 68,382; Brown''s margin in Los Angeles falls from 157,076 to 54,243.{16} In the South Republican State senators rise from 25 to 47 and State representatives from 73 to 161; Southern Republicans in the House, 23, up seven. New York''s Republican House delegation, 26 in 1956, is 15.{17}'
+    n: '[*Statistics of the Congressional Election of November 8, 1966*](https://clerk.house.gov/member_info/electionInfo/1966election.pdf) (Clerk of the House, 1967). The President''s News Conference at the LBJ Ranch, [1966 Pub. Papers 1357](https://www.govinfo.gov/content/pkg/PPP-1966-book2/pdf/PPP-1966-book2.pdf#page=731) (Nov. 10, 1966): "We thought that we would lose one. We lost three." Governors'' figures: Wikipedia''s tables of each race (Check against the States'' canvasses). [[w.kabaservice-rule-and-ruin]], 187–91 (the House, 187 seats, up forty-seven; the Senate, 64 to 36, three seats taken; Percy over Douglas; Hatfield; Baker; Brooke, 61 percent, the first Negro elected to the Senate by popular vote; twenty-five governors; Reagan; Rockefeller; Romney; Agnew; Winthrop Rockefeller); [[w.white-making-of-the-president-1969]], 51–52 (Republicans up forty-seven in the House, three in the Senate; Nixon at the Delmonico: "We''ll kick their toes off in 1968"); [[w.branch-at-canaans-edge]], 549–50 (net losses: forty-seven House seats, three Senate, eight governors, 677 legislative seats; Reagan by 993,739 of 6.5 million; Brown: "the people want separation of the races"); [[w.goldberg-barry-goldwater]], 246–47 (governors twenty-five of thirty-five, Senate eighteen of thirty-two, forty-seven House seats, two of them in the Northeast; Southern Republicans up nine, to twenty-six; Arizona''s Senate Republican for the first time); [[w.smith-on-his-own-terms]], 493 (Rockefeller over O''Connor; Winthrop Rockefeller, Arkansas''s first Republican governor since Reconstruction); [[w.bernstein-guns-or-butter]], 410–11 (47 seats in the House, 3 in the Senate, 8 governors, 677 legislators; O''Brien expected 32); [[w.zelizer-fierce-urgency-of-now]], 257 (248 Democrats in the House, 64 in the Senate; Republicans up 47 and 3; a net of eight governorships); [[w.graham-uncertain-triumph]], 130–31; [[w.mann-walls-of-jericho]], 481 (Percy over Douglas; the Democrats lose forty-seven House seats); [[w.nixon-rn]], 277 (Republicans up 47 House seats, 3 Senate, 8 governorships, 540 legislative seats; Winthrop Rockefeller and Agnew elected); [[w.dallek-flawed-giant]], 339 (Nov. 8: the Republicans gain 47 House seats, to 248 to 187; three Senate seats, 64 to 36; eight governorships, a 25 to 25 split of the States); [[w.hess-republican-establishment]], 2–4 (the Republican governors from 17 to 25, met at Colorado Springs; Agnew, Governor-elect of Maryland; Baker "the first of his party to be elected by popular vote to the U.S. Senate from Tennessee"); [[w.hess-republican-establishment]], 2, 4–5 (140 House Republicans after 1964 and forty-seven seats added in 1966; the "Republican-Negro-Protestant candidate" elected to the Senate in Massachusetts; Reagan "returning the California state capitol to the G.O.P."; Rockefeller winning a third term in New York; Romney''s Detroit deficit cut from 207,834 to 68,382; Florida''s governorship won for the first time since Reconstruction; no totals, votes or margins); [[w.obrien-no-final-victories]], 193 (O''Brien''s account of the result: forty-seven House seats, four Senate seats and eight governorships lost, against his predictions of Nov. 2; the entry''s House figure, 295 to 248, agrees); [[w.branch-at-canaans-edge]], 549; [[w.hess-republican-establishment]], 5; [[w.buchanan-greatest-comeback]], 96 (47 House seats); [[w.buchanan-greatest-comeback]], 99; [[w.buchanan-greatest-comeback]], 141 (Reagan, who promised to repeal the Rumford act, beats Brown by a million). To check: [[w.dallek-right-moment]]; [[w.cannon-governor-reagan]]; [[w.rarick-california-rising]]; [[w.brooke-bridging-the-divide]]; [[w.douglas-in-the-fullness-of]]; [[w.ward-arkansas-rockefeller]]; [[w.witcover-white-knight]]; [[w.short-everything-is-pickrick]]; [[w.witcover-resurrection-of-richard-nixon]]; [[w.perlstein-nixonland-2008]]; [[w.savage-jfk-lbj-and-the]]; [*New York Times*, Nov. 10, 1966](https://timesmachine.nytimes.com/timesmachine/1966/11/10/issue.html), at 1 (cited by [[w.branch-at-canaans-edge]], 549); Mary White Ovington, "The National Association for the Advancement of Colored People, Journal of Negro History, Vol. 9, 1924, p. 339 (cited by [[w.branch-at-canaans-edge]], 549); [[w.edwards-reagan]], 176 (cited by [[w.branch-at-canaans-edge]], 549, 550); "Wallace Doubts Reagan''s Beliefs," [*New York Times*, Nov. 10, 1966](https://timesmachine.nytimes.com/timesmachine/1966/11/10/issue.html), at 30 (cited by [[w.branch-at-canaans-edge]], 549); "Reagan Emerging in 1968 Spotlight," [*New York Times*, Nov. 10, 1966](https://timesmachine.nytimes.com/timesmachine/1966/11/10/issue.html), at 1 (cited by [[w.branch-at-canaans-edge]], 549); [[w.edwards-reagan]], 171–72 (cited by [[w.branch-at-canaans-edge]], 549); New York Times, Noy. 10, 1966, p29 (cited by [[w.branch-at-canaans-edge]], 549); *Atlanta Constitution*, Nov. 10, 1966, at 7 (cited by [[w.branch-at-canaans-edge]], 549); [*New York Times*, Nov. 19, 1966](https://timesmachine.nytimes.com/timesmachine/1966/11/19/issue.html), at 30 (cited by [[w.branch-at-canaans-edge]], 550); [[w.matusow-unraveling-of-america]], 214 (cited by [[w.branch-at-canaans-edge]], 550); New York Times, Noy. 9, 1966, p29 (cited by [[w.branch-at-canaans-edge]], 550); [*New York Times*, Nov. 6, 1966](https://timesmachine.nytimes.com/timesmachine/1966/11/06/issue.html), at 60 (cited by [[w.branch-at-canaans-edge]], 550). See [[cal.1966-01-04.states-and-cities]]; [[cal.1966-11-04.elections-1966]]. Names: Percy, Hatfield, Brooke, Douglas, Baker, Reagan, Nelson Rockefeller, Romney, Agnew, Winthrop Rockefeller, Kirk, Brown, Maddox, Peabody, Callaway, Lurleen Wallace, Arnall, O''Connor.'
     src:
-      c: c78700d5
+      c: 8cc5fa50
       rows:
         - 'https://clerk.house.gov/member_info/electionInfo/1966election.pdf: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14'
         - 'https://www.govinfo.gov/content/pkg/PPP-1966-book2/pdf/PPP-1966-book2.pdf#page=731: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14'
@@ -1383,6 +1494,14 @@ entries:
         - 'w.obrien-no-final-victories 193: ?'
         - 'w.branch-at-canaans-edge 549: 15'
         - 'w.hess-republican-establishment 5: 16'
+        - 'w.buchanan-greatest-comeback 96: ?'
+        - 'w.buchanan-greatest-comeback 99: 17'
+        - 'w.buchanan-greatest-comeback 141: ?'
+    gloss:
+      title: Commentary
+      text:
+        - 'Buchanan (2014): Nixon "had been the big winner of 1966. An analyst had to be obtuse not to see it": he had solidified his alliance with Goldwater, healed a breach with Buckley, emerged as the party''s point man and bested Johnson in the last five days, while the party shrank in Rockefeller''s New York. ([[w.buchanan-greatest-comeback]], 98–99).'
+        - 'Buchanan (2014): as of November 1966 Nixon was the choice of the party regulars and the Goldwater Right, "the lone national Republican acceptable to all factions." ([[w.buchanan-greatest-comeback]], 100–101).'
     tags: [election:1966, name:percy-charles-h, name:douglas-paul-h, name:hatfield-mark-o, name:baker-howard-h-jr, name:brooke-edward-w, name:peabody-endicott, name:reagan-ronald, name:brown-edmund-g, name:rockefeller-nelson, name:romney-george-w, name:agnew-spiro-t, name:rockefeller-winthrop, name:kirk-claude-r-jr, name:callaway-howard-h, name:maddox-lester, name:wallace-lurleen-b, name:arnall-ellis, state:ma, name:oconnor-frank-d, a:place:illinois, a:place:oregon, a:place:tennessee, a:place:massachusetts, a:place:california, a:place:new-york-city, a:place:michigan, a:place:maryland, a:place:arkansas, a:place:florida, a:place:alabama, a:place:georgia, a:place:detroit, a:place:los-angeles]
     short: the midterms, Republicans up 47 in the House, Percy, Brooke, Reagan
     variants:
@@ -1486,7 +1605,7 @@ entries:
     thread: governors
     also: [elections-1966]
     c: 'Thirty-five governors elected: Republicans 23, Democrats 12.{1} Republicans took ten States, Democrats two.{2} Reagan (R) over Governor Brown in California;{3} Rockefeller (R) re-elected in New York;{4} Winthrop Rockefeller (R) in Arkansas and Kirk (R) in Florida, each State''s first Republican governor since Reconstruction; Agnew (R) over Mahoney in Maryland; Lurleen Wallace (D) in Alabama. Georgia: no majority; to the legislature.{5} Governorships after the election: 25 each.{6}'
-    n: '[Wikipedia, "1966 United States gubernatorial elections"](https://en.wikipedia.org/wiki/1966_United_States_gubernatorial_elections); each race''s figures as its article gives them, with the source it cites (the table). [[w.dallek-flawed-giant]], 339 (eight governorships to the Republicans, a 25 to 25 split of the States); [[w.hess-republican-establishment]], 2, 5 (of the fifteen Republican governorships at stake the party held all but two, Maine and Kansas, and took ten from the Democrats; Rockefeller winning a third term; the Republicans holding "half of the statehouses"); [[w.hess-republican-establishment]], 3–5 (Agnew, Governor-elect of Maryland; Florida''s first Republican governorship since Reconstruction; Reagan returning the California capitol to the party; Republican governors up from 17 to 25; not Brown, Mahoney, Arkansas, Alabama or Georgia). To check: [[w.sabato-goodbye-to-good-time]]. See [[cal.1966-11-08.elections-1966]]. Names: Brown, Reagan, Nelson Rockefeller, Winthrop Rockefeller, Kirk, Agnew, Mahoney, Lurleen Wallace.'
+    n: '[Wikipedia, "1966 United States gubernatorial elections"](https://en.wikipedia.org/wiki/1966_United_States_gubernatorial_elections); each race''s figures as its article gives them, with the source it cites (the table). [[w.dallek-flawed-giant]], 339 (eight governorships to the Republicans, a 25 to 25 split of the States); [[w.hess-republican-establishment]], 2, 5 (of the fifteen Republican governorships at stake the party held all but two, Maine and Kansas, and took ten from the Democrats; Rockefeller winning a third term; the Republicans holding "half of the statehouses"); [[w.hess-republican-establishment]], 3–5 (Agnew, Governor-elect of Maryland; Florida''s first Republican governorship since Reconstruction; Reagan returning the California capitol to the party; Republican governors up from 17 to 25; not Brown, Mahoney, Arkansas, Alabama or Georgia); [[w.buchanan-greatest-comeback]], 141 (Reagan over Brown). To check: [[w.sabato-goodbye-to-good-time]]. See [[cal.1966-11-08.elections-1966]]. Names: Brown, Reagan, Nelson Rockefeller, Winthrop Rockefeller, Kirk, Agnew, Mahoney, Lurleen Wallace.'
     src:
       c: 53d565f1
       rows:
@@ -1494,6 +1613,7 @@ entries:
         - 'w.dallek-flawed-giant 339: 6'
         - 'w.hess-republican-establishment 2, 5: 2, 4, 6'
         - 'w.hess-republican-establishment 3–5: ?'
+        - 'w.buchanan-greatest-comeback 141: ?'
     tags: [governors:1966-11-08, name:reagan-ronald, name:brown-edmund-g, name:rockefeller-nelson, name:rockefeller-winthrop, name:kirk-claude-r-jr, name:agnew-spiro-t, name:mahoney-george-p, name:wallace-lurleen-b, a:place:california, a:place:new-york-city, a:place:arkansas, a:place:florida, a:place:maryland, a:place:alabama, a:place:georgia]
     short: Agnew, Kirk, Winthrop Rockefeller
     time_range:
@@ -1531,7 +1651,7 @@ entries:
     thread: governors
     also: [elections-1966]
     c: New York. Rockefeller (R) elected to a third term over O'Connor (D), 2,690,626 to 2,298,363, 44.6 percent; Adams (Conservative) 513,023, 8.5 percent; Franklin D. Roosevelt Jr. (Liberal) 507,234, 8.4 percent. The Conservatives take the third line on the ballot from the Liberals.
-    n: '[Wikipedia, "1966 New York state election"](https://en.wikipedia.org/wiki/1966_New_York_state_election). [[w.smith-on-his-own-terms]], 493–94 (election night at the New York Hilton; Adams third, ahead of Roosevelt, for Row C; the Jewish vote; Manhattan, Staten Island and Queens carried; O''Connor''s margin in the city under seventy thousand; his telegram of concession by midnight). Check: the *Legislative Manual*, 1967. Check: Adams''s count; [Wikipedia, "1966 New York gubernatorial election"](https://en.wikipedia.org/wiki/1966_New_York_gubernatorial_election) gives 510,023. See [[cal.1966-09-07.governors-ny]]. Names: Rockefeller, O''Connor, Paul Adams, Roosevelt.'
+    n: '[Wikipedia, "1966 New York state election"](https://en.wikipedia.org/wiki/1966_New_York_state_election). [[w.smith-on-his-own-terms]], 493–94 (election night at the New York Hilton; Adams third, ahead of Roosevelt, for Row C; the Jewish vote; Manhattan, Staten Island and Queens carried; O''Connor''s margin in the city under seventy thousand; his telegram of concession by midnight); [[w.buchanan-greatest-comeback]], 99 (the Conservatives'' half million and third place). Check: the *Legislative Manual*, 1967. Check: Adams''s count; [Wikipedia, "1966 New York gubernatorial election"](https://en.wikipedia.org/wiki/1966_New_York_gubernatorial_election) gives 510,023. See [[cal.1966-09-07.governors-ny]]. Names: Rockefeller, O''Connor, Paul Adams, Roosevelt.'
     tags: [state:ny, name:rockefeller-nelson, name:oconnor-frank-d, name:adams-paul-l, name:roosevelt-franklin-d-jr, a:place:new-york-city]
     short: Rockefeller's third term
   - id: cal.1966-11-08.state-constitutions-ny
@@ -2440,13 +2560,16 @@ entries:
     thread: elections-1966
     follows:
       - cal.1966-11-08.elections-1966
-    c: 'New York, after the last returns, by Nixon''s account. A victory supper at El Morocco. His forecast of six months before: 40 House seats, 3 in the Senate, 6 governorships, 700 seats in the legislatures; the night''s, by his count, 47, 3, 8 and 540.'
-    n: '[[w.nixon-rn]], 277. See [[cal.1966-11-08.elections-1966]]. The time is the first day''s. Names: Nixon.'
+    c: 'New York, after the last returns, by Nixon''s account. A victory supper at El Morocco. His forecast of six months before: 40 House seats, 3 in the Senate, 6 governorships, 700 seats in the legislatures; the night''s, by his count, 47, 3, 8 and 540.{1} At the Drake Hotel suite, with his traveling staff and advance men, Nixon calls winners and losers through the night, Davies putting the calls through, telling the beaten to try again in 1968, until California is in; he has been the only leading Republican on the road since mid-September, in 35 States and nearly 80 districts.{2} Even the press is impressed.{3}'
+    n: '[[w.nixon-rn]], 277; [[w.buchanan-greatest-comeback]], 95–96; [[w.buchanan-greatest-comeback]], 97; [[w.buchanan-greatest-comeback]], 99. Check: Buchanan, 97, puts the supper at El Morocco a night or two after election night. See [[cal.1966-11-08.elections-1966]]. The time is the first day''s. Names: Nixon, Davies, Buchanan.'
     src:
-      c: 6bd4c54d
+      c: 65f0ff1a
       rows:
-        - 'w.nixon-rn 277: all'
-    tags: [name:nixon-richard-m, a:place:new-york-city, a:polity:ma]
+        - 'w.nixon-rn 277: 1'
+        - 'w.buchanan-greatest-comeback 95–96: 2'
+        - 'w.buchanan-greatest-comeback 97: 3'
+        - 'w.buchanan-greatest-comeback 99: 1, 2, 3'
+    tags: [name:nixon-richard-m, a:place:new-york-city, a:polity:ma, name:john-davies, name:buchanan-patrick-j]
     time_range:
       - 1966-11-08T23:30Z
       - 1966-11-09T12:00Z
@@ -2522,6 +2645,18 @@ entries:
         - 'w.macfarquhar-maos-last-revolution 119: all'
         - 'w.pu-weihua-zalan-jiu-shijie 237–238: ?'
     tags: [polity:prc, name:tan-houlan, a:place:peking, a:place:qufu, a:place:shandong]
+  - id: cal.1966-11-08.republican-party
+    when: Nov. 8
+    date: '1966-11-08'
+    thread: republican-party
+    also: [elections-1968]
+    c: Javits, who has touted himself as the party's "chief ideologist" and a 1968 vice presidential nominee, loses his bid to be one of fifteen at-large delegates to New York's constitutional convention.
+    n: '[[w.buchanan-greatest-comeback]], 100. Names: Javits.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Buchanan (2014): "The tide was going out on the Eastern Liberal Establishment." ([[w.buchanan-greatest-comeback]], 100).'
+    tags: [name:javits-jacob-k, ok:fields-place]
   - id: cal.1966-11-09.republican-party
     when: Nov. 9
     date: '1966-11-09'
@@ -3843,6 +3978,18 @@ entries:
       - 1966-11-14T10:00Z
     time_band: afternoon
     time_zone: Asia/Shanghai
+  - id: cal.1966-11-14.press-and-broadcasting
+    when: Nov. 14
+    date: '1966-11-14'
+    thread: press-and-broadcasting
+    also: [elections-1968]
+    c: '*Time* and *Newsweek*, the Monday after the election, identical covers of six Republican stars: Rockefeller, Reagan, Romney, and Senators-elect Hatfield, Brooke and Percy. Nixon, honorable mention inside; by Buchanan''s account Nixon and those with him on the road resent it, though Nixon has no wish to lead out of the gate.'
+    n: '[[w.buchanan-greatest-comeback]], 98, 101. Names: Rockefeller, Reagan, Romney, Hatfield, Brooke, Percy, Nixon, Buchanan.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Buchanan (2014): leaving Nixon off the covers, the newsmagazines "were doing us a favor": in the race coming, "did we want to be lead horse coming out of the gate?" ([[w.buchanan-greatest-comeback]], 101).'
+    tags: [name:rockefeller-nelson, name:reagan-ronald, name:romney-george-w, name:hatfield-mark-o, name:brooke-edward-w, name:percy-charles-h, name:nixon-richard-m, name:buchanan-patrick-j]
   - id: cal.1966-11-14.france
     when: Nov. 14
     date: '1966-11-14'
@@ -5619,7 +5766,7 @@ entries:
     thread: opinion
     also: [elections-1968-polls]
     c: 'Gallup, Nov. 10–15: Republicans'' choice for 1968: Romney 39, Nixon 31, Reagan 8, Rockefeller 5, Percy 5, Hatfield 3, Lindsay 2. Independents: Romney 34, Nixon 22, Reagan 13, Rockefeller 11, Percy 7, Hatfield 3, Lindsay 3.'
-    n: '[[w.gallup-poll]], III, 2038. Names: Romney, Rockefeller, Nixon, Reagan, Percy, Hatfield, Lindsay.'
+    n: '[[w.gallup-poll]], III, 2038; [[w.buchanan-greatest-comeback]], 93 (Romney the front-runner); [[w.buchanan-greatest-comeback]], 98 (Republicans and independents). Names: Romney, Rockefeller, Nixon, Reagan, Percy, Hatfield, Lindsay.'
     tags: [name:romney-george-w, name:nixon-richard-m, name:reagan-ronald, name:rockefeller-nelson, name:percy-charles-h, name:hatfield-mark-o, name:lindsay-john-v]
   - id: cal.1966-11-27.india-and-china-food
     when: Nov. 27
@@ -6193,9 +6340,14 @@ entries:
     date: 1966-11
     at: before 1966-11-21
     thread: opinion
-    c: 'Harris, at the end of November: Romney 54 percent, Johnson 46. Gallup much the same.'
-    n: '[[w.white-making-of-the-president-1969]], 41 (the figures as White gives them; no field dates). Check: the release and the field dates. Names: Romney, Johnson.'
-    tags: [name:romney-george-w, name:johnson-lyndon-b]
+    c: 'Harris, at the end of November: Romney 54 percent, Johnson 46. Gallup much the same.{1} Among independents Harris has Romney over Nixon 43–28; Nixon, Rockefeller and Percy trail Johnson by 8; Reagan loses two to one.{2}'
+    n: '[[w.white-making-of-the-president-1969]], 41 (the figures as White gives them; no field dates); [[w.buchanan-greatest-comeback]], 98. Check: the release and the field dates. Names: Romney, Johnson, Nixon, Rockefeller, Percy, Reagan.'
+    src:
+      c: 190c8775
+      rows:
+        - 'w.white-making-of-the-president-1969 41: ?'
+        - 'w.buchanan-greatest-comeback 98: 2'
+    tags: [name:romney-george-w, name:johnson-lyndon-b, name:nixon-richard-m, name:rockefeller-nelson, name:percy-charles-h, name:reagan-ronald]
   - id: cal.1966-11-10.elections-1966
     when: Nov.
     date: 1966-11
@@ -6964,3 +7116,96 @@ entries:
     c: Liu Wenzhong, about a month after Oct. 1, leaves Shanghai on the exchange of experience, on a schoolmate's borrowed Red Guard card and in his second brother's old army uniform. On Tiananmen Square in Peking he sees Mao receive Red Guards; at Jiangyou, Sichuan, he sees his fourth brother, Liu Wenzheng 刘文正; at Nanjing station he meets Shen Xingding 沈兴定, a schoolmate, who tells him someone has been to the school asking about the lent card. Back in Shanghai Nov. 26. By his own account.
     n: '[[w.fengyu-rensheng-lu]], 4 (the leaving), 3 (the journey). The words: 过了一个月; 串联个把月 (4); 同学兄弟沈兴定 (3). Made public: 2004 ([[w.fengyu-rensheng-lu]]). Names: Liu Wenzhong, Mao Zedong, Liu Wenzheng, Shen Xingding. Check: the days of the journey and of Mao''s review.'
     tags: [polity:prc, name:liu-wenzhong, name:mao-zedong, name:liu-wenzheng, name:shen-xingding, ok:fields-place, a:place:shanghai, a:place:peking, a:place:sichuan, a:place:nanjing]
+  - id: cal.1966-11.press-and-broadcasting
+    when: Nov., after the 8th
+    date: 1966-11
+    at: after 1966-11-08
+    thread: press-and-broadcasting
+    c: 'On Buckley''s *Firing Line*, Novak is asked of Evans''s confirmation to Buckley that he never lost "an opportunity to embarrass Mr. Nixon." Novak: "I think it is a good answer."'
+    n: '[[w.buchanan-greatest-comeback]], 69. Names: Novak, Evans, Buckley, Nixon.'
+    tags: [name:novak-robert-d, name:evans-rowland-jr, name:buckley-william-f-jr, name:nixon-richard-m]
+  - id: cal.1966-11.press-and-broadcasting-2
+    when: Nov., after the 4th
+    date: 1966-11
+    at: after 1966-11-04
+    thread: press-and-broadcasting
+    also: [elections-1966, vietnam]
+    c: 'Columnist Clayton Fritchey, who served under Truman, Kennedy and Johnson, faults Johnson: Nixon is on solid ground, raising questions a loyal opposition has a right, if not a duty, to raise. Kempton, of the Manila statement, finds in Nixon a tribute to Armstrong: "he toms from the heart"; and reflects that after years of being so vindictive he might serve the country better as the reckless partisan than as the exponent of national unity he showed himself "yesterday."'
+    n: '[[w.buchanan-greatest-comeback]], 91–92. Names: Fritchey, Johnson, Nixon, Kempton, Truman, Kennedy. Check: the days.'
+    tags: [name:kennedy-john-f, name:truman-harry-s, name:clayton-fritchey, name:johnson-lyndon-b, name:nixon-richard-m, name:kempton-murray, ok:fields-place]
+  - id: cal.1966-11.press-and-broadcasting-3
+    when: Nov., after the 4th
+    date: 1966-11
+    at: after 1966-11-04
+    thread: press-and-broadcasting
+    also: [white-house]
+    follows:
+      - cal.1966-11-04.elections-1966
+    c: Jack Horner of the *Washington Star* reports Lady Bird Johnson unable to hide her astonishment at her husband's words on Nixon, both feet hitting the floor, lips forming an "oh" or "no", as if about to rise from her chair.
+    n: '[[w.buchanan-greatest-comeback]], 90. Names: Horner, Lady Bird Johnson, Johnson, Nixon.'
+    tags: [name:jack-horner, name:johnson-lady-bird, name:johnson-lyndon-b, name:nixon-richard-m]
+  - id: cal.1966-11.press-and-broadcasting-4
+    when: Nov.
+    date: 1966-11
+    thread: press-and-broadcasting
+    also: [elections-1968-nixon]
+    c: 'Mary McGrory, ruefully: "The President has roughly revived him"; Nixon no has-been but a man to be reckoned with, sitting in the catbird seat where a week before he put Robert Kennedy.'
+    n: '[[w.buchanan-greatest-comeback]], 93. Names: McGrory, Johnson, Nixon, Robert Kennedy. Check: the day.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Ambrose, as Buchanan quotes him: 1966 "meant the revitalization of Richard Nixon," who had made himself leader of the loyal opposition and set in motion forces that could make the party the ruling one ([[w.buchanan-greatest-comeback]], 92–93).'
+    tags: [name:mcgrory-mary, name:johnson-lyndon-b, name:nixon-richard-m, name:kennedy-robert-f]
+  - id: cal.1966-11.elections-1968-nixon
+    when: Nov., after the 8th
+    date: 1966-11
+    at: after 1966-11-08
+    thread: elections-1968-nixon
+    c: 'Nixon inducts his staff and traveling press into "The Birdwatchers of 1966," a silver coin with Churchill''s image and a letter quoting the nineteen words Churchill used after Munich and Nixon on the road about Vietnam: "The belief that security can be obtained by throwing a small state to the wolves is a fatal delusion."'
+    n: '[[w.buchanan-greatest-comeback]], 97. Made public: 2014 ([[w.buchanan-greatest-comeback]], 97). Names: Nixon.'
+    tags: [name:nixon-richard-m, ok:fields-place]
+  - id: cal.1966-11.elections-1968-nixon-2
+    when: Nov., after the 8th
+    date: 1966-11
+    at: after 1966-11-08
+    place: key-biscayne
+    thread: elections-1968-nixon
+    c: 'Key Biscayne. Nixon calls Buchanan, who is depressed after the weeks of campaigning: this happens in all great campaigns, he says; do not leave work at once, taper off a week, then take a vacation, and stay in touch. Nixon has gone to Florida exhilarated, "back in the hunt."'
+    n: '[[w.buchanan-greatest-comeback]], 97. Made public: 2014 ([[w.buchanan-greatest-comeback]], 97). Names: Nixon, Buchanan.'
+    tags: [name:nixon-richard-m, name:buchanan-patrick-j]
+  - id: cal.1966-11.elections-1968-nixon-3
+    when: Nov., a night or two after the 8th
+    date: 1966-11
+    at: after 1966-11-08
+    place: new-york-city
+    thread: elections-1968-nixon
+    c: El Morocco. Nixon gives a long celebration to Davies, Sears, Woods, Buchanan and others, with Mrs. Nixon, happier than Buchanan has seen him.
+    n: '[[w.buchanan-greatest-comeback]], 97. Made public: 2014 ([[w.buchanan-greatest-comeback]], 97). Names: Nixon, Davies, Sears, Woods, Buchanan, Pat Nixon. Check: the day; [[cal.1966-11-08.elections-1966-4]] has Nixon''s victory supper there on election night.'
+    tags: [name:nixon-richard-m, name:john-davies, name:sears-john-p, name:woods-rose-mary, name:buchanan-patrick-j, name:nixon-pat]
+  - id: cal.1966-11.elections-1968-nixon-4
+    when: Nov.
+    date: 1966-11
+    thread: elections-1968-nixon
+    also: [elections-1966, press-and-broadcasting]
+    c: Analysts compare Nixon's 1966 record, on rookie candidates rather than incumbents sure to win, with the lame won-lost records of Robert Kennedy and Humphrey.
+    n: '[[w.buchanan-greatest-comeback]], 99. Names: Nixon, Robert Kennedy, Humphrey. Check: the analysts and the days; Buchanan names none.'
+    tags: [name:nixon-richard-m, name:kennedy-robert-f, name:humphrey-hubert-h]
+  - id: cal.1966-11.elections-1968-nixon-5
+    when: Nov., after the election
+    date: 1966-11
+    at: after 1966-11-08
+    place: new-york-city
+    thread: elections-1968-nixon
+    c: 'Scores of new congressmen owe Nixon, and even losing candidates thank him for coming in. Tom Evans, by Buchanan''s account, to Buchanan: "I don''t think you''re going back to St. Louis."'
+    n: '[[w.buchanan-greatest-comeback]], 101. Made public: 2014 ([[w.buchanan-greatest-comeback]], 101). Names: Nixon, Evans, Buchanan.'
+    tags: [name:nixon-richard-m, name:tom-evans, name:buchanan-patrick-j]
+  - id: cal.1966-11.press-and-broadcasting-5
+    when: Nov., after the election
+    date: 1966-11
+    at: after 1966-11-08
+    place: st-louis
+    thread: press-and-broadcasting
+    also: [elections-1968-nixon]
+    c: 'Buchanan writes a 2,000-word "Nixon: GOP''s Big Winner in ''66"; Amberg runs it under his own byline on the front page of the *Globe-Democrat*''s Features section one weekend. Thousands of reprints go to columnists, reporters, editorial writers and party leaders; widely quoted, without attribution.'
+    n: '[[w.buchanan-greatest-comeback]], 101. Made public: 2014 ([[w.buchanan-greatest-comeback]], 101). Names: Buchanan, Amberg, Nixon.'
+    tags: [name:buchanan-patrick-j, name:richard-h-amberg, name:nixon-richard-m]

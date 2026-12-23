@@ -1515,6 +1515,16 @@ entries:
         - 'w.gaulle-discours-et-messages-5 chronology, 1966: 1'
         - 'w.gaulle-lettres-notes-et-carnets-1987 Aide-mémoire chronologique, Aug. 25–Sept. 12, 1966: 2'
     tags: [name:de-gaulle-charles, polity:fr]
+  - id: cal.1966-09-07.press-and-broadcasting
+    when: Sept. 7
+    date: '1966-09-07'
+    thread: press-and-broadcasting
+    also: [republican-party, conservative-movement]
+    follows:
+      - cal.1966-08-24.republican-party
+    c: 'David Broder, in the *Washington Post*, "Nixon''s Shoreham Meeting": the story of Nixon''s session with leaders of the Right. *National Review*: Nixon''s first meeting with most of the conservatives there.'
+    n: '[[w.buchanan-greatest-comeback]], 43. Names: Broder, Nixon. Check: Buchanan dates the column Sept. 7; [[cal.1966-08-24.republican-party]] has Broder''s account of the meeting on Aug. 25.'
+    tags: [name:broder-david-s, name:nixon-richard-m]
   - id: cal.1966-09-08.economy
     when: Sept. 8
     date: '1966-09-08'
@@ -5510,13 +5520,14 @@ entries:
     place: washington
     thread: vietnam-asian-trip
     c: 'The White House: Johnson to meet at Manila, Oct. 23–25, the leaders of South Vietnam and the Pacific countries with forces there.'
-    n: '[[w.gibbons-u-s-government-and]], IV, 440. To check: [*New York Times*, Sept. 29, 1966](https://timesmachine.nytimes.com/timesmachine/1966/09/29/issue.html) (cited by [[w.gibbons-u-s-government-and]], IV, 440 n.4). Check: the day of the announcement. See [[cal.1966-09-26.vietnam-asian-trip]]. Names: Johnson.'
+    n: '[[w.gibbons-u-s-government-and]], IV, 440; [[w.buchanan-greatest-comeback]], 81. To check: [*New York Times*, Sept. 29, 1966](https://timesmachine.nytimes.com/timesmachine/1966/09/29/issue.html) (cited by [[w.gibbons-u-s-government-and]], IV, 440 n.4). Check: the day of the announcement. See [[cal.1966-09-26.vietnam-asian-trip]]. Names: Johnson.'
     src:
       c: f89a1ade
       rows:
         - 'w.gibbons-u-s-government-and IV, 440: all'
         - 'w.gibbons-u-s-government-and IV, 440 n: all'
         - 'via x.1966-09-29.new-york-times-sept-29-1966-2: all'
+        - 'w.buchanan-greatest-comeback 81: all'
     tags: [name:johnson-lyndon-b, a:place:manila, a:polity:rvn]
     time_range:
       - 1966-09-28T13:00Z
@@ -7207,6 +7218,69 @@ entries:
     c: U Thant announces he will not accept another term, the United Nations being unable to end the Vietnam war.
     n: '[[w.gaulle-discours-et-messages-5]], Apr. 30, 1966, at the Élysée, n.55. Names: U Thant. Check: the day.'
     tags: [name:u-thant, org:un]
+  - id: cal.1966-09.republican-party-2
+    when: Sept., early
+    date: 1966-09
+    at: before 1966-09-11
+    place: newport
+    thread: republican-party
+    also: [elections-1968-nixon, conservative-movement]
+    c: Newport, R.I. Flown there by private plane, Nixon meets another cast of conservative writers and leaders at the estate of Wiley Buchanan, Eisenhower's chief of protocol; Phil Crane of Illinois flies back with them. Before the fall campaign Nixon has working relations with the organized Right, many of it signalling support for 1968.
+    n: '[[w.buchanan-greatest-comeback]], 42–43. Names: Nixon, Buchanan, Wiley Buchanan, Crane.'
+    tags: [name:nixon-richard-m, name:buchanan-patrick-j, name:buchanan-wiley-t-jr, name:crane-philip-m]
+  - id: cal.1966-09.press-and-broadcasting
+    when: Sept.
+    date: 1966-09
+    thread: press-and-broadcasting
+    also: [conservative-movement, elections-1968-nixon]
+    c: 'Evans and Novak on Huston''s part and the Newport gathering: the key figure Nixon''s new "research assistant," Buchanan, unknown in national politics, a thorough-going conservative close to Young Americans for Freedom; the Shoreham meeting a blunder, giving "the Republican left bountiful ammunition to use in painting Nixon as the Goldwater candidate in 1968."'
+    n: '[[w.buchanan-greatest-comeback]], 43–44. Names: Evans, Novak, Huston, Buchanan, Nixon.'
+    tags: [name:evans-rowland-jr, name:novak-robert-d, name:huston-tom-charles, name:buchanan-patrick-j, name:nixon-richard-m]
+  - id: cal.1966-09.press-and-broadcasting-2
+    when: Sept.
+    date: 1966-09
+    thread: press-and-broadcasting
+    also: [republican-party]
+    c: Buchanan's long letter to the *Washington Post*, listing Nixon's meetings in Washington over the two days he met the conservatives; the *Post* prints it in full.
+    n: '[[w.buchanan-greatest-comeback]], 44. Names: Buchanan, Nixon.'
+    tags: [name:buchanan-patrick-j, name:nixon-richard-m, ok:fields-place]
+  - id: cal.1966-09.elections-1966-2
+    when: Sept.
+    date: 1966-09
+    place: fairbanks
+    thread: elections-1966
+    also: [conservative-movement, elections-1968-nixon]
+    c: Fairbanks. Nixon, speaking for the State ticket under Hickel, refuses at a press conference to endorse McKinley, the Senate nominee and a Bircher, and leaves his name out of his speech; McKinley walks out as Nixon sits down. The *Washington Post* heads it "Nixon Rebuff to Bircher Jolts Alaskan Alliance."
+    n: '[[w.buchanan-greatest-comeback]], 58. Names: Nixon, Hickel, McKinley.'
+    tags: [name:nixon-richard-m, name:hickel-walter-j, name:lee-mckinley]
+  - id: cal.1966-09.elections-1968-nixon
+    when: Sept.
+    date: 1966-09
+    thread: elections-1968-nixon
+    follows:
+      - cal.1966-09.elections-1966-2
+    c: 'Nixon, back, to Buchanan: McKinley seemed a decent fellow and took the cut with good grace; Nixon, by Buchanan''s account, feels bad, knowing Republicans had done the same to him.'
+    n: '[[w.buchanan-greatest-comeback]], 58. Made public: 2014 ([[w.buchanan-greatest-comeback]], 58). Names: Nixon, Buchanan, McKinley.'
+    tags: [name:nixon-richard-m, name:buchanan-patrick-j, name:lee-mckinley]
+  - id: cal.1966-09.elections-1966-3
+    when: Sept.
+    date: 1966-09
+    thread: elections-1966
+    also: [elections-1968-nixon]
+    c: 'On the road in September, Nixon leaves Buchanan in New York to do the political advance, calling each district''s candidate and manager for what to stress and avoid, local news and feuds, the price of milk and bread as inflation becomes an issue, a college''s nickname; three or four districts a day. At the end of the first week Woods calls him out to write speech inserts; he flies to Milwaukee and hands the advance to Sears, who phones him what goes on in each district, conflicts, rumors and scandals. The traveling staff is small: Davies, Woods, at times McWhorter, and Hillings.'
+    n: '[[w.buchanan-greatest-comeback]], 58–60. Made public: 2014 ([[w.buchanan-greatest-comeback]], 58–60). Names: Nixon, Buchanan, Woods, Sears, Davies, McWhorter, Hillings.'
+    tags: [name:nixon-richard-m, name:buchanan-patrick-j, name:woods-rose-mary, name:sears-john-p, name:john-davies, name:hillings-patrick-j, ok:fields-place, name:charlie-mcwhorter]
+  - id: cal.1966-09.elections-1966-4
+    when: Sept., after the 28th
+    date: 1966-09
+    at: after 1966-09-28
+    thread: elections-1966
+    also: [vietnam-asian-trip]
+    follows:
+      - cal.1966-09-28.vietnam-asian-trip
+    c: 'Nixon on the Manila meeting''s nearness to the midterms: is it a "quest for peace or a quest for votes?" "There have been many firsts in the Johnson Administration, but this is the first time a President may have figured the best way to help his party is to leave the country."'
+    n: '[[w.buchanan-greatest-comeback]], 81. Names: Nixon, Johnson.'
+    tags: [name:nixon-richard-m, name:johnson-lyndon-b, ok:fields-place]
   - id: cal.1966-09-30.france
     when: Sept. 30
     date: '1966-09-30'
