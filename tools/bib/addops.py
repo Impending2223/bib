@@ -31,7 +31,8 @@ STYLE
     the seeded row for the same item gives way to the reader's letters. A `cite` without units, on an entry with a
     stored map, adds the item's mechanical row (`all`, or `?` where it has a parenthetical), as a seeding would: so
     the map comes out the same whichever patch lands first, but for the order of its rows.
- 3. `primary`: the sentence goes first in the note, unless a link it holds is already in the note.
+ 3. `primary`: the sentence goes first in the note, unless a link it holds is already in the note. Another source's
+    item on the same page of *Cankao xiaoxi* or FBIS ("(UPI)" beside "(AFP)") is another cite, and goes in.
  4. `to-check`: each item joins "To check:" (made, where there is none, before "See" and "Names:"), unless its card is
     already cited, read or not, or its text already stands there.
  5. `check`: a sentence beginning "Check:", put after the works and before "To check:", "See" and "Names:", unless the
@@ -166,7 +167,7 @@ def cite(e, body):
     elif k[0] != "card" or not k[2]:
         return None, f"cite needs a card with a pinpoint (a number or a link): {item!r}"
     card = k[1]
-    row_key = k[2] if lm else f"{card} {k[2]}"
+    row_key = claims.with_source(k[2] if lm else f"{card} {k[2]}", item)     # claims.py, STYLE 11
     if body.get("units") and not _units_ok(e, body["units"]):
         return None, f"units {body['units']!r} not in the entry's {len(claims.units(e.get('c') or ''))}"
     e, target, err = _target(e, body)
@@ -190,7 +191,7 @@ def cite(e, body):
     if body.get("units"):
         new["src"] = _with_row(new, f"{row_key}: {body['units']}", replaces=row_key)
     elif e.get("src"):                         # a stored map takes the item's mechanical row, as a seeding would
-        new["src"] = _with_row(new, f"{row_key}: {'?' if k[3] else 'all'}")
+        new["src"] = _with_row(new, f"{row_key}: {'?' if claims.limited(item, k[3]) else 'all'}")
     return new, None
 
 
@@ -209,11 +210,17 @@ def primary(e, body):
         body = dict(body, units=target)
     new = dict(e)
     n = e.get("n") or ""
-    if not any(url in n for _, url in links):
+    named = {}                                 # a digest's items, by link: each its source (claims.py, STYLE 11)
+    for it in claims.note_parts(text)[0]:
+        if claims.source_of(it):
+            named.update({url: claims.with_source(url, it) for _, url in claims.LINK.findall(it)})
+    have = {claims.with_source(url, it) for it in claims.note_parts(n)[0] for _, url in claims.LINK.findall(it)}
+    if not any(url in n for _, url in links) or set(named.values()) - have:
         new["n"] = (text if text.endswith(".") else text + ".") + (" " + n if n else "")
     if body.get("units"):
         for _, url in links:
-            new["src"] = _with_row(new, f"{url}: {body['units']}", replaces=url)
+            key = named.get(url, url)
+            new["src"] = _with_row(new, f"{key}: {body['units']}", replaces=key)
     return new, None
 
 

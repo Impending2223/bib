@@ -21,7 +21,7 @@ import re
 
 from . import store
 
-ITEM =(r"\[\[w\.[^\]]+\]\](?:,[^;.\[\]()]*(?:\.[^;\s][^;.\[\]()]*)*)?(?: \((?:[^()]|\([^()]*\))*\))?")
+ITEM =(r"\[\[w\.[^\]]+\]\](?:,[^;.\[\]()]*(?:\.[^;\s][^;.\[\]()]*)*)?(?: \((?:[^()]|\([^()]*\))*\))*")
 CARD = re.compile(r"\[\[(w\.[^\]|]+)")
 # a sentence ends at ". " before a capital, a bracket, a quotation or an asterisk; abbreviations kept by a short list.
 # TITLES, a person's title or rank before his name, never end a sentence ("with Mrs. Johnson", "led by Col. Suharto";
