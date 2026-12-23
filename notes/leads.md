@@ -3498,3 +3498,10 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 
 - The further D.D.F. numbers the notes send to (1961-II, nos. 217, 306 and others; 1962): not read for this run.
 - The unprinted or separately printed records the notes name (26 rows in the witness registry, `part_of: w.ddf-1962`): none read.
+
+## AAPD 1962, nos. 130-152 (aapd-1962-r06, merged Dec. 23, 2026)
+
+- cal.1962-04-03.west-germany: FRUS 1961-63, XIV-XV, microfiche supplement, Western Europe; Berlin, docs. 320-321 (no. 150, 714 n.6), Kennedy and Grewe.
+- cal.1962-04-02.west-germany: Sulzberger, *The Last of the Giants*, 866-869, and *New York Times*, Apr. 4 and 7, 1962, p. 4.
+- cal.1962-03-19.berlin-and-vienna-3: General von Butler to the Defence Ministry, message 169, Mar. 19, 1962 (no. 132, 634, in the text): no witness edge, as the text gives no note.
+- The Schäfer of no. 152 (Ministerialdirektor, Interior) is tagged hans-schafer on the volume's index of persons alone: a second look.
