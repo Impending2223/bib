@@ -41,7 +41,7 @@ Nothing is set aside. Each document's points are in its entries; where a point i
 - Goldberg's talk with the Egyptian ambassador: to place it in time from the Johnson Library or the State Department file.
 - Johnson's 1966 letters to King Hussein: referred to in doc. 276; the letters themselves are not in the copy.
 - Wiesner's reference to a U.S.–Israel desalting announcement (cal.1966-02-28.middle-east): before the span begins; the announcement's day to find.
-- Belaúnde's letter (cal.1966-02-21.latin-america-peru): the day it came; the copy gives "by Feb. 21".
+- Belaúnde's letter (cal.1966-02-21.latin-america-peru-2): the day it came; the copy gives "by Feb. 21".
 - Mann's Feb. 19 memo (cal.1966-02-19.latin-america-peru-2): the text is not in the copy.
 - Koren's memo to Hughes (cal.1966-02-23.china): the text is not declassified in the copy.
 - Berger's trip with Bundy to Taipei, Mar. 10–12: in the future of the span; the entries that refer to it are dated before it.

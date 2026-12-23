@@ -3,24 +3,6 @@ by: frus-1966-04-2 (Sonnet reader), Dec. 22, 2026
 ops:
 - add:
     entry:
-      id: cal.thread.tunisia
-      s: Tunisia
-      c: 'Tunisia: Bourguiba''s government, U.S. aid and relations abroad.'
-      parent: africa
-      tags: []
-    section: th
-    after: cal.thread.africa-wheelus
-- add:
-    entry:
-      id: cal.thread.latin-america-mexico
-      s: Mexico
-      c: 'Mexico: its government, its economy and its dealings with the United States and Central America.'
-      parent: latin-america
-      tags: []
-    section: th
-    after: cal.thread.latin-america-honduras
-- add:
-    entry:
       id: cal.1966-04-09.france
       when: Apr. 9
       date: '1966-04-09'
@@ -133,8 +115,8 @@ ops:
       place: vientiane
       follows:
       - cal.1966-04-09.laos-3
-      c: 'Sullivan: the Lao government would not object to hot pursuit of the Viet Cong across the ill-defined border, but to a public claim of the right; secrecy will not hold. Change the rules and hold them to named officers under COMUSMACV, answering a leak "We do not answer hypothetical questions", or in a real case "no comment"; or decide at home and tell the field only when a case arises. Flat denial would be best but will not be accepted. Never claim "authority" in public; no need yet to raise it with the Lao government.'
-      n: '[FRUS 1964–68, XXVIII, doc. 231](https://history.state.gov/historicaldocuments/frus1964-68v28/d231) (telegram 1076, sent 0515Z). Made public: FRUS 1964–68, XXVIII (1998). Names: Sullivan.'
+      c: 'Sullivan: the Lao government would not object to hot pursuit of the Viet Cong across the ill-defined border, but to a public claim of the right; secrecy will not hold. Change the rules and hold them to named officers under COMUSMACV, answering a leak "We do not answer hypothetical questions", or in a real case "no comment"; or decide at home and tell the field only when a case arises. Flat denial would be best but will not be accepted. Never claim "authority" in public; he would feel it an "improvement" to discuss it with the Lao government, and asks to comment again once Washington agrees what it intends.'
+      n: '[FRUS 1964–68, XXVIII, doc. 231](https://history.state.gov/historicaldocuments/frus1964-68v28/d231) (telegram 1076, sent 0515Z). Made public: FRUS 1964–68, XXVIII (1998). Names: Sullivan. Check: the sentence on discussing it with the Lao government, which reads oddly as printed ("I would feel it improvement to discuss this matter with RLG").'
       tags:
       - name:sullivan-william-h
 - add:
@@ -441,7 +423,7 @@ ops:
       - egypt
       place: washington
       part_of: cal.1966-04-12.middle-east-yemen
-      c: 'Al-Aini: Harad failed because the Saudis would not let it take up the Hamid al-Din, Nasser having assured the Yemenis their exclusion was agreed, and Faisal seemed to back them; without outside pressure a "State of Yemen" could have been agreed. The Khamr conference of May 1965 showed Yemenis could unite, but Numan''s government that came of it lacked Saudi and Arab support and fell to Nasser''s opposition; that weakness, not Faisal, drove Nasser to Jidda.'
+      c: 'Al-Aini: the Harad conference of November–December 1965 failed because the Saudis would not let it take up the Hamid al-Din, Nasser having assured the Yemenis their exclusion was agreed, and Faisal seemed to back them; without outside pressure a "State of Yemen" could have been agreed. The Khamr conference of May 1965 showed Yemenis could unite, but Numan''s government that came of it lacked Saudi and Arab support and fell to Nasser''s opposition; that weakness, not Faisal, drove Nasser to Jidda.'
       n: '[FRUS 1964–68, XXI, doc. 399](https://history.state.gov/historicaldocuments/frus1964-68v21/d399) (the Harad and Khamr conferences). Made public: FRUS 1964–68, XXI (2000). Names: al-Aini, Nasser, Faisal, Numan.'
       tags:
       - name:aini-muhsin-al
@@ -508,8 +490,8 @@ ops:
       also:
       - britain
       place: washington
-      c: 'The Senior Interdepartmental Group, Walt Rostow and Acheson attending: Americans to talk urgently with the British, to learn their thinking and say ours, that the United States will not be drawn in militarily and that sanctions have gone as far as is profitable; force would be without it; it weighs what it might do toward a speedy political settlement.'
-      n: '[FRUS 1964–68, XXIV, doc. 532](https://history.state.gov/historicaldocuments/frus1964-68v24/d532) (the fifth meeting; other items not printed). Made public: FRUS 1964–68, XXIV (1999). Names: Rostow, Acheson.'
+      c: 'The Senior Interdepartmental Group, Walt Rostow and Acheson attending: Americans to talk urgently with the British, to learn their thinking and say ours, that the United States will not be drawn in militarily and that sanctions have gone as far as is profitable; force would be without it; it weighs what it might do toward a speedy political settlement. The meeting, set for Apr. 5, was put off to this day.'
+      n: '[FRUS 1964–68, XXIV, doc. 532](https://history.state.gov/historicaldocuments/frus1964-68v24/d532) (the fifth meeting; other items not printed). [FRUS 1964–68, XXIV, doc. 531](https://history.state.gov/historicaldocuments/frus1964-68v24/d531) (n.1: the fifth meeting set for Apr. 5, held Apr. 12). Made public: FRUS 1964–68, XXIV (1999). Names: Rostow, Acheson.'
       tags:
       - name:rostow-walt-w
       - name:acheson-dean-g
@@ -781,10 +763,10 @@ ops:
       - ok:fields-time
 - add:
     entry:
-      id: cal.1966-04-14.latin-america-mexico
+      id: cal.1966-04-14.latin-america-2
       when: Apr. 14–15
       date: '1966-04-14'
-      thread: latin-america-mexico
+      thread: latin-america
       time: 1966-04-15T03:30Z
       time_zone: America/Mexico_City
       place: mexico-city
@@ -794,14 +776,15 @@ ops:
       - name:johnson-lyndon-b
       - name:diaz-ordaz-gustavo
       - name:rodriguez-adame
+      part_of: cal.1966-04-14.latin-america
 - add:
     entry:
-      id: cal.1966-04-14.latin-america-mexico-2
+      id: cal.1966-04-14.latin-america-3
       when: Apr. 14
       date: '1966-04-14'
-      thread: latin-america-mexico
+      thread: latin-america
       place: mexico-city
-      part_of: cal.1966-04-14.latin-america-mexico
+      part_of: cal.1966-04-14.latin-america
       c: Johnson, recalling a visit to President-elect López Mateos at Acapulco with issues then open, the Chamizal and Colorado salinity now settled, proposes panels for exchanges in new fields, Freeman to advise on farming, Mann on the economy and cotton, Mexican artists such as Cantinflas to tour, and leaders for Mexican-Americans. Díaz Ordaz agrees, but would send no painters, many Communists. They discuss meeting at Big Bend and Amistad Dam, on the Mexican side to spare him asking Congress leave.
       n: '[FRUS 1964–68, XXXI, doc. 356](https://history.state.gov/historicaldocuments/frus1964-68v31/d356) (Cultural Exchange and Future Visits; n.2). Made public: FRUS 1964–68, XXXI (2004). Names: Johnson, Díaz Ordaz, López Mateos, Freeman, Mann, Moreno.'
       tags:
@@ -813,12 +796,12 @@ ops:
       - name:mario-moreno
 - add:
     entry:
-      id: cal.1966-04-14.latin-america-mexico-3
+      id: cal.1966-04-14.latin-america-4
       when: Apr. 14
       date: '1966-04-14'
-      thread: latin-america-mexico
+      thread: latin-america
       place: mexico-city
-      part_of: cal.1966-04-14.latin-america-mexico
+      part_of: cal.1966-04-14.latin-america
       c: Both find Mexico's economy doing very well, at "takeoff", and that it should help poorer countries, Central America most. Díaz Ordaz, lately there, was amused to find Mexico seen as the "Colossus of the North" in Guatemala. He wants the border in-bond warehouses, which pay neither government, settled. He is delighted by the Ex-Im loan to PEMEX, breaking a taboo; the 1964 credit for Soviet drilling gear had brought equipment far inferior. At luncheon he tells Mrs. Johnson of his Central American trip, and Johnson may send her on one.
       n: '[FRUS 1964–68, XXXI, doc. 356](https://history.state.gov/historicaldocuments/frus1964-68v31/d356) (Mexican Economy, In-bond Warehouses, Ex-Im Loan to PEMEX, Central American Trip). Made public: FRUS 1964–68, XXXI (2004). Names: Johnson, Díaz Ordaz, Lady Bird Johnson.'
       tags:
@@ -828,15 +811,15 @@ ops:
       - ok:fields-time
 - add:
     entry:
-      id: cal.1966-04-14.latin-america-mexico-4
+      id: cal.1966-04-14.latin-america-5
       when: Apr. 14
       date: '1966-04-14'
-      thread: latin-america-mexico
+      thread: latin-america
       also:
       - latin-america-dominican-republic
       - cuba
       place: mexico-city
-      part_of: cal.1966-04-14.latin-america-mexico
+      part_of: cal.1966-04-14.latin-america
       c: Johnson tells Carrillo Flores he had to act on the Dominican Republic when Bennett called while the embassy was fired on, and that Castro told the British ambassador in Havana the Soviets let Cuba down badly twice, over the missiles and the Dominican Republic; Carrillo makes no comment. Cuba, the Dominican Republic and the OAS go unmentioned between the Presidents, who dedicate a statue of Lincoln during the visit.
       n: '[FRUS 1964–68, XXXI, doc. 356](https://history.state.gov/historicaldocuments/frus1964-68v31/d356) (Cuba, Dominican Republic and OAS; n.1, the statue). Made public: FRUS 1964–68, XXXI (2004). Names: Johnson, Carrillo Flores, Bennett, Castro, Díaz Ordaz.'
       tags:

@@ -2857,3 +2857,14 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - Komer to Williams, Feb. 9, on Ethiopia (FRUS XXIV, doc. 309, another list); the date of Haynes's covering memorandum (doc. 310 n.5) is not given (cal.1966-02-11.ethiopia).
 - The passages the volumes cut: FRUS IV, doc. 71 (U.S.-Indian relations, closing remarks), XVIII, doc. 270 (unrelated matters); Johnson Library Tape F66.04.
 - FRUS XXXIII, docs. 254 and 263 (CIA on NSAM 341, Sept. 1966): not read (cal.1966-09.intelligence).
+
+## FRUS reading list 1966-02-3 (frus-1966-02-3, both readers, merged Dec. 23, 2026)
+
+- The unprinted records named in the footnotes, in the witness file and in the entries' "To check" (among them Komer to Johnson, Feb. 14; Embassy Bonn 2492; the Bethe Panel report of Feb. 28; Mann to Hooper; FRUS XXIV, doc. 310).
+- De Gaulle's press conference of Feb. 21, the text: *American Foreign Policy: Current Documents*, 1966, 316-17, 381-83; *Discours et messages*, V, 6-23 (cal.1966-02-21.france-2).
+- XIII, doc. 132: the press release, *Department of State Bulletin*, Mar. 7, 1966, 368 (cal.1966-02-18.europe-and-the-alliance-2).
+- NIE 36-66 and NIE 80/90-66: the Discussion sections are not printed (cal.1966-02-17.middle-east-2, cal.1966-02-17.latin-america).
+- FRUS XXIII, doc. 464: the 303 Committee's other subjects are omitted (cal.1966-02-17.congo).
+- FRUS XXI, doc. 262: Faisal's letter and Johnson's reply: not read (cal.1966-02-21.saudi-arabia-3).
+- Herz's letter gives no date for Mansur's assassination and names a colleague only as "Alan" (FRUS XXII, doc. 120; cal.1966-02-21.iran).
+- Identities not settled: the JUSMG chief in Spain, Gen. Wilson and General Prado (XII, doc. 195); George of G/PM and Baker of EUR (X, doc. 115).
