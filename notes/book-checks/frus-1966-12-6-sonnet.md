@@ -27,7 +27,7 @@ Folded: `cal.1966-12-02.defense-abm-2` into 12-1's `cal.1966-12-02.defense-abm`;
 | cal.1964-01-21.testing | cite of the document |
 | cal.1964-10-18.soviet-union | cite of the document |
 | cal.1966-06-16.vietnam-congress | cite of the document |
-| cal.1960-01-18.economy | words and cite |
+| cal.1960-01-18.defense-6 | cite of the document |
 | cal.1966-01-24.economy | words and cite |
 | cal.1966-10-07.europe-and-the-alliance | words and cite |
 | cal.1966-07-26.transition-and-staff | words and cite |

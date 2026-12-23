@@ -4375,3 +4375,13 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 ### Days, places and names to find
 - Fred Green of INR/RFE, so printed (FRUS XXVII, doc. 195 n.1): perhaps Fred Greene (`cal.1966-10-05.cambodia`).
 - FRUS XXVII, doc. 326 n.6 dates the Department of State Bulletin Oct. 7; the statement is in the issue of Oct. 31, 1966, 669 (`cal.1966-10-07.thailand`).
+
+## FRUS documents of Oct. 11-13, 1966 (frus-1966-10-3, Dec. 23, 2026)
+
+### Sources not reached
+- The UNTSO complaints on the Oct. 7 and 8 incidents (the two Mixed Armistice Commissions) and U.N. doc. S/7536 (`cal.1966-10-11.israel`, `cal.1966-10-10.israel`).
+- Johnson's and Souvanna's statements to the press, New York, Oct. 13: *American Foreign Policy: Current Documents, 1966*, 718-720; the Public Papers (`cal.1966-10-13.laos-5`).
+
+### Days, places and names to find
+- National: whether the four powers' ambassadors saw Eshkol on Oct. 11 (`cal.1966-10-11.israel-3`).
+
