@@ -14,7 +14,7 @@
 
 ## Passed over
 
-None. Acts known only from footnotes are entered: the defence staff note of Jan. 12 (`cal.1960-01-12.testing-2`), Bouabid's call of Jan. 21 (`cal.1960-01-21.testing-3`), the Tunisian protest note of Jan. 23 (`cal.1960-01-23.testing-6`), Parodi's démarche of Jan. 26 (`cal.1960-01-26.testing-3`), and Mokaddem's call on Nador of Jan. 27 (`cal.1960-01-27.africa-7`).
+None. Acts known only from footnotes are entered: the defence staff note of Jan. 12 (`cal.1960-01-12.testing-2`), Bouabid's call of Jan. 21 (`cal.1960-01-21.testing-3`), the Tunisian protest note of Jan. 23 (`cal.1960-01-23.testing-4`), Parodi's démarche of Jan. 26 (`cal.1960-01-26.testing-3`), and Mokaddem's call on Nador of Jan. 27 (`cal.1960-01-27.africa-7`).
 
 ## Leads
 
@@ -22,5 +22,5 @@ None. Acts known only from footnotes are entered: the defence staff note of Jan.
 - No `czechoslovakia` thread exists in the tree. None of these documents needs it; `soviet-union-czechoslovakia` was not used.
 - The Jan. 1 Kremlin talk: Dejean's telegram is dated Jan. 2 and reports the talk; the FRUS entry is dated Jan. 1. The date of the DDF talk is not confirmed (the add-words on `cal.1960-01-01.berlin-and-vienna` give the cite and say so).
 - Massu's interview: the month-only entry `cal.1960-01.africa-algeria-morocco` and `cal.1960-01-19.africa-algeria-morocco-5` could carry `[[w.ddf-1960]], I, no. 25, 54–55`; not done.
-- The Feb. 8 Bizerte entries from FRUS (`cal.1960-01-25.africa`, `-2`) could take a cite to no. 34 (done through the new `cal.1960-01-25.africa-4`); not done.
+- The Feb. 8 Bizerte entries from FRUS (`cal.1960-01-25.africa`, `-2`) could take a cite to no. 34 (done through the new `cal.1960-01-25.africa-3`); not done.
 - The volume spells the Tunisian minister Mokkadem; the tree's key is `mokaddem-sadok`.

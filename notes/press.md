@@ -37,6 +37,7 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1963-08-07 | Associated Press | dispatch from Stanford, "School Desegregation Seen Harming Students" | Hillson against busing to break segregation | *Civil Rights: The President's Program, 1963*, 300 (reprinted); run s1731-3
 1963-09-07 | *Washington Star* | report, "School Racial Balance Plan Upset by Court" | Justice Baker's ruling and the Malverne order | *Civil Rights: The President's Program, 1963*, 393-94 (reprinted); run s1731-3
 1960-03-10 | *Le Monde* | news report (not said to be front page) | the arrests and internments discussed at the Algerian Affairs Committee of Mar. 9 | de Gaulle, *Lettres, notes et carnets*, VIII, 338
+1965-09-20 | New China News Agency | report | a U.S. F-104 shot down over Hainan, Captain Smith captured | FRUS 1964-68, XXX, doc. 137 n.4 | frus-1966-03-3
 1960-01-04 | *Newsweek* | article, "Hound Dog" | the Air Force's missile strike force built on Hound Dog and the B-52G | [[w.cankao-xiaoxi]], Jan. 26, 1960, 3
 1960-01-05 | *L'Humanité* | series, Vidal, Jan. 5-9 | "Dawn on the Roof of the World", five full pages from Tibet | [[w.cankao-xiaoxi]], Jan. 26, 1960, 4
 1960-01-11 | *New York Times* | article by Truman | a bipartisan approach to the summit | [[w.cankao-xiaoxi]], Jan. 26, 1960, 3
@@ -95,8 +96,11 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1966-02-22 | *Pravda* | article | the Sinyavsky-Daniel trial does not touch literary life | FRUS 1964-68, XIV, doc. 152 | frus-1966-02-4
 1966-02-27 | *Sunday Express* (London) | article by Douglas-Home, presumably ghosted | the election issues; vote Conservative against satellite status to the U.S. | FRUS 1964-68, XII, doc. 258 | frus-1966-02-4
 1966-02-28 | *New York Times* | story from Cairo | a desalting plan like the Israeli one may be under consideration | FRUS 1964-68, XXXIV, doc. 146 | frus-1966-02-4
+1966-03 (day not given; before Mar. 16) | *New York Times* | article | a mention of Rusk's confidential talk with Gromyko of autumn 1965 on arms for the Near East | FRUS 1964-68, XVIII, doc. 280 | frus-1966-03-3
 1966-03-02 | Reuters (Paris) | leak | the French action against NATO | FRUS 1964-68, XIII, doc. 134 | frus-1966-03-1
 1966-03-03 | *New York Times*, Lelyveld (day not given; by Mar. 3) | article | the Congo's government and its outlook | FRUS 1964-68, XXIII, doc. 465 | frus-1966-03-1
+1966-03-15 | U.S. newspapers (not named) | the day's papers | Humphrey's television remarks on China highlighted; the administration read as taking "containment, yes; isolation, no" | FRUS 1964-68, XXX, doc. 136 | frus-1966-03-3
 1966-04-01 | *New York Times* | story | Johnson reluctant to give one man Bundy's power; policy-making to shift back to State | FRUS 1964-68, XXXIII, doc. 164 | frus-1966-03-1
 1964-10-15 | *Pravda* | report | Dorticós met at the airport on Oct. 14 | [[w.khrushchev-1964-stenogrammy]], 484 n.75 | stenog-1964-2
 1964-10-16 | *Pravda* | report | the lunch for Dorticós on Oct. 15, Mikoyan speaking | [[w.khrushchev-1964-stenogrammy]], 484 n.75 | stenog-1964-2
+1961-09-22 | *New York Times* | report | Clay, at a reception in his honor, on West Germany accepting two Germanies | FRUS 1961-63, XIV, doc. 162 n.5 (cited); run frus-1961-09-10
