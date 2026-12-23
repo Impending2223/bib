@@ -578,9 +578,16 @@ CQ Weekly Report, 1968-06-07:
 
 ## National
 
+### de Gaulle, *Lettres, notes et carnets*, t. 9, the year 1962 (Dec. 22-23, 2026; notes/book-checks/lnc-09-1962-sonnet.md, -haiku.md)
+- cal.1962-09-28.middle-east: the day of the Shah's visit at which de Gaulle agreed to send a French expert to Iran; the note of Sept. 28 (265) gives none.
+- cal.1962-01-11.europe-and-the-alliance-france and the other letters answered: the incoming letters are registered as witnesses, not read; FRUS holds some (Kennedy, Dec. 31, 1961: FRUS 1961-63, XIV).
+- Gazetteer keys wanted: Baden-Baden, Courmayeur, Champs-sur-Marne, Reims, Les Rousses.
+- First names not given by the volume: Degraeve (cal.1962-01-07.france), Revol (cal.1962-03-06), Boulin, and the ministers of the draft list of Apr. 11 (228: Jacquinot, Fontanet, Bokanowski, Missoffe).
+- cal.1962.south-asia-2 ("Ayub Khan visits France", the year only): whether it is the visit of Sept. 15 (cal.1962-09-15.africa; chronology, 419).
+
 ### FRUS documents of March 1961, list 4 (Dec. 22-23, 2026; notes/book-checks/frus-1961-03-4.md)
 - cal.1960-12-28.indonesia-2: Eisenhower's letter to Sukarno on Pope is not printed in the documents read; FRUS 1958-60, XVII.
-- cal.1961-02-03.indonesia-2: Pauker's three Rand papers (RM-2619-RC, RM-2637-RC, D-8448) not read; rand.org.
+- cal.1961-02-03.indonesia-3: Pauker's three Rand papers (RM-2619-RC, RM-2637-RC, D-8448) not read; rand.org.
 - cal.1961-03-18.laos: the full memorandum of the Laos conversation, Central Files, 751J.00/3-1861, not printed.
 - cal.1961-03-18.soviet-union-3: the printed text breaks off at "perhaps the w" (V, doc. 47); the rest of Gromyko's remark.
 - cal.1961-03-16.congo-6: Tabs A-G of XXV, doc. 164 are not printed.
@@ -2906,3 +2913,73 @@ Not found in the calendar; each from memory, to be found in a source before it i
 ### Names not settled
 - Which "Wood" drafted the Sept. 26 plan for ambiguous aggression (XXIV, doc. 188 n.2): `cal.1961-09-26.laos-2`, untagged.
 - General Frontistis's first name: `cal.1961-09-24.europe-and-the-alliance-2`.
+### Akten zur Auswärtigen Politik der Bundesrepublik Deutschland 1961, documents 2-54 (patches `2026-12-22-aapd-1961-1-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
+- Document 26 (Carstens's record of Jan. 24, 1961: Beitz reports to Adenauer on Warsaw; talks with Poland to go through Copenhagen) is not on the run list; [[w.aapd-1961]], no. 26, 110-111, for a later run.
+- The gazetteer has no Maria Laach (Seehotel), where the meeting of Jan. 20, 1961 was held; [[w.aapd-1961]], no. 23, 91 n.3.
+- The day of the threat Zhou Enlai made to Subandrio, which is entered in the Feb. 1 entry of the talk; [[w.aapd-1961]], no. 33, 140-141. A record of Zhou's talks with him would give it.
+- The day of Rolf Toussaint's talk with van Scherpenberg on sending a Justice Ministry man to the Prague talks; what was weighed is entered in Osterheld's information of Jan. 25, 1961; [[w.aapd-1961]], no. 48, 198 n.4.
+- The Kroll telegram no. 1 (Jan. 2) and Spreti's Jan. 4 cable (sent Jan. 4 in Havana): the Havana times are not in the text layer's header; the time of sending is open.
+- Spaak's and Burgess's records of the Jan. 11 meeting, and Plehwe's telegram no. 29: not in the series; the entry says "To check".
+- Brentano's and Adenauer's marks on the Maria Laach memo (doc. 23): several "r[ichtig]" marks; one passage marked by Adenauer is unclear in the text layer and is a Check.
+- The Feb. 9 Adenauer–de Gaulle talk and the larger circle of the same day (doc. 41, not my unit): the two records should be read together by the reader of doc. 41.
+- Duckwitz's Apr. 27, 1961 draft plan (cited for doc. 23): not in this run.
+- The Bomboko list to the Léopoldville cabinet (Jan. 12): a lead for the Congo reader.
+- Klein's Jan. 11 request and the Gesamtdeutscher Ausschuss (doc. 22): the Klein record is not in hand.
+### De Gaulle, *Lettres, notes et carnets*, tome 10, the years 1964 and 1965 (patches `2026-12-22-lnc-10-1964-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
+- The messages de Gaulle answers (Chiang, Dec. 24, 1963; Khrushchev, Dec. 31, 1963, and Feb. 7, 1964; Macapagal, Jan. 22; Sihanouk, Apr. 22 and Aug. 8; Johnson, June 4 and Aug. 6; Souvanna Phouma, June 26; Erhard, July 16 and Dec. 16; Zhou Enlai, Oct. 17): told from the replies; the texts not read.
+- The letters and messages of 1965 de Gaulle answers (Adenauer, Apr. 5; Erhard, Apr. 7; Bourguiba, Apr. 27; Eshkol, May 3; Kekkonen, May 12; Nyerere, Sept. 4; Balewa, Sept. 16; the Shah, delivered Sept. 27; Kaunda, Nov. 2): witnesses registered, unread.
+- Louis Vallon's amendment on worker shareholding (the editor's note 51, to May 10, 1964): the year is not on these pages; the 1965 law.
+- The Petit-Clamart attempt (note 10), Massu's adoption of two children (note 61) and Parlier becoming de Gaulle's physician on Lichtwitz's death (note 66): no source read dates them.
+- The French courts' conviction of General Oufkir in his absence after the Ben Barka affair (the account of 1965): the court record.
+- Names to settle: the man of the note of Jan. 9, 1965 (the Petit-Clamart plotter in Switzerland); de Lattre; Jacquier's and Laboulaye's given names; the ministers in the draft list of Dec. 23, 1965; "Grankiewicz" (chronology, Sept. 1965).
+- The draft government list of Dec. 23, 1965: most names are unconfirmed in the book.
+- The speech of Jan. 27, 1965 at Delhi and the draft Franco-American treaty of Feb. 23, 1965: when and whether sent or given.
+- The Nov. 1964 telegram to Algiers: its day and the candidate's name are blank in the book.
+### De Gaulle, *Discours et messages*, vol. 5, the year 1966 (patches `2026-12-22-discours-5-1966-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
+- The messages of Johnson (Dec. 31, 1965) and de Gaulle's reply (Feb. 9, 1966), which the editor says will not be made public (note 41): whether either was later published.
+- The text of the Franco-Soviet Declaration of June 30, 1966 (note 76): not read.
+- The day and place of the Polynesian nuclear test de Gaulle watched (the chronology gives it within Sept. 3-15), and the days of the visits to Port-Vila and Guadeloupe.
+- The days of Couve de Murville's visit to Sofia (the Oct. 13 toast) and of the Bulgarian foreign minister's and deputy premier's visits to Paris.
+- No thread for Nepal or Belgium: the entries stand in `south-asia` and `europe-and-the-alliance`.
+- Jacques Tauraa and Gaston Flosse (French Polynesia): for the people register's next pass.
+- The gazetteer's rows for French territories (Djibouti, Nouméa, Papeete, Pirae, Taravao, Port-Vila) carry `in: fr`; the territory parents in `sources/polities.yaml` are for the session.
+### De Gaulle, *Discours et messages*, vol. 5, the year 1967 (patches `2026-12-22-discours-5-1967-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
+- The witnesses the editor's notes name (`inbox/witnesses/2026-12-22-discours-5-1967-sonnet.yaml`; Populorum progressio and the Ottawa communiqué of July 25 among them): none read.
+- *Populorum Progressio* and the Council of Ministers' communiqué of June 2: texts to check against the entries (`cal.1967-03-26.italy`, `cal.1967-06-02.france`).
+- The day of Lemnitzer's and Ailleret's examination of the troops' cooperation (`cal.1966-12-21.europe-and-the-alliance`; note 6).
+- Pisani's vote on the censure motion: note 52 gives May 22, note 13 and the chronology May 18; the calendar keeps May 18.
+- No thread for Ireland or Dahomey: the entries of Nov. 3 (Lynch) and Nov. 21 (Soglo) stand under `france`.
+### De Gaulle, *Discours et messages*, vol. 5, the year 1968 (patches `2026-12-22-discours-5-1968-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
+- Ceaușescu's welcome, toast and addresses of May 14-18, which de Gaulle answers (`cal.1968-05-14.comecon` and after): their words are not in the source; look in *Scînteia* and Agerpres.
+- Demirel's toast of Oct. 26 (`cal.1968-10-26.turkey`) and Lübke's of Feb. 3 (`cal.1968-02-03.west-germany`): not in the source.
+- El Baccouche (`cal.1968-04-04.france`): the Libyan premier's name as usually spelled.
+- Exchange control (`cal.1968-05.economy-franc`): the day it began, May 29 (note 66) or May 31 (chronology).
+- March of May 29 (`cal.1968-05-29.france-2`): the route, Bastille to Saint-Lazare (note 46) or Nation to République (the May 30 headnote).
+- The days of the four recognitions of Biafra (Ivory Coast, Gabon, Tanzania, Zambia), undated in note 68 (`cal.1968-09-09.france-8`).
+- Note 96 gives Oct. 12-22, 1968 for Apollo 8's flight round the moon: the flight of those weeks is Apollo 7 (`cal.1968-10-11.space`, Oct. 11-22); nothing told from the note.
+- The Viansson-Ponté article of Mar. 15 and the other witnesses the notes name (`inbox/witnesses/2026-12-22-discours-5-1968-*.yaml`): none read.
+- Mémoires de guerre (notes 14, 15, 40, 41, 70, 71): no card.
+- Name entries (Part III) proposed: Michel Droit, Pierre Viansson-Ponté.
+- No thread for Madagascar, Zambia or Nigeria: their entries stand under `france`, `africa`.
+## Documents diplomatiques français 1960, tome I, nos. 1-42 (ddf-1960-1a, merged Dec. 23, 2026)
+- `cal.1960-01-21.africa-7`: the day of the Ladgham talk (the Tunisian note of Jan. 28 gives Jan. 21, Boegner Jan. 22); look in Tunisian records.
+- `cal.1960-01.africa-algeria-morocco-2`: the day of Massu's and Challe's denials; *Le Monde*, Jan. 19-20, 1960.
+- `cal.1960-01-13.africa-algeria-morocco-2`: the Libyan prime minister's name; not in the pages read.
+## Documents diplomatiques français 1960, tome I, nos. 43-72 (ddf-1960-1b, merged Dec. 23, 2026)
+- `cal.1960-02-13.ghana-2`, `cal.1960-02-23.ghana`: the hour of the freeze of French assets and the day it took effect; *Ghanaian Times*, Feb. 13-24, 1960.
+- `cal.1960-02-01.west-germany`: note 121 n.2 dates Bonn telegram 414 "19 février", after the Feb. 2 telegram; the archive's telegram.
+- `cal.1960-01-07.united-nations-2` and the other Hammarskjöld itinerary entries: DDF 124 n.1 and the UN cables differ on the days at Brazzaville, Usumbura and Nairobi.
+- `cal.1960-01.testing`: the day and occasion of Macmillan's words at Accra on the tests.
+- `cal.1960-02-12.austria`: the premier who received Kreisky, not named in the note (Debré assumed).
+- `cal.1960-01-25.testing-2`: the days of the demonstrations in Tunisia, Libya and Ghana around the Tunis conference (DDF no. 53 gives a day, Jan. 31, for Morocco only).
+- `cal.1960-02-11.ghana`: the Accra telegrams 157-160 and 166-167 of Feb. 13, not printed; the only source seen for the threats at the Arena.
+- `cal.1960-02-02.berlin-and-vienna-3`: the West German memorandum of Feb. 2 itself, known here through the Quai's note of Feb. 11; German archives.
+- `cal.1960-02-05.congo-3`: the Belgian interior minister is "Lefèvre" in the text (141, 144), "Lefèbvre (René)" in the volume's index.
+- `director-pleskot`: Pleskot's given name; the volume's index gives none ("diplomate tchécoslovaque").
+- DDF no. 55, printed 144: De Schryver means to stress in due course that a Belgo-Congolese financial aid agreement would be highly desirable; check that `cal.1960-02-05.congo-4` tells it.
+- Guinea has no thread (C4): entries on Sékou Touré's government are filed under `africa`.
+## De Gaulle, Lettres, notes et carnets, tome 9, the year 1963 (lnc-09-1963, merged Dec. 23, 2026)
+- `cal.1963-02-07.philippines`: the volume prints "Peilhez, vice-président des Philippines" (pp. 423); written as Emmanuel Pelaez on the merger's assignment; check a Philippine source.
+- `cal.1963-03-01.france-2`: the ambassador to Brazil is printed "Baeyers" (p. 319); the calendar writes Baeyens.
+- Surnames only, left without name tags or register rows (no full name in the pages read): Giraud, Gosset, Baynas, Chabrand, Gérard, Damour, Vidal, Montoussé, Paucot, Merceron, Toutée, Vaxelaire, Ponchardier, Millet, Kergaravat, Rossard, de Pampelonne, General Détroyat.
+- Documents the editor's notes of 1963 point to, unread (no witness rows made): the Military Court of Justice's suppression (n.11); the reform of the Paris region, 1964 and 1968 (n.18); page 120 of Garçon's *L'Avocat et la morale* (n.24); the reproduction of the statement on Kennedy by radio, television and press (n.104); the NATO Standing Group (n.86).
