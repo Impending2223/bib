@@ -2633,3 +2633,17 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - The "Organisation des États" condemnation of Cuba the chronology dates July 28 (p. 478): which body and resolution.
 - The Abwehr documents, the Delouvrier note of July 27, Debré's letter of Nov. 25 and Boislambert's of Aug. 4: witnesses registered, not read.
 - The dossier behind de Gaulle's note to Tricot on a child named "de Gaulle" (p. 394 n.1): not in the copies read; `cal.1960-09.france-2`.
+
+### Akten zur Auswärtigen Politik der Bundesrepublik Deutschland 1961, documents 2-54 (patches `2026-12-22-aapd-1961-1-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
+
+- Document 26 (Carstens's record of Jan. 24, 1961: Beitz reports to Adenauer on Warsaw; talks with Poland to go through Copenhagen) is not on the run list; [[w.aapd-1961]], no. 26, 110-111, for a later run.
+- The gazetteer has no Maria Laach (Seehotel), where the meeting of Jan. 20, 1961 was held; [[w.aapd-1961]], no. 23, 91 n.3.
+- The day of the threat Zhou Enlai made to Subandrio, which is entered in the Feb. 1 entry of the talk; [[w.aapd-1961]], no. 33, 140-141. A record of Zhou's talks with him would give it.
+- The day of Rolf Toussaint's talk with van Scherpenberg on sending a Justice Ministry man to the Prague talks; what was weighed is entered in Osterheld's information of Jan. 25, 1961; [[w.aapd-1961]], no. 48, 198 n.4.
+- The Kroll telegram no. 1 (Jan. 2) and Spreti's Jan. 4 cable (sent Jan. 4 in Havana): the Havana times are not in the text layer's header; the time of sending is open.
+- Spaak's and Burgess's records of the Jan. 11 meeting, and Plehwe's telegram no. 29: not in the series; the entry says "To check".
+- Brentano's and Adenauer's marks on the Maria Laach memo (doc. 23): several "r[ichtig]" marks; one passage marked by Adenauer is unclear in the text layer and is a Check.
+- The Feb. 9 Adenauer–de Gaulle talk and the larger circle of the same day (doc. 41, not my unit): the two records should be read together by the reader of doc. 41.
+- Duckwitz's Apr. 27, 1961 draft plan (cited for doc. 23): not in this run.
+- The Bomboko list to the Léopoldville cabinet (Jan. 12): a lead for the Congo reader.
+- Klein's Jan. 11 request and the Gesamtdeutscher Ausschuss (doc. 22): the Klein record is not in hand.
