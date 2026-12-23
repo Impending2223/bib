@@ -3580,3 +3580,28 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - Michajlow of the Soviet embassy in East Berlin: no first name in the volume's index, so no row in `sources/people.yaml` and no name tag (`cal.1961-06-05.berlin-and-vienna-3`).
 - Kroll calls Thompson's talk with Khrushchev "yesterday" on May 25; the note dates it May 23 (no. 161, 718 n.2).
 - The Novosibirsk talk is Mar. 9 by the notes, Mar. 10 by Grewe (no. 162, 727).
+
+## Documents diplomatiques français 1960, tome I, nos. 175-206 (order 1; ddf-1960-1g, Sonnet, merged Dec. 23, 2026; notes/book-checks/ddf-1960-1g-sonnet.md)
+
+### To settle
+- `cal.1960-04-14.elections-1960-nixon`: the note dates the telegram Apr. 8 and the reception Apr. 14 (no. 204, 569 n.1); Washington telegrams 2150-2154.
+- `cal.1960-04-25.soviet-union-2`: the note dates the Baku speech Apr. 24, the telegrams Apr. 25.
+- `cal.1960-04-27.czechoslovakia`: the telegram of 8 a.m. speaks of that morning's talk as telegram 269, which no. 183 n.3 dates Apr. 16.
+- `cal.1960-05-02.tunisia`: the overflight "yesterday" may be May 1.
+- `cal.1960-05-27.africa-algeria-morocco`: whether the cantonal elections were held; *Année politique* 1960, 294-295.
+- `cal.1960-04-02.africa`: the day of the Mali accords (FRUS Apr. 2; DDF I, no. 206, 582 n.1, Apr. 4).
+
+### For a later run
+- DDF I, 562 n.1 (the footnote of no. 200, at 533 and 562): the Algerian Bureau's white paper in New York, May 6, and Bérard's comment on it, May 10; not yet told.
+
+## de Gaulle, *Lettres, notes et carnets*, t. 11, the year 1968 (lnc-11-1968, Sonnet, merged Dec. 23, 2026; notes/book-checks/lnc-11-1968-sonnet.md)
+
+### To settle
+- `cal.1968-09-04.congo`: the editor's note (1968 n.72) dates Kasavubu's deposition June 2, 1966; the calendar's `cal.1965-11-25.congo` has Mobutu's taking over on Nov. 25, 1965. No entry repeats the note's date.
+- `cal.1969-10-30.france`: the letter to Chevalier is printed among those of 1968 with the year 1969; the book's title is printed "Même à cheveux blancs", perhaps for "Môme". A facsimile or another printing.
+
+### For a later run
+- De Gaulle's speech at Villers-Cotterêts, July 1968 (added to `cal.1968-07-18.france`): text and day; [[w.gaulle-discours-et-messages-5]].
+- `cal.1968.middle-east`: who came from Lebanon to the Élysée in 1968 and when; the Élysée audiences, *Le Monde*.
+- The July 30 note as published in *Le Figaro*, Aug. 29, 1968: not read.
+- Colonel Rémy's article "Un vœu pour cette nouvelle année, le maréchal Pétain à Verdun" (1968 n.103): not found.
