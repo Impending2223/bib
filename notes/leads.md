@@ -4270,3 +4270,12 @@ Undated in the book, for another source:
 - Whether the July 1963 "action plan" for Laos is NSAM 249's or NSAM 256's: `cal.1963-07.laos`.
 - Which city Colby means (Paksé by the context): `cal.1965-10.laos`, `cal.1966-01.laos`.
 - The Philippine troops: Rostow (Aug. 11) has them arriving from September; the arrival begins Aug. 16: `cal.1966-08-11.philippines-5`, `cal.1966-08-16.vietnam-force-levels`.
+
+## FRUS documents of Aug. 26-31, 1966 (frus-1966-08-5, Dec. 23, 2026)
+
+### Sources not reached
+- FRUS 1964-68, XIII, 471-478, Johnson's talk with Erhard of Sept. 26 on offset and defense (cited by VIII, doc. 104): `cal.1966-09-24.economy`.
+- FRUS 1964-68, XXV, docs. 368-369 (Gandhi's letter given by Ambassador Nehru; Ayub's letter of Aug. 20), for their reader: `cal.1966-08-31.india`, `cal.1966-08-30.pakistan`.
+- The full CIA study "The Vietnamese Communists' Will to Persist", not found in the Johnson Library (IV, doc. 219 n.1): `cal.1966-08-26.vietnam-2`.
+- The records behind each "To check:" of the run.
+- The records of the 118th (Nov. 13, 1963) and 127th (Sept. 20, 1965) Warsaw meetings: `cal.1963-11-13.china-foreign`, `cal.1965-09-20.china-foreign`.
