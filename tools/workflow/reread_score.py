@@ -261,20 +261,23 @@ def second(refs, acts, ents, extras):
     """The Sonnet patches as handed in and before the reread, and what was added after each."""
     a2, e2, _ = answers("second")
     # the second round's early lines join the first round's answers, act by act
+    shown = collections.defaultdict(set)      # document -> finished lines judged again there
     early = collections.defaultdict(set)      # (arm, version) -> ids whose line then differed from the finished one
     for n in range(1, 1000):
         if not os.path.exists(rj.answers("second", n)):
             break
         for r in rj.rows_of("second", n):
-            if r["kind"] in ("entry", "context") and r["state"] != "merged":
+            if r["state"] == "merged":
+                shown[r["doc"]].add((r["arm"], "merged", r["id"]))
+            elif r["kind"] in ("entry", "context"):
                 for v in r["state"].split("+"):
                     early[r["arm"], v].add(r["id"])
     both = {}
     for i, (real, told) in acts.items():
         t = dict(told)
         if i in a2:
-            t.update({k: v for k, v in a2[i][1].items()  # a merged line judged again takes the second answer
-                      })
+            t = {k: v for k, v in t.items() if k not in shown[refs[i]["doc"]]}   # a line judged again takes the second answer
+            t.update(a2[i][1])
         both[i] = (real, t)
     grades = dict(ents)
     grades.update(e2)
