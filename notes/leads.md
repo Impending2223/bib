@@ -2870,3 +2870,20 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - The instruction Thompson carried out on Sept. 7 (Deptel 660, XIV, doc. 138): `cal.1961-09-07.berlin-and-vienna-3`.
 - The Soviet ambassador at Belgrade, not named (XXIV, doc. 175 n.2); `cal.1961-09-06.laos`.
 - Untold, for the audit: Gavin's warning to Couve that Moscow may charge the French would test for the U.S., Couve's answer, and Couve's assurance that the views would go to de Gaulle (VII-IX supp., doc. 49; `cal.1961-09-05.testing-4`).
+## FRUS of Oct. 7-10, 1961 (frus-1961-10-3, both readers, merged Dec. 23, 2026)
+### National
+- Bundy's memorandum of Sept. 22 to the Atomic Energy Commission, not found by the editors (FRUS 1961-63, VII, doc. 79 n.1); `cal.1961-09-22.testing`.
+- Ball to Kennedy and Stevenson's memorandum, Oct. 12 (VII, doc. 83 n.6); `cal.1961-10-12.testing-6`.
+- *Documents on Disarmament, 1961*, 537-42, 568, 578-79: Stevenson's statement of Oct. 19 and resolutions 1648 and 1649; `cal.1961-10-19.testing`, `cal.1961-11-06.testing`, `cal.1961-11-08.testing`.
+- Seaborg, *Journal*, II, 225-26 (the letter to Rusk); `cal.1961-10-07.testing-4`.
+- Petersen's memorandum of Oct. 4 in the Petersen Papers (VII-IX supp., doc. 449); `cal.1961-10-04.trade`.
+- Ewell's memoranda of Oct. 9-11, Taylor Papers, box 24 (XXII, doc. 69); `cal.1961-10-09.china`.
+- SNIE 10-3-61 as printed in *United States-Vietnam Relations, 1945-1967*, Book 11, 313-21: a card wanted; `cal.1961-10-09.vietnam-3`.
+### Foreign
+- Rusk and Yeh, Oct. 11, memorandum of conversation (XXII, doc. 70 n.2; the Supplement); `cal.1961-10-11.china-3`.
+- Telegrams 307 from Taipei, 239 and 240 to Taipei, Oct. 8, and 313, Oct. 11 (XXII, docs. 68 n.3, 70 n.1); `cal.1961-10-08.china`, `cal.1961-10-11.china-4`.
+- Komer's memorandum on Syria, Oct. 10, to appear in the FRUS supplement (XVII, doc. 125); `cal.1961-10-10.syria`.
+- Harriman's further telegram of Oct. 10 on the concrete issues (XXIV, doc. 201); `cal.1961-10-09.laos-4`.
+- The telegrams EMTEL 176 and USARMA CX16 from Quito (X-XII supp., doc. 94); `cal.1961-10-07.latin-america-ecuador`.
+- Makarios's statement of Aug. 21 and the Cyprus government's study (XVI, doc. 251 n.7); `cal.1961-10-06.cyprus`.
+- Nitze's covering memorandum to Rusk, Oct. 9 (I, doc. 149 n.1); `cal.1961-10-09.vietnam-2`.

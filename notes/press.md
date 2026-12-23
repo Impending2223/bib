@@ -27,3 +27,4 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1964-01-08 | *New York Times* | interview, Lengema | the Congo government on Roberto and communist arms | FRUS 1964-68, XXIV, doc. 413
 1964-01-08 | *New York Times* | summary of a CIA report | Soviet growth over two years at less than half the US rate | FRUS 1964-68, XVII, doc. 1 n.2
 1964-01-16 | *New York Times* | news report | Chiari's broadcast on "negotiate without limitations" | FRUS 1964-68, XXXI, doc. 380
+1961-10-09 | Taipei newspapers (not named) | news and comment | a more flexible policy on Outer Mongolia, let discussed | FRUS 1961-63, XXII, doc. 69
