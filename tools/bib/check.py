@@ -655,6 +655,11 @@ def run(series, only=None):
             "(L2; notes/cjk/corporate-authors-for-reader.tsv)", "zh-cite")
     for cid, msg in zhcite.script_card_problems(series):     # a card in another script short of its parts (STYLE 6)
         add(WARN, cid, msg, "script-card")
+    from . import cyrillic                                   # Russian and the other Cyrillic languages (L9 to L11)
+    for cid, msg in cyrillic.card_problems(series):
+        add(WARN, cid, msg, "script-card")
+    for eid, msg in cyrillic.line_problems(series):
+        add(WARN, eid, msg, "cyrillic-form")
     # a reading's Passed over lists every dated event a row (CLAUDE.md, "Military matters": the owner, Oct. 30, 2026)
     for path in sorted(glob.glob(os.path.join(store.ROOT, "notes", "book-checks", "*.md"))):
         text = open(path, encoding="utf-8").read()

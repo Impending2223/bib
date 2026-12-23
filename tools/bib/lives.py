@@ -221,10 +221,12 @@ def register_name(row, key=None):
 
 
 def _register_keys():
-    """{name filed under: key} for the rows whose key is not their name's own."""
+    """{name filed under: key} for the rows whose key is not their name's own; and for a name in Cyrillic whose
+    settled form came after its key (sources/cyrillic-names.tsv, `key`; cyrillic.py, STYLE 8)."""
     rows = register()
-    _REG["keys"] = {register_name(r, k): k for k, r in rows.items()
-                    if isinstance(r, dict) and r.get("name") and _plain_key(register_name(r)) != k}
+    from . import cyrillic
+    _REG["keys"] = {**cyrillic.keys(), **{register_name(r, k): k for k, r in rows.items()
+                    if isinstance(r, dict) and r.get("name") and _plain_key(register_name(r)) != k}}
     return _REG["keys"]
 
 
@@ -253,6 +255,8 @@ def register_problems(series):
     pols = set(pols) | {str(a) for v in pols.values() if isinstance(v, dict)      # an old id too (ruling 67)
                         for a in store.as_list(v.get("aliases"))}
     cards = getattr(getattr(series, "works", None), "cards", None)
+    from . import cyrillic
+    settled_keys = cyrillic.keys()
     shown = {}
     for k, r in rows.items():
         if not isinstance(r, dict) or not isinstance(r.get("name"), str) or not r["name"].strip():
@@ -265,7 +269,7 @@ def register_problems(series):
             yield where, f"{k}: {wrong}"
         own = _plain_key(r["name"])
         quoted = r["name"].startswith('"')      # ruling 77: a Japanese or Korean name known only from characters is quoted Pinyin; its key stays the old Latin one (keys are permanent)
-        if not REG_KEY.match(str(k)) or not (quoted or r.get("authority") or k == own or re.fullmatch(re.escape(own) + r"-[2-9]", str(k))):
+        if not REG_KEY.match(str(k)) or not (quoted or r.get("authority") or k in (own, settled_keys.get(r["name"])) or re.fullmatch(re.escape(own) + r"-[2-9]", str(k))):
             yield where, f"{k}: the key is the name's own ({own}), or it and -2 for a second man of the name"
         if "," in r["name"] or cjk.HAS.search(r["name"]):
             yield where, f"{k}: the name as the calendar writes it, in its own order, its characters in chars"
@@ -289,7 +293,7 @@ def register_problems(series):
     for p_ in ev:
         if p_.get("reg") and not any(r_ != 4 for _, r_ in p_["ranks"]):
             continue
-        fs = set(p_["names"]) | {p_["name"]}
+        fs = set(p_["names"]) - p_.get("spelt", set()) | {p_["name"]}
         if natural(p_["name"]):
             fs |= set(name_forms(p_["name"]))
         for f in fs:
@@ -368,6 +372,11 @@ def everyone(series):
             ps.append({"name": v["name"], "sur": sur, "given": given, "names": set(v["names"]) | {v["name"]},
                        "ranks": {(v["name"], 3)}, "frus": True})
         _CACHE["frus-alias"], _CACHE["frus-union"] = alias, union
+        from . import cyrillic                   # a surname in Cyrillic, in every spelling of it (cyrillic.py, STYLE 8)
+        for i, p in enumerate(ps):               # `spelt`: those no list prints (register_problems leaves them out)
+            new = {v for n in p["names"] for v in cyrillic.variants(n)} - set(p["names"])
+            if new:
+                ps[i] = dict(p, names=set(p["names"]) | new, spelt=new)
         return sorted(ps, key=lambda p: (fold(p["sur"]), fold(p["given"])))
     return cached("everyone", make)
 
