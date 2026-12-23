@@ -3859,3 +3859,9 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - Johnson to Taylor, May 28 (cal.1963-05-28.korea): five pages not declassified; DEF 15 S KOR-US.
 ### National
 - NSAM 247's answers and the June 16 McNamara-Rusk memorandum (cal.1963-06-16.spain): Lot 72 D 316.
+## de Gaulle, *Lettres, notes et carnets*, 11: January to April 1969 (lnc-11-1969, Sonnet reader, merged Dec. 23, 2026)
+- 1969 n.47: the editor on de Gaulle's view of the voting age (twenty, or eighteen on emancipation or enlistment with consent), given as a standing view under no year or season (the Peyrefitte letter, cal.1969-03-24.france).
+- The Sudan coup of General Nemeiry, entered May 25 (cal.1969-05-25.africa; the chronology prints it under Apr. 25): the day wants a record, in a chronology of Sudan or FRUS 1969-76.
+- The Soames interview of Feb. 4, Wilson's disclosure of it and Nixon's visit of Feb. 28 to Mar. 2: FRUS 1969-76 (Western Europe), the *Public Papers* and Hansard, not read.
+- The speeches of 1969 (Jan. 31 to Feb. 2 in Brittany, Mar. 11, Apr. 10, Apr. 25): *Discours et messages*, V, not read.
+- Threads wanting: Sudan, Central African Republic, Mauritius, Madagascar (entries filed under Africa).
