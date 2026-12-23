@@ -3449,3 +3449,13 @@ Undated in the book, for another source:
 - Nixon's appointments of Stein and Burns (p. 154): the dates from the record.
 - Nixon's eulogy of Mar. 30, 1969, and Eisenhower's death: the Public Papers.
 - "Loyalists he knew were gay" (pp. 155-156), a trait with no date.
+
+### Witcover, *Resurrection of Richard Nixon*, pp. 361-466 (patches `2026-12-22-b18-witcover-res-4-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
+
+- *New York Times* editorial of about Oct. 27, 1968, on Agnew and a Maryland bank, and the story "clarifying" it (432-33): not read; `cal.1968-10-27.elections-1968-nixon-2`.
+- Days for the loosely dated entries of September and October 1968 (the citizen panels, the radio talks, the campaign's quarrels): the *New York Times* and *Washington Post* of those weeks.
+- Radford at the New York headquarters (362) and Chotiner's New Hampshire trip (362): no dates; `cal.1968.elections-1968-nixon-15`, `-16`.
+- Dates of the Gallup (43-31-20-6) and Harris (40-35-18-7) polls of p. 423: the Gallup volumes, the Harris releases; `cal.1968-10.opinion`.
+- Senate shelving of the equal-time bill (415): the day, from the Congressional Record; `cal.1968-10.elections-1968-nixon-7`.
+- Not read: transcripts of *Face the Nation*, Oct. 27, and *Meet the Press*, Nov. 3; Nixon's radio talk on the Presidency; the Atlanta panel.
+- Mrs. Chennault's $250,000 raised (441), by her own claim: campaign finance records.

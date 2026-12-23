@@ -89,3 +89,10 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1966-03-02 | Reuters (Paris) | leak | the French action against NATO | FRUS 1964-68, XIII, doc. 134 | frus-1966-03-1
 1966-03-03 | *New York Times*, Lelyveld (day not given; by Mar. 3) | article | the Congo's government and its outlook | FRUS 1964-68, XXIII, doc. 465 | frus-1966-03-1
 1966-04-01 | *New York Times* | story | Johnson reluctant to give one man Bundy's power; policy-making to shift back to State | FRUS 1964-68, XXXIII, doc. 164 | frus-1966-03-1
+1968-09 | *Washington Post* | story | Agnew's "fat Jap", at the foot of a story | Witcover, *Resurrection of Richard Nixon*, 387-88
+1968-09 | *Ripon Forum* | editorial (Hatfield) | Nixon's "honorable peace": voters not to vote "with their fingers crossed" | Witcover, *Resurrection of Richard Nixon*, 407-08
+1968-09 | *Detroit Free Press* | column (Judd Arnett) | the Michigan panel a sequel to *The Music Man* | Witcover, *Resurrection of Richard Nixon*, 395-96
+1968-10-22 | *Los Angeles Times* | report (Richard Dougherty) | the old Nixon back on the Ohio whistle-stop | Witcover, *Resurrection of Richard Nixon*, 425
+1968-10-27 | *New York Times* | editorial | Agnew and a Maryland bank: a conflict of interest | Witcover, *Resurrection of Richard Nixon*, 432-33
+1968-11-01 | *New York Times* | report (Kenworthy) | Nixon at Fort Worth "almost dispirited" | Witcover, *Resurrection of Richard Nixon*, 437
+1968-11-06 | *Newsday* | notes by a reporter (Albright) | the Nixon advance men's remarks after the victory | Witcover, *Resurrection of Richard Nixon*, 456 n.

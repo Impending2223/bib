@@ -8,12 +8,12 @@ run | work | printed pages | offset | status
 --- | --- | --- | --- | ---
 b18-ambrose-1 | `w.ambrose-nixon-1987` | 535-674 (1960-62) | 20 | merged Dec. 23 (255 added)
 b18-buchanan-1 | `w.buchanan-greatest-comeback` | 1-161 | 12, 20, 28 by place | merged Dec. 23 (288 added)
-b18-buchanan-2 | same | 162-288 | | read, to merge
+b18-buchanan-2 | same | 162-288 | | merging
 b18-buchanan-3 | same | 289-end, with the postscript and appendix | |
 b18-witcover-res-1 | `w.witcover-resurrection-of-richard-nixon` | 13-82 | 4 | merged Dec. 23 (90 added)
 b18-witcover-res-2 | same | 83-254, in two or three runs | 4 | reading (one reader), from 83
 b18-witcover-res-3 | same | 255-360 | 4 | merged Dec. 22 (80 added)
-b18-witcover-res-4 | same | 361-466 | 4 | merging
+b18-witcover-res-4 | same | 361-466 | 4 | merged Dec. 23 (144 added)
 b18-ambrose-2 | `w.ambrose-nixon`, vol. 2 | 11-132 (1963-67) | 20 |
 b18-ambrose-3 | same | 133-245 (1968 to the inauguration) | 20 |
 b18-gellman-c-1, -2, -3 | `w.gellman-campaign-of-the-century` | 1-118; 119-216; 217-323 | 22 | -1, -2 reading
