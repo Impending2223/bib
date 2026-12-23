@@ -2624,6 +2624,24 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - The date of Johnson's directive behind `cal.1963-06-18.civil-rights-the-executive`.
 - Cummings's later founding of the Huntsville-Madison County Community Action Committee (Dunar and Waring, 131 n.19; year not given).
 
+### FRUS 1961–63 documents of Apr. 12–15, 1961 (patches `2026-12-22-frus-1961-04-3-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
+
+- FRUS 1961–63, XXV, doc. 387: the Soviet statement, made "on one occasion", that space meteorology is a welcome field: find the Soviet or State record and its day; `cal.1961-04-13.space-3`.
+- FRUS 1961–63, X–XII supp., doc. 24: the days the Cuban Embassy documents were found in Peru and El Salvador; `cal.1961-04-13.latin-america-2`.
+- FRUS 1961–63, XIV, doc. 17 n.1: the Scope Paper for the Adenauer meeting, *Declassified Documents*, 1978, 403B; `cal.1961-04-13.berlin-and-vienna-2`.
+- FRUS 1961–63, XIV, doc. 19: Kroll, *Lebenserinnerungen eines Botschafters*, 483–489 ([[w.hans-lebenserinnerungen-eines-botschafters]]), for the days of the Crimea visit and Khrushchev's words; `cal.1961-04-23.berlin-and-vienna`.
+- FRUS 1961–63, XIV, doc. 18: [[w.grewe-ruckblenden-1951-1976]], 461–470, on the Washington visit of Apr. 12–13.
+- FRUS 1961–63, XIV, docs. 16 and 17 n.2; XIII, docs. 4 and 97: Acheson's talk with Adenauer at Bonn (Apr. 9) and the Apr. 12 conference at the State Department, not read in this run.
+- FRUS 1961–63, XIV, doc. 98 n.4: memorandum of discussion on NATO and development aid, Apr. 12, Central Files 033.62A11/4-1261: not read.
+
+### FRUS 1961–63 documents of Apr. 1–5, 1961 (patches `2026-12-22-frus-1961-04-1-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
+
+- FRUS 1961–63, XXIV, doc. 46: the Afghan prime minister Khrushchev awaited is not named; Moscow telegrams 2358 and 2362 not printed; `cal.1961-04-01.laos-7`.
+- Chiang's letter of Apr. 1: whether the Kennedy Papers copy in POF, box 113a, and the one FRUS XXII, doc. 19, cites in the NSF China file are one; `cal.1961-04-01.china-2`.
+- FRUS 1961–63, X, doc. 78: Mitchell's memorandum on the rules of engagement (National Defense University, Taylor Papers, Box 12); `cal.1961-04-02.cuba-bay-of-pigs`.
+- FRUS 1961–63, XIV, doc. 14 nn.2–3: Acheson's memorandum of Apr. 3 and Home's of Apr. 4, not printed; `cal.1961-04-03.berlin-and-vienna-2`.
+- FRUS 1961–63, XVI, doc. 2: Dean's letter of Mar. 31 to Tims, not found; Prague telegrams 277 and 333; `cal.1961-04-04.czechoslovakia`.
+- Given names wanted: Lwandowski (perhaps the Lewandowski of Poland's U.N. mission, `cal.1961-04-18`) and Lachs (`cal.1961-03-30.testing-5`); Hajek, Vice Foreign Minister (`cal.1961-04-07.czechoslovakia`).
 ## Names' Checks, Jan. 1-10, 1960 (names-checks-1, merged Dec. 23, 2026)
 
 ### Sources not reached
