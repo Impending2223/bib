@@ -50,6 +50,7 @@ Check your patch against each before you report.
 9. A place given where the record gives none (C15 allows only one exception: a government's paper with no place takes its capital, with a Check).
 10. "Made public:" copied from another entry instead of taken from the work cited.
 11. Taking a word in a brief, an assignment or a note as a limit (C1): "in scope", "dated acts only", "the official returns", "partial", "analysis", "commentary", "minor", "no single dated act", "the budget", "a mere remark", "below the line", a list of kinds of event to look for.
+12. A writer or a book named in the line as the source of a fact the writer did not do, see or hear (C27).
 
 ## Assignment (filled in by the session; these fields only)
 
