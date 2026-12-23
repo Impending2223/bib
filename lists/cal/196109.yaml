@@ -310,14 +310,15 @@ entries:
     thread: vietnam-operations
     perhaps:
       - cal.1961-08-30.vietnam-hanoi
-    c: By Minister Ngô Trọng Hiếu's account, more than 1,000 Viet Cong, two battalions of regular troops, attack and occupy two government posts at Poko and Dakha, about 50 kilometers north of Kontum.{1} McGarr gives an estimated thousand in three battalions, on Sept. 1 and 2, against defense posts and reinforcing ARVN units, one battalion new to the area and, by the army intelligence staff's after-action report, apparently from across the border.{2} Jorden, in the Kontum area after the attacks at Dakha and Poko, is told that the Viet Cong withdrew north in good order, with their wounded, prisoners and captured equipment; the battle lasts several days.{3}
-    n: '[FRUS 1961–63, I, doc. 139](https://history.state.gov/historicaldocuments/frus1961-63v01/d139) (Jorden, Sept. 27). [FRUS 1961–63, I, doc. 130](https://history.state.gov/historicaldocuments/frus1961-63v01/d130) (McGarr to Felt, Sept. 10, par. 4). [FRUS 1961–63, I, doc. 127](https://history.state.gov/historicaldocuments/frus1961-63v01/d127). The embassy gives the figure as Hiếu''s, announced Sept. 4. Made public: FRUS 1961–63, I (1988). Check: McGarr gives three battalions, Hiếu two. Names: Ngô Trọng Hiếu, McGarr, Jorden. Check: the names of the posts, as printed; whether this is the seizure of Đắk Hà that Hanoi''s history dates Aug. 30.'
+    c: By Minister Ngô Trọng Hiếu's account, more than 1,000 Viet Cong, two battalions of regular troops, attack and occupy two government posts at Poko and Dakha, about 50 kilometers north of Kontum.{1} McGarr gives an estimated thousand in three battalions, on Sept. 1 and 2, against defense posts and reinforcing ARVN units, one battalion new to the area and, by the army intelligence staff's after-action report, apparently from across the border.{2} Jorden, in the Kontum area after the attacks at Dakha and Poko, is told that the Viet Cong withdrew north in good order, with their wounded, prisoners and captured equipment; the battle lasts several days.{3} By McGarr's later report, on ARVN's and the American adviser's information, the force attacking in Kontum Province is much better trained and equipped than any met before and attacks with skill; it overruns small isolated Civil Guard posts, the relieving ARVN troops mostly inflicting comparable casualties.{4}
+    n: '[FRUS 1961–63, I, doc. 200](https://history.state.gov/historicaldocuments/frus1961-63v01/d200) (McGarr sends the report on to McNamara with Lansdale). [FRUS 1961–63, I, doc. 139](https://history.state.gov/historicaldocuments/frus1961-63v01/d139) (Jorden, Sept. 27). [FRUS 1961–63, I, doc. 130](https://history.state.gov/historicaldocuments/frus1961-63v01/d130) (McGarr to Felt, Sept. 10, par. 4). [FRUS 1961–63, I, doc. 127](https://history.state.gov/historicaldocuments/frus1961-63v01/d127). The embassy gives the figure as Hiếu''s, announced Sept. 4. Made public: FRUS 1961–63, I (1988). Check: McGarr gives three battalions, Hiếu two. Names: Ngô Trọng Hiếu, McGarr, Jorden. Check: the names of the posts, as printed; whether this is the seizure of Đắk Hà that Hanoi''s history dates Aug. 30.'
     src:
-      c: 14de0c54
+      c: f73d3c90
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v01/d127: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v01/d130: 2'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v01/d139: 3'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v01/d200: 4'
     tags: [name:ngo-trong-hieu, ok:fields-place, name:mcgarr-lionel-c, name:jorden-william-j]
     aliases: [cal.1961-09-01.vietnam, cal.1961-09-01.vietnam-2]
   - id: cal.1961-09-01.trade
@@ -1884,9 +1885,20 @@ entries:
     when: Sept. 5
     date: '1961-09-05'
     thread: berlin-and-vienna
-    c: 'De Gaulle, at his press conference: the whole crisis is a device to divert Soviet attention from the failure of Soviet internal policy.'
+    c: 'De Gaulle, at his press conference: the whole crisis is a device to divert Soviet attention from the failure of Soviet internal policy.{1} By Gavin''s account on Nov. 6, he also says France still lacks the means to turn its ideas into reality and make its voice felt.{2}'
     n: '[[w.survey-of-international-affairs]], 262 (the press conference of Sept. 5); [[w.gaulle-lettres-notes-et-carnets-1986]], 412 (the chronology: the news conference). Names: de Gaulle.'
-    tags: [name:de-gaulle-charles]
+    src:
+      c: 23ccde8c
+      rows:
+        - 'w.survey-of-international-affairs 262: ?'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d236: 2'
+    tags: [name:de-gaulle-charles, name:gavin-james-m]
+    conflict:
+      - field: n
+        ours: '[[w.survey-of-international-affairs]], 262 (the press conference of Sept. 5); [[w.gaulle-lettres-notes-et-carnets-1986]], 412 (the chronology: the news conference). Names: de Gaulle.'
+        theirs: '[FRUS 1961–63, XIII, doc. 236](https://history.state.gov/historicaldocuments/frus1961-63v13/d236). [[w.survey-of-international-affairs]], 262 (the press conference of Sept. 5). Names: de Gaulle, Gavin.'
+        base: '[[w.survey-of-international-affairs]], 262 (the press conference of Sept. 5). Names: de Gaulle.'
+        from: git merge lists/cal/196109.yaml
   - id: cal.1961-09-05.testing-2
     when: Sept. 5
     date: '1961-09-05'
@@ -6903,8 +6915,13 @@ entries:
     time: 1961-09-15T18:00Z
     place: belgrade
     thread: yugoslavia
-    c: 'Kennan, part two of his report on Yugoslavia''s conduct at the nonaligned conference (part one Sept. 13): the turn toward Soviet positions had not the whole government''s approval, perhaps opposed in the delegation, chiefly Djerdja, perhaps Kardelj. No answer would let down those who warned of American reaction; a petulant one would rouse the friendly public. Officials to show the Yugoslavs they chose a road not truly neutral, in conflict with ours, with sorrow rather than anger, expecting little and no longer discussing world problems as with a friend; Yugoslavs in America still shown every courtesy.'
-    n: '[FRUS 1961–63, XVI, doc. 97](https://history.state.gov/historicaldocuments/frus1961-63v16/d97). Made public: FRUS 1961–63, XVI (1994). Names: Kennan, Djerdja, Kardelj.'
+    c: 'Kennan, part two of his report on Yugoslavia''s conduct at the nonaligned conference (part one Sept. 13): the turn toward Soviet positions had not the whole government''s approval, perhaps opposed in the delegation, chiefly Djerdja, perhaps Kardelj. No answer would let down those who warned of American reaction; a petulant one would rouse the friendly public. Officials to show the Yugoslavs they chose a road not truly neutral, in conflict with ours, with sorrow rather than anger, expecting little and no longer discussing world problems as with a friend; Yugoslavs in America still shown every courtesy.{1} A very stiff one: the government compelled to take a serious view of recent Yugoslav actions and to keep studying what they mean for relations.{2}'
+    n: '[FRUS 1961–63, XVI, doc. 106](https://history.state.gov/historicaldocuments/frus1961-63v16/d106). [FRUS 1961–63, XVI, doc. 97](https://history.state.gov/historicaldocuments/frus1961-63v16/d97). Made public: FRUS 1961–63, XVI (1994). Names: Kennan, Djerdja, Kardelj.'
+    src:
+      c: 59517e54
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v16/d97: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v16/d106: 2'
     tags: [name:kennan-george-f, name:djerdja, name:kardelj-edvard]
   - id: cal.1961-09-15.yugoslavia-5
     when: Sept. 15
@@ -9173,6 +9190,14 @@ entries:
     n: '[FRUS 1961–63, IX, doc. 190](https://history.state.gov/historicaldocuments/frus1961-63v09/d190). Made public: FRUS 1961–63, IX (1995). To check: Ball''s statement, Department of State *Bulletin*, Oct. 9, 1961, 579–84 (cited by FRUS 1961–63, IX, doc. 190 n.3). Names: Ball.'
     tags: [name:ball-george-w]
     aliases: [cal.1961-09-18.economy-3]
+  - id: cal.1961-09-19.latin-america
+    when: Sept. 19–23
+    date: '1961-09-19'
+    place: guatemala-city
+    thread: latin-america
+    also: [latin-america-guatemala]
+    c: 'Guatemala: the chiefs of staff of the Central American armed forces and Panama meet, call for coordinated defense and a Central American Defense Council, and envisage a central intelligence service.'
+    n: '[FRUS 1961–63, XII, doc. 88](https://history.state.gov/historicaldocuments/frus1961-63v12/d88) (and n.6). Made public: FRUS 1961–63, XII (1996). To check: despatch 147 from Guatemala, Sept. 26, Central Files 713.5/9–2661. Check: the city.'
   - id: cal.1961-09-19.berlin-and-vienna-4
     when: Sept. 19
     date: '1961-09-19'
@@ -10409,6 +10434,15 @@ entries:
       - cal.1961-08-11.africa-algeria-morocco
     c: 'The General Assembly''s General Committee: France will not formally oppose inscribing the Algerian question, but holds it incompatible with the Charter and any resolution without effect.'
     n: '[[w.ddf-1962]], I, no. 13, 28.'
+  - id: cal.1961-09-21.testing-2
+    when: Sept. 21
+    date: '1961-09-21'
+    place: london
+    thread: testing
+    also: [britain]
+    c: Seaborg discusses with Sir Roger Makins in London the possibility of using Christmas Island for American tests.
+    n: '[FRUS 1961–63, VII, doc. 88](https://history.state.gov/historicaldocuments/frus1961-63v07/d88) (and n.5: the discussions took place Sept. 21). To check: Seaborg, *Journal*, II, 186 (cited by FRUS 1961–63, VII, doc. 88 n.5). Made public: FRUS 1961–63, VII (1995). Names: Seaborg, Makins.'
+    tags: [name:seaborg-glenn-t, name:makins-roger-m]
   - id: cal.1961-09-22.peace-corps
     when: Sept. 22
     date: '1961-09-22'
@@ -13970,6 +14004,14 @@ entries:
     also: [united-nations]
     c: 'The United States and Britain submit to the General Assembly a resolution: renew efforts to conclude at the earliest time a treaty ending all nuclear tests in all environments, under inspection, with control machinery adequate to ensure compliance; the negotiating states to report to the Disarmament Commission by Mar. 1, 1962; all states to adhere once it is concluded.'
     n: '[FRUS 1961–63, XXV, doc. 186](https://history.state.gov/historicaldocuments/frus1961-63v25/d186) (V.1; the draft, Tab A, not printed).'
+  - id: cal.1961-09-28.laos-6
+    when: Sept. 28
+    date: '1961-09-28'
+    place: washington
+    thread: laos
+    c: State suggests the Embassy try to convince Phoumi he is "not indispensable" to the United States, losing by not cooperating, gaining if he plays ball.
+    n: '[FRUS 1961–63, XXIV, doc. 222](https://history.state.gov/historicaldocuments/frus1961-63v24/d222) (n.7). Made public: FRUS 1961–63, XXIV (1994). To check: telegram 295 to Vientiane, Sept. 28, Central Files 751J.00/9–2561 (cited by FRUS 1961–63, XXIV, doc. 222 n.7). Names: Phoumi. Check: the place.'
+    tags: [name:phoumi-nosavan]
   - id: cal.1961-09-29.open-housing-wa
     when: Sept. 29
     date: '1961-09-29'
@@ -14461,6 +14503,15 @@ entries:
     also: [france]
     c: 'France and Tunisia sign an agreement at Bizerte: French forces to pull back Oct. 1–3 to the positions they held before the fighting of July 19.'
     n: '[FRUS 1961–63, XXI, doc. 179](https://history.state.gov/historicaldocuments/frus1961-63v21/d179). n.2; the withdrawal carried out Oct. 1–3.'
+  - id: cal.1961-09-29.foreign-aid
+    when: Sept. 29
+    date: '1961-09-29'
+    place: washington
+    thread: foreign-aid
+    also: [farm]
+    c: Ellender writes to Rusk, stating his view on loans and grants in Public Law 480 Title I agreements.
+    n: '[FRUS 1961–63, VII–IX, microfiche supplement, doc. 398](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d398). Made public: FRUS 1961–63, VII–IX, microfiche supplement (1997). To check: Ellender to Rusk, Sept. 29 (cited by FRUS 1961–63, VII–IX, microfiche supplement, doc. 398). Names: Ellender, Rusk.'
+    tags: [name:ellender-allen-j, name:rusk-dean, ok:fields-time]
   - id: cal.1961-09-29.vietnam-3
     when: Sept. 29
     date: '1961-09-29'
@@ -15674,12 +15725,12 @@ entries:
     place: nyc
     thread: berlin-and-vienna
     also: [east-germany]
-    c: 'New York: Rusk and Gromyko, third talk on Germany and Berlin. Rusk: Western rights in West Berlin are not at Moscow''s disposal; he has no mandate to negotiate, only to learn whether a basis exists; the Soviet formula inadequate. Gromyko: one peace treaty or two; borders, the line between the two Germanys among them, and barriers against revanchists; a free demilitarized city, access guaranteed but not by reaffirming occupation rights; the GDR''s sovereignty respected; token Four-Power forces in West Berlin.{1} Gromyko does not deny Rusk''s word that two sides differing in theory may share an understanding of facts that lets them live in peace.{2}'
+    c: 'New York: Rusk and Gromyko, third talk on Germany and Berlin. Rusk: Western rights in West Berlin are not at Moscow''s disposal; he has no mandate to negotiate, only to learn whether a basis exists; the Soviet formula inadequate. Gromyko: one peace treaty or two; borders, the line between the two Germanys among them, and barriers against revanchists; a free demilitarized city, access guaranteed but not by reaffirming occupation rights; the GDR''s sovereignty respected; token Four-Power forces in West Berlin.{1} Gromyko does not deny Rusk''s word that two sides differing in theory may share an understanding of facts that lets them live in peace.{2} Rusk could imagine a UN presence in Berlin, unlike Soviet forces, and East and West Berlin cooperating on transport and power, helping to stabilize. Gromyko''s two variants: the United States signs no treaty but has a separate understanding with the GDR on the free city and access, the GDR undertaking obligations; or neither, and the West must negotiate with the GDR, the result unknown.{3} Gromyko: the West may sign with the FRG alone, the principles the same; Moscow and the GDR do not need West Berlin; both Germanys best recognized de jure and admitted to the UN; he does not rule out agreement on a free city should the West sign no treaty, on recognized borders, GDR sovereignty, no nuclear weapons to West Germany and free-city status. Rusk: the treaty''s effect on Western rights is what matters; access must be understood clearly with Moscow, and Ulbricht could accept it; removing causes of a third war matters more than ending the second.{4}'
     n: '[FRUS 1961–63, XIV, doc. 164](https://history.state.gov/historicaldocuments/frus1961-63v14/d164) (telegram 1893, the meeting at New York). The meeting is dated Sept. 30 by n.2 (a 14-page memorandum of the conversation). [[w.ddf-1962]], I, no. 19, 44 n.3. To check: the memorandum of conversation, Sept. 30, 611.61/9-3061 (cited by FRUS 1961–63, XIV, doc. 164 n.2). Made public: FRUS 1961–63, XIV (1993). Names: Rusk, Gromyko.'
     src:
-      c: c5f087ab
+      c: b9a52a93
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d164: 1, 2'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d164: 1, 2, 3, 4'
         - 'w.ddf-1962 I, no. 19, 44 n.3: 1, 2'
     tags: [name:rusk-dean, name:gromyko-andrei]
   - id: cal.1961-09-30.berlin-and-vienna-3
@@ -15688,8 +15739,12 @@ entries:
     place: nyc
     thread: berlin-and-vienna
     part_of: cal.1961-09-30.berlin-and-vienna-2
-    c: 'Gromyko asks what the United States thinks on European security. Rusk, for the United States only: not disengagement, which leaves a vacuum, but ways to reduce the confrontation in Central Europe, to halt the spread of national nuclear weapons, NATO–Warsaw Pact assurances, study of surprise attack; German reunification must not be closed off. Gromyko: the two German states an immutable fact; no treaty contingent on security. Rusk would not have the same horse sold many times over.'
+    c: 'Gromyko asks what the United States thinks on European security. Rusk, for the United States only: not disengagement, which leaves a vacuum, but ways to reduce the confrontation in Central Europe, to halt the spread of national nuclear weapons, NATO–Warsaw Pact assurances, study of surprise attack; German reunification must not be closed off. Gromyko: the two German states an immutable fact; no treaty contingent on security. Rusk would not have the same horse sold many times over.{1} Rusk will study the Sept. 26 Soviet memorandum on first disarmament steps for any link; time alone precludes making a treaty wait on security; each side should avoid inflaming opinion, Gromyko agreeing. Gromyko: Moscow will study American views on security and the United States should study Soviet ones.{2}'
     n: '[FRUS 1961–63, XIV, doc. 164](https://history.state.gov/historicaldocuments/frus1961-63v14/d164) (telegram 1893). [[w.akten-zur-auswartigen-politik]], no. 2, 12–13 n.6. Made public: FRUS 1961–63, XIV (1993). See [[cal.1961-09-30.berlin-and-vienna-2]]. Names: Rusk, Gromyko.'
+    src:
+      c: 639add46
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d164: 1, 2'
     tags: [name:rusk-dean, name:gromyko-andrei]
   - id: cal.1961-09-30.africa
     when: Sept. 30
