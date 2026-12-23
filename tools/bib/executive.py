@@ -1101,7 +1101,7 @@ def inject(page, series, linker, mode):
     used = False
     for day, e in tagged(series).items():
         i = term_index(day)
-        if i is None:
+        if i is None or not contents.holds(page, e["id"]):
             continue
         ptr = ptr or Pointers(series, linker)
         blk = cal_block(i, units, ptr, href, rid_for())

@@ -39,7 +39,7 @@ import sys
 import time
 from html.parser import HTMLParser
 
-from . import (build, calsplit, cjk, daybook, dayorder, footnotes, loose, perhaps, placepages, readmarks, store,
+from . import (build, calsplit, cjk, daybook, dayorder, firsts, footnotes, loose, perhaps, placepages, readmarks, store,
                smart, vispage, works, zhcite)
 
 LANDED = {   # the commits, oldest first, where the change is not in the filing commit or the one before it (STYLE 1)
@@ -215,6 +215,7 @@ class Today:
         for i, (h, e) in enumerate(rows):
             self.rows.setdefault(h, []).append((i, e))
             self.pos[e["id"]] = (h, i)
+        firsts.warm(s)                               # what each entry holds, over the processors (firsts.py, par.py)
         for attr, make in (("_first_cites", works.first_cites), ("_first_cjk", cjk.firsts),
                            ("_first_terms", cjk.term_firsts), ("_first_zh", zhcite.firsts),
                            ("_stat_firsts", footnotes._line_firsts)):

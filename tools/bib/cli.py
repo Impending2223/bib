@@ -140,7 +140,8 @@ def cmd_outline(series, a):
 
 
 def cmd_find(series, a):
-    terms = [store.fold(t) for t in a.terms]
+    from .cyrillic import folded            # a Russian name in any spelling the tree has had (cyrillic.py, STYLE 8)
+    terms = [folded().get(store.fold(t), {store.fold(t)}) for t in a.terms]
     lists = [resolve_list(series, a.list)] if a.list else list(series.lists.values())
     n = 0
     canon_q = None
@@ -164,7 +165,7 @@ def cmd_find(series, a):
                     continue
             if terms:
                 hay = store.fold(" ".join([e["id"]] + [plain(x) for x in [e.get("s"), e.get("r"), e.get("n"), e.get("when")] + store.as_list(e.get("c")) if x]))
-                if not all(t in hay for t in terms):
+                if not all(any(x in hay for x in t) for t in terms):
                     continue
             n += 1
             if n > a.limit:

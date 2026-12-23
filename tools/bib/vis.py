@@ -1041,18 +1041,16 @@ def entry_claims(series):
     its pages) computed once and kept; elsewhere afresh at each call."""
     if _cache.get("ec_keep") is series and "ec" in _cache:
         return _cache["ec"]
-    out = []
+    from . import par
     registry(), polities()
     _cache["frozen"] = True                   # the files read once for the whole pass
     try:
-        for lst in series.lists.values():
-            if lst.kind != "calendar":
-                continue
-            for sec in lst.walk():
-                for e in sec.entries:
-                    if e["id"].startswith(f"{lst.key}.thread.") or not isinstance(e.get("c"), str):
-                        continue
-                    out.append((lst, e, compute(series, lst, e)))
+        rows = [(lst, e) for lst in series.lists.values() if lst.kind == "calendar" for sec in lst.walk()
+                for e in sec.entries if not e["id"].startswith(f"{lst.key}.thread.") and isinstance(e.get("c"), str)]
+        for lst, e in rows[:1]:               # what they all read, made before the workers start (par.py)
+            compute(series, lst, e)
+        out = [(lst, e, got) for (lst, e), got in
+               zip(rows, par.spread(lambda r: compute(series, *r), rows, 500))]
     finally:
         _cache["frozen"] = False
     if _cache.get("ec_keep") is series:

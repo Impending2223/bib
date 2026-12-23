@@ -441,7 +441,7 @@ def inject(page, series):
         for sec, e in lst.entries():
             for t in e.get("tags", []):
                 m = re.match(r"^special:(.+)$", t)
-                if m:
+                if m and contents.holds(page, e["id"]):
                     blk = race_block(m.group(1))
                     page, _ = contents.put(page, e["id"], blk, "special", m.group(1))
     if 'class="cg sprace"' in page:

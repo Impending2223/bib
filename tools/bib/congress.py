@@ -520,7 +520,10 @@ def inject(page, series, linker, mode):
         if lst.kind != "calendar":
             continue
         for sec, e in lst.entries():
-            for t in e.get("tags", []):
+            tags = [t for t in e.get("tags") or [] if t.startswith(("election:", "congress:", "committees:"))]
+            if not tags or not contents.holds(page, e["id"]):
+                continue
+            for t in tags:
                 m = re.match(r"^election:(\d{4})$", t)
                 if m and int(m.group(1)) in edata:
                     y = int(m.group(1))

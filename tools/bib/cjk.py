@@ -583,22 +583,15 @@ def drop(text, later=frozenset()):
     return walk(text, later).line
 
 
+def held_terms(series, e):
+    """The entry's terms' characters (STYLE 8b; firsts.py, STYLE 1)."""
+    return [t for c in store_list(e.get("c")) for t in walk(str(c or "")).terms]
+
+
 def term_firsts(series):
     """{(entry id, characters)}: a term's characters at their first appearance on each page (STYLE 8b)."""
-    if getattr(series, "_first_terms", None) is None:
-        out = set()
-        for lst in series.lists.values():
-            if lst.kind != "calendar":
-                continue
-            seen = set()
-            for h, e in page_rows(series, lst):
-                for c in store_list(e.get("c")):
-                    for t in walk(str(c or "")).terms:
-                        if (h, t) not in seen:
-                            seen.add((h, t))
-                            out.add((e["id"], t))
-        series._first_terms = out
-    return series._first_terms
+    from . import firsts as F
+    return F.table(series, "_first_terms")
 
 
 def later(series, e):
@@ -799,22 +792,16 @@ def plan(series, e):
     return names, rest
 
 
+def held_names(series, e):
+    """The entry's 'Names:' persons' characters (STYLE 3; firsts.py, STYLE 1)."""
+    return [r for _, r in plan(series, e)[0]]
+
+
 def firsts(series):
     """{(entry id, characters)}: a 'Names:' person's characters at their first appearance on each page of each
     calendar (STYLE 3)."""
-    if getattr(series, "_first_cjk", None) is None:
-        out = set()
-        for lst in series.lists.values():
-            if lst.kind != "calendar":
-                continue
-            seen = set()
-            for h, e in page_rows(series, lst):      # the page's own order, a day's included (dayorder.page_rows)
-                for _, r in plan(series, e)[0]:
-                    if (h, r) not in seen:
-                        seen.add((h, r))
-                        out.add((e["id"], r))
-        series._first_cjk = out
-    return series._first_cjk
+    from . import firsts as F
+    return F.table(series, "_first_cjk")
 
 
 first_runs = firsts

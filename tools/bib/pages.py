@@ -106,10 +106,16 @@ def names_exact(anchor):
     built (lives.life_exceptions), so that a page built before them is routed right; the Names build adds its own."""
     if not ENTRY_ANCHOR.match(anchor):
         return None
+    settle()
+    return NAMES.get("x")
+
+
+def settle():
+    """The names' anchors and the exceptions found, once: before work is shared out that asks them (par.py)."""
+    names_anchors()
     if "xfn" in NAMES:
         found = NAMES.pop("xfn")()
         NAMES["x"] = {**found, **NAMES.get("x", {})}
-    return NAMES.get("x")
 
 
 def family(name):

@@ -2560,3 +2560,11 @@ Not found in the calendar; each from memory, to be found in a source before it i
   - Pu Weihua, 22: the occasion of Lin Biao's note on Luo (回京後根本不來見面) carries no date.
   - Qian Xiangli, 379: Mao's remarks on Jiang Qing to Hu Qiaomu and later to Zhou Yang carry no date; 424: Fu Lianzhang's report on Lin Biao's drug use and Mao's letter to Lin carry no date.
   - Li Zhisui, the Chinese edition, 386 n.4: Wang Guangmei's reports (July 1964 to the Hebei committee, Sept. 1964 to the Center) and Mao's criticism: check against the 1964 entries.
+
+- The English of Chinese titles (patch `2026-12-22-zh-titles-1-sonnet`, Dec. 22, 2026; merger's copy). From `notes/book-checks/zh-titles-1.md` and the merge:
+  - `cal.1963-09-28.indonesia-4`: 班内, the Balinese dance, has no English given; its Latin name is not found (*Renmin ribao*, Sept. 1963, the arts evening).
+  - `cal.1961-06-20.china-zhou`: Qian Xiangli, 233, prints 吉達和她的父親; the film may be 达吉和她的父亲 (memory, unchecked).
+  - `cal.1962.china-agriculture-2`: Qian Xiangli, 186, prints 楊偉明 and the line has 楊偉名; check pp. 187-188 and the register.
+  - `cal.1963-09-08.south-asia`: 闪电报 given as "Blitz" from the sense of the name; the Check on the weekly's Latin name stands.
+  - `cal.1963-09-06.latin-america`: the Costa Rican paper 时报 given as "Times"; its Spanish name is not identified.
+  - The line of the Luotou 爐頭 brigade entry (May 1961; Yang Jisheng, *Mubei*, I, 479-481) romanizes 爐 as "Luo"; the note's title has "Lutou": check the line's form.

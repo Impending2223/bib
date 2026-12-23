@@ -21,3 +21,7 @@ Each reader writes its findings into the work's book-check file (`notes/book-che
 ## Five smaller points on the places' parents
 
 (1) Does a contested place read "Algiers, Algeria; France"? Default: yes. (2) Is Ladakh contested in the war of 1962, as the NEFA is? Default: once a source is read for the days. (3) Do Hong Kong and the Bahamas keep their names alone, as you ruled on Nov. 27, though C15 [e64a] would add the United Kingdom? Default: yes. (4) Are Ruanda-Urundi and the Federation of Mali places between, as Rhodesia and Nyasaland is? Default: no. (5) Does an entry that only concerns a colony, with nothing done there, name its ruler too, and so stand on the ruler's page? Default: yes; it adds 188 entries to France's page and 226 to the United Kingdom's. Applies to: `sources/polities.yaml`; detail: `notes/places/parents-dec21.md`. Asked: 2026-12-21.
+
+## Sükhbaatar Square
+
+The Mongolian names now take their marks, so the man is written Su̇khbaatar. One entry names the square in Ulan Bator called after him, "Sükhbaatar Square", which is the square's name in English. Should the square follow the man's spelling? Default meanwhile: the square keeps its English name. Applies to: one entry; `notes/names/russian-romanization.md`. Asked: 2026-12-22.

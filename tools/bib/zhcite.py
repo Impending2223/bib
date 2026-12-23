@@ -127,22 +127,15 @@ def short(text, seen):
     return "".join(out)
 
 
+def held(series, e):
+    """The items an entry's note cites (firsts.py, STYLE 1)."""
+    return keys(e.get("n") or "")
+
+
 def firsts(series):
     """{(entry id, key)}: each item's first citation on each page of the calendar (STYLE 3)."""
-    if getattr(series, "_first_zh", None) is None:
-        from . import cjk
-        out = set()
-        for lst in series.lists.values():
-            if lst.kind != "calendar":
-                continue
-            seen = set()
-            for h, e in cjk.page_rows(series, lst):
-                for key in keys(e.get("n") or ""):
-                    if (h, key) not in seen:
-                        seen.add((h, key))
-                        out.add((e["id"], key))
-        series._first_zh = out
-    return series._first_zh
+    from . import firsts as F
+    return F.table(series, "_first_zh")
 
 
 def page_form(series, e, text, done):

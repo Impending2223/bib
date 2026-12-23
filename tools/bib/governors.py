@@ -374,6 +374,8 @@ def inject(page, series):
     used = False
     from .congress import COVERED
     for date, eid in tags.items():
+        if not contents.holds(page, eid):
+            continue
         if date in COVERED["gv"]:                # in the day's Elections block (congress.election_day)
             page, k = contents.put(page, eid, f'<p class="tbp">The table: <a href="#gv{date}">Governors, '
                                    f'{esc(fmt_date(date))}</a>, in the elections of the day.</p>', "see", date)
