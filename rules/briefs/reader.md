@@ -20,7 +20,7 @@ You read sources against the calendar of the 1968 series in `/home/user/bib`, an
 5. What you pass over (C31) and your leads (C32).
 6. Before you hand in: print each day your patch touches and set the day's order (C15); run `python3 tools/daybook/leaveouts.py` on your note; `./bib patch-check <patch>` to 0 errors.
 
-A run is about 100 to 150 pages of text with their notes. Stop at a page boundary, finish the patch, and say which pages you read and which are left. Read each page once. If you are a source's only reader, compare each document with the lines you wrote from it before you hand in, and add the substance they leave out (C9). If your first pages show nothing within the span, stop, and say so (C24); do not read on.
+A run is about 100 to 150 pages of text with their notes. Stop at a page boundary, finish the patch, and say which pages you read and which are left. Read each page once. If your first pages show nothing within the span, stop, and say so (C24); do not read on.
 
 ## What you deliver
 
