@@ -3811,3 +3811,13 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - The Latin forms of 西达尔托约, 曹德崇, 文琴佐·卡洛, 雷克斯·霍利斯, 杰·满生; the readings of 浅川谦次 and 桥本幸男 (printed 桥木幸男 at p. 376).
 
 ### Passed over, not judged
+
+## *Cankao xiaoxi*, Feb. 18 and 19, 1960 (patch `2026-12-23-ckxx-1960-02-18-sonnet`; merger's copy, Dec. 23, 2026)
+
+### Foreign
+- Feb. 18, 4: unread beyond the continuation of India's note; the copy lacks the page.
+- India's White Paper text of the note of Feb. 12, the primary witness of `cal.1960-02-12.india-13` and its parts: not read.
+- Aitchison's collection, editions of 1909 and 1929, which the note cites for the 1914 agreement (`cal.1960-02-12.india-17`).
+- Originals of the foreign press items (*Borba*, *Frankfurter Allgemeine Zeitung*, the Delhi papers and others): not read.
+- Names read from Chinese only (Anderson of *Combat*, Sipuweilajie, the Burmese ministers, Lenuomeng, the papers 呼声报 and 新印度时报): their Latin forms.
+- `cal.1960-02-11.burma` carries a Check that the visit took place; the Feb. 16-17 Burma entries of this patch answer it.
