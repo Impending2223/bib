@@ -32,10 +32,11 @@ How the brief's steps are carried out here:
 - Every `cite` carries `on:`, the words of the line the page supports, or `on: date` where it only bears out the day.
 - No lesser matter is passed over without a ground the rules allow (C1, C10). Undated remarks, forecasts and judgments are told as of the issue's day ("By {short}", with a Check), not left as leads.
 - The list "What's Ahead" and the bills under way repeat the issue before: look each up (`./bib find`), and add what is new or changed. Patches of earlier issues may wait in this tree's `inbox/`; `./bib dupes` compares with them; change none of them. Primary days go on the returns' entry; filing days of one date are one entry.
+- The list "Bills Introduced": one entry for each of CQ's subject categories, split where long ("Farm bills introduced, as CQ lists them. Jan. 11: Allott, S 2772, to ..."), every bill with its day, sponsor, number and matter; identical bills together. Public laws listed: the signing's entry takes the cite, or is made.
 - Roll-call tables, committee lists, election figures and CQ's own scores and studies: `notes/guide/` says where each is kept (`budgets-bills.md`, `committees.md`, `primaries.md`, `conventions.md`, `elections.md`, `governors.md`).
 - A new person's key: look for the person first (`grep` in `sources/people.yaml`); a new key keeps the name's own order.
 - The machine is shared by six to eight agents, and each `./bib` command loads the whole calendar: one at a time, several ids to a command, in the foreground with the longest timeout; stop only a process you started, by its id.
-- Finish every page: nothing is left "for the merger". Report once, after your last page.
+- Work page by page: read one, claim, compare, and write its ops into the patch file, with their names and tags, before you read the next. Finish every page: nothing is left "for the merger". Report once, after your last page.
 """
 
 MERGE = """# Assignment: merge cq-{date}
