@@ -2893,3 +2893,14 @@ Not found in the calendar; each from memory, to be found in a source before it i
 
 ### To check
 - Iseki Yūjirō's section chief (远藤藤又男) against a Japanese source (`cal.1960-01-19.japan-6`).
+
+## *Cankao xiaoxi*, Jan. 27 and Feb. 1, 1960 (patches `2026-12-23-ckxx-1960-01-27-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
+
+### Sources not reached
+- Eisenhower's address to the "Dinner With Ike" rallies, Jan. 27: the [American Presidency Project text](https://www.presidency.ucsb.edu/documents/address-los-angeles-the-nationwide-republican-dinner-with-ike-rallies), not read (`cal.1960-01-27.republican-party`).
+- The Commons debates at Ottawa (Green, Jan. 22) and London (Rodgers to Atkins, Jan. 27); the *Congressional Record*, Jan. 29 (Mansfield, Javits).
+- Subandrio's letter of Jan. 23 in the Indonesian release (`cal.1960-01-23.indonesia`); the Soviet text of Gromyko's memorandum to Japan (`cal.1960-01-27.japan-and-korea-treaty`); the originals of the translated items.
+
+### To check
+- The Japanese readings of 细川隆元 (Asahi Broadcasting, `cal.1960-01-22.testing`) and 秦正流 (*Asahi*, Moscow, `cal.1960-01-05.soviet-union-space`), against an authority.
+- The Latin forms of 门胁, Japan's ambassador at Moscow (`cal.1960-01-27.japan-and-korea-treaty`), 加亚·阿马加 (`cal.1960-01-23.indonesia-2`) and 比斯基罗里 (`cal.1960-01-05.soviet-union-4`); the Indian paper 甘露市场报 (`cal.1960-01-27.south-asia-3`).
