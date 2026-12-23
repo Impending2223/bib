@@ -585,6 +585,10 @@ CQ Weekly Report, 1968-06-07:
 - cal.1961-03-18.soviet-union-3: the printed text breaks off at "perhaps the w" (V, doc. 47); the rest of Gromyko's remark.
 - cal.1961-03-16.congo-6: Tabs A-G of XXV, doc. 164 are not printed.
 
+### CQ Weekly Report, Nov. 1, 1963 (Dec. 23, 2026; notes/book-checks/cq-weekly-report-from-1963-11.md)
+- H. Res. 314's vote of Oct. 28: settle 119-116 (p. 1873) against 119-164 (p. 1890) on voteview.
+- The "planning for peace" resolutions: 17 Senators at p. 1887, 19 in the summary at p. 1892.
+- cal.1963-10-22.program: the place of the Academy of Sciences address (Public Papers 1963).
 
 ### The building trades (Nov. 4, 2026; inbox/2026-11-04-building-trades.yaml)
 - The Cleveland Plan, 1966-67: the OFCC's pre-award manning requirements on federally assisted construction in Cleveland, and their suspension; the days not found. Upheld in the State courts after the span: *Weiner v. Cuyahoga Community College Dist.*, 19 Ohio St. 2d 35 (1969) (recalled; the page to check). Graham, *Civil Rights Era*; Sugrue, *Affirmative Action from Below*.
