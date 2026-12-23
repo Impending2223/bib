@@ -4063,3 +4063,15 @@ Undated in the book, for another source:
 - Records the notes name (VS-Bde., referat files): registered as witnesses, not held (`cal.1962-04-07.european-community`, `cal.1962-04-13.berlin-and-vienna-5`).
 - FRUS 1961-63, XV, 95-119, and the Berlin microfiche supplement, docs. 326-328: cited by the volume, not read.
 - DDF 1962, I, 381-98: the French record of the Apr. 4 talks, cited by the volume, not read by this run.
+
+## AAPD 1962, nos. 181-207 (aapd-1962-r08, merged Dec. 23, 2026)
+
+- cal.1961-12-23.berlin-and-vienna and others tag the American commandant in Berlin `name:watson-albert-w`, the congressman's key; the commandant is now albert-watson.
+- *Auswärtiger Ausschuss des Deutschen Bundestages 1961-1965*, I, 159-195: the committee of Apr. 19.
+- Krone, *Tagebücher*, II, 59-63; Osterheld, *Kanzlerjahre*, 110-11; Lahr, *Zeuge*, 360-61: Cadenabbia, late April.
+- Carstens, *Erinnerungen und Erfahrungen*, 239-40, 289-91: who may have leaked.
+- Grewe, *Rückblenden*, 553-54: the request to be recalled.
+- FRUS 1961-63, XV, 113, 125-31, 132-36; XIII, 690-91; *DDF 1962*, I, 443-47 and 451-61.
+- *Development of American Strategic Thought*, 563-87: McNamara's Athens speech in full.
+- Spaak, *Memoiren*, 305-7: the chairmanship of the talks with Britain.
+- "Barth" of *Die Welt* (cal.1962-04-19.european-community): which Barth; not tagged.
