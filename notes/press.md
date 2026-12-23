@@ -29,6 +29,9 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1961-05-18 | *The Times* (London) | news reports | the South Korean coup; on May 20 the arrests | [[w.aapd-1961]], no. 162, 722 n.3 | aapd-1961-5
 1961-05-24 | *The Times* (London) | news reports | "Trade Talks in Moscow"; on May 25 "Russian Tour by Mr. Maudling" | [[w.aapd-1961]], no. 156, 704 n.18 | aapd-1961-5
 1963-09-18 | *Die Welt*, *Frankfurter Rundschau*; *Der Spiegel* no. 40 (Oct. 2) | press reports | the Augsburg wiretap case, Sept. 17 trial (the post-office assistant who overheard a crime arranged) | *Kabinettsprotokolle 1963*, 93rd session (Oct. 2), nn.6, 8; patch `2026-12-17-kabinett-1963`
+1963-11-03 | *Washington Star* and others | interview | Goldwater on recognition of the Soviet Union and NATO weapons | CQ Weekly Report, Nov. 15, 1963, 2002-03 | cq-1963-11-d
+1963-11-05 | *Christian Science Monitor* | interview | Eisenhower on Goldwater | CQ Weekly Report, Nov. 15, 1963, 2003 | cq-1963-11-d
+1963-11-10 | Knight Newspapers | report (Philip Meyer) | Kefauver's drug-company stocks | CQ Weekly Report, Nov. 15, 1963, 1998 | cq-1963-11-d
 1968-04 | *Washington Star* | column (Mary McGrory) | Nixon "has hung out the 'Do Not Disturb' sign on the door of his campaign" | Witcover, *Resurrection of Richard Nixon*, 287
 1968-05 | *Washington Post* | column (Ward Just) | Nixon's seventy percent in Nebraska and the talk of the opponent's twenty-three | Witcover, *Resurrection of Richard Nixon*, 295
 1968-05-16 | *Washington Post* | column (David Broder) | Nixon has his eye on Agnew | Witcover, *Resurrection of Richard Nixon*, 297-98
@@ -146,3 +149,10 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1962-01-29 | *Die Welt* | item, p. 2 | Mende: ambassadors not bound to be deaf and dumb | AAPD 1962, no. 50, 251 n.7 | aapd-1962-r02
 1962-01-30 | *Die Welt* | item, p. 4 | Strauss meets Stikker in Paris | AAPD 1962, no. 35, 196 n.14 | aapd-1962-r02
 1961-09-22 | *New York Times* | report | Clay, at a reception in his honor, on West Germany accepting two Germanies | FRUS 1961-63, XIV, doc. 162 n.5 (cited); run frus-1961-09-10
+1968-09 | *Washington Post* | story | Agnew's "fat Jap", at the foot of a story | Witcover, *Resurrection of Richard Nixon*, 387-88
+1968-09 | *Ripon Forum* | editorial (Hatfield) | Nixon's "honorable peace": voters not to vote "with their fingers crossed" | Witcover, *Resurrection of Richard Nixon*, 407-08
+1968-09 | *Detroit Free Press* | column (Judd Arnett) | the Michigan panel a sequel to *The Music Man* | Witcover, *Resurrection of Richard Nixon*, 395-96
+1968-10-22 | *Los Angeles Times* | report (Richard Dougherty) | the old Nixon back on the Ohio whistle-stop | Witcover, *Resurrection of Richard Nixon*, 425
+1968-10-27 | *New York Times* | editorial | Agnew and a Maryland bank: a conflict of interest | Witcover, *Resurrection of Richard Nixon*, 432-33
+1968-11-01 | *New York Times* | report (Kenworthy) | Nixon at Fort Worth "almost dispirited" | Witcover, *Resurrection of Richard Nixon*, 437
+1968-11-06 | *Newsday* | notes by a reporter (Albright) | the Nixon advance men's remarks after the victory | Witcover, *Resurrection of Richard Nixon*, 456 n.

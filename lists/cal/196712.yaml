@@ -1782,6 +1782,12 @@ entries:
     c: 'Greece. Constantine moves against the junta: tells Talbot at Tatoi, Dec. 13, he will fly north to Kavala, take command of the armed forces and call for the government''s resignation; asks the President''s endorsement. The army stays with the junta; the King, his family and Kollias fly to Rome, Dec. 14. Papadopoulos Prime Minister; a regent named (Check).'
     n: 'FRUS 1964–68, XVI, docs. [344](https://history.state.gov/historicaldocuments/frus1964-68v16/d344), [349](https://history.state.gov/historicaldocuments/frus1964-68v16/d349). [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Dec. 13, 1967. To check: [[w.keeley-colonels-coup-and-the]]; [[w.miller-united-states-and-the]]. See [[cal.1967-04-21.europe-and-the-alliance]]. Names: Constantine, Talbot, Kollias, Papadopoulos.'
     tags: [name:constantine-ii, name:talbot-phillips, name:kollias-constantine, name:papadopoulos-george, a:polity:gr, a:place:tatoi, a:place:rome]
+    conflict:
+      - field: n
+        ours: 'FRUS 1964–68, XVI, docs. [344](https://history.state.gov/historicaldocuments/frus1964-68v16/d344), [349](https://history.state.gov/historicaldocuments/frus1964-68v16/d349). [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Dec. 13, 1967. To check: [[w.keeley-colonels-coup-and-the]]; [[w.miller-united-states-and-the]]. See [[cal.1967-04-21.europe-and-the-alliance]]. Names: Constantine, Talbot, Kollias, Papadopoulos.'
+        theirs: 'FRUS 1964–68, XVI, docs. [344](https://history.state.gov/historicaldocuments/frus1964-68v16/d344), [349](https://history.state.gov/historicaldocuments/frus1964-68v16/d349). [[w.buchanan-greatest-comeback]], 180–81 (the counter-coup). To check: [[w.keeley-colonels-coup-and-the]]; [[w.miller-united-states-and-the]]. See [[cal.1967-04-21.europe-and-the-alliance]]. Names: Constantine, Talbot, Kollias, Papadopoulos.'
+        base: 'FRUS 1964–68, XVI, docs. [344](https://history.state.gov/historicaldocuments/frus1964-68v16/d344), [349](https://history.state.gov/historicaldocuments/frus1964-68v16/d349). To check: [[w.keeley-colonels-coup-and-the]]; [[w.miller-united-states-and-the]]. See [[cal.1967-04-21.europe-and-the-alliance]]. Names: Constantine, Talbot, Kollias, Papadopoulos.'
+        from: git merge lists/cal/196712.yaml
     short: Constantine's countercoup
   - id: cal.1967-12-13.antisubversion
     when: Dec. 13
@@ -2658,6 +2664,18 @@ entries:
         - 'w.dikotter-cultural-revolution 172: all'
         - 'via w.dikotter-cultural-revolution 172 n.26c: all'
     tags: [polity:prc, vis:only:prc, name:mao-zedong, name:lin-biao, name:zhou-enlai, ok:fields-place]
+  - id: cal.1967-12-17.welfare
+    when: Dec. 17
+    date: '1967-12-17'
+    thread: welfare
+    also: [press-and-broadcasting, civil-disorders]
+    c: 'Milton Friedman, in *Newsweek*, answers its cover story "The Negro in America": Negroes'' great strides through a free market now arrested by government and liberals; further legislation arouses white prejudice and Negro frustration; welfare weakens the family; schools fail; the $1.40 minimum wage prices black teenagers out; urban renewal a "Negro-removal program." Nixon scrawls: "Pat, This is excellent. Put this sentence by sentence indictment in my next speech on this subject — and in my briefing book." Underlined: "unwittingly, the liberals have set race against race."{1}'
+    n: '[[w.buchanan-greatest-comeback]], 252–53. Names: Friedman, Nixon. Check: the day of Nixon''s note.'
+    src:
+      c: a2c95b65
+      rows:
+        - 'w.buchanan-greatest-comeback 252–53: 1'
+    tags: [name:friedman-milton, name:nixon-richard-m]
   - id: cal.1967-12-17.africa
     when: Dec. 17
     date: '1967-12-17'
@@ -3832,6 +3850,14 @@ entries:
     c: 'CINCPAC and COMUSMACV on an F-5 squadron for South Vietnam: a fighter squadron with the ROK division desirable, freeing American air for other forces; the men of a combat-ready squadron to be married up with equipment the ROK government proposed; no case for buying more ROKAF aircraft; if sent, Tuy Hòa the site, ramp space and housing for $1.952 million.'
     n: '[[w.macv-command-history-1967]], 266 (the days from the messages n.186 gives, CINCPAC to COMUSMACV, 230210Z Dec 67, and COMUSMACV to CINCPAC, 280815Z Dec 67, "ROK Forces—RVN"). To check: CINCPAC to COMUSMACV, 230210Z Dec 67; COMUSMACV to CINCPAC, 280815Z Dec 67 (cited by [[w.macv-command-history-1967]], 266 n.186). Check: the days; who held which view. Check: the place.'
     tags: [ok:fields-place, a:polity:rvn, a:place:tuy-hoa]
+  - id: cal.1967-12-23.press-and-broadcasting-2
+    when: Dec. 23
+    date: '1967-12-23'
+    thread: press-and-broadcasting
+    also: [elections-1968-republican-nomination]
+    c: 'Drew Pearson, in his newsletter "Personal from Pearson," not in his column: Rockefeller involved with a young staff member, her name given. A source deep in Rockefeller''s office tells Nixon''s side it is true and gives the name.'
+    n: '[[w.buchanan-greatest-comeback]], 222, 226. Names: Pearson, Rockefeller, Nixon. Check: the day of the source''s word, undated in Buchanan.'
+    tags: [name:pearson-drew, name:rockefeller-nelson, name:nixon-richard-m]
   - id: cal.1967-12-24.vietnam
     when: Dec. 24–25
     date: '1967-12-24'
@@ -5172,6 +5198,47 @@ entries:
     c: At the Nixons' Christmas party in their apartment, Buchanan first meets Martha Mitchell, who points and calls, "Mr. Conservative! Mr. Conservative!"
     n: '[[w.buchanan-greatest-comeback]], 161. Made public: 2014 ([[w.buchanan-greatest-comeback]], 161). Names: Martha Mitchell, Buchanan, Nixon.'
     tags: [name:mitchell-martha, name:buchanan-patrick-j, name:nixon-richard-m]
+  - id: cal.1967-12.elections-1968-nixon-2
+    when: Dec., early
+    date: 1967-12
+    at: before 1967-12-11
+    thread: elections-1968-nixon
+    c: 'Safire recommends Nixon challenge McCarthy to debate foreign policy when he announces; Buchanan writes Nixon against a "desperation pass" for a candidate far ahead; Nixon: "I agree," looking for something bold and imaginative.{1} Buchanan: debate challenges are for losing candidates.{2}'
+    n: '[[w.buchanan-greatest-comeback]], 195–96. Made public: 2014 ([[w.buchanan-greatest-comeback]], 195). Names: Safire, Nixon, Buchanan, McCarthy.'
+    src:
+      c: 501151d5
+      rows:
+        - 'w.buchanan-greatest-comeback 195–96: 1, 2'
+    tags: [name:safire-william, name:nixon-richard-m, name:buchanan-patrick-j, name:mccarthy-eugene-j]
+  - id: cal.1967-12.elections-1968-nixon-6
+    when: Dec.
+    date: 1967-12
+    thread: elections-1968-nixon
+    c: 'Buchanan and Rose Woods suggest Nixon end his announcement by pledging to serve one term. Nixon: a President should govern as if he had one term, but making the pledge would leave him a lame duck from the inaugural.{1}'
+    n: '[[w.buchanan-greatest-comeback]], 196. Made public: 2014 ([[w.buchanan-greatest-comeback]], 196). Check: the day. Names: Buchanan, Woods, Nixon.'
+    src:
+      c: 1149aad1
+      rows:
+        - 'w.buchanan-greatest-comeback 196: 1'
+    gloss:
+      title: Commentary
+      text:
+        - 'Buchanan (2014): in retrospect Nixon was right to refuse; yet, given what became of the second term, one term would have listed him, like Polk, among the near-great ([[w.buchanan-greatest-comeback]], 196).'
+    tags: [name:buchanan-patrick-j, name:woods-rose-mary, name:nixon-richard-m]
+  - id: cal.1967-12.elections-1968-nixon-7
+    when: Dec., late
+    date: 1967-12
+    at: after 1967-12-20
+    place: nyc
+    thread: elections-1968-nixon
+    also: [press-and-broadcasting]
+    c: 'Thimmesch, a columnist, tells Buchanan at headquarters that Romney, tireless, may wrap up New Hampshire; Nixon to Buchanan: "We have our plan. We stick to it." Buchanan fears Romney may claim a moral victory and revive "He can''t win in November."{1} Thimmesch: Romney is hitting six or seven coffee klatches a day, and Nixon should step up.{2}'
+    n: '[[w.buchanan-greatest-comeback]], 201. Made public: 2014 ([[w.buchanan-greatest-comeback]], 201). Names: Thimmesch, Buchanan, Nixon, Romney.'
+    src:
+      c: 781895e2
+      rows:
+        - 'w.buchanan-greatest-comeback 201: 1, 2'
+    tags: [name:nick-thimmesch, name:buchanan-patrick-j, name:nixon-richard-m, name:romney-george-w, ok:fields-place]
   - id: cal.1967-12-31.france-4
     when: Dec. 31
     date: '1967-12-31'

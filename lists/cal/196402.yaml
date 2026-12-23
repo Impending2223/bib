@@ -84,13 +84,18 @@ entries:
     date: '1964-02-01'
     thread: goldwater
     also: [elections-1964]
-    c: The filing date for West Virginia's primary of May 12 passes, Goldwater's headquarters unaware; he stays out against Rockefeller, already entered.
-    n: '[[w.novak-agony-of-the-g]], 287–88. Names: Goldwater, Rockefeller.'
+    c: The filing date for West Virginia's primary of May 12 passes, Goldwater's headquarters unaware;{2} he stays out against Rockefeller, already entered.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.novak-agony-of-the-g]], 287–88; [[w.cq-weekly-report]], Nov. 15, 1963, 1970–71. Check: the filing day as CQ gave it in November 1963, before it came. Names: Goldwater, Rockefeller.'
     src:
       c: 525ab0c7
       rows:
-        - 'w.novak-agony-of-the-g 287–88: all'
-    tags: [name:goldwater-barry-m, name:rockefeller-nelson, state:wv, a:place:west-virginia]
+        - 'w.novak-agony-of-the-g 287–88: 2, 3'
+        - 'w.cq-weekly-report Nov. 15, 1963, 1970–71: 2'
+    tags: [name:goldwater-barry-m, name:rockefeller-nelson, state:wv, a:place:west-virginia, ok:fields-place]
+    aliases: [cal.1964-02-01.elections-1964-2]
   - id: cal.1964-02-01.republican-party-congress
     when: Feb. 1
     date: '1964-02-01'
@@ -1099,6 +1104,13 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v33/d3: 1'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v31/d387: 2'
     tags: [name:johnson-lyndon-b, name:mann-thomas-c, name:rusk-dean]
+  - id: cal.1964-02-03.elections-1964-4
+    when: Feb. 3
+    date: '1964-02-03'
+    thread: elections-1964
+    c: Filing closes in Texas.
+    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1970–71. Check: the day as CQ gave it in November 1963; that it took place as announced. See [[cal.1964-02-03.elections-1964-3]].'
+    tags: [state:tx, ok:fields-place]
   - id: cal.1964-02-03.economy
     when: Feb. 3
     date: '1964-02-03'
@@ -1955,6 +1967,13 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v29p1/d2: 1'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v33/d6: 2'
     tags: [name:bundy-mcgeorge, name:rusk-dean, name:mcnamara-robert-s, name:johnson-lyndon-b, name:forrestal-michael-v, name:komer-robert-w, name:cooper-chester-l, name:cline-ray-s, name:rostow-walt-w]
+  - id: cal.1964-02-05.elections-1964-2
+    when: Feb. 5
+    date: '1964-02-05'
+    thread: elections-1964
+    c: Filing closes in Ohio.
+    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1970–71. Check: the day as CQ gave it in November 1963; that it took place as announced.'
+    tags: [state:oh, ok:fields-place]
   - id: cal.1964-02-05.transition-and-staff
     when: Feb. 5
     date: '1964-02-05'
@@ -4112,6 +4131,13 @@ entries:
     c: 'De Gaulle to Robert Aron on his *Nouveaux grands dossiers de l''histoire contemporaine*: the facts on himself mostly agree with what he knew, but on his passage through Brittany June 14–15 (1940) he did not see his mother, and on June 17 he left Bordeaux quite simply, without mystery or risk, the Pétain "government" not yet installed, in the plane Churchill had lent him.'
     n: '[[w.gaulle-lettres-notes-et-carnets-2]], Feb. 9, 1964, to Robert Aron. Names: de Gaulle, Aron.'
     tags: [name:de-gaulle-charles, name:robert-aron]
+  - id: cal.1964-02-09.elections-1964
+    when: Feb. 9
+    date: '1964-02-09'
+    thread: elections-1964
+    c: Filing closes in New Hampshire (delegate candidates).
+    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1960, 1972. Check: the day as CQ gave it in November 1963; that it took place as announced.'
+    tags: [state:nh, ok:fields-place]
   - id: cal.1964-02-09.china-leadership-7
     when: Feb. 9
     date: '1964-02-09'
@@ -9263,6 +9289,13 @@ entries:
     c: A military coup overthrows Gabon's President M'ba; he resumes power after French forces stationed there intervene at his request.
     n: '[[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, Feb. 18–20, 1964. Names: M''ba.'
     tags: [name:leon-mba]
+  - id: cal.1964-02-18.elections-1964
+    when: Feb. 18
+    date: '1964-02-18'
+    thread: elections-1964
+    c: Filing closes in Pennsylvania (presidential).
+    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1970–71. Check: the day as CQ gave it in November 1963; that it took place as announced.'
+    tags: [state:pa, ok:fields-place]
   - id: cal.1964-02-18.vietnam-2
     when: Feb. 18
     date: '1964-02-18'
@@ -12842,6 +12875,13 @@ entries:
       rows:
         - 'w.gaulle-lettres-notes-et-carnets-2 Feb. 24, 1964, note for Jean de Broglie: 1, 2'
     tags: [name:de-gaulle-charles, name:jean-de-broglie, name:ben-bella-ahmed, ok:fields-time]
+  - id: cal.1964-02-24.elections-1964
+    when: Feb. 24
+    date: '1964-02-24'
+    thread: elections-1964
+    c: Filing closes in Pennsylvania (State, Senate and House).
+    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1970–71. Check: the day as CQ gave it in November 1963; that it took place as announced.'
+    tags: [state:pa, ok:fields-place]
   - id: cal.1964-02-24.indonesia
     when: Feb. 24
     date: '1964-02-24'
@@ -13593,6 +13633,13 @@ entries:
     c: De Gaulle thanks Debré for his note on reform of local government (communes, departments, regions), of the Economic and Social Council, with or without merger into the Senate, and on political duties of national and international officials; he hopes they will return to it.
     n: '[[w.gaulle-lettres-notes-et-carnets-2]], Feb. 25, 1964, to Michel Debré. Names: de Gaulle, Debré.'
     tags: [name:de-gaulle-charles, name:debre-michel]
+  - id: cal.1964-02-25.elections-1964
+    when: Feb. 25
+    date: '1964-02-25'
+    thread: elections-1964
+    c: Filing closes in Massachusetts (presidential).
+    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1970–71. Check: the day as CQ gave it in November 1963; that it took place as announced.'
+    tags: [state:ma, ok:fields-place]
   - id: cal.1964-02-25.indonesia
     when: Feb. 25
     date: '1964-02-25'
@@ -15603,6 +15650,13 @@ entries:
     c: Silberstein hands Erhard his report on the Verfassungsschutz office. In his statement afterwards, unlike the press reports, no sign of abuse in the control of mail and telephone was found.
     n: '[[w.kabinettsprotokolle-1963]], 95th session ([Oct. 17, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/f3c7dbbb-085f-489b-8f4e-12a2304e3474)), n.10 (Bulletin no. 38 of Feb. 29, 1964, 333). See [[cal.1963-10-17.europe-and-the-alliance-federal-republic-4]]. Names: Silberstein, Erhard.'
     tags: [polity:de, name:max-silberstein, name:erhard-ludwig]
+  - id: cal.1964-02-28.elections-1964
+    when: Feb. 28
+    date: '1964-02-28'
+    thread: elections-1964
+    c: Filing closes in Oklahoma.
+    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1970–71. Check: the day as CQ gave it in November 1963; that it took place as announced.'
+    tags: [state:ok, ok:fields-place]
   - id: cal.1964-02-28.cuba
     when: Feb. 28
     date: '1964-02-28'

@@ -3367,10 +3367,10 @@ entries:
     thread: medicare
     follows:
       - cal.1962-07-17.medicare-2
-    c: Senate tables the Anderson–Javits amendment, [52–48](https://voteview.com/rollcall/RS0870297).{1} Randolph with the opponents.{2} Kennedy on television that night.{3}
-    n: 'Medicare (King–Anderson) (K–J Cong. II.J.2). [[w.reeves-president-kennedy]], 327–28 (the vote; Kennedy that night); [[w.sundquist-politics-and-policy]], 311–14 (the vote; Randolph); [[w.albert-little-giant-1990]], 269 (Kerr keeps Medicare out of the Senate welfare bill, fifty-two to forty-eight; not the Anderson–Javits amendment, the tabling or the day); [[w.obrien-no-final-victories]], 135 (Anderson''s amendment to the public welfare bill; the vote lost, 52 to 48, Randolph with Kerr; Hayden had promised to vote with the administration if Randolph did, which would have made a tie for Johnson to break; not the Javits name, the tabling motion or the broadcast). [[w.sorensen-kennedy]], 343–44. After the leaders'' breakfast: [[w.sorensen-kennedy]], 344. The Senate sat from noon to 5:33 p.m.: [Daily Digest, D3](https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt19/pdf/GPO-CRECB-1962-pt19-1.pdf#page=1), [D378](https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt19/pdf/GPO-CRECB-1962-pt19-1.pdf#page=376). See [[cal.1961-02-09.medicare]]. Names: Anderson, Kerr, Randolph, Javits.'
+    c: Senate tables the Anderson–Javits amendment, [52–48](https://voteview.com/rollcall/RS0870297).{1} Randolph with the opponents.{2} Kennedy on television that night.{3} Goldwater votes against the Kennedy-backed measure.{4} The bill never reaches the House floor in the 87th Congress.{5}
+    n: 'Medicare (King–Anderson) (K–J Cong. II.J.2). [[w.reeves-president-kennedy]], 327–28 (the vote; Kennedy that night); [[w.sundquist-politics-and-policy]], 311–14 (the vote; Randolph); [[w.albert-little-giant-1990]], 269 (Kerr keeps Medicare out of the Senate welfare bill, fifty-two to forty-eight; not the Anderson–Javits amendment, the tabling or the day); [[w.obrien-no-final-victories]], 135 (Anderson''s amendment to the public welfare bill; the vote lost, 52 to 48, Randolph with Kerr; Hayden had promised to vote with the administration if Randolph did, which would have made a tie for Johnson to break; not the Javits name, the tabling motion or the broadcast); [[w.cq-weekly-report]], Nov. 15, 1963, 1933, 1935. [[w.sorensen-kennedy]], 343–44. After the leaders'' breakfast: [[w.sorensen-kennedy]], 344. The Senate sat from noon to 5:33 p.m.: [Daily Digest, D3](https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt19/pdf/GPO-CRECB-1962-pt19-1.pdf#page=1), [D378](https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt19/pdf/GPO-CRECB-1962-pt19-1.pdf#page=376). See [[cal.1961-02-09.medicare]]. Names: Anderson, Kerr, Randolph, Javits.'
     src:
-      c: 5dfd7e8f
+      c: 830195b2
       rows:
         - 'https://voteview.com/rollcall/RS0870297: 1'
         - 'w.reeves-president-kennedy 327–28: 1, 3'
@@ -3378,6 +3378,7 @@ entries:
         - 'w.sundquist-politics-and-policy 311–14: 1, 2'
         - 'w.albert-little-giant-1990 269: ?'
         - 'w.obrien-no-final-victories 135: 2'
+        - 'w.cq-weekly-report Nov. 15, 1963, 1933, 1935: 1, 4, 5'
     tags: [name:anderson-clinton-p, name:javits-jacob-k, name:randolph-jennings, name:kennedy-john-f, name:kerr-robert-s]
     short: the Senate's 52–48
     time_range:
@@ -7514,12 +7515,13 @@ entries:
     when: July
     date: 1962-07
     thread: economy
-    c: Margin requirements on stock purchases lowered to 50 percent, quietly, some six weeks after the market's fall of May 28. By late October the market rising again.
-    n: '[[w.sorensen-kennedy]], 424. See [[cal.1962-05-29.economy]]. Check: the day, and the Federal Reserve''s record.'
+    c: Margin requirements on stock purchases lowered to 50 percent, quietly, some six weeks after the market's fall of May 28. By late October the market rising again.{1} CQ gives the cut as from 70 percent.{2}
+    n: '[[w.sorensen-kennedy]], 424; [[w.cq-weekly-report]], Nov. 15, 1963, 1998. See [[cal.1962-05-29.economy]]. Check: the day, and the Federal Reserve''s record.'
     src:
-      c: e1a3fe38
+      c: d136b3ac
       rows:
-        - 'w.sorensen-kennedy 424: all'
+        - 'w.sorensen-kennedy 424: 1'
+        - 'w.cq-weekly-report Nov. 15, 1963, 1998: 2'
   - id: cal.1962-07.cuba
     when: July, summer
     date: 1962-07
@@ -8337,6 +8339,13 @@ entries:
     c: 'Jordan asks to resume relations with France, by a note of the Élysée of July 11. De Gaulle: France wishes nothing from the Arab states, which have behaved badly toward it; accept Jordan in principle, delay in practice, so that they grow anxious to be admitted.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 247. The secretariat''s note of July 11: [[w.gaulle-lettres-notes-et-carnets-1986]], 46. Check: the day of the apostille. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle. Check: the place.'
     tags: [name:de-gaulle-charles]
+  - id: cal.1962-07.medicare-2
+    when: July
+    date: 1962-07
+    thread: medicare
+    also: [health]
+    c: 'A Blue Cross release: government help to the aged should be related to income.'
+    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1995.'
   - id: cal.1962-07.soviet-union
     when: July
     date: 1962-07

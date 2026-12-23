@@ -700,6 +700,14 @@ entries:
     c: McIntire introduces H.R. 3369, a private relief bill that later carried the Civil Rights Commission's extension.
     n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1925. Names: McIntire.'
     tags: [name:mcintire-clifford-g]
+  - id: cal.1963-02-04.american-indians
+    when: Feb. 4
+    date: '1963-02-04'
+    place: washington
+    thread: american-indians
+    c: Haley introduces H.R. 3306, a revolving fund for Interior loans to tribes for expert help in Indian Claims Commission cases.
+    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 2014. Names: Haley.'
+    tags: [name:haley-james-a]
   - id: cal.1963-02-05.program
     when: Feb. 5
     date: '1963-02-05'
@@ -1003,6 +1011,15 @@ entries:
     c: 'De Gaulle to Pompidou: time for a general review of the economy and society as they bear on the Plan; after the Brussels incident the Common Market may jolt, and the tariff proposals expected from the Americans raise problems. He means to convene a Council soon with the foreign and finance ministers and others, to keep financial and monetary stability while helping ordered growth and social progress; he asks for an agenda.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 312. Made public: [[w.gaulle-lettres-notes-et-carnets-1986]] (1986). Names: de Gaulle, Pompidou. Check: the place.'
     tags: [name:de-gaulle-charles, name:pompidou-georges-j-r]
+  - id: cal.1963-02-05.intelligence
+    when: Feb. 5
+    date: '1963-02-05'
+    place: washington
+    thread: intelligence
+    also: [congress]
+    c: Minshall introduces H. Con. Res. 82 on intelligence oversight.
+    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1987. Names: Minshall.'
+    tags: [name:minshall-william-e-jr]
   - id: cal.1963-02-06.missile-crisis
     when: Feb. 6
     date: '1963-02-06'
@@ -2394,8 +2411,13 @@ entries:
     date: '1963-02-12'
     thread: defense
     also: [press-and-broadcasting]
-    c: 'Salinger telephones Snider of the President''s Council on Physical Fitness: the hike craze is out of hand, and the Council should warn the unfit, "within the hour." Snider asks if he speaks for the President; Salinger: for himself, the President aware of his interest. Snider will write the statement himself. By Salinger''s account.'
-    n: '[[w.salinger-with-kennedy]], 245. Check: the day ("the next morning" after Monday; Shoup''s calendar marks "the Black Tuesday of his capitulation"). Names: Salinger.'
+    c: 'Salinger telephones Snider of the President''s Council on Physical Fitness: the hike craze is out of hand, and the Council should warn the unfit, "within the hour." Snider asks if he speaks for the President; Salinger: for himself, the President aware of his interest. Snider will write the statement himself. By Salinger''s account.{1} By *CQ Weekly*''s 1963 profile: Salinger is married, with two sons and a daughter.{2}'
+    n: '[[w.salinger-with-kennedy]], 245; [[w.cq-weekly-report]], Nov. 15, 1963, 1943. Check: the day ("the next morning" after Monday; Shoup''s calendar marks "the Black Tuesday of his capitulation"). Names: Salinger.'
+    src:
+      c: ceefdbd1
+      rows:
+        - 'w.salinger-with-kennedy 245: 1'
+        - 'w.cq-weekly-report Nov. 15, 1963, 1943: 2'
     tags: [name:salinger-pierre]
   - id: cal.1963-02-12.defense-2
     when: Feb. 12
@@ -4966,8 +4988,16 @@ entries:
     place: washington
     thread: congress
     also: [rules]
-    c: Clark's amendments to enlarge Finance and Appropriations lose, [17–68](https://voteview.com/rollcall/RS0880005) and [12–70](https://voteview.com/rollcall/RS0880006).
-    n: 'The Senate sat from noon to 4:29 p.m.: [Daily Digest, D44](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=42). [109 Cong. Rec.](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt3/pdf/GPO-CRECB-1963-pt3-2-1.pdf) (1963). See [[cal.1963-02-19.congress]]. Names: Clark. Check: the page.'
+    c: 'Clark''s amendments to enlarge Finance and Appropriations lose, [17–68](https://voteview.com/rollcall/RS0880005) and [12–70](https://voteview.com/rollcall/RS0880006).{1} By *CQ Weekly*''s 1963 profile: Clark is married, with two sons; on the Banking, Labor and Rules committees.{2}'
+    n: 'The Senate sat from noon to 4:29 p.m.: [Daily Digest, D44](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=42). [109 Cong. Rec.](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt3/pdf/GPO-CRECB-1963-pt3-2-1.pdf) (1963). [[w.cq-weekly-report]], Nov. 15, 1963, 1940. See [[cal.1963-02-19.congress]]. Names: Clark. Check: the page.'
+    src:
+      c: 9e960e31
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=42: 1'
+        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt3/pdf/GPO-CRECB-1963-pt3-2-1.pdf: 1'
+        - 'https://voteview.com/rollcall/RS0880005: 1'
+        - 'https://voteview.com/rollcall/RS0880006: 1'
+        - 'w.cq-weekly-report Nov. 15, 1963, 1940: 2'
     tags: [name:clark-joseph-s]
     time_range:
       - 1963-02-25T17:00Z
@@ -5020,12 +5050,13 @@ entries:
     place: washington
     thread: defense
     also: [congress]
-    c: 'House Armed Services, its hearings done, adds $134 million for two more nuclear attack submarines and $363.7 million for two more RS-70 prototypes. Vinson: "I am not hot enough on any legislation to take away from the Secretary and the President the authority in military matters." Mar. 6, a $15.856 billion bill reported unanimously.'
-    n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 132–33. Names: Vinson.'
+    c: 'House Armed Services, its hearings done, adds $134 million for two more nuclear attack submarines and $363.7 million for two more RS-70 prototypes. Vinson: "I am not hot enough on any legislation to take away from the Secretary and the President the authority in military matters." Mar. 6, a $15.856 billion bill reported unanimously.{1} By *CQ Weekly*''s 1963 profile: Vinson is a widower; chairman of House Armed Services.{2}'
+    n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 132–33; [[w.cq-weekly-report]], Nov. 15, 1963, 1944. Names: Vinson.'
     src:
-      c: c41c3e76
+      c: a577e914
       rows:
-        - 'w.kaplan-mcnamara-ascendancy-1961-1965 132–33: all'
+        - 'w.kaplan-mcnamara-ascendancy-1961-1965 132–33: 1'
+        - 'w.cq-weekly-report Nov. 15, 1963, 1944: 2'
     tags: [name:vinson-carl]
     time_range:
       - 1963-02-25T14:00Z
@@ -5236,6 +5267,15 @@ entries:
     thread: france
     c: The Delegation for Regional Planning is created.
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 423. Check: the place.'
+  - id: cal.1963-02-25.intelligence
+    when: Feb. 25–27
+    date: '1963-02-25'
+    place: washington
+    thread: intelligence
+    also: [congress]
+    c: 'Resolutions on intelligence oversight: Smathers and Gruening, S. Con. Res. 23, Feb. 25; Gonzalez, H.J. Res. 292, Feb. 27.'
+    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1987. Names: Smathers, Gruening, Gonzalez.'
+    tags: [name:smathers-george-a, name:gruening-ernest, name:gonzalez-henry-b]
   - id: cal.1963-02-26.defense
     when: Feb. 26
     date: '1963-02-26'

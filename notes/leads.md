@@ -4565,3 +4565,31 @@ Undated in the book, for another source:
 - Originals of the foreign press items (*Borba*, *Frankfurter Allgemeine Zeitung*, the Delhi papers and others): not read.
 - Names read from Chinese only (Anderson of *Combat*, Sipuweilajie, the Burmese ministers, Lenuomeng, the papers 呼声报 and 新印度时报): their Latin forms.
 - `cal.1960-02-11.burma` carries a Check that the visit took place; the Feb. 16-17 Burma entries of this patch answer it.
+### Witcover, *Resurrection of Richard Nixon*, pp. 361-466 (patches `2026-12-22-b18-witcover-res-4-sonnet` and `-haiku`; merger's copy, Dec. 23, 2026)
+- *New York Times* editorial of about Oct. 27, 1968, on Agnew and a Maryland bank, and the story "clarifying" it (432-33): not read; `cal.1968-10-27.elections-1968-nixon-2`.
+- Days for the loosely dated entries of September and October 1968 (the citizen panels, the radio talks, the campaign's quarrels): the *New York Times* and *Washington Post* of those weeks.
+- Radford at the New York headquarters (362) and Chotiner's New Hampshire trip (362): no dates; `cal.1968.elections-1968-nixon-15`, `-16`.
+- Dates of the Gallup (43-31-20-6) and Harris (40-35-18-7) polls of p. 423: the Gallup volumes, the Harris releases; `cal.1968-10.opinion`.
+- Senate shelving of the equal-time bill (415): the day, from the Congressional Record; `cal.1968-10.elections-1968-nixon-7`.
+- Not read: transcripts of *Face the Nation*, Oct. 27, and *Meet the Press*, Nov. 3; Nixon's radio talk on the Presidency; the Atlanta panel.
+- Mrs. Chennault's $250,000 raised (441), by her own claim: campaign finance records.
+## Buchanan, The Greatest Comeback, pp. 162-288 (b18-buchanan-2, merged Dec. 23, 2026)
+- Undated in the source: Nixon gives Buchanan the Wilson volume (191); "For God's sakes, Buchanan, get some lift into it!" and "Why can't I get speechwriters like Wilson's?" in the Oval Office, "years later" (193): the day, from the White House record.
+- Undated: Kahn on when life's beliefs form (189).
+- MacArthur's "Duty, Honor, Country" address at West Point (193), not dated by the book; the calendar has no entry: the address's own text.
+- Carmichael goes to Guinea (249; within the span if 1969); his "smash everything Western civilization has created" (249), undated.
+- Buckley's "Harold Stassen" line and Rowan's Reader's Digest attack on King (240) are entered by year: their days.
+- The Derby day Douglas-Home was bound for (169) would date the London talk.
+- Not read: the Economist's June 1967 issues (171, 185); Alsop's and Just's Post pieces; Novak on *Firing Line* (195); the newspaper columns and editorials Buchanan quotes; the Pageant and Reader's Digest pieces.
+## CQ Weekly Report, Nov. 15, 1963, Part I (cq-1963-11-c, Sonnet and Haiku readers, merged Dec. 23, 2026)
+- The day and occasion of Kennedy's February 1962 words on church schools (p. 1933): the Public Papers.
+- CQ's 1963 interview with Goldwater (pp. 1933, 1935): its issue and day.
+- The days of Rockefeller's 1963 words on nuclear materials for NATO, Romney's answer on the Mormon priesthood, Scranton's parochial-bus position (pp. 1937-39).
+- Whether the national committees met Dec. 7 and Dec. 11-14, 1963 (p. 1951).
+- The California Poll of mid-October 1963 itself (p. 1966).
+- Illinois's 1960 Republican primary figures: the Illinois Official Vote, p. 65.
+- `cal.1963-10-31.elections-1964` (about 260 words, several topics): divide it.
+## CQ Weekly Report, Nov. 15, 1963, the week's issue (cq-1963-11-d, both readers, merged Dec. 23, 2026)
+- Not followed: Knight Newspapers on Kefauver's drug stocks, Nov. 10 (p. 1998); Christian Science Monitor, Eisenhower, Nov. 5 (p. 2003); Washington Star and others, Goldwater, Nov. 3 (p. 2002); the Battin subcommittee report, Cong. Rec., Nov. 7 (p. 1997); Rusk's press conference of Nov. 8 (p. 1974).
+- p. 2004: the junior-college figures for Connecticut and Indiana, as scanned, do not add to the printed totals.
+- A veterans thread may be wanted: the veterans bills of pp. 2007-2014 are filed under welfare.

@@ -4940,7 +4940,93 @@ entries:
         - 'w.cq-weekly-report Feb. 12, 1960, 225: date'
         - 'w.cq-weekly-report Mar. 11, 1960, 414: 1, 4'
         - 'w.cq-weekly-report Mar. 11, 1960, iv: 5'
-    tags: [primary:1960-03-08, name:kennedy-john-f, name:nixon-richard-m, name:rockefeller-nelson, a:place:new-hampshire, name:powell-wesley, name:lodge-henry-cabot, name:styles-bridges]
+    tags: [primary:1960-03-08, name:kennedy-john-f, name:nixon-richard-m, name:rockefeller-nelson, a:place:new-hampshire, name:powell-wesley, name:lodge-henry-cabot, name:styles-bridges, name:paul-c-fisher]
+    conflict:
+      - field: c
+        ours: 'New Hampshire primary. Republican: Nixon over Rockefeller (write-in), 65,204 to 2,745, 89.3 percent. Democratic: Kennedy over others, 43,372 to 7,527, 85.2 percent. Write-ins for Vice President: Governor Powell 8,428, Lodge 5,270, Bridges 2,037, Rockefeller 1,992. Kennedy and Nixon slates take every delegate; 41.7 percent of the presidential ballots are Democratic, up from 31.7 in 1956. CQ: Kennedy''s vote is the most ever for a Democratic aspirant in the primary; Nixon''s, also a record, is 9,026 above Eisenhower''s in 1956.'
+        theirs: 'New Hampshire primary. Republican: Nixon over Rockefeller (write-in), 65,204 to 2,745, 89.3 percent. Democratic: Kennedy over others, 43,372 to 7,527, 85.2 percent. CQ''s count: Paul Fisher 6,853, 13.5 percent, in the Democratic poll; Fisher 2,388 and Kennedy 2,196 write-ins in the Republican.'
+        base: 'New Hampshire primary. Republican: Nixon over Rockefeller (write-in), 65,204 to 2,745, 89.3 percent. Democratic: Kennedy over others, 43,372 to 7,527, 85.2 percent.'
+        from: git merge lists/cal/196003.yaml
+      - field: cuts
+        ours:
+          -
+            - 22
+            - '1'
+          -
+            - 100
+            - '2'
+          -
+            - 164
+            - '3'
+          -
+            - 389
+            - '4'
+          -
+            - 528
+            - '5'
+        theirs:
+          -
+            - 22
+            - '1'
+          -
+            - 100
+            - '2'
+          -
+            - 164
+            - '3'
+          -
+            - 293
+            - '4'
+        base:
+          -
+            - 22
+            - '1'
+          -
+            - 100
+            - '2'
+          -
+            - 164
+            - '3'
+        from: git merge lists/cal/196003.yaml
+      - field: n
+        ours: 'N.H. *Manual for the General Court*, no. 37 (1961), pp. [284](https://archive.org/details/manualforgeneral37newh/page/n313), [382](https://archive.org/details/manualforgeneral37newh/page/n413). CQ Guide 6th (2010) 404. [[w.sorensen-kennedy]], 132–33 (Kennedy''s record vote); [[w.white-making-of-the-president]], 80 n.1, 118; [[w.gifford-center-cannot-hold]], 43 (Rockefeller''s write-ins in New Hampshire''s March contest; her figures differ: see the Check); [[w.obrien-no-final-victories]], 62, 64 (the first primary, New Hampshire, Mar. 8; Kennedy over Paul Fisher, a California penmaker, "by a nine-to-one margin"; not the totals or the Republican side); [[w.cq-weekly-report]], Jan. 1, 1960, ii, 1. [[w.cq-weekly-report]], Jan. 29, 1960, iii. [[w.cq-weekly-report]], Feb. 12, 1960, 225. [[w.cq-weekly-report]], Mar. 11, 1960, 414. [[w.cq-weekly-report]], Mar. 11, 1960, 414 (the returns as first reported). [[w.cq-weekly-report]], Mar. 11, 1960, iv. Check: CQ Weekly Report, Mar. 11, 1960, 414, gives Kennedy 42,969, Fisher 6,784, Symington 375, and Nixon 65,077 to Rockefeller 2,890 and Fisher 2,087. Names: Kennedy, Nixon, Nelson Rockefeller, Powell, Lodge, Bridges. Check: Gifford, [[w.gifford-center-cannot-hold]], 43, gives Nixon 65,077 to Rockefeller''s 2,890 write-ins.'
+        theirs: 'N.H. *Manual for the General Court*, no. 37 (1961), pp. [284](https://archive.org/details/manualforgeneral37newh/page/n313), [382](https://archive.org/details/manualforgeneral37newh/page/n413). CQ Guide 6th (2010) 404. [[w.sorensen-kennedy]], 132–33 (Kennedy''s record vote); [[w.white-making-of-the-president]], 80 n.1, 118; [[w.gifford-center-cannot-hold]], 43 (Rockefeller''s write-ins in New Hampshire''s March contest; her figures differ: see the Check); [[w.obrien-no-final-victories]], 62, 64 (the first primary, New Hampshire, Mar. 8; Kennedy over Paul Fisher, a California penmaker, "by a nine-to-one margin"; not the totals or the Republican side); [[w.cq-weekly-report]], Jan. 1, 1960, ii, 1. [[w.cq-weekly-report]], Nov. 15, 1963, 1958, 1959, 1972. Check: CQ''s Democratic total on 1959, 65,204, does not add to its own rows (50,899). Check: CQ''s table on 1972 gives Kennedy 82.5 percent in New Hampshire, against 85.2 on 1960. Names: Kennedy, Nixon, Nelson Rockefeller, Fisher. Check: Gifford, [[w.gifford-center-cannot-hold]], 43, gives Nixon 65,077 to Rockefeller''s 2,890 write-ins.'
+        base: 'N.H. *Manual for the General Court*, no. 37 (1961), pp. [284](https://archive.org/details/manualforgeneral37newh/page/n313), [382](https://archive.org/details/manualforgeneral37newh/page/n413). CQ Guide 6th (2010) 404. [[w.sorensen-kennedy]], 132–33 (Kennedy''s record vote); [[w.white-making-of-the-president]], 80 n.1, 118; [[w.gifford-center-cannot-hold]], 43 (Rockefeller''s write-ins in New Hampshire''s March contest; her figures differ: see the Check); [[w.obrien-no-final-victories]], 62, 64 (the first primary, New Hampshire, Mar. 8; Kennedy over Paul Fisher, a California penmaker, "by a nine-to-one margin"; not the totals or the Republican side); [[w.cq-weekly-report]], Jan. 1, 1960, ii, 1. Names: Kennedy, Nixon, Nelson Rockefeller. Check: Gifford, [[w.gifford-center-cannot-hold]], 43, gives Nixon 65,077 to Rockefeller''s 2,890 write-ins.'
+        from: git merge lists/cal/196003.yaml
+      - field: src
+        ours:
+          c: 59ec54c4
+          rows:
+            - 'https://archive.org/details/manualforgeneral37newh/page/n313: 1, 2, 3'
+            - 'w.sorensen-kennedy 132–33: 1, 3'
+            - 'w.white-making-of-the-president 80 n.1, 118: 1, 3'
+            - 'w.gifford-center-cannot-hold 43: 1'
+            - 'w.obrien-no-final-victories 62, 64: 1'
+            - 'w.cq-weekly-report Jan. 1, 1960, ii, 1: date'
+            - 'w.cq-weekly-report Jan. 29, 1960, iii: 1'
+            - 'w.cq-weekly-report Feb. 12, 1960, 225: date'
+            - 'w.cq-weekly-report Mar. 11, 1960, 414: 1, 4'
+            - 'w.cq-weekly-report Mar. 11, 1960, iv: 5'
+        theirs:
+          c: 94968e49
+          rows:
+            - 'https://archive.org/details/manualforgeneral37newh/page/n313: 1, 2, 3'
+            - 'w.sorensen-kennedy 132–33: 1, 3'
+            - 'w.white-making-of-the-president 80 n.1, 118: 1, 3'
+            - 'w.gifford-center-cannot-hold 43: 1'
+            - 'w.obrien-no-final-victories 62, 64: 1'
+            - 'w.cq-weekly-report Jan. 1, 1960, ii, 1: date'
+            - 'w.cq-weekly-report Nov. 15, 1963, 1958, 1959, 1972: 1, 2, 3, 4'
+        base:
+          c: 329a88ed
+          rows:
+            - 'https://archive.org/details/manualforgeneral37newh/page/n313: 1, 2, 3'
+            - 'w.sorensen-kennedy 132–33: 1, 3'
+            - 'w.white-making-of-the-president 80 n.1, 118: 1, 3'
+            - 'w.gifford-center-cannot-hold 43: 1'
+            - 'w.obrien-no-final-victories 62, 64: 1'
+            - 'w.cq-weekly-report Jan. 1, 1960, ii, 1: date'
+        from: git merge lists/cal/196003.yaml
     short: the primaries, Mar. 8 to June 7 (CQ's returns)
     time_range:
       - 1960-03-09T01:00Z
@@ -22357,6 +22443,13 @@ entries:
     c: At the NATO defence ministers' meeting in Paris, Mar. 31-Apr. 1, Watkinson says that no country's means are unlimited, so priorities are needed; deterrence is not the strategic nuclear weapons alone but all branches of defence together, each to be tested for its deterrent effect.
     n: '[[w.aapd-1961]], no. 45, 183 n.15. To check: Walther, Drahtbericht Nr. 173, Apr. 1, 1960, on the defence ministers'' meeting, B 130, Bd. 385 A (301/II 7), PA/AA (cited by [[w.aapd-1961]], no. 45, 183 n.15). Names: Watkinson.'
     tags: [name:watkinson-harold]
+  - id: cal.1960-03.elections-1960-9
+    when: Mar.
+    date: 1960-03
+    thread: elections-1960
+    c: 'Dewey, asked whom he favors for the Republican nomination: "Nixon."'
+    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1946. Names: Dewey, Nixon.'
+    tags: [name:dewey-thomas-e, name:nixon-richard-m, ok:fields-place]
   - id: cal.1960-03.cuba-bay-of-pigs-5
     when: Mar.–Oct.
     date: 1960-03

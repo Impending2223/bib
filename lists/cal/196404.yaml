@@ -274,6 +274,13 @@ entries:
       - 1964-04-01T10:00Z
     time_band: afternoon
     time_zone: Asia/Shanghai
+  - id: cal.1964-04-01.elections-1964
+    when: Apr. 1
+    date: '1964-04-01'
+    thread: elections-1964
+    c: Filing closes in Kentucky and Maine.
+    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1970–71. Check: the day as CQ gave it in November 1963; that it took place as announced.'
+    tags: [state:ky, state:me, ok:fields-place]
   - id: cal.1964-04-02.vietnam-congress
     when: Apr. 2
     date: '1964-04-02'
@@ -830,6 +837,13 @@ entries:
       - 1964-04-03T16:00Z
     time_band: evening
     time_zone: Asia/Shanghai
+  - id: cal.1964-04-03.elections-1964
+    when: Apr. 3
+    date: '1964-04-03'
+    thread: elections-1964
+    c: Filing closes in California (presidential) and Mississippi.
+    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1970–71. Check: the day as CQ gave it in November 1963; that it took place as announced.'
+    tags: [state:ca, state:ms, ok:fields-place]
   - id: cal.1964-04-04.goldwater
     when: Apr. 4
     date: '1964-04-04'
@@ -1079,6 +1093,13 @@ entries:
     c: Katharine Elkus White, the first of four women Johnson names ambassadors, begins as Ambassador to Denmark.
     n: '[FRUS 1964–68, XXXIII, doc. 3](https://history.state.gov/historicaldocuments/frus1964-68v33/d3) (editorial note; she served to Sept. 9, 1968). Names: Katharine Elkus White, Johnson. Check: the place.'
     tags: [name:white-katharine-elkus, name:johnson-lyndon-b]
+  - id: cal.1964-04-04.elections-1964
+    when: Apr. 4
+    date: '1964-04-04'
+    thread: elections-1964
+    c: Filing closes in the District of Columbia (presidential). Registration for the 1964 primary closes in Florida.
+    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1970–71. Check: the day as CQ gave it in November 1963; that it took place as announced.'
+    tags: [state:dc, state:fl, ok:fields-place]
   - id: cal.1964-04-05.opinion
     when: Apr. 5
     date: '1964-04-05'
@@ -1619,13 +1640,20 @@ entries:
       - 1964-04-06T14:00Z
     time_band: evening
     time_zone: Asia/Shanghai
+  - id: cal.1964-04-06.elections-1964
+    when: Apr. 6–11
+    date: '1964-04-06'
+    thread: elections-1964
+    c: Registration for the 1964 primary closes Apr. 6 in Indiana and New Mexico; Apr. 9 in California; Apr. 11 in West Virginia.
+    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1970–71. Check: the day as CQ gave it in November 1963; that it took place as announced.'
+    tags: [state:ca, state:in, state:nm, state:wv, ok:fields-place]
   - id: cal.1964-04-07.elections-1964
     when: Apr. 7
     date: '1964-04-07'
     place: wisconsin
     thread: elections-1964-primaries
     c: 'Wisconsin primary.{1} Republican: Byrnes over unpledged delegates, 299,612 to 816, 99.7 percent.{2} Democratic: Reynolds over Wallace, 522,405 to 266,136, 66.2 percent.{3} By agreement Goldwater stays out of the Republican primary: Byrnes runs as a favorite son, and he and Laird prevail on Rockefeller to stay out, White says.{4}'
-    n: 'CQ Guide 6th (2010) 406. [[w.young-two-suns-of-the]], 117 (Wallace''s vote); [[w.bernstein-guns-or-butter]], 137 (Wallace 34 percent); [[w.risen-bill-of-the-century]], 197 (Wisconsin, Apr. 7: Wallace a third of the Democratic vote, 266,000; Reynolds had said even 100,000 would be a disaster; the party spins it as Republicans crossing over); [[w.white-suite-3505]], 305. [[w.white-suite-3505]], 304–05 (Byrnes the favorite son, Goldwater kept out by agreement, Byrnes and Laird keeping Rockefeller out). To check: [[w.carter-politics-of-rage-1995]]; [[w.lesher-george-wallace]]. See [[cal.1964-03-10.elections-1964]]. Names: Wallace, John Reynolds, Byrnes, Goldwater, Rockefeller, Laird. Check: Young, 117, has Wallace claim 264,000.'
+    n: 'CQ Guide 6th (2010) 406. [[w.young-two-suns-of-the]], 117 (Wallace''s vote); [[w.bernstein-guns-or-butter]], 137 (Wallace 34 percent); [[w.risen-bill-of-the-century]], 197 (Wisconsin, Apr. 7: Wallace a third of the Democratic vote, 266,000; Reynolds had said even 100,000 would be a disaster; the party spins it as Republicans crossing over); [[w.white-suite-3505]], 305; [[w.cq-weekly-report]], Nov. 15, 1963, 1970–72 (the day). [[w.white-suite-3505]], 304–05 (Byrnes the favorite son, Goldwater kept out by agreement, Byrnes and Laird keeping Rockefeller out). To check: [[w.carter-politics-of-rage-1995]]; [[w.lesher-george-wallace]]. See [[cal.1964-03-10.elections-1964]]. Names: Wallace, John Reynolds, Byrnes, Goldwater, Rockefeller, Laird. Check: Young, 117, has Wallace claim 264,000.'
     src:
       c: b839b3b8
       rows:
@@ -1635,6 +1663,7 @@ entries:
         - 'w.bernstein-guns-or-butter 137: 3'
         - 'w.risen-bill-of-the-century 197: ?'
         - 'w.white-suite-3505 305: 4'
+        - 'w.cq-weekly-report Nov. 15, 1963, 1970–72: 1'
     tags: [primary:1964-04-07, name:wallace-george-c, name:byrnes-john-w, name:reynolds-john-w-jr, name:goldwater-barry-m, name:rockefeller-nelson, name:laird-melvin-r, ok:note-substance, a:place:wisconsin]
     time_range:
       - 1964-04-08T02:00Z
@@ -3788,7 +3817,7 @@ entries:
     thread: elections-1964-primaries
     also: [goldwater]
     c: 'Illinois primary.{1} Republican: Goldwater over Smith, 512,840 to 209,521, 62.0 percent.{2} Democratic: Johnson (write-in) over Wallace (write-in), 82,027 to 3,761, 91.6 percent.{3} Write-ins on the Republican side: Lodge 68,122, Nixon 30,313, Rockefeller 2,048, Scranton 1,842. Goldwater''s vote is about 49.1 percent of the Republican vote in the primary. Of the forty-eight delegates elected, at least thirty-three are committed to him.{4}'
-    n: '[*Official Vote of the State of Illinois Cast at the General Election, November 3, 1964 ... General Primary, April 14, 1964*, 161](https://archive.org/details/officialvoteof1964illi/page/n166). CQ Guide 6th (2010) 406. [[w.white-suite-3505]], 305–06 (the preference vote; nearly forty of the forty-eight district delegates for Goldwater); [[w.goldberg-barry-goldwater]], 188, 188 n.47 (Goldwater 63 percent, Smith 20; with the write-ins, Goldwater''s share 49 percent); [[w.novak-agony-of-the-g]], 362–64 (the official canvass: Goldwater 512,840, Smith 209,521, Lodge 68,122, Nixon 30,313, Wallace 2,203, Rockefeller 2,048, Scranton 1,842; Goldwater 49.1 percent of the Republican vote cast; at least thirty-three of the forty-eight delegates his); [[w.novak-agony-of-the-g]], 363–64; [[w.witcover-resurrection-of-richard-nixon]], 78 (Goldwater''s win; not the figures). See [[cal.1964-03-10.elections-1964]]. Names: Goldwater, Wallace, Johnson, Smith, Lodge, Nixon, Rockefeller, Scranton. Check: White, 305–06, gives Goldwater nearly 509,000, Smith more than 209,000. Check: the 49.1 percent is Novak''s count from the canvass (362–64).'
+    n: '[*Official Vote of the State of Illinois Cast at the General Election, November 3, 1964 ... General Primary, April 14, 1964*, 161](https://archive.org/details/officialvoteof1964illi/page/n166). CQ Guide 6th (2010) 406. [[w.white-suite-3505]], 305–06 (the preference vote; nearly forty of the forty-eight district delegates for Goldwater); [[w.goldberg-barry-goldwater]], 188, 188 n.47 (Goldwater 63 percent, Smith 20; with the write-ins, Goldwater''s share 49 percent); [[w.novak-agony-of-the-g]], 362–64 (the official canvass: Goldwater 512,840, Smith 209,521, Lodge 68,122, Nixon 30,313, Wallace 2,203, Rockefeller 2,048, Scranton 1,842; Goldwater 49.1 percent of the Republican vote cast; at least thirty-three of the forty-eight delegates his); [[w.novak-agony-of-the-g]], 363–64; [[w.witcover-resurrection-of-richard-nixon]], 78 (Goldwater''s win; not the figures); [[w.cq-weekly-report]], Nov. 15, 1963, 1970–72 (the day). See [[cal.1964-03-10.elections-1964]]. Names: Goldwater, Wallace, Johnson, Smith, Lodge, Nixon, Rockefeller, Scranton. Check: White, 305–06, gives Goldwater nearly 509,000, Smith more than 209,000. Check: the 49.1 percent is Novak''s count from the canvass (362–64).'
     src:
       c: afa79dd2
       rows:
@@ -3798,6 +3827,7 @@ entries:
         - 'w.novak-agony-of-the-g 362–64: 1, 2'
         - 'w.novak-agony-of-the-g 363–64: 4'
         - 'w.witcover-resurrection-of-richard-nixon 78: 2'
+        - 'w.cq-weekly-report Nov. 15, 1963, 1970–72: 1'
     tags: [primary:1964-04-14, name:wallace-george-c, name:johnson-lyndon-b, name:smith-margaret-chase, name:goldwater-barry-m, name:lodge-henry-cabot, name:nixon-richard-m, name:rockefeller-nelson, name:scranton-william-w, ok:note-substance, a:place:illinois]
     time_range:
       - 1964-04-15T00:00Z
@@ -4143,6 +4173,13 @@ entries:
     c: Policy Planning Council paper on action against China's nuclear plants. A Chinese nuclear capability does not justify actions of great political cost or high military risk. Direct action would put the plants out of operation for four or five years at best. A general threat of U.S. action is probably not desirable; action incidental to other strikes after Chinese aggression is better than action on the plants alone. Arms control talks are most unlikely to give a politically viable basis, and the USSR most unlikely to agree to or help with action. Covert action is politically the most feasible, with least cost as a reaction to aggression; its technical feasibility a real question. All installations may not be identified; a heavy non-nuclear air attack would be needed to put them out for good.
     n: '[FRUS 1964–68, XXX: China, doc. 25](https://history.state.gov/historicaldocuments/frus1964-68v30/d25) (Top Secret; "An Exploration of the Possible Bases for Action against the Chinese Communist Nuclear Facilities"; the conclusions, items 1–7; FRUS leaves out 28 pages of discussion; n.1: prepared by Robert Johnson of the Policy Planning Council, sent to Bundy by Rostow on Apr. 22, copies to Rusk, McNamara, McCone and Foster). Made public: FRUS 1964–68, XXX (1998). To check: Policy Planning Council, draft statement "A Chinese Communist Nuclear Detonation and Nuclear Capability," Oct. 15, 1963 (the basic paper, cited by FRUS 1964–68, XXX, doc. 25 n.2). See [[cal.1964-02.china-bomb]]; [[cal.1963-04.china-nuclear-diplomacy]].'
     tags: [polity:us, a:polity:prc]
+  - id: cal.1964-04-14.elections-1964-2
+    when: Apr. 14–20
+    date: '1964-04-14'
+    thread: elections-1964
+    c: Registration for the 1964 primary closes Apr. 14 in Oregon; Apr. 17 in Montana; Apr. 20 in Maryland elsewhere.
+    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1951, 1970–71. Check: the day as CQ gave it in November 1963; that it took place as announced.'
+    tags: [state:md, state:mt, state:or, ok:fields-place]
   - id: cal.1964-04-15.vietnam-congress
     when: Apr. 15
     date: '1964-04-15'
@@ -4482,6 +4519,13 @@ entries:
     also: [france, economy]
     c: At Brussels the Six adopt a plan against inflation and a protocol on common energy policy.
     n: '[[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, Apr. 15–21, 1964.'
+  - id: cal.1964-04-15.elections-1964
+    when: Apr. 15
+    date: '1964-04-15'
+    thread: elections-1964
+    c: Filing closes in Virginia.
+    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1970–71. Check: the day as CQ gave it in November 1963; that it took place as announced.'
+    tags: [state:va, ok:fields-place]
   - id: cal.1964-04-15.transition-and-staff-nsc
     when: Apr. 15
     date: '1964-04-15'
@@ -5512,6 +5556,13 @@ entries:
     c: Zhu De 朱德 meets the Kansai economic friendship delegation 关西经济友好访华代表团 under "Jianye Hetailang" 菅野和太郎, Diet member and adviser to the Kansai head office of the Japan Association for the Promotion of International Trade 日本国际贸易促进协会关西本部.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1906. Made public: [[w.zhu-de-nianpu-xinbian]], III, 1906 (2016; marking not seen). Names: Zhu De, Jianye Hetailang. Check: the Latin form of "Jianye Hetailang" 菅野和太郎.'
     tags: [polity:prc, polity:jp, name:zhu-de, name:sugano-wataro, a:polity:jp]
+  - id: cal.1964-04-18.elections-1964
+    when: Apr. 18
+    date: '1964-04-18'
+    thread: elections-1964
+    c: Filing closes in South Dakota. Registration for the 1964 primary closes in Baltimore and six Maryland counties.
+    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1951, 1970–71. Check: the day as CQ gave it in November 1963; that it took place as announced.'
+    tags: [state:md, state:sd, ok:fields-place]
   - id: cal.1964-04-19.laos
     when: Apr. 19
     date: '1964-04-19'
@@ -6019,13 +6070,14 @@ entries:
     place: new-jersey
     thread: elections-1964-primaries
     c: 'New Jersey primary.{1} Republican: Lodge (write-in) over Goldwater (write-in), 7,896 to 5,309, 41.7 percent. Democratic: Johnson (write-in) over Wallace (write-in), 4,863 to 491, 82.3 percent.{2}'
-    n: '[N.J. Secretary of State, *Results of the Primary Election Held April 21st, 1964*, "Choice for President"](https://www.nj.gov/state/elections/assets/pdf/election-results/1920-1970/1964-primary-election.pdf#page=2). CQ Guide 6th (2010) 406. [[w.white-suite-3505]], 312–13 (the delegates: Anton and Fernald with the organization''s slate; the dissidents beaten); [[w.young-two-suns-of-the]], 81 (Rockefeller last, with 3.2 percent). See [[cal.1964-03-10.elections-1964]]. Names: Wallace, Lodge, Goldwater, Johnson.'
+    n: '[N.J. Secretary of State, *Results of the Primary Election Held April 21st, 1964*, "Choice for President"](https://www.nj.gov/state/elections/assets/pdf/election-results/1920-1970/1964-primary-election.pdf#page=2). CQ Guide 6th (2010) 406. [[w.white-suite-3505]], 312–13 (the delegates: Anton and Fernald with the organization''s slate; the dissidents beaten); [[w.young-two-suns-of-the]], 81 (Rockefeller last, with 3.2 percent); [[w.cq-weekly-report]], Nov. 15, 1963, 1970–72 (the day). See [[cal.1964-03-10.elections-1964]]. Names: Wallace, Lodge, Goldwater, Johnson.'
     src:
       c: ad40deec
       rows:
         - 'https://www.nj.gov/state/elections/assets/pdf/election-results/1920-1970/1964-primary-election.pdf#page=2: 1, 2'
         - 'w.white-suite-3505 312–13: 1'
         - 'w.young-two-suns-of-the 81: 1'
+        - 'w.cq-weekly-report Nov. 15, 1963, 1970–72: 1'
     tags: [primary:1964-04-21, name:wallace-george-c, name:lodge-henry-cabot, name:johnson-lyndon-b, name:goldwater-barry-m, a:place:new-jersey]
     time_range:
       - 1964-04-22T01:00Z
@@ -6895,6 +6947,13 @@ entries:
     also: [france]
     c: A law on agricultural disasters.
     n: '[[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, Apr. 23, 1964. Check: the place.'
+  - id: cal.1964-04-23.elections-1964-2
+    when: Apr. 23
+    date: '1964-04-23'
+    thread: elections-1964
+    c: Filing closes in Montana.
+    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1970–71. Check: the day as CQ gave it in November 1963; that it took place as announced.'
+    tags: [state:mt, ok:fields-place]
   - id: cal.1964-04-24.poverty
     when: Apr. 24
     date: '1964-04-24'
@@ -7144,6 +7203,13 @@ entries:
     c: Zhu De 朱德 visits a unit of the PLA's General Staff 解放军总参谋部 to see new equipment.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1907. Made public: 2016. Names: Zhu De.'
     tags: [polity:prc, ok:fields-place, name:zhu-de, vis:only:prc]
+  - id: cal.1964-04-24.elections-1964
+    when: Apr. 24
+    date: '1964-04-24'
+    thread: elections-1964
+    c: Registration for the 1964 primary closes in Alabama and Oklahoma.
+    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1970–71. Check: the day as CQ gave it in November 1963; that it took place as announced.'
+    tags: [state:al, state:ok, ok:fields-place]
   - id: cal.1964-04-24.france
     when: Apr. 24
     date: '1964-04-24'
@@ -7815,7 +7881,7 @@ entries:
       - pennsylvania
     thread: elections-1964-primaries
     c: 'Primaries in Massachusetts and Pennsylvania.{1} Republican: Lodge (write-in) in Massachusetts; Scranton (write-in) in Pennsylvania.{2} Democratic: Johnson (write-in) in Massachusetts and Pennsylvania.{3} Write-ins in Massachusetts: Lodge 64,000, Goldwater 8,000, Nixon 5,000, Rockefeller 2,000. In Pennsylvania: Scranton 220,000, Lodge 80,000, Nixon 37,000, Goldwater 32,000, Rockefeller 7,000; Goldwater men take three of sixty-four delegates.{4} Scranton has 58 percent of the Pennsylvania write-in vote, White says.{5} In the spring primaries, Texas apart, Nixon runs ahead of Rockefeller.{6}'
-    n: 'Mass. *Election Statistics* 1964 (P.D. 43), [47](https://archive.org/details/electionstatisti1964mass/page/n52) (Democratic), [151](https://archive.org/details/electionstatisti1964mass/page/n156) (Republican). CQ Guide 6th (2010) 406. [[w.white-suite-3505]], 314–15 (five Goldwater delegates in Massachusetts, two in Pennsylvania; Goldwater over 32,000 write-ins there, Scranton 58 percent); [[w.novak-agony-of-the-g]], 364–66 (Massachusetts: Lodge 64,000, Goldwater 8,000, Nixon 5,000, Rockefeller 2,000; Pennsylvania: Scranton 220,000, Lodge 80,000, Nixon 37,000, Goldwater 32,000, Rockefeller 7,000; Truax''s million stickers; three Goldwater men of sixty-four delegates, Hugus beaten); [[w.novak-agony-of-the-g]], 364–66; [[w.white-suite-3505]], 315; [[w.witcover-resurrection-of-richard-nixon]], 78. See [[cal.1964-03-10.elections-1964]]. Names: Lodge, Johnson, Scranton, Goldwater, Rockefeller, Nixon.'
+    n: 'Mass. *Election Statistics* 1964 (P.D. 43), [47](https://archive.org/details/electionstatisti1964mass/page/n52) (Democratic), [151](https://archive.org/details/electionstatisti1964mass/page/n156) (Republican). CQ Guide 6th (2010) 406. [[w.white-suite-3505]], 314–15 (five Goldwater delegates in Massachusetts, two in Pennsylvania; Goldwater over 32,000 write-ins there, Scranton 58 percent); [[w.novak-agony-of-the-g]], 364–66 (Massachusetts: Lodge 64,000, Goldwater 8,000, Nixon 5,000, Rockefeller 2,000; Pennsylvania: Scranton 220,000, Lodge 80,000, Nixon 37,000, Goldwater 32,000, Rockefeller 7,000; Truax''s million stickers; three Goldwater men of sixty-four delegates, Hugus beaten); [[w.novak-agony-of-the-g]], 364–66; [[w.white-suite-3505]], 315; [[w.witcover-resurrection-of-richard-nixon]], 78; [[w.cq-weekly-report]], Nov. 15, 1963, 1970–72 (the day). See [[cal.1964-03-10.elections-1964]]. Names: Lodge, Johnson, Scranton, Goldwater, Rockefeller, Nixon.'
     src:
       c: db37bef1
       rows:
@@ -7824,6 +7890,7 @@ entries:
         - 'w.novak-agony-of-the-g 364–66: 1, 2, 4'
         - 'w.white-suite-3505 315: 5'
         - 'w.witcover-resurrection-of-richard-nixon 78: 2, 6'
+        - 'w.cq-weekly-report Nov. 15, 1963, 1970–72: 1'
     tags: [primary:1964-04-28, name:lodge-henry-cabot, name:johnson-lyndon-b, name:scranton-william-w, name:goldwater-barry-m, name:rockefeller-nelson, name:nixon-richard-m, ok:note-substance, a:place:massachusetts, a:place:pennsylvania]
     time_range:
       - 1964-04-29T00:00Z
@@ -8179,6 +8246,13 @@ entries:
     c: Zhu De 朱德 meets and gives a banquet for Tadée Siryuyumunsi 塔德·西里乌尤蒙西, Speaker of Burundi's National Assembly 布隆迪国民议会议长, and the Assembly's delegation he leads.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1907. Made public: [[w.zhu-de-nianpu-xinbian]], III, 1907 (2016; marking not seen). Names: Zhu De.'
     tags: [polity:prc, polity:bi, name:zhu-de, a:polity:bi]
+  - id: cal.1964-04-28.elections-1964-2
+    when: Apr. 28
+    date: '1964-04-28'
+    thread: elections-1964
+    c: Filing closes in Missouri.
+    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1970–71. Check: the day as CQ gave it in November 1963; that it took place as announced.'
+    tags: [state:mo, ok:fields-place]
   - id: cal.1964-04-28.economy
     when: Apr. 28
     date: '1964-04-28'
@@ -8567,6 +8641,13 @@ entries:
       - 1964-04-29T14:00Z
     time_band: evening
     time_zone: Asia/Shanghai
+  - id: cal.1964-04-29.elections-1964
+    when: Apr. 29
+    date: '1964-04-29'
+    thread: elections-1964
+    c: Filing closes in Arkansas.
+    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1970–71. Check: the day as CQ gave it in November 1963; that it took place as announced.'
+    tags: [state:ar, ok:fields-place]
   - id: cal.1964-04-30.robert-kennedy
     when: Apr. 30
     date: '1964-04-30'

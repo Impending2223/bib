@@ -5519,16 +5519,17 @@ entries:
     place: washington
     thread: elections-1960-primaries
     also: [elections-1960-kennedy, democratic-party]
-    c: Senator Lausche says he will fight Gov. DiSalle's plan to commit Ohio's sixty-four Democratic convention votes to Kennedy by running in the May 3 primary as a favorite son pledged to him, calling it undemocratic and with "no sense of democracy."{2} He may enter a slate of delegates committed to himself, depending on whether he can line one up before the Feb. 3 filing deadline; he has not said whom he supports, and is widely assumed to favor Johnson.{3} An aide to Humphrey says the same day that Humphrey too might enter a slate against DiSalle's.{4}
+    c: 'Senator Lausche says he will fight Gov. DiSalle''s plan to commit Ohio''s sixty-four Democratic convention votes to Kennedy by running in the May 3 primary as a favorite son pledged to him, calling it undemocratic and with "no sense of democracy."{2} He may enter a slate of delegates committed to himself, depending on whether he can line one up before the Feb. 3 filing deadline; he has not said whom he supports, and is widely assumed to favor Johnson.{3} An aide to Humphrey says the same day that Humphrey too might enter a slate against DiSalle''s.{4} CQ: Kennedy had threatened to enter Ohio''s primary unless DiSalle agreed to back him at the convention.{5}'
     cut_from:
       '2': '1'
       '3': '1'
-    n: '"Lausche Opposes Plan on Kennedy," [*New York Times*, Jan. 7, 1960](https://timesmachine.nytimes.com/timesmachine/1960/01/07/issue.html). [[w.cq-weekly-report]], Jan. 8, 1960, 58. Names: Lausche, DiSalle, Kennedy, Johnson.'
+    n: '"Lausche Opposes Plan on Kennedy," [*New York Times*, Jan. 7, 1960](https://timesmachine.nytimes.com/timesmachine/1960/01/07/issue.html). [[w.cq-weekly-report]], Jan. 8, 1960, 58. [[w.cq-weekly-report]], Nov. 15, 1963, 1963. Names: Lausche, DiSalle, Kennedy, Johnson.'
     src:
-      c: 2a634007
+      c: c999cf44
       rows:
         - 'https://timesmachine.nytimes.com/timesmachine/1960/01/07/issue.html: 2, 3'
         - 'w.cq-weekly-report Jan. 8, 1960, 58: 2, 4'
+        - 'w.cq-weekly-report Nov. 15, 1963, 1963: 5'
     tags: [name:lausche-frank-j, name:disalle-michael-v, name:kennedy-john-f, name:johnson-lyndon-b, state:oh, a:place:ohio]
   - id: cal.1960-01-06.elections-1960-nixon-2
     when: Jan. 6
@@ -40172,6 +40173,21 @@ entries:
       rows:
         - 'w.ddf-1960 I, no. 40, 104–106: 2'
     tags: [name:ladgham-bahi, name:boegner-jean-marc, name:bourguiba-habib-ben-ali, name:walmsley-walter-n-jr, ok:fields-time]
+    conflict:
+      - field: src
+        ours:
+          c: '24175276'
+          rows:
+            - 'w.ddf-1960 I, no. 40, 104–106: 2'
+        theirs:
+          c: 24175276
+          rows:
+            - 'w.ddf-1960 I, no. 40, 104–106: 2'
+        base:
+          c: e951fac3
+          rows:
+            - 'w.ddf-1960 I, no. 40, 104–106: 2'
+        from: git merge lists/cal/196001.yaml
   - id: cal.1960-01-28.africa-4
     when: Jan. 28
     date: '1960-01-28'
@@ -48100,6 +48116,17 @@ entries:
     thread: republican-party
     c: Practical Republican politicians begin to use the Percy report in preparing for partisan tangles, local and national.
     n: '[[w.cq-weekly-report]], July 22, 1960, 1316. Check: the days.'
+  - id: cal.1960.republican-party-2
+    when: '1960'
+    date: '1960'
+    thread: republican-party
+    c: 'Posts taken up in 1960: Bellmon Oklahoma''s Republican State chairman, Hermann the national committee''s campaign director, Prendergast its research director, Shadegg Arizona''s State chairman.{1} By *CQ Weekly*''s 1963 profile: Prendergast is married, with three sons and a daughter.{2}'
+    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1945–49. Names: Bellmon, Hermann, Prendergast, Shadegg.'
+    src:
+      c: 544388a3
+      rows:
+        - 'w.cq-weekly-report Nov. 15, 1963, 1945–49: 1, 2'
+    tags: [name:bellmon-henry, name:albert-b-hermann, name:william-b-prendergast, name:shadegg-stephen, ok:fields-place]
   - id: cal.1960.labor
     when: '1960'
     date: '1960'
@@ -48251,6 +48278,31 @@ entries:
       rows:
         - 'w.cq-weekly-report July 1, 1960, 1148: date'
     tags: [name:stevenson-adlai-e]
+  - id: cal.1960.democratic-party-2
+    when: '1960'
+    date: '1960'
+    thread: democratic-party
+    c: 'Mrs. Margaret Price becomes vice chairman of the Democratic National Committee; Boggs House Democratic whip.{1} By *CQ Weekly*''s 1963 profile: Boggs is married, with a son and two daughters; on Ways and Means and the Joint Economic Committee.{2} By *CQ Weekly*''s 1963 profile: Mrs. Price is married to Assistant Commerce Secretary Hickman Price Jr., with two sons; Michigan''s Democratic national committeewoman since 1956.{3}'
+    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1940–43. Names: Price, Boggs. Check: the calendar has Boggs whip from 1962.'
+    src:
+      c: 1e230a46
+      rows:
+        - 'w.cq-weekly-report Nov. 15, 1963, 1940–43: 1, 2, 3'
+    tags: [ok:name-untagged, name:margaret-price, name:boggs-hale, ok:fields-place]
+  - id: cal.1960.elections-1960-nomination
+    when: '1960'
+    date: '1960'
+    thread: elections-1960-nomination
+    c: Stassen opposes the nomination of Nixon for President.
+    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1949. Names: Stassen, Nixon.'
+    tags: [name:stassen-harold-e, name:nixon-richard-m]
+  - id: cal.1960-01.congress-2
+    when: Jan.–Mar.
+    date: 1960-01
+    thread: congress
+    c: John Byrnes, asked in Dec. 1959 by two executives of Mortgage Guaranty Insurance of Milwaukee for a ruling that would let the company defer taxes on reserves, takes the case to the Joint Committee on Internal Revenue Taxation, then to the Treasury, and on Mar. 10 introduces H.R. 11036; on Mar. 25 Under Secretary Scribner tells him the law already allows it.
+    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1997. Names: Byrnes, Scribner.'
+    tags: [name:byrnes-john-w, name:scribner-fred-c-jr, ok:fields-place]
   - id: cal.1960.testing-4
     when: '1960'
     date: '1960'
@@ -48298,6 +48350,21 @@ entries:
     c: Shelley Scarney, of the Vice President's office, travels with Nixon's campaign; after the defeat she joins others of the staff in California.
     n: '[[w.buchanan-greatest-comeback]], 113. Names: Scarney, Nixon.'
     tags: [name:shelley-scarney, name:nixon-richard-m]
+  - id: cal.1960.elections-1960-9
+    when: '1960'
+    date: '1960'
+    place: west-virginia
+    thread: elections-1960
+    c: West Virginia, the primary. Kennedy, in a custom pinstripe suit, enters a shack to shake hands with miners bent like old men, goes down a shaft and sits on the rails asking how they make ends meet; the experience colours the candidacy and later the Presidency.
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 463. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1960.elections-1960-10
+    when: '1960'
+    date: '1960'
+    thread: elections-1960
+    c: 'The 1960 campaigns: Bailey Kennedy''s liaison with party leaders; Maguire on his scheduling; O''Donnell directs scheduling, advance men and travel; Roche directs registration publicity; Thompson heads voter registration; Stephen Smith heads fund raising; Smathers coordinates Southern states, Edward Kennedy Western; Hall manages Nixon, Finch directs his campaign.'
+    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1940–47. Names: Bailey, Kennedy, Maguire, O''Donnell, Roche, Thompson, Smith, Smathers, Kennedy, Hall, Nixon, Finch. Check: CQ calls the Smathers campaign role "1961."'
+    tags: [name:john-m-bailey, name:kennedy-john-f, name:richard-maguire, name:odonnell-kenneth-p, name:charles-d-roche, name:thompson-frank-jr, name:smith-stephen-e, name:smathers-george-a, name:kennedy-edward-m, name:hall-leonard-w, name:nixon-richard-m, name:finch-robert-h, ok:fields-place]
   - id: cal.1960.soviet-union-9
     when: 1960, early
     date: '1960'
