@@ -3754,3 +3754,9 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - The first fair-employment bill with an age clause reported by House Education and Labor (Pucinski; cal.1964-02-08.civil-rights-bill-9): the year.
 - cal.1964-02-08.civil-rights-bill-31: the day of Johnson's prayer-meeting remark on church and state (Bennett of Florida, Feb. 8, "several days ago").
 - The President's Commission on the Status of Women, *American Women* (1963), p. 30: not read.
+
+## Legislative History of Titles VII and XI, pp. 3258-3372 (leghistd, merged Dec. 23, 2026)
+
+- The date of the governors' "Third Annual Conference" (Clark's list, 3344; Senate hearings, p. 287): cal.1964-04-08.civil-rights-bill-79.
+- The date of McCulloch's letter to Representative May (110 Cong. Rec. 2542; 3370).
+- Arthur Krock's New York Times column Fountain quotes (3368): date and text.
