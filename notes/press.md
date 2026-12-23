@@ -10,6 +10,12 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1960-07-28 | *Windhoek Advertiser* | news report | Potgieter's alleged assault on Goeiman and Groeneveldt, June 25 (their testimony at his trial) | U.N. doc. A/AC.73/3, 120-122 (enclosure of petition 46/47)
 1960-06 | a local Afrikaans paper (name and date not given; after June 26) | news extracts, translated | the Dakotas and armed Special Service Battalion men at Windhoek airport; police rushed to Ovamboland; the "dark conspiracy" in the north | U.N. doc. A/AC.73/3, 133-134 (enclosed with petition 48)
 1963-09-18 | *Die Welt*, *Frankfurter Rundschau*; *Der Spiegel* no. 40 (Oct. 2) | press reports | the Augsburg wiretap case, Sept. 17 trial (the post-office assistant who overheard a crime arranged) | *Kabinettsprotokolle 1963*, 93rd session (Oct. 2), nn.6, 8; patch `2026-12-17-kabinett-1963`
+1968-04 | *Washington Star* | column (Mary McGrory) | Nixon "has hung out the 'Do Not Disturb' sign on the door of his campaign" | Witcover, *Resurrection of Richard Nixon*, 287
+1968-05 | *Washington Post* | column (Ward Just) | Nixon's seventy percent in Nebraska and the talk of the opponent's twenty-three | Witcover, *Resurrection of Richard Nixon*, 295
+1968-05-16 | *Washington Post* | column (David Broder) | Nixon has his eye on Agnew | Witcover, *Resurrection of Richard Nixon*, 297-98
+1968-05-17 | *Los Angeles Times* | report (Don Irwin) | Agnew gaining ground as a running mate for his stand on the cities | Witcover, *Resurrection of Richard Nixon*, 298
+1968-07-29 | *Miami Herald* | front page | the final preconvention Gallup Poll: Nixon beats Humphrey and McCarthy, Rockefeller does not | Witcover, *Resurrection of Richard Nixon*, 328
+1968-08-06 | *Miami Herald* | the night's edition | transcript of Nixon's talk to the second Southern delegations, from a tape | Witcover, *Resurrection of Richard Nixon*, 343
 1963-06-20 | *Wall Street Journal* | editorial, "The Wrong and the Remedy" | the accommodations proposal shows haste and near political panic | *Civil Rights: The President's Program, 1963*, 235-36 (reprinted); run s1731-2
 1963-06-21 | *Greensboro Daily News* | editorial, "Civil Rights in an Old Hat" | the program a disappointing mixture of severity and sweep | *Civil Rights: The President's Program, 1963*, 257-58 (reprinted); run s1731-2
 1963-06-25 | *Evening Star* (Washington) | editorial, "Racial Imbalance in the Schools" | New York's 50 percent ratio an absurd numbers game | *Civil Rights: The President's Program, 1963*, 256-57 (reprinted); run s1731-2
@@ -26,6 +32,23 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1963-08-07 | Associated Press | dispatch from Stanford, "School Desegregation Seen Harming Students" | Hillson against busing to break segregation | *Civil Rights: The President's Program, 1963*, 300 (reprinted); run s1731-3
 1963-09-07 | *Washington Star* | report, "School Racial Balance Plan Upset by Court" | Justice Baker's ruling and the Malverne order | *Civil Rights: The President's Program, 1963*, 393-94 (reprinted); run s1731-3
 1960-03-10 | *Le Monde* | news report (not said to be front page) | the arrests and internments discussed at the Algerian Affairs Committee of Mar. 9 | de Gaulle, *Lettres, notes et carnets*, VIII, 338
+1960-01-04 | *Newsweek* | article, "Hound Dog" | the Air Force's missile strike force built on Hound Dog and the B-52G | [[w.cankao-xiaoxi]], Jan. 26, 1960, 3
+1960-01-05 | *L'Humanité* | series, Vidal, Jan. 5-9 | "Dawn on the Roof of the World", five full pages from Tibet | [[w.cankao-xiaoxi]], Jan. 26, 1960, 4
+1960-01-11 | *New York Times* | article by Truman | a bipartisan approach to the summit | [[w.cankao-xiaoxi]], Jan. 26, 1960, 3
+1960-01-21 | *New York Times* | editorial, "The Russians in India" | India wishes friendship with both | [[w.cankao-xiaoxi]], Jan. 26, 1960, 2
+1960-01-23 | *New York Times* | front page | the Hong Kong dispatch on Peking's 1959 figures | [[w.cankao-xiaoxi]], Jan. 26, 1960, 1
+1960-01-23 | Rangoon dailies | front pages | Ne Win's visit to China | [[w.cankao-xiaoxi]], Jan. 26, 1960, 2
+1960-01-23 | Delhi dailies | front pages | Ne Win's visit to China; the McMahon Line | [[w.cankao-xiaoxi]], Jan. 26, 1960, 2
+1960-01-23 | Paris dailies (*L'Humanité*) | comment | the Élysée communiqué on Algeria | [[w.cankao-xiaoxi]], Jan. 26, 1960, 3
+1960-01-24 | Peking papers | editorials | welcome to Ne Win | [[w.cankao-xiaoxi]], Jan. 26, 1960, 1
+1960-01-20 | *Rongyu bao* 荣誉报 (Bangkok) | article | China's gift of a radio station to Sihanouk | [[w.cankao-xiaoxi]], Feb. 2, 1960, 2
+1960-01-29 | *Asahi*, *Mainichi* (Tokyo) | front pages | the Soviet memorandum on the security treaty | [[w.cankao-xiaoxi]], Feb. 2, 1960, 2
+1960-01-30 | *Times of India* | report from London | India negotiating for British missiles | [[w.cankao-xiaoxi]], Feb. 3, 1960, 2
+1960-01-31 | *Guardian* (Rangoon) | editorial | the Burma settlement's spirit for India and Indonesia | [[w.cankao-xiaoxi]], Feb. 2, 1960, 1
+1960-01-31 | *The Hindu* | Rangaswami's report | India's reply to China; a China-Nepal pact | [[w.cankao-xiaoxi]], Feb. 3, 1960, 1
+1960-01-31 | *Washington Post* and *Times Herald* | editorial | Gates's intelligence rule | [[w.cankao-xiaoxi]], Feb. 3, 1960, 3
+1960-02-01 | *Renmin ribao* | editorial | the China-Burma agreement a guide for Asian states | [[w.cankao-xiaoxi]], Feb. 3, 1960, 1
+1960-02-01 | *Hindustan Standard*, *Amrita Bazar Patrika* | comment | the Burma pact and the border | [[w.cankao-xiaoxi]], Feb. 3, 1960, 1
 1963-04-19 | *Richmond News Leader* | editorial, "The Extortioners" | the Commission's call an extortion and bill of attainder | *Civil Rights Commission: Hearings on S. 1117 and S. 1219*, 159-61; run crc-1
 1963-04-20 | *Atlanta Constitution* | column, James Reston | Mississippi treated like a foreign power; wrong and would not work | the same, 161
 1963-04-23 | *Lawrence Daily Journal-World* | editorial, "In Perspective" | the President rightly refused the withholding | the same, 156-57
@@ -50,3 +73,23 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1964-01-16 | David Lawrence | column, "Former Philadelphia Mayor Speaks Plainly to Negroes" | Dilworth's remarks on the Negro and his leaders | *Civil Rights: Hearings on H.R. 7152 before the House Committee on Rules*, pt. 2, 428 (Ashmore); run rules-2
 1964-01-25 | *New York Times* | article, Leonard Buder, "Manhasset Told to End Pupil Bias" | Judge Zavatt's order on de facto segregation | *Civil Rights: Hearings on H.R. 7152 before the House Committee on Rules*, pt. 2, 518-20 (Cramer); run rules-2
 1964-01-27 | Atlanta daily papers | full-page paid statement, Atlanta Restaurant Association | restaurateurs keep the choice of whom they serve | *Civil Rights: Hearings on H.R. 7152 before the House Committee on Rules*, pt. 2, 591-92 (Flynt); run rules-2
+1961-09 | *New York Times* (Sulzberger) | interview | Khrushchev on atomic weapons in war and a pledge against first use | FRUS 1961-63, V, doc. 122
+1961-09-28 | *Neues Deutschland* | article | "everyone realizes now that there will be negotiations" | FRUS 1961-63, V, doc. 122
+1961-09-29 | *Izvestia* | editorial | a treaty by the end of the year | FRUS 1961-63, V, doc. 122
+1961-10-02 | *Pravda* | news report | the Rusk-Gromyko talks, a US statement that the sessions were cordial | FRUS 1961-63, V, doc. 122
+1964-01-04 | *New York Times* | news report | Holden Roberto has decided to take help from Communist China and others | FRUS 1964-68, XXIV, doc. 413 n.2
+1964-01-08 | *New York Times* | interview, Lengema | the Congo government on Roberto and communist arms | FRUS 1964-68, XXIV, doc. 413
+1964-01-08 | *New York Times* | summary of a CIA report | Soviet growth over two years at less than half the US rate | FRUS 1964-68, XVII, doc. 1 n.2
+1964-01-16 | *New York Times* | news report | Chiari's broadcast on "negotiate without limitations" | FRUS 1964-68, XXXI, doc. 380
+1961-10-09 | Taipei newspapers (not named) | news and comment | a more flexible policy on Outer Mongolia, let discussed | FRUS 1961-63, XXII, doc. 69
+1966-01 | *Foreign Affairs* | article by George Woods | the industrialized world may fumble its chance to answer the underdeveloped world | FRUS 1964-68, XXIV, doc. 207 | frus-1966-03-1
+1966-01-29 | *New York Times* | printing of a letter | Ho Chi Minh's letter of Jan. 24 to heads of state | FRUS 1964-68, IV, doc. 65, n.2 | frus-1966-02-1
+1966-02-13 | *Washington Star* | news report, "informed circles" | Johnson to name Maxwell Taylor DCI; dissatisfaction with Raborn | FRUS 1964-68, XXXIII, doc. 245 n.1 | frus-1966-02-2
+1966-02 (6-12) | *Tia Sang*, *Tieng Viet*, *Dan Chu*, *Ghanh Do*, *Xay Dung*, *Tieng Vang* (Saigon) | press summary | the Honolulu declaration and Humphrey's visit | FRUS 1964-68, IV, doc. 74 | frus-1966-02-2
+1966-02-10 | *New York Times* | article attributed to Richard G. Eder | the U.S. has quietly reversed its hold on aid to Peru over the IPC case | FRUS 1964-68, XXXI, doc. 479 n.3 | frus-1966-02-4
+1966-02-22 | *Pravda* | article | the Sinyavsky-Daniel trial does not touch literary life | FRUS 1964-68, XIV, doc. 152 | frus-1966-02-4
+1966-02-27 | *Sunday Express* (London) | article by Douglas-Home, presumably ghosted | the election issues; vote Conservative against satellite status to the U.S. | FRUS 1964-68, XII, doc. 258 | frus-1966-02-4
+1966-02-28 | *New York Times* | story from Cairo | a desalting plan like the Israeli one may be under consideration | FRUS 1964-68, XXXIV, doc. 146 | frus-1966-02-4
+1966-03-02 | Reuters (Paris) | leak | the French action against NATO | FRUS 1964-68, XIII, doc. 134 | frus-1966-03-1
+1966-03-03 | *New York Times*, Lelyveld (day not given; by Mar. 3) | article | the Congo's government and its outlook | FRUS 1964-68, XXIII, doc. 465 | frus-1966-03-1
+1966-04-01 | *New York Times* | story | Johnson reluctant to give one man Bundy's power; policy-making to shift back to State | FRUS 1964-68, XXXIII, doc. 164 | frus-1966-03-1

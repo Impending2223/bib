@@ -1,0 +1,64 @@
+# Patch by the reader of the uncited FRUS documents of notes/frus-reading/1961-05-1.tsv (Dec. 22, 2026).
+patch: frus-1961-05-1-haiku
+by: Claude (reader, the uncited FRUS documents of notes/frus-reading/1961-05-1.tsv), 2026-12-22
+ops:
+- add:
+    entry:
+      id: cal.1961-02-27.israel
+      when: Feb. 27
+      date: '1961-02-27'
+      thread: israel
+      c: Harman's covering memorandum, with a memorandum on "Some Aspects of the Arab-Israeli Situation" under a note of Feb. 24; State's reply of May 1 answers it.
+      n: '[FRUS 1961–63, XVII, doc. 39](https://history.state.gov/historicaldocuments/frus1961-63v17/d39), n.1 (Harman''s memorandum, Tab A to Talbot''s paper). Made public: FRUS 1961–63, XVII (1994). To check: the memorandum of Feb. 27 itself, not printed. Names: Harman, Rusk.'
+      place: washington
+      tags:
+      - name:harman-avraham
+      - name:rusk-dean
+- check:
+    id: cal.1961-04-23.berlin-and-vienna
+    text: 'Check: the Current Intelligence Weekly Review of May 4 ([FRUS 1961–63, V, doc. 64](https://history.state.gov/historicaldocuments/frus1961-63v05/d64)) dates Kroll''s visit to Khrushchev Apr. 24, not Apr. 23.'
+- add-words:
+    id: cal.1961-05-01.trade
+    after: end
+    words: Udall wants the two departments to reach a concerted view on the pending lead and zinc bills.
+    text: '[FRUS 1961–63, VII–IX, microfiche supp., doc. 439](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d439)'
+- add-words:
+    id: cal.1961-05-01.cuba-7
+    after: end
+    words: Ball, going to a meeting the next day, wants another draft for it.
+    text: '[FRUS 1961–63, X, doc. 191](https://history.state.gov/historicaldocuments/frus1961-63v10/d191)'
+- add-words:
+    id: cal.1961-05.africa-algeria-morocco
+    after: end
+    words: The hoped-for "independence within interdependence" was soon belied.
+    text: '[FRUS 1961–63, XXI, doc. 1](https://history.state.gov/historicaldocuments/frus1961-63v21/d1)'
+- add-words:
+    id: cal.1961-05-02.taiwan
+    after: end
+    words: Komer heads it "Operation Candor with the GRC".
+    text: '[FRUS 1961–63, XXII, doc. 23](https://history.state.gov/historicaldocuments/frus1961-63v22/d23)'
+- add-words:
+    id: cal.1961-05-03.africa-4
+    after: end
+    words: Bowles has approved the study.
+    text: '[FRUS 1961–63, XXI, doc. 193](https://history.state.gov/historicaldocuments/frus1961-63v21/d193)'
+- add-words:
+    id: cal.1961-05-02.cuba-4
+    after: end
+    words: Barnes sends Dulles the paper May 3.
+    text: '[FRUS 1961–63, X, doc. 197](https://history.state.gov/historicaldocuments/frus1961-63v10/d197)'
+- add-words:
+    id: cal.1961-04-27.middle-east
+    after: end
+    words: By Rusk's cable of May 4, the decision to undertake a serious approach through the UN Conciliation Commission is reached in these consultations.
+    text: '[FRUS 1961–63, XVII, doc. 40](https://history.state.gov/historicaldocuments/frus1961-63v17/d40)'
+- add-words:
+    id: cal.1961-04-16.cuba
+    after: end
+    words: 'The revised order: all B-26s at the brigade commander''s disposal to protect the task force, the planned targets cancelled, no seaports to be attacked.'
+    text: '[FRUS 1961–63, X–XII, microfiche supp., doc. 261](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d261)'
+- follows:
+    id: cal.1961-05-01.israel
+    add:
+    - cal.1961-02-27.israel
+    basis: FRUS 1961–63, XVII, doc. 39 (the reply to Harman's memorandum)

@@ -148,8 +148,8 @@ entries:
     when: Aug. 1
     date: '1963-08-01'
     place: kabul
-    thread: china
-    also: [south-asia]
+    thread: afghanistan
+    also: [south-asia, china]
     follows:
       - cal.1963-08-01.china-leadership-2
       - cal.1963-08-01.china-leadership-3
@@ -381,7 +381,7 @@ entries:
     when: Aug. 2
     date: '1963-08-02'
     place: nyc
-    thread: africa
+    thread: south-africa
     c: 'Stevenson to the Security Council: the United States to end the sale of all military equipment to South Africa by the end of the year (Check the words).'
     n: '[FRUS 1961–63, XXI, doc. 411](https://history.state.gov/historicaldocuments/frus1961-63v21/d411). To check: [[w.noer-cold-war-and-black]]; [[w.borstelmann-cold-war-and-the]]; [[w.irwin-gordian-knot]]; [[w.martin-adlai-stevenson-and-the]]. See [[cal.1962-11-06.africa]]. Names: Stevenson.'
     tags: [name:stevenson-adlai-e, a:polity:us, a:polity:za]
@@ -517,7 +517,7 @@ entries:
     when: Aug. 2
     date: '1963-08-02'
     thread: china-foreign
-    also: [soviet-union, communist-parties-abroad]
+    also: [soviet-union, communist-parties-abroad, south-africa]
     c: 'Deng Xiaoping 邓小平 meets John Marks 约翰·马克斯, chairman of the South African Communist Party, on a visit. On Sino-Soviet relations: the substance of the differences is a matter of great principle, revolution or not, anti-imperialism or not, support of national liberation movements or not; relations are now in a half-split state; China has not been and will not be the first to take any step breaking unity.'
     n: '[[w.deng-xiaoping-nianpu-1904]], III, 1768 (Aug. 2, 1963). Deng: 中苏关系可说已处于半分裂状态 (III, 1768). Made public: 2009 (the nianpu). Names: Deng Xiaoping.'
     src:
@@ -614,7 +614,7 @@ entries:
     date: '1963-08-03'
     place: peking
     thread: china-mao-foreign
-    also: [china-foreign, communist-parties-abroad]
+    also: [china-foreign, communist-parties-abroad, south-africa]
     c: Yinian Tang, afternoon.{1} Mao receives J. B. Marks, Chairman of the South African Communist Party;{2} Liu Ningyi and Wu Xueqian present. Asks the numbers of white and African; whether white workers or intellectuals sympathize with Africans, to be allies; if so, the struggle is not only racial but a class struggle.{3}
     n: '[[w.zedong-mao-zedong-nianpu]], V, Aug. 3, 1963. [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 293 (Aug. 3, 1963; Mao receives John Marks, in the book a member of the national executive committee of the African National Congress of South Africa, who has come to take part in China''s "South Africa Freedom Day" events). Made public: 2001. Names: Mao Zedong, J. B. Marks, Liu Ningyi, Wu Xueqian.'
     src:
@@ -747,7 +747,7 @@ entries:
     date: '1963-08-04'
     place: peking
     thread: china-zhou-foreign
-    also: [africa, china-foreign]
+    also: [china-foreign, somalia]
     c: 'Zhou Enlai hosts Abdirashid Ali Shermarke, Prime Minister of Somalia, on an invited visit, Aug. 4–10.{1} Aug. 5, in talks: a state newly independent must struggle long politically before its independence is secure, before it is independent economically; take Western aid with care and let it gain no political privilege; with African brother states settle by talks, never by force.{2} He again gives the four principles of China''s aid to friendly Afro-Asian states he gave the Somali Minister of Information on May 15.{3}'
     n: '[[w.zhou-enlai-nianpu-1949]], II, 570 (Aug. 5, 1963); [[w.zhou-enlai-waijiao-huodong]], 366 (Aug. 4, 1963; 机场; 晚7时, 人民大会堂, 会见并宴请); [[w.zhou-enlai-waijiao-huodong]], 366 (Aug. 5, 1963; 上午10时30分, 钓鱼台宾馆11号楼, 会谈); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 293–294 (Aug. 4–10, 1963; Prime Minister Abdirashid Ali Shermarke of Somalia visits China; Mao and Liu Shaoqi each receive him; Zhou holds talks with him and agreement is reached; the book dates Zhou''s statement to him of the principles of Chinese aid to Aug. 5: no demand for privileges or political conditions, which would be imperialism or great-power chauvinism; the purpose only to help build a national independent economy by degrees, not to block it or increase reliance on outside; experts sent or students received only to raise their own builders; aid to the measure of means and no promise that cannot be kept); [[w.chen-yi-nianpu]], 979–980 (Aug. 5, 1963, morning; Chen Yi with Zhou on the return call at the guesthouse and in the talks). Continues 571. Made public: 1993. Names: Zhou Enlai, Abdirashid Ali Shermarke.'
     src:
@@ -780,7 +780,7 @@ entries:
     time: 1963-08-04T08:15Z
     place: peking
     thread: china-foreign
-    also: [africa]
+    also: [somalia]
     c: Peking 北京, the Capital Airport 首都机场. Chen Yi 陈毅 welcomes Abdirashid Ali Shermarke 阿卜迪拉希德·阿里·舍马克, Prime Minister of Somalia.
     n: '[[w.chen-yi-nianpu]], 979. The words: 下午4时15分 (979). Made public: [[w.chen-yi-nianpu]], 979 (1995; marking not seen). Names: Chen Yi, Shermarke.'
     tags: [polity:prc, polity:so, name:chen-yi, name:abdirascid-ali-shermarke, name:abdirashid-ali-shermarke, a:place:peking, a:polity:so]
@@ -835,13 +835,31 @@ entries:
       - 1963-08-04T14:00Z
     time_band: evening
     time_zone: Asia/Shanghai
+  - id: cal.1963-08-04.testing-2
+    when: Aug. 4
+    date: '1963-08-04'
+    place: paris
+    thread: testing
+    also: [france, britain]
+    c: 'De Gaulle answers Macmillan''s message of July 24: France has no objection to the Moscow agreement and would welcome it as a start on disarmament, but began later and cannot stop testing before it has its own weapons. He doubts a state can secure its weapons'' working without testing them itself, or that France could take others'' help without conditions limiting its freedom to use them.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 355–56. Made public: [[w.gaulle-lettres-notes-et-carnets-1986]] (1986). Names: de Gaulle, Macmillan. Check: the place.'
+    tags: [name:de-gaulle-charles, name:macmillan-harold]
+  - id: cal.1963-08-04.testing-3
+    when: Aug. 4
+    date: '1963-08-04'
+    place: paris
+    thread: testing
+    also: [france, soviet-union, berlin-and-vienna]
+    c: 'De Gaulle answers Kennedy''s message of July 25: if both sides moved to abolish nuclear means of war France would discuss it, and would study a ban on delivery vehicles with the three powers. It would not join a non-aggression pact between NATO and the Soviet Union and the countries it holds under its yoke, which would strengthen the fiction of a German Democratic Republic and invite new demands on Berlin. He understands the American decision; France, starting later, cannot stop tests until it has weapons of the same order, and cannot accept another state''s help with conditions on its right to use them.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 356–58. Made public: [[w.gaulle-lettres-notes-et-carnets-1986]] (1986). Names: de Gaulle, Kennedy. Check: the place.'
+    tags: [name:de-gaulle-charles, name:kennedy-john-f]
   - id: cal.1963-08-05.testing
     when: Aug. 5
     date: '1963-08-05'
     place: moscow
     thread: testing
     c: 'Treaty, [14 U.S.T. 1313](https://tile.loc.gov/storage-services/service/ll/lltreaties//lltreaties-14-2/lltreaties-14-2.pdf#page=57), [480 U.N.T.S. 43](https://treaties.un.org/doc/Publication/UNTS/Volume%20480/volume-480-I-6964-English.pdf), signed in Moscow by Rusk, Gromyko, and Home: no tests in the atmosphere, in outer space, or under water.{1} U Thant and a Senate delegation present.{2} France would not adhere to the treaty.{3}'
-    n: 'Treaty (K–J Cong. II.J.2). [FRUS 1961–63, V, doc. 344](https://history.state.gov/historicaldocuments/frus1961-63v05/d344); [FRUS 1961–63, VII, doc. 359](https://history.state.gov/historicaldocuments/frus1961-63v07/d359). [[w.humphrey-education-of-a-public-1976]], 253 (the Senate delegation: Fulbright, Sparkman, Saltonstall, Aiken, Humphrey; Stevenson); [[w.solberg-hubert-humphrey]], 218 (the delegation to Moscow made bipartisan at Humphrey''s suggestion); [[w.rusk-as-i-saw-it-1990]], 257 (the signing); [[w.dobrynin-in-confidence]], 108 (signed at Moscow; Rusk present); [[w.sorensen-kennedy]], 737 & n.2 (a bipartisan group of Senators with Rusk; Dirksen and Hickenlooper refused to go; Stevenson excluded); [[w.reeves-president-kennedy]], 552 (Rusk leading the delegation, with senators of both parties and Stevenson; U Thant not named); [[w.friedman-shadow-cold-war]], 103 (signed Aug. 5, 1963, as the split erupts in public; a centerpiece of Chinese propaganda for years); [[w.gaulle-discours-et-messages-vol]], xx, 113 n.1; [[w.gaulle-discours-et-messages-vol]], xx. Check: the volume''s chronology dates the signing Aug. 4. See [[cal.1963-06-10.testing]]. Names: Rusk, Gromyko, Douglas-Home, U Thant.'
+    n: '[FRUS 1964–68, XI, doc. 3](https://history.state.gov/historicaldocuments/frus1964-68v11/d3) (editorial note: signed in Moscow Aug. 10, 1963). Treaty (K–J Cong. II.J.2). [FRUS 1961–63, V, doc. 344](https://history.state.gov/historicaldocuments/frus1961-63v05/d344); [FRUS 1961–63, VII, doc. 359](https://history.state.gov/historicaldocuments/frus1961-63v07/d359). [[w.humphrey-education-of-a-public-1976]], 253 (the Senate delegation: Fulbright, Sparkman, Saltonstall, Aiken, Humphrey; Stevenson); [[w.solberg-hubert-humphrey]], 218 (the delegation to Moscow made bipartisan at Humphrey''s suggestion); [[w.rusk-as-i-saw-it-1990]], 257 (the signing); [[w.dobrynin-in-confidence]], 108 (signed at Moscow; Rusk present); [[w.sorensen-kennedy]], 737 & n.2 (a bipartisan group of Senators with Rusk; Dirksen and Hickenlooper refused to go; Stevenson excluded); [[w.reeves-president-kennedy]], 552 (Rusk leading the delegation, with senators of both parties and Stevenson; U Thant not named); [[w.friedman-shadow-cold-war]], 103 (signed Aug. 5, 1963, as the split erupts in public; a centerpiece of Chinese propaganda for years); [[w.gaulle-discours-et-messages-vol]], xx, 113 n.1; [[w.gaulle-lettres-notes-et-carnets-1986]], 425. Check: the volume''s chronology dates the signing Aug. 4. Check: FRUS 1964–68, XI, doc. 3, gives Aug. 10 for the signature. See [[cal.1963-06-10.testing]]. Names: Rusk, Gromyko, Douglas-Home, U Thant.'
     src:
       c: e2f833e1
       rows:
@@ -859,6 +877,7 @@ entries:
         - 'w.friedman-shadow-cold-war 103: ?'
         - 'w.gaulle-discours-et-messages-vol xx, 113 n.1: 1, 2'
         - 'w.gaulle-discours-et-messages-vol xx: 3'
+        - 'w.gaulle-lettres-notes-et-carnets-1986 425: 1, 2, 3'
     tags: [name:rusk-dean, name:gromyko-andrei, name:u-thant, name:douglas-home-alec, a:place:moscow]
     time_range:
       - 1963-08-05T06:00Z
@@ -913,7 +932,7 @@ entries:
     date: '1963-08-05'
     place: peking
     thread: china-zhou-foreign
-    also: [africa, china-foreign]
+    also: [china-foreign, somalia]
     c: Peking. Zhou Enlai accompanies Shermarke, Prime Minister of Somalia, at the Peking experimental Peking opera troupe's performance of the opera Chufeng lingkong.
     n: '[[w.zhou-enlai-waijiao-huodong]], 367 (Aug. 5, 1963; 晚上); [[w.chen-yi-nianpu]], 980 (Aug. 5, 1963, evening; Chen Yi with Zhou at the Peking opera evening of the Ministry of Culture and the China–Africa People''s Friendship Association, *Chufeng lingkong* 《雏凤凌空》). Made public: [[w.zhou-enlai-waijiao-huodong]], 367 (1993; marking not seen). See [[cal.1963-08-04.china-leadership-3]]. Names: Zhou Enlai, Shermarke.'
     src:
@@ -941,6 +960,7 @@ entries:
     when: Aug. 5
     date: '1963-08-05'
     thread: china-foreign
+    also: [belgium]
     c: Chen Yi 陈毅 receives the Belgian students' delegation led by Michel 格兰多尔热.
     n: '[[w.chen-yi-nianpu]], 980. The words: 下午 (980). Made public: [[w.chen-yi-nianpu]], 980 (1995; marking not seen). Names: Chen Yi.'
     tags: [polity:prc, polity:be, name:chen-yi, ok:fields-place]
@@ -1120,7 +1140,7 @@ entries:
     when: Aug. 6
     date: '1963-08-06'
     thread: china-foreign
-    also: [soviet-union, communist-parties-abroad]
+    also: [soviet-union, communist-parties-abroad, belgium]
     c: Deng Xiaoping 邓小平 meets the leader of the left in the Belgian Communist Party, Moris Masu 莫利斯·马素, on a visit, and exchanges views on questions of the international communist movement.
     n: '[[w.deng-xiaoping-nianpu-1904]], III, 1769 (Aug. 6, 1963). Made public: 2009 (the nianpu). Names: Deng Xiaoping. Check: the guest''s name in Latin letters.'
     src:
@@ -1232,7 +1252,7 @@ entries:
   - id: cal.1963-08-07.africa
     when: Aug. 7
     date: '1963-08-07'
-    thread: africa
+    thread: south-africa
     c: 'Kennedy approves a vote for the African resolution if its boycott of South African goods is dropped.{1} Resolution 181, 9–0, Britain and France abstaining: all states to stop the sale and shipment of arms, ammunition and military vehicles to South Africa.{2}'
     n: '[S.C. Res. 181](https://undocs.org/S/RES/181(1963)) (Aug. 7, 1963); [FRUS 1961–63, XXI, doc. 412](https://history.state.gov/historicaldocuments/frus1961-63v21/d412). [[w.poole-joint-chiefs-of-staff]], 254–55. See [[cal.1963-08-02.africa]]. Names: Kennedy.'
     src:
@@ -1509,6 +1529,14 @@ entries:
     c: Shanghai 上海. Young doctors of the Sixth People's Hospital, Chen Zhongwei 陈中伟, Qian Yunqing 钱允庆 and others, successfully replant a severed hand.
     n: '"Yiwu renyuan keku zuanyan yewu quanxin quanyi wei renmin jiankang fuwu woguo waike jishu shuiping tigao" 医务人员刻苦钻研业务全心全意为人民健康服务 我国外科技术水平提高 ("Medical workers study their work hard and serve the people''s health wholeheartedly; China''s surgery advances"), [[w.renmin-ribao]], [Oct. 7, 1963, 1](https://cn.govopendata.com/renminribao/1963/10/07/1/). The words: 成功地施行了断手再植手术 (successfully performed the severed-hand replantation) (Oct. 7, 1963, 1). See [[cal.1963-08-07.china-leadership-2]]. Names: Chen Zhongwei, Qian Yunqing. Check: the day of the operation; the paper gives none. The tree''s entry of Aug. 7, when Zhou Enlai and Chen Yi receive the doctors, shows it done by then.'
     tags: [polity:prc, name:chen-zhongwei, name:qian-yunqing, a:place:shanghai]
+  - id: cal.1963-08-07.france
+    when: Aug. 7
+    date: '1963-08-07'
+    place: paris
+    thread: france
+    c: De Gaulle sends birthday wishes to Joseph Paul-Boncour, former minister, to whom the country owes much.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 358. Made public: [[w.gaulle-lettres-notes-et-carnets-1986]] (1986). Names: de Gaulle, Paul-Boncour. Check: the place.'
+    tags: [name:de-gaulle-charles, name:joseph-paul-boncour]
   - id: cal.1963-08-08.testing
     when: Aug. 8
     date: '1963-08-08'
@@ -1630,7 +1658,7 @@ entries:
     date: '1963-08-08'
     place: shanghai
     thread: china-zhou-foreign
-    also: [africa, china-foreign]
+    also: [china-foreign, somalia]
     c: Shanghai. Zhou Enlai attends the Peking opera evening given by the Shanghai bureau of culture for the Somali guests.
     n: '[[w.zhou-enlai-waijiao-huodong]], 367 (Aug. 8, 1963; 晚上); [[w.chen-yi-nianpu]], 981 (Aug. 8, 1963, evening; Chen Yi with Zhou and Shermarke at the Shanghai Bureau of Culture''s evening, the Shanghai Peking Opera Theatre in *Baishui tan* 《白水滩》 and other pieces). Made public: [[w.zhou-enlai-waijiao-huodong]], 367 (1993; marking not seen). See [[cal.1963-08-04.china-leadership-3]]. Names: Zhou Enlai, Shermarke.'
     src:
@@ -1678,6 +1706,7 @@ entries:
     date: '1963-08-08'
     place: moscow
     thread: testing
+    also: [east-germany]
     c: East Germany signs the test-ban treaty at Moscow.
     n: '[[w.deutschland-chronik]], [Aug. 8, 1963](https://www.bpb.de/themen/zeit-kulturgeschichte/deutschland-chronik/131608/8-august-1963/). Check: the hour and the place; the Chronik gives the day only.'
     tags: [polity:ddr, polity:ussr, ok:polity-tag, a:polity:ddr, a:place:moscow]
@@ -1718,6 +1747,12 @@ entries:
     thread: foreign-aid
     c: The foreign aid authorization bill, H.R. 7885, is reported to the House.
     n: '[[w.cq-weekly-report]], Nov. 1, 1963, 1870.'
+  - id: cal.1963-08-08.philippines
+    when: Aug. 8
+    date: '1963-08-08'
+    thread: philippines
+    c: The Philippines promulgates the Agricultural Land Reform Code, redefining the cultivator's relation to the land.
+    n: 'Memorandum from the CIA to the 303 Committee, [FRUS 1964–68, XXVI, doc. 327](https://history.state.gov/historicaldocuments/frus1964-68v26/d327). See [[cal.1966-03-02.philippines]]. Check: the place.'
   - id: cal.1963-08-08.civil-rights-bill-2
     when: Aug. 8
     date: '1963-08-08'
@@ -1930,7 +1965,7 @@ entries:
     time: 1963-08-09T09:00Z
     place: peking
     thread: china-mao-foreign
-    also: [china-foreign]
+    also: [china-foreign, somalia]
     c: Yinian Tang, afternoon.{1} Mao receives Somalia's Prime Minister Shermarke and party; Zhou Enlai, Chen Yi and Li Xiannian present. China's economy is not yet strong and cannot satisfy your requests; in some years it will do better. The oppressed peoples' common task is liberation from imperialism and colonialism.{2}
     n: '[[w.zedong-mao-zedong-nianpu]], V, Aug. 9, 1963 ("同日"). [[w.zhou-enlai-waijiao-huodong]], 367 (Aug. 9, 1963; 下午5时, 中南海颐年堂, 陪同毛泽东主席会见); [[w.chen-yi-nianpu]], 981 (Aug. 9, 1963, afternoon; Chen Yi present). Made public: 1993. Names: Mao Zedong, Zhou Enlai, Chen Yi, Li Xiannian, Shermarke.'
     src:
@@ -1964,7 +1999,7 @@ entries:
     date: '1963-08-09'
     place: peking
     thread: china-zhou-foreign
-    also: [africa, trade, china-foreign, china-economy]
+    also: [trade, china-foreign, china-economy, somalia]
     follows:
       - cal.1963-08-09.china-leadership-2
     c: Peking.{1} Zhou Enlai signs, for China, the China–Somalia agreement on economic and technical cooperation, and attends Shermarke's farewell reception.{2}
@@ -2107,6 +2142,15 @@ entries:
     c: Keating submits an amendment to title VI of the civil rights bill.
     n: '[[w.civil-rights-presidents-program-1963]], 349–50 (Ribicoff, Aug. 20). Names: Keating.'
     tags: [name:keating-kenneth-b]
+  - id: cal.1963-08-09.italy
+    when: Aug. 9
+    date: '1963-08-09'
+    place: paris
+    thread: italy
+    also: [france]
+    c: De Gaulle thanks Paul VI for the apostolic blessing and prayers for him and France sent after the Pope's enthronement.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 359. Made public: [[w.gaulle-lettres-notes-et-carnets-1986]] (1986). Names: de Gaulle, Paul VI. Check: the place.'
+    tags: [name:de-gaulle-charles, name:paul-vi]
   - id: cal.1963-08-10.republican-party
     when: Aug. 10
     date: '1963-08-10'
@@ -2163,7 +2207,7 @@ entries:
     when: Aug. 10
     date: '1963-08-10'
     thread: china
-    also: [africa]
+    also: [somalia]
     c: China and Somalia issue a joint communique on Prime Minister Shermarke's visit. Shermarke says that the African countries, once independent, should consolidate their political independence further and win economic independence; the Chinese Premier fully agrees. The two sides agree that aid to any country must respect the receiving country's independence and sovereignty and help its self-reliant economy, with no political conditions attached. They resolutely support the just struggle of the African peoples still under colonial rule for independence and freedom, and hold that disputes among Asian and African states should be settled by peaceful means.
     n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 293–294 (Aug. 10, 1963). Names: Shermarke.'
     src:
@@ -2402,7 +2446,7 @@ entries:
     when: Aug. 11
     date: '1963-08-11'
     thread: china-foreign
-    also: [middle-east]
+    also: [middle-east-south-arabia]
     c: Chen Yi 陈毅 receives Abdullah al-Asnag 阿卜杜拉·阿斯纳杰, chairman of Aden's People's Socialist Party, and Ali Hussein al-Qadi 阿里·侯赛因·卡迪, chairman of the Aden Trades Union Congress.
     n: '[[w.chen-yi-nianpu]], 982. The words: 上午 (982). Made public: [[w.chen-yi-nianpu]], 982 (1995; marking not seen). Names: Chen Yi.'
     tags: [polity:prc, name:chen-yi, ok:fields-place]
@@ -2553,7 +2597,7 @@ entries:
     time: 1963-08-12T09:00Z
     place: peking
     thread: china-zhou-foreign
-    also: [south-asia, china-foreign]
+    also: [china-foreign, pakistan]
     follows:
       - cal.1963-08-12.china-leadership-3
     c: 'Zhou Enlai with Chen Yi receives Pakistan''s Ambassador, Raza (罗查).{1} On Sino-American relations: America''s wish to trade and exchange with China shows two sides of its diplomacy, to use it to press the Soviet Union to yield and to sound China out;{2} whatever America and the Soviet Union change, however small, China will think it over with care.{3}'
@@ -2660,8 +2704,8 @@ entries:
     when: Aug. 12
     date: '1963-08-12'
     place: zhanjiang
-    thread: china
-    also: [south-asia]
+    thread: india
+    also: [china]
     c: 'The S.S. Kuanghua reaches Zhanjiang with the third group of Chinese sent home from India: more than 800 persons, nationals and their families. More than 20 of them had been held in the prison at Nowgong, Assam.'
     n: '[[w.peking-review]], no. 36, 5 ("Call to Free Victimized Chinese": the ship and the port as "Chankiang"; the prison at Nowgong). Check: the hour; the Review gives the day only.'
     tags: [polity:prc, polity:in, a:place:zhanjiang, a:polity:in, a:place:assam]
@@ -2694,6 +2738,40 @@ entries:
       - 1963-08-12T21:00Z
     time_band: evening
     time_zone: Africa/Brazzaville
+  - id: cal.1963-08-12.africa-3
+    when: Aug. 12
+    date: '1963-08-12'
+    place: paris
+    thread: ivory-coast
+    also: [france, defense]
+    c: 'De Gaulle''s note to Pompidou, Couve de Murville and Messmer: with the defence agreement, Houphouët-Boigny''s fears for his safety and his request, France should appear militarily vigilant in Abidjan without showing itself, two to four elements at chosen points under a pretext while he takes precautions; precise, limiting instructions to the command, Ambassador Leygues to be well informed.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 359. Made public: [[w.gaulle-lettres-notes-et-carnets-1986]] (1986). Names: de Gaulle, Pompidou, Couve de Murville, Messmer, Houphouët-Boigny, Leygues. Check: the place.'
+    tags: [name:de-gaulle-charles, name:pompidou-georges-j-r, name:couve-de-murville-maurice, name:messmer-pierre-a, name:houphouet-boigny-felix, name:jacques-raphael-leygues]
+  - id: cal.1963-08-12.africa-4
+    when: Aug. 12
+    date: '1963-08-12'
+    place: paris
+    thread: ivory-coast
+    also: [france]
+    c: De Gaulle receives Houphouët-Boigny at the Élysée.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 426. Names: de Gaulle, Houphouët-Boigny.'
+    tags: [name:de-gaulle-charles, name:houphouet-boigny-felix]
+  - id: cal.1963-08-12.france
+    when: Aug. 12
+    date: '1963-08-12'
+    place: paris
+    thread: france
+    c: 'De Gaulle to Debré: the French have decidedly chosen independence, but in economics and society the idea of collective interest hardly takes hold, save through the myth and practice of the Plan; Debré should remain intact and available, to talk on return to Paris.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 360. Made public: [[w.gaulle-lettres-notes-et-carnets-1986]] (1986). Names: de Gaulle, Debré. Check: the place.'
+    tags: [name:de-gaulle-charles, name:debre-michel]
+  - id: cal.1963-08-12.france-2
+    when: Aug. 12
+    date: '1963-08-12'
+    place: paris
+    thread: france
+    c: 'De Gaulle to Jacques Bloch-Morhange on his book on Gaullism: its value is less what it says of de Gaulle than its constructive ideas and judgments; the question of what comes after will depend on circumstances and ourselves.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 360–61. Made public: [[w.gaulle-lettres-notes-et-carnets-1986]] (1986). Names: de Gaulle, Bloch-Morhange. Check: the place.'
+    tags: [name:de-gaulle-charles, name:jacques-bloch-morhange]
   - id: cal.1963-08-12.civil-rights-the-executive
     when: Aug. 12
     date: '1963-08-12'
@@ -3133,8 +3211,8 @@ entries:
     when: Aug. 14
     date: '1963-08-14'
     place: peking
-    thread: china
-    also: [south-asia]
+    thread: afghanistan
+    also: [south-asia, china]
     c: The China–Afghanistan Friendship Association is founded at Peking.
     n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 295 (Aug. 14, 1963). Made public: [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 295 (2001; marking not seen).'
     src:
@@ -3307,6 +3385,13 @@ entries:
     thread: program
     c: Senate passes S. 1321, for a National Service Corps.
     n: '[[w.cq-weekly-report]], Nov. 1, 1963, 1870.'
+  - id: cal.1963-08-14.latin-america
+    when: Aug. 14
+    date: '1963-08-14'
+    thread: latin-america-chile
+    c: Martin, Assistant Secretary, and Ambassador Cole agree again that the assistance to the Christian Democrats should continue.
+    n: '[FRUS 1964–68, XXXI, doc. 245](https://history.state.gov/historicaldocuments/frus1964-68v31/d245) (¶3a). Made public: FRUS 1964–68, XXXI (2004). Names: Martin, Cole.'
+    tags: [name:martin-edwin-m, name:cole-charles-w]
   - id: cal.1963-08-15.testing
     when: Aug. 15
     date: '1963-08-15'
@@ -3539,7 +3624,7 @@ entries:
     date: '1963-08-15'
     place: brussels
     thread: china-polemic
-    also: [china, communist-parties-abroad]
+    also: [communist-parties-abroad, belgium]
     c: 'Brussels. The Brussels Federal Committee of the Belgian Communist Party passes a resolution in answer to the Soviet Party''s open letter and to the attack in *Pravda* on the Belgian Marxist-Leninists. It charges the Khrushchev group with revisionism: subordinating the parties to the Soviet Party, liquidating the dictatorship of the proletariat, a campaign against the "cult of personality", capitulation to imperialism in the Moscow test-ban agreement and over Cuba, and aid to India against China. It supports the Chinese government''s statement of July 31 and calls on Belgian Communists to unmask revisionism.'
     n: '[[w.peking-review]], no. 36, 28–40 (the resolution in translation; dated "Brussels, August 15, 1963" at its close, 40). Check: the resolution''s first thirteen headings, I and II, on pp. 28–30, were read by an earlier run; this line rests on pp. 31–40 and the close.'
     tags: [polity:be, polity:prc, a:place:brussels, a:place:moscow, a:polity:cu, a:polity:in, a:polity:prc]
@@ -3599,7 +3684,7 @@ entries:
     follows:
       - cal.1963-08-15.africa-3
     c: Brazzaville. Captain Mouzabakani, a senior Army officer, announces Youlou's resignation, appeals for calm and a return to work, says power is entrusted to the Congolese Army pending a new constitution and government, and declares the National Assembly dissolved. Youlou leaves the palace later in the day for military custody at Camp Fulbert Youlou outside the city. Though suspended from priestly office for entering politics, he had still worn the soutane and used the title Abbé.
-    n: '[[w.keesings-contemporary-archives]], 19659 (Youlou''s biography at 18149 B). See [[cal.1963-08-15.africa-3]]; [[cal.1963-08-16.africa]] (the provisional government). Names: Mouzabakani, Youlou.'
+    n: '[[w.keesings-contemporary-archives]], 19659 (Youlou''s biography at 18149 B); [[w.gaulle-lettres-notes-et-carnets-1986]], 425. See [[cal.1963-08-15.africa-3]]; [[cal.1963-08-16.africa]] (the provisional government). Names: Mouzabakani, Youlou.'
     tags: [name:mouzabakani, name:youlou]
   - id: cal.1963-08-16.opinion
     when: Aug. 16
@@ -3739,6 +3824,7 @@ entries:
     date: '1963-08-16'
     place: nairobi
     thread: china-nuclear-diplomacy
+    also: [kenya]
     c: Nairobi. Jomo Kenyatta, Prime Minister of self-governing Kenya, answers Zhou Enlai's letter of Aug. 2. Kenya, like China, wishes the world freed from the threat of nuclear war at the earliest and will fully support every effort to that end. Past experience suggests that a general agreement to halt the production and distribution of nuclear weapons will take time, so Kenya welcomes any step that reduces the danger now.
     n: '"Kenyata zongli fuhan Zhou Enlai zongli" 肯雅塔总理复函周恩来总理 ("Prime Minister Kenyatta answers Premier Zhou Enlai"), [[w.renmin-ribao]], [Sept. 11, 1963, 4](https://cn.govopendata.com/renminribao/1963/09/11/4/). Made public: Sept. 10, 1963, by Xinhua; printed in full, [[w.renmin-ribao]], Sept. 11, 1963, 4. The words: 肯尼亚自治政府总理乔莫·肯雅塔八月十六日复信中华人民共和国国务院总理周恩来 (Sept. 11, 1963, 4). See [[cal.1963-08-02.china-leadership]]. Names: Kenyatta, Zhou Enlai.'
     tags: [polity:ke, polity:prc, name:kenyatta-jomo, name:zhou-enlai, a:place:nairobi, a:polity:ke, a:polity:prc]
@@ -3748,7 +3834,7 @@ entries:
     thread: canada
     also: [testing, defense]
     c: The United States and Canada sign an agreement under which the United States supplies nuclear warheads to the Canadian forces assigned to North American defense and to NATO, by the *Malayan Monitor* 马来亚箴言 article's account.
-    n: '"Malaiya zhenyan" 马来亚箴言 ("''Malaiya zhenyan'' jielu Sanguo tiaoyue shi dui renlei anzhi de xianjing; Zhongguo jianyi fuhe jueda duoshu renlei de yuanwang; Sulian lingdaoren de touxiang shi diguo zhuyi yinmou decheng, mieshi qunzhong de ren jiang zao qunzhong tuoqi")揭露三国条约是对人类安置的陷阱 中国建议符合绝大多数人类的愿望 苏联领导人的投降使帝国主义阴谋得逞，蔑视群众的人将遭群众唾弃 ("''Malaiya zhenyan'' exposes the three-power treaty as a trap laid for mankind; China''s proposal fits the wish of most of mankind"), [[w.renmin-ribao]], [Sept. 11, 1963, 5](https://cn.govopendata.com/renminribao/1963/09/11/5/). The words: 美国和加拿大在一九六三年八月十六日签订的协定，这个协定规定美国将“向参加北美防务和提交北大西洋公约组织的加拿大军队”提供核弹头 (Sept. 11, 1963, 5). To check: the agreement''s text and its place of signing. Check: the article''s periodical is known only from the characters, perhaps *Malayan Monitor*.'
+    n: '[FRUS 1964–68, X, doc. 114](https://history.state.gov/historicaldocuments/frus1964-68v10/d114) (n.2; the first of two agreements, August and September). "Malaiya zhenyan" 马来亚箴言 ("''Malaiya zhenyan'' jielu Sanguo tiaoyue shi dui renlei anzhi de xianjing; Zhongguo jianyi fuhe jueda duoshu renlei de yuanwang; Sulian lingdaoren de touxiang shi diguo zhuyi yinmou decheng, mieshi qunzhong de ren jiang zao qunzhong tuoqi")揭露三国条约是对人类安置的陷阱 中国建议符合绝大多数人类的愿望 苏联领导人的投降使帝国主义阴谋得逞，蔑视群众的人将遭群众唾弃 ("''Malaiya zhenyan'' exposes the three-power treaty as a trap laid for mankind; China''s proposal fits the wish of most of mankind"), [[w.renmin-ribao]], [Sept. 11, 1963, 5](https://cn.govopendata.com/renminribao/1963/09/11/5/). The words: 美国和加拿大在一九六三年八月十六日签订的协定，这个协定规定美国将“向参加北美防务和提交北大西洋公约组织的加拿大军队”提供核弹头 (Sept. 11, 1963, 5). To check: the agreement''s text and its place of signing. Check: the article''s periodical is known only from the characters, perhaps *Malayan Monitor*.'
     tags: [polity:us, polity:ca, ok:fields-place, a:polity:us, a:polity:ca]
   - id: cal.1963-08-16.africa
     when: Aug. 16
@@ -3889,6 +3975,15 @@ entries:
     c: Congo (Brazzaville). Massamba-Débat, in a broadcast, promises that the Provisional Government will act swiftly to end "the monstrous privileges which men in the public service have built up in particularly shameful and immodest forms" and to stop "indiscipline, intrigue, calumny, and lies"; its members will live at a scale "in conformity with the resources of our poor country".
     n: '[[w.keesings-contemporary-archives]], 19660 (Le Monde, Paris). See cal.1963-08-16.africa. Names: Massamba-Débat.'
     tags: [name:massamba-debat, ok:fields-place]
+  - id: cal.1963-08-17.france
+    when: Aug. 17
+    date: '1963-08-17'
+    place: paris
+    thread: france
+    also: [farm]
+    c: 'De Gaulle to Pompidou, Pisani and Giscard d''Estaing: part of the southern wine is unmarketable and will not keep; the trade should, and the government must, make it disappear, not buy bad wine dear and distil it into unsaleable alcohol under threat of disorder; a surplus of at least 30 million hectolitres for 1963-64 means distilling 2 million restores nothing.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 361. Made public: [[w.gaulle-lettres-notes-et-carnets-1986]] (1986). Names: de Gaulle, Pompidou, Pisani, Giscard d''Estaing. Check: the place.'
+    tags: [name:de-gaulle-charles, name:pompidou-georges-j-r, name:edgard-pisani, name:giscard-destaing-valery]
   - id: cal.1963-08-18.opinion-5
     when: Aug. 18
     date: '1963-08-18'
@@ -3929,7 +4024,7 @@ entries:
     date: '1963-08-18'
     place: peking
     thread: china-zhou-foreign
-    also: [africa, china-foreign]
+    also: [china-foreign, ghana]
     c: Peking. Zhou Enlai attends the reception given by the Ghanaian Embassy's chargé d'affaires for the second anniversary of the China–Ghana treaty of friendship.
     n: '[[w.zhou-enlai-waijiao-huodong]], 369 (Aug. 18, 1963). Made public: [[w.zhou-enlai-waijiao-huodong]], 369 (1993; marking not seen). Names: Zhou Enlai.'
     src:
@@ -4202,8 +4297,9 @@ entries:
     when: Aug. 19
     date: '1963-08-19'
     thread: testing
+    also: [east-germany]
     c: The Federal Republic accedes to the test-ban treaty, despite Adenauer's grave misgivings, and declares that East Germany's signature at Moscow on Aug. 8 does not recognize it as a state. The USSR rejects the claim to sole representation; the Western powers support it.
-    n: '[[w.deutschland-chronik]], [Aug. 19, 1963](https://www.bpb.de/themen/zeit-kulturgeschichte/deutschland-chronik/131626/19-august-1963/). [[w.granieri-ambivalent-alliance]], 181, n.88 (the signatures in Washington, London and Moscow; the Foreign Office''s statement that the signature is no recognition of the GDR). Names: Adenauer. Check: the hour and the place; the Chronik gives the day only.'
+    n: '[[w.deutschland-chronik]], [Aug. 19, 1963](https://www.bpb.de/themen/zeit-kulturgeschichte/deutschland-chronik/131626/19-august-1963/). [[w.granieri-ambivalent-alliance]], 181, n.88 (the signatures in Washington, London and Moscow; the Foreign Office''s statement that the signature is no recognition of the GDR); [[w.gaulle-lettres-notes-et-carnets-1986]], 426. Names: Adenauer. Check: the hour and the place; the Chronik gives the day only.'
     tags: [polity:de, polity:ddr, name:adenauer-konrad, ok:fields-place, ok:polity-tag, a:polity:de, a:polity:ddr, a:place:moscow]
   - id: cal.1963-08-19.africa
     when: Aug. 19
@@ -4453,6 +4549,14 @@ entries:
     c: 'A North Carolina contractor writes Ervin, enclosing an Elizabeth City low-rent housing specification: Negroes paid at least 20 percent of skilled and 79 percent of unskilled wages in four weeks count as proof of no discrimination.{1} The projects are NC 26-1 and 26-2; Ervin infers that an agency approved the clause.{2}'
     n: '[[w.civil-rights-presidents-program-1963]], 415 (Ervin, Sept. 11). Names: Ervin. Check: the contractor''s name, withheld by Ervin.'
     tags: [name:ervin-sam-j-jr, state:nc, ok:fields-place]
+  - id: cal.1963-08-20.france
+    when: Aug. 20
+    date: '1963-08-20'
+    place: paris
+    thread: france
+    c: 'De Gaulle to Yves-Maxime Danan on political life in Algiers 1940-44: treated objectively and vividly, the judgments close to de Gaulle''s at the time; he does not disregard the great weight of the Nov. 8 affair.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 362. Made public: [[w.gaulle-lettres-notes-et-carnets-1986]] (1986). Names: de Gaulle, Danan. Check: the place.'
+    tags: [name:de-gaulle-charles, name:yves-maxime-danan]
   - id: cal.1963-08-20.civil-rights-the-executive-2
     when: Aug. 20
     date: '1963-08-20'
@@ -4647,7 +4751,7 @@ entries:
     when: Aug. 21
     date: '1963-08-21'
     thread: china-foreign
-    also: [africa, soviet-union]
+    also: [soviet-union, guinea]
     c: 'The Chinese Party''s Central Committee to the Liaison Department, on Soviet policy in Guinea and Mali: both enacted a bourgeois reformist line; the Soviet Union "produced illusions about them," seeking in economics and politics to increase its attraction and control. The Soviet theory of the noncapitalist path and peaceful transition "preposterous"; socialist revolution in Africa still remote.'
     n: '[[w.friedman-shadow-cold-war]], 79–81, 84–85. Made public: 2015. To check: Letter of CC CCP to Liaison Department on Soviet policy in Guinea and Mali, August 21, 1963, CFMA doc. 108-00897-01, 2 (cited by [[w.friedman-shadow-cold-war]], 79 n.75); Letter of CC CCP to Liaison Department on Soviet policy in Guinea and Mali, August 21, 1963, CFMA doc. 108-00897-01, 3 (cited by [[w.friedman-shadow-cold-war]], 79 n.77a); CC CCP Letter to Liaison Department on Soviet policy in Guinea and Mali, August 21, 1963, CFMA doc. 108-00897-01, 4–5 (cited by [[w.friedman-shadow-cold-war]], 80 n.89); Letter of CC CCP to Liaison Department on Soviet policy in Guinea and Mali, August 21, 1963, CFMA doc. 108-00897-01, 1 (cited by [[w.friedman-shadow-cold-war]], 84 n.102); Letter of CC CCP to Liaison Department on Soviet policy in Guinea and Mali, August 21, 1963, CFMA doc. 108-00897-01, 9 (cited by [[w.friedman-shadow-cold-war]], 84 n.105); Letter of CC CCP to Liaison Department on Soviet policy in Guinea and Mali, August 21, 1963, CFMA doc. 108-00897-01, 9–10 (cited by [[w.friedman-shadow-cold-war]], 85 n.109).'
     src:
@@ -4768,7 +4872,7 @@ entries:
     when: Aug. 22
     date: '1963-08-22'
     thread: china-mao-foreign
-    also: [china-foreign]
+    also: [china-foreign, belgium]
     c: Mao Zedong receives the head of a Belgian trade union delegation, Paul Brudgus, secretary of the Belgian railway workers' union, and the members.
     n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 296 (Aug. 22, 1963). Made public: [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 296 (2001; marking not seen). Names: Mao Zedong. Check: the book gives the secretary as 保罗·布尔杜克斯; the Latin form is back-converted.'
     src:
@@ -4876,6 +4980,15 @@ entries:
     c: Robert Kennedy furnishes the Senate Judiciary Committee a revised draft of title VI of S. 1731.
     n: '[[w.civil-rights-presidents-program-1963]], 333, 335 (Ervin saw it the day before the sitting), 341. Check: the day; Ervin speaks of its submission "on the 23d day of August". Names: Robert Kennedy.'
     tags: [name:kennedy-robert-f]
+  - id: cal.1963-08-22.france
+    when: Aug. 22
+    date: '1963-08-22'
+    place: paris
+    thread: france
+    also: [economy]
+    c: 'De Gaulle to Pompidou, after their talks and the Council of the day before: the time has come to restore economic, financial and monetary stability; he will hold a Council on Aug. 30 with the finance, foreign, transport, industry, agriculture and labour ministers, the budget secretary, the Plan commissioner and the Bank of France''s governor, and asks for the drafts beforehand.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 362–63. Made public: [[w.gaulle-lettres-notes-et-carnets-1986]] (1986). Names: de Gaulle, Pompidou. Check: the place.'
+    tags: [name:de-gaulle-charles, name:pompidou-georges-j-r]
   - id: cal.1963-08-23.foreign-aid
     when: Aug. 23
     date: '1963-08-23'
@@ -4903,7 +5016,7 @@ entries:
     when: Aug. 23
     date: '1963-08-23'
     time: 1963-08-23T13:30Z
-    thread: africa
+    thread: nigeria
     also: [space]
     c: Kennedy talks with Balewa, Prime Minister of Nigeria, in Lagos, by telephone relayed through the Syncom satellite.
     n: 'Conversation With the Prime Minister of Nigeria by Means of the Syncom Communications Satellite, [1963 Pub. Papers 640](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=698) (Aug. 23, 1963). See [[cal.1962-07-10.space]]. Names: Balewa.'
@@ -5336,6 +5449,24 @@ entries:
     c: 'Sullivan gives Hoover, at his request, a seventy-page analysis of Communist exploitation of Negroes since 1919, finding that the party has made no significant inroads. Hoover: "This memo reminds me vividly of those I received when Castro took over Cuba. You contended then that Castro and his cohorts were not Communists ... Time alone proved you wrong. I for one can''t ignore the memos as having only an infinitesimal effect on the efforts to exploit the American Negro by Communists."'
     n: '[[w.report-of-the-department]], 115–116. Made public: [[w.report-of-the-department]] (1977). To check: FBI file HQ 100-106670 (King) (cited by [[w.report-of-the-department]], 115); FBI file HQ 100-3-116 (cited by [[w.report-of-the-department]], 116). Names: Sullivan, Hoover, Castro.'
     tags: [name:sullivan-william-c, name:hoover-j-edgar]
+  - id: cal.1963-08-23.france
+    when: Aug. 23
+    date: '1963-08-23'
+    place: paris
+    thread: france
+    also: [farm]
+    c: 'De Gaulle''s note on farm markets: there can be no policy of support and price stabilisation for raw materials, farm markets above all, without regulation of production and organisation of markets, for French farming as for the underdeveloped countries.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 363. Made public: [[w.gaulle-lettres-notes-et-carnets-1986]] (1986). Names: de Gaulle. Check: the place.'
+    tags: [name:de-gaulle-charles]
+  - id: cal.1963-08-23.west-germany
+    when: Aug. 23
+    date: '1963-08-23'
+    place: paris
+    thread: west-germany
+    also: [france, europe-and-the-alliance]
+    c: 'De Gaulle answers Adenauer''s letter of Aug. 14: his worries are well understood and he holds satisfactory his efforts to get the United States to clarify intentions; but the diplomacy between the Anglo-Saxons and Russia calls for vigilance, the vital interests of Germany, France and Europe being at risk. France marked its reserve on the test ban, evidently a first step, and will consult Bonn on the direct dealings the allies seek with the East; he will receive Adenauer after his holiday on Lake Como.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 363–64. Made public: [[w.gaulle-lettres-notes-et-carnets-1986]] (1986). Names: de Gaulle, Adenauer. Check: the place.'
+    tags: [name:de-gaulle-charles, name:adenauer-konrad]
   - id: cal.1963-08-24.vietnam
     when: Aug. 24
     date: '1963-08-24'
@@ -5740,6 +5871,15 @@ entries:
     c: Brioni. Khrushchev sails to Brioni and in the next three days talks with Tito, Ranković, Kardelj and Popović. The talks are officially said to have covered all aspects of the international situation, current questions of the international working-class movement and the promotion of Soviet–Yugoslav cooperation, and to have shown full mutual understanding and agreement.
     n: '[[w.keesings-contemporary-archives]], 19660 (item A). Names: Khrushchev, Tito, Ranković, Kardelj, Popović. Check: the days of the talks, "the next three days" in Keesing''s.'
     tags: [name:khrushchev-nikita-s, name:tito-josip-broz, name:rankovic-aleksandar, name:kardelj-edvard, name:popovic-koca, a:place:brioni]
+  - id: cal.1963-08-25.australia-new-zealand
+    when: Aug. 25
+    date: '1963-08-25'
+    place: paris
+    thread: australia-new-zealand
+    also: [france, testing, latin-america-chile, latin-america-peru]
+    c: 'De Gaulle to Pompidou and Couve de Murville on a campaign in New Zealand, Australia, Chile and Peru against France''s possible Polynesian tests: ambassadors to say sharply that their governments protested nowhere at the three powers'' tests, the recent ones at Johnston Island included, nor now at Kennedy''s keeping the sites ready; and to publish something.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 364–65. Made public: [[w.gaulle-lettres-notes-et-carnets-1986]] (1986). Names: de Gaulle, Pompidou, Couve de Murville, Kennedy. Check: the place.'
+    tags: [name:de-gaulle-charles, name:pompidou-georges-j-r, name:couve-de-murville-maurice, name:kennedy-john-f]
   - id: cal.1963-08-26.vietnam
     when: Aug. 26–28
     date: '1963-08-26'
@@ -5949,7 +6089,7 @@ entries:
     time: 1963-08-26T06:00Z
     place: peking
     thread: china-zhou-foreign
-    also: [china-foreign]
+    also: [china-foreign, belgium]
     c: 'Zhou Enlai receives the Belgian parliamentarian Scheyven (舍伊文): peaceful coexistence can be only between independent states;{1} a colony and a colonial power cannot, nor the ruled and the ruling class;{2} it should not be abused;{3} between unequals it cannot be; to beg it invites aggression and insult.{4} States of different systems can learn techniques from each other; Belgium has some China can learn; common ground is to coexist in politics, trade in economics, learn in technique.{5}'
     n: '[[w.zhou-enlai-nianpu-1949]], II, 575 (Aug. 26, 1963); [[w.zhou-enlai-waijiao-huodong]], 369 (Aug. 26, 1963; 下午2时, 中南海西花厅); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 296–297 (Aug. 26, 1963; Zhou receives the Belgian M.P. Scheyven (哈蒙·舍伊文) and says that states of different systems can live in peaceful coexistence on the five principles of respecting one another and living together in peace, not merely feasible but realizable; those who slander China as wanting war and expansion ignore the facts; peaceful coexistence is only between independent states, not between a colony and a colonial power nor a ruled class and a ruling class, nor between unequals; to beg for it invites aggression and insult). Continues 576. Made public: 1993. Check: the name in Roman letters. Names: Zhou Enlai.'
     src:
@@ -6010,6 +6150,23 @@ entries:
     thread: railroads
     c: H.J. Res. 565, to settle the rail dispute, is reported to the House.
     n: '[[w.cq-weekly-report]], Nov. 1, 1963, 1870.'
+  - id: cal.1963-08-26.europe-and-the-alliance
+    when: Aug. 26
+    date: '1963-08-26'
+    place: washington
+    thread: europe-and-the-alliance
+    also: [defense]
+    c: McNamara reports, on Kennedy's instructions, recommending an MLF mixed-manning demonstration in a US Navy ship.
+    n: '[FRUS 1964–68, XIII, doc. 4](https://history.state.gov/historicaldocuments/frus1964-68v13/d4) (Rusk, recalling). Made public: FRUS 1964–68, XIII (1995). To check: McNamara''s memorandum of Aug. 26, 1963 (cited by FRUS 1964–68, XIII, doc. 4). Names: McNamara, Kennedy. Check: the place, taken as the government''s capital.'
+    tags: [name:mcnamara-robert-s, name:kennedy-john-f]
+  - id: cal.1963-08-26.france
+    when: Aug. 26
+    date: '1963-08-26'
+    place: paris
+    thread: france
+    c: 'De Gaulle to Hettier de Boislambert, chancellor of the Order of the Liberation: a companion''s service cannot be erased by decree; one convicted of a degrading offence may be suspended until further order by the order''s council, with the grand master''s agreement, but not expelled, those convicted of subversion perhaps being amnestied later; the order is not like the Legion of Honour.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 365–66. Made public: [[w.gaulle-lettres-notes-et-carnets-1986]] (1986). Names: de Gaulle, Hettier de Boislambert. Check: the place.'
+    tags: [name:de-gaulle-charles, name:claude-hettier-de-boislambert]
   - id: cal.1963-08-27.railroads
     when: Aug. 27–28
     date: '1963-08-27'
@@ -6487,8 +6644,8 @@ entries:
     when: Aug. 28
     date: '1963-08-28'
     place: washington
-    thread: africa
-    also: [south-asia]
+    thread: portugal
+    also: [africa, pakistan]
     c: 'Ball leaves Washington for Lisbon and Rawalpindi: Salazar on Portugal''s African territories, Ayub Khan on American arms for India and Pakistan''s turn toward China. New Delhi dropped from the trip at Bowles''s objection. Quinn, lent by McNamara, with him.'
     n: '[[w.ball-past-has-another-pattern]], 276, 283, 372; [[w.ball-past-has-another-pattern]], 275 (Kennedy asks Ball for in-depth conversations with Salazar and Ayub Khan, "in the early fall of 1963"; the grievances of Portugal and Pakistan; not the day of leaving). Check: the day; Ball has it two days after Aug. 26. Check: Ball, 275, has Kennedy ask him for the talks with Salazar and Ayub "in the early fall of 1963"; Ball left Aug. 28. Names: Ball, Salazar, Ayub Khan, Bowles, Quinn, McNamara.'
     src:
@@ -6749,7 +6906,7 @@ entries:
     when: Aug. 28
     date: '1963-08-28'
     thread: overseas-chinese
-    also: [south-asia, china-foreign, china-shipping]
+    also: [china-foreign, china-shipping, india]
     c: '*Renmin ribao* 人民日报 prints an editorial on the Indian government''s treatment of Chinese in India. It says the aim is to block a peaceful settlement of the boundary question and to stir up an anti-Chinese mood; that China is right to go on sending ships to bring the victimized Chinese home; and that the Indian government has no ground to refuse.'
     n: '[[w.peking-review]], no. 36, 5 (the editorial of Aug. 28, quoted). To check: [[w.renmin-ribao]], Aug. 28, 1963 (the original). Check: the title.'
     tags: [polity:prc, polity:in, a:polity:in, a:polity:prc]
@@ -6761,6 +6918,23 @@ entries:
     c: Hồ Chí Minh issues a statement on South Vietnam, strongly protesting the criminal acts of the United States and the Ngô Đình Diệm clique against the Buddhists, students and people there.
     n: '[[w.peking-review]], no. 36, 6 (Mao''s statement: "has issued a statement"), 24 (the rally report: "statement of August 28"). To check: the statement itself. Names: Hồ Chí Minh, Ngô Đình Diệm. Check: whether the day is the day of issue or of publication.'
     tags: [polity:drv, polity:rvn, polity:us, name:ho-chi-minh, name:ngo-dinh-diem, a:polity:rvn, a:polity:us]
+  - id: cal.1963-08-28.latin-america-peru
+    when: Aug. 28
+    date: '1963-08-28'
+    thread: latin-america-peru
+    also: [foreign-aid]
+    c: Moscoso raises with Belaúnde the case of the International Petroleum Company.
+    n: '[FRUS 1964–68, XXXI, doc. 470](https://history.state.gov/historicaldocuments/frus1964-68v31/d470) (n.4; the telegram says Belaúnde asked Moscoso "last September" whether AID might help settle with IPC by helping it pay a $50 million bonus, which the US could not do). Made public: FRUS 1964–68, XXXI (2004). Names: Moscoso, Belaúnde. Check: the day: the note says Aug. 28, the telegram "last September"; the place.'
+    tags: [name:moscoso-teodoro, name:belaunde-terry-fernando]
+  - id: cal.1963-08-28.congo
+    when: Aug. 28
+    date: '1963-08-28'
+    place: paris
+    thread: congo
+    also: [france, africa]
+    c: 'De Gaulle''s note to the African and Malagasy secretariat: French soldiers must not stay on duty at Camp Youlou if President Youlou is mistreated, and the ambassador is to tell the provisional government so; their withdrawal date left to him, with close liaison between Rossard and General Kergaravat; whatever may shake the Congo, it is its fate and not France''s.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 366–67. Made public: [[w.gaulle-lettres-notes-et-carnets-1986]] (1986). Names: de Gaulle, Youlou, Rossard, Kergaravat. Check: the place.'
+    tags: [name:de-gaulle-charles, name:youlou]
   - id: cal.1963-08-29.testing
     when: Aug. 29
     date: '1963-08-29'
@@ -6816,7 +6990,8 @@ entries:
     when: Aug. 29
     date: '1963-08-29'
     place: lisbon
-    thread: africa
+    thread: portugal
+    also: [africa]
     c: 'Lisbon, at lunch. Ball with the Foreign Minister: the United States for a Portuguese presence in Africa; the difference over self-determination one of time, Portugal to think of "some practical time schedule such as outside figure 10 years." The Foreign Minister: African nationalism exploited by the Communists; Ben Bella''s threats empty.'
     n: '[FRUS 1961–63, XIII, doc. 356](https://history.state.gov/historicaldocuments/frus1961-63v13/d356). See [[cal.1963-08-28.africa]]. Names: Ball, Ben Bella.'
     src:
@@ -6906,15 +7081,16 @@ entries:
     date: '1963-08-29'
     thread: vietnam-diplomacy
     also: [france]
-    c: De Gaulle calls for South Vietnam neutralized, independent and unified, with an inclusive government.{1} Hanoi does not comment;{2} a North Vietnamese diplomat at Algiers tells a French one some leaders find it "positive."{3}
-    n: '[[w.asselin-hanois-road-to-the]], 156; [[w.selverstone-kennedy-withdrawal]], 146–47 (de Gaulle, Aug. 29, public: help for the Vietnamese to unify their country, "independence from exterior influences"; not the inclusive government). Check: Futrell dates de Gaulle''s offer of his good offices two days after Cambodia broke relations with South Vietnam (188). Check: Selverstone, 146, gives the day, Aug. 29 (citing Grose, [*New York Times*, Aug. 30, 1963](https://timesmachine.nytimes.com/timesmachine/1963/08/30/issue.html), at 1). To check: the British Embassy at Paris to the Foreign Office, Aug. 30, 1963; the French "Notes: Réactions dans le monde à la déclaration du Général de Gaulle," Sept. 18, 1963 (cited by [[w.asselin-hanois-road-to-the]], 156 nn.83–84); [[w.journoud-de-gaulle-et-le]], 117–31 (cited by [[w.asselin-hanois-road-to-the]], 156 n.82). Names: de Gaulle. Check: the day of de Gaulle''s statement and its words; Asselin gives no date.'
+    c: De Gaulle calls for South Vietnam neutralized, independent and unified, with an inclusive government.{1} Hanoi does not comment;{2} a North Vietnamese diplomat at Algiers tells a French one some leaders find it "positive."{3} He says France follows the grave events with attention and emotion, knows the worth of the Vietnamese people and the part it could play in Asia, at peace, united and free of outside influence, and would be ready for cordial cooperation.{4}
+    n: '[[w.asselin-hanois-road-to-the]], 156; [[w.selverstone-kennedy-withdrawal]], 146–47 (de Gaulle, Aug. 29, public: help for the Vietnamese to unify their country, "independence from exterior influences"; not the inclusive government); [[w.gaulle-lettres-notes-et-carnets-1986]], 367. Check: Futrell dates de Gaulle''s offer of his good offices two days after Cambodia broke relations with South Vietnam (188). Check: Selverstone, 146, gives the day, Aug. 29 (citing Grose, [*New York Times*, Aug. 30, 1963](https://timesmachine.nytimes.com/timesmachine/1963/08/30/issue.html), at 1). To check: the British Embassy at Paris to the Foreign Office, Aug. 30, 1963; the French "Notes: Réactions dans le monde à la déclaration du Général de Gaulle," Sept. 18, 1963 (cited by [[w.asselin-hanois-road-to-the]], 156 nn.83–84); [[w.journoud-de-gaulle-et-le]], 117–31 (cited by [[w.asselin-hanois-road-to-the]], 156 n.82). Names: de Gaulle. Check: the day of de Gaulle''s statement and its words; Asselin gives no date.'
     src:
-      c: 4a842b84
+      c: e473b8dd
       rows:
         - 'w.asselin-hanois-road-to-the 156: 1, 2, 3'
         - 'via x.1963-08-30.british-embassy-paris-to-fo: 1'
         - 'via x.1963-09-18.notes-reactions-declaration-de-gaulle: 2'
         - 'w.selverstone-kennedy-withdrawal 146–47: ?'
+        - 'w.gaulle-lettres-notes-et-carnets-1986 367: 1, 4'
     tags: [name:de-gaulle-charles, a:polity:rvn, a:place:hanoi, a:place:algiers]
   - id: cal.1963-08-29.china-leadership
     when: Aug. 29
@@ -7015,7 +7191,7 @@ entries:
     date: '1963-08-29'
     place: karachi
     thread: china-transport
-    also: [south-asia]
+    also: [pakistan]
     follows:
       - cal.1963-08-29.china-leadership
       - cal.1963-08-29.china-leadership-2
@@ -7074,7 +7250,7 @@ entries:
     date: '1963-08-29'
     place: conakry
     thread: china-foreign
-    also: [africa, soviet-union]
+    also: [soviet-union, guinea]
     c: 'The Chinese Embassy in Guinea to the Foreign Ministry: Touré objects that the USSR, as first to build socialism, must be the only source of Marxist-Leninist thought.'
     n: '[[w.friedman-shadow-cold-war]], 115. Made public: 2015. To check: PRC embassy Guinea to MFA, August 29, 1963, CFMA doc. 109-03342-03, 23 (cited by [[w.friedman-shadow-cold-war]], 115 n.59). Names: Touré.'
     src:
@@ -7120,7 +7296,7 @@ entries:
     date: '1963-08-29'
     place: karachi
     thread: china-transport
-    also: [south-asia]
+    also: [pakistan]
     follows:
       - cal.1963-08-29.china
     c: Ding Guoyu 丁国钰, China's ambassador to Pakistan, gives a reception at Karachi to mark the air transport agreement.
@@ -7159,7 +7335,8 @@ entries:
     when: Aug. 30–31
     date: '1963-08-30'
     place: lisbon
-    thread: africa
+    thread: portugal
+    also: [angola]
     c: 'Lisbon. Ball and Salazar, two days of talks, by Ball''s account.{1} Salazar: Portugal the poorest nation in Western Europe; to lose Angola and Mozambique would ruin it; no racial discrimination there; its peoples not ready, and the Congo the lesson. Ball for self-determination on a reasonable schedule. Ball to Kennedy by telegram: Portugal "ruled by a triumvirate consisting of Vasco da Gama, Prince Henry the Navigator, and Salazar."{2}'
     n: '[[w.ball-past-has-another-pattern]], 277–78; [[w.poole-joint-chiefs-of-staff]], 254 (Salazar unyielding on the colonies). Check: the days; Ball gives two days of talks before Pakistan. See [[cal.1963-08-28.africa]]. Names: Ball, Salazar, Kennedy.'
     src:
@@ -7171,7 +7348,7 @@ entries:
   - id: cal.1963-08-30.south-asia
     when: Aug. 30
     date: '1963-08-30'
-    thread: south-asia
+    thread: pakistan
     also: [china]
     c: 'Pakistan signs a civil air agreement with Communist China: landing rights in Pakistan, Dacca among them. In answer the United States holds up a promised $4.3 million loan for a new airport at Dacca.'
     n: '[[w.ball-past-has-another-pattern]], 283. Check: the agreement''s terms and the loan''s holding, not read elsewhere. See [[cal.1963-08-28.africa]].'
@@ -7594,6 +7771,15 @@ entries:
     c: General Pak (Park Chung Hee) retires from the Army in order to run for the Presidency.
     n: '[[w.keesings-contemporary-archives]], 19645 (Keesing''s spells the name "Pak"). See cal.1963-08-08.korea-leadership. Names: Park.'
     tags: [name:park-chung-hee]
+  - id: cal.1963-08-30.latin-america
+    when: Aug. 30
+    date: '1963-08-30'
+    place: washington
+    thread: latin-america-chile
+    follows:
+      - cal.1963-08-14.latin-america
+    c: The Special Group approves assistance to Chile's Christian Democratic Party a second time.
+    n: '[FRUS 1964–68, XXXI, doc. 245](https://history.state.gov/historicaldocuments/frus1964-68v31/d245) (¶3a). Made public: FRUS 1964–68, XXXI (2004). Check: the day: n.5 gives the minutes as Apr. 26 and Sept. 6, 1962, not Aug. 1963.'
   - id: cal.1963-08-31.vietnam
     when: Aug. 31
     date: '1963-08-31'
@@ -8026,7 +8212,8 @@ entries:
     when: Aug.
     date: 1963-08
     place: washington
-    thread: south-asia
+    thread: india
+    also: [pakistan]
     c: 'The Joint Chiefs on military aid to India: about $50 million for fiscal 1964, for quality, not more forces; roads, airfields, communications, radar; aid to Pakistan in balance; India no priority over "those countries now firmly committed." McNamara approves all but the last. ISA: 24 more F-104s for Pakistan over three years; the Chiefs concur, warning of a cycle of Indian and Pakistani demands.'
     n: '[[w.poole-joint-chiefs-of-staff]], 273. Names: McNamara. Check: the place.'
     src:
@@ -8438,3 +8625,26 @@ entries:
     c: Brazzaville. Opangault, despite his past opposition to Youlou, and Tchichelle are also detained at Camp Fulbert Youlou.
     n: '[[w.keesings-contemporary-archives]], 19659. See [[cal.1963-08-15.africa-4]]. Names: Opangault, Youlou, Tchichelle. Check: the day ("subsequently").'
     tags: [name:opangault, name:youlou, name:tchichelle]
+  - id: cal.1963-08.latin-america-peru
+    when: Aug.
+    date: 1963-08
+    place: lima
+    thread: latin-america-peru
+    also: [oil, foreign-aid]
+    c: Moscoso goes to Lima and discusses with Belaúnde announcing a large aid package to ease a settlement with the International Petroleum Company, negotiations then under way.
+    n: 'Mann to Johnson, Feb. 19, 1966, [FRUS 1964–68, XXXI, doc. 478](https://history.state.gov/historicaldocuments/frus1964-68v31/d478). Made public: FRUS 1964–68, XXXI (2004). Names: Moscoso, Belaúnde.'
+    tags: [name:moscoso-teodoro, name:belaunde-terry-fernando]
+  - id: cal.1963-08.latin-america
+    when: Aug.
+    date: 1963-08
+    thread: latin-america-brazil
+    c: Colonel Walters, Army attaché in Brazil, tells Burton that if Goulart moved toward dictatorship in violation of the constitution there would at least be shooting.
+    n: '[FRUS 1964–68, XXXI, doc. 181](https://history.state.gov/historicaldocuments/frus1964-68v31/d181). Made public: FRUS 1964–68, XXXI (2004). Names: Walters, Burton, Goulart.'
+    tags: [name:walters-vernon-a, name:burton-ralph-j, name:goulart-joao]
+  - id: cal.1963-08.cuba
+    when: Aug.–Sept.
+    date: 1963-08
+    thread: cuba
+    also: [soviet-union, intelligence]
+    c: Cuban exile groups in Florida fly air raids on Cuba, August and September, breaching the air defense but doing no real damage, the CIA not responsible; the only sharp Soviet reaction to any raid.
+    n: '[FRUS 1964–68, XXXII, doc. 226](https://history.state.gov/historicaldocuments/frus1964-68v32/d226). Dated by the paper''s account. Check: the days.'
