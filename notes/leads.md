@@ -3560,3 +3560,10 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - `cal.1960-04-01.guinea`: the day of the Guinean money reform and of the Community states' protest on coffee (no. 146, 391; "a month ago", "a few days ago").
 - `cal.1960-03-28.europe-and-the-alliance-france` and `-2` ("no meeting of minds in the first conversation" on Germany): the French record has no Germany talk on Mar. 23, so the first conversation on Germany is Mar. 24's.
 - `cal.1960-04-03.europe-and-the-alliance-france`: the day of the communiqué (the volume prints it dated Apr. 2, no. 146, 396; FRUS 1958-60, IX, doc. 122 n.3 gives Apr. 3).
+
+## de Gaulle, *Lettres, notes et carnets*, t. 9, the year 1961 (lnc-09-1961, Sonnet, merged Dec. 23, 2026; notes/book-checks/lnc-09-1961-sonnet.md)
+
+- The fourth French nuclear test (de Gaulle to Macmillan, May 1, `cal.1961-05-01.testing`): its date and a French record of it.
+- The Kurdish insurrection in Iraq (the chronology, 411; `cal.1961-06.iraq`): only the month; a day and a fuller record.
+- `cal.1961-04-26.africa-algeria-morocco-3`: Zeller's day of surrender (the introduction, 14, has him with Challe; the chronology, 410, names Challe alone).
+- `cal.1961-09-29.tunisia`: Paris (the volume, 12) or Bizerte (FRUS 1961-63, XXI, doc. 179 n.2) as the place of signature.
