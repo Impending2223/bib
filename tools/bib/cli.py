@@ -1321,6 +1321,7 @@ def main(argv=None):
     x.add_argument("what", choices=["setup", "merge", "drop"])
     x.add_argument("source")
     x.add_argument("--dir", help="where the trees go (default $BIB_READERS_DIR, or readers/ beside the repository)")
+    x.add_argument("--one", action="store_true", help="setup: one worktree, for one Sonnet reader")
     x.add_argument("--commit", default="HEAD", help="setup: the commit both trees start from")
     x.add_argument("--dry-run", action="store_true", help="merge: print the plan, write nothing")
     x.add_argument("--force", action="store_true", help="drop: even if not merged")
