@@ -590,6 +590,10 @@ CQ Weekly Report, 1968-06-07:
 - The "planning for peace" resolutions: 17 Senators at p. 1887, 19 in the summary at p. 1892.
 - cal.1963-10-22.program: the place of the Academy of Sciences address (Public Papers 1963).
 
+### CQ Weekly Report, Jan. 29, 1960 (Dec. 23, 2026; notes/book-checks/cq-weekly-report-cq-1960-01-29-*.md)
+- S. Rept. 1032 (Senate Permanent Investigations) and S. Rept. 1043 (Joint Economic Committee), 86th Cong.: named at CQ 158 and 172 (`cal.1960-01-26.economy-2`), not read.
+- The Senators' individual votes on S. 2436, CQ 176: not read from the page image (`cal.1960-01-25.congress` has the tally and CQ's names paired or announced).
+
 ### The building trades (Nov. 4, 2026; inbox/2026-11-04-building-trades.yaml)
 - The Cleveland Plan, 1966-67: the OFCC's pre-award manning requirements on federally assisted construction in Cleveland, and their suspension; the days not found. Upheld in the State courts after the span: *Weiner v. Cuyahoga Community College Dist.*, 19 Ohio St. 2d 35 (1969) (recalled; the page to check). Graham, *Civil Rights Era*; Sugrue, *Affirmative Action from Below*.
 - The common-situs bills after the hearings of June 1965: whether House Education and Labor reported one in the 89th or 90th Congress, and any floor action (the Daily Digest; CQ Almanac 1965-67).

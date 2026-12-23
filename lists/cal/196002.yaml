@@ -529,8 +529,24 @@ entries:
     date: '1960-02-01'
     place: washington
     thread: congress
-    c: 'Scheduled hearings in February, as listed: Feb. 1, the Economic Report (Joint Economic) and taxation of cooperatives (Ways and Means); Feb. 2, veterans'' life insurance funds (House Veterans'' Affairs) and TV channels (Senate Commerce); Feb. 2–5, the Vienna youth festival (House Un-American Activities); Feb. 8, payola (Legislative Oversight); Feb. 16, wiretapping (Senate Constitutional Rights); Feb. 25–26, railroad track motor cars (Senate Commerce).'
-    n: '[[w.cq-weekly-report]], Jan. 22, 1960, iii.'
+    c: 'Scheduled hearings in February, as listed: Feb. 1, the Economic Report (Joint Economic) and taxation of cooperatives (Ways and Means);{2} Feb. 2, veterans'' life insurance funds (House Veterans'' Affairs) and TV channels (Senate Commerce);{4} Feb. 2–5, the Vienna youth festival (House Un-American Activities);{6} Feb. 8, payola (Legislative Oversight);{8} Feb. 16, wiretapping (Senate Constitutional Rights);{10} Feb. 25–26, railroad track motor cars (Senate Commerce).{11} The cooperatives hearing runs Feb. 1–5.{12}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '3'
+      '5': '3'
+      '6': '5'
+      '7': '5'
+      '8': '7'
+      '9': '7'
+      '10': '9'
+      '11': '9'
+    n: '[[w.cq-weekly-report]], Jan. 22, 1960, iii. [[w.cq-weekly-report]], Jan. 29, 1960, iii.'
+    src:
+      c: 55ed5bcc
+      rows:
+        - 'w.cq-weekly-report Jan. 22, 1960, iii: 2, 4, 6, 8, 10, 11'
+        - 'w.cq-weekly-report Jan. 29, 1960, iii: 2, 4, 6, 8, 10, 11, 12'
   - id: cal.1960-02-02.states-and-cities
     when: Feb. 2
     date: '1960-02-02'
@@ -1660,13 +1676,14 @@ entries:
     date: '1960-02-03'
     place: san-salvador
     thread: latin-america
-    c: The governors of the Inter-American Development Bank are to meet at San Salvador, Treasury Secretary Anderson attending.{1} The meeting is listed for Feb. 3–10.{2}
-    n: '[[w.cq-weekly-report]], Jan. 15, 1960, iii. [[w.cq-weekly-report]], Jan. 22, 1960, iii. Names: Anderson. Check: that it took place as announced.'
+    c: The governors of the Inter-American Development Bank are to meet at San Salvador, Treasury Secretary Anderson attending.{1} The meeting is listed for Feb. 3–10.{2} The meeting runs to Feb. 10.{3}
+    n: '[[w.cq-weekly-report]], Jan. 15, 1960, iii. [[w.cq-weekly-report]], Jan. 22, 1960, iii. [[w.cq-weekly-report]], Jan. 29, 1960, iii. Names: Anderson. Check: that it took place as announced.'
     src:
-      c: c19618a4
+      c: a0c8413e
       rows:
         - 'w.cq-weekly-report Jan. 15, 1960, iii: 1'
         - 'w.cq-weekly-report Jan. 22, 1960, iii: 2'
+        - 'w.cq-weekly-report Jan. 29, 1960, iii: 3'
     tags: [name:anderson-robert-b]
   - id: cal.1960-02-04.school-aid
     when: Feb. 4
@@ -2788,9 +2805,22 @@ entries:
     date: '1960-02-05'
     place: swarthmore
     thread: democratic-party
-    c: A Pennsylvania Democratic leadership conference is to meet at Swarthmore, Pa.
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, ii. Check: that it took place as announced.'
+    c: A Pennsylvania Democratic leadership conference is to meet at Swarthmore, Pa.{1} It runs Feb. 5–7.{2}
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, ii. [[w.cq-weekly-report]], Jan. 29, 1960, iii. Check: that it took place as announced.'
+    src:
+      c: fc670a25
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, ii: 1'
+        - 'w.cq-weekly-report Jan. 29, 1960, iii: 2'
     tags: [state:pa]
+  - id: cal.1960-02-05.democratic-party-2
+    when: Feb. 5–7
+    date: '1960-02-05'
+    place: albuquerque
+    thread: democratic-party
+    c: Western Democratic leaders are to confer at the Western Skies Hotel, Albuquerque, Feb. 5–7.
+    n: '[[w.cq-weekly-report]], Jan. 29, 1960, iii. Check: that it took place as scheduled.'
+    tags: [state:nm]
   - id: cal.1960-02-06.vietnam-hanoi
     when: Feb. 6
     date: '1960-02-06'
@@ -5138,6 +5168,13 @@ entries:
     also: [intelligence, press-and-broadcasting]
     c: Officials confirm, the *New York Times* reports, that the Air Force has taken exception to the estimates of the National Intelligence Board, crediting the Russians with a greater advantage than the estimates put to Congress.
     n: '[[w.jackson-allen-welsh-dulles-vol-5]], 108–109. To check: [*New York Times*, Feb. 11, 1960](https://timesmachine.nytimes.com/timesmachine/1960/02/11/issue.html), 1 (cited by [[w.jackson-allen-welsh-dulles-vol-5]], 109 n.138). Check: the report''s "National Intelligence Board", which Jackson marks [sic].'
+  - id: cal.1960-02-11.foreign-aid-2
+    when: Feb. 11
+    date: '1960-02-11'
+    thread: foreign-aid
+    also: [congress]
+    c: Senate Foreign Relations is to hear testimony on economic problems and foreign policy.
+    n: '[[w.cq-weekly-report]], Jan. 29, 1960, iii. Check: that it took place as scheduled.'
   - id: cal.1960-02-12.sit-ins
     when: Feb. 12
     date: '1960-02-12'
@@ -6719,6 +6756,13 @@ entries:
     c: Manuel Prado, president of Peru, pays an official visit to France and talks with de Gaulle.
     n: '[[w.gaulle-lettres-notes-et-carnets]], 308, 473. Made public: [[w.gaulle-lettres-notes-et-carnets]] (1985). Names: de Gaulle, Prado.'
     tags: [name:de-gaulle-charles, name:prado-y-ugarteche-manuel]
+  - id: cal.1960-02-15.transportation
+    when: Feb. 15–17, 23
+    date: '1960-02-15'
+    thread: transportation
+    also: [congress]
+    c: The Senate Commerce merchant marine subcommittee is to hold hearings on water freight, Feb. 15–17 and 23.
+    n: '[[w.cq-weekly-report]], Jan. 29, 1960, iii. Check: that it took place as scheduled.'
   - id: cal.1960-02-16.foreign-aid
     when: Feb. 16–18
     date: '1960-02-16'
@@ -6898,18 +6942,19 @@ entries:
     place: washington
     thread: congress
     also: [european-community]
-    c: The Joint Committee on Atomic Energy opens its hearings on the development, growth and state of the atomic energy industry, under section 202 of the Atomic Energy Act.{2} McCone, AEC Chairman, testifies with his associates. The hearings are to continue the next day with more from McCone.{3}
+    c: The Joint Committee on Atomic Energy opens its hearings on the development, growth and state of the atomic energy industry, under section 202 of the Atomic Energy Act.{2} McCone, AEC Chairman, testifies with his associates. The hearings are to continue the next day with more from McCone.{3} CQ's list of Jan. 29 gives sittings Feb. 16–19 and 23–25.{4}
     cut_from:
       '2': '1'
       '3': '1'
-    n: 'Joint Committee on Atomic Energy, [Daily Digest, D70](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=68). [FRUS 1958–60, VII, pt. 1, doc. 104](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d104) (the hearings on the AEC''s program, "tomorrow, February 16"). [[w.cq-weekly-report]], Jan. 15, 1960, iii. [[w.cq-weekly-report]], Jan. 22, 1960, iii. See [[cal.1960-02-15.european-community]]. Names: McCone.'
+    n: 'Joint Committee on Atomic Energy, [Daily Digest, D70](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=68). [FRUS 1958–60, VII, pt. 1, doc. 104](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d104) (the hearings on the AEC''s program, "tomorrow, February 16"). [[w.cq-weekly-report]], Jan. 15, 1960, iii. [[w.cq-weekly-report]], Jan. 22, 1960, iii. [[w.cq-weekly-report]], Jan. 29, 1960, iii. See [[cal.1960-02-15.european-community]]. Names: McCone.'
     src:
-      c: 36373d5a
+      c: fb347a46
       rows:
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=68: 2, 3'
         - 'https://history.state.gov/historicaldocuments/frus1958-60v07p1/d104: 2, 3'
         - 'w.cq-weekly-report Jan. 15, 1960, iii: 2'
         - 'w.cq-weekly-report Jan. 22, 1960, iii: date'
+        - 'w.cq-weekly-report Jan. 29, 1960, iii: 2, 4'
     tags: [name:mccone-john-a]
   - id: cal.1960-02-16.foreign-aid-2
     when: Feb. 16
@@ -7207,6 +7252,13 @@ entries:
     thread: consumers
     c: The U.S. Chamber of Commerce's fourth "aircade for Congressional action" is to begin at Tampa and visit eleven other cities over two weeks, to show businessmen how to influence legislation.
     n: '[[w.cq-weekly-report]], Jan. 22, 1960, 114. Check: that it took place as announced; CQ gives no day of the announcement.'
+  - id: cal.1960-02-16.welfare
+    when: Feb. 16
+    date: '1960-02-16'
+    thread: welfare
+    also: [congress]
+    c: The House Veterans' Affairs Committee is to hold a hearing on veterans' education benefits.
+    n: '[[w.cq-weekly-report]], Jan. 29, 1960, iii. Check: that it took place as scheduled.'
   - id: cal.1960-02-17.king
     when: Feb. 17
     date: '1960-02-17'
@@ -8098,8 +8150,13 @@ entries:
     date: '1960-02-17'
     place: washington
     thread: desegregation-schools
-    c: A conference on school integration is to be held in Washington by what CQ calls the National Organization of Women.
-    n: '[[w.cq-weekly-report]], Jan. 22, 1960, iii. Check: the name of the body as CQ gives it.'
+    c: A conference on school integration is to be held in Washington by what CQ calls the National Organization of Women.{1} It runs Feb. 17–19.{2}
+    n: '[[w.cq-weekly-report]], Jan. 22, 1960, iii. [[w.cq-weekly-report]], Jan. 29, 1960, iii. Check: the name of the body as CQ gives it.'
+    src:
+      c: 35f5d9bb
+      rows:
+        - 'w.cq-weekly-report Jan. 22, 1960, iii: 1'
+        - 'w.cq-weekly-report Jan. 29, 1960, iii: 2'
   - id: cal.1960-02-18.cuba
     when: Feb. 18
     date: '1960-02-18'
@@ -10262,7 +10319,7 @@ entries:
     place: washington
     thread: latin-america-trip
     c: Eisenhower leaves Washington, with Herter and Rubottom among others, for Puerto Rico, Brazil, Argentina, Chile, Uruguay and Surinam; he is back Mar. 7.
-    n: '[FRUS 1958–60, V, doc. 76](https://history.state.gov/historicaldocuments/frus1958-60v05/d76) (editorial note: the party left Washington Feb. 22: Eisenhower, Herter, the six public members of the National Advisory Committee for Inter-American Affairs, Cutler and staff); [FRUS 1958–60, VI, doc. 460](https://history.state.gov/historicaldocuments/frus1958-60v06/d460) n.5 (Rubottom to Herter, Feb. 20). See [[cal.1960-02-17.latin-america-4]]. Names: Eisenhower, Herter, Rubottom. Check: the hour.'
+    n: '[FRUS 1958–60, V, doc. 76](https://history.state.gov/historicaldocuments/frus1958-60v05/d76) (editorial note: the party left Washington Feb. 22: Eisenhower, Herter, the six public members of the National Advisory Committee for Inter-American Affairs, Cutler and staff); [FRUS 1958–60, VI, doc. 460](https://history.state.gov/historicaldocuments/frus1958-60v06/d460) n.5 (Rubottom to Herter, Feb. 20). Check: CQ''s list of coming events (Jan. 29, 1960, iii) gives the tour as Feb. 23–Mar. 3. See [[cal.1960-02-17.latin-america-4]]. Names: Eisenhower, Herter, Rubottom. Check: the hour.'
     tags: [name:eisenhower-dwight-d, name:herter-christian-a, name:rubottom-roy-r-jr, ok:fields-time, a:place:washington, a:place:puerto-rico, a:polity:br, a:polity:ar, a:polity:cl, a:polity:uy]
   - id: cal.1960-02-22.vietnam
     when: Feb. 22
@@ -10382,8 +10439,13 @@ entries:
     date: '1960-02-22'
     place: st-louis
     thread: farm
-    c: The National Rural Electric Cooperative Association is to hold its annual meeting at St. Louis.
-    n: '[[w.cq-weekly-report]], Jan. 22, 1960, iii.'
+    c: The National Rural Electric Cooperative Association is to hold its annual meeting at St. Louis.{1} It runs Feb. 22–25.{2}
+    n: '[[w.cq-weekly-report]], Jan. 22, 1960, iii. [[w.cq-weekly-report]], Jan. 29, 1960, iii.'
+    src:
+      c: a1056bdb
+      rows:
+        - 'w.cq-weekly-report Jan. 22, 1960, iii: 1'
+        - 'w.cq-weekly-report Jan. 29, 1960, iii: 2'
   - id: cal.1960-02-23.latin-america
     when: Feb. 23–26
     date: '1960-02-23'
