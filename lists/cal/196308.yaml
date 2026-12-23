@@ -698,10 +698,10 @@ entries:
     date: '1963-08-05'
     place: moscow
     thread: testing
-    c: 'Treaty, [14 U.S.T. 1313](https://tile.loc.gov/storage-services/service/ll/lltreaties//lltreaties-14-2/lltreaties-14-2.pdf#page=57), [480 U.N.T.S. 43](https://treaties.un.org/doc/Publication/UNTS/Volume%20480/volume-480-I-6964-English.pdf), signed in Moscow by Rusk, Gromyko, and Home: no tests in the atmosphere, in outer space, or under water.{1} U Thant and a Senate delegation present.{2}'
-    n: 'Treaty (K–J Cong. II.J.2). [FRUS 1961–63, V, doc. 344](https://history.state.gov/historicaldocuments/frus1961-63v05/d344); [FRUS 1961–63, VII, doc. 359](https://history.state.gov/historicaldocuments/frus1961-63v07/d359). [[w.humphrey-education-of-a-public-1976]], 253 (the Senate delegation: Fulbright, Sparkman, Saltonstall, Aiken, Humphrey; Stevenson); [[w.solberg-hubert-humphrey]], 218 (the delegation to Moscow made bipartisan at Humphrey''s suggestion); [[w.rusk-as-i-saw-it-1990]], 257 (the signing); [[w.dobrynin-in-confidence]], 108 (signed at Moscow; Rusk present); [[w.sorensen-kennedy]], 737 & n.2 (a bipartisan group of Senators with Rusk; Dirksen and Hickenlooper refused to go; Stevenson excluded); [[w.reeves-president-kennedy]], 552 (Rusk leading the delegation, with senators of both parties and Stevenson; U Thant not named); [[w.friedman-shadow-cold-war]], 103 (signed Aug. 5, 1963, as the split erupts in public; a centerpiece of Chinese propaganda for years). See [[cal.1963-06-10.testing]]. Names: Rusk, Gromyko, Douglas-Home, U Thant.'
+    c: 'Treaty, [14 U.S.T. 1313](https://tile.loc.gov/storage-services/service/ll/lltreaties//lltreaties-14-2/lltreaties-14-2.pdf#page=57), [480 U.N.T.S. 43](https://treaties.un.org/doc/Publication/UNTS/Volume%20480/volume-480-I-6964-English.pdf), signed in Moscow by Rusk, Gromyko, and Home: no tests in the atmosphere, in outer space, or under water.{1} U Thant and a Senate delegation present.{2} France would not adhere to the treaty.{3}'
+    n: 'Treaty (K–J Cong. II.J.2). [FRUS 1961–63, V, doc. 344](https://history.state.gov/historicaldocuments/frus1961-63v05/d344); [FRUS 1961–63, VII, doc. 359](https://history.state.gov/historicaldocuments/frus1961-63v07/d359). [[w.humphrey-education-of-a-public-1976]], 253 (the Senate delegation: Fulbright, Sparkman, Saltonstall, Aiken, Humphrey; Stevenson); [[w.solberg-hubert-humphrey]], 218 (the delegation to Moscow made bipartisan at Humphrey''s suggestion); [[w.rusk-as-i-saw-it-1990]], 257 (the signing); [[w.dobrynin-in-confidence]], 108 (signed at Moscow; Rusk present); [[w.sorensen-kennedy]], 737 & n.2 (a bipartisan group of Senators with Rusk; Dirksen and Hickenlooper refused to go; Stevenson excluded); [[w.reeves-president-kennedy]], 552 (Rusk leading the delegation, with senators of both parties and Stevenson; U Thant not named); [[w.friedman-shadow-cold-war]], 103 (signed Aug. 5, 1963, as the split erupts in public; a centerpiece of Chinese propaganda for years); [[w.gaulle-discours-et-messages-vol]], xx, 113 n.1; [[w.gaulle-discours-et-messages-vol]], xx. Check: the volume''s chronology dates the signing Aug. 4. See [[cal.1963-06-10.testing]]. Names: Rusk, Gromyko, Douglas-Home, U Thant.'
     src:
-      c: 31ad555d
+      c: e2f833e1
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d344: 1, 2'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v07/d359: 1, 2'
@@ -715,6 +715,8 @@ entries:
         - 'w.sorensen-kennedy 737 & n.2: 2'
         - 'w.reeves-president-kennedy 552: 1, 2'
         - 'w.friedman-shadow-cold-war 103: ?'
+        - 'w.gaulle-discours-et-messages-vol xx, 113 n.1: 1, 2'
+        - 'w.gaulle-discours-et-messages-vol xx: 3'
     tags: [name:rusk-dean, name:gromyko-andrei, name:u-thant, name:douglas-home-alec, a:place:moscow]
     time_range:
       - 1963-08-05T06:00Z
@@ -722,6 +724,12 @@ entries:
     time_band: workday daytime
     time_zone: Europe/Moscow
     range_basis: kind
+    variants:
+      - field: date
+        value: '1963-08-04'
+        witness: w.gaulle-discours-et-messages-vol
+        reads: '4 Août : Signature à Moscou'
+        at: xx
   - id: cal.1963-08-05.king
     when: Aug. 5
     date: '1963-08-05'
