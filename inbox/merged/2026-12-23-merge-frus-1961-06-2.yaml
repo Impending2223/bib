@@ -1,0 +1,103 @@
+patch: merge-frus-1961-06-2
+by: Claude (merger, frus-1961-06-2), 2026-12-23
+ops:
+- edit:
+    id: cal.1961-06-23.berlin-and-vienna
+    base: aebd49e4
+    set:
+      c: The White House approves Akalovsky's memoranda of the Vienna conversations, that of the June 4 lunch talk among them.
+      n: '[FRUS 1961–63, V, doc. 87](https://history.state.gov/historicaldocuments/frus1961-63v05/d87) (n.0; likewise docs. 84 n.0, 85 n.0); [FRUS 1961–63, V, doc. 88](https://history.state.gov/historicaldocuments/frus1961-63v05/d88)
+        (n.0; the lunch talk). Made public: FRUS 1961–63, V (1998). Names: Akalovsky.'
+    kind: expand
+- edit:
+    id: cal.1961-06-05.berlin-and-vienna
+    base: cfaa9113
+    kind: expand
+    set:
+      c: London. Macmillan; Kennedy stops to brief him on Vienna.{1} Kennedy explains the Soviet view on Berlin and gives him a full account of his talks with de Gaulle on Europe's future; at a second meeting
+        they discuss how to proceed on Berlin.{2}
+      n: 'Joint Statement Following Discussion With Prime Minister Macmillan, [1961 Pub. Papers 441](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=499); [FRUS 1961–63, XIV,
+        doc. 34](https://history.state.gov/historicaldocuments/frus1961-63v14/d34); [FRUS 1961–63, V, doc. 82](https://history.state.gov/historicaldocuments/frus1961-63v05/d82) (editorial note; the briefing);
+        [FRUS 1961–63, V, doc. 90](https://history.state.gov/historicaldocuments/frus1961-63v05/d90) (editorial note) (Kennedy with Macmillan). [[w.schlesinger-thousand-days-1965]], 374–76; [[w.sorensen-kennedy]],
+        550 (a report to Macmillan, a christening, dinner with the Queen); [[w.reeves-president-kennedy]], 174 (Admiralty House; the talk upstairs after the formal meeting; Macmillan on Khrushchev). To
+        check: [[w.macmillan-at-the-end-of]]; [[w.macmillan-diaries]]. Names: Macmillan, Kennedy, de Gaulle.'
+- edit:
+    id: cal.1961-06-04.berlin-and-vienna-5
+    base: 7bada7f0
+    set:
+      n: '[FRUS 1961–63, V, doc. 82](https://history.state.gov/historicaldocuments/frus1961-63v05/d82) (editorial note). Made public: FRUS 1961–63, V (1998). See [[cal.1961-06-05.berlin-and-vienna]]. Names:
+        Rusk, Kohler, de Gaulle, Adenauer. [FRUS 1961–63, V, doc. 90](https://history.state.gov/historicaldocuments/frus1961-63v05/d90) dates the briefings June 5.'
+    settles:
+    - 'Check: the days of the briefings.'
+- follows:
+    id: cal.1961-06-05.berlin-and-vienna-3
+    add:
+    - cal.1961-06-04.berlin-and-vienna-5
+- follows:
+    id: cal.1961-06-05.berlin-and-vienna-5
+    add:
+    - cal.1961-06-04.berlin-and-vienna-5
+- edit:
+    id: cal.1961-06-04.testing-7
+    base: d55dd78a
+    set:
+      part_of: cal.1961-06-04.berlin-and-vienna-7
+      follows:
+      - cal.1961-06-04.testing-4
+- edit:
+    id: cal.1961-06-04.latin-america-dominican-republic
+    base: e96b2467
+    set:
+      tags:
+      - name:balaguer-joaquin-videla
+      - name:dearborn-henry-v
+      - name:herrera-baez-porfirio
+      - name:luis-mercado
+      - name:ramfis
+      - ok:fields-place
+- edit:
+    id: cal.1961-06-04.latin-america-dominican-republic-3
+    base: 9e774c7b
+    set:
+      tags:
+      - name:dearborn-henry-v
+      - name:balaguer-joaquin-videla
+      - name:ramfis
+      - name:castro-fidel
+      - ok:fields-place
+- primary:
+    id: cal.1961-06-03.testing
+    text: '[FRUS 1961–63, VII, doc. 30](https://history.state.gov/historicaldocuments/frus1961-63v07/d30) (Rusk to the Department; the Washington talks, control, the Geneva test talks)'
+- primary:
+    id: cal.1961-06-03.testing-2
+    text: '[FRUS 1961–63, VII, doc. 30](https://history.state.gov/historicaldocuments/frus1961-63v07/d30) (Rusk to the Department; partial measures, secrecy, the two roads)'
+- primary:
+    id: cal.1961-06-03.testing-3
+    text: '[FRUS 1961–63, VII, doc. 30](https://history.state.gov/historicaldocuments/frus1961-63v07/d30) (Rusk to the Department; Adenauer, the conferences since the 1920s, the troika third, three inspections)'
+- primary:
+    id: cal.1961-06-03.testing-4
+    text: '[FRUS 1961–63, VII, doc. 30](https://history.state.gov/historicaldocuments/frus1961-63v07/d30) (Rusk to the Department; the troika block, Roosevelt’s veto, the Congo, the majority)'
+- primary:
+    id: cal.1961-06-03.testing-5
+    text: '[FRUS 1961–63, VII, doc. 30](https://history.state.gov/historicaldocuments/frus1961-63v07/d30) (Rusk to the Department; the Council, arbitration, Thompson’s revolvers, the stages)'
+- primary:
+    id: cal.1961-06-03.testing-6
+    text: '[FRUS 1961–63, VII, doc. 30](https://history.state.gov/historicaldocuments/frus1961-63v07/d30) (Rusk to the Department; the question whether the Soviets are testing)'
+- primary:
+    id: cal.1961-06-03.testing-7
+    text: '[FRUS 1961–63, VII, doc. 30](https://history.state.gov/historicaldocuments/frus1961-63v07/d30) (Rusk to the Department; Soviet resumption if the U.S. resumes)'
+- primary:
+    id: cal.1961-06-04.testing
+    text: '[FRUS 1961–63, VII, doc. 31](https://history.state.gov/historicaldocuments/frus1961-63v07/d31) (memorandum; excerpt)'
+- primary:
+    id: cal.1961-06-04.testing-2
+    text: '[FRUS 1961–63, VII, doc. 31](https://history.state.gov/historicaldocuments/frus1961-63v07/d31) (memorandum; excerpt)'
+- primary:
+    id: cal.1961-06-04.testing-3
+    text: '[FRUS 1961–63, VII, doc. 31](https://history.state.gov/historicaldocuments/frus1961-63v07/d31) (memorandum; excerpt)'
+- primary:
+    id: cal.1961-06-04.testing-4
+    text: '[FRUS 1961–63, VII, doc. 31](https://history.state.gov/historicaldocuments/frus1961-63v07/d31) (memorandum; excerpt)'
+- primary:
+    id: cal.1961-06-04.testing-5
+    text: '[FRUS 1961–63, VII, doc. 31](https://history.state.gov/historicaldocuments/frus1961-63v07/d31) (memorandum; excerpt)'

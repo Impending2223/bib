@@ -3847,3 +3847,13 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 ### Days
 - Feb. 21, 4: the day the Montevideo Treaty was signed: the treaty's text.
 - Feb. 20, 2: the day of the U.S. steel mission's arrival at Delhi: the Indian Express, Feb. 3.
+
+## FRUS, June 4-7, 1961 (patch `2026-12-22-frus-1961-06-2-sonnet`; merger's copy, Dec. 23, 2026)
+
+- Records: Declassified Documents, 1986, 2256, to see what it printed of the June 6 memorandum (cal.1961-06-06.congress).
+- Deptel 1304, the message Wailes gave the Shah (XVII, doc. 61): its own day and terms (cal.1961-06-06.iran).
+- XVII, doc. 58, NEA's memorandum on Nasser that Rostow answers (cal.1961-06-06.egypt-2).
+- XXII, doc. 230, for what the NSC took of Johnson's Korea suggestions (cal.1961-06-06.korea).
+- cal.1961-06-05.korea: McConaughy's forecast that Park Chung-hee would replace Chang Do-young; the calendar's July entries have the act.
+- I, doc. 66: the text's "[not?]" leaves McGarr's sentence on British and American experience unsure (cal.1961-06-07.vietnam). Check the Lemnitzer Papers.
+- V, doc. 91 has Dirksen ask whether "the Germans" are all out of Austria, perhaps for "the Russians" (cal.1961-06-06.berlin-and-vienna-10).
