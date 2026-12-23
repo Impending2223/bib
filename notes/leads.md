@@ -2793,3 +2793,20 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - The "Organisation des États" condemnation of Cuba the chronology dates July 28 (p. 478): which body and resolution.
 - The Abwehr documents, the Delouvrier note of July 27, Debré's letter of Nov. 25 and Boislambert's of Aug. 4: witnesses registered, not read.
 - The dossier behind de Gaulle's note to Tricot on a child named "de Gaulle" (p. 394 n.1): not in the copies read; `cal.1960-09.france-2`.
+
+## FRUS of Sept. 5-7, 1961 (frus-1961-09-2, both readers, merged Dec. 23, 2026)
+
+### National
+- Rusk's call to the President after his 2:20 p.m. talk with Bundy, Sept. 5: no record found (FRUS 1961-63, VII, doc. 67 n.1); `cal.1961-09-05.testing-8`.
+- The threads of NSAM 91 and of Rusk's memorandum on *Foreign Relations*: filed under White House; a thread for government records would suit them (`cal.1961-09-06.white-house`, `cal.1961-02-23.white-house-2`).
+- NIE 11-8-61 (day not given; FRUS 1961-63, VII-IX supp., doc. 240): not read; `cal.1961-09-06.defense-soviet-forces-2`.
+
+### Foreign
+- Chiang's letter of Aug. 26 in its own words (XXII, doc. 59 n.2; the Supplement); `cal.1961-08-26.taiwan`.
+- Macmillan's letters of Aug. 28 and Sept. 5 and his statement of Aug. 26 or 27 (VII, doc. 68).
+- The White House memorandum of Aug. 7, Meyer's letter of Aug. 11 and Holmes's reply of Aug. 27 (XVII, docs. 94, 97, 102), only recalled in `cal.1961-09-07.middle-east-3`.
+- The statement of Sept. 8 on Philippine war damages (1961 Pub. Papers 833) and the U.S. note of Sept. 8 on the air corridors (*Documents on Germany, 1944-1985*, 789-93): not read.
+- *Documents on Disarmament, 1961*, 355-91: the statement of Sept. 5, Khrushchev's interview and statement, the Belgrade communiqué.
+- The instruction Thompson carried out on Sept. 7 (Deptel 660, XIV, doc. 138): `cal.1961-09-07.berlin-and-vienna-3`.
+- The Soviet ambassador at Belgrade, not named (XXIV, doc. 175 n.2); `cal.1961-09-06.laos`.
+- Untold, for the audit: Gavin's warning to Couve that Moscow may charge the French would test for the U.S., Couve's answer, and Couve's assurance that the views would go to de Gaulle (VII-IX supp., doc. 49; `cal.1961-09-05.testing-4`).
