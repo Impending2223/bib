@@ -90,9 +90,23 @@ STYLE
     calendar entry the patch adds or edits, as the dry run leaves it, against its line before; a number the line did
     not hold is an error, [doc-number] (`./bib check` warns of the numbers already in). The tag ok:doc-number on the
     entry allows one.
+20. The source of a *Cankao xiaoxi* item (C25; claims.py, STYLE 11): a cite of it among the note's sources that names
+    no agency, paper or station in parentheses, after the page or after the item's title, is a warning,
+    [cankao-source], where the patch brings the cite (an item the note did not hold as it stood). The cite is one item of the note,
+    up to its semicolon or full stop. Not looked at: a cite behind "To check:" or in a "Check:", one named inside a
+    parenthesis, one "cited by" another work. `./bib check` does not hold it: the older cites are not being filled
+    in. The tag ok:cankao-source silences an entry.
+21. Words that name their own source (C27): a unit of the line the patch adds or changes that names the author or the
+    title of a work the claim map cites for that unit is a warning, [names-source], unless the entry holds the
+    person's `name:` tag. An author is found by the whole name or, where the card gives it surname last, by the
+    surname standing alone (not "White" in "White House"); a name in its own order (Vietnamese, or with characters)
+    only whole; a corporate author not at all. A title is its main title, in italics or quotation
+    marks as a line prints one (a life of him is no title where the line has "Robert Kennedy"). A name the line held before as often is not the patch's. The tag ok:names-source silences an entry (a
+    paper that is itself what the line tells of).
 """
 import collections
 import os
+import re
 
 from . import store
 
@@ -262,6 +276,7 @@ def check(series, path, legacy=False, tags=None):
     kbefore = person_keys(series) if people_ops(ops, lst) else None   # held where the patch may change it (Part III)
     ubefore = untagged_before(series, ops, lst)          # STYLE 14: the edited entries as they stood
     pbefore = place_tags(series, touched, lst)           # STYLE 15: the place tags and their findings, before
+    sbefore = {eid: (series.get(eid)[2].get("c"), series.get(eid)[2].get("n")) for eid in touched if series.get(eid)}   # 20, 21
     mpbefore = {eid for eid in touched if series.get(eid) and claims.public_untied(series.get(eid)[2])}   # STYLE 17
     rep = merge.Report()
     merge.apply_patch(series, d, name, rep, dry=True)
@@ -296,6 +311,11 @@ def check(series, path, legacy=False, tags=None):
                 errors.append(f"{eid}: {msg} [{docnumber.RULE}]")
     errors += name_tag_errors(series, lst, nbefore, kbefore)  # STYLE 13
     warnings += untagged_warnings(series, ops, lst, ubefore)  # STYLE 14
+    for eid in touched:                                   # STYLE 20, 21
+        hit = series.get(eid)
+        if hit and lst is not None and hit[0] is lst and not str(eid).startswith(f"{lst.key}.thread."):
+            old_c, old_n = sbefore.get(eid, (None, None))
+            warnings += [f"{eid}: {m}" for m in cankao_sources(hit[2], old_n) + names_source(series, hit[2], old_c)]
     pw, pn = place_tag_lines(series, touched, lst, pbefore)   # STYLE 15
     warnings += pw
     if tags is not None:
@@ -312,6 +332,108 @@ def check(series, path, legacy=False, tags=None):
     errors.extend(fe)
     warnings.extend(fw)
     return errors, warnings
+
+
+CANKAO = re.compile(r"\[\[w\.cankao-xiaoxi(?:\|[^\]]*)?\]\]|\bCankao xiaoxi\b")
+
+
+def cankao_sources(e, old_n=None):
+    """STYLE 20: the entry's *Cankao xiaoxi* cites that name no source and that the note old_n did not hold."""
+    from . import claims
+    if "ok:cankao-source" in store.as_list(e.get("tags")):
+        return []
+    had = set(claims.note_parts(old_n)[0])
+    return [f"a *Cankao xiaoxi* cite names no source: {it if len(it) <= 160 else '... ' + it[-150:]!r}: after the page, "
+            "in parentheses of its own, give the agency, paper (in italics) or station the item was taken from, "
+            "\"(AFP)\", or \"(source not given)\"; what the cite is limited to follows in another (C25) [cankao-source]"
+            for it in claims.note_parts(e.get("n"))[0]
+            if it not in had and CANKAO.search(it) and claims.digest(it) and not claims.source_of(it)
+            and "cited by " not in it]
+
+
+# a corporate author the works' own test (works.ORG) takes for a person ("Military Assistance Command")
+_CORPORATE = re.compile(r"\b(?:Command|Staff|Staffs|Party|Corps|Army|Navy|Government|Ministry|State|House|Senate|Congress|"
+                        r"Group|Embassy|Company|News|Post|Times)\b")
+_BEFORE = re.compile(r"(\S+) $")
+
+
+def _named(text, spec):
+    """How often a line names an author or a title (_own_names)."""
+    whole, sur, first = spec
+    n = len(whole.findall(text))
+    if sur:
+        text = whole.sub("", text)
+        for m in re.finditer(rf"(?<![\w’'-]){re.escape(sur)}(?![\w-])(?! [A-Z])", text):
+            b = _BEFORE.search(text[:m.start()])   # part of a longer name ("Justice White")?
+            w = b.group(1).lstrip("(\"'*“") if b else ""
+            if w[:1].isupper() and w[-1:] not in ";:,!?" and not re.search(r"[a-z]\.$", w) \
+                    and w not in (first, "By", "As", "In", "To", "For", "But", "And", "So"):
+                continue
+            n += 1
+    return n
+
+
+def _own_names(series, cid):
+    """[(what to say, what _named looks for, the words a `name:` tag holds for that person, or None for a title)] of a card's
+    authors and title (STYLE 21)."""
+    from . import works
+    f = series.works.fields(cid) or {}
+    out = []
+    for a in f.get("author") or []:
+        if works.NOT_AUTHOR.match(a):
+            continue
+        a = re.sub(r"^with ", "", works.CJK.sub("", a)).strip()
+        own, sur, _, _, bare = works.name_parts(a)
+        if works.ORG.search(bare) or _CORPORATE.search(bare) or (own and not 2 <= len(bare.split()) <= 4) or not works.is_person(bare):
+            continue
+        whole = re.compile(rf"(?<!\w){re.escape(bare)}(?!\w)")
+        if own:
+            out.append((bare, (whole, None, None), set(store.fold(bare).split())))
+        else:                                 # the surname alone, or after its own first name; no part of a longer name
+            out.append((sur, (whole, sur, bare.split()[0]), set(store.fold(sur).split())))
+    title = f.get("title") or ""
+    if not title:
+        m = re.search(r"\*([^*]+)\*", f.get("c") or f.get("short") or "")
+        title = m.group(1) if m else ""
+    title = re.sub(r"^(?:The|A|An) ", "", works.short_title(title.replace("*", ""))).strip(" .,")
+    if title:
+        t = re.escape(title)
+        end = r"(?!\w)" if " " in title else r"[*:]"            # one word: *Brezhnev*, not "Brezhnev is ill"
+        out.append((f"*{title}*", (re.compile(rf"[*\"](?:The |A |An )?{t}{end}"), None, None), None))
+    return out
+
+
+def names_source(series, e, old_c=None):
+    """STYLE 21: the author or title of a cited work named in words the patch puts in the line and cites to it."""
+    from . import claims, markup
+    tags = [str(t) for t in store.as_list(e.get("tags"))]
+    c = e.get("c")
+    if not isinstance(c, str) or "ok:names-source" in tags:
+        return []
+    held = [set(store.fold(t[5:]).split()) for t in tags if t.startswith("name:")]
+    plain = lambda s: markup.LINK_RE.sub(lambda m: m.group(1), s or "")
+    had = set(claims.units(old_c))
+    rows, said, out = claims.resolve(e), set(), []
+    for i, unit in enumerate(claims.units(c)):
+        if unit in had:
+            continue
+        for _, kind, key, _, _, u, item in rows:
+            if kind is None or u is None or (u != "?" and claims.LETTERS[i] not in u):
+                continue
+            cards = [key] if kind in ("card", "via") else re.findall(r"\[\[(w\.[^\]|]+)", re.sub(r"\([^()]*\)", "", item or ""))
+            for cid in cards:
+                for what, spec, words in _own_names(series, cid):
+                    if (cid, what) in said or not _named(plain(unit), spec):
+                        continue
+                    if words and any(words <= t for t in held):
+                        continue
+                    if _named(plain(c), spec) <= _named(plain(old_c), spec):
+                        continue
+                    said.add((cid, what))
+                    out.append(f"the line names {what}, {'the author' if words else 'the title'} of the work cited for the "
+                               f"words ({cid}): tell the fact plainly and leave the book to the note, unless the words "
+                               "are what the writer did, saw or heard; then tag him (C27) [names-source]")
+    return out
 
 
 def prefetch_bases(series, ops):

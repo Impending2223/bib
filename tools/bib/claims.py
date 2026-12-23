@@ -70,6 +70,20 @@ STYLE
     than one, or `?` or a field, is an error; a note giving a sentence a label in parentheses, or naming an act
     before its year ("Mao's words on factions, 1994 (...)"), with no such row is counted (a warning: its date
     stands for the whole line until a reader ties it).
+11. The source of a digest's item (C25). A cite to *Cankao xiaoxi* or FBIS (DIGEST_CARD, or either name in words)
+    names in parentheses the agency, paper or station the item was taken from: "[[w.cankao-xiaoxi]], Jan. 6, 1960, 2
+    (AFP) (the meeting)". The source limits nothing; a parenthetical after it does, so the row is `?`. digest() reads
+    the item, source_of() gives the source: a parenthetical that names an agency, a paper in italics or a station,
+    with its dateline or none ("UPI, Washington, Jan. 18"; is_source), or "source not given". It may stand after the
+    item's title as well as after the page. Of two or more after the page none of which is so known, the first is the
+    source if it opens on a capital and holds no colon, semicolon or quotation ("Ta Kung Pao"). A parenthetical that
+    joins source and limit at a colon ("AP, Jan. 18: the airlift") is read as before C25: no source, one limit.
+    The row carries the source after the page or the link (`https://...: all` becomes `https://... (AFP): all`;
+    `w.cankao-xiaoxi Jan. 6, 1960, 2 (AFP): all`), so two sources on one page are two rows. A row without one, as
+    older maps have, names the first item at that page or link, as before. parse_row gives the source as `note`.
+    A linked cite with a parenthetical and no known source stays `all`, and an unlinked cite that opens on its title
+    has no row (STYLE 5): neither is changed by C25.
+    Any other work may take two parentheticals or more ("106 (Mahoney's words) (cited by ...)"): the row is `?`.
 """
 import collections
 import hashlib
@@ -206,10 +220,16 @@ def parse_row(row):
     if v:
         return ("via", v.group(1), v.group(2), v.group(3), spec)
     w = re.match(r"^(w\.\S+)(?: (.+))?$", src)
+    d = DIGEST_ROW.match(src)                            # a digest's page and the item's source (STYLE 11)
+    if d:
+        return ("card", d.group(1), d.group(2), d.group(3), spec)
     if w:
         return ("card", w.group(1), w.group(2), None, spec)
     if re.match(r"^https?://\S+$", src):
         return ("url", src, None, None, spec)
+    d = re.match(r"^(https?://\S+) \((.+)\)$", src)
+    if d:                                                # a link and the item's source (STYLE 11)
+        return ("url", d.group(1), None, d.group(2), spec)
     t = re.match(r'^"(.+)"$', src)
     if t:
         return ("text", t.group(1), None, None, spec)
@@ -397,10 +417,107 @@ def _note_parts3(n):
     return tuple(src), tuple(other), tuple(labels)
 
 
-CARD_ITEM = re.compile(r"^\[\[(w\.[^\]|]+)(?:\|[^\]]*)?\]\](?:, ([^(]+?))?\s*(\((?:[^()]|\([^()]*\))*\))?$")
+_ONE = r"\((?:[^()]|\([^()]*\))*\)"                    # one parenthetical
+# two or more, the first no link's address and none holding a link (STYLE 11)
+_MORE = rf"(?!\(https?:|.*\]\(){_ONE}(?:\s*{_ONE})+"
+CARD_ITEM = re.compile(rf"^\[\[(w\.[^\]|]+)(?:\|[^\]]*)?\]\](?:, ([^(]+?))?\s*({_ONE}|{_MORE})?$")
 # A card whose pinpoint is a link and which takes a parenthetical too ("[[w.x]], [77–81](…#page=75) (the talk)"): read
 # by the claims as its link (item_key: a url item), taken by the `cite` op all the same (the Chen test, point 9).
-CARD_LINKED = re.compile(r"^\[\[(w\.[^\]|]+)(?:\|[^\]]*)?\]\], (\[[^\]]*\]\((https?://[^)\s]+)\))\s*(\((?:[^()]|\([^()]*\))*\))$")
+CARD_LINKED = re.compile(r"^\[\[(w\.[^\]|]+)(?:\|[^\]]*)?\]\], (\[[^\]]*\]\((https?://[^)\s]+)\))\s*"
+                         rf"({_ONE}(?:\s*{_ONE})*)$")
+
+
+# ---- a digest's item and its source (STYLE 11)
+DIGEST_CARD = r"w\.(?:cankao-xiaoxi|fbis-[a-z0-9-]+)"
+DIGEST = re.compile(rf"\[\[{DIGEST_CARD}(?:\|[^\]]*)?\]\]|\bCankao xiaoxi\b|\bFBIS\b|\bForeign Broadcast Information Service\b")
+DIGEST_ROW = re.compile(rf"^({DIGEST_CARD}) (.+?) \((.+)\)$")
+_CAP = r"[A-ZÀ-ÖØ-Þ][^\W\d_]*(?:[.-][^\W\d_]+)*\.?"        # a capitalized word, no possessive
+_CAPS = rf"{_CAP}(?: (?:(?:of|de|du|and) )?{_CAP}){{0,4}}"
+_DAY = (r"(?:(?:Jan|Feb|Mar|Apr|Aug|Sept|Oct|Nov|Dec)\.|May|June|July) \d{1,2}(?:[–-]\d{1,2})?")
+_TAIL = rf"(?: (?:of|for) {_DAY}| {_DAY}| in {_CAP})?"
+_AGENCY = (r"(?:AFP|AP|UPI?|INS|Reuters?|Kyodo|Jiji|T[Aa][Ss][Ss]|Novosti|Tanyug|A[Nn][Tt][Aa][Rr][Aa]|PIA|PTI|UNI|APP|VNA|LPA|"
+           r"KPL|KCNA|Hapdong|Orient|Yonhap|DPA|dpa|ADN|ANSA|CTK|ČTK|MTI|PAP|BTA|Agerpres|ATA|MENA|EFE|CNA|NCNA|Xinhua|Hsinhua|"
+           r"Bernama|Belga|Prensa Latina|Montsame|Agence France-Presse|Associated Press|United Press(?: International)?|"
+           r"Press Trust of India)")
+_STATION = (rf"(?:{_CAP} ){{0,3}}[Rr]adio(?: (?!Address|Speech|Talk){_CAP}){{0,3}}|Voice of (?:the )?{_CAPS}|"
+            rf"(?:{_CAP} ){{0,4}}(?:News|Press|Telegraph) (?:Agency|Service|Association)|"
+            rf"(?:{_CAP} ){{0,4}}(?:Home|Domestic|International|Overseas|World) Service|"
+            rf"(?:{_CAP} ){{0,4}}(?:Broadcasting|Television|TV)(?: {_CAP}){{0,2}}")
+_PAPER = rf"(?:{_CAPS} )?\*[^*]+\*(?: [\u3000-\u9fff]+)?(?: \(\*?[^()]*\))?"
+_NAMED = re.compile(rf"(?:the )?(?:(?:{_CAP} ){{0,2}}{_AGENCY}(?: {_STATION})?|{_STATION}|{_PAPER}){_TAIL}")
+_DATELINE = re.compile(rf"{_CAPS}|{_DAY}|\d{{4}}(?: GMT)?|in {_CAP}")
+NOT_GIVEN = "source not given"
+
+
+def is_source(text):
+    """Whether a parenthetical's words are the source of a digest's item and nothing more (STYLE 11)."""
+    text = _fold(text)
+    if text.lower() == NOT_GIVEN:
+        return True
+    if re.search(r'[:;"“”\[\]]', text):
+        return False
+    papers = []                                          # a paper's name may hold a comma or "and"
+    held = re.sub(r"\*[^*]+\*", lambda m: papers.append(m.group(0)) or f"*{len(papers) - 1}*", text)
+    segs = [re.sub(r"\*(\d+)\*", lambda m: papers[int(m.group(1))], x)
+            for x in re.split(r",? and |, | ?/ ?", held)]
+    named = [bool(_NAMED.fullmatch(x)) for x in segs]
+    return any(named) and all(n or _DATELINE.fullmatch(x) for n, x in zip(named, segs))
+
+
+def _top_parens(text):
+    """[(where it opens, its words)] of the parentheticals not inside another."""
+    out, depth, at = [], 0, 0
+    for i, ch in enumerate(text):
+        if ch == "(":
+            depth += 1
+            if depth == 1:
+                at = i
+        elif ch == ")" and depth:
+            depth -= 1
+            if depth == 0:
+                out.append((at, text[at + 1:i].strip()))
+    return out
+
+
+@store.memo
+def digest(item):
+    """(the source or None, the parentheticals after the page that limit) of a cite to a digest, *Cankao xiaoxi* or
+    FBIS; None where the item is no such cite (a digest named only inside a parenthesis or a quotation is none)."""
+    text = LINK.sub(lambda m: re.sub(r"[()]", " ", m.group(1)), item or "")
+    parens = _top_parens(text)
+    at = next((m.start() for m in DIGEST.finditer(text)
+               if not any(a < m.start() <= a + len(w) for a, w in parens) and text.count('"', 0, m.start()) % 2 == 0), None)
+    if at is None:
+        return None
+    after = [w for a, w in parens if a > at]
+    source = next((w for w in after if is_source(w)), None)
+    if source is None:
+        source = next((w for a, w in parens if a < at and is_source(w)), None)
+        if source is None and len(after) > 1 and re.match(rf"(?:the )?(?:{_CAP}|\*)", after[0]) and len(after[0]) <= 60 \
+                and not re.search(r"[:;\"“”\[\]]|['’]s\b", after[0]):
+            source = after[0]
+    limits = list(after)
+    if source in limits:
+        limits.remove(source)
+    return (_fold(source) if source else None, tuple(limits))
+
+
+def source_of(item):
+    """The source a digest's item names (STYLE 11), or None."""
+    d = digest(item)
+    return d[0] if d else None
+
+
+def with_source(key, item):
+    """A row's key (a card and page, a link) with the item's source, where it names one (STYLE 11)."""
+    s = source_of(item)
+    return f"{key} ({s})" if s else key
+
+
+def limited(item, parens):
+    """Whether a cite's parentheticals narrow what it stands for: any, but for the source of a digest's item."""
+    d = digest(item)
+    return bool(d[1]) if d and d[0] else bool(parens)
 
 
 def is_pin(text):
@@ -441,9 +558,9 @@ def mechanical(e):
         whole = "A" if it in labels and len(us) > 1 else "all"   # a label's item: the first unit (STYLE 7)
         if k[0] == "card":
             if k[2]:
-                rows.append(f"{k[1]} {k[2]}: {'?' if k[3] else whole}")
-        elif k[0] == "url":
-            rows.append(f"{k[1]}: {whole}")
+                rows.append(f"{with_source(f'{k[1]} {k[2]}', it)}: {'?' if limited(it, k[3]) else whole}")
+        elif k[0] == "url":                  # a link's limit is read only after a source (STYLE 11)
+            rows.append(f"{with_source(k[1], it)}: {'?' if source_of(it) and limited(it, None) else whole}")
         # an unlinked item is no row of the mechanical map: in the notes it is nearly always prose (a work's version of
         # the event, "Johnson gives 7:40 p.m."), seldom a source; a reader's map names an unlinked source by its words
     for i, u in enumerate(us):
@@ -492,6 +609,9 @@ def resolve(e, cards=None):
         if kind == "public":                   # "Made public:" tied to parts: no source (STYLE 10; public_rows)
             continue
         u = parse_target(spec, e) if NUMBERED.match(spec) else parse_units(spec, n_units)
+        if kind in ("card", "url") and note:   # a digest's item, by its source (STYLE 11)
+            out.append((r, kind, key, pin, note, u, _digest_item(srcs, kind, key, pin, note)))
+            continue
         if kind in ("card", "via") and len(all_.get(("card", key)) or []) > 1 and pin:
             want = _pages(pin)                 # a card cited twice (two issues of a periodical): the item whose pages
             fit = [it for it in all_[("card", key)]       # hold the row's
@@ -512,6 +632,21 @@ def resolve(e, cards=None):
             item = lk.group(0) if lk else None
         out.append((r, kind, key, pin, note, u, item))
     return out
+
+
+def _digest_item(srcs, kind, key, pin, source):
+    """The note's item a row with a source names (STYLE 11): at that link, or of that card at that page; or None."""
+    for it in srcs:
+        if source_of(it) != _fold(source):
+            continue
+        k = item_key(it)
+        if kind == "url" and any(m.group(2) == key for m in LINK.finditer(it)):
+            return it
+        if kind == "card" and k[:2] == ("card", key):
+            have, want = _pages(k[2]), _pages(pin)
+            if k[2] == pin or (have is not None and want is not None and want <= have):
+                return it
+    return None
 
 
 def _pages(s):
@@ -652,7 +787,7 @@ def stats(series):
 def _render_row(series, e, kind, key, pin, note, item, register):
     from .works import short_form
     if kind == "card":
-        return f"{short_form(key, series.works)}{', ' + pin if pin else ''}"
+        return f"{short_form(key, series.works)}{', ' + pin if pin else ''}{f' ({note})' if note else ''}"
     if kind == "via":
         rec = register.get((key, str(pin), str(note)))
         from . import witnesses
@@ -696,8 +831,8 @@ def verbose(series, e, inline=False):
             else:
                 out.append(_render_row(series, e, k, key, pin, note, item, reg))
         per.append(tuple(out))
-    q = [(_render_row(series, e, k, key, pin, note, item, reg), item) for r, k, key, pin, note, u, item in rows
-         if u == "?"]
+    q = [(_render_row(series, e, k, key, pin, None if k == "card" else note, item, reg), item)     # the item's own
+         for r, k, key, pin, note, u, item in rows if u == "?"]                                # parentheticals follow
     text, notes = [], []
     for i, u in enumerate(us):
         text.append(u)
@@ -705,8 +840,9 @@ def verbose(series, e, inline=False):
         if last or per[i + 1] != per[i]:
             srcs = list(per[i])
             if last and q:
-                srcs += [f"{s} {re.search(r'(\(.*\))$', it or '').group(1) if re.search(r'(\(.*\))$', it or '') else ''}".strip()
-                         for s, it in q]
+                for s, it in q:                  # a link's row is its item whole, its parentheticals in it already
+                    m = re.search(r"(\(.*\))$", it or "") if s != it else None
+                    srcs.append(f"{s} {m.group(1)}" if m else s)
             if not srcs:
                 continue
             if inline:
