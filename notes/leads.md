@@ -2829,3 +2829,17 @@ Not found in the calendar; each from memory, to be found in a source before it i
 
 ### Threads
 - `somalia` and `latin-america-brazil` come from another session: the Somali entries wait in `africa`, the Brazilian in `latin-america`.
+
+## FRUS Sept. 1-4, 1961 (frus-1961-09-1, Sonnet and Haiku readers, merged Dec. 23, 2026)
+
+### National
+- *Public Papers, 1961*, 530, dates the communications satellite statement July 24 (told so, `cal.1961-07-24.space`).
+- *Documents on Disarmament, 1961*, 351 (VII, doc. 63); `cal.1961-09-03.testing`.
+- Seaborg, *Journal*, II, 129, 131 (VII, docs. 63-64); `cal.1961-09-02.testing-4`, `cal.1961-09-05.testing-16`.
+- Whether the principals met on Sept. 7 on the forces (XIV, doc. 140); `cal.1961-09-04.berlin-and-vienna-4`.
+
+### Foreign
+- Beam and Wang, Warsaw, Aug. 15: only as Wang recalls it on Sept. 1 (XXII, doc. 57, and docs. 51-53 of the volume, not read here); `cal.1961-09-01.china-3`.
+- Not printed: USUN telegram 580, Aug. 30 (XXI, doc. 177 n.4); Brussels telegram 328 (XX, doc. 102 n.2); Djakarta telegram 370 (XXIII, doc. 185 n.1).
+- The British Guiana action program pouched to London, Sept. 2, not found (XII, doc. 253 n.2); `cal.1961-09-04.latin-america`.
+- Visits planned: Saleh, Sept. 24-27 (`cal.1961-09-02.indonesia-2`); Stahr to Spain in November (`cal.1961-09-01.spain-2`).
