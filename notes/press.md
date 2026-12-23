@@ -156,3 +156,12 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1968-10-27 | *New York Times* | editorial | Agnew and a Maryland bank: a conflict of interest | Witcover, *Resurrection of Richard Nixon*, 432-33
 1968-11-01 | *New York Times* | report (Kenworthy) | Nixon at Fort Worth "almost dispirited" | Witcover, *Resurrection of Richard Nixon*, 437
 1968-11-06 | *Newsday* | notes by a reporter (Albright) | the Nixon advance men's remarks after the victory | Witcover, *Resurrection of Richard Nixon*, 456 n.
+1962-01-10 | *Der Spiegel* | interview, nos. 1-2, p. 31 | Brandt ready to talk with East Berlin | AAPD 1962, no. 154, 741 n.22 | aapd-1962-r07
+1962-02-08 | *Die Welt* | article, p. 4 | growing concern in France at de Gaulle's Europe policy | AAPD 1962, no. 153, 733 n.19 | aapd-1962-r07
+1962-03-22 | *Die Welt* | item, p. 1 | "Thompson nach Bonn?" | AAPD 1962, no. 163, 773 n.24 | aapd-1962-r07
+1962-03-29 | *Die Welt* | item, p. 1 | Moscow recalls its technicians from China | AAPD 1962, no. 153, 737 n.33 | aapd-1962-r07
+1962-04-12 | *Die Welt* | item | Clay has left Berlin, stays Kennedy's adviser | AAPD 1962, no. 163, 771 n.16 | aapd-1962-r07
+1962-04-13 | *Neue Zürcher Zeitung* (Fernausgabe) | article, p. 2 | General Clay's recall from West Berlin | AAPD 1962, no. 163, 772 n.22 | aapd-1962-r07
+1962-04-13 | *Die Welt* | article, p. 1 | a Kennedy message to Bonn on the Berlin access routes? | AAPD 1962, no. 170, 794 n.10 | aapd-1962-r07
+1962-04-14 | *New York Times* (International Edition) | article, pp. 1-2 | "U.S. Draft Plan on Berlin Asks Peace Pledges" (Gruson) | AAPD 1962, no. 167, 784 n.5 | aapd-1962-r07
+1962-04-21 | *Frankfurter Allgemeine Zeitung* | article, p. 1 | hopes for the NATO meeting at Athens | AAPD 1962, no. 168, 786 n.3 | aapd-1962-r07

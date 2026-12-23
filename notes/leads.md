@@ -4593,3 +4593,58 @@ Undated in the book, for another source:
 - Not followed: Knight Newspapers on Kefauver's drug stocks, Nov. 10 (p. 1998); Christian Science Monitor, Eisenhower, Nov. 5 (p. 2003); Washington Star and others, Goldwater, Nov. 3 (p. 2002); the Battin subcommittee report, Cong. Rec., Nov. 7 (p. 1997); Rusk's press conference of Nov. 8 (p. 1974).
 - p. 2004: the junior-college figures for Connecticut and Indiana, as scanned, do not add to the printed totals.
 - A veterans thread may be wanted: the veterans bills of pp. 2007-2014 are filed under welfare.
+## Documents diplomatiques français, 1962, I, run r02 (ddf-1962-1-r02, a Sonnet reader, merged Dec. 23, 2026)
+### Sources not reached
+- *La Documentation française*, Articles et documents, nos. 01125, 01199, 01209, 01210, 01211 (the Bonn declaration, the Soviet memorandum, the Khrushchev correspondence, the German reply): unread.
+### To settle
+- The OAS exclusion of Cuba: DDF 1962, I, 172 n.1 gives a 17–3 vote, no. 57 says no debate or vote at the Council (`cal.1962-02-14.latin-america`).
+- DDF 1962, I, no. 62 is dated Feb. 19, 7:33 a.m., but speaks of "this afternoon": the day needs a second witness (`cal.1962-02-19.cuba`).
+- Robert Kennedy's Bonn visit of Feb. 24–25, announced as planned (DDF 1962, I, 159 n.3): `cal.1962-02-24.robert-kennedy`.
+## Akten zur Auswärtigen Politik 1962, run r03 (aapd-1962-r03, a Sonnet reader, merged Dec. 23, 2026)
+### Sources not reached
+- Adenauer, *Briefe 1961–1963*, 63 and 381 n.7, on the direct telephone line to Washington: `cal.1962-03-16.west-germany`.
+- Osterheld, *Kanzlerjahre*, 104: unread.
+- Macmillan, *At the End of the Day*, 143–51, the letters with Khrushchev of Dec. 1961: `cal.1961-12-13.berlin-and-vienna-2`, `cal.1961-12-22.berlin-and-vienna-3`.
+- *Dokumente zur Deutschlandpolitik*, IV/7, 1166–68 and 1200–2: unread.
+- *Dokumente zur Europäischen Sicherheitspolitik*, ch. 6, no. 20 (part of AAPD 1962, no. 55): unread.
+- PA/AA, Handakten Grewe, vols. 80 and 81: unread.
+### To settle
+- AAPD 1962, nos. 61, 68, 71, 73 and 77 bear on these days and were outside the run.
+## AAPD 1962, nos. 73-95 (aapd-1962-r04, merged Dec. 23, 2026)
+### Sources not reached
+- Osterheld, *Kanzlerjahre*, and Adenauer, *Teegespräche* 1961-1963: not in the catalogue; both are cited by the volume for unprinted talks.
+- DzD IV/8 prints the memorandum of Feb. 21, the FDP statement of Feb. 12 and the Soviet rejection of Feb. 17.
+- FRUS 1961-63, XIV, 797-852 and XIII, 1059-61: the American records named for Feb. 9 to Mar. 6.
+- Robert Kennedy's own note of the Adenauer talk (Mar. 16, RFK Papers) against the German record.
+- Part III entries to propose: Knoke, Haeften, Walther (NATO), Finletter.
+## Documents diplomatiques français, 1962, I, docs. 91-105 (ddf-1962-1-r04, merged Dec. 23, 2026)
+- The unprinted records behind the entries (the "To check:" items): the Evian files of the secrétariat d'État aux Affaires algériennes (cartons 109, 111, 112), Youlou's letters and memoranda, the Brazzaville and Abidjan dispatches, the Tunis and Rome telegrams. Entries citing docs. 91, 98, 99, 101 and 105; the French diplomatic and national archives.
+## AAPD 1962, nos. 96-129 (aapd-1962-r05, merged Dec. 23, 2026)
+- AAPD 598 n.3 dates Schröder's appointment as Foreign Minister "14. Oktober 1961"; check against the calendar's entry for his appointment (November 1961 is remembered, not checked).
+- Units told from footnotes pointing to nos. 116, 118, 123, 126, 150 and 152 (Schröder and Kroll, Mar. 7; Grewe and Kennedy, Mar. 9 and Apr. 3; Coppet, Mar. 12; Grewe and Ball, Mar. 12; the emergency-law draft of Apr. 4) may be told again by those documents' reader: compare before adding.
+## Documents diplomatiques français, 1962, I, docs. 106-129 (ddf-1962-1-r05, merged Dec. 23, 2026)
+### Sources not reached
+- The further D.D.F. numbers the notes send to (1961-II, nos. 217, 306 and others; 1962): not read for this run.
+- The unprinted or separately printed records the notes name (26 rows in the witness registry, `part_of: w.ddf-1962`): none read.
+## AAPD 1962, nos. 130-152 (aapd-1962-r06, merged Dec. 23, 2026)
+- cal.1962-04-03.west-germany: FRUS 1961-63, XIV-XV, microfiche supplement, Western Europe; Berlin, docs. 320-321 (no. 150, 714 n.6), Kennedy and Grewe.
+- cal.1962-04-02.west-germany: Sulzberger, *The Last of the Giants*, 866-869, and *New York Times*, Apr. 4 and 7, 1962, p. 4.
+- cal.1962-03-19.berlin-and-vienna-3: General von Butler to the Defence Ministry, message 169, Mar. 19, 1962 (no. 132, 634, in the text): no witness edge, as the text gives no note.
+- The Schäfer of no. 152 (Ministerialdirektor, Interior) is tagged hans-schafer on the volume's index of persons alone: a second look.
+## Documents diplomatiques français, 1962, I, docs. 130-149 (ddf-1962-1-r06, merged Dec. 23, 2026)
+### Checks
+- no. 130, 427 n.3 gives Thompson's talks with Gromyko on Jan. 2 and 12; the calendar has the second on Jan. 11.
+- nos. 130 (427 n.3) and 140 (452 n.1) differ on the days of the Rusk-Gromyko talks at Geneva: the second omits Mar. 13.
+- no. 140, 457 prints that the Soviets have a multinational nuclear force in view; the sense may be that the Soviets have the Western plan in view.
+- no. 146, 475 prints "Hoang Van Lao" for the colonel in charge of the Thompson plan.
+- no. 133, 437 n.2 dates the American aid cut Jan. 16; cal.1962-01-10.laos has the cash payments resumed on Jan. 10. To be reconciled.
+### Sources to reach
+- *Le Monde*, May 5, 1962, pp. 1 and 6 (Stikker's press conference of May 3).
+- *Pravda*, May 3, 1962, on Germany and Berlin.
+- La Documentation française, Articles et documents no. 01245, May 24, 1962 (the Franco-Moroccan communiqué of May 11).
+- Gromyko's speech to the Supreme Soviet, Apr. 24, 1962.
+- no. 146, 475: "Hoang Van Lao" (the line keeps the printed form); identify the colonel.
+## AAPD 1962, nos. 153-180 (aapd-1962-r07, merged Dec. 23, 2026)
+- Records the notes name (VS-Bde., referat files): registered as witnesses, not held (`cal.1962-04-07.european-community`, `cal.1962-04-13.berlin-and-vienna-5`).
+- FRUS 1961-63, XV, 95-119, and the Berlin microfiche supplement, docs. 326-328: cited by the volume, not read.
+- DDF 1962, I, 381-98: the French record of the Apr. 4 talks, cited by the volume, not read by this run.

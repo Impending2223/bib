@@ -1330,7 +1330,7 @@ entries:
     place: paris
     thread: berlin-and-vienna
     also: [europe-and-the-alliance, britain, france, west-germany]
-    c: 'Paris: Rusk, Home and Couve de Murville on Berlin and Germany, Aug. 5;{1} Brentano with them, Aug. 6.{2} Formal negotiations with the Russians in October or early November, the Ambassadorial Group in Washington to prepare the Western position.{3} Rusk and Home for a public move toward a Foreign Ministers'' meeting; Couve against any until Western preparations tell on Khrushchev.{4} They agree that cutting access to West Berlin would call for a total embargo on the Soviet bloc and pledge the laws and steps for it.{5}'
+    c: 'Paris: Rusk, Home and Couve de Murville on Berlin and Germany, Aug. 5;{1} Brentano with them, Aug. 6.{2} Formal negotiations with the Russians in October or early November, the Ambassadorial Group in Washington to prepare the Western position.{3} Rusk and Home for a public move toward a Foreign Ministers'' meeting; Couve against any until Western preparations tell on Khrushchev.{4} They agree that cutting access to West Berlin would call for a total embargo on the Soviet bloc and pledge the laws and steps for it.{5} The four Foreign Ministers commission the Ambassadorial Group to draft new "Live Oak" planning directives.{6}'
     n: '[FRUS 1961–63, XIV, doc. 94](https://history.state.gov/historicaldocuments/frus1961-63v14/d94); [doc. 99](https://history.state.gov/historicaldocuments/frus1961-63v14/d99) (Rusk to Kennedy, eyes only, Aug. 7). [[w.rusk-as-i-saw-it-1990]], 222; [[w.akten-zur-auswartigen-politik]], no. 11, 81 n.59; [[w.aapd-1961]], no. 254, 1066–1076. [[w.aapd-1961]], no. 255, 1076–1088. See [[cal.1961-06-03.berlin-and-vienna]]. The time is the first day''s. Names: Rusk, Douglas-Home, Couve de Murville, Brentano, Khrushchev.'
     src:
       c: e0b40e79
@@ -1343,6 +1343,41 @@ entries:
         - 'w.aapd-1961 no. 254, 1066–1076: 1, 2, 3, 4'
         - 'w.aapd-1961 no. 255, 1076–1088: 1, 2, 3, 4'
     tags: [name:rusk-dean, name:douglas-home-alec, name:couve-de-murville-maurice, name:brentano-heinrich-von, name:khrushchev-nikita-s, a:place:paris, a:place:berlin, a:place:washington, a:polity:de]
+    conflict:
+      - field: n
+        ours: '[FRUS 1961–63, XIV, doc. 94](https://history.state.gov/historicaldocuments/frus1961-63v14/d94); [doc. 99](https://history.state.gov/historicaldocuments/frus1961-63v14/d99) (Rusk to Kennedy, eyes only, Aug. 7). [[w.rusk-as-i-saw-it-1990]], 222; [[w.akten-zur-auswartigen-politik]], no. 11, 81 n.59; [[w.aapd-1961]], no. 254, 1066–1076. [[w.aapd-1961]], no. 255, 1076–1088. See [[cal.1961-06-03.berlin-and-vienna]]. The time is the first day''s. Names: Rusk, Douglas-Home, Couve de Murville, Brentano, Khrushchev.'
+        theirs: '[FRUS 1961–63, XIV, doc. 94](https://history.state.gov/historicaldocuments/frus1961-63v14/d94); [doc. 99](https://history.state.gov/historicaldocuments/frus1961-63v14/d99) (Rusk to Kennedy, eyes only, Aug. 7). [[w.rusk-as-i-saw-it-1990]], 222; [[w.akten-zur-auswartigen-politik]], no. 11, 81 n.59. [[w.akten-zur-auswartigen-politik]], no. 103, 519 n.3. See [[cal.1961-06-03.berlin-and-vienna]]. The time is the first day''s. Names: Rusk, Douglas-Home, Couve de Murville, Brentano, Khrushchev.'
+        base: '[FRUS 1961–63, XIV, doc. 94](https://history.state.gov/historicaldocuments/frus1961-63v14/d94); [doc. 99](https://history.state.gov/historicaldocuments/frus1961-63v14/d99) (Rusk to Kennedy, eyes only, Aug. 7). [[w.rusk-as-i-saw-it-1990]], 222; [[w.akten-zur-auswartigen-politik]], no. 11, 81 n.59. See [[cal.1961-06-03.berlin-and-vienna]]. The time is the first day''s. Names: Rusk, Douglas-Home, Couve de Murville, Brentano, Khrushchev.'
+        from: git merge lists/cal/196108.yaml
+      - field: src
+        ours:
+          c: e0b40e79
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d94: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d99: 2, 3, 4'
+            - 'w.rusk-as-i-saw-it-1990 222: 1, 3'
+            - 'via x.1984.rusk-interviews-with-richard-rusk: 1, 3'
+            - 'w.akten-zur-auswartigen-politik no. 11, 81 n.59: 5'
+            - 'w.aapd-1961 no. 254, 1066–1076: 1, 2, 3, 4'
+            - 'w.aapd-1961 no. 255, 1076–1088: 1, 2, 3, 4'
+        theirs:
+          c: 4ba254a6
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d94: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d99: 2, 3, 4'
+            - 'w.rusk-as-i-saw-it-1990 222: 1, 3'
+            - 'via x.1984.rusk-interviews-with-richard-rusk: 1, 3'
+            - 'w.akten-zur-auswartigen-politik no. 11, 81 n.59: 5'
+            - 'w.akten-zur-auswartigen-politik no. 103, 519 n.3: 6'
+        base:
+          c: e0b40e79
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d94: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d99: 2, 3, 4'
+            - 'w.rusk-as-i-saw-it-1990 222: 1, 3'
+            - 'via x.1984.rusk-interviews-with-richard-rusk: 1, 3'
+            - 'w.akten-zur-auswartigen-politik no. 11, 81 n.59: 5'
+        from: git merge lists/cal/196108.yaml
   - id: cal.1961-08-05.china-leadership-2
     when: Aug. 5
     date: '1961-08-05'
@@ -2752,6 +2787,13 @@ entries:
     c: Rome. Rusk, returning from the Paris talks, confers with Fanfani and Segni; Fanfani personally briefs him on the Moscow meetings.
     n: '[FRUS 1961–63, XIII, doc. 290](https://history.state.gov/historicaldocuments/frus1961-63v13/d290) n.1 (memorandum of conversation, Dept. of State Central Files 611.61/8–961). [[w.department-of-state-bulletin]], Aug. 28, 1961, 360 ("at Rome on August 9"). Names: Rusk, Fanfani, Segni. Check: [[w.survey-of-international-affairs]], 244, gives Rusk with the Italians at Milan on Aug. 10.'
     tags: [name:rusk-dean, name:fanfani-amintore, name:segni-antonio, a:place:rome, a:place:paris, a:place:moscow]
+  - id: cal.1961-08-09.european-community
+    when: Aug. 9
+    date: '1961-08-09'
+    thread: european-community
+    also: [britain]
+    c: Britain lodges its formal application to join the European Community.
+    n: '[[w.ddf-1962]], I, no. 105, 339 n.3.'
   - id: cal.1961-08-09.east-germany
     when: Aug. 9
     date: '1961-08-09'
@@ -3022,7 +3064,7 @@ entries:
     thread: europe-and-the-alliance
     also: [berlin-and-vienna, trade]
     c: Adenauer at Cadenabbia proposes to Rusk that, given Soviet economic troubles, the West lean on economic countermeasures, which Khrushchev would feel at once and which could be stopped at any time.
-    n: '[[w.akten-zur-auswartigen-politik]], no. 11, 80 n.55. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Adenauer, Khrushchev, Rusk.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 11, 80 n.55. [[w.akten-zur-auswartigen-politik]], no. 109, 542 n.38. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Adenauer, Khrushchev, Rusk.'
     tags: [name:adenauer-konrad, name:rusk-dean, name:khrushchev-nikita-s]
   - id: cal.1961-08-11.japan-and-korea
     when: Aug. 11
@@ -3461,6 +3503,85 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d188: 1'
         - 'w.gaulle-lettres-notes-et-carnets-1986 412: ?'
     tags: [name:kennedy-john-f, name:brandt-willy, a:polity:ddr, a:place:hyannis-port]
+    conflict:
+      - field: n
+        ours: '[FRUS 1961–63, XIV, doc. 188](https://history.state.gov/historicaldocuments/frus1961-63v14/d188) (Grewe, Oct. 24, on the border after the day). [FRUS 1961–63, XIV, doc. 104](https://history.state.gov/historicaldocuments/frus1961-63v14/d104); [doc. 105](https://history.state.gov/historicaldocuments/frus1961-63v14/d105). [[w.schlesinger-thousand-days-1965]], 394–97; [[w.sorensen-kennedy]], 593–94; [[w.fursenko-khrushchevs-cold-war]], 383–84 (192 streets, thirty-two railway lines; the Council of Ministers agrees at 11 p.m. Aug. 12; Kennedy back from a sail); [[w.sorensen-kennedy]], 293 (Aug. 13, East Berlin closed off); [[w.selverstone-kennedy-withdrawal]], 31 (the Soviet Union and the GDR, beginning Aug. 13, stop all traffic through the center of the city); [[w.macfarquhar-origins-of-the-cultural]], III, 122 (the wall begun the night of Aug. 12–13); [[w.gaulle-lettres-notes-et-carnets-1986]], 412 (the chronology: Aug. 12-13). [[w.reeves-president-kennedy]], 209–11. [[w.rusk-as-i-saw-it-1990]], 223–24 (the barriers; the protest). To check: [[w.harrison-driving-the-soviets-up]]; [[w.wilke-der-weg-zur-mauer]]; [[w.kempe-berlin-1961]]; [[w.brandt-begegnungen-und-einsichten]]; [[w.khrushchev-khrushchev-remembers]], 455 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 122 n.12). See [[cal.1961-06-03.berlin-and-vienna]]. [[w.kaplan-mcnamara-ascendancy-1961-1965]], 156–57; [[w.poole-joint-chiefs-of-staff]], 148 (the border sealed). Names: Brandt.'
+        theirs: '[FRUS 1961–63, XIV, doc. 188](https://history.state.gov/historicaldocuments/frus1961-63v14/d188) (Grewe, Oct. 24, on the border after the day). [FRUS 1961–63, XIV, doc. 104](https://history.state.gov/historicaldocuments/frus1961-63v14/d104); [doc. 105](https://history.state.gov/historicaldocuments/frus1961-63v14/d105). [[w.schlesinger-thousand-days-1965]], 394–97; [[w.sorensen-kennedy]], 593–94; [[w.fursenko-khrushchevs-cold-war]], 383–84 (192 streets, thirty-two railway lines; the Council of Ministers agrees at 11 p.m. Aug. 12; Kennedy back from a sail); [[w.sorensen-kennedy]], 293 (Aug. 13, East Berlin closed off); [[w.selverstone-kennedy-withdrawal]], 31 (the Soviet Union and the GDR, beginning Aug. 13, stop all traffic through the center of the city); [[w.macfarquhar-origins-of-the-cultural]], III, 122 (the wall begun the night of Aug. 12–13); [[w.ddf-1962]], I, no. 55, 159 n.5. [[w.reeves-president-kennedy]], 209–11. [[w.rusk-as-i-saw-it-1990]], 223–24 (the barriers; the protest). To check: [[w.harrison-driving-the-soviets-up]]; [[w.wilke-der-weg-zur-mauer]]; [[w.kempe-berlin-1961]]; [[w.brandt-begegnungen-und-einsichten]]; [[w.khrushchev-khrushchev-remembers]], 455 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 122 n.12). See [[cal.1961-06-03.berlin-and-vienna]]. [[w.kaplan-mcnamara-ascendancy-1961-1965]], 156–57; [[w.poole-joint-chiefs-of-staff]], 148 (the border sealed). Names: Brandt.'
+        base: '[FRUS 1961–63, XIV, doc. 188](https://history.state.gov/historicaldocuments/frus1961-63v14/d188) (Grewe, Oct. 24, on the border after the day). [FRUS 1961–63, XIV, doc. 104](https://history.state.gov/historicaldocuments/frus1961-63v14/d104); [doc. 105](https://history.state.gov/historicaldocuments/frus1961-63v14/d105). [[w.schlesinger-thousand-days-1965]], 394–97; [[w.sorensen-kennedy]], 593–94; [[w.fursenko-khrushchevs-cold-war]], 383–84 (192 streets, thirty-two railway lines; the Council of Ministers agrees at 11 p.m. Aug. 12; Kennedy back from a sail); [[w.sorensen-kennedy]], 293 (Aug. 13, East Berlin closed off); [[w.selverstone-kennedy-withdrawal]], 31 (the Soviet Union and the GDR, beginning Aug. 13, stop all traffic through the center of the city); [[w.macfarquhar-origins-of-the-cultural]], III, 122 (the wall begun the night of Aug. 12–13). [[w.reeves-president-kennedy]], 209–11. [[w.rusk-as-i-saw-it-1990]], 223–24 (the barriers; the protest). To check: [[w.harrison-driving-the-soviets-up]]; [[w.wilke-der-weg-zur-mauer]]; [[w.kempe-berlin-1961]]; [[w.brandt-begegnungen-und-einsichten]]; [[w.khrushchev-khrushchev-remembers]], 455 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 122 n.12). See [[cal.1961-06-03.berlin-and-vienna]]. [[w.kaplan-mcnamara-ascendancy-1961-1965]], 156–57; [[w.poole-joint-chiefs-of-staff]], 148 (the border sealed). Names: Brandt.'
+        from: git merge lists/cal/196108.yaml
+      - field: src
+        ours:
+          c: d7eca1cb
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d104: 1, 2, 3'
+            - 'w.schlesinger-thousand-days-1965 394–95: 1, 3'
+            - 'w.kaplan-mcnamara-ascendancy-1961-1965 156–57: 1, 2, 3'
+            - 'via w.kaplan-mcnamara-ascendancy-1961-1965 156 n.59a: 1'
+            - 'via w.kaplan-mcnamara-ascendancy-1961-1965 156 n.59b: 1'
+            - 'via w.kaplan-mcnamara-ascendancy-1961-1965 157 n.61: 3'
+            - 'w.poole-joint-chiefs-of-staff 148: 1'
+            - 'w.reeves-president-kennedy 209–11: 1, 2, 3'
+            - 'via w.reeves-president-kennedy 209 n.east-german-regime: 1'
+            - 'via w.reeves-president-kennedy 210 n.the-troop-movements: 1'
+            - 'via w.reeves-president-kennedy 211 n.monday-editions: 3'
+            - 'w.rusk-as-i-saw-it-1990 223–24: 1, 3'
+            - 'w.sorensen-kennedy 593–94: 1, 2, 3'
+            - 'via x.1984.rusk-interviews-with-richard-rusk: 1, 3'
+            - 'w.fursenko-khrushchevs-cold-war 383–84: 1, 2, 3'
+            - 'w.sorensen-kennedy 293: 1'
+            - 'w.selverstone-kennedy-withdrawal 31: 1'
+            - 'w.macfarquhar-origins-of-the-cultural III, 122: ?'
+            - 'via w.macfarquhar-origins-of-the-cultural III, 122 n.12: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d188: 1'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 412: ?'
+        theirs:
+          c: d7eca1cb
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d104: 1, 2, 3'
+            - 'w.schlesinger-thousand-days-1965 394–95: 1, 3'
+            - 'w.kaplan-mcnamara-ascendancy-1961-1965 156–57: 1, 2, 3'
+            - 'via w.kaplan-mcnamara-ascendancy-1961-1965 156 n.59a: 1'
+            - 'via w.kaplan-mcnamara-ascendancy-1961-1965 156 n.59b: 1'
+            - 'via w.kaplan-mcnamara-ascendancy-1961-1965 157 n.61: 3'
+            - 'w.poole-joint-chiefs-of-staff 148: 1'
+            - 'w.reeves-president-kennedy 209–11: 1, 2, 3'
+            - 'via w.reeves-president-kennedy 209 n.east-german-regime: 1'
+            - 'via w.reeves-president-kennedy 210 n.the-troop-movements: 1'
+            - 'via w.reeves-president-kennedy 211 n.monday-editions: 3'
+            - 'w.rusk-as-i-saw-it-1990 223–24: 1, 3'
+            - 'w.sorensen-kennedy 593–94: 1, 2, 3'
+            - 'via x.1984.rusk-interviews-with-richard-rusk: 1, 3'
+            - 'w.fursenko-khrushchevs-cold-war 383–84: 1, 2, 3'
+            - 'w.sorensen-kennedy 293: 1'
+            - 'w.selverstone-kennedy-withdrawal 31: 1'
+            - 'w.macfarquhar-origins-of-the-cultural III, 122: ?'
+            - 'via w.macfarquhar-origins-of-the-cultural III, 122 n.12: 1'
+            - 'w.ddf-1962 I, no. 55, 159 n.5: 1, 2, 3'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d188: 1'
+        base:
+          c: d7eca1cb
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d104: 1, 2, 3'
+            - 'w.schlesinger-thousand-days-1965 394–95: 1, 3'
+            - 'w.kaplan-mcnamara-ascendancy-1961-1965 156–57: 1, 2, 3'
+            - 'via w.kaplan-mcnamara-ascendancy-1961-1965 156 n.59a: 1'
+            - 'via w.kaplan-mcnamara-ascendancy-1961-1965 156 n.59b: 1'
+            - 'via w.kaplan-mcnamara-ascendancy-1961-1965 157 n.61: 3'
+            - 'w.poole-joint-chiefs-of-staff 148: 1'
+            - 'w.reeves-president-kennedy 209–11: 1, 2, 3'
+            - 'via w.reeves-president-kennedy 209 n.east-german-regime: 1'
+            - 'via w.reeves-president-kennedy 210 n.the-troop-movements: 1'
+            - 'via w.reeves-president-kennedy 211 n.monday-editions: 3'
+            - 'w.rusk-as-i-saw-it-1990 223–24: 1, 3'
+            - 'w.sorensen-kennedy 593–94: 1, 2, 3'
+            - 'via x.1984.rusk-interviews-with-richard-rusk: 1, 3'
+            - 'w.fursenko-khrushchevs-cold-war 383–84: 1, 2, 3'
+            - 'w.sorensen-kennedy 293: 1'
+            - 'w.selverstone-kennedy-withdrawal 31: 1'
+            - 'w.macfarquhar-origins-of-the-cultural III, 122: ?'
+            - 'via w.macfarquhar-origins-of-the-cultural III, 122 n.12: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d188: 1'
+        from: git merge lists/cal/196108.yaml
     time_range:
       - 1961-08-12T17:00Z
       - 1961-08-13T05:00Z
@@ -4059,7 +4180,7 @@ entries:
     thread: west-germany
     also: [berlin-and-vienna, trade]
     c: 'Adenauer at an election rally in Regensburg: if the question with Soviet Russia is not put in order, a full embargo by all NATO partners on the Eastern bloc will probably come, a weapon where the West is far stronger; he has spoken of it with Rusk.'
-    n: '[[w.akten-zur-auswartigen-politik]], no. 11, 80–81 n.56. Names: Adenauer, Rusk.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 11, 80–81 n.56. [[w.akten-zur-auswartigen-politik]], no. 109, 543 n.43. Names: Adenauer, Rusk.'
     tags: [name:adenauer-konrad, name:rusk-dean]
   - id: cal.1961-08-15.transition-and-staff
     when: Aug. 15
@@ -4807,8 +4928,15 @@ entries:
     thread: soviet-union
     also: [berlin-and-vienna, west-germany, trade, testing]
     c: Smirnov tells Adenauer that sanctions would yield no good results, for they would draw countermeasures; Adenauer says complete, controlled disarmament is the most important task for the world's leading politicians.
-    n: '[[w.akten-zur-auswartigen-politik]], no. 11, 81 n.57 and 89 n.89. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Adenauer, Smirnov.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 11, 81 n.57 and 89 n.89. [[w.akten-zur-auswartigen-politik]], no. 109, 543 n.43. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Adenauer, Smirnov.'
     tags: [name:smirnov-andrei-a, name:adenauer-konrad]
+  - id: cal.1961-08-16.press-and-broadcasting-2
+    when: Aug. 16, 1961
+    date: '1961-08-16'
+    thread: press-and-broadcasting
+    also: [berlin-and-vienna, west-germany]
+    c: 'Bild-Zeitung: "The East acts. What does the West do? The West does NOTHING!"'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 109, 541 n.36.'
   - id: cal.1961-08-17.latin-america
     when: Aug. 17
     date: '1961-08-17'
@@ -5238,6 +5366,14 @@ entries:
     n: '[FRUS 1961–63, XXIII, doc. 191](https://history.state.gov/historicaldocuments/frus1961-63v23/d191). Told as Sukarno''s account to Stevenson, Sept. 14. To check: Despatch 131 from Djakarta, Aug. 25, 1961, 798.11/8–2561 (the text; cited by FRUS 1961–63, XXIII, doc. 191 n.2). Names: Sukarno. Check: the Dutch reply: Sukarno regrets none has come.'
     tags: [name:sukarno, ok:fields-place]
     aliases: [cal.1961-08-17.west-new-guinea-2]
+  - id: cal.1961-08-17.europe-and-the-alliance
+    when: Aug. 17
+    date: '1961-08-17'
+    place: washington
+    thread: europe-and-the-alliance
+    also: [berlin-and-vienna, west-germany]
+    c: The Washington Ambassadorial Group's military subgroup begins on the delimitation of responsibility among the Three Powers, the Federal Republic and NATO in military contingency planning for Berlin.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 59, 282 n.6. Made public: [[w.akten-zur-auswartigen-politik]] (2010).'
   - id: cal.1961-08-17.trade
     when: Aug. 17
     date: '1961-08-17'
@@ -5593,6 +5729,14 @@ entries:
     c: The Joint Chiefs send McNamara guidelines for a Caribbean Security Force and a Caribbean Naval Patrol against Cuba, under the National Security Council's decision of May 5.
     n: '[FRUS 1961–63, XII, doc. 83](https://history.state.gov/historicaldocuments/frus1961-63v12/d83) (n.2: JCSM-560-61 and JCSM-561-61, with appendices). To check: JCSM-560-61 and JCSM-561-61 (cited by FRUS 1961–63, XII, doc. 83 n.2). Made public: FRUS 1961–63, XII (1996). Names: McNamara. Check: the place.'
     tags: [name:mcnamara-robert-s]
+  - id: cal.1961-08-18.press-and-broadcasting
+    when: Aug. 18, 1961
+    date: '1961-08-18'
+    place: hamburg
+    thread: press-and-broadcasting
+    also: [berlin-and-vienna, west-germany]
+    c: 'Die Zeit prints "Washington: ''hard'' or ''soft''?" and "Western helplessness".'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 109, 541 n.36. Check: the substance.'
   - id: cal.1961-08-18.france
     when: Aug. 18
     date: '1961-08-18'
@@ -6651,6 +6795,31 @@ entries:
     n: '[FRUS 1961–63, VII–IX, microfiche supp., doc. 392](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d392). Made public: FRUS 1961–63, VII–IX, microfiche supp. (1997). See [[cal.1961-08-03.foreign-aid]]. Names: Rusk, Freeman. Check: whether the luncheon took place.'
     tags: [name:rusk-dean, name:freeman-orville-l]
     aliases: [cal.1961-08-22.foreign-aid-2, cal.1961-08-23.foreign-aid]
+  - id: cal.1961-08-22.testing
+    when: Aug. 22
+    date: '1961-08-22'
+    place: paris
+    thread: testing
+    also: [europe-and-the-alliance]
+    c: The American government lays before the NATO Permanent Council a draft program for general and complete disarmament in a peaceful world, to be put to the UN General Assembly, once the allies agree, as a joint declaration.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 62, 328 n.20. Made public: [[w.akten-zur-auswartigen-politik]] (2010).'
+  - id: cal.1961-08-22.berlin-and-vienna-4
+    when: Aug. 22
+    date: '1961-08-22'
+    place: east-berlin
+    thread: berlin-and-vienna
+    also: [west-germany]
+    c: The East German interior ministry orders that West Berliners need a residence permit to visit East Berlin, and sets up offices to issue them at the Zoologischer Garten and Westkreuz stations.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 64, 336 n.4. To check: Europa-Archiv 1961, Z 183 (cited by [[w.akten-zur-auswartigen-politik]], no. 64, 336 n.4).'
+  - id: cal.1961-08-22.west-germany
+    when: Aug. 22–23, 1961
+    date: '1961-08-22'
+    place: west-berlin
+    thread: west-germany
+    also: [berlin-and-vienna]
+    c: Adenauer visits West Berlin.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 109, 541 n.35. To check: [[w.bulletin-des-presse-und-informationsamtes]] 1961, 1513–14 (cited there). Names: Adenauer.'
+    tags: [name:adenauer-konrad]
   - id: cal.1961-08-23.opinion
     when: Aug. 23
     date: '1961-08-23'
@@ -6984,6 +7153,17 @@ entries:
     also: [defense, west-germany]
     c: 'In the Ambassadorial Steering Group the German representative offers an alternative: an air-supported sea blockade should access to Berlin be closed. Bonn fears that land operations against Soviet conventional superiority would bring early use and likely destruction of Western defense forces, loss of Hamburg and Munich and a quick escalation to nuclear war.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 26, 153–54 n.2. Made public: [[w.akten-zur-auswartigen-politik]] (2010).'
+  - id: cal.1961-08-23.testing
+    when: Aug. 23
+    date: '1961-08-23'
+    place: bonn
+    thread: testing
+    also: [europe-and-the-alliance]
+    follows:
+      - cal.1961-08-22.testing
+    c: 'Pappenheim finds the American draft program for general and complete disarmament agreeable in principle: its structure and wording promise a strong impression on opinion, the non-aligned members of the UN above all, and a realistic, usable basis; readiness for talks on partial measures is put somewhat vaguely, and if regional European solutions are meant, Bonn''s view must hold that they are sensible only with solutions of the political questions.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 62, 328 n.20. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Graf zu Pappenheim, note of Aug. 23, 1961, VS-Bd. 3999 (302/11 8), B 150, Aktenkopien 1961 (cited by [[w.akten-zur-auswartigen-politik]], no. 62, 328 n.20). Names: Pappenheim.'
+    tags: [name:georg-graf-zu-pappenheim]
   - id: cal.1961-08-24.confirmations
     when: Aug. 24
     date: '1961-08-24'
@@ -7519,6 +7699,14 @@ entries:
     c: Welczeck notes that Peking holds Hong Kong's status under the lease illegal and its ending its right, and that American and partly British experts fear China may try to change it by force once it has missiles, as the Soviets argue over Berlin.
     n: '[[w.akten-zur-auswartigen-politik]], no. 10, 66–67 n.13. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Welczeck. Check: the writer''s audience.'
     tags: [name:johannes-graf-welczeck]
+  - id: cal.1961-08-25.west-germany-2
+    when: Aug. 25, 1961
+    date: '1961-08-25'
+    thread: west-germany
+    also: [soviet-union, intelligence]
+    c: Pripoltsev, an engineer at the Soviet trade mission in Cologne, is arrested and charged with intelligence work, including trying to recruit agents.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 124, 606 n.14. Names: Pripoltsev.'
+    tags: [name:valentin-pripoltsev, ok:fields-place]
   - id: cal.1961-08-26.berlin-and-vienna
     when: Aug. 26
     date: '1961-08-26'
@@ -7690,12 +7878,13 @@ entries:
   - id: cal.1961-08-26.berlin-and-vienna-2
     when: Aug. 26
     date: '1961-08-26'
-    place: berlin
+    place: west-berlin
     thread: berlin-and-vienna
-    also: [soviet-union]
-    c: Watson calls on Solovyev; the two exchange views in full on responsibilities in Berlin. Trouble over two U.S. army buses the same day.
-    n: '[FRUS 1961–63, XIV, doc. 192](https://history.state.gov/historicaldocuments/frus1961-63v14/d192) (recalled Oct. 25; telegram 333 from Berlin, Aug. 26). Made public: FRUS 1961–63, XIV (1993). To check: telegram 333 from Berlin, Aug. 26, 1961, Department of State, Central Files, 762.0221/8-2661 (cited by FRUS 1961–63, XIV, doc. 192 n.3). Names: Watson, Solovyev. Check: the day of the buses.'
-    tags: [name:watson-albert-w, name:solovyev-a-i]
+    also: [west-germany]
+    follows:
+      - cal.1961-08-22.berlin-and-vienna-4
+    c: The offices are closed on the Three Powers' order, East German authorities to have no sovereign rights in West Berlin.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 64, 336 n.4. To check: Europa-Archiv 1961, Z 183 (cited by [[w.akten-zur-auswartigen-politik]], no. 64, 336 n.4).'
   - id: cal.1961-08-26.berlin-and-vienna-6
     when: Aug. 26
     date: '1961-08-26'
@@ -7705,6 +7894,15 @@ entries:
     c: 'De Gaulle to Kennedy, answering his message of Aug. 25: he understands why the United States seeks the third world''s, Belgrade''s and NATO''s approval and would open talks at once, but those opinions, mostly already made up, carry no real responsibility in the question; negotiation now would be taken as the first step to abandoning Berlin and a grave blow to the Alliance.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 129-130. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Kennedy. Check: the place.'
     tags: [name:de-gaulle-charles, name:kennedy-john-f]
+  - id: cal.1961-08-26.berlin-and-vienna-7
+    when: Aug. 26
+    date: '1961-08-26'
+    place: berlin
+    thread: berlin-and-vienna
+    also: [soviet-union]
+    c: Watson calls on Solovyev; the two exchange views in full on responsibilities in Berlin. Trouble over two U.S. army buses the same day.
+    n: '[FRUS 1961–63, XIV, doc. 192](https://history.state.gov/historicaldocuments/frus1961-63v14/d192) (recalled Oct. 25; telegram 333 from Berlin, Aug. 26). Made public: FRUS 1961–63, XIV (1993). To check: telegram 333 from Berlin, Aug. 26, 1961, Department of State, Central Files, 762.0221/8-2661 (cited by FRUS 1961–63, XIV, doc. 192 n.3). Names: Watson, Solovyev. Check: the day of the buses.'
+    tags: [name:watson-albert-w, name:solovyev-a-i]
   - id: cal.1961-08-26.berlin-and-vienna-5
     when: Aug. 26
     date: '1961-08-26'
@@ -7715,6 +7913,15 @@ entries:
     c: 'The same message: France wishes real detente one day to open talks on Germany, meanwhile strengthens its defense in Europe and will not join negotiations Moscow demands; as he told Rusk on Aug. 8, the United States may by normal diplomacy draw out Soviet claims; France''s note to Moscow cannot propose foreign ministers'' talks at New York in late September; no distance from the United States.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 130-131. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Kennedy, Rusk. Check: the place.'
     tags: [name:de-gaulle-charles, name:kennedy-john-f, name:rusk-dean]
+  - id: cal.1961-08-26.berlin-and-vienna-8
+    when: Aug. 26, 1961
+    date: '1961-08-26'
+    place: washington
+    thread: berlin-and-vienna
+    also: [europe-and-the-alliance]
+    c: 'Grewe reports the draft of the new Live Oak directives finished: Norstad is to study "expanded non-nuclear ground and air operations without closer definition", on condition that they not impair the alliance''s general defense capability.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 103, 519 n.3. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Grewe, Norstad.'
+    tags: [name:grewe-wilhelm, name:norstad-lauris]
   - id: cal.1961-08-27.opinion-5
     when: Aug. 27
     date: '1961-08-27'
@@ -7996,6 +8203,16 @@ entries:
     c: The Embassy at Accra confirms earlier reports that Nkrumah, on his long visit to the Soviet bloc, plans to send 400 army cadets to the Soviet Union, and lists developments showing Ghana turning to the bloc.
     n: '[FRUS 1961–63, XXI, doc. 230](https://history.state.gov/historicaldocuments/frus1961-63v21/d230) (n.1: telegram 285). To check: telegram 285 from Accra (cited by FRUS 1961–63, XXI, doc. 230 n.1). Made public: FRUS 1961–63, XXI (1995). Names: Nkrumah.'
     tags: [name:nkrumah-kwame]
+  - id: cal.1961-08-28.testing
+    when: Aug. 28–31
+    date: '1961-08-28'
+    place: paris
+    thread: testing
+    also: [europe-and-the-alliance]
+    follows:
+      - cal.1961-08-23.testing
+    c: The NATO Council discusses the American disarmament draft on Aug. 28 and approves a modified version on Aug. 31.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 62, 328 n.20. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Walther, Drahtberichte Nr. 830 and 835, Aug. 29 and 31, 1961, VS-Bd. 3999 (302/11 8), B 150, Aktenkopien 1961 (cited by [[w.akten-zur-auswartigen-politik]], no. 62, 328 n.20).'
   - id: cal.1961-08-28.vietnam-macv
     when: Aug. 28
     date: '1961-08-28'

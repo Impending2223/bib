@@ -8163,15 +8163,16 @@ entries:
     date: '1960-09-09'
     thread: europe-and-the-alliance
     also: [west-germany]
-    c: Norstad lunches with Adenauer and talks with him four hours on trends and problems in NATO.{1} At the house of Stikker, the Dutch NATO ambassador, at Menaggio, he sets out, Adenauer present, his ideas on arming NATO with nuclear weapons.{2}
+    c: Norstad lunches with Adenauer and talks with him four hours on trends and problems in NATO.{1} At the house of Stikker, the Dutch NATO ambassador, at Menaggio, he sets out, Adenauer present, his ideas on arming NATO with nuclear weapons.{2} Blankenhorn is there too, by Sulzberger's account in 1962.{3}
     n: '[FRUS 1958–60, VII, pt. 1, doc. 267](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d267) n.1 (telegram 1024 from Paris, Sept. 10, a summary; Central Files 375/9–1060; Norstad reported orally to the President Sept. 12). [[w.aapd-1961]], no. 56, 245 n.39. [[w.akten-zur-auswartigen-politik]], no. 11, 87 n.83. [[w.aapd-1961]], no. 150, 668. Made public: FRUS 1958–60, VII, pt. 1 (1993). See [[cal.1960-08-03.europe-and-the-alliance-2]]. Names: Norstad, Adenauer, Stikker. Check: where.'
     src:
-      c: 54c76887
+      c: ad7426c1
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v07p1/d267: 1'
         - 'w.aapd-1961 no. 56, 245 n.39: 2'
         - 'w.akten-zur-auswartigen-politik no. 11, 87 n.83: 2'
-    tags: [ok:fields-place, name:norstad-lauris, name:adenauer-konrad, name:stikker-dirk-u]
+        - 'w.akten-zur-auswartigen-politik no. 148, 709: 3'
+    tags: [ok:fields-place, name:norstad-lauris, name:adenauer-konrad, name:stikker-dirk-u, name:blankenhorn-herbert]
     conflict:
       - field: c
         ours: Norstad lunches with Adenauer and talks with him four hours on trends and problems in NATO. At the house of Stikker, the Dutch NATO ambassador, at Menaggio, he sets out, Adenauer present, his ideas on arming NATO with nuclear weapons.
@@ -8222,6 +8223,11 @@ entries:
           rows:
             - 'https://history.state.gov/historicaldocuments/frus1958-60v07p1/d267: 1'
             - 'w.aapd-1961 no. 56, 245 n.39: 2'
+        from: git merge lists/cal/196009.yaml
+      - field: n
+        ours: '[FRUS 1958–60, VII, pt. 1, doc. 267](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d267) n.1 (telegram 1024 from Paris, Sept. 10, a summary; Central Files 375/9–1060; Norstad reported orally to the President Sept. 12). [[w.aapd-1961]], no. 56, 245 n.39. [[w.akten-zur-auswartigen-politik]], no. 11, 87 n.83. [[w.aapd-1961]], no. 150, 668. Made public: FRUS 1958–60, VII, pt. 1 (1993). See [[cal.1960-08-03.europe-and-the-alliance-2]]. Names: Norstad, Adenauer, Stikker. Check: where.'
+        theirs: '[FRUS 1958–60, VII, pt. 1, doc. 267](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d267) n.1 (telegram 1024 from Paris, Sept. 10, a summary; Central Files 375/9–1060; Norstad reported orally to the President Sept. 12). [[w.aapd-1961]], no. 56, 245 n.39. [[w.akten-zur-auswartigen-politik]], no. 11, 87 n.83. [[w.akten-zur-auswartigen-politik]], no. 148, 709. Made public: FRUS 1958–60, VII, pt. 1 (1993). See [[cal.1960-08-03.europe-and-the-alliance-2]]. Names: Norstad, Adenauer, Stikker, Blankenhorn. Check: where.'
+        base: '[FRUS 1958–60, VII, pt. 1, doc. 267](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d267) n.1 (telegram 1024 from Paris, Sept. 10, a summary; Central Files 375/9–1060; Norstad reported orally to the President Sept. 12). [[w.aapd-1961]], no. 56, 245 n.39. [[w.akten-zur-auswartigen-politik]], no. 11, 87 n.83. Made public: FRUS 1958–60, VII, pt. 1 (1993). See [[cal.1960-08-03.europe-and-the-alliance-2]]. Names: Norstad, Adenauer, Stikker. Check: where.'
         from: git merge lists/cal/196009.yaml
   - id: cal.1960-09-09.defense
     when: Sept. 9
@@ -25149,6 +25155,13 @@ entries:
     thread: west-germany
     c: The Bundestag debates on first reading the emergency-law draft with the drafts of an emergency-service law and an amendment to the Federal Services Act, and sends them to committee.
     n: '[[w.aapd-1961]], no. 229, 984 n.20. BT Stenographische Berichte, XLVII, 7174-7214, 7224-27 (not read). To check: BT Stenographische Berichte, XLVII, 7174-7214, 7224-27 (cited by [[w.aapd-1961]], 984 n.20).'
+  - id: cal.1960-09-28.west-germany-2
+    when: Sept. 28, 1960
+    date: '1960-09-28'
+    place: bonn
+    thread: west-germany
+    c: First reading in the Bundestag of the emergency-law draft with drafts of an emergency-service law and of an amendment to the Federal Services Act (Bundesleistungsgesetz) of 1956; referred to the committees.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 96, 480 n.10 (Stenographische Berichte, vol. 47, 7174–7214, 7224–27, cited there).'
   - id: cal.1960-09-29.soviet-union
     when: Sept. 29
     date: '1960-09-29'
@@ -25993,7 +26006,7 @@ entries:
     place: bonn
     thread: berlin-and-vienna
     c: Bonn, pressed by Washington, gives notice ending the interzonal trade agreement on Dec. 31.
-    n: FRUS 1958–60, IX, docs. [211](https://history.state.gov/historicaldocuments/frus1958-60v09/d211) (Kohler, Sept. 14, on trade as the sanction), [214](https://history.state.gov/historicaldocuments/frus1958-60v09/d214) (NSC, Sept. 21), [226](https://history.state.gov/historicaldocuments/frus1958-60v09/d226), [229](https://history.state.gov/historicaldocuments/frus1958-60v09/d229) (NSC, Oct. 6). See [[cal.1960-09-08.berlin-and-vienna]].
+    n: FRUS 1958–60, IX, docs. [211](https://history.state.gov/historicaldocuments/frus1958-60v09/d211) (Kohler, Sept. 14, on trade as the sanction), [214](https://history.state.gov/historicaldocuments/frus1958-60v09/d214) (NSC, Sept. 21), [226](https://history.state.gov/historicaldocuments/frus1958-60v09/d226), [229](https://history.state.gov/historicaldocuments/frus1958-60v09/d229) (NSC, Oct. 6). [[w.akten-zur-auswartigen-politik]], no. 129, 624 n.4. See [[cal.1960-09-08.berlin-and-vienna]].
     tags: [name:kohler-foy-d, a:place:bonn]
     time_range:
       - 1960-09-30T08:00Z
