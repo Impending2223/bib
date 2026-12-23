@@ -2803,3 +2803,9 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - The "Organisation des États" condemnation of Cuba the chronology dates July 28 (p. 478): which body and resolution.
 - The Abwehr documents, the Delouvrier note of July 27, Debré's letter of Nov. 25 and Boislambert's of Aug. 4: witnesses registered, not read.
 - The dossier behind de Gaulle's note to Tricot on a child named "de Gaulle" (p. 394 n.1): not in the copies read; `cal.1960-09.france-2`.
+## FRUS reading list 1966-01-3 (frus-1966-01-3, merged Dec. 23, 2026)
+- The days of the Haradh Conference and of Faisal's visit to Iran (FRUS 1964–68, XXI, doc. 386): the volume's Yemen chapter; Mecca radio and the Cairo press, Nov.–Dec. 1965; cal.1965-08-24.middle-east-yemen, cal.1966-01-20.middle-east-yemen.
+- The date of the report of the White House Conference on International Cooperation, with its "challenge inspections" (XI, doc. 112).
+- The days of Shelepin's visit to Hanoi and the text of the communiqué (IV, docs. 29, 30): Nhân Dân and the Soviet press, Jan. 1966; cal.1966-01.vietnam-diplomacy-3.
+- Taylor's Rusk–Gromyko record of Oct. 1, 1965 (XI, doc. 97), and the drafts of NSAM 341 (National Defense University, Taylor Papers, Box 63, Folder E): not read.
+- Which Vu was the DRV consul general at Rangoon (IV, doc. 33); whether "Pak" of XXIX, pt. 1, doc. 73 is Park Chung Hee (the register's tag, not confirmed by the copy).
