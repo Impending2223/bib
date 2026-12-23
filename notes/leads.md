@@ -2879,3 +2879,10 @@ Not found in the calendar; each from memory, to be found in a source before it i
 ### Threads
 
 - Guinea has no thread (C4): entries on Sékou Touré's government are filed under `africa`.
+
+## De Gaulle, Lettres, notes et carnets, tome 9, the year 1963 (lnc-09-1963, merged Dec. 23, 2026)
+
+- `cal.1963-02-07.philippines`: the volume prints "Peilhez, vice-président des Philippines" (pp. 423); written as Emmanuel Pelaez on the merger's assignment; check a Philippine source.
+- `cal.1963-03-01.france-2`: the ambassador to Brazil is printed "Baeyers" (p. 319); the calendar writes Baeyens.
+- Surnames only, left without name tags or register rows (no full name in the pages read): Giraud, Gosset, Baynas, Chabrand, Gérard, Damour, Vidal, Montoussé, Paucot, Merceron, Toutée, Vaxelaire, Ponchardier, Millet, Kergaravat, Rossard, de Pampelonne, General Détroyat.
+- Documents the editor's notes of 1963 point to, unread (no witness rows made): the Military Court of Justice's suppression (n.11); the reform of the Paris region, 1964 and 1968 (n.18); page 120 of Garçon's *L'Avocat et la morale* (n.24); the reproduction of the statement on Kennedy by radio, television and press (n.104); the NATO Standing Group (n.86).
