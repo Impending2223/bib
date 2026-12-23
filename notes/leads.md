@@ -3439,3 +3439,9 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - The Washington Assessment Team's report on Central America (XII, doc. 84 n.2, not found): `cal.1961-04.latin-america-2`.
 ### Names not settled
 - "Moore of Wilson Packing Co.", de la Torre (XII, doc. 173) and Sengier (XX, doc. 125): first names not given; `cal.1961-09-26.latin-america-2`, `cal.1961-09-27.latin-america-3`, `cal.1961-09-27.congo`.
+## FRUS Apr. 1-8, 1966 (frus-1966-04-1, Sonnet and Haiku readers, merged Dec. 23, 2026)
+### Sources not reached
+- XXVII, doc. 180: the memorandum on efforts to reactivate the ICC, not attached (NSF, Memos to the President, Rostow, vol. I): `cal.1966-04-02.cambodia`.
+- XXXIII, docs. 75 and 80, and Mosher and Harr, *Programming Systems and Foreign Affairs Leadership*, 146-57, on the Hitch Committee: `cal.1966-06.transition-and-staff`.
+- XXX, doc. 142, to which doc. 138 n.3 sends for Cline's own account of the talk with Chiang: `cal.1966-04-05.taiwan`.
+- XXII, docs. 124 and 126, the Shah's and Johnson's letters that doc. 128 sends to: `cal.1966-04-07.middle-east-iran-arms`.
