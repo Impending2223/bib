@@ -4042,57 +4042,19 @@ entries:
     date: '1965-12-19'
     thread: france
     also: [elections-1965]
-    c: De Gaulle is re-elected President of the Republic for seven years with 54.49 percent of votes cast, a result the editor says de Gaulle finds disappointing.{1} Mitterrand, his opponent, had the support both of the Communists and of Tixier-Vignancour.{2}
+    c: De Gaulle is re-elected President of the Republic, on the second ballot, for seven years with 54.49 percent of votes cast, a result the editor says de Gaulle finds disappointing.{1} Mitterrand, his opponent, had the support both of the Communists and of Tixier-Vignancour.{2}
     n: '[FRUS 1964–68, XII, doc. 55](https://history.state.gov/historicaldocuments/frus1964-68v12/d55) (n.3). [[w.gaulle-discours-et-messages-vol]], xxvi; [[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, Dec. 19, 1965; [[w.gaulle-lettres-notes-et-carnets-2]], the account of the year 1965 (disappointing to him). [[w.gaulle-discours-et-messages-5]], Feb. 21, 1966, on the election and the Ben Barka affair, n.26. [[w.gaulle-discours-et-messages-5]], Jan. 8, 1966, at the Élysée (headnote). Names: de Gaulle.'
     src:
-      c: e66c8ab2
+      c: cdba37ce
       rows:
         - 'w.gaulle-discours-et-messages-vol xxvi: 1'
         - 'w.gaulle-lettres-notes-et-carnets-2 Aide-mémoire chronologique, Dec. 19, 1965: 1'
         - 'w.gaulle-lettres-notes-et-carnets-2 the account of the year 1965: ?'
         - 'w.gaulle-discours-et-messages-5 Feb. 21, 1966, on the election and the Ben Barka affair, n.26: 2'
         - 'w.gaulle-discours-et-messages-5 Jan. 8, 1966, at the Élysée: ?'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v12/d55: 1'
     tags: [name:de-gaulle-charles]
     aliases: [cal.1965-12-19.elections-1965]
-    conflict:
-      - field: c
-        ours: De Gaulle is re-elected President of the Republic for seven years with 54.49 percent of votes cast, a result the editor says de Gaulle finds disappointing. Mitterrand, his opponent, had the support both of the Communists and of Tixier-Vignancour.
-        theirs: De Gaulle re-elected President of the Republic. The election is won on the second ballot.
-        base: De Gaulle re-elected President of the Republic.
-        from: git merge lists/cal/196512.yaml
-      - field: cuts
-        ours:
-          -
-            - 155
-            - '1'
-          -
-            - 246
-            - '2'
-        theirs:
-          -
-            - 47
-            - '1'
-          -
-            - 89
-            - '2'
-        base: null
-        from: git merge lists/cal/196512.yaml
-      - field: src
-        ours:
-          c: e66c8ab2
-          rows:
-            - 'w.gaulle-discours-et-messages-vol xxvi: 1'
-            - 'w.gaulle-lettres-notes-et-carnets-2 Aide-mémoire chronologique, Dec. 19, 1965: 1'
-            - 'w.gaulle-lettres-notes-et-carnets-2 the account of the year 1965: ?'
-            - 'w.gaulle-discours-et-messages-5 Feb. 21, 1966, on the election and the Ben Barka affair, n.26: 2'
-            - 'w.gaulle-discours-et-messages-5 Jan. 8, 1966, at the Élysée: ?'
-        theirs:
-          c: b301baad
-          rows:
-            - 'w.gaulle-discours-et-messages-vol xxvi: 1'
-            - 'https://history.state.gov/historicaldocuments/frus1964-68v12/d55: 2'
-        base: null
-        from: git merge lists/cal/196512.yaml
   - id: cal.1965-12-20.europe-and-the-alliance
     when: Dec. 20
     date: '1965-12-20'
