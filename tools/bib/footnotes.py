@@ -66,6 +66,7 @@ STYLE
     check:" (STYLE 7). VIA_PRINTS restores the old form ("88 & n.32 (citing the record)", STYLE 3) for comparison.
 """
 import collections
+import functools
 import re
 
 from . import claims, witnesses
@@ -559,8 +560,13 @@ def _clocks(s):
 
 def fold(s):
     """Comparison form: accents stripped, lower case, other than letters and digits to spaces."""
+    return _fold(str(s or ""))
+
+
+@functools.lru_cache(50_000)
+def _fold(s):
     import unicodedata
-    s = "".join(ch for ch in unicodedata.normalize("NFKD", str(s or "")) if not unicodedata.combining(ch))
+    s = "".join(ch for ch in unicodedata.normalize("NFKD", s) if not unicodedata.combining(ch))
     return " ".join(re.sub(r"[\W_]+", " ", s.lower().replace("đ", "d")).split())
 
 

@@ -28,6 +28,7 @@ import argparse
 import calendar
 import datetime
 import difflib
+import functools
 import gzip
 import html
 import json
@@ -42,6 +43,8 @@ from html.parser import HTMLParser
 from . import (build, calsplit, cjk, daybook, dayorder, firsts, footnotes, loose, perhaps, placepages, readmarks, store,
                smart, vispage, works, zhcite)
 
+KEEP_FILES = 60          # section files' entries kept, and versions of entries, in each process
+KEEP_VERSIONS = 12_000
 LANDED = {   # the commits, oldest first, where the change is not in the filing commit or the one before it (STYLE 1)
     "2026-12-02-frus-1960-08-4.yaml": ["9348df17be631025131fb020f9d8875ec811b3cc"],
     "2026-12-03-frus-1960-ednotes-2.yaml": ["962c33a241d20e970b884f27a8ee054891ac3b7f",
@@ -58,19 +61,19 @@ class Git:
     """Files and commits of the clone, the blobs through one `git cat-file --batch`."""
 
     def __init__(self, root):
-        self.root, self._cat, self._pid = root, None, None
+        self.root, self._cat, self._pid, self._files = root, None, None, {}
 
     def run(self, *args):
         return subprocess.run(["git", "-C", self.root, "-c", "core.quotepath=off", *args], check=True,
                               capture_output=True).stdout.decode("utf-8")
 
-    def read(self, rev, path):
-        """The file's text at rev, or None."""
+    def read(self, what):
+        """The text of a blob, by its name or as rev:path, or None."""
         if self._pid != os.getpid():                 # a forked worker keeps its own
             self._cat = subprocess.Popen(["git", "-C", self.root, "cat-file", "--batch"], stdin=subprocess.PIPE,
                                          stdout=subprocess.PIPE)
             self._pid = os.getpid()
-        self._cat.stdin.write(f"{rev}:{path}\n".encode("utf-8"))
+        self._cat.stdin.write(f"{what}\n".encode("utf-8"))
         self._cat.stdin.flush()
         head = self._cat.stdout.readline().split()
         if head[-1] == b"missing":
@@ -103,8 +106,22 @@ class Git:
         return commits[sha]
 
     def changed(self, sha, parent):
-        out = self.run("diff-tree", "-r", "--no-renames", "--name-only", parent, sha, "--", "lists/cal")
-        return [p for p in out.split("\n") if CAL_FILE.match(p)]
+        """The calendar files a commit changed: [(the blob before, the blob after)], None where there is none."""
+        out = self.run("diff-tree", "-r", "--no-renames", parent, sha, "--", "lists/cal")
+        rows = [line.split("\t") for line in out.split("\n") if line]
+        return [tuple(None if set(b) == {"0"} else b for b in head.split()[2:4])
+                for head, path in rows if CAL_FILE.match(path)]
+
+    def entries(self, blob):
+        """{id: its text} of a section file, by its blob; the last read are kept, for the patches after this one that
+        changed the same month."""
+        got = self._files.pop(blob, None)
+        if got is None:
+            got = blocks(self.read(blob) if blob else "")
+        self._files[blob] = got
+        while len(self._files) > KEEP_FILES:
+            del self._files[next(iter(self._files))]
+        return got
 
 
 # ---------------------------------------------------------------- a patch's change (STYLE 1)
@@ -132,17 +149,19 @@ def patch_ids(text):
     return list(ids), meta
 
 
-def blocks(text, want, into):
-    """The entries of a section file wanted, as text: only those are parsed."""
+def blocks(text):
+    """{id: its text} of a section file's entries: only those wanted are parsed."""
+    into = {}
     for part in re.split(r"\n(?= {2}- id: )", text or ""):
         m = re.match(r" {2}- id: ['\"]?([^\s'\"]+)", part)
-        if m and m.group(1) in want:
+        if m:
             into[m.group(1)] = part.rstrip()
+    return into
 
 
 def change(git, name, adding, commits):
     """(info, [(id, block before or None, block after or None)]) of one patch."""
-    ids, meta = patch_ids(git.read("HEAD", "inbox/merged/" + name) or "")
+    ids, meta = patch_ids(git.read("HEAD:inbox/merged/" + name) or "")
     want = set(ids)
     info = {"name": name, "named": len(want), "landed": name in LANDED, **meta}
     if not want:
@@ -155,9 +174,10 @@ def change(git, name, adding, commits):
             shas.append(c)
             others = max(others, len([n for n in c["added"] if n != name]))
             a, b = {}, {}
-            for path in git.changed(c["sha"], c["parent"]):
-                blocks(git.read(c["sha"], path), want, a)
-                blocks(git.read(c["parent"], path), want, b)
+            for old, now in git.changed(c["sha"], c["parent"]):
+                for blob, into in ((now, a), (old, b)):
+                    held = git.entries(blob)
+                    into.update((i, held[i]) for i in want & held.keys())
             for i in ids:
                 if (i not in a and i not in b) or a.get(i) == b.get(i):
                     continue
@@ -599,20 +619,34 @@ def heading(e):
     return [year, month, day]
 
 
-def entry_row(today, before, after):
-    """{h, html} for one entry's change, or None where nothing printed changed; `sort` for the calendar's order."""
+class Versions:
+    """The versions of entries, by their text: each read once and printed once while kept, since the version one patch
+    leaves is most often the one the next patch of the entry begins from."""
+
+    def __init__(self, today):
+        self.read = functools.lru_cache(KEEP_VERSIONS)(today.parse)
+        self.today, self.printed = today, functools.lru_cache(KEEP_VERSIONS)(self._printed)
+
+    def _printed(self, block):
+        """(its <li>, the fault of an old shape of the data or None)."""
+        v = self.read(block)
+        try:
+            return self.today.html(v), None
+        except Exception as err:                     # noqa: BLE001: an old shape of the data
+            return plain_li(v), f"{v.get('id')}: {type(err).__name__}: {err}"
+
+
+def entry_row(versions, was, now):
+    """{h, html} for one entry's change, from its text before and after, or None where nothing printed changed; `sort`
+    for the calendar's order."""
+    today, before, after = versions.today, versions.read(was), versions.read(now)
     mode = modes(before, after)
     if mode is None:
         return None
     e = after or before
 
-    def render(v):
-        try:
-            return today.html(v), None
-        except Exception as err:                     # noqa: BLE001: an old shape of the data
-            return plain_li(v), f"{v.get('id')}: {type(err).__name__}: {err}"
-    new, bad = render(e)
-    old, bad2 = render(before) if before is not None and after is not None else (new, None)
+    new, bad = versions.printed(was if after is None else now)
+    old, bad2 = versions.printed(was) if before is not None and after is not None else (new, None)
     if mode["gone"]:
         body = marked(new, "<li></li>", {"grey": False, "underline": False, "strike": True})
     elif mode["new"]:
@@ -651,14 +685,14 @@ WORK = {}
 
 def one(name):
     """One patch's file; (name, its line for the index, the renders that failed)."""
-    today, git, out = WORK["today"], WORK["git"], WORK["out"]
+    versions, git, out = WORK["versions"], WORK["git"], WORK["out"]
     info, pairs = change(git, name, WORK["adding"], WORK["commits"])
     if not info["named"]:
         return name, None, []
     rows, bad = [], []
     counts = {"new": 0, "changed": 0, "removed": 0}
     for _, was, now in pairs:
-        row = entry_row(today, today.parse(was), today.parse(now))
+        row = entry_row(versions, was, now)
         if row is None:
             continue
         counts[row.pop("kind")] += 1
@@ -691,10 +725,10 @@ def main(argv=None):
     names = a.only or sorted(n for n in os.listdir(os.path.join(store.ROOT, "inbox", "merged"))
                              if n.endswith(".yaml") and n in adding)
     os.makedirs(os.path.join(a.out, "patches", "p"), exist_ok=True)
-    WORK.update(git=git, adding=adding, commits=commits, out=a.out, today=Today(say))
+    WORK.update(git=git, adding=adding, commits=commits, out=a.out, versions=Versions(Today(say)))
     if a.jobs > 1 and len(names) > 1 and "fork" in multiprocessing.get_all_start_methods():
         with multiprocessing.get_context("fork").Pool(a.jobs) as pool:
-            done = pool.map(one, names, chunksize=4)
+            done = pool.map(one, names, chunksize=16)      # neighbours share versions and files
     else:
         done = [one(n) for n in names]
     index = sorted((line for _, line, _ in done if line), key=lambda x: x["n"])
