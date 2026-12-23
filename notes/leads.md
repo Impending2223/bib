@@ -3718,3 +3718,12 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - H.R. 12587, 12628, 12706 and 12452: CQ lists bills "similar to" them without giving their matter (the July 8 or 15 issue; the Record).
 - The day of the House vote on the Sugar Act extension on which Curtis voted (cal.1960-07-22.cuba-4).
 - "American Strategy and Strength", the House Republican Policy Committee task force's report: not read (cal.1960-06-20.defense).
+
+## CQ Weekly Report, July 29, 1960 (cq-1960-07-29, two Sonnet readers, merged Dec. 23, 2026)
+
+- Fletcher Knebel's copyright story of July 15 (cal.1960-07-01.elections-1960-kennedy-2): the Cowles newspapers.
+- The AFL-CIO's "Political Memo from COPE" dated July 18 (cal.1960-07-18.labor-2).
+- Lodge's RB-47 statement of July 25 (cal.1960-07-25.soviet-union): the Security Council's verbatim record (S/PV), for the day and words.
+- Proclamations 3358 and 3359 and Executive Order 10882: 25 Fed. Reg. 6945, 7145, 6869.
+- Rockefeller's July 8 memorandum to the platform committee (text at Weekly Report, July 22, 1960, p. 1312); cal.1960-07-09.elections-1960-5 may be the same paper, dated a day apart.
+- The Boxscore of July 29 gives days a day or more apart from the calendar's for six actions (Checks on cal.1960-03-28.school-aid, cal.1960-03-30.voting-rights, cal.1960-04-25.foreign-aid, cal.1960-06-15.school-aid, cal.1960-06-27.jobs-and-wages, cal.1960-07-02.cuba): the Daily Digest settles them.
