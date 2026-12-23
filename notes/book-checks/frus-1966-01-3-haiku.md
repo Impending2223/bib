@@ -1,0 +1,41 @@
+# FRUS 1964–68, Jan. 18–24, 1966 (frus-1966-01-3, Haiku reader, Dec. 22, 2026)
+
+Patch: `inbox/2026-12-22-frus-1966-01-3-haiku.yaml` (64 adds; `./bib patch-check` gives 0 errors). Witnesses: `inbox/witnesses/2026-12-22-frus-1966-01-3-haiku.yaml` (35 rows).
+
+## Copy and offset
+
+The FRUS print text, `/tmp/claude-0/s/530152238032/scratchpad/readers/texts/1966-01-3.txt` (1015 lines, 35 documents). No page offset: cites are by volume, document and footnote.
+
+## Pages read
+
+All 35 documents on `notes/frus-reading/1966-01-3.tsv`, whole, in the first pass (copy lines 2–1015). Editorial notes (docs 53, 117) read whole. Doc 352 (Haiti) read whole in the first pass; in the second pass its lines were searched for the points the entries cite, and its internal objectives section was then read. Nothing is left unread in this list.
+
+Second pass: every entry's `c`, `n` and tags were checked against the copy. The first draft had errors, all now corrected: the test-ban entry claimed a moratorium link and a UK public-support line the copy does not contain; the NPT entry invented a Rusk reply and a Vance remark; the Kohler entry invented papers handed over and troop figures; the Pakistan entry invented a Russian role; the Yemen cable entry invented an Islamic Pact point; the Shah entry invented a ministers' line; the Cyprus entry invented a Turkish Cypriot vote; the Bundy 23 Jan. transmittal (doc 116 n.1 names Read's cover memo of Jan. 24, not Bundy's of Jan. 23) was dropped (its ledger claim released); Byroade's telegram is 365, not an unnumbered cable, and Vu did not agree to keep contacts secret; the Spain search details are in paragraph C of doc 191 and stand.
+
+## Cites held up
+
+Checked against the copy: Bell (doc 28, Jan. 1–5 trip, port manager, the anti-inflation steps, the 650 to 900–1,000 mission); Ball (doc 29: the Jan. 17 Monday demarche, telegrams 773, 774 and 478, Bundy's 7 p.m. note, Nhan Dan of Jan. 16, Rapacki and telegram 1172); Byroade (doc 33, Rangoon telegram 365, 8 p.m., forwarded 4:15 p.m.); the Taylor letter and Bundy's memo (doc 50, 7:15 p.m. Jan. 19, the Jan. 21 "No—Not on this I hope" and the Jan. 24 diary entry 12:12 to 1:01 p.m.); Komer (docs 51, 263); Rusk (docs 52, 264, 254, 262); Califano's Jan. 15 memo (described in doc 52 n.2); McNamara to Wheeler (doc 112, X); Foster (docs 114, 115); the test ban (doc 112, XI, conversation of Jan. 19, drafted Jan. 27); ENDC message (doc 117, the six points listed, Public Papers Book I pp. 92–94); the Kosygin letter (doc 116, delivered 3 p.m. Jan. 24, Read's cover); Kohler (doc 37, telegram 2306, 4:30 p.m. receipt, 2297 the brief report); Rostow (doc 253); Spain (doc 191: telegram 871, paragraphs A–F, the Donovan report in C, Stathos in F); Korea (docs 73, 74: telegram 757 sent 1010Z, 762 sent 0415Z, Yi Hu-rak on Jan. 22); Indonesia (doc 188 with n.2 telegram 2092 and n.3 OCI 0481/66 and the Cuthell memo of Jan. 7; doc 189 telegram 969 at 1:48 p.m., n.3 telegram 2138 Jan. 22); Iran (docs 179 and 188, XXXIV: telegrams 1044, 1041); Yemen (doc 386 with nn.2–5: telegrams 1712, 584, 595, 1855); Israel (doc 263 Komer and n.2 telegram 716; doc 264); South Asia (doc 284, telegram 286 from Rawalpindi, the Jan. 18 call); Venezuela (doc 536, the meeting 12:56 to 1:14 p.m., the Anderson call from n.2 with its Tape F66.02, Side B, PNO 1, 12:40 p.m.); Cyprus (doc 219: telegram 367 of Jan. 24, n.2 telegrams 819 and 364, n.4 telegram 1765); Haiti (doc 352: the president for life in 1964, WRUL in July 1965, the arrests of July 1965, the unconfirmed Cayes training schools); the OCI paper (doc 30, OCI 0490/66: the three "actual deeds," Peking's "peace hoax," Shelepin, Brezhnev at Ulan Bator on Jan. 15, Podgorny on Dec. 30); the Bross and Karamessines memoranda (docs 242, 243).
+
+## New entries
+
+64 new ids (`./bib dupes` run on each; the high-scoring matches were reviewed and are distinct events, not duplicates). The chief ones: the Bell trip of Jan. 1–5 (`cal.1966-01-01.vietnam-pacification-2`) and the Bell teams (`cal.1966-01-01.vietnam-teams`); the Byroade meeting with Vu (`cal.1966-01-21.vietnam-pause-2`); Ball's Hanoi signal and the Vientiane demarche (`cal.1966-01-17`, `-19.vietnam-diplomacy`); the Taylor letter and the Jan. 19–24 antisubversion sequence; the test-ban and NPT entries (`cal.1966-01-19.testing-5`, `cal.1966-01-21.testing-npt-3`, `cal.1966-01-24.testing-npt-3`, `cal.1966-01-27.testing-npt`); Kohler and Le Chang in Moscow (`cal.1966-01-24.vietnam-diplomacy`); the Palomares protest from Spain (`cal.1966-01-21.spain-6`, `-22.spain`, `-22.spain-2`); the Korean troop talks (three entries); Indonesia (the Helmi plea, Komer, Rusk 969, the OCI and Cuthell papers, Galbraith's talk); the Haiti policy paper and the 1964 and 1965 facts; Iraq and the Shah's oil complaint; the Yemen telegrams; Israel's aircraft and Dimona; Pakistan (McConaughy with Ayub); Venezuela; Cyprus (four entries); the Bross and Karamessines memoranda (`cal.1966-01-20.intelligence-8`, `-4`).
+
+Existing entries were not edited. `cal.1966-01-19.vietnam-pacification` already tells the Bell memo, and `cal.1966-01-21.vietnam-pause` already tells Bundy's forwarding of the Vu meeting; the new entries add the trip and the meeting itself. The `follows:` links are set where the document gives the order.
+
+## New people rows
+
+Added to `sources/people.yaml`: `helmi`, `hassan-sabri-al-khouli`, `le-chang`, `stathos`, `yi-hu-rak`. Each has a single name as the record gives it (C14). Identifications made from the register (the names as the record gives them, with the register's keys): Aref (doc 179) is `aref-abdul-rahman-muhammad`; Cuthell (doc 188 n.3) is `cuthell-david-c`; Sagaz (doc 191) is `sagaz-angel`; "Pak" (doc 73, "President Pak") is `park-chung-hee`. Check: the Korean President is named only "Pak" in the record; the register's man is taken, not confirmed by the copy. Vu (the DRV consul general, doc 33) is named as "Vu" only and the register holds several men of that name, so he is untagged in the entries (the consul general is named by role). Check: which Vu.
+
+## Passed over
+
+Every unit of the 35 documents has an entry. Text not in the print: the NIE 4-66 body (doc 113: 22 pages not declassified; the entry tells the heading); doc 191 paragraphs 1G and 1H (not declassified); the attached annexes not printed (doc 28 Annex A; doc 50 Annex 1 and the draft NSAM of Annex 3; doc 262 enclosures 1 and 2; doc 53's NSAM drafts).
+
+## Leads
+
+Outside the list, pointed to by the documents, not read: Taylor's Oct. 1, 1965 Rusk–Gromyko memorandum (FRUS XI, doc. 97; cited by doc 262 n.3); Kohler's telegram 2297 (cited by doc 37); Sullivan's telegrams 773 and 774 and telegram 478, Vientiane, Jan. 19 (doc 29 nn.3–4; Tab A not printed); Gronouski's telegram 1172 (doc 29 n.5; its text is in the entry only by the print's description); the Polish ICC representative's report on Hanoi, Jan. 10–11 (doc 29, unnamed Western source); the date of Shelepin's Hanoi visit (doc 30 gives none); the OCI 0481/66 of Jan. 3 and Cuthell's memorandum of Jan. 7 (doc 188 n.3; both "To check" in the patch); the Califano memorandum of Jan. 15 (doc 52 n.2); Bundy's Jan. 20 covering note on Bell (doc 28 n.1); telegrams 227 to Rangoon and Herring, pp. 135–136 (doc 33 n.2); telegrams 867, 869 and 834 at Madrid (doc 191 n.2) and Deptel 703 (Korea, doc 73 n.2); the Seoul airgrams A-272, A-275 and A-276 and COMUSK 5436 (doc 73 nn.3–6); telegram 758 to Seoul (doc 74 n.9); the Dimona inspection date (doc 263; Barbour's telegram 716); the Kohler–Le Chang transcript, if any; Anderson's call transcript (LBJ Library, Tape F66.02); the Leoni letter (RG 59, POL 7 VEN); the Haiti paper's own assessments, not printed (doc 352 n.1); the Eshkol visit planning; the British Jan. 25 paper (doc 254); the PFIAB minutes of Jan. 25 (doc 242); the attachments to doc 243 (the 1957 agreement and 1961 instructions, "not found"). The Taylor Papers, NDU, Box 63, Folder E, holds the NSAM drafts (doc 53).
+
+Passed to the owner's queue as the candidates for a later reading: the OCI and Cuthell memoranda of Jan. 3 and 7 (doc 188 n.3); the Haiti paper's Cayes report source.
+
+## Leaveouts check
+
+`python3 tools/daybook/leaveouts.py` run on this note: see the final line of the report.
