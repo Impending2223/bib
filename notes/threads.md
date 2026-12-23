@@ -13,7 +13,7 @@ Scopes taken out of the statements, kept here:
 - King: Martin Luther King, Jr. (the owner, Nov. 15, 2026: "The MLK thread should drop 'and Washington.'"; the statement's "The President, the Attorney General, the Bureau" dropped with it).
 - Black nationalism: Black nationalism (the statement opens "Malcolm X and the Nation of Islam").
 - Civil rights organizations: their campaigns (Albany, Birmingham, the Freedom Rides, Freedom Summer, Selma, the March) are in the place and law threads; King has his own; Malcolm X and the Nation of Islam are in Black nationalism.
-- Africa: Africa, apart from the Congo (its own thread): South Africa, decolonization at the UN.
+- Africa: Africa, apart from the Congo (its own thread) and the countries with threads under it: decolonization at the UN, and the matter of several countries at once.
 - Sit-ins: the student sit-ins of 1960 at lunch counters, an event of their own; other segregation in public places is in Desegregation: public places, the Freedom Rides in their own thread.
 - Japan; Korea: each country, its governments and its alliance: the treaties, the visits (one thread until Oct. 21, 2026). A matter between the two (the treaty of 1965, Ōhira's offer) takes Korea, also Japan.
 - Labor disputes: strikes and lockouts, the emergency boards, the Taft-Hartley injunctions, the settlements, taken out of Jobs and wages (Oct. 21, 2026), the railroads' disputes its subthread; a strike in a State's or a city's thread, or in Steel, King or Students, takes Labor disputes in `also`. Jobs and wages keeps unemployment, depressed areas, wages, the unions' law (14(b), the Taylor Law).
@@ -65,6 +65,9 @@ The general rule for choosing an entry's threads is `rules/content.md`, C4. Thes
 - `comecon`: Albania, Bulgaria, Czechoslovakia, the GDR, Hungary, Poland, Romania, and the associate member Yugoslavia. Their governments, parties and churches, and their dealings with Moscow, with one another and with the West. Mongolia and Cuba are not in it. Yugoslavia is in it for the whole span. Albania stays in it after 1961.
 - `czechoslovakia`: a thread of its own at the top level, for Czechoslovakia's own business: the party, the government, the police, and their dealings abroad. "Soviet Union: Czechoslovakia" (`soviet-union-czechoslovakia`) is apart from it, for Moscow's dealings with Prague. An entry that is strongly both takes the other in `also:`.
 - `iran`: under `middle-east`: Iran's own business and its dealings abroad, the Iran Task Force included; oil in general stays in `oil`. `latin-america-british-guiana`: the colony to its independence as Guyana in 1966, and Guyana after.
+- `tanzania`, `uganda` (under `africa`), of Dec. 23, 2026: country threads under C4. `tanzania` holds Tanganyika before the union of 1964, and Zanzibar before and after it.
+- `belgium` (top level), of Dec. 23, 2026: its government, its part in the alliance and in Europe. Brussels on the Congo stays in `congo`, with `belgium` in `also:`; Spaak as NATO's Secretary General stays in the alliance's thread.
+- `nepal` (under `south-asia`), `guinea` (under `africa`), `latin-america-argentina`, `latin-america-uruguay`, `latin-america-mexico`: country threads of Dec. 23, 2026, under C4. `guinea` is the republic of Sékou Touré at Conakry: New Guinea is `west-new-guinea`, and Portuguese Guinea stays under `africa` or `portugal`. The border and the relations of Nepal and China take both `nepal` and `china-foreign`.
 - `egypt`, `syria`: under `middle-east`, as `iraq` and `israel` are. The United Arab Republic's government at Cairo is `egypt`, before and after 1961; Syria inside it, to September 1961, is `syria`. "Syria secedes" (`middle-east-syria`) stays apart from both, as `soviet-union-czechoslovakia` does from `czechoslovakia`: the break of 1961 between Cairo and Damascus, and what other governments did about it. An entry that is as much one country's takes that thread in `also:`. There is no thread for the UAR or for Nasser, who has his name tag.
 - `hungary`, `poland`, `bulgaria`, `romania`, `albania`: threads of their own at the top level, as `czechoslovakia` is, each for its country's own business: the party, the government, the police (in Poland the Church), and their dealings abroad. An entry that is as much the bloc's takes `comecon` in `also:`.
 - `morocco`, `libya`: under `africa`. The border war of 1963 stays in `africa-algeria-morocco`; the American base in Libya stays in `africa-wheelus`.
@@ -82,7 +85,7 @@ The general rule for choosing an entry's threads is `rules/content.md`, C4. Thes
 
 ### Country threads
 
-- `yugoslavia`, `italy`, `thailand`, `britain`, `france`, `west-germany` and `turkey` are country threads. The Holy See is not Italy and has no thread. The Turkish coup is Turkey: 1960 coup (`turkey-1960-coup`).
+- `yugoslavia`, `italy`, `thailand`, `britain`, `france`, `west-germany`, `east-germany` and `turkey` are country threads. East Germany's own business, and its government as an actor, is `east-germany`; the city, the wall and the four powers' dispute stay `berlin-and-vienna`. The Holy See is not Italy and has no thread. The Turkish coup is Turkey: 1960 coup (`turkey-1960-coup`).
 - Overseas Chinese (`overseas-chinese`) is a top-level thread. Communist parties abroad (`communist-parties-abroad`) is a top-level thread for the Communist parties of the noncommunist states; an entry on one is filed under its nation's thread, with the party thread in `also:`.
 - A passing mention of a country does not move an entry.
 - Brezhnev's receptions and visits with a foreign leader stay under Soviet Union: Leadership (`soviet-union-leadership`), with the visitor's country in `also:`.
@@ -105,3 +108,8 @@ The general rule for choosing an entry's threads is `rules/content.md`, C4. Thes
 ### Afghanistan and Ghana
 
 - `afghanistan` (top level) and `ghana` (under `africa`): country threads, made at the merge of frus-1961-10-1 under C4. An Afghan entry that is as much Pakistan's takes `south-asia` in `also:`.
+- `angola`, `somalia`, `south-africa`: under `africa`. `angola` is the rising and the war there; the government at Lisbon and its bases are `portugal` (top level); an entry on both takes the other in `also:`. `south-africa` takes South West Africa too.
+- `china-tibet`: under `china`: Tibet's affairs, and the Dalai Lama's dealings abroad with them; the border war stays in `china-india-war`.
+- `antarctica`: top level: the Antarctic Treaty and what governments did about Antarctica. The older entries of these six threads are still to be sorted into them.
+- `jordan` (under `middle-east`), `latin-america-chile` and `latin-america-brazil`: country threads, made at the merge of frus-1964-01-1 under C4.
+- `latin-america-colombia`: a country thread, wanted by the entries of frus-1961-10-4 (Vichada, Lleras), under C4.

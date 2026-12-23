@@ -537,6 +537,25 @@ entries:
         witness: w.urquhart-hammarskjold
         reads: Mar. 4
         at: '359'
+  - id: cal.1960-03-01.trade
+    when: Mar. 1
+    date: '1960-03-01'
+    thread: trade
+    c: The Tariff Commission is to hold hearings on cotton.
+    n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. Check: that it took place as announced.'
+  - id: cal.1960-03-01.elections-1960-primaries
+    when: Mar. 1
+    date: '1960-03-01'
+    thread: elections-1960-primaries
+    also: [elections-1960]
+    c: Florida closes filing for the Presidential and Congressional primaries, and Alabama for the Congressional primary.
+    n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the closing date listed). Check: that it took place as announced.'
+    src:
+      c: 42a38fc0
+      rows:
+        - 'w.cq-weekly-report Jan. 1, 1960, ii: all'
+        - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
+    tags: [state:fl, state:al]
   - id: cal.1960-03-02.latin-america-trip
     when: Mar. 2
     date: '1960-03-02'
@@ -2332,6 +2351,14 @@ entries:
     n: '[[w.rust-before-the-quagmire]], 171–172 and n.37. Made public: [[w.rust-before-the-quagmire]] (2012). To check: Steeves to Parsons, Mar. 4, 1960, JGPP, box 2, folder 56 (cited by [[w.rust-before-the-quagmire]], 172 n.37). Names: Parsons, Smith, Steeves. Check: the place (the memorandum gives none; a Department paper takes Washington).'
     tags: [name:steeves-john-m, name:parsons-j-graham, name:smith-horace-h]
     aliases: [cal.1960-03-04.laos-6]
+  - id: cal.1960-03-04.elections-1960-primaries
+    when: Mar. 4
+    date: '1960-03-04'
+    thread: elections-1960-primaries
+    also: [elections-1960]
+    c: Wisconsin closes filing for the Presidential primary.
+    n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. Check: that it took place as announced.'
+    tags: [state:wi]
   - id: cal.1960-03-05.voting-rights
     when: Mar. 5
     date: '1960-03-05'
@@ -2667,6 +2694,13 @@ entries:
       - 1960-03-05T05:00Z
     time_band: morning
     time_zone: Asia/Vientiane
+  - id: cal.1960-03-05.elections-1960-nixon
+    when: By Mar. 5
+    date: '1960-03-05'
+    thread: elections-1960-nixon
+    c: Finch orders 20,000 copies of Ralph de Toledano's biography of Nixon for national distribution.
+    n: '[[w.ambrose-nixon-1987]], 541. To check: C. H. Duell of Duell, Sloan & Pearce to Finch, Mar. 5, 1960, Vice Presidential Papers (cited by [[w.ambrose-nixon-1987]], 541 n.27). Names: Finch, de Toledano, Nixon. Check: the day of the order.'
+    tags: [name:finch-robert-h, name:ralph-de-toledano, name:nixon-richard-m]
   - id: cal.1960-03-06.cuba
     when: Mar. 6
     date: '1960-03-06'
@@ -2857,6 +2891,18 @@ entries:
     c: Michael Scott, at Accra, telegraphs the Committee's Chairman asking that a body be appointed to investigate the allegations of Judge Hall's commission on the Windhoek riots and the responsibility of petitioners.
     n: 'U.N. doc. [A/AC.73/3](https://documents.un.org/api/symbol/access?s=A/AC.73/3&l=en&t=pdf), 117 (petition 41, received Mar. 6). Check: the wording, read from a poor copy. Check: the day sent; the record gives the day received. Names: Scott.'
     tags: [name:michael-scott, ok:fields-time, a:place:accra, a:place:windhoek]
+  - id: cal.1960-03-06.elections-1960
+    when: Mar. 6
+    date: '1960-03-06'
+    thread: elections-1960
+    c: New Mexico closes filing for the Congressional primary.
+    n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the closing date listed). Check: that it took place as announced.'
+    src:
+      c: 8c24af86
+      rows:
+        - 'w.cq-weekly-report Jan. 1, 1960, ii: all'
+        - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
+    tags: [state:nm]
   - id: cal.1960-03-06.africa-2
     when: Mar. 6
     date: '1960-03-06'
@@ -3341,6 +3387,35 @@ entries:
         - 'w.gaulle-lettres-notes-et-carnets 335–37: 1'
         - 'w.gaulle-lettres-notes-et-carnets 336: 2'
     tags: [name:de-gaulle-charles, ok:fields-place]
+  - id: cal.1960-03-07.elections-1960
+    when: Mar. 7
+    date: '1960-03-07'
+    thread: elections-1960
+    c: Maryland closes filing for the Congressional primary.
+    n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the closing date listed). Check: that it took place as announced.'
+    src:
+      c: f3ede355
+      rows:
+        - 'w.cq-weekly-report Jan. 1, 1960, ii: all'
+        - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
+    tags: [state:md]
+  - id: cal.1960-03-07.congress-powell
+    when: Mar. 7
+    date: '1960-03-07'
+    place: new-york-city
+    thread: congress-powell
+    also: [crime-and-hijacking]
+    c: Rep. Adam C. Powell Jr. (D, N.Y.) is to go on trial for income tax evasion in the U.S. District Court, New York.{2} His trial was put off on Dec. 31 from an earlier date to let him prepare against added charges by the Government.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, ii, 59. [[w.cq-weekly-report]], Jan. 15, 1960, iii. Names: Powell. Check: that it took place as announced.'
+    src:
+      c: 25da0ec1
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, ii, 59: 2, 3'
+        - 'w.cq-weekly-report Jan. 15, 1960, iii: 2'
+    tags: [name:powell-adam-clayton-jr]
   - id: cal.1960-03-08.cuba
     when: Mar. 8
     date: '1960-03-08'
@@ -3399,7 +3474,7 @@ entries:
     place: new-hampshire
     thread: elections-1960
     c: 'New Hampshire primary.{1} Republican: Nixon over Rockefeller (write-in), 65,204 to 2,745, 89.3 percent.{2} Democratic: Kennedy over others, 43,372 to 7,527, 85.2 percent.{3}'
-    n: 'N.H. *Manual for the General Court*, no. 37 (1961), pp. [284](https://archive.org/details/manualforgeneral37newh/page/n313), [382](https://archive.org/details/manualforgeneral37newh/page/n413). CQ Guide 6th (2010) 404. [[w.sorensen-kennedy]], 132–33 (Kennedy''s record vote); [[w.white-making-of-the-president]], 80 n.1, 118; [[w.gifford-center-cannot-hold]], 43 (Rockefeller''s write-ins in New Hampshire''s March contest; her figures differ: see the Check); [[w.obrien-no-final-victories]], 62, 64 (the first primary, New Hampshire, Mar. 8; Kennedy over Paul Fisher, a California penmaker, "by a nine-to-one margin"; not the totals or the Republican side). Names: Kennedy, Nixon, Nelson Rockefeller. Check: Gifford, [[w.gifford-center-cannot-hold]], 43, gives Nixon 65,077 to Rockefeller''s 2,890 write-ins.'
+    n: 'N.H. *Manual for the General Court*, no. 37 (1961), pp. [284](https://archive.org/details/manualforgeneral37newh/page/n313), [382](https://archive.org/details/manualforgeneral37newh/page/n413). CQ Guide 6th (2010) 404. [[w.sorensen-kennedy]], 132–33 (Kennedy''s record vote); [[w.white-making-of-the-president]], 80 n.1, 118; [[w.gifford-center-cannot-hold]], 43 (Rockefeller''s write-ins in New Hampshire''s March contest; her figures differ: see the Check); [[w.obrien-no-final-victories]], 62, 64 (the first primary, New Hampshire, Mar. 8; Kennedy over Paul Fisher, a California penmaker, "by a nine-to-one margin"; not the totals or the Republican side); [[w.cq-weekly-report]], Jan. 1, 1960, ii, 1. Names: Kennedy, Nixon, Nelson Rockefeller. Check: Gifford, [[w.gifford-center-cannot-hold]], 43, gives Nixon 65,077 to Rockefeller''s 2,890 write-ins.'
     src:
       c: 329a88ed
       rows:
@@ -3408,6 +3483,7 @@ entries:
         - 'w.white-making-of-the-president 80 n.1, 118: 1, 3'
         - 'w.gifford-center-cannot-hold 43: 1'
         - 'w.obrien-no-final-victories 62, 64: 1'
+        - 'w.cq-weekly-report Jan. 1, 1960, ii, 1: date'
     tags: [primary:1960-03-08, name:kennedy-john-f, name:nixon-richard-m, name:rockefeller-nelson, a:place:new-hampshire]
     short: the primaries, Mar. 8 to June 7 (CQ's returns)
     time_range:
@@ -3909,6 +3985,21 @@ entries:
     c: De Gaulle receives Theodor Heuss, former president of the Federal Republic of Germany.
     n: '[[w.gaulle-lettres-notes-et-carnets]], 308. Made public: [[w.gaulle-lettres-notes-et-carnets]] (1985). Names: de Gaulle, Heuss.'
     tags: [name:de-gaulle-charles, name:heuss-theodor]
+  - id: cal.1960-03-08.elections-1960-primaries
+    when: Mar. 8
+    date: '1960-03-08'
+    thread: elections-1960-primaries
+    also: [elections-1960]
+    c: Massachusetts closes filing for the Presidential primary.
+    n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. Check: that it took place as announced.'
+    tags: [state:ma]
+  - id: cal.1960-03-08.space-9
+    when: Mar. 8–10 and Apr. 5–7
+    date: '1960-03-08'
+    place: washington
+    thread: atomic-power
+    c: The Joint Committee on Atomic Energy is to hold authorization hearings.
+    n: '[[w.cq-weekly-report]], Jan. 15, 1960, iii. Check: that it took place as announced.'
   - id: cal.1960-03-09.sit-ins
     when: Mar. 9
     date: '1960-03-09'
@@ -4276,6 +4367,40 @@ entries:
     c: The Department tells Berckemeyer, the Peruvian Ambassador, of its deep concern at demands in Peru for annulment of the La Brea y Pariñas award, which would badly hurt the climate for U.S. investment. The U.S. opposes unilateral annulment of an international award and agreement, but not change by negotiation, and understands the company is more than anxious to convert to a concession under the Petroleum Code.
     n: '[FRUS 1958–60, V, microfiche supp., doc. PE–40](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/pe_d40) n.2 (the Department''s telegram 631 to Lima, Mar. 9; Central Files 823.2553/3–960). Made public: FRUS 1958–60, V, microfiche supp. (1991). To check: telegram 631 (cited by FRUS 1958–60, V, microfiche supp., doc. PE–40 n.2). Names: Berckemeyer. Check: the day of the call.'
     tags: [name:berckemeyer-fernando, a:polity:pe]
+  - id: cal.1960-03-09.elections-1960-primaries
+    when: Mar. 9
+    date: '1960-03-09'
+    thread: elections-1960-primaries
+    also: [elections-1960]
+    c: California closes filing for the Presidential primary.
+    n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. Check: that it took place as announced.'
+    tags: [state:ca]
+  - id: cal.1960-03-10.elections-1960-primaries
+    when: Mar. 10
+    date: '1960-03-10'
+    thread: elections-1960-primaries
+    also: [elections-1960]
+    c: New Jersey closes filing for the Presidential and Congressional primaries.
+    n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the closing date listed). Check: that it took place as announced.'
+    src:
+      c: c5e902a6
+      rows:
+        - 'w.cq-weekly-report Jan. 1, 1960, ii: all'
+        - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
+    tags: [state:nj]
+  - id: cal.1960-03-11.elections-1960-primaries
+    when: Mar. 11
+    date: '1960-03-11'
+    thread: elections-1960-primaries
+    also: [elections-1960]
+    c: Nebraska closes filing for the Presidential and Congressional primaries. Oregon closes filing for the Congressional primary, and for petitions to enter a name in the Presidential primary.
+    n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the closing date listed). Check: that it took place as announced.'
+    src:
+      c: 96600b76
+      rows:
+        - 'w.cq-weekly-report Jan. 1, 1960, ii: all'
+        - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
+    tags: [state:ne, state:or]
   - id: cal.1960-03-09.china-organization
     when: Mar. 9
     date: '1960-03-09'
@@ -6174,6 +6299,13 @@ entries:
     c: Herter receives Ben-Gurion at his home. Ben-Gurion comes away greatly encouraged, by his own account, and takes Herter's reply on anti-aircraft missiles as positive.
     n: '[FRUS 1958–60, XIII, doc. 151](https://history.state.gov/historicaldocuments/frus1958-60v13/d151) (Ben-Gurion''s message of June 9: "our conversation in your home on March 13"). Made public: FRUS 1958–60, XIII (1992). See [[cal.1960-03-13.middle-east]]. Names: Herter, Ben-Gurion. Check: the hour and who else was there.'
     tags: [name:herter-christian-a, name:ben-gurion-david]
+  - id: cal.1960-03-13.farm
+    when: Mar. 13–17
+    date: '1960-03-13'
+    place: denver
+    thread: farm
+    c: The National Farmers Union is to meet in convention at Denver.
+    n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. Check: that it took place as announced.'
   - id: cal.1960-03-14.cuba
     when: Mar. 14
     date: '1960-03-14'
@@ -6182,7 +6314,7 @@ entries:
     follows:
       - cal.1960-03-14.cuba-bay-of-pigs
     c: 'The Special Group at the White House, Dulles and King attending: what if Fidel and Raúl Castro and Guevara "should disappear simultaneously." Burke: the Communists the only organized group in Cuba, they might take control. Dulles: that might ease a multilateral action by the OAS.{1} The group considers the CIA''s draft plan for the overthrow of the Castro regime.{2} Dulles presents a "General Covert Action Plan for Cuba": the CIA to be authorized to unify the anti-Castro groups and to pick and train their guerrilla leaders in the U.S. or elsewhere. Gray, concerned at the CIA''s estimate that no large paramilitary effort is feasible in less than eight months, asks whether a crash program could speed the training. Also discussed: the radio''s site, the choice of exiles, the budget ($900,000 for fiscal 1960, $1.6–1.7 million for 1961). The CIA to revise the paper and present it to the President later in the week.{3} By the CIA''s internal history, the meeting is wholly on Cuba, and Burke, Rubottom, Bissell and King attend.{4}'
-    n: '[S. Rep. No. 94-465, 93–94 (1975)](https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94465.pdf#page=104) (the minutes). [[w.fursenko-one-hell-of-a]], 43 (the Special Group meets on the CIA''s draft plan, dated Mar. 15); [[w.sen-church-alleged-assassination-plots]], 115–16 (Gray''s testimony, July 9, 1975: the meetings of Mar. 10 and Mar. 14 dealt with plans to overthrow the Castro government; the general covert action plan came out of the March meetings); [[w.pfeiffer-official-history-of-the]], III, 66–69; [[w.pfeiffer-official-history-of-the]], III, 66, and 66 n.43 (the meeting is of Mar. 14; King''s memorandum for the record on it, "Special Group Meeting, 14 Mar 60", is dated Mar. 15); [[w.pfeiffer-official-history-of-the]], III, 67–68 (King''s record of the question and of Burke''s and Dulles''s answers; not the place); [[w.jackson-allen-welsh-dulles-as]], 116. Made public: the Church Committee''s interim report, Nov. 20, 1975. The day: Pfeiffer dates the meeting Mar. 14 and gives King''s memorandum for the record on it, "Special Group Meeting, 14 Mar 60," as of Mar. 15 ([[w.pfeiffer-official-history-of-the]], III, 66, and 66 n.43); S. Rep. No. 94-465, 93, prints that memorandum as of Mar. 15, and Fursenko and Naftali''s "March 15" ([[w.fursenko-one-hell-of-a]], 43) is most likely its date. The order: after [[cal.1960-03-14.cuba-bay-of-pigs]], [[w.pfeiffer-official-history-of-the]], III, 65 ("Prior to the 14 March meeting"). See [[cal.1960-03-09.cuba]]. Names: Dulles, King, Burke, Castro, Raúl Castro, Guevara, Rubottom, Bissell.'
+    n: '[FRUS 1961–63, X–XII, microfiche supp., doc. 259](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d259) (the CIA chronology). [S. Rep. No. 94-465, 93–94 (1975)](https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94465.pdf#page=104) (the minutes). [[w.fursenko-one-hell-of-a]], 43 (the Special Group meets on the CIA''s draft plan, dated Mar. 15); [[w.sen-church-alleged-assassination-plots]], 115–16 (Gray''s testimony, July 9, 1975: the meetings of Mar. 10 and Mar. 14 dealt with plans to overthrow the Castro government; the general covert action plan came out of the March meetings); [[w.pfeiffer-official-history-of-the]], III, 66–69; [[w.pfeiffer-official-history-of-the]], III, 66, and 66 n.43 (the meeting is of Mar. 14; King''s memorandum for the record on it, "Special Group Meeting, 14 Mar 60", is dated Mar. 15); [[w.pfeiffer-official-history-of-the]], III, 67–68 (King''s record of the question and of Burke''s and Dulles''s answers; not the place); [[w.jackson-allen-welsh-dulles-as]], 116. Made public: the Church Committee''s interim report, Nov. 20, 1975. The day: Pfeiffer dates the meeting Mar. 14 and gives King''s memorandum for the record on it, "Special Group Meeting, 14 Mar 60," as of Mar. 15 ([[w.pfeiffer-official-history-of-the]], III, 66, and 66 n.43); S. Rep. No. 94-465, 93, prints that memorandum as of Mar. 15, and Fursenko and Naftali''s "March 15" ([[w.fursenko-one-hell-of-a]], 43) is most likely its date. The order: after [[cal.1960-03-14.cuba-bay-of-pigs]], [[w.pfeiffer-official-history-of-the]], III, 65 ("Prior to the 14 March meeting"). See [[cal.1960-03-09.cuba]]. Names: Dulles, King, Burke, Castro, Raúl Castro, Guevara, Rubottom, Bissell.'
     src:
       c: 8721a14c
       rows:
@@ -6881,6 +7013,14 @@ entries:
     c: The British Ambassador confirms to Zellweger, in strict confidence, the substance of item 4 of Zellweger's letter of Mar. 11. Britain's reply to the USSR took the position that there was no reason to follow up the appeal, the ICC having completed its work. On its analysis of the latest Soviet and Chinese DRV statement, Britain thinks the USSR shares its view and considers the appeal a propaganda tactic. On the Prince and his colleagues, Britain favors release at a suitable time, given the lack of evidence, and so told Khamphan, who answered that the matter is not for the caretaker government.
     n: 'Zellweger to the Secretary-General, Vientiane, Mar. 14, 1960, cable no. 108 (dated 0749), [file p. 128](https://weburn.kb.se/handskrifter/559/004351559,7000004.pdf#page=128) (Hammarskjöld papers, Royal Library, Stockholm). Names: Zellweger, Khamphan. Check: the day of the British Ambassador''s talk with Zellweger, between Mar. 11 and 14; whether "the Prince" is Souphanouvong, as it seems; the ambassador, Lincoln, is not named in the cable.'
     tags: [name:zellweger, name:khamphan-panya, ok:fields-time, a:polity:uk]
+  - id: cal.1960-03-14.elections-1960-primaries
+    when: Mar. 14
+    date: '1960-03-14'
+    thread: elections-1960-primaries
+    also: [elections-1960]
+    c: Maryland closes filing for the Presidential primary.
+    n: '[[w.cq-weekly-report]], Jan. 1, 1960, ii. Check: that it took place as announced.'
+    tags: [state:md]
   - id: cal.1960-03-15.berlin-and-vienna
     when: Mar. 15
     date: '1960-03-15'
@@ -6904,7 +7044,7 @@ entries:
     follows:
       - cal.1960-03-15.testing-2
     c: 'Ten-Nation Disarmament Committee opens at Geneva: five NATO, five Warsaw Pact.{1} Eaton for the United States.{2}'
-    n: 'Letter to Frederick M. Eaton, [1960–61 Pub. Papers 290](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=342) (Mar. 12, 1960). [[w.watson-into-the-missile-age]], 715 (the conference set for Mar. 15; the five Western powers). The order: after [[cal.1960-03-15.testing-2]], the instructions came "On the morning of the opening," before his remarks of the opening day ([FRUS 1958–60, III, microfiche supp., doc. 545](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d545)). To check: [[w.divine-blowing-on-the-wind]]; [[w.jacobson-diplomats-scientists-and-politicians]]; [[w.kistiakowsky-scientist-at-the-white]]; [[w.hitchcock-age-of-eisenhower]]; the delegation''s briefing papers, "Evolution of U.S. Disarmament Position at Ten Nation Conference" and "U.S. Position for Disarmament Negotiations," Mar. 8, 1960, OASD(ISA) files (cited by [[w.watson-into-the-missile-age]], 715 n.144). Names: Eaton.'
+    n: 'Letter to Frederick M. Eaton, [1960–61 Pub. Papers 290](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=342) (Mar. 12, 1960). [[w.watson-into-the-missile-age]], 715 (the conference set for Mar. 15; the five Western powers); [[w.cq-weekly-report]], Jan. 8, 1960, 44 (the date the Soviets accepted, announced Dec. 28). The order: after [[cal.1960-03-15.testing-2]], the instructions came "On the morning of the opening," before his remarks of the opening day ([FRUS 1958–60, III, microfiche supp., doc. 545](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d545)). To check: [[w.divine-blowing-on-the-wind]]; [[w.jacobson-diplomats-scientists-and-politicians]]; [[w.kistiakowsky-scientist-at-the-white]]; [[w.hitchcock-age-of-eisenhower]]; the delegation''s briefing papers, "Evolution of U.S. Disarmament Position at Ten Nation Conference" and "U.S. Position for Disarmament Negotiations," Mar. 8, 1960, OASD(ISA) files (cited by [[w.watson-into-the-missile-age]], 715 n.144). Names: Eaton.'
     src:
       c: 59712bfe
       rows:
@@ -6912,6 +7052,7 @@ entries:
         - 'w.watson-into-the-missile-age 715: 1'
         - 'via w.watson-into-the-missile-age 715 n.144a: 1'
         - 'via w.watson-into-the-missile-age 715 n.144b: 1'
+        - 'w.cq-weekly-report Jan. 8, 1960, 44: 1, 2'
     tags: [name:eaton-frederick-m, a:place:geneva, a:place:warsaw, a:polity:us]
     short: the Ten-Nation Committee
     time_range:
@@ -6939,7 +7080,7 @@ entries:
     date: '1960-03-15'
     thread: sit-ins
     c: 'Atlanta''s students sit in at public cafeterias; arrests.{1} Orangeburg, S.C.: students of Claflin and South Carolina State march from the campuses; fire hoses and tear gas; nearly four hundred arrested, many held in an open stockade.{2}'
-    n: 'Check the count of arrests. [[w.branch-parting-the-waters]], 283, 286. To check: *Atlanta Daily World*, Mar. 16, 1960, at 1 (cited by [[w.branch-parting-the-waters]], 286 n.8); [[w.morris-origins-of-the-civil]], 204 (cited by [[w.branch-parting-the-waters]], 283 n.1); [[w.morris-origins-of-the-civil]], 209 (cited by [[w.branch-parting-the-waters]], 283 n.2); Charles McDew, oral history (cited by [[w.branch-parting-the-waters]], 283 n.3). See [[cal.1960-03-09.sit-ins]]. Check: Branch, 283, puts the Orangeburg march on the day of the Montgomery students'' prayer service at the Capitol, Mar. 1, and counts 388 arrested.'
+    n: 'Check the count of arrests. [[w.branch-parting-the-waters]], 283, 286; [[w.civil-rights-commission-hearings-1963]], 173 (Orangeburg State College students hosed after sit-ins; the day not given). To check: *Atlanta Daily World*, Mar. 16, 1960, at 1 (cited by [[w.branch-parting-the-waters]], 286 n.8); [[w.morris-origins-of-the-civil]], 204 (cited by [[w.branch-parting-the-waters]], 283 n.1); [[w.morris-origins-of-the-civil]], 209 (cited by [[w.branch-parting-the-waters]], 283 n.2); Charles McDew, oral history (cited by [[w.branch-parting-the-waters]], 283 n.3). See [[cal.1960-03-09.sit-ins]]. Check: Branch, 283, puts the Orangeburg march on the day of the Montgomery students'' prayer service at the Capitol, Mar. 1, and counts 388 arrested.'
     src:
       c: 7749b5de
       rows:
@@ -6949,6 +7090,7 @@ entries:
         - 'via w.branch-parting-the-waters 283 n.1: 2'
         - 'via w.branch-parting-the-waters 283 n.2: 2'
         - 'via w.branch-parting-the-waters 283 n.3: 2'
+        - 'w.civil-rights-commission-hearings-1963 173: ?'
     tags: [a:place:atlanta, a:place:orangeburg, a:place:south-carolina]
     short: Orangeburg
   - id: cal.1960-03-15.legislatures
@@ -8514,7 +8656,7 @@ entries:
       '10': '9'
       '11': '9'
       '12': '9'
-    n: 'FRUS 1958–60, VI, docs. [481](https://history.state.gov/historicaldocuments/frus1958-60v06/d481) (the paper), [486](https://history.state.gov/historicaldocuments/frus1958-60v06/d486) (the meeting, 2:30 p.m.); [FRUS 1961–63, X, doc. 231](https://history.state.gov/historicaldocuments/frus1961-63v10/d231), pars. 1–4 (Taylor''s Memorandum No. 1, June 13, 1961: the paper approved Mar. 17, its four parts). Made public: in part (the training of Cuban exiles, no day given), [[w.nixon-six-crises]], 352 (1962); in part (the order of Mar. 17 to train them, "mainly in Guatemala"), [[w.eisenhower-white-house-years]], 533 (1965); in part, *Declassified Documents*, 1985 (FRUS''s source note to doc. 481); FRUS 1958–60, VI (1991), the paper and the memorandum of the meeting with parts still not declassified. [[w.watson-into-the-missile-age]], 764 (the plan''s four parts; the President''s approval in principle); [[w.nixon-rn]], 203 (Nixon present at the meeting that authorized the training of exiles; no date); [[w.jones-bay-of-pigs]], 19 (the approval; the program''s four parts); [[w.bissell-reflections-of-a-cold]], 153 (the program presented; "only two or three governmental people"); [[w.nixon-six-crises]], 352 (early in 1960, by Nixon''s account at his urging: arms, ammunition and training for Cuban exiles); [[w.paterson-contesting-castro]], 258 (in March 1960 Eisenhower orders the CIA to train exiles for an invasion); [[w.fursenko-khrushchevs-cold-war]], 304 (the 5412 Committee''s program of Mar. 16: a "responsible, appealing and unified Cuban opposition"); [[w.poole-joint-chiefs-of-staff]], 108 (Mar. 17: Eisenhower approves a CIA "paramilitary" plan, exiles trained abroad to infiltrate Cuba; not the title, the 5412 Committee, the radio, the network, the eight months, the two or three Americans or those present); [[w.pfeiffer-official-history-of-the]], III, 72–74 (the meeting at 1430 hours; those present; "two or three" Americans in touch with the groups; the four courses of action); [[w.pfeiffer-official-history-of-the]], III, 75–76 (the budget approved); [[w.pfeiffer-official-history-of-the]], III, 73–74 (Anderson''s concern for the U.S. firms in Cuba; Nixon''s on capital, the firms and tourism; not Rubottom''s answer); [[w.eisenhower-white-house-years]], 533 (his order to the CIA of Mar. 17 to begin training Cuban exiles, mainly in Guatemala; no exile leader yet whom he could recognize as head of a government in exile); [[w.pfeiffer-official-history-of-the]], III, 207 (the approval, "on or about 17 March"); [[w.pfeiffer-official-history-of-the]], III, 248–49, 249 n.7 (Nixon''s comments: new capital, the private firms, tourism; not Rubottom''s answer; the note lists Goodpaster''s memorandum of the conference, Mar. 18); [[w.jackson-allen-welsh-dulles-as]], 118; [[w.rust-before-the-quagmire]], 159 n.5 (the approval, later that day in the Oval Office); [[w.jackson-allen-welsh-dulles-vol-1]], 105 (Mar. 17, the planning paper approved). [[w.fursenko-one-hell-of-a]], 43–44 (the approval; "Everyone must be prepared to swear that he has not heard of it"). Bonsal''s return, which this line gave, was agreed at the President''s conference with Herter and Goodpaster at 11 a.m., after the NSC meeting ([FRUS 1958–60, VI, doc. 484](https://history.state.gov/historicaldocuments/frus1958-60v06/d484) and n.1: [[cal.1960-03-17.cuba-7]]); the record of this meeting at 2:30 p.m. (doc. 486) does not mention it, and FRUS''s note to doc. 488 takes Herter''s "the day before" (Mar. 19) to mean the 11 a.m. conference. Check: Dulles''s memorandum to Taylor of June 1, 1961 gives the President''s approval of the policy paper as Mar. 16, 1960 ([[w.jackson-allen-welsh-dulles-as]], 117); Jackson''s own text has Mar. 17 (118). To check: [[w.rabe-eisenhower-and-latin-america]]; [[w.bohning-castro-obsession]]; [[w.operation-zapata]]; [[w.rasenberger-brilliant-disaster]]; [[w.schoultz-that-infernal-little-cuban]]; [[w.ambrose-eisenhower]]; [[w.wyden-bay-of-pigs]]; [[w.higgins-perfect-failure]]; [[w.gleijeses-ships-in-the-night]]; [[w.bay-of-pigs-declassified]]; [[w.bay-of-pigs-invasion-playa-giron-chronology]]; King, memorandum, Mar. 21, 1960, "Policy Meeting on General Covert Action Plan for Cuba, 17 Mar 60" (cited by [[w.pfeiffer-official-history-of-the]], III, 74 n.50). Names: Eisenhower, Nixon, Herter, Dulles, Bissell, Castro, Anderson, Rubottom, Gray.'
+    n: '[FRUS 1961–63, X–XII, microfiche supp., doc. 259](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d259) (the CIA chronology). FRUS 1958–60, VI, docs. [481](https://history.state.gov/historicaldocuments/frus1958-60v06/d481) (the paper), [486](https://history.state.gov/historicaldocuments/frus1958-60v06/d486) (the meeting, 2:30 p.m.); [FRUS 1961–63, X, doc. 231](https://history.state.gov/historicaldocuments/frus1961-63v10/d231), pars. 1–4 (Taylor''s Memorandum No. 1, June 13, 1961: the paper approved Mar. 17, its four parts). Made public: in part (the training of Cuban exiles, no day given), [[w.nixon-six-crises]], 352 (1962); in part (the order of Mar. 17 to train them, "mainly in Guatemala"), [[w.eisenhower-white-house-years]], 533 (1965); in part, *Declassified Documents*, 1985 (FRUS''s source note to doc. 481); FRUS 1958–60, VI (1991), the paper and the memorandum of the meeting with parts still not declassified. [[w.watson-into-the-missile-age]], 764 (the plan''s four parts; the President''s approval in principle); [[w.nixon-rn]], 203 (Nixon present at the meeting that authorized the training of exiles; no date); [[w.jones-bay-of-pigs]], 19 (the approval; the program''s four parts); [[w.bissell-reflections-of-a-cold]], 153 (the program presented; "only two or three governmental people"); [[w.nixon-six-crises]], 352 (early in 1960, by Nixon''s account at his urging: arms, ammunition and training for Cuban exiles); [[w.paterson-contesting-castro]], 258 (in March 1960 Eisenhower orders the CIA to train exiles for an invasion); [[w.fursenko-khrushchevs-cold-war]], 304 (the 5412 Committee''s program of Mar. 16: a "responsible, appealing and unified Cuban opposition"); [[w.poole-joint-chiefs-of-staff]], 108 (Mar. 17: Eisenhower approves a CIA "paramilitary" plan, exiles trained abroad to infiltrate Cuba; not the title, the 5412 Committee, the radio, the network, the eight months, the two or three Americans or those present); [[w.pfeiffer-official-history-of-the]], III, 72–74 (the meeting at 1430 hours; those present; "two or three" Americans in touch with the groups; the four courses of action); [[w.pfeiffer-official-history-of-the]], III, 75–76 (the budget approved); [[w.pfeiffer-official-history-of-the]], III, 73–74 (Anderson''s concern for the U.S. firms in Cuba; Nixon''s on capital, the firms and tourism; not Rubottom''s answer); [[w.eisenhower-white-house-years]], 533 (his order to the CIA of Mar. 17 to begin training Cuban exiles, mainly in Guatemala; no exile leader yet whom he could recognize as head of a government in exile); [[w.pfeiffer-official-history-of-the]], III, 207 (the approval, "on or about 17 March"); [[w.pfeiffer-official-history-of-the]], III, 248–49, 249 n.7 (Nixon''s comments: new capital, the private firms, tourism; not Rubottom''s answer; the note lists Goodpaster''s memorandum of the conference, Mar. 18); [[w.jackson-allen-welsh-dulles-as]], 118; [[w.rust-before-the-quagmire]], 159 n.5 (the approval, later that day in the Oval Office); [[w.jackson-allen-welsh-dulles-vol-1]], 105 (Mar. 17, the planning paper approved); [[w.ambrose-nixon-1987]], 550. [[w.fursenko-one-hell-of-a]], 43–44 (the approval; "Everyone must be prepared to swear that he has not heard of it"). Bonsal''s return, which this line gave, was agreed at the President''s conference with Herter and Goodpaster at 11 a.m., after the NSC meeting ([FRUS 1958–60, VI, doc. 484](https://history.state.gov/historicaldocuments/frus1958-60v06/d484) and n.1: [[cal.1960-03-17.cuba-7]]); the record of this meeting at 2:30 p.m. (doc. 486) does not mention it, and FRUS''s note to doc. 488 takes Herter''s "the day before" (Mar. 19) to mean the 11 a.m. conference. Check: Dulles''s memorandum to Taylor of June 1, 1961 gives the President''s approval of the policy paper as Mar. 16, 1960 ([[w.jackson-allen-welsh-dulles-as]], 117); Jackson''s own text has Mar. 17 (118). To check: [[w.rabe-eisenhower-and-latin-america]]; [[w.bohning-castro-obsession]]; [[w.operation-zapata]]; [[w.rasenberger-brilliant-disaster]]; [[w.schoultz-that-infernal-little-cuban]]; [[w.ambrose-eisenhower]]; [[w.wyden-bay-of-pigs]]; [[w.higgins-perfect-failure]]; [[w.gleijeses-ships-in-the-night]]; [[w.bay-of-pigs-declassified]]; [[w.bay-of-pigs-invasion-playa-giron-chronology]]; King, memorandum, Mar. 21, 1960, "Policy Meeting on General Covert Action Plan for Cuba, 17 Mar 60" (cited by [[w.pfeiffer-official-history-of-the]], III, 74 n.50); Nixon, "Cuba, Castro and John F. Kennedy," 288 (cited by [[w.ambrose-nixon-1987]], 550 n.54); [[w.ambrose-eisenhower]], II, 557 (cited by [[w.ambrose-nixon-1987]], 550 n.55). Names: Eisenhower, Nixon, Herter, Dulles, Bissell, Castro, Anderson, Rubottom, Gray.'
     src:
       c: b593e510
       rows:
@@ -8546,6 +8688,7 @@ entries:
         - 'w.eisenhower-white-house-years 533: date'
         - 'w.rust-before-the-quagmire 159 n.5: ?'
         - 'w.jackson-allen-welsh-dulles-vol-1 105: 1'
+        - 'w.ambrose-nixon-1987 550: 1, 2, 3, 4, 5, 6, 7, 13, 8, 10, 11, 12'
     gloss:
       title: Commentary
       text:
@@ -10101,6 +10244,14 @@ entries:
         - 'w.gaulle-lettres-notes-et-carnets 341–43: 1'
         - 'w.gaulle-lettres-notes-et-carnets 341–42: 2'
     tags: [name:de-gaulle-charles, name:chaban-delmas-jacques]
+  - id: cal.1960-03-18.elections-1960-primaries
+    when: Mar. 18
+    date: '1960-03-18'
+    thread: elections-1960-primaries
+    also: [congress]
+    c: North Carolina closes filing for the Congressional primary.
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. Check: that it took place as announced.'
+    tags: [state:nc]
   - id: cal.1960-03-19.testing
     when: Mar. 19
     date: '1960-03-19'
@@ -12192,8 +12343,16 @@ entries:
     thread: europe-and-the-alliance
     follows:
       - cal.1960-03-22.testing
-    c: Castiella, Spain's Foreign Minister, arrives in Washington. Herter leaves the principals' meeting on the test talks to greet him.
-    n: '[FRUS 1958–60, VII, pt. 2, doc. 321](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d321) (editorial note; Department of State Press Release No. 136); [FRUS 1958–60, III, microfiche supp., doc. 547](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d547) (Herter "must leave to greet the Foreign Minister of Spain"); [FRUS 1958–60, VII, pt. 2, doc. 322](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d322) (Castiella''s thanks, Mar. 23, for his reception "on their arrival in Washington"). The order: after [[cal.1960-03-22.testing]], Herter leaves that meeting to greet him (FRUS 1958–60, III, microfiche supp., doc. 547). Names: Castiella, Herter. Check: the hour and the place of the arrival.'
+    c: Castiella, Spain's Foreign Minister, arrives in Washington. Herter leaves the principals' meeting on the test talks to greet him.{1} His visit and the ministerial conference are listed for Mar. 22–24.{2}
+    n: '[FRUS 1958–60, VII, pt. 2, doc. 321](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d321) (editorial note; Department of State Press Release No. 136); [FRUS 1958–60, III, microfiche supp., doc. 547](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d547) (Herter "must leave to greet the Foreign Minister of Spain"); [FRUS 1958–60, VII, pt. 2, doc. 322](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d322) (Castiella''s thanks, Mar. 23, for his reception "on their arrival in Washington"). [[w.cq-weekly-report]], Jan. 1, 1960, ii. [[w.cq-weekly-report]], Jan. 8, 1960, ii (the visit listed for Mar. 22–24). The order: after [[cal.1960-03-22.testing]], Herter leaves that meeting to greet him (FRUS 1958–60, III, microfiche supp., doc. 547). Names: Castiella, Herter. Check: the hour and the place of the arrival.'
+    src:
+      c: ac65c316
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v07p2/d321: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d547: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v07p2/d322: 1'
+        - 'w.cq-weekly-report Jan. 1, 1960, ii: 2'
+        - 'w.cq-weekly-report Jan. 8, 1960, ii: date'
     tags: [name:castiella-y-maiz-fernando-maria, name:herter-christian-a, a:polity:es, a:place:washington]
   - id: cal.1960-03-22.united-nations-8
     when: By Mar. 22
@@ -12345,6 +12504,13 @@ entries:
     c: Reinhardt presents his credentials to the United Arab Republic's government.
     n: 'Telegram from the Department of State to the Embassy in the United Arab Republic, [FRUS 1961–63, XVII, doc. 23](https://history.state.gov/historicaldocuments/frus1961-63v17/d23) (n.1). Made public: FRUS 1961–63, XVII (1994). Names: Reinhardt. Check: the place.'
     tags: [name:reinhardt-g-frederick]
+  - id: cal.1960-03-22.space-9
+    when: Mar. 22–24
+    date: '1960-03-22'
+    place: washington
+    thread: atomic-power
+    c: The Joint Committee on Atomic Energy is to hold hearings on the frontiers of atomic energy research.
+    n: '[[w.cq-weekly-report]], Jan. 15, 1960, iii. Check: that it took place as announced.'
   - id: cal.1960-03-24.voting-rights
     when: Mar. 23–24
     date: '1960-03-23'
@@ -13479,9 +13645,14 @@ entries:
     date: '1960-03-24'
     thread: indonesia
     also: [communist-parties-abroad]
-    c: The Democratic League, formed by conservative groups to check PKI influence, issues a statement signed by prominent men of the Catholic, Christian, Masjumi, PSI, IPKI and NU parties, the NU leaders as individuals. It calls on the Government, in effect Sukarno, not to appoint a "yes-man" parliament but to find a "democratic and constitutional" solution to the problem of his suspension of the elected parliament.
-    n: '[FRUS 1958–60, XVII, doc. 246](https://history.state.gov/historicaldocuments/frus1958-60v17/d246) (the statement as Mein reports it). To check: the statement. See [[cal.1960-03-05.indonesia]]. Names: Sukarno.'
-    tags: [name:sukarno]
+    c: The Democratic League, formed by conservative groups to check PKI influence, issues a statement signed by prominent men of the Catholic, Christian, Masjumi, PSI, IPKI and NU parties, the NU leaders as individuals. It calls on the Government, in effect Sukarno, not to appoint a "yes-man" parliament but to find a "democratic and constitutional" solution to the problem of his suspension of the elected parliament.{1} By R. H. Johnson's 1961 account, it had discreet army support and is since dissolved.{2}
+    n: '[FRUS 1961–63, XXIII, doc. 169](https://history.state.gov/historicaldocuments/frus1961-63v23/d169) (Johnson''s attachment). [FRUS 1958–60, XVII, doc. 246](https://history.state.gov/historicaldocuments/frus1958-60v17/d246) (the statement as Mein reports it). Check: R. H. Johnson (FRUS 1961–63, XXIII, doc. 169, attachment) dates the League''s creation to mid-1960. To check: the statement. See [[cal.1960-03-05.indonesia]]. Names: Sukarno, Johnson.'
+    src:
+      c: f901f10e
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v17/d246: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v23/d169: 2'
+    tags: [name:sukarno, name:johnson-robert-h]
   - id: cal.1960-03-24.europe-and-the-alliance-france
     when: Mar. 24
     date: '1960-03-24'
@@ -13871,6 +14042,14 @@ entries:
     c: 'De Gaulle to General Catroux, grand chancellor of the Legion of Honour, on Catroux''s letter of Mar. 3: he agrees that Mecheri, a Muslim prefect, out of grade and on the Ouenza company''s board, should be used better; he is having a high administrative post studied.'
     n: '[[w.gaulle-lettres-notes-et-carnets]], 343–44. Made public: [[w.gaulle-lettres-notes-et-carnets]] (1985). Names: de Gaulle, Catroux, Mecheri. Check: the place.'
     tags: [name:de-gaulle-charles, name:georges-catroux, name:mecheri]
+  - id: cal.1960-03-24.elections-1960-primaries
+    when: Mar. 24
+    date: '1960-03-24'
+    thread: elections-1960-primaries
+    also: [congress]
+    c: Indiana closes filing for the Congressional primary.
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. Check: that it took place as announced.'
+    tags: [state:in]
   - id: cal.1960-03-25.defense
     when: Mar. 25
     date: '1960-03-25'
@@ -15224,6 +15403,13 @@ entries:
     c: Edwin N. Clark talks with Trujillo in the Dominican Republic. By his report, Trujillo is "in real trouble and he knows it best of all," wants to retire but does not know how, and is disappointed to have had no help from the U.S., though not yet resentful.
     n: '[FRUS 1958–60, V, doc. 305](https://history.state.gov/historicaldocuments/frus1958-60v05/d305) (editorial note: Clark comes back in late March without a promise from Trujillo to retire); [FRUS 1958–60, V, microfiche supp., doc. DR–20](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/dr_d20) (editorial note) (Clark to Eisenhower, Apr. 21; Eisenhower Library, Whitman File, Name Series). Made public: FRUS 1958–60, V, microfiche supp. (1991). Names: Trujillo. Check: the place within the Dominican Republic: FRUS gives only the country.'
     tags: [name:trujillo-molina-rafael-l, a:polity:do]
+  - id: cal.1960-03-27.jobs-and-wages-9
+    when: Mar. 27–Apr. 2
+    date: '1960-03-27'
+    place: washington
+    thread: jobs-and-wages
+    c: The White House Conference on Children and Youth is to meet.
+    n: '[[w.cq-weekly-report]], Jan. 15, 1960, iii. Check: that it took place as announced.'
   - id: cal.1960-03-28.testing
     when: Mar. 28–30
     date: '1960-03-28'
@@ -16384,6 +16570,14 @@ entries:
     c: De Gaulle tells Mohammed V of a new nuclear test in the Sahara from Mar. 31, much less powerful than the first and its complement, with all precautions so that fallout endangers no one.
     n: '[[w.gaulle-lettres-notes-et-carnets]], 345. Made public: [[w.gaulle-lettres-notes-et-carnets]] (1985). Names: de Gaulle, Mohammed V. Check: the place.'
     tags: [name:de-gaulle-charles, name:mohammed-v]
+  - id: cal.1960-03-29.elections-1960-nixon-2
+    when: Mar. 29
+    date: '1960-03-29'
+    thread: elections-1960-nixon
+    also: [civil-rights-the-executive]
+    c: 'McWhorter to Nixon: Texas Republicans are furious with Eisenhower for proposing another civil rights bill and accuse Nixon of "turning left" and "wooing the liberals"; they think him "not concerned with the support of conservatives since they have no place else to go." Nixon, on the memorandum, to McWhorter: point out that he only supports the administration''s positions. The 1960 civil rights bill and its enforcement hurt the party''s effort to break up the Solid South, and few northern Negroes move to it.'
+    n: '[[w.ambrose-nixon-1987]], 536. To check: McWhorter to Nixon, Mar. 29, 1960, Vice Presidential Papers (cited by [[w.ambrose-nixon-1987]], 536 n.6). Names: McWhorter, Eisenhower, Nixon. Check: the date of Nixon''s note; the memorandum is of Mar. 29.'
+    tags: [name:charlie-mcwhorter, name:eisenhower-dwight-d, name:nixon-richard-m]
   - id: cal.1960-03-30.africa
     when: Mar. 30
     date: '1960-03-30'
@@ -18713,6 +18907,22 @@ entries:
     c: 'McCollum, Deputy Administrator of the Bureau of Security and Consular Affairs, to the same subcommittee: the High Commissioner''s legal protection must go on, as new cases such as Algerians or Tibetans will arise; the old caseload he hopes closed this year.'
     n: 'Despatch from the Mission at Geneva to the Department of State, Apr. 6, 1961, [FRUS 1961–63, XXV: Organization of Foreign Policy; Information Policy; United Nations; Scientific Matters, doc. 311](https://history.state.gov/historicaldocuments/frus1961-63v25/d311) (II.A; the hearing, 666). Made public: FRUS 1961–63, XXV (2001). Names: McCollum.'
     tags: [name:mccollum-robert-j]
+  - id: cal.1960-03-31.elections-1960-primaries
+    when: Mar. 31
+    date: '1960-03-31'
+    thread: elections-1960-primaries
+    also: [congress]
+    c: Kentucky closes filing for the Congressional primary.
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. Check: that it took place as announced.'
+    tags: [state:ky]
+  - id: cal.1960-03.elections-1960-nixon
+    when: Mar.
+    date: 1960-03
+    thread: elections-1960-nixon
+    also: [press-and-broadcasting]
+    c: 'Whittaker Chambers and Nixon meet for the last time; Chambers writes to William F. Buckley: "I came away with a most unhappy feeling. I suppose the sum of it was: we have really nothing to say to each other."'
+    n: '[[w.ambrose-nixon-1987]], 643. To check: Weinstein, *Perjury*, 538 (cited by [[w.ambrose-nixon-1987]], 643 n.69). Names: Chambers, Nixon, Buckley. Check: the day of the meeting and of the letter.'
+    tags: [name:whittaker-chambers, name:nixon-richard-m, name:buckley-william-f-jr]
   - id: cal.1960-03-31.europe-and-the-alliance-2
     when: Mar. 31–Apr. 1
     date: '1960-03-31'

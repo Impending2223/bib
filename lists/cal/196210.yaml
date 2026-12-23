@@ -51,13 +51,19 @@ entries:
     place: san-francisco
     thread: elections-1962
     also: [governors]
-    c: 'San Francisco, before newspaper editors and publishers: Nixon and Brown''s one joint appearance. Braden, a publisher, asks of the Hughes Tool Company''s loan to Nixon''s family. Nixon: $205,000 lent his brother six years before, his mother''s property the security; "Governor Brown has a chance to stand up as a man and charge me with misconduct. Do it, sir!"'
-    n: '[[w.nixon-rn]], 242–43. See [[cal.1962-06-05.elections-1962]]. Names: Nixon, Brown, Braden.'
+    c: 'San Francisco, before newspaper editors and publishers: Nixon and Brown''s one joint appearance.{2} Braden, a publisher, asks of the Hughes Tool Company''s loan to Nixon''s family.{3} Nixon: $205,000 lent his brother six years before, his mother''s property the security; "Governor Brown has a chance to stand up as a man and charge me with misconduct. Do it, sir!"{4} Nixon''s answer on the loan, and Brown''s reply.{5}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '[[w.nixon-rn]], 242–43; [[w.witcover-resurrection-of-richard-nixon]], 31 (the Hughes loan an issue; not this occasion); [[w.ambrose-nixon-1987]], 661–63. To check: *San Francisco Chronicle*, *Los Angeles Times* and *Los Angeles Herald Examiner*, Oct. 2, 1962 (cited by [[w.ambrose-nixon-1987]], 662–63 nn.48–49). See [[cal.1962-06-05.elections-1962]]. Names: Nixon, Brown, Braden, Hillings, Donald Nixon, Hannah Nixon, Hughes, Finch, Kennedy, Klein.'
     src:
-      c: 245e3b0f
+      c: '54690584'
       rows:
-        - 'w.nixon-rn 242–43: all'
-    tags: [name:nixon-richard-m, name:brown-edmund-g, name:braden-thomas, state:ca, a:place:san-francisco]
+        - 'w.nixon-rn 242–43: 2, 3, 4'
+        - 'w.witcover-resurrection-of-richard-nixon 31: 3'
+        - 'w.ambrose-nixon-1987 661–63: 5'
+    tags: [name:nixon-richard-m, name:brown-edmund-g, name:braden-thomas, state:ca, a:place:san-francisco, name:hillings-patrick-j, name:donald-nixon, name:hannah-nixon, name:hughes-howard-r-jr, name:finch-robert-h, name:kennedy-john-f, name:klein-herbert-g]
   - id: cal.1962-10-01.mississippi-ole-miss-2
     when: Oct. 1
     date: '1962-10-01'
@@ -370,6 +376,24 @@ entries:
     c: The German Raiffeisen Association puts its proposals for the Green Plan; the editors cite them for the farm associations' wish for DM 50 million more for integrated farming (Verbundwirtschaft).
     n: '[[w.kabinettsprotokolle-1963]], 62nd session ([Jan. 30, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/fc50ddfd-af80-4d4d-95a2-c7124219b766)), n.23 (Bundesarchiv B 116/17839). Made public: [[w.kabinettsprotokolle-1963]] (the print volume, Oldenbourg, 2006; the Bundesarchiv''s online edition). To check: the proposals, B 116/17839 (cited by [[w.kabinettsprotokolle-1963]], 62nd session, n.23). See [[cal.1963-01-30.europe-and-the-alliance-federal-republic-7]]. Check: the content; the place; to whom put.'
     tags: [polity:de]
+  - id: cal.1962-10-01.elections-1962-3
+    when: Oct. 1
+    date: '1962-10-01'
+    thread: elections-1962
+    part_of: cal.1962-10-01.elections-1962
+    c: 'Braden, Brown''s appointee to head the State Board of Education, ignores Klein''s condition: may a candidate''s family receive a secret loan from a major defense contractor? The moderator rules it outside the issues; Nixon, warned by Pat Hillings never to say "I am glad you asked me that," insists on answering: Donald Nixon''s restaurants went bankrupt and Hannah Nixon turned her property over to Hughes; Kennedy knew in 1960 and made no issue of it, nor would Nixon of charges against Kennedy''s family; he never did anything for Hughes Tool.'
+    n: '[[w.ambrose-nixon-1987]], 661–63. Names: Braden, Brown, Klein, Nixon, Hillings, Donald Nixon, Hannah Nixon, Hughes, Kennedy.'
+    tags: [name:braden-thomas, name:brown-edmund-g, name:klein-herbert-g, name:nixon-richard-m, name:hillings-patrick-j, name:donald-nixon, name:hannah-nixon, name:hughes-howard-r-jr, name:kennedy-john-f, state:ca]
+  - id: cal.1962-10-01.elections-1962-4
+    when: Oct. 1
+    date: '1962-10-01'
+    thread: elections-1962
+    follows:
+      - cal.1962-10-01.elections-1962-3
+    part_of: cal.1962-10-01.elections-1962
+    c: 'Nixon: "Mr. Brown . . . and his hatchetmen have been constantly saying that I must have gotten some of the money"; "I went to Washington with a car and a house and a mortgage. I came back with a car and a house and a bigger mortgage. I have made mistakes, but I am an honest man." Let Brown bring evidence, not hint "slyly." Brown answers that he has not raised it, except to ask about Finch''s 1960 statement that Howard Hughes was not involved, and casually; he refuses any further joint appearance.'
+    n: '[[w.ambrose-nixon-1987]], 661–63. Names: Nixon, Brown, Finch, Hughes.'
+    tags: [name:nixon-richard-m, name:brown-edmund-g, name:finch-robert-h, name:hughes-howard-r-jr, state:ca]
   - id: cal.1962-10-02.mayors-cleveland
     when: Oct. 2
     date: '1962-10-02'
@@ -802,6 +826,15 @@ entries:
     c: Chen Yun 陈云 returns from Beidaihe 北戴河 to Peking 北京.
     n: '[[w.chen-yun-nianpu-xiuding]], III, 138. Made public: [[w.chen-yun-nianpu-xiuding]], III, 138 (2015; marking not seen). Names: Chen Yun.'
     tags: [polity:prc, name:chen-yun, a:place:beidaihe, a:place:peking]
+  - id: cal.1962-10-03.elections-1962
+    when: Oct. 3
+    date: '1962-10-03'
+    place: california
+    thread: elections-1962
+    also: [governors]
+    c: Lubell, the pollster, in California, finds "almost unbelievable personal bitterness toward Nixon" among many voters.
+    n: '[[w.ambrose-nixon-1987]], 666 n.54 (Los Angeles Times, 10/3/62). Check: the day. Names: Lubell, Nixon.'
+    tags: [name:samuel-lubell, name:nixon-richard-m, state:ca]
   - id: cal.1962-10-04.middle-east-johnson-plan
     when: Oct. 4
     date: '1962-10-04'
@@ -1434,6 +1467,19 @@ entries:
         - 'w.gaulle-discours-et-messages-5 Feb. 21, 1966, on the election, n.4: 2'
         - 'w.gaulle-lettres-notes-et-carnets-1986 420: 1, 2'
     tags: [name:pompidou-georges-j-r]
+  - id: cal.1962-10-05.elections-1962-2
+    when: Oct. 5
+    date: '1962-10-05'
+    thread: elections-1962
+    also: [press-and-broadcasting]
+    c: 'Brown challenges Nixon to answer reporters on the Hughes loan and "satisfy them that there was nothing wrong" with it. Klein, for Nixon: "This smear is an obvious admission by Mr. Brown that he failed and fell on his face at the UPI meeting," and Nixon had answered fully. Nixon tells the Los Angeles press club he will discuss it only if Brown has "the guts to stand up and ask me" in a debate; thereafter reporters, usually led by Bergholz, ask every time, and he does not answer.'
+    n: '[[w.ambrose-nixon-1987]], 663–64. To check: *Los Angeles Times*, Oct. 6, and *New York Times*, Oct. 5, 1962 (cited by [[w.ambrose-nixon-1987]], 663 n.51). Names: Brown, Nixon, Klein, Bergholz.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Nixon, in *RN* (1978): "I must have answered the question about the Hughes loan at least a hundred times" (as quoted in [[w.ambrose-nixon-1987]], 663).'
+        - 'Ambrose (1987): Nixon never answered; the attempt to dismiss the loan failed miserably and in the end cost him badly ([[w.ambrose-nixon-1987]], 663–64).'
+    tags: [name:brown-edmund-g, name:nixon-richard-m, name:klein-herbert-g, name:richard-bergholz, state:ca, ok:fields-place]
   - id: cal.1962-10-06.governors-hi
     when: Oct. 6
     date: '1962-10-06'
@@ -1912,6 +1958,15 @@ entries:
       - 1962-10-07T11:00Z
     time_band: afternoon
     time_zone: Asia/Bangkok
+  - id: cal.1962-10-07.elections-1962
+    when: By Oct. 7
+    date: '1962-10-07'
+    place: los-angeles
+    thread: elections-1962
+    also: [press-and-broadcasting]
+    c: Nixon says "outside money" is pouring into Brown's campaign, implying but not saying Kennedy money; the *Los Angeles Herald Examiner* heads it "record slush fund charged by nixon." The sides file suits and countersuits charging unfair practices in literature sent out in the names of dummy organizations.
+    n: '[[w.ambrose-nixon-1987]], 664. To check: *Los Angeles Herald Examiner*, Oct. 7, 1962 (headline). Names: Nixon, Brown. Check: the day; the headline dates it.'
+    tags: [name:nixon-richard-m, name:brown-edmund-g, state:ca]
   - id: cal.1962-10-07.france
     when: Oct. 7
     date: '1962-10-07'
@@ -2260,6 +2315,14 @@ entries:
       rows:
         - 'w.peng-zhen-nianpu-1902 IV, 221: all'
     tags: [polity:prc, name:peng-zhen, vis:only:prc, a:place:peking]
+  - id: cal.1962-10-08.press-and-broadcasting
+    when: Oct. 8
+    date: '1962-10-08'
+    thread: press-and-broadcasting
+    also: [elections-1962]
+    c: Earl Behrens's story in the *San Francisco Chronicle*, "'smear' on nixon charged," on the Hughes loan; the *Los Angeles Times* sets side by side "nixon again disavows presidential ambitions" and "nixon has eyes on 1964, says warren's son."
+    n: '[[w.ambrose-nixon-1987]], 664–65. To check: *San Francisco Chronicle* and *Los Angeles Times*, Oct. 8, 1962 (headlines). Names: Behrens, Nixon, Warren Jr..'
+    tags: [name:earl-behrens, name:nixon-richard-m, name:earl-warren-jr, state:ca, ok:fields-place]
   - id: cal.1962-10-09.missile-crisis
     when: Oct. 9
     date: '1962-10-09'
@@ -2456,6 +2519,14 @@ entries:
     c: Peking 北京. Zhu De 朱德 presides at the sixty-fifth session of the Second National People's Congress Standing Committee 第二届全国人大常委会第六十五次会议, which hears the Ministry of Culture 文化部 on the work on cultural relics.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1852. Made public: [[w.zhu-de-nianpu-xinbian]], III, 1852 (2016; marking not seen). Names: Zhu De.'
     tags: [polity:prc, name:zhu-de, a:place:peking]
+  - id: cal.1962-10.elections-1962-4
+    when: By Oct. 9
+    date: '1962-10-09'
+    thread: elections-1962
+    also: [republican-party]
+    c: 'Kennedy campaigns in California for Brown, as do Johnson and six Cabinet members, though Nixon complains of an "invasion of carpetbaggers." At a $100-a-plate dinner on closed-circuit television Eisenhower says of Nixon, "Everything he has done has increased my respect for him," and vouches for his "ability, his sense of duty, his sharpness of mind, his wealth in wisdom." Nixon: all his work "has been worth it just to hear these words from the greatest living American." An aide: "If he''d only given that speech two years ago, Dick Nixon would be President." The master of ceremonies, Arch Monson, Jr.: "Too many people are saying, ''I don''t like Nixon, but I don''t know why.''"'
+    n: '[[w.ambrose-nixon-1987]], 660. To check: *Los Angeles Times*, Oct. 9, 1962, and [[w.brodie-richard-nixon]], 460 (cited by [[w.ambrose-nixon-1987]], 660 n.37); *Newsweek*, Oct. 29, 1962 (cited by [[w.ambrose-nixon-1987]], 660 n.38). Names: Kennedy, Brown, Johnson, Nixon, Eisenhower, Monson. Check: the day of the dinner.'
+    tags: [name:kennedy-john-f, name:brown-edmund-g, name:johnson-lyndon-b, name:nixon-richard-m, name:eisenhower-dwight-d, name:arch-monson-jr, state:ca, ok:fields-place, ok:name-untagged]
   - id: cal.1962-10-10.program
     when: Oct. 10
     date: '1962-10-10'
@@ -2694,12 +2765,30 @@ entries:
     c: De Gaulle, after the consultations the Constitution requires, dissolves the National Assembly; elections set for Nov. 18 and 25.
     n: '[[w.gaulle-discours-et-messages-vol]], xviii, 34; [[w.gaulle-lettres-notes-et-carnets-1986]], 420 (the dissolution). Names: de Gaulle.'
     tags: [name:de-gaulle-charles]
+  - id: cal.1962-10.elections-1962-3
+    when: By Oct. 10
+    date: '1962-10-10'
+    place: san-francisco
+    thread: elections-1962
+    also: [conservative-movement]
+    c: San Francisco. At the California Real Estate Association convention Brown gets polite applause from twenty-five hundred realtors for his water program and otherwise a cool reception; Ronald Reagan, now registered Republican and almost full time on the banquet circuit, gets "a wild ovation," tells them middle-of-the-road liberals are "more dangerous than the outright Communists," and urges a vote for Nixon.
+    n: '[[w.ambrose-nixon-1987]], 659–60. To check: *San Francisco Chronicle*, Oct. 10, 1962 (cited by [[w.ambrose-nixon-1987]], 660 n.36). Names: Brown, Reagan, Nixon. Check: the day; the report dates it.'
+    tags: [name:brown-edmund-g, name:reagan-ronald, name:nixon-richard-m, state:ca]
+  - id: cal.1962-10-10.elections-1962
+    when: Oct. 10
+    date: '1962-10-10'
+    place: los-angeles
+    thread: elections-1962
+    also: [press-and-broadcasting]
+    c: 'Brown says Nixon is placing himself "above the courts, above the legislature and above our traditions of home rule" on whether Communists may speak on State college and university campuses: "nixon set to ''seize power'' says brown" in the *Herald Examiner*, "nixon wants to become DICTATOR, BROWN CHARGES IN TOUGH SPEECH" over Greenberg''s story in the *Times*. Next day: "brown resorts to ''smears,'' says nixon."'
+    n: '[[w.ambrose-nixon-1987]], 664. To check: *Los Angeles Herald Examiner* and *Los Angeles Times*, Oct. 10, 1962 (headlines). Names: Brown, Nixon, Greenberg. Check: the days of the charge and the reply.'
+    tags: [name:brown-edmund-g, name:nixon-richard-m, name:carl-greenberg, state:ca]
   - id: cal.1962-10-11.trade
     when: Oct. 11
     date: '1962-10-11'
     thread: trade
     c: Trade Expansion Act signed, [76 Stat. 872](https://www.govinfo.gov/content/pkg/STATUTE-76/pdf/STATUTE-76-Pg872.pdf).{1} Herter named to negotiate, Nov. 15.{2} Congress having voted to end Yugoslavia's most-favored-nation status, the Act carries the amendment.{3}
-    n: '[[w.sorensen-kennedy]], 411–12 (the act, adjustment assistance intact); [[w.obrien-no-final-victories]], 131 (Kennedy signs the Trade Expansion Act of 1962 on Oct. 11, "the most important international piece of legislation since the Marshall Plan"; not Herter); [[w.reeves-president-kennedy]], 632. Statute (K–J Cong. II.J.2). See [[cal.1962-01-25.trade]]. Names: Herter.'
+    n: '[FRUS 1964–68, XIII, doc. 2](https://history.state.gov/historicaldocuments/frus1964-68v13/d2) (n.4: approved Oct. 11, 1962, P.L. 87–794). [[w.sorensen-kennedy]], 411–12 (the act, adjustment assistance intact); [[w.obrien-no-final-victories]], 131 (Kennedy signs the Trade Expansion Act of 1962 on Oct. 11, "the most important international piece of legislation since the Marshall Plan"; not Herter); [[w.reeves-president-kennedy]], 632. Statute (K–J Cong. II.J.2). See [[cal.1962-01-25.trade]]. Names: Herter.'
     src:
       c: 7ad150eb
       rows:
@@ -2983,6 +3072,24 @@ entries:
     c: Rome. The Second Vatican Council opens.
     n: '[[w.kabinettsprotokolle-1962]], special session ([Nov. 29, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/c021277e-1755-4958-82bb-1b77ae6cd04c)), TOP B, n.2 ("am 11. Okt. 1962 in Rom eröffnet"). [[w.gaulle-discours-et-messages-vol]], 61 n.1; [[w.gaulle-discours-et-messages-5]], 1967 n.42; [[w.gaulle-lettres-notes-et-carnets-1986]], 420. See [[cal.1962-11-29.west-germany-5]]. Check: the thread; this patch proposes one for the Holy See and the Council.'
     tags: [polity:va, a:place:rome, a:polity:va]
+  - id: cal.1962-10-11.latin-america
+    when: Oct. 11
+    date: '1962-10-11'
+    thread: latin-america-chile
+    c: Chile. The Radicals, the largest single party, join the Conservatives and Liberals in their own alliance, the Democratic Front.
+    n: '[FRUS 1964–68, XXXI, doc. 245](https://history.state.gov/historicaldocuments/frus1964-68v31/d245) (¶3b(3)).'
+  - id: cal.1962-10-11.elections-1962
+    when: Oct. 11
+    date: '1962-10-11'
+    thread: elections-1962
+    also: [press-and-broadcasting]
+    c: 'The *Times*: "question about cruise on yacht angers brown," the Republicans charging that Brown took free luxury cruises on an oilman''s yacht, and "nixon accuses gov. brown of vilifying him"; on Oct. 12 the *Chronicle* sets side by side "nixon blasts brown" and "brown says nixon using birch tactics."{1} The *Los Angeles Herald Examiner*, the next day, heads it "brown resorts to ''smears,'' says nixon."{2}'
+    n: '[[w.ambrose-nixon-1987]], 665. To check: *Los Angeles Times*, Oct. 11, and *San Francisco Chronicle*, Oct. 12, 1962 (headlines). Names: Brown, Nixon. Check: the day of the yacht charge.'
+    src:
+      c: de69e392
+      rows:
+        - 'w.ambrose-nixon-1987 665: 1, 2'
+    tags: [name:brown-edmund-g, name:nixon-richard-m, state:ca, ok:fields-place]
   - id: cal.1962-10-11.italy-2
     when: Oct. 11
     date: '1962-10-11'
@@ -3649,6 +3756,14 @@ entries:
     c: A deputy member of the administrative council of the Federal Post leaves on age.
     n: '[[w.kabinettsprotokolle-1962]], 55th session ([Nov. 28, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b0b7a37c-5a3b-425c-b75c-f6ba98640d96)), TOP 4, n.10 ("altersbedingten Ausscheiden eines stellvertretenden Mitglieds zum 15. Okt. 1962"). See [[cal.1962-11-28.west-germany-9]]. Check: who; the place.'
     tags: [polity:de]
+  - id: cal.1962-10-15.mississippi
+    when: Oct. 15
+    date: '1962-10-15'
+    thread: mississippi
+    also: [press-and-broadcasting]
+    c: 'Ralph McGill''s column in the *Detroit News* prints a Vicksburg businessman: Mississippi''s dilemma is largely due to lack of leadership.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 463. To check: *Detroit News*, Oct. 15, 1962, 16B (cited by [[w.civil-rights-commission-hearings-1963]], 463 n.14). Names: McGill.'
+    tags: [name:mcgill-ralph, state:ms]
   - id: cal.1962-10-15.africa-2
     when: Oct. 15
     date: '1962-10-15'
@@ -3988,6 +4103,15 @@ entries:
     time_band: morning
     time_zone: America/New_York
     range_basis: record
+  - id: cal.1962-10-16.civil-rights-organizations
+    when: Oct. 16
+    date: '1962-10-16'
+    place: detroit
+    thread: civil-rights-organizations
+    also: [press-and-broadcasting]
+    c: 'William C. Matney, *Detroit News*, third article on Negro leadership in Detroit: the leadership "seems in perpetual flux."'
+    n: '[[w.civil-rights-commission-hearings-1963]], 463. To check: *Detroit News*, Oct. 16, 1962, 1 (cited by [[w.civil-rights-commission-hearings-1963]], 463 n.15). Names: Matney.'
+    tags: [name:william-c-matney, state:mi, city:detroit]
   - id: cal.1962-10-17.opinion
     when: Oct. 17
     date: '1962-10-17'
@@ -7009,6 +7133,37 @@ entries:
     c: Fanfani places a call to London; Macmillan says he will send him a message the next day.
     n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 22). Made public: Wilson Center Digital Archive. Names: Fanfani, Macmillan. Check: the year the Archive posted the document.'
     tags: [name:fanfani-amintore, name:macmillan-harold, a:place:london]
+  - id: cal.1962-10-22.mississippi
+    when: Oct. 22
+    date: '1962-10-22'
+    thread: mississippi
+    also: [civil-rights-the-executive, press-and-broadcasting]
+    c: 'Robert Kennedy, in an interview the London *Sunday Times* prints: Washington spends about $650 million in Mississippi, which pays $350 million in federal taxes; some money might be withheld, "a lever that must be handled with great delicacy."'
+    n: '[[w.civil-rights-commission-hearings-1963]], 162. Quoted by David Lawrence. To check: *Sunday Times* (London), Oct. 1962 (quoted at [[w.civil-rights-commission-hearings-1963]], 162). Check: the day (the page gives Oct. 22, 1962, a Monday; the Sunday paper of that week is Oct. 21). The Commission puts the taxes at $270 million (139). Names: Robert Kennedy.'
+    src:
+      c: 6f49758a
+      rows:
+        - 'w.civil-rights-commission-hearings-1963 162: all'
+        - 'via x.1962-10-22.sunday-times-robert-kennedy-interview-mississippi: all'
+    tags: [name:kennedy-robert-f, ok:fields-place]
+  - id: cal.1962-10-22.elections-1962
+    when: Oct. 22
+    date: '1962-10-22'
+    place: oakland
+    thread: elections-1962
+    also: [missile-crisis]
+    c: 'Oakland, the Edgewater Inn: watching Kennedy''s speech on the Cuban missiles with Hess, Nixon feels at once that he is done for: "He said then that it was all over," Hess recalls; the knife that cut into his ascending line.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 31. Names: Nixon, Hess, Kennedy.'
+    tags: [name:nixon-richard-m, name:hess-stephen, name:kennedy-john-f]
+  - id: cal.1962-10-22.elections-1962-2
+    when: Oct., late
+    date: 1962-10
+    at: before 1962-10-21
+    thread: elections-1962
+    also: [governors]
+    c: In the missile crisis, in the last week of October, Nixon rallies behind Kennedy and praises his blockade of Cuba. Nixon had called for a blockade himself a month earlier (see [[cal.1962-09.cuba-2]]).
+    n: '[[w.ambrose-nixon-1987]], 666 (the crisis "did not drive Brown and Nixon ... off the front pages" but drove their race out of voters'' minds). Check: the day of the praise. Names: Kennedy, Nixon.'
+    tags: [name:kennedy-john-f, name:nixon-richard-m, state:ca]
   - id: cal.1962-10-22.missile-crisis-diplomacy-9
     when: Oct. 22
     date: '1962-10-22'
@@ -7860,6 +8015,20 @@ entries:
     c: Rome. Fanfani chairs the meeting on the Leghorn shipyards until midnight, after the meetings at Parliament.
     n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 24). Made public: Wilson Center Digital Archive. Names: Fanfani. Check: the year the Archive posted the document. Check: the hour it began.'
     tags: [name:fanfani-amintore, a:place:rome]
+  - id: cal.1962-10-23.elections-1962
+    when: Oct. 23
+    date: '1962-10-23'
+    time: '1962-10-23T17:00:00Z'
+    time_approx: true
+    thread: elections-1962
+    also: [missile-crisis]
+    c: 'Nixon at Disneyland spends the morning on a unity speech supporting Kennedy, throwing away his notes.{1} By Hess''s account: "It would have been superfluous and irrelevant to talk about anything but the Cuban crisis."{2}'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 31. By Hess''s later account: the next day. Names: Nixon, Kennedy, Hess.'
+    src:
+      c: 6d2aecca
+      rows:
+        - 'w.witcover-resurrection-of-richard-nixon 31: 1, 2'
+    tags: [name:nixon-richard-m, name:kennedy-john-f, name:hess-stephen]
   - id: cal.1962-10-24.missile-crisis
     when: Oct. 24
     date: '1962-10-24'
@@ -8524,6 +8693,15 @@ entries:
       rows:
         - 'w.gaulle-discours-et-messages-vol 38–40: 1, 2'
     tags: [name:de-gaulle-charles, name:kekkonen-urho]
+  - id: cal.1962-10-24.missile-crisis-10
+    when: Oct. 24
+    date: '1962-10-24'
+    place: los-angeles
+    thread: missile-crisis
+    also: [elections-1962]
+    c: 'Los Angeles. Joseph Quinn, the civil defense director: "in the event of hostilities, President Kennedy likely would sign an order closing all retail outlets for five days." Panic sweeps Los Angeles, Orange County and elsewhere: supermarket lines twenty-five deep, shelves stripped, some fighting reported.'
+    n: '[[w.ambrose-nixon-1987]], 666. To check: *San Francisco Chronicle*, Oct. 25, 1962 (cited by [[w.ambrose-nixon-1987]], 666 n.56). Names: Quinn, Kennedy.'
+    tags: [name:joseph-quinn, name:kennedy-john-f, state:ca]
   - id: cal.1962-10-24.missile-crisis-diplomacy-15
     when: Oct. 24
     date: '1962-10-24'
@@ -9112,6 +9290,14 @@ entries:
     also: [italy, soviet-union]
     c: Soviet newspapers attack the Italian Government's position.
     n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 25). Made public: Wilson Center Digital Archive. Check: the year the Archive posted the document.'
+  - id: cal.1962-10-25.elections-1962-2
+    when: Oct. 25
+    date: '1962-10-25'
+    thread: elections-1962
+    also: [missile-crisis]
+    c: San Mateo. Nixon, trying to take the civil defense issue from Brown, urges people to stay calm, to avoid runs on food stores and gasoline, and to support the President.
+    n: '[[w.ambrose-nixon-1987]], 666. To check: *Los Angeles Times*, Oct. 26, 1962 (cited by [[w.ambrose-nixon-1987]], 666 n.57). Names: Nixon, Brown, Kennedy.'
+    tags: [name:nixon-richard-m, name:brown-edmund-g, name:kennedy-john-f, state:ca, ok:fields-place]
   - id: cal.1962-10-26.missile-crisis
     when: Oct. 26
     date: '1962-10-26'
@@ -10913,6 +11099,15 @@ entries:
     thread: france
     c: The referendum adopts the election of the President by universal suffrage, 13,150,516 Yes to 7,974,538 No, more than three fifths of votes cast.
     n: '[[w.gaulle-discours-et-messages-vol]], xviii, 42; [[w.gaulle-discours-et-messages-5]], Jan. 8, 1966, at the Élysée, n.3, and Feb. 21, 1966, on the election, n.7. [[w.gaulle-lettres-notes-et-carnets-1986]], 420 (more than 62 percent). Check: the share: the volume''s note gives 61.7 percent Yes.'
+  - id: cal.1962-10-28.press-and-broadcasting-2
+    when: Oct. 28
+    date: '1962-10-28'
+    place: los-angeles
+    thread: press-and-broadcasting
+    also: [elections-1962]
+    c: 'Bergholz reports a Republican charge in the *Times*, "gop candidates claim nixon grabbed funds": the Republican candidates for Congress are furious at Nixon for taking all the proceeds of a $100-a-plate dinner in Hollywood on Oct. 8, which they say were to be divided among Republican candidates; Nixon denies he took all.'
+    n: '[[w.ambrose-nixon-1987]], 665. To check: *Los Angeles Times*, Oct. 28, 1962. Names: Bergholz, Nixon.'
+    tags: [name:richard-bergholz, name:nixon-richard-m, state:ca]
   - id: cal.1962-10-29.japan-and-korea
     when: Oct. 29
     date: '1962-10-29'
@@ -11299,13 +11494,14 @@ entries:
     thread: king
     also: [antisubversion, civil-rights-organizations]
     c: The FBI opens a formal investigation of King and the SCLC.{1}
-    n: '[[w.schlesinger-robert-kennedy-and-his]], 353; [[w.branch-parting-the-waters]], 678; [[w.kotz-judgment-days]], 73. Check: Branch, 678 n.2, from [[w.garrow-fbi-and-martin-luther]]: headquarters ordered the COMINFIL investigation Oct. 23, 1962, and planted the five articles on O''Dell the next day. To check: Church committee, *Final Report*, bk. III, 82, 87–91 (1976) (cited by [[w.schlesinger-robert-kennedy-and-his]], 353 n.48). Made public: the Church committee''s report (1976). Check: the day. See [[cal.1962-05.king]]. Names: King.'
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 353; [[w.branch-parting-the-waters]], 678; [[w.kotz-judgment-days]], 73; [[w.report-of-the-department]], 123. Check: Branch, 678 n.2, from [[w.garrow-fbi-and-martin-luther]]: headquarters ordered the COMINFIL investigation Oct. 23, 1962, and planted the five articles on O''Dell the next day. To check: Church committee, *Final Report*, bk; FBI file HQ 100-392452 (Levison) (cited by [[w.report-of-the-department]], 123); FBI file HQ 100-438794 (SCLC) (cited by [[w.report-of-the-department]], 123). III, 82, 87–91 (1976) (cited by [[w.schlesinger-robert-kennedy-and-his]], 353 n.48). Made public: the Church committee''s report (1976). Check: the day. See [[cal.1962-05.king]]. Names: King.'
     src:
       c: a73d5575
       rows:
         - 'w.schlesinger-robert-kennedy-and-his 353: 1'
         - 'w.branch-parting-the-waters 678: 1'
         - 'w.kotz-judgment-days 73: 1'
+        - 'w.report-of-the-department 123: 1'
     tags: [name:king-martin-luther-jr]
     short: the FBI's investigation opened
   - id: cal.1962-10-30.press-and-broadcasting
@@ -12552,6 +12748,41 @@ entries:
     c: 'Council of Ministers: de Gaulle stresses the great import of the nation''s positive answer.'
     n: '[[w.gaulle-discours-et-messages-vol]], 42. Names: de Gaulle. Check: the place.'
     tags: [name:de-gaulle-charles]
+  - id: cal.1962-10.civil-rights-organizations
+    when: Oct.
+    date: 1962-10
+    place: detroit
+    thread: civil-rights-organizations
+    also: [health]
+    c: 'George Henderson, Detroit Urban League, study of equal opportunity in 11 Detroit area voluntary hospitals, 1948–1962: the access or lack of access to adequate hospitals affects the life span.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 461. Names: Henderson.'
+    tags: [name:george-henderson, state:mi, city:detroit]
+  - id: cal.1962-10.elections-1962-5
+    when: Oct., late
+    date: 1962-10
+    at: after 1962-10-22
+    thread: elections-1962
+    also: [missile-crisis]
+    c: The Cuban missile crisis drives the race for governor out of the forefront of voters' minds. Brown flies to Washington to chair a Governors' Conference on Civil Defense, and Kennedy writes praising his calm and decisive leadership; Nixon, trapped, has to rally behind the President and praise the blockade.
+    n: '[[w.ambrose-nixon-1987]], 666. Names: Brown, Kennedy, Nixon. Check: the days.'
+    tags: [name:brown-edmund-g, name:kennedy-john-f, name:nixon-richard-m, ok:fields-place]
+  - id: cal.1962-10-31.elections-1962
+    when: By Oct. 31
+    date: '1962-10-31'
+    thread: elections-1962
+    also: [missile-crisis]
+    c: 'Nixon charges Brown with "gross negligence that potentially endangers the lives of 17 million Californians": Brown has ignored fallout shelters, and the State is "completely naked" to enemy attack. Brown answers that California and New York are rated first in civil defense readiness, that Nixon "doesn''t know anything about civil defense," and that "we never heard a word of complaint from him about civil defense until the last 48 hours of the campaign."'
+    n: '[[w.ambrose-nixon-1987]], 666–67. Check: the second reader dates the charge Oct. 27 (Ambrose: "a couple of days later" than Oct. 25). To check: *Los Angeles Times*, Oct. 31, and *Los Angeles Herald Examiner*, Nov. 3, 1962 (cited by [[w.ambrose-nixon-1987]], 666–67 nn.58–59). Names: Nixon, Brown. Check: the days.'
+    tags: [name:nixon-richard-m, name:brown-edmund-g, state:ca, ok:fields-place]
+  - id: cal.1962-10.elections-1962-6
+    when: Oct., last third
+    date: 1962-10
+    at: after 1962-10-20
+    place: whittier
+    thread: elections-1962
+    c: 'Nixon steps up travel and speeches toward a peak on election eve, and Pat Nixon hits the trail with him, breaking a sixteen-year rule to make speeches. On the Sunday before the election she speaks in five cities, ending in Whittier: "The smears are flying fast and furiously. Dick has always attempted to carry on his campaign on a high plane. These smears are hard on our family and particularly on our teenage daughters. I am sure you will be glad at last that Dick is taking off the gloves and is going to nail the smears."'
+    n: '[[w.ambrose-nixon-1987]], 666. To check: *Los Angeles Herald Examiner*, Nov. 5, 1962 (cited by [[w.ambrose-nixon-1987]], 666 n.55). Names: Nixon, Pat Nixon. Check: the place is of the last stop only.'
+    tags: [name:nixon-richard-m, name:nixon-pat, state:ca]
   - id: cal.1962-10.france-2
     when: Oct., early
     date: 1962-10

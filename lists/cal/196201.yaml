@@ -988,16 +988,17 @@ entries:
     date: '1962-01-08'
     thread: king
     also: [robert-kennedy]
-    c: 'The FBI to Robert Kennedy, a report: one of King''s advisers, Stanley Levison, "a member of the Communist Party, USA."{1} The Bureau''s first word to him of Communist influence in SCLC.{2}'
-    n: '[S. Rep. No. 94-755, Book III, 88 (1976)](https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94755-iii.pdf#page=91) (K–J Adm. II.H.3). [[w.schlesinger-robert-kennedy-and-his]], 353; [[w.branch-parting-the-waters]], 564 (dated Jan. 8; the Communists'' "access," through King, to the Attorney General and the White House); [[w.kotz-judgment-days]], 72; [[w.thomas-robert-kennedy]], 169–70 (Hoover''s memorandum on Levison, two days after Pearson''s broadcast; Byron White refused the file). Made public: S. Rep. No. 94-755, Book III (1976). Names: Robert Kennedy, Levison, Martin Luther King. Check: the Committee''s note cites Hoover''s memorandum to the Attorney General of Jan. 5.'
+    c: 'The FBI to Robert Kennedy, a report: one of King''s advisers, Stanley Levison, "a member of the Communist Party, USA."{1} The Bureau''s first word to him of Communist influence in SCLC.{2} The Director writes that Levison wrote King''s speech to the AFL-CIO.{3}'
+    n: '[S. Rep. No. 94-755, Book III, 88 (1976)](https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94755-iii.pdf#page=91) (K–J Adm. II.H.3). [[w.schlesinger-robert-kennedy-and-his]], 353; [[w.branch-parting-the-waters]], 564 (dated Jan. 8; the Communists'' "access," through King, to the Attorney General and the White House); [[w.kotz-judgment-days]], 72; [[w.thomas-robert-kennedy]], 169–70 (Hoover''s memorandum on Levison, two days after Pearson''s broadcast; Byron White refused the file); [[w.report-of-the-department]], 123. Made public: S. Rep. No. 94-755, Book III (1976). To check: FBI file HQ 100-392452 (Levison) (cited by [[w.report-of-the-department]], 123); FBI file HQ 100-438794 (SCLC) (cited by [[w.report-of-the-department]], 123). Names: Robert Kennedy, Levison, Martin Luther King. Check: the Committee''s note cites Hoover''s memorandum to the Attorney General of Jan. 5.'
     src:
-      c: cce784ca
+      c: ce9ed197
       rows:
         - 'https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94755-iii.pdf#page=91: 1, 2'
         - 'w.schlesinger-robert-kennedy-and-his 353: 1'
         - 'w.branch-parting-the-waters 564: 1'
         - 'w.kotz-judgment-days 72: 1'
         - 'w.thomas-robert-kennedy 169–70: 1'
+        - 'w.report-of-the-department 123: 1, 2, 3'
     tags: [name:kennedy-robert-f, name:levison-stanley-d, name:king-martin-luther-jr, name:hoover-j-edgar]
     time_range:
       - 1962-01-08T14:00Z
@@ -8860,6 +8861,276 @@ entries:
         - 'Dunar and Waring (1999): north Alabama''s smaller farms and fewer Negroes left its politics more liberal; Huntsville "was no Selma," nor a civil rights paradise ([[w.dunar-power-to-explore]], 116–17).'
         - 'Morgan Watson (by Moss and Paul, 2019), NASA''s first Negro engineer: "Once you step out of Huntsville, you were in Alabama" ([Steven Moss and Richard Paul, "Wernher von Braun''s Record on Civil Rights," PBS, *American Experience*](https://www.pbs.org/wgbh/americanexperience/features/chasing-moon-von-braun-record-on-civil-rights) (May 11, 2019)).'
     tags: [state:al, city:huntsville]
+  - id: cal.1962.testing-2
+    when: 1962, summer
+    date: '1962'
+    at: before 1962-06-21
+    place: washington
+    thread: testing
+    also: [space, europe-and-the-alliance]
+    follows:
+      - cal.1962-05-26.testing
+    c: After the review of satellite reconnaissance under NSAM 156, all NATO heads of government, foreign ministers and permanent representatives officially told of the program and that it must be kept; a similar briefing to a few neutrals; no pictures or details.
+    n: '[FRUS 1964–68, X, doc. 6](https://history.state.gov/historicaldocuments/frus1964-68v10/d6). Made public: FRUS 1964–68, X (2001). See [[cal.1962-05-26.testing]]. Check: the place.'
+  - id: cal.1962.civil-rights-the-executive
+    when: '1962'
+    date: '1962'
+    thread: civil-rights-the-executive
+    also: [desegregation-schools]
+    c: The Civil Rights Commission's two-volume report on public school segregation in the South, North and West; the North and West volume tells the New Rochelle litigation.
+    n: '[[w.civil-rights-commission-hearings-1963]], 66. Pemberton, for the ACLU. Check: the month. Names: Pemberton.'
+    tags: [name:john-de-j-pemberton-jr]
+  - id: cal.1962-01.civil-rights-the-executive-2
+    when: Jan.
+    date: 1962-01
+    thread: civil-rights-the-executive
+    c: 'Robert Kennedy, testifying on appropriations for 1963: in civil rights the Department''s basic policy is to seek effective guarantees and action from local officials and civic leaders, "voluntarily and without court action" where investigation has disclosed evidence of violations.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 345, 371. Names: Robert Kennedy.'
+    tags: [name:kennedy-robert-f]
+  - id: cal.1962.civil-rights-the-executive-4
+    when: '1962'
+    date: '1962'
+    thread: civil-rights-the-executive
+    also: [voting-rights]
+    c: 'The Civil Rights Division, by the Attorney General''s annual report: 3,093 voting complaints worth investigating, 32 suits, 3 decided, 62 counties still under investigation and some 35 more suits expected in the year; 2 contempt citations, 5 trials set and 16 more cases expected; 299 bus stations investigated, 33 segregated, 14 complying, 9 suits, 7 orders, 10 pending; 68 rail stations complying; all of 165 airports but 4 complying, those 4 after suits.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 372. Names: Robert Kennedy. Check: that the report is the fiscal 1962 one.'
+    tags: [name:kennedy-robert-f]
+  - id: cal.1962.desegregation-schools
+    when: '1962'
+    date: '1962'
+    thread: desegregation-schools
+    part_of: cal.1962.civil-rights-the-executive
+    c: 'Commission on Civil Rights, *Public Schools North and West*, no recommendations: studies of New Rochelle (John Kaplan, $2,300), Philadelphia (Albert P. Blaustein, $1,881.75), Chicago (John E. Coons, $2,345), St. Louis (Wylie H. Davis, $2,500) and Highland Park (staff), on desegregation''s progress or lack of it.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 357. Names: Kaplan, Blaustein, Coons, Davis.'
+    tags: [name:john-kaplan, name:albert-p-blaustein, name:john-e-coons, name:wylie-h-davis, ok:fields-place]
+  - id: cal.1962.desegregation-schools-2
+    when: '1962'
+    date: '1962'
+    thread: desegregation-schools
+    part_of: cal.1962.civil-rights-the-executive
+    c: 'Commission on Civil Rights, *Public Schools, Southern States*, no recommendations: studies of Kentucky (Laurence W. Knowles, $1,894), North Carolina (Richard E. Day, $1,725), Tennessee (Eugene G. Wyatt, $2,371.95, the Memphis part by the consultant G. W. Foster Jr.) and Virginia (Edward A. Mearns Jr., $1,770).'
+    n: '[[w.civil-rights-commission-hearings-1963]], 366–367. Names: Knowles, Day, Wyatt, Foster, Mearns.'
+    tags: [name:laurence-w-knowles, name:richard-e-day, name:eugene-g-wyatt, name:g-w-foster-jr, name:edward-a-mearns-jr, ok:fields-place]
+  - id: cal.1962.open-housing
+    when: '1962'
+    date: '1962'
+    thread: open-housing
+    c: 'The Commission on Washington housing: the District commissioners to ban discrimination and lift offending brokers'' licenses, void racial covenants; a regional committee on minority housing and a central relocation service; Justice to look into antitrust violation. Rankin and Storey: do not reach owner-occupants'' sales.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 367–368. The President "has since issued" the housing order the Commission reaffirms. Names: Rankin, Storey.'
+    tags: [name:rankin-robert-s, name:storey-robert-g, ok:fields-place]
+  - id: cal.1962.civil-rights-organizations
+    when: 1962, after Oct. 16
+    date: '1962'
+    at: after 1962-10-16
+    place: detroit
+    thread: civil-rights-organizations
+    also: [jobs-and-wages]
+    c: 'Francis A. Kornegay of the Detroit Urban League, on seven critical problems: Detroit''s Negroes, 300,506 (1950), 482,223 (1960); the South lost 1,445,000; migrants need training and one point of entry; Negroes 60 percent of the unemployed (46,800); discrimination costs them $16 billion a year; hundreds of firms hire none; last summer some hired high school graduates at $73.10 a week, refusing Negroes; under 2 percent of apprentices Negro, three in four of those in trowel trades; many unions'' classifications have yet to use Negroes; step up Hobart Taylor''s equal opportunity committee.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 455–458. Names: Kornegay, Taylor. Check: the date; the paper is undated, and cites a column of Oct. 15 and an article of Oct. 16, 1962.'
+    tags: [name:francis-a-kornegay, state:mi, city:detroit, name:taylor-hobart-jr]
+  - id: cal.1962.civil-rights-organizations-2
+    when: 1962, after Oct. 16
+    date: '1962'
+    at: after 1962-10-16
+    place: detroit
+    thread: civil-rights-organizations
+    also: [cities-and-housing]
+    c: 'The same paper: segregated housing is designed, and one Negro dwelling in six is substandard against one white in 32 (38 percent own homes against 66); renewal has hurt Negroes; open occupancy should be public policy; schools need equal treatment, Central High dropping 10.3 percent of pupils in 1961–62 against Osborn''s 3.7; hospitals should take Negro interns and doctors and assign patients without regard to race; Negroes live seven years less.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 459–461. Names: Kornegay. Check: the date.'
+    tags: [name:francis-a-kornegay, state:mi, city:detroit]
+  - id: cal.1962.civil-rights-organizations-3
+    when: 1962, after Oct. 16
+    date: '1962'
+    at: after 1962-10-16
+    place: detroit
+    thread: civil-rights-organizations
+    also: [press-and-broadcasting]
+    c: 'The same paper: broken homes and delinquency need the community''s aid; one Negro woman in four with preschool children works; Negro women''s rate of separation is six times whites''; Negro leaders must train the young and talk with one another; Detroit''s Sunday papers are "woefully void" of Negro news, though Negroes are about 30 percent of the people.'
+    n: '[[w.civil-rights-commission-hearings-1963]], 462–464. Names: Kornegay. Check: the date.'
+    tags: [name:francis-a-kornegay, state:mi, city:detroit]
+  - id: cal.1962.desegregation-public-places-3
+    when: '1962'
+    date: '1962'
+    thread: desegregation-public-places
+    also: [civil-rights-the-executive]
+    c: Eleven Southern colleges and universities, rather than lose federal aid, agree to admit qualified Negroes to summer courses financed under the National Defense Education Act.
+    n: '[[w.hr-rep-88-914]], pt. 2, 25.'
+  - id: cal.1962.court
+    when: '1962'
+    date: '1962'
+    thread: court
+    also: [civil-rights-bill]
+    c: In Kennedy v. Lynd, the Fifth Circuit construes the Attorney General's powers to inspect election records and sue over voting.
+    n: '[[w.hr-rep-88-914]], 90. Check: the day and the holding. To check: 306 F.2d 222 (cited by [[w.hr-rep-88-914]], 90).'
+  - id: cal.1962.court-2
+    when: '1962'
+    date: '1962'
+    thread: court
+    also: [civil-rights-bill]
+    c: In Kennedy v. Bruce, the Fifth Circuit construes the Attorney General's powers to inspect election records and sue over voting.
+    n: '[[w.hr-rep-88-914]], 90. Check: the day and the holding. To check: 298 F.2d 860 (cited by [[w.hr-rep-88-914]], 90).'
+  - id: cal.1962.court-3
+    when: '1962'
+    date: '1962'
+    thread: court
+    also: [civil-rights-bill]
+    c: In In re Coleman, a federal district court in southern Mississippi construes the Attorney General's powers to inspect election records.
+    n: '[[w.hr-rep-88-914]], 90. Check: the day and the holding. To check: 208 F. Supp. 199 (cited by [[w.hr-rep-88-914]], 90).'
+  - id: cal.1962.republican-party
+    when: 1962, after November
+    date: '1962'
+    at: before 1962-11
+    thread: republican-party
+    c: Pat Nixon, humiliated by the defeat and unwilling to stay in California, tells friends that her husband has promised never to run for public office again. The Nixons are deep in debt, chiefly for the Trousdale Estates house; she nags him about money.
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 41. Names: Pat Nixon, Nixon. Check: when she told them; the debt.'
+    tags: [name:nixon-pat, name:nixon-richard-m]
+  - id: cal.1962.elections-1962
+    when: 1962, spring
+    date: '1962'
+    at: before 1962-03-20
+    thread: elections-1962
+    also: [governors]
+    c: All spring Brown hammers at Nixon that the governorship is a stepping-stone; questions on Vietnam and other national matters keep drawing Nixon off State issues, on which he has task forces at work.
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 30. Names: Nixon, Brown.'
+    tags: [name:nixon-richard-m, name:brown-edmund-g]
+  - id: cal.1962-01.elections-1962-3
+    when: 1962, early
+    date: '1962'
+    at: before 1962-01
+    thread: elections-1962
+    also: [press-and-broadcasting]
+    c: 'On his first political swing through California, Nixon goes to the reporters'' section of his campaign bus and announces a "background" conference, not to be quoted by name. Richard Bergholz of the *Los Angeles Times*: "Nixon, you''re a candidate for Governor of California. Out here, candidates say it on the record or not at all."'
+    n: '[[w.ambrose-nixon-1987]], 650. To check: Wicker, "Nixon Starts Over," 106 (cited by [[w.ambrose-nixon-1987]], 650 n.1). Names: Nixon, Bergholz. Check: the day and place.'
+    tags: [name:nixon-richard-m, name:richard-bergholz, state:ca, ok:fields-place]
+  - id: cal.1962.elections-1962-20
+    when: '1962'
+    date: '1962'
+    thread: elections-1962
+    c: 'At coffees, fund raisers and other gatherings Nixon promises to clean up "the mess in Sacramento" and campaign in every county: "I was in the Navy in the South Pacific, but I wasn''t on a PT boat. That''s why I''m here and not in Washington." He never says outright that the Democrats stole the presidency, but points out that his "little daughter, Tricia, says she doesn''t blame the people who voted for Kennedy, she blames the ones who counted the votes in Chicago." He drops the "mess" line, no one seeing any, and his barbs at Kennedy, who is popular especially with the young.'
+    n: '[[w.ambrose-nixon-1987]], 650–51. Names: Nixon, Tricia, Kennedy.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Ambrose (1987): the attempted revival of the 1960 campaign''s aura failed; Nixon found himself even more than in 1960 on the defensive, the voters fixed on two personal issues, the Hughes loan and the stepping-stone charge, to neither of which he could give a satisfactory answer ([[w.ambrose-nixon-1987]], 650–51).'
+        - 'Nixon, in *RN* (1978): he meant that he would not seek the 1964 nomination, but "I was really not all that eager to be governor of California" (as quoted in [[w.ambrose-nixon-1987]], 651).'
+    tags: [name:nixon-richard-m, name:tricia-nixon, name:kennedy-john-f, state:ca, ok:fields-place]
+  - id: cal.1962.press-and-broadcasting
+    when: '1962'
+    date: '1962'
+    place: los-angeles
+    thread: press-and-broadcasting
+    also: [elections-1962]
+    c: The *Los Angeles Times*, Nixon's enthusiastic supporter before, is now run by Norman Chandler's son Otis, who means it to rival the *New York Times*. It assigns Richard Bergholz and Carl Greenberg to the campaign and endorses Nixon without its old favoritism; its editor Frank McCulloch says he will "measure the length of Nixon and Brown stories." The former political editor Kyle Palmer, dying, calls for better treatment of Nixon, unanswered. Bergholz covers Nixon and Greenberg Brown until the last three weeks, when they switch.
+    n: '[[w.ambrose-nixon-1987]], 651–52, 664. Names: Nixon, Norman Chandler, Otis Chandler, Bergholz, Greenberg, McCulloch, Palmer, Brown. Check: the days.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Klein, in his memoirs: "the election was not decided by press coverage. The press mainly reported what was said by the two candidates and, with exception, little more" (as quoted in [[w.ambrose-nixon-1987]], 664).'
+        - 'Ambrose (1987): the reporters and publishers were highly professional, the major papers giving equal space and recording accurately, and the *Times* made every effort to be scrupulously fair ([[w.ambrose-nixon-1987]], 664).'
+    tags: [name:nixon-richard-m, name:norman-chandler, name:chandler-otis, name:richard-bergholz, name:carl-greenberg, name:frank-mcculloch, name:kyle-palmer, name:brown-edmund-g, state:ca]
+  - id: cal.1962.elections-1962-2
+    when: '1962'
+    date: '1962'
+    thread: elections-1962
+    c: 'Nixon''s staff is almost wholly new: Haldeman, campaign manager; Herb Klein, press secretary and special assistant; Herbert Kalmbach, Southern California director, joined in November 1961; Alvin Moscow, special assistant; Richard Quinn, press assistant; Jerry Reynolds, research; Ronald Ziegler, press aide; Maurice Stans, finance; Sammy Sammelman, administrative director; Rose Mary Woods, secretary; Dwight Chapin, Bob Finch, Nick Ruwe and John Ehrlichman in the field. Bill Arnold, Bob King and Jim Bassett, gone to the *Los Angeles Times* as a reporter, are no longer with him, nor Don Hughes, Cushman or McWhorter; Rogers is not at his side, nor Len Hall, who writes often with advice.'
+    n: '[[w.ambrose-nixon-1987]], 652. To check: [[w.klein-making-it-perfectly-clear]] (cited by [[w.ambrose-nixon-1987]], 652–653). Names: Hall, Rogers, McWhorter, Cushman, Hughes, Bassett, King, Arnold, Haldeman, Klein, Kalmbach, Moscow, Quinn, Reynolds, Ziegler, Stans, Sammelman, Woods, Chapin, Finch, Ruwe, Ehrlichman, Nixon.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Ambrose (1987): young, eager, tough and partisan, most thought politics was campaigning and few had known Nixon before; most were awed by and not a little afraid of his outbursts of temper, and few would stand up to him, Finch and Woods notably excepted; an old friend told Wicker: "In 1960, people said no and Dick wouldn''t listen. Now there''s no one who dares say no" ([[w.ambrose-nixon-1987]], 652–53).'
+        - 'Bassett, to Fawn Brodie: "After 1960 I didn''t know a single ''No'' man. Tough men, yes. Men who said ''Screw You!'' to everyone else" (as quoted in [[w.ambrose-nixon-1987]], 653).'
+    tags: [name:haldeman-h-r, name:klein-herbert-g, name:kalmbach-herbert-w, name:alvin-moscow, name:richard-quinn, name:jerry-reynolds, name:ziegler-ronald-l, name:stans-maurice-h, name:sammy-sammelman, name:woods-rose-mary, name:chapin-dwight-l, name:finch-robert-h, name:nick-ruwe, name:ehrlichman-john-d, name:nixon-richard-m, state:ca, ok:fields-place, name:bill-arnold, name:bob-king, name:james-bassett, name:don-hughes, name:cushman-robert-e-jr, name:charlie-mcwhorter, name:rogers-william-p, name:hall-leonard-w]
+  - id: cal.1962.press-and-broadcasting-2
+    when: '1962'
+    date: '1962'
+    thread: press-and-broadcasting
+    also: [elections-1962]
+    c: 'Tom Wicker, covering the primary for the *New York Times*: "To an astonishing extent the candidate is his own strategist, campaign manager, speechwriter and fund-raiser." Finding no "new" Nixon after traveling the State: "He is, if anything, more reserved and inward, as difficult as ever to know, driven still by deep inner compulsions toward power and personal vindication, painfully conscious of slights and failures, a man who has imposed upon himself a self-control so rigid as to be all but visible."'
+    n: '[[w.ambrose-nixon-1987]], 653. To check: Wicker, "Nixon Starts Over," 106, 17 (cited by [[w.ambrose-nixon-1987]], 653 nn.8–9). Names: Wicker, Nixon.'
+    tags: [name:wicker-tom, name:nixon-richard-m, state:ca, ok:fields-place]
+  - id: cal.1962.elections-1962-3
+    when: '1962'
+    date: '1962'
+    thread: elections-1962
+    also: [republican-party]
+    c: Nixon lives out of a suitcase; Pat Nixon, despite her promise to campaign at his side, stays home but for an occasional Saturday or Sunday, Nixon explaining that their daughter of 16 will be home only two more years, so she stays with her. When she appears, Wicker notes, she does "her share of the handshaking" and is told by gushing ladies, with "maddening frequency," how wonderful she would have been as First Lady; Nixon later claims she shook forty-three thousand hands.
+    n: '[[w.ambrose-nixon-1987]], 654. To check: Wicker, "Nixon Starts Over," 108 (cited by [[w.ambrose-nixon-1987]], 654 n.13). Names: Nixon, Pat Nixon, Wicker.'
+    tags: [name:nixon-richard-m, name:nixon-pat, name:wicker-tom, state:ca, ok:fields-place]
+  - id: cal.1962.elections-1962-4
+    when: '1962'
+    date: '1962'
+    thread: elections-1962
+    also: [congress, republican-party]
+    c: 'Some old supporters give: Jack Drown, Abplanalp, Rebozo, Charlie Daniel of South Carolina and Leonard Firestone, but the primary is run on a tight budget. Two right-wingers, Howard Jarvis and Lloyd Wright, challenge Senator Kuchel for the Republican nomination, drawing the right wing''s interest from the governor''s race; Murray Chotiner manages Wright''s campaign and Ronald Reagan speaks for Wright.'
+    n: '[[w.ambrose-nixon-1987]], 656. Names: Drown, Abplanalp, Rebozo, Daniel, Firestone, Jarvis, Wright, Kuchel, Chotiner, Reagan. Check: the days.'
+    tags: [name:jack-drown, name:abplanalp-robert, name:rebozo-charles-g, name:charles-e-daniel, name:firestone-leonard-k, name:howard-jarvis, name:lloyd-wright, name:kuchel-thomas-h, name:chotiner-murray-m, name:reagan-ronald, state:ca, ok:fields-place]
+  - id: cal.1962.elections-1962-5
+    when: '1962'
+    date: '1962'
+    thread: elections-1962
+    also: [civil-rights-organizations]
+    c: The right wing circulates a rumor that Nixon is a secret member of the NAACP; dozens of letters ask if it can be true, and he answers that he accepted an honorary membership in its Monrovia, California, branch in the late forties but is not a member.
+    n: '[[w.ambrose-nixon-1987]], 657. To check: the NAACP file, Vice Presidential Papers (cited by [[w.ambrose-nixon-1987]], 657 n.26). Names: Nixon.'
+    tags: [name:nixon-richard-m, state:ca, ok:fields-place]
+  - id: cal.1962.elections-1962-6
+    when: '1962'
+    date: '1962'
+    thread: elections-1962
+    also: [conservative-movement, republican-party]
+    c: The John Birch Society is at the peak of its strength in California, Congressmen John Rousselot and Edgar Hiestand and many Republican legislators members; its targets are John Foster Dulles, Eisenhower and Chief Justice Warren, the State plastered with billboards saying "IMPEACH EARL WARREN!" Nixon defends Dulles and Eisenhower, says nothing of Warren, and is pressed by reporters to take a stand on the Society. He has friends in Rousselot and Hiestand, many supporters in the Society, and agrees with it on a number of issues.
+    n: '[[w.ambrose-nixon-1987]], 657. Names: Dulles, Rousselot, Hiestand, Eisenhower, Warren, Nixon. Check: the days.'
+    tags: [name:rousselot-john-h, name:hiestand-edgar-w, name:eisenhower-dwight-d, name:warren-earl, name:nixon-richard-m, state:ca, ok:fields-place, name:dulles-john-foster]
+  - id: cal.1962.elections-1962-7
+    when: '1962'
+    date: '1962'
+    thread: elections-1962
+    also: [republican-party]
+    c: 'Liberal Republicans desert Nixon: Goodwin Knight, Norris Poulson, former mayor of Los Angeles, and Earl Warren, Jr., endorse Brown; former Lieutenant Governor Harold J. Powers calls Nixon "a discard from the rubble heap of national politics."'
+    n: '[[w.ambrose-nixon-1987]], 659–60. To check: [[w.brodie-richard-nixon]], 452 (cited by [[w.ambrose-nixon-1987]], 659 n.35). Names: Knight, Poulson, Warren Jr., Brown, Powers, Nixon. Check: the days.'
+    tags: [name:goodwin-j-knight, name:poulson-norris, name:earl-warren-jr, name:brown-edmund-g, name:harold-j-powers, name:nixon-richard-m, state:ca, ok:fields-place]
+  - id: cal.1962.elections-1962-8
+    when: '1962'
+    date: '1962'
+    thread: elections-1962
+    c: Dirty tricks, despite new State laws and a fair-practices code both sign. Chotiner, advising Haldeman, turns out leaflets and slogans ("Is Brown Pink?"), a warning from a "Committee for the Preservation of the Democratic Party" that left-wing extremists control Brown, and a doctored photograph of Brown bowing to Khrushchev, and runs informants. Nixon is convinced that Bergholz, who keeps asking about the Hughes loan, is a paid Brown informant. His literature, recalling the pink sheet of 1950, and his attempt to pin "soft on Communism" on Brown hurt him more than Brown.{1} A pamphlet calls Brown a "Red appeaser."{2}
+    n: '[[w.ambrose-nixon-1987]], 651, 660–61. To check: [[w.klein-making-it-perfectly-clear]], 139, 59 (cited by [[w.ambrose-nixon-1987]], 661 nn.42–43). Names: Brown, Chotiner, Haldeman, Nixon, Khrushchev, Bergholz. Check: the days.'
+    src:
+      c: 5b16b5a5
+      rows:
+        - 'w.ambrose-nixon-1987 651, 660–61: 1'
+        - 'w.ambrose-nixon-1987 661: 2'
+    tags: [name:brown-edmund-g, name:chotiner-murray-m, name:haldeman-h-r, name:nixon-richard-m, name:khrushchev-nikita-s, name:richard-bergholz, state:ca, ok:fields-place]
+  - id: cal.1962.elections-1962-9
+    when: '1962'
+    date: '1962'
+    thread: elections-1962
+    c: By Klein's account, Dick Tuck, a perpetual Kennedy spy, pixie and prankster, follows Nixon everywhere for the Democrats and reports daily to the White House, Klein usually managing to have one of his men listen in.
+    n: '[[w.ambrose-nixon-1987]], 661. To check: [[w.klein-making-it-perfectly-clear]], 144 (cited by [[w.ambrose-nixon-1987]], 661 n.44). Names: Klein, Tuck, Nixon. Check: the days.'
+    tags: [name:klein-herbert-g, name:dick-tuck, name:nixon-richard-m, state:ca, ok:fields-place]
+  - id: cal.1962.elections-1962-10
+    when: '1962'
+    date: '1962'
+    thread: elections-1962
+    also: [civil-rights-organizations]
+    c: A Democratic leaflet, supposedly of the "Independent Voters of California," from Brown's Los Angeles headquarters, shows the restrictive covenant in the deed Nixon signed in 1951 for a house in Washington, pledging not to sell to a Negro or a Jew. Ehrlichman, called in by Finch as a real-estate expert, advises him to say he signed without reading the small print; Nixon does not respond, by Ehrlichman's account "upon the premise that deep in their hearts most of the people who would vote for him approved of such covenants." Even as the campaign turns against him he never says he wishes he had not signed.
+    n: '[[w.ambrose-nixon-1987]], 661. To check: Haldeman''s telegram to the Fair Campaign Practices Committee, Aug. 10, 1962, Vice Presidential Papers, and [[w.ehrlichman-witness-to-power]], 31 (cited by [[w.ambrose-nixon-1987]], 661 n.45); [[w.witcover-resurrection-of-richard-nixon]], 29 (cited by [[w.ambrose-nixon-1987]], 661 n.46). Names: Brown, Nixon, Ehrlichman, Finch. Check: the day of the leaflet.'
+    tags: [name:brown-edmund-g, name:nixon-richard-m, name:ehrlichman-john-d, name:finch-robert-h, state:ca, ok:fields-place]
+  - id: cal.1962.elections-1962-11
+    when: '1962'
+    date: '1962'
+    thread: elections-1962
+    also: [opinion]
+    c: 'Nixon proposes higher teachers'' salaries, more freeways and water projects, a bigger and tougher police force, an immediate $50 million cut in the budget, anti-Communist courses in the schools, no Communists at speakers'' podiums, and death for thrice-convicted dope peddlers. Little of it gets through: voters see a referendum on Nixon. The polls call it close to Election Day, his admirers staying with him; his detractors, set to humiliate him, register many more Democrats than in 1960 and turn out a far larger share of them. Samuel Lubell, the pollster, is amazed by an "almost unbelievable personal bitterness toward Nixon among many California voters."'
+    n: '[[w.ambrose-nixon-1987]], 665–66. To check: *San Francisco Chronicle*, Oct. 25, 1962 (cited by [[w.ambrose-nixon-1987]], 666 n.54). Names: Nixon, Lubell. Check: the days.'
+    tags: [name:nixon-richard-m, name:samuel-lubell, state:ca, ok:fields-place]
+  - id: cal.1962.press-and-broadcasting-3
+    when: '1962'
+    date: '1962'
+    thread: press-and-broadcasting
+    also: [elections-1962]
+    c: 'An old friend of Nixon to Tom Wicker: "In 1960, people said no and Dick wouldn''t listen. Now there''s no one who dares say no."'
+    n: '[[w.ambrose-nixon-1987]], 653. See [[cal.1962.press-and-broadcasting-2]]. Names: Wicker, Nixon. Check: who the friend is.'
+    tags: [name:wicker-tom, name:nixon-richard-m, ok:fields-place]
   - id: cal.1962.france
     when: '1962'
     date: '1962'
