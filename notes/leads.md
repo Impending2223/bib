@@ -2906,3 +2906,80 @@ Not found in the calendar; each from memory, to be found in a source before it i
 ### Names not settled
 - Which "Wood" drafted the Sept. 26 plan for ambiguous aggression (XXIV, doc. 188 n.2): `cal.1961-09-26.laos-2`, untagged.
 - General Frontistis's first name: `cal.1961-09-24.europe-and-the-alliance-2`.
+
+## CQ Weekly Report, July 1, 1960 (run cq-1960-07-01, merged Dec. 23, 2026)
+
+### a-sonnet
+
+#### Dates and figures to settle
+
+- North Carolina runoff (cal.1960-06-25.governors-nc): CQ gives June 28 and 352,739 to 275,495; the *Manual* June 25 and 352,133 to 275,905. Check entered; State canvass.
+- Humphrey's withdrawal (cal.1960-05-10.elections-1960-2): CQ p. 1142 May 11, p. 1143 May 10. Check entered.
+- CQ p. 1128 gives June 29 for the Senate Finance report of H.R. 5547; the other reader's entry is cal.1960-06-24.economy-2. Check entered.
+- Two entries from the fact sheets (Humphrey's homes, drugstore and pastimes; Church's health) may be private matter under C10: for the merger or auditor.
+- CQ gives David H. Henderson; the Congress roster David N. Henderson (North Carolina 3rd).
+- H.R. 12740: CQ gives passage June 23 and amendments dated June 24 (p. 1127). *Congressional Record*.
+- Senate kill of a community antenna television bill, May 18 (p. 1124): the bill and vote, *Congressional Record*.
+- Idaho runoff count unofficial, 870 of 886 precincts (p. 1141): the State canvass.
+- Floor actions entered from CQ carry "To check: the *Congressional Record*" for the day.
+
+### a-haiku
+
+- Latin America: the Amistad bill is filed under `latin-america` (there is no Mexico thread). A Mexico thread would take the Amistad and bracero items together; the owner should decide.
+- Sports: the S. 3483 items are filed under `congress`. A sports thread would hold them; the owner should decide.
+- The Mitchell opposition to the bracero extension is mentioned in the text, but its date is not fixed in the copy's text; a "Check: the day" is needed before it is told.
+- Check: the Johnson, Pelly and Morton exchange and the pocket-veto analysis (p. 1117) are cited on cal.1960-06-29.congress; the words of the exchange are not yet added, pending the day it is told.
+- The pay-raise veto date: the Boxscore says 6/29/60, the text June 30 (entries use June 30).
+- The Sugar Act (H.R. 12311): the calendar's cuba-7 entry says the House "takes up" the bill on June 30; no passage vote is in the calendar for that day. Check the day and vote of House passage.
+- Wyoming: Thomson faces a Republican primary for the Senate on Aug. 16 (p. 1117); the returns entry for that primary should be linked when made.
+- The full title of H.R. 12731 (Regulatory Agency Rules), and the Cannelton Sewer Pipe reporter citation, are marked "Check" in the patch.
+- Latham and Anderson letters: both are "By June 28"; the exact days of the letters are not in the copy's text and are marked "Check: the day".
+- Dupe warnings at patch-check (71) are merge-time similarity warnings: most name a different thread or a different event on the same day. The "one event?" warnings were reviewed against the calendar; the adds are distinct events.
+
+### b-haiku
+
+1. CQ's pointer to its own p. 1061 for the background of HR 10455 (p. 1132): not followed here; the earlier report is not in the tree.
+2. The study papers behind the June 20 task-force report: CQ dates each paper to no month; it gives the four months of study as a whole. The report's entry carries the study as a whole; a dated paper, if the owner wants them, would need the papers themselves.
+3. Nixon's first of two major policy speeches "in two days" (CQ, p. 1140, which names the second, June 21, at St. Louis, entered): the first is not named on these pages. Not told; it needs the earlier issue's account.
+4. Church's 1960 roll calls (the mutual security bill, the civil-rights final passage) whose dates CQ gives only as "1960": not told until the dates are on the record.
+5. CQ's voting-score tables and Church's voting record: a study by CQ, not a dated act. No guide keeps them; for the owner.
+6. The Congressional Record items CQ cites for the Treasury–Post Office bill (p. 1132): "To check" on the entry; not read.
+7. The Lehman, Doyle and Simpkins identifications: the people rows added to `sources/people.yaml` (Lehman, Prendergast, Doyle, Duffy, Henderson, Simpkins, Parker, Cunningham and Kennedy as the treasurer, in the reader's tree). Verification of each against the people registry is for the merger.
+
+### c-haiku
+
+- Doyle, June 23, 1960 (printed 1148): CQ says six named people asked him to take the job (Monroney, Carroll, Lehman, Mrs. Roosevelt, Mrs. Meyer, Finletter), which he did not yet hold on June 23. Only the `check` on `cal.1960-06.elections-1960-6` is in the patch. The asking, dated "by June 23", is to be added there by `add-words` once the six have register rows (the senators are not yet in `sources/people.yaml`).
+- The Feb. 28 article's magazine is not named by CQ (a lead for the magazine; the entry says so).
+- The OCR text on PDF 34-41 is checked on the image in every date, figure and quotation told above.
+
+### d-haiku
+
+- The House Republican Policy Committee task force's study (printed p. 1136): its release day and its full text, from that page, not read in this run.
+- CQ's Fact Sheets on Stevenson, Humphrey, Gore and Church (summary, printed pp. 1142–57): CQ's own studies; kept per `notes/guide/elections.md`, not entered here.
+- Hoffman's first name, for the register.
+
+### e-haiku
+
+- An oceanography thread: the law-of-the-sea thread holds the S 2692 entries; the page's Navy and Interior authorizations are a separate story if the owner opens one.
+- An air-pollution thread proposal: the conservation thread holds the entries; the Kuchel and Roberts material sits there.
+- Cross-references to other Weekly Report pages (not read here): 1079 (air pollution), 1061 and 1082 (housing and lead-zinc), 948 (agency terms), 855 and 976 (Murphy), 1037 (HR 12231 House), 1111 and 1109 (land-grant and reforestation), 1065, 1063, 987, 875, 1106, 1085, 1119, 1172, 1174, 1176, 618, 806, 831, 988, 1525, 251, 403, 438, 491, 560, 629, 735, 1078.
+- The Williams anti-junket history: 1954, 1958, 1959 and the 1960 House rejection.
+- Witnesses: none written (no primary records were cited from outside the Weekly Report).
+
+### f-haiku
+
+- Minimum wage (June 22, June 27, June 28): a-haiku's entry `cal.1960-06-22.jobs-and-wages` should carry CQ 1170-1171 (the minority views, Roosevelt's and Dent's words). Not my entry: it belongs to a-haiku.
+- The Eisenhower address of June 26 in full is at CQ p. 1159 (not my page).
+- The Sugar Act House roll call of June 30 is not on the page; the July 8 Weekly Report was not read.
+- The Senate Finance report number (S. Rept. 1767) and the day of the report are on a page not read in full here; the Check is in the entry.
+
+### g-haiku
+
+- Gore, career summary (CQ 1156–1157): committee assignments (House: Banking and Currency, then Appropriations; Senate: Rules, Public Works, now Finance, Foreign Relations, Joint Atomic Energy). CQ's own committee lists are kept by `notes/guide/committees.md`; not entered here.
+- CQ's voting participation and support scores, the 1953–1959 table and Gore's party unity figure ("about 80 percent"), CQ's own studies (1156): kept by the guide for CQ's scores; I did not check which guide that is, so not entered here.
+- The Status of Appropriations table, 86th Congress, 2nd session (1157): CQ's table; `notes/guide/budgets-bills.md`.
+- Gore's early-1960 proposals incorporated in the Feb. 11 proposal (CQ 1157): done as add-words to `cal.1960-02-11.testing`, with the Gore tag.
+- The Manila joint communique's place and its June 15 meeting: left to the merger's `follows`, as entered.
+- PDF 44 to 46 (Presidential report, the Korea address and communique, the June 27 speech): read in the OCR, not on the page image. The Thailand "tomorrow" is a Check (above).
+- Bills introduced after the page: HR 12661 onward on PDF 50 (printed 1164) and the rest of the House health list: the next reader's.
+- Gore's undated career summary ("His main legislative interests have been reciprocal trade, atomic energy, highway legislation, agriculture, election reform and TVA ...", 1156): no date; no unit under C6. Not entered.
