@@ -4176,3 +4176,8 @@ Undated in the book, for another source:
 - Buron, *Carnets politiques de la guerre d'Algérie* (1965), 191-235, and Malek, *L'Algérie à Évian* (1995), 211-30, on Les Rousses (DDF 1962, I, no. 65, 200 n.1): neither in the series; `cal.1962-02-12.africa-algeria-morocco`.
 - DDF 1961, I, no. 286, and II, no. 54, on the Évian conference and the Lugrin talks (cited by DDF 1962, I, no. 65, 200 n.1), not read: `cal.1961-05-20.africa-algeria-morocco`, `cal.1961-07-20.africa-algeria-morocco`.
 - Which Vance held Central African affairs at State in March 1962: the volume says Cyrus; FRUS 1961-63, XX, doc. 148 has Sheldon B. (persons list): `cal.1962-03-01.congo`.
+
+## FRUS of Nov. 18-21, 1961 (frus-1961-11-8, merged Dec. 23, 2026)
+- The unprinted records behind the new entries (`sources/witnesses/1961.yaml`): the unedited draft of the Kennedy-Adenauer memorandum, the Adenauer briefing and the 5 p.m. memorandum (Lot 65 D 366, CF 1994); Telegram 1517 from Moscow (`cal.1961-11-20.berlin-and-vienna-4`); the Silver memorandum (`cal.1961-11-17.vietnam-9`).
+- The talks with Balaguer (FRUS 1961-63, XII, doc. 330, citing Martin, *Overtaken by Events*, 82-83): `cal.1961-11-20.latin-america-dominican-republic`.
+- Whether Rusk's "November 18 press statement" on Finland (FRUS 1961-63, XVI, doc. 201, n.1) is his press conference of Nov. 17 (*Department of State Bulletin*, Dec. 4, 1961, 924): `cal.1961-11-18.finland`, `cal.1961-11-17.latin-america-dominican-republic-5`.
