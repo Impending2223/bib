@@ -3332,6 +3332,24 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - Days of testimony the report quotes without one: an NAACP official and Pastore (Senate Commerce), the Teamsters official, Celebrezze and Spottswood Robinson (`cal.1963-12-02.civil-rights-bill-10`, `-11`; the hearing volumes).
 - The witnesses of the Subcommittee No. 5 hearing days entered from the report's list of days alone (pt. 1 of the hearings).
 - Poff and Cramer's "April 17" for the words of the Apr. 24 news conference (`cal.1963-04-24.civil-rights-the-executive-2`).
+
+## House Rules hearings on H.R. 7152, pt. 2 (rules-2, the three Sonnet readers, merged Dec. 23, 2026)
+### National
+- Judiciary Committee hearings on the bill, 1963, pts. III (pp. 2438-39) and IV (pp. 2693, 2703, 2728-31), as Forrester quotes them.
+- The Justice Department's explanation of the bill, dated Dec. 1963: the text not held (`cal.1964-01-21.civil-rights-bill-19`; whether it is Tuck's leaflet).
+- Celebrezze's testimony to Subcommittee No. 5 (Meader cites pp. 1506-1572 of pt. 2); not dated by the pages read.
+- Arthur Krock's column quoted by Fountain (pt. 2, 603), its day not given (*New York Times*).
+- Hearings of the Manpower Utilization Subcommittee on the Defense equal employment office (pt. 2, 579).
+- The State that signed the fair housing agreement and the SCOPE issue of Jan. 20, 1964 (418); the House passage of the counsel bill for indigent defendants, its day (422); the Greenville repeal, its day (442); H.R. 980, H.R. 4544, the H.R. 405 report.
+- Congressional Record, July 29, 1963, for who inserted the citations of NAACP leaders (488).
+- The Philadelphia court order on the Mummers Parade, and *U.S. News* on Dilworth (488, 496); Gastonia's all-America city award (450).
+
+## House Rules hearings on H.R. 7152, pt. 2 (rules-2, the four Haiku readers, merged Dec. 23, 2026)
+### National
+- The days, not given by the pages read, of: the Colorado sit-in at the Governor's office (323); Powell's White House visit on fair employment (332-33); Monroe County's Hill-Burton refusal and the Michigan dependent-children matter (355); Poff's "voluntary desegregation in my district" (377); Judge Michie's remand of the Danville cases (395-96); Truman's remark on enforcing civil rights laws (428-29).
+- The Attorney General's answer on the Mrs. Murphy exemption (375), from the Judiciary hearings; not read.
+- Colmer's Bedford, Ind., and Area Redevelopment anecdotes, "a few years ago" (469-70, 503).
+- The Calvary Baptist pastor of Roswell, N.M., not named (584).
 ## FRUS of Oct. 11-12, 1961 (frus-1961-10-4, both readers, merged Dec. 23, 2026)
 - The Leopoldville station's telegrams of July 29 (1748; FRUS 1964-68, XXIII, doc. 91) and Oct. 3 (2180; see doc. 98 n.2), and Headquarters' cable of Sept. 11 (11649, not found); `cal.1961-10-12.congo-3`.
 - The letter on atmospheric tests Kennedy approved, and the day of the approval (VII-IX supp., doc. 61 encloses it unprinted); `cal.1961-10-12.testing-3`.
