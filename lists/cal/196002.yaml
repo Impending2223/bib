@@ -951,8 +951,16 @@ entries:
     place: washington
     thread: school-aid
     also: [congress]
-    c: 'Education bills: Fulbright and Sparkman, S. 2950, more college housing loan authority; Dingell, H.R. 10047, four years of Federal aid to elementary and secondary school construction; Green of Oregon, H.R. 10051, a national showcase of the arts and sciences and a biennial International Olympiad of them in Washington.'
-    n: '[[w.cq-weekly-report]], Feb. 12, 1960, 228-229. Names: Fulbright, Sparkman, Dingell, Green.'
+    c: 'Education bills: Fulbright and Sparkman, S. 2950, more college housing loan authority;{2} Dingell, H.R. 10047, four years of Federal aid to elementary and secondary school construction; Green of Oregon, H.R. 10051, a national showcase of the arts and sciences and a biennial International Olympiad of them in Washington.{3} S. 2950 would give $500 million more borrowing authority.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Feb. 12, 1960, 228-229. [[w.cq-weekly-report]], Mar. 25, 1960, 499. Names: Fulbright, Sparkman, Dingell, Green.'
+    src:
+      c: b3d26399
+      rows:
+        - 'w.cq-weekly-report Feb. 12, 1960, 228-229: 2, 3'
+        - 'w.cq-weekly-report Mar. 25, 1960, 499: 2, 4'
     tags: [name:fulbright-j-william, name:sparkman-john, name:dingell-john-d, name:green-edith]
   - id: cal.1960-02-01.jobs-and-wages
     when: Feb. 1
@@ -6657,6 +6665,13 @@ entries:
     c: 'Lobbying registrations filed: Dillard B. Lasseter for the county employees of the agricultural stabilization offices; Charles B. Lipsen for the Retail Clerks'' Active Ballot Club, on general labor legislation and extending the minimum wage law.'
     n: '[[w.cq-weekly-report]], Feb. 26, 1960, 311. Names: Lasseter, Lipsen.'
     tags: [name:lasseter-dillard-b, name:charles-b-lipsen]
+  - id: cal.1960-02-05.oil
+    when: Feb. 5
+    date: '1960-02-05'
+    thread: oil
+    c: Representative Page Belcher asks Eisenhower by letter to send Congress a message advocating passage of a natural gas bill.
+    n: '[[w.cq-weekly-report]], Mar. 25, 1960, 471. Names: Belcher, Eisenhower.'
+    tags: [name:belcher-page-h, ok:fields-place, name:eisenhower-dwight-d]
   - id: cal.1960-02-06.vietnam-hanoi
     when: Feb. 6
     date: '1960-02-06'
@@ -9073,16 +9088,30 @@ entries:
     date: '1960-02-08'
     place: washington
     thread: farm
-    c: 'Farm bills introduced, as CQ lists them. Feb. 8: Chelf, HR 10251, tobacco support levels. Feb. 9: Becker, HR 10307, the interest rate on Rural Electrification loans; Cooley, HR 10310, more say for the banks for cooperatives on the Central Bank for Cooperatives'' board. Feb. 10: Pelly, HR 10350, to repeal price supports and dispose of Commodity Credit stocks; Poage, HR 10355, lower Treasury cost of price and income stabilization, supply managed by producers, food for the needy; the same bill from Albert, Anderson of Montana, Burdick, Coad, Hogan, Johnson of Wisconsin, Levering, McGovern, Pfost, Sisk, Smith of Iowa, Ullman, Johnson of Colorado, Clem Miller of California and Wolf.'
-    n: '[[w.cq-weekly-report]], Feb. 19, 1960, 280. Names: Chelf, Becker, Cooley, Pelly, Poage, Albert, Anderson of Montana, Burdick, Coad, Hogan, Johnson of Wisconsin, Levering, McGovern, Pfost, Sisk, Smith of Iowa, Ullman, Johnson of Colorado, Miller of California, Wolf.'
+    c: 'Farm bills introduced, as CQ lists them. Feb. 8: Chelf, HR 10251, tobacco support levels. Feb. 9: Becker, HR 10307, the interest rate on Rural Electrification loans; Cooley, HR 10310, more say for the banks for cooperatives on the Central Bank for Cooperatives'' board. Feb. 10: Pelly, HR 10350, to repeal price supports and dispose of Commodity Credit stocks;{2} Poage, HR 10355, lower Treasury cost of price and income stabilization, supply managed by producers, food for the needy;{3} the same bill from Albert, Anderson of Montana, Burdick, Coad, Hogan, Johnson of Wisconsin, Levering, McGovern, Pfost, Sisk, Smith of Iowa, Ullman, Johnson of Colorado, Clem Miller of California and Wolf.{4} H.R. 10355 is the Family Farm Income Act of 1960.{5}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '[[w.cq-weekly-report]], Feb. 19, 1960, 280. [[w.cq-weekly-report]], Mar. 25, 1960, 503. Check: CQ, Mar. 25, 503, has Poage and 16 other Democrats introduce it. Names: Chelf, Becker, Cooley, Pelly, Poage, Albert, Anderson of Montana, Burdick, Coad, Hogan, Johnson of Wisconsin, Levering, McGovern, Pfost, Sisk, Smith of Iowa, Ullman, Johnson of Colorado, Miller of California, Wolf.'
+    src:
+      c: 4d0174da
+      rows:
+        - 'w.cq-weekly-report Feb. 19, 1960, 280: 2, 3, 4'
+        - 'w.cq-weekly-report Mar. 25, 1960, 503: 3, 5'
     tags: [name:chelf-frank-l, name:becker-frank-j, name:cooley-harold-d, name:pelly-thomas-m, name:poage-william-r, name:albert-carl, name:leroy-h-anderson, name:burdick-quentin-n, name:coad-merwin, name:earl-hogan, name:johnson-lester-r, name:robert-w-levering, name:mcgovern-george, name:pfost-gracie-b, name:sisk-bernice-f, name:smith-neal-e, name:ullman-albert-c, name:byron-l-johnson, name:miller-clement-w, name:leonard-g-wolf, ok:fields-place]
   - id: cal.1960-02-08.school-aid
     when: Feb. 8–11
     date: '1960-02-08'
     place: washington
     thread: school-aid
-    c: 'Education bills introduced, as CQ lists them. Feb. 8: Moulder, HR 10280, the Library Services Act five more years. Feb. 9: Clark, with Bartlett, Carroll, Church, Engle, Hennings, Humphrey, Jackson, Javits, Kennedy, McGee, Monroney, Morse, Moss, Murray, Muskie, Neuberger, Randolph, Symington, Williams of New Jersey, Yarborough and Young of Ohio, S 3007, Federal loans to colleges to build and improve classroom and academic buildings. Feb. 10: Dixon, HR 10335, the library authorization five more years. Feb. 11: Bailey, HR 10378 and 10379, schooling for the children of migrant farm workers and adult education for the workers.'
-    n: '[[w.cq-weekly-report]], Feb. 19, 1960, 280. Names: Moulder, Clark, Bartlett, Carroll, Church, Engle, Hennings, Humphrey, Jackson, Javits, Kennedy, McGee, Monroney, Morse, Moss, Murray, Muskie, Neuberger, Randolph, Symington, Williams of New Jersey, Yarborough, Young of Ohio, Dixon, Bailey.'
+    c: 'Education bills introduced, as CQ lists them. Feb. 8: Moulder, HR 10280, the Library Services Act five more years. Feb. 9: Clark, with Bartlett, Carroll, Church, Engle, Hennings, Humphrey, Jackson, Javits, Kennedy, McGee, Monroney, Morse, Moss, Murray, Muskie, Neuberger, Randolph, Symington, Williams of New Jersey, Yarborough and Young of Ohio, S 3007, Federal loans to colleges to build and improve classroom and academic buildings. Feb. 10: Dixon, HR 10335, the library authorization five more years. Feb. 11: Bailey, HR 10378 and 10379, schooling for the children of migrant farm workers and adult education for the workers.{1} S. 3007 would lend $125 million, long-term and at low interest; the program had been refused as an amendment to S. 8, which the Senate passed Feb. 4.{2}'
+    n: '[[w.cq-weekly-report]], Feb. 19, 1960, 280. [[w.cq-weekly-report]], Mar. 25, 1960, 499. Check: CQ, Mar. 25, 499, dates Clark''s S. 3007 Feb. 10, by 22 Senators. Names: Moulder, Clark, Bartlett, Carroll, Church, Engle, Hennings, Humphrey, Jackson, Javits, Kennedy, McGee, Monroney, Morse, Moss, Murray, Muskie, Neuberger, Randolph, Symington, Williams of New Jersey, Yarborough, Young of Ohio, Dixon, Bailey.'
+    src:
+      c: 27f1bcd9
+      rows:
+        - 'w.cq-weekly-report Feb. 19, 1960, 280: 1'
+        - 'w.cq-weekly-report Mar. 25, 1960, 499: 2'
     tags: [name:moulder-morgan-m, name:clark-joseph-s, name:bartlett-edward-l, name:carroll-john-a, name:church-frank, name:engle-clair, name:hennings-thomas-c-jr, name:humphrey-hubert-h, name:jackson-henry-m, name:javits-jacob-k, name:kennedy-john-f, name:mcgee-gale-w, name:monroney-almer-s, name:morse-wayne, name:moss-frank-e, name:james-e-murray, name:muskie-edmund-s, name:richard-l-neuberger, name:randolph-jennings, name:symington-william-s, name:williams-harrison-a-jr, name:yarborough-ralph, name:young-stephen-m, name:henry-aldous-dixon, name:bailey-cleveland-m, ok:fields-place]
   - id: cal.1960-02-08.welfare-2
     when: Feb. 8–11
@@ -11969,6 +11998,13 @@ entries:
     also: [foreign-aid, congress]
     c: 'The Senate Foreign Relations subcommittee on the American republics issues "Problems of Latin American Economic Development," by the University of Oregon: growth will depend "in very large measure" on U.S. and West European private capital. The United States with other lenders should offer all the aid a country can productively use until it grows on its own; require financial reforms, end loans that finance deficits to keep a government in power as waste and "politically harmful," keep Export-Import Bank loans to projects, plan long-term, coordinate through the Inter-American Development Bank and expand technical aid in education and agriculture.'
     n: '[[w.cq-weekly-report]], Feb. 26, 1960, 326.'
+  - id: cal.1960-02-11.congress-2
+    when: Feb. 11
+    date: '1960-02-11'
+    place: washington
+    thread: congress
+    c: House Banking and Currency Committee reports S. 2431 and S. 2454, medals for the centennials of Kansas statehood and of the Pony Express.
+    n: '[[w.cq-weekly-report]], Mar. 25, 1960, 496.'
   - id: cal.1960-02-12.sit-ins
     when: Feb. 12
     date: '1960-02-12'
@@ -13636,6 +13672,15 @@ entries:
     part_of: cal.1960-02-14.soviet-union
     c: 'It advises that the "central focus" of U.S. policy be the political growth and economic improvement of non-Communist nations: no imbalance of military power for Russia, readiness to stop further Soviet extension and to negotiate, alertness to Soviet "shortcomings and contradictions," and a public ready for "heavy costs and sacrifices without the stimulation of crises or bellicosity."'
     n: '[[w.cq-weekly-report]], Feb. 19, 1960, 285. The order: after [[cal.1960-02-14.soviet-union-2]], the study''s findings before its advice.'
+  - id: cal.1960-02-14.labor
+    when: Feb. 14
+    date: '1960-02-14'
+    place: akron
+    thread: labor
+    also: [elections-1960]
+    c: 'Akron. Representative Elmer Holland of Pennsylvania tells a United Rubber Workers local, not naming Ayres, "Your Congressman couldn''t vote the way he does if he were a friend of labor": Ayres was "voting 100 percent for management," Holland 100 percent the other way.'
+    n: '[[w.cq-weekly-report]], Mar. 25, 1960, 487. Names: Holland, Ayres.'
+    tags: [name:holland-elmer-j, name:ayres-william-h]
   - id: cal.1960-02-15.voting-rights
     when: Feb. 15–16
     date: '1960-02-15'
@@ -15319,6 +15364,22 @@ entries:
     c: At House hearings on H.R. 9070, to let unions picket common construction sites, Richard J. Gray of the AFL-CIO building trades says a "technicality in the law" denies construction workers peaceful picketing.
     n: '[[w.cq-weekly-report]], Mar. 4, 1960, 368. Names: Gray.'
     tags: [name:richard-j-gray]
+  - id: cal.1960-02-16.conservation-3
+    when: Feb. 16
+    date: '1960-02-16'
+    place: washington
+    thread: conservation
+    c: House Interior Committee reports S. 2033, adding certain non-mineral lands to placer patent claims.
+    n: '[[w.cq-weekly-report]], Mar. 25, 1960, 496.'
+  - id: cal.1960-02-16.economy-3
+    when: Feb. 16
+    date: '1960-02-16'
+    place: washington
+    thread: economy
+    also: [congress]
+    c: At House Banking hearings on the bank merger bill, S. 1062, Feb. 16–18, Acting Assistant Attorney General Bicks again urges the O'Mahoney amendment, with court review of agency disputes.
+    n: '[[w.cq-weekly-report]], Mar. 25, 1960, 501. Names: Bicks, O''Mahoney.'
+    tags: [name:bicks-robert-a, name:omahoney-joseph-c]
   - id: cal.1960-02-17.king
     when: Feb. 17
     date: '1960-02-17'
@@ -17883,6 +17944,13 @@ entries:
     c: George R. Clark, head of the FDA's cosmetics division, testifies at the lipstick-color hearings that he has no information to say whether the colors are harmless to humans.
     n: '[[w.cq-weekly-report]], Mar. 18, 1960, 457. Names: George R. Clark.'
     tags: [name:george-r-clark]
+  - id: cal.1960-02-18.conservation-2
+    when: Feb. 18
+    date: '1960-02-18'
+    place: washington
+    thread: conservation
+    c: House Interior Committee reports H.R. 7987, phosphate prospecting on federal lands.
+    n: '[[w.cq-weekly-report]], Mar. 25, 1960, 496.'
   - id: cal.1960-02-19.crime-and-hijacking-ca
     when: Feb. 19
     date: '1960-02-19'
@@ -20204,6 +20272,13 @@ entries:
     c: Protesting Executive Order 10865, the Workers Defense Fund writes Eisenhower that it has "wide loopholes"; the American Jewish Congress urges him to invite public comment on it and on whether such a program is needed or workable without secret data.
     n: '[[w.cq-weekly-report]], Mar. 4, 1960, 372. See [[cal.1960-02-20.antisubversion-3]]. Names: Eisenhower.'
     tags: [name:eisenhower-dwight-d]
+  - id: cal.1960-02-22.american-indians
+    when: Feb. 22
+    date: '1960-02-22'
+    place: washington
+    thread: american-indians
+    c: House Interior Committee reports H.R. 8796, on lands held in trust for the White Mountain Apache Tribe.
+    n: '[[w.cq-weekly-report]], Mar. 25, 1960, 496.'
   - id: cal.1960-02-23.latin-america
     when: Feb. 23–26
     date: '1960-02-23'
@@ -21191,6 +21266,14 @@ entries:
     also: [defense]
     c: A Defense Department report reveals U.S. military aid to Cuba and the Dominican Republic in fiscal 1960.
     n: '[[w.cq-weekly-report]], Mar. 11, 1960, 426.'
+  - id: cal.1960-02-23.press-and-broadcasting-2
+    when: Feb. 23
+    date: '1960-02-23'
+    thread: press-and-broadcasting
+    also: [consumers]
+    c: 'Alex Radin, general manager of the American Public Power Association, asks FTC chairman Kintner to investigate the national magazine ads of the private power companies'' Electric Companies Advertising Program, "misleading, inaccurate and filled with half-truths": one on Brownlee Dam, on the Snake River, claimed taxpayers saved by private building.'
+    n: '[[w.cq-weekly-report]], Mar. 25, 1960, 489. Names: Radin, Kintner.'
+    tags: [name:alex-radin, name:kintner-earl-w, ok:fields-place]
   - id: cal.1960-02-24.vietnam-hanoi
     when: Feb. 24
     date: '1960-02-24'
@@ -21824,7 +21907,12 @@ entries:
     thread: labor
     also: [elections-1960]
     c: A federal grand jury at St. Louis indicts Teamster Locals 688 and 405 and six officials, among them vice president Harold Gibbons and Sidney Zagri, with John Naber, William Latal, Philip Reichardt and Joseph Bommarito, on 22 counts under the Taft-Hartley ban (18 U.S.C. 610) on spending compulsory levies on members in federal campaigns, in 1956 and 1958.
-    n: '[[w.cq-weekly-report]], Feb. 26, 1960, 296. Names: Gibbons, Zagri, Naber, Latal, Reichardt, Bommarito.'
+    n: '[[w.cq-weekly-report]], Feb. 26, 1960, 296. [[w.cq-weekly-report]], Mar. 25, 1960, 474. Names: Gibbons, Zagri, Naber, Latal, Reichardt, Bommarito.'
+    src:
+      c: 99a47ee2
+      rows:
+        - 'w.cq-weekly-report Feb. 26, 1960, 296: all'
+        - 'w.cq-weekly-report Mar. 25, 1960, 474: date'
     tags: [name:gibbons-harold-j, name:sidney-zagri, name:john-naber, name:william-latal, name:philip-c-reichardt, name:joseph-bommarito]
   - id: cal.1960-02-24.labor-6
     when: Feb. 24
@@ -21990,6 +22078,14 @@ entries:
     c: Eisenhower sends Congress the second annual report on federal aeronautics and space activities, under the Space Act of 1958.
     n: '[[w.cq-weekly-report]], Mar. 11, 1960, 419. Names: Eisenhower.'
     tags: [name:eisenhower-dwight-d, ok:fields-place]
+  - id: cal.1960-02-24.press-and-broadcasting
+    when: Feb. 24
+    date: '1960-02-24'
+    thread: press-and-broadcasting
+    also: [consumers]
+    c: 'Kintner answers Radin: the ads are not of a type for the FTC to investigate, since they promote no product but address the reader as a voter, a political question for Congress.'
+    n: '[[w.cq-weekly-report]], Mar. 25, 1960, 489. Names: Kintner, Radin.'
+    tags: [name:kintner-earl-w, name:alex-radin, ok:fields-place]
   - id: cal.1960-02-25.sit-ins
     when: Feb. 25
     date: '1960-02-25'
@@ -23620,6 +23716,15 @@ entries:
     also: [latin-america, defense, foreign-aid]
     c: The State Department says U.S. military aid to Cuba ($249,000 in fiscal 1960, training six air cadets at Corpus Christi) and the Dominican Republic ($445,000, equipment, not weapons) will end June 30 (the cadets among 122,000 men from other countries trained over a decade); a Defense report of Feb. 23 had revealed it.
     n: '[[w.cq-weekly-report]], Mar. 11, 1960, 426.'
+  - id: cal.1960-02-26.antisubversion
+    when: Feb. 26
+    date: '1960-02-26'
+    place: washington
+    thread: antisubversion
+    also: [congress, defense]
+    c: Walter offers the National Council of Churches a hearing before the House Un-American Activities Committee on the Air Force manuals' charges; it declines the same day, not thinking the committee "the proper forum", and offers to appear before others.
+    n: '[[w.cq-weekly-report]], Mar. 25, 1960, 499. Names: Walter.'
+    tags: [name:walter-francis-e]
   - id: cal.1960-02-27.sit-ins
     when: Feb. 27
     date: '1960-02-27'
@@ -26059,3 +26164,21 @@ entries:
     c: Lloyd W. Hazelton, head of a private research laboratory in Virginia, testifies that the FDA's 90-day tests of lipstick colors were too short to show whether the dyes cause cancer.
     n: '[[w.cq-weekly-report]], Mar. 18, 1960, 457. Names: Hazelton.'
     tags: [name:lloyd-w-hazelton]
+  - id: cal.1960-02.elections-1960
+    when: Feb.
+    date: 1960-02
+    place: princeton
+    thread: elections-1960
+    also: [congress]
+    c: 'The Citizens'' Research Foundation''s report Money, Politics and Public Reporting, by Herbert Alexander: the laws cannot use disclosure; federal offices may not audit, prosecute or notify, committees in one state and primaries go unreported. It recommends reports from every committee raising or spending $1,000, from presidential candidates and in primaries and conventions, registration, a Registry of Election Finances in the Library of Congress to audit and publish, and enforcement through vigilance, suits and prosecution.'
+    n: '[[w.cq-weekly-report]], Mar. 25, 1960, 477–478. Names: Alexander.'
+    tags: [name:herbert-e-alexander]
+  - id: cal.1960-02-29.defense
+    when: Feb. 29
+    date: '1960-02-29'
+    place: washington
+    thread: defense
+    also: [congress]
+    c: Vinson sets up a special military airlift subcommittee of House Armed Services under Rivers, with Price, Fisher, Hardy, Gavin, Bray and Becker.
+    n: '[[w.cq-weekly-report]], Mar. 25, 1960, 500. Names: Vinson, Rivers, Price, Fisher, Hardy, Gavin, Bray, Becker.'
+    tags: [name:vinson-carl, name:rivers-l-mendel, name:melvin-price, name:fisher-ovie-c, name:hardy-porter-jr, name:gavin-leon-h, name:bray-william-g, name:becker-frank-j]

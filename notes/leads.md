@@ -3997,6 +3997,8 @@ Undated in the book, for another source:
 - cal.1960-03-09.space-2: the House vote on H.R. 10809 is 399-10 at CQ, 400, and 398-11 at 432; settle from 106 Cong. Rec.
 - cal.1960-03-11.congress-5: the Teamsters' outlay is $242,951.95 at CQ, 404, and $242,915.95 at 408; settle from the lobby reports as printed in the Congressional Record.
 - cal.1960-03-02.welfare-2: H.R. 10388 (CQ, 421) is probably a misprint for 10838; the Record's list of bills introduced would settle it.
+## CQ Weekly Report, Mar. 25, 1960 (Sonnet reader, merged Dec. 23, 2026)
+- *Public Papers, 1960-61*: the export message and Eisenhower's other statements CQ reports at pp. 491-492, not read in the volume; cite there; `cal.1960-03-17.trade`.
 ## Akten zur Auswärtigen Politik 1962, run r02 (aapd-1962-r02, a Sonnet reader, merged Dec. 23, 2026)
 - The "Poodle Blanket" paper and whom it was discussed with (`cal.1961-11-26.berlin-and-vienna`): Paul H. Nitze, *From Hiroshima to Glasnost*, 202-205.
 - The talk with Messmer in New York, Nov. 29, 1961 (`cal.1961-11-29.berlin-and-vienna`): DDF 1961, II, 672-675.

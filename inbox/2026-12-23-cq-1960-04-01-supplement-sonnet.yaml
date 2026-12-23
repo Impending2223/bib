@@ -178,7 +178,7 @@ ops:
     item: '[[w.cq-weekly-report]], Apr. 1, 1960, 510'
     'on': Texas is to hold its run-off primary.
 - cite:
-    id: cal.1960-06-07.elections-1960-2
+    id: cal.1960-06-07.elections-1960-2-2
     item: '[[w.cq-weekly-report]], Apr. 1, 1960, 510'
     'on': Idaho and New York are to hold Congressional primaries.
 - cite:
@@ -190,7 +190,7 @@ ops:
     item: '[[w.cq-weekly-report]], Apr. 1, 1960, 510'
     'on': Maine is to hold its Congressional primary.
 - cite:
-    id: cal.1960-06-28.elections-1960
+    id: cal.1960-06-28.elections-1960-4
     item: '[[w.cq-weekly-report]], Apr. 1, 1960, 510'
     'on': Idaho and South Carolina are to hold run-off primaries.
 - cite:
@@ -226,9 +226,9 @@ ops:
     item: '[[w.cq-weekly-report]], Apr. 1, 1960, 510'
     'on': Mississippi is to hold its Congressional primary.
 - cite:
-    id: cal.1960-08-27.elections-1960-primaries
+    id: cal.1960-02-19.elections-1960-primaries
     item: '[[w.cq-weekly-report]], Apr. 1, 1960, 510'
-    'on': Louisiana is to hold its Congressional primary.
+    'on': 'Louisiana Aug. 27, not July 27;'
 - cite:
     id: cal.1960-09-06.elections-1960-2
     item: '[[w.cq-weekly-report]], Apr. 1, 1960, 510'
@@ -254,29 +254,21 @@ ops:
     item: '[[w.cq-weekly-report]], Apr. 1, 1960, 510'
     'on': Hawaii is to hold its Congressional primary; Louisiana is to hold its run-off primary.
 - cite:
-    id: cal.1960-06-06.republican-party
-    item: '[[w.cq-weekly-report]], Apr. 1, 1960, 510'
-    'on': Connecticut's Republican State convention is to choose an at-large Congressional candidate and national delegates.
-- cite:
     id: cal.1960-06-06.elections-1960
     item: '[[w.cq-weekly-report]], Apr. 1, 1960, 510'
-    'on': Connecticut Republicans' State convention is to choose delegates at large June 6–7, and district conventions district delegates June 7.
+    'on': 'Connecticut Republicans'' State convention is to choose delegates at large June 6–7, and district conventions district delegates June 7.'
 - cite:
-    id: cal.1960-06-17.democratic-party
+    id: cal.1960-06-17.governors
     item: '[[w.cq-weekly-report]], Apr. 1, 1960, 510'
-    'on': 'Democrats are to meet: Massachusetts''s pre-primary assembly to endorse Congressional candidates;'
+    'on': date
 - cite:
-    id: cal.1960-06-17.democratic-party
+    id: cal.1960-06-17.elections-1960
     item: '[[w.cq-weekly-report]], Apr. 1, 1960, 510'
-    'on': Connecticut's State convention to name an at-large Congressional candidate and national delegates.
-- cite:
-    id: cal.1960-06-11.republican-party
-    item: '[[w.cq-weekly-report]], Apr. 1, 1960, 510'
-    'on': 'Republicans are to meet: Connecticut''s district conventions to name Congressional nominees, Maryland''s State convention to choose national delegates, Massachusetts''s pre-primary assembly to endorse Congressional candidates.'
+    'on': 'Connecticut Democrats'' State convention is to choose delegates.'
 - cite:
     id: cal.1960-06-11.republican-party
     item: '[[w.cq-weekly-report]], Apr. 1, 1960, 510'
-    'on': 'Republicans are to meet: Connecticut''s district conventions to name Congressional nominees, Maryland''s State convention to choose national delegates, Massachusetts''s pre-primary assembly to endorse Congressional candidates.'
+    'on': 'Connecticut''s district conventions to name Congressional nominees'
 - cite:
     id: cal.1960-06-26.democratic-party
     item: '[[w.cq-weekly-report]], Apr. 1, 1960, 510'
@@ -322,13 +314,13 @@ ops:
 - add-words:
     id: cal.1960-06-24.elections-1960
     after: Virginia Republicans' State convention is to choose delegates at large June 24–25.
-    words: The State convention also nominates the candidate for Governor.
+    words: Indiana's convention also nominates the candidate for Governor.
     item: '[[w.cq-weekly-report]], Apr. 1, 1960, 510'
 - check:
     id: cal.1960-06-11.republican-party
     text: 'Check: the supplement''s chart gives Massachusetts''s endorsements as for statewide candidates only (Apr. 1, 1960, 510).'
 - check:
-    id: cal.1960-06-17.democratic-party
+    id: cal.1960-06-17.governors
     text: 'Check: the supplement''s chart gives Massachusetts''s endorsements as for statewide candidates only (Apr. 1, 1960, 510).'
 - add:
     entry:
@@ -457,21 +449,17 @@ ops:
     id: cal.1960-06-25.specials
     item: '[[w.cq-weekly-report]], Apr. 1, 1960, 511'
     'on': date
-- add:
-    entry:
-      id: cal.1960-03-30.elections-1960-3
-      when: By Mar. 30
-      date: '1960-03-30'
-      thread: elections-1960
-      also:
-      - congress
-      c: 'Senate outlook: three of the 33 incumbents will not seek reelection, Martin, Green and Lusk; O''Mahoney''s intentions are in doubt.'
-      n: '[[w.cq-weekly-report]], Apr. 1, 1960, 511. Names: Martin, Green, Lusk, O''Mahoney. Check: the day.'
-      tags:
-      - name:thomas-e-martin
-      - name:green-theodore-f
-      - name:hall-s-lusk
-      - name:omahoney-joseph-c
+- add-words:
+    id: cal.1960-01-08.elections-1960-7
+    after: end
+    words: 'By Mar. 30 three of the 33 are not to seek reelection: Martin, Green and Lusk.'
+    item: '[[w.cq-weekly-report]], Apr. 1, 1960, 511'
+- names:
+    id: cal.1960-01-08.elections-1960-7
+    add:
+    - Lusk
+    tags:
+    - name:hall-s-lusk
 - cite:
     id: cal.1960-01-08.elections-1960-8
     item: '[[w.cq-weekly-report]], Apr. 1, 1960, 512'
@@ -560,7 +548,7 @@ ops:
       thread: governors
       also:
       - elections-1960
-      c: 'Florida: in the Democratic primary for governor run Farris Bryant and Thomas E. David, both former House speakers; Doyle E. Carlton Jr., a former State senator; John McCarty; State Sens. J. Harvie Belser and Fred O. Dickinson Jr.; the Rev. George Downs; Mayor Haydon Burns of Jacksonville; James McCorvey, a Hialeah restaurant owner; and Bill Hendrix, Grand Dragon of the Florida Ku Klux Klan. Republicans George Peterson, chairman of the Broward County Commission, and Emerson Rupert, a St. Petersburg industrial engineer and motel owner, contest their nomination.'
+      c: 'Florida: in the Democratic primary for governor run Farris Bryant and Thomas E. David, both former House speakers; Doyle E. Carlton Jr., a former State senator; John McCarty, who resigned from the circuit court to run; State Sens. J. Harvie Belser and Fred O. Dickinson Jr.; the Rev. George Downs; Mayor Haydon Burns of Jacksonville; James McCorvey, a Hialeah restaurant owner; and Bill Hendrix, Grand Dragon of the Florida Ku Klux Klan. Republicans George Peterson, chairman of the Broward County Commission, and Emerson Rupert, a St. Petersburg industrial engineer and motel owner, contest their nomination.'
       n: '[[w.cq-weekly-report]], Apr. 1, 1960, 512. Names: Bryant, David, Carlton, McCarty, Belser, Dickinson, Downs, Burns, McCorvey, Hendrix, Peterson, Rupert. Check: the day.'
       tags:
       - name:bryant-farris
@@ -648,7 +636,7 @@ ops:
       thread: elections-1960
       also:
       - congress
-      c: 'Illinois: six Republicans vie to oppose Douglas: William H. Rentschler of Lake Forest, 34, a Chicago businessman and former State Young Republican chairman; Samuel Witwer, a Chicago lawyer endorsed by Governor Stratton and the organization; former State Sen. and Auditor Warren E. Wright; State Sen. John W. Lewis; John A. Ricker, a Glencoe lawyer; and John R. Harrell, a Louisville clergyman Rentschler, who began without organization support, is given a good chance to beat Witwer.'
+      c: 'Illinois: six Republicans vie to oppose Douglas: William H. Rentschler of Lake Forest, 34, a Chicago businessman and former State Young Republican chairman; Samuel Witwer, a Chicago lawyer endorsed by Governor Stratton and the organization; former State Sen. and Auditor Warren E. Wright; State Sen. John W. Lewis; John A. Ricker, a Glencoe lawyer; and John R. Harrell, a Louisville clergyman. Rentschler, who began without organization support, has proved an effective campaigner and is given a good chance to beat Witwer.'
       n: '[[w.cq-weekly-report]], Apr. 1, 1960, 512–513. Names: Douglas, Rentschler, Witwer, Stratton, Wright, Lewis, Ricker, Harrell. Check: the day.'
       tags:
       - name:douglas-paul-h
@@ -917,7 +905,7 @@ ops:
       - name:ward-joseph-d
       - name:volpe-john-a
       - name:howard-whittmore-jr
-      - name:frank-giles
+      - name:frank-s-giles
       - name:phillip-graham
       - name:whittier-sumner-g
       - state:ma
@@ -974,26 +962,21 @@ ops:
       - name:andersen-elmer-l
       - state:mn
       - ok:fields-place
-- add:
-    entry:
-      id: cal.1960-03-30.elections-1960-14
-      when: By Mar. 30
-      date: '1960-03-30'
-      thread: elections-1960
-      also:
-      - congress
-      c: 'Montana: Representatives Metcalf, 49, and Anderson, 54, both Democrats, and John W. Mahan, 36, of Helena have entered the primary against Murray. State Rep. Gerard of Ennis has considerable organization support for the Republican nomination, and Wayne Montgomery, a Lima rancher, and J. Albert Wilson of Kremlin, a former International Cooperation Administration adviser in Southeast Asia, have also announced.'
-      n: '[[w.cq-weekly-report]], Apr. 1, 1960, 514. Names: Metcalf, Anderson, Mahan, Murray, Gerard, Montgomery, Wilson. Check: the day.'
-      tags:
-      - name:metcalf-lee-w
-      - name:leroy-h-anderson
-      - name:mahan-john-w
-      - name:james-e-murray
-      - name:gerard-sumner
-      - name:wayne-montgomery
-      - name:j-albert-wilson
-      - state:mt
-      - ok:fields-place
+- add-words:
+    id: cal.1960-01-08.elections-1960-30
+    after: end
+    words: 'By Mar. 30 J. Albert Wilson of Kremlin, a former International Cooperation Administration adviser in Southeast Asia, has also announced; Metcalf is 49, Anderson 54 and Mahan 36.'
+    item: '[[w.cq-weekly-report]], Apr. 1, 1960, 514'
+- names:
+    id: cal.1960-01-08.elections-1960-30
+    add:
+    - Wilson
+    - Metcalf
+    - Anderson
+    tags:
+    - name:j-albert-wilson
+    - name:metcalf-lee-w
+    - name:leroy-h-anderson
 - cite:
     id: cal.1960-01-08.governors-23
     item: '[[w.cq-weekly-report]], Apr. 1, 1960, 515'
@@ -1078,8 +1061,8 @@ ops:
       - name:kuchera-mike
       - name:cannon-paul
       - name:olsen-arnold
+      - ok:name-untagged
       - state:mt
-      - name:arnold-h-olsen
       - ok:fields-place
 - add:
     entry:
@@ -1339,7 +1322,7 @@ ops:
       thread: elections-1960
       also:
       - congress
-      c: 'Oregon: Maurine Neuberger faces Daniel Newton Cox of Springfield, Harry C. Fowler, William B. Murphy, Fred O. Like and R. I. Conn in the Democratic primary for the full term; Elmo Smith faces George Altvater, R. F. Cook and Thomas (Gordie) Killam in the Republican. The short term''s election date is not set and may be Nov. 8.'
+      c: 'Oregon: Maurine Neuberger faces Daniel Newton Cox of Springfield, Harry C. Fowler, William B. Murphy, Fred O. Like and R. I. Conn in the Democratic primary for the full term; Elmo Smith faces George Altvater, R. F. Cook and Thomas (Gordie) Killam in the Republican. Both Neuberger and Smith have filed for the short term as well; its election date is not set and may be Nov. 8.'
       n: '[[w.cq-weekly-report]], Apr. 1, 1960, 517. Names: Neuberger, Cox, Fowler, Murphy, Like, Conn, Smith, Altvater, Cook, Killam. Check: the day.'
       tags:
       - name:neuberger-maurine-b
@@ -1349,7 +1332,7 @@ ops:
       - name:fred-o-like
       - name:r-i-conn
       - name:elmo-smith
-      - name:altvater-h-g
+      - name:george-altvater
       - name:r-f-cook
       - name:thomas-killam
       - state:or
@@ -1407,7 +1390,6 @@ ops:
       c: 'Utah: most observers believe J. Bracken Lee will not run against Clyde but may support a candidate. Republicans Lamont B. Gunderson, a Salt Lake County commissioner, and Lewis H. Larsen, a wealthy Salt Lake City miner, have announced; Democrats State Sen. Alonzo F. Hopkin, Ira Huggins, House Speaker Sheldon Brewster and Mayor William Barlocker have announced.'
       n: '[[w.cq-weekly-report]], Apr. 1, 1960, 517. Names: Lee, Clyde, Gunderson, Larsen, Hopkin, Huggins, Brewster, Barlocker. Check: the day.'
       tags:
-      - name:lee-j-bracken
       - name:clyde-george-d
       - name:gunderson-lamont-b
       - name:lewis-h-larsen
@@ -1542,22 +1524,23 @@ ops:
       - name:jack-olsen
       - state:wi
       - ok:fields-place
-- add:
-    entry:
-      id: cal.1960-03-30.elections-1960-23
-      when: By Mar. 30
-      date: '1960-03-30'
-      thread: elections-1960
-      also:
-      - congress
-      c: 'Wyoming: former Senator Frank A. Barrett, 67, has resigned as counsel of the Agriculture Department to run for the Senate. Hepburn T. Armstrong of Lander, a uranium mine operator, will seek it if O''Mahoney retires; Governor J. J. Hickey is another possible Democrat.'
-      n: '[[w.cq-weekly-report]], Apr. 1, 1960, 518. Names: Barrett, Armstrong, O''Mahoney, Hickey. Check: the day.'
-      tags:
-      - name:barrett-frank-a
-      - name:hepburn-t-armstrong
-      - name:omahoney-joseph-c
-      - name:hickey-john-j
-      - state:wy
+- add-words:
+    id: cal.1960-01-08.elections-1960-51
+    after: end
+    words: 'By Mar. 30 Governor J. J. Hickey is another possible; Hepburn T. Armstrong of Lander, a wealthy uranium mine operator, has announced that he will seek the seat if O''Mahoney retires.'
+    item: '[[w.cq-weekly-report]], Apr. 1, 1960, 518'
+- names:
+    id: cal.1960-01-08.elections-1960-51
+    add:
+    - Hickey
+    - Armstrong
+    tags:
+    - name:hickey-john-j
+    - name:hepburn-t-armstrong
+- cite:
+    id: cal.1960-03-12.elections-1960-primaries
+    item: '[[w.cq-weekly-report]], Apr. 1, 1960, 518'
+    'on': Barrett says (by Mar. 18) he plans to enter the Aug. 16 Wyoming Republican primary for Senator.
 - add:
     entry:
       id: cal.1960-03-30.elections-1960-24
@@ -2067,7 +2050,7 @@ ops:
       also:
       - congress
       c: O'Mahoney (D Wyo.), 79, recovering from a stroke of June 19, 1959, has not said whether he will run, and has until July 7 to file; he has not withdrawn his statements of 1954 and 1956 that this term would be his last, and his doctor says he is fit to campaign. He sits on Interior, Judiciary and the Joint Economic Committee.
-      n: '[[w.cq-weekly-report]], Apr. 1, 1960, 545–546. Names: O''Mahoney. Check: the day. Check: CQ gives his age as 79; [[cal.1960-01-08.elections-1960-50]] has 75.'
+      n: '[[w.cq-weekly-report]], Apr. 1, 1960, 545–546. Names: O''Mahoney. Check: the day. Check: CQ''s biography gives his age as 79, its State review (p. 518) 75.'
       tags:
       - name:omahoney-joseph-c
       - state:wy
@@ -2149,6 +2132,7 @@ ops:
       tags:
       - name:smith-margaret-chase
       - state:me
+      - ok:fields-place
 - add:
     entry:
       id: cal.1960-03-30.elections-1960-61
@@ -2190,23 +2174,6 @@ ops:
     id: cal.1960-02-24.elections-1960
     item: '[[w.cq-weekly-report]], Apr. 1, 1960, 551'
     'on': Lucia Cormier of Rumford, Democratic leader in the Maine House, announces for the Senate nomination, raising the chance of the first Senate race between two women;
-- add:
-    entry:
-      id: cal.1960-03-30.governors-24
-      when: By Mar. 30
-      date: '1960-03-30'
-      thread: governors
-      also:
-      - elections-1960
-      c: 'Six of the governors whose terms end may not by law run again in 1960: Boggs of Delaware, Collins of Florida, Handley of Indiana, Blair of Missouri, Hodges of North Carolina and Underwood of West Virginia.'
-      n: '[[w.cq-weekly-report]], Apr. 1, 1960, 511. Names: Boggs, Collins, Handley, Blair, Hodges, Underwood. Check: the day.'
-      tags:
-      - name:boggs-james-c
-      - name:collins-leroy
-      - name:harold-w-handley
-      - name:james-t-blair-jr
-      - name:hodges-luther-h
-      - name:underwood-cecil-h
 - check:
     id: cal.1960-02-12.specials-2
     text: 'Check: CQ''s supplement gives Dollinger''s resignation as Jan. 1, 1960 (Apr. 1, 1960, 521).'
@@ -2245,3 +2212,29 @@ ops:
     id: cal.1960-01-08.elections-1960-31
     item: '[[w.cq-weekly-report]], Apr. 1, 1960, 533'
     'on': 'Nebraska: Curtis, 54, expects no primary opposition for a second term;'
+- add-words:
+    id: cal.1960-01-08.elections-1960-42
+    after: end
+    words: 'By Mar. 30 Fogarty is held the most likely nominee, if he decides to run.'
+    item: '[[w.cq-weekly-report]], Apr. 1, 1960, 517'
+- check:
+    id: cal.1960-01-08.elections-1960-11
+    text: 'Check: CQ''s supplement gives McClellan as 64 (Apr. 1, 1960, 512).'
+- check:
+    id: cal.1960-01-08.elections-1960-16
+    text: 'Check: CQ''s supplement gives Douglas as 68 (Apr. 1, 1960, 512).'
+- check:
+    id: cal.1960-01-04.elections-1960
+    text: 'Check: CQ''s supplement gives Martin as 67 (Apr. 1, 1960, 513).'
+- check:
+    id: cal.1960-01-08.elections-1960-20
+    text: 'Check: CQ''s supplement gives Ellender as 69 in the State review and 68 in his biography (Apr. 1, 1960, 514, 537).'
+- check:
+    id: cal.1960-01-08.elections-1960-31
+    text: 'Check: CQ''s supplement gives Curtis as 55 (Apr. 1, 1960, 515).'
+- check:
+    id: cal.1960-01-08.elections-1960-49
+    text: 'Check: CQ''s supplement gives Randolph as 58 (Apr. 1, 1960, 518).'
+- check:
+    id: cal.1960-01-08.elections-1960-48
+    text: 'Check: CQ''s supplement gives Robertson as 72 (Apr. 1, 1960, 518).'

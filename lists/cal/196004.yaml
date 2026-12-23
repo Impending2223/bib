@@ -990,12 +990,13 @@ entries:
     place: washington
     thread: elections-1960-primaries
     c: The District of Columbia closes filing for the Presidential primary.{1}
-    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 344. [[w.cq-weekly-report]], Mar. 11, 1960, iii.'
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 344. [[w.cq-weekly-report]], Mar. 11, 1960, iii. [[w.cq-weekly-report]], Mar. 25, 1960, iii.'
     src:
       c: '55725058'
       rows:
         - 'w.cq-weekly-report Mar. 4, 1960, 344: 1'
         - 'w.cq-weekly-report Mar. 11, 1960, iii: 1'
+        - 'w.cq-weekly-report Mar. 25, 1960, iii: date'
   - id: cal.1960-04-02.china-leadership
     when: Apr. 2
     date: '1960-04-02'
@@ -1368,12 +1369,13 @@ entries:
     thread: elections-1960-primaries
     also: [congress]
     c: California and Iowa close filing for the Congressional primary.{1}
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. [[w.cq-weekly-report]], Mar. 11, 1960, iii. Check: that it took place as announced. Check: CQ Weekly Report, Mar. 11, 1960, iii, gives California''s Congressional filing as closing Apr. 1 and 2, varying by locale.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. [[w.cq-weekly-report]], Mar. 11, 1960, iii. [[w.cq-weekly-report]], Mar. 25, 1960, iii. Check: that it took place as announced. Check: CQ Weekly Report, Mar. 11, 1960, iii, gives California''s Congressional filing as closing Apr. 1 and 2, varying by locale. Check: CQ, Mar. 25, iii, gives California''s filing as April 1 and 2, varying by locale.'
     src:
       c: ef2e7f96
       rows:
         - 'w.cq-weekly-report Jan. 8, 1960, 53: 1'
         - 'w.cq-weekly-report Mar. 11, 1960, iii: 1'
+        - 'w.cq-weekly-report Mar. 25, 1960, iii: date'
     tags: [state:ca, state:ia]
   - id: cal.1960-04-02.testing
     when: Apr. 2
@@ -1444,13 +1446,16 @@ entries:
     date: '1960-04-02'
     place: washington
     thread: republican-party
-    c: A Republican Women's Conference is to meet in Washington.{1} It is to be held at the Sheridan Park Hotel, Apr. 2–5.{2}
-    n: '[[w.cq-weekly-report]], Mar. 4, 1960, iii. [[w.cq-weekly-report]], Mar. 11, 1960, iii.'
+    c: A Republican Women's Conference is to meet in Washington.{1} It is to be held at the Sheridan Park Hotel, Apr. 2–5.{2} It is the eighth annual one. Eisenhower (on Apr. 4, by CQ, iii), Nixon and Cabinet members are to speak.{3}
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, iii. [[w.cq-weekly-report]], Mar. 11, 1960, iii. [[w.cq-weekly-report]], Mar. 25, 1960, iii. [[w.cq-weekly-report]], Mar. 25, 1960, 474. Check: CQ, Mar. 25, iii, has the hotel as the Sheraton-Park. Names: Eisenhower, Nixon.'
     src:
-      c: 5c43f727
+      c: b43ff17d
       rows:
         - 'w.cq-weekly-report Mar. 4, 1960, iii: 1'
         - 'w.cq-weekly-report Mar. 11, 1960, iii: 1, 2'
+        - 'w.cq-weekly-report Mar. 25, 1960, iii: date'
+        - 'w.cq-weekly-report Mar. 25, 1960, 474: 3'
+    tags: [name:eisenhower-dwight-d, name:nixon-richard-m]
   - id: cal.1960-04-03.china-leadership
     when: Apr. 3
     date: '1960-04-03'
@@ -1657,6 +1662,14 @@ entries:
     c: King Norodom Suramarit of Cambodia dies, leaving the country facing a constitutional void.
     n: '[[w.ddf-1960]], I, no. 165, 458 and n.2. See [[cal.1960-04-03.china-leadership-5]]. Names: Norodom Suramarit. Check: w.ddf-1960 gives Apr. 5 (458 n.2); Chen Yi condoled on Apr. 3.'
     tags: [name:suramarit-norodom]
+  - id: cal.1960-04-03.press-and-broadcasting
+    when: Apr. 3–6
+    date: '1960-04-03'
+    place: chicago
+    thread: press-and-broadcasting
+    c: The National Association of Broadcasters is to meet at the Conrad Hilton; FCC Chairman Ford is to speak Apr. 5.
+    n: '[[w.cq-weekly-report]], Mar. 25, 1960, iii. Names: Ford. that it took place as announced.'
+    tags: [name:ford-frederick-w]
   - id: cal.1960-04-04.voting-rights
     when: Apr. 4
     date: '1960-04-04'
@@ -2219,12 +2232,13 @@ entries:
     thread: elections-1960-primaries
     also: [congress]
     c: Maine closes filing for the Congressional primary.
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. [[w.cq-weekly-report]], Mar. 11, 1960, iii. Check: that it took place as announced.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. [[w.cq-weekly-report]], Mar. 11, 1960, iii. [[w.cq-weekly-report]], Mar. 25, 1960, iii. Check: that it took place as announced.'
     src:
       c: 9bfb3ff1
       rows:
         - 'w.cq-weekly-report Jan. 8, 1960, 53: all'
         - 'w.cq-weekly-report Mar. 11, 1960, iii: date'
+        - 'w.cq-weekly-report Mar. 25, 1960, iii: date'
     tags: [state:me]
   - id: cal.1960-04-04.testing-2
     when: Apr. 4
@@ -2250,7 +2264,7 @@ entries:
     place: wisconsin
     thread: elections-1960-primaries
     c: 'Wisconsin primary.{1} Republican: Nixon, unopposed.{2} Democratic: Kennedy over Humphrey, 476,024 to 366,753, 56.5 percent.{3}'
-    n: 'CQ Guide 6th (2010) 404. [[w.humphrey-education-of-a-public-1976]], 209, 211 (Humphrey carries four of the ten districts); [[w.solberg-hubert-humphrey]], 207 (Kennedy 56 percent, six of ten districts); [[w.sorensen-kennedy]], 137 (Kennedy''s win; 56 percent); [[w.mann-walls-of-jericho]], 265–66 (Kennedy 56 percent, Humphrey 43); [[w.white-making-of-the-president]], 94–95 (the primary; 56 per cent); [[w.caro-passage-of-power]], 84 (Kennedy wins Wisconsin, Apr. 5; his margin over Humphrey not decisive, the vote from four Catholic districts, Humphrey''s from four Protestant; not the figures); [[w.gifford-center-cannot-hold]], 43 (Rockefeller "completely ignored by Wisconsin voters in April"; not the vote or Humphrey); [[w.obrien-no-final-victories]], 65 (Kennedy 56.5 per cent and six of the ten congressional districts; not Humphrey''s vote, the totals or the Republican side); [[w.cq-weekly-report]], Feb. 12, 1960, 225. [[w.cq-weekly-report]], Mar. 11, 1960, iii (the date). Check: Solberg gives 474,024 (207). See [[cal.1960-03-08.elections-1960]]. Names: Humphrey, Kennedy, Nixon.'
+    n: 'CQ Guide 6th (2010) 404. [[w.humphrey-education-of-a-public-1976]], 209, 211 (Humphrey carries four of the ten districts); [[w.solberg-hubert-humphrey]], 207 (Kennedy 56 percent, six of ten districts); [[w.sorensen-kennedy]], 137 (Kennedy''s win; 56 percent); [[w.mann-walls-of-jericho]], 265–66 (Kennedy 56 percent, Humphrey 43); [[w.white-making-of-the-president]], 94–95 (the primary; 56 per cent); [[w.caro-passage-of-power]], 84 (Kennedy wins Wisconsin, Apr. 5; his margin over Humphrey not decisive, the vote from four Catholic districts, Humphrey''s from four Protestant; not the figures); [[w.gifford-center-cannot-hold]], 43 (Rockefeller "completely ignored by Wisconsin voters in April"; not the vote or Humphrey); [[w.obrien-no-final-victories]], 65 (Kennedy 56.5 per cent and six of the ten congressional districts; not Humphrey''s vote, the totals or the Republican side); [[w.cq-weekly-report]], Feb. 12, 1960, 225. [[w.cq-weekly-report]], Mar. 11, 1960, iii (the date). [[w.cq-weekly-report]], Mar. 25, 1960, iii. Check: Solberg gives 474,024 (207). See [[cal.1960-03-08.elections-1960]]. Names: Humphrey, Kennedy, Nixon.'
     src:
       c: 1288842d
       rows:
@@ -2265,6 +2279,7 @@ entries:
         - 'w.obrien-no-final-victories 65: 1'
         - 'w.cq-weekly-report Feb. 12, 1960, 225: date'
         - 'w.cq-weekly-report Mar. 11, 1960, iii: 1'
+        - 'w.cq-weekly-report Mar. 25, 1960, iii: date'
     tags: [primary:1960-04-05, name:humphrey-hubert-h, name:kennedy-john-f, name:nixon-richard-m, a:place:wisconsin]
     time_range:
       - 1960-04-06T02:00Z
@@ -2493,7 +2508,7 @@ entries:
     place: washington
     thread: latin-america-colombia
     c: Lleras Camargo, President of Colombia, is to make an official visit to Washington, Apr. 5–8, reaching Miami Apr. 4.{1} He spends Apr. 5–8 in Washington in official talks with Eisenhower and other U.S. officials.{2}
-    n: '[FRUS 1958–60, V, microfiche supp., doc. CO–27](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/co_d27) (editorial note). Statements by the President and President Lleras Following Their Discussions, [1960–61 Pub. Papers 340](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=392) (Apr. 8, 1960: "During his four-day visit President Lleras addressed a Joint Meeting of Congress" and conferred with the Vice President, the Secretary of State and members of the Senate Foreign Relations Committee). [FRUS 1958–60, V, microfiche supp., doc. CO–25](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/co_d25) (memorandum of Mar. 25, "Problem"; n.2, citing the editorial note, doc. CO–27); [FRUS 1958–60, V, microfiche supp., doc. CO–26](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/co_d26) (Miami, Apr. 4). [[w.cq-weekly-report]], Mar. 11, 1960, iii (the visit to the United States, Apr. 5–14). Check: CQ, Jan. 1, 1960, ii, listed the state visit for Apr. 5–14. See [[cal.1960-03-25.latin-america]]. FRUS 1958–60, V, microfiche supp., doc. CO–27, gives the visit as made, Apr. 5–8. Names: Lleras Camargo, Eisenhower.'
+    n: '[FRUS 1958–60, V, microfiche supp., doc. CO–27](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/co_d27) (editorial note). Statements by the President and President Lleras Following Their Discussions, [1960–61 Pub. Papers 340](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=392) (Apr. 8, 1960: "During his four-day visit President Lleras addressed a Joint Meeting of Congress" and conferred with the Vice President, the Secretary of State and members of the Senate Foreign Relations Committee). [FRUS 1958–60, V, microfiche supp., doc. CO–25](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/co_d25) (memorandum of Mar. 25, "Problem"; n.2, citing the editorial note, doc. CO–27); [FRUS 1958–60, V, microfiche supp., doc. CO–26](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/co_d26) (Miami, Apr. 4). [[w.cq-weekly-report]], Mar. 11, 1960, iii (the visit to the United States, Apr. 5–14). [[w.cq-weekly-report]], Mar. 25, 1960, iii. Check: CQ, Jan. 1, 1960, ii, listed the state visit for Apr. 5–14. See [[cal.1960-03-25.latin-america]]. FRUS 1958–60, V, microfiche supp., doc. CO–27, gives the visit as made, Apr. 5–8. Names: Lleras Camargo, Eisenhower.'
     src:
       c: 72c1dbc9
       rows:
@@ -2502,6 +2517,7 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/co_d26: 1'
         - 'https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/co_d27: 2'
         - 'w.cq-weekly-report Mar. 11, 1960, iii: date'
+        - 'w.cq-weekly-report Mar. 25, 1960, iii: date'
     tags: [name:lleras-camargo-alberto, name:eisenhower-dwight-d, a:polity:co, a:place:washington, a:place:miami]
   - id: cal.1960-04-05.china-economy
     when: Apr. 5
@@ -3131,7 +3147,12 @@ entries:
     thread: defense
     also: [congress, economy]
     c: A Senate Small Business subcommittee on government procurement is to hold hearings on Defense Department policies.
-    n: '[[w.cq-weekly-report]], Mar. 11, 1960, iii.'
+    n: '[[w.cq-weekly-report]], Mar. 11, 1960, iii. [[w.cq-weekly-report]], Mar. 25, 1960, iii.'
+    src:
+      c: c03cffba
+      rows:
+        - 'w.cq-weekly-report Mar. 11, 1960, iii: all'
+        - 'w.cq-weekly-report Mar. 25, 1960, iii: date'
   - id: cal.1960-04-06.elections-1960
     when: Apr. 6
     date: '1960-04-06'
@@ -4190,6 +4211,20 @@ entries:
     n: '[[w.ddf-1960]], I, no. 153, 425–426 (the conversation of 9:45 a.m.). Made public: [[w.ddf-1960]] (1995). The order: after [[cal.1960-04-06.testing]], [[w.ddf-1960]], I, no. 153, 425 (the order of the conversation''s record). See [[cal.1960-04-06.europe-and-the-alliance-9]]. Names: de Gaulle, Khrushchev, Couve de Murville, Macmillan.'
     tags: [name:de-gaulle-charles, name:khrushchev-nikita-s, name:couve-de-murville-maurice, name:macmillan-harold]
     time_zone: Europe/London
+  - id: cal.1960-04-06.consumers
+    when: Apr. 6–7
+    date: '1960-04-06'
+    place: new-york-city
+    thread: consumers
+    c: The National Retail Merchants Association is to hold a home furnishings conference at the Biltmore Hotel.
+    n: '[[w.cq-weekly-report]], Mar. 25, 1960, iii. Check: that it took place as announced.'
+  - id: cal.1960-04-06.antisubversion
+    when: Apr. 6–10
+    date: '1960-04-06'
+    place: columbus
+    thread: antisubversion
+    c: The Congress of Freedom is to hold its ninth annual convention at the Deshler Hilton.
+    n: '[[w.cq-weekly-report]], Mar. 25, 1960, iii. Check: that it took place as announced.'
   - id: cal.1960-04-07.conservative-movement
     when: Apr. 7
     date: '1960-04-07'
@@ -6305,7 +6340,12 @@ entries:
     place: philadelphia
     thread: economy
     c: The Institute of Investment Banking is to hold its eighth annual session at Philadelphia.
-    n: '[[w.cq-weekly-report]], Mar. 11, 1960, iii.'
+    n: '[[w.cq-weekly-report]], Mar. 11, 1960, iii. [[w.cq-weekly-report]], Mar. 25, 1960, iii.'
+    src:
+      c: 7cc802e7
+      rows:
+        - 'w.cq-weekly-report Mar. 11, 1960, iii: all'
+        - 'w.cq-weekly-report Mar. 25, 1960, iii: date'
   - id: cal.1960-04-11.japan-and-korea
     when: Apr. 11
     date: '1960-04-11'
@@ -6973,7 +7013,28 @@ entries:
     place: miami-beach
     thread: labor
     c: The AFL-CIO Operating Engineers are to open their convention at Miami Beach.
-    n: '[[w.cq-weekly-report]], Mar. 11, 1960, iii.'
+    n: '[[w.cq-weekly-report]], Mar. 11, 1960, iii. [[w.cq-weekly-report]], Mar. 25, 1960, iii.'
+    src:
+      c: 248b4cd8
+      rows:
+        - 'w.cq-weekly-report Mar. 11, 1960, iii: all'
+        - 'w.cq-weekly-report Mar. 25, 1960, iii: date'
+  - id: cal.1960-04-11.economy
+    when: Apr. 11
+    date: '1960-04-11'
+    place: washington
+    thread: economy
+    also: [congress]
+    c: House Ways and Means is to hear on H.R. 10859, "gross ups" of the foreign tax credit.
+    n: '[[w.cq-weekly-report]], Mar. 25, 1960, iii. Check: that it took place as announced.'
+  - id: cal.1960-04-11.welfare
+    when: Apr. 11–12
+    date: '1960-04-11'
+    place: portland
+    thread: welfare
+    also: [school-aid, congress]
+    c: House Education and Labor's special education subcommittee is to hear on federal policy for the handicapped.
+    n: '[[w.cq-weekly-report]], Mar. 25, 1960, iii. Check: that it took place as announced.'
   - id: cal.1960-04-12.elections-1960
     when: Apr. 12
     date: '1960-04-12'
@@ -6983,7 +7044,7 @@ entries:
     cut_from:
       '2': '1'
       '3': '1'
-    n: '[Ill. *Official Vote*, 1960, p. 65](https://archive.org/details/officialvote1960illi/page/n66). CQ Guide 6th (2010) 404. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). [[w.cq-weekly-report]], Feb. 12, 1960, 225. [[w.cq-weekly-report]], Mar. 11, 1960, iii (the date). See [[cal.1960-03-08.elections-1960]]. Names: Kennedy, Nixon, Stevenson.'
+    n: '[Ill. *Official Vote*, 1960, p. 65](https://archive.org/details/officialvote1960illi/page/n66). CQ Guide 6th (2010) 404. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). [[w.cq-weekly-report]], Feb. 12, 1960, 225. [[w.cq-weekly-report]], Mar. 11, 1960, iii (the date). [[w.cq-weekly-report]], Mar. 25, 1960, iii. See [[cal.1960-03-08.elections-1960]]. Names: Kennedy, Nixon, Stevenson.'
     src:
       c: f6cb9b44
       rows:
@@ -6991,6 +7052,7 @@ entries:
         - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
         - 'w.cq-weekly-report Feb. 12, 1960, 225: date'
         - 'w.cq-weekly-report Mar. 11, 1960, iii: 2'
+        - 'w.cq-weekly-report Mar. 25, 1960, iii: date'
     tags: [primary:1960-04-12, name:kennedy-john-f, name:nixon-richard-m, name:stevenson-adlai-e, a:place:illinois]
     time_range:
       - 1960-04-13T00:00Z
@@ -7160,7 +7222,18 @@ entries:
     thread: berlin-and-vienna
     also: [soviet-union]
     c: The foreign ministers of the U.S., Britain and France meet at Washington, Apr. 12–14, with West Germany's for Germany and Berlin, Canada's and Italy's for disarmament and NATO's secretary-general for East–West relations, to prepare the Paris summit; the press accounts reflect the view that the summit should defuse the Berlin threat.
-    n: '[FRUS 1958–60, IX, doc. 116](https://history.state.gov/historicaldocuments/frus1958-60v09/d116) (editorial note) (the Foreign Ministers of the U.S., Britain and France, with Germany''s, Italy''s and Canada''s and NATO''s Secretary General, at Washington, Apr. 11–14); [FRUS 1958–60, IX, doc. 121](https://history.state.gov/historicaldocuments/frus1958-60v09/d121) (Apr. 12, the three, at the Department of State); [FRUS 1958–60, IX, doc. 123](https://history.state.gov/historicaldocuments/frus1958-60v09/d123) (Apr. 13, the four, in the Conference Suite at 1776 Pennsylvania Avenue); [FRUS 1958–60, III, doc. 252](https://history.state.gov/historicaldocuments/frus1958-60v03/d252) (Apr. 13, the five on disarmament; n.1: the five met Apr. 12–14); [FRUS 1958–60, IX, doc. 126](https://history.state.gov/historicaldocuments/frus1958-60v09/d126) (Apr. 14, the three with Spaak, at the Department of State); [FRUS 1958–60, IX, doc. 195](https://history.state.gov/historicaldocuments/frus1958-60v09/d195). The place and those present: docs. 121, 123, 126 of vol. IX and doc. 252 of vol. III. [[w.ddf-1960]], I, no. 170, 473 n.1. Check: the days: FRUS 1958–60, IX, doc. 116, gives the meetings as Apr. 11–14.'
+    n: '[FRUS 1958–60, IX, doc. 116](https://history.state.gov/historicaldocuments/frus1958-60v09/d116) (editorial note) (the Foreign Ministers of the U.S., Britain and France, with Germany''s, Italy''s and Canada''s and NATO''s Secretary General, at Washington, Apr. 11–14); [FRUS 1958–60, IX, doc. 121](https://history.state.gov/historicaldocuments/frus1958-60v09/d121) (Apr. 12, the three, at the Department of State); [FRUS 1958–60, IX, doc. 123](https://history.state.gov/historicaldocuments/frus1958-60v09/d123) (Apr. 13, the four, in the Conference Suite at 1776 Pennsylvania Avenue); [FRUS 1958–60, III, doc. 252](https://history.state.gov/historicaldocuments/frus1958-60v03/d252) (Apr. 13, the five on disarmament; n.1: the five met Apr. 12–14); [FRUS 1958–60, IX, doc. 126](https://history.state.gov/historicaldocuments/frus1958-60v09/d126) (Apr. 14, the three with Spaak, at the Department of State); [FRUS 1958–60, IX, doc. 195](https://history.state.gov/historicaldocuments/frus1958-60v09/d195). The place and those present: docs. 121, 123, 126 of vol. IX and doc. 252 of vol. III. [[w.ddf-1960]], I, no. 170, 473 n.1. [[w.cq-weekly-report]], Mar. 25, 1960, iii. Check: the days: FRUS 1958–60, IX, doc. 116, gives the meetings as Apr. 11–14.'
+    src:
+      c: 0097546e
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d116: all'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d121: all'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d123: all'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v03/d252: all'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d126: all'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d195: all'
+        - 'w.ddf-1960 I, no. 170, 473 n.1: all'
+        - 'w.cq-weekly-report Mar. 25, 1960, iii: date'
     tags: [ok:fields-place, a:polity:uk, a:polity:fr, a:place:washington, a:polity:de, a:place:berlin, a:polity:ca, a:polity:it, a:place:paris]
   - id: cal.1960-04-12.china-propaganda
     when: Apr. 12
@@ -8218,12 +8291,13 @@ entries:
     thread: elections-1960-primaries
     also: [congress]
     c: Virginia closes filing for the Congressional primary.
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. [[w.cq-weekly-report]], Mar. 11, 1960, iii. Check: that it took place as announced.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. [[w.cq-weekly-report]], Mar. 11, 1960, iii. [[w.cq-weekly-report]], Mar. 25, 1960, iii. Check: that it took place as announced.'
     src:
       c: 6677ed33
       rows:
         - 'w.cq-weekly-report Jan. 8, 1960, 53: all'
         - 'w.cq-weekly-report Mar. 11, 1960, iii: date'
+        - 'w.cq-weekly-report Mar. 25, 1960, iii: date'
     tags: [state:va]
   - id: cal.1960-04-13.press-and-broadcasting-9
     when: Apr. 13–16
@@ -8231,12 +8305,13 @@ entries:
     place: white-sulphur-springs
     thread: press-and-broadcasting
     c: The American Public Relations Association is to hold its convention at the Greenbrier, White Sulphur Springs, W. Va.{1} It is listed for April 13–16.{2}
-    n: '[[w.cq-weekly-report]], Jan. 15, 1960, iii. [[w.cq-weekly-report]], Jan. 22, 1960, iii. Check: that it took place as announced.'
+    n: '[[w.cq-weekly-report]], Jan. 15, 1960, iii. [[w.cq-weekly-report]], Jan. 22, 1960, iii. [[w.cq-weekly-report]], Mar. 25, 1960, iii. Check: that it took place as announced.'
     src:
       c: d8552aa1
       rows:
         - 'w.cq-weekly-report Jan. 15, 1960, iii: 1'
         - 'w.cq-weekly-report Jan. 22, 1960, iii: 2'
+        - 'w.cq-weekly-report Mar. 25, 1960, iii: date'
   - id: cal.1960-04-13.morocco
     when: Apr. 13
     date: '1960-04-13'
@@ -11090,19 +11165,35 @@ entries:
     c: 'The book-trade note and draft: over 60,000 titles and 1.2 billion copies printed a year; 4 billion rubles sold in 1959, about 19 a head; one shop needed to 10,000–15,000 people; republics'' and regions'' books scarcely sold outside them. Azerbaijan plans 1960 sales up 2.9 per cent against 13.4 more copies printed; Tajikistan''s sales plan is 4.5 per cent below 1959.'
     n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 236–39. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Check: the place.'
     tags: [polity:ussr, ok:fields-place]
+  - id: cal.1960-04-18.labor
+    when: Apr. 18
+    date: '1960-04-18'
+    place: chicago
+    thread: labor
+    also: [railroads]
+    c: The AFL–CIO's Railroad Employes' Department is to hold its convention.
+    n: '[[w.cq-weekly-report]], Mar. 25, 1960, iii. Check: that it took place as announced.'
+  - id: cal.1960-04-18.conservation
+    when: Apr. 18–20
+    date: '1960-04-18'
+    place: washington
+    thread: conservation
+    c: The seventh National Watershed Congress is to meet at the Statler Hilton.
+    n: '[[w.cq-weekly-report]], Mar. 25, 1960, iii. Check: that it took place as announced.'
   - id: cal.1960-04-19.elections-1960
     when: Apr. 19
     date: '1960-04-19'
     place: new-jersey
     thread: elections-1960-primaries
     c: 'New Jersey primary. Republican: unpledged delegates, unopposed. Democratic: unpledged delegates, unopposed.'
-    n: '[N.J. *Results of the Primary Election Held April 19th, 1960*, delegates at large](https://www.nj.gov/state/elections/assets/pdf/election-results/1920-1970/1960-primary-election.pdf#page=3). CQ Guide 6th (2010) 404. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). [[w.cq-weekly-report]], Feb. 12, 1960, 225. See [[cal.1960-03-08.elections-1960]].'
+    n: '[N.J. *Results of the Primary Election Held April 19th, 1960*, delegates at large](https://www.nj.gov/state/elections/assets/pdf/election-results/1920-1970/1960-primary-election.pdf#page=3). CQ Guide 6th (2010) 404. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). [[w.cq-weekly-report]], Feb. 12, 1960, 225. [[w.cq-weekly-report]], Mar. 25, 1960, iii. See [[cal.1960-03-08.elections-1960]].'
     src:
       c: f2405993
       rows:
         - 'https://www.nj.gov/state/elections/assets/pdf/election-results/1920-1970/1960-primary-election.pdf#page=3: all'
         - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
         - 'w.cq-weekly-report Feb. 12, 1960, 225: date'
+        - 'w.cq-weekly-report Mar. 25, 1960, iii: date'
     tags: [primary:1960-04-19, a:place:new-jersey]
     time_range:
       - 1960-04-20T01:00Z
@@ -13324,7 +13415,7 @@ entries:
     cut_from:
       '3': '2'
       '4': '2'
-    n: '[FRUS 1958–60, VII, pt. 2, doc. 165](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d165) (editorial note; Department of State Bulletin, May 16, 1960, pp. 771–75; Conference Files: Lot 64 D 559, CF 1631–1636) (the visit, Apr. 22–29: Washington Apr. 22–26, then New York, San Francisco and New Orleans); [FRUS 1958–60, VII, pt. 2, doc. 167](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d167) (Eisenhower and de Gaulle, the President''s office, Apr. 22, 4 p.m.). FRUS 1958–60, IX, doc. [195](https://history.state.gov/historicaldocuments/frus1958-60v09/d195) (INR 8311, July 25: de Gaulle''s speeches touring the United States and Canada, April 22–29: the Berlin problem insoluble at the summit). Joint Statement Following Discussions With President de Gaulle, [1960–61 Pub. Papers 359](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=411) (Apr. 25, 1960). FRUS 1958–60, VII, pt. 2, docs. [166](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d166), [168](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d168), [169](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d169), [170](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d170). [[w.fursenko-khrushchevs-cold-war]], 259 (de Gaulle to Washington on Khrushchev''s acceptance of the French plan and a two-year interim on Berlin); [[w.nixon-six-crises]], 426 (Nixon with de Gaulle during the visit); [[w.cq-weekly-report]], Jan. 8, 1960, ii (the visit listed for Apr. 22–30). [[w.cq-weekly-report]], Jan. 22, 1960, iii. Check: FRUS 1958–60, IX, doc. [195](https://history.state.gov/historicaldocuments/frus1958-60v09/d195) gives de Gaulle''s tour of the United States and Canada as April 22–29. To check: [[w.gaulle-memoires-despoir]]; [[w.jackson-de-gaulle]]; [[w.eisenhower-white-house-years]]. See [[cal.1960-03-15.berlin-and-vienna]]. Names: de Gaulle, Khrushchev, Eisenhower.'
+    n: '[FRUS 1958–60, VII, pt. 2, doc. 165](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d165) (editorial note; Department of State Bulletin, May 16, 1960, pp. 771–75; Conference Files: Lot 64 D 559, CF 1631–1636) (the visit, Apr. 22–29: Washington Apr. 22–26, then New York, San Francisco and New Orleans); [FRUS 1958–60, VII, pt. 2, doc. 167](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d167) (Eisenhower and de Gaulle, the President''s office, Apr. 22, 4 p.m.). FRUS 1958–60, IX, doc. [195](https://history.state.gov/historicaldocuments/frus1958-60v09/d195) (INR 8311, July 25: de Gaulle''s speeches touring the United States and Canada, April 22–29: the Berlin problem insoluble at the summit). Joint Statement Following Discussions With President de Gaulle, [1960–61 Pub. Papers 359](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=411) (Apr. 25, 1960). FRUS 1958–60, VII, pt. 2, docs. [166](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d166), [168](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d168), [169](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d169), [170](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d170). [[w.fursenko-khrushchevs-cold-war]], 259 (de Gaulle to Washington on Khrushchev''s acceptance of the French plan and a two-year interim on Berlin); [[w.nixon-six-crises]], 426 (Nixon with de Gaulle during the visit); [[w.cq-weekly-report]], Jan. 8, 1960, ii (the visit listed for Apr. 22–30). [[w.cq-weekly-report]], Jan. 22, 1960, iii. [[w.cq-weekly-report]], Mar. 25, 1960, iii. Check: FRUS 1958–60, IX, doc. [195](https://history.state.gov/historicaldocuments/frus1958-60v09/d195) gives de Gaulle''s tour of the United States and Canada as April 22–29. To check: [[w.gaulle-memoires-despoir]]; [[w.jackson-de-gaulle]]; [[w.eisenhower-white-house-years]]. See [[cal.1960-03-15.berlin-and-vienna]]. Names: de Gaulle, Khrushchev, Eisenhower.'
     src:
       c: ae3ad18d
       rows:
@@ -13334,6 +13425,7 @@ entries:
         - 'w.nixon-six-crises 426: 1'
         - 'w.cq-weekly-report Jan. 8, 1960, ii: 1, 3'
         - 'w.cq-weekly-report Jan. 22, 1960, iii: date'
+        - 'w.cq-weekly-report Mar. 25, 1960, iii: date'
     tags: [name:de-gaulle-charles, name:khrushchev-nikita-s, name:eisenhower-dwight-d, a:place:camp-david, a:place:baku, a:place:berlin, a:polity:de]
     short: de Gaulle's visit
   - id: cal.1960-04-22.vietnam-hanoi
@@ -14772,7 +14864,12 @@ entries:
     thread: elections-1960-primaries
     also: [congress]
     c: Idaho closes filing for the Congressional primary.
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. Check: that it took place as announced.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. [[w.cq-weekly-report]], Mar. 25, 1960, iii. Check: that it took place as announced.'
+    src:
+      c: 5f3eee92
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 53: all'
+        - 'w.cq-weekly-report Mar. 25, 1960, iii: date'
     tags: [state:id]
   - id: cal.1960-04-23.elections-1960
     when: Apr. 23
@@ -16064,7 +16161,12 @@ entries:
     thread: elections-1960-primaries
     also: [congress]
     c: Oklahoma closes filing for the Congressional primary.
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. Check: that it took place as announced.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. [[w.cq-weekly-report]], Mar. 25, 1960, iii. Check: that it took place as announced.'
+    src:
+      c: f505e5b1
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 53: all'
+        - 'w.cq-weekly-report Mar. 25, 1960, iii: date'
     tags: [state:ok]
   - id: cal.1960-04-25.foreign-aid
     when: Apr. 25
@@ -16096,6 +16198,14 @@ entries:
     c: The commission sends the book-trade draft back to be reworked after its discussion, in three weeks. Prepared by A. Romanov, Furtseva, Mukhitdinov, Mikhailov, Polikarpov and Suslov; Suslov adopts it.
     n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 236. Made public: 1998 ([[w.ideologicheskiye-komissii-tsk-kpss]]). Names: Romanov, Furtseva, Mukhitdinov, Mikhailov, Polikarpov, Suslov. Check: the place.'
     tags: [polity:ussr, name:romanov, name:furtseva-yekaterina-a, name:mukhitdinov-nuritdin-a, name:mikhailov, name:polikarpov, name:suslov-mikhail-a]
+  - id: cal.1960-04-25.trade
+    when: Apr. 25
+    date: '1960-04-25'
+    place: washington
+    thread: trade
+    also: [congress]
+    c: Senate Commerce is to hear on U.S. trade and world markets.
+    n: '[[w.cq-weekly-report]], Mar. 25, 1960, iii. Check: that it took place as announced.'
   - id: cal.1960-04-26.japan-and-korea
     when: Apr. 26–28
     date: '1960-04-26'
@@ -16149,7 +16259,7 @@ entries:
     date: '1960-04-26'
     thread: elections-1960-primaries
     c: 'Primaries in Massachusetts and Pennsylvania. Republican: Nixon (write-in) in Massachusetts; Nixon in Pennsylvania. Democratic: Kennedy (write-in) in Massachusetts and Pennsylvania.'
-    n: 'Mass. *Election Statistics*, 1960 (P.D. 43), pp. [43](https://archive.org/details/electionstatisti19591960mass/page/n110), [97](https://archive.org/details/electionstatisti19591960mass/page/n164). CQ Guide 6th (2010) 404. [[w.obrien-no-final-victories]], 78 (Pennsylvania: Lawrence a favorite son, Kennedy''s men kept out of the State; the write-in for Kennedy, 183,073 votes; O''Brien wakes Kennedy by telephone with the first returns; not Massachusetts or the Republican side); [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). [[w.cq-weekly-report]], Feb. 12, 1960, 225. See [[cal.1960-03-08.elections-1960]]. Names: Kennedy, Nixon.'
+    n: 'Mass. *Election Statistics*, 1960 (P.D. 43), pp. [43](https://archive.org/details/electionstatisti19591960mass/page/n110), [97](https://archive.org/details/electionstatisti19591960mass/page/n164). CQ Guide 6th (2010) 404. [[w.obrien-no-final-victories]], 78 (Pennsylvania: Lawrence a favorite son, Kennedy''s men kept out of the State; the write-in for Kennedy, 183,073 votes; O''Brien wakes Kennedy by telephone with the first returns; not Massachusetts or the Republican side); [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). [[w.cq-weekly-report]], Feb. 12, 1960, 225. [[w.cq-weekly-report]], Mar. 25, 1960, iii. See [[cal.1960-03-08.elections-1960]]. Names: Kennedy, Nixon.'
     src:
       c: fe50b2a0
       rows:
@@ -16157,6 +16267,7 @@ entries:
         - 'w.obrien-no-final-victories 78: ?'
         - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
         - 'w.cq-weekly-report Feb. 12, 1960, 225: date'
+        - 'w.cq-weekly-report Mar. 25, 1960, iii: date'
     tags: [primary:1960-04-26, name:kennedy-john-f, name:nixon-richard-m, a:place:massachusetts, a:place:pennsylvania]
     time_range:
       - 1960-04-27T00:00Z
@@ -16786,7 +16897,12 @@ entries:
     thread: elections-1960-primaries
     also: [congress]
     c: Missouri closes filing for the Congressional primary.
-    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. Check: that it took place as announced.'
+    n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. [[w.cq-weekly-report]], Mar. 25, 1960, iii. Check: that it took place as announced.'
+    src:
+      c: b9744f66
+      rows:
+        - 'w.cq-weekly-report Jan. 8, 1960, 53: all'
+        - 'w.cq-weekly-report Mar. 25, 1960, iii: date'
     tags: [state:mo]
   - id: cal.1960-04-27.elections-1960
     when: Apr. 27

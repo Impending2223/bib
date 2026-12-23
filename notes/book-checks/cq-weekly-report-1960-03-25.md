@@ -2,14 +2,18 @@
 
 ## Reader sonnet
 
-## CQ Weekly Report, Mar. 25, 1960 (w.cq-weekly-report): reading of cq-1960-03-25 (Sonnet), Dec. 23, 2026
+## *Congressional Quarterly Weekly Report*, 1960-03-25: the readers' findings, by reader
+
+### Reader sonnet
+
+### CQ Weekly Report, Mar. 25, 1960 (w.cq-weekly-report): reading of cq-1960-03-25 (Sonnet), Dec. 23, 2026
 
 Copy: Drive id 19-J9toAy3vtGZ1cw2BUiDnIxE5I89imp, 49 PDF pages; printed page = PDF page + 462 (PDF 2 is printed ii; PDF 47 is iii; PDF 48 is iv; PDF 1 cover, PDF 49 blank). OCR text, poor on PDF 17-24, checked on page images for dates, names, figures and quotations; the lines then compared with each page's text again (the donor lists, pp. 478-485, apart).
 Bills pages (pp. 493-496) and pp. 504-508 compared entry by entry with the page images. pp. 478-485: the lists are headed contributions in 1959; a search of their text finds no contribution of 1960 (not read line by line).
 Duplicates: the 492 calendar entries and 27 other waiting adds that dupes listed were read (their lines, by ./bib show).
 Pages read: all 49; the donor lists (PDF 17-23) viewed as reduced images. Cites of this issue already in the tree before this patch: none (C29).
 
-### How the issue was told
+#### How the issue was told
 
 - What's Ahead (p. iii): hearings and meetings new to the calendar are entries with a Check that they took place; items the calendar already holds are cited there.
 - School-aid tables (pp. 504-505): joined to cal.1960-03-15.school-aid-3 with the totals; the state by state allocations are not set out in a line.
@@ -20,7 +24,7 @@ Pages read: all 49; the donor lists (PDF 17-23) viewed as reduced images. Cites 
 - Gazetteer row added: gatlinburg.
 - New rows in sources/people.yaml: len-holt, bradley-fisk, prince-h-preston, jim-klonoski, paul-tillich, t-d-bryson-jr, shelby-e-horton-jr, heinz-rollman, jack-f-shuler, herbert-e-alexander, joseph-w-childs, biehl-clark, l-shirley-tark, robert-m-koch, frank-h-stallings, william-c-wheaton, nathaniel-s-keith, richard-j-gray, alex-radin, elizabeth-guhring, sandford-z-persons, henry-h-brylawski, frank-t-kenner, mrs-glenn-g-hays, theodore-a-miller, lewis-t-breuninger, edwin-h-may-jr, harvey-s-firestone-jr, george-b-storer, robert-w-lishman, dick-clark, c-cheever-hardwick, bert-seidman, herbert-e-harris-ii, elton-atwater, roy-g-ross, carl-mcintire, edgar-c-bundy, e-c-hallbeck, fred-odwyer, hobart-a-wehking, glen-bayne, charles-b-marshall, w-george-goold, frank-r-mcgregor, earl-c-corey, hall-s-lusk.
 
-## Passed over
+### Passed over
 
 Made from the pages as read and a search of each page's text for years before 1960. Every row is outside the span (C10, C3).
 
@@ -41,6 +45,6 @@ Made from the pages as read and a search of each page's text for years before 19
 | 501-503 | 1956-1959 | The emergency housing bill of 1958; the interest ceiling request of 1956 and Senate passage Apr. 17, 1959; export control extension of 1958; S. 12 of 1959; Corey's dates of 1959 | outside the span |
 | 504-505 | 1956-1959 | Base years of the school-grant tables | outside the span |
 
-## Leads
+### Leads
 
 - *Public Papers, 1960-61*: the export message and Eisenhower's other statements CQ reports at pp. 491-492 (cal.1960-03-17.trade-3 and its day) were not read in the volume; cite there.
