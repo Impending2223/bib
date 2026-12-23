@@ -33,8 +33,8 @@ run | issues | printed pages | status
 --- | --- | --- | ---
 cq-1963-11-a | Nov. 1, 1963 | 1869-1893 | merged Dec. 22 (135 added)
 cq-1963-11-b | Nov. 8, 1963 | 1891-1931 | merged Dec. 23 (311 added)
-cq-1963-11-c | Nov. 15, 1963, Part I, the special report on the 1964 candidates | 1923-1972 | merging
-cq-1963-11-d | Nov. 15, 1963, the week's issue | 1971-2019 | read, to merge
+cq-1963-11-c | Nov. 15, 1963, Part I, the special report on the 1964 candidates | 1923-1972 | merged Dec. 23 (357 added)
+cq-1963-11-d | Nov. 15, 1963, the week's issue | 1971-2019 | merging
 cq-1963-11-e | Nov. 22, 1963 | 2017-2065 | read, to merge
 cq-1963-11-f | Nov. 29, 1963 | 2063-2113 | reading (one reader)
 

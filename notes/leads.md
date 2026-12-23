@@ -3469,3 +3469,13 @@ Undated in the book, for another source:
 - Buckley's "Harold Stassen" line and Rowan's Reader's Digest attack on King (240) are entered by year: their days.
 - The Derby day Douglas-Home was bound for (169) would date the London talk.
 - Not read: the Economist's June 1967 issues (171, 185); Alsop's and Just's Post pieces; Novak on *Firing Line* (195); the newspaper columns and editorials Buchanan quotes; the Pageant and Reader's Digest pieces.
+
+## CQ Weekly Report, Nov. 15, 1963, Part I (cq-1963-11-c, Sonnet and Haiku readers, merged Dec. 23, 2026)
+
+- The day and occasion of Kennedy's February 1962 words on church schools (p. 1933): the Public Papers.
+- CQ's 1963 interview with Goldwater (pp. 1933, 1935): its issue and day.
+- The days of Rockefeller's 1963 words on nuclear materials for NATO, Romney's answer on the Mormon priesthood, Scranton's parochial-bus position (pp. 1937-39).
+- Whether the national committees met Dec. 7 and Dec. 11-14, 1963 (p. 1951).
+- The California Poll of mid-October 1963 itself (p. 1966).
+- Illinois's 1960 Republican primary figures: the Illinois Official Vote, p. 65.
+- `cal.1963-10-31.elections-1964` (about 260 words, several topics): divide it.

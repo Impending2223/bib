@@ -3006,15 +3006,16 @@ entries:
     when: June 7
     date: '1960-06-07'
     thread: elections-1960-primaries
-    c: 'Primaries in California and South Dakota. Republican: Nixon in California; unpledged delegates in South Dakota. Democratic: Brown in California; Humphrey in South Dakota.'
-    n: 'Cal. *Statement of Vote*, June 7, 1960, [pp. 4–6](https://archive.org/details/stateofcaliforn195262cali/page/n295); [S.D. *Official Vote by Counties, Primary Election, June 7, 1960*, p. 208](https://sdsos.gov/elections-voting/assets/historicalelectiondata/1960P.pdf). CQ Guide 6th (2010) 405. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). See [[cal.1960-03-08.elections-1960]]. Names: Humphrey, Nixon, Brown.'
+    c: 'Primaries in California and South Dakota. Republican: Nixon in California; unpledged delegates in South Dakota. Democratic: Brown in California; Humphrey in South Dakota.{1} CQ: California Brown 1,354,031, 67.7 percent, over McLain''s old-age pension slate 646,387, Nixon 1,517,652; South Dakota Humphrey slate 23,287, Nixon slate 45,512.{2}'
+    n: 'Cal. *Statement of Vote*, June 7, 1960, [pp. 4–6](https://archive.org/details/stateofcaliforn195262cali/page/n295); [S.D. *Official Vote by Counties, Primary Election, June 7, 1960*, p. 208](https://sdsos.gov/elections-voting/assets/historicalelectiondata/1960P.pdf). CQ Guide 6th (2010) 405. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). [[w.cq-weekly-report]], Nov. 15, 1963, 1958–59, 1966. See [[cal.1960-03-08.elections-1960]]. Names: Humphrey, Nixon, Brown, McLain.'
     src:
-      c: b39126b0
+      c: d0db5124
       rows:
-        - 'https://archive.org/details/stateofcaliforn195262cali/page/n295: all'
-        - 'https://sdsos.gov/elections-voting/assets/historicalelectiondata/1960P.pdf: all'
+        - 'https://archive.org/details/stateofcaliforn195262cali/page/n295: 1'
+        - 'https://sdsos.gov/elections-voting/assets/historicalelectiondata/1960P.pdf: 1'
         - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
-    tags: [primary:1960-06-07, name:brown-edmund-g, name:humphrey-hubert-h, name:nixon-richard-m, a:place:california, a:place:south-dakota]
+        - 'w.cq-weekly-report Nov. 15, 1963, 1958–59, 1966: 1, 2'
+    tags: [primary:1960-06-07, name:brown-edmund-g, name:humphrey-hubert-h, name:nixon-richard-m, a:place:california, a:place:south-dakota, name:george-h-mclain]
     time_range:
       - 1960-06-08T02:00Z
       - 1960-06-08T09:00Z
@@ -15892,13 +15893,14 @@ entries:
     date: 1960-06
     thread: goldwater
     also: [elections-1960, conservative-movement]
-    c: 'The month before the convention. Four hundred Americans for Goldwater clubs; the Goldwater Coordinating Committee; Youth for Goldwater, chapters on sixty-four campuses in thirty-two States. Shadegg''s clearinghouse at Yuma, Ariz.: the telegram and letter campaigns, the literature, bumper stickers, books and buttons; a mailing list from the letters.'
-    n: '[[w.goldberg-barry-goldwater]], 144. Names: Shadegg.'
+    c: 'The month before the convention. Four hundred Americans for Goldwater clubs; the Goldwater Coordinating Committee; Youth for Goldwater, chapters on sixty-four campuses in thirty-two States. Shadegg''s clearinghouse at Yuma, Ariz.: the telegram and letter campaigns, the literature, bumper stickers, books and buttons; a mailing list from the letters.{1} By *CQ Weekly*''s 1963 profile: Shadegg is married, with two sons and two daughters.{2}'
+    n: '[[w.goldberg-barry-goldwater]], 144; [[w.cq-weekly-report]], Nov. 15, 1963, 1949. Names: Shadegg.'
     src:
-      c: fde1c1b2
+      c: 743ebd71
       rows:
-        - 'w.goldberg-barry-goldwater 144: all'
-        - 'via w.goldberg-barry-goldwater 144 n.146: all'
+        - 'w.goldberg-barry-goldwater 144: 1'
+        - 'via w.goldberg-barry-goldwater 144 n.146: 1'
+        - 'w.cq-weekly-report Nov. 15, 1963, 1949: 2'
     tags: [name:shadegg-stephen, state:az, a:place:yuma]
   - id: cal.1960-06.elections-1960-12
     when: June

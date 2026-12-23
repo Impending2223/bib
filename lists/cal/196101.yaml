@@ -6987,8 +6987,13 @@ entries:
     when: Jan. 13
     date: '1961-01-13'
     thread: transition-and-staff
-    c: O'Brien begins interviewing candidates for his congressional relations staff, men with Capitol Hill experience and without it. By O'Brien's account.
-    n: '[[w.obrien-no-final-victories]], 101. Names: O''Brien.'
+    c: 'O''Brien begins interviewing candidates for his congressional relations staff, men with Capitol Hill experience and without it. By O''Brien''s account.{1} By *CQ Weekly*''s 1963 profile: O''Brien is married, with a son; Special Assistant for Congressional relations and personnel.{2}'
+    n: '[[w.obrien-no-final-victories]], 101; [[w.cq-weekly-report]], Nov. 15, 1963, 1942. Names: O''Brien.'
+    src:
+      c: 08ad7cb6
+      rows:
+        - 'w.obrien-no-final-victories 101: 1'
+        - 'w.cq-weekly-report Nov. 15, 1963, 1942: 2'
     tags: [name:obrien-lawrence-f]
   - id: cal.1961-01-13.vietnam-hanoi
     when: Jan. 13
@@ -9661,13 +9666,14 @@ entries:
     place: washington
     thread: defense
     c: The Senate Armed Services Committee hears John Connally on his nomination as Secretary of the Navy.{1}
-    n: '*Nomination of John B. Connally, Jr.: Hearing Before the S. Comm. on Armed Services*, 87th Cong. (1961) ([online](https://www.govinfo.gov/app/details/CHRG-87shrg64582)), 3. [[w.peirce-great-plains-states-of]], 290 (the hearing; Connally''s list of his duties for Richardson, quoted). Names: Connally.'
+    n: '*Nomination of John B. Connally, Jr.: Hearing Before the S. Comm. on Armed Services*, 87th Cong. (1961) ([online](https://www.govinfo.gov/app/details/CHRG-87shrg64582)), 3. [[w.peirce-great-plains-states-of]], 290 (the hearing; Connally''s list of his duties for Richardson, quoted); [[w.cq-weekly-report]], Nov. 15, 1963, 1941 (Connally Secretary of the Navy). Names: Connally.'
     src:
       c: 31eeb6ff
       rows:
         - 'https://www.govinfo.gov/app/details/CHRG-87shrg64582: 1'
         - 'w.peirce-great-plains-states-of 290: 1'
         - 'via w.peirce-great-plains-states-of 290 n.testifying-before: 1'
+        - 'w.cq-weekly-report Nov. 15, 1963, 1941: ?'
     tags: [name:connally-john]
     time_range:
       - 1961-01-18T14:00Z
@@ -25147,3 +25153,71 @@ entries:
     c: Moscow names a university for the murdered Lumumba, where future leaders of Africa and the Third World are welcomed.
     n: '[[w.buchanan-greatest-comeback]], 174. Check: the day. Names: Lumumba.'
     tags: [name:lumumba-patrice]
+  - id: cal.1961.labor
+    when: '1961'
+    date: '1961'
+    thread: labor
+    c: American Motors, under Romney, signs a three-year contract with the United Auto Workers holding the auto industry's first employee profit-sharing plan.
+    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1938. Names: Romney.'
+    tags: [name:romney-george-w]
+  - id: cal.1961.transition-and-staff-3
+    when: '1961'
+    date: '1961'
+    thread: transition-and-staff
+    c: 'Dutton, deputy chairman of Citizens for Kennedy–Johnson in 1960, is Special Assistant to the President, then Assistant Secretary of State for Congressional Relations.{1} By *CQ Weekly*''s 1963 profile: Dutton is married, with a son and two daughters; Assistant Secretary of State for Congressional Relations.{2}'
+    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1941. Names: Dutton.'
+    src:
+      c: 0dd47fa9
+      rows:
+        - 'w.cq-weekly-report Nov. 15, 1963, 1941: 1, 2'
+    tags: [name:dutton-frederick-g, ok:fields-place]
+  - id: cal.1961.states-and-cities
+    when: '1961'
+    date: '1961'
+    thread: states-and-cities
+    c: A California primary law amendment keeps the candidate's consent for pledged delegate slates and permits uninstructed slates too.
+    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1965.'
+    tags: [ok:fields-place]
+  - id: cal.1961.democratic-party
+    when: '1961'
+    date: '1961'
+    thread: democratic-party
+    c: 'Charles Roche becomes deputy chairman of the Democratic National Committee; Staebler becomes Michigan''s national committeeman.{1} By *CQ Weekly*''s 1963 profile: Roche is married, with seven children; chief liaison of the national committee with local Senate, governor and House campaigns.{2}'
+    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1943–44. Names: Roche, Staebler.'
+    src:
+      c: 67a18f88
+      rows:
+        - 'w.cq-weekly-report Nov. 15, 1963, 1943–44: 1, 2'
+    tags: [name:charles-d-roche, name:staebler-neil-o, ok:fields-place]
+  - id: cal.1961.republican-party-9
+    when: '1961'
+    date: '1961'
+    thread: republican-party
+    c: 'Mrs. Peterson becomes vice chairman of Michigan''s Republican State Central Committee; Warner executive director of the national committee; Hermann its director of political organization.{1} By *CQ Weekly*''s 1963 profile: Hermann is married, with two daughters.{2} By *CQ Weekly*''s 1963 profile: Mrs. Peterson is married, without children.{3} By *CQ Weekly*''s 1963 profile: Warner is married, with two daughters.{4}'
+    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1947–49. Names: Peterson, Warner, Hermann.'
+    src:
+      c: 4a13b447
+      rows:
+        - 'w.cq-weekly-report Nov. 15, 1963, 1947–49: 1, 2, 3, 4'
+    tags: [name:elly-peterson, name:warner-william-s, name:albert-b-hermann, ok:fields-place]
+  - id: cal.1961.defense-3
+    when: '1961'
+    date: '1961'
+    thread: defense
+    c: Symington's recommendations for military reorganization do not win the new Administration's approval.
+    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1944. Names: Symington.'
+    tags: [name:symington-william-s, ok:fields-place]
+  - id: cal.1961.democratic-party-4
+    when: '1961'
+    date: '1961'
+    thread: democratic-party
+    c: Bailey, Connecticut's Democratic chairman, becomes chairman of the Democratic National Committee.
+    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1940. Names: Bailey.'
+    tags: [name:john-m-bailey]
+  - id: cal.1961.republican-party-10
+    when: '1961'
+    date: '1961'
+    thread: republican-party
+    c: Miller becomes chairman of the Republican National Committee.
+    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1948. Names: Miller.'
+    tags: [name:miller-william-e]

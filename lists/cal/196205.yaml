@@ -914,12 +914,13 @@ entries:
     thread: governors
     also: [elections-1962, right-and-the-military]
     c: 'Texas primaries for governor.{1} Democratic: Connally over Don Yarborough, 431,498 to 317,986, 29.8 percent; Governor Daniel 248,524, 17.2 percent;{2} Attorney General Will Wilson 171,617, 11.9 percent; Marshall Formby 139,094, 9.6 percent; Walker 138,387, 9.6 percent;{3} Connally and Yarborough to a runoff.{4} Republican: Jack Cox over one other, 99,170 to 16,136, 86.0 percent.{5}'
-    n: '[Wikipedia, "1962 Texas gubernatorial election"](https://en.wikipedia.org/wiki/1962_Texas_gubernatorial_election), from the *Texas Almanac*; Check: the parties'' canvasses (Texas State Library and Archives). [[w.peirce-great-plains-states-of]], 292 (Connally ahead, short of half; Daniel, the governor, beaten; the runoff). To check: [[w.knaggs-two-party-texas]]; [[w.reston-lone-star]]; [[w.connally-in-historys-shadow]]; [[w.davidson-race-and-class-in]]; [[w.krochmal-blue-texas]]. Names: Connally, Don Yarborough, Daniel, Formby, Cox, Wilson, Walker.'
+    n: '[Wikipedia, "1962 Texas gubernatorial election"](https://en.wikipedia.org/wiki/1962_Texas_gubernatorial_election), from the *Texas Almanac*; Check: the parties'' canvasses (Texas State Library and Archives). [[w.peirce-great-plains-states-of]], 292 (Connally ahead, short of half; Daniel, the governor, beaten; the runoff); [[w.cq-weekly-report]], Nov. 15, 1963, 1954 (Yarborough''s primary). To check: [[w.knaggs-two-party-texas]]; [[w.reston-lone-star]]; [[w.connally-in-historys-shadow]]; [[w.davidson-race-and-class-in]]; [[w.krochmal-blue-texas]]. Names: Connally, Don Yarborough, Daniel, Formby, Cox, Wilson, Walker.'
     src:
       c: 866d5302
       rows:
         - 'https://en.wikipedia.org/wiki/1962_Texas_gubernatorial_election: 1, 2, 3, 4, 5'
         - 'w.peirce-great-plains-states-of 292: 2, 4'
+        - 'w.cq-weekly-report Nov. 15, 1963, 1954: ?'
     tags: [name:connally-john, name:walker-edwin-a, state:tx, name:yarborough-don, name:daniel-price, name:wilson-will-r, name:formby-marshall, name:cox-jack, a:place:texas]
     aliases: [cal.1962-05-05.governors-tx]
     time_range:
@@ -3111,9 +3112,19 @@ entries:
     place: pennsylvania
     thread: governors
     also: [elections-1962]
-    c: 'Pennsylvania primaries for governor. Republican: Scranton, U.S. Representative from the 10th District, over Collins McSparran, of the State Grange, 743,785 to 209,041, 78.1 percent. Democratic: Dilworth over token opposition, 650,692 to 239,994, 73.1 percent.'
-    n: '*Pennsylvania Manual*, vol. 96 (1963–64) ([Internet Archive](https://archive.org/details/pennsylvaniamanu0096will), borrow); figures here from [Wikipedia, "1962 Pennsylvania gubernatorial election"](https://en.wikipedia.org/wiki/1962_Pennsylvania_gubernatorial_election) (Scranton 743,785, McSparran 209,041; Dilworth 650,692 of 890,686); check against the Manual. To check: [[w.wolf-william-warren-scranton]]; [[w.beers-pennsylvania-politics-today-and]]. Names: Scranton, Dilworth, McSparran.'
-    tags: [state:pa, name:scranton-william-w, name:dilworth-richardson, name:mcsparran-collins, a:place:pennsylvania]
+    c: 'Pennsylvania primaries for governor.{2} Republican: Scranton, U.S. Representative from the 10th District, over Collins McSparran, of the State Grange, 743,785 to 209,041, 78.1 percent.{3} Democratic: Dilworth over token opposition, 650,692 to 239,994, 73.1 percent.{4} He ran "drafted" at the urging of Senator Hugh Scott and others.{5}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '*Pennsylvania Manual*, vol. 96 (1963–64) ([Internet Archive](https://archive.org/details/pennsylvaniamanu0096will), borrow); figures here from [Wikipedia, "1962 Pennsylvania gubernatorial election"](https://en.wikipedia.org/wiki/1962_Pennsylvania_gubernatorial_election) (Scranton 743,785, McSparran 209,041; Dilworth 650,692 of 890,686); check against the Manual. [[w.cq-weekly-report]], Nov. 15, 1963, 1939. To check: [[w.wolf-william-warren-scranton]]; [[w.beers-pennsylvania-politics-today-and]]. Names: Scranton, Dilworth, McSparran, Scott.'
+    src:
+      c: 57c5116f
+      rows:
+        - 'https://archive.org/details/pennsylvaniamanu0096will: 2, 3, 4'
+        - 'https://en.wikipedia.org/wiki/1962_Pennsylvania_gubernatorial_election: 2, 3, 4'
+        - 'w.cq-weekly-report Nov. 15, 1963, 1939: 3, 5'
+    tags: [state:pa, name:scranton-william-w, name:dilworth-richardson, name:mcsparran-collins, a:place:pennsylvania, name:scott-hugh-d-jr]
     time_range:
       - 1962-05-16T01:00Z
       - 1962-05-16T07:00Z
