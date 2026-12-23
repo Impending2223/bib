@@ -6,7 +6,7 @@ Kept by the fifth reading session (branch `claude/readings-5-from-2026-12-22`). 
 
 run | work | printed pages | offset | status
 --- | --- | --- | --- | ---
-b18-ambrose-1 | `w.ambrose-nixon`, vol. 1 | 535-674 (1960-62) | 20 | reading
+b18-ambrose-1 | `w.ambrose-nixon-1987` | 535-674 (1960-62) | 20 | reading
 b18-buchanan-1 | `w.buchanan-greatest-comeback` | 1-161 | 12, 20, 28 by place | reading
 b18-buchanan-2 | same | 162-288 | |
 b18-buchanan-3 | same | 289-end, with the postscript and appendix | |
