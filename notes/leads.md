@@ -3778,3 +3778,17 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - Feb. 17, 3: a garbled fragment on melanin and cancer cells is run into the item on the U.S. Embassy at Havana and the *New York Times*; no date or source can be read from it: the Feb. 17 printed issue.
 - Feb. 16, 4: the British scientist Margerison's article on China's atomic program (`cal.1960-02-13.china-nuclear-2`): the London paper of about Feb. 13.
 - Feb. 17, 1: Nehru's letter of Feb. 5 and the note of Feb. 12 (`cal.1960-02-05.china-leadership`): the Indian White Paper.
+
+## FRUS 1961-63, May 27-31, 1961 (`notes/frus-reading/1961-05-9.tsv`; frus-1961-05-9, merged Dec. 23, 2026)
+
+### National
+- OSD memorandum for the record (XXII, doc. 327): its subject, the page not declassified; WNRC, RG 330, FRC 71 A 6489. cal.1961-05-29.japan.
+
+### Foreign
+- Department telegrams 3127 and 3145 to Rome on tripartite talks (XXI, doc. 273 n.4: "Neither found"): the line to Rome is not told apart. cal.1961-05-29.ethiopia.
+- One paragraph of the Kennedy-de Gaulle talk (XXIV, doc. 103; 5 1/2 lines) not declassified. cal.1961-05-31.laos-2.
+- The Discussion section of SNIE 42-2-61 (XXII, doc. 224), printed in the Supplement: not read. cal.1961-05-31.korea-leadership-3.
+- The tabs not attached to XIII, doc. 229, among them the JCS view on submarine propulsion and Fulbright's letter. cal.1961-05-29.france.
+- No source read dates: Kennedy's confirmation to the British of Eisenhower's assurance on consultation before nuclear use; de Gaulle's press conference on the U.N. and War College speech on NATO and the army (a press or French source would). cal.1961-05-29.france.
+- No source read dates the earlier U.S. offer of tripartite military talks (XIII, doc. 228). cal.1961-05-27.france-2.
+- No source read dates the Benelux arrangement limiting Japanese textile exports or the informal circulation of the U.S. textile paper (VII-IX supp., doc. 442). cal.1961-05-29.trade-2.
