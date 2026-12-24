@@ -38,7 +38,7 @@ Made by going through each document and its notes page by page for dated units. 
 
 ## Leads
 
-- No. 204 (pp. 576-577, Delfra, Dec. 20) gives the hour of the association convention's initialling (12:30 p.m.) and Couve's initials; its reader should join it to cal.1962-12-20.european-community.
+- No. 204 (pp. 576-577, Delfra, Dec. 20) gives the hour of the association convention's initialling (12:30 p.m.) and Couve's initials; its reader should join it to cal.1962-12-20.european-community-3.
 - cal.1962-12-22.congo spells the general "Louis Truman"; DDF no. 203 has "Lewis".
 - DDF 581 n.4 gives Selwyn Lloyd as Chancellor in December 1962; Maudling held the office.
 - DDF 549: Macmillan is minuted as saying Eisenhower had the McMahon Act passed (the Act is of 1946).

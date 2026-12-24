@@ -7467,3 +7467,19 @@ Each awaits a source that gives its time; the book gives none.
 - DDF 1962, II, 535-49 and 549-53: the French record of Rambouillet and the Home-Couve talk ([[cal.1962-12-16.britain]]).
 - Adenauer, Briefe 1961-1963, 208-16: the letters to Kennedy (Dec. 24) and to Schroeder (Dec. 31) in full ([[cal.1962-12-24.west-germany-2]], [[cal.1962-12-31.west-germany]]).
 - AAPD 1963, I, no. 12: Schroeder's Chequers talk of Jan. 8, 1963 ([[cal.1963-01-08.britain]]).
+
+## DDF 1962, II, nos. 198-208 in part (ddf-1962-2-r09, merged Dec. 24, 2026; notes/book-checks/ddf-1962-2-r09-sonnet.md)
+
+- No. 204 (II, 576-77, Delfra, Dec. 20) gives the hour of the association convention's initialling (12:30 p.m.) and Couve's initials: for [[cal.1962-12-20.european-community-3]].
+- II, 581 n.4 gives Selwyn Lloyd as Chancellor in December 1962; Maudling held the office.
+- II, 549: Macmillan is minuted as saying Eisenhower had the McMahon Act passed (the Act is of 1946).
+- New Delhi telegram 1870 (cited for British and American moves on Kashmir) is a wrong reference by the editors: look in the French New Delhi series of early December 1962.
+
+## DDF 1962, II, nos. 212-214, 217-218 (ddf-1962-2-r10, merged Dec. 24, 2026; notes/book-checks/ddf-1962-2-r10-sonnet.md)
+
+- `cal.1962-12-29.europe-and-the-alliance-4`: General Taylor's book, which Kennedy cites (II, 606), is given no date or title by the source.
+- `cal.1962-12-28.france`: Gallois's article in *Candide* and *Le Monde*, Dec. 28, 1962, p. 3 (the day of the article; which points are whose).
+- `cal.1962-12-26.congo`: Mathu's step of Dec. 26, reported in Elisabethville telegrams the volume does not print (II, 592-93).
+- `cal.1961-12-26.france`: the *Journal officiel* for law no. 61-1439 (the calendar has Dec. 26, the editors Dec. 25).
+- `cal.1962-12-27.congo-2`: which Rhodesia the road of Vanderstraet's assassination was in.
+- `cal.1962-12-22.congo-3`, `cal.1962-12-26.congo`: whether the American Sherry is George L. Sherry of the UN Secretariat (the page gives the surname and citizenship only).
