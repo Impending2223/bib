@@ -94,7 +94,8 @@ def title(key):
         lo, hi = (datetime.date.fromisoformat(x) for x in key.split("."))
     except ValueError:
         return key, key.isdigit()
-    lab = threads.label(lo, hi)
+    third = loose.third_of(lo, hi)      # a page of a third of a month: "Jan. 11–20, 1960" (calsplit.py, STYLE 17)
+    lab = f"{contents.MONTHS[lo.month - 1]} {lo.day}–{hi.day}, {lo.year}" if third else threads.label(lo, hi)
     return lab, lab.replace("–", "").isdigit()
 
 

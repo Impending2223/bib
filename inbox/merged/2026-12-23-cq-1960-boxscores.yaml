@@ -1,0 +1,341 @@
+patch: cq-1960-boxscores
+by: cq-1960-boxscores (Sonnet reader; w.cq-weekly-report, the box scores of July 8 to Sept. 16, 1960), Dec. 23, 2026
+ops:
+  - add:
+      entry:
+        id: cal.1960-07-08.congress-4
+        when: July 8
+        date: '1960-07-08'
+        thread: congress
+        c: 'CQ''s Boxscore as of July 8: Senate 65 Democrats, 35 Republicans, no vacancy; House 281 Democrats, 152 Republicans, 4 vacancies. Of 25 major bills, six are public law, one vetoed and one, rivers and harbors, at the President. Since July 1: rivers and harbors out of conference to the President; the sugar extension through the Senate and law July 6; the pay raise law July 1 over the veto; regulatory agency rules reported in the House.'
+        n: '[[w.cq-weekly-report]], July 8, 1960, ii.'
+        tags: [ok:fields-place, boxscore:1960-07-08]
+  - add:
+      entry:
+        id: cal.1960-09-02.congress-9
+        when: Sept. 2
+        date: '1960-09-02'
+        thread: congress
+        c: 'CQ''s Boxscore at the end of the session, as of Sept. 2: Senate 66 Democrats, 34 Republicans, no vacancy; House 280 Democrats, 152 Republicans, 5 vacancies. Of 27 major bills, seven are public law, one vetoed, three at the President and the minimum wage in conference. Since July 29: Social Security, mutual security funds and the minimum wage through the Senate; stop-gap housing and the Dominican sugar bill added; Senate hearings completed on regulatory agency rules and foreign investments.'
+        n: '[[w.cq-weekly-report]], Sept. 2, 1960, ii.'
+        tags: [ok:fields-place, boxscore:1960-09-02]
+  - edit:
+      id: cal.1960-07-15.congress
+      base: 'e56b394f'
+      kind: correct
+      settles: ['CQ''s Boxscore.']
+      set:
+        c: 'CQ''s Boxscore as of July 15: Senate 65 Democrats, 35 Republicans, no vacancy; House 281 Democrats, 152 Republicans, 4 vacancies. Of 25 major bills, six are public law, one more signed and one vetoed. Since July 8: rivers and harbors signed July 14.'
+        n: '[[w.cq-weekly-report]], July 15, 1960, ii. Check: the place.'
+  - tag: {id: cal.1960-07-15.congress, add: [boxscore:1960-07-15]}
+  - edit:
+      id: cal.1960-07-22.congress
+      base: '5489dd6a'
+      kind: expand
+      set:
+        c: 'CQ''s Boxscore as of July 22: Senate 65 Democrats, 35 Republicans, no vacancy; House 281 Democrats, 152 Republicans, 4 vacancies. Of 25 major bills, seven are public law and one vetoed. Since July 15: rivers and harbors numbered Public Law 86-645; new dates for the House report on school aid (Mar. 25) and for the Senate''s passage of the disclaimer bill (June 16), civil rights report (Mar. 29), development association passage (June 29) and mutual security report (Apr. 22); S. 1967 dropped from the minimum wage.'
+        n: '[[w.cq-weekly-report]], July 22, 1960, ii.'
+  - tag: {id: cal.1960-07-22.congress, add: [boxscore:1960-07-22, ok:fields-place]}
+  - edit:
+      id: cal.1960-07-29.congress
+      base: 'da62a520'
+      kind: correct
+      settles: ['Check: the day.']
+      set:
+        when: 'July 29'
+        c: 'CQ''s Boxscore as of July 29: Senate 65 Democrats, 35 Republicans, no vacancy; House 281 Democrats, 152 Republicans, 4 vacancies. Of 25 major bills, seven are public law and one vetoed. No change since July 22.'
+        n: '[[w.cq-weekly-report]], July 29, 1960, ii.'
+  - tag: {id: cal.1960-07-29.congress, add: [boxscore:1960-07-29, ok:fields-place]}
+  - edit:
+      id: cal.1960-09-16.congress
+      base: '877ecef7'
+      kind: expand
+      set:
+        c: 'CQ''s Boxscore as of adjournment, Sept. 1, party lineups as of Sept. 16: Senate 65 Democrats, 34 Republicans, 1 vacancy; House 280 Democrats, 151 Republicans, 6 vacancies. Of 27 major bills, ten are public law, one vetoed, the minimum wage left in conference. Since Sept. 2: Social Security, mutual security funds and stop-gap housing law; House hearings on the disclaimer affidavit completed; the Senate''s passage of the Dominican sugar bill dated Sept. 1.'
+        n: '[[w.cq-weekly-report]], Sept. 16, 1960, ii.'
+  - tag: {id: cal.1960-09-16.congress, add: [boxscore:1960-09-16, ok:fields-place]}
+  - edit:
+      id: cal.1960-03-28.school-aid
+      base: '74804962'
+      kind: correct
+      settles: ['Check: CQ''s Boxscore (July 29, 1960, ii) gives Mar. 25']
+      set:
+        n: '[Daily Digest, D150](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=148) (H. Rept. 1426, filed Mar. 25; the record dates the report). [[w.cq-weekly-report]], July 1, 1960, ii (Mar. 28); [[w.cq-weekly-report]], July 8, 1960, ii (Mar. 28); [[w.cq-weekly-report]], July 15, 1960, ii (Mar. 28); [[w.cq-weekly-report]], July 22, 1960, ii; [[w.cq-weekly-report]], July 29, 1960, ii; [[w.cq-weekly-report]], Sept. 2, 1960, ii; [[w.cq-weekly-report]], Sept. 16, 1960, ii.'
+        when: 'Mar. 25'
+        date: '1960-03-25'
+        src:
+          c: 04bd78d1
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=148: all'
+            - 'w.cq-weekly-report July 22, 1960, ii: all'
+            - 'w.cq-weekly-report July 29, 1960, ii: all'
+            - 'w.cq-weekly-report Sept. 2, 1960, ii: all'
+            - 'w.cq-weekly-report Sept. 16, 1960, ii: all'
+  - edit:
+      id: cal.1960-03-30.voting-rights
+      base: '3745f032'
+      kind: correct
+      settles: ['Check: CQ''s Boxscore (July 29, 1960, ii) gives Mar. 29']
+      set:
+        n: '[Daily Digest, D157](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=155) (S. Rept. 1205, reported Mar. 29 under the Senate''s leave; the record dates the report). [[w.cq-weekly-report]], July 1, 1960, ii (Mar. 30); [[w.cq-weekly-report]], July 8, 1960, ii (Mar. 30); [[w.cq-weekly-report]], July 15, 1960, ii (Mar. 30); [[w.cq-weekly-report]], July 22, 1960, ii; [[w.cq-weekly-report]], July 29, 1960, ii; [[w.cq-weekly-report]], Sept. 2, 1960, ii; [[w.cq-weekly-report]], Sept. 16, 1960, ii.'
+        when: 'Mar. 29'
+        date: '1960-03-29'
+        src:
+          c: 00d15de5
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=155: all'
+            - 'w.cq-weekly-report July 22, 1960, ii: all'
+            - 'w.cq-weekly-report July 29, 1960, ii: all'
+            - 'w.cq-weekly-report Sept. 2, 1960, ii: all'
+            - 'w.cq-weekly-report Sept. 16, 1960, ii: all'
+  - edit:
+      id: cal.1960-04-25.foreign-aid
+      base: '41b046ea'
+      kind: correct
+      settles: ['Check: CQ''s Boxscore (July 29, 1960, ii) gives Apr. 22']
+      set:
+        n: '[Daily Digest, D209](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=207) (S. Rept. 1286, reported Apr. 22 under prior authorization); [Daily Digest, D498](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=496) (H.R. 11510, reported to the Senate Apr. 22; the record dates the report). [[w.cq-weekly-report]], July 1, 1960, ii (Apr. 25); [[w.cq-weekly-report]], July 8, 1960, ii (Apr. 25); [[w.cq-weekly-report]], July 15, 1960, ii (Apr. 25); [[w.cq-weekly-report]], July 22, 1960, ii; [[w.cq-weekly-report]], July 29, 1960, ii; [[w.cq-weekly-report]], Sept. 2, 1960, ii; [[w.cq-weekly-report]], Sept. 16, 1960, ii.'
+        when: 'Apr. 22'
+        date: '1960-04-22'
+        src:
+          c: 62a3a2e0
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=496: all'
+            - 'w.cq-weekly-report July 22, 1960, ii: all'
+            - 'w.cq-weekly-report July 29, 1960, ii: all'
+            - 'w.cq-weekly-report Sept. 2, 1960, ii: all'
+            - 'w.cq-weekly-report Sept. 16, 1960, ii: all'
+  - edit:
+      id: cal.1960-06-15.school-aid
+      base: '9a10f0c0'
+      kind: correct
+      settles: ['Check: CQ''s Boxscore (July 29, 1960, ii) gives June 16', 'Check: CQ''s Boxscore of Sept. 2, 1960 (1504)']
+      set:
+        n: '[Daily Digest, D354](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=352) (passed June 15); [Daily Digest, D359](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=357) (June 16, the motion to reconsider tabled). [[w.cq-weekly-report]], July 1, 1960, ii; [[w.cq-weekly-report]], July 8, 1960, ii; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], July 22, 1960, ii (June 16); [[w.cq-weekly-report]], July 29, 1960, ii (June 16); [[w.cq-weekly-report]], Sept. 2, 1960, ii (June 16); [[w.cq-weekly-report]], Sept. 16, 1960, ii (June 16).'
+        src:
+          c: a002c4ec
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=352: 1'
+            - 'w.cq-weekly-report July 1, 1960, ii: 1'
+            - 'w.cq-weekly-report July 8, 1960, ii: 1'
+            - 'w.cq-weekly-report July 15, 1960, ii: 1'
+  - cite: {id: cal.1960-01-25.congress, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-01-25.congress, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-01-25.congress, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-01-25.congress, item: '[[w.cq-weekly-report]], Sept. 16, 1960, ii'}
+  - cite: {id: cal.1960-02-04.school-aid, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-02-04.school-aid, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-02-04.school-aid, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-02-04.school-aid, item: '[[w.cq-weekly-report]], Sept. 2, 1960, ii'}
+  - cite: {id: cal.1960-02-04.school-aid, item: '[[w.cq-weekly-report]], Sept. 16, 1960, ii'}
+  - cite: {id: cal.1960-02-19.foreign-aid, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-02-19.foreign-aid, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-02-19.foreign-aid, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-02-29.economy-6, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-02-29.economy-6, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-02-29.economy-6, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-03-15.cities-and-housing, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-03-15.cities-and-housing, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-03-15.cities-and-housing, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-03-24.voting-rights, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-03-24.voting-rights, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-03-24.voting-rights, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-03-24.voting-rights, item: '[[w.cq-weekly-report]], Sept. 2, 1960, ii'}
+  - cite: {id: cal.1960-03-24.voting-rights, item: '[[w.cq-weekly-report]], Sept. 16, 1960, ii'}
+  - cite: {id: cal.1960-04-07.foreign-aid-2, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-04-07.foreign-aid-2, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-04-07.foreign-aid-2, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-04-07.foreign-aid-2, item: '[[w.cq-weekly-report]], Sept. 2, 1960, ii'}
+  - cite: {id: cal.1960-04-08.voting-rights, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-04-08.voting-rights, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-04-08.voting-rights, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-04-08.voting-rights, item: '[[w.cq-weekly-report]], Sept. 16, 1960, ii'}
+  - cite: {id: cal.1960-04-21.foreign-aid, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-04-21.foreign-aid, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-04-21.foreign-aid, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-04-27.labor, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-04-27.labor, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-04-27.labor, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-04-27.labor, item: '[[w.cq-weekly-report]], Sept. 2, 1960, ii'}
+  - cite: {id: cal.1960-04-28.cities-and-housing, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-04-28.cities-and-housing, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-04-28.cities-and-housing, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-05-02.farm, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-05-02.farm, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-05-02.farm, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-05-02.foreign-aid-5, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-05-02.foreign-aid-5, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-05-02.foreign-aid-5, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-05-04.jobs-and-wages, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-05-04.jobs-and-wages, item: '[[w.cq-weekly-report]], July 15, 1960, ii'}
+  - cite: {id: cal.1960-05-04.jobs-and-wages, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-05-04.jobs-and-wages, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-05-04.jobs-and-wages, item: '[[w.cq-weekly-report]], Sept. 2, 1960, ii'}
+  - cite: {id: cal.1960-05-06.voting-rights, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-05-06.voting-rights, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-05-06.voting-rights, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-05-06.voting-rights, item: '[[w.cq-weekly-report]], Sept. 16, 1960, ii'}
+  - cite: {id: cal.1960-05-12.school-aid, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-05-12.school-aid, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-05-12.school-aid, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-05-13.foreign-aid, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-05-13.foreign-aid, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-05-13.foreign-aid, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-05-13.foreign-aid, item: '[[w.cq-weekly-report]], Sept. 2, 1960, ii'}
+  - cite: {id: cal.1960-05-13.jobs-and-wages, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-05-13.jobs-and-wages, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-05-13.jobs-and-wages, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-05-13.jobs-and-wages, item: '[[w.cq-weekly-report]], Sept. 16, 1960, ii'}
+  - cite: {id: cal.1960-05-14.foreign-aid, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-05-14.foreign-aid, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-05-14.foreign-aid, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-05-14.foreign-aid, item: '[[w.cq-weekly-report]], Sept. 16, 1960, ii'}
+  - cite: {id: cal.1960-05-18.foreign-aid, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-05-18.foreign-aid, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-05-18.foreign-aid, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-05-20.farm, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-05-20.farm, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-05-20.farm, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-05-23.jobs-and-wages, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-05-23.jobs-and-wages, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-05-23.jobs-and-wages, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-05-26.school-aid, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-05-26.school-aid, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-05-26.school-aid, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-05-26.school-aid, item: '[[w.cq-weekly-report]], Sept. 16, 1960, ii'}
+  - cite: {id: cal.1960-05-31.economy, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-05-31.economy, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-05-31.economy, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-06-02.foreign-aid-6, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-06-06.conservation, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-06-06.conservation, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-06-06.conservation, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-06-06.cuba-3, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-06-06.cuba-3, item: '[[w.cq-weekly-report]], July 15, 1960, ii'}
+  - cite: {id: cal.1960-06-06.cuba-3, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-06-06.cuba-3, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-06-06.cuba-3, item: '[[w.cq-weekly-report]], Sept. 2, 1960, ii'}
+  - cite: {id: cal.1960-06-08.economy-debt-limit, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-06-08.economy-debt-limit, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-06-08.economy-debt-limit, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-06-08.economy-debt-limit, item: '[[w.cq-weekly-report]], Sept. 2, 1960, ii'}
+  - cite: {id: cal.1960-06-08.economy-debt-limit, item: '[[w.cq-weekly-report]], Sept. 16, 1960, ii'}
+  - cite: {id: cal.1960-06-08.foreign-aid, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-06-08.foreign-aid, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-06-08.foreign-aid, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-06-08.foreign-aid, item: '[[w.cq-weekly-report]], Sept. 2, 1960, ii'}
+  - cite: {id: cal.1960-06-09.farm, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-06-09.farm, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-06-09.farm, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-06-09.farm, item: '[[w.cq-weekly-report]], Sept. 2, 1960, ii'}
+  - cite: {id: cal.1960-06-13.foreign-aid-2, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-06-13.foreign-aid-2, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-06-13.foreign-aid-2, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-06-13.foreign-aid-2, item: '[[w.cq-weekly-report]], Sept. 16, 1960, ii'}
+  - cite: {id: cal.1960-06-13.medicare, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-06-13.medicare, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-06-13.medicare, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-06-14.cities-and-housing, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-06-14.cities-and-housing, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-06-14.cities-and-housing, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-06-15.jobs-and-wages, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-06-15.jobs-and-wages, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-06-15.jobs-and-wages, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-06-16.cities-and-housing, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-06-16.cities-and-housing, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-06-16.cities-and-housing, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-06-16.cities-and-housing, item: '[[w.cq-weekly-report]], Sept. 2, 1960, ii'}
+  - cite: {id: cal.1960-06-16.economy, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-06-16.economy, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-06-16.economy, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-06-17.conservation, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-06-17.conservation, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-06-17.conservation, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-06-17.foreign-aid, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-06-17.foreign-aid, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-06-17.foreign-aid, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-06-17.foreign-aid, item: '[[w.cq-weekly-report]], Sept. 16, 1960, ii'}
+  - cite: {id: cal.1960-06-17.jobs-and-wages, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-06-17.jobs-and-wages, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-06-17.jobs-and-wages, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-06-20.cities-and-housing, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-06-20.cities-and-housing, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-06-20.cities-and-housing, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-06-20.cities-and-housing, item: '[[w.cq-weekly-report]], Sept. 2, 1960, ii'}
+  - cite: {id: cal.1960-06-20.economy-debt-limit, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-06-20.economy-debt-limit, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-06-20.economy-debt-limit, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-06-20.economy-debt-limit, item: '[[w.cq-weekly-report]], Sept. 2, 1960, ii'}
+  - cite: {id: cal.1960-06-20.economy-debt-limit, item: '[[w.cq-weekly-report]], Sept. 16, 1960, ii'}
+  - cite: {id: cal.1960-06-22.jobs-and-wages, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-06-22.jobs-and-wages, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-06-22.jobs-and-wages, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-06-23.farm, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-06-23.farm, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-06-23.farm, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-06-23.farm, item: '[[w.cq-weekly-report]], Sept. 2, 1960, ii'}
+  - cite: {id: cal.1960-06-23.medicare, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-06-23.medicare, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-06-23.medicare, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-06-23.medicare, item: '[[w.cq-weekly-report]], Sept. 2, 1960, ii'}
+  - cite: {id: cal.1960-06-23.medicare, item: '[[w.cq-weekly-report]], Sept. 16, 1960, ii'}
+  - cite: {id: cal.1960-06-27.jobs-and-wages, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-06-27.jobs-and-wages, item: '[[w.cq-weekly-report]], July 15, 1960, ii'}
+  - cite: {id: cal.1960-06-27.jobs-and-wages, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-06-27.jobs-and-wages, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-06-29.foreign-aid, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-06-29.foreign-aid, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-06-29.foreign-aid, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-06-30.cuba-7, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-06-30.cuba-7, item: '[[w.cq-weekly-report]], July 15, 1960, ii'}
+  - cite: {id: cal.1960-06-30.cuba-7, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-06-30.cuba-7, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-06-30.economy, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-06-30.economy, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-06-30.economy, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-06-30.economy, item: '[[w.cq-weekly-report]], Sept. 16, 1960, ii'}
+  - cite: {id: cal.1960-06-30.foreign-aid, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-06-30.foreign-aid, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-06-30.foreign-aid, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-06-30.foreign-aid, item: '[[w.cq-weekly-report]], Sept. 16, 1960, ii'}
+  - cite: {id: cal.1960-06-30.jobs-and-wages, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-06-30.jobs-and-wages, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-06-30.jobs-and-wages, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-06-30.jobs-and-wages, item: '[[w.cq-weekly-report]], Sept. 2, 1960, ii'}
+  - cite: {id: cal.1960-06-30.jobs-and-wages, item: '[[w.cq-weekly-report]], Sept. 16, 1960, ii'}
+  - cite: {id: cal.1960-06-30.jobs-and-wages-2, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-06-30.jobs-and-wages-2, item: '[[w.cq-weekly-report]], July 15, 1960, ii'}
+  - cite: {id: cal.1960-06-30.jobs-and-wages-2, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-07-01.congress-10, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-07-01.congress-10, item: '[[w.cq-weekly-report]], July 15, 1960, ii'}
+  - cite: {id: cal.1960-07-01.congress-10, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-07-01.congress-10, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-07-02.cuba, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-07-02.cuba, item: '[[w.cq-weekly-report]], July 15, 1960, ii'}
+  - cite: {id: cal.1960-07-02.cuba, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-07-02.cuba, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-07-03.cuba, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-07-03.cuba, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-07-03.cuba, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-07-03.cuba, item: '[[w.cq-weekly-report]], Sept. 2, 1960, ii'}
+  - cite: {id: cal.1960-07-03.cuba, item: '[[w.cq-weekly-report]], Sept. 16, 1960, ii'}
+  - cite: {id: cal.1960-07-06.cuba-2, item: '[[w.cq-weekly-report]], July 8, 1960, ii'}
+  - cite: {id: cal.1960-07-06.cuba-2, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-07-06.cuba-2, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-07-06.cuba-2, item: '[[w.cq-weekly-report]], Sept. 2, 1960, ii'}
+  - cite: {id: cal.1960-07-06.cuba-2, item: '[[w.cq-weekly-report]], Sept. 16, 1960, ii'}
+  - cite: {id: cal.1960-07-14.conservation, item: '[[w.cq-weekly-report]], July 22, 1960, ii'}
+  - cite: {id: cal.1960-07-14.conservation, item: '[[w.cq-weekly-report]], July 29, 1960, ii'}
+  - cite: {id: cal.1960-08-18.jobs-and-wages, item: '[[w.cq-weekly-report]], Sept. 2, 1960, ii'}
+  - cite: {id: cal.1960-08-18.jobs-and-wages, item: '[[w.cq-weekly-report]], Sept. 16, 1960, ii'}
+  - cite: {id: cal.1960-08-19.foreign-aid, item: '[[w.cq-weekly-report]], Sept. 2, 1960, ii'}
+  - cite: {id: cal.1960-08-19.foreign-aid, item: '[[w.cq-weekly-report]], Sept. 16, 1960, ii'}
+  - cite: {id: cal.1960-08-24.foreign-aid, item: '[[w.cq-weekly-report]], Sept. 2, 1960, ii'}
+  - cite: {id: cal.1960-08-24.foreign-aid, item: '[[w.cq-weekly-report]], Sept. 16, 1960, ii'}
+  - cite: {id: cal.1960-08-29.latin-america-dominican-republic, item: '[[w.cq-weekly-report]], Sept. 2, 1960, ii'}
+  - cite: {id: cal.1960-08-30.latin-america-dominican-republic-2, item: '[[w.cq-weekly-report]], Sept. 2, 1960, ii'}
+  - cite: {id: cal.1960-08-31.cities-and-housing, item: '[[w.cq-weekly-report]], Sept. 2, 1960, ii'}
+  - cite: {id: cal.1960-08-31.cities-and-housing, item: '[[w.cq-weekly-report]], Sept. 16, 1960, ii'}
+  - cite: {id: cal.1960-08-31.latin-america-dominican-republic, item: '[[w.cq-weekly-report]], Sept. 2, 1960, ii'}
+  - cite: {id: cal.1960-09-01.latin-america-dominican-republic-4, item: '[[w.cq-weekly-report]], Sept. 2, 1960, ii (Aug. 31)'}
+  - cite: {id: cal.1960-09-02.foreign-aid, item: '[[w.cq-weekly-report]], Sept. 16, 1960, ii'}

@@ -1,0 +1,98 @@
+patch: 2026-12-23-ddf-1962-1-r02-merge
+by: ddf-1962-1-r02 merger, 2026-12-23
+ops:
+- edit:
+    id: cal.1961-09-01.africa-algeria-morocco-2
+    base: 3210ae4c
+    kind: expand
+    set:
+      c: 'Belgrade, the conference of nonaligned states: an Algerian Provisional Government delegation under Ben Khedda sits, and Yugoslavia, Afghanistan, Cambodia and Ghana announce their recognition of it; Yugoslavia''s, de jure, announced by Tito, on Sept. 5, after its de facto recognition of June 1959; Cambodia''s de jure too.'
+- edit:
+    id: cal.1962-01-09.berlin-and-vienna
+    base: 2f8c7c17
+    kind: expand
+    set:
+      c: The text of the Soviet memorandum of Dec. 27 is published, the Federal government, which did not wish it, obliged to after Ambassador Smirnov had disclosed passages to the press.
+      n: '[[w.ddf-1962]], I, no. 24, 52 n.2; [[w.ddf-1962]], I, no. 55, 158 and 158 n.1 (Adenauer''s account). Check: by whom and where. Check: the second reader has Bonn publish the text; the volume''s note ([[w.ddf-1962]], I, no. 24, 52 n.2) says only that it was published Jan. 9.'
+- edit:
+    id: cal.1961-12-13.testing
+    base: 9085ed69
+    kind: expand
+    set:
+      c: Stevenson and Zorin jointly present the First Committee a resolution creating an Eighteen-Nation disarmament committee of Western, communist and non-aligned states; the committee adopts it unanimously. It is to report an agreement on general and complete disarmament under effective international control once reached, and progress by June 1, 1962 at the latest.
+      n: '[[w.ddf-1962]], I, no. 27, 63 n.3; [[w.ddf-1962]], I, no. 54, 154 n.2. Check: the day of the committee''s vote. Names: Stevenson, Zorin.'
+- add-words:
+    id: cal.1961-12-27.berlin-and-vienna-4
+    after: the wall is a frontier and stays.
+    words: ' The Soviets do not oppose active economic, political and cultural ties between the Federal Republic and West Berlin.'
+    item: '[[w.ddf-1962]], I, no. 55, 158 n.1'
+- cite:
+    id: cal.1961-12-27.berlin-and-vienna
+    item: '[[w.ddf-1962]], I, no. 55, 158 n.1'
+- tag:
+    id: cal.1961-12-27.berlin-and-vienna
+    add: []
+    remove:
+    - name:de-gaulle-charles
+- names:
+    id: cal.1962-01-09.berlin-and-vienna
+    add:
+    - Smirnov
+    tags:
+    - name:smirnov-andrei-a
+- check:
+    id: cal.1962-01-09.berlin-and-vienna
+    text: 'Check: the day of Smirnov''s disclosure.'
+- cite:
+    id: cal.1962-02-01.berlin-and-vienna
+    item: '[[w.ddf-1962]], I, no. 55, 159 n.1'
+- add-words:
+    id: cal.1962-02-02.congo
+    after: he solicits advice and support.
+    words: ' He has talks with U.N. officials and with Kennedy.'
+    item: '[[w.ddf-1962]], I, no. 45, 127 n.3'
+- check:
+    id: cal.1962-02-02.congo
+    text: 'Check: the day of the talk with Kennedy.'
+- cite:
+    id: cal.1962-02-02.italy
+    item: '[[w.ddf-1962]], I, no. 55, 170 n.1'
+- cite:
+    id: cal.1962-02-13.congo
+    item: '[[w.ddf-1962]], I, no. 45, 128 n.2'
+- cite:
+    id: cal.1962-02-21.berlin-and-vienna
+    item: '[[w.ddf-1962]], I, no. 55, 158 n.2'
+- check:
+    id: cal.1961-09-01.africa-algeria-morocco-2
+    text: 'Check: Cambodia''s day.'
+- tag:
+    id: cal.1962-02-08.congo-2
+    add:
+    - name:gbenye-christophe
+    remove:
+    - name:christophe-gbenye
+- tag:
+    id: cal.1962-02-13.congo
+    add:
+    - name:gbenye-christophe
+    remove:
+    - name:christophe-gbenye
+- tag:
+    id: cal.1962-02-13.berlin-and-vienna
+    add:
+    - name:roberts-frank-l
+    remove:
+    - name:frank-k-roberts
+- tag:
+    id: cal.1962-02-19.cuba
+    add:
+    - name:roa-y-garcia-raul
+    remove:
+    - name:raul-roa
+- tag:
+    id: cal.1962-02-19.cuba-2
+    add:
+    - name:roa-y-garcia-raul
+    remove:
+    - name:raul-roa

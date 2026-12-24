@@ -1,0 +1,37 @@
+patch: merge-cq-1960-09-16-order
+by: 'merger of cq-1960-09-16 (w.cq-weekly-report, Sept. 16, 1960): the day order, one Check settled'
+ops:
+- edit:
+    id: cal.1960-09-14.elections-1960-4
+    base: 9560d847
+    set:
+      n: '[[w.cq-weekly-report]], Sept. 9, 1960, ii. [[w.cq-weekly-report]], Sept. 16, 1960, 1587. Names: Vandiver, Russell, Hagan, Preston, Davis, Stephens, Ivey.'
+      tags:
+      - state:ga
+      - name:vandiver-s-ernest-jr
+      - name:russell-richard-b
+      - name:hagan-george-e
+      - name:prince-h-preston
+      - name:davis-john-w
+      - name:stephens-robert-g-jr
+      - name:ralph-ivey
+    settles:
+    - 'Check: whether each took place as listed.'
+- follows:
+    id: cal.1960-09-14.elections-1960-7
+    add:
+    - cal.1960-09-13.congress
+- follows:
+    id: cal.1960-09-16.congress-2
+    add:
+    - cal.1960-09-13.congress
+- follows:
+    id: cal.1960-09-14.elections-1960
+    add:
+    - cal.1960-09-13.elections-1960-kennedy-10
+    basis: '[[w.cq-weekly-report]], Sept. 16, 1960, 1587 (the party nominates Sept. 13; Kennedy accepts)'
+- follows:
+    id: cal.1960-09-14.elections-1960-religion
+    add:
+    - cal.1960-09-11.elections-1960
+    basis: '[[w.cq-weekly-report]], Sept. 16, 1960, 1583 (Jackson answering Nixon''s suggestion)'

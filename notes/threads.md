@@ -94,7 +94,7 @@ The general rule for choosing an entry's threads is `rules/content.md`, C4. Thes
 
 ### Country threads
 
-- `yugoslavia`, `italy`, `thailand`, `britain`, `france`, `west-germany`, `east-germany` and `turkey` are country threads. East Germany's own business, and its government as an actor, is `east-germany`; the city, the wall and the four powers' dispute stay `berlin-and-vienna`. The Holy See is not Italy and has no thread. The Turkish coup is Turkey: 1960 coup (`turkey-1960-coup`).
+- `yugoslavia`, `italy`, `thailand`, `britain`, `france`, `west-germany`, `east-germany` and `turkey` are country threads, and so is `denmark`; `seato` is the Organization itself (its councils, its members' part in it, its economic work), not the war or Laos. East Germany's own business, and its government as an actor, is `east-germany`; the city, the wall and the four powers' dispute stay `berlin-and-vienna`. The Holy See is not Italy and has no thread. The Turkish coup is Turkey: 1960 coup (`turkey-1960-coup`).
 - Overseas Chinese (`overseas-chinese`) is a top-level thread. Communist parties abroad (`communist-parties-abroad`) is a top-level thread for the Communist parties of the noncommunist states; an entry on one is filed under its nation's thread, with the party thread in `also:`.
 - A passing mention of a country does not move an entry.
 - Brezhnev's receptions and visits with a foreign leader stay under Soviet Union: Leadership (`soviet-union-leadership`), with the visitor's country in `also:`.
@@ -122,3 +122,9 @@ The general rule for choosing an entry's threads is `rules/content.md`, C4. Thes
 - `antarctica`: top level: the Antarctic Treaty and what governments did about Antarctica. The older entries of these six threads are still to be sorted into them.
 - `jordan` (under `middle-east`), `latin-america-chile` and `latin-america-brazil`: country threads, made at the merge of frus-1964-01-1 under C4.
 - `latin-america-colombia`: a country thread, wanted by the entries of frus-1961-10-4 (Vichada, Lleras), under C4.
+- `seato`: top level: the Organization itself, its councils, its members' part in it and its economic work. The war stays in the `vietnam` threads, Laos in `laos`.
+- `vatican`: top level: the Pope and the Holy See as a government, its dealings abroad.
+- `sweden`: top level: Sweden's government and its dealings abroad; its mediation with Hanoi (Aspen) stays in `vietnam-diplomacy` with `also: sweden`.
+- `middle-east-gulf`: under `middle-east`: the lower Gulf (Bahrain, Qatar, the Trucial States, Muscat and Oman), their rulers and governments, and Britain's place there; Kuwait keeps `middle-east-kuwait`, Aden and South Arabia `middle-east-south-arabia`.
+- `latin-america-nicaragua`: under `latin-america`: Nicaragua: the Somozas, their opponents and elections, and the United States there.
+- `lebanon`: under `middle-east`: Lebanon's government, economy and dealings abroad.

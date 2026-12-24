@@ -17,7 +17,7 @@ Neither issue was cited before this run. Cites added to entries already in (cite
 ## Pairs (read and not yet merged, joined nowhere)
 
 From `2026-12-23-ckxx-1960-02-18-sonnet`:
-- its cal.1960-02-16.britain-3 (the Guardian's New Delhi correspondent) / cal.1960-02-16.britain-4 (the Guardian's comment, by Reuters)
+- its cal.1960-02-16.britain-3 (the Guardian's New Delhi correspondent) / cal.1960-02-16.britain-7 (the Guardian's comment, by Reuters)
 - its cal.1960-02-13.finland (Sukselainen arrives) / cal.1960-02-15.india-11 (Sukselainen's remarks)
 - its cal.1960-02-17.indonesia-2 (Djuanda and Subandrio to Bogor) / cal.1960-02-19.indonesia-9, -11 (Khrushchev to Bogor)
 - its cal.1960-02-15.taiwan (Xiamen guns, Feb. 15) / cal.1960-02-17.taiwan (Feb. 17)

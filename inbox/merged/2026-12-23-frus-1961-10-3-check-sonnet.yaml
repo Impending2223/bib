@@ -1,0 +1,586 @@
+patch: frus-1961-10-3-check-sonnet
+by: frus-1961-10-3-check (Sonnet check), Dec. 23, 2026
+ops:
+- add:
+    entry:
+      id: cal.1961-10-07.berlin-and-vienna-3
+      when: Oct. 7
+      date: '1961-10-07'
+      time: 1961-10-07T11:00Z
+      place: paris
+      time_zone: Europe/Paris
+      thread: berlin-and-vienna
+      also:
+      - france
+      part_of: cal.1961-10-07.berlin-and-vienna
+      c: 'Gavin on the French: de Gaulle holds that talks now mean Western concessions, though open once
+        Soviet menaces cease. France defends the occupation rights, fears a weaker place in Berlin under
+        a new status and a deal''s effect on Bonn; backs the Federal Republic''s present territory, is
+        cool to its embracing West Berlin, lukewarm on reunification, hostile to regaining the eastern
+        lands and to de facto recognition of East Germany; and is nervous of new West German trends if
+        postwar policy fails.'
+      n: '[FRUS 1961–63, XIV, doc. 171](https://history.state.gov/historicaldocuments/frus1961-63v14/d171).
+        Made public: FRUS 1961–63, XIV (1993). Names: Gavin, de Gaulle.'
+      tags:
+      - name:gavin-james-m
+      - name:de-gaulle-charles
+- add:
+    entry:
+      id: cal.1961-10-09.testing-3
+      when: Oct. 9
+      date: '1961-10-09'
+      place: washington
+      thread: testing
+      also:
+      - defense
+      part_of: cal.1961-10-09.testing
+      c: 'Gilpatric to Kennedy, further: consider full-scale operational firings of Polaris, Atlas D and
+        an anti-submarine weapon, for training and psychological effect, not needed to prove the systems;
+        improve yield-to-weight, thermonuclear burn and clean weapons, first shots in about six months;
+        it is dangerous to think weapons have reached a plateau; underground testing is slow and cannot
+        give all effects data or the fullest high-yield work; once atmospheric tests resume, stand firm
+        against propaganda.'
+      n: '[FRUS 1961–63, VII–IX, microfiche supp., doc. 58](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d58).
+        Made public: FRUS 1961–63, VII–IX, microfiche supp. (1997). Names: Gilpatric, Kennedy. Check:
+        the place, taken from the government.'
+      tags:
+      - name:gilpatric-roswell-l
+      - name:kennedy-john-f
+- add:
+    entry:
+      id: cal.1961-09-04.foreign-aid-2
+      when: Sept. 4
+      date: '1961-09-04'
+      place: washington
+      thread: foreign-aid
+      part_of: cal.1961-09-04.foreign-aid
+      c: 'The new aid law: aid to rest on sound plans and self-help, social as well as economic, chiefly
+        long-range development; all-risk investment guaranties up to 75 percent of a loss, $90 million
+        outstanding at most, $10 million a contract, with $10 million more for Latin American housing;
+        political-risk cover adds revolution and insurrection and American firms'' foreign subsidiaries;
+        AID may pay up to half of a private investment survey where the firm does not then invest; Defense
+        Support and Special Assistance become Supporting Assistance, technical cooperation Development
+        Grants; freedom of navigation declared policy.'
+      n: '[FRUS 1961–63, VII–IX, microfiche supp., doc. 395](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d395).
+        Made public: FRUS 1961–63, VII–IX, microfiche supp. (1997). Check: the place, taken from the government.'
+      tags: []
+- add:
+    entry:
+      id: cal.1961-10-10.vietnam-5
+      when: Oct. 10
+      date: '1961-10-10'
+      time: 1961-10-10T11:00Z
+      place: saigon
+      time_zone: Asia/Ho_Chi_Minh
+      thread: vietnam
+      also:
+      - laos
+      part_of: cal.1961-10-10.vietnam-4
+      c: 'Nolting: the local Viet Cong are Communists and sympathizers left behind in 1954–55, and villagers
+        coerced or persuaded in the last two years, hard to tell apart; highland infiltrators, Vietnamese
+        and Montagnards, enter lower ranks than the cadres sent south; those trained in southern Laos
+        reportedly much more numerous since January. Arms through Laos are still Western ones captured
+        in the Indochina War; southern units live off the country, highland ones presumably bring food
+        from Laos.'
+      n: '[FRUS 1961–63, I, doc. 152](https://history.state.gov/historicaldocuments/frus1961-63v01/d152).
+        Made public: FRUS 1961–63, I (1988). Names: Nolting.'
+      tags:
+      - name:nolting-frederick-e-jr
+- add:
+    entry:
+      id: cal.1961-10-10.testing
+      when: Oct. 10
+      date: '1961-10-10'
+      time: 1961-10-10T22:00Z
+      place: washington
+      time_zone: America/New_York
+      thread: testing
+      also:
+      - defense
+      part_of: cal.1961-10-10.testing-2
+      c: 'Rusk: the Soviets have fired almost two dozen since September''s atmospheric ban offer; has
+        that changed things? McNamara: militarily and politically; authority to prepare was due six or
+        eight months ago; too little is known of American weapons, above all for an anti-missile; Soviets
+        may test on or finish and accept an unpoliced moratorium; another such series in twelve to eighteen
+        months would mean serious trouble. Gilpatric: Defense sped its program, not foreseeing the Soviet
+        rate. Nitze: a Soviet moratorium after further gains would be a real setback, ending reliance
+        on the nuclear deterrent. Rusk asks a realistic assessment of the need.'
+      n: '[FRUS 1961–63, VII, doc. 82](https://history.state.gov/historicaldocuments/frus1961-63v07/d82).
+        Made public: FRUS 1961–63, VII (1995). Names: Rusk, McNamara, Gilpatric, Nitze.'
+      tags:
+      - name:rusk-dean
+      - name:mcnamara-robert-s
+      - name:gilpatric-roswell-l
+      - name:nitze-paul
+- edit:
+    id: cal.1961-09-11.latin-america-2
+    base: f0ebea2d
+    kind: expand
+    set:
+      c: 'Gilpatric to Kennedy: the service schools in the United States and the Canal Zone stress internal
+        security for Latin American officers, 600 in fiscal 1961, about as many as the countries can or
+        will send; many of the armies there also police and officer the police; direct political indoctrination
+        slight, if any, though officers absorb an appreciation of the United States. Gilpatric favors
+        an academy on the FBI''s model.'
+- edit:
+    id: cal.1961-09-30.latin-america
+    base: 50ad861b
+    kind: expand
+    set:
+      c: 'Bowles to Kennedy, two memoranda: the AID police program, training and help in the countries,
+        cut from $10 million in 1961 to about $9 million in 1962, a fifth for Latin America, and a police
+        academy proposed, perhaps in the Canal Zone; more in foreign military training to foster democratic
+        values, and more in aid for rural reform.{1} The academy preferably in a Caribbean location such
+        as the Canal Zone, to train more police officials at less cost.{2}'
+- edit:
+    id: cal.1961-10-07.latin-america
+    base: 3c1f90df
+    kind: expand
+    set:
+      c: 'Taylor to Kennedy, on the replies to Kennedy''s early-September request on training Latin American
+        forces against mobs and guerrillas: the departments rub, worst where disorder is beyond the police
+        or where the army or a paramilitary body does the police work; have Rusk study the programs together
+        and settle who is responsible where it is disputed, and tell the three heads so.'
+- edit:
+    id: cal.1961-08-21.defense-2
+    base: c6f41827
+    kind: expand
+    set:
+      c: 'Taylor to McNamara, by Ewell''s record, on the money Congress added for the B-52 and other programs:
+        the President, under heavy political pressure to be forthcoming, hopes McNamara can find some
+        formula to spend it usefully. McNamara: very firmly of the opinion it should not be spent for
+        the bill''s purposes, and sees no reason at this time to change later.'
+- edit:
+    id: cal.1961-10-07.defense
+    base: 7cb8c5b5
+    kind: expand
+    set:
+      c: 'McNamara to Kennedy: do not spend the $514.5 million added for long-range bombers, $180 million
+        for the B-70 or $85.8 million for Dyna-Soar, the Stennis subcommittee''s report weighed. Bombers
+        are soft and vulnerable to ICBMs; buy hard, dispersed or mobile missiles. Not that bombers are
+        obsolete: a mix stays, but the force is large enough; on alert it is hair-triggered, leaves half
+        unprotected and allows no selective use. By mid-1965 it will be 630 B-52s, 80 B-58s and, unless
+        phased out sooner, 225 B-47s. The B-70 duplicates the ICBM: three prototypes suffice. Dyna-Soar,
+        with no known military requirement, to be redirected. Approval asked, after a review of needs
+        for 1963–67.{1} The alert B-52s and B-58s alone will carry about 1,500 gravity bombs and 1,000
+        air-launched missiles.{2}'
+- edit:
+    id: cal.1961-10-07.testing-4
+    base: 3025bdd7
+    kind: expand
+    set:
+      c: 'Seaborg to Rusk, on the Delegation''s cables from New York: oppose outright any UN appeal for
+        an uncontrolled moratorium, limited or not; the last, 34 months, showed Moscow could agree and
+        prepare unseen. Keep the Sept. 23 US–UK resolution. The sweep of the Soviet tests gives Moscow
+        an important lead, underground work is slow and cannot give high-yield, weapons-effects or complete-system
+        tests, so the President must keep the power to test in the atmosphere. Asks an early Principals''
+        meeting; a copy to McNamara.{1} A moratorium with a time limit would be extended again and again
+        until Moscow found it useful to break it off.{2}'
+- edit:
+    id: cal.1961-10-07.testing-5
+    base: 01b82fc1
+    kind: expand
+    set:
+      c: 'Seaborg, back from an absence, to Kennedy: the program cannot be much speeded without atmospheric
+        tests, not yet recommended; a weapon device with December''s Gnome shot under study. For the next
+        year the Nevada site chiefly limits the scale of testing: venting spread radioactive steam through
+        one of its two main tunnel complexes, being cleaned in three shifts, perhaps unusable a month
+        or more. To speed and widen the program, atmospheric tests are needed, above all for high yields
+        and Defense''s effects and proof tests.'
+- edit:
+    id: cal.1961-10-07.foreign-aid-2
+    base: 3673abe0
+    kind: expand
+    set:
+      c: 'Bowles to Hamilton, after their talk, tentatively: firm criteria for aid, or trouble in Congress
+        next year: good planning, care for popular needs, efficient use of local resources, so reforms
+        of tax, land, exchange and administration; no "business as usual." Long-range aid, under the five-year
+        authority, to serious planners with programs under way; a "short halter" on those with only paper
+        plans; help to plan for those without, perhaps with outsiders put into their administrations through
+        multilateral agencies; emergency aid in overriding crises. Refusals softened by small gestures;
+        publicize the standards. Work closest with those facing up to democratic change; the Bell mission''s
+        firm criteria probably strengthened Magsaysay. Bowles to raise them on his Latin American visit.
+        Hamilton notes thanks.{1} Such gestures: powdered milk for a capital''s schoolchildren, a public
+        health clinic; recipients'' own leaders, Latin Americans above all, to be quoted for the standards.{2}'
+- edit:
+    id: cal.1961-10-07.latin-america-ecuador
+    base: 635ba07f
+    kind: expand
+    set:
+      c: 'State to Quito, on Ecuadorean officers'' request for help with internal security: looking for
+        papers to justify a break with Cuba; a token air shipment of tear gas, gas masks and smoke grenades,
+        no vomiting gas, can leave the morning of Oct. 8, once President Velasco or the Foreign Minister
+        confirms; White House assurance of a Presidential determination up to $500,000, documents to follow;
+        handling to be quick and discreet. About $1.5 million in training and supplies went in 1959–60;
+        1,200 .38 pistols held for the border police could go to the police. Velasco''s first call on
+        the United States for such help should be met.'
+- edit:
+    id: cal.1961-10-07.berlin-and-vienna
+    base: '59577622'
+    kind: expand
+    set:
+      c: 'Gavin from Paris: very heavy weather ahead with de Gaulle on Berlin and Germany, who may soon
+        say so openly, and may break with the United States and Britain on Central Europe, particularly
+        if Bonn backs him. France refuses talks without a détente first, thinks war less likely, may not
+        join talks, seems, Gavin guesses, to feel shut out of American thinking, and is hostile to talk
+        of European security; Gavin expects further French objection to Rusk''s mention of arrangements
+        in Central Europe (a reaction reported Oct. 4). Algeria does not govern the Berlin policy, but
+        the tension helps de Gaulle disengage there.{1} The French will be unhappy if the West gives up
+        anything significant of the Federal Republic''s to keep rights they think never open to challenge.{2}'
+- edit:
+    id: cal.1961-10-07.berlin-and-vienna-2
+    base: c6ee3c5b
+    kind: expand
+    set:
+      c: Gavin proposes persuading de Gaulle that war may come, not because Khrushchev has decided it
+        but because the West may not convince him it will not yield, so military preparations must be
+        sped and negotiation arranged too, incidents being a further danger; franker talk with the French
+        on Berlin and European security; soon a four-power Foreign Ministers' meeting, perhaps one of
+        heads of state, which the French have alluded to; and letters between Kennedy and de Gaulle.
+- edit:
+    id: cal.1961-10-06.cyprus
+    base: 8bc8131d
+    kind: expand
+    set:
+      c: 'Makarios and Wilkins, an hour, Wilkins back from a month''s leave: the Belgrade conference,
+        Hammarskjold''s death, Syria''s revolt. Kennedy has decided, Washington telegraphed on Oct. 3,
+        on more aid to Cyprus, the sum to wait on the new aid law and talks; Wilkins calls the UN report
+        and the government''s study, reflected in Makarios''s statement of Aug. 21, fortunate, the World
+        Bank''s study now beginning. Makarios, much pleased, asks whether through a consortium or bilaterally;
+        Wilkins: a consortium likelier to raise the capital, the American share perhaps bilateral, the
+        question to wait for more information. Kyprianou presses to visit Washington; Wilkins says it
+        might be useful if he goes to the UN; Makarios agrees in principle, fearing criticism of the cost
+        with an ambassador already there; Wilkins lets it drop, preferring to settle such matters with
+        Makarios on the spot.'
+- edit:
+    id: cal.1961-10-07.china-2
+    base: 8f569a2e
+    kind: expand
+    set:
+      c: 'State to Drumright, for Chiang: Kennedy plans to say on Oct. 11 that the United States opposes
+        Communist China''s entry into the UN and backs the Republic of China in all its bodies, but not
+        name the Security Council or a veto, which would weaken the "important question" support. The
+        President''s aim is to keep Peking out. The Chinese delegation''s soundings in the Brazzaville
+        group found wide support should Taipei drop its Outer Mongolia veto; taking it up again would
+        do great damage; Drumright may suggest, to others rather than Chiang and never as a threat, that
+        it would now cost Taipei and Washington more. A line that the policy could be sustained was struck.{1}
+        Chiang''s views have reached Kennedy and been weighed sympathetically.{2}'
+- edit:
+    id: cal.1961-10-09.china
+    base: 7e4e7af8
+    kind: expand
+    set:
+      c: 'The White House staff meeting, by Ewell: Bundy on Stevenson''s divergence from the Administration
+        (State, Ewell thinks) over Peking''s UN seat: Stevenson, it seems, smoothing its entry with the
+        most political gain for the United States, the policy seemingly to keep it out; the President,
+        whatever his views, probably cannot be tied officially to two Chinas. A long talk likens Berlin
+        to China, how far to recognize a fact; the Nationalists seem to have let their more flexible line
+        on Outer Mongolia show.'
+- edit:
+    id: cal.1961-10-10.china-3
+    base: '74868037'
+    kind: expand
+    set:
+      c: 'The White House staff meeting: Taipei''s papers have been let discuss a flexible line on Outer
+        Mongolia, taken as a decision; Bundy says the Nationalists evidently want a veto of Peking pledged
+        in any circumstances. Komer argues for living with two Chinas, the Nationalists kept in the UN,
+        without offending the neutrals; Bundy, perhaps as devil''s advocate, that a veto would be popular
+        and as good an issue as any to use it on. Ewell did not follow every turn.'
+- edit:
+    id: cal.1961-10-07.vietnam
+    base: 4cd57424
+    kind: expand
+    set:
+      c: 'Bowles to Stevenson, with the Oct. 5 memorandum: Vietnam worsening fast, its wobbly politics
+        not readily stiffened; as it weakens, Thailand will lean to a quick switch to neutralism, a severe
+        setback where past mistakes have overcommitted the United States. Seek an independent, neutral
+        Southeast Asia, not Laos alone, guaranteed by the Soviet Union, the United States, others and
+        the UN, and develop the Mekong valley with the Soviet Union, Japan and India. Not easy, perhaps
+        impossible, but the present course is a dead end. Answers mostly negative; Ball and Harriman agreed
+        with Bowles. Bowles due back from Latin America on Oct. 21.'
+- edit:
+    id: cal.1961-10-08.berlin-and-vienna
+    base: cc601699
+    kind: expand
+    set:
+      c: 'Kennedy to Clay: military firmness has, he believes, much to do with Moscow''s somewhat greater
+        readiness to talk before its peace treaty, but the buildup lags, some who talk firm hesitate,
+        and the allies have no agreed answer to a blockade of ground access. Force at once, or by stages?
+        Clay is right that minor harassment needs a prompt answer, but instant force may be hard to agree
+        with the allies and against American interest. Nuclear weapons if all else fails, as Moscow must
+        understand, and begins to. How much authority for Norstad and his commanders? Limits on them reflect
+        Kennedy''s own accountability; no comment yet on Steinstücken or Friedrichstrasse. Asks Clay''s
+        views.'
+- edit:
+    id: cal.1961-10-08.berlin-and-vienna-2
+    base: 6237f5ab
+    kind: expand
+    set:
+      c: 'Kennedy to Clay: the Rusk–Gromyko talks were only exploratory; the Germans, who misread Clay''s
+        informal remarks, must see reunification cannot be forced now, though its principle is still upheld.
+        A stronger West Berlin with recognized, less harassed access could bear new uniforms at the checkpoints;
+        nothing essential to West Berliners will be given up. The city to be sustained, chiefly by its
+        people and Bonn, with American help. Clay''s presence a strength to Kennedy and Brandt.'
+- edit:
+    id: cal.1961-10-09.vietnam-2
+    base: ce90fb59
+    kind: expand
+    set:
+      c: 'Anderson to McNamara, on ISA''s questions of Oct. 5: American patrols of South Vietnamese waters,
+        asked by Saigon, are lawful, self-defense covering the high seas too, and would help stop sea
+        infiltration, mostly in small boats inshore at night, South Vietnam''s junk force augmented; Seventh
+        Fleet ships are available, though drawn off Soviet submarines. MAAG: infiltration mainly overland
+        through Laos, open since Tchepone fell; the sea, it believes, little used, though perhaps for
+        agents, couriers, medicine.{1} Patrol radar would help find the boats.{2}'
+- edit:
+    id: cal.1961-10-09.testing
+    base: 16abf7ae
+    kind: expand
+    set:
+      c: 'Gilpatric to Kennedy: approve preparing atmospheric and high-altitude tests at Christmas Island,
+        Eniwetok, Johnston, at sea and in Nevada. Weapons effects, above all on ICBMs and anti-missiles,
+        can be learned no other way; lead times run to two years; a moratorium would give the Soviets
+        several years'' gain. Balloons would speed NOUGAT. World-wide fallout is no demonstrable hazard:
+        say so, and that Soviet weapons may be overtaking American. Preparations may leak; perhaps announce
+        them.{1} On fallout Gilpatric agrees with the Defense Atomic Support Agency: all past tests add
+        only 2 to 3 percent to natural exposure.{2}'
+- edit:
+    id: cal.1961-10-09.testing-2
+    base: f6fee837
+    kind: expand
+    set:
+      c: 'The Joint Chiefs to McNamara, on Taylor''s question: approve early full-scale nuclear shots
+        of Atlas, Polaris and Honest John, before the Soviets make one: crew training and confidence,
+        bargaining strength, an answer to the Soviet tests and, over Berlin, tactical strength shown.
+        Honest John fired with troop maneuvers; shots kept secret among routine ones, only successes made
+        public; world-wide fallout insignificant, local fallout controllable.{1} Full-scale shots not
+        needed technically to prove the systems now in the inventory.{2}'
+- edit:
+    id: cal.1961-09-22.economy
+    base: 2cb88203
+    kind: expand
+    set:
+      c: 'Dowling from Bonn: finish the current talks on German offsets, and raise the cost of reinforcing
+        American forces separately, politically, as common defense. A long-term German procurement commitment
+        cannot be had; the logistics offer gives little leverage, most supplies lying in France. Dowling
+        and, if possible, McNamara or Gilpatric to put the problems to the Germans before Oct. 17; talks
+        in Bonn once a government is in, Washington''s side preferably at Under Secretary level.'
+- edit:
+    id: cal.1961-10-10.vietnam-4
+    base: c7cc67da
+    kind: expand
+    set:
+      c: 'Nolting, on State''s questions of Oct. 3 and its Sept. 24 call for proof: until summer, perhaps
+        70 to 95 percent of the Viet Cong were local, the infiltrators mostly leaders and cadres. In three
+        months infiltration has risen sharply into the central highlands and the zone northeast of Saigon,
+        possibly in units up to battalion size north of Kontum, in the south still singly or in small
+        groups, overland through Laos, the whole border open, the DMZ route probably dropped; arms reach
+        the highlands by Laos, little by sea. No meaningful figure; hard evidence scarce, the rise inferred
+        mostly from September''s attacks.{1} Men coming by sea probably only couriers and agents; until
+        lately the Viet Cong armed mainly with captured and home-made weapons.{2}'
+- edit:
+    id: cal.1961-10-10.farm
+    base: d004765e
+    kind: expand
+    set:
+      c: 'The Agricultural Act of 1961 (Pub. L. 87-128) amends PL-480: sales for local currency for three
+        years from Jan. 1, 1962, $4.5 billion, at most $2.5 billion a year (the Administration asked five
+        years and $7.5 billion); $300 million a year for famine and development grants; loan repayments
+        reused; food reserves abroad rejected for the third time, and wider donations too. Health, education
+        and sanitation spending needs no appropriation; sales deposits to get the rate of official U.S.
+        transactions; 2 percent to be convertible for market development; currency sales to American tourists
+        allowed.'
+- edit:
+    id: cal.1961-10-10.trade-3
+    base: 32050b3b
+    kind: expand
+    set:
+      c: House Ways and Means has reported the Baker bill (H.R. 5193) to raise lead and zinc tariffs substantially;
+        the Administration opposes it, as prejudicing the American economy, trade and political relations
+        with friendly countries, Peru, Mexico, Canada and Australia among them.
+- edit:
+    id: cal.1961-10-10.testing-7
+    base: ce395420
+    kind: expand
+    set:
+      c: 'Seaborg to Kennedy: tethered balloons in Nevada could bring some shots forward one to two months,
+        ready in ten days to two weeks; air drops over the Pacific from Hawaii could prove bombs in two
+        to four weeks, warheads in two to three months, at $250,000–300,000 a shot; an island site, Eniwetok,
+        Johnston or Britain''s Christmas Island, four to six months and several million. Balloon shots
+        cost less than underground ones; balloons and air drops give less data. Copies to Rusk, McNamara,
+        Bundy, Wiesner, Dulles, Foster.{1} Some follow-on shots could come four or five months sooner
+        by balloon.{2}'
+- edit:
+    id: cal.1961-10-10.testing-2
+    base: 42e7e029
+    kind: correct
+    set:
+      c: 'The Committee of Principals, Rusk presiding, Dean, Bundy, McNamara, Allen Dulles, Donald Wilson,
+        Seaborg, Cleveland, Foster, Fisher, Gilpatric, Lemnitzer, Nitze and Scoville among 31. McNamara
+        asks leave to prepare atmospheric tests; Seaborg agrees, not on proof testing. Scoville: 24 Soviet
+        shots, nothing beyond American reach. Nitze: proof shots a good idea if the Berlin talks failed;
+        Bundy parts tests for political effect from those for military need. Nitze: Soviet gains of three
+        to five times possible; Dulles and Scoville disagree. McNamara: if atmospheric tests stopped now,
+        the United States still ahead.{1} McNamara cites Defense''s memorandum of Oct. 9 to the President;
+        Bundy: proof tests in three weeks differ from developmental tests in six to nine months.{2} By
+        Stevenson''s account of Oct. 12, the Committee decided against his approach of a presidential
+        offer and against renewing the Kennedy–Macmillan fallout proposal; consensus to prepare atmospheric
+        tests, which could not come for months; a test in the atmosphere at once for demonstration rejected,
+        Stevenson adding "thank god!"{3}'
+      n: '[FRUS 1961–63, VII–IX, microfiche supplement, doc. 60](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d60).
+        [FRUS 1961–63, VII, doc. 82](https://history.state.gov/historicaldocuments/frus1961-63v07/d82)
+        (and n.1–3) (6 p.m., the Secretary''s Conference Room. McNamara: authority should have been asked
+        six or eight months ago; Defense asks preparation only; preliminary work on a changed Polaris
+        warhead soon. Bundy: the Defense stand has changed radically from September. Scoville: four to
+        six short-range launchings with nuclear bursts, an effects shot at 100,000–200,000 feet not yet
+        announced; the debris analysis tentative. Lemnitzer: a Soviet claim of an anti-ICBM would change
+        the picture; Seaborg: unlikely). FRUS 1961–63, VII, doc. 82, has Nitze favor proof tests if the
+        Berlin talks failed, and Bundy draw the distinction. Made public: FRUS 1961–63, VII (1995). To
+        check: Gilpatric and Seaborg to Kennedy, Sept. 20, 1961, Document 74 of FRUS 1961–63, VII (cited
+        by FRUS 1961–63, VII, doc. 82 n.4). Names: Rusk, Dean, McGeorge Bundy, McNamara, Dulles, Wilson,
+        Seaborg, Cleveland, Foster, Fisher, Gilpatric, Lemnitzer, Nitze, Scoville, Stevenson. Check: which
+        of the Cleveland, Wilson and Fisher the list means, from their offices.'
+- edit:
+    id: cal.1961-10-10.testing-3
+    base: 70da0a24
+    kind: expand
+    set:
+      c: 'Dean: India''s moratorium resolution will pass widely, the American one narrowly; the British
+        press to renew the Kennedy–Macmillan offer; if tests are needed, say so before the vote; sixty
+        days without tests during talks could sink the Indian draft; the delegation thinks the politics
+        manageable if testing is clearly essential. Cleveland doubts two-thirds and Popper expects amendments;
+        Canada, Japan and Sweden nervous, the new states and Britain against resumption; Green''s radiation
+        move confuses. Stevenson, Dean says, thinks now or later matters. Rusk: State and the Disarmament
+        Agency would say now if tests are needed later; he asks whether a short moratorium helps. Dean
+        thinks the position proposed only mildly damaging; Foster wants the matter decided now. Rusk weighs
+        Chinese representation and Berlin.{1} Dean: putting off tests with a moratorium for the Assembly''s
+        length would help politically. Cleveland: the question will come before the UN every year.{2}'
+      n: '[FRUS 1961–63, VII, doc. 82](https://history.state.gov/historicaldocuments/frus1961-63v07/d82)
+        (and n.6: USUN''s proposal of a short moratorium, Oct. 7) (Dean: the Soviets might delay and accept
+        a moratorium when through testing; Mildly damaging, in Dean''s view, to take that position). Made
+        public: FRUS 1961–63, VII (1995). Names: Dean, Cleveland, Popper, Green, Stevenson, Rusk, Macmillan,
+        Kennedy.'
+- edit:
+    id: cal.1961-10-10.testing-5
+    base: 66f009be
+    kind: expand
+    set:
+      c: 'Rusk to Kennedy, Foster agreeing and McNamara, Seaborg and Dulles concurring, the US line for
+        the Assembly: back the US–UK resolution against India''s uninspected ban; sign the draft treaty
+        any day and stop all tests with it; offer no atmospheric ban, but accept one, by treaty, during
+        this Assembly, announcing openly preparations for tests; no uninspected moratorium. Defense judges
+        an atmospheric ban would still leave the balance with the United States, which holds itself free
+        to test absent a treaty; its stand will be a minority one. Approval asked.{1} Ball writes that
+        it went to Kennedy as "US Position for the General Assembly on the Nuclear Test Ban": willing
+        to negotiate a controlled treaty, for all tests or atmospheric tests only, but no moratorium during
+        talks, given the Soviet series.{2}'
+- edit:
+    id: cal.1961-10-10.trade
+    base: 9c162003
+    kind: expand
+    set:
+      c: 'Trezise to Ball on Petersen''s trade paper: opening low invites Congress to give the minimum;
+        the peril point and the old law bring caution that cut the Dillon round''s list to 26 percent
+        of 1959 imports, the Tariff Commission to 18, for a net cut expected to be 2 or 3 percent; Petersen''s
+        bill, even unamended, would not serve 1962. Hold out for broad cutting authority, no peril point,
+        adjustment aid as the usual answer to injury. Petersen, and it is believed Vernon and Metzger,
+        think no more can be got.'
+- edit:
+    id: cal.1961-10-10.latin-america-chile
+    base: de90b388
+    kind: expand
+    set:
+      c: 'Kennedy receives Chile''s Foreign Minister, Martínez, with Coerr, Ambassador Muller and F. van
+        Reigersberg interpreting. Martínez: the Radicals'' joining gives Alessandri over 60 percent of
+        Congress and new support for the Alliance. Kennedy: ten years of large help, with sacrifices on
+        both sides if Congress and the people are to back it. Martínez: Chile''s ten-year plan would raise
+        per capita income 25 percent, which he hopes to better, patience running short; thanks for American
+        favor to a possible World Bank consortium; public and then underused private land to peasants,
+        with villages, no uneconomic plots; the Cuban invasion a serious mistake, Castro losing ground
+        and to fall, no OAS measures. Kennedy asks of sanctions if executions go on; Martínez: the case
+        differs from the Dominican one, but foreign ministers might then consult very privately on them.{1}
+        Congressmen of the three governing parties studying agrarian, tax, customs and administrative
+        bills.{2}'
+- edit:
+    id: cal.1961-08-14.poland
+    base: f5cf6988
+    kind: expand
+    set:
+      c: A draft "Guidelines for Policy and Operations in Poland," one of the papers setting out the Warsaw
+        embassy's views on trade and aid policy.
+- edit:
+    id: cal.1961-10-10.poland
+    base: 8a85476a
+    kind: expand
+    set:
+      c: 'Magistretti from Warsaw, on the review of Poland policy State ordered Oct. 7: keep the economic
+        framework, the best if partial lever on the regime. Export earnings in the United States restrain
+        it; PL-480 grain is the chief influence, to go on, the pending agreement signed as soon as circumstances
+        permit; leave Polish exports alone and license American ones as before, for the time being; deny
+        industrial credits without much better relations; keep American charities; ready a small technical-aid
+        project; make Polish agreement in principle to the "Peace Projects," pending a Battle Act revision,
+        a condition of more PL-480; write more American demands into PL-480 deals.{1} Ending the grain
+        would stir backward-pulling forces at home; the economic framework carries American information
+        and cultural programs.{2}'
+- edit:
+    id: cal.1961-10-10.ghana
+    base: 42d8ee9d
+    kind: expand
+    set:
+      c: 'Fredericks to Williams in Chad, the African posts'' forecasts, answering State''s question of
+        Oct. 4 on dropping the Volta dam: adverse in Nigeria, Ethiopia, Togo and Morocco, approval or
+        calm in Liberia, Tunisia, Sierra Leone, Niger, Upper Volta and Madagascar, divided in the Congo;
+        Aswan would be cited, with charges of political strings and indifference to Africa''s development,
+        and calm could turn to disappointment without more aid to others. Bonn, in a quandary, fearing
+        Ghana''s recognition of East Germany, may follow. Bruce reports Sandys: withdrawal would hurt
+        the West in black Africa; Nkrumah, Sandys thinks, is drawn not to Soviet ideology but to Soviet
+        development methods, and will play both sides.'
+- edit:
+    id: cal.1961-10-10.china
+    base: a83e74f2
+    kind: expand
+    set:
+      c: 'Yeh brings State Chen Cheng''s word: Taipei still wants Kennedy to name an American veto of
+        Communist China at his press conference; without it the delegation keeps its orders to veto Outer
+        Mongolia if nothing else bars its admission, and Chen would resign if that line changed. A second
+        message: the stand is for internal reasons, Taipei friendly to Kennedy; it hopes he will hold
+        back the words he has prepared.'
+- edit:
+    id: cal.1961-10-09.laos-4
+    base: 054dbecd
+    kind: expand
+    set:
+      c: 'Geneva: Pushkin reads Harriman a message from Moscow of Oct. 5, authorized by Khrushchev: the
+        talks very interesting, American acceptance of Souvanna Phouma and neutrality welcome; finish
+        fast, the others to speed up; Moscow expects the Laotians to agree on a national unity government
+        on the Zurich principles, settlement to come at Geneva and in Laos at once; American backing of
+        Boun Oum and Phoumi claims will not help. The thirteen governments, more than the ICC, are the
+        control. Acting together eases tension far beyond Laos; Khrushchev''s greetings to Harriman.{1}
+        Moscow has always wanted a fully sovereign, neutral Laos; the ICC can help within limits and for
+        a fixed time, Laos''s sovereignty untouched; Moscow seeks to settle all questions with Washington
+        by talks, not force.{2}'
+- edit:
+    id: cal.1961-10-09.laos-2
+    base: fa62110a
+    kind: expand
+    set:
+      c: 'Pushkin leaves at week''s end for the Party Congress; he refuses a written co-chairmen''s agreement
+        but would add that they see the thirteen''s obligations kept; calls demobilizing surplus troops
+        Laos''s affair, though the ICC, charged with the cease-fire, could stay until private forces are
+        disbanded. Harriman: Laos must not be a corridor to South Vietnam; fixed ICC teams in the south.
+        Pushkin: mobile teams only, China opposed to fixed ones; China and Moscow want SEATO''s protocol
+        on Laos gone, which Harriman says this conference cannot do; Pushkin will look at American wording.
+        ICC voting left open: Pushkin might take majorities on procedure if principles need unanimity,
+        but investigations are not procedure to him; Harriman will not accept unanimity for them.'
+- edit:
+    id: cal.1961-10-07.trade
+    base: 8d9f0446
+    kind: expand
+    set:
+      c: 'Kaysen to Petersen: broadly agrees, but drop the peril point, consult business informally before
+        talks, and hear escape and adjustment petitions one to four years after a cut, where a significant
+        section of an industry is injured, the Tariff Commission to recommend the President a temporary
+        quota or tariff rise, adjustment aid, or both. Protectionists will fight any bill; broad change
+        rallies support better than new definitions, which will not stir the League of Women Voters. Add
+        Kermit Gordon''s idea: power to negotiate a broad treaty with the Common Market, subject to both
+        houses. Kaysen offers to talk before leaving Oct. 11 for some ten days.'

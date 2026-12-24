@@ -1,0 +1,38 @@
+patch: frus-1966-10-4-merger
+by: frus-1966-10-4 (merger), Dec. 23, 2026; FRUS 1964–68, IV, XII, XXVI
+ops:
+- edit:
+    id: cal.1966-10-15.malaya-2
+    base: 221f481c
+    unset: [follows]
+    set:
+      also: [indonesia, thailand, economy]
+      n: '[FRUS 1964–68, XXVI, doc. 274](https://history.state.gov/historicaldocuments/frus1964-68v26/d274) (the memorandum shows no approval by Johnson); [FRUS 1964–68, IX, doc. 329](https://history.state.gov/historicaldocuments/frus1964-68v09/d329) (n.2). Made public: FRUS 1964–68, IX (1997). To check: Rusk to Johnson, Oct. 15, 1966, Department of State, Central Files, DEF 1-2 US (cited by FRUS 1964–68, IX, doc. 329 n.2). See [[cal.1966-10-05.economy-2]]. See [[cal.1966-10-17.economy]]. Names: Rusk, Gaud, Razak.'
+- add-words:
+    id: cal.1966-05.malaya-2
+    after: end
+    words: The United States joins twelve other nations in the talks.
+    text: '[FRUS 1964–68, XXVI, doc. 273](https://history.state.gov/historicaldocuments/frus1964-68v26/d273) (recounted in the Rostow memorandum of Oct. 4)'
+- add-words:
+    id: cal.1966-10-14.testing-npt
+    after: end
+    words: Also taken up, told apart, are Rhodesia, Zambia and South Africa, and Italy's place on the NATO nuclear committee.
+    text: '[FRUS 1964–68, XII, doc. 126](https://history.state.gov/historicaldocuments/frus1964-68v12/d126) (n.2, the Italian seat)'
+- edit:
+    id: cal.1966-10-14.europe-and-the-alliance
+    base: 30acec80
+    unset: [follows]
+    set:
+      part_of: cal.1966-10-14.testing-npt
+      n: '[FRUS 1964–68, XII, doc. 126](https://history.state.gov/historicaldocuments/frus1964-68v12/d126) (n.2; Brown: "it would be necessary to include Italy as a permanent member"). Made public: FRUS 1964–68, XII (2001). To check: memoranda of conversation, Oct. 14, 1966 (cited by FRUS 1964–68, XII, doc. 126 n.2). See [[cal.1966-10-13.europe-and-the-alliance]]. Names: Brown, Rusk, Leddy, Johnson. Check: the place. Check: that this was the 1 p.m. meeting.'
+- add-words:
+    id: cal.1966-10-17.vietnam-pacification
+    after: end
+    words: He writes also of the air campaign to be taken up at Manila.
+    text: '[FRUS 1964–68, IV, doc. 274](https://history.state.gov/historicaldocuments/frus1964-68v04/d274) (the air campaign)'
+- edit:
+    id: cal.1964-06.thailand
+    base: '67111499'
+    set:
+      when: June 22
+      date: '1964-06-22'

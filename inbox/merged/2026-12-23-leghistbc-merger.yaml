@@ -1,0 +1,87 @@
+patch: leghistbc-merger
+by: merger of leghist b and c; w.legislative-history-of-titles
+ops:
+- add:
+    entry:
+      id: cal.1964-01-31.civil-rights-bill-6
+      when: Jan. 31
+      date: '1964-01-31'
+      place: washington
+      thread: civil-rights-bill
+      part_of: cal.1964-01-31.civil-rights-bill
+      c: 'House, general debate. Madden: the courts have rejected the theory that regulating private property in
+        the public interest is unconstitutional, as Lincoln was accused of violating slave owners'' property rights.
+        Celler: the commerce power amply supports Title VII; Congress''s power there is ''no longer subject to question'',
+        citing Jones & Laughlin and Lawson v. United States (10th Cir., 1962); the amount of commerce a case affects
+        is immaterial.'
+      n: '110 Cong. Rec. 1512, 1528 (Jan. 31, 1964), reprinted in [[w.legislative-history-of-titles]], 3091, 3094
+        (the book heading Celler Senate). See [[cal.1964-01-31.civil-rights-bill]]. Names: Madden, Celler.'
+      tags:
+      - name:madden-ray-j
+      - name:celler-emanuel
+- add-words:
+    id: cal.1964-06-13.civil-rights-bill
+    after: end
+    words: No. 952, Tower understands, is cleared with the Attorney General, leadership and proponents.
+    item: '[[w.legislative-history-of-titles]], 3163 (Tower; 110 Cong. Rec. 13724)'
+- add-words:
+    id: cal.1964-02-10.civil-rights-bill-29
+    after: end
+    words: Under Griffin's, the complainant would swear that the spouse was unemployed at the time.
+    item: '[[w.legislative-history-of-titles]], 3235'
+- add-words:
+    id: cal.1964-05-25.civil-rights-bill-4
+    after: end
+    words: 'Present: Charles Gray, chairman, Myers, G. L. Seaton, J. Kemp and Mrs. H. C. Foreman; Ducey; Joseph
+      Minsky, technical adviser; Hall for Myart; Nystrom and Cronin for Motorola. The witnesses are sworn; recesses,
+      one for Hall to take a call; the reporter reads questions back when asked. Adjourned to a date the commission
+      will set.'
+    item: '[[w.legislative-history-of-titles]], 3139, 3141–42, 3150, 3152, 3155, 3159'
+- names:
+    id: cal.1964-05-25.civil-rights-bill-4
+    add:
+    - Gray
+    - Seaton
+    - Foreman
+    - Ducey
+    - Minsky
+    tags:
+    - name:charles-w-gray
+    - name:g-l-seaton
+    - name:h-c-foreman
+    - name:walter-j-ducey
+    - name:joseph-minsky
+- names:
+    id: cal.1964-02-08.civil-rights-bill-23
+    add:
+    - Hutchinson
+    tags:
+    - name:hutchinson-edward
+- cite:
+    id: cal.1964-02-08.civil-rights-bill-12
+    item: '[[w.legislative-history-of-titles]], 1008'
+    'on': 'House, Title VII: Celler moves to add "or national origin" to section 705(b)''s advertising exemption,
+      a clerical omission, to match section 704(e); Roosevelt concurs.'
+- follows:
+    id: cal.1964-06-11.civil-rights-bill-14
+    add:
+    - cal.1964-06-11.civil-rights-bill
+    basis: the same debate on Tower's amendment ([[w.legislative-history-of-titles]], 3160–61)
+- follows:
+    id: cal.1964-06-12.civil-rights-bill-2
+    add:
+    - cal.1964-06-12.civil-rights-bill-4
+    basis: the vote on Tower's amendment after its debate ([[w.legislative-history-of-titles]], 3249–50)
+- edit:
+    id: cal.1964-02-10.women
+    base: dc4ba46c
+    kind: expand
+    set:
+      c: 'House, Committee of the Whole: Bolton asks consent, then moves, to put "sex" into the Title VII clauses
+        that Smith''s amendment of Saturday left it out of, among them hiring and firing; Smith calls the omission
+        his mistake, made in his hurry; Celler names more lines and a committee amendment; Goodell asks that sex
+        also fall under the bona fide occupational exemption, as a woman nurse for an elderly woman, and Bolton
+        accepts; adopted without objection.{1} It is subject to the occupational exception.{2}'
+      n: '110 Cong. Rec. 2718–21, as reprinted in [[w.legislative-history-of-titles]], 10, 3229–30. [[w.legislative-history-of-titles]],
+        App. 2–3. The editors: adopted without objection ([[w.legislative-history-of-titles]], 3229). See [[cal.1964-02-08.women]].
+        Names: Bolton, Smith, Celler, Goodell.'

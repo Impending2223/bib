@@ -7,12 +7,13 @@ entries:
     when: Sept.
     date: 1968-09
     thread: elections-1968-nixon
-    c: 'Agnew in the campaign: Humphrey "squishy soft on communism," a phrase he later withdraws;{1} "Polack";{2} "the fat Jap," of a reporter on his plane.{3} Check the days and places.{4}'
-    n: '[[w.nixon-rn]], 320 (Humphrey "soft on crime" and "soft on communism"; "the fat Jap," of Gene Oishi). To check: [[w.witcover-white-knight]]; [[w.lippman-spiro-agnews-america]]; [[w.holden-republican-populist]]. See [[cal.1968-09-02.elections-1968]]. Names: Agnew, Humphrey.'
+    c: 'Agnew in the campaign: Humphrey "squishy soft on communism," a phrase he later withdraws;{1} "Polack";{2} "the fat Jap," of a reporter on his plane.{3} Check the days and places.{4} In Washington, to a small group of reporters: Humphrey "soft on inflation, soft on Communism and soft on law and order"; he and Nixon "not going to be squishy soft as the administration has been"; Humphrey "begins to look a lot like Neville Chamberlain"; he a counterpuncher. In Chicago in mid-September: "I don''t see there a Negro, there an Italian, there a Polack."{5}'
+    n: '[[w.nixon-rn]], 320 (Humphrey "soft on crime" and "soft on communism"; "the fat Jap," of Gene Oishi); [[w.witcover-resurrection-of-richard-nixon]], 386–87. To check: [[w.witcover-white-knight]]; [[w.lippman-spiro-agnews-america]]; [[w.holden-republican-populist]]. See [[cal.1968-09-02.elections-1968]]. Names: Agnew, Humphrey.'
     src:
-      c: 8493cd08
+      c: cea105b4
       rows:
         - 'w.nixon-rn 320: 1, 3'
+        - 'w.witcover-resurrection-of-richard-nixon 386–87: 5'
     tags: [name:agnew-spiro-t, name:humphrey-hubert-h]
   - id: cal.1968-09-01.opinion
     when: Sept. 1
@@ -165,6 +166,13 @@ entries:
     c: From Sept. 2 to 13 Peng Dehuai 彭德怀 is interrogated five times on his joining the Party 入党.
     n: '[[w.peng-dehuai-nianpu]], 819. Made public: 1998. Names: Peng Dehuai.'
     tags: [polity:prc, vis:only:prc, name:peng-dehuai]
+  - id: cal.1968-09-02.france
+    when: Sept. 2
+    date: '1968-09-02'
+    thread: france
+    c: 'De Gaulle to Mme Edgard de Larminat: his esteem for the General and his help in the hard years, the memory present in days that are anniversaries of the Liberation; he cited him at Toulon.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Sept. 2, 1968, to Mme de Larminat, and 1968 n.68. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: Mme de Larminat, de Larminat.'
+    tags: [name:mme-edgard-de-larminat, name:edgard-de-larminat, ok:fields-place]
   - id: cal.1968-09-03.governors-ia
     when: Sept. 3
     date: '1968-09-03'
@@ -278,20 +286,38 @@ entries:
       rows:
         - 'w.yang-jisheng-tiandi-fanfu II, 613: all'
     tags: [polity:prc, ok:fields-place]
+  - id: cal.1968-09-03.elections-1968-nixon
+    when: Sept. 3
+    date: '1968-09-03'
+    place: nyc
+    thread: elections-1968-nixon
+    c: 'New York, before takeoff on "the final" drive. Nixon: speeches timed for afternoon and morning papers and the evening and morning television; few late-night affairs; individual interviews "not properly in the cards," background sessions from time to time. "We want it to be an open campaign," "just as we had an open convention."'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 380. Names: Nixon.'
+    tags: [name:nixon-richard-m, ok:fields-time]
+  - id: cal.1968-09-03.latin-america-panama
+    when: Sept. 3
+    date: '1968-09-03'
+    place: paris
+    thread: latin-america-panama
+    also: [france]
+    c: Élysée, de Gaulle receives Arnulfo Arias, President of Panama.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Sept. 3, 1968. Names: de Gaulle, Arias.'
+    tags: [name:de-gaulle-charles, name:arias-madrid-arnulfo]
   - id: cal.1968-09-04.elections-1968
     when: Sept. 4
     date: '1968-09-04'
     time: 1968-09-04T17:00Z
     place: chicago
     thread: elections-1968-nixon
-    c: 'Chicago: Nixon''s motorcade through the Loop at noon, an estimated half million out, by Nixon''s account.'
-    n: '[[w.nixon-rn]], 317; [[w.white-making-of-the-president-1969]], 324 (400,000). See [[cal.1968-09-02.elections-1968]]. Names: Nixon.'
+    c: 'Chicago: Nixon''s motorcade through the Loop at noon, an estimated half million out, by Nixon''s account.{1} Police estimate more than 400,000; 40 minutes for nineteen short blocks; Morton and Brooke, lately Rockefeller backers, with him.{2} Morton and Brooke ride with Nixon to show a unified party.{3}'
+    n: '[[w.nixon-rn]], 317; [[w.white-making-of-the-president-1969]], 324 (400,000); [[w.witcover-resurrection-of-richard-nixon]], 380–81. See [[cal.1968-09-02.elections-1968]]. Names: Nixon, Morton, Brooke, Rockefeller.'
     src:
-      c: c963a8a9
+      c: b2e53782
       rows:
-        - 'w.nixon-rn 317: all'
+        - 'w.nixon-rn 317: 1'
         - 'w.white-making-of-the-president-1969 324: ?'
-    tags: [name:nixon-richard-m, state:il, city:chicago, a:place:chicago]
+        - 'w.witcover-resurrection-of-richard-nixon 380–81: 2, 3'
+    tags: [name:nixon-richard-m, state:il, city:chicago, a:place:chicago, name:morton-thruston-b, name:brooke-edward-w, name:rockefeller-nelson]
   - id: cal.1968-09-04.vietnam-operations
     when: Sept. 4
     date: '1968-09-04'
@@ -377,7 +403,34 @@ entries:
     thread: economy-franc
     also: [france]
     c: France ends the exchange control instituted in May; the new government has since taken up a policy of helping firms bear the wage rises of the Grenelle accords.
-    n: '[[w.gaulle-discours-et-messages-5]], September 9, 1968, headnote; chronology, 1968. See [[cal.1968-05.economy-franc]].'
+    n: '[[w.gaulle-discours-et-messages-5]], September 9, 1968, headnote; chronology, 1968. [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Sept. 4, 1968 (exchange control ended). See [[cal.1968-05.economy-franc]].'
+  - id: cal.1968-09-04.elections-1968-nixon
+    when: Sept. 4
+    date: '1968-09-04'
+    place: chicago
+    thread: elections-1968-nixon
+    also: [press-and-broadcasting]
+    c: 'Chicago, WBBM-TV, Studio One, where Nixon debated Kennedy in 1960: a $35,000 three-State live citizen-panel show, one housewife, one businessman, one "ethnic," one Jew, one Negro, two newsmen; Wilkinson moderating, 300 Republicans applauding. Nixon answers on the "new Nixon," Agnew, law and order, declining any partisan attack on the convention violence. Shakespeare bars the press, despite Klein, to a room with a window.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 381. Names: Nixon, Wilkinson, Agnew, Shakespeare, Klein.'
+    tags: [name:nixon-richard-m, name:wilkinson-charles-b, name:agnew-spiro-t, name:shakespeare-frank-jr, name:klein-herbert-g]
+  - id: cal.1968-09-04.congo
+    when: Sept. 4
+    date: '1968-09-04'
+    place: paris
+    thread: africa
+    also: [france]
+    c: 'De Gaulle''s note to Couve de Murville, Debré and Messmer: if the Congo-Brazzaville ''government'' or ''head of state'', even provisional, ask France''s help to restore order, it must give it, above all if they also ask Mobutu''s, that is the Americans''; everything to be done to keep the Americans out of Brazzaville, even by proxy.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Sept. 4, 1968, note for Couve de Murville, Debré and Messmer, and 1968 n.69–72. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: Couve de Murville, Debré, Messmer, Mobutu. Check: the place.'
+    tags: [name:couve-de-murville-maurice, name:debre-michel, name:messmer-pierre-a, name:mobutu-joseph-d]
+  - id: cal.1968-09-04.congo-2
+    when: Sept. 4
+    date: '1968-09-04'
+    place: paris
+    thread: africa
+    also: [france]
+    c: 'Draft telegram, revised by de Gaulle, to France''s high representative ambassador at Brazzaville: local authorities may call in Congo-Kinshasa, which France means to keep from subordinating Brazzaville to it and its protectors; France ready to intervene if those acting as head of state, Captain Raoul and Lieutenant Poignet, ask; the position to be made known to whoever takes those duties.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Sept. 4, 1968, draft telegram to the ambassador at Brazzaville, and 1968 n.73. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: de Gaulle, Raoul, Poignet. Check: the place; whether the telegram was sent.'
+    tags: [name:de-gaulle-charles, name:alfred-raoul, name:poignet]
   - id: cal.1968-09-05.elections-1968
     when: Sept. 5
     date: '1968-09-05'
@@ -502,6 +555,70 @@ entries:
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 201–202: all'
     tags: [polity:prc, polity:ussr, polity:cs, a:polity:cs, a:polity:prc]
+  - id: cal.1968-09-05.soviet-union-leadership-3
+    when: Sept. 5
+    date: '1968-09-05'
+    thread: soviet-union-leadership
+    also: [soviet-union-czechoslovakia, yugoslavia, bulgaria]
+    part_of: cal.1968-09-05.soviet-union-leadership
+    c: 'Brezhnev''s further notes: an article in the Western press that Dubček kindled nationalism and freed antisocialist forces, so as to attack him from the West; softening of socialism and the petty-bourgeois milieu to be analyzed; refute theories on the party, bureaucratic socialism and party–state separation; use socialism''s gains; receive socialist ambassadors more often and review their travel limits; invite Zhivkov to Moscow.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 322–24 (№ 79), 344 nn.119–20. Made public: 2016. Names: Brezhnev, Dubček, Zhivkov.'
+    tags: [polity:ussr, polity:cs, polity:yu, polity:bg, name:brezhnev-leonid, name:dubcek-alexander, name:zhivkov-todor, vis:only:ussr, ok:fields-place]
+  - id: cal.1968-09-05.soviet-union-leadership-4
+    when: Sept. 5
+    date: '1968-09-05'
+    thread: soviet-union-leadership
+    also: [soviet-union-czechoslovakia, bulgaria, romania]
+    follows:
+      - cal.1968-09-05.soviet-union-leadership-3
+    part_of: cal.1968-09-05.soviet-union-leadership
+    c: 'The notes go on: figures, 1968, to ''70, ''75, 3 billion cubic meters; oil 9 million tons in ''70, 14.5 in ''75; personnel changes breach Čierna nad Tisou and Moscow, everything moving right; old commentators hold the media; end nationalism, return to internationalism; how the National Assembly will go, why signatures are taken that they made no appeal; honest intellectuals to be won back; relations with Romania sharper, some contacts needed.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 324–25 (№ 79), 344 nn.122–23 (the editors). Made public: 2016. See [[cal.1968-09-05.soviet-union-leadership-3]]. Names: Brezhnev. Check: the figures'' subject is not said; the editors put the gas and oil under no heading.'
+    tags: [polity:ussr, polity:cs, polity:bg, polity:ro, name:brezhnev-leonid, vis:only:ussr, ok:fields-place]
+  - id: cal.1968-09-05.soviet-union-leadership-5
+    when: Sept. 5
+    date: '1968-09-05'
+    place: moscow
+    thread: soviet-union-leadership
+    also: [vietnam]
+    c: The Politburo also changes the rules for travel in the country by socialist ambassadors, and invites a DRV party and government delegation under Lê Duẩn and Phạm Văn Đồng.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 344–45 nn.119, 130 (the editors). Made public: 2016. Names: Lê Duẩn, Phạm Văn Đồng. Check: the place.'
+    tags: [polity:ussr, polity:drv, name:le-duan, name:pham-van-dong, vis:only:ussr]
+  - id: cal.1968-09-05.soviet-union-leadership-6
+    when: Sept. 5
+    date: '1968-09-05'
+    thread: soviet-union-leadership
+    also: [press-and-broadcasting]
+    c: V. G. Afanasyev is confirmed deputy chief editor of Pravda.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 288 n.272 (the editors). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). Names: Afanasyev.'
+    tags: [polity:ussr, name:v-g-afanasyev, vis:only:ussr]
+  - id: cal.1968-09-05.soviet-union-leadership-2
+    when: Sept. 5
+    date: '1968-09-05'
+    place: moscow
+    thread: soviet-union-leadership
+    also: [soviet-union-czechoslovakia]
+    c: The Politburo takes a decision under which V. V. Kuznetsov, as the Council of Ministers' representative, goes repeatedly to Czechoslovakia in 1968-69.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 439 n.64 (the editors: the Politburo, Sept. 5, 1968). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). Names: Kuznetsov.'
+    tags: [polity:ussr, vis:only:ussr, name:kuznetsov-vasily-v]
+  - id: cal.1968-09-05.elections-1968-nixon
+    when: Sept. 5
+    date: '1968-09-05'
+    place: chicago
+    thread: elections-1968-nixon
+    c: 'Chicago, before leaving for California, a press conference. Nixon: criticizing the police or the demonstrators would not help; "What happened in Chicago was not the agony of Chicago," "It was not the agony of the Democratic Party. It was the agony of America. It could have happened in any other city."'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 381–82. Names: Nixon.'
+    tags: [name:nixon-richard-m]
+  - id: cal.1968-09-05.elections-1968-nixon-2
+    when: Sept. 5
+    date: '1968-09-05'
+    place: san-francisco
+    thread: elections-1968-nixon
+    follows:
+      - cal.1968-09-05.elections-1968-nixon
+    c: San Francisco, a smaller motorcade through Chinatown, the advance team sure of no banner like the Hughes-loan one of 1962. At Santa Clara University, the "forgotten Americans" speech.
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 382. Names: Nixon. Check: the day.'
+    tags: [name:nixon-richard-m]
   - id: cal.1968-09-06.court
     when: Sept. 6
     date: '1968-09-06'
@@ -954,7 +1071,7 @@ entries:
     place: paris
     thread: france
     c: 'De Gaulle at the Élysée press conference, on the crisis of May–June: university anarchy, strike pickets of politicized unions, the press and radio, intellectuals and a passive country; the government held the street while he waited for matters to clear; the totalitarians aimed at the regime, their march of May 29 showing it, and his appeal of May 30 and the June elections answered.'
-    n: '[[w.gaulle-discours-et-messages-5]], September 9, 1968, press conference at the Élysée. Names: de Gaulle.'
+    n: '[[w.gaulle-discours-et-messages-5]], September 9, 1968, press conference at the Élysée; [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Sept. 9, 1968 (the press conference). Names: de Gaulle.'
     tags: [name:de-gaulle-charles]
   - id: cal.1968-09-09.france-2
     when: Sept. 9
@@ -1074,13 +1191,13 @@ entries:
     date: '1968-09-09'
     place: paris
     thread: france
-    also: [britain, nigeria]
+    also: [britain, nigeria, tanzania]
     follows:
       - cal.1968-09-09.canada
     c: 'De Gaulle on Nigeria: federations forced on unlike peoples rarely work; why should the Ibos depend on others once the colonizer left; war, blockade and famine make common life hard. France has helped Biafra as far as it could; not recognizing it, leaving Africa''s shaping to Africans, though states of East and West Africa have (Ivory Coast, Gabon, Tanzania, Zambia); recognition not ruled out; perhaps a union with Biafra''s right of self-determination.{1} The Ibos, he says, are Christians with a language of their own; the trouble of forced federations shows too in Canada, Rhodesia, Malaysia and Cyprus.{2}'
     n: '[[w.gaulle-discours-et-messages-5]], September 9, 1968, press conference at the Élysée. Note 68: Ivory Coast, Gabon, Tanzania and Zambia have recognized Biafra and help supply it with arms. See [[cal.1968-09-09.france]]. The order: after [[cal.1968-09-09.canada]], the order of the record as printed ([[w.gaulle-discours-et-messages-5]], September 9, 1968, press conference at the Élysée). Names: de Gaulle.'
     src:
-      c: 323ad144
+      c: 3b1b214d
       rows:
         - 'w.gaulle-discours-et-messages-5 September 9, 1968, press conference at the Élysée: 1, 2'
     tags: [name:de-gaulle-charles]
@@ -1099,6 +1216,20 @@ entries:
       rows:
         - 'w.gaulle-discours-et-messages-5 September 9, 1968, press conference at the Élysée: 1, 2'
     tags: [name:de-gaulle-charles]
+  - id: cal.1968-09-09.soviet-union-leadership
+    when: Sept. 9
+    date: '1968-09-09'
+    thread: soviet-union-leadership
+    c: The Central Committee and Council of Ministers resolve on stronger guarding of arms, ammunition and explosives.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 288 n.276 (the editors).'
+    tags: [polity:ussr]
+  - id: cal.1968-09-09.france-9
+    when: Sept. 9
+    date: '1968-09-09'
+    thread: france
+    c: 'De Gaulle to General Paul Ély on Mme Ély''s death: her goodness, kindness and distinction remembered by all, him and his wife.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Sept. 9, 1968, to Ély, and 1968 n.74. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: Ély, Mme Ély, Yvonne de Gaulle.'
+    tags: [name:ely-paul-h-r, name:mme-paul-ely, name:yvonne-de-gaulle, ok:name-untagged]
   - id: cal.1968-09-10.elections-1968
     when: Sept. 10
     date: '1968-09-10'
@@ -1300,8 +1431,13 @@ entries:
     place: houston
     thread: elections-1968-humphrey
     also: [vietnam]
-    c: 'Houston: Humphrey holds up a newspaper headlined "Troops to Come Home" and repeats his forecast that American soldiers will soon begin to leave Vietnam; the story''s second paragraph has a Marine unit routinely replaced by another. In his hotel room: "I guess I just made a mistake."'
-    n: '[[w.solberg-hubert-humphrey]], 376 ("The very next day" after Philadelphia and Denver, Sept. 9, 375). See [[cal.1968-09-09.elections-1968]]. Names: Humphrey.'
+    c: 'Houston: Humphrey holds up a newspaper headlined "Troops to Come Home" and repeats his forecast that American soldiers will soon begin to leave Vietnam; the story''s second paragraph has a Marine unit routinely replaced by another. In his hotel room: "I guess I just made a mistake."{1} The administration at once says it is not so.{2}'
+    n: '[[w.solberg-hubert-humphrey]], 376 ("The very next day" after Philadelphia and Denver, Sept. 9, 375); [[w.witcover-resurrection-of-richard-nixon]], 386. See [[cal.1968-09-09.elections-1968]]. Names: Humphrey.'
+    src:
+      c: 1628fb17
+      rows:
+        - 'w.solberg-hubert-humphrey 376: ?'
+        - 'w.witcover-resurrection-of-richard-nixon 386: 2'
     tags: [name:humphrey-hubert-h, state:tx, city:houston, a:place:houston]
   - id: cal.1968-09-10.britain
     when: Sept. 10
@@ -1435,6 +1571,57 @@ entries:
       rows:
         - 'w.deng-xiaoping-nianpu-1904 III, 1945: all'
     tags: [polity:prc, name:deng-xiaoping, vis:only:prc, name:huang-yongsheng, name:wu-faxian, name:ye-qun, name:li-zuopeng, a:place:shanghai]
+  - id: cal.1968-09-11.elections-1968-nixon
+    when: Sept. 11
+    date: '1968-09-11'
+    place: nyc
+    thread: elections-1968-nixon
+    c: New York, a morning press conference with Javits and Lindsay, party-unity headlines. Then by air to Raleigh and the University of North Carolina at Chapel Hill, and to Charlotte. Brooke leaves the Southern tour, for pressing Senate business.{1} At Chapel Hill, a computer demonstration.{2}
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 383–85. Names: Nixon, Javits, Lindsay, Brooke.'
+    src:
+      c: 9dae12df
+      rows:
+        - 'w.witcover-resurrection-of-richard-nixon 383–85: 1, 2'
+    tags: [name:nixon-richard-m, name:javits-jacob-k, name:lindsay-john-v, name:brooke-edward-w]
+  - id: cal.1968-09-11.elections-1968-nixon-2
+    when: Sept. 11
+    date: '1968-09-11'
+    place: charlotte
+    thread: elections-1968-nixon
+    also: [testing-npt]
+    follows:
+      - cal.1968-09-11.elections-1968-nixon
+    c: Charlotte, on arrival. Nixon's policy statement calls for postponing Senate ratification of the nonproliferation treaty after the Soviet invasion of Czechoslovakia.
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 385. Names: Nixon.'
+    tags: [name:nixon-richard-m]
+  - id: cal.1968-09-11.elections-1968-nixon-3
+    when: Sept. 11
+    date: '1968-09-11'
+    place: charlotte
+    thread: elections-1968-nixon
+    also: [desegregation-schools]
+    follows:
+      - cal.1968-09-11.elections-1968-nixon-2
+    c: 'Charlotte, WBTV, a taped interview closed to the press, by Alvord of WBTV and Whitehurst of WFMY-TV, shown the next night in the Carolinas. Nixon: the 1954 school decision correct; "freedom of choice" plans that are a subterfuge for segregation not to be condoned; withholding federal funds to force desegregation "should be very scrupulously examined and in many cases I think should be rescinded."'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 384–86. Names: Nixon, Alvord, Whitehurst.'
+    tags: [name:nixon-richard-m, name:ken-alvord, name:charles-whitehurst]
+  - id: cal.1968-09-11.france
+    when: Sept. 11
+    date: '1968-09-11'
+    place: paris
+    thread: france
+    also: [jobs-and-wages]
+    c: 'De Gaulle''s note on employees'' share in profits: the coming law on participation in firms must take up and harmonize the ordinances of 1959 and 1967, both systems kept in substance.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Sept. 11, 1968, note on profit-sharing. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Check: the place.'
+  - id: cal.1968-09-11.canada
+    when: Sept. 11 or after
+    date: '1968-09-11'
+    place: paris
+    thread: canada
+    also: [france]
+    c: 'De Gaulle, on the Ottawa embassy''s telegram of Sept. 11: it is time to let Trudeau know that his francophobe attitude is likely to compromise all relations between Ottawa and Paris for good. The word goes to de Leusse, of the Prime Minister''s cabinet, and Haberer, director of the Foreign Affairs cabinet.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1997]], apostille on the Ottawa embassy''s telegram no. 1042/46 of Sept. 11, 1968. Made public: [[w.gaulle-lettres-notes-et-carnets-1997]] (1997). Names: de Gaulle, Trudeau, de Leusse, Haberer. Check: the day of the apostille. Check: the place. Check: which de Leusse.'
+    tags: [name:de-gaulle-charles, name:trudeau-pierre-elliott, name:de-leusse, name:haberer]
   - id: cal.1968-09-12.elections-1968
     when: Sept. 12
     date: '1968-09-12'
@@ -1542,6 +1729,29 @@ entries:
       - 1968-09-13T02:00Z
     time_band: evening
     time_zone: America/New_York
+  - id: cal.1968-09-12.france
+    when: Sept. 12
+    date: '1968-09-12'
+    place: paris
+    thread: france
+    c: The Sorbonne reopens.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Sept. 12, 1968.'
+  - id: cal.1968-09-12.france-2
+    when: Sept. 12
+    date: '1968-09-12'
+    thread: france
+    c: 'De Gaulle to Senator Béthouart, on his letter of Aug. 30 developing what he had said of the Senate in a recent talk: the new Senate should have powers that give it an important part in the state, but it is something new to be built.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Sept. 12, 1968, to Béthouart, and 1968 n.75. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: Béthouart.'
+    tags: [name:antoine-bethouart]
+  - id: cal.1968-09-12.france-3
+    when: Sept. 12
+    date: '1968-09-12'
+    place: paris
+    thread: france
+    also: [students]
+    c: 'De Gaulle to Jean Foyer, chairman of the Assembly''s law committee, on his letter of Aug. 31 on higher-education reform: approves his will that law secure the state''s authority, teaching fitted to the country''s needs and the university''s independence of partisan pressure; with more freedom in management and participation of all.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Sept. 12, 1968, to Foyer, and 1968 n.76. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: Foyer. Check: the place.'
+    tags: [name:jean-foyer]
   - id: cal.1968-09-13.court-fortas
     when: Sept. 13
     date: '1968-09-13'
@@ -1662,6 +1872,13 @@ entries:
     c: Chen Yi 陈毅 receives Yusuf, Foreign Secretary of Pakistan's Ministry of Foreign Affairs, and gives him a banquet.
     n: '[[w.chen-yi-nianpu]], 1208. Made public: [[w.chen-yi-nianpu]], 1208 (1995; marking not seen). Names: Chen Yi, Yusuf.'
     tags: [polity:prc, polity:pk, name:chen-yi, ok:fields-place, name:yusuf-s-m, a:polity:pk]
+  - id: cal.1968-09-13.albania
+    when: Sept. 13
+    date: '1968-09-13'
+    thread: albania
+    c: Albania breaks with the Warsaw Pact.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Sept. 13, 1968.'
+    tags: [ok:fields-place]
   - id: cal.1968-09-14.vietnam-paris
     when: Sept. 14
     date: '1968-09-14'
@@ -1799,7 +2016,7 @@ entries:
     thread: elections-1968-nixon
     also: [press-and-broadcasting]
     c: 'NBC, *Rowan & Martin''s Laugh-In*: Nixon, on tape, a few seconds: "Sock it to *me*?"'
-    n: 'To check: [[w.nixon-rowan-and-martins-laugh]]; [[w.perlstein-nixonland-2008]]. See [[cal.1968-09-02.elections-1968]]. Names: Nixon.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 375 ("Sock it to me?"). To check: [[w.nixon-rowan-and-martins-laugh]]; [[w.perlstein-nixonland-2008]]. See [[cal.1968-09-02.elections-1968]]. Names: Nixon.'
     tags: [name:nixon-richard-m]
   - id: cal.1968-09-16.space
     when: Sept. 16
@@ -1884,7 +2101,7 @@ entries:
     thread: soviet-union-leadership
     also: [comecon, bulgaria]
     c: Moscow. Brezhnev meets the Bulgarian delegation at Vnukovo, 10:30 a.m., and with Kosygin negotiates with Todor Zhivkov and Zhivko Zhivkov in the new hall of the Central Committee, 11:12 to 2:15; sees Todor Zhivkov off at 3.
-    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 284 (Sept. 16). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 284 (2016). Names: Brezhnev, Kosygin, Todor Zhivkov, Zhivko Zhivkov.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 284 (Sept. 16); [[w.brezhnev-rabochie-i-dnevnikovye]], I, 344 n.120 (the editors: the Zhivkovs on a short visit). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 284 (2016). Names: Brezhnev, Kosygin, Todor Zhivkov, Zhivko Zhivkov.'
     tags: [name:brezhnev-leonid, name:kosygin-aleksei, name:zhivkov-todor, polity:ussr, polity:bg, name:zhivko-zhivkov, a:place:moscow, a:place:vnukovo]
   - id: cal.1968-09-16.china-leadership
     when: Sept. 16
@@ -1949,6 +2166,24 @@ entries:
     c: Paris, Kaunda at UNESCO, the meeting of the Geneva committee of non-governmental organizations, sets out his political, moral and human ideal.
     n: '[[w.gaulle-discours-et-messages-5]], September 17, 1968, toast to Kaunda; 1968 n.77. Names: Kaunda.'
     tags: [name:kaunda-kenneth-d]
+  - id: cal.1968-09-16.africa-2
+    when: Sept. 16–18
+    date: '1968-09-16'
+    place: paris
+    thread: africa
+    also: [france]
+    c: Élysée, de Gaulle receives President Diori of Niger.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Sept. 16–18, 1968. Names: de Gaulle, Diori. Check: the day.'
+    tags: [name:de-gaulle-charles, name:diori-hamani]
+  - id: cal.1968-09-16.afghanistan
+    when: Sept. 16–21
+    date: '1968-09-16'
+    place: paris
+    thread: afghanistan
+    also: [france]
+    c: Élysée, de Gaulle receives Afghanistan's Prime Minister Etemadi.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Sept. 16–18 and 19–21, 1968. Names: de Gaulle, Etemadi. Check: the days; the chronology lists him both in Sept. 16–18 and Sept. 19–21.'
+    tags: [name:de-gaulle-charles, name:etemadi]
   - id: cal.1968-09-16.crime-and-hijacking
     when: Sept. 17
     date: '1968-09-17'
@@ -2104,11 +2339,12 @@ entries:
     thread: france
     also: [zambia]
     c: 'Élysée, President Kaunda of Zambia. De Gaulle: the direct contact gives relations a new character; wants them developed in culture, the economy, science and technology and political ties as close as possible; Kaunda''s views on self-determination and freedom like France''s.{1} Zambia, he says, is very old in its people''s origins and very young as a state.{2}'
-    n: '[[w.gaulle-discours-et-messages-5]], September 17, 1968, toast to Kaunda. See [[cal.1968-09-16.africa]]. Names: de Gaulle, Kaunda.'
+    n: '[[w.gaulle-discours-et-messages-5]], September 17, 1968, toast to Kaunda; [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Sept. 16–18, 1968 (Kaunda at the Élysée). See [[cal.1968-09-16.africa]]. Names: de Gaulle, Kaunda.'
     src:
       c: a70d1e61
       rows:
         - 'w.gaulle-discours-et-messages-5 September 17, 1968, toast to Kaunda: 1, 2'
+        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, Sept. 16–18, 1968: ?'
     tags: [name:de-gaulle-charles, name:kaunda-kenneth-d]
   - id: cal.1968-09-18.crime-and-hijacking-guns
     when: Sept. 18
@@ -2258,6 +2494,15 @@ entries:
     c: 'The case group 专案组 sends up its "Report on the examination of the question of Peng Dehuai 彭德怀''s illicit relations with foreign countries" 《关于彭德怀里通外国问题的审查报告》: in 1959 Peng and Khrushchev 赫鲁晓夫 colluded directly, by design, at Tirana 地拉那; in his talk with Khrushchev Peng viciously attacked the Party''s Three Red Banners 三面红旗 and bared his anti-Party ambition to the Khrushchev revisionists 赫修; Khrushchev attacked our Party and backed Peng to take its leaders'' place; Peng has confessed that he opposed Chairman Mao 毛主席 abroad to make international opinion and win the Khrushchev revisionist clique''s backing, to usurp the Party and the state, seize Chairman Mao''s power, overthrow the dictatorship of the proletariat and restore capitalism.'
     n: '[[w.peng-dehuai-nianpu]], 819. Made public: 1998. Names: Peng Dehuai, Khrushchev, Mao Zedong.'
     tags: [polity:prc, vis:only:prc, name:peng-dehuai, name:khrushchev-nikita-s, name:mao-zedong, ok:fields-place, a:place:tirana]
+  - id: cal.1968-09-18.france
+    when: Sept. 18
+    date: '1968-09-18'
+    place: paris
+    thread: france
+    also: [students]
+    c: 'De Gaulle''s note to Couve de Murville, Malraux, Edgar Faure and Marcellin: university buildings in the Bois de Vincennes are wholly irregular; he had had a restricted council decide to remove the military buildings and restore the château and wood; building there without the Paris Council''s deliberation and consent is illegal; another site to be found at once; the minister said nothing of it at the council that gave the University of Paris land and buildings.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Sept. 18, 1968, note for Couve de Murville, Malraux, Edgar Faure and Marcellin, and 1968 n.77–79. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: Couve de Murville, Malraux, Edgar Faure, Marcellin. Check: the place.'
+    tags: [name:couve-de-murville-maurice, name:malraux-andre, name:faure-edgar-jean, name:raymond-marcellin]
   - id: cal.1968-09-19.elections-1968
     when: Sept. 19
     date: '1968-09-19'
@@ -2265,14 +2510,15 @@ entries:
     place: boston
     thread: elections-1968
     also: [war-opposition]
-    c: Boston, a noon rally on Washington Street. Edward Kennedy, introducing Humphrey, booed and catcalled half an hour by opponents of the war.
-    n: '[[w.zaroulis-who-spoke-up]], 201; [[w.obrien-no-final-victories]], 262 (Edward Kennedy''s first political appearance after his brother''s death, a Humphrey rally in Boston at which both are silenced by angry anti-war hecklers; not the day, the hour, the street or the half hour). Names: Edward Kennedy, Humphrey.'
+    c: 'Boston, a noon rally on Washington Street. Edward Kennedy, introducing Humphrey, booed and catcalled half an hour by opponents of the war.{1} Kennedy shouts that "there is no room for anarchy"; "Sellout!" Humphrey, to the chant of "Bullshit!", turns on those who deny free speech and assembly; Kennedy rides with him to the airport in an open convertible; Humphrey to newsmen: the Goldwaterites were "poor, misguided people," these "intentionally mean anarchists . . . just cowards."{2}'
+    n: '[[w.zaroulis-who-spoke-up]], 201; [[w.obrien-no-final-victories]], 262 (Edward Kennedy''s first political appearance after his brother''s death, a Humphrey rally in Boston at which both are silenced by angry anti-war hecklers; not the day, the hour, the street or the half hour); [[w.witcover-resurrection-of-richard-nixon]], 400–01. Check: Witcover (400) gives Sept. 18. Names: Edward Kennedy, Humphrey.'
     src:
-      c: facbed4d
+      c: 990bf37c
       rows:
-        - 'w.zaroulis-who-spoke-up 201: all'
-        - 'via x.1968-09-22.new-york-times-september-22-1968: all'
+        - 'w.zaroulis-who-spoke-up 201: 1'
+        - 'via x.1968-09-22.new-york-times-september-22-1968: 1'
         - 'w.obrien-no-final-victories 262: ?'
+        - 'w.witcover-resurrection-of-richard-nixon 400–01: 2'
     tags: [name:kennedy-edward-m, name:humphrey-hubert-h, state:ma, city:boston, a:place:boston]
   - id: cal.1968-09-19.china-leadership
     when: Sept. 19
@@ -2304,6 +2550,59 @@ entries:
         - 'w.macfarquhar-maos-last-revolution 274 n.3: all'
         - 'w.mao-zedong-zhuan VI, ch. 77 n.30: ?'
     tags: [polity:prc, vis:only:prc]
+  - id: cal.1968-09-19.soviet-union-leadership
+    when: Sept. 19
+    date: '1968-09-19'
+    place: moscow
+    thread: soviet-union-leadership
+    also: [soviet-union-czechoslovakia, czechoslovakia]
+    c: 'The Politburo, on Czechoslovakia: talk with Dubček, Štrougal and Piller; proposals to keep up contacts. Brezhnev''s notes for his speech and on the 1969 plan and budget: labor resources and pensioners, a balanced currency plan, defense; 10 million tons of wheat, delivered, $750 million; pulp currency spending: 41 million in ''67, 30 in ''68, 55 million rubles in ''69.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 325 (№ 79), 344 n.124 (the editors). Made public: 2016. Names: Brezhnev, Dubček, Štrougal, Piller. Check: the place. Check: who held the talk with Dubček, Štrougal and Piller is not said.'
+    tags: [polity:ussr, polity:cs, name:brezhnev-leonid, name:dubcek-alexander, name:strougal, name:piller, vis:only:ussr]
+  - id: cal.1968-09-19.soviet-union-leadership-2
+    when: Sept. 19
+    date: '1968-09-19'
+    place: moscow
+    thread: soviet-union-leadership
+    also: [soviet-union-agriculture]
+    part_of: cal.1968-09-19.soviet-union-leadership
+    c: 'The notes go on: raise output and cut capital investment; use commissioned capacity; put technical progress to a plenum; cheaper butter, dearer cognac and wine; household services; republics understating output to get more funds; raw materials for heavy industry; oil and gas to the European part; Orenburg gas; licenses; rail and road; irrigation; tractors; timber prices; pensioners in services.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 326–27 (№ 79), 344 n.125 (the editors: Brezhnev proposed the technical-progress question for 1968 or early 1969). Made public: 2016. Names: Brezhnev. Check: the place.'
+    tags: [polity:ussr, name:brezhnev-leonid, vis:only:ussr]
+  - id: cal.1968-09-19.france
+    when: Sept. 19
+    date: '1968-09-19'
+    thread: france
+    c: The government accepts Edgar Faure's orientation bill on higher education.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Sept. 19, 1968. Names: Edgar Faure.'
+    tags: [name:faure-edgar-jean]
+  - id: cal.1968-09-19.africa
+    when: Sept. 19–21
+    date: '1968-09-19'
+    place: paris
+    thread: africa
+    also: [france]
+    c: Élysée, de Gaulle receives Moktar Ould Daddah, President of Mauritania.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Sept. 19–21, 1968, and the year''s introduction. Names: de Gaulle, Ould Daddah. Check: the chronology calls him President of Niger.'
+    tags: [name:de-gaulle-charles, name:daddah-moktar-ould]
+  - id: cal.1968-09-19.somalia
+    when: Sept. 19–21
+    date: '1968-09-19'
+    place: paris
+    thread: somalia
+    also: [france]
+    c: Élysée, de Gaulle receives Somalia's Prime Minister Egal.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Sept. 19–21, 1968. Names: de Gaulle, Egal. Check: the day.'
+    tags: [name:de-gaulle-charles, name:egal-mohammed-ibrahim]
+  - id: cal.1968-09-19.africa-2
+    when: Sept. 19–21
+    date: '1968-09-19'
+    place: paris
+    thread: africa
+    also: [france]
+    c: Élysée, de Gaulle receives President Zinsou of Dahomey.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Sept. 19–21, 1968. Names: de Gaulle, Zinsou. Check: the day.'
+    tags: [name:de-gaulle-charles, name:emile-derlin-zinsou]
   - id: cal.1968-09-20.students-ca
     when: Sept. 20
     date: '1968-09-20'
@@ -2598,6 +2897,15 @@ entries:
       rows:
         - 'w.yang-jisheng-tiandi-fanfu II, 675: all'
     tags: [polity:prc, ok:fields-time, vis:only:prc, a:place:ruijin]
+  - id: cal.1968-09-23.france
+    when: Sept. 23 or later
+    date: '1968-09-23'
+    place: paris
+    thread: france
+    also: [britain]
+    c: 'De Gaulle''s margin note on Debré''s letter of Sept. 23 about inviting ambassadors to the association of French-speaking parliamentarians: his hand forced; he meant an association of ''parliamentarians'' with no governments in it, and now ambassadors are invited, the British one an adversary in Francophony; the thing loses its meaning and turns somewhat derisory, someone (name withheld) talking wildly and the Foreign Ministry letting it go on.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], 1968, marginal note after Sept. 18, on Debré''s letter of Sept. 23, and 1968 n.80. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: Debré. Check: the day; the place; Debré''s letter of Sept. 23 proposes keeping the invitation, on account of the Seychelles and Jersey (note 80).'
+    tags: [name:debre-michel]
   - id: cal.1968-09-24.elections-1968
     when: Sept. 24
     date: '1968-09-24'
@@ -2891,6 +3199,22 @@ entries:
         - 'w.jian-zhou-enlai 588–589: ?'
         - 'via x.1968-09-25.zhou-to-jiang-qing-liu-shaoqi-report: ?'
     tags: [polity:prc, vis:only:prc, name:zhou-enlai, name:jiang-qing, name:liu-shaoqi]
+  - id: cal.1968-09-25.france
+    when: Sept. 25
+    date: '1968-09-25'
+    thread: france
+    c: De Gaulle to Eisenhower, glad he has come through a grave crisis of health, with all wishes, and regards to Mrs. Eisenhower for his wife and himself.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Sept. 25, 1968, to Eisenhower. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: Eisenhower, Mrs. Eisenhower, Yvonne de Gaulle.'
+    tags: [name:eisenhower-dwight-d, name:mamie-eisenhower, name:yvonne-de-gaulle]
+  - id: cal.1968-09-25.france-2
+    when: Sept. 25
+    date: '1968-09-25'
+    place: paris
+    thread: france
+    also: [students]
+    c: 'De Gaulle''s note to Couve de Murville, Edgar Faure and Marcellin: under no pretext is the Sorbonne again to become a theater of political demonstrations; it must be made clear without wavering.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Sept. 25, 1968, note for Couve de Murville, Edgar Faure and Marcellin. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: Couve de Murville, Edgar Faure, Marcellin. Check: the place.'
+    tags: [name:couve-de-murville-maurice, name:faure-edgar-jean, name:raymond-marcellin]
   - id: cal.1968-09-26.transition-and-staff
     when: Sept. 26
     date: '1968-09-26'
@@ -3086,6 +3410,54 @@ entries:
       rows:
         - 'w.yang-jisheng-tiandi-fanfu II, 675: all'
     tags: [polity:prc, vis:only:prc, ok:fields-place, a:place:ruijin]
+  - id: cal.1968-09-26.elections-1968-nixon
+    when: Sept. 26
+    date: '1968-09-26'
+    place: st-louis
+    thread: elections-1968-nixon
+    c: 'St. Louis, Kiel Opera House, a "Youth Wants to Know" forum of 3,700 high school students, taped for commercials, bused in from sixty-eight mostly white suburban districts, few black. Asked about debating, Nixon would not give Wallace a platform; on the "New Politics," Nixon turns it to the "new Nixon": look at the man and answer it yourselves.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 402–03. Names: Nixon, Wallace. Check: the day.'
+    tags: [name:nixon-richard-m, name:wallace-george-c]
+  - id: cal.1968-09-26.elections-1968-nixon-2
+    when: Sept. 26
+    date: '1968-09-26'
+    place: louisville
+    thread: elections-1968-nixon
+    also: [press-and-broadcasting]
+    c: Louisville, a party affair. Ball's resignation from the United Nations to help Humphrey is out; reporters stake out the exits for Nixon's comment, turned away by Ziegler; then the late local news shows an "exclusive interview" taken from a private taping closed to them. Reporters quarrel bitterly with aides over access, on Ball and on Humphrey's telegram.
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 404. Names: Nixon, Ball, Ziegler, Humphrey. Check: the day.'
+    tags: [name:nixon-richard-m, name:ball-george-w, name:ziegler-ronald-l, name:humphrey-hubert-h]
+  - id: cal.1968-09-26.elections-1968-humphrey
+    when: Sept. 26
+    date: '1968-09-26'
+    thread: elections-1968-humphrey
+    also: [press-and-broadcasting]
+    c: 'Humphrey telegraphs Nixon to send a representative to confer with O''Brien on getting round the equal-time rule for debates: the candidates to arrange them, networks covering as they chose, or off television.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 404. Names: Humphrey, Nixon, O''Brien. Check: the day.'
+    tags: [name:humphrey-hubert-h, name:nixon-richard-m, name:obrien-lawrence-f]
+  - id: cal.1968-09-26.france
+    when: Sept. 26
+    date: '1968-09-26'
+    place: versailles
+    thread: france
+    c: De Gaulle presides at the Grand Trianon over the reception for the International Association of French-speaking Parliamentarians.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Sept. 26, 1968.'
+  - id: cal.1968-09-26.canada
+    when: Sept. 26
+    date: '1968-09-26'
+    place: paris
+    thread: canada
+    also: [france]
+    c: 'De Gaulle telegraphs Quebec''s acting Premier Jean-Jacques Bertrand on Daniel Johnson''s death: a very great loss for all the French of France and Canada; no one will forget what Johnson did for their cause and Quebec''s by drawing closer fraternal ties too long loosened; condolences to Bertrand, the government and the people of Quebec.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Sept. 26, 1968, telegram to Bertrand. [[w.gaulle-discours-et-messages-5]], 1969 n.10. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: Bertrand, Daniel Johnson. Check: the place.'
+    tags: [name:jean-jacques-bertrand, name:daniel-johnson]
+  - id: cal.1968-09-26.portugal
+    when: Sept. 26
+    date: '1968-09-26'
+    thread: portugal
+    c: Marcello Caetano succeeds Salazar as President of the Portuguese Council.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Sept. 26, 1968, and the year''s introduction. Names: Caetano, Salazar.'
+    tags: [name:caetano-marcello, name:salazar-antonio-de-oliveira]
   - id: cal.1968-09-27.elections-1968
     when: Sept. 27
     date: '1968-09-27'
@@ -3093,12 +3465,13 @@ entries:
     thread: elections-1968-humphrey
     also: [vietnam]
     c: Portland, Ore. Several hundred students of Reed College and Portland State walk out on Humphrey, "End the War!"
-    n: '[[w.chester-american-melodrama]], 646; [[w.solberg-hubert-humphrey]], 379–80 (Portland, Reed College; Gallup; Ball and Welsh that night). Split under R25b and R17: Chester, 646, gives the night''s work on the speech its own hour ("Shortly after midnight"); it is an entry of Sept. 28. Names: Humphrey.'
+    n: '[[w.chester-american-melodrama]], 646; [[w.solberg-hubert-humphrey]], 379–80 (Portland, Reed College; Gallup; Ball and Welsh that night); [[w.witcover-resurrection-of-richard-nixon]], 406 (Reed College students walk out). Split under R25b and R17: Chester, 646, gives the night''s work on the speech its own hour ("Shortly after midnight"); it is an entry of Sept. 28. Names: Humphrey.'
     src:
+      c: 8d2f772d
       rows:
         - 'w.chester-american-melodrama 646: all'
         - 'w.solberg-hubert-humphrey 379–80: all'
-      c: 8d2f772d
+        - 'w.witcover-resurrection-of-richard-nixon 406: ?'
     tags: [name:humphrey-hubert-h, state:or, a:place:portland]
   - id: cal.1968-09-27.elections-1968-2
     when: Sept. 27
@@ -3242,8 +3615,17 @@ entries:
     thread: west-germany
     also: [france]
     c: De Gaulle goes to Bonn, Sept. 27–28, under the treaty of Jan. 22, 1963.
-    n: '[[w.gaulle-discours-et-messages-5]], chronology, 1968. Names: de Gaulle.'
+    n: '[[w.gaulle-discours-et-messages-5]], chronology, 1968; [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Sept. 27–28, 1968 (the Bonn visit). Names: de Gaulle.'
     tags: [name:de-gaulle-charles]
+  - id: cal.1968-09-27.elections-1968-nixon
+    when: Sept. 27
+    date: '1968-09-27'
+    place: louisville
+    thread: elections-1968-nixon
+    also: [press-and-broadcasting]
+    c: 'Louisville airport, an impromptu news conference. Nixon calls Humphrey''s telegram "kid stuff" from a man behind, a bid to build up Wallace and throw the election into the House. A television man suggests Nixon is "relieved"; Nixon bristles: "I''m not afraid of anybody. . . . don''t plant any words in my mouth." On the leg to Chattanooga Nixon rides the press plane, talking easily.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 404–05. Names: Nixon, Humphrey, Wallace. Check: the day.'
+    tags: [name:nixon-richard-m, name:humphrey-hubert-h, name:wallace-george-c]
   - id: cal.1968-09-28.vietnam-paris
     when: Sept. 28
     date: '1968-09-28'
@@ -3442,7 +3824,7 @@ entries:
     thread: opinion
     also: [elections-1968-polls]
     c: 'Gallup, Sept. 19–24: Nixon 43 percent, Humphrey 28, Wallace 21, undecided 8. South: Wallace 38, Nixon 31, Humphrey 24. Midwest: Nixon 50, Humphrey 27, Wallace 16.'
-    n: '[[w.gallup-poll]], III, 2162. Names: Nixon, Humphrey, Wallace.'
+    n: '[[w.gallup-poll]], III, 2162; [[w.witcover-resurrection-of-richard-nixon]], 405. Names: Nixon, Humphrey, Wallace.'
     tags: [name:nixon-richard-m, name:humphrey-hubert-h, name:wallace-george-c]
   - id: cal.1968-09-29.elections-1968
     when: Sept. 29
@@ -3698,10 +4080,10 @@ entries:
     place: salt-lake-city
     thread: elections-1968
     also: [vietnam]
-    c: 'Salt Lake City, taped for NBC, broadcast that evening: Humphrey, as President, would stop the bombing of the North "as an acceptable risk for peace," since it could lead to success in the negotiations;{1} before it, "key importance" on evidence, "direct or indirect, by word or deed," of Communist willingness to restore the DMZ;{2} the bombing resumed on a showing of bad faith.{3} Nixon to Johnson by telephone, 6:45 p.m.: any change in policy? Johnson: none; he has not read the speech.{4} Humphrey to Johnson, 7:30, minutes before the broadcast.{5} Johnson to Ball, 8:15: "they would have to give me direct or indirect, word or deed."{6} The half hour costs the national committee $100,000; its appeal for funds brings in $150,000, in gifts averaging $14.{7}'
-    n: '[Johnson and Nixon, 6:45 p.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-richard-nixon-september-30-1968), Conversation WH6809-04-13433 (Miller Center); [Johnson and Humphrey, 7:30 p.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-hubert-humphrey-and-office-secretary-september), Conversation WH6809-04-13435 (Miller Center); [Johnson and Ball, 8:15 p.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-george-ball-october-1-1968), Conversation WH6809-04-13436 (Miller Center). FRUS 1964–68, VII, docs. [38](https://history.state.gov/historicaldocuments/frus1964-68v07/d38), [39](https://history.state.gov/historicaldocuments/frus1964-68v07/d39), [40](https://history.state.gov/historicaldocuments/frus1964-68v07/d40), [41](https://history.state.gov/historicaldocuments/frus1964-68v07/d41), [42](https://history.state.gov/historicaldocuments/frus1964-68v07/d42) (Johnson to Dirksen, Oct. 1). *New York Times*, [Oct. 1, 1968](https://timesmachine.nytimes.com/timesmachine/1968/10/01/issue.html) (the text). [[w.ball-past-has-another-pattern]], 446–47 (Ball''s language; his call to Johnson, Johnson on the line with Nixon); [[w.chester-american-melodrama]], 648–50 (the three paragraphs; Harriman''s spokesman: nothing to upset the negotiations; $150,000 from the appeal); [[w.clifford-counsel-to-the-president-2]], 572 (the key passage quoted; Ball''s proposal behind it; Johnson asks Clifford the next day); [[w.humphrey-education-of-a-public-1976]], 400–403, 493 n.11 (the speech''s making; Ball''s call to Harriman; the call to Johnson about fifteen minutes before: "I gather you''re not asking my advice"; the text); [[w.solberg-hubert-humphrey]], 383–85 (the text, "by deed or word"; the taping, the seal off, the first taping used; Ball''s call to Johnson, the line busy with Nixon; Humphrey''s, later: "You know, we have other qualifications than the DMZ—the infiltration rate and others"; Ball''s "deep briefing"; the *Deseret News*: "HHH to Halt Bombing"; not NBC, the hours, the negotiations or the resumption); [[w.white-making-of-the-president-1969]], 354–56 (the $100,000; the call to Johnson fifteen minutes before); [[w.califano-triumph-and-tragedy-of]], 325 (his aides tell reporters it commits him to a halt without qualification; introduced as the candidate, no flag or seal; not cleared with Johnson); [[w.zelizer-fierce-urgency-of-now]], 311–12; [[w.bernstein-guns-or-butter]], 516–17 (Ball reads it to Johnson; the passage quoted); [[w.mann-walls-of-jericho]], 490 (Sept. 30, a half hour of network time; Humphrey "willing" to stop the bombing); [[w.nixon-rn]], 318 (Salt Lake City, Sept. 30, televised: the bombing stopped "as an acceptable risk for peace"); [[w.zaroulis-who-spoke-up]], 202 (Sept. 30, Salt Lake City, taped: a halt to the bombing if Hanoi gave "some sign" of "serious" negotiations; an "acceptable risk for peace"; Humphrey introduced as the candidate, not the Vice President); [[w.chester-american-melodrama]], 646, 650; [[w.white-making-of-the-president-1969]], 354 (the cost). Check: Bernstein, 516, puts the speech "on the 25th.". Check: Mann, 490, has the campaign raise $100,000 for the half hour. Check: Solberg, 384, prints "by deed or word," the entry "by word or deed.". Check: Solberg, 384, has Ball reach Johnson first, after Johnson''s talk with Nixon, and Humphrey call later. To check: [[w.johns-price-of-loyalty]]. See [[cal.1968-09-02.elections-1968]]. Names: Humphrey, Nixon, Johnson, Ball. Check: Ball has himself telephoning Johnson in the afternoon, Humphrey retaping, to read him the passage.'
+    c: 'Salt Lake City, taped for NBC, broadcast that evening: Humphrey, as President, would stop the bombing of the North "as an acceptable risk for peace," since it could lead to success in the negotiations;{1} before it, "key importance" on evidence, "direct or indirect, by word or deed," of Communist willingness to restore the DMZ;{2} the bombing resumed on a showing of bad faith.{3} Nixon to Johnson by telephone, 6:45 p.m.: any change in policy? Johnson: none; he has not read the speech.{4} Humphrey to Johnson, 7:30, minutes before the broadcast.{5} Johnson to Ball, 8:15: "they would have to give me direct or indirect, word or deed."{6} The half hour costs the national committee $100,000; its appeal for funds brings in $150,000, in gifts averaging $14.{7} Ball, O''Brien and Harris persuaded Humphrey to call for a halt; Connell and Rowe take the conditions as a hawk''s. Money and pledges flow in, enough to plan a second telecast.{8}'
+    n: '[Johnson and Nixon, 6:45 p.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-richard-nixon-september-30-1968), Conversation WH6809-04-13433 (Miller Center); [Johnson and Humphrey, 7:30 p.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-hubert-humphrey-and-office-secretary-september), Conversation WH6809-04-13435 (Miller Center); [Johnson and Ball, 8:15 p.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-george-ball-october-1-1968), Conversation WH6809-04-13436 (Miller Center). FRUS 1964–68, VII, docs. [38](https://history.state.gov/historicaldocuments/frus1964-68v07/d38), [39](https://history.state.gov/historicaldocuments/frus1964-68v07/d39), [40](https://history.state.gov/historicaldocuments/frus1964-68v07/d40), [41](https://history.state.gov/historicaldocuments/frus1964-68v07/d41), [42](https://history.state.gov/historicaldocuments/frus1964-68v07/d42) (Johnson to Dirksen, Oct. 1). *New York Times*, [Oct. 1, 1968](https://timesmachine.nytimes.com/timesmachine/1968/10/01/issue.html) (the text). [[w.ball-past-has-another-pattern]], 446–47 (Ball''s language; his call to Johnson, Johnson on the line with Nixon); [[w.chester-american-melodrama]], 648–50 (the three paragraphs; Harriman''s spokesman: nothing to upset the negotiations; $150,000 from the appeal); [[w.clifford-counsel-to-the-president-2]], 572 (the key passage quoted; Ball''s proposal behind it; Johnson asks Clifford the next day); [[w.humphrey-education-of-a-public-1976]], 400–403, 493 n.11 (the speech''s making; Ball''s call to Harriman; the call to Johnson about fifteen minutes before: "I gather you''re not asking my advice"; the text); [[w.solberg-hubert-humphrey]], 383–85 (the text, "by deed or word"; the taping, the seal off, the first taping used; Ball''s call to Johnson, the line busy with Nixon; Humphrey''s, later: "You know, we have other qualifications than the DMZ—the infiltration rate and others"; Ball''s "deep briefing"; the *Deseret News*: "HHH to Halt Bombing"; not NBC, the hours, the negotiations or the resumption); [[w.white-making-of-the-president-1969]], 354–56 (the $100,000; the call to Johnson fifteen minutes before); [[w.califano-triumph-and-tragedy-of]], 325 (his aides tell reporters it commits him to a halt without qualification; introduced as the candidate, no flag or seal; not cleared with Johnson); [[w.zelizer-fierce-urgency-of-now]], 311–12; [[w.bernstein-guns-or-butter]], 516–17 (Ball reads it to Johnson; the passage quoted); [[w.mann-walls-of-jericho]], 490 (Sept. 30, a half hour of network time; Humphrey "willing" to stop the bombing); [[w.nixon-rn]], 318 (Salt Lake City, Sept. 30, televised: the bombing stopped "as an acceptable risk for peace"); [[w.zaroulis-who-spoke-up]], 202 (Sept. 30, Salt Lake City, taped: a halt to the bombing if Hanoi gave "some sign" of "serious" negotiations; an "acceptable risk for peace"; Humphrey introduced as the candidate, not the Vice President); [[w.chester-american-melodrama]], 646, 650; [[w.white-making-of-the-president-1969]], 354 (the cost); [[w.witcover-resurrection-of-richard-nixon]], 406–07. Check: Bernstein, 516, puts the speech "on the 25th.". Check: Mann, 490, has the campaign raise $100,000 for the half hour. Check: Solberg, 384, prints "by deed or word," the entry "by word or deed.". Check: Solberg, 384, has Ball reach Johnson first, after Johnson''s talk with Nixon, and Humphrey call later. To check: [[w.johns-price-of-loyalty]]. See [[cal.1968-09-02.elections-1968]]. Names: Humphrey, Nixon, Johnson, Ball, O''Brien, Harris. Check: Ball has himself telephoning Johnson in the afternoon, Humphrey retaping, to read him the passage.'
     src:
-      c: 12b16800
+      c: 1e39f9c0
       rows:
         - 'https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-richard-nixon-september-30-1968: 1, 2, 3, 4, 5, 6'
         - 'https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-hubert-humphrey-and-office-secretary-september: 1, 2, 3, 4, 5, 6'
@@ -3723,7 +4105,8 @@ entries:
         - 'w.zaroulis-who-spoke-up 202: 1'
         - 'w.chester-american-melodrama 646, 650: 7'
         - 'w.white-making-of-the-president-1969 354: 7'
-    tags: [name:humphrey-hubert-h, name:nixon-richard-m, name:johnson-lyndon-b, name:ball-george-w, state:ut, city:salt-lake-city, ok:note-substance, a:place:salt-lake-city, a:place:dmz]
+        - 'w.witcover-resurrection-of-richard-nixon 406–07: 1, 2, 3, 4, 5, 6, 7, 8'
+    tags: [name:humphrey-hubert-h, name:nixon-richard-m, name:johnson-lyndon-b, name:ball-george-w, state:ut, city:salt-lake-city, ok:note-substance, a:place:salt-lake-city, a:place:dmz, name:obrien-lawrence-f, name:harris-fred-r]
     short: Salt Lake City
     time_range:
       - 1968-09-30T23:00Z
@@ -3864,11 +4247,12 @@ entries:
     thread: elections-1968-humphrey
     also: [vietnam-paris]
     c: For the Salt Lake City speech, Ball sends Fitzgibbons of Lehman Brothers to Paris to get Harriman's and Vance's assurance that the key passage would not prejudice the negotiations, and that they would say so publicly if Humphrey were attacked for it, by Ball's account.
-    n: '[[w.ball-past-has-another-pattern]], 446. Check: the day. See [[cal.1968-09-30.elections-1968]]. Names: Ball, Harriman, Vance, Humphrey.'
+    n: '[[w.ball-past-has-another-pattern]], 446; [[w.witcover-resurrection-of-richard-nixon]], 406 (Ball and Harriman). Check: the day. See [[cal.1968-09-30.elections-1968]]. Names: Ball, Harriman, Vance, Humphrey.'
     src:
       c: f0f9acbb
       rows:
         - 'w.ball-past-has-another-pattern 446: all'
+        - 'w.witcover-resurrection-of-richard-nixon 406: ?'
     tags: [name:ball-george-w, name:harriman-w-averell, name:vance-cyrus, name:humphrey-hubert-h, a:place:salt-lake-city, a:place:paris]
   - id: cal.1968-09.elections-1968-6
     when: Sept., early
@@ -3900,13 +4284,14 @@ entries:
     when: Sept.
     date: 1968-09
     thread: elections-1968-nixon
-    c: Hess sent to Agnew's staff after "squishy-soft on Communism";{1} Evans and Novak report he is there to look after Agnew.{2}
-    n: '[[w.chester-american-melodrama]], 628–29. To check: Evans and Novak, column on Hess and Agnew, September 1968 (cited by [[w.chester-american-melodrama]], 628). See [[cal.1968-09.elections-1968]]. Names: Hess, Agnew, Evans, Novak. Check: the day.'
+    c: Hess sent to Agnew's staff after "squishy-soft on Communism";{1} Evans and Novak report he is there to look after Agnew.{2} Agnew at first suspicious of the watchdog.{3}
+    n: '[[w.chester-american-melodrama]], 628–29; [[w.witcover-resurrection-of-richard-nixon]], 390 (Hess to watch Agnew, Agnew''s suspicion). To check: Evans and Novak, column on Hess and Agnew, September 1968 (cited by [[w.chester-american-melodrama]], 628). See [[cal.1968-09.elections-1968]]. Names: Hess, Agnew, Evans, Novak. Check: the day.'
     src:
-      c: 78580d68
+      c: f7406ad8
       rows:
         - 'w.chester-american-melodrama 628–29: 1, 2'
         - 'via x.1968-09.evans-and-novak-column-on-hess-and-agnew-septemb: 2'
+        - 'w.witcover-resurrection-of-richard-nixon 390: 3'
     tags: [name:hess-stephen, name:agnew-spiro-t, name:evans-rowland-jr, name:novak-robert-d]
   - id: cal.1968-09.jobs-and-wages
     when: Sept.
@@ -4027,8 +4412,13 @@ entries:
     at: before 1968-09-21
     place: chicago
     thread: elections-1968-wallace
-    c: 'Chicago, four weeks after the convention: Wallace''s motorcade through the Loop, then, in the evening, Cicero, Ill.: the schools, the open housing law to be repealed, "a man''s home is still his castle." A youth with a McCarthy placard set upon in the crowd.'
-    n: '[[w.white-making-of-the-president-1969]], 348–50 (the signs: "POLISH WANT WALLACE"). Check: the day. Names: Wallace.'
+    c: 'Chicago, four weeks after the convention: Wallace''s motorcade through the Loop, then, in the evening, Cicero, Ill.: the schools, the open housing law to be repealed, "a man''s home is still his castle." A youth with a McCarthy placard set upon in the crowd.{1} Sept. 30. The motorcade through the Loop, eight blocks, to chants of "Wallace is a pig!"; hostile signs; at a Western Electric plant in Cicero several thousand, a girl''s antiwar sign torn up and young toughs calling her "New York Jew."{2}'
+    n: '[[w.white-making-of-the-president-1969]], 348–50 (the signs: "POLISH WANT WALLACE"); [[w.witcover-resurrection-of-richard-nixon]], 409–10 (the Loop motorcade, Cicero, the girl with the antiwar sign). Check: the day. Names: Wallace.'
+    src:
+      c: 9cf49a71
+      rows:
+        - 'w.white-making-of-the-president-1969 348–50: ?'
+        - 'w.witcover-resurrection-of-richard-nixon 409–10: 2'
     tags: [name:wallace-george-c, state:il, city:chicago, a:place:chicago, a:place:cicero]
   - id: cal.1968-09.elections-1968-19
     when: Sept.
@@ -4186,13 +4576,14 @@ entries:
     date: 1968-09
     thread: republican-party
     also: [elections-1968]
-    c: 'Hatfield, in the *Ripon Forum*, on Nixon''s "honorable peace": "voters should not be forced to go to the polls with their fingers crossed."'
-    n: '[[w.zaroulis-who-spoke-up]], 202. Check: the issue; Zaroulis and Sullivan cite the *New York Times* of Sept. 29, 1968. Names: Hatfield, Nixon.'
+    c: 'Hatfield, in the *Ripon Forum*, on Nixon''s "honorable peace": "voters should not be forced to go to the polls with their fingers crossed."{1} Hatfield had agreed to second Nixon''s name and be a surrogate among peace groups on assurances that Nixon would speak on broadening the Saigon government and the Paris talks, de-Americanization and nonmilitary means; disappointed, Hatfield writes: "The Paris peace talks should not become the skirt for timid men to hide behind."{2}'
+    n: '[[w.zaroulis-who-spoke-up]], 202; [[w.witcover-resurrection-of-richard-nixon]], 407–08. Check: the issue; Zaroulis and Sullivan cite the *New York Times* of Sept. 29, 1968. Names: Hatfield, Nixon.'
     src:
-      c: d706c969
+      c: 2eb5209e
       rows:
-        - 'w.zaroulis-who-spoke-up 202: all'
-        - 'via x.1968-09-29.new-york-times-september-29-1968: all'
+        - 'w.zaroulis-who-spoke-up 202: 1'
+        - 'via x.1968-09-29.new-york-times-september-29-1968: 1'
+        - 'w.witcover-resurrection-of-richard-nixon 407–08: 2'
     tags: [name:hatfield-mark-o, name:nixon-richard-m]
   - id: cal.1968-09.war-opposition
     when: Sept.
@@ -4651,3 +5042,268 @@ entries:
     c: Dirksen withdraws his support of Fortas and will not vote to shut off debate. By Califano's account.
     n: '[[w.califano-triumph-and-tragedy-of]], 317. See [[cal.1968-09-13.court-fortas]]. Names: Dirksen, Fortas. Check: the day.'
     tags: [name:dirksen-everett, name:fortas-abe]
+  - id: cal.1968-09.soviet-union
+    when: Sept.
+    date: 1968-09
+    thread: soviet-union
+    also: [east-germany, defense-soviet-forces]
+    c: The Soviet ambassador to East Germany is made a member of the Group of Soviet Forces' Military Council.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 71 (the editors'' n.92). Made public: 2016.'
+    tags: [polity:ussr, vis:only:ussr]
+  - id: cal.1968-09.soviet-union-leadership
+    when: Sept.
+    date: 1968-09
+    thread: soviet-union-leadership
+    also: [soviet-union-czechoslovakia]
+    c: The Soviet Central Committee's propaganda department prepares the first issue of the book On the Events in Czechoslovakia, the White Book, which is distributed in Czechoslovakia.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 438 n.52 (the editors: the first issue, early Sept. 1968). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). Names: Yakovlev. Check: the day.'
+    tags: [polity:ussr, ok:fields-at]
+  - id: cal.1968-09.elections-1968-nixon
+    when: Sept., mid-month
+    date: 1968-09
+    at: before 1968-09-11
+    place: nyc
+    thread: elections-1968-nixon
+    c: 'Twenty-two $1,000-a-plate dinners, the campaign''s largest fund-raising event: Nixon speaks from New York on closed-circuit television. $5.5 million, so that nothing need be borrowed.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 367. Names: Nixon, Stans.'
+    tags: [name:nixon-richard-m, name:stans-maurice-h]
+  - id: cal.1968-09.elections-1968-nixon-2
+    when: Sept., early
+    date: 1968-09
+    at: before 1968-09-01
+    thread: elections-1968-nixon
+    c: Texas. Nixon agents, camped on Connally's doorstep once the convention ends, Tower and LaRue among them, woo Connally with persuasion and a spoken or implied promise of a major post. Connally plays ball, soon helping bring oilmen into the Nixon hierarchy in Texas, and other money men and politicians. Nixon wants a prominent Democrat in the Cabinet, Connally for Defense if he can help carry Texas; later in the fall, talking of a bipartisan Cabinet, plans on him.
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 373–74. Names: Connally, Nixon, Tower, LaRue. Check: the days.'
+    tags: [name:connally-john, name:nixon-richard-m, name:tower-john-g, name:larue-frederick-c]
+  - id: cal.1968-09.elections-1968-nixon-3
+    when: Sept.–Oct.
+    date: 1968-09
+    thread: elections-1968-nixon
+    also: [press-and-broadcasting]
+    c: 'The press operation: Klein in the New York headquarters phoning down strategy, Ziegler traveling and carrying out the day''s plays; Ziegler, having no newsman''s hang-up, sides with the Nixon team against the press. Three chartered Boeing 727s: the *Tricia* for candidate and staff, the *Julie* for the writing press, at its expense, and one for radio, television and photographers; few pool reporters aboard the *Tricia*, news conferences few, speech handouts and position papers ground out.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 375–79. Names: Klein, Ziegler, Nixon.'
+    tags: [name:klein-herbert-g, name:ziegler-ronald-l, name:nixon-richard-m, ok:fields-place]
+  - id: cal.1968-09.elections-1968-nixon-4
+    when: Sept., early
+    date: 1968-09
+    at: before 1968-09-01
+    thread: elections-1968-nixon
+    also: [press-and-broadcasting]
+    c: Aboard the *Tricia*. Lisagor, Ottenad and Witcover, pool reporters, greet Nixon uninvited; Nixon, a bit uneasy, talks cordially, telling of a planned whistle-stop in the Midwest. Ziegler takes their pool report to Nixon; Witcover asks what right Ziegler had; Ziegler concedes the point, assures them it will not recur.
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 378–79. Names: Lisagor, Ottenad, Witcover, Nixon, Ziegler.'
+    tags: [name:peter-lisagor, name:tom-ottenad, name:witcover-jules, name:nixon-richard-m, name:ziegler-ronald-l]
+  - id: cal.1968-09.elections-1968-nixon-5
+    when: Sept., early
+    date: 1968-09
+    at: before 1968-09-01
+    place: houston
+    thread: elections-1968-nixon
+    c: 'En route to Houston. Nixon to the pool reporters: "I will not mention Wallace," "but I am going to frontally say what is the difference, what is the diametric difference between Nixon and Humphrey." Before 30,000 Texans at the Miller Memorial Amphitheater, taking up Wallace''s "not a dime''s worth of difference," turns it on Humphrey against the last four years.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 382. Names: Nixon, Wallace, Humphrey. Check: the day, probably Sept. 6.'
+    tags: [name:nixon-richard-m, name:wallace-george-c, name:humphrey-hubert-h]
+  - id: cal.1968-09.elections-1968-nixon-6
+    when: Sept., early
+    date: 1968-09
+    at: before 1968-09-01
+    place: houston
+    thread: elections-1968-nixon
+    c: 'Houston, a press conference. Morton: the candidate must not let "this heady wine" of crowds keep him from being definitive, and Republicans must not "sit on your duffs" as in 1948. Brooke agrees. Both tell Nixon he may be trimming too far and building a negative image.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 382–83. Names: Morton, Brooke, Nixon. Check: the day.'
+    tags: [name:morton-thruston-b, name:brooke-edward-w, name:nixon-richard-m]
+  - id: cal.1968-09.elections-1968-nixon-7
+    when: Sept.
+    date: 1968-09
+    thread: elections-1968-nixon
+    c: 'Nixon, answering the Morton–Brooke concerns spread by the press: "I have now taken positions, completely forthright positions, on one hundred and sixty-seven major issues in this campaign," "more than any of the other candidates . . . I will continue to do so."'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 383. Names: Nixon, Morton, Brooke.'
+    tags: [name:nixon-richard-m, name:morton-thruston-b, name:brooke-edward-w]
+  - id: cal.1968-09.elections-1968-nixon-8
+    when: Sept., after Sept. 11
+    date: 1968-09
+    at: after 1968-09-11
+    thread: elections-1968-nixon
+    also: [desegregation-schools, press-and-broadcasting]
+    c: 'Brooke, on Nixon''s Charlotte words, says he will ask him: "I just wonder what he had in mind," "that would be more effective." Reporters seek a clarifying press conference; aides put them off.{1} After Agnew''s "soft on Communism" too, Nixon declines to hold a press conference; asked whether Nixon is "withdrawing from us," Ziegler: "Not at all, certainly not."{2}'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 386, 391. Names: Brooke, Nixon, Agnew, Ziegler.'
+    src:
+      c: ea36a21f
+      rows:
+        - 'w.witcover-resurrection-of-richard-nixon 386, 391: 1, 2'
+    tags: [name:brooke-edward-w, name:nixon-richard-m, ok:fields-place, name:agnew-spiro-t, name:ziegler-ronald-l]
+  - id: cal.1968-09.elections-1968-nixon-9
+    when: Sept.
+    date: 1968-09
+    at: after 1968-09-08
+    place: rochester
+    thread: elections-1968-nixon
+    c: 'Dirksen and Ford, on Capitol Hill, say they do not think Humphrey soft on Communism. Agnew, told by the strategists to drop the line, calls a press conference in Rochester, N.Y., and backs down: he had not recalled what the words had meant; "If I left the impression that the Vice President is not a loyal American," "I want to rectify that. . . . I said ''squishy soft'' and I''m not proud of it."'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 387. Names: Dirksen, Ford, Agnew, Humphrey.'
+    tags: [name:dirksen-everett, name:ford-gerald-r, name:agnew-spiro-t, name:humphrey-hubert-h]
+  - id: cal.1968-09.elections-1968-nixon-10
+    when: Sept.
+    date: 1968-09
+    at: after 1968-09-11
+    place: hawaii
+    thread: elections-1968-nixon
+    also: [press-and-broadcasting]
+    c: 'The "fat Jap" remark, to Oishi, an old Annapolis press-corps associate dozing on the plane to Hawaii: Oishi, telling his wife, who is furious, lets reporters use it. It runs at the foot of a *Washington Post* story; Matsunaga, Hawaii''s Democratic Congressman, howls.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 387–88. Names: Agnew, Oishi, Matsunaga.'
+    tags: [name:agnew-spiro-t, name:gene-oishi, name:matsunaga-spark-m]
+  - id: cal.1968-09.elections-1968-nixon-11
+    when: Sept.
+    date: 1968-09
+    at: after 1968-09-11
+    place: maui
+    thread: elections-1968-nixon
+    also: [press-and-broadcasting]
+    c: 'Maui. Agnew discards his speech at a luau and apologizes almost tearfully to several hundred Hawaiians: his father a poor Greek immigrant, the remark harmless "locker-room humor." Later to reporters: Polish-Americans call each other "Polacks," and "Some of my best friends are Jewish!" At a get-together in Agnew''s suite, argument over the war, dissent and slurs; Bigart: "Locker-room humor should never be equated with running for Vice President of the United States." Agnew agrees.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 388. Names: Agnew, Bigart.'
+    tags: [name:agnew-spiro-t, name:bigart-homer]
+  - id: cal.1968-09.elections-1968-nixon-12
+    when: Sept.
+    date: 1968-09
+    at: after 1968-09-11
+    place: hawaii
+    thread: elections-1968-nixon
+    also: [press-and-broadcasting]
+    c: 'Kauai. Agnew tries to pass off the "fat Jap" remark as an old statehouse joke: "I referred to him in certain slang they use themselves." Oishi tells colleagues he had never been called that before; leaving Honolulu, as the pilot points out Pearl Harbor, Oishi shouts at an Agnew staffer: "Bombs away!"'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 388–89. Names: Agnew, Oishi.'
+    tags: [name:agnew-spiro-t, name:gene-oishi]
+  - id: cal.1968-09.elections-1968-nixon-13
+    when: Sept.
+    date: 1968-09
+    thread: elections-1968-nixon
+    also: [press-and-broadcasting]
+    c: Charles Quinn of NBC, aboard Agnew's plane, sets the gaffes to "Love and Marriage"; reporters on Nixon's plane have Nixon singing of "Squishy-soft on Communism" to "Can't Keep My Eyes Off of You."
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 389. Names: Quinn, Agnew, Nixon.'
+    tags: [name:charles-quinn, name:agnew-spiro-t, name:nixon-richard-m]
+  - id: cal.1968-09.elections-1968-nixon-15
+    when: Sept., some days after Sept. 11
+    date: 1968-09
+    at: after 1968-09-11
+    thread: elections-1968-nixon
+    also: [desegregation-schools]
+    c: 'A press conference, days after Charlotte. Nixon backs off: as President he would approve withholding federal aid from districts using local subterfuge to avoid integration, not as an economic tool to force integration "in a positive way through bussing and the like."'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 391. Names: Nixon.'
+    tags: [name:nixon-richard-m, ok:fields-place]
+  - id: cal.1968-09.elections-1968-nixon-16
+    when: Sept., some days after Sept. 11
+    date: 1968-09
+    at: after 1968-09-11
+    thread: elections-1968-nixon
+    c: 'The same press conference. Nixon: Agnew has retracted "soft on Communism"; they will question policies, not loyalty. On O''Brien, who charged on a national television panel that Nixon woos the Wallace vote: Humphrey might make O''Brien and his hatchetmen more responsible. His aim is black voters; "law and order" no racist code, since blacks suffer most from street crime. Reports from the South of Humphrey–Wallace collusion to deny Nixon electoral votes and throw the election into the House.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 391–92. Names: Nixon, Agnew, O''Brien, Humphrey, Wallace.'
+    tags: [name:nixon-richard-m, name:agnew-spiro-t, name:obrien-lawrence-f, name:humphrey-hubert-h, name:wallace-george-c]
+  - id: cal.1968-09.elections-1968-nixon-17
+    when: Sept.
+    date: 1968-09
+    thread: elections-1968-nixon
+    also: [press-and-broadcasting]
+    c: 'Nixon: nationally televised debates between the two major candidates are in the public interest, but Congress must vote an equal-time exemption that does not give a third or fourth party equal time: "not a three-way debate in any way." Nixon will not debate Humphrey while ahead; Wallace the excuse. Humphrey wants the debates, two-way or three-way, and sinks in the polls.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 392–93. Names: Nixon, Humphrey, Wallace.'
+    tags: [name:nixon-richard-m, name:humphrey-hubert-h, name:wallace-george-c]
+  - id: cal.1968-09.elections-1968-nixon-18
+    when: Sept.
+    date: 1968-09
+    place: philadelphia
+    thread: elections-1968-nixon
+    also: [press-and-broadcasting]
+    c: 'Philadelphia, a panel show. McKinney, a talk-show host and columnist, asks why Nixon has not faced an uncontrolled network panel for nearly two years. Nixon: "I''ve done those quiz shows," "until they were coming out of my ears"; 240 hand-picked Republicans cheer. McKinney: Nixon asks voters to go to the polls "with a wink and a smile" on Vietnam. Afterward McKinney: the show "very slick."'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 394–95. Names: Nixon, McKinney. Check: the month.'
+    tags: [name:nixon-richard-m, name:jack-mckinney]
+  - id: cal.1968-09.elections-1968-nixon-19
+    when: Sept.
+    date: 1968-09
+    place: philadelphia
+    thread: elections-1968-nixon
+    c: 'The same panel. A Camden reporter raises the Genovese flap of the 1965 New Jersey governor''s race. Nixon: academic freedom, but no state university employee may "call for" an enemy''s victory on campus. McKinney: Genovese had not "called for" it; Nixon quotes him, he would "welcome the impending victory."'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 394. Names: Nixon, McKinney.'
+    tags: [name:nixon-richard-m, name:jack-mckinney]
+  - id: cal.1968-09.elections-1968-nixon-20
+    when: Sept., late
+    date: 1968-09
+    at: before 1968-09-21
+    place: philadelphia
+    thread: elections-1968-nixon
+    c: 'North Philadelphia, an early-morning stop at a new shopping-center site, to see "black capitalism," billed a rally; fewer than thirty blacks come; Ziegler calls it an "education tour." In the white suburbs the same day Nixon: "You are fortunate people, but you know that in the great cities of America there is terrible poverty"; Washington "the crime capital of the world."{1} In the suburbs too: "You can''t be an island in the world."{2}'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 397. Names: Nixon, Ziegler.'
+    src:
+      c: 11baff95
+      rows:
+        - 'w.witcover-resurrection-of-richard-nixon 397: 1, 2'
+    tags: [name:nixon-richard-m, name:ziegler-ronald-l, ok:fields-time]
+  - id: cal.1968-09.elections-1968-humphrey-7
+    when: Sept., late
+    date: 1968-09
+    at: before 1968-09-21
+    place: illinois
+    thread: elections-1968-humphrey
+    c: 'Springfield, Ill., the Lincoln home steps. Humphrey calls for debates "in the tradition of the Lincoln-Douglas debates," shouting "Mr. Nixon, where do you stand?" on civil rights, farms and the nonproliferation treaty; Nixon, "the fastest-moving target," should come out of his storm cellar.{1} Humphrey: "Mr. Nixon is having his own debate."{2}'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 401. Names: Humphrey, Nixon. Check: the day.'
+    src:
+      c: cc905746
+      rows:
+        - 'w.witcover-resurrection-of-richard-nixon 401: 1, 2'
+    tags: [name:humphrey-hubert-h, name:nixon-richard-m]
+  - id: cal.1968-09.elections-1968-humphrey-8
+    when: Sept., late
+    date: 1968-09
+    at: before 1968-09-21
+    place: louisville
+    thread: elections-1968-humphrey
+    c: Louisville. Humphrey on Nixon, "the man who campaigns without running," who evades every major issue, refuses a direct television debate and has not been on a national panel show since 1966.
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 401–02. Names: Humphrey, Nixon. Check: the day.'
+    tags: [name:humphrey-hubert-h, name:nixon-richard-m]
+  - id: cal.1968-09.elections-1968-nixon-21
+    when: Sept.
+    date: 1968-09
+    place: seattle
+    thread: elections-1968-nixon
+    c: 'Nixon''s crowds, organized by Ehrlichman: in Philadelphia he outdraws an earlier Humphrey visit; good turnouts in Milwaukee, Sioux Falls, Boise and Seattle. At Victory Square, Seattle, students shout "Hell, no, we won''t go!"; Nixon invokes "the forgotten Americans" and the crowd drowns them out.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 402. Names: Nixon, Ehrlichman, Humphrey. Check: the days.'
+    tags: [name:nixon-richard-m, name:ehrlichman-john-d, name:humphrey-hubert-h]
+  - id: cal.1968-09.elections-1968-humphrey-9
+    when: Sept., late
+    date: 1968-09
+    at: before 1968-09-21
+    place: seattle
+    thread: elections-1968-humphrey
+    c: Seattle. War protesters led by a youth with a bullhorn shout they will arrest Humphrey for "crimes against humanity," call him a fascist and chant "Dump the Hump!"; Humphrey, almost in tears, shouts "Knock it off!" and goes on.
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 406. Names: Humphrey. Check: the day.'
+    tags: [name:humphrey-hubert-h]
+  - id: cal.1968-09-30.elections-1968-nixon
+    when: Sept. 30
+    date: '1968-09-30'
+    place: detroit
+    thread: elections-1968-nixon
+    also: [vietnam-paris]
+    c: 'Detroit. Nixon on Humphrey''s speech: the "fourth or possibly fifth different position" on a bombing halt, which could be read by Hanoi as offering a concession in January; Humphrey "ought to clarify it and say he is not undercutting the United States position in Paris," not pull the rug out from under the negotiators and their trump card.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 407. Check: the second reader gives Oct. 1. Names: Nixon, Humphrey. Check: the day.'
+    tags: [name:nixon-richard-m, name:humphrey-hubert-h]
+  - id: cal.1968-09.elections-1968-nixon-22
+    when: Sept.–Oct.
+    date: 1968-09
+    thread: elections-1968-nixon
+    also: [press-and-broadcasting]
+    c: 'The television campaign: more than forty spots in at least three kinds, Nixon alone, issue montages with Nixon narrating, endorsements, most by Eugene S. Jones, maker of *A Face of War*, set into soap operas and weekend football. Rallies with balloons and bands, show-business promoters such as Tommy Walker of Disneyland; behind them the controlled broadcast campaign, sparing Nixon the press.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 374–75. Names: Nixon, Jones.'
+    tags: [name:nixon-richard-m, name:eugene-s-jones, ok:fields-place]
+  - id: cal.1968-09.crime-and-hijacking-guns
+    when: Sept.
+    date: 1968-09
+    thread: crime-and-hijacking-guns
+    also: [elections-1968-nixon]
+    c: 'Alton Frye, Senator Brooke''s aide, to Buchanan, on Brooke''s proposed National Firearms Inventory Act: makers, importers, dealers, pawnshops and owners to send each buyer''s name, address, age and Social Security number to the Treasury and local police, a national registry; with about 70 percent for strong laws, the ticket should take a positive stand. Buchanan has no record of a reply.{1}'
+    n: '[[w.buchanan-greatest-comeback]], 270–71. Names: Frye, Buchanan, Brooke. Buchanan has no record of a reply. Check: the day.'
+    src:
+      c: 0e2df890
+      rows:
+        - 'w.buchanan-greatest-comeback 270–71: 1'
+    tags: [name:alton-frye, name:buchanan-patrick-j, name:brooke-edward-w]
+  - id: cal.1968-09-30.france
+    when: Sept. 30
+    date: '1968-09-30'
+    thread: france
+    c: 'De Gaulle to René de Castries on *Les Ténèbres extérieures*: the historian once more the novelist and psychologist, admirable in talent.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Sept. 30, 1968, to Castries. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: Castries.'
+    tags: [name:rene-de-la-croix-de-castries]

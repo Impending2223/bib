@@ -66,3 +66,170 @@ ellen-rometsch, elly-peterson, wirt-yerger, cleve-mcdowell; at the merge, bob-pe
 - The Clark "planning for peace" resolution: p. 1887 gives 17 Senators, the summary on p. 1892 19.
 - `cal.1963-10-22.program`: the place of the Academy of Sciences address (Public Papers 1963).
 - Nov. 8, 1963 issue (Drive `1_RAE-6VWweWv31rI5Ah87moFucVLvXX6`, pp. from 1891): the House vote on H.R. 6500 and H.R. 8195 stories.
+
+## Nov. 8, 1963
+
+Run cq-1963-11-b, Dec. 22-23, 2026: a Sonnet reader (the whole issue) and Haiku readers (the same issue); merged Dec. 23, 2026.
+
+Copy: the owner's Drive scan `1_RAE-6VWweWv31rI5Ah87moFucVLvXX6`, 41 PDF pages, printed page = PDF page plus 1890 (checked on 1893, 1895, 1897, 1903, 1925, 1927, 1928); PDF 41 blank. The OCR text drops and garbles figures: go by the page image.
+
+### Read
+
+Printed pp. 1891-1930. OCR text of every page (pp. 1926-1930 in part: heads of the vote charts, the week summary). Page images: p. 1892, pp. 1893 and 1895-1925 (all but 1916 and 1921-1924, the news conference, checked against the Public Papers text), 1927 and the top third of 1928, and 1931. The three units of the Nov. 1 issue (pp. 1871, 1874, 1875) are carried in by add-words from the OCR text; images not opened.
+
+The boxscore (p. 1892) and the Public Laws histories (p. 1925) are entered or cited where the calendar did not tell them; same-day minor bill actions are one entry. CQ's corrections (p. 1918) are Checks on the entries that tell the corrected facts; no calendar entry cites pp. 1762-1844.
+
+The merger read images of pp. 1894, 1906 and 1927 to pair the two patches.
+
+### Cites held up by outcome (C29)
+
+No calendar entry cited the Nov. 8 issue before. Differences, each with a Check unless said:
+
+- Oct. 31 braceros vote: 173-158 in the calendar, 173-160 in CQ's correction (p. 1918): carried in the add-words.
+- H.J. Res. 782: 279-11 in the calendar, 280-11 corrected (p. 1918).
+- H.R. 7179 conference report: Oct. 3 in the calendar, Oct. 8 in CQ (p. 1925).
+- H.R. 6500: $1,642,254,380 in the calendar (CQ Nov. 1), $1,642,253,380 on p. 1899.
+- Philadelphia: CQ's unofficial 390,951-329,318 (p. 1919), the calendar's 401,714-333,446.
+- Humphrey amendment: story p. 1895 Nov. 6, chart p. 1927 Nov. 7; the chart is a misprint (it dates Nov. 6 roll call 168 on the amendment as changed), and the entry says so.
+- Kentucky returns: p. 1904 unofficial 444,418-429,694; the calendar has 449,551-436,496. No Check.
+- Indianapolis, Boston, Kentucky, Mississippi, the Pennsylvania 23rd and Philadelphia: CQ's partial or unofficial returns, kept as variants on the entries.
+
+### Differences between the readers, settled on the page image
+
+- Ohio's bond issue is $250 million (p. 1906); the Haiku reader's $259 million was the OCR's.
+- The unemployment taxes repay benefits of the recession years 1957-60 (p. 1894); the Sonnet line's 1958-60 corrected.
+- Roll call 167's day, above.
+
+### Passed over
+
+Made while reading in page order.
+
+page | date | unit | ground
+--- | --- | --- | ---
+1893 | 1956 | 455,197 braceros entered | outside the span (recalled in the line)
+1899 | 1918 | Bureau of Reclamation study of the Dixie Project since | outside the span
+1900 | 1954-55 | Eisenhower's temporary administrative conference | outside the span
+1901 | 1959 | World Bank membership 68 | outside the span (recalled in the line)
+1902 | 1956 | Library Services Act | outside the span
+1906 | 1891-1953 | earlier Pennsylvania convention referenda | outside the span
+1908 | 1958 | Federal Aviation Act authority | outside the span
+1908 | 1959 | FAA under Quesada first looks into a supersonic transport | outside the span
+1918 | 1951, 1955, 1959 | Clark and Dilworth mayoral victories | outside the span
+1918 | 1877-1953 | Connally's career | outside the span
+1909, 1911 | 1959 | the FAA's and the satellite's 1959 background | outside the span
+1918 | 1946 | the Connally amendment to the World Court adherence | outside the span
+1919 | 1951-1959 | Philadelphia mayoral results before 1960 | outside the span
+1930 | (the week) | the week's digest, which repeats pp. 1891-1920 | no new unit
+1926-1929 | 1963 | individual members' votes, pairs and announced positions in the charts | members' single votes (assignment)
+1899 | 1918 | the Dixie Project under study by the Bureau of Reclamation since 1918 | outside the span
+1900 | 1954-55 | Eisenhower's temporary Administrative Conference | outside the span
+1904 | 1876 | the last Republican attempt at the Mississippi governorship before 1963 | outside the span
+1906 | 1891-1953 | earlier Pennsylvania convention referenda | outside the span
+1908 | 1959 | the FAA first looks into a supersonic transport under Quesada | outside the span
+
+### People rows added
+
+In `sources/people.yaml`: the CQ names new to the register (candidates, witnesses before committees, lobby registrants and the like). At the merge: five people the Haiku reader keyed a second time joined to the keys the lists used first (william-m-allen, osborne-stanley-de-j, tipton-stuart-g, welch-leo, geneen-harold-s); h-lee-dennison, in place of a tag that named Admiral Dennison.
+
+### Witnesses
+
+Folded into `sources/witnesses/`, edges in `by-work/cq-weekly-report.yaml`; the Almanacs and the Justice memorandum on Comsat are not held. CQ's other committee report numbers (S. Repts. 574, 582, 593, 621, 625, 629; H. Repts. 566, 635, 651, 863, 884) stand in the entries' notes and are not registered.
+
+### Leads
+
+- The Oct. 31 news conference entries: add the Public Papers cites (1963 volume).
+- `cal.1963-10-31.defense`, the Senate's Oct. 22 passage of H.R. 6500: CQ's $43,608,000 difference; check the figure.
+- District of Columbia matters have no thread; entries filed under states-and-cities. Federal administrative procedure likewise (filed under transition-and-staff): propose threads.
+- p. 1918, Connally's "against the lynching of any man ... also against a lynching of the Constitution": no day or year on the page (entered on `cal.1963-10-28.congress-3`): date it from a record.
+- p. 1925, the table of public laws: the Haiku reader did not read it on the image; check each October signing day against the image.
+- p. 1919, the 1960 Philadelphia figures (Kennedy's 331,544; the three Negro wards' 39,542, 81.4 percent): not checked against the 1960 entries.
+- `cal.1963-10-31.elections-1964` runs to about 250 words over several topics of the news conference, which also have entries of their own: divide it, or cut it to the election (C8, C9).
+
+## Nov. 15, 1963, Part I (the special report)
+
+Run cq-1963-11-c, Dec. 22, 2026: a Sonnet reader and Haiku readers on the special report "Presidential '64", pp. 1923-1972; merged Dec. 23, 2026.
+
+Copy: the owner's Drive scan `14W4jQA9XhG6_AK3C_OXmSxW47FDrN4e-`, 51 PDF pages, no text layer. Printed page = PDF page plus 1922 (checked on the page feet). Pp. 1923-30 (PDF 1-8) hold the cover, index and the fold-out roll-call chart, without page numbers; PDF 51 is blank.
+
+### Read
+
+PDF 1-51 as OCR text. Page images: pp. 1925-27 and 1931-72 (Sonnet reader, pp. 1931-39 and 1940-72), and pp. 1947, 1950, 1952-57, 1958-59, 1969 (Haiku readers). The OCR drops words: go by the image.
+
+### Cites held up by outcome (C29)
+
+No calendar entry cited the issue before the run except `cal.1963-10-10.goldwater`. Differences, each with a Check: Illinois 1960 Republican write-ins (CQ 422; the line's 442 is Johnson's figure on the page); Kennedy's 1960 vote 34,221,349 and margin 112,803; electoral vote 302 on p. 1931, 303 on p. 1933; Unruh Speaker from 1962 (calendar Sept. 1961); the Knowland committee Sept. 20 (calendar Sept. 16); Rockefeller's extremism statement July 15 (July 14); Romney's special-session message Sept. 12 (Sept. 11); Rockefeller's 1962 margin 529,162 (p. 1937) and 529,169 (p. 1947); Michigan's 1964 primary, Indiana's convention day, the general-election day and California's filing day in the 1964 calendar.
+
+### Settled at the merge
+
+- Scranton's bills on unemployment compensation and insurance commissions were rejected (p. 1939): the line that had them passed is corrected.
+- Profile pages checked on the OCR where the readers gave different ones: Clement 1940, O'Brien and O'Donnell 1942, Dewey 1946.
+- New Hampshire's 1960 Democratic total (65,204; the candidates sum to 50,899) and Humphrey's Wisconsin share (53.5; the figures give 43.5) are misprints; neither is cited.
+
+### Passed over
+
+Ground for every row: outside the span (C3, C10).
+
+page | date | unit | ground
+--- | --- | --- | ---
+1931-32 | 1900-1958 | Presidential precedents; the 1920-58 turnout rows | outside the span
+1933-49 | before 1960 | births, schooling, service, marriages, offices and elections of the persons profiled | outside the span
+1937 | Dec. 26, 1959 | Rockefeller will not seek the 1960 nomination | outside the span
+1938, 1939 | begun before 1960 | Romney's Citizens for Michigan; Scranton's post under Herter (1954-60) | outside the span (the start)
+1950-51 | 1832-1956 | conventions and their officers | outside the span
+1960-65 | 1912-1959 | primary history, the District's Dec. 9, 1959 ruling among it | outside the span
+1967-69 | 1888-1958 | party line-up; presidential returns 1948-56 | outside the span
+
+Not filed: the back cover's primary chart (p. 1973), outside the assigned pages.
+
+### Leads
+
+- p. 1933: the day and occasion of Kennedy's February 1962 words on church schools; the Public Papers not searched.
+- pp. 1933, 1935: CQ's 1963 interview with Goldwater, its issue and day.
+- pp. 1937-39: the days of Rockefeller's "earlier in 1963" words on nuclear materials for NATO, Romney's answer on the Mormon priesthood, Scranton's parochial-bus position.
+- p. 1951: whether the Dec. 7, 1963 Democratic and Dec. 11-14 Republican national committee meetings met.
+- p. 1966: the California Poll itself, mid-October 1963.
+- p. 1958: check Illinois's 1960 Republican primary figures against the Illinois Official Vote, p. 65.
+- Misprints: the page foot of p. 1962 reads 1962; "Theodore J. McKeldin" (p. 1965); Nunn "unsuccessful 1964" (p. 1956).
+- `cal.1963-10-31.elections-1964` runs to about 260 words over several topics (long before this run): divide it (C8, C9).
+
+## Nov. 15, 1963, the week's issue
+
+Two readers (cq-1963-11-d, Sonnet and Haiku), merged Dec. 23, 2026.
+
+### Copy and offset
+
+Drive file 12xGLKeCjauuFNohC9pfv756h1DkXQZhg, a scan; OCR text and page images. Printed page = PDF page + 1970. Cover PDF 1, boxscore PDF 2 (no page number; cited as 1972 by sequence), pp. 1973-2017 on PDF 3-47, summary (page iv) PDF 48, PDF 49 blank. The chart of the 1964 primaries is on the special report's copy (14W4jQA9XhG6_AK3C_OXmSxW47FDrN4e-), PDF 50, cited as 1972.
+
+### Pages read
+
+Sonnet: pp. 1973-2017 (bills introduced and Public Laws, 2007-2014, from page images), the cover, summary and boxscore, and the chart at p. 1972. Haiku: pp. 1973-2003 and the Kennedy text pages, in OCR, images of the boxscore and pp. 1973-1976. The Haiku reader's quotations were checked against the OCR text at the merge.
+
+### Cites held up (C29)
+
+No entry cited this issue before this run. Compared at the merge: cal.1963-11-09.state-constitutions-tx (CQ, p. 2002, gives the poll tax vote as 237,524 to 303,763: a Check added); cal.1963-11-15.foreign-aid (CQ prints no passage vote on the pages read; not checked). The Nov. 8 issue's entries overlap this one's; the pairs found were combined.
+
+### Passed over
+
+The Haiku reader's passed-over units (p. 1999's releases, the bill lists of pp. 2007-2014, the remarks on S. Res. 224, the Daane nomination) are all told, from the Sonnet reader's patch or already in the tree.
+
+| Page | Date | Unit | Ground |
+| --- | --- | --- | --- |
+| 1972 | 1952 | Republican primary results in the chart | C3: outside the span |
+| 1985-87 | 1946-1956 | history of CIA; the Jan. 13, 1956 board; the Senate vote and debate of Apr. 9-11, 1956 | C3: outside the span |
+| 1986 | 1952 | National Security Agency created | C3: outside the span |
+| 1992 | 1959 | AMA and others set up the National Joint Council to Improve the Health of the Aged | C3: outside the span |
+| 1994-95 | 1952, 1956, 1959 | coverage of the aged in 1952; Health Insurance Assn. founded; guaranteed policies first sold | C3: outside the span |
+| 1998 | 1958 | margin requirement at 90 percent | C3: outside the span |
+| 2001 | 1946-1959 | Albert Johnson's offices before 1960 | C3: outside the span |
+| 2017 | - | index to CQ coverage | C10: no act, outside the brief |
+| 1983 | 1963 | earlier stages of S. 432 and H.R. 6518 beyond those entered | cited in the entries of cal.1963-07-24.health and cal.1963-09-09.health |
+| 2015-16 | Nov. 8-13 | each senator's vote on the roll calls | cited in the entries, which carry the counts and party split (the assignment) |
+| boxscore | to Nov. 15 | dates of earlier actions on major bills | already in the tree; its two differing dates are check ops |
+
+The list was made page by page from the images against the entries written.
+
+### Leads
+
+- Not followed: the Knight Newspapers report on Kefauver's stocks (p. 1998), the Christian Science Monitor interview with Eisenhower (p. 2003), the Washington Star interview with Goldwater (p. 2002), the Battin subcommittee report in the Congressional Record, Nov. 7 (p. 1997), Rusk's Nov. 8 press conference (p. 1974). Each has a witness row.
+- P. 2004: the junior-college figures for Connecticut and Indiana, as the scan reads, do not add to the printed totals.
+- The veterans bills are filed under the welfare thread: a veterans thread may be wanted (C4).

@@ -283,6 +283,26 @@ entries:
     time_band: night
     time_zone: Asia/Ho_Chi_Minh
     range_basis: record
+  - id: cal.1967-11-01.france
+    when: Nov. 1
+    date: '1967-11-01'
+    thread: france
+    c: De Gaulle thanks Pierre Emmanuel for *Le monde est intérieur*; Jacques Rueff for *Les Dieux et les Rois*, a "summa" that forbids rest; and the comtesse de Toulouse-Lautrec for *La Victoire en pleurant*, her ordeal told without complaint.{1} Emmanuel, he writes, makes one see and feel in poetry, art and philosophy a common element, a single source, a like destiny; Rueff's philosophy is lucid without despair.{2}
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Nov. 1, 1967, to Pierre Emmanuel, to Jacques Rueff and to the comtesse de Toulouse-Lautrec, and 1967 n.111. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: de Gaulle, Emmanuel, Rueff, comtesse de Toulouse-Lautrec.'
+    src:
+      c: 5dc6defb
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-1987 Nov. 1, 1967, to Pierre Emmanuel, to Jacques Rueff and to the comtesse de Toulouse-Lautrec, and 1967 n.111: 1, 2'
+    tags: [name:de-gaulle-charles, name:pierre-emmanuel, name:rueff-jacques, name:comtesse-de-toulouse-lautrec]
+  - id: cal.1967-11-01.soviet-union-leadership-2
+    when: Nov. 1
+    date: '1967-11-01'
+    place: moscow
+    thread: soviet-union-leadership
+    also: [poland, comecon]
+    c: Gomułka, in Moscow, talks with Polyansky on economic cooperation of the socialist states and Comecon, which he holds has not become a real coordinating body.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 289 n.282 (the editors: Polyansky reported it in a note of Nov. 2). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). Names: Gomułka, Polyansky.'
+    tags: [polity:ussr, polity:pl, name:gomulka-wladyslaw, name:polyansky-dmitri-s, vis:only:ussr+pl]
   - id: cal.1967-11-02.mayors-memphis
     when: Nov. 2
     date: '1967-11-02'
@@ -482,6 +502,13 @@ entries:
     c: Ye Jianying 叶剑英 presides at the Military Commission's 军委 hundredth standing meeting, on the development of surface-to-air missiles and the make-up of the First Ministry of Machine Building's 第一机械工业部 military control committee.
     n: '[[w.liu-jixian-ye-jianying-nianpu]], II, 971–972. Made public: 2007. Names: Ye Jianying.'
     tags: [polity:prc, name:ye-jianying, vis:only:prc, ok:fields-place]
+  - id: cal.1967-11-02.soviet-union-leadership
+    when: Nov. 2
+    date: '1967-11-02'
+    thread: soviet-union-leadership
+    c: The monument to Lenin by V. B. Pinchuk is unveiled in the Taynitsky Garden of the Kremlin, on the site of the monument to Alexander II destroyed in 1918.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 287 n.255 (the editors). Names: Pinchuk, Alexander II.'
+    tags: [polity:ussr, name:pinchuk, name:alexander-ii, ok:name-untagged]
   - id: cal.1967-11-03.vietnam
     when: Nov. 3
     date: '1967-11-03'
@@ -704,8 +731,16 @@ entries:
     place: paris
     thread: france
     also: [european-community]
-    c: 'The Élysée: de Gaulle''s toast to Lynch, Ireland''s Prime Minister: closer relations wished; a "European Europe" the essential, with other Western countries associated to the Six and détente with the East; Ireland fit to join that work; greetings to President de Valera.'
-    n: '[[w.gaulle-discours-et-messages-5]], Nov. 3, 1967, toast to Lynch. Names: Lynch, de Valera, de Gaulle.'
+    c: 'The Élysée: de Gaulle''s toast to Lynch, Ireland''s Prime Minister: closer relations wished;{2} a "European Europe" the essential, with other Western countries associated to the Six and détente with the East; Ireland fit to join that work; greetings to President de Valera.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.gaulle-discours-et-messages-5]], Nov. 3, 1967, toast to Lynch. [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Oct. 25–27, 1967. Check: [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Oct. 25–27, 1967, puts de Gaulle''s talks with Lynch at the Élysée among those of Oct. 25–27. Names: Lynch, de Valera, de Gaulle.'
+    src:
+      c: 44c23f5f
+      rows:
+        - 'w.gaulle-discours-et-messages-5 Nov. 3, 1967, toast to Lynch: 2, 3'
+        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, Oct. 25–27, 1967: 2'
     tags: [name:john-lynch, name:de-valera-eamon, name:de-gaulle-charles]
   - id: cal.1967-11-04.governors-la
     when: Nov. 4
@@ -801,6 +836,13 @@ entries:
     n: '[[w.lich-su-khang-chien-chong-my]], V, 23. See [[cal.1967-11-03.vietnam]]. Check: the clock, whose it is. The figures are the history''s.'
     tags: [polity:drv, polity:us, a:place:dak-to, a:place:tay-ninh]
     time_zone: Asia/Ho_Chi_Minh
+  - id: cal.1967-11-04.soviet-union-leadership
+    when: Nov. 4–5
+    date: '1967-11-04'
+    thread: soviet-union-leadership
+    c: Brezhnev visits Leningrad (Nov. 4–5).
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 290 n.291 (the editors). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). Names: Brezhnev.'
+    tags: [polity:ussr, name:brezhnev-leonid, vis:only:ussr, ok:fields-place]
   - id: cal.1967-11-05.vietnam
     when: Nov. 5
     date: '1967-11-05'
@@ -864,6 +906,13 @@ entries:
     c: Ngọc Tang, Đắk Tô. An American company surprises and takes the campaign's second post, held by Company 11; the defenders fight hand to hand, kill 70 by the history's count and retake it. Nguyễn Tấn, a new recruit in his first fight, fires his last round at the nearest American and dies.
     n: '[[w.lich-su-khang-chien-chong-my]], V, 23. See [[cal.1967-11-04.vietnam-hanoi]]. The figures are the history''s.'
     tags: [polity:drv, polity:us, a:place:dak-to]
+  - id: cal.1967-11-05.france
+    when: Nov. 5
+    date: '1967-11-05'
+    thread: france
+    c: 'De Gaulle to Philippe: all will watch the *Suffren* on television tomorrow as part of France''s modern force; he sends something toward the obligations of the four ports of call; general affairs run without drama.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Nov. 5, 1967, to Philippe de Gaulle, and 1967 n.112. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: de Gaulle, Philippe de Gaulle.'
+    tags: [name:de-gaulle-charles, name:philippe-de-gaulle]
   - id: cal.1967-11-06.vietnam-congress
     when: Nov. 6
     date: '1967-11-06'
@@ -1138,6 +1187,14 @@ entries:
     c: Puerto Vallarta. Ray moves from the Hotel Rio to the Tropicana; he leaves for Los Angeles about Nov. 14. He pays the Rio $91.20 on Nov. 6 and the Tropicana $43.20 on Nov. 13, and in November $48 to Elisa Arellano for an apartment.
     n: '[[w.report-of-the-department]], 72, 157. Made public: [[w.report-of-the-department]] (1977). To check: FBI file HQ 44-38861 (MURKIN) (cited by [[w.report-of-the-department]], 72); Huie, *He Slew the Dreamer* (1968) (cited by [[w.report-of-the-department]], 72). Names: Ray, Arellano.'
     tags: [name:elisa-arellano, name:ray-james-earl]
+  - id: cal.1967-11-06.france
+    when: Nov. 6–7
+    date: '1967-11-06'
+    thread: france
+    also: [testing]
+    c: De Gaulle visits and speaks at Orange, the Pierrelatte nuclear center, the Cadarache works with its prototype submarine nuclear engine, the Air School at Salon-de-Provence, and Istres, where strategic air forces are based.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Nov. 6–7, 1967. Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
   - id: cal.1967-11-07.press-and-broadcasting
     when: Nov. 7
     date: '1967-11-07'
@@ -1605,6 +1662,17 @@ entries:
       rows:
         - 'w.yang-jisheng-tiandi-fanfu I, 477: all'
     tags: [polity:prc, a:place:hankou, a:polity:prc]
+  - id: cal.1967-11-07.somalia
+    when: Nov. 7
+    date: '1967-11-07'
+    place: mogadishu
+    thread: somalia
+    also: [intelligence]
+    follows:
+      - cal.1967.somalia
+    c: 'Ambassador Thurston to Assistant Secretary Palmer: covert money alone had little chance unless part of an overall policy of economic and political support to the forces America backed; responsible political leaders, above all in a democracy, must in the end decide on domestic political realities, not any secret understanding with a foreign government.'
+    n: '[FRUS 1964–68, XXIV, doc. 283](https://history.state.gov/historicaldocuments/frus1964-68v24/d283) (editorial note). Made public: FRUS 1964–68, XXIV (1999). To check: Thurston to Palmer, Nov. 7, 1967, INR/IL Historical Files, Somali Republic, April 1967 (cited by FRUS 1964–68, XXIV, doc. 283). Names: Thurston, Palmer. Check: the place.'
+    tags: [name:thurston-raymond-l, name:palmer-joseph-ii]
   - id: cal.1967-11-08.women
     when: Nov. 8
     date: '1967-11-08'
@@ -1807,6 +1875,18 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 520: all'
     tags: [polity:prc, name:zhou-enlai]
+  - id: cal.1967-11-08.france
+    when: Nov. 8
+    date: '1967-11-08'
+    thread: france
+    also: [belgium]
+    c: De Gaulle thanks Carlo Bronne of the Royal Academy of Belgium for his *Histoires de Belgique* and Dr. Pierre Debray-Ritzen for *Les Nervures de l'être*.{1} Bronne's pictures bring out the country's own history vividly; Debray-Ritzen's book he finds very interesting for what it reveals of the deepest sources of literary creation.{2}
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Nov. 8, 1967, to Carlo Bronne and to Debray-Ritzen. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: de Gaulle, Bronne, Debray-Ritzen.'
+    src:
+      c: a059b69e
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-1987 Nov. 8, 1967, to Carlo Bronne and to Debray-Ritzen: 1, 2'
+    tags: [name:de-gaulle-charles, name:carlo-bronne, name:pierre-debray-ritzen]
   - id: cal.1967-11-09.space
     when: Nov. 9
     date: '1967-11-09'
@@ -1969,8 +2049,13 @@ entries:
     place: moscow
     thread: soviet-union-leadership
     also: [comecon, yugoslavia]
-    c: Moscow. Brezhnev, with Kosygin and others, receives the party-government delegations of Poland, Bulgaria, Czechoslovakia, Hungary, the GDR and the DPRK, Yugoslavia's joining, 10 to 1, after the anniversary; then sees them off.
-    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 221 (Nov. 9). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 221 (2016). Names: Brezhnev. Check: The record''s list of the Soviet side is cut off.'
+    c: 'Moscow. Brezhnev, with Kosygin and others, receives the party-government delegations of Poland, Bulgaria, Czechoslovakia, Hungary, the GDR and the DPRK, Yugoslavia''s joining, 10 to 1, after the anniversary; then sees them off.{1} His notes: Tito, Ulbricht, Novotný, Gomułka, Kádár and Zhivkov speak; conclude that Egypt and Syria should put a joint platform; the role of the Arab Socialist Union; "we have begun talking with Johnson and must go on"; Egypt''s air defense.{2}'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 221 (Nov. 9); [[w.brezhnev-rabochie-i-dnevnikovye]], I, 247–48, 287 nn.259–261 (№ 65). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 221 (2016). Names: Brezhnev. Check: The record''s list of the Soviet side is cut off.'
+    src:
+      c: 71ce85db
+      rows:
+        - 'w.brezhnev-rabochie-i-dnevnikovye II, 221: ?'
+        - 'w.brezhnev-rabochie-i-dnevnikovye I, 247–48, 287 nn.259–261: 2'
     tags: [name:brezhnev-leonid, polity:ussr, polity:pl, polity:cs, polity:ddr, polity:dprk, polity:yu, a:place:moscow, a:polity:pl, a:polity:bg, a:polity:cs, a:polity:hu, a:polity:yu]
   - id: cal.1967-11-09.china-leadership
     when: Nov. 9
@@ -2017,6 +2102,23 @@ entries:
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 182: all'
     tags: [polity:prc, polity:jp, name:guo-moruo, a:place:kobe, a:polity:jp]
+  - id: cal.1967-11-09.africa
+    when: Nov. 9
+    date: '1967-11-09'
+    place: paris
+    thread: africa
+    also: [france]
+    c: De Gaulle receives at the Élysée Ali Aref, president of the government of the French Territory of the Afars and Issas.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Nov. 9, 1967. Names: de Gaulle, Ali Aref.'
+    tags: [name:de-gaulle-charles, name:aref-ali-bourhan]
+  - id: cal.1967-11-09.soviet-union-leadership-2
+    when: Nov. 9
+    date: '1967-11-09'
+    thread: west-germany
+    also: [soviet-union]
+    c: S. K. Tsarapkin, ambassador in Bonn, reports the wish of Brandt, voiced at a reception at the Soviet embassy Nov. 7, to meet him informally.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 289 n.288 (the editors, on Brezhnev''s note: probably inexact). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). Names: Tsarapkin, Brandt.'
+    tags: [polity:ussr, polity:de, name:tsarapkin-semen-k, name:brandt-willy, vis:only:ussr+de, ok:fields-place]
   - id: cal.1967-11-10.governors-tx
     when: Nov. 10
     date: '1967-11-10'
@@ -2167,6 +2269,13 @@ entries:
     c: Ye Jianying 叶剑英 presides at the Military Commission's 军委 hundred-and-first standing meeting, hearing the defense research investigation group sent to Vietnam 赴越南国防科研调查组.
     n: '[[w.liu-jixian-ye-jianying-nianpu]], II, 972. Made public: 2007. Names: Ye Jianying.'
     tags: [polity:prc, name:ye-jianying, vis:only:prc, ok:fields-place]
+  - id: cal.1967-11-10.soviet-union-leadership-2
+    when: Nov. 10–12
+    date: '1967-11-10'
+    thread: west-germany
+    c: Hanover. The National Democratic Party of Germany holds its third federal congress (Nov. 10–12).
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 290 n.296 (the editors).'
+    tags: [polity:ussr]
   - id: cal.1967-11-11.war-opposition
     when: Nov. 11
     date: '1967-11-11'
@@ -2292,6 +2401,15 @@ entries:
     c: Peng Dehuai 彭德怀, with a cold, dizzy and with diarrhea, is seen by a doctor, a month and twelve days after he fell ill.
     n: '[[w.peng-dehuai-nianpu]], 813. Made public: 1998. Names: Peng Dehuai.'
     tags: [polity:prc, vis:only:prc, name:peng-dehuai]
+  - id: cal.1967-11-11.africa
+    when: Nov. 11
+    date: '1967-11-11'
+    place: paris
+    thread: africa
+    also: [france]
+    c: De Gaulle receives at the Élysée President Hamani Diori of Niger.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Nov. 11, 1967. Names: de Gaulle, Diori.'
+    tags: [name:de-gaulle-charles, name:diori-hamani]
   - id: cal.1967-11-12.opinion
     when: Nov. 12
     date: '1967-11-12'
@@ -2549,6 +2667,17 @@ entries:
     c: Sharp advises the Joint Chiefs that explicit data and projections of the results expected from raising the B-52 rate to 1,200 sorties a month, other than by extrapolation, cannot be precisely defined; he suggests that the Chiefs' recommendations of Oct. 17 to the Secretary of Defense, 60 days of operation at 1,200 a month, would assure a substantial surge capability against intensified enemy operations.
     n: '[[w.macv-command-history-1967]], 407 (n.116). See [[cal.1967-11-13.vietnam-air-war]]; [[cal.1967-11-01.vietnam-air-war]]. Check: the day of the Chiefs'' recommendation: MACV, 407, has Oct. 17; [[cal.1967-10-14.vietnam-air-war]], by Cosmas, Oct. 14. Names: Sharp.'
     tags: [name:sharp-u-s-grant]
+  - id: cal.1967-11-13.france
+    when: Nov. 13
+    date: '1967-11-13'
+    thread: france
+    c: De Gaulle thanks Stanislas Fumet for his book on the poets; René de Castries for one on Mme du Barry, a historian's; and Hervé Bazin for *Le Matrimoine*, saying that he now follows with interest a success whose starting point once saddened him.{1} Fumet's poets, he writes, came with their souls, lives and destinies bound up with their talent; Mme du Barry, having had a moment at the summit, belongs to history and not to anecdote alone; Bazin's novel is full of discoveries and melancholy.{2}
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Nov. 13, 1967, to Stanislas Fumet, to René de Castries and to Hervé Bazin. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: de Gaulle, Fumet, Castries, Bazin.'
+    src:
+      c: 90c719a8
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-1987 Nov. 13, 1967, to Stanislas Fumet, to René de Castries and to Hervé Bazin: 1, 2'
+    tags: [name:de-gaulle-charles, name:stanislas-fumet, name:rene-de-la-croix-de-castries, name:herve-bazin]
   - id: cal.1967-11-14.foreign-aid
     when: Nov. 14
     date: '1967-11-14'
@@ -2728,6 +2857,13 @@ entries:
       rows:
         - 'w.report-of-the-department 72, 157, 181: 1, 2'
     tags: [name:ray-james-earl]
+  - id: cal.1967-11-14.iraq
+    when: Nov. 14
+    date: '1967-11-14'
+    thread: iraq
+    also: [france, oil]
+    c: French-Iraqi negotiations on petroleum.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Nov. 14, 1967.'
   - id: cal.1967-11-13.vietnam
     when: Nov. 15
     date: '1967-11-15'
@@ -2935,6 +3071,22 @@ entries:
       - 1967-11-15T14:00Z
     time_band: evening
     time_zone: Asia/Shanghai
+  - id: cal.1967-11-15.france
+    when: Nov. 15
+    date: '1967-11-15'
+    thread: france
+    c: De Gaulle condoles with Mme André Labarthe on Labarthe, for whom his feeling since June 1940 never changed, despite the years they were apart.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Nov. 15, 1967, to Mme Labarthe, and 1967 n.113. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: de Gaulle, Mme Labarthe, Labarthe.'
+    tags: [name:de-gaulle-charles, name:mme-andre-labarthe, name:andre-labarthe]
+  - id: cal.1967-11-15.berlin-and-vienna
+    when: Nov. 15
+    date: '1967-11-15'
+    place: paris
+    thread: berlin-and-vienna
+    also: [france, west-germany]
+    c: De Gaulle receives at the Élysée Schütz, Governing Mayor of West Berlin.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Nov. 15, 1967. Names: de Gaulle, Schütz.'
+    tags: [name:de-gaulle-charles, name:klaus-schutz]
   - id: cal.1967-11-16.vietnam
     when: Nov. 16
     date: '1967-11-16'
@@ -3133,6 +3285,38 @@ entries:
     n: '[[w.peng-dehuai-nianpu]], 813. The words: 晚6点 (6 p.m.) (813). Made public: 1998. Names: Peng Dehuai.'
     tags: [polity:prc, vis:only:prc, name:peng-dehuai, a:place:peking]
     time_zone: Asia/Shanghai
+  - id: cal.1967-11-16.soviet-union-leadership
+    when: Nov. 16
+    date: '1967-11-16'
+    thread: soviet-union-leadership
+    also: [united-nations, cuba]
+    c: The Politburo takes up the Foreign Ministry's cadres, asking the Secretariat and Ministry for a permanent representative at the United Nations and deputies, and ambassadors to Cuba, Algeria and Iran.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 287 n.262 (the editors). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016).'
+    tags: [polity:ussr, vis:only:ussr]
+  - id: cal.1967-11-16.soviet-union-leadership-2
+    when: Nov. 16
+    date: '1967-11-16'
+    thread: soviet-union-leadership
+    also: [united-nations, cuba]
+    c: 'By Brezhnev''s notes: Malik for the United Nations, Israelyan there too, Soldatov for Cuba, Romanovsky for Norway, Rodionov for Algeria.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 248 (№ 65), 287 nn.262–263 (the editors: confirmed in December, Algeria going to D. P. Shevlyagin). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). Names: Malik, Israelyan, Soldatov, Romanovsky, Rodionov, Brezhnev. Check: The notes are undated within № 65; the editors give the Politburo of Nov. 16.'
+    tags: [polity:ussr, name:malik-yakov-aleksandrovich, name:israelyan-victor-l, name:soldatov-aleksandr-andreevich, name:romanovsky-s-k, name:rodionov, name:brezhnev-leonid, vis:only:ussr]
+  - id: cal.1967-11-16.soviet-union-leadership-3
+    when: Nov. 16
+    date: '1967-11-16'
+    thread: soviet-union-leadership
+    also: [east-germany, japan, china]
+    c: The Politburo resolves on an answer to Ulbricht on the East German delegation's visit, on materials for talks with the Japanese communists (Suslov and Ponomarev), on goods for China and on Rákosi, and hears of Britain's handing Israel a submarine.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 289 nn.283–287 (the editors: the Japanese visit ran Jan. 30 – Feb. 7, 1968). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). Names: Ulbricht, Suslov, Ponomarev, Rakosi.'
+    tags: [polity:ussr, name:ulbricht-walter, name:suslov-mikhail-a, name:ponomarev-boris-n, name:rakosi-matyas, vis:only:ussr]
+  - id: cal.1967-11-16.soviet-union-leadership-4
+    when: Nov. 16
+    date: '1967-11-16'
+    thread: soviet-union-leadership
+    also: [romania, poland, bulgaria]
+    c: The Politburo resolves to receive Governor George Romney of Michigan, to put off the Romanian government's request for uranium supplies, to send Gromyko to Poland and Bulgaria, and to give Ustinov, Andropov and Shchelokov the guarding of arms and ammunition; prices of electric hoists bought in Bulgaria are considered.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 285 n.237, 288 n.276, 289 nn.289–290, 290 n.294 (the editors: Romney came Dec. 17–20). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). Names: Romney, Gromyko, Ustinov, Andropov, Shchelokov.'
+    tags: [polity:ussr, name:romney-george-w, name:gromyko-andrei, name:ustinov-dmitriy-f, name:andropov-yuriy-vladimirovich, name:shchelokov, vis:only:ussr]
   - id: cal.1967-11-17.vietnam
     when: Nov. 17
     date: '1967-11-17'
@@ -3214,13 +3398,27 @@ entries:
     c: 'Zhu De 朱德 writes an answer to the inquiry of the Artillery''s organs 炮兵直属机关 into Ouyang Yi 欧阳毅, the Artillery''s deputy political commissar, in the Fourth Front Army 红四方面军: throughout his work there Ouyang Yi stood with the Center 党中央 headed by Chairman Mao against Zhang Guotao''s 张国焘 line; to control the Fifth Army Group 五军团 Zhang sent his confidant Huang Chao 黄超 to take Ouyang Yi''s place as head of its security bureau; Zhang, "a base opportunist," charged comrades loyal to Chairman Mao and the Center with "treason," hid murders as "missing" and set soldiers fighting one another; the three matters Ouyang Yi names are all true, "the third I handled myself."'
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1964. Made public: 2016. Names: Zhu De, Mao Zedong, Zhang Guotao.'
     tags: [polity:prc, ok:fields-place, name:zhu-de, vis:only:prc, name:mao-zedong, name:zhang-guotao]
+  - id: cal.1967-11-17.france
+    when: Nov. 17
+    date: '1967-11-17'
+    thread: france
+    c: De Gaulle and his wife telegraph condolences to Mme Louis Chevallier on the death of his cousin, a childhood playmate.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Nov. 17, 1967, telegram to Mme Chevallier, and 1967 n.114. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: de Gaulle, Mme Chevallier, Chevallier, Yvonne de Gaulle.'
+    tags: [name:de-gaulle-charles, name:mme-louis-chevallier, name:louis-chevallier, name:yvonne-de-gaulle]
+  - id: cal.1967-11-17.jobs-and-wages
+    when: Nov. 17–19
+    date: '1967-11-17'
+    thread: jobs-and-wages
+    also: [france, railroads]
+    c: Strikes on the French National Railways.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Nov. 17–19, 1967, and the year''s introduction.'
   - id: cal.1967-11-18.economy
     when: Nov. 18
     date: '1967-11-18'
     thread: economy
     also: [britain]
     c: 'Sterling devalued, from $2.80 to $2.40, 14.3 percent;{1} Bank rate to 8 percent; credits for Britain, an IMF standby among them.{2} Johnson''s statement: the United States "will continue to meet its international monetary responsibilities";{3} gold bought and sold at $35 an ounce.{4} Johnson with Fowler, Martin and the congressional leaders: the dollar''s defense, and the need for the tax increase.{5}'
-    n: 'Statement by the President on the Devaluation of the British Pound, [1967 Pub. Papers 1057](https://www.govinfo.gov/content/pkg/PPP-1967-book2/pdf/PPP-1967-book2.pdf#page=449) (Nov. 18, 1967). FRUS 1964–68, VIII, docs. [150](https://history.state.gov/historicaldocuments/frus1964-68v08/d150), [154](https://history.state.gov/historicaldocuments/frus1964-68v08/d154); XII, doc. [279](https://history.state.gov/historicaldocuments/frus1964-68v12/d279). [[w.schwartz-lyndon-johnson-and-europe]], 191–93; [[w.bernstein-guns-or-butter]], 371 ($2.80 to $2.40; Bank rate to 8 percent); [[w.meltzer-history-of-the-federal]], 524 (14.3 percent, to $2.40); [[w.gaulle-discours-et-messages-5]], chronology, 1967, and 1967 n.97. [[w.gavin-gold-dollars-and-power]], 171. To check: [[w.cairncross-sterling-in-decline]]; [[w.solomon-international-monetary-system-1945]]; [[w.coombs-arena-of-international-finance]]; [[w.wilson-labour-government-1964-1970]]. See [[cal.1966-07-29.europe-and-the-alliance]]. Names: Fowler, Martin, Johnson.'
+    n: 'Statement by the President on the Devaluation of the British Pound, [1967 Pub. Papers 1057](https://www.govinfo.gov/content/pkg/PPP-1967-book2/pdf/PPP-1967-book2.pdf#page=449) (Nov. 18, 1967). FRUS 1964–68, VIII, docs. [150](https://history.state.gov/historicaldocuments/frus1964-68v08/d150), [154](https://history.state.gov/historicaldocuments/frus1964-68v08/d154); XII, doc. [279](https://history.state.gov/historicaldocuments/frus1964-68v12/d279). [[w.schwartz-lyndon-johnson-and-europe]], 191–93; [[w.bernstein-guns-or-butter]], 371 ($2.80 to $2.40; Bank rate to 8 percent); [[w.meltzer-history-of-the-federal]], 524 (14.3 percent, to $2.40); [[w.gaulle-discours-et-messages-5]], chronology, 1967, and 1967 n.97; [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Nov. 18, 1967. [[w.gavin-gold-dollars-and-power]], 171. To check: [[w.cairncross-sterling-in-decline]]; [[w.solomon-international-monetary-system-1945]]; [[w.coombs-arena-of-international-finance]]; [[w.wilson-labour-government-1964-1970]]. See [[cal.1966-07-29.europe-and-the-alliance]]. Names: Fowler, Martin, Johnson.'
     src:
       c: c0aaf023
       rows:
@@ -3234,6 +3432,7 @@ entries:
         - 'w.bernstein-guns-or-butter 371: ?'
         - 'w.meltzer-history-of-the-federal 524: 1'
         - 'w.gaulle-discours-et-messages-5 chronology, 1967, and 1967 n.97: 1, 2, 3, 4, 5'
+        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, Nov. 18, 1967: 1'
     tags: [name:johnson-lyndon-b, name:fowler-henry-h, name:martin-william-mcchesney-jr, a:polity:uk, a:polity:us]
   - id: cal.1967-11-18.elections-1968
     when: Nov. 18
@@ -3341,6 +3540,18 @@ entries:
     c: Peng Dehuai 彭德怀 writes his confession on how he joined the Party.
     n: '[[w.peng-dehuai-nianpu]], 813. Made public: 1998. Names: Peng Dehuai.'
     tags: [polity:prc, vis:only:prc, name:peng-dehuai]
+  - id: cal.1967-11-18.elections-1968-nixon
+    when: Nov. 18
+    date: '1967-11-18'
+    thread: elections-1968-nixon
+    also: [press-and-broadcasting]
+    c: 'Ralph de Toledano, in *Human Events*: Reagan and Nixon work under a tacit agreement, Reagan leaving the field to Nixon unless Nixon falters by the Wisconsin primary, when Reagan would push ahead; both have explored the strategy "if only in those carefully noncommittal terms." Buchanan sends the column to Nixon marked "RN Note"; Nixon returns it with a check mark and no comment.'
+    n: '[[w.buchanan-greatest-comeback]], 234–35. Names: Toledano, Reagan, Nixon, Buchanan.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Buchanan (2014): Nixon was most probably Toledano''s "highly reliable source," spreading to the Right that Reagan had agreed Nixon bats first ([[w.buchanan-greatest-comeback]], 235).'
+    tags: [name:ralph-de-toledano, name:reagan-ronald, name:nixon-richard-m, name:buchanan-patrick-j]
   - id: cal.1967-11-19.opinion
     when: Nov. 19
     date: '1967-11-19'
@@ -3968,11 +4179,12 @@ entries:
     thread: france
     also: [africa]
     c: 'Bry-sur-Marne station: de Gaulle welcomes General Soglo, President of Dahomey, on a state visit.{1} He recalls the two peoples'' ties through war and peace and their cooperation since Dahomey became sovereign; Soglo, he says, has given France proofs of his attachment for more than 30 years.{2}'
-    n: '[[w.gaulle-discours-et-messages-5]], Nov. 21, 1967, at Bry-sur-Marne. Names: Soglo, de Gaulle.'
+    n: '[[w.gaulle-discours-et-messages-5]], Nov. 21, 1967, at Bry-sur-Marne. [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Nov. 21–24, 1967. Names: Soglo, de Gaulle.'
     src:
       c: bcb3eb9e
       rows:
         - 'w.gaulle-discours-et-messages-5 Nov. 21, 1967, at Bry-sur-Marne: 1, 2'
+        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, Nov. 21–24, 1967: 1'
     tags: [name:christophe-soglo, name:de-gaulle-charles]
   - id: cal.1967-11-21.france-2
     when: Nov. 21
@@ -3985,6 +4197,27 @@ entries:
     c: 'The Élysée: de Gaulle''s toast to Soglo: the African and Malagasy states, sovereign from June to Nov. 1960 after the 1958 vote, are free of civil and foreign war, in their own organization, aided by France; the Guinean leader, who took the opposite road, now wishes, it seems, to find France again; support for Dahomey''s national effort.'
     n: '[[w.gaulle-discours-et-messages-5]], Nov. 21, 1967, toast to Soglo, and 1967 n.91–93. The order: after [[cal.1967-11-21.france]], the arrival and the reception that day. Names: Soglo, de Gaulle, Touré.'
     tags: [name:christophe-soglo, name:de-gaulle-charles, name:sekou-toure]
+  - id: cal.1967-11-21.elections-1968-nixon
+    when: Nov. 21
+    date: '1967-11-21'
+    place: washington
+    thread: elections-1968-nixon
+    also: [trade, congress]
+    c: 'Nixon to a breakfast of the House Republican Conference, a half hour without notes: encourage trade with the Soviet Union and Eastern Europe, though they use it as a weapon; "build our end of the bridge"; no long-term credits or strategic goods to any nation, the Soviet Union included, that aids North Vietnam.'
+    n: '[[w.buchanan-greatest-comeback]], 148. Names: Nixon.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Buchanan (2014): Nixon "had left the door open to trade with the Soviets and the East bloc" in nonstrategic goods on short credits, "while a hundred caskets and body bags were coming home from Vietnam every week from a war that could not continue without Soviet arms and equipment." ([[w.buchanan-greatest-comeback]], 148).'
+    tags: [name:nixon-richard-m]
+  - id: cal.1967-11-21.soviet-union-leadership-2
+    when: Nov. 21
+    date: '1967-11-21'
+    thread: soviet-union-leadership
+    also: [middle-east-six-day-war-aftermath]
+    c: 'The Politburo approves Kosygin''s answer to Johnson''s letter of Oct. 23 on the Middle East: withdrawal of Israeli troops without delay and Israel''s giving up territorial claims and recognizing the existing frontiers.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 287 n.261 (the editors). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). Names: Kosygin, Johnson.'
+    tags: [polity:ussr, name:kosygin-aleksei, name:johnson-lyndon-b, vis:only:ussr]
   - id: cal.1967-11-22.middle-east
     when: Nov. 22
     date: '1967-11-22'
@@ -3995,7 +4228,7 @@ entries:
     cut_from:
       '7': '6'
       '8': '6'
-    n: 'Security Council Resolution [242 (1967)](https://undocs.org/S/RES/242(1967)). [FRUS 1964–68, XIX, doc. 534](https://history.state.gov/historicaldocuments/frus1964-68v19/d534); [doc. 535](https://history.state.gov/historicaldocuments/frus1964-68v19/d535); [doc. 541](https://history.state.gov/historicaldocuments/frus1964-68v19/d541); [doc. 542](https://history.state.gov/historicaldocuments/frus1964-68v19/d542). [[w.drea-mcnamara-clifford-and-the-2011]], 450 (the resolution, the British draft, withdrawal); [[w.dobrynin-in-confidence]], 166–67 (Kosygin''s message; the resolution and its day); [[w.dallek-flawed-giant]], 431–32 (Resolution 242 passed Nov. 22: "just and lasting peace," "secure and recognized boundaries," Israeli withdrawal "from territories occupied in the recent conflict"; not the British draft or the vote); [[w.gaulle-discours-et-messages-5]], chronology, 1967. [[w.rusk-as-i-saw-it-1990]], 388–89 (Resolution 242). To check: [[w.quandt-peace-process]]; [[w.spiegel-other-arab-israeli-conflict]]. See [[cal.1967-06-05.middle-east]]. Names: Kosygin, U Thant, Jarring, Johnson.'
+    n: 'Security Council Resolution [242 (1967)](https://undocs.org/S/RES/242(1967)). [FRUS 1964–68, XIX, doc. 534](https://history.state.gov/historicaldocuments/frus1964-68v19/d534); [doc. 535](https://history.state.gov/historicaldocuments/frus1964-68v19/d535); [doc. 541](https://history.state.gov/historicaldocuments/frus1964-68v19/d541); [doc. 542](https://history.state.gov/historicaldocuments/frus1964-68v19/d542). [[w.drea-mcnamara-clifford-and-the-2011]], 450 (the resolution, the British draft, withdrawal); [[w.dobrynin-in-confidence]], 166–67 (Kosygin''s message; the resolution and its day); [[w.dallek-flawed-giant]], 431–32 (Resolution 242 passed Nov. 22: "just and lasting peace," "secure and recognized boundaries," Israeli withdrawal "from territories occupied in the recent conflict"; not the British draft or the vote); [[w.gaulle-discours-et-messages-5]], chronology, 1967; [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Nov. 22, 1967. [[w.rusk-as-i-saw-it-1990]], 388–89 (Resolution 242); [[w.brezhnev-rabochie-i-dnevnikovye]], I, 343 n.105 (the editors: Resolution 242). To check: [[w.quandt-peace-process]]; [[w.spiegel-other-arab-israeli-conflict]]. See [[cal.1967-06-05.middle-east]]. Names: Kosygin, U Thant, Jarring, Johnson.'
     src:
       c: '90065410'
       rows:
@@ -4010,6 +4243,8 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v19/d541: 3'
         - 'https://undocs.org/S/RES/242(1967): 3, 4, 5, 7'
         - 'w.gaulle-discours-et-messages-5 chronology, 1967: 1, 2, 3, 4, 5, 7, 8'
+        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, Nov. 22, 1967: 1, 2, 3, 4, 5, 7, 8'
+        - 'w.brezhnev-rabochie-i-dnevnikovye I, 343 n.105: ?'
     tags: [name:kosygin-aleksei, name:johnson-lyndon-b, name:u-thant, name:jarring-gunnar-v, name:goldberg-arthur-j]
     short: Resolution 242
   - id: cal.1967-11-22.welfare
@@ -4205,6 +4440,24 @@ entries:
     n: '[FRUS 1964–68, XXVII, doc. 370](https://history.state.gov/historicaldocuments/frus1964-68v27/d370) (Washington, Nov. 22, 1967, 1550Z; telegram 73183; Source: Central Files, POL 27 LAOS; Top Secret, Exdis; drafted by Spear). Made public: FRUS 1964–68, XXVII (2000). See [[cal.1967-11-13.vietnam-air-war]]; [[cal.1967-11-20.thailand]]. Names: Clifford, Taylor.'
     tags: [name:clifford-clark, name:taylor-maxwell, a:place:bangkok]
     time_zone: America/New_York
+  - id: cal.1967-11-22.soviet-union-leadership
+    when: Nov. 22
+    date: '1967-11-22'
+    thread: soviet-union-leadership
+    c: Brezhnev receives I. V. Kapitonov and P. M. Yelistratov.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 290 n.291 (the editors, who date an unidentified jotting to this day). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). Names: Brezhnev, Kapitonov, Yelistratov.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:kapitonov, name:yelistratov, vis:only:ussr]
+  - id: cal.1967-11-22.elections-1968-nixon
+    when: Nov. 22
+    date: '1967-11-22'
+    thread: elections-1968-nixon
+    c: 'Buchanan to Nixon, "The Loser Problem": Romney and the liberals make "a grave error" staking all on the loser charge; winning New Hampshire will end it; fear is a revival of "ruthless," "tricky." Nixon: a "good analysis." To Republicans calling Nixon a loser: come into the primaries and prove it.{1}'
+    n: '[[w.buchanan-greatest-comeback]], 209–10. Made public: 2014 ([[w.buchanan-greatest-comeback]], 209). Names: Buchanan, Nixon, Romney.'
+    src:
+      c: 639d1764
+      rows:
+        - 'w.buchanan-greatest-comeback 209–10: 1'
+    tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:romney-george-w]
   - id: cal.1967-11-23.vietnam-operations
     when: Nov. 23
     date: '1967-11-23'
@@ -4293,6 +4546,14 @@ entries:
       rows:
         - 'w.peng-zhen-nianpu-1902 IV, 498: all'
     tags: [polity:prc, name:peng-zhen, vis:only:prc, ok:fields-place]
+  - id: cal.1967-11-23.soviet-union-leadership
+    when: Nov. 23
+    date: '1967-11-23'
+    thread: soviet-union-leadership
+    also: [cities-and-housing]
+    c: The Moscow city party committee sends the Central Committee a plan for building up the center and some avenues and squares, with places for government buildings.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 288 n.268 (the editors: the Politburo agreed Feb. 8, 1968). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016).'
+    tags: [polity:ussr, vis:only:ussr, ok:fields-place]
   - id: cal.1967-11-24.vietnam-order-of-battle
     when: Nov. 24
     date: '1967-11-24'
@@ -4380,6 +4641,13 @@ entries:
     thread: france
     c: 'Lille: the UNR-UDT''s congress broadens its base and changes its structures, becoming the Union des Démocrates pour la Ve République.'
     n: '[[w.gaulle-discours-et-messages-5]], the chronology, 1967, and 1967 n.115.'
+  - id: cal.1967-11-24.france-2
+    when: Nov. 24
+    date: '1967-11-24'
+    thread: france
+    c: De Gaulle condoles with Mme Jacques Pigeonneau on the death of Pigeonneau, a diplomat of great merit whom de Gaulle esteemed, who served France in exemplary fashion, above all in the years of trial, with determination and courage; he and Mme de Gaulle share her great grief and ask her to tell her family so.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1997]], Nov. 24, 1967, to Mme Pigeonneau. Made public: [[w.gaulle-lettres-notes-et-carnets-1997]] (1997). Names: de Gaulle, Mme Pigeonneau, Pigeonneau, Mme de Gaulle.'
+    tags: [name:de-gaulle-charles, name:mme-jacques-pigeonneau, name:jacques-pigeonneau, name:yvonne-de-gaulle]
   - id: cal.1967-11-25.vietnam-barrier
     when: Nov. 25
     date: '1967-11-25'
@@ -4473,7 +4741,7 @@ entries:
     thread: robert-kennedy
     also: [vietnam]
     c: 'Robert Kennedy on *Face the Nation*, asked by Wicker: "we''re killing South Vietnamese, we''re killing children, we''re killing women, we''re killing innocent people";{1} "Do we have a right here in the United States to say that we''re going to kill tens of thousands?"{2} Street protest: no other way for people to express their view.{3} On a peace candidate in the primaries: "There would at least be a discussion."{4}'
-    n: '[[w.schlesinger-robert-kennedy-and-his]], 822, 824; [[w.palermo-in-his-own-right]], 78–79, 92–93 (the words on the killing; a peace candidacy; "No matter what I do, I am in difficulty"; not the street protest); [[w.branch-at-canaans-edge]], 657 ("other than try to get off the earth in some way"); [[w.shesol-mutual-contempt]], 386–87 ("We''ve turned, we''ve switched"; "Why does it always have to be the Americans?"; "Our whole moral position, it seems to me, changes tremendously"); [[w.thomas-robert-kennedy]], 351 (Agronsky, Mudd and Wicker on how he can oppose the war and support Johnson; Kennedy: "... try to get off the earth in some way"). To check: *Face the Nation*, Nov. 26, 1967 (cited by [[w.schlesinger-robert-kennedy-and-his]], 824 n.11); transcript, *Face the Nation*, Nov. 26, 1967, RFK Papers, JFK Library (cited by [[w.palermo-in-his-own-right]], 78 n.7). Names: Robert Kennedy.'
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 822, 824; [[w.palermo-in-his-own-right]], 78–79, 92–93 (the words on the killing; a peace candidacy; "No matter what I do, I am in difficulty"; not the street protest); [[w.branch-at-canaans-edge]], 657 ("other than try to get off the earth in some way"); [[w.shesol-mutual-contempt]], 386–87 ("We''ve turned, we''ve switched"; "Why does it always have to be the Americans?"; "Our whole moral position, it seems to me, changes tremendously"); [[w.thomas-robert-kennedy]], 351 (Agronsky, Mudd and Wicker on how he can oppose the war and support Johnson; Kennedy: "... try to get off the earth in some way"); [[w.buchanan-greatest-comeback]], 219 (the words on killing). To check: *Face the Nation*, Nov. 26, 1967 (cited by [[w.schlesinger-robert-kennedy-and-his]], 824 n.11); transcript, *Face the Nation*, Nov. 26, 1967, RFK Papers, JFK Library (cited by [[w.palermo-in-his-own-right]], 78 n.7). Names: Robert Kennedy.'
     src:
       c: b219d83e
       rows:
@@ -4486,6 +4754,7 @@ entries:
         - 'w.shesol-mutual-contempt 386–87: ?'
         - 'w.thomas-robert-kennedy 351: 1'
         - 'via w.thomas-robert-kennedy 351 n.face-the-nation: 1'
+        - 'w.buchanan-greatest-comeback 219: 1, 2, 3, 4'
     tags: [name:kennedy-robert-f, a:polity:us]
   - id: cal.1967-11-27.king-poor-peoples
     when: Nov. 26–Dec. 1
@@ -4594,6 +4863,15 @@ entries:
     time_band: night
     time_zone: Asia/Ho_Chi_Minh
     range_basis: record
+  - id: cal.1967-11-26.africa
+    when: Nov. 26
+    date: '1967-11-26'
+    place: paris
+    thread: africa
+    also: [france]
+    c: Léon M'Ba, former President of Gabon, dies at Paris.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Nov. 28, 1967. Names: M''Ba.'
+    tags: [name:leon-mba]
   - id: cal.1967-11-27.european-community
     when: Nov. 27
     date: '1967-11-27'
@@ -4889,11 +5167,22 @@ entries:
     date: '1967-11-27'
     place: paris
     thread: france
-    also: [middle-east-six-day-war-aftermath, israel]
+    also: [middle-east-six-day-war-aftermath, israel, middle-east]
     part_of: cal.1967-11-27.france
-    c: 'De Gaulle''s press conference, the Middle East: some feared the Jews, "an elite people, sure of itself and domineering", once gathered, would turn to conquering ambition; Israel since 1956 warlike and bent on enlargement; France had loosened its special ties and refused to approve its installation in part of Jerusalem; after Akaba it urged no first shot; Israel attacked, and now organizes in the lands it took an occupation that cannot go without "oppression, repression, expulsions", meeting a resistance it calls terrorism. Settlement: withdrawal, an end of belligerency, mutual recognition, UN-guaranteed borders, refugees, free navigation, international status for Jerusalem.'
-    n: '[[w.gaulle-discours-et-messages-5]], Nov. 27, 1967, press conference, and 1967 n.98–101. Names: de Gaulle.'
-    tags: [name:de-gaulle-charles]
+    c: 'De Gaulle''s press conference, the Middle East: some feared the Jews, "an elite people, sure of itself and domineering", once gathered, would turn to conquering ambition;{2} Israel since 1956 warlike and bent on enlargement; France had loosened its special ties and refused to approve its installation in part of Jerusalem; after Akaba it urged no first shot; Israel attacked, and now organizes in the lands it took an occupation that cannot go without "oppression, repression, expulsions", meeting a resistance it calls terrorism. Settlement: withdrawal, an end of belligerency, mutual recognition, UN-guaranteed borders, refugees, free navigation, international status for Jerusalem.{3} France to supply Israel no more Super Mystère fighter-bombers.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '[[w.gaulle-discours-et-messages-5]], Nov. 27, 1967, press conference, and 1967 n.98–101. [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Nov. 27, 1967. [[w.buchanan-greatest-comeback]], 153–54, 165 (the Super Mystères; "an elite people"; Israel expansionist). Names: de Gaulle. Check: whether the supply was stopped that day or earlier.'
+    src:
+      rows:
+        - 'w.gaulle-discours-et-messages-5 Nov. 27, 1967, press conference, and 1967 n.98–101: 2, 3'
+        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, Nov. 27, 1967: 2'
+        - 'w.buchanan-greatest-comeback 153–154 (the Super Mystères): 4'
+      c: ad3a14fb
+    tags: [name:de-gaulle-charles, ok:fields-place]
+    aliases: [cal.1967-11-27.france-6, cal.1967-11.france]
   - id: cal.1967-11-27.france-3
     when: Nov. 27
     date: '1967-11-27'
@@ -4941,6 +5230,22 @@ entries:
       rows:
         - 'w.gaulle-discours-et-messages-5 Nov. 27, 1967, press conference, and 1967 n.112–115: 1, 2'
     tags: [name:de-gaulle-charles]
+  - id: cal.1967-11-27.france-7
+    when: Nov. 27
+    date: '1967-11-27'
+    thread: france
+    c: De Gaulle condoles with Pierre Mendès France on the death of his wife.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Nov. 27, 1967, to Mendès France, and 1967 n.115. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: de Gaulle, Mendès France, Mme Mendès France.'
+    tags: [name:de-gaulle-charles, name:mendes-france-pierre, name:mme-pierre-mendes-france]
+  - id: cal.1967-11-27.soviet-union-leadership-2
+    when: Nov. 27
+    date: '1967-11-27'
+    place: moscow
+    thread: soviet-union-leadership
+    also: [hungary]
+    c: The Politburo's guest Jenő Fock, the Hungarian premier, is received in Moscow.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 285 n.226 (the editors: the Politburo decided the reception Nov. 16). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). Names: Fock.'
+    tags: [polity:ussr, polity:hu, name:fock-jeno, vis:only:ussr+hu]
   - id: cal.1967-11-21.vietnam
     when: Nov. 28–29
     date: '1967-11-28'
@@ -5187,6 +5492,45 @@ entries:
       - 1967-11-28T10:00Z
     time_band: afternoon
     time_zone: Asia/Shanghai
+  - id: cal.1967-11-28.elections-1968
+    when: Nov. 28
+    date: '1967-11-28'
+    place: new-york-city
+    thread: elections-1968
+    also: [goldwater]
+    follows:
+      - cal.1967-11-28.republican-party-2
+    c: 'Buchanan to Nixon, by memo, in alarm at reports of a Goldwater-Romney reconciliation: Burch has said Goldwater, to run for the Senate in 1968, must shed any image as a spoiler and has in mind a lunch with Romney; a bad idea, it would look as though Goldwater were begging forgiveness.{1} Burch has in mind, Buchanan writes, "a Romney-Barry lunch of understanding and friendship."{2}'
+    n: '[[w.buchanan-greatest-comeback]], 46. Made public: 2014 ([[w.buchanan-greatest-comeback]], 46). Names: Buchanan, Nixon, Goldwater, Romney, Burch.'
+    src:
+      c: 9cafa9c0
+      rows:
+        - 'w.buchanan-greatest-comeback 46: 1, 2'
+    tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:goldwater-barry-m, name:romney-george-w, name:burch-dean]
+  - id: cal.1967-11-28.republican-party-2
+    when: By Nov. 28
+    date: '1967-11-28'
+    thread: republican-party
+    also: [press-and-broadcasting, elections-1968]
+    c: Romney and Goldwater have exchanged testy letters in the *New York Times*.
+    n: '[[w.buchanan-greatest-comeback]], 46. Names: Romney, Goldwater. Check: the day.'
+    tags: [name:romney-george-w, name:goldwater-barry-m]
+  - id: cal.1967-11-28.france
+    when: Nov. 28
+    date: '1967-11-28'
+    thread: france
+    c: De Gaulle condoles with Mme Michel Carlini on Carlini, former deputy mayor of Marseille, from whom in grave and difficult circumstances he had only generous support.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Nov. 28, 1967, to Mme Carlini, and 1967 n.116. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: de Gaulle, Mme Carlini, Carlini.'
+    tags: [name:de-gaulle-charles, name:mme-michel-carlini, name:michel-carlini]
+  - id: cal.1967-11-28.africa
+    when: Nov. 28
+    date: '1967-11-28'
+    place: paris
+    thread: africa
+    also: [france]
+    c: De Gaulle goes to the Gabonese embassy to pay his respects to the body of Léon M'Ba.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Nov. 28, 1967. See [[cal.1967-11-26.africa]]. Names: de Gaulle, M''Ba.'
+    tags: [name:de-gaulle-charles, name:leon-mba]
   - id: cal.1967-11-29.defense
     when: Nov. 29
     date: '1967-11-29'
@@ -6247,3 +6591,98 @@ entries:
     c: 'Johnson''s notes on McNamara''s memorandum: "How do we get this conclusion?" where it predicts that a halt in the bombing would lead to talks; "Why believe this?" where it sees a "strong possibility" that the North would stop its military activity across the DMZ after a halt.'
     n: '[[w.herring-lbj-and-vietnam]], 59. Made public: [[w.herring-lbj-and-vietnam]] (1994). To check: Johnson''s notes on McNamara''s memorandum, NSF Country File, Vietnam, box 75, LBJ Library (cited by [[w.herring-lbj-and-vietnam]], 59 n.130). See [[cal.1967-11-01.vietnam]]. Names: Johnson, McNamara.'
     tags: [name:johnson-lyndon-b, name:mcnamara-robert-s, ok:fields-place, a:place:dmz]
+  - id: cal.1967-11.elections-1968-7
+    when: Nov.
+    date: 1967-11
+    thread: elections-1968
+    also: [conservative-movement]
+    c: Buckley endorses Nixon over Reagan.
+    n: '[[w.buchanan-greatest-comeback]], 39. Names: Buckley, Nixon, Reagan.'
+    tags: [name:buckley-william-f-jr, name:nixon-richard-m, name:reagan-ronald]
+  - id: cal.1967-11.elections-1968-8
+    when: Nov.
+    date: 1967-11
+    thread: elections-1968
+    also: [goldwater]
+    c: 'Goldwater to Nixon, "personal and confidential": before New Hampshire or shortly after Wisconsin Romney will withdraw and recommend Rockefeller; Reagan second on the ticket would give at least sixteen years of the White House, but Reagan must know what entering would do to his and the party''s chances; amazed at Wallace''s strength in the South, he fears a third-party run may take Alabama and Mississippi and siphon conservatives in Florida and the Carolinas, re-electing Johnson.'
+    n: '[[w.buchanan-greatest-comeback]], 45–46. Made public: 2014 ([[w.buchanan-greatest-comeback]], 45–46). Names: Goldwater, Nixon, Romney, Rockefeller, Reagan, Wallace, Johnson.'
+    tags: [name:goldwater-barry-m, name:nixon-richard-m, name:romney-george-w, name:rockefeller-nelson, name:reagan-ronald, name:wallace-george-c, name:johnson-lyndon-b, ok:fields-at]
+  - id: cal.1967-11.elections-1968-nixon
+    when: Nov., late
+    date: 1967-11
+    at: after 1967-11-20
+    place: new-york-city
+    thread: elections-1968-nixon
+    also: [republican-party]
+    c: 'Nixon, who has stayed from Republican events on Rockefeller''s ground, appears with his wife as surprise guest at a testimonial for Javits, Rockefeller beside him: "I think Javits should be elected in New York and Goldwater in Arizona." Javits: "I do not feel that Mr. Nixon is a candidate whom in good conscience I couldn''t support as I did not support Barry Goldwater." Novak: Nixon treated as "a leper" by the liberal hierarchy.'
+    n: '[[w.buchanan-greatest-comeback]], 145, plates after 120 (dated December 1967). Names: Nixon, Javits, Rockefeller, Pat Nixon, Novak, Goldwater. Check: the day; the plate''s caption gives December.'
+    tags: [name:nixon-richard-m, name:javits-jacob-k, name:rockefeller-nelson, name:nixon-pat, name:novak-robert-d, name:goldwater-barry-m]
+  - id: cal.1967-11.conservative-movement
+    when: Nov., late, the night after the Javits dinner
+    date: 1967-11
+    at: before 1967-11-21
+    place: new-york-city
+    thread: conservative-movement
+    also: [elections-1968-nixon]
+    follows:
+      - cal.1967-11.elections-1968-nixon
+    c: 'Fifty conservatives dine in New York to honor Liebman. Buchanan sends Nixon Huston''s report: no one surprised or concerned that Nixon would go to the Javits dinner. A *National Review* conservative at the table writes Buchanan that the *Times* report of Nixon''s vote for Javits was "beyond the call of the amenities," a warning against "left-zags" as the right reevaluates: "We''d like to be for him, but Jesus he makes it hard."'
+    n: '[[w.buchanan-greatest-comeback]], 145–146. Made public: 2014 ([[w.buchanan-greatest-comeback]], 145–146). Names: Liebman, Buchanan, Nixon, Huston, Javits, Buckley, McWhorter. Check: the day.'
+    tags: [name:marvin-liebman, name:buchanan-patrick-j, name:nixon-richard-m, name:huston-tom-charles, name:javits-jacob-k, name:buckley-william-f-jr, ok:fields-time, name:charlie-mcwhorter]
+  - id: cal.1967-11.soviet-union
+    when: Nov.
+    date: 1967-11
+    thread: soviet-union
+    c: The Vilyui station's first unit starts.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 73 (the editors'' n.121).'
+    tags: [polity:ussr]
+  - id: cal.1967-11.soviet-union-leadership
+    when: Nov.
+    date: 1967-11
+    thread: soviet-union-leadership
+    also: [middle-east-six-day-war-aftermath]
+    c: 'Brezhnev''s jottings: the draft resolution on guarding and dispatching arms and explosives; put on the agenda the foreign ministers'' meeting on the Middle East and West Germany; tell Gromyko about the Danes'' position on the Middle East; use Egypt''s restoring relations with Britain; the move of Rákosi to Gorky.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 251–52 (№ 66), 288 nn.276–278, 289 nn.279–281. Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). Names: Brezhnev, Gromyko, Rakosi. Check: № 66 is dated by the editors, from content, no later than Nov. 16.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:gromyko-andrei, name:rakosi-matyas, vis:only:ussr]
+  - id: cal.1967-11.soviet-union-leadership-2
+    when: Nov.
+    date: 1967-11
+    thread: soviet-union-leadership
+    also: [china, east-germany, berlin-and-vienna]
+    c: 'Also noted: Polyansky''s note on Gomułka and Comecon; material for the talks with the Japanese communists; an exchange on propaganda about China ahead of the communist meeting; the answer to Ulbricht on his delegation; a Foreign Ministry answer to Abrasimov''s cipher on West German claims in West Berlin; Britain has given Israel a submarine; Brandt wishes to meet Abrasimov; Romney''s visit.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 252 (№ 67), 289 nn.282–289 (the editors: n.288 doubts the line on Brandt, since it was Tsarapkin who reported his wish). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). Names: Brezhnev, Gomułka, Polyansky, Ulbricht, Abrasimov, Brandt, Romney. Check: № 67 is dated by the editors no later than Nov. 16.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:gomulka-wladyslaw, name:polyansky-dmitri-s, name:ulbricht-walter, name:abrasimov-pyotr-a, name:brandt-willy, name:romney-george-w, vis:only:ussr, ok:fields-place]
+  - id: cal.1967-11.soviet-union-leadership-3
+    when: Nov.
+    date: 1967-11
+    thread: soviet-union-leadership
+    also: [comecon, romania]
+    c: 'Brezhnev''s notes: talk with O. T. Bogomolov, an economist of the department, on Comecon and other matters; the Romanians ask for uranium; with Kapitonov on Vladivostok, Leningrad, Baku and Yelistratov; Gromyko''s trip to Poland and Romania and the foreign ministers'' meeting; with Nuriyev about a second secretary; an ambassador, Kovanov.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 253–54 (№ 68), 289 n.290, 290 nn.291–295. Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). Names: Brezhnev, Bogomolov, Kapitonov, Yelistratov, Gromyko, Nuriyev, Kovanov. Check: № 68 is dated by the editors, from content, November 1967.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:bogomolov, name:kapitonov, name:yelistratov, name:gromyko-andrei, name:nuriyev, name:kovanov, vis:only:ussr, ok:fields-place]
+  - id: cal.1967-11.soviet-union-leadership-4
+    when: Nov.
+    date: 1967-11
+    thread: soviet-union-leadership
+    also: [soviet-union-agriculture]
+    c: 'Kunayev''s talk, as Brezhnev notes it: rust on grain, herbicides and what science should do with seed; too few anti-erosion seed drills and flat cutters; experiment stations in a miserable state, scientists not going; much fruit and vegetables lost with no one in charge; ideological work not gathered together; no help from the State Control; the Karaganda works and its disproportions.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 253–54 (№ 68), 290 n.292. Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). Names: Brezhnev, Kunayev. Check: The date of the talk is not established (the editors).'
+    tags: [polity:ussr, name:brezhnev-leonid, name:kunaev, vis:only:ussr]
+  - id: cal.1967-11.soviet-union-leadership-5
+    when: Nov., late
+    date: 1967-11
+    at: after 1967-11-20
+    place: moscow
+    thread: soviet-union-leadership
+    also: [china-polemic, communist-parties-abroad, comecon]
+    c: Moscow. Representatives of the six parties' international departments meet at the end of November on China and agree to coordinate their propaganda.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 289 n.284 (the editors). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016).'
+    tags: [polity:ussr, vis:only:ussr]
+  - id: cal.1967-11.soviet-union-leadership-6
+    when: Nov.
+    date: 1967-11
+    thread: egypt
+    also: [britain]
+    c: The United Arab Republic resolves to restore diplomatic relations with Britain, broken off in December 1965.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 289 n.280 (the editors).'
+    tags: [polity:ussr]

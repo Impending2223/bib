@@ -31,8 +31,9 @@ STYLE:
  1. A page's size is its file's bytes. Its units, where its structure gives them: a calendar part's entries, a Names
     page's persons, Works' works, the Executive's offices, the Congresses' seats; else its anchors.
  2. A split follows the page's own structure: the calendar by quarter, then month (calsplit's names: cal1967Q1,
-    cal1967-04); Names by surname range within a letter (names-ma-mc.html, labelled "Ma–Mc"); Works by letter;
-    the Executive by term, Congress by Congress (their h2 sections, packed in order to the fill); a thread's page by
+    cal1967-04), then the month's thirds and a third's halves (STYLE 7); Names by surname range within a letter (names-ma-mc.html, labelled "Ma–Mc"); Works by letter;
+    the Executive by term, Congress by Congress (their h2 sections, packed in order to the fill; a term too large at
+    its h3s, the departments and the agencies; the departments too large between departments); a thread's page by
     date (a year, a quarter, a month: threads-china-leadership-1960Q1).
  3. Pointers: every link to an anchor on a page that is split goes to the part that holds it, from every page: the
     builders ask here (names_href, works_href), and route() rewrites the rest at the write (as calsplit.route does
@@ -57,12 +58,19 @@ STYLE:
     shown in another year) in a map; each page of his years forwards an anchor it does not hold to the one that does
     (years_script), and his old page, and a retired page of his years, forward by the same rule (person_stub). A
     later plan keeps a page of his years within budget as it is and cuts again only one over (recut_years).
+ 7. A month of the calendar over its budget (the owner, Dec. 23, 2026: "Yes, queue the split by thirds"): into its thirds
+    (loose.thirds: the 1st, 11th, 21st; February's its own), cal1960-01-early, -mid, -late; a third over, into two equal
+    spans of days (loose.halves), cal1960-01-mid-1, -2; half a third over is reported, not cut finer. A new part's size
+    is estimated from its days' blocks on the built page (day_sizes): what stands before the first day (the
+    indicators, the month's undated block) with the first, an intercalary day with the day it stands before. The names
+    of each: loose.third_names; `bar`, the top bar's ("Jan. 中, 1960"; calsplit.py, STYLE 17).
 """
 import bisect
 import html
 import json
 import os
 import re
+import sys
 
 from . import store
 
@@ -491,17 +499,29 @@ def short(section):
 
 H3 = re.compile(r'<h3\b[^>]*\bid="([^"]+)"[^>]*>(.*?)</h3>', re.S)
 SHORT3 = re.compile(r'<h3\b[^>]*\bdata-short="([^"]+)"')
+UNIT = re.compile(r'<details\b[^>]*\bid="([^"]+)"[^>]*><summary><h4\b([^>]*)>(.*?)</h4>', re.S)
 PGCONT = re.compile(r'<h2 class="pgcont" id="[^"]*" data-of="([^"]+)"')
 
 
+def units4(section):
+    """[(offset, id, short label, label)] of a section's own top units under its h3s: the Executive's departments, each a
+    details whose summary holds an h4 (its bureaus, inside it, have none)."""
+    out = []
+    for m in UNIT.finditer(section):
+        label = TAGS.sub("", m.group(3)).strip()
+        sh = re.search(r'\bdata-short="([^"]+)"', m.group(2))
+        out.append((m.start(), m.group(1), sh.group(1) if sh else label, label))
+    return out
+
+
 def subcut(sid, label, section, starts):
-    """[(piece id, label, html)]: an h2 section too large for a page alone, cut at the h3s named (starts), each piece
-    after the first opened by the section's heading again, "continued", anchored pgc-<h3> (STYLE 2): the piece ids
+    """[(piece id, label, html)]: an h2 section too large for a page alone, cut at the h3s and the units under them
+    (units4) named (starts), each piece after the first opened by the section's heading again, "continued", anchored pgc-<h3> (STYLE 2): the piece ids
     'h2/h3' ('t196101/t196101-departments')."""
     if not starts:
         return [(sid, label, section)]
-    cuts = [(m.start(), m.group(1), TAGS.sub("", m.group(2)).strip()) for m in H3.finditer(section)
-            if m.group(1) in starts]
+    cuts = sorted([(m.start(), m.group(1), TAGS.sub("", m.group(2)).strip()) for m in H3.finditer(section)
+                   if m.group(1) in starts] + [(a, i, l) for a, i, _, l in units4(section) if i in starts])
     h = H2.match(section)
     sh = short(section) or label
     out = []
@@ -520,10 +540,20 @@ def subcut(sid, label, section, starts):
 
 def split_large(secs, target):
     """[(piece id, short label, bytes)]: the sections [(id, short label, html)] in order, one larger than the target
-    cut at its h3s, packed in order (the first piece holding what comes before its first h3)."""
+    cut at its h3s, packed in order (the first piece holding what comes before its first h3); one h3's part still
+    larger, and holding units of its own (units4: the departments), at those."""
     out = []
     for sid, lab, h in secs:
         ms = list(H3.finditer(h)) if len(h) > target else []
+        if len(ms) < 2 and len(h) > target and units4(h):
+            us = units4(h)
+            n = {i: (us[k + 1][0] if k + 1 < len(us) else len(h)) - (a if k else 0) for k, (a, i, _, _) in enumerate(us)}
+            name = {i: sh for _, i, sh, _ in us}
+            for j, run in enumerate(pack(list(n.items()), target)):
+                span = name[run[0]] + (f"–{name[run[-1]]}" if len(run) > 1 else "")
+                out.append((sid if j == 0 else f"{sid.split('/', 1)[0]}/{run[0]}",
+                            f"{lab}, {span}", sum(n[x] for x in run)))
+            continue
         if not ms:
             out.append((sid, lab, len(h)))
             continue
@@ -559,6 +589,8 @@ def pack(sizes, target, alone=()):
 def _slug(sid):
     if "/" in sid:                                      # a piece of a section: t196101/t196101-departments
         a, b = sid.split("/", 1)
+        if b.startswith(f"ex{a[1:]}-"):                 # a department: t196101/ex196101-defense
+            return f"{_slug(a)}-{b[len(a) + 2:]}"
         return f"{_slug(a)}-{b[len(a) + 1:] if b.startswith(a + '-') else _slug(b)}"
     m = re.match(r"^[a-z]+(\d{4})\d\d$", sid)          # t196101: 1961
     if m:
@@ -886,7 +918,8 @@ THENTRY = re.compile(r'<li (?:class="[^"]*" )?id="t-cal\.(\d{4}(?:-\d\d){0,2})\.
 ANCHOR = re.compile(r'\sid="')
 LV = re.compile(r'<section class="lv" id="([^"]+)">')
 LVNAME = re.compile(r'<section class="lv" id="([^"]+)"><h2 [^>]*>(.*?)</h2>', re.S)
-MONTH = re.compile(r"^(\d{4})(\d\d)b?$")
+MONTH = re.compile(r"^(\d{4})(\d\d)b?(?:-\d\d)?$")      # a month's section, a later third's too (196001-11)
+LEAST = re.compile(r"^cal\d{4}-\d\d-(?:early|mid|late)-[12](?:\.html)?$")      # half a third: the calendar's least page
 
 
 def built(out):
@@ -904,9 +937,13 @@ def measure(out):
     """[{page, bytes, units, unit, budget, over, exempt, stub, family}] for every built page, largest first: the
     HTML alone (a calendar page's days' month files load when opened, lazydays.py)."""
     rows = []
+    live = live_pages()
     for name, path in built(out).items():
         text = open(path, encoding="utf-8").read()
         fam = family(name)
+        if left_over(name, fam, live) and not stubbed(text):
+            print(f"left by an earlier build, not measured (delete it): {path}", file=sys.stderr)
+            continue
         rx, unit = UNITS.get(fam, (ANCHOR, "anchors"))
         n = os.path.getsize(path)
         b = budget(name)
@@ -914,8 +951,16 @@ def measure(out):
         over = n > b and not exempt(name)
         rows.append({"page": name, "bytes": n, "units": units, "unit": unit, "budget": b,
                      "over": over, "exempt": exempt(name), "stub": stubbed(text), "family": fam,
-                     "alone": over and fam == "names" and units == 1 and one_year(name)})   # no split divides it
+                     "alone": over and (fam == "names" and units == 1 and one_year(name)     # no split divides it
+                                        or bool(LEAST.match(name)))})             # nor half a third of a month
     return sorted(rows, key=lambda r: -r["bytes"])
+
+
+def left_over(name, fam, live):
+    """A part of a thread or a place that the plan no longer builds: an earlier build's page, which a plan would take
+    for a thread of its own (threads-laos-1960Q4, threads "laos-1960Q4") and split."""
+    m = re.match(r"^(?:threads|places)-(.+?)-\d{4}(?:Q\d|-\d\d)?x*$", name[:-5])
+    return bool(m) and name[:-5] not in live and m.group(1) in (conf().get(name.split("-")[0]) or {})
 
 
 def one_year(name):
@@ -1049,6 +1094,10 @@ def propose(out, rows=None):
                 intro = max(intro, len(pre) + len(it) + len(post))
             target = int(budget(f"{fam}.html") * fill()) - intro
             parts += sections_parts(fam, split_large(secs, target), target)
+        held = set()                        # a section on one part only
+        for p in parts:
+            p["sections"] = [s for s in p["sections"] if not (s in held or held.add(s))]
+        parts = [p for p in parts if p["sections"]]
         kept = {p["page"] for keep, _ in groups if keep for p in keep}
         seen = set(kept)
         for p in parts:                     # a new part's page never a kept part's name
@@ -1206,7 +1255,7 @@ def threads_proposal(out, rows, fam="threads"):
             continue
         i = next(k for k, p in enumerate(old) if f"{p['page']}.html" == name)
         sub = threads.plan_parts(slug, sizes, target - rest, start=str(old[i]["from"]) if i else None,
-                                 page=f"{fam}-{slug}")
+                                 page=f"{fam}-{slug}", stop=str(old[i + 1]["from"]) if i + 1 < len(old) else None)
         if len(sub) < 2:
             continue
         if i:
@@ -1217,7 +1266,11 @@ def threads_proposal(out, rows, fam="threads"):
             while q["page"] in seen:
                 q["page"] += "x"
             seen.add(q["page"])
-        props[slug] = cut
+        props[slug] = threads.tidy(cut)
+    for slug in (conf().get(fam) or {}):                     # the parts not planned again: their labels true too
+        old = threads_parts(slug, fam)
+        if old and slug not in props and threads.tidy(old) != [dict(p) for p in old]:
+            props[slug] = threads.tidy(old)
     return props
 
 
@@ -1236,33 +1289,43 @@ def _calendar():
 def calendar_proposal(out, rows):
     """[{page, into: [(kind, months)]}]: each calendar part over its budget, divided by calsplit's rule (the owner's
     names, Nov. 12, 2026: a half H1, H2, a quarter Q1-Q4, then a month, cal1964-01): into quarters, a quarter still
-    over its budget into months. A new part's size is estimated as its months' share of the page and the rest of the
+    over its budget into months, a month over into thirds, a third over into halves (STYLE 7; for these the unit is its
+    first and last days). A new part's size is estimated as its months' (or days') share of the page and the rest of the
     page (the threads' index, the contents: in every part) whole."""
     from . import calsplit
     lst = _calendar()
     pages_ = built(out)
     res = []
-    for p in calsplit.parts(lst):
+    for i, p in enumerate(calsplit.parts(lst), start=1):
         name = f"{p['page']}.html"
         r = next((x for x in rows if x["page"] == name), None)
         if not r or not r["over"]:
             continue
         text = open(pages_[name], encoding="utf-8").read()
         _, _, secs, _ = anatomy(text)
-        months = {}
+        months, days = {}, {}
         for s, _, h in secs:
             m = MONTH.match(s)
             if m:
                 k = f"{m.group(1)}-{m.group(2)}"
                 months[k] = months.get(k, 0) + len(h)
+                for d, n in day_sizes(h).items():
+                    days[d] = days.get(d, 0) + n
         if not months:
             continue
         fixed = r["bytes"] - sum(months.values())
         b = budget(name)
+        into = []
+        size = lambda u: fixed + (sum(months[k] for k in u[1]) if u[0] in "QM" else
+                                  sum(n for d, n in days.items() if u[1][0] <= d <= u[1][1]))
+        if len(months) == 1:                 # a month into thirds, a third into halves; half a third stays (STYLE 7)
+            into = within_month(*calsplit.part_range(lst, i), lambda u: size(u) > b)
+            if len(into) > 1:
+                res.append({"page": p["page"], "into": into, "est": [size(u) for u in into]})
+            continue
         quarters = {}
         for k in sorted(months):
             quarters.setdefault((int(k[5:]) - 1) // 3, []).append(k)
-        into = []
         for q, mk in sorted(quarters.items()):
             if len(quarters) > 1 and fixed + sum(months[k] for k in mk) <= b:
                 into.append(("Q", mk))
@@ -1270,12 +1333,45 @@ def calendar_proposal(out, rows):
                 into += [("M", [k]) for k in mk]
         if len(into) < 2:
             continue
-        res.append({"page": p["page"], "into": into, "est": [fixed + sum(months[k] for k in mk) for _, mk in into]})
+        res.append({"page": p["page"], "into": into, "est": [size(u) for u in into]})
     return res
+
+
+DAYBLOCK = re.compile(r'<div class="day(?: [^"]*)?" id="(?:d|ix-)(\d{4}-\d\d-\d\d)(?:-(?:before|after)(?:-\d+)?)?"')
+
+
+def day_sizes(section):
+    """{day: bytes} of a month's section of a built page, by its days' blocks (STYLE 7)."""
+    ms = list(DAYBLOCK.finditer(section))
+    out, at = {}, 0
+    for i, m in enumerate(ms):
+        end = ms[i + 1].start() if i + 1 < len(ms) else len(section)
+        out[m.group(1)] = out.get(m.group(1), 0) + len(section[at:end].encode("utf-8"))
+        at = end
+    return out
+
+
+def within_month(a, b, over):
+    """The units a part of one month, from day a to day b, is divided into (STYLE 7): the month's thirds, each over its
+    budget (over(unit)) halved; a third's halves; [] for half a third."""
+    from . import loose
+    got = loose.third_of(a, b)
+    iso = lambda k, span: (k, [d.isoformat() for d in span])
+    if got:
+        return [iso("H", s) for s in loose.halves(a, b)] if got[1] else []
+    out = []
+    for x, z in loose.third_spans(a.year, a.month):
+        if z < a or x > b:                       # a month the calendar holds in part (Jan. 1-20, 1969)
+            continue
+        u = iso("T", (x, z))
+        out += [iso("H", s) for s in loose.halves(x, z)] if over(u) else [u]
+    return out
 
 
 def _part_fields(base, kind, mk, first_day=None):
     """A new calendar part's fields, in the forms of its siblings (list.yaml `split:`)."""
+    if kind in "TH":
+        return _third_fields(base, mk, first_day)
     y = int(mk[0][:4])
     m0, m1 = int(mk[0][5:]), int(mk[-1][5:])
     import calendar as C
@@ -1300,6 +1396,25 @@ def _part_fields(base, kind, mk, first_day=None):
            "page_title": f"Calendar, {words}", "h1": h1,
            "lede": f"Executive, legislative, judicial, and state events of {words}."}
     return out, (d0, f"{y}-{m1:02d}-{last:02d}")
+
+
+def _third_fields(base, mk, first_day=None):
+    """The fields of a page of a third of a month, or of half a third, from its first and last days (STYLE 7)."""
+    import datetime
+    from . import loose
+    a, b = (datetime.date.fromisoformat(d) for d in mk)
+    n, (k, whole) = loose.third_names(a, b), loose.third_of(a, b)
+    page = f"cal{a.year}-{a.month:02d}-{loose.THIRDS[k]}"
+    if not whole:
+        page += "-1" if a == loose.thirds(a.year, a.month)[k] else "-2"
+    title = str(base.get("title") or "")
+    rest = title.split(": ", 1)[1] if ": " in title else ""
+    out = {"from": first_day or mk[0], "page": page, "abbr": f"Cal. {n['short']}", "called": f"the calendar of {n['words']}",
+           "title": f"Calendar, {n['name']}" + (f": {rest}" if rest else ""),
+           "span": f"{ABBR[a.month - 1]} {a.day}–{b.day}, {a.year}", "page_title": f"Calendar, {n['name']}",
+           "h1": n["h1"], "bar": n["bar"],
+           "lede": f"Executive, legislative, judicial, and state events of {n['words']}."}
+    return out, (mk[0], mk[1])
 
 
 def _yq(v):
@@ -1332,6 +1447,8 @@ def apply_calendar(props, path=None):
                     f["span"] = f["span"].replace(f"{f['span'].split()[0]} 1", f"{lo.group(1)} {lo.group(2)}", 1)
             items.append(f)
             spans.append(span)
+        if pr["into"][-1][0] in "TH":              # a month the calendar holds in part: its last day, not the third's
+            spans[-1] = (spans[-1][0], calsplit.part_range(lst, list(ps).index(pr["page"]) + 1)[1].isoformat())
         lines = []
         for f in items:
             ks = list(f)
@@ -1461,15 +1578,16 @@ def report(rows, prop=None):
     for r in rows:
         if r["stub"]:
             continue
-        mark = ("OVER, one year of one person: no split by years divides it" if r.get("alone") else "OVER") if r["over"] else (
+        mark = (("OVER, half a third of a month: the calendar's least part" if r["family"] == "cal" else
+                 "OVER, one year of one person: no split by years divides it") if r.get("alone") else "OVER") if r["over"] else (
             "exempt" if r["exempt"] else "")
         out.append(f"{r['page']:<36} {mb(r['bytes']):>9} {r['units']:>8,} {r['unit']:<7}  {mb(r['budget']):>6} {mark}")
     stubs = [r["page"] for r in rows if r["stub"]]
     over = [r for r in rows if r["over"]]
     out.append(f"{len(rows) - len(stubs)} pages, {sum(r['bytes'] for r in rows if not r['stub']) / MB:.0f} MB; "
                f"{len(stubs)} forwarding stubs; {len(over)} over budget"
-               + (f" ({sum(1 for r in over if r.get('alone'))} a single year of one person's Names entry, which no split "
-                  "by years divides)"
+               + (f" ({sum(1 for r in over if r.get('alone'))} half a third of a month of the calendar or a single year of one "
+                  "person's Names entry, which no split divides)"
                   if any(r.get("alone") for r in over) else ""))
     for r in rows:
         if r["exempt"] and not r["stub"]:

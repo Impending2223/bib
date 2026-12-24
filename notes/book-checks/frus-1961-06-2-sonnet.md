@@ -13,7 +13,7 @@ No entry cited these documents before. Entries already in that a document correc
 ## Pairs
 
 With 2026-12-22-frus-1961-06-1-sonnet.yaml (read, not merged), whose ids are not in this tree:
-- cal.1961-06-04.berlin-and-vienna-5 of that patch (June 4, Rusk to Paris, Kohler to Bonn, Kennedy to London) and, here, the June 5 briefings (cal.1961-06-05.berlin-and-vienna-3, -4, -5): travel there, briefings here.
+- cal.1961-06-04.berlin-and-vienna-27 of that patch (June 4, Rusk to Paris, Kohler to Bonn, Kennedy to London) and, here, the June 5 briefings (cal.1961-06-05.berlin-and-vienna-26, -4, -5): travel there, briefings here.
 - Its cal.1961-06-03.testing to testing-8 tell the talk that VII, doc. 30 reports. Here only two particulars their lines lack (cal.1961-06-03.testing-10). The doc. 30 cite belongs on theirs too.
 - Its cal.1961-06-04.testing to testing-5 (V, doc. 87) tell the test-ban talk that VII, doc. 31 excerpts. Here only the Chinese-proverb exchange and the Geneva proposal (cal.1961-06-04.testing-7). Add the doc. 31 cite to theirs. cal.1961-06-03.berlin-and-vienna's note has the proverb exchange from Chang in a parenthetical.
 - Its cal.1961-06-04.berlin-and-vienna-8 to -12 (Laos at the morning talk) and cal.1961-06-04.laos here (lunch): separate occasions.

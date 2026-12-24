@@ -58,7 +58,7 @@ The list was made by reading each document and listing every unit it dates. Ever
 
 Sibling patches compared by thread and day.
 
-- cal.1961-05-25.berlin-and-vienna-4 (frus-1961-05-7, Rusk recommends a direct telephone line) and cal.1961-05-25.berlin-and-vienna-11 (V, doc. 77): the same memorandum; combine.
+- cal.1961-05-25.berlin-and-vienna-17 (frus-1961-05-7, Rusk recommends a direct telephone line) and cal.1961-05-25.berlin-and-vienna-11 (V, doc. 77): the same memorandum; combine.
 - frus-1961-05-7's May 24 testing and United Nations entries (the President with Rusk, Stevenson and Cleveland) and cal.1961-05-24.china: may be one meeting.
 - cal.1961-05-24.testing (05-7) and cal.1961-05-24.testing-3 (the Department's question to the U.N. mission): different units.
 - frus-1961-05-7's Haiti entries of May 16-23 (the inauguration, the Charge) and cal.1961-05-26.latin-america-haiti-3: related; the later one recalls them.

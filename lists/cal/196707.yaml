@@ -179,6 +179,42 @@ entries:
     c: Zhu De 朱德 writes in his notebook a short account of the forty-six years of the Chinese Communist Party's 中国共产党 history.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1963. Made public: 2016. Names: Zhu De.'
     tags: [polity:prc, ok:fields-place, name:zhu-de, vis:only:prc]
+  - id: cal.1967-07-01.soviet-union
+    when: July 1
+    date: '1967-07-01'
+    place: paris
+    thread: soviet-union
+    also: [france]
+    c: De Gaulle receives at the Élysée Kosygin on his way back from the United States.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, July 1, 1967. Names: de Gaulle, Kosygin.'
+    tags: [name:de-gaulle-charles, name:kosygin-aleksei]
+  - id: cal.1967-07-01.european-community
+    when: July 1
+    date: '1967-07-01'
+    place: brussels
+    thread: european-community
+    also: [farm, france]
+    c: The six countries of the European Economic Community decide at Brussels to join in a single market for cereals.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, July 1, 1967, and the year''s introduction.'
+  - id: cal.1967-07-01.latin-america
+    when: July 1
+    date: '1967-07-01'
+    place: washington
+    thread: latin-america
+    also: [transition-and-staff]
+    follows:
+      - cal.1967-06-08.latin-america
+    c: Oliver takes office as Assistant Secretary of State for Inter-American Affairs.
+    n: '[FRUS 1964–68, XXXI, doc. 43](https://history.state.gov/historicaldocuments/frus1964-68v31/d43) (n.3). See [[cal.1967-06-08.latin-america]]. Names: Oliver.'
+    tags: [name:oliver-covey-t]
+  - id: cal.1967-07-01.soviet-union-leadership
+    when: July 1
+    date: '1967-07-01'
+    thread: soviet-union-leadership
+    also: [china]
+    c: Brezhnev notes for an exchange of views in the Politburo whether to go on with talks with China on specifying some frontier questions.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 227–28 (№ 58), 283 n.201 (the editors: not discussed July 6 or after). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). Names: Brezhnev.'
+    tags: [polity:ussr, name:brezhnev-leonid, vis:only:ussr]
   - id: cal.1967-07-02.opinion
     when: July 2
     date: '1967-07-02'
@@ -227,6 +263,21 @@ entries:
       rows:
         - 'w.yang-jisheng-tiandi-fanfu II, 1093: all'
     tags: [polity:prc]
+  - id: cal.1967-07-02.soviet-union
+    when: July 2
+    date: '1967-07-02'
+    thread: soviet-union
+    c: The authors of the appeal against the new Kremlin hall are told that the decision to build it has been put off.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 172 n.25 (the editors). Made public: 2016. See [[cal.1966-03-30.soviet-union-leadership-2]]. Check: the year, printed 1967.'
+    tags: [polity:ussr, vis:only:ussr]
+  - id: cal.1967-07-02.latin-america
+    when: July 2
+    date: '1967-07-02'
+    thread: latin-america
+    follows:
+      - cal.1966-05-31.latin-america
+    c: A progress report on developing the South American frontier under NSAM 349.
+    n: '[FRUS 1964–68, XXXI, doc. 40](https://history.state.gov/historicaldocuments/frus1964-68v31/d40) (n.4). Made public: FRUS 1964–68, XXXI (2004). The order: after [[cal.1966-05-31.latin-america]], a progress report under NSAM 349 ([FRUS 1964–68, XXXI, doc. 40](https://history.state.gov/historicaldocuments/frus1964-68v31/d40), n.4). See [[cal.1966-05-31.latin-america]].'
   - id: cal.1967-07-03.school-aid
     when: July 3
     date: '1967-07-03'
@@ -329,8 +380,18 @@ entries:
     place: nyc
     thread: middle-east-six-day-war-aftermath
     also: [soviet-union, yugoslavia]
-    c: 'The General Assembly''s emergency session on the war. The Yugoslav draft, Israel to withdraw to the lines of June 4, 53–46–20, the United States against; the Latin American draft, withdrawal with an end to belligerency, 57–43–20, the United States for; neither has two-thirds. Resolution 2253 (ES-V), 99–0–20: Israel to rescind its measures altering the status of Jerusalem; the United States abstaining.'
-    n: 'G.A. Res. [2253 (ES-V)](https://undocs.org/A/RES/2253(ES-V)) (July 4, 1967). FRUS 1964–68, XIX, doc. [342](https://history.state.gov/historicaldocuments/frus1964-68v19/d342). Made public: FRUS 1964–68, XIX (2004). See [[cal.1967-06-05.middle-east]]; [[cal.1967-06-19.middle-east]].'
+    c: 'The General Assembly''s emergency session on the war. The Yugoslav draft, Israel to withdraw to the lines of June 4, 53–46–20, the United States against; the Latin American draft, withdrawal with an end to belligerency, 57–43–20, the United States for; neither has two-thirds.{2} Resolution 2253 (ES-V), 99–0–20: Israel to rescind its measures altering the status of Jerusalem;{3} the United States abstaining.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: 'G.A. Res. [2253 (ES-V)](https://undocs.org/A/RES/2253(ES-V)) (July 4, 1967). FRUS 1964–68, XIX, doc. [342](https://history.state.gov/historicaldocuments/frus1964-68v19/d342). [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, July 4–5, 1967. Made public: FRUS 1964–68, XIX (2004). See [[cal.1967-06-05.middle-east]]; [[cal.1967-06-19.middle-east]].'
+    src:
+      c: 7455f4fb
+      rows:
+        - 'https://undocs.org/A/RES/2253(ES-V): 2, 3, 4'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v19/d342: 2, 3, 4'
+        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, July 4–5, 1967: 3'
     tags: [a:polity:il, a:polity:us, a:place:jerusalem]
     short: the General Assembly's emergency session
   - id: cal.1967-07-04.war-opposition
@@ -385,13 +446,22 @@ entries:
     c: Wang Dongxing, director of the Central Committee's General Office, tells Liu Shaoqi that the Party Center wants him to write an examination for the "New August 8 Combat Regiment" of the Peking Architecture and Engineering Institute.
     n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 656 (July 4, 1967). Made public: 1996. Names: Liu Shaoqi, Wang Dongxing.'
     tags: [polity:prc, name:liu-shaoqi, vis:only:prc, name:wang-dongxing, a:place:peking]
+  - id: cal.1967-07-04.middle-east-2
+    when: July 4–5
+    date: '1967-07-04'
+    place: paris
+    thread: middle-east
+    also: [france, africa]
+    c: De Gaulle receives at the Élysée, in turn, King Hussein of Jordan and President Hamani Diori of Niger.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, July 4–5, 1967. Names: de Gaulle, Hussein, Diori.'
+    tags: [name:de-gaulle-charles, name:hussein-i, name:diori-hamani]
   - id: cal.1967-07-05.congo
     when: July 5
     date: '1967-07-05'
     thread: congo
     also: [belgium]
     c: Mutiny of the white mercenaries in the Congolese army. Some 160 of them, most French and Belgian, leading 1,000 to 2,000 Katangese troops, take Kisangani and Bukavu; Tshombe had been flown to Algiers June 30, his aircraft hijacked. Mobutu asks Johnson for help.
-    n: 'FRUS 1964–68, XXIII, doc. [504](https://history.state.gov/historicaldocuments/frus1964-68v23/d504). Made public: FRUS 1964–68, XXIII (2013). To check: [[w.kelly-americas-tyrant]]; [[w.devlin-chief-of-station-congo]]. Names: Tshombe, Mobutu, Johnson.'
+    n: 'FRUS 1964–68, XXIII, doc. [504](https://history.state.gov/historicaldocuments/frus1964-68v23/d504). [[w.buchanan-greatest-comeback]], 179 (Tshombe''s plane hijacked). Made public: FRUS 1964–68, XXIII (2013). To check: [[w.kelly-americas-tyrant]]; [[w.devlin-chief-of-station-congo]]. Names: Tshombe, Mobutu, Johnson.'
     tags: [name:tshombe-moise, name:mobutu-joseph-d, name:johnson-lyndon-b, a:place:algiers]
     short: the mercenaries' mutiny
   - id: cal.1967-07-05.vietnam-congress
@@ -500,8 +570,13 @@ entries:
     place: moscow
     thread: soviet-union-leadership
     also: [comecon, czechoslovakia]
-    c: Moscow. Novotný. Brezhnev meets him at Vnukovo July 5, 1 p.m., and, 7 to 11, outside the city; sees him off July 7, 10 a.m.
-    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 202–203 (July 5–7). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 202–203 (2016). Names: Brezhnev, Novotný.'
+    c: 'Moscow. Novotný. Brezhnev meets him at Vnukovo July 5, 1 p.m., and, 7 to 11, outside the city; sees him off July 7, 10 a.m.{1} His notes of the talk: draw countries in as observers; France into cooperation; widen "our six" quietly; a common tactic on China, whose bombs raise her prestige but which failed to draw the Soviet Union into war with America; help with land improvement in return for grain; the writers'' congress.{2}'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 202–203 (July 5–7); [[w.brezhnev-rabochie-i-dnevnikovye]], I, 225, 283 nn.194–197 (№ 58). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 202–203 (2016). Names: Brezhnev, Novotný.'
+    src:
+      c: fc01b6fc
+      rows:
+        - 'w.brezhnev-rabochie-i-dnevnikovye II, 202–203: ?'
+        - 'w.brezhnev-rabochie-i-dnevnikovye I, 225, 283 nn.194–197: 2'
     tags: [name:brezhnev-leonid, name:novotny-antonin, polity:ussr, polity:cs, a:place:moscow, a:place:vnukovo]
   - id: cal.1967-07-05.china-leadership
     when: July 5
@@ -569,6 +644,30 @@ entries:
     n: '[[w.macv-command-history-1967]], 360 ("between 0745 and 1345 on 5 July"). The time is the shelling''s start. Check: whose clock the hours are (the command''s local time, UTC+8, assumed). To check: COMUSMACV, 071010Z Jul 67, "Daily SITREP" (cited by [[w.macv-command-history-1967]], 361 n.20). See [[cal.1967-07-05.vietnam-operations]].'
     tags: [place:con-thien, a:place:buffalo, a:place:con-thien]
     time_zone: Asia/Ho_Chi_Minh
+  - id: cal.1967-07-05.france
+    when: July 5
+    date: '1967-07-05'
+    thread: france
+    c: 'De Gaulle to Giscard d''Estaing, chairman of the Assembly''s finance committee, who sent him his speech: whatever the intention behind it, no surprise to find ideas surely valid and presented with talent.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], July 5, 1967, to Giscard d''Estaing. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: de Gaulle, Giscard d''Estaing.'
+    tags: [name:de-gaulle-charles, name:giscard-destaing-valery]
+  - id: cal.1967-07-05.mongolia
+    when: July 5
+    date: '1967-07-05'
+    place: washington
+    thread: mongolia
+    also: [taiwan, intelligence]
+    c: 'Bundy and Leddy to Rusk: after their Jan. 9 memorandum Katzenbach suggested softening Taipei''s opposition to recognizing Mongolia by discussing with it some of the expected intelligence gains.'
+    n: 'Action memorandum from Bundy and Leddy to Rusk, [FRUS 1964–68, XXX, doc. 345](https://history.state.gov/historicaldocuments/frus1964-68v30/d345) (n.5 (undated memorandum, drafting date July 5)). Made public: FRUS 1964–68, XXX (1998). Names: Bundy, Leddy, Rusk, Katzenbach. Check: the date and place: a government paper''s capital.'
+    tags: [name:bundy-william, name:leddy-john-m, name:rusk-dean, name:katzenbach-nicholas]
+  - id: cal.1967-07-05.soviet-union-leadership-2
+    when: July 5
+    date: '1967-07-05'
+    thread: soviet-union-leadership
+    also: [vietnam-support]
+    c: The Politburo resolves that a North Vietnamese delegation be in the Soviet Union Aug. 14 – Sept. 23.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 285 n.227 (the editors). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016).'
+    tags: [polity:ussr, vis:only:ussr]
   - id: cal.1967-07-06.congo
     when: July 6–8
     date: '1967-07-06'
@@ -701,6 +800,13 @@ entries:
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 165: all'
     tags: [polity:prc, polity:us, a:place:haiphong]
+  - id: cal.1967-07-06.soviet-union-leadership
+    when: July 6
+    date: '1967-07-06'
+    thread: soviet-union-leadership
+    c: 'Brezhnev talks by telephone with Kunayev on Kazakhstan: the canal, the metallurgical works at Kustanai, meat and dairy plants.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 228 (№ 58), 283 nn.202–204 (the editors: the sheet perhaps of this talk; the canal perhaps Irtysh–Karaganda, opened 1968). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). Names: Brezhnev, Kunayev. Check: The editors say the sheet perhaps belongs to July 6.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:kunaev, vis:only:ussr]
   - id: cal.1967-07-07.vietnam
     when: July 7–11
     date: '1967-07-07'
@@ -872,6 +978,13 @@ entries:
         - 'w.gaulle-discours-et-messages-5 the chronology, 1967: 1'
         - 'w.gaulle-discours-et-messages-5 1968 n.68: 2'
     tags: [ok:fields-place]
+  - id: cal.1967-07-07.france
+    when: July 7
+    date: '1967-07-07'
+    thread: france
+    c: 'De Gaulle congratulates Alexandre Renard, archbishop of Lyon, on his elevation to cardinal: a pride for France and its Church and a just homage to his work at Versailles.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], July 7, 1967, to Cardinal Renard. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: de Gaulle, Renard.'
+    tags: [name:de-gaulle-charles, name:alexandre-renard]
   - id: cal.1967-07-08.congo
     when: July 8
     date: '1967-07-08'
@@ -1154,6 +1267,22 @@ entries:
         - 'via w.yang-jisheng-tiandi-fanfu II, 1097 n.17: all'
         - 'w.jian-zhou-enlai 580: ?'
     tags: [polity:prc, vis:only:prc, name:mao-zedong, name:zhou-enlai, ok:fields-place, a:place:hong-kong]
+  - id: cal.1967-07-09.france
+    when: July 9
+    date: '1967-07-09'
+    thread: france
+    c: 'De Gaulle to Philippe, now a commander of the Legion of Honor, the first de Gaulle to hold the grade: his father was an officer, he never received the "cravate"; when they meet, in August, they will talk of public affairs; grandson Charles''s success brightens the stay.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], July 9, 1967, to Philippe de Gaulle, and 1967 n.69. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: de Gaulle, Philippe de Gaulle.'
+    tags: [name:de-gaulle-charles, name:philippe-de-gaulle]
+  - id: cal.1967-07-09.soviet-union-leadership
+    when: July 9
+    date: '1967-07-09'
+    place: moscow
+    thread: soviet-union-leadership
+    also: [defense, space]
+    c: Moscow. The air parade for the fiftieth anniversary is held at Domodedovo, with an exhibition of new aircraft.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 280 n.165 (the editors).'
+    tags: [polity:ussr]
   - id: cal.1967-07-10.congo
     when: July 10
     date: '1967-07-10'
@@ -1400,6 +1529,37 @@ entries:
       - 1967-07-10T14:00Z
     time_band: evening
     time_zone: Asia/Shanghai
+  - id: cal.1967-07-10.soviet-union
+    when: July 10
+    date: '1967-07-10'
+    place: moscow
+    thread: soviet-union
+    c: S. S. Shornikov is appointed commandant of the Moscow Kremlin and deputy head of the KGB's Ninth Administration, after the Politburo's decision on Vedenin, taken a year after Brezhnev's note.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 172 n.28 (the editors: probably Brezhnev''s note on the commandant concerned Vedenin''s expected retirement for age; the Politburo decided a year later). Made public: 2016. See [[cal.1966.soviet-union-leadership-2]]. Names: Shornikov, Vedenin, Brezhnev. Check: the place.'
+    tags: [polity:ussr, name:s-s-shornikov, name:a-ya-vedenin, name:brezhnev-leonid, vis:only:ussr]
+  - id: cal.1967-07-10.soviet-union-leadership
+    when: July 10
+    date: '1967-07-10'
+    thread: soviet-union-leadership
+    also: [middle-east-six-day-war, comecon]
+    c: 'Brezhnev telephones the socialist leaders and Tito on the Middle East, to fix a meeting: in Poland, finding nobody at work, Cyrankiewicz, to reach Gomułka; Ulbricht in Rostock, through Abrasimov; Kádár, who agrees without ministers, Warsaw or Budapest; Novotný; Sofia through the adviser and Velchev; Zhivkov agrees to any time and place.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 225–27 (№ 58), 283 n.198 (the editors: the meeting was held in Budapest July 11–12). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). Names: Brezhnev, Gomułka, Cyrankiewicz, Ulbricht, Abrasimov, Kádár, Novotný, Tito, Zhivkov, Velchev, Puzanov.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:gomulka-wladyslaw, name:cyrankiewicz-jozef, name:ulbricht-walter, name:abrasimov-pyotr-a, name:kadar-janos, name:novotny-antonin, name:tito-josip-broz, name:zhivkov-todor, name:velchev, name:puzanov, vis:only:ussr, ok:fields-place]
+  - id: cal.1967-07-10.soviet-union-leadership-2
+    when: July 10
+    date: '1967-07-10'
+    thread: soviet-union-leadership
+    also: [east-germany]
+    c: The Politburo approves the telegram of Brezhnev, Podgorny and Kosygin to the East German leadership on the rail disaster near Magdeburg.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 283 n.199 (the editors), 225 (№ 58: the government''s condolences). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). Names: Brezhnev, Podgorny, Kosygin.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:podgorny-nikolai-v, name:kosygin-aleksei, vis:only:ussr]
+  - id: cal.1967-07-10.soviet-union-leadership-3
+    when: July 10
+    date: '1967-07-10'
+    thread: soviet-union-leadership
+    c: The Central Committee and Council of Ministers decree measures to develop the technical base of the meat and dairy industry, giving the republics a month to review construction.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 283 n.204 (the editors). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016).'
+    tags: [polity:ussr, vis:only:ussr]
   - id: cal.1967-07-11.consumers
     when: July 11
     date: '1967-07-11'
@@ -1525,6 +1685,24 @@ entries:
     c: Chen Yi 陈毅 at the reception of "Xuan Junji" 玄峻极, North Korea's Ambassador, for the sixth anniversary of the Sino-Korean Treaty of Friendship, Cooperation and Mutual Assistance.
     n: '[[w.chen-yi-nianpu]], 1193. The order: after [[cal.1967-07-11.china-leadership-2]], the printed order alone ([[w.chen-yi-nianpu]], 1193, its order on the page). Made public: [[w.chen-yi-nianpu]], 1193 (1995; marking not seen). Names: Chen Yi.'
     tags: [polity:prc, polity:dprk, name:chen-yi, ok:fields-place, a:polity:dprk]
+  - id: cal.1967-07-11.france
+    when: July 11
+    date: '1967-07-11'
+    place: paris
+    thread: france
+    c: De Gaulle asks Pompidou to preside, exceptionally, under article 21 of the Constitution, over the Council of Ministers if one is needed during the Canada visit, the agenda submitted for his approval.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], July 11, 1967, to Pompidou, on the interim presidency of the Council of Ministers. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: de Gaulle, Pompidou. Check: the place.'
+    tags: [name:de-gaulle-charles, name:pompidou-georges-j-r]
+  - id: cal.1967-07-11.space
+    when: July 11
+    date: '1967-07-11'
+    place: washington
+    thread: space
+    follows:
+      - cal.1967-05-26.space
+    c: 'Charles Johnson to Keeny on State''s paper: "I don''t know what State expects this paper to do. I don''t think NASA has yet reacted."'
+    n: '[FRUS 1964–68, XXXIV, doc. 59](https://history.state.gov/historicaldocuments/frus1964-68v34/d59) (editorial note). Made public: FRUS 1964–68, XXXIV (1999). The order: after [[cal.1967-05-26.space]], FRUS 1964–68, XXXIV, doc. 59. To check: Charles E. Johnson to Keeny, July 11, 1967, Johnson Library, NSF, Charles E. Johnson Files, Opportunities for Expanded International Cooperation in Outer Space Activities, July 1967 (cited by FRUS 1964–68, XXXIV, doc. 59). See [[cal.1967-05-26.space]]. Names: Charles Johnson, Keeny.'
+    tags: [name:johnson-charles-e, name:keeny-spurgeon-m-jr]
   - id: cal.1967-07-12.civil-disorders
     when: July 12–13
     date: '1967-07-12'
@@ -1742,8 +1920,13 @@ entries:
     place: bonn
     thread: france
     also: [west-germany]
-    c: De Gaulle in Bonn under the Jan. 22, 1963 treaty.
-    n: '[[w.gaulle-discours-et-messages-5]], the chronology, 1967. Names: de Gaulle.'
+    c: De Gaulle in Bonn under the Jan. 22, 1963 treaty.{1} The talks with Kiesinger aim "to avoid American preponderance".{2}
+    n: '[[w.gaulle-discours-et-messages-5]], the chronology, 1967; [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, July 12–13, 1967. Names: de Gaulle.'
+    src:
+      c: db5a2c96
+      rows:
+        - 'w.gaulle-discours-et-messages-5 the chronology, 1967: 1'
+        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, July 12–13, 1967: 2'
     tags: [name:de-gaulle-charles]
   - id: cal.1967-07-13.vietnam-program-5
     when: July 13
@@ -2441,6 +2624,13 @@ entries:
       rows:
         - 'w.report-of-the-department 66–67, 156: 1, 2'
     tags: [name:ray-james-earl]
+  - id: cal.1967-07-14.france
+    when: July 14
+    date: '1967-07-14'
+    thread: france
+    c: De Gaulle congratulates Jean Mauriac on his engagement to a daughter of the Flipo family of Lille; Mauriac is to go with him to Saint-Pierre-et-Miquelon and French Canada.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], July 14, 1967, to Jean Mauriac, and 1967 n.70, n.71. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: de Gaulle, Mauriac.'
+    tags: [name:de-gaulle-charles, name:jean-mauriac]
   - id: cal.1967-07-15.war-opposition
     when: July 15
     date: '1967-07-15'
@@ -2612,9 +2802,43 @@ entries:
     place: brest
     thread: france
     also: [canada]
-    c: 'Brest: de Gaulle embarks on the cruiser *Colbert* for his official visit to Canada, July 15–26.'
-    n: '[[w.gaulle-discours-et-messages-5]], July 20, 1967, headnote, and the chronology, 1967. Names: de Gaulle.'
+    c: 'Brest: de Gaulle embarks on the cruiser *Colbert* for his official visit to Canada, July 15–26.{1}'
+    n: '[[w.gaulle-discours-et-messages-5]], July 20, 1967, headnote, and the chronology, 1967; [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, July 15–26, 1967. Names: de Gaulle.'
+    src:
+      c: 9ac231d8
+      rows:
+        - 'w.gaulle-discours-et-messages-5 July 20, 1967, headnote, and the chronology, 1967: 1'
+        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, July 15–26, 1967: 1'
     tags: [name:de-gaulle-charles]
+  - id: cal.1967-07-15.middle-east-six-day-war-aftermath
+    when: July 15
+    date: '1967-07-15'
+    place: paris
+    thread: middle-east-six-day-war-aftermath
+    also: [south-asia, france]
+    c: 'De Gaulle to Indira Gandhi: her concerns about the Middle East meet the French government''s; peace can return only if the conquests are not kept, so that the interests and feelings of all the states concerned can be reconciled.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], July 15, 1967, to Indira Gandhi, and 1967 n.72. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: de Gaulle, Indira Gandhi. Check: the place.'
+    tags: [name:de-gaulle-charles, name:gandhi-indira]
+  - id: cal.1967-07-15.middle-east-six-day-war-aftermath-2
+    when: July 15
+    date: '1967-07-15'
+    place: paris
+    thread: middle-east-six-day-war-aftermath
+    also: [south-asia, france, united-nations]
+    follows:
+      - cal.1967-07-15.france-2
+    c: 'De Gaulle to President Ayub, who proposed through France''s ambassador that France back a General Assembly resolution for evacuating Israel''s conquests: no accomplished fact on territorial limits or citizens'' condition to be held settled, France''s position at the Assembly; a real peace needs a freely accepted basis, the victors not keeping their conquests.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], July 15, 1967, to Ayub Khan, and 1967 n.73. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). The order: after [[cal.1967-07-15.france-2]], the printed order alone ([[w.gaulle-lettres-notes-et-carnets-1987]], July 15, 1967). Names: de Gaulle, Ayub. Check: the place.'
+    tags: [name:de-gaulle-charles, name:ayub-khan-mohammad]
+  - id: cal.1967-07-15.france-2
+    when: July 15
+    date: '1967-07-15'
+    thread: france
+    follows:
+      - cal.1967-07-15.middle-east-six-day-war-aftermath
+    c: De Gaulle to Sister Hélène Marie Conil-Lacoste, recalling their families' ties and her brother Henri's death; he will sign the photograph for an eminent Dutchman once it comes.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], July 15, 1967, to Sister Hélène Marie Conil-Lacoste. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). The order: after [[cal.1967-07-15.middle-east-six-day-war-aftermath]], the printed order alone ([[w.gaulle-lettres-notes-et-carnets-1987]], July 15, 1967). Names: de Gaulle, Conil-Lacoste, Henri Conil-Lacoste.'
+    tags: [name:de-gaulle-charles, name:sister-helene-marie-conil-lacoste, name:henri-conil-lacoste]
   - id: cal.1967-07-16.jobs-and-wages
     when: July 16–17
     date: '1967-07-16'
@@ -2704,6 +2928,12 @@ entries:
       rows:
         - 'w.yang-jisheng-tiandi-fanfu I, 527: all'
     tags: [polity:prc, name:xie-fuzhi, name:wang-li, a:place:wuhan]
+  - id: cal.1967-07-16.trade
+    when: July 16
+    date: '1967-07-16'
+    thread: trade
+    c: The 1967 Wheat Protocol enters into force.
+    n: 'Editorial Note, [FRUS 1964–68, IX, doc. 343](https://history.state.gov/historicaldocuments/frus1964-68v09/d343). To check: 18 UST 1699. See [[cal.1967-05-31.trade]].'
   - id: cal.1967-07-17.civil-disorders-newark
     when: July 17
     date: '1967-07-17'
@@ -2968,6 +3198,13 @@ entries:
       - 1967-07-17T14:00Z
     time_band: evening
     time_zone: Asia/Shanghai
+  - id: cal.1967-07-17.elections-1968-nixon
+    when: July 17
+    date: '1967-07-17'
+    thread: elections-1968-nixon
+    c: 'Buchanan to Nixon, reporting Greenspan: the budget out of control; Nixon should come out for cuts in "non-essential spending in space, public works, SST, and perhaps the electron volt accelerator," and back "a tax increase as the lesser of two evils" rather than loose inflation; "the Negro problem is not an economic problem and it is dangerous to think of its solution in financial terms."'
+    n: '[[w.buchanan-greatest-comeback]], 116. Made public: 2014 ([[w.buchanan-greatest-comeback]], 116). Names: Buchanan, Nixon, Greenspan.'
+    tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:greenspan-alan]
   - id: cal.1967-07-18.conservation
     when: July 18
     date: '1967-07-18'
@@ -3308,6 +3545,13 @@ entries:
       text:
         - 'Li Zhisui (1994): "Wang was in a difficult position": he could not report the violence to Mao directly, and did not want "to appear to be siding with" Liu Shaoqi ([[w.zhisui-private-life-of-chairman]], 490).'
     tags: [polity:prc, vis:only:prc, name:yang-dezhong, name:li-zhisui, name:wang-dongxing, ok:fields-time]
+  - id: cal.1967-07-18.france
+    when: July 18
+    date: '1967-07-18'
+    thread: france
+    c: 'De Gaulle, at sea aboard the *Colbert*, telegraphs Malraux: first reading of the *Antimémoires* done, admirable in all three dimensions.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], July 18, 1967, telegram to Malraux, and 1967 n.74. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: de Gaulle, Malraux.'
+    tags: [name:de-gaulle-charles, name:malraux-andre]
   - id: cal.1967-07-19.civil-disorders
     when: July 19
     date: '1967-07-19'
@@ -3660,6 +3904,14 @@ entries:
       text:
         - 'Pfeiffer (1979): Gray and Eisenhower both "conveniently ignored" the change of concept in November 1960, from numerous small teams of communicators and paramilitary trainers to an amphibious invasion plan ([[w.pfeiffer-official-history-of-the]], III, 202).'
     tags: [name:paul-d-hopper, name:gray-gordon, name:kennedy-john-f, ok:fields-place, a:place:columbia, a:place:bay-of-pigs]
+  - id: cal.1967-07-19.soviet-union-leadership
+    when: July 19
+    date: '1967-07-19'
+    thread: soviet-union-leadership
+    also: [canada]
+    c: The Politburo cuts the delegation to the Montreal fair to 800.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 281 n.171 (the editors). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016).'
+    tags: [polity:ussr, vis:only:ussr, ok:fields-place]
   - id: cal.1967-07-20.cities-and-housing
     when: July 20
     date: '1967-07-20'
@@ -4428,6 +4680,13 @@ entries:
       - 1967-07-21T14:00Z
       - 1967-07-21T16:00Z
     time_band: night
+  - id: cal.1967-07-21.soviet-union-leadership
+    when: July 21
+    date: '1967-07-21'
+    thread: soviet-union-leadership
+    c: The Politburo approves the draft decree on additional privileges for Heroes of the Soviet Union and of Socialist Labor and holders of the Order of Glory of all three degrees (published Sept. 6, in force Nov. 1).
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 277 n.125 (the editors: it had first taken the question up July 21, 1966). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016).'
+    tags: [polity:ussr, vis:only:ussr]
   - id: cal.1967-07-22.vietnam
     when: July 22
     date: '1967-07-22'
@@ -4691,7 +4950,7 @@ entries:
     thread: civil-disorders-detroit
     also: [states-and-cities, elections-1968]
     c: Detroit.{1} A police raid on an after-hours club at 12th Street and Clairmount, early in the morning, sets off five days of rioting;{2} Romney calls out the Michigan National Guard.{3} Forty-three dead, more than 7,200 arrested.{4}
-    n: '[[w.report-of-the-national]], [84–108](https://archive.org/details/reportofnation00unit/page/n112/mode/1up) (Bantam ed.). [[w.branch-at-canaans-edge]], 631–33 (forty-three killed; 205 bullets fired by the paratroopers); [[w.bernstein-guns-or-butter]], 418; [[w.zelizer-fierce-urgency-of-now]], 273–75 (the raid on the after-hours club, eighty-two arrested, the crowd: "Black power. Don''t let them take our people away"; forty-three dead, more than a thousand hurt, almost seven thousand arrested); [[w.graham-uncertain-triumph]], 162 (Detroit, July 23–28); [[w.berman-lyndon-johnsons-war]], 60 (the rioting, late July; over 7,000 arrested); [[w.dallek-flawed-giant]], 413 (Detroit erupts July 23, "the country''s worst rioting since 1943"; not the raid, the guard or the count); [[w.white-making-of-the-president-1969]], 202 (July 23, Detroit; City Police, National Guard, State Police and the Army; 43 killed, 33 black and 10 white; property damage some $45,000,000; not the raid, Romney or the arrests). Check: the governor''s proclamation. Check: Berman, 60, gives forty killed. To check: [[w.fine-violence-in-the-model]]; [[w.locke-detroit-riot-of-1967]]; [[w.hersey-algiers-motel-incident]]; [[w.sugrue-origins-of-the-urban]]; [[w.thompson-whose-detroit]]; [[w.mclaughlin-long-hot-summer-of]]; Kerner, *Report* (n.d.), 84–94 (cited by [[w.branch-at-canaans-edge]], 631); [*New York Times*, July 24, 1967](https://timesmachine.nytimes.com/timesmachine/1967/07/24/issue.html), at 15 (cited by [[w.branch-at-canaans-edge]], 631); "The Detroit Riots Chronology," Office of the President, Box 3, LBJ (cited by [[w.branch-at-canaans-edge]], 631); "Notes of the President''s Activities During the Detroit Crisis, Crisis Period, 10 p.m. to 12:30 a.m., July 24, 1967," Tom Johnson meeting notes, Box 1, LBJ (cited by [[w.branch-at-canaans-edge]], 632); Hoover to Tolson, DeLoach, and Sullivan, July 25, 1967, FCT-NR (cited by [[w.branch-at-canaans-edge]], 632); "Army''s Entry into Detroit; How Decision Was Made," [*New York Times*, July 30, 1967](https://timesmachine.nytimes.com/timesmachine/1967/07/30/issue.html), at 1 (cited by [[w.branch-at-canaans-edge]], 632); "Romney Accuses Johnson on Riots," [*New York Times*, Aug. 1, 1967](https://timesmachine.nytimes.com/timesmachine/1967/08/01/issue.html), at 1 (cited by [[w.branch-at-canaans-edge]], 632); Califano to LBJ, 7:30 p.m., Aug. 2, 1967, Office of the President, Box 3, LBJ (cited by [[w.branch-at-canaans-edge]], 632); Califano to LBJ, 7:55 p.m., Sept. 11, 1967, with attached report of Vance to McNamara, Box 56, WHCE, LBJ (cited by [[w.branch-at-canaans-edge]], 632); Califano, Triumph, pp (cited by [[w.branch-at-canaans-edge]], 632); [*New York Times*, July 25, 1967](https://timesmachine.nytimes.com/timesmachine/1967/07/25/issue.html), at 1 (cited by [[w.branch-at-canaans-edge]], 632); Kerner, *Report* (n.d.), 100–108 (cited by [[w.branch-at-canaans-edge]], 632). Names: Romney.'
+    n: '[[w.report-of-the-national]], [84–108](https://archive.org/details/reportofnation00unit/page/n112/mode/1up) (Bantam ed.). [[w.branch-at-canaans-edge]], 631–33 (forty-three killed; 205 bullets fired by the paratroopers); [[w.bernstein-guns-or-butter]], 418; [[w.zelizer-fierce-urgency-of-now]], 273–75 (the raid on the after-hours club, eighty-two arrested, the crowd: "Black power. Don''t let them take our people away"; forty-three dead, more than a thousand hurt, almost seven thousand arrested); [[w.graham-uncertain-triumph]], 162 (Detroit, July 23–28); [[w.berman-lyndon-johnsons-war]], 60 (the rioting, late July; over 7,000 arrested); [[w.dallek-flawed-giant]], 413 (Detroit erupts July 23, "the country''s worst rioting since 1943"; not the raid, the guard or the count); [[w.white-making-of-the-president-1969]], 202 (July 23, Detroit; City Police, National Guard, State Police and the Army; 43 killed, 33 black and 10 white; property damage some $45,000,000; not the raid, Romney or the arrests); [[w.buchanan-greatest-comeback]], plates after 120 (troops in Detroit). Check: the governor''s proclamation. Check: Berman, 60, gives forty killed. To check: [[w.fine-violence-in-the-model]]; [[w.locke-detroit-riot-of-1967]]; [[w.hersey-algiers-motel-incident]]; [[w.sugrue-origins-of-the-urban]]; [[w.thompson-whose-detroit]]; [[w.mclaughlin-long-hot-summer-of]]; Kerner, *Report* (n.d.), 84–94 (cited by [[w.branch-at-canaans-edge]], 631); [*New York Times*, July 24, 1967](https://timesmachine.nytimes.com/timesmachine/1967/07/24/issue.html), at 15 (cited by [[w.branch-at-canaans-edge]], 631); "The Detroit Riots Chronology," Office of the President, Box 3, LBJ (cited by [[w.branch-at-canaans-edge]], 631); "Notes of the President''s Activities During the Detroit Crisis, Crisis Period, 10 p.m. to 12:30 a.m., July 24, 1967," Tom Johnson meeting notes, Box 1, LBJ (cited by [[w.branch-at-canaans-edge]], 632); Hoover to Tolson, DeLoach, and Sullivan, July 25, 1967, FCT-NR (cited by [[w.branch-at-canaans-edge]], 632); "Army''s Entry into Detroit; How Decision Was Made," [*New York Times*, July 30, 1967](https://timesmachine.nytimes.com/timesmachine/1967/07/30/issue.html), at 1 (cited by [[w.branch-at-canaans-edge]], 632); "Romney Accuses Johnson on Riots," [*New York Times*, Aug. 1, 1967](https://timesmachine.nytimes.com/timesmachine/1967/08/01/issue.html), at 1 (cited by [[w.branch-at-canaans-edge]], 632); Califano to LBJ, 7:30 p.m., Aug. 2, 1967, Office of the President, Box 3, LBJ (cited by [[w.branch-at-canaans-edge]], 632); Califano to LBJ, 7:55 p.m., Sept. 11, 1967, with attached report of Vance to McNamara, Box 56, WHCE, LBJ (cited by [[w.branch-at-canaans-edge]], 632); Califano, Triumph, pp (cited by [[w.branch-at-canaans-edge]], 632); [*New York Times*, July 25, 1967](https://timesmachine.nytimes.com/timesmachine/1967/07/25/issue.html), at 1 (cited by [[w.branch-at-canaans-edge]], 632); Kerner, *Report* (n.d.), 100–108 (cited by [[w.branch-at-canaans-edge]], 632). Names: Romney.'
     src:
       c: 6558cc50
       rows:
@@ -4715,6 +4974,7 @@ entries:
         - 'w.berman-lyndon-johnsons-war 60: 1'
         - 'w.dallek-flawed-giant 413: 1'
         - 'w.white-making-of-the-president-1969 202: ?'
+        - 'w.buchanan-greatest-comeback plates after 120: ?'
     tags: [name:romney-george-w, state:mi, city:detroit, a:place:detroit, a:place:michigan]
     short: Detroit, the Guard and the paratroopers
     time_range:
@@ -4866,7 +5126,7 @@ entries:
     thread: civil-disorders-detroit
     also: [states-and-cities, elections-1968]
     c: 'Detroit.{1} 10:46 a.m., Romney, joined by Cavanagh, asks for federal troops.{2} Johnson sends paratroopers to Selfridge Air Force Base, Mich., and Vance to Detroit.{3} That night, on Vance''s and Throckmorton''s report, the proclamation and Executive Order 11364;{4} Johnson on television before midnight: "law and order have broken down in Detroit, Michigan."{5} Romney has called Ramsey Clark from before 3 a.m.{6} Johnson fears the charge that "we cannot kill enough people in Vietnam so we go out and shoot civilians in Detroit."{7} Hoover: "Harlem will break loose in thirty minutes."{8} About 10 p.m., in the Oval Office, Johnson reads the statement he has written with a Washington lawyer, Hoover and McNamara present.{9} By 4 a.m. July 25, nearly 15,000 Guard and Regular troops are in the Detroit area.{10}'
-    n: 'Telegram in Reply to Governor Romney''s Request for Federal Troop Assistance in Detroit, [1967 Pub. Papers 714](https://www.govinfo.gov/content/pkg/PPP-1967-book2/pdf/PPP-1967-book2.pdf#page=106) (July 24, 1967); Remarks to the Nation After Authorizing the Use of Federal Troops in Detroit, [1967 Pub. Papers 715](https://www.govinfo.gov/content/pkg/PPP-1967-book2/pdf/PPP-1967-book2.pdf#page=107) (July 24, 1967); Exec. Order No. 11364, [32 Fed. Reg. 10907](https://www.govinfo.gov/app/details/FR-1967-07-26). [Johnson and Ramsey Clark](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-ramsey-clark-july-24-1967), July 24, Conversation WH6707-01-12004 (Miller Center). [[w.mcpherson-political-education]], 359–60 (the statement drafted by Johnson with a Washington lawyer, Hoover and McNamara present; McPherson''s assent); [[w.califano-triumph-and-tragedy-of]], 213–18 (the Sequoia the day before; Romney''s calls to Clark from before 3 a.m.; Fortas at breakfast; the telegram, "reasonable doubt"; Vance sent; the leaders at evening; Vance at about 10 p.m.; Throckmorton, the ammunition; Hoover: "Harlem will break loose in thirty minutes"; Fortas''s statement, Romney fourteen times, 10:56 and 11:02); [[w.bernstein-guns-or-butter]], 418–19 (Romney''s call at 9:45 a.m., the telegram at 12:35 p.m.; the proclamation 10:31 p.m.; Executive Order 11364, 11:22 p.m.; 40 dead, 2,000 injured, 5,000 arrested); [[w.zelizer-fierce-urgency-of-now]], 274–75 (Romney to Ramsey Clark at 3 a.m.; Vance to Califano at 10 p.m.: federalize the Guard; Hoover: "They have lost all control in Detroit"; the proclamation; the address: "We will not tolerate lawlessness"); [[w.drea-mcnamara-clifford-and-the-2011]], 274–76 (some 2,000 guardsmen by 5 a.m. July 24; nearly 15,000 Guard and Regular troops by 4 a.m. July 25; 37 civilians dead by July 28, the Guard''s 155,000 rounds; federal troops out July 28–30, the state of emergency ended Aug. 6); [[w.berman-lyndon-johnsons-war]], 60 (federal troops, the first in twenty-four years; paratroopers); [[w.schlesinger-robert-kennedy-and-his]], 797 ("Later that night," after Hoover''s report of the evening of July 24, Johnson "sent tanks and paratroopers into Detroit" and explained his decision over nationwide television "in a cold statement" (n.94: *The Vantage Point*, 167–72); not the hours, Romney''s request, Vance, the order or the words); [[w.dallek-flawed-giant]], 414–15 (Romney''s telegram for troops at Johnson''s insistence, Johnson''s "reasonable doubt" reply, the televised statement with Hoover, Clark, McNamara and two Pentagon officials behind him; not the hour, Cavanagh, Selfridge, Vance, the proclamation or the order); [[w.califano-triumph-and-tragedy-of]], 213; [[w.zelizer-fierce-urgency-of-now]], 274; [[w.califano-triumph-and-tragedy-of]], 217; [[w.drea-mcnamara-clifford-and-the-2011]], 275; [[w.drea-mcnamara-clifford-and-the-2011]], 276 (just before 10:30 p.m.); [[w.mcpherson-political-education]], 359; [[w.califano-triumph-and-tragedy-of]], 217 (the statement Fortas''s); [[w.drea-mcnamara-clifford-and-the-2011]], 276. See [[cal.1967-07-23.civil-disorders]]. Names: Romney, Cavanagh, Vance, Throckmorton, Johnson, Hoover, Ramsey Clark, McNamara.'
+    n: 'Telegram in Reply to Governor Romney''s Request for Federal Troop Assistance in Detroit, [1967 Pub. Papers 714](https://www.govinfo.gov/content/pkg/PPP-1967-book2/pdf/PPP-1967-book2.pdf#page=106) (July 24, 1967); Remarks to the Nation After Authorizing the Use of Federal Troops in Detroit, [1967 Pub. Papers 715](https://www.govinfo.gov/content/pkg/PPP-1967-book2/pdf/PPP-1967-book2.pdf#page=107) (July 24, 1967); Exec. Order No. 11364, [32 Fed. Reg. 10907](https://www.govinfo.gov/app/details/FR-1967-07-26). [Johnson and Ramsey Clark](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-ramsey-clark-july-24-1967), July 24, Conversation WH6707-01-12004 (Miller Center). [[w.mcpherson-political-education]], 359–60 (the statement drafted by Johnson with a Washington lawyer, Hoover and McNamara present; McPherson''s assent); [[w.califano-triumph-and-tragedy-of]], 213–18 (the Sequoia the day before; Romney''s calls to Clark from before 3 a.m.; Fortas at breakfast; the telegram, "reasonable doubt"; Vance sent; the leaders at evening; Vance at about 10 p.m.; Throckmorton, the ammunition; Hoover: "Harlem will break loose in thirty minutes"; Fortas''s statement, Romney fourteen times, 10:56 and 11:02); [[w.bernstein-guns-or-butter]], 418–19 (Romney''s call at 9:45 a.m., the telegram at 12:35 p.m.; the proclamation 10:31 p.m.; Executive Order 11364, 11:22 p.m.; 40 dead, 2,000 injured, 5,000 arrested); [[w.zelizer-fierce-urgency-of-now]], 274–75 (Romney to Ramsey Clark at 3 a.m.; Vance to Califano at 10 p.m.: federalize the Guard; Hoover: "They have lost all control in Detroit"; the proclamation; the address: "We will not tolerate lawlessness"); [[w.drea-mcnamara-clifford-and-the-2011]], 274–76 (some 2,000 guardsmen by 5 a.m. July 24; nearly 15,000 Guard and Regular troops by 4 a.m. July 25; 37 civilians dead by July 28, the Guard''s 155,000 rounds; federal troops out July 28–30, the state of emergency ended Aug. 6); [[w.berman-lyndon-johnsons-war]], 60 (federal troops, the first in twenty-four years; paratroopers); [[w.schlesinger-robert-kennedy-and-his]], 797 ("Later that night," after Hoover''s report of the evening of July 24, Johnson "sent tanks and paratroopers into Detroit" and explained his decision over nationwide television "in a cold statement" (n.94: *The Vantage Point*, 167–72); not the hours, Romney''s request, Vance, the order or the words); [[w.dallek-flawed-giant]], 414–15 (Romney''s telegram for troops at Johnson''s insistence, Johnson''s "reasonable doubt" reply, the televised statement with Hoover, Clark, McNamara and two Pentagon officials behind him; not the hour, Cavanagh, Selfridge, Vance, the proclamation or the order); [[w.califano-triumph-and-tragedy-of]], 213; [[w.zelizer-fierce-urgency-of-now]], 274; [[w.califano-triumph-and-tragedy-of]], 217; [[w.drea-mcnamara-clifford-and-the-2011]], 275; [[w.drea-mcnamara-clifford-and-the-2011]], 276 (just before 10:30 p.m.); [[w.mcpherson-political-education]], 359; [[w.califano-triumph-and-tragedy-of]], 217 (the statement Fortas''s); [[w.drea-mcnamara-clifford-and-the-2011]], 276; [[w.buchanan-greatest-comeback]], plates after 120 (troops in Detroit). See [[cal.1967-07-23.civil-disorders]]. Names: Romney, Cavanagh, Vance, Throckmorton, Johnson, Hoover, Ramsey Clark, McNamara.'
     src:
       c: cfc1398a
       rows:
@@ -4889,6 +5149,7 @@ entries:
         - 'w.mcpherson-political-education 359: 9'
         - 'w.califano-triumph-and-tragedy-of 217: 7, 8, 9'
         - 'w.drea-mcnamara-clifford-and-the-2011 276: 8, 10'
+        - 'w.buchanan-greatest-comeback plates after 120: ?'
     tags: [name:romney-george-w, name:cavanagh-jerome-p, name:vance-cyrus, name:throckmorton-john-l, name:johnson-lyndon-b, name:clark-ramsey, state:mi, city:detroit, name:hoover-j-edgar, name:mcnamara-robert-s, ok:note-substance, a:place:detroit, a:place:michigan, a:place:washington]
   - id: cal.1967-07-24.civil-disorders
     when: July 24–26
@@ -4897,7 +5158,7 @@ entries:
     thread: civil-disorders
     also: [civil-rights-organizations, states-and-cities]
     c: 'Cambridge, Md. H. Rap Brown, SNCC''s chairman, to a crowd of several hundred, night of July 24: "If America don''t come around, we''re going to burn America down" (Check the words). Shots; Brown grazed by a pellet; fire burns the Pine Street school and blocks of the Second Ward (Check). Maryland charges him with inciting to riot; a federal warrant for flight to avoid prosecution;{1} arrested July 26 at Washington National Airport (Check), freed on bail.{2} Agnew: "I hope they pick him up soon, put him away and throw away the key" (Check the words).{3}'
-    n: '[Johnson and Hoover, 10:33 a.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-j-edgar-hoover-july-25-1967), July 25, Conversation WH6707-01-12005 (Miller Center). [[w.branch-at-canaans-edge]], 633–34 (some fourteen charges; arrested at a Virginia airport July 26, a Negro agent among the arresting); [[w.white-making-of-the-president-1969]], 205 (Brown "declaiming in Cambridge, Maryland": "Burn this town down. But don''t tear down your own stuff"; other words than the entry''s, no day; not the shots, the fire or the charges). To check: [[w.levy-civil-war-on-race]]; [[w.carson-in-struggle]]; [[w.witcover-white-knight]]; [[w.joseph-waiting-til-the-midnight]]; [[w.forman-making-of-black-revolutionaries]], 504 (cited by [[w.branch-at-canaans-edge]], 633); "Chief of S.N.C.C. Hunted by FBI," [*New York Times*, July 26, 1967](https://timesmachine.nytimes.com/timesmachine/1967/07/26/issue.html), at 1 (cited by [[w.branch-at-canaans-edge]], 634); "Leader of S.N.C.C. Seized in Virginia," [*New York Times*, July 27, 1967](https://timesmachine.nytimes.com/timesmachine/1967/07/27/issue.html), pale (cited by [[w.branch-at-canaans-edge]], 634). Names: Brown, Agnew.'
+    n: '[Johnson and Hoover, 10:33 a.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-j-edgar-hoover-july-25-1967), July 25, Conversation WH6707-01-12005 (Miller Center). [[w.branch-at-canaans-edge]], 633–34 (some fourteen charges; arrested at a Virginia airport July 26, a Negro agent among the arresting); [[w.white-making-of-the-president-1969]], 205 (Brown "declaiming in Cambridge, Maryland": "Burn this town down. But don''t tear down your own stuff"; other words than the entry''s, no day; not the shots, the fire or the charges); [[w.buchanan-greatest-comeback]], 249–50 (Brown at Cambridge; Agnew''s words the next day; Agnew after Cambridge: "to immediately arrest any person inciting to riot"; the Eastern Shore radicalizing him, as Buchanan has it). To check: [[w.levy-civil-war-on-race]]; [[w.carson-in-struggle]]; [[w.witcover-white-knight]]; [[w.joseph-waiting-til-the-midnight]]; [[w.forman-making-of-black-revolutionaries]], 504 (cited by [[w.branch-at-canaans-edge]], 633); "Chief of S.N.C.C. Hunted by FBI," [*New York Times*, July 26, 1967](https://timesmachine.nytimes.com/timesmachine/1967/07/26/issue.html), at 1 (cited by [[w.branch-at-canaans-edge]], 634); "Leader of S.N.C.C. Seized in Virginia," [*New York Times*, July 27, 1967](https://timesmachine.nytimes.com/timesmachine/1967/07/27/issue.html), pale (cited by [[w.branch-at-canaans-edge]], 634). Names: Brown, Agnew.'
     src:
       c: 5e0a6139
       rows:
@@ -4906,6 +5167,11 @@ entries:
         - 'via x.1967-07-26.chief-of-s-n-c-c: 2'
         - 'via x.1967-07-27.leader-of-s-n-c-c: 2'
         - 'w.white-making-of-the-president-1969 205: ?'
+        - 'w.buchanan-greatest-comeback 249–50: 3'
+    gloss:
+      title: Commentary
+      text:
+        - 'Buchanan (2014): the Cambridge riot radicalized Agnew. ([[w.buchanan-greatest-comeback]], 249).'
     tags: [name:brown-h-rap, name:agnew-spiro-t, name:hoover-j-edgar, state:md, a:place:cambridge-md, a:place:maryland]
     short: H. Rap Brown at Cambridge
   - id: cal.1967-07-24.oil
@@ -5145,17 +5411,28 @@ entries:
     follows:
       - cal.1967-07-24.france
     c: 'Montreal, the City Hall balcony, received by Mayor Drapeau, de Gaulle to the crowd, improvised: on his road the air of the Liberation; France, awakened, bound to help; its accords with the Quebec government of "my friend Johnson"; an unforgettable memory: "Vive Montréal! Vive le Québec! Vive le Québec libre!"{1} He ends: "Vive le Canada français et vive la France!"{2}'
-    n: '[[w.gaulle-discours-et-messages-5]], July 24, 1967, at Montreal. The order: after [[cal.1967-07-24.france]], the arrival after the road from Quebec. See [[cal.1967-07-15.france]]. Names: Drapeau, Daniel Johnson, de Gaulle.'
+    n: '[[w.gaulle-discours-et-messages-5]], July 24, 1967, at Montreal; [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, July 15–26, 1967; [[w.buchanan-greatest-comeback]], 165 (the cry at Montreal). The order: after [[cal.1967-07-24.france]], the arrival after the road from Quebec. See [[cal.1967-07-15.france]]. Names: Drapeau, Daniel Johnson, de Gaulle.'
     src:
       c: f09e3e9b
       rows:
         - 'w.gaulle-discours-et-messages-5 July 24, 1967, at Montreal: 1, 2'
+        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, July 15–26, 1967: 1, 2'
     tags: [name:jean-drapeau, name:daniel-johnson, name:de-gaulle-charles]
+    aliases: [cal.1967-07.france-3]
     time_range:
       - 1967-07-24T23:00Z
       - 1967-07-25T02:00Z
     time_band: evening
     time_zone: America/Toronto
+  - id: cal.1967-07-24.japan
+    when: July 24–25
+    date: '1967-07-24'
+    place: tokyo
+    thread: japan
+    also: [united-nations]
+    c: 'Tokyo: the first of the consultations before the General Assembly, Ball and Sisco for the United States.'
+    n: '[FRUS 1964–68, XXIX, pt. 2, doc. 83](https://history.state.gov/historicaldocuments/frus1964-68v29p2/d83). Made public: FRUS 1964–68, XXIX, pt. 2 (2006). See [[cal.1967.japan]]. Names: Ball, Sisco.'
+    tags: [name:ball-george-w, name:sisco-joseph-j]
   - id: cal.1967-07-25.civil-disorders-detroit
     when: July 25–26
     date: '1967-07-25'
@@ -5474,8 +5751,13 @@ entries:
     place: montreal
     thread: france
     also: [canada]
-    c: 'Montreal: de Gaulle visits the Exposition.'
-    n: '[[w.gaulle-discours-et-messages-5]], July 26, 1967, headnote. Names: de Gaulle.'
+    c: 'Montreal: de Gaulle visits the Exposition.{1}'
+    n: '[[w.gaulle-discours-et-messages-5]], July 26, 1967, headnote; [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, July 15–26, 1967. Names: de Gaulle.'
+    src:
+      c: 7238b962
+      rows:
+        - 'w.gaulle-discours-et-messages-5 July 26, 1967, headnote: 1'
+        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, July 15–26, 1967: 1'
     tags: [name:de-gaulle-charles]
   - id: cal.1967-07-25.canada
     when: July 25
@@ -5488,6 +5770,15 @@ entries:
     c: 'Ottawa: the federal Cabinet, meeting at Prime Minister Pearson''s request, calls de Gaulle''s Montreal speech "unacceptable"; de Gaulle then decides not to go to Ottawa.'
     n: '[[w.gaulle-discours-et-messages-5]], 1967 n.54, n.57. The order: after [[cal.1967-07-24.france-2]], 1967 n.54. Names: Pearson, de Gaulle.'
     tags: [name:pearson-lester-b, name:de-gaulle-charles]
+  - id: cal.1967-07-25.civil-disorders-5
+    when: July 25
+    date: '1967-07-25'
+    place: cambridge-md
+    thread: civil-disorders
+    also: [civil-rights-organizations, states-and-cities]
+    c: 'Cambridge, Md., the day after H. Rap Brown''s speech, Governor Agnew: the State''s policy shall now be "to immediately arrest any person inciting to riot, and to not allow that person to finish his vicious speech."'
+    n: '[[w.buchanan-greatest-comeback]], 249–50. Names: Agnew, Rap Brown.'
+    tags: [name:agnew-spiro-t, name:brown-h-rap, state:md]
   - id: cal.1967-07-26.civil-rights-organizations
     when: July 26
     date: '1967-07-26'
@@ -5714,12 +6005,16 @@ entries:
     place: montreal
     thread: france
     also: [canada]
-    c: 'The University of Montreal: after the rector, Gaudry, de Gaulle tells the students of French culture kept for 200 years; 5,000 students ten years ago, 16,000 now, 25,000 in five; beside a colossal state, French Canada to build its own development; the universities'' exchanges and accords; the association of French-language universities, founded at Montreal, lately met here.{1} The university, daughter of Laval and founded 26 years after it, was to keep French culture from being gradually submerged.{2}'
-    n: '[[w.gaulle-discours-et-messages-5]], July 26, 1967, at the University of Montreal, and 1967 n.55, n.56. Names: Gaudry, de Gaulle.'
+    c: 'The University of Montreal: after the rector, Gaudry, de Gaulle tells the students of French culture kept for 200 years;{3} 5,000 students ten years ago, 16,000 now, 25,000 in five; beside a colossal state, French Canada to build its own development; the universities'' exchanges and accords; the association of French-language universities, founded at Montreal, lately met here.{4} The university, daughter of Laval and founded 26 years after it, was to keep French culture from being gradually submerged.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: '[[w.gaulle-discours-et-messages-5]], July 26, 1967, at the University of Montreal, and 1967 n.55, n.56; [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, July 15–26, 1967. Names: Gaudry, de Gaulle.'
     src:
       c: 499809e4
       rows:
-        - 'w.gaulle-discours-et-messages-5 July 26, 1967, at the University of Montreal, and 1967 n.55, n.56: 1, 2'
+        - 'w.gaulle-discours-et-messages-5 July 26, 1967, at the University of Montreal, and 1967 n.55, n.56: 3, 4, 2'
+        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, July 15–26, 1967: 3'
     tags: [name:roger-gaudry, name:de-gaulle-charles]
   - id: cal.1967-07-26.france-2
     when: July 26
@@ -5743,12 +6038,16 @@ entries:
     also: [canada]
     follows:
       - cal.1967-07-26.france-2
-    c: 'Montreal, City Hall, Drapeau''s reception: de Gaulle thanks him; the city an example to France; the visit went to the heart of French Canada''s destiny; ties to be tighter in every field; "all that swarms, croaks and scribbles" of no historic weight; greetings to Daniel Johnson, his government and Cardinal Roy; toast to Drapeau.{1} Montreal, he says, is a great economic metropolis and a model of city planning, its metro above all, host of an exposition without precedent, and dearer to France today than it has ever been.{2}'
-    n: '[[w.gaulle-discours-et-messages-5]], July 26, 1967, at Montreal, reply to Drapeau, and 1967 n.57, n.61. The order: after [[cal.1967-07-26.france-2]], the speech: the morning''s visit. Names: Drapeau, Daniel Johnson, Roy, de Gaulle.'
+    c: 'Montreal, City Hall, Drapeau''s reception: de Gaulle thanks him;{3} the city an example to France; the visit went to the heart of French Canada''s destiny; ties to be tighter in every field; "all that swarms, croaks and scribbles" of no historic weight; greetings to Daniel Johnson, his government and Cardinal Roy; toast to Drapeau.{4} Montreal, he says, is a great economic metropolis and a model of city planning, its metro above all, host of an exposition without precedent, and dearer to France today than it has ever been.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: '[[w.gaulle-discours-et-messages-5]], July 26, 1967, at Montreal, reply to Drapeau, and 1967 n.57, n.61; [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, July 15–26, 1967. The order: after [[cal.1967-07-26.france-2]], the speech: the morning''s visit. Names: Drapeau, Daniel Johnson, Roy, de Gaulle.'
     src:
       c: 8eb6757d
       rows:
-        - 'w.gaulle-discours-et-messages-5 July 26, 1967, at Montreal, reply to Drapeau, and 1967 n.57, n.61: 1, 2'
+        - 'w.gaulle-discours-et-messages-5 July 26, 1967, at Montreal, reply to Drapeau, and 1967 n.57, n.61: 3, 4, 2'
+        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, July 15–26, 1967: 3'
     tags: [name:jean-drapeau, name:daniel-johnson, name:cardinal-roy, name:de-gaulle-charles]
   - id: cal.1967-07-26.france-4
     when: July 26
@@ -5760,9 +6059,22 @@ entries:
       - cal.1967-07-25.canada
       - cal.1967-07-26.france-3
       - cal.1967-07-26.france
-    c: De Gaulle leaves Montreal for Paris, without going to Ottawa; the Quebec government protests strongly against the federal attitude, and all the French-language journalists of Canada sign a protest at their English-language colleagues' accounts of the visit.
-    n: '[[w.gaulle-discours-et-messages-5]], 1967 n.54, n.57. The order: after [[cal.1967-07-25.canada]], 1967 n.54, n.57, and the July 26 headnotes. The order: after [[cal.1967-07-26.france-3]], 1967 n.54, n.57, and the July 26 headnotes. The order: after [[cal.1967-07-26.france]], 1967 n.54, n.57, and the July 26 headnotes. Names: de Gaulle. Check: the days of the protests.'
+    c: De Gaulle leaves Montreal for Paris, without going to Ottawa; the Quebec government protests strongly against the federal attitude, and all the French-language journalists of Canada sign a protest at their English-language colleagues' accounts of the visit.{1} He reaches Paris by air on July 27.{2}
+    n: '[[w.gaulle-discours-et-messages-5]], 1967 n.54, n.57; [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, July 15–26, 1967. The order: after [[cal.1967-07-25.canada]], 1967 n.54, n.57, and the July 26 headnotes. The order: after [[cal.1967-07-26.france-3]], 1967 n.54, n.57, and the July 26 headnotes. The order: after [[cal.1967-07-26.france]], 1967 n.54, n.57, and the July 26 headnotes. Names: de Gaulle. Check: the days of the protests.'
+    src:
+      c: f453527e
+      rows:
+        - 'w.gaulle-discours-et-messages-5 1967 n.54, n.57: 1'
+        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, July 15–26, 1967: 2'
     tags: [name:de-gaulle-charles]
+  - id: cal.1967-07-26.soviet-union-leadership
+    when: July 26
+    date: '1967-07-26'
+    thread: soviet-union-leadership
+    also: [defense]
+    c: 'The Politburo resolves to show new weapons at the November parade: the R-36, Temp-S, RT-15 and V-760 missiles, the Kub complex and the BMP-1.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 276 n.118 (the editors). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016).'
+    tags: [polity:ussr, vis:only:ussr]
   - id: cal.1967-07-27.civil-disorders
     when: July 27
     date: '1967-07-27'
@@ -6003,6 +6315,21 @@ entries:
     c: Johnson calls David Ginsburg back from Seattle, on his first family vacation in years, to be the staff director of the new commission on civil disorders, by Califano.
     n: '[[w.califano-triumph-and-tragedy-of]], 220. Check: the day; Califano tells it with the commission''s founding of July 27. See [[cal.1967-07-27.civil-disorders]]. Names: Johnson, Ginsburg.'
     tags: [name:johnson-lyndon-b, name:ginsburg-david, ok:fields-place, a:place:seattle]
+  - id: cal.1967-07-27.elections-1968-nixon
+    when: July 27
+    date: '1967-07-27'
+    thread: elections-1968-nixon
+    also: [civil-disorders]
+    c: 'Greenspan to Buchanan, three pages after Newark and Detroit (70 dead, 1,200 injured, 8,500 arrests): not explained by "desperate ghetto conditions"; the Negro-white income gap the issue, not closable "short of a half-century"; Great Society "handout programs" degrade Negroes and raise racism and class antagonism; a campaign on freedom, an all-volunteer army, a tax deduction for college fees, "an image of principle rather than eclecticism."'
+    n: '[[w.buchanan-greatest-comeback]], 116–117. Made public: 2014 ([[w.buchanan-greatest-comeback]], 116–117). Names: Greenspan, Buchanan, Nixon.'
+    tags: [name:greenspan-alan, name:buchanan-patrick-j, name:nixon-richard-m, ok:fields-place]
+  - id: cal.1967-07-27.soviet-union
+    when: July 27
+    date: '1967-07-27'
+    thread: soviet-union
+    c: D. I. Chesnokov is appointed deputy rector for teaching of the Academy of Social Sciences.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 177 n.84 (the editors). Made public: 2016. See [[cal.1966.soviet-union-leadership-4]]. Names: Chesnokov.'
+    tags: [polity:ussr, name:d-i-chesnokov, vis:only:ussr]
   - id: cal.1967-07-28.crime-and-hijacking-ca
     when: July 28
     date: '1967-07-28'
@@ -6073,6 +6400,26 @@ entries:
     c: Zhou Enlai goes to the Cultural Revolution Group's meeting on stopping the seizing of arms.
     n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 170 (July 28, 1967, the item after). Made public: 2020. The order: after [[cal.1967-07-28.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 170). Names: Zhou Enlai.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
+  - id: cal.1967-07-28.canada
+    when: July 28
+    date: '1967-07-28'
+    place: ottawa
+    thread: canada
+    also: [france]
+    c: 'The French embassy at Ottawa to Paris: the day before and that day Ottawa''s attitude is ruled by discretion and a wish for appeasement. The telegram''s writer discussed French help to Acadia''s rural development with Minister Sauve as if nothing had happened; Martin, after a moment''s hesitation, decided not to cancel next week''s meeting on the Saint-Pierre-et-Miquelon continental shelf; Pearson, the evening before, somewhat impromptu received French and foreign journalists following the visit, and all Bernard Winter reported of the words was calm and conciliatory. Behind this manner, more Pearson''s and Martin''s than the sharp communiqué, lies a deep wound; how long it will take to heal remains to be seen.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1997]], 1967 n.29 (the telegram, no. 1070/71, quoted). Made public: [[w.gaulle-lettres-notes-et-carnets-1997]] (1997). Names: Sauve, Martin, Pearson, Winter.'
+    tags: [name:sauve, name:martin-paul-j, name:pearson-lester-b, name:bernard-winter]
+  - id: cal.1967-07-28.canada-2
+    when: July 28 or after
+    date: '1967-07-28'
+    place: paris
+    thread: canada
+    also: [france]
+    follows:
+      - cal.1967-07-28.canada
+    c: 'De Gaulle, on the Ottawa embassy''s telegram of July 28: the question is not that Pearson''s "wound" should heal; the question is that the French people of Canada have full disposal of themselves.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1997]], apostille on the Ottawa embassy''s telegram no. 1070/71 of July 28, 1967. Made public: [[w.gaulle-lettres-notes-et-carnets-1997]] (1997). Names: de Gaulle, Pearson. Check: the day of the apostille. Check: the place.'
+    tags: [name:de-gaulle-charles, name:pearson-lester-b]
   - id: cal.1967-07-29.civil-disorders-kerner
     when: July 29
     date: '1967-07-29'
@@ -7750,9 +8097,88 @@ entries:
     place: paris
     thread: france
     also: [canada, press-and-broadcasting]
-    c: The French press's comments on de Gaulle's Quebec visit are almost all hostile.
-    n: '[[w.gaulle-discours-et-messages-5]], 1967 n.105, and Nov. 27, 1967, press conference. Names: de Gaulle. Check: the place.'
+    c: The French press's comments on de Gaulle's Quebec visit are almost all hostile.{1} The Anglo-Saxon world, and many French, disapprove of the Montreal cry without reserve.{2}
+    n: '[[w.gaulle-discours-et-messages-5]], 1967 n.105, and Nov. 27, 1967, press conference. [[w.gaulle-lettres-notes-et-carnets-1987]], the year''s introduction, 1967. Names: de Gaulle. Check: the place.'
+    src:
+      c: 7e3ba899
+      rows:
+        - 'w.gaulle-discours-et-messages-5 1967 n.105, and Nov. 27, 1967, press conference: 1'
+        - 'w.gaulle-lettres-notes-et-carnets-1987 the year''s introduction, 1967: 2'
     tags: [name:de-gaulle-charles, ok:fields-place]
+  - id: cal.1967-07.elections-1968-nixon
+    when: July, late
+    date: 1967-07
+    at: after 1967-07-20
+    thread: elections-1968-nixon
+    also: [press-and-broadcasting, conservative-movement]
+    c: 'Novak''s column, "Let Ronnie Have the Kooks": McWhorter, Parkinson and Walker disavow Leibell of Queens, a Goldwater delegate in 1964 filed as a Nixon delegate; Nixon not to poach in favorite-son States; a "Parkinson-Walker strategy" cedes "doctrinaire conservatives to Reagan," in one insider''s words "Let Ronnie have the kooks"; Buchanan''s opening to the Right jettisoned, the Rockefeller regulars courted through McWhorter.'
+    n: '[[w.buchanan-greatest-comeback]], 122. Names: Novak, McWhorter, Parkinson, Walker, Leibell, Nixon, Reagan, Buchanan.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Buchanan (2014): whoever fed Novak "committed an act of paralyzing stupidity," insulting Reagan, showing contempt for the Goldwater Right and suggesting Nixon was about to court the liberals, when the party of 1967 was far more conservative than that of 1960. ([[w.buchanan-greatest-comeback]], 122–23).'
+    tags: [name:novak-robert-d, name:gaylord-parkinson, name:robert-walker, name:vincent-leibell, name:nixon-richard-m, name:reagan-ronald, name:buchanan-patrick-j, name:charlie-mcwhorter]
+  - id: cal.1967-08.elections-1968-nixon-2
+    when: July, late
+    date: 1967-07
+    at: after 1967-07-20
+    thread: elections-1968-nixon
+    follows:
+      - cal.1967-07.elections-1968-nixon
+    c: 'Days of putting out fires: Nixon, in a letter Buchanan drafts, to Reagan: trashing Evans and Novak, no one of his personal staff in contact with them for two years; if Parkinson finds who said "Let Ronnie have the kooks" the man is to be fired; Chamberlain''s column enclosed.'
+    n: '[[w.buchanan-greatest-comeback]], 123. Made public: 2014 ([[w.buchanan-greatest-comeback]], 123). Names: Nixon, Reagan, Buchanan, Evans, Novak, Parkinson, Chamberlain. Check: the day. Novak names Walker as the source in a 2007 memoir.'
+    tags: [name:nixon-richard-m, name:reagan-ronald, name:buchanan-patrick-j, name:evans-rowland-jr, name:novak-robert-d, name:gaylord-parkinson, name:john-chamberlain]
+  - id: cal.1967-08.press-and-broadcasting
+    when: July, late
+    date: 1967-07
+    at: after 1967-07-20
+    thread: press-and-broadcasting
+    also: [elections-1968-nixon, conservative-movement]
+    follows:
+      - cal.1967-07.elections-1968-nixon
+    c: 'Chamberlain, conservative columnist: the "new strategy" would send Republican conservatives to Reagan without luring Romney or Rockefeller supporters to Nixon.'
+    n: '[[w.buchanan-greatest-comeback]], 123. Names: Chamberlain, Nixon, Reagan, Romney, Rockefeller. Check: the day.'
+    tags: [name:john-chamberlain, name:nixon-richard-m, name:reagan-ronald, name:romney-george-w, name:rockefeller-nelson]
+  - id: cal.1967-07.elections-1968-nixon-2
+    when: July, early
+    date: 1967-07
+    at: before 1967-07-01
+    thread: elections-1968-nixon
+    also: [press-and-broadcasting]
+    c: 'Reagan sends Nixon a copy of his letter to Donovan of *Time*, challenging the magazine to name the governor to whom he had allegedly called Nixon a "loser": "I have never said it or thought it." Nixon answers that the letter is "right on target": "let them know their errors will not go unchallenged."'
+    n: '[[w.buchanan-greatest-comeback]], 123. Made public: 2014 ([[w.buchanan-greatest-comeback]], 123). Names: Reagan, Nixon, Donovan. Check: the day.'
+    tags: [name:reagan-ronald, name:nixon-richard-m, name:hedley-donovan]
+  - id: cal.1967-07.desegregation-schools
+    when: July
+    date: 1967-07
+    thread: desegregation-schools
+    also: [press-and-broadcasting]
+    c: '*U.S. News & World Report* interviews Hansen, just resigned as Washington''s school superintendent in protest at Wright''s order abolishing the track system: "get off the racist binge"; government interference leading to class and race warfare; bright pupils submerged and slow ones pacified; "an arbitrary racial balance" unachievable by edict; the Office of Economic Opportunity and the Office of Education dangerous to local control of schools. Negro enrollment 91 percent; spending per pupil up from "something over $300" in 1957–58 to $750.'
+    n: '[[w.buchanan-greatest-comeback]], 126–129. Names: Hansen, Wright. Check: the day of the issue.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Buchanan (2014): test scores in the District''s schools remain low because they "were taken from the custody of educators like Dr. Hansen and dictated to for decades" by the likes of Judge Wright. ([[w.buchanan-greatest-comeback]], 129).'
+    tags: [name:hansen-carl-f, name:wright-j-skelly, ok:fields-place]
+  - id: cal.1967-07.elections-1968-nixon-3
+    when: July, on the last day of Newark's riots
+    date: 1967-07
+    at: after 1967-07-12
+    place: new-york-city
+    thread: elections-1968-nixon
+    also: [desegregation-schools, civil-disorders]
+    c: 'Buchanan to Nixon, with the Hansen interview marked: "immense political mileage" in a strong statement against racial balance and the busing of whites or Negroes, for compensatory effort in Negro schools, open enrollment left to local districts; a note that old Washington friends, after drinks, talk of buying guns. Nixon: "I think this makes sense. Let''s develop the theme."'
+    n: '[[w.buchanan-greatest-comeback]], 128. Made public: 2014 ([[w.buchanan-greatest-comeback]], 128). Names: Buchanan, Nixon, Hansen. Check: the day.'
+    tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:hansen-carl-f]
+  - id: cal.1967-07-31.canada
+    when: July 31
+    date: '1967-07-31'
+    place: paris
+    thread: canada
+    also: [france]
+    c: 'French communiqué after the Council of Ministers: de Gaulle reports on Quebec: immense French fervour; French Canadians'' conviction that since 1867 they have lacked liberty, equality and fraternity and their will to dispose of themselves; France means to help them reach their goals, seeks no direction or sovereignty, but cannot be indifferent to 6.5 million, 4.5 million in Quebec; he did not go to Ottawa after the federal government called his wish for a free Quebec "unacceptable".'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1987]], July 31, 1967, communiqué after the Council of Ministers, on the visit to Quebec; [[w.gaulle-lettres-notes-et-carnets-1988]], July 31, 1967 (complement). See [[cal.1967-07-26.france-4]]. Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
   - id: cal.1967-07.transition-and-staff-nsc
     when: July
     date: 1967-07
@@ -7760,3 +8186,10 @@ entries:
     c: Tom Johnson, the assistant press secretary, begins notes of Tuesday lunches, about 45 of them to December 1968; George Christian and Jim Jones take notes at six others; Rostow's files record some decisions. Those attending come to include the press secretary from 1966 and, from 1967, the CIA director, the chairman of the Joint Chiefs and the notetaker.
     n: '[FRUS 1964–68, XXXIII, doc. 142](https://history.state.gov/historicaldocuments/frus1964-68v33/d142). Made public: FRUS 1964–68, XXXIII (2004). To check: Tom Johnson''s Notes of Meetings, July 1967–December 1968 (cited by FRUS 1964–68, XXXIII, doc. 142); Meeting Notes File (Christian and Jones, luncheon notes) (cited by FRUS 1964–68, XXXIII, doc. 142); Rostow Files, Meetings with the President (cited by FRUS 1964–68, XXXIII, doc. 142). Names: Tom Johnson, Christian, Jim Jones, Rostow.'
     tags: [name:johnson-tom, name:christian-george, name:jones-james-r, name:rostow-walt-w]
+  - id: cal.1967-07.soviet-union-leadership
+    when: July
+    date: 1967-07
+    thread: hungary
+    c: The seventh congress of the Hungarian Communist Youth League sits.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 285 n.222 (the editors).'
+    tags: [polity:ussr]

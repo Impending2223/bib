@@ -50,7 +50,7 @@ The list was made by reading each document and listing every unit it dates. Ever
 ## Foreign
 
 - SNIE 22-2-61 (XXI, doc. 45): only the heading is printed, three pages not declassified, the subject not given. Entry: cal.1961-05-23.africa-algeria-morocco.
-- Rusk to Kennedy, May 25 (V, doc. 53), on a direct telephone line: not on this list. Entry: cal.1961-05-25.berlin-and-vienna-4.
+- Rusk to Kennedy, May 25 (V, doc. 53), on a direct telephone line: not on this list. Entry: cal.1961-05-25.berlin-and-vienna-17.
 - The appendixes to the strike force memorandum (X-XII supp., doc. 263): the CIA paper of Nov. 3, 1960 and the minutes of Dec. 8, 1960, not printed with it.
 
 ## Pairs
@@ -59,5 +59,5 @@ Sibling patches compared by thread and day, and by the entries they add words to
 
 - `frus-1961-05-6-sonnet` adds words to cal.1961-05-22.foreign-aid-2 (Bowles, May 22) and names Fulbright, Bundy, Passman; this patch adds Bowles's letter of May 23 and the name Truman to the same entry. Two different letters; both additions stand.
 - `frus-1961-05-6-sonnet`'s foreign-aid entries of May 22 and this patch's May 23 addition: related, not the same unit.
-- `frus-1961-05-5-sonnet`'s Vienna papers of May 23 (cal.1961-05-23.berlin-and-vienna-3 and after) and this patch's background paper of May 25 (cal.1961-05-25.berlin-and-vienna-5 to -10): different papers.
+- `frus-1961-05-5-sonnet`'s Vienna papers of May 23 (cal.1961-05-23.berlin-and-vienna-11 and after) and this patch's background paper of May 25 (cal.1961-05-25.berlin-and-vienna-18 to -10): different papers.
 - The sibling patches showed no other unit told twice.

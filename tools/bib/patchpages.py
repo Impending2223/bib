@@ -312,7 +312,7 @@ class Today:
             readmarks.HASH.pop(eid, None)
             vispage.c_html = lambda *a, **k: None    # no claims' spans: nothing here hides a claim
             daybook.SERIES = s                       # as the build sets it: the "Places:" line reads it
-            calsplit.CUR["half"] = calsplit.half_of_section(lst, sec) or 1
+            calsplit.CUR["half"] = calsplit.half_of_entry(lst, sec, e) or 1
             rub = daybook.rubric(lst, e, build.thread_name)
             return smart.smarten(build.entry_html(s, lst, sec, e, self.text_html, rubric=rub))
         finally:                                     # everything as it was, for the next entry
