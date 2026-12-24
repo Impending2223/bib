@@ -25,16 +25,17 @@ entries:
     date: '1968-02-01'
     place: manchester
     thread: elections-1968
-    c: Nixon announces for the Republican nomination in a letter to New Hampshire's voters, Feb. 1;{1} at Manchester, Feb. 2, his first news conference of the campaign.{2} "Gentlemen, this is not my last press conference."{3} The nominee to be chosen not in smoke-filled rooms but in the "fires of the primaries."{4}
-    n: '[[w.nixon-rn]], 297 (the Manchester press conference, Feb. 2; its words); [[w.cq-weekly-report]], Aug. 16, 1968, 2186 (the formal announcement, Feb. 1). [[w.white-making-of-the-president-1969]], 5–6, 128 (Feb. 2, the Holiday Inn at Manchester, two in the afternoon, his first full press conference since 1962; "I have decided that I will test my ability ... in the fires of the primaries and not just in the smoke-filled rooms of Miami Beach"); [[w.buchanan-greatest-comeback]], 201, 203 (the flight to New Hampshire and the announcement; the *Times*, Feb. 2, page one: "Nixon Announces for Presidency"). Check: White, 5, has the 150,000 letters go out Wednesday, Jan. 31. To check: [[w.witcover-resurrection-of-richard-nixon]]; [[w.gould-1968]]; [[w.perlstein-nixonland-2008]]. See [[cal.1967-01-07.elections-1968]]. Names: Nixon.'
+    c: 'Nixon announces for the Republican nomination in a letter to New Hampshire''s voters, Feb. 1;{1} at Manchester, Feb. 2, his first news conference of the campaign.{2} "Gentlemen, this is not my last press conference."{3} The nominee to be chosen not in smoke-filled rooms but in the "fires of the primaries."{4} The letter, to 150,000 households (some 85 percent) and reaching them as reporters get it: "America needs new leadership"; fourteen years in Washington and eight out of office; "I believe I have found some answers." The reporters'' bus is late in fog, and he delays the conference a few hours.{5}'
+    n: '[[w.nixon-rn]], 297 (the Manchester press conference, Feb. 2; its words); [[w.cq-weekly-report]], Aug. 16, 1968, 2186 (the formal announcement, Feb. 1). [[w.white-making-of-the-president-1969]], 5–6, 128 (Feb. 2, the Holiday Inn at Manchester, two in the afternoon, his first full press conference since 1962; "I have decided that I will test my ability ... in the fires of the primaries and not just in the smoke-filled rooms of Miami Beach"); [[w.buchanan-greatest-comeback]], 201, 203 (the flight to New Hampshire and the announcement; the *Times*, Feb. 2, page one: "Nixon Announces for Presidency"); [[w.witcover-resurrection-of-richard-nixon]], 232–35 (the letter and the press conference). Check: White, 5, has the 150,000 letters go out Wednesday, Jan. 31. To check: [[w.gould-1968]]; [[w.perlstein-nixonland-2008]]. See [[cal.1967-01-07.elections-1968]]. Names: Nixon, Stans, Flanigan.'
     src:
-      c: 3effff4e
+      c: d775d4bb
       rows:
         - 'w.nixon-rn 297: 2, 3, 4'
         - 'w.cq-weekly-report Aug. 16, 1968, 2186: ?'
         - 'w.white-making-of-the-president-1969 5–6, 128: 2, 4'
         - 'w.buchanan-greatest-comeback 201, 203: ?'
-    tags: [name:nixon-richard-m, state:nh, a:place:new-hampshire, a:place:manchester]
+        - 'w.witcover-resurrection-of-richard-nixon 232–35: 5'
+    tags: [name:nixon-richard-m, state:nh, a:place:new-hampshire, a:place:manchester, name:stans-maurice-h, name:flanigan-peter-m]
     short: Nixon announces
   - id: cal.1968-02-01.consumers
     when: Feb. 1
@@ -425,6 +426,46 @@ entries:
     c: 'The New York *Times* page one: "Nixon Announces for Presidency," one column, beside a four-column lead on street fighting in Vietnam and a four-column picture of Loan''s execution of a prisoner.'
     n: '[[w.buchanan-greatest-comeback]], 203. Names: Nixon, Loan.'
     tags: [name:nixon-richard-m, name:nguyen-ngoc-loan, ok:fields-place]
+  - id: cal.1968-02-02.elections-1968-3
+    when: Feb. 2
+    date: '1968-02-02'
+    place: new-hampshire
+    thread: elections-1968
+    c: 'Romney welcomes Nixon''s entry as a chance "to engage in a public discussion with him on domestic and world problems and opportunities"; Nixon has turned aside his challenge to debate as helpful only to the Democrats. A poster of the cool Nixon goes up around New Hampshire: "You can''t handshake your way out of the kind of problems we have today."'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 233. Check: the day. Names: Romney, Nixon.'
+    tags: [name:romney-george-w, name:nixon-richard-m]
+  - id: cal.1968-02-02.elections-1968-nixon
+    when: Feb. 2
+    date: '1968-02-02'
+    place: new-hampshire
+    thread: elections-1968-nixon
+    c: Rainy, fogged New England. From New York Mrs. Nixon, Tricia and Julie, Rebozo, Davies, Woods and Shelley Scarney set out in two cars; the second breaks down within the hour, and all but Davies, who stays with it and the luggage, pile into the first.
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 233–34. Names: Pat Nixon, Tricia Nixon, Julie Nixon, Rebozo, Davies, Woods, Scarney.'
+    tags: [name:nixon-pat, name:tricia-nixon, name:eisenhower-julie-nixon, name:rebozo-charles-g, name:john-davies, name:woods-rose-mary, name:shelley-buchanan, name:shelley-scarney]
+  - id: cal.1968-02-02.elections-1968-nixon-2
+    when: Feb. 2, evening
+    date: '1968-02-02'
+    time: 1968-02-03T01:00Z
+    time_approx: true
+    place: concord-nh
+    thread: elections-1968-nixon
+    follows:
+      - cal.1968-02-02.elections-1968-nixon
+    c: 'Concord, the New Hampshire Highway Hotel: a rare party for the press. Nixon circulates, then from a chair tells how in drought-struck Morocco, as Vice President, rain came with him and he was toasted as "The Man with Green Feet"; titters and grimaces. He says he will give interviews and briefings and keep the press told of his whereabouts.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 235–37. Later that night the reporters, in the bar, set it to "The Wearing of the Green": "who will buy a used car / From a man with feet of green." (236). Names: Nixon.'
+    tags: [name:nixon-richard-m]
+    time_zone: America/New_York
+  - id: cal.1968-02-02.elections-1968-nixon-3
+    when: Feb. 2
+    date: '1968-02-02'
+    place: manchester-nh
+    thread: elections-1968-nixon
+    also: [elections-1968]
+    follows:
+      - cal.1968-02-01.elections-1968
+    c: 'Manchester, the news conference. Nixon, asked "Can Nixon win?": the party must nominate one who can; he is better qualified than in 1960, will test himself "in the fires of the primaries," and can then beat Johnson. The result may be "much closer than the surveys indicate"; an "all-out, very intensive campaign," not six leisurely days. On Romney''s challenge, the great debate of 1968 should be between the Republican nominee and Johnson, "the only winner" of a Republican one. On Rockefeller, "could become a candidate at a later time," as could Reagan or Percy, but a very long chance unless they enter the primaries; "the decisive winner" should be nominated.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 234–35. Names: Nixon, Romney, Johnson, Rockefeller, Reagan, Percy.'
+    tags: [name:nixon-richard-m, name:romney-george-w, name:johnson-lyndon-b, name:rockefeller-nelson, name:reagan-ronald, name:percy-charles-h]
   - id: cal.1968-02-03.elections-1968
     when: Feb. 3
     date: '1968-02-03'
@@ -494,21 +535,27 @@ entries:
     date: '1968-02-03'
     place: manchester
     thread: elections-1968-nixon
-    c: 'Manchester, St. Anselm''s College. Nixon''s first public reception of the campaign, some two thousand. Mothers of men in Vietnam on the line; Nixon to his wife: "We''re going to see to it that boys of fourteen or fifteen ... don''t have to go off to any more wars like this."'
-    n: '[[w.white-making-of-the-president-1969]], 6, 129. See [[cal.1968-02-01.elections-1968]]. Names: Nixon, Pat Nixon.'
-    tags: [name:nixon-richard-m, name:nixon-pat, state:nh, a:place:manchester]
+    c: 'Manchester, St. Anselm''s College. Nixon''s first public reception of the campaign, some two thousand. Mothers of men in Vietnam on the line; Nixon to his wife: "We''re going to see to it that boys of fourteen or fifteen ... don''t have to go off to any more wars like this."{1} Some 2,000 wait in roped lines to meet the Nixons and David Eisenhower, whom the press nicknames "Howdy Doody." Nixon says he has another appointment but will stay a while; reporters, told it is hours off, snicker.{2}'
+    n: '[[w.white-making-of-the-president-1969]], 6, 129; [[w.witcover-resurrection-of-richard-nixon]], 239–40 (the reception). See [[cal.1968-02-01.elections-1968]]. Names: Nixon, Pat Nixon, David Eisenhower.'
+    src:
+      c: 36e18c91
+      rows:
+        - 'w.white-making-of-the-president-1969 6, 129: 1'
+        - 'w.witcover-resurrection-of-richard-nixon 239–40: 2'
+    tags: [name:nixon-richard-m, name:nixon-pat, state:nh, a:place:manchester, name:eisenhower-david]
   - id: cal.1968-02-03.elections-1968-3
     when: Feb. 3
     date: '1968-02-03'
     place: concord-nh
     thread: elections-1968-nixon
-    c: 'Concord, N.H., the New Hampshire Highway Hotel, a dinner of several hundred Republicans: Nixon''s first formal speech. "I don''t think America can afford four more years of Lyndon Johnson"; what America needs "the lift of a driving dream."{1} The phrase is Ray Price''s; after it Theodore White, to Nixon''s party, thinks the speech good but not great.{2}'
-    n: '[[w.white-making-of-the-president-1969]], 10, 129–30; [[w.buchanan-greatest-comeback]], 205 (Ray Price''s phrase). See [[cal.1968-02-01.elections-1968]]. Names: Nixon, Johnson, Price, Theodore White.'
+    c: 'Concord, N.H., the New Hampshire Highway Hotel, a dinner of several hundred Republicans: Nixon''s first formal speech. "I don''t think America can afford four more years of Lyndon Johnson"; what America needs "the lift of a driving dream."{1} The phrase is Ray Price''s; after it Theodore White, to Nixon''s party, thinks the speech good but not great.{2} "The Speech," to 1,300: "the real crisis of America today is a crisis of the spirit"; four years tied down in Vietnam, random lawlessness, racial strife, a President who cannot travel without hostile demonstrations: "it is time America had new leadership!" "Nixon''s the One," the signs proclaim.{3}'
+    n: '[[w.white-making-of-the-president-1969]], 10, 129–30; [[w.buchanan-greatest-comeback]], 205 (Ray Price''s phrase); [[w.witcover-resurrection-of-richard-nixon]], 240 (The Speech). See [[cal.1968-02-01.elections-1968]]. Names: Nixon, Johnson, Price, Theodore White.'
     src:
-      c: f32035b3
+      c: c3ce222d
       rows:
         - 'w.white-making-of-the-president-1969 10, 129–30: 1'
         - 'w.buchanan-greatest-comeback 205: 2'
+        - 'w.witcover-resurrection-of-richard-nixon 240: 3'
     tags: [name:nixon-richard-m, name:johnson-lyndon-b, state:nh, a:place:concord-nh, a:place:new-hampshire, name:price-raymond-k-jr, name:white-theodore-h]
     time_range:
       - 1968-02-03T22:00Z
@@ -520,12 +567,13 @@ entries:
     place: hillsboro-nh
     thread: elections-1968-nixon
     c: Hillsboro, N.H., the town hall, Saturday and Sunday mornings. Nixon answers a panel of New Hampshire Republicans before a color tape truck, no reporters admitted; Treleaven and Garment produce. The tapes cut into five-minute spots.{1} At the end of the first three days Nixon and his family are in New Hampshire; secret polls, with the *Union Leader*'s Loeb backing him, have Nixon leading Romney four to one.{2} Nixon slips off without telling the press, which is enraged.{3}
-    n: '[[w.white-making-of-the-president-1969]], 133–34 (Shakespeare on "the Hillsboro approach"); [[w.buchanan-greatest-comeback]], plates after 120, 205–06. See [[cal.1968-02-01.elections-1968]]. Names: Nixon, Garment, Loeb, Romney.'
+    n: '[[w.white-making-of-the-president-1969]], 133–34 (Shakespeare on "the Hillsboro approach"); [[w.buchanan-greatest-comeback]], plates after 120, 205–06; [[w.witcover-resurrection-of-richard-nixon]], 237 (the taping). See [[cal.1968-02-01.elections-1968]]. Names: Nixon, Garment, Loeb, Romney.'
     src:
       c: 941bf9b5
       rows:
         - 'w.white-making-of-the-president-1969 133–34: ?'
         - 'w.buchanan-greatest-comeback plates after 120, 205–06: 2, 3'
+        - 'w.witcover-resurrection-of-richard-nixon 237: ?'
     tags: [name:nixon-richard-m, name:garment-leonard, state:nh, a:place:hillsboro-nh, a:place:new-hampshire, name:william-loeb, name:romney-george-w]
   - id: cal.1968-02-03.elections-1968-5
     when: Feb. 3
@@ -655,6 +703,16 @@ entries:
     c: 'Draft notes by de Gaulle on the nation''s needs for its population: a policy of both births and immigration and naturalization; qualification, so that the active are spread and placed by need and aptitude (education, vocational training).'
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Feb. 3, 1968, draft notes on population. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: de Gaulle. Check: the place.'
     tags: [name:de-gaulle-charles]
+  - id: cal.1968-02-03.elections-1968-nixon
+    when: Feb. 3–4
+    date: '1968-02-03'
+    place: hillsboro-nh
+    thread: elections-1968-nixon
+    also: [elections-1968]
+    part_of: cal.1968-02-03.elections-1968-4
+    c: 'About ten college students and as many farmers and townspeople, picked by the Nixon committee, question Nixon, for the taping at Hillsboro, in the courtroom of Judge Walter Sterling, Dave Sterling''s father; a Romney aide tips off the press. Ellsworth: to keep the panelists free of inspection; Buchanan: reporters might "inhibit those people." The next day reporters are bused to the hall and held outside by uniformed guards.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 237. Names: Nixon, Walter Sterling, David Sterling, Ellsworth, Buchanan, Romney.'
+    tags: [name:nixon-richard-m, name:david-j-sterling, name:ellsworth-robert, name:buchanan-patrick-j, name:romney-george-w]
   - id: cal.1968-02-04.opinion
     when: Feb. 4
     date: '1968-02-04'
@@ -1760,13 +1818,14 @@ entries:
     date: '1968-02-08'
     place: washington
     thread: elections-1968
-    c: Washington. Wallace announces for President, outside the two parties;{1} in California the American Independent Party, his, already qualified for the ballot by registration (Check).{2}
-    n: '[[w.cq-weekly-report]], Aug. 16, 1968, 2186 (the announcement, Feb. 8: the American Independent party; all 50 States its aim). Check: CQ has Wallace qualified for California''s ballot as a third party''s candidate by Jan. 22, by the secretary of state ([[w.cq-weekly-report]], Aug. 16, 1968, 2186). [[w.chester-american-melodrama]], 289 (the announcement at a press conference in Washington, Feb. 8, "running to win"; not California). To check: [[w.carter-politics-of-rage-1995]]; [[w.lesher-george-wallace]]; [[w.frady-wallace]]; [[w.gould-1968]]. Names: Wallace.'
+    c: Washington. Wallace announces for President, outside the two parties;{1} in California the American Independent Party, his, already qualified for the ballot by registration (Check).{2} He insists Lurleen would not have it any other way.{3}
+    n: '[[w.cq-weekly-report]], Aug. 16, 1968, 2186 (the announcement, Feb. 8: the American Independent party; all 50 States its aim). Check: CQ has Wallace qualified for California''s ballot as a third party''s candidate by Jan. 22, by the secretary of state ([[w.cq-weekly-report]], Aug. 16, 1968, 2186). [[w.chester-american-melodrama]], 289 (the announcement at a press conference in Washington, Feb. 8, "running to win"; not California); [[w.witcover-resurrection-of-richard-nixon]], 254 (the announcement). To check: [[w.carter-politics-of-rage-1995]]; [[w.lesher-george-wallace]]; [[w.frady-wallace]]; [[w.gould-1968]]. Names: Wallace, Lurleen Wallace.'
     src:
-      c: 4ea8d488
+      c: 6b001aea
       rows:
         - 'w.chester-american-melodrama 289: 1'
-    tags: [name:wallace-george-c, state:ca, a:place:washington, a:place:california]
+        - 'w.witcover-resurrection-of-richard-nixon 254: 3'
+    tags: [name:wallace-george-c, state:ca, a:place:washington, a:place:california, name:wallace-lurleen-b]
     short: Wallace announces
     time_range:
       - 1968-02-08T14:00Z
@@ -5526,8 +5585,13 @@ entries:
     date: '1968-02-24'
     place: detroit
     thread: elections-1968-republican-nomination
-    c: 'Detroit, after a fund-raising luncheon for Romney. Rockefeller: he would accept the Republican nomination if drafted at the convention.'
-    n: '[[w.cq-weekly-report]], Mar. 1, 1968, 418. Names: Rockefeller, Romney.'
+    c: 'Detroit, after a fund-raising luncheon for Romney. Rockefeller: he would accept the Republican nomination if drafted at the convention.{1} He still backs Romney, but the statement smothers that in reports and chills Romney''s camp.{2}'
+    n: '[[w.cq-weekly-report]], Mar. 1, 1968, 418. [[w.witcover-resurrection-of-richard-nixon]], 245–46 (availability and the backing of Romney). Names: Rockefeller, Romney.'
+    src:
+      c: 67b2aad9
+      rows:
+        - 'w.cq-weekly-report Mar. 1, 1968, 418: 1'
+        - 'w.witcover-resurrection-of-richard-nixon 245–46: 2'
     tags: [name:rockefeller-nelson, name:romney-george-w, a:place:detroit]
     time_range:
       - 1968-02-24T17:00Z
@@ -6163,6 +6227,32 @@ entries:
     c: 'De Gaulle to Robert Buron, mayor of Laval and former minister, on *Les Dernières Années de la IVe République*: melancholy and full of interest; telling what happened, it shows that better could have been done.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Feb. 26, 1968, to Buron. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: Buron.'
     tags: [name:robert-buron]
+  - id: cal.1968-02-26.elections-1968-4
+    when: Feb. 26, afternoon
+    date: '1968-02-26'
+    time: 1968-02-26T19:00Z
+    time_approx: true
+    place: washington
+    thread: elections-1968
+    c: 'Washington, Romney headquarters: Hall, with Bill Johnson, the State manager, Jonathan Moore and Lindemer, and a call to New Hampshire, concludes that Nixon will inundate Romney and noncandidate Rockefeller may outpoll him; for the first time they discuss pulling out explicitly, to spare Romney humiliation, keep his voice, deny Nixon a clear victory and clear the way for a moderate, presumably Rockefeller.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 246. Names: Hall, Johnson, Moore, Lindemer, Romney, Nixon, Rockefeller.'
+    tags: [name:hall-leonard-w, name:bill-johnson, name:moore-jonathan, name:lawrence-b-lindemer, name:romney-george-w, name:nixon-richard-m, name:rockefeller-nelson]
+    time_zone: America/New_York
+  - id: cal.1968-02-26.elections-1968-5
+    when: Feb. 26
+    date: '1968-02-26'
+    time: 1968-02-26T23:00Z
+    time_approx: true
+    place:
+      - concord-nh
+      - washington
+    thread: elections-1968
+    follows:
+      - cal.1968-02-26.elections-1968-4
+    c: 'Hall calls Van Dusen, whose judgment Romney trusts, to bring Romney from Detroit to an "important" meeting in Boston the next night, saying only that the strategy board has a "proposal." In Concord and at dinner Deardourff gives three reporters a postmortem: after all since Nov. 1966 no firm public knowledge of who Romney is; one idea is to ask Rockefeller to carry Romney across the line.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 246–47. Names: Hall, Van Dusen, Romney, Deardourff, Rockefeller.'
+    tags: [name:hall-leonard-w, name:van-dusen-richard-c, name:romney-george-w, name:john-deardourff, name:rockefeller-nelson]
+    time_zone: America/New_York
   - id: cal.1968-02-27.press-and-broadcasting
     when: Feb. 27
     date: '1968-02-27'
@@ -6491,13 +6581,49 @@ entries:
     also: [economy-gold]
     c: Rome. The finance ministers of the Six confer on international monetary problems.
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Feb. 27, 1968.'
+  - id: cal.1968-02-27.elections-1968-3
+    when: Feb. 27
+    date: '1968-02-27'
+    place: hanover-nh
+    thread: elections-1968
+    c: 'Hanover, N.H., Bill Johnson''s law office. Asked whether Romney might just pull out, Johnson pauses: "When you''re lying awake in bed at night and you can''t sleep, a lot of things go through your mind." Two days later he apologizes: he had been drafting the announcement when the reporters walked in.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 247. Names: Johnson, Romney.'
+    tags: [name:bill-johnson, name:romney-george-w]
+  - id: cal.1968-02-27.elections-1968-4
+    when: Feb. 27, night
+    date: '1968-02-27'
+    time: 1968-02-28T01:00Z
+    time_approx: true
+    place: boston
+    thread: elections-1968
+    follows:
+      - cal.1968-02-27.elections-1968-3
+    c: Boston. Romney, after a long radio interview heard in New Hampshire in which he downplays Rockefeller's availability and insists he will win, meets at the Ramada Inn with Hall, Johnson, Van Dusen and Cross; the Currier polls and the recommendation to quit are laid before him; he says he wants "to sleep on it."
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 247–48. Names: Romney, Rockefeller, Hall, Johnson, Van Dusen, Cross.'
+    tags: [name:romney-george-w, name:rockefeller-nelson, name:hall-leonard-w, name:bill-johnson, name:van-dusen-richard-c, name:travis-cross]
+    time_zone: America/New_York
+  - id: cal.1968-02-27.elections-1968-5
+    when: Feb. 27, night
+    date: '1968-02-27'
+    time: 1968-02-28T04:00Z
+    time_approx: true
+    place:
+      - boston
+      - acapulco
+    thread: elections-1968
+    follows:
+      - cal.1968-02-27.elections-1968-4
+    c: After Romney leaves, the aides draft a statement, Moore, Hall and Johnson strongest for pulling out, Van Dusen and Cross unhappy but going along. Hall phones Max Fisher in Acapulco, who confirms the funds are gone (he later denies being consulted), and in an early-hour call tells George Hinman, Rockefeller's man.
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 248. Names: Romney, Moore, Hall, Johnson, Van Dusen, Cross, Fisher, Hinman, Rockefeller.'
+    tags: [name:moore-jonathan, name:hall-leonard-w, name:bill-johnson, name:van-dusen-richard-c, name:travis-cross, name:max-fisher, name:hinman-george-l]
+    time_zone: America/New_York
   - id: cal.1968-02-28.elections-1968
     when: Feb. 28
     date: '1968-02-28'
     place: washington
     thread: elections-1968
     c: Washington.{1} Romney withdraws from the race for the Republican nomination, two weeks before the New Hampshire primary.{2}
-    n: '[[w.nixon-rn]], 298–99 (the withdrawal); [[w.cq-weekly-report]], Mar. 1, 1968, 418. [[w.cq-weekly-report]], Aug. 16, 1968, 2187 (the withdrawal, Feb. 28). [[w.chester-american-melodrama]], 258 (Indiana''s Republicans, gathered in Indianapolis to name the Congressmen chairmen of Nixon''s committee, told of the withdrawal an hour before it; Chester misdates the day Apr. 29); [[w.kabaservice-rule-and-ruin]], 222 (the withdrawal, late in February, before the New Hampshire primary); [[w.white-making-of-the-president-1969]], 61 (Feb. 28; the last poll, Currier''s Market Opinion Research, in the third week of February, six to one); [[w.califano-triumph-and-tragedy-of]], 290 (Romney out "in late February"); [[w.thomas-robert-kennedy]], 357 (Romney out of the race); [[w.guthman-we-band-of-brothers]], 324 (Romney, his campaign faltering, withdraws); [[w.buchanan-greatest-comeback]], 109, 212–13 (two weeks before the primary; the withdrawal). To check: [[w.johns-achilles-heel]]; [[w.witcover-resurrection-of-richard-nixon]]. See [[cal.1967-11-18.elections-1968]]. Names: Romney.'
+    n: '[[w.nixon-rn]], 298–99 (the withdrawal); [[w.cq-weekly-report]], Mar. 1, 1968, 418. [[w.cq-weekly-report]], Aug. 16, 1968, 2187 (the withdrawal, Feb. 28). [[w.chester-american-melodrama]], 258 (Indiana''s Republicans, gathered in Indianapolis to name the Congressmen chairmen of Nixon''s committee, told of the withdrawal an hour before it; Chester misdates the day Apr. 29); [[w.kabaservice-rule-and-ruin]], 222 (the withdrawal, late in February, before the New Hampshire primary); [[w.white-making-of-the-president-1969]], 61 (Feb. 28; the last poll, Currier''s Market Opinion Research, in the third week of February, six to one); [[w.califano-triumph-and-tragedy-of]], 290 (Romney out "in late February"); [[w.thomas-robert-kennedy]], 357 (Romney out of the race); [[w.guthman-we-band-of-brothers]], 324 (Romney, his campaign faltering, withdraws); [[w.buchanan-greatest-comeback]], 109, 212–13 (two weeks before the primary; the withdrawal); [[w.witcover-resurrection-of-richard-nixon]], 246–49 (the withdrawal). To check: [[w.johns-achilles-heel]]. See [[cal.1967-11-18.elections-1968]]. Names: Romney.'
     src:
       c: 106ec0a3
       rows:
@@ -6511,6 +6637,7 @@ entries:
         - 'w.thomas-robert-kennedy 357: 2'
         - 'w.guthman-we-band-of-brothers 324: 2'
         - 'w.buchanan-greatest-comeback 109, 212–13: ?'
+        - 'w.witcover-resurrection-of-richard-nixon 246–49: ?'
     tags: [name:romney-george-w, a:place:washington, a:place:new-hampshire]
     short: Romney withdraws
     time_range:
@@ -6661,8 +6788,13 @@ entries:
     thread: elections-1968-nixon
     follows:
       - cal.1968-02-28.elections-1968
-    c: 'Nixon, at Manchester, N.H., on Romney: "an energetic and vigorous campaign." Goldwater: Romney "merely talking for Rockefeller"; McCall: an "obstacle" removed from Rockefeller''s path; Hatfield: "an opening"; Percy: "The game has changed," not a candidate; Reagan: Nixon has not the nomination "wrapped up."'
-    n: '[[w.cq-weekly-report]], Mar. 1, 1968, 418–19. Order: the reactions to the withdrawal. See [[cal.1968-02-28.elections-1968]]. Names: Nixon, Romney, Goldwater, McCall, Hatfield, Percy, Reagan.'
+    c: 'Nixon, at Manchester, N.H., on Romney: "an energetic and vigorous campaign." Goldwater: Romney "merely talking for Rockefeller"; McCall: an "obstacle" removed from Rockefeller''s path; Hatfield: "an opening"; Percy: "The game has changed," not a candidate; Reagan: Nixon has not the nomination "wrapped up."{1} Nixon''s brief statement, an hour on, sent down rather than delivered: Romney "will play a major role" in assuring the Republican victory in November "so essential to provide the new leadership America needs." No crowing.{2} Nixon, of Romney''s decision: "I take no pleasure, no gratification in seeing him have to make this decision."{3}'
+    n: '[[w.cq-weekly-report]], Mar. 1, 1968, 418–19. Order: the reactions to the withdrawal. [[w.witcover-resurrection-of-richard-nixon]], 251, 253 (the statement). See [[cal.1968-02-28.elections-1968]]. Names: Nixon, Romney, Goldwater, McCall, Hatfield, Percy, Reagan.'
+    src:
+      c: b2e8d573
+      rows:
+        - 'w.cq-weekly-report Mar. 1, 1968, 418–19: 1'
+        - 'w.witcover-resurrection-of-richard-nixon 251, 253: 2, 3'
     tags: [name:nixon-richard-m, name:romney-george-w, name:goldwater-barry-m, name:mccall-tom, name:hatfield-mark-o, name:percy-charles-h, name:reagan-ronald, a:place:manchester]
   - id: cal.1968-02-28.elections-1968-4
     when: Feb. 28
@@ -6799,17 +6931,74 @@ entries:
     follows:
       - cal.1968-02-28.elections-1968
     c: Milford, N.H. Buchanan hears from Oliver of NBC that Romney is quitting and whisks Nixon into the men's room. Outside Nixon feigns first news. "Just like a businessman, no guts," he says that night; Buchanan shares it.{1} Asked by Mike Wallace, Nixon, feigning astonishment, says it is "the first he'd heard of it."{2}
-    n: '[[w.buchanan-greatest-comeback]], 212–13. Buchanan thinks Mike Wallace asked him (213). Made public: 2014 ([[w.buchanan-greatest-comeback]], 212). Check: whether Mike Wallace asked the question. The order: after [[cal.1968-02-28.elections-1968]], [[w.buchanan-greatest-comeback]], 212 ("Romney was dropping out, the announcement was imminent"). Names: Buchanan, Don Oliver, Nixon, Romney, Mike Wallace.'
+    n: '[[w.buchanan-greatest-comeback]], 212–13; [[w.witcover-resurrection-of-richard-nixon]], 249–50 (the washroom). Buchanan thinks Mike Wallace asked him (213). Made public: 2014 ([[w.buchanan-greatest-comeback]], 212). Check: whether Mike Wallace asked the question. The order: after [[cal.1968-02-28.elections-1968]], [[w.buchanan-greatest-comeback]], 212 ("Romney was dropping out, the announcement was imminent"). Names: Buchanan, Don Oliver, Nixon, Romney, Mike Wallace.'
     src:
       c: f06e3aae
       rows:
         - 'w.buchanan-greatest-comeback 212–13: 1, 2'
+        - 'w.witcover-resurrection-of-richard-nixon 249–50: ?'
     tags: [name:buchanan-patrick-j, name:don-oliver, name:nixon-richard-m, name:romney-george-w, name:mike-wallace]
     time_range:
       - 1968-02-29T03:00Z
       - 1968-02-29T05:00Z
     time_band: night
     time_zone: America/New_York
+  - id: cal.1968-02-28.elections-1968-7
+    when: Feb. 28, morning
+    date: '1968-02-28'
+    time: 1968-02-28T13:00Z
+    time_approx: true
+    place: boston
+    thread: elections-1968
+    follows:
+      - cal.1968-02-27.elections-1968-5
+    c: Boston. Romney has written his own statement. Moore urges acting at once, to report to the governors, meeting in Washington next day, on the White Sulphur Springs pledge so they can move to another; Romney likes it but will not urge Rockefeller, which would confirm talk that he was Rockefeller's stalking horse and box in the governors. No alibi or lament.
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 248–49. A participant later: "some exasperation, some pique, even suspicion" at Rockefeller\''s remarks of Saturday (249). Names: Romney, Moore, Rockefeller.'
+    tags: [name:romney-george-w, name:moore-jonathan, name:rockefeller-nelson]
+    time_zone: America/New_York
+  - id: cal.1968-02-28.elections-1968-6
+    when: Feb. 28
+    date: '1968-02-28'
+    place:
+      - boston
+      - concord-nh
+    thread: elections-1968
+    follows:
+      - cal.1968-02-28.elections-1968-7
+    c: 'Romney takes the hardest call himself: "I''ll call Lenore." Van Dusen and Moore finish his statement at the Ramada Inn and on the bus to the airport; word leaks to the *Detroit News* and then the wires. Two young Michigan aides stay in New Hampshire to mail out the unused literature; the *Concord Monitor* puts it on page one, and one exclaims, "Hey, we might pull this out yet!"'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 249. Names: Romney, Lenore Romney, Van Dusen, Moore.'
+    tags: [name:romney-george-w, name:lenore-romney, name:van-dusen-richard-c, name:moore-jonathan]
+  - id: cal.1968-02-28.elections-1968-nixon-3
+    when: Feb. 28
+    date: '1968-02-28'
+    place: new-hampshire
+    thread: elections-1968-nixon
+    also: [elections-1968]
+    follows:
+      - cal.1968-02-28.elections-1968-nixon
+    c: 'Nixon is at first disappointed and worried, deprived of a sure smashing victory in New Hampshire and Wisconsin, since the press will say he has beaten nobody; the staff suspects a coordinated scheme to bring Rockefeller in. One aide: the opposition is "afraid to get into the ring with you."'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 251. Names: Nixon, Romney, Rockefeller.'
+    tags: [name:nixon-richard-m, name:romney-george-w, name:rockefeller-nelson]
+  - id: cal.1968-02-28.elections-1968-nixon-4
+    when: Feb. 28
+    date: '1968-02-28'
+    thread: elections-1968-nixon
+    also: [elections-1968]
+    follows:
+      - cal.1968-02-28.elections-1968-nixon-3
+    c: 'Nixon, in effect forcing Rockefeller''s hand: "I''m not issuing a challenge"; of Romney, "I admire men who get into the arena. Some of the others have not"; Rockefeller may think a draft or the "kingmakers at Miami" serve him better; let him answer on Vietnam; not divisive if he campaigns as Nixon has, the two making the case against Johnson "in a double-barreled way."'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 253. Check: the day. Names: Nixon, Rockefeller, Romney, Johnson.'
+    tags: [name:nixon-richard-m, name:rockefeller-nelson, name:romney-george-w, name:johnson-lyndon-b, ok:fields-place]
+  - id: cal.1968-02-28.elections-1968-nixon-2
+    when: Feb. 28
+    date: '1968-02-28'
+    place: milford-nh
+    thread: elections-1968-nixon
+    also: [elections-1968]
+    part_of: cal.1968-02-28.elections-1968-nixon
+    c: Milford, N.H. Buchanan's news that Romney is quitting comes while Nixon speaks to some 300 at the Knights of Columbus hall; in the washroom, with Chapin, Nixon decides to answer nothing until he has heard Romney. He signs five autographs for a boy, gives two more talks, and during Romney's televised conference does not watch, too involved to judge, but has Buchanan, Price, Woods and Sears watch and report. The staff knows George Hinman has been travelling the country, and has reports that he tells Republicans Romney could not be nominated or elected even by winning every primary, but Rockefeller could.
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 249–51. Names: Buchanan, Nixon, Chapin, Price, Woods, Sears, Romney, Hinman, Rockefeller.'
+    tags: [name:buchanan-patrick-j, name:nixon-richard-m, name:chapin-dwight-l, name:price-raymond-k-jr, name:woods-rose-mary, name:sears-john-p, name:romney-george-w, name:hinman-george-l, name:rockefeller-nelson]
   - id: cal.1968-02-29.civil-disorders
     when: Feb. 29
     date: '1968-02-29'
@@ -8148,11 +8337,12 @@ entries:
     place: new-hampshire
     thread: elections-1968-republican-nomination
     c: Romney trudges New Hampshire, polls five-to-one against; his billboards read "Romney fights moral decay!" At a duckpin alley he rolls thirty-four balls to knock down the last pin, his staff anguished.{1}
-    n: '[[w.buchanan-greatest-comeback]], 211–12. Witcover, *The Year the Dream Died*, quoted by Buchanan (212): a metaphor for a man who never knew when he was licked. Check: the days. Names: Romney.'
+    n: '[[w.buchanan-greatest-comeback]], 211–12; [[w.witcover-resurrection-of-richard-nixon]], 229 (the duckpins). Witcover, *The Year the Dream Died*, quoted by Buchanan (212): a metaphor for a man who never knew when he was licked. Check: the days. Names: Romney.'
     src:
       c: 3a5b8073
       rows:
         - 'w.buchanan-greatest-comeback 211–12: 1'
+        - 'w.witcover-resurrection-of-richard-nixon 229: ?'
     tags: [name:romney-george-w]
   - id: cal.1968-02.press-and-broadcasting-7
     when: Feb.
@@ -8195,3 +8385,138 @@ entries:
     c: 'De Gaulle to Giscard d''Estaing, chairman of the Assembly''s finance committee, on his planned mission with committee members to the United States and Canada: it will find interesting things; Giscard knows the government''s policy there, and may be asked for impressions on return.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Feb. 29, 1968, to Giscard d''Estaing, and 1968 n.15. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: Giscard d''Estaing. Check: the place.'
     tags: [name:giscard-destaing-valery]
+  - id: cal.1968-02.press-and-broadcasting-8
+    when: Feb.
+    date: 1968-02
+    thread: press-and-broadcasting
+    also: [elections-1968-nixon]
+    c: 'Nixon''s standing with national political writers has never been higher: not a favorite, but little wish to "get" him, whether or not the press has "learned a lesson" from 1960 and 1962, and he does his best to be cordial.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 236. Names: Nixon.'
+    tags: [name:nixon-richard-m]
+  - id: cal.1968-02.elections-1968-nixon-7
+    when: Feb.
+    date: 1968-02
+    at: after 1968-02-03
+    place:
+      - wisconsin
+      - oklahoma
+      - colorado
+      - indiana
+    thread: elections-1968-nixon
+    also: [elections-1968]
+    c: 'After three days in New Hampshire, Nixon goes within the week to Wisconsin, Oklahoma, Colorado and Indiana to spark the organizations. Wisconsin, not New Hampshire, is held the key: a loss there after a loss in New Hampshire the point of no return; with New Hampshire won he would finish Romney and nip Reagan.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 241. Names: Nixon, Romney, Reagan.'
+    tags: [name:nixon-richard-m, name:romney-george-w, name:reagan-ronald]
+  - id: cal.1968-02.elections-1968-5
+    when: Feb.
+    date: 1968-02
+    place: wisconsin
+    thread: elections-1968
+    c: 'Wisconsin, the first of the three primaries listing all likely prospects unless they file an affidavit of non-candidacy: Reagan on the ballot; though he will not campaign, a Reagan committee buys television time for a documentary about him.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 241. Names: Reagan.'
+    tags: [name:reagan-ronald]
+  - id: cal.1968-02.japan-and-korea-pueblo
+    when: Feb., early
+    date: 1968-02
+    at: before 1968-02-01
+    place: green-bay
+    thread: japan-and-korea-pueblo
+    also: [elections-1968]
+    c: 'Green Bay, Wis. Asked whether, had the *Pueblo* violated North Korea''s waters, it would be proper to apologize for the 83 crewmen, Nixon: the United States "could consider" it, "a small price to pay." Reminded of the U-2, which in 1960 he faulted Kennedy for suggesting apology over: it broke no air-space law then, while the ship in territorial waters would break international law; and the North Koreans had days of notice.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 241–42. U-2 flights before May 1960 were known to the Russians, who kept quiet (242). Check: the day; Witcover, 242, holds the point of no advance Soviet knowledge false. Names: Nixon, Kennedy.'
+    tags: [name:nixon-richard-m, name:kennedy-john-f]
+  - id: cal.1968-02.press-and-broadcasting-9
+    when: Feb.
+    date: 1968-02
+    thread: press-and-broadcasting
+    also: [elections-1968-nixon]
+    follows:
+      - cal.1968-02.japan-and-korea-pueblo
+    c: 'Buchanan, doubling as press secretary, persuades reporters they have no story in the *Pueblo* remark, and largely succeeds: two or three write of it; asked to clarify, Nixon brushes them off, the territorial question still under State Department review. The gaffe dies for want of pursuit.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 242–43. Names: Buchanan, Nixon.'
+    tags: [name:buchanan-patrick-j, name:nixon-richard-m]
+  - id: cal.1968-02.press-and-broadcasting-10
+    when: Feb.
+    date: 1968-02
+    thread: press-and-broadcasting
+    also: [elections-1968-nixon]
+    c: 'Robert B. Semple Jr., *New York Times*, after Nixon''s first nine-day swing: the campaign like "a great ocean liner," stately, dignified, slow, behind it "a series of cold political calculations."'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 243. Names: Semple, Nixon.'
+    tags: [name:robert-b-semple-jr, name:nixon-richard-m]
+  - id: cal.1968-02.elections-1968-nixon-8
+    when: Feb.
+    date: 1968-02
+    place: new-hampshire
+    thread: elections-1968-nixon
+    c: 'A story goes around New Hampshire that the Nixon strategists worry their efficiency looks cold; one professes to be pleased when a minor mix-up shows they are human. Staffers scoff at talk of a "new, new Nixon": he is the same; only reporters and the public now see him rightly.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 243. Names: Nixon.'
+    tags: [name:nixon-richard-m]
+  - id: cal.1968-02.elections-1968-nixon-9
+    when: Feb., early
+    date: 1968-02
+    at: before 1968-02-01
+    place: green-bay
+    thread: elections-1968-nixon
+    also: [press-and-broadcasting, elections-1968]
+    c: 'Green Bay, a television interview. On a "new Nixon," Nixon: no conscious change; "if it takes basically putting on an act in order to be a successful candidate for President, I''m not the man." Why youth should back him: "I happen to think I bring a certain competence. . . . That, of course, is a self-serving statement that candidates have to make, rather shamelessly."{1} Of 1962: "I feel as time goes on in 1968 I''ll have a better press. Perhaps I''ve learned something. . . . Perhaps in this respect there is a new Nixon."{2}'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 243–44. Names: Nixon.'
+    src:
+      c: a42c983f
+      rows:
+        - 'w.witcover-resurrection-of-richard-nixon 243–44: 1, 2'
+    tags: [name:nixon-richard-m]
+  - id: cal.1968-02.press-and-broadcasting-11
+    when: Feb.
+    date: 1968-02
+    place: wisconsin
+    thread: press-and-broadcasting
+    also: [elections-1968-nixon]
+    c: 'Late one night on the Nixon press bus in Wisconsin, the "new, new Nixon" debate drives reporters to write a replacement campaign song, to the tune of "There''ll Be No Changes Made," lasting through the early primaries: "Rocky''s a switcher, but I''m not like that. . . . I''ve got the stuff to lose the race."'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 245. Names: Nixon, Rockefeller.'
+    tags: [name:nixon-richard-m, name:rockefeller-nelson, ok:fields-at]
+  - id: cal.1968-02.elections-1968-12
+    when: Feb., mid
+    date: 1968-02
+    at: before 1968-02-10
+    place: new-hampshire
+    thread: elections-1968
+    also: [vietnam]
+    c: With less than a month to the primary, Romney, frustrated, needles Nixon on Vietnam as a "me-too" candidate, speaking of "the Johnson-Nixon policy on the war"; Nixon does not bite, and dismisses Romney's neutralization plan as something to think about after the war.
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 245. Names: Romney, Nixon, Johnson.'
+    tags: [name:romney-george-w, name:nixon-richard-m, name:johnson-lyndon-b]
+  - id: cal.1968-02.elections-1968-13
+    when: Feb., late
+    date: 1968-02
+    at: before 1968-02-20
+    place: new-hampshire
+    thread: elections-1968
+    c: 'Gloom among those in New Hampshire who know the score: an amateur write-in for Rockefeller goes on despite his efforts to stop it, and Currier''s last survey is disaster, something like Nixon 75 percent, Romney 10, Rockefeller 8 and gaining; Wisconsin too is lost, with $400,000 budgeted there and barely enough to finish New Hampshire.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 246. Names: Rockefeller, Currier, Romney, Nixon.'
+    tags: [name:rockefeller-nelson, name:fred-currier, name:romney-george-w, name:nixon-richard-m]
+  - id: cal.1968-02.elections-1968-nixon-10
+    when: Feb., end
+    date: 1968-02
+    at: before 1968-02-20
+    thread: elections-1968-nixon
+    also: [elections-1968]
+    c: 'Quick checks of the Republican intelligence network show the pullout is no scenario to bring Rockefeller in at once; Nixon reads that Rockefeller holds a weak hand and knows it. One aide later: the pullout "forced Rockefeller to show his cards, and he didn''t have any."'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 251–52. Names: Nixon, Rockefeller.'
+    tags: [name:nixon-richard-m, name:rockefeller-nelson]
+  - id: cal.1968-02.elections-1968-14
+    when: Feb., mid
+    date: 1968-02
+    at: before 1968-02-10
+    place: baltimore
+    thread: elections-1968
+    c: 'Baltimore, in his office, an interview. Agnew, still trying to draft Rockefeller, who hears through Hinman of draft work in Oregon, Maryland, Colorado and Washington without objecting: "He doesn''t say no. I just tell him how many people are interested, and he indicates it''s very flattering." No stop-Nixon cabal: "I like Nixon. If Rockefeller can''t be brought in, he may well be my choice."'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 252–53. Names: Agnew, Rockefeller, Hinman, Nixon.'
+    tags: [name:agnew-spiro-t, name:rockefeller-nelson, name:hinman-george-l, name:nixon-richard-m]
+  - id: cal.1968-02.press-and-broadcasting-12
+    when: Feb.–Mar.
+    date: 1968-02
+    place: new-hampshire
+    thread: press-and-broadcasting
+    also: [elections-1968]
+    c: With the Republican drama gone after Romney's withdrawal, the press army in New Hampshire turns to McCarthy, whose lonely, low-key campaign against an absent Johnson had played second fiddle, and finds more action than few had expected.
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 254. Names: McCarthy, Johnson, Romney.'
+    tags: [name:mccarthy-eugene-j, name:johnson-lyndon-b, name:romney-george-w]

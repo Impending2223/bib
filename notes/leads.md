@@ -4784,3 +4784,12 @@ Days and names to fix:
 ### Dates and facts to settle
 - Le Brun: the editor's note has him leave the Economic and Social Council in January 1966, but the letter of May 29, 1969, heads him a member; a list of the Council's members (cal.1966-01.france).
 - The day the *Mémorial des compagnons de la Libération* appeared; the book (cal.1961-06-18.france).
+
+## Witcover, pp. 171–254
+
+(*The Resurrection of Richard Nixon*; patch `2026-12-23-b18-witcover-res-2b-sonnet`, merged Dec. 24, 2026.)
+
+- Nixon to Witcover, day unknown: a favorable remark about the opposition is "a device, of course, to show I'm fair-minded" (211). Would be a unit of 1966-67 if dated; Witcover's articles.
+- Nixon's claim, day unknown, that reporters' attitude toward him changed after 1962, "a guilt complex" (190). Place it from an interview that dates it.
+- Dates to settle, marked "Check:" in the entries: the month of Keene (229), of Romney's theme song (214), of the Currier readings (230), and of the Rockefeller reckoning after New Hampshire (252).
+- cal.1968-01.civil-rights-organizations: Witcover prints "Stokely Primary" (231); the Washington and Lee session's date and words in the local or national press of Jan. 1968.

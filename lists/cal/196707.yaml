@@ -6680,12 +6680,13 @@ entries:
     place: bohemian-grove
     thread: elections-1968
     also: [republican-party]
-    c: 'The Bohemian Grove. Nixon with Reagan and George Murphy, by Nixon''s account: Nixon''s tentative plan to enter the primaries, to run against Johnson only, not other Republicans. Reagan: a favorite son, if he must, for California''s unity; not a candidate in the primaries.'
-    n: '[[w.nixon-rn]], 285–86. Names: Nixon, Reagan, Murphy, Johnson. Check: the day.'
+    c: 'The Bohemian Grove. Nixon with Reagan and George Murphy, by Nixon''s account: Nixon''s tentative plan to enter the primaries, to run against Johnson only, not other Republicans. Reagan: a favorite son, if he must, for California''s unity; not a candidate in the primaries.{1} Nixon pledges he will not challenge Reagan in California.{2}'
+    n: '[[w.nixon-rn]], 285–86; [[w.witcover-resurrection-of-richard-nixon]], 216 (the favorite son). Names: Nixon, Reagan, Murphy, Johnson. Check: the day.'
     src:
-      c: 866d3024
+      c: a00195db
       rows:
-        - 'w.nixon-rn 285–86: all'
+        - 'w.nixon-rn 285–86: 1'
+        - 'w.witcover-resurrection-of-richard-nixon 216: 2'
     tags: [name:nixon-richard-m, name:reagan-ronald, name:murphy-george, name:johnson-lyndon-b, a:place:bohemian-grove, a:place:california]
   - id: cal.1967-07.democratic-party
     when: July, end
@@ -7961,8 +7962,13 @@ entries:
     at: after 1967-07-20
     thread: elections-1968-nixon
     also: [press-and-broadcasting, conservative-movement]
-    c: 'Novak''s column, "Let Ronnie Have the Kooks": McWhorter, Parkinson and Walker disavow Leibell of Queens, a Goldwater delegate in 1964 filed as a Nixon delegate; Nixon not to poach in favorite-son States; a "Parkinson-Walker strategy" cedes "doctrinaire conservatives to Reagan," in one insider''s words "Let Ronnie have the kooks"; Buchanan''s opening to the Right jettisoned, the Rockefeller regulars courted through McWhorter.'
-    n: '[[w.buchanan-greatest-comeback]], 122. Names: Novak, McWhorter, Parkinson, Walker, Leibell, Nixon, Reagan, Buchanan.'
+    c: 'Novak''s column, "Let Ronnie Have the Kooks": McWhorter, Parkinson and Walker disavow Leibell of Queens, a Goldwater delegate in 1964 filed as a Nixon delegate; Nixon not to poach in favorite-son States; a "Parkinson-Walker strategy" cedes "doctrinaire conservatives to Reagan," in one insider''s words "Let Ronnie have the kooks"; Buchanan''s opening to the Right jettisoned, the Rockefeller regulars courted through McWhorter.{1} Leibell, a Long Island lawyer who bucked Rockefeller in 1964, had announced he would run as a Nixon delegate; Nixon later disavows him, but the Romney camp finds it all suspicious.{2}'
+    n: '[[w.buchanan-greatest-comeback]], 122; [[w.witcover-resurrection-of-richard-nixon]], 205–06 (Leibell). Names: Novak, McWhorter, Parkinson, Walker, Leibell, Nixon, Reagan, Buchanan.'
+    src:
+      c: a267f055
+      rows:
+        - 'w.buchanan-greatest-comeback 122: 1'
+        - 'w.witcover-resurrection-of-richard-nixon 205–06: 2'
     gloss:
       title: Commentary
       text:
@@ -8036,3 +8042,23 @@ entries:
     c: Tom Johnson, the assistant press secretary, begins notes of Tuesday lunches, about 45 of them to December 1968; George Christian and Jim Jones take notes at six others; Rostow's files record some decisions. Those attending come to include the press secretary from 1966 and, from 1967, the CIA director, the chairman of the Joint Chiefs and the notetaker.
     n: '[FRUS 1964–68, XXXIII, doc. 142](https://history.state.gov/historicaldocuments/frus1964-68v33/d142). Made public: FRUS 1964–68, XXXIII (2004). To check: Tom Johnson''s Notes of Meetings, July 1967–December 1968 (cited by FRUS 1964–68, XXXIII, doc. 142); Meeting Notes File (Christian and Jones, luncheon notes) (cited by FRUS 1964–68, XXXIII, doc. 142); Rostow Files, Meetings with the President (cited by FRUS 1964–68, XXXIII, doc. 142). Names: Tom Johnson, Christian, Jim Jones, Rostow.'
     tags: [name:johnson-tom, name:christian-george, name:jones-james-r, name:rostow-walt-w]
+  - id: cal.1967-07.elections-1968-nixon-4
+    when: July, late
+    date: 1967-07
+    at: before 1967-07-21
+    place: wisconsin
+    thread: elections-1968-nixon
+    follows:
+      - cal.1967.elections-1968-nixon-26
+    c: Wisconsin's Nixon organization unveiled, staffed by 42 experienced campaigners, chairmen planned in all 72 counties, the ten districts and 15 or 20 cities, advertising on foreign-policy experience by McDonald-Davis-Schmidt of Milwaukee. Mitchell has tied up the key Republicans; in the months after he sets up like operations in most other States with local establishments.
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 209–10. Names: Mitchell, Nixon.'
+    tags: [name:mitchell-john-n, name:nixon-richard-m]
+  - id: cal.1967-07.elections-1968-nixon-5
+    when: July, late
+    date: 1967-07
+    at: before 1967-07-21
+    thread: elections-1968-nixon
+    also: [elections-1968, press-and-broadcasting]
+    c: 'Dropping coyness, Nixon gives individual interviews to leading papers'' reporters; to Weaver: "winnability" is his chief problem; "I have to win every primary," while Rockefeller, Percy and Reagan can sit back; if not shown strongest he will get out rather than hold on for a deadlock: "I''m not going to the convention as a second- or third-string candidate to sit on a clump of delegates and try my hand at brokering."'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 210. Names: Nixon, Weaver, Rockefeller, Percy, Reagan.'
+    tags: [name:nixon-richard-m, name:warren-weaver-jr, name:rockefeller-nelson, name:percy-charles-h, name:reagan-ronald]

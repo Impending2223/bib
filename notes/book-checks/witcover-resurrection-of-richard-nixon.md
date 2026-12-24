@@ -81,6 +81,55 @@ Days and names to fix:
 - The Nixon-Goldwater-Eisenhower meeting in New York after the governors' resolution, Dec. 1964 (p. 107).
 - The aide and date of "he hardly knew the fellow" on Bobby Baker (p. 167): `cal.1964.press-and-broadcasting-2`.
 
+## Pp. 171–254
+
+Chapters 8 to 10, November 1966 to February 1968. Read by one reader of batch 18 (b18-witcover-res-2b, Sonnet, Dec. 23, 2026), who reread the pages against the patch; merged Dec. 24, 2026.
+
+### The copy and its offset
+
+The owner's Drive scan (Drive id 1Ke3jfY1V0SsKTcOLgWH65h1-fQUK1r18), a scan with an OCR text layer. Printed page = PDF page less 4 (checked on the images of PDF 176, 206 and 254: printed 172, 202, 250).
+
+### Pages read
+
+Printed pp. 171-254, all, with the footnotes (pp. 184, 195, 204, 211, 215, 216, 238, 240, 242). No endnotes. Figures are from the text layer.
+
+### Cites held up (C29)
+
+No earlier calendar cite of the card carried a pinpoint in these pages. Entries already in that the pages support carry a pinpoint by the patch's cite ops. Entries whose notes still say "To check:" with this card (no patch op strikes the words):
+
+- cal.1967-09-04.elections-1968 (213), cal.1967-10.elections-1968 (217), cal.1968-02-01.elections-1968 (232-35), cal.1968-02-28.elections-1968 (246-49): the pages support; cited by the patch.
+- cal.1966-11-04.elections-1966: pp. 173-74 give only Nixon's talk of Nov. 10 on Johnson's attack, told under cal.1966-11-10.elections-1966-2; the Nov. 4 conference is not told on these pages.
+- cal.1966-11-08.elections-1966: pp. 173 and 177 give the forty-seven seats and Nixon's mood that night; no returns.
+- cal.1967-01-07.elections-1968: nothing on pp. 171-254.
+
+Where Witcover differs, the entry has a "Check:": cal.1966-11-23.elections-1968 (Witcover, 177, has Flanigan and Stans in early December, and the Thanksgiving in Florida against New York the day before); cal.1968-01-31.elections-1968-nixon (233, the flight on the night of Feb. 1).
+
+At the merge: the cites of the card in one note are joined; cal.1967-09.opinion takes a Check for Witcover's drop of 16 points in the Harris Survey (214); the Reader's Digest article's argument goes to cal.1967.elections-1968-nixon-2, the article, not -9, its writing; LaRue's advice on the South to cal.1966-06.elections-1968-nixon-8 and the Romania visit to cal.1967-03.china, both already in; the long lines are split.
+
+### Passed over (C31)
+
+The list was made page by page while entering, then each page was printed again beside the lines citing it. Units that the source dates outside the span:
+
+| Page | Date | Unit | Ground |
+|---|---|---|---|
+| 193 | Clay died 1852, Bryan 1925 | the lives Nixon thought of for a book on losers who came back, outside the span | outside the span |
+| 198 | 1824-1888 | Adams, Hayes and Harrison, elections outside the span | outside the span |
+
+The author's own judgments of 1970 (pp. 172, 180, 190-91, 196, 203-4, 212-13, 227-28, 244-45, 254) give no act or date of their own.
+
+### Witnesses (C30)
+
+Edges added to the card's by-work file for pp. 173-238. Five new witnesses, none read: Nixon's talk with Witcover of Nov. 10, 1966; later accounts of Stans, Ellsworth and LaRue; Buchanan's letter on the Six-Day War (204 n.).
+
+Rows added to `sources/people.yaml` by the reader: floyd-g-kitchen, lenore-romney, david-j-sterling, nancy-evans, david-goldberg, bill-johnson, max-fisher. walter-devries was joined at the merge to Part III's De Vries, Walter. (robert-l-stark and warren-weaver-jr, on the reader's list, stand once in the register.)
+
+### Leads (C32)
+
+- Nixon to Witcover, day unknown: a favorable remark about the opposition is "a device, of course, to show I'm fair-minded" (211). Would be a unit of 1966-67 if dated; Witcover's articles.
+- Nixon's claim, day unknown, that reporters' attitude toward him changed after 1962, "a guilt complex" (190). Place it from an interview that dates it.
+- Dates to settle, marked "Check:" in the entries: the month of Keene (229), of Romney's theme song (214), of the Currier readings (230), and of the Rockefeller reckoning after New Hampshire (252).
+- cal.1968-01.civil-rights-organizations: Witcover prints "Stokely Primary" (231); the Washington and Lee session's date and words in the local or national press of Jan. 1968.
+
 ## Pp. 255-360
 
 Chapters 11-14, January to August 1968. Read by two readers of batch 18 (b18-witcover-res-3, Sonnet and Haiku, Dec. 22-23, 2026) and merged Dec. 23, 2026.

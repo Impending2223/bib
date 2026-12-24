@@ -39,12 +39,13 @@ entries:
     when: Jan. 1
     date: '1967-01-01'
     thread: elections-1968-nixon
-    c: Nixon's law firm merges with Caldwell, Trimble & Mitchell, municipal bond lawyers. Nixon and John Mitchell; within a few months, by Nixon's account, he turns to Mitchell for counsel on politics.
-    n: '[[w.nixon-rn]], 279. Names: Nixon, Mitchell.'
+    c: Nixon's law firm merges with Caldwell, Trimble & Mitchell, municipal bond lawyers. Nixon and John Mitchell; within a few months, by Nixon's account, he turns to Mitchell for counsel on politics.{1} Mitchell, 54, stern and tough, has no professional political experience but wide exposure to local officials; merger decided in 1966, his name goes on Nixon Mudge, Rose, Guthrie and Alexander; at first a professional and social companion, golf now and then, he emerges second only to the candidate in late spring 1968.{2}
+    n: '[[w.nixon-rn]], 279; [[w.witcover-resurrection-of-richard-nixon]], 178 (the merger, decided 1966; Mitchell). Names: Nixon, Mitchell.'
     src:
-      c: 4d720781
+      c: a54e9b5c
       rows:
-        - 'w.nixon-rn 279: all'
+        - 'w.nixon-rn 279: 1'
+        - 'w.witcover-resurrection-of-richard-nixon 178: 2'
     tags: [name:nixon-richard-m, name:mitchell-john-n]
   - id: cal.1967-01-01.china-leadership
     when: Jan. 1
@@ -4313,6 +4314,18 @@ entries:
     also: [european-community, france, west-germany]
     c: At the Six's meeting at The Hague, Germany and the Netherlands set aside France's proposal to revalue gold.
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Jan. 16–17, 1967.'
+  - id: cal.1967-01-16.elections-1968-wallace
+    when: Jan. 16, night
+    date: '1967-01-16'
+    time: 1967-01-17T03:00Z
+    time_approx: true
+    place: montgomery
+    thread: elections-1968-wallace
+    also: [elections-1968]
+    c: Montgomery, Woodley Country Club, the night of Lurleen Wallace's inauguration. Wallace's backers from Alabama, Louisiana, Missouri and Texas talk tactics, timing and money for a Dixie-based third-party bid; hosts Asa Carter, a Wallace speechwriter, and Jim Clark, former Dallas County sheriff; there Kent Courtney of the Conservative Society of America and Floyd G. Kitchen, chairman of Missouri's new Conservative Party. Wallace is already laying plans.
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 184 n. Names: Lurleen Wallace, Wallace, Carter, Clark, Courtney, Kitchen.'
+    tags: [name:wallace-lurleen-b, name:wallace-george-c, name:carter-asa, name:jim-clark, name:kent-courtney, name:floyd-g-kitchen]
+    time_zone: America/Chicago
   - id: cal.1967-01-17.open-housing
     when: Jan. 17
     date: '1967-01-17'
@@ -11930,8 +11943,13 @@ entries:
     also: [elections-1968-nixon]
     follows:
       - cal.1966.elections-1968-nixon-16
-    c: 'Broder, *Washington Post*, front page, "Nixon Begins Building Up Staff for ''68": Seaton reports about 125 letters and half a dozen calls in reply, "a few were highly antagonistic," most "very favorable."'
-    n: '[[w.buchanan-greatest-comeback]], 102–103. Names: Broder, Seaton, Nixon. Check: the day of the story.'
+    c: 'Broder, *Washington Post*, front page, "Nixon Begins Building Up Staff for ''68": Seaton reports about 125 letters and half a dozen calls in reply, "a few were highly antagonistic," most "very favorable."{1} Seaton predicts Nixon''s nomination and election.{2}'
+    n: '[[w.buchanan-greatest-comeback]], 102–103; [[w.witcover-resurrection-of-richard-nixon]], 183 (the response). Names: Broder, Seaton, Nixon. Check: the day of the story.'
+    src:
+      c: d6379ec7
+      rows:
+        - 'w.buchanan-greatest-comeback 102–103: 1'
+        - 'w.witcover-resurrection-of-richard-nixon 183: 2'
     tags: [name:broder-david-s, name:seaton-fred-a, name:nixon-richard-m]
   - id: cal.1967-01.press-and-broadcasting
     when: Jan.
@@ -11989,7 +12007,7 @@ entries:
     thread: elections-1968
     also: [vietnam-support, press-and-broadcasting]
     c: 'Romney announces he will take no more questions on Vietnam. Asked why: "Sometimes a man knows enough about a situation not to take a premature position." The *New York Post*: the self-imposed quarantine may help him arrest his "foot-in-mouth disease." The *New York Times*: his latest war statements "verbal smog."'
-    n: '[[w.buchanan-greatest-comeback]], 107. Names: Romney. Check: the days.'
+    n: '[[w.buchanan-greatest-comeback]], 107; [[w.witcover-resurrection-of-richard-nixon]], 189 (the refusal). Names: Romney. Check: the days.'
     tags: [name:romney-george-w]
   - id: cal.1967.elections-1968-8
     when: 1967, early
@@ -12042,9 +12060,14 @@ entries:
     place: new-orleans
     thread: elections-1968-nixon
     also: [republican-party]
-    c: LaRue and O'Donnell, at the Republican National Committee's meeting in New Orleans as Nixon's agents, tell Gaylord Parkinson, California's retired chairman and author of the "Eleventh Commandment," that Nixon would like to talk with him about 1968.
-    n: '[[w.buchanan-greatest-comeback]], 109–110. Made public: 2014 ([[w.buchanan-greatest-comeback]], 109–110). Names: LaRue, O''Donnell, Parkinson, Nixon. Check: the days.'
-    tags: [name:larue-frederick-c, name:odonnell-peter, name:gaylord-parkinson, name:nixon-richard-m]
+    c: LaRue and O'Donnell, at the Republican National Committee's meeting in New Orleans as Nixon's agents, tell Gaylord Parkinson, California's retired chairman and author of the "Eleventh Commandment," that Nixon would like to talk with him about 1968.{1} With them are Tower and Tom Evans.{2}
+    n: '[[w.buchanan-greatest-comeback]], 109–110; [[w.witcover-resurrection-of-richard-nixon]], 185 (New Orleans). Made public: 2014 ([[w.buchanan-greatest-comeback]], 109–110). Names: LaRue, O''Donnell, Parkinson, Nixon, Tower, Evans. Check: the days.'
+    src:
+      c: '97364203'
+      rows:
+        - 'w.buchanan-greatest-comeback 109–110: 1'
+        - 'w.witcover-resurrection-of-richard-nixon 185: 2'
+    tags: [name:larue-frederick-c, name:odonnell-peter, name:gaylord-parkinson, name:nixon-richard-m, name:tower-john-g, name:tom-evans]
   - id: cal.1967.elections-1968-nixon-4
     when: 1967, early
     date: '1967'
@@ -12053,9 +12076,14 @@ entries:
     thread: elections-1968-nixon
     follows:
       - cal.1967-01.elections-1968-nixon-3
-    c: Parkinson and his deputy Robert Walker fly to New York and dine with Nixon.
-    n: '[[w.buchanan-greatest-comeback]], 110. Made public: 2014 ([[w.buchanan-greatest-comeback]], 110). Names: Parkinson, Walker, Nixon. Check: the day.'
-    tags: [name:gaylord-parkinson, name:robert-walker, name:nixon-richard-m]
+    c: 'Parkinson and his deputy Robert Walker fly to New York and dine with Nixon.{1} A dinner at the Quo Vadis; O''Donnell and LaRue, on a later flight, see Nixon the next day. Nixon is persuasive: Parkinson to head the first above-the-table Nixon-for-President committee, with no announcement for now.{2}'
+    n: '[[w.buchanan-greatest-comeback]], 110; [[w.witcover-resurrection-of-richard-nixon]], 185 (Quo Vadis). Made public: 2014 ([[w.buchanan-greatest-comeback]], 110). Names: Parkinson, Walker, Nixon, O''Donnell, LaRue. Check: the day.'
+    src:
+      c: d03a223b
+      rows:
+        - 'w.buchanan-greatest-comeback 110: 1'
+        - 'w.witcover-resurrection-of-richard-nixon 185: 2'
+    tags: [name:gaylord-parkinson, name:robert-walker, name:nixon-richard-m, name:odonnell-peter, name:larue-frederick-c]
   - id: cal.1967.press-and-broadcasting-4
     when: 1967, early
     date: '1967'
@@ -12064,8 +12092,13 @@ entries:
     also: [elections-1968-nixon]
     follows:
       - cal.1967.elections-1968-nixon-4
-    c: 'Thirty-six hours later, Broder, *Washington Post* front page: Nixon has offered Parkinson a major post; Parkinson is weighing it and an offer to manage Romney''s campaign. Buchanan, called by Broder, hangs up and asks Nixon what he may say. Parkinson soon joins; Walker interviews Buchanan at a hotel about his duties.'
-    n: '[[w.buchanan-greatest-comeback]], 110. Made public: 2014 ([[w.buchanan-greatest-comeback]], 110). Names: Broder, Parkinson, Nixon, Romney, Buchanan, Walker. Check: the day of the story.'
+    c: 'Thirty-six hours later, Broder, *Washington Post* front page: Nixon has offered Parkinson a major post; Parkinson is weighing it and an offer to manage Romney''s campaign. Buchanan, called by Broder, hangs up and asks Nixon what he may say. Parkinson soon joins; Walker interviews Buchanan at a hotel about his duties.{1} The Romney forces, irked at losing Parkinson and wary of Nixon''s staff-building, leak the word to smoke out the moratorium as a deceit.{2}'
+    n: '[[w.buchanan-greatest-comeback]], 110; [[w.witcover-resurrection-of-richard-nixon]], 185 (the leak). Made public: 2014 ([[w.buchanan-greatest-comeback]], 110). Names: Broder, Parkinson, Nixon, Romney, Buchanan, Walker. Check: the day of the story.'
+    src:
+      c: 59c01324
+      rows:
+        - 'w.buchanan-greatest-comeback 110: 1'
+        - 'w.witcover-resurrection-of-richard-nixon 185: 2'
     gloss:
       title: Commentary
       text:
@@ -12362,9 +12395,14 @@ entries:
     when: '1967'
     date: '1967'
     thread: elections-1968-nixon
-    c: 'With Romney struggling, Nixon schedules four trips abroad in 1967, with one aide and no traveling press: Europe, Asia (Japan, Vietnam, Thailand, India, Iran), Latin America, then the Middle East and Africa, with Buchanan.'
-    n: '[[w.buchanan-greatest-comeback]], 162. Made public: 2014 ([[w.buchanan-greatest-comeback]], 162). Names: Nixon, Buchanan, Romney.'
-    tags: [name:nixon-richard-m, name:buchanan-patrick-j, name:romney-george-w]
+    c: 'With Romney struggling, Nixon schedules four trips abroad in 1967, with one aide and no traveling press: Europe, Asia (Japan, Vietnam, Thailand, India, Iran), Latin America, then the Middle East and Africa, with Buchanan.{1} In early March he leaves for Europe with Ellsworth alone: "Do we need somebody along to carry the bags?" Nixon asks him; Ellsworth says no and totes them himself.{2}'
+    n: '[[w.buchanan-greatest-comeback]], 162; [[w.witcover-resurrection-of-richard-nixon]], 192 (the European trip with Ellsworth). Made public: 2014 ([[w.buchanan-greatest-comeback]], 162). Names: Nixon, Buchanan, Romney, Ellsworth.'
+    src:
+      c: ff698477
+      rows:
+        - 'w.buchanan-greatest-comeback 162: 1'
+        - 'w.witcover-resurrection-of-richard-nixon 192: 2'
+    tags: [name:nixon-richard-m, name:buchanan-patrick-j, name:romney-george-w, name:ellsworth-robert]
   - id: cal.1967.congo
     when: '1967'
     date: '1967'
@@ -12476,3 +12514,215 @@ entries:
     c: 'Atlanta. After Romney lectures a silent and resentful Rotary Club on civil rights, one Southern politician to another: "This fellow really means it. Dick Nixon comes down South and talks hard on civil rights, but you know he has to say what he does, for the Northern press."'
     n: '[[w.witcover-resurrection-of-richard-nixon]], 129–30. Names: Romney, Nixon. Check: the day.'
     tags: [name:romney-george-w, name:nixon-richard-m, city:atlanta]
+  - id: cal.1967-01.republican-party
+    when: Jan., late
+    date: 1967-01
+    at: before 1967-01-21
+    place: new-orleans
+    thread: republican-party
+    also: [elections-1968]
+    c: 'New Orleans, the Republican National Committee, its first meeting in the Deep South: Bliss and others mark a two-party system come to Dixie. Every prospective candidate''s agents are there; Romney''s, John Martin, Van Dusen and Travis Cross, hold a hospitality suite, spread the latest favorable polls and tell chosen political writers of the governor''s coming western trip.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 182. Names: Bliss, Martin, Van Dusen, Cross, Romney.'
+    tags: [name:bliss-ray-c, name:martin-john-b, name:van-dusen-richard-c, name:travis-cross, name:romney-george-w]
+  - id: cal.1967-01.elections-1968
+    when: Jan., late
+    date: 1967-01
+    at: before 1967-01-21
+    place: albany
+    thread: elections-1968
+    c: 'Albany, at a press conference, Rockefeller on Seaton''s letter: "I don''t think he would get much of a response"; anybody is entitled to any chance, the party to decide; Nixon "an able and dedicated Republican who has devoted his life to public service." Of himself: "I am not, will not and under no circumstances will be a candidate again."'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 183. Check: the day. Names: Rockefeller, Seaton, Nixon.'
+    tags: [name:rockefeller-nelson, name:seaton-fred-a, name:nixon-richard-m]
+  - id: cal.1967-01.elections-1968-nixon-7
+    when: Jan.
+    date: 1967-01
+    thread: elections-1968-nixon
+    also: [elections-1968]
+    c: LaRue joins Tower and Peter O'Donnell, the Texas State chairman, to head off Reagan and put the South away early for Nixon; Tower, seeing where the strength lies before Thurmond does, leads a favorite-son strategy that holds Reagan at bay most of the year. At New Orleans he confirms he means to be Texas's favorite son and expects others in Florida, South Carolina, Arkansas, California and Colorado; with Virginia, Georgia, Alabama, Tennessee, Mississippi and Louisiana they make a base for a nomination bid.
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 183–84. Names: LaRue, Tower, O''Donnell, Reagan, Thurmond, Nixon.'
+    gloss:
+      title: Commentary
+      text:
+        - 'LaRue, later, to Witcover: after 1964 Southern Republicans "operated sophisticatedly," not insisting on making Nixon a Southern candidate, slow to seek open commitments and encouraging the favorite sons ([[w.witcover-resurrection-of-richard-nixon]], 184).'
+    tags: [name:larue-frederick-c, name:tower-john-g, name:odonnell-peter, name:reagan-ronald, name:thurmond-strom, name:nixon-richard-m, ok:fields-place]
+  - id: cal.1967-01.elections-1968-6
+    when: Jan., late
+    date: 1967-01
+    at: before 1967-01-21
+    place: michigan
+    thread: elections-1968
+    also: [elections-1968-nixon]
+    c: Michigan. Parkinson, on his way to New Orleans, stops to talk with Romney, who asks him to head his own unofficial campaign; Parkinson says only that he will consider it.
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 185. Names: Parkinson, Romney.'
+    tags: [name:gaylord-parkinson, name:romney-george-w]
+  - id: cal.1967.elections-1968-nixon-22
+    when: '1967'
+    date: '1967'
+    thread: elections-1968-nixon
+    c: Nixon, one intimate says, often has doubts of a 1968 candidacy. Talking with close friends of the burden of 1960 and 1962, he hears a suggestion of a magazine article on the press's responsibility in campaigns, a way to reframe his "last press conference," and laughs it off instead; he weighs, then drops, a book on losers who came back (Clay, Bryan, Robert Taft), since it would recall he lost twice.
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 193. Clay and Bryan died before 1960; Taft in 1953 (not tagged). Names: Nixon, Clay, Bryan, Robert Taft.'
+    tags: [name:nixon-richard-m]
+  - id: cal.1967.elections-1968-nixon-23
+    when: '1967'
+    date: '1967'
+    thread: elections-1968-nixon
+    c: 'Chotiner counsels that the "loser image" can be a political asset if handled deftly to paint Nixon an underdog; by his later account he told him: "Never try to hide something when you can''t hide it. The political comeback of the century—talk about that as an asset."'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 193. Names: Chotiner, Nixon.'
+    tags: [name:chotiner-murray-m, name:nixon-richard-m]
+  - id: cal.1967.elections-1968-wallace
+    when: 1967, early
+    date: '1967'
+    at: before 1967-01
+    place: montgomery
+    thread: elections-1968-wallace
+    c: 'Wallace, grown restless as Lurleen''s consort, moves to turn "Stand Up for Alabama" into "Stand Up for America." Running the government from an office across the corridor, he takes back his old chair after she goes home and holds visitors for hours: a plurality can win, as "Lincoln was a plurality winner"; in a three-man race "the same thing can happen"; "All I have on my side is the people."'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 197–99. Wallace counted eleven Presidents elected without a popular majority, John Quincy Adams, Hayes and Harrison without a plurality (198). Names: Wallace, Lurleen Wallace.'
+    tags: [name:wallace-george-c, name:wallace-lurleen-b]
+  - id: cal.1967.elections-1968-wallace-2
+    when: '1967'
+    date: '1967'
+    place: syracuse
+    thread: elections-1968-wallace
+    c: 'Wallace''s movement goes national: a tour of New York, Pennsylvania, Ohio and Indiana by chartered prop plane. At Syracuse, a huge field house, pickets, boos and walkouts; black demonstrators in white sheets, one led by a rope, chant "Black Power"; Wallace defends Lurleen''s run, denies racism, attacks the press and professors, falters ("Man, this is tough") and at last wins applause for digs at Johnson and hawkish talk on Vietnam; to reporters he is "highly elated" by the reception.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 199–200. Check: the month. Wallace: of taxi drivers, waitresses, steelworkers, "the workin'' folks" fed up with "pointy-headed intellectuals" (199). Names: Wallace, Lurleen Wallace, Johnson.'
+    tags: [name:wallace-george-c, name:wallace-lurleen-b, name:johnson-lyndon-b]
+  - id: cal.1967.elections-1968-wallace-3
+    when: '1967'
+    date: '1967'
+    place:
+      - pittsburgh
+      - cleveland
+      - terre-haute
+    thread: elections-1968-wallace
+    also: [civil-rights-organizations]
+    part_of: cal.1967.elections-1968-wallace-2
+    c: 'The next night in Pittsburgh, civil-rights marchers circling the Penn-Sheraton, Wallace to the "Amen Corner" of Western Pennsylvania rich men: federal open housing is "an attack on property rights"; no racial backlash, only "a backlash against the theoreticians in Washington." The same show at Cleveland and Terre Haute; back to Montgomery sure he can strike chords of discontent North and South, law and order his worry, not civil rights.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 200–01. Names: Wallace.'
+    tags: [name:wallace-george-c]
+  - id: cal.1967-04.elections-1968-nixon-2
+    when: 1967, spring
+    date: '1967'
+    at: before 1967-03-21
+    place:
+      - lahore
+      - nyc
+    thread: elections-1968-nixon
+    also: [vietnam]
+    c: Lahore. Screaming demonstrators take off their shoes and pound the hood of Nixon's car; Nixon plunges on. Back in New York he reports "a monstrous myth abroad, created and believed by Hanoi," that a divided United States can be made to hand it in Washington the victory it cannot win on the battlefield.
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 201. On his Far East trip (Check: the day). Names: Nixon.'
+    tags: [name:nixon-richard-m]
+  - id: cal.1967.elections-1968-nixon-24
+    when: '1967'
+    date: '1967'
+    thread: elections-1968-nixon
+    also: [middle-east-six-day-war]
+    c: 'Buchanan writes Witcover, after an article on Nixon''s two errors on the Six-Day War: Nixon was right that Syria and Egypt lacked the power to wage war and Israel had it and did not want war; the error was in assuming Israel would tolerate Nasser''s new status quo and that peace was still possible; "the prediction was wrong." He cannot account for the forecast of a "long war."'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 204 n. Witcover, "Sometime after" the war; Check: the date. Names: Buchanan, Witcover, Nixon, Nasser.'
+    tags: [name:buchanan-patrick-j, name:witcover-jules, name:nixon-richard-m, name:nasser-gamal-abdel]
+  - id: cal.1967.elections-1968-nixon-25
+    when: '1967'
+    date: '1967'
+    place: new-hampshire
+    thread: elections-1968-nixon
+    also: [elections-1968]
+    c: 'Parkinson in New Hampshire and elsewhere talks youth and "pizzazz" to staid Republicans, and backs go up where loyal Nixon supporters want to organize their own way; insiders: "He was a great one to come up with plans," without execution. Nixon loses patience and suspects Parkinson keeps an oar in with Reagan. Dumping him would hurt the image of inevitability.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 208. A cohort, later: "Parky was a salesman . . . but he came on a little strong for them" (208). Names: Parkinson, Nixon, Reagan.'
+    tags: [name:gaylord-parkinson, name:nixon-richard-m, name:reagan-ronald]
+  - id: cal.1967.elections-1968-nixon-26
+    when: '1967'
+    date: '1967'
+    place: wisconsin
+    thread: elections-1968-nixon
+    also: [elections-1968]
+    c: 'Wisconsin, the second primary state: Mitchell, who in the 1950s drafted the law creating the State''s borrowing agency, joins its head, Jerris Leonard, planning a Senate race, and veterans of Governor Knowles''s two victories to build a tight Nixon group; John MacIver, a Milwaukee lawyer and Mitchell associate, is chairman of the Wisconsin committee.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 209. Names: Mitchell, Leonard, Knowles, MacIver, Nixon.'
+    tags: [name:mitchell-john-n, name:leonard-jerris, name:knowles-warren-p, name:john-maciver, name:nixon-richard-m]
+  - id: cal.1967.press-and-broadcasting-8
+    when: '1967'
+    date: '1967'
+    thread: press-and-broadcasting
+    also: [elections-1968-nixon]
+    c: 'Hess and Broder, *The Republican Establishment* (1967): in making himself accessible Nixon has made himself visible, and what is perceived is "Nixon the Manipulator, the man of technique, not of substance," briefing reporters on each district and then telling them how he will trim his speech to it.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 211. Also: "Nixon would make a superb political reporter" (211). Names: Hess, Broder, Nixon.'
+    tags: [name:hess-stephen, name:broder-david-s, name:nixon-richard-m]
+  - id: cal.1967.elections-1968-nixon-27
+    when: 1967, late
+    date: '1967'
+    at: before 1967-09
+    thread: elections-1968-nixon
+    also: [press-and-broadcasting]
+    c: 'Nixon to Kilpatrick, *National Review*: "They still call me ''Tricky Dick.''" His record on the great issues of twenty years is clear and consistent, on civil rights against Lyndon''s too; few voters study records, and the impression that he is devious he can overcome only "by absolute candor." Kilpatrick: "the old label clings, like an outworn bumper sticker."'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 212. Kilpatrick: Nixon talks of his two defeats "with the detached interest of a baseball fan" (212). Nixon''s antideviousness becomes a standing joke among the press and some staffers, "to be perfectly candid" in nearly every speech and interview (212-13). Names: Nixon, Kilpatrick, Johnson.'
+    tags: [name:nixon-richard-m, name:james-j-kilpatrick, name:johnson-lyndon-b]
+  - id: cal.1967.elections-1968-nixon-28
+    when: 1967, fall
+    date: '1967'
+    at: before 1967-09-23
+    place: new-hampshire
+    thread: elections-1968-nixon
+    also: [elections-1968]
+    c: Nixon's strategists bypass New Hampshire's former governors and factions and pick David Sterling, 28, lawyer, state legislator and weekly columnist, to lead the campaign there full time, mobilizing young Republicans and legislators; the regulars to be committed so Romney must scramble for support, Nixon presented as "the worldly heir apparent."
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 215. New Hampshire: small, always favorable to Nixon, hawkish on the war, old-line Republican (215). Early polls put Nixon far ahead of Romney (216). Names: Sterling, Nixon, Romney.'
+    tags: [name:david-j-sterling, name:nixon-richard-m, name:romney-george-w]
+  - id: cal.1967.elections-1968-nixon-29
+    when: '1967'
+    date: '1967'
+    thread: elections-1968-nixon
+    also: [elections-1968]
+    c: 'Nixon, to Broder, fears Reagan will cloud the primaries and emerge the winner of a brokered convention: "If I came out as the choice of a backroom meeting, people would say, ''The voters didn''t want him but the bosses did.''"'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 216. Check: the date. Names: Nixon, Broder, Reagan.'
+    tags: [name:nixon-richard-m, name:broder-david-s, name:reagan-ronald]
+  - id: cal.1967-10.elections-1968-7
+    when: 1967, fall
+    date: '1967'
+    at: before 1967-09-23
+    place: milwaukee
+    thread: elections-1968
+    c: Reagan, Tom Reed beating the bushes ahead, makes a "sentimental journey" back to Eureka College in Illinois, then on to Columbia, S.C., and Milwaukee, drawing huge crowds and filling Republican cash registers; some on his staff dreaming of the White House are encouraged, though he holds he is only another favorite son and it is so far only fund-raising.
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 216–17. Some Nixon backers are nervous; Nixon keeps to his schedule (217). Check: the date. Names: Reagan, Reed.'
+    tags: [name:reagan-ronald, name:reed-thomas-c]
+  - id: cal.1967.elections-1968-nixon-30
+    when: 1967, fall
+    date: '1967'
+    at: before 1967-09-23
+    place: oregon
+    thread: elections-1968-nixon
+    also: [elections-1968]
+    c: 'In a television interview in Oregon Nixon lets slip that his daughter Julie and David Eisenhower, the General''s grandson, are engaged. A cynic in the press corps: "The next move is for Tricia to bag George Gallup''s grandson."'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 222. Check: the date. Names: Nixon, Julie Nixon, David Eisenhower, Tricia Nixon, Eisenhower, Gallup.'
+    tags: [name:nixon-richard-m, name:eisenhower-julie-nixon, name:eisenhower-david, name:tricia-nixon, name:eisenhower-dwight-d, name:gallup-george-h]
+  - id: cal.1967.elections-1968-nixon-31
+    when: 1967, late
+    date: '1967'
+    at: before 1967-09
+    place: new-hampshire
+    thread: elections-1968-nixon
+    also: [elections-1968]
+    c: 'With the New Hampshire polls showing a lead Romney cannot close alone, Nixon''s strategy: show the flag, ignore Romney, project the Elder Statesman, say as little as possible lest a blooper spoil it, and let the victory sweep away the loser image; the longer Romney stays in, the longer Rockefeller, pledged to him, stays out.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 222–23. Names: Nixon, Romney, Rockefeller.'
+    tags: [name:nixon-richard-m, name:romney-george-w, name:rockefeller-nelson]
+  - id: cal.1967.democratic-party-2
+    when: 1967, spring and summer
+    date: '1967'
+    at: before 1967-09-23
+    thread: democratic-party
+    also: [robert-kennedy, elections-1968]
+    c: 'Robert Kennedy, discussing with Lowenstein a challenge to Johnson, shares the despair about the war but feels he cannot make it: captive of a reputation for ruthlessness and of the fear that his feud with Johnson would make it seem a vendetta. Sympathetic to the search for a candidate, he doubts it will get anywhere; Lowenstein needles him without asking outright.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 226–27. Names: Kennedy, Lowenstein, Johnson.'
+    tags: [name:kennedy-robert-f, name:lowenstein-allard, name:johnson-lyndon-b]
+  - id: cal.1967.elections-1968-nixon-32
+    when: '1967'
+    date: '1967'
+    thread: elections-1968-nixon
+    also: [elections-1968, press-and-broadcasting]
+    c: Months before the announcement Garment recruits Harry Treleaven of J. Walter Thompson, a summer neighbor, and Frank Shakespeare, out of internecine combat at CBS; the three, with later recruits, devise a second campaign track that presents Nixon to the electorate by television, insulated, in his best moments and angles, behind the conventional one, with the press shut out.
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 238. Names: Garment, Treleaven, Shakespeare, Nixon.'
+    tags: [name:garment-leonard, name:harry-treleaven, name:shakespeare-frank-jr, name:nixon-richard-m]
+  - id: cal.1967.elections-1968-nixon-33
+    when: '1967'
+    date: '1967'
+    thread: elections-1968-nixon
+    also: [elections-1968]
+    c: A close associate of Nixon tells Witcover one night that at the next try Nixon will enter New Hampshire but "speak to the country," running as though in a general election against the Democratic President.
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 240–41. Names: Nixon, Witcover.'
+    tags: [name:nixon-richard-m, name:witcover-jules]

@@ -11,7 +11,7 @@ b18-buchanan-1 | `w.buchanan-greatest-comeback` | 1-161 | 12, 20, 28 by place | 
 b18-buchanan-2 | same | 162-288 | | merged Dec. 23 (200 added)
 b18-buchanan-3 | same | 289-end, with the postscript and appendix | | read, to merge
 b18-witcover-res-1 | `w.witcover-resurrection-of-richard-nixon` | 13-82 | 4 | merged Dec. 23 (90 added)
-b18-witcover-res-2 | same | 83-254, in two or three runs | 4 | 83-170 merged Dec. 23 (123 added); 171-254 to merge
+b18-witcover-res-2 | same | 83-254, in two or three runs | 4 | whole book merged (171-254, Dec. 23, 126 added)
 b18-witcover-res-3 | same | 255-360 | 4 | merged Dec. 22 (80 added)
 b18-witcover-res-4 | same | 361-466 | 4 | merged Dec. 23 (144 added)
 b18-ambrose-2 | `w.ambrose-nixon`, vol. 2 | 11-132 (1963-67) | 20 |

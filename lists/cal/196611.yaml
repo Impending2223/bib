@@ -1138,15 +1138,15 @@ entries:
     date: '1966-11-06'
     thread: elections-1966
     also: [elections-1968]
-    c: 'ABC, *Issues and Answers*. Nixon: "I am going to take a holiday from politics for at least six months with no political speeches scheduled whatever."{1} He asks again the questions of the Appraisal and charges Johnson with "cheap political demagoguery."{2}'
-    n: '[[w.nixon-rn]], 278; [[w.buchanan-greatest-comeback]], 92, 93 (the holiday); [[w.witcover-resurrection-of-richard-nixon]], 168. Names: Nixon. Check: the day; Nixon gives two days before the election.'
+    c: 'ABC, *Issues and Answers*. Nixon: "I am going to take a holiday from politics for at least six months with no political speeches scheduled whatever."{1} He asks again the questions of the Appraisal and charges Johnson with "cheap political demagoguery."{2} Bill Lawrence of ABC has asked when, having toured 35 States and seventy districts, he will start running for President himself. The reply, carefully preplanned, surprises intimates and stirs mild debate among his strategists, who fear Romney, a smashing winner in Michigan, will be off and running with the liberal-moderates.{3}'
+    n: '[[w.nixon-rn]], 278; [[w.buchanan-greatest-comeback]], 92, 93 (the holiday); [[w.witcover-resurrection-of-richard-nixon]], 168, 171 (Lawrence''s question; the holiday). Names: Nixon, Lawrence. Check: the day; Nixon gives two days before the election.'
     src:
-      c: 009b7dcb
+      c: ba80a794
       rows:
         - 'w.nixon-rn 278: 1'
         - 'w.buchanan-greatest-comeback 92, 93: 2'
-        - 'w.witcover-resurrection-of-richard-nixon 168: 1, 2'
-    tags: [name:nixon-richard-m]
+        - 'w.witcover-resurrection-of-richard-nixon 168, 171: 1, 2, 3'
+    tags: [name:nixon-richard-m, name:william-h-lawrence]
   - id: cal.1966-11-06.vietnam
     when: Nov. 6
     date: '1966-11-06'
@@ -1225,7 +1225,7 @@ entries:
     follows:
       - cal.1966-11-06.elections-1966-2
     c: 'Asked by Buchanan whether to cede the field to Romney for six months, Nixon: "Let ''em chew on him for a little while." He means to back away, lest the press and public tire of him and look for a fresh face, and to take no part as a candidate until the last filing date for the New Hampshire primary.'
-    n: '[[w.buchanan-greatest-comeback]], 93–94, 101, 104 (the moratorium). Made public: 2014 ([[w.buchanan-greatest-comeback]], 93–94). Names: Nixon, Buchanan, Romney.'
+    n: '[[w.buchanan-greatest-comeback]], 93–94, 101, 104 (the moratorium); [[w.witcover-resurrection-of-richard-nixon]], 171–72. Made public: 2014 ([[w.buchanan-greatest-comeback]], 93–94). Names: Nixon, Buchanan, Romney.'
     gloss:
       title: Commentary
       text:
@@ -1777,8 +1777,13 @@ entries:
     place: michigan
     thread: governors
     also: [elections-1966]
-    c: Michigan. Romney (R) a third term, the first of four years, over Zolton Ferency (D), chairman of the State party, 1,490,430 to 963,383, 60.5 percent. Griffin holds his appointed Senate seat over Williams.
-    n: 'Votes: [Wikipedia, "1966 Michigan gubernatorial election"](https://en.wikipedia.org/wiki/1966_Michigan_gubernatorial_election), from the [*Michigan Manual 1967–1968*, pp. 450–451](https://babel.hathitrust.org/cgi/pt?id=mdp.39015071179264&view=1up&seq=528) (Check: not read here). To check: [[w.mollenhoff-george-romney]]; [[w.harris-romneys-way]]. See [[cal.1964-11-03.governors-mi]]; [[cal.1966-08-02.elections-1966]]; [[cal.1966-11-08.elections-1966]]. Names: Romney, Ferency, Griffin, Williams.'
+    c: Michigan.{1} Romney (R) a third term, the first of four years, over Zolton Ferency (D), chairman of the State party, 1,490,430 to 963,383, 60.5 percent. Griffin holds his appointed Senate seat over Williams.{2} A third straight term, by his largest margin, pulling in Griffin, twelve House candidates and many for the legislature; Romney, proud of the record, is confident it will dispel doubts about him.{3}
+    n: 'Votes: [Wikipedia, "1966 Michigan gubernatorial election"](https://en.wikipedia.org/wiki/1966_Michigan_gubernatorial_election), from the [*Michigan Manual 1967–1968*, pp. 450–451](https://babel.hathitrust.org/cgi/pt?id=mdp.39015071179264&view=1up&seq=528) (Check: not read here). [[w.witcover-resurrection-of-richard-nixon]], 179 (his coattails). To check: [[w.mollenhoff-george-romney]]; [[w.harris-romneys-way]]. See [[cal.1964-11-03.governors-mi]]; [[cal.1966-08-02.elections-1966]]; [[cal.1966-11-08.elections-1966]]. Names: Romney, Ferency, Griffin, Williams.'
+    src:
+      c: ab778da9
+      rows:
+        - 'https://en.wikipedia.org/wiki/1966_Michigan_gubernatorial_election: 1'
+        - 'w.witcover-resurrection-of-richard-nixon 179: 3'
     tags: [state:mi, name:romney-george-w, name:ferency-zolton, name:griffin-robert-p, name:williams-g-mennen, a:place:michigan]
     time_range:
       - 1966-11-09T02:00Z
@@ -2717,6 +2722,16 @@ entries:
     c: 'New York. Nixon, Buchanan and Sears telephone each winner as the news flashes: Rockefeller, Romney, Reagan, Percy and Brooke among them; Nixon calls Cronkite, on the air, who congratulates him on his foresight. Leaving the Drake: "This is too great a night to go home"; to Davies, "We won! We won!"'
     n: '[[w.witcover-resurrection-of-richard-nixon]], 169–70. See [[cal.1966-11-08.elections-1966-4]]. Names: Nixon, Buchanan, Sears, Rockefeller, Romney, Reagan, Percy, Brooke, Cronkite, Davies.'
     tags: [name:nixon-richard-m, name:buchanan-patrick-j, name:sears-john-p, name:rockefeller-nelson, name:romney-george-w, name:reagan-ronald, name:percy-charles-h, name:brooke-edward-w, name:cronkite-walter, name:john-davies]
+  - id: cal.1966-11-08.elections-1968-nixon
+    when: Nov. 8
+    date: '1966-11-08'
+    place: new-york-city
+    thread: elections-1968-nixon
+    also: [elections-1968]
+    part_of: cal.1966-11-08.elections-1966-4
+    c: By Davies's later account Nixon, keeping his own counsel, says nothing of 1968, though those around him begin to hope; Stans remembers saying "Let's go for '68" and Nixon laughing it off, his mood very gay; Whitaker has no doubt that Nixon wants another run; Buchanan, his leave from the paper nearly up, is not told to go back.
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 177. Names: Davies, Nixon, Stans, Whitaker, Buchanan.'
+    tags: [name:john-davies, name:nixon-richard-m, name:stans-maurice-h, name:whitaker-john-c, name:buchanan-patrick-j]
   - id: cal.1966-11-09.republican-party
     when: Nov. 9
     date: '1966-11-09'
@@ -3219,6 +3234,25 @@ entries:
     c: 'De Gaulle to Pompidou: Papon, prefect of police for several years, was always equal to the most diverse and often hardest circumstances; on leaving, he should get a post serving the state, best a diplomatic mission; a proposal asked for, agreed with the Foreign Minister.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Nov. 10, 1966, to Pompidou. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: de Gaulle, Pompidou, Papon.'
     tags: [name:de-gaulle-charles, name:pompidou-georges-j-r, name:maurice-papon]
+  - id: cal.1966-11-10.elections-1966-2
+    when: Nov. 10
+    date: '1966-11-10'
+    place: nyc
+    thread: elections-1966
+    also: [elections-1968]
+    c: 'Nixon, driving to Kennedy Airport for Florida, his wife and Woods ahead, to Witcover: 47 new House seats against the public 40; Johnson''s attack on his Asia credentials swung the last days, a tired man snapping and building up a spokesman for the other side ("never strike a king unless you kill him"); Vietnam the one issue to leave alone; troops'' welcome abroad makes a President sure he is right; Johnson, unlike Eisenhower, tied himself to "my Congress"; had he campaigned he would have lost every major State.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 173–75. Nixon: Republicans lost 19 House seats in 1954 and 47 in 1958 without Eisenhower losing (174). See [[cal.1966.press-and-broadcasting-6]]. Names: Nixon, Johnson, Woods, Witcover, Eisenhower.'
+    tags: [name:nixon-richard-m, name:johnson-lyndon-b, name:woods-rose-mary, name:witcover-jules, name:eisenhower-dwight-d]
+  - id: cal.1966-11-10.elections-1968-nixon
+    when: Nov. 10
+    date: '1966-11-10'
+    place: nyc
+    thread: elections-1968-nixon
+    also: [elections-1968]
+    part_of: cal.1966-11-10.elections-1966-2
+    c: 'On the same drive Nixon: he went into close districts at risk, losing no Northern seat, and into about ten he did not expect to win; predictions lean optimistic, to draw money; he campaigned to elect, not to lock up the nomination; the party''s chances are 25 percent better than in 1960 (25 governors against 14); he had to back Romney and Rockefeller. At the airport he is greeted as if elected President; John Glenn slips out unnoticed.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 175–76. Nixon: about eighteen State legislatures; in 1960 Kennedy had the stronger party base (176). Names: Nixon, Romney, Rockefeller, Glenn.'
+    tags: [name:nixon-richard-m, name:romney-george-w, name:rockefeller-nelson, name:glenn-john-h-jr]
   - id: cal.1966-11-11.vietnam
     when: Nov. 11
     date: '1966-11-11'
@@ -5392,12 +5426,13 @@ entries:
     date: '1966-11-23'
     place: nyc
     thread: elections-1968
-    c: 'New York, the day before Thanksgiving, by Nixon''s account. Flanigan and Stans to Nixon: time to move; a Nixon for President club, to organize and raise money. Nixon to neither approve nor disapprove in public; their analysis his.'
-    n: '[[w.nixon-rn]], 278–79. Names: Flanigan, Stans, Nixon.'
+    c: 'New York, the day before Thanksgiving, by Nixon''s account. Flanigan and Stans to Nixon: time to move; a Nixon for President club, to organize and raise money. Nixon to neither approve nor disapprove in public; their analysis his.{1} Stans: theirs was the first such committee; Nixon, who had declared his moratorium, said it was something he wanted to give much thought, and they went ahead.{2}'
+    n: '[[w.nixon-rn]], 278–79; [[w.witcover-resurrection-of-richard-nixon]], 177 (the club; Nixon neither approves nor disapproves). Check: Witcover, 177, dates Flanigan and Stans''s approach in early December, after the Thanksgiving holidays. Names: Flanigan, Stans, Nixon.'
     src:
-      c: 8f40d10c
+      c: 29bd9779
       rows:
-        - 'w.nixon-rn 278–79: all'
+        - 'w.nixon-rn 278–79: 1'
+        - 'w.witcover-resurrection-of-richard-nixon 177: 2'
     tags: [name:flanigan-peter-m, name:stans-maurice-h, name:nixon-richard-m, a:place:new-york-city]
   - id: cal.1966-11-23.transportation
     when: Nov. 23
@@ -5525,6 +5560,14 @@ entries:
     c: 'Zhou Enlai at the discussion and revision of the draft Provisions on the Cultural Revolution in Mining and Industrial Enterprises. Liu Lanbo, Lü Zhengcao and Lü Dong express anger at Chen Boda''s and the Cultural Revolution Group''s efforts to throw industry and transport into disorder. Zhou: "if we do not go to hell, who will? if we do not enter the tigers lair, who will?" All are to give up personal interest for the Party and state, in the spirit of going into the tigers lair for its cub, and to resolve to enter "hell".'
     n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 92 (Nov. 24, 1966, the item after); [[w.jian-zhou-enlai]], 557 (Zhou on the "tide of rebellions": "As we cannot stop it, we may try to channel it"; a "punishment ... created by our own behavior in the past. If we do not bear responsibility for it, who will? If we do not go into hell, who will?"); [[w.teiwes-tragedy-of-lin-biao]], 69 (Zhou, two days after Mao''s decision: one cannot avoid the inferno, there is no escape, one can only ride it out and not be swept away). Made public: 2020. The order: after [[cal.1966-11-24.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 92, its order on the page). To check: Zhou speech at the conference on political work in industry and transportation of the whole country, November 24, 1966, in [[w.song-yongyi-zhongguo-wenhua-dageming-wenku]] (cited by [[w.jian-zhou-enlai]], 557 n.61a); [[w.zhou-enlai-nianpu-1949]], III, 99 (cited by [[w.jian-zhou-enlai]], 557 n.61b); [[w.nianyi-da-dongluande-niandai]], 137–143 (cited by [[w.teiwes-tragedy-of-lin-biao]], 69 n.26a); [[w.shinian-houde-pingshuo]], 52–56 (cited by [[w.teiwes-tragedy-of-lin-biao]], 69 n.26b); [[w.li-ping-wenhua-dageming-zhongde-zhou-enlai]], 9, 126 (cited by [[w.teiwes-tragedy-of-lin-biao]], 69 n.26c); [[w.kau-lin-piao-affair]], 413 (cited by [[w.teiwes-tragedy-of-lin-biao]], 69 n.26d). Names: Zhou Enlai, Liu Lanbo, Lü Zhengcao, Lü Dong, Chen Boda.'
     tags: [name:zhou-enlai, name:chen-boda, polity:prc, vis:only:prc, name:liu-lanbo, name:lu-dong, name:lu-zhengcao]
+  - id: cal.1966-11-24.elections-1968-nixon
+    when: Nov. 24
+    date: '1966-11-24'
+    place: florida
+    thread: elections-1968-nixon
+    c: Nixon and family spend the Thanksgiving holidays in Florida with Bebe Rebozo.
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 177. Check: [[cal.1966-11-23.elections-1968]] has him in New York the day before. Names: Nixon, Rebozo.'
+    tags: [name:nixon-richard-m, name:rebozo-charles-g, ok:name-untagged]
   - id: cal.1966-11-25.middle-east
     when: Nov. 25
     date: '1966-11-25'
@@ -6401,13 +6444,14 @@ entries:
     date: 1966-11
     at: before 1966-11-21
     thread: opinion
-    c: 'Harris, at the end of November: Romney 54 percent, Johnson 46. Gallup much the same.{1} Among independents Harris has Romney over Nixon 43–28; Nixon, Rockefeller and Percy trail Johnson by 8; Reagan loses two to one.{2}'
-    n: '[[w.white-making-of-the-president-1969]], 41 (the figures as White gives them; no field dates); [[w.buchanan-greatest-comeback]], 98. Check: the release and the field dates. Names: Romney, Johnson, Nixon, Rockefeller, Percy, Reagan.'
+    c: 'Harris, at the end of November: Romney 54 percent, Johnson 46. Gallup much the same.{1} Among independents Harris has Romney over Nixon 43–28; Nixon, Rockefeller and Percy trail Johnson by 8; Reagan loses two to one.{2} Before the elections Johnson led the field, two points over Romney, the closest.{3}'
+    n: '[[w.white-making-of-the-president-1969]], 41 (the figures as White gives them; no field dates); [[w.buchanan-greatest-comeback]], 98; [[w.witcover-resurrection-of-richard-nixon]], 179 (the direct tests). Check: the release and the field dates. Names: Romney, Johnson, Nixon, Rockefeller, Percy, Reagan.'
     src:
-      c: 190c8775
+      c: c03cb2f4
       rows:
         - 'w.white-making-of-the-president-1969 41: ?'
         - 'w.buchanan-greatest-comeback 98: 2'
+        - 'w.witcover-resurrection-of-richard-nixon 179: 3'
     tags: [name:romney-george-w, name:johnson-lyndon-b, name:nixon-richard-m, name:rockefeller-nelson, name:percy-charles-h, name:reagan-ronald]
   - id: cal.1966-11-10.elections-1966
     when: Nov.
@@ -7294,3 +7338,34 @@ entries:
     c: Weaver, of the *New York Times*, calculates that 44 of 66 House candidates Nixon campaigned for won, against .448 for 319 Republicans without him; of 86 candidates he helped, 59 won, .686; Democrats helped by Edward Kennedy won at .397, by Robert Kennedy .391.
     n: '[[w.witcover-resurrection-of-richard-nixon]], 170. Names: Weaver, Nixon, Edward Kennedy, Robert Kennedy.'
     tags: [name:warren-weaver-jr, name:nixon-richard-m, name:kennedy-edward-m, name:kennedy-robert-f]
+  - id: cal.1966-11.elections-1968-nixon-6
+    when: Nov.
+    date: 1966-11
+    thread: elections-1968-nixon
+    also: [elections-1968]
+    follows:
+      - cal.1966-11-06.elections-1968-nixon
+    c: 'Nixon hopes Romney will go on exhibit early: a straw man for one with a loser''s image to knock over, with looks and record but not the political savvy, since his snarled showings at the governors'' conferences at Cleveland in 1964 and Los Angeles in 1966. He looks to the press to help set Romney up, still holding it a dangerous element that helped bring him down in 1960 and 1962. Romney''s exposure will be his downfall, and while Romney is active Rockefeller, the greater threat, cannot move.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 171–73. Names: Nixon, Romney, Rockefeller.'
+    tags: [name:nixon-richard-m, name:romney-george-w, name:rockefeller-nelson, ok:fields-place]
+  - id: cal.1966-11.elections-1968-nixon-7
+    when: Nov., after the 8th
+    date: 1966-11
+    at: after 1966-11-08
+    place: nyc
+    thread: elections-1968-nixon
+    also: [elections-1968]
+    follows:
+      - cal.1966.elections-1968-nixon-19
+    c: 'New York, Ellsworth to Nixon: Romney "doesn''t have it"; let him run for six months; the party is wrong to put all its chips on him; "I hope you''ll go for it. Johnson, with all his troubles, will be easy to beat." Nixon stays "inscrutable" but listens.'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 178. Names: Ellsworth, Nixon, Romney, Johnson.'
+    tags: [name:ellsworth-robert, name:nixon-richard-m, name:romney-george-w, name:johnson-lyndon-b]
+  - id: cal.1966-11.elections-1968-nixon-8
+    when: Nov., after the 8th
+    date: 1966-11
+    at: after 1966-11-08
+    thread: elections-1968-nixon
+    also: [elections-1968]
+    c: Shortly after the elections Goldwater, at Nixon's request, sees Reagan and reports that Reagan is not interested in the nomination.
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 216. Check: the date. Names: Goldwater, Nixon, Reagan.'
+    tags: [name:goldwater-barry-m, name:nixon-richard-m, name:reagan-ronald]
