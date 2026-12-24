@@ -1,6 +1,6 @@
 """bringin.py SOURCE BYWORK LETTERS: brings the finished spans (letters) of a shared reader tree into the main tree while the
 other spans are still being read: a shadow copy of the tree holds only their files and ledger rows; `readers merge` runs on it;
-people rows none of these patches uses are taken out; their edges are joined to by-work/BYWORK.yaml.
+people rows this run brings and none of these patches uses are taken out; their edges are joined to by-work/BYWORK.yaml.
 The spans brought in are listed in S/work/broughtin-SOURCE.txt and are left out of later calls."""
 import sys,os,re,json,glob,shutil,subprocess,yaml
 S=os.environ['READRUN'].rstrip('/')+'/'; M='/home/user/bib/'
@@ -18,9 +18,11 @@ for d in ('inbox','inbox/witnesses','notes/book-checks'):
         b=os.path.basename(f)
         if not mine(b): os.remove(f)
         elif '-edges' in b: edges[b]=open(f).read(); os.remove(f)
+subprocess.run([sys.executable,M+'tools/readrun/madefix.py']+glob.glob(N+f'/inbox/witnesses/*{src}*'),check=True)
 p=N+'/inbox/new-entries.tsv'; L=open(p).read().splitlines(True)
 base=set(subprocess.run(['git','-C',N,'show',m['commit']+':inbox/new-entries.tsv'],capture_output=True,text=True).stdout.splitlines(True))
 keep=[l for l in L if l in base or mine(l)]; open(p,'w').writelines(keep); print(len(L)-len(keep),'ledger rows of others left out')
+had=set(open('sources/people.yaml').read().splitlines())
 r=subprocess.run(['./bib','readers','merge',new,'--dir',S+'readers'],capture_output=True,text=True); print(r.stdout[-2500:],r.stderr[-1500:])
 if r.returncode: sys.exit(1)
 ren=dict(re.findall(r'reader: (\S+) -> (\S+)',r.stdout)); rp=S+f'work/renames-{src}.tsv'
@@ -34,8 +36,7 @@ for f in glob.glob(f'inbox/*{src}[{let}]-sonnet.yaml'):
     if k: open(f,'w').write(t); print(k,'links to renamed ids mended in',f)
 open(rp,'a').writelines(f'{a}\t{b}\n' for a,b in ren.items())
 use=''.join(open(f).read() for f in glob.glob(f'inbox/*{src}[{let}]-sonnet.yaml'))
-D=subprocess.run(['git','diff','sources/people.yaml'],capture_output=True,text=True).stdout
-rows=[l[1:] for l in D.splitlines() if re.match(r'\+[a-z0-9-]+: \{',l)]
+rows=[l for l in open('sources/people.yaml').read().splitlines() if l not in had and re.match(r'[a-z0-9-]+: \{',l)]
 drop=[l for l in rows if not re.search('name:'+re.escape(l.split(':')[0])+r'(?![\w-])',use)]
 s=open('sources/people.yaml').read()
 for l in drop: s=s.replace(l+'\n','',1)

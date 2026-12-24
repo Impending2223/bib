@@ -9,3 +9,4 @@ Set `READRUN` to the session's scratchpad folder first. They hold `copies/`, `re
 - `holdedges.py BYWORK PATCH...`: holds back the edges whose witnesses do not stand yet; `--restore BYWORK` puts back those that now do.
 - `longchg.py`: the changed entries with a line over 100 words. `after.py PATTERN [N]`: what became of a merged patch's entries, and N of them to read.
 - `pagemap.py COPY.txt [CARD]`: a copy's offset from its running heads, where the span's years fall in it, and with a card the pages that no cite and no book-check file names.
+- `madefix.py WITNESSES.yaml...`: a witness row's `made:` set to one of its two words; `bringin.py` runs it.

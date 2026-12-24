@@ -1,11 +1,12 @@
 """File entries under newer threads from sorters' lists (the filings of Dec. 22 and 23, 2026).
 
-    python3 tools/threads/file_sorted.py [--dry-run] OUT.tsv ...      rows: id, thread, P or A (tabs, no header)
+    python3 tools/threads/file_sorted.py [--dry-run] [--holders=THREAD,...] OUT.tsv ...      rows: id, thread, P or A (tabs, no header)
 
 STYLE (keep it):
  1. P asks that the thread become the entry's first; A that it join `also:`. A P is taken only where the entry's present
     thread is a wider holder (HOLDERS) or an ancestor of the new thread; else it is taken as an A: a specific thread
-    keeps its entry.
+    keeps its entry. `--holders=` adds holders for one run, where a new thread was cut from them (Puerto Rico from
+    intelligence and students, Dec. 23).
  2. Where the present thread is the new threads' own ancestor and the rows give only A's, the one the line names first
     (the opening letters of the thread's name) becomes the first thread: a region's thread holds only what no
     country's does.
@@ -87,4 +88,5 @@ def main(files, dry):
 
 
 if __name__ == "__main__":
+    HOLDERS |= {t for a in sys.argv if a.startswith("--holders=") for t in a[10:].split(",")}
     main([a for a in sys.argv[1:] if not a.startswith("--")], "--dry-run" in sys.argv)

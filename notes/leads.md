@@ -4751,3 +4751,26 @@ Undated in the book, for another source:
 ## Church Committee interim report, pp. 225-254 and 281-349 (church-sonnet, a Sonnet reader, merged Dec. 24, 2026; notes/book-checks/church-sonnet.md)
 ### Unread pages
 - The witness pass over the notes of pp. 225-254 and 281-349, beyond the rows the run's new words rest on (C30): not done; `./bib notes-coverage`. The reader's two other leads are already entered (`cal.1967.crime-and-hijacking-maheu`, `cal.1962-08-11.cuba`).
+
+## Churchill and Vander Wall, *The COINTELPRO Papers*, front matter to p. 90 (cointela-sonnet, a Sonnet reader, merged Dec. 24, 2026; notes/book-checks/cointela-sonnet.md)
+### Surveillance at home
+Items the book gives no year for, with the entry concerned in brackets.
+- The Philadelphia business agent called a "weak character", 47 facsimile, PH 100-49252 [cal.1968-03-22.intelligence]; find the memo's date in the FBI file.
+- Lori Paton's inquiry and the FBI visit, 51 [cal.1967.intelligence]; Scoutmaster Walter Elliott, East Orange, 51; see Ungar, *FBI*.
+- Will Reissner's supervisor, minister and landlord, and the petitions of 3,000 students and 250 professors for Starsky, 343 n.14; see Jayko and Perkus.
+- The FBI-made coloring book attributed to the Panthers, xvi; the black elected officials targeted and the Lawyers Guild coordinator's subpoena, xii-xv.
+- Mari Bras's deposit slips copied "for more than 20 years" and FUPI students arrested for marijuana, 81-82; see the FBI files on Mari Bras.
+### A thread to propose
+- `puerto-rico`: none exists, and some 40 entries of this patch bear on the independence movement; they are in `intelligence` and `students`.
+### Sources to read
+- Hearings on Intelligence Activities, vol. 6; Jayko, *FBI on Trial*; Perkus: the printed bases of most SWP entries.
+
+## *HSCA Final Report*, pp. 375-406 (hscad-sonnet, a Sonnet reader, merged Dec. 24, 2026; notes/book-checks/hscad-sonnet.md)
+### National
+- Morris as an informant "for a brief period in the 1960's" (p. 383, in the gloss of the 1961 Morris entry): the years, from FBI headquarters file 157-166.
+- What Samuel Bowers was said to have said at John's Restaurant on Apr. 5, 1968 (p. 378): FBI files on the White Knights (the report's refs. 23).
+- What the Secret Service memorandum of Mar. 9, 1968 (CO-2-43,860) reports from Somersett (p. 402, n. 371).
+- The staff report on Ray's trip to New Orleans, HSCA-MLK hearings, appendix vol. XIII (p. 387 n.), not read.
+- The HSCA-MLK hearings appendixes IX and XI (interviews of Ray), not read.
+### Unread pages
+- Printed pp. 407-512 and their references (from p. 669, Section D, on).
