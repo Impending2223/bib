@@ -5842,3 +5842,20 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - *Europa-Archiv*, 1967, vol. 2, pp. 327–330 and 473–477, the Stoph–Kiesinger letters (XV doc. 216 n.2).
 - The Sisco paper, the Control Group memoranda and the draft telegram to Eban (XIX doc. 269 nn.2–7).
 - Checks left open: when the revised Israeli note (XIX doc. 383) was delivered; who identified the ship as Egyptian (XIX docs. 284, 285); the days of McCloy's meetings in Germany (VIII doc. 128).
+
+## FRUS of June 14-15, 1967 (frus-1967-06-9, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1967-06-9-sonnet.md)
+
+- Records named in the notes, not printed, registered as witnesses, unread: State, Oslo, Tel Aviv, Tunis, Tripoli, Kuwait, Warsaw, Bucharest and USUN telegrams; the Kitchen-Killick memorandum; the Bundy and Rostow memorandums of June 14 (entries of June 6 to July 15, 1967).
+- FRUS 1964-68, XVII, 430-435: the Johnson-Maurer memorandum of conversation, June 26.
+- cal.1967-06-14.vietnam: Pike, *The Bunker Papers*, 45-51, Bunker's seventh weekly telegram in full (FRUS V, doc. 200).
+- cal.1967-06-17.intelligence: *Corona: America's First Satellite Program* (CIA, 1995), 289-297, the June 17-22 photography report.
+- cal.1967-06-17.foreign-aid: *American Foreign Policy: Current Documents, 1967*, 134-135; Department of State *Bulletin*, Dec. 25, 1967, 874.
+- cal.1967-06-13.middle-east-six-day-war-aftermath-30: Department of State *Bulletin*, July 3, 1967, 5-9, Goldberg's June 13 statement.
+
+## FRUS of June 16, 1967 (frus-1967-06-10, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1967-06-10-sonnet.md)
+
+- cal.1967-06-15.vietnam-2: Carver's briefing record for the President's Foreign Intelligence Advisory Board (CIA, Executive Registry, Job 80-R01580R, PFIAB 14; FRUS V doc. 204 n.1) unread; the day rests on "The previous day".
+- Washington to Saigon 212155, June 16, read only in FRUS's summary (V doc. 205 n.7).
+- XIX doc. 301 is part 2 of 3 of the Rusk-Dobrynin talk of June 16; parts 1 and 3 are not in this list.
+- XIX doc. 304 n.2: SecDef telegram 7852, June 15, not found.
+- XXXI doc. 438: whether Anderson met the Panamanians on June 19, and when Rostow telephoned him after June 17.
