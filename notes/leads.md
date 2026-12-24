@@ -4545,3 +4545,10 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - cal.1966-12-09.vietnam-marigold-4: the date of State 98924 (printed as Dec. 2, though it answers Dec. 7).
 - cal.1966-12-12.vietnam-pacification: whether the Cabinet took up national reconciliation on Dec. 15.
 - cal.1966-12-14.india-and-china-food: the day the Congressional delegation reached India.
+
+## FRUS documents of Dec. 17-21, 1966 (frus-1966-12-5, Dec. 24, 2026)
+
+### Records to read
+- cal.1965-11-12.cambodia: JCSM-812-65, Nov. 12, 1965 (FRUS 1964-68, XXVII, doc. 159), known here from the recital in doc. 198.
+- cal.1966-12-14.vietnam-marigold: Herring, ed., The Secret Diplomacy of the Vietnam War, 300-302 and 305-306 (State's telegrams of Dec. 14), and 311 (Gronouski's of Dec. 21).
+- The records the footnotes cite and the volumes do not print are registered as witnesses, unread.
