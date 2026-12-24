@@ -32,7 +32,8 @@ How the list was made: each page's notes read beside the lines told; a script th
 | 611 | 1962-03-14 to 1962-03-23 | Wollenweber's, Granow's, Burchard's, Meyer-Lindenberg's and Haeften's handling remarks on passing no. 126 to the ministries, whole or cut | C10, covering paper |
 | 588, 591 | 1962-03-13 | the interpreter Kusterer writes up the two records | C10, covering paper |
 | 528-597 | 1913 to 1959 | treaty and law texts of 1951-1955, Potsdam 1945, the 1955 proposals and conferences, the Rockefeller Foundation's founding, de Gaulle's press conference of Mar. 25, 1959, East Germany's provisional Olympic membership of June 1955 | C3, outside the span |
-| 608 | 1962-09 and 1964 | the dates of the Belgrade athletics championships and of the Olympic Games at Innsbruck and Tokyo | C10, a sport with no trace in politics |
+
+Told by the merger (dated public events): p. 608 nn.5-6, cal.1962-09-12.yugoslavia, cal.1964-01-29.austria, cal.1964-10-10.japan.
 
 ## Leads
 

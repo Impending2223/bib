@@ -4927,3 +4927,9 @@ Undated in the book, for another source:
 
 - p. 507, the last note of document 100: de Gaulle to Gavin, Feb. 20, 1962, on a NATO nuclear force (DDF 1962, I, 199), for the reader of document 100.
 - AAPD 1962, no. 98, 496 n.39: Grewe's telegram 3413, VS-Bd. 4036, has the American draft paper on non-proliferation in full.
+
+## Akten zur Auswärtigen Politik 1962, the r25 set, documents 106–133 (aapd-1962-r25, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/aapd-1962-r25-sonnet.md)
+
+- Records the notes name, not opened: *Kabinettsprotokolle 1962* for Apr. 25 and Sept. 21 (back pay in Togo and Cameroon; cal.1962-04-25.togo, cal.1962-09-21.togo); FRUS 1961-63, Microfiche Supplement, doc. 296 (the Lausanne talk); DDF 1962, I, 245-47 (Jansen and Soutou), 330-35 (Luxembourg), 381-98 (Turin); Kroll, *Lebenserinnerungen*, 524-25, 556-57; Couve de Murville, *Politique étrangère*, 371-73; Spaak, *Memoiren*, 538-39.
+- cal.1961-07-11.austria: the *Süddeutsche Zeitung*'s article of Sept. 13, 1961, on the Kulturwerk, for the day of Ertl's press conference.
+- Ministerialrat Stelle (Transport Ministry) has no register row: the index of persons has another Stelle and gives no first name.
