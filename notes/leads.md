@@ -4105,3 +4105,19 @@ Undated in the book, for another source:
 ### Dates and facts not settled
 
 - pp. 1687-1689: CQ's chart of four scores for each Senator and Representative is cited for the highs, lows and summary figures and is not set out member by member; p. 1686: of the House members at 100 percent On the Record, only the counts and those also at 100 percent participation are named. The score tables hold the rest.
+
+## CQ Weekly Report, Oct. 21, 1960 (cq-1960-10-21, three Sonnet readers, merged Dec. 24, 2026)
+
+### Sources to fetch or find
+
+- The polls and reports CQ names (cal.1960-07-06.governors, cal.1960-10-09.elections-1960-2, cal.1960-10-10.elections-1960-5, cal.1960-10-11.elections-1960-3, cal.1960-10-13.elections-1960-4, cal.1960-08-24.elections-1960-5): the newspapers of those days.
+- CQ's 1960 Almanac, for cal.1960-10-21.congress-2: p. 1723's text gives 36 House Republican losses on Party Unity roll calls, its scoreboard 35 Democratic wins.
+
+### Names and facts not settled
+
+- The Tampa Klan head Kennedy calls "Mr. Griffin, I believe" (third debate); which Wilmington Nixon visited Oct. 19; whether the SEC appointee Daniel J. McCauley is the roster's Daniel J. McCauley Jr. (keyed mccauley-daniel-j-jr).
+- p. 1741 gives wool payments $94 million, p. 1742 $92 million (cal.1960.farm-3, Check).
+- CQ dates Nixon's letter to Cooper Sept. 7; the calendar's entry is Sept. 8, the day headquarters issued it (Check on the entry).
+- Illinois 20th District: CQ's outlook gives no rating and its Nov. 4 summary does not list the race.
+- Ohio 6th: elections/1960.yaml has also a contest of Gladys E. Davis (D) and Ward Miller (R), apparently for the unexpired term, which CQ's pages read do not list.
+- Missouri 8th: the outlook names Karl Schupp as the Republican, the list and returns Curtis Tindel (Check on the entry).

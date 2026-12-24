@@ -4971,8 +4971,13 @@ entries:
     date: '1960-04-07'
     place: lafayette-in
     thread: elections-1960
-    c: Lafayette, Ind. A fund-raising dinner, Kennedy the guest speaker, opens the "Oust Charlie" drive against Halleck.
-    n: '[[w.cq-weekly-report]], July 15, 1960, 1269. Names: Kennedy, Halleck.'
+    c: Lafayette, Ind. A fund-raising dinner, Kennedy the guest speaker, opens the "Oust Charlie" drive against Halleck.{1}
+    n: '[[w.cq-weekly-report]], July 15, 1960, 1269; [[w.cq-weekly-report]], Oct. 21, 1960, 1730. Names: Kennedy, Halleck.'
+    src:
+      c: 72d21382
+      rows:
+        - 'w.cq-weekly-report July 15, 1960, 1269: 1'
+        - 'w.cq-weekly-report Oct. 21, 1960, 1730: 1'
     tags: [name:kennedy-john-f, name:halleck-charles-a, state:in]
   - id: cal.1960-04-07.confirmations
     when: Apr. 7
@@ -7025,14 +7030,18 @@ entries:
     place: illinois
     thread: governors
     also: [elections-1960]
-    c: 'Illinois, primaries for governor.{1} Democratic: Kerner, a Cook County judge, slated by Daley''s organization, over Lohman, State treasurer, 649,253 to 232,345, 60.9 percent;{2} Mitchell, once national chairman, 184,651, 17.3 percent. Republican: Stratton, seeking a third term, over Hayes Robertson, 499,365 to 345,340, 59.1 percent.{3}'
-    n: 'Votes: [Ill. *Official Vote*, 1960, p. 77](https://archive.org/details/officialvote1960illi/page/n78). Lohman''s, Mitchell''s and Robertson''s votes: [Wikipedia, "1960 Illinois gubernatorial election"](https://en.wikipedia.org/wiki/1960_Illinois_gubernatorial_election). [[w.cohen-american-pharaoh]], 250–51 (Kerner slated by Daley''s organization). To check: [[w.barnhart-kerner]]; [[w.kenney-political-passage]]. See [[cal.1960-04-12.elections-1960]]. Names: Kerner, Daley, Lohman, Mitchell, Stratton, Robertson.'
+    c: 'Illinois, primaries for governor.{1} Democratic: Kerner, a Cook County judge, slated by Daley''s organization, over Lohman, State treasurer, 649,253 to 232,345, 60.9 percent;{2} Mitchell, once national chairman, 184,651, 17.3 percent.{4} Republican: Stratton, seeking a third term, over Hayes Robertson, 499,365 to 345,340, 59.1 percent.{5}'
+    cut_from:
+      '4': '3'
+      '5': '3'
+    n: 'Votes: [Ill. *Official Vote*, 1960, p. 77](https://archive.org/details/officialvote1960illi/page/n78). Lohman''s, Mitchell''s and Robertson''s votes: [Wikipedia, "1960 Illinois gubernatorial election"](https://en.wikipedia.org/wiki/1960_Illinois_gubernatorial_election). [[w.cohen-american-pharaoh]], 250–51 (Kerner slated by Daley''s organization); [[w.cq-weekly-report]], Oct. 21, 1960, 1729 (Stratton 10–7 over one opponent, Kerner better than 2–1 over two). To check: [[w.barnhart-kerner]]; [[w.kenney-political-passage]]. See [[cal.1960-04-12.elections-1960]]. Names: Kerner, Daley, Lohman, Mitchell, Stratton, Robertson.'
     src:
       c: 4ebb62c9
       rows:
-        - 'https://archive.org/details/officialvote1960illi/page/n78: 1, 2, 3'
-        - 'https://en.wikipedia.org/wiki/1960_Illinois_gubernatorial_election: 1, 2, 3'
+        - 'https://archive.org/details/officialvote1960illi/page/n78: 1, 2, 4, 5'
+        - 'https://en.wikipedia.org/wiki/1960_Illinois_gubernatorial_election: 1, 2, 4, 5'
         - 'w.cohen-american-pharaoh 250–51: 2'
+        - 'w.cq-weekly-report Oct. 21, 1960, 1729: 2, 4'
     tags: [state:il, name:kerner-otto, name:daley-richard-j, name:lohman-joseph-d, name:mitchell-stephen-a, name:stratton-william-g, name:robertson-hayes, a:place:illinois]
     time_range:
       - 1960-04-13T00:00Z

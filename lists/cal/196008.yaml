@@ -660,8 +660,11 @@ entries:
     place: michigan
     thread: governors
     also: [elections-1960]
-    c: 'Michigan, Democratic primary for governor, Williams retiring after six terms: Swainson, lieutenant governor, over Hare, secretary of state, 274,743 to 205,086, 50.8 percent;{1} a Detroit councilman 60,895, 11.3 percent. The Republican nominee of 1958 again, unopposed.{2} House nominations the early returns left open go, by CQ, to Burns (4th District, Democrat), McCarthy (12th, Democrat), Lee H. Clark (16th, Republican) and Gladys E. Smith (17th, Republican).{3} CQ later corrects the 17th District Republican to Richard E. Morrell of Detroit.{4}'
-    n: 'Votes: [Wikipedia, "1960 Michigan gubernatorial election"](https://en.wikipedia.org/wiki/1960_Michigan_gubernatorial_election), from the [*Michigan Manual 1961–1962*, pp. 399–400](https://babel.hathitrust.org/cgi/pt?id=mdp.39015071179231&view=1up&seq=471) (Check: not read here). [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). [[w.cq-weekly-report]], Jan. 29, 1960, 156. [[w.cq-weekly-report]], Sept. 9, 1960, 1557. [[w.cq-weekly-report]], Oct. 7, 1960, 1679. Check: CQ''s "Presidential ''60" supplement first printed Aug. 22 for Michigan (corrected Jan. 29, 1960, 156). To check: [[w.glazer-wounded-warrior]]; [[w.noer-soapy]]. Names: Swainson, Hare, Williams, Burns, McCarthy, Clark, Smith, Morrell.'
+    c: 'Michigan, Democratic primary for governor, Williams retiring after six terms: Swainson, lieutenant governor, over Hare, secretary of state, 274,743 to 205,086, 50.8 percent;{1} a Detroit councilman 60,895, 11.3 percent.{5} The Republican nominee of 1958 again, unopposed.{6} House nominations the early returns left open go, by CQ, to Burns (4th District, Democrat), McCarthy (12th, Democrat), Lee H. Clark (16th, Republican) and Gladys E. Smith (17th, Republican).{3} CQ later corrects the 17th District Republican to Richard E. Morrell of Detroit.{4}'
+    cut_from:
+      '5': '2'
+      '6': '2'
+    n: 'Votes: [Wikipedia, "1960 Michigan gubernatorial election"](https://en.wikipedia.org/wiki/1960_Michigan_gubernatorial_election), from the [*Michigan Manual 1961–1962*, pp. 399–400](https://babel.hathitrust.org/cgi/pt?id=mdp.39015071179231&view=1up&seq=471) (Check: not read here). [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). [[w.cq-weekly-report]], Jan. 29, 1960, 156. [[w.cq-weekly-report]], Sept. 9, 1960, 1557. [[w.cq-weekly-report]], Oct. 7, 1960, 1679. [[w.cq-weekly-report]], Oct. 21, 1960, 1732 (Swainson over Hare). Check: CQ''s "Presidential ''60" supplement first printed Aug. 22 for Michigan (corrected Jan. 29, 1960, 156). To check: [[w.glazer-wounded-warrior]]; [[w.noer-soapy]]. Names: Swainson, Hare, Williams, Burns, McCarthy, Clark, Smith, Morrell.'
     src:
       c: e23db333
       rows:
@@ -670,6 +673,7 @@ entries:
         - 'w.cq-weekly-report Jan. 29, 1960, 156: date'
         - 'w.cq-weekly-report Sept. 9, 1960, 1557: 3'
         - 'w.cq-weekly-report Oct. 7, 1960, 1679: 4'
+        - 'w.cq-weekly-report Oct. 21, 1960, 1732: 1, 5'
     tags: [state:mi, name:swainson-john-b, name:hare-james-m, name:williams-g-mennen, a:place:michigan, a:place:detroit, name:edward-burns, name:robert-c-mccarthy, name:lee-h-clark, name:gladys-e-smith, name:richard-e-morrell]
     time_range:
       - 1960-08-03T02:00Z
@@ -706,13 +710,18 @@ entries:
     place: kansas
     thread: governors
     also: [elections-1960]
-    c: 'Kansas, governor. Republican primary: Anderson, the attorney general, over Boyd, 128,081 to 116,725, 48.7 percent; one other 18,169, 6.9 percent. Governor Docking renominated, unopposed.'
-    n: 'Votes: Kan. Secretary of State, [*Election Statistics, 1960*, 23–24](https://kgi.contentdm.oclc.org/digital/api/collection/p16884coll129/id/57/download#page=23): Anderson 128,081, Boyd 116,725, Addington 18,169; Docking 150,961, unopposed. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). To check: [[w.socolofsky-kansas-governors]]; [[w.peirce-great-plains-states-of]]. Names: Anderson, George Docking, Boyd.'
+    c: 'Kansas, governor.{2} Republican primary: Anderson, the attorney general, over Boyd, 128,081 to 116,725, 48.7 percent; one other 18,169, 6.9 percent.{3} Governor Docking renominated, unopposed.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: 'Votes: Kan. Secretary of State, [*Election Statistics, 1960*, 23–24](https://kgi.contentdm.oclc.org/digital/api/collection/p16884coll129/id/57/download#page=23): Anderson 128,081, Boyd 116,725, Addington 18,169; Docking 150,961, unopposed. [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). [[w.cq-weekly-report]], Oct. 21, 1960, 1731–1732 (Anderson nominated after a primary fight). To check: [[w.socolofsky-kansas-governors]]; [[w.peirce-great-plains-states-of]]. Names: Anderson, George Docking, Boyd.'
     src:
       c: ba758a20
       rows:
-        - 'https://kgi.contentdm.oclc.org/digital/api/collection/p16884coll129/id/57/download#page=23: all'
+        - 'https://kgi.contentdm.oclc.org/digital/api/collection/p16884coll129/id/57/download#page=23: 2, 3, 4'
         - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
+        - 'w.cq-weekly-report Oct. 21, 1960, 1731–1732: 3'
     tags: [state:ks, name:anderson-john-jr, name:boyd-mcdill, name:docking-george, a:place:kansas]
     time_range:
       - 1960-08-03T02:00Z
@@ -14138,6 +14147,14 @@ entries:
     c: Charles Rhyne, a Washington attorney and former president of the American Bar Association, is named national chairman of the Nixon-Lodge Volunteers.
     n: '[[w.cq-weekly-report]], Oct. 7, 1960, 1670. Rhyne has given money to candidates of both parties and was never before active in politics (1672). Names: Rhyne. Check: CQ prints "Charles F. Rhyne" here (1670) and "Charles S. Rhyne" in the box (1672).'
     tags: [name:charles-s-rhyne]
+  - id: cal.1960-08-22.farm-2
+    when: Aug. 22
+    date: '1960-08-22'
+    thread: farm
+    also: [elections-1960-kennedy]
+    c: Kennedy says a 2 percent rise in total food supplies would force farm prices down 20 percent.
+    n: '[[w.cq-weekly-report]], Oct. 21, 1960, 1739. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
   - id: cal.1960-08-23.medicare
     when: Aug. 23
     date: '1960-08-23'
@@ -15602,6 +15619,14 @@ entries:
     c: 'Tax and tariff bills introduced, as CQ lists them. Aug. 24: Baker, H.R. 13134, to put nutshell charcoal and lignite briquets for cooking on the dutiable list; Mills, H.R. 13136, to fix the duty status of insular possessions'' goods with foreign material (alike: Mason, H.R. 13137); Halpern, H.R. 13138, to add a $2,400 income tax exemption for annuities and pensions. Aug. 26: Javits, S. 3891, to take live drama off the admissions tax.'
     n: '[[w.cq-weekly-report]], Sept. 9, 1960, 1570. Names: Baker, Mills, Mason, Halpern, Javits.'
     tags: [name:baker-howard-h, name:mills-wilbur-d, name:mason-noah-m, name:halpern-seymour, name:javits-jacob-k]
+  - id: cal.1960-08-24.elections-1960-5
+    when: Aug. 24
+    date: '1960-08-24'
+    place: st-louis
+    thread: elections-1960
+    c: St. Louis. Republican National Committeeman Francis C. Corley tells a party meeting the Republicans have exceptionally good chances of winning the 7th and 11th Districts; by the *Post-Dispatch*, he put their cost at $63,000 and $50,000.
+    n: '[[w.cq-weekly-report]], Oct. 21, 1960, 1734. To check: the St. Louis *Post-Dispatch* report of Corley at the meeting (cited by [[w.cq-weekly-report]], Oct. 21, 1960, 1734). Names: Corley.'
+    tags: [name:francis-c-corley, state:mo, city:st-louis]
   - id: cal.1960-08-25.middle-east
     when: Aug. 25
     date: '1960-08-25'
@@ -22406,3 +22431,17 @@ entries:
     c: Shortly before Congress adjourned, Eisenhower sends the Senate the nomination of H. Holmes Vogel (R) to administer the National Capital Transportation Agency.
     n: '[[w.cq-weekly-report]], Sept. 16, 1960, 1593. Names: Eisenhower, Vogel. Check: the place.'
     tags: [name:eisenhower-dwight-d, name:h-holmes-vogel]
+  - id: cal.1960-08-31.farm-3
+    when: Aug. 31
+    date: '1960-08-31'
+    place: washington
+    thread: farm
+    also: [congress]
+    c: A House Government Operations Committee report (H Rept 2219) estimates that about 42 percent of farm cash receipts come from crops and dairy products eligible for price support, another 42 percent from meat and poultry raised largely on supported feed grains.
+    n: '[[w.cq-weekly-report]], Oct. 21, 1960, 1741. To check: H. Rept. 2219, House Committee on Government Operations, Aug. 31, 1960 (cited by [[w.cq-weekly-report]], Oct. 21, 1960, 1741). Check: the place.'
+  - id: cal.1960-08-31.farm-4
+    when: Aug. 31
+    date: '1960-08-31'
+    thread: farm
+    c: 'Government surplus stocks stand at $7,259,663,945 at cost: wheat $3 billion, corn $2.1 billion, upland cotton $865 million, grain sorghum $839 million; much is set aside for defense under a 1954 law.'
+    n: '[[w.cq-weekly-report]], Oct. 21, 1960, 1739, 1741.'
