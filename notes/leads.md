@@ -5914,4 +5914,13 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 
 ### National
 - Seaborg, *Kennedy, Khrushchev and the Test Ban*, 71-76, on test readiness after the Aug. 8 NSC meeting (VII, doc. 53 nn.0, 3; cal.1961-08-08.testing-10).
-- Seaborg to Bundy, Aug. 10, 1961, printed in the VII-IX microfiche supplement (VII, doc. 53 n.3; cal.1961-08-10.testing-2).
+
+## FRUS documents of Aug. 9-12, 1961 (`notes/frus-reading/1961-08-4.tsv`; frus-1961-08-4-sonnet, merged Dec. 24, 2026; notes/book-checks/frus-1961-08-4-sonnet.md)
+
+### Foreign
+- Behind "To check:" in the entries: Despatch 10 from Seoul (cal.1961-06-29.korea); the Iran Task Force's summary and NEA study of Aug. 10 (cal.1961-08-10.iran); Bonn telegram 286 (cal.1961-08-07.east-germany); Leopoldville telegram 277 (cal.1961-08-03.congo-7); the Tempelsman memoranda of July 26 and Aug. 9 (cal.1961-07-26.congo-7, cal.1961-08-09.congo).
+- The bracketed omissions of FRUS 1961-63, XIV, doc. 102 (trade promotion; national attitudes to Berlin), not printed (cal.1961-08-09.berlin-and-vienna-2).
+
+### National
+- Behind "To check:" in the entries: the Saudi status report, NSAM 73 and Battle's memoranda of Sept. 28 and Oct. 9 (cal.1961-08-18.saudi-arabia to cal.1961-10-09.saudi-arabia); McGhee's paper (cal.1961-08-14.transition-and-staff); Bell's draft of Aug. 9 (cal.1961-08-09.transition-and-staff); McNamara to Lemnitzer, Aug. 1 (cal.1961-08-01.laos-3); Rostow's patrol-force memorandum (cal.1961-08-09.laos-2).
+- "World Opinion of Southeast Asia", State's undated statement (FRUS 1961-63, XXIV, doc. 159 n.3), not printed (cal.1961-08-11.laos-4).
