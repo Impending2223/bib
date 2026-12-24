@@ -461,16 +461,20 @@ entries:
     date: '1963-08-02'
     place: washington
     thread: civil-rights-bill
-    c: 'Subcommittee No. 5 ends its public hearings: twenty-two days, 1,742 printed pages. Celler: the bill to be marked up in private.{1} Celler later: over 170 civil rights bills had been offered by Members.{2}'
-    n: '[[w.whalen-longest-debate]], 22; [[w.purdum-idea-whose-time-has-2014]], 124 (twenty-two days of hearings and some 1,700 pages; Purdum''s figure is rounded, not the 1,742); [[w.hr-rep-88-914]], 17, 44; [[w.civil-rights-rules-hearings-hr-7152]], 96. Check: Meader counts 101 witnesses, three volumes and 2,649 printed pages ([[w.hr-rep-88-914]], 44). To check: Subcomm. No. 5 hearings, Aug. 2, 1963 (cited by [[w.whalen-longest-debate]], 247). Names: Celler.'
+    c: 'Subcommittee No. 5 ends its public hearings: twenty-two days, 1,742 printed pages.{3} Celler: the bill to be marked up in private.{4} Celler later: over 170 civil rights bills had been offered by Members.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: '[[w.whalen-longest-debate]], 22; [[w.purdum-idea-whose-time-has-2014]], 124 (twenty-two days of hearings and some 1,700 pages; Purdum''s figure is rounded, not the 1,742); [[w.hr-rep-88-914]], 17, 44; [[w.civil-rights-rules-hearings-hr-7152]], 96; [[w.legislative-history-of-titles]], 10. Check: Meader counts 101 witnesses, three volumes and 2,649 printed pages ([[w.hr-rep-88-914]], 44). To check: Subcomm. No. 5 hearings, Aug. 2, 1963 (cited by [[w.whalen-longest-debate]], 247). Names: Celler.'
     src:
       c: 14df260f
       rows:
-        - 'w.whalen-longest-debate 22: 1'
-        - 'via x.1963-08-02.subcommittee-5-hearings-close: 1'
+        - 'w.whalen-longest-debate 22: 3, 4'
+        - 'via x.1963-08-02.subcommittee-5-hearings-close: 3, 4'
         - 'w.purdum-idea-whose-time-has-2014 124: ?'
-        - 'w.hr-rep-88-914 17, 44: 1'
+        - 'w.hr-rep-88-914 17, 44: 3, 4'
         - 'w.civil-rights-rules-hearings-hr-7152 96: 2'
+        - 'w.legislative-history-of-titles 10: 3'
     tags: [name:celler-emanuel]
     time_range:
       - 1963-08-02T13:00Z
@@ -3895,6 +3899,14 @@ entries:
     thread: jobs-and-wages-farm-workers
     c: 'Senate passes S 1703, a one-year extension of PL 78, with a Labor Department amendment: a farmer who wants braceros must first offer domestic workers transportation, housing, work-period guarantees and occupational insurance like those the Mexicans have. Adopted, 44–43; opposed by bracero users.'
     n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1893. See [[cal.1963-10-31.jobs-and-wages-farm-workers]].'
+  - id: cal.1963-08-15.civil-rights-bill
+    when: Aug. 15
+    date: '1963-08-15'
+    place: washington
+    thread: civil-rights-bill
+    c: 'Katzenbach, Deputy Attorney General, answering Clark''s request of July 25 for the Justice Department''s views: the commerce clause authorizes fair employment practices legislation; due process is no bar to reasonable rules on hiring and discharge; unions may be barred from discriminating by race, religion or national origin. The bills before Clark''s subcommittee are constitutional.'
+    n: 'Katzenbach to Clark, Aug. 15, 1963, 110 Cong. Rec. 7207–12 (1964) (Clark), read as reprinted in [[w.legislative-history-of-titles]], 3078–79. Made public: Congressional Record, Apr. 8, 1964. Names: Katzenbach, Clark.'
+    tags: [name:katzenbach-nicholas, name:clark-joseph-s]
   - id: cal.1963-08-15.intelligence
     when: Aug. 15
     date: '1963-08-15'
@@ -4237,6 +4249,33 @@ entries:
     c: 'De Gaulle to Pompidou, Pisani and Giscard d''Estaing: part of the southern wine is unmarketable and will not keep; the trade should, and the government must, make it disappear, not buy bad wine dear and distil it into unsaleable alcohol under threat of disorder; a surplus of at least 30 million hectolitres for 1963-64 means distilling 2 million restores nothing.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 361. Made public: [[w.gaulle-lettres-notes-et-carnets-1986]] (1986). Names: de Gaulle, Pompidou, Pisani, Giscard d''Estaing. Check: the place.'
     tags: [name:de-gaulle-charles, name:pompidou-georges-j-r, name:edgard-pisani, name:giscard-destaing-valery]
+  - id: cal.1963-08-17.civil-rights-bill
+    when: Aug. 17
+    date: '1963-08-17'
+    place: washington
+    thread: civil-rights-bill
+    c: 'Wirtz sends Clark a memorandum of Labor''s Solicitor: that Congress may, under the commerce clause, forbid job discrimination by race, religion, color, national origin or ancestry is ''abundantly clear''. The Supreme Court''s decision of Apr. 22, upholding Colorado''s law in the case of a Negro refused pilot training by Continental Air Lines, implies, it argues, that Congress may legislate there too.'
+    n: 'Wirtz memorandum, Aug. 17, 1963, 110 Cong. Rec. 7207–12 (1964) (Clark), read as reprinted in [[w.legislative-history-of-titles]], 3079–84. Made public: Congressional Record, Apr. 8, 1964. Names: Wirtz, Clark.'
+    tags: [name:wirtz-w-willard, name:clark-joseph-s]
+  - id: cal.1963-08-17.civil-rights-bill-2
+    when: Aug. 17
+    date: '1963-08-17'
+    place: washington
+    thread: civil-rights-bill
+    follows:
+      - cal.1963-08-17.civil-rights-bill
+    c: 'The memorandum: the commerce power reaches intrastate acts that affect commerce, as in Darby, in any amount not trivial, to retail sales of goods that have crossed State lines; Congress has used it widely, the 1961 wage amendments taking in some retailers; whether discrimination affects commerce is for Congress''s practical judgment.'
+    n: '110 Cong. Rec. 7207–12 (1964) (Clark), read as reprinted in [[w.legislative-history-of-titles]], 3079-80. The order: after [[cal.1963-08-17.civil-rights-bill]], the printed order ([[w.legislative-history-of-titles]], 3079).'
+  - id: cal.1963-08-17.civil-rights-bill-3
+    when: Aug. 17
+    date: '1963-08-17'
+    place: washington
+    thread: civil-rights-bill
+    follows:
+      - cal.1963-08-17.civil-rights-bill-2
+    c: 'It adds: Corsi upheld New York''s ban on unions excluding by race; Steele bars a bargaining union from discriminating by race, as Syres does under the National Labor Relations Act; that Act and the Fair Labor Standards Act already forbid discrimination for union membership or complaints, wage-act prosecutions such as Goldberg v. Bama Mfg. Corp. not having been successfully challenged; so Congress may forbid job discrimination by race, color, religion or national origin.'
+    n: '110 Cong. Rec. 7207–12 (1964) (Clark), read as reprinted in [[w.legislative-history-of-titles]], 3080-83. The order: after [[cal.1963-08-17.civil-rights-bill-2]], the printed order ([[w.legislative-history-of-titles]], 3080).'
+    tags: [ok:name-untagged]
   - id: cal.1963-08-18.opinion-5
     when: Aug. 18
     date: '1963-08-18'

@@ -4879,6 +4879,14 @@ entries:
     c: Kim Dong Ha, a retired lieutenant-general, resigns from the Supreme Council and the Democratic Republican Party, protesting the "authoritarian" and "undemocratic" methods of Kim Chong-p'il in organizing the party.
     n: '[[w.keesings-contemporary-archives]], 19644. Names: Kim Dong Ha, Kim Chong-p''il.'
     tags: [name:kim-dong-ha, name:kim-chong-pil]
+  - id: cal.1963-01-21.soviet-union
+    when: Jan. 21
+    date: '1963-01-21'
+    thread: soviet-union
+    also: [steel]
+    c: The metallurgy state committee is made a state committee under Gosplan.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 65 (the editors'' n.20).'
+    tags: [polity:ussr]
   - id: cal.1963-01-22.europe-and-the-alliance
     when: Jan. 22
     date: '1963-01-22'
@@ -6879,7 +6887,7 @@ entries:
     perhaps:
       - cal.1963-01-31.republican-party-congress
     c: The Republicans of the House Judiciary Committee, McCulloch the ranking member, Mathias among them, with other Republicans, introduce a civil rights bill, H.R. 3139, of four titles (a permanent Civil Rights Commission and school equal protection; equal employment; school aid; literacy in Federal elections), none on public accommodations, months before the President's message.{1} Drafted in Curtis's office in October 1962, on the platform of 1960.{2} Nine other Republicans of the committee and 31 other Republicans join McCulloch; by the seven Republicans' account, identical omnibus bills, with about 40 cosponsors besides themselves, carry a census of registration and voting.{3}
-    n: '[[w.kabaservice-rule-and-ruin]], 81, 98–99; [[w.hr-rep-88-914]], 43–44, pt. 2, 31; [[w.civil-rights-rules-hearings-hr-7152]], 208, 260. Willis, [[w.civil-rights-rules-hearings-hr-7152]], 260, lists its four titles. Meader gives the number and the day, H.R. 3139, Jan. 30. Check: the seven Republicans date it Jan. 31 ([[w.hr-rep-88-914]], pt. 2, 31). Check: McCulloch (from memory) and Willis, [[w.civil-rights-rules-hearings-hr-7152]], 208, 260, date it Jan. 31. Check: the section on public accommodations this line gave before, against [[w.kabaservice-rule-and-ruin]], 81, 98–99. Check: Kabaservice, 81, has three of the committee''s Republicans submit it. To check: Thomas B. Curtis, oral history, Oct. 23, 1972, Columbia University Oral History Archives (cited by [[w.kabaservice-rule-and-ruin]], 98 n.4); William M. McCulloch, statement, May 8, 1963, McCulloch Papers, Ohio Northern University, box 43 (cited by [[w.kabaservice-rule-and-ruin]], 98 n.5). Names: McCulloch, Mathias, Curtis.'
+    n: '[[w.kabaservice-rule-and-ruin]], 81, 98–99; [[w.hr-rep-88-914]], 43–44, pt. 2, 31; [[w.civil-rights-rules-hearings-hr-7152]], 208, 260. Willis, [[w.civil-rights-rules-hearings-hr-7152]], 260, lists its four titles. Meader gives the number and the day, H.R. 3139, Jan. 30. [[w.legislative-history-of-titles]], 9–10. Check: the seven Republicans date it Jan. 31 ([[w.hr-rep-88-914]], pt. 2, 31). Check: McCulloch (from memory) and Willis, [[w.civil-rights-rules-hearings-hr-7152]], 208, 260, date it Jan. 31. Check: the section on public accommodations this line gave before, against [[w.kabaservice-rule-and-ruin]], 81, 98–99. Check: Kabaservice, 81, has three of the committee''s Republicans submit it. To check: Thomas B. Curtis, oral history, Oct. 23, 1972, Columbia University Oral History Archives (cited by [[w.kabaservice-rule-and-ruin]], 98 n.4); William M. McCulloch, statement, May 8, 1963, McCulloch Papers, Ohio Northern University, box 43 (cited by [[w.kabaservice-rule-and-ruin]], 98 n.5). Names: McCulloch, Mathias, Curtis.'
     src:
       c: 6ae77b74
       rows:
@@ -6889,6 +6897,7 @@ entries:
         - 'via w.kabaservice-rule-and-ruin 98 n.5: 2'
         - 'w.hr-rep-88-914 43: 1, 2'
         - 'w.hr-rep-88-914 43–44: 3'
+        - 'w.legislative-history-of-titles 9–10: 1'
     tags: [name:mcculloch-william-m, name:mathias-charles-mcc-jr, name:curtis-thomas-b]
   - id: cal.1963-01-31.rules
     when: Jan. 31
@@ -7081,6 +7090,80 @@ entries:
         - 'w.civil-rights-rules-hearings-hr-7152 365: ?'
         - 'w.cq-weekly-report Nov. 15, 1963, 1948: 3'
     tags: [name:lindsay-john-v]
+    conflict:
+      - field: c
+        ours: 'Lindsay and House Republicans introduce a civil rights bill "designed to pass": the Civil Rights Commission permanent and to investigate vote frauds; a commission on equal opportunity in employment for government contractors; school suits by the Attorney General; a sixth-grade education proof of literacy. By *CQ Weekly*''s 1963 profile: Lindsay is married, with three daughters and a son; on Judiciary.'
+        theirs: 'Lindsay and House Republicans introduce a civil rights bill "designed to pass": the Civil Rights Commission permanent and to investigate vote frauds; a commission on equal opportunity in employment for government contractors; school suits by the Attorney General; a sixth-grade education proof of literacy. A score of civil rights bills introduced in the House that day, McCulloch says in 1964.'
+        base: 'Lindsay and House Republicans introduce a civil rights bill "designed to pass": the Civil Rights Commission permanent and to investigate vote frauds; a commission on equal opportunity in employment for government contractors; school suits by the Attorney General; a sixth-grade education proof of literacy.'
+        from: git merge lists/cal/196301.yaml
+      - field: cuts
+        ours:
+          -
+            - 149
+            - '1'
+          -
+            - 306
+            - '2'
+          -
+            - 403
+            - '3'
+        theirs:
+          -
+            - 149
+            - '1'
+          -
+            - 306
+            - '2'
+          -
+            - 394
+            - '3'
+        base:
+          -
+            - 149
+            - '1'
+          -
+            - 306
+            - '2'
+        from: git merge lists/cal/196301.yaml
+      - field: n
+        ours: 'The House sat from noon to 5 p.m.: [Daily Digest, D24](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=22). [[w.mann-walls-of-jericho]], 341; [[w.zelizer-fierce-urgency-of-now]], 39–40 (the bill; Lindsay: "the Democrats have not lifted a finger"); [[w.whalen-longest-debate]], 7–8, 13 (McCulloch''s bill, twenty-three Republican cosponsors, eight of the Judiciary Committee; his words on the floor); [[w.cq-weekly-report]], Nov. 1, 1963, 1878 (the bill). [[w.hr-rep-88-914]], 43–44; [[w.civil-rights-rules-hearings-hr-7152]], 365 (Meader: the Republican bill H.R. 3139, introduced in January); [[w.cq-weekly-report]], Nov. 15, 1963, 1948. Check: Meader dates H.R. 3139 Jan. 30 ([[w.hr-rep-88-914]], 43–44); the seven Republicans date it Jan. 31 ([[w.hr-rep-88-914]], pt. 2, 31). To check: Joseph L. Rauh Jr., oral history, Moorland-Spingarn Research Center (cited by [[w.mann-walls-of-jericho]], 341). Names: Lindsay.'
+        theirs: 'The House sat from noon to 5 p.m.: [Daily Digest, D24](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=22). [[w.mann-walls-of-jericho]], 341; [[w.zelizer-fierce-urgency-of-now]], 39–40 (the bill; Lindsay: "the Democrats have not lifted a finger"); [[w.whalen-longest-debate]], 7–8, 13 (McCulloch''s bill, twenty-three Republican cosponsors, eight of the Judiciary Committee; his words on the floor); [[w.cq-weekly-report]], Nov. 1, 1963, 1878 (the bill). [[w.hr-rep-88-914]], 43–44; [[w.civil-rights-rules-hearings-hr-7152]], 365 (Meader: the Republican bill H.R. 3139, introduced in January); [[w.civil-rights-rules-hearing-h-res-789]], 16. Check: Meader dates H.R. 3139 Jan. 30 ([[w.hr-rep-88-914]], 43–44); the seven Republicans date it Jan. 31 ([[w.hr-rep-88-914]], pt. 2, 31). To check: Joseph L. Rauh Jr., oral history, Moorland-Spingarn Research Center (cited by [[w.mann-walls-of-jericho]], 341). Names: Lindsay.'
+        base: 'The House sat from noon to 5 p.m.: [Daily Digest, D24](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=22). [[w.mann-walls-of-jericho]], 341; [[w.zelizer-fierce-urgency-of-now]], 39–40 (the bill; Lindsay: "the Democrats have not lifted a finger"); [[w.whalen-longest-debate]], 7–8, 13 (McCulloch''s bill, twenty-three Republican cosponsors, eight of the Judiciary Committee; his words on the floor); [[w.cq-weekly-report]], Nov. 1, 1963, 1878 (the bill). [[w.hr-rep-88-914]], 43–44; [[w.civil-rights-rules-hearings-hr-7152]], 365 (Meader: the Republican bill H.R. 3139, introduced in January). Check: Meader dates H.R. 3139 Jan. 30 ([[w.hr-rep-88-914]], 43–44); the seven Republicans date it Jan. 31 ([[w.hr-rep-88-914]], pt. 2, 31). To check: Joseph L. Rauh Jr., oral history, Moorland-Spingarn Research Center (cited by [[w.mann-walls-of-jericho]], 341). Names: Lindsay.'
+        from: git merge lists/cal/196301.yaml
+      - field: src
+        ours:
+          c: 4470ff69
+          rows:
+            - 'w.mann-walls-of-jericho 341: 1, 2'
+            - 'via w.mann-walls-of-jericho 341 n.surprisingly-strong-civil-rights-bill: 1, 2'
+            - 'w.zelizer-fierce-urgency-of-now 39–40: 2'
+            - 'w.whalen-longest-debate 7–8, 13: 1'
+            - 'w.cq-weekly-report Nov. 1, 1963, 1878: ?'
+            - 'w.hr-rep-88-914 43–44: 1, 2'
+            - 'w.civil-rights-rules-hearings-hr-7152 365: ?'
+            - 'w.cq-weekly-report Nov. 15, 1963, 1948: 3'
+        theirs:
+          c: 30caec5a
+          rows:
+            - 'w.mann-walls-of-jericho 341: 1, 2'
+            - 'via w.mann-walls-of-jericho 341 n.surprisingly-strong-civil-rights-bill: 1, 2'
+            - 'w.zelizer-fierce-urgency-of-now 39–40: 2'
+            - 'w.whalen-longest-debate 7–8, 13: 1'
+            - 'w.cq-weekly-report Nov. 1, 1963, 1878: ?'
+            - 'w.hr-rep-88-914 43–44: 1, 2'
+            - 'w.civil-rights-rules-hearings-hr-7152 365: ?'
+            - 'w.civil-rights-rules-hearing-h-res-789 16: 3'
+        base:
+          c: 9c03b880
+          rows:
+            - 'w.mann-walls-of-jericho 341: 1, 2'
+            - 'via w.mann-walls-of-jericho 341 n.surprisingly-strong-civil-rights-bill: 1, 2'
+            - 'w.zelizer-fierce-urgency-of-now 39–40: 2'
+            - 'w.whalen-longest-debate 7–8, 13: 1'
+            - 'w.cq-weekly-report Nov. 1, 1963, 1878: ?'
+            - 'w.hr-rep-88-914 43–44: 1, 2'
+            - 'w.civil-rights-rules-hearings-hr-7152 365: ?'
+        from: git merge lists/cal/196301.yaml
     time_range:
       - 1963-01-31T17:00Z
       - 1963-01-31T22:00Z
@@ -9464,6 +9547,14 @@ entries:
     c: After Khrushchev's criticism, Khutsiev's Ilyich Gate is withdrawn from cinemas and heavily reworked.
     n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 774 (VII, n.93). Made public: 2009. Names: Khrushchev, Khutsiev. Check: the month.'
     tags: [name:khrushchev-nikita-s, name:khutsiyev, polity:ussr, ok:fields-at]
+  - id: cal.1963.court-4
+    when: '1963'
+    date: '1963'
+    place: new-york
+    thread: court
+    also: [labor]
+    c: A panel of the Court of Appeals at New York, 2–1 with no majority opinion, denies enforcement of the NLRB's *Miranda Fuel* ruling; the Board does not take it to the Supreme Court.
+    n: '[[w.legislative-history-of-titles]], 7 (326 F.2d 172). Check: the day.'
   - id: cal.1963.foreign-aid-3
     when: 1963, summer
     date: '1963'

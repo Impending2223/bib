@@ -123,6 +123,13 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1961-09-22 | *New York Times* | report | Clay, at a reception in his honor, on West Germany accepting two Germanies | FRUS 1961-63, XIV, doc. 162 n.5 (cited); run frus-1961-09-10
 1960-07-12 | *Detroit News* | story | McNamara's July 11 operation was for cancer; his office will not comment | CQ Weekly Report, July 22, 1960, 1308 | cq-1960-07-22
 1960-07-15 | Cowles Newspapers, Washington Bureau | copyright story by Fletcher Knebel | Kennedy, interviewed, plans no White House jobs for his family | CQ Weekly Report, July 29, 1960, 1341 | cq-1960-07-29
+1960-07-18 | *Pravda* | report, "Unity, cordiality, creative inspiration" | the meeting of July 17 with cultural figures | [[w.khrushchev-dva-tsveta-vremeni]], II, 771 n.67 | dva-2c
+1961-06 | *Izvestia*, *Pravda* | reports | the Moscow currency traders' trial | [[w.khrushchev-dva-tsveta-vremeni]], II, 393 | dva-2b
+1961-09-19 | *Literaturnaya gazeta* | poem, Yevtushenko, "Babi Yar" | first printing | [[w.khrushchev-dva-tsveta-vremeni]], II, 772 n.71 | dva-2c
+1962-12-02 | *Pravda* | article, "The high calling of Soviet art" | the leaders at the Manège exhibition; the abstractionists criticized | [[w.khrushchev-dva-tsveta-vremeni]], II, 772 n.72 | dva-2c
+1962-12-17 | *Literaturnaya gazeta* | article, Antokolsky, "Fathers and Sons" | the young writers and their elders | [[w.khrushchev-dva-tsveta-vremeni]], II, 772 n.73 | dva-2c
+1962-12-17 | *Pravda* | article, Muradeli | on music; Khrushchev agrees with it | [[w.khrushchev-dva-tsveta-vremeni]], II, 597-98 | dva-2d
+1963-03-28 | *Pravda* | article | a Hungarian herbicide; Khrushchev wants the method studied | [[w.khrushchev-dva-tsveta-vremeni]], II, 720 | dva-2f
 
 1961-12-20 | *Stuttgarter Zeitung* | article, p. 4 | Smirnov threatens new measures in Berlin; attacks on Heusinger | AAPD 1962, no. 1, 5 n.8 | aapd-1962-r01
 1961-12-21 | *Stuttgarter Zeitung* | article, p. 1 | Bonn consternation at Smirnov | AAPD 1962, no. 1, 5 nn.5, 8 | aapd-1962-r01

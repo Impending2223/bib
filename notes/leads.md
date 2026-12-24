@@ -4143,6 +4143,57 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - Johnson to Taylor, May 28 (cal.1963-05-28.korea): five pages not declassified; DEF 15 S KOR-US.
 ### National
 - NSAM 247's answers and the June 16 McNamara-Rusk memorandum (cal.1963-06-16.spain): Lot 72 D 316.
+## Dva tsveta vremeni, vol. II, pp. 165-231, 386-439, 514-576 (dva-2a, 2b, 2c, Sonnet readers, merged Dec. 23, 2026)
+### The Soviet Union
+- cal.1962-04-18.soviet-union-agriculture-2: the draft cites an interview in which Kennedy told an American journalist the US might use nuclear weapons first (II, 183-84), undated. From memory, unchecked: Stewart Alsop, *Saturday Evening Post*, late March 1962. Look in that issue and the press conferences after it.
+- cal.1963-03-25.soviet-union-agriculture: comment 33 (II, 761) dates Korolev's attached note Sept. 19, 1963, after Khrushchev's note of Mar. 25. Look in RGANI, f. 52, op. 1, d. 357, ll. 101-11.
+- Brodsky's trial and Khrushchev's promotion of *One Day in the Life of Ivan Denisovich*, named by the editors with no year of their own (II, 439).
+- cal.1963-06.soviet-union-space: the launch day of Vostok-5 (II, 765).
+- Whether *Pravda* printed the Murmansk and Arkhangelsk speeches of July 1962 and the Apr. 12, 1961 resolution.
+- cal.1962-11-27.soviet-union-culture: Romm's explanation to the Central Committee, RGANI, f. 5, op. 55, d. 51, ll. 10-21, not held.
+- cal.1962-12-01.soviet-union-leadership: the Manège visit in [[w.gerchuk-krovoizliyanie-v-moskh-ili]], not read.
+- Ukraine and Belorussia zonal conferences of 1961-62 (II, 775): the Minsk conference of Byelorussian farm workers (cal.1961.soviet-union-agriculture) has no day; RGANI, f. 52, op. 1, dd. 325 ff., or the Minsk press.
+## Dva tsveta vremeni, vol. II, pp. 576-757 (dva-2d, 2e, 2f, Sonnet readers, merged Dec. 23, 2026)
+### The Soviet Union
+- cal.1961-05.soviet-union-culture: comment 97 (II, 774) has Kerbel's Marx monument unveiled in May 1961; from memory, unchecked: October 1961. Look in Pravda or Keesing's.
+- cal.1962-12-17.soviet-union-culture-5: whether the Leger exhibition opened at the Pushkin Museum on Dec. 29, 1962 (Sovetskaya kultura or Pravda, Dec. 30).
+- cal.1963-02-18.soviet-union-culture: the meeting for which the February 1963 drafts were dictated, its day and what Khrushchev delivered (from memory, unchecked: Mar. 7-8, 1963). Look in Pravda and this volume's notes.
+- Apparat TsK KPSS i kul'tura, 1958-1964 (Moscow, 2005), 587, on Yevtushenko abroad (cal.1963-01-08.soviet-union-culture): not held.
+- cal.1962-08-23.soviet-union-leadership: Prezidium TsK KPSS, I, 259, cited by the editors and not read.
+- cal.1962-07-24.soviet-union-leadership: the printing in Istochnik, 2003, no. 6, 139-47, not read.
+- cal.1963-07-18.soviet-union-leadership-2: RGANI, f. 52, op. 1, d. 346, ll. 167-75, the letter on the 1964-65 and 1966-70 plans (II, 777 n.20), not held.
+- cal.1964-03-27.soviet-union-agriculture: RGANI, f. 52, op. 1, d. 362, ll. 134-35, the draft on liquid fertilizers (II, 777 n.24), not held.
+- The reference comparing the Japanese and Dutch urea plants, attached to the note of Sept. 22, 1964, and not in the file (II, 746).
+### H. Res. 789, Rules, June 30, 1964 (Dec. 23, 2026; notes/book-checks/rules789-sonnet.md)
+- The executive sessions of June 30, 1:42-1:50 and from 5 p.m. (`cal.1964-06-30.civil-rights-bill`): not printed in the hearing; Whalen cites a transcript in the National Archives.
+- McCulloch's comparative analysis of the House and Senate bills and the *Chicago Tribune*'s page setting out the Senate's changes (the hearing, 16; `cal.1964-06-30.civil-rights-bill-17`, `-18`): neither held.
+- Smith's House floor amendment that McCulloch would back only if openly offered (`cal.1964-02-10.civil-rights-bill`, a Check): the day and the amendment; the Record, Jan. 31-Feb. 10.
+- The Rules Committee members' protest at the wheat-cotton procedure (`cal.1964-04-08.farm`, a Check): the day; the Record and the Rules minutes, Mar. 24-Apr. 8.
+### *Legislative History of Titles VII and XI* (Dec. 23, 2026; notes/book-checks/leghista-sonnet.md, leghiste-sonnet.md)
+- cal.1961.jobs-and-wages-7: the Colorado court ruling in Green v. Continental Airlines (2159); the source gives the ruling but not its date. Look: the Colorado reports and 372 U.S. 714.
+- cal.1961.jobs-and-wages-7: a northern commercial and industrial association's study of businessmen's experience of State laws, in the committee's files (2159); date and title not given.
+- cal.1961.jobs-and-wages-6: the dates of the hearings and of each witness's testimony on H.R. 10144 (2155-59). Look: the printed hearings, 87th Cong.
+- cal.1962-02.jobs-and-wages: seven States' amendments adding age to their fair employment laws, and the Labor Department's study of their effect (2161); the source dates neither.
+- cal.1964-04-08.jobs-and-wages: the day the Senate Labor Committee reported S. 1937 (9, 3010). Look: S. Rep. 88-867.
+- cal.1964-04-10.civil-rights-bill-4 (pending): Robertson's speech of Apr. 10 and Douglas's reply, told from Robertson's account of May 4; read 110 Cong. Rec. from 7513.
+- The May 4 speech (pp. 3447–52) prints no name for its speaker; he calls the junior Senator from Virginia himself, so the lines give Robertson, with a Check. 110 Cong. Rec. 9917–19 would settle it.
+- pp. 3381–82: no name is printed; the text runs on from Johnston's reading on p. 3380, so the line gives Johnston, with a Check; the Record's page is not given.
+- p. 3396, the passage on New York: no name is printed before the next Thurmond heading; given to Talmadge, with a Check. 110 Cong. Rec. 8649–57.
+### *Legislative History of Titles VII and XI*, pp. 3061-3257 (Dec. 23, 2026; notes/book-checks/leghistb-sonnet.md, leghistc-sonnet.md)
+- cal.1963-04-22.civil-rights-bill: rests on the account in Wirtz's memorandum; 372 U.S. 714 not opened.
+- 110 Cong. Rec. not opened for any speech reprinted on these pages.
+- cal.1964-03-05.civil-rights-bill: the date of Bryant's decision (Feb. 26 or Mar. 5, 1964). Look: the decision, FEPC No. 63 C-127, or the Chicago papers.
+- cal.1964-05-25.civil-rights-bill-4: the first names of the acting chairman (R. I. Myers in the transcript, Robert Myers in the Tribune) and of Aderman (Maurice; Morris in the Tribune).
+- cal.1964-01-15.civil-rights-bill-4: the text of Hill's Senate speech of Jan. 15, 1964, known through Clark and Reuther.
+- The Senate Employment and Manpower subcommittee hearings, 1963 (cal.1963-07-29.civil-rights-bill, cal.1963-07.civil-rights-bill-3; Spitz July 29, the p. 134 table, Pitney-Bowes at p. 210): days and names.
+- Haynes Johnson's "The Negro in Washington", *Washington Star*, about 1961 (cal.1961.press-and-broadcasting-2): the parts' dates.
+- The first fair-employment bill with an age clause reported by House Education and Labor (Pucinski; cal.1964-02-08.civil-rights-bill-9): the year.
+- cal.1964-02-08.civil-rights-bill-31: the day of Johnson's prayer-meeting remark on church and state (Bennett of Florida, Feb. 8, "several days ago").
+- The President's Commission on the Status of Women, *American Women* (1963), p. 30: not read.
+## Legislative History of Titles VII and XI, pp. 3258-3372 (leghistd, merged Dec. 23, 2026)
+- The date of the governors' "Third Annual Conference" (Clark's list, 3344; Senate hearings, p. 287): cal.1964-04-08.civil-rights-bill-79.
+- The date of McCulloch's letter to Representative May (110 Cong. Rec. 2542; 3370).
+- Arthur Krock's New York Times column Fountain quotes (3368): date and text.
 ## Akten zur Auswärtigen Politik der Bundesrepublik Deutschland 1961, nos. 115-140 (aapd-1961-4, Sonnet and Haiku readers, merged Dec. 23, 2026)
 ### Not held
 - Kroll, *Lebenserinnerungen*, 483-87, and *Chruschtschows Westpolitik*, III, 135-51 (the Gagra talk; [[w.aapd-1961]], no. 124, 562 n.3).
@@ -4981,3 +5032,56 @@ Undated in the book, for another source:
 ## FRUS, June 7-12, 1961 (patch `2026-12-22-frus-1961-06-3-sonnet`; merger's copy, Dec. 24, 2026)
 - The telegrams, letters and memoranda that the documents' footnotes name are witness rows, unread (`sources/witnesses/`, from `notes/frus-reading/1961-06-3.tsv`).
 - X, doc. 227: Appendix B of the Lemnitzer estimate, the list of second- and third-line Cuban leaders, is not printed (cal.1961-06-08.cuba-2).
+## Brezhnev, Rabochie i dnevnikovye zapisi, I, pp. 38-131 (brezh1a, a Sonnet reader, merged Dec. 23, 2026)
+- The calendar has no section for November 1971: the officers' service statute of Nov. 18, 1971 (w.brezhnev-rabochie-i-dnevnikovye, I, 122 n.65) is told in `cal.1967-10-12.defense-soviet-forces`; give it its own entry if a section is made.
+- No 1974 section: the Vilyui station's second stage, 1974-76 (I, n.121), told in `cal.1968-12.soviet-union-2`; give it its own entry if one is made.
+- Works the editors' notes cite and the series has not (witness rows, unread): *Никита Хрущев. 1964* (Moscow, 2007); *Молотов, Маленков, Каганович. 1957* (1998); *Декреты советской власти*, XI. The legends' archival files (RGANI, f. 80, op. 1) are not held.
+## Brezhnev, Rabochie i dnevnikovye zapisi, I, pp. 132-181 (brezh1b, a Sonnet reader, merged Dec. 23, 2026)
+- Protocols of the Politburo, 1966 (RGANI), the sittings of May 4, May 16, June 16, July 15, Sept. 3 and 8-9, cited through the editors only.
+- Ulbricht's written statement left with Brezhnev, Sept. 10, 1966 (I, 155): not held.
+- The MID materials for de Gaulle, May 30, 1966 (I, 173 n.35): not held.
+## Brezhnev, Rabochie i dnevnikovye zapisi, I, pp. 293-347 (brezh1c, a Sonnet reader, merged Dec. 23, 2026)
+- cal.1968-11-26.soviet-union-leadership-2: the Czech deputy premier "F. Gomouz" (p. 332), perhaps František Hamouz; a Czechoslovak government list.
+- The "Operation Tumor" of No. 72 (p. 307) is not identified by the editors; the Politburo protocol of May 16, 1968 (RGANI, not held).
+- Who talked with Goldberg (p. 301): the editors say probably Gromyko; the Gromyko-Goldberg record (FRUS 1964-68, XI).
+- I, 336 n.2 dates the Politburo decision on the Hungarian delegation Aug. 30, 1968, after the visit (June 27-July 4): a misprint, the decision's day not told; the protocol.
+- cal.1968-04-11.soviet-union-leadership-2: which Borodin, of the secretaries received (I, 303); not the ZIL director of the register's row.
+## Brezhnev, Rabochie i dnevnikovye zapisi, I, pp. 182-292 (brezh1e, a Sonnet reader, merged Dec. 23, 2026)
+- The Soviet note to Bonn printed Feb. 8, 1967 (I, 272 n.56) and the Pravda article of May 27 (I, 278 n.134): the prints.
+- Brezhnev's letter to Castro, June 23, 1967 (I, 292 n.328), and Polyansky's note of Nov. 2 (I, 289 n.282): not read.
+- cal.1967-05-22.soviet-union-leadership-4: which Seebohm (I, 219); the page gives no first name.
+## Brezhnev, Rabochie i dnevnikovye zapisi, I, pp. 348-452 (brezh1d, a Sonnet reader, merged Dec. 23, 2026)
+- The Central Committee's cipher telegram to Gottwald on Svoboda (I, 439 n.57), drafted by Molotov, corrected by Stalin: no date given.
+- Kosmos-305 and Kosmos-306 (I, 449 n.227): the Soviet announcements in the press (`cal.1969-10-22.soviet-union-space-2`, `cal.1969-10-24.soviet-union-space`).
+- The Politburo of Sept. 9, 1969 (I, 448 n.220) and the joint statement of Oct. 27: Pravda's print.
+## FBI file 44-28601 (Liuzzo), parts 2, 3, 5, 6 (liuzzoa, c, d, Sonnet readers, merged Dec. 24, 2026)
+- Part 1 of the Vault release (the first papers of Mar. 25-26) is not on the owner's Drive; the FBI Vault.
+- Not released: part 3, report pp. 25 and 43-44; the b7A blocks of the arrested men's statements and the cadets' accounts (part 2, PDF pp. 19, 22-37; part 3, pp. 64-67).
+- Liuzzo's unmailed letters (part 3, PDF p. 45) and her letter to the Detroit Free Press on the Hoffa charges (p. 11): find and date them.
+- The Klan's Mar. 20 parade request: the city's answer (part 3, PDF p. 82, Mayor Earl James).
+- The Fulton County charter of the United Klans, Feb. 21, 1961: the court record.
+- The Detroit, Baltimore and Atlanta papers on the car and the SCLC registration cards (part 3, PDF pp. 36-37).
+- The day Wilkins pleaded under the National Firearms Act, and which probation term is right (`cal.1964-03-11.alabama`); the outcome of the Nov. 7, 1964 charge (`cal.1964-11-07.alabama`): court records.
+- The Laboratory's Apr. 28 firearms findings (`cal.1965-04-28.civil-rights-the-executive-2`): later parts of the file.
+- The Congressional Record pages of the Mar. 29 floor speeches, and Paul Hope in the *Washington Star*, Mar. 28 (`cal.1965-03-29.alabama-3`, `cal.1965-03-29.baker`, `cal.1965-03-29.congress`).
+- The *Washington Post*, Apr. 21, 1965, in print (`cal.1965-04-21.alabama`); the *Tuscaloosa News* photograph of the rally (`cal.1965-04-24.alabama`); the *Birmingham Post-Herald*, May 1 (`cal.1965-05-01.alabama`).
+- The day of Scoggins's order, struck out (`cal.1965-04-25.alabama`): a less redacted release.
+## FBI file 44-28601 (Liuzzo), parts 4, 7, 8 (liuzzob, e, f, Sonnet readers, merged Dec. 24, 2026)
+- Part 1 of the file: not in the owner's Drive.
+- Detroit News, Mar. 26, and Detroit Free Press, Mar. 27, 1965: quoted in the Detroit report, not read.
+- Cited by the file, not held: Shroder to Rosen (Mar. 27), Rosen to Belmont (Mar. 30 and Apr. 2), Baumgardner to Sullivan (Mar. 31), Hoover's enclosure to Watson (Apr. 1; Johnson Library).
+- The day of Liuzzo's letter to the Detroit Free Press on the Hoffa prosecution (part 4, p. 103; part 7a, p. 55).
+- Part 7a, section IV, on the shooting itself: its pages withheld. The American Oil charge tickets of Mar. 25 (part 7b, p. 46): no result in part 7.
+- The results of the Laboratory's cartridge-case comparison of Apr. 9 are not in part 8.
+- The Detroit News clipping of May 17 (part 8, l8b, p. 40), too faint to read.
+- The papers and days of the clippings at part 8, l8b, pp. 55-58 and 60 (Thigpen, the sign, Cherry, Mayes, the segregationist page).
+## FBI file 44-28601 (Liuzzo), parts 9-12 (liuzzog, h, i, Sonnet readers, merged Dec. 24, 2026)
+- Part 1 of the file is not on the owner's Drive.
+- Rosen to Belmont, Aug. 23, 1965 (part 9, PDF p. 101); Huie airtel of May 5, the Bureau airtel of May 12 and the Birmingham airtel of July 8: in later or missing parts.
+- The July 12 Birmingham memorandum (part 9, p. 72) and the Aug. 10 memorandum (p. 88): enclosures not in the part. The second page of the Director's airtel of May 13 (p. 43) and the rest of Rosen's memorandum of May 7 (p. 47) are missing.
+- The transcripts of the May 3 trial (parts 9 and 10) and the blacked-out pages of part 10 (PDF pp. 14, 27, 57, 67, 79) and part 11 (p. 11): a fuller release.
+- The Department memoranda of Nov. 13, 19 and 20, 1965 (part 11, PDF pp. 20-21, 33, 34).
+- The *Tampa Tribune*, *Tampa Times* and *St. Petersburg Times* of Aug. 18-19, 1965; the day the *Washington Evening Star* printed the letters stamped Oct. 20.
+- The day of the National States Rights Party's move to Birmingham (cal.1960-06.right-and-the-military): The Thunderbolt, 1960. The day of Gamble's statement on the retrial (cal.1965-08.alabama): Oakland Tribune, Aug. 1965.
+- The result of Murphy's revived suit against Rowe (part 12, PDF p. 86) and of the settlement proposed by Rowe's lawyer (p. 82); the Fifth Circuit appeal (pp. 52-54; part 13).
+- The Un-American Activities Committee's interview of Rowe set for Jan. 10, 1966 (part 12, PDF pp. 88-89); Reader's Digest, Jan. 1966, on the FBI's civil rights work, and the Cumberland editorial it answered (p. 60); the Birmingham News of Jan. 15, 1966, car advertisement (p. 98).
