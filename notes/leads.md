@@ -4515,3 +4515,15 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - cal.1966-12-01.china-moscow, cal.1966-12-01.defense-soviet-forces: the estimate NIE 11-3-66 (FRUS X, doc. 146).
 - cal.1966-11-29.vietnam: the attachments to FRUS IV, docs. 318 and 319 (Komer's prognosis, Bundy's paper).
 - cal.1967-05-26.space: the Johnson Library's Charles E. Johnson Files, box 16, for the post-Apollo papers.
+
+## FRUS documents of Dec. 13-16, 1966 (frus-1966-12-4, Dec. 24, 2026)
+
+### Records to read
+- cal.1966-12-13.west-germany: Kiesinger's whole Bundestag statement (*Documents on Germany, 1944-1985*, 935-941).
+- cal.1966-12-14.europe-and-the-alliance-9: Brandt, *My Life in Politics*, 156-158, on the Paris talks.
+- cal.1966-12-15.egypt: al-Ahram and al-Akhbar of Dec. 15, known only through the embassy's telegram (FRUS XXXIV, doc. 196).
+- cal.1966-12-13.vietnam-marigold-2: the Reuters story of Dec. 12 and Rusk's Saigon words of Dec. 9, known only as Rapacki quotes them (FRUS IV, doc. 341; the *Bulletin*).
+
+### Days, places and names to find
+- cal.1966-12-14.middle-east-samu: the day Goldberg briefed Comay (FRUS XVIII, doc. 369 n.3; USUN telegram 3188).
+- cal.1966-12-28.congo: no copy of Tshombe's letter to Johnson found (FRUS XXIII, doc. 487 n.2).
