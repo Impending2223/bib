@@ -1718,21 +1718,6 @@ ops:
       - name:rusk-dean
 - add:
     entry:
-      id: cal.1967-02-10.vietnam-elections
-      when: Feb. 10
-      date: '1967-02-10'
-      thread: vietnam-elections
-      also:
-      - united-nations
-      place: saigon
-      follows:
-      - cal.1967-01-31.united-nations
-      c: Goldberg addresses South Vietnam's Constituent Assembly in Saigon.
-      n: '[FRUS 1964–68, XXXIII, doc. 408](https://history.state.gov/historicaldocuments/frus1964-68v33/d408) (n.2). To check: the speech, *Department of State Bulletin*, Feb. 27, 1967, 310–316 (cited by FRUS 1964–68, XXXIII, doc. 408 n.2). See [[cal.1967-01-31.united-nations-2]]. Names: Goldberg.'
-      tags:
-      - name:goldberg-arthur-j
-- add:
-    entry:
       id: cal.1967-05-01.vietnam-elections
       when: May 1
       date: '1967-05-01'
@@ -1832,7 +1817,7 @@ ops:
     id: cal.1967-01-19.india-and-china-food
     after: end
     words: 'By Eugene Rostow''s report, the talks are positive: the ministers are wholly satisfied with the explanations and will take full responsibility for the American position, though the doubts Ambassador Nehru''s stance suggested show; their chief concern, with the election, is a public interim allocation enough to assure minimal food supplies for the year.'
-    item: '[FRUS 1964–68, XXV, doc. 418](https://history.state.gov/historicaldocuments/frus1964-68v25/d418) (Jan. 27)'
+    text: '[FRUS 1964–68, XXV, doc. 418](https://history.state.gov/historicaldocuments/frus1964-68v25/d418) (Jan. 27)'
 - names:
     id: cal.1967-01-19.india-and-china-food
     add: [Nehru]
@@ -1841,7 +1826,7 @@ ops:
     id: cal.1967-01-19.india-and-china-food-3
     after: end
     words: 'Over drinks at the Ambassador''s house a 1 million ton interim allocation "fell like a stone": it would be exploited in the election ("those candidates have relied on the Americans, and this is all they could get"). Subramaniam: the pipeline runs out in March, with nothing in sight but what Washington does now and Canada later.'
-    item: '[FRUS 1964–68, XXV, doc. 418](https://history.state.gov/historicaldocuments/frus1964-68v25/d418)'
+    text: '[FRUS 1964–68, XXV, doc. 418](https://history.state.gov/historicaldocuments/frus1964-68v25/d418)'
 - check:
     id: cal.1967-01-19.india-and-china-food-4
     text: 'Check: Rostow''s report of Jan. 27 (FRUS 1964–68, XXV, doc. 418) gives the 700-calorie rations as in Bihar and Uttar Pradesh.'
@@ -1849,7 +1834,13 @@ ops:
     id: cal.1967-01-12.india-and-china-food-4
     after: end
     words: 'Johnson prefers an interim allocation of 1 million tons, as Walt Rostow recalls to him on Jan. 27.'
-    item: '[FRUS 1964–68, XXV, doc. 419](https://history.state.gov/historicaldocuments/frus1964-68v25/d419)'
+    text: '[FRUS 1964–68, XXV, doc. 419](https://history.state.gov/historicaldocuments/frus1964-68v25/d419)'
 - check:
     id: cal.1967-01-12.india-and-china-food-4
     text: 'Check: that the "meeting on 12 January" of Walt Rostow''s Jan. 27 memorandum (FRUS 1964–68, XXV, doc. 419) is this one.'
+- to-check:
+    id: cal.1967-02-10.vietnam
+    add: '*Department of State Bulletin*, Feb. 27, 1967, 310–316, the text (cited by FRUS 1964–68, XXXIII, doc. 408 n.2)'
+- check:
+    id: cal.1967-02-10.vietnam
+    text: 'Check: FRUS 1964–68, XXXIII, doc. 408 n.2 hangs the text of "the speech, delivered February 10" on Goldberg''s wish to address South Vietnam''s Constituent Assembly; docs. 409 n.3 and 410 n.3 give Howard University.'

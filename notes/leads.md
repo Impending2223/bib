@@ -4585,3 +4585,15 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - FRUS 1964-68, XXXIII, docs. 108, 109 (agencies' comments on the Overseas Internal Defense Policy draft) and 113 (Mosher's report).
 - Harriman's report of his Algeria talks, attached to Rusk's memorandum of Dec. 20 (XXIV, docs. 31-32; cal.1966-12-20.africa-algeria-morocco).
 - The CIA memorandum TCS-8524/66 on Soviet SAM deployment (X, doc. 161; cal.1966-12-22.defense-soviet-forces).
+
+## FRUS documents of Jan. 14-18, 1967 (frus-1967-01-3, Dec. 24, 2026)
+
+### Sources not reached
+- XI, doc. 173; IX, doc. 133; XXXIII, doc. 113: matter the editors omitted from the printed text.
+- FRUS 1964-68, XXI, doc. 284 (the Jidda telegram that 285 answers); XVIII, doc. 378 (Rusk with Kamel).
+- FRUS 1964-68, V, doc. 8 (the Jan. 10 message); IV, docs. 351 and 355 (cited by V, doc. 17).
+- FRUS 1964-68, IX, docs. 181 and 192 (East-West trade); XIV, doc. 194 (Hoover and the Consular Convention).
+- FRUS 1964-68, XXXIII, doc. 104 (the report's circulation); XXXIV, doc. 82 (NSAM 342); XI, doc. 173 nn.2, 4 (NIE 11-8-65, JCSM-742-66).
+- George McGhee, At the Creation of a New Germany, pp. 204-205 (XV, doc. 195 n.1); no card yet.
+- Johnson Library, National Security File, Subject File, East-West Institute (XIV, doc. 191 n.3).
+- FRUS 1961-63, XVII, doc. 230 (Mason's report, March 1962).

@@ -32,7 +32,7 @@ The list was made from the headnotes and footnotes of the 24 documents, unit by 
 
 ## People rows added (sources/people.yaml)
 
-francis-lambert, geba, harold-v-hendrix, john-adams (the merger: the same man as john-j-adams; the row is to come out), warren-wooster.
+francis-lambert, geba, harold-v-hendrix, john-adams (the merger: the same man as john-j-adams; row taken out), warren-wooster.
 
 ## Merger
 

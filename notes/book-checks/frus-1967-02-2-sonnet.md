@@ -1,6 +1,6 @@
 # FRUS 1964-68 documents of Feb. 7-9, 1967 (`notes/frus-reading/1967-02-2.tsv`): reading note
 
-Sonnet reader, Dec. 23, 2026. Patch `inbox/2026-12-23-frus-1967-02-2-sonnet.yaml`: 78 new entries, `primary` on 7 entries in the tree and added words on 3. Witnesses `inbox/witnesses/2026-12-23-frus-1967-02-2-sonnet.yaml` (24 rows, one a document). New rows in `sources/people.yaml`: rene-tron, james-bormann, murray, kmiecik, birecki, jack-fisher, von-staden, hans-arnold, weber, soenksen, norwood.
+Sonnet reader, Dec. 23, 2026. Patch `inbox/2026-12-23-frus-1967-02-2-sonnet.yaml`: 78 new entries, `primary` on 7 entries in the tree and added words on 3. At the merge (Sonnet merger): three adds dropped for entries already made (`cal.1967-02-07.spain` for `cal.1967-01-30.spain`; `cal.1967-02-08.romania` for `cal.1967-01-31.west-germany`; `cal.1967-01-05.foreign-aid-4` for `cal.1967-01-05.foreign-aid-3`), the document a `primary` on each; seven entries added (the Senate committee's receipt of Jan. 17, and six over-long lines split); three entries moved to `africa-algeria-morocco`. Witnesses `inbox/witnesses/2026-12-23-frus-1967-02-2-sonnet.yaml` (24 rows, one a document). New rows in `sources/people.yaml`: james-bormann, murray, kmiecik, birecki, jack-fisher, hans-arnold, weber, soenksen (rene-tron, von-staden and norwood taken out: held as tron-rene-a, berndt-von-staden, bernard-norwood).
 
 ## The copy
 
@@ -39,5 +39,5 @@ The list was made by reading each document and footnote for a dated act, word or
 ### National
 
 - The unprinted records the footnotes name are in the entries' "To check".
-- Day or place to be settled from other records: the establishment of West German-Romanian relations (`cal.1967-02-08.romania`, "By Feb. 8"); which Bundy sat with Wheeler on Feb. 9 (V 47 n.2; `cal.1967-02-09.vietnam-air-war-3`); Murray's first name (V 46); who "Jack Fisher" is (XVII 126); whether the Feb. 10-11 advisers' review on the Near East met (XXI 18).
+- Day or place to be settled from other records: which Bundy sat with Wheeler on Feb. 9 (V 47 n.2; `cal.1967-02-09.vietnam-air-war-3`); Murray's first name (V 46); who "Jack Fisher" is (XVII 126); whether the Feb. 10-11 advisers' review on the Near East met (XXI 18).
 - Goldberg's Howard University speech, Feb. 10, 1967 (XXXIII 409 n.3): text to be read.
