@@ -154,6 +154,13 @@ ACTS = {"y": (CIRCLE, "favorable action"), "x": (CROSS, "unfavorable action"), "
         "#": ("#", "inaction would be favorable"), ".": ("", "")}
 
 
+def _law(pl):
+    """A public law's number, linked to it in the Statutes at Large (publaw.py)."""
+    from . import publaw
+    m = re.match(r"\[([^\]]+)\]\((.*)\)$", publaw.stat(str(pl)) or "")
+    return f'<a href="{esc(m[2])}" title="{esc(m[1])}">{_tie(pl)}</a>' if m else _tie(pl)
+
+
 def counts(D):
     """[(subject, requests, approved)] of a President's requests, counted from the list."""
     return [(s["name"], len(s["requests"]), sum(r["acts"][4:5] == "y" for r in s["requests"])) for s in D["subjects"]]
@@ -191,7 +198,7 @@ def _requests(key, D):
                            + f'>{ACTS[a][0]}</td>' for a in r["acts"])
             rows.append(f'<tr><td class="bxq"><span class="bxi">{i + 1}.</span> {esc(smarten(r["ask"]))}{"*" if r.get("again") else ""}'
                         + (f'<span class="bxn">{src}</span>' if src else "") + f'</td>{acts}'
-                        f'<td class="bxl">{_tie(r["pl"]) if r.get("pl") else ""}</td></tr>')
+                        f'<td class="bxl">{_law(r["pl"]) if r.get("pl") else ""}</td></tr>')
     note = f'<p class="bln">{esc(smarten(D["note"].rstrip()))}</p>' if D.get("note") else ""
     return ('<div class="bl"><div class="blw"><table class="bxr"><thead><tr><th>Subject</th><th>Requests</th><th>Approved</th>'
             f'<th>Percent</th></tr></thead><tbody>{tops}</tbody></table></div>'

@@ -1,0 +1,9 @@
+# Public laws: the Statutes at Large and the Code of the day
+
+The owner, Dec. 23, 2026: "a script that identifies PLs and appends and links their U.S. Stat. pincites and then-current U.S. Code pincites (positive law or otherwise)". How each cite is formed: the STYLE at the head of `tools/bib/publaw.py`.
+
+- `python3 tools/statutes/cite_laws.py --report FILE`: a trial; it changes nothing. It finds each public law named by number and writes in FILE what it would put after it, and below that what it leaves alone and why. `--write` makes the changes. Running it twice changes nothing the second time. Run it after a join of the sessions' branches, never on a branch others are merging into.
+- In an entry's line the Statutes page alone is written; its footnote gives the Code, made by the build from that link, so every law already cited by its page has it and nothing is stored. In a note both are written. In the reference lists the Code follows the law's cite.
+- "Then-current" is the edition or supplement of the Code that first printed the law: "42 U.S.C. §§ 2000a–2000h-6 (1964)", "15 U.S.C. § 662 (1958 Supp. II)", linked to the Library of Congress's scan of the chapter. The reader need not write it; a reader who does copies that form.
+- `python3 tools/statutes/make_laws.py --cache DIR` makes the data, `sources/public-laws.json`: every public law of 1958 to 1974 from govinfo's volume records, and the Code sections of those the lists cite, from the Code's Table III. Run it again when new laws are cited; it needs the network and about half a minute.
+- Table III is today's. A section moved since is put back by the Law Revision Counsel's charts, and every section is checked against the Library's index of the edition of the day. An act rewritten since, whose first sections Table III no longer shows, gets no Code cite and is named in the report: look it up in the edition of the day and write the cite by hand.

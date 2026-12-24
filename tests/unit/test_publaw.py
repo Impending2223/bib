@@ -1,0 +1,94 @@
+"""The Statutes and Code cites of public laws (tools/bib/publaw.py, tools/statutes/)."""
+import importlib.util
+import os
+
+import pytest
+
+from bib import executive, publaw, store
+
+REPO = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+
+
+@pytest.fixture(autouse=True)
+def the_data(monkeypatch):
+    """The series' own files, which the fixture's root has not."""
+    monkeypatch.setattr(store, "ROOT", REPO)
+    monkeypatch.setattr(publaw, "_D", {})
+    monkeypatch.setattr(publaw, "_BY", {})
+    monkeypatch.setattr(executive, "_USC", None)
+
+
+def script(name):
+    s = importlib.util.spec_from_file_location(name, os.path.join(REPO, "tools", "statutes", name + ".py"))
+    m = importlib.util.module_from_spec(s)
+    s.loader.exec_module(m)
+    return m
+
+
+def plain(x):
+    import re
+    return re.sub(r"\]\([^)]*\)", "]", x)
+
+
+@pytest.mark.parametrize("day, want", [("1958-08-23", "(1958)"), ("1960-07-06", "(1958 Supp. II)"), ("1963-12-31", "(1958 Supp. V)"),
+                                       ("1964-07-02", "(1964)"), ("1965-08-06", "(1964 Supp. I)"), ("1970-01-01", "(1964 Supp. V)"),
+                                       ("1970-12-31", "(1970)"), ("1972-02-07", "(1970 Supp. II)")])
+def test_the_printing_of_the_day(day, want):
+    assert publaw.label(*publaw.edition(day)) == want
+
+
+def test_sections_in_the_codes_order():
+    ss = ["2000a-4", "2000h-6", "2000a", "2349z", "2349aa", "1999", "2000a-10"]
+    assert sorted(ss, key=publaw.key) == ["1999", "2000a", "2000a-4", "2000a-10", "2000h-6", "2349z", "2349aa"]
+    assert publaw.sections("1101 nt, 1651-1656, 2000a-1, 2292f to 2292q") == [
+        ("1101", True, "1101"), ("1651", False, "1656"), ("2000a-1", False, "2000a-1"), ("2292f", False, "2292q")]
+
+
+def test_a_new_chapter_is_a_run_and_moved_sections_go_back():
+    assert plain(publaw.code("89-110")) == "[42 U.S.C. §§ 1971, 1973–1973p] (1964 Supp. I)"          # today's Title 52
+    assert plain(publaw.code("88-352")).startswith("[42 U.S.C. §§ 2000a–2000h-6]")
+    assert plain(publaw.code("88-365")) == "[49 U.S.C. §§ 1601–1611] (1964)"
+    assert "uscode1964-009042021" in publaw.code("88-352")
+
+
+def test_a_section_is_pinned():
+    assert plain(publaw.stat("88-352", "703")) == "[78 Stat. 241, 255]"
+    assert publaw.stat("88-352", "703").endswith("STATUTE-78-Pg241.pdf#page=15)")
+    assert plain(publaw.code("88-352", "703")) == "[42 U.S.C. § 2000e-2] (1964)"
+
+
+def test_what_is_not_told():
+    assert publaw.code("88-408") is None and not publaw.rewritten("88-408")      # the Gulf of Tonkin resolution: uncodified
+    assert publaw.code("89-10") is None and publaw.rewritten("89-10")            # the school-aid act: rewritten whole
+    assert publaw.code("91-604") is None and publaw.rewritten("91-604")          # clean air: moved to numbers of 1977
+    assert plain(publaw.code("89-329")) == "[20 U.S.C. §§ 1001–1144] (1964 Supp. I)"      # in part: its new chapter
+
+
+def test_the_law_a_link_names():
+    assert publaw.at(74, 330, "https://x/STATUTE-74-Pg330-2.pdf") == "86-592"
+    assert publaw.at(74, 330) is None                                             # two laws begin on the page
+
+
+def test_the_script_writes_once():
+    m, said = script("cite_laws"), []
+    say = lambda why, what: said.append(why)
+    line = "Eisenhower signs P.L. 86-502: S. 2611, a bill."
+    es = m.edits(line, "c", False, say)
+    new = m.put(line, es)
+    assert plain(new) == "Eisenhower signs P.L. 86-502, [74 Stat. 196]: S. 2611, a bill."
+    assert m.edits(new, "c", False, say) == []
+    note = "CQ (Public Law 88-365). To check: Public Law 86-592 (cited)."
+    once = m.put(note, m.edits(note, "n", False, say))
+    assert plain(once) == "CQ (Public Law 88-365, [78 Stat. 302], [49 U.S.C. §§ 1601–1611] (1964)). To check: Public Law 86-592 (cited)."
+    assert m.edits(once, "n", False, say) == []
+    assert plain(m.put(note, m.edits(note, "n", False, say, {"88-365"}))).startswith("CQ (Public Law 88-365, [78 Stat. 302]).")
+    assert m.edits("Kennedy signs P.L. 88-138 to 88-147.", "c", False, say) == [] and "in a run of laws" in said
+    assert m.edits('He said "Public Law 88-365 is dead" today.', "c", False, say) == [] and "in a quotation" in said
+
+
+def test_a_cite_already_there_is_linked_and_checked():
+    m, said = script("cite_laws"), []
+    say = lambda why, what: said.append(why)
+    t = "The Act, P.L. 88-258, 77 Stat. 857, is approved."
+    assert plain(m.put(t, m.edits(t, "c", False, say))) == "The Act, P.L. 88-258, [77 Stat. 857], is approved."
+    assert m.edits("P.L. 88-258, 77 Stat. 9.", "c", False, say) == [] and "the text gives another page" in said
