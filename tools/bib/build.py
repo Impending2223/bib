@@ -1967,7 +1967,7 @@ def _run(series, which=None, state=None):
         nonlocal written
         from . import lives
         got = lives.pages(series, lk(), os.path.join(TEMPLATES, "list.html"))
-        written += joined(par.each(apart(put_one), got.items(), 4))
+        written += joined(par.each(apart(lambda name: put_one((name, got[name]))), list(got), 4))
 
     def places_pages():                  # a page a place (tools/bib/placepages.py): first, so that the threads' index
         nonlocal written                  # lists the parts the build divided

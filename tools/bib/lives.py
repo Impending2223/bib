@@ -3346,7 +3346,8 @@ def pages(series, linker, template):
     for p in allp:
         by_letter.setdefault(letter_of(p), []).append(p)
     filed = {key_of(p["name"]): letter_of(p) for p in allp}
-    out, aliases = {}, {}
+    from . import par
+    out, aliases = par.Packed(), {}                  # compressed until they are written (par.py, STYLE 4)
     index = ["<h1>Names</h1>"] + INTRO + [f'<p class="logic">{len(allp):,} persons.</p>']
     seq = PG.names_sequence(sorted(by_letter))       # every page in order: a letter, or its ranges (STYLE 7)
 
@@ -3413,7 +3414,7 @@ def pages(series, linker, template):
         ys[0] = (ys[0][0], ys[0][1] + sum(len(h.encode("utf-8")) + 1 for h in head))
         ys[-1] = (ys[-1][0], ys[-1][1] + sum(len(h.encode("utf-8")) + 1 for h in tail))
         return {"letter": letter_of(p), "name": re.sub(r"<[^>]+>", "", p["name"]), "years": [list(y) for y in ys]}
-    from . import build, par
+    from . import build
     order = []                           # the persons as the pages come to them, their entries made over the
     for L in sorted(by_letter):          # processors (par.py), taken up a page at a time
         for pg in [x[0] for x in seq if x[2] == L]:
@@ -3465,7 +3466,7 @@ def pages(series, linker, template):
             for p in mine:
                 try:
                     if yr:
-                        main.append("\n".join(years_of(p, yr[0])[0][pg]))
+                        main.append("\n".join(years_of(p, yr[0])[0].pop(pg)))      # each piece taken once
                         alone = (key_of(p["name"]), len(main[-1].encode("utf-8")))
                     elif len(mine) == 1 and split:       # alone on a page: measured by year, for the plan
                         head, life, tail = pieces(p)
@@ -3490,10 +3491,10 @@ def pages(series, linker, template):
                             "if(t)location.replace(t);})();</script>")
             if yr:                       # an anchor another page of his years holds, sent there
                 main.append(PG.years_script(yr[1], pg, in_years.get(str(yr[0]["only"]), ({}, {}))[1]))
-            out[f"{pg}.html"] = wrap(template, title, main)
+            out[f"{pg}.html"] = html = wrap(template, title, main)
             if alone and alone[0] in measured:           # the page's bytes around his entry
                 m = measured[alone[0]]
-                m["fixed"] = max(m.get("fixed") or 0, len(out[f"{pg}.html"].encode("utf-8")) - alone[1])
+                m["fixed"] = max(m.get("fixed") or 0, len(html.encode("utf-8")) - alone[1])
         for part in PG.names_parts(L) or []:     # a person in years: his old page forwards (pages.py, STYLE 6)
             if part.get("years"):
                 k = str(part["only"])
