@@ -5794,3 +5794,12 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - Foreign: FRUS 1961-63, IX, doc. 46 n.3: no record found of Strauss's visit due July 14 (`cal.1961-07-09.west-germany`).
 - To settle: `cal.1961-07-05.west-germany-2`: Rusk writes of "our meeting yesterday" (July 8); doc. 46 n.0 dates the President's request July 5.
 - To settle: `cal.1961-05-19.latin-america-3`: Berle's July 7 report says the Defense draft went to the NSC; `cal.1961-06-28.latin-america` has memoranda indicating it did not.
+
+## FRUS documents of July 10-13, 1961 (`notes/frus-reading/1961-07-3.tsv`; frus-1961-07-3, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1961-07-3-sonnet.md)
+
+- `cal.1961-07-12.pakistan`, `cal.1961-07-13.pakistan`: the memoranda of the July 12 and 13 Kennedy-Ayub talks, and of Johnson's July 15 talk with Ayub (Kennedy Library, NSF, Countries Series, Pakistan).
+- `cal.1961-06-12.jordan`, `cal.1961-06-24.lebanon`: the replies, telegram 1154 from Amman and telegram 4 from Beirut (Central Files 611.80).
+- `cal.1961-07-20.testing-2`: McCloy's telegram 205 (Central Files 600.0012/7-2061).
+- `cal.1961-07-11.vietnam-3`: FRUS 1961-63, I, doc. 90.
+- `cal.1961-07-10.law-of-the-sea`: the closing day of the Canberra Meeting.
+- `cal.1960-03-29.defense-soviet-forces`: NIE 11-3-60 itself not read.
