@@ -4131,3 +4131,13 @@ Undated in the book, for another source:
 - The Congressional Record pages of the Mar. 29 floor speeches, and Paul Hope in the *Washington Star*, Mar. 28 (`cal.1965-03-29.alabama-3`, `cal.1965-03-29.baker`, `cal.1965-03-29.congress`).
 - The *Washington Post*, Apr. 21, 1965, in print (`cal.1965-04-21.alabama`); the *Tuscaloosa News* photograph of the rally (`cal.1965-04-24.alabama`); the *Birmingham Post-Herald*, May 1 (`cal.1965-05-01.alabama`).
 - The day of Scoggins's order, struck out (`cal.1965-04-25.alabama`): a less redacted release.
+
+## FBI file 44-28601 (Liuzzo), parts 4, 7, 8 (liuzzob, e, f, Sonnet readers, merged Dec. 24, 2026)
+- Part 1 of the file: not in the owner's Drive.
+- Detroit News, Mar. 26, and Detroit Free Press, Mar. 27, 1965: quoted in the Detroit report, not read.
+- Cited by the file, not held: Shroder to Rosen (Mar. 27), Rosen to Belmont (Mar. 30 and Apr. 2), Baumgardner to Sullivan (Mar. 31), Hoover's enclosure to Watson (Apr. 1; Johnson Library).
+- The day of Liuzzo's letter to the Detroit Free Press on the Hoffa prosecution (part 4, p. 103; part 7a, p. 55).
+- Part 7a, section IV, on the shooting itself: its pages withheld. The American Oil charge tickets of Mar. 25 (part 7b, p. 46): no result in part 7.
+- The results of the Laboratory's cartridge-case comparison of Apr. 9 are not in part 8.
+- The Detroit News clipping of May 17 (part 8, l8b, p. 40), too faint to read.
+- The papers and days of the clippings at part 8, l8b, pp. 55-58 and 60 (Thigpen, the sign, Cherry, Mayes, the segregationist page).
