@@ -1011,7 +1011,7 @@ entries:
     follows:
       - cal.1966-11-29.defense-abm
     c: 'The Joint Chiefs to McNamara on his draft Nike-X memorandum for the President, sent for comment Nov. 29: they reject its rationale on the fit of assured destruction and damage limiting, on how far Soviet missile choices turn on a U.S. ABM, and hold a U.S. defense would reduce the risk of Soviet attack; they reaffirm deployment now, for operation in fiscal 1972.{1} The system reaffirmed: Nike-X as DEPEX II, against the evolving Soviet and Chinese threat.{2} As McNamara reports it, the Nike-X urged: area defense of the continental United States and local defense of 25 cities against a "low" Soviet threat.{3}'
-    n: 'McNamara to Johnson, [FRUS 1964–68, XI, doc. 173](https://history.state.gov/historicaldocuments/frus1964-68v11/d173) (the body and n.4; printed 1997). [FRUS 1964–68, X, doc. 149](https://history.state.gov/historicaldocuments/frus1964-68v10/d149) (JCSM–742–66, signed by Wheeler; n.3: the draft may be a later form of a 19-page "Draft II" of Nov. 18). Recalled in the Chiefs'' memorandum of Dec. 29, [FRUS 1964–68, X, doc. 162](https://history.state.gov/historicaldocuments/frus1964-68v10/d162) (DEPEX II). Made public: FRUS 1964–68, X (2001). Names: McNamara, Wheeler.'
+    n: 'McNamara to Johnson, [FRUS 1964–68, XI, doc. 173](https://history.state.gov/historicaldocuments/frus1964-68v11/d173) (the body and n.4). [FRUS 1964–68, X, doc. 149](https://history.state.gov/historicaldocuments/frus1964-68v10/d149) (JCSM–742–66, signed by Wheeler; n.3: the draft may be a later form of a 19-page "Draft II" of Nov. 18). Recalled in the Chiefs'' memorandum of Dec. 29, [FRUS 1964–68, X, doc. 162](https://history.state.gov/historicaldocuments/frus1964-68v10/d162) (DEPEX II). Made public: FRUS 1964–68, XI (1997), a note; the memorandum itself, X (2001). Names: McNamara, Wheeler.'
     src:
       c: 8ea2704f
       rows:
@@ -5666,6 +5666,13 @@ entries:
     c: U Thant reports that Cyprus has confirmed importing arms from Czechoslovakia for its police. Makarios later agrees to delay issuing them two months (day not given).
     n: '[FRUS 1964–68, XVI, doc. 247](https://history.state.gov/historicaldocuments/frus1964-68v16/d247) (n.2). Made public: FRUS 1964–68, XVI (2000) (the delay). To check: U.N. Doc. S/7611/Add.1 (cited by FRUS 1964–68, XVI, doc. 247 n.2). Names: U Thant, Makarios.'
     tags: [name:u-thant, name:makarios-iii]
+  - id: cal.1966-12-13.latin-america-venezuela
+    when: Dec. 13
+    date: '1966-12-13'
+    thread: latin-america-venezuela
+    c: 'Communists try to assassinate Gen. Roberto Morean Soto, Chief of the General Staff of the Venezuelan Army: he is wounded in a terrorist attack.'
+    n: '[FRUS 1964–68, XXXI, doc. 538](https://history.state.gov/historicaldocuments/frus1964-68v31/d538) (text and n.2). Names: Morean Soto. Check: the place.'
+    tags: [name:roberto-morean-soto]
   - id: cal.1966-12-14.europe-and-the-alliance
     when: Dec. 14–16
     date: '1966-12-14'
@@ -6158,6 +6165,21 @@ entries:
     c: Schnittker and colleagues brief the Poage mission before it leaves for India.
     n: '[FRUS 1964–68, XXV, doc. 410](https://history.state.gov/historicaldocuments/frus1964-68v25/d410). Made public: FRUS 1964–68, XXV (2000). See [[cal.1966-12-14.india-and-china-food]]. Names: Schnittker, Poage.'
     tags: [name:schnittker-john-a, name:poage-william-r]
+  - id: cal.1966-12-14.latin-america-venezuela
+    when: Dec. 14
+    date: '1966-12-14'
+    place: caracas
+    thread: latin-america-venezuela
+    follows:
+      - cal.1966-12-13.latin-america-venezuela
+    c: The Leoni government suspends certain constitutional guarantees and sends the military into the Central University in Caracas.
+    n: '[FRUS 1964–68, XXXI, doc. 538](https://history.state.gov/historicaldocuments/frus1964-68v31/d538) (text and n.2). Names: Leoni.'
+    tags: [name:leoni-raul]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1966-12-14.china-leadership-6
+        from: frus-1967-01-6-sonnet
   - id: cal.1966-12-15.king
     when: Dec. 15
     date: '1966-12-15'
@@ -8652,11 +8674,6 @@ entries:
       text:
         - 'FRUS (2004): both sides went on discussing a visit, but Frei never visited the United States as President of Chile ([FRUS 1964–68, XXXI, doc. 290](https://history.state.gov/historicaldocuments/frus1964-68v31/d290), n.2).'
     tags: [name:johnson-lyndon-b, name:frei-montalva-eduardo, ok:fields-place]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1966-12-20.latin-america-chile
-        from: frus-1967-01-5-sonnet
   - id: cal.1966-12-21.opinion
     when: Dec. 21
     date: '1966-12-21'
@@ -12772,3 +12789,18 @@ entries:
     c: Hassan II, on a visit to the USSR, turns down a number of Russian offers, for their ulterior motives and his refusal to take instructions from them at home. By his word to Laraki.
     n: '[FRUS 1964–68, XXIV, doc. 128](https://history.state.gov/historicaldocuments/frus1964-68v24/d128) (Laraki''s account). Made public: FRUS 1964–68, XXIV (1999). Names: Hassan II, Laraki. Check: the day; "seven weeks ago".'
     tags: [name:hassan-ii, name:laraki-ahmed]
+  - id: cal.1966-12.congo
+    when: Dec.
+    date: 1966-12
+    thread: congo
+    also: [belgium]
+    c: The Congo announces the takeover of the Union Minière without compensation; the company stops remitting foreign exchange, putting the Congo on the verge of economic collapse.
+    n: '[FRUS 1964–68, XXIII, doc. 488](https://history.state.gov/historicaldocuments/frus1964-68v23/d488) (n.2). Made public: FRUS 1964–68, XXIII (2013). Check: the day; the place.'
+  - id: cal.1966-12-31.foreign-aid
+    when: Dec. 31
+    date: '1966-12-31'
+    place: washington
+    thread: foreign-aid
+    c: 'Fowler to Johnson, a six-page memorandum on more money for the International Development Association: the sledding in Congress will not be easy, and it will probably take the President''s own intervention.'
+    n: '[FRUS 1964–68, IX, doc. 134](https://history.state.gov/historicaldocuments/frus1964-68v09/d134) (text and n.2). Made public: FRUS 1964–68, IX (1997). To check: Fowler to the President, Dec. 31, 1966 (cited by FRUS 1964–68, IX, doc. 134 n.2). Names: Fowler, Johnson. Check: the place.'
+    tags: [name:fowler-henry-h, name:johnson-lyndon-b]
