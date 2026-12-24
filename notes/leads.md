@@ -3870,3 +3870,10 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 - cal.1960-02-19.taiwan (the joint warning): the United Commentary 联合评论 of Kowloon, Feb. 19, 1960, for the full text and all the signers.
 - cal.1960-02-08.defense-8 (Pearson on Allen Dulles's testimony): which committee and day; the witness rows x.1960-01-29 and x.1960-02-24 are of the Preparedness subcommittees, the column names Armed Services.
 - cal.1960-01-16.congress-3 and -4: the Harvard study "Ideology and Foreign Affairs" in the Senate Foreign Relations Committee's print.
+
+## FRUS, June 12-15, 1961 (patch `2026-12-22-frus-1961-06-4-sonnet`; merger's copy, Dec. 24, 2026)
+
+### Foreign
+
+- cal.1961-06-17.testing: the U.S. aide-mémoire delivered at Moscow June 17, text in *Documents on Disarmament, 1961*, 189-195 (not read).
+- cal.1961-05-27.vietnam: Kennedy's May 29 letter to ambassadors and covering memorandum, *American Foreign Policy: Current Documents, 1961*, 1345-1347 (not read).
