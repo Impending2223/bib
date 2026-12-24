@@ -28,3 +28,9 @@ The list was made by going through each document and its footnotes beside the li
 ### Records not reached
 - FRUS 1964-68, XII, doc. 340 (the Harrington Lake talk, May 25) is on the list frus-1967-05-8; the visit is told there, not here.
 - FRUS 1964-68, XIX, doc. 64 and its n.2 (Rusk and Eban, May 25) are on the list frus-1967-05-8; join to cal.1967-05-25.middle-east.
+
+## Merger, preparation (before the merge)
+
+All 78 adds and the rewrite set beside the text of the 21 documents. Mended in the patch: wording and substance in about 35 entries; the held keys ansary-hushang, geva-joseph, parker-richard-b; "Johnson" as printed restored in XIX, 69 and 81; the parts of the rewritten line that only Drea gives named on its cite; XII, 341 n.5 (the House vote of Aug. 30, 1966) cited on cal.1966-08-30.transportation.
+
+At the merge: cal.1967-05-25.middle-east-six-day-war (Eugene Rostow and Eban) is told by frus-1967-05-8's entry on the dinner and private talk after Rusk (XIX, 64 n.2); make the add a cite there and drop its ledger row. leaveouts.py, fold.py and the people rows to follow.

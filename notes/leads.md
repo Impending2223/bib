@@ -4799,3 +4799,19 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - XIV, 214, n.1: the day the Walker was scraped (early May); Navy records (cal.1967-05.soviet-union).
 - VIII, 354, n.5: the file of George Brown's May 13 message, given as "ibid." (cal.1967-05-13.trade-3).
 - Other unprinted records named by the volumes stand under "To check:" in the entries and in the witness registry.
+
+## FRUS documents of May 19-20, 1967 (frus-1967-05-6, Dec. 24, 2026)
+
+- V, 175: Tab C, Bundy's revision of the Rostow draft of the Kosygin letter, not found (n.6) (cal.1967-05-19.vietnam-diplomacy).
+- XIV, 215, n.5: Thompson's telegram 5125 of May 25 and Rusk's May 28 message to Gromyko are only named; the mergers of frus-1967-05-8 to 05-11, which read XIX for those days, compare the thin entries (cal.1967-05-25.soviet-union, cal.1967-05-28.soviet-union).
+- V, 175, n.5: the lunch "the next day" after May 19, against telegram 5016 of May 19 (XIX, 15, n.2) (cal.1967-05-19.soviet-union-3).
+- XIX, 25: Eshkol's remarks on the Sixth Fleet, day not given (Israeli press, May 1967) (cal.1967-05-20.middle-east-six-day-war-6).
+- XIX, 26: the Al Ahram article of May 20, not read (cal.1967-05-20.middle-east-six-day-war-11).
+
+## FRUS documents of May 16-18, 1967 (frus-1967-05-5, Dec. 24, 2026)
+
+- XI, 197: U.S. Defense Nuclear Agency, *Operations Crosstie and Bowline* (DNA 6322F, 1985), and Seaborg's journal, vols. 14 and 15, for the Crosstie approvals (cal.1967-06-02.testing).
+- XIX, 10, n.6: U Thant's report of May 18, 1967, quoting the aide-memoire to the UAR, *Public Papers of the Secretaries-General*, VII, 424-33 (cal.1967-05-17.middle-east-six-day-war-3).
+- VIII, 124, nn.7-8: Margaret de Vries, *The International Monetary Fund, 1966-1971*, I, 132-33, and II, 15-29, the two outlines of Feb. 1967 (cal.1967-02-28.economy-gold).
+- XXX, 262, n.3: "Hong Kong: Guidelines for Policy and Operations," Nov. 1962, Policy Guidelines, Lot 67 D 396 (cal.1962-11.hong-kong).
+- XII, 131, n.3: 18 UST 1268, the U.S.-Italian science agreement of June 19, 1967 (cal.1967-06-19.italy).

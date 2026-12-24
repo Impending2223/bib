@@ -6509,7 +6509,7 @@ entries:
     thread: israel
     also: [middle-east-six-day-war]
     c: 'Jerusalem: a military parade for Israel''s independence day; the Prime Minister and the Chief of Staff speak threateningly of Syria.{1} By Rostow''s account, over the weekend Eshkol and the chief of staff threaten an attack if terrorist raids from Syria continue, and border tension mounts sharply.{2}'
-    n: '[FRUS 1964–68, XIX, doc. 4](https://history.state.gov/historicaldocuments/frus1964-68v19/d4). [[w.gaulle-discours-et-messages-5]], the chronology, 1967 (May 14). FRUS 1964–68, XVIII, [doc. 413](https://history.state.gov/historicaldocuments/frus1964-68v18/d413) (n.2: the parade to be held in Jerusalem May 15). Telegram 7544 from Cairo, May 16, 1967, [FRUS 1964–68, XIX, doc. 5](https://history.state.gov/historicaldocuments/frus1964-68v19/d5) ("yesterday''s Jerusalem parade"). Made public: FRUS 1964–68, XVIII (2000); FRUS 1964–68, XIX (2004). Check: the day of the two''s words; who the two are. Names: Eshkol.'
+    n: '[FRUS 1964–68, XIX, doc. 4](https://history.state.gov/historicaldocuments/frus1964-68v19/d4). [[w.gaulle-discours-et-messages-5]], the chronology, 1967 (May 14). FRUS 1964–68, XVIII, [doc. 413](https://history.state.gov/historicaldocuments/frus1964-68v18/d413) (n.2: the parade to be held in Jerusalem May 15). Telegram 7544 from Cairo, May 16, 1967, [FRUS 1964–68, XIX, doc. 5](https://history.state.gov/historicaldocuments/frus1964-68v19/d5) ("yesterday''s Jerusalem parade"). Made public: FRUS 1964–68, XVIII (2000); FRUS 1964–68, XIX (2004). Check: the day of the two''s words. Names: Eshkol.'
     src:
       c: d4581bd4
       rows:
@@ -6848,6 +6848,8 @@ entries:
     place: washington
     thread: middle-east-six-day-war
     also: [egypt]
+    follows:
+      - cal.1967-05-15.egypt-2
     c: 'State instructs Nes to see Foreign Minister Riad again: American concern at the rising tension; the U.S. has urged restraint on Israel, knows of no major change in its dispositions, and is urging restraint on Syria, where the UAR could help stop the terrorist incidents inflaming the border.'
     n: 'Telegram 7544 from Cairo, May 16, 1967, [FRUS 1964–68, XIX, doc. 5](https://history.state.gov/historicaldocuments/frus1964-68v19/d5) n.2. The instruction as n.2 summarizes it. Made public: FRUS 1964–68, XIX (2004). Names: Nes, Riad. Check: the place.'
     tags: [name:nes-david-g, name:riad-mahmoud]
@@ -7460,11 +7462,6 @@ entries:
     c: 'Helms: the Shah holds social and economic progress the final answer to communism, as Iran shows, and may propose development of southern Iran and the whole Gulf against the "liberation struggle"; he fears, like most in the region, that America lacks the ability and will to stay a great power and reliable ally, and Moscow and others will watch how he reads it. Learning American intentions will be his first aim.'
     n: 'Helms''s memorandum to McNamara, May 16, 1967, [FRUS 1964–68, XXII, doc. 197](https://history.state.gov/historicaldocuments/frus1964-68v22/d197). Made public: FRUS 1964–68, XXII (1999). See [[cal.1967-05-16.iran]]. Names: Helms, Pahlavi.'
     tags: [name:helms-richard, name:pahlavi-mohammed-reza]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-16.iran-2
-        from: frus-1967-05-5-sonnet
   - id: cal.1967-05-16.hong-kong
     when: May 16
     date: '1967-05-16'
@@ -7527,11 +7524,6 @@ entries:
     c: 'Saunders: Johnson has more than the usual stake in peace, to be spared sending troops to the Middle East while in Vietnam; wars of liberation on Israel''s borders and in South Arabia challenge the stand he has made there, and friends ask why terrorists are fought in Vietnam only. Contain them or lose the respect his courage won.'
     n: 'Saunders''s memorandum to Rostow, May 16, 1967, [FRUS 1964–68, XXI, doc. 20](https://history.state.gov/historicaldocuments/frus1964-68v21/d20). Made public: FRUS 1964–68, XXI (2000). See [[cal.1967-05-16.middle-east-2]]. Names: Saunders, Johnson.'
     tags: [name:saunders-harold-h, name:johnson-lyndon-b]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-16.vietnam-air-war
-        from: frus-1967-05-5-sonnet
   - id: cal.1967-05-16.middle-east-4
     when: May 16
     date: '1967-05-16'
@@ -7551,11 +7543,6 @@ entries:
     c: 'Saunders: development and justice move fewer voters but shape judgment of Johnson, who calls the Great Society his foreign policy; America''s constructive work is large, but politically it stands with the monarchies, "Zionism, imperialism and reaction," above all over a million Palestine refugees'' failure to win "recognition of their rights," which they lay to Johnson bowing to Zionist pressure and not making Israel meet its obligations.'
     n: 'Saunders''s memorandum to Rostow, May 16, 1967, [FRUS 1964–68, XXI, doc. 20](https://history.state.gov/historicaldocuments/frus1964-68v21/d20). Made public: FRUS 1964–68, XXI (2000). See [[cal.1967-05-16.middle-east-2]]. Names: Saunders, Johnson.'
     tags: [name:saunders-harold-h, name:johnson-lyndon-b]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-16.vietnam-air-war
-        from: frus-1967-05-5-sonnet
   - id: cal.1967-05-16.middle-east-6
     when: May 16
     date: '1967-05-16'
@@ -7575,12 +7562,6 @@ entries:
     c: 'On Saunders''s Feb. 26–Mar. 15 tour Riad told him bluntly: "You are working against us everywhere in the Middle East. You have chosen sides." Saunders: no argument will break Cairo''s suspicion, which makes Nasser all but impossible to work with; Nasser may understand only firmness backed by power; none reckons more coolly that now is not the time to take on Israel, but he may stop in South Arabia only if met by force.'
     n: 'Saunders''s memorandum to Rostow, May 16, 1967, [FRUS 1964–68, XXI, doc. 20](https://history.state.gov/historicaldocuments/frus1964-68v21/d20). Made public: FRUS 1964–68, XXI (2000). See [[cal.1967-05-16.middle-east-2]]. Names: Saunders, Riad, Nasser.'
     tags: [name:saunders-harold-h, name:riad-mahmoud, name:nasser-gamal-abdel]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-16.middle-east-3
-          - cal.1967-05-16.middle-east-6
-        from: frus-1967-05-5-sonnet
   - id: cal.1967-05-16.egypt-3
     when: May 16
     date: '1967-05-16'
@@ -7590,15 +7571,6 @@ entries:
     c: 'Saunders: if Egypt ever gets over revolutionary phobias and inferiority complexes, its 30 million people, economy, drive, pride and army make it unquestionably the Arab power; the UAR and Israel, together or apart, may hold the key to the region''s future; breaking with Nasser would not serve the President.'
     n: 'Saunders''s memorandum to Rostow, May 16, 1967, [FRUS 1964–68, XXI, doc. 20](https://history.state.gov/historicaldocuments/frus1964-68v21/d20). Made public: FRUS 1964–68, XXI (2000). See [[cal.1967-05-16.middle-east-2]]. Names: Saunders, Nasser.'
     tags: [name:saunders-harold-h, name:nasser-gamal-abdel]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-16.egypt
-          - cal.1967-05-16.israel
-          - cal.1967-05-16.middle-east-six-day-war-5
-          - cal.1967-05-16.middle-east-4
-          - cal.1967-05-16.middle-east-6
-        from: frus-1967-05-5-sonnet
   - id: cal.1967-05-16.saudi-arabia
     when: May 16
     date: '1967-05-16'
@@ -7609,11 +7581,6 @@ entries:
     c: 'Saunders: Faisal''s concern is Nasser''s foothold in Yemen and move into South Arabia as Britain leaves, Nasser to him the agent of communism against moderates; failure to oppose would cast doubt on America''s commitment to Saudi integrity. He backs the war in Vietnam, cannot understand American hesitation to oppose openly the terrorism beginning in Saudi Arabia, and calls the bridge to Nasser a failure.'
     n: 'Saunders''s memorandum to Rostow, May 16, 1967, [FRUS 1964–68, XXI, doc. 20](https://history.state.gov/historicaldocuments/frus1964-68v21/d20). Made public: FRUS 1964–68, XXI (2000). See [[cal.1967-05-16.middle-east-2]]. Names: Saunders, Faisal, Nasser.'
     tags: [name:saunders-harold-h, name:faisal-ibn-abd-al-aziz-al-saud, name:nasser-gamal-abdel]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-16.middle-east-6
-        from: frus-1967-05-5-sonnet
   - id: cal.1967-05-16.jordan
     when: May 16
     date: '1967-05-16'
@@ -7624,11 +7591,6 @@ entries:
     c: 'In Jordan Hussein told Saunders the moderates'' break with Nasser is complete, though he once thought Jordan must back him to the hilt. Wasfi Tell: "It''s time for you to choose sides"; radicalism wanes and Nasser must moderate or be replaced; the Jordanians: only a firm stand against him halts subversion, buys time for Arabs to accept Israel and lets development proceed.'
     n: 'Saunders''s memorandum to Rostow, May 16, 1967, [FRUS 1964–68, XXI, doc. 20](https://history.state.gov/historicaldocuments/frus1964-68v21/d20). Made public: FRUS 1964–68, XXI (2000). See [[cal.1967-05-16.middle-east-2]]. Names: Hussein, Saunders, Nasser, Tell.'
     tags: [name:hussein-ibn-talal, name:saunders-harold-h, name:nasser-gamal-abdel, name:tell-wasfi]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-16.middle-east-6
-        from: frus-1967-05-5-sonnet
   - id: cal.1967-05-16.jordan-2
     when: May 16
     date: '1967-05-16'
@@ -7639,11 +7601,6 @@ entries:
     c: 'West Bank Palestinians told Saunders they show no resignation: "We have been wronged. America must acknowledge that our rights have been violated. President Johnson is a just man; he will help." The bitterest join the Liberation Army and Fatah''s saboteurs; even the prosperous say they will never forget.'
     n: 'Saunders''s memorandum to Rostow, May 16, 1967, [FRUS 1964–68, XXI, doc. 20](https://history.state.gov/historicaldocuments/frus1964-68v21/d20). Made public: FRUS 1964–68, XXI (2000). See [[cal.1967-05-16.middle-east-2]]. Names: Saunders, Johnson.'
     tags: [name:johnson-lyndon-b, name:saunders-harold-h]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-16.vietnam-air-war
-        from: frus-1967-05-5-sonnet
   - id: cal.1967-05-16.syria
     when: May 16
     date: '1967-05-16'
@@ -7663,12 +7620,6 @@ entries:
     c: 'In Israel Eshkol told Saunders of his agony when mines take lives: limited force may be the only answer. Rabin and Foreign Office officials: America and Russia have drawn the limits of communism in Europe, northeast Asia, Latin America and Southeast Asia; draw them in the Middle East, where the new Soviet offensive must be stopped, South Arabia the turning point.'
     n: 'Saunders''s memorandum to Rostow, May 16, 1967, [FRUS 1964–68, XXI, doc. 20](https://history.state.gov/historicaldocuments/frus1964-68v21/d20). Made public: FRUS 1964–68, XXI (2000). See [[cal.1967-05-16.middle-east-2]]. Names: Eshkol, Saunders, Rabin.'
     tags: [name:eshkol-levi, name:saunders-harold-h, name:rabin-yitzhak]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-16.middle-east-3
-          - cal.1967-05-16.egypt-2
-        from: frus-1967-05-5-sonnet
   - id: cal.1967-05-16.israel-3
     when: May 16
     date: '1967-05-16'
@@ -7679,14 +7630,6 @@ entries:
     c: 'Saunders: the Israelis, holding Nasser and Moscow hand in hand in South Arabia, admit him the most restrained Arab leader toward them and, doubting he can be bought off, do not object to America keeping a foot in Cairo''s door.'
     n: 'Saunders''s memorandum to Rostow, May 16, 1967, [FRUS 1964–68, XXI, doc. 20](https://history.state.gov/historicaldocuments/frus1964-68v21/d20). Made public: FRUS 1964–68, XXI (2000). See [[cal.1967-05-16.middle-east-2]]. Names: Saunders, Nasser.'
     tags: [name:saunders-harold-h, name:nasser-gamal-abdel]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-16.middle-east-4
-          - cal.1967-05-16.middle-east-6
-          - cal.1967-05-16.egypt-2
-          - cal.1967-05-16.saudi-arabia
-        from: frus-1967-05-5-sonnet
   - id: cal.1967-05-16.egypt-4
     when: May 16
     date: '1967-05-16'
@@ -7697,17 +7640,6 @@ entries:
     c: 'Saunders: the pull is to confront Nasser, with warnings that otherwise America loses stature; nearly all its own people there say talk beats fighting. The task is to halt aggression without confrontation or appeasement, turning on how to deal with Nasser and what to do in Aden. America cannot afford to give up on the UAR; put relations with Nasser back in perspective first. Whether an open showdown or cooperation serves Johnson better is to be weighed decision by decision in the next weeks.'
     n: 'Saunders''s memorandum to Rostow, May 16, 1967, [FRUS 1964–68, XXI, doc. 20](https://history.state.gov/historicaldocuments/frus1964-68v21/d20). Made public: FRUS 1964–68, XXI (2000). See [[cal.1967-05-16.middle-east-2]]. Names: Saunders, Nasser.'
     tags: [name:saunders-harold-h, name:nasser-gamal-abdel]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-16.vietnam-air-war
-          - cal.1967-05-16.middle-east-5
-          - cal.1967-05-16.middle-east-6
-          - cal.1967-05-16.egypt-3
-          - cal.1967-05-16.saudi-arabia
-          - cal.1967-05-16.jordan-2
-          - cal.1967-05-16.israel-3
-        from: frus-1967-05-5-sonnet
   - id: cal.1967-05-16.egypt-5
     when: May 16
     date: '1967-05-16'
@@ -7718,14 +7650,6 @@ entries:
     c: 'Saunders: wheat is dead for now after Nasser withdrew the request and humiliated Americans in Yemen; other economic help is possible; the suspicion that America works to unseat him must be broken at the top, success not assured.'
     n: 'Saunders''s memorandum to Rostow, May 16, 1967, [FRUS 1964–68, XXI, doc. 20](https://history.state.gov/historicaldocuments/frus1964-68v21/d20). Made public: FRUS 1964–68, XXI (2000). See [[cal.1967-05-16.middle-east-2]]. Names: Saunders, Nasser.'
     tags: [name:saunders-harold-h, name:nasser-gamal-abdel]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-16.middle-east-6
-          - cal.1967-05-16.saudi-arabia
-          - cal.1967-05-16.israel-3
-          - cal.1967-05-16.egypt-4
-        from: frus-1967-05-5-sonnet
   - id: cal.1967-05-16.middle-east-south-arabia
     when: May 16
     date: '1967-05-16'
@@ -7736,12 +7660,6 @@ entries:
     c: 'Saunders: a pro-Nasser takeover of South Arabia and Aden is the second problem; even the British doubt they can avoid chaos, though Wilson''s government is set to leave on schedule with new flexibility, the matter stirring Labour and Parliament; Johnson may press Wilson to hold to it next month. The NSC takes it up May 24.'
     n: 'Saunders''s memorandum to Rostow, May 16, 1967, [FRUS 1964–68, XXI, doc. 20](https://history.state.gov/historicaldocuments/frus1964-68v21/d20). Made public: FRUS 1964–68, XXI (2000). See [[cal.1967-05-16.middle-east-2]]. Names: Saunders, Wilson, Johnson.'
     tags: [name:saunders-harold-h, name:wilson-harold, name:johnson-lyndon-b]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-16.vietnam-air-war
-          - cal.1967-05-16.egypt-4
-        from: frus-1967-05-5-sonnet
   - id: cal.1967-05-17.cities-and-housing
     when: May 17
     date: '1967-05-17'
@@ -8112,11 +8030,6 @@ entries:
     c: 'Deming: the plan draws out what Germany should have pressed at Munich on Apr. 17; instead it gave in far to French repayment. Until the Apr. 22 meeting the Bundesbank''s man, the Deputies'' chairman, had strongly backed a reserve unit, though the economics ministry had shown interest in drawing rights.'
     n: 'Deming''s memorandum to McCloy, May 17, 1967, [FRUS 1964–68, VIII, doc. 124](https://history.state.gov/historicaldocuments/frus1964-68v08/d124). Made public: FRUS 1964–68, VIII (1998). See [[cal.1967-05-17.economy-gold]]. Names: Deming, Emminger.'
     tags: [name:deming-frederick-l, name:emminger-otmar]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-17.jobs-and-wages
-        from: frus-1967-05-5-sonnet
   - id: cal.1967-05-17.economy-gold-4
     when: May 17
     date: '1967-05-17'
@@ -8127,11 +8040,6 @@ entries:
     c: 'Deming: a veto by the Common Market voting as one would be tragic, France dictating it, though German and Italian experts would see a need for reserves far sooner. Germany''s stance in the next three months will decide much; the U.S. will not take a weak plan to get agreement in September, though a breakdown carries risks it should bring home to Bonn.'
     n: 'Deming''s memorandum to McCloy, May 17, 1967, [FRUS 1964–68, VIII, doc. 124](https://history.state.gov/historicaldocuments/frus1964-68v08/d124). Made public: FRUS 1964–68, VIII (1998). See [[cal.1967-05-17.economy-gold]]. Names: Deming.'
     tags: [name:deming-frederick-l]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-17.economy-gold-2
-        from: frus-1967-05-5-sonnet
   - id: cal.1967-05-17.economy-gold-5
     when: May 17
     date: '1967-05-17'
@@ -8178,11 +8086,6 @@ entries:
     c: 'Popper to Rusk: Thant''s statement weakens the case for keeping UNEF over Cairo''s objection; whether it must leave when consent is withdrawn has no precedent. Neither Thant nor the contributors are likely to want a test of will; USUN wants delay by all means; if nothing eases, Goldberg will ask leave to seek a Security Council meeting, and others suggest the General Assembly. The U.S., Britain, France and the Soviets are to consult that day.'
     n: 'Popper''s memorandum to Rusk, May 17, 1967, [FRUS 1964–68, XIX, doc. 10](https://history.state.gov/historicaldocuments/frus1964-68v19/d10). Drafted May 17, evidently sent May 18; Big Four consultations expected. Check: the place. Made public: FRUS 1964–68, XIX (2004). Names: Popper, Rusk, U Thant, Goldberg.'
     tags: [name:popper-david-h, name:rusk-dean, name:u-thant, name:goldberg-arthur-j]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-17.middle-east-six-day-war-2
-        from: frus-1967-05-5-sonnet
   - id: cal.1967-05-17.middle-east-six-day-war-5
     when: May 17
     date: '1967-05-17'
@@ -8223,13 +8126,6 @@ entries:
     c: 'Johnson approves the message to Eshkol by telephone, 6 p.m.; on Rostow''s memorandum: "Call me. L."'
     n: 'Rostow''s memorandum to Johnson, May 17, 1967, [FRUS 1964–68, XIX, doc. 7](https://history.state.gov/historicaldocuments/frus1964-68v19/d7). The order: after [[cal.1967-05-17.middle-east-six-day-war-5]], the approval answers the memorandum. Made public: FRUS 1964–68, XIX (2004). See [[cal.1967-05-17.middle-east-six-day-war-5]]. Names: Johnson, Eshkol, Rostow.'
     tags: [name:johnson-lyndon-b, name:eshkol-levi, name:rostow-walt-w]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-17.middle-east-six-day-war-5
-          - cal.1967-05-17.middle-east-six-day-war-6
-          - cal.1967-05-17.middle-east-six-day-war-7
-        from: frus-1967-05-5-sonnet
   - id: cal.1967-05-17.middle-east-six-day-war-9
     when: May 17
     date: '1967-05-17'
@@ -8242,12 +8138,6 @@ entries:
     c: 'Johnson to Eshkol, 7 p.m.: deeply concerned; America has told Damascus and Cairo and works in the U.N. Israel''s patience is tried by border incidents, but avoid any action that would add to the violence; consult closely; "I cannot accept any responsibilities on behalf of the United States for situations which arise as the result of actions on which we are not consulted."'
     n: 'Telegram 196541 to Tel Aviv, May 17, 1967, [FRUS 1964–68, XIX, doc. 8](https://history.state.gov/historicaldocuments/frus1964-68v19/d8). The order: after [[cal.1967-05-17.middle-east-six-day-war-8]], approved at 6 p.m., sent at 7. Sent to Tel Aviv; drafted and approved by Rusk, cleared by Battle and, with changes, by Walt Rostow. Made public: FRUS 1964–68, XIX (2004). See [[cal.1967-05-17.middle-east-six-day-war-8]]. Names: Johnson, Eshkol.'
     tags: [name:johnson-lyndon-b, name:eshkol-levi]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-17.opinion-2
-          - cal.1967-05-17.middle-east-six-day-war-8
-        from: frus-1967-05-5-sonnet
   - id: cal.1967-05-17.iran
     when: May 17
     date: '1967-05-17'
@@ -8256,11 +8146,6 @@ entries:
     c: 'Rostow to Johnson: the Shah, to dine with Johnson after their office meeting on June 12, wants another next day. Rostow would resist a second talk on any but a State visit, but there is much to say to a man worth talking to, invited so that he knows Johnson sees the changes in the Middle East; he favors it, off the schedule, or waiting to see, though scheduling now gains if Johnson is likely to agree. Johnson approves a second meeting.'
     n: 'Rostow''s memorandum to Johnson, May 17, 1967, [FRUS 1964–68, XXII, doc. 198](https://history.state.gov/historicaldocuments/frus1964-68v22/d198). Saunders notified May 19. Made public: FRUS 1964–68, XXII (1999). Names: Rostow, Johnson, Pahlavi. Check: the day of the approval.'
     tags: [name:rostow-walt-w, name:johnson-lyndon-b, name:pahlavi-mohammed-reza]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-17.middle-east-six-day-war-8
-        from: frus-1967-05-5-sonnet
   - id: cal.1967-05-17.middle-east-iran-arms
     when: May 17
     date: '1967-05-17'
@@ -8270,13 +8155,6 @@ entries:
     c: 'Rostow to Johnson: Rusk and McNamara recommend the second $50 million of the $200 million military sales credit approved in May 1966, financing the second F-4 squadron approved in August, with word to the Shah before he leaves May 22. Johnson had held each slice to review, fearing Iran''s economy could not carry it; management and homework have improved.'
     n: 'Rostow''s memorandum to Johnson, May 17, 1967, [FRUS 1964–68, XXII, doc. 199](https://history.state.gov/historicaldocuments/frus1964-68v22/d199). Made public: FRUS 1964–68, XXII (1999). Names: Rostow, Johnson, Rusk, McNamara, Pahlavi.'
     tags: [name:rostow-walt-w, name:johnson-lyndon-b, name:rusk-dean, name:mcnamara-robert-s, name:pahlavi-mohammed-reza]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-17.vietnam-saigon
-          - cal.1967-05-17.middle-east-six-day-war-8
-          - cal.1967-05-17.iran
-        from: frus-1967-05-5-sonnet
   - id: cal.1967-05-17.middle-east-iran-arms-2
     when: May 17
     date: '1967-05-17'
@@ -8287,11 +8165,6 @@ entries:
     c: 'Rostow: Ambassador Meyer finds Iran can safely buy, keeping investment for at least 7 percent growth; the World Bank and Export-Import Bank agree. Rusk would have Meyer repeat concern that the Shah hold military spending in bounds and Soviet purchases to a bare minimum, and wants a 5 percent rate over 8 years, against Ex-Im''s 5.5.'
     n: 'Rostow''s memorandum to Johnson, May 17, 1967, [FRUS 1964–68, XXII, doc. 199](https://history.state.gov/historicaldocuments/frus1964-68v22/d199). Made public: FRUS 1964–68, XXII (1999). See [[cal.1967-05-17.middle-east-iran-arms]]. Names: Rostow, Meyer, Rusk, Pahlavi.'
     tags: [name:rostow-walt-w, name:meyer-armin-h, name:rusk-dean, name:pahlavi-mohammed-reza]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-17.opinion-2
-        from: frus-1967-05-5-sonnet
   - id: cal.1967-05-17.middle-east-iran-arms-3
     when: May 17
     date: '1967-05-17'
@@ -8302,12 +8175,6 @@ entries:
     c: 'Rostow: Defense must set aside $3.7 million, real cost about $1–1.5 million in lost interest, justified by the intelligence facilities. The Shah fears radical Arabs in the Gulf as Britain leaves; already argued down, better he buy from America under some control. Treasury, AID and Budget concur. Johnson approves.'
     n: 'Rostow''s memorandum to Johnson, May 17, 1967, [FRUS 1964–68, XXII, doc. 199](https://history.state.gov/historicaldocuments/frus1964-68v22/d199). Made public: FRUS 1964–68, XXII (1999). See [[cal.1967-05-17.middle-east-iran-arms]]. Names: Rostow, Johnson, Pahlavi. Check: the day of the approval.'
     tags: [name:rostow-walt-w, name:johnson-lyndon-b, name:pahlavi-mohammed-reza]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-17.middle-east-six-day-war-8
-          - cal.1967-05-17.iran
-        from: frus-1967-05-5-sonnet
   - id: cal.1967-05-17.india-and-china-food
     when: May 17
     date: '1967-05-17'
@@ -8357,12 +8224,6 @@ entries:
     c: 'Rostow to Johnson: the 1964 sanctions, a break of relations and of trade and sea transport, are obeyed by all but Mexico. State weighs, through the ministers, condemnation of Castro, an OAS blacklist of traders and ships dealing with Cuba and authority to stop and search Cuban or flagless ships suspected of landing infiltrators.'
     n: 'Rostow''s memorandum to Johnson, May 17, 1967, [FRUS 1964–68, XXXI, doc. 55](https://history.state.gov/historicaldocuments/frus1964-68v31/d55). Made public: FRUS 1964–68, XXXI (2004). Names: Rostow, Johnson, Castro.'
     tags: [name:rostow-walt-w, name:johnson-lyndon-b, name:castro-fidel]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-17.middle-east-six-day-war-8
-          - cal.1967-05-17.iran
-        from: frus-1967-05-5-sonnet
   - id: cal.1967-05-17.latin-america-venezuela-3
     when: May 17
     date: '1967-05-17'
@@ -8373,11 +8234,6 @@ entries:
     c: 'Rostow: outside the meeting, press Mexico to comply, and have the U.S. and Latin American states with Soviet relations warn Moscow of Castro''s subversion. Blacklist and search raise serious problems, under study; meanwhile Venezuela is helped as Johnson promised Leoni.'
     n: 'Rostow''s memorandum to Johnson, May 17, 1967, [FRUS 1964–68, XXXI, doc. 55](https://history.state.gov/historicaldocuments/frus1964-68v31/d55). Made public: FRUS 1964–68, XXXI (2004). See [[cal.1967-05-17.latin-america-venezuela-2]]. Names: Rostow, Castro, Johnson, Leoni.'
     tags: [name:rostow-walt-w, name:castro-fidel, name:johnson-lyndon-b, name:leoni-raul]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-17.middle-east-six-day-war-8
-        from: frus-1967-05-5-sonnet
   - id: cal.1967-05-17.jordan
     when: May 17
     date: '1967-05-17'
@@ -8841,12 +8697,6 @@ entries:
     c: 'Rostow to Johnson: Italy began informal talks on an "umbrella" science agreement to strengthen ties, the U.S. answering for its scientific and foreign-policy uses; projects are ready. Plan: sign at State early June, the Under Secretary and Hornig for the U.S., Rubinacci, minister for science, for Italy, members of Congress attending; the agreement, new to the U.S. in binding no one field or agency, is approved by the Federal Council for Science and Technology; the National Science Foundation to run it.'
     n: 'Rostow''s memorandum to Johnson, May 18, 1967, [FRUS 1964–68, XII, doc. 131](https://history.state.gov/historicaldocuments/frus1964-68v12/d131). The order: after [[cal.1966-11.italy]], the memorandum recounts it. Made public: FRUS 1964–68, XII (2001). See [[cal.1966-11.italy]]. Names: Rostow, Johnson, Hornig, Rubinacci.'
     tags: [name:rostow-walt-w, name:johnson-lyndon-b, name:hornig-donald-f, name:leopoldo-rubinacci]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-18.china-leadership-3
-          - cal.1967-05-18.middle-east-iran-arms
-        from: frus-1967-05-5-sonnet
   - id: cal.1967-05-18.italy-2
     when: May 18
     date: '1967-05-18'
@@ -8856,12 +8706,6 @@ entries:
     c: State asks how far Johnson wants the White House in the signing; Rostow, since the first of several such agreements may come and he is pressed for time, recommends no White House ceremony but a Presidential greeting read at State. Johnson approves.
     n: 'Rostow''s memorandum to Johnson, May 18, 1967, [FRUS 1964–68, XII, doc. 131](https://history.state.gov/historicaldocuments/frus1964-68v12/d131). Made public: FRUS 1964–68, XII (2001). See [[cal.1967-05-18.italy]]. Names: Johnson, Rostow. Check: the day of the approval.'
     tags: [name:johnson-lyndon-b, name:rostow-walt-w]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-18.war-opposition
-          - cal.1967-05-18.middle-east-iran-arms
-        from: frus-1967-05-5-sonnet
   - id: cal.1967-05-18.middle-east-six-day-war
     when: May 18
     date: '1967-05-18'
@@ -8891,11 +8735,6 @@ entries:
     c: 'Burns: no evidence Israel plans to attack Jordan. Hussein: it cannot take the West Bank at once, but seizing a piece could buy demilitarization or U.N. control; his regime could not pay and survive. A second Samu would force him to retaliate or face revolt, and retaliation might give Israel a pretext to hold ground, or it might just seize it. He urges America not to rule this out.'
     n: 'Telegram 3612 from Amman, May 18, 1967, [FRUS 1964–68, XIX, doc. 12](https://history.state.gov/historicaldocuments/frus1964-68v19/d12). Made public: FRUS 1964–68, XIX (2004). See [[cal.1967-05-18.middle-east-six-day-war]]. Names: Burns, Hussein.'
     tags: [name:burns-findley-jr, name:hussein-ibn-talal]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-18.middle-east-six-day-war-2
-        from: frus-1967-05-5-sonnet
   - id: cal.1967-05-18.middle-east-six-day-war-4
     when: May 18
     date: '1967-05-18'
@@ -8916,11 +8755,6 @@ entries:
     c: 'Hussein: help would be needed at once and America too slow; the Arabs would not help, and a long occupation or big concessions for withdrawal would bring down his regime, which he no longer thinks Israel wants kept. Put clearly on notice that America would intervene, Israel would almost certainly not try.'
     n: 'Telegram 3612 from Amman, May 18, 1967, [FRUS 1964–68, XIX, doc. 12](https://history.state.gov/historicaldocuments/frus1964-68v19/d12). Made public: FRUS 1964–68, XIX (2004). See [[cal.1967-05-18.middle-east-six-day-war]]. Names: Hussein.'
     tags: [name:hussein-ibn-talal]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-18.middle-east-six-day-war-3
-        from: frus-1967-05-5-sonnet
   - id: cal.1967-05-18.middle-east-six-day-war-6
     when: May 18
     date: '1967-05-18'
@@ -8931,13 +8765,6 @@ entries:
     c: 'Burns: Hussein does not want to tangle with Israel and will be prudent, but after a bad incident Israel might hit Jordan, as at Samu, and Jordan would counterattack fast, on a smaller scale, to save the regime. Burns will see him again in days to encourage prudence, and asks reassurances to pass.'
     n: 'Telegram 3612 from Amman, May 18, 1967, [FRUS 1964–68, XIX, doc. 12](https://history.state.gov/historicaldocuments/frus1964-68v19/d12). Made public: FRUS 1964–68, XIX (2004). See [[cal.1967-05-18.middle-east-six-day-war]]. Names: Burns, Hussein.'
     tags: [name:burns-findley-jr, name:hussein-ibn-talal]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-18.middle-east-six-day-war-2
-          - cal.1967-05-18.middle-east-six-day-war-3
-          - cal.1967-05-18.middle-east-six-day-war-4
-        from: frus-1967-05-5-sonnet
   - id: cal.1967-05-18.middle-east-six-day-war-7
     when: May 18
     date: '1967-05-18'
@@ -8971,11 +8798,6 @@ entries:
     c: 'Eshkol: Egypt has about four divisions and 600 tanks in Sinai, more than ever, without cause, knowing there is no Israeli massing against Syria; Israel must reinforce; Egypt should return to its posture; international pressure should end the concentrations, lest Syria think itself immune.'
     n: 'Telegram 3648 from Tel Aviv, May 18, 1967, [FRUS 1964–68, XIX, doc. 13](https://history.state.gov/historicaldocuments/frus1964-68v19/d13). Made public: FRUS 1964–68, XIX (2004). See [[cal.1967-05-18.middle-east-six-day-war-8]]. Names: Eshkol.'
     tags: [name:eshkol-levi]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-18.middle-east-six-day-war-2
-        from: frus-1967-05-5-sonnet
   - id: cal.1967-05-18.middle-east-six-day-war-10
     when: May 18
     date: '1967-05-18'
@@ -8986,11 +8808,6 @@ entries:
     c: 'Eshkol: the U.N. should not move out of the way to make room for war; Thant should not change UNEF''s status without a General Assembly mandate, Israel having been a party to the 1957 arrangement, at U.S. initiative, under which it gave much in exchange.'
     n: 'Telegram 3648 from Tel Aviv, May 18, 1967, [FRUS 1964–68, XIX, doc. 13](https://history.state.gov/historicaldocuments/frus1964-68v19/d13). Made public: FRUS 1964–68, XIX (2004). See [[cal.1967-05-18.middle-east-six-day-war-8]]. Names: Eshkol, U Thant.'
     tags: [name:eshkol-levi, name:u-thant]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-18.middle-east
-        from: frus-1967-05-5-sonnet
   - id: cal.1967-05-18.middle-east-six-day-war-11
     when: May 18
     date: '1967-05-18'
@@ -9012,13 +8829,6 @@ entries:
     c: 'Eban, amplifying: Syria has embroiled Israel and the UAR and tries Jordan and Lebanon; expose it. What does the President advise after another terrorist act, and another: at what point is patience no longer warranted? Egypt''s concentrations rest on a false premise, as America and others have told it, and the world has a stake in restoring normal; Thant''s predecessor "would have been out here three times already."'
     n: 'Telegram 3650 from Tel Aviv, May 18, 1967, [FRUS 1964–68, XIX, doc. 14](https://history.state.gov/historicaldocuments/frus1964-68v19/d14). The order: after [[cal.1967-05-18.middle-east-six-day-war-8]], the comments accompany the reply. Made public: FRUS 1964–68, XIX (2004). See [[cal.1967-05-18.middle-east-six-day-war-8]]. Names: Eban, Johnson, U Thant.'
     tags: [name:eban-abba-s, name:johnson-lyndon-b, name:u-thant]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-18.middle-east
-          - cal.1967-05-18.middle-east-six-day-war-8
-          - cal.1967-05-18.middle-east-six-day-war-9
-        from: frus-1967-05-5-sonnet
   - id: cal.1967-05-18.middle-east-six-day-war-13
     when: May 18
     date: '1967-05-18'
@@ -9029,13 +8839,6 @@ entries:
     c: 'Eban: Thant has resisted too little; UNEF has left one post in sight of Israel, and unconfirmed reports say Cairo wants it out of the UAR and Gaza. Its status is no one party''s to change: Israel accepted it on conditions, the U.S. suggesting the 1957 arrangement; not for Thant to decide "at drop of a hat" without the General Assembly or Security Council, and Israel hopes he will not yield without serious debate there. Eban recalls the U.S. saying the UAR had agreed the Force stay until its removal would no longer bring a military confrontation.'
     n: 'Telegram 3650 from Tel Aviv, May 18, 1967, [FRUS 1964–68, XIX, doc. 14](https://history.state.gov/historicaldocuments/frus1964-68v19/d14). Made public: FRUS 1964–68, XIX (2004). See [[cal.1967-05-18.middle-east-six-day-war-12]]. Names: Eban, U Thant.'
     tags: [name:eban-abba-s, name:u-thant]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-18.middle-east
-          - cal.1967-05-18.middle-east-six-day-war-7
-          - cal.1967-05-18.middle-east-six-day-war-10
-        from: frus-1967-05-5-sonnet
   - id: cal.1967-05-18.middle-east-six-day-war-14
     when: May 18
     date: '1967-05-18'
@@ -9055,11 +8858,6 @@ entries:
     c: 'Under Secretary Eugene Rostow calls in Chernyakov, the Soviet chargé: Syria is spreading word of unlimited Soviet political and military support, which America "assumed" and "hoped" untrue. Chernyakov doubts it: sympathies with "National Liberation" states, but Moscow wants calm. State tells Moscow, suggesting the same point there in low key.'
     n: 'Circular telegram 197665, May 18, 1967, [FRUS 1964–68, XIX, doc. 15](https://history.state.gov/historicaldocuments/frus1964-68v19/d15). Also [FRUS 1964–68, XIX, doc. 16](https://history.state.gov/historicaldocuments/frus1964-68v19/d16) (the chargé''s answer). Made public: FRUS 1964–68, XIX (2004). Names: Rostow, Chernyakov.'
     tags: [name:rostow-eugene, name:chernyakov-yuri-n]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-18.middle-east-iran-arms
-        from: frus-1967-05-5-sonnet
   - id: cal.1967-05-18.middle-east-six-day-war-16
     when: May 18
     date: '1967-05-18'
@@ -9071,11 +8869,6 @@ entries:
     c: 'Harman to Eugene Rostow and Battle: play for time if Thant would order UNEF out, on logistics and law, such as consulting its Advisory Commission. Rostow agrees, but Thant might just announce; hopefully he is anxious to go to the Middle East and awaits Cairo.'
     n: 'Circular telegram 197665, May 18, 1967, [FRUS 1964–68, XIX, doc. 15](https://history.state.gov/historicaldocuments/frus1964-68v19/d15). The order: after [[cal.1967-05-18.middle-east-six-day-war-15]], Rostow reports the call just made. Circular 197665; drafted by Atherton, cleared by Rostow. Made public: FRUS 1964–68, XIX (2004). See [[cal.1967-05-18.middle-east-six-day-war-15]]. Names: Harman, Rostow, Battle, U Thant.'
     tags: [name:harman-avraham, name:rostow-eugene, name:battle-lucius-d, name:u-thant]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-18.middle-east
-        from: frus-1967-05-5-sonnet
     time_range:
       - 1967-05-18T16:00Z
       - 1967-05-18T22:00Z
@@ -9091,11 +8884,6 @@ entries:
     c: 'Harman on Israeli intelligence: the Sinai build-up, air power included, no longer looks like show and calls for Israeli precautions. Key: keep UNEF and press Cairo to withdraw, the effect on Syria, and above all the Soviet role; keep pressing Moscow.'
     n: 'Circular telegram 197665, May 18, 1967, [FRUS 1964–68, XIX, doc. 15](https://history.state.gov/historicaldocuments/frus1964-68v19/d15). Made public: FRUS 1964–68, XIX (2004). See [[cal.1967-05-18.middle-east-six-day-war-16]]. Names: Harman.'
     tags: [name:harman-avraham]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-18.middle-east-six-day-war-9
-        from: frus-1967-05-5-sonnet
   - id: cal.1967-05-18.middle-east-six-day-war-18
     when: May 18
     date: '1967-05-18'
@@ -9115,12 +8903,6 @@ entries:
     also: [soviet-union, united-nations]
     c: State asks its posts in Arab capitals to urge restraint on Damascus and Cairo as America urges it on Israel; convey to the UAR hope that UNEF, useful for ten years, stays; support through the U.N., steps under urgent study; encouraged that a Soviet representative told another government Moscow would not want Arabs to force a confrontation that could escalate, a point the Soviet chargé's word supports.
     n: 'Circular telegram 197664, May 18, 1967, [FRUS 1964–68, XIX, doc. 16](https://history.state.gov/historicaldocuments/frus1964-68v19/d16). Sent to Amman, Baghdad, Beirut, Jidda, Kuwait, Algiers, Khartoum, Rabat, Tripoli and Tunis. Made public: FRUS 1964–68, XIX (2004).'
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-18.middle-east-six-day-war-5
-          - cal.1967-05-18.middle-east-six-day-war-11
-        from: frus-1967-05-5-sonnet
   - id: cal.1967-05-18.middle-east-six-day-war-20
     when: May 18
     date: '1967-05-18'
@@ -9174,11 +8956,6 @@ entries:
     part_of: cal.1967-05-18.middle-east-south-arabia
     c: 'The Chiefs: military aid or guarantees to South Arabia would drain U.S. forces, might commit large ones to an unstable, doubtfully aligned government in an area of limited interest, semi-permanently, cut other aid, speed British Gulf withdrawal and invite Britain to lean on the U.S.'
     n: 'JCSM-281-67, May 18, 1967, [FRUS 1964–68, XXI, doc. 93](https://history.state.gov/historicaldocuments/frus1964-68v21/d93). Made public: FRUS 1964–68, XXI (2000). See [[cal.1967-05-18.middle-east-south-arabia]].'
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-18.middle-east-south-arabia-2
-        from: frus-1967-05-5-sonnet
   - id: cal.1967-05-18.middle-east-south-arabia-5
     when: May 18
     date: '1967-05-18'
@@ -9197,11 +8974,6 @@ entries:
     part_of: cal.1967-05-18.middle-east-south-arabia
     c: 'The Chiefs conclude: British withdrawal would hamper, not prevent, some contingency plans; no program adding commitments to South Arabia, and no assurance of U.S. military support to any government there; keep Britain, the U.N. or other Western-minded governments at its security. Spreading UAR or Soviet influence is against U.S. interests, but Aden, of some military use, is not critical.'
     n: 'JCSM-281-67, May 18, 1967, [FRUS 1964–68, XXI, doc. 93](https://history.state.gov/historicaldocuments/frus1964-68v21/d93). Made public: FRUS 1964–68, XXI (2000). See [[cal.1967-05-18.middle-east-south-arabia]].'
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-18.middle-east-south-arabia-4
-        from: frus-1967-05-5-sonnet
   - id: cal.1967-05-18.middle-east-gulf
     when: May 18
     date: '1967-05-18'
@@ -9211,12 +8983,6 @@ entries:
     c: 'National Intelligence Estimate 30-1-67, on the Persian Gulf: oil money brings ferment, Britain reassesses but is unlikely to leave for three to five years, sooner if trouble in the Gulf or economic problems at home grow. The UAR is the chief force against it, the Soviets backing Nasser but wary of involvement; Faisal and the Shah will oppose him strongly, Kuwait less openly. Nasser has some support among reformers and dissidents and a wide radio audience, will aid the discontented, less easily than in South Arabia, and gets little help from other radical states.'
     n: 'NIE 30-1-67, May 18, 1967, [FRUS 1964–68, XXI, doc. 94](https://history.state.gov/historicaldocuments/frus1964-68v21/d94). Submitted by Helms and concurred in by the Intelligence Board May 18. Discussion and annex not printed. Made public: FRUS 1964–68, XXI (2000). Names: Nasser, Faisal, Pahlavi.'
     tags: [name:nasser-gamal-abdel, name:faisal-ibn-abd-al-aziz-al-saud, name:pahlavi-mohammed-reza]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-18.china-leadership
-          - cal.1967-05-18.middle-east-south-arabia-4
-        from: frus-1967-05-5-sonnet
   - id: cal.1967-05-18.middle-east-gulf-2
     when: May 18
     date: '1967-05-18'
@@ -9235,13 +9001,6 @@ entries:
     part_of: cal.1967-05-18.middle-east-gulf
     c: 'The estimate: British withdrawal gives Moscow openings, but regional balancing makes dramatic advances unlikely. The U.S. will be urged to take over some British duties; if it did it would be the chief target of revolutionary propaganda and subversion and drawn into dynastic and political quarrels.'
     n: 'NIE 30-1-67, May 18, 1967, [FRUS 1964–68, XXI, doc. 94](https://history.state.gov/historicaldocuments/frus1964-68v21/d94). Made public: FRUS 1964–68, XXI (2000). See [[cal.1967-05-18.middle-east-gulf]].'
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-18.middle-east-south-arabia
-          - cal.1967-05-18.middle-east-south-arabia-4
-          - cal.1967-05-18.middle-east-south-arabia-6
-        from: frus-1967-05-5-sonnet
   - id: cal.1967-05-18.iran
     when: May 18
     date: '1967-05-18'
@@ -9253,11 +9012,6 @@ entries:
     c: 'State to Meyer: Fulbright, not yet approached, would hardly make the amends the Shah wants, and likely meant no insult, aiming at the Executive; the only other Senate host would be Symington. Reneging would harm the Shah''s own standing once known; Iran''s story merits telling to key Senators, who want to hear it; urge him again to take coffee with Fulbright, the recommendation of friends.'
     n: 'Telegram 196786 to Tehran, May 18, 1967, [FRUS 1964–68, XXII, doc. 200](https://history.state.gov/historicaldocuments/frus1964-68v22/d200). The order: after [[cal.1967-05-15.iran]], it answers the report. For Meyer from Battle and Macomber; drafted by Eliot May 17. Symington chairs the Near East subcommittee. Made public: FRUS 1964–68, XXII (1999). See [[cal.1967-05-15.iran]]. Names: Meyer, Fulbright, Pahlavi, Symington.'
     tags: [name:meyer-armin-h, name:fulbright-j-william, name:pahlavi-mohammed-reza, name:symington-william-s]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-18.middle-east-iran-arms
-        from: frus-1967-05-5-sonnet
   - id: cal.1967-05-18.india
     when: By May 18
     date: '1967-05-18'
@@ -9278,12 +9032,6 @@ entries:
     c: 'Rusk to Bowles, eyes only, on the greeting: India need not agree, but should at least be non-aligned where vital U.S. interests are at stake. If Gandhi thinks Americans "just good guys" who will take much punishment, she misjudges their mood; slanting toward the communists to please Moscow, she loses credit in Washington, which will not be a cow milked however often kicked.'
     n: 'Telegram 197663 to New Delhi, May 18, 1967, [FRUS 1964–68, XXV, doc. 445](https://history.state.gov/historicaldocuments/frus1964-68v25/d445). The order: after [[cal.1967-05-18.india]], it answers the excerpt. Made public: FRUS 1964–68, XXV (2000). See [[cal.1967-05-18.india]]. Names: Rusk, Bowles, Gandhi.'
     tags: [name:rusk-dean, name:bowles-chester, name:gandhi-indira]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-18.china
-          - cal.1967-05-18.middle-east-gulf-3
-        from: frus-1967-05-5-sonnet
   - id: cal.1967-05-18.india-3
     when: May 18
     date: '1967-05-18'
@@ -9294,11 +9042,6 @@ entries:
     c: 'Rusk: no one has spent more time, energy and political capital on India than Johnson, none, with the young men being killed in Vietnam, carries a heavier burden for its vital interest, a durable peace in Southeast Asia. If the report is right, let her know the cringing does not serve U.S. interests, and America can be as tough as others: friendly, correct and cool, or actively opposed. He hopes it wrong.'
     n: 'Telegram 197663 to New Delhi, May 18, 1967, [FRUS 1964–68, XXV, doc. 445](https://history.state.gov/historicaldocuments/frus1964-68v25/d445). Made public: FRUS 1964–68, XXV (2000). See [[cal.1967-05-18.india-2]]. Names: Rusk, Johnson, Gandhi.'
     tags: [name:rusk-dean, name:johnson-lyndon-b, name:gandhi-indira]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-18.china
-        from: frus-1967-05-5-sonnet
   - id: cal.1967-05-18.india-4
     when: May 18
     date: '1967-05-18'
@@ -9309,12 +9052,6 @@ entries:
     c: 'Rusk: those who claim to be non-aligned should be so, and stay off questions they will take no responsibility for. Gandhi has no constituency in North Vietnam nor Ho in India, but she has a major one in America and should nurse it; her relations with Johnson are perhaps the most important single thing for India''s safety and viability, though he has not raised it.'
     n: 'Telegram 197663 to New Delhi, May 18, 1967, [FRUS 1964–68, XXV, doc. 445](https://history.state.gov/historicaldocuments/frus1964-68v25/d445). Made public: FRUS 1964–68, XXV (2000). See [[cal.1967-05-18.india-2]]. Names: Rusk, Gandhi, Ho Chi Minh, Johnson.'
     tags: [name:rusk-dean, name:gandhi-indira, name:ho-chi-minh, name:johnson-lyndon-b]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-18.china
-          - cal.1967-05-18.india-3
-        from: frus-1967-05-5-sonnet
   - id: cal.1967-05-18.foreign-aid
     when: May 18
     date: '1967-05-18'
@@ -9333,11 +9070,6 @@ entries:
     c: 'National Intelligence Estimate 58-67: Laos is substantially stable, on support for the 1962 settlement and an understanding of Souvanna, the military and, less, conservatives and neutralists to keep independence, neutrality and tripartitism; no serious loss of military support or coup likely. Souvanna, if asked officially, would reject any Allied ground action in the Panhandle. The Intelligence Board concurs on May 18, the AEC and FBI members abstaining as outside their field.'
     n: 'NIE 58-67, May 18, 1967, [FRUS 1964–68, XXVIII, doc. 287](https://history.state.gov/historicaldocuments/frus1964-68v28/d287). A passage not declassified. Made public: FRUS 1964–68, XXVIII (1998). Names: Souvanna.'
     tags: [name:souvanna-phouma]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-18.middle-east-gulf
-        from: frus-1967-05-5-sonnet
   - id: cal.1967-05-18.laos-2
     when: May 18
     date: '1967-05-18'
@@ -9360,12 +9092,6 @@ entries:
     c: 'Rusk to Rice, eyes only for him and Bruce, 6:40 p.m.: whether Peking will force the British out is unknown, doubtful for the losses, though it can act irrationally; Britain would not fight hard against a major assault; the U.S. would not defend Hong Kong for them or expect to be asked. No hint of joint planning, but help short of military involvement.'
     n: 'Telegram 197313 to Hong Kong, May 18, 1967, [FRUS 1964–68, XXX, doc. 263](https://history.state.gov/historicaldocuments/frus1964-68v30/d263). The order: after [[cal.1967-05-16.hong-kong-2]], it answers Rice''s telegram. Cleared by Bundy, Jacobson, Barnett, Eugene Rostow, Jenkins and McNamara; repeated to London. Made public: FRUS 1964–68, XXX (1998). See [[cal.1967-05-16.hong-kong-2]]. Names: Rusk, Rice, Bruce.'
     tags: [name:rusk-dean, name:rice-edward-e, name:bruce-david-k-e]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-18.china-leadership-6
-          - cal.1967-05-18.middle-east-gulf-3
-        from: frus-1967-05-5-sonnet
   - id: cal.1967-05-18.vietnam-air-war
     when: May 18
     date: '1967-05-18'
@@ -9375,11 +9101,6 @@ entries:
     c: 'The Department asks Thompson how to deal with the Soviet reaction to the coming strikes and weighs telling Moscow the raid is an anomaly: the United States had held off to let North Vietnam move toward negotiation, its answer to the April overtures was negative, and after it there would be no attacks above the 20th parallel.'
     n: 'Telegram 197662 to Moscow, in [FRUS 1964–68, V, doc. 175](https://history.state.gov/historicaldocuments/frus1964-68v05/d175) (n.4). Made public: FRUS 1964–68, V (2002). To check: telegram 197662 (cited by FRUS 1964–68, V, doc. 175 n.4). Names: Thompson.'
     tags: [name:thompson-llewellyn-e]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-18.vietnam-diplomacy
-        from: frus-1967-05-6-sonnet
   - id: cal.1967-05-18.israel
     when: May 18
     date: '1967-05-18'
@@ -9751,11 +9472,6 @@ entries:
     c: 'Johnson, on Walt Rostow''s cover of Eshkol''s reply: "Get meeting set up."'
     n: 'Telegram 3648 from Tel Aviv, May 18, 1967, [FRUS 1964–68, XIX, doc. 13](https://history.state.gov/historicaldocuments/frus1964-68v19/d13). The order: after [[cal.1967-05-18.middle-east-six-day-war-8]], the note is on its cover. On Rostow''s 8:30 a.m. covering memorandum, Country File, Middle East Crisis, Vol. VII. Made public: FRUS 1964–68, XIX (2004). See [[cal.1967-05-18.middle-east-six-day-war-8]]. Names: Johnson, Rostow, Eshkol. Check: the place.'
     tags: [name:johnson-lyndon-b, name:rostow-walt-w, name:eshkol-levi, ok:fields-time]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-19.taiwan
-        from: frus-1967-05-5-sonnet
   - id: cal.1967-05-19.middle-east-six-day-war-3
     when: May 19
     date: '1967-05-19'
@@ -9794,12 +9510,6 @@ entries:
     c: Walt Rostow sends Johnson Rusk's telegram with a note, "You should be aware of Sec. Rusk's formulation of our posture toward Hong Kong," after the brief talk at Tuesday's lunch; Johnson initials it "L."
     n: 'Telegram 197313 to Hong Kong, May 18, 1967, [FRUS 1964–68, XXX, doc. 263](https://history.state.gov/historicaldocuments/frus1964-68v30/d263) n.1. The order: after [[cal.1967-05-18.hong-kong]], it sends that telegram. Made public: FRUS 1964–68, XXX (1998). See [[cal.1967-05-18.hong-kong]]. Names: Rostow, Johnson, Rusk.'
     tags: [name:rostow-walt-w, name:johnson-lyndon-b, name:rusk-dean]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-19.taiwan
-          - cal.1967-05-19.middle-east-six-day-war-2
-        from: frus-1967-05-5-sonnet
   - id: cal.1967-05-19.vietnam-air-war-3
     when: May 19
     date: '1967-05-19'
@@ -9811,11 +9521,6 @@ entries:
     c: 'William Bundy to Rusk: the issue is still whether to cut back to the supply routes, with just enough strikes to pin anti-aircraft and hit key targets; none can say what pinning takes. McNamara told him on May 18 that re-strikes would mean only newly important or restored targets; Bundy judges limited re-strikes clear enough to tell the Russians, if needing some refinement. Without Haiphong, Wheeler''s alternative is the earlier Option B, less dramatic than the past month but for the airfields, which above all would suggest no cutback. Wheeler and the Chiefs cannot quickly be brought round; McNamara wants a decision, and Rusk should talk with him.'
     n: 'Memorandum, [FRUS 1964–68, V, doc. 175](https://history.state.gov/historicaldocuments/frus1964-68v05/d175) (source: RG 59, Central Files, POL 27 VIET S). Made public: FRUS 1964–68, V (2002). Names: William Bundy, Rusk, McNamara, Wheeler.'
     tags: [name:bundy-william, name:rusk-dean, name:mcnamara-robert-s, name:wheeler-earle]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-19.vietnam-air-war-2
-        from: frus-1967-05-6-sonnet
   - id: cal.1967-05-19.vietnam-diplomacy
     when: May 19
     date: '1967-05-19'
@@ -9826,11 +9531,6 @@ entries:
     c: 'Bundy on timing: with Brown and Dobrynin delayed, Hanoi''s power plant may be hit that night, as Defense seems resolved to do, and there may be a few more days to sway Moscow. If the cutback is decided today, foreshadow it to Brown and consider telling Moscow. Thompson''s enigmatic cable argues against stressing Soviet peace action and seems to favor a plain information letter to Kosygin; Bundy attaches the Rostow draft, revised. Undecided, it could go without the new bombing policy. If the plant is hit again that night, Thompson would not send it at once; Monday (May 22) seems right then, perhaps in any case.'
     n: '[FRUS 1964–68, V, doc. 175](https://history.state.gov/historicaldocuments/frus1964-68v05/d175) (Tab C, the revision, not found, n.6). Made public: FRUS 1964–68, V (2002). Names: Bundy, George Brown, Dobrynin, Thompson, Johnson, Kosygin, Walt Rostow, Rusk.'
     tags: [ok:fields-time, name:dobrynin-anatoly, name:bundy-william, name:brown-george-a, name:thompson-llewellyn-e, name:johnson-lyndon-b, name:kosygin-aleksei, name:rostow-walt-w, name:rusk-dean]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-19.vietnam-air-war
-        from: frus-1967-05-6-sonnet
   - id: cal.1967-05-19.britain
     when: May 19
     date: '1967-05-19'
@@ -9848,12 +9548,6 @@ entries:
     c: Dobrynin tells Thompson he may not be back in Washington until just before Thompson arrives there on June 1.
     n: '[FRUS 1964–68, V, doc. 175](https://history.state.gov/historicaldocuments/frus1964-68v05/d175) (Bundy to Rusk). Made public: FRUS 1964–68, V (2002). Names: Dobrynin, Thompson. Check: the day; the place.'
     tags: [name:dobrynin-anatoly, name:thompson-llewellyn-e, ok:fields-place]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-19.middle-east-six-day-war-3
-          - cal.1967-05-19.vietnam-diplomacy
-        from: frus-1967-05-6-sonnet
   - id: cal.1967-05-19.vietnam-air-war-4
     when: May 19
     date: '1967-05-19'
@@ -9863,12 +9557,6 @@ entries:
     c: 'Wheeler''s alternative: much heavier armed reconnaissance in Route Package 6; strikes on bridges, roads, rail, depots and POL, not chemical or cement plants, with less public impact now the big targets have "run out"; Hanoi''s circle cut from 30 miles to ten, Haiphong''s from ten to four, freeing roads and rail there for reconnaissance and re-strikes; authorization stays inside, where he expects few requests and would urge no re-strikes without military activity; heavy attacks on all airfields, Phúc Yên and Gia Lâm included; at most, mining and bombing Haiphong, without which the road and rail attacks "make less sense."'
     n: '[FRUS 1964–68, V, doc. 175](https://history.state.gov/historicaldocuments/frus1964-68v05/d175) (the Wheeler alternative, "explained this morning"). Made public: FRUS 1964–68, V (2002). Names: Wheeler.'
     tags: [name:wheeler-earle]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-19.vietnam-air-war
-          - cal.1967-05-19.south-africa
-        from: frus-1967-05-6-sonnet
     time_range:
       - 1967-05-19T12:00Z
       - 1967-05-19T16:00Z
@@ -9881,11 +9569,6 @@ entries:
     c: 'Wheeler argues: a marked cutback would be "an aerial Dien Bien Phu", tending away from peace, Hanoi''s attitude above all; the targets justify the losses; anti-aircraft moves south once the policy is plain; any supply-route cut raises the flow; the South takes 7,300 of 9,000 sorties in two months, where more would meet dispersal and defenses; troops, pilots especially, and the public would react badly. Bundy''s side answers: route strikes cannot cut the flow, only exact a steady price; a cutback, though unlikely soon to move Moscow or Hanoi to peace, could forestall added Soviet decisions and make room for Soviet effort; the costs in criticism.'
     n: '[FRUS 1964–68, V, doc. 175](https://history.state.gov/historicaldocuments/frus1964-68v05/d175) (arguments and reply; route attacks limited since Sharp and others think them not worth it without Haiphong). Made public: FRUS 1964–68, V (2002). Names: Wheeler, William Bundy, Sharp.'
     tags: [name:wheeler-earle, name:bundy-william, name:sharp-u-s-grant]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-19.vietnam-air-war
-        from: frus-1967-05-6-sonnet
     time_range:
       - 1967-05-19T12:00Z
       - 1967-05-19T16:00Z
@@ -9900,14 +9583,6 @@ entries:
     c: 'Thompson to the Department: restrict the bombing to south of the 20th parallel, but telling the Soviets while Brown is in Moscow would make them see "another case of our using initiative for peace to cover escalation"; send a direct letter from Johnson to Kosygin, plant hit or not. He doubts the target justifies the risk.'
     n: 'Telegram 5009 from Moscow, in [FRUS 1964–68, V, doc. 175](https://history.state.gov/historicaldocuments/frus1964-68v05/d175) (n.5). Made public: FRUS 1964–68, V (2002). To check: telegram 5009 (cited by FRUS 1964–68, V, doc. 175 n.5). Names: Thompson, George Brown, Johnson, Kosygin.'
     tags: [name:thompson-llewellyn-e, name:brown-george-a, name:johnson-lyndon-b, name:kosygin-aleksei]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-19.vietnam
-          - cal.1967-05-19.vietnam-2
-          - cal.1967-05-19.vietnam-air-war-2
-          - cal.1967-05-19.vietnam-diplomacy
-        from: frus-1967-05-6-sonnet
   - id: cal.1967-05-19.soviet-union-3
     when: May 19
     date: '1967-05-19'
@@ -9917,11 +9592,6 @@ entries:
     c: 'At lunch Dobrynin tells Thompson he cannot explain why the United States resumed bombing, above all after Kosygin''s statements in London, which in Dobrynin''s view were "not made out of thin air". Thompson: the North Vietnamese troop concentration at the DMZ is "one important reason".'
     n: 'Telegram 5015 from Moscow, in [FRUS 1964–68, V, doc. 175](https://history.state.gov/historicaldocuments/frus1964-68v05/d175) (n.5: "At lunch with Thompson the next day"). At lunch. See [[cal.1967-05-19.middle-east-six-day-war-3]]. Made public: FRUS 1964–68, V (2002). To check: telegram 5015 (cited by FRUS 1964–68, V, doc. 175 n.5). Names: Dobrynin, Thompson, Kosygin. Check: the day; telegram 5016 of May 19 reports a lunch of that day (FRUS 1964–68, XIX, doc. 15 n.2), and 5015 precedes it.'
     tags: [name:dobrynin-anatoly, name:thompson-llewellyn-e, name:kosygin-aleksei, ok:fields-time]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-19.soviet-union
-        from: frus-1967-05-6-sonnet
   - id: cal.1967-05-19.european-community
     when: May 19
     date: '1967-05-19'
@@ -9954,12 +9624,6 @@ entries:
     c: 'Rusk, eyes only to Thompson: the text the President wishes to send Kosygin, possibly Monday (May 22), so it may weigh in deliberations now under way in Moscow; hold it for a further order and comment on text and timing. At least one more strike on the Hanoi power plant is authorized, its timing on weather. The draft sees dangers in Vietnam, the Middle East and Cuba that together could badly harm both countries and their efforts to improve relations, names two openings, arms limits and non-proliferation, and asks whether the two countries'' interests now require concerted or parallel action.'
     n: 'Telegram 198583, [FRUS 1964–68, XIV, doc. 215](https://history.state.gov/historicaldocuments/frus1964-68v14/d215) (8:58 p.m.; drafted by Rusk; the message as sent May 22 quoted in [FRUS 1964–68, XIX, doc. 41](https://history.state.gov/historicaldocuments/frus1964-68v19/d41) n.3). Made public: FRUS 1964–68, XIV (2001). To check: telegram 198583, RG 59, POL US–USSR (cited by FRUS 1964–68, V, doc. 175 n.5). Names: Rusk, Thompson, Johnson, Kosygin.'
     tags: [name:rusk-dean, name:thompson-llewellyn-e, name:johnson-lyndon-b, name:kosygin-aleksei]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-19.vietnam-2
-          - cal.1967-05-19.vietnam-air-war
-        from: frus-1967-05-6-sonnet
     time_zone: America/New_York
   - id: cal.1967-05-19.vietnam-diplomacy-3
     when: May 19
@@ -9971,11 +9635,6 @@ entries:
     c: 'The draft on Vietnam: North Vietnamese forces through the DMZ, increasing use of Laos and Cambodia threaten a wider war; Rusk has written Gromyko on Laos; the 1962 Laos accords should be carried out, the 1954 Accords are an adequate basis for peace between North and South, and action abroad should help Sihanouk keep Cambodia neutral and whole. Moscow knows the many proposals for military de-escalation; the de facto steps have drawn nothing from Hanoi; Johnson will probe further and urges Kosygin again, as on Dec. 6, to use his powers as Geneva Co-Chairman.'
     n: '[FRUS 1964–68, XIV, doc. 215](https://history.state.gov/historicaldocuments/frus1964-68v14/d215) (the Dec. 6, 1966 letter, [[cal.1966-12-06.soviet-union-5]]; Rusk''s message to Gromyko on Laos, May 10, its telegram 191165, [FRUS 1964–68, XXVIII, doc. 285](https://history.state.gov/historicaldocuments/frus1964-68v28/d285)). Made public: FRUS 1964–68, XIV (2001). Names: Johnson, Kosygin, Sihanouk, Rusk, Gromyko.'
     tags: [name:johnson-lyndon-b, name:kosygin-aleksei, name:norodom-sihanouk, name:rusk-dean, name:gromyko-andrei]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-19.vietnam-air-war
-        from: frus-1967-05-6-sonnet
   - id: cal.1967-05-19.middle-east-six-day-war-14
     when: May 19
     date: '1967-05-19'
@@ -10005,11 +9664,6 @@ entries:
     c: 'The President''s Daily Brief: its page on the Middle East crisis is not declassified.'
     n: '[FRUS 1964–68, XIX, doc. 17](https://history.state.gov/historicaldocuments/frus1964-68v19/d17) (heading and source only; Johnson Library, NSC History, Middle East Crisis, vol. 6, app. A). Made public: FRUS 1964–68, XIX (2004). Check: the place.'
     tags: [name:johnson-lyndon-b]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-19.soviet-union-2
-        from: frus-1967-05-6-sonnet
   - id: cal.1967-05-19.middle-east-six-day-war-4
     when: May 19
     date: '1967-05-19'
@@ -10040,11 +9694,6 @@ entries:
     c: Eshkol and Eban take Rikhye's announcement very hard; with UAR dispositions now read as offensive and troops reported moving into Sharm el-Sheikh, their alarm is markedly up, though they say they have not "pushed the panic button" and take only minimum precautions. They call U Thant's capitulation "unheard of destruction important defensive mechanism operating for eleven years." Barbour argues it all turns on Nasser, who has every reason not to attack; it falls on deaf ears. They hope for an answer to Eshkol's reply to Johnson and urge public reaffirmation of U.S. support against aggression.
     n: 'Telegram 3679, [FRUS 1964–68, XIX, doc. 18](https://history.state.gov/historicaldocuments/frus1964-68v19/d18) (1430Z; received 2:23 p.m.). Made public: FRUS 1964–68, XIX (2004). Names: Barbour, Eshkol, Eban, U Thant, Nasser, Rikhye, Johnson.'
     tags: [name:barbour-walworth, name:eshkol-levi, name:eban-abba-s, name:u-thant, name:nasser-gamal-abdel, name:rikhye-indar-jit, name:johnson-lyndon-b]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-19.middle-east-six-day-war-5
-        from: frus-1967-05-6-sonnet
   - id: cal.1967-05-19.middle-east-six-day-war-7
     when: May 19
     date: '1967-05-19'
@@ -10055,11 +9704,6 @@ entries:
     c: 'Barbour has told the Israelis to keep their nerve and heat nothing up, and that their frustration and fright at a UAR force too small to invade give him qualms about their strictly defensive intentions; they protest, he thinks truthfully for now, but their deep, long concern with Nasser is such that counsels of opportunity could sway them into a major adventure within days. He recommends calming them: a presidential reply strengthening Eshkol''s resolve to aim only at restoring the status quo, mentioning Sharm el-Sheikh especially.'
     n: '[FRUS 1964–68, XIX, doc. 18](https://history.state.gov/historicaldocuments/frus1964-68v19/d18). Made public: FRUS 1964–68, XIX (2004). Names: Barbour, Eshkol, Nasser.'
     tags: [name:barbour-walworth, name:eshkol-levi, name:nasser-gamal-abdel]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-19.middle-east-six-day-war-5
-        from: frus-1967-05-6-sonnet
   - id: cal.1967-05-19.middle-east-six-day-war-8
     when: May 19
     date: '1967-05-19'
@@ -10069,13 +9713,6 @@ entries:
     c: 'Walt Rostow to Johnson: the commitment to Israel is to prevent its destruction and stop aggression, through the UN or alone; to be settled, whether to restate it and how to back it. First keep U Thant, ready to go to the Middle East but apparently ready to withdraw UNEF, out in front and stiffen his spine; learn from McNamara what could be done militarily; only then decide. Rostow would leave a public statement until last and first try another private approach to Moscow and private assurances to Eshkol.'
     n: '[FRUS 1964–68, XIX, doc. 20](https://history.state.gov/historicaldocuments/frus1964-68v19/d20) (a rundown of major official statements attached, not printed, leaving out anything Johnson said privately; for that day''s discussion, [FRUS 1964–68, XIX, doc. 22](https://history.state.gov/historicaldocuments/frus1964-68v19/d22)). Made public: FRUS 1964–68, XIX (2004). Names: Walt Rostow, Johnson, U Thant, McNamara, Eshkol.'
     tags: [name:rostow-walt-w, name:johnson-lyndon-b, name:u-thant, name:mcnamara-robert-s, name:eshkol-levi]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-19.vietnam-2
-          - cal.1967-05-19.taiwan
-          - cal.1967-05-19.middle-east-six-day-war-2
-        from: frus-1967-05-6-sonnet
   - id: cal.1967-05-19.israel
     when: May 19
     date: '1967-05-19'
@@ -10096,11 +9733,6 @@ entries:
     c: 'Hoopes to McNamara: he and McNaughton come from a State meeting assessing the Middle East, which decided to reconvene at once the Contingency Coordinating Group to reexamine the issues and options, and discussed Sixth Fleet deployments, perhaps since decided at the White House. They recommend the two carrier task forces and the Marine battalion off Italy now move toward the eastern Mediterranean, quietly, to cut reaction time. The fleet: Cambria with 1,431 Marines at Naples; America and three destroyers at Livorno; Saratoga, six destroyers and a cruiser bound for Palermo.'
     n: 'Memorandum I–6576/67, [FRUS 1964–68, XIX, doc. 23](https://history.state.gov/historicaldocuments/frus1964-68v19/d23) (America about 120 Marines, Saratoga''s group about 100; a copy to Warnke, June 9). Made public: FRUS 1964–68, XIX (2004). Names: Hoopes, McNamara, McNaughton.'
     tags: [name:hoopes-townsend-w, name:mcnamara-robert-s, name:mcnaughton-john-t]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-19.middle-east-six-day-war
-        from: frus-1967-05-6-sonnet
   - id: cal.1967-05-19.middle-east-six-day-war-10
     when: May 19
     date: '1967-05-19'
@@ -10113,12 +9745,6 @@ entries:
     c: 'McNamara and Rusk, by telephone: the Sixth Fleet should steam at normal speed to about a day''s distance from the eastern end of the Mediterranean.'
     n: 'Borg''s notes of the call, 7:20 p.m., in [FRUS 1964–68, XIX, doc. 23](https://history.state.gov/historicaldocuments/frus1964-68v19/d23) (n.3). Made public: FRUS 1964–68, XIX (2004). To check: notes of telephone conversation, May 19, 7:20 p.m., RG 59, Rusk Files, Lot 72 D 192 (cited by FRUS 1964–68, XIX, doc. 23 n.3). Names: McNamara, Rusk.'
     tags: [name:mcnamara-robert-s, name:rusk-dean]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-19.middle-east-six-day-war
-          - cal.1967-05-19.middle-east-six-day-war-9
-        from: frus-1967-05-6-sonnet
     time_zone: America/New_York
   - id: cal.1967-05-19.middle-east-south-arabia
     when: May 19
@@ -10179,11 +9805,6 @@ entries:
     part_of: cal.1967-05-19.china-border-war
     c: Some evidence that Soviet military presence in Mongolia may have grown; Soviet construction troops have been there for years. Perhaps at Moscow's wish, Mongolia has for months attacked China with blunt propaganda, and relations are at a low point.
     n: '[FRUS 1964–68, XXX, doc. 264](https://history.state.gov/historicaldocuments/frus1964-68v30/d264). Made public: FRUS 1964–68, XXX (1998).'
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-19.china-border-war-2
-        from: frus-1967-05-6-sonnet
   - id: cal.1967-05-19.latin-america-peru
     when: May 19
     date: '1967-05-19'
@@ -10193,14 +9814,6 @@ entries:
     c: 'Walt Rostow to Johnson, with Fowler and Schultze, asks leave to negotiate a $40 million program loan for Peru, part of $175 million with the World Bank and IMF, sought by Gaud: Peru''s Congress to vote $116 million in revenue, $15 million in cuts, no $30 million supersonic jets, an IMF standby; three tranches, and Johnson to be consulted before signature; without action the deficit for the year from July 1 may reach $186 million, and reserves fell nearly $30 million in the first quarter. Johnson asks to see Rostow and writes: "What does Gordon & Linowitz do or say on these loans? They should be in on them."'
     n: '[FRUS 1964–68, XXXI, doc. 483](https://history.state.gov/historicaldocuments/frus1964-68v31/d483) (n.4: the President checked "See me"; FY 1967 funds, else FY 1968). Made public: FRUS 1964–68, XXXI (2004). Names: Walt Rostow, Johnson, Gaud, Fowler, Schultze, Lincoln Gordon, Linowitz. Check: the day of the President''s note.'
     tags: [name:rostow-walt-w, name:johnson-lyndon-b, name:gaud-william-s, name:fowler-henry-h, name:schultze-charles-l, name:gordon-lincoln, name:linowitz-sol-m]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-19.taiwan
-          - cal.1967-05-19.south-africa
-          - cal.1967-05-19.middle-east-six-day-war-2
-          - cal.1967-05-19.vietnam-air-war-4
-        from: frus-1967-05-6-sonnet
   - id: cal.1967-05-19.latin-america-peru-2
     when: May 19
     date: '1967-05-19'
@@ -10244,12 +9857,6 @@ entries:
     c: Israel briefs the U.S. defense attachés on the danger of the UAR deployments, now clearly offensive, which made precautions necessary.
     n: 'Harman''s account, [FRUS 1964–68, XIX, doc. 25](https://history.state.gov/historicaldocuments/frus1964-68v19/d25) ("yesterday"). Made public: FRUS 1964–68, XIX (2004). Names: Harman. Check: the place.'
     tags: [name:harman-avraham]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-19.middle-east-six-day-war-3
-          - cal.1967-05-19.middle-east-six-day-war-6
-        from: frus-1967-05-6-sonnet
   - id: cal.1967-05-19.middle-east-six-day-war-12
     when: May 19
     date: '1967-05-19'
@@ -10259,12 +9866,6 @@ entries:
     c: Eugene Rostow reports State's approval of shipping 20,000 gas masks to Israel, to be processed over the weekend.
     n: 'Bromley Smith to Walt Rostow, May 19, in [FRUS 1964–68, XIX, doc. 25](https://history.state.gov/historicaldocuments/frus1964-68v19/d25) (n.4). Made public: FRUS 1964–68, XIX (2004). To check: Smith to Rostow, NSF, Country File, Middle East Crisis, vol. I (cited by FRUS 1964–68, XIX, doc. 25 n.4). Names: Eugene Rostow, Bromley Smith, Walt Rostow.'
     tags: [name:rostow-eugene, name:smith-bromley-k, name:rostow-walt-w]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-19.vietnam-air-war-2
-          - cal.1967-05-19.middle-east-six-day-war-8
-        from: frus-1967-05-6-sonnet
   - id: cal.1967-05-19.middle-east-six-day-war-13
     when: May 19
     date: '1967-05-19'
@@ -10559,12 +10160,6 @@ entries:
     c: 'Police Director Loan says that if Thiệu announces, Kỳ will withdraw, and he and the chief generals of the Directorate (Thắng, Trị, both Viêns, Khang) will resign: Thiệu cannot win, and the armed forces could not bear the loss of prestige. Bunker takes it with much salt, Loan meaning to sway U.S. action, but finds such threats possible.'
     n: '[FRUS 1964–68, V, doc. 178](https://history.state.gov/historicaldocuments/frus1964-68v05/d178) (mid-day; fuller through CAS channels). Made public: FRUS 1964–68, V (2002). Names: Loan, Thiệu, Kỳ, Thắng, Trị, Cao Văn Viên, Linh Quang Viên, Khang, Bunker. Check: "Tri" taken as Nguyễn Bảo Trị, the two Viêns as Cao Văn Viên and Linh Quang Viên; the place.'
     tags: [name:nguyen-ngoc-loan, name:nguyen-van-thieu, name:nguyen-cao-ky, name:nguyen-duc-thang, name:nguyen-bao-tri, name:cao-van-vien, name:linh-quang-vien, name:le-nguyen-khang, name:bunker-ellsworth]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-20.vietnam-elections
-          - cal.1967-05-20.vietnam-elections-2
-        from: frus-1967-05-6-sonnet
     time_range:
       - 1967-05-20T03:00Z
       - 1967-05-20T05:00Z
@@ -10590,12 +10185,6 @@ entries:
     c: 'Rusk instructs Thompson to add orally, once Kosygin has read the letter: efforts to de-escalate, in talks and on the ground, have disappointed; the United States held its hand four months over more than 300 square miles round Hanoi with no quid pro quo, telling Hanoi it would be impressed by a like de facto step and could widen its own; it hopes a way can be found, and would answer any sign with simultaneous reciprocal steps.'
     n: 'Telegram 198889 to Moscow, drafted by Rusk, Editorial Note, [FRUS 1964–68, V, doc. 179](https://history.state.gov/historicaldocuments/frus1964-68v05/d179). Made public: FRUS 1964–68, V (2002). To check: telegram 198889 to Moscow, May 20 (cited by FRUS 1964–68, V, doc. 179). Names: Rusk, Thompson, Kosygin.'
     tags: [name:rusk-dean, name:thompson-llewellyn-e, name:kosygin-aleksei]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-20.intelligence
-          - cal.1967-05-20.vietnam-diplomacy
-        from: frus-1967-05-6-sonnet
   - id: cal.1967-05-20.middle-east-six-day-war-3
     when: May 20
     date: '1967-05-20'
@@ -10689,11 +10278,6 @@ entries:
     c: Goldberg tells U Thant of U.S. concern at UAR use of poison gas in Yemen, canisters with Cyrillic markings in evidence, and grave fear it be used now; he has the impression U Thant will raise it in Cairo.
     n: '[FRUS 1964–68, XIX, doc. 26](https://history.state.gov/historicaldocuments/frus1964-68v19/d26). Made public: FRUS 1964–68, XIX (2004). Names: Goldberg, U Thant.'
     tags: [name:goldberg-arthur-j, name:u-thant]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-20.middle-east-six-day-war-8
-        from: frus-1967-05-6-sonnet
   - id: cal.1967-05-20.middle-east-six-day-war-11
     when: May 20
     date: '1967-05-20'
@@ -10710,17 +10294,9 @@ entries:
     thread: middle-east-six-day-war
     also: [united-nations, soviet-union, israel]
     part_of: cal.1967-05-20.middle-east-six-day-war-9
-    c: 'Goldberg tells U Thant the Cairo Embassy''s reports of the mood are alarming and the Soviet signals confusing: in Moscow, when Thompson said the United States was using its influence against any use of force, Dobrynin said the USSR would do no less; since, the Soviets seem to back, even to start, stories of U.S. involvement. Washington has urged restraint on Israel at the highest levels. The assurance covers the CIA: there is no CIA operation, the matter carefully reviewed with its Director, the allegations complete nonsense.'
+    c: 'Goldberg tells U Thant the Cairo Embassy''s reports of the mood are alarming and the Soviet signals confusing: in Moscow, when Thompson said the United States was using its influence against any use of force, Dobrynin said the USSR would do no less; since, the Soviets seem to back, even to start, stories of U.S. involvement. Washington has urged restraint on Israel at the highest levels. His assurance to El Kony and Tomeh covers the CIA: there is no CIA operation, the matter carefully reviewed with its Director, the allegations complete nonsense.'
     n: '[FRUS 1964–68, XIX, doc. 26](https://history.state.gov/historicaldocuments/frus1964-68v19/d26) (the Thompson exchange given "for his private information only"; [[cal.1967-05-19.middle-east-six-day-war-3]]). Made public: FRUS 1964–68, XIX (2004). Names: Goldberg, U Thant, Thompson, Dobrynin.'
     tags: [name:goldberg-arthur-j, name:u-thant, name:thompson-llewellyn-e, name:dobrynin-anatoly]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-20.vietnam-diplomacy
-          - cal.1967-05-20.vietnam-diplomacy-2
-          - cal.1967-05-20.middle-east-six-day-war-8
-          - cal.1967-05-20.middle-east-six-day-war-10
-        from: frus-1967-05-6-sonnet
   - id: cal.1967-05-20.middle-east-six-day-war-13
     when: May 20
     date: '1967-05-20'
@@ -10741,11 +10317,6 @@ entries:
     c: 'U Thant: the Secretariat has for 17 years changed observer numbers, once over 750; Moscow first questioned it on the India-Pakistan mission in October 1965, and in February Fedorenko''s confidential note held UNTSO cannot grow without the Council; Moscow is highly likely to raise the matter at any step now, so a Council meeting may be wisest. Goldberg: some members, Israel and the UAR oppose one, but that cannot be controlling, as the Council could not stand aside in a fight; enlarging UNTSO might differ from normal augmentation.'
     n: '[FRUS 1964–68, XIX, doc. 26](https://history.state.gov/historicaldocuments/frus1964-68v19/d26) (Fedorenko complained in private mainly of the observers'' nationalities). Made public: FRUS 1964–68, XIX (2004). Names: U Thant, Fedorenko, Goldberg.'
     tags: [name:u-thant, name:fedorenko-nikolai-t, name:goldberg-arthur-j]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-20.middle-east-six-day-war-8
-        from: frus-1967-05-6-sonnet
   - id: cal.1967-05-20.middle-east-six-day-war-15
     when: May 20
     date: '1967-05-20'
@@ -10756,12 +10327,6 @@ entries:
     c: 'Goldberg asks whether the observer posts take in Sharm el-Sheikh. U Thant: no, but he will make a major effort on it in Cairo, fully alive to what stopping shipping would mean. Bunche: the UAR and the UN jointly occupy it, and UAR forces have not yet interfered with shipping.'
     n: '[FRUS 1964–68, XIX, doc. 26](https://history.state.gov/historicaldocuments/frus1964-68v19/d26). Made public: FRUS 1964–68, XIX (2004). Names: Goldberg, U Thant, Bunche.'
     tags: [name:goldberg-arthur-j, name:u-thant, name:bunche-ralph-j]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-20.middle-east-six-day-war-8
-          - cal.1967-05-20.middle-east-six-day-war-10
-        from: frus-1967-05-6-sonnet
   - id: cal.1967-05-20.middle-east-six-day-war-16
     when: May 20
     date: '1967-05-20'
@@ -10772,12 +10337,6 @@ entries:
     c: 'Goldberg, who that morning told Rafael Israel should rethink its stand on UNTSO and the armistice commission, Washington''s view too, since new truce operations need Israel, urges U Thant to visit Jerusalem and Damascus too, to tell Israel first of the Gaza observers and to say no more publicly than needed. U Thant: not now, as Israel might jeopardize the effort, though not ruled out later; back next Friday, no press at the stops; he declines a jet in UN markings and approves Goldberg''s statement on his report to the Council.'
     n: '[FRUS 1964–68, XIX, doc. 26](https://history.state.gov/historicaldocuments/frus1964-68v19/d26) (away about 2½ days; more talk Monday, May 22, before departure). Made public: FRUS 1964–68, XIX (2004). Names: Goldberg, Rafael, U Thant.'
     tags: [name:goldberg-arthur-j, name:gideon-rafael, name:u-thant, ok:fields-time]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-20.middle-east-six-day-war-8
-          - cal.1967-05-20.middle-east-six-day-war-14
-        from: frus-1967-05-6-sonnet
   - id: cal.1967-05-20.middle-east-six-day-war-17
     when: May 20
     date: '1967-05-20'
@@ -10813,11 +10372,6 @@ entries:
     c: 'Makhus, on the Kennedy statement Johnson endorsed: Syria is the victim; Israel''s presence is itself aggression the United States should oppose, not support or equate with Arab acts to regain lost land; no one may deter those fighting for their rights, and Syria does not accept the statement. Smythe denies flatly any plot to overthrow the government; Makhus is pleased, asks proof in practice, hopes the fog between the two will lift and the Embassy will see no conspiracy occurs.'
     n: '[FRUS 1964–68, XIX, doc. 27](https://history.state.gov/historicaldocuments/frus1964-68v19/d27) (n.3: Kennedy''s statement of May 8, 1963, endorsed in Johnson''s toast to Shazar, Aug. 2, 1966). Made public: FRUS 1964–68, XIX (2004). Names: Makhus, Smythe, Kennedy, Johnson, Shazar.'
     tags: [name:makhus, name:smythe-hugh-h, name:kennedy-john-f, name:johnson-lyndon-b, name:shazar-zalman]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1967-05-20.vietnam-diplomacy
-        from: frus-1967-05-6-sonnet
     time_range:
       - 1967-05-20T10:00Z
       - 1967-05-20T13:30Z
