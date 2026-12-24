@@ -11,7 +11,7 @@
 # 4. "78 Stat. 241" standing after the number unlinked is linked. A law named with its section is pinned to it.
 # 5. Left alone and reported: a number in a quotation, in "To check:" (a source not read), or in a run of laws ("P.L. 88-138
 #    to 88-147"); a number that is no law of 1958-74; an act rewritten since, whose Code sections must be looked up; a
-#    section the edition of the day has no chapter for.
+#    work's card; a section the edition of the day has no chapter for.
 # 6. Reported, never written: an entry that tells a signing by the bill's number alone, with the law it became.
 # Running it twice changes nothing the second time.
 """
@@ -86,7 +86,7 @@ def edits(t, field, others, say, cited=()):
     if field == 'c' and others:
         for m in LAWLINK.finditer(t):
             pl = m[1] or publaw.at(m[3], m[4], m[5])
-            if not pl or 'U.S.C.' in t[m.end():m.end() + 60]:
+            if not pl or ' (codified ' in t[m.end():m.end() + 20]:
                 continue
             sec = re.match(r'§ ?(\d+)', m[2])[1] if m[2] else None
             code = publaw.code(pl, sec)
@@ -142,6 +142,10 @@ def main():
                         pl = byb.get((congress(str(e['date'])), re.sub(r'\W', '', b[0]).upper()))
                         if pl and publaw.data()['laws'][pl][0][:7] == str(e['date'])[:7]:
                             say('a signing told by its bill alone', f'{b[0]} is Pub. L. {pl}, {publaw.stat(pl).split("]")[0][1:]}')
+                continue
+            if e.get('work'):
+                if any(edits(x, 'n', False, lambda *a: None) for x in (c, note)):
+                    say("in a work's card", e['work'])
                 continue
             ec = edits(c, 'c', not cal, say)
             newc = put(c, ec)

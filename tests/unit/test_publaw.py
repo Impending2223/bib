@@ -92,3 +92,11 @@ def test_a_cite_already_there_is_linked_and_checked():
     t = "The Act, P.L. 88-258, 77 Stat. 857, is approved."
     assert plain(m.put(t, m.edits(t, "c", False, say))) == "The Act, P.L. 88-258, [77 Stat. 857], is approved."
     assert m.edits("P.L. 88-258, 77 Stat. 9.", "c", False, say) == [] and "the text gives another page" in said
+
+
+def test_a_reference_list_takes_the_code_once():
+    m = script("cite_laws")
+    t = "Act, " + publaw.stat("92-603").replace("[86", "[Pub. L. No. 92-603, 86") + " (1972)"
+    once = m.put(t, m.edits(t, "c", True, lambda *a: None))
+    assert " (1972) (codified in scattered sections of " in once
+    assert m.edits(once, "c", True, lambda *a: None) == []
