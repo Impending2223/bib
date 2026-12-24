@@ -5038,3 +5038,9 @@ Undated in the book, for another source:
 - Records not yet read: each entry's "To check:" (a witness row each), chief among them cable 1484 of Mar. 20 (FRUS 1964–68, I, doc. 92) and the telegrams behind FRUS 1964–68, XVIII, docs. 36–37, and XXXI, doc. 209.
 - The CENTO communiqué of Apr. 29, 1964: *American Foreign Policy: Current Documents, 1964*, 683–685 (`cal.1964-04-28.middle-east`).
 - The day the House rejected the coffee agreement bill in 1964 (`cal.1964.trade-2`, "Check: the day"): the *Congressional Record*.
+
+## FRUS 1964-68, April 8-9, 1964 (frus-1964-04-3, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1964-04-3-sonnet.md)
+
+- When Italy sold the Soviets pipe for the Friendship pipeline over NATO objections: none of the sources read says (FRUS 1964–68, XV, doc. 24 n.8; `cal.1963.soviet-union-10`).
+- Lodge's plan to pressure North Vietnam: FRUS 1961–63, IV, 656–59, not read (`cal.1964-04-09.vietnam-2`).
+- The subject of McCone's call with McCloy, Apr. 9, 1964: four pages not declassified (FRUS 1964–68, XXXI, doc. 210; `cal.1964-04-09.latin-america-brazil`).
