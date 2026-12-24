@@ -125,12 +125,13 @@ entries:
     place: rome
     thread: republican-party
     also: [europe-and-the-alliance-kennedy-in-europe, italy]
-    c: 'Rome, the Nixons'' hotel, by Nixon''s account. Kennedy, on his state visit, telephones Nixon, on a six-week tour from June 12: he had heard they were in Rome and wanted to say hello. Pleasantries; their last talk.'
-    n: '[[w.nixon-rn]], 248, 250. See [[cal.1963-07-01.europe-and-the-alliance-kennedy-in-europe]]. Check: the day. Names: Kennedy, Nixon.'
+    c: 'Rome, the Nixons'' hotel, by Nixon''s account. Kennedy, on his state visit, telephones Nixon, on a six-week tour from June 12: he had heard they were in Rome and wanted to say hello. Pleasantries; their last talk.{1} The Nixons visit Germany, Athens and Venice too.{2}'
+    n: '[[w.nixon-rn]], 248, 250; [[w.black-richard-m-nixon]], 447 (Kennedy''s call to the hotel; their last talk; from "The Nixons visit Germany, Athens"). See [[cal.1963-07-01.europe-and-the-alliance-kennedy-in-europe]]. Check: the day. Names: Kennedy, Nixon.'
     src:
-      c: 3835cae9
+      c: 049241ca
       rows:
-        - 'w.nixon-rn 248, 250: all'
+        - 'w.nixon-rn 248, 250: 1'
+        - 'w.black-richard-m-nixon 447: 2'
     tags: [name:kennedy-john-f, name:nixon-richard-m, a:place:rome]
   - id: cal.1963-07-01.china-leadership
     when: July 1
@@ -10043,14 +10044,15 @@ entries:
     place: frankfurt
     thread: republican-party
     also: [elections-1964]
-    c: 'Frankfurt. Nixon on Rockefeller''s statement, by the UPI: "the extreme right wing is behind Senator Goldwater now. But I do not think he is one of them and I am sure he must regard them as a liability just as I do."{1} Nixon repeats the theme in Budapest: Goldwater "should not allow such people to have any part in his campaign."{2}'
-    n: '[[w.white-suite-3505]], 176; [[w.ambrose-nixon]], vol. 2, 23. See [[cal.1963-07-14.elections-1964]]. Names: Nixon, Goldwater, Rockefeller. Check: the day.'
+    c: 'Frankfurt. Nixon on Rockefeller''s statement, by the UPI: "the extreme right wing is behind Senator Goldwater now. But I do not think he is one of them and I am sure he must regard them as a liability just as I do."{1} Nixon repeats the theme in Budapest: Goldwater "should not allow such people to have any part in his campaign."{2} In his comments to the European press he also urges Goldwater to renounce the John Birch Society''s support.{3}'
+    n: '[[w.white-suite-3505]], 176; [[w.ambrose-nixon]], vol. 2, 23. [[w.black-richard-m-nixon]], 446. See [[cal.1963-07-14.elections-1964]]. Names: Nixon, Goldwater, Rockefeller. Check: the day.'
     src:
-      c: 781093e1
+      c: 1a1e072a
       rows:
         - 'w.white-suite-3505 176: 1'
         - 'w.ambrose-nixon vol. 2, 23: 2'
         - 'w.ambrose-nixon vol. 2, 23: 1, 2'
+        - 'w.black-richard-m-nixon 446: 3'
     tags: [name:nixon-richard-m, name:goldwater-barry-m, name:rockefeller-nelson, a:place:frankfurt]
   - id: cal.1963-07.republican-party-congress
     when: July, after the 14th
@@ -11450,8 +11452,13 @@ entries:
     place: berlin
     thread: berlin-and-vienna
     also: [europe-and-the-alliance]
-    c: 'Nixon in Berlin, some two weeks after Kennedy''s visit, at a press conference that draws a dozen reporters: no belief that Khrushchev has "mellowed"; the United States should "use its power to seek German unification and the extension of freedom to the nations of Eastern Europe." Nixon, at first sight of the Wall, is appalled.'
-    n: '[[w.ambrose-nixon]], vol. 2, 23–24. To check: *New York Times*, July 26, 1963 (cited by [[w.ambrose-nixon]], vol. 2, 24 n.39); July 29, 1963 (cited by [[w.ambrose-nixon]], vol. 2, 23 n.34). Names: Nixon, Kennedy, Khrushchev. Check: the day.'
+    c: 'Nixon in Berlin, some two weeks after Kennedy''s visit, at a press conference that draws a dozen reporters: no belief that Khrushchev has "mellowed"; the United States should "use its power to seek German unification and the extension of freedom to the nations of Eastern Europe." Nixon, at first sight of the Wall, is appalled.{1} Nixon strolls unescorted through East Berlin, and makes a speech advocating American force, unspecified, to bring down the wall.{2}'
+    n: '[[w.ambrose-nixon]], vol. 2, 23–24. [[w.black-richard-m-nixon]], 447. Check: Black, 447, does not say whether that speech is the press conference. To check: *New York Times*, July 26, 1963 (cited by [[w.ambrose-nixon]], vol. 2, 24 n.39); July 29, 1963 (cited by [[w.ambrose-nixon]], vol. 2, 23 n.34). Names: Nixon, Kennedy, Khrushchev. Check: the day.'
+    src:
+      c: 6e43789a
+      rows:
+        - 'w.ambrose-nixon vol. 2, 23–24: 1'
+        - 'w.black-richard-m-nixon 447: 2'
     tags: [ok:fields-at, name:nixon-richard-m, name:kennedy-john-f, name:khrushchev-nikita-s]
   - id: cal.1963-07.testing-4
     when: July, mid
@@ -11461,7 +11468,7 @@ entries:
     thread: testing
     also: [republican-party]
     c: Nixon from Paris, as the test ban treaty is initialed in Moscow, announces support and urges Republican senators to vote for ratification, the treaty having been first proposed by Eisenhower four years before.
-    n: '[[w.ambrose-nixon]], vol. 2, 23. To check: *New York Times*, July 29, 1963 (cited by [[w.ambrose-nixon]], vol. 2, 23 n.35). Names: Nixon, Eisenhower. Check: the day.'
+    n: '[[w.ambrose-nixon]], vol. 2, 23. [[w.black-richard-m-nixon]], 446 (support for the test ban, Eisenhower''s idea). To check: *New York Times*, July 29, 1963 (cited by [[w.ambrose-nixon]], vol. 2, 23 n.35). Names: Nixon, Eisenhower. Check: the day.'
     tags: [name:nixon-richard-m, name:eisenhower-dwight-d]
   - id: cal.1963-07.europe-and-the-alliance-2
     when: July
@@ -11470,12 +11477,13 @@ entries:
     thread: europe-and-the-alliance
     also: [france, testing]
     c: In the summer, Paris, the Élysée. Nixon lunches with de Gaulle. Nixon speaks up for a United States of Europe, which de Gaulle does not take up, then suggests the United States share its atomic secrets with France; de Gaulle says he might then sign the test ban treaty. China, NATO and other matters. De Gaulle, in a toast, says Nixon has had hard defeats but will play a great role "in a top capacity."{1} The invitation comes at the last minute while the Nixons sightsee; the lunch, two hours in the Élysée garden, is for the de Gaulles, the Nixons and the Bohlens alone.{2}
-    n: '[[w.ambrose-nixon]], vol. 2, 23–24. [[w.aitken-nixon]], ch. 15 at n.29. To check: [[w.nixon-rn]], 248 (cited by [[w.ambrose-nixon]], vol. 2, 23 n.36); Nixon, *Leaders*, 62 (cited by [[w.ambrose-nixon]], vol. 2, 24 n.38). Names: Nixon, de Gaulle, Pat Nixon, Bohlen. Check: the day.'
+    n: '[[w.ambrose-nixon]], vol. 2, 23–24. [[w.aitken-nixon]], ch. 15 at n.29. [[w.black-richard-m-nixon]], 446 (the luncheon on a patio behind the Élysée; the toast). To check: [[w.nixon-rn]], 248 (cited by [[w.ambrose-nixon]], vol. 2, 23 n.36); Nixon, *Leaders*, 62 (cited by [[w.ambrose-nixon]], vol. 2, 24 n.38). Names: Nixon, de Gaulle, Pat Nixon, Bohlen. Check: the day.'
     src:
       c: ebe8cb61
       rows:
         - 'w.ambrose-nixon vol. 2, 23–24: 1'
         - 'w.aitken-nixon ch. 15 at n.29: 2'
+        - 'w.black-richard-m-nixon 446: ?'
     tags: [ok:fields-at, name:nixon-richard-m, name:de-gaulle-charles, name:nixon-pat, name:bohlen-charles-e]
   - id: cal.1963-07.california
     when: July

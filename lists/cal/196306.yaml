@@ -4398,13 +4398,14 @@ entries:
     place: nyc
     thread: republican-party
     also: [elections-1964]
-    c: 'Idlewild, before Nixon leaves for Europe: "Among professional politicians, Senator Goldwater has the lead, and they have more influence on nominations than anyone else."'
-    n: '[[w.white-suite-3505]], 161. Names: Nixon, Goldwater.'
+    c: 'Idlewild, before Nixon leaves for Europe: "Among professional politicians, Senator Goldwater has the lead, and they have more influence on nominations than anyone else."{1} Nixon leaves with Pat, Tricia, Julie, Jack and Helene Drown and their daughter Maureen, having arranged through the State Department to see the leaders of each country and give a press conference in each capital.{2}'
+    n: '[[w.white-suite-3505]], 161; [[w.black-richard-m-nixon]], 446. Names: Nixon, Goldwater, Pat Nixon, Tricia Nixon, Julie Nixon, Jack Drown, Helene Drown.'
     src:
-      c: 071bca8e
+      c: 6ec49e50
       rows:
-        - 'w.white-suite-3505 161: all'
-    tags: [name:nixon-richard-m, name:goldwater-barry-m, city:nyc]
+        - 'w.white-suite-3505 161: 1'
+        - 'w.black-richard-m-nixon 446: 2'
+    tags: [name:nixon-richard-m, name:goldwater-barry-m, city:nyc, name:nixon-pat, name:tricia-nixon, name:eisenhower-julie-nixon, name:jack-drown, name:helene-drown]
   - id: cal.1963-06-12.republican-party-2
     when: June 12
     date: '1963-06-12'
@@ -11870,6 +11871,24 @@ entries:
     c: California. Within days of the Rumford Act's passage its opponents resolve to block its enforcement or repeal it; led by the real estate industry, they settle on an initiative that would repeal it and forbid the Legislature any other such housing law.
     n: '[[w.rarick-california-rising]], 273-274 and n. 10. To check: Becker to Burby and others, Aug. 26, 1964, Rumford Papers, carton 1, folder 11 (cited by [[w.rarick-california-rising]], 274 n.10).'
     tags: [state:ca]
+  - id: cal.1963-06.republican-party-5
+    when: June–July
+    date: 1963-06
+    thread: republican-party
+    also: [spain]
+    part_of: cal.1963-06.republican-party-4
+    c: In Barcelona Franco receives Nixon, who finds him not "the rigid and unpleasant dictator pictured in the press" but "a subtle and pragmatic leader."
+    n: '[[w.black-richard-m-nixon]], 446. Names: Nixon, Franco. Check: the day.'
+    tags: [name:nixon-richard-m, name:franco-y-bahamonde-francisco]
+  - id: cal.1963-06.egypt
+    when: June–July
+    date: 1963-06
+    place: cairo
+    thread: egypt
+    part_of: cal.1963-06.republican-party-4
+    c: Nasser receives Nixon at home. Nixon urges him to put economic, social and educational development first; Nasser is little interested. Nixon finds him a man of superior intelligence and charisma, taken up with Arab unity; he sees Aswan, and thinks the Arabs will overwhelm Israel by numbers unless an accommodation is reached. He concludes that the United States must have some relationship with the major Arab powers.
+    n: '[[w.black-richard-m-nixon]], 447. No criticism of Kennedy to Nasser. Names: Nasser, Nixon, Kennedy. Check: the day.'
+    tags: [name:nixon-richard-m, name:nasser-gamal-abdel, name:kennedy-john-f]
   - id: cal.1963-06.cuba-3
     when: June
     date: 1963-06

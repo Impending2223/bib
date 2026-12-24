@@ -2161,14 +2161,15 @@ entries:
     time: 1963-04-09T20:00Z
     place: washington
     thread: britain
-    c: 'Churchill made an honorary citizen of the United States, by proclamation. Kennedy: "Accustomed to the hardships of battle, he had no distaste for pleasure."'
-    n: 'Remarks Upon Signing Proclamation Conferring Honorary Citizenship on Sir Winston Churchill, [1963 Pub. Papers 315](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=373) (Apr. 9, 1963). [[w.reeves-president-kennedy]], 476. Names: Churchill, Kennedy.'
+    c: 'Churchill made an honorary citizen of the United States, by proclamation. Kennedy: "Accustomed to the hardships of battle, he had no distaste for pleasure."{1} The words announcing it are taken straight from Edward R. Murrow''s introduction to his record album of Churchill''s speeches.{2}'
+    n: 'Remarks Upon Signing Proclamation Conferring Honorary Citizenship on Sir Winston Churchill, [1963 Pub. Papers 315](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=373) (Apr. 9, 1963). [[w.reeves-president-kennedy]], 476; [[w.black-richard-m-nixon]], 456. Names: Churchill, Kennedy, Murrow.'
     src:
-      c: acc24471
+      c: ec2a0cec
       rows:
-        - 'https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=373: all'
-        - 'w.reeves-president-kennedy 476: all'
-    tags: [name:churchill-winston-s, name:kennedy-john-f, a:polity:us]
+        - 'https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=373: 1'
+        - 'w.reeves-president-kennedy 476: 1'
+        - 'w.black-richard-m-nixon 456: 2'
+    tags: [name:churchill-winston-s, name:kennedy-john-f, a:polity:us, name:murrow-edward-r]
   - id: cal.1963-04-09.republican-party
     when: Apr. 9
     date: '1963-04-09'
@@ -5038,16 +5039,20 @@ entries:
     place: washington
     thread: republican-party
     c: 'Nixon to the American Society of Newspaper Editors: a self-deprecating aside on his "last press conference."{1} A Santa Monica paper sends the speech out in bulk as a "Freedom Doctrine for the Americas."{2} The editors, mostly Republican, applaud lustily; of 1962: "I felt like returning for sixteen minutes some of the heat I had been taking for sixteen years"; with Truman, "if you can''t take the heat, stay out of the kitchen," and he got out of the kitchen.{3} Nixon says he will not ask for the release of the polls on the decline of American prestige, "we have enough troubles abroad," nor charge that the Administration appeases Khrushchev.{4}'
-    n: '[[w.perlstein-before-the-storm]], 198; [[w.chang-friends-and-enemies]], 282–83 (the United States could not "take too much comfort" in the Sino-Soviet dispute; "victory" over communism, a "free China"; coexistence "another word for creeping surrender"; dated Apr. 20, 1963, Washington, by Chang''s Sources); [[w.witcover-resurrection-of-richard-nixon]], 48; [[w.ambrose-nixon]], vol. 2, 19–20. To check: the packaging of the speech, F. Clifton White Papers, box 19/California (cited by [[w.perlstein-before-the-storm]], 198 n.3). Names: Nixon, Truman, Khrushchev.'
+    n: '[[w.perlstein-before-the-storm]], 198; [[w.chang-friends-and-enemies]], 282–83 (the United States could not "take too much comfort" in the Sino-Soviet dispute; "victory" over communism, a "free China"; coexistence "another word for creeping surrender"; dated Apr. 20, 1963, Washington, by Chang''s Sources); [[w.witcover-resurrection-of-richard-nixon]], 48; [[w.ambrose-nixon]], vol. 2, 19–20. . To check: the packaging of the speech, F. Clifton White Papers, box 19/California (cited by [[w.perlstein-before-the-storm]], 198 n.3). Names: Nixon, Truman, Khrushchev, Lyndon Johnson.'
     src:
-      c: 92c379ae
+      c: 1a29e743
       rows:
         - 'w.perlstein-before-the-storm 198: 1, 2'
         - 'via w.perlstein-before-the-storm 198 n.3: 2'
         - 'w.chang-friends-and-enemies 282–83: ?'
         - 'w.witcover-resurrection-of-richard-nixon 48: 1, 2, 3'
         - 'w.ambrose-nixon vol. 2, 19–20: 4'
-    tags: [name:nixon-richard-m, a:place:santa-monica, name:truman-harry-s, name:khrushchev-nikita-s]
+    gloss:
+      text:
+        - 'Black (2007): Nixon was probably hedging, angling to be Secretary of State in the next Republican administration if he could not head it. ([[w.black-richard-m-nixon]], 445).'
+      title: Commentary
+    tags: [name:nixon-richard-m, a:place:santa-monica, name:truman-harry-s, name:khrushchev-nikita-s, name:goldwater-barry-m, name:rockefeller-nelson, name:johnson-lyndon-b]
   - id: cal.1963-04-20.china-leadership-12
     when: Apr. 20
     date: '1963-04-20'
@@ -5089,6 +5094,22 @@ entries:
         - 'w.civil-rights-commission-hearings-1963 161: all'
         - 'via x.1963-04-20.atlanta-constitution-reston-column-mississippi: all'
     tags: [name:reston-james]
+  - id: cal.1963-04-20.congress
+    when: By Apr. 20
+    date: '1963-04-20'
+    thread: congress
+    c: No significant part of Kennedy's New Frontier program of medical care, school aid, tax cuts and civil rights has passed Congress.
+    n: '[[w.black-richard-m-nixon]], 445. Names: Kennedy. Check: the day; the book puts it at the time of Nixon''s speech of Apr. 20.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1963-04.republican-party-10
+    when: Apr. 20
+    date: '1963-04-20'
+    place: washington
+    thread: republican-party
+    part_of: cal.1963-04.republican-party-3
+    c: 'Under questioning at the editors, Nixon wants neither immediate nor maximum force and denies he will seek office again; turns Kennedy''s 1960 lines on getting the country moving; thinks Kennedy, with "a lackluster domestic record" and a "crisis-prone foreign policy," almost certain of re-election. For 1964: "If Jack and Lyndon can get together, Barry and Nelson can." The press gives the speech wider notice than its content earns.'
+    n: '[[w.black-richard-m-nixon]], 445, 446. See [[cal.1963-04.republican-party-3]]. Names: Nixon, Kennedy.'
+    tags: [name:nixon-richard-m, name:kennedy-john-f]
   - id: cal.1963-04-20.testing-2
     when: Apr. 20
     date: '1963-04-20'
@@ -8210,7 +8231,7 @@ entries:
     thread: republican-party
     also: [cuba]
     c: 'Nixon on Kennedy''s Cuba policy: "we have goofed an invasion, paid tribute to Castro for the prisoners, then given the Soviets squatters'' rights in our backyard"; he asks a "command decision" to get the Russians out; he puts the case to the American Society of Newspaper Editors.{1}'
-    n: '[[w.schlesinger-robert-kennedy-and-his]], 540; [[w.witcover-resurrection-of-richard-nixon]], 44–45; [[w.ambrose-nixon]], vol. 2, 19–20. To check: the [*New York Times*, Apr. 21, 1963](https://timesmachine.nytimes.com/timesmachine/1963/04/21/issue.html) (cited by [[w.schlesinger-robert-kennedy-and-his]], 540 n.27). Check: the day and the occasion. Names: Nixon, Kennedy, Castro.'
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 540; [[w.witcover-resurrection-of-richard-nixon]], 44–45; [[w.ambrose-nixon]], vol. 2, 19–20. [[w.black-richard-m-nixon]], 445 (the attack on the Cuban settlement). To check: the [*New York Times*, Apr. 21, 1963](https://timesmachine.nytimes.com/timesmachine/1963/04/21/issue.html) (cited by [[w.schlesinger-robert-kennedy-and-his]], 540 n.27). Check: the day and the occasion. Names: Nixon, Kennedy, Castro.'
     src:
       c: 0c03012e
       rows:
@@ -8218,6 +8239,7 @@ entries:
         - 'via w.schlesinger-robert-kennedy-and-his 540 n.27: all'
         - 'w.witcover-resurrection-of-richard-nixon 44–45: all'
         - 'w.ambrose-nixon vol. 2, 19–20: all'
+        - 'w.black-richard-m-nixon 445: ?'
     tags: [name:nixon-richard-m, name:kennedy-john-f, name:castro-fidel, a:polity:cu]
   - id: cal.1963-04.republican-party-5
     when: Apr.

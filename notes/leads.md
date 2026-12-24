@@ -7483,3 +7483,8 @@ Each awaits a source that gives its time; the book gives none.
 - `cal.1961-12-26.france`: the *Journal officiel* for law no. 61-1439 (the calendar has Dec. 26, the editors Dec. 25).
 - `cal.1962-12-27.congo-2`: which Rhodesia the road of Vanderstraet's assassination was in.
 - `cal.1962-12-22.congo-3`, `cal.1962-12-26.congo`: whether the American Sherry is George L. Sherry of the UN Secretariat (the page gives the surname and citizenship only).
+## Black, *Richard M. Nixon: A Life in Full*, pp. 376-488 (b18-black-1, merged Dec. 24, 2026; notes/book-checks/black-richard-m-nixon.md)
+- cal.1962.transition-and-staff-3: the book does not say which Schlesinger ran the Presidents' poll (the name tag follows "Kennedy confidant"); look for the 1962 poll's own publication (New York Times Magazine).
+- Macmillan's comparison of the Kennedys to a medieval Italian clan taking over a town (421): the book gives no date; look for it in Macmillan's diaries or Horne.
+- Black, 405, 424: the glosses written rest on the book's judgments; 443 on Kennedy and Warren joking cites note 70, not followed.
+- cal.1966-10-12.republican-party: Eisenhower's letter to Robinson itself (Eisenhower Library).
