@@ -499,3 +499,52 @@ The calendar had made no cite of this card before pp. 217-249 were read.
 ### Merger (Dec. 24)
 
 Folded before the merge: eleven adds into entries the calendar already had; the Lodge-Sept. 9, Truman, Powell, Robinson and Goldwater units among them. After it, two more pairs were combined, double cites of the book joined, and words that took lines past 100 words split into entries of their own (patch b18-gellman-c-3-split). Five witness rows already in the registry were dropped from the pending file.
+
+## Pp. 270–324
+
+Reader b18-gellman-c-4 (Sonnet), Dec. 23-24, 2026; merged Dec. 24, 2026.
+
+### Copy and offset
+
+Drive 1HlZIAdBdh7aATvpoCaVTJO5-ExqnH78p (on hand at books/gellman-campaign), text layer; printed page = PDF page less 30 (checked at pp. 270-324).
+
+### Pages read
+
+Chapters 18-20, pp. 270-324 (the end of the text), with their notes (100, 64 and 53), by two readers in turn: an earlier one pp. 270-293, this one pp. 276-292 again and pp. 294-324. Pp. 276-324 were set beside the patch lines with the page printed again or newly printed; pp. 270-275 had been by the earlier reader. P. 324 is Gellman's conclusion only.
+
+### Cites held up
+
+The tree had no cite to this card on pp. 270-293; on pp. 294-324 the cites added here are to acts already entered. Accounts that differ are Checks: Hoover's call (Nov. 12, not 13), the California reversal, the LBJ Ranch days, Eisenhower's bedtime, the Connell quotation, the first white-tie dinner, the electoral count, "William Walsh" (Lawrence E. Walsh), Truman's quotations, ward 2 precinct 50, Dillon's gift ($12,000 against Gore's $30,000), the day of the Eisenhower-Nixon-Morton meeting (Dec. 15 against Dec. 28), the date of Remo's switch (Oct. 26 against the Times of Oct. 30), Cuba at the Jan. 19 briefing.
+
+### People rows added
+
+helene-drown, francis-x-connell, marie-suthers, frank-durham, james-q-wilson, clifford-jones-2, estes-hempill, james-evenes, lenna-evenes, ed-myles, jimmy-myles, zollie-steakley, j-ed-connally, sidney-holzman, bill-elliott, brian-shivers, harold-leventhal, thomas-oliphant, john-temple-graves, mario-remo, simeon-booker, william-herbst-jr, w-n-ethridge, gloster-current, robert-w-woodruff.
+
+### At the merge
+
+- Ids: the reader named cal.1960-11-08.elections-1960-38 and -39 and cal.1960-11-07.elections-1960-10 by their numbers before the join with main; the ops went to -23, -25 and cal.1960-11-07.elections-1960-8.
+- People: the rows bill-lawrence and richard-bean dropped; william-h-lawrence and richard-l-bean are those persons.
+- Words that would have run a line past about 100 words went into parts of their own; the Mansfield words of the Jan. 3 caucus went to cal.1961-01-03.congress.
+- The session of Dec. 15 (297) is a part of cal.1960-12-28.elections-1960-2, the meeting the calendar dates by the memorandum; the date stands, with a Check.
+
+### Passed over
+
+| Page | Date as given | Unit | Ground |
+|---|---|---|---|
+| 271 | after the 1953 Masters | the cottage built for Eisenhower at Augusta | outside the span |
+| 279 | 1942, 1955 | Dawson's first election; his support of Daley | outside the span |
+| 278, 280 | 1952, 1956 | Chicago turnout and votes, told as comparison | outside the span |
+| 282 | 1941, 1948 | Johnson's Senate races, Parr, the 87 votes | outside the span |
+| 282 | 1954, 1956, 1958 | Daniel's and Dugger's earlier careers; Eisenhower's Texas vote | outside the span |
+| 284 | 1956-57 | Phelps's report on Laredo; the 1956 southern counties | outside the span |
+| 310 | 1958 | Burns campaigns with Kennedy, who gives him cash | outside the span |
+| 311 | 2007, 2008 | Drew's biography; Sorensen's *Counselor* | outside the span |
+| 314-15 | youth to 1956; 1958 | Kennedy's childhood illnesses and early liaisons; von Post; Kater's first photograph | outside the span |
+| 314 | 1954 | Germond's first story on Nixon | outside the span |
+| 316-17 | 1970 and after | Carty, Casey, Dallek on religion; the debates and fraud columnists not glossed | outside the span |
+| 319 | 1970 and after | Branch's, Franklin's and Black's accounts of the Negro vote | outside the span |
+| 321 | summer 1959 | Graves's first letter to Nixon | outside the span |
+
+### Leads
+
+- Books not yet read that the pages rest on: Kallina, *Courthouse over White House*; the Jaworski oral memoir; White, *In Search of History*, 454-525; Klein, *Making It Perfectly Clear*, 85-86, 372-75.

@@ -798,6 +798,17 @@ entries:
     c: Thad Hutcheson, Texas Republican chairman, calls for poll watchers at every precinct after rumors of irregular ballots and poll taxes.
     n: '[[w.gellman-campaign-of-the-century]], 258. Names: Hutcheson.'
     tags: [name:thad-hutcheson]
+  - id: cal.1960-11-01.elections-1960-king-2
+    when: Nov. 1
+    date: '1960-11-01'
+    thread: elections-1960-king
+    c: About a week before the election, William Dawson, campaigning hard for Kennedy, predicts he will take 75 percent of the Negro vote.{1} Dawson avoids talk of race and serves as a ward boss, promising jobs for a large turnout.{2}
+    n: '[[w.gellman-campaign-of-the-century]], 279. Names: Dawson, Kennedy. Check: the day; Gellman says a week before the election.'
+    src:
+      c: 018b9ee4
+      rows:
+        - 'w.gellman-campaign-of-the-century 279: 1, 2'
+    tags: [name:dawson-william-l, name:kennedy-john-f]
   - id: cal.1960-11-02.peace-corps
     when: Nov. 2
     date: '1960-11-02'
@@ -6119,7 +6130,7 @@ entries:
     place: texas
     thread: elections-1960
     c: 'Shivers on statewide television: Nixon far the better qualified to govern; he is "afraid for the country" if Kennedy wins; voters to vote their "own convictions."'
-    n: '[[w.gellman-campaign-of-the-century]], 258. Names: Shivers, Nixon, Kennedy.'
+    n: '[[w.gellman-campaign-of-the-century]], 258, 281 (281: Shivers campaigns for Nixon). Names: Shivers, Nixon, Kennedy.'
     tags: [name:allan-shivers, name:nixon-richard-m, name:kennedy-john-f]
   - id: cal.1960-11-07.press-and-broadcasting-2
     when: Nov. 7
@@ -6132,6 +6143,13 @@ entries:
       c: d1d9c73a
       rows:
         - 'w.gellman-campaign-of-the-century 259: 1, 2'
+  - id: cal.1960-11-07.elections-1960-9
+    when: Nov. 7
+    date: '1960-11-07'
+    thread: elections-1960
+    c: Rockefeller predicts that Nixon will win New York's forty-five electoral votes; Nixon loses the State by nearly 400,000, where Eisenhower won it by 1.6 million in 1956.
+    n: '[[w.gellman-campaign-of-the-century]], 300. Names: Rockefeller, Nixon, Eisenhower.'
+    tags: [name:rockefeller-nelson, name:nixon-richard-m, name:eisenhower-dwight-d, ok:fields-place]
   - id: cal.1960-11-08.elections-1960
     when: Nov. 8
     date: '1960-11-08'
@@ -6565,11 +6583,12 @@ entries:
     place: chicago
     thread: elections-1960-count
     c: 'Election night. Daley to Kennedy, by Bradlee''s account: "Mr. President . . . with a little luck and the help of a few close friends, you''re going to carry Illinois."'
-    n: '[[w.kallina-kennedy-v-nixon]], 207–08. To check: [[w.bradlee-conversations-with-kennedy]], 33. Names: Daley, Kennedy, Bradlee.'
+    n: '[[w.kallina-kennedy-v-nixon]], 207–08; [[w.gellman-campaign-of-the-century]], 277 (Daley''s call, as Kennedy told it to Bradlee). To check: [[w.bradlee-conversations-with-kennedy]], 33. Names: Daley, Kennedy, Bradlee.'
     src:
       c: a41fc983
       rows:
         - 'w.kallina-kennedy-v-nixon 207–08: all'
+        - 'w.gellman-campaign-of-the-century 277: ?'
     tags: [name:daley-richard-j, name:kennedy-john-f, name:bradlee-benjamin-c, state:il, city:chicago, a:place:illinois]
     time_range:
       - 1960-11-09T00:00Z
@@ -6729,14 +6748,15 @@ entries:
       - chicago
       - hyannis-port
     thread: elections-1960-chicago
-    c: 'Chicago, election night.{1} Robert Kennedy''s calls to Daley, by White''s account: Daley says not to worry, he knows which of his precincts are out and which of theirs, and it will be all right.{2}'
-    n: '[[w.cohen-american-pharaoh]], 265 (Daley to Robert Kennedy "around 1:00 a.m.," Cohen writes, naming White); [[w.white-making-of-the-president]], 23 (Robert Kennedy "took or made" the calls, "calls to Dick Daley in Chicago," who said not to worry; no hour: the "about one a.m." on that page is Eisenhower''s wire); [[w.odonnell-johnny-we-hardly-knew]], 252 (Daley''s call to O''Donnell after three in the morning: "We''re trying to hold back our returns. Every time we announce two hundred more votes for Kennedy in Chicago, they come up out of nowhere downstate with another three hundred votes for Nixon"). Turnout in Chicago 89.3 percent (Cohen, 264–65). The hour: none; White, whom Cohen cites, gives the calls none (23), and the time field set from Cohen''s "around 1:00 a.m." is taken out, Cohen''s reading a variant. Split under R25b: Daley''s call to O''Donnell, three in the morning of Nov. 9, is [[cal.1960-11-09.elections-1960-chicago]]. Names: Daley, Robert Kennedy. Check: the hour of Daley''s calls to Robert Kennedy; Cohen''s "around 1:00 a.m." is not on White''s page.'
+    c: 'Chicago, election night.{1} Robert Kennedy''s calls to Daley, by White''s account: Daley says not to worry, he knows which of his precincts are out and which of theirs, and it will be all right.{2} Klein: Chicago''s precincts report slowly, Daley holding back boxes until he knows how many ballots he needs; Hall holds that the Democrats are rigging it; "a suspicious boost from Cook County" decides it, and Republicans begin raising questions.{3}'
+    n: '[[w.cohen-american-pharaoh]], 265 (Daley to Robert Kennedy "around 1:00 a.m.," Cohen writes, naming White); [[w.white-making-of-the-president]], 23 (Robert Kennedy "took or made" the calls, "calls to Dick Daley in Chicago," who said not to worry; no hour: the "about one a.m." on that page is Eisenhower''s wire); [[w.odonnell-johnny-we-hardly-knew]], 252 (Daley''s call to O''Donnell after three in the morning: "We''re trying to hold back our returns. Every time we announce two hundred more votes for Kennedy in Chicago, they come up out of nowhere downstate with another three hundred votes for Nixon"); [[w.gellman-campaign-of-the-century]], 277. Turnout in Chicago 89.3 percent (Cohen, 264–65). The hour: none; White, whom Cohen cites, gives the calls none (23), and the time field set from Cohen''s "around 1:00 a.m." is taken out, Cohen''s reading a variant. Split under R25b: Daley''s call to O''Donnell, three in the morning of Nov. 9, is [[cal.1960-11-09.elections-1960-chicago]]. Names: Daley, Robert Kennedy, Klein, Hall. Check: the hour of Daley''s calls to Robert Kennedy; Cohen''s "around 1:00 a.m." is not on White''s page.'
     src:
-      c: f55d1f94
+      c: f003a2c7
       rows:
         - 'w.cohen-american-pharaoh 265: 1, 2'
         - 'w.white-making-of-the-president 23: 2'
-    tags: [state:il, city:chicago, name:daley-richard-j, name:kennedy-robert-f, a:place:chicago]
+        - 'w.gellman-campaign-of-the-century 277: 3'
+    tags: [state:il, city:chicago, name:daley-richard-j, name:kennedy-robert-f, a:place:chicago, name:klein-herbert-g, name:hall-leonard-w]
   - id: cal.1960-11-08.elections-1960-10
     when: Nov. 8
     date: '1960-11-08'
@@ -7413,9 +7433,14 @@ entries:
     when: By Nov. 8
     date: '1960-11-08'
     thread: transition-and-staff
-    c: Eisenhower, before the election, sets up machinery for an orderly transfer of responsibilities and duties to the incoming President.
-    n: '[[w.eisenhower-white-house-years]], 603. Names: Eisenhower. Check: the day, and what the machinery was; Eisenhower gives neither.'
-    tags: [name:eisenhower-dwight-d]
+    c: Eisenhower, before the election, sets up machinery for an orderly transfer of responsibilities and duties to the incoming President.{1} On Nov. 3, five days before the vote, he tells Persons, his chief of staff, to send an immediate congratulatory telegram to Kennedy if he wins; the victor presumably to name a representative to consult the departments on "an orderly transfer of responsibilities and duties"; no immediate transfer of power, cabinet members able to advise the new administration.{2}
+    n: '[[w.eisenhower-white-house-years]], 603; [[w.gellman-campaign-of-the-century]], 294. Names: Eisenhower, Persons, Kennedy. Check: the day, and what the machinery was; Eisenhower gives neither.'
+    src:
+      c: d9f0c734
+      rows:
+        - 'w.eisenhower-white-house-years 603: 1'
+        - 'w.gellman-campaign-of-the-century 294: 2'
+    tags: [name:eisenhower-dwight-d, name:persons-wilton-b, name:kennedy-john-f]
   - id: cal.1960-11-08.china-famine
     when: Nov. 8
     date: '1960-11-08'
@@ -7654,7 +7679,7 @@ entries:
     follows:
       - cal.1960-11-08.elections-1960-22
     c: About midnight Eisenhower takes "a large sleeping pill to blunt the hurt" and goes to bed, by Snyder.{1} He has gone back to the White House to watch the returns on television.{2}
-    n: '[[w.gellman-campaign-of-the-century]], 253. (About midnight.) Names: Eisenhower, Snyder.'
+    n: '[[w.gellman-campaign-of-the-century]], 253. (About midnight.) Names: Eisenhower, Snyder. Check: Gellman, 271, has Eisenhower go to bed at 10:30 with Nixon behind.'
     src:
       c: dd2475cb
       rows:
@@ -7705,9 +7730,15 @@ entries:
     date: '1960-11-08'
     place: texas
     thread: elections-1960
-    c: 'Texas: Kennedy and Johnson over Nixon and Lodge, 50.5 percent to 48.5, by 46,233 votes, its 24 electoral votes.'
-    n: '[[w.gellman-campaign-of-the-century]], 259. Names: Kennedy, Johnson, Nixon, Lodge.'
-    tags: [name:kennedy-john-f, name:johnson-lyndon-b, name:nixon-richard-m, name:lodge-henry-cabot]
+    c: 'Texas: Kennedy and Johnson over Nixon and Lodge, 50.5 percent to 48.5, by 46,233 votes, its 24 electoral votes.{1} Of a record 2,311,845 votes, Kennedy has 1,167,932 to Nixon''s 1,121,699.{2} On the day the pollsters find the State too close to call. Conservative Democrats opposed to their party''s civil-rights platform help, and turnout up 18 percent, Nixon outpolls Eisenhower''s 1956 vote by 41,080, but his share is 6.8 points lower.{3} Governor Price Daniel seeks a third term.{4}'
+    n: '[[w.gellman-campaign-of-the-century]], 259, 281–82. Names: Kennedy, Johnson, Nixon, Lodge, Daniel.'
+    src:
+      c: 0a3b58a0
+      rows:
+        - 'w.gellman-campaign-of-the-century 259: 1'
+        - 'w.gellman-campaign-of-the-century 281–82: 3'
+        - 'w.gellman-campaign-of-the-century 282: 2, 4'
+    tags: [name:kennedy-john-f, name:johnson-lyndon-b, name:nixon-richard-m, name:lodge-henry-cabot, name:daniel-price]
   - id: cal.1960-11-08.elections-1960-27
     when: Nov. 8
     date: '1960-11-08'
@@ -7849,15 +7880,128 @@ entries:
     c: Baltimore County. Agnew runs last of five for circuit judge; all three sitting judges are easily re-elected.
     n: '[[w.witcover-white-knight]], 60. Names: Agnew. Check: the day; "In November".'
     tags: [name:agnew-spiro-t, state:md]
+  - id: cal.1960-11-08.elections-1960-chicago-2
+    when: Nov. 8
+    date: '1960-11-08'
+    place: chicago
+    thread: elections-1960-chicago
+    c: Chicago. Kennedy 1,064,951 to Nixon's 608,639, a margin of 456,312; Nixon carries three of fifty wards; turnout 89.3 percent of the registered, against 85.5 in 1956 and 87.4 in 1952. In the first ward, where the mob is strongest, 70.1 percent Democratic in 1956 and 79.7 percent now, its plurality up from 9,680 to 12,802.
+    n: '[[w.gellman-campaign-of-the-century]], 278, 280. Names: Kennedy, Nixon.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Gellman (2021): Daley, his hold on the ward bosses firmer since 1959, raised the fraud of the 1960 voting to beat first Adamowski, then Nixon ([[w.gellman-campaign-of-the-century]], 278).'
+    tags: [name:kennedy-john-f, name:nixon-richard-m]
+  - id: cal.1960-11-08.elections-1960-chicago-3
+    when: Nov. 8
+    date: '1960-11-08'
+    place: chicago
+    thread: elections-1960-chicago
+    also: [elections-1960-king]
+    c: 'Chicago, the six Negro wards (2, 3, 4, 6, 20, 24). Kennedy 137,674 (79.9 percent) to Nixon''s 33,950 (19.4), a plurality of 103,724, the highest in the city''s history; Stevenson in 1956 had 113,464 (65.9 percent) to Eisenhower''s 59,443, a plurality of 54,021.{1} By ward, Kennedy to Nixon: 2nd, 21,100 to 5,353; 3rd, 19,990 to 5,003; 4th, 25,895 to 7,117; 6th, 24,837 to 7,701; 20th, 21,641 to 6,645; 24th, 24,211 to 2,131.{2}'
+    n: '[[w.gellman-campaign-of-the-century]], 280–81. Names: Kennedy, Nixon, Stevenson, Eisenhower.'
+    src:
+      c: 5f15caed
+      rows:
+        - 'w.gellman-campaign-of-the-century 280–81: 1'
+        - 'w.gellman-campaign-of-the-century 281: 2'
+    gloss:
+      title: Commentary
+      text:
+        - 'Gellman (2021): the outperformance of Stevenson is not explained by Kennedy''s appeal alone, Daley having had the means, motive and opportunity; the evidence destroyed, the charges cannot be verified ([[w.gellman-campaign-of-the-century]], 280).'
+        - 'Gellman (2021): Sam Giancana and his family later claimed the mob delivered Illinois; Seymour Hersh, from interviews and secondary sources, that Joseph Kennedy dealt with Giancana through Frank Sinatra; John Binder dismisses any deal: the Chicago mob "never supported him on election day," Hersh''s charges with "no basis in fact" ([[w.gellman-campaign-of-the-century]], 280–81).'
+    tags: [name:kennedy-john-f, name:nixon-richard-m, name:stevenson-adlai-e, name:eisenhower-dwight-d]
+  - id: cal.1960-11-08.elections-1960-chicago-4
+    when: Nov. 8
+    date: '1960-11-08'
+    time: 1960-11-08T10:00Z
+    time_approx: true
+    place: chicago
+    thread: elections-1960-chicago
+    c: Chicago. A joint civic committee sends 1,500 poll watchers to the 750 precincts and "the notorious river wards"; from 4 a.m. they visit 28 precincts, none with a Republican precinct captain, and find voters refused ballots as Republicans.
+    n: '[[w.gellman-campaign-of-the-century]], 279.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Donald Schilke, a Republican poll watcher, forty-five years later: at City Hall from 10 a.m. the paper ballots went into straight and split piles, and "all the spoiled ballots were straight Republican votes" ([[w.gellman-campaign-of-the-century]], 277).'
+        - 'John Bartlow Martin: tales abounded of ballots dumped in the river and votes by dead men or from vacant lots, "No doubt mostly true"; a local joke had Robert Kennedy asking Daley how many votes they had in Cook County and Daley answering, "How many do you need?" ([[w.gellman-campaign-of-the-century]], 277).'
+    time_zone: America/Chicago
+  - id: cal.1960-11-08.elections-1960-chicago-5
+    when: Nov. 8
+    date: '1960-11-08'
+    place: chicago
+    thread: elections-1960-chicago
+    c: 'Chicago, the Negro wards, by eyewitnesses in the *Chicago Tribune*: false voting lists and ghost voters; by one newspaper account, in ward 2, precinct 50, of twenty-two registered, seventy-four vote for Kennedy and three for Nixon; in ward 3 a Democratic judge votes for a voter who left.'
+    n: '[[w.gellman-campaign-of-the-century]], 279. Names: Kennedy, Nixon.'
+    tags: [name:kennedy-john-f, name:nixon-richard-m]
+  - id: cal.1960-11-08.elections-1960-chicago-6
+    when: Nov. 8
+    date: '1960-11-08'
+    place: chicago
+    thread: elections-1960-chicago
+    c: 'Chicago, ward 4: judges help Clifford Jones, unregistered, to vote; a judge demands a Republican vote Democratic; Estes Hempill and James and Lenna Evenes vote unregistered; ballots are cast for Ed Myles, dead, and his son Jimmy, moved away; a captain votes twice. In ward 6, precinct 28, of 42 registered, the machine counts 404 for Kennedy and 79 for Nixon.{1} Jones, by witnesses, appears intoxicated and partially blind.{2}'
+    n: '[[w.gellman-campaign-of-the-century]], 279–80. Names: Jones, Hempill, James Evenes, Lenna Evenes, Ed Myles, Jimmy Myles, Kennedy, Nixon.'
+    src:
+      c: d252a7f6
+      rows:
+        - 'w.gellman-campaign-of-the-century 279–80: 1'
+        - 'w.gellman-campaign-of-the-century 279: 2'
+    tags: [name:clifford-jones-2, name:estes-hempill, name:james-evenes, name:lenna-evenes, name:ed-myles, name:jimmy-myles, name:kennedy-john-f, name:nixon-richard-m]
+  - id: cal.1960-11-08.elections-1960-40
+    when: Nov. 8
+    date: '1960-11-08'
+    thread: elections-1960
+    also: [elections-1960-count]
+    c: 'Texas, the fifteen southern counties: Kennedy 95,111 (63.6 percent) to Nixon''s 53,947 (36.1), where in 1956 Stevenson had 57,197 (47.2) and Eisenhower 63,165; Webb gives Kennedy 85 percent, Duval 82.'
+    n: '[[w.gellman-campaign-of-the-century]], 284–85. Names: Kennedy, Nixon, Stevenson, Eisenhower.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Gellman (2021): the historian Harry Holloway: the Negro vote was manipulated by white politicians, full of "chicanery and corruption"; the over-sixty in small towns vote on affidavit, absentee ballots often fraudulent, vote buying common; white paternalism made Negroes "go along with the whites" ([[w.gellman-campaign-of-the-century]], 284).'
+        - 'Gellman (2021): Ronnie Dugger of the *Texas Observer*, late in life, held that "competitive corruption" ruled statewide elections and that fraud enough to change the 1960 result was likely ([[w.gellman-campaign-of-the-century]], 282).'
+        - 'Gellman (2021): John Tower: "anyone unscrupulous enough to rig an election the first time around is more likely to rig it . . . a second time"; Robert Caro held the shift from 1956 outside plausible limits, and that Johnson had won Texas back ([[w.gellman-campaign-of-the-century]], 282–83).'
+        - 'Gellman (2021): in the rural east, the Black Belt, some 140,000 Negroes are the large majority of registered voters; in 84 counties they exceed a tenth of the electorate, in 44 two-fifths ([[w.gellman-campaign-of-the-century]], 284).'
+    tags: [name:kennedy-john-f, name:nixon-richard-m, name:stevenson-adlai-e, name:eisenhower-dwight-d]
+  - id: cal.1960-11-08.elections-1960-41
+    when: Nov. 8
+    date: '1960-11-08'
+    thread: elections-1960
+    also: [elections-1960-count]
+    c: Texas. By the *Houston Chronicle*, Duval County officials carry pistols to coerce Mexican Americans to vote Democratic, and politicians buy poll-tax certificates at $1.75 each to bribe between three hundred and three thousand voters in precincts near the Mexican border.
+    n: '[[w.gellman-campaign-of-the-century]], 284. Check: the day; the Chronicle''s date is not given.'
+  - id: cal.1960-11-08.elections-1960-count-21
+    when: Nov. 8
+    date: '1960-11-08'
+    place: montgomery
+    thread: elections-1960-count
+    also: [elections-1960]
+    c: 'Texas. Voters strike out the party columns they reject, under the negative-ballot law, and many fail to strike the Constitution and Prohibition columns, precinct judges deciding; voided: Bell about 5 percent, Travis 6, Titus 10, Hunt 15, Starr 1.5, Waller 25; in Cameron, Marion, Montgomery and Navarro counties votes exceed the registered.'
+    n: '[[w.gellman-campaign-of-the-century]], 283.'
+  - id: cal.1960-11-08.elections-1960-42
+    when: Nov. 8
+    date: '1960-11-08'
+    thread: elections-1960
+    also: [elections-1960-count]
+    c: Texas. The *Houston Post* reports witnesses seeing election judges go into the ballot booths with voters; the report goes unheeded.
+    n: '[[w.gellman-campaign-of-the-century]], 283. Check: the day; the Post''s date is not given.'
+  - id: cal.1960-11-08.elections-1960-43
+    when: Nov. 8
+    date: '1960-11-08'
+    place: texas
+    thread: elections-1960
+    part_of: cal.1960-11-08.elections-1960-25
+    c: 'Texas, by county and region: 166 of 254 counties vote as in 1956; Democrats flip 69, Republicans 19; Mexican Americans in West Texas give Kennedy 91 percent; Houston, Dallas and Fort Worth go to Nixon by less than to Eisenhower. Kennedy takes East Texas by large majorities, Negroes'' especially, and the coastal plain and West Texas.'
+    n: '[[w.gellman-campaign-of-the-century]], 282. Names: Kennedy, Nixon, Eisenhower.'
+    tags: [name:kennedy-john-f, name:nixon-richard-m, name:eisenhower-dwight-d]
   - id: cal.1960-11-09.transition-and-staff
     when: Nov. 9–10
     date: '1960-11-09'
     place: hyannis-port
     thread: transition-and-staff
-    c: 'The President-elect''s first appointments, from Hyannis Port: Allen Dulles kept at the CIA and Hoover at the FBI;{1} Salinger press secretary, Sorensen counsel, O''Donnell appointments secretary.{2} Clifford to deal with the White House for him, Persons for Eisenhower.{3} Clifford''s memorandum on the transition delivered.{4}'
-    n: 'Clifford''s memorandum, Nov. 9 (JFK Library, Clifford Papers; Check). [[w.branch-parting-the-waters]], 379 (Dulles and Hoover kept, announced the morning after a family dinner of Nov. 9); [[w.clifford-counsel-to-the-president-2]], 326–27, 330–32 (the memorandum, thirty-one pages, sent to Hyannis Port Nov. 9; Kennedy''s call of Nov. 10: Clifford for the White House, Sorensen counsel, Dulles and Hoover kept, announced together); [[w.sorensen-kennedy]], 229–30; [[w.white-making-of-the-president]], 349 n.2 (Hoover and Dulles announced the next day); [[w.wofford-of-kennedys-and-kings]], 67 (Dulles to stay at the CIA and Hoover for his thirty-seventh year at the FBI, in "his first press statement as President-elect"; not the day or the other appointments); [[w.schlesinger-robert-kennedy-and-his]], 254 (Kennedy announced "immediately after the election" that he would keep Hoover on, along with Dulles of the CIA; not the day, the place or the other appointments); [[w.sorensen-counselor]], 198–99 (a day or two after the election, Kennedy begins the first staff meeting at Hyannis Port by saying he wants Sorensen for the post of principal adviser on domestic policy, and announces it that afternoon to the press: "He will begin work immediately to assist me in preparing for a new administration, having worked with me on policy matters during the past eight years"; Clifford''s and Neustadt''s reports; not the other posts or the day); [[w.salinger-with-kennedy]], 51 (Kennedy to Salinger, on the walk to the staff meeting at his father''s house the next morning: "I want you to stay on as my Press Secretary"; Hatcher his second; Clifford waiting at Ambassador Kennedy''s with copies of a thick handbook for the transition; not the other appointments); [[w.jackson-allen-welsh-dulles-vol-1]], 106 (Dulles to remain); [[w.cq-weekly-report]], Nov. 15, 1963, 1942. Check: which appointments Nov. 9, which Nov. 10; Schlesinger has Clifford''s memorandum delivered and Clifford named the day after the election, Hoover and Dulles kept in the next morning''s papers after a dinner of Nov. 9, and O''Donnell a Special Assistant. Neustadt''s memoranda of Sept. 15 and Oct. 30 on organizing the transition: [[w.preparing-to-be-president]]. [[w.schlesinger-thousand-days-1965]], 124–25, 127 (Clifford''s memorandum; Clifford named; Hoover and Dulles; Sorensen and Salinger). Check: Jackson (vol. 1, 106) dates the announcement that Dulles will remain Nov. 10. To check: [[w.brauer-presidential-transitions]]; [[w.parmet-jfk]]; [[w.grose-gentleman-spy]]; [[w.gage-g-man]]. Names: Kennedy, Salinger, Sorensen, O''Donnell, Dulles, Hoover, Clifford, Persons, Eisenhower. Check: Clifford, 330–32, has his assignment, Sorensen''s and the keeping of Dulles and Hoover settled in Kennedy''s call "just before noon" on Thursday, Nov. 10.'
+    c: 'The President-elect''s first appointments, from Hyannis Port: Allen Dulles kept at the CIA and Hoover at the FBI;{1} Salinger press secretary, Sorensen counsel, O''Donnell appointments secretary.{2} Clifford to deal with the White House for him, Persons for Eisenhower.{3} Clifford''s memorandum on the transition delivered.{4} By Clifford''s account, Kennedy asks him to recommend whether Hoover should be reappointed; Joseph Kennedy admires Hoover, "the only real choice we thought we had at the time"; they decide on Dulles too.{5} The day after Eisenhower''s telegram, Kennedy accepts his invitation to meet.{6}'
+    n: 'Clifford''s memorandum, Nov. 9 (JFK Library, Clifford Papers; Check). [[w.branch-parting-the-waters]], 379 (Dulles and Hoover kept, announced the morning after a family dinner of Nov. 9); [[w.clifford-counsel-to-the-president-2]], 326–27, 330–32 (the memorandum, thirty-one pages, sent to Hyannis Port Nov. 9; Kennedy''s call of Nov. 10: Clifford for the White House, Sorensen counsel, Dulles and Hoover kept, announced together); [[w.sorensen-kennedy]], 229–30; [[w.white-making-of-the-president]], 349 n.2 (Hoover and Dulles announced the next day); [[w.wofford-of-kennedys-and-kings]], 67 (Dulles to stay at the CIA and Hoover for his thirty-seventh year at the FBI, in "his first press statement as President-elect"; not the day or the other appointments); [[w.schlesinger-robert-kennedy-and-his]], 254 (Kennedy announced "immediately after the election" that he would keep Hoover on, along with Dulles of the CIA; not the day, the place or the other appointments); [[w.sorensen-counselor]], 198–99 (a day or two after the election, Kennedy begins the first staff meeting at Hyannis Port by saying he wants Sorensen for the post of principal adviser on domestic policy, and announces it that afternoon to the press: "He will begin work immediately to assist me in preparing for a new administration, having worked with me on policy matters during the past eight years"; Clifford''s and Neustadt''s reports; not the other posts or the day); [[w.salinger-with-kennedy]], 51 (Kennedy to Salinger, on the walk to the staff meeting at his father''s house the next morning: "I want you to stay on as my Press Secretary"; Hatcher his second; Clifford waiting at Ambassador Kennedy''s with copies of a thick handbook for the transition; not the other appointments); [[w.jackson-allen-welsh-dulles-vol-1]], 106 (Dulles to remain); [[w.cq-weekly-report]], Nov. 15, 1963, 1942. Check: which appointments Nov. 9, which Nov. 10; Schlesinger has Clifford''s memorandum delivered and Clifford named the day after the election, Hoover and Dulles kept in the next morning''s papers after a dinner of Nov. 9, and O''Donnell a Special Assistant. Neustadt''s memoranda of Sept. 15 and Oct. 30 on organizing the transition: [[w.preparing-to-be-president]]. [[w.schlesinger-thousand-days-1965]], 124–25, 127 (Clifford''s memorandum; Clifford named; Hoover and Dulles; Sorensen and Salinger); [[w.gellman-campaign-of-the-century]], 270, 295. Check: Jackson (vol. 1, 106) dates the announcement that Dulles will remain Nov. 10. To check: [[w.brauer-presidential-transitions]]; [[w.parmet-jfk]]; [[w.grose-gentleman-spy]]; [[w.gage-g-man]]. Names: Kennedy, Salinger, Sorensen, O''Donnell, Dulles, Hoover, Clifford, Persons, Eisenhower. Check: Clifford, 330–32, has his assignment, Sorensen''s and the keeping of Dulles and Hoover settled in Kennedy''s call "just before noon" on Thursday, Nov. 10.'
     src:
-      c: 503edb7e
+      c: 851f070b
       rows:
         - 'w.schlesinger-thousand-days-1965 124: 3, 4'
         - 'w.schlesinger-thousand-days-1965 125: 1, 3'
@@ -7873,6 +8017,8 @@ entries:
         - 'w.salinger-with-kennedy 51: 4'
         - 'w.jackson-allen-welsh-dulles-vol-1 106: ?'
         - 'w.cq-weekly-report Nov. 15, 1963, 1942: 2'
+        - 'w.gellman-campaign-of-the-century 270: 5'
+        - 'w.gellman-campaign-of-the-century 295: 6'
     tags: [name:kennedy-john-f, name:dulles-allen-w, name:hoover-j-edgar, name:salinger-pierre, name:sorensen-theodore-c, name:odonnell-kenneth-p, name:clifford-clark, name:persons-wilton-b, name:eisenhower-dwight-d, a:place:hyannis-port]
     short: the first appointments
   - id: cal.1960-11-09.soviet-union
@@ -7963,16 +8109,17 @@ entries:
     also: [republican-party]
     follows:
       - cal.1960-11-09.elections-1960-23
-    c: 'Eisenhower to Ann Whitman: the election a "repudiation of everything he had done for eight years."{1} Flying to Augusta, Ga., for golf, he blames Nixon for not asking his advice or using Robert Montgomery, Lodge for his promise of a Negro in the cabinet, Rockefeller for refusing second place, and himself.{2} Ann Whitman holds the view "nonsense": Eisenhower''s campaign was "responsible for the surprisingly good showing of the Nixon-Lodge ticket."{3}'
-    n: '[[w.kallina-kennedy-v-nixon]], 182–83; [[w.gellman-campaign-of-the-century]], 255. [[w.branch-parting-the-waters]], 374 (Lodge''s promise blamed). To check: Ann Whitman''s diary, Nov. 9, 1960, Eisenhower Library (cited by [[w.kallina-kennedy-v-nixon]], 182 n.17); [[w.ambrose-eisenhower]], 604. Names: Eisenhower, Whitman, Nixon, Lodge, Rockefeller.'
+    c: 'Eisenhower to Ann Whitman: the election a "repudiation of everything he had done for eight years."{1} Flying to Augusta, Ga., for golf, he blames Nixon for not asking his advice or using Robert Montgomery, Lodge for his promise of a Negro in the cabinet, Rockefeller for refusing second place, and himself.{2} Ann Whitman holds the view "nonsense": Eisenhower''s campaign was "responsible for the surprisingly good showing of the Nixon-Lodge ticket."{3} Montgomery, he says, would have made Nixon look better in the first debate.{4}'
+    n: '[[w.kallina-kennedy-v-nixon]], 182–83; [[w.gellman-campaign-of-the-century]], 255, 271. [[w.branch-parting-the-waters]], 374 (Lodge''s promise blamed). To check: Ann Whitman''s diary, Nov. 9, 1960, Eisenhower Library (cited by [[w.kallina-kennedy-v-nixon]], 182 n.17); [[w.ambrose-eisenhower]], 604. Names: Eisenhower, Whitman, Nixon, Lodge, Rockefeller.'
     src:
-      c: 464ffc5e
+      c: c62f43b0
       rows:
         - 'w.kallina-kennedy-v-nixon 182–83: 1, 2'
         - 'via w.kallina-kennedy-v-nixon 182 n.17: 1, 2'
         - 'w.branch-parting-the-waters 374: 2'
         - 'via w.branch-parting-the-waters 374 n.4: 2'
         - 'w.gellman-campaign-of-the-century 255: 3'
+        - 'w.gellman-campaign-of-the-century 271: 4'
     tags: [name:eisenhower-dwight-d, name:whitman-ann-c, name:nixon-richard-m, name:lodge-henry-cabot, name:rockefeller-nelson, a:place:augusta-ga]
   - id: cal.1960-11-09.elections-1960-5
     when: Nov. 9
@@ -8024,13 +8171,14 @@ entries:
     date: '1960-11-09'
     thread: republican-party
     also: [elections-1960]
-    c: 'Thruston Morton, the Republican national chairman, the day after the election: the party took the Negro vote too much for granted.'
-    n: '[[w.branch-parting-the-waters]], 375. To check: The Crisis, Jan. 1961, 7 ("Why Nixon Lost the Negro Vote"; the note''s "Ibid., p. 7") (cited by [[w.branch-parting-the-waters]], 375 n.1). Names: Thruston Morton.'
+    c: 'Thruston Morton, the Republican national chairman, the day after the election: the party took the Negro vote too much for granted.{1} At a press conference he blames Negroes chiefly for the loss: Nixon had only 10 to 12 percent of their vote to Eisenhower''s 26. A reporter notes the Democrats spent far more on them and began sooner, the Republicans only in mid-October; Morton agrees.{2}'
+    n: '[[w.branch-parting-the-waters]], 375; [[w.gellman-campaign-of-the-century]], 320. To check: The Crisis, Jan. 1961, 7 ("Why Nixon Lost the Negro Vote"; the note''s "Ibid., p. 7") (cited by [[w.branch-parting-the-waters]], 375 n.1). Names: Thruston Morton.'
     src:
-      c: 0c21815f
+      c: '58182170'
       rows:
-        - 'w.branch-parting-the-waters 375: all'
-        - 'via w.branch-parting-the-waters 375 n.1: all'
+        - 'w.branch-parting-the-waters 375: 1'
+        - 'via w.branch-parting-the-waters 375 n.1: 1'
+        - 'w.gellman-campaign-of-the-century 320: 2'
     tags: [name:morton-thruston-b]
     time_range:
       - 1960-11-09T14:00Z
@@ -8204,14 +8352,15 @@ entries:
     thread: elections-1960-count
     follows:
       - cal.1960-11-09.elections-1960-5
-    c: 'Los Angeles to Andrews, Md., in a chartered Pan American 707, after two hours'' delay.{1} On the plane the reporters'' note: "we have toured the land with a champ."{2} At Andrews, late, in the rain: Thruston Morton, John Eisenhower for the President, Herter with the Cabinet members in Washington, several hundred supporters.{3} Nixon, unprepared: "it is in defeat rather than victory that real friendship and loyal support is put to the test."{4}'
-    n: '[[w.nixon-six-crises]], 399–401 (the note and the remarks as the papers reported them, quoted). After the concession: [[w.nixon-six-crises]], 397–401. To check: the reporters'' note, signed "Your Camp Followers" (cited by [[w.nixon-six-crises]], 400); the next morning''s papers (cited by [[w.nixon-six-crises]], 401). See [[cal.1960-11-09.elections-1960]]. Names: Nixon, Thruston Morton, John Eisenhower, Herter.'
+    c: 'Los Angeles to Andrews, Md., in a chartered Pan American 707, after two hours'' delay.{1} On the plane the reporters'' note: "we have toured the land with a champ."{2} At Andrews, late, in the rain: Thruston Morton, John Eisenhower for the President, Herter with the Cabinet members in Washington, several hundred supporters.{3} Nixon, unprepared: "it is in defeat rather than victory that real friendship and loyal support is put to the test."{4} Kennedy''s popular lead falls during the flight from 800,000 to 600,000, and by the landing to some 273,000.{5}'
+    n: '[[w.nixon-six-crises]], 399–401 (the note and the remarks as the papers reported them, quoted); [[w.gellman-campaign-of-the-century]], 271–72. After the concession: [[w.nixon-six-crises]], 397–401. To check: the reporters'' note, signed "Your Camp Followers" (cited by [[w.nixon-six-crises]], 400); the next morning''s papers (cited by [[w.nixon-six-crises]], 401). See [[cal.1960-11-09.elections-1960]]. Names: Nixon, Thruston Morton, John Eisenhower, Herter.'
     src:
-      c: f9197da5
+      c: 61ab7bbe
       rows:
         - 'w.nixon-six-crises 399–401: 1, 2, 3, 4'
         - 'via w.nixon-six-crises 400 n.text: 2'
         - 'via w.nixon-six-crises 401 n.text: 4'
+        - 'w.gellman-campaign-of-the-century 271–72: 5'
     tags: [name:nixon-richard-m, name:morton-thruston-b, name:eisenhower-john-s-d, name:herter-christian-a, a:place:los-angeles, a:place:andrews, a:place:washington]
   - id: cal.1960-11-09.cuba
     when: Nov. 9
@@ -8278,12 +8427,13 @@ entries:
     follows:
       - cal.1960-11-09.elections-1960-count-6
     c: 'Hyannis Port, the day after the election.{1} Word that Herbert Klein has read a curt concession for Nixon at the press conference Nixon called in Los Angeles.{2} Someone: Nixon might at least have had the decency to appear himself and thank his voters. Kennedy: "He went out the way he came in — no class."{3}'
-    n: '[[w.schlesinger-robert-kennedy-and-his]], 220 (the hour not given); [[w.salinger-with-kennedy]], 50–51 (Klein, not Nixon, reads the concession on the television set at Ambassador Kennedy''s house; not that Nixon called the press conference). See [[cal.1960-11-09.elections-1960-2]]. Names: Klein, Nixon, Kennedy.'
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 220 (the hour not given); [[w.salinger-with-kennedy]], 50–51 (Klein, not Nixon, reads the concession on the television set at Ambassador Kennedy''s house; not that Nixon called the press conference); [[w.gellman-campaign-of-the-century]], 291. See [[cal.1960-11-09.elections-1960-2]]. Names: Klein, Nixon, Kennedy.'
     src:
       c: c460de37
       rows:
         - 'w.schlesinger-robert-kennedy-and-his 220: 1, 2, 3'
         - 'w.salinger-with-kennedy 50–51: 1, 3'
+        - 'w.gellman-campaign-of-the-century 291: 1, 2, 3'
     tags: [name:klein-herbert-g, name:nixon-richard-m, name:kennedy-john-f, state:ma, a:place:hyannis-port, a:place:los-angeles]
   - id: cal.1960-11-09.economy
     when: Nov. 9
@@ -9291,9 +9441,15 @@ entries:
     when: Nov. 9
     date: '1960-11-09'
     thread: elections-1960
-    c: 'Eisenhower, depressed, the day after the election, to his son John: "All I''ve been trying to do for eight years has gone down the drain."'
-    n: '[[w.rust-before-the-quagmire]], 218 and n.52 (the words, quoted); [[w.gellman-campaign-of-the-century]], 255 (his words to John Eisenhower). Made public: [[w.rust-before-the-quagmire]] (2012). To check: John S. D. Eisenhower, *Strictly Personal*, 285; [[w.ambrose-eisenhower]], 581 (both cited by [[w.rust-before-the-quagmire]], 218 n.52). Names: Eisenhower, John S. D. Eisenhower. Check: the earliest printing of the words. Check: the place.'
-    tags: [name:eisenhower-dwight-d, name:eisenhower-john-s-d]
+    c: 'Eisenhower, depressed, the day after the election, to his son John: "All I''ve been trying to do for eight years has gone down the drain."{1} To Mamie Eisenhower: only once before had he felt life not worth living, when he was told that his injured knee ended his football.{2}'
+    n: '[[w.rust-before-the-quagmire]], 218 and n.52 (the words, quoted); [[w.gellman-campaign-of-the-century]], 255, 271. Made public: [[w.rust-before-the-quagmire]] (2012). To check: John S. D. Eisenhower, *Strictly Personal*, 285; [[w.ambrose-eisenhower]], 581 (both cited by [[w.rust-before-the-quagmire]], 218 n.52). Names: Eisenhower, John S. D. Eisenhower, Mamie Eisenhower. Check: the earliest printing of the words. Check: the place.'
+    src:
+      c: 9cdefefa
+      rows:
+        - 'w.rust-before-the-quagmire 218 and n.52: ?'
+        - 'w.gellman-campaign-of-the-century 255: ?'
+        - 'w.gellman-campaign-of-the-century 271: 2'
+    tags: [name:eisenhower-dwight-d, name:eisenhower-john-s-d, name:mamie-eisenhower]
     aliases: [cal.1960-11-09.elections-1960-14]
   - id: cal.1960-11-09.middle-east
     when: Nov. 9
@@ -9318,9 +9474,14 @@ entries:
     when: Nov. 9
     date: '1960-11-09'
     thread: elections-1960-nixon
-    c: The morning after the election Julie Nixon asks her father, "What are we going to do? Where are we going to live? What kind of a job are you going to be able to get? Where are we going to school?"
-    n: '[[w.ambrose-nixon-1987]], 608. To check: [[w.nixon-six-crises]], 392 (cited by [[w.ambrose-nixon-1987]], 608 n.68). Names: Julie Nixon, Nixon.'
-    tags: [name:eisenhower-julie-nixon, name:nixon-richard-m, ok:fields-time]
+    c: The morning after the election Julie Nixon asks her father, "What are we going to do? Where are we going to live? What kind of a job are you going to be able to get? Where are we going to school?"{1} Nixon is exhausted and depressed by the defeat. At breakfast at the Ambassador, Herbert Klein watches Nixon "very painstakingly" explain to Julie that he has lost; composed again, the family smiles for reporters and admirers as they leave.{2}
+    n: '[[w.ambrose-nixon-1987]], 608; [[w.gellman-campaign-of-the-century]], 271. To check: [[w.nixon-six-crises]], 392 (cited by [[w.ambrose-nixon-1987]], 608 n.68). Names: Julie Nixon, Nixon, Klein.'
+    src:
+      c: 792dce06
+      rows:
+        - 'w.ambrose-nixon-1987 608: 1'
+        - 'w.gellman-campaign-of-the-century 271: 2'
+    tags: [name:eisenhower-julie-nixon, name:nixon-richard-m, ok:fields-time, name:klein-herbert-g]
   - id: cal.1960-11-09.conservative-movement
     when: Nov. 9
     date: '1960-11-09'
@@ -9538,17 +9699,61 @@ entries:
     c: Julius Duscha of the *Washington Post* sees "women cried and . . . men bit their lips" among the thousand partisans; the crowd opposes a concession, as Pat Nixon had. Nixon has had four hours' sleep in forty-eight and is going to bed; Americans are to "unite behind our next President."
     n: '[[w.gellman-campaign-of-the-century]], 254. Names: Duscha, Nixon, Pat Nixon.'
     tags: [name:julius-duscha, name:nixon-richard-m, name:nixon-pat]
+  - id: cal.1960-11-09.elections-1960-count-13
+    when: Nov. 9
+    date: '1960-11-09'
+    place: hyannis-port
+    thread: elections-1960-count
+    c: 'Hyannis Port. Kennedy greets Bill Lawrence of the *New York Times* on his father''s steps with "some mandate"; to the reporters: he had expected a close election, but not "as close as it turned out to be"; "the margin was narrow, the responsibility is clear"; a victory for the Democrats, not a repudiation of the Administration; his health "excellent."'
+    n: '[[w.gellman-campaign-of-the-century]], 270. Names: Kennedy, Lawrence. Check: the day of the press conference; Gellman sets the greeting on Wednesday, Nov. 9, "before his first press conference".'
+    tags: [name:kennedy-john-f, name:william-h-lawrence]
+  - id: cal.1960-11-09.elections-1960-count-12
+    when: Nov. 9
+    date: '1960-11-09'
+    thread: elections-1960-count
+    c: Herbert Hoover, who backed Nixon, pledges to support Kennedy as soon as the results are in.
+    n: '[[w.gellman-campaign-of-the-century]], 273. Names: Hoover, Nixon, Kennedy.'
+    tags: [name:herbert-hoover, name:nixon-richard-m, name:kennedy-john-f]
+  - id: cal.1960-11-09.transition-and-staff-5
+    when: Nov. 9
+    date: '1960-11-09'
+    thread: transition-and-staff
+    also: [transition-and-staff-cabinet]
+    perhaps:
+      - cal.1960-11-09.elections-1960-count-3
+    c: Eisenhower announces that the Cabinet will study the transition next morning; in the Oval Office at 8:03 a.m., he convenes it three and a half hours later, then telegraphs Kennedy that he will meet him "at any mutually convenient time to consider problems of continuity of government and orderly transfer of Executive responsibility on January 20"; Persons to coordinate Kennedy's representatives with the budget director, the Secretary of State and others.
+    n: '[[w.gellman-campaign-of-the-century]], 295. The sitting three and a half hours after 8:03 a.m. Names: Eisenhower, Kennedy, Persons. Check: the day of the sitting and telegram; Gellman says the announcement came the day after the election, for the next morning, then gives the sitting in the same sentence run; the Cabinet sitting of Nov. 9 is [[cal.1960-11-09.elections-1960-count-3]].'
+    tags: [name:eisenhower-dwight-d, name:kennedy-john-f, name:persons-wilton-b, ok:fields-time]
+  - id: cal.1960-11-09.elections-1960-count-14
+    when: Nov. 9
+    date: '1960-11-09'
+    place: andrews
+    thread: elections-1960-count
+    part_of: cal.1960-11-09.elections-1960-12
+    c: On the flight Len Hall tells Nixon the Democrats committed fraud in Illinois, Texas, Missouri and New Mexico and argues hard for a contest; Nixon lays the loss to urban machines, southern Democrats, Johnson above all, Democratic governors, registration and the unions.
+    n: '[[w.gellman-campaign-of-the-century]], 271–72. Names: Hall, Nixon, Johnson.'
+    tags: [name:hall-leonard-w, name:nixon-richard-m, name:johnson-lyndon-b]
+  - id: cal.1960-11-09.elections-1960-count-15
+    when: Nov. 9
+    date: '1960-11-09'
+    thread: elections-1960-count
+    also: [republican-party]
+    part_of: cal.1960-11-09.elections-1960-4
+    c: By Howard Snyder, his physician, Eisenhower rests on the flight, plays eighteen holes with pain across the shoulders into the right elbow, and Nixon's defeat has shocked his "emotional system."
+    n: '[[w.gellman-campaign-of-the-century]], 271. Names: Snyder, Eisenhower, Nixon.'
+    tags: [name:snyder-howard-mcc, name:eisenhower-dwight-d, name:nixon-richard-m]
   - id: cal.1960-11-10.elections-1960
     when: Nov. 10–11
     date: '1960-11-10'
     thread: elections-1960
     also: [republican-party]
-    c: 'Thruston Morton, the Republican chairman, meets on the charges of fraud coming in and wires the party''s leaders in eleven States to judge whether recounts are practical. Their answers mostly discouraging. Hall, Nixon''s campaign chairman: too late to do anything.'
-    n: '[[w.kallina-kennedy-v-nixon]], 184. To check: [[w.kallina-courthouse-over-white-house]], 96–144. Names: Thruston Morton, Nixon.'
+    c: 'Thruston Morton, the Republican chairman, meets on the charges of fraud coming in and wires the party''s leaders in eleven States to judge whether recounts are practical. Their answers mostly discouraging. Hall, Nixon''s campaign chairman: too late to do anything.{1} Morton, refusing to concede, says thousands report irregularities in Delaware, Illinois, Michigan, Minnesota, Missouri, Nevada, New Mexico, New Jersey, Pennsylvania, South Carolina and Texas, and urges complaints to U.S. Attorneys toward statewide recounts.{2}'
+    n: '[[w.kallina-kennedy-v-nixon]], 184; [[w.gellman-campaign-of-the-century]], 272. To check: [[w.kallina-courthouse-over-white-house]], 96–144. Names: Thruston Morton, Nixon.'
     src:
-      c: f79b0daa
+      c: c5b40f3a
       rows:
-        - 'w.kallina-kennedy-v-nixon 184: all'
+        - 'w.kallina-kennedy-v-nixon 184: 1'
+        - 'w.gellman-campaign-of-the-century 272: 2'
     tags: [name:morton-thruston-b, name:nixon-richard-m]
     short: the fraud charges
   - id: cal.1960-11-10.europe-and-the-alliance-france
@@ -10588,6 +10793,40 @@ entries:
     thread: press-and-broadcasting
     c: The National Editorial Association's 75th meeting and advisory council sessions, Leamington Hotel, Minneapolis.
     n: '[[w.cq-weekly-report]], Oct. 28, 1960, ii. Check: that it took place as announced.'
+  - id: cal.1960-11-10.elections-1960-count
+    when: Nov. 10
+    date: '1960-11-10'
+    time: 1960-11-10T17:00Z
+    time_approx: true
+    thread: elections-1960-count
+    c: At lunch with Kennedy, Arthur Schlesinger says the margin would have been bigger but for "the prevailing sense of prosperity and peace and . . . anti-Catholic sentiment."
+    n: '[[w.gellman-campaign-of-the-century]], 270. Names: Kennedy, Schlesinger.'
+    tags: [name:kennedy-john-f, name:schlesinger-arthur-m-jr]
+    time_zone: America/New_York
+  - id: cal.1960-11-10.press-and-broadcasting-3
+    when: Nov. 10
+    date: '1960-11-10'
+    thread: press-and-broadcasting
+    also: [elections-1960-count]
+    c: 'Homer Bigart, *New York Times*, by Kennedy''s associates: Nixon ran one of the "worst" campaigns in years (the South, the Negro and Hispanic vote given "by default," the debates, Eisenhower brought in late), yet beating him took a "miracle"; advertising gained Kennedy "1 or 2 percent"; Protestants chose Nixon over religion; Kennedy overcame religion, youth, peace and prosperity, and extricated himself well from mistakes.'
+    n: '[[w.gellman-campaign-of-the-century]], 270–71. Names: Bigart, Kennedy, Nixon, Eisenhower.'
+    tags: [name:bigart-homer, name:kennedy-john-f, name:nixon-richard-m, name:eisenhower-dwight-d]
+  - id: cal.1960-11-10.elections-1960-count-2
+    when: Nov. 10
+    date: '1960-11-10'
+    place: augusta-ga
+    thread: elections-1960-count
+    c: Augusta, Ga. To his brother Milton, Eisenhower has felt "his work of eight years was down the drain" but now feels Kennedy has talked more responsibly since the election than before.
+    n: '[[w.gellman-campaign-of-the-century]], 271. Names: Eisenhower, Milton Eisenhower.'
+    tags: [name:eisenhower-dwight-d, name:eisenhower-milton-s]
+  - id: cal.1960-11-10.press-and-broadcasting-2
+    when: Nov. 10
+    date: '1960-11-10'
+    thread: press-and-broadcasting
+    also: [elections-1960-count]
+    c: 'Walter Lippmann: "Kennedy is indisputably the President-elect," and clearly a better choice than Nixon; he does not mention fraud.'
+    n: '[[w.gellman-campaign-of-the-century]], 285. Names: Lippmann, Kennedy, Nixon.'
+    tags: [name:lippmann-walter, name:kennedy-john-f, name:nixon-richard-m]
   - id: cal.1960-11-11.vietnam
     when: Nov. 11–12
     date: '1960-11-11'
@@ -10663,25 +10902,28 @@ entries:
     date: '1960-11-11'
     place: key-biscayne
     thread: elections-1960
-    c: Nixon, his wife and daughters to Florida, Key Biscayne, Fla., for a few days.{1} Rebozo and Rogers are with him in Florida.{2}
-    n: '[[w.nixon-six-crises]], 403; [[w.ambrose-nixon-1987]], 608. See [[cal.1960-11-09.elections-1960-5]]. Names: Nixon, Rebozo, Rogers.'
+    c: Nixon, his wife and daughters to Florida, Key Biscayne, Fla., for a few days.{1} Rebozo and Rogers are with him in Florida.{2} They arrive at the Key Biscayne Hotel in the evening; he will not comment on politics.{3}
+    n: '[[w.nixon-six-crises]], 403; [[w.ambrose-nixon-1987]], 608; [[w.gellman-campaign-of-the-century]], 272. See [[cal.1960-11-09.elections-1960-5]]. Names: Nixon, Rebozo, Rogers.'
     src:
-      c: 47d8d97b
+      c: 7f1f3a65
       rows:
         - 'w.nixon-six-crises 403: 1'
         - 'w.ambrose-nixon-1987 608: 2'
+        - 'w.gellman-campaign-of-the-century 272: 3'
     tags: [name:nixon-richard-m, a:place:florida, a:place:key-biscayne, name:rebozo-charles-g, name:rogers-william-p]
   - id: cal.1960-11-11.elections-1960-count
     when: Nov. 11
     date: '1960-11-11'
     thread: elections-1960-count
-    c: 'Herbert Klein, Nixon''s press secretary: "The Vice-President ran the race and accepts the decision of the voters. The decision made on Tuesday stands."'
-    n: '[[w.cohen-american-pharaoh]], 267. Names: Klein, Nixon.'
+    c: 'Herbert Klein, Nixon''s press secretary: "The Vice-President ran the race and accepts the decision of the voters. The decision made on Tuesday stands."{1} Nixon discourages the national committee and tells reporters he knows nothing of a recount. Klein and Robert Finch, at a press conference: hundreds of complaints are "just hearsay"; Morton did not consult Nixon; Nixon has no part in its actions and "we are standing on the vote as it comes in"; Klein: a "mathematical possibility" Nixon could win, but "we accept the decision."{2} Finch vigorously opposes any attempt at a recount.{3}'
+    n: '[[w.cohen-american-pharaoh]], 267; [[w.gellman-campaign-of-the-century]], 272, 292. Names: Klein, Nixon, Finch.'
     src:
-      c: 74c18fed
+      c: 4429bd12
       rows:
-        - 'w.cohen-american-pharaoh 267: all'
-    tags: [name:klein-herbert-g, name:nixon-richard-m]
+        - 'w.cohen-american-pharaoh 267: 1'
+        - 'w.gellman-campaign-of-the-century 272: 2'
+        - 'w.gellman-campaign-of-the-century 292: 3'
+    tags: [name:klein-herbert-g, name:nixon-richard-m, name:finch-robert-h]
     time_range:
       - 1960-11-11T14:00Z
       - 1960-11-11T22:00Z
@@ -11710,6 +11952,35 @@ entries:
     thread: cities-and-housing
     c: The National Association of Real Estate Boards' 53rd annual convention, Adolphus Hotel, Dallas.
     n: '[[w.cq-weekly-report]], Oct. 28, 1960, ii. Check: that it took place as announced.'
+  - id: cal.1960-11-11.transition-and-staff
+    when: Nov. 11
+    date: '1960-11-11'
+    thread: transition-and-staff
+    c: 'Kennedy, at a news conference: he will name his White House liaison for the transition within twenty-four hours, put off further appointments until Thanksgiving and fly to Palm Beach for a "two-week working vacation."'
+    n: '[[w.gellman-campaign-of-the-century]], 272. Names: Kennedy.'
+    tags: [name:kennedy-john-f, ok:fields-place]
+  - id: cal.1960-11-11.republican-party-2
+    when: Nov. 11
+    date: '1960-11-11'
+    thread: republican-party
+    c: Rockefeller telephones Eisenhower, asking to talk with Nixon "about his future plans."
+    n: '[[w.gellman-campaign-of-the-century]], 300. Names: Rockefeller, Eisenhower, Nixon.'
+    tags: [name:rockefeller-nelson, name:eisenhower-dwight-d, name:nixon-richard-m]
+  - id: cal.1960-11-11.elections-1960-nixon-2
+    when: Nov. 11
+    date: '1960-11-11'
+    thread: elections-1960-nixon
+    c: Claude Robinson, Nixon's pollster, concludes that Nixon lost through "partisanship and religion."
+    n: '[[w.gellman-campaign-of-the-century]], 316. Names: Robinson, Nixon.'
+    tags: [name:claude-robinson, name:nixon-richard-m]
+  - id: cal.1960-11-11.elections-1960-2
+    when: Nov. 11
+    date: '1960-11-11'
+    thread: elections-1960
+    also: [republican-party]
+    c: 'On radio, Morton: "no charges of fraud," but he looks closely at recounts in Chicago and Texas. Henry Jackson, the Kennedy chairman: the charges rest "merely" on losing a close election; offer proof, not a "fishing expedition on a grand scale."'
+    n: '[[w.gellman-campaign-of-the-century]], 272. Names: Morton, Jackson.'
+    tags: [name:morton-thruston-b, name:jackson-henry-m, ok:fields-place]
   - id: cal.1960-11-12.transition-and-staff
     when: Nov. 12
     date: '1960-11-12'
@@ -12428,18 +12699,34 @@ entries:
     c: Zellweger cables that such action as the battalion's at Luang Prabang was not unexpected, given the known uncertainty of Ouane's and other officers' loyalty; it is a serious setback for Souvanna Phouma, and no facts are yet available on what the factions intend in the new situation.
     n: 'Zellweger to the Secretary-General, Vientiane, Nov. 12, 1960, incoming code cable no. 508 (sent 1010Z; received 1821Z), [file p. 26](https://weburn.kb.se/handskrifter/559/004351559,7000004.pdf#page=26) (Hammarskjöld papers, Royal Library, Stockholm). See [[cal.1960-11-11.laos]]. Names: Zellweger, Ouane, Souvanna Phouma.'
     tags: [name:zellweger, name:ouane-rattikone, name:souvanna-phouma, a:place:luang-prabang, ok:fields-time]
+  - id: cal.1960-11-12.white-house
+    when: Nov. 12
+    date: '1960-11-12'
+    place: washington
+    thread: white-house
+    c: 'Kennedy and his family fly in the *Caroline* to Washington, where Jacqueline Kennedy and Caroline leave the plane: she expects a second child in December and, after earlier complications, stays near her doctor.'
+    n: '[[w.gellman-campaign-of-the-century]], 272. Names: Kennedy, Jacqueline Kennedy, Caroline Kennedy.'
+    tags: [name:kennedy-john-f, name:kennedy-jacqueline, name:caroline-kennedy]
+  - id: cal.1960-11-12.transition-and-staff-2
+    when: Nov. 12
+    date: '1960-11-12'
+    thread: transition-and-staff
+    c: Johnson says he expects Kennedy to spend several days at his Texas ranch on domestic and international problems.
+    n: '[[w.gellman-campaign-of-the-century]], 274. Names: Johnson, Kennedy.'
+    tags: [name:johnson-lyndon-b, name:kennedy-john-f]
   - id: cal.1960-11-13.elections-1960
     when: Nov. 13
     date: '1960-11-13'
     place: chicago
     thread: elections-1960-count
-    c: 'Chicago. Francis X. Connell, the Republicans'' Cook County chairman: the Democrats stole 100,000 votes, and the State''s presidential vote with them. No evidence offered.'
-    n: '[[w.kallina-kennedy-v-nixon]], 184. To check: [[w.kallina-courthouse-over-white-house]], 96–144. See [[cal.1960-11-08.elections-1960-4]].'
+    c: 'Chicago. Francis X. Connell, the Republicans'' Cook County chairman: the Democrats stole 100,000 votes, and the State''s presidential vote with them. No evidence offered.{1} Connell: "There is no question that . . . [the Democrats] stole the election."{2}'
+    n: '[[w.kallina-kennedy-v-nixon]], 184; [[w.gellman-campaign-of-the-century]], 278. Check: Gellman, 278, gives Connell''s declaration as Nov. 13, without the 100,000 votes. To check: [[w.kallina-courthouse-over-white-house]], 96–144. See [[cal.1960-11-08.elections-1960-4]]. Names: Connell.'
     src:
-      c: ceb80b81
+      c: 775c41bf
       rows:
-        - 'w.kallina-kennedy-v-nixon 184: all'
-    tags: [state:il, city:chicago, a:place:chicago]
+        - 'w.kallina-kennedy-v-nixon 184: 1'
+        - 'w.gellman-campaign-of-the-century 278: 2'
+    tags: [state:il, city:chicago, a:place:chicago, name:francis-x-connell]
     time_range:
       - 1960-11-13T15:00Z
       - 1960-11-13T23:00Z
@@ -12452,7 +12739,7 @@ entries:
     thread: elections-1960
     also: [transition-and-staff]
     c: 'Herbert Hoover telephones Nixon, at Joseph Kennedy''s asking: meet the President-elect;{1} "some indications of national unity are not only desirable but essential." Nixon calls Eisenhower, who agrees: "You would look like a sorehead if you didn''t."{2} By Eisenhower''s account, he suggests Nixon withhold judgment on whether any top Republicans should serve in the new administration, a practice he opposes, particularly for those who might be destined for party leadership.{3}'
-    n: '[[w.kallina-kennedy-v-nixon]], 187 (Nixon''s account); [[w.nixon-six-crises]], 403–5; [[w.sorensen-kennedy]], 232 (Hoover the intermediary); [[w.eisenhower-white-house-years]], 603; [[w.eisenhower-white-house-years]], 603 (the call, the Sunday after the election; Kennedy''s suggestion, through his father and Hoover; Eisenhower''s agreement; not the words quoted). Names: Nixon, Joseph Kennedy, Eisenhower.'
+    n: '[[w.kallina-kennedy-v-nixon]], 187 (Nixon''s account); [[w.nixon-six-crises]], 403–5; [[w.sorensen-kennedy]], 232 (Hoover the intermediary); [[w.eisenhower-white-house-years]], 603; [[w.eisenhower-white-house-years]], 603 (the call, the Sunday after the election; Kennedy''s suggestion, through his father and Hoover; Eisenhower''s agreement; not the words quoted); [[w.gellman-campaign-of-the-century]], 273. Check: Gellman, 273, puts Hoover''s call Saturday, Nov. 12, at 7:45 p.m. Names: Nixon, Joseph Kennedy, Eisenhower.'
     src:
       c: 925b0f23
       rows:
@@ -12461,6 +12748,7 @@ entries:
         - 'w.sorensen-kennedy 232: 1'
         - 'w.eisenhower-white-house-years 603: 3'
         - 'w.eisenhower-white-house-years 603: ?'
+        - 'w.gellman-campaign-of-the-century 273: 1, 2, 3'
     tags: [name:nixon-richard-m, name:kennedy-joseph-p, name:eisenhower-dwight-d]
     time_range:
       - 1960-11-13T14:00Z
@@ -12957,6 +13245,33 @@ entries:
     thread: economy
     c: The Association of National Advertisers' convention, The Homestead, Hot Springs, Va.
     n: '[[w.cq-weekly-report]], Oct. 28, 1960, ii. Check: that it took place as announced.'
+  - id: cal.1960-11-13.transition-and-staff-2
+    when: Nov. 13
+    date: '1960-11-13'
+    thread: transition-and-staff
+    also: [elections-1960-count]
+    follows:
+      - cal.1960-11-13.elections-1960-2
+    c: 'Pierre Salinger: Kennedy has asked to meet Nixon "to congratulate his opponent on the vigorous campaign" and "to resume their fourteen-year cordial relations"; he does not rule out that Kennedy might offer Nixon a post.'
+    n: '[[w.gellman-campaign-of-the-century]], 273. The order: after [[cal.1960-11-13.elections-1960-2]], [[w.gellman-campaign-of-the-century]], 273. Names: Salinger, Kennedy, Nixon.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Don Hughes, Nixon''s appointments secretary, forty years later, to Barbara Walters: Kennedy "wanted to be sure that perhaps that there was not going to be a, a recount . . . That probably was the real purpose of the meeting" ([[w.gellman-campaign-of-the-century]], 273).'
+        - 'Gellman (2021), 271: Hughes believed Nixon never thought he would lose ([[w.gellman-campaign-of-the-century]], 271).'
+    tags: [name:salinger-pierre, name:kennedy-john-f, name:nixon-richard-m]
+  - id: cal.1960-11-13.elections-1960-3
+    when: Nov. 13
+    date: '1960-11-13'
+    time: 1960-11-12T23:00Z
+    time_approx: true
+    thread: elections-1960
+    also: [transition-and-staff]
+    part_of: cal.1960-11-13.elections-1960-2
+    c: Kennedy tries Hoover shortly after 6 on Nov. 12; Joseph Kennedy calls at 7 and proposes that the two, both in Florida, meet and be photographed shaking hands. Hoover thinks it excellent. He reaches Nixon at dinner at the Jamaica Inn; Klein takes the call. Nixon first calls it "a cheap publicity stunt"; Hoover snaps that Kennedy needs no publicity and the "generous gesture" deserves equal generosity; Nixon consents. At 7:50 Hoover calls Kennedy; Eisenhower, by Nixon, dislikes any coalition government but approves; Kennedy telephones, Nixon offers to come to Palm Beach, and Kennedy chooses to fly by helicopter to Key Biscayne.
+    n: '[[w.gellman-campaign-of-the-century]], 273. Names: Kennedy, Hoover, Joseph Kennedy, Nixon, Klein, Eisenhower. The calls on Nov. 12 (273): Kennedy shortly after 6, Joseph Kennedy at 7, Hoover to Kennedy at 7:50. Check: the day; the entry above has Nov. 13.'
+    tags: [name:kennedy-john-f, name:herbert-hoover, name:kennedy-joseph-p, name:nixon-richard-m, name:klein-herbert-g, name:eisenhower-dwight-d, ok:fields-place]
+    time_zone: America/New_York
   - id: cal.1960-11-14.desegregation-schools
     when: Nov. 14–16
     date: '1960-11-14'
@@ -12994,7 +13309,7 @@ entries:
     follows:
       - cal.1960-11-14.transition-and-staff-2
     c: 'Kennedy flies from Palm Beach to see Nixon at Key Biscayne, Fla.;{1} they talk alone.{2} By Nixon''s account, about an hour: Nixon for a new agency, apart from the CIA, for covert paramilitary operations, and against seating Communist China in the UN; Kennedy asks whether he would take a post abroad after a few months; Nixon declines.{3} In Washington, Clifford and Persons meet and set the President''s meeting with his successor for Dec. 6.{4}'
-    n: '[[w.schlesinger-thousand-days-1965]], 125 (Clifford and Persons); [[w.nixon-six-crises]], 406–10 (the meeting and its matter, by Nixon''s account); [[w.sorensen-kennedy]], 231–32 (Kennedy and Nixon at Key Biscayne); [[w.odonnell-johnny-we-hardly-knew]], 258 (the helicopter to Key Biscayne on Monday, at the suggestion of Herbert Hoover and the Ambassador; "Nixon did most of the talking"; Kennedy on the way: "Maybe I''ll ask him how he won in Ohio"; not the agency, China or the post abroad). [[w.kallina-kennedy-v-nixon]], 187 (the meeting, by Nixon''s account). [[w.clifford-counsel-to-the-president-2]], 332–33 (Clifford and Persons: the meeting of the Presidents early in December; no press; intelligence briefings for the President-elect; clearances; undated there). To check: [[w.matthews-kennedy-and-nixon]]. See [[cal.1960-11-09.transition-and-staff]]. Names: Kennedy, Nixon, Persons, Clifford.'
+    n: '[[w.schlesinger-thousand-days-1965]], 125 (Clifford and Persons); [[w.nixon-six-crises]], 406–10 (the meeting and its matter, by Nixon''s account); [[w.sorensen-kennedy]], 231–32 (Kennedy and Nixon at Key Biscayne); [[w.odonnell-johnny-we-hardly-knew]], 258 (the helicopter to Key Biscayne on Monday, at the suggestion of Herbert Hoover and the Ambassador; "Nixon did most of the talking"; Kennedy on the way: "Maybe I''ll ask him how he won in Ohio"; not the agency, China or the post abroad); [[w.gellman-campaign-of-the-century]], 273–74. [[w.kallina-kennedy-v-nixon]], 187 (the meeting, by Nixon''s account). [[w.clifford-counsel-to-the-president-2]], 332–33 (Clifford and Persons: the meeting of the Presidents early in December; no press; intelligence briefings for the President-elect; clearances; undated there). To check: [[w.matthews-kennedy-and-nixon]]. See [[cal.1960-11-09.transition-and-staff]]. Names: Kennedy, Nixon, Persons, Clifford.'
     src:
       c: 5effb41a
       rows:
@@ -13004,6 +13319,12 @@ entries:
         - 'w.schlesinger-thousand-days-1965 125: 4'
         - 'w.clifford-counsel-to-the-president-2 332–33: 4'
         - 'w.odonnell-johnny-we-hardly-knew 258: 1'
+        - 'w.gellman-campaign-of-the-century 273–74: 1, 2, 3, 4'
+    gloss:
+      title: Commentary
+      text:
+        - 'Sorensen: Hoover arranged the meeting, which helped certify the outcome and end calls for recounts, with no credit to Nixon ([[w.gellman-campaign-of-the-century]], 291).'
+        - 'Dallek (An Unfinished Life): nothing to discuss but a show of national unity; Nixon did most of the talking, and Kennedy thought it best for the country that Nixon had lost ([[w.gellman-campaign-of-the-century]], 291). Gellman (2021) holds these recollections flawed (291).'
     tags: [name:kennedy-john-f, name:nixon-richard-m, name:clifford-clark, name:persons-wilton-b, a:place:palm-beach, a:place:key-biscayne, a:polity:prc, a:place:washington]
     short: Key Biscayne
     time_range:
@@ -13101,12 +13422,13 @@ entries:
     place: washington
     thread: transition-and-staff
     c: 'Washington, the Mayflower, Monday. The talent search begins: Shriver with Louis Martin, Yarmolinsky and Wofford, at Kennedy''s charge at Hyannis Port to find "the brightest and best" for the Cabinet, the agencies and the embassies. Shriver''s leads already: Lovett, and McGeorge Bundy, seen on his way. By Wofford''s account.'
-    n: '[[w.wofford-of-kennedys-and-kings]], 68, 70 (Shriver''s call to Wofford two days after the election, 68). Names: Shriver, Yarmolinsky, Wofford, Kennedy, Lovett, Bundy.'
+    n: '[[w.wofford-of-kennedys-and-kings]], 68, 70 (Shriver''s call to Wofford two days after the election, 68); [[w.gellman-campaign-of-the-century]], 296 (talent searches). Names: Shriver, Yarmolinsky, Wofford, Kennedy, Lovett, Bundy.'
     src:
       c: e001d922
       rows:
         - 'w.wofford-of-kennedys-and-kings 68: all'
         - 'w.wofford-of-kennedys-and-kings 70: all'
+        - 'w.gellman-campaign-of-the-century 296: ?'
     tags: [name:shriver-r-sargent, name:yarmolinsky-adam, name:wofford-harris, name:kennedy-john-f, name:lovett-robert-a, name:bundy-mcgeorge, a:place:washington, a:place:hyannis-port]
     time_range:
       - 1960-11-14T14:00Z
@@ -13882,6 +14204,62 @@ entries:
     thread: press-and-broadcasting
     c: A science writers' conference at Kansas State University, Manhattan, Kan.
     n: '[[w.cq-weekly-report]], Oct. 28, 1960, ii. Check: that it took place as announced.'
+  - id: cal.1960-11-14.elections-1960-count
+    when: Nov. 14
+    date: '1960-11-14'
+    place: key-biscayne
+    thread: elections-1960-count
+    also: [transition-and-staff]
+    follows:
+      - cal.1960-11-14.transition-and-staff
+    c: 'Key Biscayne, after the talk, separate press conferences. Kennedy: his aim was to resume cordial relations; nothing on a post for Nixon or for other Republicans. Nixon: Kennedy was very gracious; he accepts the defeat and asks no recount in any State; nothing on an offer; he will lead the opposition.'
+    n: '[[w.gellman-campaign-of-the-century]], 274. The order: after [[cal.1960-11-14.transition-and-staff]], [[w.gellman-campaign-of-the-century]], 274. Names: Kennedy, Nixon.'
+    tags: [name:kennedy-john-f, name:nixon-richard-m]
+  - id: cal.1960-11-14.elections-1960-chicago
+    when: Nov. 14
+    date: '1960-11-14'
+    place: chicago
+    thread: elections-1960-chicago
+    also: [elections-1960-count]
+    c: Chicago. Adamowski petitions the Board of Election Commissioners for recounts of President, State's Attorney and State Auditor; the board, four Democrats and one Republican, orders 460 election judges questioned on counting errors.
+    n: '[[w.gellman-campaign-of-the-century]], 278. Names: Adamowski.'
+    tags: [name:adamowski-benjamin-s]
+  - id: cal.1960-11-14.transition-and-staff-5
+    when: Nov. 14
+    date: '1960-11-14'
+    place: key-biscayne
+    thread: transition-and-staff
+    part_of: cal.1960-11-14.transition-and-staff
+    c: 'By Nixon, the talk lasts just over an hour. Kennedy: "hard to tell who won"; Nixon: it is over. Kennedy offers a cabinet post; Nixon prefers to be "the voice of the loyal opposition." Of Dillon and Lodge, Nixon: use them to make policy, not as window dressing. They commiserate on the "madness" of campaigning.'
+    n: '[[w.gellman-campaign-of-the-century]], 273–74. Names: Kennedy, Nixon, Dillon, Lodge.'
+    tags: [name:kennedy-john-f, name:nixon-richard-m, name:dillon-c-douglas, name:lodge-henry-cabot]
+  - id: cal.1960-11-14.transition-and-staff-6
+    when: Nov. 14
+    date: '1960-11-14'
+    place: key-biscayne
+    thread: transition-and-staff
+    part_of: cal.1960-11-14.transition-and-staff
+    c: Nixon tells Eisenhower that the substance was the appointment of Lodge and Dillon to diplomatic posts, that he suggested Kennedy consult the President on them, and that Kennedy would do nothing until they had talked again.
+    n: '[[w.gellman-campaign-of-the-century]], 274. Names: Nixon, Eisenhower, Lodge, Dillon, Kennedy.'
+    tags: [name:nixon-richard-m, name:eisenhower-dwight-d, name:lodge-henry-cabot, name:dillon-c-douglas, name:kennedy-john-f]
+  - id: cal.1960-11-14.transition-and-staff-7
+    when: Nov. 14
+    date: '1960-11-14'
+    place: key-biscayne
+    thread: transition-and-staff
+    part_of: cal.1960-11-14.transition-and-staff
+    c: 'By O''Donnell''s account Kennedy meets at Herbert Hoover''s asking and on the helicopter does not know what he will say; Nixon does most of the talking; flying back, Kennedy: it was "just as well for all of us that . . . [Nixon] didn''t quite make it."'
+    n: '[[w.gellman-campaign-of-the-century]], 291. Names: O''Donnell, Kennedy, Herbert Hoover, Nixon.'
+    tags: [name:odonnell-kenneth-p, name:kennedy-john-f, name:herbert-hoover, name:nixon-richard-m]
+  - id: cal.1960-11-14.transition-and-staff-8
+    when: Nov. 14
+    date: '1960-11-14'
+    place: washington
+    thread: transition-and-staff
+    part_of: cal.1960-11-14.transition-and-staff
+    c: 'Clifford tells reporters the conference with Persons was "most satisfactory"; the two then meet usually three times a week and telephone several times a day. Eisenhower''s only instruction to Persons: to leave the White House "as much of a going concern as it was humanly possible to do."'
+    n: '[[w.gellman-campaign-of-the-century]], 295. Names: Clifford, Persons, Eisenhower.'
+    tags: [name:clifford-clark, name:persons-wilton-b, name:eisenhower-dwight-d]
   - id: cal.1960-11-15.defense
     when: Nov. 15
     date: '1960-11-15'
@@ -15064,6 +15442,13 @@ entries:
         - 'w.cq-weekly-report Oct. 14, 1960, ii: 1'
         - 'w.cq-weekly-report Oct. 21, 1960, ii: 1'
         - 'w.cq-weekly-report Oct. 28, 1960, ii: 1'
+  - id: cal.1960-11-15.republican-party
+    when: Nov. 15
+    date: '1960-11-15'
+    thread: republican-party
+    c: Rockefeller asks a conference with Eisenhower and Nixon to "have the opportunity of talking with both of you about the future of the party and the steps that can be taken for its unity and strength."
+    n: '[[w.gellman-campaign-of-the-century]], 300. Names: Rockefeller, Eisenhower, Nixon.'
+    tags: [name:rockefeller-nelson, name:eisenhower-dwight-d, name:nixon-richard-m]
   - id: cal.1960-11-16.economy
     when: Nov. 16
     date: '1960-11-16'
@@ -15120,14 +15505,15 @@ entries:
     date: '1960-11-16'
     place: california
     thread: elections-1960-count
-    c: California. With its absentee ballots counted, Nixon takes the lead. Kennedy had led by some 37,000 on Nov. 10, by less than 20,000 on Nov. 14, by less than 14,000 on Nov. 15.
-    n: '[[w.kallina-kennedy-v-nixon]], 181; [[w.gellman-campaign-of-the-century]], 261 (Nixon''s lead once the 243,000 absentee ballots are counted). To check: *Los Angeles Times*, Nov. 11–22, 1960 (cited by [[w.kallina-kennedy-v-nixon]], 181 n.12). Names: Nixon, Kennedy.'
+    c: California. With its absentee ballots counted, Nixon takes the lead. Kennedy had led by some 37,000 on Nov. 10, by less than 20,000 on Nov. 14, by less than 14,000 on Nov. 15.{1} Kennedy's popular margin is now under 200,000; with 300 electoral votes to Nixon's 219, Hawaii's 3 undecided and 15 for Byrd, Kennedy would fall to 249 and Nixon win with 270 if Illinois and Texas turned.{2}
+    n: '[[w.kallina-kennedy-v-nixon]], 181; [[w.gellman-campaign-of-the-century]], 261, 274–75 (261: Nixon''s lead once the 243,000 absentee ballots are counted). Check: Gellman, 274, has the California result overturned and its 32 electoral votes go to Nixon on Nov. 15. To check: *Los Angeles Times*, Nov. 11–22, 1960 (cited by [[w.kallina-kennedy-v-nixon]], 181 n.12). Names: Nixon, Kennedy.'
     src:
-      c: 51a9dbd7
+      c: 3d7e79b8
       rows:
-        - 'w.kallina-kennedy-v-nixon 181: all'
-        - 'via w.kallina-kennedy-v-nixon 181 n.12: all'
+        - 'w.kallina-kennedy-v-nixon 181: 1'
+        - 'via w.kallina-kennedy-v-nixon 181 n.12: 1'
         - 'w.gellman-campaign-of-the-century 261: ?'
+        - 'w.gellman-campaign-of-the-century 274–75: 2'
     tags: [name:nixon-richard-m, name:kennedy-john-f, state:ca, a:place:california]
   - id: cal.1960-11-16.program
     when: Nov. 16
@@ -15152,13 +15538,14 @@ entries:
     date: '1960-11-16'
     place: lbj-ranch
     thread: transition-and-staff
-    c: 'The LBJ Ranch, eight days after the election, by Manchester''s account: Kennedy, President-elect, Johnson''s guest, goes deer hunting at dawn.{1} Johnson''s account, 1966: "he insisted on killing a second," and one for his companion.{2}'
-    n: '[[w.taking-charge]], 11–12. Names: Kennedy, Johnson. Check: the day; "eight days after" the election.'
+    c: 'The LBJ Ranch, eight days after the election, by Manchester''s account: Kennedy, President-elect, Johnson''s guest, goes deer hunting at dawn.{1} Johnson''s account, 1966: "he insisted on killing a second," and one for his companion.{2} Johnson greets Kennedy in a leather jacket, "tight pants," cowboy boots and a tan Stetson; Kennedy, in a gray pinstripe, will not put on "a five-gallon Stetson" for the photographers. Johnson shows him the ranch; the next day they plan the Administration while hunting deer.{3}'
+    n: '[[w.taking-charge]], 11–12; [[w.gellman-campaign-of-the-century]], 275. Check: Gellman, 275, dates the arrival Nov. 16 and the deer hunting the next day. Names: Kennedy, Johnson. Check: the day; "eight days after" the election.'
     src:
-      c: '27003290'
+      c: a7cec9c0
       rows:
         - 'w.taking-charge 11–12: 1, 2'
         - 'via x.1967.manchester-death-of-a-president: 1'
+        - 'w.gellman-campaign-of-the-century 275: 3'
     tags: [name:kennedy-john-f, name:johnson-lyndon-b, state:tx, a:place:lbj-ranch]
     time_range:
       - 1960-11-16T10:00Z
@@ -15931,6 +16318,14 @@ entries:
     thread: press-and-broadcasting
     c: The National Conference of Editorial Writers, Hotel Jefferson, Richmond, Va.
     n: '[[w.cq-weekly-report]], Oct. 28, 1960, ii. Check: that it took place as announced.'
+  - id: cal.1960-11-16.press-and-broadcasting-2
+    when: Nov. 16
+    date: '1960-11-16'
+    thread: press-and-broadcasting
+    also: [elections-1960]
+    c: 'The *Boston Herald-Traveler* disagrees: some reporters of "strong Democratic inclinations" have been unfair to Nixon; in the fourth debate some correspondents cheered "Give it to him, Jack"; Nixon "endured some inexcusable hostility from some of the correspondents with him."'
+    n: '[[w.gellman-campaign-of-the-century]], 311–12. Names: Nixon, Kennedy.'
+    tags: [name:nixon-richard-m, name:kennedy-john-f]
   - id: cal.1960-11-17.latin-america
     when: Nov. 17
     date: '1960-11-17'
@@ -16540,6 +16935,18 @@ entries:
     also: [press-and-broadcasting]
     c: The International Labor Press Association's conference, Statler-Hilton Hotel, Detroit.
     n: '[[w.cq-weekly-report]], Oct. 28, 1960, ii. Check: that it took place as announced.'
+  - id: cal.1960-11-17.elections-1960-2
+    when: Nov. 17
+    date: '1960-11-17'
+    thread: elections-1960
+    also: [king]
+    c: Simeon Booker, *Jet*'s Washington bureau chief, writes shortly after the election that Eisenhower never had more than 30 percent of the Negro vote (Gallup gave him 39 in 1956), and that Kennedy's civil-rights record is "spotty and not particularly impressive," but he will begin a new era in Negro progress.{1} No admirer of either candidate at first, Booker comes to admire Kennedy.{2}
+    n: '[[w.gellman-campaign-of-the-century]], 319–20. Names: Booker, Eisenhower, Kennedy.'
+    src:
+      c: 1ab53e16
+      rows:
+        - 'w.gellman-campaign-of-the-century 319–20: 1, 2'
+    tags: [name:simeon-booker, name:eisenhower-dwight-d, name:kennedy-john-f, ok:fields-place]
   - id: cal.1960-11-18.cuba
     when: Nov. 18
     date: '1960-11-18'
@@ -16580,12 +16987,13 @@ entries:
     date: '1960-11-18'
     thread: elections-1960-count
     also: [republican-party]
-    c: The Republican National Committee sends its men into Illinois, Texas, Missouri, New Mexico, Nevada, South Carolina, New Jersey and Pennsylvania to judge whether recounts can be had. Their reports negative.
-    n: '[[w.kallina-kennedy-v-nixon]], 184. To check: [[w.kallina-courthouse-over-white-house]], 96–144. See [[cal.1960-11-10.elections-1960]].'
+    c: The Republican National Committee sends its men into Illinois, Texas, Missouri, New Mexico, Nevada, South Carolina, New Jersey and Pennsylvania to judge whether recounts can be had. Their reports negative.{1} Republicans in Michigan, South Carolina, Illinois, New Mexico, New Jersey, Pennsylvania and Delaware decide against suits for a recount; Nevada and Missouri are doubtful.{2}
+    n: '[[w.kallina-kennedy-v-nixon]], 184; [[w.gellman-campaign-of-the-century]], 275. To check: [[w.kallina-courthouse-over-white-house]], 96–144. See [[cal.1960-11-10.elections-1960]].'
     src:
-      c: 8355bedd
+      c: 45ffbde9
       rows:
-        - 'w.kallina-kennedy-v-nixon 184: all'
+        - 'w.kallina-kennedy-v-nixon 184: 1'
+        - 'w.gellman-campaign-of-the-century 275: 2'
     tags: [a:place:illinois, a:place:texas, a:place:missouri, a:place:new-mexico, a:place:nevada, a:place:south-carolina, a:place:new-jersey, a:place:pennsylvania]
   - id: cal.1960-11-18.electoral-college
     when: Nov. 18
@@ -17255,6 +17663,14 @@ entries:
     c: Four thousand U.S. marines landed in the Dominican Republic "at a critical moment in the affairs of that country's Government", by Roa's account.
     n: 'U.N. doc. [A/4581](https://documents.un.org/api/symbol/access?s=A/4581&l=en&t=pdf), 2 (Roa''s letter of Nov. 18, 1960). Names: Roa. Check: the day; Roa gives none, and the landing may lie before the calendar''s span.'
     tags: [name:roa-y-garcia-raul, ok:fields-place, a:polity:do]
+  - id: cal.1960-11-18.elections-1960-chicago
+    when: Nov. 18
+    date: '1960-11-18'
+    place: chicago
+    thread: elections-1960-chicago
+    c: 'Chicago. Frank Durham, vice chairman of the Committee on Honest Elections: the fraud is "the worst he has seen in more than two decades of poll watching."'
+    n: '[[w.gellman-campaign-of-the-century]], 278. Names: Durham.'
+    tags: [name:frank-durham]
   - id: cal.1960-11-19.economy
     when: Nov. 19–22
     date: '1960-11-19'
@@ -17722,6 +18138,14 @@ entries:
     c: 'Gray: since the Cuba plan was approved, bloc arms and a militia have come, and a few hundred exiles may do little. Dulles: internal support is needed, and may come, perhaps from the militia. Mann: seal Cuba off from Latin America, wait a year or two, infiltrate small groups, and put off a strike force four or five months. Bissell: a trained Cuban nucleus is needed even if U.S. forces are used. The Group orders urgent study of splitting the trainees into three or four groups and of Vieques, Laughlin and another site, DOD help a holding operation only, and of a CCC-like body under Voorhees.'
     n: '[FRUS 1961–63, X–XII, microfiche supp., doc. 263](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d263) (quoting the minutes). Made public: FRUS 1961–63, X–XII, microfiche supplement (1998). Names: Gray, Dulles, Mann, Bissell, Douglas, Voorhees.'
     tags: [name:gray-gordon, name:dulles-allen-w, name:mann-thomas-c, name:bissell-richard-m-jr, name:douglas-james-h-jr, name:voorhees-tracy-s]
+  - id: cal.1960-11-19.elections-1960
+    when: Nov. 19
+    date: '1960-11-19'
+    thread: elections-1960
+    also: [king]
+    c: 'The *Chicago Defender* editorializes: Kennedy is "a man with deep convictions" with "the moral courage to stand up for what he believed to be just and proper. We predict John Kennedy will be a great President."'
+    n: '[[w.gellman-campaign-of-the-century]], 320. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
   - id: cal.1960-11-20.japan-and-korea
     when: Nov. 20
     date: '1960-11-20'
@@ -18115,6 +18539,14 @@ entries:
     c: Souvanna Phouma, back at Vientiane from Sam Neua, says Souphanouvong has agreed to support a neutral foreign policy and to include representatives of the Revolutionary Committee in the Government "if that is possible."
     n: '[[w.keesings-contemporary-archives]], 17975; [[w.rust-before-the-quagmire]], 234 (the return from Sam Neua with the agreement). Check: the quotation "if that is possible" is not on page 234; Rust gives the agreed cabinet as including representatives of the NLHS and the Savannakhet group, without the condition. See [[cal.1960-11-18.laos-4]]. Names: Souvanna Phouma, Souphanouvong.'
     tags: [name:souvanna-phouma, name:souphanouvong, a:place:vientiane]
+  - id: cal.1960-11-20.elections-1960
+    when: Nov. 20
+    date: '1960-11-20'
+    place: augusta-ga
+    thread: elections-1960
+    c: 'Augusta. Eisenhower to Stephen Hess: Nixon "would have made a fine President—in fact I tried to do my best to make others share this opinion," but the people choose the President. He stays at Augusta until just before Thanksgiving.'
+    n: '[[w.gellman-campaign-of-the-century]], 275. Names: Eisenhower, Hess, Nixon.'
+    tags: [name:eisenhower-dwight-d, name:hess-stephen, name:nixon-richard-m]
   - id: cal.1960-11-21.transition-and-staff
     when: Nov. 21
     date: '1960-11-21'
@@ -20122,6 +20554,16 @@ entries:
     c: 'The Special Group. Bissell: Cuban dissidents may try to take the Isle of Pines, which the Agency has no part in and could hardly support, and which may not happen on time, showing how others'' moves may bring sudden requests; a major sabotage is reported imminent; six B-26s and eleven crews are ready, Nicaragua perhaps for refueling, the first aim airstrips on the Isle of Pines. Dulles: that would need an active revolt.'
     n: '[FRUS 1961–63, X–XII, microfiche supp., doc. 263](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d263) (quoting the minutes). Made public: FRUS 1961–63, X–XII, microfiche supplement (1998). Names: Bissell, Dulles.'
     tags: [name:bissell-richard-m-jr, name:dulles-allen-w]
+  - id: cal.1960-11-23.elections-1960-chicago
+    when: Nov. 23
+    date: '1960-11-23'
+    place: chicago
+    thread: elections-1960-chicago
+    also: [elections-1960-count]
+    follows:
+      - cal.1960-11-14.elections-1960-chicago
+    c: Chicago. The election judges appear, but the questioning is so limited that Republicans call it a whitewash; the board accepts the presidential vote as official, and the Republicans announce they are considering going to court.
+    n: '[[w.gellman-campaign-of-the-century]], 278. The order: after [[cal.1960-11-14.elections-1960-chicago]], [[w.gellman-campaign-of-the-century]], 278.'
   - id: cal.1960-11-24.white-house
     when: Nov. 24
     date: '1960-11-24'
@@ -21542,6 +21984,21 @@ entries:
     c: Khrushchev, Russian by birth, says he is asked abroad which he is and answers Ukrainian. The union rests chiefly on Russians and Ukrainians, without slighting others, Georgadze of Georgia present. In 1938 he told Kiev reporters he would meet nationalists in Russian from Lenin's positions, and defended some accused; Malyshko may remember. Lenin's idea and common political convictions bind the peoples; he toasts their friendship, Russian and Ukrainian above all.
     n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 521–22 (VII, doc. 7). Made public: 2009. See [[cal.1960-11-25.soviet-union-culture]]. Names: Khrushchev, Georgadze, Lenin, Malyshko.'
     tags: [name:khrushchev-nikita-s, name:georgadze, name:vladimir-lenin, name:andrei-malyshko, polity:ussr]
+  - id: cal.1960-11-25.elections-1960-count
+    when: Nov. 25
+    date: '1960-11-25'
+    place: austin
+    thread: elections-1960-count
+    c: Austin. Secretary of State Zollie Steakley certifies that the Democratic ticket has won Texas.
+    n: '[[w.gellman-campaign-of-the-century]], 286. Names: Steakley.'
+    tags: [name:zollie-steakley]
+  - id: cal.1960-11-25.republican-party
+    when: Nov. 25
+    date: '1960-11-25'
+    thread: republican-party
+    c: 'McWhorter proposes to Nixon by memorandum that Eisenhower''s last State of the Union message set the stage for Republican legislation under Kennedy, reviewing the achievements and inspiring a fight for the policies: it "would have the effect of lining the President up behind the Vice President in the future activities of the Republican Party and help to isolate the Goldwater and Rockefeller wings." Nixon likes the suggestion.'
+    n: '[[w.gellman-campaign-of-the-century]], 298. Names: McWhorter, Nixon, Eisenhower, Kennedy, Goldwater, Rockefeller. Check: the day; the note cites a memorandum of Nov. 25.'
+    tags: [name:charlie-mcwhorter, name:nixon-richard-m, name:eisenhower-dwight-d, name:kennedy-john-f, name:goldwater-barry-m, name:rockefeller-nelson]
   - id: cal.1960-11-26.china-leadership
     when: Nov. 26
     date: '1960-11-26'
@@ -22794,6 +23251,14 @@ entries:
         - 'w.cq-weekly-report Oct. 21, 1960, ii: 1'
         - 'w.cq-weekly-report Oct. 28, 1960, ii: 1'
     tags: [ok:fields-place]
+  - id: cal.1960-11-28.elections-1960
+    when: Nov. 28
+    date: '1960-11-28'
+    thread: elections-1960
+    also: [republican-party]
+    c: 'Nixon rejects the view that Rockefeller did not work hard enough: "No one in the country worked harder for the Nixon-Lodge ticket than did Gov. Rockefeller."'
+    n: '[[w.gellman-campaign-of-the-century]], 300. Names: Nixon, Rockefeller. Check: the day; the note cites the *Dallas Morning News* of Nov. 28.'
+    tags: [name:nixon-richard-m, name:rockefeller-nelson]
   - id: cal.1960-11-29.cuba
     when: Nov. 29
     date: '1960-11-29'
@@ -23422,6 +23887,15 @@ entries:
     c: 'Herbert Klein answers White, who has written Nixon that he is the only "major" he has not spoken with and has a spring deadline: the Vice President''s work since the election precludes such interviews; White should write without seeing him.'
     n: '[[w.gellman-campaign-of-the-century]], xiv. Names: Klein, White, Nixon.'
     tags: [name:white-theodore-h, name:klein-herbert-g, name:nixon-richard-m]
+  - id: cal.1960-11-29.elections-1960-count
+    when: Nov. 29
+    date: '1960-11-29'
+    thread: elections-1960-count
+    follows:
+      - cal.1960-11-25.elections-1960-count
+    c: Texas Republicans ask the State Board of Canvassers (Wilson, Steakley and Governor Daniel, Democrats all on Kennedy's ballot line) for an immediate hearing to recount 1,277,184 paper ballots in 4,061 precincts of 236 counties, claiming 100,000 to 200,000 wrongly voided; the board puts off meeting to Dec. 8, to give the Democrats time to answer.
+    n: '[[w.gellman-campaign-of-the-century]], 286–87. The order: after [[cal.1960-11-25.elections-1960-count]], [[w.gellman-campaign-of-the-century]], 286. Names: Wilson, Steakley, Daniel, Kennedy.'
+    tags: [name:wilson-will-r, name:zollie-steakley, name:daniel-price, name:kennedy-john-f]
   - id: cal.1960-11-30.desegregation-schools
     when: Nov. 30
     date: '1960-11-30'
@@ -23439,19 +23913,21 @@ entries:
     when: Nov. 30
     date: '1960-11-30'
     thread: elections-1960-count
-    c: 'Eisenhower telephones the Attorney General, "very much disturbed" by the charges of fraud: the government to use whatever rights and responsibilities it has; the election "a closed issue," but "we owed it to the people of the United States." The Attorney General less moved, by Ann Whitman''s account. With Nixon unwilling, the President drops it.{1} Rogers says that Nixon is against an investigation, and Eisenhower lets it drop.{2}'
-    n: '[[w.kallina-kennedy-v-nixon]], 185; [[w.ambrose-nixon-1987]], 606. To check: Ann Whitman''s diary, Nov. 30, 1960, Eisenhower Library (cited by [[w.kallina-kennedy-v-nixon]], 185 n.22); [[w.ambrose-eisenhower]], 604. Names: Eisenhower, Whitman, Nixon. Check: the day, from Kallina''s note (252 n.22).'
+    c: 'Eisenhower telephones the Attorney General, "very much disturbed" by the charges of fraud: the government to use whatever rights and responsibilities it has; the election "a closed issue," but "we owed it to the people of the United States." The Attorney General less moved, by Ann Whitman''s account. With Nixon unwilling, the President drops it.{1} Rogers says that Nixon is against an investigation, and Eisenhower lets it drop.{2} First he meets Postmaster General Summerfield, outraged at the alleged fraud. The government owes the people the assurance it has not shirked its duty. Rogers: the FBI investigates; Nixon does not seem to feel "as strongly about the matter."{3}'
+    n: '[[w.kallina-kennedy-v-nixon]], 185; [[w.ambrose-nixon-1987]], 606; [[w.gellman-campaign-of-the-century]], 275, 292. To check: Ann Whitman''s diary, Nov. 30, 1960, Eisenhower Library (cited by [[w.kallina-kennedy-v-nixon]], 185 n.22); [[w.ambrose-eisenhower]], 604. Names: Eisenhower, Whitman, Nixon, Summerfield, Rogers. Check: the day, from Kallina''s note (252 n.22).'
     src:
-      c: 107fb590
+      c: 7a016746
       rows:
         - 'w.kallina-kennedy-v-nixon 185: 1'
         - 'via w.kallina-kennedy-v-nixon 185 n.22: 1'
         - 'w.ambrose-nixon-1987 606: 2'
+        - 'w.gellman-campaign-of-the-century 275: 3'
+        - 'w.gellman-campaign-of-the-century 292: ?'
     gloss:
       title: Commentary
       text:
         - 'Nixon (1962): no worse example for nations abroad than the United States wrangling over its presidential election and suggesting the presidency could be stolen at the ballot box ([[w.ambrose-nixon-1987]], 606–07, quoting *Six Crises*).'
-    tags: [name:eisenhower-dwight-d, name:rogers-william-p, name:whitman-ann-c, name:nixon-richard-m, a:polity:us]
+    tags: [name:eisenhower-dwight-d, name:rogers-william-p, name:whitman-ann-c, name:nixon-richard-m, a:polity:us, name:summerfield-arthur-e]
     time_range:
       - 1960-11-30T14:00Z
       - 1960-11-30T22:00Z
@@ -23463,15 +23939,16 @@ entries:
     date: 1960-11
     at: before 1960-11-21
     thread: elections-1960-count
-    c: 'Late November. Kennedy: "My information is the count has been accurate"; he favors recounting votes whenever "they ought to be counted."'
-    n: '[[w.kallina-kennedy-v-nixon]], 187. To check: *Washington Post*, Nov. 29, 1960; Harold Leventhal to RFK, Dec. 5, 1960, "Status of Illinois Recount," RFK Papers, JFK Library; *Washington Post*, Nov. 2, 1960 (cited by [[w.kallina-kennedy-v-nixon]], 187 n.27). Names: Kennedy. Check: the day; Kallina''s note cites the *Washington Post* of Nov. 29 (252 n.27).'
+    c: 'Late November. Kennedy: "My information is the count has been accurate"; he favors recounting votes whenever "they ought to be counted."{1} Asked on Nov. 28, Kennedy adds that in this case he thinks a recount would not change the outcome.{2}'
+    n: '[[w.kallina-kennedy-v-nixon]], 187; [[w.gellman-campaign-of-the-century]], 285–86. To check: *Washington Post*, Nov. 29, 1960; Harold Leventhal to RFK, Dec. 5, 1960, "Status of Illinois Recount," RFK Papers, JFK Library; *Washington Post*, Nov. 2, 1960 (cited by [[w.kallina-kennedy-v-nixon]], 187 n.27). Names: Kennedy. Check: the day; Kallina''s note cites the *Washington Post* of Nov. 29 (252 n.27).'
     src:
-      c: 7902f7dc
+      c: 44aa6e6f
       rows:
-        - 'w.kallina-kennedy-v-nixon 187: all'
-        - 'via w.kallina-kennedy-v-nixon 187 n.27a: all'
-        - 'via w.kallina-kennedy-v-nixon 187 n.27b: all'
-        - 'via w.kallina-kennedy-v-nixon 187 n.27c: all'
+        - 'w.kallina-kennedy-v-nixon 187: 1'
+        - 'via w.kallina-kennedy-v-nixon 187 n.27a: 1'
+        - 'via w.kallina-kennedy-v-nixon 187 n.27b: 1'
+        - 'via w.kallina-kennedy-v-nixon 187 n.27c: 1'
+        - 'w.gellman-campaign-of-the-century 285–86: 2'
     tags: [name:kennedy-john-f]
   - id: cal.1960-11.republican-party
     when: Nov., after the election
@@ -23611,6 +24088,11 @@ entries:
         - 'w.ambrose-nixon-1987 606: 2'
         - 'w.ambrose-nixon-1987 606–07: 3'
         - 'w.buchanan-greatest-comeback 10: ?'
+    gloss:
+      title: Commentary
+      text:
+        - 'Nixon, some twenty-three years later: Eisenhower and many others urged him to contest and would have found the money; "My heart told me to do it. My head said no": a year without a President, and abroad "every pipsqueak" who lost an election would cry fraud and have a coup ([[w.gellman-campaign-of-the-century]], 290).'
+        - 'Gellman (2021): Sorensen, without evidence, held that Kennedy''s Texas margin was too large for a recount to reverse ([[w.gellman-campaign-of-the-century]], 291).'
     tags: [name:nixon-richard-m, a:place:washington, a:place:florida, a:place:nassau, a:place:texas, name:eisenhower-dwight-d]
     aliases: [cal.1960-11.elections-1960-count]
   - id: cal.1960-11.elections-1960-3
@@ -23841,12 +24323,13 @@ entries:
     place: chicago
     thread: elections-1960-chicago
     also: [elections-1960-count]
-    c: 'Chicago. Adamowski: Daley stole 100,000 votes in ten wards, "the most powerful political boss in America through a rigged election contest." Daley: "Hitler type" propaganda; the Democrats would help pay for a recount of the State; the charges "a joint effort by Republican conservatives in the north and Dixiecrats in the south."'
-    n: '[[w.cohen-american-pharaoh]], 268. Check: the days. Names: Adamowski, Daley.'
+    c: 'Chicago. Adamowski: Daley stole 100,000 votes in ten wards, "the most powerful political boss in America through a rigged election contest." Daley: "Hitler type" propaganda; the Democrats would help pay for a recount of the State; the charges "a joint effort by Republican conservatives in the north and Dixiecrats in the south."{1} By the month''s end he accuses Republicans of "Hitler type" propaganda.{2}'
+    n: '[[w.cohen-american-pharaoh]], 268; [[w.gellman-campaign-of-the-century]], 278. Check: the days. Names: Adamowski, Daley.'
     src:
-      c: dd18f162
+      c: d77c19b9
       rows:
-        - 'w.cohen-american-pharaoh 268: all'
+        - 'w.cohen-american-pharaoh 268: 1'
+        - 'w.gellman-campaign-of-the-century 278: 2'
     tags: [state:il, city:chicago, name:adamowski-benjamin-s, name:daley-richard-j, a:place:chicago]
   - id: cal.1960-11.congo-lumumba
     when: Nov., late
@@ -26120,3 +26603,311 @@ entries:
     c: Of Catholic unionists over four-fifths vote for Kennedy, of white male unionists two-thirds, of Negroes 77 percent. Catholics give Kennedy just over half his vote; the Republican National Committee estimates Kennedy got six million more of them than Stevenson in 1956.
     n: '[[w.gellman-campaign-of-the-century]], 268, 269. Names: Kennedy, Stevenson.'
     tags: [name:kennedy-john-f, name:stevenson-adlai-e]
+  - id: cal.1960-11.elections-1960-count-4
+    when: Nov.
+    date: 1960-11
+    thread: elections-1960-count
+    c: 'To reporters he invites to his father''s mansion, Kennedy, by Henry Brandon of the London *Sunday Times*, is greatly disconcerted by the narrow margin, many having forecast a landslide, and fears the rumors of fraud in Chicago will move Nixon to challenge: "uncomfortable hours in the Kennedy camp."'
+    n: '[[w.gellman-campaign-of-the-century]], 272–73. Names: Kennedy, Brandon, Nixon. Check: the day.'
+    tags: [name:kennedy-john-f, name:brandon-henry, name:nixon-richard-m, ok:fields-place]
+  - id: cal.1960-11.elections-1960-nixon-3
+    when: Nov.
+    date: 1960-11
+    thread: elections-1960-nixon
+    c: Pat Nixon urges her husband to demand a recount, holding the race stolen but little to be done about it.
+    n: '[[w.gellman-campaign-of-the-century]], 274. Names: Pat Nixon, Nixon. Check: the day.'
+    tags: [name:nixon-pat, name:nixon-richard-m]
+  - id: cal.1960-11.elections-1960-count-2
+    when: Nov., late
+    date: 1960-11
+    at: before 1960-11-21
+    thread: elections-1960-count
+    also: [republican-party]
+    c: At the end of the month Morton calls the election a fraud and "a national disgrace," Illinois and Texas first; there is little chance of changing the outcome, he grants, but he has "a responsibility to expose any irregularities I can document."
+    n: '[[w.gellman-campaign-of-the-century]], 275. Names: Morton.'
+    tags: [name:morton-thruston-b]
+  - id: cal.1960-11.elections-1960-count-3
+    when: Nov.
+    date: 1960-11
+    thread: elections-1960-count
+    c: Deputy Attorney General Walsh begins legal research toward investigating election violations in Illinois and Texas; Rogers stops him after Nixon objects. Rogers, a close adviser, spends days with Nixon at Nassau before Thanksgiving.
+    n: '[[w.gellman-campaign-of-the-century]], 275. Names: Walsh, Rogers, Nixon. Check: the days; Gellman gives "William Walsh" (the Deputy was Lawrence E. Walsh).'
+    tags: [name:walsh-lawrence-e, name:rogers-william-p, name:nixon-richard-m, ok:fields-place]
+  - id: cal.1960-11.elections-1960-count-5
+    when: Nov.
+    date: 1960-11
+    thread: elections-1960-count
+    c: 'Harry Truman: the Republican complaints are "a lot of hooey," from "a bunch of poor losers."{1} Again: the Republicans are "poor losers. . . . They got beat and it hurts them."{2}'
+    n: '[[w.gellman-campaign-of-the-century]], 278, 288. Check: Gellman quotes Truman at 278 and 288; perhaps one statement. Names: Truman. Check: the day.'
+    src:
+      c: 30b46819
+      rows:
+        - 'w.gellman-campaign-of-the-century 278: 1'
+        - 'w.gellman-campaign-of-the-century 288: 2'
+    tags: [name:truman-harry-s]
+  - id: cal.1960-11.elections-1960-chicago-2
+    when: Nov.
+    date: 1960-11
+    thread: elections-1960-chicago
+    c: 'Meade Alcorn, the Republican National Committee''s general counsel: with a fair count, "Illinois could wind up in the Nixon column."'
+    n: '[[w.gellman-campaign-of-the-century]], 278. Names: Alcorn, Nixon. Check: the day.'
+    tags: [name:alcorn-h-meade, name:nixon-richard-m]
+  - id: cal.1960-11.elections-1960-count-12
+    when: Nov.
+    date: 1960-11
+    thread: elections-1960-count
+    c: Texas Republicans charge that Democratic precinct judges voided too many Nixon ballots and too few Kennedy ballots, at least a tenth of some 1,250,000 paper ballots, 100,000 to 200,000, and demand a recount; Democrats deny wrongdoing; Harris County precinct judge Bill Elliott refuses to admit mistakes and dares them to file complaints.
+    n: '[[w.gellman-campaign-of-the-century]], 283. Names: Nixon, Kennedy, Elliott.'
+    tags: [name:nixon-richard-m, name:kennedy-john-f, name:bill-elliott]
+  - id: cal.1960-11.elections-1960-count-6
+    when: Nov.
+    date: 1960-11
+    thread: elections-1960-count
+    c: 'Thad Hutcheson, Republican chairman in Texas, to Nixon by letter: there "was a deep and significant irregularity in the handling of the Texas votes"; the party made every reasonable effort to contest. He claims evidence that judges passed badly marked Kennedy ballots and voided Nixon''s.'
+    n: '[[w.gellman-campaign-of-the-century]], 283–84. Names: Hutcheson, Nixon, Kennedy. Check: the day.'
+    tags: [name:thad-hutcheson, name:nixon-richard-m, name:kennedy-john-f]
+  - id: cal.1960-11.elections-1960-count-7
+    when: Nov.
+    date: 1960-11
+    thread: elections-1960-count
+    c: 'Brian Shivers, forty-five years later: his father, Allan Shivers, telephoned Nixon that he had proof of fraud in Texas and Illinois that could turn the election; Nixon answered that he did not intend to challenge the outcome.'
+    n: '[[w.gellman-campaign-of-the-century]], 283. Names: Brian Shivers, Allan Shivers, Nixon. Check: the day; a recollection.'
+    tags: [name:brian-shivers, name:allan-shivers, name:nixon-richard-m]
+  - id: cal.1960-11.elections-1960-count-8
+    when: Nov., late
+    date: 1960-11
+    at: before 1960-11-21
+    thread: elections-1960-count
+    c: J. Ed Connally, Texas Democratic chairman, denounces "headline-hunting" Republicans, who should stop their "picayunish propaganda" and are "prolonging a senseless controversy" by trying their case in the press.{1} They try their case in the press, he says, with "irresponsible and childish statements."{2}
+    n: '[[w.gellman-campaign-of-the-century]], 284–85. Names: Connally.'
+    src:
+      c: d9863767
+      rows:
+        - 'w.gellman-campaign-of-the-century 284–85: 1'
+        - 'w.gellman-campaign-of-the-century 285: 2'
+    tags: [name:j-ed-connally]
+  - id: cal.1960-11.press-and-broadcasting-6
+    when: Nov.
+    date: 1960-11
+    thread: press-and-broadcasting
+    also: [elections-1960-count]
+    c: Joseph Alsop, "supremely optimistic" at Kennedy's victory, says he will be "a fresh breeze" as President.
+    n: '[[w.gellman-campaign-of-the-century]], 285. Names: Alsop, Kennedy. Check: the day.'
+    tags: [name:alsop-joseph, name:kennedy-john-f]
+  - id: cal.1960-11.press-and-broadcasting-7
+    when: Nov.
+    date: 1960-11
+    thread: press-and-broadcasting
+    also: [elections-1960-count]
+    c: 'Marquis Childs: Kennedy has a "restricted" mandate, but the large Democratic majorities in Congress will pass much of his legislation; Johnson helped win the South, Texas above all.'
+    n: '[[w.gellman-campaign-of-the-century]], 285. Names: Childs, Kennedy, Johnson. Check: the day.'
+    tags: [name:childs-marquis, name:kennedy-john-f, name:johnson-lyndon-b]
+  - id: cal.1960-11.elections-1960-count-9
+    when: Nov.
+    date: 1960-11
+    thread: elections-1960-count
+    c: Texas. Twice since the election Attorney General Will Wilson rejects Republican requests to impound the votes.
+    n: '[[w.gellman-campaign-of-the-century]], 286. Names: Wilson. Check: the days.'
+    tags: [name:wilson-will-r]
+  - id: cal.1960-11.elections-1960-count-10
+    when: Nov., late
+    date: 1960-11
+    at: before 1960-11-21
+    thread: elections-1960-count
+    c: 'Byron Skelton, Texas Democratic national committeeman: Republicans are "running down the prestige of the country with phony claims the election was stolen by the Democratic Party." Leon Jaworski, for the Democrats'' lawyers: the allegations are "baseless," the proof too thin to change the outcome, the suit too late.'
+    n: '[[w.gellman-campaign-of-the-century]], 287. Names: Skelton, Jaworski. Check: the days.'
+    tags: [name:byron-skelton, name:jaworski-leon]
+  - id: cal.1960-11.elections-1960-count-11
+    when: Nov., late
+    date: 1960-11
+    at: before 1960-11-21
+    place: houston
+    thread: elections-1960-count
+    c: Johnson, acting on his own, telephones the Houston lawyer Leon Jaworski, who has not been politically active; after two hours Jaworski takes him as a client.
+    n: '[[w.gellman-campaign-of-the-century]], 286. Names: Johnson, Jaworski. Check: the day; Gellman''s "That day" may be Nov. 29 or Dec. 8.'
+    tags: [name:johnson-lyndon-b, name:jaworski-leon]
+  - id: cal.1960-11.elections-1960-chicago-3
+    when: Nov., late
+    date: 1960-11
+    at: before 1960-11-21
+    place: chicago
+    thread: elections-1960-chicago
+    also: [elections-1960-count]
+    c: Governor Stratton, beaten by Kerner by 524,000 votes, threatens that the State Electoral Board, which he chairs, four Republicans to one Democrat, might refuse to certify Kennedy.
+    n: '[[w.gellman-campaign-of-the-century]], 288. Names: Stratton, Kerner, Kennedy.'
+    tags: [name:stratton-william-g, name:kennedy-john-f]
+  - id: cal.1960-11.elections-1960-chicago-4
+    when: Nov., late
+    date: 1960-11
+    at: before 1960-11-21
+    place: chicago
+    thread: elections-1960-chicago
+    also: [elections-1960-count]
+    c: Daley charges a Republican "conspiracy" to keep Kennedy from Illinois's twenty-seven electoral votes; he has not said there was no fraud, only that there is no proof. The same day Sidney Holzman, Democratic chairman of the Chicago election board, grants that there appears to have been fraud.
+    n: '[[w.gellman-campaign-of-the-century]], 288. Names: Daley, Kennedy, Holzman. Check: the day.'
+    tags: [name:daley-richard-j, name:kennedy-john-f, name:sidney-holzman]
+  - id: cal.1960-11.elections-1960-chicago-5
+    when: Nov., late
+    date: 1960-11
+    at: before 1960-11-21
+    place: chicago
+    thread: elections-1960-chicago
+    c: 'Marie Suthers releases her findings on ward 2, precinct 50: of 22 registered, 84 votes cast, Kennedy 78 and Nixon 4; the ballot applications she asks for have disappeared from the election board''s vault. She asks that the ballots be produced; the four Democratic commissioners refuse, and the ballots disappear.'
+    n: '[[w.gellman-campaign-of-the-century]], 288. Names: Suthers, Kennedy, Nixon. Check: the day; Gellman, 279, gives 74 votes and 3.'
+    tags: [name:marie-suthers, name:kennedy-john-f, name:nixon-richard-m]
+  - id: cal.1960-11.elections-1960-chicago-6
+    when: Nov., late
+    date: 1960-11
+    at: before 1960-11-21
+    place: chicago
+    thread: elections-1960-chicago
+    also: [elections-1960-count]
+    c: Republicans allege, without proof, that Nixon votes were erased and replaced by Kennedy votes and that more than ten thousand ballots are invalid, and demand a recount.
+    n: '[[w.gellman-campaign-of-the-century]], 288. Names: Nixon, Kennedy.'
+    tags: [name:nixon-richard-m, name:kennedy-john-f]
+  - id: cal.1960-11.elections-1960-kennedy-9
+    when: Nov.–Jan.
+    date: 1960-11
+    thread: elections-1960-kennedy
+    also: [press-and-broadcasting]
+    c: For the rest of Eisenhower's term Kennedy assumes an air of victory and avoids any mention of a recount, painfully aware of being a minority president, with just under 50 percent. The press does not question him about a recount; reporters camp at 3307 N Street and follow him to Georgetown University Hospital to see Jacqueline Kennedy and their newborn son, and to John Jr.'s baptism. He works on the Quemoy and Matsu standoff with China and the Algerian revolt.
+    n: '[[w.gellman-campaign-of-the-century]], 296. Names: Kennedy, Eisenhower, Jacqueline Kennedy.'
+    tags: [name:kennedy-john-f, name:eisenhower-dwight-d, ok:fields-place, name:kennedy-jacqueline]
+  - id: cal.1960-11.transition-and-staff-7
+    when: Nov., after the election
+    date: 1960-11
+    at: after 1960-11-08
+    place: palm-beach
+    thread: transition-and-staff
+    also: [congress]
+    c: 'At Palm Beach, shortly after the election, Kennedy meets Johnson and Rayburn on legislative proposals: he expects Johnson to keep control of the Senate, and Rayburn pledges to help move the House in a liberal direction.'
+    n: '[[w.gellman-campaign-of-the-century]], 296. Names: Kennedy, Johnson, Rayburn. Check: the day.'
+    tags: [name:kennedy-john-f, name:johnson-lyndon-b, name:rayburn-sam]
+  - id: cal.1960-11.transition-and-staff-8
+    when: Nov.–Dec.
+    date: 1960-11
+    thread: transition-and-staff
+    also: [congress]
+    c: Asked about his new job, Johnson says the senators will choose their own leader, though he will "be very interested in the work of the Senate"; he has already chosen Mansfield. Some columnists predict that he will continue to "run the Senate."
+    n: '[[w.gellman-campaign-of-the-century]], 297. Names: Johnson, Mansfield. Check: the day of the remark.'
+    tags: [name:johnson-lyndon-b, name:mansfield-mike]
+  - id: cal.1960-11.elections-1960-12
+    when: Nov.–Dec.
+    date: 1960-11
+    thread: elections-1960
+    also: [republican-party]
+    c: Nixon receives thousands of letters of condolence and admiration, continuing to the inauguration. Republicans speculate he will run for governor of California in 1962 or for President in 1964; several politicians ask him to stay active, fearing that without him to build consensus the party will split between conservatives and liberals; he is emerging as its de facto head and leader of the opposition. Rumors say he may join a prestigious California law firm.
+    n: '[[w.gellman-campaign-of-the-century]], 298. Names: Nixon.'
+    tags: [name:nixon-richard-m]
+  - id: cal.1960-11.elections-1960-13
+    when: Nov., third week
+    date: 1960-11
+    at: before 1960-11-15
+    thread: elections-1960
+    also: [cuba]
+    c: By the third week of the month Nixon urges the Democrats not to begin a spending spree and to keep close watch on the Castro regime.
+    n: '[[w.gellman-campaign-of-the-century]], 298. Names: Nixon, Castro. Check: the day.'
+    tags: [name:nixon-richard-m, name:castro-fidel]
+  - id: cal.1960-11.elections-1960-14
+    when: Nov.
+    date: 1960-11
+    thread: elections-1960
+    c: 'In the Virgin Islands, Lodge accepts condolences and answers the charge that his suggestion of a Negro cabinet officer cost Nixon the presidency: it did not lose the ticket "any votes." He praises Rockefeller''s "very remarkable qualifications for high office" and congratulates Kennedy, who answers that he hopes they will work "together for the best interests of the American people."'
+    n: '[[w.gellman-campaign-of-the-century]], 298–99. Names: Lodge, Nixon, Rockefeller, Kennedy. Check: the day of the remarks and of Kennedy''s reply; the note cites a letter of Kennedy''s of Jan. 2, 1961.'
+    tags: [name:lodge-henry-cabot, name:nixon-richard-m, name:rockefeller-nelson, name:kennedy-john-f]
+  - id: cal.1960-12.elections-1960-2
+    when: Nov.–Dec.
+    date: 1960-11
+    thread: elections-1960
+    c: Rumors among Massachusetts Republicans that Lodge will run in 1962 for his old Senate seat, which Kennedy leaves, Lodge denies; he bears Kennedy no hard feelings and believes Kennedy feels the same. Columnists speculate that Kennedy may offer him a diplomatic post; Lodge adds to the talk by congratulating Rusk on his appointment as Secretary of State.
+    n: '[[w.gellman-campaign-of-the-century]], 299. Names: Lodge, Kennedy, Rusk. Check: the days.'
+    tags: [name:lodge-henry-cabot, name:kennedy-john-f, name:rusk-dean]
+  - id: cal.1960-11.conservative-movement
+    when: Nov.–Dec.
+    date: 1960-11
+    thread: conservative-movement
+    also: [republican-party]
+    c: 'Goldwater advises Nixon to run for some California office to keep his leadership of the Republican Party: without elected office he will lose his political base.'
+    n: '[[w.gellman-campaign-of-the-century]], 299. Names: Goldwater, Nixon. Check: the day.'
+    tags: [name:goldwater-barry-m, name:nixon-richard-m]
+  - id: cal.1960-11.conservative-movement-2
+    when: Nov.
+    date: 1960-11
+    thread: conservative-movement
+    also: [republican-party]
+    c: Goldwater, taunting Rockefeller, expects "to figure in 1964—not necessarily as the top candidate. But I don't want Rockefeller in that spot."
+    n: '[[w.gellman-campaign-of-the-century]], 299–300. Names: Goldwater, Rockefeller. Check: the day.'
+    tags: [name:goldwater-barry-m, name:rockefeller-nelson]
+  - id: cal.1960-11-30.republican-party
+    when: Nov., late
+    date: 1960-11
+    at: after 1960-11-20
+    thread: republican-party
+    also: [governors]
+    c: 'Rockefeller announces that he will run for Governor again in 1962; meanwhile he will try to strengthen the party for 1964, Morton leading the effort to make it the majority. He calls Nixon a "vital" force and has no issues with Goldwater: it is all about unity.'
+    n: '[[w.gellman-campaign-of-the-century]], 300. Names: Rockefeller, Morton, Nixon, Goldwater. Check: the day; Gellman says at the end of the month.'
+    tags: [name:rockefeller-nelson, name:morton-thruston-b, name:nixon-richard-m, name:goldwater-barry-m]
+  - id: cal.1960-11.elections-1960-kennedy-8
+    when: Nov.
+    date: 1960-11
+    place: palm-beach
+    thread: elections-1960-kennedy
+    also: [elections-1960-religion]
+    c: Smathers suggests that Kennedy invite Billy Graham to lunch at Palm Beach. Before accepting, Graham tries to reach Nixon, fails, and telephones James Byrnes, who urges him to accept; he does, but the birth of Kennedy's son puts the meeting off.
+    n: '[[w.gellman-campaign-of-the-century]], 301. Names: Smathers, Kennedy, Graham, Nixon, Byrnes. Check: the days.'
+    tags: [name:smathers-george-a, name:kennedy-john-f, name:graham-billy, name:nixon-richard-m, name:byrnes-james-f]
+  - id: cal.1960-11.press-and-broadcasting-9
+    when: Nov., after the election
+    date: 1960-11
+    at: after 1960-11-08
+    thread: press-and-broadcasting
+    also: [elections-1960]
+    c: At a Sigma Delta Chi convention a few days after the election Salinger says a majority of reporters preferred his candidate.
+    n: '[[w.gellman-campaign-of-the-century]], 313. Names: Salinger, Kennedy. Check: the day; [[cal.1960-11-30.press-and-broadcasting]] has the convention set for Nov. 30–Dec. 3.'
+    tags: [name:salinger-pierre, name:kennedy-john-f]
+  - id: cal.1960-11.elections-1960-16
+    when: Nov.
+    date: 1960-11
+    thread: elections-1960
+    also: [king]
+    c: Some 10 million Negroes of 21 or over are eligible to vote and about half registered; the black press has looked for a huge turnout. After the election the *Pittsburgh Courier* calls them "the 'power balance' in the political scales," the *New York Amsterdam News* says they "helped to insure Kennedy win," and the *New York Times* says they gave him "a powerful assist."
+    n: '[[w.gellman-campaign-of-the-century]], 318–19. Names: Kennedy.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Gellman (2021): fewer than half the Negroes registered voted, and they divided about two to one Democratic, as since 1936; the call to Coretta King cannot be shown to have swung the election, and the large move to the Democrats came in 1964 ([[w.gellman-campaign-of-the-century]], 318, 322).'
+    tags: [name:kennedy-john-f]
+  - id: cal.1960-11.elections-1960-17
+    when: Nov.
+    date: 1960-11
+    thread: elections-1960
+    also: [king]
+    c: Carl Rowan, after a long interview with Nixon before the election, finds him "formal, in fact cold," not to be trusted, while "millions of black voters saw Kennedy as a friend," who he believes will "make America's Negroes first-class citizens." He later takes a post in Kennedy's administration.
+    n: '[[w.gellman-campaign-of-the-century]], 320. Names: Rowan, Nixon, Kennedy. Check: the month, from Ebony, Nov. 1960.'
+    tags: [name:rowan-carl-t, name:nixon-richard-m, name:kennedy-john-f]
+  - id: cal.1960-11.opinion-5
+    when: Nov.
+    date: 1960-11
+    thread: opinion
+    c: Polls published after the election show Kennedy with 84 percent of Democrats and Nixon with 96 percent of Republicans; Catholic Democrats went 94 percent for Kennedy, Catholic Republicans 18, independent Catholics 71 to 29. Of the eight most Catholic States five voted Democratic; of the nine least, Kennedy took five.
+    n: '[[w.gellman-campaign-of-the-century]], 316. Names: Kennedy, Nixon.'
+    tags: [name:kennedy-john-f, name:nixon-richard-m]
+  - id: cal.1960-11.elections-1960-chicago-7
+    when: Nov.
+    date: 1960-11
+    place: chicago
+    thread: elections-1960-chicago
+    also: [elections-1960-count]
+    part_of: cal.1960-11.elections-1960-chicago
+    c: Daley, as the press reports the alleged theft, is outraged that election judges are accused; he calls for an inquiry into the downstate counties, where Republicans, he alleges, gave Nixon majorities as large as Kennedy's in Chicago, and asks where the evidence is. State Republicans back Daley's call for a downstate recount, three Democratic strongholds among the counties.
+    n: '[[w.gellman-campaign-of-the-century]], 278. Names: Daley, Nixon, Kennedy.'
+    tags: [name:daley-richard-j, name:nixon-richard-m, name:kennedy-john-f]
+  - id: cal.1960-11.elections-1960-count-13
+    when: Nov., late
+    date: 1960-11
+    at: before 1960-11-21
+    thread: elections-1960-count
+    part_of: cal.1960-11.elections-1960-2
+    c: 'Shivers too advises against contesting: "It''s an old political axiom in Texas that people don''t like a poor loser." Nixon knows that fraud in Texas is widespread but that no State law lets him challenge a presidential result there.'
+    n: '[[w.gellman-campaign-of-the-century]], 289–90. Names: Shivers, Nixon. Check: [[cal.1960-11.elections-1960-count-7]] has Shivers, by his son, telling Nixon he has proof of fraud that could turn the election.'
+    tags: [name:allan-shivers, name:nixon-richard-m]

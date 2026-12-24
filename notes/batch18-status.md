@@ -14,10 +14,10 @@ b18-witcover-res-1 | `w.witcover-resurrection-of-richard-nixon` | 13-82 | 4 | me
 b18-witcover-res-2 | same | 83-254, in two or three runs | 4 | whole book merged (171-254, Dec. 23, 126 added)
 b18-witcover-res-3 | same | 255-360 | 4 | merged Dec. 22 (80 added)
 b18-witcover-res-4 | same | 361-466 | 4 | merged Dec. 23 (144 added)
-b18-ambrose-2 | `w.ambrose-nixon`, vol. 2 | 11-132 (1963-67) | 20 | to 79 read; 80-132 reading
-b18-ambrose-3 | same | 133-245 (1968 to the inauguration) | 20 | reading
-b18-gellman-c-1, -2, -3 | `w.gellman-campaign-of-the-century` | 1-118; 119-216; 217-323 | 22 | -1 and -2 merged Dec. 23 (236 and 350 added); -3 (217-269) merged Dec. 23 (225 added); -4 (270-324) read, to merge
-b18-gellman-a | `w.gellman-president-and-the-apprentice` | from 1960 in chs. 28-34 to the end | 21, 37 |
+b18-ambrose-2 | `w.ambrose-nixon`, vol. 2 | 11-132 (1963-67) | 20 | read (163 adds), to merge
+b18-ambrose-3 | same | 133-245 (1968 to the inauguration) | 20 | to 176 read (38 adds, 78 add-words); 177-245 reading
+b18-gellman-c-1, -2, -3 | `w.gellman-campaign-of-the-century` | 1-118; 119-216; 217-323 | 22 | -1 and -2 merged Dec. 23 (236 and 350 added); -3 (217-269) merged Dec. 23 (225 added); -4 (270-324) merged Dec. 23 (175 added); the book is whole
+b18-gellman-a | `w.gellman-president-and-the-apprentice` | from 1960 in chs. 28-34 to the end | 37 | reading
 b18-farrell | `w.farrell-richard-nixon` | 1960 to the inauguration | 16, 32, 48 |
 b18-aitken | `w.aitken-nixon` | 1960 to the inauguration | the copy prints no page numbers in its text |
 b18-black-1, -2 | `w.black-richard-m-nixon` | 376-508; 509-576 | 11 |
@@ -28,7 +28,7 @@ b18-white-knight-1 | `w.witcover-white-knight` | 3-115 | | merged Dec. 23 (127 a
 b18-white-knight-2 | same | 116-235 | | merged Dec. 23 (316 added)
 b18-white-knight-3 | same | 234-284 | | read to 285 (113 adds), to merge
 b18-rarick-1 | `w.rarick-california-rising` | 1-6, 113-254 | | read (141 adds), to merge
-b18-rarick-2 | same | 255-384 | | reading
+b18-rarick-2 | same | 255-384 | | to 291 read (100 adds); 292-384 reading
 b18-hosang | `w.hosang-racial-propositions` | 24-130, the 1960s | | read (104 adds), to merge
 then | Rarick, HoSang; *White Knight*; Agnew, *Go Quietly* (the copy in the shared folder, `18ZPx5NE6RxdqtuBryQlF9DaDTYuPpIV-`) | | |
 then | *Freedom of Communications*, pts. 2, 3 and 4 | | 17, 19, 19 |
