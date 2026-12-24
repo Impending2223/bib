@@ -16,7 +16,7 @@ Cook, Thomas, Breedlove, Wagner, Slusser, Ernest C. Castle, Michael Bloch, Salah
 
 ## Passed over
 
-Made by reading each document and its notes against its entries. Classification, drafting, clearance, distribution and transmission notations are cite matter (C9), not units; a cross-reference to another FRUS document is not a unit.
+Made by reading each document and its notes against its entries. Classification, drafting, clearance, distribution and transmission notations are kept in the cites (C9).
 
 | page | date | unit | ground |
 |---|---|---|---|
@@ -28,6 +28,4 @@ Made by reading each document and its notes against its entries. Classification,
 
 ### FRUS 1964-68 and records not read
 - Records named in the notes, not printed: registered as witnesses, unread (telegrams from Amman, Tel Aviv, Jerusalem, Rabat, Cairo, Jidda, Paris; the Castle chronology of June 15; Solomon's paper of June 9). Entries: June 7-9, 1967.
-- Rusk to Udall, June 8, text at FRUS 1964-68, XXXIV, doc. 235 (`cal.1967-06-08.oil`).
-- The Shah's letter from Paris, FRUS 1964-68, XXII, doc. 209 (`cal.1967-06-08.iran`; its day).
 - The "Report of the JCS Fact Finding Team" on the Liberty, cited at XIX, doc. 337 n.2.
