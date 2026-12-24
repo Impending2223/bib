@@ -24,6 +24,8 @@ The list was made document by document, from the heading, body, source note and 
 
 ## Merger (Dec. 24, 2026)
 
+Merged. cal.1966-09-19.europe-and-the-alliance split: the Italian paper is cal.1966-09-19.europe-and-the-alliance-11. The Najran bombing add became cites on cal.1966-10-14 and -17.middle-east-yemen. 35 duplicate flags, all distinct, kept.
+
 Sisco's Nov. 4 memorandum folded into cal.1966-11-03.china (frus-1966-11-1); long lines split into twelve parts; tags on held keys (parker-richard-b); two witnesses given the ids other readers gave them.
 
 ## Leads (C32)

@@ -1156,6 +1156,30 @@ entries:
     c: USUN reports that by early December the President seemed prepared to sign the statement.
     n: '[FRUS 1964–68, XXXIV, doc. 279](https://history.state.gov/historicaldocuments/frus1964-68v34/d279) (n.5, telegram 2947 from USUN, Dec. 6). Made public: FRUS 1964–68, XXXIV (1999). Names: Johnson.'
     tags: [name:johnson-lyndon-b]
+  - id: cal.1966-12-06.soviet-union-5
+    when: Dec. 6
+    date: '1966-12-06'
+    place: washington
+    thread: soviet-union
+    also: [vietnam-diplomacy, testing-npt]
+    follows:
+      - cal.1966-11-14.soviet-union
+    c: Johnson writes Kosygin that Kohler reported the talk and that he studied the remarks carefully and values their frankness; brief words on non-proliferation, a long reply on Vietnam.
+    n: '[FRUS 1964–68, XIV, doc. 185](https://history.state.gov/historicaldocuments/frus1964-68v14/d185). n.5; the letter''s Vietnam part is FRUS 1964–68, IV, doc. 330. Made public: FRUS 1964–68, XIV (2001). To check: FRUS 1964–68, IV, doc. 330 (cited by FRUS 1964–68, XIV, doc. 185 n.5). Names: Johnson, Kosygin, Kohler. Check: the place.'
+    tags: [name:johnson-lyndon-b, name:kosygin-aleksei, name:kohler-foy-d]
+  - id: cal.1966-12-06.testing
+    when: Dec. 6
+    date: '1966-12-06'
+    place: washington
+    thread: testing
+    follows:
+      - cal.1966-11-22.testing-2
+    c: Thompson at lunch with Dobrynin recalls Gromyko's word and proposes the talks in Moscow from Jan. 16, 1967, Tape heading a team of five or six experts.
+    n: '[FRUS 1964–68, XI, doc. 166](https://history.state.gov/historicaldocuments/frus1964-68v11/d166) (n.7). Made public: FRUS 1964–68, XI (1997). Names: Thompson, Dobrynin, Tape, Gromyko.'
+    tags: [name:thompson-llewellyn-e, name:dobrynin-anatoly, name:tape-gerald-f, name:gromyko-andrei]
+    time_range:
+      - 1966-12-06T17:00Z
+      - 1966-12-06T20:00Z
   - id: cal.1966-12-07.opinion
     when: Dec. 7
     date: '1966-12-07'
@@ -1271,8 +1295,10 @@ entries:
     place: austin
     thread: space
     also: [soviet-union]
+    follows:
+      - cal.1966-12-08.space-2
     c: 'Austin. Christian reads Johnson''s statement, on Goldberg''s report: agreement in the UN''s Outer Space Committee on a treaty for outer space, the moon and other celestial bodies; the "no bombs in orbit" resolution put in treaty form; access to all installations on celestial bodies. Johnson had asked for it May 7. "The most important arms control development since the Limited Test Ban Treaty of 1963." The General Assembly commends it Dec. 19 (Check).'
-    n: 'Statement by the President Announcing the Reaching of an Agreement on an Outer Space Treaty, [1966 Pub. Papers 1441](https://www.govinfo.gov/content/pkg/PPP-1966-book2/pdf/PPP-1966-book2.pdf#page=815) (Dec. 8, 1966). To check: [[w.mcdougall-heavens-and-the-earth]]. See [[cal.1966-11-11.space]]. Names: Christian, Goldberg, Johnson.'
+    n: 'Statement by the President Announcing the Reaching of an Agreement on an Outer Space Treaty, [1966 Pub. Papers 1441](https://www.govinfo.gov/content/pkg/PPP-1966-book2/pdf/PPP-1966-book2.pdf#page=815) (Dec. 8, 1966). The order: after [[cal.1966-12-08.space-2]], the call at 10:15 a.m., the statement released later that day (FRUS 1964–68, XI, doc. 167). To check: [[w.mcdougall-heavens-and-the-earth]]. See [[cal.1966-11-11.space]]. Names: Christian, Goldberg, Johnson.'
     tags: [name:johnson-lyndon-b, name:christian-george, name:goldberg-arthur-j, a:place:austin]
   - id: cal.1966-12-08.africa-rhodesia
     when: Dec. 8
@@ -1439,6 +1465,21 @@ entries:
     c: Syria seizes the property of the Iraq Petroleum Company.
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Aide-mémoire chronologique, Dec. 8, 1966; [[w.gaulle-lettres-notes-et-carnets-1987]], the account heading the 1966 pages. Check: the account heading the 1966 pages puts the seizure in an account of the United Arab Republic.'
     tags: [polity:sy, ok:fields-place]
+  - id: cal.1966-12-08.space-2
+    when: Dec. 8
+    date: '1966-12-08'
+    time: 1966-12-08T15:15Z
+    place: washington
+    thread: space
+    c: Johnson and Goldberg discuss by telephone, about 10:15 a.m., the drafting and agencies' clearance of the statement on the treaty.
+    n: '[FRUS 1964–68, XI, doc. 167](https://history.state.gov/historicaldocuments/frus1964-68v11/d167) (the recording, F66.12.01). Made public: FRUS 1964–68, XI (1997). To check: recording, Johnson and Goldberg, Dec. 8, 1966, 10:15 a.m., Tape F66.12.01, Side B (cited by FRUS 1964–68, XI, doc. 167). Names: Johnson, Goldberg. Check: the places.'
+    tags: [name:johnson-lyndon-b, name:goldberg-arthur-j]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1966-12-08.space
+          - cal.1966-12-08.robert-kennedy
+        from: frus-1966-11-4-sonnet
   - id: cal.1966-12-09.elections-1968-us
     when: Dec. 9–10
     date: '1966-12-09'
@@ -1585,6 +1626,15 @@ entries:
     c: State's message to USUN shows the President apparently not reassured about signing.
     n: '[FRUS 1964–68, XXXIV, doc. 279](https://history.state.gov/historicaldocuments/frus1964-68v34/d279) (n.5, telegram 99962, Dec. 9). Made public: FRUS 1964–68, XXXIV (1999). Names: Johnson. Check: the message''s words.'
     tags: [name:johnson-lyndon-b]
+  - id: cal.1966-12-09.foreign-aid
+    when: Dec. 9
+    date: '1966-12-09'
+    place: washington
+    thread: foreign-aid
+    also: [malaya]
+    c: Eugene Black, the President's special adviser on Southeast Asian development, reports on his trip through Southeast Asia, Malaysia included.
+    n: '[FRUS 1964–68, XXVI, doc. 276](https://history.state.gov/historicaldocuments/frus1964-68v26/d276) (n.3). Made public: FRUS 1964–68, XXVI (2000). To check: Black''s report, Johnson Library, NSF, Vietnam, SEA Development Program, II (cited by FRUS 1964–68, XXVI, doc. 276 n.3). Names: Black. Check: the place.'
+    tags: [name:black-eugene-r]
   - id: cal.1966-12-09.poverty-nyc
     when: Dec. 10
     date: '1966-12-10'
@@ -1705,6 +1755,17 @@ entries:
     also: [vietnam]
     c: The Joint Chiefs, by telegram, let CINCPAC keep the 40 Cambodians trained, with all precautions against disclosing their tie to cross-border operations; no more may be recruited for them.
     n: '[FRUS 1964–68, XXVII, doc. 192](https://history.state.gov/historicaldocuments/frus1964-68v27/d192) (n.6). Made public: FRUS 1964–68, XXVII (2000). To check: JCS telegram 120 to CINCPAC, Dec. 10, JCS Official Records, 9155 (1 Feb 1966), Sec. 1, IR 101 (cited by FRUS 1964–68, XXVII, doc. 192 n.6). See [[cal.1966-09-24.cambodia]]. Check: the year of the telegram.'
+  - id: cal.1966-12-10.egypt
+    when: Dec. 10
+    date: '1966-12-10'
+    place: cairo
+    thread: egypt
+    also: [intelligence]
+    follows:
+      - cal.1966-11-21.egypt
+    c: Battle puts Rusk's points to Nasser, who says he has no feeling Battle is involved, seems surprised and a little flustered, says but for the Mustapha Amin case he has had nothing for perhaps two years, and avoids pursuing it. Battle thinks he has no evidence or is unsure of showing it.
+    n: '[FRUS 1964–68, XVIII, doc. 341](https://history.state.gov/historicaldocuments/frus1964-68v18/d341) (n.3, telegram 3300, received Dec. 11). Made public: FRUS 1964–68, XVIII (2000). Names: Battle, Nasser, Rusk.'
+    tags: [name:battle-lucius-d, name:nasser-gamal-abdel, name:rusk-dean]
   - id: cal.1966-12-11.opinion
     when: Dec. 11
     date: '1966-12-11'
@@ -2068,6 +2129,15 @@ entries:
     c: 'De Gaulle''s draft to Arthur Conte on *Sire, ils ont voté la mort*, on Louis XVI''s condemnation: for the first time, to his mind, each member''s vote and motives can be known; yet the men fell far short of the event: the King noble and pious but without royal passion, the lawyers pleading at cross-purposes, nearly all the deputies turned to the mediocre, if not the low, a dark confusion bringing forth a colossal destiny.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Dec. 12, 1966, draft letter to Arthur Conte (n.38). Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: de Gaulle, Conte. Check: whether the draft went.'
     tags: [name:de-gaulle-charles, name:arthur-conte]
+  - id: cal.1966-12-12.united-nations
+    when: Dec. 12
+    date: '1966-12-12'
+    place: nyc
+    thread: united-nations
+    also: [middle-east-south-arabia]
+    c: The General Assembly adopts Resolution 2183 (XXI), 96 to 0 with 3 abstentions, the U.S. in favor, asking the Secretary-General to send a special mission to Aden on implementing UN resolutions, the preparing and supervising of elections among them.
+    n: '[FRUS 1964–68, XXI, doc. 82](https://history.state.gov/historicaldocuments/frus1964-68v21/d82) (n.4). Made public: FRUS 1964–68, XXI (2000). To check: *American Foreign Policy: Current Documents*, 1966, 544–545 (cited by FRUS 1964–68, XXI, doc. 82 n.4). Names: U Thant.'
+    tags: [name:u-thant]
   - id: cal.1966-12-13.vietnam
     when: Dec. 13–14
     date: '1966-12-13'
@@ -3285,6 +3355,16 @@ entries:
       - 1966-12-19T14:00Z
     time_band: evening
     time_zone: Asia/Shanghai
+  - id: cal.1966-12-19.space-2
+    when: Dec. 19
+    date: '1966-12-19'
+    place: nyc
+    thread: space
+    also: [united-nations]
+    follows:
+      - cal.1966-12-08.space
+    c: The General Assembly endorses the Outer Space Treaty and asks the U.S., Britain and the USSR, as depositaries, to open it for signature and ratification at the earliest date.
+    n: '[FRUS 1964–68, XI, doc. 167](https://history.state.gov/historicaldocuments/frus1964-68v11/d167). Made public: FRUS 1964–68, XI (1997).'
   - id: cal.1966-12-20.india-and-china-food
     when: Dec. 20
     date: '1966-12-20'

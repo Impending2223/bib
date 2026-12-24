@@ -4433,3 +4433,16 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 ### Days, places and names to find
 
 - cal.1966-10-26.bulgaria: FRUS XVII, doc. 33 n.2 dates McSweeney's airgram A-498 on the meeting with Traikov "April 22", though he presented credentials Oct. 26, 1966; perhaps April 1967 and a later meeting. Look in Central Files, POL 17-1 US-BUL.
+
+## FRUS documents of Nov. 5-10, 1966 (frus-1966-11-2, Dec. 24, 2026)
+
+### Sources not reached
+
+- The records cited by FRUS and not read are rows of the witness registry; the chief: Bowles's cables of Nov. 4 and 9 (cal.1966-11-04.india-and-china-food, cal.1966-11-09.india-and-china-food-2), Ottawa's telegrams 784 and 801 (cal.1966-11-09.united-nations).
+- The recordings of Johnson with Rusk, Nov. 6, and with McNamara, Nov. 9 and 11 (LBJ Library, tapes F66.30 and F66.31): cal.1966-11-06.united-nations, cal.1966-11-09.vietnam-air-war-4, cal.1966-11-11.vietnam-air-war-3.
+- cal.1966-11-10.thailand: the draft SOFA tabled at Bangkok (FRUS 1964-68, XXVII, doc. 336 n.2).
+
+### Days, places and names to find
+
+- cal.1966-11-22.vietnam-air-war: whether the Nov. 11 deferral of the Rolling Thunder 52 strikes was lifted after Nov. 25 (FRUS 1964-68, IV, doc. 299 n.4).
+- cal.1966-11-07.india-and-china-food-2: whether the member of the Foodgrains Corporation team went to India (FRUS 1964-68, XXV, doc. 385).

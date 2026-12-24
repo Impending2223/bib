@@ -6157,6 +6157,16 @@ entries:
         - 'w.gaulle-discours-et-messages-5 Jan. 24, 1967, headnote: 1'
         - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, Jan. 22–25, 1967: 2'
     tags: [name:wilson-harold]
+  - id: cal.1967-01-23.soviet-union
+    when: Jan. 23
+    date: '1967-01-23'
+    place: moscow
+    thread: soviet-union
+    follows:
+      - cal.1966-11-14.soviet-union
+    c: Ambassador Llewellyn Thompson presents his credentials in Moscow.
+    n: '[FRUS 1964–68, XV, doc. 185](https://history.state.gov/historicaldocuments/frus1964-68v15/d185). n.3. Made public: FRUS 1964–68, XV (1999). Names: Thompson.'
+    tags: [name:thompson-llewellyn-e]
   - id: cal.1967-01-24.economy
     when: Jan. 24
     date: '1967-01-24'
@@ -12400,3 +12410,20 @@ entries:
     thread: vietnam-marigold
     c: State prepares a chronology of the Marigold approach.
     n: '[FRUS 1964–68, IV, doc. 173](https://history.state.gov/historicaldocuments/frus1964-68v04/d173) n.1. To check: Marigold Chronology, 1967, NSF, Country File, Vietnam, box 147, LBJ Library (cited by FRUS 1964–68, IV, doc. 173 n.1). Check: the day and the place.'
+  - id: cal.1967-01.vietnam-diplomacy-2
+    when: Jan.
+    date: 1967-01
+    at: before 1967-01-11
+    place: hanoi
+    thread: vietnam-diplomacy
+    also: [sweden]
+    follows:
+      - cal.1966-11-29.vietnam-diplomacy
+    c: Petri returns to Hanoi, not about Dec. 10 as intended.
+    n: '[FRUS 1964–68, IV, doc. 314](https://history.state.gov/historicaldocuments/frus1964-68v04/d314) (n.7). Made public: FRUS 1964–68, IV (1998). Names: Petri. Check: the day.'
+    tags: [name:petri-lennart]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1967-01.vietnam-diplomacy
+        from: frus-1966-11-4-sonnet
