@@ -979,18 +979,24 @@ entries:
     date: '1964-11-03'
     place: california
     thread: cities-and-housing
-    also: [states-and-cities]
-    c: 'California.{1} Proposition 14 carries, 4,526,460 to 2,395,747, 65.4 percent: a constitutional amendment securing an owner''s "absolute discretion" to sell or rent to whom he chooses, voiding the Rumford Fair Housing Act of 1963.{2} The California Real Estate Association put it on the ballot with a million signatures.{3}'
-    n: '[Cal. *Statement of Vote*, Nov. 3, 1964](https://archive.org/details/castatem196264cali). [[w.branch-pillar-of-fire]], 522–23; [[w.white-making-of-the-president-1965]], 239, 304 n.4 (the Rumford Act repealed by the voters); [[w.salinger-with-kennedy]], 361 (Proposition 14 carried by 2,130,713; Salinger spoke against it in every appearance; Murphy took no position); [[w.buchanan-greatest-comeback]], 141 (65 percent; a million signatures by the California Real Estate Association). Check: White, 304 n.4, gives the margin as 1.5 million, "almost two to one.". To check: [[w.hosang-racial-propositions]].'
+    also: [states-and-cities, california]
+    c: 'California.{1} Proposition 14 carries, 4,526,460 to 2,395,747, 65.4 percent: a constitutional amendment securing an owner''s "absolute discretion" to sell or rent to whom he chooses, voiding the Rumford Fair Housing Act of 1963.{2} The California Real Estate Association put it on the ballot with a million signatures.{3} Nearly 85 percent of registered voters vote on it, more than on any other proposition and just under the presidential vote; in Los Angeles County it wins by 35 points and nearly a million votes, though Johnson carries the county three to two; South Gate passes it by nearly nine to one.{4}'
+    n: '[Cal. *Statement of Vote*, Nov. 3, 1964](https://archive.org/details/castatem196264cali). [[w.branch-pillar-of-fire]], 522–23; [[w.white-making-of-the-president-1965]], 239, 304 n.4 (the Rumford Act repealed by the voters); [[w.salinger-with-kennedy]], 361 (Proposition 14 carried by 2,130,713; Salinger spoke against it in every appearance; Murphy took no position); [[w.buchanan-greatest-comeback]], 141 (65 percent; a million signatures by the California Real Estate Association); [[w.hosang-racial-propositions]], 83-84, 96, 96 n.19. Check: White, 304 n.4, gives the margin as 1.5 million, "almost two to one.". To check: 1964 General Election Statement of Vote (California Secretary of State, 1964) (cited by [[w.hosang-racial-propositions]], 96 n.19). Names: Johnson.'
     src:
-      c: c8891ded
+      c: dfefa1f5
       rows:
         - 'https://archive.org/details/castatem196264cali: 1, 2'
         - 'w.branch-pillar-of-fire 522-23: 2'
         - 'w.white-making-of-the-president-1965 239, 304 n.4: 2'
         - 'w.salinger-with-kennedy 361: ?'
         - 'w.buchanan-greatest-comeback 141: 3'
-    tags: [state:ca, a:place:california]
+        - 'w.hosang-racial-propositions 83-84, 96, 96 n.19: 4'
+    gloss:
+      title: Commentary
+      text:
+        - 'Richard Kline, who headed CAP 14 (interview, 1977): "I made a huge strategic misjudgment," supposing that people, if the issue were explained, would in the goodness of their hearts vote no ([[w.hosang-racial-propositions]], 84, 84 n.124).'
+        - 'Lucien Haas, CAP 14''s press man (interview, 1989): the result "shattered" for him the belief that Californians of all kinds were getting along: "we''re facing racism in the state of California." ([[w.hosang-racial-propositions]], 85, 85 n.125).'
+    tags: [state:ca, a:place:california, name:johnson-lyndon-b, name:richard-kline, name:lucien-haas]
     short: Proposition 14
     time_range:
       - 1964-11-04T04:00Z
@@ -11338,3 +11344,32 @@ entries:
     c: Before leaving for Japan Nixon urges a cooling-off period before the party is reorganized; the first of 1965 will be soon enough to take up the leadership. The Congressional leaders largely agree.
     n: '[[w.witcover-resurrection-of-richard-nixon]], 106–7. See [[cal.1964-11-05.republican-party]]. Names: Nixon. Check: the day.'
     tags: [name:nixon-richard-m]
+  - id: cal.1964-11.california
+    when: Nov.
+    date: 1964-11
+    place: california
+    thread: california
+    also: [open-housing]
+    c: 'California. A letter to Brown after the vote: "Your Rights End Where My Property Begins."'
+    n: '[[w.hosang-racial-propositions]], 54, 54 n.4. Names: Brown. Check: the day.'
+    tags: [name:brown-edmund-g, state:ca]
+  - id: cal.1964-11.california-2
+    when: Nov., after the election
+    date: 1964-11
+    at: after 1964-11-03
+    place: california
+    thread: california
+    also: [open-housing]
+    c: California. A post-election meeting of the California Democratic Council notes its lack of contact with the civil rights movement, above all the United Civil Rights Committee; some in the campaign fault local union officials' foot-dragging and the little talk of churches with their members.
+    n: '[[w.hosang-racial-propositions]], 85. Check: the day. The account is Edward Rutledge''s memorandum.'
+    tags: [state:ca]
+  - id: cal.1964-11.california-3
+    when: Nov., after the election
+    date: 1964-11
+    at: after 1964-11-03
+    place: california
+    thread: california
+    also: [open-housing]
+    c: 'California. Edward Rutledge of the National Committee against Discrimination in Housing, from interviews on both sides: the most cautious had not foreseen so great a defeat; no state had marshaled such forces for civil rights; the overriding reason for it was anti-Negro prejudice among white voters, which a better campaign could only have narrowed. Brown and many colleagues say much the same.'
+    n: '[[w.hosang-racial-propositions]], 85-86, 85 n.127, 85 n.129, 86 n.130. To check: Edward Rutledge memorandum on Proposition 14 (cited by [[w.hosang-racial-propositions]], 85 n.127). Names: Rutledge, Brown. Check: the day; the note gives no date for the memorandum.'
+    tags: [name:edward-rutledge, name:brown-edmund-g, state:ca]

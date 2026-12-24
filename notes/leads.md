@@ -5710,3 +5710,9 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - The day of the Master Plan special session's opening (1960): 1960 First Extraordinary Session journals.
 - The Journal of the Senate for the Mar. 9-10 vote on the abolition bill (cal.1960-03-10.crime-and-hijacking-chessman).
 - cal.1960-05-15.states-and-cities: whether the Western Governors' Conference met at Olympia or Bainbridge Island.
+
+## HoSang, *Racial Propositions* (b18-hosang, merged Dec. 24, 2026)
+
+- cal.1960.open-housing-5, cal.1968.desegregation-schools-3: the years, and the Richmond and Pasadena opposition; look in the school boards' records.
+- cal.1966.elections-1966-21: the year and occasion of Reagan's South Carolina remark; Boyarsky, *Rise of Ronald Reagan*, 205.
+- [[w.hosang-racial-propositions]], 24-37 and parts of 105-129: searched, not read.

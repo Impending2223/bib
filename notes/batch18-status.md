@@ -18,18 +18,20 @@ b18-ambrose-2 | `w.ambrose-nixon`, vol. 2 | 11-132 (1963-67) | 20 | read (163 ad
 b18-ambrose-3 | same | 133-245 (1968 to the inauguration) | 20 | read (126 adds), to merge
 b18-gellman-c-1, -2, -3 | `w.gellman-campaign-of-the-century` | 1-118; 119-216; 217-323 | 22 | -1 and -2 merged Dec. 23 (236 and 350 added); -3 (217-269) merged Dec. 23 (225 added); -4 (270-324) merged Dec. 23 (175 added); the book is whole
 b18-gellman-a | `w.gellman-president-and-the-apprentice` | from 1960 in chs. 28-34 to the end | 37 | read (60 adds), to merge
-b18-farrell | `w.farrell-richard-nixon` | 260-350 (1960 to the inauguration) | 32 | to 311 read (67 adds); 312-350 reading
+b18-farrell | `w.farrell-richard-nixon` | 260-350 (1960 to the inauguration) | 32 | read (145 adds, 192 cites), to merge
 b18-aitken | `w.aitken-nixon` | 1960 to the inauguration | the copy prints no page numbers in its text | read (55 adds, 130 cites), to merge; cited by chapter and note
-b18-black-1, -2 | `w.black-richard-m-nixon` | 376-508; 509-576 | 11 | -1: to 451 read (20 adds, 199 cites, checked again); 452-508 reading
-b18-wicker-1, -2 | `w.wicker-one-of-us` | 207-386, the years 1960 on | 22 | -1 reading, to about 300
-then | Price, Klein, Safire, Garment, Whalen | to the inauguration | |
+b18-black-1, -2 | `w.black-richard-m-nixon` | 376-508; 509-576 | 11 | -1: 389-488 read (40 adds, 294 cites), to merge; left: 489-508 and the notes from ch. 8 n. 12, then -2
+b18-wicker-1, -2 | `w.wicker-one-of-us` | 207-386, the years 1960 on | 22 | -1: to 264 read (13 adds, 59 cites), to merge; left: 265-386
+b18-price | `w.price-with-nixon` | 1-66, and the rest searched | 18 | stopped at the start, Dec. 24; nothing entered
+(Dec. 24, the owner: finish the merging of what is read, and only that; no reading until they say.)
+then | Klein, Safire, Garment, Whalen | to the inauguration | |
 then | Wills, McGinniss, Nelson, Cohen, Goudsouzian, Nichter, Hendershot, Eisele | | |
 b18-white-knight-1 | `w.witcover-white-knight` | 3-115 | | merged Dec. 23 (127 added; the thread `maryland`)
 b18-white-knight-2 | same | 116-235 | | merged Dec. 23 (316 added)
 b18-white-knight-3 | same | 234-284 | | merged Dec. 24 (119 added); book whole to 285
 b18-rarick-1 | `w.rarick-california-rising` | 1-6, 113-254 | | merged Dec. 24 (144 added)
 b18-rarick-2 | same | 255-384 | | read to the end (309 adds), to merge
-b18-hosang | `w.hosang-racial-propositions` | 24-130, the 1960s | | read (104 adds), to merge
+b18-hosang | `w.hosang-racial-propositions` | 24-130, the 1960s | | merged Dec. 24 (108 added)
 then | Rarick, HoSang; *White Knight*; Agnew, *Go Quietly* (the copy in the shared folder, `18ZPx5NE6RxdqtuBryQlF9DaDTYuPpIV-`) | | |
 then | *Freedom of Communications*, pts. 2, 3 and 4 | | 17, 19, 19 |
 
