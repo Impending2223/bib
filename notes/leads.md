@@ -5861,3 +5861,20 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 ### Figures and facts to check
 
 - cal.1961-08-01.thailand: FRUS prints "Howard E. Bowen of Grinnell"; whether this is Howard R. Bowen, the college's president (XXIII, doc. 416).
+
+## FRUS documents of July 26-28, 1961 (`notes/frus-reading/1961-07-8.tsv`; frus-1961-07-8, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1961-07-8-sonnet.md)
+
+### Sources not reached or unread
+
+- FRUS 1961-63, XIV, 231-34: McCloy and Khrushchev on Berlin, Germany and Laos (To check on `cal.1961-07-26.berlin-and-vienna`).
+- McCloy-Khrushchev memorandum of conversation, July 31, 25 pages, Kennedy Library, ACDA General 7/11/61-7/31/61: not printed.
+- *Documents on Disarmament, 1961*, 267-269: the Soviet draft statement of principles.
+- *Declassified Documents*, 1984, 2753 (part of XIV, doc. 82) and 1978, 68A (Taylor's airlift memorandum): not read.
+- The U/FW memorandum attached to Vallon's (X-XII, microfiche supp., doc. 183) is not printed with it.
+- FRUS 1961-63, VII, doc. 46 (Bundy, July 28) and XXV, doc. 35 (Bowles, July 28): on the list 1961-07-9; XXIV, doc. 145 (Rostow, July 25): on the list 1961-07-7.
+
+### Figures and facts to check
+
+- FRUS 1961-63, XXIV, doc. 147 dates the Steeves report June 28; doc. 108 of I has it July 28 (`cal.1961-07.vietnam`, the paper the lead under 1961-07-7 asks about).
+- FRUS 1961-63, VII, doc. 45 says Rusk chose the first course; the telegram (microfiche supp., doc. 21) chooses the second.
+- FRUS 1961-63, XIV, doc. 82's list of persons gives Allen Dulles for John Foster Dulles.
