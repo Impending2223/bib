@@ -5730,3 +5730,16 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - cal.1967-12-20.elections-1968-nixon: the day and paper of Nixon's words on open housing (p. 124).
 - cal.1968-01.elections-1968-nixon-4: the date of David Eisenhower's letter (p. 131).
 - cal.1963-11.assassination: Marina Oswald's testimony, for the date; the calendar has nothing of it under April 1963.
+
+## Ambrose, Nixon, vol. 2, pp. 133-245 (b18-ambrose-3, merged Dec. 24, 2026; notes/book-checks/ambrose-nixon.md)
+
+- The New York Times issues, the Nixon-Davis and Eisenhower-Nixon letters, the Haldeman, Rostow and Finch interviews and the Hammond study cited in the notes of chapters 7 and 8: witness rows registered, none read. Entries cited at those notes.
+- cal.1968-02-13 and cal.1968-03-11: Ambrose's 206,000 against the series' 205,000 (p. 144).
+- cal.1961.robert-kennedy: vol. 2, 172, on the purpose of the Hughes-loan inquiry against vol. 1, 599; the dates of the IRS audit.
+- cal.1968-03-04.vietnam: the day of Clifford's "more men, more bombs, and more killing" (p. 147); where to look: Clifford, Counsel to the President.
+- Johnson's and Nixon's "I'm not going to be the first President to lose a war" (p. 231, also p. 195): the book gives no date, so it waits for a source that does; not yet read, the Public Papers and Nixon's speeches.
+- Ambrose's vote figures (p. 220) differ from the official count; a Check is set.
+- Ambrose puts the B'nai B'rith speech in Chicago (p. 188); a Check is set.
+- p. 203: "four days after" Oct. 25 for the Texas speech against note 10's New York Times of Nov. 2; a Check is set.
+- p. 209: the "fastest, loosest tongue" attack dated Oct. 23 against the series' Oct. 24; a Check is set.
+- The newspaper issues, Johnson Library memoranda, Eisenhower Library letters and interviews of notes 672-675: registered, none read.
