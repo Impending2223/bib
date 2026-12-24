@@ -2,16 +2,20 @@
 
 ## Reader sonnet
 
+## *Congressional Quarterly Weekly Report*, 1961-08-18: the readers' findings, by reader
+
+### Reader sonnet
+
 card: w.cq-weekly-report
 issue: Vol. 19, No. 33, week ending Aug. 18, 1961
 reader: cq-1961-08-18 (Sonnet reader), Dec. 24, 2026
 patch: inbox/2026-12-24-cq-1961-08-18-sonnet.yaml
 
-### Copy and offset
+#### Copy and offset
 
 41 PDF pages. Printed page = PDF page + 1422 (PDF 3 = 1425 to PDF 39 = 1461); PDF 2 is printed ii, PDF 40 is iv, PDF 1 is the cover and PDF 41 is blank. Pages read: all 41, to the last page.
 
-### How the issue was told
+#### How the issue was told
 
 - Box score (ii): congress/boxscores/1961-08-18.yaml, a parent entry and the dated steps. The airport row prints the House passage and the Senate report both as 7/1; noted in the data file.
 - News conference of Aug. 10 (1449-1452): a parent with a subentry a matter, in the order of the questions. CQ's text compared with the Papers where they differ (the number of House seats; the names of the aid officials).
@@ -24,7 +28,7 @@ patch: inbox/2026-12-24-cq-1961-08-18-sonnet.yaml
 - H.R. 5954: the lines and personnel are three parts of cal.1961-08-15.economy.
 - New rows in sources/people.yaml: see the diff of that file.
 
-## Passed over
+### Passed over
 
 The list was made from the page images, taking every dated matter before the span.
 
@@ -42,7 +46,7 @@ The list was made from the page images, taking every dated matter before the spa
 
 The previous registrations on 1459 that cite 1961 Weekly Report pages are matters of those issues, cited in them.
 
-## Leads
+### Leads
 
 - iv corrects the Aug. 11 issue, p. 1413: Hampton is 38 and a Republican, not 40 and a Democrat. No calendar entry for the confirmation was found; the reader of Aug. 11 should use the corrected figures.
 - For the merger: the patch puts cal.1961-08-10.european-community, cal.1961-08-10.berlin-and-vienna-4 and cal.1961-08-10.amendments under cal.1961-08-10.press-and-broadcasting. berlin-and-vienna-4 also tells Rusk's press conference, and amendments rests on a White House statement issued apart; the merger may take either edit out.

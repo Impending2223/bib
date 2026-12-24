@@ -448,7 +448,12 @@ entries:
     thread: defense
     also: [berlin-and-vienna, draft]
     c: 'The Air Force alerts 71 units for "possible" callup: 64 Air National Guard and 7 Air Reserve, fighters, transports and reconnaissance planes, about 28,000 men and 750 aircraft.'
-    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1333–1334.'
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1333–1334. [[w.cq-weekly-report]], Aug. 18, 1961, 1430. Check: CQ of Aug. 18 gives about 70 units and about 30,000 men ([[w.cq-weekly-report]], Aug. 18, 1961, 1430).'
+    src:
+      c: 34be28b5
+      rows:
+        - 'w.cq-weekly-report Aug. 4, 1961, 1333–1334: all'
+        - 'w.cq-weekly-report Aug. 18, 1961, 1430: date'
   - id: cal.1961-08-01.defense-4
     when: Aug. 1
     date: '1961-08-01'
@@ -811,20 +816,30 @@ entries:
     c: 'David E. Bell, Budget Director, in executive session (released Aug. 9): Kennedy uses the NSC as an advisory body on major issues, assigns analysis to a Cabinet officer or top deputy instead of interdepartmental committees, has abolished the Operations Coordinating Board and Planning Board for departments and ad hoc task forces, and wants State to lead national security policy; State is reforming its management and staffing to do what it "has not had for years."'
     n: '[[w.cq-weekly-report]], Aug. 11, 1961, 1393. See [[cal.1961-08-01.defense-8]] (the testimony as CQ reported it Aug. 4). Names: Bell, Kennedy.'
     tags: [name:bell-david-e, name:kennedy-john-f]
+  - id: cal.1961-08-01.lobbying
+    when: Aug. 1
+    date: '1961-08-01'
+    place: washington
+    thread: lobbying
+    also: [congress]
+    c: International Trade and Finance of Miami registers for S. 1983 and Smathers's amendment, $1,000 a year expenses; Mima R. Pollett registers on public lands, for a private bill, H.R. 8134.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1459. Names: Pollett, Smathers.'
+    tags: [name:mima-r-pollett, name:smathers-george-a]
   - id: cal.1961-08-02.right-and-the-military
     when: Aug. 2
     date: '1961-08-02'
     place: washington
     thread: right-and-the-military
-    c: Fulbright's memorandum to McNamara on military officers propagandizing for the radical right, written in June, is placed in the record.{1} Thurmond demands an inquiry.{2}
-    n: '[107 Cong. Rec.](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt11/pdf/GPO-CRECB-1961-pt11-3-2.pdf) (1961). *Military Cold War Education and Speech Review Policies* (K–J Cong. II.J.3), which came of it. [[w.woods-j-william-fulbright-vietnam]], 43; [[w.woods-fulbright]], 285 (the memorandum placed in the record). To check: [[w.crespino-strom-thurmonds-america]]. Names: Fulbright, Thurmond, McNamara. Check: the page.'
+    c: 'Fulbright''s memorandum to McNamara on military officers propagandizing for the radical right, written in June, is placed in the record.{1} Thurmond demands an inquiry.{2} The memorandum asks that the 1958 National Security Council directive using military personnel to rouse the public to the cold war be revoked: military-sponsored "cold war seminars," largely dominated by "radical right wing" speakers, equate social legislation with communism. Fulbright: it rests on "the principle of military subordination to civilian control"; officers are not elected to make policy. Thurmond and Goldwater had earlier put it in the Record as an "insidious attack upon our military leaders"; Thurmond: "a clandestine assault on the fundamental foundations of our Republic."{3}'
+    n: '[107 Cong. Rec.](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt11/pdf/GPO-CRECB-1961-pt11-3-2.pdf) (1961). *Military Cold War Education and Speech Review Policies* (K–J Cong. II.J.3), which came of it. [[w.woods-j-william-fulbright-vietnam]], 43; [[w.woods-fulbright]], 285 (the memorandum placed in the record); [[w.cq-weekly-report]], Aug. 18, 1961, 1432–1433. To check: [[w.crespino-strom-thurmonds-america]]. Names: Fulbright, Thurmond, McNamara. Check: the page.'
     src:
-      c: bc30b362
+      c: 8f174e19
       rows:
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt11/pdf/GPO-CRECB-1961-pt11-3-2.pdf: 1, 2'
         - 'w.woods-j-william-fulbright-vietnam 43: 1, 2'
         - 'w.woods-fulbright 285: 1'
         - 'via x.1961-08-02.memorandum-submitted-to-dod: 1'
+        - 'w.cq-weekly-report Aug. 18, 1961, 1432–1433: 3'
     tags: [name:fulbright-j-william, name:mcnamara-robert-s, name:thurmond-strom]
     time_range:
       - 1961-08-02T13:00Z
@@ -1251,8 +1266,16 @@ entries:
     place: washington
     thread: school-aid
     also: [congress, health]
-    c: Dirksen offers, with Bridges, Kuchel and Jack Miller, three more years of the impacted-area aid laws (PL 815, 874), lapsed June 30, to the Labor–HEW bill. Mansfield's motion to table his germaneness question carries 57–37 (D 55–6, R 2–31); his motion to table Dirksen's recommittal carries 51–40 (D 49–8, R 2–32). Lausche says the area aid is being used to force a general school bill.
-    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1341, 1375. Names: Bridges, Dirksen, Kuchel, Lausche, Mansfield, Jack Miller.'
+    c: Dirksen offers, with Bridges, Kuchel and Jack Miller, three more years of the impacted-area aid laws (PL 815, 874), lapsed June 30, to the Labor–HEW bill.{2} Mansfield's motion to table his germaneness question carries 57–37 (D 55–6, R 2–31); his motion to table Dirksen's recommittal carries 51–40 (D 49–8, R 2–32). Lausche says the area aid is being used to force a general school bill.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1341, 1375. [[w.cq-weekly-report]], Aug. 18, 1961, 1456. Names: Bridges, Dirksen, Kuchel, Lausche, Mansfield, Jack Miller.'
+    src:
+      c: 07ccf94c
+      rows:
+        - 'w.cq-weekly-report Aug. 4, 1961, 1341, 1375: 2, 3'
+        - 'w.cq-weekly-report Aug. 18, 1961, 1456: 2'
     tags: [name:dirksen-everett, name:bridges-henry-s, name:kuchel-thomas-h, name:miller-jack-r, name:mansfield-mike, name:lausche-frank-j]
   - id: cal.1961-08-02.transition-and-staff
     when: Aug. 2
@@ -1269,7 +1292,12 @@ entries:
     thread: conservation
     also: [congress]
     c: 'Both houses adopt by voice the conference report on S. 857 (H. Rept. 831) and send it to the President: about 26,670 acres of Cape Cod (the Senate had 30,370, the House 25,830) as the first national park in the continental United States since the Everglades in 1947; $16 million to buy land, no Federal contracts obligating later payments.'
-    n: '[[w.cq-weekly-report]], Aug. 11, 1961, 1388.'
+    n: '[[w.cq-weekly-report]], Aug. 11, 1961, 1388. [[w.cq-weekly-report]], Aug. 18, 1961, 1445.'
+    src:
+      c: 7d1a7b44
+      rows:
+        - 'w.cq-weekly-report Aug. 11, 1961, 1388: all'
+        - 'w.cq-weekly-report Aug. 18, 1961, 1445: date'
   - id: cal.1961-08-02.medicare-3
     when: Aug. 2
     date: '1961-08-02'
@@ -1880,7 +1908,12 @@ entries:
     thread: congress
     also: [program]
     c: 'Congress clears H.R. 7208, $135,432,065 for Congress, the Capitol, Botanic Garden, Library of Congress and Printing Office in fiscal 1962, the Senate''s July 20 figure: a Senate amendment to pay Senators'' travel home on committee business, a year retroactive, is struck (the House refused it a second time); $400,000 for a Library pilot program buying foreign books with surplus currencies; a Senator may raise one staff salary from $10,988 to $13,537 within the allowance.'
-    n: '[[w.cq-weekly-report]], Aug. 11, 1961, 1384.'
+    n: '[[w.cq-weekly-report]], Aug. 11, 1961, 1384. [[w.cq-weekly-report]], Aug. 18, 1961, 1445.'
+    src:
+      c: d1ffd300
+      rows:
+        - 'w.cq-weekly-report Aug. 11, 1961, 1384: all'
+        - 'w.cq-weekly-report Aug. 18, 1961, 1445: date'
   - id: cal.1961-08-03.farm
     when: Aug. 3
     date: '1961-08-03'
@@ -1888,7 +1921,12 @@ entries:
     thread: farm
     also: [congress]
     c: 'Congress agrees the conference report on S. 1643 (H. Rept. 839), the Senate by voice, the House 224–170 (Democrats 175–58, Republicans 49–112): conferees struck Reuss''s (D, Wis.) House amendment barring subsidized drainage of farm wetlands harmful to wildlife, the chief fight.'
-    n: '[[w.cq-weekly-report]], Aug. 11, 1961, 1386, 1420. Names: Reuss.'
+    n: '[[w.cq-weekly-report]], Aug. 11, 1961, 1386, 1420. [[w.cq-weekly-report]], Aug. 18, 1961, 1445. Names: Reuss.'
+    src:
+      c: 9b250a91
+      rows:
+        - 'w.cq-weekly-report Aug. 11, 1961, 1386, 1420: all'
+        - 'w.cq-weekly-report Aug. 18, 1961, 1445: date'
     tags: [name:reuss-henry-s]
   - id: cal.1961-08-03.press-and-broadcasting
     when: Aug. 3
@@ -2040,7 +2078,12 @@ entries:
     thread: farm
     also: [congress]
     c: The Senate agrees to the House version of S. 2197, on feed for disaster-stricken herds (H. Rept. 753), sending it to the President.
-    n: '[[w.cq-weekly-report]], Aug. 11, 1961, 1387.'
+    n: '[[w.cq-weekly-report]], Aug. 11, 1961, 1387. [[w.cq-weekly-report]], Aug. 18, 1961, 1445.'
+    src:
+      c: 05768dad
+      rows:
+        - 'w.cq-weekly-report Aug. 11, 1961, 1387: all'
+        - 'w.cq-weekly-report Aug. 18, 1961, 1445: date'
   - id: cal.1961-08-03.american-indians
     when: Aug. 3
     date: '1961-08-03'
@@ -2155,6 +2198,15 @@ entries:
     c: 'Bills introduced: Dorn (D, S.C.), H.R. 8492, aid to dependent children where parents must do work relief.'
     n: '[[w.cq-weekly-report]], Aug. 11, 1961, 1415. Names: Dorn.'
     tags: [name:dorn-william-j]
+  - id: cal.1961-08-03.lobbying
+    when: Aug. 3
+    date: '1961-08-03'
+    place: washington
+    thread: lobbying
+    also: [congress]
+    c: 'Lobby registrations filed: Maurice Rosenblatt for Central Scientific, on education ($5,500 a year); Harold Leventhal for eight film companies, for Philippine war damage claims (up to 10 percent of recovery); Cleary, Gottlieb, Steen and Hamilton, and John H. Sharon of the firm, for du Pont, on H.R. 8190, taxing antitrust stock distributions; Charles C. Keeble for Humble Oil.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1458. Names: Rosenblatt, Leventhal, Sharon, Keeble.'
+    tags: [name:maurice-rosenblatt, name:harold-leventhal, name:john-h-sharon, name:charles-c-keeble, ok:name-untagged]
   - id: cal.1961-08-04.welfare
     when: Aug. 4
     date: '1961-08-04'
@@ -2701,8 +2753,13 @@ entries:
     place: washington
     thread: foreign-aid
     also: [congress]
-    c: H.R. 8400, the foreign aid bill, is reported in the House.
-    n: '[[w.cq-weekly-report]], Aug. 11, 1961, ii.'
+    c: H.R. 8400, the foreign aid bill, is reported in the House.{1} The Foreign Affairs Committee's report is H. Rept. 851.{2}
+    n: '[[w.cq-weekly-report]], Aug. 11, 1961, ii. [[w.cq-weekly-report]], Aug. 18, 1961, ii, 1426.'
+    src:
+      c: 9682f38a
+      rows:
+        - 'w.cq-weekly-report Aug. 11, 1961, ii: 1'
+        - 'w.cq-weekly-report Aug. 18, 1961, ii, 1426: 2'
   - id: cal.1961-08-04.defense-7
     when: Aug. 4
     date: '1961-08-04'
@@ -2733,8 +2790,13 @@ entries:
     place: washington
     thread: defense
     also: [school-aid, congress]
-    c: 'Senators debating the Defense bill, Aug. 4: Mundt, whose motion on impacted-area school aid fails, asks whether to pass it this year or "gamble with the political power operations" in the House Rules Committee; Clark (D, Pa.) owns he means to hold it as "a hostage," to the extent of his ability, to force S. 1021 through: its backers favor federal aid "for some, but not for others"; Young (D, Ohio): $207 million for civil defense would "be utterly wasted."'
-    n: '[[w.cq-weekly-report]], Aug. 11, 1961, 1380. Names: Mundt, Clark, Young.'
+    c: 'Senators debating the Defense bill, Aug. 4: Mundt, whose motion on impacted-area school aid fails, asks whether to pass it this year or "gamble with the political power operations" in the House Rules Committee; Clark (D, Pa.) owns he means to hold it as "a hostage," to the extent of his ability, to force S. 1021 through: its backers favor federal aid "for some, but not for others"; Young (D, Ohio): $207 million for civil defense would "be utterly wasted."{1} By CQ, Mundt''s motion was to add a three-year extension of the impacted-area aid to an appropriation bill.{2}'
+    n: '[[w.cq-weekly-report]], Aug. 11, 1961, 1380. [[w.cq-weekly-report]], Aug. 18, 1961, 1456. Names: Mundt, Clark, Young.'
+    src:
+      c: 4cafe73e
+      rows:
+        - 'w.cq-weekly-report Aug. 11, 1961, 1380: 1'
+        - 'w.cq-weekly-report Aug. 18, 1961, 1456: 2'
     tags: [name:mundt-karl-e, name:clark-joseph-s, name:young-stephen-m]
   - id: cal.1961-08-04.amendments
     when: Aug. 4
@@ -2795,6 +2857,42 @@ entries:
     c: 'Bills introduced: Thurmond (D, S.C.), S. Res. 191, Armed Services to study using military personnel to rouse the public to the cold war.'
     n: '[[w.cq-weekly-report]], Aug. 11, 1961, 1417. Names: Thurmond.'
     tags: [name:thurmond-strom]
+  - id: cal.1961-08-04.electoral-college
+    when: Aug. 4
+    date: '1961-08-04'
+    place: washington
+    thread: electoral-college
+    also: [congress]
+    c: Walter Tobriner, president of the District of Columbia commissioners, urges the Senate District Committee to pass the administration's bill for District presidential voting, S. 1883, Bible's.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1427. Names: Tobriner, Bible.'
+    tags: [name:tobriner-walter-n, name:bible-alan-h]
+  - id: cal.1961-08-04.foreign-aid-11
+    when: Aug. 4
+    date: '1961-08-04'
+    place: washington
+    thread: foreign-aid
+    also: [congress]
+    c: 'Fulbright in the Senate: the aid program may fail but by every reasonable calculation will not; a continuing program wisely run is the best investment toward a community of free and prosperous nations. The wave of the future is not Communist domination but social reform and revolution toward national independence, social justice and a better life for the two-thirds of mankind in bitter deprivation.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1438–1439. Names: Fulbright.'
+    tags: [name:fulbright-j-william]
+  - id: cal.1961-08-04.alabama
+    when: Aug. 4
+    date: '1961-08-04'
+    place: alabama
+    thread: alabama
+    also: [elections-1962, states-and-cities]
+    c: The Alabama Senate passes a congressional redistricting bill reducing the State from nine districts to eight by cutting Jefferson County (Birmingham) into four parts, each joined to a rural district.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1440.'
+    tags: [state:al]
+  - id: cal.1961-08-04.lobbying-3
+    when: Aug. 4
+    date: '1961-08-04'
+    place: washington
+    thread: lobbying
+    also: [congress]
+    c: Walter R. Mayne of a St. Louis law firm registers for National Rejectors, on S. 2242 and H.R. 8038 (18 U.S.C. 491), $1,000 a year.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1459. Names: Mayne.'
+    tags: [name:walter-r-mayne]
   - id: cal.1961-08-05.latin-america
     when: Aug. 5–7
     date: '1961-08-05'
@@ -3177,8 +3275,14 @@ entries:
     when: Aug. 6
     date: '1961-08-06'
     thread: soviet-union-space
-    c: Titov orbits for a day.
-    n: 'News Conference, [1961 Pub. Papers 553](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=611) (Aug. 10, 1961). [[w.yang-shangkun-riji]], II, 57 (Aug. 8, 1961; as *Renmin ribao* reports it that day: Titov in Vostok 2, 17 orbits, over 52 hours, 700,000 km, down as planned on the 7th, Moscow time). See [[cal.1961-04-12.space]]. Names: Titov.'
+    c: Titov orbits for a day.{1} By CQ, a flight of 25 hours and 17 orbits; Titov returns on Aug. 7.{2}
+    n: 'News Conference, [1961 Pub. Papers 553](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=611) (Aug. 10, 1961). [[w.yang-shangkun-riji]], II, 57 (Aug. 8, 1961; as *Renmin ribao* reports it that day: Titov in Vostok 2, 17 orbits, over 52 hours, 700,000 km, down as planned on the 7th, Moscow time); [[w.cq-weekly-report]], Aug. 18, 1961, 1429. See [[cal.1961-04-12.space]]. Names: Titov.'
+    src:
+      c: f63661b9
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=611: 1'
+        - 'w.yang-shangkun-riji II, 57: ?'
+        - 'w.cq-weekly-report Aug. 18, 1961, 1429: 2'
     tags: [name:titov-gherman]
     short: Titov
   - id: cal.1961-08-06.china-leadership
@@ -3495,12 +3599,20 @@ entries:
     c: 'Passman on Meet the Press: in six years his committee and Congress cut the President''s requests $4,526,000,000; each year "they cried we wrecked the program" and finished with large unspent funds returned. "In principle I am very much against foreign aid."'
     n: '[[w.cq-weekly-report]], Aug. 11, 1961, 1382. Names: Passman.'
     tags: [name:passman-otto-e]
+  - id: cal.1961-08-06.goldwater
+    when: Aug. 6
+    date: '1961-08-06'
+    thread: goldwater
+    also: [foreign-aid]
+    c: 'Goldwater on ABC: the United States and its allies should probe the weaknesses of the Soviet Union and the satellites with stepped-up propaganda; foreign aid should bring friendship, neutrals to be treated as neutrals and enemies as enemies.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1437. Names: Goldwater.'
+    tags: [name:goldwater-barry-m, ok:fields-place]
   - id: cal.1961-08-07.conservation
     when: Aug. 7
     date: '1961-08-07'
     thread: conservation
     c: 'Cape Cod National Seashore Act signed, [75 Stat. 284](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg284.pdf): the outer beach of Cape Cod, Mass., in six towns, to be bought for a national seashore;{1} no condemnation of a home where the town''s zoning bylaw meets the Secretary''s standards.{2} Kennedy had cosponsored a like bill in the Senate.{3} The House passed it July 10, [278–82](https://voteview.com/rollcall/RH0870055).{4} Pub. L. 87-126. Kennedy calls it the first national park in the continental United States since the Everglades.{5}'
-    n: 'Statute (K–J Cong. II.J.2). Remarks Upon Signing Bill Authorizing the Cape Cod National Seashore Park, [1961 Pub. Papers 551](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=609) (Aug. 7, 1961). S. 857, 87th Cong. [[w.cq-weekly-report]], Aug. 11, 1961, 1388, 1410. To check: [[w.smith-john-kennedy-stewart-udall]]. [[w.bernstein-guns-or-butter]], 266 ("this is a matter of great interest to me"); [[w.cq-weekly-report]], Aug. 11, 1961, 1388, 1410. See [[cal.1961-02-23.conservation]].'
+    n: 'Statute (K–J Cong. II.J.2). Remarks Upon Signing Bill Authorizing the Cape Cod National Seashore Park, [1961 Pub. Papers 551](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=609) (Aug. 7, 1961). S. 857, 87th Cong. [[w.cq-weekly-report]], Aug. 11, 1961, 1388, 1410. [[w.cq-weekly-report]], Aug. 18, 1961, 1445. To check: [[w.smith-john-kennedy-stewart-udall]]. [[w.bernstein-guns-or-butter]], 266 ("this is a matter of great interest to me"); [[w.cq-weekly-report]], Aug. 11, 1961, 1388, 1410. See [[cal.1961-02-23.conservation]].'
     src:
       c: ced2b04f
       rows:
@@ -3509,6 +3621,7 @@ entries:
         - 'https://voteview.com/rollcall/RH0870055: 4'
         - 'w.bernstein-guns-or-butter 266: 1, 3'
         - 'w.cq-weekly-report Aug. 11, 1961, 1388, 1410: 1, 5'
+        - 'w.cq-weekly-report Aug. 18, 1961, 1445: 1'
     tags: [name:kennedy-john-f, a:place:cape-cod]
     time_range:
       - 1961-08-07T13:00Z
@@ -3536,15 +3649,16 @@ entries:
     date: '1961-08-07'
     thread: berlin-and-vienna
     also: [east-germany]
-    c: 'Khrushchev on Soviet television: the peace treaty with the GDR; the access agreements of the occupation "will become null and void."{1} But "Barring access to West Berlin or a blockade of West Berlin are entirely out of the question."{2} The White House: "Nothing new."{3} The Soviet Union, he says, cannot look on while aggressive Western circles, helped by Adenauer, mobilize West Germany for a third world war; only a peace treaty, concluded by all the states that fought Germany and by the GDR and the Federal Republic as its successors, can stop it and normalize West Berlin.{4} A separate treaty with East Germany, he argues, has a precedent in the American treaty with Japan.{5}'
-    n: '[[w.reeves-president-kennedy]], 205–6; [[w.aapd-1961]], no. 256, 1089 n.1. [[w.aapd-1961]], no. 258, 1099 n.24. To check: [[w.slusser-berlin-crisis-of-1961]], 107–14 (cited by [[w.reeves-president-kennedy]], 205); [*New York Times*, Aug. 8, 1961](https://timesmachine.nytimes.com/timesmachine/1961/08/08/issue.html) (cited by [[w.reeves-president-kennedy]], 206). Names: Khrushchev.'
+    c: 'Khrushchev on Soviet television: the peace treaty with the GDR; the access agreements of the occupation "will become null and void."{1} But "Barring access to West Berlin or a blockade of West Berlin are entirely out of the question."{2} The White House: "Nothing new."{3} The Soviet Union, he says, cannot look on while aggressive Western circles, helped by Adenauer, mobilize West Germany for a third world war; only a peace treaty, concluded by all the states that fought Germany and by the GDR and the Federal Republic as its successors, can stop it and normalize West Berlin.{4} A separate treaty with East Germany, he argues, has a precedent in the American treaty with Japan.{5} He says Kennedy had "allowed himself to resort to threats" on July 25, asks a conference to "rely on reason and not on the force of thermonuclear weapons," and warns that reserves may be mobilized and more troops sent to the western frontiers.{6}'
+    n: '[[w.reeves-president-kennedy]], 205–6; [[w.aapd-1961]], no. 256, 1089 n.1. [[w.aapd-1961]], no. 258, 1099 n.24. [[w.cq-weekly-report]], Aug. 18, 1961, 1429. To check: [[w.slusser-berlin-crisis-of-1961]], 107–14 (cited by [[w.reeves-president-kennedy]], 205); [*New York Times*, Aug. 8, 1961](https://timesmachine.nytimes.com/timesmachine/1961/08/08/issue.html) (cited by [[w.reeves-president-kennedy]], 206). Names: Khrushchev.'
     src:
-      c: c69131cd
+      c: e3c72d0f
       rows:
         - 'w.reeves-president-kennedy 205–6: 1, 2, 3'
         - 'via w.reeves-president-kennedy 206 n.if-mr-khrushchev: 2'
         - 'w.aapd-1961 no. 256, 1089 n.1: 4'
         - 'w.aapd-1961 no. 258, 1099 n.24: 5'
+        - 'w.cq-weekly-report Aug. 18, 1961, 1429: 6'
     tags: [name:khrushchev-nikita-s, a:place:west-berlin]
   - id: cal.1961-08-07.berlin-and-vienna-2
     when: Aug. 7
@@ -3910,7 +4024,12 @@ entries:
     thread: farm
     also: [program, congress]
     c: Kennedy signs S. 2197 (Pub. L. 87-127), letting the Commodity Credit Corporation sell feed at 75 percent of support or more to farmers hit by drought or other disaster to keep foundation herds, expected to help the drought-plagued Northern Plains; the Senate cleared it Aug. 3 (H. Rept. 753).
-    n: '[[w.cq-weekly-report]], Aug. 11, 1961, 1387. Names: Kennedy.'
+    n: '[[w.cq-weekly-report]], Aug. 11, 1961, 1387. [[w.cq-weekly-report]], Aug. 18, 1961, 1445. Names: Kennedy.'
+    src:
+      c: 23d440e5
+      rows:
+        - 'w.cq-weekly-report Aug. 11, 1961, 1387: all'
+        - 'w.cq-weekly-report Aug. 18, 1961, 1445: date'
     tags: [name:kennedy-john-f]
   - id: cal.1961-08-07.transition-and-staff-nsc
     when: Aug. 7
@@ -3939,6 +4058,187 @@ entries:
     c: 'Rep. James Roosevelt (D, Calif.) puts in the Record Lawrence O''Brien''s letter: extension of the Civil Rights Commission is high on the President''s priority list for this session.'
     n: '[[w.cq-weekly-report]], Aug. 11, 1961, 1399. Names: Roosevelt, O''Brien.'
     tags: [name:roosevelt-james, name:obrien-lawrence-f]
+  - id: cal.1961-08-07.defense-4
+    when: Aug. 7
+    date: '1961-08-07'
+    place: washington
+    thread: defense
+    also: [congress]
+    follows:
+      - cal.1961-07-12.defense-4
+    c: 'House passes H.R. 7913 by voice: more appointments to keep West Point and the Air Force Academy at full strength, and at least five years'' active duty for graduates of any service academy, Laird''s substitute for Gross''s seven. Gross: educate them for a military career and "hold them to it"; Gerald Ford: three years cannot be justified, and the House must act since the committee will not; Arends: seven years would discourage applicants.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1428. Names: Laird, Gross, Ford, Arends.'
+    tags: [name:laird-melvin-r, name:gross-h-r, name:ford-gerald-r, name:arends-leslie-c]
+  - id: cal.1961-08-07.space
+    when: Aug. 7
+    date: '1961-08-07'
+    place: washington
+    thread: space
+    also: [congress]
+    follows:
+      - cal.1961-07-20.space-3
+    c: 'House passes H.R. 8095 by voice: the Civilian-Military Liaison Committee abolished in favor of the Aeronautics and Astronautics Coordinating Board, at Defense''s and NASA''s request (Overton Brooks); NASA may indemnify research contractors beyond their insurance on "unusually hazardous" work such as rocket propellants.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1428. Names: Brooks.'
+    tags: [name:brooks-overton]
+  - id: cal.1961-08-07.court
+    when: Aug. 7
+    date: '1961-08-07'
+    place: st-louis
+    thread: court
+    also: [right-and-the-military]
+    c: 'Opening the American Bar Association''s convention at St. Louis, President Seymour condemns the John Birch Society''s "vilification" of Chief Justice Warren: it breeds disrespect for the courts, and such attacks should be left to the "Communists who hate our institutions."'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1431. Names: Seymour, Warren.'
+    tags: [name:whitney-seymour, name:warren-earl]
+  - id: cal.1961-08-07.right-and-the-military
+    when: By Aug. 7
+    date: '1961-08-07'
+    thread: right-and-the-military
+    c: Robert Welch, head of the John Birch Society, has announced an essay contest for college students on the reasons why Chief Justice Warren should be impeached.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1431. Names: Welch, Warren. Check: the day.'
+    tags: [name:welch-robert, name:warren-earl, ok:fields-place]
+  - id: cal.1961-08-07.court-2
+    when: Aug. 7–11
+    date: '1961-08-07'
+    place: st-louis
+    thread: court
+    also: [civil-rights-organizations]
+    c: 'The American Bar Association ends its 84th convention at St. Louis: John C. Satterfield of Yazoo City succeeds Seymour as president, Sylvester C. Smith Jr. the president-elect; its Bill of Rights committee urges Southern States to give up segregation, its judiciary committee commends Kennedy''s judicial nominations; Landis, Day, Harlan Cleveland, Cox and Justice Clark have addressed it.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1431. Names: Satterfield, Seymour, Smith, Landis, Day, Cleveland, Cox, Clark, Kennedy.'
+    tags: [name:john-c-satterfield, name:whitney-seymour, name:sylvester-c-smith-jr, name:landis-james-m, name:day-j-edward, name:cleveland-j-harlan, name:cox-archibald, name:clark-tom-c, name:kennedy-john-f]
+  - id: cal.1961-08-07.farm-3
+    when: Aug. 7
+    date: '1961-08-07'
+    place: washington
+    thread: farm
+    also: [congress]
+    c: 'Farm bills introduced: Lester Johnson, H.R. 8520, limiting federal help for draining certain wetlands; to Agriculture. Zablocki, H.R. 8521, like H.R. 8520. Kastenmeier, H.R. 8522, like H.R. 8520. Sikes, H.R. 8523, like H.R. 8520. McIntire, H.R. 8535, aid to States for forestry research; to Agriculture. Poage, H.R. 8537, amending and extending the Sugar Act of 1948; to Agriculture.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Lester Johnson, Zablocki, Kastenmeier, Sikes, McIntire, Poage.'
+    tags: [name:johnson-lester-r, name:zablocki-clement-j, name:kastenmeier-robert-w, name:sikes-robert-l, name:mcintire-clifford-g, name:poage-william-r]
+  - id: cal.1961-08-07.transportation-2
+    when: Aug. 7
+    date: '1961-08-07'
+    place: washington
+    thread: transportation
+    also: [congress]
+    c: 'Commerce bills introduced: Fascell, H.R. 8528, banning damage to interstate and foreign freight; to Interstate and Foreign Commerce.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Fascell.'
+    tags: [name:fascell-dante-b]
+  - id: cal.1961-08-07.congress-3
+    when: Aug. 7
+    date: '1961-08-07'
+    place: washington
+    thread: congress
+    c: 'Measures introduced on Congress: Shelley, H.J. Res. 518, mileage for House members'' and some employees'' trips to their districts; to House Administration. Howard Smith, H. Res. 407, amending clause 3 of House Rule XIII; to Rules.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Shelley, Howard Smith.'
+    tags: [name:shelley-john-f, name:smith-howard-w]
+  - id: cal.1961-08-07.amendments
+    when: Aug. 7
+    date: '1961-08-07'
+    place: washington
+    thread: amendments
+    also: [congress]
+    c: 'Constitutional measures introduced: Frelinghuysen, H.R. 8544, a commission on presidential inability; to Judiciary. Harris, H.J. Res. 516, like H.J. Res. 4.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Frelinghuysen, Harris.'
+    tags: [name:frelinghuysen-peter-h-jr, name:harris-oren]
+  - id: cal.1961-08-07.states-and-cities
+    when: Aug. 7
+    date: '1961-08-07'
+    place: washington
+    thread: states-and-cities
+    also: [congress]
+    c: 'District of Columbia and Indian bills introduced: Bennett, S. 2384, amending the act that set aside Utah lands for the Navajo reservation; to Interior and Insular Affairs. Morris, H.R. 8545, letting the Navajo Tribe make certain contracts with the Interior Secretary''s approval; to Interior and Insular Affairs.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Bennett, Morris.'
+    tags: [name:bennett-wallace-f, name:morris-thomas-g]
+  - id: cal.1961-08-07.defense-3
+    when: Aug. 7
+    date: '1961-08-07'
+    place: washington
+    thread: defense
+    also: [congress]
+    c: 'Defense bills introduced: Fascell, H.R. 8524, travel allowances for Guard and Reserve duty; to Armed Services. Fascell, H.R. 8525, advance pay when military families are evacuated from overseas; to Armed Services. Fascell, H.R. 8526, filling West Point and the Air Force Academy to strength; to Armed Services. Schwengel, H.R. 8539, Iowa jurisdiction over the Iowa Ordnance Plant reservation; to Armed Services.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Fascell, Schwengel.'
+    tags: [name:fascell-dante-b, name:schwengel-frederick-d]
+  - id: cal.1961-08-07.economy
+    when: Aug. 7
+    date: '1961-08-07'
+    place: washington
+    thread: economy
+    also: [congress]
+    c: 'Economic regulation bills introduced: Thompson of Louisiana, H.R. 8541, like H.R. 8463. Bates, H.R. 8542, like H.R. 184.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Thompson, Bates.'
+    tags: [name:thompson-theo-a, name:bates-william-h]
+  - id: cal.1961-08-07.foreign-aid
+    when: Aug. 7
+    date: '1961-08-07'
+    place: washington
+    thread: foreign-aid
+    also: [congress]
+    c: 'Bills introduced on foreign affairs: Engle, with Kuchel, S. 2383, American part in the 1966 Southern California International Exposition at Long Beach; to Foreign Relations. Corman, H.R. 8518, American part in the 1966 Long Beach exposition; to Foreign Affairs. Hosmer, H.R. 8533, like H.R. 8518. Bell, H.R. 8543, like H.R. 8518. Fascell, H.R. 8546, like H.R. 8465. Pelly, H.R. 8547, banning exports to Communist countries; to Interstate and Foreign Commerce.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Engle, Kuchel, Corman, Hosmer, Bell, Fascell, Pelly.'
+    tags: [name:engle-clair, name:kuchel-thomas-h, name:corman-james-c, name:hosmer-craig, name:bell-alphonzo, name:fascell-dante-b, name:pelly-thomas-m]
+  - id: cal.1961-08-07.economy-2
+    when: Aug. 7
+    date: '1961-08-07'
+    place: washington
+    thread: economy
+    also: [congress]
+    c: 'Government operations bills introduced: Lindsay, H.R. 8534, like H.R. 8310. Rutherford, H.R. 8538, the choosing of national cemetery superintendents; to Interior and Insular Affairs. Schwengel, H.R. 8540, legislative jurisdiction over federal land in the States; to Government Operations.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Lindsay, Rutherford, Schwengel.'
+    tags: [name:lindsay-john-v, name:rutherford-j-t, name:schwengel-frederick-d]
+  - id: cal.1961-08-07.cities-and-housing
+    when: Aug. 7
+    date: '1961-08-07'
+    place: washington
+    thread: cities-and-housing
+    also: [congress]
+    c: 'A housing bill introduced: Fascell, H.R. 8527, amending the Federal Home Loan Bank Act and title IV of the National Housing Act; to Banking and Currency.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Fascell.'
+    tags: [name:fascell-dante-b]
+  - id: cal.1961-08-07.court-3
+    when: Aug. 7
+    date: '1961-08-07'
+    place: washington
+    thread: court
+    also: [congress]
+    c: 'Judiciary bills introduced: Dowdy, H.R. 8519, making some offenses aboard aircraft piracy; to Judiciary. Fascell, H.R. 8529, like H.R. 8331.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Dowdy, Fascell.'
+    tags: [name:dowdy-john-v, name:fascell-dante-b]
+  - id: cal.1961-08-07.space-2
+    when: Aug. 7
+    date: '1961-08-07'
+    place: washington
+    thread: space
+    also: [congress]
+    c: 'Science and space bills introduced: Fascell, H.R. 8530, amending the National Aeronautics and Space Act; to Science and Astronautics.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Fascell.'
+    tags: [name:fascell-dante-b]
+  - id: cal.1961-08-07.economy-3
+    when: Aug. 7
+    date: '1961-08-07'
+    place: washington
+    thread: economy
+    also: [congress]
+    c: 'Tax and tariff bills introduced: Fascell, H.R. 8531, like H.R. 8034 (a tariff bill).'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Fascell.'
+    tags: [name:fascell-dante-b]
+  - id: cal.1961-08-07.veterans
+    when: Aug. 7
+    date: '1961-08-07'
+    place: washington
+    thread: veterans
+    also: [congress]
+    c: 'Veterans bills introduced: Cohelan, by request, H.R. 8517, emergency officers'' retirement for those who missed the May 25, 1929 deadline; to Veterans'' Affairs. Goodling, H.R. 8532, the special pension of Medal of Honor holders; to Veterans'' Affairs. Pirnie, H.R. 8536, recognizing the Italian American War Veterans for claims; to Veterans'' Affairs.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Cohelan, Goodling, Pirnie.'
+    tags: [name:cohelan-jeffery, name:goodling-george-a, name:pirnie-alexander]
+  - id: cal.1961-08-07.antisubversion
+    when: Aug. 7
+    date: '1961-08-07'
+    place: washington
+    thread: antisubversion
+    also: [congress]
+    c: 'Measures introduced on Communism and Cuba: Hosmer, H.J. Res. 517, declaring a state of conflict between the international Communist conspiracy and the United States; to Foreign Affairs.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Hosmer.'
+    tags: [name:hosmer-craig]
   - id: cal.1961-08-08.state-and-city-finance-tx
     when: Aug. 8
     date: '1961-08-08'
@@ -4135,17 +4435,20 @@ entries:
     place: paris
     thread: berlin-and-vienna
     also: [europe-and-the-alliance]
-    c: 'The N.A.T.O. Council meets in Paris.{2} Rusk reports on the American military measures to resist pressure on Germany: the five U.S. divisions in Germany to be brought up to strength, and six army and two marine divisions to be airlifted to Europe if necessary. His pressure for like measures brings only a slight British reinforcement of the British Army of the Rhine and the movement of one Dutch brigade into Germany to join the N.A.T.O. strategic reserve. The Berlin question is not much discussed, the Soviet note of Aug. 3 included; the American delegation has one Pentagon official, the British the C.I.G.S., Sir Francis Festing, Major-General Craddock, Sir Evelyn Shuckburgh, Lord Home and Malcolm MacDonald. The communiqué: Berlin to be settled by negotiation, but a settlement "must depend on the willingness of the Soviet Union to negotiate on a reasonable basis."{3} Robert Kennedy attends; the Council hears Rusk on Soviet motives, the military, economic and publicity measures and negotiation, and replies from Italy, Belgium, France, the Federal Republic, the Netherlands, Norway, Britain, Turkey, Greece, Denmark and Canada, before the next session is set for Aug. 21.{4}'
+    c: 'The N.A.T.O. Council meets in Paris.{2} Rusk reports on the American military measures to resist pressure on Germany: the five U.S. divisions in Germany to be brought up to strength, and six army and two marine divisions to be airlifted to Europe if necessary.{5} His pressure for like measures brings only a slight British reinforcement of the British Army of the Rhine and the movement of one Dutch brigade into Germany to join the N.A.T.O. strategic reserve. The Berlin question is not much discussed, the Soviet note of Aug. 3 included; the American delegation has one Pentagon official, the British the C.I.G.S., Sir Francis Festing, Major-General Craddock, Sir Evelyn Shuckburgh, Lord Home and Malcolm MacDonald. The communiqué: Berlin to be settled by negotiation, but a settlement "must depend on the willingness of the Soviet Union to negotiate on a reasonable basis."{6} Robert Kennedy attends; the Council hears Rusk on Soviet motives, the military, economic and publicity measures and negotiation, and replies from Italy, Belgium, France, the Federal Republic, the Netherlands, Norway, Britain, Turkey, Greece, Denmark and Canada, before the next session is set for Aug. 21.{4}'
     cut_from:
       '2': '1'
       '3': '1'
-    n: '[[w.survey-of-international-affairs]], 245–46, and 245 n.1 (the communiqué; Department of State Bulletin, Aug. 28, 1961, No. 1157); [[w.aapd-1961]], no. 232, 1002 n.6. [[w.aapd-1961]], no. 258, 1093–1105. Check: the Survey''s words that Berlin is "not much discussed" do not fit the German record of the Aug. 8 session, which is taken up with Berlin ([[w.aapd-1961]], no. 258, 1093–1105). Names: Rusk, Home, Shuckburgh, Robert Kennedy. Check: the names Festing, Craddock and MacDonald, with no name entries; the first names of Craddock and MacDonald are not on the page.'
+      '5': '3'
+      '6': '3'
+    n: '[[w.survey-of-international-affairs]], 245–46, and 245 n.1 (the communiqué; Department of State Bulletin, Aug. 28, 1961, No. 1157); [[w.aapd-1961]], no. 232, 1002 n.6. [[w.aapd-1961]], no. 258, 1093–1105. [[w.cq-weekly-report]], Aug. 18, 1961, 1429. Check: the Survey''s words that Berlin is "not much discussed" do not fit the German record of the Aug. 8 session, which is taken up with Berlin ([[w.aapd-1961]], no. 258, 1093–1105). Check: CQ has up to six more divisions airlifted, where the line has six army and two marine divisions ([[w.cq-weekly-report]], Aug. 18, 1961, 1429). Names: Rusk, Home, Shuckburgh, Robert Kennedy. Check: the names Festing, Craddock and MacDonald, with no name entries; the first names of Craddock and MacDonald are not on the page.'
     src:
       c: d711a65a
       rows:
         - 'w.survey-of-international-affairs 245–46, and 245 n.1: ?'
         - 'w.aapd-1961 no. 232, 1002 n.6: 2'
         - 'w.aapd-1961 no. 258, 1093–1105: 4'
+        - 'w.cq-weekly-report Aug. 18, 1961, 1429: 5'
     tags: [name:rusk-dean, name:home-alec-douglas, name:shuckburgh-evelyn, name:kennedy-robert-f]
     aliases: [cal.1961-08-08.europe-and-the-alliance]
   - id: cal.1961-08-08.elections-1962
@@ -4418,7 +4721,12 @@ entries:
     thread: farm
     also: [program, foreign-aid]
     c: 'Kennedy signs the Agricultural Act of 1961 (S. 1643, Pub. L. 87-128), "a major step toward a sound agricultural economy": wheat and feed grain control programs with acreage diversion and payments, wider marketing orders, the wool program and Public Law 480 extended with $4.5 billion more in currency sales and $900 million for donations, Farmers Home Administration loans recast, school milk extended to 1967.'
-    n: '[[w.cq-weekly-report]], Aug. 11, 1961, 1386–88, 1412. Names: Kennedy.'
+    n: '[[w.cq-weekly-report]], Aug. 11, 1961, 1386–88, 1412. [[w.cq-weekly-report]], Aug. 18, 1961, ii, 1445. Check: CQ''s list of public laws (1445) dates the signing Aug. 7, its box score (ii) Aug. 8 ([[w.cq-weekly-report]], Aug. 18, 1961). Names: Kennedy.'
+    src:
+      c: 4f45bfd9
+      rows:
+        - 'w.cq-weekly-report Aug. 11, 1961, 1386–88, 1412: all'
+        - 'w.cq-weekly-report Aug. 18, 1961, ii, 1445: date'
     tags: [name:kennedy-john-f]
   - id: cal.1961-08-08.farm-2
     when: Aug. 8
@@ -4497,6 +4805,183 @@ entries:
     c: 'House Judiciary orders reported H.R. 6496, extending the Civil Rights Commission two years, to Sept. 9, 1963: a permanent Commission, as Celler first wrote it, falls 7–17; by 16–10 it gains power to investigate all kinds of voting fraud, not only denial for race, color or creed.'
     n: '[[w.cq-weekly-report]], Aug. 11, 1961, 1399. Names: Celler.'
     tags: [name:celler-emanuel]
+  - id: cal.1961-08-08.economy-5
+    when: Aug. 8
+    date: '1961-08-08'
+    place: washington
+    thread: economy
+    also: [congress]
+    c: 'Kennedy asks Congress for supplemental appropriations of $153,899,286 for fiscal 1962: $544,000 for the legislative branch, $75 million to HHFA and Agriculture under the Housing Act, $37 million to HEW under the water pollution law, $2.5 million for Cape Cod land, $10 million for railroad workers'' temporary unemployment pay, $5.7 million for defense and space research, $5 million for housing the elderly, $1.9 million to State and $14.7 million to pay lending banks on the New York, New Haven and Hartford Railroad''s default.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1452. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-08-08.latin-america-brazil
+    when: Aug. 8
+    date: '1961-08-08'
+    place: washington
+    thread: latin-america-brazil
+    c: The White House announces that President Quadros has accepted a state visit to the United States from Dec. 5.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1452. Names: Kennedy, Quadros. Check: that the visit took place as announced.'
+    tags: [name:kennedy-john-f, name:quadros-janio]
+  - id: cal.1961-08-08.defense-4
+    when: Aug. 8
+    date: '1961-08-08'
+    place: washington
+    thread: defense
+    also: [berlin-and-vienna]
+    c: The Army orders three training divisions made combat-ready and announces a 16,000-man training center.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1429.'
+  - id: cal.1961-08-08.civil-rights-organizations
+    when: Aug. 8
+    date: '1961-08-08'
+    place: washington
+    thread: civil-rights-organizations
+    also: [civil-rights-bill, congress]
+    c: 'Americans for Democratic Action, over Beer and Rauh, writes 21 Democratic senators to redeem their pledge of Sept. 1, 1960 and pass civil rights legislation this session: the school desegregation bill, S. 1817, and five others Joseph Clark introduced May 8. The senators: Bartlett, Carroll, Clark, Engle, Gruening, Hart, Hartke, Humphrey, Jackson, Magnuson, McCarthy, McNamara, Morse, Moss, Muskie, Pastore, Proxmire, Randolph, Symington, Williams of New Jersey and Young of Ohio.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1430. Names: Beer, Rauh, Clark, Bartlett, Carroll, Engle, Gruening, Hart, Hartke, Humphrey, Jackson, Magnuson, McCarthy, McNamara, Morse, Moss, Muskie, Pastore, Proxmire, Randolph, Symington, Williams, Young.'
+    tags: [name:samuel-h-beer, name:rauh-joseph-l-jr, name:clark-joseph-s, name:bartlett-edward-l, name:carroll-john-a, name:engle-clair, name:gruening-ernest, name:hart-philip-a, name:hartke-rupert-v, name:humphrey-hubert-h, name:jackson-henry-m, name:magnuson-warren-g, name:mccarthy-eugene-j, name:mcnamara-patrick-v, name:morse-wayne, name:moss-frank-e, name:muskie-edmund-s, name:pastore-john-o, name:proxmire-william, name:randolph-jennings, name:symington-william-s, name:williams-harrison-a-jr, name:young-stephen-m]
+  - id: cal.1961-08-08.south-carolina
+    when: Aug. 8
+    date: '1961-08-08'
+    place: south-carolina
+    thread: south-carolina
+    also: [specials, republican-party]
+    c: Charles E. Boineau, a conservative Republican trucking executive, wins a special election to the South Carolina General Assembly, the first Republican since Reconstruction, beating a Democrat 7,333 to 5,940 in Richland County.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1440. Names: Boineau. Check: CQ prints the county as Richmond; South Carolina''s is Richland.'
+    tags: [name:charles-e-boineau, state:sc]
+  - id: cal.1961-08-08.transportation-2
+    when: Aug. 8
+    date: '1961-08-08'
+    place: washington
+    thread: transportation
+    also: [congress, railroads]
+    c: 'Against S. 1197: Kelsay, a Dillard, Oregon, lumber company, over-regulation; Culpepper, Atlanta Freight Bureau and Southeast Shippers, against the law of supply and demand; Thornton, Kimberly-Clark, paper and pulp and shippers'' boards, it would make competitive rates next to impossible and cripple distribution.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1455. Names: Kelsay, Culpepper, Thornton.'
+    tags: [name:w-o-kelsay, name:caughey-b-culpepper, name:w-l-thornton-jr]
+  - id: cal.1961-08-08.congress
+    when: Aug. 8
+    date: '1961-08-08'
+    place: washington
+    thread: congress
+    c: 'Commemorative measures introduced: Burke, H.J. Res. 522, Oct. 2–7, 1961, as Licensed Practical Nurse Week; to Judiciary.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Burke.'
+    tags: [name:burke-james-a]
+  - id: cal.1961-08-08.amendments
+    when: Aug. 8
+    date: '1961-08-08'
+    place: washington
+    thread: amendments
+    also: [congress]
+    c: 'Constitutional measures introduced: Clare Hoffman, H.J. Res. 520, a constitutional amendment on Congress''s power to borrow; to Judiciary. Halpern, H.J. Res. 519, like H.J. Res. 4. Inouye, H.J. Res. 521, like H.J. Res. 4.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Clare Hoffman, Halpern, Inouye.'
+    tags: [name:hoffman-clare-e, name:halpern-seymour, name:inouye-daniel-k]
+  - id: cal.1961-08-08.states-and-cities
+    when: Aug. 8
+    date: '1961-08-08'
+    place: washington
+    thread: states-and-cities
+    also: [congress]
+    c: 'District of Columbia and Indian bills introduced: Multer, H.R. 8563, District life insurance policies for veterans'' organizations'' members; to District of Columbia.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Multer.'
+    tags: [name:multer-abraham-j]
+  - id: cal.1961-08-08.defense-3
+    when: Aug. 8
+    date: '1961-08-08'
+    place: washington
+    thread: defense
+    also: [congress]
+    c: 'Defense bills introduced: Lane, H.R. 8562, loans of rifles to veterans'' organizations; to Armed Services. Stratton, H.R. 8568, promotion consideration of Naval Reserve captains; to Armed Services. Vinson, H.R. 8570, letting disbursing officers entrust funds to other officers; to Armed Services.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Lane, Stratton, Vinson.'
+    tags: [name:lane-thomas-j, name:stratton-samuel-s, name:vinson-carl]
+  - id: cal.1961-08-08.economy-6
+    when: Aug. 8
+    date: '1961-08-08'
+    place: washington
+    thread: economy
+    also: [congress]
+    c: 'Economic regulation bills introduced: Becker, H.R. 8554, air traffic rules at Idlewild; to Interstate and Foreign Commerce. Becker, H.R. 8555, flight restrictions at certain airports; to Interstate and Foreign Commerce. Kornegay, H.R. 8571, like H.R. 8428.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Becker, Kornegay.'
+    tags: [name:becker-frank-j, name:kornegay-horace-r]
+  - id: cal.1961-08-08.school-aid
+    when: Aug. 8
+    date: '1961-08-08'
+    place: washington
+    thread: school-aid
+    also: [congress]
+    c: 'Education bills introduced: Quie, H.R. 8566, aid for academic buildings of colleges; to Education and Labor.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Quie.'
+    tags: [name:quie-albert-h]
+  - id: cal.1961-08-08.economy-3
+    when: Aug. 8
+    date: '1961-08-08'
+    place: washington
+    thread: economy
+    also: [congress]
+    c: 'Government operations bills introduced: Rutherford, H.R. 8567, trial boards for the U.S. Park Police; to Interior and Insular Affairs.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Rutherford.'
+    tags: [name:rutherford-j-t]
+  - id: cal.1961-08-08.court
+    when: Aug. 8
+    date: '1961-08-08'
+    place: washington
+    thread: court
+    also: [congress]
+    c: 'Judiciary bills introduced: Dodd, S. 2386, federal court terms at New London; to Judiciary. Halpern, H.R. 8560, shipment of weapons where unlicensed possession is illegal; to Judiciary.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Dodd, Halpern.'
+    tags: [name:dodd-thomas-j, name:halpern-seymour]
+  - id: cal.1961-08-08.transition-and-staff
+    when: Aug. 8
+    date: '1961-08-08'
+    place: washington
+    thread: transition-and-staff
+    also: [congress]
+    c: 'Civil service and postal bills introduced: Murray, H.R. 8564, unclaimed federal employees'' life insurance to the insurance fund; to Post Office and Civil Service. Murray, H.R. 8565, letting federal employees choose pay under section 401 of the 1945 pay act over a saved rate; to Post Office and Civil Service. Charles Teague, H.R. 8569, returning objectionable foreign mail to the Post Office; to Post Office and Civil Service.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Murray, Charles Teague.'
+    tags: [name:tom-murray, name:teague-charles-m]
+  - id: cal.1961-08-08.conservation-2
+    when: Aug. 8
+    date: '1961-08-08'
+    place: washington
+    thread: conservation
+    also: [congress]
+    c: 'Lands and public works bills introduced: Moss, S. 2387, a Canyon Lands National Park in Utah; to Interior and Insular Affairs. Fallon, H.R. 8558, the organization of the Bureau of Public Roads; to Public Works. Scherer, H.R. 8559, like H.R. 8558. David King, H.R. 8573, a Canyon Lands National Park; to Interior and Insular Affairs. Peterson, H.R. 8574, like H.R. 8573.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Moss, Fallon, Scherer, David King, Peterson.'
+    tags: [name:moss-frank-e, name:fallon-george-h, name:scherer-gordon-h, name:king-david-s, name:peterson-morris-b]
+  - id: cal.1961-08-08.social-security
+    when: Aug. 8
+    date: '1961-08-08'
+    place: washington
+    thread: social-security
+    also: [congress]
+    c: 'Retirement and Social Security bills introduced: Dingell, H.R. 8557, disability benefits for anyone fully insured for old age, whenever the quarters were earned; to Ways and Means.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Dingell.'
+    tags: [name:dingell-john-d]
+  - id: cal.1961-08-08.space
+    when: Aug. 8
+    date: '1961-08-08'
+    place: washington
+    thread: space
+    also: [congress]
+    c: 'Science and space bills introduced: Overton Brooks, H.R. 8556, more information from National Science Foundation scholarship applicants; to Science and Astronautics.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Overton Brooks.'
+    tags: [name:brooks-overton]
+  - id: cal.1961-08-08.economy-4
+    when: Aug. 8
+    date: '1961-08-08'
+    place: washington
+    thread: economy
+    also: [congress]
+    c: 'Tax and tariff bills introduced: Perkins, H.R. 8572, depletion treatment of certain clays and shale before Dec. 14, 1959; to Ways and Means.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Perkins.'
+    tags: [name:perkins-carl-d]
+  - id: cal.1961-08-08.veterans
+    when: Aug. 8
+    date: '1961-08-08'
+    place: washington
+    thread: veterans
+    also: [congress]
+    c: 'Veterans bills introduced: Kyl, H.R. 8561, equipped cars for veterans seriously disabled since Jan. 31, 1955; to Veterans'' Affairs.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Kyl.'
+    tags: [name:kyl-john-h]
   - id: cal.1961-08-09.confirmations
     when: Aug. 9
     date: '1961-08-09'
@@ -4538,15 +5023,16 @@ entries:
     place: moscow
     thread: soviet-union
     also: [berlin-and-vienna]
-    c: 'Khrushchev, at the Moscow reception for Titov: "If Adenauer thinks he can achieve reunification of the German nation by war and we are attacked, there will be no German nation left."{1} Aug. 10, to all of Europe: "The laws of war are cruel. Hundreds of millions of people will die," the NATO bases struck wherever they are, "even if they are in the orange groves."{2} Aug. 10, at a reception, to the Greek ambassador: in war the Soviet Union would use nuclear weapons against every NATO state, Greece among them, and would "destroy the whole thing," the Acropolis included.{3}'
-    n: '[FRUS 1961–63, XVI, doc. 315 n.1](https://history.state.gov/historicaldocuments/frus1961-63v16/d315) (the reception of Aug. 10). [[w.reeves-president-kennedy]], 206; [[w.sorensen-kennedy]], 593 (the orange groves, the olive orchards and the Acropolis, "that summer"). Check: which Greek ambassador; the note does not name him. To check: [[w.slusser-berlin-crisis-of-1961]], 124 (cited by [[w.reeves-president-kennedy]], 206); Slusser, *The Berlin Crisis of 1961*, 124 (cited by [[w.reeves-president-kennedy]], 206); Moscow telegram 503, Aug. 11, 1961, 781.56311/8–1161 (cited by FRUS 1961–63, XVI, doc. 315 n.1). Names: Khrushchev, Titov, Adenauer.'
+    c: 'Khrushchev, at the Moscow reception for Titov: "If Adenauer thinks he can achieve reunification of the German nation by war and we are attacked, there will be no German nation left."{1} Aug. 10, to all of Europe: "The laws of war are cruel. Hundreds of millions of people will die," the NATO bases struck wherever they are, "even if they are in the orange groves."{2} Aug. 10, at a reception, to the Greek ambassador: in war the Soviet Union would use nuclear weapons against every NATO state, Greece among them, and would "destroy the whole thing," the Acropolis included.{3} By CQ, in speeches of Aug. 9 and 11 Khrushchev repeats that he will sign the peace treaty, the issue involving "the question of our fight for the recognition of our grandeur," and warns that Russia can make a rocket warhead equal to 100 million tons of TNT.{4}'
+    n: '[FRUS 1961–63, XVI, doc. 315 n.1](https://history.state.gov/historicaldocuments/frus1961-63v16/d315) (the reception of Aug. 10). [[w.reeves-president-kennedy]], 206; [[w.sorensen-kennedy]], 593 (the orange groves, the olive orchards and the Acropolis, "that summer"); [[w.cq-weekly-report]], Aug. 18, 1961, 1429. Check: which Greek ambassador; the note does not name him. To check: [[w.slusser-berlin-crisis-of-1961]], 124 (cited by [[w.reeves-president-kennedy]], 206); Slusser, *The Berlin Crisis of 1961*, 124 (cited by [[w.reeves-president-kennedy]], 206); Moscow telegram 503, Aug. 11, 1961, 781.56311/8–1161 (cited by FRUS 1961–63, XVI, doc. 315 n.1). Names: Khrushchev, Titov, Adenauer.'
     src:
-      c: 3ca78144
+      c: f0b64d7d
       rows:
         - 'w.reeves-president-kennedy 206: 1, 2'
         - 'via w.reeves-president-kennedy 206 n.the-laws-of-war-are-cruel: 2'
         - 'w.sorensen-kennedy 593: 2'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v16/d315: 3'
+        - 'w.cq-weekly-report Aug. 18, 1961, 1429: 4'
     tags: [name:khrushchev-nikita-s, name:titov-gherman, name:adenauer-konrad, a:place:moscow]
     aliases: [cal.1961-08-10.greece]
   - id: cal.1961-08-09.goldwater
@@ -4814,9 +5300,14 @@ entries:
     place: washington
     thread: foreign-aid
     also: [congress]
-    c: Fulbright offers, against Republican amendments letting either house veto development loans over $10 million, to require plans for loans over $10 million to go to the two foreign aid committees 30 days before formal agreement.
-    n: '[[w.cq-weekly-report]], Aug. 11, 1961, 1382. Names: Fulbright.'
-    tags: [name:fulbright-j-william]
+    c: Fulbright offers, against Republican amendments letting either house veto development loans over $10 million, to require plans for loans over $10 million to go to the two foreign aid committees 30 days before formal agreement.{1} By CQ, he offers it to reassure five opponents of the Byrd amendment, Saltonstall, Keating, Prescott Bush, Dodd and Hugh Scott, co-sponsors of a plan for Congress to veto individual loans, and would add the two Appropriations Committees to the two foreign aid committees.{2}
+    n: '[[w.cq-weekly-report]], Aug. 11, 1961, 1382. [[w.cq-weekly-report]], Aug. 18, 1961, 1425. Names: Fulbright, Saltonstall, Keating, Bush, Dodd, Scott.'
+    src:
+      c: ed1e0874
+      rows:
+        - 'w.cq-weekly-report Aug. 11, 1961, 1382: 1'
+        - 'w.cq-weekly-report Aug. 18, 1961, 1425: 2'
+    tags: [name:fulbright-j-william, name:saltonstall-leverett, name:keating-kenneth-b, name:bush-prescott-s, name:dodd-thomas-j, name:scott-hugh-d-jr]
   - id: cal.1961-08-09.confirmations-2
     when: Aug. 9
     date: '1961-08-09'
@@ -4841,7 +5332,12 @@ entries:
     thread: women
     also: [jobs-and-wages, congress]
     c: 'The House passes S. 1815 by voice and sends it to the President: a fourth Assistant Secretary of Labor, for the problems of women in the work force; the open rule (H. Res. 406) passed 369–16. Gross objects the post adds staff and can do no more than the Women''s Bureau director.'
-    n: '[[w.cq-weekly-report]], Aug. 11, 1961, 1384, 1422. Names: Gross.'
+    n: '[[w.cq-weekly-report]], Aug. 11, 1961, 1384, 1422. [[w.cq-weekly-report]], Aug. 18, 1961, 1445. Names: Gross.'
+    src:
+      c: ec5ec870
+      rows:
+        - 'w.cq-weekly-report Aug. 11, 1961, 1384, 1422: all'
+        - 'w.cq-weekly-report Aug. 18, 1961, 1445: date'
     tags: [name:gross-h-r]
   - id: cal.1961-08-09.farm
     when: Aug. 9
@@ -4859,6 +5355,232 @@ entries:
     also: [congress, trade]
     c: House Interior approves H.R. 84, 20–5, subsidies to small lead and zinc producers (3,000 tons or less in any of five years) at 14 1/2 cents on 1,500 tons, falling to 600; the Administration had recommended 13 1/2 cents on 750, 500 and 250 tons.
     n: '[[w.cq-weekly-report]], Aug. 11, 1961, 1394.'
+  - id: cal.1961-08-09.white-house
+    when: Aug. 9
+    date: '1961-08-09'
+    place: washington
+    thread: white-house
+    c: Kennedy presents the trophy to Charles "Chuck" Thompson Sr., winner of the 1960 President's Cup Regatta, with remarks.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1452. Names: Kennedy, Thompson.'
+    tags: [name:kennedy-john-f, name:charles-thompson-sr]
+  - id: cal.1961-08-09.veterans
+    when: Aug. 9
+    date: '1961-08-09'
+    place: washington
+    thread: veterans
+    also: [congress]
+    follows:
+      - cal.1961-03-06.veterans
+      - cal.1961-07-17.veterans
+    c: 'Senate Finance reports H.R. 856 (S. Rept. 693) with two large amendments: the House figure for disability compensation added, and two years from Jan. 1, 1962 for veterans who served Oct. 8, 1940–Apr. 24, 1952 to take National Service Life Insurance. The House Insurance Subcommittee has rejected such a provision in every Congress since the 82nd; the administration and Teague oppose it.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1453. Names: Teague.'
+    tags: [name:teague-olin-e]
+  - id: cal.1961-08-09.jobs-and-wages-farm-workers
+    when: Aug. 9
+    date: '1961-08-09'
+    place: washington
+    thread: jobs-and-wages-farm-workers
+    also: [congress, health]
+    c: 'The Senate Labor Committee reports five migrant worker bills, amended as the administration recommended at the April hearings: S. 1123 (S. Rept. 696), S. 1124 (S. Rept. 698), S. 1126 (S. Rept. 695), S. 1130 (S. Rept. 699) and S. 1132 (S. Rept. 697). Their terms and the report''s grounds follow as parts.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1454.'
+  - id: cal.1961-08-09.jobs-and-wages-farm-workers-2
+    when: Aug. 9
+    date: '1961-08-09'
+    place: washington
+    thread: jobs-and-wages-farm-workers
+    also: [congress, school-aid]
+    part_of: cal.1961-08-09.jobs-and-wages-farm-workers
+    c: 'S. 1124: five years of grants to educate migrant children, the federal share all for two years and half for three, with summer schools ($300,000 a year), interstate planning ($250,000) and adult education ($200,000); the report: migrant children the most educationally deprived group in the country, adults as badly off. S. 1126: annual federal registration of crew leaders, with liability insurance on vehicles; the report: migrants are open to abuse by irresponsible contractors, and it would help secure their social security withholdings. Goldwater and Tower oppose S. 1124 as "still another step" to put the federal government into state and local schools.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1454. Names: Goldwater, Tower.'
+    tags: [name:goldwater-barry-m, name:tower-john-g]
+  - id: cal.1961-08-09.jobs-and-wages-farm-workers-3
+    when: Aug. 9
+    date: '1961-08-09'
+    place: washington
+    thread: jobs-and-wages-farm-workers
+    also: [congress]
+    part_of: cal.1961-08-09.jobs-and-wages-farm-workers
+    c: 'S. 1123: children to work on farms outside school hours only for their parents on the home farm, from age 14, or at 12–14 within 25 miles of home with the parents'' written consent; employers liable for the disability or death at work of those under 18 not covered by a State workmen''s compensation law. The report: gaps in federal law bring wide use of migrant child labor, and the bill would "effectively deal with harmful child labor."'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1454.'
+  - id: cal.1961-08-09.jobs-and-wages-farm-workers-4
+    when: Aug. 9
+    date: '1961-08-09'
+    place: washington
+    thread: jobs-and-wages-farm-workers
+    also: [congress, health]
+    part_of: cal.1961-08-09.jobs-and-wages-farm-workers
+    c: 'S. 1130: up to $3 million a year in grants, through the Surgeon General, for family health clinics and projects for migrant farm families; the report: preventive care could much reduce long hospital stays. S. 1132: a 15-member National Advisory Council on Migratory Labor for five years, 12 private citizens and three State officials, reporting to the President through the Labor Secretary; the report: knowledge of migrant labor is "fragmented." Goldwater and Tower call it needless, a President''s committee being permanent, with no member familiar with farmers'' problems.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1454. Names: Goldwater, Tower.'
+    tags: [name:goldwater-barry-m, name:tower-john-g]
+  - id: cal.1961-08-09.transportation
+    when: Aug. 9
+    date: '1961-08-09'
+    place: washington
+    thread: transportation
+    also: [congress, railroads]
+    c: 'Kipp of the American Trucking Associations supports S. 1197: railroads'' rate-cutting brings a "retrogression in economic geography," business driven back to the few great cities.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1455. Names: Kipp.'
+    tags: [name:donald-p-kipp]
+  - id: cal.1961-08-09.school-aid-2
+    when: Aug. 9
+    date: '1961-08-09'
+    place: washington
+    thread: school-aid
+    also: [congress]
+    c: Hill and Morse, advocates of general school aid, with Yarborough, Randolph, Williams of New Jersey, Burdick, Smith of Massachusetts, Pell and Engle, introduce S. 2393 to extend impacted-areas aid a year and to American Samoa; to Labor and Public Welfare; their act brings conjecture that the administration is giving up the school aid bill for 1961.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1456, 1446. Names: Hill, Morse, Yarborough, Randolph, Williams, Burdick, Smith of Massachusetts, Pell, Engle.'
+    tags: [name:hill-lister, name:morse-wayne, name:yarborough-ralph, name:randolph-jennings, name:williams-harrison-a-jr, name:burdick-quentin-n, name:smith-benjamin-a-ii, name:pell-claiborne-d, name:engle-clair]
+  - id: cal.1961-08-09.farm-2
+    when: Aug. 9
+    date: '1961-08-09'
+    place: washington
+    thread: farm
+    also: [congress]
+    c: 'Farm bills introduced: Burleson, H.R. 8587, amending the Agricultural Act of 1949; to Agriculture. Casey, H.R. 8588, like H.R. 8587. Cooley, H.R. 8589, like H.R. 8587. Fisher, H.R. 8590, like H.R. 8587. Poage, H.R. 8591, like H.R. 8587. Steed, H.R. 8592, like H.R. 8587. Thompson of Texas, H.R. 8593, like H.R. 8587. Wickersham, H.R. 8594, like H.R. 8587. Albert, H.R. 8609, like H.R. 8587.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Burleson, Casey, Cooley, Fisher, Poage, Steed, Thompson, Wickersham, Albert.'
+    tags: [name:burleson-omar-t, name:casey-robert-r, name:cooley-harold-d, name:fisher-ovie-c, name:poage-william-r, name:steed-thomas-j, name:thompson-clark-w, name:wickersham-victor-e, name:albert-carl]
+  - id: cal.1961-08-09.transportation-2
+    when: Aug. 9
+    date: '1961-08-09'
+    place: washington
+    thread: transportation
+    also: [congress]
+    c: 'Commerce bills introduced: Hugh Scott, S. 2392, banning the forcible seizure of aircraft; to Commerce.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Hugh Scott.'
+    tags: [name:scott-hugh-d-jr]
+  - id: cal.1961-08-09.atomic-power
+    when: Aug. 9
+    date: '1961-08-09'
+    place: washington
+    thread: atomic-power
+    also: [congress]
+    c: 'Atomic energy bills introduced: Pastore, S. 2391, amending the Atomic Energy Act and the Euratom Cooperation Act; to Joint Atomic Energy. Holifield, H.R. 8599, amending the Atomic Energy Act and the Euratom Cooperation Act; to Joint Atomic Energy.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Pastore, Holifield.'
+    tags: [name:pastore-john-o, name:holifield-chet]
+  - id: cal.1961-08-09.congress
+    when: Aug. 9
+    date: '1961-08-09'
+    place: washington
+    thread: congress
+    c: 'Commemorative measures introduced: Dwyer, H.J. Res. 526, a National Mothers of Multiple Births Day; to Judiciary.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Dwyer.'
+    tags: [name:dwyer-florence-p]
+  - id: cal.1961-08-09.congress-2
+    when: Aug. 9
+    date: '1961-08-09'
+    place: washington
+    thread: congress
+    c: 'Measures introduced on Congress: Yates, H.R. 8616, like H.R. 8498. Lankford, H. Res. 412, a select committee on the effect of federal airport development on housing; to Rules. Rodino, H. Res. 413, a Banking and Currency inquiry into jet noise and airport development''s effect on housing; to Rules.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Yates, Lankford, Rodino.'
+    tags: [name:yates-sidney-r, name:lankford-richard-e, name:rodino-peter-w-jr]
+  - id: cal.1961-08-09.amendments
+    when: Aug. 9
+    date: '1961-08-09'
+    place: washington
+    thread: amendments
+    also: [congress]
+    c: 'Constitutional measures introduced: Boykin, H.J. Res. 523, like H.J. Res. 4. Stubblefield, H.J. Res. 525, like H.J. Res. 4. Diggs, H.J. Res. 527, like H.J. Res. 4.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Boykin, Stubblefield, Diggs.'
+    tags: [name:boykin-frank-w, name:stubblefield-frank-a, name:diggs-charles-c-jr]
+  - id: cal.1961-08-09.states-and-cities
+    when: Aug. 9
+    date: '1961-08-09'
+    place: washington
+    thread: states-and-cities
+    also: [congress]
+    c: 'District of Columbia and Indian bills introduced: Bible, by request, S. 2397, the National Capital Transportation Agency''s first transit development part; to District of Columbia. McCormack, H.R. 8601, exempting certain presidential appointees from District income tax; to District of Columbia.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Bible, McCormack.'
+    tags: [name:bible-alan-h, name:mccormack-john-w]
+  - id: cal.1961-08-09.economy-4
+    when: Aug. 9
+    date: '1961-08-09'
+    place: washington
+    thread: economy
+    also: [congress]
+    c: 'Economic regulation bills introduced: Thomson of Wisconsin, H. Con. Res. 366, the sense of Congress on a program to pay the national debt; to Ways and Means.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Thomson.'
+    tags: [name:thomson-vernon-w]
+  - id: cal.1961-08-09.foreign-aid-2
+    when: Aug. 9
+    date: '1961-08-09'
+    place: washington
+    thread: foreign-aid
+    also: [congress]
+    c: 'Bills introduced on foreign affairs: Frelinghuysen, H.R. 8613, like H.R. 8372. Zablocki, H.R. 8617, $73 million to pay the balance of Philippine war damage awards; to Foreign Affairs.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Frelinghuysen, Zablocki.'
+    tags: [name:frelinghuysen-peter-h-jr, name:zablocki-clement-j]
+  - id: cal.1961-08-09.economy-2
+    when: Aug. 9
+    date: '1961-08-09'
+    place: washington
+    thread: economy
+    also: [congress]
+    c: 'Government operations bills introduced: Dawson, by request, H.R. 8596, dropping some detailed estimates from budgets; to Government Operations. Patman, H.R. 8603, publicity for identical bids to public agencies; to Government Operations. Neal Smith, H.R. 8604, like H.R. 8603.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Dawson, Patman, Neal Smith.'
+    tags: [name:dawson-william-l, name:patman-wright, name:smith-neal-e]
+  - id: cal.1961-08-09.court
+    when: Aug. 9
+    date: '1961-08-09'
+    place: washington
+    thread: court
+    also: [congress]
+    c: 'Judiciary bills introduced: Russell Long, with Ellender, S. 2396, relief of the State of Louisiana; to Commerce. Thurmond, with McClellan, S. 2398, appeals courts'' review of agency orders; to Judiciary. Feighan, H.R. 8610, the temporary Ohio judgeships of the May 19 act; to Judiciary. McCulloch, H.R. 8611, amending the May 19 judgeship act; to Judiciary. Halpern, H.R. 8614, obstruction of investigations; to Judiciary. Halpern, H.R. 8615, compelling testimony with immunity; to Judiciary. Halpern, H.R. 8618, heavier penalties for false reports of destroying aircraft and vehicles; to Judiciary.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Russell Long, Ellender, Thurmond, McClellan, Feighan, McCulloch, Halpern.'
+    tags: [name:long-russell-b, name:ellender-allen-j, name:thurmond-strom, name:mcclellan-john-l, name:feighan-michael-a, name:mcculloch-william-m, name:halpern-seymour]
+  - id: cal.1961-08-09.transition-and-staff
+    when: Aug. 9
+    date: '1961-08-09'
+    place: washington
+    thread: transition-and-staff
+    also: [congress]
+    c: 'Civil service and postal bills introduced: Morrison, H.R. 8602, correcting the 1955 postal field pay act on conversion; to Post Office and Civil Service. Taber, H.R. 8605, cutting federal personnel by attrition; to Post Office and Civil Service. Haley, H.R. 8606, like H.R. 8605. Jensen, H.R. 8607, like H.R. 8605.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Morrison, Taber, Haley, Jensen.'
+    tags: [name:morrison-james-h, name:taber-john, name:haley-james-a, name:jensen-benton-f]
+  - id: cal.1961-08-09.conservation
+    when: Aug. 9
+    date: '1961-08-09'
+    place: washington
+    thread: conservation
+    also: [congress]
+    c: 'Lands and public works bills introduced: Muskie, S. 2394, improving Portland Harbor, Maine; to Public Works. Javits, with Keating, S.J. Res. 124, Theodore Roosevelt birthplace and Sagamore Hill historic sites; to Interior and Insular Affairs. Cunningham, H.R. 8595, barring the Commerce Secretary''s taking of parkland for highways; to Public Works. Wallhauser, H.R. 8608, stopping a stretch of Interstate 78 in Newark; to Public Works.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Muskie, Javits, Keating, Cunningham, Wallhauser.'
+    tags: [name:muskie-edmund-s, name:javits-jacob-k, name:keating-kenneth-b, name:cunningham-glenn-c, name:wallhauser-george-m, ok:name-untagged]
+  - id: cal.1961-08-09.social-security
+    when: Aug. 9
+    date: '1961-08-09'
+    place: washington
+    thread: social-security
+    also: [congress]
+    c: 'Retirement and Social Security bills introduced: Burdick, S. 2395, railroad annuities for men at 62; to Labor and Public Welfare. Harris, H.R. 8597, railroad annuities for men at 62; to Interstate and Foreign Commerce.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Burdick, Harris.'
+    tags: [name:burdick-quentin-n, name:harris-oren]
+  - id: cal.1961-08-09.economy-3
+    when: Aug. 9
+    date: '1961-08-09'
+    place: washington
+    thread: economy
+    also: [congress]
+    c: 'Tax and tariff bills introduced: Ikard, H.R. 8600, a larger estate tax credit for state estate taxes; to Ways and Means. Van Zandt, H.R. 8612, amending the Highway Revenue Act of 1956; to Ways and Means.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Ikard, Van Zandt.'
+    tags: [name:ikard-frank-n, name:van-zandt-james-e]
+  - id: cal.1961-08-09.transportation-3
+    when: Aug. 9
+    date: '1961-08-09'
+    place: washington
+    thread: transportation
+    also: [congress]
+    c: 'Transportation bills introduced: Engle, S. 2390, housing agency help for mass transit where systems are planned; to Banking and Currency. Holifield, H.R. 8598, housing agency help for mass transit; to Banking and Currency.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Engle, Holifield.'
+    tags: [name:engle-clair, name:holifield-chet]
+  - id: cal.1961-08-09.antisubversion
+    when: Aug. 9
+    date: '1961-08-09'
+    place: washington
+    thread: antisubversion
+    also: [congress]
+    c: 'Measures introduced on Communism and Cuba: Hosmer, H.J. Res. 524, declaring Communist arms contraband in the Western Hemisphere; to Foreign Affairs.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Hosmer.'
+    tags: [name:hosmer-craig]
   - id: cal.1961-08-10.amendments
     when: Aug. 10
     date: '1961-08-10'
@@ -4867,13 +5589,14 @@ entries:
     cut_from:
       '4': '1'
       '5': '1'
-    n: 'White House Statement and Text of Agreement Between the President and the Vice President on Procedures in the Event of Presidential Inability, [1961 Pub. Papers 561](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=619) (Aug. 10, 1961). [[w.nixon-six-crises]], 179 (the procedures as Eisenhower''s letter set them out, the published section adopted in its entirety); [[w.cq-weekly-report]], Aug. 11, 1961, 1395. [[w.cq-weekly-report]], Aug. 11, 1961, 1395. Check: *Six Crises*, 179, has Kennedy draw up the procedures before his inauguration. See [[cal.1961-08-02.amendments]]. Names: Kennedy, Johnson, Eisenhower, Nixon.'
+    n: 'White House Statement and Text of Agreement Between the President and the Vice President on Procedures in the Event of Presidential Inability, [1961 Pub. Papers 561](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=619) (Aug. 10, 1961). [[w.nixon-six-crises]], 179 (the procedures as Eisenhower''s letter set them out, the published section adopted in its entirety); [[w.cq-weekly-report]], Aug. 11, 1961, 1395. [[w.cq-weekly-report]], Aug. 11, 1961, 1395. [[w.cq-weekly-report]], Aug. 18, 1961, 1450. Check: *Six Crises*, 179, has Kennedy draw up the procedures before his inauguration. See [[cal.1961-08-02.amendments]]. Names: Kennedy, Johnson, Eisenhower, Nixon.'
     src:
       c: 226e738f
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=619: 4, 5, 2, 3'
         - 'w.nixon-six-crises 179: 4, 5, 3'
         - 'w.cq-weekly-report Aug. 11, 1961, 1395: 4, 6'
+        - 'w.cq-weekly-report Aug. 18, 1961, 1450: 4'
     tags: [name:kennedy-john-f, name:johnson-lyndon-b, name:eisenhower-dwight-d, name:nixon-richard-m]
     time_range:
       - 1961-08-10T13:00Z
@@ -4888,14 +5611,16 @@ entries:
     place: washington
     thread: european-community
     also: [right-and-the-military]
-    c: 'News conference. Kennedy gratified that Macmillan''s call for negotiations on entering the Common Market as a full member is well received by the Six and the Commission: "We welcome the prospect of Britain''s participation in the institutions of the Treaty of Rome." American economic interests, and those of friendly states, to be watched.{1} Fulbright''s memorandum on the military: sent at the Secretary of Defense''s request;{2} the military kept out of politics, "one of the wisest actions of our Constitutional Founders."{3} Britain lodges its application to join the European Economic Community the same day.{4}'
-    n: 'The President''s News Conference, [1961 Pub. Papers 553](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=611) (Aug. 10, 1961). [[w.woods-fulbright]], 286 (Fulbright''s memorandum); [[w.akten-zur-auswartigen-politik]], no. 11, 85 n.72. See [[cal.1961-08-05.european-community]]; [[cal.1961-08-02.right-and-the-military]]. Names: Kennedy, Macmillan, Fulbright.'
+    part_of: cal.1961-08-10.press-and-broadcasting
+    c: 'News conference. Kennedy gratified that Macmillan''s call for negotiations on entering the Common Market as a full member is well received by the Six and the Commission: "We welcome the prospect of Britain''s participation in the institutions of the Treaty of Rome." American economic interests, and those of friendly states, to be watched.{1} Fulbright''s memorandum on the military: sent at the Secretary of Defense''s request;{2} the military kept out of politics, "one of the wisest actions of our Constitutional Founders."{3} Britain lodges its application to join the European Economic Community the same day.{4} Of the memorandum Kennedy says Fulbright "performed a service" in sending it, and that "There is no desire to restrain or prevent any military man from speaking."{5}'
+    n: 'The President''s News Conference, [1961 Pub. Papers 553](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=611) (Aug. 10, 1961). [[w.woods-fulbright]], 286 (Fulbright''s memorandum); [[w.akten-zur-auswartigen-politik]], no. 11, 85 n.72. [[w.cq-weekly-report]], Aug. 18, 1961, 1433. See [[cal.1961-08-05.european-community]]; [[cal.1961-08-02.right-and-the-military]]. Names: Kennedy, Macmillan, Fulbright.'
     src:
-      c: 61093a36
+      c: 912e21bc
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=611: 1, 2, 3'
         - 'w.woods-fulbright 286: 2'
         - 'w.akten-zur-auswartigen-politik no. 11, 85 n.72: 4'
+        - 'w.cq-weekly-report Aug. 18, 1961, 1433: 5'
     tags: [name:kennedy-john-f, name:macmillan-harold, name:fulbright-j-william, name:mcnamara-robert-s, a:polity:uk, a:place:rome]
   - id: cal.1961-08-10.berlin-and-vienna
     when: Aug. 10
@@ -5101,8 +5826,13 @@ entries:
     place: washington
     thread: berlin-and-vienna
     also: [europe-and-the-alliance]
-    c: Kennedy and Rusk, at press conferences, hold out renewed hopes of negotiations.
-    n: '[[w.survey-of-international-affairs]], 246. Names: Kennedy, Rusk. Check: whether both were press conferences of the day; the Survey says "the press conferences held by President Kennedy and Mr. Rusk on 10 August".'
+    c: Kennedy and Rusk, at press conferences, hold out renewed hopes of negotiations.{1} Kennedy finds no new proposals in Khrushchev's speech of Aug. 7; every diplomatic means is to be used; the United States neither encourages nor discourages refugees, though concerned about East Germany.{2}
+    n: '[[w.survey-of-international-affairs]], 246; [[w.cq-weekly-report]], Aug. 18, 1961, 1429. Names: Kennedy, Rusk. Check: whether both were press conferences of the day; the Survey says "the press conferences held by President Kennedy and Mr. Rusk on 10 August".'
+    src:
+      c: c81831c6
+      rows:
+        - 'w.survey-of-international-affairs 246: 1'
+        - 'w.cq-weekly-report Aug. 18, 1961, 1429: 2'
     tags: [name:kennedy-john-f, name:rusk-dean]
   - id: cal.1961-08-10.berlin-and-vienna-5
     when: Aug. 10
@@ -5341,8 +6071,16 @@ entries:
     place: washington
     thread: crime-and-hijacking
     also: [transportation, cuba]
-    c: 'Kennedy, at his press conference, notes no Cubans took part in the Aug. 3 and Aug. 9 hijackings: "we should not get over-excited about matters when our information is so faulty, so incomplete." He announces armed Immigration and Naturalization patrolmen on certain unnamed flights and orders pilots to lock cabin doors behind them.'
-    n: '[[w.cq-weekly-report]], Aug. 11, 1961, 1381. Names: Kennedy.'
+    follows:
+      - cal.1961-08-10.foreign-aid
+    part_of: cal.1961-08-10.press-and-broadcasting
+    c: 'Kennedy, at his press conference, notes no Cubans took part in the Aug. 3 and Aug. 9 hijackings: "we should not get over-excited about matters when our information is so faulty, so incomplete." He announces armed Immigration and Naturalization patrolmen on certain unnamed flights and orders pilots to lock cabin doors behind them.{1} He calls the takers the lunatic fringe: by his information the Aug. 9 hijacker of the American airliner a Frenchman treated this year at Bellevue for mental trouble, one of the two of the week before also treated. A Border Patrol man is to ride a number of flights from that day, cockpit doors to be strong and locked and the keys inside; governments are urged to prevent hijackings. Over 25 planes have come to the United States, 14 returned and 9 sold by court order; no overexcitement while Montevideo meets.{2}'
+    n: '[[w.cq-weekly-report]], Aug. 11, 1961, 1381. [[w.cq-weekly-report]], Aug. 18, 1961, 1451–1452. The order: after [[cal.1961-08-10.foreign-aid]], the printed order alone ([[w.cq-weekly-report]], Aug. 18, 1961, 1451). Names: Kennedy.'
+    src:
+      c: a48120d2
+      rows:
+        - 'w.cq-weekly-report Aug. 11, 1961, 1381: 1'
+        - 'w.cq-weekly-report Aug. 18, 1961, 1451–1452: 2'
     tags: [name:kennedy-john-f]
   - id: cal.1961-08-10.transportation
     when: Aug. 10
@@ -5359,8 +6097,425 @@ entries:
     place: washington
     thread: peace-corps
     also: [congress]
-    c: S. 2000, a permanent Peace Corps, is reported in the Senate.
-    n: '[[w.cq-weekly-report]], Aug. 11, 1961, ii.'
+    c: S. 2000, a permanent Peace Corps, is reported in the Senate.{1} The Senate Foreign Relations Committee's report, S. Rept. 706, authorizes $40 million for fiscal 1962.{2}
+    n: '[[w.cq-weekly-report]], Aug. 11, 1961, ii. [[w.cq-weekly-report]], Aug. 18, 1961, ii, 1455.'
+    src:
+      c: 31a6d419
+      rows:
+        - 'w.cq-weekly-report Aug. 11, 1961, ii: 1'
+        - 'w.cq-weekly-report Aug. 18, 1961, ii, 1455: 2'
+  - id: cal.1961-08-10.electoral-college
+    when: Aug. 10
+    date: '1961-08-10'
+    place: washington
+    thread: electoral-college
+    also: [congress]
+    follows:
+      - cal.1961-05-15.electoral-college
+    c: The House District Committee reports Broyhill's bill, H.R. 8444, for District presidential voting at 21 after a year's residence.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1427. Names: Broyhill.'
+    tags: [name:broyhill-joel-t]
+  - id: cal.1961-08-10.press-and-broadcasting
+    when: Aug. 10
+    date: '1961-08-10'
+    time: 1961-08-10T14:00Z
+    place: washington
+    thread: press-and-broadcasting
+    also: [testing, peace-corps, congress, europe-and-the-alliance, latin-america, space, school-aid, defense, transition-and-staff-nsc, foreign-aid, crime-and-hijacking, trade, immigration, european-community, right-and-the-military, amendments, berlin-and-vienna]
+    c: Kennedy's fifteenth news conference, the State Department Auditorium, 10 a.m.
+    n: 'The President''s News Conference, [1961 Pub. Papers 553](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=611) (Aug. 10, 1961), at 553–61 (the note: the fifteenth, the place and the hour); [[w.cq-weekly-report]], Aug. 18, 1961, 1449–1452. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-08-10.testing
+    when: Aug. 10
+    date: '1961-08-10'
+    time: 1961-08-10T14:00Z
+    place: washington
+    thread: testing
+    part_of: cal.1961-08-10.press-and-broadcasting
+    c: 'News conference. The special panel''s report on nuclear testing, classified, makes Kennedy "feel more urgently than ever" that without the inspection the United States and Britain propose no country can be sure a closed society is not testing in secret. Asked whether it changes the general belief, he says it does not: no precise determination can be made of testing in a closed society.'
+    n: 'The President''s News Conference, [1961 Pub. Papers 553](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=611), at 554, 556, 560 (Aug. 10, 1961); [[w.cq-weekly-report]], Aug. 18, 1961, 1449–1452. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-08-10.testing-2
+    when: Aug. 10
+    date: '1961-08-10'
+    time: 1961-08-10T14:00Z
+    place: washington
+    thread: testing
+    part_of: cal.1961-08-10.press-and-broadcasting
+    c: 'News conference. Kennedy asks Dean to return to Geneva on Aug. 24 to learn whether the Soviets will now accept a safeguarded ban. Asked a deadline for resuming tests: the Soviet demand for the troika, a veto on inspection, will show at once; if there is no prospect Dean comes home "and I will then make the appropriate decisions."'
+    n: 'The President''s News Conference, [1961 Pub. Papers 553](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=611), at 554, 556, 560 (Aug. 10, 1961); [[w.cq-weekly-report]], Aug. 18, 1961, 1449–1452. Names: Kennedy, Dean.'
+    tags: [name:kennedy-john-f, name:dean-arthur-h]
+  - id: cal.1961-08-10.peace-corps-2
+    when: Aug. 10
+    date: '1961-08-10'
+    time: 1961-08-10T14:00Z
+    place: washington
+    thread: peace-corps
+    follows:
+      - cal.1961-08-10.testing
+    part_of: cal.1961-08-10.press-and-broadcasting
+    c: 'News conference. Kennedy on the Peace Corps: the response "one of the most encouraging features of our recent months"; hundreds of volunteers can teach English; if Congress gives what is asked, over 2,700 serving in fiscal 1962.'
+    n: 'The President''s News Conference, [1961 Pub. Papers 553](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=611), at 554 (Aug. 10, 1961); [[w.cq-weekly-report]], Aug. 18, 1961, 1449. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-08-10.congress
+    when: Aug. 10
+    date: '1961-08-10'
+    time: 1961-08-10T14:00Z
+    place: washington
+    thread: congress
+    follows:
+      - cal.1961-08-10.peace-corps-2
+    part_of: cal.1961-08-10.press-and-broadcasting
+    c: 'News conference. Asked about enlarging the House, Kennedy: it should be left to the members of the House. CQ prints the present number as 435, the Papers 437.'
+    n: 'The President''s News Conference, [1961 Pub. Papers 553](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=611), at 555 (Aug. 10, 1961); [[w.cq-weekly-report]], Aug. 18, 1961, 1449. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-08-10.europe-and-the-alliance-2
+    when: Aug. 10
+    date: '1961-08-10'
+    time: 1961-08-10T14:00Z
+    place: washington
+    thread: europe-and-the-alliance
+    also: [defense]
+    follows:
+      - cal.1961-08-10.congress
+    part_of: cal.1961-08-10.press-and-broadcasting
+    c: News conference. Asked about the allies' conventional forces after the Paris meeting, Kennedy waits for Rusk, gone to Rome and to see Adenauer, and for Home's and the French foreign minister's reports home; he hopes NATO's members will meet their past commitments.
+    n: 'The President''s News Conference, [1961 Pub. Papers 553](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=611), at 555–556 (Aug. 10, 1961); [[w.cq-weekly-report]], Aug. 18, 1961, 1450. Names: Kennedy, Rusk, Adenauer, Home.'
+    tags: [name:kennedy-john-f, name:rusk-dean, name:adenauer-konrad, name:home-alec-douglas]
+  - id: cal.1961-08-10.latin-america
+    when: Aug. 10
+    date: '1961-08-10'
+    time: 1961-08-10T14:00Z
+    place: washington
+    thread: latin-america
+    follows:
+      - cal.1961-08-10.europe-and-the-alliance-2
+    part_of: cal.1961-08-10.press-and-broadcasting
+    c: 'News conference. On Punta del Este: "very satisfied" so far; the meeting perhaps one of the most significant in the hemisphere''s history; failure there, or at home to see the issue, would make the spread of communism far more assured. The United States will make a major effort, wants experts under the Inter-American Bank to study each country''s planning and progress, and will not contribute unless it improves the life of the people.'
+    n: 'The President''s News Conference, [1961 Pub. Papers 553](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=611), at 557–558, 561 (Aug. 10, 1961); [[w.cq-weekly-report]], Aug. 18, 1961, 1450, 1452. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-08-10.space
+    when: Aug. 10
+    date: '1961-08-10'
+    time: 1961-08-10T14:00Z
+    place: washington
+    thread: space
+    also: [soviet-union-space]
+    follows:
+      - cal.1961-08-10.latin-america
+    part_of: cal.1961-08-10.press-and-broadcasting
+    c: 'News conference. Kennedy: space is getting as much money and as large a share of scientists as possible, what those responsible could use, a maximum effort; the Russians did put two men in orbit, the Soviet Union "many months ahead of us"; no country with possibly hostile intentions can be let dominate space, and the United States delegation will seek its peaceful use at the General Assembly this year.'
+    n: 'The President''s News Conference, [1961 Pub. Papers 553](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=611), at 558–560 (Aug. 10, 1961); [[w.cq-weekly-report]], Aug. 18, 1961, 1450–1451. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-08-10.school-aid
+    when: Aug. 10
+    date: '1961-08-10'
+    time: 1961-08-10T14:00Z
+    place: washington
+    thread: school-aid
+    follows:
+      - cal.1961-08-10.crime-and-hijacking-3
+    part_of: cal.1961-08-10.press-and-broadcasting
+    c: 'News conference. Asked about the Soviet lead in science graduates: Kennedy hopes Congress will pass the school aid and National Defense Education Act bills, both with scholarships, which can raise the number of scientists.'
+    n: 'The President''s News Conference, [1961 Pub. Papers 553](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=611), at 559 (Aug. 10, 1961); [[w.cq-weekly-report]], Aug. 18, 1961, 1451. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-08-10.defense-2
+    when: Aug. 10
+    date: '1961-08-10'
+    time: 1961-08-10T14:00Z
+    place: washington
+    thread: defense
+    follows:
+      - cal.1961-08-10.school-aid
+    part_of: cal.1961-08-10.press-and-broadcasting
+    c: News conference. Asked whether a neutron bomb, killing people and sparing property, is feasible, Kennedy answers "No."
+    n: 'The President''s News Conference, [1961 Pub. Papers 553](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=611), at 560 (Aug. 10, 1961); [[w.cq-weekly-report]], Aug. 18, 1961, 1451. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-08-10.transition-and-staff-nsc
+    when: Aug. 10
+    date: '1961-08-10'
+    time: 1961-08-10T14:00Z
+    place: washington
+    thread: transition-and-staff-nsc
+    follows:
+      - cal.1961-08-10.space
+    part_of: cal.1961-08-10.press-and-broadcasting
+    c: 'News conference. Kennedy on the Budget Director''s complaint of planning in State and Defense: the Director spoke of progress too; nearly every foreign problem involves several agencies; task forces on the chief ones report at least weekly to the National Security Council, and the method has improved.'
+    n: 'The President''s News Conference, [1961 Pub. Papers 553](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=611), at 558 (Aug. 10, 1961); [[w.cq-weekly-report]], Aug. 18, 1961, 1451. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-08-10.foreign-aid
+    when: Aug. 10
+    date: '1961-08-10'
+    time: 1961-08-10T14:00Z
+    place: washington
+    thread: foreign-aid
+    also: [congress]
+    follows:
+      - cal.1961-08-10.transition-and-staff-nsc
+    part_of: cal.1961-08-10.press-and-broadcasting
+    c: 'News conference. Asked whether officials blamed by committee reports for aid in Peru and Laos, Achilles, Atwood and Parsons, should go: Kennedy hopes for a better administration under the pending bill, five new area administrators and 45 to 50 new country heads; he sees nothing in the two he knows that questions their integrity and is satisfied they can meet their responsibilities.'
+    n: 'The President''s News Conference, [1961 Pub. Papers 553](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=611), at 558–559 (Aug. 10, 1961); [[w.cq-weekly-report]], Aug. 18, 1961, 1451. CQ prints the first name as Theodore Gillis and the second as Roland Atwood; the Papers Theodore Achilles and Rollin Atwood. Names: Kennedy, Achilles, Atwood, Parsons.'
+    tags: [name:kennedy-john-f, name:achilles-theodore-c, name:atwood-rollin-s, name:parsons-j-graham]
+  - id: cal.1961-08-10.trade
+    when: Aug. 10
+    date: '1961-08-10'
+    time: 1961-08-10T14:00Z
+    place: washington
+    thread: trade
+    also: [foreign-aid]
+    follows:
+      - cal.1961-08-10.defense-2
+    part_of: cal.1961-08-10.press-and-broadcasting
+    c: News conference. Asked about Bridges's amendment to deny aid to countries exporting strategic goods to Soviet-dominated countries, Kennedy says its language is somewhat like the Battle Act's and he will read it before judging.
+    n: 'The President''s News Conference, [1961 Pub. Papers 553](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=611), at 560 (Aug. 10, 1961); [[w.cq-weekly-report]], Aug. 18, 1961, 1452. Names: Kennedy, Bridges.'
+    tags: [name:kennedy-john-f, name:bridges-henry-s]
+  - id: cal.1961-08-10.immigration
+    when: Aug. 10
+    date: '1961-08-10'
+    time: 1961-08-10T14:00Z
+    place: washington
+    thread: immigration
+    also: [congress]
+    follows:
+      - cal.1961-08-10.trade
+    part_of: cal.1961-08-10.press-and-broadcasting
+    c: 'News conference. Kennedy: the administration has consulted Walter and others on improving the immigration laws and will continue to.'
+    n: 'The President''s News Conference, [1961 Pub. Papers 553](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=611), at 560 (Aug. 10, 1961); [[w.cq-weekly-report]], Aug. 18, 1961, 1452. Names: Kennedy, Walter.'
+    tags: [name:kennedy-john-f, name:walter-francis-e]
+  - id: cal.1961-08-10.atomic-power
+    when: Aug. 10
+    date: '1961-08-10'
+    place: washington
+    thread: atomic-power
+    also: [defense]
+    c: Executive Order 10956 amends Order 10841, restoring the President's 15 days to review and veto Defense or Atomic Energy Commission plans to share atomic energy information with foreign powers.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1452. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-08-10.crime-and-hijacking-5
+    when: Aug. 10
+    date: '1961-08-10'
+    place: st-louis
+    thread: crime-and-hijacking
+    also: [congress]
+    c: The American Bar Association's House of Delegates endorses seven proposals of Robert Kennedy against organized crime and racketeering; only one, H.R. 468 broadening the Fugitive Felon Act, has been acted on in Congress.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1431. Names: Kennedy.'
+    tags: [name:kennedy-robert-f]
+  - id: cal.1961-08-10.elections-1962
+    when: Aug. 10
+    date: '1961-08-10'
+    thread: elections-1962
+    also: [states-and-cities]
+    c: Lausche says he will seek re-election to the Senate from Ohio in 1962.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1440. Names: Lausche.'
+    tags: [name:lausche-frank-j, state:oh, ok:fields-place]
+  - id: cal.1961-08-10.conservation
+    when: Aug. 10
+    date: '1961-08-10'
+    place: washington
+    thread: conservation
+    also: [congress]
+    c: 'Kennedy signs six park bills: the Lassen lands (P.L. 87-129), Natchez Trace (87–131), Tupelo battlefield (87–133), Fort Necessity (87–134), a $35,000 Blue Ridge Parkway survey (87–135) and the Wupatki land exchange (87–136).'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-08-10.congress-2
+    when: Aug. 10
+    date: '1961-08-10'
+    place: washington
+    thread: congress
+    c: Kennedy signs the legislative branch appropriation for fiscal 1962, H.R. 7208, Public Law 87-130.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-08-10.trade-2
+    when: Aug. 10
+    date: '1961-08-10'
+    place: washington
+    thread: trade
+    also: [congress]
+    c: Kennedy signs H.R. 6611, Public Law 87-132, temporarily cutting returning residents' duty-free exemption to $100.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-08-10.veterans
+    when: Aug. 10
+    date: '1961-08-10'
+    place: washington
+    thread: veterans
+    also: [congress]
+    follows:
+      - cal.1961-07-21.veterans
+    c: 'The Senate Labor Committee reports S. 349 (S. Rept. 700), the Veterans'' Readjustment Assistance Act: education and training grants, guaranteed and direct loans for homes, farmland, livestock and farm machinery, for veterans of Jan. 31, 1955–July 1, 1963, with more than 180 days'' service, and vocational rehabilitation for the disabled, to June 30, 1973, with no end date for the disabled. The administration opposes it except the rehabilitation. The report: over 4.5 million veterans by 1973, placed at an "extreme disadvantage" by unemployment; the earlier GI bills had a "profound and beneficial effect."'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1453. Names: Yarborough.'
+    tags: [name:yarborough-ralph]
+  - id: cal.1961-08-10.veterans-2
+    when: Aug. 10
+    date: '1961-08-10'
+    place: washington
+    thread: veterans
+    also: [congress]
+    c: 'In minority views Goldwater, Prouty and Tower call S. 349 a "radical departure" from wartime benefits: peacetime veterans adjust more easily, aid should rest on need, the loans are not needed; they would extend rehabilitation for service-connected disabilities.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1453. Names: Goldwater, Prouty, Tower.'
+    tags: [name:goldwater-barry-m, name:prouty-winston-l, name:tower-john-g]
+  - id: cal.1961-08-10.transportation-3
+    when: Aug. 10
+    date: '1961-08-10'
+    place: washington
+    thread: transportation
+    also: [congress, railroads]
+    c: 'Against S. 1197: Randall Chase of Chase & Co., Sanford, Florida, fruit and vegetables, praising piggyback service and foreseeing a "penalty to the producers"; Cowles of the Freight Rate Service Co., Kansas City.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1455. Names: Chase, Cowles.'
+    tags: [name:randall-chase, name:lee-r-cowles]
+  - id: cal.1961-08-10.economy
+    when: Aug. 10
+    date: '1961-08-10'
+    place: washington
+    thread: economy
+    also: [congress]
+    c: The House Interstate and Foreign Commerce Committee reports H.J. Res. 438 (H. Rept. 882), $750,000 for a special SEC inquiry into the rules of the stock exchanges and over-the-counter trading.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1455.'
+  - id: cal.1961-08-10.jobs-and-wages
+    when: Aug. 10
+    date: '1961-08-10'
+    place: washington
+    thread: jobs-and-wages
+    also: [congress]
+    follows:
+      - cal.1961-07-31.jobs-and-wages
+    c: 'House Education and Labor reports H.R. 8399 (H. Rept. 879), a two-year program to retrain the unemployed, $100,470,000 for fiscal 1962 and $161,887,000 for 1963, the government paying half of private and all of state costs; four years and half of moving costs cut from the request, allowances held to unemployment pay instead of $46; the Labor Secretary to test, counsel, select and place trainees, arrange on-the-job training and report on manpower, Health, Education and Welfare to widen vocational courses with the States. Its report: to meet chronic unemployment and automation.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1457.'
+  - id: cal.1961-08-10.jobs-and-wages-2
+    when: Aug. 10
+    date: '1961-08-10'
+    place: washington
+    thread: jobs-and-wages
+    also: [congress]
+    c: 'Minority views by Hiestand, Bruce, Ashbrook and Martin: a "hodgepodge" of federal training programs, unworkable, part of an "unprecedented reach for power" by Goldberg. Supplemental views by Kearns, Frelinghuysen, Ayres, Griffin, Quie, Goodell and Garland: support if every State must let trainees draw unemployment pay.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1457. Names: Hiestand, Bruce, Ashbrook, Martin, Goldberg, Kearns, Frelinghuysen, Ayres, Griffin, Quie, Goodell, Garland.'
+    tags: [name:hiestand-edgar-w, name:bruce-donald-c, name:ashbrook-john-m, name:martin-david-t, name:goldberg-arthur-j, name:kearns-carroll-d, name:frelinghuysen-peter-h-jr, name:ayres-william-h, name:griffin-robert-p, name:quie-albert-h, name:goodell-charles-e, name:garland-peter-a]
+  - id: cal.1961-08-10.farm
+    when: Aug. 10
+    date: '1961-08-10'
+    place: washington
+    thread: farm
+    also: [congress]
+    c: 'Farm bills introduced: Ikard, H.R. 8638, like H.R. 8587.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Ikard.'
+    tags: [name:ikard-frank-n]
+  - id: cal.1961-08-10.states-and-cities
+    when: Aug. 10
+    date: '1961-08-10'
+    place: washington
+    thread: states-and-cities
+    also: [congress]
+    c: 'District of Columbia and Indian bills introduced: Bible, by request, S. 2402, repealing two Revised Statutes sections on the District; to District of Columbia.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Bible.'
+    tags: [name:bible-alan-h]
+  - id: cal.1961-08-10.defense-3
+    when: Aug. 10
+    date: '1961-08-10'
+    place: washington
+    thread: defense
+    also: [congress]
+    c: 'Defense bills introduced: Philbin, H.R. 8640, loans of rifles to recognized veterans'' organizations; to Armed Services.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Philbin.'
+    tags: [name:philbin-philip-j]
+  - id: cal.1961-08-10.economy-2
+    when: Aug. 10
+    date: '1961-08-10'
+    place: washington
+    thread: economy
+    also: [congress]
+    c: 'Economic regulation bills introduced: Pastore, by request, S. 2400, regulating the broadcasting networks under the Communications Act; to Commerce. Halpern, H.R. 8636, route maps and weather information for air passengers; to Interstate and Foreign Commerce. Addonizio, H.R. 8647, wider savings and loan investment powers; to Banking and Currency. Halpern, H.R. 8651, aircraft noise and Idlewild traffic rules; to Interstate and Foreign Commerce. Widnall, H.R. 8654, like H.R. 8647.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Pastore, Halpern, Addonizio, Widnall.'
+    tags: [name:pastore-john-o, name:halpern-seymour, name:addonizio-hugh-j, name:widnall-william-b]
+  - id: cal.1961-08-10.school-aid-2
+    when: Aug. 10
+    date: '1961-08-10'
+    place: washington
+    thread: school-aid
+    also: [congress]
+    c: 'Education bills introduced: Edith Green, H.R. 8635, aid for academic buildings, undergraduate scholarships, and amending P.L. 815 and 874; to Education and Labor.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Edith Green.'
+    tags: [name:green-edith]
+  - id: cal.1961-08-10.foreign-aid-2
+    when: Aug. 10
+    date: '1961-08-10'
+    place: washington
+    thread: foreign-aid
+    also: [congress]
+    c: 'Bills introduced on foreign affairs: Slack, H.R. 8644, like H.R. 8465. Charles Teague, H.R. 8645, like H.R. 8465. Kerr, S. Res. 194, on recovering American airplanes illegally held in Cuba; to Foreign Relations.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Slack, Charles Teague, Kerr.'
+    tags: [name:slack-john-m-jr, name:teague-charles-m, name:kerr-robert-s]
+  - id: cal.1961-08-10.economy-3
+    when: Aug. 10
+    date: '1961-08-10'
+    place: washington
+    thread: economy
+    also: [congress]
+    c: 'Government operations bills introduced: Elmer Hoffman, H.R. 8637, at least 10 percent of net receipts yearly to debt reduction until the debt is paid; to Government Operations. Zablocki, H.R. 8646, selling federal surplus property to States; to Government Operations. Fascell, H.R. 8655, like H.R. 8603.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Elmer Hoffman, Zablocki, Fascell.'
+    tags: [name:hoffman-elmer-j, name:zablocki-clement-j, name:fascell-dante-b]
+  - id: cal.1961-08-10.labor
+    when: Aug. 10
+    date: '1961-08-10'
+    place: washington
+    thread: labor
+    also: [congress]
+    c: 'A labor bill introduced: Francis Case, S. 2401, making it an unfair labor practice to strike an industry whose interruption the President certifies would impair national security; to Labor and Public Welfare.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Francis Case.'
+    tags: [name:case-francis-h]
+  - id: cal.1961-08-10.transition-and-staff
+    when: Aug. 10
+    date: '1961-08-10'
+    place: washington
+    thread: transition-and-staff
+    also: [congress]
+    c: 'Civil service and postal bills introduced: Glenn, H.R. 8634, like H.R. 8605. Corbett, H.R. 8648, like H.R. 8565. Corbett, H.R. 8649, like H.R. 8564. Pillion, H.R. 8656, cutting nondefense personnel by 10 percent; to Post Office and Civil Service.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Glenn, Corbett, Pillion.'
+    tags: [name:glenn-milton-w, name:corbett-robert-j, name:pillion-john-r]
+  - id: cal.1961-08-10.conservation-2
+    when: Aug. 10
+    date: '1961-08-10'
+    place: washington
+    thread: conservation
+    also: [congress]
+    c: 'Lands and public works bills introduced: Hart, S. 2399, a Frederick Douglass National Memorial in the District; to Interior and Insular Affairs. Garland, H.R. 8633, improving Portland Harbor, Maine; to Public Works. Diggs, H.R. 8650, a Frederick Douglass National Memorial in the District; to Interior and Insular Affairs.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Hart, Garland, Diggs.'
+    tags: [name:hart-philip-a, name:garland-peter-a, name:diggs-charles-c-jr]
+  - id: cal.1961-08-10.economy-4
+    when: Aug. 10
+    date: '1961-08-10'
+    place: washington
+    thread: economy
+    also: [congress]
+    c: 'Tax and tariff bills introduced: Keith, H.R. 8639, like H.R. 8464. Cecil King, H.R. 8652, tax treatment of losses in converting from streetcars to buses; to Ways and Means. Cecil King, H.R. 8653, the foreign tax credit where exchange rates differ and conversion is barred; to Ways and Means.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Keith, Cecil King.'
+    tags: [name:keith-hastings, name:king-cecil-r]
+  - id: cal.1961-08-10.transportation-2
+    when: Aug. 10
+    date: '1961-08-10'
+    place: washington
+    thread: transportation
+    also: [congress]
+    c: 'Transportation bills introduced: Boykin, H.R. 8632, exchange of vessels under the Merchant Marine Act; to Merchant Marine and Fisheries.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Boykin.'
+    tags: [name:boykin-frank-w]
+  - id: cal.1961-08-10.veterans-3
+    when: Aug. 10
+    date: '1961-08-10'
+    place: washington
+    thread: veterans
+    also: [congress]
+    c: 'Veterans bills introduced: Saylor, H.R. 8641, effective dates of awards; to Veterans'' Affairs. Saylor, H.R. 8642, no cut in pension during hospitalization for some veterans with a wife or child; to Veterans'' Affairs. Tupper, H.R. 8643, medical care for veterans of Mexican service of 1914–17 as for World War I; to Veterans'' Affairs. Saylor, by request, H.R. 8657, a title 38 section (359) effective on enactment; to Veterans'' Affairs.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Saylor, Tupper.'
+    tags: [name:saylor-john-p, name:tupper-stanley-r]
+  - id: cal.1961-08-10.antisubversion
+    when: Aug. 10
+    date: '1961-08-10'
+    place: washington
+    thread: antisubversion
+    also: [congress]
+    c: 'Measures introduced on Communism and Cuba: Poff, H.J. Res. 528, like H.J. Res. 524. Hiestand, H. Con. Res. 367, on recovering the aircraft seized and taken to Havana on July 24; to Foreign Affairs.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Poff, Hiestand.'
+    tags: [name:poff-richard-h, name:hiestand-edgar-w]
   - id: cal.1961-08-11.japan-and-korea
     when: Aug. 11
     date: '1961-08-11'
@@ -5857,6 +7012,144 @@ entries:
     c: 'CQ''s boxscore of major legislation in the 87th Congress, as of Aug. 11: Senate 64 Democrats, 36 Republicans; House 263 Democrats, 174 Republicans, no vacancy; 25 measures, of which 14 are public law and the OECD convention ratified.'
     n: '[[w.cq-weekly-report]], Aug. 11, 1961, ii.'
     tags: [boxscore:1961-08-11, ok:fields-place]
+  - id: cal.1961-08-11.foreign-aid-2
+    when: Aug. 11
+    date: '1961-08-11'
+    place: washington
+    thread: foreign-aid
+    also: [congress]
+    c: 'Senate rejects Byrd''s amendment to S. 1983, which would have allowed the five-year Development Loan Fund authorization the President asked but required annual appropriation of the money, 39–56: Democrats 16–46, Republicans 23–10. A nay supported the President.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1425, 1460. Ten Republicans joined 46 Democrats in opposing; of the 16 Democrats for it most were from the South (1425). CQ: 30 Republicans voted for long-term funding in 1957 when Eisenhower asked it; seven supported it again in 1959. Names: Byrd.'
+    tags: [name:byrd-harry-f]
+  - id: cal.1961-08-11.draft
+    when: Aug. 11
+    date: '1961-08-11'
+    place: washington
+    thread: draft
+    also: [defense, berlin-and-vienna]
+    c: Executive Order 10957 authorizes the Secretary of Defense to order up to 250,000 Ready Reservists to 12 months' active duty and to extend for up to 12 months obligations expiring before July 1, 1962.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1452. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-08-11.american-indians
+    when: Aug. 11
+    date: '1961-08-11'
+    place: washington
+    thread: american-indians
+    c: Kennedy writes President Basil Williams of the Seneca Nation why the Government will go on building the Kinzua Dam on the Allegheny, partly on Seneca land, and promises help to those relocated.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1452. Names: Kennedy, Williams.'
+    tags: [name:kennedy-john-f, name:basil-williams]
+  - id: cal.1961-08-11.right-and-the-military
+    when: Aug. 11
+    date: '1961-08-11'
+    place: washington
+    thread: right-and-the-military
+    also: [congress]
+    c: Bridges says of the memorandum and the new Defense directives that the Armed Services Committee, which "has jurisdiction in this field," should investigate the background of the whole question.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1433. Names: Bridges, Fulbright.'
+    tags: [name:bridges-henry-s, name:fulbright-j-william]
+  - id: cal.1961-08-11.alabama
+    when: Aug. 11
+    date: '1961-08-11'
+    place: alabama
+    thread: alabama
+    also: [elections-1962, states-and-cities]
+    follows:
+      - cal.1961-08-04.alabama
+    c: 'The Alabama House approves the bill, completing it, after angry protest meetings in Birmingham; the *Birmingham News*: some three-quarters of a million people would "lose their collective voice in Congress," the overrepresented Black Belt forcing through the "chop-up." Birmingham leaders say they will attack it in federal court, the legislature itself not redistricted since 1901; George Huddleston Jr. of Jefferson must retire or run in Roberts''s, Elliott''s, Rains''s or Selden''s district.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1440. Names: Huddleston, Roberts, Elliott, Rains, Selden.'
+    tags: [name:huddleston-george-jr, name:roberts-kenneth-a, name:elliott-carl-a, name:rains-albert-m, name:selden-armistead-i-jr, state:al, city:birmingham]
+  - id: cal.1961-08-11.jobs-and-wages
+    when: Aug. 11
+    date: '1961-08-11'
+    place: washington
+    thread: jobs-and-wages
+    also: [congress]
+    c: Kennedy signs S. 1815, Public Law 87-137, providing one more Assistant Secretary of Labor.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-08-11.transportation
+    when: Aug. 11
+    date: '1961-08-11'
+    place: washington
+    thread: transportation
+    also: [congress, railroads]
+    c: 'Hutchinson, chairman of the Interstate Commerce Commission, opposes S. 1197: the law gives proper flexibility, and the bill would create uncertainty and make it weigh factors of no relevance; grain farmers'' representatives and Studebaker-Packard also oppose. Senate Commerce concludes its hearings.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1455. Names: Hutchinson. Check: the day of the grain farmers'' and Studebaker-Packard''s opposition.'
+    tags: [name:hutchinson-everett]
+  - id: cal.1961-08-11.school-aid-3
+    when: Aug. 11
+    date: '1961-08-11'
+    place: washington
+    thread: school-aid
+    also: [congress]
+    follows:
+      - cal.1961-08-09.school-aid-2
+    c: 'The Senate Labor Committee approves S. 2393, 11–1, Javits dissenting; it rejects Goldwater''s three-year extension, 10–2. Ribicoff, asked by newsmen: "We are not giving up," to try "until the last gavel falls." Javits in the Senate restates that the administration is surrendering its whole position; Morse: the responsibility rests "squarely on the shoulders" of the House Democratic leadership.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1456. Names: Javits, Goldwater, Ribicoff, Morse.'
+    tags: [name:javits-jacob-k, name:goldwater-barry-m, name:ribicoff-abraham, name:morse-wayne]
+  - id: cal.1961-08-11.cities-and-housing
+    when: Aug. 11
+    date: '1961-08-11'
+    place: washington
+    thread: cities-and-housing
+    also: [congress]
+    c: 'Senate Government Operations orders S. 1633, a Department of Urban Affairs and Housing, reported, 5–2, McClellan and Ervin against (Mundt and Carl Curtis absent): the Housing and Home Finance Agency, public housing, the FHA intact and FNMA moved into it, a Secretary with three assistant secretaries, an Under Secretary, general counsel and administrative assistant secretary; the FHA Administrator kept, named by the President with the Senate; the Secretary to study housing and urban development, advise the President, help States and localities plan and coordinate federal programs; an urban area any city or township; to take effect 60 days after enactment.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1457. Names: McClellan, Ervin, Mundt, Curtis.'
+    tags: [name:mcclellan-john-l, name:ervin-sam-j-jr, name:mundt-karl-e, name:curtis-carl-t]
+  - id: cal.1961-08-11.school-aid-2
+    when: Aug. 11
+    date: '1961-08-11'
+    place: washington
+    thread: school-aid
+    also: [lobbying]
+    c: The Citizens Committee for the Extension of the National Defense Education Act, about 15 persons prominent in science and education, forms under Hecht to press for a one-year extension through June 30, 1963, so as not to slacken while the revision bills are stalled; it registers as a lobby. Its organizers include Benton, Flemming, Folsom, Locker, Anna Rosenberg and Charles Taft.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1458. Names: Hecht, Benton, Flemming, Folsom, Locker, Rosenberg, Taft.'
+    tags: [name:george-j-hecht, name:benton-william, name:flemming-arthur-s, name:folsom-marion-b, name:bernard-locker, name:rosenberg-anna-m, name:taft-charles-p]
+  - id: cal.1961-08-11.farm
+    when: Aug. 11
+    date: '1961-08-11'
+    place: washington
+    thread: farm
+    also: [congress]
+    c: 'Farm bills introduced: Stennis, with Eastland, S. 2403, aid to States for forestry research; to Agriculture and Forestry.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Stennis, Eastland.'
+    tags: [name:stennis-john-c, name:eastland-james-o]
+  - id: cal.1961-08-11.economy
+    when: Aug. 11
+    date: '1961-08-11'
+    place: washington
+    thread: economy
+    also: [congress]
+    c: 'Government operations bills introduced: Humphrey, S. 2409, selling certain federal surplus property to States; to Government Operations.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Humphrey.'
+    tags: [name:humphrey-hubert-h]
+  - id: cal.1961-08-11.conservation
+    when: Aug. 11
+    date: '1961-08-11'
+    place: washington
+    thread: conservation
+    also: [congress]
+    c: 'Lands and public works bills introduced: Gore, with Kefauver, S. 2405, flood control on the Stones River, Tennessee; to Public Works. Burdick, S. 2411, altering the Minot, North Dakota, federal building; to Public Works. Burdick, S. 2412, renaming Garrison Reservoir Lake Garrison; to Public Works.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Gore, Kefauver, Burdick.'
+    tags: [name:gore-albert-sr, name:kefauver-estes, name:burdick-quentin-n]
+  - id: cal.1961-08-11.social-security
+    when: Aug. 11
+    date: '1961-08-11'
+    place: washington
+    thread: social-security
+    also: [congress]
+    c: 'Retirement and Social Security bills introduced: Burdick, S. 2410, letting North Dakota drop student employees from Social Security coverage; to Finance.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Burdick.'
+    tags: [name:burdick-quentin-n]
+  - id: cal.1961-08-11.transportation-2
+    when: Aug. 11
+    date: '1961-08-11'
+    place: washington
+    thread: transportation
+    also: [congress]
+    c: 'Transportation bills introduced: Magnuson, by request, S. 2404, exchange of vessels under the Merchant Marine Act; to Commerce. Hill, S. 2407, exchange of vessels under the Merchant Marine Act; to Commerce.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445–1448. Names: Magnuson, Hill.'
+    tags: [name:magnuson-warren-g, name:hill-lister]
   - id: cal.1961-08-12.japan-and-korea
     when: Aug. 12
     date: '1961-08-12'
@@ -6109,15 +7402,35 @@ entries:
     c: Interior Minister Maron issues orders for the sealing of the sector border.
     n: '[[w.aapd-1961]], no. 268, 1141 n.3. To check: *Ulbricht, Chruschtschow und die Mauer*, 108–116 (cited by [[w.aapd-1961]], no. 268, 1141 n.3). Names: Maron.'
     tags: [name:karl-maron, ok:fields-place]
+  - id: cal.1961-08-12.transportation
+    when: Aug. 12
+    date: '1961-08-12'
+    place: washington
+    thread: transportation
+    also: [congress]
+    c: Kennedy appoints five temporary Federal Maritime Commissioners and Thomas E. Stakem acting Maritime Administrator, after Congress let the Maritime Board reorganization plan (No. 7) stand, to serve until permanent officers are named.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1452. Names: Kennedy, Stakem.'
+    tags: [name:kennedy-john-f, name:stakem-thomas-e-jr]
+  - id: cal.1961-08-12.conservation
+    when: Aug. 12
+    date: '1961-08-12'
+    place: washington
+    thread: conservation
+    also: [congress, economy]
+    c: The House Interior Committee reports H.R. 84 (H. Rept. 899), four years of subsidies to small domestic lead and zinc producers.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1455.'
   - id: cal.1961-08-13.berlin-and-vienna
     when: Aug. 13
     date: '1961-08-13'
     place: berlin
     thread: berlin-and-vienna
     also: [comecon, east-germany]
-    c: East Germany seals the sector border overnight.{1} Kennedy at Hyannis Port.{2} The response is a protest.{3} Rusk calls the measures a violation of Berlin's four-power status and "a flagrant violation" of free movement through the city.{4}
-    n: '[FRUS 1961–63, XIV, doc. 188](https://history.state.gov/historicaldocuments/frus1961-63v14/d188) (Grewe, Oct. 24, on the border after the day). [FRUS 1961–63, XIV, doc. 104](https://history.state.gov/historicaldocuments/frus1961-63v14/d104); [doc. 105](https://history.state.gov/historicaldocuments/frus1961-63v14/d105). [[w.schlesinger-thousand-days-1965]], 394–97; [[w.sorensen-kennedy]], 593–94; [[w.fursenko-khrushchevs-cold-war]], 383–84 (192 streets, thirty-two railway lines; the Council of Ministers agrees at 11 p.m. Aug. 12; Kennedy back from a sail); [[w.sorensen-kennedy]], 293 (Aug. 13, East Berlin closed off); [[w.selverstone-kennedy-withdrawal]], 31 (the Soviet Union and the GDR, beginning Aug. 13, stop all traffic through the center of the city); [[w.macfarquhar-origins-of-the-cultural]], III, 122 (the wall begun the night of Aug. 12–13); [[w.gaulle-lettres-notes-et-carnets-1986]], 412 (the chronology: Aug. 12-13); [[w.ddf-1962]], I, no. 55, 159 n.5; [[w.aapd-1961]], no. 268, 1144 n.13. [[w.reeves-president-kennedy]], 209–11. [[w.rusk-as-i-saw-it-1990]], 223–24 (the barriers; the protest). To check: [[w.harrison-driving-the-soviets-up]]; [[w.wilke-der-weg-zur-mauer]]; [[w.kempe-berlin-1961]]; [[w.brandt-begegnungen-und-einsichten]]; [[w.khrushchev-khrushchev-remembers]], 455 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 122 n.12). See [[cal.1961-06-03.berlin-and-vienna]]. [[w.kaplan-mcnamara-ascendancy-1961-1965]], 156–57; [[w.poole-joint-chiefs-of-staff]], 148 (the border sealed). Names: Brandt.'
+    follows:
+      - cal.1961-08-13.berlin-and-vienna-10
+    c: 'East Germany seals the sector border overnight.{1} Kennedy at Hyannis Port.{2} The response is a protest.{3} Rusk calls the measures a violation of Berlin''s four-power status and "a flagrant violation" of free movement through the city.{4} Shortly after midnight East Germany closes the whole border, "to put an end to the hostile activities of the revanchist and militarist forces of Western Germany and West Berlin," to be crossed "only with special permission"; East Germans are to give up jobs in West Berlin; barbed wire goes up and Soviet tanks and armored cars arrive; Allied access is untouched. Rusk, after consulting Kennedy, calls the "severe measures" a violation of agreements: "having denied the collective right of self-determination to the peoples of East Germany, Communist authorities are now denying the right of individuals to elect a world of free choice rather than a world of coercion."{5}'
+    n: '[FRUS 1961–63, XIV, doc. 188](https://history.state.gov/historicaldocuments/frus1961-63v14/d188) (Grewe, Oct. 24, on the border after the day). [FRUS 1961–63, XIV, doc. 104](https://history.state.gov/historicaldocuments/frus1961-63v14/d104); [doc. 105](https://history.state.gov/historicaldocuments/frus1961-63v14/d105). [[w.schlesinger-thousand-days-1965]], 394–97; [[w.sorensen-kennedy]], 593–94; [[w.fursenko-khrushchevs-cold-war]], 383–84 (192 streets, thirty-two railway lines; the Council of Ministers agrees at 11 p.m. Aug. 12; Kennedy back from a sail); [[w.sorensen-kennedy]], 293 (Aug. 13, East Berlin closed off); [[w.selverstone-kennedy-withdrawal]], 31 (the Soviet Union and the GDR, beginning Aug. 13, stop all traffic through the center of the city); [[w.macfarquhar-origins-of-the-cultural]], III, 122 (the wall begun the night of Aug. 12–13); [[w.gaulle-lettres-notes-et-carnets-1986]], 412 (the chronology: Aug. 12-13); [[w.ddf-1962]], I, no. 55, 159 n.5; [[w.aapd-1961]], no. 268, 1144 n.13. [[w.reeves-president-kennedy]], 209–11; [[w.cq-weekly-report]], Aug. 18, 1961, 1429. [[w.rusk-as-i-saw-it-1990]], 223–24 (the barriers; the protest). The order: after [[cal.1961-08-13.berlin-and-vienna-10]], [[w.cq-weekly-report]], Aug. 18, 1961, 1429 (the meeting shortly before the closing). To check: [[w.harrison-driving-the-soviets-up]]; [[w.wilke-der-weg-zur-mauer]]; [[w.kempe-berlin-1961]]; [[w.brandt-begegnungen-und-einsichten]]; [[w.khrushchev-khrushchev-remembers]], 455 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 122 n.12). See [[cal.1961-06-03.berlin-and-vienna]]. [[w.kaplan-mcnamara-ascendancy-1961-1965]], 156–57; [[w.poole-joint-chiefs-of-staff]], 148 (the border sealed). Names: Brandt.'
     src:
+      c: f025a420
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d104: 1, 2, 3'
         - 'w.schlesinger-thousand-days-1965 394–95: 1, 3'
@@ -6142,7 +7455,7 @@ entries:
         - 'w.gaulle-lettres-notes-et-carnets-1986 412: ?'
         - 'w.ddf-1962 I, no. 55, 159 n.5: 1, 2, 3'
         - 'w.aapd-1961 no. 268, 1144 n.13: 4'
-      c: e662e9d7
+        - 'w.cq-weekly-report Aug. 18, 1961, 1429: 5'
     tags: [name:kennedy-john-f, name:brandt-willy, a:polity:ddr, a:place:hyannis-port]
     time_range:
       - 1961-08-12T17:00Z
@@ -6389,8 +7702,14 @@ entries:
     date: '1961-08-13'
     thread: berlin-and-vienna
     also: [west-germany, europe-and-the-alliance, east-germany]
-    c: West Berlin's morale falls as no effective Western counteraction appears. Adenauer broadcasts an appeal for restraint but, under public pressure, calls for an embargo on all trade with the Communist bloc; Brandt becomes the spokesman of Berlin's anger, and the West Berlin Senate writes to Kennedy. To the Germans the action is an "unfriendly act" that might at other times have led to war; to the three occupying powers a deplorable act of a Soviet puppet state that risks a new East German rising, and in Washington many hail it as a major propaganda victory. None contemplates force to break down the barriers; there are prolonged consultations but no action.
-    n: '[[w.survey-of-international-affairs]], 249; [[w.aapd-1961]], no. 274, 1169 n.26. Names: Adenauer, Brandt. Check: the days of Adenauer''s broadcast and embargo call and of the Senate''s letters; the Survey gives none.'
+    c: West Berlin's morale falls as no effective Western counteraction appears. Adenauer broadcasts an appeal for restraint but, under public pressure, calls for an embargo on all trade with the Communist bloc; Brandt becomes the spokesman of Berlin's anger, and the West Berlin Senate writes to Kennedy. To the Germans the action is an "unfriendly act" that might at other times have led to war; to the three occupying powers a deplorable act of a Soviet puppet state that risks a new East German rising, and in Washington many hail it as a major propaganda victory. None contemplates force to break down the barriers; there are prolonged consultations but no action.{1} By CQ, Adenauer assures Germans that the Allies "will take the necessary measures," and says a complete trade embargo of the Communist bloc may be needed.{2}
+    n: '[[w.survey-of-international-affairs]], 249; [[w.aapd-1961]], no. 274, 1169 n.26. [[w.cq-weekly-report]], Aug. 18, 1961, 1429. Names: Adenauer, Brandt. Check: the days of Adenauer''s broadcast and embargo call and of the Senate''s letters; the Survey gives none.'
+    src:
+      c: 3b40960c
+      rows:
+        - 'w.survey-of-international-affairs 249: 1'
+        - 'w.aapd-1961 no. 274, 1169 n.26: 1'
+        - 'w.cq-weekly-report Aug. 18, 1961, 1429: 2'
     tags: [name:adenauer-konrad, name:brandt-willy]
   - id: cal.1961-08-13.berlin-and-vienna-6
     when: Aug. 13
@@ -6463,6 +7782,14 @@ entries:
     c: East Germany publishes its ministers' decision of the day before to control its borders, West Berlin's included, with Interior and Transport Ministry ordinances on crossing between East and West Berlin and on traffic, and bars East Berliners from working in West Berlin.
     n: '[[w.aapd-1961]], no. 268, 1141–1142 n.3. To check: DzD IV/7, 7–11 (cited by [[w.aapd-1961]], no. 268, 1141 n.3).'
     tags: [polity:ddr, ok:fields-place]
+  - id: cal.1961-08-13.berlin-and-vienna-10
+    when: By Aug. 13
+    date: '1961-08-13'
+    thread: berlin-and-vienna
+    also: [east-germany]
+    c: Before the border is closed, by CQ's account, Ulbricht meets Marshal Konev, the new Soviet commander, at the city limits, and then says that East Germany's borders will be defended by Soviet and East German troops if necessary.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1429. Names: Ulbricht, Konev. Check: the day; CQ says shortly before the closing.'
+    tags: [name:ulbricht-walter, name:konev-ivan-stepanovich, ok:fields-place]
   - id: cal.1961-08-14.berlin-and-vienna
     when: Aug. 14
     date: '1961-08-14'
@@ -6492,14 +7819,15 @@ entries:
     place: washington
     thread: republican-party-congress
     also: [jobs-and-wages]
-    c: Curtis puts into the Record the final report of the House Republican Policy Committee's task force on "Employment in the Dynamic American Economy," with its staff report and four of its papers. Byrnes, the committee's chairman, had asked Rhodes to undertake the study;{1} Curtis directed it, forty-eight colleagues in two-member teams, twenty-four economists' papers. Among its recommendations, unemployment pay for workers in approved retraining.{2}
-    n: 'Curtis, [107 Cong. Rec. 15,765](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt12/pdf/GPO-CRECB-1961-pt12-2-2.pdf#page=46) (1961) (Aug. 14, 1961). [[w.sundquist-politics-and-policy]], 86 (the study; its stress on skills). The House sat from noon to 6:05 p.m.: [Daily Digest, D5](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=3), [D460](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=458). Names: Curtis, Byrnes, Rhodes.'
+    c: Curtis puts into the Record the final report of the House Republican Policy Committee's task force on "Employment in the Dynamic American Economy," with its staff report and four of its papers. Byrnes, the committee's chairman, had asked Rhodes to undertake the study;{1} Curtis directed it, forty-eight colleagues in two-member teams, twenty-four economists' papers. Among its recommendations, unemployment pay for workers in approved retraining.{2} CQ counts 20 separate proposals, aimed at "maximum employment in America"; the group had studied the papers and discussed them on the floor in July and August.{3}
+    n: 'Curtis, [107 Cong. Rec. 15,765](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt12/pdf/GPO-CRECB-1961-pt12-2-2.pdf#page=46) (1961) (Aug. 14, 1961). [[w.sundquist-politics-and-policy]], 86 (the study; its stress on skills); [[w.cq-weekly-report]], Aug. 18, 1961, 1444. The House sat from noon to 6:05 p.m.: [Daily Digest, D5](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=3), [D460](https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt18/pdf/GPO-CRECB-1961-pt18-1.pdf#page=458). Names: Curtis, Byrnes, Rhodes.'
     src:
-      c: 022cb864
+      c: 293389b8
       rows:
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt12/pdf/GPO-CRECB-1961-pt12-2-2.pdf#page=46: 1, 2'
         - 'w.sundquist-politics-and-policy 86: 1'
         - 'via w.sundquist-politics-and-policy 86 n.61: 1'
+        - 'w.cq-weekly-report Aug. 18, 1961, 1444: 3'
     tags: [name:curtis-thomas-b, name:byrnes-john-w, name:rhodes-john-j]
     time_range:
       - 1961-08-14T16:00Z
@@ -7133,6 +8461,119 @@ entries:
     thread: farm
     c: The National Flying Farmers Association meets in annual convention.
     n: '[[w.cq-weekly-report]], Aug. 11, 1961, 1418. Check: that it took place as announced.'
+  - id: cal.1961-08-14.foreign-aid
+    when: Aug. 14
+    date: '1961-08-14'
+    place: washington
+    thread: foreign-aid
+    also: [congress]
+    c: 'Fulbright in the Senate: he has learned from his legal advisers that a section of the committee bill already lets Congress block individual loans by concurrent resolution.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1425. Names: Fulbright.'
+    tags: [name:fulbright-j-william]
+  - id: cal.1961-08-14.foreign-aid-2
+    when: Aug. 14
+    date: '1961-08-14'
+    place: washington
+    thread: foreign-aid
+    also: [congress]
+    c: Fulbright offers to support Hickenlooper's amendment restating the Government Corporations Control Act, annual appropriation of administrative funds, and requiring a yearly vote on the Development Loan Fund budget, approving it or limiting it for "unusual circumstances involving considerations of important national policy." His word that it merely restates the Act brings confusion and suspension of debate pending a legal reading.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1425. Names: Fulbright, Hickenlooper.'
+    tags: [name:fulbright-j-william, name:hickenlooper-bourke-b]
+  - id: cal.1961-08-14.foreign-aid-3
+    when: Aug. 14
+    date: '1961-08-14'
+    place: washington
+    thread: foreign-aid
+    also: [congress]
+    c: The House begins debate on the foreign aid bill, H.R. 8400; eight hours of general debate turn on the President's five-year borrowing authority for development loans.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1426.'
+  - id: cal.1961-08-14.economy
+    when: Aug. 14
+    date: '1961-08-14'
+    place: washington
+    thread: economy
+    also: [congress]
+    c: 'House and Senate conferees on the Treasury–Post Office bill, H.R. 5954, report: the Treasury $16.9 million over the House and $10.5 million under the Senate, $12 million more for the Internal Revenue Service than the House voted, $17,416,000 under the request, the largest cut $10,833,000 in Coast Guard construction; the Reconstruction Finance Corporation''s liquidation funds cut from $65,000 to $35,000, the liquidation to end by Dec. 31; the House figures for the Post Office, $18.4 million under the Senate.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1427.'
+  - id: cal.1961-08-14.electoral-college
+    when: Aug. 14
+    date: '1961-08-14'
+    place: washington
+    thread: electoral-college
+    also: [congress]
+    follows:
+      - cal.1961-08-10.electoral-college
+    c: 'House passes H.R. 8444 (H. Rept. 895) by voice, implementing the 23rd Amendment: District electors (three) chosen by citizens 21 and resident a year, neither incompetent nor felons; registration renewed each presidential year, closing 45 days before; absentee voting only for military and government staff abroad; parties that have elected a President since 1950 on the ballot automatically, others by petition of 5 percent of registered voters; position by lot; voting by ballot, machine or both; each party to choose its nominees for elector its own way, electors to be District voters. Rejects by voice Clare Hoffman''s amendment for the candidate''s picture atop each party''s list.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1427–1428. Names: Hoffman.'
+    tags: [name:hoffman-clare-e]
+  - id: cal.1961-08-14.immigration
+    when: Aug. 14
+    date: '1961-08-14'
+    place: washington
+    thread: immigration
+    also: [congress]
+    follows:
+      - cal.1961-07-28.immigration
+    c: 'Senate passes S. 2237 by voice, extending to June 30, 1963, the non-quota admission of eligible alien orphans under 14 adopted by citizens, the Attorney General to investigate the parents first. Keating: a separate bill is needed, the House Foreign Affairs Committee having struck the rider from S. 1154; two years give time to make the program permanent.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1428. The program, begun in the Displaced Persons Act of 1948, last extended by P.L. 86-648, expired June 30. Names: Keating.'
+    tags: [name:keating-kenneth-b]
+  - id: cal.1961-08-14.foreign-aid-4
+    when: Aug. 14
+    date: '1961-08-14'
+    place: washington
+    thread: foreign-aid
+    also: [congress]
+    c: Kennedy sends Congress the Food for Peace report for the first half of 1961; McGovern, its director, says the program reached 60 million people in over 90 countries.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1452. Names: Kennedy, McGovern.'
+    tags: [name:kennedy-john-f, name:mcgovern-george]
+  - id: cal.1961-08-14.berlin-and-vienna-22
+    when: Aug. 14
+    date: '1961-08-14'
+    place: washington
+    thread: berlin-and-vienna
+    also: [congress]
+    c: Mansfield advocates a "keep our shirts on" policy and calls for immediate negotiations on Berlin.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1429. Names: Mansfield.'
+    tags: [name:mansfield-mike]
+  - id: cal.1961-08-14.draft
+    when: Aug. 14
+    date: '1961-08-14'
+    place: washington
+    thread: draft
+    also: [defense, berlin-and-vienna]
+    c: The Navy will keep 80 officers and 1,600 enlisted men due out in September six months to a year longer, and from October through June 1962 extend up to 400 officers and 2,800 men a month, an increase in all of 2,800 officers and 24,000 men.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1430.'
+  - id: cal.1961-08-14.defense
+    when: Aug. 14
+    date: '1961-08-14'
+    place: washington
+    thread: defense
+    also: [congress, farm]
+    c: 'Kennedy asks Congress for a $73.2 million supplemental civil defense appropriation: $47.2 million to Agriculture to move 126 million bushels of federal wheat to 194 metropolitan target areas that could run short after an attack, about 34 million bushels being near them already; $26 million to HEW to enlarge a $200 million medical stockpile at 1,900 emergency hospitals.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1431. Names: Kennedy. Check: CQ says 194 areas; its list as printed gives fewer names (191 as counted here).'
+    gloss:
+      title: The record
+      text:
+        - 'The Department of Agriculture''s list of the metropolitan target areas, by State, as CQ prints it, its misprints (Laurence, Joilet, Wikes-Barre, Hubbock) put right ([[w.cq-weekly-report]], Aug. 18, 1961, 1431). Alabama: Birmingham, Huntsville, Mobile, Montgomery, Tuscaloosa. Alaska: Anchorage, Fairbanks. Arizona: Phoenix, Tucson. Arkansas: Little Rock and North Little Rock. California: Bakersfield, Fresno, Los Angeles-Long Beach, Pomona-Ontario, Sacramento, San Bernardino-Riverside, San Diego, San Francisco-Oakland, San Jose, Santa Barbara, Stockton. Colorado: Colorado Springs, Denver, Pueblo. Connecticut: Bridgeport, Hartford, New Britain, New Haven, New London, Stamford, Waterbury. Delaware: Wilmington. District of Columbia: Washington. Florida: Fort Lauderdale-Hollywood, Jacksonville, Miami, Orlando, Pensacola, St. Petersburg, Tampa, West Palm Beach. Georgia: Atlanta, Augusta, Columbus, Macon, Savannah. Hawaii: Honolulu. Illinois: Champaign-Urbana, Chicago, Davenport-Rock Island-Moline, Decatur, Joliet, Peoria, Rockford, Springfield. Indiana: Evansville, Fort Wayne, Gary-Hammond-East Chicago, Indianapolis, Muncie, South Bend, Terre Haute. Iowa: Cedar Rapids, Des Moines, Sioux City, Waterloo. Kansas: Topeka, Wichita. Kentucky: Lexington, Louisville. Louisiana: New Orleans, Shreveport. Maine: Portland. Maryland: Baltimore. Massachusetts: Boston, Brockton, Fall River, Lawrence-Haverhill, Lowell, New Bedford, Springfield-Chicopee-Holyoke, Worcester. Michigan: Ann Arbor, Bay City, Detroit, Flint, Grand Rapids, Jackson, Kalamazoo, Lansing, Saginaw, Muskegon-Muskegon Heights. Minnesota: Duluth-Superior, Minneapolis-St. Paul. Mississippi: Jackson. Missouri: Kansas City, St. Louis, Springfield. Nebraska: Lincoln, Omaha. Nevada: Las Vegas. New Jersey: Atlantic City, Trenton (see also New York). New Mexico: Albuquerque. New York: Albany-Schenectady-Troy, Binghamton, Buffalo, New York City-northeastern New Jersey, Rochester, Syracuse, Utica-Rome. North Carolina: Asheville, Charlotte, Durham, Greensboro-High Point, Raleigh, Winston-Salem. North Dakota: Fargo-Moorhead. Ohio: Akron, Canton, Cincinnati, Cleveland, Columbus, Dayton, Hamilton, Lima, Lorain-Elyria, Springfield, Steubenville, Weirton, Toledo, Youngstown-Warren. Oklahoma: Oklahoma City, Tulsa. Oregon: Eugene, Portland. Pennsylvania: Allentown-Bethlehem-Easton, Altoona, Erie, Harrisburg, Johnstown, Lancaster, Philadelphia, Pittsburgh, Reading, Scranton, Wilkes-Barre, York. Rhode Island: Providence-Pawtucket. South Carolina: Charleston, Columbia, Greenville. Tennessee: Chattanooga, Knoxville, Memphis, Nashville. Texas: Amarillo, Austin, Beaumont, Corpus Christi, Dallas, El Paso, Fort Worth, Houston, Lubbock, San Antonio, Wichita Falls, Galveston-Texas City, Port Arthur, Waco. Utah: Ogden, Salt Lake City. Virginia: Lynchburg, Newport News-Hampton, Norfolk-Portsmouth, Richmond, Roanoke. Washington: Seattle, Spokane, Tacoma. West Virginia: Charleston, Huntington-Ashland, Wheeling. Wisconsin: Green Bay, Kenosha, Madison, Milwaukee, Racine. Puerto Rico: Mayaguez, Ponce, San Juan.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-08-14.testing
+    when: Aug. 14
+    date: '1961-08-14'
+    place: washington
+    thread: testing
+    also: [congress]
+    c: Senate Foreign Relations opens hearings, Aug. 14–16, on S. 2180, a U.S. Disarmament Agency for World Peace and Security answering to the President and the Secretary of State, to study disarmament, recommend policy and conduct negotiations. Rusk urges enactment this session, the Berlin crisis sharpening the need; the agency to be under the Secretary, not another State bureau.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1456. Names: Rusk.'
+    tags: [name:rusk-dean]
+  - id: cal.1961-08-14.testing-2
+    when: Aug. 14
+    date: '1961-08-14'
+    place: washington
+    thread: testing
+    also: [congress]
+    c: 'To the committee McCloy: nuclear war "could happen if the world does not disarm and it could happen if we disarm unwisely"; he reads Eisenhower''s June 29 letter supporting the agency. Lemnitzer: progress only "if we maintain such clear military strength." Gilpatric, AEC Commissioner Haworth and Lovett also support it.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1456. Names: McCloy, Eisenhower, Lemnitzer, Gilpatric, Haworth, Lovett.'
+    tags: [name:mccloy-john-j, name:eisenhower-dwight-d, name:lemnitzer-lyman-l, name:gilpatric-roswell-l, name:haworth-leland-j, name:lovett-robert-a]
   - id: cal.1961-08-15.transition-and-staff
     when: Aug. 15
     date: '1961-08-15'
@@ -7463,8 +8904,14 @@ entries:
     date: '1961-08-15'
     thread: berlin-and-vienna
     also: [soviet-union, east-germany]
-    c: The Western military commandants protest strongly to their Soviet opposite number at the East German closure of the border.
-    n: '[[w.survey-of-international-affairs]], 250 and n.1 (Documents, 1961, 345); [[w.akten-zur-auswartigen-politik]], no. 3, 22 n.33.'
+    c: The Western military commandants protest strongly to their Soviet opposite number at the East German closure of the border.{1}
+    n: '[[w.survey-of-international-affairs]], 250 and n.1 (Documents, 1961, 345); [[w.akten-zur-auswartigen-politik]], no. 3, 22 n.33. [[w.cq-weekly-report]], Aug. 18, 1961, 1429.'
+    src:
+      c: aca5500e
+      rows:
+        - 'w.survey-of-international-affairs 250 and n.1: ?'
+        - 'w.akten-zur-auswartigen-politik no. 3, 22 n.33: 1'
+        - 'w.cq-weekly-report Aug. 18, 1961, 1429: 1'
   - id: cal.1961-08-15.spain
     when: Aug. 15
     date: '1961-08-15'
@@ -7750,18 +9197,179 @@ entries:
     thread: labor
     c: The National Rural Letter Carriers' Association holds its 57th annual convention.
     n: '[[w.cq-weekly-report]], Aug. 11, 1961, 1418. Check: that it took place as announced.'
+  - id: cal.1961-08-15.foreign-aid-2
+    when: Aug. 15
+    date: '1961-08-15'
+    place: washington
+    thread: foreign-aid
+    also: [congress]
+    c: It is announced that under Hickenlooper's amendment the House would apparently originate a yearly appropriation for the Loan Fund's administration, that in the Senate a limit on loans would be legislation on an appropriation bill, needing suspension of the rules by two-thirds, and that the Secretary of State would agree to the amendment.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1425.'
+    tags: [name:hickenlooper-bourke-b]
+  - id: cal.1961-08-15.foreign-aid-3
+    when: Aug. 15
+    date: '1961-08-15'
+    place: washington
+    thread: foreign-aid
+    also: [congress]
+    follows:
+      - cal.1961-08-15.foreign-aid-2
+    c: 'Hickenlooper has modified his amendment: the Development Loan Fund budget to be acted on in an appropriation bill, and no loan obligations under it before Congress acts. Byrd, for it: "it seems to me that is practically the same as an annual appropriation." Fulbright will not accept it.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1425. Names: Hickenlooper, Byrd, Fulbright. Check: the day of the modification and the remarks; CQ sets them with the debate of Aug. 14 and 15.'
+    tags: [name:hickenlooper-bourke-b, name:byrd-harry-f, name:fulbright-j-william]
+  - id: cal.1961-08-15.foreign-aid-4
+    when: Aug. 15
+    date: '1961-08-15'
+    place: washington
+    thread: foreign-aid
+    also: [congress]
+    follows:
+      - cal.1961-08-15.foreign-aid-3
+    c: 'Senate adopts Dirksen''s substitute for the Hickenlooper amendment, Fulbright supporting, 52–44 (Democrats 40–22, Republicans 12–22): loans of $5 million or more to lie 30 days before the four committees, which may report a privileged concurrent resolution of disapproval, may waive the report for security and may hire staff. The amended amendment is then agreed to, 63–34 (Democrats 51–12, Republicans 12–22). The President takes no position.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1425–1426, 1460. Names: Dirksen, Hickenlooper, Fulbright.'
+    tags: [name:dirksen-everett, name:hickenlooper-bourke-b, name:fulbright-j-william]
+  - id: cal.1961-08-15.foreign-aid-5
+    when: Aug. 15
+    date: '1961-08-15'
+    place: washington
+    thread: foreign-aid
+    also: [congress, defense]
+    follows:
+      - cal.1961-08-15.foreign-aid-4
+    c: Senate rejects Ellender's amendment to cut the military assistance authorization for fiscal 1962 and 1963 from $1.8 billion to $1.3 billion, 37–58 (Democrats 26–37, Republicans 11–21).
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1426, 1460. Names: Ellender.'
+    tags: [name:ellender-allen-j]
+  - id: cal.1961-08-15.foreign-aid-6
+    when: Aug. 15
+    date: '1961-08-15'
+    place: washington
+    thread: foreign-aid
+    also: [congress]
+    follows:
+      - cal.1961-08-15.foreign-aid-5
+    c: Senate rejects Lausche's amendment cutting the Development Loan Fund's Treasury borrowing from $1,187,000,000 to $900,000,000 in fiscal 1962 and from $1.9 billion to $1.6 billion in each of the next four years, on a 46–46 tie (Democrats 20–40, Republicans 26–6).
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1426, 1460. Names: Lausche.'
+    tags: [name:lausche-frank-j]
+  - id: cal.1961-08-15.foreign-aid-7
+    when: Aug. 15
+    date: '1961-08-15'
+    place: washington
+    thread: foreign-aid
+    also: [congress, congo]
+    follows:
+      - cal.1961-08-15.foreign-aid-6
+    c: Senate rejects Ellender's amendment barring foreign aid money for more than 40 percent of the contributions to the United Nations' Congo operations, 44–51 (Democrats 21–41, Republicans 23–10); opponents say it could restrict the President's contingency fund. The President takes no position.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1426, 1460. Names: Ellender.'
+    tags: [name:ellender-allen-j]
+  - id: cal.1961-08-15.economy
+    when: Aug. 15
+    date: '1961-08-15'
+    place: washington
+    thread: economy
+    also: [congress]
+    follows:
+      - cal.1961-08-14.economy
+    c: House and Senate approve by voice the conference report on H.R. 5954 (H. Rept. 900), appropriating $5,298,765,000 to the Treasury, Post Office and Tax Court for fiscal 1962 ($4,368,500,000 the Post Office, $928,515,000 the Treasury), $73,036,000 under the request, $16,900,000 over the House and $28,866,000 under the Senate; 13,318 more employees, 9,000 of them postal. The House gives up its refusal to earmark $62.7 million for postal public services and again fails to have franked mail addressed to "Occupant" delivered in towns. Permanent appropriations, not in the bill, are estimated at $8,622,132,000, $8.5 billion of it interest on the debt. The lines and personnel follow as parts.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1427.'
+  - id: cal.1961-08-15.berlin-and-vienna-16
+    when: Aug. 15
+    date: '1961-08-15'
+    place: washington
+    thread: berlin-and-vienna
+    also: [congress, republican-party-congress]
+    c: 'Dirksen and Halleck: "important Democratic spokesmen" are clouding the President''s firm stand on Berlin; they cite Mansfield''s June 14 speech for a "free city."'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1429. Names: Dirksen, Halleck, Mansfield, Kennedy.'
+    tags: [name:dirksen-everett, name:halleck-charles-a, name:mansfield-mike, name:kennedy-john-f]
+  - id: cal.1961-08-15.draft
+    when: Aug. 15
+    date: '1961-08-15'
+    place: washington
+    thread: draft
+    also: [defense, berlin-and-vienna]
+    c: The Air Force says it has asked 28,000 officers and men to volunteer for another year and will keep enough of the rest involuntarily to make up the total.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1430.'
+  - id: cal.1961-08-15.freedom-rides
+    when: Aug. 15
+    date: '1961-08-15'
+    place: washington
+    thread: freedom-rides
+    also: [civil-rights-the-executive, transportation]
+    c: 'The Interstate Commerce Commission hears for a day Robert Kennedy''s request to ban segregation in interstate bus terminals, buses and nearby restaurants: the Justice Department, the NAACP and, as CQ names it, the Christian Leadership Council for it; the bus companies, saying it goes beyond the Commission''s authority and may mean a "serious loss of business," and Southern States against, Mississippi calling it "an unwarranted intrusion."'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1430. Names: Kennedy.'
+    tags: [name:kennedy-robert-f]
+  - id: cal.1961-08-15.trade-3
+    when: Aug. 15
+    date: '1961-08-15'
+    place: washington
+    thread: trade
+    also: [white-house, congress]
+    c: Kennedy appoints Howard C. Petersen, a Philadelphia Republican and Assistant Secretary of War from 1945 to 1947, Special Assistant to draw up proposals to extend the reciprocal trade program, which expires June 30, 1962, and coordinate trade policy; CQ calls it the opening of a campaign for new tariff-cutting powers from a Congress growing more protectionist.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1430. Names: Kennedy, Petersen.'
+    tags: [name:kennedy-john-f, name:howard-c-petersen]
+  - id: cal.1961-08-15.testing
+    when: Aug. 15
+    date: '1961-08-15'
+    place: washington
+    thread: testing
+    also: [congress]
+    c: 'Lodge: the negotiator needs "imaginative, energetic and timely backing" in Washington, and the West "a sort of Free World High Command," the Soviet chief aim being to destroy the alliance. Herter: the agency would show uncommitted nations that the United States cares about disarmament. Gruenther: it would convince many peoples "we are not a warlike group."'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1456. Names: Lodge, Herter, Gruenther.'
+    tags: [name:lodge-henry-cabot, name:herter-christian-a, name:gruenther-alfred-m]
+  - id: cal.1961-08-15.school-aid
+    when: Aug. 15
+    date: '1961-08-15'
+    place: washington
+    thread: school-aid
+    also: [congress]
+    follows:
+      - cal.1961-08-11.school-aid-3
+    c: 'The Senate Labor Committee reports S. 2393 (S. Rept. 743): about $312 million a year to some 3,800 districts to June 30, 1962, the Indian children payments up from $40 to $60 million, American Samoa added; one year only, the needs to be tied to general aid, which a majority expects the 87th Congress to enact. Javits: passing it gives away the only aid even its opponents must have.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1456. Names: Javits.'
+    tags: [name:javits-jacob-k]
+  - id: cal.1961-08-15.economy-2
+    when: Aug. 15
+    date: '1961-08-15'
+    place: washington
+    thread: economy
+    also: [congress]
+    part_of: cal.1961-08-15.economy
+    c: 'H.R. 5954, the Treasury as sent to the President: Secretary $4,100,000, Accounts $29,472,000, Public Debt $48,000,000, Treasurer $16,925,000, Customs $62,650,000, Internal Revenue $452,000,000, Narcotics $4,462,000, Secret Service $6,306,000, Mint $6,250,000, Coast Guard $298,350,000; in all $928,515,000.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1427.'
+  - id: cal.1961-08-15.economy-3
+    when: Aug. 15
+    date: '1961-08-15'
+    place: washington
+    thread: economy
+    also: [congress]
+    follows:
+      - cal.1961-08-15.economy-2
+    part_of: cal.1961-08-15.economy
+    c: 'H.R. 5954, the Post Office: administration $82,000,000, operations $3,434,000,000, transportation $590,000,000, facilities $152,500,000, plant and equipment $110,000,000, in all $4,368,500,000; the Tax Court $1,750,000. The largest cut, $55.6 million, is again in postal funds.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1427.'
+  - id: cal.1961-08-15.economy-4
+    when: Aug. 15
+    date: '1961-08-15'
+    place: washington
+    thread: economy
+    also: [congress]
+    follows:
+      - cal.1961-08-15.economy-3
+    part_of: cal.1961-08-15.economy
+    c: 'H.R. 5954, personnel: 13,318 more than in 1961, 533 of them temporary; 4,318 for the Treasury, most for Internal Revenue (3,365 permanent, 533 temporary) and its income tax collection, against about 17,300 asked in all, 12,000 for the Post Office and 4,575 for Internal Revenue.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1427.'
   - id: cal.1961-08-16.berlin-and-vienna
     when: Aug. 16
     date: '1961-08-16'
     thread: berlin-and-vienna
-    c: 'Brandt''s letter to Kennedy; three hundred thousand at the city hall rally.{1} Kempff reports that the rally showed above all disappointment that no visible countermeasures had come and a sense of being abandoned: most banners turned not against the zone regime but said "Mere paper is no weapon against tanks", "What more must happen for something to happen?", "Where is Adenauer?" or "Kennedy to Berlin".{2}'
-    n: '[FRUS 1961–63, XIV, doc. 117](https://history.state.gov/historicaldocuments/frus1961-63v14/d117). [[w.reeves-president-kennedy]], 213; [[w.aapd-1961]], no. 271, 1156 n.11. See [[cal.1961-08-13.berlin-and-vienna]]. Names: Brandt.'
+    c: 'Brandt''s letter to Kennedy; three hundred thousand at the city hall rally.{1} Kempff reports that the rally showed above all disappointment that no visible countermeasures had come and a sense of being abandoned: most banners turned not against the zone regime but said "Mere paper is no weapon against tanks", "What more must happen for something to happen?", "Where is Adenauer?" or "Kennedy to Berlin".{2} Brandt, announcing it: "Berlin expects more than words, it expects political action."{3}'
+    n: '[FRUS 1961–63, XIV, doc. 117](https://history.state.gov/historicaldocuments/frus1961-63v14/d117). [[w.reeves-president-kennedy]], 213; [[w.aapd-1961]], no. 271, 1156 n.11. [[w.cq-weekly-report]], Aug. 18, 1961, 1429. See [[cal.1961-08-13.berlin-and-vienna]]. Names: Brandt.'
     src:
-      c: 268a9071
+      c: aa745f62
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d117: 1'
         - 'w.reeves-president-kennedy 213: 1'
         - 'w.aapd-1961 no. 271, 1156 n.11: 2'
+        - 'w.cq-weekly-report Aug. 18, 1961, 1429: 3'
     tags: [name:brandt-willy, name:kennedy-john-f]
   - id: cal.1961-08-16.latin-america
     when: Aug. 16
@@ -8289,20 +9897,157 @@ entries:
     c: Senate Commerce is to hear S. 1186, assuring the quality of gold or silver bought by jewelry buyers.
     n: '[[w.cq-weekly-report]], Aug. 11, 1961, 1418. Check: that it took place.'
     tags: [ok:fields-place]
+  - id: cal.1961-08-16.foreign-aid
+    when: Aug. 16
+    date: '1961-08-16'
+    place: washington
+    thread: foreign-aid
+    also: [congress]
+    c: 'Senate adopts Fulbright''s substitute for Williams''s 8 percent ceiling on Development Loan Fund lending and relending, 48–45 (Democrats 46–14, Republicans 2–31): no rates the Development Loan Committee finds excessive, and none above the recipient''s legal rate. Williams withdraws the amendment; the Inter-American cooperation law, P.L. 87-41, had carried a like provision after conference. The President takes no position.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1426, 1461. Names: Fulbright, Williams.'
+    tags: [name:fulbright-j-william, name:williams-john-j]
+  - id: cal.1961-08-16.foreign-aid-2
+    when: Aug. 16
+    date: '1961-08-16'
+    place: washington
+    thread: foreign-aid
+    also: [congress]
+    follows:
+      - cal.1961-08-16.foreign-aid
+    c: Senate cuts the Development Loan Fund borrowing authorization for fiscal 1963–66 from $1.9 billion to $1.7 billion a year, Ellender's amendment, 51–43 (Democrats 21–39, Republicans 30–4). A nay supported the President.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1426, 1461. Names: Ellender.'
+    tags: [name:ellender-allen-j]
+  - id: cal.1961-08-16.foreign-aid-3
+    when: Aug. 16
+    date: '1961-08-16'
+    place: washington
+    thread: foreign-aid
+    also: [congress, defense]
+    follows:
+      - cal.1961-08-16.foreign-aid-2
+    c: Senate cuts the military assistance authorization for fiscal 1962 and 1963 from $1.8 billion to $1,550,000,000, Ellender's second amendment, 57–37 (Democrats 32–29, Republicans 25–8). A nay supported the President.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1426, 1461. Names: Ellender.'
+    tags: [name:ellender-allen-j]
+  - id: cal.1961-08-16.foreign-aid-4
+    when: Aug. 16
+    date: '1961-08-16'
+    place: washington
+    thread: foreign-aid
+    also: [congress]
+    follows:
+      - cal.1961-08-16.foreign-aid-3
+    c: Senate rejects Capehart's amendment requiring supplies and engineering services not bought in the project's country to be bought in the United States, 27–67 (Democrats 7–54, Republicans 20–13). The President takes no position.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1426, 1461. Names: Capehart. Check: the tally; CQ''s account has 26–67, its roll-call chart 27–67.'
+    tags: [name:capehart-homer-e]
+  - id: cal.1961-08-16.foreign-aid-5
+    when: Aug. 16
+    date: '1961-08-16'
+    place: washington
+    thread: foreign-aid
+    also: [congress, defense, europe-and-the-alliance]
+    follows:
+      - cal.1961-08-16.foreign-aid-4
+    c: Senate rejects Church's amendment ending grant military aid to Western Europe after July 1, 1961, but for commitments made before it, unless the President declares an emergency or finds that buying the equipment would unduly burden the country, 22–70 (Democrats 19–41, Republicans 3–29). The President takes no position.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1426, 1461. Names: Church.'
+    tags: [name:church-frank]
+  - id: cal.1961-08-16.foreign-aid-6
+    when: Aug. 16
+    date: '1961-08-16'
+    place: washington
+    thread: foreign-aid
+    also: [congress, latin-america]
+    c: 'Senate adopts by voice amendments to S. 1983: Lausche''s, no investment guarantee of "normal business-type risks"; Javits''s, private American and foreign channels where possible; Magnuson''s, dollars for marine insurance on certain shipments; Bridges''s, no voluntary contributions to bodies with Red China a member, a yearly audit of the Loan Fund and supplemental appropriations to repay Defense for supplies used abroad in emergencies; Fulbright''s, guarantees to wholly owned foreign subsidiaries; Smathers''s, the sense of Congress for pilot housing in Latin America and $15 million of the $100 million in extra guarantees for it; McClellan''s, $50 million a year, $15 million on hand, of surplus property to the aid agency.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1426. Names: Lausche, Javits, Magnuson, Bridges, Fulbright, Smathers, McClellan. Check: the days of the voice votes; CQ lists them without dates, in the week of debate.'
+    tags: [name:lausche-frank-j, name:javits-jacob-k, name:magnuson-warren-g, name:bridges-henry-s, name:fulbright-j-william, name:smathers-george-a, name:mcclellan-john-l]
+  - id: cal.1961-08-16.foreign-aid-7
+    when: Aug. 16
+    date: '1961-08-16'
+    place: washington
+    thread: foreign-aid
+    also: [congress]
+    c: 'House begins amending H.R. 8400 and, on a standing vote of 197–185, adopts D. S. Saund''s substitute cutting out long-term borrowing: $1.2 billion for the Development Loan Fund for one year, loans appropriated each year. It displaces Morgan''s amendment, three years of borrowing authority ($900 million in fiscal 1962, $1.6 billion in 1963 and 1964) with 30-day notice of loans to the committees and the leaders; the committee bill had five years.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1426. Names: Saund, Morgan.'
+    tags: [name:saund-dalip-s, name:morgan-thomas-e]
+  - id: cal.1961-08-16.foreign-aid-8
+    when: Aug. 16
+    date: '1961-08-16'
+    place: washington
+    thread: foreign-aid
+    also: [congress]
+    follows:
+      - cal.1961-08-16.foreign-aid-7
+    c: After the Saund amendment, Kennedy writes the House urging long-term borrowing authority; the House Democratic leaders seek support to reverse it on a later roll call.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1426. Names: Kennedy, Saund. Check: the day and the text of the letter.'
+    tags: [name:kennedy-john-f, name:saund-dalip-s]
+  - id: cal.1961-08-16.foreign-aid-9
+    when: Aug. 16
+    date: '1961-08-16'
+    place: washington
+    thread: foreign-aid
+    also: [congress, mongolia]
+    c: House adopts by voice Pillion's amendment opposing American recognition of the Outer Mongolian People's Republic, and Schwengel's, as Judd modifies it, retitling the Mutual Security Act of 1961 "An Act for Peace and Mutual Progress with Justice and Freedom for All."
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1426. Names: Pillion, Schwengel, Judd. Check: the day; CQ tells them after the Saund amendment.'
+    tags: [name:pillion-john-r, name:schwengel-frederick-d, name:judd-walter-h]
+  - id: cal.1961-08-16.berlin-and-vienna-6
+    when: Aug. 16
+    date: '1961-08-16'
+    place: washington
+    thread: berlin-and-vienna
+    c: The White House says Brandt's letter to the President has not been received and that there will be no comment on it.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1429. Names: Brandt.'
+    tags: [name:brandt-willy]
+  - id: cal.1961-08-16.berlin-and-vienna-7
+    when: Aug. 16
+    date: '1961-08-16'
+    place: washington
+    thread: berlin-and-vienna
+    also: [congress]
+    follows:
+      - cal.1961-08-15.berlin-and-vienna-16
+    c: Mansfield answers that Dirksen and Halleck are "evidently aimed at trying to force a political division within the Democratic party."
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1429. Names: Mansfield, Dirksen, Halleck.'
+    tags: [name:mansfield-mike, name:dirksen-everett, name:halleck-charles-a]
+  - id: cal.1961-08-16.draft
+    when: Aug. 16
+    date: '1961-08-16'
+    place: washington
+    thread: draft
+    also: [defense, berlin-and-vienna]
+    c: The Army extends for up to four months the service of 84,000 enlisted men due out between Oct. 1 and June 30, 1962, and alerts 113 Reserve and National Guard units, 23,626 officers and men; officers on six months' training to serve up to a year more, about 4,500 ROTC graduates to be called up, reserve officers on duty urged to volunteer and extended if too few do, some skilled men recalled; draft calls of 25,000 for September and at least 20,000 for October.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1430.'
+  - id: cal.1961-08-16.elections-1962
+    when: Aug. 16
+    date: '1961-08-16'
+    place: washington
+    thread: elections-1962
+    also: [congress]
+    c: A House Judiciary Committee spokesman says Willis's Subcommittee No. 3 will begin hearings, possibly the week of Aug. 21, on enlarging the House or empowering the Census Director to redistrict where legislatures fail, under pressure from members of Illinois, Pennsylvania, Minnesota and Massachusetts, whose whole delegations may run at large in 1962.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1440. Names: Willis. Check: that the hearings were held as announced.'
+    tags: [name:willis-edwin-e]
+  - id: cal.1961-08-16.testing-2
+    when: Aug. 16
+    date: '1961-08-16'
+    place: washington
+    thread: testing
+    also: [congress, china-nuclear]
+    c: 'Norman Thomas: military and industrial forces have sabotaged past disarmament efforts, with "an inexcusable lack of preparation." Trevor Gardner urges prompt approval: nothing can effectively stop the spread of weapons knowledge, and "China may soon have the bomb."'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1456. Names: Thomas, Gardner.'
+    tags: [name:norman-thomas, name:gardner-trevor]
   - id: cal.1961-08-17.latin-america
     when: Aug. 17
     date: '1961-08-17'
     place: punta-del-este
     thread: latin-america
-    c: The Charter of Punta del Este signed.{1} Guevara, who does not sign, calls the Alliance "an instrument of economic imperialism" doomed to failure; Dillon replies that the United States will never recognize the permanence of the Cuban regime.{2}
-    n: '[FRUS vol. 12](https://history.state.gov/historicaldocuments/frus1961-63v12). [[w.goodwin-remembering-america]], 196–202 (196: on the last day the ministers but Guevara sign; Guevara''s speech; Dillon''s reply); [[w.goodwin-remembering-america]], 196. The talk of Goodwin and Guevara is its own entry, [[cal.1961-08-18.latin-america]], dated by Goodwin''s memorandum of Aug. 22 (FRUS 1961–63, X, doc. 257); [[w.schlesinger-robert-kennedy-and-his]], 542, and [[w.fursenko-one-hell-of-a]], 142, are cited there for it. See [[cal.1961-08-05.latin-america]]. Names: Guevara, Dillon.'
+    c: 'The Charter of Punta del Este signed.{1} Guevara, who does not sign, calls the Alliance "an instrument of economic imperialism" doomed to failure; Dillon replies that the United States will never recognize the permanence of the Cuban regime.{2} By CQ, a 10-year, $20 billion program, to which the United States commits $1 billion by March 13, 1962. Dillon: it would "bring to our hemisphere an entirely new life." Guevara says he could not sign because the conference would not say whether Cuba with its socialist system could take part.{3}'
+    n: '[FRUS vol. 12](https://history.state.gov/historicaldocuments/frus1961-63v12). [[w.goodwin-remembering-america]], 196–202 (196: on the last day the ministers but Guevara sign; Guevara''s speech; Dillon''s reply); [[w.goodwin-remembering-america]], 196; [[w.cq-weekly-report]], Aug. 18, 1961, 1431. The talk of Goodwin and Guevara is its own entry, [[cal.1961-08-18.latin-america]], dated by Goodwin''s memorandum of Aug. 22 (FRUS 1961–63, X, doc. 257); [[w.schlesinger-robert-kennedy-and-his]], 542, and [[w.fursenko-one-hell-of-a]], 142, are cited there for it. See [[cal.1961-08-05.latin-america]]. Names: Guevara, Dillon.'
     src:
-      c: d1c5b7ba
+      c: 88f04fa4
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v12: 1'
         - 'w.goodwin-remembering-america 196–202: ?'
         - 'w.schlesinger-robert-kennedy-and-his 542, and [[w.fursenko-one-hell-of-a]], 142, are cited there for it: 1'
         - 'w.goodwin-remembering-america 196: 2'
+        - 'w.cq-weekly-report Aug. 18, 1961, 1431: 3'
     tags: [name:guevara-ernesto, name:dillon-c-douglas, ok:note-substance, a:place:punta-del-este, a:polity:us]
     short: the Charter of Punta del Este
     time_range:
@@ -8685,13 +10430,14 @@ entries:
     also: [soviet-union, east-germany]
     follows:
       - cal.1961-08-15.berlin-and-vienna-2
-    c: 'The three Western powers deliver notes to the Soviet Government in Moscow, more strongly worded, legalistic: the East German action contravenes the agreements of 1945 and 1949 on free passage in Berlin, and the Soviet Government is attacked for permitting it; the Western position on the whole Berlin question is reiterated, with warnings against its infringement.{1} The U.S. note rejects the pretension that the Soviet sector of Berlin forms part of the "German Democratic Republic" or that Berlin lies on its territory, a violation of the USSR''s word in the occupation agreement; Britain and France send identical notes.{2}'
-    n: '[FRUS 1961–63, XV, doc. 191](https://history.state.gov/historicaldocuments/frus1961-63v15/d191) (the note quoted). [[w.survey-of-international-affairs]], 250 and n.2 (Documents, 1961, 345–47).'
+    c: 'The three Western powers deliver notes to the Soviet Government in Moscow, more strongly worded, legalistic: the East German action contravenes the agreements of 1945 and 1949 on free passage in Berlin, and the Soviet Government is attacked for permitting it; the Western position on the whole Berlin question is reiterated, with warnings against its infringement.{1} The U.S. note rejects the pretension that the Soviet sector of Berlin forms part of the "German Democratic Republic" or that Berlin lies on its territory, a violation of the USSR''s word in the occupation agreement; Britain and France send identical notes.{2} CQ quotes the notes: the closing is a "flagrant, and particularly serious, violation" of Berlin''s four-power status that "can only increase existing tensions and dangers"; the Soviet Government is held "responsible" and "expected" to "put an end to these illegal measures."{3}'
+    n: '[FRUS 1961–63, XV, doc. 191](https://history.state.gov/historicaldocuments/frus1961-63v15/d191) (the note quoted). [[w.survey-of-international-affairs]], 250 and n.2 (Documents, 1961, 345–47); [[w.cq-weekly-report]], Aug. 18, 1961, 1429.'
     src:
-      c: dc01a7b5
+      c: 6f675962
       rows:
         - 'w.survey-of-international-affairs 250 and n.2: ?'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v15/d191: 2'
+        - 'w.cq-weekly-report Aug. 18, 1961, 1429: 3'
     aliases: [cal.1961-08-17.berlin-and-vienna-4]
   - id: cal.1961-08-17.cuba-bay-of-pigs
     when: Aug. 17
@@ -8772,6 +10518,24 @@ entries:
     c: De Gaulle, in the Defence Council, comes out for strengthening French land and air defence both at home and in the Federal Republic, as the press reports on Aug. 19.
     n: '[[w.aapd-1961]], no. 275, 1175 n.17. To check: "La France entend assumer ses obligations en Europe", *Le Monde*, Aug. 19, 1961, 1 (cited by [[w.aapd-1961]], no. 275, 1175 n.17). Names: de Gaulle.'
     tags: [name:de-gaulle-charles, ok:fields-place]
+  - id: cal.1961-08-17.berlin-and-vienna-5
+    when: Aug. 17
+    date: '1961-08-17'
+    place: washington
+    thread: berlin-and-vienna
+    also: [congress, trade]
+    c: Fulbright says he has urged Rusk and other officials to seek allied agreement on economic reprisals.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1429. Names: Fulbright, Rusk.'
+    tags: [name:fulbright-j-william, name:rusk-dean]
+  - id: cal.1961-08-17.berlin-and-vienna-6
+    when: Aug. 17
+    date: '1961-08-17'
+    place: washington
+    thread: berlin-and-vienna
+    also: [congress]
+    c: 'Humphrey: the West should go slow on retaliation, the Russian move having propaganda value; Bridges says the same.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1429. Names: Humphrey, Bridges. Check: the day of Bridges''s remark; CQ gives it with Humphrey''s.'
+    tags: [name:humphrey-hubert-h, name:bridges-henry-s]
   - id: cal.1961-08-18.berlin-and-vienna
     when: Aug. 18
     date: '1961-08-18'
@@ -9214,6 +10978,193 @@ entries:
     c: The Bundestag sits specially and Adenauer gives a government statement.
     n: '[[w.aapd-1961]], no. 268, 1146 nn.20–21; [[w.aapd-1961]], no. 271, 1154 n.3. To check: *Stenographische Berichte*, vol. 49, 9769–9789 (cited by [[w.aapd-1961]], no. 271, 1154 n.3). Names: Adenauer.'
     tags: [name:adenauer-konrad, ok:fields-place]
+  - id: cal.1961-08-18.congress
+    when: Aug. 18
+    date: '1961-08-18'
+    thread: program
+    also: [congress]
+    c: 'CQ''s box score of major legislation in the 87th Congress as of Aug. 18: 25 measures, 14 of them law and the OECD treaty signed. Public law: depressed areas, minimum wage, temporary unemployment benefits, Social Security, dependent children, sugar, feed grains, omnibus farm, reorganization, judgeships, highway financing, water pollution, tax extension and omnibus housing. No change in the party lineups: House 263 Democrats, 174 Republicans; Senate 64 to 36; no vacancies. The counts as on Aug. 11.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, ii.'
+    tags: [boxscore:1961-08-18, ok:fields-place]
+  - id: cal.1961-08-18.berlin-and-vienna-11
+    when: By Aug. 18
+    date: '1961-08-18'
+    place: washington
+    thread: berlin-and-vienna
+    also: [congress]
+    c: On Capitol Hill and among administration spokesmen caution is urged, to gain what many see as a propaganda victory for the West in the sealing of the border and to avoid a new incident.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1429. Check: the day.'
+  - id: cal.1961-08-18.social-security
+    when: By Aug. 18
+    date: '1961-08-18'
+    thread: social-security
+    c: In the first four weeks of the Social Security amendments of June 30, 100,798 men under 65 filed to retire after 62 on reduced benefits; 397,010 new claims in all in the month; 3.7 million beneficiaries due new benefits without applying.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1430. Check: the day.'
+    tags: [ok:fields-place]
+  - id: cal.1961-08-18.right-and-the-military
+    when: By Aug. 18
+    date: '1961-08-18'
+    place: washington
+    thread: right-and-the-military
+    also: [defense]
+    c: Fulbright's memorandum, sent to McNamara in late June, has reportedly produced new directives restricting military personnel's sponsoring of meetings on political subjects.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1433. Names: Fulbright, McNamara. Check: the day and the directives.'
+    tags: [name:fulbright-j-william, name:mcnamara-robert-s]
+  - id: cal.1961-08-18.elections-1962
+    when: By Aug. 18
+    date: '1961-08-18'
+    thread: elections-1962
+    also: [states-and-cities]
+    c: Alford is reportedly considering running against Fulbright for the Senate in 1962.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1433. Names: Alford, Fulbright. Check: the day.'
+    tags: [name:alford-thomas-d, name:fulbright-j-william, ok:fields-place]
+  - id: cal.1961-08-18.elections-1962-2
+    when: By Aug. 18
+    date: '1961-08-18'
+    place: washington
+    thread: elections-1962
+    also: [congress]
+    c: Rayburn has reportedly opposed bills to enlarge the House from 435 to as many as 469; Chelf has not got more than 145 of the 219 signatures needed to discharge his bill, H.R. 3725, adding 34 seats.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1440. Names: Rayburn, Chelf. Check: the day.'
+    tags: [name:rayburn-sam, name:chelf-frank-l]
+  - id: cal.1961-08-18.elections-1962-3
+    when: By Aug. 18
+    date: '1961-08-18'
+    place: washington
+    thread: elections-1962
+    also: [congress]
+    c: Sources close to the House Democratic leadership say Rayburn has given the green light to the subcommittee's hearings, and the leaders are thought to hope debate on Corbett's plan will push the legislatures to act; passage is thought quite unlikely. Rayburn takes no public position. The Library of Congress's American law division, asked by Corbett, finds the bill constitutional. Richard Scammon, a Democrat, Census Director, would draw the districts.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1440. CQ: no important change in the four States'' stalemates. Names: Rayburn, Corbett, Scammon. Check: the day.'
+    tags: [name:rayburn-sam, name:corbett-robert-j, name:scammon-richard-m]
+  - id: cal.1961-08-18.republican-party
+    when: By Aug. 18
+    date: '1961-08-18'
+    place: washington
+    thread: republican-party
+    also: [elections-1962]
+    c: 'The Republican high command, holding that the 1964 nomination will be worth little without gains in 1962, has launched a concerted national drive on every party organ, aimed only where it sees a real chance of House and Senate seats and governorships; CQ: it may prove the most extensive off-year effort yet.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1441. Check: the day.'
+  - id: cal.1961-08-18.republican-party-2
+    when: By Aug. 18
+    date: '1961-08-18'
+    place: washington
+    thread: republican-party
+    also: [elections-1962]
+    c: 'Miller to CQ: the 1962 goals are the House (44 seats needed), some Senate gains and substantial advances in the governorships, the "sole current objective," with no need to think yet of 1964. The party needs "organizational muscle rather than a new image."'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1441. Names: Miller. Check: the day.'
+    tags: [name:miller-william-e]
+  - id: cal.1961-08-18.republican-party-3
+    when: By Aug. 18
+    date: '1961-08-18'
+    place: washington
+    thread: republican-party
+    c: 'Miller to CQ: the national, House and Senate campaign committees to work as one; regional conferences on organization in autumn 1961: New England and Middle Atlantic at Hartford Sept. 12–13, Western at Sun Valley Sept. 28–30, Southern at Atlanta Nov. 17–18, Midwestern in November in a city not yet named.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1441. Names: Miller. Check: the day; that the conferences met as announced.'
+    tags: [name:miller-william-e]
+  - id: cal.1961-08-18.republican-party-4
+    when: By Aug. 18
+    date: '1961-08-18'
+    place: washington
+    thread: republican-party
+    also: [elections-1962]
+    c: 'Miller to CQ: "The key to the future of the Republican party on a national basis is the House in 1962"; about 100 districts, narrowly decided or newly promising, to get the effort, safe seats left alone. The chairmen of the National, Congressional and Senatorial committees have begun weekly meetings, to run to election day 1962, checking each key district''s candidate, volunteers, Young Republicans, women''s clubs, field men, speakers, schools, ethnic appeals and money; many targets already picked. Warner, the new executive director, rated one of the most knowledgeable on the 437 districts.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1441. Names: Miller, Warner. Check: the day.'
+    tags: [name:miller-william-e, name:warner-william-s]
+  - id: cal.1961-08-18.republican-party-5
+    when: By Aug. 18
+    date: '1961-08-18'
+    place: washington
+    thread: republican-party
+    also: [elections-1962, republican-party-congress]
+    c: 'Bob Wilson to CQ: a nationwide talent search, "the most important thing we can do," local committees to draft the best candidates, with appeal to independents and Democrats; the campaign keyed "more to candidates than to issues" and national issues often secondary in an off year, the committee perhaps to supply pro and con material instead of a party-line speakers'' handbook.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1441–1442. Names: Wilson. Check: the day.'
+    tags: [name:wilson-bob]
+  - id: cal.1961-08-18.republican-party-6
+    when: By Aug. 18
+    date: '1961-08-18'
+    place: washington
+    thread: republican-party
+    also: [republican-party-congress]
+    c: 'Wilson has appointed advisory groups to the Congressional Committee: speakers under Laird (with Quie, Griffin and Rhodes), teams to go into target districts from autumn and recruit candidates; publicity under Ayres; budget and target-district funds under Springer.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1442. Names: Wilson, Laird, Quie, Griffin, Rhodes, Ayres, Springer. Check: the day.'
+    tags: [name:wilson-bob, name:laird-melvin-r, name:quie-albert-h, name:griffin-robert-p, name:rhodes-john-j, name:ayres-william-h, name:springer-william-l]
+  - id: cal.1961-08-18.republican-party-7
+    when: By Aug. 18
+    date: '1961-08-18'
+    place: washington
+    thread: republican-party
+    also: [elections-1962]
+    c: 'Miller to CQ: besides Northern and Western marginal seats, Southern districts in Florida, Texas, Virginia, North Carolina "and possibly even Louisiana" where redistricting and Democratic weakness open chances, hard work for "solid and significant beachheads," not a full courthouse effort.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1442. Names: Miller. Check: the day.'
+    tags: [name:miller-william-e]
+  - id: cal.1961-08-18.republican-party-8
+    when: By Aug. 18
+    date: '1961-08-18'
+    place: washington
+    thread: republican-party
+    also: [elections-1962]
+    c: 'A. B. Hermann to CQ: Tower''s election gave the South its break, lifting hopes in districts and in statewide races, the Oklahoma and Arkansas governorships and the 1962 Senate race in South Carolina; the Atlanta conference marks the new interest.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1442. Names: Hermann, Tower. Check: the day.'
+    tags: [name:albert-b-hermann, name:tower-john-g]
+  - id: cal.1961-08-18.republican-party-9
+    when: By Aug. 18
+    date: '1961-08-18'
+    place: washington
+    thread: republican-party
+    c: Under Morton the National Committee named Ohio's chairman, Ray C. Bliss, to head a committee on the big cities, which has been holding hearings with business, labor, minority and party groups, a report expected in September or October. Bliss had held down the expected big-city Democratic vote in Ohio in 1960.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1442. Names: Morton, Bliss. Check: the day; that the report appeared.'
+    tags: [name:morton-thruston-b, name:bliss-ray-c]
+  - id: cal.1961-08-18.republican-party-10
+    when: By Aug. 18
+    date: '1961-08-18'
+    place: washington
+    thread: republican-party
+    also: [elections-1961]
+    c: 'Hermann to CQ: the National Committee will help in the New York City and Buffalo mayoralty races; Newark in the New Jersey governorship race will test the party, Nixon having lost it by twice the usual margin and with it the State; gains hoped for in Chicago, Milwaukee, Portland, Boston, the larger Connecticut cities and Cleveland, where a full-time director has been hired; determined local leadership is the essential.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1444. Names: Hermann, Nixon. Check: the day.'
+    tags: [name:albert-b-hermann, name:nixon-richard-m]
+  - id: cal.1961-08-18.republican-party-11
+    when: By Aug. 18
+    date: '1961-08-18'
+    place: washington
+    thread: republican-party
+    also: [republican-party-congress]
+    c: 'Miller to CQ: no need for a Republican counterpart to the Democratic Advisory Council, a party so near the Presidency and gaining seats needing no reevaluation and entitled to divergent views, as the Democrats have between Powell and Eastland; the idea, from Keating and others, drew little interest among the leaders interviewed. Other leaders may be shown on television and at the regional conferences, their speeches not planned by the National Committee; summer replacements for the "Ev and Charlie show" being considered.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1441, 1444. Names: Miller, Keating, Powell, Eastland, Dirksen, Halleck. Check: the day.'
+    tags: [name:miller-william-e, name:keating-kenneth-b, name:powell-adam-clayton-jr, name:eastland-james-o, name:dirksen-everett, name:halleck-charles-a, ok:name-untagged]
+  - id: cal.1961-08-18.republican-party-12
+    when: By Aug. 18
+    date: '1961-08-18'
+    place: washington
+    thread: republican-party
+    also: [goldwater]
+    c: It is reported that Goldwater opposes the forum idea, which would give Nixon and Rockefeller a share of the national publicity that Goldwater now has more to himself.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1444. Names: Goldwater, Nixon, Rockefeller. Check: the day.'
+    tags: [name:goldwater-barry-m, name:nixon-richard-m, name:rockefeller-nelson]
+  - id: cal.1961-08-18.republican-party-13
+    when: By Aug. 18
+    date: '1961-08-18'
+    place: washington
+    thread: republican-party
+    c: 'Miller to CQ: would put the National, Congressional and Senatorial committees under one roof on Capitol Hill, perhaps in a Capitol Hill Club building, at least two years off.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1443. Names: Miller. Check: the day.'
+    tags: [name:miller-william-e]
+  - id: cal.1961-08-18.republican-party-14
+    when: By Aug. 18
+    date: '1961-08-18'
+    place: washington
+    thread: republican-party
+    c: Victor A. Johnston remains campaign director of the Republican Senatorial Committee, the post he has held since 1949; the Senatorial Committee alone is untouched by the staff changes.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1443. Names: Johnston. Check: the day.'
+    tags: [name:victor-a-johnston]
+  - id: cal.1961-08-18.foreign-aid-3
+    when: By Aug. 18
+    date: '1961-08-18'
+    place: washington
+    thread: foreign-aid
+    also: [congress]
+    c: 'At the week''s end, CQ judges, it appears certain the administration''s aid bill will hardly emerge unscathed: the Senate held off limits on five-year borrowing in a flurry of amendments, the House first cut it to one year.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, iv.'
   - id: cal.1961-08-19.berlin-and-vienna
     when: Aug. 19–20
     date: '1961-08-19'
@@ -12724,13 +14675,14 @@ entries:
     at: before 1961-08-01
     thread: right-and-the-military
     also: [elections-1962]
-    c: 'Representative Dale Alford of Arkansas: Fulbright''s memorandum "a clandestine assault on the very foundations of our system of government."'
-    n: '[[w.woods-fulbright]], 295. Check: the day. To check: E. W. Kenworthy, "Alford Scores Fulbright''s Memo," [*New York Times*, Aug. 8, 1961](https://timesmachine.nytimes.com/timesmachine/1961/08/08/issue.html) (cited by [[w.woods-fulbright]], 295 n.76). Names: Alford, Fulbright.'
+    c: 'Representative Dale Alford of Arkansas: Fulbright''s memorandum "a clandestine assault on the very foundations of our system of government."{1} Aug. 8, Alford: "Under the beguiling cover of reiterated assertions about the constitutional principle of civilian superiority over the military," the memorandum seeks to discredit officers for their stand against internal Communist subversion. He urges citizens in every State to form "Voters for the Constitution" organizations.{2}'
+    n: '[[w.woods-fulbright]], 295; [[w.cq-weekly-report]], Aug. 18, 1961, 1433. Check: the day. Check: CQ gives Alford''s statement as of Aug. 8 ([[w.cq-weekly-report]], Aug. 18, 1961, 1433). To check: E. W. Kenworthy, "Alford Scores Fulbright''s Memo," [*New York Times*, Aug. 8, 1961](https://timesmachine.nytimes.com/timesmachine/1961/08/08/issue.html) (cited by [[w.woods-fulbright]], 295 n.76). Names: Alford, Fulbright.'
     src:
-      c: aa5de1c1
+      c: 414ef187
       rows:
-        - 'w.woods-fulbright 295: all'
-        - 'via x.1961-08-08.kenworthy-alford-scores-memo: all'
+        - 'w.woods-fulbright 295: 1'
+        - 'via x.1961-08-08.kenworthy-alford-scores-memo: 1'
+        - 'w.cq-weekly-report Aug. 18, 1961, 1433: 2'
     tags: [name:alford-thomas-d, name:fulbright-j-william, state:ar, a:place:arkansas]
   - id: cal.1961-08.right-and-the-military-2
     when: Aug., late

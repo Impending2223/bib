@@ -4839,3 +4839,12 @@ Undated in the book, for another source:
 ## CQ Weekly Report, Aug. 11, 1961 (Sonnet reader, merged Dec. 24, 2026)
 - inbox/witnesses/2026-12-24-cq-1961-08-11-sonnet.yaml: the letters CQ prints, quotes or names, none opened.
 - cal.1961-07-14.electoral-college, cal.1961-07-18.electoral-college-2: R. Lea Harris's and A. K. Mitchell's letters (CQ p. 1406): Kefauver's subcommittee hearings, not read.
+
+## CQ Weekly Report, Aug. 18, 1961 (Sonnet reader, merged Dec. 24, 2026)
+- inbox/witnesses/2026-12-24-cq-1961-08-18-sonnet.yaml: the documents CQ quotes or tells and this reading did not open (the 1958 NSC directive, Eisenhower's and the ADA letters, the Food for Peace report, committee reports, the lobby registrations); the Papers for the Aug. 11 and Aug. 16 letters; the *Congressional Record* for the floor matter.
+- cal.1961-07-13.goldwater-2: CQ dates Goldwater's Senate speech July 14, the calendar July 13; the *Congressional Record*.
+- cal.1961-08-14.defense: the civil defense list says 194 areas and prints fewer; the Department of Agriculture's release.
+- The Kluckholn line of June 1961 (CQ, July 7, 1211; Aug. 18, 1443): the man CQ prints Kluckholn, at the Republican National Committee, very probably Frank L. Kluckhohn, the former *New York Times* correspondent then at the State Department (unchecked).
+- cal.1961-07-21.republican-party: Robert S. Johnson, formerly chancellor of Temple, as CQ prints him; the initial is in doubt, perhaps Robert L. Johnson (unchecked): Temple University's records.
+- CQ, Aug. 18, p. iv, corrects Aug. 11, p. 1413: Hampton is 38 and a Republican, not 40 and a Democrat; no calendar entry for the confirmation was found.
+- cal.1961-06-08.medicare: the Senate Aging Committee's staff report of June 8, 1961, on Kerr-Mills (CQ p. 1275). The hearings CQ notes: Senate Interior subcommittee on lead and zinc from July 25 (p. 1272), House Ways and Means on H.R. 4222 from July 24 (p. 1275).
