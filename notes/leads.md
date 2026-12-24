@@ -5813,3 +5813,11 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 
 - The telegrams, memoranda and files behind "To check:" on the new entries, each with a witness row; Burnham's aid letter of Dec. 29, 1964 and the DIA memorandum of Dec. 31 on Barrel Roll are marked not found by FRUS.
 - XVII, doc. 147: the Romanian consular talks to open Jan. 12, 1965.
+
+## FRUS 1964-68, reading list 1965-01-2 (frus-1965-01-2-sonnet, merged Dec. 24, 2026; notes/book-checks/frus-1965-01-2-sonnet.md)
+
+- cal.1964-12-30.west-germany: the text of Rusk's background briefing of Dec. 30, 1964, has not been read (XV, docs. 80-82 speak of it).
+- cal.1964-09.portugal: Gilpatric's report on Lisbon, Angola and Mozambique has not been read; the entry rests on Tyler's summary (XXIV, doc. 430).
+- cal.1965-01-14.foreign-aid-2: whether the DAC briefing of Jan. 15 met; FRUS's editors found no record (IX, doc. 29).
+- cal.1965-01-06.soviet-union: Cline's notes of the CIA dinner, not found (XIV, doc. 83, n.3).
+- cal.1965-01-11.west-germany-3: Bonn telegram 2530 with President Luebke's statement, not found (XV, doc. 83, n.6).
