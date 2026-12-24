@@ -17,8 +17,8 @@ b18-witcover-res-4 | same | 361-466 | 4 | merged Dec. 23 (144 added)
 b18-ambrose-2 | `w.ambrose-nixon`, vol. 2 | 11-132 (1963-67) | 20 | read (163 adds), to merge
 b18-ambrose-3 | same | 133-245 (1968 to the inauguration) | 20 | read (126 adds), to merge
 b18-gellman-c-1, -2, -3 | `w.gellman-campaign-of-the-century` | 1-118; 119-216; 217-323 | 22 | -1 and -2 merged Dec. 23 (236 and 350 added); -3 (217-269) merged Dec. 23 (225 added); -4 (270-324) merged Dec. 23 (175 added); the book is whole
-b18-gellman-a | `w.gellman-president-and-the-apprentice` | from 1960 in chs. 28-34 to the end | 37 | reading
-b18-farrell | `w.farrell-richard-nixon` | 260-350 (1960 to the inauguration) | 32 | reading
+b18-gellman-a | `w.gellman-president-and-the-apprentice` | from 1960 in chs. 28-34 to the end | 37 | 59 adds; the pages left and the witnesses reading
+b18-farrell | `w.farrell-richard-nixon` | 260-350 (1960 to the inauguration) | 32 | to 275 read (3 adds, 35 other ops); 276-350 reading
 b18-aitken | `w.aitken-nixon` | 1960 to the inauguration | the copy prints no page numbers in its text |
 b18-black-1, -2 | `w.black-richard-m-nixon` | 376-508; 509-576 | 11 |
 b18-wicker | `w.wicker-one-of-us` | 207-386, the years 1960 on | 22 |
@@ -46,7 +46,7 @@ cq-1963-11-d | Nov. 15, 1963, the week's issue | 1971-2019 | merged Dec. 23 (382
 cq-1963-11-e | Nov. 22, 1963 | 2017-2065 | merged Dec. 23 (175 added)
 cq-1963-11-f | Nov. 29, 1963 | 2063-2113 | merged Dec. 23 (157 added)
 cq-1963-12-a | Dec. 6, 1963 | 2109-2149 | merged Dec. 24 (402 added)
-cq-1963-12-b | Dec. 13, 1963 | 2147-2194 | read whole and compared, to merge
+cq-1963-12-b | Dec. 13, 1963 | 2147-2194 | merged Dec. 24 (334 added)
 cq-1963-12-c | Dec. 20, 1963 | 2195-2240 | read whole and compared, to merge
 cq-1963-12-d | Dec. 27, 1963 | 2241 on | read whole and compared, to merge; the last issue read before the CQ pause
 

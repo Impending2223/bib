@@ -5685,3 +5685,9 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - S. 912: CQ gives Moss as D Calif.
 - Gerald Johnson of the Military Liaison Committee has a register row apart from johnson-gerald-w: whether they are one man is not settled.
 - The errata of p. 2124 correct pages of the September-November issues (pp. 1630, 1781, 1883, 1927, 1928 among them).
+## CQ Weekly Report, Dec. 13, 1963, printed ii, 2147-2194 (cq-1963-12-b, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/cq-weekly-report-from-1963-11.md)
+
+- Saturday Evening Post, Dec. 7, 1963, Eisenhower's article on presidential succession (p. 2165).
+- Washington Post, Dec. 8, 1963, Lucius Wilmerding Jr.'s article; New York Times, Dec. 9, McCormack interview (pp. 2165-2167).
+- S. Rept. 758 (S. 1534, lead and zinc); H. Rept. 1002 (S. 1153, airport aid); S. Rept. 523 and 568 (S. 927, S. 2100).
+- CQ's errata (p. 2168): p. 2111 col. 1 reads "raw-cotton cost-disadvantage", col. 2 "the full cost of the cotton used as the payment in kind"; p. 2114 "its own recommendations for changes and any recommendations submitted by other federal agencies". They touch entries from the Nov. 29 and Dec. 6 issues.

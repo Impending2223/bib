@@ -424,3 +424,44 @@ Nothing. The list was made by going through each table row by row: each step wit
 ### Leads
 
 None.
+
+## Dec. 13, 1963
+
+Copy: Drive id 1VjfVXXrwc81PZPoYarfk1XwyNAy6c0Vu, printed page = PDF page + 2146 (checked on pp. 2149, 2153, 2168). Pages read: ii (box score), 2147-2193 and iv (PDF 49 blank). Page images opened for the pages whose figures, names and votes are used.
+
+Cites held up (C29): the calendar had no cite of this issue before this patch, so none to check.
+
+Box score: congress/boxscores/1963-12-13.yaml (page ii), entry cal.1963-12-13.congress tagged boxscore:1963-12-13.
+
+Possible tables (set out in entries or only summarised): the H.R. 8747 breakdown; H.R. 9139 and H.R. 9140 provisions; the foreign aid authorization table (2155); the status of appropriations table (2188); the fact sheet's score of each Senator against Johnson (2172-2173) and its roll-call charts (2174-2178).
+
+CQ errata printed at 2168 that touch entries of the Nov. 29 and Dec. 6 issues' readers: p. 2111 col. 1 reads "raw-cotton cost-disadvantage"; col. 2 "the full cost of the cotton used as the payment in kind"; p. 2114 "its own recommendations for changes and any recommendations submitted by other federal agencies".
+
+Readings of this issue's slips: 2179 prints the civil rights bill's number as H.R. 7125; 2182 dates H. J. Res. 809 11/26/53; 2186 prints no sponsor's name for S. 2313; 2167 has "Lemeiux" at 2170; 2168 "William T. Davis", Ambassador to Switzerland, is tagged to W. True Davis Jr.
+
+Register rows added to sources/people.yaml: see the patch's diff of that file.
+
+Roll-call charts (2174-2178, 2189-2193): each vote and its party split is entered or cited; the splits carry the members' votes, as the assignment asks.
+
+### Second pass (the same reader's role, Dec. 24, 2026)
+
+Each page printed again (the page images) beside the lines entered from it: ii, 2149-2193 and iv. The earlier reader's 323 new entries compared: 52 changed (16 of them in the page cited only), one duplicate dropped (cal.1963-12-07.economy-3, folded into cal.1963-12-07.economy), 8 units added. No poll is printed in the issue (the OCR text of every page searched). Witnesses: 17 committee and conference reports registered, none read; statements and speeches the pages name are not registered.
+
+### Passed over
+
+Rows from reading the pages against the patch.
+
+- 2172-2178, the fact sheet's 1957-58 and 1959 roll calls, 1957 to 1959: outside the span.
+- 2147 and p. ii, Dec. 13, the masthead, staff list and contents: C10.
+- p. iv, Dec. 13, The Week in Congress, a summary of items entered from their own pages: C10.
+
+### Leads
+
+- Saturday Evening Post, Dec. 7, 1963, Eisenhower's article on presidential succession (2165).
+- Washington Post, Dec. 8, 1963, Lucius Wilmerding Jr.'s article; New York Times, Dec. 9, McCormack interview (2165-2167).
+- S. Rept. 758 (S. 1534, lead and zinc); H. Rept. 1002 (S. 1153, airport aid); S. Rept. 523 and 568 (S. 927, S. 2100).
+
+### At the merge (Dec. 24, 2026)
+
+- Told already, folded: the 1960 Calendar Wednesday passage of area redevelopment (cal.1960-05-04.jobs-and-wages; cal.1961-08-30.school-aid cited); H. Res. 574 (cal.1963-11-27.civil-rights-bill-3); the Dec. 6 issue's line on the Appropriations report (cal.1963-12-06.congress-5, now an alias of cal.1963-12-05.congress; its military construction words in the note of cal.1963-12-05.defense).
+- Figures and a remark the reader had in note brackets moved into lines; new entries for those too long: cal.1963-12-05.congress-7, -09.defense-3, -06.foreign-aid-14, -10.congress-10, -10.congress-11.

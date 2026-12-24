@@ -195,3 +195,6 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1966-09 | *Pravda* | Gronouski's interview reprinted | on Peking's opening statement in the Warsaw talks | FRUS 1964-68, XXX, doc. 187 (not read) | frus-1966-09-4
 1962-11-24 | *Saturday Evening Post* | article, pp. 18-21 | Fall, "Master of the Red Jab": Hanoi's leaders on a long, inconclusive war | FRUS 1964-68, IV, doc. 232, para. 5 and n.3 (article not read) | frus-1966-09-3
 1966-10-18 | (the press; paper not named) | news report | the Oct. 15 naval clash off Matsu | FRUS 1964-68, XXX, doc. 193, n.2 (not read) | frus-1966-10-6
+1963-12-07 | *Saturday Evening Post* | article by Eisenhower | on the order of presidential succession | CQ Weekly Report, Dec. 13, 1963, 2165 (article not read) | cq-1963-12-b
+1963-12-08 | *Washington Post* | article by Lucius Wilmerding Jr. | declare the 1947 succession law void | CQ Weekly Report, Dec. 13, 1963, 2165 (article not read) | cq-1963-12-b
+1963-12-09 | *New York Times* | interview with McCormack | on the succession law and his health | CQ Weekly Report, Dec. 13, 1963, 2165-2167 (interview not read) | cq-1963-12-b
