@@ -15,7 +15,7 @@ The tree held no cite of any of these documents. No rows.
 ## Witnesses and people rows
 
 - Witnesses: 19, one for each FRUS document, all read (`inbox/witnesses/2026-12-23-frus-1967-02-7-sonnet.yaml`).
-- Rows added to `sources/people.yaml`: `donald-murray`, `malecela`.
+- Rows added to `sources/people.yaml`: `donald-murray`, `malecela`. Merger: Donald Murray is the tree's `don-murray`; the patch tags that key and the `donald-murray` row goes.
 
 ## Passed over
 
