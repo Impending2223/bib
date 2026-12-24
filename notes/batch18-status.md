@@ -19,7 +19,7 @@ b18-ambrose-3 | same | 133-245 (1968 to the inauguration) | 20 | read (126 adds)
 b18-gellman-c-1, -2, -3 | `w.gellman-campaign-of-the-century` | 1-118; 119-216; 217-323 | 22 | -1 and -2 merged Dec. 23 (236 and 350 added); -3 (217-269) merged Dec. 23 (225 added); -4 (270-324) merged Dec. 23 (175 added); the book is whole
 b18-gellman-a | `w.gellman-president-and-the-apprentice` | from 1960 in chs. 28-34 to the end | 37 | read (60 adds), to merge
 b18-farrell | `w.farrell-richard-nixon` | 260-350 (1960 to the inauguration) | 32 | to 293 read (33 adds); 294-350 reading
-b18-aitken | `w.aitken-nixon` | 1960 to the inauguration | the copy prints no page numbers in its text | reading; cited by chapter and note
+b18-aitken | `w.aitken-nixon` | 1960 to the inauguration | the copy prints no page numbers in its text | ch. 13-14 read (20 adds); 15-16 reading; cited by chapter and note
 b18-black-1, -2 | `w.black-richard-m-nixon` | 376-508; 509-576 | 11 | -1 reading
 b18-wicker | `w.wicker-one-of-us` | 207-386, the years 1960 on | 22 |
 then | Price, Klein, Safire, Garment, Whalen | to the inauguration | |
@@ -48,7 +48,7 @@ cq-1963-11-f | Nov. 29, 1963 | 2063-2113 | merged Dec. 23 (157 added)
 cq-1963-12-a | Dec. 6, 1963 | 2109-2149 | merged Dec. 24 (402 added)
 cq-1963-12-b | Dec. 13, 1963 | 2147-2194 | merged Dec. 24 (334 added)
 cq-1963-12-c | Dec. 20, 1963 | 2195-2240 | merged Dec. 24 (212 added)
-cq-1963-12-d | Dec. 27, 1963 | 2241 on | read whole and compared, to merge; the last issue read before the CQ pause
+cq-1963-12-d | Dec. 27, 1963 | 2241 on | merged Dec. 24 (225 added); CQ paused here
 
 Two files of Nov. 15, 1963, are two parts, not duplicates: the special report on the 1964 conventions (pp. 1923-1972, `14W4jQA9XhG6_AK3C_OXmSxW47FDrN4e-`) and the week's issue (pp. 1971-2019, `12xGLKeCjauuFNohC9pfv756h1DkXQZhg`). OCR: `tools/survey/ocr.py`, in date order.
 

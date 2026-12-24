@@ -500,3 +500,43 @@ Second look: each page printed again beside the lines entered from it, figures a
 - Folded: the second entries for H.R. 7063's report, the June 18 franking step, the Youngblood award and Baker's Nov. 21 matter went onto the entries that stood (cal.1963-12-06.congress-4, cal.1963-06-18.congress-3, cal.1963-12-04.assassination, cal.1963-11-21.congress-7). The Dec. 6 issue dates the H.R. 7063 report Dec. 6, this one Dec. 5: a Check says so.
 - Thornberry's swearing at El Paso, a lead of the reading, entered as planned (cal.1963-12-21.congress), with a Check that it took place.
 - The entries flagged as possible duplicates were compared and are distinct.
+
+## Dec. 27, 1963
+
+Copy: Drive id 1bJE3hdGMN-ouI1S0Qe_RTsosFnTV6SEC. Printed page = PDF page + 2238 (PDF 2 = p. ii, PDF 3 = p. 2241, PDF 35 = p. 2273, PDF 36 = p. iv). Pages read: ii, 2241-2273, iv, all.
+
+Cites held up (C29): the calendar had no cite of this issue before this patch, so none to check.
+
+Box score: congress/boxscores/1963-12-27.yaml (p. ii), entry tagged boxscore:1963-12-27.
+
+Witnesses: 25 rows, folded into the registry (committee and conference reports and letters named, none read; Johnson's letters, statement and order printed in the issue, read). No witness edges entered.
+
+Register rows added to sources/people.yaml: ralph-e-becker, theodore-i-botter, w-mclean-pitts, frank-g-bonelli, leo-parskey, alfred-l-scanlan, robert-s-bourbon, irving-galt, caswel-s-neal, edmund-w-hening-jr, brendan-byrne, irving-salomon, john-r-pierce, cornelis-b-van-niel, luis-w-alvarez, vannevar-bush, norbert-wiener, jamshid-bin-abdullah.
+
+Polls (the owner's rule, "Polls go in the line"): the issue prints none.
+
+CQ errata noted: p. 2243 is headed "Week ending Dec. 17"; p. 2260 prints "the 1956 Indiana General Assembly"; p. 2268 puts the 1965 total below "the 1965 and 1963 budgets"; p. 2270 prints "Cataci-Siglo Viente" and dates to Dec. 23, "upon passage", a statement on a House vote of Dec. 24; p. 2261 gives Kansas's ruling as Dec. 6, the calendar Dec. 5.
+
+Second look: each page's image opened again beside the lines entered from it (p. 2273, a continuation of the roll-call chart, and p. 2271, the index, carry nothing entered).
+
+### Passed over
+
+- p. ii, staff list and masthead: C10.
+- p. iv, The Week in Congress, a summary of items entered from their own pages, but the Bitter End box's air-lift, told: C10.
+- 2242, the foreign aid chronology of Dec. 13-19, told by the entries of the Dec. 13 and 20 issues: already entered.
+- 2250, Status of Appropriations, a running table whose home is congress/appropriations.yaml; its final figures and total told: C10.
+- 2247, the arts bills of 1955-56 and the Senate's passage of July 5, 1956: outside the span.
+- 2259-2263, states given only as a pointer to an earlier issue: no unit.
+- 2271, index of major issues: C10.
+- 2272-2273, the roll-call charts of Members' votes (assignment: the vote and party split are told): C10.
+
+### Leads
+
+None left: the three the reader filed (2264, the districts by State; 2246, the mental retardation funds by program; 2244, the Legislative Branch items) are units, entered at the merge.
+
+### At the merge (Dec. 24, 2026)
+
+- 2264: each State's figures, one part a State (cal.1963-10-15.legislatures-2 to -51), under cal.1963-10-15.legislatures, the 1964 and 1965 apportionments in their States' parts.
+- 2246: the funds by program in cal.1963-12-26.health. 2244: the Legislative Branch items in cal.1963-12-24.foreign-aid-12; the printed Senate items add to $487,500, not $488,100 (Check).
+- Folded: Johnson's letter to Mansfield (2268-2269) onto cal.1963-12-19.foreign-aid-2; Kansas's ruling (2261) onto cal.1963-12-05.legislatures-ks, its "cannot be avoided" five-year rule among it, Anderson's word staying in cal.1963-12-06.legislatures; the Iowa backers and counties onto cal.1963-12-03.legislatures-ia, the 50.03 percent left as its part, cal.1963-12-03.legislatures.
+- The entries flagged as possible duplicates (152) were compared and are distinct.
