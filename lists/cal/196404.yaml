@@ -4259,6 +4259,14 @@ entries:
     c: Registration for the 1964 primary closes Apr. 14 in Oregon; Apr. 17 in Montana; Apr. 20 in Maryland elsewhere.
     n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1951, 1970–71. Check: the day as CQ gave it in November 1963; that it took place as announced.'
     tags: [state:md, state:mt, state:or, ok:fields-place]
+  - id: cal.1964-04-14.testing
+    when: Apr. 14
+    date: '1964-04-14'
+    place: washington
+    thread: testing
+    c: Keeny reports to McGeorge Bundy that the principals have cleared instructions for presenting the U.S. initiative on a freeze of strategic nuclear delivery vehicles to the Eighteen-Nation Disarmament Committee at Geneva, a typed copy attached; the instructions are sent that day.
+    n: '[FRUS 1964–68, XI, doc. 21](https://history.state.gov/historicaldocuments/frus1964-68v11/d21). Made public: FRUS 1964–68, XI (1997). To check: Keeny to McGeorge Bundy, Apr. 14, 1964, National Security File, Subject File, Disarmament, Vol. I, Box 11, LBJ Library; the instructions, Central Files, DEF 18-3 (both cited by FRUS 1964–68, XI, doc. 21). Names: Keeny, McGeorge Bundy. Check: the place.'
+    tags: [name:keeny-spurgeon-m-jr, name:bundy-mcgeorge]
   - id: cal.1964-04-15.vietnam-congress
     when: Apr. 15
     date: '1964-04-15'
@@ -4730,13 +4738,17 @@ entries:
     date: '1964-04-16'
     place: geneva
     thread: testing
-    c: 'The United States offers the freeze plan at Geneva, the allies having approved. The Soviets: legalized espionage that would not "get rid of one missile or bomber."'
-    n: '[[w.poole-joint-chiefs-of-staff]], 91. See [[cal.1964-03-12.testing]].'
+    c: 'The United States offers the freeze plan at Geneva, the allies having approved.{2} Adrian Fisher, Acting Representative, introduces it in the Eighteen-Nation Disarmament Committee.{4} The Soviets: legalized espionage that would not "get rid of one missile or bomber."{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[FRUS 1964–68, XI, doc. 21](https://history.state.gov/historicaldocuments/frus1964-68v11/d21). [[w.poole-joint-chiefs-of-staff]], 91. See [[cal.1964-03-12.testing]]. Names: Fisher.'
     src:
-      c: 478a93fe
+      c: 8f932637
       rows:
-        - 'w.poole-joint-chiefs-of-staff 91: all'
-    tags: [a:polity:us, a:place:geneva]
+        - 'w.poole-joint-chiefs-of-staff 91: 2, 3'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v11/d21: 4'
+    tags: [a:polity:us, a:place:geneva, name:fisher-adrian-s]
     time_range:
       - 1964-04-16T08:00Z
       - 1964-04-16T16:00Z

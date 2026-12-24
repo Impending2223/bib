@@ -4961,3 +4961,12 @@ Undated in the book, for another source:
 - cal.1964-03-23.ghana-3: which Wilson Harriman meant; telegrams 793 and 794 from Accra.
 - cal.1964-03-24.latin-america-panama-2: the recording of Johnson and Bundy, Mar. 25, 7:32 p.m. (LBJ Library, tape F64.20).
 - cal.1964-03.cambodia, cal.1963-12.cambodia, cal.1964-01-28.cambodia: the days, and the records, of the early-March suggestion of an emissary, of the Paris session and of Butler's Jan. 28 position.
+
+## FRUS of Mar. 25-26, 1964 (frus-1964-03-9, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1964-03-9-sonnet.md)
+
+- The CIA study of the succession in the USSR (FRUS 1964-68, XIV, doc. 17), cited as to check on cal.1964-03-26.soviet-union-leadership: its date and judgments.
+- Seaborg, Journal, vol. 8, 126-71: Home's letter of Mar. 17 and Johnson's reply (cal.1964-03-17.testing).
+- State's circular telegram 1443 of Feb. 6, 1964 (ECIN 6 EFTA-US): what it says of the groupings (cal.1964-02-06.european-community).
+- The day of Alphand's call on Johnson before the Defferre meeting (cal.1964-03-24.vietnam-diplomacy): President's Daily Diary.
+- The day of the luncheon at which McNamara spoke of the Joint Staff studies (cal.1964-03-31.defense-2): Daily Diary.
+- Whether Khrushchev's words the Moscow embassy quotes are in the Kalinin speech of Feb. 27, 1963 (cal.1963-02-27.soviet-union): Pravda, Feb. 28, 1963.
