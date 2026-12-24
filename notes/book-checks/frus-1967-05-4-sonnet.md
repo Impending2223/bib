@@ -16,7 +16,7 @@ No calendar entry cited any of the 20 documents before this patch, so there was 
 
 Times are set only where a document gives an hour or part of the day. K5 takes 3:30 (Geneva) from the telegram's "As of 3:30". XIX, 2 and 3 carry only filing and receipt times for their main entries, tagged ok:fields-time.
 
-Entries with no place, the record giving none: cal.1967-05.soviet-union (the Walker), the May 10 Davies–Evron talk, the May 11 Thant press conference, Fulbright's hearing, the May 17 release in Yemen.
+Entries with no place, the record giving none: cal.1967-05.soviet-union-2 (the Walker), the May 10 Davies–Evron talk, the May 11 Thant press conference, Fulbright's hearing, the May 17 release in Yemen.
 
 Checked from the page before handing in: all 20 documents printed again whole beside their lines; 30 entries mended and 3 parts added by splitting (India, the Geneva report, the Ecuador conversation), plus one clause (the 1965 end of the malaria program).
 

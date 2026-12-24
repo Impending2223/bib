@@ -1,0 +1,29 @@
+patch: merge-leghist-ea
+by: merger of leghiste and leghista, Dec. 23, 2026; w.legislative-history-of-titles
+ops:
+- edit:
+    id: cal.1964-06-16.civil-rights-bill
+    base: 0b549b3d
+    kind: expand
+    set:
+      c: 'Senate, 11 a.m. to 12:01 a.m., thirty-four roll calls, the most in a day;{1} all thirty-three amendments lost.{2} Dirksen to Long, whose new amendment broke their understanding: "you''ve welshed on our deal!"{3} Among the losses: McClellan''s on the commission''s evidence (32–60) and Thurmond''s on union nonmembership (17–65), interstate commerce (22–61) and the commission''s electing its own chairman and vice chairman instead of the President''s naming them (13–70).{4}'
+- cite:
+    id: cal.1964-06-16.civil-rights-bill
+    item: '[[w.legislative-history-of-titles]], 1009, 3271–74'
+    'on': 'Among the losses: McClellan''s on the commission''s evidence (32–60) and Thurmond''s on union nonmembership (17–65), interstate commerce (22–61) and the commission''s electing its own chairman and vice chairman instead of the President''s naming them (13–70).'
+- names:
+    id: cal.1964-06-16.civil-rights-bill
+    add: [McClellan, Thurmond]
+    tags: [name:mcclellan-john-l, name:thurmond-strom]
+- edit:
+    id: cal.1964-02-10.civil-rights-bill-28
+    base: 04c0c555
+    kind: reword
+    set:
+      c: 'House, title VII, adopted: Cramer''s, conciliation on reasonable cause to believe the charge true;{2} Willis''s, full coverage put off to the fifth year by annual steps of 100, 75 and 50 workers (107–31 on a division);{3} Bolton''s "sex" amendment.{4}'
+      n: '110 Cong. Rec. 2715–21 (1964), as listed in [[w.legislative-history-of-titles]], App. 2–3. [[w.legislative-history-of-titles]], 1001–2. See [[cal.1964-02-10.civil-rights-bill]]; [[cal.1964-02-10.women]]. Names: Cramer, Willis, Bolton.'
+- add-words:
+    id: cal.1964-02-10.women
+    after: 'adopted without objection.'
+    words: 'It is subject to the occupational exception.'
+    item: '[[w.legislative-history-of-titles]], App. 2–3'

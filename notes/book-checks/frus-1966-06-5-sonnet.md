@@ -65,6 +65,6 @@ The graver faults:
 ## Merged, Dec. 23, 2026
 
 - Folded into entries in the tree: the Lucet talk (cal.1966-06-06.france-2), the June 15 desalting meeting (cal.1966-06-15.israel), Shahi's demarche (cal.1966-06-07.pakistan); the 19-cent cocoa compromise was told on June 21 (cal.1966-06-21.trade), the instruction added there.
-- Added: cal.1961-07-27.france-2, the US-French cooperation agreement XIII, 180 names.
+- Added: cal.1961-07-27.france-3, the US-French cooperation agreement XIII, 180 names.
 - SEATO entries now under `seato`: cal.1966-06-23.seato, cal.1966-06-23.seato-2, cal.1966-06-27.seato; the ANZUS entry stays cal.1966-06-30.australia-new-zealand. The ids in the section above are the earlier ones.
 

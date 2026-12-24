@@ -274,13 +274,14 @@ entries:
     date: '1963-02-02'
     thread: china-foreign
     also: [communist-parties-abroad]
-    c: Deng Xiaoping 邓小平 welcomes at the airport the delegation of the Communist Party of Great Britain 英国共产党 under its general secretary, John Gollan 约翰·高兰.
-    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1745 (Feb. 2, 1963). Made public: [[w.deng-xiaoping-nianpu-1904]], III, 1745 (2009; marking not seen). Names: Deng Xiaoping.'
+    c: Deng Xiaoping 邓小平 welcomes at the airport the delegation of the Communist Party of Great Britain 英国共产党 under its general secretary, John Gollan 约翰·高兰.{1} Kang Sheng too.{2}
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1745 (Feb. 2, 1963); [[w.kang-sheng-nianpu]], 313. Made public: [[w.deng-xiaoping-nianpu-1904]], III, 1745 (2009; marking not seen). To check: Xinhua report of Feb. 2, 1963 (cited by [[w.kang-sheng-nianpu]], 313 n.1430). Names: Deng Xiaoping, Kang Sheng.'
     src:
-      c: 3da680ff
+      c: 30d30fc6
       rows:
-        - 'w.deng-xiaoping-nianpu-1904 III, 1745: all'
-    tags: [polity:prc, name:deng-xiaoping, a:polity:uk]
+        - 'w.deng-xiaoping-nianpu-1904 III, 1745: 1'
+        - 'w.kang-sheng-nianpu 313: 2'
+    tags: [polity:prc, name:deng-xiaoping, a:polity:uk, name:kang-sheng]
   - id: cal.1963-02-02.china-leadership-6
     when: Feb. 2
     date: '1963-02-02'
@@ -328,6 +329,45 @@ entries:
     c: 'De Gaulle to Peyrefitte: the R.T.F.''s showing of an operation without anaesthetic the evening before was odious, a vile advertisement for the programme Cinq colonnes à la une, for show-off doctors and a certain unbridled television team; the R.T.F., under the state and paid by it, is a fief of lobbies and uncontrolled.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 311. Made public: [[w.gaulle-lettres-notes-et-carnets-1986]] (1986). Names: de Gaulle, Peyrefitte. Check: the place.'
     tags: [name:de-gaulle-charles, name:alain-peyrefitte, ok:fields-time]
+  - id: cal.1963-02-02.soviet-union-agriculture
+    when: Feb. 2
+    date: '1963-02-02'
+    place: moscow
+    thread: soviet-union-agriculture
+    c: 'Khrushchev, a note to the Presidium on milk-and-vegetable farms round big cities and industrial centres: specialized state farms near Moscow, Leningrad, Rostov, Donetsk and Sverdlovsk have mostly done well; check the decisions taken, analyse their work, train people, and supply each zone with potatoes, vegetables, milk and some meat. In the south Ukraine and North Caucasus, irrigation should feed dairy farms and grow vegetables; study the Uzbek collective farmer Lyuba Li''s irrigated maize, up to 2,000 centners of silage a hectare.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 696–97 (VIII, doc. 11; RGANI, f. 52, op. 1, d. 357, ll. 8–15). Made public: 2009. Check: the place (a paper of the party, dictated or sent; none given). Names: Khrushchev, Li.'
+    tags: [name:khrushchev-nikita-s, name:lyuba-li, polity:ussr, vis:only:ussr]
+  - id: cal.1963-02-02.soviet-union-agriculture-2
+    when: Feb. 2
+    date: '1963-02-02'
+    place: moscow
+    thread: soviet-union-agriculture
+    part_of: cal.1963-02-02.soviet-union-agriculture
+    c: 'Khrushchev there on vegetables: cheap, nourishing and rich in vitamins, with room for higher yields; check how the Central Committee''s decisions are carried out. Winter needs glasshouses, above all for cucumbers; study growing in nutrient solutions, said to yield more, as at the Belaya Dacha and Teplichny state farms near Moscow and the oil refinery under Ivanyukov, and compare costs. Heat glasshouses with factories'' waste heat and hot springs in Siberia, the Far East, Kabardino-Balkaria and Dagestan, where planned measures go unchecked.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 697–98 (VIII, doc. 11; RGANI, f. 52, op. 1, d. 357, ll. 8–15). Made public: 2009. Check: the place (a paper of the party, dictated or sent; none given). Names: Khrushchev, Ivanyukov.'
+    tags: [name:khrushchev-nikita-s, name:ivanyukov, polity:ussr, vis:only:ussr]
+  - id: cal.1963-02-02.soviet-union-agriculture-3
+    when: Feb. 2
+    date: '1963-02-02'
+    place: moscow
+    thread: soviet-union-agriculture
+    follows:
+      - cal.1963-02-02.soviet-union-agriculture-2
+    part_of: cal.1963-02-02.soviet-union-agriculture
+    c: 'Khrushchev there on potatoes: grow far more, and manure all the land under them; mineral fertilizer, some say, worsens taste and keeping, and East German institutes, he is told, find saltpeter brings scab and storage losses of 30 to 40 percent, chlorine cuts starch, magnesium helps. Scientists are to tell the farms which fertilizers, how much and on which soils. Sow more early varieties, and attend to late ones too, for yield and winter keeping.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 698 (VIII, doc. 11; RGANI, f. 52, op. 1, d. 357, ll. 8–15). Made public: 2009. Check: the place (a paper of the party, dictated or sent; none given). Names: Khrushchev.'
+    tags: [name:khrushchev-nikita-s, polity:ussr, vis:only:ussr]
+  - id: cal.1963-02-02.soviet-union-agriculture-4
+    when: Feb. 2
+    date: '1963-02-02'
+    place: moscow
+    thread: soviet-union-agriculture
+    follows:
+      - cal.1963-02-02.soviet-union-agriculture-3
+    part_of: cal.1963-02-02.soviet-union-agriculture
+    c: 'Khrushchev there on food from potatoes and maize: in America he ate thin fried potato chips on the plane, a thing almost unknown at home. Store and can more vegetables, maize too, with canneries where it grows well; Americans eat the most maize, as cornflakes. Serve maize dishes in canteens and cafés, cheap but not at a loss, by higher yields and lower costs. Gosplan and the Council of National Economy are to study a modern industry for these foods and report to the Central Committee.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 698–700 (VIII, doc. 11; RGANI, f. 52, op. 1, d. 357, ll. 8–15). Made public: 2009. Check: the place (a paper of the party, dictated or sent; none given). Names: Khrushchev.'
+    tags: [name:khrushchev-nikita-s, polity:ussr, vis:only:ussr]
   - id: cal.1963-02-03.opinion
     when: Feb. 3
     date: '1963-02-03'
@@ -611,9 +651,14 @@ entries:
     date: '1963-02-04'
     thread: china-liu
     also: [soviet-union, china-foreign, communist-parties-abroad]
-    c: 'Liu Shaoqi talks with John Gollan, general secretary of the Communist Party of Great Britain, and George Matthews, editor of the *Daily Worker*. Feb. 4: China is very careful in handling relations with the Soviet Union and the two parties and will never take the first step toward a split. Feb. 5: unity of the two parties and countries is the basic interest of both peoples; a split would gravely harm them, and be a serious problem and threat for the Soviet Union too; China hopes to avoid it. The trouble is that the Soviet Union and some other parties apply pressure to make China give up principles it holds correct, which cannot be done; the way is independent, equal consultation.'
-    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 570 (Feb. 4 and 5, 1963). Made public: 1996. Names: Liu Shaoqi.'
-    tags: [polity:prc, polity:uk, name:liu-shaoqi, vis:only:prc, a:polity:uk, a:polity:prc, a:polity:ussr]
+    c: 'Liu Shaoqi talks with John Gollan, general secretary of the Communist Party of Great Britain, and George Matthews, editor of the *Daily Worker*. Feb. 4: China is very careful in handling relations with the Soviet Union and the two parties and will never take the first step toward a split. Feb. 5: unity of the two parties and countries is the basic interest of both peoples; a split would gravely harm them, and be a serious problem and threat for the Soviet Union too; China hopes to avoid it. The trouble is that the Soviet Union and some other parties apply pressure to make China give up principles it holds correct, which cannot be done; the way is independent, equal consultation.{1} Kang Sheng attends.{2}'
+    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 570 (Feb. 4 and 5, 1963); [[w.kang-sheng-nianpu]], 313 n.1433. Made public: 1996. To check: Xinhua report of Feb. 9, 1963 (cited by [[w.kang-sheng-nianpu]], 313 n.1433). Names: Liu Shaoqi, Kang Sheng.'
+    src:
+      c: 05a1a303
+      rows:
+        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 570: ?'
+        - 'w.kang-sheng-nianpu 313 n.1433: 2'
+    tags: [polity:prc, polity:uk, name:liu-shaoqi, vis:only:prc, a:polity:uk, a:polity:prc, a:polity:ussr, name:kang-sheng]
   - id: cal.1963-02-04.china-leadership-4
     when: Feb. 4
     date: '1963-02-04'
@@ -694,6 +739,14 @@ entries:
     c: McIntire introduces H.R. 3369, a private relief bill that later carried the Civil Rights Commission's extension.
     n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1925. Names: McIntire.'
     tags: [name:mcintire-clifford-g]
+  - id: cal.1963-02-04.american-indians
+    when: Feb. 4
+    date: '1963-02-04'
+    place: washington
+    thread: american-indians
+    c: Haley introduces H.R. 3306, a revolving fund for Interior loans to tribes for expert help in Indian Claims Commission cases.
+    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 2014. Names: Haley.'
+    tags: [name:haley-james-a]
   - id: cal.1963-02-05.program
     when: Feb. 5
     date: '1963-02-05'
@@ -997,6 +1050,15 @@ entries:
     c: 'De Gaulle to Pompidou: time for a general review of the economy and society as they bear on the Plan; after the Brussels incident the Common Market may jolt, and the tariff proposals expected from the Americans raise problems. He means to convene a Council soon with the foreign and finance ministers and others, to keep financial and monetary stability while helping ordered growth and social progress; he asks for an agenda.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 312. Made public: [[w.gaulle-lettres-notes-et-carnets-1986]] (1986). Names: de Gaulle, Pompidou. Check: the place.'
     tags: [name:de-gaulle-charles, name:pompidou-georges-j-r]
+  - id: cal.1963-02-05.intelligence
+    when: Feb. 5
+    date: '1963-02-05'
+    place: washington
+    thread: intelligence
+    also: [congress]
+    c: Minshall introduces H. Con. Res. 82 on intelligence oversight.
+    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1987. Names: Minshall.'
+    tags: [name:minshall-william-e-jr]
   - id: cal.1963-02-06.missile-crisis
     when: Feb. 6
     date: '1963-02-06'
@@ -1174,11 +1236,12 @@ entries:
     thread: china-polemic
     also: [soviet-union, italy, communist-parties-abroad]
     c: 'Deng Xiaoping 邓小平, with Lu Dingyi 陆定一, Chen Boda 陈伯达 and Kang Sheng 康生, on the afternoons of the 6th, 7th and 8th discusses and revises the *Hongqi* 红旗 editors'' article "More on the differences between Comrade Togliatti 陶里亚蒂 and us: on some major questions of Leninism in our time" 《再论陶里亚蒂同志同我们的分歧——关于列宁主义在当代的若干重大问题》. The *Renmin ribao* 人民日报 serializes it Mar. 1–4.'
-    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1746 (Feb. 6–8, 1963). The words: 下午 (III, 1746). The time is the first day''s. Made public: 2009 (the nianpu). Names: Deng Xiaoping, Lu Dingyi, Chen Boda, Kang Sheng.'
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1746 (Feb. 6–8, 1963); [[w.kang-sheng-nianpu]], 313. The words: 下午 (III, 1746). The time is the first day''s. Made public: 2009 (the nianpu). Names: Deng Xiaoping, Lu Dingyi, Chen Boda, Kang Sheng.'
     src:
       c: 6516d1e0
       rows:
         - 'w.deng-xiaoping-nianpu-1904 III, 1746: all'
+        - 'w.kang-sheng-nianpu 313: all'
     tags: [polity:prc, name:deng-xiaoping, name:lu-dingyi, name:chen-boda, name:kang-sheng, vis:only:prc]
     time_range:
       - 1963-02-06T04:00Z
@@ -1253,6 +1316,15 @@ entries:
     c: Cabinet changes. Yoo Chang Soon, Minister of Commerce and Industry, replaces Yoo Talk Kim as chairman of the Economic Planning Board; he is succeeded by Choong Hoon Pak, previously a deputy minister. Chong Yul Twang succeeds Kim Se Ryun as Finance Minister. Yoon Ki Kim, formerly deputy transport minister, is promoted to minister in place of Maj.-Gen. Chun Shik Pak, who returns to active service.
     n: '[[w.keesings-contemporary-archives]], 19644. Names: Yoo Chang Soon, Yoo Talk Kim, Choong Hoon Pak, Chong Yul Twang, Kim Se Ryun, Yoon Ki Kim, Chun Shik Pak.'
     tags: [name:yoo-chang-soon, name:yoo-talk-kim, name:choong-hoon-pak, name:chong-yul-twang, name:kim-se-ryun, name:yoon-ki-kim, name:chun-shik-pak]
+  - id: cal.1963-02-06.cuba-2
+    when: Feb. 6
+    date: '1963-02-06'
+    place: washington
+    thread: cuba
+    also: [trade]
+    c: The White House announces action to keep U.S. Government-financed cargoes off foreign-flag ships trading with Cuba.
+    n: '[FRUS 1964–68, XII, doc. 25](https://history.state.gov/historicaldocuments/frus1964-68v12/d25). The note is its footnote 12. To check: Department of State Bulletin, Feb. 25, 1963, 283 (cited by FRUS 1964–68, XII, doc. 25 n.12).'
+    tags: [a:polity:us, a:polity:cu]
   - id: cal.1963-02-06.philippines
     when: Feb. 6
     date: '1963-02-06'
@@ -1422,6 +1494,14 @@ entries:
     c: Kuchel, with Engle, introduces S. 743, for medals on the 250th anniversary of Father Junipero Serra.
     n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1925. Names: Kuchel, Engle.'
     tags: [name:kuchel-thomas-h, name:engle-clair]
+  - id: cal.1963-02-07.soviet-union-agriculture
+    when: Feb. 7
+    date: '1963-02-07'
+    place: moscow
+    thread: soviet-union-agriculture
+    c: 'The Presidium on Khrushchev''s note of Feb. 2: it goes to the republics'' central committees, the territorial and regional committees and the suburban state-and-collective-farm administrations, which are to check how earlier decisions on milk-and-vegetable farms round cities are carried out; the Central Committee bureau for agriculture is to study and act, and Gosplan and the Council of National Economy to propose a modern maize and potato food industry.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 776–77 (the comments, VIII n.19; RGANI, f. 3, op. 16, d. 216, ll. 21–30). Made public: 2009. See [[cal.1963-02-02.soviet-union-agriculture]]. Check: the place. Names: Khrushchev.'
+    tags: [name:khrushchev-nikita-s, polity:ussr, vis:only:ussr]
   - id: cal.1963-02-08.opinion
     when: Feb. 8
     date: '1963-02-08'
@@ -1525,9 +1605,14 @@ entries:
     date: '1963-02-08'
     thread: china-models
     also: [china-zhou]
-    c: 'Zhou Enlai at the Lantern Festival gathering of the capital''s writers and artists: how the "double hundred" line is better carried out, serving workers, peasants and soldiers and going among the masses, is still the arts'' chief task; again he asks them to pass the five hurdles of thought, politics, living, family and society, to learn and remold to old age, and to reflect on their own thought and words. The press accounts of Lei Feng moved him; artists should catch the spirit of the age, show typical men and praise the new; Lei Feng''s diary shows whole-hearted work for the collective and is good diary literature.'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 531 (Feb. 8, 1963). Continues 532. Made public: [[w.zhou-enlai-nianpu-1949]], II, 531 (1997; marking not seen). Names: Zhou Enlai, Lei Feng.'
-    tags: [polity:prc, name:zhou-enlai, name:lei-feng]
+    c: 'Zhou Enlai at the Lantern Festival gathering of the capital''s writers and artists: how the "double hundred" line is better carried out, serving workers, peasants and soldiers and going among the masses, is still the arts'' chief task; again he asks them to pass the five hurdles of thought, politics, living, family and society, to learn and remold to old age, and to reflect on their own thought and words. The press accounts of Lei Feng moved him; artists should catch the spirit of the age, show typical men and praise the new; Lei Feng''s diary shows whole-hearted work for the collective and is good diary literature.{1} Li Xiannian, Lu Dingyi and Kang Sheng too; more than 3,500 attend.{2}'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 531 (Feb. 8, 1963); [[w.kang-sheng-nianpu]], 313. Continues 532. Made public: [[w.zhou-enlai-nianpu-1949]], II, 531 (1997; marking not seen). To check: Xinhua report of Feb. 8, 1963 (cited by [[w.kang-sheng-nianpu]], 313 n.1432). Names: Zhou Enlai, Lei Feng, Li Xiannian, Lu Dingyi, Kang Sheng.'
+    src:
+      c: 1216dd38
+      rows:
+        - 'w.zhou-enlai-nianpu-1949 II, 531: ?'
+        - 'w.kang-sheng-nianpu 313: 2'
+    tags: [polity:prc, name:zhou-enlai, name:lei-feng, name:li-xiannian, name:lu-dingyi, name:kang-sheng]
   - id: cal.1963-02-08.china-leadership-2
     when: Feb. 8
     date: '1963-02-08'
@@ -1812,13 +1897,14 @@ entries:
     date: '1963-02-09'
     thread: china-foreign
     also: [communist-parties-abroad]
-    c: Deng Xiaoping 邓小平 sees off at the airport John Gollan's 约翰·高兰 Communist Party of Great Britain 英国共产党 delegation.
-    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1745 (Feb. 9, 1963). Made public: [[w.deng-xiaoping-nianpu-1904]], III, 1745 (2009; marking not seen). See [[cal.1963-02-02.china-leadership-5]]. Names: Deng Xiaoping.'
+    c: Deng Xiaoping 邓小平 sees off at the airport John Gollan's 约翰·高兰 Communist Party of Great Britain 英国共产党 delegation.{1} Kang Sheng too.{2}
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1745 (Feb. 9, 1963); [[w.kang-sheng-nianpu]], 313. Made public: [[w.deng-xiaoping-nianpu-1904]], III, 1745 (2009; marking not seen). To check: Xinhua report of Feb. 9, 1963 (cited by [[w.kang-sheng-nianpu]], 313 n.1433). See [[cal.1963-02-02.china-leadership-5]]. Names: Deng Xiaoping, Kang Sheng.'
     src:
-      c: 84165a68
+      c: 712314a7
       rows:
-        - 'w.deng-xiaoping-nianpu-1904 III, 1745: all'
-    tags: [polity:prc, name:deng-xiaoping, a:polity:uk]
+        - 'w.deng-xiaoping-nianpu-1904 III, 1745: 1'
+        - 'w.kang-sheng-nianpu 313: 1, 2'
+    tags: [polity:prc, name:deng-xiaoping, a:polity:uk, name:kang-sheng]
   - id: cal.1963-02-09.china-leadership-8
     when: Feb. 9
     date: '1963-02-09'
@@ -2072,7 +2158,7 @@ entries:
     cut_from:
       '7': '1'
       '8': '1'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Feb. 11, 1963. [[w.zhou-enlai-nianpu-1949]], II, 533 (Feb. 11–28, 1963: Zhou Enlai at the conference; a note says it took up the five-antis in cities, strict control of fairs and a blow at speculation, the 1963 plan and the primary and middle school rules, and that Mao introduced Hunan''s socialist education and the "four clean-ups" of Baoding in Hebei, "class struggle, grasp it and it works"); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 571 (Feb. 11–28, 1963; Liu attends the Central Work Conference; it discusses the five-antis in the cities, strict control of city fairs, the fight on speculation, the 1963 plan and the struggle against modern revisionism; Liu presides on Feb. 12 and 13; Mao recommends Hunan''s socialist-education movement and Hebei''s rectification); [[w.macfarquhar-origins-of-the-cultural]], III, 336 (Mao presses the Hunan and Hebei models on the provinces; the conference authorizes the four clean-ups in the villages and the five-antis in the cities, against graft, speculation, extravagance, dispersionism and bureaucratism; also the 1963 plan and the primary and middle school rules); [[w.deng-xiaoping-nianpu-1904]], III, 1746–1747 (Feb. 11–28, 1963; Deng attends the Central Work Conference; it takes up the ''five-antis'', fair management in the large and medium cities, the fight against speculation, the 1963 plan and the struggle against modern revisionism); [[w.jian-zhou-enlai]], 486–487 (the work conference from Feb. 11: Zhou had drafted its agenda (grain, salaries, output, waste, corruption); its focus becomes revisionism; Mao at the opening: socialist education the way); [[w.yang-jisheng-tiandi-fanfu]], I, 84 (Feb. 11–28; chiefly on socialist education in the villages); [[w.peng-zhen-nianpu-1902]], IV, 245 (Feb. 11–28, 1963; Peng Zhen at the Central Work Conference: the "five antis" in the cities, strict control of the great cities'' fairs and blows at speculation, the 1963 plan, the school regulations, the struggle against modern revisionism; Mao: revisionism in the Soviet Union bred in the last generation, Stalin had merit and errors, Khrushchev used the errors; Mao commends Hunan''s socialist education and Baoding''s four clean-ups (accounts, granaries, property, work points), "阶级斗争，一抓就灵"; a drafting group of the anti-revisionist papers set up under the Standing Committee, Kang Sheng head, Wu Lengxi deputy); [[w.zhu-de-nianpu-xinbian]], III, 1865 (Feb. 11–28, 1963; Zhu De 朱德 at the Central Work Conference 中共中央工作会议 in the Huairen Tang 怀仁堂, Zhongnanhai 中南海, on the 1963 plan, the decision on industrial work, policies of the day, the trading policy of commercial enterprises, the draft rules for primary and middle schools and socialist education in the cities; Mao Zedong 毛泽东 tells of Hunan''s 湖南 socialist education movement and the "four clean-ups" 四清 of accounts, granaries, property and work points in the Baoding 保定 prefecture, Hebei, saying "class struggle, once grasped, works wonders"); [[w.peng-zhen-nianpu-1902]], IV, 245; [[w.zhu-de-nianpu-xinbian]], III, 1865; [[w.qian-xiangli-lishi-de-bianju]], 294–295 (the Central Work Conference, Feb. 11–28); [[w.qian-xiangli-lishi-de-bianju]], 517–518 (the chronology). Made public: [[w.al-zhongguo-gongchan-dang-zhizheng]], 230 (1989, the first edition; marking not seen; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 336 n.14c). Check: the book gives the conference as Feb. 11–28 and the five-antis'' start as February (*Quzhe fazhande suiyue*, 527), noting a provincial source for January and others for Mar. 1 (III, 336 n.17). To check: [[w.zhu-de-nianpu]] (the 1986 edition); [[w.zedong-jianguo-yilai-mao-zedong]], 10, 255–8 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 336 n.14a); [[w.history-of-the-chinese]], 302–3 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 336 n.14b); [[w.al-zhongguo-gongchan-dang-zhizheng]], 230 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 336 n.14c); [[w.zhongguo-jiaoyu-nianjian-1949]], 699–705 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 336 n.14d); [[w.zhonghua-renmin-gongheguo-jiaoyu]], 328–9 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 336 n.14e); [[w.jin-1949-1989-niande-zhongguo]], 527 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 336 n.17a); [[w.xianzhi-mao-zedong-zhuan-1949]], 1272, 1311 (cited by [[w.jian-zhou-enlai]], 487 n.104a). See [[cal.1963-02-05.china-leadership]]. Names: Liu Shaoqi, Mao Zedong, Kang Sheng, Wu Lengxi, Zhu De, Peng Zhen. Check: Mao''s presence is shown from Feb. 15 and 19. Check: whether p. 230 prints the conference; if not, Made public: [[w.history-of-the-chinese]], 302–3 (1991; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 336 n.14b). Check: whether the 1986 edition of the Zhu De nianpu prints it; if so, Made public: [[w.zhu-de-nianpu]] (1986; marking not seen).'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Feb. 11, 1963. [[w.zhou-enlai-nianpu-1949]], II, 533 (Feb. 11–28, 1963: Zhou Enlai at the conference; a note says it took up the five-antis in cities, strict control of fairs and a blow at speculation, the 1963 plan and the primary and middle school rules, and that Mao introduced Hunan''s socialist education and the "four clean-ups" of Baoding in Hebei, "class struggle, grasp it and it works"); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 571 (Feb. 11–28, 1963; Liu attends the Central Work Conference; it discusses the five-antis in the cities, strict control of city fairs, the fight on speculation, the 1963 plan and the struggle against modern revisionism; Liu presides on Feb. 12 and 13; Mao recommends Hunan''s socialist-education movement and Hebei''s rectification); [[w.macfarquhar-origins-of-the-cultural]], III, 336 (Mao presses the Hunan and Hebei models on the provinces; the conference authorizes the four clean-ups in the villages and the five-antis in the cities, against graft, speculation, extravagance, dispersionism and bureaucratism; also the 1963 plan and the primary and middle school rules); [[w.deng-xiaoping-nianpu-1904]], III, 1746–1747 (Feb. 11–28, 1963; Deng attends the Central Work Conference; it takes up the ''five-antis'', fair management in the large and medium cities, the fight against speculation, the 1963 plan and the struggle against modern revisionism); [[w.jian-zhou-enlai]], 486–487 (the work conference from Feb. 11: Zhou had drafted its agenda (grain, salaries, output, waste, corruption); its focus becomes revisionism; Mao at the opening: socialist education the way); [[w.yang-jisheng-tiandi-fanfu]], I, 84 (Feb. 11–28; chiefly on socialist education in the villages); [[w.peng-zhen-nianpu-1902]], IV, 245 (Feb. 11–28, 1963; Peng Zhen at the Central Work Conference: the "five antis" in the cities, strict control of the great cities'' fairs and blows at speculation, the 1963 plan, the school regulations, the struggle against modern revisionism; Mao: revisionism in the Soviet Union bred in the last generation, Stalin had merit and errors, Khrushchev used the errors; Mao commends Hunan''s socialist education and Baoding''s four clean-ups (accounts, granaries, property, work points), "阶级斗争，一抓就灵"; a drafting group of the anti-revisionist papers set up under the Standing Committee, Kang Sheng head, Wu Lengxi deputy); [[w.zhu-de-nianpu-xinbian]], III, 1865 (Feb. 11–28, 1963; Zhu De 朱德 at the Central Work Conference 中共中央工作会议 in the Huairen Tang 怀仁堂, Zhongnanhai 中南海, on the 1963 plan, the decision on industrial work, policies of the day, the trading policy of commercial enterprises, the draft rules for primary and middle schools and socialist education in the cities; Mao Zedong 毛泽东 tells of Hunan''s 湖南 socialist education movement and the "four clean-ups" 四清 of accounts, granaries, property and work points in the Baoding 保定 prefecture, Hebei, saying "class struggle, once grasped, works wonders"); [[w.peng-zhen-nianpu-1902]], IV, 245; [[w.zhu-de-nianpu-xinbian]], III, 1865; [[w.qian-xiangli-lishi-de-bianju]], 294–295 (the Central Work Conference, Feb. 11–28); [[w.qian-xiangli-lishi-de-bianju]], 517–518 (the chronology); [[w.kang-sheng-nianpu]], 313–314. Made public: [[w.al-zhongguo-gongchan-dang-zhizheng]], 230 (1989, the first edition; marking not seen; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 336 n.14c). Check: the book gives the conference as Feb. 11–28 and the five-antis'' start as February (*Quzhe fazhande suiyue*, 527), noting a provincial source for January and others for Mar. 1 (III, 336 n.17). To check: [[w.zhu-de-nianpu]] (the 1986 edition); [[w.zedong-jianguo-yilai-mao-zedong]], 10, 255–8 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 336 n.14a); [[w.history-of-the-chinese]], 302–3 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 336 n.14b); [[w.al-zhongguo-gongchan-dang-zhizheng]], 230 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 336 n.14c); [[w.zhongguo-jiaoyu-nianjian-1949]], 699–705 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 336 n.14d); [[w.zhonghua-renmin-gongheguo-jiaoyu]], 328–9 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 336 n.14e); [[w.jin-1949-1989-niande-zhongguo]], 527 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 336 n.17a); [[w.xianzhi-mao-zedong-zhuan-1949]], 1272, 1311 (cited by [[w.jian-zhou-enlai]], 487 n.104a); [[w.lengxi-shinian-lunzhan-1956-1966]], 540–541 (cited by [[w.kang-sheng-nianpu]], 314 n.1440). See [[cal.1963-02-05.china-leadership]]. Names: Liu Shaoqi, Mao Zedong, Kang Sheng, Wu Lengxi, Zhu De, Peng Zhen. Check: Mao''s presence is shown from Feb. 15 and 19. Check: whether p. 230 prints the conference; if not, Made public: [[w.history-of-the-chinese]], 302–3 (1991; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 336 n.14b). Check: whether the 1986 edition of the Zhu De nianpu prints it; if so, Made public: [[w.zhu-de-nianpu]] (1986; marking not seen).'
     src:
       c: 562ff905
       rows:
@@ -2093,6 +2179,7 @@ entries:
         - 'w.zhu-de-nianpu-xinbian III, 1865: 6'
         - 'w.qian-xiangli-lishi-de-bianju 294–295: 7'
         - 'w.qian-xiangli-lishi-de-bianju 517–518: ?'
+        - 'w.kang-sheng-nianpu 313–314: 7, 8, 2, 6, 5, 4, 3'
     tags: [polity:prc, name:liu-shaoqi, vis:only:prc, name:mao-zedong, name:kang-sheng, name:wu-lengxi, name:zhu-de, name:peng-zhen, a:place:peking, a:place:hunan, a:place:baoding, a:place:hebei]
   - id: cal.1963-02-11.china-leadership-3
     when: Feb. 11
@@ -2168,11 +2255,12 @@ entries:
     thread: china-polemic
     also: [soviet-union, italy, communist-parties-abroad]
     c: Deng Xiaoping 邓小平, with Lu Dingyi 陆定一, Chen Boda 陈伯达 and Kang Sheng 康生, on the afternoon of the 11th again discusses and revises the *Hongqi* 红旗 article "More on the differences between Comrade Togliatti 陶里亚蒂 and us".
-    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1746 (Feb. 11, 1963). The words: 下午 (III, 1746). Made public: 2009 (the nianpu). See [[cal.1963-02-06.china-leadership-5]]. Names: Deng Xiaoping, Lu Dingyi, Chen Boda, Kang Sheng.'
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1746 (Feb. 11, 1963); [[w.kang-sheng-nianpu]], 313. The words: 下午 (III, 1746). Made public: 2009 (the nianpu). To check: [[w.lengxi-shinian-lunzhan-1956-1966]], 540–541 (cited by [[w.kang-sheng-nianpu]], 314 n.1440). See [[cal.1963-02-06.china-leadership-5]]. Names: Deng Xiaoping, Lu Dingyi, Chen Boda, Kang Sheng.'
     src:
       c: 277b11b5
       rows:
         - 'w.deng-xiaoping-nianpu-1904 III, 1746: all'
+        - 'w.kang-sheng-nianpu 313: all'
     tags: [polity:prc, name:deng-xiaoping, name:lu-dingyi, name:chen-boda, name:kang-sheng, vis:only:prc]
     time_range:
       - 1963-02-11T04:00Z
@@ -2370,8 +2458,13 @@ entries:
     date: '1963-02-12'
     thread: defense
     also: [press-and-broadcasting]
-    c: 'Salinger telephones Snider of the President''s Council on Physical Fitness: the hike craze is out of hand, and the Council should warn the unfit, "within the hour." Snider asks if he speaks for the President; Salinger: for himself, the President aware of his interest. Snider will write the statement himself. By Salinger''s account.'
-    n: '[[w.salinger-with-kennedy]], 245. Check: the day ("the next morning" after Monday; Shoup''s calendar marks "the Black Tuesday of his capitulation"). Names: Salinger.'
+    c: 'Salinger telephones Snider of the President''s Council on Physical Fitness: the hike craze is out of hand, and the Council should warn the unfit, "within the hour." Snider asks if he speaks for the President; Salinger: for himself, the President aware of his interest. Snider will write the statement himself. By Salinger''s account.{1} By *CQ Weekly*''s 1963 profile: Salinger is married, with two sons and a daughter.{2}'
+    n: '[[w.salinger-with-kennedy]], 245; [[w.cq-weekly-report]], Nov. 15, 1963, 1943. Check: the day ("the next morning" after Monday; Shoup''s calendar marks "the Black Tuesday of his capitulation"). Names: Salinger.'
+    src:
+      c: ceefdbd1
+      rows:
+        - 'w.salinger-with-kennedy 245: 1'
+        - 'w.cq-weekly-report Nov. 15, 1963, 1943: 2'
     tags: [name:salinger-pierre]
   - id: cal.1963-02-12.defense-2
     when: Feb. 12
@@ -3056,11 +3149,12 @@ entries:
     thread: china-polemic
     also: [soviet-union, communist-parties-abroad, france]
     c: Deng Xiaoping 邓小平, with Lu Dingyi 陆定一 and Kang Sheng 康生, discusses the draft "Whence the differences? A reply to Comrade Thorez 多列士 and others" 《分歧从何而来？——答多列士等同志》 by the Anti-Revisionist Documents Drafting Group 反修文件起草小组.
-    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1747 (Feb. 15, 1963). Made public: 2009 (the nianpu). Names: Deng Xiaoping, Lu Dingyi, Kang Sheng, Thorez.'
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1747 (Feb. 15, 1963); [[w.kang-sheng-nianpu]], 314. Made public: 2009 (the nianpu). Names: Deng Xiaoping, Lu Dingyi, Kang Sheng, Thorez.'
     src:
       c: fba673e6
       rows:
         - 'w.deng-xiaoping-nianpu-1904 III, 1747: all'
+        - 'w.kang-sheng-nianpu 314: all'
     tags: [polity:prc, name:deng-xiaoping, name:lu-dingyi, name:kang-sheng, name:thorez-maurice, vis:only:prc]
   - id: cal.1963-02-15.china-leadership-10
     when: Feb. 15
@@ -3528,11 +3622,12 @@ entries:
     thread: china-polemic
     also: [soviet-union, italy, communist-parties-abroad]
     c: 'Deng Xiaoping 邓小平 writes to Liu Shaoqi 刘少奇, Zhou Enlai 周恩来 and Peng Zhen 彭真, on the *Hongqi* 红旗 article on Togliatti 陶里亚蒂: he has just talked with Chen Boda 陈伯达 and Kang Sheng 康生 at the Chairman''s place about Chen''s long draft; publication, set for the 25th, may be put back two days; asks them to read it first and to finish in three sessions of three and a half hours each.'
-    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1747 (Feb. 18, 1963). Deng: 争取三次（每次三时半）谈完 (III, 1747). Made public: 2009 (the nianpu). See [[cal.1963-02-11.china-leadership]]. Names: Deng Xiaoping, Liu Shaoqi, Zhou Enlai, Peng Zhen, Chen Boda, Kang Sheng.'
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1747 (Feb. 18, 1963); [[w.kang-sheng-nianpu]], 314–315. Deng: 争取三次（每次三时半）谈完 (III, 1747). Made public: 2009 (the nianpu). See [[cal.1963-02-11.china-leadership]]. Names: Deng Xiaoping, Liu Shaoqi, Zhou Enlai, Peng Zhen, Chen Boda, Kang Sheng.'
     src:
       c: 52617e77
       rows:
         - 'w.deng-xiaoping-nianpu-1904 III, 1747: all'
+        - 'w.kang-sheng-nianpu 314–315: all'
     tags: [polity:prc, name:deng-xiaoping, name:liu-shaoqi, name:zhou-enlai, name:peng-zhen, name:chen-boda, name:kang-sheng, vis:only:prc]
   - id: cal.1963-02-18.china-leadership-7
     when: Feb. 18
@@ -3604,6 +3699,92 @@ entries:
     c: McClellan introduces S. 812, to release restrictions on land the United States conveyed to Arkansas, and S. 814, on travel expenses of student trainees in shortage positions.
     n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1925. Names: McClellan.'
     tags: [name:mcclellan-john-l]
+  - id: cal.1963-02-18.soviet-union-culture
+    when: Feb. 18
+    date: '1963-02-18'
+    place: moscow
+    thread: soviet-union-culture
+    also: [soviet-union-leadership]
+    c: Khrushchev dictates a draft for a new meeting with the intelligentsia, the second with him, a third counting Ilyichev's with young artists at the Central Committee. Party spirit in art is not optional; talk of non-partisanship is disguise; the film Chapaev shows the people choosing the Bolsheviks. The Civil War slogan 'Soviets without Communists' returns as ideological peaceful coexistence; bourgeois leaders, as in Sihanouk's royal socialist youth unions, take up 'socialism'. A coexistence letter signed by some Communists, Ehrenburg its author, aims at the class dictatorship and the Constitution.
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 601–04 (VII, doc. 10; RGANI, f. 52, op. 1, d. 331, ll. 3–42). Made public: 2009. The dictation is marked "Продиктовано Н.С. Хрущевым" (p. 601 n.1). He called Ehrenburg''s "joke" a wicked one (p. 603). Names: Khrushchev, Ilyichev, Sihanouk, Ehrenburg. Check: the young artists'' meeting''s date. Check: the place.'
+    tags: [name:khrushchev-nikita-s, name:ilyichev, name:norodom-sihanouk, name:ehrenburg, polity:ussr]
+  - id: cal.1963-02-18.soviet-union-culture-2
+    when: Feb. 18
+    date: '1963-02-18'
+    place: moscow
+    thread: soviet-union-culture
+    also: [soviet-union-leadership]
+    follows:
+      - cal.1963-02-18.soviet-union-culture
+    c: 'Khrushchev (draft) on Ehrenburg''s People, Years, Life, not all read: he found those years hard where Khrushchev found them joyful, watched the Revolution from an attic, left on a diplomatic passport, longs for Russia from Paris, favors the futurists and credits Lenin, through Lunacharsky, with refusing to press any group, which slanders Lenin. Yermilov criticized too gently. Ehrenburg praises émigrés alongside Fadeyev''s The Rout; his war writing smacked of Russian chauvinism. A gripping book, now put aside.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 604–06 (VII, doc. 10; RGANI, f. 52, op. 1, d. 331, ll. 3–42). Made public: 2009. Marks in the text: "(find this passage)"; "perhaps this should not be said now" (pp. 604, 606). Names: Khrushchev, Ehrenburg, Lenin, Lunacharsky, Yermilov, Fadeyev. Check: the place.'
+    tags: [name:khrushchev-nikita-s, name:ehrenburg, name:vladimir-lenin, name:a-v-lunacharsky, name:ermilov, name:alexander-fadeyev, polity:ussr]
+  - id: cal.1963-02-18.soviet-union-culture-3
+    when: Feb. 18
+    date: '1963-02-18'
+    place: moscow
+    thread: soviet-union-culture
+    also: [soviet-union-leadership]
+    follows:
+      - cal.1963-02-18.soviet-union-culture-2
+    c: 'Khrushchev (draft) to Yevtushenko: the poet''s interviews abroad claim a political role and jar, and he must be flogged, not pushed over the edge; let his talent serve as Demyan Bedny''s did. ''Babi Yar'' spat in the Russian people''s face, making the crime theirs; Zionists chose him to revive the dead rat of national strife. The Black Hundreds were the tsar''s, against workers and students too, as in Gorky''s Mother, where Ukrainian and Russian stand together: class, not nation.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 606–08 (VII, doc. 10; RGANI, f. 52, op. 1, d. 331, ll. 3–42). Made public: 2009. Names: Khrushchev, Yevtushenko, Demyan Bedny, Gorky. Check: the place.'
+    tags: [name:khrushchev-nikita-s, name:yevtushenko, name:demyan-bedny, name:maxim-gorky, polity:ussr]
+  - id: cal.1963-02-18.soviet-union-culture-4
+    when: Feb. 18
+    date: '1963-02-18'
+    place: moscow
+    thread: soviet-union-culture
+    also: [soviet-union-leadership]
+    follows:
+      - cal.1963-02-18.soviet-union-culture-3
+    c: 'Khrushchev (draft) recalls his Yuzovka youth, Jewish workmates and the Pale; a Union of the Russian People member was honored under Stalin and buried so. The Zionists were the most reactionary party; Israel''s invite Yevtushenko to work on him. Jews served and also betrayed in the war: a Komsomol instructor interpreted on Paulus''s staff, a Jewish commissar helped take it. Yevtushenko''s poem misread class as nation.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 608–11 (VII, doc. 10; RGANI, f. 52, op. 1, d. 331, ll. 3–42). Made public: 2009. Names: Khrushchev, Stalin, Yevtushenko. Check: the place.'
+    tags: [name:khrushchev-nikita-s, name:stalin-joseph, name:yevtushenko, polity:ussr]
+  - id: cal.1963-02-18.soviet-union-culture-5
+    when: Feb. 18
+    date: '1963-02-18'
+    place: moscow
+    thread: soviet-union-culture
+    also: [soviet-union-leadership]
+    follows:
+      - cal.1963-02-18.soviet-union-culture-4
+    c: 'Khrushchev (draft): Yevtushenko wants to please all, coexisting in Cuba, Hamburg and Munich, now invited to Israel; why not verses against the Nazis for German youth? Shostakovich''s music to ''Babi Yar'' shows coexistence infecting some. Sholokhov, at the dacha on Saturday, told him Yevtushenko answered ''the grave cures the hunchback'' with ''not such times now''; the party will fight with ideology, not graves, and Neizvestny perhaps already wants his hump corrected; Moscow is not the Budapest of the Petőfi circle.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 609–12 (VII, doc. 10; RGANI, f. 52, op. 1, d. 331, ll. 3–42). Made public: 2009. He names Ehrenburg the ideologist of Yevtushenko''s reply, calls antisemitism a passed stage and asks Yevtushenko to join the column (p. 612). Names: Khrushchev, Yevtushenko, Shostakovich, Sholokhov, Neizvestny. Check: Saturday taken as Feb. 16. Check: the place.'
+    tags: [name:khrushchev-nikita-s, name:yevtushenko, name:shostakovich, name:sholokhov, polity:ussr, name:neizvestny]
+  - id: cal.1963-02-18.soviet-union-culture-6
+    when: Feb. 18
+    date: '1963-02-18'
+    place: moscow
+    thread: soviet-union-culture
+    also: [soviet-union-leadership]
+    follows:
+      - cal.1963-02-18.soviet-union-culture-5
+    c: 'Khrushchev (draft): abstractionists call realists conservative; the party fights them; pictures Americans gave him are daubs. On Dec. 31 he drove 120 km to Moscow through a frosted forest they would paint roots up. Laktionov''s self-portrait is truth, Zhutovsky''s horrid, by one fed and schooled who gives nothing back; the people will reject it, as an organism does dead cells. Jazz of Dunayevsky or Utesov is fine; melody and rhythm, not cacophony: the Internationale lifts people to fight.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 612–14 (VII, doc. 10; RGANI, f. 52, op. 1, d. 331, ll. 3–42). Made public: 2009. A song on Moscow by Pokrass he had ordered as a city party secretary (p. 614). Names: Khrushchev, Laktionov, Zhutovsky, Dunayevsky, Utesov. Check: the place.'
+    tags: [name:khrushchev-nikita-s, name:a-i-laktionov, name:zhutovsky, name:dunayevsky, name:utesov, polity:ussr]
+  - id: cal.1963-02-18.soviet-union-culture-7
+    when: Feb. 18
+    date: '1963-02-18'
+    place: moscow
+    thread: soviet-union-culture
+    also: [soviet-union-leadership]
+    follows:
+      - cal.1963-02-18.soviet-union-culture-6
+    c: 'Khrushchev (draft) on the film Ilyich Gate by Khutsiev, under Gerasimov: moving in places but a hodgepodge smuggling in coexistence, its dead father who will not tell his son how to live setting youth against the old. After the SED congress he laid wreaths at Berlin''s war memorial; Neizvestny''s atom blast moves nobody; Vuchetich''s Moscow victory monument project, lately seen, and Kerbel''s Marx are realism; monkeys can paint in America. He would cite a letter of the painter Katsman, a Jew.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 614–16 (VII, doc. 10; RGANI, f. 52, op. 1, d. 331, ll. 3–42), 774 (VII, n.93, the director; n.96: the project drawn up by a team under Vuchetich in the first half of the 1960s on repeated Central Committee decisions). Made public: 2009. Names: Khrushchev, Khutsiev, Gerasimov, Neizvestny, Vuchetich, Kerbel, Katsman. Check: the place.'
+    tags: [name:khrushchev-nikita-s, name:khutsiyev, name:s-a-gerasimov, name:neizvestny, name:vuchetich, name:l-e-kerbel, name:katsman, polity:ussr]
+  - id: cal.1963-02-18.soviet-union-culture-8
+    when: Feb. 18
+    date: '1963-02-18'
+    place: moscow
+    thread: soviet-union-culture
+    also: [soviet-union-leadership]
+    follows:
+      - cal.1963-02-18.soviet-union-culture-7
+    c: 'Khrushchev (draft): frost beats thaw, which breeds flu; the party will cut off the paws of those using a thaw against the revolution. In France, Paustovsky and Nekrasov, the latter taped by an anti-Soviet body, and Voznesensky jar; Katayev too. Socialism''s builders pass a billion of 3.5 billion; enemies arm for nuclear war and hope to sand the state machine with coexistence of ideologies; whoever carries it is their agent. He will speak, then publish, and would show Yevtushenko that part.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 616–17 (VII, doc. 10; RGANI, f. 52, op. 1, d. 331, ll. 3–42), 775 (VII, n.99: the telegram of Ambassador Vinogradov on French press quotations, taken to be the one meant). Made public: 2009. Names: Khrushchev, Paustovsky, Nekrasov, Voznesensky, Katayev, Vinogradov, Yevtushenko. Check: the place.'
+    tags: [name:khrushchev-nikita-s, name:paustovsky, name:v-p-nekrasov, name:voznesensky, name:kataev, name:vinogradov-sergei-aleksandrovich, name:yevtushenko, polity:ussr]
   - id: cal.1963-02-19.program
     when: Feb. 19
     date: '1963-02-19'
@@ -3741,11 +3922,12 @@ entries:
     thread: china-polemic
     also: [soviet-union, comecon, albania]
     c: 'Deng Xiaoping 邓小平 writes to Mao Zedong 毛泽东, Liu Shaoqi 刘少奇 and Zhou Enlai 周恩来 on printing in the *Renmin ribao* 人民日报 the editorial of the Albanian *Zëri i Popullit* 人民之声报: Kang Sheng 康生 and others favor it; it names Khrushchev''s 赫鲁晓夫 group directly in many places, but Khrushchev''s attacks on the Albanian party have been venomous and the Chinese have not printed Albanian articles for long, so printing it after five or six Soviet, French and Italian pieces, not in bold type, seems possible. Asks for their ruling. Published Feb. 26.'
-    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1747 (Feb. 19, 1963). Deng: 我觉得是可以的。请予批示 (III, 1747). Made public: 2009 (the nianpu). Names: Deng Xiaoping, Mao Zedong, Liu Shaoqi, Zhou Enlai, Kang Sheng, Khrushchev.'
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1747 (Feb. 19, 1963); [[w.kang-sheng-nianpu]], 315. Deng: 我觉得是可以的。请予批示 (III, 1747). Made public: 2009 (the nianpu). Names: Deng Xiaoping, Mao Zedong, Liu Shaoqi, Zhou Enlai, Kang Sheng, Khrushchev.'
     src:
       c: 9d2e548f
       rows:
         - 'w.deng-xiaoping-nianpu-1904 III, 1747: all'
+        - 'w.kang-sheng-nianpu 315: all'
     tags: [polity:prc, name:deng-xiaoping, name:mao-zedong, name:liu-shaoqi, name:zhou-enlai, name:kang-sheng, name:khrushchev-nikita-s, vis:only:prc]
   - id: cal.1963-02-19.china-leadership-4
     when: Feb. 19
@@ -3825,6 +4007,59 @@ entries:
     thread: space
     c: A NASA spokesman tells a Senate subcommittee the plan is to leave low and intermediate systems, Telstar and Relay, to the corporation and keep government effort on the high-altitude synchronous system, Syncom.
     n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1913.'
+  - id: cal.1963-02-19.soviet-union-culture
+    when: Feb. 19
+    date: '1963-02-19'
+    place: moscow
+    thread: soviet-union-culture
+    also: [soviet-union-leadership]
+    c: 'Khrushchev dictates additions: do not cut Ehrenburg off: a volunteer observer of the Revolution, once a party member whom Lenin received in Geneva, who drifted out, then never fought, pulled toward abstractionism in art, an Izvestiya correspondent in politics. Not raising a sword is a call to coexistence. He clenched his teeth under Stalin but did not then know the victims were innocent; some so silent were hostile.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 617–19 (VII, doc. 10; RGANI, f. 52, op. 1, d. 331, ll. 43–69). Made public: 2009. Appendix 1, dated by the editors from the main text and appendices 2 and 3 (p. 617 n.II). Lunacharsky''s protest to Lenin is his example (p. 619). Names: Khrushchev, Ehrenburg, Lenin, Stalin. Check: the place.'
+    tags: [name:khrushchev-nikita-s, name:ehrenburg, name:vladimir-lenin, name:stalin-joseph, polity:ussr]
+  - id: cal.1963-02-19.soviet-union-culture-2
+    when: Feb. 19
+    date: '1963-02-19'
+    place: moscow
+    thread: soviet-union-culture
+    also: [soviet-union-leadership]
+    follows:
+      - cal.1963-02-19.soviet-union-culture
+    c: 'Khrushchev (additions): we believed Stalin and approved; the revolution needed a sharp knife, and the military plot was accepted. Lenin found Stalin rude and apt to abuse power yet a Marxist; he held Lenin''s line against Trotsky, the Zinovievites, the right and on industry. Stalin meant his abuses for the workers. At his death bed Khrushchev wept, though Stalin had outlived his use. Yakir cried ''Long live Stalin'' before being shot; the leaders learned the truth only later.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 619–21 (VII, doc. 10; RGANI, f. 52, op. 1, d. 331, ll. 43–69). Made public: 2009. Malinovsky, the Duma leader turned traitor, is his precedent for plots (p. 619). Names: Khrushchev, Stalin, Lenin, Trotsky, Yakir. Check: the place.'
+    tags: [name:khrushchev-nikita-s, name:stalin-joseph, name:vladimir-lenin, name:trotsky, name:yakir, polity:ussr]
+  - id: cal.1963-02-19.soviet-union-culture-3
+    when: Feb. 19
+    date: '1963-02-19'
+    place: moscow
+    thread: soviet-union-culture
+    also: [soviet-union-leadership]
+    follows:
+      - cal.1963-02-19.soviet-union-culture-2
+    c: 'Khrushchev (additions): Beria smiled at the coffin, had worked with British intelligence and with Malenkov at once proposed that the SED drop building socialism, so the others fought them; the revolution grew under Stalin save in 1937. The Thaw was not vetoed, though unwanted; a January thaw is not spring. Sholokhov''s Quiet Don and Fadeyev''s Young Guard, not Ilyich Gate''s idlers, show youth.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 621–22 (VII, doc. 10; RGANI, f. 52, op. 1, d. 331, ll. 43–69). Made public: 2009. He says Ehrenburg, unbeaten by the Soviets or the Whites, wrote of eating rotten fish on the Whites'' side (p. 622). Names: Khrushchev, Beria, Malenkov, Stalin, Sholokhov, Fadeyev. Check: the place.'
+    tags: [name:khrushchev-nikita-s, name:lavrenty-beria, name:malenkov-georgiy-maksimilianovich, name:stalin-joseph, name:sholokhov, name:alexander-fadeyev, polity:ussr]
+  - id: cal.1963-02-19.soviet-union-culture-4
+    when: Feb. 19
+    date: '1963-02-19'
+    place: moscow
+    thread: soviet-union-culture
+    also: [soviet-union-leadership]
+    follows:
+      - cal.1963-02-19.soviet-union-culture-3
+    c: 'Khrushchev (additions): the ideas and their bearers will be fired upon unless Ehrenburg joins the ranks. No absolute freedom, even under communism: society is a flow line, where the deviant is restrained as by a straitjacket. Ideological coexistence is a Trojan horse, its preachers enemy scouts to be fought by all means. ''Thaw'' is the wrong word: it was the removal of abuses, sharpening fire on the enemy.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 622–24 (VII, doc. 10; RGANI, f. 52, op. 1, d. 331, ll. 43–69). Made public: 2009. Names: Khrushchev, Ehrenburg. Check: the place.'
+    tags: [name:khrushchev-nikita-s, name:ehrenburg, polity:ussr]
+  - id: cal.1963-02-19.soviet-union-culture-5
+    when: Feb. 19
+    date: '1963-02-19'
+    place: moscow
+    thread: soviet-union-culture
+    also: [soviet-union-leadership]
+    follows:
+      - cal.1963-02-19.soviet-union-culture-4
+    c: 'Khrushchev (additions) on Yevtushenko: do not let him be cut off, since enemies fight for him; Ambassador Smirnov reports he behaved well in West Germany; he may receive him on the pretext of hearing of the trip; a colt is spoiled by a bad rider. His songs are loved; ''Babi Yar'' is a sin of youth, perhaps pushed on him. Yevtushenko''s tale of two cubists killed in the trenches was invented, perhaps not without truth. He disagrees with Alexander Gerasimov, who backs him on painting; creators must set their own limits; where one breaks with the party, merciless struggle.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 624–27 (VII, doc. 10; RGANI, f. 52, op. 1, d. 331, ll. 43–69). Made public: 2009. He also names a cubist monument to Artem at Artemovsk, the Rusakov club and the Red Army theater as ugly (p. 625). Names: Khrushchev, Yevtushenko, Smirnov, Alexander Gerasimov. Check: the place.'
+    tags: [name:khrushchev-nikita-s, name:yevtushenko, name:smirnov-andrei-a, name:alexander-gerasimov, polity:ussr]
   - id: cal.1963-02-20.africa
     when: Feb. 20
     date: '1963-02-20'
@@ -4016,6 +4251,48 @@ entries:
     also: [soviet-union, testing, berlin-and-vienna]
     c: Geneva. The Soviet Union submits to the disarmament conference the text of a NATO–Warsaw Pact non-aggression pact, ratification in each country called for.
     n: '[FRUS 1961–63, XV, doc. 189](https://history.state.gov/historicaldocuments/frus1961-63v15/d189) (n.2 (U.N. doc. ENDC/77); Rusk reads its operative portions to the foreign ministers May 21 and recalls the call for ratification). Made public: FRUS 1961–63, XV (1994). To check: U.N. doc. ENDC/77; *American Foreign Policy: Current Documents, 1963*, 388–89 (cited by FRUS 1961–63, XV, doc. 189 n.2).'
+  - id: cal.1963-02-20.soviet-union-culture
+    when: Feb. 20
+    date: '1963-02-20'
+    place: moscow
+    thread: soviet-union-culture
+    also: [soviet-union-leadership]
+    c: 'Khrushchev by telephone on the draft: perhaps he should not attack Ehrenburg sharply; an official, Ilyichev or another, rather than writers such as Sholokhov, should speak to it, and he will back the speech, himself dwelling mainly on coexistence in ideology.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 627 (VII, doc. 10, appendix 2; RGANI, f. 52, op. 1, d. 331, l. 70). Made public: 2009. Dictated by telephone, initialed by G. T. Shuisky (p. 627 n.1). Names: Khrushchev, Ehrenburg, Ilyichev, Sholokhov. Check: the place; a telephone call has two.'
+    tags: [name:khrushchev-nikita-s, name:ehrenburg, name:ilyichev, name:sholokhov, polity:ussr]
+  - id: cal.1963-02-20.soviet-union-publishing
+    when: Feb. 20
+    date: '1963-02-20'
+    place: moscow
+    thread: soviet-union-publishing
+    also: [press-and-broadcasting]
+    part_of: cal.1963-02-20.soviet-union-leadership
+    c: 'Khrushchev there: an industrial newspaper has just been decided and *Stroitelnaya Gazeta* will appear oftener, but branch papers scatter journalists and readers; perhaps drop them for supplement sheets to *Pravda* (industry, agriculture) and *Izvestia* (construction, transport, trade), saving staff and paper and raising circulation; literature and art might share one paper, republics following. Basin, road and small city papers have closed; 3,119 district papers ceased in 1962.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 700–02 (VIII, doc. 12; RGANI, f. 52, op. 1, d. 357, ll. 24–32). Made public: 2009. Names: Khrushchev.'
+    tags: [name:khrushchev-nikita-s, polity:ussr, vis:only:ussr, ok:fields-place]
+  - id: cal.1963-02-20.soviet-union-publishing-2
+    when: Feb. 20
+    date: '1963-02-20'
+    place: moscow
+    thread: soviet-union-publishing
+    also: [press-and-broadcasting]
+    follows:
+      - cal.1963-02-20.soviet-union-publishing
+    part_of: cal.1963-02-20.soviet-union-leadership
+    c: 'Khrushchev there on the press''s money: it pays about 200 million rubles into the party and state budgets, mostly from *Pravda*, *Izvestia*, big publishers and republic papers, while subsidies exceed 40 million for the 1,072 production-administration papers and 11 million for local publishers and journals. Regional papers can replace grey local ones; end forced subscription; the Ideological Commission and republic central committees to take up the production-administration papers, with worker correspondents and editors'' seminars.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 702–03 (VIII, doc. 12; RGANI, f. 52, op. 1, d. 357, ll. 24–32). Made public: 2009. Names: Khrushchev.'
+    tags: [name:khrushchev-nikita-s, polity:ussr, vis:only:ussr]
+  - id: cal.1963-02-20.soviet-union-publishing-3
+    when: Feb. 20
+    date: '1963-02-20'
+    place: moscow
+    thread: soviet-union-publishing
+    follows:
+      - cal.1963-02-20.soviet-union-publishing-2
+    part_of: cal.1963-02-20.soviet-union-leadership
+    c: 'Khrushchev there on book publishing: hundreds of bodies publish, and weak works refused in the centre come out in the provinces. Merge the duplicate and dwarf houses, end departmental and local publishing, and perhaps form a State Committee for the Press and Printing, a party-state body over publishing, printing, the book trade and printing technology.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 703 (VIII, doc. 12; RGANI, f. 52, op. 1, d. 357, ll. 24–32). Made public: 2009. Names: Khrushchev.'
+    tags: [name:khrushchev-nikita-s, polity:ussr, vis:only:ussr]
   - id: cal.1963-02-21.medicare
     when: Feb. 21
     date: '1963-02-21'
@@ -4275,6 +4552,15 @@ entries:
     c: The Chancellery's State Secretary puts the Dublin embassy appointment to the Cabinet by letter.
     n: '[[w.kabinettsprotokolle-1963]], 66th session ([Feb. 28, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b77707c1-0585-4571-9e0a-459d96ea657b)), TOP 2, n.17 (letter of Feb. 21, B 136/4643). To check: the letter. See [[cal.1963-02-28.europe-and-the-alliance-federal-republic-20]]. Check: the place.'
     tags: [polity:de, ok:fields-place, a:place:dublin]
+  - id: cal.1963-02-21.soviet-union-culture
+    when: Feb. 21
+    date: '1963-02-21'
+    place: moscow
+    thread: soviet-union-culture
+    also: [soviet-union-leadership]
+    c: 'Khrushchev dictates more: call the intellectuals to rally under the party''s banner; every society has its privies, and those showing Soviet life from a privy window are rejected. The transition is painful, minds hardest to remake. The film shows youth old before living, refuse of the transition, and its one slap should have been harder. Who is not with us is against us.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 628 (VII, doc. 10, appendix 3; RGANI, f. 52, op. 1, d. 331, ll. 70–73), 775 (VII, n.105: the film taken to be Ilyich Gate). Made public: 2009. Names: Khrushchev. Check: the place.'
+    tags: [name:khrushchev-nikita-s, polity:ussr]
   - id: cal.1963-02-22.china-leadership
     when: Feb. 22
     date: '1963-02-22'
@@ -4617,7 +4903,7 @@ entries:
     cut_from:
       '9': '7'
       '10': '7'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Feb. 23, 1963 ("同日"). [[w.zhou-enlai-nianpu-1949]], II, 535 (Feb. 23, 1963: Zhou Enlai is with Mao in receiving Chervonenko; Mao: abuse back and forth should have a pause, so he favors a truce, and the first proposal against public polemics was Zhou''s at the CPSU 22nd Congress); [[w.zhou-enlai-waijiao-huodong]], 353 (Feb. 23, 1963; 陪同毛泽东主席接见苏联驻华大使契尔沃年科); [[w.lengxi-shinian-lunzhan-1956-1966]], 543–550 (from 8 p.m. to past 10 p.m., in Mao''s bedroom, Mao in pajamas, Mao doing most of the talking, Liu Shaoqi and Zhou Enlai interjecting, Chervonenko listening and offering no view; six points: the letter, read that day, good in tone and welcome, but words and deeds at odds, Khrushchev having called at the East German congress for a halt while himself attacking; the *Renmin ribao* printing the Soviet pieces since Feb. 20; 43 parties abuse China; China will reply in part and keep the rest in reserve; a pause is welcome, China having proposed it first, through Zhou Enlai, at the Twenty-second Congress; the open polemic no worse than "the sky falling"; talks at Peking, before or after Khrushchev passes through for Cambodia, or a Chinese delegation to Moscow, not Mao to Moscow; the 1957 manner better than the 1960; the formal reply within two weeks); [[w.macfarquhar-origins-of-the-cultural]], III, 350 (the Soviet ambassador gives Mao the CPSU letter on Feb. 23; Mao suggests Khrushchev come to Beijing, on his way to Cambodia); [[w.deng-xiaoping-nianpu-1904]], III, 1748 (Feb. 23, 1963; after the meeting, 会后; Deng with Liu Shaoqi, Zhou Enlai, Kang Sheng and Wu Xiuquan accompanies Mao in receiving Chervonenko); [[w.mao-zedong-zhuan]], V, ch. 71 (that evening, after the Standing Committee: Mao receives Chervonenko with Liu, Zhou, Deng, Kang Sheng and Wu Xiuquan, in his bedroom at Juxiang Shuwu, having a cold; welcomes the letter; asks who attacked first; 43 parties; says the 1957 method better; "the sky will not fall"). [[w.qian-xiangli-lishi-de-bianju]], 348 (Mao to Chervonenko; "several dozen" parties, by the book); [[w.qian-xiangli-lishi-de-bianju]], 348 (the first of Mao''s four "won''t"s); [[w.mao-zedong-waijiao-wenxuan]], 517 (Mao, Jan. 17, 1964, of his words to the Soviet ambassador "last March": criticize freely; a pen-and-ink lawsuit; the sky will not fall, the grass will grow, women will bear children, the fish will swim). Made public: 1993. The order: after [[cal.1963-02-23.china-leadership]], the item''s words ([[w.deng-xiaoping-nianpu-1904]], III, 1748: 会后, after the meeting). To check: the CPSU letter of Feb. 21, 1963; the Soviet record of the talk; [[w.floyd-mao-against-khrushchev]], 371–4, 392 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 350 n.9a); Mao Zedong 毛泽东, talk with Chervonenko 契尔沃年科, Peking 北京, Feb. 23, 1963 (record 谈话记录) (cited by [[w.mao-zedong-zhuan]], V, ch. 71 n.12). See [[cal.1963-02-23.china-leadership]]. Names: Mao Zedong, Chervonenko, Liu Shaoqi, Zhou Enlai, Deng Xiaoping, Kang Sheng, Khrushchev, Wu Xiuquan.'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Feb. 23, 1963 ("同日"). [[w.zhou-enlai-nianpu-1949]], II, 535 (Feb. 23, 1963: Zhou Enlai is with Mao in receiving Chervonenko; Mao: abuse back and forth should have a pause, so he favors a truce, and the first proposal against public polemics was Zhou''s at the CPSU 22nd Congress); [[w.zhou-enlai-waijiao-huodong]], 353 (Feb. 23, 1963; 陪同毛泽东主席接见苏联驻华大使契尔沃年科); [[w.lengxi-shinian-lunzhan-1956-1966]], 543–550 (from 8 p.m. to past 10 p.m., in Mao''s bedroom, Mao in pajamas, Mao doing most of the talking, Liu Shaoqi and Zhou Enlai interjecting, Chervonenko listening and offering no view; six points: the letter, read that day, good in tone and welcome, but words and deeds at odds, Khrushchev having called at the East German congress for a halt while himself attacking; the *Renmin ribao* printing the Soviet pieces since Feb. 20; 43 parties abuse China; China will reply in part and keep the rest in reserve; a pause is welcome, China having proposed it first, through Zhou Enlai, at the Twenty-second Congress; the open polemic no worse than "the sky falling"; talks at Peking, before or after Khrushchev passes through for Cambodia, or a Chinese delegation to Moscow, not Mao to Moscow; the 1957 manner better than the 1960; the formal reply within two weeks); [[w.macfarquhar-origins-of-the-cultural]], III, 350 (the Soviet ambassador gives Mao the CPSU letter on Feb. 23; Mao suggests Khrushchev come to Beijing, on his way to Cambodia); [[w.deng-xiaoping-nianpu-1904]], III, 1748 (Feb. 23, 1963; after the meeting, 会后; Deng with Liu Shaoqi, Zhou Enlai, Kang Sheng and Wu Xiuquan accompanies Mao in receiving Chervonenko); [[w.mao-zedong-zhuan]], V, ch. 71 (that evening, after the Standing Committee: Mao receives Chervonenko with Liu, Zhou, Deng, Kang Sheng and Wu Xiuquan, in his bedroom at Juxiang Shuwu, having a cold; welcomes the letter; asks who attacked first; 43 parties; says the 1957 method better; "the sky will not fall"). [[w.qian-xiangli-lishi-de-bianju]], 348 (Mao to Chervonenko; "several dozen" parties, by the book); [[w.qian-xiangli-lishi-de-bianju]], 348 (the first of Mao''s four "won''t"s); [[w.mao-zedong-waijiao-wenxuan]], 517 (Mao, Jan. 17, 1964, of his words to the Soviet ambassador "last March": criticize freely; a pen-and-ink lawsuit; the sky will not fall, the grass will grow, women will bear children, the fish will swim); [[w.kang-sheng-nianpu]], 315. Made public: 1993. The order: after [[cal.1963-02-23.china-leadership]], the item''s words ([[w.deng-xiaoping-nianpu-1904]], III, 1748: 会后, after the meeting). To check: the CPSU letter of Feb. 21, 1963; the Soviet record of the talk; [[w.floyd-mao-against-khrushchev]], 371–4, 392 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 350 n.9a); Mao Zedong 毛泽东, talk with Chervonenko 契尔沃年科, Peking 北京, Feb. 23, 1963 (record 谈话记录) (cited by [[w.mao-zedong-zhuan]], V, ch. 71 n.12). See [[cal.1963-02-23.china-leadership]]. Names: Mao Zedong, Chervonenko, Liu Shaoqi, Zhou Enlai, Deng Xiaoping, Kang Sheng, Khrushchev, Wu Xiuquan.'
     src:
       c: 1324a05d
       rows:
@@ -4633,6 +4919,7 @@ entries:
         - 'via w.mao-zedong-zhuan V, ch.71 n.12: 1, 2, 4, 9, 10'
         - 'w.qian-xiangli-lishi-de-bianju 348: 3, 4, 10'
         - 'w.mao-zedong-waijiao-wenxuan 517: 10'
+        - 'w.kang-sheng-nianpu 315: 1, 2, 3, 4, 5, 6, 9, 10, 8'
     tags: [polity:prc, polity:ussr, name:mao-zedong, name:chervonenko-stepan-v, name:liu-shaoqi, name:zhou-enlai, name:deng-xiaoping, name:kang-sheng, name:khrushchev-nikita-s, vis:only:prc+ussr, name:wu-xiuquan, a:polity:prc, a:place:peking, a:polity:kh, a:place:moscow]
     variants:
       - unit: '1'
@@ -4938,8 +5225,16 @@ entries:
     place: washington
     thread: congress
     also: [rules]
-    c: Clark's amendments to enlarge Finance and Appropriations lose, [17–68](https://voteview.com/rollcall/RS0880005) and [12–70](https://voteview.com/rollcall/RS0880006).
-    n: 'The Senate sat from noon to 4:29 p.m.: [Daily Digest, D44](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=42). [109 Cong. Rec.](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt3/pdf/GPO-CRECB-1963-pt3-2-1.pdf) (1963). See [[cal.1963-02-19.congress]]. Names: Clark. Check: the page.'
+    c: 'Clark''s amendments to enlarge Finance and Appropriations lose, [17–68](https://voteview.com/rollcall/RS0880005) and [12–70](https://voteview.com/rollcall/RS0880006).{1} By *CQ Weekly*''s 1963 profile: Clark is married, with two sons; on the Banking, Labor and Rules committees.{2}'
+    n: 'The Senate sat from noon to 4:29 p.m.: [Daily Digest, D44](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=42). [109 Cong. Rec.](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt3/pdf/GPO-CRECB-1963-pt3-2-1.pdf) (1963). [[w.cq-weekly-report]], Nov. 15, 1963, 1940. See [[cal.1963-02-19.congress]]. Names: Clark. Check: the page.'
+    src:
+      c: 9e960e31
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=42: 1'
+        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt3/pdf/GPO-CRECB-1963-pt3-2-1.pdf: 1'
+        - 'https://voteview.com/rollcall/RS0880005: 1'
+        - 'https://voteview.com/rollcall/RS0880006: 1'
+        - 'w.cq-weekly-report Nov. 15, 1963, 1940: 2'
     tags: [name:clark-joseph-s]
     time_range:
       - 1963-02-25T17:00Z
@@ -4992,12 +5287,13 @@ entries:
     place: washington
     thread: defense
     also: [congress]
-    c: 'House Armed Services, its hearings done, adds $134 million for two more nuclear attack submarines and $363.7 million for two more RS-70 prototypes. Vinson: "I am not hot enough on any legislation to take away from the Secretary and the President the authority in military matters." Mar. 6, a $15.856 billion bill reported unanimously.'
-    n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 132–33. Names: Vinson.'
+    c: 'House Armed Services, its hearings done, adds $134 million for two more nuclear attack submarines and $363.7 million for two more RS-70 prototypes. Vinson: "I am not hot enough on any legislation to take away from the Secretary and the President the authority in military matters." Mar. 6, a $15.856 billion bill reported unanimously.{1} By *CQ Weekly*''s 1963 profile: Vinson is a widower; chairman of House Armed Services.{2}'
+    n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 132–33; [[w.cq-weekly-report]], Nov. 15, 1963, 1944. Names: Vinson.'
     src:
-      c: c41c3e76
+      c: a577e914
       rows:
-        - 'w.kaplan-mcnamara-ascendancy-1961-1965 132–33: all'
+        - 'w.kaplan-mcnamara-ascendancy-1961-1965 132–33: 1'
+        - 'w.cq-weekly-report Nov. 15, 1963, 1944: 2'
     tags: [name:vinson-carl]
     time_range:
       - 1963-02-25T14:00Z
@@ -5208,6 +5504,15 @@ entries:
     thread: france
     c: The Delegation for Regional Planning is created.
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 423. Check: the place.'
+  - id: cal.1963-02-25.intelligence
+    when: Feb. 25–27
+    date: '1963-02-25'
+    place: washington
+    thread: intelligence
+    also: [congress]
+    c: 'Resolutions on intelligence oversight: Smathers and Gruening, S. Con. Res. 23, Feb. 25; Gonzalez, H.J. Res. 292, Feb. 27.'
+    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1987. Names: Smathers, Gruening, Gonzalez.'
+    tags: [name:smathers-george-a, name:gruening-ernest, name:gonzalez-henry-b]
   - id: cal.1963-02-26.defense
     when: Feb. 26
     date: '1963-02-26'
@@ -5349,11 +5654,12 @@ entries:
     thread: china-foreign
     also: [soviet-union, comecon, albania]
     c: The *Renmin ribao* 人民日报 prints the editorial of the Albanian *Zëri i Popullit* 人民之声报, "Zai Makesi Liening zhuyi de shengli qizhi xia, zhengqu gongchan zhuyi yundong de zhandou tuanjie" 在马克思列宁主义的胜利旗帜下，争取共产主义运动的战斗团结 ("Under the victorious banner of Marxism–Leninism, fight for the militant unity of the communist movement").
-    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1747 (Feb. 26, 1963). The nianpu gives it in its Feb. 19 item. See [[cal.1963-02-19.china-leadership-3]].'
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1747 (Feb. 26, 1963); [[w.kang-sheng-nianpu]], 315. The nianpu gives it in its Feb. 19 item. See [[cal.1963-02-19.china-leadership-3]].'
     src:
       c: d53723b5
       rows:
         - 'w.deng-xiaoping-nianpu-1904 III, 1747: all'
+        - 'w.kang-sheng-nianpu 315: all'
     tags: [polity:prc]
   - id: cal.1963-02-26.china-leadership-6
     when: Feb. 26
@@ -5668,6 +5974,14 @@ entries:
     c: 'Griswold, of the Civil Rights Commission, at the University of Utah, "Absolute Is in the Dark": there have always been minority groups, to the country''s good, and their rights must be protected, but need the majority give up its heritage and tradition?'
     n: '[[w.civil-rights-commission-hearings-1963]], 320. Read by Bloch, June 12. Check: the place, the university''s city. Names: Griswold.'
     tags: [name:griswold-erwin-n, state:ut]
+  - id: cal.1963-02-27.latin-america
+    when: Feb. 27
+    date: '1963-02-27'
+    place: santo-domingo
+    thread: latin-america-dominican-republic
+    c: The Dominican Council of State, which has governed since 1962 with Bonnelly as President, Ramón Tapia Secretary for the Presidency, ends its rule.
+    n: '[FRUS 1964–68, XXXII, doc. 3](https://history.state.gov/historicaldocuments/frus1964-68v32/d3) (n.3). Names: Bonnelly, Tapia.'
+    tags: [name:bonnelly-rafael-f, name:ramon-tapia]
   - id: cal.1963-02-28.voting-rights
     when: Feb. 28
     date: '1963-02-28'
@@ -6188,7 +6502,7 @@ entries:
     thread: china-four-cleanups
     also: [china-mao]
     c: 'The Great Hall, afternoon.{1} Mao presides at the Work Conference''s closing, speaks after Deng Xiaoping lists the papers to be adopted.{2} The meeting ran in parallel: Deng, Chen Boda, Kang Sheng and others on the international questions, Mao drawn in; Liu Shaoqi on both.{3} On home affairs: take hold of socialist education, of cadres and of the masses;{4} strike at the "black wind" blowing at us, the ox-ghosts and snake-spirits;{6} protect 90 percent of the cadres, "a warm-water bath, not cold, not boiling," and then bind them to the activists among poor and lower-middle peasants.{5}'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Feb. 28, 1963. [[w.lengxi-shinian-lunzhan-1956-1966]], 537–540 (Wu on Mao''s closing remarks, Feb. 28: true Marxists to unite and educate the cadres and masses who do not understand Marxism, hence socialist education in the villages; 90 percent of the intellectuals approve the anti-revisionist articles (image: 百分之九十); 43 parties abuse China, and their texts are all to be printed; after a few more articles, a pause ("a tightening and a loosening"); Deng Xiaoping, agreeing, conveys the Standing Committee''s decision: stop after the planned articles; the two parties'' talks first, a third conference of the parties perhaps after; five possible states of relations, from a form of unity with differences to a split of everything; four tasks (finish the articles and turn to pamphlets; prepare the talks; strengthen propaganda abroad and the work with the left; guard against revisionism at home)); [[w.yang-shangkun-riji]], II, 257 (Feb. 28, 1963; the closing plenary, 2 to 3 p.m., Mao presiding: his speech, an hour, on class education, the class ranks (poor and lower-middle peasants'' groups or congresses), reliance on the majority, the year''s work; the conference over; Yang there); [[w.mao-zedong-zhuan]], V, ch. 71 (Feb. 28, afternoon, the last day: Mao''s speech; the conference opened Feb. 11 (Mao counts 24 days from the 5th); Deng, Chen Boda, Kang Sheng and others on international questions in parallel; Liu on both; Mao on the replies'' reception at home (nine in ten accept them) and on turning to anti-revisionism at home). [[w.mao-zedong-zhuan]], VI, ch. 72 (Feb. 28, the last day: Mao on socialist education: take hold of it; protect nine in ten cadres, a warm-water bath, then join them to the poor and lower-middle peasants and strike the evil winds and ghosts; a night or five for the movement to beat them down (n.4)). [[w.qian-xiangli-lishi-de-bianju]], 295 (Mao on the last day); [[w.qian-xiangli-lishi-de-bianju]], 295. Made public: 1999. To check: Central Work Conference 中央工作会议, record 记录, Feb. 28, 1963 (Mao''s speech) (cited by [[w.mao-zedong-zhuan]], V, ch. 71 n.14); Central Work Conference 中央工作会议, record 记录, Feb. 28, 1963 (Mao''s speech) (cited by [[w.mao-zedong-zhuan]], VI, ch. 72 n.4). See [[cal.1963-02-25.china-leadership]]. Names: Mao Zedong, Deng Xiaoping, Chen Boda, Kang Sheng, Liu Shaoqi.'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Feb. 28, 1963. [[w.lengxi-shinian-lunzhan-1956-1966]], 537–540 (Wu on Mao''s closing remarks, Feb. 28: true Marxists to unite and educate the cadres and masses who do not understand Marxism, hence socialist education in the villages; 90 percent of the intellectuals approve the anti-revisionist articles (image: 百分之九十); 43 parties abuse China, and their texts are all to be printed; after a few more articles, a pause ("a tightening and a loosening"); Deng Xiaoping, agreeing, conveys the Standing Committee''s decision: stop after the planned articles; the two parties'' talks first, a third conference of the parties perhaps after; five possible states of relations, from a form of unity with differences to a split of everything; four tasks (finish the articles and turn to pamphlets; prepare the talks; strengthen propaganda abroad and the work with the left; guard against revisionism at home)); [[w.yang-shangkun-riji]], II, 257 (Feb. 28, 1963; the closing plenary, 2 to 3 p.m., Mao presiding: his speech, an hour, on class education, the class ranks (poor and lower-middle peasants'' groups or congresses), reliance on the majority, the year''s work; the conference over; Yang there); [[w.mao-zedong-zhuan]], V, ch. 71 (Feb. 28, afternoon, the last day: Mao''s speech; the conference opened Feb. 11 (Mao counts 24 days from the 5th); Deng, Chen Boda, Kang Sheng and others on international questions in parallel; Liu on both; Mao on the replies'' reception at home (nine in ten accept them) and on turning to anti-revisionism at home). [[w.mao-zedong-zhuan]], VI, ch. 72 (Feb. 28, the last day: Mao on socialist education: take hold of it; protect nine in ten cadres, a warm-water bath, then join them to the poor and lower-middle peasants and strike the evil winds and ghosts; a night or five for the movement to beat them down (n.4)). [[w.qian-xiangli-lishi-de-bianju]], 295 (Mao on the last day); [[w.qian-xiangli-lishi-de-bianju]], 295; [[w.kang-sheng-nianpu]], 315. Made public: 1999. To check: Central Work Conference 中央工作会议, record 记录, Feb. 28, 1963 (Mao''s speech) (cited by [[w.mao-zedong-zhuan]], V, ch. 71 n.14); Central Work Conference 中央工作会议, record 记录, Feb. 28, 1963 (Mao''s speech) (cited by [[w.mao-zedong-zhuan]], VI, ch. 72 n.4). See [[cal.1963-02-25.china-leadership]]. Names: Mao Zedong, Deng Xiaoping, Chen Boda, Kang Sheng, Liu Shaoqi.'
     src:
       c: 489c1bb8
       rows:
@@ -6200,6 +6514,7 @@ entries:
         - 'w.mao-zedong-zhuan VI, ch. 72: 4, 5'
         - 'via w.mao-zedong-zhuan VI, ch.72 n.4: 4, 5'
         - 'w.qian-xiangli-lishi-de-bianju 295: 4, 6'
+        - 'w.kang-sheng-nianpu 315: 1, 2, 3, 4, 6, 5'
     tags: [polity:prc, name:mao-zedong, name:deng-xiaoping, name:chen-boda, name:kang-sheng, name:liu-shaoqi, vis:only:prc]
     time_range:
       - 1963-02-28T04:00Z
@@ -6240,7 +6555,7 @@ entries:
       '5': '1'
       '6': '3'
       '7': '3'
-    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 540–541 (the group''s work from Nov. 1962; the writers together at the Diaoyutai from Dec. 1962; named at the Standing Committee after Mao''s return, Feb. 1963; it kept at work until the start of the Cultural Revolution in May 1966, when it broke up; Qiao Mu (Hu Qiaomu) had been wholly on leave since the summer of 1961 by Mao''s order); [[w.deng-xiaoping-nianpu-1904]], III, 1746–1747 (Feb. 1963; the conference decides to set up the Central Anti-Revisionist Documents Drafting Group 中央反修文件起草小组 under the Politburo Standing Committee: head Kang Sheng, deputy head Wu Lengxi, members Liao Chengzhi, Wu Xiuquan, Liu Ningyi, Zhang Hanfu, Kong Yuan and others; Deng presides over the meeting that discusses and revises each draft, which then goes to the Standing Committee); [[w.qian-xiangli-lishi-de-bianju]], 344 (the drafting group named); [[w.qian-xiangli-lishi-de-bianju]], 344 (the Standing Committee names the group; Kang Sheng head, Wu Lengxi deputy; members; Chen Boda an irregular member). Made public: 1999. Names: Kang Sheng, Qiao Guanhua, Chen Boda, Deng Xiaoping, Peng Zhen, Lu Dingyi, Luo Ruiqing, Mao Zedong, Wu Lengxi, Liao Chengzhi, Wu Xiuquan, Liu Ningyi, Zhang Hanfu, Kong Yuan, Xu Liqun, Yao Zhen, Wang Li, Fan Ruoyu, Hu Sheng. Check: the day: Wu gives Feb. 1963, after Mao''s return to Peking; the session is not dated.'
+    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 540–541 (the group''s work from Nov. 1962; the writers together at the Diaoyutai from Dec. 1962; named at the Standing Committee after Mao''s return, Feb. 1963; it kept at work until the start of the Cultural Revolution in May 1966, when it broke up; Qiao Mu (Hu Qiaomu) had been wholly on leave since the summer of 1961 by Mao''s order); [[w.deng-xiaoping-nianpu-1904]], III, 1746–1747 (Feb. 1963; the conference decides to set up the Central Anti-Revisionist Documents Drafting Group 中央反修文件起草小组 under the Politburo Standing Committee: head Kang Sheng, deputy head Wu Lengxi, members Liao Chengzhi, Wu Xiuquan, Liu Ningyi, Zhang Hanfu, Kong Yuan and others; Deng presides over the meeting that discusses and revises each draft, which then goes to the Standing Committee); [[w.qian-xiangli-lishi-de-bianju]], 344 (the drafting group named); [[w.qian-xiangli-lishi-de-bianju]], 344 (the Standing Committee names the group; Kang Sheng head, Wu Lengxi deputy; members; Chen Boda an irregular member); [[w.kang-sheng-nianpu]], 314. Made public: 1999. Names: Kang Sheng, Qiao Guanhua, Chen Boda, Deng Xiaoping, Peng Zhen, Lu Dingyi, Luo Ruiqing, Mao Zedong, Wu Lengxi, Liao Chengzhi, Wu Xiuquan, Liu Ningyi, Zhang Hanfu, Kong Yuan, Xu Liqun, Yao Zhen, Wang Li, Fan Ruoyu, Hu Sheng. Check: the day: Wu gives Feb. 1963, after Mao''s return to Peking; the session is not dated.'
     src:
       c: f542a1f5
       rows:
@@ -6248,6 +6563,7 @@ entries:
         - 'w.deng-xiaoping-nianpu-1904 III, 1746–1747: 2'
         - 'w.qian-xiangli-lishi-de-bianju 344: 5, 2, 6'
         - 'w.qian-xiangli-lishi-de-bianju 344: ?'
+        - 'w.kang-sheng-nianpu 314: 4, 5, 2, 6, 7'
     tags: [polity:prc, name:kang-sheng, name:qiao-guanhua, name:chen-boda, name:deng-xiaoping, name:peng-zhen, name:lu-dingyi, name:luo-ruiqing, name:mao-zedong, vis:only:prc, name:fan-ruoyu, name:hu-sheng, name:kong-yuan, name:liao-chengzhi, name:liu-ningyi, name:wang-li, name:wu-lengxi, name:wu-xiuquan, name:xu-liqun, name:yao-zhen, name:zhang-hanfu, a:place:peking]
   - id: cal.1963-02-28.china-leadership-3
     when: Feb. 28
@@ -6908,6 +7224,19 @@ entries:
     when: Feb.
     date: 1963-02
     thread: space
+    c: An American aide-mémoire suggests to the Soviet Union exploratory talks on a communications satellite system.
+    n: '[FRUS 1964–68, XXXIV, doc. 63](https://history.state.gov/historicaldocuments/frus1964-68v34/d63) (section II; no affirmative answer to this or later approaches). Made public: FRUS 1964–68, XXXIV (1999).'
+  - id: cal.1963-02.space-3
+    when: Feb.
+    date: 1963-02
+    place: washington
+    thread: space
+    c: The FCC authorizes a $5 million line of credit for the satellite corporation; critics say no other private firm would get one without the government's name behind it.
+    n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1913. Check: the day.'
+  - id: cal.1963-02.space-4
+    when: Feb.
+    date: 1963-02
+    thread: space
     also: [soviet-union-space]
     c: An American aide-mémoire suggests to the Soviet Union exploratory talks on a communications satellite system.
     n: '[FRUS 1964–68, XXXIV, doc. 63](https://history.state.gov/historicaldocuments/frus1964-68v34/d63) (section II; no affirmative answer to this or later approaches). Made public: FRUS 1964–68, XXXIV (1999).'
@@ -6919,3 +7248,11 @@ entries:
     c: Kennedy adds Leo Welch and Joseph Charyk to the incorporators. The corporation names Welch, retiring Standard Oil of New Jersey chairman, its chairman at $125,000 a year, and Charyk, Under Secretary of the Air Force, its president at $80,000.
     n: '[[w.cq-weekly-report]], Nov. 8, 1963, 1912. Names: Kennedy, Welch, Charyk.'
     tags: [name:kennedy-john-f, name:welch-leo, name:charyk-joseph-v]
+  - id: cal.1963-02.soviet-union-czechoslovakia
+    when: Feb.–Mar.
+    date: 1963-02
+    thread: soviet-union-czechoslovakia
+    also: [soviet-union-agriculture]
+    c: A Czechoslovak party delegation under Hendrych, a secretary of its Central Committee, studies Soviet farm management; received by Khrushchev, Kozlov, Podgorny and Polyakov, it sees Ukrainian farms. Zimyanin reported that its members called the reorganization right and timely and a help to their own.
+    n: '[[w.khrushchev-1964-stenogrammy]], 479 n.10. Made public: 2007. Names: Hendrych, Khrushchev, Kozlov, Podgorny, Polyakov, Zimyanin. Check: Novotný, Oct. 16, 1964, says the delegation judged the reorganization badly.'
+    tags: [name:jiri-hendrych, name:khrushchev-nikita-s, name:kozlov-frol-r, name:podgorny-nikolai-v, name:v-i-polyakov, name:zimyanin-mikhail-v, polity:ussr, polity:cs]

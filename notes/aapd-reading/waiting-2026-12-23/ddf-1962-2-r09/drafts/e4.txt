@@ -1,0 +1,113 @@
+# docs 202-208 and footnotes
+K='khrushchev-nikita-s'
+# 202
+add('w202','1962-12-18','india-and-china',
+ "Winckler reports from Washington: before Nassau, British and American experts, with Canadians, have consulted closely on the problems of the Sino-Indian war, and the administration has studied them with its ambassadors to India and Pakistan; the Bahamas meeting is to decide, the Americans wishing a joint line on aid to India and on rapprochement with Pakistan, shown by the rank of those going: Harriman, Galbraith, Talbot, William Bundy.",
+ '571–72', names=['winckler-jean-claude','harriman-w-averell','galbraith-john-kenneth','talbot-phillips','bundy-william'], also=['britain','pakistan','canada'], place='washington',
+ extra="Indo-Pakistani talks are to open Dec. 26 (571).", check="Check: the telegram is dated Dec. 18–19 and received Dec. 19; the day taken is the first.")
+add('w202a','1962-12-18','india-and-china',
+ "William Bundy, before leaving for London, and Sullivan, to an embassy officer: the government now has a precise idea of India's defense needs; the Harriman mission's first, emergency phase, decided in principle by Kennedy, replaces lost arms, equips the Himalayan front, repairs Hawker Hunters and C-119s, C-130s standing in, and gives the air force command posts and radar against Chinese air attack, say on Calcutta; its cost is great but Washington hopes to meet it without Congress.",
+ '572', names=['bundy-william','sullivan-william-h','harriman-w-averell','kennedy-john-f'], part_of='w202', place='washington', also=['defense','foreign-aid'])
+add('w202b','1962-12-18','india-and-china',
+ "Bundy and Sullivan: India's second-phase plans to reorganize its forces are \"astronomical\" against its means; they neither confirm nor deny press talk of about a billion dollars for 1963, but call the projects' cost \"enormous\". Nothing can go to Congress while Indo-Pakistani relations stay as they are: it would refuse, Pakistan is an ally, and a new defense against China with India's deployment against Pakistan standing would be \"totally absurd\". Aid hangs on the talks opening Dec. 26, that is, on Kashmir.",
+ '572–73', names=['bundy-william','sullivan-william-h'], part_of='w202', place='washington', also=['pakistan','india-and-china-kashmir','congress','foreign-aid'])
+add('w202c','1962-12-18','india-and-china-kashmir',
+ "The press reports plans for Kashmir, one the \"Galbraith plan\": India keeps military control of the valley while Pakistan gradually takes part in its internal affairs, later elections under both, dual nationality, joint administration and defense. Bundy and Sullivan call this speculation: ideas were voiced at staff talks, not real plans. The administration would let the two suggest a solution but not miss a slim chance of rapprochement; Sullivan: close contact with both.",
+ '573', names=['bundy-william','sullivan-william-h'], part_of='w202', place='washington', also=['pakistan','india-and-china','press-and-broadcasting'])
+add('w202d','1962-12-18','india-and-china-kashmir',
+ "Forrestal, in confidence: Kennedy's advisers have no illusion on Kashmir, which they think will not be settled by negotiation in Nehru's lifetime or while his generation rules in India and Pakistan; at most a conciliation commission with no time limit might keep the two talking and let troops be thinned on the frontier.",
+ '574', names=['forrestal-michael-v','kennedy-john-f','nehru-jawaharlal'], part_of='w202', place='washington', also=['pakistan','india-and-china'])
+add('w202e','1962-12-18','india-and-china',
+ "Forrestal: aid to India has stirred a sharp quarrel. The Pentagon wanted the United States alone to carry a long-term program, at $1.5–2 billion, without Britain, the \"former colonial power\" unable to pay; the White House and State found it unworkable, above all on cost, and favor a smaller common effort with Britain, Canada, Australia and New Zealand; the current Anglo-American difficulties forbid adding new quarrels with London.",
+ '574', names=['forrestal-michael-v'], part_of='w202', place='washington', also=['defense','britain','foreign-aid','europe-and-the-alliance'],
+ extra="The editors: the Skybolt affair (574 n.1).")
+add('d5','1962-12-05','india-and-china',
+ "The French embassy in Washington reports the limits of the emergency and longer-term military aid the United States would give India after the Harriman mission.",
+ '572 n.1', place='washington', also=['foreign-aid','defense'], extra="Telegram 6864, not printed.")
+add('rawal','1962-12-26','india-and-china-kashmir',
+ "India and Pakistan open talks on Kashmir at Rawalpindi, lasting to Dec. 29; the final communiqué has them resume Jan. 15 at New Delhi, and the ministers call on their peoples to help make an atmosphere favorable to them.",
+ '571 n.3', when='Dec. 26–29', place='rawalpindi', also=['india','pakistan'], mp=False)
+# 203
+add('con','1962-12-18','congo',
+ "Washington announces officially in the evening a military mission to the Congo under General Lewis Truman, to leave in days for two weeks and study whether UN forces can resist communist action there and carry out a forceful operation against Katanga, beyond Thant's recent request for equipment; officials stress the delegation's rank and Kennedy's direct interest.",
+ '575', names=['louis-truman','u-thant','kennedy-john-f'], place='washington', also=['defense','united-nations'], mp=False,
+ time=dict(time_range=['1962-12-19T00:00Z','1962-12-19T03:00Z'],time_band='evening',time_zone='America/New_York'),
+ extra="Kennedy, it is said, sees the Congo as the gravest problem of the hour and means to discuss it first with Macmillan in the Bahamas. Winckler's telegram of Dec. 19.", check="Check: the general's first name, Lewis here, Louis in [[cal.1962-12-22.congo]].", follows=None)
+add('con19','1962-12-19','congo',
+ "Winckler: high up, American military intervention is not ruled out should the Congo seem to go the way of Cuba, though officials call it an extreme step not now contemplated; Washington seems resolved to act less to reunite the country than to keep it from communist influence, outside the UN mandate and interfering in Congolese affairs. United Press's account of Truman's mission ignores that the UN force may neither defend Adoula nor oppose Soviet aid; America, pushing the UN to act, may be replacing it.",
+ '575–76', names=['winckler-jean-claude','louis-truman','adoula-cyrille'], place='washington', also=['united-nations','press-and-broadcasting','defense'],
+ extra="Someone has written in the margin that this is nothing new (576 n.1).", follows=['con'])
+for k,d,x in [('l19','1962-12-19','1567–1570'),('l22','1962-12-22','1586–1588'),('l24','1962-12-24','1591–1597'),('l27','1962-12-27','1611–1615')]:
+    add(k,d,'congo',"The French embassy in Léopoldville reports on the American military mission to the Congo.",
+      '575 n.2', place='leopoldville', also=['defense','france'], extra="Léopoldville telegrams "+x+", not printed: the subject only.")
+add('w2021','1962-12-20','congo',
+ "The French embassy in Washington reports on the American military mission to the Congo, Dec. 20 and 21.",
+ '575 n.2', when='Dec. 20–21', place='washington', also=['defense','france'], extra="Washington telegrams 7147–7152 and 7155–7157, not retained: the subject only.")
+# 205
+add('sky','1962-12-20','europe-and-the-alliance',
+ "Winckler: near the White House it is not hidden that Skybolt was dropped above all for political reasons, budget in part but also foreign policy; some presidential advisers hold Britain must fall into line, its independent force a bad example for the Continent, that it should enter a political, economic and military European community, and that a multinational force be the only substitute offered; they hope Kennedy stands firm at Nassau.",
+ '577–78', names=['winckler-jean-claude','kennedy-john-f'], place='washington', also=['britain','european-community','defense'])
+add('sky2','1962-12-20','europe-and-the-alliance',
+ "The French embassy in Washington reports on the Skybolt affair.",
+ '538 n.2', place='washington', also=['britain','defense'], extra="Washington telegrams 7136–7137, not printed: the subject only.")
+# 206
+N='norstad-lauris'; DG='de-gaulle-charles'
+add('nor','1962-12-20','france',
+ "Norstad takes leave of de Gaulle: moved, much still undone. De Gaulle praises his exercise of the interallied command, though the alliance has fifteen members and France's means do not yet match its aims. They go over the Cuban crisis, control of the Alliance's nuclear arms and the speed of any nuclear war.",
+ '578–80', names=[N,DG], also=['europe-and-the-alliance','missile-crisis'], place=None,
+ extra="Very secret. Its parts follow. Norstad resigned as supreme commander July 20 (578 n.2).", check="Check: the place.")
+add('nora','1962-12-20','missile-crisis',
+ "Norstad recounts his letters and calls with Kennedy: expecting the Americans to win, he had feared war could follow from a Soviet reaction in Europe, at Berlin especially; Kennedy handled it very well, having the art of meeting crises, knows now that a decision can end as at the Bay of Pigs or as this, and will stay measured, modest. Asked about trading the Turkish for the Cuban bases, Norstad argued what Europe would think if the Alliance seemed to break away while Soviet arms aimed at America.",
+ '578–79', names=[N,'kennedy-john-f',K,DG], part_of='nor', also=['europe-and-the-alliance','turkey'],
+ extra="De Gaulle: it went well this time, but will it always, and will Alliance solidarity hold? It must be hoped.")
+add('norb','1962-12-20','europe-and-the-alliance',
+ "Norstad proposes, not yet to the Americans, a tripartite American-British-French body of ministerial rank in NATO, chaired without vote by the Secretary General, to control the atomic means the three put at NATO's disposal, withdrawn only by agreement of all, and to decide their use, two to one; it would satisfy France and give others a voice through the Secretary General. He gives de Gaulle the number of American atomic weapons now assigned to NATO.",
+ '579–80', names=[N,DG], part_of='nor', also=['france','defense'],
+ extra="Norstad later added he would propose to the Americans pooling, among the three, knowledge of delivery vehicles (580 n.1). The number is not given. Not all the weapons are deployed; America keeps others for national use.")
+add('norc','1962-12-20','europe-and-the-alliance',
+ "Norstad: asked what he would do in a grave crisis, he answers that he would telephone the French and American presidents, the British prime minister and the Secretary General. De Gaulle: such questions of organization would be overtaken in a crisis like a torrent, with every range of atomic arms soon in play; that swift intervention must be prepared, and Norstad has worked at it, little having been done before him.",
+ '580', names=[N,DG], part_of='nor', also=['defense','france'])
+# 207
+BR='britain'
+add('lon','1962-12-21','britain',
+ "Courcel reports from London that as Parliament rises the political and economic balance is dark: the Common Market, Skybolt, Africa, India and Kashmir, unemployment and trade. Macmillan has assets and will play for time, it is generally felt until March, the date generally held for the end of the Common Market negotiation, before choosing Britain's course.",
+ '580, 582–83', names=['de-courcel-geoffrey-chodron','macmillan-harold'], also=['european-community','europe-and-the-alliance'], place='london')
+add('lona','1962-12-21','britain',
+ "Courcel: reports of Rambouillet deepen the discouragement of Common Market supporters, after Llandudno two months ago had seemed to commit the government to Europe without return; some Conservatives who followed out of discipline now urge firmness at Brussels and risk a break, and speak of alternatives, after statements by the President of the Board of Trade and the Chancellor of the Exchequer. Skybolt brings the gravest Anglo-American crisis since Suez, the deterrent and special relationship at stake.",
+ '581', names=['de-courcel-geoffrey-chodron','erroll-frederick-j'], part_of='lon', place='london', also=['european-community','europe-and-the-alliance','defense'],
+ extra="The editors name the President of the Board of Trade, Erroll, and give the Chancellor as Selwyn Lloyd (581 nn.3–4). Courcel: whether the deterrent's substitute comes from the United States (Polaris) or a problematic European accord, British policy must be revised.", check="Check: the Chancellor of the Exchequer; Maudling held the office in December 1962.")
+add('lonb','1962-12-21','britain',
+ "Courcel: in Africa the storm has broken, the Southern Rhodesian elections and the government's stand for Nyasaland's independence sounding the Federation's knell; Kenya marks time; China's attack on India drew Commonwealth solidarity at first but sharpens Kashmir and the Commonwealth's contradictions.",
+ '581–82', names=['de-courcel-geoffrey-chodron'], part_of='lon', place='london', also=['africa-rhodesia','africa','kenya','india-and-china'])
+add('lonc','1962-12-21','britain',
+ "Courcel: unemployment is the more troubling as activity shows no recovery; the third quarter's trade deficit grew, though reserves and sterling hold; the public is troubled, an early election would see the Conservatives beaten, two of five seats lost in November, and some criticize Macmillan's leadership; yet Labour is split under Gaitskell, the date is Macmillan's, and Butler said the problems do not depend on the British alone.",
+ '582', names=['de-courcel-geoffrey-chodron','macmillan-harold','gaitskell-hugh','butler-richard-a'], part_of='lon', place='london', also=['economy'],
+ extra="Macmillan sometimes hints he will not cling to power; no successor or alternative policy is plain. Butler's remark: \"il y a peu de temps\".")
+add('er10','1962-12-10','britain',
+ "The French embassy in London reports on statements by Erroll, President of the Board of Trade, on alternatives to the Common Market.",
+ '581 n.3', names=['erroll-frederick-j'], place='london', also=['european-community'], extra="London telegrams 4787–4790, not retained. Check: that the statements were on alternatives, as the line of the note's place suggests.")
+add('rh14','1962-12-14','africa-rhodesia',
+ "Southern Rhodesia votes: the Rhodesian Front, representing the white minority, wins.",
+ '581 n.6', mp=False)
+add('nya','1962-12-19','africa-rhodesia',
+ "The British government accepts Nyasaland's secession from the Federation of Central Africa, which also holds Northern and Southern Rhodesia.",
+ '581 n.7', also=['britain','africa'], mp=False, place='london', check="Check: the place.")
+add('by22','1962-11-22','britain',
+ "Britain holds by-elections; the Conservatives lose two of the five seats at stake.",
+ '582 and n.2', mp=False)
+# footnotes to 200
+add('dec5','1962-12-05','britain',
+ "Acheson, former Secretary of State, at West Point pleads for strengthening NATO, opposes the status quo in Germany, denounces the \"Helmstedt line\" and says Britain has lost an empire and not yet found a role, its attempt to broker between Moscow and Washington leaving it a policy as weak as its military power.",
+ '541 n.1', names=['acheson-dean-g'], place='west-point', also=['europe-and-the-alliance','west-germany'], mp=False)
+add('weu','1962-12-03','europe-and-the-alliance',
+ "The Western European Union Assembly meets in Paris Dec. 3–7 and votes, 41 votes and 12 abstentions, for a NATO nuclear force, so condemning the spread of national strike forces.",
+ '535 n.6', when='Dec. 3–7', place='paris', mp=False)
+add('jun26','1962-06-26','european-community',
+ "Monnet's Action Committee for the United States of Europe issues a declaration.",
+ '543 n.1', names=['monnet-jean'], also=['france'], mp=False, extra="The editors call it a real break with de Gaulle; the text not read.")
+add('gro','1962-12-13','soviet-union',
+ "Gromyko speaks to the Supreme Soviet.",
+ '536 n.4', names=['gromyko-andrei'], place='moscow', mp=False, extra="As the French Moscow telegram of Dec. 14 (5404–5411, not printed) reports; its matter not given.")
+add('o29','1962-10-29','missile-crisis',
+ "The French embassy in Washington reports on the Soviet decision to dismantle the missiles and its consequences for the Castro government.",
+ '536 n.4', place='washington', also=['cuba','missile-crisis-settlement','soviet-union'], extra="Washington telegrams 6074–6075, not retained.")

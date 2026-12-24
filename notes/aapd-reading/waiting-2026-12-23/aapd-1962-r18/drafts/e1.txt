@@ -1,0 +1,156 @@
+AK='[[w.akten-zur-auswartigen-politik]], no. '
+MP='Made public: [[w.akten-zur-auswartigen-politik]] (2010).'
+F65='[FRUS 1961–63, IX, doc. 65](https://history.state.gov/historicaldocuments/frus1961-63v09/d65), 157–59'
+E=[]
+def e(key,date,thread,c,n,tags,also=None,when=None,**kw):
+    d=dict(key=key,date=date,thread=thread,c=c,n=n,tags=tags,also=also or [],when=when,**kw)
+    E.append(d)
+def note(cites,mp=MP,extra='',names='',check=''):
+    s=cites+'.' if not cites.endswith('.') else cites
+    if mp: s+=' '+mp
+    if extra: s+=' '+extra
+    if names: s+=' Names: '+names+'.'
+    if check: s+=' '+check
+    return s
+def tg(*names,polity=('de',),):
+    return ['polity:'+p for p in polity]+['name:'+n for n in names]
+W=dict(time_zone='America/New_York')
+
+# ---- 451, Nov. 15, Washington, Treasury, 3 p.m.
+e('451a','1962-11-15','west-germany',
+ 'Washington, the Treasury, 3 p.m. Schröder and Carstens with Dillon and Fowler, on defense payments, IDA funds, Latin America, Africa, India and Pakistan. Dillon: the President set great store by the defense budget; the logistics agreements have proved more useful than foreseen, merging supply and training; of $300 million due for the rest of 1962, two-thirds may be put off into 1963, the German answer being that there is no money; the defense ministries agree cooperation must continue. Schröder: commitments made must be kept; he does not know the details and is surprised the trouble is in 1962. Dillon: the February arrangement covers 1962 and 1963.',
+ note(F65+' (the offset); '+AK+'451, 1937–45',mp='Made public: '+F65.split(',')[0]+', IX (1995), 157–59.',
+   extra='Dillon (FRUS): the Strauss–Gilpatric agreement of Feb. 2, 1962, set figures and schedules; the Bonn Defense Ministry "tells us they simply have no money". In AAPD Dillon says the general agreement came first and the details were fixed in February. See [[cal.1962-11-14.europe-and-the-alliance-4]], [[cal.1961-10-24.economy]].',
+   names='Schröder, Carstens, Dillon, Fowler'),
+ tg('schroder-gerhard','carstens-karl','dillon-c-douglas','fowler-henry-h',polity=('de','us')),also=['europe-and-the-alliance','foreign-aid'],
+ time='1962-11-15T20:00Z',place='washington',**W)
+e('451b','1962-11-15','foreign-aid',
+ 'Dillon to Schröder at the Treasury: the International Development Association is running short; Black has asked for more; Dillon has taken it up with Erhard, and there is agreement in principle, how and how much still open. The United States put up 42 percent of the funds and wants to put up a third, as in the World Bank. IDA lends at no interest, for a fee of three quarters of a percent, repaid over 40 to 50 years, above all to India and Pakistan. New payments fall due only in 1965. Talks to follow in Paris with the Germans, French, Italians and British. Fowler hopes the new budget can provide the funds.',
+ note(AK+'451, 1940–41',extra='Dillon asks German support; he will not be in Paris next week, Ball will. FRUS 1961–63, IX, doc. 65, omits this part. See [[@451a]].',names='Dillon, Schröder, Black, Erhard, Fowler'),
+ tg('dillon-c-douglas','schroder-gerhard','black-eugene-r','erhard-ludwig','fowler-henry-h',polity=('de','us')),also=['west-germany','india','pakistan'],
+ place='washington',part='451a')
+e('451c','1962-11-15','latin-america',
+ 'Schröder asks Dillon whether more should be done for South America. Dillon: the countries must first do much themselves, with a climate for private investment and more taxes. Capital flight is real: Schröder has heard $15 billion, over five or six years by Carstens; Dillon $2 billion, mostly local money, from fear of unrest and coups since Castro, and of seizure. Argentina does well, Mexico recovers, Brazil has special difficulties. Dillon hopes the new coffee agreement will help sales and hold down planting.',
+ note(AK+'451, 1941–43',extra='Fowler: all sorts of figures have been rumoured. See [[@451a]].',names='Schröder, Dillon, Carstens, Castro'),
+ tg('schroder-gerhard','dillon-c-douglas','carstens-karl','castro-fidel',polity=('de','us')),also=['west-germany'],place='washington',part='451a')
+e('451d','1962-11-15','nigeria',
+ 'Schröder, just from the German ambassadors\' conference in Entebbe, asks Dillon for a short study of Africa\'s development prospects. Dillon knows none, though he thinks the U.N. must have one; the United States is especially interested in Nigeria, which has a fairly sensible government, unlike Nkrumah with his political ambition, and aid there has a solid base. Dillon puts its people at 35 million; Schröder, citing the ambassador in Lagos, at 45 million.',
+ note(AK+'451, 1943',extra='Dillon doubts the 45 million, but says Nigeria has about as many people as the other African countries together. See [[@451a]].',names='Schröder, Dillon, Nkrumah'),
+ tg('schroder-gerhard','dillon-c-douglas','nkrumah-kwame',polity=('de','us','ng')),also=['africa','west-germany','ghana'],place='washington',part='451a')
+e('451e','1962-11-15','india',
+ 'Dillon to Schröder: India and Pakistan need trade agreements to sell their goods once Britain joins the Common Market. The war with China will divert much of India\'s effort from its economy to its armed forces, which he hopes will bring better understanding with Pakistan, perhaps easier after Nehru, a Kashmiri with family ties there. Carstens: many leading Indians are. Schröder, going on to Bangkok and India, has never been there.',
+ note(AK+'451, 1943–45',extra='Dillon: conditions there have to be seen to be believed; very concrete development work is being done. Schröder will join the Federal President in Bangkok. See [[@451a]].',names='Dillon, Schröder, Nehru, Carstens, Lübke'),
+ tg('dillon-c-douglas','schroder-gerhard','nehru-jawaharlal','carstens-karl','lubke-heinrich',polity=('de','us','in','pk')),also=['pakistan','china-india-war','west-germany'],place='washington',part='451a')
+e('strauss-feb','1962-02-02','west-germany',
+ 'Strauss, West Germany\'s Defense Minister, and Gilpatric settle the details of the military offset agreement by exchange of letters, with figures and schedules for the German payments.',
+ note(F65+', 159 and n.1; '+AK+'451, 1940 n.7 (Strauss to Gilpatric, Feb. 2, 1962)',mp='Made public: [FRUS 1961–63, IX](https://history.state.gov/historicaldocuments/frus1961-63v09/d65) (1995), 159.',
+   extra='To check: the letter, VS-Bd. 1684 (201), B 150 (cited there); telegrams 1774, 1789 and 1796 from Bonn (cited by FRUS 1961–63, IX, doc. 65, n.1). See [[cal.1961-10-24.economy]].',names='Strauss, Gilpatric'),
+ tg('strauss-franz-josef','gilpatric-roswell-l',polity=('de','us')),also=['europe-and-the-alliance'],check_place=True)
+e('strauss-sept','1962-09-14','west-germany',
+ 'Strauss and Gilpatric agree, in talks on Sept. 14 and 15, on a memorandum of understanding for 1963 and 1964.',
+ note(AK+'451, 1941 n.11',extra='To check: the memorandum (AAPD 1962, doc. 352, n.2). Check: FRUS 1961–63, IX, doc. 65, n.1, has Gilpatric and Strauss signing a second memorandum of understanding on Sept. 24; its text not found.',names='Strauss, Gilpatric'),
+ tg('strauss-franz-josef','gilpatric-roswell-l',polity=('de','us')),also=['europe-and-the-alliance'],when='Sept. 14–15')
+e('erhard-us','1962-09-14','west-germany',
+ 'Erhard, West Germany\'s Economics Minister, visits the United States; Dillon talks with him about funds for the International Development Association before American views on it are clear, Black having only just raised it.',
+ note(AK+'451, 1941 and n.10 (the visit, Sept. 14–20)',names='Erhard, Dillon, Black',check='Check: the days of the talk.'),
+ tg('erhard-ludwig','dillon-c-douglas','black-eugene-r',polity=('de','us')),also=['foreign-aid'],when='Sept. 14–20')
+e('coffee-sep','1962-09-28','trade',
+ 'The U.N. International Coffee Conference adopts the draft of an International Coffee Agreement.',
+ note(AK+'451, 1942 n.12',mp='',extra='Signed for the Federal Republic on Nov. 19. To check: Bundesgesetzblatt 1963, II, 915–89 (the text, cited there). Check: the place.'),
+ [],also=['united-nations','latin-america'])
+e('coffee-nov','1962-11-19','trade',
+ 'West Germany signs the International Coffee Agreement.',
+ note(AK+'451, 1942 n.12',mp='',extra='To check: Bundesgesetzblatt 1963, II, 915–89 (cited there). See [[@coffee-sep]]. Check: the place.'),
+ ['polity:de'],also=['west-germany','latin-america'])
+e('entebbe','1962-10-29','west-germany',
+ 'Entebbe, Uganda. The German ambassadors in Africa meet, to Nov. 3, and report on their countries; Schröder attends. The ambassador in Lagos says he speaks for 45 million people, as many as all the speakers before him together; the World Bank is said to have good reports on the countries\' prospects.',
+ note(AK+'451, 1943 and nn.13–14',names='Schröder',check='Check: the day of the ambassador\'s words.'),
+ tg('schroder-gerhard',polity=('de','ng'))+['ok:fields-place'],also=['africa','uganda','nigeria'],when='Oct. 29–Nov. 3')
+e('oecd','1962-11-27','economy',
+ 'Paris. The OECD Council of Ministers meets; Ball leads the American delegation, State Secretary Müller-Armack the German. It adopts a resolution on coordinating trade policy and development aid on Nov. 27 and a communiqué on Nov. 28.',
+ note(AK+'451, 1940 n.8',mp='',extra='To check: Europa-Archiv 1963, D 3–5 (the texts, cited there).',names='Ball, Müller-Armack'),
+ tg('ball-george-w','alfred-muller-armack',polity=('de','us'))+['ok:name-untagged'],also=['trade','foreign-aid'],when='Nov. 27–28',place='paris')
+e('lubke-pk','1962-11-15','west-germany',
+ 'Federal President Lübke visits Pakistan, to Nov. 21, then Thailand, to Nov. 26.',
+ note(AK+'451, 1944 n.17',mp='',extra='Schröder says Lübke goes to Thailand first and returns to India later so as not to wound Indian feelings (AAPD, 1944). See [[@lubke-in]].',names='Lübke, Schröder'),
+ tg('lubke-heinrich','schroder-gerhard',polity=('de','pk')),also=['pakistan','thailand'],when='Nov. 15–26')
+e('lubke-in','1962-11-26','west-germany',
+ 'Lübke begins a visit to India, to Dec. 5, with Schröder, who is in New Delhi to Nov. 30.',
+ note(AK+'451, 1944 n.17; '+AK+'462, 1983 n.2',mp='',names='Lübke, Schröder'),
+ tg('lubke-heinrich','schroder-gerhard',polity=('de','in')),also=['india'],place='new-delhi',new_id_suffix=2)
+e('schroder-bkk','1962-11-19','thailand',
+ 'Bangkok. Schröder arrives, talks with the Thai government and with Indonesia\'s President Sukarno, also in the city, and joins Lübke\'s visit.',
+ note(AK+'451, 1944 n.18',mp='',extra='To check: Bulletin des Presse- und Informationsamtes 1962, 1862 (cited there).',names='Schröder, Sukarno, Lübke',check='Check: the days of the talks.'),
+ tg('schroder-gerhard','sukarno','lubke-heinrich',polity=('de','th','id')),also=['west-germany','indonesia'],place='bangkok',when='Nov. 19')
+
+# ---- 453, Nov. 17
+e('453a','1962-11-17','berlin-and-vienna',
+ 'Ritter of the Foreign Office, on the Soviet proposal to put the Western troops in West Berlin under the U.N. flag: the French refuse to discuss it, the Americans reject it but await more proposals, the British share the doubts but seem ready to think it through. He rejects it: it changes the Western position in substance, ends four-power responsibility, ties Berlin to swing votes in the General Assembly and gives the East a say in West Berlin. A U.N. inspection looks more discussable, but would bring the whole Berlin question to the U.N.; the West should propose it only if the East first takes Berlin there.',
+ note(AK+'453, 1950–53',names='Ritter',check='Check: the place.'),
+ tg('joachim-friedrich-ritter','khrushchev-nikita-s',polity=('de',)),also=['west-germany','united-nations'],place='bonn',_names_note=True)
+e('453b','1962-11-14','berlin-and-vienna',
+ 'Thompson to Alphand: after Cuba Khrushchev could have sided with China, but has chosen peaceful coexistence; the substance of his U.N.-flag idea matters less than that he seeks agreements. Proposals might be discussed if they left Allied presence and access whole; civilian German traffic is the vulnerable part; nothing on Berlin until the Cuba crisis is settled; the United States is in no hurry and awaits more.',
+ note(AK+'453, 1950 n.4 and 1951 (the embassy in Washington, on French information)',extra='The Washington embassy also has Thompson calling the flag proposal unacceptable to the United States (AAPD, 1951).',names='Thompson, Alphand, Khrushchev'),
+ tg('thompson-llewellyn-e','alphand-herve','khrushchev-nikita-s',polity=('us','fr','de')),also=['west-germany','missile-crisis'],place='washington')
+e('453c','1962-11-14','berlin-and-vienna',
+ 'Laloy of the French Foreign Ministry to the German embassy: grave doubts about replacing the occupation statute with a U.N. regime, under which the three Western powers would no longer control events, the General Assembly being able to take Berlin up under Uniting for Peace. France and Germany at least agree it would be dangerous to bring the U.N. into the question.',
+ note(AK+'453, 1951–52 and n.5',names='Laloy'),
+ tg('laloy-jean-leonard',polity=('fr','de')),also=['west-germany','united-nations'],place='paris')
+e('453d','1962-11-15','berlin-and-vienna',
+ 'By the German embassy in London: British leaders, to Mayor Brandt, would look at a U.N. part in Berlin. Shuckburgh: Berlin is a flashpoint like Cuba, the Soviets claiming a NATO nuclear base there; the U.N. might check, though it is weak. Home: at most a modest U.N. role, not touching the status of the troops; Macmillan speaks in like terms. The embassy: London asks why the U.N. should not inspect Berlin if America and Russia agree.',
+ note(AK+'453, 1950 n.6 and 1952',names='Brandt, Shuckburgh, Home, Macmillan',check='Check: the days of the talks with Brandt.'),
+ tg('brandt-willy','shuckburgh-evelyn','douglas-home-alec','macmillan-harold',polity=('uk','de')),place='london',also=['britain','united-nations'],when='By Nov. 15')
+e('453e','1962-11-19','berlin-and-vienna',
+ 'Carstens, on Ritter\'s paper, asks in a note what Bonn could accept: registering a Berlin agreement at the U.N., a yearly report to it by the three powers, a U.N. observer; and what if an international access authority were set up.',
+ note(AK+'453, 1954 n.13',names='Carstens, Ritter',check='Check: the place.'),
+ tg('carstens-karl','joachim-friedrich-ritter',polity=('de',)),also=['west-germany','united-nations'],place='bonn',follows=['453a'])
+e('453f','1962-11-19','berlin-and-vienna',
+ 'The Washington Ambassadorial Group takes up Khrushchev\'s proposal. Alphand: it might impress U.N. members but is unacceptable to the three powers, since a U.N. flag would end national command, put Berlin incidents before the U.N. and change the troops\' status. Lord Hood: London is not yet sure whether it is a face-saver or still aims at ending the occupation; the three and Bonn must find a common public answer and settle whether such a proposal could be accepted in any form.',
+ note(AK+'453, 1952–53 n.11 (Knappstein, Nov. 20)',names='Alphand, Hood, Khrushchev'),
+ tg('alphand-herve','hood-samuel','khrushchev-nikita-s',polity=('fr','uk','de','us')),also=['west-germany','united-nations'],place='washington')
+e('453g','1962-11-23','berlin-and-vienna',
+ 'Carstens to the Washington embassy: no change in Berlin\'s status through the U.N. or a U.N. command for the troops; Bonn follows the American line of waiting. When the moment suits, the American ambassador in Moscow, or Rusk to Dobrynin, may say that Khrushchev\'s proposal holds unacceptable elements and ask what compromise he means, to draw new proposals without raising the U.N.',
+ note(AK+'453, 1953 n.12 (telegram 4077)',names='Carstens, Rusk, Dobrynin, Khrushchev',check='Check: the place.'),
+ tg('carstens-karl','rusk-dean','dobrynin-anatoly','khrushchev-nikita-s',polity=('de','us')),also=['west-germany'],place='bonn')
+e('453h','1962-11-26','berlin-and-vienna',
+ 'The Washington Ambassadorial Group agrees that only proposals leaving the three Western vital interests in Berlin untouched can be discussed, and that the door should stay open to such Soviet proposals and to a sharper account of Soviet ideas.',
+ note(AK+'453, 1953 n.12 (Knappstein, Nov. 27)',names=''),
+ tg(polity=('de','us')),also=['west-germany'],place='washington')
+
+# ---- 455
+e('455a','1962-11-16','missile-crisis-settlement',
+ 'Paris. The NATO ambassadors, Colonna di Paliano acting as Secretary General, meet in secret on Cuba. Finletter: a new serious crisis is quite possible; what Ball will say is known only to the President and about a dozen advisers, and may go on only in writing by courier to very few beyond heads of government and foreign ministers. Ball asks the same. He reports on the build-up, the choice of the quarantine, the removal and checks, American demands and Soviet motives, shows photographs and answers questions.',
+ note(AK+'455, 1958–64; '+AK+'455, 1958 n.1',extra='Scheske noted on Nov. 21 that the report adds no new facts but is worth reading for its account of the crisis and the grounds of the blockade. To check: FRUS 1961–63, American Republics; Cuba 1961–1962, microfiche supplement, doc. 548 (cited by [[w.akten-zur-auswartigen-politik]], 1958 n.5); Sahm\'s telegram of Nov. 16 (cited there).',names='Colonna di Paliano, Finletter, Ball, Scheske, Sahm'),
+ tg('guido-colonna-di-paliano','finletter-thomas-k','ball-george-w','ulrich-scheske','ulrich-sahm',polity=('us','de','fr')),also=['europe-and-the-alliance','missile-crisis'],place='paris')
+e('455b','1962-11-16','missile-crisis-settlement',
+ 'Ball to the NATO ambassadors: the bases were known from late July, with 8,000 to 10,000 Soviet technicians and soldiers; no nuclear weapons were expected; hurricanes cut reconnaissance; a U-2 flight on Oct. 14 showed missile sites. A new committee of about ten weighed an air strike, a strike and invasion, or a quarantine. Eight sites were found, two or three for medium-range missiles, some near readiness, and about 40 Il-28 bombers. Quarantine was chosen: a strike would have killed many Soviets; a blockade stayed at sea, where the United States was superior, and won time and a way for Khrushchev to save face.',
+ note(AK+'455, 1959–60',extra='Provisional decision Oct. 20, confirmed Oct. 21, announced Oct. 22. See [[@455a]].',names='Ball, Khrushchev'),
+ tg('ball-george-w','khrushchev-nikita-s',polity=('us',)),also=['europe-and-the-alliance','missile-crisis'],place='paris',part='455a')
+e('455c','1962-11-16','missile-crisis-settlement',
+ 'Ball: 42 medium-range missiles have gone, though only 33 or 34 were seen and guesses ran to 48; Castro has barred inspection, which the Soviets might have allowed; other missiles may be hidden underground. No warhead was ever seen. The Il-28s, eight or nine assembled, the SAMs probably Soviet-held, are unsettled. The United States demands removal of the bombers, on-site inspection and guarantees; none is satisfactorily promised, and without them it is not bound not to invade.',
+ note(AK+'455, 1961–62',extra='Ball: Soviets allowed their ships to be watched and two of each missile\'s three covers off; the photographs leave little doubt they are missiles; several Soviet ships turned back. Coastal, Komar-boat and air-to-air missiles might also be hidden. See [[@455a]].',names='Ball, Castro'),
+ tg('ball-george-w','castro-fidel',polity=('us',)),also=['europe-and-the-alliance','cuba'],place='paris',part='455a')
+e('455d','1962-11-16','missile-crisis-settlement',
+ 'Ball: American forces about Cuba are greatly strengthened and could strike and invade within two days. A Soviet offensive base would upset the military balance and, worse, cow Latin America; keeping the Il-28s there is unacceptable. The United States will press for Soviet troops and technicians to leave and for no submarine base; if so, Khrushchev as peacemaker could not be warlike elsewhere. Khrushchev meant to restore the balance, perhaps at Mikoyan\'s urging after 1960, and to reveal the missiles at the U.N. at the end of November.',
+ note(AK+'455, 1963',extra='Ball thinks the operation was decided about a year before, and that the camouflage came only after the Oct. 14 flight; he asks whether Mikoyan was sent back to Cuba to mend what he began. See [[@455a]].',names='Ball, Khrushchev, Mikoyan'),
+ tg('ball-george-w','khrushchev-nikita-s','mikoyan-anastas',polity=('us','ussr')),also=['europe-and-the-alliance','cuba'],place='paris',part='455a')
+e('455e','1962-11-16','missile-crisis-settlement',
+ 'Ball, answering: if talks with the Soviets fail, a new quarantine may reach oil products, aircraft fuel above all, one of several possible steps. Castro remains a problem, which solving the offensive weapons may solve too; isolated and weakened, he can be dealt with by the American states. The pledge not to invade would not make Cuba a haven for subversion. Cuban fire on reconnaissance planes that damaged them would get a fitting answer.',
+ note(AK+'455, 1964',extra='Ball: the West cannot risk the consequences of Soviet offensive bases in Cuba. See [[@455a]].',names='Ball, Castro'),
+ tg('ball-george-w','castro-fidel',polity=('us',)),also=['europe-and-the-alliance','cuba'],place='paris',part='455a')
+e('455f','1962-11-16','europe-and-the-alliance',
+ 'Paris. Ball to the NATO Parliamentarians\' Conference on what follows from Cuba: strengthen the alliance\'s conventional defense, whose weight the crisis showed; NATO a main element of the Atlantic partnership.',
+ note(AK+'455, 1958 and n.6',mp='',extra='To check: Department of State Bulletin, vol. 47 (1962), 831–35; Europa-Archiv 1962, D 604–11 (the texts, cited there).',names='Ball'),
+ tg('ball-george-w',polity=('us',)),also=['missile-crisis'],place='paris')
+e('455g','1962-11-20','missile-crisis',
+ 'Carstens notes that Ball told of a group of twelve about Kennedy in the crisis, on call day and night: Johnson, Robert Kennedy, Rusk, Ball, Thompson as the Russia expert, Bundy, McCone, McNamara, Gilpatric, Dillon and General Taylor, besides the President.',
+ note(AK+'455, 1959 n.8 (VS-Bd. 3091A)',names='Carstens, Ball, Kennedy, Johnson, Robert Kennedy, Rusk, Thompson, Bundy, McCone, McNamara, Gilpatric, Dillon, Taylor',check='Check: when and to whom Ball said it, and the place.'),
+ tg('carstens-karl','ball-george-w','kennedy-john-f','johnson-lyndon-b','kennedy-robert-f','rusk-dean','thompson-llewellyn-e','bundy-mcgeorge','mccone-john-a','mcnamara-robert-s','gilpatric-roswell-l','dillon-c-douglas','taylor-maxwell',polity=('us','de')),also=['missile-crisis-excomm'],place='bonn')
+e('spreti','1960-02-19','cuba',
+ 'Spreti, West Germany\'s ambassador in Havana, on Mikoyan\'s visit of Feb. 4 to 13: it served to show the Soviet Union as Cuba\'s unselfish friend and to make a trouble spot that could trouble the United States at the summit or in another crisis.',
+ note(AK+'455, 1963 n.23 (report 113)',names='Spreti, Mikoyan'),
+ tg('karl-graf-von-spreti','mikoyan-anastas',polity=('de','ussr')),also=['soviet-union','west-germany'],place='havana')
+e('castro-thant','1962-11-15','missile-crisis-settlement',
+ 'Castro writes Acting Secretary General U Thant that military planes entering Cuban airspace, and so breaking Cuba\'s sovereignty, run the risk of being shot down.',
+ note(AK+'455, 1964 n.26',mp='',extra='To check: American Foreign Policy 1962, 459–60 (the text, cited there).',names='Castro, U Thant'),
+ ['name:castro-fidel','name:u-thant','polity:cu'],also=['cuba','united-nations'])

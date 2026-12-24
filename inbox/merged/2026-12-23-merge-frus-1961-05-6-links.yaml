@@ -1,0 +1,74 @@
+patch: merge-frus-1961-05-6-links
+by: 'Claude (merger, frus-1961-05-6): day order against the entries already in; a Check settled; a May 19 answer
+  told twice cut from the May 12 entry'
+ops:
+- follows:
+    id: cal.1961-05-19.cuba-2
+    add:
+    - cal.1961-05-18.cuba-2
+- follows:
+    id: cal.1961-05-22.afghanistan
+    add:
+    - cal.1961-05-18.south-asia
+- follows:
+    id: cal.1961-05-31.south-asia
+    add:
+    - cal.1961-05-01.south-asia
+- follows:
+    id: cal.1961-05-18.thailand
+    add:
+    - cal.1961-05-15.thailand
+- follows:
+    id: cal.1961-05-19.thailand
+    add:
+    - cal.1961-05-14.vietnam-johnson-asia-2
+- follows:
+    id: cal.1961-05-13.vietnam-johnson-asia-2
+    add:
+    - cal.1961-05-13.vietnam-johnson-asia
+- follows:
+    id: cal.1961-05-20.congo-2
+    add:
+    - cal.1961-05-17.congo
+- follows:
+    id: cal.1961-05-22.congo
+    add:
+    - cal.1961-05-20.congo-3
+- follows:
+    id: cal.1961-05-22.congo-2
+    add:
+    - cal.1961-05-20.congo-2
+- edit:
+    id: cal.1961-05-18.cuba-2
+    base: 6bd80117
+    set:
+      n: '[FRUS 1961–63, X, doc. 220](https://history.state.gov/historicaldocuments/frus1961-63v10/d220) (Yarmolinsky
+        to McNamara; covert support for the exiles listed, not discussed). Made public: FRUS 1961–63, X (1997).
+        Names: Goodwin, Schlesinger, Morales, Uhlman, Mitchell, Quigley, Yarmolinsky, Mountain, Miró Cardona, McNamara.
+        Mountain and Morales met the Council May 19 (FRUS 1961–63, X, doc. 222). Check: the place.'
+    settles:
+    - 'Check: that Mountain and Morales met the Council May 19.'
+- edit:
+    id: cal.1961-05-12.foreign-aid
+    base: 1e87cbd7
+    kind: correct
+    set:
+      c: 'Freeman, by letter to Bowles, returns to the administration of the farm part of foreign assistance: food
+        and farm development are basic to any aid program; the Labouisse Committee''s report is seriously lacking;
+        centralize responsibility but delegate operations to agencies; cooperatives offer the best chance. He desperately
+        hopes nothing is settled before careful review, lest jurisdictions conflict and agencies compete. He encloses
+        papers, one his May 5 memorandum to the President, for Bowles''s review of the agency that weekend, and
+        asks a call early next week.{1} A third phase takes in trade unions as well as cooperatives.{2}'
+      n: '[FRUS 1961–63, IX, doc. 110](https://history.state.gov/historicaldocuments/frus1961-63v09/d110) (the May
+        12 letter and the May 5 memorandum enclosed, as answered). Letter, Freeman to Bowles, May 12, 1961, [FRUS
+        1961–63, IX, doc. 106](https://history.state.gov/historicaldocuments/frus1961-63v09/d106) (no classification
+        marking). [FRUS 1961–63, VII–IX, microfiche supp., doc. 392](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d392)
+        (as Toner recalls it to Bell). Made public: FRUS 1961–63, IX (1995). The answer of May 19 (FRUS 1961–63,
+        IX, doc. 110, Bowles to Freeman) is told in its own entry. See [[cal.1961-05-19.foreign-aid]]. Names: Freeman,
+        Bowles.'
+      src:
+        c: 90e7b0d6
+        rows:
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d392: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v09/d106: 1, 2'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v09/d110: 1'

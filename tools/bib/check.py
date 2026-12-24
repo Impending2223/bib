@@ -402,6 +402,14 @@ def run(series, only=None):
     from . import religion
     for where, msg in religion.problems(series):
         add(ERROR, where, msg, "religion")
+    # CQ's scores of the Members (congress/scores/; tools/bib/scores.py)
+    from . import scores
+    for where, msg in scores.problems(series):
+        add(ERROR, where, msg, "scores")
+    # CQ's legislative box scores (congress/boxscores/; tools/bib/boxscores.py)
+    from . import boxscores
+    for where, msg in boxscores.problems(series):
+        add(ERROR, where, msg, "boxscore")
     from . import oil
     for where, msg in oil.problems(indicators.load()):
         add(ERROR, f"indicators/{where}.yaml", msg, "indicators")

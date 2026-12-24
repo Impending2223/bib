@@ -44,7 +44,8 @@ STYLE
     footnote it is given in its citation form, not as the bare link text (_line): a roll call "[S. Roll Call No. 144,
     88th Cong. (1963)](…) (Voteview)"; a statute as the Statutes list (K–J Cong. II.J.2) and Bluebook 12 write it, at
     its first on the page in full, "Act of Oct. 17, 1963, Pub. L. No. 88-152, [77 Stat. 271](…)" (its name where the
-    list has one, "Area Redevelopment Act, Pub. L. No. 87-27, [75 Stat. 47](…) (1961)"), short after, "Pub. L. No.
+    list has one, "Area Redevelopment Act, Pub. L. No. 87-27, [75 Stat. 47](…) (1961)") and what it was codified as in the Code of the
+    day ("(codified at [42 U.S.C. §§ 2501–2525](…) (1958 Supp. III))", publaw.py; the owner, Dec. 23, 2026), short after, "Pub. L. No.
     88-152, [77 Stat. at 271](…)" (_line_firsts); a case or treaty with the name the line gives it and its year,
     "*Baker v. Carr*, [369 U.S. 186](…) (1962)".
 10. The other pages that show a calendar entry's line and note (the owner, Nov. 21, 2026: "Could the Names and Threads
@@ -69,7 +70,7 @@ import collections
 import functools
 import re
 
-from . import claims, witnesses
+from . import claims, publaw, witnesses
 
 # the day's label: the chamber's sitting ("The Senate sat from noon to 8:05 p.m.: [Daily Digest, D3](…)"); a label
 # of one fact ("After the NSC: …") stays with the sources no row names, at the end (STYLE 3)
@@ -158,11 +159,11 @@ def _line(series, e, unit, lk):
     if v:
         full = f"[{v.group(1)}. Roll Call No. {int(v.group(3))}, {_ord(int(v.group(2)))} Cong. ({year})]({url}) (Voteview)"
         return dict(kind="line", key=url, pin="", paren="", text=full, full=full, short=full, stat=None)
-    s = re.match(r"^(?:Pub\. L\.(?: No\.)? (\d+-\d+), )?(\d+) Stat\. (\d+)$", text)
+    s = re.match(r"^(?:Pub\. L\.(?: No\.)? (\d+-\d+), )?(\d+) Stat\. (\d+)((?:, \d+)?)$", text)
     if s and "STATUTE" in url:
         vol, page = s.group(2), s.group(3)
         name, pl, y = _statutes(series).get((vol, page), (None, None, None))
-        pl = pl or s.group(1)
+        pl = pl or s.group(1) or publaw.at(vol, page, url)
         d = re.search(r"\b(?:[Ss]igned|[Aa]pproved|[Ee]nacted)\b[^.;]*?\b(" + MONTHS + r" \d{1,2})(?:, (\d{4}))?[^.;]*$",
                       before)
         if not d and re.search(r"\b(?:[Ss]igned|[Aa]pproved|[Ee]nacted)\b[^.;]*$", before) and e.get("when"):
@@ -176,8 +177,14 @@ def _line(series, e, unit, lk):
             head = f"Act of {d.group(1)}, {y}, "
         else:
             head = ""
-        full = f"{head}{pls}[{vol} Stat. {page}]({url})" + ("" if y in head else f" ({y})")
-        short = f"{pls}[{vol} Stat. at {page}]({url})"
+        pin = s.group(4)
+        full = f"{head}{pls}[{vol} Stat. {page}{pin}]({url})" + ("" if y in head else f" ({y})")
+        law = publaw.at(vol, page, url)
+        code = publaw.code(law, publaw.section_at(before) if pin else None) if law else None
+        if code:
+            code = publaw.held(code)
+            full += f" (codified at {code})" if not code.startswith("scattered") else f" (codified in {code})"
+        short = f"{pls}[{vol} Stat. at {pin[2:] or page}]({url})"
         return dict(kind="line", key=f"stat:{vol}:{page}", pin="", paren="", text=full, full=full, short=short,
                     stat=(vol, page))
     nm = re.search(r"\*([^*]+)\*,?\s*$", before)

@@ -82,9 +82,16 @@ entries:
     date: '1965-01-01'
     place: peking
     thread: china-political-legal
-    c: Peking 北京, the Great Hall of the People 人民大会堂. Chen Yi 陈毅, with the leaders of party and state, at the New Year gathering with the NPC deputies and CPPCC members come to Peking from the provinces.
-    n: '[[w.chen-yi-nianpu]], 1078. The words: 晚上 (1078). Made public: [[w.chen-yi-nianpu]], 1078 (1995; marking not seen). Names: Chen Yi.'
-    tags: [polity:prc, name:chen-yi, a:place:peking]
+    c: Peking 北京, the Great Hall of the People 人民大会堂. Chen Yi 陈毅, with the leaders of party and state, at the New Year gathering with the NPC deputies and CPPCC members come to Peking from the provinces.{1} Kang Sheng 康生, Zhou Enlai 周恩来 and Peng Zhen 彭真 attend.{2}
+    n: '[[w.chen-yi-nianpu]], 1078; [[w.kang-sheng-nianpu]], 360 (the gathering). The words: 晚上 (1078). Made public: [[w.chen-yi-nianpu]], 1078 (1995; marking not seen). To check: Xinhua report of 1965-01-01 (新华社讯), cited by [[w.kang-sheng-nianpu]], 360 n.1737. Names: Chen Yi, Kang Sheng, Zhou Enlai, Peng Zhen.'
+    src:
+      c: c81edbac
+      rows:
+        - 'w.chen-yi-nianpu 1078: 1'
+        - 'w.kang-sheng-nianpu 360: 2'
+        - 'w.kang-sheng-nianpu 360: ?'
+        - 'via w.kang-sheng-nianpu 360 n.1737: 1, 2'
+    tags: [polity:prc, name:chen-yi, a:place:peking, name:kang-sheng, name:zhou-enlai, name:peng-zhen]
     time_range:
       - 1965-01-01T11:00Z
       - 1965-01-01T14:00Z
@@ -109,6 +116,31 @@ entries:
       rows:
         - 'w.teiwes-tragedy-of-lin-biao 203: all'
     tags: [polity:prc, vis:only:prc]
+  - id: cal.1965-01-01.soviet-union-2
+    when: Jan. 1
+    date: '1965-01-01'
+    thread: soviet-union
+    also: [turkey]
+    c: A letter of 50 Armenians of culture, science and the arts to Brezhnev, Mikoyan and Kosygin, on the Supreme Soviet delegation to Turkey and Erkin's words in Vienna that Moscow confirmed it had no territorial claims on Turkey, is circulated to the Presidium and secretaries.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 118 (the editors'' n.2). Made public: 2016. Names: Brezhnev, Mikoyan, Kosygin, Erkin.'
+    tags: [name:brezhnev-leonid, name:mikoyan-anastas, name:kosygin-aleksei, name:erkin-feridun-c, polity:ussr, vis:only:ussr]
+  - id: cal.1965-01-01.france
+    when: Jan. 1
+    date: '1965-01-01'
+    thread: france
+    c: 'Parodi, vice-president of the Council of State, gives the constituted bodies'' New Year wishes. De Gaulle: in 1964 Government and Parliament prescribed a very considerable work of national renovation, the country freed of hopeless ventures abroad; now apply the decrees and laws; 1965 must bring what was begun to flower and set the rest to work; the administrative, judicial, financial, diplomatic, university, military, economic, social and moral bodies to show competence, order, initiative and devotion.'
+    n: '[[w.gaulle-discours-et-messages-vol]], 323–24. Names: de Gaulle, Parodi.'
+    tags: [name:de-gaulle-charles, name:alexandre-parodi]
+  - id: cal.1965-01-01.france-2
+    when: Jan. 1
+    date: '1965-01-01'
+    thread: france
+    also: [united-nations]
+    follows:
+      - cal.1965-01-01.france
+    c: 'Msgr. Bertoli, apostolic nuncio, gives the diplomatic corps''s New Year wishes. De Gaulle: France wishes its relations with every state to be the best; peace never more necessary, the means of destruction being all but unlimited, and above all to new states, which must run their own affairs apart from outside interests and ideologies; human solidarity the only way, as Paul VI teaches; respects to the pope, wishes to the ambassadors'' sovereigns and heads of state.'
+    n: '[[w.gaulle-discours-et-messages-vol]], 324–25. The order: after [[cal.1965-01-01.france]], the order the volume prints them. Names: de Gaulle, Bertoli, Paul VI.'
+    tags: [name:de-gaulle-charles, name:paolo-bertoli, name:paul-vi]
   - id: cal.1965-01-02.congress
     when: Jan. 2
     date: '1965-01-02'
@@ -256,12 +288,13 @@ entries:
     date: '1965-01-02'
     thread: china-mao
     c: 'Mao sends his 1941 "Critique of the Center''s line from Sept. 1931 to Jan. 1935" to Xie Fuzhi 谢富治, Li Jingquan 李井泉 and Tao Zhu 陶铸 for their views: the illegitimacy of the provisional Center, not raised in the 1945 resolution on history, so taken as legitimate, to be struck; Zhou Enlai 周恩来''s name too, the Premier right far more than wrong. Not published before, not fit to publish now; whether in some decades, for later comrades. Written by him in 1941, shown only to Ren Bishi 任弼时 and Liu Shaoqi 刘少奇, and forgotten until someone brought him a photograph of the manuscript in 1964.'
-    n: '[[w.jianguo-yilai-mao-zedong]], XVII, 224–228 (Jan. 2, 1965); [[w.jian-zhou-enlai]], 520 (after the new year of 1965 Mao on the nine essays again: they "included the premier''s name, which should be deleted, as the premier has in his career done more correct things than he has made mistakes"; not the day or the addressees). Made public: [[w.zedong-mao-zedong-nianpu]], V, 330 (2013; marking not seen; cited by [[w.jian-zhou-enlai]], 520 n.8b). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]], XI, 50 (1996; cited by [[w.jian-zhou-enlai]], 520 n.8a). Check: whether Mao nianpu, V, 330 names the critique''s sending to Xie, Li and Tao; if not, Made public: [[w.jianguo-yilai-mao-zedong]], XVII, 224–228 (2023, the first open printing). To check: [[w.zedong-jianguo-yilai-mao-zedong]], XI, 50 (cited by [[w.jian-zhou-enlai]], 520 n.8a); [[w.zedong-mao-zedong-nianpu]], V, 330 (cited by [[w.jian-zhou-enlai]], 520 n.8b). Names: Mao Zedong, Xie Fuzhi, Li Jingquan, Tao Zhu, Zhou Enlai, Ren Bishi, Liu Shaoqi.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XVII, 224–228 (Jan. 2, 1965); [[w.jian-zhou-enlai]], 520 (after the new year of 1965 Mao on the nine essays again: they "included the premier''s name, which should be deleted, as the premier has in his career done more correct things than he has made mistakes"; not the day or the addressees); [[w.kang-sheng-nianpu]], 339 (the note of Jan. 2, 1965). Made public: [[w.zedong-mao-zedong-nianpu]], V, 330 (2013; marking not seen; cited by [[w.jian-zhou-enlai]], 520 n.8b). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]], XI, 50 (1996; cited by [[w.jian-zhou-enlai]], 520 n.8a). Check: whether Mao nianpu, V, 330 names the critique''s sending to Xie, Li and Tao; if not, Made public: [[w.jianguo-yilai-mao-zedong]], XVII, 224–228 (2023, the first open printing). To check: [[w.zedong-jianguo-yilai-mao-zedong]], XI, 50 (cited by [[w.jian-zhou-enlai]], 520 n.8a); [[w.zedong-mao-zedong-nianpu]], V, 330 (cited by [[w.jian-zhou-enlai]], 520 n.8b). Names: Mao Zedong, Xie Fuzhi, Li Jingquan, Tao Zhu, Zhou Enlai, Ren Bishi, Liu Shaoqi.'
     src:
       c: 310d6cd5
       rows:
         - 'w.jianguo-yilai-mao-zedong XVII, 224–228: all'
         - 'w.jian-zhou-enlai 520: ?'
+        - 'w.kang-sheng-nianpu 339: ?'
     tags: [polity:prc, name:mao-zedong, name:xie-fuzhi, name:li-jingquan, name:tao-zhu, name:zhou-enlai, name:liu-shaoqi, vis:only:prc, name:ren-bishi]
   - id: cal.1965-01-02.china-leadership-3
     when: Jan. 2
@@ -456,13 +489,15 @@ entries:
     thread: china-political-legal
     also: [china-united-front]
     c: Peking 北京. The first session of the third National People's Congress 全国人大 elects Liu Shaoqi 刘少奇 Chairman of the People's Republic, Soong Ching-ling 宋庆龄 and Dong Biwu 董必武 vice-chairmen, Zhu De 朱德 chairman of its Standing Committee, and among the vice-chairmen Peng Zhen 彭真, Liu Bocheng 刘伯承, Li Jingquan 李井泉, Kang Sheng 康生, Guo Moruo 郭沫若, He Xiangning 何香凝, Huang Yanpei 黄炎培, Chen Shutong 陈叔通, Li Xuefeng 李雪峰, Xu Xiangqian 徐向前, Yang Mingxuan 杨明轩, Cheng Qian 程潜, Saifuddin 赛福鼎, Lin Feng 林枫, Liu Ningyi 刘宁一, Zhang Zhizhong 张治中, Ngapoi Ngawang Jigme 阿沛·阿旺晋美 and Zhou Jianren 周建人; Zhou Enlai 周恩来 Premier.
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 384; [[w.zhu-de-nianpu-xinbian]], III, 1927 (Jan. 3, 1965; the session elects Liu Shaoqi 刘少奇 Chairman of the Republic, Soong Ching Ling 宋庆龄 and Dong Biwu 董必武 vice-chairmen, Zhu De 朱德 chairman of the NPC Standing Committee 全国人民代表大会常务委员会委员长 and eighteen vice-chairmen, and, on the Chairman''s nomination, names Zhou Enlai 周恩来 Premier); [[w.chen-yun-nianpu-xiuding]], III, 147 (the Congress (Dec. 21–Jan. 4) elects Liu Shaoqi Chairman and Zhu De chairman of its Standing Committee). The words: 下午 (IV, 384). Made public: [[w.peng-zhen-nianpu-1902]], IV, 384 (2012; marking not seen). Names: Peng Zhen, Liu Shaoqi, Dong Biwu, Zhu De, Liu Bocheng, Li Jingquan, Kang Sheng, Xu Xiangqian, Zhou Enlai, Song Qingling, Guo Moruo, He Xiangning, Huang Yanpei, Chen Shutong, Li Xuefeng, Cheng Qian, Saifuddin, Lin Feng, Liu Ningyi, Zhang Zhizhong, Ngapoi Ngawang Jigme, Zhou Jianren.'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 384; [[w.zhu-de-nianpu-xinbian]], III, 1927 (Jan. 3, 1965; the session elects Liu Shaoqi 刘少奇 Chairman of the Republic, Soong Ching Ling 宋庆龄 and Dong Biwu 董必武 vice-chairmen, Zhu De 朱德 chairman of the NPC Standing Committee 全国人民代表大会常务委员会委员长 and eighteen vice-chairmen, and, on the Chairman''s nomination, names Zhou Enlai 周恩来 Premier); [[w.chen-yun-nianpu-xiuding]], III, 147 (the Congress (Dec. 21–Jan. 4) elects Liu Shaoqi Chairman and Zhu De chairman of its Standing Committee); [[w.kang-sheng-nianpu]], 360 (Peng Zhen, Liu Bocheng and Kang Sheng elected vice-chairmen). The words: 下午 (IV, 384). Made public: [[w.peng-zhen-nianpu-1902]], IV, 384 (2012; marking not seen). To check: Xinhua report of 1965-01-03 (新华社讯), cited by [[w.kang-sheng-nianpu]], 360 n.1738. Names: Peng Zhen, Liu Shaoqi, Dong Biwu, Zhu De, Liu Bocheng, Li Jingquan, Kang Sheng, Xu Xiangqian, Zhou Enlai, Song Qingling, Guo Moruo, He Xiangning, Huang Yanpei, Chen Shutong, Li Xuefeng, Cheng Qian, Saifuddin, Lin Feng, Liu Ningyi, Zhang Zhizhong, Ngapoi Ngawang Jigme, Zhou Jianren.'
     src:
       c: 6ab87b8f
       rows:
         - 'w.peng-zhen-nianpu-1902 IV, 384: all'
         - 'w.zhu-de-nianpu-xinbian III, 1927: ?'
         - 'w.chen-yun-nianpu-xiuding III, 147: ?'
+        - 'w.kang-sheng-nianpu 360: ?'
+        - 'via w.kang-sheng-nianpu 360 n.1738: all'
     tags: [polity:prc, name:peng-zhen, name:liu-shaoqi, name:dong-biwu, name:zhu-de, name:liu-bocheng, name:li-jingquan, name:kang-sheng, name:xu-xiangqian, name:zhou-enlai, name:chen-shutong, name:cheng-qian, name:guo-moruo, name:he-xiangning, name:huang-yanpei, name:li-xuefeng, name:lin-feng, name:liu-ningyi, name:ngapoi-ngawang-jigme, name:saifuddin, name:song-qingling, name:zhang-zhizhong, name:zhou-jianren, a:place:peking]
     time_range:
       - 1965-01-03T04:00Z
@@ -523,6 +558,13 @@ entries:
     c: De Gaulle's New Year letters to Chaban-Delmas, whom he feels closer to than ever; to Malraux, whose friendship he has never been so happy and proud to have; and to Roger Frey, minister of the interior, whose task this year he calls of great importance for the country, with his confidence.
     n: '[[w.gaulle-lettres-notes-et-carnets-2]], Jan. 3, 1965, to Jacques Chaban-Delmas, to André Malraux and to Roger Frey. Names: de Gaulle, Chaban-Delmas, Malraux, Frey.'
     tags: [name:de-gaulle-charles, name:chaban-delmas-jacques, name:malraux-andre, name:roger-frey]
+  - id: cal.1965-01-03.soviet-union
+    when: Jan. 3
+    date: '1965-01-03'
+    thread: soviet-union
+    c: A. N. Poskrebyshev, Stalin's secretary, dies; so does S. A. Kosberg, designer of aircraft and rocket engines, hurt in a car crash on Jan. 2.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 118 (the editors'' n.1). Names: Poskrebyshev, Kosberg.'
+    tags: [name:poskrebyshev, name:kosberg, polity:ussr, ok:name-untagged]
   - id: cal.1965-01-04.congress-2
     when: Jan. 4
     date: '1965-01-04'
@@ -781,7 +823,7 @@ entries:
     thread: china-political-legal
     also: [china-economy]
     c: 'The Third National People''s Congress closes its first session: approves the Government Work Report, the main targets of the 1965 plan and the preliminary budget;{1} elects Liu Shaoqi President of the Republic and Zhu De chairman of the Standing Committee;{2} Zhou continues as Premier.{3} Zhu De presides over the closing;{4} Mao, Liu Shaoqi, Zhou Enlai, Deng Xiaoping, Peng Zhen and Soong Ching-ling there.{5} Sixteen Vice-Premiers named: Lin Biao, Chen Yun, Deng Xiaoping, He Long, Chen Yi, Ke Qingshi, Ulanhu, Li Fuchun, Li Xiannian, Tan Zhenlin, Nie Rongzhen, Bo Yibo, Lu Dingyi, Luo Ruiqing, Tao Zhu and Xie Fuzhi;{6} the thirteen vice-chairmen of the National Defense Council, Deng and Ye Jianying among them.{7} Peng Dehuai no longer Vice-Premier.{8}'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 696 (Jan. 4, 1965); [[w.deng-xiaoping-nianpu-1904]], III, 1842 (Jan. 4, 1965; afternoon, 下午; Deng at the closing session of the First Session of the Third NPC, which approves the resolution on the Government Work Report, the main targets of the 1965 plan and the preliminary arrangement of the 1965 budget, and elects the Vice-Premiers and the Vice-Chairmen of the National Defense Council, Deng among both); [[w.peng-zhen-nianpu-1902]], IV, 384–385 (Jan. 4, 1965, afternoon; those present, the resolutions, the vice-premiers and vice-chairmen); [[w.jian-zhou-enlai]], 520 (Zhou again named premier "at a plenary session of the National People''s Congress," "In late December," so Chen); [[w.liu-jixian-ye-jianying-nianpu]], II, 927 (Jan. 4, 1965; the session closes in Peking 北京, and by Chairman Liu Shaoqi''s 刘少奇 order no. 3 Ye Jianying 叶剑英 is named a vice-chairman of the National Defense Council 国防委员会); [[w.zhu-de-nianpu-xinbian]], III, 1927–1928 (Jan. 4, 1965; Zhu De 朱德 presides over the closing, at which the session adopts the reports and resolutions and names the sixteen Vice-Premiers 国务院副总理 and the thirteen vice-chairmen of the National Defense Council 国防委员会; with Mao Zedong 毛泽东, Liu Shaoqi 刘少奇 and others, he receives all the deputies); [[w.chen-yun-nianpu-xiuding]], III, 147 (the Congress keeps Zhou Enlai Premier and names Lin Biao, Chen Yun, Deng Xiaoping and others, sixteen, vice-premiers); [[w.peng-dehuai-nianpu]], 784 (Dec. 20, 1964–Jan. 4, 1965: the first session of the Third National People''s Congress 全国人民代表大会第三届第一次会议 at Peking 北京 removes Peng Dehuai 彭德怀 as vice-premier of the State Council 国务院副总理); [[w.teiwes-tragedy-of-lin-biao]], 203 (the Third NPC, Dec. 20, 1964–Jan. 4, 1965, closes; Lin re-elected Vice Premier, now ranked first, ahead of Chen Yun); [[w.teiwes-tragedy-of-lin-biao]], 203 (the Third NPC, Dec. 20, 1964–Jan. 4, 1965, closes; Lin re-elected Vice Premier, now ranked first, ahead of Chen Yun). Made public: [[w.teiwes-tragedy-of-lin-biao]], 203 (1996). Names: Zhou Enlai, Liu Shaoqi, Zhu De, Mao Zedong, Deng Xiaoping, Peng Zhen, Lin Biao, Chen Yun, He Long, Chen Yi, Ke Qingshi, Li Fuchun, Li Xiannian, Tan Zhenlin, Nie Rongzhen, Bo Yibo, Lu Dingyi, Luo Ruiqing, Tao Zhu, Xie Fuzhi, Ye Jianying, Peng Dehuai, Song Qingling, Ulanhu.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 696 (Jan. 4, 1965); [[w.deng-xiaoping-nianpu-1904]], III, 1842 (Jan. 4, 1965; afternoon, 下午; Deng at the closing session of the First Session of the Third NPC, which approves the resolution on the Government Work Report, the main targets of the 1965 plan and the preliminary arrangement of the 1965 budget, and elects the Vice-Premiers and the Vice-Chairmen of the National Defense Council, Deng among both); [[w.peng-zhen-nianpu-1902]], IV, 384–385 (Jan. 4, 1965, afternoon; those present, the resolutions, the vice-premiers and vice-chairmen); [[w.jian-zhou-enlai]], 520 (Zhou again named premier "at a plenary session of the National People''s Congress," "In late December," so Chen); [[w.liu-jixian-ye-jianying-nianpu]], II, 927 (Jan. 4, 1965; the session closes in Peking 北京, and by Chairman Liu Shaoqi''s 刘少奇 order no. 3 Ye Jianying 叶剑英 is named a vice-chairman of the National Defense Council 国防委员会); [[w.zhu-de-nianpu-xinbian]], III, 1927–1928 (Jan. 4, 1965; Zhu De 朱德 presides over the closing, at which the session adopts the reports and resolutions and names the sixteen Vice-Premiers 国务院副总理 and the thirteen vice-chairmen of the National Defense Council 国防委员会; with Mao Zedong 毛泽东, Liu Shaoqi 刘少奇 and others, he receives all the deputies); [[w.chen-yun-nianpu-xiuding]], III, 147 (the Congress keeps Zhou Enlai Premier and names Lin Biao, Chen Yun, Deng Xiaoping and others, sixteen, vice-premiers); [[w.peng-dehuai-nianpu]], 784 (Dec. 20, 1964–Jan. 4, 1965: the first session of the Third National People''s Congress 全国人民代表大会第三届第一次会议 at Peking 北京 removes Peng Dehuai 彭德怀 as vice-premier of the State Council 国务院副总理); [[w.teiwes-tragedy-of-lin-biao]], 203 (the Third NPC, Dec. 20, 1964–Jan. 4, 1965, closes; Lin re-elected Vice Premier, now ranked first, ahead of Chen Yun); [[w.teiwes-tragedy-of-lin-biao]], 203 (the Third NPC, Dec. 20, 1964–Jan. 4, 1965, closes; Lin re-elected Vice Premier, now ranked first, ahead of Chen Yun); [[w.kang-sheng-nianpu]], 360 (Kang at the closing). Made public: [[w.teiwes-tragedy-of-lin-biao]], 203 (1996). To check: Xinhua report of 1965-01-04 (新华社讯), cited by [[w.kang-sheng-nianpu]], 360 n.1739. Names: Zhou Enlai, Liu Shaoqi, Zhu De, Mao Zedong, Deng Xiaoping, Peng Zhen, Lin Biao, Chen Yun, He Long, Chen Yi, Ke Qingshi, Li Fuchun, Li Xiannian, Tan Zhenlin, Nie Rongzhen, Bo Yibo, Lu Dingyi, Luo Ruiqing, Tao Zhu, Xie Fuzhi, Ye Jianying, Peng Dehuai, Song Qingling, Ulanhu.'
     src:
       c: 476b70cf
       rows:
@@ -795,6 +837,8 @@ entries:
         - 'w.peng-dehuai-nianpu 784: 8'
         - 'w.teiwes-tragedy-of-lin-biao 203: ?'
         - 'w.teiwes-tragedy-of-lin-biao 203: 1, 6'
+        - 'w.kang-sheng-nianpu 360: ?'
+        - 'via w.kang-sheng-nianpu 360 n.1739: 1, 2, 3, 4, 5, 6, 7, 8'
     tags: [name:zhou-enlai, name:liu-shaoqi, name:zhu-de, polity:prc, name:mao-zedong, name:deng-xiaoping, name:peng-zhen, name:lin-biao, name:chen-yun, name:he-long, name:chen-yi, name:ke-qingshi, name:li-fuchun, name:li-xiannian, name:tan-zhenlin, name:nie-rongzhen, name:bo-yibo, name:lu-dingyi, name:luo-ruiqing, name:tao-zhu, name:xie-fuzhi, name:ye-jianying, name:peng-dehuai, name:song-qingling, name:ulanhu]
     variants:
       - unit: '2'
@@ -834,14 +878,53 @@ entries:
     date: '1965-01-04'
     thread: china-mao
     also: [china-liu, china-zhou]
-    c: Chen Yi 陈毅, with Mao Zedong 毛泽东, Liu Shaoqi 刘少奇, Zhou Enlai 周恩来 and others, receives all the deputies to the first session of the Third NPC and is photographed with them.
-    n: '[[w.chen-yi-nianpu]], 1078. The words: 下午 (1078). Made public: [[w.chen-yi-nianpu]], 1078 (1995; marking not seen). Names: Chen Yi, Mao Zedong, Liu Shaoqi, Zhou Enlai.'
-    tags: [polity:prc, name:chen-yi, name:mao-zedong, name:liu-shaoqi, name:zhou-enlai, ok:fields-place]
+    c: Chen Yi 陈毅, with Mao Zedong 毛泽东, Liu Shaoqi 刘少奇, Zhou Enlai 周恩来 and others, receives all the deputies to the first session of the Third NPC and is photographed with them.{1} Zhu De 朱德, Deng Xiaoping 邓小平 and Kang Sheng 康生 take part.{2}
+    n: '[[w.chen-yi-nianpu]], 1078; [[w.kang-sheng-nianpu]], 360 (the reception). The words: 下午 (1078). Made public: [[w.chen-yi-nianpu]], 1078 (1995; marking not seen). To check: Xinhua report of 1965-01-04 (新华社讯), cited by [[w.kang-sheng-nianpu]], 360 n.1739. Names: Chen Yi, Mao Zedong, Liu Shaoqi, Zhou Enlai, Zhu De, Deng Xiaoping, Kang Sheng.'
+    src:
+      c: a93ec687
+      rows:
+        - 'w.chen-yi-nianpu 1078: 1'
+        - 'w.kang-sheng-nianpu 360: 2'
+        - 'w.kang-sheng-nianpu 360: ?'
+        - 'via w.kang-sheng-nianpu 360 n.1739: 1, 2'
+    tags: [polity:prc, name:chen-yi, name:mao-zedong, name:liu-shaoqi, name:zhou-enlai, ok:fields-place, name:zhu-de, name:deng-xiaoping, name:kang-sheng]
     time_range:
       - 1965-01-04T04:00Z
       - 1965-01-04T10:00Z
     time_band: afternoon
     time_zone: Asia/Shanghai
+  - id: cal.1965-01-04.turkey
+    when: Jan. 4–13
+    date: '1965-01-04'
+    thread: turkey
+    also: [soviet-union]
+    c: A Supreme Soviet delegation under Podgorny visits Turkey.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 70 (the editors'' n.81). Names: Podgorny.'
+    tags: [name:podgorny-nikolai-v, polity:ussr]
+  - id: cal.1965-01-04.soviet-union-leadership
+    when: Jan. 4
+    date: '1965-01-04'
+    place: moscow
+    thread: soviet-union-leadership
+    c: The Presidium approves Kazakhstan's decision electing Kunaev.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 70 (the editors'' n.83). Made public: 2016. See [[cal.1964-12-07.soviet-union-leadership]]. Names: Kunaev. Check: the place.'
+    tags: [name:kunaev, polity:ussr, vis:only:ussr]
+  - id: cal.1965-01-04.soviet-union-leadership-2
+    when: Jan. 4
+    date: '1965-01-04'
+    thread: soviet-union-leadership
+    also: [turkey]
+    c: Brezhnev notes the deaths of Kosberg and Poskrebyshev; to receive Slavsky, I. T. Novikov and L. N. Efremov; phones Zarobyan on the letter of comrades of his on the Turkish question.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 75 (№ 12, Jan. 4; I, 118 nn.1–2). Made public: 2016. Names: Brezhnev, Slavsky, Novikov, Efremov, Zarobyan, Kosberg, Poskrebyshev.'
+    tags: [name:brezhnev-leonid, name:slavsky, name:i-t-novikov, name:l-n-yefremov, name:zarobyan, name:kosberg, name:poskrebyshev, polity:ussr, vis:only:ussr]
+  - id: cal.1965-01-04.alabama
+    when: Jan. 4
+    date: '1965-01-04'
+    place: bessemer
+    thread: alabama
+    c: Judge Walter G. Bridges of the Bessemer County Court commissions Eugene Thomas a special constable of Precinct 33, Jefferson County, "for the purpose of LAW ENFORCEMENT only"; Thomas takes the oath the same day.
+    n: '[[w.fbi-liuzzo-file]], part 2, PDF p. 24 (Birmingham report, copy of the commission and oath); [[w.fbi-liuzzo-file]], part 2, PDF p. 23 (the commission card and a Fairfield special police badge, taken from Thomas on Mar. 26). Made public: Check. Names: Bridges, Thomas.'
+    tags: [name:walter-g-bridges, name:eugene-thomas]
   - id: cal.1965-01-05.state-constitutions-ct
     when: Jan. 5
     date: '1965-01-05'
@@ -1081,6 +1164,13 @@ entries:
       text:
         - 'Friedman: by 1962 roughly 50 percent of the UAR''s wheat provided by the United States under Food for Peace ([[w.friedman-shadow-cold-war]], 133).'
     tags: [polity:us, polity:uar, ok:fields-place, a:place:cairo]
+  - id: cal.1965-01-05.alabama
+    when: Jan. 5
+    date: '1965-01-05'
+    thread: alabama
+    c: Wilkins, arrested Dec. 3, 1964, for assault with intent to murder, pleads not guilty and is found not guilty the same day.
+    n: '[[w.fbi-liuzzo-file]], part 5a, PDF p. 60 (Birmingham airtel, Apr. 7, 1965). [[w.fbi-liuzzo-file]], part 2, PDF p. 38 (Birmingham report: prior arrests, 1964, Bessemer, assault with intent to murder). Names: Wilkins.'
+    tags: [name:wilkins-collie-leroy-jr]
   - id: cal.1965-01-06.legislatures-ny
     when: Jan. 6
     date: '1965-01-06'
@@ -1492,6 +1582,22 @@ entries:
     also: [france]
     c: France converts $150 million into gold.
     n: '[[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, Jan. 7, 1965.'
+  - id: cal.1965-01-07.soviet-union
+    when: Jan. 7
+    date: '1965-01-07'
+    place: moscow
+    thread: soviet-union
+    c: V. V. Grishin speaks on Central Television of the Supreme Soviet delegation's visit to Greece; Shelepin on Jan. 10 of the visit to the UAR.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 73 (the editors'' n.122). Names: Grishin, Shelepin.'
+    tags: [name:grishin, name:shelepin-aleksandr-n, polity:ussr]
+  - id: cal.1965-01-07.defense-soviet-forces
+    when: Jan. 7–8
+    date: '1965-01-07'
+    thread: defense-soviet-forces
+    also: [soviet-union-leadership]
+    c: 'Yepishev to Brezhnev: a member of the Military Council is not admitted to operational documents; cadres are still picked for convenience, the department to call in the scribblers; Kuznetsov, the sailor, should be made known at the Presidium; whether deputies were found for army chiefs of staff; the administrative department to prepare a statute.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 75–76 (№ 12, "тов. Епишев"; I, 118 nn.4–6). Made public: 2016. Names: Brezhnev, Yepishev, Kuznetsov. Check: whose words; the page heads them with Yepishev.'
+    tags: [name:brezhnev-leonid, name:yepishev-a-a, name:n-g-kuznetsov, polity:ussr, vis:only:ussr]
   - id: cal.1965-01-08.vietnam-congress
     when: Jan. 8
     date: '1965-01-08'
@@ -1850,6 +1956,14 @@ entries:
     c: De Gaulle notes that France could not, which would be derisory, give "this assassin" a passport; Switzerland can manage with its judges, lawyers, journalists and conscience.
     n: '[[w.gaulle-lettres-notes-et-carnets-2]], Jan. 9, 1965, "note au sujet d''un criminel". The editor: one of the chief actors of the Petit-Clamart attempt, who had fled to Switzerland without a passport. Names: de Gaulle. Check: the place. Check: which man.'
     tags: [name:de-gaulle-charles]
+  - id: cal.1965-01-09.soviet-union
+    when: Jan. 9
+    date: '1965-01-09'
+    thread: soviet-union
+    also: [china-polemic, students]
+    c: 'Brezhnev: consult on the students'' protest demonstrations, what measures, and what to do about the Chinese company; at the Volgograd tractor works the tank will get no support, it must be decided.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 76 (№ 12, Jan. 9; I, 118 nn.7–8 (the editors: the note may be of late February or early March; the tank is the T-64)). Made public: 2016. Names: Brezhnev. Check: the day.'
+    tags: [name:brezhnev-leonid, polity:ussr, vis:only:ussr]
   - id: cal.1965-01-10.opinion
     when: Jan. 10
     date: '1965-01-10'
@@ -1923,6 +2037,22 @@ entries:
     c: Chen Yi 陈毅 receives the second group of relatives going to Brazil to visit the nine Chinese arrested and held by the Brazilian authorities, Yu Ling 于伶, Geng Shufang 耿淑芳, Han Siguang 韩四光 and Shi Juying 石菊英, and the Chinese Red Cross's Wang Min 王敏 and Yi Chengxin 衣成信 going with them.
     n: '[[w.chen-yi-nianpu]], 1079. The order: after [[cal.1965-01-10.china-leadership]], the printed order alone ([[w.chen-yi-nianpu]], 1079, its order on the page). Made public: [[w.chen-yi-nianpu]], 1079 (1995; marking not seen). Names: Chen Yi, Yu Ling, Geng Shufang, Han Siguang, Shi Juying, Wang Min, Yi Chengxin.'
     tags: [polity:prc, polity:br, name:chen-yi, ok:fields-place, a:polity:br, name:yu-ling, name:geng-shufang, name:han-siguang, name:shi-juying, name:wang-min, name:yi-chengxin]
+  - id: cal.1965-01-10.defense-soviet-forces
+    when: Jan. 10
+    date: '1965-01-10'
+    place: moscow
+    thread: defense-soviet-forces
+    c: The Presidium approves the decree on posts held by generals and admirals, deputy chiefs of army staffs among them.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 118 (the editors'' n.5). Made public: 2016. Check: the place.'
+    tags: [polity:ussr, vis:only:ussr]
+  - id: cal.1965-01-10.soviet-union-ideology
+    when: Jan. 10–13
+    date: '1965-01-10'
+    thread: soviet-union-ideology
+    also: [soviet-union-publishing]
+    c: 'Brezhnev: the party schools, how many and whether so many are needed; leaders criticized in the press and on the variety stage; how to strengthen the journal *Problems of Peace and Socialism* with cadres; Sudets on his work; Kozlov''s letter from Gorky, from Gorodok; call in Fedorenko to report.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 76–77 (№ 12, Jan. 10–13; I, 118–19 nn.9–12). Made public: 2016. Names: Brezhnev, Sudets, Kozlov, Fedorenko.'
+    tags: [name:brezhnev-leonid, name:sudets, name:kozlov-frol-r, name:fedorenko-nikolai-t, polity:ussr, vis:only:ussr]
   - id: cal.1965-01-11.legislatures-tx
     when: Jan. 11
     date: '1965-01-11'
@@ -2139,6 +2269,15 @@ entries:
     n: '[1965 Pub. Papers 22](https://www.govinfo.gov/content/pkg/PPP-1965-book1/pdf/PPP-1965-book1.pdf#page=98) (Jan. 11, 1965) (noon, Fish Room); [FRUS 1964–68, IX, doc. 56](https://history.state.gov/historicaldocuments/frus1964-68v09/d56) (n.4, which gives the Public Papers for 1966). Names: Johnson, Linowitz, Rusk, Bell.'
     tags: [name:johnson-lyndon-b, name:linowitz-sol-m, name:rusk-dean, name:bell-david-e]
     time_zone: America/New_York
+  - id: cal.1965-01-11.defense-soviet-forces
+    when: Jan. 11
+    date: '1965-01-11'
+    place: moscow
+    thread: defense-soviet-forces
+    also: [transportation]
+    c: The administrative department gives the Central Committee a draft statute on the political organs of civil aviation.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 118 (the editors'' n.6). Made public: 2016. Check: the place.'
+    tags: [polity:ussr, vis:only:ussr]
   - id: cal.1965-01-12.school-aid
     when: Jan. 12
     date: '1965-01-12'
@@ -2842,7 +2981,7 @@ entries:
     cut_from:
       '8': '7'
       '9': '7'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Jan. 14, 1965. [[w.zhou-enlai-nianpu-1949]], II, 701 (Jan. 14, 1965: the Central Committee issues the meeting''s summary, "Some Problems Now Raised in the Rural Socialist Education Movement" (the Twenty-three Articles), drawn up on Mao''s views: sharp class struggle in town and country; the movement''s basic nature the contradiction between socialism and capitalism; its point, to purge those in the Party in power taking the capitalist road; hereafter called the "four cleanups", of politics, economy, organization, ideology); [[w.macfarquhar-maos-last-revolution]], 13 (the directive of January 1965: those in authority taking the capitalist road to be rectified); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 614 (Jan. 14, 1965; Liu attends the enlarged meeting of the Politburo Standing Committee, which discusses the work conference''s minutes, "Some problems now raised in the rural socialist-education movement" (the "Twenty-three Articles"); the same day the Central Committee issues the notice sending them down to the whole Party); [[w.macfarquhar-origins-of-the-cultural]], III, 426–28 (Mao on the Latter Ten Points, issued three months after the Former, and on Beijing''s "independent kingdoms," the Secretariat under Deng and the Planning Commission under Li Fuchun; the Twenty-three Articles, drawn up by Peng Zhen, issued Jan. 14, the covering note making them the standard; Zhou Enlai adds "departments" to the passage on the higher levels); [[w.jianguo-yilai-mao-zedong]], XVII, 482–486 (Dec. 1964–Jan. 1965; note 1: issued as Zhongfa [65] 26, Jan. 14, 1965; seven points added and one dropped in January); [[w.deng-xiaoping-nianpu-1904]], III, 1844 (Jan. 14, 1965; Deng at the close of the Central Work Conference Mao presides over; the conference adopts ''Some problems now raised in the rural socialist education movement'' (the ''Twenty-three Articles''): sharp class struggle in town and country; the movement''s basic nature the contradiction between socialism and capitalism; its point to set in order those in the Party in power who take the capitalist road; from now the movements in town and country are all called the ''four clean-ups'' (clear politics, economy, organization, thought); by spring 1966 about a third of the counties and communes in the country''s villages have taken part); [[w.mao-zedong-zhuan]], VI, ch. 73 (Jan. 14, afternoon, Fujian Hall: Mao speaks at the last session; the Tenth Plenum began the movement, the ten points of May 1963, another of Sept., too long; Liu''s speech of last summer sent the cadres to the villages; the 23 articles finally settled the same day (n.46, n.47)). [[w.peng-zhen-nianpu-1902]], IV, 387–388 (Jan. 14, 1965; Peng Zhen at the closing of the Central Work Conference, Mao presiding, which adopts the "Twenty-three Articles" as Mao settled them; the Center''s notice: earlier papers on socialist education that conflict give way to this; grave, sharp class struggle in town and country, the movement''s nature the contradiction of socialism and capitalism, its stress the Party''s power holders taking the capitalist road; henceforth all "four clean-ups," of politics, economy, organization and thought); [[w.dikotter-cultural-revolution]], 26 n.38 (the guidelines rewritten: the point to rectify those in authority within the Party who take the capitalist road); [[w.zhu-de-nianpu-xinbian]], III, 1928 (Jan. 14, 1965; Zhu De 朱德 attends the Central Work Conference 中央工作会议 on its minutes drawn up on Mao Zedong''s 毛泽东 views, *Some questions now arising in the rural socialist education movement* 《农村社会主义教育运动中目前提出的一些问题》, the "Twenty-three Articles" 二十三条; the Center sends them to the whole Party that day: serious, sharp class struggle in town and country; the movement''s point to rectify those in power in the Party taking the capitalist road; the movement henceforth called the "four clean-ups" 四清, in politics, economy, organization and thought); [[w.peng-zhen-nianpu-1902]], IV, 387–388; [[w.nongye-jitihua-zhongyao-wenjian]], 819–28 (the Center''s notice of Jan. 14, 1965 and the minutes of the national work conference, "Some Problems Now Raised in the Rural Socialist Education Movement" (819–28); the text is dated Jan. 14 and the notice replaces earlier documents where they conflict (819); Mao''s closing speech is not in the volume); [[w.nongye-jitihua-zhongyao-wenjian]], 820–23, 826–28; [[w.qian-xiangli-lishi-de-bianju]], 405–06, 524–25; [[w.qian-xiangli-lishi-de-bianju]], 405–06. Made public: Mao''s speech, [[w.jin-1949-1989-niande-zhongguo]], 604 (1989; copyright page seen, the second printing of June 1990: no 内部 mark; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 426 n.148); the Twenty-three Points, abroad, [[w.baum-ssu-ching]], 118–26 (1968; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 427 n.151, 428 n.153), in China, [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 614 (1996; copyright page of vol. 2 seen: no 内部 mark). Printed for internal circulation: the Twenty-three Points, as Zhongfa [65] 26, Jan. 14, 1965 (ruling 80; MacFarquhar calls the pamphlet neibu, III, 427 n.151). Check: Li Zhisui (416) has Mao, unwell, speak at the January 1965 meeting that the countryside''s problem is a contradiction between socialism and capitalism, Liu Shaoqi interrupting; the book does not say which sitting. See [[cal.1964-12-15.china-leadership]]. To check: the "23 points" (Central Committee, [65] no. 26, Jan. 14, 1965; named by [[w.zedong-mao-zedong-nianpu]], V, Jan. 14, 1965); [[w.jin-1949-1989-niande-zhongguo]], 604 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 426 n.148); [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], 2, 1132 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 427 n.150); the Twenty-three Articles and the Center''s covering note, Jan. 14, 1965, in [[w.baum-ssu-ching]], 118 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 427 n.151); the Twenty-three Articles and the Center''s covering note, Jan. 14, 1965, in [[w.baum-ssu-ching]], 118–26 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 428 n.153); the Twenty-three Articles and the Center''s covering note, Jan. 14, 1965, in [[w.baum-ssu-ching]], 120 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 428 n.155); [[w.zedong-jianguo-yilai-mao-zedong]], 11, 284, 281–3 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 428 n.156a); Central Committee, Zhongfa [65] 26, Jan. 14, 1965, issuing "Some questions now raised in the rural socialist education movement" (the twenty-three points) (cited by [[w.jianguo-yilai-mao-zedong]], XVII, 485 n.1f); Mao Zedong 毛泽东, speech at the Central Work Conference 中央工作会议, Jan. 14, 1965 (record 讲话记录) (cited by [[w.mao-zedong-zhuan]], VI, ch. 73 n.47). Names: Mao Zedong, Liu Shaoqi, Peng Zhen. Check: whether Cong Jin, 604 prints Mao''s speech of the 14th; MacFarquhar''s n.148 stands at the remark on the Latter Ten Points.'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Jan. 14, 1965. [[w.zhou-enlai-nianpu-1949]], II, 701 (Jan. 14, 1965: the Central Committee issues the meeting''s summary, "Some Problems Now Raised in the Rural Socialist Education Movement" (the Twenty-three Articles), drawn up on Mao''s views: sharp class struggle in town and country; the movement''s basic nature the contradiction between socialism and capitalism; its point, to purge those in the Party in power taking the capitalist road; hereafter called the "four cleanups", of politics, economy, organization, ideology); [[w.macfarquhar-maos-last-revolution]], 13 (the directive of January 1965: those in authority taking the capitalist road to be rectified); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 614 (Jan. 14, 1965; Liu attends the enlarged meeting of the Politburo Standing Committee, which discusses the work conference''s minutes, "Some problems now raised in the rural socialist-education movement" (the "Twenty-three Articles"); the same day the Central Committee issues the notice sending them down to the whole Party); [[w.macfarquhar-origins-of-the-cultural]], III, 426–28 (Mao on the Latter Ten Points, issued three months after the Former, and on Beijing''s "independent kingdoms," the Secretariat under Deng and the Planning Commission under Li Fuchun; the Twenty-three Articles, drawn up by Peng Zhen, issued Jan. 14, the covering note making them the standard; Zhou Enlai adds "departments" to the passage on the higher levels); [[w.jianguo-yilai-mao-zedong]], XVII, 482–486 (Dec. 1964–Jan. 1965; note 1: issued as Zhongfa [65] 26, Jan. 14, 1965; seven points added and one dropped in January); [[w.deng-xiaoping-nianpu-1904]], III, 1844 (Jan. 14, 1965; Deng at the close of the Central Work Conference Mao presides over; the conference adopts ''Some problems now raised in the rural socialist education movement'' (the ''Twenty-three Articles''): sharp class struggle in town and country; the movement''s basic nature the contradiction between socialism and capitalism; its point to set in order those in the Party in power who take the capitalist road; from now the movements in town and country are all called the ''four clean-ups'' (clear politics, economy, organization, thought); by spring 1966 about a third of the counties and communes in the country''s villages have taken part); [[w.mao-zedong-zhuan]], VI, ch. 73 (Jan. 14, afternoon, Fujian Hall: Mao speaks at the last session; the Tenth Plenum began the movement, the ten points of May 1963, another of Sept., too long; Liu''s speech of last summer sent the cadres to the villages; the 23 articles finally settled the same day (n.46, n.47)). [[w.peng-zhen-nianpu-1902]], IV, 387–388 (Jan. 14, 1965; Peng Zhen at the closing of the Central Work Conference, Mao presiding, which adopts the "Twenty-three Articles" as Mao settled them; the Center''s notice: earlier papers on socialist education that conflict give way to this; grave, sharp class struggle in town and country, the movement''s nature the contradiction of socialism and capitalism, its stress the Party''s power holders taking the capitalist road; henceforth all "four clean-ups," of politics, economy, organization and thought); [[w.dikotter-cultural-revolution]], 26 n.38 (the guidelines rewritten: the point to rectify those in authority within the Party who take the capitalist road); [[w.zhu-de-nianpu-xinbian]], III, 1928 (Jan. 14, 1965; Zhu De 朱德 attends the Central Work Conference 中央工作会议 on its minutes drawn up on Mao Zedong''s 毛泽东 views, *Some questions now arising in the rural socialist education movement* 《农村社会主义教育运动中目前提出的一些问题》, the "Twenty-three Articles" 二十三条; the Center sends them to the whole Party that day: serious, sharp class struggle in town and country; the movement''s point to rectify those in power in the Party taking the capitalist road; the movement henceforth called the "four clean-ups" 四清, in politics, economy, organization and thought); [[w.peng-zhen-nianpu-1902]], IV, 387–388; [[w.nongye-jitihua-zhongyao-wenjian]], 819–28 (the Center''s notice of Jan. 14, 1965 and the minutes of the national work conference, "Some Problems Now Raised in the Rural Socialist Education Movement" (819–28); the text is dated Jan. 14 and the notice replaces earlier documents where they conflict (819); Mao''s closing speech is not in the volume); [[w.nongye-jitihua-zhongyao-wenjian]], 820–23, 826–28; [[w.qian-xiangli-lishi-de-bianju]], 405–06, 524–25; [[w.qian-xiangli-lishi-de-bianju]], 405–06; [[w.kang-sheng-nianpu]], 360 n.1740 (Mao''s words that afternoon). Made public: Mao''s speech, [[w.jin-1949-1989-niande-zhongguo]], 604 (1989; copyright page seen, the second printing of June 1990: no 内部 mark; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 426 n.148); the Twenty-three Points, abroad, [[w.baum-ssu-ching]], 118–26 (1968; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 427 n.151, 428 n.153), in China, [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 614 (1996; copyright page of vol. 2 seen: no 内部 mark). Printed for internal circulation: the Twenty-three Points, as Zhongfa [65] 26, Jan. 14, 1965 (ruling 80; MacFarquhar calls the pamphlet neibu, III, 427 n.151). Check: Li Zhisui (416) has Mao, unwell, speak at the January 1965 meeting that the countryside''s problem is a contradiction between socialism and capitalism, Liu Shaoqi interrupting; the book does not say which sitting. See [[cal.1964-12-15.china-leadership]]. To check: the "23 points" (Central Committee, [65] no. 26, Jan. 14, 1965; named by [[w.zedong-mao-zedong-nianpu]], V, Jan. 14, 1965); [[w.jin-1949-1989-niande-zhongguo]], 604 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 426 n.148); [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], 2, 1132 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 427 n.150); the Twenty-three Articles and the Center''s covering note, Jan. 14, 1965, in [[w.baum-ssu-ching]], 118 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 427 n.151); the Twenty-three Articles and the Center''s covering note, Jan. 14, 1965, in [[w.baum-ssu-ching]], 118–26 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 428 n.153); the Twenty-three Articles and the Center''s covering note, Jan. 14, 1965, in [[w.baum-ssu-ching]], 120 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 428 n.155); [[w.zedong-jianguo-yilai-mao-zedong]], 11, 284, 281–3 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 428 n.156a); Central Committee, Zhongfa [65] 26, Jan. 14, 1965, issuing "Some questions now raised in the rural socialist education movement" (the twenty-three points) (cited by [[w.jianguo-yilai-mao-zedong]], XVII, 485 n.1f); Mao Zedong 毛泽东, speech at the Central Work Conference 中央工作会议, Jan. 14, 1965 (record 讲话记录) (cited by [[w.mao-zedong-zhuan]], VI, ch. 73 n.47). Names: Mao Zedong, Liu Shaoqi, Peng Zhen. Check: whether Cong Jin, 604 prints Mao''s speech of the 14th; MacFarquhar''s n.148 stands at the remark on the Latter Ten Points.'
     src:
       c: 56b086a2
       rows:
@@ -2870,6 +3009,7 @@ entries:
         - 'w.nongye-jitihua-zhongyao-wenjian 820–23, 826–28: 10'
         - 'w.qian-xiangli-lishi-de-bianju 405–06, 524–25: 1, 2, 3, 4, 5, 6, 8, 9, 10'
         - 'w.qian-xiangli-lishi-de-bianju 405–06: 11'
+        - 'w.kang-sheng-nianpu 360 n.1740: ?'
     tags: [name:mao-zedong, name:liu-shaoqi, polity:prc, vis:only:prc, name:peng-zhen, a:place:fujian, a:place:peking]
     time_range:
       - 1965-01-14T04:00Z
@@ -2956,6 +3096,21 @@ entries:
     c: 'Rusk, briefing House Foreign Affairs: no formal allied commitment to South Vietnam yet; "very privately," they are considering whether South Vietnam should ask SEATO members for help under the treaty.'
     n: '[FRUS 1964–68, XXVII, doc. 86](https://history.state.gov/historicaldocuments/frus1964-68v27/d86) (discussion). Made public: FRUS 1964–68, XXVII (2000). Names: Rusk.'
     tags: [name:rusk-dean]
+  - id: cal.1965-01-14.china-center
+    when: Jan. 14
+    date: '1965-01-14'
+    place: peking
+    thread: china-center
+    follows:
+      - cal.1965-01-14.china-leadership
+    c: Yang Shangkun 杨尚昆 and Kong Yuan 孔原 go to Kang Sheng 康生 and talk over the chief points of Mao's 毛泽东 speech of the day, until late at night.
+    n: '[[w.kang-sheng-nianpu]], 360. The words: 晚上, 说到深夜12时 (360). Made public: [[w.shangkun-yang-shangkun-riji-2]] (2001; marking not seen). Check: that the 2001 printing has the entry. The order: after [[cal.1965-01-14.china-leadership]], [[w.kang-sheng-nianpu]], 360, n.1740. See [[cal.1965-01-14.china-leadership]]. To check: [[w.yang-shangkun-riji]], II, 492 (cited by [[w.kang-sheng-nianpu]], 360 n.1741). Names: Yang Shangkun, Kong Yuan, Kang Sheng, Mao Zedong.'
+    tags: [polity:prc, name:yang-shangkun, name:kong-yuan, name:kang-sheng, name:mao-zedong]
+    time_range:
+      - 1965-01-14T10:00Z
+      - 1965-01-14T14:00Z
+    time_band: evening
+    time_zone: Asia/Shanghai
   - id: cal.1965-01-15.opinion
     when: Jan. 15
     date: '1965-01-15'
@@ -3237,6 +3392,22 @@ entries:
     c: Rusk tells Johnson of the views Foreign Relations gave him at its session of Jan. 8.
     n: '[[w.gibbons-u-s-government-and]], III, 39 (Rusk to the committee, Jan. 15). See [[cal.1965-01-08.vietnam-congress]]. Names: Rusk, Johnson. Check: the day.'
     tags: [name:rusk-dean, name:johnson-lyndon-b]
+  - id: cal.1965-01-15.testing
+    when: Jan. 15
+    date: '1965-01-15'
+    thread: testing
+    also: [soviet-union]
+    c: The first Soviet industrial thermonuclear explosion, on the Semipalatinsk range, throws up the artificial Lake Chagan, 20 million cubic meters.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 73 (the editors'' n.123).'
+    tags: [polity:ussr]
+  - id: cal.1965-01-15.soviet-union-leadership
+    when: Jan. 15
+    date: '1965-01-15'
+    thread: soviet-union-leadership
+    also: [east-germany]
+    c: 'Voronov to Brezhnev: Ulbricht says the documentation must be paid for and Moscow is silent; he wrote on scientific and technical cooperation and has had no answer since last year.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 77 (№ 12, Jan. 15; I, 119 n.13 (Ulbricht''s letter of Dec. 10)). Made public: 2016. Names: Brezhnev, Voronov, Ulbricht. Check: whose words.'
+    tags: [name:brezhnev-leonid, name:voronov-gennady-i, name:ulbricht-walter, polity:ussr, vis:only:ussr]
   - id: cal.1965-01-16.trade
     when: Jan. 16
     date: '1965-01-16'
@@ -3289,6 +3460,32 @@ entries:
     c: 'Taylor and U. Alexis Johnson with three Buddhist leaders, Trí Quang, Phap Tri and Quang Lien, two hours, seeking ground for accommodation: the grievances aired again; no program but Hương out of office.'
     n: '[FRUS 1964–68, II, doc. 29](https://history.state.gov/historicaldocuments/frus1964-68v02/d29), and n.6 ("Last Saturday"; Jan. 16, the editors). To check: Saigon 2169, Jan. 16, 1965, State Department Central Files, POL 27 VIET S (cited by FRUS 1964–68, II, doc. 29 n.6). Names: Taylor, U. Alexis Johnson, Thích Trí Quang, Trần Văn Hương. Check: the names of Phap Tri and Quang Lien, as FRUS gives them.'
     tags: [name:taylor-maxwell, name:johnson-u-alexis, name:thich-tri-quang, name:tran-van-huong, ok:name-untagged, name:phap-tri, name:quang-lien]
+  - id: cal.1965-01-16.soviet-union
+    when: Jan. 16–17
+    date: '1965-01-16'
+    thread: soviet-union
+    also: [egypt]
+    c: 'Brezhnev: Nasser has Western arms and instructors; a book of 1928 on the organization of farming; the sciences of general civil use have been made secret.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 77 (№ 12, Jan. 16–17; I, 119 n.14). Made public: 2016. Names: Brezhnev, Nasser. Check: the sense of the last two.'
+    tags: [name:brezhnev-leonid, name:nasser-gamal-abdel, polity:ussr, vis:only:ussr]
+  - id: cal.1965-01-16.china-foreign-2
+    when: Jan. 16
+    date: '1965-01-16'
+    thread: china-foreign
+    also: [indonesia, communist-parties-abroad]
+    c: Kang Sheng 康生 receives and gives a dinner for "Xidaertuoyue" 西达尔托约, of the Indonesian Communist Party's Central Secretariat, and "Cao Dechong" 曹德崇, of its Central Committee, on a visit to China.
+    n: '[[w.kang-sheng-nianpu]], 360. The words: 下午 (360). Check: the two Indonesians'' names in Latin letters. To check: Xinhua report of 1965-01-16 (新华社讯), cited by [[w.kang-sheng-nianpu]], 360 n.1742. Names: Kang Sheng, Xidaertuoyue, Cao Dechong.'
+    src:
+      c: 85dceaa6
+      rows:
+        - 'w.kang-sheng-nianpu 360: all'
+        - 'via w.kang-sheng-nianpu 360 n.1742: all'
+    tags: [polity:prc, name:kang-sheng, name:xidaertuoyue, name:cao-dechong]
+    time_range:
+      - 1965-01-16T04:00Z
+      - 1965-01-16T10:00Z
+    time_band: afternoon
+    time_zone: Asia/Shanghai
   - id: cal.1965-01-17.opinion
     when: Jan. 17
     date: '1965-01-17'
@@ -3373,14 +3570,17 @@ entries:
     place: peking
     thread: china-mao-foreign
     also: [china-liu, china-zhou-foreign, china-foreign, china-army]
-    c: Peking 北京. Peng Zhen 彭真, with Mao Zedong 毛泽东, Liu Shaoqi 刘少奇, Zhou Enlai 周恩来, Deng Xiaoping 邓小平 and others, receives those at the PLA's logistics and cadres' conferences, the public security forces' political work conference, the eighteenth national students' congress and ten national conferences including the Agricultural Bank's, and those who shot down U.S. planes and the soldiers' troupe.
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 388; [[w.chen-yi-nianpu]], 1080 (Jan. 17, 1965, afternoon; Chen Yi with Mao, Liu Shaoqi, Zhou, Deng Xiaoping, Dong Biwu, Peng Zhen, Li Fuchun, He Long, Chen Boda, Kang Sheng, Bo Yibo, Ye Jianying and Xie Fuzhi; also the men who twice shot down American pilotless reconnaissance planes and the soldiers'' amateur troupe). The words: 下午 (IV, 388). Made public: [[w.chen-yi-nianpu]], 1080 (1995; marking not seen). Names: Peng Zhen, Mao Zedong, Liu Shaoqi, Zhou Enlai, Deng Xiaoping.'
+    c: Peking 北京. Peng Zhen 彭真, with Mao Zedong 毛泽东, Liu Shaoqi 刘少奇, Zhou Enlai 周恩来, Deng Xiaoping 邓小平 and others, receives those at the PLA's logistics and cadres' conferences, the public security forces' political work conference, the eighteenth national students' congress and ten national conferences including the Agricultural Bank's, and those who shot down U.S. planes and the soldiers' troupe.{1} Kang Sheng 康生 is among them.{2}
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 388; [[w.chen-yi-nianpu]], 1080 (Jan. 17, 1965, afternoon; Chen Yi with Mao, Liu Shaoqi, Zhou, Deng Xiaoping, Dong Biwu, Peng Zhen, Li Fuchun, He Long, Chen Boda, Kang Sheng, Bo Yibo, Ye Jianying and Xie Fuzhi; also the men who twice shot down American pilotless reconnaissance planes and the soldiers'' amateur troupe); [[w.kang-sheng-nianpu]], 360 (the reception). The words: 下午 (IV, 388). Made public: [[w.chen-yi-nianpu]], 1080 (1995; marking not seen). To check: Xinhua report of 1965-01-17 (新华社讯), cited by [[w.kang-sheng-nianpu]], 360 n.1743. Names: Peng Zhen, Mao Zedong, Liu Shaoqi, Zhou Enlai, Deng Xiaoping, Kang Sheng.'
     src:
-      c: 8f5eb0c5
+      c: e1c5c976
       rows:
-        - 'w.peng-zhen-nianpu-1902 IV, 388: all'
+        - 'w.peng-zhen-nianpu-1902 IV, 388: 1'
         - 'w.chen-yi-nianpu 1080: ?'
-    tags: [polity:prc, name:peng-zhen, name:mao-zedong, name:liu-shaoqi, name:zhou-enlai, name:deng-xiaoping, a:place:peking]
+        - 'w.kang-sheng-nianpu 360: 2'
+        - 'w.kang-sheng-nianpu 360: ?'
+        - 'via w.kang-sheng-nianpu 360 n.1743: 1, 2'
+    tags: [polity:prc, name:peng-zhen, name:mao-zedong, name:liu-shaoqi, name:zhou-enlai, name:deng-xiaoping, a:place:peking, name:kang-sheng]
     time_range:
       - 1965-01-17T04:00Z
       - 1965-01-17T10:00Z
@@ -3568,11 +3768,12 @@ entries:
     thread: china-foreign
     also: [japan, communist-parties-abroad]
     c: Deng Xiaoping 邓小平, with Kang Sheng 康生, Liu Ningyi 刘宁一 and others, flies to Guangzhou 广州 to receive Miyamoto Kenji 宫本显治, general secretary of the Central Committee 中央 of the Japanese Communist Party, come to China for a rest.
-    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1844 (Jan. 18, 1965). Made public: 2009 (the nianpu). Names: Deng Xiaoping, Kang Sheng, Liu Ningyi, Miyamoto Kenji.'
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1844 (Jan. 18, 1965); [[w.kang-sheng-nianpu]], 360 (the flight). Made public: 2009 (the nianpu). Names: Deng Xiaoping, Kang Sheng, Liu Ningyi, Miyamoto Kenji.'
     src:
       c: dd6aa88b
       rows:
         - 'w.deng-xiaoping-nianpu-1904 III, 1844: all'
+        - 'w.kang-sheng-nianpu 360: ?'
     tags: [polity:prc, name:deng-xiaoping, name:kang-sheng, vis:only:prc, name:liu-ningyi, name:miyamoto-kenji, a:place:canton, a:polity:prc]
   - id: cal.1965-01-18.china-leadership-4
     when: Jan. 18
@@ -3601,6 +3802,30 @@ entries:
     n: '[FRUS 1964–68, II, doc. 28](https://history.state.gov/historicaldocuments/frus1964-68v02/d28) (Secret, Priority, Nodis; referring to Deptel 1477, doc. 27, and the position paper of Dec. 7, 1964, FRUS 1964–68, I, doc. 433). To check: [FRUS 1964–68, II, doc. 27](https://history.state.gov/historicaldocuments/frus1964-68v02/d27) (Deptel 1477). See [[cal.1965-01-14.vietnam]]; [[cal.1964-12-07.vietnam]] (the position paper); [[cal.1964-12-24.vietnam]] (the Brink); [[cal.1965-01-16.vietnam-operations]] (the pool). Names: Taylor, Rusk, Trần Văn Hương, U. Alexis Johnson, Souvanna Phouma. Check: the name of General Viên, not further given.'
     tags: [name:taylor-maxwell, name:rusk-dean, name:tran-van-huong, name:johnson-u-alexis, name:souvanna-phouma, a:place:saigon, a:polity:rvn, a:place:da-nang]
     time_zone: Asia/Ho_Chi_Minh
+  - id: cal.1965-01-18.soviet-union-leadership
+    when: Jan. 18
+    date: '1965-01-18'
+    place: moscow
+    thread: soviet-union-leadership
+    c: The Presidium approves L. N. Efremov for first secretary at Stavropol, and the elections of Solomentsev at Rostov and Vorobyev at Krasnodar.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 70 (the editors'' nn.79, 82). Made public: 2016. Names: Efremov, Solomentsev, Vorobyev. Check: the place.'
+    tags: [name:l-n-yefremov, name:solomentsev, name:g-i-vorobyov, polity:ussr, vis:only:ussr]
+  - id: cal.1965-01-18.comecon
+    when: Jan. 18–23
+    date: '1965-01-18'
+    thread: comecon
+    also: [soviet-union, poland]
+    c: 'Warsaw Pact''s Political Consultative Committee meets; the Soviet delegation: Brezhnev, Kosygin, Andropov, Malinovsky and Gromyko.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 70–71 (the editors'' n.87). Names: Brezhnev, Kosygin, Andropov, Malinovsky, Gromyko.'
+    tags: [name:brezhnev-leonid, name:kosygin-aleksei, name:andropov-yuriy-vladimirovich, name:malinovsky-rodion-y, name:gromyko-andrei, polity:ussr]
+  - id: cal.1965-01-18.defense-soviet-forces
+    when: Jan. 18
+    date: '1965-01-18'
+    place: moscow
+    thread: defense-soviet-forces
+    c: The administrative department writes that admirals and officers should be given an explanation on restoring Kuznetsov as admiral of the fleet of the Soviet Union; the Presidium does not take it up.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 118 (the editors'' n.4). Made public: 2016. Names: Kuznetsov. Check: the place.'
+    tags: [name:n-g-kuznetsov, polity:ussr, vis:only:ussr]
   - id: cal.1965-01-19.voting-rights-selma
     when: Jan. 19
     date: '1965-01-19'
@@ -3708,13 +3933,15 @@ entries:
     place: canton
     thread: japan
     also: [china-foreign, communist-parties-abroad]
-    c: Deng Xiaoping 邓小平 welcomes at Guangzhou 广州 station Miyamoto Kenji 宫本显治 and his party.
-    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1844 (Jan. 19, 1965). The words: 下午 (III, 1844). Made public: [[w.deng-xiaoping-nianpu-1904]], III, 1844 (2009; marking not seen). Names: Deng Xiaoping, Miyamoto Kenji.'
+    c: Deng Xiaoping 邓小平 welcomes at Guangzhou 广州 station Miyamoto Kenji 宫本显治 and his party.{1} Kang Sheng 康生 is with him.{2}
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1844 (Jan. 19, 1965); [[w.kang-sheng-nianpu]], 360 (the welcome). The words: 下午 (III, 1844). Made public: [[w.deng-xiaoping-nianpu-1904]], III, 1844 (2009; marking not seen). Names: Deng Xiaoping, Miyamoto Kenji, Kang Sheng.'
     src:
-      c: 6b25cad9
+      c: cd16d643
       rows:
-        - 'w.deng-xiaoping-nianpu-1904 III, 1844: all'
-    tags: [polity:prc, name:deng-xiaoping, name:miyamoto-kenji, a:place:canton]
+        - 'w.deng-xiaoping-nianpu-1904 III, 1844: 1'
+        - 'w.kang-sheng-nianpu 360: 2'
+        - 'w.kang-sheng-nianpu 360: ?'
+    tags: [polity:prc, name:deng-xiaoping, name:miyamoto-kenji, a:place:canton, name:kang-sheng]
     time_range:
       - 1965-01-19T04:00Z
       - 1965-01-19T10:00Z
@@ -3787,9 +4014,21 @@ entries:
     place: rambouillet
     thread: west-germany
     also: [france]
-    c: De Gaulle's talks at Rambouillet with Chancellor Erhard.
-    n: '[[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, Jan. 19–20, 1965. Names: de Gaulle, Erhard.'
+    c: 'De Gaulle''s talks at Rambouillet with Chancellor Erhard.{1} De Gaulle, Feb. 4: the talks set up a contact marked by friendly trust, and the German problem was considered.{2}'
+    n: '[[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, Jan. 19–20, 1965. [[w.gaulle-discours-et-messages-vol]], 338. Names: de Gaulle, Erhard.'
+    src:
+      c: ef9e4301
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-2 Aide-mémoire chronologique, Jan. 19–20, 1965: 1'
+        - 'w.gaulle-discours-et-messages-vol 338: 2'
     tags: [name:de-gaulle-charles, name:erhard-ludwig]
+  - id: cal.1965-01-19.soviet-union-leadership
+    when: Jan. 19
+    date: '1965-01-19'
+    thread: soviet-union-leadership
+    c: 'Brezhnev: discuss the number of sittings held at the center.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 78 (№ 12, Jan. 19; I, 119 n.15 (perhaps cutting conferences called to Moscow)). Made public: 2016. Names: Brezhnev.'
+    tags: [name:brezhnev-leonid, polity:ussr, vis:only:ussr]
   - id: cal.1965-01-20.transition-and-staff
     when: Jan. 20
     date: '1965-01-20'
@@ -3998,13 +4237,15 @@ entries:
     place: canton
     thread: china-nuclear-diplomacy
     also: [japan, china-foreign, communist-parties-abroad]
-    c: 'Deng Xiaoping 邓小平, at Guangzhou 广州, in talks with Miyamoto Kenji 宫本显治. Deng: to settle the ban on nuclear weapons at root, the states that have them must first reach an agreement not to use them; the Chinese stand for a complete ban and thorough destruction; the ban bears on the fate of all mankind, a question of over a hundred states; if an international conference is called all countries must attend, and the Chinese hold to a summit conference of the world''s governments.'
-    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1844 (Jan. 20, 1965). Made public: 2009 (the nianpu). Names: Deng Xiaoping, Miyamoto Kenji.'
+    c: 'Deng Xiaoping 邓小平, at Guangzhou 广州, in talks with Miyamoto Kenji 宫本显治. Deng: to settle the ban on nuclear weapons at root, the states that have them must first reach an agreement not to use them; the Chinese stand for a complete ban and thorough destruction; the ban bears on the fate of all mankind, a question of over a hundred states; if an international conference is called all countries must attend, and the Chinese hold to a summit conference of the world''s governments.{1} Kang Sheng 康生 takes part.{2}'
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1844 (Jan. 20, 1965); [[w.kang-sheng-nianpu]], 360 (the talks). Made public: 2009 (the nianpu). Names: Deng Xiaoping, Miyamoto Kenji, Kang Sheng.'
     src:
-      c: 7af82878
+      c: 04b4657a
       rows:
-        - 'w.deng-xiaoping-nianpu-1904 III, 1844: all'
-    tags: [polity:prc, name:deng-xiaoping, vis:only:prc, name:miyamoto-kenji, a:place:canton]
+        - 'w.deng-xiaoping-nianpu-1904 III, 1844: 1'
+        - 'w.kang-sheng-nianpu 360: 2'
+        - 'w.kang-sheng-nianpu 360: ?'
+    tags: [polity:prc, name:deng-xiaoping, vis:only:prc, name:miyamoto-kenji, a:place:canton, name:kang-sheng]
   - id: cal.1965-01-20.vietnam-hanoi-2
     when: Jan. 20
     date: '1965-01-20'
@@ -4099,6 +4340,15 @@ entries:
     n: '[[w.taylor-swords-and-plowshares]], 332 (the cabinet presented "on the following day"; Hương to replace two of his civilian ministers). [FRUS 1964–68, II, doc. 29](https://history.state.gov/historicaldocuments/frus1964-68v02/d29) (Taylor, Jan. 20, 5 p.m.: the presentation "rescheduled for 5:00 o''clock today"). The words: 5 p.m. (the cable''s plan, Saigon time). See [[cal.1965-01-19.vietnam-saigon]]. Names: Phan Khắc Sửu, Trần Văn Hương. Check: the hour is the cable''s plan. Check: the ministers; Taylor''s Saigon 2207 of Jan. 20, 5 p.m. ([FRUS 1964–68, II, doc. 29](https://history.state.gov/historicaldocuments/frus1964-68v02/d29)), has Hương agreeing to replace Foreign Minister Lâm and Health Minister Diệu after Tết, about Feb. 5, not yet replaced; Taylor''s memoir has two replaced before the presentation. Check: the day of the presentation; the cable has it set for Jan. 20.'
     tags: [name:phan-khac-suu, name:tran-van-huong, a:place:saigon]
     time_zone: Asia/Ho_Chi_Minh
+  - id: cal.1965-01-20.britain
+    when: Jan. 20
+    date: '1965-01-20'
+    thread: britain
+    also: [france, transportation]
+    follows:
+      - cal.1964-12.britain
+    c: The Labour government makes known its agreement to go on with the Concorde.
+    n: '[[w.gaulle-discours-et-messages-vol]], 357 n.3. The order: after [[cal.1964-12.britain]], the note''s order.'
   - id: cal.1965-01-21.testing
     when: Jan. 21
     date: '1965-01-21'
@@ -4570,13 +4820,15 @@ entries:
     place: canton
     thread: japan
     also: [china-foreign, communist-parties-abroad]
-    c: Deng Xiaoping 邓小平 holds a second talk with Miyamoto Kenji 宫本显治 at Guangzhou 广州, and returns to Peking 北京.
-    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1844 (Jan. 22, 1965). Made public: 2009 (the nianpu). See [[cal.1965-01-20.china-leadership-3]]. Names: Deng Xiaoping, Miyamoto Kenji.'
+    c: Deng Xiaoping 邓小平 holds a second talk with Miyamoto Kenji 宫本显治 at Guangzhou 广州, and returns to Peking 北京.{1} Kang Sheng 康生 takes part and goes back with him.{2}
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1844 (Jan. 22, 1965); [[w.kang-sheng-nianpu]], 360 (the talk and return). Made public: 2009 (the nianpu). See [[cal.1965-01-20.china-leadership-3]]. Names: Deng Xiaoping, Miyamoto Kenji, Kang Sheng.'
     src:
-      c: 25b18285
+      c: 637fcdb3
       rows:
-        - 'w.deng-xiaoping-nianpu-1904 III, 1844: all'
-    tags: [polity:prc, name:deng-xiaoping, vis:only:prc, name:miyamoto-kenji, a:place:canton, a:place:peking]
+        - 'w.deng-xiaoping-nianpu-1904 III, 1844: 1'
+        - 'w.kang-sheng-nianpu 360: 2'
+        - 'w.kang-sheng-nianpu 360: ?'
+    tags: [polity:prc, name:deng-xiaoping, vis:only:prc, name:miyamoto-kenji, a:place:canton, a:place:peking, name:kang-sheng]
   - id: cal.1965-01-22.vietnam-diplomacy
     when: Jan. 22
     date: '1965-01-22'
@@ -5343,6 +5595,14 @@ entries:
     c: 'The *Renmin ribao* prints articles criticising Feng Ding''s 冯定 two books, *Gongchan zhuyi renshengguan* 《共产主义人生观》 and *Pingfan de zhenli* 《平凡的真理》: the first spreads a bourgeois outlook and corrupts the young, the second is a "great hodgepodge of idealism".'
     n: '[[w.qian-xiangli-lishi-de-bianju]], 525 (大事记: Jan. 25); 394 (Kang Sheng''s comment). Names: Feng Ding.'
     tags: [polity:prc, name:feng-ding]
+  - id: cal.1965-01-25.soviet-union-ideology
+    when: Jan. 25
+    date: '1965-01-25'
+    place: moscow
+    thread: soviet-union-ideology
+    c: The Secretariat changes the curricula of the Higher Party School.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 118–19 (the editors'' n.9). Made public: 2016. Check: the place.'
+    tags: [polity:ussr, vis:only:ussr]
   - id: cal.1965-01-26.foreign-aid
     when: Jan. 26
     date: '1965-01-26'
@@ -5603,12 +5863,13 @@ entries:
     date: '1965-01-26'
     thread: china-mao
     c: 'Mao, on the letter of Jan. 25 to Jiang Qing 江青 from Gao Jieping 高阶平, deputy editor at the Building Ministry, objecting to the ninth comment''s "socialist society is born out of capitalist society" and its quotation of Marx: for Kang Sheng 康生; discuss it if there is time.'
-    n: '[[w.jianguo-yilai-mao-zedong]], XVII, 531–532 (Jan. 26, 1965). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). To check: Gao Jieping to Jiang Qing, letter of Jan. 25, 1965 on a formula of the ninth comment (cited by [[w.jianguo-yilai-mao-zedong]], XVII, 531 n.1). Names: Mao Zedong, Kang Sheng, Jiang Qing, Gao Jieping. Check: whether the first edition ([[w.zedong-jianguo-yilai-mao-zedong]], printed for internal circulation) printed it, and in which volume.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XVII, 531–532 (Jan. 26, 1965); [[w.kang-sheng-nianpu]], 360 (Mao''s note to Kang). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). To check: Gao Jieping to Jiang Qing, letter of Jan. 25, 1965 on a formula of the ninth comment (cited by [[w.jianguo-yilai-mao-zedong]], XVII, 531 n.1). Names: Mao Zedong, Kang Sheng, Jiang Qing, Gao Jieping. Check: whether the first edition ([[w.zedong-jianguo-yilai-mao-zedong]], printed for internal circulation) printed it, and in which volume.'
     src:
       c: c8b41b59
       rows:
         - 'w.jianguo-yilai-mao-zedong XVII, 531–532: all'
         - 'via w.jianguo-yilai-mao-zedong XVII, 531 n.1: all'
+        - 'w.kang-sheng-nianpu 360: ?'
     tags: [polity:prc, name:mao-zedong, name:kang-sheng, name:jiang-qing, vis:only:prc, name:gao-jieping]
   - id: cal.1965-01-26.china-leadership-5
     when: Jan. 26
@@ -6654,7 +6915,7 @@ entries:
     place: london
     thread: britain
     c: 'Churchill''s funeral at St Paul''s: Warren, Eisenhower and Ambassador Bruce for the United States;{1} Rusk, in London, too ill to attend;{2} Humphrey not sent.{3} De Gaulle, in London Jan. 29–30 for it, talks with Prime Minister Wilson.{4}'
-    n: 'The delegation: The President''s News Conference, [1965 Pub. Papers 131](https://www.govinfo.gov/content/pkg/PPP-1965-book1/pdf/PPP-1965-book1.pdf#page=207) (Feb. 4, 1965), [6]. [[w.solberg-hubert-humphrey]], 265–66 (Warren sent, not Humphrey; Johnson later: probably a mistake); [[w.humphrey-education-of-a-public-1976]], 419 (Humphrey expected to go and was passed over; Warren sent; Johnson to Humphrey: no slight meant); [[w.gaulle-discours-et-messages-vol]], xxiv; [[w.gaulle-discours-et-messages-5]], Jan. 24, 1967, headnote. See [[cal.1965-01-24.europe-and-the-alliance]]. Names: Churchill, Warren, Eisenhower, Bruce, Rusk, Humphrey, de Gaulle, Wilson.'
+    n: 'The delegation: The President''s News Conference, [1965 Pub. Papers 131](https://www.govinfo.gov/content/pkg/PPP-1965-book1/pdf/PPP-1965-book1.pdf#page=207) (Feb. 4, 1965), [6]. [[w.solberg-hubert-humphrey]], 265–66 (Warren sent, not Humphrey; Johnson later: probably a mistake); [[w.humphrey-education-of-a-public-1976]], 419 (Humphrey expected to go and was passed over; Warren sent; Johnson to Humphrey: no slight meant); [[w.gaulle-discours-et-messages-vol]], xxiv; [[w.gaulle-discours-et-messages-5]], Jan. 24, 1967, headnote. [[w.gaulle-discours-et-messages-vol]], 342 n.1. See [[cal.1965-01-24.europe-and-the-alliance]]. Names: Churchill, Warren, Eisenhower, Bruce, Rusk, Humphrey, de Gaulle, Wilson.'
     src:
       c: a92c81e3
       rows:
@@ -6664,6 +6925,7 @@ entries:
         - 'w.humphrey-education-of-a-public-1976 419: 1, 3'
         - 'w.gaulle-discours-et-messages-vol xxiv: 4'
         - 'w.gaulle-discours-et-messages-5 Jan. 24, 1967, headnote: 1, 2, 3, 4'
+        - 'w.gaulle-discours-et-messages-vol 342 n.1: 1, 2, 3, 4'
     tags: [name:churchill-winston-s, name:warren-earl, name:eisenhower-dwight-d, name:bruce-david-k-e, name:rusk-dean, name:humphrey-hubert-h, a:polity:us, a:place:london, name:de-gaulle-charles, name:wilson-harold]
     short: Churchill's funeral
   - id: cal.1965-01-30.vietnam
@@ -6815,6 +7077,24 @@ entries:
         - 'w.friedman-shadow-cold-war 126: all'
         - 'via x.1965-01-30.secret-report-africa-department-mfa-january-30: ?'
     tags: [polity:prc, vis:only:prc, ok:fields-place, name:nkrumah-kwame, a:place:accra]
+  - id: cal.1965-01-30.china-foreign
+    when: Jan. 30
+    date: '1965-01-30'
+    thread: china-foreign
+    also: [communist-parties-abroad]
+    c: Kang Sheng 康生 receives "Wenqinzuo Kaluo" 文琴佐·卡洛 of the Italian "Long Live Leninism" group (列宁主义万岁小组), on a visit to China.
+    n: '[[w.kang-sheng-nianpu]], 360. The words: 下午 (360). Check: the visitor''s name and the group''s name in Italian. To check: Xinhua report of 1965-01-30 (新华社讯), cited by [[w.kang-sheng-nianpu]], 360 n.1747. Names: Kang Sheng, Wenqinzuo Kaluo.'
+    src:
+      c: caac98f1
+      rows:
+        - 'w.kang-sheng-nianpu 360: all'
+        - 'via w.kang-sheng-nianpu 360 n.1747: all'
+    tags: [polity:prc, name:kang-sheng, name:wenqinzuo-kaluo]
+    time_range:
+      - 1965-01-30T04:00Z
+      - 1965-01-30T10:00Z
+    time_band: afternoon
+    time_zone: Asia/Shanghai
   - id: cal.1965-01-31.opinion
     when: Jan. 31
     date: '1965-01-31'
@@ -7623,13 +7903,15 @@ entries:
     when: Jan. 31
     date: '1965-01-31'
     thread: china-mao
-    c: 'Mao, on Kang Sheng''s 康生 report of Jan. 31 on printing Zhao Puchu''s 赵朴初 *sanqu* 散曲 "Mougong sanku" 某公三哭 ("A certain gentleman weeps three times": Khrushchev weeping for Kennedy, Nov. 1963, for Nehru, May 1964, and for himself, Nov. 1964): very good; agreed to print it tomorrow; to Yao Zhen 姚溱 to handle.'
-    n: '[[w.jianguo-yilai-mao-zedong]], XVII, 535 (Jan. 31, 1965). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). To check: Kang Sheng to Mao Zedong, report of Jan. 31, 1965 on printing Zhao Puchu''s sanqu "Mougong sanku" (cited by [[w.jianguo-yilai-mao-zedong]], XVII, 535 n.1a). Names: Mao Zedong, Kang Sheng, Zhao Puchu, Yao Zhen. Check: whether the first edition ([[w.zedong-jianguo-yilai-mao-zedong]], printed for internal circulation) printed it, and in which volume.'
+    c: 'Mao, on Kang Sheng''s 康生 report of Jan. 31 on printing Zhao Puchu''s 赵朴初 *sanqu* 散曲 "Mougong sanku" 某公三哭 ("A certain gentleman weeps three times": Khrushchev weeping for Kennedy, Nov. 1963, for Nehru, May 1964, and for himself, Nov. 1964): very good; agreed to print it tomorrow; to Yao Zhen 姚溱 to handle.{1} Zhao was then a vice president and secretary general of the Chinese Buddhist Association and a vice president of the Red Cross Society of China.{2}'
+    n: '[[w.jianguo-yilai-mao-zedong]], XVII, 535 (Jan. 31, 1965); [[w.kang-sheng-nianpu]], 361 (Mao''s note on Kang''s report); [[w.kang-sheng-nianpu]], 361 (Zhao Puchu''s posts, n.1748). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). To check: Kang Sheng to Mao Zedong, report of Jan. 31, 1965 on printing Zhao Puchu''s sanqu "Mougong sanku" (cited by [[w.jianguo-yilai-mao-zedong]], XVII, 535 n.1a); [[w.zedong-mao-zedong-nianpu]], V, 475 (cited by [[w.kang-sheng-nianpu]], 361 n.1748). Names: Mao Zedong, Kang Sheng, Zhao Puchu, Yao Zhen. Check: whether the first edition ([[w.zedong-jianguo-yilai-mao-zedong]], printed for internal circulation) printed it, and in which volume.'
     src:
-      c: '98634567'
+      c: 08349bbf
       rows:
-        - 'w.jianguo-yilai-mao-zedong XVII, 535: all'
-        - 'via w.jianguo-yilai-mao-zedong XVII, 535 n.1a: all'
+        - 'w.jianguo-yilai-mao-zedong XVII, 535: 1'
+        - 'via w.jianguo-yilai-mao-zedong XVII, 535 n.1a: 1'
+        - 'w.kang-sheng-nianpu 361: 2'
+        - 'w.kang-sheng-nianpu 361: ?'
     tags: [polity:prc, name:mao-zedong, name:kang-sheng, vis:only:prc, name:yao-zhen, name:zhao-puchu]
   - id: cal.1965.china-leadership-14
     when: 1965, before May
@@ -8130,12 +8412,13 @@ entries:
     at: before 1965-10
     thread: china-economy
     c: Xi Zhongxun 习仲勋 sent down to Luoyang 洛阳, Henan 河南, as deputy director of the mining machinery plant 矿山机器厂.
-    n: '[[w.pu-weihua-zalan-jiu-shijie]], 20 n.37. Made public: 2001. To check: [[w.lin-mao-zedong-wei-shenme]], IV, 1922–1925 (cited by [[w.pu-weihua-zalan-jiu-shijie]], 20 n.37b). See [[cal.1965-09-18.china-leadership]]. Names: Xi Zhongxun.'
+    n: '[[w.pu-weihua-zalan-jiu-shijie]], 20 n.37; [[w.kang-sheng-nianpu]], 306 n.1380 (dates the transfer to Luoyang Dec. 1962). Made public: 2001. Check: Yu Ruxin dates the transfer to Dec. 1962 ([[w.kang-sheng-nianpu]], 306 n.1380). To check: [[w.lin-mao-zedong-wei-shenme]], IV, 1922–1925 (cited by [[w.pu-weihua-zalan-jiu-shijie]], 20 n.37b). See [[cal.1965-09-18.china-leadership]]. Names: Xi Zhongxun.'
     src:
       c: 00fa6593
       rows:
         - 'w.pu-weihua-zalan-jiu-shijie 20 n.37: all'
         - 'via x.2001.lin-yunhui-mao-weishenme-pai-peng-dehuai-qu-sanxian: all'
+        - 'w.kang-sheng-nianpu 306 n.1380: ?'
     tags: [polity:prc, vis:only:prc, ok:fields-place, name:xi-zhongxun, a:place:luoyang, a:place:henan]
   - id: cal.1965.china-leadership-29
     when: 1965, after Sept. 3
@@ -8951,6 +9234,151 @@ entries:
     c: The Academy of Sciences completes its ten-volume *Vsemirnaya istoriya* (World History), begun in 1955.
     n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 524 n.27 (the editors, 1998). Check: the month.'
     tags: [polity:ussr]
+  - id: cal.1965.soviet-union-culture-2
+    when: '1965'
+    date: '1965'
+    thread: soviet-union-culture
+    c: Ilyich Gate appears, cut and ideologically cleaned, as I Am Twenty, and wins a special prize at the Venice film festival.
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 774 (VII, n.93). Made public: 2009. Check: the month.'
+    tags: [polity:ussr, ok:fields-place]
+  - id: cal.1965.soviet-union-4
+    when: '1965'
+    date: '1965'
+    thread: soviet-union
+    c: E. B. Nordman, head of Belorussia's KGB, moves to the central KGB apparatus.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 74 (the editors'' n.133 (G. F. Naimushin headed Uzbekistan''s KGB in 1960–63 before the Kuban)). Names: Nordman, Naimushin.'
+    tags: [name:nordman, name:naimushin, polity:ussr]
+  - id: cal.1965.soviet-union-5
+    when: '1965'
+    date: '1965'
+    thread: soviet-union
+    also: [vietnam-diplomacy]
+    c: Kosygin tells Harriman, as Kohler recalls it, that the Vietnamese comrades do not exclude a peaceful settlement, naturally on the 17th parallel.
+    n: '[FRUS 1964–68, XIV, doc. 185](https://history.state.gov/historicaldocuments/frus1964-68v14/d185). Telegram 2238 from Moscow, para. 7: Kohler recalls it to Kosygin on Nov. 14, 1966, who answers that settlement would be on the basis of the Geneva Agreements. Made public: FRUS 1964–68, XIV (2001). Names: Kosygin, Harriman, Kohler. Check: the month and the place.'
+    tags: [name:kosygin-aleksei, name:harriman-w-averell, name:kohler-foy-d]
+  - id: cal.1965.defense-abm
+    when: 1965, spring
+    date: '1965'
+    at: before 1965-04
+    place: washington
+    thread: defense-abm
+    c: The Defense Department starts development of Spartan, a long-range interceptor with a high-yield X-ray warhead, to reach over 400 nautical miles.
+    n: 'As McNamara recounts in his draft to Johnson, [FRUS 1964–68, X, doc. 160](https://history.state.gov/historicaldocuments/frus1964-68v10/d160). Names: McNamara. Check: the day. Check: the place; a paper of the government, its capital taken.'
+    tags: [name:mcnamara-robert-s]
+  - id: cal.1965.transition-and-staff-2
+    when: '1965'
+    date: '1965'
+    thread: transition-and-staff
+    c: State holds three Airlie House management conferences, mainly of Career Ministers and Class I officers, to help them deal with people and manage embassies and bureaus; they diagnose their limits as leaders and the Department's problems.
+    n: '[FRUS 1964–68, XXXIII, doc. 112](https://history.state.gov/historicaldocuments/frus1964-68v33/d112). Made public: FRUS 1964–68, XXXIII (2004).'
+  - id: cal.1965.economy-3
+    when: '1965'
+    date: '1965'
+    thread: economy
+    c: The customs exemption for returning travellers is reduced; by Eugene Rostow's later account it brought no important psychological gain.
+    n: '[FRUS 1964–68, VIII, doc. 112](https://history.state.gov/historicaldocuments/frus1964-68v08/d112). Made public: FRUS 1964–68, VIII (1998). Names: Eugene Rostow. Check: the act and the day.'
+    tags: [name:rostow-eugene, ok:fields-place]
+  - id: cal.1965.united-nations-7
+    when: '1965'
+    date: '1965'
+    place: nyc
+    thread: united-nations
+    also: [foreign-aid]
+    c: The General Assembly's 20th session establishes the U.N. Industrial Development Organization.
+    n: '[FRUS 1964–68, IX, doc. 133](https://history.state.gov/historicaldocuments/frus1964-68v09/d133) (Current Economic Developments no. 771, Jan. 17, pp. 24–26). See [[cal.1966-11-17.united-nations]].'
+  - id: cal.1965.seato
+    when: 1965, before May
+    date: '1965'
+    at: before 1965-05
+    thread: seato
+    also: [vietnam-commitments, australia-new-zealand, britain]
+    c: Before the tenth SEATO Council at London in May, the United States proposes to some allies that South Vietnam formally ask members to act under the treaty, and, on the Rusk-Thanat reading of Article IV(1), that those willing say so at the meeting. Britain and New Zealand oppose it, Australia is cool; it is not pressed.
+    n: '[FRUS 1964–68, XXVII, doc. 86](https://history.state.gov/historicaldocuments/frus1964-68v27/d86) (discussion). Made public: FRUS 1964–68, XXVII (2000). See [[cal.1965-05.europe-and-the-alliance]]. Check: the month of the approach.'
+    tags: [ok:fields-place]
+  - id: cal.1965.trade
+    when: '1965'
+    date: '1965'
+    place: washington
+    thread: trade
+    also: [congress]
+    c: The Senate considers a bill to end American selling price on protective rubber footwear. Smathers, Hartke and Ribicoff say they oppose the system; Smathers believes Long, Gore and Carlson are against it too.
+    n: 'Told by Roth, [FRUS 1964–68, VIII, doc. 332](https://history.state.gov/historicaldocuments/frus1964-68v08/d332) (n.3, referring to doc. 295 n.5). Names: Smathers, Hartke, Ribicoff, Long, Gore, Carlson. Check: the day, the bill, and what was done with it.'
+    tags: [name:smathers-george-a, name:hartke-rupert-v, name:ribicoff-abraham, name:long-russell-b, name:gore-albert-sr, name:carlson-frank]
+  - id: cal.1965.iraq
+    when: '1965'
+    date: '1965'
+    thread: iraq
+    c: An agreement between the Iraq Petroleum Company and Iraq sets out terms of settlement, which the company holds to in 1967.
+    n: '[FRUS 1964–68, XXI, doc. 190](https://history.state.gov/historicaldocuments/frus1964-68v21/d190). Made public: FRUS 1964–68, XXI (2000).'
+  - id: cal.1965.trade-2
+    when: '1965'
+    date: '1965'
+    place: washington
+    thread: trade
+    also: [soviet-union, economy]
+    c: A Special Committee on U.S. Trade with East European Countries and the Soviet Union is created.
+    n: 'Bator, draft notes, [FRUS 1964–68, XXXIII, doc. 118](https://history.state.gov/historicaldocuments/frus1964-68v33/d118) (n.5). Check: the month.'
+  - id: cal.1965.vatican
+    when: '1965'
+    date: '1965'
+    place: new-york-city
+    thread: vatican
+    c: Humphrey speaks on development at Fordham University, a message Rielly finds almost identical with the encyclical "The Development of Peoples".
+    n: 'Rielly to Humphrey, memorandum, [FRUS 1964–68, XXXIV, doc. 287](https://history.state.gov/historicaldocuments/frus1964-68v34/d287) (para. 6; n.7: the speech text not found). Made public: FRUS 1964–68, XXXIV (1999). See [[cal.1967-04-14.vatican]]. Names: Humphrey, Rielly. Check: the day. Check: the thread.'
+    tags: [name:humphrey-hubert-h, name:rielly-john]
+  - id: cal.1965-01.thailand
+    when: Jan.
+    date: 1965-01
+    place: washington
+    thread: thailand
+    c: Martin tells the Special Group on counterinsurgency that rising terrorism and assassination of officials in the Northeast, a National Front, Chen Yi's word to the French ambassador that insurgency might break out in Thailand in 1965 and more propaganda signal preparation for an all-out movement.
+    n: '[FRUS 1964–68, XXVII, doc. 344](https://history.state.gov/historicaldocuments/frus1964-68v27/d344) (as the Thai Working Group recalls it; see Doc. 286). Made public: FRUS 1964–68, XXVII (2000). Names: Martin, Chen Yi. Check: the place; the day.'
+    tags: [name:martin-graham-a, name:chen-yi]
+  - id: cal.1965.israel
+    when: '1965'
+    date: '1965'
+    place: jerusalem
+    thread: israel
+    also: [britain]
+    c: The British, assured by the Israelis that they would make nothing of it, attend a tattoo in Jerusalem; six weeks later Eshkol cites British and American presence as a significant step toward Western recognition of Israel's status there, to British anger.
+    n: 'Memorandum from Rostow to the President, Apr. 29, [FRUS 1964–68, XVIII, doc. 413](https://history.state.gov/historicaldocuments/frus1964-68v18/d413). Made public: FRUS 1964–68, XVIII (2000). Names: Eshkol.'
+    tags: [name:eshkol-levi]
+  - id: cal.1965.alabama
+    when: '1965'
+    date: '1965'
+    thread: alabama
+    c: A segregationist paper's page on the march says Liuzzo was convicted in Detroit for keeping children from school, calls Liuzzo an extremist who came to cause trouble, argues the arrested men are innocent and blames Negroes or Communists; a second article there charges sexual debauchery among marchers, quoting an Associated Press writer and Selma police chief Wilson Baker; it says Johnson condemned the four men before trial.
+    n: '[[w.fbi-liuzzo-file]], pt. 8, l8b.pdf, p. 60 (the clipping, the paper and date not shown). Names: Liuzzo, Baker. Check: the paper and day; the page speaks of the killing and of a trial still to come.'
+    tags: [name:liuzzo-viola, name:baker-wilson, ok:fields-place]
+  - id: cal.1965.alabama-2
+    when: '1965'
+    date: '1965'
+    place: birmingham
+    thread: alabama
+    c: 'Bobby F. Cherry of Birmingham complains, through a newspaper, of two years of FBI harassment over the bombing of a Negro church: stops of his truck, calls, agents watching his house, and a lie detector test after which agents told him he had lied. He is working with a committee to stop federal harassment.'
+    n: '[[w.fbi-liuzzo-file]], pt. 8, l8b.pdf, p. 57 (the clipping, the paper and date not shown). Names: Cherry. Check: the paper and day; the bombing is called two years past.'
+    tags: [name:bobby-f-cherry]
+  - id: cal.1965.alabama-3
+    when: '1965'
+    date: '1965'
+    thread: alabama
+    c: 'R. M. Thigpen Sr. of Fairhope, Ala., writes to a newspaper that Martin Luther King''s crown seems tarnished in the North: from Henry J. Taylor''s column, it would seem that even King''s promoters are getting a bit fed up with his "dictator''s way of ignoring the laws" when they do not suit him. He hopes columnists will follow Taylor and David Lawrence, and that "his pal, LBJ" will disregard the hold King has over him.'
+    n: '[[w.fbi-liuzzo-file]], pt. 8, l8b.pdf, p. 55 (the clipping, the paper and date not shown). Names: Thigpen, King, Taylor, Lawrence, Johnson. Check: the paper and day.'
+    tags: [name:r-m-thigpen-sr, name:king-martin-luther-jr, name:taylor-henry-j, name:lawrence-david, name:johnson-lyndon-b, ok:fields-place]
+  - id: cal.1965.alabama-4
+    when: '1965'
+    date: '1965'
+    thread: alabama
+    c: A clipping pictures a sign headed "Martin Luther King at Commi Training School", over a photograph of a group with one figure marked "King"; of the caption under it only words on the sign's owner can be read.
+    n: '[[w.fbi-liuzzo-file]], pt. 8, l8b.pdf, p. 56 (the clipping, the paper and date not shown). Names: King. Check: where the sign stood, its owner, and the paper and day.'
+    tags: [name:king-martin-luther-jr, ok:fields-place]
+  - id: cal.1965.alabama-schools
+    when: '1965'
+    date: '1965'
+    thread: alabama-schools
+    c: John R. Mayes writes to a newspaper against federal pressure to integrate Southern schools while many in Chicago, New York and Pittsburgh stay segregated, citing Jack Star of *Look* on Chicago. Federal aid is the "newest weapon" for forcing Negroes into Southern schools; once literacy tests go, he writes, Negroes will not need education. He looks to a great leader who will restore constitutional government and revoke Congress's "spite laws".
+    n: '[[w.fbi-liuzzo-file]], pt. 8, l8b.pdf, p. 58 (the clipping, the paper and date not shown). Names: Mayes, Star. Check: the paper and day.'
+    tags: [name:john-r-mayes, name:jack-star, ok:fields-place]
   - id: cal.1965.cambodia
     when: '1965'
     date: '1965'
@@ -9109,98 +9537,12 @@ entries:
     also: [foreign-aid]
     c: A General Accounting Office report on 1963 finds the Thai forces' maintenance seriously deficient, after the large programs of 1961–63.
     n: '[FRUS 1964–68, XXVII, doc. 329](https://history.state.gov/historicaldocuments/frus1964-68v27/d329) (McNamara''s view, the report highlighting it; some gain since, utilization still inadequate). Made public: FRUS 1964–68, XXVII (2000). To check: the GAO report of 1965. Check: the report''s day; whether it was published.'
-  - id: cal.1965.soviet-union-4
-    when: '1965'
+  - id: cal.1965-07.elections-1965
+    when: 1965, summer
     date: '1965'
-    thread: soviet-union
-    also: [vietnam-diplomacy]
-    c: Kosygin tells Harriman, as Kohler recalls it, that the Vietnamese comrades do not exclude a peaceful settlement, naturally on the 17th parallel.
-    n: '[FRUS 1964–68, XIV, doc. 185](https://history.state.gov/historicaldocuments/frus1964-68v14/d185). Telegram 2238 from Moscow, para. 7: Kohler recalls it to Kosygin on Nov. 14, 1966, who answers that settlement would be on the basis of the Geneva Agreements. Made public: FRUS 1964–68, XIV (2001). Names: Kosygin, Harriman, Kohler. Check: the month and the place.'
-    tags: [name:kosygin-aleksei, name:harriman-w-averell, name:kohler-foy-d]
-  - id: cal.1965.defense-abm
-    when: 1965, spring
-    date: '1965'
-    at: before 1965-04
-    place: washington
-    thread: defense-abm
-    c: The Defense Department starts development of Spartan, a long-range interceptor with a high-yield X-ray warhead, to reach over 400 nautical miles.
-    n: 'As McNamara recounts in his draft to Johnson, [FRUS 1964–68, X, doc. 160](https://history.state.gov/historicaldocuments/frus1964-68v10/d160). Names: McNamara. Check: the day. Check: the place; a paper of the government, its capital taken.'
-    tags: [name:mcnamara-robert-s]
-  - id: cal.1965.transition-and-staff-2
-    when: '1965'
-    date: '1965'
-    thread: transition-and-staff
-    c: State holds three Airlie House management conferences, mainly of Career Ministers and Class I officers, to help them deal with people and manage embassies and bureaus; they diagnose their limits as leaders and the Department's problems.
-    n: '[FRUS 1964–68, XXXIII, doc. 112](https://history.state.gov/historicaldocuments/frus1964-68v33/d112). Made public: FRUS 1964–68, XXXIII (2004).'
-  - id: cal.1965.economy-3
-    when: '1965'
-    date: '1965'
-    thread: economy
-    c: The customs exemption for returning travellers is reduced; by Eugene Rostow's later account it brought no important psychological gain.
-    n: '[FRUS 1964–68, VIII, doc. 112](https://history.state.gov/historicaldocuments/frus1964-68v08/d112). Made public: FRUS 1964–68, VIII (1998). Names: Eugene Rostow. Check: the act and the day.'
-    tags: [name:rostow-eugene, ok:fields-place]
-  - id: cal.1965.united-nations-7
-    when: '1965'
-    date: '1965'
-    place: nyc
-    thread: united-nations
-    also: [foreign-aid]
-    c: The General Assembly's 20th session establishes the U.N. Industrial Development Organization.
-    n: '[FRUS 1964–68, IX, doc. 133](https://history.state.gov/historicaldocuments/frus1964-68v09/d133) (Current Economic Developments no. 771, Jan. 17, pp. 24–26). See [[cal.1966-11-17.united-nations]].'
-  - id: cal.1965.seato
-    when: 1965, before May
-    date: '1965'
-    at: before 1965-05
-    thread: seato
-    also: [vietnam-commitments, australia-new-zealand, britain]
-    c: Before the tenth SEATO Council at London in May, the United States proposes to some allies that South Vietnam formally ask members to act under the treaty, and, on the Rusk-Thanat reading of Article IV(1), that those willing say so at the meeting. Britain and New Zealand oppose it, Australia is cool; it is not pressed.
-    n: '[FRUS 1964–68, XXVII, doc. 86](https://history.state.gov/historicaldocuments/frus1964-68v27/d86) (discussion). Made public: FRUS 1964–68, XXVII (2000). See [[cal.1965-05.europe-and-the-alliance]]. Check: the month of the approach.'
-    tags: [ok:fields-place]
-  - id: cal.1965.trade
-    when: '1965'
-    date: '1965'
-    place: washington
-    thread: trade
-    also: [congress]
-    c: The Senate considers a bill to end American selling price on protective rubber footwear. Smathers, Hartke and Ribicoff say they oppose the system; Smathers believes Long, Gore and Carlson are against it too.
-    n: 'Told by Roth, [FRUS 1964–68, VIII, doc. 332](https://history.state.gov/historicaldocuments/frus1964-68v08/d332) (n.3, referring to doc. 295 n.5). Names: Smathers, Hartke, Ribicoff, Long, Gore, Carlson. Check: the day, the bill, and what was done with it.'
-    tags: [name:smathers-george-a, name:hartke-rupert-v, name:ribicoff-abraham, name:long-russell-b, name:gore-albert-sr, name:carlson-frank]
-  - id: cal.1965.iraq
-    when: '1965'
-    date: '1965'
-    thread: iraq
-    c: An agreement between the Iraq Petroleum Company and Iraq sets out terms of settlement, which the company holds to in 1967.
-    n: '[FRUS 1964–68, XXI, doc. 190](https://history.state.gov/historicaldocuments/frus1964-68v21/d190). Made public: FRUS 1964–68, XXI (2000).'
-  - id: cal.1965.trade-2
-    when: '1965'
-    date: '1965'
-    place: washington
-    thread: trade
-    also: [soviet-union, economy]
-    c: A Special Committee on U.S. Trade with East European Countries and the Soviet Union is created.
-    n: 'Bator, draft notes, [FRUS 1964–68, XXXIII, doc. 118](https://history.state.gov/historicaldocuments/frus1964-68v33/d118) (n.5). Check: the month.'
-  - id: cal.1965.vatican
-    when: '1965'
-    date: '1965'
-    place: new-york-city
-    thread: vatican
-    c: Humphrey speaks on development at Fordham University, a message Rielly finds almost identical with the encyclical "The Development of Peoples".
-    n: 'Rielly to Humphrey, memorandum, [FRUS 1964–68, XXXIV, doc. 287](https://history.state.gov/historicaldocuments/frus1964-68v34/d287) (para. 6; n.7: the speech text not found). Made public: FRUS 1964–68, XXXIV (1999). See [[cal.1967-04-14.vatican]]. Names: Humphrey, Rielly. Check: the day. Check: the thread.'
-    tags: [name:humphrey-hubert-h, name:rielly-john]
-  - id: cal.1965-01.thailand
-    when: Jan.
-    date: 1965-01
-    place: washington
-    thread: thailand
-    c: Martin tells the Special Group on counterinsurgency that rising terrorism and assassination of officials in the Northeast, a National Front, Chen Yi's word to the French ambassador that insurgency might break out in Thailand in 1965 and more propaganda signal preparation for an all-out movement.
-    n: '[FRUS 1964–68, XXVII, doc. 344](https://history.state.gov/historicaldocuments/frus1964-68v27/d344) (as the Thai Working Group recalls it; see Doc. 286). Made public: FRUS 1964–68, XXVII (2000). Names: Martin, Chen Yi. Check: the place; the day.'
-    tags: [name:martin-graham-a, name:chen-yi]
-  - id: cal.1965.israel
-    when: '1965'
-    date: '1965'
-    place: jerusalem
-    thread: israel
-    also: [britain]
-    c: The British, assured by the Israelis that they would make nothing of it, attend a tattoo in Jerusalem; six weeks later Eshkol cites British and American presence as a significant step toward Western recognition of Israel's status there, to British anger.
-    n: 'Memorandum from Rostow to the President, Apr. 29, [FRUS 1964–68, XVIII, doc. 413](https://history.state.gov/historicaldocuments/frus1964-68v18/d413). Made public: FRUS 1964–68, XVIII (2000). Names: Eshkol.'
-    tags: [name:eshkol-levi]
+    at: before 1965-06-21
+    thread: elections-1965
+    also: [france]
+    c: Tixier-Vignancour, candidate for President since 1964, tours French beaches in a propaganda campaign.
+    n: '[[w.gaulle-discours-et-messages-vol]], 401 (headnote). Names: Tixier-Vignancour.'
+    tags: [name:jean-louis-tixier-vignancour]

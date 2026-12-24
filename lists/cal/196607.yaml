@@ -643,6 +643,14 @@ entries:
     c: Ranković, the most influential conservative and Tito's heir apparent, is expelled from the Executive Committee of the League of Communists.
     n: 'National Intelligence Estimate 15–67, [FRUS 1964–68, XVII, doc. 183](https://history.state.gov/historicaldocuments/frus1964-68v17/d183) (para. 2; n.3). Names: Ranković, Tito. Check: the place.'
     tags: [name:rankovic-aleksandar, name:tito-josip-broz]
+  - id: cal.1966-07-01.defense-soviet-forces
+    when: July 1
+    date: '1966-07-01'
+    place: moscow
+    thread: defense-soviet-forces
+    c: The Politburo frees V. A. Sudets as commander of air defense and deputy minister of defense.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 122 (the editors'' n.64). Made public: 2016. Names: Sudets. Check: the place.'
+    tags: [name:sudets, polity:ussr, vis:only:ussr]
   - id: cal.1966-07-02.defense
     when: July 2
     date: '1966-07-02'
@@ -1029,6 +1037,15 @@ entries:
     c: 'Vance to Bryant: Defense concurs in the basic concept of an emergency agency, its structure, planned actions, legislation and executive order, but several substantive items need clarification before the plan issues.'
     n: 'Editorial note, [FRUS 1964–68, X, doc. 138](https://history.state.gov/historicaldocuments/frus1964-68v10/d138). Made public: FRUS 1964–68, X (2001). To check: Vance to Bryant, July 2, 1966 (cited by FRUS 1964–68, X, doc. 138). Names: Vance, Bryant.'
     tags: [name:vance-cyrus, name:bryant-farris]
+  - id: cal.1966-07-02.soviet-union
+    when: July 2
+    date: '1966-07-02'
+    place: moscow
+    thread: soviet-union
+    also: [comecon]
+    c: 'The Central Committee''s information department proposes how to cover the coming Bucharest meeting: special correspondents of Pravda and Izvestiya to go, and topics for July to December.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 174 n.51 (the editors). Made public: 2016. Check: the place.'
+    tags: [polity:ussr, vis:only:ussr]
   - id: cal.1966-07-03.opinion
     when: July 3
     date: '1966-07-03'
@@ -1856,7 +1873,7 @@ entries:
     date: '1966-07-05'
     place: paris
     thread: france
-    c: 'De Gaulle, having seen the Premier''s and the Interior Minister''s letters: the organic law to empower the Constitutional Council to set the time for new candidacies and put off the election if a candidate dies after filing; no need to raise the number of sponsors, the joke candidates not changing the result.'
+    c: 'De Gaulle, having seen the Premier''s and the Interior Minister''s letters: approves that the organic law empower the Constitutional Council to set the time for new candidacies and put off the election if a candidate dies after filing; he thinks there is no need to raise the number of sponsors, the joke candidates not changing the result.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], July 5, 1966, note for Bernard Ducamin. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: de Gaulle, Ducamin. Check: the place.'
     tags: [name:de-gaulle-charles, name:bernard-ducamin]
   - id: cal.1966-07-05.cambodia
@@ -2934,6 +2951,46 @@ entries:
     n: '[FRUS 1964–68, IV, doc. 176](https://history.state.gov/historicaldocuments/frus1964-68v04/d176). Made public: FRUS 1964–68, IV (1998). Names: Rostow.'
     tags: [ok:fields-place, name:rostow-walt-w]
     time_zone: America/New_York
+  - id: cal.1966-07-07.comecon
+    when: July 7
+    date: '1966-07-07'
+    place: bucharest
+    thread: comecon
+    also: [romania]
+    c: 'Bucharest. The first sitting of the party leaders and premiers of the CMEA states, opened by Ceaușescu, Brezhnev presiding: Ulbricht, Novotný, Kállai, Ceaușescu, Todorov, Tsėdėnbal, Gomułka and Kosygin speak. Brezhnev notes Ulbricht on all problems: technical progress, lamps and metal, unification, coordination, a new level of multilateral and bilateral work.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 140 (№ 34; the editors: Brezhnev''s notes at the meeting of the CMEA states'' leaders within the Warsaw Pact''s Consultative Committee). Made public: 2016. See [[cal.1966-07-02.soviet-union-leadership]]. Names: Ceaușescu, Brezhnev, Ulbricht, Novotný, Kállai, Todorov, Tsėdėnbal, Gomułka, Kosygin.'
+    tags: [polity:ussr, name:ceausescu-nicolae, name:brezhnev-leonid, name:ulbricht-walter, name:novotny-antonin, name:kallai-gyula, name:stanko-todorov, name:tsedenbal, name:gomu-ka-w-adys-aw, name:kosygin-aleksei, vis:only:ussr]
+  - id: cal.1966-07-07.soviet-union-leadership
+    when: July 7
+    date: '1966-07-07'
+    place: bucharest
+    thread: soviet-union-leadership
+    also: [comecon]
+    c: 'Bucharest, Brezhnev to the party leaders and premiers: the country and party in good shape, the congress and May plenum well received, the Supreme Soviet elections the best ever; industry meets its plans, construction lags; the new ministries are taking hold of their organizations; the harvest better than last year, July decisive; trade and meat better; the Tashkent and Dagestan quakes and Kuban floods cost heavily.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 147–49 (№ 34, his sketches for the statement of July 7 at the meeting of delegation heads, premiers and politburo members). Made public: 2016. See [[cal.1966-07-02.soviet-union-leadership]]. Names: Brezhnev.'
+    tags: [polity:ussr, name:brezhnev-leonid, vis:only:ussr]
+  - id: cal.1966-07-07.soviet-union-leadership-2
+    when: July 7
+    date: '1966-07-07'
+    place: bucharest
+    thread: soviet-union-leadership
+    also: [france, comecon]
+    follows:
+      - cal.1966-07-07.soviet-union-leadership
+    c: 'Brezhnev, Bucharest, on de Gaulle''s visit: useful; European security first; de Gaulle several times holds the postwar frontiers inviolable, will do all to keep West Germany from nuclear weapons, condemns the Vietnam aggression and looks to a halt and a Geneva conference, wants Europe to decide without the Americans, backs a European conference with a reservation on Germany; gives his view on Soviet and American arms; agrees on trade, culture and science.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 149–50 (№ 34), 177–78 nn.92–98. Made public: 2016. The order: after [[cal.1966-07-07.soviet-union-leadership]], the printed order of his notes ([[w.brezhnev-rabochie-i-dnevnikovye]], I, 147–49). See [[cal.1966-07-02.soviet-union-leadership]]. Names: Brezhnev, de Gaulle.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:de-gaulle-charles, vis:only:ussr]
+  - id: cal.1966-07-07.soviet-union-leadership-3
+    when: July 7
+    date: '1966-07-07'
+    place: bucharest
+    thread: soviet-union-leadership
+    also: [comecon]
+    follows:
+      - cal.1966-07-07.soviet-union-leadership-2
+    c: 'Brezhnev, Bucharest: Moscow awaits the Polish visit and owes the Bulgarians and Romanians one; many invitations, little time, among them Indira Gandhi, Iraq''s Bazzaz, Wilson, Indonesia''s Malik and Ethiopia''s Emperor. Repeats the offer to visit a cosmodrome to see a launch, and to holiday in the Crimea, the Caucasus or a sanatorium; the Japanese party and Gromyko''s trip to Japan.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 150–51 (№ 34), 178 nn.99–108. Made public: 2016. The order: after [[cal.1966-07-07.soviet-union-leadership-2]], the printed order of his notes ([[w.brezhnev-rabochie-i-dnevnikovye]], I, 149–51). See [[cal.1966-07-02.soviet-union-leadership]]. Names: Brezhnev, Gandhi, Bazzaz, Wilson, Malik, Haile Selassie, Gromyko.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:gandhi-indira, name:bazzaz-abdul-rahman-al, name:wilson-harold, name:malik-adam, name:haile-selassie-i, name:gromyko-andrei, vis:only:ussr]
   - id: cal.1966-07.vietnam-order-of-battle
     when: July 7
     date: '1966-07-07'
@@ -3474,6 +3531,15 @@ entries:
     thread: latin-america-argentina
     c: The embassy at Buenos Aires sends its recommendations for policy toward the new government once diplomatic relations are restored.
     n: '[FRUS 1964–68, XXXI, doc. 142](https://history.state.gov/historicaldocuments/frus1964-68v31/d142) (n.2, telegram 100). Made public: FRUS 1964–68, XXXI (2004). To check: Buenos Aires telegrams 100, July 8, and 219, July 18, 1966 (cited by FRUS 1964–68, XXXI, doc. 142 n.2). See [[cal.1966-06-28.latin-america]].'
+  - id: cal.1966-07-08.soviet-union-leadership
+    when: July 8
+    date: '1966-07-08'
+    place: moscow
+    thread: soviet-union-leadership
+    also: [comecon]
+    c: The Politburo approves the work of the delegations at Bucharest and the communiqué, published July 12.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 174 n.52 (the editors). Made public: 2016. Check: the place.'
+    tags: [polity:ussr, vis:only:ussr]
   - id: cal.1966-07-09.japan-and-korea
     when: July 9
     date: '1966-07-09'
@@ -3647,14 +3713,14 @@ entries:
     when: July 9
     date: '1966-07-09'
     thread: france
-    c: 'De Gaulle condoles with the Duchess of Choiseul-Praslin on the Duke''s death: he had a high notion of France and its service, proved in both wars and in the Resistance notably, and as long as his health let him gave de Gaulle his support.'
+    c: 'De Gaulle condoles with the Duchess of Choiseul-Praslin on the Duke''s death: he had a high notion of France and its service inherited from illustrious ancestors, proved in both wars and in the Resistance notably, and as long as his health let him gave de Gaulle his support.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], July 9, 1966, to the Duchess of Choiseul-Praslin. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: de Gaulle, Choiseul-Praslin.'
     tags: [name:de-gaulle-charles, name:duchesse-de-choiseul-praslin, name:duc-de-choiseul-praslin]
   - id: cal.1966-07-09.france-3
     when: July 9
     date: '1966-07-09'
     thread: france
-    c: 'De Gaulle to General Conquet, on a monument going up at Fleury-sous-Douaumont and Pétain''s burial at Douaumont: the battlefield and its military cemeteries would not do, for evident political reasons and by the tradition on the burial of combatants.'
+    c: 'De Gaulle to General Conquet, on Conquet''s word of a monument going up at Fleury-sous-Douaumont and a plan to bury Pétain at Douaumont: the battlefield and its military cemeteries would not do, for evident political reasons and by the tradition on the burial of combatants.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], July 9, 1966, to General Conquet. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: de Gaulle, Conquet, Pétain.'
     tags: [name:de-gaulle-charles, name:general-conquet, name:philippe-petain, ok:fields-place]
   - id: cal.1966-07-09.vietnam-marigold-2
@@ -3784,6 +3850,23 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v12/d306: 2, 3'
         - 'Made public (the Curia member''s remark): 3'
     tags: [name:goldberg-arthur-j]
+  - id: cal.1966-07-09.soviet-union-leadership
+    when: July 9
+    date: '1966-07-09'
+    place: moscow
+    thread: soviet-union-leadership
+    also: [vietnam, communist-parties-abroad]
+    c: 'Brezhnev talks with Central Committee secretaries Kirilenko, Shelepin, Kapitonov, Ustinov and Ponomarev, Rusakov with them: the article "On Johnson''s Policy"; press coverage of the Bucharest meeting and of the delegation''s results; the letter to Castro; a conference of French, Italian, African and other parties on Vietnam; a meeting of premiers on Vietnam.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 141 (№ 34), 174 nn.49–55 (the editors name those present; the conference of parties and the premiers'' meeting never met). Made public: 2016. Names: Brezhnev, Kirilenko, Shelepin, Kapitonov, Ustinov, Ponomarev, Rusakov, Castro, Johnson. Check: the place.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:kirilenko-andrei-p, name:shelepin-aleksandr-n, name:kapitonov, name:ustinov-dmitriy-f, name:ponomarev-boris-n, name:rusakov, name:castro-fidel, name:johnson-lyndon-b, vis:only:ussr]
+  - id: cal.1966-07-09.soviet-union-leadership-2
+    when: July 9
+    date: '1966-07-09'
+    place: moscow
+    thread: soviet-union-leadership
+    c: 'Brezhnev''s notes with Tolstikov of Leningrad: a memo on industry, money for land improvement, housing and schools, the plan for Leningrad''s development, an award for the Leningrad region.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 140–41 (№ 34; the editors: probably of July 9, when Brezhnev received Tolstikov), 174 nn.46–48. Made public: 2016. Names: Tolstikov, Brezhnev. Check: the day.'
+    tags: [polity:ussr, name:tolstikov, name:brezhnev-leonid, vis:only:ussr]
   - id: cal.1966-07-10.open-housing
     when: July 10–11
     date: '1966-07-10'
@@ -3944,6 +4027,14 @@ entries:
     c: Blumenthal, from Geneva, asks Washington's reactions to the draft letter and any changes needed; the letter leaves out the size of the impairment and both governments' reservations on the claims' legal status.
     n: '[FRUS 1964–68, VIII, doc. 312](https://history.state.gov/historicaldocuments/frus1964-68v08/d312) (Tubby signing). Made public: FRUS 1964–68, VIII (1998). The order: after [[cal.1966-07-07.trade]], [FRUS 1964–68, VIII, doc. 312](https://history.state.gov/historicaldocuments/frus1964-68v08/d312). Names: Blumenthal.'
     tags: [name:blumenthal-w-michael, name:tubby-roger-w]
+  - id: cal.1966-07-10.soviet-union
+    when: July 10
+    date: '1966-07-10'
+    place: moscow
+    thread: soviet-union
+    c: Pravda prints a translation of Murray Kempton's article, "Waiting for Kennedy?", headed "The New York Times" on President Johnson's policy.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 174 n.50 (the editors, who give the paper as the New York Times). Names: Kempton, Johnson. Check: the paper and the date of Kempton''s article.'
+    tags: [polity:ussr, name:kempton-murray, name:johnson-lyndon-b]
   - id: cal.1966-07-11.crime-and-hijacking-nyc
     when: July 11
     date: '1966-07-11'
@@ -4491,6 +4582,23 @@ entries:
     also: [soviet-union, united-nations]
     c: The Soviet Union, in a letter to the U.N. Secretary-General, sets out its charges over Vietnam (U.N. document S/7401).
     n: '[FRUS 1964–68, XV, doc. 174](https://history.state.gov/historicaldocuments/frus1964-68v15/d174) (n.3). Made public: FRUS 1964–68, XV (1999). To check: U.N. doc. S/7401.'
+  - id: cal.1966-07-11.soviet-union-2
+    when: July 11
+    date: '1966-07-11'
+    place: moscow
+    thread: soviet-union
+    also: [soviet-union-agriculture]
+    c: The Central Committee adopts a resolution on the tasks of party organizations in grain procurement.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 173 n.33 (the editors). Check: the place. Check: whether published at the time.'
+    tags: [polity:ussr]
+  - id: cal.1966-07-11.soviet-union-leadership
+    when: July 11
+    date: '1966-07-11'
+    place: moscow
+    thread: soviet-union-leadership
+    c: The Politburo decides on Indira Gandhi's official visit.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 178 n.102 (the editors). Made public: 2016. Names: Gandhi.'
+    tags: [polity:ussr, name:gandhi-indira, vis:only:ussr]
   - id: cal.1966-07-12.open-housing
     when: July 12–15
     date: '1966-07-12'
@@ -4656,9 +4764,14 @@ entries:
     place: moscow
     thread: soviet-union-leadership
     also: [defense]
-    c: Moscow. The Defense Council, 6 to 10 p.m., Brezhnev presiding.
-    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 136 (July 12). Made public: 2016. Names: Brezhnev. Check: The record gives no agenda.'
-    tags: [name:brezhnev-leonid, polity:ussr, vis:only:ussr, a:place:moscow]
+    c: Moscow. The Defense Council, 6 to 10 p.m., Brezhnev presiding.{1} Four questions; Yefremov, Petukhov and Kalmykov.{2}
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 136 (July 12); [[w.brezhnev-rabochie-i-dnevnikovye]], I, 142, 175 n.61 (the editors: held in Brezhnev''s study at the Central Committee; the questions not established). Made public: 2016. Check: which Yefremov is meant. Names: Brezhnev, Yefremov, Petukhov, Kalmykov. Check: The record gives no agenda.'
+    src:
+      c: e199f4a6
+      rows:
+        - 'w.brezhnev-rabochie-i-dnevnikovye II, 136: ?'
+        - 'w.brezhnev-rabochie-i-dnevnikovye I, 142, 175 n.61: 2'
+    tags: [name:brezhnev-leonid, polity:ussr, vis:only:ussr, a:place:moscow, name:l-n-yefremov, name:petukhov, name:kalmykov]
     time_range:
       - 1966-07-12T15:00Z
       - 1966-07-12T19:00Z
@@ -6466,6 +6579,23 @@ entries:
     thread: latin-america-argentina
     c: The United States resumes relations with Argentina's government.
     n: '[FRUS 1964–68, XXXI, doc. 144](https://history.state.gov/historicaldocuments/frus1964-68v31/d144). Made public: FRUS 1964–68, XXXI (2004).'
+  - id: cal.1966-07-15.soviet-union-leadership-2
+    when: July 15
+    date: '1966-07-15'
+    place: moscow
+    thread: soviet-union-leadership
+    c: 'The Politburo: management, planning and incentives in construction; crime and hooliganism; drunkenness; a USSR Ministry of Education; grain procurement and transport. Decides on Wilson''s unofficial visit; approves the draft general plan of Leningrad and Brezhnev''s letter to Castro, sent with Masherov''s delegation; charges party and state bodies to examine capital construction; considers a clinic and hospital for the Fourth Administration.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 141 (№ 34, the agenda), 173 n.34, 174 nn.47, 53, 175 nn.56–60, 176 n.74. Made public: 2016. Names: Brezhnev, Castro, Masherov, Wilson. Check: the place. Check: whether the transport item came on July 15.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:castro-fidel, name:masherov, name:wilson-harold, vis:only:ussr]
+  - id: cal.1966-07-15.india-2
+    when: July 15–16
+    date: '1966-07-15'
+    place: moscow
+    thread: india
+    also: [soviet-union-leadership]
+    c: Indira Gandhi pays an official visit to Moscow.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 178 n.102 (the editors; the Politburo decided July 11). Names: Gandhi.'
+    tags: [polity:ussr, name:gandhi-indira]
   - id: cal.1966-07-16.states-and-cities-los-angeles
     when: July 16
     date: '1966-07-16'
@@ -6741,6 +6871,15 @@ entries:
     c: Moscow. At the close of Indira Gandhi's visit, India and the Soviet Union sign a communiqué calling for an end to the U.S. bombing of North Vietnam.
     n: '[FRUS 1964–68, XXV, doc. 368](https://history.state.gov/historicaldocuments/frus1964-68v25/d368) (n.3). To check: *American Foreign Policy: Current Documents, 1966*, 689–93 (cited by FRUS 1964–68, XXV, doc. 368 n.3). Names: Indira Gandhi.'
     tags: [name:gandhi-indira]
+  - id: cal.1966-07-16.britain
+    when: July 16–19
+    date: '1966-07-16'
+    place: moscow
+    thread: britain
+    also: [soviet-union-leadership]
+    c: Wilson pays an unofficial visit to Moscow.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 178 n.104 (the editors; the Politburo decided July 15). Names: Wilson.'
+    tags: [polity:ussr, name:wilson-harold]
   - id: cal.1966-07-17.opinion
     when: July 17
     date: '1966-07-17'
@@ -6946,6 +7085,14 @@ entries:
     c: 'Khanh further: Y Binh Aleo (Y Bit) could bring the Montagnards. Talk of "conciliation", not "ralliement"; Malaya and the Dominican Republic as patterns; contact takes 3 to 7 days from Paris. Khanh has sworn not to name "Mr. Out" before they meet and seeks nothing for himself, though he would serve if asked; the talks would then go on without him.'
     n: '[FRUS 1964–68, IV, doc. 179](https://history.state.gov/historicaldocuments/frus1964-68v04/d179). Made public: FRUS 1964–68, IV (1998). Names: Khanh, Y Binh Aleo.'
     tags: [name:nguyen-khanh, name:y-binh-aleo]
+  - id: cal.1966-07-17.cuba
+    when: July 17–30
+    date: '1966-07-17'
+    thread: cuba
+    also: [soviet-union-leadership]
+    c: A Soviet delegation under P. M. Masherov goes to Cuba for the Day of National Rebellion, carrying Brezhnev's letter to Castro.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 174 n.53 (the editors: the Politburo approved the letter July 15; the delegation July 17–30). Names: Masherov, Brezhnev, Castro.'
+    tags: [polity:ussr, name:masherov, name:brezhnev-leonid, name:castro-fidel]
   - id: cal.1966-07-18.states-and-cities
     when: July 18–23
     date: '1966-07-18'
@@ -7197,7 +7344,7 @@ entries:
     when: July 18
     date: '1966-07-18'
     thread: france
-    c: 'De Gaulle praises to d''Astier the *Entretiens* of d''Astier and Francis Crémieux, read along with Gary''s novel: what makes the résistants alike, through their quarrels, is that they live with a dream and will die with it.'
+    c: 'De Gaulle praises to d''Astier the *Entretiens* of d''Astier and Francis Crémieux, read along with Gary''s novel: what makes the résistants close, alike and of worth, through their quarrels, is that they live with a dream and will die with it.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], July 18, 1966, to Emmanuel d''Astier de la Vigerie. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: de Gaulle, d''Astier de la Vigerie, Crémieux, Gary.'
     tags: [name:de-gaulle-charles, name:emmanuel-dastier-de-la-vigerie, name:francis-cremieux, name:romain-gary, ok:fields-place]
   - id: cal.1966-07-18.vietnam-pacification
@@ -7235,6 +7382,15 @@ entries:
     c: 'At Chiang Kai-shek''s tea for General Waters, after talk of Vietnam, the ambassador raises Johnson''s July 12 speech, any rebuff to be Peking''s loss: no change in basic China policy, a somewhat different approach, the door open to peaceful settlement. Chiang: it worried some circles; glad of no change, he will not criticize it; unhappiness abroad misreads Johnson''s situation; the assurances match Rusk''s; its motive may be largely domestic, the ambassador not assenting.'
     n: '[FRUS 1964–68, XXX, doc. 169](https://history.state.gov/historicaldocuments/frus1964-68v30/d169) (Taipei telegram 200; after talk on Vietnam). Made public: FRUS 1964–68, XXX (1998). To check: Depcirtel 9794, July 18, 1966 (cited by FRUS 1964–68, XXX, doc. 169 n.2). See [[cal.1966-07-12.india-and-china]]. Names: Rusk, McConaughy, Chiang, Johnson, Waters. Check: that General Waters is John K. Waters; the telegram gives the surname alone. Check: the place; the record gives none, and the capital or the post is taken.'
     tags: [name:mcconaughy-walter-p-jr, name:chiang-kai-shek, name:johnson-lyndon-b, name:waters-john-k, name:rusk-dean]
+  - id: cal.1966-07-18.soviet-union-leadership
+    when: July 18
+    date: '1966-07-18'
+    place: moscow
+    thread: soviet-union-leadership
+    also: [turkey]
+    c: The Politburo decides that N. S. Patolichev, Foreign Trade Minister, go to Turkey, on the Turkish government's invitation.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 171 n.16 (the editors; the Politburo had looked favorably on the trip May 4). Made public: 2016. Names: Patolichev. Check: the place. Check: the office.'
+    tags: [polity:ussr, name:patolichev-nikolai-s, vis:only:ussr]
   - id: cal.1966-07-30.vietnam-3
     when: July 18
     date: '1966-07-18'
@@ -7578,7 +7734,7 @@ entries:
     when: July 19
     date: '1966-07-19'
     thread: france
-    c: 'De Gaulle condoles with René Pleven on Mme Pleven''s death: her grace, goodness and intelligence; she was with the Free French in the trial and the effort for liberation.'
+    c: 'De Gaulle condoles with René Pleven on Mme Pleven''s death: her grace, goodness and intelligence; she was ardently and effectively with the Free French in the trial and the effort for liberation.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], July 19, 1966, to René Pleven. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: de Gaulle, Pleven, Mme Pleven.'
     tags: [name:de-gaulle-charles, name:rene-pleven, name:mme-rene-pleven]
   - id: cal.1966-07-19.economy-gold
@@ -7868,6 +8024,15 @@ entries:
     also: [congress]
     c: The Senate passes the Water for Peace Conference legislation.
     n: '[FRUS 1964–68, XXXIV, doc. 156](https://history.state.gov/historicaldocuments/frus1964-68v34/d156) (n.3). To check: *Congressional Quarterly Almanac*, 1966, XXIII, 689 (cited by FRUS 1964–68, XXXIV, doc. 156 n.3).'
+  - id: cal.1966-07-19.soviet-union-leadership
+    when: July 19
+    date: '1966-07-19'
+    place: moscow
+    thread: soviet-union-leadership
+    also: [france]
+    c: The Politburo charges the Ministry of Communications to prepare proposals on the direct line between the Kremlin and the Élysée agreed during de Gaulle's visit, and decides on Bazzaz's official visit.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 173 n.36 (the editors). Made public: 2016. See [[cal.1966-06-20.soviet-union-leadership]]. Names: de Gaulle, Bazzaz. Check: the place.'
+    tags: [polity:ussr, name:de-gaulle-charles, name:bazzaz-abdul-rahman-al, vis:only:ussr]
   - id: cal.1966-07-20.opinion
     when: July 20
     date: '1966-07-20'
@@ -8658,6 +8823,37 @@ entries:
     thread: iran
     c: The interdepartmental group for the Near East (IRG/NEA) instructs the Tehran embassy to assess Iran's internal security.
     n: '[FRUS 1964–68, XXII, doc. 178](https://history.state.gov/historicaldocuments/frus1964-68v22/d178) (Airgram A-11 of July 21; n.2: not printed). Made public: FRUS 1964–68, XXII (1999). To check: Airgram A-11 to Tehran, July 21, 1966, Central Files, POL 23–1 IRAN (cited by FRUS 1964–68, XXII, doc. 178 n.2). Check: the place.'
+  - id: cal.1966-07-21.defense-soviet-forces
+    when: July 21
+    date: '1966-07-21'
+    place: moscow
+    thread: defense-soviet-forces
+    c: The Politburo frees G. V. Zimin as first deputy commander of air defense and names him head of the air defense command academy.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 122 (the editors'' n.64). Made public: 2016. Names: Zimin. Check: the place.'
+    tags: [name:zimin, polity:ussr, vis:only:ussr]
+  - id: cal.1966-07-21.soviet-union-leadership-2
+    when: July 21
+    date: '1966-07-21'
+    place: moscow
+    thread: soviet-union-leadership
+    c: The Politburo decides on the visit to the Baikonur cosmodrome with the socialist states' leaders and defense ministers.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 178 n.107 (the editors: decisions of July 21 and Sept. 19). Made public: 2016.'
+    tags: [polity:ussr, vis:only:ussr]
+  - id: cal.1966-07-21.soviet-union-leadership
+    when: July 21–28
+    date: '1966-07-21'
+    thread: comecon
+    also: [poland, east-germany, soviet-union]
+    c: The Polish, East German and Soviet forces and fleets hold an exercise on Polish territory.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 340 n.61 (the editors).'
+    tags: [polity:ussr, polity:pl, polity:ddr]
+  - id: cal.1966-07-21.soviet-union-leadership-3
+    when: July 21
+    date: '1966-07-21'
+    thread: soviet-union-leadership
+    c: The Politburo takes up privileges for Heroes of the Soviet Union and their families, asking Malinovsky, Savinkin, Yepishev and Garbuzov to rework the draft.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 277 n.125 (the editors). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]] (2016). Names: Malinovsky, Savinkin, Yepishev, Garbuzov.'
+    tags: [polity:ussr, name:malinovsky-rodion-y, name:savinkin, name:yepishev-a-a, name:garbuzov, vis:only:ussr]
   - id: cal.1966-07-22.vietnam
     when: July 22
     date: '1966-07-22'
@@ -10379,6 +10575,15 @@ entries:
     c: Rusk tells Bowles a consensus is building in Washington to change military assistance policy and allow sales of lethal spare parts to India and Pakistan, and invites his comment.
     n: '[FRUS 1964–68, XXV, doc. 360](https://history.state.gov/historicaldocuments/frus1964-68v25/d360) (n.2, telegram 14123 to New Delhi). Made public: FRUS 1964–68, XXV (2000). To check: telegram 14123 to New Delhi, July 24, 1966, Department of State, Central Files, DEF 19–8 US–INDIA (cited by FRUS 1964–68, XXV, doc. 360 n.2). Names: Rusk, Bowles. Check: the place.'
     tags: [name:rusk-dean, name:bowles-chester, polity:in, polity:pk]
+  - id: cal.1966-07-24.japan
+    when: July 24–30
+    date: '1966-07-24'
+    place: moscow
+    thread: japan
+    also: [soviet-union-leadership]
+    c: Gromyko pays an official visit to Japan.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 179 n.109 (the editors). Names: Gromyko.'
+    tags: [polity:ussr, name:gromyko-andrei]
   - id: cal.1966-07-25.vietnam
     when: July 25
     date: '1966-07-25'
@@ -11428,6 +11633,14 @@ entries:
     c: 'Frutkin to Bator: Europeans confined the President''s December 1965 offer to the two examples, joint probes to the Sun or Jupiter; NASA thinks them favorable to a joint program but that its coming from the U.S. is a serious defect to them. NASA has few options and hopes Wilson, visiting Washington, will signal British leadership in Europe, and suggests the President say "casually" that he still has interest in advanced space projects stimulating faster European progress in technology through joint work with the United States.'
     n: '[FRUS 1964–68, XXXIV, doc. 53](https://history.state.gov/historicaldocuments/frus1964-68v34/d53). Editorial note on Frutkin''s memorandum. Made public: FRUS 1964–68, XXXIV (1999). To check: Frutkin to Bator, July 26, 1966, NASA Historical Reference Collection (cited by FRUS 1964–68, XXXIV, doc. 53). Names: Frutkin, Bator, Johnson, Wilson.'
     tags: [name:frutkin-arnold-w, name:bator-francis-m, name:johnson-lyndon-b, name:wilson-harold]
+  - id: cal.1966-07-26.soviet-union
+    when: July 26
+    date: '1966-07-26'
+    place: moscow
+    thread: soviet-union
+    c: The Presidium of the Supreme Soviet issues a decree stiffening responsibility for hooliganism, with measures against drunkenness.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 175 n.58 (the editors). Check: the place.'
+    tags: [polity:ussr]
   - id: cal.1966-07-27.opinion
     when: July 27
     date: '1966-07-27'
@@ -11973,6 +12186,14 @@ entries:
     c: 'Korry''s report on African development: Africa is not ready for the country-by-country approach used in Latin America and South Asia; aid does not fit Africa outside the four or five countries fit for rapid growth, the obstacles too great and U.S. means too few; scattered money, a burden on AID, narrow political uses, Africans misled; donors confused and at odds, regional bodies weak. Give the World Bank a much larger role, rationalizing donors and pressing both sides (a standing group on infrastructure, a rural development center, IDA funds), recipients now being bewildered by donor terms and little able to develop projects; bilaterally, sub-regional health, education and farming programs without country missions, a few large capital projects, a communications drive, support for regional organizations.'
     n: '[FRUS 1964–68, XXIV, doc. 216](https://history.state.gov/historicaldocuments/frus1964-68v24/d216) (the report: proposed policy, strategy and sixteen categories of recommendations); [FRUS 1964–68, XXIV, doc. 217](https://history.state.gov/historicaldocuments/frus1964-68v24/d217) (the substance). Made public: FRUS 1964–68, XXIV (1999). To check: FRUS 1964–68, XXIV, doc. 215 (cited by FRUS 1964–68, XXIV, doc. 216 n.2). See [[cal.1966-05-26.africa]]. Names: Korry.'
     tags: [name:korry-edward-m]
+  - id: cal.1966-07-27.soviet-union
+    when: July 27
+    date: '1966-07-27'
+    place: moscow
+    thread: soviet-union
+    c: The Presidium of the Council of Ministers sends the draft resolution on the five-day week back for rework.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 176 n.72 (the editors). Made public: 2016. Check: the place.'
+    tags: [polity:ussr, vis:only:ussr]
   - id: cal.1966-07-28.india-and-china-cultural-revolution
     when: July 28
     date: '1966-07-28'
@@ -12045,10 +12266,10 @@ entries:
     place: chicago
     thread: open-housing
     also: [civil-disorders]
-    c: 'Chicago, the agenda committee, on the Sun-Timess report that most of Daleys new police-community relations committee think police brutality beyond them. Jesse Jackson: what can it be expected to do; McDermott: "recommend a civilian police review board"; Bevel: not worth fighting for.'
+    c: 'Chicago, the agenda committee, on the Sun-Times''s report that most of Daley''s new police-community relations committee think police brutality beyond them. Jesse Jackson: what can it be expected to do; McDermott: "recommend a civilian police review board"; Bevel: not worth fighting for.'
     n: '[[w.anderson-confronting-the-color-line]], 221. Names: Daley.'
     src:
-      c: 6b4d6ca2
+      c: 37b0a788
       rows:
         - 'w.anderson-confronting-the-color-line 221: all'
         - 'via x.1966-07-28.agenda-committee-minutes: all'
@@ -12528,6 +12749,15 @@ entries:
     c: 'Colby, from Udorn: the Meo offensive of the North Vietnamese since November 1965 was met from April with USAF jets alongside Vang Pao and the Meo; "the marriage of excellent intelligence furnished by CAS and the superb performance by the 7th AF" let outnumbered units contain it and counterattack, regaining 90% of the area lost.'
     n: '[FRUS 1964–68, XXVIII, doc. 246](https://history.state.gov/historicaldocuments/frus1964-68v28/d246) (n.2, on the attached telegram). Made public: FRUS 1964–68, XXVIII (1998). To check: Colby from Udorn, July 28, 1966, Harriman Papers (cited by FRUS 1964–68, XXVIII, doc. 246 n.2). See [[cal.1966-08-16.laos]]. Names: Colby, Vang Pao.'
     tags: [name:colby-william-e, name:vang-pao]
+  - id: cal.1966-07-28.iraq
+    when: July 28–29
+    date: '1966-07-28'
+    place: moscow
+    thread: iraq
+    also: [soviet-union-leadership]
+    c: Bazzaz, Prime Minister of Iraq, pays an official visit to Moscow.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 178 n.103 (the editors; the Politburo decided July 19). Names: Bazzaz. Check: the office.'
+    tags: [polity:ussr, name:bazzaz-abdul-rahman-al]
   - id: cal.1966-07-29.europe-and-the-alliance
     when: July 29
     date: '1966-07-29'
@@ -14768,3 +14998,36 @@ entries:
     c: Candaba. The Huks murder Mayor Anastasio Gallardo, chairman of the Pampanga mayors' anti-Huk league, on his way to meet Marcos; the league falls dormant for fear of reprisal.
     n: '[FRUS 1964–68, XXVI, doc. 348](https://history.state.gov/historicaldocuments/frus1964-68v26/d348). Made public: FRUS 1964–68, XXVI (2000). Names: Gallardo, Marcos. Check: the day.'
     tags: [name:anastasio-gallardo, name:marcos-ferdinand-e]
+  - id: cal.1966-07.soviet-union-leadership
+    when: July
+    date: 1966-07
+    place: moscow
+    thread: soviet-union-leadership
+    c: The Secretariat decides to build administrative buildings and a club for the Central Committee apparatus in Ipatyevsky Lane and Vladimirov Passage.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 172 n.23 (the editors). Made public: 2016. Check: the place.'
+    tags: [polity:ussr, vis:only:ussr]
+  - id: cal.1966-07.soviet-union-leadership-2
+    when: July
+    date: 1966-07
+    thread: soviet-union-leadership
+    also: [soviet-union-agriculture]
+    c: 'Brezhnev''s grain procurement figures, in million poods: Krasnodar 166, with 200–210 possible; Stavropol 123, with 135–140; Rostov 161, with 175–180; yields of 29.1, 17 and 17 centners; Nikolayev 11 and 15.'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 142 (№ 34; the editors: the initials L. N. are L. N. Yefremov''s). Made public: 2016. Names: Brezhnev, Yefremov. Check: the month. Check: what the Nikolayev figures measure.'
+    tags: [polity:ussr, name:brezhnev-leonid, name:l-n-yefremov, vis:only:ussr, ok:fields-place]
+  - id: cal.1966-07.ethiopia-2
+    when: July
+    date: 1966-07
+    place: moscow
+    thread: ethiopia
+    also: [soviet-union]
+    c: Moscow tells Haile Selassie it is ready for the visit, its date to be set later.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 178 n.106 (the editors; the visit came in February 1967). Made public: 2016. See [[cal.1966-05.ethiopia]]. Names: Haile Selassie.'
+    tags: [polity:ussr, name:haile-selassie-i, vis:only:ussr]
+  - id: cal.1966-07.soviet-union-leadership-3
+    when: July
+    date: 1966-07
+    thread: soviet-union-leadership
+    also: [india]
+    c: Indira Gandhi, on her visit to the Soviet Union, invites Kosygin to India; he accepts, no dates fixed.
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 282 n.178 (the editors). Names: Gandhi, Kosygin.'
+    tags: [polity:ussr, name:gandhi-indira, name:kosygin-aleksei]

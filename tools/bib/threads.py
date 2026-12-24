@@ -252,13 +252,70 @@ def _end(kind, d):
     return nxt - datetime.timedelta(days=1)
 
 
-def plan_parts(slug, sizes, target, start=None, page=None):
+def _code(kind, d):
+    """A part's unit in its page's name: a part that starts within its year or quarter is named by the unit it starts."""
+    if kind == "y" and (d.month, d.day) != (1, 1):
+        kind = "q"
+    if kind == "q" and d != unit_start("q", d):
+        kind = "m"
+    return unit_code(kind, d)
+
+
+_LAB = re.compile(r"^(?:(\S+?)(?: (\d{4}))?–)?(\S+) (\d{4})$")
+
+
+def label_span(text):
+    """The first and last days a part's label names, as label() writes them; None for another's words."""
+    m = re.match(r"^(\d{4})(?:–(\d{4}))?$", text)
+    if m:
+        return datetime.date(int(m.group(1)), 1, 1), datetime.date(int(m.group(2) or m.group(1)), 12, 31)
+    m = _LAB.match(text)
+    if not m or m.group(3) not in MON or (m.group(1) or m.group(3)) not in MON:
+        return None
+    lo = datetime.date(int(m.group(2) or m.group(4)), MON.index(m.group(1) or m.group(3)) + 1, 1)
+    return lo, _end("m", datetime.date(int(m.group(4)), MON.index(m.group(3)) + 1, 1))
+
+
+def tidy(ps):
+    """The parts with labels true to their own first days and the next part's (STYLE 6): a label begins where its part
+    begins and never runs into the next; of two parts from one day the first holds nothing and goes, the plainer
+    address of the two kept. A page's address is otherwise never changed."""
+    out = []
+    for p in ps:
+        p = dict(p)
+        if out and out[-1]["from"] == p["from"]:
+            a, b = out[-1]["page"], p["page"]
+            p["page"] = min((b, a), key=lambda n: len(n) - len(n.rstrip("x")))
+            out[-1] = p
+        else:
+            out.append(p)
+    for i, p in enumerate(out):
+        got = label_span(str(p["label"]))
+        if not got:
+            continue
+        frm = datetime.date.fromisoformat(str(p["from"]))
+        lo, hi = got
+        if i or lo < frm:
+            lo = unit_start("m", frm)
+        if i + 1 < len(out):
+            hi = min(hi, datetime.date.fromisoformat(str(out[i + 1]["from"])) - datetime.timedelta(days=1))
+        if hi >= lo and (lo, hi) != got:
+            p["label"] = label(lo, hi)
+    return out
+
+
+def plan_parts(slug, sizes, target, start=None, page=None, stop=None):
     """[{page, from, label}]: the thread's entries [(date, bytes)] in parts within target (STYLE 6): a year a unit, a
     year over in quarters, a quarter over in months; units in a row packed while they fit. start: the first part's
-    `from` (a part planned again keeps its own). page: the page the parts are of, where not the thread's (a place's:
+    `from` (a part planned again keeps its own); stop: the next part's `from`: an entry of a loose date, set within the
+    part by its place, is counted within it. page: the page the parts are of, where not the thread's (a place's:
     placepages.py, STYLE 4)."""
+    first = datetime.date.fromisoformat(start) if start else None
+    last = datetime.date.fromisoformat(stop) - datetime.timedelta(days=1) if stop else None
     by = {}
     for d, n in sizes:
+        d = max(d, first) if first else d
+        d = min(d, last) if last else d
         by.setdefault(unit_start("y", d), []).append((d, n))
     units = []                                       # [(kind, first day, bytes)]
 
@@ -266,7 +323,8 @@ def plan_parts(slug, sizes, target, start=None, page=None):
         tot = sum(n for _, n in ds)
         nxt = {"y": "q", "q": "m"}.get(kind)
         if tot <= target or nxt is None:
-            units.append((kind, unit_start(kind, ds[0][0]), tot))
+            lo = unit_start(kind, ds[0][0])
+            units.append((kind, max(lo, first) if first else lo, tot))
             return
         sub = {}
         for d, n in ds:
@@ -285,8 +343,8 @@ def plan_parts(slug, sizes, target, start=None, page=None):
     out = []
     for i, p in enumerate(packs):
         frm = (start or p["lo"].isoformat()) if i == 0 else p["lo"].isoformat()
-        out.append({"page": f"{page or page_of(slug)}-{unit_code(p['kind'], p['lo'])}", "from": str(frm),
-                    "label": label(p["lo"], p["hi"])})
+        out.append({"page": f"{page or page_of(slug)}-{_code(p['kind'], p['lo'])}", "from": str(frm),
+                    "label": label(p["lo"], min(p["hi"], last) if last else p["hi"])})
     return out
 
 

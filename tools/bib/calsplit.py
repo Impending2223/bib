@@ -5,7 +5,7 @@ index, cal.html (the owner's memo, Nov. 4, 2026: notes/extensions/memos/volume.m
 
     lists/cal/list.yaml, `split:`   a part a page: its `page`, the date it begins (`from`; the first, the calendar's
                                     first day), and its abbr ("Cal. 1961"), `called` (the words other parts' ledes name it
-                                    by: "the calendar of 1961"), title, span, page_title, h1, lede and logic
+                                    by: "the calendar of 1961"), title, span, page_title, h1, lede and logic; `bar`, a third's (17)
     the list's own page_title, h1, lede, index_logic   the index's; its `logic` shows on the index and on every part's
                                     page, before the part's own
     `legacy_parts`                  the three parts of Oct. 17, 2026 (cal, cal63, cal66): their pages forward old links
@@ -127,7 +127,22 @@ STYLE:
 16. A date in a thread's run the same as the one before it ("July 31, July 31") is left out, for now (the owner, Nov.
     5, 2026): the run shows each label once, linked to its first entry ("Aug. 27, Aug. 27–28" keeps both). The
     same-day entries may come back with labels of their own (a time, a place) after the time-label pass.
+17. A month over the budget is a page a third (the owner, Dec. 23, 2026: "Yes, queue the split by thirds"): cal1960-01-early,
+    -mid, -late, from the days loose.py's thirds begin (its STYLE 3: the 1st, 11th, 21st; February's its own). A third
+    still over is two equal spans of days (loose.halves), cal1960-01-mid-1 and -2. The month stays one section and one
+    file; `pieces` cuts it at the parts' first days, each piece a section of its own to the pages: the first keeps the
+    month's id (196001), a later one adds its first day (196001-11). An entry goes with the day it is shown on
+    (loose.place_iso), so each third opens with its intercalary days ("Mid-January" before Jan. 11), and the month's
+    undated block, its indicators and the year's heading are on the first. A page lists the entries of its days only; a
+    "Continuing" line still points back to an entry of an earlier third.
+    The names (loose.third_names, written into list.yaml by pages.py): the heading "1960, Mid-January 一月中旬", the
+    Chinese in lang="zh" and never broken across lines (zh_marked); the top bar "Jan. 中, 1960" (`bar:`; the first day's
+    number after it as the page scrolls), the year last, so that a narrow screen clips it, and a link to the year.
+    An anchor that names a day goes by the day (by_rule, years: a month's first part under its month, "1960-01", a later
+    one under its first day, "1960-01-11"); one that names the month alone goes to the first third.
 """
+import bisect
+import copy
 import datetime
 import re
 
@@ -187,8 +202,55 @@ def half_of_date(lst, d):
     return n
 
 
+_PIECES = {}
+
+
+def pieces(lst):
+    """The list's top sections, a month cut between pages as its pieces, each a section of its days (STYLE 17):
+    `from`, `to`, the entries it shows, `cut_of` the month's section, `bar` its part's name in the top bar."""
+    split = (lst.data or {}).get("split")
+    if not split or len(split) < 2:
+        return lst.sections
+    size = [len(s.entries) for s in lst.sections]
+    got = _PIECES.get(id(lst))
+    if got and got[0] is lst.sections and got[1] is split and got[2] == size:
+        return got[3]
+    starts = [str(p["from"]) for p in split[1:]]
+    out = []
+    for s in lst.sections:
+        lo, hi = str(s.extra.get("from") or ""), str(s.extra.get("to") or "")
+        at = [d for d in starts if lo and lo < d <= hi]
+        out += _cut(lst, s, [lo] + at, hi) if at else [s]
+    _PIECES[id(lst)] = (lst.sections, split, size, out)
+    return out
+
+
+def _cut(lst, sec, firsts, last):
+    """A section's pieces, from each of `firsts` to the day before the next, the last to `last`."""
+    bags = [[] for _ in firsts]
+    for e in loose.shown(lst, sec):
+        d = loose.place_iso(e)
+        d += {4: "-01-01", 7: "-01"}.get(len(d), "")
+        bags[max(0, bisect.bisect_right(firsts, d) - 1)].append(e)
+    out = []
+    for k, a in enumerate(firsts):
+        p = copy.copy(sec)
+        b = (datetime.date.fromisoformat(firsts[k + 1]) - datetime.timedelta(days=1)).isoformat() if k + 1 < len(firsts) else last
+        part = parts(lst)[half_of_date(lst, a) - 1]
+        p.cut_of, p.entries, p.bar = sec, bags[k], part.get("bar")
+        p.extra = dict(sec.extra, **{"from": a, "to": b})
+        if k:
+            p.id = f"{sec.id}-{a[8:]}"
+            p.title = str(part.get("page_title") or sec.title).removeprefix("Calendar, ")
+            p.short, p.logic, p.children = None, [], []
+            p.extra.pop("old_id", None)
+        out.append(p)
+    return out
+
+
 def half_of_section(lst, sec):
-    """The part a top section falls in by its first day; None for the threads section, which is in every part."""
+    """The part a top section falls in by its first day (a month in thirds, the first's; a piece of it, its own); None
+    for the threads section, which is in every part."""
     if sec.id == lst.data.get("threads_section", "th"):
         return None
     top = sec
@@ -202,13 +264,17 @@ def half_of_section(lst, sec):
 
 def sections(lst, half):
     """The list's top sections in the part, the threads section first."""
-    return [s for s in lst.sections if half_of_section(lst, s) in (None, half)]
+    return [s for s in pieces(lst) if half_of_section(lst, s) in (None, half)]
 
 
 def half_of_entry(lst, sec, e):
+    """The part that shows an entry filed in sec: the section's; in a month cut between parts, its day's."""
     h = half_of_section(lst, sec)
     if h is None:
         return CUR["half"] or 1
+    ps = parts(lst)
+    if h < len(ps) and str(ps[h]["from"]) <= str(sec.extra.get("to") or ""):
+        return max(h, half_of_date(lst, loose.place_iso(e)))
     return h
 
 
@@ -247,7 +313,7 @@ def part_range(lst, half):
     key = (id(lst), half)
     if key not in _RANGE:
         a = datetime.date.fromisoformat(str(ps[half - 1]["from"])) if half > 1 else lo
-        tos = [str(s.extra["to"]) for s in lst.sections if s.extra.get("to") and half_of_section(lst, s) == half]
+        tos = [str(s.extra["to"]) for s in pieces(lst) if s.extra.get("to") and half_of_section(lst, s) == half]
         if tos:
             b = datetime.date.fromisoformat(max(tos))
         elif half < len(ps):
@@ -307,8 +373,7 @@ def anchors(lst):
     if key in _ANCHORS:
         return _ANCHORS[key]
     bags = [set() for _ in parts(lst)]
-    guests, away = loose.hosts(lst)
-    for sec in lst.sections:
+    for sec in pieces(lst):
         h = half_of_section(lst, sec)
         if h is None:
             continue
@@ -323,13 +388,7 @@ def anchors(lst):
                 bag.update(ix_anchors(lst, s))    # its intercalary days (ix-1962-05-month, ix-1961-04-15-before)
             if s.extra.get("old_id"):
                 bag.add(str(s.extra["old_id"]))
-            for e in s.entries:
-                if e["id"] in away:          # shown in another part (loose.py, STYLE 5): its anchors there
-                    continue
-                bag.add(e["id"])
-                for a in e.get("aliases", []):
-                    bag.add(a)
-            for e in guests.get(s.id, []):
+            for e in loose.shown(lst, s):    # one shown in another part (loose.py, STYLE 5): its anchors there
                 bag.add(e["id"])
                 for a in e.get("aliases", []):
                     bag.add(a)
@@ -404,18 +463,29 @@ def old_pages(lst):
 # ---------------------------------------------------------------- old links, forwarded (STYLE 14)
 
 ID = re.compile(r'\sid="([^"]+)"')
-YEAR = re.compile(r"^(?:cal\.|d|ix-)?(\d{4})-?(\d\d)")     # an entry, a day, a month, an intercalary day
+# an entry, a day, a week, an intercalary day, a month or a piece of one (196001-11): its month, and its day if it has one
+YEAR = re.compile(r"^(?:cal\.|d|ix-|wk)?(\d{4})-?(\d\d)(?:-(\d\d)(?!\d))?")
 YH = re.compile(r"^y(\d{4})$")                                # a year's heading (daybook.py, STYLE 17)
 
 
 def years(lst):
     """{'YYYY-MM': page}: the part each month is on (a year is two parts since Nov. 12, 2026; 1972 and 1976: the
-    primaries')."""
+    primaries'); of a month in thirds the first, and each later one by its first day, {'YYYY-MM-DD': page} (STYLE 17;
+    page_on reads it)."""
     out = {}
-    for x in lst.sections:
+    for x in pieces(lst):
         if x.extra.get("from"):
-            out.setdefault(str(x.extra["from"])[:7], page_key(lst, half_of_section(lst, x)))
+            d = str(x.extra["from"])
+            later = getattr(x, "cut_of", None) is not None and x.id != x.cut_of.id
+            out.setdefault(d if later else d[:7], page_key(lst, half_of_section(lst, x)))
     return out
+
+
+def page_on(ys, d):
+    """The page of a month ('1960-01') or a day ('1960-01-15') by years(lst): the last of the month's that begins on or
+    before it, or None. The scripts' rule too (forward_script; permalink.SCRIPT)."""
+    ks = [k for k in ys if k[:7] == d[:7] and k <= d]
+    return ys[max(ks)] if ks else None
 
 
 def naming(lst):
@@ -426,16 +496,16 @@ def naming(lst):
 def by_rule(lst, a, known=None):
     """The page an anchor names by its form: a part's page in it (cal1961.thread.cuba, th-cal1961, ind-cal1961-cpi), else
     its year (cal.1961-04-15.cuba, d1961-04-15, 196104, 196601b, ix-1962-05-month; y1962, the year's first month's
-    page); None where the form says nothing. known: naming(lst), where the caller asks of many."""
+    page), its day where it has one and the month is in thirds; None where the form says nothing. known: naming(lst), where the caller asks of many."""
     pages, ys = known or naming(lst)
     t = re.split(r"([.-])", a)
-    for i in range(0, len(t), 2):        # a page's name whole, a month's with its hyphen (cal1964-01.thread.cuba)
-        for k in (3, 1):
+    for i in range(0, len(t), 2):        # a page's name whole, with its hyphens (cal1964-01.thread.cuba, th-cal1960-01-mid)
+        for k in (7, 5, 3, 1):
             if i + k <= len(t) and "".join(t[i:i + k]) in pages:
                 return "".join(t[i:i + k])
     m = YEAR.match(a)
     if m:
-        return ys.get(f"{m.group(1)}-{m.group(2)}")
+        return page_on(ys, "-".join(x for x in m.groups() if x))
     m = YH.match(a)
     return ys[min(k for k in ys if k[:4] == m.group(1))] if m and any(k[:4] == m.group(1) for k in ys) else None
 
@@ -516,8 +586,9 @@ def forward_script(lst, fwd, me):
   var D={data};
   function to(x){{
     var f=D.f[x]; if(f) return f.indexOf('#')<0 ? f+'.html#'+x : f.replace('#','.html#');
-    var t=x.split(/([.-])/); for(var i=0;i<t.length;i+=2) for(var k=3;k>0;k-=2){{ var w=t.slice(i,i+k).join(''); if(i+k<=t.length&&D.p.indexOf(w)>=0) return w+'.html#'+x; }}
-    var m=/^(?:cal\\.|d|ix-)?(\\d{{4}})-?(\\d\\d)/.exec(x), k=m?m[1]+'-'+m[2]:null; if(k&&D.y[k]) return D.y[k]+'.html#'+x;
+    var t=x.split(/([.-])/); for(var i=0;i<t.length;i+=2) for(var k=7;k>0;k-=2){{ var w=t.slice(i,i+k).join(''); if(i+k<=t.length&&D.p.indexOf(w)>=0) return w+'.html#'+x; }}
+    var m=/^(?:cal\\.|d|ix-|wk)?(\\d{{4}})-?(\\d\\d)(?:-(\\d\\d)(?!\\d))?/.exec(x);
+    if(m){{ var w=m[1]+'-'+m[2], d=m[3]?w+'-'+m[3]:w, ds=Object.keys(D.y).filter(function(q){{return q.slice(0,7)===w&&q<=d;}}).sort(); if(ds.length) return D.y[ds[ds.length-1]]+'.html#'+x; }}
     var y=/^y(\\d{{4}})$/.exec(x); if(y){{ var ks=Object.keys(D.y).filter(function(q){{return q.slice(0,4)===y[1];}}).sort(); if(ks.length) return D.y[ks[0]]+'.html#'+x; }}
     return null;
   }}
@@ -542,7 +613,7 @@ def stub(lst, fwd, old):
 <style>:root{{--ink:#1a1a1a;--bg:#f6f4ef}}@media (prefers-color-scheme:dark){{:root{{--ink:#e8e6e1;--bg:#16181c}}}}
 body{{margin:0;padding:3rem 1rem;background:var(--bg);color:var(--ink);font:18px/1.55 Georgia,serif}}
 p{{max-width:36rem;margin:0 auto}}a{{color:inherit}}</style></head>
-<body><p>The calendar is now in parts: a page a year, a half, a quarter or a month as its size directs. This address
+<body><p>The calendar is now in parts: a page a year, a half, a quarter, a month or a third of a month as its size directs. This address
 forwards to the page that holds the place it named; without one, to <a href="{lst.key}.html">the calendar's
 index</a>.</p>
 <noscript><p>Without scripts: <a href="{lst.key}.html">the calendar's index</a>, which lists every page.</p></noscript>
@@ -586,7 +657,7 @@ def thread_dates_html(lst, slug, members, esc):
 
 def days(lst, half):
     """A part's first and last days as its dated sections give them (dates): the seams' days."""
-    secs = [x for x in lst.sections if x.extra.get("from") and half_of_section(lst, x) == half]
+    secs = [x for x in pieces(lst) if x.extra.get("from") and half_of_section(lst, x) == half]
     return (datetime.date.fromisoformat(min(str(x.extra["from"]) for x in secs)),
             datetime.date.fromisoformat(max(str(x.extra["to"]) for x in secs)))
 
@@ -616,6 +687,10 @@ def first_anchor(lst, a):
     month's heading (daybook.py, STYLE 17), else the day."""
     from . import daybook, loose
     sec = next((s for s in lst.walk() if str(s.extra.get("from") or "") == a.isoformat()), None)
+    if sec is None:                             # a later third: its heading, over its intercalary days (STYLE 17)
+        p = next((s for s in pieces(lst) if str(s.extra.get("from") or "") == a.isoformat()), None)
+        if p is not None:
+            return f"{lst.key}--{p.id}" if CUR["mode"] == "series" else p.id
     if sec is not None and daybook.year_opened(lst, sec) is not None:
         return f"{lst.key}--y{a.year}" if CUR["mode"] == "series" else f"y{a.year}"
     if a.day == 1 and any(len(loose.date_of(e)) == 4 and loose.parse_at(e.get("at")) == ("month", a)
@@ -643,6 +718,23 @@ def other_link(lst, html):
         u = f"#{ix}--top" if CUR["mode"] == "series" else f"{ix}.html"
         html = re.sub(r"the calendar(['’]s) index", lambda m: f'<a href="{u}">{m.group(0)}</a>', html, count=1)
     return html
+
+
+HAN = re.compile(r"[\u3400-\u9fff]+")
+
+
+def zh_marked(t):
+    """HTML text with each run of Chinese characters marked, and kept whole on its line (STYLE 17)."""
+    return HAN.sub(lambda m: f'<span class="zh1" lang="zh">{m.group(0)}</span>', t)
+
+
+def top_bar(lst, half, page):
+    """The top bar of a page of a third, "Jan. 中, 1960", before the page is scrolled (`bar:`; templates/list.html)."""
+    bar = parts(lst)[half - 1].get("bar") if half and cfg(lst) else None
+    if not bar:
+        return page
+    return re.sub(r'<div id="crumb"><b>.*?</b></div>',
+                  lambda m: f'<div id="crumb" data-top="{bar}"><b>{zh_marked(bar)}</b></div>', page, count=1)
 
 
 MON = ["Jan.", "Feb.", "Mar.", "Apr.", "May", "June", "July", "Aug.", "Sept.", "Oct.", "Nov.", "Dec."]
@@ -676,6 +768,7 @@ def nav_data(page, lst):
 
 STYLE = """<style>
 /* the thread index's years and the links across the calendar's halves (tools/bib/calsplit.py) */
+.zh1{white-space:nowrap}
 a.tx{color:var(--muted);text-decoration-color:var(--rule)}
 a.tx.ty{text-decoration:none}
 a.tx.ty:hover{text-decoration:underline;text-decoration-color:var(--rule)}

@@ -1,0 +1,18 @@
+patch: 2026-12-23-cq-1960-02-19-merger
+ops:
+- add-words:
+    id: cal.1960-02-05.states-and-cities
+    after: end
+    words: CQ's bill list enters H.R. 10233 under Rabaut's name.
+    item: '[[w.cq-weekly-report]], Feb. 19, 1960, 280'
+- names:
+    id: cal.1960-02-05.states-and-cities
+    add: [Rabaut]
+    tags: [name:rabaut-louis-c]
+- check:
+    id: cal.1960-02-05.states-and-cities
+    text: 'Check: CQ''s bill list (Feb. 19, 1960, 280) dates the entry Feb. 8; CQ (Feb. 12, 1960, 244) has the report on Feb. 5.'
+- cite:
+    id: cal.1960-02-05.congress-3
+    item: '[[w.cq-weekly-report]], Feb. 19, 1960, 280'
+    on: date

@@ -1,0 +1,68 @@
+# ---- 462, Nov. 28, New Delhi, 10:00-11:10
+IST=dict(time_zone='Asia/Kolkata',place='new-delhi')
+S='See [[@462a]].'
+e('462a','1962-11-28','india',
+ 'New Delhi, 10 to 11:10 a.m. Schröder, with Ambassador Duckwitz, sees Nehru, with M. J. Desai and Ambassador Menon. Schröder gives Germany\'s sympathy and asks about the Chinese attack; they go on to India\'s war effort and economy, Pakistan and Kashmir, Britain\'s entry into the Common Market and German unity.',
+ note(AK+'462, 1983–90',extra='Kusterer took the record. Schröder accompanied Lübke and was in New Delhi Nov. 26–30. See [[@lubke-in]].',names='Schröder, Duckwitz, Nehru, Desai, Menon, Kusterer'),
+ tg('schroder-gerhard','duckwitz-georg-ferdinand','nehru-jawaharlal','desai-manilal-jagdish','parakat-achutha-menon','kusterer-hermann',polity=('de','in')),also=['west-germany'],time_range=['1962-11-28T04:30Z','1962-11-28T05:40Z'],**IST)
+e('462b','1962-11-28','china-india-war',
+ 'Nehru to Schröder on China: he knows no clear answer why it invaded unprovoked and then spoke of withdrawing. He supposes it meant to frighten and humiliate India and show Asia and Africa it was the master, to show Moscow its Cuba policy wrong, and perhaps to divert its people from troubles at home. Instead it has united India, whose enmity is now deep.',
+ note(AK+'462, 1984',extra=S,names='Nehru, Schröder'),
+ tg('nehru-jawaharlal','schroder-gerhard',polity=('in','de')),also=['india','china-moscow'],part='462a',**IST)
+e('462c','1962-11-28','china-india-war',
+ 'Nehru: there is a sort of ceasefire, but India does not trust the Chinese and will accept no settlement that concedes them any Indian land; it must be ready for a long fight, four or five years at least, and will never submit but drive them out, without taking Peking. Schröder approves stopping the aggressor and throwing him back, and holds that the attack may speed India\'s economy.',
+ note(AK+'462, 1984–85',extra=S,names='Nehru, Schröder'),
+ tg('nehru-jawaharlal','schroder-gerhard',polity=('in','de')),also=['india'],part='462a',**IST)
+e('462d','1962-11-28','india-and-china-kashmir',
+ 'Schröder asks whether Kashmir hinders India\'s strength. Nehru: the war may speed industry, though lopsidedly. Kashmir is an autonomous state with its own parliament and India cannot accept religion as the basis of a nation, having 50 million Muslims; it will not divide the valley but would accept the ceasefire line with small changes. It has invited Ayub Khan, who declined, offered a no-war pact and moved most troops out of Kashmir; it is still ready to talk but will not yield to blackmail.',
+ note(AK+'462, 1985–87',extra='Nehru: Pakistan now praises China and negotiates with it, a blackmail of India, America and Britain; the Soviets accepted India\'s view on Kashmir, China never. Schröder found it strange that an anticommunist country should seem to make a pact with its former enemy. '+S,names='Nehru, Schröder, Ayub Khan'),
+ tg('nehru-jawaharlal','schroder-gerhard','ayub-khan-mohammad',polity=('in','de','pk')),also=['india','pakistan'],part='462a',**IST)
+e('462e','1962-11-28','pakistan',
+ 'Nehru calls Pakistan\'s conduct pure opportunism, its membership of CENTO and SEATO meant only to make it strong against India; India has principles and believes in parliamentary democracy. The main question between the two is the fate of 40 to 50 million Muslims.',
+ note(AK+'462, 1987–88',extra=S,names='Nehru'),
+ tg('nehru-jawaharlal',polity=('in','pk')),also=['india'],part='462a',**IST)
+e('462f','1962-11-28','european-community',
+ 'Schröder tells Nehru that Bonn wants Britain in the Common Market, for a stronger Europe, and a liberal trade, not an exclusive club. Nehru calls the development inevitable and does not oppose it, but India must export and watches the effects; some questions are settled.',
+ note(AK+'462, 1988–89',extra='Both favor freer trade; Schröder had told German radio that morning that whatever is good for India\'s economy is good for German-Indian economic relations. '+S,names='Schröder, Nehru'),
+ tg('schroder-gerhard','nehru-jawaharlal',polity=('de','in','uk')),also=['india','trade','britain'],part='462a',**IST)
+e('462g','1962-11-28','west-germany',
+ 'Schröder sets out the German question: the Communists have remade their part of Germany against its people\'s will, the Wall the harshest sign; four-power responsibility stands. Nehru: no solution without the two Germanys coming closer; war must be ruled out; the East is a burden even for the Soviets, but they and others fear a reunified Germany, which disarmament might ease. Schröder: war is out of the question; one must wait patiently.',
+ note(AK+'462, 1989–90',extra=S,names='Schröder, Nehru'),
+ tg('schroder-gerhard','nehru-jawaharlal',polity=('de','in','ddr')),also=['india','berlin-and-vienna','east-germany'],part='462a',**IST)
+e('462h','1962-10-12','pakistan',
+ 'Pakistan and China open formal talks on marking their border, between China and Azad Kashmir.',
+ note(AK+'462, 1986 n.9',mp='',extra='Trützschler, ambassador in Karachi, reported on Oct. 16 that Pakistan seemed to seek a political lever more than an agreement (report 1555). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Check: the place.'),
+ ['polity:pk','polity:prc','name:heinz-trutzschler-von-falkenstein','ok:fields-place'],also=['india-and-china-kashmir'])
+e('462i','1962-11-21','pakistan',
+ 'Pakistan\'s Foreign Minister Ali Bogra tells parliament that Pakistan joined CENTO and SEATO to get arms against India, that American and British supplies to India have turned the balance, and that it will not hesitate to leave pacts if the national interest requires.',
+ note(AK+'462, 1987 n.12 (Trützschler, report 302, Nov. 28)',names='Ali Bogra',check='Check: the place.'),
+ tg('mohammed-ali-bogra',polity=('pk',)),also=['india'])
+e('462j','1962-11-15','european-community',
+ 'Brussels. Ministers of the Six and Britain meet on British entry, to Nov. 17. The Community offers trade agreements to the African Commonwealth states, all but Sierra Leone having refused association; agrees that Britain apply the common tariff to them gradually; and to negotiate trade agreements with India and Pakistan within three months of accession. The Six refuse to suspend the gradual tariff for India and Pakistan; a zero rate for nine products is not agreed.',
+ note(AK+'462, 1988 n.14',extra='To check: the record by Stempel and Randermann of Nov. 20 (cited there); DDF 1962, II, 433–38.'),
+ ['polity:uk','polity:in','polity:pk','polity:fr','polity:de'],also=['britain','trade','africa'],when='Nov. 15–17',place='brussels')
+# ---- 464
+e('464a','1962-11-28','berlin-and-vienna',
+ 'Bonn. Ritter\'s memorandum on a U.N. part in a Berlin settlement: the West should not take Berlin to the U.N. save to head off war or another\'s move. Acceptable: registering agreements, reviving the 1951 commission on all-German elections, U.N. agencies meeting or sitting in West Berlin. Not acceptable: U.N. contingents in place of Western troops, the U.N. flag, a U.N. representative, observers at the Wall, annual reports, moving headquarters there, a U.N. territory or a U.N.-run vote in West Berlin.',
+ note(AK+'464, 1993–96',extra='It carries out Carstens\'s request of Nov. 22 to sort possibilities into what could be done in any case, never, and a grey zone. See [[@453a]].',names='Ritter, Carstens'),
+ tg('joachim-friedrich-ritter','carstens-karl',polity=('de',)),also=['west-germany','united-nations'],place='bonn')
+e('464b','1962-11-28','berlin-and-vienna',
+ 'Ritter leaves open a U.N. guarantee of the four-power agreements, a U.N. inspection for the absence of nuclear weapons (which might steer the debate to disarmament), a yearly four-power report on all Berlin, a U.N.-supervised vote in all Berlin, and a U.N. trusteeship until reunification under Article 77 (1c) of the Charter, a course the paper backs, pending legal study.',
+ note(AK+'464, 1995–96',extra='See [[@464a]].',names='Ritter'),
+ tg('joachim-friedrich-ritter',polity=('de',)),also=['west-germany','united-nations'],place='bonn',part='464a')
+e('464c','1962-11-22','berlin-and-vienna',
+ 'Carstens, at a meeting of the Foreign Office directors, asks for a study of what the U.N. could do for Berlin: what may be done in any case, what never, and what lies in between.',
+ note(AK+'464, 1993 n.2',names='Carstens',check='Check: the place.'),
+ tg('carstens-karl',polity=('de',)),also=['west-germany','united-nations'],place='bonn')
+e('464d','1962-12-01','berlin-and-vienna',
+ 'Carstens agrees with most of Ritter\'s points, striking the words that call the troops under the U.N. flag inconceivable without a transfer of command and writing that this is not acceptable if it means handing command to the U.N.; whether to accept a representative depends on what is offered in return. A yearly report on all Berlin would be positive. He sends the paper to Schröder.',
+ note(AK+'464, 1994–96 nn.3, 11–12, 15, 21–22',names='Carstens, Ritter, Schröder',check='Check: the place.'),
+ tg('carstens-karl','joachim-friedrich-ritter','schroder-gerhard',polity=('de',)),also=['west-germany','united-nations'],place='bonn',follows=['464a'])
+e('464e','1962-10-01','berlin-and-vienna',
+ 'Brandt to Braun, West Germany\'s U.N. observer: what should come before the U.N. is Berlin\'s human side, not its politics; he weighs a U.N. commission to look into the hardships caused by the Wall.',
+ note(AK+'464, 1995 n.13 (reported Oct. 1)',names='Brandt, Braun',check='Check: the day of the talk, and the place.'),
+ tg('brandt-willy','sigismund-von-braun',polity=('de',))+['ok:fields-place'],also=['west-germany','united-nations'],when='By Oct. 1')
+e('464f','1961-10-04','berlin-and-vienna',
+ 'Puttkamer\'s memorandum for the Foreign Office: while Western troops can protect West Berlin, any U.N. solution replacing occupation status would worsen the West\'s position; if Berlin must be internationalized, it should be with a U.N. seat; weak U.N. forms bring no real strengthening, though observers are possible; trusteeship would likely be the most effective, but it too would cut Berlin off from Germany in law.',
+ note(AK+'464, 1996 n.24',names='Puttkamer',check='Check: the place.'),
+ tg('ellinor-von-puttkamer',polity=('de',)),also=['west-germany','united-nations'],place='bonn')
