@@ -225,9 +225,10 @@ def find_duplicates(series, lst, e):
     eid = e.get("id")
     dated = lst.kind == "calendar" and "date" in e
     day = e.get("date")
-    for s, x in lst.entries():
-        if dated and "date" in x and x["date"] != day:
-            continue                     # another day's entry: never a duplicate (tested first: most of the list)
+    pool = (x for _, x in lst.entries())
+    if dated:                            # another day's entry is never a duplicate: most of the list, left out first
+        pool = [x for _, x in lst.entries() if x.get("date", day) == day]
+    for x in pool:
         if x["id"] == eid:
             continue
         if (x["id"], e.get("id")) in _PARTS or (e.get("id"), x["id"]) in _PARTS \

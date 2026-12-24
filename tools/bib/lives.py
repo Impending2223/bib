@@ -289,7 +289,7 @@ def register_problems(series):
     ev = everyone(series)
     mine = {p_["name"]: p_ for p_ in ev if p_.get("reg")}       # the register's alone, by the name filed under
     held = {key_of(p_["name"]) for p_ in ev if not p_.get("reg")}
-    others = defaultdict(list)                       # a folded word -> (form, key) of a person another source holds
+    others = defaultdict(list)     # a folded word -> (form, key, its two readings folded) of a person another source holds
     for p_ in ev:
         if p_.get("reg") and not any(r_ != 4 for _, r_ in p_["ranks"]):
             continue
@@ -297,8 +297,10 @@ def register_problems(series):
         if natural(p_["name"]):
             fs |= set(name_forms(p_["name"]))
         for f in fs:
+            s_, c_, g_ = (x.strip() for x in f.partition(","))
+            both = (fold(f"{g_} {s_}"), fold(f"{s_} {g_}")) if c_ else (fold(f), fold(f))
             for w in set(fold(f).split()):
-                others[w].append((f, key_of(p_["name"])))
+                others[w].append((f, key_of(p_["name"]), both))
     pp = os.path.join(store.ROOT, "sources", "frus-names", "persons.json")
     listed = set(json.load(open(pp, encoding="utf-8"))) if os.path.exists(pp) else set()
     alias = _CACHE.get("frus-alias", {})
@@ -316,10 +318,8 @@ def register_problems(series):
         for form in [r["name"]] + [f for f in name_forms(r["name"])[1:] if "," not in f]:
             ft = fold(form)
             for w in set(ft.split()):
-                for f, ok in others.get(w, []):
-                    run = f if "," not in f else f"{f.split(',', 1)[1].strip()} {f.split(',', 1)[0].strip()}"
-                    own = f if "," not in f else f"{f.split(',', 1)[0].strip()} {f.split(',', 1)[1].strip()}"
-                    if alias.get(ok) != k and (Linker._token_fits(form, f) or ft in (fold(run), fold(own))):
+                for f, ok, both in others.get(w, []):
+                    if ok not in hits and alias.get(ok) != k and (Linker._token_fits(form, f) or ft in both):
                         hits.add(ok)
         for ok in sorted(hits - apart):
             yield where, f"{k}: {r['name']!r} is a form of {ok}, whom another source holds (one man: leave the row out; another: apart)"
@@ -428,6 +428,7 @@ def bracket_forms(s):
     return [v for o in outs for v in bracket_forms(o)]
 
 
+@functools.lru_cache(maxsize=None)
 def mark_toks(t, keep_first=False):
     """Name words with the marks of transliteration and print folded: diacritics; apostrophes, primes and ʻayns
     ('Sa’ud', 'DʼOrlandi', 'd′Estaing'); hyphens and dashes as spaces; bin as ibn, Abdul and Abdel as Abd; the Arabic
@@ -444,6 +445,7 @@ def mark_toks(t, keep_first=False):
     return tuple(out)
 
 
+@functools.lru_cache(maxsize=None)              # a few thousand names, each asked hundreds of times; not to be changed
 def frus_forms(name):
     """The comparison forms of a listed name: [{sur, given, sfx, paternal}] (given None for a name in its own order),
     one a reading of its bracketed letters. A Spanish or Portuguese surname, paternal and maternal ('Franco
