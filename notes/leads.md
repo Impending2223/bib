@@ -4610,3 +4610,10 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - Johnson's press conference remarks that he would stop the bombing "for almost any reciprocal action" (quoted by Wilson, FRUS 1964-68, V, doc. 39): the day is not given there; Public Papers, 1967, Book I, pp. 128-134 (V, doc. 39 n.4; cal.1967-02-06.vietnam-sunflower-8).
 - Johnson's letter to Wilson, Feb. 7, 1967: Herring, The Secret Diplomacy of the Vietnam War, pp. 29-31, not read (cal.1967-02-07.vietnam-sunflower).
 - NSC 1550, No. 65-1, the Presidential determination on the Iran agreement: not found by the volume (XXII, doc. 186 n.4).
+
+## FRUS documents of Jan. 24-26, 1967 (frus-1967-01-5, Dec. 24, 2026)
+
+- Airgram A-465 from Warsaw, Jan. 26, 1967 (Geneva Talks Files, Lot 72 D 415): the full record of the 132nd meeting (`cal.1967-01-25.china-4`).
+- Airgram A-400 from Athens, Jan. 26, 1967 (POL 14 GREECE): George Papandreou's political comments (`cal.1967-01-25.greece`).
+- The Conference of National Armaments Directors of Feb. 13, 1967: whether it met then, and what it did (NATO's records) (`cal.1967-01-25.europe-and-the-alliance-3`).
+

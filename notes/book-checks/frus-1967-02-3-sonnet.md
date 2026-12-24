@@ -26,4 +26,3 @@ The list was made by going through each document paragraph by paragraph, then it
 - cal.1967-02-10.vietnam-sunflower-10, cal.1967-02-11.vietnam-sunflower-13: no notes of the Feb. 10 and Feb. 11 meetings with Johnson found (V 54 n.2, 57 n.5); look in the Johnson Library, Tom Johnson's and Jim Jones's notes.
 - cal.1967-02-11.vietnam-air-war-6: no other record of Wheeler's talk with McNamara (V 62 n.2).
 - cal.1967-02-11.greece: the action program and the overt suggestions Talbot says follow are not declassified or not found (XVI 255); Papakhelas, The Rape of Greek Democracy, pp. 276-281, not read.
-- cal.1967-02-07.vietnam-sunflower-2: should follow cal.1967-02-07.vietnam-sunflower (patch frus-1967-02-1, not yet in the tree): Wilson cites Johnson's telegram CAP 67038 as reinforcing his Tuesday statement (V 65). The merger can add the link once both are in.
