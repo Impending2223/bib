@@ -13,7 +13,7 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-CITE = r"\[\[w\.cq-weekly-report\]\], [A-Z][a-z]+\.? \d{1,2}, 19\d\d, [\dA-Za-z–, ]+?\."
+CITE = r"\[\[w\.cq-weekly-report\]\], [A-Z][a-z]+\.? \d{1,2}, 19\d\d, (?:pt\. [IVX]+, )?[\dA-Za-z–, ]+?(?<!pt)\."
 SENTENCE = re.compile(r"(?<=[.)] )" + CITE + r"(?= |'?$)")
 
 

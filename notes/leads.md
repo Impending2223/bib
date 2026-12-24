@@ -4075,3 +4075,6 @@ Undated in the book, for another source:
 - cal.1960-06-03.congress-6: CQ heads the pay discharge list D 173, R 46, its marks give 47 Republicans: the *Congressional Record*'s list.
 - cal.1960-06-03.congress-3: CQ prints H.J. Res. 756 "similar to H J Res 625" (p. 1014); 725 is likely meant: the *Congressional Record*.
 - cal.1960-05-30.alabama: the date of the *Times* advertisement, Mar. 24 (CQ, p. 1007) or Mar. 29: the advertisement itself.
+
+## CQ Weekly Report, June 17, 1960 (Sonnet reader, merged Dec. 24, 2026)
+- cal.1960-06-17.congress-4: the box score's days for committee reports of May and June 1960 (CQ p. ii): the Congressional Record or the reports themselves.

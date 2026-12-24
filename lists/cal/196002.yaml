@@ -17911,14 +17911,15 @@ entries:
       - washington
     thread: foreign-aid
     also: [congress]
-    c: 'Eisenhower sends Congress a report of the National Advisory Council on International Monetary and Financial Problems on the International Development Association, and recommends legislation authorizing U.S. participation and funds for the U.S. subscription. He stresses again the need for the industrialized free-world nations to promote economic progress in underdeveloped countries.{1} The Association, affiliated to the World Bank and lending on flexible terms, even repayable in borrowers'' currencies, has initial subscriptions of $1 billion over five years: $320.29 million from the United States, $442.78 million from other strong countries, $236.93 million from developing ones, 10 percent of it convertible.{2}'
-    n: 'Special Message to the Congress Recommending U.S. Participation in the International Development Association, [1960–61 Pub. Papers 199](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=251) (Feb. 18, 1960). H. Doc. 345, 86th Cong., 2d Sess. [FRUS 1958–60, IV, doc. 194](https://history.state.gov/historicaldocuments/frus1958-60v04/d194) (editorial note). [[w.cq-weekly-report]], Feb. 26, 1960, 315–316. To check: [[w.department-of-state-bulletin]], Mar. 14, 1960, 422 (the message). Names: Eisenhower.'
+    c: 'Eisenhower sends Congress a report of the National Advisory Council on International Monetary and Financial Problems on the International Development Association, and recommends legislation authorizing U.S. participation and funds for the U.S. subscription. He stresses again the need for the industrialized free-world nations to promote economic progress in underdeveloped countries.{1} The Association, affiliated to the World Bank and lending on flexible terms, even repayable in borrowers'' currencies, has initial subscriptions of $1 billion over five years: $320.29 million from the United States, $442.78 million from other strong countries, $236.93 million from developing ones, 10 percent of it convertible.{2} The fund is for the World Bank to run; 51 soft-currency members pay 10 percent of their subscriptions in gold or dollars, and members may add "supplementary resources" in other members'' currencies if all concerned agree.{3}'
+    n: 'Special Message to the Congress Recommending U.S. Participation in the International Development Association, [1960–61 Pub. Papers 199](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=251) (Feb. 18, 1960). H. Doc. 345, 86th Cong., 2d Sess. [FRUS 1958–60, IV, doc. 194](https://history.state.gov/historicaldocuments/frus1958-60v04/d194) (editorial note). [[w.cq-weekly-report]], Feb. 26, 1960, 315–316. [[w.cq-weekly-report]], June 17, 1960, 1043. To check: [[w.department-of-state-bulletin]], Mar. 14, 1960, 422 (the message). Names: Eisenhower.'
     src:
-      c: 2ecba5d5
+      c: ece7e1bd
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=251: 1'
         - 'https://history.state.gov/historicaldocuments/frus1958-60v04/d194: 1'
         - 'w.cq-weekly-report Feb. 26, 1960, 315–316: 2'
+        - 'w.cq-weekly-report June 17, 1960, 1043: 2, 3'
     tags: [name:eisenhower-dwight-d]
   - id: cal.1960-02-18.south-asia-2
     when: Feb. 18
@@ -23606,6 +23607,15 @@ entries:
     thread: europe-and-the-alliance
     c: The Senate Foreign Relations Committee holds a day of hearings on United States relations with the Organization for European Economic Cooperation.
     n: '[[w.cq-weekly-report]], Apr. 22, 1960, 674.'
+  - id: cal.1960-02-25.veterans
+    when: Feb. 25
+    date: '1960-02-25'
+    place: washington
+    thread: veterans
+    also: [congress]
+    c: Teague introduces H.R. 10703, on veterans' national service life insurance premiums.
+    n: '[[w.cq-weekly-report]], June 17, 1960, 1057. Names: Teague.'
+    tags: [name:teague-olin-e]
   - id: cal.1960-02-26.latin-america-trip
     when: Feb. 26–29
     date: '1960-02-26'
@@ -26875,8 +26885,16 @@ entries:
     place: washington
     thread: defense
     also: [congress]
-    c: 'House defense bills: Vinson, H.R. 10777, military construction; Hébert, 10781, conveying federal property to Plaquemines Parish, La.'
-    n: '[[w.cq-weekly-report]], Mar. 11, 1960, 421. Names: Vinson, Hébert.'
+    c: 'House defense bills: Vinson, H.R. 10777, military construction;{2} Hébert, 10781, conveying federal property to Plaquemines Parish, La.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Mar. 11, 1960, 421. [[w.cq-weekly-report]], June 17, 1960, 1057. Names: Vinson, Hébert.'
+    src:
+      c: fd7a943a
+      rows:
+        - 'w.cq-weekly-report Mar. 11, 1960, 421: 2, 3'
+        - 'w.cq-weekly-report June 17, 1960, 1057: 2'
     tags: [name:vinson-carl, name:hebert-felix-e]
   - id: cal.1960-02-29.welfare-2
     when: Feb. 29

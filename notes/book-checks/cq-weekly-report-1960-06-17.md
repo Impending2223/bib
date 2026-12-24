@@ -1,11 +1,15 @@
-# *Congressional Quarterly Weekly Report*, 1960-06-17: the reader's findings
+# *Congressional Quarterly Weekly Report*, 1960-06-17: the readers' findings, by reader
 
 ## Reader sonnet
+
+## *Congressional Quarterly Weekly Report*, 1960-06-17: the reader's findings
+
+### Reader sonnet
 
 Copy: Drive id 1HoOUVOfPqwZ1uGqsJk7GCMGNjGhwNPiq, Vol. 18, No. 25, 41 PDF pages; printed page = PDF page + 1030 (PDF 3 = 1033); PDF 1 is the cover, PDF 2 = ii (boxscore), PDF 40 = iv (the week in summary), PDF 41 blank.
 Pages read: all 41. Before handing in, each page's text and image were opened again beside the lines written from it.
 
-### How the issue was told
+#### How the issue was told
 
 - 299 new entries (6 of them subentries of the North Dakota and North Carolina race previews, p. 1047) and 36 other entries cited or added to.
 - The boxscore (ii) is a data file, congress/boxscores/1960-06-17.yaml, 25 rows, beneath cal.1960-06-17.congress-4 (tagged boxscore:1960-06-17). An entry was made for each step the calendar lacked. Where the committee voted on a day before the boxscore's date, the row names the vote's entry and the file's note says so.
@@ -14,7 +18,7 @@ Pages read: all 41. Before handing in, each page's text and image were opened ag
 - No witnesses registered: none of the documents the issue names was read.
 - New register rows in sources/people.yaml: albert-p-morano, albert-w-cretella, anson-j-anderson, antoni-n-sadlak, arthur-z-gray, clennon-king, clifton-h-scott, cyrus-w-manfull, david-tyree, david-w-brumbaugh, e-f-mcdermott, edouard-a-stackpole, edward-s-mason, frank-mccallister, fred-pope, george-j-hecht, giles-morrow, harry-j-lambeth, harry-j-maginnis, henry-b-jordan, hilda-weinert, j-arnold-feldman, j-howard-mcgrath, james-f-oneil, james-o-simpkins, james-t-patterson, john-livingston, julia-c-maietta, larrick-george-p, lawrence-davern, lawrence-s-hobart, lewis-m-evans, louis-j-perrottet, mark-r-holloran, merritt-b-curtis, orris-g-nordhougen, r-beverly-herbert-sr, ray-t-kelsey, reginald-carter, richard-l-neuberger, robert-k-farrand, roger-vorachek, roy-a-schafer, s-t-barkman, stephen-f-kirby, thomas-f-brennan, verne-r-sullivan, victor-green, william-f-schnitzler, william-mills.
 
-### Source's own slips
+#### Source's own slips
 
 - p. 1037 prints "$876,145,00o" for $876,145,000.
 - p. 1049, the agenda skips its point (3) and prints "Kennety".
@@ -23,7 +27,7 @@ Pages read: all 41. Before handing in, each page's text and image were opened ag
 - p. 1066, the June 8 amendments give local transit "minimum hour, but not overtime, protection"; minimum wage seems meant.
 - p. ii dates the House approval of the omnibus housing bill June 15; p. 1063 gives the committee's vote as June 14.
 
-## Passed over
+### Passed over
 
 | Page | Date | Unit | Why |
 |---|---|---|---|
@@ -35,9 +39,9 @@ Pages read: all 41. Before handing in, each page's text and image were opened ag
 | 1067-1069 | June 9-16 | each member's position on Senate votes 123-124 and House votes 58-60 | C9: tallies and party splits are told; the roll is the calls' detail |
 | iv | June 17 | the week in summary and the contents | covering matter: its items are told from their stories |
 
-## Leads
+### Leads
 
-### National
+#### National
 
 - Voteview or the Congressional Record for the roll calls of June 9-16, 1960 (pp. 1067-1069), if members' positions are wanted.
 - The boxscore's days for committee reports of May and June 1960 (p. ii) against the Congressional Record or the reports themselves.
