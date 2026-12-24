@@ -1244,8 +1244,15 @@ entries:
     place: texas
     thread: states-and-cities
     also: [specials]
-    c: Texas special election for Johnson's seat. Seventy-one candidates; Tower first, Blakley second. Runoff set.
-    n: 'To check: [[w.knaggs-two-party-texas]]; [[w.tower-consequences]]. Names: Johnson, Tower, Blakley.'
+    c: Texas special election for Johnson's seat.{2} Seventy-one candidates; Tower first, Blakley second. Runoff set.{3} Without a majority, a second election is to follow within 30 days.{4}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Jan. 20, 1961, 99. To check: [[w.knaggs-two-party-texas]]; [[w.tower-consequences]]. Names: Johnson, Tower, Blakley.'
+    src:
+      c: eeff669f
+      rows:
+        - 'w.cq-weekly-report Jan. 20, 1961, 99: 2, 4'
     tags: [name:johnson-lyndon-b, name:tower-john-g, name:blakley-william-a, state:tx, a:place:texas]
     short: Tower's election
     time_range:
@@ -3236,6 +3243,14 @@ entries:
     c: 'Rusk and Home: White reports a joint appraisal under way in London and Governor Grey due in Washington; Sir Frederick: Britain does not know what to do about American concerns; Caccia: the Jagans the most responsible leadership, hard to supplant; Home thinks a note could be given; White: independence has its date, steer the colony toward the West Indies Federation; Kohler: a fixed date is all right with a reasonable government, and could the moderates be encouraged? Home agrees on the Federation and would consult to further it.'
     n: '[FRUS 1961–63, XII, doc. 243](https://history.state.gov/historicaldocuments/frus1961-63v12/d243) (quoting the April 6 discussion). Made public: FRUS 1961–63, XII (1996). Check: the place; which White the quotation names; who Sir Frederick is. Names: Rusk, Home, White, Grey, Caccia, Kohler, Bowles, Jagan.'
     tags: [name:rusk-dean, name:douglas-home-alec, name:white-ivan-b, name:ralph-grey, name:caccia-harold-a, name:kohler-foy-d, name:bowles-chester, name:jagan-cheddi-b, name:jagan-janet]
+  - id: cal.1961-04-06.economy
+    when: Apr. 6–8
+    date: '1961-04-06'
+    place: bal-harbour
+    thread: economy
+    c: The Institutional Food Distributors of America are to hold their annual convention at the Hotel Americana, Bal Harbour, Fla.
+    n: '[[w.cq-weekly-report]], Jan. 20, 1961, ii. Check: that it took place as announced.'
+    tags: [state:fl]
   - id: cal.1961-04-07.cuba
     when: Apr. 7
     date: '1961-04-07'
@@ -4574,6 +4589,14 @@ entries:
     c: Tito visits Tunisia on his African tour, to Apr. 13; during it the Yugoslav ambassador in Tunis first speaks of Yugoslavia's de facto recognition of the Algerian provisional government.
     n: '[[w.ddf-1962]], I, no. 38, 97 and 97 n.2 (as Arnaud puts it). Made public: [[w.ddf-1962]] (1998). Names: Tito. Check: DDF dates the African tour Apr. 9–13; the days in Tunisia are not given.'
     tags: [name:tito-josip-broz, ok:fields-place]
+  - id: cal.1961-04-09.economy
+    when: Apr. 9–12
+    date: '1961-04-09'
+    place: bal-harbour
+    thread: economy
+    c: The U.S. Wholesale Grocers Association is to hold its annual convention at the Hotel Americana, Bal Harbour, Fla.
+    n: '[[w.cq-weekly-report]], Jan. 20, 1961, ii. Check: that it took place as announced.'
+    tags: [state:fl]
   - id: cal.1961-04-10.cuba
     when: Apr. 10
     date: '1961-04-10'
@@ -7098,6 +7121,23 @@ entries:
     c: 'De Gaulle''s journey and speeches in the Southwest, Apr. 12-16: Dax, Mont-de-Marsan, Toulouse-Blagnac, Montauban, Castelsarrasin, Agen, Nérac, Marmande, Penne-d''Agenais, Villeneuve-sur-Lot, Bergerac, Périgueux, Langon, Bordeaux, Saint-Laurent-de-Médoc, Arcachon and Cazaux.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 409 (the chronology). Names: de Gaulle.'
     tags: [name:de-gaulle-charles]
+  - id: cal.1961-04-12.railroads
+    when: Apr. 12–14
+    date: '1961-04-12'
+    place: las-vegas
+    thread: railroads
+    also: [labor]
+    c: The Brotherhood of Locomotive Firemen and Enginemen is to hold a West Coast union meeting in Las Vegas.
+    n: '[[w.cq-weekly-report]], Jan. 20, 1961, ii. Check: that it took place as announced.'
+    tags: [state:nv]
+  - id: cal.1961-04-12.governors
+    when: Apr. 12
+    date: '1961-04-12'
+    thread: governors
+    also: [elections-1961]
+    c: 'Virginia: final filing date for the primary for governor.'
+    n: '[[w.cq-weekly-report]], Jan. 20, 1961, 99. Check: that filing closed then.'
+    tags: [state:va]
   - id: cal.1961-04-13.european-community
     when: Apr. 13
     date: '1961-04-13'
@@ -11055,8 +11095,17 @@ entries:
     place: new-jersey
     thread: governors
     also: [elections-1961]
-    c: 'New Jersey primaries for governor. Democratic: Hughes, the county leaders'' choice since Feb. 13, over two others, 222,789 to 41,772, 84.2 percent. Republican: Mitchell, Eisenhower''s Secretary of Labor, in since Jan. 14 with Case''s backing, over Walter H. Jones, State senator, the county organizations'' candidate, 202,188 to 160,553, 43.7 percent; Dumont, State senator, 95,761, 20.7 percent.'
-    n: '[*Results of the Primary Election Held April 18, 1961*](https://www.nj.gov/state/elections/assets/pdf/election-results/1920-1970/1961-primary-election.pdf) (Secretary of State); figures here from [Wikipedia, "1961 New Jersey gubernatorial election"](https://en.wikipedia.org/wiki/1961_New_Jersey_gubernatorial_election) (Hughes 222,789; Mitchell 202,188, Jones 160,553, Dumont 95,761); check against the Results. To check: [[w.salmore-new-jersey-politics-and]]; [[w.peirce-mid-atlantic-states-of]]. Names: Hughes, Eisenhower, Mitchell, Case, Jones, Dumont.'
+    c: 'New Jersey primaries for governor.{2} Democratic: Hughes, the county leaders'' choice since Feb. 13, over two others, 222,789 to 41,772, 84.2 percent. Republican: Mitchell, Eisenhower''s Secretary of Labor, in since Jan. 14 with Case''s backing, over Walter H. Jones, State senator, the county organizations'' candidate, 202,188 to 160,553, 43.7 percent; Dumont, State senator, 95,761, 20.7 percent.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[*Results of the Primary Election Held April 18, 1961*](https://www.nj.gov/state/elections/assets/pdf/election-results/1920-1970/1961-primary-election.pdf) (Secretary of State); figures here from [Wikipedia, "1961 New Jersey gubernatorial election"](https://en.wikipedia.org/wiki/1961_New_Jersey_gubernatorial_election) (Hughes 222,789; Mitchell 202,188, Jones 160,553, Dumont 95,761); check against the Results. [[w.cq-weekly-report]], Jan. 20, 1961, 99. Check: CQ, Jan. 20, 1961, 99, gives Mitchell''s announcement as Jan. 15 and Case''s support as Jan. 16. To check: [[w.salmore-new-jersey-politics-and]]; [[w.peirce-mid-atlantic-states-of]]. Names: Hughes, Eisenhower, Mitchell, Case, Jones, Dumont.'
+    src:
+      c: 2da905c6
+      rows:
+        - 'https://www.nj.gov/state/elections/assets/pdf/election-results/1920-1970/1961-primary-election.pdf: 2, 3'
+        - 'https://en.wikipedia.org/wiki/1961_New_Jersey_gubernatorial_election: 2, 3'
+        - 'w.cq-weekly-report Jan. 20, 1961, 99: 2'
     tags: [state:nj, name:hughes-richard-j, name:mitchell-james-p, name:eisenhower-dwight-d, name:case-clifford-p, name:jones-walter-h, name:dumont-wayne-jr, a:place:new-jersey]
     time_range:
       - 1961-04-19T01:00Z
@@ -16080,6 +16129,14 @@ entries:
     c: Philippe de Gaulle, commanding the *Picard*, arrives at Mers el-Kébir on the day of the generals' putsch for a maritime surveillance mission, starts the ship's periodic maintenance at once to stay in support of Admiral Querville, under strong pressure there, and so has his departure put off until Sunday Apr. 30.
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 72 (72 n.1). Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: Philippe de Gaulle, Querville.'
     tags: [name:philippe-de-gaulle, name:admiral-querville]
+  - id: cal.1961-04-22.economy
+    when: Apr. 22–26
+    date: '1961-04-22'
+    place: dallas
+    thread: economy
+    c: The National Alcoholic Beverage Control Association is to hold its mid-year meeting at the Sheraton Dallas Hotel, Dallas.
+    n: '[[w.cq-weekly-report]], Jan. 20, 1961, ii. Check: that it took place as announced.'
+    tags: [state:tx]
   - id: cal.1961-04-23.laos
     when: Apr. 23
     date: '1961-04-23'

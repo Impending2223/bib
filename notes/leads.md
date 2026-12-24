@@ -5707,3 +5707,10 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - The Mississippi Valley opinion (the reader gives 364 U.S. 520 from memory, not checked) and the NLRB v. Radio Engineers opinion: not read (cal.1961-01-09.court, cal.1961-01-09.court-2).
 - The Public Papers for the President's other statements of p. 58: not read; the entries cite CQ alone.
 - Fort Gordon, Ga., is not in the gazetteer: cal.1961-01-07.defense has no place.
+
+## CQ Weekly Report, Jan. 20, 1961 (cq-1961-01-20, merged Dec. 24, 2026)
+
+- Senate Post Office and Civil Service Committee, "United States Government Policy and Supporting Positions" (the 1960 list, 141 pages): CQ's chief source for the patronage article (p. 80); not read.
+- cal.1960-12-21.transition-and-staff-6 (Landis report): check the added words on the Oversight Office against the report itself or the 1960 Weekly Report, p. 2020.
+- cal.1961-01-17.farm and cal.1961-01-17.italy: texts in the Public Papers not checked.
+- Documents named but not read: H. Rept. 2238; *Pattern for Progress*; the task force reports; the Civil Rights Commission's higher education report.
