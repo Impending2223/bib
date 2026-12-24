@@ -4632,10 +4632,10 @@ entries:
     date: '1962-10-11'
     place: rome
     thread: italy
-    c: Rome. The Second Vatican Council opens.{1} Two thousand five hundred prelates attend, John XXIII presiding.{2}
-    n: '[[w.kabinettsprotokolle-1962]], special session ([Nov. 29, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/c021277e-1755-4958-82bb-1b77ae6cd04c)), TOP B, n.2 ("am 11. Okt. 1962 in Rom eröffnet"). [[w.gaulle-discours-et-messages-vol]], 61 n.1; [[w.gaulle-discours-et-messages-5]], 1967 n.42; [[w.gaulle-lettres-notes-et-carnets-1986]], 420; [[w.ddf-1962]], II, no. 4, 39 n.2. [[w.ddf-1962]], I, no. 66, 203 n.2. See [[cal.1962-11-29.west-germany-5]]. Check: the thread; this patch proposes one for the Holy See and the Council. Names: John XXIII.'
+    c: Rome. The Second Vatican Council opens.{1} Two thousand five hundred prelates attend, John XXIII presiding.{2} John XXIII speaks to the Council that day.{3}
+    n: '[[w.kabinettsprotokolle-1962]], special session ([Nov. 29, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/c021277e-1755-4958-82bb-1b77ae6cd04c)), TOP B, n.2 ("am 11. Okt. 1962 in Rom eröffnet"). [[w.gaulle-discours-et-messages-vol]], 61 n.1; [[w.gaulle-discours-et-messages-5]], 1967 n.42; [[w.gaulle-lettres-notes-et-carnets-1986]], 420; [[w.ddf-1962]], II, no. 4, 39 n.2. [[w.ddf-1962]], I, no. 66, 203 n.2. [[w.akten-zur-auswartigen-politik]], no. 498, 2108 n.6. See [[cal.1962-11-29.west-germany-5]]. Check: the thread; this patch proposes one for the Holy See and the Council. Names: John XXIII.'
     src:
-      c: 50d3267d
+      c: c100c15f
       rows:
         - 'https://kabinettsprotokolle.bundesarchiv.de/protokoll/c021277e-1755-4958-82bb-1b77ae6cd04c: 1'
         - 'w.gaulle-discours-et-messages-vol 61 n.1: 1'
@@ -4643,6 +4643,7 @@ entries:
         - 'w.gaulle-lettres-notes-et-carnets-1986 420: 1'
         - 'w.ddf-1962 II, no. 4, 39 n.2: 1'
         - 'w.ddf-1962 I, no. 66, 203 n.2: 2'
+        - 'w.akten-zur-auswartigen-politik no. 498, 2108 n.6: 3'
     tags: [polity:va, a:place:rome, a:polity:va, name:john-xxiii]
   - id: cal.1962-10-11.latin-america
     when: Oct. 11
@@ -6621,12 +6622,13 @@ entries:
     date: '1962-10-17'
     thread: europe-and-the-alliance
     c: 'Norstad to the North Atlantic Council: 600 targets need direct coverage, 1,000 more "of concern"; his nuclear capability destroyable by fewer than 300 missiles; a land and sea mix of medium-range missiles. "You either have this or you have no defense."'
-    n: '[[w.poole-joint-chiefs-of-staff]], 199–200; [[w.akten-zur-auswartigen-politik]], no. 469, 2014 n.17. Names: Norstad.'
+    n: '[[w.poole-joint-chiefs-of-staff]], 199–200; [[w.akten-zur-auswartigen-politik]], no. 469, 2014 n.17. [[w.akten-zur-auswartigen-politik]], no. 500, 2123 n.29. Names: Norstad.'
     src:
       c: 545fe0ce
       rows:
         - 'w.poole-joint-chiefs-of-staff 199–200: all'
         - 'w.akten-zur-auswartigen-politik no. 469, 2014 n.17: all'
+        - 'w.akten-zur-auswartigen-politik no. 500, 2123 n.29: all'
     tags: [name:norstad-lauris]
     time_range:
       - 1962-10-17T08:00Z
@@ -12463,6 +12465,15 @@ entries:
       - cal.1962-10-23.missile-crisis-diplomacy-29
     c: Ghana and the U.A.R. table a draft resolution on the Cuban crisis in the Security Council.
     n: '[[w.ddf-1962]], II, no. 175, 463 n.4.'
+  - id: cal.1962-10-24.missile-crisis-diplomacy-25
+    when: Oct. 24
+    date: '1962-10-24'
+    place: washington
+    thread: missile-crisis-diplomacy
+    also: [berlin-and-vienna, west-germany]
+    c: Washington, the Ambassadorial Group. Rusk proposes a standing four-power committee there through the Cuban crisis, for quick first-hand information and swift decisions should Soviet countermoves come in Berlin. Knappstein proposes a round-the-clock teleprinter service, for talk between embassy and Bonn, and a round-the-clock telephone service.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 482, 2059 n.7. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Knappstein, Drahtbericht Nr. 3191, VS-Bd. 8474 (Ministerbüro), B 150, Aktenkopien 1962 (cited by [[w.akten-zur-auswartigen-politik]], no. 482, 2059 n.7). Names: Rusk, Knappstein. Check: the day of the meeting, the telegram''s date.'
+    tags: [name:rusk-dean, name:knappstein-heinrich-k]
   - id: cal.1962-10-25.missile-crisis
     when: Oct. 25
     date: '1962-10-25'
@@ -17182,12 +17193,13 @@ entries:
     place: bonn
     thread: west-germany
     c: Bonn, the Cabinet all day, with long breaks; from 6:30 p.m. without the FDP's ministers. The social package passed all the same (continued pay in sickness, sickness insurance, child allowances), eleven CDU/CSU ministers a quorum. The FDP's parliamentary executive asks the dismissal of Hopf and Strauß, the state secretaries.{1} The Cabinet also approves Höcherl's revised draft amendment for a state of emergency and the economic, food and transport securing bills, with bills on self-protection and on civilians' residence in war; the shelter bill is discussed.{2}
-    n: 'Carstens to Schröder at Entebbe, Fernschreiben Nr. 21, Oct. 31, 1962, 9 p.m.: "Hier ist eine ernste Regierungskrise ausgebrochen" (a serious government crisis has broken out here). [[w.akten-zur-auswartigen-politik]], III, 1821 (Dok. 427; n.5, the FDP''s demand, refused Nov. 2; n.6, the Cabinet''s decision); [[w.akten-zur-auswartigen-politik]], no. 406, 1755 n.20. The range: the Cabinet sat all day; the hour the FDP''s ministers left, 6:30 p.m., is a later act. To check: *Kabinettsprotokolle* 1962, 490–92 (cited by [[w.akten-zur-auswartigen-politik]], III, 1821 n.6). See [[cal.1962-10-31.europe-and-the-alliance-2]]. Names: Hopf, Strauss, Höcherl.'
+    n: 'Carstens to Schröder at Entebbe, Fernschreiben Nr. 21, Oct. 31, 1962, 9 p.m.: "Hier ist eine ernste Regierungskrise ausgebrochen" (a serious government crisis has broken out here). [[w.akten-zur-auswartigen-politik]], III, 1821 (Dok. 427; n.5, the FDP''s demand, refused Nov. 2; n.6, the Cabinet''s decision); [[w.akten-zur-auswartigen-politik]], no. 406, 1755 n.20. The range: the Cabinet sat all day; the hour the FDP''s ministers left, 6:30 p.m., is a later act. [[w.akten-zur-auswartigen-politik]], no. 481, 2056 n.5. To check: *Kabinettsprotokolle* 1962, 490–92 (cited by [[w.akten-zur-auswartigen-politik]], III, 1821 n.6). See [[cal.1962-10-31.europe-and-the-alliance-2]]. Names: Hopf, Strauss, Höcherl.'
     src:
       c: 24801b9d
       rows:
         - 'w.akten-zur-auswartigen-politik III, 1821: ?'
         - 'w.akten-zur-auswartigen-politik no. 406, 1755 n.20: 2'
+        - 'w.akten-zur-auswartigen-politik no. 481, 2056 n.5: 2'
     tags: [name:hopf-volkmar, name:strauss-walter, polity:de, a:place:bonn, name:hermann-hocherl]
     time_range:
       - 1962-10-31T05:00Z
