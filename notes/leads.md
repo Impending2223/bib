@@ -4238,3 +4238,16 @@ Undated in the book, for another source:
 - The Leyland bus contract and European sales to Cuba (XXXII, doc. 249), undated there: `cal.1964-03-06.cuba-5`.
 - The talk on Cuba and Vietnam in the Johnson-Russell call of Mar. 9, not printed (XXXI, doc. 396): Johnson Library, Tape F64.16, Side B, PNO 3 (`cal.1964-03-09.latin-america`).
 - Whether Komer's "UAR/Israeli Missile Problem" paper of Mar. 6 (XVIII, doc. 27 n.4) is the paper of that title at `cal.1964-02-15.israel`.
+
+## FRUS of Mar. 10-12, 1964 (frus-1964-03-4, Sonnet reader, merged Dec. 24, 2026)
+
+- Johnson's remarks to the Inter-American Committee on the Alliance for Progress, Mar. 16 (Public Papers, 1963-64, I, 383-84): read the text; the lines rest on the passages FRUS quotes.
+- [[w.jorden-panama-odyssey]], 79-80: the Oval Office meeting of Mar. 12.
+- XXVII, 114: which Bundy spoke with Thanat; the entry carries a Check.
+- XVI, 24: who Barnes is (FRUS's text gives the surname alone); he has a register row of his own.
+- XXIV, 42: Komer's memorandum to Harriman is withheld whole; it stands among the Libya documents.
+- XXXII, 250: FRUS omits an item on Morocco from the memorandum; read the original. Its attachments point to documents 248 and 251, on another run's list.
+- XI, 19: the Joint Chiefs' JCSM of Mar. 5 is not found.
+- I, 76: no record of Johnson's meeting with Bohlen on Mar. 12.
+- XXXIII, 195: the statute H.R. 950 became, signed Mar. 26.
+- XXV, 26: FRUS's persons list gives Morarji Desai; the Desai of the talks is M. J. Desai, tagged so.
