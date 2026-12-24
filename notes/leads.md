@@ -6030,3 +6030,13 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - cal.1963-09.indonesia: the day of the Secretary-General's report on Sabah and Sarawak and its text; look in the United Nations record of Sept. 1963.
 - cal.1963-12.west-germany: the day of the Paris meeting on Germany and who met; FRUS 1961-63, XV, doc. 245.
 - cal.1963-04.space: Starbird's testimony, April 1963; the hearings of the House Military Operations Subcommittee on satellite communications.
+## FRUS May 14-16, 1964 (frus-1964-05-5, merged Dec. 24, 2026)
+- cal.1964-05-13.vietnam-saigon-6: the full name and diacritics of Maj. Dang Sy.
+- cal.1964-05-14.vietnam: Sullivan's presence; the Daily Diary's May 14 list does not name Sullivan (doc. 154 n.1).
+- FRUS I, docs. 153 and 154 footnotes date units (a May 13 Minh statement, a May 15 update), outside this list; check they are entered.
+- cal.1964-05-18.west-germany: FRUS XV, doc. 41, on the Brandt meeting.
+- Erhard's appeal to Johnson (Embtel 4100; FRUS XV, doc. 35): the day.
+- cal.1964-05.west-germany: the day at The Hague of the four Foreign Ministers' agreement.
+- cal.1964-05-11.west-germany-9: the communique, American Foreign Policy: Current Documents, 1964, 531-532.
+- cal.1964-04-03.west-germany: Public Papers, 1964, I, 433-436, not read.
+- cal.1964-05-16.vietnam-supplemental: the May 18 message, Current Documents, 1964, 970-972.
