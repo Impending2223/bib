@@ -1,0 +1,104 @@
+patch: 2026-12-24-ddf-1962-1-r13-merger
+by: merger of ddf-1962-1-r13 (w.ddf-1962, I), 2026-12-24
+ops:
+- delete:
+    id: cal.1961-12-15.european-community-5
+    base: c1376ae4
+- cite:
+    id: cal.1961-12-15.european-community-2
+    item: '[[w.ddf-1962]], I, no. 124, 412 n.5'
+- check:
+    id: cal.1961-12-12.sweden
+    text: 'Check: [[w.ddf-1962]], I, no. 124, 412 n.5, dates the neutrals'' requests Dec. 15, 1961.'
+- edit:
+    id: cal.1961-10.mauritania
+    base: 0c65f4e9
+    kind: expand
+    set:
+      when: Oct. 27
+      date: '1961-10-27'
+      c: 'The General Assembly admits Mauritania to the United Nations, 68 votes to 13 (Guinea and Mali among them) with 20
+        abstentions, traded for Outer Mongolia, after complicated steps with a doubtful outcome: a notable success of French
+        diplomacy, in the Quai d''Orsay''s view.'
+      n: '[[w.ddf-1962]], I, no. 109, 354 n.1; [[w.ddf-1962]], I, no. 63, 193–94 and 193 n.3. Made public: [[w.ddf-1962]]
+        (1998). The editors date the vote Oct. 27 (354 n.1). See [[cal.1961-10-27.mongolia]].'
+      follows:
+      - cal.1961-10.mauritania-2
+- add-words:
+    id: cal.1962-01-26.morocco
+    after: end
+    words: Refusing to attend, Morocco sends the organizers a long message ending with the need for a general conference of
+      African heads of state.
+    item: '[[w.ddf-1962]], I, no. 109, 355'
+- add-words:
+    id: cal.1962-03-20.european-community-2
+    after: end
+    words: The French record has the revision come after three years.
+    item: '[[w.ddf-1962]], I, no. 103, 332'
+- edit:
+    id: cal.1962-03-20.european-community-3
+    base: 0f854fe3
+    kind: expand
+    set:
+      c: Couve would keep the economy among the union's aims, adding that the treaty alters neither the Paris and Rome treaties
+        nor the Communities' powers and rules; Schröder, for unity step by step, agrees if a safeguard like article 232 of
+        the EEC treaty goes into article 2, which the French accept. Segni would strike the economy, and Italy, Luxembourg
+        and the Netherlands refuse to name it. Spaak and Luns bar the union's Council even from deliberating on it, Brussels'
+        powers reaching every economic question; Spaak would first settle what lies outside the Paris and Rome treaties. No
+        agreement.
+      n: '[[w.akten-zur-auswartigen-politik]], no. 133, 636–37; [[w.ddf-1962]], I, no. 103, 332–333. Made public: [[w.akten-zur-auswartigen-politik]]
+        (2010). The order: after [[cal.1962-03-20.european-community-2]], the record''s sequence. Names: Couve de Murville,
+        Schröder, Spaak, Luns, Segni, Schaus. Check: the French record has Schaus of Luxembourg back Couve''s text (332),
+        the German has Luxembourg refuse to name the economy.'
+      tags:
+      - name:couve-de-murville-maurice
+      - name:schroder-gerhard
+      - name:spaak-paul-henri
+      - name:luns-joseph-m-a-h
+      - name:segni-antonio
+      - name:eugene-schaus
+- follows:
+    id: cal.1962-03-20.european-community-3
+    add:
+    - cal.1962-03-20.european-community-14
+    basis: '[[w.ddf-1962]], I, no. 103, 332'
+- edit:
+    id: cal.1962-03-20.european-community-4
+    base: 5b7d8f2e
+    kind: expand
+    set:
+      c: On defense Couve will not have article 2 say the common policy lies within the Atlantic Alliance or strengthens it.
+        His preamble wording, to compare views and concert policies, "thus strengthening the Atlantic Alliance and the safeguard
+        of the free world", wins no assent. He rejects a German formula and an Italian one meeting the French halfway, Schröder
+        and Segni proposing that security also be preserved by common measures (in the Italian, a common action) in defense,
+        adding to the Alliance's strength.
+      n: '[[w.akten-zur-auswartigen-politik]], no. 133, 637–38; [[w.ddf-1962]], I, no. 103, 333. Made public: [[w.akten-zur-auswartigen-politik]]
+        (2010). The order: after [[cal.1962-03-20.european-community-3]], the record''s sequence. Names: Couve de Murville,
+        Schröder, Segni.'
+      tags:
+      - name:couve-de-murville-maurice
+      - name:schroder-gerhard
+      - name:segni-antonio
+- add-words:
+    id: cal.1962-03-20.european-community-5
+    after: end
+    words: The Political Commission is the French idea, to assist the Council with staff and services.
+    item: '[[w.ddf-1962]], I, no. 103, 333–334'
+- edit:
+    id: cal.1962-03-20.european-community-6
+    base: d4ff76a9
+    kind: expand
+    set:
+      c: On Schröder's proposal the three main questions are kept for the foreign ministers, to meet at Paris Apr. 17 on East–West
+        talks, disarmament and Western defense, perhaps resuming the draft, and meanwhile to seek compromise wording by diplomatic
+        exchange. The study commission is to tidy the text (the three questions only if diplomacy advances) under a chairman
+        of its choosing, Fouchet going to Algeria. Each government informs Britain; a Dutch idea of a formal briefing at the
+        Western European Union council is thought premature, Britain on Apr. 10 to hear only that the Six have not agreed.
+      n: '[[w.akten-zur-auswartigen-politik]], no. 133, 638–39; [[w.ddf-1962]], I, no. 103, 334–335. The French record has
+        the chairman in office of the Communities'' Council, Couve de Murville, tell the British (335 n.1). Made public: [[w.akten-zur-auswartigen-politik]]
+        (2010). The order: after [[cal.1962-03-20.european-community-5]], the record''s sequence. Names: Schröder, Fouchet,
+        Couve de Murville.'
+      tags:
+      - name:schroder-gerhard
+      - name:fouchet-christian
+      - name:couve-de-murville-maurice

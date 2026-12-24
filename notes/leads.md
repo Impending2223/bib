@@ -4944,3 +4944,10 @@ Undated in the book, for another source:
 - Adenauer's statement on British entry is Apr. 9 in the text of no. 162 and Apr. 10 in its n.13 (Bundestag).
 - Erhard's letter to Wahlen is printed as Dec. 21, 1962 at no. 136, n.9; read as 1961.
 - To read: FRUS 1961-63, XIII, 370 (Taylor to Kennedy, Apr. 3, 1962); DDF 1962, I, 376 (de Leusse, Mar. 31).
+
+## Documents diplomatiques français 1962, tome I, nos. 102-127 in part (ddf-1962-1-r13, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/ddf-1962-1-r13-sonnet.md)
+
+- The day of Mohammed V's funeral (356, 359); cal.1961-02.morocco and -2 carry Checks. Where: *L'Année politique 1961*.
+- The day of La Pradelle's talk with Salah Nasr (345; cal.1962-03-26.egypt). Where: the records of the Levant service.
+- Ethiopia's note of Dec. 14, 1961, and Addis dispatch 559/DAM dated Dec. 4 (329 n.5): the order of the two (cal.1961-12-14.ethiopia, cal.1961-12-04.ethiopia). Where: the French diplomatic archives.
+- Records the notes name, not held: the witness rows of this run.
