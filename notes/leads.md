@@ -5869,3 +5869,13 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 #### Foreign
 
 - cal.1964-04-24.vietnam-saigon-5: the full name of Huan, of the Council of Notables (FRUS I, doc. 125).
+
+## FRUS of Apr. 25-28, 1964 (frus-1964-04-9, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1964-04-9-sonnet.md)
+
+#### National
+
+- cal.1964-04-28.burma-3: who "Ambassador Keyes" is, and the day of the resignation (FRUS XXVII, doc. 97).
+- Telegrams 1163 and 1169 from Vientiane and 889 to Vientiane (implementation measures): the days (FRUS 1964–68, XXVIII, doc. 36 and n.2).
+- cal.1962-10-18.middle-east-yemen: to read, FRUS 1961–63, XVIII, doc. 82.
+- cal.1964-05-07.middle-east-yemen: to read, FRUS 1964–68, XXI, doc. 336; cal.1964-04-29.canada: XII, doc. 319; cal.1964-04-28.vietnam-4: I, doc. 122.
+- cal.1964-04-22.vietnam-12: Public Papers 1963–64, pp. 519–20, Johnson's account on Apr. 23 of the breakfast (the reductions in nuclear materials).
