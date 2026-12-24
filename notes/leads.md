@@ -4947,3 +4947,10 @@ Undated in the book, for another source:
 - cal.1964-03-21.latin-america-panama: the statement and news conference of Mar. 21 in the Public Papers, 1963-64, I, 404-405 (cited by FRUS 1964-68, XXXI, doc. 401), not at hand.
 - XIII, doc. 12 n.2: whether Stikker announced his resignation on Apr. 3 (for the reader of April; cal.1964-03-18.europe-and-the-alliance).
 - The unprinted records named in the footnotes are registered as witnesses and stand "To check" on their entries.
+
+### FRUS of Mar. 19–20, 1964 (frus-1964-03-7-sonnet)
+
+- The days of the Chiefs of Mission Conference Chase attended (XXXI, 185 and 249; `cal.1964-03-19.latin-america-brazil-4`, `cal.1964-03-19.latin-america-chile`): Johnson Library, NSF, Country File, Latin America.
+- The day Laos and South Vietnam resumed relations (XXVIII, 17; `cal.1964-03-19.laos`): the press of Mar. 1964.
+- The day of Haikal's statement that the UAR knows war is impossible (XVIII, 31; `cal.1964-03-19.middle-east-dimona-2`): *al-Ahram*.
+- Who General Adams and McCafferty are as printed (XXII, 8; XXVI, 40): FRUS persons lists; McCafferty's memorandum, Johnson Library.

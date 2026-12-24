@@ -69,14 +69,15 @@ entries:
     date: '1964-04-01'
     thread: vietnam
     also: [laos]
-    c: 'Forrestal to Bundy: Laos and Cambodia in another of their "periodical states of jelly," "not the time to press against either of these countries," the more so "if we have any hope of laying a political base for direct pressure against the North."'
-    n: '[[w.preston-war-council]], 142. To check: Forrestal to Bundy, Apr. 1, 1964, NSF, Country File, Vietnam, box 3, LBJ Library (cited by [[w.preston-war-council]], 142 n.31). Names: Forrestal, Bundy.'
+    c: 'Forrestal to Bundy: Laos and Cambodia in another of their "periodical states of jelly," "not the time to press against either of these countries," the more so "if we have any hope of laying a political base for direct pressure against the North."{1} The Chiefs had raised cross-border operations that afternoon, surprisingly mildly, though Gen. Taylor, absent, may suggest early action; Sihanouk had just turned about again. Such a political base would be hard to lay while the world screamed at America beating two small neutral countries.{2}'
+    n: '[FRUS 1964–68, XXVIII, doc. 18](https://history.state.gov/historicaldocuments/frus1964-68v28/d18) (the memorandum quoted). [[w.preston-war-council]], 142. Check: FRUS 1964–68, XXVIII, doc. 18, quotes the memorandum: "Sihanouk having just made another turn-about, and Souvanna being in one of his periodical states of jelly". To check: Forrestal to Bundy, Apr. 1, 1964, NSF, Country File, Vietnam, box 3, LBJ Library (cited by [[w.preston-war-council]], 142 n.31). Names: Forrestal, Bundy, Taylor, Sihanouk.'
     src:
-      c: 9cc43440
+      c: 4ccaab0e
       rows:
-        - 'w.preston-war-council 142: all'
-        - 'via w.preston-war-council 142 n.31: all'
-    tags: [name:forrestal-michael-v, name:bundy-mcgeorge, a:polity:la, a:polity:kh]
+        - 'w.preston-war-council 142: 1'
+        - 'via w.preston-war-council 142 n.31: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v28/d18: 2'
+    tags: [name:forrestal-michael-v, name:bundy-mcgeorge, a:polity:la, a:polity:kh, name:taylor-maxwell, name:norodom-sihanouk]
     time_range:
       - 1964-04-01T14:00Z
       - 1964-04-01T22:00Z
@@ -530,6 +531,18 @@ entries:
     c: Khrushchev, in a message to Johnson, reviews the T-39 and RB-66 incidents and expresses his displeasure at the intrusions.
     n: '[FRUS 1964–68, XIV, doc. 16](https://history.state.gov/historicaldocuments/frus1964-68v14/d16). Made public: FRUS 1964–68, XIV (2001). To check: FRUS 1964–68, XIV, doc. 21 (cited by FRUS 1964–68, XIV, doc. 16). See [[cal.1964-01-28.soviet-union]]. Names: Khrushchev, Johnson. Check: the place.'
     tags: [name:khrushchev-nikita-s, name:johnson-lyndon-b]
+  - id: cal.1964-04-02.vietnam
+    when: Apr. 2
+    date: '1964-04-02'
+    time: 1964-04-02T17:35Z
+    thread: vietnam
+    also: [laos, cambodia]
+    follows:
+      - cal.1964-04-01.vietnam
+    c: Johnson with Rusk and McNamara, 12:35 to 2:54 p.m.; no record of the talk is found. Bundy's agenda had, fifth of six, cross-border operations into Laos and Cambodia.
+    n: '[FRUS 1964–68, XXVIII, doc. 18](https://history.state.gov/historicaldocuments/frus1964-68v28/d18) (the Daily Diary). Made public: FRUS 1964–68, XXVIII (1998). To check: Johnson Library, President''s Daily Diary, Apr. 2, 1964; FRUS 1964–68, I, 213–214, the full memorandum (cited by FRUS 1964–68, XXVIII, doc. 18). The order: after [[cal.1964-04-01.vietnam]], the agenda prepared Apr. 1 was for this meeting (FRUS 1964–68, XXVIII, doc. 18). See [[cal.1964-04-01.vietnam]]. Names: Johnson, Rusk, McNamara, McGeorge Bundy.'
+    tags: [name:johnson-lyndon-b, name:rusk-dean, name:mcnamara-robert-s, name:bundy-mcgeorge]
+    time_zone: America/New_York
   - id: cal.1964-04-03.latin-america
     when: Apr. 3
     date: '1964-04-03'
@@ -8715,6 +8728,14 @@ entries:
     c: Filing closes in Arkansas.
     n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1970–71. Check: the day as CQ gave it in November 1963; that it took place as announced.'
     tags: [state:ar, ok:fields-place]
+  - id: cal.1964-04-29.south-africa
+    when: Apr. 29
+    date: '1964-04-29'
+    thread: south-africa
+    also: [united-nations]
+    c: 'Verwoerd issues a White Paper: South Africa will not carry out the Odendaal plan''s broad apartheid proposals in South West Africa before the World Court judgment expected in 1965.'
+    n: '[FRUS 1964–68, XXIV, doc. 581](https://history.state.gov/historicaldocuments/frus1964-68v24/d581) (n.5). See [[cal.1964-03-19.south-africa]]; [[cal.1964-04-24.africa]]. Names: Verwoerd.'
+    tags: [name:verwoerd-hendrik-f]
   - id: cal.1964-04-30.robert-kennedy
     when: Apr. 30
     date: '1964-04-30'
