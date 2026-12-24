@@ -53,3 +53,21 @@ def test_a_row_whose_id_is_not_first_is_a_row(tmp_path):
     base = row("a", "A") + odd
     m, got = joined(tmp_path, base, row("a", "A") + row("m", "M") + odd, row("a", "A") + row("k", "K") + odd)
     assert {r["id"]: r.get("what") for r in yaml.safe_load(got)} == {"x.a": "A", "x.m": "M", "x.k": "K", "x.odd": "O"}
+
+
+def test_a_join_that_would_move_mains_ids_is_seen(tmp_path, monkeypatch):
+    import subprocess
+    monkeypatch.chdir(tmp_path)
+
+    def g(*a):
+        subprocess.run(["git", "-c", "user.name=t", "-c", "user.email=t@example.invalid", *a], check=True, capture_output=True)
+    g("init", "-q", "-b", "trunk")
+    g("commit", "-q", "--allow-empty", "-m", "base")
+    g("branch", "session")
+    g("commit", "-q", "--allow-empty", "-m", "published")
+    g("branch", "main")
+    g("checkout", "-q", "session")
+    g("commit", "-q", "--allow-empty", "-m", "read")
+    assert S.wrong_side("session", "main", "main")
+    assert not S.wrong_side("main", "session", "main")
+    assert not S.wrong_side("session", "trunk", "nowhere")
