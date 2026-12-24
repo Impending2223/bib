@@ -4913,18 +4913,38 @@ Undated in the book, for another source:
 - The talk on Cuba and Vietnam in the Johnson-Russell call of Mar. 9, not printed (XXXI, doc. 396): Johnson Library, Tape F64.16, Side B, PNO 3 (`cal.1964-03-09.latin-america`).
 - Whether Komer's "UAR/Israeli Missile Problem" paper of Mar. 6 (XVIII, doc. 27 n.4) is the paper of that title at `cal.1964-02-15.israel`.
 
+## FRUS of Mar. 10-12, 1964 (frus-1964-03-4, Sonnet reader, merged Dec. 24, 2026)
 
+- Johnson's remarks to the Inter-American Committee on the Alliance for Progress, Mar. 16 (Public Papers, 1963-64, I, 383-84): read the text; the lines rest on the passages FRUS quotes.
+- [[w.jorden-panama-odyssey]], 79-80: the Oval Office meeting of Mar. 12.
+- XXVII, 114: which Bundy spoke with Thanat; the entry carries a Check.
+- XVI, 24: who Barnes is (FRUS's text gives the surname alone); he has a register row of his own.
+- XXIV, 42: Komer's memorandum to Harriman is withheld whole; it stands among the Libya documents.
+- XXXII, 250: FRUS omits an item on Morocco from the memorandum; read the original. Its attachments point to documents 248 and 251, on another run's list.
+- XI, 19: the Joint Chiefs' JCSM of Mar. 5 is not found.
+- I, 76: no record of Johnson's meeting with Bohlen on Mar. 12.
+- XXXIII, 195: the statute H.R. 950 became, signed Mar. 26.
+- XXV, 26: FRUS's persons list gives Morarji Desai; the Desai of the talks is M. J. Desai, tagged so.
+
+## FRUS of Mar. 13-16, 1964 (frus-1964-03-5, Sonnet reader, merged Dec. 24, 2026)
+
+- cal.1964-03-16.laos: the CIA station chief in Saigon who reported Khiêm's call is not named in FRUS XXVIII, doc. 15.
+- cal.1964-04-06.space: which Karpov of the Soviet Embassy (Viktor P. Karpov has a register row; the document gives the surname alone; tagged mr-karpov).
+- cal.1964-03-12.angola-2: "Mr. Waller" of the Special Group minutes (tagged mr-waller; perhaps John Waller).
+- cal.1964-03-13.cambodia-2: "Spivack" signs the Phnom Penh telegram; tagged herb-spivack, whose row has no other use: whether it is the chargé.
+- cal.1964-03-17.vietnam-2, cal.1964-03-14.vietnam-5: Greene's and LeMay's papers are quoted only through the Joint Secretariat's history (FRUS I, doc. 82 n.3).
+- cal.1964-03-14.defense: the day in 1961 on which Kennedy continued Eisenhower's nuclear instructions is not given.
+- `cal.1961-01-18.intelligence-15` (NSCID 1 revised, XXXIII, doc. 196 n.3) and `cal.1961-01-18.intelligence-14` (NSCID 1 issued; unmerged patch frus-1966-09-4) may tell one unit: the merger of that patch to compare.
+- FRUS 1961-63, XI, docs. 352-353 (June 25-26, 1963): the Cuban note on overflights, the MiG 21 approaches, the Swiss message, the procedures agreed and State and INR's reading are untold beyond `cal.1963-06.cuba-3`.
 ## FRUS 1961-63, the documents of Dec. 7-9, 1961 (frus-1961-12-3, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1961-12-3-sonnet.md)
-
 ### National
 
 - Defense: the Special Group's memorandum on the Bissell task force report (printed, FRUS 1961–63, VII–IX supp., doc. 249), not found. cal.1961-12-08.defense.
+- Defense: the Bissell task force report, "Elements of U.S. Strategy To Deal with 'Wars of National Liberation'" (FRUS 1961–63, VIII, supplement), and the Special Group's memorandum on it, not found. cal.1961-12-08.defense.
 - Defense: McNamara to Kennedy, Dec. 7, and Kaysen's second memorandum of Dec. 9 on the fiscal 1963 budget (Kennedy Library, NSF). cal.1961-12.defense.
 - Intelligence: the marked attachment to Rusk's memorandum on covert funding of private organizations, not printed (XXV, doc. 94); what U. Alexis Johnson did with it.
 - Law of the sea: FRUS 1961–63, XXV, docs. 490, 494 and 496.
-
 ### Foreign
-
 - West New Guinea: the meetings at State of Dec. 8, of which no other record was found (XXIII, doc. 207 n.3).
 - Katanga: the enclosure with the Defense Department's views on U.N. operations (XX, doc. 153 n.4).
 - Berlin: Adenauer, *Erinnerungen, 1959–1963*, 118–133, on the Dec. 9, 1961 talk with de Gaulle and the communiqué (FRUS 1961–63, XIV, doc. 235 n.2). cal.1961-12-09.west-germany.
@@ -4935,7 +4955,6 @@ Undated in the book, for another source:
 - Ball Papers, Kennedy Library, telephone conversations of Oct. 2, Nov. 22 and Dec. 11, 1961. cal.1961-10-02.trade, cal.1961-11-22.trade, cal.1961-12-11.laos-3.
 
 ### Names
-
 - Santos, Aytona, Cruz, Nable and Press reports' Rodriguez and Romualdez are named by surname only (FRUS 1961-63, XXIII, doc. 362; cal.1961-12-09.philippines, -3, -4): their given names from a source of the span.
 - The U.S. Ambassador at the Malacanang farewell dinner of Dec. 7 is not named (cal.1961-12-07.philippines-4).
 - "Professor Schilling", Berlin's Senator for Economics after Hertz (XIV, doc. 237), probably Karl Schiller; not verified. cal.1961-12-12.berlin-and-vienna-13.
@@ -4971,3 +4990,37 @@ Undated in the book, for another source:
 - Circular airgram CA-715, Dec. 22, the draft resolution on Cuba (XII, doc. 126 n.3; cal.1961-12-22.cuba).
 - MC-96 and MC-95 (not found by FRUS; NATO Archives may hold them).
 - I, doc. 323 (Trueheart, Dec. 15) is in the reading list for another run and bears on the Saigon entries.
+## FRUS of Mar. 17-18, 1964 (frus-1964-03-6, Sonnet reader, merged Dec. 24, 2026)
+- cal.1964-03-21.latin-america-panama: the statement and news conference of Mar. 21 in the Public Papers, 1963-64, I, 404-405 (cited by FRUS 1964-68, XXXI, doc. 401), not at hand.
+- XIII, doc. 12 n.2: whether Stikker announced his resignation on Apr. 3 (for the reader of April; cal.1964-03-18.europe-and-the-alliance).
+- The unprinted records named in the footnotes are registered as witnesses and stand "To check" on their entries.
+### FRUS of Mar. 19–20, 1964 (frus-1964-03-7-sonnet)
+- The days of the Chiefs of Mission Conference Chase attended (XXXI, 185 and 249; `cal.1964-03-19.latin-america-brazil-4`, `cal.1964-03-19.latin-america-chile`): Johnson Library, NSF, Country File, Latin America.
+- The day Laos and South Vietnam resumed relations (XXVIII, 17; `cal.1964-03-19.laos`): the press of Mar. 1964.
+- The day of Haikal's statement that the UAR knows war is impossible (XVIII, 31; `cal.1964-03-19.middle-east-dimona-2`): *al-Ahram*.
+- Who General Adams and McCafferty are as printed (XXII, 8; XXVI, 40): FRUS persons lists; McCafferty's memorandum, Johnson Library.
+## From the reading of FRUS, Mar. 21-24, 1964 (1964-03-8, Dec. 23, 2026)
+- cal.1964-03-21.iraq: the days of Talbot's visit (the airgram's "Friday and Saturday" against Mar. 21-22); the enclosed memoranda of conversation (NARA, RG 59, Central Files 1964-66, ORG 7 NEA).
+- cal.1964-03-23.ghana-3: which Wilson Harriman meant; telegrams 793 and 794 from Accra.
+- cal.1964-03-24.latin-america-panama-2: the recording of Johnson and Bundy, Mar. 25, 7:32 p.m. (LBJ Library, tape F64.20).
+- cal.1964-03.cambodia, cal.1963-12.cambodia, cal.1964-01-28.cambodia: the days, and the records, of the early-March suggestion of an emissary, of the Paris session and of Butler's Jan. 28 position.
+## FRUS of Mar. 25-26, 1964 (frus-1964-03-9, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1964-03-9-sonnet.md)
+- The CIA study of the succession in the USSR (FRUS 1964-68, XIV, doc. 17), cited as to check on cal.1964-03-26.soviet-union-leadership: its date and judgments.
+- Seaborg, Journal, vol. 8, 126-71: Home's letter of Mar. 17 and Johnson's reply (cal.1964-03-17.testing).
+- State's circular telegram 1443 of Feb. 6, 1964 (ECIN 6 EFTA-US): what it says of the groupings (cal.1964-02-06.european-community).
+- The day of Alphand's call on Johnson before the Defferre meeting (cal.1964-03-24.vietnam-diplomacy): President's Daily Diary.
+- The day of the luncheon at which McNamara spoke of the Joint Staff studies (cal.1964-03-31.defense-2): Daily Diary.
+- Whether Khrushchev's words the Moscow embassy quotes are in the Kalinin speech of Feb. 27, 1963 (cal.1963-02-27.soviet-union): Pravda, Feb. 28, 1963.
+## FRUS of Mar. 27-31, 1964 (frus-1964-03-10, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1964-03-10-sonnet.md)
+#### Documents and files
+- FitzGerald's memoranda for the record of Mar. 28 and 31, 1964 (the Brazil meetings): NSC 303 Committee Files and CIA, Job 78-03041R.
+- The teletype conversation with Gordon, Mar. 31, 2:30 p.m., and Gordon's telegrams to Belo Horizonte, Brasília and São Paulo of the same day.
+- The report of the war game Sigma I-64 and its scenario (Johnson Library, JCS War Games).
+- U. Alexis Johnson's notes on the Special Group meeting of Apr. 2, 1964, and the memorandum of Jan. 24, 1964, on covert action against Cuba.
+- JCSM-117-63 and the Defense memorandum of Mar. 4, 1964, on very high-yield weapons (both not found by the volume).
+#### Books
+- Vernon Walters, *Silent Missions*, 386 on: his account of the days before the coup.
+- *Journal of Glenn T. Seaborg*, vol. 5, on the very high-yield proposal of 1963.
+- William H. Sullivan, *Obbligato*, 178–82: the war game, misdated 1963 by the volume's account.
+#### Records
+- Whether Khrushchev's secret journey to Rumania (XVII, 2: cal.1963.soviet-union-leadership-2) is the Bucharest meeting of cal.1963.soviet-union (the Presidium set it for June 24, 1963), against the report's note putting it in August: the Romanian and Presidium records.

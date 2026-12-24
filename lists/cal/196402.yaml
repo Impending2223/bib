@@ -422,16 +422,20 @@ entries:
     place: dry-tortugas
     thread: cuba
     also: [law-of-the-sea]
-    c: Guantanamo. The Coast Guard takes four Cuban fishing boats inside American waters off the Dry Tortugas; the crews held at Key West asking to prosecute them.{1} At 2:25 p.m. the *Lambda 33* radios Havana that it is east of the Tortugas, in "national water."{2} Havana has asked whether these are international waters, and answers the boat, "I understand."{3}
-    n: '[FRUS 1964–68, XXXII, doc. 238](https://history.state.gov/historicaldocuments/frus1964-68v32/d238) (the monitored exchange, quoted in the note of Feb. 8). [FRUS 1964–68, XXXII, doc. 228](https://history.state.gov/historicaldocuments/frus1964-68v32/d228) (editorial note). [[w.johnson-vantage-point]], 184–85. To check: [[w.leogrande-back-channel-to-cuba]]; [[w.bohning-castro-obsession]].'
+    c: The Coast Guard takes four Cuban fishing boats off East Key in the Dry Tortugas, 1.5–1.9 miles offshore, inside U.S. territorial waters, and detains the crews at Key West; on Feb. 3 Florida officials ask that they be turned over for possible prosecution under Florida law.{1} At 2:25 p.m. the *Lambda 33* radios Havana that it is east of the Tortugas.{2} Havana asks whether these are international waters; the boat answers that this is "national water," and Havana, "I understand."{3}
+    n: '[FRUS 1964–68, XXXII, doc. 238](https://history.state.gov/historicaldocuments/frus1964-68v32/d238) (the monitored exchange, quoted in the note of Feb. 8). [FRUS 1964–68, XXXII, doc. 228](https://history.state.gov/historicaldocuments/frus1964-68v32/d228) (editorial note: seized shortly after noon; the Florida request). [[w.johnson-vantage-point]], 184–85. To check: [[w.leogrande-back-channel-to-cuba]]; [[w.bohning-castro-obsession]]. The line follows FRUS 1964–68, XXXII, doc. 228.'
     src:
-      c: 4bd0c522
+      c: 901d008f
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v32/d228: 1'
         - 'w.johnson-vantage-point 184–85: 1'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v32/d238: 2, 3'
     tags: [a:place:dry-tortugas, a:place:key-west]
     short: Guantanamo's water
+    time_range:
+      - 1964-02-02T17:00Z
+      - 1964-02-02T19:25Z
+    time_zone: America/New_York
   - id: cal.1964-02-02.opinion
     when: Feb. 2
     date: '1964-02-02'
@@ -1271,6 +1275,35 @@ entries:
     c: 'Keeny to Bundy: he doubts that in the world’s eyes the internal fight much weakened the Geneva statement; the initiatives begun, if not left to die, could grow into interesting and conceivably negotiable proposals.'
     n: '[FRUS 1964–68, XI, doc. 5](https://history.state.gov/historicaldocuments/frus1964-68v11/d5). Made public: FRUS 1964–68, XI (1997). Names: Keeny, McGeorge Bundy.'
     tags: [name:keeny-spurgeon-m-jr, name:bundy-mcgeorge]
+  - id: cal.1964-02-03.cuba
+    when: Feb. 3
+    date: '1964-02-03'
+    time: 1964-02-04T00:10Z
+    place: washington
+    thread: cuba
+    follows:
+      - cal.1964-02-02.cuba
+    c: 'Mann to Johnson by telephone, 7:10 p.m.: the seizure of the four Cuban boats, a "little item" of interest. Johnson: "Well, it doesn''t amount to much one way or the other, does it?"'
+    n: '[FRUS 1964–68, XXXII, doc. 228](https://history.state.gov/historicaldocuments/frus1964-68v32/d228) (editorial note, from telephone notes). Made public: FRUS 1964–68, XXXII (2005). To check: recording, Tape F64.10, Side A, PNO 5, Johnson Library (cited by FRUS 1964–68, XXXII, doc. 228). See [[cal.1964-02-03.latin-america-panama]]. Names: Mann, Johnson.'
+    tags: [name:mann-thomas-c, name:johnson-lyndon-b, polity:us, polity:cu]
+    time_zone: America/New_York
+  - id: cal.1964-02-03.india-and-china-kashmir
+    when: Feb. 3
+    date: '1964-02-03'
+    place: new-york
+    thread: india-and-china-kashmir
+    also: [pakistan, united-nations]
+    c: The Security Council takes up Kashmir on Pakistan's January request, hearing Bhutto and Chagla to Feb. 17. Washington, less active than before, avoids a resolution it expects Moscow to veto and seeks a consensus statement, on communal harmony, renewed talks and mediation helped by the Secretary-General; most of the nine favor it, India rejects any mention of past proceedings and Pakistan withdraws, preferring even a vetoed resolution.
+    n: '[FRUS 1964–68, XXV, doc. 29](https://history.state.gov/historicaldocuments/frus1964-68v25/d29). The sessions run Feb. 3-17. See [[cal.1964-02-17.india-and-china-kashmir]]. Names: Bhutto, Chagla.'
+    tags: [name:bhutto-zulfikar-ali, name:chagla-mohammed-ali-currim]
+  - id: cal.1964-02-03.east-germany
+    when: Feb. 3–7
+    date: '1964-02-03'
+    thread: east-germany
+    also: [comecon]
+    c: The East German party's Central Committee plenum on economic and party-discipline problems; Ulbricht alludes to developing internal strains.
+    n: '[FRUS 1964–68, XVII, doc. 2](https://history.state.gov/historicaldocuments/frus1964-68v17/d2) (and n.9: reported in airgram A-517 from Berlin, Feb. 16). Made public: FRUS 1964–68, XVII (1996). To check: airgram A-517 from Berlin, Feb. 16, 1964, Department of State, Central Files, POL 2 GER E (cited by FRUS 1964–68, XVII, doc. 2). Names: Ulbricht.'
+    tags: [name:ulbricht-walter]
   - id: cal.1964-02-04.africa
     when: Feb. 4
     date: '1964-02-04'
@@ -1905,8 +1938,9 @@ entries:
     also: [law-of-the-sea]
     follows:
       - cal.1964-02-02.cuba
-    c: The United States, through the Swiss, tells Cuba in a note that the four Cuban fishing boats were apprehended within the territorial sea of the United States off East Key, Dry Tortugas.
-    n: '[FRUS 1964–68, XXXII, doc. 238](https://history.state.gov/historicaldocuments/frus1964-68v32/d238) (the note as that of Feb. 8 recalls it). Made public: FRUS 1964–68, XXXII (2005). To check: [FRUS 1964–68, XXXII, doc. 228](https://history.state.gov/historicaldocuments/frus1964-68v32/d228) (editorial note, cited by FRUS 1964–68, XXXII, doc. 238 n.2 for the note of Feb. 4). See [[cal.1964-02-02.cuba]]; [[cal.1964-02-08.cuba]]. Check: the place.'
+    c: The United States, through the Swiss ambassador in Havana, Stadelhofer, tells Cuba in a note that the four Cuban fishing boats were apprehended within the territorial sea of the United States off East Key, Dry Tortugas; two of the captains have admitted knowing they were in U.S. waters, and no Cuban boats have fished about the Dry Tortugas in five years.
+    n: '[FRUS 1964–68, XXXII, doc. 238](https://history.state.gov/historicaldocuments/frus1964-68v32/d238) (the note as that of Feb. 8 recalls it); [FRUS 1964–68, XXXII, doc. 228](https://history.state.gov/historicaldocuments/frus1964-68v32/d228) (editorial note: the ambassador; what the note asserted). Made public: FRUS 1964–68, XXXII (2005). See [[cal.1964-02-02.cuba]]; [[cal.1964-02-08.cuba]]. Names: Stadelhofer. Check: the place.'
+    tags: [name:stadelhofer-emil-a, polity:us, polity:cu, polity:ch]
   - id: cal.1964-02-04.vietnam-34a
     when: Feb. 4
     date: '1964-02-04'
@@ -1925,6 +1959,25 @@ entries:
     c: 'Green to Rusk, on reporting, which McNamara may raise: an interdepartmental Vietnam working group is reviewing the substance, presentation and frequency of assessments, overall and by province, and their staff and sources, with instructions to Saigon expected shortly; Defense has urged a State-Defense-CIA team to Saigon, resisted until Washington says what it finds weak.'
     n: '[FRUS 1964–68, I, doc. 35](https://history.state.gov/historicaldocuments/frus1964-68v01/d35) (item 6). Made public: FRUS 1964–68, I (1992). Names: Green, Rusk, McNamara.'
     tags: [name:green-marshall, name:rusk-dean, name:mcnamara-robert-s]
+  - id: cal.1964-02-04.hungary
+    when: Feb. 4
+    date: '1964-02-04'
+    place: budapest
+    thread: hungary
+    c: 'Cardinal Mindszenty writes the President from the U.S. Legation: his history, his view of his legal position, and his conditions for an agreement with Hungary on which he would leave.'
+    n: '[FRUS 1964–68, XVII, doc. 103](https://history.state.gov/historicaldocuments/frus1964-68v17/d103) (n.3). Made public: FRUS 1964–68, XVII (1996). To check: Cardinal Mindszenty to President Johnson, Feb. 4, Department of State, Hungarian Desk Files: Lot 75 D 45, January-June 1964 (cited by FRUS 1964–68, XVII, doc. 103 n.3). Names: Mindszenty.'
+    tags: [name:mindszenty-joseph]
+  - id: cal.1964-02-04.cuba-4
+    when: Feb. 4
+    date: '1964-02-04'
+    place: washington
+    thread: cuba
+    also: [czechoslovakia, law-of-the-sea]
+    follows:
+      - cal.1964-02-02.cuba
+    c: 'Zantovsky, counselor of the Czechoslovak Embassy, delivers Cuba''s protest to Crimmins, coordinator of Cuban affairs: the four boats were in international and traditional fishing waters; release the fishermen. Crimmins: "the apparent deliberate nature of the violation" "disturbed and puzzled us."'
+    n: '[FRUS 1964–68, XXXII, doc. 228](https://history.state.gov/historicaldocuments/frus1964-68v32/d228) (editorial note, from a memorandum of conversation). Made public: FRUS 1964–68, XXXII (2005). To check: memorandum of conversation, Feb. 4, 1964, National Archives, RG 59, Central Files 1964–66, POL 33–4 CUBA-US (cited by FRUS 1964–68, XXXII, doc. 228). Names: Zantovsky, Crimmins. Check: the place.'
+    tags: [name:zantovsky, name:crimmins-john-h, polity:cu, polity:us, polity:cs]
   - id: cal.1964-02-05.program
     when: Feb. 5
     date: '1964-02-05'
@@ -2725,7 +2778,7 @@ entries:
     thread: cuba
     also: [israel]
     c: Johnson in New York at the dinner of the Weizmann Institute of Science, the Waldorf-Astoria, an engagement accepted earlier.{1} He states that the United States has begun talks with Israel on joint research in using nuclear energy to desalt water.{2} In it, by Talbot, U.S. help with a study of desalting was offered to any interested country.{3}
-    n: '[FRUS 1964–68, XVIII, doc. 25](https://history.state.gov/historicaldocuments/frus1964-68v18/d25) (Talbot to Nasser, Mar. 3). [FRUS 1964–68, XVIII, doc. 13](https://history.state.gov/historicaldocuments/frus1964-68v18/d13) (n.3). Remarks at the Dinner of the Weizmann Institute of Science, [1963–64 Pub. Papers 270](https://www.govinfo.gov/content/pkg/PPP-1963-book2/pdf/PPP-1963-book2.pdf#page=354) (Feb. 6, 1964; the note, on [the American Presidency Project''s page](https://www.presidency.ucsb.edu/documents/remarks-new-york-city-the-dinner-the-weizmann-institute-science): the Grand Ballroom of the Waldorf-Astoria; no hour). [[w.johnson-vantage-point]], 185 (the trip). See [[cal.1964-02-05.cuba]]. Names: Johnson.'
+    n: '[FRUS 1964–68, XVIII, doc. 34](https://history.state.gov/historicaldocuments/frus1964-68v18/d34). [FRUS 1964–68, XVIII, doc. 25](https://history.state.gov/historicaldocuments/frus1964-68v18/d25) (Talbot to Nasser, Mar. 3). [FRUS 1964–68, XVIII, doc. 13](https://history.state.gov/historicaldocuments/frus1964-68v18/d13) (n.3). Remarks at the Dinner of the Weizmann Institute of Science, [1963–64 Pub. Papers 270](https://www.govinfo.gov/content/pkg/PPP-1963-book2/pdf/PPP-1963-book2.pdf#page=354) (Feb. 6, 1964; the note, on [the American Presidency Project''s page](https://www.presidency.ucsb.edu/documents/remarks-new-york-city-the-dinner-the-weizmann-institute-science): the Grand Ballroom of the Waldorf-Astoria; no hour). [[w.johnson-vantage-point]], 185 (the trip). See [[cal.1964-02-05.cuba]]. Names: Johnson.'
     src:
       c: ce44e588
       rows:
@@ -2733,6 +2786,7 @@ entries:
         - 'w.johnson-vantage-point 185: ?'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v18/d13: 2'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v18/d25: 3'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v18/d34: 1'
     tags: [name:johnson-lyndon-b, state:ny, city:nyc, ok:fields-time, a:place:new-york-city]
   - id: cal.1964-02-06.china-foreign
     when: Feb. 6
@@ -3036,6 +3090,35 @@ entries:
     c: 'Mann: without Zúñiga, López would probably lose some presidential ambition and opponents of a military candidacy (officers, the Liberals, much of the Nationalist Party) gain; the armed forces would almost certainly turn non-partisan once López is out of the running. A junta would weaken the MIL and make the transition government more efficient.'
     n: '[FRUS 1964–68, XXXI, doc. 72](https://history.state.gov/historicaldocuments/frus1964-68v31/d72). Made public: FRUS 1964–68, XXXI (2004). Names: Mann, Zúñiga, López Arellano.'
     tags: [name:mann-thomas-c, name:ricardo-zuniga-a, name:lopez-arellano-oswaldo]
+  - id: cal.1964-02-06.cuba-9
+    when: Feb. 6
+    date: '1964-02-06'
+    thread: cuba
+    c: 'Castro, at a press conference with foreign newsmen: "The Government of Cuba has repeatedly warned the United States of the consequences which may result from violations of our air space"; this arbitrary act "may create problems and incidents."'
+    n: '[FRUS 1964–68, XXXII, doc. 251](https://history.state.gov/historicaldocuments/frus1964-68v32/d251). Names: Castro.'
+    tags: [name:castro-ruz-fidel, polity:cu, polity:us]
+  - id: cal.1964-02-06.cuba-10
+    when: Feb. 6
+    date: '1964-02-06'
+    thread: cuba
+    follows:
+      - cal.1964-02-06.cuba
+    c: Johnson alerts his top national security officials to the cut in Guantánamo's water and sets a working group to meet the next morning.
+    n: '[FRUS 1964–68, XXXII, doc. 228](https://history.state.gov/historicaldocuments/frus1964-68v32/d228) ("That night"). Made public: FRUS 1964–68, XXXII (2005). Names: Johnson.'
+    tags: [name:johnson-lyndon-b, polity:us, polity:cu, ok:fields-place]
+    time_band: night
+    time_range:
+      - 1964-02-07T00:00Z
+      - 1964-02-07T05:00Z
+    time_zone: America/New_York
+  - id: cal.1964-02-06.european-community
+    when: Feb. 6
+    date: '1964-02-06'
+    place: washington
+    thread: european-community
+    also: [trade]
+    c: State sends posts a circular on Kennedy Round groupings such as EFTA with the EEC against the United States, or the United States with EFTA against the EEC.
+    n: '[FRUS 1964–68, XIII, doc. 13](https://history.state.gov/historicaldocuments/frus1964-68v13/d13) (the Mar. 26 circular''s reference and n.5). Made public: FRUS 1964–68, XIII (1995). To check: circular telegram of Feb. 6, 1964, Central Files, ECIN 6 EFTA–US (cited by FRUS 1964–68, XIII, doc. 13 n.5). Check: what the circular says of the groupings; the place.'
   - id: cal.1964-02-07.economy
     when: Feb. 7
     date: '1964-02-07'
@@ -3122,8 +3205,10 @@ entries:
     place: washington
     thread: cuba
     also: [robert-kennedy, law-of-the-sea]
+    follows:
+      - cal.1964-02-07.cuba-39
     c: 'The White House, the Cabinet Room, 9 a.m., Rusk presiding, on the fishing boats and Guantánamo''s water; McNamara, Ball, Robert Kennedy, Taylor, Bundy, Mann and McCone among those there.{1} Rusk: the seven juveniles back to Cuba; a stiff fine for the captain and the boat seized. McCone: cut the water pipes. Mann: deny the Cubans the base''s $5 million in wages, but dismiss no workers unless there is sabotage.{2} The President joins at about 10:05: using their own water "a mild slap on the wrist"; every firm move short of war to be studied, and the group to meet again at 4.{3}'
-    n: 'Valenti''s notes of the meeting at 9 a.m., [FRUS 1964–68, XXXII, doc. 229](https://history.state.gov/historicaldocuments/frus1964-68v32/d229) (the Cabinet Room; the President joins at about 10:05 a.m., by the Daily Diary, n.2). To check: Robert Kennedy, oral history interview by John Bartlow Martin, May 14, 1964, I, 34, JFK Library (cited by [[w.schlesinger-robert-kennedy-and-his]], 636 n.75). See [[cal.1964-02-06.cuba]]. Names: Rusk, McNamara, Ball, Robert Kennedy, Taylor, Bundy, Mann, McCone, Johnson.'
+    n: 'Valenti''s notes of the meeting at 9 a.m., [FRUS 1964–68, XXXII, doc. 229](https://history.state.gov/historicaldocuments/frus1964-68v32/d229) (the Cabinet Room; the President joins at about 10:05 a.m., by the Daily Diary, n.2). The order: after [[cal.1964-02-07.cuba-39]], [FRUS 1964–68, XXXII, doc. 228](https://history.state.gov/historicaldocuments/frus1964-68v32/d228) ("Shortly before the meeting was to begin"). To check: Robert Kennedy, oral history interview by John Bartlow Martin, May 14, 1964, I, 34, JFK Library (cited by [[w.schlesinger-robert-kennedy-and-his]], 636 n.75). See [[cal.1964-02-06.cuba]]. Names: Rusk, McNamara, Ball, Robert Kennedy, Taylor, Bundy, Mann, McCone, Johnson.'
     src:
       c: '19035268'
       rows:
@@ -3859,6 +3944,16 @@ entries:
     c: 'Dobrynin to Thompson: when was the radio message sent? Why were the boats not simply ordered out, as he understood was first done before they went to Florida? He cites a *New York Times* editorial that Florida is making foreign policy and understands no federal law was broken; defectors may say what makes them welcome. The Czech consul told the Soviet one the Cubans had not been fishing there; some captains admit being in American waters, for quiet water to rest. Thompson: at least some were fishing, being checked. Dobrynin hopes nothing makes it worse.'
     n: '[FRUS 1964–68, XXXII, doc. 233](https://history.state.gov/historicaldocuments/frus1964-68v32/d233). Made public: FRUS 1964–68, XXXII (2005). See [[cal.1964-02-07.cuba-13]]. Names: Dobrynin, Thompson.'
     tags: [name:dobrynin-anatoly, name:thompson-llewellyn-e]
+  - id: cal.1964-02-07.cuba-39
+    when: Feb. 7
+    date: '1964-02-07'
+    time: 1964-02-07T14:00Z
+    place: washington
+    thread: cuba
+    c: 'Johnson to McNamara by telephone, 9 a.m., before the meeting on Guantánamo. McNamara: "I don''t think we can do nothing here"; the water cannot be turned off with no answer but putting the crews through the courts and sending them back; a working group should lay out the whole series of options within the hour. Johnson: "Is there much we can do? I thought we''d done nearly everything on Cuba?" McNamara: "there are many things we can do"; wells, evaporators, tanks and tanker ships can replace the water.'
+    n: '[FRUS 1964–68, XXXII, doc. 228](https://history.state.gov/historicaldocuments/frus1964-68v32/d228) (editorial note, from the recording). Made public: FRUS 1964–68, XXXII (2005). To check: recording, Tape F64.11, Side A, PNO 6, Johnson Library (cited by FRUS 1964–68, XXXII, doc. 228). Names: Johnson, McNamara.'
+    tags: [name:johnson-lyndon-b, name:mcnamara-robert-s, polity:us, polity:cu]
+    time_zone: America/New_York
   - id: cal.1964-02-08.women
     when: Feb. 8
     date: '1964-02-08'
@@ -4320,6 +4415,23 @@ entries:
     c: 'Mann, in the same message: the Rio Treaty''s General Committee has named five states (Mexico, Paraguay, Uruguay, Brazil, Costa Rica) to mediate and investigate. Sánchez Gavito says the strategy is to go slow on the inquiry and push mediation toward restored relations and bilateral talks; the OAS agrees it should be present in Panama City, and the five are to go soon, he estimating a week or ten days there.'
     n: '[FRUS 1964–68, XXXI, doc. 388](https://history.state.gov/historicaldocuments/frus1964-68v31/d388). Made public: FRUS 1964–68, XXXI (2004). See [[cal.1964-02-08.latin-america-panama]]. Names: Mann, Sánchez Gavito.'
     tags: [name:mann-thomas-c, name:sanchez-gavito-vicente]
+  - id: cal.1964-02-08.intelligence
+    when: Feb. 8
+    date: '1964-02-08'
+    place: washington
+    thread: intelligence
+    also: [defense]
+    c: McGeorge Bundy asks Defense for its views by Mar. 10 on recommendations 1, 2, 3 and 5 of the President's Foreign Intelligence Advisory Board, and for a joint report with the CIA director on recommendation 7.
+    n: '[FRUS 1964–68, XXXIII, doc. 195](https://history.state.gov/historicaldocuments/frus1964-68v33/d195) (n.2 (not found)). Made public: FRUS 1964–68, XXXIII (2004). Names: McGeorge Bundy.'
+    tags: [name:bundy-mcgeorge]
+  - id: cal.1964-02-08.israel
+    when: Feb. 8
+    date: '1964-02-08'
+    place: washington
+    thread: israel
+    c: 'Deputy Under Secretary U. Alexis Johnson asks Vance by letter whether to sell Israel tanks: whether Arab and Israeli forces are badly out of balance, and on Israel''s need for more and newer tanks or antitank weapons instead.'
+    n: '[FRUS 1964–68, XVIII, doc. 28](https://history.state.gov/historicaldocuments/frus1964-68v18/d28) (n.2 (not printed)). Made public: FRUS 1964–68, XVIII (2000). To check: U. Alexis Johnson to Vance, Feb. 8, 1964, Washington National Records Center, RG 330, OSD Files, Israel 470 (cited by FRUS 1964–68, XVIII, doc. 28 n.2). Names: U. Alexis Johnson, Vance.'
+    tags: [name:johnson-u-alexis, name:vance-cyrus]
   - id: cal.1964-02-09.europe-and-the-alliance-cyprus
     when: Feb. 9–14
     date: '1964-02-09'
@@ -5287,8 +5399,13 @@ entries:
     place: rome
     thread: space
     also: [europe-and-the-alliance, canada]
-    c: The European Conference on Satellite Communications, 22 governments, meets in Rome with the United States and Canada.
-    n: '[FRUS 1964–68, XXXIV, doc. 63](https://history.state.gov/historicaldocuments/frus1964-68v34/d63) (the invitation and agenda; n.1). Check: that it met as announced; the paper was written before it.'
+    c: The European Conference on Satellite Communications, 22 governments, meets in Rome with the United States and Canada.{1} The Europeans propose that a group come to the United States to negotiate in mid-March or early April; the Americans agree.{2}
+    n: '[FRUS 1964–68, XXXIV, doc. 65](https://history.state.gov/historicaldocuments/frus1964-68v34/d65). [FRUS 1964–68, XXXIV, doc. 63](https://history.state.gov/historicaldocuments/frus1964-68v34/d63) (the invitation and agenda; n.1). Check: that it met as announced; the paper was written before it.'
+    src:
+      c: 8070ec5c
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v34/d63: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v34/d65: 2'
   - id: cal.1964-02-10.cyprus-2
     when: Feb. 10
     date: '1964-02-10'
@@ -6147,6 +6264,17 @@ entries:
     thread: testing
     c: The Acting Assistant Secretary of Defense for International Security Affairs asks the Joint Chiefs for comments on an Arms Control and Disarmament Agency paper on verifying a freeze on strategic nuclear vehicles.
     n: '[FRUS 1964–68, XI, doc. 12](https://history.state.gov/historicaldocuments/frus1964-68v11/d12) (para. 1; n.2, the memorandum not found). Made public: FRUS 1964–68, XI (1997). Check: the place.'
+  - id: cal.1964-02-11.israel
+    when: Feb. 11
+    date: '1964-02-11'
+    place: washington
+    thread: israel
+    also: [defense]
+    follows:
+      - cal.1964-02-08.israel
+    c: Vance asks the Joint Chiefs for their views on Johnson's questions on tanks for Israel.
+    n: '[FRUS 1964–68, XVIII, doc. 28](https://history.state.gov/historicaldocuments/frus1964-68v18/d28) (n.2 (not printed)). Made public: FRUS 1964–68, XVIII (2000). To check: Vance to the Chairman of the Joint Chiefs, Feb. 11, 1964, Washington National Records Center, RG 330, OSD Files, Israel 470 (cited by FRUS 1964–68, XVIII, doc. 28 n.2). Names: Vance, U. Alexis Johnson.'
+    tags: [name:vance-cyrus, name:johnson-u-alexis]
   - id: cal.1964-02-12.opinion
     when: Feb. 12
     date: '1964-02-12'
@@ -7633,6 +7761,14 @@ entries:
     c: 'Mann to Rusk: signing the civil air agreement would undermine efforts to isolate Cuba and make it harder to get Latin American and African states to deny bloc aircraft landing and overflight.'
     n: '[FRUS 1964–68, XIV, doc. 15](https://history.state.gov/historicaldocuments/frus1964-68v14/d15) (n.4). Made public: FRUS 1964–68, XIV (2001). To check: Mann''s memorandum, AV 4 US–USSR (cited by FRUS 1964–68, XIV, doc. 15 n.4). Names: Mann, Rusk.'
     tags: [name:mann-thomas-c, name:rusk-dean]
+  - id: cal.1964-02-13.east-germany
+    when: Feb. 13
+    date: '1964-02-13'
+    thread: east-germany
+    also: [comecon, west-germany]
+    c: 'Neues Deutschland prints Horst Sindermann''s politburo report: problems from Czechoslovakia''s de-Stalinization; without naming them, an attack on Poland, Rumania and Hungary for economic agreements with Bonn that for trade count West Berlin part of West Germany, and by implication on the USSR; Bulgaria and Czechoslovakia told not to sign.'
+    n: '[FRUS 1964–68, XVII, doc. 2](https://history.state.gov/historicaldocuments/frus1964-68v17/d2) (and n.8). To check: Neues Deutschland, Feb. 13, 1964 (cited by FRUS 1964–68, XVII, doc. 2). Names: Sindermann.'
+    tags: [name:horst-sindermann, ok:fields-place]
   - id: cal.1964-02-14.vietnam
     when: Feb. 14
     date: '1964-02-14'
@@ -7984,7 +8120,7 @@ entries:
     place: washington
     thread: defense
     c: 'The Joint Chiefs'' plan for fiscal 1969–71, parts I to V approved: Taylor sends it McNamara on Feb. 14 as guidance to the unified and specified commands, stating purposes, the threat, military objectives, strategic concept and basic tasks; Part VI, the force tables, to follow on March 16; it is meant as military advice for the fiscal 1966 budget.'
-    n: '[FRUS 1964–68, X, doc. 12](https://history.state.gov/historicaldocuments/frus1964-68v10/d12). The paper, undated, is the record; Taylor''s covering memorandum is quoted in the note; Parts III–V and Annexes A–L not printed; a Sept. 5, 1963, memorandum by Forbes attached. Made public: FRUS 1964–68, X (2001). To check: Taylor to McNamara, CM–1181–64, Feb. 14, 1964; Part VI of JSOP–69, JCS Files, 3130 (16 Sep 63) Sec 4A–6A (cited by FRUS 1964–68, X, doc. 12 n.1). Names: McNamara, Taylor, Forbes.'
+    n: '[FRUS 1964–68, X, doc. 21](https://history.state.gov/historicaldocuments/frus1964-68v10/d21) (the Feb. 14 transmittal; Part VI). [FRUS 1964–68, X, doc. 12](https://history.state.gov/historicaldocuments/frus1964-68v10/d12). The paper, undated, is the record; Taylor''s covering memorandum is quoted in the note; Parts III–V and Annexes A–L not printed; a Sept. 5, 1963, memorandum by Forbes attached. Made public: FRUS 1964–68, X (2001). To check: Taylor to McNamara, CM–1181–64, Feb. 14, 1964; Part VI of JSOP–69, JCS Files, 3130 (16 Sep 63) Sec 4A–6A (cited by FRUS 1964–68, X, doc. 12 n.1). Names: McNamara, Taylor, Forbes.'
     tags: [name:taylor-maxwell, name:mcnamara-robert-s, name:r-c-forbes]
   - id: cal.1964-02-14.defense-2
     when: Feb. 14
@@ -8367,6 +8503,14 @@ entries:
     also: [south-asia]
     c: East Germany and Ceylon sign a consular exchange agreement.
     n: '[FRUS 1964–68, XV, doc. 16](https://history.state.gov/historicaldocuments/frus1964-68v15/d16) (n.3).'
+  - id: cal.1964-02-14.middle-east-dimona
+    when: Feb. 14
+    date: '1964-02-14'
+    thread: middle-east-dimona
+    also: [israel, press-and-broadcasting]
+    c: The Jewish Observer carries "Dimona Report Studies", referring to a top secret report by American experts on the potential of the Dimona reactor; a visit is implied to those who knew of the earlier inspection.
+    n: '[FRUS 1964–68, XVIII, doc. 31](https://history.state.gov/historicaldocuments/frus1964-68v18/d31) (the note for information). To check: Jewish Observer, Feb. 14, 1964, "Dimona Report Studies".'
+    tags: [ok:fields-place]
   - id: cal.1964-02-15.europe-and-the-alliance-cyprus
     when: Feb. 15
     date: '1964-02-15'
@@ -9022,6 +9166,13 @@ entries:
     thread: hungary
     c: The Budapest legation writes of its lists of families to be reunited from Hungary, to be submitted when negotiations open.
     n: '[FRUS 1964–68, XVII, doc. 102](https://history.state.gov/historicaldocuments/frus1964-68v17/d102) (paragraph 6; n.6: airgram A–301). Made public: FRUS 1964–68, XVII (1996). To check: airgram A–301, Feb. 16, 1964, Department of State, Central Files, PT 9–11 HUNG (cited by FRUS 1964–68, XVII, doc. 102 n.6).'
+  - id: cal.1964-02-16.congo
+    when: Feb. 16
+    date: '1964-02-16'
+    place: leopoldville
+    thread: congo
+    c: The Leopoldville embassy lists equipment for the Congolese army against the Kwilu insurgency.
+    n: '[FRUS 1964–68, XXIII, doc. 161](https://history.state.gov/historicaldocuments/frus1964-68v23/d161) (Harriman''s letter, n.2). Made public: FRUS 1964–68, XXIII (2013). To check: Leopoldville telegram 1580, Feb. 16, Central Files, POL 23–9 THE CONGO (cited by FRUS 1964–68, XXIII, doc. 161 n.2).'
   - id: cal.1964-02-17.court
     when: Feb. 17
     date: '1964-02-17'
@@ -9462,9 +9613,14 @@ entries:
     place: new-york
     thread: india-and-china-kashmir
     also: [pakistan, united-nations]
-    c: Bhutto asks the Security Council to postpone the Kashmir debate so he can return to Karachi for consultations and new instructions, and it does; he joins Zhou Enlai's party as the visit to Pakistan begins Feb. 18.
-    n: '[FRUS 1964–68, XXV, doc. 16](https://history.state.gov/historicaldocuments/frus1964-68v25/d16) (n.2). To check: telegram 3114 from USUN, Feb. 17; telegram 1588 from Karachi, Feb. 25 (both cited by FRUS 1964–68, XXV, doc. 16 n.2). Names: Bhutto, Zhou Enlai.'
-    tags: [name:bhutto-zulfikar-ali, name:zhou-enlai]
+    c: Bhutto asks the Security Council to postpone the Kashmir debate so he can return to Karachi for consultations and new instructions, and it does; he joins Zhou Enlai's party as the visit to Pakistan begins Feb. 18.{1} By Buffum's account, Bhutto moved the adjournment abruptly, ostensibly to consult, apparently to host Zhou.{2}
+    n: '[FRUS 1964–68, XXV, doc. 29](https://history.state.gov/historicaldocuments/frus1964-68v25/d29). [FRUS 1964–68, XXV, doc. 16](https://history.state.gov/historicaldocuments/frus1964-68v25/d16) (n.2). To check: telegram 3114 from USUN, Feb. 17; telegram 1588 from Karachi, Feb. 25 (both cited by FRUS 1964–68, XXV, doc. 16 n.2). Names: Bhutto, Zhou Enlai, Buffum.'
+    src:
+      c: eaeab9c6
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v25/d16: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v25/d29: 2'
+    tags: [name:bhutto-zulfikar-ali, name:zhou-enlai, name:buffum-william-b]
   - id: cal.1964-02-17.cyprus-6
     when: Feb. 17
     date: '1964-02-17'
@@ -11555,6 +11711,58 @@ entries:
     c: McGhee reports to State on his talks with Erhard just before and just after Erhard's with de Gaulle.
     n: '[FRUS 1964–68, XV, doc. 15](https://history.state.gov/historicaldocuments/frus1964-68v15/d15) (n.2, telegram 2993 from Bonn, Feb. 20, not printed; see also FRUS 1964–68, XV, docs. 11 and 12). Made public: FRUS 1964–68, XV (1999). To check: telegram 2993 from Bonn, Feb. 20, 1964, State, Central Files, Country File, Germany, Berlin. Names: McGhee, Erhard, de Gaulle. Check: the day of the talk after Erhard''s with de Gaulle.'
     tags: [name:mcghee-george-c, name:erhard-ludwig, name:de-gaulle-charles]
+  - id: cal.1964-02-20.italy
+    when: Feb. 20–Mar. 9
+    date: '1964-02-20'
+    thread: italy
+    c: 'Calls by the sources on Italian officers, Feb. 20 to Mar. 9. De Lorenzo, commanding the Carabinieri: fairly hopeful in January, no longer; a "supine" government is leading to discrimination, strikes, lockouts and mass demonstrations. Not a coup, but responsible leaders must decide: if the Moro government goes on so, the country goes Communist by default, and men like him become "the usual refugees." Firmness now, while the Carabinieri can still command; demonstrators to be met firmly, even at the cost of casualties.'
+    n: '[FRUS 1964–68, XII, doc. 95](https://history.state.gov/historicaldocuments/frus1964-68v12/d95). Made public: FRUS 1964–68, XII (2001). Names: De Lorenzo, Moro.'
+    tags: [name:de-lorenzo-giovanni, name:moro-aldo, polity:it]
+  - id: cal.1964-02-20.italy-2
+    when: Feb. 20–Mar. 9
+    date: '1964-02-20'
+    thread: italy
+    part_of: cal.1964-02-20.italy
+    c: De Lorenzo would have a government under Leone, Merzagora or Taviani, a "Government of National Salvation", or a revitalized Moro cabinet with backbone; Moro and others must see it is time to decide. He has appointments to put this to President Segni and to Merzagora. The military, he implies, may share his views but stay out; big industrialists are concerned and frustrated; his own patience is wearing thin; in many quarters he has found much support.
+    n: '[FRUS 1964–68, XII, doc. 95](https://history.state.gov/historicaldocuments/frus1964-68v12/d95). Made public: FRUS 1964–68, XII (2001). See [[cal.1964-02-20.italy]]. Names: De Lorenzo, Leone, Merzagora, Taviani, Moro, Segni.'
+    tags: [name:de-lorenzo-giovanni, name:leone-giovanni, name:cesare-merzagora, name:taviani-paolo-emilio, name:moro-aldo, name:segni-antonio, polity:it]
+  - id: cal.1964-02-20.italy-3
+    when: Feb. 20–Mar. 9
+    date: '1964-02-20'
+    thread: italy
+    c: 'A SIFAR officer, depressed by a talk the day before with Umberto Ortolani, head of the state employees'' housing institute: some 25,000 building workers to be laid off within two months, and demonstrations; Pieraccini, Public Works, able and honest but tied by those round him. The officer: finance and business confirm it; Olivetti is trying to get Pella as president to raise investors'' confidence; the government will fall before long, perhaps within two months, as well now as later.'
+    n: '[FRUS 1964–68, XII, doc. 95](https://history.state.gov/historicaldocuments/frus1964-68v12/d95). Made public: FRUS 1964–68, XII (2001). Names: Ortolani, Pieraccini, Pella.'
+    tags: [name:umberto-ortolani, name:pieraccini, name:pella-giuseppe, polity:it]
+  - id: cal.1964-02-20.italy-4
+    when: Feb. 20–Mar. 9
+    date: '1964-02-20'
+    thread: italy
+    c: 'Col. Renzo Rocca of SIFAR''s economic intelligence, fresh from a talk with its chief, Gen. Egidio Viggiani: the situation is not good and not improving, and certain changes are essential. Rocca has long blamed capital flight on distrust of the center-left government.'
+    n: '[FRUS 1964–68, XII, doc. 95](https://history.state.gov/historicaldocuments/frus1964-68v12/d95). Made public: FRUS 1964–68, XII (2001). Names: Rocca, Viggiani.'
+    tags: [name:renzo-rocca, name:egidio-viggiani, polity:it]
+  - id: cal.1964-02-20.italy-5
+    when: Feb. 20–Mar. 9
+    date: '1964-02-20'
+    thread: italy
+    c: 'Viggiani, chief of SIFAR, broadly with De Lorenzo though less gloomy: not bad at present, but the danger great, forceful economic and financial measures needed, or a collapse that would serve only the Communists. A new government with technicians: Menichella for finance, an industrialist for commerce, politicians only of proven competence. Demonstrations should be stopped now, even at a few casualties, which would settle the public; the forces of order can still control, but may not if things slip further.'
+    n: '[FRUS 1964–68, XII, doc. 95](https://history.state.gov/historicaldocuments/frus1964-68v12/d95). Made public: FRUS 1964–68, XII (2001). Names: Viggiani, De Lorenzo, Menichella.'
+    tags: [name:egidio-viggiani, name:de-lorenzo-giovanni, name:donato-menichella, polity:it]
+  - id: cal.1964-02-20.italy-6
+    when: Feb. 20–Mar. 9
+    date: '1964-02-20'
+    thread: italy
+    part_of: cal.1964-02-20.italy-5
+    c: 'Viggiani on leaders: Moro timorous and vacillating, playing into Communist hands in dealings with the CGIL on labor, pitiful on television; Taviani, Leone and Merzagora, the names mentioned, none good; Pacciardi, lately out of the Republican Party, has no following; Emilio Colombo too young; Fanfani the most capable, strongly anti-Communist for all his opportunism. A new government is needed soon, with austerity, curbs on capital flight, perhaps foreign loans, and no more ground to the Communists.'
+    n: '[FRUS 1964–68, XII, doc. 95](https://history.state.gov/historicaldocuments/frus1964-68v12/d95). Made public: FRUS 1964–68, XII (2001). See [[cal.1964-02-20.italy-5]]. Names: Viggiani, Moro, Taviani, Leone, Merzagora, Pacciardi, Colombo, Fanfani.'
+    tags: [name:egidio-viggiani, name:moro-aldo, name:taviani-paolo-emilio, name:leone-giovanni, name:cesare-merzagora, name:randolfo-pacciardi, name:colombo-emilio, name:fanfani-amintore, polity:it, ok:fields-place]
+  - id: cal.1964-02-20.vietnam-diplomacy
+    when: Feb. 20
+    date: '1964-02-20'
+    thread: vietnam-diplomacy
+    also: [france]
+    c: The Viet Cong, in an official communication, says it "approves particularly President De Gaulle's proposal to establish a regime of neutrality in South Viet-Nam," Lodge recalls.
+    n: '[FRUS 1964–68, I, doc. 94](https://history.state.gov/historicaldocuments/frus1964-68v01/d94). Made public: FRUS 1964–68, I (1992). Names: Lodge, de Gaulle. Check: the communication itself and where it was issued.'
+    tags: [name:lodge-henry-cabot, name:de-gaulle-charles]
   - id: cal.1964-02-21.vietnam
     when: Feb. 21
     date: '1964-02-21'
@@ -12797,6 +13005,13 @@ entries:
     c: Khrushchev writes Haile Selassie, concerned at Somali charges that Ethiopia was carrying out air attacks on Somali territory from French and British airfields.
     n: '[FRUS 1964–68, XXIV, doc. 287](https://history.state.gov/historicaldocuments/frus1964-68v24/d287). Made public: FRUS 1964–68, XXIV (1999). Names: Khrushchev, Haile Selassie. Check: the place.'
     tags: [name:khrushchev-nikita-s, name:haile-selassie-i]
+  - id: cal.1964-02-22.italy
+    when: Feb. 22
+    date: '1964-02-22'
+    thread: italy
+    also: [europe-and-the-alliance]
+    c: Italy takes stabilization measures that shock the country and become the subject of lively discussion, to free resources for exports and investment.
+    n: '[FRUS 1964–68, XII, doc. 93](https://history.state.gov/historicaldocuments/frus1964-68v12/d93) (Carli''s account).'
   - id: cal.1964-02-23.opinion
     when: Feb. 23
     date: '1964-02-23'
@@ -13705,6 +13920,14 @@ entries:
     c: 'White House staff meeting. Bundy: about time to act against Sukarno and begin cutting economic aid; an unpopular position, the Attorney General probably disagreeing, and he perhaps to be talked out of it, but the United States cannot go on supporting Sukarno as he behaves.'
     n: '[FRUS 1964–68, XXVI, doc. 34](https://history.state.gov/historicaldocuments/frus1964-68v26/d34) (n.2, Col. William Y. Smith''s account of the Feb. 24 meeting). Made public: FRUS 1964–68, XXVI (2000). Names: McGeorge Bundy, Sukarno, Robert Kennedy.'
     tags: [name:bundy-mcgeorge, name:sukarno, name:kennedy-robert-f, polity:id]
+  - id: cal.1964-02-24.trade
+    when: Feb. 24
+    date: '1964-02-24'
+    place: washington
+    thread: trade
+    c: Hodges writes McGeorge Bundy on the beet harvester license (the Commerce argument).
+    n: '[FRUS 1964–68, IX, doc. 151](https://history.state.gov/historicaldocuments/frus1964-68v09/d151) (n.4 (not found)). Made public: FRUS 1964–68, IX (1997). To check: Hodges to McGeorge Bundy, Feb. 24 (not found) (cited by FRUS 1964–68, IX, doc. 151 n.4). Names: Hodges, McGeorge Bundy. Check: that this is the Tab 2 of Bundy''s memorandum, as the editors think.'
+    tags: [name:hodges-luther-h, name:bundy-mcgeorge]
   - id: cal.1964-02-25.desegregation-schools-chicago
     when: Feb. 25
     date: '1964-02-25'
@@ -15994,6 +16217,15 @@ entries:
     c: Williams sends Harriman a memorandum of points for Mahoney to make in his talk with Nkrumah, apparently the basis of the instructions cabled to Accra.
     n: '[FRUS 1964–68, XXIV, doc. 244](https://history.state.gov/historicaldocuments/frus1964-68v24/d244) (n.2). Made public: FRUS 1964–68, XXIV (1999). To check: Williams to Harriman, Feb. 27, 1964, Central Files, POL GHANA–US (cited by FRUS 1964–68, XXIV, doc. 244 n.2). See [[cal.1964-03-02.ghana]]. Names: Williams, Harriman, Mahoney, Nkrumah.'
     tags: [name:williams-g-mennen, name:harriman-w-averell, name:mahoney-william-p-jr, name:nkrumah-kwame]
+  - id: cal.1964-02-27.latin-america-brazil
+    when: Feb. 27
+    date: '1964-02-27'
+    place: rio-de-janeiro
+    thread: latin-america-brazil
+    also: [intelligence]
+    c: Gordon reports he has reviewed possible lines of covert action on the situation in a draft contingency paper and suggests the Special Group take them up on Mar. 19. The group does not meet while he is in Washington.
+    n: '[FRUS 1964–68, XXXI, doc. 185](https://history.state.gov/historicaldocuments/frus1964-68v31/d185) (n.3). Made public: FRUS 1964–68, XXXI (2004). To check: telegram 1805 from Rio de Janeiro, Feb. 27 (cited by FRUS 1964–68, XXXI, doc. 185 n.3). Names: Gordon. Check: the place.'
+    tags: [name:gordon-lincoln]
   - id: cal.1964-02-28.legislatures-wi
     when: Feb. 28
     date: '1964-02-28'
@@ -16668,6 +16900,22 @@ entries:
     c: Brandt, on television, calls for the West German authorities to reach basic agreement on policy, the Berlin passes among its questions.
     n: '[FRUS 1964–68, XV, doc. 18](https://history.state.gov/historicaldocuments/frus1964-68v15/d18) (n.5). To check: telegram 1123 from Berlin, Feb. 29 (cited by FRUS 1964–68, XV, doc. 18 n.5). Names: Brandt.'
     tags: [name:brandt-willy, ok:fields-place]
+  - id: cal.1964-02-28.intelligence
+    when: Feb. 28
+    date: '1964-02-28'
+    place: washington
+    thread: intelligence
+    also: [congress]
+    c: The Senate Judiciary Committee favorably reports H.R. 950, on personnel security in the National Security Agency, with a minor amendment (S. Rept. 926).
+    n: '[FRUS 1964–68, XXXIII, doc. 195](https://history.state.gov/historicaldocuments/frus1964-68v33/d195) (the memorandum; n.5). Made public: FRUS 1964–68, XXXIII (2004). To check: S. Rept. 926, 88th Cong., 2d sess. (cited by FRUS 1964–68, XXXIII, doc. 195).'
+  - id: cal.1964-02-28.portugal
+    when: Feb. 28
+    date: '1964-02-28'
+    place: washington
+    thread: portugal
+    c: A paper on Mozambique goes to the Special Group.
+    n: '[FRUS 1964–68, XXIV, doc. 415](https://history.state.gov/historicaldocuments/frus1964-68v24/d415) (n.3; not attached). Made public: FRUS 1964–68, XXIV (1999). To check: the Mozambique paper of Feb. 28, 1964 (FRUS 1964–68, XXIV, doc. 415 n.3: not attached).'
+    tags: [polity:us]
   - id: cal.1964-02-29.defense
     when: Feb. 29
     date: '1964-02-29'
@@ -17503,7 +17751,7 @@ entries:
     follows:
       - cal.1964-02-29.china-leadership-7
     c: 'Zhou signs the Chinese–Ceylonese joint communiqué: the Chinese Premier commends the Ceylonese Prime Minister''s step of refusing entry to ships and aircraft carrying nuclear weapons or war gear into Ceylon''s waters, ports and airfields;{1} China will keep seeking direct talks with India on the Colombo proposals to settle the boundary peacefully.{2}'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 625 (Feb. 29, 1964); [[w.zhou-enlai-waijiao-huodong]], 398 (Feb. 29, 1964; 晚上, 宴会后, 和班达拉奈克夫人代表两国在中国锡兰联合公报上签字); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 324 (Feb. 26–29, 1964; Soong Ching Ling and Zhou visit Ceylon at the invitation of Prime Minister Bandaranaike, with Chen Yi accompanying; the two prime ministers hold talks; the joint communique: both firmly oppose colonialism in every form and manifestation; they resolve to cooperate with other countries to win general disarmament and the complete prohibition and destruction of nuclear weapons; the leaders support nuclear-free zones anywhere in the world and hold that the nuclear-armed states should bear the corresponding obligations toward such zones); [[w.chen-yi-nianpu]], 1017 (Feb. 29, 1964, evening; Chen Yi present at the signing). Names: Zhou Enlai, Bandaranaike.'
+    n: '[FRUS 1964–68, X, doc. 23](https://history.state.gov/historicaldocuments/frus1964-68v10/d23) (n.3). [[w.zhou-enlai-nianpu-1949]], II, 625 (Feb. 29, 1964); [[w.zhou-enlai-waijiao-huodong]], 398 (Feb. 29, 1964; 晚上, 宴会后, 和班达拉奈克夫人代表两国在中国锡兰联合公报上签字); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 324 (Feb. 26–29, 1964; Soong Ching Ling and Zhou visit Ceylon at the invitation of Prime Minister Bandaranaike, with Chen Yi accompanying; the two prime ministers hold talks; the joint communique: both firmly oppose colonialism in every form and manifestation; they resolve to cooperate with other countries to win general disarmament and the complete prohibition and destruction of nuclear weapons; the leaders support nuclear-free zones anywhere in the world and hold that the nuclear-armed states should bear the corresponding obligations toward such zones); [[w.chen-yi-nianpu]], 1017 (Feb. 29, 1964, evening; Chen Yi present at the signing). Names: Zhou Enlai, Bandaranaike.'
     src:
       c: 8ccb13d4
       rows:
@@ -17511,6 +17759,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 398: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 324: 1'
         - 'w.chen-yi-nianpu 1017: ?'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v10/d23: 1'
     tags: [name:zhou-enlai, name:bandaranaike-srimavo, polity:prc, polity:lk, a:polity:lk, a:polity:prc, a:polity:in]
     time_range:
       - 1964-02-29T13:30Z
@@ -18266,3 +18515,35 @@ entries:
     c: The Berlin mission comments on the effect of Brandt's television statement.
     n: '[FRUS 1964–68, XV, doc. 18](https://history.state.gov/historicaldocuments/frus1964-68v15/d18) (n.5). Made public: FRUS 1964–68, XV (1999). The order: after [[cal.1964-02-28.berlin-and-vienna-2]], [FRUS 1964–68, XV, doc. 18](https://history.state.gov/historicaldocuments/frus1964-68v15/d18). To check: telegram 1123 from Berlin, Feb. 29, POL 33–10 (cited by FRUS 1964–68, XV, doc. 18 n.5). Names: Brandt. Check: the content.'
     tags: [name:brandt-willy]
+  - id: cal.1964-02-29.testing
+    when: Feb. 29
+    date: '1964-02-29'
+    place: washington
+    thread: testing
+    c: Foster sends the Committee of Principals a draft policy paper, "Basic Elements of a Verified Freeze of Strategic Delivery Vehicles."
+    n: '[FRUS 1964–68, XI, doc. 19](https://history.state.gov/historicaldocuments/frus1964-68v11/d19) (n.2). Made public: FRUS 1964–68, XI (1997). To check: Foster to the Committee of Principals, Feb. 29, with the draft policy paper, Johnson Library, NSF, Subject File, Disarmament, vol. 1, box 10 (cited by FRUS 1964–68, XI, doc. 19 n.2). Names: Foster.'
+    tags: [name:foster-william-c]
+  - id: cal.1964-02.space-3
+    when: Feb.
+    date: 1964-02
+    thread: space
+    also: [soviet-union]
+    c: The Soviet Union accepts the long-standing American proposal for talks on a global communications satellite system.
+    n: '[FRUS 1964–68, XXXIV, doc. 66](https://history.state.gov/historicaldocuments/frus1964-68v34/d66). Made public: FRUS 1964–68, XXXIV (1999). See [[cal.1964-02-28.soviet-union]].'
+    tags: [polity:ussr, polity:us]
+  - id: cal.1964-02.middle-east-dimona
+    when: Feb., early
+    date: 1964-02
+    at: before 1964-02-14
+    place: washington
+    thread: middle-east-dimona
+    also: [israel, press-and-broadcasting]
+    c: An Israeli newsman in Washington asks about American interest in Dimona and a rumored visit by an American scientific team.
+    n: '[FRUS 1964–68, XVIII, doc. 31](https://history.state.gov/historicaldocuments/frus1964-68v18/d31) (the note for information). Made public: FRUS 1964–68, XVIII (2000). See [[cal.1964-02-14.middle-east-dimona]]. Check: the newsman.'
+  - id: cal.1964-02.iraq
+    when: Feb., early
+    date: 1964-02
+    at: before 1964-02-01
+    thread: iraq
+    c: The Iraqi government and the Kurdish insurgents announce a cease-fire.
+    n: '[FRUS 1964–68, XXI, doc. 162](https://history.state.gov/historicaldocuments/frus1964-68v21/d162) (n.4). Check: the day.'
