@@ -902,13 +902,16 @@ entries:
     date: '1963-07-04'
     place: maryland
     thread: desegregation-public-places
-    c: Gwynn Oak Amusement Park, outside Baltimore. Eugene Carson Blake, the United Presbyterian Church's stated clerk, and a dozen clergy with some 270 lay people arrested protesting the park's segregation.
-    n: '[[w.branch-pillar-of-fire]], 124.'
+    also: [maryland]
+    c: Gwynn Oak Amusement Park, outside Baltimore. Eugene Carson Blake, the United Presbyterian Church's stated clerk, and a dozen clergy with some 270 lay people arrested protesting the park's segregation.{1} Sympathizers come from all over Maryland and beyond after the owners let a July 4 deadline pass; 275 are removed, many white clergy among them, in an orderly procedure prearranged between Eugene King Sr. and County Police Chief Robert J. Lally.{2}
+    n: '[[w.branch-pillar-of-fire]], 124; [[w.witcover-white-knight]], 75–77. Names: King, Lally.'
     src:
-      c: b302fb13
+      c: f8d4e02f
       rows:
-        - 'w.branch-pillar-of-fire 124: all'
-    tags: [state:md, a:place:baltimore]
+        - 'w.branch-pillar-of-fire 124: 1'
+        - 'w.witcover-white-knight 76–77: 2'
+        - 'w.witcover-white-knight 75–77: 1, 2'
+    tags: [state:md, a:place:baltimore, name:eugene-l-king-sr, name:robert-j-lally]
   - id: cal.1963-07-04.civil-rights-organizations
     when: July 4
     date: '1963-07-04'
@@ -1941,6 +1944,17 @@ entries:
       - 1963-07-07T10:00Z
     time_band: afternoon
     time_zone: Asia/Shanghai
+  - id: cal.1963-07-07.maryland
+    when: July 7
+    date: '1963-07-07'
+    place: baltimore-county-md
+    thread: maryland
+    also: [desegregation-public-places]
+    follows:
+      - cal.1963-07.maryland
+    c: Gwynn Oak. Demonstrators march a second time, despite the new commission; about 100 are arrested and a woman is hurt.
+    n: '[[w.witcover-white-knight]], 77.'
+    tags: [state:md]
   - id: cal.1963-07-08.elections-1964
     when: July 8
     date: '1963-07-08'
@@ -2412,6 +2426,27 @@ entries:
     thread: congress
     c: Senate passes S. 1064, making the candela the unit of luminous intensity.
     n: '[[w.cq-weekly-report]], Nov. 15, 1963, 2014. See [[cal.1963-03-14.congress]].'
+  - id: cal.1963-07-09.maryland
+    when: July 9
+    date: '1963-07-09'
+    place: towson
+    thread: maryland
+    follows:
+      - cal.1963-07-07.maryland
+    c: 'Towson. Agnew names the eleven members of the human relations commission: of 21 names the two civil-rights groups that helped write the bill had sent, only King''s. He names his law partner Gus Hennegan, G. Gordon Power, Michael G. Holofcener of a good-government group and others, with Edgar Feingold, a former *Sun* reporter, executive director.'
+    n: '[[w.witcover-white-knight]], 77–78. Names: Agnew, King, Hennegan, Power, Holofcener, Feingold. Check: the day; "On Tuesday".'
+    tags: [name:agnew-spiro-t, name:eugene-l-king-sr, name:gus-hennegan, name:g-gordon-power, name:michael-g-holofcener, name:edgar-feingold, state:md]
+  - id: cal.1963-07-09.maryland-2
+    when: July 9
+    date: '1963-07-09'
+    place: towson
+    thread: maryland
+    also: [desegregation-public-places]
+    follows:
+      - cal.1963-07-09.maryland
+    c: 'Agnew: the July 4 demonstration served "some useful purposes" and sped his actions; the July 7 marchers, after the council acted, lost sight of their responsibility, burdened the county police, wasted taxpayers'' money and gave way to "ill-advised haste and emotional self-hypnosis."'
+    n: '[[w.witcover-white-knight]], 78. Names: Agnew.'
+    tags: [name:agnew-spiro-t, state:md]
   - id: cal.1963-07-10.opinion
     when: July 10
     date: '1963-07-10'
@@ -6240,7 +6275,7 @@ entries:
     date: '1963-07-23'
     place: washington
     thread: civil-rights-the-executive
-    also: [states-and-cities, robert-kennedy]
+    also: [states-and-cities, robert-kennedy, maryland]
     c: 'Cambridge, Md., under the Guard since June.{1} At Justice, Robert Kennedy brings Gloria Richardson and the city''s and State''s officers to an agreement: schools and accommodations desegregated, public housing, a human relations commission;{2} demonstrations to stop. The city then puts accommodations to a referendum.{3}'
     n: '[[w.navasky-kennedy-justice]], 207 (an FHA housing project reported promised for Cambridge''s Negroes); [[w.schlesinger-robert-kennedy-and-his]], 345 (the meeting Kennedy called in his office on Cambridge, by John Lewis''s account: "Before the meeting was over, people were talking to one another"; neither the terms nor the day). To check: [[w.levy-civil-war-on-race]]; [[w.fitzgerald-struggle-is-eternal]]; [[w.brauer-john-f-kennedy-and]]; John Lewis, recorded interview by Jean Stein, Sept. 9, 1968, 1–3, Stein Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 345 n.7). Names: Robert F. Kennedy, Richardson.'
     src:
@@ -8592,7 +8627,7 @@ entries:
     when: July 29
     date: '1963-07-29'
     thread: elections-1964
-    also: [republican-party]
+    also: [republican-party, maryland]
     c: 'Agnew, Baltimore County''s executive, by press release: Kuchel for the Republican nomination for President.'
     n: '[[w.kabaservice-rule-and-ruin]], 244. To check: Spiro T. Agnew, press release, July 29, 1963, Spiro T. Agnew Papers, University of Maryland, I-SS1.1-1 (cited by [[w.kabaservice-rule-and-ruin]], 244 n.93). Names: Agnew, Kuchel.'
     src:
@@ -10604,3 +10639,91 @@ entries:
     c: Wang Li, deputy secretary-general of the International Liaison Department, and Fan Ruoyu, vice-president of the Central Party School, take on the post of deputy editor-in-chief of *Hongqi*.
     n: '[[w.kang-sheng-nianpu]], 314 n.1438, n.1439. Made public: 2023 ([[w.kang-sheng-nianpu]]). Names: Wang Li 王力, Fan Ruoyu 范若愚.'
     tags: [polity:prc, name:wang-li, name:fan-ruoyu]
+  - id: cal.1963-07.maryland
+    when: July, early
+    date: 1963-07
+    at: after 1963-07-04
+    place: towson
+    thread: maryland
+    also: [desegregation-public-places]
+    follows:
+      - cal.1963-07-04.desegregation-public-places
+    c: Towson. After the July 4 arrests Agnew calls the county council into session and urges it to finish the human relations commission bill; the council passes it.
+    n: '[[w.witcover-white-knight]], 77. Names: Agnew.'
+    tags: [name:agnew-spiro-t, state:md]
+  - id: cal.1963-07.maryland-2
+    when: July, about the 11th
+    date: 1963-07
+    at: after 1963-07-10
+    place: towson
+    thread: maryland
+    follows:
+      - cal.1963-07-09.maryland
+    c: Towson. The new commission organizes and elects Holofcener, who says he knew nothing of civil rights but wanted leadership, chairman over Hennegan, Power and King; its first task from Agnew is Gwynn Oak.
+    n: '[[w.witcover-white-knight]], 79. Names: Holofcener, Hennegan, Power, King, Agnew.'
+    tags: [name:michael-g-holofcener, name:gus-hennegan, name:g-gordon-power, name:eugene-l-king-sr, name:agnew-spiro-t, state:md]
+  - id: cal.1963-07.maryland-3
+    when: July, about the 12th
+    date: 1963-07
+    at: after 1963-07-11
+    place: baltimore-county-md
+    thread: maryland
+    also: [desegregation-public-places]
+    follows:
+      - cal.1963-07.maryland-2
+    c: 'The commission proposes that demonstrations end and that the Prices integrate Gwynn Oak July 26: the demonstrators, led by CORE, agree, the owners not. It then proposes a pledge to integrate by the next spring: the owners agree, the demonstrators, fearing a promise made void in months, do not.'
+    n: '[[w.witcover-white-knight]], 79–80.'
+    tags: [state:md]
+  - id: cal.1963-07.maryland-4
+    when: July, mid
+    date: 1963-07
+    at: after 1963-07-10
+    place: towson
+    thread: maryland
+    also: [desegregation-public-places]
+    follows:
+      - cal.1963-07.maryland-3
+    c: 'Agnew, having stayed out, urges the integration groups to accept the 1964-season proposal, "clearly a substantial victory for civil rights." The Reverend Robert T. Newbold Jr., an integration spokesman: "We are shocked"; it is untimely and seems to take the dispute from the commission.'
+    n: '[[w.witcover-white-knight]], 80. Names: Agnew, Newbold.'
+    tags: [name:agnew-spiro-t, name:robert-t-newbold-jr, state:md]
+  - id: cal.1963-07.maryland-5
+    when: July, mid
+    date: 1963-07
+    at: after 1963-07-10
+    place: towson
+    thread: maryland
+    also: [desegregation-public-places]
+    follows:
+      - cal.1963-07.maryland-4
+    c: 'Holofcener tells Agnew publicly to stay out: statements "will be prejudicial to our mediation efforts"; more harm than good is likely. The talks go on; Agnew says nothing to it.'
+    n: '[[w.witcover-white-knight]], 80–81. Names: Holofcener, Agnew.'
+    tags: [name:michael-g-holofcener, name:agnew-spiro-t, state:md]
+  - id: cal.1963-07.maryland-6
+    when: July, late
+    date: 1963-07
+    at: after 1963-07-20
+    place: baltimore-county-md
+    thread: maryland
+    also: [desegregation-public-places]
+    c: 'An offshoot group plans another weekend protest at Gwynn Oak. The commission presses the owners until past 4 a.m.; they fear losses, want "undesirables" out, and by Holofcener''s account would bar Ralph Bunche. The Prices offer Sept. 1; the integrationists, moving July 26 to Aug. 26, reject it; Rabbi Abraham Shusterman of the commission calls the offer a "trick to the Negro." David Price: "We are in the business of selling entertainment, not holocaust."'
+    n: '[[w.witcover-white-knight]], 81–82. Names: Holofcener, David Price, Shusterman, Bunche.'
+    tags: [ok:fields-time, name:michael-g-holofcener, name:david-price, name:abraham-shusterman, name:bunche-ralph-j, state:md]
+  - id: cal.1963-07.maryland-7
+    when: July, late
+    date: 1963-07
+    at: after 1963-07-20
+    place: towson
+    thread: maryland
+    also: [desegregation-public-places]
+    follows:
+      - cal.1963-07.maryland-6
+    c: 'Agnew, without telling Holofcener, meets the Price brothers and the demonstration leaders and closes a settlement: Gwynn Oak to be integrated Aug. 28. He calls Holofcener in triumph and announces it with him.'
+    n: '[[w.witcover-white-knight]], 82. Names: Agnew, Holofcener, David Price. Check: the day.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Eugene King (later): Agnew showed only irritation at the integrationists until six days divided the sides and once called them "a bunch of cranks"; "Ted wasn''t all that het up on integration," a negotiator who wanted an answer. ([[w.witcover-white-knight]], 82).'
+        - 'Agnew (later): the criticism a "rather cruel attempt" to take from him an accomplishment; no settlement was possible until he got in, and everybody wanted him to. ([[w.witcover-white-knight]], 82–83).'
+        - 'Scott Moore (later): Agnew set up the commission mainly "to get the heat off his back." ([[w.witcover-white-knight]], 83).'
+        - 'Feingold (later): Agnew resented deadlines and threats and "ordinarism" made any departure in dress, grooming, speech or tactics offend him. ([[w.witcover-white-knight]], 78–79).'
+    tags: [name:agnew-spiro-t, name:michael-g-holofcener, name:david-price, state:md]

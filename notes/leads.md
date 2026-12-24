@@ -4810,3 +4810,11 @@ Days and names to fix:
 - cal.1960-11-09.elections-1960-9 and -10: other words from Kennedy after Nixon's statement (p. 254), and Nixon's waking at 6:00, not 6:30 (p. 255).
 - cal.1960-10-24.opinion: Gellman's two sets of Harris figures for Texas (pp. 226, 259).
 - cal.1960-11-08.elections-1960-count-18: the agent called Robert Sherwood (p. 251) against Jack Sherwood in *Six Crises*.
+
+## Witcover, White Knight, pp. 3-115 (b18-white-knight-1, merged Dec. 24, 2026)
+
+- Baltimore *Sun* accounts of the Steinbock ouster and telephone call (1964, September 1965), of the brokers of record (1965) and of the Holofcener affair (Nov.–Dec. 1963).
+- Court record of State v. Grogg and the Maryland Court of Appeals decision (voir dire question); the federal habeas decision.
+- The Supreme Court reversal of the Gwynn Oak disorderly-conduct convictions.
+- The Baltimore County Human Relations Commission minutes, 1963–65.
+- Gene Oishi's *Sun* interview with Agnew, April 1968.

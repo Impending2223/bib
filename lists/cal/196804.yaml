@@ -1560,6 +1560,15 @@ entries:
         - 'w.gaulle-lettres-notes-et-carnets-1987 Apr. 3, 1968, note for the Council of Ministers: 1'
         - 'w.gaulle-lettres-notes-et-carnets-1988 Apr. 3, 1968, communiqué for Georges Gorse: 2'
     tags: [name:georges-gorse]
+  - id: cal.1968-04-03.maryland
+    when: Apr. 3
+    date: '1968-04-03'
+    place: baltimore
+    thread: maryland
+    also: [black-nationalism, civil-disorders-king, governors]
+    c: Carmichael, in a Pennsylvania Avenue cafe, meets black leaders. An undercover man in the next booth reports him saying "The only way to deal with a white man is across the barrel of a gun," and that riots are part of the war on the white power structure. Lally sends Agnew a full intelligence report; Lally says it prompted the meeting of Apr. 11.
+    n: '[[w.witcover-white-knight]], 17. Names: Carmichael, Lally, Agnew.'
+    tags: [name:carmichael-stokely, name:robert-j-lally, name:agnew-spiro-t, state:md]
   - id: cal.1968-04-04.vietnam-paris
     when: Apr. 4
     date: '1968-04-04'
@@ -2354,6 +2363,66 @@ entries:
       text:
         - 'Buchanan (2014): there seemed a Nixon-Reagan entente against the Rockefeller-Romney alliance ([[w.buchanan-greatest-comeback]], 234).'
     tags: [name:nixon-richard-m, name:reagan-ronald, name:finch-robert-h]
+  - id: cal.1968-04-04.maryland
+    when: Apr. 4
+    date: '1968-04-04'
+    time: 1968-04-04T18:00Z
+    time_approx: true
+    place:
+      - bowie-md
+      - annapolis
+    thread: maryland
+    also: [students, governors]
+    c: 'Bowie State. A false report that Agnew went to Towson State over teachers'' salaries, then word that he will not see them, sets students off. Told by Agnew''s office that he is in all day, they leave about 1 p.m. for Annapolis in two buses the NAACP supplies and more than twenty cars. Myers to newsmen: "The faculty deplores what our students are now doing."'
+    n: '[[w.witcover-white-knight]], 13. The departure "at about one o''clock"; "Thursday morning". See [[cal.1968.students]]. Names: Agnew, Myers.'
+    tags: [name:agnew-spiro-t, name:myers-samuel-l, name:roland-smith, state:md]
+    time_zone: America/New_York
+  - id: cal.1968-04-04.maryland-2
+    when: Apr. 4
+    date: '1968-04-04'
+    place:
+      - annapolis
+      - bowie-md
+    thread: maryland
+    also: [students, governors]
+    follows:
+      - cal.1968.students
+    c: Bowie State, the night of King's killing. The campus closed, students are put out in the rain, though some who cannot get away stay in a residence hall and townspeople take in others; Roland Smith, freed on Wiseman's bond, finds State troopers banging on doors with night sticks. Lally, driving to close it, hears on his radio that King is shot.
+    n: '[[w.witcover-white-knight]], 15–16. Names: Lally, Roland Smith, Wiseman.'
+    tags: [name:roland-smith, name:robert-j-lally, name:j-a-wiseman, state:md]
+    time_range:
+      - 1968-04-05T03:00Z
+      - 1968-04-05T05:00Z
+    time_band: night
+    time_zone: America/New_York
+  - id: cal.1968-04-04.maryland-3
+    when: Apr. 4, night
+    date: '1968-04-04'
+    place: annapolis
+    thread: maryland
+    also: [students]
+    follows:
+      - cal.1968.students
+    c: Anne Arundel detention center. Students hear after eight that King is dead; many weep, none turns violent. County Executive Joseph W. Alton tells Agnew the center cannot hold them; Agnew agrees to free them into the custody of J. A. Wiseman, Bowie State's education chairman, who arranges bond.
+    n: '[[w.witcover-white-knight]], 15. Names: Alton, Agnew, Wiseman.'
+    tags: [name:agnew-spiro-t, name:joseph-w-alton, name:j-a-wiseman, state:md]
+  - id: cal.1968.students
+    when: Apr. 4
+    date: '1968-04-04'
+    place:
+      - annapolis
+      - bowie-md
+    thread: students
+    also: [governors, maryland]
+    follows: [cal.1968-04-04.maryland]
+    c: 'Maryland, Annapolis. Some 200 Bowie State students, from a predominantly black college, march to the State House, arriving to find State police at every door; Agnew, warned, stays in the mansion. Told he is out, they sit down; told after two hours he will not see them and to leave by five or be arrested, they stay, humming the Lord''s Prayer at the NAACP''s Kenneth Brown''s direction. Agnew has 227 students, and Brown, arrested, and, "with great reluctance," closes the college for a short time: the issue "whether or not to excuse and thereby condone a deliberate flouting of the law."'
+    n: '[[w.witcover-resurrection-of-richard-nixon]], 350; [[w.witcover-white-knight]], 13–15 (the day, the march, the arrests and the closing). White Knight dates it Apr. 4, "Thursday morning" and after. Names: Agnew, Kenneth Brown.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Samuel L. Myers, Bowie State''s president (in an interview after Agnew became Vice President): unwise of Agnew not to see the students and to order them arrested; wise, after King''s death, to close the campus that night. ([[w.witcover-white-knight]], 16).'
+        - 'Roland Smith (later): Agnew would not yield to their demands and went through it "for spite." ([[w.witcover-white-knight]], 16).'
+    tags: [name:agnew-spiro-t, name:kenneth-brown, state:md]
   - id: cal.1968-04-05.civil-disorders
     when: Apr. 5
     date: '1968-04-05'
@@ -2675,10 +2744,11 @@ entries:
     date: '1968-04-06'
     place: baltimore
     thread: civil-disorders-king
-    c: 'Baltimore, rioting from Apr. 6.{1} Agnew asks for troops;{2} Executive Order 11405, Apr. 7.{3} The dead in Baltimore, 6 (Check the count).{4} A week of rioting in all: 6 dead, 700 injured, 4,000 arrested, parts of the city in ashes.{5}'
-    n: 'Telegram to the Governor of Maryland, [1968–69 Pub. Papers 498](https://www.govinfo.gov/content/pkg/PPP-1968-book1/pdf/PPP-1968-book1.pdf#page=576); [Executive Order 11405](https://www.presidency.ucsb.edu/documents/executive-order-11405-providing-for-the-restoration-law-and-order-the-state-maryland) (Apr. 7, 1968). [[w.longley-lbjs-1968]], 128 (Agnew''s request through Clark; the proclamation signed at 10:15 p.m., Apr. 7); [[w.califano-triumph-and-tragedy-of]], 281 (Agnew''s request; the order handed Johnson at dinner, about 10:15 p.m., Apr. 7); [[w.drea-mcnamara-clifford-and-the-2011]], 285–86 (the first federal troops in the neighborhoods about midnight Apr. 7–8); [[w.buchanan-greatest-comeback]], 246 (6 dead, 700 hurt, 4,000 arrested). Check: Califano hands Johnson the Baltimore proclamation and order at dinner, about 10:15 p.m., Palm Sunday, Apr. 7 (280–81). Check: Buchanan dates the start Friday, Apr. 5; the totals are Buchanan''s. See [[cal.1968-04-04.civil-disorders]]. Names: Agnew, Johnson.'
+    also: [maryland]
+    c: 'Baltimore, rioting from Apr. 6.{1} Agnew asks for troops;{2} Executive Order 11405, Apr. 7.{3} The dead in Baltimore, 6 (Check the count).{4} A week of rioting in all: 6 dead, 700 injured, 4,000 arrested, parts of the city in ashes.{5} Scattered vandalism, looting and fires begin the night of Apr. 5 in a black section of the east side; black moderate leaders take to the streets to cool it, to little avail.{6}'
+    n: 'Telegram to the Governor of Maryland, [1968–69 Pub. Papers 498](https://www.govinfo.gov/content/pkg/PPP-1968-book1/pdf/PPP-1968-book1.pdf#page=576); [Executive Order 11405](https://www.presidency.ucsb.edu/documents/executive-order-11405-providing-for-the-restoration-law-and-order-the-state-maryland) (Apr. 7, 1968). [[w.longley-lbjs-1968]], 128 (Agnew''s request through Clark; the proclamation signed at 10:15 p.m., Apr. 7); [[w.califano-triumph-and-tragedy-of]], 281 (Agnew''s request; the order handed Johnson at dinner, about 10:15 p.m., Apr. 7); [[w.drea-mcnamara-clifford-and-the-2011]], 285–86 (the first federal troops in the neighborhoods about midnight Apr. 7–8); [[w.buchanan-greatest-comeback]], 246 (6 dead, 700 hurt, 4,000 arrested); [[w.witcover-white-knight]], 16–17. Check: Califano hands Johnson the Baltimore proclamation and order at dinner, about 10:15 p.m., Palm Sunday, Apr. 7 (280–81). Check: Buchanan dates the start Friday, Apr. 5; the totals are Buchanan''s. Check: Witcover, White Knight (16–17), gives six dead, 700 injured and 5,000 arrested. See [[cal.1968-04-04.civil-disorders]]. Names: Agnew, Johnson.'
     src:
-      c: 2907e100
+      c: a76e6f27
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1968-book1/pdf/PPP-1968-book1.pdf#page=576: 1, 2, 3, 4'
         - 'https://www.presidency.ucsb.edu/documents/executive-order-11405-providing-for-the-restoration-law-and-order-the-state-maryland: 1, 2, 3, 4'
@@ -2687,6 +2757,7 @@ entries:
         - 'w.califano-triumph-and-tragedy-of 281: ?'
         - 'w.drea-mcnamara-clifford-and-the-2011 285–86: ?'
         - 'w.buchanan-greatest-comeback 246: 5'
+        - 'w.witcover-white-knight 16–17: 6'
     tags: [name:agnew-spiro-t, name:johnson-lyndon-b, state:md, city:baltimore, a:place:baltimore]
   - id: cal.1968-04-06.civil-disorders-king
     when: Apr. 6
@@ -4205,10 +4276,14 @@ entries:
     date: '1968-04-11'
     place: baltimore
     thread: civil-disorders-king
-    c: 'Baltimore.{1} Agnew, to some hundred of the city''s Negro leaders called to the State Office Building: they had not spoken out against the rioters, the "circuit-riding, Hanoi-visiting type of leader," the "caterwauling, riot-inciting, burn-America-down type of leader."{2} Most of them walk out.{3} About eighty of the hundred walk out; Buchanan sends Agnew''s statements to Nixon.{4} Agnew also: the moderates had been "beguiled by the rationalizations of unity" and "stung by insinuations that you were Mr. Charlie''s boy."{5}'
-    n: 'Agnew, Statement at Conference with Civil Rights and Community Leaders, State Office Building, Baltimore, Apr. 11, 1968, *Executive Records, Governor Spiro T. Agnew, 1967–1969* (Archives of Maryland, vol. 83), [pp. 758–62](https://msa.maryland.gov/megafile/msa/speccol/sc2900/sc2908/000001/000083/html/am83--758.html) (the statement; its words, the quotation put right by it); his news conference, Apr. 18, 1968, [pp. 766–67](https://msa.maryland.gov/megafile/msa/speccol/sc2900/sc2908/000001/000083/html/am83--766.html) ("those who stayed to hear it"). [*New York Times*, Apr. 12, 1968](https://timesmachine.nytimes.com/timesmachine/1968/04/12/issue.html). [[w.kabaservice-rule-and-ruin]], 244 (Agnew''s meeting; the walkout); [[w.witcover-resurrection-of-richard-nixon]], 350; [[w.buchanan-greatest-comeback]], 246–48 (the statement; Agnew''s statement, quoted; "And you ran," Witcover; the walkout; Agnew on the "silence of most of you"; the Times reprint Buchanan sent to Nixon). To check: [[w.witcover-white-knight]]; [[w.baltimore-68]]; Spiro T. Agnew, news conference, Apr. 11, 1968, Rogers C. B. Morton Papers, University of Kentucky, 112 (cited by [[w.kabaservice-rule-and-ruin]], 244 n.96). See [[cal.1968-04-04.civil-disorders]]. Names: Agnew, Buchanan, Nixon, Wilkins, Whitney Young, King, Carmichael.'
+    also: [maryland]
+    follows:
+      - cal.1968-04-11.maryland
+      - cal.1968-04-11.maryland-2
+    c: 'Baltimore.{1} Agnew, to some hundred of the city''s Negro leaders called to the State Office Building: they had not spoken out against the rioters, the "circuit-riding, Hanoi-visiting type of leader," the "caterwauling, riot-inciting, burn-America-down type of leader."{2} Most of them walk out.{3} About eighty of the hundred walk out; Buchanan sends Agnew''s statements to Nixon.{4} Agnew also: the moderates had been "beguiled by the rationalizations of unity" and "stung by insinuations that you were Mr. Charlie''s boy."{5} Buchanan is impressed with how Agnew handled the Bowie State and Baltimore crises, and makes sure Nixon sees clippings.{6}'
+    n: 'Agnew, Statement at Conference with Civil Rights and Community Leaders, State Office Building, Baltimore, Apr. 11, 1968, *Executive Records, Governor Spiro T. Agnew, 1967–1969* (Archives of Maryland, vol. 83), [pp. 758–62](https://msa.maryland.gov/megafile/msa/speccol/sc2900/sc2908/000001/000083/html/am83--758.html) (the statement; its words, the quotation put right by it); his news conference, Apr. 18, 1968, [pp. 766–67](https://msa.maryland.gov/megafile/msa/speccol/sc2900/sc2908/000001/000083/html/am83--766.html) ("those who stayed to hear it"). [*New York Times*, Apr. 12, 1968](https://timesmachine.nytimes.com/timesmachine/1968/04/12/issue.html). [[w.kabaservice-rule-and-ruin]], 244 (Agnew''s meeting; the walkout); [[w.witcover-resurrection-of-richard-nixon]], 350; [[w.buchanan-greatest-comeback]], 246–48 (the statement; Agnew''s statement, quoted; "And you ran," Witcover; the walkout; Agnew on the "silence of most of you"; the Times reprint Buchanan sent to Nixon); [[w.witcover-white-knight]], 16–24, 27–28. The order: after [[cal.1968-04-11.maryland]] and [[cal.1968-04-11.maryland-2]], [[w.witcover-white-knight]], 17–18 (before the meeting). To check: [[w.baltimore-68]]; Spiro T. Agnew, news conference, Apr. 11, 1968, Rogers C. B. Morton Papers, University of Kentucky, 112 (cited by [[w.kabaservice-rule-and-ruin]], 244 n.96). See [[cal.1968-04-04.civil-disorders]]. Names: Agnew, Buchanan, Nixon, Wilkins, Whitney Young, King, Carmichael.'
     src:
-      c: bcccb0e2
+      c: c355654c
       rows:
         - 'https://msa.maryland.gov/megafile/msa/speccol/sc2900/sc2908/000001/000083/html/am83--758.html: 1, 2'
         - 'https://msa.maryland.gov/megafile/msa/speccol/sc2900/sc2908/000001/000083/html/am83--766.html: 3'
@@ -4217,10 +4292,21 @@ entries:
         - 'via w.kabaservice-rule-and-ruin 244 n.96: 2'
         - 'w.witcover-resurrection-of-richard-nixon 350: 4, 5'
         - 'w.buchanan-greatest-comeback 246–48: 5'
+        - 'w.witcover-white-knight 16–24: 1, 2, 3, 4, 5'
+        - 'w.witcover-white-knight 27–28: 6'
     gloss:
       title: Commentary
       text:
         - 'Buchanan (2014): Agnew''s reading of the riot act to the silent leaders was a major factor in Nixon''s choice of him for Vice President. ([[w.buchanan-greatest-comeback]], 250).'
+        - 'D''Alesandro (to Witcover): he did not believe Agnew meant the speech to set himself up as a conservative; "He believes in what he''s saying." ([[w.witcover-white-knight]], 28).'
+        - 'Clarence Mitchell (later): it was not Agnew''s pattern as governor; he believes it was politically inspired, to make a conservative image after Rockefeller''s insult. ([[w.witcover-white-knight]], 28).'
+        - 'Marshall W. Jones, a Republican committeeman who walked out (later): "You go with the breeze." ([[w.witcover-white-knight]], 28).'
+        - 'Bascom (later): "It demonstrated that Agnew has a messiah complex"; he spoke for the press, punitive and condescending. ([[w.witcover-white-knight]], 22–23).'
+        - 'Jervis Finney (later): Rockefeller''s conduct jolted Agnew, who is unusually loyal; he was not angling for the vice presidency. ([[w.witcover-white-knight]], 28).'
+        - 'Christopher Gaul, of the Baltimore Sun (later): Bresler''s warm-up was "the most offensive thing I had ever heard north of Mississippi." ([[w.witcover-white-knight]], 19).'
+        - 'Ormsby Moore (later): Bresler was "the prime mover" behind the meeting. ([[w.witcover-white-knight]], 19).'
+        - 'Clarence Mitchell (later): "I knew it was going to be a fiasco when I went over there"; Bascom (later): they thought it was to be private and were terribly surprised by three television cameras. ([[w.witcover-white-knight]], 18).'
+        - 'E. Scott Moore (later): the threat on Agnew''s life the day before had an impact, but a lawyer would have been more sensitive to how the black leaders would feel. ([[w.witcover-white-knight]], 18).'
     tags: [name:agnew-spiro-t, state:md, city:baltimore, a:place:baltimore, name:buchanan-patrick-j, name:nixon-richard-m, name:wilkins-roy, name:young-whitney-m-jr, name:king-martin-luther-jr, name:carmichael-stokely]
     time_range:
       - 1968-04-11T14:00Z
@@ -4416,9 +4502,16 @@ entries:
     date: '1968-04-11'
     place: baltimore
     thread: civil-disorders-king
-    c: 'Baltimore: Agnew, who had a death threat the day before, praises Wilkins, Whitney Young and King after the walkouts, repudiates white racists, calls on the leaders to reject black racists, naming Carmichael and Rap Brown, and argues an hour with those who stay.'
-    n: '[[w.buchanan-greatest-comeback]], 246–48. Names: Agnew, Wilkins, Whitney Young, Carmichael, Rap Brown.'
-    tags: [name:agnew-spiro-t, city:baltimore, name:wilkins-roy, name:young-whitney-m-jr, name:carmichael-stokely, name:brown-h-rap]
+    also: [maryland]
+    c: 'Baltimore: Agnew, who had a death threat the day before, praises Wilkins, Whitney Young and King after the walkouts, repudiates white racists, calls on the leaders to reject black racists, naming Carmichael and Rap Brown, and argues an hour with those who stay.{1} Juanita Jackson Mitchell of the NAACP, deploring both racisms, says the body politic moves only on violence or its threat; Agnew, shouting, demands she repudiate Carmichael and Brown, and reduces her to tears. Her son Clarence condemns Brown, Carmichael, Wallace, Barnett and all racists, but not Negro racists only.{2}'
+    n: '[[w.buchanan-greatest-comeback]], 246–48; [[w.witcover-white-knight]], 24–26. Names: Agnew, Wilkins, Whitney Young, Carmichael, Rap Brown, Juanita Mitchell, Clarence Mitchell, Wallace, Barnett.'
+    src:
+      c: 144ac71e
+      rows:
+        - 'w.buchanan-greatest-comeback 246–48: 1'
+        - 'w.witcover-white-knight 25: 2'
+        - 'w.witcover-white-knight 24–26: 1, 2'
+    tags: [name:agnew-spiro-t, city:baltimore, name:wilkins-roy, name:young-whitney-m-jr, name:carmichael-stokely, name:brown-h-rap, name:juanita-jackson-mitchell, name:clarence-mitchell-2, name:wallace-george-c, name:barnett-ross-r]
   - id: cal.1968-04-11.france
     when: Apr. 11
     date: '1968-04-11'
@@ -4427,6 +4520,71 @@ entries:
     c: 'De Gaulle to Gaston Palewski, President of the Constitutional Council: he takes note of the Council''s decision of Apr. 4 on the legal nature of provisions on tax inspectors'' competence, and of its view of Article 34 of the Constitution.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1987]], Apr. 11, 1968, to Palewski, and 1968 n.29. Made public: [[w.gaulle-lettres-notes-et-carnets-1987]] (1987). Names: Palewski. Check: the place.'
     tags: [name:palewski-gaston]
+  - id: cal.1968-04-11.maryland
+    when: Apr. 11
+    date: '1968-04-11'
+    place: baltimore
+    thread: maryland
+    also: [civil-disorders-king]
+    c: Baltimore. Mayor D'Alesandro, shown a press copy of Agnew's statement about an hour before it is to be given, telephones and urges him not to make it.
+    n: '[[w.witcover-white-knight]], 18. See [[cal.1968-04-11.civil-disorders]]. Names: D''Alesandro, Agnew.'
+    tags: [name:agnew-spiro-t, name:dalesandro-thomas-iii, state:md]
+  - id: cal.1968-04-11.maryland-2
+    when: Apr. 11, about 1 p.m.
+    date: '1968-04-11'
+    place: baltimore
+    thread: maryland
+    also: [civil-disorders-king]
+    c: Baltimore, the State Office Building. Agnew briefs Lally, City Police Commissioner Donald D. Pomerleau, Guard General George M. Gelston and others on what he will tell the black leaders, asks them to attend, and says he is probably committing political suicide, but must, to bring peace.
+    n: '[[w.witcover-white-knight]], 17–18. "At about one o''clock in the afternoon"; an hour or so before the meeting. See [[cal.1968-04-11.civil-disorders]]. Names: Agnew, Lally, Pomerleau, Gelston.'
+    tags: [name:agnew-spiro-t, name:robert-j-lally, name:donald-d-pomerleau, name:george-m-gelston, state:md]
+    time_range:
+      - 1968-04-11T17:00Z
+      - 1968-04-11T19:00Z
+    time_band: afternoon
+    time_zone: America/New_York
+  - id: cal.1968-04-11.maryland-3
+    when: Apr. 11
+    date: '1968-04-11'
+    place: baltimore
+    thread: maryland
+    also: [civil-disorders-king, civil-rights-organizations]
+    follows:
+      - cal.1968-04-11.civil-disorders
+    c: 'Baltimore. The leaders who walked out meet in caucus at the Reverend Marion C. Bascom''s church and state: "We are shocked at the gall of the governor" in defining the black community''s leadership; his actions suit "the slave system of a bygone era"; he sought to divide when the chief executive should call for unity.'
+    n: '[[w.witcover-white-knight]], 26. See [[cal.1968-04-11.civil-disorders]]. Names: Bascom, Agnew.'
+    tags: [name:agnew-spiro-t, name:marion-c-bascom, state:md]
+  - id: cal.1968-04-11.maryland-4
+    when: Apr. 11
+    date: '1968-04-11'
+    place: baltimore
+    thread: maryland
+    also: [civil-disorders-king, governors]
+    follows:
+      - cal.1968-04-11.civil-disorders
+    c: 'Baltimore. Agnew to reporters in his office: he did not expect "the depth of reaction"; views that "clearly needed to be stated" call for no apology. He quotes from Lally''s report Carmichael''s lines on the gun and on Bobby Kennedy as "the last hope of this country"; asked what is inflammatory in the second, he shrugs, and will not show the report.'
+    n: '[[w.witcover-white-knight]], 26. See [[cal.1968-04-11.civil-disorders]]. Names: Agnew, Robert Kennedy, Carmichael, Lally.'
+    tags: [name:agnew-spiro-t, name:kennedy-robert-f, name:carmichael-stokely, name:robert-j-lally, state:md]
+  - id: cal.1968-04-11.maryland-5
+    when: Apr. 11
+    date: '1968-04-11'
+    place: baltimore
+    thread: maryland
+    also: [civil-disorders-king]
+    part_of: cal.1968-04-11.civil-disorders
+    c: 'Baltimore. The invitations, by Agnew''s aides, went out before the riot; some leaders say they got them only afterward. Bresler opens with a talk of immigrants'' bootstraps; Agnew enters with troopers and commanders, and Gelston lays his riding crop on the table. Parren Mitchell, who has learned of the speech, announces a black caucus in the corridor and walks out, about a dozen following; Bascom, leaving: "He is as sick as any bigot in America." Agnew lays the fires to the advocates of violence, their "instruction", and to Carmichael, seen on Apr. 3 with black-power advocates and "known criminals"; he warns of a hardening of white attitudes.'
+    n: '[[w.witcover-white-knight]], 16, 19–20, 22–24. See [[cal.1968-04-11.civil-disorders]]. Names: Agnew, Bresler, Gelston, Parren Mitchell, Bascom, Carmichael.'
+    tags: [name:agnew-spiro-t, name:charles-bresler, name:george-m-gelston, name:mitchell-parren-j, name:marion-c-bascom, name:carmichael-stokely, state:md, city:baltimore]
+  - id: cal.1968-04-11.maryland-6
+    when: Apr. 11
+    date: '1968-04-11'
+    place: baltimore
+    thread: maryland
+    also: [civil-disorders-king]
+    part_of: cal.1968-04-11.civil-disorders-king
+    c: 'Baltimore. Samuel T. Daniels calls Agnew''s statement insulting; Mae Gitling of Joseph House: "You''re listening, but you''re not hearing." About 30 of some 100 remain at the end.'
+    n: '[[w.witcover-white-knight]], 24–26. See [[cal.1968-04-11.civil-disorders]]. Names: Daniels, Gitling, Agnew. Check: Buchanan has about eighty of the hundred walk out.'
+    tags: [name:samuel-t-daniels, name:mae-gitling, name:agnew-spiro-t, state:md, city:baltimore]
   - id: cal.1968-04-12.cities-and-housing-ny
     when: Apr. 12
     date: '1968-04-12'
@@ -7899,3 +8057,13 @@ entries:
       rows:
         - 'w.buchanan-greatest-comeback 253: 1, 2'
     tags: [name:nixon-richard-m, name:price-raymond-k-jr, name:roy-innis]
+  - id: cal.1968-04.maryland
+    when: Apr., after the 11th
+    date: 1968-04
+    at: after 1968-04-11
+    place: baltimore
+    thread: maryland
+    also: [governors]
+    c: 'Agnew to Gene Oishi of the *Baltimore Sun*: "I''ve stood still while the rest of the country, led by the press, has rushed headlong to the left."'
+    n: '[[w.witcover-white-knight]], 26–27. Names: Agnew, Oishi. Check: the day.'
+    tags: [name:agnew-spiro-t, name:gene-oishi, state:md]

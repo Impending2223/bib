@@ -24,7 +24,7 @@ b18-black-1, -2 | `w.black-richard-m-nixon` | 376-508; 509-576 | 11 |
 b18-wicker | `w.wicker-one-of-us` | 207-386, the years 1960 on | 22 |
 then | Price, Klein, Safire, Garment, Whalen | to the inauguration | |
 then | Wills, McGinniss, Nelson, Cohen, Goudsouzian, Nichter, Hendershot, Eisele | | |
-b18-white-knight-1 | `w.witcover-white-knight` | 3-115 | | read, to merge; thread `maryland` approved
+b18-white-knight-1 | `w.witcover-white-knight` | 3-115 | | merged Dec. 23 (127 added; the thread `maryland`)
 b18-white-knight-2 | same | 116-235 | | read to 233 (325 adds), to merge
 b18-white-knight-3 | same | 234-284 | | reading
 b18-rarick-1 | `w.rarick-california-rising` | 1-6, 113-254 | | to 184 read; second look, then 185-254
