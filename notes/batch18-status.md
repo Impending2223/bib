@@ -43,7 +43,7 @@ cq-1963-11-d | Nov. 15, 1963, the week's issue | 1971-2019 | merged Dec. 23 (382
 cq-1963-11-e | Nov. 22, 1963 | 2017-2065 | merged Dec. 23 (175 added)
 cq-1963-11-f | Nov. 29, 1963 | 2063-2113 | merged Dec. 23 (157 added)
 cq-1963-12-a | Dec. 6, 1963 | 2109-2149 | read whole, to merge (two patches)
-cq-1963-12-b | Dec. 13, 1963 | 2147-2194 | read; being compared again
+cq-1963-12-b | Dec. 13, 1963 | 2147-2194 | read whole and compared, to merge
 cq-1963-12-c | Dec. 20, 1963 | 2195-2240 | reading
 cq-1963-12-d | Dec. 27, 1963 | 2241 on | reading
 

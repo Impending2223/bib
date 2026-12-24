@@ -1,0 +1,63 @@
+patch: cq-1963-boxscores-sonnet
+by: cq-1963-boxscores (Sonnet reader), Dec. 23, 2026
+ops:
+- add:
+    entry:
+      id: cal.1963-11-15.congress-10
+      when: Nov. 15
+      date: '1963-11-15'
+      place: washington
+      thread: congress
+      follows: [cal.1963-11-08.congress]
+      c: 'CQ''s box score as of Nov. 15: House 257 Democrats and 178 Republicans, Senate 67 and 33, no vacancies. Of 25 measures, six are public law and the test ban treaty is ratified; none vetoed. Since Nov. 8, one change: Senate hearings on the debt limit are scheduled.'
+      n: '[[w.cq-weekly-report]], Nov. 15, 1963, ii.'
+      tags: [ok:fields-place, boxscore:1963-11-15]
+- edit:
+    id: cal.1963-11-01.congress
+    base: ed8e6f41
+    kind: expand
+    set:
+      c: 'CQ''s box score as of Nov. 1: House 257 Democrats and 177 Republicans, one seat vacant; Senate 67 and 33. Of 25 measures, six are public law and the test ban treaty is ratified; none vetoed. Signed in the week: the mental health law, Oct. 31.'
+      n: '[[w.cq-weekly-report]], Nov. 1, 1963, ii.'
+      tags: [ok:fields-place, boxscore:1963-11-01]
+- edit:
+    id: cal.1963-11-08.congress
+    base: 091ac8a1
+    kind: expand
+    settles: ['Check: the boxscore page bears no number; 1972 by sequence.']
+    set:
+      c: 'CQ''s box score as of Nov. 8: House 257 Democrats and 178 Republicans, Senate 67 and 33, no vacancies. Of 25 measures, six are public law and the test ban treaty is ratified; none vetoed. Since Nov. 1: the debt limit reported and passed by the House (Nov. 4, 7); college aid moved from conference to awaiting Senate action.'
+      n: '[[w.cq-weekly-report]], Nov. 8, 1963, ii.'
+      tags: [ok:fields-place, boxscore:1963-11-08]
+- edit:
+    id: cal.1963-11-22.congress-3
+    base: df3d90ef
+    kind: expand
+    settles: ['Check: the day.']
+    set:
+      when: Nov. 22
+      follows: [cal.1963-11-15.congress-10]
+      c: 'CQ''s box score as of Nov. 22: House 257 Democrats and 178 Republicans, Senate 67 and 33, no vacancies. Of 25 measures, five are public law and the test ban treaty is ratified; none vetoed. Since Nov. 15: the debt limit and foreign aid through the Senate, aid now in conference; civil rights, the conservation fund and the pay raise reported in the House; Medicare and securities hearings underway there; wheat credits added, in Senate hearings; unemployment compensation and the draft extension dropped.'
+      n: '[[w.cq-weekly-report]], Nov. 22, 1963, ii.'
+      tags: [ok:fields-place, boxscore:1963-11-22]
+- cite:
+    id: cal.1963-11-07.economy-debt-limit
+    item: '[[w.cq-weekly-report]], Nov. 8, 1963, ii (the passage and its day)'
+- cite:
+    id: cal.1963-11-13.congress-4
+    item: '[[w.cq-weekly-report]], Nov. 22, 1963, ii (the report and its day)'
+- cite:
+    id: cal.1963-11-14.conservation
+    item: '[[w.cq-weekly-report]], Nov. 22, 1963, ii (the report and its day)'
+- cite:
+    id: cal.1963-11-15.foreign-aid
+    item: '[[w.cq-weekly-report]], Nov. 22, 1963, ii (the passage and its day)'
+- cite:
+    id: cal.1963-11-20.civil-rights-bill
+    item: '[[w.cq-weekly-report]], Nov. 22, 1963, ii (the report and its day)'
+- cite:
+    id: cal.1963-11-20.economy-debt-limit
+    item: '[[w.cq-weekly-report]], Nov. 22, 1963, ii (the report and its day)'
+- cite:
+    id: cal.1963-11-21.economy-debt-limit
+    item: '[[w.cq-weekly-report]], Nov. 22, 1963, ii (the passage and its day)'

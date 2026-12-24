@@ -346,3 +346,37 @@ In `sources/people.yaml`: the names new to the register (Johnson's associates, h
 ### Leads
 
 - Public Papers cites for the Austin speech of Nov. 22, the Nov. 23 mourning proclamation and Kennedy's Sept. 23 letter to Albert Thomas: not read; the entries cite CQ alone.
+
+## The box scores of Nov. 1–22, 1963
+
+
+### Copies and pages
+
+The box score is on PDF page 2 (inside front cover, no number of its own; cited "ii", cq-weekly.md) in the issues of Nov. 1, 8, 15 and 22. Read from the page images, row by row, and compared again after.
+
+| Issue | Copy | Table | Rows |
+|---|---|---|---|
+| Nov. 1 | cq/1963-11-01-1WpRJo | congress/boxscores/1963-11-01.yaml | 25 |
+| Nov. 8 | cq150/1963-11-08 | congress/boxscores/1963-11-08.yaml | 25 |
+| Nov. 15 | cq150/1963-11-15 | congress/boxscores/1963-11-15.yaml | 25 |
+| Nov. 22 | cq150/1963-11-22 | congress/boxscores/1963-11-22.yaml | 25 |
+
+Nov. 29 prints no box score: the contents on its cover list "Status of Appropriations ... ii", and PDF 2 is that table with the contents of the issue; PDF 1-3 and 47-51 looked at, the OCR of all pages searched for "boxscore" and "box score".
+
+### The cites already made (C29)
+
+- Every dated step of the four tables has a calendar entry; no step needed an add. The rows link to them.
+- Supported, the date the same: the entries citing the box scores, save the two below.
+- Wilderness, S. 4, Senate report: CQ Apr. 3, cal.1963-04-02.conservation Apr. 2 (Checks already there, not settled by a fourth box score). The row links to it; table note says so.
+- Test ban ratification: CQ Oct. 8, cal.1963-10-07.testing Oct. 7 (Public Papers 765; Checks already there). Same treatment.
+- cal.1963.jobs-and-wages (unemployment compensation): the table lists H.R. 6339 and S. 1542 with no action; it supports the bill numbers, not the proposal's day.
+- The page of the box score bears no number; it is cited "ii" (Dec. 23, 2026: some hundred older cites as 1870, 1892, 1972 or 2018 changed).
+- Cites added (box score Nov. 8 or 22, "ii") to the seven entries of steps printed there that lacked one: cal.1963-11-07.economy-debt-limit, -11-13.congress-4, -11-14.conservation, -11-15.foreign-aid, -11-20.civil-rights-bill, -11-20.economy-debt-limit, -11-21.economy-debt-limit.
+
+### Passed over
+
+Nothing. The list was made by going through each table row by row: each step with a date is in the calendar;
+
+### Leads
+
+None.
