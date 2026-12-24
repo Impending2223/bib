@@ -175,8 +175,9 @@ entries:
     thread: west-germany
     also: [italy]
     c: Adenauer talks with Cardinal Testa.
-    n: '[[w.akten-zur-auswartigen-politik]], no. 346, 1497 n.19. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: *Bulletin* 1962, 1388 (cited there). Names: Adenauer, Testa. Check: the place.'
-    tags: [name:adenauer-konrad, name:gustavo-testa]
+    n: '[[w.akten-zur-auswartigen-politik]], no. 346, 1497 n.19. [[w.akten-zur-auswartigen-politik]], no. 370, 1590 n.6. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: *Bulletin* 1962, 1388 (cited there). Names: Adenauer, Testa. Check: the place.'
+    tags: [name:adenauer-konrad, name:gustavo-testa, polity:de, polity:va, ok:polity-tag]
+    aliases: [cal.1962-09-01.west-germany-2]
   - id: cal.1962-09-02.press-and-broadcasting
     when: Sept. 2
     date: '1962-09-02'
@@ -361,6 +362,26 @@ entries:
     c: 'Werz gives Bonn''s answer: no objection to nuclear powers passing nothing to single states, if power groups in Rusk''s multilateral sense are untouched; non-nuclear states'' renunciation acceptable if universal, but Bonn will not repeat its WEU waiver to the Soviets, giving them grounds to intervene; a bar on indirect transfer acceptable if multilateral possession stays, Rusk''s naming only sea-based missiles possibly narrowing, land-based wanted too.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 345, 1491–92 (to the Washington embassy, asked for by the American arms control agency). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: VS-Bd. 4036 (II 8) (cited there). See [[cal.1962-08-23.testing-npt]]. Names: Werz, Rusk.'
     tags: [name:luitpold-werz, name:rusk-dean]
+  - id: cal.1962-09-03.cuba-3
+    when: Sept. 3
+    date: '1962-09-03'
+    place: paris
+    thread: cuba
+    also: [europe-and-the-alliance, missile-crisis-warnings, west-germany]
+    c: 'Walther reports from Paris (NATO): a member of the American mission told him of his government''s worry over Cuba; since late July 20 to 26 ships, German ones among them, have reached Havana with Soviet arms and strategic goods, perhaps light surface-to-air missiles; America is not militarily threatened but wants NATO solidarity against large credits to Cuba and shipping for it.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 350, 1520 n.19. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Walther, Drahtbericht Nr. 873, VS-Bd. 8812 (III B 4), B 150. Names: Walther.'
+    tags: [name:gebhard-von-walther, polity:de]
+  - id: cal.1962-09-03.soviet-union
+    when: Sept. 3
+    date: '1962-09-03'
+    place: moscow
+    thread: soviet-union
+    also: [west-germany]
+    follows:
+      - cal.1962-08-28.soviet-union
+    c: At the Soviet Foreign Ministry's protocol department Kroll repeats the request to hasten the agrément.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 353, 1526 n.3. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Kroll.'
+    tags: [name:kroll-hans-s, polity:de]
   - id: cal.1962-09-04.missile-crisis
     when: Sept. 4
     date: '1962-09-04'
@@ -1186,8 +1207,9 @@ entries:
     thread: france
     also: [west-germany, europe-and-the-alliance]
     c: 'On the boat from Cologne to Düsseldorf, de Gaulle and Adenauer. Adenauer: rumors that the United States would use nuclear arms only if attacked at home or if much of Europe fell, and would ask 750,000 German troops, impossible, have worried Germany; they came from Taylor''s book and American officials. Kennedy, by Dowling, calls the worry unjustified and confirms full nuclear defense; Dowling says small atomic arms would be used at once; Strauss is checking.'
-    n: '[[w.ddf-1962]], II, no. 67, 181–82. From 10 h. to 11 h. 35 (184). Made public: [[w.ddf-1962]] (1999). Names: Adenauer, de Gaulle, Taylor, Kennedy, Dowling, Strauss.'
-    tags: [name:adenauer-konrad, name:de-gaulle-charles, name:taylor-maxwell, name:kennedy-john-f, name:dowling-walter-c, name:strauss-franz-josef]
+    n: '[[w.ddf-1962]], II, no. 67, 181–82. From 10 h. to 11 h. 35 (184). To check: Adenauer, Erinnerungen 1959–1963, 181–184; Kusterer, Kanzler, 268–270. [[w.akten-zur-auswartigen-politik]], no. 347, 1502–09 (Kusterer''s record, drafted Sept. 12, 10 to 11:30 a.m., Meyer interpreting for the French). *Gespräch des Bundeskanzlers Adenauer mit Staatspräsident de Gaulle auf der MS Deutschland*. Made public: [[w.ddf-1962]] (1999). Names: Adenauer, de Gaulle, Taylor, Kennedy, Dowling, Strauss. Check: whether Adenauer, Erinnerungen 1959–1963, printed the talk earlier.'
+    tags: [name:adenauer-konrad, name:de-gaulle-charles, name:taylor-maxwell, name:kennedy-john-f, name:dowling-walter-c, name:strauss-franz-josef, polity:de, polity:fr, polity:us]
+    aliases: [cal.1962-09-06.west-germany]
     time_zone: Europe/Berlin
   - id: cal.1962-09-06.france-4
     when: Sept. 6
@@ -1197,11 +1219,14 @@ entries:
       - cologne
       - dusseldorf
     thread: france
-    also: [europe-and-the-alliance, west-germany]
+    also: [europe-and-the-alliance, west-germany, berlin-and-vienna]
+    follows:
+      - cal.1962-09-06.europe-and-the-alliance
     part_of: cal.1962-09-06.france-3
-    c: 'De Gaulle: Norstad''s going is troubling; Kennedy, though set on not letting Europe fall, has not said all arms would be used at once, and the Russians profit at Berlin and by sowing doubt. De Gaulle believes Kennedy has taken from the U.S. commander in Europe the power to use small bombs, one reason Norstad left, and that his ill temper with France comes of its strike force, able to start a nuclear war without Americans.'
-    n: '[[w.ddf-1962]], II, no. 67, 182–83. From 10 h. to 11 h. 35. Made public: [[w.ddf-1962]] (1999). See [[cal.1962-09-06.france-3]]. Names: de Gaulle, Kennedy, Norstad.'
-    tags: [name:de-gaulle-charles, name:kennedy-john-f, name:norstad-lauris]
+    c: 'De Gaulle: Norstad''s going is troubling; Kennedy, though set on not letting Europe fall, has not said all arms would be used at once, and the Russians profit at Berlin and by sowing doubt. De Gaulle believes Kennedy has taken from the U.S. commander in Europe the power to use small bombs, one reason Norstad left, and that his ill temper with France comes of its strike force, able to start a nuclear war without Americans. Germany and France live by the detail; he does not blame Kennedy.'
+    n: '[[w.ddf-1962]], II, no. 67, 182–83. From 10 h. to 11 h. 35. [[w.akten-zur-auswartigen-politik]], no. 347, 1504 (Kusterer''s record). Made public: [[w.ddf-1962]] (1999). See [[cal.1962-09-06.france-3]]. Names: de Gaulle, Kennedy, Norstad.'
+    tags: [name:de-gaulle-charles, name:kennedy-john-f, name:norstad-lauris, name:adenauer-konrad, polity:fr, polity:de, polity:us]
+    aliases: [cal.1962-09-06.europe-and-the-alliance-2]
     time_zone: Europe/Berlin
   - id: cal.1962-09-06.france-5
     when: Sept. 6
@@ -1212,10 +1237,13 @@ entries:
       - dusseldorf
     thread: france
     also: [west-germany, east-germany, europe-and-the-alliance]
+    follows:
+      - cal.1962-09-06.europe-and-the-alliance-3
     part_of: cal.1962-09-06.france-3
-    c: 'Adenauer: at Grewe''s farewell call Kennedy hinted the United States might one day recognize East Germany, kept secret to spare the Berliners; the human problem of its 17 million and the Berliners decides for Germany; were they free to live as they wish, the political side could be reviewed. De Gaulle agrees this is the limit of concession, the Germans'' condition coming before reunification. Adenauer: no use talking to the Russians now; de Gaulle: they expect something of the talks.'
-    n: '[[w.ddf-1962]], II, no. 67, 183. From 10 h. to 11 h. 35. Made public: [[w.ddf-1962]] (1999). See [[cal.1962-09-06.france-3]]. Names: Adenauer, Grewe, Kennedy, de Gaulle.'
-    tags: [name:adenauer-konrad, name:grewe-wilhelm, name:kennedy-john-f, name:de-gaulle-charles]
+    c: 'Adenauer: Clay is unhappy with the Administration, his return doubtful. At Grewe''s farewell call Kennedy hinted the United States might one day recognize East Germany, kept secret to spare the Berliners; the human problem of its 17 million and the Berliners, not the national one, decides; were they free to live as they wish, the political side could be reviewed. Talk with the Russians now useless, all the talk with Rusk fruitless; the Soviets think America less resolute than before.'
+    n: '[[w.ddf-1962]], II, no. 67, 183. From 10 h. to 11 h. 35. [[w.akten-zur-auswartigen-politik]], no. 347, 1505–06 (Kusterer''s record). Made public: [[w.ddf-1962]] (1999). See [[cal.1962-09-06.france-3]]. Names: Adenauer, Clay, Grewe, Kennedy, Rusk.'
+    tags: [name:adenauer-konrad, name:grewe-wilhelm, name:kennedy-john-f, name:clay-lucius-d, name:rusk-dean, polity:de, polity:fr, polity:us]
+    aliases: [cal.1962-09-06.berlin-and-vienna]
     time_zone: Europe/Berlin
   - id: cal.1962-09-06.france-6
     when: Sept. 6
@@ -1225,11 +1253,14 @@ entries:
       - cologne
       - dusseldorf
     thread: france
-    also: [europe-and-the-alliance, west-germany]
+    also: [europe-and-the-alliance, west-germany, defense]
+    follows:
+      - cal.1962-09-06.west-germany-2
     part_of: cal.1962-09-06.france-3
-    c: 'Adenauer: the Americans play unclearly in NATO, asking Europe to propose on European units with atomic arms and counting on European discord. De Gaulle: a common plan for the first battle on German soil is essential, beyond that hard; France has given some forces to the American commander, not all. Russian attacks may be limited, as at Berlin, then elsewhere, Denmark say, to make the West yield without war; on Berlin no retreat.'
-    n: '[[w.ddf-1962]], II, no. 67, 183–84. From 10 h. to 11 h. 35. Made public: [[w.ddf-1962]] (1999). See [[cal.1962-09-06.france-3]]. Names: Adenauer, de Gaulle.'
-    tags: [name:adenauer-konrad, name:de-gaulle-charles]
+    c: 'Adenauer: the Americans play unclearly in NATO; asking Europe to propose on European units with atomic arms, counting on discord, looks suspect. De Gaulle: a common plan for the first battle on German soil is essential, beyond that hard; France gives some forces to the American commander and holds the rest. A full Soviet attack would draw all American weapons, but pressure and intimidation may strike at Berlin, then Denmark say, to make the West yield without war; no retreat on Berlin. Adenauer: the Soviets want western Europe intact against America and Red China.'
+    n: '[[w.ddf-1962]], II, no. 67, 183–84. From 10 h. to 11 h. 35. [[w.akten-zur-auswartigen-politik]], no. 347, 1506–07 (Kusterer''s record). [[w.akten-zur-auswartigen-politik]], no. 347, 1507 (Kusterer''s record). Made public: [[w.ddf-1962]] (1999). See [[cal.1962-09-06.france-3]]. Names: Adenauer, de Gaulle.'
+    tags: [name:adenauer-konrad, name:de-gaulle-charles, polity:de, polity:fr]
+    aliases: [cal.1962-09-06.europe-and-the-alliance-4, cal.1962-09-06.berlin-and-vienna-2]
     time_zone: Europe/Berlin
   - id: cal.1962-09-06.france-7
     when: Sept. 6
@@ -1239,12 +1270,69 @@ entries:
       - cologne
       - dusseldorf
     thread: france
-    also: [china, west-germany]
+    also: [china, west-germany, soviet-union]
+    follows:
+      - cal.1962-09-06.france-6
     part_of: cal.1962-09-06.france-3
-    c: 'Adenauer: he has urged influential Americans to back Communist China to raise the Chinese danger to the Russians, who have recalled their technicians and built one Yellow River dam of eleven promised; France can better watch Siberia; the Japanese report famine deaths down from a million a year three years ago to 600,000. De Gaulle doubts Europe wants China shut in with Russia; Japan seeks trade, not relations; at Geneva the Chinese sought a like settlement on Vietnam and Cambodia.'
-    n: '[[w.ddf-1962]], II, no. 67, 184. From 10 h. to 11 h. 35. Made public: [[w.ddf-1962]] (1999). See [[cal.1962-09-06.france-3]]. Names: Adenauer, de Gaulle.'
-    tags: [name:adenauer-konrad, name:de-gaulle-charles]
+    c: 'Adenauer: he tried in vain to have influential Americans back Communist China, to raise the Chinese danger to the Russians (first Chiang, then public opinion the reason); a change seems coming, the Ford Foundation holding a conference in Washington with Allen Dulles. Russia develops eastern Siberia against China; Mikoyan in 1958 gave no answer on China in ten or twenty years. Russia should shift forces east; it has recalled its technicians and built one Yellow River dam of eleven promised; France can better watch Siberia. The Japanese report famine deaths down from a million a year to 600,000.'
+    n: '[[w.ddf-1962]], II, no. 67, 184. From 10 h. to 11 h. 35. [[w.akten-zur-auswartigen-politik]], no. 347, 1507–08 (Allan Dulles so spelled). Made public: [[w.ddf-1962]] (1999). See [[cal.1962-09-06.france-3]]. Names: Adenauer, Dulles, Mikoyan, Chiang Kai-shek. Check: AAPD has a Japanese China expert tell Adenauer of power plants, not dams.'
+    tags: [name:adenauer-konrad, name:dulles-allen-w, name:mikoyan-anastas, name:chiang-kai-shek, polity:de, polity:fr, polity:us, polity:ussr, polity:roc]
+    aliases: [cal.1962-09-06.china-foreign]
     time_zone: Europe/Berlin
+  - id: cal.1962-09-06.europe-and-the-alliance
+    when: Sept. 6
+    date: '1962-09-06'
+    place:
+      - cologne
+      - dusseldorf
+    thread: europe-and-the-alliance
+    also: [france, west-germany]
+    part_of: cal.1962-09-06.france-3
+    c: 'Adenauer reads from Kennedy''s letter, brought by Dowling: the American nuclear doctrine unchanged; Taylor present at Dowling''s instructions; unease was fed by Norstad''s sudden recall, and the change of view he puts to the Congress elections; Eisenhower too finds it strange that the Soviets would not use nuclear weapons. Conventionally armed forces could not withstand a Soviet attack with small nuclear weapons; Taylor wrote his book in anger.'
+    n: '*Gespräch des Bundeskanzlers Adenauer mit Staatspräsident de Gaulle auf der MS Deutschland*. [[w.akten-zur-auswartigen-politik]], no. 347, 1503–04 (the date of the Congress elections given as Nov. 12; the editors, Nov. 6). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Adenauer, Dowling, Kennedy, Taylor, Strauß, Eisenhower, Norstad.'
+    tags: [name:adenauer-konrad, name:dowling-walter-c, name:kennedy-john-f, name:taylor-maxwell, name:strauss-franz-josef, name:eisenhower-dwight-d, name:norstad-lauris, polity:de, polity:us]
+  - id: cal.1962-09-06.europe-and-the-alliance-3
+    when: Sept. 6
+    date: '1962-09-06'
+    place:
+      - cologne
+      - dusseldorf
+    thread: europe-and-the-alliance
+    also: [france, west-germany, defense]
+    follows:
+      - cal.1962-09-06.france-4
+    part_of: cal.1962-09-06.france-3
+    c: 'Adenauer to de Gaulle: in Washington in November 1961 Kennedy denied that only he could order use, others could for him, and hoped every commander with nuclear weapons would act without orders; only a hope. De Gaulle: others act only for the President; America objects to French atomic weapons lest Europe set off a war it does not want. Adenauer agrees no certainty of use at the right moment for Europe.'
+    n: '*Gespräch des Bundeskanzlers Adenauer mit Staatspräsident de Gaulle auf der MS Deutschland*. [[w.akten-zur-auswartigen-politik]], no. 347, 1505 (Kusterer''s record). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Adenauer, de Gaulle, Kennedy.'
+    tags: [name:adenauer-konrad, name:de-gaulle-charles, name:kennedy-john-f, polity:de, polity:fr, polity:us]
+  - id: cal.1962-09-06.west-germany-2
+    when: Sept. 6
+    date: '1962-09-06'
+    place:
+      - cologne
+      - dusseldorf
+    thread: west-germany
+    also: [france, berlin-and-vienna]
+    follows:
+      - cal.1962-09-06.france-5
+    part_of: cal.1962-09-06.france-3
+    c: 'De Gaulle: this is the limit of concession, Germany can go no further nor be asked to; the West is uneasy about national reunification but not about the 17 million, whose living conditions must rank before reunification for the European community; what Kennedy told Grewe shows the Soviets expect something from more talks, and they know it.'
+    n: '*Gespräch des Bundeskanzlers Adenauer mit Staatspräsident de Gaulle auf der MS Deutschland*. [[w.akten-zur-auswartigen-politik]], no. 347, 1505–06 (Kusterer''s record); [[w.ddf-1962]], II, no. 67, 183. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: de Gaulle, Adenauer, Kennedy, Grewe.'
+    tags: [name:de-gaulle-charles, name:adenauer-konrad, name:kennedy-john-f, name:grewe-wilhelm, polity:fr, polity:de, polity:us]
+  - id: cal.1962-09-06.china-foreign-2
+    when: Sept. 6
+    date: '1962-09-06'
+    place:
+      - cologne
+      - dusseldorf
+    thread: china-foreign
+    also: [france, japan, laos]
+    follows:
+      - cal.1962-09-06.france-7
+    part_of: cal.1962-09-06.france-3
+    c: 'De Gaulle doubts Europe wants China shut in with Russia and asks whether to make contacts; Japan wants wide trade with China, perhaps a matter of life, not relations. At the Laos conference the Chinese were courteous to the French, asked why there were never relations and sought a like settlement on Vietnam and Cambodia; they and the Soviets barely dealt. Adenauer: no official contact; watch eastern Siberia, there is time; Japan might side with China politically; his sole interest is that Russia fear China.'
+    n: '*Gespräch des Bundeskanzlers Adenauer mit Staatspräsident de Gaulle auf der MS Deutschland*. [[w.akten-zur-auswartigen-politik]], no. 347, 1508–09 (Kusterer''s record); [[w.ddf-1962]], II, no. 67, 184. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: de Gaulle, Adenauer.'
+    tags: [name:de-gaulle-charles, name:adenauer-konrad, polity:fr, polity:de]
   - id: cal.1962-09-07.soviet-union
     when: Sept. 7–9
     date: '1962-09-07'
@@ -1265,7 +1353,7 @@ entries:
     date: '1962-09-07'
     thread: missile-crisis-warnings
     c: Kennedy asks standby authority to call 150,000 reservists.{1}
-    n: Letter to the President of the Senate and to the Speaker of the House Transmitting Bill Authorizing Mobilization of the Ready Reserve, [1962 Pub. Papers 665](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=725) (Sept. 7, 1962). [[w.ball-past-has-another-pattern]], 287; [[w.fursenko-one-hell-of-a]], 212; [[w.fursenko-khrushchevs-cold-war]], 455; [[w.ddf-1962]], II, no. 68, 185 n.3. [[w.ddf-1962]], II, no. 82, 222 n.1. See [[cal.1962-05-24.missile-crisis]].
+    n: Letter to the President of the Senate and to the Speaker of the House Transmitting Bill Authorizing Mobilization of the Ready Reserve, [1962 Pub. Papers 665](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=725) (Sept. 7, 1962). [[w.ball-past-has-another-pattern]], 287; [[w.fursenko-one-hell-of-a]], 212; [[w.fursenko-khrushchevs-cold-war]], 455; [[w.ddf-1962]], II, no. 68, 185 n.3. [[w.ddf-1962]], II, no. 82, 222 n.1. [[w.akten-zur-auswartigen-politik]], no. 350, 1519 n.16. See [[cal.1962-05-24.missile-crisis]].
     src:
       c: 301b9899
       rows:
@@ -1275,6 +1363,7 @@ entries:
         - 'w.fursenko-khrushchevs-cold-war 455: 1'
         - 'w.ddf-1962 II, no. 68, 185 n.3: 1'
         - 'w.ddf-1962 II, no. 82, 222 n.1: 1'
+        - 'w.akten-zur-auswartigen-politik no. 350, 1519 n.16: 1'
     tags: [name:kennedy-john-f]
     time_range:
       - 1962-09-07T13:00Z
@@ -1787,6 +1876,32 @@ entries:
     c: 'At the Munich Pinakothek, before Champaigne''s portrait of a worn Turenne, de Gaulle to Margerie: "the very portrait of an old general: without hope and without illusion."'
     n: '[[w.ddf-1962]], II, no. 95, 273 (Margerie''s note of Sept. 23, who adds that after the visit one may, without illusion, conceive a great hope). Made public: [[w.ddf-1962]] (1999). Names: de Gaulle, Margerie. Check: the day.'
     tags: [name:de-gaulle-charles, name:jacquin-de-margerie-roland]
+  - id: cal.1962-09-08.france-4
+    when: Sept. 8
+    date: '1962-09-08'
+    place: bonn
+    thread: france
+    also: [west-germany]
+    c: 'Jansen informs the German missions abroad: the public''s turnout for de Gaulle''s visit surprisingly strong, overwhelming; both governments mean no exclusive bilateral cooperation and expect it to help the existing communities.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 350, 1516–17 n.3. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Runderlaß Nr. 3118, B 24 (Referat 204), Bd. 360. Names: Jansen, de Gaulle. Check: the place.'
+    tags: [name:josef-jansen, name:de-gaulle-charles, polity:de, polity:fr]
+  - id: cal.1962-09-08.france-3
+    when: Sept. 8
+    date: '1962-09-08'
+    place: bonn
+    thread: france
+    also: [west-germany, berlin-and-vienna]
+    c: 'Joint communique on de Gaulle''s visit: despite the unilateral and arbitrary Soviet measures, above all the wall tearing Berlin apart, the Western powers'' rights in Berlin and the city''s freedom to be upheld with the United States, Britain and the other allies.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 350, 1517 n.7. To check: joint communique of Sept. 8, 1962, Bulletin 1962, 1417. Names: de Gaulle, Adenauer. Check: the place.'
+    tags: [name:de-gaulle-charles, name:adenauer-konrad, polity:fr, polity:de]
+  - id: cal.1962-09-08.west-germany-2
+    when: Sept. 8
+    date: '1962-09-08'
+    place: washington
+    thread: west-germany
+    c: Lilienfeld writes privately to Carstens that Bundy means to come to Bonn for a day or two on Sept. 23, between Paris and Copenhagen, and urges that Schröder and perhaps the Chancellor receive him.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 362, 1553 n.2. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Lilienfeld to Carstens, private service letter, Sept. 8, 1962, B 2 (Büro Staatssekretär), Bd. 79. Names: Lilienfeld, Carstens, Bundy, Schröder, Adenauer. Check: the place.'
+    tags: [name:lilienfeld-georg-von, name:carstens-karl, name:bundy-mcgeorge, name:schroder-gerhard, name:adenauer-konrad, polity:de, polity:us]
   - id: cal.1962-09-09.georgia
     when: Sept. 9
     date: '1962-09-09'
@@ -2270,6 +2385,163 @@ entries:
     c: Pysin, the Soviet Agriculture Minister, begins a four-week tour of the United States.
     n: '[[w.akten-zur-auswartigen-politik]], no. 320, 1408 n.13 (the visit announced by Aug. 9). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: *Department of State Bulletin* 47 (1962), 380 (cited there). Names: Pysin.'
     tags: [name:pysin-konstantin-g]
+  - id: cal.1962-09-10.west-germany-9
+    when: Sept. 10
+    date: '1962-09-10'
+    time: 1962-09-10T15:30Z
+    place: bonn
+    thread: west-germany
+    also: [france, europe-and-the-alliance]
+    c: 'Adenauer to Dowling: de Gaulle''s visit a great success, nothing went wrong; British entry never came up; the talks were of friendship, a barrier in Europe against Soviet political war, so tying the two peoples that neither ever allies with Russia against the other; the Communists second in France, Italy slipping left. Dowling: a great public success for de Gaulle.'
+    n: '*Gespräch des Bundeskanzlers Adenauer mit dem amerikanischen Botschafter Dowling*. [[w.akten-zur-auswartigen-politik]], no. 350, 1516–17 (Weber''s record, 4:30 p.m., Osterheld present). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-09-04.france]]. Names: Adenauer, Dowling, de Gaulle. Check: the place.'
+    tags: [name:adenauer-konrad, name:dowling-walter-c, name:de-gaulle-charles, polity:de, polity:us, polity:fr]
+  - id: cal.1962-09-10.berlin-and-vienna-4
+    when: Sept. 10
+    date: '1962-09-10'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [west-germany]
+    part_of: cal.1962-09-10.west-germany-9
+    c: 'Dowling to Adenauer: glad the communique names Berlin; in confidence, the British, for the three Western powers, will ask the Soviets to carry their soldiers in West Berlin in buses again, not armored vehicles, not as an ultimatum; if armored cars come, they will wait and be told no escort is free. On the military missions, Dowling does not believe the Soviets will give them up, though the West may one day end them. Adenauer will be glad when the American elections are over; Dowling: only Congress''s.'
+    n: '*Gespräch des Bundeskanzlers Adenauer mit dem amerikanischen Botschafter Dowling*. [[w.akten-zur-auswartigen-politik]], no. 350, 1517–18 (Weber''s record). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Dowling, Adenauer. Check: the place.'
+    tags: [name:dowling-walter-c, name:adenauer-konrad, polity:us, polity:de, ok:fields-place]
+  - id: cal.1962-09-10.france-5
+    when: Sept. 10
+    date: '1962-09-10'
+    place: bonn
+    thread: france
+    also: [west-germany, european-community]
+    follows:
+      - cal.1962-09-10.berlin-and-vienna-4
+    part_of: cal.1962-09-10.west-germany-9
+    c: 'Adenauer to Dowling: de Gaulle means to amend the constitution so that the vice-president too is elected by the people, and will meet no difficulty. Political union was discussed, but neither wants another refusal from Spaak and Luns; the two will work closely without a special treaty; NATO''s future cannot yet be seen until Algeria has a democratic government after its end-of-September elections; relations of France with Algeria will be very good, and it will have more Moslem friends than Britain. He asks Dowling to tell Kennedy his aim: a Franco-German barrier against Soviet political war.'
+    n: '*Gespräch des Bundeskanzlers Adenauer mit dem amerikanischen Botschafter Dowling*. [[w.akten-zur-auswartigen-politik]], no. 350, 1518–19 (Weber''s record). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Adenauer, Dowling, de Gaulle, Spaak, Luns. Check: the place.'
+    tags: [name:adenauer-konrad, name:dowling-walter-c, name:de-gaulle-charles, name:spaak-paul-henri, name:luns-joseph-m-a-h, polity:de, polity:us, polity:fr, polity:be, polity:nl]
+  - id: cal.1962-09-10.europe-and-the-alliance-3
+    when: Sept. 10
+    date: '1962-09-10'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [france]
+    follows:
+      - cal.1962-09-10.france-5
+    part_of: cal.1962-09-10.west-germany-9
+    c: 'Asked by Dowling, Adenauer is convinced that the end of the Algerian war will bring de Gaulle to work more in NATO; two years ago de Gaulle refused to put the army and Mediterranean fleet under it, needing the sea for North Africa and distrusting some generals. Dowling hopes the French in Germany are brought to full strength; Adenauer: they need new weapons and officer changes, which take time.'
+    n: '*Gespräch des Bundeskanzlers Adenauer mit dem amerikanischen Botschafter Dowling*. [[w.akten-zur-auswartigen-politik]], no. 350, 1519 (Weber''s record). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Dowling, Adenauer, de Gaulle. Check: the place.'
+    tags: [name:dowling-walter-c, name:adenauer-konrad, name:de-gaulle-charles, polity:us, polity:de, polity:fr]
+  - id: cal.1962-09-10.defense-2
+    when: Sept. 10
+    date: '1962-09-10'
+    place: bonn
+    thread: defense
+    also: [west-germany, europe-and-the-alliance]
+    follows:
+      - cal.1962-09-10.europe-and-the-alliance-3
+    part_of: cal.1962-09-10.west-germany-9
+    c: 'Dowling to Adenauer, on Kennedy''s and Rusk''s instructions: the President expects a new Berlin crisis and has sought power to call 150,000 reservists; the United States budget, the largest since Korea, is passed; he hopes Germany''s shows like resolve. Adenauer: the 1962–63 defense budget, if he recalls, is to rise by two billion marks, a large rise; he warns of the danger in Cuba.'
+    n: '*Gespräch des Bundeskanzlers Adenauer mit dem amerikanischen Botschafter Dowling*. [[w.akten-zur-auswartigen-politik]], no. 350, 1519–20 (Weber''s record). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Dowling, Adenauer, Kennedy, Rusk. Check: the place.'
+    tags: [name:dowling-walter-c, name:adenauer-konrad, name:kennedy-john-f, name:rusk-dean, polity:us, polity:de, ok:fields-place]
+  - id: cal.1962-09-10.cuba
+    when: Sept. 10
+    date: '1962-09-10'
+    place: bonn
+    thread: cuba
+    also: [latin-america, vietnam, west-germany]
+    follows:
+      - cal.1962-09-10.defense-2
+    part_of: cal.1962-09-10.west-germany-9
+    c: 'Dowling to Adenauer: three danger points, Berlin, Cuba and Vietnam; regard for the Latin American allies has held Washington back on Cuba, but disillusion with Castro has set in, especially among the young, and only four states keep relations; effective measures may come before long. Since Punta del Este only Brazil, Chile and Mexico stay legalistic; Brazil fairly neutralist.'
+    n: '*Gespräch des Bundeskanzlers Adenauer mit dem amerikanischen Botschafter Dowling*. [[w.akten-zur-auswartigen-politik]], no. 350, 1520 (Weber''s record). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Dowling, Adenauer, Castro. Check: the place.'
+    tags: [name:dowling-walter-c, name:adenauer-konrad, name:castro-fidel, polity:us, polity:de, polity:cu, ok:fields-place]
+  - id: cal.1962-09-10.west-germany-2
+    when: Sept. 10
+    date: '1962-09-10'
+    place: bonn
+    thread: west-germany
+    also: [latin-america, space]
+    follows:
+      - cal.1962-09-10.cuba
+    part_of: cal.1962-09-10.west-germany-9
+    c: 'Adenauer to Dowling: he had told Rusk in June that Latin Americans had asked Bonn to take more care of them; Rusk agreed and promised a letter that never came; Adenauer asks Dowling not to remind him, as he will write himself. Dowling raises satellites, asking that nothing be recorded.'
+    n: '*Gespräch des Bundeskanzlers Adenauer mit dem amerikanischen Botschafter Dowling*. [[w.akten-zur-auswartigen-politik]], no. 350, 1520–21 (Weber''s record). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Adenauer, Dowling, Rusk. Check: the place.'
+    tags: [name:adenauer-konrad, name:dowling-walter-c, name:rusk-dean, polity:de, polity:us, ok:fields-place]
+  - id: cal.1962-09-10.west-germany-3
+    when: Sept. 10
+    date: '1962-09-10'
+    place: bonn
+    thread: west-germany
+    also: [europe-and-the-alliance]
+    follows:
+      - cal.1962-09-10.west-germany-2
+    part_of: cal.1962-09-10.west-germany-9
+    c: 'Adenauer to Dowling: he does not understand Ambassador Grewe''s remarks in an interview, spoke of them with Schröder yesterday, and Grewe will be told plainly they are unseemly; asks Dowling to tell Rusk he regrets them greatly.'
+    n: '*Gespräch des Bundeskanzlers Adenauer mit dem amerikanischen Botschafter Dowling*. [[w.akten-zur-auswartigen-politik]], no. 350, 1521 (Weber''s record). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Adenauer, Dowling, Grewe, Schröder, Rusk. Check: the place.'
+    tags: [name:adenauer-konrad, name:dowling-walter-c, name:grewe-wilhelm, name:schroder-gerhard, name:rusk-dean, polity:de, polity:us]
+  - id: cal.1962-09-10.berlin-and-vienna-2
+    when: Sept. 10
+    date: '1962-09-10'
+    thread: berlin-and-vienna
+    also: [west-germany]
+    c: 'As *Die Welt* reports it: the three Western powers will ask the Soviet military authorities "in a few days" to carry the Soviet war memorial''s guard by bus again; since the demonstrations over Peter Fechter''s death on Aug. 17 it has crossed the sector border in armored carriers.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 350, 1517 n.8. To check: "Sowjets sollen wieder Autobus benutzen," Die Welt, Sept. 10, 1962, 1. Names: Fechter.'
+    tags: [name:fechter-peter]
+  - id: cal.1962-09-10.west-germany-4
+    when: By Sept. 10
+    date: '1962-09-10'
+    place: washington
+    thread: west-germany
+    also: [europe-and-the-alliance]
+    c: 'As the *Süddeutsche Zeitung* reports it: Grewe, leaving Washington, says in an interview that relations with the United States are no longer as simple as when he came; recent political circumstances hamper a common Western line; he warns against overrating Bonn''s standing in America, where intellectuals and East Coast circles are hostile and very influential.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 350, 1521 n.24. To check: "Offene Worte Botschafter Grewes," Süddeutsche Zeitung, Sept. 10, 1962, 4; Grewe, Rückblenden, 569–573. Names: Grewe. Check: the day of the interview.'
+    tags: [name:grewe-wilhelm, polity:de, ok:fields-place]
+  - id: cal.1962-09-10.west-germany-5
+    when: Sept. 10
+    date: '1962-09-10'
+    place: washington
+    thread: west-germany
+    follows:
+      - cal.1962-09-10.west-germany-4
+    c: 'Lilienfeld cables from Washington: Grewe''s talk with a UPI man just before leaving was expressly not an interview, took place in private and in German, and was neither wired nor reprinted.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 350, 1521 n.24. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Lilienfeld, Drahtbericht Nr. 2613, VS-Bd. 3937 (II 5/II 6), B 150. Names: Lilienfeld, Grewe.'
+    tags: [name:lilienfeld-georg-von, name:grewe-wilhelm, polity:de]
+  - id: cal.1962-09-10.west-germany-6
+    when: Sept. 10
+    date: '1962-09-10'
+    place: bonn
+    thread: west-germany
+    follows:
+      - cal.1962-09-10.west-germany-4
+    c: Hase, to the press, cannot imagine that Grewe spoke "in this critical form" of German–American relations.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 361, 1550 n.6. To check: "Hase: Sicher nicht in dieser kritischen Form," Die Welt, Sept. 11, 1962, 2. Names: Hase, Grewe. Check: the place.'
+    tags: [name:karl-gunther-von-hase, name:grewe-wilhelm, polity:de]
+  - id: cal.1962-09-10.west-germany-7
+    when: Sept. 10
+    date: '1962-09-10'
+    place: bonn
+    thread: west-germany
+    also: [defense, europe-and-the-alliance]
+    c: 'Departments meet at the Defense Ministry under Hopf on Gilpatric''s visit and the offset for American troop costs: the 1961 agreement, $1,450 million for 1961–62, later cut to $1,250 million, counts as fulfilled. Washington wants a procurement offset for 1963 and 1964, a payment pledge only for fiscal 1963–64; its troops'' dollar spending, taken at $600 million a year, would call for $1.2 billion in orders over two years.'
+    n: '*Aufzeichnung des Ministerialdirigenten Keller*. [[w.akten-zur-auswartigen-politik]], no. 352, 1523–24 (Keller''s record, VS-Bd. 5033 (III A 4)). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Hopf, Lahr, Gilpatric, Krautwig, Korff, Barth. Check: the place.'
+    tags: [name:hopf-volkmar, name:lahr-rolf, name:gilpatric-roswell-l, name:carl-krautwig, name:korff, name:heinrich-barth, polity:de, polity:us]
+  - id: cal.1962-09-10.west-germany-8
+    when: Sept. 10
+    date: '1962-09-10'
+    place: bonn
+    thread: west-germany
+    also: [defense]
+    part_of: cal.1962-09-10.west-germany-7
+    c: The Defense Ministry believes it can pledge $535 million of procurement for 1963, about $600 million with under-deliveries carried over, if its budget is not below DM 17.5 billion, with more pilot training in the United States; for 1964 only goodwill, and payments in fiscal 1963–64 probably $400 million without new advances; the other departments agree.
+    n: '*Aufzeichnung des Ministerialdirigenten Keller*. [[w.akten-zur-auswartigen-politik]], no. 352, 1523–24 (Devisenhilfe für USA). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Hopf. Check: the place.'
+    tags: [name:hopf-volkmar, polity:de]
+  - id: cal.1962-09-10.berlin-and-vienna-3
+    when: Sept. 10
+    date: '1962-09-10'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [west-germany]
+    c: 'Krapf sums up the working group''s study of a Western peace initiative: nearly every form brings more harm than passing gain; hold to reunification and non-recognition and show the Soviet offensive a means to their power in central Europe; go on with the Berlin contacts, table the 1961 peace plan, perhaps propose votes in Germany or Berlin.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 354, 1529 n.1. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Aufzeichnung of the Arbeitsgruppe Deutschland und Berlin, Sept. 10, 1962 (Krapf), VS-Bd. 3513 (AB 700), B 150. Names: Krapf. Check: the place.'
+    tags: [name:krapf-franz, polity:de]
   - id: cal.1962-09-11.missile-crisis
     when: Sept. 11
     date: '1962-09-11'
@@ -2425,14 +2697,15 @@ entries:
     place: moscow
     thread: berlin-and-vienna
     also: [soviet-union, west-germany]
-    c: 'Moscow. Khrushchev with Kroll, the West German Ambassador, recalled, a Foreign Ministry official the only other there: after the American elections of Nov. 6 a push for a free city of West Berlin, "We have already prepared everything for this"; Kennedy "is waiting to be pushed to the brink—agreement or war? Of course, he will not want war; he will concede." On Cuba, of his own accord: were the Americans to renounce the call-up and restore normal relations, "Cuba would not need to get weapons from us."{1} A farewell audience, "friendly".{2}'
-    n: '[[w.fursenko-khrushchevs-cold-war]], 457–59 (Kroll told the American Embassy and the Canadian Ambassador the same day, 459); [[w.ddf-1962]], II, no. 141, 374 n.1. Made public: [[w.fursenko-khrushchevs-cold-war]], 457–59 (2006). To check: memorandum of conversation, Khrushchev and Kroll, Sept. 11, 1962, 0757, 7/33/2, MFA (cited by [[w.fursenko-khrushchevs-cold-war]], 457 n.56, 458 n.59). See [[cal.1962-09-11.missile-crisis]]. Names: Khrushchev, Kroll, Kennedy.'
+    c: 'Moscow. Khrushchev with Kroll, the West German Ambassador, recalled, a Foreign Ministry official the only other there: after the American elections of Nov. 6 a push for a free city of West Berlin, "We have already prepared everything for this"; Kennedy "is waiting to be pushed to the brink—agreement or war? Of course, he will not want war; he will concede." On Cuba, of his own accord: were the Americans to renounce the call-up and restore normal relations, "Cuba would not need to get weapons from us."{1} A farewell audience, "friendly".{2} Kroll''s own cable: Khrushchev regrets his going and will grant Groepper''s agrément; he will sign the separate treaty, not before the November elections; no disarmament before the German question; he wants more trade, and reunification only step by step, if possible as a confederation.{3}'
+    n: '[[w.fursenko-khrushchevs-cold-war]], 457–59 (Kroll told the American Embassy and the Canadian Ambassador the same day, 459); [[w.ddf-1962]], II, no. 141, 374 n.1. [[w.akten-zur-auswartigen-politik]], no. 353, 1525–28. Made public: [[w.fursenko-khrushchevs-cold-war]], 457–59 (2006). To check: memorandum of conversation, Khrushchev and Kroll, Sept. 11, 1962, 0757, 7/33/2, MFA (cited by [[w.fursenko-khrushchevs-cold-war]], 457 n.56, 458 n.59). See [[cal.1962-09-11.missile-crisis]]. Names: Khrushchev, Kroll, Kennedy.'
     src:
-      c: 9dffb6a0
+      c: 07aa56ad
       rows:
         - 'w.fursenko-khrushchevs-cold-war 457–59: 1'
         - 'via x.2006.kcw-p457-59: 1'
         - 'w.ddf-1962 II, no. 141, 374 n.1: 2'
+        - 'w.akten-zur-auswartigen-politik no. 353, 1525–28: 3'
     tags: [name:khrushchev-nikita-s, name:kroll-hans-s, name:kennedy-john-f, a:place:moscow, a:place:west-berlin, a:polity:cu]
     time_range:
       - 1962-09-11T06:00Z
@@ -2738,6 +3011,73 @@ entries:
     also: [africa, britain]
     c: Northern Rhodesia's new constitution is promulgated.
     n: '[[w.ddf-1962]], I, no. 43, 109 n.1.'
+  - id: cal.1962-09-11.soviet-union
+    when: Sept. 11
+    date: '1962-09-11'
+    place: moscow
+    thread: soviet-union
+    also: [west-germany, berlin-and-vienna]
+    part_of: cal.1962-09-11.berlin-and-vienna
+    c: 'Khrushchev''s farewell to Kroll: for the whole government he regrets the going, says German–Soviet relations really began with Kroll, asks Kroll and family to the government guest house at Gagra next summer. Moscow had meant to refuse the agrément for the successor, Groepper, as nearly six weeks'' delay showed; since Bonn will not settle relations bilaterally, the choice is indifferent; Kroll says refusal would be taken as unfriendly; after hesitating, Khrushchev says he will order it granted. Ilyichev confirms the successor is met with no interest.'
+    n: '*Botschafter Kroll, Moskau, an das Auswärtige Amt*. [[w.akten-zur-auswartigen-politik]], no. 353, 1525–26 (Kroll''s cable of Sept. 12). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Kroll, Lebenserinnerungen, 571–575. Names: Khrushchev, Kroll, Groepper, Ilyichev.'
+    tags: [name:khrushchev-nikita-s, name:kroll-hans-s, name:groepper-horst, name:ilyichev, polity:ussr, polity:de]
+  - id: cal.1962-09-11.berlin-and-vienna-4
+    when: Sept. 11
+    date: '1962-09-11'
+    place: moscow
+    thread: berlin-and-vienna
+    also: [soviet-union]
+    follows:
+      - cal.1962-09-11.soviet-union
+    part_of: cal.1962-09-11.berlin-and-vienna
+    c: 'Khrushchev to Kroll: with the wall the Soviets are no longer pressingly interested in Berlin, but will sign the treaty with the Zone; not before the November elections, to spare Kennedy, the day then to suit Moscow; West Berlin then a "free city", the Western garrisons without right, force met in kind; the Western countermeasures are known and do not impress; if war threatens he takes it to the Security Council, expecting Kennedy to yield; only the garrisons still divide him from the Americans, and he expects compromise.'
+    n: '*Botschafter Kroll, Moskau, an das Auswärtige Amt*. [[w.akten-zur-auswartigen-politik]], no. 353, 1526–27 (cable of Sept. 12). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Khrushchev, Kroll, Kennedy.'
+    tags: [name:khrushchev-nikita-s, name:kroll-hans-s, name:kennedy-john-f, polity:ussr, polity:de, polity:us]
+  - id: cal.1962-09-11.testing
+    when: Sept. 11
+    date: '1962-09-11'
+    place: moscow
+    thread: testing
+    also: [soviet-union, berlin-and-vienna]
+    follows:
+      - cal.1962-09-11.berlin-and-vienna-4
+    part_of: cal.1962-09-11.berlin-and-vienna
+    c: 'Khrushchev to Kroll: no disarmament, not even partial, until the German question is solved; after it, concrete agreements in the peoples'' interest; he mocks the call-up of 150,000 American reservists, which cannot impress Moscow.'
+    n: '*Botschafter Kroll, Moskau, an das Auswärtige Amt*. [[w.akten-zur-auswartigen-politik]], no. 353, 1527 (cable of Sept. 12). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Khrushchev, Kroll.'
+    tags: [name:khrushchev-nikita-s, name:kroll-hans-s, polity:ussr, polity:de]
+  - id: cal.1962-09-11.west-germany
+    when: Sept. 11
+    date: '1962-09-11'
+    place: moscow
+    thread: west-germany
+    also: [soviet-union, trade]
+    follows:
+      - cal.1962-09-11.testing
+    part_of: cal.1962-09-11.berlin-and-vienna
+    c: 'Khrushchev to Kroll: German–Soviet trade far from exhausted; high praise for the Italians and Japanese, who ignore American objections and will ship embargoed goods in quantity; why are the Germans so shy, the great Russian market is in their interest.'
+    n: '*Botschafter Kroll, Moskau, an das Auswärtige Amt*. [[w.akten-zur-auswartigen-politik]], no. 353, 1527–28 (cable of Sept. 12). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Khrushchev, Kroll.'
+    tags: [name:khrushchev-nikita-s, name:kroll-hans-s, polity:ussr, polity:de]
+  - id: cal.1962-09-11.berlin-and-vienna-3
+    when: Sept. 11
+    date: '1962-09-11'
+    place: moscow
+    thread: berlin-and-vienna
+    also: [soviet-union, west-germany, east-germany]
+    follows:
+      - cal.1962-09-11.west-germany
+    part_of: cal.1962-09-11.berlin-and-vienna
+    c: 'Kroll warns of the dangerous state of Berlin; Khrushchev: no interest in incidents, the West to blame; he had meant to return Adenauer''s last letter but will answer it, doubting the answer will please. At the dinner with Mikoyan he toasts final reconciliation of the two peoples; giving up the Soviet zone is out of the question, Ulbricht a proven Communist who will overcome his difficulties; reunification only by gradual approach, if possible as a confederation, Berlin its capital, West Berlin keeping its system.'
+    n: '*Botschafter Kroll, Moskau, an das Auswärtige Amt*. [[w.akten-zur-auswartigen-politik]], no. 353, 1528 (cable of Sept. 12). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Khrushchev, Kroll, Adenauer, Mikoyan, Ulbricht.'
+    tags: [name:khrushchev-nikita-s, name:kroll-hans-s, name:adenauer-konrad, name:mikoyan-anastas, name:ulbricht-walter, polity:ussr, polity:de, polity:ddr, ok:fields-time]
+  - id: cal.1962-09-11.west-germany-2
+    when: Sept. 11
+    date: '1962-09-11'
+    place: washington
+    thread: west-germany
+    also: [defense]
+    c: Rusk, at Knappstein's first call, asks whether it is true that Germany means to cut its defense budget; Washington has misgivings; the allies must ask how such a step would act in Moscow.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 358, 1542 n.8. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Knappstein, Drahtbericht Nr. 2625, Sept. 11, 1962, VS-Bd. 1684 (201), B 150. Names: Rusk, Knappstein.'
+    tags: [name:rusk-dean, name:knappstein-heinrich-k, polity:us, polity:de]
   - id: cal.1962-09-12.space
     when: Sept. 12
     date: '1962-09-12'
@@ -2945,6 +3285,33 @@ entries:
     also: [west-germany, east-germany]
     c: The European athletics championships at Belgrade.
     n: '[[w.akten-zur-auswartigen-politik]], no. 125, 608 n.5. See [[cal.1962-03-01.west-germany-5]].'
+  - id: cal.1962-09-12.west-germany-3
+    when: Sept. 12
+    date: '1962-09-12'
+    place: bonn
+    thread: west-germany
+    follows:
+      - cal.1962-09-10.west-germany-4
+    c: 'As *Die Welt* reports it: the federal government and the SPD take Grewe''s remarks as criticism of those around Kennedy; Schröder is greatly annoyed; the Social Democrats'' press service asks whether Grewe has taken leave of his senses.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 350, 1521 n.25. To check: "Bonn über Kritik Grewes an Washington verstimmt," Die Welt, Sept. 12, 1962, 4. Names: Grewe, Schröder, Kennedy. Check: the place.'
+    tags: [name:grewe-wilhelm, name:schroder-gerhard, name:kennedy-john-f, polity:de, polity:us]
+  - id: cal.1962-09-12.cuba-2
+    when: Sept. 12
+    date: '1962-09-12'
+    place: bonn
+    thread: cuba
+    also: [west-germany, europe-and-the-alliance]
+    c: 'Lahr instructs the Washington embassy: no German ships carry arms to Cuba; some are on Eastern-bloc charter for ordinary trade, three known for Cuba, their charters barring arms; Bonn will fully back an American initiative in the NATO Council and is taking steps for a legal ban on chartering to the bloc for Cuba.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 358, 1540 n.2. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Drahtweisung Nr. 1689 VS-v, Sept. 12, 1962, VS-Bd. 8812 (III B 4), B 150. Names: Lahr. Check: the place.'
+    tags: [name:lahr-rolf, polity:de]
+  - id: cal.1962-09-12.west-germany-2
+    when: Sept. 12
+    date: '1962-09-12'
+    place: bonn
+    thread: west-germany
+    also: [defense]
+    c: The federal cabinet decides the 1963 budget, the Defense Ministry to get DM 1 billion less than it asked, the American press reports.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 358, 1542 n.8. To check: "Bonn Embroiled in Budget Crisis," New York Times, International Edition, Sept. 13, 1962, 6.'
   - id: cal.1962-09-13.mississippi-ole-miss
     when: Sept. 13
     date: '1962-09-13'
@@ -3306,6 +3673,51 @@ entries:
     c: The young officials of the Algerian foreign ministry, Ben Yahia, Redha Malek, Harbi, Benhabyles, Houhou and Ait Chaalal among them, are left off the lists of candidates for the National Assembly.
     n: '[[w.ddf-1962]], II, no. 81, 220 n.1. The editors cite the Algiers telegram of Sept. 13. Names: Ben Yahia, Malek, Harbi, Benhabyles, Houhou, Ait Chaalal. Check: the day.'
     tags: [name:mohammed-ben-yahia, name:redha-malek, name:mohammed-harbi, name:abdelmalek-benhabyles, name:djamal-houhou, name:messaoud-ait-chaalal]
+  - id: cal.1962-09-13.berlin-and-vienna-10
+    when: Sept. 13
+    date: '1962-09-13'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [west-germany]
+    c: 'Lahr notes that no tolerable German peace treaty is in sight: the Soviets would insist that both German states, or at least East Germany, sit at the table, a serious concession before talks begin; reunification would cost security and freedom, or be given up to keep them.'
+    n: '*Aufzeichnung des Staatssekretärs Lahr*. [[w.akten-zur-auswartigen-politik]], no. 354, 1529–30 (to Schröder, on the Germany and Berlin working group''s paper of Sept. 10). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Lahr. Check: the place.'
+    tags: [name:lahr-rolf, polity:de]
+  - id: cal.1962-09-13.berlin-and-vienna-11
+    when: Sept. 13
+    date: '1962-09-13'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [west-germany]
+    part_of: cal.1962-09-13.berlin-and-vienna-10
+    c: 'Lahr: after the conference failed, East Germany would stand higher, and neutrals, where the Soviets now find few for a separate treaty, would blame the West, above all Bonn; the East-West conflict would go on on worse terms.'
+    n: '*Aufzeichnung des Staatssekretärs Lahr*. [[w.akten-zur-auswartigen-politik]], no. 354, 1529–30 (Sept. 13). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Lahr. Check: the place.'
+    tags: [name:lahr-rolf, polity:de]
+  - id: cal.1962-09-13.berlin-and-vienna-12
+    when: Sept. 13
+    date: '1962-09-13'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [soviet-union, egypt, yugoslavia, indonesia, west-germany]
+    c: 'Bassler informs the Djakarta and Cairo embassies of an American press report by Don Cook from Berlin: the Soviet Foreign Ministry is said to have sounded Egypt, Yugoslavia and Indonesia in confidence on a conference for a separate treaty, and all three to have answered that they would not support it.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 354, 1530 n.2. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Drahterlaß Nr. 3179 to Djakarta and Cairo, B 38 (Referat II A 1), Bd. 115. Names: Bassler, Cook. Check: the place.'
+    tags: [name:hilmar-bassler, name:don-cook, polity:de, polity:us]
+  - id: cal.1962-09-13.west-germany
+    when: Sept. 13
+    date: '1962-09-13'
+    place: bonn
+    thread: west-germany
+    also: [defense]
+    c: 'Schröder has the Washington embassy give Rusk the figures: defense DM 9 billion in 1960, 15 billion in 1962, 17 billion in 1963, the rise from the Berlin crisis; the cabinet cut the ministry''s 17.9 to 17 billion for general economic reasons, NATO-countable spending to be added.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 358, 1542 n.9. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Drahterlaß Nr. 3173 to Washington, Sept. 13, 1962, VS-Bd. 1684 (201), B 150. Names: Schröder, Rusk. Check: the place.'
+    tags: [name:schroder-gerhard, name:rusk-dean, polity:de, polity:us]
+  - id: cal.1962-09-13.west-germany-2
+    when: Sept. 13
+    date: '1962-09-13'
+    place: cadenabbia
+    thread: west-germany
+    c: Adenauer stays in Cadenabbia from Sept. 13.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 370, 1589 n.2. Names: Adenauer.'
+    tags: [name:adenauer-konrad, polity:de]
   - id: cal.1962-09-14.soviet-union
     when: Sept. 14
     date: '1962-09-14'
@@ -3577,12 +3989,107 @@ entries:
   - id: cal.1962-09-14.west-germany
     when: Sept. 14
     date: '1962-09-14'
-    place: washington
+    place: bonn
     thread: west-germany
     also: [europe-and-the-alliance, defense]
-    c: Strauss talks with Gilpatric at Washington.
-    n: '[[w.ddf-1962]], II, no. 80, 219 n.1. Names: Strauss, Gilpatric.'
-    tags: [name:strauss-franz-josef, name:gilpatric-roswell-l]
+    c: Strauss talks with Gilpatric at Bonn without controversy; Gilpatric calls his picture of the budget a little pessimistic but accepts it, the Americans content with a goodwill statement for 1964.
+    n: '[[w.ddf-1962]], II, no. 80, 219 n.1; [[w.akten-zur-auswartigen-politik]], no. 352, 1524 n.2 (by Sante''s note of Sept. 15). Keller''s record of Sept. 10 (AAPD no. 352, 1523) has Gilpatric''s visit at Bonn, Sept. 14–15. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Sante, note, Sept. 15, 1962, VS-Bd. 5033 (III A 4), B 150. Names: Strauß, Gilpatric. Check: the entry had Washington, from the DDF note.'
+    tags: [name:strauss-franz-josef, name:gilpatric-roswell-l, polity:de, polity:us]
+    aliases: [cal.1962-09-14.west-germany-9]
+  - id: cal.1962-09-14.west-germany-2
+    when: Sept. 14
+    date: '1962-09-14'
+    place: bonn
+    thread: west-germany
+    also: [defense, europe-and-the-alliance]
+    follows:
+      - cal.1962-09-14.west-germany
+    c: 'Strauss and Gilpatric declare they will continue military cooperation and widen the cooperative logistics system: procurement in the United States, depot supply and repair, sale of American war reserves in Europe, storage, research, training areas and medical support; air and naval weapons systems to be considered.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 352, 1524 n.2. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Übereinkommen Strauß–Gilpatric, Sept. 14, 1962, VS-Bd. 1647 (II A 7), B 150. Names: Strauß, Gilpatric. Check: the place.'
+    tags: [name:strauss-franz-josef, name:gilpatric-roswell-l, polity:de, polity:us]
+  - id: cal.1962-09-14.west-germany-3
+    when: Sept. 14
+    date: '1962-09-14'
+    place: bonn
+    thread: west-germany
+    also: [defense]
+    follows:
+      - cal.1962-09-14.west-germany-2
+    c: 'Strauss to Gilpatric by letter: its 1963 needs will come close to American wishes for orders; needs for 1964 cannot be forecast while planning under the new NATO force plan, MC 26/4, takes six to eight months; the budget for 1963 to 1965 "completely unsettled"; no binding pledge for fiscal 1964–65.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 352, 1524 n.2. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Strauß to Gilpatric, Sept. 14, 1962, VS-Bd. 1684 (201), B 150. Names: Strauß, Gilpatric. Check: the place.'
+    tags: [name:strauss-franz-josef, name:gilpatric-roswell-l, polity:de, polity:us]
+  - id: cal.1962-09-14.west-germany-4
+    when: Sept. 14
+    date: '1962-09-14'
+    place: washington
+    thread: west-germany
+    also: [cuba, europe-and-the-alliance, missile-crisis-warnings]
+    c: 'Knappstein presents his credentials to Kennedy, speeches exchanged in writing, and tells him Bonn will fully back a NATO Council move on NATO-country shipping to Cuba. Kennedy, thankful: very critical situations in the coming weeks; the Soviets must get the right "signals", firmness and utmost unity even in small things. Knappstein agrees.'
+    n: '*Botschafter Knappstein, Washington, an das Auswärtige Amt*. [[w.akten-zur-auswartigen-politik]], no. 358, 1540 (Knappstein''s cable of Sept. 17). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Knappstein, Kennedy.'
+    tags: [name:knappstein-heinrich-k, name:kennedy-john-f, polity:de, polity:us]
+  - id: cal.1962-09-14.west-germany-5
+    when: Sept. 14
+    date: '1962-09-14'
+    place: washington
+    thread: west-germany
+    also: [trade, european-community, foreign-aid]
+    follows:
+      - cal.1962-09-14.west-germany-4
+    c: 'Kennedy with Erhard, Knappstein along, about 70 minutes: he repeats the need for firmness and unity on Cuba, Erhard agreeing and thanking him; British entry and the Common Market''s ties to America, with the trade bill approved that day in the Senate committee; the dollar outflow, thanking Bonn for understanding. Kennedy stresses strong interest in Britain joining the market and political union, without saying how; in passing, Africa is Europe''s South America, less threatened by Communism.'
+    n: '*Botschafter Knappstein, Washington, an das Auswärtige Amt*. [[w.akten-zur-auswartigen-politik]], no. 358, 1541 (cable of Sept. 17). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Kennedy, Erhard, Knappstein.'
+    tags: [name:kennedy-john-f, name:erhard-ludwig, name:knappstein-heinrich-k, polity:us, polity:de]
+  - id: cal.1962-09-14.defense
+    when: Sept. 14
+    date: '1962-09-14'
+    place: washington
+    thread: defense
+    also: [west-germany]
+    part_of: cal.1962-09-14.west-germany-5
+    c: Kennedy asks Erhard about the reported cut in Germany's defense budget and is answered to his satisfaction; Erhard says he is working to cut the whole budget, and that 60 percent of its 1963 rise goes to defense; Kennedy listens closely.
+    n: '*Botschafter Knappstein, Washington, an das Auswärtige Amt*. [[w.akten-zur-auswartigen-politik]], no. 358, 1542 (cable of Sept. 17). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Kennedy, Erhard.'
+    tags: [name:kennedy-john-f, name:erhard-ludwig, polity:us, polity:de]
+  - id: cal.1962-09-14.missile-crisis-warnings
+    when: Sept. 14
+    date: '1962-09-14'
+    place: washington
+    thread: missile-crisis-warnings
+    also: [cuba, berlin-and-vienna, west-germany]
+    follows:
+      - cal.1962-09-14.west-germany-5
+    c: 'Rusk with Erhard the same day: the situation in Cuba and Berlin grave, the West must hold absolutely firm and warn Khrushchev against miscalculating; Erhard: only the hardest resolve can prevent war. Knappstein repeats to Rusk the morning''s word on Cuba and the German budget.'
+    n: '*Botschafter Knappstein, Washington, an das Auswärtige Amt*. [[w.akten-zur-auswartigen-politik]], no. 358, 1542 (cable of Sept. 17). Made public: FRUS 1961–63, XIII (1994). To check: Erhard–Rusk talk at the end of the Ball conversation, FRUS 1961–63, XIII, 120–21. Names: Rusk, Erhard, Knappstein, Khrushchev.'
+    tags: [name:rusk-dean, name:erhard-ludwig, name:knappstein-heinrich-k, name:khrushchev-nikita-s, polity:us, polity:de, polity:ussr, ok:fields-time]
+  - id: cal.1962-09-14.west-germany-6
+    when: Sept. 14
+    date: '1962-09-14'
+    place: washington
+    thread: west-germany
+    also: [cuba, european-community]
+    follows:
+      - cal.1962-09-14.missile-crisis-warnings
+    c: Erhard, to the American and German press, affirms full agreement on foreign policy, European integration and above all British entry, welcomes the firmness Kennedy and Rusk showed him, and says Bonn knows Cuba, like Berlin, threatens the free world.
+    n: '*Botschafter Knappstein, Washington, an das Auswärtige Amt*. [[w.akten-zur-auswartigen-politik]], no. 358, 1543 (cable of Sept. 17). Names: Erhard, Kennedy, Rusk. Check: the day.'
+    tags: [name:erhard-ludwig, name:kennedy-john-f, name:rusk-dean, polity:de, polity:us]
+  - id: cal.1962-09-14.west-germany-7
+    when: Sept. 14
+    date: '1962-09-14'
+    time: 1962-09-14T17:00Z
+    time_approx: true
+    place: washington
+    thread: west-germany
+    follows:
+      - cal.1962-09-14.west-germany-6
+    c: At a lunch given by Heller and Tyler, Erhard's table speech puts the same points very warmly; the press headlines the visit favorably.
+    n: '*Botschafter Knappstein, Washington, an das Auswärtige Amt*. [[w.akten-zur-auswartigen-politik]], no. 358, 1543 (cable of Sept. 17). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Erhard, Heller, Tyler. Check: the day.'
+    tags: [name:erhard-ludwig, name:heller-walter-w, name:tyler-william-r, polity:de, polity:us]
+  - id: cal.1962-09-14.west-germany-8
+    when: Sept. 14–20
+    date: '1962-09-14'
+    place: washington
+    thread: west-germany
+    c: Erhard is in the United States Sept. 14–20 for the annual meetings of the World Bank and the International Monetary Fund.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 358, 1541 n.5. To check: "Erhard über seine Amerika-Reise befriedigt," Frankfurter Allgemeine Zeitung, Sept. 21, 1962, 4. Names: Erhard.'
+    tags: [name:erhard-ludwig, polity:de]
   - id: cal.1962-09-15.cuba
     when: Sept. 15
     date: '1962-09-15'
@@ -3822,6 +4329,17 @@ entries:
     c: Adenauer leaves on holiday.
     n: '[[w.ddf-1962]], II, no. 80, 217. Margerie writes on Sept. 16 of the day after the departure. Names: Adenauer.'
     tags: [name:adenauer-konrad]
+  - id: cal.1962-09-15.west-germany-2
+    when: Sept. 15
+    date: '1962-09-15'
+    place: bonn
+    thread: west-germany
+    also: [defense]
+    follows:
+      - cal.1962-09-13.west-germany
+    c: Müller-Roschach adds for Washington that other NATO-countable defense spending is about DM 900 million, the 1963 total about DM 17.9 billion, 31.5 percent of a budget of DM 56.8 billion, against 26.2, 25.2 and 29.7 percent in 1960–62; the cut of about DM 1 billion limits no NATO commitment.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 358, 1542 n.10. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Drahterlaß Nr. 3206 to Washington, Sept. 15, 1962, VS-Bd. 1684 (201), B 150. Names: Müller-Roschach. Check: the place.'
+    tags: [name:herbert-muller-roschach, polity:de]
   - id: cal.1962-09-16.middle-east
     when: Sept. 16
     date: '1962-09-16'
@@ -3944,6 +4462,15 @@ entries:
     c: Erhard's talk with the Latin American ministers and central bankers takes place at Washington.
     n: '[[w.akten-zur-auswartigen-politik]], no. 296, 1320 n.8 (from Knappstein''s telegram 2701 of Sept. 17). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Erhard, Knappstein.'
     tags: [name:erhard-ludwig, name:knappstein-heinrich-k]
+  - id: cal.1962-09-16.europe-and-the-alliance
+    when: Sept. 16
+    date: '1962-09-16'
+    place: menaggio
+    thread: europe-and-the-alliance
+    also: [west-germany, defense]
+    c: Adenauer meets NATO Secretary-General Stikker and SACEUR Norstad at Menaggio.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 370, 1593 n.24 (place by the footnote). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: "Stikker und Norstad besuchen Adenauer," Frankfurter Allgemeine Zeitung, Sept. 17, 1962, 1. Names: Adenauer, Stikker, Norstad.'
+    tags: [name:adenauer-konrad, name:stikker-dirk-u, name:norstad-lauris, polity:de, polity:nl, polity:us]
   - id: cal.1962-09-17.governors-ny
     when: Sept. 17–19
     date: '1962-09-17'
@@ -4076,11 +4603,13 @@ entries:
   - id: cal.1962-09-17.berlin-and-vienna
     when: Sept. 17
     date: '1962-09-17'
+    place: moscow
     thread: berlin-and-vienna
-    also: [soviet-union]
-    c: Khrushchev talks with Pittermann, the Austrian Vice-Chancellor, one of the talks with Western statesmen in which he lets it be understood that the Berlin dialogue should be resumed.
-    n: '[[w.ddf-1962]], II, no. 141, 374, 374 n.1. Made public: [[w.ddf-1962]] (1999). To check: Moscow telegram 3968-3971, Sept. 20, 1962 (cited by [[w.ddf-1962]], II, 374 n.1); Paris circular telegram, Sept. 21, 1962 (cited by [[w.ddf-1962]], II, 374 n.1); Moscow telegram 3996-4002, Sept. 22, 1962 (cited by [[w.ddf-1962]], II, 374 n.1). Names: Khrushchev, Pittermann.'
-    tags: [name:khrushchev-nikita-s, name:bruno-pittermann, ok:fields-place]
+    also: [soviet-union, united-nations, west-germany]
+    c: Khrushchev tells Austria's Vice-Chancellor Pittermann that Moscow seeks a negotiated Berlin settlement and so heeds the American elections; he may come to the UN General Assembly in the second half of November to try for agreement; failing it, a separate treaty with East Germany, civil access untouched, none for occupation troops. One of the talks with Western statesmen in which he lets it be understood that the Berlin dialogue should be resumed.
+    n: '[[w.ddf-1962]], II, no. 141, 374, 374 n.1. [[w.akten-zur-auswartigen-politik]], no. 373, 1615–16 n.5 (Scholl''s report of Sept. 19 from Moscow). Made public: [[w.ddf-1962]] (1999). To check: Moscow telegram 3968-3971, Sept. 20, 1962 (cited by [[w.ddf-1962]], II, 374 n.1); Paris circular telegram, Sept. 21, 1962 (cited by [[w.ddf-1962]], II, 374 n.1); Moscow telegram 3996-4002, Sept. 22, 1962 (cited by [[w.ddf-1962]], II, 374 n.1); Scholl, Drahtbericht Nr. 769, Sept. 19, 1962, VS-Bd. 3513 (AB 700), B 150. Names: Khrushchev, Pittermann.'
+    tags: [name:khrushchev-nikita-s, name:bruno-pittermann, polity:ussr, polity:at]
+    aliases: [cal.1962-09-17.soviet-union]
   - id: cal.1962-09-17.united-nations
     when: Sept. 17
     date: '1962-09-17'
@@ -4090,6 +4619,79 @@ entries:
     c: 'Puttkamer recommends subscribing the loan promised to U Thant: the House of Representatives has agreed by a large majority that America take up to 100 million dollars, and 48 states will by now buy 172 million.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 126, 616 n.23. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Puttkamer, U Thant. Check: the place.'
     tags: [name:ellinor-von-puttkamer, name:u-thant]
+  - id: cal.1962-09-17.cuba
+    when: Sept. 17
+    date: '1962-09-17'
+    place: washington
+    thread: cuba
+    also: [missile-crisis-warnings, west-germany]
+    c: 'Knappstein reports that Kennedy at his Sept. 13 news conference drew for Cuba a list of vital interests like Berlin''s: a threat to American security, Guantánamo, the Panama Canal, the Cape Canaveral missile program, a Cuban attack on a third Latin American state, or an offensive Soviet base.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 358, 1540–41 n.4. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Knappstein, Drahtbericht Nr. 2702, B 32 (Referat II A 6), Bd. 183. Names: Knappstein, Kennedy.'
+    tags: [name:knappstein-heinrich-k, name:kennedy-john-f, polity:de, polity:us]
+  - id: cal.1962-09-17.trade
+    when: Sept. 17
+    date: '1962-09-17'
+    place: washington
+    thread: trade
+    also: [west-germany, european-community]
+    c: Erhard talks in Washington with Hodges, Dillon and Ball on the effects of the Trade Expansion Act, the American balance of payments and British entry.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 358, 1541 n.5. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Knappstein, Drahtbericht Nr. 2703, Sept. 17, 1962, B 64 (Referat 414), Bd. 257. Names: Erhard, Hodges, Dillon, Ball.'
+    tags: [name:erhard-ludwig, name:hodges-luther-h, name:dillon-c-douglas, name:ball-george-w, polity:de, polity:us]
+  - id: cal.1962-09-17.west-germany-5
+    when: Sept. 17
+    date: '1962-09-17'
+    place: washington
+    thread: west-germany
+    also: [europe-and-the-alliance, berlin-and-vienna, defense]
+    c: 'Rusk to Erhard: of NATO only Germany and America fully meet their plans, and the President is extremely uneasy, one may speak of a crisis in German–American relations; America, with over 400,000 men in NATO, is ready to "incinerate" the northern hemisphere for West Berlin and Germany, and Moscow has been told. Reports of distrust stream in; the Paris–Bonn solidarity America has long worked for is stressed just then; a nuclear program for Germany of $15 million; the French raise no more than one and a half divisions; Grewe underlines the discord.'
+    n: '*Botschafter Knappstein, Washington, an Bundesminister Schröder*. [[w.akten-zur-auswartigen-politik]], no. 361, 1549–50 (Knappstein''s cable of Sept. 20, from the interpreter''s notes). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Rusk, Erhard, Kennedy, Grewe. Check: the sum of $15 million, the record''s "15 Mio. Dollar".'
+    tags: [name:rusk-dean, name:erhard-ludwig, name:kennedy-john-f, name:grewe-wilhelm, polity:us, polity:de]
+  - id: cal.1962-09-17.west-germany-2
+    when: Sept. 17
+    date: '1962-09-17'
+    place: washington
+    thread: west-germany
+    also: [berlin-and-vienna, europe-and-the-alliance]
+    part_of: cal.1962-09-17.west-germany-5
+    c: 'Rusk to Erhard: no four-power backing for Berlin while Paris calls itself bored by it; no American press report from Europe shows a firm German stand; the burden lies on America alone; the Chancellor seems to need ever stronger assurances, like injections; Americans are no supermen and would welcome German solidarity, as Germany''s Cuba word is a drop of water in the desert.'
+    n: '*Botschafter Knappstein, Washington, an Bundesminister Schröder*. [[w.akten-zur-auswartigen-politik]], no. 361, 1550–51 (cable of Sept. 20). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Rusk, Erhard, Adenauer.'
+    tags: [name:rusk-dean, name:erhard-ludwig, name:adenauer-konrad, polity:us, polity:de]
+  - id: cal.1962-09-17.west-germany-3
+    when: Sept. 17
+    date: '1962-09-17'
+    place: washington
+    thread: west-germany
+    also: [france, europe-and-the-alliance]
+    follows:
+      - cal.1962-09-17.west-germany-2
+    part_of: cal.1962-09-17.west-germany-5
+    c: 'Erhard to Rusk: he has deplored the calls for new "love oaths" after each clear American pledge, which shook confidence; reconciliation with France is felt, but its ambitious nuclear plans and third force are known; a much weaker country can hardly realize them; at home he will work to make Germans see how unfounded their doubts are.'
+    n: '*Botschafter Knappstein, Washington, an Bundesminister Schröder*. [[w.akten-zur-auswartigen-politik]], no. 361, 1551 (cable of Sept. 20). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Erhard, Rusk.'
+    tags: [name:erhard-ludwig, name:rusk-dean, polity:de, polity:us]
+  - id: cal.1962-09-17.europe-and-the-alliance
+    when: Sept. 17
+    date: '1962-09-17'
+    place: washington
+    thread: europe-and-the-alliance
+    also: [defense, west-germany, berlin-and-vienna]
+    follows:
+      - cal.1962-09-17.west-germany-3
+    part_of: cal.1962-09-17.west-germany-5
+    c: 'Rusk to Erhard: Kennedy found accepted NATO plans far from met, the call for more taken by Europe as new and revolutionary; America reckons on 100 million dead in a nuclear war for Berlin and West Germany, and has told not only Germany but the Soviets; Rusk asks: "Are you sure you have another ally willing to go so far?" The distrust burdens the President more than a man can bear.'
+    n: '*Botschafter Knappstein, Washington, an Bundesminister Schröder*. [[w.akten-zur-auswartigen-politik]], no. 361, 1551–52 (cable of Sept. 20). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Rusk, Erhard, Kennedy.'
+    tags: [name:rusk-dean, name:erhard-ludwig, name:kennedy-john-f, polity:us, polity:de]
+  - id: cal.1962-09-17.west-germany-4
+    when: Sept. 17
+    date: '1962-09-17'
+    place: washington
+    thread: west-germany
+    also: [europe-and-the-alliance]
+    follows:
+      - cal.1962-09-17.europe-and-the-alliance
+    part_of: cal.1962-09-17.west-germany-5
+    c: 'Erhard: such a reaction is natural; the news reaching America of German opinion is not what Germans feel; he will work, above all on the climate. Rusk: Kennedy, after months studying America''s commitments, holds they touch the nation''s existence; both parties agree; CDU, SPD and FDP must weigh the worth of their country, so that America, Germany and NATO stand together and Moscow dares no war. Erhard assures him and asks that the President be told.'
+    n: '*Botschafter Knappstein, Washington, an Bundesminister Schröder*. [[w.akten-zur-auswartigen-politik]], no. 361, 1552 (cable of Sept. 20). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Erhard, Rusk, Kennedy.'
+    tags: [name:erhard-ludwig, name:rusk-dean, name:kennedy-john-f, polity:de, polity:us]
   - id: cal.1962-09-18.elections-1962
     when: Sept. 18
     date: '1962-09-18'
@@ -4481,30 +5083,63 @@ entries:
   - id: cal.1962-09-18.missile-crisis-3
     when: Sept. 18
     date: '1962-09-18'
+    place: moscow
     thread: missile-crisis
-    also: [berlin-and-vienna, soviet-union, belgium]
-    c: 'Khrushchev to Scheyven, former Belgian Economy Minister: Berlin talks with the United States will go on after the American elections; if Washington keeps its "unrealistic" position, the Soviet Union may go to the United Nations. The *Deutsche Zeitung* prints the interview Oct. 22.{1} Khrushchev receives Scheyven that day, one of the talks with Western statesmen in which he lets it be understood that the Berlin dialogue should be resumed.{2}'
-    n: '[[w.ddf-1962]], II, no. 109, 310 n.1. [[w.ddf-1962]], II, no. 141, 374, 374 n.1. To check: Moscow telegram 3923-3930, Sept. 19, 1962 (cited by [[w.ddf-1962]], II, 374 n.1). Names: Khrushchev, Scheyven. Check: the place.'
+    also: [berlin-and-vienna, soviet-union, belgium, united-nations]
+    c: 'Khrushchev to Scheyven, former Belgian Economy Minister: Berlin talks with the United States will go on after the American elections; if Washington keeps its "unrealistic" position, the Soviet Union may go to the United Nations. The *Deutsche Zeitung* prints the interview Oct. 22.{1} Khrushchev receives Scheyven that day, one of the talks with Western statesmen in which he lets it be understood that the Berlin dialogue should be resumed.{2} A separate treaty with East Germany would be signed and enforced, with nuclear weapons if need be.{3}'
+    n: '[[w.ddf-1962]], II, no. 109, 310 n.1. [[w.ddf-1962]], II, no. 141, 374, 374 n.1. [[w.akten-zur-auswartigen-politik]], no. 373, 1616 n.5. To check: Moscow telegram 3923-3930, Sept. 19, 1962 (cited by [[w.ddf-1962]], II, 374 n.1); Scholl, Drahtbericht Nr. 776, Sept. 20, 1962, VS-Bd. 3513 (AB 700), B 150. Names: Khrushchev, Scheyven.'
     src:
-      c: ae77cb68
+      c: 3fe8b66d
       rows:
         - 'w.ddf-1962 II, no. 109, 310 n.1: 1'
         - 'w.ddf-1962 II, no. 141, 374, 374 n.1: 2'
-    tags: [name:khrushchev-nikita-s, name:scheyven-raymond, ok:fields-place, name:scheyven-louis]
-    aliases: [cal.1962-09-18.berlin-and-vienna-4]
+        - 'w.akten-zur-auswartigen-politik no. 373, 1616 n.5: 3'
+    tags: [name:khrushchev-nikita-s, name:scheyven-raymond, name:scheyven-louis, polity:ussr, polity:be, polity:us, ok:polity-tag]
+    aliases: [cal.1962-09-18.berlin-and-vienna-4, cal.1962-09-18.soviet-union]
+  - id: cal.1962-09-18.west-germany-2
+    when: Sept. 18
+    date: '1962-09-18'
+    place: washington
+    thread: west-germany
+    also: [defense, europe-and-the-alliance]
+    follows:
+      - cal.1962-09-17.west-germany-5
+    c: Knappstein reports that Rusk told Erhard the day before, for Kennedy, that the President is extremely uneasy at Europe's lack of response, is resolved to risk nuclear war and accept a hundred million American dead, and finds the lame effort and German distrust politically unbearable; Rusk said he had never spoken so frankly with a foreign statesman.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 361, 1549 n.3. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Knappstein, Drahtbericht Nr. 2713, Sept. 18, 1962, VS-Bd. 3937 (II 5/II 6), B 150. Names: Knappstein, Rusk, Erhard, Kennedy.'
+    tags: [name:knappstein-heinrich-k, name:rusk-dean, name:erhard-ludwig, name:kennedy-john-f, polity:de, polity:us]
+  - id: cal.1962-09-18.berlin-and-vienna-5
+    when: Sept. 18
+    date: '1962-09-18'
+    place: moscow
+    thread: berlin-and-vienna
+    also: [soviet-union, west-germany]
+    part_of: cal.1962-09-18.missile-crisis-3
+    c: To Scheyven's idea of one free city of both parts of Berlin, Khrushchev says two so unlike bodies cannot be joined, that it would be a prelude to German reunification, never to be accepted; Kennedy, Macmillan and de Gaulle oppose reunification too, only Adenauer wants it.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 373, 1617 n.10. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Khrushchev, Scheyven, Kennedy, Macmillan, de Gaulle, Adenauer.'
+    tags: [name:khrushchev-nikita-s, name:scheyven-raymond, name:kennedy-john-f, name:macmillan-harold, name:de-gaulle-charles, name:adenauer-konrad, polity:ussr, polity:be, polity:us, polity:uk, polity:fr, polity:de, ok:polity-tag]
+  - id: cal.1962-09-18.europe-and-the-alliance-2
+    when: Sept. 18
+    date: '1962-09-18'
+    place: paris
+    thread: europe-and-the-alliance
+    also: [defense]
+    c: De Staercke puts to the NATO Council his thoughts on a NATO medium-range missile force.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 376, 1628. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Walther, Drahtbericht Nr. 910, Sept. 18, 1962. Names: de Staercke.'
+    tags: [name:de-staercke-andre-marie, polity:be]
   - id: cal.1962-09-19.trade
     when: Sept. 19
     date: '1962-09-19'
     place: washington
     thread: trade
-    c: Senate passes the trade bill, [78–8](https://voteview.com/rollcall/RS0870392).{1}
-    n: 'The Senate sat from noon to 5:44 p.m.: [Daily Digest, D3](https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt19/pdf/GPO-CRECB-1962-pt19-1.pdf#page=1), [D555](https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt19/pdf/GPO-CRECB-1962-pt19-1.pdf#page=553). See [[cal.1962-01-25.trade]]. [[w.mcpherson-political-education]], 197–98 (Kerr''s management; a peril-point amendment nearly adopted, Everett Jordan voting for it, then against); [[w.ball-past-has-another-pattern]], 198.'
+    c: Senate passes the trade bill, [78–8](https://voteview.com/rollcall/RS0870392).{1} Knappstein, from Washington, reports Sept. 21 that the House and Senate texts differ and that the conference will make only editorial adjustments.{2}
+    n: 'The Senate sat from noon to 5:44 p.m.: [Daily Digest, D3](https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt19/pdf/GPO-CRECB-1962-pt19-1.pdf#page=1), [D555](https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt19/pdf/GPO-CRECB-1962-pt19-1.pdf#page=553). See [[cal.1962-01-25.trade]]. [[w.mcpherson-political-education]], 197–98 (Kerr''s management; a peril-point amendment nearly adopted, Everett Jordan voting for it, then against); [[w.ball-past-has-another-pattern]], 198; [[w.akten-zur-auswartigen-politik]], no. 358, 1541 n.7.'
     src:
-      c: 65731eca
+      c: e4594501
       rows:
         - 'https://voteview.com/rollcall/RS0870392: 1'
         - 'w.mcpherson-political-education 197–98: 1'
         - 'w.ball-past-has-another-pattern 198: 1'
+        - 'w.akten-zur-auswartigen-politik no. 358, 1541 n.7: 2'
     tags: [bill:trade-1962]
     short: the Senate vote
     time_range:
@@ -4760,8 +5395,9 @@ entries:
     perhaps:
       - cal.1962-09.europe-and-the-alliance-france
     c: Gavin, at his last audience, puts to de Gaulle Kennedy's question whether he would meet him in Washington in the second half of November, to go over the Community and NATO, Southeast Asia, aid and Latin America. De Gaulle would gladly meet and owes the return visit, but doubts the date, fears an inconclusive meeting, and would prefer somewhere other than Washington.
-    n: '[[w.ddf-1962]], II, no. 84, 226–27. 12:45 to 1:15 p.m. Rusk would work out the details. De Gaulle lists Berlin, disarmament, arms, Africa and Latin America, the Congo, the U.N. and NATO as open questions. Kennedy thinks a short working visit to Washington easy to arrange. Made public: [[w.ddf-1962]] (1999). Names: Gavin, de Gaulle, Kennedy, Rusk.'
-    tags: [name:gavin-james-m, name:de-gaulle-charles, name:kennedy-john-f, name:rusk-dean]
+    n: '[[w.ddf-1962]], II, no. 84, 226–27. 12:45 to 1:15 p.m. Rusk would work out the details. De Gaulle lists Berlin, disarmament, arms, Africa and Latin America, the Congo, the U.N. and NATO as open questions. Kennedy thinks a short working visit to Washington easy to arrange. [[w.akten-zur-auswartigen-politik]], no. 370, 1598 n.43. Made public: [[w.ddf-1962]] (1999). Names: Gavin, de Gaulle, Kennedy, Rusk. Check: AAPD''s editors date Gavin''s farewell call Sept. 20.'
+    tags: [name:gavin-james-m, name:de-gaulle-charles, name:kennedy-john-f, name:rusk-dean, polity:us, polity:fr]
+    aliases: [cal.1962-09-20.france-2]
     time_zone: Europe/Paris
   - id: cal.1962-09-19.europe-and-the-alliance
     when: Sept. 19
@@ -4794,6 +5430,15 @@ entries:
     c: Hartlieb is posted to the embassy at Ottawa as the ambassador's deputy.
     n: '[[w.akten-zur-auswartigen-politik]], no. 79, 408 n.6. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Hartlieb.'
     tags: [name:wilhelm-hartlieb]
+  - id: cal.1962-09-19.west-germany-2
+    when: Sept. 19
+    date: '1962-09-19'
+    place: bonn
+    thread: west-germany
+    also: [soviet-union]
+    c: The Foreign Office announces that the Soviet government has granted agrément to Groepper as ambassador.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 353, 1526 n.6. To check: announcement of Sept. 19, 1962, Bulletin 1962, 1474. Names: Groepper.'
+    tags: [name:groepper-horst, polity:de]
   - id: cal.1962-09-20.school-aid
     when: Sept. 20
     date: '1962-09-20'
@@ -5111,6 +5756,32 @@ entries:
         - 'w.ddf-1962 II, no. 124, 340, 340 n.2: 2'
     tags: [name:nehru-jawaharlal, name:pompidou-georges-j-r, name:jean-paul-garnier]
     aliases: [cal.1962-09-20.south-asia-2]
+  - id: cal.1962-09-20.west-germany
+    when: Sept. 20
+    date: '1962-09-20'
+    place: washington
+    thread: west-germany
+    follows:
+      - cal.1962-09-08.west-germany-2
+    c: Knappstein cables that Bundy plans no official talks with governments in Paris, London, Bonn and Copenhagen, so as not to seem to trench on the Secretary of State's role.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 362, 1553 n.2. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Knappstein, Drahtbericht Nr. 2750, B 1 (Ministerbüro), Bd. 226. Names: Knappstein, Bundy.'
+    tags: [name:knappstein-heinrich-k, name:bundy-mcgeorge, polity:de, polity:us]
+  - id: cal.1962-09-20.europe-and-the-alliance
+    when: Sept. 20
+    date: '1962-09-20'
+    thread: europe-and-the-alliance
+    also: [west-germany, defense]
+    c: The *Frankfurter Allgemeine Zeitung* calls Bundy's *Foreign Affairs* article a basic political document of the first importance, aimed at de Gaulle, Adenauer, Strauss and Nehru alike, showing the Administration weary of allies' criticism and leaving no doubt it will not give up the decision on nuclear weapons.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 362, 1554–55 n.5. To check: "Amerika beharrt auf seiner politischen Handlungsfreiheit," Frankfurter Allgemeine Zeitung, Sept. 20, 1962, 4; McGeorge Bundy, "Friends and Allies," 41 Foreign Affairs 14 (1962). Names: Bundy, de Gaulle, Adenauer, Strauß, Nehru.'
+    tags: [name:bundy-mcgeorge, name:de-gaulle-charles, name:adenauer-konrad, name:strauss-franz-josef, name:nehru-jawaharlal, polity:us, polity:fr, polity:de, polity:in]
+  - id: cal.1962-09-20.west-germany-2
+    when: Sept. 20
+    date: '1962-09-20'
+    place: bonn
+    thread: west-germany
+    also: [britain]
+    c: 'The Foreign Office tells the cabinet the offset of June 6 is slow and the first DM 600 million installment unlikely: British firms often uncompetitive, freight, customs, turnover-equalization tax and fees; it proposes taking British bids up to 5 percent above the best German one, exemption from duties and taxes, and full advances.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 369, 1586 n.2. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Auswärtiges Amt, Kabinettvorlage, Sept. 20, 1962, B 2 (Büro Staatssekretär), Bd. 77. Check: the place.'
   - id: cal.1962-09-21.middle-east-johnson-plan
     when: Sept. 21
     date: '1962-09-21'
@@ -5347,6 +6018,23 @@ entries:
       - cal.1962-04-25.togo
     c: The West German cabinet approves the proposed payments to former German servants in Togo and Cameroon.
     n: '[[w.akten-zur-auswartigen-politik]], no. 113, 553 n.14. Made public: [[w.akten-zur-auswartigen-politik]] (2010). The order: after [[cal.1962-04-25.togo]], the record''s sequence.'
+  - id: cal.1962-09-21.berlin-and-vienna
+    when: Sept. 21
+    date: '1962-09-21'
+    place: cadenabbia
+    thread: berlin-and-vienna
+    also: [west-germany]
+    c: At Cadenabbia Adenauer and Brandt again favor a Berlin plebiscite, Adenauer on condition that the results of the talks between Leopold and Behrendt be awaited before concrete steps.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 373, 1615 n.4. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Adenauer, Brandt, Leopold, Behrendt.'
+    tags: [name:adenauer-konrad, name:brandt-willy, name:leopold-kurt, name:behrendt-heinz, polity:de]
+  - id: cal.1962-09-21.west-germany
+    when: Sept. 21
+    date: '1962-09-21'
+    place: bonn
+    thread: west-germany
+    c: Müller sends Knappstein's record of the Erhard–Rusk talk to Schröder, proposing it go to the Chancellery; Schröder writes no, the earlier telegram already holds all that is essential.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 361, 1549 n.1. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Schröder. Check: the place.'
+    tags: [name:schroder-gerhard, polity:de]
   - id: cal.1962-09-22.civil-rights-the-executive
     when: Sept. 22
     date: '1962-09-22'
@@ -6104,6 +6792,49 @@ entries:
       rows:
         - 'w.teiwes-tragedy-of-lin-biao 197–198: all'
     tags: [polity:prc, name:mao-zedong, name:peng-dehuai, name:lin-biao, vis:only:prc]
+  - id: cal.1962-09-24.west-germany
+    when: Sept. 24
+    date: '1962-09-24'
+    place: bonn
+    thread: west-germany
+    also: [europe-and-the-alliance, berlin-and-vienna]
+    c: 'Bundy to Lahr: the article in *Foreign Affairs* voices no concern about Bonn, only sums up American views; fifteen years of trust will not suffer from stray remarks or press; unclear points must be cleared, serious trouble in Berlin being feared this winter; Chancellor and President need close contact; a change of Administration brings difficulties, the more so between states so dependent.'
+    n: '*Gespräch des Staatssekretärs Lahr mit dem Sicherheitsberater des amerikanischen Präsidenten, Bundy*. [[w.akten-zur-auswartigen-politik]], no. 362, 1553–54 (Weber''s record). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Bundy, Lahr, Adenauer, Kennedy.'
+    tags: [name:bundy-mcgeorge, name:lahr-rolf, name:adenauer-konrad, name:kennedy-john-f, polity:us, polity:de]
+  - id: cal.1962-09-24.foreign-aid
+    when: Sept. 24
+    date: '1962-09-24'
+    place: bonn
+    thread: foreign-aid
+    also: [west-germany, taiwan, trade]
+    part_of: cal.1962-09-24.west-germany
+    c: 'Bundy: more effort is needed in defense and the economy, though Germany''s federal structure, laid on it by the occupying powers, is understood; America gives long, cheap development loans, Europe on harder terms, a tactical edge question; the article''s passages read as aimed at Germany were meant for Formosa, America thinking the Nationalists'' wish for military engagement wrong.'
+    n: '*Gespräch des Staatssekretärs Lahr mit dem Sicherheitsberater des amerikanischen Präsidenten, Bundy*. [[w.akten-zur-auswartigen-politik]], no. 362, 1554–55 (Weber''s record). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Bundy, Lahr.'
+    tags: [name:bundy-mcgeorge, name:lahr-rolf, polity:us, polity:de]
+  - id: cal.1962-09-24.berlin-and-vienna
+    when: Sept. 24
+    date: '1962-09-24'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [west-germany]
+    follows:
+      - cal.1962-09-24.foreign-aid
+    part_of: cal.1962-09-24.west-germany
+    c: 'Bundy to Lahr: Americans and Germans know the Soviets and America understands Bonn''s reasons; the only difference, perhaps, is that the Kennedy government seeks an accommodation, so far without success; Schröder and Rusk keep close contact.'
+    n: '*Gespräch des Staatssekretärs Lahr mit dem Sicherheitsberater des amerikanischen Präsidenten, Bundy*. [[w.akten-zur-auswartigen-politik]], no. 362, 1555 (Weber''s record). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Bundy, Lahr, Kennedy, Schröder, Rusk.'
+    tags: [name:bundy-mcgeorge, name:lahr-rolf, name:kennedy-john-f, name:schroder-gerhard, name:rusk-dean, polity:us, polity:de]
+  - id: cal.1962-09-24.france
+    when: Sept. 24
+    date: '1962-09-24'
+    place: bonn
+    thread: france
+    also: [west-germany, europe-and-the-alliance]
+    follows:
+      - cal.1962-09-24.berlin-and-vienna
+    part_of: cal.1962-09-24.west-germany
+    c: 'Bundy to Lahr: Washington is pleased with de Gaulle''s visit, which Rusk called good and successful, and does not fear that Bonn would replace its ties with America by French ones; Bonn is well placed to move France, whose NATO forces are well below what it could give and whom de Gaulle wants based only in France, to share in the common effort.'
+    n: '*Gespräch des Staatssekretärs Lahr mit dem Sicherheitsberater des amerikanischen Präsidenten, Bundy*. [[w.akten-zur-auswartigen-politik]], no. 362, 1555 (Weber''s record). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Bundy, Lahr, de Gaulle, Rusk.'
+    tags: [name:bundy-mcgeorge, name:lahr-rolf, name:de-gaulle-charles, name:rusk-dean, polity:us, polity:de, polity:fr]
   - id: cal.1962-09-25.mississippi-ole-miss
     when: Sept. 25
     date: '1962-09-25'
@@ -6489,11 +7220,31 @@ entries:
   - id: cal.1962-09-25.berlin-and-vienna
     when: Sept. 25
     date: '1962-09-25'
+    place: new-york
     thread: berlin-and-vienna
     also: [testing, laos]
-    c: Rusk and Gromyko meet, on Laos and a nuclear test ban only.
-    n: '[[w.ddf-1962]], II, no. 141, 376. Made public: [[w.ddf-1962]] (1999). Names: Rusk, Gromyko.'
-    tags: [name:rusk-dean, name:gromyko-andrei]
+    c: 'Rusk and Gromyko meet in New York, on Laos and disarmament, a nuclear test ban, only: not a word on Berlin and Germany, as Rusk''s aide Ramsey reports it.'
+    n: '[[w.ddf-1962]], II, no. 141, 376. [[w.akten-zur-auswartigen-politik]], no. 373, 1619 n.14 (Braun''s cable from New York). Made public: [[w.ddf-1962]] (1999). To check: Braun, Drahtbericht Nr. 521, VS-Bd. 3513 (AB 700), B 150. Names: Rusk, Gromyko, Ramsey.'
+    tags: [name:rusk-dean, name:gromyko-andrei, name:james-a-ramsey, polity:us, polity:ussr]
+    aliases: [cal.1962-09-25.soviet-union]
+  - id: cal.1962-09-25.berlin-and-vienna-3
+    when: Sept. 25
+    date: '1962-09-25'
+    place: west-berlin
+    thread: berlin-and-vienna
+    also: [west-germany, east-germany]
+    c: Bundy sees Brandt in West Berlin on East German credit requests, human rights and the wall, access, and a West Berlin plebiscite.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 370, 1607 n.63 (as Schütz told Reinkemeyer that day; the editors point also to FRUS, XV, 329–34). Made public: FRUS 1961–63, XV (1994). To check: Reinkemeyer, note, Sept. 27, 1962, VS-Bd. 3500 (AB 700), B 150; FRUS 1961–63, XV, 329–34. Names: Bundy, Brandt.'
+    tags: [name:bundy-mcgeorge, name:brandt-willy, polity:us, polity:de]
+  - id: cal.1962-09-25.berlin-and-vienna-2
+    when: Sept. 25
+    date: '1962-09-25'
+    place: new-york
+    thread: berlin-and-vienna
+    also: [west-germany, united-nations]
+    c: 'In New York Rusk tells members of the Kuratorium Unteilbares Deutschland that a serious political crisis over Berlin is likely before Christmas: the Soviets may bar military access, sign a separate treaty, or delay it and press salami-fashion; he asks for ideas for a political initiative.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 373, 1615 n.2 (Braun''s report). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Braun, Drahtbericht Nr. 522, Sept. 25, 1962, VS-Bd. 3500 (AB 700), B 150. Names: Rusk, Braun.'
+    tags: [name:rusk-dean, name:sigismund-von-braun, polity:us, polity:de]
   - id: cal.1962-09-26.mississippi-ole-miss
     when: Sept. 26
     date: '1962-09-26'
@@ -6693,6 +7444,15 @@ entries:
     c: Ikeda is to tour Southeast Asia, to the Philippines, Indonesia, Australia and New Zealand, as tension rises again between Djakarta, Manila and Kuala Lumpur.
     n: '[[w.ddf-1962]], II, no. 91, 252 n.1. The French embassy in Tokyo reported it on Sept. 26. Names: Ikeda. Check: that the tour took place as planned.'
     tags: [name:ikeda-hayato, ok:fields-place]
+  - id: cal.1962-09-26.foreign-aid
+    when: Sept. 26
+    date: '1962-09-26'
+    place: bonn
+    thread: foreign-aid
+    also: [west-germany]
+    c: Lahr, sending on his Bundy talk, marks the passage where Bundy calls the difference over loan terms a side question of tactics, adds a question mark and asks Department 8 for a paper on it.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 362, 1553 n.1, 1554 n.4. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Lahr. Check: the place.'
+    tags: [name:lahr-rolf, polity:de]
   - id: cal.1962-09-27.program
     when: Sept. 27
     date: '1962-09-27'
@@ -6966,6 +7726,35 @@ entries:
     c: Home speaks at the UN General Assembly's debate, raising Berlin.
     n: '[[w.ddf-1962]], II, no. 141, 374 n.3. To check: New York telegram 2426, Sept. 28, 1962 (cited by [[w.ddf-1962]], II, 374 n.3). Names: Home.'
     tags: [name:douglas-home-alec]
+  - id: cal.1962-09-27.west-germany
+    when: Sept. 27
+    date: '1962-09-27'
+    place: bonn
+    thread: west-germany
+    also: [britain]
+    follows:
+      - cal.1962-09-20.west-germany-2
+    c: The cabinet committee on economic affairs takes up the British offset and can agree none of the exceptions asked, the Justice and Economics ministries above all objecting, Keller reports Oct. 1.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 369, 1586 n.3. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Keller, Oct. 1, 1962, B 60 (Referat 410), Bd. 244. Names: Keller. Check: the place.'
+    tags: [name:rupprecht-von-keller, polity:de]
+  - id: cal.1962-09-27.europe-and-the-alliance
+    when: Sept. 27
+    date: '1962-09-27'
+    place: copenhagen
+    thread: europe-and-the-alliance
+    also: [defense]
+    c: Bundy speaks at the Atlantic Treaty Association in Copenhagen, saying America is not against a European deterrent but can do nothing toward it now, France and Britain not taking part.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 370, 1600 and n.47 (the content as Dowling gives it on Oct. 2). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Bundy''s address to the Atlantic Treaty Association, Department of State Bulletin 47 (1962), 601–05. Names: Bundy.'
+    tags: [name:bundy-mcgeorge, polity:us]
+  - id: cal.1962-09-27.europe-and-the-alliance-2
+    when: Sept. 27
+    date: '1962-09-27'
+    place: paris
+    thread: europe-and-the-alliance
+    also: [defense]
+    c: Colonna tells the NATO Council that Norstad will put the military views and requirements on Oct. 17, and proposes next to get American and British word on their national strategic nuclear forces through the Nuclear Committee, after which the Council must decide on Norstad's demands.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 376, 1628 n.7 (Walther''s cable of Sept. 29). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Walther, Drahtbericht Nr. 954, Sept. 29, 1962, VS-Bd. 1989 (201), B 150. Names: Colonna, Norstad.'
+    tags: [name:guido-colonna-di-paliano, name:norstad-lauris, polity:it, polity:us, ok:polity-tag]
   - id: cal.1962-09-28.middle-east-johnson-trip
     when: Sept. 28
     date: '1962-09-28'
@@ -7510,6 +8299,24 @@ entries:
     also: [latin-america, united-nations]
     c: The draft International Coffee Agreement, discussed at the conference, is adopted; the Federal Republic signs it on Nov. 19.
     n: '[[w.akten-zur-auswartigen-politik]], no. 296, 1318 n.5. Check: the place of adoption.'
+  - id: cal.1962-09-28.europe-and-the-alliance
+    when: Sept. 28
+    date: '1962-09-28'
+    place: bonn
+    thread: europe-and-the-alliance
+    also: [west-germany, defense]
+    c: Müller-Roschach notes of Bundy's article, approved by Kennedy, that its reproach about shared effort aims less at Germany than at others, France among them; nuclear sharing can be talked of seriously only with an equal partner, Europe with Britain; Washington is irritated by allies' doubts, and Europe's share in atomic weapons is not ruled out.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 362, 1553 n.3. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Müller-Roschach, Aufzeichnung, Sept. 28, 1962, B 32 (Referat II A 6), Bd. 183. Names: Müller-Roschach, Bundy, Kennedy. Check: the place.'
+    tags: [name:herbert-muller-roschach, name:bundy-mcgeorge, name:kennedy-john-f, polity:de, polity:us]
+  - id: cal.1962-09-28.european-community
+    when: Sept. 28
+    date: '1962-09-28'
+    place: london
+    thread: european-community
+    also: [britain]
+    c: Lord Home's interview, published during the UN General Assembly, speaks for a united Europe and calls the Common Market plainly a political question, not merely economic.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 370, 1594 n.33. To check: "Gespräch mit Lord Home," Die Weltwoche, Sept. 28, 1962, 5. Names: Home. Check: the place.'
+    tags: [name:douglas-home-alec, polity:uk]
   - id: cal.1962-09-29.mississippi-ole-miss
     when: Sept. 29
     date: '1962-09-29'
@@ -7882,6 +8689,15 @@ entries:
     c: 'Jeanneney to Joxe: Ben Bella''s programme shows little originality, a toned-down copy of Tripoli''s, but he speaks with far more authority than Abbas and plainly dominates the Assembly; he may think the problem of the French of Algeria already past, or, as Tripoli says, their staying undesirable.'
     n: '[[w.ddf-1962]], II, no. 93, 262–64. Telegrams 1040–1043 of the same day give the new government''s composition (262 n.2). Made public: [[w.ddf-1962]] (1999). To check: the Algiers telegrams 1040–1043 of Sept. 29 (cited by [[w.ddf-1962]], II, 262 n.2). Names: Jeanneney, Joxe, Ben Bella, Abbas.'
     tags: [name:jean-marcel-jeanneney, name:louis-joxe, name:ben-bella-ahmed, name:abbas-ferhat, polity:dz]
+  - id: cal.1962-09-29.berlin-and-vienna
+    when: Sept. 29
+    date: '1962-09-29'
+    place: new-york
+    thread: berlin-and-vienna
+    also: [west-germany, united-nations]
+    c: Brandt puts to Rusk in New York wider inner-German trade for human relief, and a Berlin plebiscite; Rusk calls the plebiscite an interesting idea, a great strength before the United Nations, not able to touch original rights, and if the Soviets go on calling Berlin a NATO base, the Basic Law reservation may need review.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 373, 1615 n.3 (Federer''s report of Oct. 2). Made public: FRUS 1961–63, XV (1994). To check: Federer, FS Nr. 152 from New York, Oct. 2, 1962, B 32 (Referat II A 6), Bd. 163; FRUS 1961–63, XV, 339–43. Names: Brandt, Rusk, Federer.'
+    tags: [name:brandt-willy, name:rusk-dean, name:georg-federer, polity:de, polity:us]
   - id: cal.1962-09-30.mississippi-ole-miss
     when: Sept. 30
     date: '1962-09-30'

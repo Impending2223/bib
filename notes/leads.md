@@ -5018,3 +5018,10 @@ Undated in the book, for another source:
 - `cal.1962-08.berlin-and-vienna` (armored carriers, August) may tell the same as `cal.1962-08-23.berlin-and-vienna-8` (marked "perhaps").
 - `cal.1963-04-28.italy`: the AAPD (no. 346, 1497 n.20) gives Apr. 30; the days to be checked against the returns.
 - The records the entries cite (B 12, B 150, VS-Bd. and the printed collections) are in the witness registry, none read.
+
+## AAPD 1962, docs. 347-376 in part (aapd-1962-r14, merged Dec. 24, 2026; notes/book-checks/aapd-1962-r14-sonnet.md)
+
+- AAPD (no. 358, 1541 n.7) dates the House's approval of the trade bill Sept. 13, a slip: the House passed it June 28, the Senate Sept. 19 (cal.1962-06-28.trade).
+- Footnotes of this run tell units of other documents of the volume, which those documents' readers may tell again.
+- DDF 1962, II, no. 67 and AAPD no. 347 record the talk of Sept. 6 and differ on the eleven Yellow River works: dams or power plants (cal.1962-09-06.france-7).
+- Gavin's farewell call on de Gaulle: Sept. 19 (DDF) or 20 (AAPD's editors) (cal.1962-09-19.france-3).
