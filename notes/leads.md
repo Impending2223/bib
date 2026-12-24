@@ -4943,3 +4943,10 @@ Undated in the book, for another source:
 - cal.1962-10-14.africa-algeria-morocco: the editors give Saturday the 14th and Sunday the 15th; Oct. 14, 1962, was a Sunday (II, 305 n.2). The WOR-TV and ABC logs.
 - cal.1962-10-18.africa-algeria-morocco: the DDF dates de Gaulle's note Oct. 20, the Lettres, notes et carnets Oct. 18 (II, 307).
 - cal.1962-10-16.africa: the "(Check)" on Guantánamo in its line is answered by II, 305 n.3; an edit.
+## De Gaulle, Discours et messages, vol. 3, 1961 to July 1962 (discours-3-1961, Sonnet reader, merged Dec. 23, 2026; notes/book-checks/discours-3-1961-sonnet.md)
+- Records not yet read: the witnesses the editors' notes name, registered in the witness file (among them Debré's answer to Reynaud of Jan. 20, 1961, the Yaoundé treaty and the Entente accords of Apr. 24, 1961).
+- To settle: the day Salan left for Spain, Oct. 11 (p. 328) or Oct. 31, 1960 (p. 282) (cal.1960-10-31.africa-algeria-morocco).
+- To settle: the year of Reynaud's letter of Jan. 11, 1960 or 1961 (cal.1960-01-11.france, cal.1961-01-20.france); the letter and the answer.
+- To settle: the day Article 16 ended, Sept. 30 or Oct. 1, 1961 (cal.1961-09-30.france).
+- To settle: abstentions on the Pompidou program, 149 (headnote) or 119 (chronology) (cal.1962-04-27.france-3).
+- To settle: the day of the Senate's rejection of the 1962 finance bill (cal.1961-12-15.france-2).

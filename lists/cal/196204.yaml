@@ -995,6 +995,59 @@ entries:
         - 'w.akten-zur-auswartigen-politik no. 271, 1194–95 and n.5: 1, 2, 3'
         - 'w.ddf-1962 II, no. 4, 10 and 10 n.2: 4'
     tags: [name:de-gaulle-charles, name:fanfani-amintore, name:couve-de-murville-maurice, name:palewski-gaston, name:etienne-burin-des-roziers, name:lucet-charles-e, name:jean-marie-soutou, name:pierre-maillard, name:bernard-durand, name:segni-antonio, name:attilio-cattani, name:brosio-manlio-g, name:giovanni-fornari, name:carlo-marchiori, name:sensi-federico, name:marchioni, name:hombert-bianchi]
+    conflict:
+      - field: c
+        ours: 'Courmayeur, near Turin: de Gaulle with Fanfani. After a talk alone, the plenary opens at 12:30: with de Gaulle, Couve de Murville, Palewski, Burin des Roziers, Lucet, Soutou, Maillard and Durand; with Fanfani, Segni, Cattani, Brosio, Fornari, Marchiori, Sensi, Marchioni and Bianchi. De Gaulle: the two countries were never so close; Europe''s future is the question, then Germany, arms and the poorer countries. Suspended at 1:45, resumed at 4. The communiqué welcomes Common Market progress and reaffirms the Bonn decision of July 18, 1961, to organize a union of European states. Segni is there too.'
+        theirs: 'Courmayeur, near Turin: de Gaulle with Fanfani. They talk of Europe''s political organization.'
+        base: 'Courmayeur, near Turin: de Gaulle with Fanfani.'
+        from: git merge lists/cal/196204.yaml
+      - field: cuts
+        ours:
+          -
+            - 47
+            - '1'
+          -
+            - 444
+            - '2'
+          -
+            - 581
+            - '3'
+          -
+            - 601
+            - '4'
+        theirs:
+          -
+            - 47
+            - '1'
+          -
+            - 93
+            - '2'
+        base: null
+        from: git merge lists/cal/196204.yaml
+      - field: n
+        ours: '[[w.gaulle-lettres-notes-et-carnets-1986]], 415; [[w.ddf-1962]], I, no. 118, 381–383, 390. [[w.ddf-1962]], I, no. 126, 418 n.1. [[w.akten-zur-auswartigen-politik]], no. 148, 706 and n.10 (the meeting). [[w.ddf-1962]], I, no. 132, 434 n.5. [[w.akten-zur-auswartigen-politik]], no. 153, 729–730 (Fanfani''s account of the Turin talk). [[w.akten-zur-auswartigen-politik]], no. 271, 1194–95 and n.5. [[w.ddf-1962]], II, no. 4, 10 and 10 n.2. Check: the place; [[w.ddf-1962]], I, no. 118, 381, gives Turin, and no. 126, 418 n.1, near Turin. Names: de Gaulle, Fanfani, Couve de Murville, Palewski, Burin des Roziers, Lucet, Soutou, Maillard, Durand, Segni, Cattani, Brosio, Fornari, Marchiori, Sensi, Marchioni, Bianchi.'
+        theirs: '[[w.gaulle-lettres-notes-et-carnets-1986]], 415; [[w.gaulle-discours-et-messages-3]], chronology, 1962. Names: de Gaulle, Fanfani.'
+        base: '[[w.gaulle-lettres-notes-et-carnets-1986]], 415. Names: de Gaulle, Fanfani.'
+        from: git merge lists/cal/196204.yaml
+      - field: src
+        ours:
+          c: 9ebb996f
+          rows:
+            - 'w.gaulle-lettres-notes-et-carnets-1986 415: 1'
+            - 'w.ddf-1962 I, no. 118, 381–383, 390: 2'
+            - 'w.ddf-1962 I, no. 126, 418 n.1: 3'
+            - 'w.akten-zur-auswartigen-politik no. 148, 706 and n.10: ?'
+            - 'w.ddf-1962 I, no. 132, 434 n.5: 1, 2, 3'
+            - 'w.akten-zur-auswartigen-politik no. 153, 729–730: ?'
+            - 'w.akten-zur-auswartigen-politik no. 271, 1194–95 and n.5: 1, 2, 3'
+            - 'w.ddf-1962 II, no. 4, 10 and 10 n.2: 4'
+        theirs:
+          c: 4c0d0091
+          rows:
+            - 'w.gaulle-lettres-notes-et-carnets-1986 415: 1'
+            - 'w.gaulle-discours-et-messages-3 chronology, 1962: 2'
+        base: null
+        from: git merge lists/cal/196204.yaml
   - id: cal.1962-04-04.west-germany
     when: Apr. 4
     date: '1962-04-04'
@@ -1700,8 +1753,13 @@ entries:
     place: paris
     thread: africa-algeria-morocco
     also: [france]
-    c: 'Élysée: de Gaulle on radio and television on the referendum.'
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 415. Names: de Gaulle.'
+    c: 'Élysée: de Gaulle on radio and television on the referendum.{1} Algeria''s question, posed for 132 years, will be settled by the nation; he counts three changes made by referendum, the institutions, cooperation with twelve African republics and Madagascar, and self-determination, and says the referendum is passing into French customs, so that on any vital subject each citizen may be called to judge.{2}'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 415; [[w.gaulle-discours-et-messages-3]], 425–26. Names: de Gaulle.'
+    src:
+      c: 74bbe189
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-1986 415: 1'
+        - 'w.gaulle-discours-et-messages-3 425–26: 2'
     tags: [name:de-gaulle-charles]
   - id: cal.1962-04-06.european-community
     when: Apr. 6
@@ -2208,7 +2266,7 @@ entries:
     date: '1962-04-08'
     thread: africa-algeria-morocco
     also: [france]
-    c: 'Referendum on Algeria''s independence: yes 90.6 percent.{1} The French approve the Évian accords, by more than 90 percent of votes cast.{2}'
+    c: 'Referendum on Algeria''s independence: yes 90.6 percent.{1} The French approve the Évian accords, by more than 90 percent of votes cast.{2} Metropolitan France 17,508,607 yes to 1,795,061 no; the overseas departments and territories 357,816 to 14,013.{3}'
     n: '[[w.gaulle-discours-et-messages-5]], Feb. 21, 1966, on the election, n.6. [[w.gaulle-lettres-notes-et-carnets-1986]], 416; [[w.gaulle-discours-et-messages-vol]], 165 n.3; [[w.gaulle-discours-et-messages-5]], 1969 n.29; [[w.ddf-1962]], I, no. 91, 301 n.1. [[w.akten-zur-auswartigen-politik]], no. 148, 710 n.29 (the vote). [[w.akten-zur-auswartigen-politik]], no. 163, 772 n.21. [[w.akten-zur-auswartigen-politik]], no. 220, 990 n.13. [[w.akten-zur-auswartigen-politik]], no. 221, 991 n.3. Check: the count. Check: Blankenhorn gives 90.7 percent yes on a turnout of 75.6 percent ([[w.akten-zur-auswartigen-politik]], no. 148, 710 n.29).'
     src:
       c: d4d8b5c6
@@ -2223,6 +2281,42 @@ entries:
         - 'w.akten-zur-auswartigen-politik no. 220, 990 n.13: 2'
         - 'w.akten-zur-auswartigen-politik no. 221, 991 n.3: 2'
     tags: [polity:fr]
+    conflict:
+      - field: n
+        ours: '[[w.gaulle-discours-et-messages-5]], Feb. 21, 1966, on the election, n.6. [[w.gaulle-lettres-notes-et-carnets-1986]], 416; [[w.gaulle-discours-et-messages-vol]], 165 n.3; [[w.gaulle-discours-et-messages-5]], 1969 n.29; [[w.ddf-1962]], I, no. 91, 301 n.1. [[w.akten-zur-auswartigen-politik]], no. 148, 710 n.29 (the vote). [[w.akten-zur-auswartigen-politik]], no. 163, 772 n.21. [[w.akten-zur-auswartigen-politik]], no. 220, 990 n.13. [[w.akten-zur-auswartigen-politik]], no. 221, 991 n.3. Check: the count. Check: Blankenhorn gives 90.7 percent yes on a turnout of 75.6 percent ([[w.akten-zur-auswartigen-politik]], no. 148, 710 n.29).'
+        theirs: '[[w.gaulle-discours-et-messages-5]], Feb. 21, 1966, on the election, n.6. [[w.gaulle-lettres-notes-et-carnets-1986]], 416; [[w.gaulle-discours-et-messages-vol]], 165 n.3; [[w.gaulle-discours-et-messages-5]], 1969 n.29; [[w.gaulle-discours-et-messages-3]], chronology, 1962; [[w.gaulle-discours-et-messages-3]], 429. Check: the count.'
+        base: '[[w.gaulle-discours-et-messages-5]], Feb. 21, 1966, on the election, n.6. [[w.gaulle-lettres-notes-et-carnets-1986]], 416; [[w.gaulle-discours-et-messages-vol]], 165 n.3; [[w.gaulle-discours-et-messages-5]], 1969 n.29. Check: the count.'
+        from: git merge lists/cal/196204.yaml
+      - field: src
+        ours:
+          c: d4d8b5c6
+          rows:
+            - 'w.gaulle-discours-et-messages-5 Feb. 21, 1966, on the election, n.6: 1'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 416: 2'
+            - 'w.gaulle-discours-et-messages-vol 165 n.3: 1, 2'
+            - 'w.gaulle-discours-et-messages-5 1969 n.29: 1, 2'
+            - 'w.ddf-1962 I, no. 91, 301 n.1: 1, 2'
+            - 'w.akten-zur-auswartigen-politik no. 148, 710 n.29: ?'
+            - 'w.akten-zur-auswartigen-politik no. 163, 772 n.21: 1, 2'
+            - 'w.akten-zur-auswartigen-politik no. 220, 990 n.13: 2'
+            - 'w.akten-zur-auswartigen-politik no. 221, 991 n.3: 2'
+        theirs:
+          c: 50e4e6ca
+          rows:
+            - 'w.gaulle-discours-et-messages-5 Feb. 21, 1966, on the election, n.6: 1'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 416: 2'
+            - 'w.gaulle-discours-et-messages-vol 165 n.3: 1, 2'
+            - 'w.gaulle-discours-et-messages-5 1969 n.29: 1, 2'
+            - 'w.gaulle-discours-et-messages-3 chronology, 1962: 1, 2'
+            - 'w.gaulle-discours-et-messages-3 429: 3'
+        base:
+          c: d4d8b5c6
+          rows:
+            - 'w.gaulle-discours-et-messages-5 Feb. 21, 1966, on the election, n.6: 1'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 416: 2'
+            - 'w.gaulle-discours-et-messages-vol 165 n.3: 1, 2'
+            - 'w.gaulle-discours-et-messages-5 1969 n.29: 1, 2'
+        from: git merge lists/cal/196204.yaml
   - id: cal.1962-04-08.west-germany
     when: Apr. 8
     date: '1962-04-08'
@@ -2954,9 +3048,14 @@ entries:
     date: '1962-04-11'
     thread: africa
     also: [france]
-    c: Yaméogo, President of Upper Volta, on an official visit to France, Apr. 11–14.
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 416. Names: Yaméogo.'
-    tags: [name:maurice-yameogo]
+    c: 'Yaméogo, President of Upper Volta, on an official visit to France, Apr. 11–14.{1} At the Élysée de Gaulle toasts him: Upper Volta has kept its personality through the ambitions of others and fought at France''s side in every war for freedom; the cooperation accords of Apr. 24, 1961 set the two on one road.{2}'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 416; [[w.gaulle-discours-et-messages-3]], 427–28. Names: Yaméogo, de Gaulle.'
+    src:
+      c: c6f4eda5
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-1986 416: 1'
+        - 'w.gaulle-discours-et-messages-3 427–28: 2'
+    tags: [name:maurice-yameogo, name:de-gaulle-charles]
   - id: cal.1962-04-11.defense
     when: Apr. 11–14
     date: '1962-04-11'
@@ -4201,7 +4300,7 @@ entries:
     follows:
       - cal.1962-04-14.france
     c: Georges Pompidou named Premier, succeeding Debré.
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 416; [[w.gaulle-discours-et-messages-5]], 1968 n.57, n.58. The order: after [[cal.1962-04-14.france]], [[w.gaulle-lettres-notes-et-carnets-1986]], 416 (the resignation accepted, then Pompidou named). Names: Pompidou, Debré.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 416; [[w.gaulle-discours-et-messages-5]], 1968 n.57, n.58; [[w.gaulle-discours-et-messages-3]], chronology, 1962. The order: after [[cal.1962-04-14.france]], [[w.gaulle-lettres-notes-et-carnets-1986]], 416 (the resignation accepted, then Pompidou named). Names: Pompidou, Debré.'
     tags: [name:de-gaulle-charles, name:pompidou-georges-j-r, name:debre-michel]
   - id: cal.1962-04-14.berlin-and-vienna-2
     when: Apr. 14
@@ -4438,6 +4537,13 @@ entries:
     also: [vietnam-diplomacy]
     c: New Caledonia's Territorial Assembly elections give the majority to the Union calédonienne, which demands the Vietnamese leave for good.
     n: '[[w.ddf-1962]], I, no. 165, 541 n.1. Check: doc. 165 dates these elections April 1961 in its text (541), Apr. 15, 1962 in its note.'
+  - id: cal.1962-04-15.france-2
+    when: Apr. 15
+    date: '1962-04-15'
+    thread: france
+    c: Georges Pompidou's government is formed, with the MRP leaders Pierre Pflimlin and Maurice Schumann in it.
+    n: '[[w.gaulle-discours-et-messages-3]], 429; [[w.gaulle-discours-et-messages-3]], chronology, 1962. Names: Pompidou, Pflimlin, Schumann.'
+    tags: [name:pompidou-georges-j-r, name:pflimlin-pierre, name:schumann-maurice]
   - id: cal.1962-04-16.desegregation-schools-la
     when: Apr. 16
     date: '1962-04-16'
@@ -4945,7 +5051,82 @@ entries:
         - 'w.akten-zur-auswartigen-politik no. 272, 1209 n.24: ?'
         - 'w.ddf-1962 II, no. 4, 22 n.1: 6'
         - 'w.akten-zur-auswartigen-politik no. 221, 996 n.22: 8'
-    tags: [name:fouchet-christian, a:place:paris, a:polity:be, a:polity:nl, a:polity:uk, a:polity:us]
+    gloss:
+      title: Commentary
+      text:
+        - 'The editors of *Discours et messages* (1970): Spaak''s true motive was no doubt the expectation that opposition in France would oblige the French President to leave power once Algeria was settled and his successors accept integration ([[w.gaulle-discours-et-messages-3]], 429).'
+    tags: [name:fouchet-christian, a:place:paris, a:polity:be, a:polity:nl, a:polity:uk, a:polity:us, name:spaak-paul-henri, name:luns-joseph-m-a-h]
+    conflict:
+      - field: c
+        ours: 'Paris. The Six''s foreign ministers fail to agree on a treaty of political union, the Fouchet plan: Belgium and the Netherlands will not go on without Britain. The French draft of Oct. 19, 1961, loose "confederal" ties in politics and defense; a second, Jan. 18. Apr. 27, State to its missions: the United States takes no side. As agreed at Luxembourg on Mar. 20, Couve first asks whether the Six mean to conclude, sign and apply a treaty. Spaak and Luns will neither sign nor apply a treaty before Britain joins; France, Germany, Italy and Luxembourg would go ahead, making sure Britain could accept it later. Asked by Couve whether he would sign at once a treaty of his own design, Spaak answers that even then he would refuse. The ministers decide against reconvening the Political Commission. Article 7 of the French draft, dated Jan. 17: councils of foreign, defense and education ministers, each meeting at least four times a year and reporting to the Council. They meet at the Quai d''Orsay.'
+        theirs: 'Paris. The Six''s foreign ministers fail to agree on a treaty of political union, the Fouchet plan: Belgium and the Netherlands will not go on without Britain. The French draft of Oct. 19, 1961, loose "confederal" ties in politics and defense; a second, Jan. 18. Apr. 27, State to its missions: the United States takes no side. The veto was expressed for Belgium and the Netherlands by Spaak and Luns.'
+        base: 'Paris. The Six''s foreign ministers fail to agree on a treaty of political union, the Fouchet plan: Belgium and the Netherlands will not go on without Britain. The French draft of Oct. 19, 1961, loose "confederal" ties in politics and defense; a second, Jan. 18. Apr. 27, State to its missions: the United States takes no side.'
+        from: git merge lists/cal/196204.yaml
+      - field: cuts
+        ours:
+          -
+            - 6
+            - '7'
+          -
+            - 158
+            - '8'
+          -
+            - 326
+            - '3'
+          -
+            - 795
+            - '4'
+          -
+            - 965
+            - '5'
+          -
+            - 996
+            - '6'
+        theirs:
+          -
+            - 326
+            - '1'
+          -
+            - 400
+            - '2'
+        base: null
+        from: git merge lists/cal/196204.yaml
+      - field: n
+        ours: '[FRUS 1964–68, XIII, doc. 5](https://history.state.gov/historicaldocuments/frus1964-68v13/d5) (para 5: the three criteria on which the Fouchet proposal "floundered"). FRUS 1961–63, XIII, docs. [22](https://history.state.gov/historicaldocuments/frus1961-63v13/d22) (circular, Nov. 3, 1961), [24](https://history.state.gov/historicaldocuments/frus1961-63v13/d24) (Spaak, Nov. 29, 1961), [35](https://history.state.gov/historicaldocuments/frus1961-63v13/d35) (circular, Apr. 27). [[w.gaulle-discours-et-messages-vol]], 5 n.1, 49 n.1; [[w.gaulle-discours-et-messages-5]], Feb. 21, 1966, on Europe, n.38, and Oct. 28, 1966, n.116. [[w.gaulle-discours-et-messages-5]], 1967 n.33; [[w.gaulle-lettres-notes-et-carnets-1986]], 416 (the ministers reject the second French plan, the Fouchet plan); [[w.gaulle-discours-et-messages-vol]], 177 n.2; [[w.gaulle-discours-et-messages-vol]], 229 n.1; [[w.gaulle-discours-et-messages-vol]], 379 n.1, 427 n.2; [[w.akten-zur-auswartigen-politik]], no. 221, 996 n.22. Check: the volume says Italy, too, rejected the proposals on Apr. 17, 1962. [[w.ddf-1962]], I, no. 118, 390 n.1. [[w.ddf-1962]], I, no. 132, 433–35. [[w.ddf-1962]], I, no. 172, 562 n.1. [[w.ddf-1962]], I, no. 178, 586 n.1 (the October 1961 draft). [[w.akten-zur-auswartigen-politik]], no. 272, 1209 n.24 (the foreign ministers'' conference). [[w.ddf-1962]], II, no. 4, 22 n.1. Check: the DDF editors date the second French draft Jan. 17. To check: [[w.camps-britain-and-the-european]]; [[w.vaisse-la-grandeur]]; [[w.giauque-grand-designs-and-visions]]. Names: Fouchet.'
+        theirs: '[FRUS 1964–68, XIII, doc. 5](https://history.state.gov/historicaldocuments/frus1964-68v13/d5) (para 5: the three criteria on which the Fouchet proposal "floundered"). FRUS 1961–63, XIII, docs. [22](https://history.state.gov/historicaldocuments/frus1961-63v13/d22) (circular, Nov. 3, 1961), [24](https://history.state.gov/historicaldocuments/frus1961-63v13/d24) (Spaak, Nov. 29, 1961), [35](https://history.state.gov/historicaldocuments/frus1961-63v13/d35) (circular, Apr. 27). [[w.gaulle-discours-et-messages-vol]], 5 n.1, 49 n.1; [[w.gaulle-discours-et-messages-5]], Feb. 21, 1966, on Europe, n.38, and Oct. 28, 1966, n.116. [[w.gaulle-discours-et-messages-5]], 1967 n.33; [[w.gaulle-lettres-notes-et-carnets-1986]], 416 (the ministers reject the second French plan, the Fouchet plan); [[w.gaulle-discours-et-messages-vol]], 177 n.2; [[w.gaulle-discours-et-messages-vol]], 229 n.1; [[w.gaulle-discours-et-messages-vol]], 379 n.1, 427 n.2; [[w.gaulle-discours-et-messages-3]], 429. Check: the volume says Italy, too, rejected the proposals on Apr. 17, 1962. To check: [[w.camps-britain-and-the-european]]; [[w.vaisse-la-grandeur]]; [[w.giauque-grand-designs-and-visions]]. Names: Fouchet, Spaak, Luns.'
+        base: '[FRUS 1964–68, XIII, doc. 5](https://history.state.gov/historicaldocuments/frus1964-68v13/d5) (para 5: the three criteria on which the Fouchet proposal "floundered"). FRUS 1961–63, XIII, docs. [22](https://history.state.gov/historicaldocuments/frus1961-63v13/d22) (circular, Nov. 3, 1961), [24](https://history.state.gov/historicaldocuments/frus1961-63v13/d24) (Spaak, Nov. 29, 1961), [35](https://history.state.gov/historicaldocuments/frus1961-63v13/d35) (circular, Apr. 27). [[w.gaulle-discours-et-messages-vol]], 5 n.1, 49 n.1; [[w.gaulle-discours-et-messages-5]], Feb. 21, 1966, on Europe, n.38, and Oct. 28, 1966, n.116. [[w.gaulle-discours-et-messages-5]], 1967 n.33; [[w.gaulle-lettres-notes-et-carnets-1986]], 416 (the ministers reject the second French plan, the Fouchet plan); [[w.gaulle-discours-et-messages-vol]], 177 n.2; [[w.gaulle-discours-et-messages-vol]], 229 n.1; [[w.gaulle-discours-et-messages-vol]], 379 n.1, 427 n.2. Check: the volume says Italy, too, rejected the proposals on Apr. 17, 1962. To check: [[w.camps-britain-and-the-european]]; [[w.vaisse-la-grandeur]]; [[w.giauque-grand-designs-and-visions]]. Names: Fouchet.'
+        from: git merge lists/cal/196204.yaml
+      - field: src
+        ours:
+          c: 02f6054b
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d22: 7, 8, 3'
+            - 'w.gaulle-discours-et-messages-vol 5 n.1, 49 n.1: 7, 8, 3'
+            - 'w.gaulle-discours-et-messages-5 Feb. 21, 1966, on Europe, n.38, and Oct. 28, 1966, n.116: 7, 8, 3'
+            - 'w.gaulle-discours-et-messages-5 1967 n.33: 7, 8, 3'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 416: ?'
+            - 'w.ddf-1962 I, no. 118, 390 n.1: 7, 8'
+            - 'w.ddf-1962 I, no. 132, 433–35: 4'
+            - 'w.ddf-1962 I, no. 172, 562 n.1: 5'
+            - 'w.ddf-1962 I, no. 178, 586 n.1: ?'
+            - 'w.akten-zur-auswartigen-politik no. 272, 1209 n.24: ?'
+            - 'w.ddf-1962 II, no. 4, 22 n.1: 6'
+            - 'w.akten-zur-auswartigen-politik no. 221, 996 n.22: 8'
+        theirs:
+          c: 7c2d3433
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1964-68v13/d5: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d22: 1'
+            - 'w.gaulle-discours-et-messages-vol 5 n.1, 49 n.1: 1'
+            - 'w.gaulle-discours-et-messages-5 Feb. 21, 1966, on Europe, n.38, and Oct. 28, 1966, n.116: 1'
+            - 'w.gaulle-discours-et-messages-5 1967 n.33: 1'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 416: ?'
+            - 'w.gaulle-discours-et-messages-vol 177 n.2: 1'
+            - 'w.gaulle-discours-et-messages-vol 229 n.1: 1'
+            - 'w.gaulle-discours-et-messages-vol 379 n.1, 427 n.2: 1'
+            - 'w.gaulle-discours-et-messages-3 429: 2'
+        base: null
+        from: git merge lists/cal/196204.yaml
     short: the Fouchet plan fails
     time_range:
       - 1962-04-17T08:00Z
@@ -7495,6 +7676,14 @@ entries:
     thread: france
     c: 'At the vote of confidence, Pompidou gives France''s foreign policy three principles: the Atlantic alliance, the European policy, ties with the African countries.'
     n: '[[w.ddf-1962]], I, no. 137, 446 n.2. Names: Pompidou.'
+    tags: [name:pompidou-georges-j-r]
+  - id: cal.1962-04-27.france-3
+    when: Apr. 27
+    date: '1962-04-27'
+    place: paris
+    thread: france
+    c: The National Assembly approves the Pompidou government's program by only 259 votes to 128, with many abstentions.
+    n: '[[w.gaulle-discours-et-messages-3]], 429; [[w.gaulle-discours-et-messages-3]], chronology, 1962. Names: Pompidou. Check: the headnote gives 149 abstentions and the chronology 119.'
     tags: [name:pompidou-georges-j-r]
   - id: cal.1962-04-27.berlin-and-vienna
     when: Apr. 27

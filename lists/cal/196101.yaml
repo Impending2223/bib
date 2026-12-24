@@ -334,12 +334,22 @@ entries:
     c: By Eisenhower's account, the Boun Oum government reports the Plain of Jars captured, a 4,000-foot plateau of strategic importance for its airstrip and the main highway joining North Vietnam with Luang Prabang and Vientiane; the North Vietnamese claim the Plain and Xieng Khouang.
     n: '[[w.eisenhower-white-house-years]], 610. See [[cal.1960-12-31.laos-2]]. Names: Boun Oum, Eisenhower.'
     tags: [name:boun-oum-na-champassak, name:eisenhower-dwight-d, a:place:plain-of-jars, a:place:xieng-khouang, a:polity:drv, a:polity:la, ok:fields-place]
+  - id: cal.1961-01-01.west-germany-3
+    when: Jan. 1
+    date: '1961-01-01'
+    place: moscow
+    thread: west-germany
+    also: [soviet-union, berlin-and-vienna]
+    c: 'At the Kremlin New Year reception Khrushchev, Mikoyan and Kosygin talk with Ambassador Kroll. In turn: a German-Soviet accommodation, the German treaty and Berlin; the Dec. 31 agreements, Strauss, de Gaulle and repatriation.'
+    n: '[[w.aapd-1961]], no. 2, 13. Made public: [[w.aapd-1961]]. Names: Khrushchev, Mikoyan, Kosygin, Kroll, Strauss, de Gaulle.'
+    tags: [name:khrushchev-nikita-s, name:mikoyan-anastas, name:kosygin-aleksei, name:kroll-hans-s, name:strauss-franz-josef, name:de-gaulle-charles]
   - id: cal.1961-01-01.west-germany
     when: Jan. 1
     date: '1961-01-01'
     place: moscow
     thread: west-germany
     also: [soviet-union, berlin-and-vienna]
+    part_of: cal.1961-01-01.west-germany-3
     c: 'Kremlin New Year reception: Khrushchev, Mikoyan and Kosygin talk with Kroll of a German-Soviet accommodation. Khrushchev: now convinced Adenauer seriously wants one, and for it himself; the German problem must be settled in 1961, else he signs a separate treaty with the GDR; no one will make war over Berlin or Germany, but he prefers negotiation; reunification may take decades. Kroll: Moscow honestly seeks accommodation.'
     n: '[[w.aapd-1961]], no. 2, 13 and n.2; [[w.aapd-1961]], no. 2, 14 (Kroll''s telegram of Jan. 2; Khrushchev''s reason against reunification, the class struggle (p. 14)). The words: Man werde sich mit der Zeit auch wieder beruhigen. Made public: [[w.aapd-1961]]. Check: whether Kroll''s memoir (1967) made the talk public. To check: Kroll, Drahtbericht Nr. 1 from Moscow, Jan. 2, 1961, on the New Year talk, VS-Bd. 2997 (704), PA/AA (cited by [[w.aapd-1961]], no. 2, 13 n.2); [[w.hans-lebenserinnerungen-eines-botschafters]], 472–474 (cited by [[w.aapd-1961]], no. 2, 13 n.2). Names: Khrushchev, Mikoyan, Kosygin, Kroll, Adenauer.'
     tags: [name:khrushchev-nikita-s, name:mikoyan-anastas, name:kosygin-aleksei, name:kroll-hans-s, name:adenauer-konrad]
@@ -349,9 +359,20 @@ entries:
     place: moscow
     thread: west-germany
     also: [soviet-union, berlin-and-vienna]
+    follows:
+      - cal.1961-01-01.west-germany
+    part_of: cal.1961-01-01.west-germany-3
     c: 'Khrushchev to Kroll: the two economic agreements of Dec. 31 could not have come without Adenauer''s own effort; he praises Strauss for rejecting any war intent as a "crazy idea" in a recent speech; de Gaulle has said France could not stop him signing a separate treaty with the GDR; he held back his answer on repatriation until the agreements were signed. Mikoyan: Khrushchev cannot much longer resist pressure from certain circles.'
-    n: '[[w.aapd-1961]], no. 2, 13 n.2; [[w.aapd-1961]], no. 2, 16-17 and nn.16-17 (Mikoyan''s words and Strauss, p. 16-17; the repatriation answer, p. 17 n.16). Made public: [[w.aapd-1961]]. To check: Kroll, Drahtbericht Nr. 1 from Moscow, Jan. 2, 1961, on the New Year talk, VS-Bd. 2997 (704), PA/AA (cited by [[w.aapd-1961]], no. 2, 13 n.2). Names: Khrushchev, Mikoyan, Kroll, Adenauer, Strauss, de Gaulle. Check: Strauss''s speech, its day.'
+    n: '[[w.aapd-1961]], no. 2, 13 n.2; [[w.aapd-1961]], no. 2, 16-17 and nn.16-17 (Mikoyan''s words and Strauss, p. 16-17; the repatriation answer, p. 17 n.16). Made public: [[w.aapd-1961]]. To check: Kroll, Drahtbericht Nr. 1 from Moscow, Jan. 2, 1961, on the New Year talk, VS-Bd. 2997 (704), PA/AA (cited by [[w.aapd-1961]], no. 2, 13 n.2). The order: after [[cal.1961-01-01.west-germany]], the record''s order ([[w.aapd-1961]], no. 2, 13). Names: Khrushchev, Mikoyan, Kroll, Adenauer, Strauss, de Gaulle. Check: Strauss''s speech, its day.'
     tags: [name:khrushchev-nikita-s, name:mikoyan-anastas, name:kroll-hans-s, name:adenauer-konrad, name:strauss-franz-josef, name:de-gaulle-charles]
+  - id: cal.1961-01-01.france
+    when: Jan. 1
+    date: '1961-01-01'
+    place: paris
+    thread: france
+    c: De Gaulle answers the New Year wishes of the diplomatic corps, given by Mgr Bertoli, the apostolic nuncio and its dean, who saw 1961 as perhaps bringing roughness between states. De Gaulle wants it believed that governments will smooth it away one after another; nothing is more necessary than that peace reign on earth, and France has no higher ambition than to serve and keep it.
+    n: '[[w.gaulle-discours-et-messages-3]], 293–94. Names: de Gaulle, Bertoli.'
+    tags: [name:de-gaulle-charles, name:paolo-bertoli]
   - id: cal.1961-01-02.laos
     when: Jan. 2–3
     date: '1961-01-02'
@@ -1668,7 +1689,7 @@ entries:
     place: bonn
     thread: west-germany
     also: [soviet-union, berlin-and-vienna]
-    c: 'Duckwitz''s memorandum for Brentano, drafted by Reinkemeyer: Khrushchev''s accommodation means peace treaties with both German states, fixing the division; a Berlin interim solution only while talks last, worse than at Geneva in 1959; Soviet demands intact though put softly while awaiting Kennedy; never, since November 1958, less than two states and a changed West Berlin. Brentano writes "right" beside two passages.'
+    c: 'Duckwitz''s memorandum for Brentano, drafted by Reinkemeyer: Khrushchev''s accommodation means peace treaties with both German states, fixing the division; a Berlin interim solution only while talks last, worse than at Geneva in 1959; Soviet demands intact though put softly while awaiting Kennedy; never, since November 1958, less than two states and a changed West Berlin. Brentano writes "right" beside two passages. Also: what accepting the Soviet plan would cost the West.'
     n: '[[w.aapd-1961]], no. 2, 13 n.1; [[w.aapd-1961]], no. 2, 14-17 and nn.6, 12. Made public: [[w.aapd-1961]]. Names: Duckwitz, Reinkemeyer, Brentano, Khrushchev, Kennedy.'
     tags: [name:duckwitz-georg-ferdinand, name:hans-albert-reinkemeyer, name:brentano-heinrich-von, name:khrushchev-nikita-s, name:kennedy-john-f]
   - id: cal.1961-01-03.west-germany-2
@@ -1677,10 +1698,9 @@ entries:
     place: bonn
     thread: west-germany
     also: [soviet-union, berlin-and-vienna]
-    follows:
-      - cal.1961-01-03.west-germany
+    part_of: cal.1961-01-03.west-germany
     c: 'Duckwitz: accepting the Soviet plan, a status quo minus, would cost the West prestige, soften its resistance and invite more demands; Mikoyan''s hint of pressure on Khrushchev uses the Sino-Soviet split, and the Western capitals think concessions on that account dangerous; Kozlov, a possible successor, at least as cool. Disarmament nothing new; repatriation concessions to be bought politically; nothing shows Moscow near real accommodation.'
-    n: '[[w.aapd-1961]], no. 2, 16-18. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-01-03.west-germany]], the memorandum''s own order ([[w.aapd-1961]], no. 2, 16). Names: Duckwitz, Mikoyan, Khrushchev, Kozlov.'
+    n: '[[w.aapd-1961]], no. 2, 16-18. Made public: [[w.aapd-1961]]. Names: Duckwitz, Mikoyan, Khrushchev, Kozlov.'
     tags: [name:duckwitz-georg-ferdinand, name:mikoyan-anastas, name:khrushchev-nikita-s, name:kozlov-frol-r]
   - id: cal.1961-01-03.west-germany-3
     when: Jan. 3
@@ -3313,6 +3333,73 @@ entries:
         - 'w.guan-vietnamese-communists-relations-with 181: ?'
         - 'w.akten-zur-auswartigen-politik no. 151, 718 and n.7: ?'
     tags: [name:khrushchev-nikita-s, name:kennedy-john-f, a:place:moscow]
+    conflict:
+      - field: n
+        ours: 'Telegram from the Embassy in the Soviet Union to the Department of State, [FRUS 1961–63, V, doc. 48](https://history.state.gov/historicaldocuments/frus1961-63v05/d48) (wars of liberation; the declaration calling the U.S. enemy of the world''s peoples). Telegram from the Embassy in the Soviet Union to the Department of State, [FRUS 1961–63, XIV, doc. 11](https://history.state.gov/historicaldocuments/frus1961-63v14/d11) (the 81 parties'' declaration and Khrushchev''s Jan. 6 speech). [FRUS 1961–63, V, doc. 15](https://history.state.gov/historicaldocuments/frus1961-63v05/d15) (Jan. 26, 1961). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 35 (the speech); [[w.marolda-united-states-navy-and]], 98 (the speech; wars of liberation); [[w.futrell-united-states-air-force]], 56 (the speech); [[w.fursenko-khrushchevs-cold-war]], 336 ("sacred war," Vietnam and Algeria); [[w.sorensen-kennedy]], 625 (the speech: piecemeal expansion by limited war and subversion); [[w.poole-joint-chiefs-of-staff]], 23 (wars of national liberation); [[w.selverstone-kennedy-withdrawal]], 20 (Khrushchev, Jan. 6, to a closed session of Kremlin officials on the meeting of Communist parties: wars of national liberation "inevitable" and "sacred"; Kennedy treats it as a statement of Soviet intentions); [[w.schlesinger-robert-kennedy-and-his]], 422–23 (Khrushchev''s speech of Jan. 6, 1961: communism to triumph neither through world war, nuclear war destroying civilization, nor through local war, but through "national liberation wars" in the Third World, with full Soviet support; the President had everyone on the National Security Council and the military read it, by Robert Kennedy''s later account; not the audience, the eighty-one parties, world war "avoidable" or the word "inevitable"); [[w.friedman-shadow-cold-war]], 60 (Khrushchev to a gathering of party and academic officials: Communists must notice "newly arising possibilities"; the new possibilities in Asia, Africa and Latin America, and the state of national democracy of the Moscow Declaration); [[w.guan-vietnamese-communists-relations-with]], 181 (to the party organizations of the Higher Party School, the Academy of Social Sciences and the Institute of Marxism–Leninism: wars of national liberation inevitable while imperialism lasts; Vietnam the example, the Americans kept out by the aid China, the Soviet Union and the others would give; the Soviet Union to "fully support such just wars"); [[w.akten-zur-auswartigen-politik]], no. 151, 718 and n.7 (Khrushchev''s speech). [[w.fursenko-one-hell-of-a]], 73, 78 (the speech; Kennedy''s "Read, mark, learn and inwardly digest" and its distribution). To check: [[w.beschloss-crisis-years]]; [[w.taubman-khrushchev]]; "Declaration on Granting Independence to Colonial Countries and Peoples," Khrushchev in New York (New York, 1961), p 90 (cited by [[w.futrell-united-states-air-force]], 56 n.30a); Hearing before the Subcommittee to Investigate the Administration of the Internal Security Act and Internal Security Laws of the Committee on the Judiciary, US Senate, Analysis of the Khrushchev Speech of January 6, 1961, 87th Cong, 1st sess (Washington, 1961), pp 64–65, 77–78 (cited by [[w.futrell-united-states-air-force]], 56 n.30b); the speech, [[w.current-documents-1961]], 555–58 (cited by [[w.kaplan-mcnamara-ascendancy-1961-1965]], 35 n.72); N. S. Khrushchev, “Za Novye Pobedy Mirovogo Kommunisticheskogo Dvizheniia,” Kommunist, 28 (cited by [[w.friedman-shadow-cold-war]], 60 n.1); Moscow Home Service, 19 January 1961, SWB/SU/544/C/1-29 (cited by [[w.guan-vietnamese-communists-relations-with]], 181 n.8). Names: Khrushchev.'
+        theirs: 'Telegram from the Embassy in the Soviet Union to the Department of State, [FRUS 1961–63, V, doc. 48](https://history.state.gov/historicaldocuments/frus1961-63v05/d48) (wars of liberation; the declaration calling the U.S. enemy of the world''s peoples). Telegram from the Embassy in the Soviet Union to the Department of State, [FRUS 1961–63, XIV, doc. 11](https://history.state.gov/historicaldocuments/frus1961-63v14/d11) (the 81 parties'' declaration and Khrushchev''s Jan. 6 speech). [FRUS 1961–63, V, doc. 15](https://history.state.gov/historicaldocuments/frus1961-63v05/d15) (Jan. 26, 1961). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 35 (the speech); [[w.marolda-united-states-navy-and]], 98 (the speech; wars of liberation); [[w.futrell-united-states-air-force]], 56 (the speech); [[w.fursenko-khrushchevs-cold-war]], 336 ("sacred war," Vietnam and Algeria); [[w.sorensen-kennedy]], 625 (the speech: piecemeal expansion by limited war and subversion); [[w.poole-joint-chiefs-of-staff]], 23 (wars of national liberation); [[w.selverstone-kennedy-withdrawal]], 20 (Khrushchev, Jan. 6, to a closed session of Kremlin officials on the meeting of Communist parties: wars of national liberation "inevitable" and "sacred"; Kennedy treats it as a statement of Soviet intentions); [[w.schlesinger-robert-kennedy-and-his]], 422–23 (Khrushchev''s speech of Jan. 6, 1961: communism to triumph neither through world war, nuclear war destroying civilization, nor through local war, but through "national liberation wars" in the Third World, with full Soviet support; the President had everyone on the National Security Council and the military read it, by Robert Kennedy''s later account; not the audience, the eighty-one parties, world war "avoidable" or the word "inevitable"); [[w.friedman-shadow-cold-war]], 60 (Khrushchev to a gathering of party and academic officials: Communists must notice "newly arising possibilities"; the new possibilities in Asia, Africa and Latin America, and the state of national democracy of the Moscow Declaration); [[w.guan-vietnamese-communists-relations-with]], 181 (to the party organizations of the Higher Party School, the Academy of Social Sciences and the Institute of Marxism–Leninism: wars of national liberation inevitable while imperialism lasts; Vietnam the example, the Americans kept out by the aid China, the Soviet Union and the others would give; the Soviet Union to "fully support such just wars"); [[w.aapd-1961]], no. 170, 760 n.24. [[w.fursenko-one-hell-of-a]], 73, 78 (the speech; Kennedy''s "Read, mark, learn and inwardly digest" and its distribution). To check: [[w.beschloss-crisis-years]]; [[w.taubman-khrushchev]]; "Declaration on Granting Independence to Colonial Countries and Peoples," Khrushchev in New York (New York, 1961), p 90 (cited by [[w.futrell-united-states-air-force]], 56 n.30a); Hearing before the Subcommittee to Investigate the Administration of the Internal Security Act and Internal Security Laws of the Committee on the Judiciary, US Senate, Analysis of the Khrushchev Speech of January 6, 1961, 87th Cong, 1st sess (Washington, 1961), pp 64–65, 77–78 (cited by [[w.futrell-united-states-air-force]], 56 n.30b); the speech, [[w.current-documents-1961]], 555–58 (cited by [[w.kaplan-mcnamara-ascendancy-1961-1965]], 35 n.72); N. S. Khrushchev, “Za Novye Pobedy Mirovogo Kommunisticheskogo Dvizheniia,” Kommunist, 28 (cited by [[w.friedman-shadow-cold-war]], 60 n.1); Moscow Home Service, 19 January 1961, SWB/SU/544/C/1-29 (cited by [[w.guan-vietnamese-communists-relations-with]], 181 n.8). Names: Khrushchev.'
+        base: 'Telegram from the Embassy in the Soviet Union to the Department of State, [FRUS 1961–63, V, doc. 48](https://history.state.gov/historicaldocuments/frus1961-63v05/d48) (wars of liberation; the declaration calling the U.S. enemy of the world''s peoples). Telegram from the Embassy in the Soviet Union to the Department of State, [FRUS 1961–63, XIV, doc. 11](https://history.state.gov/historicaldocuments/frus1961-63v14/d11) (the 81 parties'' declaration and Khrushchev''s Jan. 6 speech). [FRUS 1961–63, V, doc. 15](https://history.state.gov/historicaldocuments/frus1961-63v05/d15) (Jan. 26, 1961). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 35 (the speech); [[w.marolda-united-states-navy-and]], 98 (the speech; wars of liberation); [[w.futrell-united-states-air-force]], 56 (the speech); [[w.fursenko-khrushchevs-cold-war]], 336 ("sacred war," Vietnam and Algeria); [[w.sorensen-kennedy]], 625 (the speech: piecemeal expansion by limited war and subversion); [[w.poole-joint-chiefs-of-staff]], 23 (wars of national liberation); [[w.selverstone-kennedy-withdrawal]], 20 (Khrushchev, Jan. 6, to a closed session of Kremlin officials on the meeting of Communist parties: wars of national liberation "inevitable" and "sacred"; Kennedy treats it as a statement of Soviet intentions); [[w.schlesinger-robert-kennedy-and-his]], 422–23 (Khrushchev''s speech of Jan. 6, 1961: communism to triumph neither through world war, nuclear war destroying civilization, nor through local war, but through "national liberation wars" in the Third World, with full Soviet support; the President had everyone on the National Security Council and the military read it, by Robert Kennedy''s later account; not the audience, the eighty-one parties, world war "avoidable" or the word "inevitable"); [[w.friedman-shadow-cold-war]], 60 (Khrushchev to a gathering of party and academic officials: Communists must notice "newly arising possibilities"; the new possibilities in Asia, Africa and Latin America, and the state of national democracy of the Moscow Declaration); [[w.guan-vietnamese-communists-relations-with]], 181 (to the party organizations of the Higher Party School, the Academy of Social Sciences and the Institute of Marxism–Leninism: wars of national liberation inevitable while imperialism lasts; Vietnam the example, the Americans kept out by the aid China, the Soviet Union and the others would give; the Soviet Union to "fully support such just wars"). [[w.fursenko-one-hell-of-a]], 73, 78 (the speech; Kennedy''s "Read, mark, learn and inwardly digest" and its distribution). To check: [[w.beschloss-crisis-years]]; [[w.taubman-khrushchev]]; "Declaration on Granting Independence to Colonial Countries and Peoples," Khrushchev in New York (New York, 1961), p 90 (cited by [[w.futrell-united-states-air-force]], 56 n.30a); Hearing before the Subcommittee to Investigate the Administration of the Internal Security Act and Internal Security Laws of the Committee on the Judiciary, US Senate, Analysis of the Khrushchev Speech of January 6, 1961, 87th Cong, 1st sess (Washington, 1961), pp 64–65, 77–78 (cited by [[w.futrell-united-states-air-force]], 56 n.30b); the speech, [[w.current-documents-1961]], 555–58 (cited by [[w.kaplan-mcnamara-ascendancy-1961-1965]], 35 n.72); N. S. Khrushchev, “Za Novye Pobedy Mirovogo Kommunisticheskogo Dvizheniia,” Kommunist, 28 (cited by [[w.friedman-shadow-cold-war]], 60 n.1); Moscow Home Service, 19 January 1961, SWB/SU/544/C/1-29 (cited by [[w.guan-vietnamese-communists-relations-with]], 181 n.8). Names: Khrushchev.'
+        from: git merge lists/cal/196101.yaml
+      - field: src
+        ours:
+          c: 6a450300
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d15: 1, 2, 3, 4'
+            - 'w.marolda-united-states-navy-and 98: 1, 3'
+            - 'w.futrell-united-states-air-force 56: 1, 2, 3'
+            - 'via w.futrell-united-states-air-force 56 n.30a: 1, 2, 3'
+            - 'via w.futrell-united-states-air-force 56 n.30b: 1, 2, 3'
+            - 'w.kaplan-mcnamara-ascendancy-1961-1965 35: 1, 2, 3'
+            - 'via w.kaplan-mcnamara-ascendancy-1961-1965 35 n.72: 1, 2, 3'
+            - 'w.fursenko-one-hell-of-a 73, 78: 1, 3, 4'
+            - 'w.fursenko-khrushchevs-cold-war 336: 1, 2, 3, 4'
+            - 'w.sorensen-kennedy 625: 3'
+            - 'w.poole-joint-chiefs-of-staff 23: 3'
+            - 'w.selverstone-kennedy-withdrawal 20: 1, 2'
+            - 'w.schlesinger-robert-kennedy-and-his 422–23: ?'
+            - 'w.friedman-shadow-cold-war 60: ?'
+            - 'via x.undated.n-s-khrushchev-za-novye-pobedy-mirovogo: ?'
+            - 'w.guan-vietnamese-communists-relations-with 181: ?'
+            - 'w.akten-zur-auswartigen-politik no. 151, 718 and n.7: ?'
+        theirs:
+          c: 6a450300
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d15: 1, 2, 3, 4'
+            - 'w.marolda-united-states-navy-and 98: 1, 3'
+            - 'w.futrell-united-states-air-force 56: 1, 2, 3'
+            - 'via w.futrell-united-states-air-force 56 n.30a: 1, 2, 3'
+            - 'via w.futrell-united-states-air-force 56 n.30b: 1, 2, 3'
+            - 'w.kaplan-mcnamara-ascendancy-1961-1965 35: 1, 2, 3'
+            - 'via w.kaplan-mcnamara-ascendancy-1961-1965 35 n.72: 1, 2, 3'
+            - 'w.fursenko-one-hell-of-a 73, 78: 1, 3, 4'
+            - 'w.fursenko-khrushchevs-cold-war 336: 1, 2, 3, 4'
+            - 'w.sorensen-kennedy 625: 3'
+            - 'w.poole-joint-chiefs-of-staff 23: 3'
+            - 'w.selverstone-kennedy-withdrawal 20: 1, 2'
+            - 'w.schlesinger-robert-kennedy-and-his 422–23: ?'
+            - 'w.friedman-shadow-cold-war 60: ?'
+            - 'via x.undated.n-s-khrushchev-za-novye-pobedy-mirovogo: ?'
+            - 'w.guan-vietnamese-communists-relations-with 181: ?'
+            - 'w.aapd-1961 no. 170, 760 n.24: 1'
+        base:
+          c: 6a450300
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d15: 1, 2, 3, 4'
+            - 'w.marolda-united-states-navy-and 98: 1, 3'
+            - 'w.futrell-united-states-air-force 56: 1, 2, 3'
+            - 'via w.futrell-united-states-air-force 56 n.30a: 1, 2, 3'
+            - 'via w.futrell-united-states-air-force 56 n.30b: 1, 2, 3'
+            - 'w.kaplan-mcnamara-ascendancy-1961-1965 35: 1, 2, 3'
+            - 'via w.kaplan-mcnamara-ascendancy-1961-1965 35 n.72: 1, 2, 3'
+            - 'w.fursenko-one-hell-of-a 73, 78: 1, 3, 4'
+            - 'w.fursenko-khrushchevs-cold-war 336: 1, 2, 3, 4'
+            - 'w.sorensen-kennedy 625: 3'
+            - 'w.poole-joint-chiefs-of-staff 23: 3'
+            - 'w.selverstone-kennedy-withdrawal 20: 1, 2'
+            - 'w.schlesinger-robert-kennedy-and-his 422–23: ?'
+            - 'w.friedman-shadow-cold-war 60: ?'
+            - 'via x.undated.n-s-khrushchev-za-novye-pobedy-mirovogo: ?'
+            - 'w.guan-vietnamese-communists-relations-with 181: ?'
+        from: git merge lists/cal/196101.yaml
   - id: cal.1961-01-06.desegregation-schools
     when: Jan. 6
     date: '1961-01-06'
@@ -3746,10 +3833,10 @@ entries:
     date: '1961-01-06'
     thread: africa-algeria-morocco
     also: [france]
-    c: 'The referendum on de Gaulle''s Algerian policy, held in metropolitan France and Algeria. By Merchant''s report to the Joint Chiefs of Jan. 13: de Gaulle won over 75 percent in France, 57 percent of the eligible voters; 16 million yes, 5 million no, 5 million abstaining; in Algeria 70 percent of those voting supported him.{1} By the German figures 74.6 percent voted in France, 75.39 percent of them yes; in Algeria 57.3 percent voted, 66.3 percent of them yes.{2}'
-    n: '[FRUS 1961–63, XXI, doc. 36](https://history.state.gov/historicaldocuments/frus1961-63v21/d36) (editorial note: the referendum "was held January 6-8, 1961, in metropolitan France and Algeria"; the figures are Merchant''s, from the State-JCS meeting of Jan. 13). [[w.aapd-1961]], no. 25, 106 n.3. [[w.gaulle-discours-et-messages-5]], Jan. 8, 1966, at the Élysée, n.6. [[w.gaulle-lettres-notes-et-carnets-1986]], 407 (the chronology: approved by 75.26 percent in France and dependencies, over 70 in Algeria); [[w.gaulle-lettres-notes-et-carnets-1986]], 11 (the year''s introduction); [[w.gaulle-discours-et-messages-5]], 1969 n.28. Check: the count: the work gives 75.2 percent yes (Jan. 8, 1961). See [[cal.1960-11-16.africa-algeria-morocco]] (the announcement); [[cal.1961-01-13.africa-algeria-morocco-2]] (Merchant''s report). Names: de Gaulle, Merchant. Check: the day of the vote in each of France and Algeria; the note gives only the span of days, and the figures are Merchant''s as reported to the Chiefs, not a count. Check: the place; the note gives none but "metropolitan France and Algeria."'
+    c: 'The referendum on de Gaulle''s Algerian policy, held in metropolitan France and Algeria. By Merchant''s report to the Joint Chiefs of Jan. 13: de Gaulle won over 75 percent in France, 57 percent of the eligible voters; 16 million yes, 5 million no, 5 million abstaining; in Algeria 70 percent of those voting supported him.{1} By the German figures 74.6 percent voted in France, 75.39 percent of them yes; in Algeria 57.3 percent voted, 66.3 percent of them yes.{2} By the figures in a French note: metropolitan France 15,200,073 yes (75.2 percent), 4,996,474 no; Algeria and the Sahara 1,918,532 yes, 786,536 no; the overseas departments and territories 329,064 yes, 34,785 no.{3}'
+    n: '[FRUS 1961–63, XXI, doc. 36](https://history.state.gov/historicaldocuments/frus1961-63v21/d36) (editorial note: the referendum "was held January 6-8, 1961, in metropolitan France and Algeria"; the figures are Merchant''s, from the State-JCS meeting of Jan. 13). [[w.aapd-1961]], no. 25, 106 n.3. [[w.gaulle-discours-et-messages-5]], Jan. 8, 1966, at the Élysée, n.6. [[w.gaulle-lettres-notes-et-carnets-1986]], 407 (the chronology: approved by 75.26 percent in France and dependencies, over 70 in Algeria); [[w.gaulle-lettres-notes-et-carnets-1986]], 11 (the year''s introduction); [[w.gaulle-discours-et-messages-5]], 1969 n.28; [[w.gaulle-discours-et-messages-3]], chronology, 1961; [[w.gaulle-discours-et-messages-3]], 296 n.1. Check: the count: the work gives 75.2 percent yes (Jan. 8, 1961). See [[cal.1960-11-16.africa-algeria-morocco]] (the announcement); [[cal.1961-01-13.africa-algeria-morocco-2]] (Merchant''s report). Names: de Gaulle, Merchant. Check: the day of the vote in each of France and Algeria; the note gives only the span of days, and the figures are Merchant''s as reported to the Chiefs, not a count. Check: the place; the note gives none but "metropolitan France and Algeria."'
     src:
-      c: 4434b2bc
+      c: 71fda14f
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v21/d36: 1'
         - 'w.aapd-1961 no. 25, 106 n.3: 2'
@@ -3757,6 +3844,8 @@ entries:
         - 'w.gaulle-lettres-notes-et-carnets-1986 407: ?'
         - 'w.gaulle-lettres-notes-et-carnets-1986 11: ?'
         - 'w.gaulle-discours-et-messages-5 1969 n.28: 1, 2'
+        - 'w.gaulle-discours-et-messages-3 chronology, 1961: 1, 2'
+        - 'w.gaulle-discours-et-messages-3 296 n.1: 3'
     tags: [name:de-gaulle-charles, name:merchant-livingston-t, ok:fields-place, a:polity:fr, a:polity:dz]
   - id: cal.1961-01-06.africa-2
     when: Jan. 6
@@ -3787,8 +3876,13 @@ entries:
     place: paris
     thread: france
     also: [africa-algeria-morocco]
-    c: De Gaulle, in a radio and television address from the Élysée, asks the French to approve his Algerian policy.
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 407 (the chronology). Names: de Gaulle.'
+    c: 'De Gaulle, in a radio and television address from the Élysée, asks the French to approve his Algerian policy.{1} A yes, no or abstention each takes a direct responsibility: a no is refusing that France ever solve the question, abstaining is choosing impotence for France; the fighting kills eight times fewer than two years ago. He asks "a frank and massive yes", a majority in proportion to what is at stake.{2}'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 407 (the chronology); [[w.gaulle-discours-et-messages-3]], 295–96. Names: de Gaulle.'
+    src:
+      c: 18437db1
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-1986 407: ?'
+        - 'w.gaulle-discours-et-messages-3 295–96: 2'
     tags: [name:de-gaulle-charles]
   - id: cal.1961-01-06.soviet-union
     when: Jan. 6
@@ -6201,12 +6295,27 @@ entries:
     c: 'Knappstein reports the Security Council closed its sitting on Cuba''s complaint without a resolution: all members but the Soviet Union held Cuba''s charge of an American attack "in a few hours" unproven at least.'
     n: '[[w.aapd-1961]], no. 3, 18 n.2. Made public: [[w.aapd-1961]]. To check: Knappstein, Schriftbericht Nr. 31, Jan. 11, 1961, on the Security Council''s sitting on Cuba, B 30 (Referat I B 1), Bd. 200, PA/AA (cited by [[w.aapd-1961]], no. 3, 18 n.2). See [[cal.1961-01-04.cuba]]. Names: Knappstein.'
     tags: [name:knappstein-heinrich-k]
+  - id: cal.1961-01-11.congo-7
+    when: Jan. 11
+    date: '1961-01-11'
+    place: paris
+    thread: congo
+    also: [europe-and-the-alliance, belgium]
+    c: 'Spaak brings Burgess, Mason, de Leusse, Alessandrini, de Staercke and Plehwe, of NATO''s delegations, to a secret talk with Bomboko in a private apartment, an hour and a half in the afternoon: the UN and bilateral aid; Eastern subversion; aid, Tshombe and the Congo''s needs.'
+    n: '[[w.aapd-1961]], no. 12, 47–50. Made public: [[w.aapd-1961]]. Names: Spaak, Burgess, Mason, Leusse, Alessandrini, Staercke, Plehwe, Bomboko, de Leusse, de Staercke, Tshombe.'
+    tags: [name:spaak-paul-henri, name:burgess-w-randolph, name:paul-mason, name:pierre-de-leusse, name:alessandrini-adolfo, name:de-staercke-andre-marie, name:friedrich-karl-von-plehwe, name:bomboko-justin-marie, name:tshombe-moise]
+    time_range:
+      - 1961-01-11T11:00Z
+      - 1961-01-11T17:00Z
+    time_band: afternoon
+    time_zone: Europe/Paris
   - id: cal.1961-01-11.congo-3
     when: Jan. 11
     date: '1961-01-11'
     place: paris
     thread: congo
     also: [europe-and-the-alliance, belgium]
+    part_of: cal.1961-01-11.congo-7
     c: 'Spaak brings Burgess, Mason, de Leusse, Alessandrini and de Staercke, the American, British, French, Italian and Belgian ambassadors to NATO, and Plehwe to a secret talk of an hour and a half with Bomboko, the Congo''s Foreign Minister, in a private apartment in the afternoon. Bomboko assails the UN: it fails to keep order and meddles; aid only through it has starved the country (600-700 doctors wanted, a few dozen sent; its money spent on administration and troops). He asks quick bilateral aid: money, equipment, arms.'
     n: '[[w.aapd-1961]], no. 12, 47-49 (Plehwe''s telegram, sent 9 p.m.). The talk is kept strictly secret so that Bomboko''s contact with NATO is not published maliciously. Made public: [[w.aapd-1961]]. Names: Spaak, Burgess, Mason, de Leusse, Alessandrini, de Staercke, Plehwe, Bomboko. Check: whose apartment.'
     tags: [name:spaak-paul-henri, name:burgess-w-randolph, name:paul-mason, name:alessandrini-adolfo, name:de-staercke-andre-marie, name:friedrich-karl-von-plehwe, name:bomboko-justin-marie, name:leusse-pierre-de]
@@ -6223,6 +6332,7 @@ entries:
     also: [soviet-union, united-nations]
     follows:
       - cal.1961-01-11.congo-3
+    part_of: cal.1961-01-11.congo-7
     c: 'Bomboko: the East subverts. Lumumba gets large sums and offers 30,000 Belgian francs a head to join his troops while Kasavubu''s government cannot pay its soldiers or clothe them; Egyptian planes bring technicians, gear and arms and take his agents on to Moscow. Kasavubu must hold the provinces, above all Leopoldville, with outside money. Dayal, Hammarskjöld''s man, is chiefly to blame.'
     n: '[[w.aapd-1961]], no. 12, 48-49. Made public: [[w.aapd-1961]]. See [[cal.1961-01-11.congo-3]]. The order: after [[cal.1961-01-11.congo-3]], the order of the talk ([[w.aapd-1961]], no. 12, 48). Names: Bomboko, Lumumba, Kasavubu, Dayal, Hammarskjöld.'
     tags: [name:bomboko-justin-marie, name:lumumba-patrice, name:kasavubu-joseph, name:dayal-rajeshwar, name:hammarskjold-dag]
@@ -6234,6 +6344,7 @@ entries:
     also: [united-nations, belgium]
     follows:
       - cal.1961-01-11.congo-4
+    part_of: cal.1961-01-11.congo-7
     c: 'Spaak: barring bilateral aid was the main error; Kasavubu had every right to it. Burgess: the United States has given much; Kasavubu must come to terms with Tshombe and not worsen relations with the UN. Bomboko, subdued, thanks him; a conference with Tshombe, proposed for Jan. 25, is likely Feb. 15. De Staercke proposes a list of the aid; Bomboko will ask Belgium to replace arms destroyed or removed, and his cabinet for the list.'
     n: '[[w.aapd-1961]], no. 12, 49-50 (Bomboko returns to Leopoldville Jan. 12; he warns that without aid the Congo falls to communism). Made public: [[w.aapd-1961]]. See [[cal.1961-01-11.congo-3]]. The order: after [[cal.1961-01-11.congo-4]], the order of the talk ([[w.aapd-1961]], no. 12, 49). Names: Spaak, Burgess, Bomboko, Kasavubu, Tshombe, de Staercke. Check: whether the conference met.'
     tags: [name:spaak-paul-henri, name:burgess-w-randolph, name:bomboko-justin-marie, name:kasavubu-joseph, name:tshombe-moise, name:de-staercke-andre-marie]
@@ -7028,6 +7139,18 @@ entries:
     c: A postal convention between the United States and Canada is signed at Ottawa Jan. 12 and at Washington Jan. 13; in force on a date to be fixed by mutual agreement.
     n: '[[w.department-of-state-bulletin]], [Feb. 13, 1961, 244](https://archive.org/details/departmentofstat441961unit/page/244/mode/1up) (Current Actions, Bilateral).'
     tags: [a:polity:us, a:polity:ca, a:place:ottawa, a:place:washington]
+  - id: cal.1961-01-12.west-germany-5
+    when: Jan. 12
+    date: '1961-01-12'
+    time: '1961-01-12T11:00:00Z'
+    time_approx: true
+    place: bonn
+    thread: west-germany
+    also: [soviet-union]
+    c: 'Adenauer receives Smirnov, with Brentano, Globke and Osterheld, from shortly after noon to 1.05 p.m. In turn: Smirnov''s leave and China; nuclear disarmament, China and India; Germany, France and Britain on arms; Berlin, disarmament and trade; relations with Moscow and Poland.'
+    n: '[[w.aapd-1961]], no. 13, 50–59. Made public: [[w.aapd-1961]]. Names: Adenauer, Smirnov, Brentano, Globke, Osterheld.'
+    tags: [name:adenauer-konrad, name:smirnov-andrei-a, name:brentano-heinrich-von, name:globke-hans, name:osterheld-horst]
+    time_zone: Europe/Berlin
   - id: cal.1961-01-12.west-germany
     when: Jan. 12
     date: '1961-01-12'
@@ -7035,6 +7158,7 @@ entries:
     place: bonn
     thread: west-germany
     also: [soviet-union]
+    part_of: cal.1961-01-12.west-germany-5
     c: 'Adenauer, with Brentano, Globke and Osterheld, receives Smirnov, who goes on two months'' leave; Adenauer begins a holiday that evening. Adenauer: a book on Red China and what Khrushchev said of China in Moscow make him fear; China''s gains were paid for in personal freedom, and beside China the Soviet Union is a liberal state. Smirnov: China''s sacrifice was worth it; tsarist Russia was far ahead of it.'
     n: '[[w.aapd-1961]], no. 13, 50-52 (from shortly after noon to 1.05 p.m.). Smirnov laughs that the weather in Moscow is now the same as in Bonn. Made public: [[w.aapd-1961]]. Names: Adenauer, Smirnov, Brentano, Globke, Osterheld, Khrushchev.'
     tags: [name:adenauer-konrad, name:smirnov-andrei-a, name:brentano-heinrich-von, name:globke-hans, name:osterheld-horst, name:khrushchev-nikita-s]
@@ -7047,6 +7171,7 @@ entries:
     also: [soviet-union, china]
     follows:
       - cal.1961-01-12.west-germany
+    part_of: cal.1961-01-12.west-germany-5
     c: 'Adenauer: China, India, Indonesia and Japan must alarm even the Soviets, as Khrushchev knows; the nuclear powers must disarm now. Adenauer has raised China with Mikoyan too. Smirnov: danger only if China and India turn nationalist, as under Chiang it would have; the Chinese party fights nationalism and will keep to the right road, and India''s Nehru is sensible; the civil war is unfinished while Chiang''s government holds to its claims. Adenauer cannot share the optimism: China develops wholly under nationalist signs.'
     n: '[[w.aapd-1961]], no. 13, 52-53 (Smirnov: the Soviet Union still helps China with billions of rubles, first ahead of India, Indonesia and the UAR). Made public: [[w.aapd-1961]]. See [[cal.1961-01-12.west-germany]]. The order: after [[cal.1961-01-12.west-germany]], the order of the talk ([[w.aapd-1961]], no. 13, 52). Names: Adenauer, Smirnov, Khrushchev, Chiang Kai-shek, Nehru, Mikoyan.'
     tags: [name:adenauer-konrad, name:smirnov-andrei-a, name:khrushchev-nikita-s, name:chiang-kai-shek, name:nehru-jawaharlal, name:mikoyan-anastas]
@@ -7058,6 +7183,7 @@ entries:
     also: [soviet-union, testing]
     follows:
       - cal.1961-01-12.west-germany-2
+    part_of: cal.1961-01-12.west-germany-5
     c: 'Smirnov: Bonn contributes little to disarmament and history shows German divisions growing faster than mushrooms. Adenauer: the Federal Republic has nothing to disarm, renounced ABC weapons at London, and would join any agreement; 1957''s London talks had agreed force levels before breaking off. Smirnov: France builds an atomic force, Bonn aiding; Britain seeks German help with rockets (Thorneycroft). Adenauer: Bonn is innocent of the French bomb; Thorneycroft''s matter is so minor he has not been told; Brentano says he has had only an informative talk with him, nothing decided.{1} Smirnov says the arms budget keeps rising. Brentano: the Federal Republic is the only state to have renounced atomic, biological and chemical weapons of its own free will. Adenauer: the public will be told in full of any decision on Thorneycroft''s matter.{2}'
     n: '[[w.aapd-1961]], no. 13, 53-55 (Smirnov says the Western powers press Bonn to arm, Adenauer that the Bundeswehr follows a plan made years ago). [[w.aapd-1961]], no. 13, 54–55. Made public: [[w.aapd-1961]]. See [[cal.1961-01-12.west-germany]]. The order: after [[cal.1961-01-12.west-germany-2]], the order of the talk ([[w.aapd-1961]], no. 13, 53). Names: Adenauer, Smirnov, Brentano, Thorneycroft.'
     src:
@@ -7074,6 +7200,7 @@ entries:
     also: [west-germany, soviet-union, testing]
     follows:
       - cal.1961-01-12.west-germany-3
+    part_of: cal.1961-01-12.west-germany-5
     c: 'Smirnov: Germany need not break with the West to normalize relations; Berlin, unsettled 16 years, cannot wait another ten. Adenauer: disarmament is the question of all questions, Germany and Berlin only annexes for the great powers; Khrushchev can go down as a man of peace; the new American administration should not at once be met with second-rank matters. Smirnov: the trade treaty counts, but at Soviet-Finnish scale; the powers'' responsibility comes from German sins. Adenauer: all are sinners.{1} Adenauer: the trade pact shows good will on both sides, and the new administration should soon begin on disarmament. Smirnov: Berlin is less than disarmament but a question of the first international rank.{2}'
     n: '[[w.aapd-1961]], no. 13, 56-58 (Smirnov: Moscow read Adenauer''s New Year telegram with particular attention and will ask him at home what to expect). [[w.aapd-1961]], no. 13, 56–58. Made public: [[w.aapd-1961]]. See [[cal.1961-01-12.west-germany]]. The order: after [[cal.1961-01-12.west-germany-3]], the order of the talk ([[w.aapd-1961]], no. 13, 56). Names: Smirnov, Adenauer, Khrushchev.'
     src:
@@ -7090,6 +7217,7 @@ entries:
     also: [soviet-union]
     follows:
       - cal.1961-01-12.berlin-and-vienna-3
+    part_of: cal.1961-01-12.west-germany-5
     c: 'Adenauer hopes the next five years of German-Soviet relations will be better, asks that Bonn no longer be painted a warmonger, and puts disarmament first. Smirnov asks of new steps in Ostpolitik. Adenauer: a better relation with Poland has long been his wish; Germany, the whole people, bears a guilt to Poland the Nazis incurred, which he feels on himself; whether anything concrete follows depends on Polish welcome, and Bonn will try to clear it up.'
     n: '[[w.aapd-1961]], no. 13, 58-59. Made public: [[w.aapd-1961]]. See [[cal.1961-01-12.west-germany]]. The order: after [[cal.1961-01-12.berlin-and-vienna-3]], the order of the talk ([[w.aapd-1961]], no. 13, 59). Names: Adenauer, Smirnov.'
     tags: [name:adenauer-konrad, name:smirnov-andrei-a]
@@ -8408,6 +8536,14 @@ entries:
     c: 'Nixon to Eisenhower: "the verdict of history will be that the country has never had an administration which set a higher standard for honesty, efficiency and dedication"; the American people "have enjoyed the best eight years in their history"; "never in this nation''s history has one man in public owed so much to another as I owe to you."'
     n: '[[w.ambrose-nixon-1987]], 628. To check: RN to DE, Jan. 15, 1961, Vice Presidential Papers (cited by [[w.ambrose-nixon-1987]], 628 n.10). Names: Nixon, Eisenhower.'
     tags: [name:nixon-richard-m, name:eisenhower-dwight-d]
+  - id: cal.1961-01-15.france
+    when: Jan. 15
+    date: '1961-01-15'
+    place: paris
+    thread: france
+    c: 'De Gaulle inaugurates the Place du Maréchal de Lattre in Paris: de Lattre a soldier, a leader and a man, great when that was hardest; he names his deeds of the war from Rethel to the Danube and the recovery of the expeditionary corps in Indochina, and salutes de Lattre''s widow.'
+    n: '[[w.gaulle-discours-et-messages-3]], 296–98. Names: de Gaulle, de Lattre.'
+    tags: [name:de-gaulle-charles, name:jean-de-lattre]
   - id: cal.1961-01-16.economy
     when: Jan. 16
     date: '1961-01-16'
@@ -9800,6 +9936,17 @@ entries:
     n: '[[w.rust-before-the-quagmire]], 255 and n.75c. Made public: [[w.rust-before-the-quagmire]] (2012). To check: Parsons to Macomber, Jan. 17 (RG 59) (cited by [[w.rust-before-the-quagmire]], 255 n.75). Names: Macomber, Mansfield, Parsons, Souvanna Phouma.'
     tags: [name:parsons-j-graham, name:souvanna-phouma, name:mansfield-mike, name:macomber-william-b-jr]
     aliases: [cal.1961-01.laos-22]
+  - id: cal.1961-01-17.west-germany-5
+    when: Jan. 17
+    date: '1961-01-17'
+    time: '1961-01-17T09:00:00Z'
+    place: bonn
+    thread: west-germany
+    also: [soviet-union]
+    c: 'Carstens receives Timoshchenko, the Soviet chargé, 10 to 10.40, on the new cultural agreement. In turn: where to negotiate and sign, the persons it covers and Speer; Berlin''s place in it.'
+    n: '[[w.aapd-1961]], no. 19, 77–81. Made public: [[w.aapd-1961]]. Names: Carstens, Timoshchenko, Speer.'
+    tags: [name:carstens-karl, name:andrei-mikhailovich-timoshchenko, name:albert-speer]
+    time_zone: Europe/Berlin
   - id: cal.1961-01-17.west-germany
     when: Jan. 17
     date: '1961-01-17'
@@ -9807,6 +9954,7 @@ entries:
     place: bonn
     thread: west-germany
     also: [soviet-union]
+    part_of: cal.1961-01-17.west-germany-5
     c: 'Carstens receives Timoshchenko, the Soviet chargé, on the new cultural agreement: Bonn would negotiate at home and sign in Moscow, its powers being hard to sort out; a clause for persons of the German cultural sphere wherever they live would bring West Berliners in without naming Berlin, which Bonn holds part of the Federal Republic. Brentano being ill and unable to see Smirnov before he left, Carstens asks that Smirnov be told Bonn would welcome, on humane grounds, Soviet consent to a pardon of Speer.'
     n: '[[w.aapd-1961]], no. 19, 77-81 and n.2 (10 to 10.40; Speer at p. 77 n.2). The press to be told only that routine matters were discussed (p. 81). Made public: [[w.aapd-1961]]. Names: Carstens, Timoshchenko, Brentano, Speer, Smirnov.'
     tags: [name:carstens-karl, name:andrei-mikhailovich-timoshchenko, name:brentano-heinrich-von, name:albert-speer, name:smirnov-andrei-a]
@@ -9819,6 +9967,7 @@ entries:
     also: [soviet-union, berlin-and-vienna]
     follows:
       - cal.1961-01-17.west-germany
+    part_of: cal.1961-01-17.west-germany-5
     c: 'Timoshchenko: the talks may well be held so, but Berlin is not federal territory and no article or clause on it can be discussed; the West Berlin Senate could apply to the Soviet Embassy in East Berlin; start soon and take up Berlin later. Carstens: that would have the Senate accept the Soviet view; Bonn wants a practical, mutually acceptable way, not a ruling on Berlin, and asks Soviet thoughts.{1} Carstens: some two million people live in West Berlin, and every other Federal treaty names it.{2}'
     n: '[[w.aapd-1961]], no. 19, 78-81. [[w.aapd-1961]], no. 19, 79. Made public: [[w.aapd-1961]]. See [[cal.1961-01-17.west-germany]]. The order: after [[cal.1961-01-17.west-germany]], the order of the talk ([[w.aapd-1961]], no. 19, 79). Names: Timoshchenko, Carstens.'
     src:
@@ -9827,6 +9976,15 @@ entries:
         - 'w.aapd-1961 no. 19, 78-81: 1'
         - 'w.aapd-1961 no. 19, 79: 2'
     tags: [name:andrei-mikhailovich-timoshchenko, name:carstens-karl]
+  - id: cal.1961-01-17.pakistan
+    when: Jan. 17
+    date: '1961-01-17'
+    place: bonn
+    thread: pakistan
+    also: [west-germany, china]
+    c: 'Ayub Khan talks with Adenauer, with von Merkatz, von Trützschler, von Braun and Osterheld, and Shoaib, Zia ud-Din and Rabb. In turn: Pakistan''s reforms and need of German help; Germany, NATO and Pakistan against Russia and China; Turkey, gifts and Japan; China''s rise; China, Indonesia and Russia.'
+    n: '[[w.aapd-1961]], no. 20, 81–85. Made public: [[w.aapd-1961]]. Names: Ayub Khan, von Merkatz, von Trützschler, Adenauer, Merkatz, Trützschler, Braun, Osterheld, Shoaib, Zia ud-Din, von Braun, Rabb.'
+    tags: [name:ayub-khan-mohammad, name:adenauer-konrad, name:merkatz-hans-joachim-von, name:heinz-trutzschler-von-falkenstein, name:sigismund-von-braun, name:osterheld-horst, name:shoaib-mohammed, name:mian-zia-ud-din, name:m-rabb, name:merkatz-hans-joachim-von, name:heinz-trutzschler-von-falkenstein]
   - id: cal.1961-01-17.south-asia
     when: Jan. 17
     date: '1961-01-17'
@@ -9834,6 +9992,7 @@ entries:
     place: bonn
     thread: pakistan
     also: [west-germany, europe-and-the-alliance]
+    part_of: cal.1961-01-17.pakistan
     c: 'Ayub Khan with Adenauer (with von Merkatz, von Trützschler, von Braun and Osterheld, and Shoaib, Zia ud-Din and Rabb): Pakistan faces gigantic reforms, lives close to communism and asks German help; save Turkey and Pakistan the West has no firm ground in Asia; India will never stand by it. Adenauer: a great pillar against communism; the talks will satisfy.'
     n: '[[w.aapd-1961]], no. 20, 81-82. Made public: [[w.aapd-1961]]. Names: Ayub Khan, Adenauer, von Merkatz, Shoaib, Zia ud-Din, von Trützschler, von Braun, Osterheld, Rabb.'
     tags: [name:ayub-khan-mohammad, name:adenauer-konrad, name:merkatz-hans-joachim-von, name:shoaib-mohammed, name:mian-zia-ud-din, name:heinz-trutzschler-von-falkenstein, name:sigismund-von-braun, name:osterheld-horst, name:m-rabb]
@@ -9846,6 +10005,7 @@ entries:
     also: [west-germany, europe-and-the-alliance]
     follows:
       - cal.1961-01-17.south-asia
+    part_of: cal.1961-01-17.pakistan
     c: 'Ayub: only Germany in the West and Japan in the East, strong, can stop Russia and China; unconditional surrender was the greatest political error. Germany stays with the West; its strength, backed by America, is the free world''s safety; Pakistan, between Russia, China and India, is vital. Adenauer agrees: NATO needs reform with the Americans leading far more; he will tell Kennedy of the economic weapon Russia would gain.'
     n: '[[w.aapd-1961]], no. 20, 82-84. Made public: [[w.aapd-1961]]. See [[cal.1961-01-17.south-asia]]. The order: after [[cal.1961-01-17.south-asia]], the order of the talk ([[w.aapd-1961]], no. 20, 82). Names: Ayub Khan, Adenauer, Kennedy.'
     tags: [name:ayub-khan-mohammad, name:adenauer-konrad, name:kennedy-john-f]
@@ -9857,6 +10017,7 @@ entries:
     also: [west-germany, japan, china]
     follows:
       - cal.1961-01-17.south-asia-2
+    part_of: cal.1961-01-17.pakistan
     c: 'Adenauer names Turkey, calmer at home but in great economic straits, and gives Ayub an ambulance boat, a printing press for schoolbooks and a camera spyglass. Ayub: leading Japanese say Japan lacks religion and a central figure. Adenauer warns of Red Chinese infiltration and asks of Yoshida''s view that China is overrated.'
     n: '[[w.aapd-1961]], no. 20, 83-84. Made public: [[w.aapd-1961]]. See [[cal.1961-01-17.south-asia]]. The order: after [[cal.1961-01-17.south-asia-2]], the order of the talk ([[w.aapd-1961]], no. 20, 83). Names: Adenauer, Ayub Khan, Yoshida.'
     tags: [name:adenauer-konrad, name:ayub-khan-mohammad, name:yoshida-shigeru]
@@ -9868,6 +10029,7 @@ entries:
     also: [soviet-union, testing, pakistan]
     follows:
       - cal.1961-01-17.south-asia-3
+    part_of: cal.1961-01-17.pakistan
     c: 'Ayub: Yoshida judges China by the years Japan overran a third of it; now communist, hard-working, deeply cultured and fast rising, it will in 25-30 years be immense and, with 20-30 million more a year, expand to Thailand, Malaya, perhaps Australia, and in 30-40 years Siberia. Those who talk with Zhou Enlai and Mao are drawn by their culture. Mao''s saying nuclear war holds no terror shows its resolve; the Russians, he thinks, begin to see it and turn to the Near East and Africa for a counterweight; China would never join disarmament.'
     n: '[[w.aapd-1961]], no. 20, 84. Made public: [[w.aapd-1961]]. See [[cal.1961-01-17.south-asia]]. The order: after [[cal.1961-01-17.south-asia-3]], the order of the talk ([[w.aapd-1961]], no. 20, 84). Names: Ayub Khan, Mao Zedong, Zhou Enlai, Yoshida.'
     tags: [name:ayub-khan-mohammad, name:mao-zedong, name:zhou-enlai, name:yoshida-shigeru]
@@ -9879,6 +10041,7 @@ entries:
     also: [indonesia, soviet-union, pakistan]
     follows:
       - cal.1961-01-17.china-2
+    part_of: cal.1961-01-17.pakistan
     c: 'Ayub: Indonesia, lately visited, has Russian arms, some made in China; its people say the Chinese-built jets are much better made. China would not let Russia have a reasonable coexistence and would push it into reckless acts. Adenauer, recalling Khrushchev''s admission of the danger in Moscow: frightening, but no people can bear such pressure long; China will remain a great worry but cannot keep its pace.'
     n: '[[w.aapd-1961]], no. 20, 85. Made public: [[w.aapd-1961]]. See [[cal.1961-01-17.south-asia]]. The order: after [[cal.1961-01-17.china-2]], the order of the talk ([[w.aapd-1961]], no. 20, 85). Names: Ayub Khan, Adenauer, Khrushchev.'
     tags: [name:ayub-khan-mohammad, name:adenauer-konrad, name:khrushchev-nikita-s]
@@ -11602,6 +11765,15 @@ entries:
     c: 'De Gaulle''s farewell to Eisenhower, President of the United States: almost twenty years have only raised his esteem and friendship; the good understanding between them, which he lays to the friendship of France and the United States, their common ideal and their personal ties, which they will keep if Eisenhower wishes.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 25. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Eisenhower.'
     tags: [name:de-gaulle-charles, name:eisenhower-dwight-d]
+  - id: cal.1961-01-18.europe-and-the-alliance-5
+    when: Jan. 18
+    date: '1961-01-18'
+    place: paris
+    thread: europe-and-the-alliance
+    also: [france]
+    c: 'At the Élysée de Gaulle toasts Amory Houghton, leaving after four years as American ambassador: few have seen and shared in so many diplomatic events of such reach in peacetime; he owed his success too to Eisenhower, "my friend of long standing", and to the ties of the two countries.'
+    n: '[[w.gaulle-discours-et-messages-3]], 298–99. Names: de Gaulle, Houghton, Eisenhower.'
+    tags: [name:de-gaulle-charles, name:houghton-amory, name:eisenhower-dwight-d]
   - id: cal.1961-01-19.laos
     when: Jan. 19
     date: '1961-01-19'
@@ -13208,7 +13380,7 @@ entries:
     place: bonn
     thread: berlin-and-vienna
     also: [west-germany, soviet-union, trade]
-    c: 'Sachs, drafted by Hebich, against Senator Klein''s Berlin wishes: the three Western embassies, told after the Dec. 31 signing, showed satisfaction and need not be asked to consent; they think a Berlin clause in the ratification law no matter of theirs, and Britain and France would think it wrong. the treaty texts can go to the Allies with or without the clause; Klein''s claim that the British agreed is unexplained.'
+    c: 'Sachs, drafted by Hebich, against Senator Klein''s Berlin wishes: the three Western embassies, told after the Dec. 31 signing, showed satisfaction and need not be asked to consent; they think a Berlin clause in the ratification law no matter of theirs, and Britain and France would think it wrong. the treaty texts can go to the Allies with or without the clause; Klein''s claim that the British agreed is unexplained. Also: Department 7''s case on a clause and what is left to settle.'
     n: '[[w.aapd-1961]], no. 22, 88-89. Made public: [[w.aapd-1961]]. Names: Sachs, Hebich, Klein. Check: Klein''s first name.'
     tags: [name:hans-georg-sachs, name:norbert-hebich, name:gunter-klein]
   - id: cal.1961-01-20.berlin-and-vienna-2
@@ -13217,21 +13389,29 @@ entries:
     place: bonn
     thread: berlin-and-vienna
     also: [west-germany, soviet-union, trade]
-    follows:
-      - cal.1961-01-20.berlin-and-vienna
+    part_of: cal.1961-01-20.berlin-and-vienna
     c: 'Sachs, citing Department 7: with a clause the Soviets would call it bad faith, might return the letter on the area of application or dispute it and hamper Berlin firms, and would be harder to bring to a Berlin formula in the cultural talks. Abteilung 4 agrees. Whether Berlin needs the clause for a legal basis, as Klein''s side holds, to be settled; Referat 500 inclines that printing Scherpenberg''s letter in the law gazette and extending the consent to the annexes would do.{1} Department 7 had set these arguments out on Jan. 13 in a memorandum by Reinkemeyer.{2}'
-    n: '[[w.aapd-1961]], no. 22, 89-90. [[w.aapd-1961]], no. 22, 89 and n.8. Made public: [[w.aapd-1961]]. See [[cal.1961-01-20.berlin-and-vienna]]. The order: after [[cal.1961-01-20.berlin-and-vienna]], the memorandum''s own order ([[w.aapd-1961]], no. 22, 89). Names: Sachs, Klein, van Scherpenberg.'
+    n: '[[w.aapd-1961]], no. 22, 89-90. [[w.aapd-1961]], no. 22, 89 and n.8. Made public: [[w.aapd-1961]]. See [[cal.1961-01-20.berlin-and-vienna]]. Names: Sachs, Klein, van Scherpenberg.'
     src:
       c: b2937462
       rows:
         - 'w.aapd-1961 no. 22, 89-90: 1'
         - 'w.aapd-1961 no. 22, 89 and n.8: 2'
     tags: [name:hans-georg-sachs, name:gunter-klein, name:scherpenberg-albert-h-van, name:hans-albert-reinkemeyer]
+  - id: cal.1961-01-20.berlin-and-vienna-8
+    when: Jan. 20
+    date: '1961-01-20'
+    thread: berlin-and-vienna
+    also: [west-germany]
+    c: 'Carstens, Duckwitz, Northe, Ritter, Reinkemeyer, Forster and Rückriegel meet all day at Maria Laach on Germany and Berlin. In turn: the basis of a new Western peace plan; its contents; a separate Soviet-GDR treaty; Berlin; the East-West position and next steps with the Americans.'
+    n: '[[w.aapd-1961]], no. 23, 90–100. Made public: [[w.aapd-1961]]. Names: Carstens, Duckwitz, Northe, Ritter, Reinkemeyer, Forster, Rückriegel. Check: the place field, the gazetteer lacking Maria Laach.'
+    tags: [name:carstens-karl, name:duckwitz-georg-ferdinand, name:heinrich-northe, name:joachim-friedrich-ritter, name:hans-albert-reinkemeyer, name:hermann-w-forster, name:helmut-ruckriegel, ok:fields-place]
   - id: cal.1961-01-20.berlin-and-vienna-3
     when: Jan. 20
     date: '1961-01-20'
     thread: berlin-and-vienna
     also: [west-germany]
+    part_of: cal.1961-01-20.berlin-and-vienna-8
     c: 'Carstens, Duckwitz, Northe, Ritter, Reinkemeyer, Forster and Rückriegel meet all day on Germany and Berlin, for coming talks with the new American administration. Agreed: Berlin can be settled only within a German solution; the Geneva Western peace plan of 1959 should stay the basis, rewritten, renamed and shorter (four stages to three or two), its tie of reunification to disarmament and security kept.'
     n: '[[w.aapd-1961]], no. 23, 90-93 (at the Seehotel, Maria Laach, p. 91 n.3; Brentano writes "right" beside the paragraph on the plan''s merit, p. 92 n.5). Recorded by Carstens on Jan. 21. Made public: [[w.aapd-1961]]. Names: Carstens, Duckwitz, Northe, Ritter, Reinkemeyer, Forster, Rückriegel. Check: the place field, the gazetteer lacking Maria Laach.'
     tags: [name:carstens-karl, name:duckwitz-georg-ferdinand, name:heinrich-northe, name:joachim-friedrich-ritter, name:hans-albert-reinkemeyer, name:hermann-w-forster, name:helmut-ruckriegel]
@@ -13242,6 +13422,7 @@ entries:
     also: [west-germany]
     follows:
       - cal.1961-01-20.berlin-and-vienna-3
+    part_of: cal.1961-01-20.berlin-and-vienna-8
     c: 'Maria Laach, proposed for the new plan: a plebiscite in the first stage, one German state or two; Greater Berlin in stage one; a mixed committee for an election law only, renamed; disarmament by general reference; security perhaps apart; the four powers, perhaps with two neutrals, not the UN, to supervise; publish it, with a short version, before giving it to the Soviets. Brentano marks passages "right" and "Yes".{1} The old plan''s mixed committee, 25 from the Federal Republic and 10 from the zone, is held to carry dangers.{2}'
     n: '[[w.aapd-1961]], no. 23, 92-93 and nn.8, 10 (nn.8, 10). Made public: [[w.aapd-1961]]. See [[cal.1961-01-20.berlin-and-vienna-3]]. The order: after [[cal.1961-01-20.berlin-and-vienna-3]], the order of the discussion ([[w.aapd-1961]], no. 23, 92). Names: Brentano.'
     src:
@@ -13257,6 +13438,7 @@ entries:
     also: [west-germany, soviet-union, east-germany]
     follows:
       - cal.1961-01-20.berlin-and-vienna-4
+    part_of: cal.1961-01-20.berlin-and-vienna-8
     c: 'Maria Laach, on a separate Soviet-GDR treaty, the group holds: no counter-principles; no Western treaty with the Federal Republic for all Germany, which would look like two states; no break with Moscow or hope in economic measures; a Western démarche if it is seriously planned; a plebiscite in the Federal Republic weighed, no view reached. Carstens orders a report from the Washington Embassy on the background of the American idea. Brentano queries the passage on the Republic acting for all Germany.'
     n: '[[w.aapd-1961]], no. 23, 93-96 (p. 94 n.16). A separate treaty could give some nonaligned states arguments for recognizing the zone. Made public: [[w.aapd-1961]]. See [[cal.1961-01-20.berlin-and-vienna-3]]. The order: after [[cal.1961-01-20.berlin-and-vienna-4]], the order of the discussion ([[w.aapd-1961]], no. 23, 93). Names: Brentano, Carstens.'
     tags: [name:brentano-heinrich-von, name:carstens-karl]
@@ -13267,6 +13449,7 @@ entries:
     also: [west-germany]
     follows:
       - cal.1961-01-20.berlin-and-vienna-5
+    part_of: cal.1961-01-20.berlin-and-vienna-8
     c: 'Maria Laach, on Berlin, agreed: keep the Greater Berlin proposal in new dress against the Soviet free city and never accept a narrowing to West Berlin; the Western interim offer of 1959, as improved, is bearable but doubtful now and not to be proposed for the present; the summit''s essential conditions for West Berlin stand, among them Allied rights and troops, four-power agreement, access and ties with the Federal Republic.'
     n: '[[w.aapd-1961]], no. 23, 96-99 (the conditions a-i; also rejected, UN protection, West Berlin as eleventh Land or a free city under Allied guard, and full incorporation). Made public: [[w.aapd-1961]]. See [[cal.1961-01-20.berlin-and-vienna-3]]. The order: after [[cal.1961-01-20.berlin-and-vienna-5]], the order of the discussion ([[w.aapd-1961]], no. 23, 96).'
   - id: cal.1961-01-20.berlin-and-vienna-7
@@ -13276,6 +13459,7 @@ entries:
     also: [west-germany, soviet-union]
     follows:
       - cal.1961-01-20.berlin-and-vienna-6
+    part_of: cal.1961-01-20.berlin-and-vienna-8
     c: 'Maria Laach concludes: the Soviets are militarily stronger in rockets than in 1959 but weaker within the bloc (food, the quarrel with China), Khrushchev probably weaker; no more reason to concede than then, concessions to come out last. Brentano to put an East-West analysis and some ideas to the Americans; expect US-Soviet contacts, a new working group, a four-power commission; a summit not yet. Brentano asks Duckwitz for consultation on p. 11.'
     n: '[[w.aapd-1961]], no. 23, 99-100. Made public: [[w.aapd-1961]]. See [[cal.1961-01-20.berlin-and-vienna-3]]. The order: after [[cal.1961-01-20.berlin-and-vienna-6]], the order of the record ([[w.aapd-1961]], no. 23, 99). Names: Khrushchev, Brentano, Duckwitz.'
     tags: [name:khrushchev-nikita-s, name:brentano-heinrich-von, name:duckwitz-georg-ferdinand]
@@ -13321,6 +13505,19 @@ entries:
     also: [economy]
     c: The Bundesbank cuts the discount rate again, to 3.5 percent.
     n: '[[w.aapd-1961]], no. 56, 238 n.19.'
+  - id: cal.1961-01-20.france
+    when: Jan. 20
+    date: '1961-01-20'
+    place: paris
+    thread: france
+    c: Prime Minister Debré answers Paul Reynaud's letter proposing automatic dissolution in the Constitution, setting out the advantages of the system adopted in 1958. Some politicians, Charles Hernu of the PSU among them, are urging election of the President by universal suffrage.{1} A campaign for a "truly presidential" regime is taking shape.{2}
+    n: '[[w.gaulle-discours-et-messages-3]], 322 n.1. Names: Debré, Reynaud, Hernu. Check: the place.'
+    src:
+      c: 301f3dfc
+      rows:
+        - 'w.gaulle-discours-et-messages-3 322 n.1: 1, 2'
+    gloss: 'The editors (1970): the campaign for a "truly presidential" regime seems aimed at loosening the limits set in 1958 on members'' right of initiative ([[w.gaulle-discours-et-messages-3]], 322 n.1).'
+    tags: [name:debre-michel, name:reynaud-paul, name:charles-hernu]
   - id: cal.1961-01-21.governors-ct
     when: Jan. 21
     date: '1961-01-21'
@@ -14647,6 +14844,17 @@ entries:
     c: The United States and Panama, by exchange of notes at Washington, agree on investment guaranties against inconvertibility and against losses from expropriation and war, under section 413(b)(4) of the Mutual Security Act of 1954. In force on Panama's note that it has ratified.
     n: '[[w.department-of-state-bulletin]], [Feb. 13, 1961, 244](https://archive.org/details/departmentofstat441961unit/page/244/mode/1up) (Current Actions, Bilateral; 68 Stat. 847; 22 U.S.C. 1933).'
     tags: [a:polity:us, a:polity:pa, a:place:washington]
+  - id: cal.1961-01-23.france-2
+    when: Jan. 23
+    date: '1961-01-23'
+    time: '1961-01-23T15:30:00Z'
+    place: bonn
+    thread: france
+    also: [west-germany, africa-algeria-morocco]
+    c: 'Adenauer receives Ambassador Seydoux, with Osterheld, 4.30 to 5.15 p.m. In turn: the referendum and Algeria; Smirnov, Khrushchev and Berlin; Poland, the EEC and de Gaulle''s aims in the former colonies.'
+    n: '[[w.aapd-1961]], no. 25, 106–109. Made public: [[w.aapd-1961]]. Names: Adenauer, Seydoux, Osterheld, de Gaulle, Smirnov, Khrushchev.'
+    tags: [name:adenauer-konrad, name:seydoux-de-clausonne-francois-fornier, name:osterheld-horst, name:de-gaulle-charles, name:smirnov-andrei-a, name:khrushchev-nikita-s]
+    time_zone: Europe/Berlin
   - id: cal.1961-01-23.france
     when: Jan. 23
     date: '1961-01-23'
@@ -14654,6 +14862,7 @@ entries:
     place: bonn
     thread: france
     also: [africa-algeria-morocco, west-germany]
+    part_of: cal.1961-01-23.france-2
     c: 'Adenauer receives Seydoux, with Osterheld: the referendum is a great success for de Gaulle, but what next, with FLN terror reviving? Seydoux, dismayed: de Gaulle imagines an independent Algeria closely tied to France and Europe; Abbas and the GPRA have given differing statements; the Eastern bloc wants no calm. Seydoux speaks of de Gaulle''s trust in Joxe since 1943, and of Couve de Murville and Reynaud. Adenauer: it stirs unrest elsewhere too, the Congo; he will discuss Algeria in Paris.'
     n: '[[w.aapd-1961]], no. 25, 106-107 (4.30 to 5.15 p.m.). Seydoux calls Algeria a terrible task, its 1.2 million Europeans unable to see that times change; Adenauer agrees and will help de Gaulle where he can (p. 109). Made public: [[w.aapd-1961]]. Names: Adenauer, Seydoux, Osterheld, de Gaulle, Abbas, Joxe, Couve de Murville, Reynaud.'
     tags: [name:adenauer-konrad, name:seydoux-de-clausonne-francois-fornier, name:osterheld-horst, name:de-gaulle-charles, name:abbas-ferhat, name:louis-joxe, name:couve-de-murville-maurice, name:reynaud-paul]
@@ -14666,6 +14875,7 @@ entries:
     also: [france, soviet-union, berlin-and-vienna]
     follows:
       - cal.1961-01-23.france
+    part_of: cal.1961-01-23.france-2
     c: 'Adenauer tells Seydoux of Smirnov: teasing first, then pleased at the trade pact; he told Smirnov that Khrushchev should talk to Washington, starting with controlled disarmament, not Berlin, a second-rank question. Seydoux reported nothing changed but a friendlier manner. Adenauer: the Russians, if wise, will be calmer; he would not say no Berlin crisis in 1961: Khrushchev told Kroll he would wait till February, or April if Washington seriously asked, but changes his mind fast. De Gaulle, Seydoux says, is well, though the conduct of Juin and Valluy has told on him.'
     n: '[[w.aapd-1961]], no. 25, 107-108. Made public: [[w.aapd-1961]]. See [[cal.1961-01-23.france]]. The order: after [[cal.1961-01-23.france]], the order of the talk ([[w.aapd-1961]], no. 25, 107). Names: Adenauer, Seydoux, Smirnov, Khrushchev, Kroll, de Gaulle, Juin, Valluy.'
     tags: [name:adenauer-konrad, name:seydoux-de-clausonne-francois-fornier, name:smirnov-andrei-a, name:khrushchev-nikita-s, name:kroll-hans-s, name:de-gaulle-charles, name:juin-alphonse-p, name:valluy-jean-e]
@@ -14677,6 +14887,7 @@ entries:
     also: [france, european-community]
     follows:
       - cal.1961-01-23.west-germany
+    part_of: cal.1961-01-23.france-2
     c: Seydoux asks about Poland; Adenauer says the papers are full of it. Lübke would be glad to be invited to Paris; Seydoux to tell Paris at once. Both are content enough with EEC progress; Seydoux had a fairly reassuring talk with Erhard on his articles. They speak of the generals' talks, Nyerere's visit, Ayub's, Queen Elizabeth II in India, de Gaulle's aim of British-like ties with former colonies.
     n: '[[w.aapd-1961]], no. 25, 108-109. Seydoux''s African counselors: one already Ivory Coast ambassador to Bonn, Gabon''s soon. Made public: [[w.aapd-1961]]. See [[cal.1961-01-23.france]]. The order: after [[cal.1961-01-23.west-germany]], the order of the talk ([[w.aapd-1961]], no. 25, 108). Names: Seydoux, Adenauer, Lübke, Erhard, Nyerere, Ayub Khan, Queen Elizabeth II, de Gaulle.'
     tags: [name:seydoux-de-clausonne-francois-fornier, name:adenauer-konrad, name:lubke-heinrich, name:erhard-ludwig, name:nyerere-julius-k, name:ayub-khan-mohammad, name:queen-elizabeth-ii, name:de-gaulle-charles]
@@ -16520,7 +16731,7 @@ entries:
     date: '1961-01-25'
     place: west-berlin
     thread: berlin-and-vienna
-    c: 'Kempff: the Berlin Senate and every private and official body watch the commuters from the East closely and politically. Inquiries show last year''s rise comes only from the labour markets; no one now believes the zone steers an infiltration, and Klein agrees. It needs no commuters to learn of West Berlin production; large firms cap their share, the Berlin worker is no communist, and the city is a village where people know one another.'
+    c: 'Kempff: the Berlin Senate and every private and official body watch the commuters from the East closely and politically. Inquiries show last year''s rise comes only from the labour markets; no one now believes the zone steers an infiltration, and Klein agrees. It needs no commuters to learn of West Berlin production; large firms cap their share, the Berlin worker is no communist, and the city is a village where people know one another. Also: the zone''s handling of the commuters and an SED pamphlet on the border.'
     n: '[[w.aapd-1961]], no. 27, 111-113 (the telegram''s Federal representative, named Klein in n.4; sent 2 p.m.). Made public: [[w.aapd-1961]]. Names: Kempff, Klein. Check: the editors name the Federal representative Günter Klein, whom their index gives as Berlin''s representative to the Federation.'
     tags: [name:gunther-kempff, name:gunter-klein, ok:fields-time]
   - id: cal.1961-01-25.berlin-and-vienna-2
@@ -16528,10 +16739,9 @@ entries:
     date: '1961-01-25'
     place: west-berlin
     thread: berlin-and-vienna
-    follows:
-      - cal.1961-01-25.berlin-and-vienna
+    part_of: cal.1961-01-25.berlin-and-vienna
     c: 'Kempff: commuting vexes the zone, which forgoes heavy measures because East Berlin workers would leave for good more readily than the farmers of spring 1960; it relies on patient indoctrination, in hope of the children. An internal SED pamphlet for Potsdam agitators, "How do we solve the border problem?", has been sent on to Bonn.'
-    n: '[[w.aapd-1961]], no. 27, 113-114. Made public: [[w.aapd-1961]]. See [[cal.1961-01-25.berlin-and-vienna]]. The order: after [[cal.1961-01-25.berlin-and-vienna]], the order of the telegram ([[w.aapd-1961]], no. 27, 113). Names: Kempff.'
+    n: '[[w.aapd-1961]], no. 27, 113-114. Made public: [[w.aapd-1961]]. See [[cal.1961-01-25.berlin-and-vienna]]. Names: Kempff.'
     tags: [name:gunther-kempff]
   - id: cal.1961-01-25.europe-and-the-alliance-8
     when: Jan. 25
@@ -17267,12 +17477,22 @@ entries:
     c: Carstens notes for Brentano that Blankenhorn reports France proposes the second half of May or June for Lübke's visit, to be kept secret for now.
     n: '[[w.aapd-1961]], no. 25, 108 n.16. Made public: [[w.aapd-1961]]. To check: Carstens''s note of Jan. 26, 1961 on the date of Lübke''s visit, B 1 (Ministerbüro), Bd. 6, PA/AA (cited by [[w.aapd-1961]], no. 25, 108 n.16). Names: Carstens, Brentano, Blankenhorn, Lübke.'
     tags: [name:carstens-karl, name:brentano-heinrich-von, name:blankenhorn-herbert, name:lubke-heinrich]
+  - id: cal.1961-01-26.europe-and-the-alliance-7
+    when: Jan. 26
+    date: '1961-01-26'
+    place: paris
+    thread: europe-and-the-alliance
+    also: [defense]
+    c: 'Norstad briefs the NATO Council at his headquarters on the nuclear potential. In turn: the stocks and plans; quick reaction, custody and delegation; targets and new missiles; control of the decision to use, with Spaak.'
+    n: '[[w.aapd-1961]], no. 28, 114–118. Made public: [[w.aapd-1961]]. Names: Norstad, Spaak.'
+    tags: [name:norstad-lauris, name:spaak-paul-henri]
   - id: cal.1961-01-26.europe-and-the-alliance-3
     when: Jan. 26
     date: '1961-01-26'
     place: paris
     thread: europe-and-the-alliance
     also: [defense]
+    part_of: cal.1961-01-26.europe-and-the-alliance-7
     c: 'Norstad, at his headquarters, briefs the NATO Council, after a delay for Spaak''s illness, on the nuclear potential: nuclear weapons first planned for in MC 48 in 1954, then few; types and performance; only carriers and launchers counted, warhead numbers dodged; 1963-66 figures mere planning. Gregh praises the coming three-year review; Norstad is less hopeful. A chart shows warhead stores crowded in the Federal Republic, Benelux and eastern England.'
     n: '[[w.aapd-1961]], no. 28, 114-115 (Walther''s telegram, sent 8 p.m.). Made public: [[w.aapd-1961]]. Names: Norstad, Gregh, Spaak.'
     tags: [name:norstad-lauris, name:francois-didier-gregh, name:spaak-paul-henri, ok:fields-time]
@@ -17284,6 +17504,7 @@ entries:
     also: [defense, west-germany]
     follows:
       - cal.1961-01-26.europe-and-the-alliance-3
+    part_of: cal.1961-01-26.europe-and-the-alliance-7
     c: 'Norstad: a quick reaction force ready in 15 minutes; target plans kept current, crews trained on set targets, chiefs of staff told only personally and in part; subordinates get set warheads for set areas; use and targets of 8-inch howitzers (from 2,400 m) must be widely delegated; a U.S. custodian at Dortmund; a warhead the President releases is mere material until NATO orders its use.'
     n: '[[w.aapd-1961]], no. 28, 115-116 (asked by the French delegate and by Walther). Made public: [[w.aapd-1961]]. See [[cal.1961-01-26.europe-and-the-alliance-3]]. The order: after [[cal.1961-01-26.europe-and-the-alliance-3]], the order of the telegram ([[w.aapd-1961]], no. 28, 115). Names: Norstad.'
     tags: [name:norstad-lauris]
@@ -17295,6 +17516,7 @@ entries:
     also: [defense]
     follows:
       - cal.1961-01-26.europe-and-the-alliance-4
+    part_of: cal.1961-01-26.europe-and-the-alliance-7
     c: 'Norstad: 700 targets lie over 300 miles behind the Iron Curtain, 80 percent at 300-700; best, submarine and mobile land MRBMs; a new U.S. missile, not Polaris, on a truck disguised as commercial, from 1964/65: 300-1,500 miles, up to 200 kt, four men, fired in under two minutes, aimed and released from a central post, disarmable in flight, $700,000 each if over 600 are made.'
     n: '[[w.aapd-1961]], no. 28, 116-117 and n.6 (Carstens asks on the margin about its accuracy). Made public: [[w.aapd-1961]]. See [[cal.1961-01-26.europe-and-the-alliance-3]]. The order: after [[cal.1961-01-26.europe-and-the-alliance-4]], the order of the telegram ([[w.aapd-1961]], no. 28, 116). Names: Norstad.'
     tags: [name:norstad-lauris]
@@ -17306,6 +17528,7 @@ entries:
     also: [defense]
     follows:
       - cal.1961-01-26.europe-and-the-alliance-5
+    part_of: cal.1961-01-26.europe-and-the-alliance-7
     c: 'Spaak: Herter''s December proposal already allowed Polaris on land, so the new administration must first propose anew; responsibility for the decision to use atomic weapons must be fixed. Norstad: urgent now; the military control is complete, the political decision is for governments. A list of cases might be agreed beforehand, he adds. Spaak, closing: an enemy nuclear attack must be answered automatically, a conventional war needs a decision on first use.'
     n: '[[w.aapd-1961]], no. 28, 117-118. Made public: [[w.aapd-1961]]. See [[cal.1961-01-26.europe-and-the-alliance-3]]. The order: after [[cal.1961-01-26.europe-and-the-alliance-5]], the order of the telegram ([[w.aapd-1961]], no. 28, 117). Names: Spaak, Norstad, Herter.'
     tags: [name:spaak-paul-henri, name:norstad-lauris, name:herter-christian-a]
@@ -18156,7 +18379,7 @@ entries:
     place: bonn
     thread: west-germany
     also: [testing, europe-and-the-alliance]
-    c: 'Carstens instructs Grewe for Rusk: begin from the world situation, the Soviet-bloc threat, the struggle for the neutrals of Africa, Asia and now South America, and arms enough to destroy most of the earth. Controlled disarmament is central; progress would also help Germany and Berlin. Control is indispensable, the balance of forces must not shift against the West, first steps such as ending atomic tests would serve, zones of reduced armament such as Rapacki''s are dangerous and excluded, the West should take the initiative.'
+    c: 'Carstens instructs Grewe for Rusk: begin from the world situation, the Soviet-bloc threat, the struggle for the neutrals of Africa, Asia and now South America, and arms enough to destroy most of the earth. Controlled disarmament is central; progress would also help Germany and Berlin. Control is indispensable, the balance of forces must not shift against the West, first steps such as ending atomic tests would serve, zones of reduced armament such as Rapacki''s are dangerous and excluded, the West should take the initiative. Also in turn: Germany''s division and a staged solution; Berlin; Moscow and the neutrals; France, NATO, Britain and the Six; the United States and the balance of payments.'
     n: '[[w.aapd-1961]], no. 29, 118-119. Sent Jan. 28 at 14.25, for Grewe alone (p. 118). Made public: [[w.aapd-1961]]. Names: Carstens, Grewe, Rusk. Check: the place.'
     tags: [name:carstens-karl, name:grewe-wilhelm, name:rusk-dean]
   - id: cal.1961-01-27.berlin-and-vienna
@@ -18165,10 +18388,9 @@ entries:
     place: bonn
     thread: berlin-and-vienna
     also: [west-germany, soviet-union, east-germany]
-    follows:
-      - cal.1961-01-27.west-germany-2
+    part_of: cal.1961-01-27.west-germany-2
     c: 'Carstens, for Rusk: Germany''s division breaks the law and breeds crises, Berlin''s troubles flow from it, and Berlin has no lasting solution without the German question. A solution can only be staged and tied to disarmament and European security; the 1959 Geneva plan was too complicated to use. The West must always demand self-determination; the "GDR" is a puppet that would collapse without Soviet support; non-recognition is a bulwark against communism, as when Sékou Touré was stopped at the last moment from relations with it.'
-    n: '[[w.aapd-1961]], no. 29, 119-120. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-01-27.west-germany-2]], one telegram, its order. Names: Carstens, Rusk, Touré. Check: the place.'
+    n: '[[w.aapd-1961]], no. 29, 119-120. Made public: [[w.aapd-1961]]. Names: Carstens, Rusk, Touré. Check: the place.'
     tags: [name:carstens-karl, name:rusk-dean, name:sekou-toure]
   - id: cal.1961-01-27.berlin-and-vienna-2
     when: Jan. 27
@@ -18178,6 +18400,7 @@ entries:
     also: [west-germany]
     follows:
       - cal.1961-01-27.berlin-and-vienna
+    part_of: cal.1961-01-27.west-germany-2
     c: 'Carstens on Berlin: an isolated solution is unthinkable save on the two-states premise Bonn rejects; the present state is better than any now attainable, occupation rights being original and complete, keeping the German question open, securing the Western troops and the NATO guarantee, and wanted by the Berliners. Bonn would still discuss Berlin''s reunification, though it expects nothing from it, perhaps for tactics.'
     n: '[[w.aapd-1961]], no. 29, 121. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-01-27.berlin-and-vienna]], one telegram, its order. Names: Carstens. Check: the place.'
     tags: [name:carstens-karl]
@@ -18189,6 +18412,7 @@ entries:
     also: [soviet-union, foreign-aid]
     follows:
       - cal.1961-01-27.berlin-and-vienna-2
+    part_of: cal.1961-01-27.west-germany-2
     c: 'Carstens on Moscow and the neutrals: relations are burdened by Germany and Berlin; Bonn keeps trying, as with the new trade agreement, which includes Berlin in fact, and cultural talks soon. It aids Africa and Asia as an example of reconstruction without colonial aims or political conditions, is about to provide some 4 billion marks of development aid, holds money alone not enough, and will work with others, the new OECD included.'
     n: '[[w.aapd-1961]], no. 29, 122. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-01-27.berlin-and-vienna-2]], one telegram, its order. Names: Carstens. Check: the place.'
     tags: [name:carstens-karl]
@@ -18200,6 +18424,7 @@ entries:
     also: [west-germany, france, britain, european-community]
     follows:
       - cal.1961-01-27.west-germany-3
+    part_of: cal.1961-01-27.west-germany-2
     c: 'Carstens on the West: the understanding with France and the integration of the Six are among the great postwar events, with full agreement on fundamentals though views in France differ; NATO is the basis of German security and Allied troops are welcomed despite manoeuvre damage; Bonn tends ties with Britain through WEU. EEC and EFTA difficulties have eased, with no solution yet; OECD may help.'
     n: '[[w.aapd-1961]], no. 29, 123. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-01-27.west-germany-3]], one telegram, its order. Names: Carstens. Check: the place.'
     tags: [name:carstens-karl]
@@ -18211,6 +18436,7 @@ entries:
     also: [europe-and-the-alliance, economy-gold]
     follows:
       - cal.1961-01-27.europe-and-the-alliance
+    part_of: cal.1961-01-27.west-germany-2
     c: 'Carstens on the United States: still the strongest power and ally, with a leading role in NATO and the UN; Germans owe it much of their recovery. Bonn is negotiating relief for the American balance of payments and hopes soon to offer what may not meet every wish but will ease it considerably. Grewe may add that the Federal Republic is stable and democratic, that talk of a Nazi revival is absurd, and that there are no nationalist, militarist or racial currents.'
     n: '[[w.aapd-1961]], no. 29, 123-124. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-01-27.europe-and-the-alliance]], one telegram, its order. Names: Carstens, Grewe. Check: the place.'
     tags: [name:carstens-karl, name:grewe-wilhelm]
@@ -19603,6 +19829,14 @@ entries:
     c: 'De Gaulle to Jean-Louis Barrault, director of the Théâtre de France: pleased and moved by the records of Barrault''s readings from his war memoirs; he means to come to the theatre once he has been to the Français for *Ruy Blas* or *Le Cardinal d''Espagne*.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 29. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Barrault.'
     tags: [name:de-gaulle-charles, name:jean-louis-barrault]
+  - id: cal.1961-01-30.africa
+    when: Jan. 30–Feb. 4
+    date: '1961-01-30'
+    place: dakar
+    thread: africa
+    also: [senegal]
+    c: African and Malagasy heads of state meet at Dakar, the second stage, after Brazzaville, toward the organization of economic cooperation set up at Yaoundé.
+    n: '[[w.gaulle-discours-et-messages-3]], 325 n.1. Check: the parties.'
   - id: cal.1961-01-31.georgia-ga
     when: Jan. 31
     date: '1961-01-31'
@@ -26273,6 +26507,29 @@ entries:
     c: Bokassa leaves the French army with the rank of captain; he later becomes chief of staff of the army of the Central African Republic.
     n: '[[w.gaulle-discours-et-messages-5]], 1969 n.13. Names: Bokassa.'
     tags: [name:bokassa-jean-bedel, ok:fields-place]
+  - id: cal.1961.france
+    when: 1961, spring
+    date: '1961'
+    at: before 1961-03-20
+    thread: france
+    c: Farmers' demonstrations, often with roadblocks, break out in several regions; the OAS on one side and the Communist Party on the other seek to use them.
+    n: '[[w.gaulle-discours-et-messages-3]], 352 n.2. Check: the days.'
+  - id: cal.1961.berlin-and-vienna
+    when: 1961, after August
+    date: '1961'
+    at: after 1961-08-31
+    thread: berlin-and-vienna
+    also: [france]
+    c: De Gaulle, for firmness so long as the Soviet government makes no reasonable proposals, obtains from Kennedy and Macmillan that no overall negotiation on Germany be opened with it.
+    n: '[[w.gaulle-discours-et-messages-3]], 359 n.1. Names: de Gaulle, Kennedy, Macmillan.'
+    tags: [name:de-gaulle-charles, name:kennedy-john-f, name:macmillan-harold]
+  - id: cal.1961.france-2
+    when: 1961, late
+    date: '1961'
+    at: after 1961-09-30
+    thread: france
+    c: OAS attacks multiply in France as in Algeria, and hostile demonstrations against it, at times taking on support for the F.L.N., clash with the police.
+    n: '[[w.gaulle-discours-et-messages-3]], 397. Check: the days.'
   - id: cal.1961.denmark
     when: 1961, summer
     date: '1961'

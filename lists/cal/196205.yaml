@@ -3123,6 +3123,12 @@ entries:
     n: '[[w.ddf-1962]], I, no. 149, 482 n.1; [[w.gaulle-lettres-notes-et-carnets-1986]], 416 (de Gaulle with the King at the Élysée, May 10–11). Made public: [[w.ddf-1962]] (1998). Check: the DDF record puts the talks of May 10 at the château de Champs and has the King leave Paris on May 11 ([[w.ddf-1962]], I, no. 149, 482 n.1, 486 n.1). Names: de Gaulle, Hassan II, Couve de Murville, Balafrej.'
     tags: [name:de-gaulle-charles, name:hassan-ii, name:couve-de-murville-maurice, name:ahmed-balafrej]
     aliases: [cal.1962-05-10.morocco]
+    conflict:
+      - field: n
+        ours: '[[w.ddf-1962]], I, no. 149, 482 n.1; [[w.gaulle-lettres-notes-et-carnets-1986]], 416 (de Gaulle with the King at the Élysée, May 10–11). Made public: [[w.ddf-1962]] (1998). Check: the DDF record puts the talks of May 10 at the château de Champs and has the King leave Paris on May 11 ([[w.ddf-1962]], I, no. 149, 482 n.1, 486 n.1). Names: de Gaulle, Hassan II, Couve de Murville, Balafrej.'
+        theirs: '[[w.gaulle-lettres-notes-et-carnets-1986]], 416; [[w.gaulle-discours-et-messages-3]], 443 n.2. Names: de Gaulle, Hassan II.'
+        base: '[[w.gaulle-lettres-notes-et-carnets-1986]], 416. Names: de Gaulle, Hassan II.'
+        from: git merge lists/cal/196205.yaml
     time_range:
       - 1962-05-10T05:00Z
       - 1962-05-10T11:00Z
@@ -4336,6 +4342,42 @@ entries:
         - 'w.akten-zur-auswartigen-politik no. 221, 997–98: 5'
         - 'w.akten-zur-auswartigen-politik no. 237, 1059 n.8: 6'
     tags: [name:de-gaulle-charles, a:polity:fr]
+    conflict:
+      - field: n
+        ours: '[[w.reeves-president-kennedy]], 311; [[w.gaulle-discours-et-messages-vol]], 126 n.1; [[w.gaulle-lettres-notes-et-carnets-1986]], 416; [[w.ddf-1962]], I, no. 153, 496 n.1. [[w.ddf-1962]], I, no. 178, 585 n.1 (the news conference). [[w.akten-zur-auswartigen-politik]], no. 213, 960 n.2. [[w.akten-zur-auswartigen-politik]], no. 271, 1197 n.19 (the day). [[w.ddf-1962]], II, no. 4, 12 n.1. [[w.ddf-1962]], II, no. 67, 173 n.1. [[w.ddf-1962]], II, no. 75, 200 n.1 (the news conference). [[w.akten-zur-auswartigen-politik]], no. 221, 997–98. [[w.akten-zur-auswartigen-politik]], no. 237, 1059 n.8. Check: the day; the text. To check: French High Commissioner at Berlin, telegrams 1418–1420, May 16, 1962 (cited by [[w.ddf-1962]], I, 496 n.1). Names: de Gaulle.'
+        theirs: '[[w.reeves-president-kennedy]], 311; [[w.gaulle-discours-et-messages-vol]], 126 n.1; [[w.gaulle-lettres-notes-et-carnets-1986]], 416; [[w.gaulle-discours-et-messages-3]], 429–30. Check: the day; the text. Names: de Gaulle.'
+        base: '[[w.reeves-president-kennedy]], 311; [[w.gaulle-discours-et-messages-vol]], 126 n.1; [[w.gaulle-lettres-notes-et-carnets-1986]], 416. Check: the day; the text. Names: de Gaulle.'
+        from: git merge lists/cal/196205.yaml
+      - field: src
+        ours:
+          c: cc2242cb
+          rows:
+            - 'w.reeves-president-kennedy 311: 6, 7'
+            - 'w.gaulle-discours-et-messages-vol 126 n.1: 6, 7'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 416: 2'
+            - 'w.ddf-1962 I, no. 153, 496 n.1: 3'
+            - 'w.ddf-1962 I, no. 178, 585 n.1: ?'
+            - 'w.akten-zur-auswartigen-politik no. 213, 960 n.2: 4'
+            - 'w.akten-zur-auswartigen-politik no. 271, 1197 n.19: ?'
+            - 'w.ddf-1962 II, no. 4, 12 n.1: 6, 7, 2, 3, 4'
+            - 'w.ddf-1962 II, no. 67, 173 n.1: 6, 7, 2, 3, 4'
+            - 'w.ddf-1962 II, no. 75, 200 n.1: ?'
+            - 'w.akten-zur-auswartigen-politik no. 221, 997–98: 5'
+            - 'w.akten-zur-auswartigen-politik no. 237, 1059 n.8: 6'
+        theirs:
+          c: 5cc700c2
+          rows:
+            - 'w.reeves-president-kennedy 311: 1'
+            - 'w.gaulle-discours-et-messages-vol 126 n.1: 1'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 416: 2'
+            - 'w.gaulle-discours-et-messages-3 429–30: 1, 2'
+        base:
+          c: 5cc700c2
+          rows:
+            - 'w.reeves-president-kennedy 311: 1'
+            - 'w.gaulle-discours-et-messages-vol 126 n.1: 1'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 416: 2'
+        from: git merge lists/cal/196205.yaml
     time_range:
       - 1962-05-15T08:00Z
       - 1962-05-15T16:00Z
@@ -4581,6 +4623,39 @@ entries:
       rows:
         - 'w.gaulle-lettres-notes-et-carnets-1986 416: 1'
         - 'w.akten-zur-auswartigen-politik no. 303, 1346 n.17: 2'
+  - id: cal.1962-05-15.france-2
+    when: May 15
+    date: '1962-05-15'
+    place: paris
+    thread: france
+    part_of: cal.1962-05-15.europe-and-the-alliance-france
+    c: 'De Gaulle opens: two powers can destroy nations in hours, whence a doubt of doctrines. France pursues practical, modest aims: to turn its ties with former dependencies into contractual cooperation, to build Europe in politics, defense and economy, and to have a modern national force so as to keep its share in its own destiny within a necessary alliance.'
+    n: '[[w.gaulle-discours-et-messages-3]], 430–31. Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
+  - id: cal.1962-05-15.european-community-2
+    when: May 15
+    date: '1962-05-15'
+    place: paris
+    thread: european-community
+    also: [france]
+    follows:
+      - cal.1962-05-15.france-2
+    part_of: cal.1962-05-15.europe-and-the-alliance-france
+    c: 'De Gaulle on the Fouchet plan: economic construction is not enough, and without political union the Community could not last. France proposes periodic meetings of heads of state or government deciding for Europe, political, defense and cultural commissions, ministers meeting to apply decisions, the Strasbourg Assembly debating political questions, and a review after three years.'
+    n: '[[w.gaulle-discours-et-messages-3]], 432–34. The order: after [[cal.1962-05-15.france-2]], the printed order alone ([[w.gaulle-discours-et-messages-3]], 432–34). Names: de Gaulle, Fouchet.'
+    tags: [name:de-gaulle-charles, name:fouchet-christian]
+  - id: cal.1962-05-15.european-community-3
+    when: May 15
+    date: '1962-05-15'
+    place: paris
+    thread: european-community
+    also: [france]
+    follows:
+      - cal.1962-05-15.european-community-2
+    part_of: cal.1962-05-15.europe-and-the-alliance-france
+    c: 'De Gaulle answers Spaak and others: he has never spoken of "the Europe of fatherlands"; only states are valid to build Europe, and a supranational hybrid bound by majority, with another parliament, is impracticable, since no people would accept a foreign majority''s law. An integrated Europe might follow someone outside with a policy, a federator who would not be European.'
+    n: '[[w.gaulle-discours-et-messages-3]], 434–37. The order: after [[cal.1962-05-15.european-community-2]], the printed order alone ([[w.gaulle-discours-et-messages-3]], 434–37). Names: de Gaulle, Spaak.'
+    tags: [name:de-gaulle-charles, name:spaak-paul-henri]
   - id: cal.1962-05-15.pakistan
     when: May 15
     date: '1962-05-15'
@@ -4657,6 +4732,76 @@ entries:
       rows:
         - 'w.akten-zur-auswartigen-politik no. 208, 946: 1, 2'
     tags: [name:smirnov-andrei-a, name:schroder-gerhard, name:adenauer-konrad, name:gromyko-andrei]
+  - id: cal.1962-05-15.berlin-and-vienna-4
+    when: May 15
+    date: '1962-05-15'
+    place: paris
+    thread: berlin-and-vienna
+    also: [france, west-germany]
+    follows:
+      - cal.1962-05-15.european-community-3
+    part_of: cal.1962-05-15.europe-and-the-alliance-france
+    c: 'De Gaulle on Germany: with tension and Soviet pressure on Berlin, the wall and the air corridors, a settlement cannot be sought now; France does not object to American soundings in Moscow but stays out. It would change neither Berlin''s four-power status nor what exists in Germany, on whose solidarity with France Europe''s safety hangs; in a relaxation France would make solid proposals.'
+    n: '[[w.gaulle-discours-et-messages-3]], 437–40. The order: after [[cal.1962-05-15.european-community-3]], the printed order alone ([[w.gaulle-discours-et-messages-3]], 437–40). Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
+  - id: cal.1962-05-15.europe-and-the-alliance-france-2
+    when: May 15
+    date: '1962-05-15'
+    place: paris
+    thread: france
+    follows:
+      - cal.1962-05-15.berlin-and-vienna-4
+    part_of: cal.1962-05-15.europe-and-the-alliance-france
+    c: Asked whether nuclear arms for units of the Bundeswehr would not gravely change the status quo, de Gaulle answers that France has none to give, and suggests putting the question to the White House.
+    n: '[[w.gaulle-discours-et-messages-3]], 440. The order: after [[cal.1962-05-15.berlin-and-vienna-4]], the printed order alone ([[w.gaulle-discours-et-messages-3]], 440). Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
+  - id: cal.1962-05-15.europe-and-the-alliance-france-3
+    when: May 15
+    date: '1962-05-15'
+    place: paris
+    thread: france
+    also: [defense]
+    follows:
+      - cal.1962-05-15.europe-and-the-alliance-france-2
+    part_of: cal.1962-05-15.europe-and-the-alliance-france
+    c: 'De Gaulle on NATO: the alliance must stand and France would fight beside its allies with all its means, but the military organization built thirteen years ago no longer fits: Russia and America can strike each other and none knows when either would use its arms; a French deterrent is beginning, and the army returning from Algeria must again be a national defense.'
+    n: '[[w.gaulle-discours-et-messages-3]], 440–42. The order: after [[cal.1962-05-15.europe-and-the-alliance-france-2]], the printed order alone ([[w.gaulle-discours-et-messages-3]], 440–42). Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
+  - id: cal.1962-05-15.testing
+    when: May 15
+    date: '1962-05-15'
+    place: paris
+    thread: testing
+    also: [france]
+    follows:
+      - cal.1962-05-15.europe-and-the-alliance-france-3
+    part_of: cal.1962-05-15.europe-and-the-alliance-france
+    c: 'De Gaulle on the Geneva conference: it will not move the two atomic powers to disarm, and France, having proposed banning the carrying vehicles, stays out. France will applaud a halt to tests, but, the problem being disarmament, will go on testing until it has its force unless others give up their means of destruction; it would join a meeting of the four atomic powers that meant to disarm.'
+    n: '[[w.gaulle-discours-et-messages-3]], 442–43. The order: after [[cal.1962-05-15.europe-and-the-alliance-france-3]], the printed order alone ([[w.gaulle-discours-et-messages-3]], 442–43). Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
+  - id: cal.1962-05-15.africa-algeria-morocco
+    when: May 15
+    date: '1962-05-15'
+    place: paris
+    thread: africa-algeria-morocco
+    also: [africa]
+    follows:
+      - cal.1962-05-15.testing
+    part_of: cal.1962-05-15.europe-and-the-alliance-france
+    c: 'De Gaulle: Algeria will within weeks be an independent state in organized cooperation with France, the crimes staining that outcome but not preventing it. He praises King Hassan II''s courage and dignity; after Bourguiba''s visit nothing there is despaired of; he wishes North and black Africa peace, development and groupings, and would not object to African states dealing with France as a group.'
+    n: '[[w.gaulle-discours-et-messages-3]], 443–45. The order: after [[cal.1962-05-15.testing]], the printed order alone ([[w.gaulle-discours-et-messages-3]], 443–45). Names: de Gaulle, Hassan II, Bourguiba.'
+    tags: [name:de-gaulle-charles, name:hassan-ii, name:bourguiba-habib-ben-ali]
+  - id: cal.1962-05-15.france-4
+    when: May 15
+    date: '1962-05-15'
+    place: paris
+    thread: france
+    follows:
+      - cal.1962-05-15.africa-algeria-morocco
+    part_of: cal.1962-05-15.europe-and-the-alliance-france
+    c: De Gaulle says election of the President by universal suffrage is not for the moment, though he spoke of it last year; what is to be feared after he is gone is not a political void but rather an overflow.
+    n: '[[w.gaulle-discours-et-messages-3]], 445–46. The order: after [[cal.1962-05-15.africa-algeria-morocco]], the printed order alone ([[w.gaulle-discours-et-messages-3]], 445–46). Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
   - id: cal.1962-05-15.berlin-and-vienna-3
     when: May 15
     date: '1962-05-15'
@@ -4839,7 +4984,7 @@ entries:
     thread: france
     also: [european-community]
     c: 'The five ministers of the Popular Republican Movement resign, against de Gaulle''s line on Europe: a confederation of states, not supranational integration.'
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 416. Names: de Gaulle.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 416; [[w.gaulle-discours-et-messages-3]], chronology, 1962. Check: the day: [[w.gaulle-discours-et-messages-3]], chronology, 1962, lists the resignation under May 15. Names: de Gaulle.'
     gloss: 'The editor of the 1986 volume: until the Algerian question was settled few in France contested de Gaulle, who had massive and repeated approvals; once its end was nearly assured, political difficulty began, though foreign policy, with Adenauer above all, advanced the European question as never before and raised France''s prestige to its highest ([[w.gaulle-lettres-notes-et-carnets-1986]], 182-183).'
     tags: [name:de-gaulle-charles]
   - id: cal.1962-05-16.west-germany-2
@@ -6200,8 +6345,14 @@ entries:
     when: May 22
     date: '1962-05-22'
     thread: france
-    c: The parliamentarians of the National Center of Independents go into opposition.
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 417.'
+    c: The parliamentarians of the National Center of Independents go into opposition.{1} A majority of the Independents' deputies vainly ask their ministers, Jacquinot, Giscard d'Estaing, Marcellin and de Broglie, to leave the government too.{2}
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 417; [[w.gaulle-discours-et-messages-3]], 449. Names: Jacquinot, Giscard d''Estaing, Marcellin, de Broglie.'
+    src:
+      c: e8ccbfde
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-1986 417: 1'
+        - 'w.gaulle-discours-et-messages-3 449: 2'
+    tags: [name:louis-jacquinot, name:giscard-destaing-valery, name:raymond-marcellin, name:jean-de-broglie]
   - id: cal.1962-05-22.china-india-war
     when: May 22
     date: '1962-05-22'
@@ -6572,9 +6723,14 @@ entries:
     date: '1962-05-23'
     thread: africa
     also: [france]
-    c: Moktar Ould Daddah, President of Mauritania, on an official visit to France, May 23–26.
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 417. Names: Daddah.'
-    tags: [name:daddah-moktar-ould]
+    c: 'Moktar Ould Daddah, President of Mauritania, on an official visit to France, May 23–26.{1} At Orly and the Élysée de Gaulle welcomes him: Mauritania, a coherent state despite scattered people, few resources and difficult neighbors, marches beside France; other young African states of the Community eased its birth, and its minerals will let it help its own development.{2}'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 417; [[w.gaulle-discours-et-messages-3]], 446–48. Names: Daddah, de Gaulle.'
+    src:
+      c: 58fe423b
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-1986 417: 1'
+        - 'w.gaulle-discours-et-messages-3 446–48: 2'
+    tags: [name:daddah-moktar-ould, name:de-gaulle-charles]
   - id: cal.1962-05-23.africa-algeria-morocco
     when: May 23
     date: '1962-05-23'

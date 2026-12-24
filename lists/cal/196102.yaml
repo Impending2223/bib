@@ -2983,9 +2983,14 @@ entries:
     date: '1961-02-04'
     place: paris
     thread: france
-    c: A reception at the Élysée in honor of the Grand Duchess of Luxembourg.
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 407 (the chronology). Names: de Gaulle, Charlotte.'
-    tags: [name:de-gaulle-charles, name:charlotte-of-luxembourg]
+    c: 'A reception at the Élysée in honor of the Grand Duchess of Luxembourg.{1} De Gaulle toasts the Grand Duchess: the two countries'' ties in two wars, Prince Félix''s and Prince Jean''s part, and the growing European community, which the Six''s meetings of the next week, he hopes, will strengthen.{2}'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 407 (the chronology); [[w.gaulle-discours-et-messages-3]], 299–300. Names: de Gaulle, Charlotte, Félix, Jean.'
+    src:
+      c: 59addb4c
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-1986 407: ?'
+        - 'w.gaulle-discours-et-messages-3 299–300: 2'
+    tags: [name:de-gaulle-charles, name:charlotte-of-luxembourg, name:prince-felix-of-luxembourg, name:jean-of-luxembourg]
   - id: cal.1961-02-05.china-leadership
     when: Feb. 5
     date: '1961-02-05'
@@ -4132,7 +4137,7 @@ entries:
     place: bonn
     thread: berlin-and-vienna
     also: [west-germany, europe-and-the-alliance, east-germany]
-    c: Northe asks Grewe's view on whether, in answering the American aide-mémoire and the like British and French notes, Bonn should again seek full part in all Berlin contingency planning. It takes full part in planning diplomatic steps against a separate Soviet-GDR treaty, stockpiling Berlin, an airlift and non-military countermeasures; it has been informed, though belatedly, of the general plan and convoy tests; it knows nothing of later planning, the military planning or the orders to Allied personnel.
+    c: 'Northe asks Grewe''s view on whether, in answering the American aide-mémoire and the like British and French notes, Bonn should again seek full part in all Berlin contingency planning. It takes full part in planning diplomatic steps against a separate Soviet-GDR treaty, stockpiling Berlin, an airlift and non-military countermeasures; it has been informed, though belatedly, of the general plan and convoy tests; it knows nothing of later planning, the military planning or the orders to Allied personnel. Also: the powers'' readiness for a new crisis and Bonn''s part in it; the proposed public statement and the agent theory.'
     n: '[[w.aapd-1961]], no. 36, 148-150. [[w.aapd-1961]], no. 97, 457-458. Made public: [[w.aapd-1961]]. Names: Northe, Grewe. Check: the place.'
     tags: [name:heinrich-northe, name:grewe-wilhelm]
   - id: cal.1961-02-06.berlin-and-vienna-2
@@ -4141,10 +4146,9 @@ entries:
     place: bonn
     thread: berlin-and-vienna
     also: [west-germany, europe-and-the-alliance]
-    follows:
-      - cal.1961-02-06.berlin-and-vienna
+    part_of: cal.1961-02-06.berlin-and-vienna
     c: 'Northe: the three powers, under American leadership, are well prepared for a new Berlin crisis, a Soviet withdrawal or a separate treaty. Since full part is resisted, at least by Britain and France, Bonn should be content in military matters to be as fully informed as possible, and ask for a seat in the Washington ambassadors'' group coordinating the planning, to propose measures to secure civil access on the Bonn expert group''s report.'
-    n: '[[w.aapd-1961]], no. 36, 150-151. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-06.berlin-and-vienna]], one telegram, its order. Names: Northe.'
+    n: '[[w.aapd-1961]], no. 36, 150-151. Made public: [[w.aapd-1961]]. Names: Northe.'
     tags: [name:heinrich-northe]
   - id: cal.1961-02-06.berlin-and-vienna-3
     when: Feb. 6
@@ -4154,6 +4158,7 @@ entries:
     also: [west-germany]
     follows:
       - cal.1961-02-06.berlin-and-vienna-2
+    part_of: cal.1961-02-06.berlin-and-vienna
     c: 'Northe on the proposed public statement and the "agent theory" ("solution C", set aside in 1959 and 1960): it may go beyond the theory, cannot be judged without the planned démarche, and strengthens Bonn''s April 1960 doubts about points 2 and 3 of the basic plan.'
     n: '[[w.aapd-1961]], no. 36, 151-152. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-06.berlin-and-vienna-2]], one telegram, its order. Names: Northe.'
     tags: [name:heinrich-northe]
@@ -7308,17 +7313,18 @@ entries:
     date: '1961-02-10'
     place: paris
     thread: european-community
-    c: 'The heads of state and government of the six EEC members meet in Paris. Aims: closer political cooperation and a single European market.{1} The draft communiqué: the six heads of state or government aim at a political construction that may lead to a European confederation; this Europe, open to other states ready for the same commitments, to keep and develop trade with them, Britain first; they are to meet every three or four months, the next on May [date left blank], a study group to propose arrangements for their and ministers'' meetings and a permanent secretariat; culture to be cooperated on, education ministers to meet on exchanges and a university at Florence.{2}'
-    n: 'Memorandum of Conversation, Jan. 26, 1961, [FRUS 1961–63, XIII, doc. 278](https://history.state.gov/historicaldocuments/frus1961-63v13/d278), n.3. [[w.gaulle-discours-et-messages-5]], May 16, 1967, press conference; [[w.gaulle-lettres-notes-et-carnets-1986]], 408 (the chronology); [[w.gaulle-lettres-notes-et-carnets-1986]], 39-41; [[w.gaulle-discours-et-messages-vol]], 229 n.2. Made public: FRUS 1961–63, XIII (1994). To check: the communiqué and the six governments'' accounts. Names: de Gaulle.'
+    c: 'The heads of state and government of the six EEC members meet in Paris. Aims: closer political cooperation and a single European market.{1} The draft communiqué: the six heads of state or government aim at a political construction that may lead to a European confederation; this Europe, open to other states ready for the same commitments, to keep and develop trade with them, Britain first; they are to meet every three or four months, the next on May [date left blank], a study group to propose arrangements for their and ministers'' meetings and a permanent secretariat; culture to be cooperated on, education ministers to meet on exchanges and a university at Florence.{2} The study commission is to be chaired by Christian Fouchet and to draft an accord on political cooperation.{3}'
+    n: 'Memorandum of Conversation, Jan. 26, 1961, [FRUS 1961–63, XIII, doc. 278](https://history.state.gov/historicaldocuments/frus1961-63v13/d278), n.3. [[w.gaulle-discours-et-messages-5]], May 16, 1967, press conference; [[w.gaulle-lettres-notes-et-carnets-1986]], 408 (the chronology); [[w.gaulle-lettres-notes-et-carnets-1986]], 39-41; [[w.gaulle-discours-et-messages-vol]], 229 n.2; [[w.gaulle-discours-et-messages-3]], chronology, 1961. Made public: FRUS 1961–63, XIII (1994). To check: the communiqué and the six governments'' accounts. Names: de Gaulle, Fouchet.'
     src:
-      c: fdadcd39
+      c: 71393df3
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d278: 1'
         - 'w.gaulle-discours-et-messages-5 May 16, 1967, press conference: 1'
         - 'w.gaulle-lettres-notes-et-carnets-1986 408: ?'
         - 'w.gaulle-lettres-notes-et-carnets-1986 39-41: 2'
         - 'w.gaulle-discours-et-messages-vol 229 n.2: 1, 2'
-    tags: [a:place:paris, name:de-gaulle-charles]
+        - 'w.gaulle-discours-et-messages-3 chronology, 1961: 1, 2, 3'
+    tags: [a:place:paris, name:de-gaulle-charles, name:fouchet-christian]
   - id: cal.1961-02-10.defense
     when: By Feb. 10
     date: '1961-02-10'
@@ -12996,12 +13002,22 @@ entries:
     c: A press communiqué on the Adenauer-Smirnov talk is agreed.
     n: '[[w.aapd-1961]], no. 54, 227. The order: after [[cal.1961-02-17.berlin-and-vienna-6]], the printed order alone ([[w.aapd-1961]], no. 54, 227). Names: Adenauer, Smirnov.'
     tags: [name:adenauer-konrad, name:smirnov-andrei-a]
+  - id: cal.1961-02-17.economy-gold-11
+    when: Feb. 17
+    date: '1961-02-17'
+    place: washington
+    thread: economy-gold
+    also: [west-germany]
+    c: 'Scherpenberg meets Dillon, Ball and Dowling in Washington on German help to the U.S. balance of payments. In turn: how short- and long-term problems are to be negotiated; arms purchases, the troops'' dollar spending and debt repayment; development projects and defence aid; seized German property; development aid; money and central banks.'
+    n: '[[w.aapd-1961]], no. 55, 227–232. Made public: [[w.aapd-1961]]. Names: Scherpenberg, Dillon, Ball, Dowling.'
+    tags: [name:scherpenberg-albert-h-van, name:dillon-c-douglas, name:ball-george-w, name:dowling-walter-c]
   - id: cal.1961-02-17.economy-gold-5
     when: Feb. 17
     date: '1961-02-17'
     place: washington
     thread: economy-gold
     also: [west-germany]
+    part_of: cal.1961-02-17.economy-gold-11
     c: 'Scherpenberg meets Dillon, Ball and Dowling on German help to the U.S. balance of payments. Agreed: short- and long-term problems to be negotiated separately, as little in public as possible; short-term by the two foreign ministries, Dowling in Bonn, no special delegations and no Harriman mission; long-term mostly in NATO and OECD. The U.S. would have the net $375 million a year Germany gains from U.S. defence spending there offset in some form, mainly by monetary and financial, not budgetary, measures.'
     n: '[[w.aapd-1961]], no. 55, 227-229. Scherpenberg''s telegram of Feb. 19: "am Freitag nachmittag". The bilateral aspects of the long-term problems are for the German-American economic committee in March, under Harkort and Edwin Martin (228). The U.S. aide-mémoire, evidently Dillon''s inspiration (228 and n.3), had gone to Bonn. Made public: [[w.aapd-1961]]. To check: the unsigned record of the Treasury talk, Feb. 17, B 2, Bd. 79, PA/AA (cited by [[w.aapd-1961]], no. 55, 227 n.1); Scherpenberg''s telegram with the aide-mémoire, B 130, Bd. 8473 A (cited by [[w.aapd-1961]], no. 55, 228 n.3). Names: Scherpenberg, Dillon, Ball, Dowling, Harriman, Harkort, Edwin Martin.'
     tags: [name:scherpenberg-albert-h-van, name:dillon-c-douglas, name:ball-george-w, name:dowling-walter-c, name:harriman-w-averell, name:gunther-harkort, name:martin-edwin-m]
@@ -13018,6 +13034,7 @@ entries:
     also: [west-germany]
     follows:
       - cal.1961-02-17.economy-gold-5
+    part_of: cal.1961-02-17.economy-gold-11
     c: 'Short term, the December package is dropped. Arms: the Americans had read Bonn''s $200 million as a ceiling on new contracts, to sharp annoyance; Scherpenberg says it limits only advance payments without orders; they still want a multi-year outline program. Strongest U.S. interest: cutting their troops'' dollar spending, joint use of installations. Dillon: early debt repayment, not very weighty in the long run, would help; keep it, perhaps somewhat smaller.'
     n: '[[w.aapd-1961]], no. 55, 229. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-17.economy-gold-5]], the report''s order ([[w.aapd-1961]], no. 55, 229). Names: Scherpenberg, Dillon.'
     tags: [name:scherpenberg-albert-h-van, name:dillon-c-douglas]
@@ -13034,6 +13051,7 @@ entries:
     also: [west-germany]
     follows:
       - cal.1961-02-17.economy-gold-6
+    part_of: cal.1961-02-17.economy-gold-11
     c: 'Taking over U.S. development projects is dropped as very hard in practice. Scherpenberg: defence aid to NATO allies in the form asked is politically unacceptable, putting Bonn in a false position toward Turkey and Greece, and likewise outside NATO; the Americans grant the point, and the question goes to NATO.'
     n: '[[w.aapd-1961]], no. 55, 229-230. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-17.economy-gold-6]], the report''s order ([[w.aapd-1961]], no. 55, 229). Names: Scherpenberg.'
     tags: [name:scherpenberg-albert-h-van]
@@ -13050,6 +13068,7 @@ entries:
     also: [west-germany]
     follows:
       - cal.1961-02-17.economy-gold-7
+    part_of: cal.1961-02-17.economy-gold-11
     c: 'On seized German property Ball gives a clear refusal: no majority in Congress, and no administrative settlement around it. Scherpenberg: Dillon himself had agreed to settle it, the U.S. package too, and putting it off will burden relations. The Americans: the new administration judges otherwise and, none agreed before the change, the conditions for one are gone, though they would not object to some $200 million of the early repayment being kept back.'
     n: '[[w.aapd-1961]], no. 55, 230-231. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-17.economy-gold-7]], the report''s order ([[w.aapd-1961]], no. 55, 230). Names: Ball, Scherpenberg, Dillon.'
     tags: [name:ball-george-w, name:scherpenberg-albert-h-van, name:dillon-c-douglas]
@@ -13066,6 +13085,7 @@ entries:
     also: [west-germany]
     follows:
       - cal.1961-02-17.economy-gold-8
+    part_of: cal.1961-02-17.economy-gold-11
     c: 'Development aid: Brentano''s word that Bonn''s program is long-term and will be funded has quickly calmed sharp U.S. criticism; no figures named to Kennedy or Dillon beyond the published 1961 program. DM 1.8 billion is already firmly planned. The U.S. wants the March Development Assistance Group at state-secretary level, Ball to attend himself; it and the Bonn committee to be prepared carefully.'
     n: '[[w.aapd-1961]], no. 55, 231. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-17.economy-gold-8]], the report''s order ([[w.aapd-1961]], no. 55, 231). Names: Brentano, Scherpenberg, Kennedy, Dillon, Ball.'
     tags: [name:brentano-heinrich-von, name:scherpenberg-albert-h-van, name:kennedy-john-f, name:dillon-c-douglas, name:ball-george-w]
@@ -13082,6 +13102,7 @@ entries:
     also: [west-germany]
     follows:
       - cal.1961-02-17.economy-gold-9
+    part_of: cal.1961-02-17.economy-gold-11
     c: On payments and money the talk stays general, but the U.S. wants closer contacts, its leading posts all changed but in the Federal Reserve; the recent British Treasury visit is cited. Chairman Martin of the Reserve means soon to tour Europe to renew contacts with central banks.
     n: '[[w.aapd-1961]], no. 55, 231-232. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-17.economy-gold-9]], the report''s order ([[w.aapd-1961]], no. 55, 231). Names: Martin.'
     tags: [name:martin-william-mcchesney-jr]
@@ -15524,9 +15545,14 @@ entries:
     place: paris
     thread: latin-america
     also: [france]
-    c: The twenty Latin American ambassadors give a reception in Paris in honor of de Gaulle.
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 408 (the chronology). Names: de Gaulle.'
-    tags: [name:de-gaulle-charles]
+    c: 'The twenty Latin American ambassadors give a reception in Paris in honor of de Gaulle.{1} At the Maison de l''Amérique latine, after Pasteur Vallery-Radot and Ambassador Saenz, de Gaulle speaks: Latin America and France share no arrière-pensée of ambition and need each other''s independence; France gives more, against national income, to others'' development than any country, and more in Africa than any state; he hopes a renewed Latin world across the Atlantic.{2}'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 408 (the chronology); [[w.gaulle-discours-et-messages-3]], 300–03. Names: de Gaulle, Pasteur Vallery-Radot, Saenz.'
+    src:
+      c: 6f029d9c
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-1986 408: ?'
+        - 'w.gaulle-discours-et-messages-3 300–03: 2'
+    tags: [name:de-gaulle-charles, name:louis-pasteur-vallery-radot, name:abelardo-saenz]
   - id: cal.1961-02-21.tunisia
     when: Feb. 21
     date: '1961-02-21'
@@ -15980,6 +16006,17 @@ entries:
     c: 'Jansen sets out the history of West New Guinea: the Linggadjati agreement of Nov. 15, 1946 gave Indonesia the whole Netherlands Indies, with special status for areas refusing to join; in 1949 at The Hague sovereignty passed, the Dutch holding West New Guinea part of their kingdom until the Papuans decide.'
     n: '[[w.aapd-1961]], no. 33, 141 n.8. Made public: [[w.aapd-1961]]. To check: Jansen''s note of Feb. 22, 1961 on West New Guinea, B 24 (Referat 204), Bd. 418, PA/AA (cited by [[w.aapd-1961]], no. 33, 141 n.8). Names: Jansen. Check: the place.'
     tags: [name:josef-jansen]
+  - id: cal.1961-02-22.britain-6
+    when: Feb. 22
+    date: '1961-02-22'
+    time: '1961-02-22T16:30:00Z'
+    place: london
+    thread: britain
+    also: [west-germany, european-community]
+    c: 'Macmillan and Adenauer, first sitting of their talks, at Admiralty House from 4.30 p.m., with Brentano, Selwyn Lloyd, Scherpenberg, Lord Home and Heath. In turn: the Soviet threat and the West''s economy; Berlin; the new states and NATO; the Paris talks and Britain''s place in Europe; payments, the cost of British troops and Britain''s requests; joint supply in Germany; Britain joining Europe; NATO''s May council and consultation; the EEC, the WEU and EFTA.'
+    n: '[[w.aapd-1961]], no. 56, 232–241. Made public: [[w.aapd-1961]]. See [[cal.1961-02-22.europe-and-the-alliance-britain]]. Names: Macmillan, Adenauer, Brentano, Lloyd, Scherpenberg, Home, Heath.'
+    tags: [name:macmillan-harold, name:adenauer-konrad, name:brentano-heinrich-von, name:lloyd-selwyn, name:scherpenberg-albert-h-van, name:douglas-home-alec, name:heath-edward-r-g]
+    time_zone: Europe/London
   - id: cal.1961-02-22.britain
     when: Feb. 22
     date: '1961-02-22'
@@ -15987,6 +16024,7 @@ entries:
     place: london
     thread: britain
     also: [west-germany, economy-gold]
+    part_of: cal.1961-02-22.britain-6
     c: 'At 4:30 p.m. in the Admiralty House Macmillan opens the talks with Adenauer. The Soviets, he thinks, mean no military violence now but widen their sphere by political, economic and propaganda penetration, above all in the new states; the West must show more economic vitality or capitalism is doomed. The U.S. outflow of gold and dollars is an alarm: an economic plan as broad as the military one.'
     n: '[[w.aapd-1961]], no. 56, 232-234. The words: "um 16.30 Uhr im Admiralty House"; Macmillan is happy to see Adenauer in health and "younger than ever"; he counts Eckardt''s contacts with Mr. Murray and the German ambassador''s work in the better relations. Made public: [[w.aapd-1961]]. See [[cal.1961-02-22.europe-and-the-alliance-britain]]. Names: Macmillan, Adenauer.'
     tags: [name:macmillan-harold, name:adenauer-konrad]
@@ -15999,6 +16037,7 @@ entries:
     also: [west-germany, britain]
     follows:
       - cal.1961-02-22.britain
+    part_of: cal.1961-02-22.britain-6
     c: 'Adenauer: the Soviets have gained standing but, though they may act singly, want no great war while the cold war wins ground. Smirnov''s memorandum on Germany and Berlin is somewhat sharper on Berlin and offers nothing; no trouble in the coming months, Khrushchev too keen to talk with Kennedy.'
     n: '[[w.aapd-1961]], no. 56, 234. Made public: [[w.aapd-1961]]. See [[cal.1961-02-22.europe-and-the-alliance-britain]]. The order: after [[cal.1961-02-22.britain]], the record''s order ([[w.aapd-1961]], no. 56, 234). Names: Adenauer, Smirnov, Khrushchev, Kennedy.'
     tags: [name:adenauer-konrad, name:smirnov-andrei-a, name:khrushchev-nikita-s, name:kennedy-john-f]
@@ -16010,6 +16049,7 @@ entries:
     also: [west-germany, foreign-aid]
     follows:
       - cal.1961-02-22.berlin-and-vienna-4
+    part_of: cal.1961-02-22.britain-6
     c: 'Adenauer: a white-hot nationalism, with deep contempt for whites, has arisen in the underdeveloped countries; economic help alone will not do, only the unity of the white peoples. NATO stays the decisive body for them, but shows a fatigue that helped tire Spaak of office; its renewal must come first, Europe carrying more, as Kennedy, he believes, also sees.'
     n: '[[w.aapd-1961]], no. 56, 234. Made public: [[w.aapd-1961]]. See [[cal.1961-02-22.europe-and-the-alliance-britain]]. The order: after [[cal.1961-02-22.berlin-and-vienna-4]], the record''s order ([[w.aapd-1961]], no. 56, 234). Names: Adenauer, Spaak, Kennedy.'
     tags: [name:adenauer-konrad, name:spaak-paul-henri, name:kennedy-john-f]
@@ -16021,6 +16061,7 @@ entries:
     also: [west-germany]
     follows:
       - cal.1961-02-22.europe-and-the-alliance-2
+    part_of: cal.1961-02-22.britain-6
     c: 'Adenauer: NATO''s economic tasks must count in choosing a new Secretary General; not even SHAPE''s military demands are met by all members. NATO needs strong leadership, which falls to the United States, expressed in instructions to its ambassadors; Bonn will welcome new impulse even at more burden.'
     n: '[[w.aapd-1961]], no. 56, 235. Made public: [[w.aapd-1961]]. See [[cal.1961-02-22.europe-and-the-alliance-britain]]. The order: after [[cal.1961-02-22.europe-and-the-alliance-2]], the record''s order ([[w.aapd-1961]], no. 56, 235). Names: Adenauer.'
     tags: [name:adenauer-konrad]
@@ -16032,6 +16073,7 @@ entries:
     also: [britain, europe-and-the-alliance]
     follows:
       - cal.1961-02-22.europe-and-the-alliance-3
+    part_of: cal.1961-02-22.britain-6
     c: 'Adenauer reports on Paris: de Gaulle''s aim was always political cooperation of the Six, with new institutions; Adenauer asked for a pragmatic way, no secretariat and no regular summits. EEC–EFTA was not discussed and nothing was said against Britain, so Luns''s statements and some press comment are beyond him. Europe must be wholly united and Britain belongs, by Eden''s 1954 pledge; the WEU may be given larger tasks. His two wishes: a stronger NATO, Britain in Europe''s political work.'
     n: '[[w.aapd-1961]], no. 56, 235-236. Made public: [[w.aapd-1961]]. See [[cal.1961-02-22.europe-and-the-alliance-britain]]. The order: after [[cal.1961-02-22.europe-and-the-alliance-3]], the record''s order ([[w.aapd-1961]], no. 56, 235). Names: Adenauer, de Gaulle, Luns, Eden.'
     tags: [name:adenauer-konrad, name:de-gaulle-charles, name:luns-joseph-m-a-h, name:eden-anthony]
@@ -16043,6 +16085,7 @@ entries:
     also: [west-germany, economy-gold]
     follows:
       - cal.1961-02-22.european-community
+    part_of: cal.1961-02-22.britain-6
     c: 'Macmillan: the urgent problems are EEC–EFTA and the payments imbalance. The U.S. is overstretched by aid; it and Britain keep great parts of their armies abroad, and foreign troops bring Germany $1 billion a year in exchange, about its whole payments surplus. The U.S. must not be driven to restrictions such as higher tariffs, or NATO''s military organization may suffer.'
     n: '[[w.aapd-1961]], no. 56, 236. Made public: [[w.aapd-1961]]. See [[cal.1961-02-22.europe-and-the-alliance-britain]]. The order: after [[cal.1961-02-22.european-community]], the record''s order ([[w.aapd-1961]], no. 56, 236). Names: Macmillan.'
     tags: [name:macmillan-harold]
@@ -16054,6 +16097,7 @@ entries:
     also: [west-germany]
     follows:
       - cal.1961-02-22.britain-2
+    part_of: cal.1961-02-22.britain-6
     c: 'Macmillan asks, for Britain''s short-term problem: more German arms purchases, about £50 million a year; a further mark deposit for them, as three years ago; more repayment of the postwar debt; untied development credits. Britain spends £62 million a year in marks on its troops in Germany.'
     n: '[[w.aapd-1961]], no. 56, 236-237. Made public: [[w.aapd-1961]]. See [[cal.1961-02-22.europe-and-the-alliance-britain]]. The order: after [[cal.1961-02-22.britain-2]], the record''s order ([[w.aapd-1961]], no. 56, 236). Names: Macmillan.'
     tags: [name:macmillan-harold]
@@ -16064,6 +16108,7 @@ entries:
     thread: britain
     follows:
       - cal.1961-02-22.britain-3
+    part_of: cal.1961-02-22.britain-6
     c: 'Selwyn Lloyd: Britain pays about £370 million a year in foreign currency, £210 million for troops abroad and £160 million for development aid, and asks how long it can; wider world trade would help, perhaps the International Monetary Fund.'
     n: '[[w.aapd-1961]], no. 56, 237. Made public: [[w.aapd-1961]]. See [[cal.1961-02-22.europe-and-the-alliance-britain]]. The order: after [[cal.1961-02-22.britain-3]], the record''s order ([[w.aapd-1961]], no. 56, 237). Names: Lloyd.'
     tags: [name:lloyd-selwyn]
@@ -16075,6 +16120,7 @@ entries:
     also: [britain, foreign-aid]
     follows:
       - cal.1961-02-22.britain-4
+    part_of: cal.1961-02-22.britain-6
     c: 'Brentano: the monolithic Eastern bloc obliges closer Western economic cooperation; a U.S. recession would endanger the whole West. Bonn can bridge short-term and will weigh Macmillan''s wishes; long-term currency and payments solutions only multilaterally, in the OECD. The West must raise development aid and coordinate it: what, by whom, to whom, where and when. He proposes early German–British talks on the short term.'
     n: '[[w.aapd-1961]], no. 56, 237-238. Made public: [[w.aapd-1961]]. See [[cal.1961-02-22.europe-and-the-alliance-britain]]. The order: after [[cal.1961-02-22.britain-4]], the record''s order ([[w.aapd-1961]], no. 56, 237). Names: Brentano, Macmillan.'
     tags: [name:brentano-heinrich-von, name:macmillan-harold]
@@ -16086,6 +16132,7 @@ entries:
     also: [west-germany]
     follows:
       - cal.1961-02-22.west-germany
+    part_of: cal.1961-02-22.britain-6
     c: Macmillan suggests joint supply installations for German, U.S. and British troops in Germany, separate ones being senseless; he mentions Britain's wish to build at least part of eight German missile destroyers and is glad to hear a German decision to that effect exists; he agrees structural problems are multilateral but doubts so large a forum, few states being affected.
     n: '[[w.aapd-1961]], no. 56, 238. Made public: [[w.aapd-1961]]. See [[cal.1961-02-22.europe-and-the-alliance-britain]]. The order: after [[cal.1961-02-22.west-germany]], the record''s order ([[w.aapd-1961]], no. 56, 238). Names: Macmillan.'
     tags: [name:macmillan-harold]
@@ -16097,6 +16144,7 @@ entries:
     also: [britain, economy]
     follows:
       - cal.1961-02-22.britain-5
+    part_of: cal.1961-02-22.britain-6
     c: 'Scherpenberg: the long-term problem is complex; much has been done, for one Germany''s discount cut; the talks need not take in 50 or 60 states, and Bonn is ready to use budget funds. Brentano: diagnose first, whether it is structural or cyclical. Macmillan proposes that Lloyd go to Bonn to see Erhard and Etzel.'
     n: '[[w.aapd-1961]], no. 56, 238. Made public: [[w.aapd-1961]]. See [[cal.1961-02-22.europe-and-the-alliance-britain]]. The order: after [[cal.1961-02-22.britain-5]], the record''s order ([[w.aapd-1961]], no. 56, 238). Names: Scherpenberg, Brentano, Macmillan, Lloyd, Erhard, Etzel.'
     tags: [name:scherpenberg-albert-h-van, name:brentano-heinrich-von, name:macmillan-harold, name:lloyd-selwyn, name:erhard-ludwig, name:etzel-franz]
@@ -16108,6 +16156,7 @@ entries:
     also: [britain]
     follows:
       - cal.1961-02-22.west-germany-2
+    part_of: cal.1961-02-22.britain-6
     c: 'Macmillan: Britain is firmly resolved to join Europe and always deplored its division; Adenauer''s work is admired. The German–British expert talks on EEC–EFTA were very valuable; Anglo-French talks follow in days, then the time for decisions, and Britain will join what institutions are needed to prevent a split.'
     n: '[[w.aapd-1961]], no. 56, 238-239. Made public: [[w.aapd-1961]]. See [[cal.1961-02-22.europe-and-the-alliance-britain]]. The order: after [[cal.1961-02-22.west-germany-2]], the record''s order ([[w.aapd-1961]], no. 56, 238). Names: Macmillan, Adenauer.'
     tags: [name:macmillan-harold, name:adenauer-konrad]
@@ -16119,6 +16168,7 @@ entries:
     also: [britain]
     follows:
       - cal.1961-02-22.european-community-2
+    part_of: cal.1961-02-22.britain-6
     c: 'Macmillan: Britain will join European consultations in any forum if invited, though the WEU has not been very lively; in a "Europe of fatherlands" it wants to be one.'
     n: '[[w.aapd-1961]], no. 56, 239. Made public: [[w.aapd-1961]]. See [[cal.1961-02-22.europe-and-the-alliance-britain]]. The order: after [[cal.1961-02-22.european-community-2]], the record''s order ([[w.aapd-1961]], no. 56, 239). Names: Macmillan.'
     tags: [name:macmillan-harold]
@@ -16130,6 +16180,7 @@ entries:
     also: [britain]
     follows:
       - cal.1961-02-22.european-community-3
+    part_of: cal.1961-02-22.britain-6
     c: 'Macmillan points to NATO''s May council: military and technical talk has often neglected politics; once EEC–EFTA is solved, NATO''s problems may ease, Europe''s economic split having set the alliance a bad example and helped its fatigue. Lord Home urges a review, possible by Oslo, of tactical nuclear arms against conventional, and blames NATO''s malaise on too little consultation on the real questions.'
     n: '[[w.aapd-1961]], no. 56, 239-240. Made public: [[w.aapd-1961]]. See [[cal.1961-02-22.europe-and-the-alliance-britain]]. The order: after [[cal.1961-02-22.european-community-3]], the record''s order ([[w.aapd-1961]], no. 56, 239). Names: Macmillan, Home.'
     tags: [name:macmillan-harold, name:douglas-home-alec]
@@ -16141,6 +16192,7 @@ entries:
     also: [west-germany]
     follows:
       - cal.1961-02-22.europe-and-the-alliance-4
+    part_of: cal.1961-02-22.britain-6
     c: 'Adenauer: the NATO Council consults too little because the United States has not taken the leading part that is its due, its representative often without instructions; if the U.S. gives NATO no weight, the others cannot be expected to.'
     n: '[[w.aapd-1961]], no. 56, 240. Made public: [[w.aapd-1961]]. See [[cal.1961-02-22.europe-and-the-alliance-britain]]. The order: after [[cal.1961-02-22.europe-and-the-alliance-4]], the record''s order ([[w.aapd-1961]], no. 56, 240). Names: Adenauer.'
     tags: [name:adenauer-konrad]
@@ -16152,6 +16204,7 @@ entries:
     also: [britain, west-germany]
     follows:
       - cal.1961-02-22.europe-and-the-alliance-5
+    part_of: cal.1961-02-22.britain-6
     c: 'Brentano: Britain''s absence is a structural fault in the European community, and its joining would be a gain. But the EEC must lead to political unity too, the framework of German–French understanding; a rift with France would change U.S. policy, so nothing may endanger it. Between full and non-membership lie many shades; the Commonwealth tie is vital to the free world. A political Europe as once planned may be impossible; he hopes for four-power talks of Britain, France, Italy and Germany.'
     n: '[[w.aapd-1961]], no. 56, 240. Made public: [[w.aapd-1961]]. See [[cal.1961-02-22.europe-and-the-alliance-britain]]. The order: after [[cal.1961-02-22.europe-and-the-alliance-5]], the record''s order ([[w.aapd-1961]], no. 56, 240). Names: Brentano.'
     tags: [name:brentano-heinrich-von]
@@ -16163,6 +16216,7 @@ entries:
     also: [britain]
     follows:
       - cal.1961-02-22.european-community-4
+    part_of: cal.1961-02-22.britain-6
     c: 'Brentano sums up Paris: every step to stronger political unity of the EEC, and none that hinders cooperation with Britain. The heads-of-government consultation could also be held in the WEU with Britain, the two brought close in time. His theses: the EEC not weakened, a forum for work with Britain, four-power talks on EEC–EFTA soon, more consultation in the WEU.'
     n: '[[w.aapd-1961]], no. 56, 241. Made public: [[w.aapd-1961]]. See [[cal.1961-02-22.europe-and-the-alliance-britain]]. The order: after [[cal.1961-02-22.european-community-4]], the record''s order ([[w.aapd-1961]], no. 56, 241). Names: Brentano.'
     tags: [name:brentano-heinrich-von]
@@ -16174,6 +16228,7 @@ entries:
     also: [britain]
     follows:
       - cal.1961-02-22.european-community-5
+    part_of: cal.1961-02-22.britain-6
     c: 'Heath thanks Brentano for the compromise: third ways between membership and not matter to Britain, which wants no dissolution or distortion of the EEC, its successes more and more recognized, but will guard its EFTA partners. The WEU meets on Feb. 27 on Recommendation 53, which Britain has accepted; consultation must be of all seven, not the Six first. Adenauer agrees. The talks adjourn to the next morning.'
     n: '[[w.aapd-1961]], no. 56, 241. Made public: [[w.aapd-1961]]. See [[cal.1961-02-22.europe-and-the-alliance-britain]]. The order: after [[cal.1961-02-22.european-community-5]], the record''s order ([[w.aapd-1961]], no. 56, 241). Names: Heath, Brentano, Adenauer.'
     tags: [name:heath-edward-r-g, name:brentano-heinrich-von, name:adenauer-konrad]
@@ -16836,6 +16891,19 @@ entries:
     c: Kennedy writes to Adenauer that he has asked Harriman to go to Europe for informal talks with the British, French, Italian and German governments on the state of the world.
     n: '[[w.aapd-1961]], no. 55, 228 n.4. Made public: [[w.aapd-1961]]. To check: Kennedy to Adenauer, Feb. 23, 1961, B 32 (Referat 305), Bd. 135, PA/AA (cited by [[w.aapd-1961]], no. 55, 228 n.4). Names: Kennedy, Adenauer, Harriman. Check: the place.'
     tags: [name:kennedy-john-f, name:adenauer-konrad, name:harriman-w-averell]
+  - id: cal.1961-02-23.britain-3
+    when: Feb. 23
+    date: '1961-02-23'
+    time: '1961-02-23T10:30:00Z'
+    place: london
+    thread: britain
+    also: [west-germany, europe-and-the-alliance]
+    follows:
+      - cal.1961-02-22.britain-6
+    c: 'Macmillan and Adenauer, the talks resumed at 10.30, with Brentano, Heath and Selwyn Lloyd, to their close. In turn: space research; Britain and the Community''s institutions; consultation in the WEU; détente, Berlin and disarmament; NATO, control of its nuclear arms, the OECD and MC 70; the Soviet memorandum; NATO''s politics and its Secretary General; de Gaulle; installations in Britain for the Bundeswehr; Poland; Lloyd''s visit to Bonn.'
+    n: '[[w.aapd-1961]], no. 56, 241–249. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-22.britain-6]], the record''s order ([[w.aapd-1961]], no. 56, 241). See [[cal.1961-02-22.europe-and-the-alliance-britain]]. Names: Macmillan, Adenauer, Brentano, Heath, Lloyd, de Gaulle.'
+    tags: [name:macmillan-harold, name:adenauer-konrad, name:brentano-heinrich-von, name:heath-edward-r-g, name:lloyd-selwyn, name:de-gaulle-charles]
+    time_zone: Europe/London
   - id: cal.1961-02-23.space
     when: Feb. 23
     date: '1961-02-23'
@@ -16843,10 +16911,9 @@ entries:
     place: london
     thread: space
     also: [european-community, britain]
-    follows:
-      - cal.1961-02-22.european-community-6
+    part_of: cal.1961-02-23.britain-3
     c: The talks reopen at 10:30. Macmillan raises European cooperation in space research, not to compete with the United States but to build a base for later work with it, of great commercial weight.
-    n: '[[w.aapd-1961]], no. 56, 241-242. The words: "um 10.30 Uhr wieder eröffnet". Made public: [[w.aapd-1961]]. See [[cal.1961-02-22.europe-and-the-alliance-britain]]. The order: after [[cal.1961-02-22.european-community-6]], the record''s order ([[w.aapd-1961]], no. 56, 241). Names: Macmillan.'
+    n: '[[w.aapd-1961]], no. 56, 241-242. The words: "um 10.30 Uhr wieder eröffnet". Made public: [[w.aapd-1961]]. See [[cal.1961-02-22.europe-and-the-alliance-britain]]. Names: Macmillan.'
     tags: [name:macmillan-harold]
     time_zone: Europe/London
   - id: cal.1961-02-23.space-2
@@ -16857,6 +16924,7 @@ entries:
     also: [west-germany, european-community]
     follows:
       - cal.1961-02-23.space
+    part_of: cal.1961-02-23.britain-3
     c: 'Brentano: the Federal Republic is very interested, not only in the rocket but in the prospects, such as telecommunications, that Europe should not shut itself out of, and will now examine its part; Thorneycroft''s Bonn visit gave occasion for talk. Adenauer: his heart is in it.'
     n: '[[w.aapd-1961]], no. 56, 242. Made public: [[w.aapd-1961]]. See [[cal.1961-02-22.europe-and-the-alliance-britain]]. The order: after [[cal.1961-02-23.space]], the record''s order ([[w.aapd-1961]], no. 56, 242). Names: Brentano, Adenauer, Thorneycroft.'
     tags: [name:brentano-heinrich-von, name:adenauer-konrad, name:thorneycroft-peter]
@@ -16868,6 +16936,7 @@ entries:
     also: [britain]
     follows:
       - cal.1961-02-23.space-2
+    part_of: cal.1961-02-23.britain-3
     c: 'Macmillan: Britain is ready to share in all institutions matching its part; a full member of a club joins its old and new institutions, with some reservation on political ones. Heath: Britain has an arrangement only with the Coal and Steel Community; Profumo''s offer of early summer 1960 to consider all three was not pursued, the Six wanting to reorganize first; a bridge to EFTA may or may not need new ones.'
     n: '[[w.aapd-1961]], no. 56, 242. Made public: [[w.aapd-1961]]. See [[cal.1961-02-22.europe-and-the-alliance-britain]]. The order: after [[cal.1961-02-23.space-2]], the record''s order ([[w.aapd-1961]], no. 56, 242). Names: Macmillan, Heath, Profumo.'
     tags: [name:macmillan-harold, name:heath-edward-r-g, name:john-profumo]
@@ -16879,6 +16948,7 @@ entries:
     also: [britain]
     follows:
       - cal.1961-02-23.european-community
+    part_of: cal.1961-02-23.britain-3
     c: 'Heath: the German proposal of more political consultation in the WEU interests Britain greatly, and it would accept any invitation to a meeting of heads of government. Brentano agrees, and says it is right not to take up the three institutions yet, the Six studying their simplification; others'' share must be institutionally assured; the WEU will look at the consultation on Feb. 27.'
     n: '[[w.aapd-1961]], no. 56, 243. Made public: [[w.aapd-1961]]. See [[cal.1961-02-22.europe-and-the-alliance-britain]]. The order: after [[cal.1961-02-23.european-community]], the record''s order ([[w.aapd-1961]], no. 56, 243). Names: Heath, Brentano.'
     tags: [name:heath-edward-r-g, name:brentano-heinrich-von]
@@ -16890,6 +16960,7 @@ entries:
     also: [west-germany, soviet-union]
     follows:
       - cal.1961-02-23.european-community-2
+    part_of: cal.1961-02-23.britain-3
     c: 'Asked by Macmillan, Adenauer: the aim must be general détente; the German question is a small part and should not start a new crisis, Bonn wishing things left as they are until tension falls. After Kennedy''s strong words Khrushchev will hardly make Berlin his first subject, so it will not be acute soon. East–West talks must wait until Kennedy''s government has found its feet. Soviet readiness to disarm depends on the West: Khrushchev waits for it to split.'
     n: '[[w.aapd-1961]], no. 56, 243. Made public: [[w.aapd-1961]]. See [[cal.1961-02-22.europe-and-the-alliance-britain]]. The order: after [[cal.1961-02-23.european-community-2]], the record''s order ([[w.aapd-1961]], no. 56, 243). Names: Adenauer, Macmillan, Kennedy, Khrushchev.'
     tags: [name:adenauer-konrad, name:macmillan-harold, name:kennedy-john-f, name:khrushchev-nikita-s]
@@ -16901,6 +16972,7 @@ entries:
     also: [west-germany]
     follows:
       - cal.1961-02-23.berlin-and-vienna-4
+    part_of: cal.1961-02-23.britain-3
     c: 'Adenauer: NATO''s interest has faded with the memory of war; some members, France among them, will not meet their duties. Germany is meeting MC 70 militarily but is far behind in inner readiness for a clash with the East, out of regard for domestic politics; the SPD changed its NATO stand out of pure opportunism. The NATO Council has done nothing on psychological warfare or propaganda, where the U.S. failed to lead; he hopes for progress from the new U.S. ambassador.'
     n: '[[w.aapd-1961]], no. 56, 243-244. Made public: [[w.aapd-1961]]. See [[cal.1961-02-22.europe-and-the-alliance-britain]]. The order: after [[cal.1961-02-23.berlin-and-vienna-4]], the record''s order ([[w.aapd-1961]], no. 56, 243). Names: Adenauer, Finletter.'
     tags: [name:adenauer-konrad, name:finletter-thomas-k]
@@ -16912,6 +16984,7 @@ entries:
     also: [west-germany, testing]
     follows:
       - cal.1961-02-23.europe-and-the-alliance-4
+    part_of: cal.1961-02-23.britain-3
     c: 'Adenauer: it is intolerable that the alliance may use nuclear arms only on the U.S. President''s order, which may come far too late or be refused; that drives states to get their own, France the first, not the last. He went over this with Norstad and Spaak in summer 1960; Norstad failed to carry his plan for a NATO nuclear force. SACEUR must have power to use them at need; U.S. leadership and the alliance''s arming must be settled soon.'
     n: '[[w.aapd-1961]], no. 56, 244-245. Made public: [[w.aapd-1961]]. See [[cal.1961-02-22.europe-and-the-alliance-britain]]. The order: after [[cal.1961-02-23.europe-and-the-alliance-4]], the record''s order ([[w.aapd-1961]], no. 56, 244). Names: Adenauer, Norstad, Spaak, Khrushchev.'
     tags: [name:adenauer-konrad, name:norstad-lauris, name:spaak-paul-henri, name:khrushchev-nikita-s]
@@ -16923,6 +16996,7 @@ entries:
     also: [britain, testing]
     follows:
       - cal.1961-02-23.europe-and-the-alliance-5
+    part_of: cal.1961-02-23.britain-3
     c: 'Macmillan agrees NATO must coordinate faster: the Soviets see one battlefield, the West still spheres of influence; use NATO more, as on the Congo and Laos. Some in Europe fear the U.S. would fire too late, Britain that it would fire too soon. Tactical weapons are dangerously played down, an atomic cannon''s shell equal to the Hiroshima bomb; armies must not be so armed that their use sets off the great war. A political authority must give the order, and the fewer deciding, the more credible: leave it with the President.'
     n: '[[w.aapd-1961]], no. 56, 245-246. Made public: [[w.aapd-1961]]. See [[cal.1961-02-22.europe-and-the-alliance-britain]]. The order: after [[cal.1961-02-23.europe-and-the-alliance-5]], the record''s order ([[w.aapd-1961]], no. 56, 245). Names: Macmillan, Adenauer.'
     tags: [name:macmillan-harold, name:adenauer-konrad]
@@ -16934,6 +17008,7 @@ entries:
     also: [economy, britain]
     follows:
       - cal.1961-02-23.europe-and-the-alliance-6
+    part_of: cal.1961-02-23.britain-3
     c: Selwyn Lloyd reports that Burgess, the U.S. ambassador to NATO, gave him the impression the U.S. would centre its planned economic planning agency of the free world on the OECD, which all Europe should support. Adenauer agrees on the OECD's weight.
     n: '[[w.aapd-1961]], no. 56, 246. Made public: [[w.aapd-1961]]. See [[cal.1961-02-22.europe-and-the-alliance-britain]]. The order: after [[cal.1961-02-23.europe-and-the-alliance-6]], the record''s order ([[w.aapd-1961]], no. 56, 246). Names: Lloyd, Burgess, Adenauer.'
     tags: [name:lloyd-selwyn, name:burgess-w-randolph, name:adenauer-konrad]
@@ -16945,6 +17020,7 @@ entries:
     also: [west-germany, soviet-union]
     follows:
       - cal.1961-02-23.europe-and-the-alliance-7
+    part_of: cal.1961-02-23.britain-3
     c: Adenauer has heard of plans to replace MC 70; Europe's members must have a say in rearmament, and NATO's weaknesses are all too plain, the Soviets surely knowing Norstad has not prevailed. Khrushchev is above all a nationalist, heir of the tsars, with pan-Slav aims; an EEC under Soviet sway would make the U.S. position untenable, so NATO must deter.
     n: '[[w.aapd-1961]], no. 56, 246. Made public: [[w.aapd-1961]]. See [[cal.1961-02-22.europe-and-the-alliance-britain]]. The order: after [[cal.1961-02-23.europe-and-the-alliance-7]], the record''s order ([[w.aapd-1961]], no. 56, 246). Names: Adenauer, Norstad, Khrushchev.'
     tags: [name:adenauer-konrad, name:norstad-lauris, name:khrushchev-nikita-s]
@@ -16956,6 +17032,7 @@ entries:
     also: [west-germany, britain, soviet-union]
     follows:
       - cal.1961-02-23.europe-and-the-alliance-8
+    part_of: cal.1961-02-23.britain-3
     c: 'To Heath, Brentano: the reasons for the Soviet memorandum are hard to see, perhaps East German pressure, or to force the question before U.S. views form; Moscow seeks bilateral talks to suggest Bonn might settle without its allies, which it will not. The note is slightly worse; an interim Berlin solution on condition of a treaty with both German states, and concessions on Berlin if Bonn helps draft it, are both unacceptable, as they would fix the division. Bonn will answer only after agreeing with its allies.'
     n: '[[w.aapd-1961]], no. 56, 246-247. Made public: [[w.aapd-1961]]. See [[cal.1961-02-22.europe-and-the-alliance-britain]]. The order: after [[cal.1961-02-23.europe-and-the-alliance-8]], the record''s order ([[w.aapd-1961]], no. 56, 246). Names: Brentano, Heath.'
     tags: [name:brentano-heinrich-von, name:heath-edward-r-g]
@@ -16967,6 +17044,7 @@ entries:
     also: [west-germany]
     follows:
       - cal.1961-02-23.berlin-and-vienna-5
+    part_of: cal.1961-02-23.britain-3
     c: 'Brentano: NATO needs more political content, an army without political will being impossible; no taboos, the Council may at times speak of Algeria or Indonesia even without agreement. To Macmillan, Adenauer: Bonn backs Stikker for Secretary General; Brosio''s candidacy is not fortunate, he knows NATO too little and it would mean Casardi''s recall.'
     n: '[[w.aapd-1961]], no. 56, 247-248. Made public: [[w.aapd-1961]]. See [[cal.1961-02-22.europe-and-the-alliance-britain]]. The order: after [[cal.1961-02-23.berlin-and-vienna-5]], the record''s order ([[w.aapd-1961]], no. 56, 247). Names: Brentano, Adenauer, Macmillan, Stikker, Brosio, Casardi.'
     tags: [name:brentano-heinrich-von, name:adenauer-konrad, name:macmillan-harold, name:stikker-dirk-u, name:brosio-manlio-g, name:alberico-casardi]
@@ -16978,6 +17056,7 @@ entries:
     also: [france]
     follows:
       - cal.1961-02-23.europe-and-the-alliance-9
+    part_of: cal.1961-02-23.britain-3
     c: Asked by Macmillan, Adenauer says de Gaulle still doubts NATO, behind it his doubt of the United States, but may forgo further nuclear arming of the French army if NATO becomes an atomic power; Adenauer hopes France will one day return fully; de Gaulle was always convinced NATO must exist.
     n: '[[w.aapd-1961]], no. 56, 248. Made public: [[w.aapd-1961]]. See [[cal.1961-02-22.europe-and-the-alliance-britain]]. The order: after [[cal.1961-02-23.europe-and-the-alliance-9]], the record''s order ([[w.aapd-1961]], no. 56, 248). Names: Adenauer, de Gaulle, Macmillan.'
     tags: [name:adenauer-konrad, name:de-gaulle-charles, name:macmillan-harold]
@@ -16989,6 +17068,7 @@ entries:
     also: [britain]
     follows:
       - cal.1961-02-23.europe-and-the-alliance-10
+    part_of: cal.1961-02-23.britain-3
     c: Adenauer thanks the British for their stand in the talks at Paris on Feb. 22 on providing logistic installations in Britain for the Bundeswehr.
     n: '[[w.aapd-1961]], no. 56, 248. Made public: [[w.aapd-1961]]. See [[cal.1961-02-22.europe-and-the-alliance-britain]]. The order: after [[cal.1961-02-23.europe-and-the-alliance-10]], the record''s order ([[w.aapd-1961]], no. 56, 248). Names: Adenauer.'
     tags: [name:adenauer-konrad]
@@ -17000,6 +17080,7 @@ entries:
     also: [west-germany, britain]
     follows:
       - cal.1961-02-23.west-germany
+    part_of: cal.1961-02-23.britain-3
     c: 'Asked by Macmillan, Adenauer reviews Beitz''s trips. Bonn much wants good relations: by national feeling and religion the Poles belong to western Europe and will always be an antidote to communism. It has sought talks for years without success, and he believes Moscow has stopped the present Polish readiness after contacts began.'
     n: '[[w.aapd-1961]], no. 56, 248. Made public: [[w.aapd-1961]]. See [[cal.1961-02-22.europe-and-the-alliance-britain]]. The order: after [[cal.1961-02-23.west-germany]], the record''s order ([[w.aapd-1961]], no. 56, 248). Names: Adenauer, Beitz, Macmillan.'
     tags: [name:adenauer-konrad, name:berthold-beitz, name:macmillan-harold]
@@ -17011,6 +17092,7 @@ entries:
     also: [west-germany]
     follows:
       - cal.1961-02-23.poland
+    part_of: cal.1961-02-23.britain-3
     c: 'The talks close: Macmillan thanks for the spirit of cooperation and warmly thanks Scherpenberg, about to leave his office, for his part in German–British relations. Lloyd is to go to Bonn in the first half of March on finance, with a senior Foreign Office official; Macmillan suggests informing each other more through diplomats, letters having led to indiscretions.'
     n: '[[w.aapd-1961]], no. 56, 248-249. Made public: [[w.aapd-1961]]. See [[cal.1961-02-22.europe-and-the-alliance-britain]]. The order: after [[cal.1961-02-23.poland]], the record''s order ([[w.aapd-1961]], no. 56, 248). Names: Macmillan, Scherpenberg, Lloyd.'
     tags: [name:macmillan-harold, name:scherpenberg-albert-h-van, name:lloyd-selwyn]
@@ -17045,6 +17127,14 @@ entries:
     c: 'Premier Ileo too, Munzel reports, calls the Security Council decisions interference in internal Congolese affairs and a violation of sovereignty: the Congolese government would take an attempt to enforce them as a U.N. declaration of war and defend itself by every means.'
     n: '[[w.aapd-1961]], no. 72, 331 n.45 (Munzel''s report of Feb. 23). Made public: [[w.aapd-1961]]. To check: Munzel''s telegram 70, B 34 (Referat 307), Bd. 252, PA/AA (cited by [[w.aapd-1961]], no. 72, 331 n.45). The order: after [[cal.1961-02-22.congo-8]], Munzel''s two reports are a day apart ([[w.aapd-1961]], no. 72, 331 n.45). Names: Ileo, Munzel. Check: the day of Ileo''s words.'
     tags: [name:ileo-joseph, name:kurt-munzel]
+  - id: cal.1961-02-23.france
+    when: Feb. 23
+    date: '1961-02-23'
+    place: orly
+    thread: france
+    c: 'De Gaulle inaugurates the Orly air terminal, with President Maga of Dahomey present, after the president of the Paris airport and the Minister of Public Works have spoken: the terminal answers to Paris and its traffic, a national ambition, with the Caravelle, Mirage and Alouette, to take and hold its place among the peoples.'
+    n: '[[w.gaulle-discours-et-messages-3]], 304–05. Names: de Gaulle, Maga.'
+    tags: [name:de-gaulle-charles, name:maga-hubert]
   - id: cal.1961-02-24.crime-and-hijacking
     when: Feb. 24
     date: '1961-02-24'
@@ -18560,7 +18650,7 @@ entries:
     date: '1961-02-26'
     thread: morocco
     c: Mohamed V dies; Hassan II King of Morocco.
-    n: 'FRUS 1961–63, XXI, doc. [111](https://history.state.gov/historicaldocuments/frus1961-63v21/d111). [[w.gaulle-discours-et-messages-vol]], 110 n.3; [[w.gaulle-lettres-notes-et-carnets-1986]], 408 (the chronology). See [[cal.1961-02-21.africa]]. Names: Mohamed V, Hassan II.'
+    n: 'FRUS 1961–63, XXI, doc. [111](https://history.state.gov/historicaldocuments/frus1961-63v21/d111). [[w.gaulle-discours-et-messages-vol]], 110 n.3; [[w.gaulle-lettres-notes-et-carnets-1986]], 408 (the chronology); [[w.gaulle-discours-et-messages-3]], 324 n.4. See [[cal.1961-02-21.africa]]. Names: Mohamed V, Hassan II.'
     tags: [name:mohamed-v, name:hassan-ii, a:polity:ma]
   - id: cal.1961-02-26.opinion
     when: Feb. 26
@@ -18755,6 +18845,7 @@ entries:
     place: marly-le-roi
     thread: europe-and-the-alliance
     also: [west-germany]
+    part_of: cal.1961-02-26.europe-and-the-alliance-19
     c: 'Brentano calls on Norstad at his house at Marly-le-Roi, Walther present. Adenauer, after a talk with Strauss on Feb. 21, is troubled that Norstad is pessimistic about U.S. NATO policy. Norstad denies it flatly: in Washington he got a most favourable impression, raised Herter''s hint tying the gold problem to the troops and asked for a categorical statement; the new administration is if anything more committed than Eisenhower''s these three or four years.'
     n: '[[w.aapd-1961]], no. 61, 268-269. Opens at 17.30. Made public: [[w.aapd-1961]]. To check: the record handled under Walter Boss''s note of Mar. 6, "1st version stays in the office" (cited by [[w.aapd-1961]], no. 61, 268 n.1). Names: Brentano, Norstad, Walther, Adenauer, Strauss, Herter, Eisenhower.'
     tags: [name:norstad-lauris, name:brentano-heinrich-von, name:strauss-franz-josef, name:gebhard-von-walther, name:adenauer-konrad, name:herter-christian-a, name:eisenhower-dwight-d]
@@ -18771,6 +18862,17 @@ entries:
     c: Norstad tells Brentano at Marly-le-Roi he has no doubt of American NATO policy, never so clearly stated in Washington since Dulles's days, and cannot see where Strauss got the idea; at Lake Como the questions were a guarantee of nuclear weapons for Europe, a say in their use and, if so, a multilateral command.
     n: '[[w.akten-zur-auswartigen-politik]], no. 11, 72 n.20 and 87 n.83. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Brentano, Norstad, Strauss, Dulles. Check: the place as printed, Marly-le-Roi.'
     tags: [name:norstad-lauris, name:brentano-heinrich-von, name:strauss-franz-josef, name:dulles-john-foster]
+  - id: cal.1961-02-26.europe-and-the-alliance-19
+    when: Feb. 26
+    date: '1961-02-26'
+    time: '1961-02-26T16:30:00Z'
+    place: marly-le-roi
+    thread: europe-and-the-alliance
+    also: [west-germany]
+    c: 'Brentano calls on Norstad at his house at Marly-le-Roi, Walther present, 17.30 to about 19.00. In turn: Strauss''s account of American NATO policy, denied; Kennedy on U.S. forces; Acheson''s review; conventional and nuclear strategy; control of atomic weapons; Britain''s questions and forces; the May meeting; de Gaulle and NATO; the Congo; Khrushchev; the latest Soviet note; NATO''s next Secretary General.'
+    n: '[[w.aapd-1961]], no. 61, 268–276. Made public: [[w.aapd-1961]]. Names: Brentano, Norstad, Walther, Strauss, Kennedy, Acheson, de Gaulle, Khrushchev.'
+    tags: [name:brentano-heinrich-von, name:norstad-lauris, name:gebhard-von-walther, name:strauss-franz-josef, name:kennedy-john-f, name:acheson-dean-g, name:de-gaulle-charles, name:khrushchev-nikita-s]
+    time_zone: Europe/Paris
   - id: cal.1961-02-26.europe-and-the-alliance-2
     when: Feb. 26
     date: '1961-02-26'
@@ -18779,6 +18881,7 @@ entries:
     also: [west-germany]
     follows:
       - cal.1961-02-26.europe-and-the-alliance
+    part_of: cal.1961-02-26.europe-and-the-alliance-19
     c: 'Brentano: the same impression; no such clear language from Washington since Dulles. Kennedy told him categorically that U.S. forces must stay in Germany and Europe in number and potential, economic problems or not. Norstad: he asked Kennedy to remove Herter''s hint; Kennedy welcomed it and four days later made his statement at his press conference, having sent Norstad the draft, where "effective forces" was changed at Norstad''s wish to "our forces".'
     n: '[[w.aapd-1961]], no. 61, 269. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-26.europe-and-the-alliance]], the record''s order ([[w.aapd-1961]], no. 61, 269). Names: Brentano, Norstad, Kennedy, Herter, Dulles.'
     tags: [name:brentano-heinrich-von, name:norstad-lauris, name:kennedy-john-f, name:herter-christian-a, name:dulles-john-foster]
@@ -18795,6 +18898,7 @@ entries:
     also: [west-germany]
     follows:
       - cal.1961-02-26.europe-and-the-alliance-2
+    part_of: cal.1961-02-26.europe-and-the-alliance-19
     c: 'Norstad cannot imagine how Strauss got the idea: he has not seen him since December, and then briefly. Asked about Strauss''s further claim that the Pentagon is nervous about the new administration and that Norstad thinks so too, he finds not the slightest sign, and says Ambassador Thompson shares his view, the exact opposite of what Strauss seems to have said.'
     n: '[[w.aapd-1961]], no. 61, 269-270. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-26.europe-and-the-alliance-2]], the record''s order ([[w.aapd-1961]], no. 61, 269-270). Names: Norstad, Strauss, Thompson.'
     tags: [name:norstad-lauris, name:strauss-franz-josef, name:thompson-llewellyn-e]
@@ -18811,6 +18915,7 @@ entries:
     also: [west-germany]
     follows:
       - cal.1961-02-26.europe-and-the-alliance-3
+    part_of: cal.1961-02-26.europe-and-the-alliance-19
     c: 'Brentano: Acheson asked him for German views on NATO for his report; he is very positive, the one difficulty command over nuclear weapons, which cannot be put in fifteen hands, nor in five: a matter of procedure, not substance. Norstad describes Acheson''s group as very loose, with one not well-qualified military technician, Norstad''s own political adviser lent; it reviews NATO policy, political-military, consultation and economic, and will publish nothing.'
     n: '[[w.aapd-1961]], no. 61, 270. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-26.europe-and-the-alliance-3]], the record''s order ([[w.aapd-1961]], no. 61, 270). Names: Brentano, Acheson, Norstad.'
     tags: [name:brentano-heinrich-von, name:acheson-dean-g, name:norstad-lauris]
@@ -18827,6 +18932,7 @@ entries:
     also: [west-germany]
     follows:
       - cal.1961-02-26.europe-and-the-alliance-4
+    part_of: cal.1961-02-26.europe-and-the-alliance-19
     c: 'Norstad on Acheson''s regular helpers: Bowie (which, he knows, somewhat worries Adenauer), Professor Schelling of Harvard, a great disarmament expert, and at present Nitze; Professor Rostow and Ball only ad hoc, Finletter at two or three sittings. On the military side nobody has hinted at cutting forces: most favour more conventional forces of all allies; he finds it good that the Herter proposal is examined, some influential men having lost touch in eight years out.'
     n: '[[w.aapd-1961]], no. 61, 270-271. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-26.europe-and-the-alliance-4]], the record''s order ([[w.aapd-1961]], no. 61, 270-271). Names: Norstad, Bowie, Adenauer, Schelling, Nitze, Ball, Finletter, Herter, Acheson. Check: which Rostow.'
     tags: [name:norstad-lauris, name:bowie-robert-r, name:adenauer-konrad, name:schelling-thomas-c, name:nitze-paul, name:ball-george-w, name:finletter-thomas-k, name:herter-christian-a, name:acheson-dean-g]
@@ -18843,6 +18949,7 @@ entries:
     also: [west-germany]
     follows:
       - cal.1961-02-26.europe-and-the-alliance-5
+    part_of: cal.1961-02-26.europe-and-the-alliance-19
     c: Norstad expects the outcome to be today's NATO policy, heavy reliance on conventional arms, their equipment, deployment and numbers improved. But Western Europe cannot be defended without nuclear weapons even with the forces doubled; the threshold below which an attack can be beaten off conventionally can be raised, as SHAPE urged, ideally to near general war. His own atomic stock has grown steadily since 1952 and is widely dispersed.
     n: '[[w.aapd-1961]], no. 61, 271. [[w.aapd-1961]], no. 115, 530 n.6. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-26.europe-and-the-alliance-5]], the record''s order ([[w.aapd-1961]], no. 61, 271). Names: Norstad.'
     tags: [name:norstad-lauris]
@@ -18859,6 +18966,7 @@ entries:
     also: [west-germany]
     follows:
       - cal.1961-02-26.europe-and-the-alliance-6
+    part_of: cal.1961-02-26.europe-and-the-alliance-19
     c: 'Norstad: with Adenauer at Lake Como he put three questions: are the European countries to have a clear guarantee that the atomic weapons for their defence will be there; a substantial say on their use; and if both, a multilateral, not bilateral or scattered, command. Acheson is examining it; Kennedy asked and listened attentively, but what he will propose Norstad does not know.'
     n: '[[w.aapd-1961]], no. 61, 271. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-26.europe-and-the-alliance-6]], the record''s order ([[w.aapd-1961]], no. 61, 271). Names: Norstad, Adenauer, Acheson, Kennedy.'
     tags: [name:norstad-lauris, name:adenauer-konrad, name:acheson-dean-g, name:kennedy-john-f]
@@ -18875,6 +18983,7 @@ entries:
     also: [west-germany]
     follows:
       - cal.1961-02-26.europe-and-the-alliance-7
+    part_of: cal.1961-02-26.europe-and-the-alliance-19
     c: 'Walther asks whether the NATO Council may hope to learn how command over atomic weapons is handled in U.S. forces: Norstad says no. NATO''s non-American forces should be handled like American ones, which do not hold the weapons: he does. He gives two orders, "fire" down NATO channels and, by another, to the American custodian to hand the weapon over; custodians in the Pacific too, he not delegating his own.'
     n: '[[w.aapd-1961]], no. 61, 271-272. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-26.europe-and-the-alliance-7]], the record''s order ([[w.aapd-1961]], no. 61, 271-272). Names: Walther, Norstad.'
     tags: [name:gebhard-von-walther, name:norstad-lauris]
@@ -18891,6 +19000,7 @@ entries:
     also: [west-germany]
     follows:
       - cal.1961-02-26.europe-and-the-alliance-8
+    part_of: cal.1961-02-26.europe-and-the-alliance-19
     c: 'Brentano sees no other way, a regional commander''s authority to use such weapons being unthinkable. Norstad: neither Acheson nor Kennedy can solve it; the NATO Council must press Washington much harder with its own proposals. Spaak told him to ask what the Americans intend; Norstad would tell them what one wants proposed (Brentano writes "right" beside it).'
     n: '[[w.aapd-1961]], no. 61, 272. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-26.europe-and-the-alliance-8]], the record''s order ([[w.aapd-1961]], no. 61, 272). Names: Brentano, Norstad, Acheson, Kennedy, Spaak.'
     tags: [name:brentano-heinrich-von, name:norstad-lauris, name:acheson-dean-g, name:kennedy-john-f, name:spaak-paul-henri]
@@ -18907,6 +19017,7 @@ entries:
     also: [west-germany, britain]
     follows:
       - cal.1961-02-26.europe-and-the-alliance-9
+    part_of: cal.1961-02-26.europe-and-the-alliance-19
     c: 'Walther suggests the British paper gives occasion for discussion. Norstad: Britain will not take its stand yet; it is most unbritish to ask questions without the answers ready, so it means to be prepared to decide at the right time: the questions are stones laid on a road so that the bus cannot go fast and one can jump aboard at any moment.'
     n: '[[w.aapd-1961]], no. 61, 272. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-26.europe-and-the-alliance-9]], the record''s order ([[w.aapd-1961]], no. 61, 272). Names: Walther, Norstad.'
     tags: [name:gebhard-von-walther, name:norstad-lauris]
@@ -18923,6 +19034,7 @@ entries:
     also: [west-germany, britain, defense]
     follows:
       - cal.1961-02-26.europe-and-the-alliance-10
+    part_of: cal.1961-02-26.europe-and-the-alliance-19
     c: 'Walther feels Britain wants nuclear arms withdrawn from the shield forces. Norstad: some such tendency, but it would mean a huge conventional increase the British have neither proposed nor can manage without conscription, a political catastrophe unless Labour is won over. Walther doubts Labour; Norstad, from a talk with Gaitskell, Brown and Bevan before conscription ended, thinks it quite possible.'
     n: '[[w.aapd-1961]], no. 61, 273. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-26.europe-and-the-alliance-10]], the record''s order ([[w.aapd-1961]], no. 61, 273). Names: Walther, Norstad, Gaitskell, George Brown, Bevan.'
     tags: [name:gebhard-von-walther, name:norstad-lauris, name:gaitskell-hugh, name:brown-george-a, name:aneurin-bevan]
@@ -18939,6 +19051,7 @@ entries:
     also: [west-germany, britain]
     follows:
       - cal.1961-02-26.europe-and-the-alliance-11
+    part_of: cal.1961-02-26.europe-and-the-alliance-19
     c: Walther wonders if the British paper would have the U.S. and Britain hold the nuclear periphery and the continent the shield forces; Norstad is sceptical. The White Paper suggests Britain will draw some forces from Malaya, Hong Kong and elsewhere as a gesture to NATO. It may fear losing its special position, which would be almost a second loss of India, and so hesitate over multilateral command, but will go along if Kennedy wants it. Adenauer holds the key, father of the project.
     n: '[[w.aapd-1961]], no. 61, 273-274. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-26.europe-and-the-alliance-11]], the record''s order ([[w.aapd-1961]], no. 61, 273-274). Names: Walther, Norstad, Kennedy, Adenauer.'
     tags: [name:gebhard-von-walther, name:norstad-lauris, name:kennedy-john-f, name:adenauer-konrad]
@@ -18955,6 +19068,7 @@ entries:
     also: [west-germany]
     follows:
       - cal.1961-02-26.europe-and-the-alliance-12
+    part_of: cal.1961-02-26.europe-and-the-alliance-19
     c: 'Norstad: no settlement can come by the May meeting; the best to hope for is December.'
     n: '[[w.aapd-1961]], no. 61, 274. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-26.europe-and-the-alliance-12]], the record''s order ([[w.aapd-1961]], no. 61, 274). Names: Norstad.'
     tags: [name:norstad-lauris]
@@ -18971,6 +19085,7 @@ entries:
     also: [west-germany, france]
     follows:
       - cal.1961-02-26.europe-and-the-alliance-13
+    part_of: cal.1961-02-26.europe-and-the-alliance-19
     c: 'Norstad, in a passage struck from the record on the Minister''s Office''s order: Adenauer''s account of de Gaulle on NATO is very interesting, hard as it is to say where he stands; de Gaulle showed Spaak no particular interest in it and put it, with the United Nations, among useless clubs. Norstad doubts Adenauer judges him quite rightly: he wants a European confederation led by France and later a Mediterranean one with Spain, after which he will lose interest in NATO.'
     n: '[[w.aapd-1961]], no. 61, 274-275 n.26. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-26.europe-and-the-alliance-13]], the record''s order ([[w.aapd-1961]], no. 61, 274-275). Names: Norstad, Adenauer, de Gaulle, Spaak. Check: the passage as struck.'
     tags: [name:norstad-lauris, name:adenauer-konrad, name:de-gaulle-charles, name:spaak-paul-henri]
@@ -18987,6 +19102,7 @@ entries:
     also: [west-germany, france]
     follows:
       - cal.1961-02-26.europe-and-the-alliance-14
+    part_of: cal.1961-02-26.europe-and-the-alliance-19
     c: 'Brentano, in the struck passage: de Gaulle still believes in a third force and has not given up his dreams; he will not destroy NATO now, nor take any trouble to strengthen it. Norstad: de Gaulle must do something, if reluctantly, or Adenauer will be angry with him.'
     n: '[[w.aapd-1961]], no. 61, 275 n.26. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-26.europe-and-the-alliance-14]], the record''s order ([[w.aapd-1961]], no. 61, 275). Names: Brentano, de Gaulle, Norstad, Adenauer.'
     tags: [name:brentano-heinrich-von, name:de-gaulle-charles, name:norstad-lauris, name:adenauer-konrad]
@@ -19003,6 +19119,7 @@ entries:
     also: [soviet-union, europe-and-the-alliance]
     follows:
       - cal.1961-02-26.europe-and-the-alliance-15
+    part_of: cal.1961-02-26.europe-and-the-alliance-19
     c: 'Norstad finds Khrushchev''s message on the Congo of the day before very hard and asks why now. Walther: he had bad luck with Gizenga at the United Nations and wants to make it good. Norstad: he will suffer the same setback again; thought to want above all to talk with Kennedy, he deceives himself if the Congo will help, Kennedy not being one to put up with treatment Eisenhower took over the U-2.'
     n: '[[w.aapd-1961]], no. 61, 274-275. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-26.europe-and-the-alliance-15]], the record''s order ([[w.aapd-1961]], no. 61, 274-275). Names: Norstad, Khrushchev, Walther, Gizenga, Kennedy, Eisenhower.'
     tags: [name:norstad-lauris, name:khrushchev-nikita-s, name:gebhard-von-walther, name:gizenga-antoine, name:kennedy-john-f, name:eisenhower-dwight-d]
@@ -19019,6 +19136,7 @@ entries:
     also: [europe-and-the-alliance]
     follows:
       - cal.1961-02-26.congo-3
+    part_of: cal.1961-02-26.europe-and-the-alliance-19
     c: 'Norstad: if Khrushchev is not merely pressing Kennedy he plays a very dangerous game, Kennedy having said the United Nations must be stronger. Walther asks what Ambassador Thompson expects: by Norstad, Thompson holds peace and calm essential to Khrushchev to raise living standards, with the Chinese quarrel and grave questions over his May tactics; he is keen to meet Kennedy, and Laos will be revealing.'
     n: '[[w.aapd-1961]], no. 61, 275. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-26.congo-3]], the record''s order ([[w.aapd-1961]], no. 61, 275). Names: Norstad, Khrushchev, Kennedy, Walther, Thompson.'
     tags: [name:norstad-lauris, name:khrushchev-nikita-s, name:kennedy-john-f, name:gebhard-von-walther, name:thompson-llewellyn-e]
@@ -19035,6 +19153,7 @@ entries:
     also: [soviet-union, west-germany]
     follows:
       - cal.1961-02-26.soviet-union
+    part_of: cal.1961-02-26.europe-and-the-alliance-19
     c: 'Brentano: the last Congo statement surprised him, Kennedy having given Zorin''s first in the Security Council a clear and hard answer, so that Khrushchev knew the American line, to back the United Nations and tolerate no intervention; the second is more aggressive still.'
     n: '[[w.aapd-1961]], no. 61, 275-276. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-26.soviet-union]], the record''s order ([[w.aapd-1961]], no. 61, 275-276). Names: Brentano, Kennedy, Zorin, Khrushchev.'
     tags: [name:brentano-heinrich-von, name:kennedy-john-f, name:zorin-valerian, name:khrushchev-nikita-s]
@@ -19051,6 +19170,7 @@ entries:
     also: [soviet-union, west-germany]
     follows:
       - cal.1961-02-26.congo-4
+    part_of: cal.1961-02-26.europe-and-the-alliance-19
     c: 'Asked about the latest Soviet note to Bonn, Brentano: hard in tendency if less rude than usual; no deadline, but settlement "without delay" and no regard to American decisions or the German elections. He reads it with the Congo statements: Khrushchev wants massive pressure on every front, thinking he can sway American policy. Norstad: an extremely dangerous game.'
     n: '[[w.aapd-1961]], no. 61, 276. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-26.congo-4]], the record''s order ([[w.aapd-1961]], no. 61, 276). Names: Brentano, Khrushchev, Norstad.'
     tags: [name:brentano-heinrich-von, name:khrushchev-nikita-s, name:norstad-lauris]
@@ -19067,6 +19187,7 @@ entries:
     also: [west-germany]
     follows:
       - cal.1961-02-26.berlin-and-vienna
+    part_of: cal.1961-02-26.europe-and-the-alliance-19
     c: 'Last, the succession to NATO''s Secretary General: possible French difficulties and some British manoeuvring appear; a quick solution is essential, someone between Ismay and Spaak in character. The talk ends about 19.00.'
     n: '[[w.aapd-1961]], no. 61, 276. Made public: [[w.aapd-1961]]. The order: after [[cal.1961-02-26.berlin-and-vienna]], the record''s order ([[w.aapd-1961]], no. 61, 276). Names: Spaak.'
     tags: [name:spaak-paul-henri]
@@ -19365,14 +19486,16 @@ entries:
     place: rambouillet
     thread: africa-algeria-morocco
     also: [france, tunisia]
-    c: De Gaulle and Bourguiba meet at Rambouillet.{1} Through Masmoudi's visits to Paris and then Bourguiba's, Tunisia obtains France's assurance that it will leave the Bizerte base once there is peace in Algeria and its international responsibilities in the Strait of Sicily are cleared up.{2}
-    n: 'Telegram from the Department of State to the Embassy in France, [FRUS 1961–63, XXI, doc. 40](https://history.state.gov/historicaldocuments/frus1961-63v21/d40) (Feb. 15, 1961, n.2: "De Gaulle and President Bourguiba met in Rambouillet, France, February 27-28") Made public: FRUS 1961–63, XXI (1995). [[w.gaulle-lettres-notes-et-carnets-1986]], 408 (the chronology); [[w.gaulle-lettres-notes-et-carnets-1986]], 12. See [[cal.1961-02-14.africa-algeria-morocco-2]]. Names: de Gaulle, Bourguiba. Check: the day or days: the note gives Feb. 27–28.'
+    c: De Gaulle and Bourguiba meet at Rambouillet.{1} Through Masmoudi's visits to Paris and then Bourguiba's, Tunisia obtains France's assurance that it will leave the Bizerte base once there is peace in Algeria and its international responsibilities in the Strait of Sicily are cleared up.{2} By de Gaulle's account on Sept. 5, he told Bourguiba that France could not and would not leave Bizerte, and Bourguiba seemed to accept it; Bourguiba asked a Sahara frontier rectification against Algeria, with access toward the Edjélé oil field, which France declined to study.{3}
+    n: 'Telegram from the Department of State to the Embassy in France, [FRUS 1961–63, XXI, doc. 40](https://history.state.gov/historicaldocuments/frus1961-63v21/d40) (Feb. 15, 1961, n.2: "De Gaulle and President Bourguiba met in Rambouillet, France, February 27-28") Made public: FRUS 1961–63, XXI (1995). [[w.gaulle-lettres-notes-et-carnets-1986]], 408 (the chronology); [[w.gaulle-lettres-notes-et-carnets-1986]], 12; [[w.gaulle-discours-et-messages-3]], 368; [[w.gaulle-discours-et-messages-3]], chronology, 1961. See [[cal.1961-02-14.africa-algeria-morocco-2]]. Names: de Gaulle, Bourguiba. Check: the day or days: the note gives Feb. 27–28.'
     src:
-      c: ed29d8f5
+      c: e0fd96c0
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v21/d40: 1'
         - 'w.gaulle-lettres-notes-et-carnets-1986 408: ?'
         - 'w.gaulle-lettres-notes-et-carnets-1986 12: 2'
+        - 'w.gaulle-discours-et-messages-3 368: 3'
+        - 'w.gaulle-discours-et-messages-3 chronology, 1961: 1, 2, 3'
     tags: [name:de-gaulle-charles, name:bourguiba-habib-ben-ali, a:place:rambouillet]
   - id: cal.1961-02-27.soviet-union
     when: Feb. 27
@@ -21665,12 +21788,12 @@ entries:
     n: '[FRUS 1961–63, XXII, doc. 223](https://history.state.gov/historicaldocuments/frus1961-63v22/d223). Made public: FRUS 1961–63, XXII (1996). Names: Kim Chong-p''il, Magruder. Check: the day; the place.'
     tags: [name:kim-chong-pil, name:magruder-carter-b]
   - id: cal.1961-02.africa-algeria-morocco
-    when: Feb.
-    date: 1961-02
+    when: Feb. 1
+    date: '1961-02-01'
     thread: africa-algeria-morocco
     also: [france]
-    c: General Gambiez commander in chief of the armed forces in Algeria from February.
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 61 (61 n.2). Names: Gambiez. Check: the appointment''s day.'
+    c: General Gambiez commander in chief of the armed forces in Algeria from Feb. 1.
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 61 (61 n.2); [[w.gaulle-discours-et-messages-3]], 328 (the day: "depuis le 1er février"). Names: Gambiez.'
     tags: [name:gambiez-louis-charles-fernand]
   - id: cal.1961-02.africa-algeria-morocco-3
     when: Feb.

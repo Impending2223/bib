@@ -2084,6 +2084,29 @@ entries:
         - 'w.akten-zur-auswartigen-politik no. 11, 70 n.6: all'
         - 'w.akten-zur-auswartigen-politik no. 146, 694 and n.15: ?'
     tags: [name:kennedy-john-f, name:de-gaulle-charles, name:rusk-dean, a:place:paris, a:polity:ussr]
+    conflict:
+      - field: n
+        ours: '[FRUS 1961–63, XIV, doc. 239](https://history.state.gov/historicaldocuments/frus1961-63v14/d239). [[w.akten-zur-auswartigen-politik]], no. 11, 70 n.6. [[w.akten-zur-auswartigen-politik]], no. 146, 694 and n.15 (the ministers'' decisions). See [[cal.1961-06-03.berlin-and-vienna]]. Names: Kennedy, de Gaulle, Rusk.'
+        theirs: '[FRUS 1961–63, XIV, doc. 239](https://history.state.gov/historicaldocuments/frus1961-63v14/d239). [[w.gaulle-discours-et-messages-3]], 437 n.3. See [[cal.1961-06-03.berlin-and-vienna]]. Names: Kennedy, de Gaulle, Rusk.'
+        base: '[FRUS 1961–63, XIV, doc. 239](https://history.state.gov/historicaldocuments/frus1961-63v14/d239). See [[cal.1961-06-03.berlin-and-vienna]]. Names: Kennedy, de Gaulle, Rusk.'
+        from: git merge lists/cal/196112.yaml
+      - field: src
+        ours:
+          c: b9efd054
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d239: all'
+            - 'w.akten-zur-auswartigen-politik no. 11, 70 n.6: all'
+            - 'w.akten-zur-auswartigen-politik no. 146, 694 and n.15: ?'
+        theirs:
+          c: b9efd054
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d239: all'
+            - 'w.gaulle-discours-et-messages-3 437 n.3: all'
+        base:
+          c: b9efd054
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d239: all'
+        from: git merge lists/cal/196112.yaml
     time_range:
       - 1961-12-12T14:00Z
       - 1961-12-12T22:00Z
@@ -2298,6 +2321,45 @@ entries:
         - 'w.akten-zur-auswartigen-politik no. 63, 335 and n.20: ?'
         - 'w.akten-zur-auswartigen-politik no. 151, 719, 723: 5'
     tags: [name:rusk-dean, name:mcnamara-robert-s, name:couve-de-murville-maurice, name:de-gaulle-charles, a:place:paris, name:strauss-franz-josef]
+    conflict:
+      - field: n
+        ours: '[FRUS 1961–63, XIII, doc. 117](https://history.state.gov/historicaldocuments/frus1961-63v13/d117) (Rusk to Kennedy, eyes only, Dec. 15). [[w.rusk-as-i-saw-it-1990]], 226 (the communiqué); [[w.sorensen-kennedy]], 597 (de Gaulle against even exploratory talks; the first split communiqué, 14 to 1); [[w.poole-joint-chiefs-of-staff]], 191 (the meeting at Paris); [[w.akten-zur-auswartigen-politik]], no. 46, 235–36 and n.8. [[w.akten-zur-auswartigen-politik]], no. 47, 240–41 and n.2. [[w.ddf-1962]], I, no. 55, 159 n.2. [[w.akten-zur-auswartigen-politik]], no. 70, 362 and n.17. [[w.akten-zur-auswartigen-politik]], no. 63, 335 and n.20 (Strauß''s request on the missiles). [[w.akten-zur-auswartigen-politik]], no. 151, 719, 723. Check: Poole, 191, has McNamara address the Council three days after the meeting opened, Dec. 11: Dec. 14. Names: Rusk, McNamara, Couve de Murville, de Gaulle, Strauss.'
+        theirs: '[FRUS 1961–63, XIII, doc. 117](https://history.state.gov/historicaldocuments/frus1961-63v13/d117) (Rusk to Kennedy, eyes only, Dec. 15). [[w.rusk-as-i-saw-it-1990]], 226 (the communiqué); [[w.sorensen-kennedy]], 597 (de Gaulle against even exploratory talks; the first split communiqué, 14 to 1); [[w.poole-joint-chiefs-of-staff]], 191 (the meeting at Paris); [[w.aapd-1961]], no. 164, 739 n.20. Check: Poole, 191, has McNamara address the Council three days after the meeting opened, Dec. 11: Dec. 14. Names: Rusk, McNamara, Couve de Murville, de Gaulle.'
+        base: '[FRUS 1961–63, XIII, doc. 117](https://history.state.gov/historicaldocuments/frus1961-63v13/d117) (Rusk to Kennedy, eyes only, Dec. 15). [[w.rusk-as-i-saw-it-1990]], 226 (the communiqué); [[w.sorensen-kennedy]], 597 (de Gaulle against even exploratory talks; the first split communiqué, 14 to 1); [[w.poole-joint-chiefs-of-staff]], 191 (the meeting at Paris). Check: Poole, 191, has McNamara address the Council three days after the meeting opened, Dec. 11: Dec. 14. Names: Rusk, McNamara, Couve de Murville, de Gaulle.'
+        from: git merge lists/cal/196112.yaml
+      - field: src
+        ours:
+          c: 5c5d9e4c
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d117: 1, 2'
+            - 'w.rusk-as-i-saw-it-1990 226: 3'
+            - 'via x.1984.rusk-interviews-with-richard-rusk: 3'
+            - 'w.sorensen-kennedy 597: 3'
+            - 'w.poole-joint-chiefs-of-staff 191: 1'
+            - 'w.akten-zur-auswartigen-politik no. 46, 235–36 and n.8: 1, 2, 3'
+            - 'w.akten-zur-auswartigen-politik no. 47, 240–41 and n.2: 1, 2, 3'
+            - 'w.ddf-1962 I, no. 55, 159 n.2: 1, 2, 3'
+            - 'w.akten-zur-auswartigen-politik no. 70, 362 and n.17: 4'
+            - 'w.akten-zur-auswartigen-politik no. 63, 335 and n.20: ?'
+            - 'w.akten-zur-auswartigen-politik no. 151, 719, 723: 5'
+        theirs:
+          c: f6447211
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d117: 1, 2'
+            - 'w.rusk-as-i-saw-it-1990 226: 3'
+            - 'via x.1984.rusk-interviews-with-richard-rusk: 3'
+            - 'w.sorensen-kennedy 597: 3'
+            - 'w.poole-joint-chiefs-of-staff 191: 1'
+            - 'w.aapd-1961 no. 164, 739 n.20: 1'
+        base:
+          c: f6447211
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d117: 1, 2'
+            - 'w.rusk-as-i-saw-it-1990 226: 3'
+            - 'via x.1984.rusk-interviews-with-richard-rusk: 3'
+            - 'w.sorensen-kennedy 597: 3'
+            - 'w.poole-joint-chiefs-of-staff 191: 1'
+        from: git merge lists/cal/196112.yaml
   - id: cal.1961-12-13.china-leadership
     when: Dec. 13
     date: '1961-12-13'
@@ -3277,6 +3339,13 @@ entries:
     c: 'De Gaulle to Dr. André Lichtwitz: he knows all is very well; his thought is with Lichtwitz; till soon.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1997]], Dec. 15, 1961, to Lichtwitz. Made public: [[w.gaulle-lettres-notes-et-carnets-1997]] (1997). Names: de Gaulle, Lichtwitz.'
     tags: [name:de-gaulle-charles, name:andre-lichtwitz]
+  - id: cal.1961-12-15.france-2
+    when: Dec. 15
+    date: '1961-12-15'
+    place: paris
+    thread: france
+    c: A censure motion in the National Assembly gets fewer than 200 votes; the Senate rejects the finance bill for 1962, a sign of hardening parliamentary opposition.
+    n: '[[w.gaulle-discours-et-messages-3]], 397. Check: the day of the Senate''s vote.'
   - id: cal.1961-12-15.africa-algeria-morocco-2
     when: Dec. 15
     date: '1961-12-15'
@@ -6040,13 +6109,62 @@ entries:
     c: De Gaulle thanks Macmillan for the messages of Dec. 18 and 25 sending Khrushchev's personal message to Macmillan and Macmillan's answer.
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 175-176. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Macmillan, Khrushchev.'
     tags: [name:de-gaulle-charles, name:macmillan-harold, name:khrushchev-nikita-s]
+  - id: cal.1961-12-29.berlin-and-vienna-3
+    when: Dec. 29
+    date: '1961-12-29'
+    place: paris
+    thread: berlin-and-vienna
+    part_of: cal.1961-12-29.france
+    c: 'De Gaulle: France would take a constructive part in negotiation by the Western great powers and Russia on Germany once the Kremlin''s demands and threats had stopped, to rebalance Europe, not to tighten Moscow''s hold.'
+    n: '[[w.gaulle-discours-et-messages-3]], 400. Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
+  - id: cal.1961-12-29.european-community
+    when: Dec. 29
+    date: '1961-12-29'
+    place: paris
+    thread: european-community
+    also: [france]
+    follows:
+      - cal.1961-12-29.berlin-and-vienna-3
+    part_of: cal.1961-12-29.france
+    c: 'De Gaulle: France wants the union taking shape among the Six to go on developing, in politics, economy, culture and defense, with industrial and farm interests alike served and the nation remaining itself within it.'
+    n: '[[w.gaulle-discours-et-messages-3]], 400. The order: after [[cal.1961-12-29.berlin-and-vienna-3]], the printed order alone ([[w.gaulle-discours-et-messages-3]], 400). Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
+  - id: cal.1961-12-29.africa-algeria-morocco
+    when: Dec. 29
+    date: '1961-12-29'
+    place: paris
+    thread: africa-algeria-morocco
+    also: [france]
+    follows:
+      - cal.1961-12-29.european-community
+    part_of: cal.1961-12-29.france
+    c: 'De Gaulle: the present engagement in Algeria must end one way or another; once fighting and attacks stop France would cooperate with a sovereign Algerian state born of free vote, its essential interests guaranteed; agreement now seems possible.'
+    n: '[[w.gaulle-discours-et-messages-3]], 400. The order: after [[cal.1961-12-29.european-community]], the printed order alone ([[w.gaulle-discours-et-messages-3]], 400). Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
+  - id: cal.1961-12-29.france-2
+    when: Dec. 29
+    date: '1961-12-29'
+    place: paris
+    thread: france
+    follows:
+      - cal.1961-12-29.africa-algeria-morocco
+    part_of: cal.1961-12-29.france
+    c: 'De Gaulle: 1962 will bring the regrouping in Europe and modernizing of most of the army; in January two divisions and several air formations begin coming back from Algeria, after others lately moved; fewer men will pay for modern arms. The great Plan begins.'
+    n: '[[w.gaulle-discours-et-messages-3]], 401. The order: after [[cal.1961-12-29.africa-algeria-morocco]], the printed order alone ([[w.gaulle-discours-et-messages-3]], 401). Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
   - id: cal.1961-12-29.france
     when: Dec. 29
     date: '1961-12-29'
     place: paris
     thread: france
-    c: De Gaulle's radio and television address from the Élysée, a balance of the year and the principles of his action, with New Year wishes to the French.
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 414 (the chronology). Names: de Gaulle.'
+    c: De Gaulle's radio and television address from the Élysée, a balance of the year and the principles of his action, with New Year wishes to the French.{1} France, by the institutions, has had one government nearly four years, against twenty-two cabinets in the eleven years before; strikes fell from 7 million working days a year to 1 million; the external balance has been in surplus since 1959; the country has found its balance and will keep it.{2}
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 414 (the chronology); [[w.gaulle-discours-et-messages-3]], 397–99. Names: de Gaulle.'
+    src:
+      c: 5a697c7d
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-1986 414: ?'
+        - 'w.gaulle-discours-et-messages-3 397–99: 2'
     tags: [name:de-gaulle-charles]
   - id: cal.1961-12-29.europe-and-the-alliance
     when: Dec. 29

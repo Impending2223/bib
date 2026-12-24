@@ -4074,6 +4074,12 @@ entries:
     c: The statement of the conference of 81 Communist and workers' parties at Moscow is issued.
     n: 'Telegram from the Embassy in the Soviet Union to the Department of State, [FRUS 1961–63, V, doc. 48](https://history.state.gov/historicaldocuments/frus1961-63v05/d48) (wars of liberation; the declaration calling the U.S. enemy of the world''s peoples). Telegram from the Embassy in the Soviet Union to the Department of State, [FRUS 1961–63, XIV, doc. 11](https://history.state.gov/historicaldocuments/frus1961-63v14/d11) (the 81 parties'' declaration and Khrushchev''s Jan. 6 speech). [FRUS 1961–63, V, doc. 16](https://history.state.gov/historicaldocuments/frus1961-63v05/d16), n.1 (the "81-Party Statement of December 6"; text in *World Marxist Review*, December 1960, vol. 3, no. 12; an extract in RIIA, *Documents on International Affairs, 1960*, 222 ff.). [[w.akten-zur-auswartigen-politik]], no. 10, 65 n.8. To check: the statement. See [[cal.1960-11.soviet-union]].'
     tags: [a:place:moscow]
+    conflict:
+      - field: n
+        ours: 'Telegram from the Embassy in the Soviet Union to the Department of State, [FRUS 1961–63, V, doc. 48](https://history.state.gov/historicaldocuments/frus1961-63v05/d48) (wars of liberation; the declaration calling the U.S. enemy of the world''s peoples). Telegram from the Embassy in the Soviet Union to the Department of State, [FRUS 1961–63, XIV, doc. 11](https://history.state.gov/historicaldocuments/frus1961-63v14/d11) (the 81 parties'' declaration and Khrushchev''s Jan. 6 speech). [FRUS 1961–63, V, doc. 16](https://history.state.gov/historicaldocuments/frus1961-63v05/d16), n.1 (the "81-Party Statement of December 6"; text in *World Marxist Review*, December 1960, vol. 3, no. 12; an extract in RIIA, *Documents on International Affairs, 1960*, 222 ff.). [[w.akten-zur-auswartigen-politik]], no. 10, 65 n.8. To check: the statement. See [[cal.1960-11.soviet-union]].'
+        theirs: 'Telegram from the Embassy in the Soviet Union to the Department of State, [FRUS 1961–63, V, doc. 48](https://history.state.gov/historicaldocuments/frus1961-63v05/d48) (wars of liberation; the declaration calling the U.S. enemy of the world''s peoples). Telegram from the Embassy in the Soviet Union to the Department of State, [FRUS 1961–63, XIV, doc. 11](https://history.state.gov/historicaldocuments/frus1961-63v14/d11) (the 81 parties'' declaration and Khrushchev''s Jan. 6 speech). [FRUS 1961–63, V, doc. 16](https://history.state.gov/historicaldocuments/frus1961-63v05/d16), n.1 (the "81-Party Statement of December 6"; text in *World Marxist Review*, December 1960, vol. 3, no. 12; an extract in RIIA, *Documents on International Affairs, 1960*, 222 ff.). [[w.aapd-1961]], no. 170, 760 n.23. To check: the statement. See [[cal.1960-11.soviet-union]].'
+        base: 'Telegram from the Embassy in the Soviet Union to the Department of State, [FRUS 1961–63, V, doc. 48](https://history.state.gov/historicaldocuments/frus1961-63v05/d48) (wars of liberation; the declaration calling the U.S. enemy of the world''s peoples). Telegram from the Embassy in the Soviet Union to the Department of State, [FRUS 1961–63, XIV, doc. 11](https://history.state.gov/historicaldocuments/frus1961-63v14/d11) (the 81 parties'' declaration and Khrushchev''s Jan. 6 speech). [FRUS 1961–63, V, doc. 16](https://history.state.gov/historicaldocuments/frus1961-63v05/d16), n.1 (the "81-Party Statement of December 6"; text in *World Marxist Review*, December 1960, vol. 3, no. 12; an extract in RIIA, *Documents on International Affairs, 1960*, 222 ff.). To check: the statement. See [[cal.1960-11.soviet-union]].'
+        from: git merge lists/cal/196012.yaml
   - id: cal.1960-12-06.law-of-the-sea
     when: Dec. 6
     date: '1960-12-06'
@@ -4168,7 +4174,7 @@ entries:
     thread: west-germany
     also: [comecon]
     c: Beitz, of the Krupp firm, travels in Poland, Dec. 6-13.
-    n: '[[w.aapd-1961]], no. 53, 219 n.16. Names: Beitz. Check: the places.'
+    n: '[[w.aapd-1961]], no. 53, 219 n.16. [[w.aapd-1961]], no. 178, 790 n.19. Names: Beitz. Check: the places.'
     tags: [name:berthold-beitz]
   - id: cal.1960-12-07.cuba
     when: Dec. 7
@@ -10885,8 +10891,13 @@ entries:
     place: brazzaville
     thread: africa
     also: [congo]
-    c: The heads of state of 12 French-speaking African countries meet at Brazzaville.
-    n: '[FRUS 1958–60, XIV, doc. 287](https://history.state.gov/historicaldocuments/frus1958-60v14/d287) (n.1) Made public: FRUS 1958–60, XIV (1992). See [[cal.1960-12-19.africa-2]].'
+    c: The heads of state of 12 French-speaking African countries meet at Brazzaville.{1} They lay the first foundations of an African and Malagasy organization for economic cooperation.{2}
+    n: '[FRUS 1958–60, XIV, doc. 287](https://history.state.gov/historicaldocuments/frus1958-60v14/d287) (n.1) Made public: FRUS 1958–60, XIV (1992). [[w.gaulle-discours-et-messages-3]], 391 n.2. See [[cal.1960-12-19.africa-2]].'
+    src:
+      c: 503f9de4
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v14/d287: 1'
+        - 'w.gaulle-discours-et-messages-3 391 n.2: 2'
     tags: [a:place:brazzaville]
   - id: cal.1960-12-15.united-nations-2
     when: Dec. 15
@@ -18332,10 +18343,16 @@ entries:
   - id: cal.1960-12-27.testing
     when: Dec. 27
     date: '1960-12-27'
+    place: reggane
     thread: testing
-    also: [france]
-    c: France sets off its third atomic bomb.
-    n: '[[w.gaulle-discours-et-messages-3]], chronology, 1960.'
+    also: [france, africa-algeria-morocco]
+    c: France sets off its third atomic bomb.{1} It is near Reggane, in the Sahara.{2}
+    n: '[[w.gaulle-discours-et-messages-3]], chronology, 1960; [[w.gaulle-discours-et-messages-3]], 318 n.2.'
+    src:
+      c: 770046a7
+      rows:
+        - 'w.gaulle-discours-et-messages-3 chronology, 1960: 1'
+        - 'w.gaulle-discours-et-messages-3 318 n.2: 2'
   - id: cal.1960-12-28.elections-1960
     when: Dec. 28–30
     date: '1960-12-28'
@@ -21806,6 +21823,77 @@ entries:
         - 'w.gaulle-discours-et-messages-3 chronology, 1960: 4'
       c: 8d154a4b
     tags: [name:debre-michel]
+    conflict:
+      - field: c
+        ours: Parliament passes the Debré government's bill for a nuclear striking force, about $2.36 billion over 1960–64, over heavy opposition. A third censure motion fails to get the 277 votes needed, and on Dec. 6 the bill is formally adopted. The law begins long-range military and financial planning for a French force de frappe. The Senate, by de Gaulle's *Discours*, had opposed the military programme law since the shuttle between the two houses began.
+        theirs: Parliament passes the Debré government's bill for a nuclear striking force, about $2.36 billion over 1960–64, over heavy opposition. A third censure motion fails to get the 277 votes needed, and on Dec. 6 the bill is formally adopted. By the volume's chronology the Senate had opposed the military programme law since the shuttle between the two houses began. The Government staked its responsibility three times in the National Assembly to carry it.
+        base: Parliament passes the Debré government's bill for a nuclear striking force, about $2.36 billion over 1960–64, over heavy opposition. A third censure motion fails to get the 277 votes needed, and on Dec. 6 the bill is formally adopted. By the volume's chronology the Senate had opposed the military programme law since the shuttle between the two houses began.
+        from: git merge lists/cal/196012.yaml
+      - field: cuts
+        ours:
+          -
+            - 132
+            - '1'
+          -
+            - 234
+            - '2'
+          -
+            - 322
+            - '3'
+          -
+            - 448
+            - '4'
+        theirs:
+          -
+            - 132
+            - '1'
+          -
+            - 234
+            - '2'
+          -
+            - 359
+            - '3'
+          -
+            - 450
+            - '4'
+        base:
+          -
+            - 132
+            - '1'
+          -
+            - 234
+            - '2'
+          -
+            - 359
+            - '3'
+        from: git merge lists/cal/196012.yaml
+      - field: n
+        ours: '[FRUS 1958–60, VII, pt. 2, doc. 201](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d201) (INR report of Dec. 6: the bill passed "in December" despite heavy opposition). [[w.akten-zur-auswartigen-politik]], no. 70, 364 and n.23. [[w.aapd-1961]], no. 74, 339 n.17. [[w.gaulle-discours-et-messages-3]], chronology, 1960. Made public: FRUS 1958–60, VII, part 2 (1993). See [[cal.1960-07.europe-and-the-alliance-france-2]], [[cal.1960-10-08.europe-and-the-alliance-france]]. Names: Debré. Check: the day of passage; the Assembly''s debate ran to Dec. 6.'
+        theirs: '[FRUS 1958–60, VII, pt. 2, doc. 201](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d201) (INR report of Dec. 6: the bill passed "in December" despite heavy opposition). [[w.aapd-1961]], no. 74, 339 n.17. [[w.gaulle-discours-et-messages-3]], chronology, 1960; [[w.gaulle-discours-et-messages-3]], 318 n.2. Made public: FRUS 1958–60, VII, part 2 (1993). See [[cal.1960-07.europe-and-the-alliance-france-2]], [[cal.1960-10-08.europe-and-the-alliance-france]]. Names: Debré. Check: the day of passage; the Assembly''s debate ran to Dec. 6.'
+        base: '[FRUS 1958–60, VII, pt. 2, doc. 201](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d201) (INR report of Dec. 6: the bill passed "in December" despite heavy opposition). [[w.aapd-1961]], no. 74, 339 n.17. [[w.gaulle-discours-et-messages-3]], chronology, 1960. Made public: FRUS 1958–60, VII, part 2 (1993). See [[cal.1960-07.europe-and-the-alliance-france-2]], [[cal.1960-10-08.europe-and-the-alliance-france]]. Names: Debré. Check: the day of passage; the Assembly''s debate ran to Dec. 6.'
+        from: git merge lists/cal/196012.yaml
+      - field: src
+        ours:
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v07p2/d201: 1'
+            - 'w.aapd-1961 no. 74, 339 n.17: 2'
+            - 'w.akten-zur-auswartigen-politik no. 70, 364 and n.23: 3'
+            - 'w.gaulle-discours-et-messages-3 chronology, 1960: 4'
+          c: 8d154a4b
+        theirs:
+          c: fe96e3a3
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v07p2/d201: 1'
+            - 'w.aapd-1961 no. 74, 339 n.17: 2'
+            - 'w.gaulle-discours-et-messages-3 chronology, 1960: 3'
+            - 'w.gaulle-discours-et-messages-3 318 n.2: 4'
+        base:
+          c: 5e5a4014
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v07p2/d201: 1'
+            - 'w.aapd-1961 no. 74, 339 n.17: 2'
+            - 'w.gaulle-discours-et-messages-3 chronology, 1960: 3'
+        from: git merge lists/cal/196012.yaml
   - id: cal.1960-12.congo
     when: Dec., early
     date: 1960-12

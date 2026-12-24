@@ -292,6 +292,12 @@ entries:
         - 'w.gaulle-lettres-notes-et-carnets-1986 180, 418: 2, 3'
         - 'w.ddf-1962 I, no. 149, 483 n.1: 2'
     gloss: 'The editor of the 1986 volume: at the end of a war of seven years and eight months, the French army a little over 550,000 strong, its evacuation lasting to mid-1964; some 180,000 Muslim lives lost counting both sides, and about 55,000 Europeans killed, nearly 25,000 of them in accidents; almost all the 850,000 Europeans left, often in panic, and 138,000 Muslim *harkis* chose France, about 650,000 people with families; thousands of *harkis* and families left behind fell victim to the new state''s upheavals. Mers el-Kébir kept, in fact, to 1968 ([[w.gaulle-lettres-notes-et-carnets-1986]], 180-182).'
+    conflict:
+      - field: n
+        ours: '[[w.gaulle-lettres-notes-et-carnets-1986]], 180, 418; [[w.ddf-1962]], I, no. 149, 483 n.1.'
+        theirs: '[[w.gaulle-lettres-notes-et-carnets-1986]], 180, 418; [[w.gaulle-discours-et-messages-3]], chronology, 1962.'
+        base: '[[w.gaulle-lettres-notes-et-carnets-1986]], 180, 418.'
+        from: git merge lists/cal/196207.yaml
   - id: cal.1962-07-01.india
     when: July 1
     date: '1962-07-01'
@@ -473,6 +479,15 @@ entries:
     c: Ye Jianying 叶剑英 speaks to the cadres of the Academy of Military Science 军事科学院 of deputy department head and above, on the Academy's Party committee's unified leadership and its chiefs' division of responsibility.
     n: '[[w.liu-jixian-ye-jianying-nianpu]], II, 895. Made public: 2007. Names: Ye Jianying.'
     tags: [polity:prc, ok:fields-place, name:ye-jianying, vis:only:prc]
+  - id: cal.1962-07-02.west-germany
+    when: July 2
+    date: '1962-07-02'
+    place: orly
+    thread: west-germany
+    also: [france]
+    c: 'De Gaulle welcomes Adenauer at Orly: the man who, from the ruins left by tyranny, led Germany on the way of reason and respect for others; Germany''s recovery, far from harming France, adds to its security and makes European union possible.'
+    n: '[[w.gaulle-discours-et-messages-3]], 456–57; [[w.gaulle-discours-et-messages-3]], chronology, 1962. Names: de Gaulle, Adenauer.'
+    tags: [name:de-gaulle-charles, name:adenauer-konrad]
   - id: cal.1962-07-02.transition-and-staff-nsc
     when: July 2
     date: '1962-07-02'
@@ -559,6 +574,42 @@ entries:
         - 'w.ddf-1962 II, no. 67, 172 n.2: 8'
         - 'w.ddf-1962 II, no. 87, 239 n.3: ?'
     tags: [name:kennedy-john-f, polity:dz, a:polity:dz, a:polity:fr, name:de-gaulle-charles, name:fouchet-christian, name:ben-khedda-benyoussef]
+    conflict:
+      - field: n
+        ours: 'Statement by the President on the Occasion of Algerian Independence, [1962 Pub. Papers 536](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=596) (July 3, 1962). [[w.friedman-shadow-cold-war]], 116 (Algerian independence, July 1962, removes an obstacle to China''s relations with several African states); [[w.gaulle-lettres-notes-et-carnets-1986]], 242; [[w.gaulle-lettres-notes-et-carnets-1986]], 418; [[w.akten-zur-auswartigen-politik]], no. 271, 1198 n.20 (independence recognized). [[w.akten-zur-auswartigen-politik]], no. 272, 1205 n.5. [[w.ddf-1962]], I, no. 149, 483 n.1. [[w.ddf-1962]], II, no. 4, 17 n.1. [[w.ddf-1962]], II, no. 67, 172 n.2. [[w.ddf-1962]], II, no. 87, 239 n.3 (independence). To check: Drahtbericht Nr. 67 of Nostitz, July 4, 1962, B 12 (Referat 708/205), Bd. 929 (cited by [[w.akten-zur-auswartigen-politik]], no. 272, 1205 n.5). See [[cal.1962-03-18.africa]]. Names: de Gaulle, Fouchet, Ben Khedda.'
+        theirs: 'Statement by the President on the Occasion of Algerian Independence, [1962 Pub. Papers 536](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=596) (July 3, 1962). [[w.friedman-shadow-cold-war]], 116 (Algerian independence, July 1962, removes an obstacle to China''s relations with several African states); [[w.gaulle-lettres-notes-et-carnets-1986]], 242; [[w.gaulle-lettres-notes-et-carnets-1986]], 418; [[w.gaulle-discours-et-messages-3]], chronology, 1962. See [[cal.1962-03-18.africa]]. Names: de Gaulle.'
+        base: 'Statement by the President on the Occasion of Algerian Independence, [1962 Pub. Papers 536](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=596) (July 3, 1962). [[w.friedman-shadow-cold-war]], 116 (Algerian independence, July 1962, removes an obstacle to China''s relations with several African states); [[w.gaulle-lettres-notes-et-carnets-1986]], 242; [[w.gaulle-lettres-notes-et-carnets-1986]], 418. See [[cal.1962-03-18.africa]]. Names: de Gaulle.'
+        from: git merge lists/cal/196207.yaml
+      - field: src
+        ours:
+          c: eeb28970
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=596: 5, 6'
+            - 'w.friedman-shadow-cold-war 116: ?'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 242: 2'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 418: 3'
+            - 'w.akten-zur-auswartigen-politik no. 271, 1198 n.20: ?'
+            - 'w.akten-zur-auswartigen-politik no. 272, 1205 n.5: 4'
+            - 'w.ddf-1962 I, no. 149, 483 n.1: 5'
+            - 'w.ddf-1962 II, no. 4, 17 n.1: 7'
+            - 'w.ddf-1962 II, no. 67, 172 n.2: 8'
+            - 'w.ddf-1962 II, no. 87, 239 n.3: ?'
+        theirs:
+          c: 3883dc51
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=596: 1'
+            - 'w.friedman-shadow-cold-war 116: ?'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 242: 2'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 418: 3'
+            - 'w.gaulle-discours-et-messages-3 chronology, 1962: 1, 2, 3'
+        base:
+          c: 3883dc51
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=596: 1'
+            - 'w.friedman-shadow-cold-war 116: ?'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 242: 2'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 418: 3'
+        from: git merge lists/cal/196207.yaml
   - id: cal.1962-07-03.republican-party
     when: July 3
     date: '1962-07-03'
@@ -1159,6 +1210,15 @@ entries:
       - 1962-07-03T21:00Z
     time_band: evening
     time_zone: Europe/Paris
+  - id: cal.1962-07-03.west-germany-2
+    when: July 3
+    date: '1962-07-03'
+    place: paris
+    thread: west-germany
+    also: [france, european-community]
+    c: 'At the Élysée de Gaulle toasts Adenauer: nothing of the blood and tears of the two peoples'' wars should be forgotten, each having sought Europe''s unity by dominating the other; now, renouncing that, they can, the two complementary, give rise to a European organization of politics, economy, culture and defense, with Italy, the Netherlands, Belgium and Luxembourg, that others, England among them, may wish to join, strengthening the free world and the Atlantic alliance and, should détente prevail beyond the wall, opening the whole continent''s balance.'
+    n: '[[w.gaulle-discours-et-messages-3]], 457–59. Names: de Gaulle, Adenauer.'
+    tags: [name:de-gaulle-charles, name:adenauer-konrad]
   - id: cal.1962-07-03.africa-algeria-morocco-5
     when: July 3
     date: '1962-07-03'
@@ -2816,6 +2876,15 @@ entries:
         - 'w.akten-zur-auswartigen-politik no. 277, 1238 n.31: 1'
         - 'w.ddf-1962 II, no. 4, 9 n.1 and 44 n.1: 2'
     tags: [name:adenauer-konrad, name:de-gaulle-charles, ok:fields-time]
+  - id: cal.1962-07-08.west-germany-2
+    when: July 8
+    date: '1962-07-08'
+    place: reims
+    thread: west-germany
+    also: [france]
+    c: 'At Reims, as Adenauer''s visit ends, de Gaulle says the two governments must drive the cooperation, parliaments and organizations exchange ideas and the armies draw together, but the peoples'' feeling decides: the welcome in Paris, Versailles, Rouen, Bordeaux and Reims shows it, and one may say that "the voice of the people was the voice of God".'
+    n: '[[w.gaulle-discours-et-messages-3]], 460–61. Names: de Gaulle, Adenauer.'
+    tags: [name:de-gaulle-charles, name:adenauer-konrad]
   - id: cal.1962-07-09.testing
     when: July 9
     date: '1962-07-09'
@@ -12052,13 +12121,45 @@ entries:
         - 'w.akten-zur-auswartigen-politik no. 229, 1027 n.3: 6'
         - 'w.akten-zur-auswartigen-politik no. 240, 1074 n.15: 6'
     tags: [name:adenauer-konrad, ok:fields-place, name:de-gaulle-charles, name:schroder-gerhard, name:louis-joxe, name:roger-dusseaulx, name:jacques-maziol, name:palewski-gaston, name:edgard-pisani]
+    conflict:
+      - field: n
+        ours: '[[w.gaulle-discours-et-messages-vol]], 3 n.2, 77; [[w.gaulle-lettres-notes-et-carnets-1986]], 418; [[w.akten-zur-auswartigen-politik]], no. 232, 1048 n.44. [[w.akten-zur-auswartigen-politik]], no. 271, 1194 n.2. [[w.akten-zur-auswartigen-politik]], no. 282, 1260 n.5. [[w.akten-zur-auswartigen-politik]], no. 297, 1322 n.10 (from Kusterer, Kanzler, 245). [[w.ddf-1962]], II, no. 4, 9 n.1. [[w.ddf-1962]], II, no. 25, 91 n.1 and n.2. [[w.akten-zur-auswartigen-politik]], no. 229, 1027 n.3. [[w.akten-zur-auswartigen-politik]], no. 240, 1074 n.15. Check: DDF 1962, II, no. 4, 9 n.1 gives the visit as July 2–9, ending with the July 8 parade. Names: Adenauer, de Gaulle, Schröder, Joxe, Dusseaulx, Maziol, Palewski, Pisani.'
+        theirs: '[[w.gaulle-discours-et-messages-vol]], 3 n.2, 77; [[w.gaulle-lettres-notes-et-carnets-1986]], 418; [[w.gaulle-discours-et-messages-3]], 456–61. Names: Adenauer, de Gaulle.'
+        base: '[[w.gaulle-discours-et-messages-vol]], 3 n.2, 77; [[w.gaulle-lettres-notes-et-carnets-1986]], 418. Names: Adenauer, de Gaulle.'
+        from: git merge lists/cal/196207.yaml
+      - field: src
+        ours:
+          c: a29f2e5b
+          rows:
+            - 'w.gaulle-discours-et-messages-vol 3 n.2, 77: 1'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 418: 6, 7'
+            - 'w.akten-zur-auswartigen-politik no. 232, 1048 n.44: 1, 6, 7'
+            - 'w.akten-zur-auswartigen-politik no. 271, 1194 n.2: 1, 6, 7'
+            - 'w.akten-zur-auswartigen-politik no. 282, 1260 n.5: 3'
+            - 'w.akten-zur-auswartigen-politik no. 297, 1322 n.10: 4'
+            - 'w.ddf-1962 II, no. 4, 9 n.1: 1, 6, 7, 3, 4'
+            - 'w.ddf-1962 II, no. 25, 91 n.1 and n.2: 5'
+            - 'w.akten-zur-auswartigen-politik no. 229, 1027 n.3: 6'
+            - 'w.akten-zur-auswartigen-politik no. 240, 1074 n.15: 6'
+        theirs:
+          c: a8751385
+          rows:
+            - 'w.gaulle-discours-et-messages-vol 3 n.2, 77: 1'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 418: 2'
+            - 'w.gaulle-discours-et-messages-3 456–61: 1, 2'
+        base:
+          c: a8751385
+          rows:
+            - 'w.gaulle-discours-et-messages-vol 3 n.2, 77: 1'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 418: 2'
+        from: git merge lists/cal/196207.yaml
   - id: cal.1962-07.france
     when: July
     date: 1962-07
     at: before 1962-07-21
     thread: france
     c: The censure motion against a supplementary finance bill, which carried credits for the strategic nuclear force, fails in the National Assembly; some signers of the June 13 manifesto do not vote it, by the volume, likely to avoid a dissolution.
-    n: '[[w.gaulle-discours-et-messages-vol]], 19.'
+    n: '[[w.gaulle-discours-et-messages-vol]], 19; [[w.gaulle-discours-et-messages-3]], chronology, 1962.'
   - id: cal.1962-07.middle-east
     when: July, after the 11th
     date: 1962-07

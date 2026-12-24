@@ -1622,6 +1622,47 @@ entries:
         - 'w.gaulle-lettres-notes-et-carnets-1986 414: 1'
         - 'w.ddf-1962 I, no. 91, 262 n.1: 2'
     tags: [ok:fields-place]
+    conflict:
+      - field: c
+        ours: The opening of official Évian talks between the French government and the organization of the Algerian rebellion is announced. Announced at Paris and Tunis at once, in the evening, for Mar. 7.
+        theirs: The opening of official Évian talks between the French government and the organization of the Algerian rebellion is announced. They run to Mar. 18.
+        base: The opening of official Évian talks between the French government and the organization of the Algerian rebellion is announced.
+        from: git merge lists/cal/196203.yaml
+      - field: cuts
+        ours:
+          -
+            - 126
+            - '1'
+          -
+            - 192
+            - '2'
+        theirs:
+          -
+            - 126
+            - '1'
+          -
+            - 147
+            - '2'
+        base: null
+        from: git merge lists/cal/196203.yaml
+      - field: n
+        ours: '[[w.gaulle-lettres-notes-et-carnets-1986]], 414; [[w.ddf-1962]], I, no. 91, 262 n.1.'
+        theirs: '[[w.gaulle-lettres-notes-et-carnets-1986]], 414; [[w.gaulle-discours-et-messages-3]], 417.'
+        base: '[[w.gaulle-lettres-notes-et-carnets-1986]], 414.'
+        from: git merge lists/cal/196203.yaml
+      - field: src
+        ours:
+          c: 1d439ee8
+          rows:
+            - 'w.gaulle-lettres-notes-et-carnets-1986 414: 1'
+            - 'w.ddf-1962 I, no. 91, 262 n.1: 2'
+        theirs:
+          c: 8ff14ae6
+          rows:
+            - 'w.gaulle-lettres-notes-et-carnets-1986 414: 1'
+            - 'w.gaulle-discours-et-messages-3 417: 2'
+        base: null
+        from: git merge lists/cal/196203.yaml
   - id: cal.1962-03-05.soviet-union-agriculture
     when: Mar. 5
     date: '1962-03-05'
@@ -3929,7 +3970,7 @@ entries:
     place: geneva
     thread: berlin-and-vienna
     also: [east-germany]
-    c: 'Geneva, after dinner: Rusk and Home to Gromyko on the harassment of the air corridors to Berlin, Soviet bombers dropping chaff three days before, flights filed for the hours of the Western airlines.{1} Rusk: not tolerable; the United States would not shrink from the danger. Gromyko: the Soviet note answers it; the Soviet Union will look to its own interests and East Germany''s.{2}'
+    c: 'Geneva, after dinner: Rusk and Home to Gromyko on the harassment of the air corridors to Berlin, Soviet bombers dropping chaff three days before, flights filed for the hours of the Western airlines.{1} Rusk: not tolerable; the United States would not shrink from the danger. Gromyko: the Soviet note answers it; the Soviet Union will look to its own interests and East Germany''s.{2} On the spot, East German authorities and the Soviet command make many incidents from January to March.{3}'
     n: '[FRUS 1961–63, XV, doc. 7](https://history.state.gov/historicaldocuments/frus1961-63v15/d7). [[w.sorensen-kennedy]], 596 (the chaff); [[w.akten-zur-auswartigen-politik]], no. 132, 635 (Rusk''s and Home''s reproaches). Check: Rusk has Home shout at Gromyko over the chaff, "This harassment has got to stop!", and the harassment end soon after, undated ([[w.rusk-as-i-saw-it-1990]], 225–26). Names: Rusk, Douglas-Home, Gromyko.'
     src:
       c: 09b7e576
@@ -3938,6 +3979,31 @@ entries:
         - 'w.sorensen-kennedy 596: 1'
         - 'w.akten-zur-auswartigen-politik no. 132, 635: ?'
     tags: [name:rusk-dean, name:douglas-home-alec, name:gromyko-andrei, a:place:geneva, a:place:berlin, a:polity:us, a:polity:ussr, a:polity:ddr]
+    conflict:
+      - field: n
+        ours: '[FRUS 1961–63, XV, doc. 7](https://history.state.gov/historicaldocuments/frus1961-63v15/d7). [[w.sorensen-kennedy]], 596 (the chaff); [[w.akten-zur-auswartigen-politik]], no. 132, 635 (Rusk''s and Home''s reproaches). Check: Rusk has Home shout at Gromyko over the chaff, "This harassment has got to stop!", and the harassment end soon after, undated ([[w.rusk-as-i-saw-it-1990]], 225–26). Names: Rusk, Douglas-Home, Gromyko.'
+        theirs: '[FRUS 1961–63, XV, doc. 7](https://history.state.gov/historicaldocuments/frus1961-63v15/d7). [[w.sorensen-kennedy]], 596 (the chaff); [[w.gaulle-discours-et-messages-3]], 437 n.1. Check: Rusk has Home shout at Gromyko over the chaff, "This harassment has got to stop!", and the harassment end soon after, undated ([[w.rusk-as-i-saw-it-1990]], 225–26). Names: Rusk, Douglas-Home, Gromyko.'
+        base: '[FRUS 1961–63, XV, doc. 7](https://history.state.gov/historicaldocuments/frus1961-63v15/d7). [[w.sorensen-kennedy]], 596 (the chaff). Check: Rusk has Home shout at Gromyko over the chaff, "This harassment has got to stop!", and the harassment end soon after, undated ([[w.rusk-as-i-saw-it-1990]], 225–26). Names: Rusk, Douglas-Home, Gromyko.'
+        from: git merge lists/cal/196203.yaml
+      - field: src
+        ours:
+          c: 09b7e576
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v15/d7: 1, 2'
+            - 'w.sorensen-kennedy 596: 1'
+            - 'w.akten-zur-auswartigen-politik no. 132, 635: ?'
+        theirs:
+          c: 5c7dd74f
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v15/d7: 1, 2'
+            - 'w.sorensen-kennedy 596: 1'
+            - 'w.gaulle-discours-et-messages-3 437 n.1: 3'
+        base:
+          c: 09b7e576
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v15/d7: 1, 2'
+            - 'w.sorensen-kennedy 596: 1'
+        from: git merge lists/cal/196203.yaml
   - id: cal.1962-03-11.china-leadership
     when: Mar. 11
     date: '1962-03-11'
@@ -4934,6 +5000,57 @@ entries:
         - 'w.ddf-1962 II, no. 20, 75 n.1: 3'
         - 'w.gaulle-discours-et-messages-vol 232 n.1: 1, 2, 3'
     tags: [name:gromyko-andrei, name:rusk-dean, a:place:geneva, a:place:berlin]
+    conflict:
+      - field: n
+        ours: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 334 (the conference, Mar. 14); [[w.poole-joint-chiefs-of-staff]], 85 (the opening); [[w.gaulle-discours-et-messages-vol]], 127 n.1; [[w.gaulle-lettres-notes-et-carnets-1986]], 415; [[w.gaulle-discours-et-messages-vol]], 232 n.1; [[w.akten-zur-auswartigen-politik]], no. 128, 621 n.1. FRUS vols. [7](https://history.state.gov/historicaldocuments/frus1961-63v07) and [15](https://history.state.gov/historicaldocuments/frus1961-63v15). [[w.rusk-as-i-saw-it-1990]], 226, 352 (the talks with Gromyko; Rusk''s opening speech); [[w.akten-zur-auswartigen-politik]], no. 130, 627 n.3 (the conference opens). [[w.ddf-1962]], I, no. 130, 427 n.3. [[w.ddf-1962]], I, no. 172, 569 n.7 (the opening). [[w.ddf-1962]], I, no. 193, 661 n.4 (Rusk and Gromyko at Geneva in March, on the margin of the disarmament conference, which the editors date Mar. 16–31). [[w.ddf-1962]], II, no. 20, 75 n.1 (France absent by de Gaulle''s decision, the bomb to go on). Check: [[w.ddf-1962]], I, no. 193, 661 n.4, dates the conference Mar. 16–31. To check: [[w.seaborg-kennedy-khrushchev-and-the]]. Names: Rusk, Gromyko. Check: Rusk gives his talks with Gromyko at Geneva as Mar. 11–27, almost daily (226).'
+        theirs: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 334 (the conference, Mar. 14); [[w.poole-joint-chiefs-of-staff]], 85 (the opening); [[w.gaulle-discours-et-messages-vol]], 127 n.1; [[w.gaulle-lettres-notes-et-carnets-1986]], 415; [[w.gaulle-discours-et-messages-vol]], 232 n.1; [[w.gaulle-discours-et-messages-3]], chronology, 1962. FRUS vols. [7](https://history.state.gov/historicaldocuments/frus1961-63v07) and [15](https://history.state.gov/historicaldocuments/frus1961-63v15). [[w.rusk-as-i-saw-it-1990]], 226, 352 (the talks with Gromyko; Rusk''s opening speech). To check: [[w.seaborg-kennedy-khrushchev-and-the]]. Names: Rusk, Gromyko. Check: Rusk gives his talks with Gromyko at Geneva as Mar. 11–27, almost daily (226).'
+        base: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 334 (the conference, Mar. 14); [[w.poole-joint-chiefs-of-staff]], 85 (the opening); [[w.gaulle-discours-et-messages-vol]], 127 n.1; [[w.gaulle-lettres-notes-et-carnets-1986]], 415; [[w.gaulle-discours-et-messages-vol]], 232 n.1. FRUS vols. [7](https://history.state.gov/historicaldocuments/frus1961-63v07) and [15](https://history.state.gov/historicaldocuments/frus1961-63v15). [[w.rusk-as-i-saw-it-1990]], 226, 352 (the talks with Gromyko; Rusk''s opening speech). To check: [[w.seaborg-kennedy-khrushchev-and-the]]. Names: Rusk, Gromyko. Check: Rusk gives his talks with Gromyko at Geneva as Mar. 11–27, almost daily (226).'
+        from: git merge lists/cal/196203.yaml
+      - field: src
+        ours:
+          c: 00659bb8
+          rows:
+            - 'w.kaplan-mcnamara-ascendancy-1961-1965 334: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v07: 1, 2'
+            - 'w.poole-joint-chiefs-of-staff 85: 1'
+            - 'w.rusk-as-i-saw-it-1990 226: 2'
+            - 'w.rusk-as-i-saw-it-1990 352: 1'
+            - 'via x.1984.rusk-interviews-with-richard-rusk: 1, 2'
+            - 'w.gaulle-discours-et-messages-vol 127 n.1: 1, 2'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 415: 3'
+            - 'w.akten-zur-auswartigen-politik no. 128, 621 n.1: 4'
+            - 'w.akten-zur-auswartigen-politik no. 130, 627 n.3: ?'
+            - 'w.ddf-1962 I, no. 130, 427 n.3: 5'
+            - 'w.ddf-1962 I, no. 172, 569 n.7: ?'
+            - 'w.ddf-1962 I, no. 193, 661 n.4: 2'
+            - 'w.ddf-1962 II, no. 20, 75 n.1: 3'
+            - 'w.gaulle-discours-et-messages-vol 232 n.1: 1, 2, 3'
+        theirs:
+          c: 83540b2b
+          rows:
+            - 'w.kaplan-mcnamara-ascendancy-1961-1965 334: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v07: 1, 2'
+            - 'w.poole-joint-chiefs-of-staff 85: 1'
+            - 'w.rusk-as-i-saw-it-1990 226: 2'
+            - 'w.rusk-as-i-saw-it-1990 352: 1'
+            - 'via x.1984.rusk-interviews-with-richard-rusk: 1, 2'
+            - 'w.gaulle-discours-et-messages-vol 127 n.1: 1, 2'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 415: 3'
+            - 'w.gaulle-discours-et-messages-vol 232 n.1: 1, 2, 3'
+            - 'w.gaulle-discours-et-messages-3 chronology, 1962: 1, 2, 3'
+        base:
+          c: 83540b2b
+          rows:
+            - 'w.kaplan-mcnamara-ascendancy-1961-1965 334: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v07: 1, 2'
+            - 'w.poole-joint-chiefs-of-staff 85: 1'
+            - 'w.rusk-as-i-saw-it-1990 226: 2'
+            - 'w.rusk-as-i-saw-it-1990 352: 1'
+            - 'via x.1984.rusk-interviews-with-richard-rusk: 1, 2'
+            - 'w.gaulle-discours-et-messages-vol 127 n.1: 1, 2'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 415: 3'
+            - 'w.gaulle-discours-et-messages-vol 232 n.1: 1, 2, 3'
+        from: git merge lists/cal/196203.yaml
     short: the Eighteen-Nation Committee
     time_range:
       - 1962-03-14T08:00Z
@@ -5125,9 +5242,14 @@ entries:
     date: '1962-03-14'
     thread: africa
     also: [france]
-    c: Tombalbaye, President of Chad, on an official visit to France, Mar. 14–17.
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 415. Names: Tombalbaye.'
-    tags: [name:tombalbaye-francois, ok:name-untagged]
+    c: 'Tombalbaye, President of Chad, on an official visit to France, Mar. 14–17.{1} At Bry-sur-Marne and at the Élysée de Gaulle welcomes him: Chad gave Free France courage and hope, joining it on Aug. 27, 1940, under Éboué, Pleven and Marchand, and was the base of Leclerc''s forces; it is now an independent state and a friend, at the heart of Africa.{2}'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 415; [[w.gaulle-discours-et-messages-3]], 414–16. Names: Tombalbaye, de Gaulle.'
+    src:
+      c: 640ba02a
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-1986 415: 1'
+        - 'w.gaulle-discours-et-messages-3 414–16: 2'
+    tags: [name:tombalbaye-francois, ok:name-untagged, name:de-gaulle-charles]
   - id: cal.1962-03-14.africa-2
     when: Mar. 14
     date: '1962-03-14'
@@ -6235,6 +6357,102 @@ entries:
         - 'w.akten-zur-auswartigen-politik no. 220, 990 n.13: 6'
         - 'w.akten-zur-auswartigen-politik no. 221, 991 n.3: 6'
     tags: [name:kennedy-john-f, polity:dz, a:place:evian, a:polity:fr]
+    conflict:
+      - field: cuts
+        ours:
+          -
+            - 6
+            - '5'
+          -
+            - 131
+            - '6'
+          -
+            - 152
+            - '7'
+          -
+            - 285
+            - '2'
+          -
+            - 341
+            - '3'
+          -
+            - 604
+            - '4'
+        theirs:
+          -
+            - 6
+            - '4'
+          -
+            - 152
+            - '5'
+          -
+            - 285
+            - '2'
+          -
+            - 341
+            - '3'
+        base:
+          -
+            - 152
+            - '1'
+          -
+            - 285
+            - '2'
+          -
+            - 341
+            - '3'
+        from: git merge lists/cal/196203.yaml
+      - field: cut_from
+        ours:
+          '5': '1'
+          '6': '1'
+          '7': '1'
+        theirs:
+          '4': '1'
+          '5': '1'
+        base: null
+        from: git merge lists/cal/196203.yaml
+      - field: n
+        ours: 'Statement by the President on the French-Algerian Cease-fire Agreement, [1962 Pub. Papers 246](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=306) (Mar. 18, 1962). FRUS 1961–63, XXI, docs. [62](https://history.state.gov/historicaldocuments/frus1961-63v21/d62), [63](https://history.state.gov/historicaldocuments/frus1961-63v21/d63). [[w.gaulle-lettres-notes-et-carnets]], 413 n.3; [[w.gaulle-lettres-notes-et-carnets-2]], the account of the year 1965 (the Algerian war over three years before); [[w.gaulle-lettres-notes-et-carnets-1986]], 415; [[w.ddf-1962]], I, 257 n.5; [[w.ddf-1962]], I, no. 91, 301 n.1 and 267 n.2. [[w.akten-zur-auswartigen-politik]], no. 120, 579 n.21 (the Évian talks of Mar. 7–18). [[w.akten-zur-auswartigen-politik]], no. 141, 672 (the lease of the Reggane test site). [[w.akten-zur-auswartigen-politik]], no. 163, 772 n.21. [[w.ddf-1962]], I, no. 199, 687 (the Évian declarations of Mar. 19, as Couve cites them). [[w.ddf-1962]], II, no. 41, 123 n.2. [[w.akten-zur-auswartigen-politik]], no. 220, 990 n.13. [[w.akten-zur-auswartigen-politik]], no. 221, 991 n.3. To check: [[w.connelly-diplomatic-revolution]]; [[w.byrne-mecca-of-revolution]].'
+        theirs: 'Statement by the President on the French-Algerian Cease-fire Agreement, [1962 Pub. Papers 246](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=306) (Mar. 18, 1962). FRUS 1961–63, XXI, docs. [62](https://history.state.gov/historicaldocuments/frus1961-63v21/d62), [63](https://history.state.gov/historicaldocuments/frus1961-63v21/d63). [[w.gaulle-lettres-notes-et-carnets]], 413 n.3; [[w.gaulle-lettres-notes-et-carnets-2]], the account of the year 1965 (the Algerian war over three years before); [[w.gaulle-lettres-notes-et-carnets-1986]], 415; [[w.gaulle-discours-et-messages-3]], chronology, 1962. To check: [[w.connelly-diplomatic-revolution]]; [[w.byrne-mecca-of-revolution]].'
+        base: 'Statement by the President on the French-Algerian Cease-fire Agreement, [1962 Pub. Papers 246](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=306) (Mar. 18, 1962). FRUS 1961–63, XXI, docs. [62](https://history.state.gov/historicaldocuments/frus1961-63v21/d62), [63](https://history.state.gov/historicaldocuments/frus1961-63v21/d63). [[w.gaulle-lettres-notes-et-carnets]], 413 n.3; [[w.gaulle-lettres-notes-et-carnets-2]], the account of the year 1965 (the Algerian war over three years before); [[w.gaulle-lettres-notes-et-carnets-1986]], 415. To check: [[w.connelly-diplomatic-revolution]]; [[w.byrne-mecca-of-revolution]].'
+        from: git merge lists/cal/196203.yaml
+      - field: src
+        ours:
+          c: 8f9b71fb
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=306: 5, 6, 7'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v21/d62: 5, 6, 7'
+            - 'w.gaulle-lettres-notes-et-carnets 413 n.3: 2'
+            - 'w.gaulle-lettres-notes-et-carnets-2 the account of the year 1965: ?'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 415: 3'
+            - 'w.ddf-1962 I, 257 n.5: 3'
+            - 'w.ddf-1962 I, no. 91, 301 n.1 and 267 n.2: 4'
+            - 'w.akten-zur-auswartigen-politik no. 120, 579 n.21: ?'
+            - 'w.akten-zur-auswartigen-politik no. 141, 672: ?'
+            - 'w.akten-zur-auswartigen-politik no. 163, 772 n.21: 5, 6, 7, 2, 3, 4'
+            - 'w.ddf-1962 I, no. 199, 687: ?'
+            - 'w.ddf-1962 II, no. 41, 123 n.2: 5, 6, 7, 2, 3, 4'
+            - 'w.akten-zur-auswartigen-politik no. 220, 990 n.13: 6'
+            - 'w.akten-zur-auswartigen-politik no. 221, 991 n.3: 6'
+        theirs:
+          c: e637bd07
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=306: 4, 5'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v21/d62: 4, 5'
+            - 'w.gaulle-lettres-notes-et-carnets 413 n.3: 2'
+            - 'w.gaulle-lettres-notes-et-carnets-2 the account of the year 1965: ?'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 415: 3'
+            - 'w.gaulle-discours-et-messages-3 chronology, 1962: 4'
+        base:
+          c: e637bd07
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=306: 1'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v21/d62: 1'
+            - 'w.gaulle-lettres-notes-et-carnets 413 n.3: 2'
+            - 'w.gaulle-lettres-notes-et-carnets-2 the account of the year 1965: ?'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 415: 3'
+        from: git merge lists/cal/196203.yaml
     short: Évian and Algeria's independence
     time_range:
       - 1962-03-18T08:00Z
@@ -6400,6 +6618,16 @@ entries:
     c: Couve circulates that the Évian talks have concluded and posts may use circular no. 20's guidance for conversations and local press, handing papers no written notes; de Gaulle's and Joxe's addresses, the message to Parliament and the government's statement will follow for distribution.
     n: '[[w.ddf-1962]], I, no. 90, 257 and nn.1–2. Circular no. 23, sent at 7 p.m., drafted on Mar. 17; to all posts except the states of the African and Malagasy Union. Made public: [[w.ddf-1962]] (1998). Names: Couve de Murville, de Gaulle, Joxe.'
     tags: [name:couve-de-murville-maurice, name:de-gaulle-charles, name:louis-joxe, polity:fr, polity:dz]
+  - id: cal.1962-03-18.africa-algeria-morocco-4
+    when: Mar. 18
+    date: '1962-03-18'
+    place: paris
+    thread: africa-algeria-morocco
+    also: [france]
+    part_of: cal.1962-03-18.africa
+    c: 'De Gaulle on radio and television: the cease-fire and self-determination satisfy France''s reason. Its interest requires that Algeria dispose of itself; Algeria''s needs and the French community there require association; and ties of 132 years make the peoples fit to walk together. The settlement is due to the Republic, the army and above all the French people; its approval must now be asked.'
+    n: '[[w.gaulle-discours-et-messages-3]], 417–19. Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
   - id: cal.1962-03-18.africa-algeria-morocco-3
     when: Mar. 18
     date: '1962-03-18'
@@ -6620,6 +6848,12 @@ entries:
         - 'w.gaulle-lettres-notes-et-carnets-1986 415: 1'
         - 'w.ddf-1962 I, no. 91, 301 n.1: 2'
     tags: [name:fouchet-christian]
+    conflict:
+      - field: n
+        ours: '[[w.gaulle-lettres-notes-et-carnets-1986]], 415; [[w.ddf-1962]], I, no. 91, 301 n.1. Names: Fouchet.'
+        theirs: '[[w.gaulle-lettres-notes-et-carnets-1986]], 415; [[w.gaulle-discours-et-messages-3]], chronology, 1962. Names: Fouchet.'
+        base: '[[w.gaulle-lettres-notes-et-carnets-1986]], 415. Names: Fouchet.'
+        from: git merge lists/cal/196203.yaml
   - id: cal.1962-03-19.africa
     when: Mar. 19
     date: '1962-03-19'
@@ -7111,9 +7345,20 @@ entries:
     date: '1962-03-20'
     thread: africa-algeria-morocco
     also: [france]
-    c: De Gaulle's message to Parliament, in extraordinary session, announcing a referendum on the Évian accords.
+    c: De Gaulle's message to Parliament, in extraordinary session, announcing a referendum on the Évian accords.{1} He refers to the referendum, under Article 11, a bill approving the government's declarations of Mar. 19, letting the President conclude the acts of cooperation and, until Algerian public powers exist, legislate by ordinance or decree; he says the difficulties of application need these means.{2}
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 415; [[w.ddf-1962]], I, 257 n.5; [[w.akten-zur-auswartigen-politik]], no. 148, 709 n.23 (the referendum announced). Names: de Gaulle.'
+    src:
+      c: ad0bb623
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-1986 415: 1'
+        - 'w.gaulle-discours-et-messages-3 420–21: 2'
     tags: [name:de-gaulle-charles, ok:fields-place]
+    conflict:
+      - field: n
+        ours: '[[w.gaulle-lettres-notes-et-carnets-1986]], 415; [[w.ddf-1962]], I, 257 n.5; [[w.akten-zur-auswartigen-politik]], no. 148, 709 n.23 (the referendum announced). Names: de Gaulle.'
+        theirs: '[[w.gaulle-lettres-notes-et-carnets-1986]], 415; [[w.gaulle-discours-et-messages-3]], 420–21. Names: de Gaulle.'
+        base: '[[w.gaulle-lettres-notes-et-carnets-1986]], 415. Names: de Gaulle.'
+        from: git merge lists/cal/196203.yaml
   - id: cal.1962-03-20.africa-algeria-morocco-2
     when: Mar. 20
     date: '1962-03-20'
@@ -8413,6 +8658,14 @@ entries:
     thread: africa
     c: The Union's heads of state at Bangui try to strengthen its cohesion and solidarity without setting up all the structures needed; leanings to African unity doubtless weigh on their work, and the Monrovia group's draft charter, not yet approved, is to come before it meets the Casablanca group.
     n: '[[w.ddf-1962]], II, no. 94, 265 and n.2, 267. To check: L''Année politique 1962, 352–53 (cited by [[w.ddf-1962]], II, 265 n.2).'
+  - id: cal.1962-03-25.africa-2
+    when: Mar. 25–27
+    date: '1962-03-25'
+    place: bangui
+    thread: africa
+    also: [france]
+    c: At Bangui the heads of state of the African and Malagasy Union take up harmonizing their relations with France.
+    n: '[[w.gaulle-discours-et-messages-3]], 445 n.1. Check: the year: the note gives 1961 ("du 25 au 27 mars 1961"), but the same volume has these states at Yaoundé Mar. 26–28, 1961 ([[cal.1961-03-26.africa]]); entered as 1962.'
   - id: cal.1962-03-26.court
     when: Mar. 26
     date: '1962-03-26'
@@ -8679,8 +8932,14 @@ entries:
     place: paris
     thread: africa-algeria-morocco
     also: [france]
-    c: 'Élysée: de Gaulle on radio and television announces a referendum on Algeria for Apr. 8.'
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 415. Names: de Gaulle.'
+    c: 'Élysée: de Gaulle on radio and television announces a referendum on Algeria for Apr. 8.{1} Apr. 8''s vote means peace and a common work of civilization: for the new state only development or chaos, and only France can give steady aid. The "Yes" he asks is also an answer to himself as head of state; the criminals who try to force the state by attacks have no future but punishment.{2}'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 415; [[w.gaulle-discours-et-messages-3]], 422–24; [[w.gaulle-discours-et-messages-3]], chronology, 1962. Names: de Gaulle.'
+    src:
+      c: b3b518fd
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-1986 415: 1'
+        - 'w.gaulle-discours-et-messages-3 422–24: 2'
+        - 'w.gaulle-discours-et-messages-3 chronology, 1962: 1, 2'
     tags: [name:de-gaulle-charles]
   - id: cal.1962-03-26.africa-algeria-morocco-2
     when: Mar. 26
@@ -9192,6 +9451,13 @@ entries:
       rows:
         - 'w.gaulle-lettres-notes-et-carnets-1986 224: 1, 2'
     tags: [name:de-gaulle-charles, name:etienne-burin-des-roziers, name:fouchet-christian, ok:fields-time]
+  - id: cal.1962-03-27.africa-algeria-morocco-2
+    when: Mar. 27
+    date: '1962-03-27'
+    thread: africa-algeria-morocco
+    c: The provisional executive of Algeria is formed under Abderrahmane Farès.
+    n: '[[w.gaulle-discours-et-messages-3]], chronology, 1962. Names: Farès.'
+    tags: [name:abderrahmane-fares]
   - id: cal.1962-03-27.australia-new-zealand
     when: Mar. 27
     date: '1962-03-27'
@@ -11173,6 +11439,14 @@ entries:
     c: A reception for Carl Braden on his return from the penitentiary, which William Kunstler attends, having failed with others to get him a pardon, by Tuck's account.
     n: '[[w.civil-rights-rules-hearings-hr-7152]], 398 (Tuck, Jan. 22, 1964: Kunstler was a signer of a petition for presidential clemency). Made public: [[w.civil-rights-rules-hearings-hr-7152]], 398 (1964). Names: Braden, Kunstler, Tuck. Check: the reception; only Tuck''s account is read.'
     tags: [name:carl-braden, name:william-kunstler, name:tuck-william-m]
+  - id: cal.1962-03.africa-algeria-morocco
+    when: Mar., mid
+    date: 1962-03
+    at: before 1962-03-11
+    thread: africa-algeria-morocco
+    c: From mid-March the OAS, in whose name Salan, underground since the April 1961 putsch failed, speaks in pirate radio broadcasts, organizes attacks and local insurrections in all the towns of Algeria.
+    n: '[[w.gaulle-discours-et-messages-3]], 424 n.1 ("Depuis la mi-mars"). Names: Salan. Check: the days.'
+    tags: [name:raoul-salan]
   - id: cal.1962-03.west-germany
     when: Mar.
     date: 1962-03

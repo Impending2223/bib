@@ -90,8 +90,13 @@ entries:
     date: '1962-01-01'
     thread: france
     also: [defense]
-    c: De Gaulle's order of the day to the armed forces sets their mission in Algeria and soon on the continent of Europe.
-    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 414. Names: de Gaulle.'
+    c: De Gaulle's order of the day to the armed forces sets their mission in Algeria and soon on the continent of Europe.{1} Never, he writes, was France's destiny more bound to its military power; the armies keep their mission of pacification overseas, above all in Algeria whatever its circumstances become, but must mainly prepare in Europe for the war that might be forced on the nation and its allies.{2}
+    n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 414; [[w.gaulle-discours-et-messages-3]], 405. Names: de Gaulle.'
+    src:
+      c: 2559cb05
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-1986 414: 1'
+        - 'w.gaulle-discours-et-messages-3 405: 2'
     gloss: 'The editor of the 1986 volume on the year: dominated by the sequels of the Berlin wall, the grave crisis of the Soviet missiles in Cuba, North Vietnam''s armed infiltration of the South, Laos''s civil war, a "progressive" revolution in Yemen backed by Egypt, the India-China frontier conflict, the Sino-Soviet political and ideological disagreement, and the Second Vatican Council ([[w.gaulle-lettres-notes-et-carnets-1986]], 185).'
     tags: [name:de-gaulle-charles]
   - id: cal.1962-01-01.japan
@@ -112,6 +117,24 @@ entries:
     c: Hồ Chí Minh's New Year message raises reunification and wishes a neutralist government at Saigon that could deal with the DRV.
     n: '[[w.ddf-1962]], I, no. 33, 81 n.1. Names: Hồ Chí Minh.'
     tags: [name:ho-chi-minh]
+  - id: cal.1962-01-01.france-2
+    when: Jan. 1
+    date: '1962-01-01'
+    place: paris
+    thread: france
+    c: 'De Gaulle answers Alexandre Parodi, vice-president of the Council of State, for the constituted bodies: in 1961 the state led the country to new progress at home and abroad and overcame trials that, without its firmness, could have been fatal; 1962 brings a greater advance, further obstacles and the need of national cohesion.'
+    n: '[[w.gaulle-discours-et-messages-3]], 406. Names: de Gaulle, Parodi.'
+    tags: [name:de-gaulle-charles, name:alexandre-parodi]
+  - id: cal.1962-01-01.france-3
+    when: Jan. 1
+    date: '1962-01-01'
+    place: paris
+    thread: france
+    follows:
+      - cal.1962-01-01.france-2
+    c: 'De Gaulle answers Mgr Bertoli, the nuncio, for the diplomatic corps: in a world with so many shadows, in a year that seems to bring trouble, one interest rules every people, the life of the species, peace; he sends the Pope his filial wishes.'
+    n: '[[w.gaulle-discours-et-messages-3]], 407–08. The order: after [[cal.1962-01-01.france-2]], the printed order alone ([[w.gaulle-discours-et-messages-3]], 407–08). Names: de Gaulle, Bertoli.'
+    tags: [name:de-gaulle-charles, name:paolo-bertoli]
   - id: cal.1962-01-01.berlin-and-vienna
     when: Jan. 1
     date: '1962-01-01'
@@ -172,6 +195,37 @@ entries:
         - 'w.akten-zur-auswartigen-politik no. 194, 881 n.16: 5, 6, 4, 2, 7'
         - 'w.ddf-1962 I, no. 172, 569 n.3: ?'
     tags: [name:thompson-llewellyn-e, name:gromyko-andrei, a:place:moscow, a:place:berlin]
+    conflict:
+      - field: n
+        ours: '[[w.fursenko-khrushchevs-cold-war]], 412, 416–17; [[w.prezidium-tsk-kpss-1954]], III, 237–38 (doc. 242.0.1, the Foreign Ministry''s note to the Central Committee, Jan. 5, Gromyko: Thompson called on Jan. 2 to resume the exchange on Germany; access the West''s chief concern; two variants, a corridor under Western control or an international organ over the autobahn and the air routes, both unacceptable; not the three months'' review); [[w.akten-zur-auswartigen-politik]], no. 5, 47 n.2. [[w.akten-zur-auswartigen-politik]], no. 56, 269. [[w.ddf-1962]], I, no. 113, 371 n.1. [[w.ddf-1962]], I, no. 130, 427 n.3. [[w.akten-zur-auswartigen-politik]], no. 194, 881 n.16. [[w.akten-zur-auswartigen-politik]], no. 194, 881 n.16. [[w.ddf-1962]], I, no. 172, 569 n.3 (the January talks). To check: [FRUS 1961–63, XIV, doc. 251](https://history.state.gov/historicaldocuments/frus1961-63v14/d251) (Thompson''s report, Jan. 2). Names: Thompson, Gromyko.'
+        theirs: '[[w.fursenko-khrushchevs-cold-war]], 412, 416–17; [[w.prezidium-tsk-kpss-1954]], III, 237–38 (doc. 242.0.1, the Foreign Ministry''s note to the Central Committee, Jan. 5, Gromyko: Thompson called on Jan. 2 to resume the exchange on Germany; access the West''s chief concern; two variants, a corridor under Western control or an international organ over the autobahn and the air routes, both unacceptable; not the three months'' review); [[w.gaulle-discours-et-messages-3]], 437 n.3. To check: [FRUS 1961–63, XIV, doc. 251](https://history.state.gov/historicaldocuments/frus1961-63v14/d251) (Thompson''s report, Jan. 2). Names: Thompson, Gromyko.'
+        base: '[[w.fursenko-khrushchevs-cold-war]], 412, 416–17; [[w.prezidium-tsk-kpss-1954]], III, 237–38 (doc. 242.0.1, the Foreign Ministry''s note to the Central Committee, Jan. 5, Gromyko: Thompson called on Jan. 2 to resume the exchange on Germany; access the West''s chief concern; two variants, a corridor under Western control or an international organ over the autobahn and the air routes, both unacceptable; not the three months'' review). To check: [FRUS 1961–63, XIV, doc. 251](https://history.state.gov/historicaldocuments/frus1961-63v14/d251) (Thompson''s report, Jan. 2). Names: Thompson, Gromyko.'
+        from: git merge lists/cal/196201.yaml
+      - field: src
+        ours:
+          c: 535a7ad3
+          rows:
+            - 'w.fursenko-khrushchevs-cold-war 412, 416–17: 5, 6, 4'
+            - 'w.prezidium-tsk-kpss-1954 III, 237–38: ?'
+            - 'w.akten-zur-auswartigen-politik no. 5, 47 n.2: 5, 6, 4'
+            - 'w.akten-zur-auswartigen-politik no. 56, 269: 2'
+            - 'w.ddf-1962 I, no. 113, 371 n.1: 5, 6'
+            - 'w.ddf-1962 I, no. 130, 427 n.3: 6'
+            - 'w.akten-zur-auswartigen-politik no. 194, 881 n.16: 7'
+            - 'w.akten-zur-auswartigen-politik no. 194, 881 n.16: 5, 6, 4, 2, 7'
+            - 'w.ddf-1962 I, no. 172, 569 n.3: ?'
+        theirs:
+          c: ee21d7cf
+          rows:
+            - 'w.fursenko-khrushchevs-cold-war 412, 416–17: all'
+            - 'w.prezidium-tsk-kpss-1954 III, 237–38: ?'
+            - 'w.gaulle-discours-et-messages-3 437 n.3: all'
+        base:
+          c: ee21d7cf
+          rows:
+            - 'w.fursenko-khrushchevs-cold-war 412, 416–17: all'
+            - 'w.prezidium-tsk-kpss-1954 III, 237–38: ?'
+        from: git merge lists/cal/196201.yaml
     time_range:
       - 1962-01-02T06:00Z
       - 1962-01-02T14:00Z
@@ -3624,8 +3678,13 @@ entries:
     also: [france, europe-and-the-alliance]
     follows:
       - cal.1962-01-11.europe-and-the-alliance-france
-    c: 'Washington. Alphand hands Kennedy de Gaulle''s message and talks long. Kennedy: no successive concessions on Berlin; the soundings only test for a basis, probably to be found lacking, and a sharper crisis would follow, the United States resolved and arming at great cost. Some want firmness yet hesitate on measures: no government foresaw the wall or asked that it come down. Alphand: opening talks may suggest surrender; France will not hesitate, nor need reaction be only in Germany. Parts: divisions, nuclear arms, Europe.'
-    n: '[[w.ddf-1962]], I, no. 10, 20–21. Made public: [[w.ddf-1962]] (1998). Names: Alphand, Kennedy, de Gaulle.'
+    c: 'Washington. Alphand hands Kennedy de Gaulle''s message and talks long. Kennedy: no successive concessions on Berlin; the soundings only test for a basis, probably to be found lacking, and a sharper crisis would follow, the United States resolved and arming at great cost. Some want firmness yet hesitate on measures: no government foresaw the wall or asked that it come down. Alphand: opening talks may suggest surrender; France will not hesitate, nor need reaction be only in Germany. Parts: divisions, nuclear arms, Europe.{1} In January Kennedy does not get de Gaulle to join France to the American contacts with Moscow on Berlin.{2}'
+    n: '[[w.ddf-1962]], I, no. 10, 20–21. [[w.gaulle-discours-et-messages-3]], 437 n.1. Made public: [[w.ddf-1962]] (1998). Names: Alphand, Kennedy, de Gaulle.'
+    src:
+      c: 27233ca2
+      rows:
+        - 'w.ddf-1962 I, no. 10, 20–21: 1'
+        - 'w.gaulle-discours-et-messages-3 437 n.1: 2'
     tags: [name:alphand-herve, name:kennedy-john-f, name:de-gaulle-charles]
   - id: cal.1962-01-12.berlin-and-vienna-2
     when: Jan. 12
@@ -4097,7 +4156,20 @@ entries:
     place: brussels
     thread: european-community
     also: [trade]
-    c: 'Brussels.{3} The Council of the Six, its clock stopped at Dec. 31, agrees on the first regulations of the common agricultural policy: grains, pigmeat, eggs, poultry, fruit and vegetables, wine;{4} variable levies on imports from outside. The Community passes to the second stage of its transition, from Jan. 1.{5} France insists, and the other five accept extending the Common Market to farm products.{2}'
+    c: 'Brussels. The Council of the Six, its clock stopped at Dec. 31, agrees on the first regulations of the common agricultural policy: grains, pigmeat, eggs, poultry, fruit and vegetables, wine; variable levies on imports from outside. The Community passes to the second stage of its transition, from Jan. 1. France insists, and the other five accept extending the Common Market to farm products. France had made the pass to the second stage of the Treaty of Rome depend on this accord.'
+    cuts:
+      -
+        - 9
+        - '3'
+      -
+        - 190
+        - '4'
+      -
+        - 304
+        - '5'
+      -
+        - 392
+        - '2'
     cut_from:
       '3': '1'
       '4': '1'
@@ -4112,6 +4184,67 @@ entries:
         - 'w.akten-zur-auswartigen-politik no. 215, 975 n.24: 4'
         - 'w.akten-zur-auswartigen-politik no. 221, 995 n.16: 4'
     tags: [a:place:brussels]
+    conflict:
+      - field: cuts
+        ours:
+          -
+            - 9
+            - '3'
+          -
+            - 190
+            - '4'
+          -
+            - 304
+            - '5'
+          -
+            - 392
+            - '2'
+        theirs:
+          -
+            - 304
+            - '1'
+          -
+            - 392
+            - '2'
+          -
+            - 482
+            - '3'
+        base:
+          -
+            - 304
+            - '1'
+          -
+            - 392
+            - '2'
+        from: git merge lists/cal/196201.yaml
+      - field: n
+        ours: '[[w.current-documents-1962]], 589 (the poultry regulation, No. 22, enacted Apr. 4), cited in [FRUS 1961–63, IX, doc. 260](https://history.state.gov/historicaldocuments/frus1961-63v09/d260). [[w.gaulle-discours-et-messages-vol]], 67 n.1, 129 n.1; [[w.gaulle-lettres-notes-et-carnets-1986]], 414; [[w.akten-zur-auswartigen-politik]], no. 215, 975 n.24. [[w.akten-zur-auswartigen-politik]], no. 221, 995 n.16. To check: [[w.talbot-chicken-war]]; [[w.zeiler-american-trade-and-power]]; [[w.moravcsik-choice-for-europe]]. See [[cal.1961-05-16.european-community]].'
+        theirs: '[[w.current-documents-1962]], 589 (the poultry regulation, No. 22, enacted Apr. 4), cited in [FRUS 1961–63, IX, doc. 260](https://history.state.gov/historicaldocuments/frus1961-63v09/d260). [[w.gaulle-discours-et-messages-vol]], 67 n.1, 129 n.1; [[w.gaulle-lettres-notes-et-carnets-1986]], 414; [[w.gaulle-discours-et-messages-3]], 412 n.1. To check: [[w.talbot-chicken-war]]; [[w.zeiler-american-trade-and-power]]; [[w.moravcsik-choice-for-europe]]. See [[cal.1961-05-16.european-community]].'
+        base: '[[w.current-documents-1962]], 589 (the poultry regulation, No. 22, enacted Apr. 4), cited in [FRUS 1961–63, IX, doc. 260](https://history.state.gov/historicaldocuments/frus1961-63v09/d260). [[w.gaulle-discours-et-messages-vol]], 67 n.1, 129 n.1; [[w.gaulle-lettres-notes-et-carnets-1986]], 414. To check: [[w.talbot-chicken-war]]; [[w.zeiler-american-trade-and-power]]; [[w.moravcsik-choice-for-europe]]. See [[cal.1961-05-16.european-community]].'
+        from: git merge lists/cal/196201.yaml
+      - field: src
+        ours:
+          c: 7f49c1c9
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v09/d260: 3, 4, 5'
+            - 'w.gaulle-discours-et-messages-vol 67 n.1, 129 n.1: 3, 4, 5'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 414: 2'
+            - 'w.akten-zur-auswartigen-politik no. 215, 975 n.24: 4'
+            - 'w.akten-zur-auswartigen-politik no. 221, 995 n.16: 4'
+        theirs:
+          c: ad1252ad
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v09/d260: 1'
+            - 'w.gaulle-discours-et-messages-vol 67 n.1, 129 n.1: 1'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 414: 2'
+            - 'w.gaulle-discours-et-messages-3 412 n.1: 3'
+        base:
+          c: 7f49c1c9
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v09/d260: 1'
+            - 'w.gaulle-discours-et-messages-vol 67 n.1, 129 n.1: 1'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 414: 2'
+        from: git merge lists/cal/196201.yaml
     short: the farm policy
   - id: cal.1962-01-14.china-leadership
     when: Jan. 14
@@ -7567,6 +7700,34 @@ entries:
         - 'w.akten-zur-auswartigen-politik no. 213, 961 n.5: 3'
         - 'w.akten-zur-auswartigen-politik no. 215, 976 n.26: 3'
     tags: [name:kennedy-john-f, name:ball-george-w, name:mills-wilbur-d, a:polity:us]
+    conflict:
+      - field: n
+        ours: 'Special Message to the Congress on Foreign Trade Policy, [1962 Pub. Papers 68](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=128) (Jan. 25, 1962). [[w.sorensen-kennedy]], 410–11; [[w.ddf-1962]], I, no. 118, 382 n.2. [[w.akten-zur-auswartigen-politik]], no. 148, 708 n.18. [[w.akten-zur-auswartigen-politik]], no. 213, 961 n.5. [[w.akten-zur-auswartigen-politik]], no. 215, 976 n.26. To check: [[w.zeiler-american-trade-and-power]]; [[w.bauer-american-business-and-public]]. Names: Ball, Mills.'
+        theirs: 'Special Message to the Congress on Foreign Trade Policy, [1962 Pub. Papers 68](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=128) (Jan. 25, 1962). [[w.sorensen-kennedy]], 410–11; [[w.gaulle-discours-et-messages-3]], chronology, 1962. To check: [[w.zeiler-american-trade-and-power]]; [[w.bauer-american-business-and-public]]. Names: Ball, Mills.'
+        base: 'Special Message to the Congress on Foreign Trade Policy, [1962 Pub. Papers 68](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=128) (Jan. 25, 1962). [[w.sorensen-kennedy]], 410–11. To check: [[w.zeiler-american-trade-and-power]]; [[w.bauer-american-business-and-public]]. Names: Ball, Mills.'
+        from: git merge lists/cal/196201.yaml
+      - field: src
+        ours:
+          c: 3a9292af
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=128: 3, 4'
+            - 'w.sorensen-kennedy 410–11: 3, 4'
+            - 'w.ddf-1962 I, no. 118, 382 n.2: 2'
+            - 'w.akten-zur-auswartigen-politik no. 148, 708 n.18: 3, 4, 2'
+            - 'w.akten-zur-auswartigen-politik no. 213, 961 n.5: 3'
+            - 'w.akten-zur-auswartigen-politik no. 215, 976 n.26: 3'
+        theirs:
+          c: 193edf14
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=128: all'
+            - 'w.sorensen-kennedy 410–11: all'
+            - 'w.gaulle-discours-et-messages-3 chronology, 1962: all'
+        base:
+          c: 193edf14
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=128: all'
+            - 'w.sorensen-kennedy 410–11: all'
+        from: git merge lists/cal/196201.yaml
     short: the trade message
     time_range:
       - 1962-01-25T14:00Z
@@ -13143,6 +13304,15 @@ entries:
     c: Jean Guéhenno enters the Académie française.
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 57 (57 n.1). Names: Guéhenno. Check: the day of the election or reception.'
     tags: [name:jean-guehenno]
+  - id: cal.1962-01.france
+    when: Jan.
+    date: 1962-01
+    place: paris
+    thread: france
+    also: [africa-algeria-morocco]
+    c: Paris has many plastic-bomb attacks by the O.A.S. and counter-demonstrations by left parties and unions. Moderates, Socialists, Radicals and the MRP make almost public contacts on an "Atlantic" and "European" policy meant to replace de Gaulle's as soon as possible.
+    n: '[[w.gaulle-discours-et-messages-3]], 408. Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
   - id: cal.1962-01-31.vietnam
     when: By Jan. 31
     date: '1962-01-31'
