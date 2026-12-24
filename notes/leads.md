@@ -5911,3 +5911,12 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - The handwritten "omit" and "not good point" marks on the memorandum of Humphrey's talk with Mansholt (VIII, doc. 276 nn.4-5): neither the hand nor the day is given. Herter Papers, box 14. Entry `cal.1965-02-09.trade-3`.
 - Erhard's letter to Johnson (XV, doc. 93; cited by doc. 94 n.2): day not given in this list. Entry `cal.1965-02-09.west-germany`.
 - The day of Burnham's meeting with Greenwood in London (XXXII, doc. 404 n.2): told in `cal.1965-02-03.latin-america-british-guiana` with a "Check:".
+
+## FRUS 1964-68, reading list 1965-02-4 (frus-1965-02-4-sonnet, merged Dec. 24, 2026; notes/book-checks/frus-1965-02-4-sonnet.md)
+
+### Foreign
+- FRUS 1964-68 documents these cite, not read here: II, 32, 55, 61, 91, 93, 100, 171; VIII, 45; XI, 69, 76; XXVI, 96; XXXIII, 33; FRUS 1961-63, XXI, 309.
+- `cal.1965-02-10.europe-and-the-alliance`: Wilson, *The Labour Government*, 79-80, and the London transcript of the call (II, 103 n.1).
+- `cal.1965-02-12.transition-and-staff-3`: Mosher and Harr, *Programming Systems and Foreign Affairs Leadership*, 54-55, 68-75 (XXXIII, 22 n.6).
+- `cal.1965-11-19.testing`: Seaborg, *Stemming the Tide*, 225 (XI, 70 n.5).
+- Identifications to check: "Sakarauchi" (IX, 251); "Vien" and "Pham Quan Dan" (II, 105); "Cordmeyer, Jr.", tagged Cord Meyer (XXIII, 397); "Lauche", tagged Lausche (XXXIII, 337); "Adams", "Sayre", "Read" tagged as Robert W. Adams, Robert M. Sayre, Benjamin H. Read (XXXI, 26); "Galbraith" as Francis J. Galbraith (XXVI, 105).
