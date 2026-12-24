@@ -5040,3 +5040,11 @@ Undated in the book, for another source:
 - The Dowling talk of Oct. 28: Osterheld, *Kanzlerjahre*, 151-53.
 - The entries of May 24 and 28 on Matsumura and Yoshida: no. 347 of this volume (another run).
 - Adenauer's letters of Oct. 31 and Nov. 1: *Briefe 1961-1963*, 177-79.
+
+## AAPD 1962, nos. 434-440, 445-447, 450 (aapd-1962-r17, merged Dec. 24, 2026; notes/book-checks/aapd-1962-r17-sonnet.md)
+
+- The new entries of this run, as the editors cite for their units, not read: *Frankfurter Allgemeine Zeitung*, Sept. 17 and 19, Oct. 30, Nov. 9, 1962.
+- cal.1962-11-09.berlin-and-vienna-2 and its parts: Brandt, *Berliner Ausgabe*, III, 391-96.
+- cal.1962-11-14.europe-and-the-alliance-7: Stikker, *Bausteine*, 448-50.
+- cal.1962-11-12.west-germany-2: Adenauer, *Teegespräche 1961-1963*, 290.
+- cal.1962-11-14.france: Adenauer, *Erinnerungen 1959-1963*, 23-28; FRUS 1958-60, IX (the Paris meeting of Dec. 1959).

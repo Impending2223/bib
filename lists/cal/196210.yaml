@@ -1175,6 +1175,15 @@ entries:
     c: 'Bach: the Soviet consulates at Port Arthur (1954) and Canton (1962) are closed, those at Shanghai and Harbin apparently next but not Urumqi or Yining; the cause is China''s demand for equal treatment, Moscow never having allowed Chinese consulates.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 431, 1833 n.23 (Schriftbericht Nr. 771). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Bach.'
     tags: [name:franz-josef-bach, polity:de, polity:prc, polity:ussr]
+  - id: cal.1962-10-02.denmark
+    when: Oct. 2
+    date: '1962-10-02'
+    place: copenhagen
+    thread: denmark
+    also: [european-community]
+    c: 'Krag, Denmark''s Prime Minister, in the government''s statement: taking active part in West European integration has other than economic grounds, and a share in settling its political cooperation is in Danish interest.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 436, 1861 n.16 (the editors quote or cite Berger, written report 1040 from Copenhagen, Oct. 16, 1962). Berger reported it from Copenhagen on Oct. 16. To check: Berger, written report 1040 from Copenhagen, Oct. 16, 1962. Names: Krag.'
+    tags: [polity:dk, name:krag-jens-otto]
   - id: cal.1962-10-03.space
     when: Oct. 3
     date: '1962-10-03'
@@ -2001,9 +2010,10 @@ entries:
     place: mourmelon
     thread: france
     also: [europe-and-the-alliance]
-    c: French autumn manoeuvre "Valmy," Oct. 4–5, around Verdun, Mourmelon and Châlons, the first since 1938, no atomic strike on French soil played. In closing, de Gaulle speaks of the "bataille en Allemagne" (battle in Germany) as if it touched France only conditionally; France needs a national army to defend its territory, which would help outside where indicated; French officers wonder at it.
-    n: '[[w.akten-zur-auswartigen-politik]], no. 396, 1705 n.5 (Kaminski''s report, Oct. 10). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Cable report no. 1197, Oct. 10, 1962, from Paris (cited there). Names: de Gaulle.'
-    tags: [name:de-gaulle-charles, ok:fields-place]
+    c: French autumn manoeuvre "Valmy," Oct. 4–5, around Verdun, Mourmelon and Châlons, the first since 1938, no atomic strike on French soil played. In closing, de Gaulle speaks of the "bataille en Allemagne" (battle in Germany) as if it touched France only conditionally; France needs a national army to defend its territory, which would help outside where indicated; French officers wonder at it. Kennedy later takes him to have said that after the battle for Germany the battle for France must be fought.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 396, 1705 n.5 (Kaminski''s report, Oct. 10); no. 446, 1913 and n.16 (Kennedy). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Cable report no. 1197, Oct. 10, 1962, from Paris (cited there). Names: de Gaulle, Kennedy.'
+    tags: [name:de-gaulle-charles, name:kennedy-john-f, ok:fields-place, polity:fr]
+    aliases: [cal.1962-10-05.france-2]
   - id: cal.1962-10-04.west-germany-2
     when: Oct. 4–6
     date: '1962-10-04'
@@ -2198,13 +2208,18 @@ entries:
     when: Oct. 5
     date: '1962-10-05'
     thread: berlin-and-vienna
-    c: 'About an hour. Kennedy with Brandt, Knappstein, the German Ambassador, present. Civilian access: the "Westdeutschen und die West-Berliner" (West Germans and West Berliners) to bring concrete proposals now, the United States to make no more; formalities not to be met with a self-blockade that endangers Berlin''s "viability." And Bonn''s defense budget.{1} Also present: Kaysen, Creel, Hillenbrand and Bahr. Told apart: access, the budget, the plebiscite and a word on the terrace.{2}'
-    n: 'Knappstein to the Auswärtiges Amt, Fernschreiben Nr. 2946, Oct. 5, 1962, 10 p.m. [[w.akten-zur-auswartigen-politik]], III, 1629–31 (Dok. 377); [[w.akten-zur-auswartigen-politik]], no. 377, 1629–32. To check: FRUS 1961–63, XV, 344–48 (cited by [[w.akten-zur-auswartigen-politik]], III, 1629 n.2). Names: Kennedy, Brandt, Knappstein, Kaysen, Creel, Hillenbrand, Bahr.'
+    c: 'About an hour.{3} Kennedy with Brandt, Knappstein, the German Ambassador, present.{4} Civilian access: the "Westdeutschen und die West-Berliner" (West Germans and West Berliners) to bring concrete proposals now, the United States to make no more; formalities not to be met with a self-blockade that endangers Berlin''s "viability." And Bonn''s defense budget.{5} Also present: Kaysen, Creel, Hillenbrand and Bahr. Told apart: access, the budget, the plebiscite and a word on the terrace.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+      '5': '1'
+    n: 'Knappstein to the Auswärtiges Amt, Fernschreiben Nr. 2946, Oct. 5, 1962, 10 p.m. [[w.akten-zur-auswartigen-politik]], III, 1629–31 (Dok. 377); [[w.akten-zur-auswartigen-politik]], no. 377, 1629–32. [[w.akten-zur-auswartigen-politik]], no. 439, 1871 n.12 (the editors'' note). To check: FRUS 1961–63, XV, 344–48 (cited by [[w.akten-zur-auswartigen-politik]], III, 1629 n.2). Names: Kennedy, Brandt, Knappstein, Kaysen, Creel, Hillenbrand, Bahr.'
     src:
       c: c95ad53e
       rows:
         - 'w.akten-zur-auswartigen-politik III, 1629–31: ?'
         - 'w.akten-zur-auswartigen-politik no. 377, 1629–32: 2'
+        - 'w.akten-zur-auswartigen-politik no. 439, 1871 n.12: 4'
     tags: [name:kennedy-john-f, name:brandt-willy, name:knappstein-heinrich-k, polity:us, polity:de, a:polity:us, a:place:berlin, a:place:bonn, name:kaysen-carl, name:creel-robert-c, name:hillenbrand-martin-j, name:bahr-egon]
   - id: cal.1962-10-05.south-asia
     when: Oct. 5
@@ -2819,14 +2834,18 @@ entries:
     date: '1962-10-06'
     place: washington
     thread: berlin-and-vienna
+    also: [soviet-union]
     c: 'Rusk and Gromyko on Berlin alone, nothing new. Gromyko: German frontiers recognized; a NATO–Warsaw Pact non-aggression pact; no atomic arms for either German state; an end to subversion from West Berlin; East German sovereignty respected. Much narrowed, the block is West Berlin''s status, the Western troops and access; if the Americans insist on keeping troops, the time would come "to take stock of where the two sides stood"; no threat, ready to talk even before the elections.{1} Told apart: Gromyko on Adenauer and further terms, and Rusk on the troops.{2}'
-    n: '[[w.ddf-1962]], II, no. 141, 376. [[w.akten-zur-auswartigen-politik]], no. 386, 1666–69. Made public: [[w.ddf-1962]] (1999). To check: Washington telegram 5553-5562, Oct. 9, 1962, and Moscow telegram 4289-4293, Oct. 10, 1962 (cited by [[w.ddf-1962]], II, 374 n.4). Names: Rusk, Gromyko.'
+    n: '[[w.ddf-1962]], II, no. 141, 376. [[w.akten-zur-auswartigen-politik]], no. 386, 1666–69. [[w.akten-zur-auswartigen-politik]], no. 445, 1908 n.16. [[w.akten-zur-auswartigen-politik]], no. 446, 1910 n.4. Made public: [[w.ddf-1962]] (1999). To check: Washington telegram 5553-5562, Oct. 9, 1962, and Moscow telegram 4289-4293, Oct. 10, 1962 (cited by [[w.ddf-1962]], II, 374 n.4). Names: Rusk, Gromyko.'
     src:
       c: 6a3bb903
       rows:
         - 'w.ddf-1962 II, no. 141, 376: 1'
         - 'w.akten-zur-auswartigen-politik no. 386, 1666–69: 2'
-    tags: [name:rusk-dean, name:gromyko-andrei, ok:fields-place]
+        - 'w.akten-zur-auswartigen-politik no. 445, 1908 n.16: 1, 2'
+        - 'w.akten-zur-auswartigen-politik no. 446, 1910 n.4: 1, 2'
+    tags: [name:rusk-dean, name:gromyko-andrei, ok:fields-place, polity:de, name:kennedy-john-f]
+    aliases: [cal.1962-10-06.berlin-and-vienna-8]
   - id: cal.1962-10-06.berlin-and-vienna-4
     when: Oct. 6
     date: '1962-10-06'
@@ -3847,8 +3866,9 @@ entries:
     thread: berlin-and-vienna
     also: [west-germany]
     c: 'Bonn, the Bundeshaus. Brandt proposes to Schröder two questions: for the Western powers to stay in Berlin until the German question is settled, and for keeping West Berlin''s present ties to the Federal Republic.'
-    n: '[[w.akten-zur-auswartigen-politik]], no. 385, 1664 and n.6. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Brandt, Schröder.'
-    tags: [name:brandt-willy, name:schroder-gerhard]
+    n: '[[w.akten-zur-auswartigen-politik]], no. 385, 1664 and n.6. [[w.akten-zur-auswartigen-politik]], no. 439, 1871 n.13. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Brandt, Schröder.'
+    tags: [name:brandt-willy, name:schroder-gerhard, polity:de]
+    aliases: [cal.1962-10-09.berlin-and-vienna-13]
   - id: cal.1962-10-09.berlin-and-vienna-12
     when: Oct. 9
     date: '1962-10-09'
@@ -3907,10 +3927,16 @@ entries:
     date: '1962-10-09'
     place: bonn
     thread: west-germany
-    also: [france]
-    c: Bonn. Adenauer gives the government's declaration in the Bundestag, its foreign-policy part touching French-German relations.
-    n: '[[w.akten-zur-auswartigen-politik]], no. 396, 1706 n.7. Names: Adenauer.'
-    tags: [name:adenauer-konrad]
+    also: [france, berlin-and-vienna]
+    c: Bonn. Adenauer gives the government's declaration in the Bundestag, its foreign-policy part touching French-German relations.{1} As Brandt reads it, the declaration also touches the human side of the Berlin and German question.{2}
+    n: '[[w.akten-zur-auswartigen-politik]], no. 396, 1706 n.7. [[w.akten-zur-auswartigen-politik]], no. 439, 1870 and n.9. Names: Adenauer.'
+    src:
+      c: 953fc30a
+      rows:
+        - 'w.akten-zur-auswartigen-politik no. 396, 1706 n.7: 1'
+        - 'w.akten-zur-auswartigen-politik no. 439, 1870 and n.9: 2'
+    tags: [name:adenauer-konrad, polity:de, name:brandt-willy]
+    aliases: [cal.1962-10-09.west-germany-3]
   - id: cal.1962-10-09.berlin-and-vienna-9
     when: Oct. 9
     date: '1962-10-09'
@@ -4265,6 +4291,15 @@ entries:
     c: Gbenye, president of the MNC-Lumumba, is arrested on return from the United States, charged with leading a secession of Orientale and Kivu, to be joined with Katanga in a Swahili-speaking state.
     n: '[[w.akten-zur-auswartigen-politik]], no. 416, 1789 n.5 (Munzel''s report No. 894 of Oct. 17). Check: the place. Names: Gbenye.'
     tags: [name:gbenye-christophe, polity:zr, ok:fields-place]
+  - id: cal.1962-10-10.west-germany-3
+    when: Oct. 10
+    date: '1962-10-10'
+    place: bonn
+    thread: west-germany
+    also: [east-germany, berlin-and-vienna]
+    c: Bonn asks East Germany for political concessions in return for a higher swing on interzonal trade.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 439, 1873 n.21 (Osterheld''s record of the talk). Check: the place.'
+    tags: [polity:de]
   - id: cal.1962-10-11.trade
     when: Oct. 11
     date: '1962-10-11'
@@ -5863,8 +5898,9 @@ entries:
     thread: japan
     also: [west-germany, china, japan-and-korea-normalization]
     c: 'Sato, former finance and trade minister, to Adenauer: with Japan not recognizing China there is no future widening of trade with it; Japanese-Korean relations matter more.'
-    n: '[[w.akten-zur-auswartigen-politik]], no. 431, 1831 n.17 (the record, Stiftung Bundeskanzler-Adenauer-Haus, III/61). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Check: the place. Names: Sato, Adenauer.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 431, 1831 n.17 (the record, Stiftung Bundeskanzler-Adenauer-Haus, III/61); no. 450, 1931 n.7 (Carstens''s record). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Check: the place. Names: Sato, Adenauer.'
     tags: [name:sato-eisaku, name:adenauer-konrad, polity:jp, polity:de, polity:prc, polity:rok]
+    aliases: [cal.1962-10-15.japan-2]
   - id: cal.1962-10-16.missile-crisis
     when: Oct. 16
     date: '1962-10-16'
@@ -6517,13 +6553,18 @@ entries:
     time: 1962-10-17T14:00Z
     place: washington
     thread: berlin-and-vienna
-    c: 'The White House, 10 a.m. Schröder with Kennedy, Bundy, Dowling and Salinger among those present: the Soviets may not mean to force the crisis by late November; a pass and visa requirement for civilian traffic would put land access in the Soviet zone''s hands, and must meet a hard reaction. Kennedy: civil and military access interdependent, but military access can go by air, the city''s supply cannot.{1} Also present: Knappstein, Simon, Reinkemeyer, Schnippenkötter and Hille; Tyler, Hillenbrand and Creel. Told apart: Soviet intent, the visa, land access and force, the Gromyko talks, Khrushchev, testing, French forces and the close.{2}'
-    n: '*Gespräch des Bundesministers Schröder mit Präsident Kennedy in Washington*. [[w.akten-zur-auswartigen-politik]], III, 1717–19 (Dok. 399); [[w.akten-zur-auswartigen-politik]], no. 399, 1717–28. Names: Schröder, Kennedy, McGeorge Bundy, Dowling, Salinger, Knappstein, Simon, Reinkemeyer, Schnippenkötter, Hille, Tyler, Hillenbrand, Creel.'
+    c: 'The White House, 10 a.m.{3} Schröder with Kennedy, Bundy, Dowling and Salinger among those present: the Soviets may not mean to force the crisis by late November;{4} a pass and visa requirement for civilian traffic would put land access in the Soviet zone''s hands, and must meet a hard reaction. Kennedy: civil and military access interdependent, but military access can go by air, the city''s supply cannot.{5} Also present: Knappstein, Simon, Reinkemeyer, Schnippenkötter and Hille; Tyler, Hillenbrand and Creel. Told apart: Soviet intent, the visa, land access and force, the Gromyko talks, Khrushchev, testing, French forces and the close.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+      '5': '1'
+    n: '*Gespräch des Bundesministers Schröder mit Präsident Kennedy in Washington*. [[w.akten-zur-auswartigen-politik]], III, 1717–19 (Dok. 399); [[w.akten-zur-auswartigen-politik]], no. 399, 1717–28. [[w.akten-zur-auswartigen-politik]], no. 439, 1872 n.18 (the editors'' note on Schröder''s talks). Names: Schröder, Kennedy, McGeorge Bundy, Dowling, Salinger, Knappstein, Simon, Reinkemeyer, Schnippenkötter, Hille, Tyler, Hillenbrand, Creel.'
     src:
       c: 399b4e7e
       rows:
         - 'w.akten-zur-auswartigen-politik III, 1717–19: ?'
         - 'w.akten-zur-auswartigen-politik no. 399, 1717–28: 2'
+        - 'w.akten-zur-auswartigen-politik no. 439, 1872 n.18: 4'
     tags: [name:schroder-gerhard, name:kennedy-john-f, name:bundy-mcgeorge, name:dowling-walter-c, name:salinger-pierre, polity:de, polity:us, polity:ussr, polity:ddr, name:knappstein-heinrich-k, name:klaus-simon, name:hans-albert-reinkemeyer, name:swidbert-schnippenkotter, name:hans-joachim-hille, name:tyler-william-r, name:hillenbrand-martin-j, name:creel-robert-c]
   - id: cal.1962-10-17.soviet-union-leadership
     when: Oct. 17
@@ -7792,6 +7833,15 @@ entries:
     c: 'Munzel: the central government holds itself not bound by the agreements its delegation chief signed at Elisabethville, above all the cease-fire in north Katanga, its changes not having reached him in time from the UN.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 416, 1790–91 n.11 (Drahtbericht Nr. 206). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Munzel.'
     tags: [name:kurt-munzel, polity:de, polity:zr]
+  - id: cal.1962-10-19.berlin-and-vienna
+    when: Oct. 19
+    date: '1962-10-19'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [soviet-union, west-germany]
+    c: Wickert gives Schröder the first draft of a German memorandum on German-Soviet relations to the Soviet government.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 445, 1906 n.11 (the editors quote or cite Wickert, draft memorandum of the Federal Government to the Soviet Government, Oct. 19, 1962). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Wickert, draft memorandum of the Federal Government to the Soviet Government, Oct. 19, 1962. Names: Wickert, Schröder.'
+    tags: [polity:de, name:erwin-wickert, name:schroder-gerhard]
   - id: cal.1962-10-20.missile-crisis
     when: Oct. 20
     date: '1962-10-20'
@@ -8809,26 +8859,30 @@ entries:
       - cal.1962-10-22.missile-crisis-35
       - cal.1962-10-22.missile-crisis-quarantine-2
       - cal.1962-10-22.missile-crisis-diplomacy-4
-    c: Address, 7 p.m. Quarantine.{1} A missile from Cuba to bring full retaliation on the Soviet Union.{2}
-    n: 'Radio and Television Report to the American People on the Soviet Arms Buildup in Cuba, [1962 Pub. Papers 806](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=866) (Oct. 22, 1962). Recording (K–J Adm. II.I). [[w.fursenko-one-hell-of-a]], 245–46; [[w.sorensen-kennedy]], 697–702; [[w.fursenko-khrushchevs-cold-war]], 475; [[w.graham-uncertain-triumph]], 38; [[w.lengxi-shinian-lunzhan-1956-1966]], 500–501 (Wu, from Robert Kennedy''s account: Kennedy''s television address the evening of Oct. 22, the naval quarantine within 500 miles of Cuba, more than a hundred warships; the CIA''s U-2 had found the missile sites Oct. 16); [[w.macfarquhar-origins-of-the-cultural]], III, 315–16 (Kennedy reveals the discovery, demands that the missiles be removed and announces a naval quarantine); [[w.yang-shangkun-riji]], II, 218 (Oct. 22, 1962; as noted at Peking: Kennedy proclaims a blockade of Cuba and calls on the Soviet Union to remove its offensive weapons; note 1: Kennedy); [[w.gaulle-discours-et-messages-5]], Feb. 21, 1966, on NATO, n.31. After the entries their sources set before the address: [[cal.1962-10-22.soviet-union|the Presidium]]; [[cal.1962-10-22.missile-crisis-6|Rusk with Dobrynin]]; [[cal.1962-10-22.missile-crisis-10|Clifford''s calls]]; [[cal.1962-10-22.missile-crisis-11|Rockefeller''s statement]]; [[cal.1962-10-22.missile-crisis-13|Obote]]; [[cal.1962-10-22.missile-crisis-15|Robert Kennedy''s notes]]; [[cal.1962-10-22.missile-crisis-18|the calls to the former Presidents]]. [[w.ddf-1962]], II, no. 109, 310 n.2. To check: [[w.beschloss-crisis-years]], 431–575 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 316 n.106a); [[w.khrushchev-khrushchev-remembers]], 498, 504 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 316 n.106c); Bulletin of the Cold War International History Project, No. 5, Spring 1995 ([[w.scholars-bulletin-of-the-cold]]), 58 ff. (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 316 n.106e). See [[cal.1962-10-16.missile-crisis]].'
+    c: Address, 7 p.m.{3} Quarantine.{4} A missile from Cuba to bring full retaliation on the Soviet Union.{2}
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: 'Radio and Television Report to the American People on the Soviet Arms Buildup in Cuba, [1962 Pub. Papers 806](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=866) (Oct. 22, 1962). Recording (K–J Adm. II.I). [[w.fursenko-one-hell-of-a]], 245–46; [[w.sorensen-kennedy]], 697–702; [[w.fursenko-khrushchevs-cold-war]], 475; [[w.graham-uncertain-triumph]], 38; [[w.lengxi-shinian-lunzhan-1956-1966]], 500–501 (Wu, from Robert Kennedy''s account: Kennedy''s television address the evening of Oct. 22, the naval quarantine within 500 miles of Cuba, more than a hundred warships; the CIA''s U-2 had found the missile sites Oct. 16); [[w.macfarquhar-origins-of-the-cultural]], III, 315–16 (Kennedy reveals the discovery, demands that the missiles be removed and announces a naval quarantine); [[w.yang-shangkun-riji]], II, 218 (Oct. 22, 1962; as noted at Peking: Kennedy proclaims a blockade of Cuba and calls on the Soviet Union to remove its offensive weapons; note 1: Kennedy); [[w.gaulle-discours-et-messages-5]], Feb. 21, 1966, on NATO, n.31. After the entries their sources set before the address: [[cal.1962-10-22.soviet-union|the Presidium]]; [[cal.1962-10-22.missile-crisis-6|Rusk with Dobrynin]]; [[cal.1962-10-22.missile-crisis-10|Clifford''s calls]]; [[cal.1962-10-22.missile-crisis-11|Rockefeller''s statement]]; [[cal.1962-10-22.missile-crisis-13|Obote]]; [[cal.1962-10-22.missile-crisis-15|Robert Kennedy''s notes]]; [[cal.1962-10-22.missile-crisis-18|the calls to the former Presidents]]. [[w.ddf-1962]], II, no. 109, 310 n.2. [[w.akten-zur-auswartigen-politik]], no. 435, 1853 n.12 (the editors'' note). To check: [[w.beschloss-crisis-years]], 431–575 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 316 n.106a); [[w.khrushchev-khrushchev-remembers]], 498, 504 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 316 n.106c); Bulletin of the Cold War International History Project, No. 5, Spring 1995 ([[w.scholars-bulletin-of-the-cold]]), 58 ff. (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 316 n.106e). See [[cal.1962-10-16.missile-crisis]].'
     src:
       c: f64c4a7f
       rows:
-        - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=866: 1, 2'
-        - 'w.fursenko-one-hell-of-a 245–46: 1, 2'
-        - 'w.sorensen-kennedy 697–702: 1, 2'
-        - 'w.fursenko-khrushchevs-cold-war 475: 1'
-        - 'w.graham-uncertain-triumph 38: 1'
-        - 'w.lengxi-shinian-lunzhan-1956-1966 500–501: 1'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=866: 3, 4, 2'
+        - 'w.fursenko-one-hell-of-a 245–46: 3, 4, 2'
+        - 'w.sorensen-kennedy 697–702: 3, 4, 2'
+        - 'w.fursenko-khrushchevs-cold-war 475: 3, 4'
+        - 'w.graham-uncertain-triumph 38: 3, 4'
+        - 'w.lengxi-shinian-lunzhan-1956-1966 500–501: 3, 4'
         - 'w.macfarquhar-origins-of-the-cultural III, 315–16: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 316 n.106a: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 316 n.106b: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 316 n.106c: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 316 n.106d: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 316 n.106e: ?'
-        - 'w.yang-shangkun-riji II, 218: 1'
-        - 'w.gaulle-discours-et-messages-5 Feb. 21, 1966, on NATO, n.31: 1, 2'
-        - 'w.ddf-1962 II, no. 109, 310 n.2: 1, 2'
+        - 'w.yang-shangkun-riji II, 218: 3, 4'
+        - 'w.gaulle-discours-et-messages-5 Feb. 21, 1966, on NATO, n.31: 3, 4, 2'
+        - 'w.ddf-1962 II, no. 109, 310 n.2: 3, 4, 2'
+        - 'w.akten-zur-auswartigen-politik no. 435, 1853 n.12: 4'
     tags: [name:kennedy-john-f, a:polity:cu, a:polity:ussr]
   - id: cal.1962-10-22.robert-kennedy
     when: Oct. 22
@@ -9564,8 +9618,13 @@ entries:
     date: '1962-10-22'
     thread: missile-crisis-diplomacy
     also: [west-germany]
-    c: Dowling briefs Adenauer in advance on the President's measures against the Soviet missile sites in Cuba, with the text of the address and the CIA's intelligence memorandum of Oct. 21.
-    n: '[[w.akten-zur-auswartigen-politik]], III, 1764 n.9 (with Knappstein to the Auswärtiges Amt, Drahtbericht Nr. 3151, Oct. 22: his thanks to Tyler for the advance briefing). To check: the letters of Kennedy and Adenauer, Oct. 22–23, [[w.adenauer-briefe-1961-1963]], 175–76, 453 (cited by [[w.akten-zur-auswartigen-politik]], III, 1765 n.9). See [[cal.1962-10-22.missile-crisis-22]]. Names: Dowling, Adenauer.'
+    c: Dowling briefs Adenauer in advance on the President's measures against the Soviet missile sites in Cuba, with the text of the address and the CIA's intelligence memorandum of Oct. 21.{1}
+    n: '[[w.akten-zur-auswartigen-politik]], III, 1764 n.9 (with Knappstein to the Auswärtiges Amt, Drahtbericht Nr. 3151, Oct. 22: his thanks to Tyler for the advance briefing); [[w.akten-zur-auswartigen-politik]], no. 445, 1903 and n.3 (Kennedy thanks Adenauer for his statement to Dowling). To check: the letters of Kennedy and Adenauer, Oct. 22–23, [[w.adenauer-briefe-1961-1963]], 175–76, 453 (cited by [[w.akten-zur-auswartigen-politik]], III, 1765 n.9). See [[cal.1962-10-22.missile-crisis-22]]. Names: Dowling, Adenauer.'
+    src:
+      c: b9e07c9d
+      rows:
+        - 'w.akten-zur-auswartigen-politik III, 1764 n.9: ?'
+        - 'w.akten-zur-auswartigen-politik no. 445, 1903 and n.3: 1'
     tags: [name:dowling-walter-c, name:adenauer-konrad, polity:us, polity:de, polity:cu, polity:ussr, a:polity:cu]
   - id: cal.1962-10-22.middle-east
     when: Oct. 22
@@ -10653,8 +10712,13 @@ entries:
     when: Oct. 23
     date: '1962-10-23'
     thread: missile-crisis-diplomacy
-    c: 'Adenauer to Kennedy, by letter: "aus voller Überzeugung" (from full conviction) for the President''s "große, umfassende Aktion" (great, comprehensive action) against the Soviet missile sites in Cuba.'
-    n: '[[w.akten-zur-auswartigen-politik]], III, 1903 n.3. To check: [[w.adenauer-briefe-1961-1963]], 176 (cited by [[w.akten-zur-auswartigen-politik]], III, 1903 n.3). Names: Adenauer, Kennedy.'
+    c: 'Adenauer to Kennedy, by letter: "aus voller Überzeugung" (from full conviction) for the President''s "große, umfassende Aktion" (great, comprehensive action) against the Soviet missile sites in Cuba.{1}'
+    n: '[[w.akten-zur-auswartigen-politik]], III, 1903 n.3; [[w.akten-zur-auswartigen-politik]], no. 445, 1903 n.3 (the editors quote the letter). To check: [[w.adenauer-briefe-1961-1963]], 176 (cited by [[w.akten-zur-auswartigen-politik]], III, 1903 n.3). Names: Adenauer, Kennedy.'
+    src:
+      c: ad4a1745
+      rows:
+        - 'w.akten-zur-auswartigen-politik III, 1903 n.3: 1'
+        - 'w.akten-zur-auswartigen-politik no. 445, 1903 n.3: 1'
     tags: [name:adenauer-konrad, name:kennedy-john-f, polity:de, polity:us, polity:cu, a:polity:cu]
   - id: cal.1962-10-23.missile-crisis-diplomacy-4
     when: Oct. 23
@@ -10743,7 +10807,7 @@ entries:
     thread: missile-crisis-quarantine
     also: [missile-crisis-diplomacy]
     c: 'The Council of the OAS, as Organ of Consultation, recommends that the member states take all measures, "including the use of armed force," to keep Cuba from receiving the weapons: the quarantine endorsed, none opposed, 19–0 by Ball''s count.{1} Rusk''s draft invoked the Rio treaty of 1947 to allow force for a partial blockade; after the vote some delegates, Brazil''s and Mexico''s, reserve on how it is applied.{2}'
-    n: 'Recited in [Proclamation No. 3504](https://www.presidency.ucsb.edu/documents/proclamation-3504-interdiction-the-delivery-offensive-weapons-cuba) (Oct. 23, 1962) (the recommendation). [[w.ball-past-has-another-pattern]], 299 (19–0); [[w.fursenko-one-hell-of-a]], 255; [[w.rusk-as-i-saw-it-1990]], 236 (the OAS vote); [[w.fursenko-khrushchevs-cold-war]], 482 (the OAS); [[w.sorensen-kennedy]], 706, 708 (the OAS unanimous); [FRUS 1961–63, XII, doc. 166](https://history.state.gov/historicaldocuments/frus1961-63v12/d166) (Mexico''s support, as Ball recalls it). [[w.ddf-1962]], II, no. 109, 310 n.3. See [[cal.1962-10-16.missile-crisis]]. Names: Ball.'
+    n: 'Recited in [Proclamation No. 3504](https://www.presidency.ucsb.edu/documents/proclamation-3504-interdiction-the-delivery-offensive-weapons-cuba) (Oct. 23, 1962) (the recommendation). [[w.ball-past-has-another-pattern]], 299 (19–0); [[w.fursenko-one-hell-of-a]], 255; [[w.rusk-as-i-saw-it-1990]], 236 (the OAS vote); [[w.fursenko-khrushchevs-cold-war]], 482 (the OAS); [[w.sorensen-kennedy]], 706, 708 (the OAS unanimous); [FRUS 1961–63, XII, doc. 166](https://history.state.gov/historicaldocuments/frus1961-63v12/d166) (Mexico''s support, as Ball recalls it). [[w.ddf-1962]], II, no. 109, 310 n.3. [[w.akten-zur-auswartigen-politik]], no. 435, 1851 n.7 (the editors'' note on the resolution). See [[cal.1962-10-16.missile-crisis]]. Names: Ball.'
     src:
       c: 745c4413
       rows:
@@ -10755,6 +10819,7 @@ entries:
         - 'w.sorensen-kennedy 706, 708: ?'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v12/d166: 1'
         - 'w.ddf-1962 II, no. 109, 310 n.3: 2'
+        - 'w.akten-zur-auswartigen-politik no. 435, 1851 n.7: 1'
     tags: [name:ball-george-w, a:polity:cu]
   - id: cal.1962-10-23.china-leadership
     when: Oct. 23
@@ -11257,9 +11322,15 @@ entries:
     thread: west-germany
     follows:
       - cal.1962-10-22.west-germany-3
-    c: The Federal Court of Justice issues arrest warrants against Augstein, *Der Spiegel*'s publisher, and Ahlers, its deputy editor-in-chief.
-    n: '[[w.akten-zur-auswartigen-politik]], no. 410, 1768 n.11. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Check: the place. Names: Augstein, Ahlers.'
-    tags: [name:augstein-rudolf, name:ahlers-conrad, polity:de]
+    c: 'The Federal Court of Justice issues arrest warrants against Augstein, *Der Spiegel*''s publisher, and Ahlers, its deputy editor-in-chief.{1} For Ahlers, the Court''s investigating judge, Buddenberg, at Bad Godesberg, orders custody: strongly suspected of betraying state secrets in October 1962, in Hamburg and elsewhere, by the Bundeswehr cover story in the issue delivered on Oct. 8; flight and collusion feared.{2}'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 410, 1768 n.11. [[w.akten-zur-auswartigen-politik]], no. 434, 1845–46. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Check: the place. Names: Augstein, Ahlers, Buddenberg.'
+    src:
+      c: 72d67392
+      rows:
+        - 'w.akten-zur-auswartigen-politik no. 410, 1768 n.11: 1'
+        - 'w.akten-zur-auswartigen-politik no. 434, 1845–46: 2'
+    tags: [name:augstein-rudolf, name:ahlers-conrad, polity:de, name:wolfgang-buddenberg]
+    aliases: [cal.1962-10-23.west-germany-4]
   - id: cal.1962-10-23.cuba-3
     when: Oct. 23
     date: '1962-10-23'
@@ -11315,6 +11386,15 @@ entries:
     c: 'Zorin in the Security Council calls the American reports of offensive missile sites in Cuba "manifestly false and slanderous": Moscow has never sent and is not sending offensive weapons of any kind to Cuba.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 418, 1797 n.7 (Security Council records, 1022nd meeting, 29). The order: after [[cal.1962-10-23.cuba-3]], by the Security Council record''s pages (18, 29). Names: Zorin.'
     tags: [name:zorin-valerian, polity:ussr, polity:cu, polity:us]
+  - id: cal.1962-10-23.east-germany
+    when: Oct. 23
+    date: '1962-10-23'
+    place: berlin
+    thread: east-germany
+    also: [west-germany, berlin-and-vienna]
+    c: 'Behrendt, of East Germany''s trade ministry, answers the offer of 250 million DM more swing: drop the revocation clause of Dec. 29, 1960, raise the swing by 600 million in all, let West German firms into the Leipzig fair, and Leopold talk with Wandel, deputy foreign minister, in East Berlin, who would offer passage to East Berlin, family reunion, medicine parcels and pensions.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 439, 1872 n.17 (the editors quote or cite Ritter, note of Nov. 3, 1962 on Behrendt''s proposals). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Ritter, note of Nov. 3, 1962 on Behrendt''s proposals. Names: Behrendt, Leopold, Wandel.'
+    tags: [polity:ddr, name:behrendt-heinz, name:leopold-kurt, name:paul-wandel]
   - id: cal.1962-10-24.missile-crisis
     when: Oct. 24
     date: '1962-10-24'
@@ -11846,8 +11926,16 @@ entries:
     place: brussels
     thread: european-community
     also: [west-germany]
-    c: 'The EEC Commission puts forward a memorandum, an action programme for the second stage of the Common Market: its idea of the Community''s future shape and its fusion into a comprehensive economic union, in eleven chapters on the several economic and action fields. The national economies are to fuse, the Commission to have far-reaching powers and the member governments'' powers to shrink.'
-    n: '[[w.kabinettsprotokolle-1962]], special session ([Nov. 29, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/c021277e-1755-4958-82bb-1b77ae6cd04c)), TOP 1, n.3. See [[cal.1962-11-29.europe-and-the-alliance-federal-republic]]. Check: the place, and to whom it went.'
+    c: 'The EEC Commission puts forward a memorandum, an action programme for the second stage of the Common Market: its idea of the Community''s future shape and its fusion into a comprehensive economic union, in eleven chapters on the several economic and action fields.{2} The national economies are to fuse, the Commission to have far-reaching powers and the member governments'' powers to shrink.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.kabinettsprotokolle-1962]], special session ([Nov. 29, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/c021277e-1755-4958-82bb-1b77ae6cd04c)), TOP 1, n.3. [[w.akten-zur-auswartigen-politik]], no. 450, 1935 n.23 (the editors'' note on the memorandum). See [[cal.1962-11-29.europe-and-the-alliance-federal-republic]]. Check: the place, and to whom it went.'
+    src:
+      c: 4f2e291a
+      rows:
+        - 'https://kabinettsprotokolle.bundesarchiv.de/protokoll/c021277e-1755-4958-82bb-1b77ae6cd04c: 2, 3'
+        - 'w.akten-zur-auswartigen-politik no. 450, 1935 n.23: 2'
     tags: [polity:eec]
   - id: cal.1962-10-24.missile-crisis-diplomacy-5
     when: Oct. 24
@@ -12908,6 +12996,32 @@ entries:
     c: Bach passes on from the Australian and Canadian trade missions that 3.066 million tons of grain from Australia, France and Canada went to China in 1962, with new purchases from Australia and France of 680,000 and 780,000 tons of wheat agreed.
     n: '[[w.akten-zur-auswartigen-politik]], no. 431, 1830 n.14 (Schriftbericht Nr. 824, annex). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Bach.'
     tags: [name:franz-josef-bach, polity:de, polity:prc, polity:au, polity:ca, polity:fr]
+  - id: cal.1962-10-25.china-india-war
+    when: Oct. 25
+    date: '1962-10-25'
+    place: washington
+    thread: china-india-war
+    also: [india]
+    c: 'State, as Knappstein reports: China''s attack is local despite its strength, its forces and arms tactical, not for deep operations, meant to bring India to reason by destroying the outposts and show Asian neighbors China''s will.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 438, 1869 n.9 (the editors quote or cite Knappstein, telegram 3202 from Washington, Oct. 25, 1962). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Knappstein, telegram 3202 from Washington, Oct. 25, 1962. Names: Knappstein.'
+    tags: [polity:us, name:knappstein-heinrich-k]
+  - id: cal.1962-10-25.european-community
+    when: Oct. 25–27
+    date: '1962-10-25'
+    place: brussels
+    thread: european-community
+    also: [britain, farm]
+    c: 'Brussels, the ministers of Oct. 25–27 on British entry: the Six insist Britain end fixed farm prices on entry, accept Dec. 31, 1969, as the end of transition, and soften adjustment by consumer subsidies.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 436, 1858 n.9 (the editors quote or cite Harkort, telegram 1258 from Brussels, Oct. 30, 1962). As Harkort reported on Oct. 30. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Harkort, telegram 1258 from Brussels, Oct. 30, 1962.'
+    tags: [polity:de]
+  - id: cal.1962-10-25.berlin-and-vienna-3
+    when: Oct. 25–26
+    date: '1962-10-25'
+    place: west-berlin
+    thread: berlin-and-vienna
+    c: Steel, Britain's Ambassador, is in West Berlin Oct. 25–26.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 439, 1871 n.16 (the editors'' note). Names: Steel.'
+    tags: [polity:de, name:steel-christopher-e]
   - id: cal.1962-10-26.missile-crisis
     when: Oct. 26
     date: '1962-10-26'
@@ -13239,13 +13353,17 @@ entries:
     when: Oct. 26
     date: '1962-10-26'
     thread: west-germany
-    c: '*Der Spiegel*''s offices searched under the Federal Court''s orders; several of its staff provisionally arrested.{1} Ahlers, taken into custody by the Spanish police, is arrested at Frankfurt on his return.{2}'
-    n: '[[w.akten-zur-auswartigen-politik]], III, 1768 n.11 (the Federal Prosecutor''s application of Oct. 22; the warrants of Oct. 23 against Augstein and Ahlers; Augstein gives himself up Oct. 27; Ahlers held in Spain); [[w.akten-zur-auswartigen-politik]], no. 410, 1768 n.11. See [[cal.1962-10-10.europe-and-the-alliance]]. Names: Ahlers.'
+    c: '*Der Spiegel*''s offices searched under the Federal Court''s orders;{3} several of its staff provisionally arrested.{4} Ahlers, taken into custody by the Spanish police, is arrested at Frankfurt on his return.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: '[[w.akten-zur-auswartigen-politik]], III, 1768 n.11 (the Federal Prosecutor''s application of Oct. 22; the warrants of Oct. 23 against Augstein and Ahlers; Augstein gives himself up Oct. 27; Ahlers held in Spain); [[w.akten-zur-auswartigen-politik]], no. 410, 1768 n.11. [[w.akten-zur-auswartigen-politik]], no. 434, 1845–46 (the warrant against Ahlers, in Breuer''s telegram). See [[cal.1962-10-10.europe-and-the-alliance]]. Names: Ahlers.'
     src:
       c: a39cc287
       rows:
         - 'w.akten-zur-auswartigen-politik III, 1768 n.11: ?'
         - 'w.akten-zur-auswartigen-politik no. 410, 1768 n.11: 2'
+        - 'w.akten-zur-auswartigen-politik no. 434, 1845–46: 4'
     tags: [polity:de, name:ahlers-conrad]
   - id: cal.1962-10-26.europe-and-the-alliance-2
     when: Oct. 26
@@ -13690,6 +13808,15 @@ entries:
     c: 'Rusk tells the three of Khrushchev''s claim to Knox: missiles and warheads in Cuba, in Russian hands on his orders alone, and Guantánamo wiped out first. Knappstein expects Bonn may be asked about a strike within 48 hours.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 417, 1792–93 (the warning to the Germans: Khrushchev''s words also moves in the war of nerves). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-10-24.missile-crisis-6]]. Names: Rusk, Khrushchev, Knox, Knappstein.'
     tags: [name:rusk-dean, name:khrushchev-nikita-s, name:william-e-knox, name:knappstein-heinrich-k, polity:us, polity:de, polity:ussr, polity:cu]
+  - id: cal.1962-10-26.east-germany
+    when: Oct. 26
+    date: '1962-10-26'
+    place: berlin
+    thread: east-germany
+    also: [berlin-and-vienna, missile-crisis-diplomacy]
+    c: 'Ulbricht to the State Council: East Germany will not oblige Bonn by drawing attention to West Berlin amid the U.S. action against Cuba; the "U.S. aggression" also urges removing West Berlin''s remnants of the Second World War.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 435, 1855 n.17 (the editors quote *DzD* IV/8, 1369). Names: Ulbricht.'
+    tags: [polity:ddr, name:ulbricht-walter]
   - id: cal.1962-10-27.missile-crisis-2
     when: Oct. 27
     date: '1962-10-27'
@@ -14510,6 +14637,117 @@ entries:
     c: Menon, India's ambassador, hands over a letter from Nehru explaining to Adenauer the background of the fighting with China.
     n: '[[w.akten-zur-auswartigen-politik]], no. 422, 1811 n.15. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Check: the place. Names: Menon, Nehru, Adenauer.'
     tags: [name:parakat-achutha-menon, name:nehru-jawaharlal, name:adenauer-konrad, polity:de, polity:in, polity:prc]
+  - id: cal.1962-10-27.west-germany-7
+    when: Oct. 27
+    date: '1962-10-27'
+    time: 1962-10-26T23:45Z
+    place:
+      - bonn
+      - madrid
+    thread: west-germany
+    also: [spain]
+    c: 'At 0:45 a.m. Strauss, Defense Minister, telephones Reif, chancellor of the Madrid embassy: Oster, the military attaché, to ring him within 30 minutes; does Reif know whether Ahlers is in Spain? On yes, Strauss calls it "enormously important" for information connected with the Cuba crisis, orders silence to all but Oster, and says he acts for the Chancellor and the Foreign Minister.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 440, 1876 and n.8 (the editors quote or cite Breuer to Schröder, telegram 203, Madrid, Nov. 7, 1962 (statements of Reif and Feit)). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Breuer to Schröder, telegram 203, Madrid, Nov. 7, 1962 (statements of Reif and Feit). Names: Strauss, Reif, Oster, Ahlers. Check: where Strauss telephoned from. Check: the place.'
+    tags: [polity:de, name:strauss-franz-josef, name:reif, name:militarattache-oster, name:ahlers-conrad, ok:fields-place]
+    time_zone: Europe/Berlin
+  - id: cal.1962-10-27.west-germany-8
+    when: Oct. 27
+    date: '1962-10-27'
+    time: 1962-10-27T00:15Z
+    place:
+      - bonn
+      - madrid
+    thread: west-germany
+    also: [spain]
+    follows:
+      - cal.1962-10-27.west-germany-7
+    c: 'About 1:15 a.m. Strauss telephones Oster: warrant against Ahlers for betraying military secrets and bribery; several unknown officers also under inquiry; a heavy blow to the security of the Federal Republic and NATO; the Federal Prosecutor must learn from Ahlers where the Defense Ministry leaks, Augstein being in Cuba. He orders Oster to give Ahlers''s address in Spain and back the police request for arrest, citing the Chancellor''s and the Foreign Minister''s consent.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 434, 1843; no. 440, 1877 and n.14 (the editors quote or cite Breuer to Schröder, telegram 210, Madrid, Nov. 8, 1962 (Oster''s statement)). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Breuer to Schröder, telegram 210, Madrid, Nov. 8, 1962 (Oster''s statement). The order: after [[cal.1962-10-27.west-germany-7]], no. 440, 1877 n.8 and n.14 (the call to Reif at 0:45, to Oster at 1:15). Names: Strauss, Oster, Ahlers, Augstein. Check: the place.'
+    tags: [polity:de, name:strauss-franz-josef, name:militarattache-oster, name:ahlers-conrad, name:augstein-rudolf]
+    time_zone: Europe/Madrid
+  - id: cal.1962-10-27.west-germany-3
+    when: Oct. 27
+    date: '1962-10-27'
+    time: 1962-10-27T01:00Z
+    time_approx: true
+    place: madrid
+    thread: west-germany
+    also: [spain]
+    follows:
+      - cal.1962-10-27.west-germany-8
+    c: 'About 2 a.m. Oster wakes Feit of the embassy and, with the consular secretary Kunz, goes to Pozo, head of the Spanish Interpol section, who is persuaded and orders the police at Málaga to secure Ahlers. Feit: Oster said Strauss calls Ahlers a chief culprit and can send a plane to fetch him. About 3 a.m. Oster telephones Breuer, chargé, with the story and asks to tell more in the morning.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 434, 1843; no. 440, 1876 n.11 (the editors quote or cite Breuer to Schröder, telegram 203, Madrid, Nov. 7, 1962 (statements of Reif and Feit)). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Breuer to Schröder, telegram 203, Madrid, Nov. 7, 1962 (statements of Reif and Feit). The order: after [[cal.1962-10-27.west-germany-8]], no. 440, 1876 n.11 (Oster tells Feit of Strauss''s call). Names: Oster, Feit, Kunz, Pozo, Ahlers, Breuer. Check: Feit''s account puts his waking at about 2 a.m.'
+    tags: [polity:de, name:militarattache-oster, name:christian-feit, name:kunz, name:pozo-gonzales, name:ahlers-conrad, name:richard-breuer]
+    time_zone: Europe/Madrid
+  - id: cal.1962-10-27.west-germany-4
+    when: Oct. 27
+    date: '1962-10-27'
+    place: madrid
+    thread: west-germany
+    also: [spain]
+    follows:
+      - cal.1962-10-27.west-germany-3
+    c: In the morning Breuer reproaches Feit for acting without his consent; Feit cites the Defense Minister's order, given for the Chancellor and the Foreign Minister. Oster reports that Muñoz Grandes, Spain's Vice President, promised support but wants an official step from the embassy; Ahlers was arrested about 5 a.m. Breuer will act only on the Foreign Office's instruction, and tells Hopf, State Secretary of Defense, so.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 434, 1844 (Breuer''s telegram 202 to Schröder, Nov. 7, with his record of Oct. 29). Made public: [[w.akten-zur-auswartigen-politik]] (2010). The order: after [[cal.1962-10-27.west-germany-3]], no. 434, 1844 (the morning after the night call). Names: Breuer, Feit, Oster, Muñoz Grandes, Hopf, Ahlers, Strauss, Adenauer, Schröder.'
+    tags: [polity:de, name:richard-breuer, name:christian-feit, name:militarattache-oster, name:munoz-grandes, name:hopf-volkmar, name:ahlers-conrad, name:strauss-franz-josef, name:adenauer-konrad, name:schroder-gerhard]
+    time_band: morning
+    time_range:
+      - 1962-10-27T05:00Z
+      - 1962-10-27T11:00Z
+    time_zone: Europe/Madrid
+  - id: cal.1962-10-27.west-germany-5
+    when: Oct. 27
+    date: '1962-10-27'
+    place: bonn
+    thread: west-germany
+    also: [spain]
+    follows:
+      - cal.1962-10-27.west-germany-4
+    c: 'Carstens, State Secretary of the Foreign Office, whom Hopf had asked for help, telephones Breuer: a case against *Der Spiegel* for betraying secrets and bribery; press the Spanish Foreign Ministry to hold Ahlers, extradition to be asked. Breuer: Ahlers already arrested; Spain unlikely to extradite for political offences, may expel him, then put on a direct flight. Carstens: pursue that, report to the State Secretary only.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 434, 1844–45; no. 440, 1877 n.12 (the editors quote or cite Carstens, record of Nov. 7, 1962 on his calls of Oct. 27). Carstens''s note of Nov. 7 has Hopf telephoning him in the morning. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Carstens, record of Nov. 7, 1962 on his calls of Oct. 27. The order: after [[cal.1962-10-27.west-germany-4]], no. 434, 1844 (Carstens rings after Breuer has spoken with Hopf). Names: Carstens, Hopf, Breuer, Ahlers.'
+    tags: [polity:de, name:carstens-karl, name:hopf-volkmar, name:richard-breuer, name:ahlers-conrad]
+    time_band: morning
+    time_range:
+      - 1962-10-27T05:00Z
+      - 1962-10-27T11:00Z
+    time_zone: Europe/Berlin
+  - id: cal.1962-10-27.spain
+    when: Oct. 27
+    date: '1962-10-27'
+    time: 1962-10-27T11:30Z
+    place: madrid
+    thread: spain
+    also: [west-germany]
+    follows:
+      - cal.1962-10-27.west-germany-5
+    c: 'At 12:30 Cortina, State Secretary of Spain''s Foreign Ministry, receives Breuer: the first official German step, and he needs papers. Breuer hands him the warrants in Spanish. After consulting, Cortina offers three courses: an extradition request, without promise; expulsion over the French frontier, a direct flight being legally impossible; or the embassy persuading Ahlers to return voluntarily, which he thinks best.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 434, 1846 and n.17 (the editors quote or cite Breuer, telegram 195 (secret), Madrid, Oct. 27, 1962). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Breuer, telegram 195 (secret), Madrid, Oct. 27, 1962. The order: after [[cal.1962-10-27.west-germany-5]], no. 434, 1846. Names: Cortina, Breuer, Ahlers.'
+    tags: [polity:es, name:pedro-cortina-mauri, name:richard-breuer, name:ahlers-conrad]
+    time_zone: Europe/Madrid
+  - id: cal.1962-10-27.spain-2
+    when: Oct. 27
+    date: '1962-10-27'
+    time: 1962-10-27T19:30Z
+    place: madrid
+    thread: spain
+    also: [west-germany]
+    follows:
+      - cal.1962-10-27.spain
+    c: 'At 8:30 p.m. Castiella, Spain''s Foreign Minister, telephones Breuer at home: the German police have asked the Spanish to get Ahlers to return voluntarily, the best solution; could the embassy urge him? Breuer first lacks instructions. Just before 10 p.m. he tells Castiella that Bonn agrees, Ahlers is willing, and the honorary consul Küstner will have him sign a statement in German and Spanish that night.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 434, 1846–47 (Breuer''s telegram 202 to Schröder, Nov. 7, with his record of Oct. 29). Made public: [[w.akten-zur-auswartigen-politik]] (2010). The order: after [[cal.1962-10-27.spain]], no. 434, 1846 (Castiella refers to the talk with Cortina). Names: Castiella, Breuer, Küstner, Ahlers.'
+    tags: [polity:es, name:castiella-y-maiz-fernando-maria, name:richard-breuer, name:emil-kustner, name:ahlers-conrad]
+    time_zone: Europe/Madrid
+  - id: cal.1962-10-27.west-germany-6
+    when: Oct. 27
+    date: '1962-10-27'
+    place: bonn
+    thread: west-germany
+    also: [spain]
+    follows:
+      - cal.1962-10-27.spain-2
+    c: Between Castiella's call and his answer Breuer tells Carstens the three courses and Castiella's request, and that Mrs. Ahlers wants the couple home soon. Carstens asks him to get it, watching that Ahlers does not turn elsewhere on the way, and to send further questions to Haeften or Meyer-Lindenberg. Breuer orders Feit to have the consul get Ahlers's signed statement.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 434, 1847 (Breuer''s telegram 202 to Schröder, Nov. 7, with his record of Oct. 29). Made public: [[w.akten-zur-auswartigen-politik]] (2010). The order: after [[cal.1962-10-27.spain-2]], no. 434, 1847 (Breuer passes on Castiella''s request). Names: Breuer, Carstens, Haeften, Meyer-Lindenberg, Feit, Ahlers.'
+    tags: [polity:de, name:richard-breuer, name:carstens-karl, name:gerrit-von-haeften, name:hermann-meyer-lindenberg, name:christian-feit, name:ahlers-conrad]
   - id: cal.1962-10-28.missile-crisis
     when: Oct. 28
     date: '1962-10-28'
@@ -15209,6 +15447,20 @@ entries:
     c: Governor Pandit, Nehru's sister, arrives in the Federal Republic for a thirteen-day visit.
     n: '[[w.akten-zur-auswartigen-politik]], no. 422, 1807 n.2 (from *Die Welt*, Oct. 29). Names: Pandit, Nehru.'
     tags: [name:pandit-vijaya-l, name:nehru-jawaharlal, polity:de, polity:in]
+  - id: cal.1962-10-28.west-germany-2
+    when: Oct. 28
+    date: '1962-10-28'
+    place: frankfurt
+    thread: west-germany
+    also: [spain]
+    c: Ahlers and his wife are taken from Málaga to Madrid in the morning and fly to Frankfurt that afternoon; Ahlers is arrested at the airport.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 434, 1847 n.20 (the editors cite *Frankfurter Allgemeine Zeitung*, Oct. 30, 1962, 3). Names: Ahlers.'
+    tags: [polity:de, name:ahlers-conrad]
+    time_range:
+      - 1962-10-28T05:00Z
+      - 1962-10-28T11:00Z
+    time_band: morning
+    time_zone: Europe/Madrid
   - id: cal.1962-10-29.japan-and-korea
     when: Oct. 29
     date: '1962-10-29'
@@ -15972,13 +16224,18 @@ entries:
     time: 1962-10-30T10:00Z
     thread: india
     also: [china]
-    c: '11 a.m. Adenauer receives Mrs. Pandit. She thanks him for Bonn''s full support; the Chinese aggression an attack on India''s way of life: if Indian democracy fails, communism Asia''s only alternative. Adenauer: Khrushchev may not mind China turning on India.{1} They go on to China''s aims, the course of the war and arms for India.{2}'
-    n: '*Gespräch des Bundeskanzlers Adenauer mit der indischen Gouverneurin Pandit*. [[w.akten-zur-auswartigen-politik]], III, 1807–08 (Dok. 422); [[w.akten-zur-auswartigen-politik]], no. 422, 1808–11. Names: Adenauer, Pandit, Khrushchev.'
+    c: '11 a.m.{3} Adenauer receives Mrs. Pandit.{4} She thanks him for Bonn''s full support; the Chinese aggression an attack on India''s way of life: if Indian democracy fails, communism Asia''s only alternative. Adenauer: Khrushchev may not mind China turning on India.{5} They go on to China''s aims, the course of the war and arms for India.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+      '5': '1'
+    n: '*Gespräch des Bundeskanzlers Adenauer mit der indischen Gouverneurin Pandit*. [[w.akten-zur-auswartigen-politik]], III, 1807–08 (Dok. 422); [[w.akten-zur-auswartigen-politik]], no. 422, 1808–11. [[w.akten-zur-auswartigen-politik]], no. 450, 1932 and n.9 (Adenauer to Rusk on her visit). Names: Adenauer, Pandit, Khrushchev.'
     src:
       c: e644954b
       rows:
         - 'w.akten-zur-auswartigen-politik III, 1807–08: ?'
         - 'w.akten-zur-auswartigen-politik no. 422, 1808–11: 2'
+        - 'w.akten-zur-auswartigen-politik no. 450, 1932 and n.9: 4'
     tags: [name:adenauer-konrad, name:pandit-vijaya-l, name:khrushchev-nikita-s, polity:de, polity:in, polity:prc, polity:ussr, a:place:bonn, a:polity:in, a:polity:prc]
   - id: cal.1962-10-30.berlin-and-vienna
     when: Oct. 30
@@ -16190,6 +16447,25 @@ entries:
     c: 'In the same talk, Brezhnev: West Berliners may choose their system; a treaty could set up a committee for reunification, its form the Germans'' affair. Groepper: free elections, as Moscow proposed in 1952 and accepted at Geneva in 1955. Brezhnev, after a long pause, with restrained emotion: a peace treaty would draw a line under the past, the war''s suffering forgotten, trade widened; the GDR is a reality. He wishes a united, democratic, peaceful Germany; parting: "Speak with the Germans! Speak with Mr. Semyonov!" Semyonov: "I am no German."'
     n: '[[w.akten-zur-auswartigen-politik]], no. 426, 1818–20. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Brezhnev, Groepper, Semyonov.'
     tags: [name:brezhnev-leonid, name:groepper-horst, name:semenov-vladimir-s, polity:de, polity:ussr, polity:ddr]
+  - id: cal.1962-10-30.west-germany-2
+    when: Oct. 30
+    date: '1962-10-30'
+    place:
+      - karlsruhe
+      - bonn
+    thread: west-germany
+    c: The Federal Prosecutor's office and the Defense Ministry deny reports that three staff officers of the Defense Ministry have been arrested for suspected treason in the inquiry against *Der Spiegel*.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 434, 1843 n.3 (the editors cite *Die Welt*, Oct. 31, 1962, 1). Check: the place.'
+    tags: [polity:de]
+  - id: cal.1962-10-30.latin-america
+    when: Oct. 30
+    date: '1962-10-30'
+    place: bonn
+    thread: latin-america
+    also: [missile-crisis-settlement]
+    c: Bindewald of the Foreign Office notes that beyond the OAS resolution the Central American states have pledged the U.S. military support, Argentina two destroyers for the blockade, and Venezuela, a chief target of Cuban infiltration, has ordered full mobilization.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 435, 1851 n.7 (the editors quote or cite Bindewald, note of Oct. 30, 1962 on Latin American support). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Bindewald, note of Oct. 30, 1962 on Latin American support. Names: Bindewald. Check: the place.'
+    tags: [polity:de, name:rudiger-bindewald]
   - id: cal.1962-10-31.cuba
     when: Oct. 31
     date: '1962-10-31'
@@ -17234,3 +17510,47 @@ entries:
     c: Adenauer answers Kennedy's letter of Oct. 28.
     n: '[[w.akten-zur-auswartigen-politik]], no. 419, 1803 n.18. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: [[w.adenauer-briefe-1961-1963]], 177–78 (cited by [[w.akten-zur-auswartigen-politik]]). Names: Adenauer, Kennedy. Check: the letter not read.'
     tags: [name:adenauer-konrad, name:kennedy-john-f, polity:de, polity:us]
+  - id: cal.1962-10-31.europe-and-the-alliance-6
+    when: Oct. 31
+    date: '1962-10-31'
+    place: paris
+    thread: europe-and-the-alliance
+    also: [missile-crisis-settlement]
+    c: 'NATO Council, Paris: Finletter gives Rusk''s view in a confidential exchange on Cuba: many hard problems may remain in removing the Soviet weapons; the quarantine stays until an inspection system works. In the discussion the yielding mood of two days before gives way to a soberer view.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 435, 1849 n.2 (the editors quote or cite Walther, telegram 1060 (secret) from the NATO delegation, Oct. 31, 1962). As Ambassador von Walther reported. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Walther, telegram 1060 (secret) from the NATO delegation, Oct. 31, 1962. Names: Finletter, Rusk.'
+    tags: [polity:us, name:finletter-thomas-k, name:rusk-dean]
+  - id: cal.1962-10-31.britain
+    when: Oct. 31–Nov. 3
+    date: '1962-10-31'
+    place: london
+    thread: britain
+    also: [berlin-and-vienna, west-germany]
+    c: 'Brandt is in London Oct. 31–Nov. 3 for the Berlin exhibition and the Philharmonic: he sees Macmillan, who stresses the human side of the Wall; asked by Shuckburgh whether better life in the zone might open talks, Brandt says only with the Chancellor that then other things could be discussed. Shuckburgh raises the U.N. in Berlin too.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 439, 1870 and nn.7, 10 (the editors quote or cite Etzdorf, telegram 1002 from London, Nov. 7, 1962). As Etzdorf reported on Nov. 7. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Etzdorf, telegram 1002 from London, Nov. 7, 1962. Names: Brandt, Macmillan, Shuckburgh.'
+    tags: [polity:uk, name:brandt-willy, name:macmillan-harold, name:shuckburgh-evelyn]
+  - id: cal.1962-10-31.berlin-and-vienna-3
+    when: Oct. 31–Nov. 3
+    date: '1962-10-31'
+    place: london
+    thread: berlin-and-vienna
+    also: [britain, united-nations]
+    part_of: cal.1962-10-31.britain
+    c: Shuckburgh raises with Brandt bringing the U.N. into Berlin, as Lord Home does; Brandt finds it interesting but agrees with Home that the Three Powers' position must not be touched, the U.N. perhaps useful on family reunion, grave visits and kin contacts.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 439, 1870–71 n.11 (the editors quote or cite Etzdorf, telegram 991 from London, Nov. 5, 1962). Etzdorf, Nov. 5. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Etzdorf, telegram 991 from London, Nov. 5, 1962. Names: Shuckburgh, Home, Brandt. Check: the day.'
+    tags: [polity:uk, name:shuckburgh-evelyn, name:home-alec-douglas, name:brandt-willy]
+  - id: cal.1962-10-31.berlin-and-vienna-2
+    when: Oct. 31
+    date: '1962-10-31'
+    place: bonn
+    thread: berlin-and-vienna
+    c: Brandt talks with Ambassador Dowling in Bonn.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 439, 1871 n.14 (the editors cite Brandt, *Berliner Ausgabe*, vol. 3, 607 n.6). Brandt, *Berliner Ausgabe*, vol. 3, 607 n.6. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Brandt, Dowling.'
+    tags: [polity:de, name:brandt-willy, name:dowling-walter-c]
+  - id: cal.1962-10.europe-and-the-alliance
+    when: Oct.
+    date: 1962-10
+    place: washington
+    thread: europe-and-the-alliance
+    c: Stikker is operated on in Washington for the cancer found in September.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 446, 1911 n.7 (the editors cite Stikker, *Bausteine*, 448–450). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Stikker.'
+    tags: [polity:de, name:stikker-dirk-u]

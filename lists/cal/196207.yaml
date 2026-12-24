@@ -716,12 +716,17 @@ entries:
     place: moscow
     thread: missile-crisis-anadyr
     also: [cuba, soviet-union]
-    c: Moscow. Raúl Castro, Cuba's defense minister, with Khrushchev, the first of two talks, to settle the Soviet commitment in detail. General Dement'yev, head of the Soviet military mission, raises again the U-2s.
-    n: '[[w.fursenko-khrushchevs-cold-war]], 444 (no Russian notes found; the Cuban record sealed). Made public: [[w.fursenko-khrushchevs-cold-war]], 444 (2006). See [[cal.1962-07.missile-crisis]]. Names: Raúl Castro, Khrushchev.'
+    c: Moscow.{2} Raúl Castro, Cuba's defense minister, with Khrushchev, the first of two talks, to settle the Soviet commitment in detail.{3} General Dement'yev, head of the Soviet military mission, raises again the U-2s.{4}
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '[[w.fursenko-khrushchevs-cold-war]], 444 (no Russian notes found; the Cuban record sealed); [[w.akten-zur-auswartigen-politik]], no. 435, 1853 n.10 (the editors'' note: Raúl Castro in Moscow July 2–17). Made public: [[w.fursenko-khrushchevs-cold-war]], 444 (2006). See [[cal.1962-07.missile-crisis]]. Names: Raúl Castro, Khrushchev.'
     src:
       c: 39084bab
       rows:
-        - 'w.fursenko-khrushchevs-cold-war 444: all'
+        - 'w.fursenko-khrushchevs-cold-war 444: 2, 3, 4'
+        - 'w.akten-zur-auswartigen-politik no. 435, 1853 n.10: 3'
     tags: [name:castro-raul, name:khrushchev-nikita-s, vis:only:ussr+cu, a:place:moscow, a:polity:cu]
     time_range:
       - 1962-07-03T06:00Z
@@ -3184,14 +3189,16 @@ entries:
     place: reims
     thread: west-germany
     also: [france]
-    c: 'Reims: Adenauer and de Gaulle attend a joint French-German troop parade at Mourmelon, a high mass in the cathedral read by the auxiliary bishop, held in Dachau in the war, and a city banquet.{1} The parade, of more than 500 armoured vehicles, ends Adenauer''s visit; de Gaulle and he go on to Reims, and Adenauer is back in Bonn that evening.{2}'
-    n: '[[w.akten-zur-auswartigen-politik]], no. 277, 1238 n.31. [[w.ddf-1962]], II, no. 4, 9 n.1 and 44 n.1. To check: the Jansen summary of Aug. 23, 1962, B 24 (Referat 204), Bd. 359 (cited by [[w.akten-zur-auswartigen-politik]], no. 277, 1238 n.31); French Bonn telegrams 3279–3290, July 11, 1962, on Adenauer''s assessment of the visit, not reproduced (cited by [[w.ddf-1962]], II, no. 4, 9 n.1). Names: Adenauer, de Gaulle.'
+    c: 'Reims: Adenauer and de Gaulle attend a joint French-German troop parade at Mourmelon, a high mass in the cathedral read by the auxiliary bishop, held in Dachau in the war, and a city banquet.{1} The parade, of more than 500 armoured vehicles, ends Adenauer''s visit; de Gaulle and he go on to Reims, and Adenauer is back in Bonn that evening.{2} Adenauer later calls the parade a historic hour.{3}'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 277, 1238 n.31. [[w.ddf-1962]], II, no. 4, 9 n.1 and 44 n.1. [[w.akten-zur-auswartigen-politik]], no. 445, 1903 and n.4. To check: the Jansen summary of Aug. 23, 1962, B 24 (Referat 204), Bd. 359 (cited by [[w.akten-zur-auswartigen-politik]], no. 277, 1238 n.31); French Bonn telegrams 3279–3290, July 11, 1962, on Adenauer''s assessment of the visit, not reproduced (cited by [[w.ddf-1962]], II, no. 4, 9 n.1). Names: Adenauer, de Gaulle.'
     src:
-      c: 2bfe9283
+      c: 07859b2e
       rows:
         - 'w.akten-zur-auswartigen-politik no. 277, 1238 n.31: 1'
         - 'w.ddf-1962 II, no. 4, 9 n.1 and 44 n.1: 2'
-    tags: [name:adenauer-konrad, name:de-gaulle-charles, ok:fields-time]
+        - 'w.akten-zur-auswartigen-politik no. 445, 1903 and n.4: 3'
+    tags: [name:adenauer-konrad, name:de-gaulle-charles, ok:fields-time, polity:de]
+    aliases: [cal.1962-07-08.west-germany-2]
   - id: cal.1962-07-09.testing
     when: July 9
     date: '1962-07-09'
@@ -13019,6 +13026,14 @@ entries:
     c: Ritter notes by hand that on Lahr's instruction the Economics Ministry (Woratz) has been told, and that Leopold is to open the talk.
     n: '[[w.akten-zur-auswartigen-politik]], no. 308, 1368 n.1. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Ritter, Lahr, Woratz, Leopold.'
     tags: [name:joachim-friedrich-ritter, name:lahr-rolf, name:gerhard-woratz, name:leopold-kurt]
+  - id: cal.1962-07-30.european-community-3
+    when: July 30
+    date: '1962-07-30'
+    thread: european-community
+    also: [farm]
+    c: The EEC's regulation for a common egg market takes effect.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 436, 1858 n.7 (the editors on Hvass''s memorandum).'
+    tags: [polity:de]
   - id: cal.1962-07-31.transition-and-staff
     when: July 31
     date: '1962-07-31'
@@ -14248,3 +14263,12 @@ entries:
     c: 'Lahr: in the Aug. 1–4 talks the German delegation will try for a better presentation for Britain of the Six''s stand, and the door should stay open. France on the last day said it must reopen farm-policy finance, likely to load Bonn and the Netherlands with its costs and blame them for a failure; that would have to be firmly resisted. A compromise on farm imports can be found; it is a matter of political will.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 311, 1380–1381. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-31.european-community-2]]. Names: Lahr.'
     tags: [name:lahr-rolf]
+  - id: cal.1962-07-31.denmark
+    when: July 31
+    date: '1962-07-31'
+    place: bonn
+    thread: denmark
+    also: [european-community, farm]
+    c: 'Hvass, Denmark''s Ambassador, hands Bonn a memorandum: the egg-market rule in force the day before may shut Danish eggs, at least for a time, out of the German market.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 436, 1858 n.7 (the editors quote or cite Danish memorandum handed by Ambassador Hvass, July 31, 1962). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Danish memorandum handed by Ambassador Hvass, July 31, 1962. Names: Hvass. Check: the place.'
+    tags: [polity:dk, name:frants-hvass]
