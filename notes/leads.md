@@ -5893,3 +5893,13 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - `cal.1965-02-01.jordan`: whether Talbot saw Hussein as planned; what Vance's "A-3 planes" are (XVIII, 130).
 - `cal.1965-02-02.latin-america-dominican-republic-3`: whether Mann's meeting of Feb. 10 on Bosch was held (XXXII, 18).
 - `cal.1965-02-01.congo`: the parties to the station's meeting are not declassified (XXIII, 394).
+
+## FRUS 1964-68, reading list 1965-02-2 (frus-1965-02-2-sonnet, merged Dec. 24, 2026; notes/book-checks/frus-1965-02-2-sonnet.md)
+
+### Foreign
+- `cal.1965-01-26.vietnam-7`: U.S. Intelligence Board memorandum D-24.7/1 of Jan. 26 (XXVIII, 165 n.2; not found).
+- `cal.1964-12-18.middle-east-dimona`: the Acting Secretary's request of Dec. 18, 1964, on IAEA safeguards (XVIII, 136 n.3; not found).
+- XVIII, 139 n.3: Talbot's talking points (not found).
+- `cal.1965-01-20.european-community`: the New York Times international edition of Jan. 20, 1965 (XIII, 73), not read.
+- `cal.1965-02-01.middle-east-yemen`: telegram 304 from Taiz, Feb. 1 (XXI, 359 n.2), not read.
+
