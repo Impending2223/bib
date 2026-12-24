@@ -4821,3 +4821,7 @@ Undated in the book, for another source:
 ### To check
 - The Sept. 10 invitation (cal.1962-09-10.france-4) and de Gaulle's answer through Alphand (cal.1962-09.europe-and-the-alliance-france): link once the answer's date is found, DDF 1962 II, later documents.
 - Whether Harriman saw Alphand on Sept. 10 (no. 70, 188): cal.1962-09-10.laos.
+## Documents diplomatiques français 1962, tome II, docs. 75-92, part (ddf-1962-2-r04, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/ddf-1962-2-r04-sonnet.md)
+### Records not yet read
+- Tokyo telegrams 1465-1472 of Oct. 1, not printed: the date of Japan's liberalization of imports to 88 percent and what the figure measures (cal.1962-10-01.japan).
+- *L'Année politique* 1962, pp. 301, 326-328, 522, 526, 537-539, 543-544, 546-547, to which the volume's notes send.
