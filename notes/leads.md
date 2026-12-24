@@ -5933,3 +5933,12 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - Beam's full report of the 106th Warsaw meeting, airgram A-116 of Aug. 18 (cal.1961-08-15.china): Department of State, Central Files, 611.93/8-1861.
 - The body of Bonsal's paper on Morocco (cal.1961-08-14.morocco) is not printed: Central Files, 611.71/8-1461.
 - NIE 14.3/53-61, Aug. 15 (cal.1961-08-16.vietnam): conclusions in *United States-Vietnam Relations*, Book 11, 245-46; not read.
+
+## FRUS documents of Aug. 16-22, 1961 (`notes/frus-reading/1961-08-6.tsv`; frus-1961-08-6-sonnet, merged Dec. 2026; notes/book-checks/frus-1961-08-6-sonnet.md)
+
+- Dean's memorandum of Aug. 4 (FRUS 1961-63, VII, doc. 56 n.2) and Seaborg's of Aug. 23 (n.8), in the Supplement: cal.1961-08-17.testing-14, cal.1961-08-18.testing.
+- *Declassified Documents*, 1979, 44 A (Robert Kennedy's memorandum of Aug. 17), 1981, 407 A (the Eisenhower briefing), 1986, 1867 (the tripartite statement): cal.1961-08-17.berlin-and-vienna-39, cal.1961-08-20.berlin-and-vienna-2.
+- Taylor's oral history, Kennedy Library (XIV, doc. 118 n.2): cal.1961-08-17.berlin-and-vienna-2.
+- XXIV, doc. 159 n.6 and Rostow's earlier memorandum on Thai border control (XXIV, doc. 163 n.1).
+- *Documents on Disarmament, 1961*, 292-302 (Dean at Geneva, Aug. 28): cal.1961-08-28.testing-2.
+- XX, doc. 97: telegram 253 is printed as to "Laos"; Lagos is read, to be checked against the file (cal.1961-08-17.congo-7).
