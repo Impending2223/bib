@@ -4446,3 +4446,26 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 
 - cal.1966-11-22.vietnam-air-war: whether the Nov. 11 deferral of the Rolling Thunder 52 strikes was lifted after Nov. 25 (FRUS 1964-68, IV, doc. 299 n.4).
 - cal.1966-11-07.india-and-china-food-2: whether the member of the Foodgrains Corporation team went to India (FRUS 1964-68, XXV, doc. 385).
+
+## FRUS documents of Nov. 10-16, 1966 (frus-1966-11-3, Dec. 24, 2026)
+
+### Sources not reached
+
+- The records cited by FRUS and not read are behind "To check:" and are rows of the witness registry (entries of Nov. 10-16, 1966).
+
+### Days, places and names to find
+
+- cal.1965.soviet-union-4: the month and place of Kosygin's remark to Harriman on the 17th parallel (FRUS 1964-68, XIV, doc. 185, para. 7).
+- cal.1966-11-10.soviet-union, cal.1966-11-11.soviet-union: the days of Kohler's talks with Podgorny and Polyansky (Moscow 2189 and 2202, PER Kohler).
+- cal.1966-11-16.africa-rhodesia-3: the day of Kaunda's speech at the U.N.
+- cal.1966-11-11.vietnam-diplomacy: whether circular telegrams 8350 and 83500 are one (FRUS 1964-68, IV, doc. 302 n.2, doc. 309 n.3).
+
+## FRUS documents of Nov. 17-22, 1966 (frus-1966-11-4, Dec. 24, 2026)
+
+### Sources not reached
+
+- The records cited by FRUS and not read are rows of the witness registry and the "To check:" notes: the chief, Greene to Unger, Nov. 12 (cal.1966-11-12.vietnam-diplomacy); Jidda 1871 (cal.1966-11-16.middle-east-yemen); Deptel 85204 (cal.1966-11-15.middle-east-south-arabia); Taipei 1484, the fuller report of Shen's notice (FRUS XXX, doc. 210 n.2); London 4272 (cal.1966-11-21.europe-and-the-alliance-3).
+
+### Days, places and names to find
+
+- cal.1966-11-22.japan-and-korea-korean-troops-3: the day of Jorden's memorandum to Rostow (FRUS XXIX pt. 1, doc. 101 n.1).
