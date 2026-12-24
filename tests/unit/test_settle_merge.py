@@ -1,0 +1,48 @@
+"""tools/settle_merge.py: a register of witnesses joined keeps every row whole."""
+import os
+import subprocess
+import sys
+
+import yaml
+
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "..", "tools"))
+import settle_merge as S
+
+TAIL = "  made: contemporaneous\n  form: original\n  open: not held\n  read: false\n"
+
+
+def row(i, what, tail=TAIL):
+    return f"- id: x.{i}\n  what: {what}\n  kind: other\n{tail}"
+
+
+def joined(tmp_path, base, ours, theirs):
+    for n, s in (("b", base), ("o", ours), ("t", theirs)):
+        (tmp_path / n).write_text(s, encoding="utf-8")
+    m = subprocess.run(["git", "merge-file", "-p", "o", "b", "t"], cwd=tmp_path, capture_output=True, text=True).stdout
+    return m, S.rows_whole(S.both("sources/witnesses/1961.yaml", m), base, ours, theirs)
+
+
+def test_rows_alike_in_their_last_lines_stay_whole(tmp_path):
+    head = "# the register\n"
+    base = head + row("a", "A") + row("z", "Z")
+    ours = head + row("a", "A") + row("m", "M") + row("n", "N") + row("z", "Z")
+    theirs = head + row("a", "A") + row("k", "K") + row("z", "Z")
+    m, got = joined(tmp_path, base, ours, theirs)
+    assert "<<<<<<<" in m
+    d = {r["id"]: r for r in yaml.safe_load(got)}
+    assert set(d) == {"x.a", "x.k", "x.m", "x.n", "x.z"}
+    assert all(len(r) == 7 and r["read"] is False for r in d.values())
+    assert got.startswith(head)
+
+
+def test_a_row_both_changed_takes_each_sides_change():
+    base = row("a", "A") + row("b", "B")
+    ours = row("a", "A, corrected") + row("b", "B")
+    theirs = row("a", "A").replace("read: false", "read: true") + "  agent: Rusk\n"
+    d = {r["id"]: r for r in yaml.safe_load(S.rows_whole(ours, base, ours, theirs + row("b", "B")))}
+    assert (d["x.a"]["what"], d["x.a"]["read"], d["x.a"]["agent"]) == ("A, corrected", True, "Rusk")
+
+
+def test_a_row_one_side_took_away_stays_away():
+    base = row("a", "A") + row("b", "B")
+    assert "x.b" not in S.rows_whole(row("a", "A"), base, row("a", "A"), base)
