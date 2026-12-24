@@ -5901,3 +5901,19 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - XXXIV, 252: the New York Times article on resumed aid to Israel (about June 25-26) and Wilson's explanation in Parliament not read.
 - XXIX pt. 2, 86, n.2: the transcript of the Aug. 22-23 Bonins discussion (POL 23 JAPAN-US) not read.
 - XXXIV, 253: whether Maziq put the oil-destinations policy to King Idris on June 27.
+
+## FRUS of July 1-6, 1967 (frus-1967-07-1, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1967-07-1-sonnet.md)
+
+- XXVIII, 282 (JCSM-215-67): the Joint Chiefs' study behind the Prairie Fire guerrilla proposal not read.
+- Department of State *Bulletin*, July 24, 1967, p. 112: Goldberg's statement on Jerusalem, released July 4, not read.
+- XIX, 339: who "Guest" is, to whom a copy of the June 18 note was given.
+- XIX, 338, n.4: which Israeli Minister of Justice and officials Barbour saw, and the day; telegram 3 from Tel Aviv not read.
+- XXIII, 503: the names not declassified; the source's two reports on Tshombe's kidnapping not found.
+- XXXI, 61, n.2: Bowdler's memorandum of the July 5 meeting on Cuban subversion not read.
+
+## FRUS of July 7-10, 1967 (frus-1967-07-2, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1967-07-2-sonnet.md)
+
+- XXVI, 236, para. 11 and n.5: Deptel 216750 (Document 235, not on the list read) on Scheveningen, which this page does not date; check a run reads it.
+- XXXIV, 256, n.4: the Harris poll on the war of June 1967, not found by FRUS (cal.1967-07-10.middle-east-six-day-war-aftermath-4).
+- XXVIII, 297, n.2: no other record of the July 8 briefing on Laos and Cambodia has been found (cal.1967-07-10.laos).
+- XXIII, 517, n.4: American Foreign Policy: Current Documents, 1967, 250, for the text of Resolution 239 (cal.1967-07-10.united-nations).

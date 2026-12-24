@@ -206,3 +206,5 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1967-06-07 | (London press, papers not named) | reports | Nasser's position threatened | FRUS 1964-68, XIX, doc. 194, n.2 (not read) | frus-1967-06-4
 1967-06-03 | *The New York Times* | article | Trinh's interview of May 29 with the Japanese | FRUS 1964-68, V, doc. 227, n.8 | frus-1967-06-15
 1967-06 | *The New York Times* | article, about June 25-26 | the United States resuming aid to Israel (McCone's account, June 29) | FRUS 1964-68, XXXIV, doc. 252, para. 16 | frus-1967-06-15
+1967-06 | *Borba* (Belgrade) | article, after June 19 (day not given; Belgrade telegram of June 23) | Milenkovic: Cairo sees only talks and "crucial concessions" can win back the ground | FRUS 1964-68, XIX, doc. 339 | frus-1967-07-1
+1967-07-04 | (U.S. papers not named) | news reports | Lebanon admitting U.S. tourists whose passports are not valid there | FRUS 1964-68, XIX, doc. 341 | frus-1967-07-1
