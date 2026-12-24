@@ -4720,3 +4720,25 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - XXXIII, doc. 175: Bator's notes on the White House staff are in XXXIII, doc. 118, part III.
 - XXXIII, doc. 174: a minor administrative matter is not printed.
 - The run's other documents: the unprinted records behind "To check:" in the entries (Saigon 22404 and 25837, Prague, Warsaw, Baghdad, Rawalpindi, Jidda and Cairo telegrams, Talbot's letter of Mar. 31, not found, among them), each in the witness registry; none read.
+
+## FRUS documents of Apr. 17-20, 1967 (frus-1967-04-4, Dec. 24, 2026)
+
+- XXXIII, doc. 266: revisions of NSC 5412 were seriously considered at least twice before; the occasions are not given (`cal.1967-04-17.intelligence-5`). Its Tabs B and C are not printed.
+- XXVIII, doc. 280, the Soviet memorandum on Laos that Dobrynin handed Kohler: not on this list, not read (`cal.1967-04-17.laos`).
+- XXVI, doc. 348 nn.1-2: the cover of the Huk study and the CIA weekly review of Feb. 24, 1967, not read (`cal.1967-04-19.philippines`).
+- XXV, doc. 439 nn.2, 4: Pakistan's aide-mémoire of Apr. 15 and Locke's letter of May 1, not read (`cal.1967-04-15.pakistan`).
+- XVIII, doc. 409 nn.3, 5: Beirut telegrams 9452 and 10510, not read (`cal.1967-04-17.lebanon`).
+- XXV, doc. 440 n.2: the Soviet draft declaration of assurances to non-nuclear states, April 1967, not read (`cal.1967-04-19.testing-npt`).
+- The run's other documents: the unprinted records behind "To check:" in the entries, each in the witness registry; none read.
+
+## FRUS documents of Apr. 13-15, 1967 (frus-1967-04-3, Dec. 24, 2026)
+
+- *American Foreign Policy: Current Documents, 1967*, 911-14, 924-25: Canada's peace proposal of Apr. 11 and the truce statements, not read (`cal.1967-04-11.vietnam-diplomacy`, `cal.1967-04-28.vietnam-diplomacy`). The 1966 volume, 583-87: Goldberg's and Nabrit's statements on South West Africa, not read (`cal.1966-10-12.south-africa`, `cal.1966-10-27.south-africa`).
+- V, doc. 133 n.8, Harriman's memorandum of Apr. 13 to Rusk and Johnson (Harriman Papers), and XXV, doc. 438 n.3, Rostow's memorandum of the talk with Jha (Johnson Library), not read (`cal.1967-04-13.vietnam-diplomacy-3`, `cal.1967-04-15.testing-npt`).
+- XXXIII, docs. 127 and 175 (the Heineman task force's report; Bator's testimony), not on this list (`cal.1967-10.transition-and-staff`, `cal.1967-04-15.transition-and-staff-nsc`).
+
+## FRUS documents of Apr. 21, 1967 (frus-1967-04-5, Dec. 24, 2026)
+
+- The coup entry (`cal.1967-04-21.europe-and-the-alliance`) is filed under europe-and-the-alliance though the greece thread exists: for whoever refiles older entries.
+- XVI, doc. 275 n.2: telegram 4794 from Athens, Apr. 22 (the King's account of the coup), not read (`cal.1967-04-21.greece`).
+- The run's other documents: the unprinted records behind "To check:" in the entries, each in the witness registry; none read.

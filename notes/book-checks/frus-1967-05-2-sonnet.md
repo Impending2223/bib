@@ -35,8 +35,7 @@ The list was made by going through each printed document and its footnotes besid
 - Embassy Athens telegrams 5000 (Apr. 27), 5047 (May 1) and 5066 (May 3), POL GREECE files.
 - Embassy Saigon telegrams 24733, 25083, 25233 and airgram A-638.
 - Johnson's May 23 lunch: President's Daily Diary.
-- The Apr. 20 entries on Britain waiting in the April patches of the inbox tell Rusk's Apr. 21 message; no See link is made to them until they are merged.
 
 ## People rows added (sources/people.yaml)
 
-arthur-gardner, avgheris, brommell, casimiro-castro, charles-van-dorn, ernst, haverkamp, john-macdonald, liapis, margaret-papandreou, otto-pfleiderer, polstein, ray-male, saleh-nasser, ted-long, alec-touamayan, white. The AID man Hartman is tagged with the existing key hartman; he may be another man than the one that row was made for.
+arthur-gardner, avgheris, brommell, casimiro-castro, charles-van-dorn, ernst, haverkamp, john-macdonald, liapis, margaret-papandreou, otto-pfleiderer, polstein, ray-male, saleh-nasser, ted-long, alec-touamayan, white. The AID men Liapis and Hartman are tagged with the rows of frus-1967-04-7, stephen-liapis and harold-hartman (the merger; the key hartman is a trade official of 1966), and the row liapis is to go.
