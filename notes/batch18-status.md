@@ -17,7 +17,7 @@ b18-witcover-res-4 | same | 361-466 | 4 | merged Dec. 23 (144 added)
 b18-ambrose-2 | `w.ambrose-nixon`, vol. 2 | 11-132 (1963-67) | 20 | merged Dec. 24 (202 added)
 b18-ambrose-3 | same | 133-245 (1968 to the inauguration) | 20 | merged Dec. 24 (125 added); 61 lines over 110 words, to divide some time (C9)
 b18-gellman-c-1, -2, -3 | `w.gellman-campaign-of-the-century` | 1-118; 119-216; 217-323 | 22 | -1 and -2 merged Dec. 23 (236 and 350 added); -3 (217-269) merged Dec. 23 (225 added); -4 (270-324) merged Dec. 23 (175 added); the book is whole
-b18-gellman-a | `w.gellman-president-and-the-apprentice` | from 1960 in chs. 28-34 to the end | 37 | read (60 adds), to merge
+b18-gellman-a | `w.gellman-president-and-the-apprentice` | from 1960 in chs. 28-34 to the end | 37 | merged Dec. 24 (58 added)
 b18-farrell | `w.farrell-richard-nixon` | 260-350 (1960 to the inauguration) | 32 | read (145 adds, 192 cites), to merge
 b18-aitken | `w.aitken-nixon` | 1960 to the inauguration | the copy prints no page numbers in its text | read (55 adds, 130 cites), to merge; cited by chapter and note
 b18-black-1, -2 | `w.black-richard-m-nixon` | 376-508; 509-576 | 11 | -1: 389-488 read (40 adds, 294 cites), to merge; left: 489-508 and the notes from ch. 8 n. 12, then -2

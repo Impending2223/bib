@@ -4944,14 +4944,12 @@ Days and names to fix:
 - cal.1962-07-13.europe-and-the-alliance-3 and cal.1962-07-13.west-germany-2: whether telegram 2454 (AAPD 1962, no. 286, 1284 n.8) is also the answer to Lilienfeld on the Berlin plans (no. 281, 1259 n.27).
 
 ## DDF 1962, II, nos. 1-18, part (ddf-1962-2-r01, merged Dec. 24, 2026)
-
 - French telegrams and despatches the notes of DDF 1962, II, nos. 1, 3, 4, 8, 12, 14 and 18 name: registered as witnesses, none read.
 - *L'Année politique* 1962 and *Le Monde*, July 3-12, 1962: de Gaulle and Adenauer's visit.
 - cal.1961.comecon: DDF 1962, II, no. 3, 7 nn.2-3 puts the Romanian Central Committee session in December 1961 (Check entered); the Bucharest telegrams of Dec. 8 and 12, 1961.
 - cal.1962-06-06.comecon: the close, June 9 by DDF 1962, II, no. 3, 6 n.2 (Check entered); the communiqué in *Articles et documents*, no. 01257.
 
 ## DDF 1962, II, nos. 20-47, part (ddf-1962-2-r02, merged Dec. 24, 2026)
-
 - Nos. 44-46 (Aug. 9 credentials, Aug. 11 audience: Mauritania, frontiers; pp. 132-134) were not assigned to this run: unless another run has them, they are untold.
 ## Dva tsveta vremeni, vol. II, pp. 165-231, 386-439, 514-576 (dva-2a, 2b, 2c, Sonnet readers, merged Dec. 23, 2026)
 ### The Soviet Union
@@ -5016,7 +5014,6 @@ Days and names to fix:
 - cal.1968-01.civil-rights-organizations: Witcover prints "Stokely Primary" (231); the Washington and Lee session's date and words in the local or national press of Jan. 1968.
 
 ## Buchanan, The Greatest Comeback, pp. 289-380 (b18-buchanan-3, merged Dec. 24, 2026)
-
 - LeMay's remark that more were "scorched and boiled and baked to death" at Tokyo on Mar. 9-10, 1945, than at Hiroshima and Nagasaki (p. 350): the page does not say when he said it. Look in LeMay's own writings. Concerns cal.1968-10-03.elections-1968.
 - Agnew's attack on the networks and press (p. 367) is entered as 1969 with a Check for the day.
 - Johnson's "great beast" remark to George Ball (p. 332) is entered as 1968; look for the record of the remark (Ball's memoir).
@@ -5025,7 +5022,6 @@ Days and names to fix:
 - The Dec. 4, 1967 press memorandum (p. 377): whose hand the marginal note is, and who "D.C." is (cal.1967-12-04.elections-1968-nixon).
 
 ## Gellman, Campaign of the Century, pp. 217-269 (b18-gellman-c-3, merged Dec. 24, 2026)
-
 - Chapters 18-20 (pp. 270-323: the recount, fraud charges, Key Biscayne and after): not read; go on from p. 270.
 - cal.1960-10-01.elections-1960-kennedy-4: Gellman (p. 218) dates the Minneapolis questions four days after Sept. 26; the Public Papers have Oct. 1.
 - cal.1960-11-09.elections-1960-9 and -10: other words from Kennedy after Nixon's statement (p. 254), and Nixon's waking at 6:00, not 6:30 (p. 255).
@@ -5033,7 +5029,6 @@ Days and names to fix:
 - cal.1960-11-08.elections-1960-count-18: the agent called Robert Sherwood (p. 251) against Jack Sherwood in *Six Crises*.
 
 ## Witcover, White Knight, pp. 3-115 (b18-white-knight-1, merged Dec. 24, 2026)
-
 - Baltimore *Sun* accounts of the Steinbock ouster and telephone call (1964, September 1965), of the brokers of record (1965) and of the Holofcener affair (Nov.–Dec. 1963).
 - Court record of State v. Grogg and the Maryland Court of Appeals decision (voir dire question); the federal habeas decision.
 - The Supreme Court reversal of the Gwynn Oak disorderly-conduct convictions.
@@ -5041,7 +5036,6 @@ Days and names to fix:
 - Gene Oishi's *Sun* interview with Agnew, April 1968.
 
 ## Witcover, White Knight, pp. 116-233 (b18-white-knight-2, merged Dec. 24, 2026)
-
 - The vote for Agnew for Vice President (cal.1968-08-08.elections-1968-miami-15): Witcover 1,120, CQ 1,119.
 - The date of the Order of Ahepa dinner, Mar. 1968 (cal.1968-03.elections-1968-republican-nomination-4), and whether Maryland's caucus was Aug. 3 or Aug. 5 (cal.1968-08-03.elections-1968-miami-8, cal.1968-08-05.elections-1968-miami-8): the press.
 - The inauguration day of Jan. 1967 (cal.1967-01.maryland-3) and the day H. Rap Brown was freed on bond (cal.1967-07.civil-disorders-2): the Baltimore *Sun*.
@@ -5697,7 +5691,6 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - Thornberry's swearing as Federal judge, El Paso, Dec. 21, 1963 (p. 2216), entered as planned (cal.1963-12-21.congress): a later issue or the El Paso press for whether it took place.
 
 ## Witcover, White Knight, pp. 234-285 (b18-white-knight-3, merged Dec. 24, 2026)
-
 - Agnew's pride and loyalty, as his friends give them (p. 236): no source dates it.
 - The first "dump Agnew" stories (p. 243) and the Spiro Agnew watch, sweat shirts, dolls and toys (p. 285): dated only to "later, as Vice-President" and "in time", no year. The reader of pp. 286 on, or the press.
 - Days not given: the Ware resignation and the Maryland Democrats' suit (p. 238, and the suit's court and outcome); Agnew's San Francisco war-plan claim and Cleaver remarks (pp. 254, 262); the Fort Worth speech (p. 250); Matsunaga's floor speech (p. 258); the Staunton statement and the third *Times* editorial (pp. 274-275). The Congressional Record, the *Times* and the Baltimore *Sun* would give them.
@@ -5712,7 +5705,6 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - cal.1960-05-15.states-and-cities: whether the Western Governors' Conference met at Olympia or Bainbridge Island.
 
 ## HoSang, *Racial Propositions* (b18-hosang, merged Dec. 24, 2026)
-
 - cal.1960.open-housing-5, cal.1968.desegregation-schools-3: the years, and the Richmond and Pasadena opposition; look in the school boards' records.
 - cal.1966.elections-1966-21: the year and occasion of Reagan's South Carolina remark; Boyarsky, *Rise of Ronald Reagan*, 205.
 - [[w.hosang-racial-propositions]], 24-37 and parts of 105-129: searched, not read.
@@ -5752,3 +5744,9 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - cal.1963.consumers: the publication date of Mitford, The American Way of Death.
 - Weinberg's "no one over thirty" (p. 299): no day or year; where: San Francisco Chronicle, late 1964.
 - Undated: Brown's "married to a beautiful shrew" (p. 341); the Santa Barbara News-Press editor's Pulitzer (p. 342); Unruh's "President" and Yorty's "rather give a speech than eat" (p. 347); Ida Brown's Social Security filing (p. 353).
+## Gellman, *The President and the Apprentice*, pp. 402-570 (b18-gellman-a, merged Dec. 24, 2026)
+
+### A unit whose year is not given
+- p. 492 (Roy Rubottom, oral history, JFD OH: Dulles and Herter compared) and p. 518 (Robert Cushman, oral history: the classified briefcases): the book gives no interview date. Find the dates of the interviews; p. 411's A. Philip Randolph oral history (LBJ Library) the same.
+- p. 432: Squire Behrens's oral history (CCOH) on Knowland in 1958: no interview date.
+- p. 533: Earl Mazo, returning to the Warsaw ghetto "several years later" than 1959, sees the monument built; the year of the return is for Mazo's own account (note 83).
