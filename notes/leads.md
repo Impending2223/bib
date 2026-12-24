@@ -5748,3 +5748,9 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - Public Papers, Kennedy, 1961, not read: the Conference Board speech, the news conference of Feb. 15 and the "Other Statements" (CQ, 291-296).
 - Whether the "Dr. Fry" of CQ, 295, is Franklin Clark Fry: CQ does not say (cal.1961-02-01.foreign-aid-2).
 - The sources of the Louisiana house suggestion (CQ, 280) and of Roy Wilkins's Jan. 1 statement (CQ, 283): CQ does not name them.
+
+## CQ Weekly Report, Feb. 24, 1961 (cq-1961-02-24, two Sonnet readers, merged Dec. 24, 2026)
+- S. Rept. 48 (Senate Commerce, Feb. 16, 1961; cal.1961-02-16.economy-gold-6) and H. Rept. 1799 (Ways and Means, June 13, 1960; cal.1960-06-13.medicare), quoted by CQ: not read.
+- The Social Security trustees' 21st annual report, Jan. 18, 1961 (cal.1961-01-18.social-security): not read.
+- The Federal Register, not read: the textile committee, the order for the labor-management committee and the Executive orders of Feb. 10 and 17 (cal.1961-02-16.trade, cal.1961-02-16.jobs-and-wages, cal.1961-02-10.transition-and-staff, cal.1961-02-17.jobs-and-wages-airlines).
+- CQ's printing in the bill lists: HR 4220 out of number order (328), HR 4462 dated 2/16/60 (331), HR 4277 dated Feb. 12, a Sunday (336), HR 4435 and HR 4430 with days their numbers do not fit (337, 343), HR 4473 listed twice (340).
