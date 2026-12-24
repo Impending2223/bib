@@ -4968,3 +4968,15 @@ Undated in the book, for another source:
 - Wu Yu Chong's Peking speech of November 1961 on Stalin (521 n.1; perhaps Wu Yuzhang 吴玉章): the name and the day.
 - The day of the *Izvestia* issue printing the Apr. 16 Xinhua communiqué and the article on peaceful coexistence (529).
 - Records the notes name, not held: the witness rows of this run.
+
+## Akten zur Auswärtigen Politik 1962, the r28 set, documents 206-225 as assigned (aapd-1962-r28, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/aapd-1962-r28-sonnet.md)
+
+### Sources not reached
+
+- The archive files and newspapers the notes cite are in the witness registry, none read. FRUS 1961-63, XV, 142-50, to be compared with the entries of May 12-15, 1962.
+
+### Dates and names to settle
+
+- `cal.1962-05-30.european-community-2` tells Adenauer "très fatigué" from AAPD no. 271; no. 222 has him "allmählich auch etwas müde". The reader of no. 271 to compare.
+- `cal.1962-05-26.european-community` (no. 222 n.5) has Cattani's wording handed to de Gaulle on May 26; n.4 has them meet on May 25 (`cal.1962-05-25.european-community`). DDF 1962, I, 551 f. should settle the day.
+- The 561 Walther pistols delivered to Portugal against end-use assurances (no. 219 n.17, pointing to no. 4 n.27, which has the date).
