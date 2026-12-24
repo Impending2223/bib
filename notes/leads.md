@@ -4922,3 +4922,8 @@ Undated in the book, for another source:
 - cal.1961-11-28.testing (patch frus-1961-11-7, not yet merged): AAPD 1962, no. 61, 295 n.32, has the talks running from Nov. 28 to Dec. 21 without progress; add the cite there once merged.
 - cal.1961-12-05.congo: AAPD 1962, no. 61, 294 n.29, dates the U.N. military action against Katanga from Dec. 14 (Check written).
 - Keith Kyle's polity: the volume's index calls him an American journalist; the text calls him a former correspondent of the *Economist* (sources/people.yaml, left without polity).
+
+## Akten zur Auswärtigen Politik 1962, the r24 set, documents 76–104 (aapd-1962-r24, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/aapd-1962-r24-sonnet.md)
+
+- p. 507, the last note of document 100: de Gaulle to Gavin, Feb. 20, 1962, on a NATO nuclear force (DDF 1962, I, 199), for the reader of document 100.
+- AAPD 1962, no. 98, 496 n.39: Grewe's telegram 3413, VS-Bd. 4036, has the American draft paper on non-proliferation in full.
