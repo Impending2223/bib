@@ -16,7 +16,7 @@
 
 The list was made by going through each document's text and footnotes for dated acts and comparing them with the calendar and the patch.
 
-- Already in the tree (C10), with no cite added from a footnote: the Apr. 17 meeting of the Six (`cal.1962-04-17.european-community`), U Thant's Oct. 24 messages, China's Oct. 24 proposals, the Khrushchev and Kennedy letters of Oct. 26-28, Castro's five conditions of Oct. 28, the Oct. 28 referendum and de Gaulle's press conference of Sept. 5, 1961, all already in the tree.
+- Worked out by the merger, 2026-12-24 (patch 2026-12-24-ddf-1962-2-r06-merge): the Apr. 17 meeting, U Thant's Oct. 24 messages and speech, China's Oct. 24 proposals, the Oct. 26-28 letters, Castro's Oct. 28 terms, the Oct. 28 referendum and de Gaulle's press conference of Sept. 5, 1961 have this volume's cite on their standing entries, with its additions.
 - Outside the span (C10): the 1959 Tibet rising (no. 130); the French memorandum of Sept. 17, 1958 (nos. 139, 147), registered as a witness.
 - Transmission and distribution notes of the telegrams, and the editors' cross-references to other numbers of the volume: covering matter (C10).
 - Nos. 119, 122, 123, 126, 128, 132, 135, 136, 143 and 149 share pages with this set and were not assigned: their text and footnotes are left for their own readers (outside the brief, C10).

@@ -4839,3 +4839,12 @@ Undated in the book, for another source:
 - cal.1962-10-14.africa-algeria-morocco: the editors give Saturday the 14th and Sunday the 15th; Oct. 14, 1962, was a Sunday (II, 305 n.2). The WOR-TV and ABC logs.
 - cal.1962-10-18.africa-algeria-morocco: the DDF dates de Gaulle's note Oct. 20, the Lettres, notes et carnets Oct. 18 (II, 307).
 - cal.1962-10-16.africa: the "(Check)" on Guantánamo in its line is answered by II, 305 n.3; an edit.
+
+## Documents diplomatiques français 1962, tome II, the r06 set, nos. 118-148 (ddf-1962-2-r06, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/ddf-1962-2-r06-sonnet.md)
+
+### Dates and names to settle
+
+- cal.1962-10-17.missile-crisis: Rusk's memoir dates the dinner for Gromyko Oct. 17; DDF, II, no. 141, 374 puts the working dinner on Oct. 18.
+- cal.1962-09.soviet-union-leadership: Brezhnev's Yugoslav visit is Sept. 24-Oct. 4 (Qian); DDF, II, no. 118, 328 n.3 gives Sept. 29-Oct. 4.
+- DDF, II, no. 147, 404-05 dates the choice between Khrushchev's two letters Oct. 28.
+- DDF, II, no. 142, 378-79 has "the Spanish government" where the Moroccan seems meant.
