@@ -1,0 +1,141 @@
+# doc 201
+S='schroder-gerhard'; C='couve-de-murville-maurice'
+EV=dict(time_range=['1962-12-16T18:00Z','1962-12-16T21:00Z'],time_band='evening',time_zone='Europe/Paris')
+FM=dict(time='1962-12-17T09:00Z',time_zone='Europe/Paris')
+add('f1','1962-12-16','west-germany',
+ "Paris, Sunday evening: Schroeder and Couve de Murville alone, on trade with Poland and Hungary, East Germany and the associated African states, British territories and the association, Yugoslavia and the Community, the financial regulation, the Euphrates dam, a German vice-president of the High Authority, the French memorandum and a January meeting of de Gaulle and Adenauer.",
+ '554–61', names=[S,C], also=['france','european-community'], place='paris', time=EV, extra="Its parts follow.")
+add('f1a','1962-12-16','west-germany',
+ "Schroeder asks French help with Poland: Bonn wants human, cultural and economic relations short of recognizing frontiers, a longer trade agreement, and a farm quota to loosen Warsaw from the bloc; it seeks a trade mission or consulate in Hungary. Couve grants that the common farm policy conflicts with dealing with communist states, will see what he can do at Brussels on quotas next week, and favors German relations with Poland and Hungary so they are not left alone with Russia.",
+ '554–55', names=[S,C], part_of='f1', place='paris', also=['poland','hungary','european-community'])
+add('f1b','1962-12-16','west-germany',
+ "Schroeder proposes an unwritten French-German understanding outside the convention: if an associated African state recognizes East Germany, both cut it off from the convention's aid. Couve has thought the same: a gentlemen's agreement that credits stop for Mali, Senegal or another that does so, their two votes blocking credits at Brussels.",
+ '555–56', names=[S,C], part_of='f1', place='paris', also=['france','africa','european-community','east-germany'])
+add('f1c','1962-12-16','european-community',
+ "Schroeder would have the Six agree now that British territories wishing association later join on reasonable terms. Couve: no difficulty; France has offered it on the terms of the other associates, most refused for political reasons, and Nigeria, Sierra Leone or Tanganyika can ask at any time, the African associates consulted only, not their consent, with Ghana and Rhodesia the two cases of difficulty; he would tell the African states next week.",
+ '556–57', names=[S,C], part_of='f1', place='paris', also=['france','west-germany','africa','britain'])
+add('f1d','1962-12-16','european-community',
+ "Schroeder is in no hurry to set a date for the Community's talks with Yugoslavia, with which Bonn has broken relations for its policy toward Pankow, and would take up Portugal and Spain first; Couve: if Bonn does not want it now, they will see later. On the financial regulation Schroeder fears an excessive German share and asks bilateral contacts and a joint proposal beside the Commission's; Couve agrees, holds that levy and sharing of charges can be combined and wants it settled before Britain enters.",
+ '558–59', names=[S,C,'lahr-rolf','wormser-olivier-b'], part_of='f1', place='paris', also=['france','west-germany','yugoslavia','portugal','spain'],
+ extra="Couve: a formula was drawn up with Lahr last January (Jan. 14, 1962) and Lahr and Wormser have talked; the German figures given at Brussels last week gave absurd results.")
+add('f1e','1962-12-16','west-germany',
+ "Schroeder asks whether France will join the Euphrates dam, discussed when the UAR held Syria, for which Bonn thought of capital aid and France perhaps only credit insurance; alone France might not be matched. Couve: heard of it only weeks ago from Elias, the Syrian public works minister, has not studied it, and doing it together is not impossible; they will study it.",
+ '559–61', names=[S,C,'robert-elias'], part_of='f1', place='paris', also=['france','syria'],
+ extra="Schroeder recalls de Gaulle and Adenauer raising Middle East cooperation in 1958 or 1959; Bonn has said nothing to Damascus.")
+add('f1f','1962-12-16','european-community',
+ "Hellwig wants to be a vice-president of the High Authority; Couve, told by Lahr and yesterday by Luns, says it has two Belgian and Dutch vice-presidents in fact, Linthorst Homan seeking Spierenburg's place, and suggests leaving one, Coppé, until the end of 1963, though Germany's claim is natural. Lahr had proposed three, one for France. Schroeder will consider it.",
+ '560–61', names=[C,S,'fritz-hellwig','lahr-rolf','luns-joseph-m-a-h','johannes-linthorst-homan','spierenburg-dirk-p','coppe'], part_of='f1', place='paris', also=['france','west-germany'],
+ extra="Schroeder: seniority and competence weigh against the weight of the states represented. Couve calls the present Italian president and Belgian and Dutch vice-presidents, none of them great coal or steel producers, \"a little ridiculous\".")
+add('f1g','1962-12-16','west-germany',
+ "Schroeder says they might look next day at what of the French memorandum can start in practice, and for the Chancellor asks whether de Gaulle wants to meet in January. Couve: de Gaulle does, with ministers of defense, economy and education beside; he proposes Jan. 21 and 22, since France is at Brussels with the British Jan. 14–18. Schroeder expects Adenauer to agree; Germany has no federal education minister, and von Hassel will take up Defense by mid-January.",
+ '561', names=[S,C,'adenauer-konrad',  'de-gaulle-charles','von-hassel-kai-uwe'], part_of='f1', place='paris', also=['france'])
+att=['couve-de-murville-maurice','jacquin-de-margerie-roland','seydoux-de-clausonne-francois-fornier','lucet-charles-e','jean-basdevant','beaumarchais-jacques-de','jean-de-la-chevardiere-de-la-grandville','claude-lebel','bernard-durand','jean-louis-toffin',
+     'schroder-gerhard','carstens-karl','carl-friedrich-ophuls','karl-hermann-knoke','josef-jansen','robert-lang','klaus-simon','hans-joachim-hille']
+add('f2','1962-12-17','west-germany',
+ "Quai d'Orsay, 10 a.m.: the French and German foreign ministers with officials take the memoranda of Sept. 18 and Nov. 8 as the basis for cooperation, on procedure and meetings, information and education, consultation and aid, Brussels, a joint tank, the January meeting and political union. Couve: it serves the whole West; Schroeder: close cooperation is a condition of solving world problems.",
+ '562, 570–71', names=att, also=['france','europe-and-the-alliance','european-community'], place='paris', time=FM,
+ extra="Present for France: Couve de Murville, de Margerie, Seydoux, Lucet, Basdevant, de Beaumarchais, de La Grandville, Lebel, Bernard Durand, Toffin; for Germany: Schroeder, Carstens, Ophüls, Knoke, Jansen, Lang, Simon, Hille. Its parts follow.")
+add('f2a','1962-12-17','west-germany',
+ "Schroeder accepts an interministerial commission, meeting every two or three weeks, but wants technical ministries' contacts to pass through the Foreign Office; Couve: France has the same problem, and both commissions should organize the contacts. Regular summit and foreign ministers' meetings pose no difficulty, defense ministers' quarterly; chiefs of staff every two months would be hard unless a responsible representative may stand in; youth ministers can meet, education being the Länder's.",
+ '563–64', names=[S,C], part_of='f2', place='paris', also=['france','defense'],
+ extra="Couve suggests the French stand-in be the general officer for foreign armies.")
+add('f2b','1962-12-17','west-germany',
+ "Couve proposes the Quai d'Orsay's three directors, Lucet, Wormser and Basdevant, meet their German counterparts monthly, without bypassing embassies; monthly Basdevant-Sattler talks on education; more information cooperation, done already in Latin America; Herzog with the family minister on youth. Schroeder agrees on officials and information; education ministers are a sore point between Bund and Länder, the culture ministers' president being outside the constitution and named for a year.",
+ '564–66', names=[C,'lucet-charles-e','wormser-olivier-b','jean-basdevant','sattler','maurice-herzog',S], part_of='f2', place='paris', also=['france'],
+ extra="Schroeder: giving scientific research to the atomic minister at the reshuffle of Dec. 11 raised difficulties with the Länder; Couve: the same pairing exists in France, and the commissions might study contacts, though Schroeder finds research largely the universities' matter.")
+add('f2c','1962-12-17','west-germany',
+ "Couve: consult on all problems, seeking a common position, between ministers and embassies. Schroeder suggests each defend the other's interests where it has no mission; Couve agrees between themselves but would not say so publicly, and stresses coordinating where both have relations. Schroeder: aid to developing countries, the Euphrates among it, is handled case by case; each might take a group of countries. Couve: fix a common field of action, with Wormser and Lahr and others to follow it.",
+ '566–68', names=[C,S,'wormser-olivier-b','lahr-rolf','hans-georg-sachs'], part_of='f2', place='paris', also=['france','syria','europe-and-the-alliance'],
+ extra="Germany: Lahr for economic and technical aid, Sachs in his stead.")
+add('f2d','1962-12-17','european-community',
+ "Schroeder: Brussels needs consultation, on the financial regulation, on farm policy in the longer run, and at once on British entry, with the Scandinavians, Switzerland and Austria. Couve: consult above all on the essentials; British entry comes first; their consultations at Brussels generally end in middle solutions the other partners accept.",
+ '568–69', names=[S,C], part_of='f2', place='paris', also=['france','west-germany','britain'])
+add('f2e','1962-12-17','west-germany',
+ "Schroeder proposes a common tank on the German prototype's engine and chassis with the British turret and gun, the chassis alterable for French turrets; France could make 500 of the Bundeswehr's 1,500, as Strauss offered; a decision is needed soon. Couve does not know the state of things, must consult the Minister of the Armies and will answer.",
+ '569', names=[S,C,'strauss-franz-josef'], part_of='f2', place='paris', also=['france','defense'])
+add('f2f','1962-12-17','west-germany',
+ "Couve: the January meeting (Jan. 21–22 proposed, not fixed) should settle the organization of cooperation and the program's main lines, with some concrete decisions, a joint record and a communiqué. To the press today: the talks went further, meetings are planned; Schroeder would not yet mention ministers attending, and Couve would issue no communiqué now. Lucet and Jansen are to work up the joint draft at Bonn days before the meeting.",
+ '569–71', names=[C,S,'de-gaulle-charles','adenauer-konrad','lucet-charles-e','josef-jansen'], part_of='f2', place='paris', also=['france'],
+ extra="French ministers foreseen: foreign affairs, defense, education, perhaps finance and economic affairs.")
+add('f2g','1962-12-17','european-community',
+ "Schroeder would keep presenting political union as a goal while settling for forecasts, British entry being already a hard step. Couve: the talks were suspended for Britain's application, with a tacit accord to resume only when that is settled; inform the Six of the bilateral program without letting it replace union, open to partners; he has no objection to resuming meetings of the six foreign ministers as in October at Brussels.",
+ '570', names=[S,C], part_of='f2', place='paris', also=['france','west-germany','britain'])
+# footnotes to 201 and elsewhere
+add('eec17','1962-12-17','european-community',
+ "The Six's Council of Ministers settles the last points of the new association convention with the overseas states.",
+ '556 n.1', place='brussels', also=['africa'], mp=False, extra="Initialled Dec. 20.")
+add('eec20','1962-12-20','european-community',
+ "The new association convention between the Six and the associated states is initialled.",
+ '556 n.1', place='brussels', also=['africa'], mp=False, check="Check: the hour and the signatories; this note gives the day only.")
+add('ag19','1962-12-19','european-community',
+ "The Six's ministers, unable to agree on farm imports from the eastern countries, put the question off to Jan. 31, 1963; the German-Polish and Belgian-Hungarian agreements under negotiation may be concluded.",
+ '555 n.1', also=['west-germany','poland','hungary'], mp=False)
+add('port','1962-12-20','european-community',
+ "The Six officially invite Portugal to set out, on Feb. 11 or 12, 1963, its view of the future relations between the Portuguese government and the Common Market.",
+ '558 n.3', also=['portugal'], mp=False)
+add('sep27','1962-09-27','west-germany',
+ "The West German foreign affairs committee approves pursuing the talks begun with some eastern bloc states toward trade relations; Schroeder says there is no question of extending them to diplomatic ones.",
+ '554 n.2', names=['schroder-gerhard'], mp=False, extra="The note's \"commission des Affaires étrangères de la République fédérale\". Check: the body.")
+add('oct5','1962-10-05','west-germany',
+ "Schroeder, in a program speech at Wiesbaden, announces that the government is studying trade missions in Eastern Europe, as relations between Bonn and the people's democracies' capitals improve.",
+ '554 n.2', names=['schroder-gerhard'], mp=False, extra="The note goes on to the German-Polish talks, a proposal of talks with Yugoslavia on compensating Yugoslav victims of Nazism, and talks to come with Hungary, perhaps Romania.")
+add('bel81','1962-08-14','west-germany',
+ "The French embassy in Belgrade reports on German-Yugoslav relations.",
+ '558 n.1', when='Aug. 14', place='belgrade', also=['yugoslavia','france'], extra="Dispatch 538/EU, not printed: the subject only.")
+add('bel815','1962-08-15','west-germany',
+ "The French embassy in Belgrade reports on the German question.",
+ '558 n.1', place='belgrade', also=['yugoslavia','france'], extra="Telegram 680, not printed: the subject only.")
+add('bel24','1962-10-24','west-germany',
+ "The French embassy in Belgrade reports on the German problem and Yugoslav opinion.",
+ '558 n.1', place='belgrade', also=['yugoslavia','france'], extra="Dispatch 687/EU, not printed: the subject only.")
+for k,d,extra in [('c10','1962-10-12',''),('c23','1962-10-23',''),('c2n','1962-11-02',''),('c19n','1962-11-19','')]:
+    add(k,d,'france',
+     "The French interministerial commission for developing Franco-German cooperation, chaired by François Seydoux, meets.",
+     '563 n.1', names=['seydoux-de-clausonne-francois-fornier'], also=['west-germany'], mp=False,
+     extra="A record was drawn up, dated "+{'c10':'Oct. 16','c23':'Oct. 26','c2n':'Nov. 7','c19n':'Nov. 23'}[k]+".")
+add('mem18','1962-09-18','france',
+ "France gives West Germany a memorandum on developing Franco-German cooperation in foreign affairs, defense, finance and the economy, and education and youth.",
+ '561 n.1, 562', also=['west-germany'], extra="Text not read.", mp=True)
+add('mem8','1962-11-08','west-germany',
+ "West Germany answers in a memorandum to the French memorandum of Sept. 18 on cooperation.",
+ '561 n.1', also=['france'], follows=['mem18'], extra="Both served as basis of the talks of Dec. 16–17. The French reply to Bonn reports is in Bonn telegrams 5725–5729 of Nov. 12, not printed.")
+add('b1','1962-10-01','france',
+ "The French embassy in Bonn reports on the French memorandum on Franco-German cooperation.",
+ '562 n.1', place='bonn', also=['west-germany'], extra="Telegram 4726–4731, not printed; the editors cite it for these documents. Check: the subject.")
+add('b2','1962-11-02','france',
+ "The French embassy in Bonn reports Italian reactions to the prospect of Franco-German collaboration.",
+ '562 n.1', place='bonn', also=['west-germany','italy'], extra="Telegram 5980–5982, not retained.")
+add('b12','1962-11-12','france',
+ "The French embassy in Bonn reports on the French and German memoranda on cooperation.",
+ '561 n.1', place='bonn', also=['west-germany'], extra="Telegram 5725–5729, not printed: the subject only.")
+add('t18','1962-12-18','france',
+ "Jean-Louis Toffin, deputy director for Central Europe at the Quai d'Orsay, writes a note on the Franco-German talks and documents.",
+ '562 n.1', names=['jean-louis-toffin'], also=['west-germany'], place='paris', extra="Not printed: the subject only, as the editors' list names it. Check: the place.")
+add('p19','1962-12-19','france',
+ "Paris circulates to its posts a telegram on the Franco-German talks of Dec. 16–17.",
+ '561 n.1, 562 n.1', also=['west-germany'], place='paris', extra="Circular 116, not printed.")
+add('b19','1962-12-19','france',
+ "The French embassy in Bonn reports German press comment on the results of the Franco-German talks in Paris.",
+ '571 n.1', place='bonn', also=['west-germany','press-and-broadcasting'], extra="Telegrams 6505–6508, not printed: the subject only.")
+add('b21','1962-12-21','france',
+ "The French embassy in Bonn reports further on German press comment on the Franco-German talks.",
+ '571 n.1', place='bonn', also=['west-germany','press-and-broadcasting'], extra="Telegrams 6557–6564, not printed: the subject only (also cited at 562 n.1).")
+add('mo62','1962-10','west-germany',
+ "The French Ministry of the Armies, the Minister's cabinet, writes a note on Franco-German cooperation in defense.",
+ '569 n.1', when='Oct.', place='paris', also=['france','defense'], extra="Not printed: the subject only. Check: the place.")
+add('o31','1962-10-31','west-germany',
+ "The Quai d'Orsay's service of pacts writes a note on Franco-German cooperation in defense.",
+ '569 n.1', place='paris', also=['france','defense'], extra="Not printed: the subject only. Check: the place.")
+add('brx21','1962-12-21','european-community',
+ "France's delegation at Brussels reports on the vacancy caused by Spierenburg's leaving the High Authority.",
+ '560 n.2', names=['spierenburg-dirk-p'], place='brussels', also=['france'], extra="Telegrams 1434–1435 (Delfra), not retained: the subject only.")
+add('elias','1962-11-18','france',
+ "Elias, the Syrian Minister of Public Works, is in Paris Nov. 18–22; he speaks to Couve of Damascus airport, the Euphrates dam and another matter, saying a UAR-German agreement existed, Bonn has grown hesitant and France might take part; France answers it does not know the project and will examine it.",
+ '560 and n.1', names=['robert-elias','couve-de-murville-maurice'], when='Nov. 18–22', place='paris', also=['syria','west-germany'], mp=True,
+ extra="Couve's account to Schroeder, Dec. 16, which does not give the day of the talk.")
+add('b25','1963-04-25','west-germany',
+ "A French note from Bonn treats German-Polish bilateral relations.",
+ '554 n.2', place='bonn', also=['poland','france'], extra="Not printed: the subject only.")
+add('b8f','1963-02-08','west-germany',
+ "The French embassy in Bonn reports on the Euphrates dam agreement and its terms.",
+ '559 n.2', place='bonn', also=['syria','france'], extra="Telegrams 1135–1138, not printed: the subject only.")

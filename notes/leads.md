@@ -4678,6 +4678,91 @@ Undated in the book, for another source:
 - Records the notes name (VS-Bde., referat files): registered as witnesses, not held (`cal.1962-04-07.european-community`, `cal.1962-04-13.berlin-and-vienna-5`).
 - FRUS 1961-63, XV, 95-119, and the Berlin microfiche supplement, docs. 326-328: cited by the volume, not read.
 - DDF 1962, I, 381-98: the French record of the Apr. 4 talks, cited by the volume, not read by this run.
+
+## AAPD 1962, nos. 181-207 (aapd-1962-r08, merged Dec. 23, 2026)
+
+- cal.1961-12-23.berlin-and-vienna and others tag the American commandant in Berlin `name:watson-albert-w`, the congressman's key; the commandant is now albert-watson.
+- *Auswärtiger Ausschuss des Deutschen Bundestages 1961-1965*, I, 159-195: the committee of Apr. 19.
+- Krone, *Tagebücher*, II, 59-63; Osterheld, *Kanzlerjahre*, 110-11; Lahr, *Zeuge*, 360-61: Cadenabbia, late April.
+- Carstens, *Erinnerungen und Erfahrungen*, 239-40, 289-91: who may have leaked.
+- Grewe, *Rückblenden*, 553-54: the request to be recalled.
+- FRUS 1961-63, XV, 113, 125-31, 132-36; XIII, 690-91; *DDF 1962*, I, 443-47 and 451-61.
+- *Development of American Strategic Thought*, 563-87: McNamara's Athens speech in full.
+- Spaak, *Memoiren*, 305-7: the chairmanship of the talks with Britain.
+- "Barth" of *Die Welt* (cal.1962-04-19.european-community): which Barth; not tagged.
+
+## DDF 1962, I, nos. 150-178 (ddf-1962-1-r07, merged Dec. 23, 2026)
+
+
+### Sources not reached
+
+- The unprinted telegrams, notes and despatches the volume's notes name (the witness rows): French Foreign Ministry archives.
+- The International Control Commission's report of June 2, 1962, and Diệm's message of Mar. 31, 1962: not read.
+- L'Année politique 1961 and 1962; Bozo, La France et l'OTAN, 80-81: not held.
+- Dixon's telegram of May 22 on de Gaulle: the British file (PREM or FO), for the text the Soutou note relays (cal.1962-05-22.european-community).
+- Kennedy's news conference and banquet speech of May 17: the Public Papers, for the English words (cal.1962-05-17.europe-and-the-alliance).
+
+### Facts to settle
+
+- The days of the London talks on the Congo (cal.1962-05-14.congo).
+- Von Horn's appointment, July 19, 1960 in the editors' note (cal.1960-07-16.congo-3).
+- Doc. 165 dates the New Caledonia elections April 1961 in its text and Apr. 15, 1962 in its note.
+
+## DDF 1962, I, nos. 179-188 (ddf-1962-1-r08, merged Dec. 23, 2026; nos. 180, 181 and 184 not on the run's list)
+
+- Pompidou's investiture debate (April 1962): DDF 1962, I, 641 n.1 sends to L'Année politique 1962, p. 50 (cal.1962-06-20.france-7).
+- Gizenga: the announcement of his death (DDF 1962, I, 612 n.1) is dated only June (cal.1962-06.congo).
+- The unprinted telegrams and notes the volume's notes name (the witness rows): French Foreign Ministry archives.
+
+## DDF 1962, I, nos. 189-201 (ddf-1962-1-r09, merged Dec. 23, 2026; nos. 191 and 195 not on the run's list)
+
+- France's case at the International Court on the Congo expenses (DDF 1962, I, 654): the day of its filing is not given (cal.1962-06-23.congo-2). Where: the Court's pleadings, *Certain Expenses*.
+- The Lao royal ordinance on the armed forces (686, "recent"), told in cal.1962-06-28.laos-2: its own day. Where: the Lao official record.
+- The Romanian-Dahomeyan economic agreement of 1961 (688): partner and day lost in decipherment (cal.1962-06-29.dahomey-2).
+- The unprinted telegrams, notes and despatches the volume's notes name, and the Documentation française nos. 01256, 01260 and 01265 (the witness rows): not held.
+
+## AAPD 1962, docs. 208-244, part (aapd-1962-r09, merged Dec. 23, 2026)
+
+### Records to fetch
+
+- cal.1962-05.berlin-and-vienna and the Bonn-Washington press: Adenauer's press conferences of May 7-8 in West Berlin, AAPD 1962, Dok. 206 n.16.
+- The April 23 and 27 Rusk-Dobrynin talks (AAPD 1962, Dok. 172, 187, 188; FRUS 1961-63, XV).
+- The Schröder-Gromyko talk of Mar. 13 (AAPD 1962, Dok. 124).
+- The Mar. 19 Soviet proposals (AAPD 1962, Dok. 140).
+
+### Points to verify
+
+- cal.1961-04-28.trade: Smirnov gives Sept. 1, 1961 for the Foreign Trade Act's passage; the note cites the Act of Apr. 28.
+- cal.1962-02-05.france-2: Blankenhorn gives Feb. 6 for de Gaulle's address, the volume's note Feb. 5.
+
+## AAPD 1962, nos. 271-282 (aapd-1962-r11, merged Dec. 23, 2026)
+
+- *Documents diplomatiques français* 1962, II, 24–45: the French records of the Paris talks of July 3–5.
+- Adenauer, *Erinnerungen 1959–1963*, 167–172, and Kusterer, *Der Kanzler und der General*, 229–235, 240–242: the same talks.
+- Couve de Murville, *Une politique étrangère*, 253 f.: the closing talk of July 5.
+- *Bulletin* 1962, 1042, 1049, 1050: Adenauer's table speech at the Élysée, the dinner and the city hall.
+- *Documents diplomatiques français* 1962, I, 381–398: de Gaulle and Fanfani at Turin, Apr. 4.
+- Adenauer, *Teegespräche 1961–1963*, 561 n.20: the meeting with Hallstein of June 26.
+- *Süddeutsche Zeitung*, July 13, 1962, p. 2: "Norstad bei Lübke".
+
+## AAPD 1962, docs. 283-314, part (aapd-1962-r12, merged Dec. 23, 2026)
+
+- Docs. 230, 243, 259 and 290 of the volume: Khrushchev on the EEC (May 28 and 30), Rusk's talks with Dobrynin and Alphand, the EEC Council on farm policy of June 20; read them against the entries already in.
+- FRUS 1961-63, XIII, 435-438, and XV, 207-252, and DDF 1962, II, 83-91 and 107-111: records of the talks and instructions entered from this run.
+- cal.1961-12-12.european-community: AAPD dates the Swedish, Austrian and Swiss applications 1962; the entry carries a Check.
+- Norstad's ideas of September 1960 (AAPD 1962, doc. 11, n.83), which Adenauer and Spaak's talk of July 26, 1962 turns on.
+- cal.1962-07-13.europe-and-the-alliance-3 and cal.1962-07-13.west-germany-2: whether telegram 2454 (AAPD 1962, no. 286, 1284 n.8) is also the answer to Lilienfeld on the Berlin plans (no. 281, 1259 n.27).
+
+## DDF 1962, II, nos. 1-18, part (ddf-1962-2-r01, merged Dec. 24, 2026)
+
+- French telegrams and despatches the notes of DDF 1962, II, nos. 1, 3, 4, 8, 12, 14 and 18 name: registered as witnesses, none read.
+- *L'Année politique* 1962 and *Le Monde*, July 3-12, 1962: de Gaulle and Adenauer's visit.
+- cal.1961.comecon: DDF 1962, II, no. 3, 7 nn.2-3 puts the Romanian Central Committee session in December 1961 (Check entered); the Bucharest telegrams of Dec. 8 and 12, 1961.
+- cal.1962-06-06.comecon: the close, June 9 by DDF 1962, II, no. 3, 6 n.2 (Check entered); the communiqué in *Articles et documents*, no. 01257.
+
+## DDF 1962, II, nos. 20-47, part (ddf-1962-2-r02, merged Dec. 24, 2026)
+
+- Nos. 44-46 (Aug. 9 credentials, Aug. 11 audience: Mauritania, frontiers; pp. 132-134) were not assigned to this run: unless another run has them, they are untold.
 ## Dva tsveta vremeni, vol. II, pp. 165-231, 386-439, 514-576 (dva-2a, 2b, 2c, Sonnet readers, merged Dec. 23, 2026)
 ### The Soviet Union
 - cal.1962-04-18.soviet-union-agriculture-2: the draft cites an interview in which Kennedy told an American journalist the US might use nuclear weapons first (II, 183-84), undated. From memory, unchecked: Stewart Alsop, *Saturday Evening Post*, late March 1962. Look in that issue and the press conferences after it.
@@ -4838,3 +4923,23 @@ Undated in the book, for another source:
 ### Threads
 
 - Veterans' benefits has no thread; the Tax Foundation study is filed under economy.
+## Documents diplomatiques français 1962, tome II, nos. 50-72, run 3 (ddf-1962-2-r03, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/ddf-1962-2-r03-sonnet.md)
+### Not reached
+- Jean Herly, consul general at Algiers: report on the work of the post in 1962, its own date not given (no. 50, 140 n.1). Archive of the French Foreign Ministry.
+### To check
+- The Sept. 10 invitation (cal.1962-09-10.france-4) and de Gaulle's answer through Alphand (cal.1962-09.europe-and-the-alliance-france): link once the answer's date is found, DDF 1962 II, later documents.
+- Whether Harriman saw Alphand on Sept. 10 (no. 70, 188): cal.1962-09-10.laos.
+## Documents diplomatiques français 1962, tome II, docs. 75-92, part (ddf-1962-2-r04, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/ddf-1962-2-r04-sonnet.md)
+### Records not yet read
+- Tokyo telegrams 1465-1472 of Oct. 1, not printed: the date of Japan's liberalization of imports to 88 percent and what the figure measures (cal.1962-10-01.japan).
+- *L'Année politique* 1962, pp. 301, 326-328, 522, 526, 537-539, 543-544, 546-547, to which the volume's notes send.
+## Documents diplomatiques français 1962, tome II, docs. 93-116, part (ddf-1962-2-r05, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/ddf-1962-2-r05-sonnet.md)
+### Sources to read
+- Margerie's other dispatch of Oct. 2 with the chronology of de Gaulle's visit to Germany (II, 268): not printed; for the Sept. 4-9 days.
+- L'Année politique 1962 at the pages the notes give (the entries' "To check:" lines).
+- Vaïsse, ed., L'Europe et la crise de Cuba (1993), 94 n.31, for Kennedy's letter to de Gaulle of Oct. 22 (II, 315 n.3); FRUS 1961-63, XI, doc. 39, for the like letter to Macmillan.
+### Dates and names to settle
+- cal.1960-10-24.vietnam-3: Lalouette cites dispatch 1191 of Aug. 24, 1960; the editors read dispatch 119 of Oct. 24 (II, 282 n.2). The embassy's file.
+- cal.1962-10-14.africa-algeria-morocco: the editors give Saturday the 14th and Sunday the 15th; Oct. 14, 1962, was a Sunday (II, 305 n.2). The WOR-TV and ABC logs.
+- cal.1962-10-18.africa-algeria-morocco: the DDF dates de Gaulle's note Oct. 20, the Lettres, notes et carnets Oct. 18 (II, 307).
+- cal.1962-10-16.africa: the "(Check)" on Guantánamo in its line is answered by II, 305 n.3; an edit.
