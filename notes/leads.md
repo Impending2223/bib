@@ -5058,3 +5058,9 @@ Undated in the book, for another source:
 - II, 458 n.1: extracts of the Vlora speeches are in Tirana dispatch 366/EU of Dec. 3, not printed (`cal.1962-11-26.albania-2`).
 - II, 460 n.3: whether Hoxha attacked Themistocles or Sophocles Venizelos (`cal.1962-11-26.albania-3`).
 - `cal.1962-06-18.berlin-and-vienna-2` and its part: the DDF editors date the Rusk-Dobrynin talk June 19 (II, 418 n.4).
+
+## AAPD 1962, nos. 451-475 in part (aapd-1962-r18, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/aapd-1962-r18-sonnet.md)
+
+- No. 469, 2019 n.20: Khrushchev's remarks to Kroll, Udall and Pittermann are given only by reference (docs. 353, 370 n.69, 373 n.5), which belong to their readers.
+- No. 469, 2023: Alsop's account of a false Soviet assurance to Kennedy before the crisis, which Grewe cites and Tyler confirms; the column is not given (`cal.1962-11-30.europe-and-the-alliance-6`).
+- Notes of nos. 451-475: printed texts the editors give for wording (FRUS 1961-63, VI and XI; Kabinettsprotokolle 1962; AAPD 1963, I, doc. 11; Spaak, *Memoiren*) stand behind "To check:" on the entries concerned.
