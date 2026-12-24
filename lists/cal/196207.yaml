@@ -1253,10 +1253,16 @@ entries:
     place: brussels
     thread: britain
     also: [european-community, atomic-power]
-    c: 'Brussels: talks on British entry into Euratom open. Heath says Britain is ready to accept the basic clauses of the Euratom treaty as they stand and wishes to bring its nuclear experience; he proposes that the British financial contribution and the integration of British atomic research and facilities be discussed only after accession.'
-    n: '[[w.akten-zur-auswartigen-politik]], no. 272, 1208 n.18 (the opening). [[w.ddf-1962]], II, no. 76, 206 and n.1 (Heath). Made public: [[w.ddf-1962]] (1999). Names: Heath.'
-    tags: [name:heath-edward-r-g]
-    aliases: [cal.1962-07-03.european-community-10]
+    c: 'Brussels: talks on British entry into Euratom open. Heath says Britain is ready to accept the basic clauses of the Euratom treaty as they stand and wishes to bring its nuclear experience; he proposes that the British financial contribution and the integration of British atomic research and facilities be discussed only after accession.{1} By Harkort''s report, the chief points are the organization of atomic cooperation between an enlarged Euratom and other western European states, the 1963–67 research program and defense; Britain assumes Euratom will not deal with military uses, now or later, and finds civil and military programs hard to separate.{2}'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 272, 1208 n.18 (the opening). [[w.ddf-1962]], II, no. 76, 206 and n.1 (Heath). [[w.akten-zur-auswartigen-politik]], no. 278, 1240 n.3 (telegram 761). Made public: [[w.ddf-1962]] (1999). Names: Heath, Harkort.'
+    src:
+      c: d00eee66
+      rows:
+        - 'w.akten-zur-auswartigen-politik no. 272, 1208 n.18: ?'
+        - 'w.ddf-1962 II, no. 76, 206 and n.1: ?'
+        - 'w.akten-zur-auswartigen-politik no. 278, 1240 n.3: 1, 2'
+    tags: [name:heath-edward-r-g, polity:uk, name:gunther-harkort]
+    aliases: [cal.1962-07-03.european-community-10, cal.1962-07-04.european-community-5]
   - id: cal.1962-07-03.west-germany
     when: July 3
     date: '1962-07-03'
@@ -1617,8 +1623,13 @@ entries:
     date: '1962-07-04'
     thread: european-community
     also: [africa]
-    c: A ministerial meeting of the EEC with the associated states.
-    n: '[[w.ddf-1962]], II, no. 4, 20 n.1.'
+    c: 'A ministerial meeting of the EEC with the associated states.{1} It is the third meeting of the EEC Council with the ministers of the associated African states and Madagascar, on a new association: the members propose financing the development fund, from which the Africans are to have production subsidies to adjust to world prices and diversification aid, and a trade arrangement with special tariffs for certain tropical products; the Council sends the proposal on July 19.{2}'
+    n: '[[w.ddf-1962]], II, no. 4, 20 n.1. [[w.akten-zur-auswartigen-politik]], no. 287, 1284 n.1.'
+    src:
+      c: 82f3af87
+      rows:
+        - 'w.ddf-1962 II, no. 4, 20 n.1: 1'
+        - 'w.akten-zur-auswartigen-politik no. 287, 1284 n.1: 2'
   - id: cal.1962-07-04.middle-east-2
     when: July 4
     date: '1962-07-04'
@@ -1706,6 +1717,15 @@ entries:
     c: Norway's foreign minister Lange sets out its EEC application at a ministerial meeting in Brussels.
     n: '[[w.akten-zur-auswartigen-politik]], no. 249, 1120 n.3. To check: *Bulletin of the EEC*, no. 8/1962, 15–17 (cited by [[w.akten-zur-auswartigen-politik]], 1120 n.3). Names: Lange.'
     tags: [name:lange-halvard-m]
+  - id: cal.1962-07-04.iraq-2
+    when: July 4
+    date: '1962-07-04'
+    place: baghdad
+    thread: iraq
+    also: [west-germany]
+    c: 'Jesser, from Baghdad: discontent in wider circles with Iraq''s government is taking tangible form, attacks and demonstrations over the Kurds, Kuwait and broken promises of democratic and parliamentary order; the last active party has just conspicuously stopped its work, and the opposition may join; too early to say Kassem''s regime is in acute danger, but a sudden turn is not ruled out.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 265, 1177 n.11. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Jesser, Kassem.'
+    tags: [polity:iq, polity:de, name:walter-jesser, name:qassim-abdul-karim]
   - id: cal.1962-07-05.civil-rights-the-executive
     when: July 5
     date: '1962-07-05'
@@ -2191,6 +2211,28 @@ entries:
     c: Kennedy names Kohler, an Assistant Secretary of State, ambassador to Moscow.
     n: '[[w.akten-zur-auswartigen-politik]], no. 270, 1190 n.7. To check: Public Papers, Kennedy, 1962, 541 (cited by [[w.akten-zur-auswartigen-politik]], 1190 n.7). Names: Kennedy, Kohler.'
     tags: [name:kennedy-john-f, name:kohler-foy-d]
+  - id: cal.1962-07-05.hungary
+    when: July 5
+    date: '1962-07-05'
+    place: bonn
+    thread: hungary
+    also: [west-germany]
+    follows:
+      - cal.1962-06-27.hungary
+    c: Krapf tells Buzás that Bonn is ready to negotiate with Hungary on setting up a trade mission.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 257, 1138 n.5 (Groepper''s memorandum of July 5). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Krapf, Buzás, Groepper.'
+    tags: [polity:hu, polity:de, name:krapf-franz, name:jozsef-buzas, name:groepper-horst]
+  - id: cal.1962-07-05.iraq
+    when: July 5
+    date: '1962-07-05'
+    place: bonn
+    thread: iraq
+    also: [west-germany, east-germany]
+    follows:
+      - cal.1962-06-27.iraq
+    c: 'Krapf tells missions of Jawad''s assurances: with Iraq''s difficult position and dependence on the Soviet Union, Bonn has contented itself with them and told the press that, on what was established at Baghdad, Iraq has not recognized the so-called GDR in international law.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 262, 1159 n.21 (circular 2339). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Krapf, Jawad.'
+    tags: [polity:iq, polity:de, polity:ddr, name:krapf-franz, name:jawad-hashim]
   - id: cal.1962-07-06.defense-soviet-forces
     when: July 6
     date: '1962-07-06'
@@ -2706,6 +2748,55 @@ entries:
     c: 'Vienna and Moscow publish a joint communiqué on Gorbach''s visit: Austria''s permanent neutrality is, for both, a positive contribution to détente and the strengthening of peace.'
     n: '[[w.ddf-1962]], I, no. 195, 673 n.3. Names: Gorbach. Check: the place.'
     tags: [name:alfons-gorbach]
+  - id: cal.1962-07-06.european-community-2
+    when: July 6
+    date: '1962-07-06'
+    place: bonn
+    thread: european-community
+    also: [britain, west-germany]
+    c: 'Carstens lists where German interests are most engaged in British entry: the talks on the EEC, Coal and Steel Community and Euratom cannot be held apart, German interests being at stake above all in the latter two; one authority should answer for the whole and settle trade-offs, and only the six foreign ministers can; Bonn should seek to bring them more into the talks.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 278, 1240 (St.S. 1780/62, confidential). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Carstens. Check: the place.'
+    tags: [polity:uk, polity:de, name:carstens-karl]
+  - id: cal.1962-07-06.european-community-3
+    when: July 6
+    date: '1962-07-06'
+    place: bonn
+    thread: european-community
+    also: [britain, west-germany]
+    part_of: cal.1962-07-06.european-community-2
+    c: 'Carstens on coal: Britain''s entry to the Coal and Steel Community raises troubles for German coal not yet studied enough; Bonn must keep the Ruhr''s joint coal sales, be able to subsidize German coal, above all to free it partly from its heavy social charges, and secure its markets near the coasts, first finding the likely losses and then remedies. Lahr queries the last two sentences.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 278, 1240–41 and 1241 n.7. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-06.european-community-2]]. Names: Carstens, Lahr. Check: the place.'
+    tags: [polity:uk, polity:de, name:carstens-karl, name:lahr-rolf]
+  - id: cal.1962-07-06.european-community-4
+    when: July 6
+    date: '1962-07-06'
+    place: bonn
+    thread: european-community
+    also: [britain, atomic-power, west-germany]
+    part_of: cal.1962-07-06.european-community-2
+    c: 'Carstens on Euratom: as Britain''s civil and military uses of the atom are inseparably mixed, the treaty''s controls may in practice not apply there, leaving all German atomic industry under an enlarged Euratom with no German check in Britain; passing on research secrets may be as bad. A further heavy disadvantage Bonn cannot accept; he sees no way out yet, but it must be examined.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 278, 1241–42. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-06.european-community-2]]. Names: Carstens. Check: the place.'
+    tags: [polity:uk, polity:de, name:carstens-karl]
+  - id: cal.1962-07-06.european-community-5
+    when: July 6
+    date: '1962-07-06'
+    place: bonn
+    thread: european-community
+    also: [britain, farm, west-germany]
+    part_of: cal.1962-07-06.european-community-2
+    c: 'Carstens on grain: entry will add pressure, British with French support, to lower the EEC grain price; what can and must Bonn do to hold it within what German farming can bear? Currency: the treaty''s mutual aid raises the question how it applies if sterling is troubled by events elsewhere in the Commonwealth, and perhaps, less acutely, the French franc.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 278, 1242. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-06.european-community-2]]. Names: Carstens. Check: the place.'
+    tags: [polity:uk, polity:de, name:carstens-karl]
+  - id: cal.1962-07-06.european-community-6
+    when: July 6
+    date: '1962-07-06'
+    place: bonn
+    thread: european-community
+    also: [britain, west-germany]
+    part_of: cal.1962-07-06.european-community-2
+    c: 'Carstens on voting weights: with more members, decisions should carry when Germany, France, Italy and one more, even Luxembourg, agree, however many join, larger and smaller states weighted to match; hard, and to be taken up early. That is the Foreign Office''s alone; other points go to the ministries, the cabinet and first a state secretaries'' meeting, which Lahr should call; he hears the Chancellor said in Paris he would set up a cabinet committee.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 278, 1243. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-06.european-community-2]]. Names: Carstens, Lahr, Adenauer. Check: the place.'
+    tags: [polity:uk, polity:de, name:carstens-karl, name:lahr-rolf, name:adenauer-konrad]
   - id: cal.1962-07-07.missile-crisis
     when: July 7
     date: '1962-07-07'
@@ -2875,6 +2966,63 @@ entries:
     n: '[[w.ddf-1962]], II, no. 8, 50 n.2. [[w.ddf-1962]], II, no. 41, 121 n.2. The order: after [[cal.1962-07-07.africa-algeria-morocco-3]], the lunch coming before the credentials ([[w.ddf-1962]], II, no. 8, 50). To check: French embassy, Algiers, telegram 2492 of July 7 (cited by [[w.ddf-1962]], II, no. 41, 121 n.2). Names: Jeanneney.'
     tags: [name:jean-marcel-jeanneney]
     aliases: [cal.1962-07-07.africa-algeria-morocco-4]
+  - id: cal.1962-07-07.east-germany
+    when: July 7
+    date: '1962-07-07'
+    place: bonn
+    thread: east-germany
+    also: [west-germany, berlin-and-vienna]
+    c: The interministerial committee on interzonal trade meets under Westrick at the Economics Ministry on East Germany's credit proposals, with Lahr, Krapf, Ritter, Krautwig, Woratz, Kleindienst, Rannow and Thedieck. Behrendt, it is told, holds to them in his last talk with Leopold, but would now have the coal credit repaid 1967–76, not 1967–83, in goods to be agreed later, never money, and asks an early answer. East Germany has also asked Thyssen for 100,000 t of hard coal for Spain.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 280, 1249–50 (Krapf''s memorandum of July 9, AB-83.13/1-987/62 secret). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Westrick, Lahr, Krapf, Ritter, Krautwig, Woratz, Kleindienst, Rannow, Thedieck, Behrendt, Leopold. Check: the place.'
+    tags: [polity:ddr, polity:de, name:westrick-ludger, name:lahr-rolf, name:krapf-franz, name:joachim-friedrich-ritter, name:carl-krautwig, name:gerhard-woratz, name:willi-kleindienst, name:hans-rannow, name:thedieck-franz, name:behrendt-heinz, name:leopold-kurt]
+  - id: cal.1962-07-07.east-germany-2
+    when: July 7
+    date: '1962-07-07'
+    place: bonn
+    thread: east-germany
+    also: [west-germany, berlin-and-vienna]
+    part_of: cal.1962-07-07.east-germany
+    c: 'The committee holds unacceptable the goods credit of about DM 2.55 billion for 3 million t a year of hard coal and coke for ten years beyond the trade agreement''s quotas: it would strengthen the zone regime unduly and endanger the interzonal trade that secures Berlin traffic; instead of making East Germany dependent, Bonn would tie its own hands; repayment goods cannot be left open. Lahr adds by hand there is no prospect of a political return to match the extraordinary economic effort. Carstens underlines and Schröder ticks "hard coal" and "unacceptable."'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 280, 1250 and 1250 n.7. The marks: 1250 n.4 and n.6. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-07.east-germany]]. Names: Lahr, Carstens, Schröder. Check: the place.'
+    tags: [polity:ddr, polity:de, name:lahr-rolf, name:carstens-karl, name:schroder-gerhard]
+  - id: cal.1962-07-07.east-germany-3
+    when: July 7
+    date: '1962-07-07'
+    place: bonn
+    thread: east-germany
+    also: [west-germany, berlin-and-vienna]
+    part_of: cal.1962-07-07.east-germany
+    c: 'On the DM 500 million credit for machines and industrial equipment in 1962–64, repayable 1965–72, the committee agrees, despite Westrick''s doubts, not to refuse it outright but to use it for political gains: revive interzonal trade in hard goods and so, for a time, make Berlin traffic between West Germany and West Berlin safer; perhaps restore free movement in Berlin, at least for West Berliners into East Berlin, bring more family reunions, end the zone''s ban on western medicines. Schröder ticks the DM 500 million; Carstens underlines "not out of hand" and "reject," which Schröder ticks.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 280, 1251. The marks: 1251 n.8 and n.9. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-07.east-germany]]. Names: Westrick, Carstens, Schröder. Check: the place.'
+    tags: [polity:ddr, polity:de, name:westrick-ludger, name:carstens-karl, name:schroder-gerhard]
+  - id: cal.1962-07-07.east-germany-4
+    when: July 7
+    date: '1962-07-07'
+    place: bonn
+    thread: east-germany
+    also: [west-germany, berlin-and-vienna]
+    part_of: cal.1962-07-07.east-germany
+    c: 'The committee: offer the machines, perhaps with a moderate amount of Ruhr coal, cut to DM 200–280 million, within interzonal trade on the unused hard-goods sub-account 1, its overdraft raised for a time by DM 100 million to DM 200 million, on condition of concessions stated as precisely as possible; Westrick and Thedieck want them public, not in a secret agreement, as when trade resumed on Dec. 29, 1960.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 280, 1251–52. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-07.east-germany]]. Names: Westrick, Thedieck. Check: the place.'
+    tags: [polity:ddr, polity:de, name:westrick-ludger, name:thedieck-franz]
+  - id: cal.1962-07-07.east-germany-5
+    when: July 7
+    date: '1962-07-07'
+    place: bonn
+    thread: east-germany
+    also: [west-germany, berlin-and-vienna]
+    part_of: cal.1962-07-07.east-germany
+    c: 'The committee: the DM 65 million credit for farm goods, chemicals, textiles and other pressing needs, repayable 1963 or 1964, cannot be refused on humane grounds; it should serve the demand for concessions, on sub-account 2, its overdraft raised for a time by DM 50 million to DM 150 million. The Foreign Office is to consult Washington, London and Paris at once, Lahr expecting it within the week of July 9; then the cabinet; if it and the allies consent, Leopold to open talks with Behrendt in the week of July 16, all in strictest secrecy. Schröder ticks the DM 65 million.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 280, 1252–53. The tick: 1252 n.11. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-07.east-germany]]. Names: Lahr, Leopold, Behrendt, Schröder. Check: the place.'
+    tags: [polity:ddr, polity:de, name:lahr-rolf, name:leopold-kurt, name:behrendt-heinz, name:schroder-gerhard]
+  - id: cal.1962-07-07.west-germany
+    when: July 7
+    date: '1962-07-07'
+    place: bonn
+    thread: west-germany
+    c: 'Raab''s proposal: putting political, economic and development work in one unit would secure the primacy of foreign policy, but other ministries might then claim the decisions; a saving of staff is doubtful, and the like reform before the First World War is judged a failure. It could serve for African, Asian and Latin American states; merge trade with development policy; join sections 703 and 413, which do the same work; and move the Near East, South Asia and East Asia sections from Department 7 to a Political Department B for the UN and Africa, Asia and Latin America.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 294, 1310 nn.5–6 and 1311 n.7. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Raab. Check: the place.'
+    tags: [polity:de, name:paul-raab]
   - id: cal.1962-07-08.missile-crisis-anadyr
     when: July 8
     date: '1962-07-08'
@@ -3345,6 +3493,33 @@ entries:
     c: 'French embassy, Rabat: further telegrams on the Algerian–Moroccan frontier rivalry.'
     n: '[[w.ddf-1962]], II, no. 42, 126 n.1. Made public: [[w.ddf-1962]] (1999). Check: what they say; not printed.'
     tags: [polity:fr, polity:ma]
+  - id: cal.1962-07-09.guinea
+    when: July 9
+    date: '1962-07-09'
+    place: bonn
+    thread: guinea
+    also: [west-germany]
+    c: Allardt tells the Conakry embassy that Bonn is ready to give Guinea equipment aid of about DM 10 million; the third Guinea is to bear need not be paid at once but can be a six-year credit, repaid in six instalments without interest.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 254, 1132 n.6 (instruction 97). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Allardt.'
+    tags: [polity:gn, polity:de, name:helmut-allardt]
+  - id: cal.1962-07-09.european-community
+    when: July 9
+    date: '1962-07-09'
+    place: brussels
+    thread: european-community
+    also: [atomic-power, britain, west-germany]
+    c: Krekeler writes Schröder that after Heath's statement the chief question is whether all Euratom partners remain equal or the Community splits into members with and without military atomic programs; Britain seems to claim special rules on controls, fuel supply, classified knowledge and external relations, above all with the United States, raising possible discrimination, above all against the Federal Republic.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 293, 1307 n.13. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Krekeler, Schröder, Heath. Check: the place.'
+    tags: [polity:uk, polity:de, name:krekeler-heinz-l, name:schroder-gerhard, name:heath-edward-r-g]
+  - id: cal.1962-07-09.european-community-2
+    when: July 9
+    date: '1962-07-09'
+    place: bonn
+    thread: european-community
+    also: [britain, atomic-power, west-germany]
+    c: 'The Justice Ministry: Britain protects defense and atomic-energy inventions by ordering them kept secret; it grants no secret patents, but suspends the grant until the order is lifted.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 293, 1307 n.15. Made public: [[w.akten-zur-auswartigen-politik]] (2010).'
+    tags: [polity:uk, polity:de]
   - id: cal.1962-07-10.space
     when: July 10
     date: '1962-07-10'
@@ -3731,6 +3906,24 @@ entries:
     also: [turkey]
     c: The OECD Council decides to set up two working groups to consider financial support for Greece and Turkey.
     n: '[[w.akten-zur-auswartigen-politik]], no. 228, 1026 n.11. To check: "Die Wirtschaftshilfe an Griechenland und die Türkei", *Neue Zürcher Zeitung*, July 12, 1962, 5 (cited by [[w.akten-zur-auswartigen-politik]], 1026 n.11).'
+  - id: cal.1962-07-10.european-community-2
+    when: July 10
+    date: '1962-07-10'
+    place: bonn
+    thread: european-community
+    also: [britain, west-germany]
+    c: 'Lahr notes that French fears of currency troubles entering the EEC through the sterling bloc rest on errors: Canada is outside it and the other large Commonwealth currencies are independent enough to draw on the IMF themselves; none can settle sterling''s fate, which lies in London, as no state of the franc area can force France''s currency down. The pound''s latent dangers from union wage policy and weak export zeal are another matter; membership should do good.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 278, 1242 n.14 and 1243. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Lahr. Check: the place.'
+    tags: [polity:uk, polity:de, name:lahr-rolf]
+  - id: cal.1962-07-10.east-germany
+    when: July 10–11
+    date: '1962-07-10'
+    place: bonn
+    thread: east-germany
+    also: [west-germany, britain, france]
+    c: 'July 10–11. Ritter tells Courson of France and Rose of Britain, then the American embassy secretary Williamson, of East Germany''s credit wishes and the committee''s meeting. Rose: the course proposed wholly meets the British government''s view, which wants the zone''s economic dependence on the West not lessened but increased.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 280, 1252 n.12. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Ritter, Courson de la Villeneuve, Rose, Williamson.'
+    tags: [polity:de, polity:uk, polity:fr, name:joachim-friedrich-ritter, name:tanguy-de-courson-de-la-villeneuve, name:edward-michael-rose, name:williamson-francis-t]
   - id: cal.1962-07-11.laos
     when: July 11
     date: '1962-07-11'
@@ -4178,6 +4371,40 @@ entries:
     c: French circular telegram from Paris states France's position on the Congo talks.
     n: '[[w.ddf-1962]], II, no. 20, 76 n.2. Made public: [[w.ddf-1962]] (1999). Check: what it says; the volume does not print it. Check: the place.'
     tags: [polity:fr]
+  - id: cal.1962-07-11.spain
+    when: July 11
+    date: '1962-07-11'
+    place: madrid
+    thread: spain
+    c: 'Spain''s cabinet changes: Lora-Tamayo takes education from Rubio García-Mina, Romeo Gorria labor from Sanz-Orrio, Fraga Iribarne information from Arias-Salgado.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 258, 1141 nn.10–12. Check: the place. Names: Lora-Tamayo, Rubio García-Mina, Romeo Gorria, Sanz-Orrio, Fraga Iribarne, Arias-Salgado.'
+    tags: [polity:es, name:manuel-lora-tamayo, name:jesus-rubio-garcia-mina, name:jesus-romeo-gorria, name:fermin-sanz-orrio, name:manuel-fraga-iribarne, name:gabriel-arias-salgado]
+  - id: cal.1962-07-11.egypt
+    when: July 11
+    date: '1962-07-11'
+    place: bonn
+    thread: egypt
+    also: [west-germany]
+    c: Groepper tells the Cairo embassy that Bonn too is weighing an invitation to Nasser, but the dates for state visits in 1962 and 1963 are fully booked; even a positive political finding would meet further technical difficulties.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 268, 1187 n.14. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Groepper, Nasser.'
+    tags: [polity:uar, polity:de, name:groepper-horst, name:nasser-gamal-abdel]
+  - id: cal.1962-07-11.east-germany
+    when: July 11
+    date: '1962-07-11'
+    place: bonn
+    thread: east-germany
+    also: [west-germany]
+    c: Ritter notes that Adenauer, at the end of the cabinet, would not discuss the zone's credit wishes with single ministers; Praß is to submit a paper proposing that the Economics Ministry be authorized to have Leopold open talks with Behrendt.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 280, 1252 n.13. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Adenauer, Praß, Leopold, Behrendt, Ritter.'
+    tags: [polity:de, name:adenauer-konrad, name:johannes-prass, name:leopold-kurt, name:behrendt-heinz, name:joachim-friedrich-ritter]
+  - id: cal.1962-07-11.west-germany-2
+    when: July 11
+    date: '1962-07-11'
+    place: bonn
+    thread: west-germany
+    c: Lahr sends in his proposal for reorganizing the Foreign Office.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 294, 1310 n.3. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Lahr. Check: the place.'
+    tags: [polity:de, name:lahr-rolf]
   - id: cal.1962-07-11.economy
     when: July 12
     date: '1962-07-12'
@@ -4691,6 +4918,54 @@ entries:
     c: Patey, the Department's legal adviser, writes a note on Soviet opposition to Austria's association with the Common Market.
     n: '[[w.ddf-1962]], I, no. 195, 677 n.1. Note 619, not printed. Made public: [[w.ddf-1962]] (1998). Names: Patey. Check: the place.'
     tags: [name:jacques-patey]
+  - id: cal.1962-07-12.vatican
+    when: July 12
+    date: '1962-07-12'
+    place: rome
+    thread: vatican
+    also: [israel, jewish-diaspora, west-germany]
+    c: 'Scherpenberg: he hears in strict confidence that the Secretariat for Christian Unity has drafted a paper against all anti-Semitic currents, urging changes in the liturgy where Gospel tradition has led to outward tendencies against Jews. It was not put on the Central Commission''s agenda, though a council commission may still take it up. He learned more from Israel''s ambassador Fischer and from Höfer''s talk with a World Jewish Congress man; the Secretariat had taken up relations with the Jews of its own accord.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 285, 1275 (report, secret). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Scherpenberg, Fischer, Höfer.'
+    tags: [polity:il, polity:de, name:scherpenberg-albert-h-van, name:maurice-fischer, name:josef-hofer]
+  - id: cal.1962-07-12.vatican-2
+    when: July 12
+    date: '1962-07-12'
+    place: rome
+    thread: vatican
+    also: [israel, jewish-diaspora]
+    part_of: cal.1962-07-12.vatican
+    c: 'Scherpenberg: leading Jews knew of it; political circles in Israel wanted no Jewish initiative, a Catholic one being politically worth more, but international Jewish circles, above all the World Jewish Congress, held it right to put the Jewish view to Cardinal Bea, as Goldmann did by letter of Feb. 27. Lately Goldmann, against the Israeli embassy''s instructions, made public, misleadingly, the very confidential naming of Dr. Wardi of Jerusalem as guest of Bea''s secretariat during the council, as if a Jewish representative to the Vatican.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 285, 1275–76. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-12.vatican]]. Names: Scherpenberg, Bea, Goldmann, Wardi.'
+    tags: [polity:va, polity:il, name:scherpenberg-albert-h-van, name:augustin-bea, name:goldmann-nahum, name:chaim-wardi]
+  - id: cal.1962-07-12.vatican-3
+    when: July 12
+    date: '1962-07-12'
+    place: rome
+    thread: vatican
+    also: [israel, jewish-diaspora, middle-east, west-germany]
+    part_of: cal.1962-07-12.vatican
+    c: 'Scherpenberg: Arab ambassadors at once reacted sharply at the Secretariat of State, which, fearing for Catholics in Arab lands, without saying so publicly vetoed putting Bea''s draft on the Central Commission''s agenda. Fischer, much cast down by the errors on the Jewish side, suggests a German step, such as a letter from the Chancellor or President to the Pope, to bring the question back before the council, Germany having shown special concern against anti-Semitism since the Third Reich.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 285, 1276. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-12.vatican]]. Names: Scherpenberg, Bea, Fischer, John XXIII.'
+    tags: [polity:va, polity:il, polity:de, name:scherpenberg-albert-h-van, name:augustin-bea, name:maurice-fischer, name:john-xxiii]
+  - id: cal.1962-07-12.vatican-4
+    when: July 12
+    date: '1962-07-12'
+    place: rome
+    thread: vatican
+    also: [israel, jewish-diaspora, west-germany]
+    part_of: cal.1962-07-12.vatican
+    c: 'Scherpenberg has the gravest doubts of a German initiative: the question can be treated only on religious grounds, and the Holy See, bent on keeping the council free of state influence, would likely react very sharply. A leading man at the Secretariat of State, spoken to privately, fully shares the doubts and says the decision, taken for political reasons, by no means shuts the question out of the council, the Church being truly concerned with it.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 285, 1276–77. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-12.vatican]]. Names: Scherpenberg.'
+    tags: [polity:va, polity:il, polity:de, name:scherpenberg-albert-h-van]
+  - id: cal.1962-07-12.european-community
+    when: July 12
+    date: '1962-07-12'
+    place: bonn
+    thread: european-community
+    also: [west-germany]
+    c: Lahr notes he has asked Globke whether the cabinet committee should sit at state secretaries' level; Globke feels the Chancellor means to head it himself and will find out; if so, Lahr sees need for both it and a state secretaries' body, to be initiated by the Foreign Office.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 291, 1299 n.13. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Lahr, Globke, Schröder.'
+    tags: [polity:de, name:lahr-rolf, name:globke-hans, name:schroder-gerhard]
   - id: cal.1962-07-13.laos
     when: July 13
     date: '1962-07-13'
@@ -4971,6 +5246,54 @@ entries:
     c: 'Jesser reports that over recent months much of the Iraqi press has made West Germany a chief target: relations with Israel, alleged help to France in Algeria and support for the OAS, training Iraqi counterrevolutionaries, paratroops in Iran to encircle the Arabs, and other false reports from Eastern sources; the embassy''s means of reply are so hampered that effective publicity is impossible.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 226, 1019 n.12. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Jesser, written report, July 13, 1962, B 12 (708), vol. 955 (cited by [[w.akten-zur-auswartigen-politik]], 1019 n.12). Names: Jesser.'
     tags: [name:walter-jesser]
+  - id: cal.1962-07-13.senegal
+    when: July 13
+    date: '1962-07-13'
+    place: dakar
+    thread: senegal
+    also: [european-community, east-germany, west-germany]
+    c: 'Reichhold, from Dakar, received privately by President Senghor, who makes what seem prepared remarks tying Senegal''s stand on Germany to the new association of African states with the EEC: he cannot hold his position forever, has already had to give ground, as his political friends keep holding up Bonn''s attitude at Brussels: if West Germany shows so little feeling for the associates'' economic needs, above all on preferences for tropical produce, why should Senegal rule out relations with the GDR in advance?'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 287, 1284–85 (telegram 143, secret). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Reichhold, Senghor.'
+    tags: [polity:sn, polity:ddr, polity:de, name:walter-reichhold, name:senghor-leopold-sedar]
+  - id: cal.1962-07-13.senegal-2
+    when: July 13
+    date: '1962-07-13'
+    place: dakar
+    thread: senegal
+    also: [european-community, east-germany, west-germany]
+    part_of: cal.1962-07-13.senegal
+    c: 'Senghor: with further German and Dutch resistance to preferences, a drift of the associated states to the Eastern bloc cannot be stopped, thinking of Chad more than Senegal, and would change their stand on Germany. Reichhold says Bonn has always mediated and asks whether the Soviets would take tropical produce at inflated prices; Senghor says no, but Europe, above all Germany, misses the eminently political character of the problem, decisive for Europe''s future: mere traders'' views would be colonialism and could not stop a slide East.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 287, 1285. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-13.senegal]]. Names: Senghor, Reichhold.'
+    tags: [polity:sn, polity:ddr, polity:de, name:senghor-leopold-sedar, name:walter-reichhold]
+  - id: cal.1962-07-13.senegal-3
+    when: July 13
+    date: '1962-07-13'
+    place: dakar
+    thread: senegal
+    also: [european-community, west-germany]
+    part_of: cal.1962-07-13.senegal
+    c: 'Reichhold: the thoughts and their manner surely come from Mamadou Dia, after his contacts with Moscow, Warsaw and Prague; as he is soon to see Dia, he asks by teletype a short memorandum, in French if possible, on where matters stand and above all on Bonn''s concessions to the African states.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 287, 1285–86. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-13.senegal]]. Names: Reichhold, Dia.'
+    tags: [polity:sn, polity:de, name:walter-reichhold, name:mamadou-dia]
+  - id: cal.1962-07-13.senegal-4
+    when: July 13
+    date: '1962-07-13'
+    place: dakar
+    thread: senegal
+    also: [france, west-germany]
+    part_of: cal.1962-07-13.senegal
+    c: Senghor, having until now only praised de Gaulle extravagantly to Reichhold, this time sharply criticizes him for not seeing the political weight of African questions either.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 287, 1285 n.4 (Reichhold, July 17). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-13.senegal]]. Names: Senghor, de Gaulle, Reichhold.'
+    tags: [polity:sn, polity:fr, polity:de, name:senghor-leopold-sedar, name:de-gaulle-charles, name:walter-reichhold]
+  - id: cal.1962-07-13.european-community
+    when: July 13
+    date: '1962-07-13'
+    place: brussels
+    thread: european-community
+    also: [france, britain, trade]
+    c: 'Harkort: at the July 11 meeting France opposed both the Commission''s proposal and an Italian draft extending existing quota rules a year without the sharper consultation clause; it likely wants to give no ground for saying state traders are treated differently from other third states, and probably fears a precedent in the British talks.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 290, 1293 n.5 (report 801). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Harkort.'
+    tags: [polity:fr, polity:uk, name:gunther-harkort]
   - id: cal.1962-07-14.transition-and-staff-cleveland
     when: July 14
     date: '1962-07-14'
@@ -5139,6 +5462,15 @@ entries:
     c: The Soviet Union answers the Western notes of June 25 on Berlin.
     n: '[[w.ddf-1962]], II, no. 75, 198 n.4.'
     tags: [ok:fields-place]
+  - id: cal.1962-07-14.senegal
+    when: July 14
+    date: '1962-07-14'
+    place: dakar
+    thread: senegal
+    also: [european-community, west-germany]
+    c: 'Reichhold, at the French embassy, tells Senghor he was evidently misinformed: Bonn went far toward the African states'' wishes, above all in offering preferences for five years and compensation for turning single-crop economies mixed; Senghor at once takes him to Premier Dia, who receives the explanation somewhat more coolly.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 287, 1286 n.8 (Reichhold, July 17). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Reichhold, Senghor, Dia.'
+    tags: [polity:sn, polity:de, name:walter-reichhold, name:senghor-leopold-sedar, name:mamadou-dia]
   - id: cal.1962-07-15.program
     when: July 15
     date: '1962-07-15'
@@ -5653,6 +5985,24 @@ entries:
     c: Norstad meets Kennedy.
     n: '[[w.akten-zur-auswartigen-politik]], no. 255, 1134 n.8. Made public: FRUS 1961–63, XIII (1994). To check: FRUS 1961–63, XIII, 430–434 (cited by [[w.akten-zur-auswartigen-politik]], 1134 n.8). Names: Kennedy, Norstad. Check: the place.'
     tags: [name:norstad-lauris, name:kennedy-john-f]
+  - id: cal.1962-07-16.east-germany
+    when: July 16
+    date: '1962-07-16'
+    place: bonn
+    thread: east-germany
+    also: [west-germany, britain]
+    c: Williamson states that the American government assumes no cabinet decision on the credit wishes will be carried out before a four-power consultation in the Washington ambassadors' group, held before the decision becomes known; Rose too says Britain wants the whole affair taken up in a four-power body, probably at Washington, and agrees in principle.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 280, 1252 n.14. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Williamson, Rose.'
+    tags: [polity:de, polity:uk, name:williamson-francis-t, name:edward-michael-rose]
+  - id: cal.1962-07-16.european-community
+    when: July 16
+    date: '1962-07-16'
+    place: bonn
+    thread: european-community
+    also: [senegal, west-germany, africa]
+    c: 'Jansen tells the Dakar embassy Senghor''s complaint is incomprehensible: the third meeting offered 780 million units of account in aid, of which Bonn bears 246.5 million, as much as France, nearly 34 percent; the associates got the widest possible preference for a number of tropical products and did not criticize the tariff at all, only the aid as short of the 810 million demanded.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 287, 1286 n.8 (instruction 91). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Jansen, Senghor.'
+    tags: [polity:sn, polity:de, name:josef-jansen, name:senghor-leopold-sedar]
   - id: cal.1962-07-17.medicare
     when: July 17
     date: '1962-07-17'
@@ -5859,8 +6209,14 @@ entries:
     date: '1962-07-17'
     thread: britain
     also: [european-community]
-    c: Talks on British entry into the Coal and Steel Community open.
-    n: '[[w.akten-zur-auswartigen-politik]], no. 272, 1208 n.18. Check: the place.'
+    c: 'Talks on British entry into the Coal and Steel Community open.{1} At Luxembourg Heath puts Britain''s application to the Coal and Steel Community''s Council of Ministers: price policy, transport, when the treaty takes effect for Britain and how its anti-cartel rules square with state ownership (the National Coal Board) are to be taken up.{2}'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 272, 1208 n.18. [[w.akten-zur-auswartigen-politik]], no. 278, 1240 n.2. Check: the place. Names: Heath.'
+    src:
+      c: b9ca7563
+      rows:
+        - 'w.akten-zur-auswartigen-politik no. 272, 1208 n.18: 1'
+        - 'w.akten-zur-auswartigen-politik no. 278, 1240 n.2: 2'
+    tags: [name:heath-edward-r-g]
   - id: cal.1962-07-17.european-community
     when: July 17–19
     date: '1962-07-17'
@@ -5977,6 +6333,174 @@ entries:
     c: 'Pompidou to Thant: France opposes U.N. military action and also any breakup of the Congo, backing no secession, Katanga''s included; the U.N. should act discreetly, forcing no solution on any side. The revenue imbalance is central and Thant''s effort with the mining companies not to be faulted; the U.N. must say clearly what it means to do; France will study a Council meeting. Thant: informal talks with the powers first; Brussels''s reaction next week.'
     n: '[[w.ddf-1962]], II, no. 20, 77–78. Thant also pays tribute to Bérard and will keep close to the French delegation under Seydoux (78). Made public: [[w.ddf-1962]] (1999). Names: Pompidou, Thant.'
     tags: [name:pompidou-georges-j-r, name:u-thant]
+  - id: cal.1962-07-17.european-community-3
+    when: July 17
+    date: '1962-07-17'
+    place: bonn
+    thread: european-community
+    also: [britain, west-germany]
+    c: Jansen argues for concluding the political union treaty before the Brussels talks on British entry end. The Six want Britain in the Communities and the union, sincerely, as it would strengthen European unity and the western front against Soviet policy; but only if Britain submits without reserve to integration and the Communities' rhythm, including the passage without delay to a political community, stays unbroken.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 289, 1290 (200-80.00-604/62, confidential, to Schröder through Lahr). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Jansen, Lahr, Schröder. Check: the place.'
+    tags: [polity:uk, polity:de, name:josef-jansen, name:lahr-rolf, name:schroder-gerhard]
+  - id: cal.1962-07-17.european-community-4
+    when: July 17
+    date: '1962-07-17'
+    place: bonn
+    thread: european-community
+    also: [britain, west-germany]
+    part_of: cal.1962-07-17.european-community-3
+    c: 'Jansen: Britain must join on the known terms of the Paris and Rome treaties and cannot set them; the Six and their executives will find solutions within the treaties for its special interests. Apart from the application the Six are bound to carry integration on, having resolved at Paris on Feb. 10, 1961, and Bonn on July 18 on closer cooperation in foreign, defense and cultural policy; how, they alone decide, Britain informed and heard, but no full member of the union before it is one of the Communities.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 289, 1290–91. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-17.european-community-3]]. Names: Jansen. Check: the place.'
+    tags: [polity:uk, polity:de, name:josef-jansen]
+  - id: cal.1962-07-17.european-community-5
+    when: July 17
+    date: '1962-07-17'
+    place: bonn
+    thread: european-community
+    also: [britain, west-germany]
+    part_of: cal.1962-07-17.european-community-3
+    c: 'Jansen: political cooperation cannot wait for the British talks, the two not causally linked and the talks not to end before late 1963; it cannot be put off another year, given the effect on Soviet policy. A start would likely help Brussels, binding the Six to coordinate their views on the talks, not yet done; putting it off because one government refuses could burden the talks and make the others suspect British influence.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 289, 1291. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-17.european-community-3]]. Names: Jansen. Check: the place.'
+    tags: [polity:uk, polity:de, name:josef-jansen]
+  - id: cal.1962-07-17.european-community-6
+    when: July 17
+    date: '1962-07-17'
+    place: luxembourg
+    thread: european-community
+    also: [britain]
+    c: Luxembourg. Heath tells journalists that once talks on political union reach a decisive stage Britain must insist on joining them, or at least on putting its view as a potential member of the three Communities before the treaty is signed; while the Six are still seeking agreement among themselves, being kept informed is enough.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 289, 1291. Names: Heath. Check: the English of the German report of his words.'
+    tags: [polity:uk, name:heath-edward-r-g]
+  - id: cal.1962-07-17.european-community-7
+    when: July 17
+    date: '1962-07-17'
+    time: 1962-07-17T17:00Z
+    place: bonn
+    thread: european-community
+    also: [west-germany, trade, poland, hungary, farm]
+    c: 'Lahr to Blankenhorn: the January farm regulations end quotas on grain, pigmeat, poultry and eggs, the Council able on the Commission''s proposal to keep them; Eastern states could get round the levies by price manipulation, or farm trade with Poland and Hungary shrink unwelcomely. Bonn asked on May 23 that quotas on state traders be kept after July 30, as all members do: western trade with the bloc rests on planned deliveries and counter-deliveries, and without quotas the members would badly weaken their bargaining.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 290, 1292 (telegram 424, confidential). Sent at 18:00 (1292). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Lahr, Blankenhorn.'
+    tags: [polity:de, polity:pl, polity:hu, name:lahr-rolf, name:blankenhorn-herbert]
+  - id: cal.1962-07-17.european-community-8
+    when: July 17
+    date: '1962-07-17'
+    time: 1962-07-17T17:00Z
+    place: bonn
+    thread: european-community
+    also: [west-germany, trade, france, farm]
+    part_of: cal.1962-07-17.european-community-7
+    c: 'Lahr''s further grounds: it would give the Eastern states a one-sided advantage without return; their freedom to set offer prices threatens other suppliers, the price rules no sure guard against compensation deals with secret terms; invoking the safeguard clause would hit all suppliers. The Commission''s proposal, cumbrous in consultation but in principle meeting Bonn, was accepted by Italy, the Netherlands and Germany at the July 11 meeting of the permanent representatives, but France opposes it sharply and wants the regulations without exceptions.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 290, 1293. Sent at 18:00 (1292). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-17.european-community-7]]. Names: Lahr.'
+    tags: [polity:de, polity:fr, name:lahr-rolf]
+  - id: cal.1962-07-17.european-community-9
+    when: July 17
+    date: '1962-07-17'
+    time: 1962-07-17T17:00Z
+    place: bonn
+    thread: european-community
+    also: [west-germany, poland, france]
+    part_of: cal.1962-07-17.european-community-7
+    c: 'Lahr: neither a better chance for Eastern trade, as France claims, nor fear of a precedent for quotas in the British talks explains the French stubbornness, which looks political, or a mistrust of unchecked tendencies in Bonn''s eastern policy. Blankenhorn to raise it with Laloy: since spring 1961, with the allies, Bonn has meant to loosen relations with Poland by a longer trade agreement suited to its planned economy, replacing the present protocol; talks, often put off, are to open, and Bonn would raise family reunions, cultural exchange and a trade mission in Warsaw.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 290, 1293–94. Sent at 18:00 (1292). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-17.european-community-7]]. Names: Lahr, Blankenhorn, Laloy.'
+    tags: [polity:de, polity:pl, polity:fr, name:lahr-rolf, name:blankenhorn-herbert, name:jean-laloy]
+  - id: cal.1962-07-17.european-community-10
+    when: July 17
+    date: '1962-07-17'
+    time: 1962-07-17T17:00Z
+    place: bonn
+    thread: european-community
+    also: [west-germany, poland, trade]
+    part_of: cal.1962-07-17.european-community-7
+    c: 'Lahr: that needs the quotas. Freeing imports may give Poland more sales, in neither French nor German interest, used ruthlessly and taken as the natural effect of integration; Bonn must keep a lever to steer trade with Poland and the bloc, which the other side steers anyway, an interest of all members, community preference unhurt. Its economic interest in a new agreement is small, the political one great; Eastern trade is first a political matter.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 290, 1294. Sent at 18:00 (1292). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-17.european-community-7]]. Names: Lahr.'
+    tags: [polity:de, polity:pl, name:lahr-rolf]
+  - id: cal.1962-07-17.european-community-11
+    when: July 17
+    date: '1962-07-17'
+    place: bonn
+    thread: european-community
+    also: [west-germany]
+    c: Lahr proposes to Schröder that the state secretaries' body he suggested be set up soon; as that is not to precede the cabinet committee the Chancellor wants, he suggests the Chancellor act soon.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 291, 1299 n.14. The cabinet committee was not formed (1299 n.14, citing Osterheld, *Kanzlerjahre*, 138 f.). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Lahr, Schröder, Adenauer.'
+    tags: [polity:de, name:lahr-rolf, name:schroder-gerhard, name:adenauer-konrad]
+  - id: cal.1962-07-17.european-community-12
+    when: July 17
+    date: '1962-07-17'
+    place: bonn
+    thread: european-community
+    also: [britain, atomic-power, west-germany, france]
+    c: 'Bonn. Carstens meets Lahr, Jansen, Sahm, Hädrich and Meyer-Lohse on the line between Euratom and the military sphere, raised anew by British entry. Carstens: the present controls discriminate against Germany, France giving Euratom no sight of its military work; its Marcoule reactors show it keeps even plutonium production out, as "façonnage spécial" under Article 84(3). France and Germany differed over that article at signing; asked by a French envoy for a letter giving the French reading, he wrote one essentially German, the difference not wholly removed.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 293, 1303–04 (Jansen''s record of July 18, 202-84.21-94.09-275II/62 secret). Jansen''s record is of July 18 (1303). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Carstens, Lahr, Jansen, Sahm, Hädrich, Meyer-Lohse.'
+    tags: [polity:uk, polity:de, polity:fr, name:carstens-karl, name:lahr-rolf, name:josef-jansen, name:ulrich-sahm, name:heinz-hadrich, name:heinz-werner-meyer-lohse]
+  - id: cal.1962-07-17.european-community-13
+    when: July 17
+    date: '1962-07-17'
+    place: bonn
+    thread: european-community
+    also: [britain, atomic-power, italy]
+    part_of: cal.1962-07-17.european-community-12
+    c: 'Carstens: British entry will sharpen the discrimination, many British atomic plants likely military in whole or part. Lahr: Heath on July 3 wanted wholly or mainly military plants free of controls, and mixed works controlled only for material meant for peaceful use, with no technical particulars (Art. 78), operating records (Art. 79) or inspections (Art. 81). Italy too has a military laboratory, which he expects it will not report.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 293, 1304–05. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-17.european-community-12]]. Names: Carstens, Lahr, Heath.'
+    tags: [polity:uk, polity:it, name:carstens-karl, name:lahr-rolf, name:heath-edward-r-g]
+  - id: cal.1962-07-17.european-community-14
+    when: July 17
+    date: '1962-07-17'
+    place: bonn
+    thread: european-community
+    also: [atomic-power, france, britain]
+    part_of: cal.1962-07-17.european-community-12
+    c: 'Hädrich: Commissioner Sassen''s proposal would have source and special fissile material reported, save what goes into operations under Article 84(3); France will likely refuse it, since it leaves the Commission to find whether a plant mainly extracts fissile material for defense, and seems to hope the British talks will narrow the controls further.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 293, 1305. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-17.european-community-12]]. Names: Hädrich, Sassen.'
+    tags: [polity:fr, polity:uk, name:heinz-hadrich, name:emanuel-sassen]
+  - id: cal.1962-07-17.european-community-15
+    when: July 17
+    date: '1962-07-17'
+    place: bonn
+    thread: european-community
+    also: [atomic-power, britain, france, west-germany]
+    part_of: cal.1962-07-17.european-community-12
+    c: 'Carstens: Germany has shown France much consideration by its restraint, but should now seek to end the discrimination; lifting its renunciation of making atomic weapons is politically out. The Atomic Energy Ministry to survey British atomic plants, military or peaceful; to be weighed: cutting Euratom controls to the joint research center, joint undertakings, material Euratom or the US program supplies and whatever a member submits.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 293, 1305–06. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-17.european-community-12]]. Names: Carstens.'
+    tags: [polity:uk, polity:fr, polity:de, name:carstens-karl]
+  - id: cal.1962-07-17.european-community-16
+    when: July 17
+    date: '1962-07-17'
+    place: bonn
+    thread: european-community
+    also: [atomic-power, france, britain]
+    part_of: cal.1962-07-17.european-community-12
+    c: 'France and Britain would likely accept, finding the controls a burden too; the Commission would resist. Carstens and Lahr: the Chancellor must consent, for its political weight; a treaty change risks French demands for changes to the Euratom and Coal and Steel treaties alike, why none has been sought over British entry, and may draw an American rebuff, controls being dogma to Washington. Jansen recalls Krekeler has written Schröder on the military line.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 293, 1306–07. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-17.european-community-12]]. Names: Carstens, Lahr, Jansen, Krekeler, Schröder.'
+    tags: [polity:fr, polity:uk, name:carstens-karl, name:lahr-rolf, name:josef-jansen, name:krekeler-heinz-l, name:schroder-gerhard, ok:name-untagged]
+  - id: cal.1962-07-17.european-community-17
+    when: July 17
+    date: '1962-07-17'
+    place: bonn
+    thread: european-community
+    also: [atomic-power, france, britain]
+    part_of: cal.1962-07-17.european-community-12
+    c: 'Noted without settling: only the Netherlands and West Germany have reported secret patents, on gas centrifuges, France opening no patent proceeding for secret inventions; Britain assumes classified defense information need not be given; France reports no military investment, a practice that might go on; the military reach of the supply rules has not been discussed.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 293, 1307. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-17.european-community-12]].'
+    tags: [polity:fr, polity:uk]
+  - id: cal.1962-07-17.european-community-18
+    when: July 17
+    date: '1962-07-17'
+    place: bonn
+    thread: european-community
+    also: [atomic-power, france, britain, west-germany]
+    part_of: cal.1962-07-17.european-community-12
+    c: 'Also noted: France will likely not report its military plutonium, claiming the exception of Article 57; the supply agency scarcely uses its option, the members agreeing its rules do not fit; agreements with third states are not moved to Euratom under Article 106, nor military contracts laid before the Commission under Articles 103 or 29, though Bonn holds 103 at least covers mixed ones. Britain offers to report its health precautions for its own bomb tests, probably not American ones on British ground, so Christmas Island should be left out of the accession.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 293, 1307–08. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-17.european-community-12]].'
+    tags: [polity:fr, polity:uk, polity:de]
+  - id: cal.1962-07-17.european-community-19
+    when: July 17
+    date: '1962-07-17'
+    place: bonn
+    thread: european-community
+    also: [atomic-power, britain, west-germany]
+    c: At an interdepartmental meeting the Atomic Energy Ministry's men say Britain's purely military plants are already listed in journals on its atomic program; only which others it wants out of the Euratom treaty is open, and they can draw up no list, Britain having to say.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 293, 1306 n.8 (the ministry''s letter of Aug. 9). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Check: the place.'
+    tags: [polity:uk, polity:de]
   - id: cal.1962-07-18.latin-america
     when: July 18
     date: '1962-07-18'
@@ -6418,6 +6942,103 @@ entries:
     c: 'Geneva: the conference settles its last points: the preamble to the neutrality declaration, Laos''s renouncing SEATO protection, the others'' pledge to respect its wish to join no alliance, and the protocol.'
     n: '[[w.ddf-1962]], II, no. 22, 80 n.1.'
     tags: [polity:la]
+  - id: cal.1962-07-18.vatican
+    when: July 18
+    date: '1962-07-18'
+    place: bonn
+    thread: vatican
+    also: [jewish-diaspora, west-germany]
+    follows:
+      - cal.1962-07-12.vatican
+    c: Schmoller forwards the report with a summary, wholly sharing Scherpenberg's gravest doubts of the initiative Fischer proposed; Voigt agrees.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 285, 1275 n.1. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Schmoller, Scherpenberg, Voigt, Fischer. Check: the place.'
+    tags: [polity:de, name:gustav-von-schmoller, name:scherpenberg-albert-h-van, name:heinz-voigt, name:maurice-fischer]
+  - id: cal.1962-07-18.european-community
+    when: July 18
+    date: '1962-07-18'
+    place: bonn
+    thread: european-community
+    also: [west-germany]
+    c: 'Lahr on enlarging the EEC: Britain, Denmark, Norway and Ireland have applied for entry, Sweden, Austria, Switzerland, Spain and Turkey for association, Iceland and Portugal are expected within the year and Finland probably; with Greece associated, all Europe this side of the Iron Curtain turns to the EEC, which is also negotiating with 15 African states. The members sense the gravity of it but have no clear idea how to master it; the Community has taken a road without knowing where it ends.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 291, 1295–96 (St.S. 582/62, to Schröder). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Lahr, Schröder. Check: the place.'
+    tags: [polity:de, name:lahr-rolf, name:schroder-gerhard]
+  - id: cal.1962-07-18.european-community-2
+    when: July 18
+    date: '1962-07-18'
+    place: bonn
+    thread: european-community
+    also: [west-germany, france, belgium, africa]
+    part_of: cal.1962-07-18.european-community
+    c: 'Lahr: only France knows what it wants. In clever play with the African states, partly backed by Belgium with its Congo interests, it presses the association talks for the most for them, which serves its ties with them and eases its finances; it is otherwise little interested in enlarging the EEC, accepts British entry as unavoidable while pressing its own interests, and is openly cool to all other applications. Once the African agreement is made it will likely not further the others, and the "European" community may end joined to lands the average European can hardly find on a map.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 291, 1296–97. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-18.european-community]]. Names: Lahr. Check: the place.'
+    tags: [polity:de, polity:fr, polity:be, name:lahr-rolf]
+  - id: cal.1962-07-18.european-community-3
+    when: July 18
+    date: '1962-07-18'
+    place: bonn
+    thread: european-community
+    also: [west-germany, denmark, turkey, portugal, spain, norway]
+    part_of: cal.1962-07-18.european-community
+    c: 'Lahr proposes a German conception: consent to British entry carries consent to Denmark and Norway, ready to take on every Rome obligation; the treaty is no exclusive club of six. Besides them and Ireland, association for the others: Turkey, which must not be left to economic ruin; Portugal and Iceland as NATO partners, Iceland not pushed back into dependence on the Soviet Union; Spain and Portugal at the end of the process, Portugal''s African problem by then solved, one hopes.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 291, 1297–98. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-18.european-community]]. Names: Lahr. Check: the place.'
+    tags: [polity:de, polity:dk, polity:tr, polity:pt, polity:es, polity:no, name:lahr-rolf]
+  - id: cal.1962-07-18.european-community-4
+    when: July 18
+    date: '1962-07-18'
+    place: bonn
+    thread: european-community
+    also: [west-germany, austria, sweden, mali]
+    part_of: cal.1962-07-18.european-community
+    c: 'Lahr: Bonn is largely committed to Austria and should treat Switzerland and Sweden alike: chief trading partners whose markets it cannot let shrink, its partners pressing their interests far harder than it does; absurd to shut them out for want of firm enough politics while associating such unsure ones as Mali, which may one day recognize East Germany; once in, they would be drawn politically too. Britain''s condition of a settlement for the other EFTA states makes refusing association endanger its talks; fear of dilution is more feeling than thought.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 291, 1298. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-18.european-community]]. Names: Lahr. Check: the place.'
+    tags: [polity:de, polity:at, polity:se, polity:ml, name:lahr-rolf]
+  - id: cal.1962-07-18.european-community-5
+    when: July 18
+    date: '1962-07-18'
+    place: bonn
+    thread: european-community
+    also: [west-germany, france]
+    part_of: cal.1962-07-18.european-community
+    c: 'Lahr: three circles, full members, associates and the rest of the free world in the freest relations; merging the second into the third, as the Americans would, errs, since core European countries like Switzerland and Austria cannot rank with Korea, Paraguay or Ethiopia. Britain keeps priority, but thought on the road beyond must not wait: once the African talks close, France will be hard to win. The cabinet committee the Chancellor proposed is urgent; de Gaulle''s visit in early September would be a good, if late, chance to talk.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 291, 1299. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-18.european-community]]. Names: Lahr, Adenauer, de Gaulle. Check: the place.'
+    tags: [polity:de, polity:fr, name:lahr-rolf, name:adenauer-konrad, name:de-gaulle-charles]
+  - id: cal.1962-07-18.european-community-6
+    when: July 18
+    date: '1962-07-18'
+    place: bonn
+    thread: european-community
+    also: [atomic-power, britain]
+    follows:
+      - cal.1962-07-17.european-community-12
+    c: 'Jansen sends the record to Lahr and Carstens: a first sounding shows the Atomic Energy Ministry can probably survey British atomic plants, but Britain will decide which it counts as military or peaceful; the talks can ask for its list, so a clear picture will come only in their course. Lahr marks it for resubmission to the state secretaries'' body; on July 24 Carstens marks those words with an arrow and returns it to Lahr.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 293, 1303 n.1. Lahr''s mark of July 21 and Carstens''s of July 24: 1303 n.1. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Jansen, Lahr, Carstens.'
+    tags: [polity:uk, name:josef-jansen, name:lahr-rolf, name:carstens-karl]
+  - id: cal.1962-07-18.west-germany-3
+    when: July 18
+    date: '1962-07-18'
+    place: bonn
+    thread: west-germany
+    c: 'Simon to Schröder on reorganizing the Foreign Office: the aims are an even load without double work and staff saved, mainly for a planning staff and the culture and protocol departments. It should not cut too deep, continuity serving better and failures at all costs to be avoided. Proposals lie from Carstens, Lahr and the administrative department, D 1; Krapf''s matches D 1''s.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 294, 1309–10. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Simon, Schröder, Carstens, Lahr, Krapf. Check: the place.'
+    tags: [polity:de, name:klaus-simon, name:schroder-gerhard, name:carstens-karl, name:lahr-rolf, name:krapf-franz]
+  - id: cal.1962-07-18.west-germany-4
+    when: July 18
+    date: '1962-07-18'
+    place: bonn
+    thread: west-germany
+    part_of: cal.1962-07-18.west-germany-3
+    c: 'Simon: Carstens''s and D 1''s largely agree, but Carstens would join political and trade sections in a Political and Economic Department South and put the USA section in the Western political department; D 1 objects to such large merged sections, save 703 with 413, and puts the USA in Department 7. Lahr makes no East–West focus, keeps the Eastern department, joins political and trade sections in a Department South, merges the political departments into a Western one and adds a General Political Department with the planning staff and the ambassador at large.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 294, 1310–11. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-18.west-germany-3]]. Names: Simon, Carstens, Lahr. Check: the place.'
+    tags: [polity:de, name:klaus-simon, name:carstens-karl, name:lahr-rolf]
+  - id: cal.1962-07-18.west-germany-5
+    when: July 18
+    date: '1962-07-18'
+    place: bonn
+    thread: west-germany
+    part_of: cal.1962-07-18.west-germany-3
+    c: Simon thinks D 1's proposal the best for now; later the state secretaries' large sections joining political and economic work may suit, but D 1's doubts weigh heavily. He doubts Department 7's size under it, taking NATO and defense, disarmament and security, and the USA from Department 3, far more work than sections 708–710 it would lose; Krapf thinks he can manage with the ambassador at large always at hand, Simon is less sure.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 294, 1311. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-18.west-germany-3]]. Names: Simon, Krapf. Check: the place.'
+    tags: [polity:de, name:klaus-simon, name:krapf-franz]
   - id: cal.1962-07-19.vietnam
     when: July 19
     date: '1962-07-19'
@@ -6865,6 +7486,34 @@ entries:
     n: '[[w.ddf-1962]], II, no. 60, 155. At 15 h. Made public: [[w.ddf-1962]] (1999). Names: Couve de Murville, Ladgham, de Gaulle, Pompidou.'
     tags: [name:couve-de-murville-maurice, name:ladgham-bahi, name:de-gaulle-charles, name:pompidou-georges-j-r]
     time_zone: Europe/Paris
+  - id: cal.1962-07-19.vatican
+    when: July 19
+    date: '1962-07-19'
+    place: bonn
+    thread: vatican
+    also: [poland, west-germany]
+    c: 'Nuncio Bafile to Jansen: the Holy See cannot keep its present stand on the see of Danzig for long, its legal basis lacking, as Poland''s government knows; a settlement will not be put off much longer.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 269, 1188 n.4 (Jansen''s memorandum of July 23). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Bafile, Jansen.'
+    tags: [polity:va, polity:pl, polity:de, name:corrado-bafile, name:josef-jansen]
+  - id: cal.1962-07-19.vatican-2
+    when: July 19
+    date: '1962-07-19'
+    place: bonn
+    thread: vatican
+    also: [jewish-diaspora, west-germany]
+    follows:
+      - cal.1962-07-18.vatican
+    c: Carstens writes on the report that he too shares the doubts.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 285, 1275 n.1. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Carstens. Check: the place.'
+    tags: [polity:de, name:carstens-karl]
+  - id: cal.1962-07-19.west-germany
+    when: July 19
+    date: '1962-07-19'
+    place: bonn
+    thread: west-germany
+    c: Schröder holds a meeting on the reorganization of the Foreign Office.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 294, 1311 n.8. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Schröder. Check: the place.'
+    tags: [polity:de, name:schroder-gerhard]
   - id: cal.1962-07-20.albany
     when: July 20
     date: '1962-07-20'
@@ -7392,6 +8041,15 @@ entries:
     also: [britain]
     c: Brussels. In the round of talks on its entry Britain asks for a survey of the results reached so far; the report is taken up at the ministers' meeting of Aug. 1–5.
     n: '[[w.akten-zur-auswartigen-politik]], no. 61, 314 n.115. Made public: [[w.akten-zur-auswartigen-politik]] (2010).'
+  - id: cal.1962-07-20.european-community-3
+    when: July 20
+    date: '1962-07-20'
+    place: bonn
+    thread: european-community
+    also: [france, west-germany, africa]
+    c: 'Henry of the French embassy asks German consent to raising the aid to the associated states by "a few million units of account": they would likely accept the sum offered, but feel they had got what the rich were willing to give, whereas they have a marked sense of sovereignty and must feel they negotiated; Jansen notes he was told no increase of Bonn''s share can be expected with the federal budget strained.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 291, 1296 n.7. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Henry, Jansen. Check: the English of the German report.'
+    tags: [polity:fr, polity:de, name:paul-henry, name:josef-jansen]
   - id: cal.1962-07-21.alabama-al
     when: July 21
     date: '1962-07-21'
@@ -8405,6 +9063,15 @@ entries:
     c: L. Lombardi, director of the WEU Arms Control Agency, visits the Federal Republic.
     n: '[[w.akten-zur-auswartigen-politik]], no. 211, 957 n.12. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: the volume''s no. 312 (cited there). Names: Lombardi.'
     tags: [name:l-lombardi]
+  - id: cal.1962-07-22.european-community
+    when: July 22
+    date: '1962-07-22'
+    place: geneva
+    thread: european-community
+    also: [france, west-germany, laos]
+    c: Geneva, on the margin of the Laos conference. Schröder tells Couve de Murville why Bonn holds that quotas on farm imports from the bloc must stay. As Carstens reports, when he tells Couve the market order expressly allows exceptions, which Bonn always took to apply to the bloc, Couve says he does think he remembers that the Brussels talks took Eastern trade as excluded from liberalization.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 290, 1294 n.9 and 1295 (telegram 468). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Schröder, Couve de Murville, Carstens.'
+    tags: [polity:fr, polity:de, polity:la, name:schroder-gerhard, name:couve-de-murville-maurice, name:carstens-karl]
   - id: cal.1962-07-23.laos
     when: July 23
     date: '1962-07-23'
@@ -9421,6 +10088,15 @@ entries:
     c: 'Washington: McGhee, Under Secretary for Political Affairs, presides over a meeting that lays before the French an American "Proposal for National Reconciliation": a federal constitution to go to Parliament, shared Katanga revenue and one currency, the Katanga gendarmerie into the national forces, free movement for U.N. forces and the military subcommission, and Katanga''s foreign ministry and missions closed.'
     n: '[[w.ddf-1962]], II, no. 30, 98 and 98 n.2. Alphand reports the meeting that day. Made public: [[w.ddf-1962]] (1999). Names: McGhee.'
     tags: [name:mcghee-george-c, polity:us, polity:zr]
+  - id: cal.1962-07-24.european-community-4
+    when: July 24
+    date: '1962-07-24'
+    place: brussels
+    thread: european-community
+    also: [france, west-germany, africa]
+    c: At the EEC Council at Brussels, the German delegation, backed by the Dutch, rejects the French proposal to make the associated African states and Madagascar a concession now, on psychological grounds.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 291, 1296 n.7 (telegram 874). Made public: [[w.akten-zur-auswartigen-politik]] (2010).'
+    tags: [polity:fr, polity:de]
   - id: cal.1962-07-25.georgia-albany
     when: July 25
     date: '1962-07-25'
@@ -9801,6 +10477,24 @@ entries:
     c: Plehwe reports that Finletter has told him and de Staercke, the Belgian ambassador to NATO, of Rusk's instruction. De Staercke does not believe the Americans favor a multilateral force only because they count on practical difficulties or European disunity to sink it, nor that agreeing on multilateral control is squaring the circle.
     n: '[[w.akten-zur-auswartigen-politik]], no. 307, 1364 n.3 (telegram 774, VS-Bd. 1998). Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-07-27.europe-and-the-alliance]]. Names: Plehwe, Finletter, de Staercke, Rusk.'
     tags: [name:friedrich-karl-von-plehwe, name:finletter-thomas-k, name:de-staercke-andre-marie, name:rusk-dean, polity:be, polity:us]
+  - id: cal.1962-07-25.european-community-4
+    when: July 25
+    date: '1962-07-25'
+    place: bonn
+    thread: european-community
+    also: [britain, west-germany]
+    c: Ambassador Steel hands Carstens an aide-mémoire from Heath for Schröder, again raising farm imports from the old Commonwealth and calling the Community's future price policy the decisive problem there.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 278, 1242 n.11. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Steel, Carstens, Heath, Schröder.'
+    tags: [polity:uk, polity:de, name:steel-christopher-e, name:carstens-karl, name:heath-edward-r-g, name:schroder-gerhard]
+  - id: cal.1962-07-25.european-community-5
+    when: July 25
+    date: '1962-07-25'
+    place: bonn
+    thread: european-community
+    also: [britain, farm, west-germany, denmark, norway]
+    c: At a meeting with Adenauer on farm, coal and Euratom questions of British entry, Adenauer says repeatedly he favors it but wants the questions thoroughly examined; Denmark's and Norway's applications cannot be refused or merely stalled, Denmark being politically and militarily most important and no reason to turn Norway away; he comes out for regular state secretaries' meetings.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 278, 1243 n.17 (Carstens''s note). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Adenauer, Carstens.'
+    tags: [polity:uk, polity:de, polity:dk, polity:no, name:adenauer-konrad, name:carstens-karl]
   - id: cal.1962-07-26.economy
     when: July 26
     date: '1962-07-26'
@@ -10727,6 +11421,32 @@ entries:
     c: 'Burchard drafts for the instruction to Ambassador Knappstein: the Foreign Office sees no opening on the seized assets and asks him not to raise them; if they can be taken up again, the aim should be the "small solution", about $60 million, satisfying 90 percent of some 32,000 owners.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 231, 1038–39 n.10. His note of the same day: partly answered by the instruction for the new ambassador (1036 n.1). Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: B 86 (514), vol. 1162 (cited by [[w.akten-zur-auswartigen-politik]], 1038–39 n.10). Names: Burchard, Knappstein.'
     tags: [name:otto-burchard, name:knappstein-heinrich-k]
+  - id: cal.1962-07-27.vatican
+    when: July 27
+    date: '1962-07-27'
+    place: bonn
+    thread: vatican
+    also: [poland, west-germany]
+    c: 'Groepper proposes an aide-mémoire for a further talk with Bafile: Potsdam put the Free City of Danzig, like the other eastern dioceses, only under Polish administration, its fate to be settled in a peace treaty; filling the see would give Cardinal Wyszyński a trump against his communist opponent, but Warsaw would call it the start of yielding, and Poland''s Catholics, chafing at communism, would take the removal of the last German ordinary of the eastern dioceses with bitterness and mute resignation, not as a German gesture.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 269, 1188 n.4 and 1189. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Groepper, Bafile, Wyszyński. Check: the place.'
+    tags: [polity:pl, polity:de, name:groepper-horst, name:corrado-bafile, name:wyszynski-stefan-cardinal]
+  - id: cal.1962-07-27.european-community-3
+    when: July 27
+    date: '1962-07-27'
+    place: brussels
+    thread: european-community
+    also: [france, west-germany, poland, trade]
+    c: 'Harkort: with the other members holding firm, France agrees to keep quotas until the year''s end within agreements already concluded, new talks then only with the Community''s consent; it is ready to consent now to Bonn''s opening such talks with Poland. The permanent representatives approve a matching decision on July 28.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 290, 1295 (telegram 883). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Harkort.'
+    tags: [polity:fr, polity:de, polity:pl, name:gunther-harkort]
+  - id: cal.1962-07-27.west-germany-2
+    when: July 27
+    date: '1962-07-27'
+    place: bonn
+    thread: west-germany
+    c: Raab submits a revised proposal for reorganizing the Foreign Office; Carstens comments on Aug. 20 and Lahr on Aug. 21.
+    n: '[[w.akten-zur-auswartigen-politik]], no. 294, 1311 n.8. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Raab, Carstens, Lahr. Check: the place.'
+    tags: [polity:de, name:paul-raab, name:carstens-karl, name:lahr-rolf]
   - id: cal.1962-07-28.georgia-albany
     when: July 28
     date: '1962-07-28'

@@ -4994,3 +4994,10 @@ Undated in the book, for another source:
 - DDF 1962, I, no. 170, 551 (drafted June 1) calls Cattani's Paris visit recent and gives no day; DDF 1962, II, no. 4, 10 n.5 gives none either (`cal.1962-05-25.european-community`, May 25 by AAPD). The June 1 entry is combined into it.
 - The people register has two keys each for Cattani (`attilio-cattani`, `cattani-attilio`) and Raab (`raab-julius`, `julius-raab`).
 - DDF 1962, I, no. 200, 688 bears on the date of Dahomey's accords with Moscow (`cal.1962-06-23.senegal`, `cal.1962-06-28.dahomey`).
+
+## AAPD 1962, nos. 254-294 (aapd-1962-r30, merged Dec. 24, 2026; notes/book-checks/aapd-1962-r30-sonnet.md)
+
+### Foreign
+- Osterheld, *Kanzlerjahre*, pp. 138-139, on the cabinet committee on British entry that was not formed (no. 291, 1299 n.14; cal.1962-07-17.european-community-11).
+- *Ben Gurion und Adenauer*, pp. 330-344 (no. 268, 1185 n.9; cal.1960-03-14.israel).
+- Stiftung Bundeskanzler-Adenauer-Haus, III/61: Adenauer's talk with Modibo Keita, June 7, 1962 (no. 268, 1186 n.11; cal.1962-06-07.mali).

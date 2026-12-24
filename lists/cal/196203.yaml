@@ -2314,11 +2314,18 @@ entries:
     date: '1962-03-05'
     place: brussels
     thread: european-community
-    also: [africa, trade]
+    also: [africa, trade, west-germany]
     follows:
       - cal.1962-02-06.european-community-7
-    c: The Six's ministers reach an accord in their Brussels session on the association.
-    n: '[[w.ddf-1962]], I, no. 44, 127 n.1. To check: *Le Monde*, Mar. 9, 1962, 16 (cited by [[w.ddf-1962]], I, 127 n.1). Check: the accord''s terms.'
+    c: The Six's ministers reach an accord in their Brussels session on the association.{1} Jansen informs missions of it.{2}
+    n: '[[w.ddf-1962]], I, no. 44, 127 n.1. [[w.akten-zur-auswartigen-politik]], no. 287, 1286 n.7. To check: *Le Monde*, Mar. 9, 1962, 16 (cited by [[w.ddf-1962]], I, 127 n.1). Check: the accord''s terms. Names: Jansen.'
+    src:
+      c: 20bebaf6
+      rows:
+        - 'w.ddf-1962 I, no. 44, 127 n.1: 1'
+        - 'w.akten-zur-auswartigen-politik no. 287, 1286 n.7: 2'
+    tags: [polity:de, name:josef-jansen]
+    aliases: [cal.1962-03-05.european-community-4]
   - id: cal.1962-03-05.testing-5
     when: Mar. 5
     date: '1962-03-05'
@@ -3054,6 +3061,24 @@ entries:
     also: [european-community, soviet-union]
     c: The French embassy at Vienna writes on Austria, European integration and trade with the East.
     n: '[[w.ddf-1962]], I, no. 195, 679 n.1. Dispatch 61/EU, not printed. Made public: [[w.ddf-1962]] (1998). Check: the place.'
+  - id: cal.1962-03-06.guinea
+    when: Mar. 6
+    date: '1962-03-06'
+    place: conakry
+    thread: guinea
+    also: [west-germany]
+    c: 'Schmidt, from Conakry: Guinea''s government has been told that, with the credit ceiling for infrastructure raised to DM 50 million, DM 25 million each for water supply and roads, German capital aid is used up for now; the wagons can have only a guarantee of supplier credits, too dear in interest for Guinea.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 254, 1131 n.5 (Schmidt''s report no. 182). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Schmidt.'
+    tags: [polity:gn, polity:de, name:michael-schmidt]
+  - id: cal.1962-03-06.lebanon
+    when: Mar. 6
+    date: '1962-03-06'
+    place: beirut
+    thread: lebanon
+    also: [israel, jordan, west-germany]
+    c: 'Schwarzmann, from Beirut: Lebanese press reports, not saying whether Israel diverts Jordan water in the demilitarized zone or pumps from the Sea of Galilee, speak of a casus belli; one article calls the uproar useless, pumping from the lake justifying no military countermeasures but being a legal matter among riparian states, on which no Arab state will negotiate.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 268, 1186 (report 268). Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Schwarzmann.'
+    tags: [polity:lb, polity:il, polity:jo, polity:de, name:hans-schwarzmann]
   - id: cal.1962-03-07.opinion-5
     when: Mar. 7
     date: '1962-03-07'
@@ -5879,9 +5904,15 @@ entries:
     place: belgrade
     thread: yugoslavia
     also: [west-germany, france]
-    c: Bock takes up his post as head of the Federal Republic's interest section at the French embassy in Belgrade.
-    n: '[[w.akten-zur-auswartigen-politik]], no. 97, 486 n.20. Names: Bock.'
-    tags: [name:bock]
+    c: Bock takes up his post as head of the Federal Republic's interest section at the French embassy in Belgrade.{1} He takes over from Lane.{2}
+    n: '[[w.akten-zur-auswartigen-politik]], no. 97, 486 n.20. [[w.akten-zur-auswartigen-politik]], no. 263, 1159 n.3. Names: Bock, Lane.'
+    src:
+      c: 54918c24
+      rows:
+        - 'w.akten-zur-auswartigen-politik no. 97, 486 n.20: 1'
+        - 'w.akten-zur-auswartigen-politik no. 263, 1159 n.3: 2'
+    tags: [name:hans-bock, polity:yu, polity:de, name:alexander-lane]
+    aliases: [cal.1962-03-12.yugoslavia-2]
   - id: cal.1962-03-12.european-community
     when: Mar. 12
     date: '1962-03-12'
@@ -11490,6 +11521,14 @@ entries:
     c: Born notes the organisations' far-reaching wishes, the Claims Conference's above all, cannot be met (by Finance estimate 8 to 10 billion marks more); aim at a rule fitting the Federal finances yet acceptable to the main organisations of the persecuted.
     n: '[[w.akten-zur-auswartigen-politik]], no. 224, 1010 n.2. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: VS-Bd. 5658 (V 2) (cited there). Names: Born. Check: the place.'
     tags: [name:karl-hans-born]
+  - id: cal.1962-03-24.european-community
+    when: Mar. 24
+    date: '1962-03-24'
+    place: brussels
+    thread: european-community
+    also: [trade]
+    c: 'The EEC Commission lays before the Council of Ministers its second memorandum on a work program for a common commercial policy: full liberalization under GATT in the long run toward GATT members and countries of like economic structure; a common quota policy toward others, after a transition national quotas giving way to quotas negotiated on the Commission''s proposal; and common defense against dumping and subsidies.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 257, 1138 n.3. Printed: Bulletin of the EEC 5/1962, 23–25 (cited by [[w.akten-zur-auswartigen-politik]], no. 257, 1138 n.3). Check: the place.'
   - id: cal.1962-03-25.cuba
     when: Mar. 25
     date: '1962-03-25'
@@ -12639,8 +12678,9 @@ entries:
     thread: austria
     also: [european-community, west-germany]
     c: Vienna. Schröder, with Lübke on the state visit, and Kreisky, Austria's Foreign Minister, talk at the Foreign Ministry from 3:30 to 4 in Kreisky's office with Fuchs and Schöner, then in a larger circle to 5:25. Kreisky recalls that his Bonn visit is still unreturned; Schröder says it should have been his predecessor's to return, but promises a visit in due course. Kreisky says he wants only an informative talk, there being hardly an open problem between the two countries that routine cannot settle.
-    n: '[[w.akten-zur-auswartigen-politik]], no. 138, 651. At the wider talk also, for Bonn, Herwarth, Janz, Jansen, Simon and Hille, and for Austria Steiner, Bielka-Karltreu, Wodak, Waldheim, Marquet, Standenat, Kirchschläger and Thalberg. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Schröder, Lübke, Kreisky, Fuchs, Schöner.'
-    tags: [name:schroder-gerhard, name:lubke-heinrich, name:kreisky-bruno, name:martin-fuchs, name:josef-schoner]
+    n: '[[w.akten-zur-auswartigen-politik]], no. 138, 651. At the wider talk also, for Bonn, Herwarth, Janz, Jansen, Simon and Hille, and for Austria Steiner, Bielka-Karltreu, Wodak, Waldheim, Marquet, Standenat, Kirchschläger and Thalberg. [[w.akten-zur-auswartigen-politik]], no. 291, 1298 n.10. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Schröder, Lübke, Kreisky, Fuchs, Schöner.'
+    tags: [name:schroder-gerhard, name:lubke-heinrich, name:kreisky-bruno, name:martin-fuchs, name:josef-schoner, polity:at, polity:de]
+    aliases: [cal.1962-03-27.austria-13]
     time_zone: Europe/Vienna
   - id: cal.1962-03-27.austria-2
     when: Mar. 27

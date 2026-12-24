@@ -2544,8 +2544,15 @@ entries:
     also: [france]
     follows:
       - cal.1962-04-02.egypt
-    c: The Cairo state court decides to free the French prisoners.
-    n: '[[w.ddf-1962]], I, no. 117, 380 n.3. Made public: [[w.ddf-1962]] (1998).'
+    c: The Cairo state court decides to free the French prisoners.{1} The four imprisoned French diplomats are released, removing the chief obstacle to normal relations.{2}
+    n: '[[w.ddf-1962]], I, no. 117, 380 n.3. [[w.akten-zur-auswartigen-politik]], no. 268, 1185 n.8. Made public: [[w.ddf-1962]] (1998). Check: the day of the release.'
+    src:
+      c: c839d61b
+      rows:
+        - 'w.ddf-1962 I, no. 117, 380 n.3: 1'
+        - 'w.akten-zur-auswartigen-politik no. 268, 1185 n.8: 2'
+    tags: [polity:uar, polity:fr]
+    aliases: [cal.1962-04-07.egypt-2]
   - id: cal.1962-04-07.africa
     when: Apr. 7
     date: '1962-04-07'
@@ -6598,6 +6605,15 @@ entries:
     c: The co-chairmen Dean and Zorin lay before the plenary a draft preamble for a treaty on general and complete disarmament, agreement on it being almost complete, with only two formulations still debated.
     n: '[[w.akten-zur-auswartigen-politik]], no. 192, 870 n.13. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Diesel, Geneva, Drahtbericht no. 238, VS-Bd. 4012 (302/11 8) (cited by AAPD, no. 192, 870 n.13). Names: Dean, Zorin.'
     tags: [name:dean-arthur-h, name:zorin-valerian]
+  - id: cal.1962-04-17.egypt
+    when: Apr. 17
+    date: '1962-04-17'
+    place: cairo
+    thread: egypt
+    also: [france, west-germany]
+    c: 'Gnodtke, from Cairo, on Egypt''s effort to end as soon as possible the break with France, five and a half years old, since the Suez war: it has removed the chief obstacle by freeing the diplomats and means to return sequestrated French property "within the briefest time"; press reports expect relations resumed by May, but observers doubt France will so quickly yield to so stormy a courtship.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 268, 1185 n.8. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Gnodtke.'
+    tags: [polity:uar, polity:fr, polity:de, name:gunter-gnodtke]
   - id: cal.1962-04-18.defense
     when: Apr. 18
     date: '1962-04-18'
@@ -7201,6 +7217,15 @@ entries:
     c: Steel tells Carstens that the British, on joining the Coal and Steel Community, are told the Six must first settle a common energy policy, on black Africa first their policy toward the associated states, and on political union first agree among themselves. Carstens answers that the Coal and Steel accession is a side question; what decides is accession to the EEC, being negotiated intensively.
     n: '[[w.akten-zur-auswartigen-politik]], no. 185, 837 n.1. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Carstens, note, Apr. 24, 1962, B 2 (Büro Staatssekretär), Bd. 74 (cited by AAPD, no. 185, 837 n.1). Names: Steel, Carstens.'
     tags: [name:steel-christopher-e, name:carstens-karl]
+  - id: cal.1962-04-19.guinea
+    when: Apr. 19
+    date: '1962-04-19'
+    place: bonn
+    thread: guinea
+    also: [west-germany]
+    c: 'Guinea''s economic delegation, in West Germany since Apr. 10, signs several agreements. Agreed during the visit: railway wagons to come within a general program to build up Guinea''s railways, an infrastructure project open to the remaining DM 25 million of German capital aid; Erdmann of the Economics Ministry writes Hecht of the steel construction association of it on May 14.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 254, 1131 nn.3 and 5. Printed: [[w.akten-zur-auswartigen-politik]], 1131 n.3, cites Bulletin 1962, 659. Check: the place. Names: Erdmann, Hecht.'
+    tags: [polity:gn, polity:de, name:erdmann, name:hans-hecht]
   - id: cal.1962-04-20.crime-and-hijacking-maheu
     when: Apr. 20
     date: '1962-04-20'
@@ -9750,7 +9775,7 @@ entries:
     thread: norway
     also: [european-community]
     c: Norway applies for membership of the Common Market.
-    n: '[[w.akten-zur-auswartigen-politik]], no. 276, 1228 n.5; [[w.akten-zur-auswartigen-politik]], no. 303, 1343 n.4; [[w.ddf-1962]], I, no. 89, 255 n.6. [[w.akten-zur-auswartigen-politik]], no. 214, 969 n.20 (the application of Apr. 28). [[w.akten-zur-auswartigen-politik]], no. 249, 1120 n.3. Made public: [[w.ddf-1962]] (1998). Check: the place. Check: DDF dates the application May 2.'
+    n: '[[w.akten-zur-auswartigen-politik]], no. 276, 1228 n.5; [[w.akten-zur-auswartigen-politik]], no. 303, 1343 n.4; [[w.ddf-1962]], I, no. 89, 255 n.6. [[w.akten-zur-auswartigen-politik]], no. 214, 969 n.20 (the application of Apr. 28). [[w.akten-zur-auswartigen-politik]], no. 249, 1120 n.3. [[w.akten-zur-auswartigen-politik]], no. 291, 1295 n.1. Made public: [[w.ddf-1962]] (1998). Check: the place. Check: DDF dates the application May 2.'
     tags: [polity:no, polity:eec]
     aliases: [cal.1962-04-28.european-community-2, cal.1962-05-02.norway]
   - id: cal.1962-04-28.soviet-union
@@ -9892,12 +9917,13 @@ entries:
     thread: european-community
     also: [britain]
     c: 'Macmillan''s talks in Washington end, a visit without special invitation, mostly on British entry. Macmillan: London cannot ignore its ties to the Commonwealth without shaking the whole edifice; Ball: no preferential system can go into the Common Market; Kennedy insists on the United States and the coming Europe working together to aid the southern hemisphere.{1} Grewe reports on May 8 that Kennedy again said Commonwealth preferences must be temporary, with a fixed end, warning of grave consequences for the United States and Latin America; a special solution for Austria, but no association.{2}'
-    n: '[[w.ddf-1962]], I, no. 137, 444 and n.4, the editors summing a Washington telegram of May 1. Alphand: the visit left the impression that Britain could accept only political cooperation, not a federal treaty (444). [[w.akten-zur-auswartigen-politik]], no. 206, 936 n.51. Made public: [[w.ddf-1962]] (1998). To check: Grewe, telegram no. 1401, VS-Bd. 2236 (I A 2) (cited by [[w.akten-zur-auswartigen-politik]], no. 206, 936 n.51). Names: Macmillan, Ball, Kennedy.'
+    n: '[[w.ddf-1962]], I, no. 137, 444 and n.4, the editors summing a Washington telegram of May 1. Alphand: the visit left the impression that Britain could accept only political cooperation, not a federal treaty (444). [[w.akten-zur-auswartigen-politik]], no. 206, 936 n.51. [[w.akten-zur-auswartigen-politik]], no. 291, 1299 n.12. Made public: [[w.ddf-1962]] (1998). To check: Grewe, telegram no. 1401, VS-Bd. 2236 (I A 2) (cited by [[w.akten-zur-auswartigen-politik]], no. 206, 936 n.51). Names: Macmillan, Ball, Kennedy.'
     src:
       c: 9dec334c
       rows:
         - 'w.ddf-1962 I, no. 137, 444 and n.4, the editors summing a Washington telegram of May 1: 1'
         - 'w.akten-zur-auswartigen-politik no. 206, 936 n.51: 2'
+        - 'w.akten-zur-auswartigen-politik no. 291, 1299 n.12: 1, 2'
     tags: [name:macmillan-harold, name:ball-george-w, name:kennedy-john-f, name:alphand-herve]
   - id: cal.1962-04-29.europe-and-the-alliance
     when: Apr. 29–May 1
