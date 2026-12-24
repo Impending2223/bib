@@ -1,0 +1,61 @@
+patch: frus-merge-check-1966-04-3
+by: merger, Sonnet
+ops:
+- add-words:
+    id: cal.1966-04-19.taiwan
+    after: end
+    words: The UN seat, the armed forces' morale and the succession are told apart.
+    text: '[FRUS 1964–68, XXX, doc. 142](https://history.state.gov/historicaldocuments/frus1964-68v30/d142)'
+- add-words:
+    id: cal.1966-04-25.india
+    after: end
+    words: The good effects of the troubles, the foundation and stability, and peace in the subcontinent are told apart.
+    text: '[FRUS 1964–68, XXV, doc. 325](https://history.state.gov/historicaldocuments/frus1964-68v25/d325)'
+- add-words:
+    id: cal.1966-04-18.soviet-union
+    after: end
+    words: The consular and air agreements and the Foreign Ministry's planning staff are told apart.
+    text: '[FRUS 1964–68, XIV, doc. 158](https://history.state.gov/historicaldocuments/frus1964-68v14/d158)'
+- edit:
+    id: cal.1966-04-25.south-asia-3
+    base: 5b24e7b8
+    kind: correct
+    set:
+      n: '[FRUS 1964–68, XXV, doc. 325](https://history.state.gov/historicaldocuments/frus1964-68v25/d325) (uncleared memorandum of conversation). Made public: FRUS 1964–68, XXV (2000). See [[cal.1966-04-25.india]]. Names: Mehta, Rusk, Indira Gandhi, Johnson, Woods, Shoaib. Check: whether Mehta met Shoaib, whom he would be happy to see. Check: that a further meeting took place before May 4.'
+- edit:
+    id: cal.1966-04-25.india-3
+    base: e63dc950
+    kind: correct
+    set:
+      n: '[FRUS 1964–68, XXV, doc. 325](https://history.state.gov/historicaldocuments/frus1964-68v25/d325) (paras. 8, 9). Made public: FRUS 1964–68, XXV (2000). See [[cal.1964-03-12.india]]. Names: Mehta, Rusk. XXV, doc. 325, has Mehta say an Indian chairman and majority would make the foundation easier to accept, not that it needs them.'
+- edit:
+    id: cal.1966-02-22.testing-npt
+    base: bc21c152
+    kind: correct
+    set:
+      c: 'As Chalfont tells NATO: Kosygin, harder than other Soviets, calls nuclear sharing the one "insuperable" obstacle to a non-proliferation treaty, impossible while NATO contemplates bringing West Germany closer to nuclear weapons, even by consultation, and rejects Britain''s view that nothing planned proliferates.'
+      n: 'Telegram from the Mission to NATO to the Department of State, [FRUS 1964–68, XI, doc. 121](https://history.state.gov/historicaldocuments/frus1964-68v11/d121) ("last week", Mar. 2). Made public: FRUS 1964–68, XI (1997). Names: Chalfont, Kosygin. Check: the day. Parted from the Papers, XI, doc. 122: the test ban, delivery vehicles and zones are told separately.'
+- add:
+    entry:
+      id: cal.1966-02-22.testing-npt-2
+      when: Feb. 22–24
+      date: '1966-02-22'
+      place: moscow
+      thread: testing-npt
+      also: [britain]
+      part_of: cal.1966-02-22.soviet-union-leadership
+      c: 'As Chalfont tells NATO, a blank wall on a test ban: Britain, eager to extend it underground, holds a small number of on-site inspections still necessary, the number open; the Soviets say monitoring must be external, and that insisting on international inspections on site blocks discussion, with no spark of interest in challenge inspections as Egypt and Sweden suggest, nor in any variation. On delivery vehicles they are extremely hard: a freeze is inspection without disarmament, and the only safe way is to abolish them.'
+      n: '[FRUS 1964–68, XI, doc. 122](https://history.state.gov/historicaldocuments/frus1964-68v11/d122) (paras. 1–2). Made public: FRUS 1964–68, XI (1997). Names: Chalfont. Check: the day.'
+      tags: [name:chalfont]
+- add:
+    entry:
+      id: cal.1966-02-22.testing-npt-3
+      when: Feb. 22–24
+      date: '1966-02-22'
+      place: moscow
+      thread: testing-npt
+      also: [britain]
+      part_of: cal.1966-02-22.soviet-union-leadership
+      c: 'Nuclear-free zones, discussed only briefly, by Chalfont''s account in answer to a Norwegian question at NATO: both sides agree zones in Latin America and Africa would be a useful step, but disagree completely on Central Europe, where Britain makes clear any progress must come in a general political settlement, German reunification included.'
+      n: '[FRUS 1964–68, XI, doc. 122](https://history.state.gov/historicaldocuments/frus1964-68v11/d122) (para. 3). Made public: FRUS 1964–68, XI (1997). Names: Chalfont. Check: the day.'
+      tags: [name:chalfont]

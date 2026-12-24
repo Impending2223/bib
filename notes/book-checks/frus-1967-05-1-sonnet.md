@@ -52,3 +52,4 @@ How the list was made: from the check against the page, each document's dated un
 ## People rows added (`sources/people.yaml`)
 
 tedla-bairu, george-paek, madam-pak, yi-pom-sok, yu-chin-san, so-min-ho, larry-eagleburger
+- XXIX, pt. 1, 116: identify "George Paek" and "Madam Pak" (their rows in `sources/people.yaml` carry the letter's forms only); "KCP" may be Kim Jong-pil's initials (from memory, unchecked).
