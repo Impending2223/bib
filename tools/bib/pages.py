@@ -32,7 +32,8 @@ STYLE:
     page's persons, Works' works, the Executive's offices, the Congresses' seats; else its anchors.
  2. A split follows the page's own structure: the calendar by quarter, then month (calsplit's names: cal1967Q1,
     cal1967-04); Names by surname range within a letter (names-ma-mc.html, labelled "Ma–Mc"); Works by letter;
-    the Executive by term, Congress by Congress (their h2 sections, packed in order to the fill); a thread's page by
+    the Executive by term, Congress by Congress (their h2 sections, packed in order to the fill; a term too large at
+    its h3s, the departments and the agencies; the departments too large between departments); a thread's page by
     date (a year, a quarter, a month: threads-china-leadership-1960Q1).
  3. Pointers: every link to an anchor on a page that is split goes to the part that holds it, from every page: the
     builders ask here (names_href, works_href), and route() rewrites the rest at the write (as calsplit.route does
@@ -492,17 +493,29 @@ def short(section):
 
 H3 = re.compile(r'<h3\b[^>]*\bid="([^"]+)"[^>]*>(.*?)</h3>', re.S)
 SHORT3 = re.compile(r'<h3\b[^>]*\bdata-short="([^"]+)"')
+UNIT = re.compile(r'<details\b[^>]*\bid="([^"]+)"[^>]*><summary><h4\b([^>]*)>(.*?)</h4>', re.S)
 PGCONT = re.compile(r'<h2 class="pgcont" id="[^"]*" data-of="([^"]+)"')
 
 
+def units4(section):
+    """[(offset, id, short label, label)] of a section's own top units under its h3s: the Executive's departments, each a
+    details whose summary holds an h4 (its bureaus, inside it, have none)."""
+    out = []
+    for m in UNIT.finditer(section):
+        label = TAGS.sub("", m.group(3)).strip()
+        sh = re.search(r'\bdata-short="([^"]+)"', m.group(2))
+        out.append((m.start(), m.group(1), sh.group(1) if sh else label, label))
+    return out
+
+
 def subcut(sid, label, section, starts):
-    """[(piece id, label, html)]: an h2 section too large for a page alone, cut at the h3s named (starts), each piece
-    after the first opened by the section's heading again, "continued", anchored pgc-<h3> (STYLE 2): the piece ids
+    """[(piece id, label, html)]: an h2 section too large for a page alone, cut at the h3s and the units under them
+    (units4) named (starts), each piece after the first opened by the section's heading again, "continued", anchored pgc-<h3> (STYLE 2): the piece ids
     'h2/h3' ('t196101/t196101-departments')."""
     if not starts:
         return [(sid, label, section)]
-    cuts = [(m.start(), m.group(1), TAGS.sub("", m.group(2)).strip()) for m in H3.finditer(section)
-            if m.group(1) in starts]
+    cuts = sorted([(m.start(), m.group(1), TAGS.sub("", m.group(2)).strip()) for m in H3.finditer(section)
+                   if m.group(1) in starts] + [(a, i, l) for a, i, _, l in units4(section) if i in starts])
     h = H2.match(section)
     sh = short(section) or label
     out = []
@@ -521,10 +534,20 @@ def subcut(sid, label, section, starts):
 
 def split_large(secs, target):
     """[(piece id, short label, bytes)]: the sections [(id, short label, html)] in order, one larger than the target
-    cut at its h3s, packed in order (the first piece holding what comes before its first h3)."""
+    cut at its h3s, packed in order (the first piece holding what comes before its first h3); one h3's part still
+    larger, and holding units of its own (units4: the departments), at those."""
     out = []
     for sid, lab, h in secs:
         ms = list(H3.finditer(h)) if len(h) > target else []
+        if len(ms) < 2 and len(h) > target and units4(h):
+            us = units4(h)
+            n = {i: (us[k + 1][0] if k + 1 < len(us) else len(h)) - (a if k else 0) for k, (a, i, _, _) in enumerate(us)}
+            name = {i: sh for _, i, sh, _ in us}
+            for j, run in enumerate(pack(list(n.items()), target)):
+                span = name[run[0]] + (f"–{name[run[-1]]}" if len(run) > 1 else "")
+                out.append((sid if j == 0 else f"{sid.split('/', 1)[0]}/{run[0]}",
+                            f"{lab}, {span}", sum(n[x] for x in run)))
+            continue
         if not ms:
             out.append((sid, lab, len(h)))
             continue
@@ -560,6 +583,8 @@ def pack(sizes, target, alone=()):
 def _slug(sid):
     if "/" in sid:                                      # a piece of a section: t196101/t196101-departments
         a, b = sid.split("/", 1)
+        if b.startswith(f"ex{a[1:]}-"):                 # a department: t196101/ex196101-defense
+            return f"{_slug(a)}-{b[len(a) + 2:]}"
         return f"{_slug(a)}-{b[len(a) + 1:] if b.startswith(a + '-') else _slug(b)}"
     m = re.match(r"^[a-z]+(\d{4})\d\d$", sid)          # t196101: 1961
     if m:
@@ -1062,6 +1087,10 @@ def propose(out, rows=None):
                 intro = max(intro, len(pre) + len(it) + len(post))
             target = int(budget(f"{fam}.html") * fill()) - intro
             parts += sections_parts(fam, split_large(secs, target), target)
+        held = set()                        # a section on one part only
+        for p in parts:
+            p["sections"] = [s for s in p["sections"] if not (s in held or held.add(s))]
+        parts = [p for p in parts if p["sections"]]
         kept = {p["page"] for keep, _ in groups if keep for p in keep}
         seen = set(kept)
         for p in parts:                     # a new part's page never a kept part's name

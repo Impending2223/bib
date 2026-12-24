@@ -156,11 +156,23 @@ def _mon_year(key):
     return f"{MONTHS[int(key[5:7]) - 1]} {key[:4]}" if re.match(r"^\d{4}-\d\d$", key) else key
 
 
+def _scores(key):
+    from . import scores
+    return scores.title(key)
+
+
+def _boxscore(key):
+    from . import boxscores
+    return boxscores.title(key)
+
+
 KINDS = {
     "executive": lambda k: f"Executive Branch, {fmt(k)}",                       # executive.py
     "congress": lambda k: f"{ordinal(k)} Congress at its opening",              # congress.py
     "committees": lambda k: f"Leaders and committees, {ordinal(k)} Congress",   # committee_rosters.py via congress.py
     "religion": lambda k: f"Religion of Members, {ordinal(k)} Congress",        # religion.py
+    "scores": lambda k: _scores(k),                                            # scores.py
+    "boxscore": lambda k: _boxscore(k),                                        # boxscores.py
     "election": _election,                     # congress.election_day: the electors, Congress, the State elections
     "governors": lambda k: f"Governors, {fmt(k)}",                              # governors.py
     "legislatures": lambda k: f"State legislatures {k}",                        # legislatures.py

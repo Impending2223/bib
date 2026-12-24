@@ -687,14 +687,17 @@ entries:
     date: '1965-02-03'
     thread: china-foreign
     also: [cuba]
-    c: Deng Xiaoping 邓小平, with Peng Zhen 彭真 and others, welcomes at the airport the delegation of the Cuban United Party of the Socialist Revolution under Guevara 格瓦拉, member of its national leading committee and secretary of its Secretariat 书记处.
-    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1845 (Feb. 3, 1965); [[w.peng-zhen-nianpu-1902]], IV, 396 (Feb. 3, 1965; Peng Zhen, with Deng Xiaoping and others, at the airport welcoming the Cuban delegation under Ernesto Che Guevara, secretary of the Secretariat of the United Party of the Socialist Revolution). The words: 中午 (III, 1845). Made public: [[w.deng-xiaoping-nianpu-1904]], III, 1845 (2009; marking not seen). Names: Deng Xiaoping, Peng Zhen, Guevara.'
+    c: Deng Xiaoping 邓小平, with Peng Zhen 彭真 and others, welcomes at the airport the delegation of the Cuban United Party of the Socialist Revolution under Guevara 格瓦拉, member of its national leading committee and secretary of its Secretariat 书记处.{1} Kang Sheng 康生 is with them.{2}
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1845 (Feb. 3, 1965); [[w.peng-zhen-nianpu-1902]], IV, 396 (Feb. 3, 1965; Peng Zhen, with Deng Xiaoping and others, at the airport welcoming the Cuban delegation under Ernesto Che Guevara, secretary of the Secretariat of the United Party of the Socialist Revolution); [[w.kang-sheng-nianpu]], 361 (the welcome). The words: 中午 (III, 1845). Made public: [[w.deng-xiaoping-nianpu-1904]], III, 1845 (2009; marking not seen). To check: Xinhua report of 1965-02-03 (新华社讯), cited by [[w.kang-sheng-nianpu]], 361 n.1749. Names: Deng Xiaoping, Peng Zhen, Guevara, Kang Sheng.'
     src:
-      c: 6435c286
+      c: 6cc13262
       rows:
-        - 'w.deng-xiaoping-nianpu-1904 III, 1845: all'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1845: 1'
         - 'w.peng-zhen-nianpu-1902 IV, 396: ?'
-    tags: [polity:prc, name:deng-xiaoping, name:peng-zhen, name:guevara-ernesto]
+        - 'w.kang-sheng-nianpu 361: 2'
+        - 'w.kang-sheng-nianpu 361: ?'
+        - 'via w.kang-sheng-nianpu 361 n.1749: 1, 2'
+    tags: [polity:prc, name:deng-xiaoping, name:peng-zhen, name:guevara-ernesto, name:kang-sheng]
     time_range:
       - 1965-02-03T04:00Z
       - 1965-02-03T06:00Z
@@ -813,16 +816,17 @@ entries:
     place: paris
     thread: france
     also: [economy]
-    c: 'De Gaulle''s press conference at the Élysée: the gold exchange standard to give way to the gold standard; other countries invited to follow France and turn surplus dollars into gold.{1} Ball to Dillon by telephone: "a lot of very angry Congressmen and Senators."{2} He also speaks of incomes policy, the crisis of the United Nations and Franco-German relations.{3}'
-    n: '[[w.gavin-gold-dollars-and-power]], 120–24; [[w.gaulle-discours-et-messages-vol]], xxiv; [[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, Feb. 4, 1965. To check: Ball to Dillon, Feb. 4, 1965, Ball Papers, LBJ Library (cited by [[w.gavin-gold-dollars-and-power]], 124 n.29); de Gaulle, *Discours et messages*, IV (cited by [[w.gavin-gold-dollars-and-power]], 75 n.50). Check: the text of the press conference. Names: de Gaulle, Ball, Dillon.'
+    c: 'De Gaulle''s press conference at the Élysée: the gold exchange standard to give way to the gold standard; other countries invited to follow France and turn surplus dollars into gold.{1} Ball to Dillon by telephone: "a lot of very angry Congressmen and Senators."{2} He also speaks of incomes policy, the crisis of the United Nations and Franco-German relations.{3} He calls North Africa''s relations with France very favorable and the Middle East''s promising; he was satisfied by his meeting in London with Wilson, whom he hopes to receive in Paris, and says a tunnel would bring England much nearer.{4}'
+    n: '[[w.gavin-gold-dollars-and-power]], 120–24; [[w.gaulle-discours-et-messages-vol]], xxiv; [[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, Feb. 4, 1965. [[w.gaulle-discours-et-messages-vol]], 342–43. To check: Ball to Dillon, Feb. 4, 1965, Ball Papers, LBJ Library (cited by [[w.gavin-gold-dollars-and-power]], 124 n.29); de Gaulle, *Discours et messages*, IV (cited by [[w.gavin-gold-dollars-and-power]], 75 n.50). Check: the text of the press conference. Names: de Gaulle, Ball, Dillon, Wilson.'
     src:
-      c: 7548ea93
+      c: 9a1cf6d8
       rows:
         - 'w.gavin-gold-dollars-and-power 120–24: 1, 2'
         - 'via w.gavin-gold-dollars-and-power 124 n.29: 2'
         - 'w.gaulle-discours-et-messages-vol xxiv: 1, 2'
         - 'w.gaulle-lettres-notes-et-carnets-2 Aide-mémoire chronologique, Feb. 4, 1965: 3'
-    tags: [name:de-gaulle-charles, name:ball-george-w, name:dillon-c-douglas, a:polity:fr]
+        - 'w.gaulle-discours-et-messages-vol 342–43: 4'
+    tags: [name:de-gaulle-charles, name:ball-george-w, name:dillon-c-douglas, a:polity:fr, name:wilson-harold]
     short: de Gaulle on gold
     time_range:
       - 1965-02-04T08:00Z
@@ -1008,10 +1012,10 @@ entries:
     also: [cuba, china-liu, china-foreign]
     follows:
       - cal.1965-02-04.china-leadership
-    c: Zhou, with Liu Shaoqi, Deng Xiaoping and others, meets the delegation of the Cuban United Party of the Socialist Revolution under Ernesto Guevara, Secretariat member.{1}
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 706 (Feb. 4, 1965); [[w.zhou-enlai-waijiao-huodong]], 435 (Feb. 4, 1965; evening; Zhou, with Liu Shaoqi and Deng Xiaoping, meets the delegation and gives a banquet for it); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 614 (Feb. 4, 6, 7 and 8, 1965; Liu, with Deng Xiaoping and others, holds talks with the Cuban United Party of the Socialist Revolution delegation, made up of Ernesto Guevara, Emilio Aragonés Navarro and Osmany Cienfuegos Gorriarán, members of the National Directorate); [[w.deng-xiaoping-nianpu-1904]], III, 1845 (Feb. 4, 6, 7 and 8, 1965; Deng with Liu Shaoqi and others in talks with Guevara''s party); [[w.peng-zhen-nianpu-1902]], IV, 396 (Feb. 4, 1965, evening; Peng Zhen, with Liu Shaoqi, Zhou Enlai and Deng Xiaoping, meets and gives a dinner for Guevara''s delegation); [[w.chen-yi-nianpu]], 1083 (Feb. 4, 1965, evening; Liu Shaoqi, Zhou and Deng Xiaoping meet Guevara, Emilio Aragonés Navarro and Osmany Cienfuegos and give them a banquet, Chen Yi present). Made public: 1993. The order: after [[cal.1965-02-04.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 706, its order on the page). Names: Zhou Enlai, Liu Shaoqi, Deng Xiaoping, Guevara.'
+    c: Zhou, with Liu Shaoqi, Deng Xiaoping and others, meets the delegation of the Cuban United Party of the Socialist Revolution under Ernesto Guevara, Secretariat member.{1} Kang Sheng 康生 attends the dinner that evening.{2}
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 706 (Feb. 4, 1965); [[w.zhou-enlai-waijiao-huodong]], 435 (Feb. 4, 1965; evening; Zhou, with Liu Shaoqi and Deng Xiaoping, meets the delegation and gives a banquet for it); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 614 (Feb. 4, 6, 7 and 8, 1965; Liu, with Deng Xiaoping and others, holds talks with the Cuban United Party of the Socialist Revolution delegation, made up of Ernesto Guevara, Emilio Aragonés Navarro and Osmany Cienfuegos Gorriarán, members of the National Directorate); [[w.deng-xiaoping-nianpu-1904]], III, 1845 (Feb. 4, 6, 7 and 8, 1965; Deng with Liu Shaoqi and others in talks with Guevara''s party); [[w.peng-zhen-nianpu-1902]], IV, 396 (Feb. 4, 1965, evening; Peng Zhen, with Liu Shaoqi, Zhou Enlai and Deng Xiaoping, meets and gives a dinner for Guevara''s delegation); [[w.chen-yi-nianpu]], 1083 (Feb. 4, 1965, evening; Liu Shaoqi, Zhou and Deng Xiaoping meet Guevara, Emilio Aragonés Navarro and Osmany Cienfuegos and give them a banquet, Chen Yi present); [[w.kang-sheng-nianpu]], 361 (the dinner). Made public: 1993. The order: after [[cal.1965-02-04.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 706, its order on the page). To check: Xinhua report of 1965-02-04 (新华社讯), cited by [[w.kang-sheng-nianpu]], 361 n.1749. Names: Zhou Enlai, Liu Shaoqi, Deng Xiaoping, Guevara, Kang Sheng.'
     src:
-      c: 8ca52437
+      c: c61fc157
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 706: ?'
         - 'w.zhou-enlai-waijiao-huodong 435: 1'
@@ -1019,7 +1023,10 @@ entries:
         - 'w.deng-xiaoping-nianpu-1904 III, 1845: 1'
         - 'w.peng-zhen-nianpu-1902 IV, 396: ?'
         - 'w.chen-yi-nianpu 1083: ?'
-    tags: [name:zhou-enlai, name:liu-shaoqi, name:deng-xiaoping, name:guevara-ernesto, polity:prc, polity:cu, vis:only:prc+cu]
+        - 'w.kang-sheng-nianpu 361: 2'
+        - 'w.kang-sheng-nianpu 361: ?'
+        - 'via w.kang-sheng-nianpu 361 n.1749: 1, 2'
+    tags: [name:zhou-enlai, name:liu-shaoqi, name:deng-xiaoping, name:guevara-ernesto, polity:prc, polity:cu, vis:only:prc+cu, name:kang-sheng]
     time_range:
       - 1965-02-04T11:00Z
       - 1965-02-04T14:00Z
@@ -1117,6 +1124,52 @@ entries:
     c: 'Albany, N.Y. McKeon, the Democratic State chairman, on Travia''s election: "a down payment on a Rockefeller-Wagner sellout of the people," the sellout the Governor''s sales tax.'
     n: '[[w.smith-on-his-own-terms]], 462. See [[cal.1965-02-04.legislatures-ny]]. Names: McKeon, Travia, Rockefeller, Wagner. Check: the day.'
     tags: [state:ny, name:travia-anthony-j, name:rockefeller-nelson, name:wagner-robert-f-jr, name:william-mckeon, a:place:albany]
+  - id: cal.1965-02-04.economy
+    when: Feb. 4
+    date: '1965-02-04'
+    place: paris
+    thread: france
+    also: [economy, jobs-and-wages]
+    part_of: cal.1965-02-04.europe-and-the-alliance-france
+    c: 'Press conference, on incomes policy: the state must guide the economy, neither laissez-faire nor communism; the Plan sets objectives; national income to be divided among consumption, investment, public spending, equipment, debts and aid, never beyond what is earned; every category (profits, wages, farm incomes, services, social benefits) to advance with the whole, stability having ended inflation; Government and Parliament decide, after consulting the Plan Commissions, the Economic and Social Council and the regional commissions.'
+    n: '[[w.gaulle-discours-et-messages-vol]], 326–30. Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
+  - id: cal.1965-02-04.economy-gold
+    when: Feb. 4
+    date: '1965-02-04'
+    place: paris
+    thread: economy-gold
+    also: [france, european-community]
+    follows:
+      - cal.1965-02-04.economy
+    part_of: cal.1965-02-04.europe-and-the-alliance-france
+    c: 'Press conference, on money: the gold exchange standard, begun at Genoa in 1922, no longer fits; the Six''s gold equals the American; America runs into debt for nothing, paying with dollars it alone issues, its yearly deficit sending capital abroad and taking over firms in some countries. Exchange to rest on gold, each monetary zone balancing its payments in metal; the change to be worked out in the IMF and the Committee of Ten, the Six framing a system of their own. France ready to take an active part.'
+    n: '[[w.gaulle-discours-et-messages-vol]], 330–34. The order: after [[cal.1965-02-04.economy]], the order of the questions as the volume prints them. Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
+  - id: cal.1965-02-04.united-nations
+    when: Feb. 4
+    date: '1965-02-04'
+    place: paris
+    thread: united-nations
+    also: [france, congo]
+    follows:
+      - cal.1965-02-04.economy-gold
+    part_of: cal.1965-02-04.europe-and-the-alliance-france
+    c: 'Press conference, on the United Nations'' crisis: the Charter gave the right to act to the Security Council alone; under Korea, Suez, Hungary and Soviet vetoes the Assembly took the power to use force in 1950, the then Secretary-General was led to set himself up as a higher authority, and the organization meddled in the Congo at great cost, as a great power wished. France will not pay. Return to the Charter: Washington, Moscow, London, Peking and Paris to agree, best at Geneva; France ready.'
+    n: '[[w.gaulle-discours-et-messages-vol]], 334–37. The order: after [[cal.1965-02-04.economy-gold]], the order of the questions as the volume prints them. Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
+  - id: cal.1965-02-04.europe-and-the-alliance-2
+    when: Feb. 4
+    date: '1965-02-04'
+    place: paris
+    thread: europe-and-the-alliance
+    also: [france, west-germany, soviet-union]
+    follows:
+      - cal.1965-02-04.united-nations
+    part_of: cal.1965-02-04.europe-and-the-alliance-france
+    c: 'Press conference, on Germany: the European problem above all. France''s three questions: that Germany be a sure factor of progress and peace; on that condition, reunification; by what way. Neither camp''s ideology or force will settle it, only the European peoples, who would examine, settle and guarantee it: Russia to leave totalitarian constraint, its satellites to play their part, Germany to accept frontiers and arms agreed with all its neighbors, the Six to organize politically and in defense; Europe from the Atlantic to the Urals.'
+    n: '[[w.gaulle-discours-et-messages-vol]], 338–42. The order: after [[cal.1965-02-04.united-nations]], the order of the questions as the volume prints them. Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
   - id: cal.1965-02-05.civil-rights-the-executive
     when: Feb. 5
     date: '1965-02-05'
@@ -1837,7 +1890,7 @@ entries:
     place: pleiku
     thread: vietnam
     c: 'Pleiku.{1} Before dawn the Viet Cong attack the American advisers'' compound and the Camp Holloway airfield: 7 Americans killed, 109 wounded, by the first count;{2} aircraft destroyed.{3} McGeorge Bundy, in Saigon since Feb. 4, and Taylor recommend reprisal;{4} the NSC, meeting the evening of Feb. 6 in Washington, approves.{5} Flaming Dart: of four army barracks in southern North Vietnam, Navy planes from the carriers hit Đồng Hới, the others weathered in;{6} Feb. 8, South Vietnamese planes, with American cover, strike Chấp Lễ.{7} Johnson orders American dependents home.{8} Check the final count.{9} In Westmoreland''s command post at Saigon, with Alexis Johnson and Westmoreland, Bundy and Taylor telephone Vance to recommend the strikes; Taylor gets Acting Prime Minister Nguyễn Xuân Oánh''s assent.{10} Bundy and Westmoreland fly to Pleiku; Nguyễn Khánh, meeting them there, endorses the reprisal.{11} Johnson''s statement: "We have no choice now but to clear the decks"; a Hawk air defense battalion ordered to South Vietnam.{12} Humphrey, in Minnesota, misses the NSC.{13}'
-    n: '"[Record of the Fifth Contact between Premier Zhou and Vice Premier Chen Yi and Kosygin (1)](https://digitalarchive.umd.edu/document/165487)" (Feb. 10, 1965), PRC FMA 109-03957-06, 121–135, trans. Stephen Mercado, Wilson Center Digital Archive (Zhou to Kosygin, Feb. 10: on the 8th South Vietnamese planes crossed the line with Johnson''s assent, the White House announcing it; Nguyễn Cao Kỳ flew one himself from Đà Nẵng and was lightly wounded, hit in four places; Peking knew of it only on the night of the 9th; Chấp Lễ not named). Statement by the President Upon Ordering Withdrawal of American Dependents from South Viet-Nam, [1965 Pub. Papers 153](https://www.govinfo.gov/content/pkg/PPP-1965-book1/pdf/PPP-1965-book1.pdf#page=229) (Feb. 7, 1965). FRUS 1964–68, II, docs. [76](https://history.state.gov/historicaldocuments/frus1964-68v02/d76), [77](https://history.state.gov/historicaldocuments/frus1964-68v02/d77), [78](https://history.state.gov/historicaldocuments/frus1964-68v02/d78), [79](https://history.state.gov/historicaldocuments/frus1964-68v02/d79), [80](https://history.state.gov/historicaldocuments/frus1964-68v02/d80), [87](https://history.state.gov/historicaldocuments/frus1964-68v02/d87). [[w.gibbons-u-s-government-and]], III, 60–64 (the attack; Bundy and Taylor for reprisal; the NSC, Feb. 6; four barracks, one struck); [[w.staaveren-gradual-failure]], 9–18; [[w.frankum-like-rolling-thunder]], 15–17 (the attack on Camp Holloway; Flaming Dart, Đồng Hới struck, the rest weathered out; Chấp Lễ, Feb. 8); [[w.vietnam-victory-in-vietnam]], 142–43 (the attack on the airfield and Camp Holloway; Flaming Dart on Hồ Xá and Đồng Hới, 143); [[w.drea-mcnamara-clifford-and-the-2011]], 56 (the attack; Bundy and Taylor for reprisal; the President''s approval the evening of Feb. 6; one barracks hit, the rest weathered out; the next day''s strikes); [[w.cosmas-joint-chiefs-of-staff-2012]], 213–214 (the attack; the recommendation; the NSC; the dependents); [[w.marolda-united-states-navy-and]], 495–97 (the attack; the reprisal authorized; Flaming Dart; Chấp Lễ; the dependents); [[w.anthony-war-in-northern-laos]], 156 (the attack, 7 killed and 109 wounded; the recommendation; the NSC''s approval); [[w.nguyen-hanois-war]], 74–75 (the attack); [[w.asselin-hanois-road-to-the]], 206 (the same); [[w.johnson-vantage-point]], 124–26 (the reprisal approved, one target struck, the others weathered in; the dependents ordered home); [[w.dallek-flawed-giant]], 247–48 (eight advisers killed, 247; one of four targets hit, 248); [[w.preston-war-council]], 172–73, 175–76 (the attack; Bundy''s calls to Vance urging the strikes; Bundy, Taylor and Westmoreland at Pleiku that day); [[w.mcnamara-in-retrospect]], ch. 7 at nn.1–3 (Bundy in Saigon; his recommendation; the reprisal). [[w.logevall-choosing-war]], 324–27 (the attack, 8 killed and 126 wounded, ten aircraft destroyed, 324; Bundy''s call; the NSC of Feb. 6, the four targets; the dependents, 327); [[w.moyar-triumph-forsaken]], 353 (seven Americans killed, more than a hundred wounded, twenty-five aircraft hit; the NSC; Flaming Dart against Đồng Hới); [[w.branch-pillar-of-fire]], 581–82; [[w.bird-color-of-truth]], 306–07 (the attack; Bundy back the same day for reprisal); [[w.bernstein-guns-or-butter]], 344–45 (the night of Feb. 6–7; Bundy with Taylor and Westmoreland, the "streetcar"; Flaming Dart); [[w.taylor-swords-and-plowshares]], 335–36 (the attack, over a hundred wounded, aircraft destroyed or damaged; Bundy and Taylor to Vance by telephone from Westmoreland''s command post; Oánh''s concurrence; forty-five Navy planes on Đồng Hới the same day; twenty-four South Vietnamese the next on Chấp Lễ; the dependents out within ten days); [[w.nixon-rn]], 271 (the barracks near Pleiku shelled; Johnson''s statement, "We have no choice now but to clear the decks"; the retaliatory raids ordered); [[w.solberg-hubert-humphrey]], 270 (Bundy''s and Taylor''s cables urging prompt reprisal by bombing the North; the council of Feb. 6; Humphrey away in Minnesota); [[w.barrett-uncertain-warriors]], 17–18 (the NSC meetings after Pleiku, Mansfield at them on two consecutive days, for negotiating; Johnson: "I just don''t think you can stand still and take this kind of thing"; not the evening of Feb. 6 or the approval); [[w.zaroulis-who-spoke-up]], 33 (the attack at Pleiku; Bundy telephones Johnson to urge a strike; forty-nine Navy fighter-bombers hit Đồng Hới within twelve hours; Kỳ''s planes delayed by weather, strike the next day); [[w.albert-little-giant-1990]], 297–98 (the attack on the outpost at Pleiku; two hours after it Johnson orders reprisal raids on targets in the North; the page has "February 6, 1964" and nine Americans killed; not the airfield, the aircraft, Bundy, Taylor or the dependents); [[w.lich-su-khang-chien-chong-my]], III, 397–98 (the night of Feb. 6–7, sappers against the Cù Hanh airfield and Camp Holloway; the Second Regiment, Region 5''s, against Dương Liễu, Bình Định); [[w.lich-su-khang-chien-chong-my]], III, 403–04 (Flaming Dart I against Vĩnh Linh and Đồng Hới, Feb. 7; the Air Defense–Air Force on alert from the early morning); [[w.lich-su-khang-chien-chong-my]], III, 403–05 (Holloway the "sensitive" event, the pretext; Flaming Dart I on Vĩnh Linh and Đồng Hới, Feb. 7: the Air Defense–Air Force command on alert from early morning on the Politburo''s and the Central Military Party Committee''s order; at 1:53 p.m. the radar of Company 2, Regiment 290 (Lương Hữu Sắt, Nguyễn Đặng Tuất), picks up the first flight, from the Phú Hội dunes; the guns of the 325th and 341st Divisions, two patrol boats at Nhật Lệ and the militia fire. Feb. 8, American aircraft with the South Vietnamese air force under Nguyễn Cao Kỳ strike Hồ Xá, Vĩnh Linh, and Đồng Hới); [[w.khoo-collateral-damage]], 24 (the NLF raid on the air base at Pleiku, Feb. 7: 8 Americans killed, 120 wounded; reprisal raids north of the 17th parallel); [[w.taylor-swords-and-plowshares]], 335; [[w.westmoreland-soldier-reports]], 115 (the meeting in the operations room); [[w.preston-war-council]], 173 (the calls to Vance); [[w.westmoreland-soldier-reports]], 116; [[w.preston-war-council]], 175 (Bundy, Taylor and Westmoreland at Pleiku the day of the attack); [[w.nixon-rn]], 271 (the words); [[w.solberg-hubert-humphrey]], 270; [[w.gaulle-discours-et-messages-vol]], xxiv; [[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, Feb. 7, 1965. [[w.westmoreland-soldier-reports]], 115–16, 118 (the attack; Bundy, Taylor and U. Alexis Johnson in Westmoreland''s operations room, Bundy''s call to the White House; Westmoreland, Bundy and Khánh at Pleiku; the strikes on Đồng Hới, and Chấp Lễ the next day; the dependents); [[w.gaulle-discours-et-messages-5]], Feb. 21, 1966, on Vietnam, n.32. [[w.buchanan-greatest-comeback]], 23–24 (the attack at Pleiku). Check: Branch gives eight killed, more than a hundred wounded, ten aircraft destroyed (581). Check: Bird, 306, gives eight Americans killed and 126 wounded, at 2 a.m. Check: Bernstein, 344, gives eight Americans killed, a hundred wounded and ten aircraft destroyed. Check: Humphrey has an ad hoc meeting in the Cabinet Room "the first weekend of February 1965," Ball, Stevenson and he against the bombing (319); FRUS''s lists of those present (II, docs. 76–78, 80–81) name neither Humphrey nor Stevenson, and give Ball for a retaliatory strike (doc. 77); McNamara''s record has the President asking the Vice President to the meeting of the evening of Feb. 6 (doc. 78). Check: Taylor gives eight Americans killed ([[w.taylor-swords-and-plowshares]], 335). Check: Barrett, 17–18, has Mansfield attend the NSC meetings after Pleiku on two consecutive days and say, "I would negotiate. I would not hit back.". Check: [[w.logevall-choosing-war]], 324, has 8 killed, 126 wounded, ten aircraft destroyed; [[w.khoo-collateral-damage]], 24, 8 killed, 120 wounded. Check: the volume''s chronology dates the first American raids on North Vietnam Feb. 6. Check: Buchanan, 23–24, dates the attack Feb. 6 and counts eight dead, 126 wounded and ten aircraft destroyed. To check: [[w.pentagon-papers]]; [[w.kahin-intervention]]; [[w.berman-planning-a-tragedy]]; [[w.khong-analogies-at-war]]; [[w.vandemark-into-the-quagmire]]; [[w.mcmaster-dereliction-of-duty-1997]]; [[w.goldstein-lessons-in-disaster]]; [[w.gardner-pay-any-price]]; [[w.kaiser-american-tragedy]]; [[w.thompson-rolling-thunder]]; [[w.clodfelter-limits-of-air-power]]; [[w.pribbenow-rolling-thunder-and-linebacker]]; [[w.cooper-lost-crusade]]; [*New York Times*, Feb. 7, 1965](https://timesmachine.nytimes.com/timesmachine/1965/02/07/issue.html), at 1 (cited by [[w.branch-pillar-of-fire]], 581); [[w.karnow-vietnam]], 427–28 (cited by [[w.branch-pillar-of-fire]], 581); [[w.mcnamara-in-retrospect]], 170–71 (cited by [[w.branch-pillar-of-fire]], 581); [*New York Times*, Feb. 8, 1965](https://timesmachine.nytimes.com/timesmachine/1965/02/08/issue.html), at 14 (cited by [[w.branch-pillar-of-fire]], 582); [[w.sagar-major-political-events-in]], 70 (cited by [[w.khoo-collateral-damage]], 24 n.92); [[w.smith-international-history-of-the-1991]], 31 (cited by [[w.khoo-collateral-damage]], 24 n.94). See [[cal.1964-11-01.vietnam]]; [[cal.1964-12-24.vietnam]]; [[cal.1965-01-27.vietnam]]. Check: Frankum, 15, gives 8 Americans killed, 128 wounded; Cosmas, 213, 8 killed, 108 wounded, 20 aircraft damaged or destroyed. Check: Marolda, 495, gives eight killed and 109 wounded. Names: McGeorge Bundy, Taylor, Johnson, Westmoreland, Humphrey, U. Alexis Johnson, Vance, Nguyễn Xuân Oánh, Nguyễn Khánh. Check: *Victory in Vietnam* credits the 409th Sapper Battalion: 100 killed and 20 aircraft destroyed (142). Check: Asselin, 206, has a Special Forces camp attacked, eight Americans killed, more than a hundred wounded. Check: Johnson gives eight Americans killed outright and one later, more than a hundred wounded, five aircraft destroyed and fifteen damaged; the NSC met at 7:45 p.m., Feb. 6 (124). Check: Van Staaveren, 9, gives one American killed and twenty-four wounded at the advisers'' compound, seven killed and 104 wounded at Camp Holloway. Check: Gibbons, III, 60, gives eight Americans killed and 60 or more wounded. Check: Westmoreland gives eight Americans killed and five aircraft destroyed (115).'
+    n: '"[Record of the Fifth Contact between Premier Zhou and Vice Premier Chen Yi and Kosygin (1)](https://digitalarchive.umd.edu/document/165487)" (Feb. 10, 1965), PRC FMA 109-03957-06, 121–135, trans. Stephen Mercado, Wilson Center Digital Archive (Zhou to Kosygin, Feb. 10: on the 8th South Vietnamese planes crossed the line with Johnson''s assent, the White House announcing it; Nguyễn Cao Kỳ flew one himself from Đà Nẵng and was lightly wounded, hit in four places; Peking knew of it only on the night of the 9th; Chấp Lễ not named). Statement by the President Upon Ordering Withdrawal of American Dependents from South Viet-Nam, [1965 Pub. Papers 153](https://www.govinfo.gov/content/pkg/PPP-1965-book1/pdf/PPP-1965-book1.pdf#page=229) (Feb. 7, 1965). FRUS 1964–68, II, docs. [76](https://history.state.gov/historicaldocuments/frus1964-68v02/d76), [77](https://history.state.gov/historicaldocuments/frus1964-68v02/d77), [78](https://history.state.gov/historicaldocuments/frus1964-68v02/d78), [79](https://history.state.gov/historicaldocuments/frus1964-68v02/d79), [80](https://history.state.gov/historicaldocuments/frus1964-68v02/d80), [87](https://history.state.gov/historicaldocuments/frus1964-68v02/d87). [[w.gibbons-u-s-government-and]], III, 60–64 (the attack; Bundy and Taylor for reprisal; the NSC, Feb. 6; four barracks, one struck); [[w.staaveren-gradual-failure]], 9–18; [[w.frankum-like-rolling-thunder]], 15–17 (the attack on Camp Holloway; Flaming Dart, Đồng Hới struck, the rest weathered out; Chấp Lễ, Feb. 8); [[w.vietnam-victory-in-vietnam]], 142–43 (the attack on the airfield and Camp Holloway; Flaming Dart on Hồ Xá and Đồng Hới, 143); [[w.drea-mcnamara-clifford-and-the-2011]], 56 (the attack; Bundy and Taylor for reprisal; the President''s approval the evening of Feb. 6; one barracks hit, the rest weathered out; the next day''s strikes); [[w.cosmas-joint-chiefs-of-staff-2012]], 213–214 (the attack; the recommendation; the NSC; the dependents); [[w.marolda-united-states-navy-and]], 495–97 (the attack; the reprisal authorized; Flaming Dart; Chấp Lễ; the dependents); [[w.anthony-war-in-northern-laos]], 156 (the attack, 7 killed and 109 wounded; the recommendation; the NSC''s approval); [[w.nguyen-hanois-war]], 74–75 (the attack); [[w.asselin-hanois-road-to-the]], 206 (the same); [[w.johnson-vantage-point]], 124–26 (the reprisal approved, one target struck, the others weathered in; the dependents ordered home); [[w.dallek-flawed-giant]], 247–48 (eight advisers killed, 247; one of four targets hit, 248); [[w.preston-war-council]], 172–73, 175–76 (the attack; Bundy''s calls to Vance urging the strikes; Bundy, Taylor and Westmoreland at Pleiku that day); [[w.mcnamara-in-retrospect]], ch. 7 at nn.1–3 (Bundy in Saigon; his recommendation; the reprisal). [[w.logevall-choosing-war]], 324–27 (the attack, 8 killed and 126 wounded, ten aircraft destroyed, 324; Bundy''s call; the NSC of Feb. 6, the four targets; the dependents, 327); [[w.moyar-triumph-forsaken]], 353 (seven Americans killed, more than a hundred wounded, twenty-five aircraft hit; the NSC; Flaming Dart against Đồng Hới); [[w.branch-pillar-of-fire]], 581–82; [[w.bird-color-of-truth]], 306–07 (the attack; Bundy back the same day for reprisal); [[w.bernstein-guns-or-butter]], 344–45 (the night of Feb. 6–7; Bundy with Taylor and Westmoreland, the "streetcar"; Flaming Dart); [[w.taylor-swords-and-plowshares]], 335–36 (the attack, over a hundred wounded, aircraft destroyed or damaged; Bundy and Taylor to Vance by telephone from Westmoreland''s command post; Oánh''s concurrence; forty-five Navy planes on Đồng Hới the same day; twenty-four South Vietnamese the next on Chấp Lễ; the dependents out within ten days); [[w.nixon-rn]], 271 (the barracks near Pleiku shelled; Johnson''s statement, "We have no choice now but to clear the decks"; the retaliatory raids ordered); [[w.solberg-hubert-humphrey]], 270 (Bundy''s and Taylor''s cables urging prompt reprisal by bombing the North; the council of Feb. 6; Humphrey away in Minnesota); [[w.barrett-uncertain-warriors]], 17–18 (the NSC meetings after Pleiku, Mansfield at them on two consecutive days, for negotiating; Johnson: "I just don''t think you can stand still and take this kind of thing"; not the evening of Feb. 6 or the approval); [[w.zaroulis-who-spoke-up]], 33 (the attack at Pleiku; Bundy telephones Johnson to urge a strike; forty-nine Navy fighter-bombers hit Đồng Hới within twelve hours; Kỳ''s planes delayed by weather, strike the next day); [[w.albert-little-giant-1990]], 297–98 (the attack on the outpost at Pleiku; two hours after it Johnson orders reprisal raids on targets in the North; the page has "February 6, 1964" and nine Americans killed; not the airfield, the aircraft, Bundy, Taylor or the dependents); [[w.lich-su-khang-chien-chong-my]], III, 397–98 (the night of Feb. 6–7, sappers against the Cù Hanh airfield and Camp Holloway; the Second Regiment, Region 5''s, against Dương Liễu, Bình Định); [[w.lich-su-khang-chien-chong-my]], III, 403–04 (Flaming Dart I against Vĩnh Linh and Đồng Hới, Feb. 7; the Air Defense–Air Force on alert from the early morning); [[w.lich-su-khang-chien-chong-my]], III, 403–05 (Holloway the "sensitive" event, the pretext; Flaming Dart I on Vĩnh Linh and Đồng Hới, Feb. 7: the Air Defense–Air Force command on alert from early morning on the Politburo''s and the Central Military Party Committee''s order; at 1:53 p.m. the radar of Company 2, Regiment 290 (Lương Hữu Sắt, Nguyễn Đặng Tuất), picks up the first flight, from the Phú Hội dunes; the guns of the 325th and 341st Divisions, two patrol boats at Nhật Lệ and the militia fire. Feb. 8, American aircraft with the South Vietnamese air force under Nguyễn Cao Kỳ strike Hồ Xá, Vĩnh Linh, and Đồng Hới); [[w.khoo-collateral-damage]], 24 (the NLF raid on the air base at Pleiku, Feb. 7: 8 Americans killed, 120 wounded; reprisal raids north of the 17th parallel); [[w.taylor-swords-and-plowshares]], 335; [[w.westmoreland-soldier-reports]], 115 (the meeting in the operations room); [[w.preston-war-council]], 173 (the calls to Vance); [[w.westmoreland-soldier-reports]], 116; [[w.preston-war-council]], 175 (Bundy, Taylor and Westmoreland at Pleiku the day of the attack); [[w.nixon-rn]], 271 (the words); [[w.solberg-hubert-humphrey]], 270; [[w.gaulle-discours-et-messages-vol]], xxiv; [[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, Feb. 7, 1965. [[w.westmoreland-soldier-reports]], 115–16, 118 (the attack; Bundy, Taylor and U. Alexis Johnson in Westmoreland''s operations room, Bundy''s call to the White House; Westmoreland, Bundy and Khánh at Pleiku; the strikes on Đồng Hới, and Chấp Lễ the next day; the dependents); [[w.gaulle-discours-et-messages-5]], Feb. 21, 1966, on Vietnam, n.32. [[w.buchanan-greatest-comeback]], 23–24 (the attack at Pleiku). Check: Branch gives eight killed, more than a hundred wounded, ten aircraft destroyed (581). Check: Bird, 306, gives eight Americans killed and 126 wounded, at 2 a.m. Check: Bernstein, 344, gives eight Americans killed, a hundred wounded and ten aircraft destroyed. Check: Humphrey has an ad hoc meeting in the Cabinet Room "the first weekend of February 1965," Ball, Stevenson and he against the bombing (319); FRUS''s lists of those present (II, docs. 76–78, 80–81) name neither Humphrey nor Stevenson, and give Ball for a retaliatory strike (doc. 77); McNamara''s record has the President asking the Vice President to the meeting of the evening of Feb. 6 (doc. 78). Check: Taylor gives eight Americans killed ([[w.taylor-swords-and-plowshares]], 335). Check: Barrett, 17–18, has Mansfield attend the NSC meetings after Pleiku on two consecutive days and say, "I would negotiate. I would not hit back.". Check: [[w.logevall-choosing-war]], 324, has 8 killed, 126 wounded, ten aircraft destroyed; [[w.khoo-collateral-damage]], 24, 8 killed, 120 wounded. Check: the volume''s chronology dates the first American raids on North Vietnam Feb. 6. Check: Buchanan, 23–24, dates the attack Feb. 6 and counts eight dead, 126 wounded and ten aircraft destroyed. Check: the volume''s note has the United States bombing North Vietnam since Feb. 6 ([[w.gaulle-discours-et-messages-vol]], 356 n.2). To check: [[w.pentagon-papers]]; [[w.kahin-intervention]]; [[w.berman-planning-a-tragedy]]; [[w.khong-analogies-at-war]]; [[w.vandemark-into-the-quagmire]]; [[w.mcmaster-dereliction-of-duty-1997]]; [[w.goldstein-lessons-in-disaster]]; [[w.gardner-pay-any-price]]; [[w.kaiser-american-tragedy]]; [[w.thompson-rolling-thunder]]; [[w.clodfelter-limits-of-air-power]]; [[w.pribbenow-rolling-thunder-and-linebacker]]; [[w.cooper-lost-crusade]]; [*New York Times*, Feb. 7, 1965](https://timesmachine.nytimes.com/timesmachine/1965/02/07/issue.html), at 1 (cited by [[w.branch-pillar-of-fire]], 581); [[w.karnow-vietnam]], 427–28 (cited by [[w.branch-pillar-of-fire]], 581); [[w.mcnamara-in-retrospect]], 170–71 (cited by [[w.branch-pillar-of-fire]], 581); [*New York Times*, Feb. 8, 1965](https://timesmachine.nytimes.com/timesmachine/1965/02/08/issue.html), at 14 (cited by [[w.branch-pillar-of-fire]], 582); [[w.sagar-major-political-events-in]], 70 (cited by [[w.khoo-collateral-damage]], 24 n.92); [[w.smith-international-history-of-the-1991]], 31 (cited by [[w.khoo-collateral-damage]], 24 n.94). See [[cal.1964-11-01.vietnam]]; [[cal.1964-12-24.vietnam]]; [[cal.1965-01-27.vietnam]]. Check: Frankum, 15, gives 8 Americans killed, 128 wounded; Cosmas, 213, 8 killed, 108 wounded, 20 aircraft damaged or destroyed. Check: Marolda, 495, gives eight killed and 109 wounded. Names: McGeorge Bundy, Taylor, Johnson, Westmoreland, Humphrey, U. Alexis Johnson, Vance, Nguyễn Xuân Oánh, Nguyễn Khánh. Check: *Victory in Vietnam* credits the 409th Sapper Battalion: 100 killed and 20 aircraft destroyed (142). Check: Asselin, 206, has a Special Forces camp attacked, eight Americans killed, more than a hundred wounded. Check: Johnson gives eight Americans killed outright and one later, more than a hundred wounded, five aircraft destroyed and fifteen damaged; the NSC met at 7:45 p.m., Feb. 6 (124). Check: Van Staaveren, 9, gives one American killed and twenty-four wounded at the advisers'' compound, seven killed and 104 wounded at Camp Holloway. Check: Gibbons, III, 60, gives eight Americans killed and 60 or more wounded. Check: Westmoreland gives eight Americans killed and five aircraft destroyed (115).'
     src:
       c: 8d62249f
       rows:
@@ -3128,14 +3181,17 @@ entries:
     date: '1965-02-09'
     thread: china-foreign
     also: [cuba]
-    c: Deng Xiaoping 邓小平 sees off at the airport Guevara's 格瓦拉 party, leaving for a visit to Shanghai 上海.
-    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1845 (Feb. 9, 1965); [[w.peng-zhen-nianpu-1902]], IV, 396 (Feb. 9, 1965; Peng Zhen, with Deng Xiaoping, at the airport seeing off Guevara''s delegation). Made public: [[w.deng-xiaoping-nianpu-1904]], III, 1845 (2009; marking not seen). Names: Deng Xiaoping, Guevara.'
+    c: Deng Xiaoping 邓小平 sees off at the airport Guevara's 格瓦拉 party, leaving for a visit to Shanghai 上海.{1} Kang Sheng 康生 and Peng Zhen 彭真 see it off too.{2}
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1845 (Feb. 9, 1965); [[w.peng-zhen-nianpu-1902]], IV, 396 (Feb. 9, 1965; Peng Zhen, with Deng Xiaoping, at the airport seeing off Guevara''s delegation); [[w.kang-sheng-nianpu]], 361 (the send-off). Made public: [[w.deng-xiaoping-nianpu-1904]], III, 1845 (2009; marking not seen). To check: Xinhua report of 1965-02-09 (新华社讯), cited by [[w.kang-sheng-nianpu]], 361 n.1749. Names: Deng Xiaoping, Guevara, Kang Sheng, Peng Zhen.'
     src:
-      c: 4c73ee8a
+      c: f4a6ed89
       rows:
-        - 'w.deng-xiaoping-nianpu-1904 III, 1845: all'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1845: 1'
         - 'w.peng-zhen-nianpu-1902 IV, 396: ?'
-    tags: [polity:prc, name:deng-xiaoping, name:guevara-ernesto, a:place:shanghai]
+        - 'w.kang-sheng-nianpu 361: 2'
+        - 'w.kang-sheng-nianpu 361: ?'
+        - 'via w.kang-sheng-nianpu 361 n.1749: 1, 2'
+    tags: [polity:prc, name:deng-xiaoping, name:guevara-ernesto, a:place:shanghai, name:kang-sheng, name:peng-zhen]
   - id: cal.1965-02-09.china-leadership-7
     when: Feb. 9
     date: '1965-02-09'
@@ -3165,6 +3221,25 @@ entries:
       rows:
         - 'w.gaulle-lettres-notes-et-carnets-2 Feb. 9, 1965, to Georges Pompidou, on exports: 1, 2'
     tags: [name:de-gaulle-charles, name:pompidou-georges-j-r]
+  - id: cal.1965-02-09.china-foreign
+    when: Feb. 9
+    date: '1965-02-09'
+    place: peking
+    thread: china-foreign
+    also: [africa, communist-parties-abroad]
+    c: Kang Sheng 康生 goes to the airport to welcome the Moroccan Communist Party delegation, invited by the Chinese Central Committee.
+    n: '[[w.kang-sheng-nianpu]], 361. The words: 下午 (361). See [[cal.1965-02-11.china-leadership-7]]. To check: Xinhua report of 1965-02-09 (新华社讯), cited by [[w.kang-sheng-nianpu]], 361 n.1750. Names: Kang Sheng.'
+    src:
+      c: e4062765
+      rows:
+        - 'w.kang-sheng-nianpu 361: all'
+        - 'via w.kang-sheng-nianpu 361 n.1750: all'
+    tags: [polity:prc, name:kang-sheng]
+    time_range:
+      - 1965-02-09T04:00Z
+      - 1965-02-09T10:00Z
+    time_band: afternoon
+    time_zone: Asia/Shanghai
   - id: cal.1965-02-10.vietnam
     when: Feb. 10–11
     date: '1965-02-10'
@@ -3485,10 +3560,10 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [vietnam-hanoi, china-mao-foreign, china-liu, china-foreign]
-    c: 'Zhou, with Mao Zedong, Liu Shaoqi, Deng Xiaoping and other Party and state leaders, takes part in the demonstration of 1,500,000 in the capital supporting Vietnam''s struggle against the United States.{1} Peng Zhen 彭真 presides and speaks: China cannot ignore the U.S. bombing and strafing of the DRV''s towns and villages; the whole people to strengthen preparations on every front to support Vietnam and beat back U.S. war provocations.{2} Liu Ningyi 刘宁一 speaks.{3} Chen Yi 陈毅 attends, in the morning.{4}'
-    n: '"[Record of the Fifth Contact between Premier Zhou and Vice Premier Chen Yi and Kosygin (1)](https://digitalarchive.umd.edu/document/165487)" (Feb. 10, 1965), PRC FMA 109-03957-06, 121–135, trans. Stephen Mercado, Wilson Center Digital Archive (Zhou to Kosygin, 3:20 p.m.: at "our mass meeting this morning" Liu Ningyi spoke of the United States letting the South Vietnamese army invade the North for the first time, giving the DRV the right to strike back; not the number or the leaders present). [[w.zhou-enlai-waijiao-huodong]], 435 (Feb. 10, 1965; Beijing; the time not given); [[w.lengxi-shinian-lunzhan-1956-1966]], 913 (the rally of Feb. 10, Mao and the leaders on Tiananmen; the number, see the variant); [[w.macfarquhar-origins-of-the-cultural]], III, 371 (Mao and his senior colleagues at the anti-American rally of 1,500,000 in Beijing, Feb. 10); [[w.yang-shangkun-riji]], II, 508 (Feb. 9, 1965; Tiananmen 天安门, 10 a.m. to before noon: the anti-American demonstration, Yang with Mao and the Standing Committee; Peng Zhen 彭真, Liu Ningyi 刘宁一, Hoàng Bắc 黄北, the DRV embassy''s chargé (the editors'' note), and the South Vietnamese representative speak; Zhou not named; the words: 上午10时，随主席等常委同志，去天安门参加反美示威，12时前结束); [[w.deng-xiaoping-nianpu-1904]], III, 1845 (Feb. 10, 1965; morning, 上午; Deng with Mao, Liu Shaoqi, Zhou Enlai and others at the rally of 1.5 million of the capital''s people in Tiananmen Square against American armed aggression against the DRV); [[w.peng-zhen-nianpu-1902]], IV, 396 (Feb. 10, 1965; Tiananmen Square; Peng Zhen presides at the meeting of 1.5 million supporting the Vietnamese people against U.S. armed aggression, Mao, Liu Shaoqi, Zhou Enlai, Deng Xiaoping and others there, and speaks: China cannot ignore the U.S. bombing and strafing of the DRV''s towns and villages; the whole people to strengthen preparations on every front to support Vietnam and beat back U.S. war provocations); [[w.chen-yi-nianpu]], 1084 (Feb. 10, 1965, morning, Tiananmen Square; Chen Yi with Mao, Liu Shaoqi and the other leaders); [[w.peng-zhen-nianpu-1902]], IV, 396; [[w.yang-shangkun-riji]], II, 508; [[w.chen-yi-nianpu]], 1084. The day: Feb. 10. Zhou, talking with Kosygin on Feb. 10, speaks of "our mass meeting this morning" and "yesterday, on the 9th" (Wilson Center, doc. 165487, the fifth contact); the demonstration Yang puts on Feb. 9 (II, 508) is a variant; the same day''s entry in Yang has Kosygin back from Vietnam "today," which the record (3:20 p.m., "Arriving from Vietnam"), the Waijiao (435) and the Chen Yi nianpu (1084) put on Feb. 10. Names: Zhou Enlai, Mao Zedong, Liu Shaoqi, Deng Xiaoping, Peng Zhen, Liu Ningyi, Chen Yi.'
+    c: 'Zhou, with Mao Zedong, Liu Shaoqi, Deng Xiaoping and other Party and state leaders, takes part in the demonstration of 1,500,000 in the capital supporting Vietnam''s struggle against the United States.{1} Peng Zhen 彭真 presides and speaks: China cannot ignore the U.S. bombing and strafing of the DRV''s towns and villages; the whole people to strengthen preparations on every front to support Vietnam and beat back U.S. war provocations.{2} Liu Ningyi 刘宁一 speaks.{3} Chen Yi 陈毅 attends, in the morning.{4} Kang Sheng 康生 takes part.{5}'
+    n: '"[Record of the Fifth Contact between Premier Zhou and Vice Premier Chen Yi and Kosygin (1)](https://digitalarchive.umd.edu/document/165487)" (Feb. 10, 1965), PRC FMA 109-03957-06, 121–135, trans. Stephen Mercado, Wilson Center Digital Archive (Zhou to Kosygin, 3:20 p.m.: at "our mass meeting this morning" Liu Ningyi spoke of the United States letting the South Vietnamese army invade the North for the first time, giving the DRV the right to strike back; not the number or the leaders present). [[w.zhou-enlai-waijiao-huodong]], 435 (Feb. 10, 1965; Beijing; the time not given); [[w.lengxi-shinian-lunzhan-1956-1966]], 913 (the rally of Feb. 10, Mao and the leaders on Tiananmen; the number, see the variant); [[w.macfarquhar-origins-of-the-cultural]], III, 371 (Mao and his senior colleagues at the anti-American rally of 1,500,000 in Beijing, Feb. 10); [[w.yang-shangkun-riji]], II, 508 (Feb. 9, 1965; Tiananmen 天安门, 10 a.m. to before noon: the anti-American demonstration, Yang with Mao and the Standing Committee; Peng Zhen 彭真, Liu Ningyi 刘宁一, Hoàng Bắc 黄北, the DRV embassy''s chargé (the editors'' note), and the South Vietnamese representative speak; Zhou not named; the words: 上午10时，随主席等常委同志，去天安门参加反美示威，12时前结束); [[w.deng-xiaoping-nianpu-1904]], III, 1845 (Feb. 10, 1965; morning, 上午; Deng with Mao, Liu Shaoqi, Zhou Enlai and others at the rally of 1.5 million of the capital''s people in Tiananmen Square against American armed aggression against the DRV); [[w.peng-zhen-nianpu-1902]], IV, 396 (Feb. 10, 1965; Tiananmen Square; Peng Zhen presides at the meeting of 1.5 million supporting the Vietnamese people against U.S. armed aggression, Mao, Liu Shaoqi, Zhou Enlai, Deng Xiaoping and others there, and speaks: China cannot ignore the U.S. bombing and strafing of the DRV''s towns and villages; the whole people to strengthen preparations on every front to support Vietnam and beat back U.S. war provocations); [[w.chen-yi-nianpu]], 1084 (Feb. 10, 1965, morning, Tiananmen Square; Chen Yi with Mao, Liu Shaoqi and the other leaders); [[w.peng-zhen-nianpu-1902]], IV, 396; [[w.yang-shangkun-riji]], II, 508; [[w.chen-yi-nianpu]], 1084; [[w.kang-sheng-nianpu]], 361 (the rally). The day: Feb. 10. Zhou, talking with Kosygin on Feb. 10, speaks of "our mass meeting this morning" and "yesterday, on the 9th" (Wilson Center, doc. 165487, the fifth contact); the demonstration Yang puts on Feb. 9 (II, 508) is a variant; the same day''s entry in Yang has Kosygin back from Vietnam "today," which the record (3:20 p.m., "Arriving from Vietnam"), the Waijiao (435) and the Chen Yi nianpu (1084) put on Feb. 10. To check: Xinhua report of 1965-02-10 (新华社讯), cited by [[w.kang-sheng-nianpu]], 361 n.1751. Names: Zhou Enlai, Mao Zedong, Liu Shaoqi, Deng Xiaoping, Peng Zhen, Liu Ningyi, Chen Yi, Kang Sheng.'
     src:
-      c: 8c35a8ca
+      c: bee24177
       rows:
         - 'w.zhou-enlai-waijiao-huodong 435: 1'
         - 'w.lengxi-shinian-lunzhan-1956-1966 913: 1'
@@ -3498,7 +3573,10 @@ entries:
         - 'w.peng-zhen-nianpu-1902 IV, 396: 2'
         - 'w.yang-shangkun-riji II, 508: 3'
         - 'w.chen-yi-nianpu 1084: 4'
-    tags: [polity:prc, name:zhou-enlai, name:mao-zedong, name:liu-shaoqi, name:deng-xiaoping, name:peng-zhen, name:liu-ningyi, name:chen-yi, a:polity:us, a:polity:prc]
+        - 'w.kang-sheng-nianpu 361: 5'
+        - 'w.kang-sheng-nianpu 361: ?'
+        - 'via w.kang-sheng-nianpu 361 n.1751: 1, 2, 3, 4, 5'
+    tags: [polity:prc, name:zhou-enlai, name:mao-zedong, name:liu-shaoqi, name:deng-xiaoping, name:peng-zhen, name:liu-ningyi, name:chen-yi, a:polity:us, a:polity:prc, name:kang-sheng]
     variants:
       - unit: '1'
         witness: w.lengxi-shinian-lunzhan-1956-1966
@@ -3690,7 +3768,7 @@ entries:
     thread: soviet-union
     also: [china, vietnam]
     c: 'Peking.{1} Kosygin, on his way home from Hanoi, with Mao and Zhou Enlai: let the two parties stop their polemics and act together for Vietnam.{2} Mao refuses: the debate will go on for nine thousand years.{3} The Great Hall, 10 a.m.;{4} with Mao, Liu Shaoqi, Zhou Enlai, Deng Xiaoping, Peng Zhen, Chen Yi and Kang Sheng.{5} Kosygin: Soviet missiles, guns and torpedo boats to Hanoi free.{6} Mao: no meeting of the parties while the Albanian question stands;{7} China will not attend the Moscow meeting of Mar. 1.{8} Soviet aid to go by rail across China, no air corridor.{9} Luo Ruiqing, Liu Xiao and Yang Chengwu also attend.{10} Mao: the polemic will run 25 years, then 10,000; of the Mar. 1 meeting, "we favor your holding it, but we shall not go"; while the Albanian question stands, no meeting; the two parties may unite in some ten years. Kosygin: sooner.{11} Mao: more support for the southern guerrillas; Zhou: "If the imperialists try to impose a war on us, we will surely fight."{12}'
-    n: '"[Transcript of Conversations Between the Romanian Delegation Led by First Secretary of the C.C. of the R.W.P., Nicolae Ceausescu, and the Chinese Delegation, Led by Premier of the Council of State of the Chinese P.R., Zhou Enlai](https://digitalarchive.umd.edu/document/122552)" (Mar. 25, 1965), Document 252 in Romulus Ioan Budura, Politica independenţă a României şi relaţiile Româno-Chineze, 1954–1975: Documente, Bucharest, The National Archives, 2008 and Relaţiile Româno-Chineze, 1880–1974: Documente, Bucharest, Romanian Foreign Ministry and The National Archives, 2005, p. 690–714; ANR, fond C.C. al P.C.R. – Secţia Cancelarie, dosar nr. 39/1965, f. 53–86, Wilson Center Digital Archive. Zhou''s account to the Romanian leaders: Mao told Kosygin that China too wants 10–15 years of peace, and that the more the Soviet Union helps North Vietnam the better; Kosygin offered two regiments of ground-to-air missiles, antiaircraft guns, amphibious tanks, MiG-17s and trainers; the two sides agreed to exchange information on international problems, which Zhou dates ''13 February''. [[w.jian-maos-china-and-the]], 231 (by a Chinese history, Cong Jin''s); [[w.zhai-china-and-the-vietnam]], 153 (the same history); [[w.zedong-mao-zedong-nianpu]], V, Feb. 11, 1965 (Mao, the morning, with Liu Shaoqi, Zhou Enlai, Deng Xiaoping, Peng Zhen, Chen Yi, Kang Sheng, Luo Ruiqing, Liu Xiao and Yang Chengwu: no meeting of the parties while the Albanian question stands; the open letter of July 14, 1963, and the report and resolution of February 1964 to be withdrawn). In Washington, Feb. 7: [FRUS 1964–68, II, doc. 81](https://history.state.gov/historicaldocuments/frus1964-68v02/d81) (the NSC: Mansfield asks whether Kosygin will consult Peking on his way home; Thompson: he might). [[w.zhou-enlai-nianpu-1949]], II, 708 (Feb. 10–11, 1965: Zhou''s fifth talk with Kosygin, returning from Hanoi, and his reception with Mao and Liu Shaoqi; on the way to the airport on the 11th, Zhou: the two sides should exchange views often, informally and not in public); [[w.zhou-enlai-waijiao-huodong]], 436 (Feb. 11, 1965; 10 a.m., Great Hall of the People; Zhou accompanies Mao and Liu Shaoqi in meeting Kosygin and his delegation); [[w.zhonghua-renmin-gongheguo-waijiao]], 7–8 (Feb. 11, 1965; Mao, Liu and Zhou receive Kosygin; the points debated; Mao on objective law); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 615 (Feb. 11, 1965; Liu, with Mao, Zhou Enlai and Deng Xiaoping, meets Kosygin, chairman of the Soviet Council of Ministers, and the Soviet delegation he heads); [[w.lengxi-shinian-lunzhan-1956-1966]], 913–921 (Mao and Kosygin; Mao on the polemic: 25 years, then 10,000; the "dogmatist" label; the Mar. 1 meeting "we favor your holding it, but we shall not go"; Albania the key; Khrushchev, "invite him to Peking"; unity in ten to fifteen years or earlier, perhaps with the imperialists'' help; the talk the morning after the rally; no agreement); [[w.macfarquhar-origins-of-the-cultural]], III, 375 (Kosygin''s overtures in Beijing, February 1965, bring no revival of cordiality); [[w.yang-shangkun-riji]], II, 509 (Feb. 11, 1965; Mao and the other members of the Standing Committee receive Kosygin and his party that morning; the words: 主席等常委同志今天上午接见了柯西金等一行人员); [[w.deng-xiaoping-nianpu-1904]], III, 1845 (Feb. 11, 1965; Deng with Mao, Liu Shaoqi and Zhou Enlai meets the Soviet delegation under Kosygin); [[w.peng-zhen-nianpu-1902]], IV, 397 (Feb. 11, 1965, morning; Peng Zhen, with Mao, Liu Shaoqi, Zhou Enlai and Deng Xiaoping, meets Kosygin and his delegation on their way home from Vietnam); [[w.friedman-shadow-cold-war]], 130 (Kosygin stops in Peking for talks on coordinated aid to the DRV and returns empty-handed; Mao wants continued war, as Radchenko has it); [[w.chen-yi-nianpu]], 1084 (Feb. 11, 1965, morning; Mao and Liu Shaoqi receive Kosygin and the Soviet delegation, Chen Yi present); [[w.jian-zhou-enlai]], 522 (Zhou, Liu, Deng and others with Mao; Mao''s monologue; Kosygin: Soviet missiles, guns and torpedo boats to Hanoi free; Mao: more support for the southern guerrillas; Peking will not attend the Moscow meeting; "The open dispute will last for another ten thousand years," then nine thousand; Zhou: "If the imperialists try to impose a war on us, we will surely fight"; Moscow "had supported the Indian reactionaries against China"); [[w.khoo-collateral-damage]], 21–22 (Kosygin''s return stop, Feb. 10–11; Mao refuses to halt the polemics ("ten thousand years"), approves the conference, China not to attend; asks, reportedly, whether an attack on China would count as one on the Soviet Union, Kosygin silent; the only result an agreement to carry Soviet aid by land: Mao allows rail transit, refuses an air corridor); [[w.dikotter-cultural-revolution]], 43 n.3 (Kosygin, back from Hanoi, presses for a joint effort in Vietnam; Mao, before the whole leadership, lectures him for hours and rejects his pleas for unity); [[w.zedong-mao-zedong-nianpu]], V, Feb. 11, 1965. [[w.lengxi-shinian-lunzhan-1956-1966]], 914–20; [[w.jian-zhou-enlai]], 522; [[w.qian-xiangli-lishi-de-bianju]], 372 (Mao and Kosygin). Made public: Cong Jin, *Quzhe fazhan de suiyue* (1989), by Chen''s note (358 n.107). Check: [[w.zedong-mao-zedong-nianpu]], V, Feb. 11, 1965, gives neither Kosygin''s proposal nor the "nine thousand years"; it puts the talk in the Hall of the People, with Liu Shaoqi, Deng Xiaoping and others present, and gives Mao''s terms for joining: the Albanian line dropped, the open letter, report and resolution withdrawn. Check: [[w.jian-zhou-enlai]], 522 n.15a, dates the Chinese record of Mao''s conversation with Kosygin Feb. 12, 1965; the Polish record, n.15b, Feb. 11. To check: [[w.jin-1949-1989-niande-zhongguo]], 607–8 (cited by [[w.jian-maos-china-and-the]], 231 n.107); [[w.griffith-sino-soviet-relations-1964]], 74–6 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 375 n.181); [[w.radchenko-two-suns-in-the]], 144–48 (cited by [[w.friedman-shadow-cold-war]], 130 n.131); [[w.radchenko-two-suns-in-the]], 141–43 (cited by [[w.friedman-shadow-cold-war]], 130 n.132); Mao conversation with Kosygin, February 12, 1965, 109-03957-07, Chinese Foreign Ministry Archive (cited by [[w.jian-zhou-enlai]], 522 n.15a); "Minutes from a Conversation between A. N. Kosygin and Mao Zedong," February 11, 1965, KC PZPR, XI A/10, 517, 524, Polish Archive of Modern Records, Wilson Center Digital Archive no. 118039 (cited by [[w.jian-zhou-enlai]], 522 n.15b); K. S. Karol''s account of a Nov. 9, 1966 interview with Zhou Enlai (cited in Ross Terrill, "The Siege Mentality," Problems of Communism 16.2 (1967), 3) (cited by [[w.khoo-collateral-damage]], 22 n.72a); [[w.terrill-siege-mentality]], 3 (cited by [[w.khoo-collateral-damage]], 22 n.72b); [[w.wang-taiping-zhonghua-renmin-gongheguo-waijiaoshi]], 265 (cited by [[w.khoo-collateral-damage]], 22 n.73); [[w.yang-kuisong-changes-in-mao-zedongs]], 31 (cited by [[w.khoo-collateral-damage]], 22 n.74); [[w.zhai-china-and-the-vietnam]], 150 (cited by [[w.khoo-collateral-damage]], 22 n.75). See [[cal.1965-02-06.soviet-union]]. Names: Kosygin, Mao, Zhou Enlai, Liu Shaoqi, Deng Xiaoping, Peng Zhen, Chen Yi, Kang Sheng, Luo Ruiqing, Liu Xiao, Yang Chengwu.'
+    n: '"[Transcript of Conversations Between the Romanian Delegation Led by First Secretary of the C.C. of the R.W.P., Nicolae Ceausescu, and the Chinese Delegation, Led by Premier of the Council of State of the Chinese P.R., Zhou Enlai](https://digitalarchive.umd.edu/document/122552)" (Mar. 25, 1965), Document 252 in Romulus Ioan Budura, Politica independenţă a României şi relaţiile Româno-Chineze, 1954–1975: Documente, Bucharest, The National Archives, 2008 and Relaţiile Româno-Chineze, 1880–1974: Documente, Bucharest, Romanian Foreign Ministry and The National Archives, 2005, p. 690–714; ANR, fond C.C. al P.C.R. – Secţia Cancelarie, dosar nr. 39/1965, f. 53–86, Wilson Center Digital Archive. Zhou''s account to the Romanian leaders: Mao told Kosygin that China too wants 10–15 years of peace, and that the more the Soviet Union helps North Vietnam the better; Kosygin offered two regiments of ground-to-air missiles, antiaircraft guns, amphibious tanks, MiG-17s and trainers; the two sides agreed to exchange information on international problems, which Zhou dates ''13 February''. [[w.jian-maos-china-and-the]], 231 (by a Chinese history, Cong Jin''s); [[w.zhai-china-and-the-vietnam]], 153 (the same history); [[w.zedong-mao-zedong-nianpu]], V, Feb. 11, 1965 (Mao, the morning, with Liu Shaoqi, Zhou Enlai, Deng Xiaoping, Peng Zhen, Chen Yi, Kang Sheng, Luo Ruiqing, Liu Xiao and Yang Chengwu: no meeting of the parties while the Albanian question stands; the open letter of July 14, 1963, and the report and resolution of February 1964 to be withdrawn). In Washington, Feb. 7: [FRUS 1964–68, II, doc. 81](https://history.state.gov/historicaldocuments/frus1964-68v02/d81) (the NSC: Mansfield asks whether Kosygin will consult Peking on his way home; Thompson: he might). [[w.zhou-enlai-nianpu-1949]], II, 708 (Feb. 10–11, 1965: Zhou''s fifth talk with Kosygin, returning from Hanoi, and his reception with Mao and Liu Shaoqi; on the way to the airport on the 11th, Zhou: the two sides should exchange views often, informally and not in public); [[w.zhou-enlai-waijiao-huodong]], 436 (Feb. 11, 1965; 10 a.m., Great Hall of the People; Zhou accompanies Mao and Liu Shaoqi in meeting Kosygin and his delegation); [[w.zhonghua-renmin-gongheguo-waijiao]], 7–8 (Feb. 11, 1965; Mao, Liu and Zhou receive Kosygin; the points debated; Mao on objective law); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 615 (Feb. 11, 1965; Liu, with Mao, Zhou Enlai and Deng Xiaoping, meets Kosygin, chairman of the Soviet Council of Ministers, and the Soviet delegation he heads); [[w.lengxi-shinian-lunzhan-1956-1966]], 913–921 (Mao and Kosygin; Mao on the polemic: 25 years, then 10,000; the "dogmatist" label; the Mar. 1 meeting "we favor your holding it, but we shall not go"; Albania the key; Khrushchev, "invite him to Peking"; unity in ten to fifteen years or earlier, perhaps with the imperialists'' help; the talk the morning after the rally; no agreement); [[w.macfarquhar-origins-of-the-cultural]], III, 375 (Kosygin''s overtures in Beijing, February 1965, bring no revival of cordiality); [[w.yang-shangkun-riji]], II, 509 (Feb. 11, 1965; Mao and the other members of the Standing Committee receive Kosygin and his party that morning; the words: 主席等常委同志今天上午接见了柯西金等一行人员); [[w.deng-xiaoping-nianpu-1904]], III, 1845 (Feb. 11, 1965; Deng with Mao, Liu Shaoqi and Zhou Enlai meets the Soviet delegation under Kosygin); [[w.peng-zhen-nianpu-1902]], IV, 397 (Feb. 11, 1965, morning; Peng Zhen, with Mao, Liu Shaoqi, Zhou Enlai and Deng Xiaoping, meets Kosygin and his delegation on their way home from Vietnam); [[w.friedman-shadow-cold-war]], 130 (Kosygin stops in Peking for talks on coordinated aid to the DRV and returns empty-handed; Mao wants continued war, as Radchenko has it); [[w.chen-yi-nianpu]], 1084 (Feb. 11, 1965, morning; Mao and Liu Shaoqi receive Kosygin and the Soviet delegation, Chen Yi present); [[w.jian-zhou-enlai]], 522 (Zhou, Liu, Deng and others with Mao; Mao''s monologue; Kosygin: Soviet missiles, guns and torpedo boats to Hanoi free; Mao: more support for the southern guerrillas; Peking will not attend the Moscow meeting; "The open dispute will last for another ten thousand years," then nine thousand; Zhou: "If the imperialists try to impose a war on us, we will surely fight"; Moscow "had supported the Indian reactionaries against China"); [[w.khoo-collateral-damage]], 21–22 (Kosygin''s return stop, Feb. 10–11; Mao refuses to halt the polemics ("ten thousand years"), approves the conference, China not to attend; asks, reportedly, whether an attack on China would count as one on the Soviet Union, Kosygin silent; the only result an agreement to carry Soviet aid by land: Mao allows rail transit, refuses an air corridor); [[w.dikotter-cultural-revolution]], 43 n.3 (Kosygin, back from Hanoi, presses for a joint effort in Vietnam; Mao, before the whole leadership, lectures him for hours and rejects his pleas for unity); [[w.zedong-mao-zedong-nianpu]], V, Feb. 11, 1965. [[w.lengxi-shinian-lunzhan-1956-1966]], 914–20; [[w.jian-zhou-enlai]], 522; [[w.qian-xiangli-lishi-de-bianju]], 372 (Mao and Kosygin); [[w.kang-sheng-nianpu]], 361 (Mao and others with Kosygin). Made public: Cong Jin, *Quzhe fazhan de suiyue* (1989), by Chen''s note (358 n.107). Check: [[w.zedong-mao-zedong-nianpu]], V, Feb. 11, 1965, gives neither Kosygin''s proposal nor the "nine thousand years"; it puts the talk in the Hall of the People, with Liu Shaoqi, Deng Xiaoping and others present, and gives Mao''s terms for joining: the Albanian line dropped, the open letter, report and resolution withdrawn. Check: [[w.jian-zhou-enlai]], 522 n.15a, dates the Chinese record of Mao''s conversation with Kosygin Feb. 12, 1965; the Polish record, n.15b, Feb. 11. To check: [[w.jin-1949-1989-niande-zhongguo]], 607–8 (cited by [[w.jian-maos-china-and-the]], 231 n.107); [[w.griffith-sino-soviet-relations-1964]], 74–6 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 375 n.181); [[w.radchenko-two-suns-in-the]], 144–48 (cited by [[w.friedman-shadow-cold-war]], 130 n.131); [[w.radchenko-two-suns-in-the]], 141–43 (cited by [[w.friedman-shadow-cold-war]], 130 n.132); Mao conversation with Kosygin, February 12, 1965, 109-03957-07, Chinese Foreign Ministry Archive (cited by [[w.jian-zhou-enlai]], 522 n.15a); "Minutes from a Conversation between A. N. Kosygin and Mao Zedong," February 11, 1965, KC PZPR, XI A/10, 517, 524, Polish Archive of Modern Records, Wilson Center Digital Archive no. 118039 (cited by [[w.jian-zhou-enlai]], 522 n.15b); K. S. Karol''s account of a Nov. 9, 1966 interview with Zhou Enlai (cited in Ross Terrill, "The Siege Mentality," Problems of Communism 16.2 (1967), 3) (cited by [[w.khoo-collateral-damage]], 22 n.72a); [[w.terrill-siege-mentality]], 3 (cited by [[w.khoo-collateral-damage]], 22 n.72b); [[w.wang-taiping-zhonghua-renmin-gongheguo-waijiaoshi]], 265 (cited by [[w.khoo-collateral-damage]], 22 n.73); [[w.yang-kuisong-changes-in-mao-zedongs]], 31 (cited by [[w.khoo-collateral-damage]], 22 n.74); [[w.zhai-china-and-the-vietnam]], 150 (cited by [[w.khoo-collateral-damage]], 22 n.75); Xinhua report of 1965-02-11 (新华社讯), cited by [[w.kang-sheng-nianpu]], 361 n.1752. See [[cal.1965-02-06.soviet-union]]. Names: Kosygin, Mao, Zhou Enlai, Liu Shaoqi, Deng Xiaoping, Peng Zhen, Chen Yi, Kang Sheng, Luo Ruiqing, Liu Xiao, Yang Chengwu.'
     src:
       c: 3fb018d5
       rows:
@@ -3719,6 +3797,8 @@ entries:
         - 'w.lengxi-shinian-lunzhan-1956-1966 914–20: 11'
         - 'w.jian-zhou-enlai 522: 2, 3, 6, 8, 12'
         - 'w.qian-xiangli-lishi-de-bianju 372: ?'
+        - 'w.kang-sheng-nianpu 361: ?'
+        - 'via w.kang-sheng-nianpu 361 n.1752: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12'
     tags: [name:kosygin-aleksei, name:mao-zedong, name:zhou-enlai, name:liu-shaoqi, name:deng-xiaoping, name:peng-zhen, name:chen-yi, name:kang-sheng, name:luo-ruiqing, name:liu-xiao, name:yang-chengwu, ok:note-substance, a:place:peking, a:place:hanoi, a:polity:prc, a:place:moscow]
     time_zone: Asia/Shanghai
   - id: cal.1965-02-11.vietnam-congress
@@ -4126,12 +4206,15 @@ entries:
     date: '1965-02-11'
     thread: china-foreign
     also: [communist-parties-abroad]
-    c: 'Deng Xiaoping 邓小平, with Kang Sheng 康生 and Liu Ningyi 刘宁一, holds the first talk with the delegation of the Moroccan Communist Party under its first secretary Ali Yata 阿里·亚塔. Deng: the Chinese party''s two basic experiences are building socialism on self-reliance and fully rousing the people; in the first years of the state the Chinese made the error of dogmatism, copying others'' experience, and looking to the Soviet Union for lack of knowledge; part of the Soviet experience was rightly learned, part wrongly; self-reliance does not mean no contact abroad but relying chiefly on oneself; in hard times the leadership told the people the difficulties and its own errors and called on their wisdom; the mass line is the party''s and the country''s basic tradition.'
-    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1845–1846 (Feb. 11, 1965). The words: 下午 (III, 1845–1846). Made public: 2009 (the nianpu). Names: Deng Xiaoping, Kang Sheng, Liu Ningyi.'
+    c: 'Deng Xiaoping 邓小平, with Kang Sheng 康生 and Liu Ningyi 刘宁一, holds the first talk with the delegation of the Moroccan Communist Party under its first secretary Ali Yata 阿里·亚塔. Deng: the Chinese party''s two basic experiences are building socialism on self-reliance and fully rousing the people; in the first years of the state the Chinese made the error of dogmatism, copying others'' experience, and looking to the Soviet Union for lack of knowledge; part of the Soviet experience was rightly learned, part wrongly; self-reliance does not mean no contact abroad but relying chiefly on oneself; in hard times the leadership told the people the difficulties and its own errors and called on their wisdom; the mass line is the party''s and the country''s basic tradition.{1} Deng Xiaoping and Kang give the delegation a dinner, on the 11th or 12th.{2}'
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1845–1846 (Feb. 11, 1965); [[w.kang-sheng-nianpu]], 361 (the talks and dinner). The words: 下午 (III, 1845–1846). Made public: 2009 (the nianpu). To check: Xinhua report of 1965-02-11 (新华社讯), cited by [[w.kang-sheng-nianpu]], 361 n.1753. Names: Deng Xiaoping, Kang Sheng, Liu Ningyi.'
     src:
-      c: d782f7ae
+      c: f323e7dd
       rows:
-        - 'w.deng-xiaoping-nianpu-1904 III, 1845–1846: all'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1845–1846: 1'
+        - 'w.kang-sheng-nianpu 361: 2'
+        - 'w.kang-sheng-nianpu 361: ?'
+        - 'via w.kang-sheng-nianpu 361 n.1753: 1, 2'
     tags: [polity:prc, name:deng-xiaoping, name:kang-sheng, vis:only:prc, name:liu-ningyi, a:polity:ussr]
     time_range:
       - 1965-02-11T04:00Z
@@ -4331,11 +4414,13 @@ entries:
     thread: china-foreign
     also: [communist-parties-abroad]
     c: 'Deng Xiaoping 邓小平, with Kang Sheng 康生 and Liu Ningyi 刘宁一, holds the second talk with the Moroccan Communist Party delegation. On national liberation: it is part of the world proletarian revolution and the direct ally of the proletariat; the third world of Asia, Africa and Latin America is the main force weakening imperialism; China as a socialist state will support all anti-imperialist struggles and preach self-reliance, so that imperialism loses its objects of exploitation; socialism in the end abolishes exploitation, and state management of enterprises alone is not socialism, for it exists in the United States, Germany and France.'
-    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1846–1847 (Feb. 12, 1965). The words: 下午 (III, 1846–1847). Made public: 2009 (the nianpu). See [[cal.1965-02-11.china-leadership-7]]. Names: Deng Xiaoping, Kang Sheng, Liu Ningyi.'
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1846–1847 (Feb. 12, 1965); [[w.kang-sheng-nianpu]], 361 (the talks). The words: 下午 (III, 1846–1847). Made public: 2009 (the nianpu). To check: Xinhua report of 1965-02-12 (新华社讯), cited by [[w.kang-sheng-nianpu]], 361 n.1753. See [[cal.1965-02-11.china-leadership-7]]. Names: Deng Xiaoping, Kang Sheng, Liu Ningyi.'
     src:
       c: 7038980b
       rows:
         - 'w.deng-xiaoping-nianpu-1904 III, 1846–1847: all'
+        - 'w.kang-sheng-nianpu 361: ?'
+        - 'via w.kang-sheng-nianpu 361 n.1753: all'
     tags: [polity:prc, name:deng-xiaoping, name:kang-sheng, vis:only:prc, name:liu-ningyi, a:polity:prc, a:polity:us, a:polity:fr, a:polity:de]
     time_range:
       - 1965-02-12T04:00Z
@@ -5095,8 +5180,13 @@ entries:
     date: '1965-02-15'
     thread: defense
     also: [france]
-    c: De Gaulle's inspection and speeches at the Naval School at Lanvéoc-Poulmic near Brest and the Saint-Cyr School at Coëtquidan in the Morbihan.
-    n: '[[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, Feb. 15–16, 1965. Names: de Gaulle.'
+    c: 'De Gaulle''s inspection and speeches at the Naval School at Lanvéoc-Poulmic near Brest and the Saint-Cyr School at Coëtquidan in the Morbihan.{1} At the Naval School, Feb. 15: the navy is for war, to strike any enemy from the sea with the most powerful weapons, without reserve; nuclear arms put it, for the first time in French history, in the front rank of the country''s war power. At Saint-Cyr, Feb. 16: the nuclear weapon, a new revolution after the motor, lets a country armed as it should be strike any state from its own soil; officers to adapt themselves and their men to it.{2}'
+    n: '[[w.gaulle-lettres-notes-et-carnets-2]], Aide-mémoire chronologique, Feb. 15–16, 1965. [[w.gaulle-discours-et-messages-vol]], 343–47. Names: de Gaulle.'
+    src:
+      c: b783922c
+      rows:
+        - 'w.gaulle-lettres-notes-et-carnets-2 Aide-mémoire chronologique, Feb. 15–16, 1965: 1'
+        - 'w.gaulle-discours-et-messages-vol 343–47: 2'
     tags: [name:de-gaulle-charles]
   - id: cal.1965-02-16.vietnam
     when: Feb. 16
@@ -5407,6 +5497,22 @@ entries:
     thread: space
     c: A Saturn I orbits the first of three Pegasus satellites to detect micrometeoroids.
     n: '[[w.dunar-power-to-explore]], 93, 609. Check: the place.'
+  - id: cal.1965-02-16.china-foreign
+    when: Feb. 16
+    date: '1965-02-16'
+    place: peking
+    thread: china-foreign
+    also: [africa, communist-parties-abroad]
+    follows:
+      - cal.1965-02-11.china-leadership-7
+    c: Kang Sheng 康生 and Deng Xiaoping 邓小平 see off the Moroccan Communist Party delegation at the airport, going home.
+    n: '[[w.kang-sheng-nianpu]], 361. The order: after [[cal.1965-02-11.china-leadership-7]], [[w.kang-sheng-nianpu]], 361. See [[cal.1965-02-11.china-leadership-7]]. To check: Xinhua report of 1965-02-16 (新华社讯), cited by [[w.kang-sheng-nianpu]], 361 n.1753; [[w.deng-xiaoping-nianpu-1904]], III, 511–513 (cited by [[w.kang-sheng-nianpu]], 361 n.1753). Names: Kang Sheng, Deng Xiaoping.'
+    src:
+      c: d0587db1
+      rows:
+        - 'w.kang-sheng-nianpu 361: all'
+        - 'via w.kang-sheng-nianpu 361 n.1753: all'
+    tags: [polity:prc, name:kang-sheng, name:deng-xiaoping]
   - id: cal.1965-02-17.vietnam
     when: Feb. 17
     date: '1965-02-17'
@@ -6446,7 +6552,7 @@ entries:
       c: f82d5b1c
       rows:
         - 'w.gaulle-lettres-notes-et-carnets-2 Feb. 18, 1965, to King Hassan II: 1, 2'
-    tags: [name:de-gaulle-charles, name:hassan-ii, name:robert-gillet, name:pierre-de-leusse]
+    tags: [name:de-gaulle-charles, name:hassan-ii, name:robert-gillet, name:leusse-pierre-de]
   - id: cal.1965-02-19.succession
     when: Feb. 19
     date: '1965-02-19'
@@ -7186,7 +7292,7 @@ entries:
     thread: black-nationalism
     also: [states-and-cities]
     c: Malcolm X shot dead at the Audubon Ballroom, Washington Heights, as he begins to address his Organization of Afro-American Unity, some 400 present. Talmadge Hayer, of the Nation of Islam, seized at the scene.{1} Malcolm X's house in East Elmhurst, which the Nation had sued to reclaim, burned the night of Feb. 14.{2} Hayer and two others convicted, Mar. 1966;{3} the other two exonerated, Nov. 2021.{4}
-    n: '[FBI, New York to Director, urgent teletype, Feb. 21, 1965, 6:36 p.m.](https://archive.org/details/per_fbi-file-malcolm-x_fbi-file-on-malcolm-x_1965_0/page/n109), Bureau file 100-399321 (archive.org copy). [[w.branch-pillar-of-fire]], 596–97; [[w.branch-pillar-of-fire]], 602 (the three convicted; not the month). To check: [[w.goldman-death-and-life-of]], 409–19 (cited by [[w.branch-pillar-of-fire]], 596); [[w.karim-remembering-malcolm]], 191–93 (cited by [[w.branch-pillar-of-fire]], 596); Int. Benjamin Karim, March 19, 1991 (cited by [[w.branch-pillar-of-fire]], 596); Int. Yusuf Shah (Captain Joseph), Oct. 17, 1991 (cited by [[w.branch-pillar-of-fire]], 596); Affidavit of Mujahid Abdul Halim (Talmadge X Hayer), Feb. 25, 1978 (cited by [[w.branch-pillar-of-fire]], 596); SA [deleted] to SAC, New York, Feb. 21, 1965, FMXNY-5644 (cited by [[w.branch-pillar-of-fire]], 597); *Baltimore Afro-American*, Feb. 27, 1965, at 1 (cited by [[w.branch-pillar-of-fire]], 597). See [[cal.1963-12-01.black-nationalism]]. Names: Malcolm X, Hayer.'
+    n: '[FBI, New York to Director, urgent teletype, Feb. 21, 1965, 6:36 p.m.](https://archive.org/details/per_fbi-file-malcolm-x_fbi-file-on-malcolm-x_1965_0/page/n109), Bureau file 100-399321 (archive.org copy). [[w.branch-pillar-of-fire]], 596–97; [[w.branch-pillar-of-fire]], 602 (the three convicted; not the month); [[w.buchanan-greatest-comeback]], 239 (the assassination). To check: [[w.goldman-death-and-life-of]], 409–19 (cited by [[w.branch-pillar-of-fire]], 596); [[w.karim-remembering-malcolm]], 191–93 (cited by [[w.branch-pillar-of-fire]], 596); Int. Benjamin Karim, March 19, 1991 (cited by [[w.branch-pillar-of-fire]], 596); Int. Yusuf Shah (Captain Joseph), Oct. 17, 1991 (cited by [[w.branch-pillar-of-fire]], 596); Affidavit of Mujahid Abdul Halim (Talmadge X Hayer), Feb. 25, 1978 (cited by [[w.branch-pillar-of-fire]], 596); SA [deleted] to SAC, New York, Feb. 21, 1965, FMXNY-5644 (cited by [[w.branch-pillar-of-fire]], 597); *Baltimore Afro-American*, Feb. 27, 1965, at 1 (cited by [[w.branch-pillar-of-fire]], 597). See [[cal.1963-12-01.black-nationalism]]. Names: Malcolm X, Hayer.'
     src:
       c: 3e23ec4e
       rows:
@@ -7199,6 +7305,7 @@ entries:
         - 'via w.branch-pillar-of-fire 597 n.get-your-hand-out.a: 1'
         - 'via w.branch-pillar-of-fire 597 n.get-your-hand-out.b: 1'
         - 'w.branch-pillar-of-fire 602: 3'
+        - 'w.buchanan-greatest-comeback 239: ?'
     tags: [name:malcolm-x, name:hayer-talmadge]
   - id: cal.1965-02-21.opinion
     when: Feb. 21
@@ -7414,6 +7521,24 @@ entries:
     c: 'De Gaulle to Jean Dutourd: he has just finished "Le Demi-Solde" with much pleasure, full of life, color and philosophy, with a talent careless in looks and moving at bottom.'
     n: '[[w.gaulle-lettres-notes-et-carnets-2]], Feb. 21, 1965, to Jean Dutourd. Names: de Gaulle, Dutourd.'
     tags: [name:de-gaulle-charles, name:jean-dutourd, ok:fields-place]
+  - id: cal.1965-02-21.china-leadership-11
+    when: Feb. 21
+    date: '1965-02-21'
+    place: peking
+    thread: china-leadership
+    c: At the home of Liu Xiwu 刘锡五, deputy secretary of the Central Control Commission, and He Zhen 何真, Kang Sheng 康生, with Li Chuli 李楚离, deputy head of the Organization Department, and Yang Xiaozhao 杨效昭, a Health Ministry cadre department head, Zhai Yintang 翟荫塘, of the Foreign Ministry's general affairs office, and Lu Peijing 陆佩菁, and the sisters Cao Yiou 曹轶欧 and Su Mei 苏枚, deputy head of the political department of the central political-legal cadre school, gathers at 6 p.m.; pressed by all, he writes in outline characters the couplet "The world is ours, the work must be done by all."
+    n: '[[w.kang-sheng-nianpu]], 361. Kang''s inscription (chronology, 361, from the original at China Guardian''s 2009 auction): 一九六五年二月二十一日星期日下午六时, 甲二十一号 Mengduan Hutong 孟端胡同, Peking''s West City; "世界是我们的，做事要大家来" (shijie shi women de, zuoshi yao dajia lai) is a couplet the young Mao wrote in 1919 (n.1754). The words: 傍晚 (361). Made public: [[w.kang-sheng-nianpu]] (2023; marking not seen). Check: whether the auction catalogue of 2009 printed the text first. To check: Kang Sheng, couplet in outline characters with inscription, Feb. 21, 1965, original at China Guardian''s 2009 auction (cited by [[w.kang-sheng-nianpu]], 361 n.1754). Names: Liu Xiwu, He Zhen, Kang Sheng, Li Chuli, Yang Xiaozhao, Zhai Yintang, Lu Peijing, Cao Yiou, Su Mei.'
+    src:
+      c: c298b79f
+      rows:
+        - 'w.kang-sheng-nianpu 361: all'
+        - 'via w.kang-sheng-nianpu 361 n.1754: all'
+    tags: [polity:prc, name:liu-xiwu, name:he-zhen, name:kang-sheng, name:li-chuli, name:yang-xiaozhao, name:zhai-yintang, name:lu-peijing, name:cao-yiou, name:su-mei]
+    time_range:
+      - 1965-02-21T10:00Z
+      - 1965-02-21T14:00Z
+    time_band: evening
+    time_zone: Asia/Shanghai
   - id: cal.1965-02-22.vietnam
     when: Feb. 22
     date: '1965-02-22'
@@ -7669,16 +7794,19 @@ entries:
     also: [china-zhou, china-industry]
     follows:
       - cal.1965-02-22.china-leadership-8
-    c: Peking 北京. Peng Zhen 彭真, with Mao Zedong 毛泽东, Zhou Enlai 周恩来, Deng Xiaoping 邓小平 and others, receives those at the navy's cadres' conference and the *Jiefangjun bao* editors' and reporters' conference, the third soldiers' troupe, and the delegates to conferences of industry, trade, agriculture and forestry and the unions.
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 400–401; [[w.pu-weihua-zalan-jiu-shijie]], 31 (Mao to the delegates of two army meetings: the "four firsts" good, a creation, a discovery; we relied on the army before and will again); [[w.teiwes-tragedy-of-lin-biao]], 204 (Mao, receiving navy cadres and *Jiefangjun bao* journalists, praises Lin''s work: the "four firsts" a creative and inventive feat; "we still need to rely on the PLA"); [[w.qian-xiangli-lishi-de-bianju]], 429 (Mao receives the Navy cadre work conference and the *Liberation Army Daily*''s editors and reporters on Feb. 22, 1965: the Four Firsts are good, a creation). The words: 下午 (IV, 400–401). The order: after [[cal.1965-02-22.china-leadership-8]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 400–401, its order on the page). To check: [[w.xuexi-ziliao-1962-1967]], 176 (cited by [[w.teiwes-tragedy-of-lin-biao]], 204 n.86a); [[w.qibin-zhongguo-gongchandang-zhizheng-sishinian]], 254 (cited by [[w.teiwes-tragedy-of-lin-biao]], 204 n.86b); [[w.mao-zedong-sixiang-wansui-beijing-1967]], 200 (cited by [[w.teiwes-tragedy-of-lin-biao]], 204 n.86c). Names: Peng Zhen, Mao Zedong, Zhou Enlai, Deng Xiaoping.'
+    c: 'Peking 北京. Peng Zhen 彭真, with Mao Zedong 毛泽东, Zhou Enlai 周恩来, Deng Xiaoping 邓小平 and others, receives those at the navy''s cadres'' conference and the *Jiefangjun bao* editors'' and reporters'' conference, the third soldiers'' troupe, and the delegates to conferences of industry, trade, agriculture and forestry and the unions.{1} Kang Sheng 康生 is among them; Mao: the "four firsts" are good, a creation and an invention; who says the Chinese cannot invent? We relied on the PLA before and will still. The "four firsts" are Lin Biao''s 林彪: the human factor, political work, ideological work and living thought first.{2}'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 400–401; [[w.pu-weihua-zalan-jiu-shijie]], 31 (Mao to the delegates of two army meetings: the "four firsts" good, a creation, a discovery; we relied on the army before and will again); [[w.teiwes-tragedy-of-lin-biao]], 204 (Mao, receiving navy cadres and *Jiefangjun bao* journalists, praises Lin''s work: the "four firsts" a creative and inventive feat; "we still need to rely on the PLA"); [[w.qian-xiangli-lishi-de-bianju]], 429 (Mao receives the Navy cadre work conference and the *Liberation Army Daily*''s editors and reporters on Feb. 22, 1965: the Four Firsts are good, a creation); [[w.kang-sheng-nianpu]], 361 (the reception and Mao''s words, 361–362). The words: 下午 (IV, 400–401). The order: after [[cal.1965-02-22.china-leadership-8]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 400–401, its order on the page). To check: [[w.xuexi-ziliao-1962-1967]], 176 (cited by [[w.teiwes-tragedy-of-lin-biao]], 204 n.86a); [[w.qibin-zhongguo-gongchandang-zhizheng-sishinian]], 254 (cited by [[w.teiwes-tragedy-of-lin-biao]], 204 n.86b); [[w.mao-zedong-sixiang-wansui-beijing-1967]], 200 (cited by [[w.teiwes-tragedy-of-lin-biao]], 204 n.86c); Xinhua report of 1965-02-22 (新华社讯), cited by [[w.kang-sheng-nianpu]], 361 n.1755. Names: Peng Zhen, Mao Zedong, Zhou Enlai, Deng Xiaoping, Kang Sheng, Lin Biao.'
     src:
-      c: 06c4f2e6
+      c: 6214e381
       rows:
-        - 'w.peng-zhen-nianpu-1902 IV, 400–401: all'
+        - 'w.peng-zhen-nianpu-1902 IV, 400–401: 1'
         - 'w.pu-weihua-zalan-jiu-shijie 31: ?'
         - 'w.teiwes-tragedy-of-lin-biao 204: ?'
         - 'w.qian-xiangli-lishi-de-bianju 429: ?'
-    tags: [polity:prc, name:peng-zhen, name:mao-zedong, name:zhou-enlai, name:deng-xiaoping, a:place:peking]
+        - 'w.kang-sheng-nianpu 361: 2'
+        - 'w.kang-sheng-nianpu 361: ?'
+        - 'via w.kang-sheng-nianpu 361 n.1755: 1, 2'
+    tags: [polity:prc, name:peng-zhen, name:mao-zedong, name:zhou-enlai, name:deng-xiaoping, a:place:peking, name:kang-sheng, name:lin-biao]
     time_range:
       - 1965-02-22T04:00Z
       - 1965-02-22T10:00Z
@@ -8397,14 +8525,16 @@ entries:
     when: Feb. 24
     date: '1965-02-24'
     thread: china-opera
-    c: Deng Xiaoping 邓小平 reads the Central Propaganda Department's plan for changes in the leadership of the Ministry of Culture, forwarded by Peng Zhen 彭真.
-    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1848 (Feb. 24, 1965); [[w.peng-zhen-nianpu-1902]], IV, 401 (Feb. 24, 1965; Peng Zhen agrees to the Propaganda Department''s plan for the Ministry of Culture''s leadership and asks Mao, Liu Shaoqi, Zhou Enlai, Deng Xiaoping and Kang Sheng to read it: after half a year of socialist cultural revolution in the ministry, the criticism of its ministers done; Xiao Wangdong first vice-minister and Party group secretary, Shi Ximin vice-minister and deputy secretary, Zhao Xinchu, Yan Jinsheng (also head of its political department) and Liu Baiyu vice-ministers; Qi Yanming and Xia Yan removed; the Center''s reply Apr. 7). The words: 审阅 (III, 1848). Made public: 2009 (the nianpu). Names: Deng Xiaoping, Peng Zhen.'
+    c: 'Deng Xiaoping 邓小平 reads the Central Propaganda Department''s plan for changes in the leadership of the Ministry of Culture, forwarded by Peng Zhen 彭真.{1} Peng Zhen agrees the plan and asks Mao 毛泽东, Liu Shaoqi 刘少奇, Zhou Enlai 周恩来, Deng and Kang Sheng 康生 to read it: the ministry''s half year of socialist cultural revolution has ended the criticism of its ministers; Xiao Wangdong 萧望东 to be first vice minister and Party group secretary, Shi Ximin 石西民 vice minister and deputy secretary, Zhao Xinchu 赵辛初, Yan Jinsheng 颜金生 (also head of its political department) and Liu Baiyu 刘白羽 vice ministers; Qi Yanming 齐燕铭 and Xia Yan 夏衍 removed. The Center''s reply is issued Apr. 7. Xiao was then second political commissar of the Nanjing Military Region, Shi head of the East China Bureau''s propaganda department, Zhao a secretary of the Hubei committee''s secretariat, Yan head of the Wuhan Military Region''s political department, Liu a vice chairman and Party secretary of the Writers'' Association.{2}'
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1848 (Feb. 24, 1965); [[w.peng-zhen-nianpu-1902]], IV, 401 (Feb. 24, 1965; Peng Zhen agrees to the Propaganda Department''s plan for the Ministry of Culture''s leadership and asks Mao, Liu Shaoqi, Zhou Enlai, Deng Xiaoping and Kang Sheng to read it: after half a year of socialist cultural revolution in the ministry, the criticism of its ministers done; Xiao Wangdong first vice-minister and Party group secretary, Shi Ximin vice-minister and deputy secretary, Zhao Xinchu, Yan Jinsheng (also head of its political department) and Liu Baiyu vice-ministers; Qi Yanming and Xia Yan removed; the Center''s reply Apr. 7); [[w.kang-sheng-nianpu]], 362 (the plan and reply). The words: 审阅 (III, 1848). Made public: 2009 (the nianpu). Names: Deng Xiaoping, Peng Zhen, Mao Zedong, Liu Shaoqi, Zhou Enlai, Kang Sheng, Xiao Wangdong, Shi Ximin, Zhao Xinchu, Yan Jinsheng, Liu Baiyu, Qi Yanming, Xia Yan.'
     src:
-      c: e319f14d
+      c: ee503366
       rows:
-        - 'w.deng-xiaoping-nianpu-1904 III, 1848: all'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1848: 1'
         - 'w.peng-zhen-nianpu-1902 IV, 401: ?'
-    tags: [polity:prc, name:deng-xiaoping, name:peng-zhen, vis:only:prc]
+        - 'w.kang-sheng-nianpu 362: 2'
+        - 'w.kang-sheng-nianpu 362: ?'
+    tags: [polity:prc, name:deng-xiaoping, name:peng-zhen, vis:only:prc, name:mao-zedong, name:liu-shaoqi, name:zhou-enlai, name:kang-sheng, name:xiao-wangdong, name:shi-ximin, name:zhao-xinchu, name:yan-jinsheng, name:liu-baiyu, name:qi-yanming, name:xia-yan]
   - id: cal.1965-02.republican-party-congress
     when: Feb. 24
     date: '1965-02-24'
@@ -8546,14 +8676,16 @@ entries:
     thread: china-mao
     follows:
       - cal.1965-02-25.china-leadership-3
-    c: 'Mao, at one o''clock, on the publisher''s note to the third volume of *Khrushchev''s Speeches* 《赫鲁晓夫言论》 that Kang Sheng 康生 sent him Feb. 24, to be broadcast the night of the 25th and printed the 26th: read, agreed, do so.'
-    n: '[[w.jianguo-yilai-mao-zedong]], XVIII, 18–19 (Feb. 25, 1965; Mao''s note, "Feb. 25, one o''clock" (一时), a.m. or p.m. not said; printed from the manuscript). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]] (1987–98; Check: the volume and year). The order: after [[cal.1965-02-25.china-leadership-3]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XVIII, 16–17, 18–19). To check: Kang Sheng, letter to Mao Zedong sending the publisher''s note to the third volume of *Khrushchev''s Speeches*, to be broadcast the night of Feb. 25 and printed Feb. 26, Feb. 24, 1965 (cited by [[w.jianguo-yilai-mao-zedong]], XVIII, 18 n.1). Names: Mao Zedong, Kang Sheng, Khrushchev.'
+    c: 'Mao, at one o''clock, on the publisher''s note to the third volume of *Khrushchev''s Speeches* 《赫鲁晓夫言论》 that Kang Sheng 康生 sent him Feb. 24, to be broadcast the night of the 25th and printed the 26th: read, agreed, do so.{1} The note says the first two volumes, his speeches of 1932–53, came out before his fall; all his public speeches from his first secretaryship to October 1964 are now to follow in full, up to thirty volumes.{2}'
+    n: '[[w.jianguo-yilai-mao-zedong]], XVIII, 18–19 (Feb. 25, 1965; Mao''s note, "Feb. 25, one o''clock" (一时), a.m. or p.m. not said; printed from the manuscript); [[w.kang-sheng-nianpu]], 362 (Mao''s note and the publisher''s note). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]] (1987–98; Check: the volume and year). The order: after [[cal.1965-02-25.china-leadership-3]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XVIII, 16–17, 18–19). To check: Kang Sheng, letter to Mao Zedong sending the publisher''s note to the third volume of *Khrushchev''s Speeches*, to be broadcast the night of Feb. 25 and printed Feb. 26, Feb. 24, 1965 (cited by [[w.jianguo-yilai-mao-zedong]], XVIII, 18 n.1); [[w.zedong-mao-zedong-nianpu]], V, 482 (cited by [[w.kang-sheng-nianpu]], 362 n.1764). Names: Mao Zedong, Kang Sheng, Khrushchev.'
     src:
-      c: 631a5bf1
+      c: af52ce14
       rows:
-        - 'w.jianguo-yilai-mao-zedong XVIII, 18–19: all'
-        - 'via w.jianguo-yilai-mao-zedong XVIII, 18 n.1: all'
-        - 'via w.jianguo-yilai-mao-zedong XVIII, 19 n.1: all'
+        - 'w.jianguo-yilai-mao-zedong XVIII, 18–19: 1'
+        - 'via w.jianguo-yilai-mao-zedong XVIII, 18 n.1: 1'
+        - 'via w.jianguo-yilai-mao-zedong XVIII, 19 n.1: 1'
+        - 'w.kang-sheng-nianpu 362: 2'
+        - 'w.kang-sheng-nianpu 362: ?'
     tags: [polity:prc, name:mao-zedong, name:kang-sheng, name:khrushchev-nikita-s, vis:only:prc]
   - id: cal.1965-02-25.china-leadership-5
     when: Feb. 25
@@ -9433,10 +9565,10 @@ entries:
     date: '1965-02-28'
     place: mu-gia-pass
     thread: laos
-    c: 'The Navys first choke point mission in Barrel Roll: 14 Skyhawks and 10 Skyraiders from the *Coral Sea*, 2 Crusaders photographing, against Mụ Giạ Pass, 117 bombs of 500 to 2,000 pounds, some fused to explode six days later. No antiaircraft fire.'
+    c: 'The Navy''s first choke point mission in Barrel Roll: 14 Skyhawks and 10 Skyraiders from the *Coral Sea*, 2 Crusaders photographing, against Mụ Giạ Pass, 117 bombs of 500 to 2,000 pounds, some fused to explode six days later. No antiaircraft fire.'
     n: '[[w.marolda-united-states-navy-and]], 510. Made public: [[w.marolda-united-states-navy-and]], 510 (1986).'
     src:
-      c: ec0e2115
+      c: ecd72451
       rows:
         - 'w.marolda-united-states-navy-and 510: all'
     tags: [a:place:mu-gia-pass]
@@ -9910,3 +10042,10 @@ entries:
     c: Pompidou and Couve de Murville visit India.
     n: '[[w.gaulle-discours-et-messages-5]], Mar. 25, 1966, at the Élysée, n.50. Names: Pompidou, Couve de Murville.'
     tags: [name:pompidou-georges-j-r, name:couve-de-murville-maurice, polity:fr, polity:in]
+  - id: cal.1965-02.congo
+    when: Feb.
+    date: 1965-02
+    thread: congo
+    also: [belgium]
+    c: Belgium and the Congo reach a financial settlement.
+    n: '[FRUS 1964–68, XXIII, doc. 469](https://history.state.gov/historicaldocuments/frus1964-68v23/d469) (background). Made public: FRUS 1964–68, XXIII (2013). Check: the day and terms.'

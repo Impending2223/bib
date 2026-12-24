@@ -138,11 +138,12 @@ entries:
     date: '1962-06-01'
     thread: china-propaganda
     c: Deng Xiaoping 邓小平 approves Kang Sheng's 康生 request on arranging several pieces of theoretical work.
-    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1708 (June 1, 1962). Made public: 2009 (the nianpu). Names: Deng Xiaoping, Kang Sheng.'
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1708 (June 1, 1962); [[w.kang-sheng-nianpu]], 302. Made public: 2009 (the nianpu). Names: Deng Xiaoping, Kang Sheng.'
     src:
       c: 2a5e50f6
       rows:
         - 'w.deng-xiaoping-nianpu-1904 III, 1708: all'
+        - 'w.kang-sheng-nianpu 302: all'
     tags: [polity:prc, name:deng-xiaoping, name:kang-sheng, vis:only:prc]
   - id: cal.1962-06-01.china-leadership-5
     when: June 1
@@ -434,6 +435,14 @@ entries:
     c: 'Élysée, by the 1986 chronology: de Gaulle with Adenauer.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 417. Check: the day; the same weekend de Gaulle received Macmillan at Champs. Names: de Gaulle, Adenauer.'
     tags: [name:de-gaulle-charles, name:adenauer-konrad]
+  - id: cal.1962-06-02.soviet-union
+    when: June 2
+    date: '1962-06-02'
+    place: moscow
+    thread: soviet-union
+    c: The Central Committee and Council of Ministers resolve on measures to increase the fish catch and the fishing industry's output.
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 776 (VIII, comments, n.16, the editors'' note). Made public: 2009. To check: *Resheniya partii i pravitel''stva po khozyaistvennym voprosam*, V, 96–106 (cited by [[w.khrushchev-dva-tsveta-vremeni]], II, 776).'
+    tags: [polity:ussr, vis:only:ussr]
   - id: cal.1962-06-02.european-community-2
     when: June 2
     date: '1962-06-02'
@@ -601,6 +610,13 @@ entries:
     c: 'Shanghai 上海. Chen Yun 陈云, by letter to Zhou Liang 周良: nearly a year since they parted at Suzhou 苏州; the pingtan 评弹 research materials he sent hold much of value, useful work, to be carried on.'
     n: '[[w.chen-yun-nianpu-xiuding]], III, 134. Made public: [[w.chen-yun-tongzhi-guanyu-1997]] (1997; marking not seen), where the nianpu says it is printed. To check: [[w.chen-yun-tongzhi-guanyu-1997]] (as 《做好评弹资料的搜集工作》); [[w.chen-yun-tongzhi-guanyu]] (the 1983 first edition, which may print it earlier). Names: Chen Yun. Check: whether the 1983 first edition ([[w.chen-yun-tongzhi-guanyu]]) prints it; if so, Made public: [[w.chen-yun-tongzhi-guanyu]] (1983; marking not seen).'
     tags: [polity:prc, name:chen-yun, vis:only:prc, a:place:shanghai, a:place:suzhou]
+  - id: cal.1962-06-03.china-propaganda-2
+    when: June 3
+    date: '1962-06-03'
+    thread: china-propaganda
+    c: 'Kang Sheng writes to Yang Zhihua: forty regulated verses in memory of Qu Qiubai by one Yang Muzhi of Changzhou, very well written, have reached him; if she knows the man, let him know.'
+    n: '[[w.kang-sheng-nianpu]], 302. Made public: 2023 ([[w.kang-sheng-nianpu]]). To check: Kang Sheng to Yang Zhihua, June 3, 1962, the original as sold at the Xiling Yinshe autumn 2018 auction (cited by [[w.kang-sheng-nianpu]], 302 n.1362). Names: Qu Qiubai 瞿秋白, Kang Sheng 康生, Yang Zhihua 杨之华, Yang Muzhi 羊牧之.'
+    tags: [polity:prc, name:qu-qiubai, name:kang-sheng, name:yang-zhihua, name:yang-muzhi, ok:fields-place]
   - id: cal.1962-06-03.europe-and-the-alliance
     when: June 3
     date: '1962-06-03'
@@ -1059,18 +1075,22 @@ entries:
     place: california
     thread: governors
     also: [elections-1962]
-    c: 'California primaries for governor. Republican: Nixon over Shell, 1,285,151 to 656,542, 65.4 percent.{1} Democratic: Governor Brown renominated over Stuart, 1,739,792 to 103,654, 81.4 percent.{2} The contest with Shell, and Nixon''s break with the John Birch Society, shift many ultraconservatives to Shell and leave scars through the general election.{3}'
-    n: '[*Statement of Vote, Consolidated Primary Election, June 5, 1962*](https://archive.org/details/stateofcaliforn195262cali/page/n364) (Cal. Secretary of State), 6–7. Brown''s share and Stuart''s count: [Wikipedia, "1962 California gubernatorial election"](https://en.wikipedia.org/wiki/1962_California_gubernatorial_election). [[w.nixon-rn]], 241 (Nixon over Shell, Shell over a third of the vote); [[w.novak-agony-of-the-g]], 86 (Knight withdrawn with hepatitis; Shell, from the right, the stronger threat: Rubel raising funds for him, the Los Angeles County Committee and Gaston''s Young Republicans his); [[w.witcover-resurrection-of-richard-nixon]], 30; [[w.ambrose-nixon-1987]], 659 (Nixon over Shell, two to one); [[w.buchanan-greatest-comeback]], 12 (Nixon over Shell). To check: [[w.rarick-california-rising]]. Names: Nixon, Shell, Brown.'
+    c: 'California primaries for governor.{4} Republican: Nixon over Shell, 1,285,151 to 656,542, 65.4 percent.{5} Democratic: Governor Brown renominated over Stuart, 1,739,792 to 103,654, 81.4 percent.{2} The contest with Shell, and Nixon''s break with the John Birch Society, shift many ultraconservatives to Shell and leave scars through the general election.{3}'
+    cut_from:
+      '4': '1'
+      '5': '1'
+    n: '[*Statement of Vote, Consolidated Primary Election, June 5, 1962*](https://archive.org/details/stateofcaliforn195262cali/page/n364) (Cal. Secretary of State), 6–7. Brown''s share and Stuart''s count: [Wikipedia, "1962 California gubernatorial election"](https://en.wikipedia.org/wiki/1962_California_gubernatorial_election). [[w.nixon-rn]], 241 (Nixon over Shell, Shell over a third of the vote); [[w.novak-agony-of-the-g]], 86 (Knight withdrawn with hepatitis; Shell, from the right, the stronger threat: Rubel raising funds for him, the Los Angeles County Committee and Gaston''s Young Republicans his); [[w.witcover-resurrection-of-richard-nixon]], 30; [[w.ambrose-nixon-1987]], 659 (Nixon over Shell, two to one); [[w.buchanan-greatest-comeback]], 12 (Nixon over Shell); [[w.cq-weekly-report]], Nov. 15, 1963, 1936, 1955 (Shell''s primary). To check: [[w.rarick-california-rising]]. Names: Nixon, Shell, Brown.'
     src:
       c: 5d771b32
       rows:
-        - 'https://archive.org/details/stateofcaliforn195262cali/page/n364: 1, 2'
-        - 'https://en.wikipedia.org/wiki/1962_California_gubernatorial_election: 1, 2'
-        - 'w.nixon-rn 241: 1'
-        - 'w.novak-agony-of-the-g 86: 1'
+        - 'https://archive.org/details/stateofcaliforn195262cali/page/n364: 4, 5, 2'
+        - 'https://en.wikipedia.org/wiki/1962_California_gubernatorial_election: 4, 5, 2'
+        - 'w.nixon-rn 241: 4, 5'
+        - 'w.novak-agony-of-the-g 86: 4, 5'
         - 'w.witcover-resurrection-of-richard-nixon 30: 3'
         - 'w.ambrose-nixon-1987 659: ?'
         - 'w.buchanan-greatest-comeback 12: ?'
+        - 'w.cq-weekly-report Nov. 15, 1963, 1936, 1955: 5'
     tags: [name:nixon-richard-m, name:shell-joseph-c, state:ca, name:brown-edmund-g, a:place:california]
     time_range:
       - 1962-06-06T03:00Z
@@ -3323,6 +3343,13 @@ entries:
     c: 'Gejiu 个旧. Zhu De 朱德 inspects the Gejiu tin mine 个旧锡矿 and writes an inscription for it: "Tin first, comprehensive use, quality and quantity both, economic accounting" 以锡为主，综合利用，重质重量，经济核算.{1} He explains "comprehensive use": crossing the grasslands on the Long March 长征, when the troops killed a beast nothing was thrown away, bone, meat, hoof and hide all used; with Gejiu''s riches comprehensive use matters the more.{2}'
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1843. Made public: [[w.zhu-de-nianpu-xinbian]], III, 1843 (2016; copyright page seen: no 内部 mark). To check: [[w.zhu-de-nianpu]] (the 1986 edition). Names: Zhu De. Check: whether the 1986 edition prints it; if so, Made public: [[w.zhu-de-nianpu]] (1986; marking not seen).'
     tags: [polity:prc, name:zhu-de, vis:only:prc@2, a:place:gejiu]
+  - id: cal.1962-06-10.china-propaganda
+    when: June 10
+    date: '1962-06-10'
+    thread: china-propaganda
+    c: 'Kang Sheng to the culture section of Zhucheng county, Shandong: take care of the 23 surviving woodblocks of the *Shupu* and find whether any are missing or damaged; are the Langya and Yanguang stelae still there?'
+    n: '[[w.kang-sheng-nianpu]], 302–303. Made public: 2023 ([[w.kang-sheng-nianpu]]). To check: Kang Sheng to the Zhucheng county culture section, June 10, 1962, original in the Zhucheng Famous Persons Hall 诸城名人馆 (cited by [[w.kang-sheng-nianpu]], 303 n.1363). Names: Kang Sheng 康生.'
+    tags: [polity:prc, name:kang-sheng, ok:fields-place]
   - id: cal.1962-06-10.france
     when: June 10
     date: '1962-06-10'
@@ -4383,6 +4410,13 @@ entries:
     c: 'De Gaulle''s official tour, June 14–17, with addresses: Luxeuil, Lure, Vesoul; Dole, Lons-le-Saunier, Saint-Claude; Pontarlier, Besançon, Montbéliard; and Belfort.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 417. Names: de Gaulle.'
     tags: [name:de-gaulle-charles]
+  - id: cal.1962-06-14.defense-3
+    when: June 14
+    date: '1962-06-14'
+    place: washington
+    thread: defense
+    c: NSAM 163, Training Objectives for Counterinsurgency.
+    n: '[FRUS 1964–68, XXXIII, doc. 191](https://history.state.gov/historicaldocuments/frus1964-68v33/d191) (n.2; superseded by NSAM 283). Made public: FRUS 1964–68, XXXIII (2004). To check: NSAM 163, June 14, 1962, State, S/S-NSC Files, Lot 72 D 316 (cited by FRUS 1964–68, XXXIII, doc. 191 n.2). Check: the place.'
   - id: cal.1962-06-14.west-germany
     when: June 14
     date: '1962-06-14'
@@ -4855,14 +4889,15 @@ entries:
     date: '1962-06-16'
     place: peking
     thread: china-foreign
-    c: Peking 北京. Peng Zhen 彭真, with Zhu De 朱德, Deng Xiaoping 邓小平 and others, meets at the station the delegation of the Supreme People's Assembly of Korea led by "Piao Jinzhe" 朴金喆, member of its Standing Committee and vice-chairman of the Korean Workers' Party, and speaks at the welcome.
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 200; [[w.chen-yi-nianpu]], 921 (June 16, 1962, morning; Chen Yi at the station welcomes the delegation led by "Piao Jinzhe" 朴金喆, member of the Standing Committee of the Supreme People''s Assembly and vice-chairman of the Korean Workers'' Party''s Central Committee). The words: 上午 (IV, 200). Made public: [[w.chen-yi-nianpu]], 921 (1995; marking not seen). Names: Peng Zhen, Zhu De, Deng Xiaoping. Check: the Latin form of "Piao Jinzhe" 朴金哲.'
+    c: Peking 北京. Peng Zhen 彭真, with Zhu De 朱德, Deng Xiaoping 邓小平 and others, meets at the station the delegation of the Supreme People's Assembly of Korea led by "Piao Jinzhe" 朴金喆, member of its Standing Committee and vice-chairman of the Korean Workers' Party, and speaks at the welcome.{1} Kang Sheng too.{2}
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 200; [[w.chen-yi-nianpu]], 921 (June 16, 1962, morning; Chen Yi at the station welcomes the delegation led by "Piao Jinzhe" 朴金喆, member of the Standing Committee of the Supreme People''s Assembly and vice-chairman of the Korean Workers'' Party''s Central Committee); [[w.kang-sheng-nianpu]], 303. The words: 上午 (IV, 200). Made public: [[w.chen-yi-nianpu]], 921 (1995; marking not seen). To check: Xinhua report of June 16, 1962 (cited by [[w.kang-sheng-nianpu]], 303 n.1364). Names: Peng Zhen, Zhu De, Deng Xiaoping, Kang Sheng. Check: the Latin form of "Piao Jinzhe" 朴金哲.'
     src:
-      c: 1377f043
+      c: 9ac395d4
       rows:
-        - 'w.peng-zhen-nianpu-1902 IV, 200: all'
+        - 'w.peng-zhen-nianpu-1902 IV, 200: 1'
         - 'w.chen-yi-nianpu 921: ?'
-    tags: [polity:prc, name:peng-zhen, name:zhu-de, name:deng-xiaoping, a:place:peking]
+        - 'w.kang-sheng-nianpu 303: 2'
+    tags: [polity:prc, name:peng-zhen, name:zhu-de, name:deng-xiaoping, a:place:peking, name:kang-sheng]
     time_range:
       - 1962-06-15T22:00Z
       - 1962-06-16T04:00Z
@@ -4873,15 +4908,16 @@ entries:
     date: '1962-06-16'
     place: peking
     thread: china-foreign
-    c: Peking 北京. Peng Zhen 彭真 at the dinner for "Piao Jinzhe" 朴金喆 and the Korean Supreme People's Assembly's delegation.
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 200; [[w.chen-yi-nianpu]], 921 (June 16, 1962, evening; Chen Yi at Zhu De''s banquet for the delegation, its deputy heads 康良煜 and 朴信德); [[w.zhu-de-nianpu-xinbian]], III, 1843 (June 16, 1962; that evening Zhu De 朱德 gives the welcome banquet for "Piao Jinzhe" 朴金哲 and the delegation, and speaks). The words: 并出席晚宴 (IV, 200). Made public: [[w.chen-yi-nianpu]], 921 (1995; marking not seen). See [[cal.1962-06-16.china-leadership-8]]. Names: Peng Zhen, Piao Jinzhe. Check: the Latin form of "Piao Jinzhe" 朴金哲.'
+    c: Peking 北京. Peng Zhen 彭真 at the dinner for "Piao Jinzhe" 朴金喆 and the Korean Supreme People's Assembly's delegation.{1} Kang Sheng too, at the dinner Zhu De gives.{2}
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 200; [[w.chen-yi-nianpu]], 921 (June 16, 1962, evening; Chen Yi at Zhu De''s banquet for the delegation, its deputy heads 康良煜 and 朴信德); [[w.zhu-de-nianpu-xinbian]], III, 1843 (June 16, 1962; that evening Zhu De 朱德 gives the welcome banquet for "Piao Jinzhe" 朴金哲 and the delegation, and speaks); [[w.kang-sheng-nianpu]], 303. The words: 并出席晚宴 (IV, 200). Made public: [[w.chen-yi-nianpu]], 921 (1995; marking not seen). To check: Xinhua report of June 16, 1962 (cited by [[w.kang-sheng-nianpu]], 303 n.1364). See [[cal.1962-06-16.china-leadership-8]]. Names: Peng Zhen, Piao Jinzhe, Kang Sheng. Check: the Latin form of "Piao Jinzhe" 朴金哲.'
     src:
-      c: ba7a20d3
+      c: 8d1f193c
       rows:
-        - 'w.peng-zhen-nianpu-1902 IV, 200: all'
+        - 'w.peng-zhen-nianpu-1902 IV, 200: 1'
         - 'w.chen-yi-nianpu 921: ?'
         - 'w.zhu-de-nianpu-xinbian III, 1843: ?'
-    tags: [polity:prc, name:peng-zhen, name:pak-kum-chol, a:place:peking]
+        - 'w.kang-sheng-nianpu 303: 2'
+    tags: [polity:prc, name:peng-zhen, name:pak-kum-chol, a:place:peking, name:kang-sheng]
     time_range:
       - 1962-06-16T11:00Z
       - 1962-06-16T14:00Z
@@ -5015,29 +5051,31 @@ entries:
     place: peking
     thread: china-liu
     also: [korea, china-foreign]
-    c: The Great Hall 人民大会堂, 6 p.m. Liu Shaoqi's 刘少奇 small dinner for "Piao Jinzhe" 朴金哲; Yang Shangkun 杨尚昆 attends.
-    n: '[[w.yang-shangkun-riji]], II, 184 (June 17, 1962; note 3: "Piao Jinzhe"); [[w.chen-yi-nianpu]], 921 (June 17, 1962, afternoon; Liu Shaoqi receives the delegation and gives it a dinner, Chen Yi present); [[w.peng-zhen-nianpu-1902]], IV, 201 (June 17, 1962, afternoon; Peng Zhen, with Song Qingling, Dong Biwu, Zhu De, Deng Xiaoping and others, at Liu Shaoqi''s meeting with and banquet for the delegation). The words: 6时 (II, 184). Made public: [[w.chen-yi-nianpu]], 921 (1995; copyright page seen: no 内部 mark). Names: Liu Shaoqi, Piao Jinzhe, Yang Shangkun. Check: whether the press reported the dinner at the time; if so, it is an open act and takes no Made public. Check: the Latin form of "Piao Jinzhe" 朴金哲.'
+    c: The Great Hall 人民大会堂, 6 p.m. Liu Shaoqi's 刘少奇 small dinner for "Piao Jinzhe" 朴金哲; Yang Shangkun 杨尚昆 attends.{1} Kang Sheng too.{2}
+    n: '[[w.yang-shangkun-riji]], II, 184 (June 17, 1962; note 3: "Piao Jinzhe"); [[w.chen-yi-nianpu]], 921 (June 17, 1962, afternoon; Liu Shaoqi receives the delegation and gives it a dinner, Chen Yi present); [[w.peng-zhen-nianpu-1902]], IV, 201 (June 17, 1962, afternoon; Peng Zhen, with Song Qingling, Dong Biwu, Zhu De, Deng Xiaoping and others, at Liu Shaoqi''s meeting with and banquet for the delegation); [[w.kang-sheng-nianpu]], 303. The words: 6时 (II, 184). Made public: [[w.chen-yi-nianpu]], 921 (1995; copyright page seen: no 内部 mark). To check: Xinhua report of June 16, 1962 (cited by [[w.kang-sheng-nianpu]], 303 n.1364). Names: Liu Shaoqi, Piao Jinzhe, Yang Shangkun, Kang Sheng. Check: whether the press reported the dinner at the time; if so, it is an open act and takes no Made public. Check: the Latin form of "Piao Jinzhe" 朴金哲.'
     src:
-      c: 7fba68b8
+      c: ebc708d8
       rows:
-        - 'w.yang-shangkun-riji II, 184: all'
+        - 'w.yang-shangkun-riji II, 184: 1'
         - 'w.chen-yi-nianpu 921: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 201: ?'
-    tags: [polity:prc, name:liu-shaoqi, vis:only:prc+dprk, name:pak-kum-chol, name:yang-shangkun]
+        - 'w.kang-sheng-nianpu 303: 2'
+    tags: [polity:prc, name:liu-shaoqi, vis:only:prc+dprk, name:pak-kum-chol, name:yang-shangkun, name:kang-sheng]
     time_zone: Asia/Shanghai
   - id: cal.1962-06-17.china-leadership-5
     when: June 17
     date: '1962-06-17'
     place: peking
     thread: china-foreign
-    c: 'The Great Hall of the People 人民大会堂, Peking. Peng Zhen 彭真, with Zhu De 朱德, Deng Xiaoping 邓小平 and others, at the meeting of more than 10,000 of Peking welcoming the Korean Supreme People''s Assembly''s delegation, and speaks: the two peoples neighbors sharing hardship, brothers of one purpose, their friendship forged in long common struggle, no force can break it.'
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 200; [[w.chen-yi-nianpu]], 921 (June 17, 1962, morning; Chen Yi at the Peking meeting welcoming the delegation). The words: 上午 (IV, 200). Made public: [[w.chen-yi-nianpu]], 921 (1995; marking not seen). See [[cal.1962-06-16.china-leadership-6]]. Names: Peng Zhen, Zhu De, Deng Xiaoping.'
+    c: 'The Great Hall of the People 人民大会堂, Peking. Peng Zhen 彭真, with Zhu De 朱德, Deng Xiaoping 邓小平 and others, at the meeting of more than 10,000 of Peking welcoming the Korean Supreme People''s Assembly''s delegation, and speaks: the two peoples neighbors sharing hardship, brothers of one purpose, their friendship forged in long common struggle, no force can break it.{1} Kang Sheng too.{2}'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 200; [[w.chen-yi-nianpu]], 921 (June 17, 1962, morning; Chen Yi at the Peking meeting welcoming the delegation); [[w.kang-sheng-nianpu]], 303. The words: 上午 (IV, 200). Made public: [[w.chen-yi-nianpu]], 921 (1995; marking not seen). To check: Xinhua report of June 16, 1962 (cited by [[w.kang-sheng-nianpu]], 303 n.1364). See [[cal.1962-06-16.china-leadership-6]]. Names: Peng Zhen, Zhu De, Deng Xiaoping, Kang Sheng.'
     src:
-      c: 80519ca3
+      c: da6bef7e
       rows:
-        - 'w.peng-zhen-nianpu-1902 IV, 200: all'
+        - 'w.peng-zhen-nianpu-1902 IV, 200: 1'
         - 'w.chen-yi-nianpu 921: ?'
-    tags: [polity:prc, name:peng-zhen, name:zhu-de, name:deng-xiaoping, a:place:peking]
+        - 'w.kang-sheng-nianpu 303: 2'
+    tags: [polity:prc, name:peng-zhen, name:zhu-de, name:deng-xiaoping, a:place:peking, name:kang-sheng]
     time_range:
       - 1962-06-16T22:00Z
       - 1962-06-17T04:00Z
@@ -5281,13 +5319,14 @@ entries:
     place: peking
     thread: china-liu
     also: [china-foreign]
-    c: The Great Hall of the People 人民大会堂, Peking. Peng Zhen 彭真, with Liu Shaoqi 刘少奇, Dong Biwu 董必武, Zhu De 朱德, Deng Xiaoping 邓小平 and others, sees the song and dance of the Korean State Art Theater, visiting Peking.
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 201. The words: 晚 (IV, 201). Made public: [[w.peng-zhen-nianpu-1902]], IV, 201 (2012; marking not seen). Names: Peng Zhen, Liu Shaoqi, Dong Biwu, Zhu De, Deng Xiaoping.'
+    c: The Great Hall of the People 人民大会堂, Peking. Peng Zhen 彭真, with Liu Shaoqi 刘少奇, Dong Biwu 董必武, Zhu De 朱德, Deng Xiaoping 邓小平 and others, sees the song and dance of the Korean State Art Theater, visiting Peking.{1} Kang Sheng too.{2}
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 201; [[w.kang-sheng-nianpu]], 303. The words: 晚 (IV, 201). Made public: [[w.peng-zhen-nianpu-1902]], IV, 201 (2012; marking not seen). To check: Xinhua report of June 16, 1962 (cited by [[w.kang-sheng-nianpu]], 303 n.1364). Names: Peng Zhen, Liu Shaoqi, Dong Biwu, Zhu De, Deng Xiaoping, Kang Sheng.'
     src:
-      c: 77c5a9f4
+      c: 2c2c760c
       rows:
-        - 'w.peng-zhen-nianpu-1902 IV, 201: all'
-    tags: [polity:prc, name:peng-zhen, name:liu-shaoqi, name:dong-biwu, name:zhu-de, name:deng-xiaoping, a:place:peking]
+        - 'w.peng-zhen-nianpu-1902 IV, 201: 1'
+        - 'w.kang-sheng-nianpu 303: 2'
+    tags: [polity:prc, name:peng-zhen, name:liu-shaoqi, name:dong-biwu, name:zhu-de, name:deng-xiaoping, a:place:peking, name:kang-sheng]
     time_range:
       - 1962-06-18T11:00Z
       - 1962-06-18T14:00Z
@@ -5594,6 +5633,15 @@ entries:
         - 'w.ddf-1962 II, no. 14, 60 n.4: 2'
     tags: [name:de-gaulle-charles, name:rusk-dean, name:couve-de-murville-maurice, name:gavin-james-m, name:kohler-foy-d, name:constantin-andronikof]
     time_zone: Europe/Paris
+  - id: cal.1962-06-19.china-leadership-8
+    when: June 19
+    date: '1962-06-19'
+    place: peking
+    thread: china-leadership
+    also: [china-foreign]
+    c: Kang Sheng takes "Piao Jinzhe"'s delegation of the DPRK Supreme People's Assembly to the China–Korea Friendship People's Commune in Peking's southern suburbs.
+    n: '[[w.kang-sheng-nianpu]], 303. To check: Xinhua report of June 16, 1962 (cited by [[w.kang-sheng-nianpu]], 303 n.1364). Names: Kang Sheng 康生, "Piao Jinzhe".'
+    tags: [polity:prc, name:kang-sheng, name:pak-kum-chol]
   - id: cal.1962-06-19.berlin-and-vienna
     when: June 19
     date: '1962-06-19'
@@ -6011,9 +6059,14 @@ entries:
     when: June 20
     date: '1962-06-20'
     thread: china-foreign
-    c: Chen Yi 陈毅 at the airport sees the Korean Supreme People's Assembly's delegation off on its tour outside Peking 北京.
-    n: '[[w.chen-yi-nianpu]], 921. The words: 上午 (921). Made public: [[w.chen-yi-nianpu]], 921 (1995; marking not seen). Names: Chen Yi.'
-    tags: [polity:prc, polity:dprk, name:chen-yi, ok:fields-place, a:place:peking]
+    c: Chen Yi 陈毅 at the airport sees the Korean Supreme People's Assembly's delegation off on its tour outside Peking 北京.{1} Kang Sheng too.{2}
+    n: '[[w.chen-yi-nianpu]], 921; [[w.kang-sheng-nianpu]], 303. The words: 上午 (921). Made public: [[w.chen-yi-nianpu]], 921 (1995; marking not seen). To check: Xinhua report of June 16, 1962 (cited by [[w.kang-sheng-nianpu]], 303 n.1364). Names: Chen Yi, Kang Sheng.'
+    src:
+      c: f7775e23
+      rows:
+        - 'w.chen-yi-nianpu 921: 1'
+        - 'w.kang-sheng-nianpu 303: 2'
+    tags: [polity:prc, polity:dprk, name:chen-yi, ok:fields-place, a:place:peking, name:kang-sheng]
     time_range:
       - 1962-06-19T22:00Z
       - 1962-06-20T04:00Z
@@ -7484,14 +7537,15 @@ entries:
     date: '1962-06-24'
     place: peking
     thread: china-foreign
-    c: Peng Zhen 彭真 brings the Korean Supreme People's Assembly's delegation back from Hangzhou 杭州 to Peking 北京.
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 203; [[w.chen-yi-nianpu]], 921 (June 24, 1962, afternoon; Chen Yi at the airport welcomes the delegation back). The words: 下午 (IV, 203). Made public: [[w.chen-yi-nianpu]], 921 (1995; marking not seen). See [[cal.1962-06-23.china-leadership-6]]. Names: Peng Zhen.'
+    c: Peng Zhen 彭真 brings the Korean Supreme People's Assembly's delegation back from Hangzhou 杭州 to Peking 北京.{1} Chen Yi and Kang Sheng meet it at the airport.{2}
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 203; [[w.chen-yi-nianpu]], 921 (June 24, 1962, afternoon; Chen Yi at the airport welcomes the delegation back); [[w.kang-sheng-nianpu]], 303. The words: 下午 (IV, 203). Made public: [[w.chen-yi-nianpu]], 921 (1995; marking not seen). To check: Xinhua report of June 16, 1962 (cited by [[w.kang-sheng-nianpu]], 303 n.1364). See [[cal.1962-06-23.china-leadership-6]]. Names: Peng Zhen, Kang Sheng.'
     src:
-      c: 65989ce9
+      c: e4285e48
       rows:
-        - 'w.peng-zhen-nianpu-1902 IV, 203: all'
+        - 'w.peng-zhen-nianpu-1902 IV, 203: 1'
         - 'w.chen-yi-nianpu 921: ?'
-    tags: [polity:prc, name:peng-zhen, a:place:hangzhou, a:place:peking]
+        - 'w.kang-sheng-nianpu 303: 2'
+    tags: [polity:prc, name:peng-zhen, a:place:hangzhou, a:place:peking, name:kang-sheng]
     time_range:
       - 1962-06-24T04:00Z
       - 1962-06-24T10:00Z
@@ -7630,16 +7684,17 @@ entries:
     place: peking
     thread: china-foreign
     also: [korea]
-    c: 'Chen Yi, Vice-Premier, speaks at a rally in the capital marking the 12th anniversary of the Korean war. China fully supports the Korean people''s struggle to have the U.S. forces leave South Korea and to unify the country peacefully. He condemns the U.S. for backing the Kuomintang clique''s attempt to raid the coastal areas of the mainland, and warns that the U.S. must bear all the grave consequences.{1} More than 10,000 attend. Peng Zhen 彭真 presides and opens it: if the peoples of the world unite against U.S. imperialism''s policies of aggression and war, the cause of world peace and human progress will win. Chen Yi and "Piao Jinzhe" 朴金喆, head of the Korean delegation, speak.{2} Zhu De 朱德 and Deng Xiaoping 邓小平 attend.{3}'
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 232 (June 25, 1962); [[w.chen-yi-nianpu]], 921–922 (June 25, 1962, evening, at the Peking Workers'' Gymnasium 北京工人体育馆; Chen Yi backs the Korean demand that American troops leave South Korea, and the Vietnamese struggle, and warns that the United States bears all responsibility for Chiang''s planned invasion of the coast); [[w.peng-zhen-nianpu-1902]], IV, 203 (June 25, 1962, evening; the meeting of more than 10,000 of the capital at the Peking Workers'' Gymnasium; Peng Zhen presides and opens it (the peoples of the world, united against U.S. imperialism''s policies of aggression and war, will win); Chen Yi and "Piao Jinzhe", head of the Korean delegation, speak); [[w.zhu-de-nianpu-xinbian]], III, 1845 (June 25, 1962; Zhu De 朱德, with Deng Xiaoping 邓小平, Peng Zhen 彭真 and others, at the capital''s rally, so printed, for the twelfth anniversary of the "liberation" of the Democratic People''s Republic of Korea 首都各界人民纪念朝鲜民主主义人民共和国解放十二周年集会); [[w.peng-zhen-nianpu-1902]], IV, 203; [[w.zhu-de-nianpu-xinbian]], III, 1845. Made public: [[w.chen-yi-nianpu]], 921–922 (1995; marking not seen). Names: Chen Yi, Peng Zhen, Piao Jinzhe, Zhu De, Deng Xiaoping. Check: the Latin form of "Piao Jinzhe" 朴金哲.'
+    c: 'Chen Yi, Vice-Premier, speaks at a rally in the capital marking the 12th anniversary of the Korean war. China fully supports the Korean people''s struggle to have the U.S. forces leave South Korea and to unify the country peacefully. He condemns the U.S. for backing the Kuomintang clique''s attempt to raid the coastal areas of the mainland, and warns that the U.S. must bear all the grave consequences.{1} More than 10,000 attend. Peng Zhen 彭真 presides and opens it: if the peoples of the world unite against U.S. imperialism''s policies of aggression and war, the cause of world peace and human progress will win. Chen Yi and "Piao Jinzhe" 朴金喆, head of the Korean delegation, speak.{2} Zhu De 朱德 and Deng Xiaoping 邓小平 attend.{3} Zhu De, Deng Xiaoping and Kang Sheng attend the rally of over 20,000.{4}'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 232 (June 25, 1962); [[w.chen-yi-nianpu]], 921–922 (June 25, 1962, evening, at the Peking Workers'' Gymnasium 北京工人体育馆; Chen Yi backs the Korean demand that American troops leave South Korea, and the Vietnamese struggle, and warns that the United States bears all responsibility for Chiang''s planned invasion of the coast); [[w.peng-zhen-nianpu-1902]], IV, 203 (June 25, 1962, evening; the meeting of more than 10,000 of the capital at the Peking Workers'' Gymnasium; Peng Zhen presides and opens it (the peoples of the world, united against U.S. imperialism''s policies of aggression and war, will win); Chen Yi and "Piao Jinzhe", head of the Korean delegation, speak); [[w.zhu-de-nianpu-xinbian]], III, 1845 (June 25, 1962; Zhu De 朱德, with Deng Xiaoping 邓小平, Peng Zhen 彭真 and others, at the capital''s rally, so printed, for the twelfth anniversary of the "liberation" of the Democratic People''s Republic of Korea 首都各界人民纪念朝鲜民主主义人民共和国解放十二周年集会); [[w.peng-zhen-nianpu-1902]], IV, 203; [[w.zhu-de-nianpu-xinbian]], III, 1845; [[w.kang-sheng-nianpu]], 303. Made public: [[w.chen-yi-nianpu]], 921–922 (1995; marking not seen). To check: Xinhua report of June 16, 1962 (cited by [[w.kang-sheng-nianpu]], 303 n.1364). Names: Chen Yi, Peng Zhen, Piao Jinzhe, Zhu De, Deng Xiaoping, Kang Sheng. Check: the Latin form of "Piao Jinzhe" 朴金哲.'
     src:
-      c: c49a3aa6
+      c: 06631ec3
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 232: 1'
         - 'w.chen-yi-nianpu 921–922: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 203: 2'
         - 'w.zhu-de-nianpu-xinbian III, 1845: 3'
-    tags: [polity:prc, polity:dprk, polity:us, polity:roc, name:chen-yi, name:peng-zhen, name:pak-kum-chol, name:zhu-de, name:deng-xiaoping, a:polity:prc, a:polity:rok]
+        - 'w.kang-sheng-nianpu 303: 4'
+    tags: [polity:prc, polity:dprk, polity:us, polity:roc, name:chen-yi, name:peng-zhen, name:pak-kum-chol, name:zhu-de, name:deng-xiaoping, a:polity:prc, a:polity:rok, name:kang-sheng]
     time_range:
       - 1962-06-25T11:00Z
       - 1962-06-25T14:00Z
@@ -7871,9 +7926,14 @@ entries:
     date: '1962-06-26'
     thread: china-zhou-foreign
     also: [china-foreign]
-    c: Chen Yi 陈毅, with Zhou Enlai 周恩来, Deng Xiaoping 邓小平 and Peng Zhen 彭真, takes the Korean Supreme People's Assembly's delegation to the fourth friendly match of the Chinese and Japanese men's and women's table tennis teams in Peking 北京.
-    n: '[[w.chen-yi-nianpu]], 922. The words: 晚上 (922). Made public: [[w.chen-yi-nianpu]], 922 (1995; marking not seen). Names: Chen Yi, Zhou Enlai, Deng Xiaoping, Peng Zhen.'
-    tags: [polity:prc, polity:dprk, polity:jp, name:chen-yi, name:zhou-enlai, name:deng-xiaoping, name:peng-zhen, ok:fields-place, a:place:peking]
+    c: Chen Yi 陈毅, with Zhou Enlai 周恩来, Deng Xiaoping 邓小平 and Peng Zhen 彭真, takes the Korean Supreme People's Assembly's delegation to the fourth friendly match of the Chinese and Japanese men's and women's table tennis teams in Peking 北京.{1} Kang Sheng too takes them to the Museum of the Chinese Revolution.{2}
+    n: '[[w.chen-yi-nianpu]], 922; [[w.kang-sheng-nianpu]], 303. The words: 晚上 (922). Made public: [[w.chen-yi-nianpu]], 922 (1995; marking not seen). To check: Xinhua report of June 16, 1962 (cited by [[w.kang-sheng-nianpu]], 303 n.1364). Names: Chen Yi, Zhou Enlai, Deng Xiaoping, Peng Zhen, Kang Sheng.'
+    src:
+      c: 4099d41a
+      rows:
+        - 'w.chen-yi-nianpu 922: 1'
+        - 'w.kang-sheng-nianpu 303: 2'
+    tags: [polity:prc, polity:dprk, polity:jp, name:chen-yi, name:zhou-enlai, name:deng-xiaoping, name:peng-zhen, ok:fields-place, a:place:peking, name:kang-sheng]
     time_range:
       - 1962-06-26T11:00Z
       - 1962-06-26T14:00Z
@@ -8355,16 +8415,17 @@ entries:
     also: [korea, china-foreign]
     follows:
       - cal.1962-06-28.china-leadership
-    c: Zhou Enlai receives "Piao Jinzhe" 朴金哲, head of the Korean Supreme People's Assembly delegation, and "Han Yizhu" 韩益洙, Korea's Ambassador, on the China–Korea border question.{1}
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 487 (June 28, 1962); [[w.zhou-enlai-waijiao-huodong]], 331 (June 28, 1962; 下午5时, 中南海西花厅, 接见并宴请); [[w.chen-yi-nianpu]], 922 (June 28, 1962, afternoon; Chen Yi present); [[w.peng-zhen-nianpu-1902]], IV, 203 (June 28, 1962, afternoon; Peng Zhen accompanies Zhou Enlai in meeting and giving a banquet for all the members of the Korean delegation). Made public: 1993. The order: after [[cal.1962-06-28.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 487, its order on the page). Names: Zhou Enlai, Piao Jinzhe, Han Yizhu. Check: the Latin forms of "Piao Jinzhe" 朴金哲 and "Han Yizhu" 韩益洙.'
+    c: Zhou Enlai receives "Piao Jinzhe" 朴金哲, head of the Korean Supreme People's Assembly delegation, and "Han Yizhu" 韩益洙, Korea's Ambassador, on the China–Korea border question.{1} Kang Sheng, Peng Zhen and Chen Yi are with Zhou at the reception and dinner.{2}
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 487 (June 28, 1962); [[w.zhou-enlai-waijiao-huodong]], 331 (June 28, 1962; 下午5时, 中南海西花厅, 接见并宴请); [[w.chen-yi-nianpu]], 922 (June 28, 1962, afternoon; Chen Yi present); [[w.peng-zhen-nianpu-1902]], IV, 203 (June 28, 1962, afternoon; Peng Zhen accompanies Zhou Enlai in meeting and giving a banquet for all the members of the Korean delegation); [[w.kang-sheng-nianpu]], 303. Made public: 1993. The order: after [[cal.1962-06-28.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 487, its order on the page). To check: Xinhua report of June 16, 1962 (cited by [[w.kang-sheng-nianpu]], 303 n.1364). Names: Zhou Enlai, Piao Jinzhe, Han Yizhu, Kang Sheng. Check: the Latin forms of "Piao Jinzhe" 朴金哲 and "Han Yizhu" 韩益洙.'
     src:
-      c: c070154b
+      c: a7afb889
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 487: ?'
         - 'w.zhou-enlai-waijiao-huodong 331: 1'
         - 'w.chen-yi-nianpu 922: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 203: ?'
-    tags: [polity:prc, polity:dprk, name:zhou-enlai, vis:only:prc+dprk, name:han-ik-su, name:pak-kum-chol, a:polity:prc]
+        - 'w.kang-sheng-nianpu 303: 2'
+    tags: [polity:prc, polity:dprk, name:zhou-enlai, vis:only:prc+dprk, name:han-ik-su, name:pak-kum-chol, a:polity:prc, name:kang-sheng]
     time_zone: Asia/Shanghai
   - id: cal.1962-06-28.china
     when: June 28
@@ -8543,14 +8604,15 @@ entries:
     date: '1962-06-29'
     place: mexico-city
     thread: latin-america-mexico
-    c: Kennedy in Mexico City.{1} He and López Mateos instruct that the Chamizal dispute be settled, giving effect to the 1911 award as nearly as practical.{2}
-    n: '[FRUS 1961–63, X–XII, microfiche supp., doc. 206](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d206). [FRUS vol. 12](https://history.state.gov/historicaldocuments/frus1961-63v12). [[w.ddf-1962]], I, no. 172, 564 n.3 (the visit). See [[cal.1961-03-13.latin-america]]. Names: López Mateos.'
+    c: Kennedy in Mexico City.{1} He and López Mateos instruct that the Chamizal dispute be settled, giving effect to the 1911 award as nearly as practical.{2} On June 30 they state their determination, on the basis of scientific studies, to reach a permanent solution to the salinity of the Colorado River at the earliest possible time, so that the problem does not recur after October 1963.{3}
+    n: 'Joint Statement Following Discussions With the President of Mexico at Palm Springs, [1963–64 Pub. Papers 308](https://www.govinfo.gov/content/pkg/PPP-1963-book2/pdf/PPP-1963-book2.pdf#page=392) (Feb. 22, 1964), quoting the communiqué. [FRUS 1961–63, X–XII, microfiche supp., doc. 206](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d206). [FRUS vol. 12](https://history.state.gov/historicaldocuments/frus1961-63v12). [[w.ddf-1962]], I, no. 172, 564 n.3 (the visit). See [[cal.1961-03-13.latin-america]]. Names: López Mateos.'
     src:
-      c: 3af80326
+      c: 6b6ca0b4
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v12: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d206: 2'
         - 'w.ddf-1962 I, no. 172, 564 n.3: ?'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1963-book2/pdf/PPP-1963-book2.pdf#page=392: 3'
     tags: [name:kennedy-john-f, a:place:mexico-city, name:lopez-mateos-adolfo]
     short: Kennedy in Mexico City
   - id: cal.1962-06-29.economy
@@ -8637,15 +8699,16 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [korea, china-foreign]
-    c: Peking, the Great Hall of the People. Zhou Enlai attends the farewell banquet given by Pak Kŭm-ch'ŏl, head of the DPRK Supreme People's Assembly delegation.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 331 (June 29, 1962; 晚上); [[w.peng-zhen-nianpu-1902]], IV, 203 (June 29, 1962, evening; Peng Zhen, with Liu Shaoqi, Dong Biwu, Zhu De, Zhou Enlai, Deng Xiaoping and others, at the farewell banquet given by "Piao Jinzhe"); [[w.zhu-de-nianpu-xinbian]], III, 1845 (June 29, 1962; Zhu De 朱德, with Liu Shaoqi 刘少奇, Dong Biwu 董必武, Zhou Enlai 周恩来, Deng Xiaoping 邓小平, Peng Zhen 彭真 and others, at the farewell banquet of "Piao Jinzhe" 朴金哲, head of the Supreme People''s Assembly delegation, and speaks: Korea''s internal affairs admit no foreign interference; the aggressor troops of American imperialism have no ground to stay in South Korea). Made public: [[w.zhou-enlai-waijiao-huodong]], 331 (1993; marking not seen). Names: Zhou Enlai. Check: the Latin form of "Piao Jinzhe" 朴金哲.'
+    c: Peking, the Great Hall of the People. Zhou Enlai attends the farewell banquet given by Pak Kŭm-ch'ŏl, head of the DPRK Supreme People's Assembly delegation.{1} Liu Shaoqi, Dong Biwu, Zhu De, Deng Xiaoping and Kang Sheng are there.{2}
+    n: '[[w.zhou-enlai-waijiao-huodong]], 331 (June 29, 1962; 晚上); [[w.peng-zhen-nianpu-1902]], IV, 203 (June 29, 1962, evening; Peng Zhen, with Liu Shaoqi, Dong Biwu, Zhu De, Zhou Enlai, Deng Xiaoping and others, at the farewell banquet given by "Piao Jinzhe"); [[w.zhu-de-nianpu-xinbian]], III, 1845 (June 29, 1962; Zhu De 朱德, with Liu Shaoqi 刘少奇, Dong Biwu 董必武, Zhou Enlai 周恩来, Deng Xiaoping 邓小平, Peng Zhen 彭真 and others, at the farewell banquet of "Piao Jinzhe" 朴金哲, head of the Supreme People''s Assembly delegation, and speaks: Korea''s internal affairs admit no foreign interference; the aggressor troops of American imperialism have no ground to stay in South Korea); [[w.kang-sheng-nianpu]], 303. Made public: [[w.zhou-enlai-waijiao-huodong]], 331 (1993; marking not seen). To check: Xinhua report of June 16, 1962 (cited by [[w.kang-sheng-nianpu]], 303 n.1364). Names: Zhou Enlai, Kang Sheng. Check: the Latin form of "Piao Jinzhe" 朴金哲.'
     src:
-      c: ce9998ab
+      c: bb0c8670
       rows:
-        - 'w.zhou-enlai-waijiao-huodong 331: all'
+        - 'w.zhou-enlai-waijiao-huodong 331: 1'
         - 'w.peng-zhen-nianpu-1902 IV, 203: ?'
         - 'w.zhu-de-nianpu-xinbian III, 1845: ?'
-    tags: [polity:prc, polity:dprk, name:zhou-enlai, a:place:peking]
+        - 'w.kang-sheng-nianpu 303: 2'
+    tags: [polity:prc, polity:dprk, name:zhou-enlai, a:place:peking, name:kang-sheng]
     time_range:
       - 1962-06-29T11:00Z
       - 1962-06-29T14:00Z
@@ -9521,13 +9584,14 @@ entries:
     date: '1962-06-30'
     place: peking
     thread: china-foreign
-    c: Peking Station 北京车站. Peng Zhen 彭真, with Zhu De 朱德, Deng Xiaoping 邓小平 and others, sees off "Piao Jinzhe"'s 朴金喆 Korean Supreme People's Assembly's delegation, and speaks at the farewell.
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 203–204. The words: 上午 (IV, 203–204). Made public: [[w.peng-zhen-nianpu-1902]], IV, 203–204 (2012; marking not seen). See [[cal.1962-06-16.china-leadership-6]]. Names: Peng Zhen, Zhu De, Deng Xiaoping. Check: the Latin form of "Piao Jinzhe" 朴金哲.'
+    c: Peking Station 北京车站. Peng Zhen 彭真, with Zhu De 朱德, Deng Xiaoping 邓小平 and others, sees off "Piao Jinzhe"'s 朴金喆 Korean Supreme People's Assembly's delegation, and speaks at the farewell.{1} Kang Sheng too.{2}
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 203–204; [[w.kang-sheng-nianpu]], 303. The words: 上午 (IV, 203–204). Made public: [[w.peng-zhen-nianpu-1902]], IV, 203–204 (2012; marking not seen). To check: Xinhua report of June 16, 1962 (cited by [[w.kang-sheng-nianpu]], 303 n.1364). See [[cal.1962-06-16.china-leadership-6]]. Names: Peng Zhen, Zhu De, Deng Xiaoping, Kang Sheng. Check: the Latin form of "Piao Jinzhe" 朴金哲.'
     src:
-      c: 3949aaa0
+      c: '84917270'
       rows:
-        - 'w.peng-zhen-nianpu-1902 IV, 203–204: all'
-    tags: [polity:prc, name:peng-zhen, name:zhu-de, name:deng-xiaoping, a:place:peking]
+        - 'w.peng-zhen-nianpu-1902 IV, 203–204: 1'
+        - 'w.kang-sheng-nianpu 303: 2'
+    tags: [polity:prc, name:peng-zhen, name:zhu-de, name:deng-xiaoping, a:place:peking, name:kang-sheng]
     time_range:
       - 1962-06-29T22:00Z
       - 1962-06-30T04:00Z
@@ -9666,6 +9730,14 @@ entries:
     c: Having beaten Shell two to one, Nixon prepares to fight Brown, whom he badly underrates, interoffice memos calling the governor "Patsy Brown," and plans a campaign peaking on the eve of the election.
     n: '[[w.ambrose-nixon-1987]], 659. Names: Nixon, Shell, Brown. Check: the days of the memos.'
     tags: [name:nixon-richard-m, name:shell-joseph-c, name:brown-edmund-g, state:ca, ok:fields-place]
+  - id: cal.1962-06-30.france
+    when: June 30
+    date: '1962-06-30'
+    place: paris
+    thread: france
+    c: 'De Gaulle, on a study by a working group of the Center for Higher Military Studies on the organization of command and use of the strategic nuclear forces of the three services: clear and practical; at first sight he approves its proposals and conclusions; when the time comes the Defense Council must settle categorical decisions and instructions on this, applying to everyone.'
+    n: '[[w.gaulle-lettres-notes-et-carnets-1997]], June 30, 1962, apostille on a study of the Centre des hautes études militaires. Made public: [[w.gaulle-lettres-notes-et-carnets-1997]] (1997). Names: de Gaulle. Check: the place.'
+    tags: [name:de-gaulle-charles]
   - id: cal.1962-06.africa-2
     when: June
     date: 1962-06

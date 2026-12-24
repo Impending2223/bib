@@ -497,9 +497,11 @@ entries:
     date: '1962-02-02'
     place: rome
     thread: italy
-    c: Fanfani's government resigns.
-    n: '[[w.akten-zur-auswartigen-politik]], no. 35, 195 n.12. [[w.ddf-1962]], I, no. 55, 170 n.1. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Fanfani.'
-    tags: [name:fanfani-amintore]
+    follows:
+      - cal.1962-01-27.italy
+    c: Fanfani presents his government's resignation to President Gronchi.
+    n: '[FRUS 1961–63, XIII, doc. 295](https://history.state.gov/historicaldocuments/frus1961-63v13/d295). [[w.akten-zur-auswartigen-politik]], no. 35, 195 n.12. [[w.ddf-1962]], I, no. 55, 170 n.1. Made public: [[w.akten-zur-auswartigen-politik]] (2010). See [[cal.1962-01-27.italy]]. Names: Fanfani, Gronchi.'
+    tags: [name:fanfani-amintore, name:gronchi-giovanni]
     aliases: [cal.1962-02-02.italy-2]
   - id: cal.1962-02-02.congo
     when: Feb. 2–10
@@ -879,6 +881,13 @@ entries:
     c: Krapf's paper on land access to Berlin.
     n: '[[w.akten-zur-auswartigen-politik]], no. 57, 278 n.15. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Krapf, Aufzeichnung "Landzugang nach Berlin", Feb. 3, 1962, VS-Bd. 3591 (AB 7), B 150, Aktenkopien 1962 (cited by [[w.akten-zur-auswartigen-politik]], no. 57, 278 n.15). Names: Krapf.'
     tags: [name:krapf-franz]
+  - id: cal.1962-02-03.foreign-aid
+    when: Feb. 3
+    date: '1962-02-03'
+    thread: foreign-aid
+    c: 'Romney: foreign aid needs a more "meaningful" approach, private organizations playing a larger part in helping underdeveloped nations help themselves.'
+    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1938. Names: Romney.'
+    tags: [name:romney-george-w]
   - id: cal.1962-02-03.congo
     when: Feb. 3
     date: '1962-02-03'
@@ -955,6 +964,13 @@ entries:
       rows:
         - 'w.gaulle-lettres-notes-et-carnets-1986 201: 1, 2'
     tags: [name:de-gaulle-charles, name:duc-de-castries]
+  - id: cal.1962-02-04.republican-party
+    when: Feb. 4
+    date: '1962-02-04'
+    thread: republican-party
+    c: 'Romney: opposed to right-to-work laws, which divert attention from "excessive concentration of collective bargaining power"; the country needs "at least one political party that is primarily responsive to citizen control," citing Citizens for Michigan.'
+    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1938. He has been critical of both parties: the Republicans "too much identified as a business party," the Democrats "too much as a union party." Names: Romney.'
+    tags: [name:romney-george-w]
   - id: cal.1962-02-05.vietnam
     when: Feb. 5
     date: '1962-02-05'
@@ -2343,6 +2359,14 @@ entries:
     c: Tian Jiaying 田家英 sends Mao 毛澤東 the draft directive on the basic accounting unit. On how long the team is to stay the unit, the draft reads "for example, within forty years"; Deng Xiaoping 鄧小平 proposes "twenty years". Tian asks Mao whether to write "forty years" or "at least twenty".
     n: '[[w.lin-yunhui-wutuobang-yundong]], 698 n.107. Made public: [[w.xianzhi-mao-zedong-zhuan-1949]], II, 1181 (2003; marking not seen). To check: [[w.xianzhi-mao-zedong-zhuan-1949]], II, 1181 (cited by Lin Yunhui, 698 n.107, as *Mao Zedong zhuan* (1946–1976), xiace, 1181). Names: Tian Jiaying, Mao Zedong, Deng Xiaoping. Check: whether [[w.xianzhi-mao-zedong-zhuan-1949]] prints the act; if not, the next in line is [[w.lin-yunhui-wutuobang-yundong]], 698 n.107 (2008).'
     tags: [polity:prc, vis:only:prc, name:tian-jiaying, name:mao-zedong, name:deng-xiaoping]
+  - id: cal.1962-02-08.japan
+    when: Feb. 8
+    date: '1962-02-08'
+    place: frankfurt
+    thread: japan
+    also: [west-germany]
+    c: Frankfurt. Osaka prefecture and city, the Japanese government and the Deutsche Bank sign the contract for a loan for Osaka harbor.
+    n: '[[w.aapd-1961]], no. 219, 931 n.7. The Japanese embassy sent a note verbale that day. To check: Japanese embassy, note verbale, Feb. 8, 1962 (cited by [[w.aapd-1961]], 931 n.7).'
   - id: cal.1962-02-08.congo
     when: By Feb. 8
     date: '1962-02-08'
@@ -2478,9 +2502,15 @@ entries:
     date: '1962-02-09'
     thread: china-zhou
     also: [china-organization]
-    c: Zhou Enlai, told that Li Kenong is dying, goes at once to Union Hospital; Li dies that day. Zhou is chairman of the funeral committee.
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 457 (Feb. 9, 1962); [[w.chen-yi-nianpu]], 910 (Feb. 9, 1962; Li Kenong 李克农, member of the Central Committee and deputy chief of the General Staff, dies in Peking, aged 64). Made public: 1995. Names: Zhou Enlai, Li Kenong.'
-    tags: [polity:prc, name:zhou-enlai, vis:only:prc, name:li-kenong]
+    c: Zhou Enlai, told that Li Kenong is dying, goes at once to Union Hospital; Li dies that day. Zhou is chairman of the funeral committee.{1} The committee takes in Chen Yun, Lin Biao, Deng Xiaoping and Kang Sheng.{2}
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 457 (Feb. 9, 1962); [[w.chen-yi-nianpu]], 910 (Feb. 9, 1962; Li Kenong 李克农, member of the Central Committee and deputy chief of the General Staff, dies in Peking, aged 64); [[w.kang-sheng-nianpu]], 299. Made public: 1995. To check: Xinhua report of Feb. 9, 1962 (cited by [[w.kang-sheng-nianpu]], 299 n.1346). Names: Zhou Enlai, Li Kenong, Chen Yun, Lin Biao, Deng Xiaoping, Kang Sheng.'
+    src:
+      c: 5da4b41e
+      rows:
+        - 'w.zhou-enlai-nianpu-1949 II, 457: ?'
+        - 'w.chen-yi-nianpu 910: ?'
+        - 'w.kang-sheng-nianpu 299: 2'
+    tags: [polity:prc, name:zhou-enlai, vis:only:prc, name:li-kenong, name:chen-yun, name:lin-biao, name:deng-xiaoping, name:kang-sheng]
   - id: cal.1962-02-09.vietnam-hanoi
     when: Feb. 9
     date: '1962-02-09'
@@ -2866,6 +2896,15 @@ entries:
       rows:
         - 'w.peng-zhen-nianpu-1902 IV, 173: all'
     tags: [polity:prc, name:peng-zhen, vis:only:prc, name:lin-feng]
+  - id: cal.1962-02-10.italy
+    when: Feb. 10
+    date: '1962-02-10'
+    thread: italy
+    follows:
+      - cal.1962-02-02.italy
+    c: Gronchi, after talks with party leaders, asks Fanfani to form a new government.
+    n: '[FRUS 1961–63, XIII, doc. 295](https://history.state.gov/historicaldocuments/frus1961-63v13/d295). Names: Gronchi, Fanfani.'
+    tags: [name:gronchi-giovanni, name:fanfani-amintore]
   - id: cal.1962-02-10.laos-2
     when: Feb. 10
     date: '1962-02-10'
@@ -3139,6 +3178,14 @@ entries:
     c: Zhu De 朱德 arrives at Hangzhou 杭州, Zhejiang 浙江省.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1825. Made public: [[w.zhu-de-nianpu-xinbian]], III, 1825 (2016; marking not seen). Names: Zhu De.'
     tags: [polity:prc, name:zhu-de, a:place:hangzhou, a:place:zhejiang]
+  - id: cal.1962-02-11.soviet-union-agriculture
+    when: Feb. 11–13
+    date: '1962-02-11'
+    place: voronezh
+    thread: soviet-union-agriculture
+    c: A zonal conference of farm workers of the central black-earth zone, at Voronezh.
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 775 (VIII, comments, n.1, the editors'' note). Made public: 2009. To check: RGANI, f. 52, op. 1, dd. 325, 381, 369, 390, 391, 406, 425, 437 (cited by [[w.khrushchev-dva-tsveta-vremeni]], II, 775).'
+    tags: [polity:ussr, vis:only:ussr]
   - id: cal.1962-02-11.testing
     when: Feb. 11
     date: '1962-02-11'
@@ -5221,7 +5268,7 @@ entries:
     also: [europe-and-the-alliance]
     c: 'NATO Council: the Americans say the corridor situation could bring a motion to apply the countermeasures; de Leusse and Mason have instructions; Plehwe says Bonn too holds it necessary to be ready to act at any time.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 80, 410 n.8. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: Drahtbericht 203 (cited there). Names: Plehwe, de Leusse, Mason.'
-    tags: [name:friedrich-karl-von-plehwe, name:pierre-de-leusse, name:paul-mason]
+    tags: [name:friedrich-karl-von-plehwe, name:paul-mason, name:leusse-pierre-de]
   - id: cal.1962-02-16.europe-and-the-alliance-2
     when: Feb. 16
     date: '1962-02-16'
@@ -5248,6 +5295,15 @@ entries:
     also: [france]
     c: 'French draft decree on provisional public authority: the Executive keeps order with a force of order, a local force of 40,000; promotion of Algerian Muslims to speed; prefects named after consulting it.'
     n: '[[w.ddf-1962]], I, no. 91, 273 n.1 and 277 n.1. Made public: [[w.ddf-1962]] (1998). To check: the draft decree of Feb. 16 (cited by [[w.ddf-1962]], I, 273 n.1). Check: the place.'
+  - id: cal.1962-02-16.italy
+    when: Feb. 16
+    date: '1962-02-16'
+    thread: italy
+    follows:
+      - cal.1962-02-10.italy
+    c: The Christian Democrats, Social Democrats and Republicans announce agreement on a program for a new center-left government under Fanfani.
+    n: '[FRUS 1961–63, XIII, doc. 295](https://history.state.gov/historicaldocuments/frus1961-63v13/d295). Names: Fanfani.'
+    tags: [name:fanfani-amintore]
   - id: cal.1962-02-17.conservative-movement
     when: Feb. 17
     date: '1962-02-17'
@@ -5735,6 +5791,14 @@ entries:
     thread: india
     c: India elects its Parliament; the Congress Party wins an absolute majority.
     n: '[[w.akten-zur-auswartigen-politik]], no. 130, 627 n.5.'
+  - id: cal.1962-02-18.italy
+    when: Feb. 18
+    date: '1962-02-18'
+    thread: italy
+    follows:
+      - cal.1962-02-16.italy
+    c: The Italian Socialist Party approves the government's program.
+    n: '[FRUS 1961–63, XIII, doc. 295](https://history.state.gov/historicaldocuments/frus1961-63v13/d295). See [[cal.1962-02-16.italy]].'
   - id: cal.1962-02-19.press-and-broadcasting
     when: Feb. 19
     date: '1962-02-19'
@@ -5841,10 +5905,11 @@ entries:
   - id: cal.1962-02-19.soviet-union-leadership
     when: Feb. 19
     date: '1962-02-19'
+    place: moscow
     thread: soviet-union-leadership
-    c: 'Khrushchev, a note to the Central Committee on improving party, state and public control, as the Twenty-second Congress charged it: the successes would be larger if the checking of how the party''s directives are carried out were exemplary.'
-    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 634–44 (VIII, doc. 2, an extract of the note). Made public: 2009. Names: Khrushchev. Check: the note''s proposals, pp. 635–43, not read.'
-    tags: [name:khrushchev-nikita-s, polity:ussr, vis:only:ussr]
+    c: 'Khrushchev, a note to the Central Committee on improving party, state and public control, as the Twenty-second Congress charged it: the successes would be larger if the checking of how the party''s directives are carried out were exemplary. He reviews Lenin''s system and its undoing and cases of padding and theft, and proposes one Committee of Party Control with local organs, public inspections and support groups, setting out their tasks, composition and powers.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 634–44 (VIII, doc. 2, an extract of the note; RGANI, f. 52, op. 1, d. 352, ll. 110–33). Made public: 2009. The editors: the note is remarks on a draft of his note dated Feb. 18. Names: Khrushchev, Lenin. Check: the place (a paper of the government; none given).'
+    tags: [name:khrushchev-nikita-s, polity:ussr, vis:only:ussr, name:vladimir-lenin]
   - id: cal.1962-02-19.china-leadership
     when: Feb. 19
     date: '1962-02-19'
@@ -5934,6 +5999,81 @@ entries:
     c: 'Nixon to Alger Chapman of Beech-Nut Life Savers: thinking the four-hour telethon from Detroit on the eve of the 1960 election the campaign''s most effective program, he would repeat it in California, but "at the present time, we simply haven''t the funds for paid programs of any consequence," and he is reduced to "person-to-person" campaigning, speeches, rallies, receptions and coffees.'
     n: '[[w.ambrose-nixon-1987]], 655–56. To check: RN to Alger Chapman, Feb. 19, 1962, Vice Presidential Papers (cited by [[w.ambrose-nixon-1987]], 656 n.20). Names: Nixon, Chapman.'
     tags: [name:nixon-richard-m, name:alger-chapman, state:ca, ok:fields-place]
+  - id: cal.1962-02-19.soviet-union-leadership-2
+    when: Feb. 19
+    date: '1962-02-19'
+    place: moscow
+    thread: soviet-union-leadership
+    part_of: cal.1962-02-19.soviet-union-leadership
+    c: 'Khrushchev: Lenin''s system of control was dismantled by Stalin from 1934 and party and state control split, with the security organs taking over; the State Control Commission, taken up twice since the Twentieth Congress, still relies on paid staff, has no district level and misses eyewash, padded reports, localism and waste; party control hears only personal cases.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 635–37 (VIII, doc. 2; RGANI, f. 52, op. 1, d. 352, ll. 110–33). Made public: 2009. Names: Khrushchev, Lenin, Stalin. Check: the place (a paper of the government, dictated; none given).'
+    tags: [name:khrushchev-nikita-s, name:vladimir-lenin, name:stalin-joseph, polity:ussr, vis:only:ussr]
+  - id: cal.1962-02-19.soviet-union-leadership-3
+    when: Feb. 19
+    date: '1962-02-19'
+    place: moscow
+    thread: soviet-union-leadership
+    follows:
+      - cal.1962-02-19.soviet-union-leadership-2
+    part_of: cal.1962-02-19.soviet-union-leadership
+    c: 'Khrushchev gives cases of padding and short delivery: South Urals machine works output overstated 746,000 rubles; Mingechaursel''mash padded 10, 51 and 47 percent; 51,000 sq m of housing falsely reported; Turkmenia hid over 16,000 ha of 1961 cotton; in 1961 the Ukraine sent its own users 69,800 tons of rolled metal and 16,300 of steel pipe over orders and shorted others 85,000 and 11,200.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 637 (VIII, doc. 2; RGANI, f. 52, op. 1, d. 352, ll. 110–33). Made public: 2009. Names: Khrushchev. Check: the place (a paper of the government, dictated; none given).'
+    tags: [name:khrushchev-nikita-s, polity:ussr, vis:only:ussr]
+  - id: cal.1962-02-19.soviet-union-leadership-8
+    when: Feb. 19
+    date: '1962-02-19'
+    place: moscow
+    thread: soviet-union-leadership
+    follows:
+      - cal.1962-02-19.soviet-union-leadership-3
+    part_of: cal.1962-02-19.soviet-union-leadership
+    c: 'Khrushchev: waste and rejects cost industry 1.3 billion rubles in 1960 and nine months of 1961; theft and embezzlement passed 100 million in 1961, counting only those caught; Kirghiz knitwear swindlers took 3.2 million; bribes came to about 100,000 rubles in Gosplan, sovnarkhoz and plant bodies and 220,000 among Moscow prosecutors, judges and lawyers, with cases in other republics; fight them without mercy.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 637–38 (VIII, doc. 2; RGANI, f. 52, op. 1, d. 352, ll. 110–33). Made public: 2009. Names: Khrushchev. Check: the place (a paper of the government, dictated; none given).'
+    tags: [name:khrushchev-nikita-s, polity:ussr, vis:only:ussr]
+  - id: cal.1962-02-19.soviet-union-leadership-4
+    when: Feb. 19
+    date: '1962-02-19'
+    place: moscow
+    thread: soviet-union-leadership
+    follows:
+      - cal.1962-02-19.soviet-union-leadership-8
+    part_of: cal.1962-02-19.soviet-union-leadership
+    c: 'Khrushchev proposes: unite party and state control under the party, with public inspections at every enterprise and kolkhoz and control passing in time to public bodies; one Committee of Party Control of the Central Committee with local organs, the present commission becoming a Party Commission; abolish the State Control Commission; prevent and educate, not only punish.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 639–40 (VIII, doc. 2; RGANI, f. 52, op. 1, d. 352, ll. 110–33). Made public: 2009. Names: Khrushchev. Check: the place (a paper of the government, dictated; none given).'
+    tags: [name:khrushchev-nikita-s, polity:ussr, vis:only:ussr]
+  - id: cal.1962-02-19.soviet-union-leadership-5
+    when: Feb. 19
+    date: '1962-02-19'
+    place: moscow
+    thread: soviet-union-leadership
+    follows:
+      - cal.1962-02-19.soviet-union-leadership-4
+    part_of: cal.1962-02-19.soviet-union-leadership
+    c: 'Khrushchev: the committee checks directives, reserves, quality, cost, productivity and science; fights a 6-million apparatus costing over 7 billion rubles a year, localism, padding, red tape and unearned income. It works by inspections, audits, reports, comrades'' courts, show trials of bureaucrats and publicity with names and photos in the press, raising large questions to the Secretariat, Presidium and government.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 640–41 (VIII, doc. 2; RGANI, f. 52, op. 1, d. 352, ll. 110–33). Made public: 2009. Names: Khrushchev. Check: the place (a paper of the government, dictated; none given).'
+    tags: [name:khrushchev-nikita-s, polity:ussr, vis:only:ussr]
+  - id: cal.1962-02-19.soviet-union-leadership-6
+    when: Feb. 19
+    date: '1962-02-19'
+    place: moscow
+    thread: soviet-union-leadership
+    follows:
+      - cal.1962-02-19.soviet-union-leadership-5
+    part_of: cal.1962-02-19.soviet-union-leadership
+    c: 'Khrushchev: a committee of 80–100 (unions, Komsomol, cooperatives, press, workers, kolkhoz farmers, intelligentsia), approved by the plenum for four years, its collegium by the Presidium; it checks soviet, economic and public bodies with the departments, gives binding instructions and fines and sends cases to prosecutors, answering to the Central Committee. Republic, territory and oblast committees of 45–85 members, serving two years.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 641–42 (VIII, doc. 2; RGANI, f. 52, op. 1, d. 352, ll. 110–33). Made public: 2009. Names: Khrushchev. Check: the place (a paper of the government, dictated; none given).'
+    tags: [name:khrushchev-nikita-s, polity:ussr, vis:only:ussr]
+  - id: cal.1962-02-19.soviet-union-leadership-7
+    when: Feb. 19
+    date: '1962-02-19'
+    place: moscow
+    thread: soviet-union-leadership
+    follows:
+      - cal.1962-02-19.soviet-union-leadership-6
+    part_of: cal.1962-02-19.soviet-union-leadership
+    c: 'Khrushchev: district and city committees of 15–45, elected by support groups of Communists, chairmen named by the oblast committee; their proposals must be heard; control posts in shops and brigades, unpaid inspectors the main force; a small paid staff, none in city districts, no larger than now; training, discipline and the fight on bureaucratism; if the Presidium agrees, consult Central Committee members.'
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 642–44 (VIII, doc. 2; RGANI, f. 52, op. 1, d. 352, ll. 110–33). Made public: 2009. Names: Khrushchev. Check: the place (a paper of the government, dictated; none given).'
+    tags: [name:khrushchev-nikita-s, polity:ussr, vis:only:ussr]
   - id: cal.1962-02-19.vietnam-diplomacy
     when: Feb. 19
     date: '1962-02-19'
@@ -6020,7 +6160,7 @@ entries:
     part_of: cal.1962-02-19.europe-and-the-alliance-6
     c: 'At that sitting France asks first for the full facts on warheads stored in Europe (number, range, yield, delivery, command, logistics, release and targets), the force de frappe operational from 1963/64 whatever the outcome. Walther: Germany, holding many times others'' warheads, wants full and continuing information. Finletter welcomes the paper; America accepts a guarantee of the European stocks and will inform once secrecy is secured, "adequate level" for "agreed", to be set jointly; Soviet air and missile bases are top priority for SACEUR, SACLANT and SAC, not left until America is struck.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 81, 412–13. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: VS-Bd. 1997 (201). Names: de Leusse, Walther, Finletter.'
-    tags: [name:pierre-de-leusse, name:gebhard-von-walther, name:finletter-thomas-k]
+    tags: [name:gebhard-von-walther, name:finletter-thomas-k, name:leusse-pierre-de]
   - id: cal.1962-02-19.europe-and-the-alliance-3
     when: Feb. 19
     date: '1962-02-19'
@@ -6125,6 +6265,13 @@ entries:
     c: Grewe reports the American view that the USSR is apparently trying to set up a new concept for Western flights to Berlin, giving itself, and later the zone, special rights in the corridors and making flight safety for Western aircraft depend on its, later the zone's, express permission.
     n: '[[w.akten-zur-auswartigen-politik]], no. 107, 530 n.3. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Grewe.'
     tags: [name:grewe-wilhelm]
+  - id: cal.1962-02-19.italy
+    when: Feb. 19
+    date: '1962-02-19'
+    place: rome
+    thread: italy
+    c: The Embassy in Rome sends State a long analysis of the new government and its program.
+    n: '[FRUS 1961–63, XIII, doc. 295](https://history.state.gov/historicaldocuments/frus1961-63v13/d295). Made public: FRUS 1961–63, XIII (1994). To check: Rome telegram 2485, Central Files, 765.00/2–1962.'
   - id: cal.1962-02-20.space
     when: Feb. 20
     date: '1962-02-20'
@@ -6754,6 +6901,15 @@ entries:
     c: 'De Gaulle to Macmillan, answering his letter of Feb. 16: disarmament is for the nuclear powers, by reducing and banning existing means, delivery vehicles first; the eighteen-nation committee vain save for propaganda; he has answered Khrushchev so and sent London the text; France will not take an active part at Geneva.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 215. Made public: *Lettres, notes et carnets*, t. 9 (1986). Names: de Gaulle, Macmillan, Khrushchev. Check: the place.'
     tags: [name:de-gaulle-charles, name:macmillan-harold, name:khrushchev-nikita-s]
+  - id: cal.1962-02-21.italy
+    when: Feb. 21
+    date: '1962-02-21'
+    thread: italy
+    follows:
+      - cal.1962-02-18.italy
+    c: 'Gronchi swears in Fanfani''s new government: 19 Christian Democrats, 3 Social Democrats and 2 Republicans.'
+    n: '[FRUS 1961–63, XIII, doc. 295](https://history.state.gov/historicaldocuments/frus1961-63v13/d295). Names: Gronchi, Fanfani.'
+    tags: [name:gronchi-giovanni, name:fanfani-amintore]
   - id: cal.1962-02-21.berlin-and-vienna
     when: Feb. 21
     date: '1962-02-21'
@@ -6869,7 +7025,7 @@ entries:
     part_of: cal.1962-02-21.europe-and-the-alliance
     c: At that sitting Walther asks about plans against mobile targets; Finletter has no information yet, to come only in the special committee. France states it wants to know number, kind, stationing and target of the American weapons.
     n: '[[w.akten-zur-auswartigen-politik]], no. 93, 461–62. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: VS-Bd. 1988 (201) (cited there). Names: Walther, Finletter, de Leusse.'
-    tags: [name:gebhard-von-walther, name:finletter-thomas-k, name:pierre-de-leusse]
+    tags: [name:gebhard-von-walther, name:finletter-thomas-k, name:leusse-pierre-de]
   - id: cal.1962-02-21.berlin-and-vienna-4
     when: Feb. 21
     date: '1962-02-21'
@@ -7107,6 +7263,14 @@ entries:
       rows:
         - 'w.gaulle-lettres-notes-et-carnets-1986 216: 1, 2'
     tags: [name:de-gaulle-charles, name:debre-michel, name:louis-joxe, name:messmer-pierre-a]
+  - id: cal.1962-02-22.soviet-union-leadership
+    when: Feb. 22
+    date: '1962-02-22'
+    place: moscow
+    thread: soviet-union-leadership
+    c: The Central Committee approves Khrushchev's proposals of Feb. 19 on better checking of the execution of party and government directives, sends the note to its members and candidates and the Central Revision Commission, and charges the Secretariat with a draft plenum resolution.
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 775–76 (VIII, comments, n.3, the editors'' note). Made public: 2009. To check: RGANI, f. 3, op. 16, d. 51, l. 71 (cited by [[w.khrushchev-dva-tsveta-vremeni]], II, 776). Names: Khrushchev.'
+    tags: [name:khrushchev-nikita-s, polity:ussr, vis:only:ussr]
   - id: cal.1962-02-22.berlin-and-vienna
     when: Feb. 22
     date: '1962-02-22'
@@ -7614,7 +7778,7 @@ entries:
       - cal.1962-02-21.europe-and-the-alliance
     c: 'Walther to Bonn: Finletter''s statement recalls McNamara''s strong optimism in December and may serve a purpose, though Finletter and Durbrow believe it; weapons stationed in Europe go unmentioned; he will join the French ambassador in asking, and has proposed the facts go to the special committee and unkept copies to foreign ministers, teletype risking leaks.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 93, 458–59. Made public: [[w.akten-zur-auswartigen-politik]] (2010). To check: VS-Bd. 1988 (201). Names: Walther, Finletter, Durbrow, McNamara, de Leusse. Check: the place.'
-    tags: [name:gebhard-von-walther, name:finletter-thomas-k, name:durbrow-elbridge, name:mcnamara-robert-s, name:pierre-de-leusse]
+    tags: [name:gebhard-von-walther, name:finletter-thomas-k, name:durbrow-elbridge, name:mcnamara-robert-s, name:leusse-pierre-de]
   - id: cal.1962-02-23.africa-algeria-morocco
     when: Feb. 23
     date: '1962-02-23'
@@ -7786,16 +7950,17 @@ entries:
     also: [china-retreat-1962, china-liu]
     follows:
       - cal.1962-02-24.china-leadership-3
-    c: The Xilou 西楼, 4 p.m. Liu Shaoqi's 刘少奇 written and oral reports to the enlarged work conference put in final form; Mao has read both, small changes; Liu revises them once more; sent to the printer. Yang Shangkun 杨尚昆 attends.
-    n: '[[w.yang-shangkun-riji]], II, 128 (Feb. 24, 1962); [[w.deng-xiaoping-nianpu-1904]], III, 1693 (Feb. 24, 1962; afternoon; Deng at Liu''s meeting settling Liu''s written and oral reports); [[w.peng-zhen-nianpu-1902]], IV, 175–176 (Feb. 24, 1962, afternoon; Peng Zhen, with Zhou Enlai, Chen Yun, Deng Xiaoping, Li Fuchun, Li Xiannian, Chen Boda, Kang Sheng, Yang Shangkun and others, at Liu Shaoqi''s meeting settling his written and oral reports); [[w.chen-yun-nianpu-xiuding]], III, 125 (Chen Yun with Zhou, Deng, Peng Zhen, Li Fuchun, Li Xiannian, Chen Boda, Kang Sheng, Yang Shangkun and others at Liu''s meeting settling his written and oral reports). The words: 下午4时 (II, 128). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1962-02-24.china-leadership-3]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1692, 1693). See [[cal.1962-02-23.china-leadership-2]]. Names: Liu Shaoqi, Yang Shangkun.'
+    c: The Xilou 西楼, 4 p.m. Liu Shaoqi's 刘少奇 written and oral reports to the enlarged work conference put in final form; Mao has read both, small changes; Liu revises them once more; sent to the printer. Yang Shangkun 杨尚昆 attends.{1} Zhou Enlai, Chen Yun, Deng Xiaoping and Kang Sheng attend.{2}
+    n: '[[w.yang-shangkun-riji]], II, 128 (Feb. 24, 1962); [[w.deng-xiaoping-nianpu-1904]], III, 1693 (Feb. 24, 1962; afternoon; Deng at Liu''s meeting settling Liu''s written and oral reports); [[w.peng-zhen-nianpu-1902]], IV, 175–176 (Feb. 24, 1962, afternoon; Peng Zhen, with Zhou Enlai, Chen Yun, Deng Xiaoping, Li Fuchun, Li Xiannian, Chen Boda, Kang Sheng, Yang Shangkun and others, at Liu Shaoqi''s meeting settling his written and oral reports); [[w.chen-yun-nianpu-xiuding]], III, 125 (Chen Yun with Zhou, Deng, Peng Zhen, Li Fuchun, Li Xiannian, Chen Boda, Kang Sheng, Yang Shangkun and others at Liu''s meeting settling his written and oral reports); [[w.kang-sheng-nianpu]], 299. The words: 下午4时 (II, 128). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1962-02-24.china-leadership-3]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1692, 1693). See [[cal.1962-02-23.china-leadership-2]]. Names: Liu Shaoqi, Yang Shangkun, Zhou Enlai, Chen Yun, Deng Xiaoping, Kang Sheng.'
     src:
-      c: 2cd6c78f
+      c: 987e6505
       rows:
-        - 'w.yang-shangkun-riji II, 128: all'
+        - 'w.yang-shangkun-riji II, 128: 1'
         - 'w.deng-xiaoping-nianpu-1904 III, 1693: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 175–176: ?'
         - 'w.chen-yun-nianpu-xiuding III, 125: ?'
-    tags: [polity:prc, name:liu-shaoqi, vis:only:prc, name:yang-shangkun]
+        - 'w.kang-sheng-nianpu 299: 1, 2'
+    tags: [polity:prc, name:liu-shaoqi, vis:only:prc, name:yang-shangkun, name:zhou-enlai, name:chen-yun, name:deng-xiaoping, name:kang-sheng]
     time_zone: Asia/Shanghai
   - id: cal.1962-02-24.china-leadership-6
     when: Feb. 24
@@ -8955,7 +9120,7 @@ entries:
     part_of: cal.1962-02-27.europe-and-the-alliance
     c: De Leusse, under de Gaulle's instruction to object to any transfer of authority to use nuclear arms after a general Soviet conventional attack or a Soviet nuclear strike, according to Stikker only asks that the question be put off, and asks why Bonn favors delegation.
     n: '[[w.akten-zur-auswartigen-politik]], no. 100, 505 n.9. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: de Gaulle, Leusse, Stikker.'
-    tags: [name:pierre-de-leusse, name:de-gaulle-charles, name:stikker-dirk-u]
+    tags: [name:de-gaulle-charles, name:stikker-dirk-u, name:leusse-pierre-de]
   - id: cal.1962-02-27.europe-and-the-alliance-4
     when: Feb. 27
     date: '1962-02-27'
@@ -8980,7 +9145,7 @@ entries:
     part_of: cal.1962-02-27.europe-and-the-alliance-4
     c: 'Walther answers that Article 13 asks the Europeans to give up nothing: carried out, it commits the President beforehand to order release and use after a Soviet nuclear strike or large conventional attack, waiving his sole right, a great success for Europe, with consultation in the "grey area" besides. The Frenchman agrees entirely but says de Gaulle sees it the other way, claiming a primary say as a nuclear power; he is wholly discouraged, seeing a slight chance only in Germany''s repeating its case; de Leusse, he says, thinks the article useful and necessary but not attainable.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 100, 505–06. Made public: [[w.akten-zur-auswartigen-politik]] (2010). The order: after [[cal.1962-02-27.europe-and-the-alliance-4]], the record''s sequence. Names: de Gaulle, La Chevardière de la Grandville, Leusse, Walther.'
-    tags: [name:gebhard-von-walther, name:la-chevardiere-de-la-grandville-jean-de, name:de-gaulle-charles, name:pierre-de-leusse]
+    tags: [name:gebhard-von-walther, name:la-chevardiere-de-la-grandville-jean-de, name:de-gaulle-charles, name:leusse-pierre-de]
   - id: cal.1962-02-27.europe-and-the-alliance-7
     when: Feb. 27
     date: '1962-02-27'
@@ -9871,6 +10036,20 @@ entries:
     also: [civil-rights-bill, congress]
     c: The House Education and Labor Committee reports H.R. 10144, an equal employment opportunity bill.
     n: '[[w.hr-rep-88-914]], 57.'
+  - id: cal.1962-02.space
+    when: Feb.
+    date: 1962-02
+    thread: space
+    c: President Kennedy, at a State Department press conference, congratulates John Glenn on being the first American to orbit the earth.
+    n: '[[w.buchanan-greatest-comeback]], 264. Names: Kennedy, Glenn. Buchanan, there, gives no day. Check: the day.'
+    tags: [name:kennedy-john-f, name:glenn-john-h-jr]
+  - id: cal.1962-02.school-aid
+    when: Feb.
+    date: 1962-02
+    thread: school-aid
+    c: Kennedy says he will go on opposing federal aid to church schools "on constitutional grounds—unless there is a new judgment by the Supreme Court." Congress refuses him general school aid, religious conflicts over parochial schools helping to kill the major part of his proposals.
+    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1933. Names: Kennedy. Check: the day and the occasion.'
+    tags: [name:kennedy-john-f]
   - id: cal.1962-02-28.vietnam
     when: Feb. 28
     date: '1962-02-28'
@@ -9951,7 +10130,7 @@ entries:
     part_of: cal.1962-02-28.europe-and-the-alliance
     c: 'Walther: he expects de Leusse to state his stand clearly in the next sitting or the one after, and thinks one reason for his reserve is that he does not want to lose the information on nuclear arms in Europe the Americans have promised; once he shows his hand they may confine it to governments working on a new arrangement. Stikker has told him the Americans are resolved to accept any arrangement that seems acceptable to them under the McMahon Act, which they apparently mean to read very broadly.'
     n: '[[w.akten-zur-auswartigen-politik]], no. 100, 504. Made public: [[w.akten-zur-auswartigen-politik]] (2010). Names: Leusse, Stikker, Walther.'
-    tags: [name:gebhard-von-walther, name:pierre-de-leusse, name:stikker-dirk-u]
+    tags: [name:gebhard-von-walther, name:stikker-dirk-u, name:leusse-pierre-de]
   - id: cal.1962-02-28.west-germany
     when: Feb. 28
     date: '1962-02-28'
