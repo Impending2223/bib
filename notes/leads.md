@@ -4848,3 +4848,15 @@ Undated in the book, for another source:
 - cal.1962-09.soviet-union-leadership: Brezhnev's Yugoslav visit is Sept. 24-Oct. 4 (Qian); DDF, II, no. 118, 328 n.3 gives Sept. 29-Oct. 4.
 - DDF, II, no. 147, 404-05 dates the choice between Khrushchev's two letters Oct. 28.
 - DDF, II, no. 142, 378-79 has "the Spanish government" where the Moroccan seems meant.
+
+## Akten zur Auswärtigen Politik 1962, the r10 set, nos. 246-270 (aapd-1962-r10, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/aapd-1962-r10-sonnet.md)
+
+### Sources not reached
+
+- cal.1962-06-14.europe-and-the-alliance-2 (Kennedy's explanations to Finletter, AAPD, no. 248, 1115 n.2): may be the instruction of June 13 (cal.1962-06-13.europe-and-the-alliance, from Poole); see FRUS 1961-63, XIII, 407-411.
+- The records the notes of nos. 246-270 name and the volume does not print (VS-Bd. files, FRUS, DDF 1962, I, 605-646, the press) are witness rows, unread.
+
+### Dates and names to settle
+
+- x.1962-06-18.carstens-smirnov-record (VS-Bd. 318 A) may be the record x.1962-06-18.carstens-smirnow-record (B 2, Bd. 85): one talk, two signatures.
+- cal.1962-05-23.berlin-and-vienna: the boy shot is 15 by AAPD, no. 267, 1182 n.4, and 13 by the French note (DDF 1962, I, no. 189, 651).
