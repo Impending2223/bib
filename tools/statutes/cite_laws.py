@@ -175,6 +175,7 @@ def main():
                 | {f'{m[1]}-{int(m[2])}' for m in PL.finditer(c)}
             if told:
                 ec += signings(e, c, byb, cited, say)
+                newc = put(c, ec)
             en = edits(note, 'n', not cal, say, cited)
             if not ec and not en:
                 continue
