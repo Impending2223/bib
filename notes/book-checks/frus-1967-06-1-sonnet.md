@@ -42,3 +42,7 @@ The list was made by going through each document and its footnotes beside the li
 ## Merger, preparation
 
 Every add and the rewrite set against the text; the patch mended. Counts now: 127 new entries (XIX, 108's handing over of the declaration moved to words on cal.1967-05-31.middle-east-six-day-war-13, 05-11's; six long lines split). The patch passes patch-check only once frus-1967-05-11 is in the tree (links, `part_of` and `follows` to its ids).
+
+## Merger, merged (Dec. 24, 2026)
+
+127 entries added by the reader's patch; four more split off long lines (cal.1967-05-31.egypt-9, cal.1967-06-01.middle-east-six-day-war-32 and -33, cal.1967-06-01.economy-gold-9), the old lines trimmed by hand. Duplicate flags settled as distinct units; witnesses folded; leads copied to notes/leads.md; no press line.

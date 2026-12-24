@@ -5780,3 +5780,23 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - cal.1967-06-06.middle-east-six-day-war-31: Thompson's later recollection; FRUS 1964-68, XIX, doc. 245.
 - cal.1967-06-06.middle-east: USUN's summary of the June 5-6 negotiations, telegram 5740, June 15 (XIX, doc. 183 n.2).
 - cal.1966-11-28.hungary: which legation was raised; the Department of State Bulletin or the Hungary chapter of XVII.
+
+## FRUS of June 3-5, 1967 (frus-1967-06-2, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1967-06-2-sonnet.md)
+
+- *Department of State Bulletin*, June 26, 1967, 949-950: Rusk's statement and answer of June 5 (cal.1967-06-05.middle-east-six-day-war-32; FRUS XIX doc. 164).
+- Harriman, "Further Notes on Conversation with the Shah," June 5, Harriman Papers, Library of Congress (cal.1967-06-05.iran; FRUS XXII doc. 207 n.2).
+- Gideon Rafael, *Destination Peace* (1981): the Security Council, June 1967 (FRUS XIX doc. 167 n.3).
+- Hoopes's memorandum of the Control Group meeting of June 5, Washington National Records Center (cal.1967-06-05.middle-east-six-day-war-33; FRUS XIX doc. 165 n.1).
+- XIX doc. 155 and Bundy's recollection of Nov. 7, 1968: the June 5 White House meeting (cal.1967-06-05.middle-east-six-day-war-27).
+- FRUS XXXII doc. 433 is of June 5, 1968; notes/frus-reading/1967-06-2.tsv files it under 1967.
+
+## FRUS of June 1-2, 1967 (frus-1967-06-1, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1967-06-1-sonnet.md)
+
+- The President's Daily Briefs of June 1 and 2 (FRUS 1964-68, XIX, docs. 116 and 127) and Helms's memorandum to the President of June 2 (doc. 135): text not declassified; Johnson Library.
+- Johnson's letter to Nasser answered on June 2 (cal.1967-06-02.egypt): not read; its day is not given. Look in FRUS 1964-68, XIX, before doc. 134.
+- The Control Group minutes of June 3 (XIX, doc. 108 n.4) and Hoopes's paper of June 1 to the Group (doc. 137 n.2): National Archives, RG 59, Middle East Crisis Files.
+- The CIA report of May 31 on an escorted passage (XIX, doc. 137 n.4): not found.
+- Colombo's message to Fowler of May 23 (FRUS 1964-68, VIII, doc. 126 n.2): not found.
+- The record of Pachachi's meeting with the President, June 1 (XIX, doc. 132 n.2): none found.
+- cal.1967-06-01.jordan: the day Jordan asked the training detachment out (Hoopes, June 1; XIX, doc. 137 n.5, May 31).
+- cal.1967-06-01.middle-east-six-day-war-13: 25 A-4Es in Walt Rostow's note against 24 in XIX, doc. 108.
