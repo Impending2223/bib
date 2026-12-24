@@ -5852,5 +5852,22 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 
 ### Foreign (frus-1965-01-5, Dec. 23, 2026)
 
-- cal.1965-01-12.testing: the place and terms of the Jan. 12 Kiwi test; look in the AEC's reports and the press of Jan. 13.
 - cal.1965-01-14.congo: Leopoldville telegram 2695 of Jan. 14 is not read; FRUS 1964-68, XXIII, doc. 387 n.2.
+
+### frus-1965-01-6 (Dec. 23, 2026)
+
+#### Records not reached
+- cal.1965-01-23.vietnam-air-war: Deptel 1508 (not found by the FRUS editors).
+- cal.1965-01-26.berlin-and-vienna: CINCUSAREUR JCS 003943 J 3, not found.
+- cal.1964-09-24.berlin-and-vienna: McGhee's letter to Thompson, not found.
+- cal.1965-01-26.indonesia: the 12-page body of Special Memorandum 4-65, not printed.
+- cal.1964-12-18.civil-rights-the-executive-2: Powell's letter (Office Files of John Macy, Box 693), not found.
+- cal.1965-01-25.soviet-union-un: the draft of Stevenson's speech, not found.
+- XXXIII, doc. 21: the parts on the Peace Corps, HHFA and HEW, which the editors do not print (no copy read).
+
+#### Entries to watch
+- cal.1964-06.indonesia: the Tokyo meeting's days and parties.
+- cal.1964.laos-4: the day and form of Khrushchev's indication on the co-chairmanship.
+- FRUS 1964–68, XV, doc. 68 (McGhee's telegram 870 against the helicopter flights, cited by doc. 92 n.3): its day; not in the calendar.
+- cal.1965-01-22.congo: whether it is the talk McCone recorded Jan. 23 (XXIII, doc. 390).
+- cal.1965-01-26.vietnam-saigon: whether the Huế evacuation took place.
