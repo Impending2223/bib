@@ -4094,3 +4094,14 @@ Undated in the book, for another source:
 
 - Public power (the APPA and NRECA entries) has no thread; filed under conservation. A thread for power and river projects is proposed.
 - Veterans (the American Legion entry) has no thread; filed under congress.
+
+## CQ Weekly Report, Oct. 14, 1960 (cq-1960-10-14, three Sonnet readers, merged Dec. 24, 2026)
+
+### Sources to fetch or find
+
+- cal.1960-10-14.elections-1960-60, -61 (Preston, McSween and the Georgia and Louisiana primaries): the days of the primaries and of Earl Long's death are in the returns and in CQ's issues of Aug.-Sept. 1960.
+- cal.1960-10-11.europe-and-the-alliance: the King and Queen of Denmark's itinerary (CQ lists Oct. 15-17).
+
+### Dates and facts not settled
+
+- pp. 1687-1689: CQ's chart of four scores for each Senator and Representative is cited for the highs, lows and summary figures and is not set out member by member; p. 1686: of the House members at 100 percent On the Record, only the counts and those also at 100 percent participation are named. The score tables hold the rest.
