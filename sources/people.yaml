@@ -394,6 +394,7 @@ israel-epstein: {name: Israel Epstein}
 ivashutin: {name: Ivashutin, polity: ussr}
 j-b-marks: {name: J. B. Marks}
 jacques-verges: {name: Jacques Vergès}
+jerry-pacht: {name: Jerry Pacht}
 jespersen: {name: Jespersen}
 ji-chaoding: {name: Ji Chaoding, chars: 冀朝鼎, polity: prc}
 ji-dengkui: {name: Ji Dengkui, polity: prc}
@@ -4193,7 +4194,8 @@ norman-mackenzie: {name: Norman Mackenzie, polity: uk}
 donald-tyerman: {name: Donald Tyerman, polity: uk}
 david-astor: {name: David Astor, polity: uk}
 edward-crankshaw: {name: Edward Crankshaw, polity: uk}
-frank-giles: {name: Frank Giles, polity: uk}
+frank-giles: {name: Frank Giles, polity: uk, apart: [frank-s-giles]}
+frank-s-giles: {name: Frank S. Giles, polity: us, apart: [frank-giles]}
 nicholas-carroll: {name: Nicholas Carroll, polity: uk}
 john-beavan: {name: John Beavan, polity: uk}
 michael-berry: {name: Michael Berry, polity: uk}
@@ -4469,7 +4471,6 @@ mr-vaughn: {name: Mr. Vaughn, polity: us}
 general-craig: {name: General Craig, polity: us}
 john-s-hoghland-d: {name: John S. Hoghland 2d, polity: us}
 ali-mohammed-2: {name: Ali Mohammed, polity: af, apart: [ali-mohammed]}
-james-g-patton: {name: James G. Patton}
 waters: {name: Waters, polity: us, apart: [waters-john-b-jr, waters-john-k]}
 afonso-arinos-de-melo-franco: {name: Afonso Arinos de Melo Franco, polity: br}
 geraldo-de-carvalho-silos: {name: Geraldo de Carvalho Silos, polity: br}
@@ -5234,7 +5235,6 @@ james-cagney: {name: James Cagney}
 james-michener: {name: James Michener, polity: us}
 jeanette-macdonald: {name: Jeanette MacDonald}
 jerry-reynolds: {name: Jerry Reynolds, polity: us}
-jerry-voorhis: {name: Jerry Voorhis}
 jerry-wald: {name: Jerry Wald}
 jinx-falkenburg: {name: Jinx Falkenburg}
 john-f-cronin: {name: John F. Cronin, polity: us}
@@ -5701,7 +5701,7 @@ raymond-b-whitaker: {name: Raymond B. Whitaker, polity: us}
 raymond-g-vendsel: {name: Raymond G. Vendsel, polity: us}
 richard-l-neuberger: {name: Richard L. Neuberger, polity: us}
 richard-pousma: {name: Richard Pousma, polity: us}
-robert-b-morris: {name: Robert B. Morris, polity: us}
+robert-b-morris: {name: Robert B. Morris, polity: us, apart: [morris-robert-j]}
 robert-lee-knous: {name: Robert Lee Knous, polity: us}
 robert-mautz: {name: Robert Mautz, polity: us}
 robert-o-anderson: {name: Robert O. Anderson, polity: us}
@@ -6656,6 +6656,624 @@ val-washington: {name: "Val Washington", polity: us}
 thomas-j-watson-jr: {name: "Thomas J. Watson Jr.", polity: us}
 harry-weiss: {name: "Harry Weiss", polity: us}
 robert-e-williams: {name: "Robert E. Williams", polity: us}
+andrew-j-easter: {name: Andrew J. Easter, polity: us}
+anthony-provenzano: {name: Anthony Provenzano, polity: us}
+antonio-montoya: {name: Antonio Montoya, polity: us}
+arthur-cronin: {name: Arthur Cronin, polity: us}
+arthur-globe: {name: Arthur Globe, polity: us}
+austin-smith: {name: Austin Smith, polity: us}
+bernard-g-segal: {name: Bernard G. Segal, polity: us}
+casimir-a-sienkiewicz: {name: Casimir A. Sienkiewicz, polity: us}
+charles-r-sligh-jr: {name: Charles R. Sligh Jr., polity: us}
+clark-t-randt: {name: Clark T. Randt, polity: us}
+claude-dern: {name: Claude Dern, polity: us}
+cornelius-noonan: {name: Cornelius Noonan, polity: us}
+edward-f-weinheimer: {name: Edward F. Weinheimer, polity: us}
+frank-j-rooney: {name: Frank J. Rooney, polity: us}
+frank-m-gorman: {name: Frank M. Gorman, polity: us}
+frederick-l-thomsen: {name: Frederick L. Thomsen, polity: us}
+george-f-callahan-jr: {name: George F. Callahan Jr., polity: us}
+gerhard-colm: {name: Gerhard Colm, polity: us}
+h-alexander-smith: {name: H. Alexander Smith, polity: us}
+h-j-jones: {name: H. J. Jones, polity: us}
+harold-gross: {name: Harold Gross, polity: us, apart: [gross-h-r, gross-harold-b]}
+haskell-j-weinstein: {name: Haskell J. Weinstein, polity: us}
+herman-posner: {name: Herman Posner, polity: us}
+howell-appling-jr: {name: Howell Appling Jr., polity: us}
+irving-r-kaufman: {name: Irving R. Kaufman, polity: us}
+james-g-patton: {name: James G. Patton, polity: us}
+john-c-lynn: {name: John C. Lynn, polity: us}
+john-m-blair: {name: John M. Blair, polity: us}
+kenneth-c-mcguiness: {name: Kenneth C. McGuiness, polity: us}
+lar-daly: {name: Lar Daly, polity: us}
+martin-a-seidell: {name: Martin A. Seidell, polity: us}
+maurice-a-hutcheson: {name: Maurice A. Hutcheson, polity: us}
+paul-robinson: {name: Paul Robinson, polity: us, apart: [robinson-paul-w]}
+ray-t-miller: {name: Ray T. Miller, polity: us}
+richard-j-gray: {name: Richard J. Gray, polity: us}
+robert-barney-baker: {name: Robert Barney Baker, polity: us}
+robert-patten: {name: Robert Patten, polity: us}
+robert-t-gannett: {name: Robert T. Gannett, polity: us}
+sidney-sugarman: {name: Sidney Sugarman, polity: us}
+simon-m-koenig: {name: Simon M. Koenig, polity: us}
+thomas-l-maynard: {name: Thomas L. Maynard, polity: us}
+thomas-w-nelson: {name: Thomas W. Nelson, polity: us}
+thomas-w-s-davis: {name: Thomas W. S. Davis, polity: us}
+w-lynn-parkinson: {name: W. Lynn Parkinson, polity: us}
+walter-e-hoadley: {name: Walter E. Hoadley, polity: us}
+stanley-adams: {name: Stanley Adams, polity: us}
+earle-h-ballou: {name: Earle H. Ballou, polity: us}
+philip-s-bernstein: {name: Philip S. Bernstein, polity: us}
+frederick-van-pelt-bryan: {name: Frederick van Pelt Bryan, polity: us}
+dick-clark: {name: Dick Clark, polity: us}
+george-r-clark: {name: George R. Clark, polity: us}
+m-r-clarkson: {name: M. R. Clarkson, polity: us}
+gerald-p-culkin: {name: Gerald P. Culkin, polity: us}
+richard-t-gosser: {name: Richard T. Gosser, polity: us}
+john-gunaca: {name: John Gunaca, polity: us}
+c-cheever-hardwick: {name: C. Cheever Hardwick, polity: us}
+lloyd-w-hazelton: {name: Lloyd W. Hazelton, polity: us}
+fuller-holloway: {name: Fuller Holloway, polity: us}
+christian-kahl: {name: Christian Kahl, polity: us}
+mrs-carroll-d-kearns: {name: Mrs. Carroll D. Kearns, polity: us}
+robert-m-koch: {name: Robert M. Koch, polity: us}
+mrs-william-d-leetch: {name: Mrs. William D. Leetch, polity: us}
+robert-w-lishman: {name: Robert W. Lishman, polity: us}
+bradley-nash: {name: Bradley Nash, polity: us}
+glenn-richards: {name: Glenn Richards, polity: us}
+roy-g-ross: {name: Roy G. Ross, polity: us}
+mae-j-simpson: {name: Mae J. Simpson, polity: us}
+elmo-smith: {name: Elmo Smith, polity: us}
+marion-spector: {name: Marion Spector, polity: us}
+david-h-stevens: {name: David H. Stevens, polity: us}
+william-vinson: {name: William Vinson, polity: us}
+phil-weaver: {name: Phil Weaver, polity: us}
+charles-a-willoughby: {name: Charles A. Willoughby, polity: us}
+peter-zvara: {name: Peter Zvara, polity: us}
+martin-l-bortling-jr: {name: Martin L. Bortling Jr., polity: us}
+hugh-n-clayton: {name: Hugh N. Clayton, polity: us}
+mrs-benjamin-bryan-everett: {name: Mrs. Benjamin Bryan Everett, polity: us}
+luis-a-ferre: {name: Luis A. Ferré, polity: us}
+george-d-nye: {name: George D. Nye, polity: us}
+mrs-lennard-thomas: {name: Mrs. Lennard Thomas, polity: us}
+len-holt: {name: Len Holt}
+bradley-fisk: {name: Bradley Fisk}
+jim-klonoski: {name: Jim Klonoski}
+paul-tillich: {name: Paul Tillich}
+t-d-bryson-jr: {name: T. D. Bryson Jr.}
+shelby-e-horton-jr: {name: Shelby E. Horton Jr.}
+jack-f-shuler: {name: Jack F. Shuler}
+herbert-e-alexander: {name: Herbert E. Alexander}
+joseph-w-childs: {name: Joseph W. Childs}
+biehl-clark: {name: Biehl Clark, apart: [clark-b-akporode]}
+l-shirley-tark: {name: L. Shirley Tark}
+frank-h-stallings: {name: Frank H. Stallings}
+william-c-wheaton: {name: William C. Wheaton}
+nathaniel-s-keith: {name: Nathaniel S. Keith}
+alex-radin: {name: Alex Radin}
+elizabeth-guhring: {name: Elizabeth Guhring}
+sandford-z-persons: {name: Sandford Z. Persons}
+henry-h-brylawski: {name: Henry H. Brylawski}
+frank-t-kenner: {name: Frank T. Kenner}
+mrs-glenn-g-hays: {name: Mrs. Glenn G. Hays}
+theodore-a-miller: {name: Theodore A. Miller}
+lewis-t-breuninger: {name: Lewis T. Breuninger}
+edwin-h-may-jr: {name: Edwin H. May Jr.}
+harvey-s-firestone-jr: {name: Harvey S. Firestone Jr.}
+george-b-storer: {name: George B. Storer}
+bert-seidman: {name: Bert Seidman}
+herbert-e-harris-ii: {name: Herbert E. Harris II}
+elton-atwater: {name: Elton Atwater}
+carl-mcintire: {name: Carl McIntire}
+edgar-c-bundy: {name: Edgar C. Bundy}
+e-c-hallbeck: {name: E. C. Hallbeck}
+fred-odwyer: {name: "Fred O'Dwyer"}
+hobart-a-wehking: {name: Hobart A. Wehking}
+glen-bayne: {name: Glen Bayne}
+charles-b-marshall: {name: Charles B. Marshall}
+w-george-goold: {name: W. George Goold}
+frank-r-mcgregor: {name: Frank R. McGregor}
+earl-c-corey: {name: Earl C. Corey}
+t-lamar-caudle: {name: T. Lamar Caudle}
+matthew-j-connelly: {name: Matthew J. Connelly}
+theodore-p-fields: {name: Theodore P. Fields}
+helen-l-boyle: {name: Helen L. Boyle}
+louis-f-bottino: {name: Louis F. Bottino}
+marvin-f-burt: {name: Marvin F. Burt}
+john-c-watson: {name: John C. Watson}
+albert-w-hall: {name: Albert W. Hall}
+montgomery-b-carrott: {name: Montgomery B. Carrott}
+emmet-f-byrne: {name: Emmet F. Byrne}
+timothy-p-sheehan: {name: Timothy P. Sheehan}
+william-p-gale: {name: William P. Gale}
+carstens-slack: {name: Carstens Slack}
+eugene-romero: {name: Eugene Romero}
+richard-d-green: {name: Richard D. Green}
+hugo-ripp: {name: Hugo Ripp}
+henry-p-schmidt: {name: Henry P. Schmidt}
+w-e-stitt: {name: W. E. Stitt}
+dwight-d-townsend: {name: Dwight D. Townsend}
+john-h-macvey: {name: John H. Macvey}
+william-t-sherwood-jr: {name: William T. Sherwood Jr.}
+hans-j-v-tiedemann: {name: Hans J. V. Tiedemann}
+harry-w-ketchum: {name: Harry W. Ketchum}
+joseph-p-glimco: {name: Joseph P. Glimco}
+baron-i-shacklette: {name: Baron I. Shacklette}
+edward-k-mills-jr: {name: Edward K. Mills Jr.}
+matt-triggs: {name: Matt Triggs}
+lawrence-t-smith: {name: Lawrence T. Smith}
+daniel-b-maher: {name: Daniel B. Maher}
+warren-e-baker: {name: Warren E. Baker}
+e-vincent-askey: {name: E. Vincent Askey}
+victor-nyborg: {name: Victor Nyborg}
+simon-ramo: {name: Simon Ramo}
+thomas-g-corcoran: {name: Thomas G. Corcoran}
+john-w-bailey: {name: John W. Bailey}
+andrew-barr: {name: Andrew Barr}
+thomas-a-bolan: {name: Thomas A. Bolan}
+charles-patrick-clark: {name: Charles Patrick Clark}
+john-e-cleary: {name: John E. Cleary}
+mary-m-condon: {name: Mary M. Condon}
+g-w-driver: {name: G.W. Driver}
+elizabeth-t-farwell: {name: Elizabeth T. Farwell}
+bonner-fellers: {name: Bonner Fellers}
+john-l-fitzgerald: {name: John L. Fitzgerald}
+elmer-m-freudenberger: {name: Elmer M. Freudenberger}
+james-w-hafey: {name: James W. Hafey}
+hermann-hagedorn: {name: Hermann Hagedorn}
+charles-w-halleck: {name: Charles W. Halleck}
+mrs-a-r-henry: {name: Mrs. A.R. Henry}
+donald-a-hoffman: {name: Donald A. Hoffman}
+j-stuart-innerst: {name: J. Stuart Innerst}
+burris-jackson: {name: Burris Jackson}
+stephen-s-jackson: {name: Stephen S. Jackson}
+agnes-e-kelso: {name: Agnes E. Kelso}
+raphael-konigsberg: {name: Raphael Konigsberg}
+fritz-g-lanham: {name: Fritz G. Lanham}
+hector-j-mathew: {name: Hector J. Mathew}
+arthur-h-motley: {name: Arthur H. Motley}
+john-e-murphy: {name: John E. Murphy}
+james-e-nugent: {name: James E. Nugent}
+winfred-overholser: {name: Winfred Overholser}
+jack-paar: {name: Jack Paar}
+robert-m-page: {name: Robert M. Page}
+william-h-perkins-jr: {name: William H. Perkins Jr.}
+c-frank-reifsnyder: {name: C. Frank Reifsnyder}
+john-arthur-reynolds: {name: John Arthur Reynolds}
+errett-p-scrivner: {name: Errett P. Scrivner}
+robert-w-sneden: {name: Robert W. Sneden}
+george-w-snowden: {name: George W. Snowden}
+margaret-f-stone: {name: Margaret F. Stone}
+manuel-d-talley: {name: Manuel D. Talley}
+joseph-a-todd: {name: Joseph A. Todd}
+theodore-roosevelt: {name: Theodore Roosevelt}
+john-j-pershing: {name: John J. Pershing}
+franklin-m-stone: {name: Franklin M. Stone}
+edward-yellin: {name: Edward Yellin}
+frank-grumman: {name: Frank Grumman}
+peter-licavoli: {name: Peter Licavoli}
+john-cunningham: {name: John Cunningham}
+donald-n-yates: {name: Donald N. Yates}
+polykarp-kusch: {name: Polykarp Kusch}
+h-bentley-glass: {name: H. Bentley Glass}
+richard-a-lester: {name: Richard A. Lester}
+isador-lubin: {name: Isador Lubin}
+f-t-mcclure: {name: F. T. McClure}
+john-r-harrell: {name: John R. Harrell}
+john-a-ricker: {name: John A. Ricker}
+john-lewis: {name: John Lewis, apart: [lewis-j-m, lewis-john, lewis-john-p]}
+michael-i-barr: {name: Michael I. Barr}
+samuel-m-lane: {name: Samuel M. Lane}
+mrs-kenneth-f-simpson: {name: Mrs. Kenneth F. Simpson}
+mrs-roger-b-hull: {name: Mrs. Roger B. Hull}
+mark-adams: {name: Mark Adams}
+ben-moreell: {name: Ben Moreell}
+james-a-chapman: {name: James A. Chapman}
+ellis-e-meredith: {name: Ellis E. Meredith}
+manfred-l-minzer-jr: {name: Manfred L. Minzer Jr.}
+michael-p-daniels: {name: Michael P. Daniels}
+william-j-kaiser: {name: William J. Kaiser}
+virginia-bond: {name: Virginia Bond}
+vincent-t-wasilewski: {name: Vincent T. Wasilewski}
+thomas-k-fisher: {name: Thomas K. Fisher}
+durward-d-ulfers: {name: Durward D. Ulfers}
+walter-m-foody-jr: {name: Walter M. Foody Jr.}
+ethel-percy-andrus: {name: Ethel Percy Andrus}
+edward-c-mazique: {name: Edward C. Mazique}
+gardiner-symonds: {name: Gardiner Symonds}
+reid-murphy: {name: Reid Murphy}
+o-holt-allen: {name: O. Holt Allen}
+william-f-bean: {name: William F. Bean}
+hans-popper: {name: Hans Popper}
+a-dale-console: {name: A. Dale Console}
+joseph-r-jackson: {name: "Joseph R. Jackson", polity: us}
+alfred-e-smith: {name: "Alfred E. Smith", polity: us}
+john-bailey: {name: "John Bailey", polity: us}
+william-t-moore: {name: "William T. Moore", polity: us}
+edward-bennett-williams: {name: "Edward Bennett Williams", polity: us}
+curtis-martin: {name: "Curtis Martin", polity: us}
+lee-e-emerson: {name: "Lee E. Emerson", polity: us}
+ernest-thompson: {name: "Ernest Thompson", polity: us}
+w-c-hammerle: {name: "W. C. Hammerle", polity: us}
+william-b-barton: {name: "William B. Barton", polity: us}
+john-h-pratt: {name: "John H. Pratt", polity: us}
+martin-harris: {name: "Martin Harris", polity: us}
+everett-mattson: {name: "Everett Mattson", polity: us}
+richard-w-blake: {name: "Richard W. Blake", polity: us}
+o-r-strackbein: {name: "O. R. Strackbein", polity: us}
+walter-a-giblin: {name: "Walter A. Giblin", polity: us}
+charles-j-kitchas: {name: "Charles J. Kitchas", polity: us}
+john-minadeo: {name: "John Minadeo", polity: us}
+paul-r-m-donelan: {name: "Paul R. M. Donelan", polity: us}
+r-g-smith: {name: "R. G. Smith", polity: us, apart: [smith-rufus-g]}
+herbert-l-waters: {name: "Herbert L. Waters", polity: us}
+robert-w-barrie: {name: "Robert W. Barrie", polity: us}
+stanley-r-fike: {name: "Stanley R. Fike", polity: us}
+c-clifford-folger: {name: "C. Clifford Folger", polity: us}
+alfred-h-von-klemperer: {name: "Alfred H. von Klemperer", polity: us}
+ray-w-mcdonald: {name: "Ray W. McDonald", polity: us}
+william-h-pickering: {name: "William H. Pickering", polity: us}
+ruben-f-mettler: {name: "Ruben F. Mettler", polity: us}
+eugene-p-wigner: {name: "Eugene P. Wigner", polity: us}
+e-gifford-upjohn: {name: "E. Gifford Upjohn", polity: us}
+allan-j-freed: {name: "Allan J. Freed", polity: us}
+harry-finfer: {name: "Harry Finfer", polity: us}
+henry-dolger: {name: "Henry Dolger", polity: us}
+alvie-l-summers: {name: Alvie L. Summers}
+benjamin-h-littleton: {name: Benjamin H. Littleton}
+bob-casey: {name: Bob Casey}
+c-richard-tunney: {name: C. Richard Tunney}
+charles-kilnorn: {name: Charles Kilnorn}
+chauncey-d-leake: {name: Chauncey D. Leake}
+david-dearborn: {name: David Dearborn}
+edwin-m-nelson: {name: Edwin M. Nelson}
+eugene-f-rinta: {name: Eugene F. Rinta}
+frank-beckwirth: {name: Frank Beckwirth}
+frank-rossler: {name: Frank Rossler}
+gordon-w-reed: {name: Gordon W. Reed}
+herbert-u-smith: {name: Herbert U. Smith}
+irvine-i-turner: {name: Irvine I. Turner}
+j-william-mccray: {name: J. William McCray}
+james-e-bowes: {name: James E. Bowes}
+john-a-miller: {name: John A. Miller}
+john-g-crommelin: {name: John G. Crommelin}
+john-hugh-latham: {name: John Hugh Latham}
+john-r-miles: {name: John R. Miles}
+juan-t-trippe: {name: Juan T. Trippe}
+lyle-ashby: {name: Lyle Ashby}
+marshall-west: {name: Marshall West}
+oakley-c-collins: {name: Oakley C. Collins}
+paul-c-demuro: {name: Paul C. DeMuro}
+philip-b-perlman: {name: Philip B. Perlman}
+raymond-a-norden: {name: Raymond A. Norden}
+richard-m-glassner: {name: Richard M. Glassner}
+russell-duncan: {name: Russell Duncan}
+s-a-ringer: {name: S. A. Ringer}
+seymour-m-chase: {name: Seymour M. Chase}
+solomon-garb: {name: Solomon Garb}
+ted-savich: {name: Ted Savich}
+truman-morris: {name: Truman Morris}
+vernon-merritt: {name: Vernon Merritt}
+walter-p-kennedy: {name: Walter P. Kennedy}
+wayne-hawks: {name: Wayne Hawks}
+willard-s-bromley: {name: Willard S. Bromley}
+willia-niukkanen: {name: Willia Niukkanen}
+william-jacobs: {name: William Jacobs}
+willis-e-himelick: {name: Willis E. Himelick}
+zeke-calhoun: {name: Zeke Calhoun}
+harry-h-vaughan: {name: Harry H. Vaughan, polity: us}
+leonard-f-mccollum: {name: Leonard F. McCollum, polity: us}
+rudolph-f-barnow: {name: Rudolph F. Barnow, polity: us}
+donald-k-david: {name: Donald K. David, polity: us}
+morehead-patterson: {name: Morehead Patterson, polity: us}
+luther-w-youngdahl: {name: Luther W. Youngdahl, polity: us}
+terence-f-mcshane: {name: Terence F. McShane, polity: us}
+frank-collins: {name: Frank Collins, polity: us}
+henry-j-clay: {name: Henry J. Clay, polity: us}
+david-d-furman: {name: David D. Furman, polity: us}
+c-girard-davidson: {name: C. Girard Davidson, polity: us}
+v-william-dibuono: {name: V. William DiBuono, polity: us}
+jack-b-dunn: {name: Jack B. Dunn, polity: us}
+george-m-leader: {name: George M. Leader, polity: us}
+hazel-scott: {name: Hazel Scott, polity: us}
+louis-bean: {name: Louis Bean, polity: us}
+byron-skelton: {name: Byron Skelton, polity: us}
+william-a-patty: {name: William A. Patty, polity: us}
+robert-e-mccormick: {name: Robert E. McCormick, polity: us}
+a-f-hartung: {name: A. F. Hartung, polity: us}
+albert-haring: {name: Albert Haring, polity: us}
+angus-mcdonald: {name: Angus McDonald, polity: us}
+bernard-e-esters: {name: Bernard E. Esters, polity: us}
+bryce-rea-jr: {name: Bryce Rea Jr., polity: us}
+carroll-w-maxwell: {name: Carroll W. Maxwell, polity: us}
+charles-h-lewis: {name: Charles H. Lewis, polity: us}
+donald-c-beelar: {name: Donald C. Beelar, polity: us}
+ernest-m-high: {name: Ernest M. High, polity: us}
+irvin-lechliter: {name: Irvin Lechliter, polity: us}
+j-t-meek: {name: J. T. Meek, polity: us}
+james-a-campbell: {name: James A. Campbell, polity: us}
+james-a-suffridge: {name: James A. Suffridge, polity: us}
+james-z-appel: {name: James Z. Appel, polity: us}
+john-a-wilson: {name: John A. Wilson, polity: us}
+jose-campillo: {name: Jose Campillo, polity: us}
+leonard-lesser: {name: Leonard Lesser, polity: us}
+max-greenberg: {name: Max Greenberg, polity: us}
+miles-p-romney: {name: Miles P. Romney, polity: us}
+mrs-paul-blanshard: {name: Mrs. Paul Blanshard, polity: us}
+n-r-danielian: {name: N. R. Danielian, polity: us}
+paul-l-selby: {name: Paul L. Selby, polity: us}
+peter-henle: {name: Peter Henle, polity: us}
+robert-m-morgan: {name: Robert M. Morgan, polity: us}
+robert-s-palmer: {name: Robert S. Palmer, polity: us}
+robert-tieken: {name: Robert Tieken, polity: us}
+robert-w-ginnane: {name: Robert W. Ginnane, polity: us}
+rowland-jones-jr: {name: Rowland Jones Jr., polity: us}
+sally-butler: {name: Sally Butler, polity: us}
+vaux-owen: {name: Vaux Owen, polity: us}
+jerry-voorhis: {name: Jerry Voorhis, polity: us}
+william-j-cheney: {name: William J. Cheney, polity: us}
+albert-baker: {name: Albert Baker, polity: us}
+bill-hendrix: {name: Bill Hendrix, polity: us}
+carlton-morris: {name: Carlton Morris, polity: us}
+charles-a-bates: {name: Charles A. Bates, polity: us}
+clair-callen: {name: Clair Callen, polity: us}
+daniel-newton-cox: {name: Daniel Newton Cox, polity: us}
+del-lienemann: {name: Del Lienemann, polity: us}
+don-leonard: {name: Don Leonard, polity: us}
+don-sturgill: {name: Don Sturgill, polity: us}
+dwain-williams: {name: Dwain Williams, polity: us}
+ed-conner: {name: Ed Conner, polity: us}
+emerson-rupert: {name: Emerson Rupert, polity: us}
+ernest-seamann: {name: Ernest Seamann, polity: us}
+frank-l-benson: {name: Frank L. Benson, polity: us}
+fred-o-like: {name: Fred O. Like, polity: us}
+frederick-airy: {name: Frederick Airy, polity: us}
+george-h-ramsey: {name: George H. Ramsey, polity: us}
+harry-c-fowler: {name: Harry C. Fowler, polity: us}
+howard-whittmore-jr: {name: Howard Whittmore Jr., polity: us}
+j-albert-wilson: {name: J. Albert Wilson, polity: us}
+jack-olsen: {name: Jack Olsen, polity: us}
+james-mccorvey: {name: James McCorvey, polity: us}
+john-r-franco: {name: John R. Franco, polity: us}
+john-w-lewis: {name: John W. Lewis, polity: us}
+lewis-h-larsen: {name: Lewis H. Larsen, polity: us}
+mike-f-kracher: {name: Mike F. Kracher, polity: us}
+nelson-a-grills: {name: Nelson A. Grills, polity: us}
+oliver-reeve: {name: Oliver Reeve, polity: us}
+r-i-conn: {name: R. I. Conn, polity: us}
+ralph-dewing: {name: Ralph Dewing, polity: us}
+roy-t-combs: {name: Roy T. Combs, polity: us}
+thad-hutcheson: {name: Thad Hutcheson, polity: us}
+thomas-e-holland: {name: Thomas E. Holland, polity: us}
+thomas-killam: {name: Thomas Killam, polity: us}
+tony-mangiamelli: {name: Tony Mangiamelli, polity: us}
+william-b-murphy: {name: William B. Murphy, polity: us}
+william-c-goodloe: {name: William C. Goodloe, polity: us}
+william-f-cowles: {name: William F. Cowles, polity: us}
+alf-landon: {name: Alf Landon}
+arthur-j-weaver: {name: Arthur J. Weaver}
+august-h-groeschel: {name: August H. Groeschel}
+charles-o-wilson: {name: Charles O. Wilson}
+dale-alford: {name: Dale Alford}
+david-adams: {name: David Adams}
+david-clark: {name: David Clark}
+donald-e-van-koughnet: {name: Donald E. Van Koughnet}
+donald-s-dawson: {name: Donald S. Dawson}
+edgar-g-shelton-jr: {name: Edgar G. Shelton Jr.}
+edward-t-miller: {name: Edward T. Miller}
+emery-w-graunke: {name: Emery W. Graunke}
+emilio-dussich: {name: Emilio Dussich}
+francis-x-dippel: {name: Francis X. Dippel}
+george-w-beadle: {name: George W. Beadle}
+h-b-mccoy: {name: H. B. McCoy}
+harold-boeschenstein: {name: Harold Boeschenstein}
+harold-f-pierce: {name: Harold F. Pierce}
+harold-shapiro: {name: Harold Shapiro}
+harry-c-butcher: {name: Harry C. Butcher}
+henry-welch: {name: Henry Welch}
+herbert-r-oconor-jr: {name: Herbert R. O'Conor Jr.}
+jerry-n-griffin: {name: Jerry N. Griffin}
+john-d-rockefeller-jr: {name: John D. Rockefeller Jr.}
+john-j-corson: {name: John J. Corson}
+joseph-a-bertorelli: {name: Joseph A. Bertorelli}
+kyle-hayes: {name: Kyle Hayes}
+lloyd-c-miller: {name: Lloyd C. Miller}
+mildred-e-brady: {name: Mildred E. Brady}
+n-w-freeman: {name: N. W. Freeman}
+newell-stewart: {name: Newell Stewart}
+richard-a-tilden: {name: Richard A. Tilden}
+richard-e-barton: {name: Richard E. Barton}
+robert-m-mcintosh: {name: Robert M. McIntosh}
+robert-r-schutz: {name: Robert R. Schutz}
+robert-w-gregory: {name: Robert W. Gregory}
+thomas-b-lawrence: {name: Thomas B. Lawrence}
+thomas-d-rowe: {name: Thomas D. Rowe}
+thomas-d-webb-jr: {name: Thomas D. Webb Jr.}
+walter-l-green: {name: Walter L. Green}
+walter-modell: {name: Walter Modell}
+mrs-willi-zietz: {name: Mrs. Willi Zietz}
+william-c-fitch: {name: William C. Fitch}
+william-c-prather: {name: William C. Prather}
+william-h-murdock: {name: William H. Murdock}
+william-j-barnhard: {name: William J. Barnhard}
+william-l-shea: {name: William L. Shea}
+william-p-maccracken-jr: {name: William P. MacCracken Jr.}
+william-s-richardson: {name: William S. Richardson}
+j-carson-adkerson: {name: J. Carson Adkerson, polity: us}
+albert-a-axelrod: {name: Albert A. Axelrod, polity: us}
+theodore-e-brown: {name: Theodore E. Brown, polity: us}
+henry-a-bubb: {name: Henry A. Bubb, polity: us}
+philip-a-charom: {name: Philip A. Charom, polity: us}
+julian-d-conover: {name: Julian D. Conover, polity: us}
+merritt-b-curtis: {name: Merritt B. Curtis, polity: us}
+india-edwards: {name: India Edwards, polity: us}
+richard-w-ervin: {name: Richard W. Ervin, polity: us}
+samuel-h-friedman: {name: Samuel H. Friedman, polity: us}
+john-a-granlund: {name: John A. Granlund, polity: us}
+robert-hale: {name: Robert Hale, polity: us}
+john-c-hayes: {name: John C. Hayes, polity: us}
+anna-arnold-hedgeman: {name: Anna Arnold Hedgeman, polity: us}
+r-beverly-herbert-sr: {name: R. Beverly Herbert Sr., polity: us}
+darlington-hoopes: {name: Darlington Hoopes, polity: us}
+james-k-langan: {name: James K. Langan, polity: us}
+l-a-laybourn: {name: L. A. Laybourn, polity: us}
+harry-m-livingston: {name: Harry M. Livingston, polity: us}
+b-m-miller: {name: B. M. Miller, polity: us}
+joseph-e-moody: {name: Joseph E. Moody, polity: us}
+patrick-a-oboyle: {name: "Patrick A. O'Boyle", polity: us}
+mario-f-pantalone: {name: Mario F. Pantalone, polity: us}
+richard-parrish: {name: Richard Parrish, polity: us}
+walter-pincus: {name: Walter Pincus, polity: us}
+ralph-r-roberts: {name: Ralph R. Roberts, polity: us}
+goldie-rogers: {name: Goldie Rogers, polity: us}
+thomas-runfola: {name: Thomas Runfola, polity: us}
+frank-a-thies: {name: Frank A. Thies, polity: us}
+norman-thomas: {name: Norman Thomas, polity: us}
+james-p-warburg: {name: James P. Warburg, polity: us}
+charles-a-wellman: {name: Charles A. Wellman, polity: us}
+mrs-arthur-e-whittemore: {name: Mrs. Arthur E. Whittemore, polity: us}
+harvey-o-banks: {name: Harvey O. Banks, polity: us}
+doswell-gullatt: {name: Doswell Gullatt, polity: us}
+john-i-taylor: {name: John I. Taylor, polity: us}
+donald-j-hardenbrook: {name: Donald J. Hardenbrook, polity: us}
+allan-nevins: {name: Allan Nevins, polity: us}
+arthur-r-schor: {name: Arthur R. Schor, polity: us}
+calvin-horn: {name: Calvin Horn, polity: us}
+clyde-pinson: {name: Clyde Pinson, polity: us}
+countess-marianne-thun-hohenstein: {name: Countess Marianne Thun-Hohenstein, polity: us}
+edward-v-balcomb: {name: Edward V. Balcomb, polity: us}
+franklyn-d-holzman: {name: Franklyn D. Holzman, polity: us}
+george-w-anderson: {name: George W. Anderson, polity: us, apart: [anderson-george-w-jr]}
+george-w-king: {name: George W. King, polity: us}
+gerald-t-whelan: {name: Gerald T. Whelan, polity: us}
+gilbert-s-white: {name: Gilbert S. White, polity: us}
+girard-davidson: {name: Girard Davidson, polity: us}
+irving-lipkowitz: {name: Irving Lipkowitz, polity: us}
+jack-gremillion: {name: Jack Gremillion, polity: us}
+james-l-delk: {name: James L. Delk, polity: us}
+james-m-knowles-jr: {name: James M. Knowles Jr., polity: us}
+james-p-speer-ii: {name: James P. Speer II, polity: us}
+jesse-n-r-cecil: {name: Jesse N.R. Cecil, polity: us}
+john-a-hooper: {name: John A. Hooper, polity: us}
+john-d-robb: {name: John D. Robb, polity: us}
+john-young-brown: {name: John Young Brown, polity: us}
+joseph-s-berliner: {name: Joseph S. Berliner, polity: us}
+joseph-v-benesch: {name: Joseph V. Benesch, polity: us}
+julia-agase: {name: Julia Agase, polity: us}
+l-m-lafollette: {name: L. M. LaFollette, polity: us}
+lawrence-davern: {name: Lawrence Davern, polity: us}
+leland-olds: {name: Leland Olds, polity: us}
+mac-j-feldhake: {name: Mac J. Feldhake, polity: us}
+malcolm-wilson: {name: Malcolm Wilson, polity: us, apart: [wilson-m-l]}
+martin-hearn: {name: Martin Hearn, polity: us}
+marvin-e-walsh: {name: Marvin E. Walsh, polity: us}
+n-tito-quintana: {name: N. Tito Quintana, polity: us}
+omar-b-ketchum: {name: Omar B. Ketchum, polity: us}
+oskar-teuber: {name: Oskar Teuber, polity: us}
+patricia-kennedy-lawford: {name: Patricia Kennedy Lawford, polity: us}
+philip-b-taylor: {name: Philip B. Taylor, polity: us}
+philip-leboutillier-jr: {name: Philip LeBoutillier Jr., polity: us}
+ralph-e-casey: {name: Ralph E. Casey, polity: us}
+richard-hill: {name: Richard Hill, polity: us}
+robert-r-neal: {name: Robert R. Neal, polity: us}
+ronald-e-phair: {name: Ronald E. Phair, polity: us}
+rose-kennedy: {name: Rose Kennedy, polity: us}
+russell-r-mueller: {name: Russell R. Mueller, polity: us}
+simon-h-rifkind: {name: Simon H. Rifkind, polity: us}
+stanley-r-cox-jr: {name: Stanley R. Cox Jr., polity: us}
+steve-anderson: {name: Steve Anderson, polity: us}
+steven-d-narick: {name: Steven D. Narick, polity: us}
+thomas-w-power: {name: Thomas W. Power, polity: us}
+thurman-j-hamlin: {name: Thurman J. Hamlin, polity: us}
+walter-r-mcdonald: {name: Walter R. McDonald, polity: us}
+willard-w-gatchell: {name: Willard W. Gatchell, polity: us}
+william-e-mueller: {name: William E. Mueller, polity: us}
+wilton-b-cupp: {name: Wilton B. Cupp, polity: us}
+bernard-braskamp: {name: Bernard Braskamp}
+branch-rickey: {name: Branch Rickey}
+charles-abrams: {name: Charles Abrams}
+charles-l-farris: {name: Charles L. Farris}
+clarence-scheps: {name: Clarence Scheps}
+clyde-mcfarlin: {name: Clyde McFarlin}
+clyde-w-middleton: {name: Clyde W. Middleton}
+dan-oneill: {name: Dan O'Neill}
+dan-stuelpnagel: {name: Dan Stuelpnagel}
+dayton-countryman: {name: Dayton Countryman}
+ed-gilmour: {name: Ed Gilmour}
+edwin-c-johnson: {name: Edwin C. Johnson}
+emerson-p-schmidt: {name: Emerson P. Schmidt}
+eric-hass: {name: Eric Hass}
+ernest-j-seemann: {name: Ernest J. Seemann}
+eugene-c-corner: {name: Eugene C. Corner}
+floyd-m-burgeson: {name: Floyd M. Burgeson}
+ford-frick: {name: Ford Frick}
+francis-j-arnett: {name: Francis J. Arnett}
+frank-w-brewster: {name: Frank W. Brewster}
+fred-j-martin: {name: Fred J. Martin}
+george-alpert: {name: George Alpert}
+george-altvater: {name: George Altvater}
+george-g-miller: {name: George G. Miller}
+george-m-trautman: {name: George M. Trautman}
+george-mclain: {name: George McLain}
+george-p-sarsfield: {name: George P. Sarsfield}
+harold-b-jackson: {name: Harold B. Jackson}
+henry-du-laurence: {name: Henry Du Laurence}
+j-b-montgomery: {name: J. B. Montgomery}
+j-clarence-davies-jr: {name: J. Clarence Davies Jr.}
+jack-clair: {name: Jack Clair}
+jack-walker: {name: Jack Walker}
+james-h-morrow: {name: James H. Morrow}
+james-m-symes: {name: James M. Symes}
+james-r-shea: {name: James R. Shea}
+john-adams: {name: John Adams, apart: [adams-j-alston, adams-j-wesley-jr, adams-john-g]}
+john-c-sheehy: {name: John C. Sheehy}
+john-c-strosky: {name: John C. Strosky}
+john-h-haas: {name: John H. Haas}
+john-m-nickey: {name: John M. Nickey}
+john-summerskill: {name: John Summerskill}
+john-w-bonner: {name: John W. Bonner}
+joseph-c-mcgarraghy: {name: Joseph C. McGarraghy}
+joseph-saccone: {name: Joseph Saccone}
+jule-appel: {name: Jule Appel}
+l-a-wilson: {name: L. A. Wilson}
+lemoine-blanchard: {name: Lemoine Blanchard}
+leo-graybill-jr: {name: Leo Graybill Jr.}
+leslie-t-mccarthy: {name: Leslie T. McCarthy}
+lorne-s-hamme: {name: Lorne S. Hamme}
+margaret-price: {name: Margaret Price, polity: us}
+marv-owens: {name: Marv Owens}
+maurice-f-hennessey: {name: Maurice F. Hennessey}
+mel-leeds: {name: Mel Leeds}
+melwood-w-van-scoyoc: {name: Melwood W. Van Scoyoc}
+merrill-k-riddick: {name: Merrill K. Riddick}
+milton-colvin: {name: Milton Colvin}
+monroe-goldwater: {name: Monroe Goldwater, polity: us}
+norman-hauge: {name: Norman Hauge}
+oliver-treyz: {name: Oliver Treyz}
+orvin-b-fjare: {name: Orvin B. Fjare}
+peter-j-salmon: {name: Peter J. Salmon}
+peter-s-knox-jr: {name: Peter S. Knox Jr.}
+peter-tripp: {name: Peter Tripp}
+r-manning-brown-jr: {name: R. Manning Brown Jr.}
+ray-fitzgerald: {name: Ray Fitzgerald}
+raymond-e-dana: {name: Raymond E. Dana}
+robert-boulay: {name: Robert Boulay}
+robert-chamberlain: {name: Robert Chamberlain}
+rollo-bergeson: {name: Rollo Bergeson}
+ronald-granger: {name: Ronald Granger}
+seisaku-ota: {name: Seisaku Ota}
+thomas-a-leupp: {name: Thomas A. Leupp}
+tom-collins: {name: Tom Collins}
+tom-l-popejoy: {name: Tom L. Popejoy}
+tommy-smalls: {name: Tommy Smalls}
+vernon-a-johnson: {name: Vernon A. Johnson}
+vito-p-battista: {name: Vito P. Battista}
+w-h-raff: {name: W. H. Raff}
+wallace-l-lee: {name: Wallace L. Lee}
+willard-e-fraser: {name: Willard E. Fraser}
+william-a-shea: {name: William A. Shea}
+william-h-harbor: {name: William H. Harbor}
+william-j-cheyney: {name: William J. Cheyney}
 adolf-eichmann: {name: Adolf Eichmann}
 akif-iyidogan: {name: Akif Iyidogan}
 andrei-solovyov: {name: Andrei Solovyov}
@@ -9135,7 +9753,6 @@ bob-blake: {name: Bob Blake, polity: us}
 william-p-young: {name: William P. Young, polity: us}
 george-h-mclain: {name: George H. McLain, polity: us}
 dorothy-vredenburgh: {name: Dorothy Vredenburgh, polity: us}
-monroe-goldwater: {name: Monroe Goldwater, polity: us}
 edward-f-mcginnis: {name: Edward F. McGinnis, polity: us}
 elizabeth-e-heffelfinger: {name: Elizabeth E. Heffelfinger, polity: us}
 george-f-etzell: {name: George F. Etzell, polity: us}
@@ -14215,3 +14832,428 @@ earl-mcfarland-jr: {name: Earl McFarland Jr., polity: us}
 hubert-ansiaux: {name: Hubert Ansiaux, polity: be}
 d-j-munro: {name: D. J. Munro, polity: au}
 wang-yun-wu: {name: Wang Yun-wu, polity: roc}
+walter-b-jones: {name: Walter B. Jones, apart: [jones-walter-b-sr]}
+john-p-mcgrath: {name: John P. McGrath}
+edwin-l-weisl: {name: Edwin L. Weisl, apart: [weisl-edwin-l-jr]}
+mrs-jimmie-davis: {name: Mrs. Jimmie Davis}
+stanley-h-fuld: {name: Stanley H. Fuld}
+gideon-nachumi: {name: Gideon Nachumi}
+barbara-moulton: {name: Barbara Moulton}
+ernest-king: {name: Ernest King}
+f-h-mansfield: {name: F. H. Mansfield, polity: us}
+nye-king: {name: Nye King, polity: us}
+mrs-e-wyatt-payne: {name: Mrs. E. Wyatt Payne, polity: us}
+del-leinemann: {name: Del Leinemann, polity: us}
+william-f-blockwitz: {name: William F. Blockwitz, polity: us}
+hans-f-thorne: {name: Hans F. Thorne, polity: us}
+ralph-s-smith: {name: Ralph S. Smith, polity: us}
+leonard-l-larson: {name: Leonard L. Larson, polity: us}
+kathleen-a-foote: {name: Kathleen A. Foote, polity: us}
+james-e-donahue: {name: James E. Donahue, polity: us}
+leo-goodkind-jr: {name: Leo Goodkind Jr., polity: us}
+gerald-schwartz: {name: Gerald Schwartz, polity: us}
+loran-schmit: {name: Loran Schmit, polity: us}
+kenneth-h-beckenhauer: {name: Kenneth H. Beckenhauer, polity: us}
+merle-a-haynes: {name: Merle A. Haynes, polity: us}
+monroe-bixler: {name: Monroe Bixler, polity: us}
+howard-franklin-eby: {name: Howard Franklin Eby, polity: us}
+andrew-k-parkansky: {name: Andrew K. Parkansky, polity: us}
+dudley-t-dougherty: {name: Dudley T. Dougherty, polity: us}
+john-e-westburg: {name: John E. Westburg, polity: us}
+roy-skaggs: {name: Roy Skaggs, polity: us}
+robert-wagstaff: {name: Robert Wagstaff, polity: us}
+arthur-glover: {name: Arthur Glover, polity: us}
+david-r-branch: {name: David R. Branch, polity: us}
+eloy-e-pino: {name: Eloy E. Pino, polity: us}
+carlos-trujillo-jr: {name: Carlos Trujillo Jr., polity: us}
+adrian-p-winkel: {name: 'Adrian P. Winkel', polity: us}
+alexander-marble: {name: 'Alexander Marble', polity: us}
+anthony-mammarella: {name: 'Anthony Mammarella', polity: us}
+john-s-bell: {name: 'John S. Bell', polity: us}
+ben-hoberman: {name: 'Ben Hoberman', polity: us}
+clark-l-wilson: {name: 'Clark L. Wilson', polity: us}
+francis-c-scafuro: {name: 'Francis C. Scafuro', polity: us}
+frank-m-dixon: {name: 'Frank M. Dixon', polity: us}
+fred-garland: {name: 'Fred Garland', polity: us}
+gardner-c-taylor: {name: 'Gardner C. Taylor', polity: us}
+george-goldner: {name: 'George Goldner', polity: us}
+george-p-lamb: {name: 'George P. Lamb', polity: us}
+george-paxton: {name: 'George Paxton', polity: us}
+george-vavoulis: {name: 'George Vavoulis', polity: us}
+j-c-turner: {name: 'J. C. Turner', polity: us}
+james-m-moss: {name: 'James M. Moss', polity: us}
+james-w-dickey: {name: 'James W. Dickey', polity: us}
+joel-rhodes: {name: 'Joel Rhodes', polity: us}
+john-e-mckeen: {name: 'John E. McKeen', polity: us}
+leonard-h-goldenson: {name: 'Leonard H. Goldenson', polity: us}
+pat-malloy: {name: 'Pat Malloy', polity: us}
+w-cleon-skousen: {name: W. Cleon Skousen, polity: us}
+richard-g-lurie: {name: 'Richard G. Lurie', polity: us}
+richard-milne: {name: 'Richard Milne', polity: us}
+robert-d-larsen: {name: 'Robert D. Larsen', polity: us}
+robert-w-baker: {name: 'Robert W. Baker', polity: us}
+rudolph-m-bannow: {name: 'Rudolph M. Bannow', polity: us}
+samuel-d-loube: {name: 'Samuel D. Loube', polity: us}
+samuel-e-neel: {name: 'Samuel E. Neel', polity: us}
+samuel-roe-jr: {name: 'Samuel Roe Jr.', polity: us}
+thaddeus-s-snell: {name: 'Thaddeus S. Snell', polity: us}
+v-j-adduci: {name: 'V. J. Adduci', polity: us}
+walter-millis: {name: 'Walter Millis', polity: us}
+walter-s-hallanan: {name: 'Walter S. Hallanan', polity: us}
+william-mills: {name: William Mills, apart: [mills-william-o]}
+roger-vorachek: {name: Roger Vorachek}
+hilda-weinert: {name: Hilda Weinert}
+roy-a-schafer: {name: Roy A. Schafer}
+clennon-king: {name: Clennon King}
+reginald-carter: {name: Reginald Carter}
+frank-mccallister: {name: Frank McCallister}
+lewis-m-evans: {name: Lewis M. Evans}
+j-arnold-feldman: {name: J. Arnold Feldman}
+lawrence-s-hobart: {name: Lawrence S. Hobart}
+julia-c-maietta: {name: Julia C. Maietta}
+clifton-h-scott: {name: Clifton H. Scott}
+harry-j-lambeth: {name: Harry J. Lambeth}
+cyrus-w-manfull: {name: Cyrus W. Manfull}
+henry-b-jordan: {name: Henry B. Jordan}
+harry-j-maginnis: {name: Harry J. Maginnis}
+james-f-oneil: {name: James F. O'Neil}
+stephen-f-kirby: {name: Stephen F. Kirby}
+verne-r-sullivan: {name: Verne R. Sullivan}
+ray-t-kelsey: {name: Ray T. Kelsey}
+george-j-hecht: {name: George J. Hecht}
+arthur-z-gray: {name: Arthur Z. Gray}
+e-f-mcdermott: {name: E. F. McDermott}
+robert-k-farrand: {name: Robert K. Farrand}
+giles-morrow: {name: Giles Morrow}
+s-t-barkman: {name: S. T. Barkman}
+victor-green: {name: Victor Green}
+david-w-brumbaugh: {name: David W. Brumbaugh}
+louis-j-perrottet: {name: Louis J. Perrottet}
+edouard-a-stackpole: {name: Edouard A. Stackpole}
+david-tyree: {name: David Tyree}
+james-leonard-reinsch: {name: James Leonard Reinsch, polity: us}
+warren-g-harding: {name: Warren G. Harding, polity: us}
+henry-clay: {name: Henry Clay, polity: us}
+thomas-jefferson: {name: Thomas Jefferson, polity: us}
+daniel-c-gainey: {name: Daniel C. Gainey, polity: us}
+kathryn-k-meloney: {name: Kathryn K. Meloney, polity: us}
+lige-stewart: {name: Lige Stewart, polity: us}
+shockley-t-shoemake: {name: Shockley T. Shoemake, polity: us}
+bill-doenges: {name: Bill Doenges, polity: us}
+harry-c-marberry: {name: Harry C. Marberry, polity: us}
+herbert-abraham: {name: Herbert Abraham, polity: us}
+john-r-taylor: {name: John R. Taylor, polity: us}
+hugh-r-hughes: {name: Hugh R. Hughes, polity: us}
+lawrence-e-sizemore: {name: Lawrence E. Sizemore, polity: us}
+lawrence-l-poor: {name: Lawrence L. Poor, polity: us}
+david-c-shapard: {name: David C. Shapard, polity: us}
+gilbert-a-harrison: {name: Gilbert A. Harrison, polity: us}
+john-nance-garner: {name: John Nance Garner, polity: us}
+kenneth-g-skaggs: {name: Kenneth G. Skaggs, polity: us}
+everett-case: {name: Everett Case, polity: us}
+david-d-henry: {name: David D. Henry, polity: us}
+h-l-mitchell: {name: H.L. Mitchell, polity: us}
+ralph-moss: {name: Ralph Moss, polity: us}
+ralph-c-m-flynt: {name: Ralph C.M. Flynt, polity: us}
+blanche-e-crippen: {name: Blanche E. Crippen, polity: us}
+j-g-sourwine: {name: J.G. Sourwine, polity: us}
+herbert-biberman: {name: Herbert Biberman, polity: us}
+richard-m-lippman: {name: Richard M. Lippman, polity: us}
+paul-jarrico: {name: Paul Jarrico, polity: us}
+p-price-cobbs: {name: P. Price Cobbs, polity: us}
+louis-robinson: {name: Louis Robinson, polity: us}
+guy-m-gillette: {name: Guy M. Gillette, polity: us}
+roger-p-dube: {name: Roger P. Dube, polity: us}
+roy-u-sinclair: {name: Roy U. Sinclair, polity: us}
+gerald-a-re: {name: Gerald A. Re, polity: us}
+jerry-re: {name: Jerry Re, polity: us}
+marya-mannes: {name: Marya Mannes, polity: us}
+william-h-claflin-iii: {name: William H. Claflin III, polity: us}
+edwin-r-gilliland: {name: Edwin R. Gilliland, polity: us}
+keith-funston: {name: Keith Funston, polity: us}
+colston-e-warne: {name: Colston E. Warne, polity: us}
+sarah-h-newman: {name: Sarah H. Newman, polity: us}
+thomas-p-wharton: {name: Thomas P. Wharton, polity: us}
+t-munford-boyd: {name: T. Munford Boyd, polity: us}
+robert-y-button: {name: Robert Y. Button, polity: us}
+a-lincoln-green: {name: A. Lincoln Green}
+edward-cooper: {name: Edward Cooper}
+edward-t-mccormick: {name: Edward T. McCormick}
+ernest-j-eaton: {name: Ernest J. Eaton}
+eugene-a-keeney: {name: Eugene A. Keeney}
+eugene-c-adkins: {name: Eugene C. Adkins}
+george-w-kenote: {name: George W. Kenote}
+hugh-h-hussey-jr: {name: Hugh H. Hussey Jr.}
+james-f-rill: {name: James F. Rill}
+john-f-thompson: {name: John F. Thompson}
+joseph-c-fagan: {name: Joseph C. Fagan}
+joseph-f-reilly: {name: Joseph F. Reilly}
+joseph-p-lieb: {name: Joseph P. Lieb}
+kevin-b-harrington: {name: Kevin B. Harrington}
+milton-j-liss: {name: Milton J. Liss}
+mrs-j-murray-blue: {name: Mrs. J. Murray Blue}
+john-m-will: {name: John M. Will, polity: us}
+harvey-m-crow: {name: Harvey M. Crow, polity: us}
+john-b-duncan: {name: John B. Duncan, polity: us}
+randel-shake: {name: Randel Shake, polity: us}
+manuel-kaufman: {name: Manuel Kaufman, polity: us}
+aaron-schmais: {name: Aaron Schmais, polity: us}
+david-zenoff: {name: David Zenoff, polity: us}
+frank-e-dunn: {name: Frank E. Dunn, polity: us, apart: [francis-dunn]}
+g-bromley-oxnam: {name: G. Bromley Oxnam, polity: us}
+robert-w-crown: {name: Robert W. Crown, polity: us}
+william-a-munnell: {name: William A. Munnell, polity: us}
+lloyd-w-lowrey: {name: Lloyd W. Lowrey, polity: us}
+virgil-o-sullivan: {name: Virgil O. Sullivan, polity: us}
+carlos-bee: {name: Carlos Bee, polity: us}
+francis-dunn: {name: Francis Dunn, polity: us, apart: [frank-e-dunn]}
+glenn-e-coolidge: {name: Glenn E. Coolidge, polity: us}
+fred-s-farr: {name: Fred S. Farr, polity: us}
+milton-m-levin: {name: Milton M. Levin, polity: us}
+philip-m-lanier: {name: Philip M. Lanier, polity: us}
+paul-v-martenson: {name: Paul V. Martenson, polity: us}
+david-m-marsh: {name: David M. Marsh, polity: us}
+john-t-kelly: {name: John T. Kelly, polity: us}
+robert-oliver: {name: Robert Oliver, polity: us, apart: [oliver-robert-t]}
+stephen-g-spottswood: {name: Stephen G. Spottswood, polity: us}
+george-w-norris: {name: George W. Norris, polity: us}
+hazel-k-barger: {name: Hazel K. Barger, polity: us}
+david-p-barr: {name: David P. Barr, polity: us}
+william-b-bean: {name: William B. Bean, polity: us}
+allan-m-butler: {name: Allan M. Butler, polity: us}
+martin-cherkasky: {name: Martin Cherkasky, polity: us}
+joseph-difede: {name: Joseph DiFede, polity: us}
+leslie-j-dikovics: {name: Leslie J. Dikovics, polity: us}
+s-k-droubay: {name: S. K. Droubay, polity: us}
+l-henry-garland: {name: L. Henry Garland, polity: us}
+louis-s-goodman: {name: Louis S. Goodman, polity: us}
+oscar-b-hunter-jr: {name: Oscar B. Hunter Jr., polity: us}
+w-w-keeler: {name: W. W. Keeler, polity: us}
+louis-lasagna: {name: Louis Lasagna, polity: us}
+sidney-s-lee: {name: Sidney S. Lee, polity: us}
+thomas-j-mackell: {name: Thomas J. Mackell, polity: us}
+r-w-manley: {name: R. W. Manley, polity: us}
+charles-d-may: {name: Charles D. May, polity: us}
+james-e-officer: {name: James E. Officer, polity: us}
+raymond-leon-owens: {name: Raymond Leon Owens, polity: us}
+julius-b-richmond: {name: Julius B. Richmond, polity: us}
+dora-n-schatz: {name: Dora N. Schatz, polity: us}
+stewart-scheftel: {name: Stewart Scheftel, polity: us}
+stewart-p-seigle: {name: Stewart P. Seigle, polity: us}
+joseph-t-sharkey: {name: Joseph T. Sharkey, polity: us}
+abe-stark: {name: Abe Stark, polity: us}
+william-zimmerman-jr: {name: William Zimmerman Jr., polity: us}
+alice-lev: {name: "Alice Lev", polity: us}
+andrew-lamb: {name: "Andrew Lamb", polity: us}
+beatrice-holt-rosenthal: {name: "Beatrice Holt Rosenthal", polity: us}
+c-m-beyer: {name: "C. M. Beyer", polity: us}
+carl-romney: {name: "Carl Romney", polity: us}
+d-e-chandler: {name: "D. E. Chandler", polity: us}
+daniel-fusfeld: {name: "Daniel Fusfeld", polity: us}
+dolores-m-martin: {name: "Dolores M. Martin", polity: us}
+duncan-mcc-holthausen: {name: "Duncan McC. Holthausen", polity: us}
+elizabeth-a-stanton: {name: "Elizabeth A. Stanton", polity: us}
+elkin-ravetz: {name: "Elkin Ravetz", polity: us}
+gerald-a-behn: {name: "Gerald A. Behn", polity: us}
+herhard-a-munch: {name: "Herhard A. Munch", polity: us}
+hugo-benioff: {name: "Hugo Benioff", polity: us}
+j-buroughs-stokes: {name: "J. Buroughs Stokes", polity: us}
+j-douglass-brown: {name: "J. Douglass Brown", polity: us}
+james-w-grant: {name: "James W. Grant", polity: us}
+jerry-thorpe: {name: "Jerry Thorpe", polity: us}
+john-joanis: {name: "John Joanis", polity: us}
+john-oshea: {name: "John O'Shea", polity: us}
+joseph-e-schieder: {name: "Joseph E. Schieder", polity: us}
+julia-c-thompson: {name: "Julia C. Thompson", polity: us}
+kenneth-barnard: {name: "Kenneth Barnard", polity: us}
+lloyd-e-larrick: {name: "Lloyd E. Larrick", polity: us}
+louis-rothschild: {name: "Louis Rothschild", polity: us, apart: [rothschild-louis-s]}
+m-r-dodson: {name: "M. R. Dodson", polity: us}
+martha-e-oneil: {name: "Martha E. O'Neil", polity: us}
+maurice-j-unger: {name: "Maurice J. Unger", polity: us}
+milton-terris: {name: "Milton Terris", polity: us}
+norman-v-lourie: {name: "Norman V. Lourie", polity: us}
+raymond-rogers: {name: "Raymond Rogers", polity: us}
+richard-c-shipman: {name: "Richard C. Shipman", polity: us}
+robert-a-rennie: {name: "Robert A. Rennie", polity: us}
+robert-j-mcewen: {name: "Robert J. McEwen", polity: us}
+roger-f-murray: {name: "Roger F. Murray", polity: us}
+roland-f-herbst: {name: "Roland F. Herbst", polity: us}
+russell-hubbard: {name: "Russell Hubbard", polity: us}
+samuel-m-mitchell: {name: "Samuel M. Mitchell", polity: us}
+theodore-a-george: {name: "Theodore A. George", polity: us}
+theodore-n-beckman: {name: "Theodore N. Beckman", polity: us}
+warren-lee-pierson: {name: "Warren Lee Pierson", polity: us}
+willard-j-hagen: {name: "Willard J. Hagen", polity: us}
+william-l-dunfey: {name: "William L. Dunfey", polity: us}
+a-z-baker: {name: A. Z. Baker}
+alton-e-barlow: {name: Alton E. Barlow}
+oakley-baskin: {name: Oakley Baskin}
+matthew-besdine: {name: Matthew Besdine}
+brendan-byrne: {name: Brendan Byrne}
+albert-c-cadon: {name: Albert C. Cadon}
+john-c-carroll: {name: John C. Carroll}
+john-e-carroll: {name: John E. Carroll}
+j-douglass-colman: {name: J. Douglass Colman}
+robert-d-conger: {name: Robert D. Conger}
+paul-t-david: {name: Paul T. David}
+timothy-v-a-dillon: {name: Timothy V. A. Dillon}
+edward-dumbauld: {name: Edward Dumbauld}
+charles-l-dunham: {name: Charles L. Dunham}
+george-h-ellison: {name: George H. Ellison}
+frank-c-erwin-jr: {name: Frank C. Erwin Jr.}
+david-c-fullarton: {name: David C. Fullarton}
+aubrey-galyon: {name: Aubrey Galyon}
+ralph-m-goldman: {name: Ralph M. Goldman}
+philip-goldstein: {name: Philip Goldstein}
+albert-a-grorud: {name: Albert A. Grorud}
+hoyt-s-haddock: {name: Hoyt S. Haddock}
+norman-a-hanunian: {name: Norman A. Hanunian}
+r-lea-harris: {name: R. Lea Harris}
+crane-c-hauser: {name: Crane C. Hauser}
+edward-henderson: {name: Edward Henderson}
+mrs-charles-hymes: {name: Mrs. Charles Hymes}
+alvin-j-ingram: {name: Alvin J. Ingram}
+herman-kahn: {name: Herman Kahn}
+roger-j-kiley: {name: Roger J. Kiley}
+kenneth-kofmehl: {name: Kenneth Kofmehl}
+dale-miller: {name: Dale Miller}
+john-s-millis: {name: John S. Millis}
+mary-c-mulvey: {name: Mary C. Mulvey}
+samuel-a-naples: {name: Samuel A. Naples}
+herman-c-nolen: {name: Herman C. Nolen}
+paul-j-piccard: {name: Paul J. Piccard}
+richard-salzman: {name: Richard Salzman}
+robert-c-dixon-jr: {name: Robert C. Dixon Jr.}
+john-schwegmann-jr: {name: John Schwegmann Jr.}
+john-rodolph-slattery: {name: John Rodolph Slattery}
+walter-e-strope: {name: Walter E. Strope}
+david-b-truman: {name: David B. Truman}
+john-h-warner: {name: John H. Warner}
+park-j-white: {name: Park J. White}
+avery-leiserson: {name: Avery Leiserson}
+gus-tyler: {name: Gus Tyler}
+w-j-evans: {name: W. J. Evans}
+charles-thompson-sr: {name: Charles Thompson Sr., polity: us}
+basil-williams: {name: Basil Williams, polity: us}
+sylvester-c-smith-jr: {name: Sylvester C. Smith Jr., polity: us}
+charles-e-boineau: {name: Charles E. Boineau, polity: us}
+frank-kluckholn: {name: Frank Kluckholn, polity: us}
+frank-armstrong: {name: Frank Armstrong, polity: us}
+edward-f-terrar-jr: {name: Edward F. Terrar Jr., polity: us}
+j-e-gilliland: {name: J. E. Gilliland, polity: us}
+jervis-langdon-jr: {name: Jervis Langdon Jr., polity: us}
+a-c-ingersoll-jr: {name: A. C. Ingersoll Jr., polity: us}
+william-h-ott: {name: William H. Ott, polity: us}
+robert-h-foltz: {name: Robert H. Foltz, polity: us}
+h-f-easterling: {name: H. F. Easterling, polity: us}
+w-o-kelsay: {name: W. O. Kelsay, polity: us}
+caughey-b-culpepper: {name: Caughey B. Culpepper, polity: us}
+w-l-thornton-jr: {name: W. L. Thornton Jr., polity: us}
+donald-p-kipp: {name: Donald P. Kipp, polity: us}
+randall-chase: {name: Randall Chase, polity: us}
+lee-r-cowles: {name: Lee R. Cowles, polity: us}
+bernard-locker: {name: Bernard Locker, polity: us}
+h-allen-carroll: {name: H. Allen Carroll, polity: us}
+joseph-w-keena: {name: Joseph W. Keena, polity: us}
+joseph-a-oros: {name: Joseph A. Oros, polity: us}
+john-a-odonnell: {name: "John A. O'Donnell", polity: us}
+leonard-l-silverstein: {name: Leonard L. Silverstein, polity: us}
+william-r-merriam: {name: William R. Merriam, polity: us}
+walter-h-duisberg: {name: Walter H. Duisberg, polity: us}
+mima-r-pollett: {name: Mima R. Pollett, polity: us}
+john-h-sharon: {name: John H. Sharon, polity: us}
+charles-c-keeble: {name: Charles C. Keeble, polity: us}
+walter-r-mayne: {name: Walter R. Mayne, polity: us}
+robert-s-johnson: {name: Robert S. Johnson, polity: us}
+alonzo-jamison-jr: {name: Alonzo Jamison Jr., polity: us}
+c-stanley-lowell: {name: C. Stanley Lowell, polity: us}
+charles-h-boehm: {name: Charles H. Boehm, polity: us}
+clare-stafford-jones: {name: Clare Stafford Jones, polity: us}
+eugene-a-theroux: {name: Eugene A. Theroux, polity: us}
+frank-bane: {name: Frank Bane, polity: us}
+frederick-burkhardt: {name: Frederick Burkhardt, polity: us}
+george-anderson-jr: {name: George Anderson Jr., polity: us, apart: [anderson-george-w-jr, george-anderson]}
+jack-grey: {name: Jack Grey, polity: us}
+jack-hightower: {name: Jack Hightower, polity: us}
+john-d-millett: {name: John D. Millett, polity: us}
+louis-e-martin: {name: Louis E. Martin, polity: us}
+matthew-a-reese: {name: Matthew A. Reese, polity: us}
+maury-maverick-jr: {name: Maury Maverick Jr., polity: us}
+may-russell: {name: May Russell, polity: us}
+patrick-murphy-malin: {name: Patrick Murphy Malin, polity: us}
+paul-h-robbins: {name: Paul H. Robbins, polity: us}
+richard-c-longmire: {name: Richard C. Longmire, polity: us}
+robert-c-wylie: {name: Robert C. Wylie, polity: us}
+tom-r-brislin: {name: Tom R. Brislin, polity: us}
+vernon-stewart: {name: Vernon Stewart, polity: us}
+virgil-w-cothren: {name: Virgil W. Cothren, polity: us}
+william-g-colman: {name: William G. Colman, polity: us}
+william-g-mcfadzean: {name: William G. McFadzean, polity: us}
+alex-estrin: {name: Alex Estrin}
+arthur-j-spring: {name: Arthur J. Spring}
+charles-kamen: {name: Charles Kamen}
+dallas-w-smythe: {name: Dallas W. Smythe}
+danny-kaye: {name: Danny Kaye}
+downey-rice: {name: Downey Rice}
+elum-caudell: {name: Elum Caudell}
+emanuel-mittleman: {name: Emanuel Mittleman}
+frank-w-lyons: {name: Frank W. Lyons}
+goodman-a-sarachan: {name: Goodman A. Sarachan}
+james-b-parsons: {name: James B. Parsons}
+jerome-s-alderman: {name: Jerome S. Alderman}
+john-scarne: {name: John Scarne}
+john-w-letson: {name: John W. Letson}
+lucille-lorraine-rice: {name: Lucille Lorraine Rice}
+milton-ruthstein: {name: Milton Ruthstein}
+paul-p-karnow: {name: Paul P. Karnow}
+richard-e-gerstein: {name: Richard E. Gerstein}
+robert-j-myers: {name: Robert J. Myers}
+stanley-rozicki: {name: Stanley Rozicki}
+t-john-lesinski: {name: T. John Lesinski}
+thomas-kelly-sr: {name: Thomas Kelly Sr.}
+walter-shaw: {name: Walter Shaw}
+william-f-logue: {name: William F. Logue}
+william-patrick: {name: William Patrick}
+winthrop-c-lenz: {name: Winthrop C. Lenz}
+alfred-manuti: {name: Alfred Manuti, polity: us}
+anthony-a-bliss: {name: Anthony A. Bliss, polity: us}
+bert-haltom: {name: Bert Haltom, polity: us}
+herman-d-kenin: {name: Herman D. Kenin, polity: us}
+larry-dumas: {name: Larry Dumas, polity: us}
+lawrence-gibbs: {name: Lawrence Gibbs, polity: us}
+w-l-howard: {name: W.L. Howard, polity: us}
+calvin-k-snyder: {name: Calvin K. Snyder}
+chester-w-jackson: {name: Chester W. Jackson}
+f-g-scussel: {name: F. G. Scussel}
+fred-m-glass: {name: Fred M. Glass}
+grant-reynolds: {name: Grant Reynolds}
+harvey-f-mcphail: {name: Harvey F. McPhail}
+james-bradley: {name: James Bradley, apart: [bradley-james-p]}
+james-s-lanigan: {name: James S. Lanigan}
+john-j-bugas: {name: John J. Bugas}
+john-j-kozaren: {name: John J. Kozaren}
+joseph-s-brzostowski: {name: Joseph S. Brzostowski}
+leslie-m-alexander: {name: Leslie M. Alexander}
+louis-r-lautier: {name: Louis R. Lautier}
+peter-j-crotty: {name: Peter J. Crotty}
+richard-d-hobbet: {name: Richard D. Hobbet}
+rufus-peckman: {name: Rufus Peckman}
+thomas-f-hannon: {name: Thomas F. Hannon}
+vincent-e-manz: {name: Vincent E. Manz}
+a-stanley-miller: {name: A. Stanley Miller, polity: us}
+joseph-borkin: {name: Joseph Borkin, polity: us}
+eugene-c-carusi: {name: Eugene C. Carusi, polity: us}
+r-russell-eagan: {name: R. Russell Eagan, polity: us}
+eugene-j-malone-jr: {name: Eugene J. Malone Jr., polity: us}
+mary-u-cleverley: {name: Mary U. Cleverley, polity: us}
+breck-p-mcallister: {name: Breck P. McAllister, polity: us, apart: [l-l-mcallister, mcallister-walter-w]}
+roderick-j-mcmullin: {name: Roderick J. McMullin, polity: us}
+paul-mantz: {name: Paul Mantz, polity: us}
+walter-b-stults: {name: Walter B. Stults, polity: us}
+general-pulaski: {name: General Pulaski}
+julia-ward-howe: {name: Julia Ward Howe, polity: us}
+enoch-a-bryan: {name: Enoch A. Bryan, polity: us}
+sid-simpson: {name: Sid Simpson, polity: us}
+sharpnose: {name: Sharpnose, polity: us}
+black-coal: {name: Black Coal, polity: us}

@@ -575,6 +575,8 @@ CQ Weekly Report, 1968-06-07:
 - New York's session laws of 1961 for the public authorities' bills (`cal.1961-04.states-and-cities`, Check). (Those of 1967 and 1965 are above, under Smith's earlier runs.)
 - Lefkowitz's nomination for mayor, 1961 (Smith 360, undated).
 - Wilm's resignation as conservation commissioner (Smith 389, undated).
+- St. Paul's mayoral election of 1960 (`cal.1960-05-06.mayors`; CQ, May 6, 1960, 792): the day and the vote, from the city's or county's canvass or the St. Paul papers.
+- Maryland's May 17, 1960 primary (`cal.1960-05-06.elections-1960-primaries-5`): the returns, from the State's canvass.
 
 ## National
 
@@ -4496,6 +4498,27 @@ Undated in the book, for another source:
 - The National Planning Association study of U.S. and Latin American economic policies (CQ, 210): not read; `cal.1960-01-31.latin-america`.
 - S. Rept. 1044, Senate Select Small Business Committee's annual report (CQ, 210): not read; `cal.1960-01-28.economy-2`.
 - Joe T. Patterson, "attorney general of Georgia" by CQ, 211: the State whose attorney general testified; `cal.1960-02-01.voting-rights`.
+## CQ Weekly Report, Feb. 12, 1960 (Sonnet and Haiku readers, merged Dec. 23, 2026)
+- The Republican leaders' own words after meeting Eisenhower on Feb. 9 (CQ, 236, 240): the *New York Times*, Feb. 10, not read; `cal.1960-02-09.defense-6`.
+- Pechman's and Hellmuth's views (CQ, 220-22) may be from the Ways and Means Tax Revision Compendium of 1959, outside the span; CQ gives no date: `cal.1960-02-12.economy-9`, `-10`, `-11`.
+## CQ Weekly Report, Feb. 19, 1960 (Sonnet reader, merged Dec. 23, 2026)
+- Church's letter of Jan. 8 to Herter on a test ban: not read (FRUS 1958-60, III, or the Church papers); `cal.1960-01-08.testing-2`.
+- Hennings's memorandum to Senate Rules on law professors' views: not read (the committee's hearings); `cal.1960-02-19.voting-rights-7`.
+- Blatnik's table of water-pollution grants (*Congressional Record*, Feb. 1960): not read.
+## CQ Weekly Report, Feb. 26, 1960 (Sonnet reader, merged Dec. 23, 2026)
+- Reports and studies the pages name, not read: H. Rept. 1280, 1281 and 1282; S. Rept. 1084 and 1095; Exec. Rept. 1 and 2 (86th Cong.); the New York City Bar committee's report on conflicts of interest (`cal.1960-02-22.transition-and-staff`); the University of Oregon study for Senate Foreign Relations (`cal.1960-02-11.latin-america-2`).
+- CQ, 316, has the Thai visit begin June 20, the tree June 28: settle against the Public Papers; `cal.1960-02-17.thailand-3`.
+## CQ Weekly Report, Mar. 4, 1960 (Sonnet reader, merged Dec. 23, 2026)
+- The Congressional Record pages for the civil rights debate quotations CQ gives (Feb. 15-Mar. 3; CQ, 331-332) are not given in the issue.
+- cal.1960-03-02.voting-rights: CQ's text (331) and its chart (374) differ on the Long tabling; the Record roll call would settle it.
+- cal.1960-03-04.elections-1960-primaries-7: CQ, Mar. 18, 444, also reports one Morse district delegate and four self-pledged in Cleveland, for that issue's reading.
+## CQ Weekly Report, Mar. 11, 1960 (Sonnet reader, merged Dec. 23, 2026)
+- H. Rept. 1258, dated Feb. 9 by CQ, 428, against a Feb. 6 release: the report itself not read (the Serial Set); `cal.1960-02-06.press-and-broadcasting`.
+- cal.1960-03-09.space-2: the House vote on H.R. 10809 is 399-10 at CQ, 400, and 398-11 at 432; settle from 106 Cong. Rec.
+- cal.1960-03-11.congress-5: the Teamsters' outlay is $242,951.95 at CQ, 404, and $242,915.95 at 408; settle from the lobby reports as printed in the Congressional Record.
+- cal.1960-03-02.welfare-2: H.R. 10388 (CQ, 421) is probably a misprint for 10838; the Record's list of bills introduced would settle it.
+## CQ Weekly Report, Mar. 25, 1960 (Sonnet reader, merged Dec. 23, 2026)
+- *Public Papers, 1960-61*: the export message and Eisenhower's other statements CQ reports at pp. 491-492, not read in the volume; cite there; `cal.1960-03-17.trade`.
 ## Akten zur Auswärtigen Politik 1962, run r02 (aapd-1962-r02, a Sonnet reader, merged Dec. 23, 2026)
 - The "Poodle Blanket" paper and whom it was discussed with (`cal.1961-11-26.berlin-and-vienna`): Paul H. Nitze, *From Hiroshima to Glasnost*, 202-205.
 - The talk with Messmer in New York, Nov. 29, 1961 (`cal.1961-11-29.berlin-and-vienna`): DDF 1961, II, 672-675.
@@ -6862,3 +6885,91 @@ Each awaits a source that gives its time; the book gives none.
 - `cal.1961.vietnam-force-levels-3`: what Nolting means by the "CF agreement last spring"; look in FRUS I for April-June 1961.
 - `cal.1961-07-28.testing-13`: India's memorandum of July 28 itself; only the sentences quoted by the FRUS volume were read.
 - `cal.1961-08-30.berlin-and-vienna-20`: Grewe's own account, *Rückblenden*, 496, not reached.
+## CQ Weekly Report, Apr. 1, 1960 (Sonnet reader, merged Dec. 23, 2026)
+- cal.1960-09-20.elections-1960-primaries (CQ p. 565: Massachusetts Congressional primary Sept. 20) against cal.1960-09-13.governors-ma (State primary Sept. 13): check the Massachusetts date.
+- cal.1960-03-30.voting-rights-2: the day of the 68-20 vote, in the Congressional Record.
+- cal.1960-03-24.cuba-5: the amendment's text and vote, in the Congressional Record.
+- cal.1960-04-02.republican-party and the other convention and primary dates of CQ pp. 564-565: that each took place as listed.
+## CQ Weekly Report, Apr. 1, 1960, supplement (Sonnet reader, merged Dec. 23, 2026)
+- cal.1960-02-12.specials-2: the day of Dollinger's resignation (CQ supplement p. 521 gives Jan. 1, 1960); Biographical Directory, Congressional Record.
+- cal.1960-03-26.medicare-2: the day Cooper became a sponsor (supplement p. 533 has Mar. 27); Congressional Record.
+## CQ Weekly Report, Apr. 8, 1960 (Sonnet reader, merged Dec. 23, 2026)
+- Not read: S. Rept. 1139, the McClellan committee's Part IV (cal.1960-03-31.labor-2).
+- Not read: H. Rept. 1415 (cal.1960-04-04.trade-2), 1416 (cal.1960-04-04.economy-3), 1429 (cal.1960-04-04.narcotics) and 1433 (cal.1960-04-04.immigration).
+- Not read: the Tariff Commission's lead and zinc report of Mar. 31 (cal.1960-03-31.trade).
+- Not read: Gates's letter to Mahon on the Polaris submarines (cal.1960-04-06.defense-9; CQ p. 609).
+- Not read: Kennedy's letter to Eisenhower of Mar. 30 on a test moratorium (cal.1960-03-30.testing-9; CQ p. 608).
+- Not read: *Oil Daily*, Apr. 4, 1960 (cal.1960-04-04.oil; CQ p. 613).
+## CQ Weekly Report, Apr. 15, 1960 (Sonnet reader, merged Dec. 23, 2026)
+- Not read: the background study on duplication in defense supply for the Joint Economic Committee's Defense Procurement Subcommittee, released Feb. 16 (cal.1960-02-16.defense-3; CQ p. 641).
+- Not read: H. Rept. 1464, the Mutual Security report, with its supplemental and minority views (cal.1960-04-07.foreign-aid-2).
+- The day Betts introduced H.R. 11587 (cal.1960-04-08.economy; the page has only "by April 8").
+- The court that sentenced Licavoli (cal.1960-03-30.labor-4; CQ p. 632 does not say).
+- The day the four New York Republicans sent their letter on Nixon (cal.1960-04-11.elections-1960-nomination-3; CQ p. 635, "the press reported April 11").
+## CQ Weekly Report, Apr. 22, 1960 (Sonnet reader, merged Dec. 23, 2026)
+- cal.1960-04-21.foreign-aid: the House vote on H.R. 11510, 243–130 (CQ pp. 657, 700) or 243–131 (the line): Congressional Record.
+- cal.1960-02-29.economy-3: the day Thomas introduced H.R. 10743, Feb. 29 or Feb. 26 (CQ p. 690): Congressional Record.
+## CQ Weekly Report, Apr. 29, 1960 (Sonnet reader, merged Dec. 23, 2026)
+- State finance (CQ pp. 707-710): the fiscal 1959 tables by State, for the State finance blocks if the span is extended.
+- cal.1960-04-26.specials and cal.1960-04-26.specials-2: CQ's almost complete shares (p. 717) differ from the entries'.
+## CQ Weekly Report, May 13, 1960 (Sonnet reader, merged Dec. 24, 2026)
+- Reports the pages name, not read: H. Rept. 1549, 1558, 1571, 1589, 1592 and 1593; S. Rept. 1270, 1275, 1279, 1287, 1289 and 1302; the Joint Atomic Energy Committee's May 8 summary analysis of its test-detection hearings; the Feb. 9 Defense report on the Military Air Transport Service; the Berkner Panel report.
+- The May 10 Nebraska primary (CQ p. 840): its partial figures and its May 3 dates, against the canvass.
+## CQ Weekly Report, May 20, 1960 (Sonnet reader, merged Dec. 24, 2026)
+- The National Academy of Sciences report on radiation (CQ p. 879; cal.1960-05-05.atomic-power-2 and the entries of its parts): the report itself, not read.
+- The Public Papers texts of the President's May statements that CQ reports (among them cal.1960-05-11.trade-2 and cal.1960-05-14.japan): not read.
+## CQ Weekly Report, May 27, 1960 (Sonnet reader, merged Dec. 24, 2026)
+- CQ dates Senate passage of S. 8 Feb. 5 (p. 920); the calendar has Feb. 4.
+- CQ's Oregon and Florida returns are unofficial and differ from the official figures in the calendar, which are kept.
+- CQ dates Kennedy's California statement Mar. 2 (p. 928), the calendar Mar. 1: a check added to the entry.
+- CQ spells the county "McCormack" where the line has McCormick, and Judge McGarraghy "McGarragy" (p. 938).
+- CQ calls Robert E. Lee a Federal Trade Commission nominee (p. 948); he sat on the FCC.
+- Dilworth's "$4 million" more FHA authority (p. 947) may be billion: check against the hearing.
+- CQ dates Nixon's letters on mutual security May 22 (p. 943); the calendar has May 19, from FRUS 1958-60, IV, doc. 258, which says released May 23.
+- The day of General White's supersonic-transport testimony is not given (p. 945).
+## CQ Weekly Report, June 3, 1960 (Sonnet reader, merged Dec. 24, 2026)
+- The Alabama runoff's elector places (CQ p. 964; cal.1960-05-31.alabama-al): the State's returns.
+- The day of Bonsal's return (CQ p. 968 gives Mar. 21; cal.1960-03-20.cuba): the record.
+- CQ spells one Kansas City grain man both "Thies" and "Theis" (p. 980; cal.1960-05-26.farm-2): the hearing for the spelling.
+## CQ Weekly Report, June 10, 1960 (Sonnet reader, merged Dec. 24, 2026)
+- cal.1960-06-03.congress-6: CQ heads the pay discharge list D 173, R 46, its marks give 47 Republicans: the *Congressional Record*'s list.
+- cal.1960-06-03.congress-3: CQ prints H.J. Res. 756 "similar to H J Res 625" (p. 1014); 725 is likely meant: the *Congressional Record*.
+- cal.1960-05-30.alabama: the date of the *Times* advertisement, Mar. 24 (CQ, p. 1007) or Mar. 29: the advertisement itself.
+## CQ Weekly Report, June 17, 1960 (Sonnet reader, merged Dec. 24, 2026)
+- cal.1960-06-17.congress-5: the box score's days for committee reports of May and June 1960 (CQ p. ii): the Congressional Record or the reports themselves.
+## CQ Weekly Report, June 24, 1960 (Sonnet reader, merged Dec. 24, 2026)
+- cal.1960-06-24.elections-1960-nomination-9: the pamphlet "A Leader to Lead the Nation", Johnson for President, Austin, 1960 (CQ p. 1092), not read.
+- cal.1960-06-28.soviet-union-u2: Senate Foreign Relations, "Events Relating to the Summit Conference", S. Rept. 1761 (CQ p. 1109), not read.
+- cal.1960-06-18.intelligence: the FBI's 63-page book on Soviet espionage released by the Senate Internal Security subcommittee, not read.
+- cal.1960-06-20.economy-debt-limit: Clark's amendment, 45-32 (CQ p. 1072) or 45-39 (vote chart, p. 1112): the *Congressional Record*'s roll call.
+- cal.1960-06-17.cities-and-housing: which committee reported S. 1342 on June 17 (CQ June 24, 1107, has Senate Banking): the Senate and House reports.
+## CQ Weekly Report, July 7, 1961 (Sonnet reader, merged Dec. 24, 2026)
+- CQ House roll calls 42-47 of 1961: a correction (CQ p. 1207) gives Ray (R, N.Y.), missing from the chart, as Y Y Y Y Y N (chart, p. 1055): the issue with that chart.
+## CQ Weekly Report, July 14, 1961 (Sonnet reader, merged Dec. 24, 2026)
+- cal.1961-07-09.school-aid: the date of Kennedy's letter to Waterman, and the NSF report "Investing in Scientific Progress" itself (CQ p. 1251), not read.
+- cal.1961-07-10.program, cal.1961-07-11.program: CQ's story (pp. 1228–29) dates the Dirksen and Mundt votes June 10 and 12, its charts July: the *Congressional Record*.
+- cal.1961-07-09.labor: Hoffa on "Meet the Press", July 9, and the *Newsday* article of July 8 in the original (CQ p. 1237).
+- cal.1961-07-06.school-aid-3: H. Rept. 674, Part 2, the five members' views (CQ p. 1239), not read.
+- CQ House roll calls 42-47 of 1961: p. 1246 corrects the correction of p. 1207: Ray's (R, N.Y.) votes read YN YYYN (chart, p. 1055): the issue with that chart.
+## CQ Weekly Report, July 21, 1961 (Sonnet reader, merged Dec. 24, 2026)
+- cal.1961-07-19.* (news conference) and the letters printed on CQ pp. 1292-1294: the Public Papers texts, to read and cite first.
+- cal.1961-06-08.medicare: the Senate Aging Committee's staff report of June 8, 1961, on Kerr-Mills, not read (CQ p. 1275).
+- Senate Interior subcommittee hearings on lead and zinc from July 25 (CQ p. 1272); House Ways and Means hearings on H.R. 4222 from July 24 (p. 1275): the hearings.
+## CQ Weekly Report, July 28, 1961 (Sonnet reader, merged Dec. 24, 2026)
+- cal.1961-07-25.berlin-and-vienna-5 and -6, cal.1961-07-20.defense, cal.1961-07-21.space-6: the Berlin report and the signing remarks of July 20 and 21 as CQ prints them (pp. 1319–1323): the Public Papers texts, to read and cite first.
+- cal.1961-07-24.foreign-aid (S. Rept. 612), cal.1961-07-20.transition-and-staff-9 (H. Rept. 748), cal.1961-07-10.american-indians-2 (the task force report to Udall): the reports, not read (CQ pp. 1315, 1311, 1328).
+## CQ Weekly Report, Aug. 4, 1961 (Sonnet reader, merged Dec. 24, 2026)
+- inbox/witnesses/2026-12-24-cq-1961-08-04-sonnet.yaml: the reports, letters and studies CQ quotes or tells (pp. 1333–1367), none opened; the committee reports first, for primary cites.
+- cal.1961-08-04.defense: the Senate's Defense total, $46,848,292,000 (CQ p. 1335; Aug. 11, p. 1408) against the $48.848 billion the entry read, now corrected from CQ: the *Congressional Record*.
+- CQ House roll call 43 as corrected (p. 1352), 292–63 (D 191–19, R 101–44): no entry found with that tally; the vote's entry, if the calendar has it under another.
+## CQ Weekly Report, Aug. 11, 1961 (Sonnet reader, merged Dec. 24, 2026)
+- inbox/witnesses/2026-12-24-cq-1961-08-11-sonnet.yaml: the letters CQ prints, quotes or names, none opened.
+- cal.1961-07-14.electoral-college, cal.1961-07-18.electoral-college-2: R. Lea Harris's and A. K. Mitchell's letters (CQ p. 1406): Kefauver's subcommittee hearings, not read.
+## CQ Weekly Report, Aug. 18, 1961 (Sonnet reader, merged Dec. 24, 2026)
+- inbox/witnesses/2026-12-24-cq-1961-08-18-sonnet.yaml: the documents CQ quotes or tells and this reading did not open (the 1958 NSC directive, Eisenhower's and the ADA letters, the Food for Peace report, committee reports, the lobby registrations); the Papers for the Aug. 11 and Aug. 16 letters; the *Congressional Record* for the floor matter.
+- cal.1961-07-13.goldwater-2: CQ dates Goldwater's Senate speech July 14, the calendar July 13; the *Congressional Record*.
+- cal.1961-08-14.defense: the civil defense list says 194 areas and prints fewer; the Department of Agriculture's release.
+- The Kluckholn line of June 1961 (CQ, July 7, 1211; Aug. 18, 1443): the man CQ prints Kluckholn, at the Republican National Committee, very probably Frank L. Kluckhohn, the former *New York Times* correspondent then at the State Department (unchecked).
+- cal.1961-07-21.republican-party: Robert S. Johnson, formerly chancellor of Temple, as CQ prints him; the initial is in doubt, perhaps Robert L. Johnson (unchecked): Temple University's records.
+- CQ, Aug. 18, p. iv, corrects Aug. 11, p. 1413: Hampton is 38 and a Republican, not 40 and a Democrat; no calendar entry for the confirmation was found.
+- cal.1961-06-08.medicare: the Senate Aging Committee's staff report of June 8, 1961, on Kerr-Mills (CQ p. 1275). The hearings CQ notes: Senate Interior subcommittee on lead and zinc from July 25 (p. 1272), House Ways and Means on H.R. 4222 from July 24 (p. 1275).

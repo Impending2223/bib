@@ -227,3 +227,4 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1963-12-08 | *Washington Post* | article by Lucius Wilmerding Jr. | declare the 1947 succession law void | CQ Weekly Report, Dec. 13, 1963, 2165 (article not read) | cq-1963-12-b
 1963-12-09 | *New York Times* | interview with McCormack | on the succession law and his health | CQ Weekly Report, Dec. 13, 1963, 2165-2167 (interview not read) | cq-1963-12-b
 1962-03-09 | *Le Monde* | article, p. 16 | the accord of the Six's ministers at Brussels, Mar. 5-7 | DDF 1962, I, 127 n.1 | ddf-1962-1-r11
+1961-07-08 | *Newsday* | article, Hoffa interviewed | he would soon control the labor movement, then take over the party that loses in 1964 | [[w.cq-weekly-report]], July 14, 1961, 1237 | cq-1961-07-14

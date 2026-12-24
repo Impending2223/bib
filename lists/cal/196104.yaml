@@ -1339,10 +1339,11 @@ entries:
     date: '1961-04-04'
     place: st-louis
     thread: mayors
-    also: [elections-1961]
-    c: St. Louis re-elects Tucker (D) mayor, a third term.
-    n: 'City of St. Louis, ["Raymond R. Tucker"](https://www.stlouis-mo.gov/government/about/history/mayors/mayor.cfm?id=987) (Check: the day, the opponent and the vote). To check: [[w.gordon-mapping-decline]]. Names: Tucker.'
-    tags: [state:mo, city:st-louis, name:tucker-raymond-r, a:place:st-louis]
+    also: [elections-1961, republican-party]
+    c: St. Louis re-elects Tucker (D) mayor, a third term. In the April race Republicans, who had manned only half the city's 600-odd precincts in 1960, train poll workers against fraud and credit the effort with holding Tucker to 63.6 percent, from 76.8 in 1957; they say that had Kennedy's vote been held to the same 63.6 percent, not the 66.6 he got, Nixon would have carried Missouri.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1443; City of St. Louis, ["Raymond R. Tucker"](https://www.stlouis-mo.gov/government/about/history/mayors/mayor.cfm?id=987) (Check: the day, the opponent and the vote). To check: [[w.gordon-mapping-decline]]. Names: Tucker, Kennedy, Nixon.'
+    tags: [state:mo, city:st-louis, name:tucker-raymond-r, a:place:st-louis, name:kennedy-john-f, name:nixon-richard-m, ok:result-form]
+    aliases: [cal.1961-04-04.mayors]
     time_range:
       - 1961-04-05T02:00Z
       - 1961-04-05T08:00Z
@@ -2457,6 +2458,14 @@ entries:
     also: [indonesia]
     c: At Hollandia the New Guinea Council, the first organ of partial self-government for the people of Netherlands New Guinea, is solemnly constituted; the United States sends no representative.
     n: '[[w.aapd-1961]], no. 103, 478 n.13. Löns''s report of Mar. 30 gives the day. Check: that it met as announced.'
+  - id: cal.1961-04-05.economy
+    when: Apr. 5
+    date: '1961-04-05'
+    place: washington
+    thread: economy
+    c: 'The Business Advisory Council yields to Hodges''s requests: that he be its chairman, small business be represented and every meeting a federal official formally addresses be open to the public.'
+    n: '[[w.cq-weekly-report]], July 21, 1961, 1264. Names: Hodges.'
+    tags: [name:hodges-luther-h]
   - id: cal.1961-04-05.ethiopia
     when: Apr. 5
     date: '1961-04-05'
@@ -3822,6 +3831,41 @@ entries:
     c: De Gaulle talks with President Tsiranana of Madagascar at the Élysée.
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 409 (the chronology). Names: de Gaulle, Tsiranana.'
     tags: [name:de-gaulle-charles, name:tsiranana-philibert]
+  - id: cal.1961-04-07.social-security
+    when: Apr. 7
+    date: '1961-04-07'
+    place: washington
+    thread: social-security
+    c: House committee reports H.R. 6027, social security changes.{1}
+    n: '[[w.cq-weekly-report]], July 7, 1961, ii; [[w.cq-weekly-report]], July 14, 1961, ii; [[w.cq-weekly-report]], July 21, 1961, ii; [[w.cq-weekly-report]], July 28, 1961, ii; [[w.cq-weekly-report]], Aug. 4, 1961, ii. [[w.cq-weekly-report]], Aug. 11, 1961, ii. [[w.cq-weekly-report]], Aug. 18, 1961, ii.'
+    src:
+      c: 38a33ad7
+      rows:
+        - 'w.cq-weekly-report July 7, 1961, ii: 1'
+        - 'w.cq-weekly-report July 14, 1961, ii: 1'
+        - 'w.cq-weekly-report July 21, 1961, ii: 1'
+        - 'w.cq-weekly-report July 28, 1961, ii: date'
+        - 'w.cq-weekly-report Aug. 4, 1961, ii: date'
+        - 'w.cq-weekly-report Aug. 11, 1961, ii: date'
+        - 'w.cq-weekly-report Aug. 18, 1961, ii: 1'
+  - id: cal.1961-04-07.program
+    when: Apr. 7
+    date: '1961-04-07'
+    place: washington
+    thread: program
+    c: The Reorganization Act becomes law, P.L. 87-18.{1}
+    n: '[[w.cq-weekly-report]], July 7, 1961, ii; [[w.cq-weekly-report]], July 14, 1961, ii; [[w.cq-weekly-report]], July 21, 1961, ii; [[w.cq-weekly-report]], July 28, 1961, ii; [[w.cq-weekly-report]], Aug. 4, 1961, ii. [[w.cq-weekly-report]], Aug. 11, 1961, ii. [[w.cq-weekly-report]], Aug. 18, 1961, ii.'
+    src:
+      c: 6ec9cba0
+      rows:
+        - 'w.cq-weekly-report July 7, 1961, ii: 1'
+        - 'w.cq-weekly-report July 14, 1961, ii: 1'
+        - 'w.cq-weekly-report July 21, 1961, ii: 1'
+        - 'w.cq-weekly-report July 28, 1961, ii: date'
+        - 'w.cq-weekly-report Aug. 4, 1961, ii: date'
+        - 'w.cq-weekly-report Aug. 11, 1961, ii: date'
+        - 'w.cq-weekly-report Aug. 18, 1961, ii: 1'
+    tags: [name:kennedy-john-f]
   - id: cal.1961-04-07.europe-and-the-alliance-2
     when: Apr. 7
     date: '1961-04-07'
@@ -4287,6 +4331,14 @@ entries:
     c: 'After a further talk of Adenauer, Brentano and Strauss: the Chancellor is unlikely to raise the points so concretely in Washington, and nothing should go to Washington or the NATO Council before his talk with Kennedy.'
     n: '[[w.aapd-1961]], no. 104, 485. Made public: [[w.aapd-1961]]. Check: the day and hour of the talk of the three. The order: after [[cal.1961-04-08.europe-and-the-alliance]], the record''s order ([[w.aapd-1961]], no. 104, 485). Names: Adenauer, Brentano, Strauss, Kennedy.'
     tags: [name:adenauer-konrad, name:brentano-heinrich-von, name:strauss-franz-josef, name:kennedy-john-f]
+  - id: cal.1961-04-08.legislatures
+    when: Apr. 8
+    date: '1961-04-08'
+    place: kansas
+    thread: legislatures
+    c: Kansas's Republican Legislature passes a redistricting bill.
+    n: '[[w.cq-weekly-report]], July 14, 1961, 1232.'
+    tags: [state:ks]
   - id: cal.1961-04-08.soviet-union
     when: Apr. 8
     date: '1961-04-08'
@@ -6113,6 +6165,14 @@ entries:
         - 'w.aapd-1961 no. 178, 789 n.13: 1'
         - 'w.akten-zur-auswartigen-politik no. 43, 228 n.6: 2'
     tags: [name:adolf-eichmann, name:gerhard-von-preuschen]
+  - id: cal.1961-04-11.trade
+    when: Apr. 11
+    date: '1961-04-11'
+    thread: trade
+    also: [labor]
+    c: Meany condemns "Buy American" campaigns as a threat to American workers and industry.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1350. Names: Meany.'
+    tags: [name:meany-george, ok:fields-place]
   - id: cal.1961-04-11.austria
     when: Apr. 11
     date: '1961-04-11'
@@ -7265,6 +7325,49 @@ entries:
     c: 'De Gaulle''s journey and speeches in the Southwest, Apr. 12-16: Dax, Mont-de-Marsan, Toulouse-Blagnac, Montauban, Castelsarrasin, Agen, Nérac, Marmande, Penne-d''Agenais, Villeneuve-sur-Lot, Bergerac, Périgueux, Langon, Bordeaux, Saint-Laurent-de-Médoc, Arcachon and Cazaux.'
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 409 (the chronology). Names: de Gaulle.'
     tags: [name:de-gaulle-charles]
+  - id: cal.1961-04-12.jobs-and-wages
+    when: Apr. 12
+    date: '1961-04-12'
+    place: washington
+    thread: jobs-and-wages
+    also: [congress]
+    c: Senate committee reports the minimum wage bill.{1}
+    n: '[[w.cq-weekly-report]], July 7, 1961, ii; [[w.cq-weekly-report]], July 14, 1961, ii; [[w.cq-weekly-report]], July 21, 1961, ii; [[w.cq-weekly-report]], July 28, 1961, ii; [[w.cq-weekly-report]], Aug. 4, 1961, ii. The box score of Aug. 4 (ii) names S. 1457 and S. 895. [[w.cq-weekly-report]], Aug. 11, 1961, ii. [[w.cq-weekly-report]], Aug. 18, 1961, ii.'
+    src:
+      c: 26a5b69d
+      rows:
+        - 'w.cq-weekly-report July 7, 1961, ii: 1'
+        - 'w.cq-weekly-report July 14, 1961, ii: 1'
+        - 'w.cq-weekly-report July 21, 1961, ii: 1'
+        - 'w.cq-weekly-report July 28, 1961, ii: date'
+        - 'w.cq-weekly-report Aug. 11, 1961, ii: date'
+        - 'w.cq-weekly-report Aug. 18, 1961, ii: 1'
+    aliases: [cal.1961-04-12.jobs-and-wages-3]
+  - id: cal.1961-04-12.health
+    when: Apr. 12
+    date: '1961-04-12'
+    place: washington
+    thread: health
+    also: [consumers]
+    c: 'Kefauver, chairman of the Senate antitrust subcommittee, introduces S. 1552: federal licensing of drug makers, generic names set by HEW and printed as large as trade names, efficacy testing, patent exclusivity for three years only and licensing for the other 14, new patents for modifications only where therapeutically better, no patent allotment by agreement.'
+    n: '[[w.cq-weekly-report]], July 14, 1961, 1240. Names: Kefauver.'
+    tags: [name:kefauver-estes]
+  - id: cal.1961-04-12.crime-and-hijacking
+    when: Apr. 12
+    date: '1961-04-12'
+    place: washington
+    thread: crime-and-hijacking
+    also: [congress]
+    c: Senate passes S. 279, $20 million for a four-year program of juvenile delinquency pilot projects and training.
+    n: '[[w.cq-weekly-report]], July 21, 1961, 1266.'
+  - id: cal.1961-04-12.jobs-and-wages-farm-workers
+    when: Apr. 12–13
+    date: '1961-04-12'
+    place: washington
+    thread: jobs-and-wages-farm-workers
+    also: [congress]
+    c: The Senate Migratory Labor Subcommittee holds hearings, Apr. 12–13, where the administration recommends changes to the migrant worker bills.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1454.'
   - id: cal.1961-04-12.west-germany-4
     when: Apr. 12
     date: '1961-04-12'
@@ -8049,6 +8152,21 @@ entries:
     c: Felt, CINCPAC, though jet training was approved in Washington over his military objections, backs delivering five T-37s with equipment, bringing the pilots home about Oct. 20 after some 100 hours of primary flying and sending four U.S. instructors, two staying 13 weeks, the basic course to be cancelled.
     n: 'Memorandum I–14127/61, May 10, 1961, [FRUS 1961–63, XXIII, doc. 69](https://history.state.gov/historicaldocuments/frus1961-63v23/d69) (Secret; CINCPAC 130318Z; not read). Made public: FRUS 1961–63, XXIII (1994). Names: Felt. Check: that Felt himself signed; the place.'
     tags: [name:felt-harry-d, ok:fields-place]
+  - id: cal.1961-04-13.veterans
+    when: Apr. 13
+    date: '1961-04-13'
+    place: washington
+    thread: veterans
+    c: The House passes H.R. 5723, the veterans' home loan bill.
+    n: '[[w.cq-weekly-report]], July 7, 1961, 1206.'
+  - id: cal.1961-04-13.conservation
+    when: Apr. 13
+    date: '1961-04-13'
+    thread: conservation
+    also: [states-and-cities]
+    c: 'Udall, after meeting the Governors of Delaware, New Jersey, New York and Pennsylvania and other backers of the Delaware River compact: opposed to the federal government''s becoming a partner; "the exact role of the federal-state relationship" should be settled before Congress authorizes the compact, already approved by the four legislatures.'
+    n: '[[w.cq-weekly-report]], July 7, 1961, 1207. Names: Udall.'
+    tags: [name:udall-stewart-l, ok:fields-place]
   - id: cal.1961-04-13.angola
     when: Apr. 13
     date: '1961-04-13'
@@ -8813,6 +8931,31 @@ entries:
     c: 'Washington. McCloy and Shepard Stone tell Adenauer that the talks of Apr. 12 with Kennedy and Rusk seem to leave doubts on the American side: some in the State Department hold that Bonn in a serious Berlin conflict lacks the resolve a firm American course requires and shrinks from the last consequences, many in West Germany, especially the south, not willing to run too high a risk for Berlin; such views have reached the President and Rusk.'
     n: '[[w.aapd-1961]], no. 134, 594. Made public: [[w.aapd-1961]]. To check: [[w.grewe-ruckblenden-1951-1976]], 464–68 (cited by [[w.aapd-1961]], no. 134, 593 n.2). Names: McCloy, Stone, Adenauer, Kennedy, Rusk. Check: the edition dates McCloy''s meeting Apr. 12.'
     tags: [name:mccloy-john-j, name:shepard-stone, name:adenauer-konrad, name:kennedy-john-f, name:rusk-dean]
+  - id: cal.1961-04-14.welfare
+    when: Apr. 14
+    date: '1961-04-14'
+    place: washington
+    thread: welfare
+    c: Senate committee reports H.R. 4884, aid to dependent children.{1}
+    n: '[[w.cq-weekly-report]], July 7, 1961, ii; [[w.cq-weekly-report]], July 14, 1961, ii; [[w.cq-weekly-report]], July 21, 1961, ii; [[w.cq-weekly-report]], July 28, 1961, ii; [[w.cq-weekly-report]], Aug. 4, 1961, ii. [[w.cq-weekly-report]], Aug. 11, 1961, ii. [[w.cq-weekly-report]], Aug. 18, 1961, ii.'
+    src:
+      c: 09613581
+      rows:
+        - 'w.cq-weekly-report July 7, 1961, ii: 1'
+        - 'w.cq-weekly-report July 14, 1961, ii: 1'
+        - 'w.cq-weekly-report July 21, 1961, ii: 1'
+        - 'w.cq-weekly-report July 28, 1961, ii: date'
+        - 'w.cq-weekly-report Aug. 4, 1961, ii: date'
+        - 'w.cq-weekly-report Aug. 11, 1961, ii: date'
+        - 'w.cq-weekly-report Aug. 18, 1961, ii: 1'
+  - id: cal.1961-04-14.right-and-the-military
+    when: Apr. 14–15
+    date: '1961-04-14'
+    thread: right-and-the-military
+    also: [defense]
+    c: '"Strategy for survival conferences" at Fort Smith and Fayetteville, Arkansas, April 14–15, among the cold war seminars Fulbright''s memorandum lists.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1432. Names: Fulbright.'
+    tags: [name:fulbright-j-william, ok:fields-place]
   - id: cal.1961-04-14.india
     when: Apr. 14
     date: '1961-04-14'
@@ -9576,6 +9719,14 @@ entries:
     also: [intelligence]
     c: 'The Miami base and its sub-base have 160 persons: intelligence 10, counterintelligence 5, political action 2, propaganda 7, support 25, paramilitary 26, security 14, communications 68, miscellaneous 3.'
     n: '[FRUS 1961–63, X–XII, microfiche supp., doc. 273a](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d273a) (sec. G, par. 14; sec. B, par. 69). Made public: FRUS 1961–63, X–XII, microfiche supplement (1998).'
+  - id: cal.1961-04-15.right-and-the-military
+    when: Apr. 15
+    date: '1961-04-15'
+    thread: right-and-the-military
+    also: [defense]
+    c: A "Fourth Dimensional Warfare Seminar" at Pittsburgh, among the cold war seminars Fulbright's memorandum lists.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1432. Names: Fulbright.'
+    tags: [name:fulbright-j-william, ok:fields-place]
   - id: cal.1961-04-15.west-germany
     when: Apr. 15, 1961
     date: '1961-04-15'
@@ -11304,6 +11455,24 @@ entries:
     c: Kennedy writes Nasser a letter introducing Ambassador Lodge.
     n: '[FRUS 1961–63, XVII, doc. 58](https://history.state.gov/historicaldocuments/frus1961-63v17/d58) (n.3). Made public: FRUS 1961–63, XVII (1994). To check: Kennedy to Nasser, Apr. 17, 1961, Lot 66 D 149 (cited by FRUS 1961–63, XVII, doc. 58 n.3). Names: Kennedy, Nasser, Lodge.'
     tags: [name:kennedy-john-f, name:nasser-gamal-abdel, name:lodge-henry-cabot]
+  - id: cal.1961-04-17.transition-and-staff
+    when: Apr. 17
+    date: '1961-04-17'
+    place: washington
+    thread: transition-and-staff
+    also: [congress]
+    c: Kennedy asks, by letter, for an additional Assistant Secretary of Health, Education and Welfare for international affairs.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1337. Names: John Kennedy.'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-04-17.conservation
+    when: Apr. 17
+    date: '1961-04-17'
+    place: washington
+    thread: conservation
+    also: [congress]
+    c: Abernethy introduces H.R. 6346, adding areas to the Natchez Trace Parkway.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445. Names: Abernethy.'
+    tags: [name:abernethy-thomas-g]
   - id: cal.1961-04-18.specials
     when: Apr. 18
     date: '1961-04-18'
@@ -12564,6 +12733,40 @@ entries:
     c: 'Gavin from Paris, growing convinced that U.S. policy toward France needs basic change: stop barring the export of rocketry information and materials, and offer the Europeans help with a second-generation space launcher.'
     n: '[FRUS 1961–63, XIII, doc. 227](https://history.state.gov/historicaldocuments/frus1961-63v13/d227) (telegram 4479 from Paris, reported in the note to Rusk''s reply of May 5). To check: Telegram 4479 from Paris, Apr. 18, 1961, Department of State Central Files (cited by FRUS 1961–63, XIII, doc. 227 n.1). Made public: FRUS 1961–63, XIII (1994). Names: Gavin.'
     tags: [name:gavin-james-m, a:polity:fr]
+  - id: cal.1961-04-18.congress
+    when: Apr. 18
+    date: '1961-04-18'
+    place: washington
+    thread: congress
+    also: [conservation]
+    c: House passes the Interior appropriation, H.R. 6345, $730,511,000 definite.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1346.'
+  - id: cal.1961-04-18.trade
+    when: Apr. 18
+    date: '1961-04-18'
+    thread: trade
+    also: [labor, japan]
+    c: Goldberg persuades the Amalgamated Clothing Workers to call off the boycott of Japanese textiles.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1348. Names: Goldberg.'
+    tags: [name:goldberg-arthur-j, ok:fields-place]
+  - id: cal.1961-04-18.trade-2
+    when: Apr. 18
+    date: '1961-04-18'
+    place: washington
+    thread: trade
+    also: [congress]
+    c: 'Seventy House members, 48 Democrats and 22 Republicans, speak for textile quotas. Vinson: without them some who voted to extend the trade act in 1958 will have second thoughts in 1962.'
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1348. Names: Vinson.'
+    tags: [name:vinson-carl]
+  - id: cal.1961-04-18.farm
+    when: Apr. 18
+    date: '1961-04-18'
+    place: washington
+    thread: farm
+    also: [congress]
+    c: Ellender introduces S. 1643, the Agricultural Act of 1961.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445. Names: Ellender.'
+    tags: [name:ellender-allen-j]
   - id: cal.1961-04-18.soviet-union
     when: Apr. 18
     date: '1961-04-18'
@@ -13612,6 +13815,49 @@ entries:
     c: 'Walther, Bonn''s ambassador to NATO: objections so basic have come from all sides to the American outside group that it will likely not be carried out. Finletter had explained three to five non-officials, chosen for standing and knowledge, not nationality, and taking no instructions from the Council; the French representative called it dangerous to have persons without responsibility discuss the alliance''s vital problems.'
     n: '[[w.aapd-1961]], no. 147, 659 n.11 (Walther''s telegram of Apr. 19). Made public: [[w.aapd-1961]] (2018). To check: Walther, telegram no. 393, Apr. 19, 1961 (VS-Bd. 1409). Names: Walther, Finletter.'
     tags: [name:gebhard-von-walther, name:finletter-thomas-k]
+  - id: cal.1961-04-19.court-2
+    when: Apr. 19
+    date: '1961-04-19'
+    place: washington
+    thread: court
+    c: The House passes the judgeship bill.{1}
+    n: '[[w.cq-weekly-report]], July 7, 1961, ii; [[w.cq-weekly-report]], July 14, 1961, ii; [[w.cq-weekly-report]], July 21, 1961, ii; [[w.cq-weekly-report]], July 28, 1961, ii; [[w.cq-weekly-report]], Aug. 4, 1961, ii. [[w.cq-weekly-report]], Aug. 11, 1961, ii. [[w.cq-weekly-report]], Aug. 18, 1961, ii.'
+    src:
+      c: e836c19c
+      rows:
+        - 'w.cq-weekly-report July 7, 1961, ii: 1'
+        - 'w.cq-weekly-report July 14, 1961, ii: 1'
+        - 'w.cq-weekly-report July 21, 1961, ii: 1'
+        - 'w.cq-weekly-report July 28, 1961, ii: date'
+        - 'w.cq-weekly-report Aug. 4, 1961, ii: date'
+        - 'w.cq-weekly-report Aug. 11, 1961, ii: date'
+        - 'w.cq-weekly-report Aug. 18, 1961, ii: 1'
+  - id: cal.1961-04-19.jobs-and-wages
+    when: Apr. 19
+    date: '1961-04-19'
+    place: washington
+    thread: jobs-and-wages
+    c: 'The Senate rejects two minimum wage amendments: Monroney''s, covering new workers only in retail or service firms in two or more States (about 2.5 million, not 4,043,000), 39–56; Smathers''s, to drop laundry workers, 45–52.'
+    n: '[[w.cq-weekly-report]], July 14, 1961, 1235. See [[cal.1961-05-05.jobs-and-wages]]. Names: Monroney, Smathers.'
+    tags: [name:monroney-almer-s, name:smathers-george-a]
+  - id: cal.1961-04-19.trade
+    when: Apr. 19
+    date: '1961-04-19'
+    place: washington
+    thread: trade
+    also: [congress, jobs-and-wages]
+    c: Senate rejects, 39–55 (D 15–46, R 24–9), Goldwater's amendment to the minimum wage bill for quotas or higher tariffs against low-wage imports.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1349. Names: Goldwater.'
+    tags: [name:goldwater-barry-m]
+  - id: cal.1961-04-19.civil-rights-the-executive
+    when: Apr. 19
+    date: '1961-04-19'
+    place: washington
+    thread: civil-rights-the-executive
+    also: [confirmations]
+    c: Kennedy nominates Erwin Griswold (R), dean of Harvard Law School, and Spottswood Robinson III (D), dean of Howard's, to the Civil Rights Commission, and Berl I. Bernhard, on its staff since 1958 and acting director, as staff director; Robinson's nomination tips its North-South balance, CQ says, Robinson being a Southerner and a Negro.
+    n: '[[w.cq-weekly-report]], Aug. 11, 1961, 1399. Names: Kennedy, Griswold, Robinson, Bernhard.'
+    tags: [name:kennedy-john-f, name:griswold-erwin-n, name:robinson-spottswood-w-iii, name:bernhard-berl-i]
   - id: cal.1961-04-19.latin-america-british-guiana
     when: Apr. 19
     date: '1961-04-19'
@@ -14813,6 +15059,66 @@ entries:
     c: After the Cabinet meeting Bowles discusses Menshikov's appointments with McGeorge Bundy and proposes a State memorandum suggesting that each Cabinet member be sent the procedure for them.
     n: '[FRUS 1961–63, V, doc. 71](https://history.state.gov/historicaldocuments/frus1961-63v05/d71) (editorial note: S/S memorandum, May 3). Made public: FRUS 1961–63, V (1998). To check: S/S memorandum, May 3, 1961, Department of State, Central Files, 601.6111/5–361 (cited by FRUS 1961–63, V, doc. 71). See [[cal.1961-04-12.soviet-union]]. Names: Bowles, Bundy, Menshikov.'
     tags: [name:bowles-chester, name:bundy-mcgeorge, name:menshikov-mikhail]
+  - id: cal.1961-04-20.jobs-and-wages
+    when: Apr. 20
+    date: '1961-04-20'
+    place: washington
+    thread: jobs-and-wages
+    c: The Senate passes the minimum wage bill.{1}
+    n: '[[w.cq-weekly-report]], July 7, 1961, ii; [[w.cq-weekly-report]], July 14, 1961, ii; [[w.cq-weekly-report]], July 21, 1961, ii; [[w.cq-weekly-report]], July 28, 1961, ii; [[w.cq-weekly-report]], Aug. 4, 1961, ii. [[w.cq-weekly-report]], Aug. 11, 1961, ii. [[w.cq-weekly-report]], Aug. 18, 1961, ii.'
+    src:
+      c: 383f7a33
+      rows:
+        - 'w.cq-weekly-report July 7, 1961, ii: 1'
+        - 'w.cq-weekly-report July 14, 1961, ii: 1'
+        - 'w.cq-weekly-report July 21, 1961, ii: 1'
+        - 'w.cq-weekly-report July 28, 1961, ii: date'
+        - 'w.cq-weekly-report Aug. 4, 1961, ii: date'
+        - 'w.cq-weekly-report Aug. 11, 1961, ii: date'
+        - 'w.cq-weekly-report Aug. 18, 1961, ii: 1'
+  - id: cal.1961-04-20.social-security
+    when: Apr. 20
+    date: '1961-04-20'
+    place: washington
+    thread: social-security
+    c: The House passes H.R. 6027, social security changes.{1}
+    n: '[[w.cq-weekly-report]], July 7, 1961, ii; [[w.cq-weekly-report]], July 14, 1961, ii; [[w.cq-weekly-report]], July 21, 1961, ii; [[w.cq-weekly-report]], July 28, 1961, ii; [[w.cq-weekly-report]], Aug. 4, 1961, ii. [[w.cq-weekly-report]], Aug. 11, 1961, ii. [[w.cq-weekly-report]], Aug. 18, 1961, ii.'
+    src:
+      c: 4e32865f
+      rows:
+        - 'w.cq-weekly-report July 7, 1961, ii: 1'
+        - 'w.cq-weekly-report July 14, 1961, ii: 1'
+        - 'w.cq-weekly-report July 21, 1961, ii: 1'
+        - 'w.cq-weekly-report July 28, 1961, ii: date'
+        - 'w.cq-weekly-report Aug. 4, 1961, ii: date'
+        - 'w.cq-weekly-report Aug. 11, 1961, ii: date'
+        - 'w.cq-weekly-report Aug. 18, 1961, ii: 1'
+  - id: cal.1961-04-20.welfare
+    when: Apr. 20
+    date: '1961-04-20'
+    place: washington
+    thread: welfare
+    c: The Senate passes H.R. 4884, aid to dependent children.{1}
+    n: '[[w.cq-weekly-report]], July 7, 1961, ii; [[w.cq-weekly-report]], July 14, 1961, ii; [[w.cq-weekly-report]], July 21, 1961, ii; [[w.cq-weekly-report]], July 28, 1961, ii; [[w.cq-weekly-report]], Aug. 4, 1961, ii. [[w.cq-weekly-report]], Aug. 11, 1961, ii. [[w.cq-weekly-report]], Aug. 18, 1961, ii.'
+    src:
+      c: 3d9f4f43
+      rows:
+        - 'w.cq-weekly-report July 7, 1961, ii: 1'
+        - 'w.cq-weekly-report July 14, 1961, ii: 1'
+        - 'w.cq-weekly-report July 21, 1961, ii: 1'
+        - 'w.cq-weekly-report July 28, 1961, ii: date'
+        - 'w.cq-weekly-report Aug. 4, 1961, ii: date'
+        - 'w.cq-weekly-report Aug. 11, 1961, ii: date'
+        - 'w.cq-weekly-report Aug. 18, 1961, ii: 1'
+  - id: cal.1961-04-20.conservation
+    when: Apr. 20
+    date: '1961-04-20'
+    place: washington
+    thread: conservation
+    also: [congress]
+    c: Abernethy introduces H.R. 6519, more land for Tupelo National Battlefield, Mississippi.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445. Names: Abernethy.'
+    tags: [name:abernethy-thomas-g]
   - id: cal.1961-04-21.cuba
     when: Apr. 21
     date: '1961-04-21'
@@ -17557,6 +17863,46 @@ entries:
     c: 'The Frankfurter Allgemeine reports Eisenhower''s call to back Kennedy, and that the inquiry after the Cuban fiasco is not meant to pillory the CIA or find a scapegoat: Kennedy has made clear he wants no resignation by Dulles.'
     n: '[[w.aapd-1961]], no. 164, 738 n.10. To check: "Eisenhower ruft zur Unterstützung Kennedys auf," Frankfurter Allgemeine Zeitung, Apr. 24, 1961, 1 (cited by [[w.aapd-1961]], no. 164, 738 n.10). Names: Eisenhower, Kennedy, Dulles.'
     tags: [name:eisenhower-dwight-d, name:kennedy-john-f, name:dulles-allen-w, ok:fields-place]
+  - id: cal.1961-04-24.jobs-and-wages-farm-workers
+    when: Apr. 24
+    date: '1961-04-24'
+    place: washington
+    thread: jobs-and-wages-farm-workers
+    c: House committee reports H.R. 2010, the Mexican farm workers bill.{1}
+    n: '[[w.cq-weekly-report]], July 7, 1961, ii; [[w.cq-weekly-report]], July 14, 1961, ii; [[w.cq-weekly-report]], July 21, 1961, ii; [[w.cq-weekly-report]], July 28, 1961, ii; [[w.cq-weekly-report]], Aug. 4, 1961, ii. [[w.cq-weekly-report]], Aug. 11, 1961, ii. [[w.cq-weekly-report]], Aug. 18, 1961, ii.'
+    src:
+      c: cafc1816
+      rows:
+        - 'w.cq-weekly-report July 7, 1961, ii: 1'
+        - 'w.cq-weekly-report July 14, 1961, ii: 1'
+        - 'w.cq-weekly-report July 21, 1961, ii: 1'
+        - 'w.cq-weekly-report July 28, 1961, ii: date'
+        - 'w.cq-weekly-report Aug. 4, 1961, ii: date'
+        - 'w.cq-weekly-report Aug. 11, 1961, ii: date'
+        - 'w.cq-weekly-report Aug. 18, 1961, ii: 1'
+  - id: cal.1961-04-24.transportation
+    when: Apr. 24
+    date: '1961-04-24'
+    place: washington
+    thread: transportation
+    also: [congress]
+    c: Kennedy sends Congress recommendations for the federal airport grants program.
+    n: '[[w.cq-weekly-report]], July 21, 1961, 1271; [[w.cq-weekly-report]], Aug. 4, 1961, 1336. Names: Kennedy.'
+    src:
+      c: e4682c37
+      rows:
+        - 'w.cq-weekly-report July 21, 1961, 1271: all'
+        - 'w.cq-weekly-report Aug. 4, 1961, 1336: date'
+    tags: [name:kennedy-john-f]
+  - id: cal.1961-04-24.farm-3
+    when: Apr. 24
+    date: '1961-04-24'
+    place: washington
+    thread: farm
+    also: [congress]
+    c: Moss and others introduce S. 1710, emergency livestock loans.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1368. Names: Moss.'
+    tags: [name:moss-frank-e]
   - id: cal.1961-04-25.space
     when: Apr. 25
     date: '1961-04-25'
@@ -17599,13 +17945,17 @@ entries:
     when: Apr. 25
     date: '1961-04-25'
     thread: school-aid
-    c: 'Kennedy to Congress: draft legislation to extend and expand the National Defense Education Act, most of whose programs end June 30, 1962. "It is also appropriate that the Congress consider other proposals contained in these and other reports."'
-    n: 'Letter to the President of the Senate and to the Speaker of the House on the National Defense Education Act, [1961 Pub. Papers 318](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=376) (Apr. 25, 1961). [[w.sundquist-politics-and-policy]], 191. See [[cal.1961-04.school-aid]]. Names: Kennedy.'
+    c: 'Kennedy to Congress: draft legislation to extend and expand the National Defense Education Act, most of whose programs end June 30, 1962.{2} "It is also appropriate that the Congress consider other proposals contained in these and other reports."{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: 'Letter to the President of the Senate and to the Speaker of the House on the National Defense Education Act, [1961 Pub. Papers 318](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=376) (Apr. 25, 1961). [[w.sundquist-politics-and-policy]], 191; [[w.cq-weekly-report]], Aug. 4, 1961, 1362. Check: CQ dates the sending of the draft Apr. 26 ([[w.cq-weekly-report]], July 14, 1961, 1238). Check: CQ (Aug. 4, 1961, 1362) has the draft bill sent Apr. 26. See [[cal.1961-04.school-aid]]. Names: Kennedy.'
     src:
       c: 89f621e0
       rows:
-        - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=376: all'
-        - 'w.sundquist-politics-and-policy 191: all'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=376: 2, 3'
+        - 'w.sundquist-politics-and-policy 191: 2, 3'
+        - 'w.cq-weekly-report Aug. 4, 1961, 1362: 2'
     tags: [name:kennedy-john-f]
     time_range:
       - 1961-04-25T14:00Z
@@ -18438,6 +18788,40 @@ entries:
     also: [defense]
     c: 'The Department to the embassy at Quito: its position on Ecuador''s purchases of arms.'
     n: 'Despatch 673 from Quito, May 9, 1961, [FRUS 1961–63, X–XII, microfiche supp., doc. 93](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d93) (Confidential; the despatch recalls Deptel 602; the telegram not read). Made public: FRUS 1961–63, X–XII, microfiche supplement (1998). Check: the place.'
+  - id: cal.1961-04-25.conservation
+    when: Apr. 25
+    date: '1961-04-25'
+    place: washington
+    thread: conservation
+    c: House committee reports H.R. 6441, water pollution control.{1}
+    n: '[[w.cq-weekly-report]], July 7, 1961, ii; [[w.cq-weekly-report]], July 14, 1961, ii; [[w.cq-weekly-report]], July 21, 1961, ii; [[w.cq-weekly-report]], July 28, 1961, ii; [[w.cq-weekly-report]], Aug. 4, 1961, ii. [[w.cq-weekly-report]], Aug. 11, 1961, ii. [[w.cq-weekly-report]], Aug. 18, 1961, ii.'
+    src:
+      c: be3e8d4b
+      rows:
+        - 'w.cq-weekly-report July 7, 1961, ii: 1'
+        - 'w.cq-weekly-report July 14, 1961, ii: 1'
+        - 'w.cq-weekly-report July 21, 1961, ii: 1'
+        - 'w.cq-weekly-report July 28, 1961, ii: date'
+        - 'w.cq-weekly-report Aug. 4, 1961, ii: date'
+        - 'w.cq-weekly-report Aug. 11, 1961, ii: date'
+        - 'w.cq-weekly-report Aug. 18, 1961, ii: 1'
+  - id: cal.1961-04-25.school-aid-2
+    when: Apr. 25
+    date: '1961-04-25'
+    place: washington
+    thread: school-aid
+    part_of: cal.1961-04-25.school-aid
+    c: 'The administration''s NDEA requests by title: junior colleges counted as secondary schools; student loans permanent, forgiveness only for college teachers, English teachers preferred, $500,000 a year to a college; title III for three years with physical fitness; fellowships permanent, for teachers at any level, and enlarged; guidance for three years with grades seven and eight; language institutes permanent, with English and foreign study; titles VII and VIII for three years; all money ceilings removed in favor of annual appropriations.'
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1362–1363.'
+  - id: cal.1961-04-25.trade
+    when: Apr. 25
+    date: '1961-04-25'
+    place: washington
+    thread: trade
+    also: [congress]
+    c: Mills introduces H.R. 6611, temporarily cutting returning residents' duty-free exemption from $500 to $100.
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1445. Names: Mills.'
+    tags: [name:mills-wilbur-d]
   - id: cal.1961-04-25.latin-america-3
     when: Apr. 25
     date: '1961-04-25'
@@ -19169,6 +19553,39 @@ entries:
     c: In the Bonn working group the French representative reports Soviet efforts to set up a trade mission in West Berlin.
     n: '[[w.aapd-1961]], no. 155, 698 n.4 (Balser''s note of Apr. 28). Made public: [[w.aapd-1961]] (2018). To check: Balser, note of Apr. 28, 1961 (VS-Bd. 3836 (700)).'
     tags: [ok:fields-place]
+  - id: cal.1961-04-26.conservation
+    when: Apr. 26
+    date: '1961-04-26'
+    place: washington
+    thread: conservation
+    also: [states-and-cities]
+    c: 'House Judiciary Committee reports H.J. Res. 225 (H. Rept. 310): 43 State, 14 interstate and 19 federal agencies hold a "multiplicity of powers and duties" over the Delaware basin''s water; a single agency the logical answer. Cramer, in a minority report: it compels the government to act in matters of State concern and is open to "serious policy and perhaps Constitutional objections".'
+    n: '[[w.cq-weekly-report]], July 7, 1961, 1207. Names: Cramer.'
+    tags: [name:cramer-william-c]
+  - id: cal.1961-04-26.jobs-and-wages
+    when: Apr. 26
+    date: '1961-04-26'
+    place: washington
+    thread: jobs-and-wages
+    c: The House agrees to the depressed areas conference report, with Treasury borrowing in place of appropriations, 224–193 (Democrats 193–56, Republicans 31–137).
+    n: '[[w.cq-weekly-report]], July 14, 1961, 1236. See [[cal.1961-05-01.program]].'
+  - id: cal.1961-04-26.congress
+    when: Apr. 26
+    date: '1961-04-26'
+    place: washington
+    thread: congress
+    also: [congress]
+    c: Paul C. Jones introduces H.J. Res. 392, a larger equipment allotment for certain representatives.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1368. Names: Jones.'
+    tags: [name:jones-paul-c]
+  - id: cal.1961-04-26.conservation-2
+    when: Apr. 26
+    date: '1961-04-26'
+    thread: conservation
+    also: [states-and-cities]
+    c: The Governors' Conference goes on record for the Northeastern water compact, McCormack says.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1338. Names: McCormack.'
+    tags: [name:mccormack-john-w, ok:fields-place]
   - id: cal.1961-04-26.britain
     when: Apr. 26
     date: '1961-04-26'
@@ -19866,6 +20283,14 @@ entries:
     c: 'Brooks Hays for the Acting Secretary of State replies to Budget Director Bell: the draft export order should send disputes to the President by the board or a dissenting member, and add Agriculture and Treasury only when their interests are directly involved.'
     n: '[FRUS 1961–63, IX, doc. 299](https://history.state.gov/historicaldocuments/frus1961-63v09/d299) (n.1). Made public: FRUS 1961–63, IX (1995). To check: Hays to Bell, Apr. 27, 1961, Department of State, Central Files, 400.119/4–1761 (cited by FRUS 1961–63, IX, doc. 299 n.1). See [[cal.1961-04-17.trade]]. Names: Hays, David Bell. Check: the place.'
     tags: [name:hays-brooks, name:bell-david-e]
+  - id: cal.1961-04-27.veterans
+    when: Apr. 27
+    date: '1961-04-27'
+    place: washington
+    thread: veterans
+    c: Kennedy proposes veterans' compensation rise with the cost of living since 1957, the most severely disabled by more.
+    n: '[[w.cq-weekly-report]], July 21, 1961, 1260. Names: Kennedy.'
+    tags: [name:kennedy-john-f]
   - id: cal.1961-04-28.opinion
     when: Apr. 28–May 3
     date: '1961-04-28'
@@ -20541,6 +20966,14 @@ entries:
     c: Warsaw. A communiqué at the end of Gheorghiu-Dej's visit calls for a German peace treaty and a demilitarized free city of West Berlin as fast as possible, and warns that the bloc will sign a separate treaty if the West delays.
     n: '[FRUS 1961–63, V, doc. 64](https://history.state.gov/historicaldocuments/frus1961-63v05/d64) (Current Intelligence Weekly Review, May 4). Made public: FRUS 1961–63, V (1998). Names: Gheorghiu-Dej.'
     tags: [name:gheorghiu-dej-gheorghe]
+  - id: cal.1961-04-28.right-and-the-military
+    when: Apr. 28–29
+    date: '1961-04-28'
+    thread: right-and-the-military
+    also: [defense]
+    c: '"Project Action," a seminar at the Naval Air Station, Minneapolis, April 28–29, among those Fulbright''s memorandum lists.'
+    n: '[[w.cq-weekly-report]], Aug. 18, 1961, 1432. Names: Fulbright.'
+    tags: [name:fulbright-j-william, ok:fields-place]
   - id: cal.1961-04-28.italy
     when: Apr. 28
     date: '1961-04-28'
@@ -20572,12 +21005,14 @@ entries:
     thread: crime-and-hijacking
     also: [robert-kennedy]
     c: 'Robert Kennedy''s legislative program against organized crime goes to Congress: eight proposals, interstate travel in aid of racketeering, the interstate carrying of gambling equipment and the sending of gambling information among them.{1}'
-    n: '[[w.schlesinger-robert-kennedy-and-his]], 268. The five enacted: [[cal.1961-09-13.crime-and-hijacking]]. [[w.navasky-kennedy-justice]], 441 (the program, at his first press conference, in April; with it a committee on the poor in the federal courts). Names: Robert Kennedy. Check: the day, and the bills as sent (the Record).'
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 268; [[w.cq-weekly-report]], Aug. 4, 1961, 1344. The five enacted: [[cal.1961-09-13.crime-and-hijacking]]. [[w.navasky-kennedy-justice]], 441 (the program, at his first press conference, in April; with it a committee on the poor in the federal courts); [[w.cq-weekly-report]], Aug. 11, 1961, 1394. Names: Robert Kennedy. Check: the day, and the bills as sent (the Record).'
     src:
       c: dc7880bb
       rows:
         - 'w.schlesinger-robert-kennedy-and-his 268: 1'
         - 'w.navasky-kennedy-justice 441: 1'
+        - 'w.cq-weekly-report Aug. 4, 1961, 1344: 1'
+        - 'w.cq-weekly-report Aug. 11, 1961, 1394: 1'
     tags: [name:kennedy-robert-f]
     short: Robert Kennedy's organized-crime bills
   - id: cal.1961-04.cuba-bay-of-pigs
@@ -22497,6 +22932,14 @@ entries:
     c: Sunay submits Turkey's overall military program.
     n: '[FRUS 1961–63, XVI, doc. 364](https://history.state.gov/historicaldocuments/frus1961-63v16/d364) (item 4: "submitted by Sunay last month"; Norstad gives Sarper a view of it May 12). Made public: FRUS 1961–63, XVI (1994). Names: Sunay. Check: the day. Check: to whom it was submitted.'
     tags: [name:sunay-cedvet, name:norstad-lauris]
+  - id: cal.1961-04.jobs-and-wages
+    when: Apr.
+    date: 1961-04
+    place: washington
+    thread: jobs-and-wages
+    also: [trade, congress]
+    c: Conferees drop from the depressed areas bill the Senate's preference for areas hurt by tariff cuts.
+    n: '[[w.cq-weekly-report]], Aug. 4, 1961, 1350. Check: the day; CQ gives p. 708 of the Weekly Report.'
   - id: cal.1961-04.crime-and-hijacking-2
     when: Apr.
     date: 1961-04

@@ -125,7 +125,7 @@ issue | Drive id of the text
 
 ## Read
 
-Whole, by a Sonnet and three Haiku readers, their findings in `cq-weekly-report-<date>.md`: Jan. 1 to Mar. 11, 1960.
+Whole, by a Sonnet and three Haiku readers to Feb. 12, from Feb. 19 by one Sonnet reader who rereads, their findings in `cq-weekly-report-<date>.md`: Jan. 1 to June 24, 1960, with the supplements of Apr. 1 and May 6; and July 7, 14, 21 and 28 and Aug. 4, 11 and 18, 1961.
 
 Whole, by two Sonnet and seven Haiku readers, each on a part, their findings in `cq-weekly-report-1960-07-01.md`: July 1, 1960. The session compared pp. 1124, 1132 and 1156 with the merged lines on the page images, and mended the June 23 and May 26 entries on the Treasury–Post Office bill from p. 1132.
 

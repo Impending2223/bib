@@ -9,6 +9,7 @@ STYLE (keep it):
       edit: [[old words, new words], ...]      on the other side's new units, before they are joined
       drop: [[start of its unit, start of the standing unit that tells it], ...]   its sources go to that unit's part
       stand: [[old words, new words], ...]     on the standing side's line
+      tells: {its part: standing part}     its part was only reworded by the standing side: its sources go there
       gone: [part numbers]     parts of the other side that the standing side moved to another entry: their rows go too
     Where one side moved parts of the line to entries of their own, that side stands (`swap`): the other's old parts must
     not come back. A row left with no part is printed ("ROW GONE"): see that the entry the part went to has the source.
@@ -98,6 +99,8 @@ def join(e, ch):
         cuts[-1][0], run = len(line), n if n is not None else ""
     if any(not x[2] for x in edits):
         raise SystemExit(f"{e['id']}: edit finds nothing: " + "; ".join(x[0] for x in edits if not x[2]))
+    for x, y in (ch.get("tells") or {}).items():
+        to[str(x)] = to.get(str(x), []) + [str(y)]
     to.update({str(x): [] for x in ch.get("gone") or []})
     every = {a: list(dict.fromkeys(n for _, n in A)), b: list(dict.fromkeys(m for v in to.values() for m in v))}
     rows, order = {}, []
@@ -112,6 +115,8 @@ def join(e, ch):
                     new = every[k]
                 elif x.isdigit() and k == b:
                     new = to[x] if x in to else every[b] if set(to) == {None} else None
+                    if new is None:                        # a part since divided: its pieces, by `cut_from`
+                        new = [m for y, w in (side("cut_from", b) or {}).items() if str(w) == x for m in to.get(str(y), [])] or None
                     if new is None:
                         raise SystemExit(f"{e['id']}: a row names a part the line has not: {r}")
                 else:

@@ -1750,8 +1750,17 @@ entries:
     when: Sept. 3
     date: '1961-09-03'
     thread: economy
-    c: 'The 1961 minimum wage takes effect: $1.15 an hour, $1.25 from 1963. Newly covered retail and service workers start at $1.00.'
-    n: '[75 Stat. 65](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg65.pdf) (1961). Statement by the President on the Increase in the Minimum Wage, [1961 Pub. Papers 587](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=645). See [[cal.1961-03-24.program]] (Program) and [[cal.1961-05-05.jobs-and-wages]].'
+    c: 'The 1961 minimum wage takes effect: $1.15 an hour, $1.25 from 1963.{2} Newly covered retail and service workers start at $1.00.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[75 Stat. 65](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg65.pdf) (1961). Statement by the President on the Increase in the Minimum Wage, [1961 Pub. Papers 587](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=645). [[w.cq-weekly-report]], Aug. 11, 1961, 1418. See [[cal.1961-03-24.program]] (Program) and [[cal.1961-05-05.jobs-and-wages]].'
+    src:
+      c: d489c243
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg65.pdf: 2, 3'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=645: 2, 3'
+        - 'w.cq-weekly-report Aug. 11, 1961, 1418: 2'
   - id: cal.1961-09-03.testing
     when: Sept. 3
     date: '1961-09-03'
@@ -2651,6 +2660,13 @@ entries:
     c: Tomlinson, the British deputy at NATO, informs Stikker of the steps planned to reinforce British forces.
     n: '[[w.aapd-1961]], no. 329, 1357 n.16. Made public: [[w.aapd-1961]] (2018). Names: Tomlinson, Stikker.'
     tags: [name:tomlinson-frank-s, name:stikker-dirk-u]
+  - id: cal.1961-09-04.britain-2
+    when: Sept. 4-8
+    date: '1961-09-04'
+    thread: britain
+    c: The British Trades Union Congress meets in annual convention.
+    n: '[[w.cq-weekly-report]], Aug. 11, 1961, 1418. Check: that it took place as announced.'
+    tags: [ok:fields-place]
   - id: cal.1961-09-04.france
     when: Sept. 4
     date: '1961-09-04'
@@ -4981,6 +4997,13 @@ entries:
     n: '[FRUS 1961–63, IX, doc. 302](https://history.state.gov/historicaldocuments/frus1961-63v09/d302) and n.1. To check: 107 Cong. Rec. 17433–44 (cited by FRUS 1961–63, IX, doc. 302). Names: Hodges, Broomfield. Check: Hodges spells the name Bloomfield; the day of the remark, taken from the debate.'
     tags: [name:hodges-luther-h, name:broomfield-william-s, ok:name-untagged]
     aliases: [cal.1961-09-07.trade-2]
+  - id: cal.1961-09-07.opinion
+    when: Sept. 7-9
+    date: '1961-09-07'
+    place: st-louis
+    thread: opinion
+    c: The American Political Science Association meets in annual convention.
+    n: '[[w.cq-weekly-report]], Aug. 11, 1961, 1418. Check: that it took place as announced.'
   - id: cal.1961-09-07.east-germany
     when: Sept. 7
     date: '1961-09-07'
@@ -5810,6 +5833,20 @@ entries:
     n: '[FRUS 1961–63, XX, doc. 128](https://history.state.gov/historicaldocuments/frus1961-63v20/d128) (telegram 329 from Elisabethville, Sept. 8). Made public: FRUS 1961–63, XX (1994). To check: telegram 329 from Elisabethville, Sept. 8, 1961, Central Files, 325.70G/9-861 (cited by FRUS 1961–63, XX, doc. 128 n.8). Names: Van Weyenbergh, Robiliart.'
     tags: [name:van-weyenbergh, name:robiliart-herman]
     aliases: [cal.1961-09-08.congo-7]
+  - id: cal.1961-09-08.press-and-broadcasting
+    when: Sept. 8-10
+    date: '1961-09-08'
+    place: kansas-city
+    thread: press-and-broadcasting
+    c: The Mid-America Newspaper Mechanical Conference meets.
+    n: '[[w.cq-weekly-report]], Aug. 11, 1961, 1418. Check: that it took place as announced.'
+  - id: cal.1961-09-08.press-and-broadcasting-2
+    when: Sept. 8-10
+    date: '1961-09-08'
+    place: san-francisco
+    thread: press-and-broadcasting
+    c: The Pacific Newspaper Mechanical Conference meets.
+    n: '[[w.cq-weekly-report]], Aug. 11, 1961, 1418. Check: that it took place as announced.'
   - id: cal.1961-09-08.europe-and-the-alliance
     when: Sept. 8
     date: '1961-09-08'
@@ -6219,6 +6256,13 @@ entries:
     c: Kempff sends Bonn the draft law of 1960 for a popular consultation in Berlin.
     n: '[[w.aapd-1961]], no. 262, 1121 n.5. Made public: [[w.aapd-1961]] (2018). To check: Kempff''s telegram no. 142, B 130, Bd. 8464 C (cited by [[w.aapd-1961]], no. 262, 1121 n.5). Names: Kempff.'
     tags: [name:gunther-kempff, ok:fields-place]
+  - id: cal.1961-09-09.veterans
+    when: Sept. 9-14
+    date: '1961-09-09'
+    place: denver
+    thread: veterans
+    c: The American Legion meets in national convention.
+    n: '[[w.cq-weekly-report]], Aug. 11, 1961, 1418. Check: that it took place as announced.'
   - id: cal.1961-09-09.italy
     when: Sept. 9
     date: '1961-09-09'
@@ -6412,6 +6456,13 @@ entries:
     n: '[FRUS 1961–63, XXII, doc. 61](https://history.state.gov/historicaldocuments/frus1961-63v22/d61) n.1. Made public: FRUS 1961–63, XXII (1996). To check: Telegram 236 from Taipei, Sept. 11, 1961, 303/9–1161 (the letter''s text; cited by FRUS 1961–63, XXII, doc. 61 n.1). Names: Chiang Kai-shek, Kennedy.'
     tags: [name:chiang-kai-shek, name:kennedy-john-f]
     aliases: [cal.1961-09-10.taiwan-2]
+  - id: cal.1961-09-10.transportation
+    when: Sept. 10-12
+    date: '1961-09-10'
+    thread: transportation
+    c: The National Aeronautic Association holds its 1961 annual meeting at Westbury, Long Island.
+    n: '[[w.cq-weekly-report]], Aug. 11, 1961, 1418. Check: that it took place as announced.'
+    tags: [ok:fields-place]
   - id: cal.1961-09-11.intelligence
     when: Sept. 11
     date: '1961-09-11'
@@ -6835,6 +6886,13 @@ entries:
       rows:
         - 'w.gaulle-lettres-notes-et-carnets-1986 141: 1, 2'
     tags: [name:de-gaulle-charles, name:vincent-auriol, name:mme-vincent-auriol, name:churchill-winston-s, name:clementine-churchill]
+  - id: cal.1961-09-11.labor
+    when: Sept. 11
+    date: '1961-09-11'
+    place: toronto
+    thread: labor
+    c: The Amalgamated Association of Street and Electric Railway Employees meets in convention.
+    n: '[[w.cq-weekly-report]], Aug. 11, 1961, 1418. Check: that it took place as announced.'
   - id: cal.1961-09-11.europe-and-the-alliance
     when: Sept. 11
     date: '1961-09-11'
