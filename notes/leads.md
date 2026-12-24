@@ -4873,3 +4873,11 @@ Undated in the book, for another source:
 - cal.1961-09-09.voting-rights-2: United States Commission on Civil Rights, *Voting* (1961 report, book 1), released Sept. 9; not read (CQ p. 1582).
 - cal.1961-09-09.transportation: *Project Horizon*, report of the Task Force on National Aviation Goals, 1961; not read (CQ p. 1593).
 - cal.1961-09.desegregation-schools-2: *Southern School News* on the 1961–62 school opening (CQ p. 1586).
+
+## CQ Weekly Report, Sept. 22, 1961 (Sonnet reader, merged Dec. 24, 2026)
+- inbox/witnesses/2026-12-24-cq-1961-09-22-sonnet.yaml: the documents CQ quotes or tells and this reading did not open.
+- cal.1961-08-18.civil-rights-the-executive: whether the box score's Aug. 18 House report under H.R. 7371 means H.R. 6496; the *Congressional Record* or the House report.
+- congress/appropriations.yaml: CQ's appropriations status table (p. 1644) is not entered there; the session's table is read off the *Congressional Record*.
+- cal.1961-07-14.program: CQ (p. 1630) says H.R. 8666 passed the Senate July 14; which bill passed; the *Congressional Record*.
+- cal.1961-09-18.farm: the barley bill report's number, H. Rept. 1149 or 1194 (CQ p. 1618); the report.
+- cal.1961-09-15.testing: its map should be checked, and CQ's account of the announcement (p. 1643, in cal.1961-09-15.testing-5) joined to it if one event.

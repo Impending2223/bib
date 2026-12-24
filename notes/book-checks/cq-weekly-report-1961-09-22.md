@@ -1,34 +1,38 @@
-# w.cq-weekly-report, issue of Sept. 22, 1961 (Sonnet reader, cq-1961-09-22-sonnet)
+# *Congressional Quarterly Weekly Report*, 1961-09-22: the readers' findings, by reader
 
-## Copy and offset
+## Reader sonnet
+
+## w.cq-weekly-report, issue of Sept. 22, 1961 (Sonnet reader, cq-1961-09-22-sonnet)
+
+### Copy and offset
 
 Drive id 1G5gqPV3J3YZUska_TdmIFhvnR1wJJfHF, 49 PDF pages, scan with OCR text. From PDF p. 3 (printed 1607) the printed page is the PDF page plus 1604; PDF p. 2 is the inside front cover (ii); PDF p. 48 is printed iv.
 
-## Pages
+### Pages
 
 PDF pp. 2-48 (printed ii, 1607-1651, iv) were read on the page images and then reread beside the lines written from them. PDF p. 1 (cover and contents) seen; PDF p. 49 is blank.
 
-## Box score
+### Box score
 
 CQ's legislative box score is on p. ii: told in cal.1961-09-22.congress-2 and in `congress/boxscores/1961-09-22.yaml`.
 
-## Duplicates
+### Duplicates
 
 `./bib dupes` run on the adds; the candidates and the merge-time "a duplicate of" and "one event?" flags read. Folded into cites or added words: the OECD signature (cal.1961-03-23.foreign-aid), the Urban Affairs recommendation (cal.1961-03-09.cities-and-housing), the delinquency draft bill (cal.1961-05-11.robert-kennedy), the reserve call-up resolution (cal.1961-08-01.berlin-and-vienna), Kennedy's answer to Sukarno and Keita (cal.1961-09-12.africa). The White House's announcement of the Sept. 15 test stays an entry following cal.1961-09-15.testing: that entry's map is stale and takes no added words.
 
-## Order and fields
+### Order and fields
 
 `follows` set where one add rests on another of the same day (the Sept. 12 supplemental report after the bill's introduction; the test announcement after the test); the Agricultural Act's PL 480 head is `part_of` the act's entry. The day sheets (`tools/times/day_order.py`, which reads the tree only) were not gone through day by day.
 
-## Witnesses
+### Witnesses
 
 `inbox/witnesses/2026-12-24-cq-1961-09-22-sonnet.yaml`, 22 rows, none opened; their edges appended to `sources/witnesses/by-work/cq-weekly-report.yaml`. Floor remarks CQ quotes are not registered.
 
-## Cites already made (C29)
+### Cites already made (C29)
 
 No calendar entry cited this issue before the patch.
 
-## CQ errors and differences
+### CQ errors and differences
 
 - ii: Mexican farm bill's Senate passage printed 11/9/61; 1610 gives Sept. 11. The box score file keeps CQ's date and says so.
 - 1610: Senate minimum wage passage "April 30" (a Sunday); ii gives 4/20.
@@ -46,7 +50,7 @@ No calendar entry cited this issue before the patch.
 - 1649: "S Con Res 207" falls outside the tally's range (S. Con. Res. 45-47).
 - iv: cites p. 1620 for postage; the matter is on 1624.
 
-## Passed over
+### Passed over
 
 How the list was made: from the units set aside while the pages were reread, and a machine search of the OCR text for month-day dates that no entry or cite of the patch has and for years before 1960. It was not a sentence-by-sentence sweep of each page, so a unit within the span may have escaped it. The member-by-member positions on 1636-1641 are not entered, by the assignment: each roll call's tally and party split is cited in its entry.
 
@@ -71,7 +75,7 @@ How the list was made: from the units set aside while the pages were reread, and
 | 1646 | 1948-1958 | lobbyists' earlier registrations before 1960 | outside the span |
 | 1647-1651 | 1912-1958 | acts named in bill titles and in the ownership statement | outside the span |
 
-## Leads (C32)
+### Leads (C32)
 
 - The box score's Aug. 18 House report under H.R. 7371: whether it means H.R. 6496 (cal.1961-08-18.civil-rights-the-executive): the Record or the House report.
 - 1644: the appropriations status table, told whole in the Sept. 22 entry's record; the session's table in congress/appropriations.yaml is read off the Record.
