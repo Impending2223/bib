@@ -5617,3 +5617,9 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - To settle: whether the Izvestia words of June 2 (p. 904 n.4) are in the June 4 editorial Dejean names (cal.1960-06-02.soviet-union-2).
 - Klein, the Argentine finance minister, Ceballos, Solar Dorrego and Lourie: the forenames (the volume's index gives none).
 - Records not reproduced: the unprinted telegrams and despatches the notes name, registered in the witness file.
+## Documents diplomatiques français 1962, tome II, the r06 set, nos. 118-148 (ddf-1962-2-r06, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/ddf-1962-2-r06-sonnet.md)
+### Dates and names to settle
+- cal.1962-10-17.missile-crisis: Rusk's memoir dates the dinner for Gromyko Oct. 17; DDF, II, no. 141, 374 puts the working dinner on Oct. 18.
+- cal.1962-09.soviet-union-leadership: Brezhnev's Yugoslav visit is Sept. 24-Oct. 4 (Qian); DDF, II, no. 118, 328 n.3 gives Sept. 29-Oct. 4.
+- DDF, II, no. 147, 404-05 dates the choice between Khrushchev's two letters Oct. 28.
+- DDF, II, no. 142, 378-79 has "the Spanish government" where the Moroccan seems meant.

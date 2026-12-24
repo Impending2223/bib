@@ -2017,7 +2017,67 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d236: 3'
         - 'w.gaulle-lettres-notes-et-carnets-1986 412: ?'
         - 'w.gaulle-discours-et-messages-3 359–62: 2'
-    tags: [name:de-gaulle-charles, name:gavin-james-m]
+    tags: [name:de-gaulle-charles, name:gavin-james-m, name:rostow-walt-w]
+    conflict:
+      - field: c
+        ours: 'De Gaulle, at his press conference: the whole crisis is a device to divert Soviet attention from the failure of Soviet internal policy. Berlin is a pretext, the Soviet tumult either a frantic ambition or a diversion from internal troubles; if the Soviets use force at Berlin the Allies must by force keep their positions and communications, and could answer on the world''s seas and skies; if Moscow wants a general war, giving way first would not prevent it. Let it stop threatening and the three Western powers can study every problem with it, Germany''s among them. By Gavin''s account on Nov. 6, he also says France still lacks the means to turn its ideas into reality and make its voice felt.'
+        theirs: 'De Gaulle, at his press conference: the whole crisis is a device to divert Soviet attention from the failure of Soviet internal policy. By Gavin''s account on Nov. 6, he also says France still lacks the means to turn its ideas into reality and make its voice felt. He puts forward too, as Rostow grants in November 1962, the idea that a test of strength at sea has great advantages over one on land.'
+        base: 'De Gaulle, at his press conference: the whole crisis is a device to divert Soviet attention from the failure of Soviet internal policy. By Gavin''s account on Nov. 6, he also says France still lacks the means to turn its ideas into reality and make its voice felt.'
+        from: git merge lists/cal/196109.yaml
+      - field: cuts
+        ours:
+          -
+            - 135
+            - '1'
+          -
+            - 566
+            - '2'
+          -
+            - 694
+            - '3'
+        theirs:
+          -
+            - 135
+            - '1'
+          -
+            - 263
+            - '2'
+          -
+            - 398
+            - '3'
+        base:
+          -
+            - 135
+            - '1'
+          -
+            - 263
+            - '2'
+        from: git merge lists/cal/196109.yaml
+      - field: n
+        ours: '[FRUS 1961–63, XIII, doc. 236](https://history.state.gov/historicaldocuments/frus1961-63v13/d236). [[w.survey-of-international-affairs]], 262 (the press conference of Sept. 5); [[w.gaulle-lettres-notes-et-carnets-1986]], 412 (the chronology: the news conference); [[w.gaulle-discours-et-messages-3]], 359–62. Names: de Gaulle, Gavin.'
+        theirs: '[FRUS 1961–63, XIII, doc. 236](https://history.state.gov/historicaldocuments/frus1961-63v13/d236). [[w.survey-of-international-affairs]], 262 (the press conference of Sept. 5); [[w.gaulle-lettres-notes-et-carnets-1986]], 412 (the chronology: the news conference); [[w.ddf-1962]], II, no. 147, 405, 405 n.1. Names: de Gaulle, Gavin, Rostow.'
+        base: '[FRUS 1961–63, XIII, doc. 236](https://history.state.gov/historicaldocuments/frus1961-63v13/d236). [[w.survey-of-international-affairs]], 262 (the press conference of Sept. 5); [[w.gaulle-lettres-notes-et-carnets-1986]], 412 (the chronology: the news conference). Names: de Gaulle, Gavin.'
+        from: git merge lists/cal/196109.yaml
+      - field: src
+        ours:
+          c: beca6282
+          rows:
+            - 'w.survey-of-international-affairs 262: ?'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d236: 3'
+            - 'w.gaulle-lettres-notes-et-carnets-1986 412: ?'
+            - 'w.gaulle-discours-et-messages-3 359–62: 2'
+        theirs:
+          c: 1a302382
+          rows:
+            - 'w.survey-of-international-affairs 262: ?'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d236: 2'
+            - 'w.ddf-1962 II, no. 147, 405, 405 n.1: 3'
+        base:
+          c: 23ccde8c
+          rows:
+            - 'w.survey-of-international-affairs 262: ?'
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d236: 2'
+        from: git merge lists/cal/196109.yaml
   - id: cal.1961-09-05.testing-2
     when: Sept. 5
     date: '1961-09-05'
@@ -13989,6 +14049,12 @@ entries:
     n: '[FRUS 1961–63, XIV, doc. 160](https://history.state.gov/historicaldocuments/frus1961-63v14/d160) (little Soviet movement on positions). A 15-page memorandum of conversation is not printed; [[w.akten-zur-auswartigen-politik]], no. 56, 269 n.6; [[w.akten-zur-auswartigen-politik]], no. 62, 328 n.21. FRUS 1961–63, XIV, doc. 160 settles Rusk''s opening. Made public: FRUS 1961–63, XIV (1993). FRUS 1961–63, XIV, doc. 160 settles Rusk''s opening. Names: Rusk, Gromyko. Check: the place.'
     tags: [name:rusk-dean, name:gromyko-andrei, ok:fields-place]
     aliases: [cal.1961-09-27.berlin-and-vienna-5, cal.1961-09-27.berlin-and-vienna-7]
+    conflict:
+      - field: n
+        ours: '[FRUS 1961–63, XIV, doc. 160](https://history.state.gov/historicaldocuments/frus1961-63v14/d160) (little Soviet movement on positions). A 15-page memorandum of conversation is not printed; [[w.akten-zur-auswartigen-politik]], no. 56, 269 n.6; [[w.akten-zur-auswartigen-politik]], no. 62, 328 n.21. FRUS 1961–63, XIV, doc. 160 settles Rusk''s opening. Made public: FRUS 1961–63, XIV (1993). FRUS 1961–63, XIV, doc. 160 settles Rusk''s opening. Names: Rusk, Gromyko. Check: the place.'
+        theirs: '[FRUS 1961–63, XIV, doc. 160](https://history.state.gov/historicaldocuments/frus1961-63v14/d160) (little Soviet movement on positions). A 15-page memorandum of conversation is not printed; [[w.akten-zur-auswartigen-politik]], no. 56, 269 n.6; [[w.akten-zur-auswartigen-politik]], no. 62, 328 n.21. [[w.ddf-1962]], I, no. 19, 44 n.3. Made public: FRUS 1961–63, XIV (1993). FRUS 1961–63, XIV, doc. 160 settles Rusk''s opening. Names: Rusk, Gromyko. Check: the place.'
+        base: '[FRUS 1961–63, XIV, doc. 160](https://history.state.gov/historicaldocuments/frus1961-63v14/d160) (little Soviet movement on positions). A 15-page memorandum of conversation is not printed; [[w.akten-zur-auswartigen-politik]], no. 56, 269 n.6; [[w.akten-zur-auswartigen-politik]], no. 62, 328 n.21. Made public: FRUS 1961–63, XIV (1993). FRUS 1961–63, XIV, doc. 160 settles Rusk''s opening. Names: Rusk, Gromyko. Check: the place.'
+        from: git merge lists/cal/196109.yaml
   - id: cal.1961-09-27.berlin-and-vienna-3
     when: Sept. 27
     date: '1961-09-27'
@@ -16824,3 +16890,11 @@ entries:
     c: Walter Naumann and Peter Sonntag, students at Heidelberg University, are taken into Soviet custody.
     n: '[[w.akten-zur-auswartigen-politik]], no. 232, 1047 n.41. The month is the volume''s, in its index of persons; on the detention and sentence, no. 124, nn.14–16, not read. To check: [[w.akten-zur-auswartigen-politik]], no. 124, nn.14–16 (cited by [[w.akten-zur-auswartigen-politik]], 1047 n.41). Names: Naumann, Sonntag.'
     tags: [name:walter-naumann, name:peter-sonntag, ok:fields-at, ok:fields-place]
+  - id: cal.1961-09.africa-algeria-morocco
+    when: Sept.
+    date: 1961-09
+    place: new-york
+    thread: africa-algeria-morocco
+    also: [united-nations]
+    c: At the opening of the sixteenth General Assembly the Afro-Asian group seems not to press for a long debate on Algeria, some in it wanting it put off to a resumed session in January 1962. This does not prevail, less, the French note judges, from the Provisional Government's wish than from the obstinacy of the communist and most militant Afro-Asian delegations.
+    n: '[[w.ddf-1962]], I, no. 13, 28. Made public: [[w.ddf-1962]] (1998). Check: the day.'
