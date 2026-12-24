@@ -4932,3 +4932,16 @@ Undated in the book, for another source:
 - Santos, Aytona, Cruz, Nable and Press reports' Rodriguez and Romualdez are named by surname only (FRUS 1961-63, XXIII, doc. 362; cal.1961-12-09.philippines, -3, -4): their given names from a source of the span.
 - The U.S. Ambassador at the Malacanang farewell dinner of Dec. 7 is not named (cal.1961-12-07.philippines-4).
 - "Professor Schilling", Berlin's Senator for Economics after Hertz (XIV, doc. 237), probably Karl Schiller; not verified. cal.1961-12-12.berlin-and-vienna-13.
+
+## FRUS 1961-63, the documents of Dec. 13, 1961, fifth share (frus-1961-12-5, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1961-12-5-sonnet.md)
+
+### Records not yet read
+
+- Telegram 514 to The Hague, repeated to Paris as 3332, on Indonesia (FRUS 1961-63, XXIII, doc. 213 n.4; see doc. 212 n.3). cal.1961-12-13.west-new-guinea-2.
+- FRUS 1961-63, XXIII, doc. 211, and Harriman's memorandum of his talk with the Indonesian chargé, Dec. 13. cal.1961-12-13.west-new-guinea-4.
+- FRUS 1961-63, XXI, on the Volta Dam decision (XX, doc. 158 n.3). cal.1961-12-13.congo-5.
+- The British-Belgian draft for Adoula and Tshombe (XX, doc. 156 n.3). cal.1961-12-13.congo-12.
+- Telegram 3066 from Paris, the communiqué of the ten finance ministers (IX, doc. 54 n.3). cal.1961-12-13.economy-gold.
+- Ayub's letter on military aid to India (XIX, doc. 57); Galbraith's letter on Goa (XIX, doc. 70 n.3). cal.1961-12-12.pakistan, cal.1961-12-12.india-2.
+- 1962 Pub. Papers 91; the stockpile hearings and draft report; S. Rept. 1025 (IX, doc. 346). cal.1962-01-31.defense.
+- *American Foreign Policy: Current Documents, 1962*, 251-253 (IX, doc. 55). cal.1962-01-08.economy-gold.
