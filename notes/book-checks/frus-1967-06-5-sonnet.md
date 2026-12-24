@@ -12,7 +12,7 @@ No document of the list was cited in the tree before.
 
 ## People rows added (`sources/people.yaml`)
 
-Cook, Thomas, Breedlove, Wagner, Slusser, Ernest C. Castle, Michael Bloch, Salah Nasir, Aref Abd al-Razzaq, Subhi Abd al-Hamid, Muhsin Hakim, Mishal (names alone, with `apart` against same-surname rows).
+Cook, Thomas, Breedlove, Wagner, Slusser, Ernest C. Castle, Michael Bloch, Muhsin Hakim (names alone, with `apart` against same-surname rows). At the merge: Salah Nasir, Aref Abd al-Razzaq, Subhi Abd al-Hamid and Mishal tagged with the FRUS keys, their rows taken out.
 
 ## Passed over
 

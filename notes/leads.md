@@ -5807,3 +5807,16 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - cal.1967-05.latin-america-dominican-republic: the day of BRUC's boycott decision, after May 5 (FRUS XXXII, doc. 203).
 - cal.1967-06-08.afghanistan: the day and terms of the loans' approval, by June 22, telegram 214155 to Kabul (FRUS XXV, doc. 544, n.3).
 - cal.1967-06-06.lebanon, cal.1967-06-07.tunisia: the Lebanese, Arab-state and Tunisian accounts of the June 6-7 meetings and breaks (FRUS XIX, docs. 177 and 200; XXIV, doc. 172).
+
+## FRUS of June 9, 1967 (frus-1967-06-6, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1967-06-6-sonnet.md)
+
+- cal.1967-06-09.united-nations-2: the text of Resolution 235 in *American Foreign Policy: Current Documents, 1967*, 517-518.
+- cal.1967-06-08.middle-east: the Liberty's position at 2:50 a.m. June 8 in Moore's memorandum of June 10 (NSA, Center for Cryptologic History).
+- cal.1967-06-08.united-nations: USUN telegrams 5655, 5660, 5664 and 5672, the Canadian and U.S. drafts.
+- cal.1967-06-09.latin-america-panama-4: whether Johnson spoke to Robert Anderson (President's Daily Diary, June 9).
+- cal.1967-06-09.trade-2: the memoranda of Rey's talks with Bator, Leddy and Owen.
+
+## FRUS of June 8, 1967 (frus-1967-06-5, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1967-06-5-sonnet.md)
+
+- Records named in the notes, not printed, registered as witnesses, unread: telegrams from Amman, Tel Aviv, Jerusalem, Rabat, Cairo, Jidda and Paris; the Castle chronology of June 15; Solomon's paper of June 9 (entries of June 7-9, 1967).
+- cal.1967-06-08.middle-east-six-day-war-38: the "Report of the JCS Fact Finding Team" on the Liberty (FRUS XIX, doc. 337, n.2).
