@@ -4858,3 +4858,13 @@ Undated in the book, for another source:
 - inbox/witnesses/2026-12-24-cq-1961-09-01-sonnet.yaml: the documents CQ quotes or tells and this reading did not open.
 - cal.1961-08-08.transportation-3: CQ names the Senate Finance Committee for the airline bill S. 1969 (p. 1511); S. Rept. 688.
 - cal.1961-08-10.economy: H. Rept. 882 reported Aug. 10 (CQ, Aug. 18, 1455) or Aug. 2 (Sept. 1, 1514); the report.
+
+## CQ Weekly Report, Sept. 8, 1961 (Sonnet reader, merged Dec. 24, 2026)
+- inbox/witnesses/2026-12-24-cq-1961-09-08-sonnet.yaml: the documents CQ quotes or tells and this reading did not open.
+- cal.1961-08-24.alabama: Governor Patterson's Aug. 24 message returning the redistricting bill, not held; the Alabama legislative journals.
+- cal.1961-09-01.economy-3: the veto message on H.R. 4640, not found in the 1961 Public Papers by title; CQ prints it (p. 1558); the *Congressional Record*.
+- cal.1961-08-31.medicare: Senator McNamara's Aug. 30 letter, released with the reply; the Public Papers print only the reply.
+- cal.1961-07-31.labor-2: CQ (p. 1541) gives H.R. 7234–35 and 7324–35; the *Congressional Record*.
+- cal.1961-07-17.conservation: the day the Senate Interior Committee reported S. 174, July 17 or July 27 (CQ p. 1543); S. Rept. 635.
+- cal.1961-09-08.congress: the House Judiciary vote, dated "Sept. 9" in the issue dated Sept. 8 (CQ p. 1549); the *Congressional Record*.
+
