@@ -4853,3 +4853,8 @@ Undated in the book, for another source:
 - inbox/witnesses/2026-12-24-cq-1961-08-25-sonnet.yaml: the documents CQ quotes or tells and this reading did not open.
 - cal.1961-08-21.crime-and-hijacking-2: the House vote on H.R. 8384, 373–5 (CQ p. 1473) or 374–5 (p. 1498); the *Congressional Record*.
 - cal.1961-08-21.crime-and-hijacking-2: the Convention on the High Seas as CQ has Representative Harris date it (1960); the *Congressional Record*, Aug. 21, 1961.
+
+## CQ Weekly Report, Sept. 1, 1961 (Sonnet reader, merged Dec. 24, 2026)
+- inbox/witnesses/2026-12-24-cq-1961-09-01-sonnet.yaml: the documents CQ quotes or tells and this reading did not open.
+- cal.1961-08-08.transportation-3: CQ names the Senate Finance Committee for the airline bill S. 1969 (p. 1511); S. Rept. 688.
+- cal.1961-08-10.economy: H. Rept. 882 reported Aug. 10 (CQ, Aug. 18, 1455) or Aug. 2 (Sept. 1, 1514); the report.

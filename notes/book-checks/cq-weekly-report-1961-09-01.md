@@ -1,4 +1,8 @@
-# CQ Weekly Report, Sept. 1, 1961 (vol. 19, no. 35): reader's check
+# *Congressional Quarterly Weekly Report*, 1961-09-01: the readers' findings, by reader
+
+## Reader sonnet
+
+## CQ Weekly Report, Sept. 1, 1961 (vol. 19, no. 35): reader's check
 
 Sonnet reader, Dec. 24, 2026. Card `w.cq-weekly-report`.
 
@@ -26,7 +30,7 @@ Sonnet reader, Dec. 24, 2026. Card `w.cq-weekly-report`.
 - 1531: "Stanley Rozicki" as printed.
 - 1533: the vote's heading gives the foreign-aid authorization as "$4,253,500"; 1536 has $4,253,500,000.
 
-## Passed over
+### Passed over
 
 | Page | Item | Ground |
 |---|---|---|
@@ -37,6 +41,6 @@ Sonnet reader, Dec. 24, 2026. Card `w.cq-weekly-report`.
 | 1522 | The Supreme Court's 1957 Du Pont holding and the 1959 district court ruling | C10: outside the span, before Jan. 1, 1960 |
 | 1531 | Rayburn Speaker since Sept. 16, 1940; Hayden elected to the House in 1912 | C10: outside the span, before Jan. 1, 1960 |
 
-## Leads
+### Leads
 
 1. **Roll-call charts (1532-37).** The totals and party splits are in the entries; each member's vote, pair and announced position is not set out. The member votes are on Voteview.
