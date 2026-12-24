@@ -5878,3 +5878,9 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - FRUS 1961-63, XXIV, doc. 147 dates the Steeves report June 28; doc. 108 of I has it July 28 (`cal.1961-07.vietnam`, the paper the lead under 1961-07-7 asks about).
 - FRUS 1961-63, VII, doc. 45 says Rusk chose the first course; the telegram (microfiche supp., doc. 21) chooses the second.
 - FRUS 1961-63, XIV, doc. 82's list of persons gives Allen Dulles for John Foster Dulles.
+
+## FRUS documents of July 28-31, 1961 (`notes/frus-reading/1961-07-9.tsv`; frus-1961-07-9-sonnet; notes/book-checks/frus-1961-07-9-sonnet.md)
+
+- cal.1961-07-31.united-nations-2: a memorandum on U.S.-Chinese cooperation in Southeast Asia from Chen Cheng's visit is not printed in the volume; FRUS 1961-63, XXII, doc. 45 n.0 says to see the microfiche supplement.
+- cal.1961-07-28.taiwan: the text of Chiang's letter of July 28; the same supplement.
+- cal.1961-03-28.vietnam-3: FRUS 1961-63, I, doc. 109 n.2, for the substance of Rusk's memorandum of Mar. 28.
