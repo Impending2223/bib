@@ -16,14 +16,6 @@ entries:
     s: Angola
     c: 'Angola: the rising and the war there, the nationalist movements, and what other governments did about them.'
     parent: africa
-  - id: cal.thread.libya
-    s: Libya
-    c: 'Libya: the monarchy, its defense and dealings abroad.'
-    parent: africa
-  - id: cal.thread.morocco
-    s: Morocco
-    c: 'Morocco: the King, his governments and their opponents, and their dealings abroad.'
-    parent: africa
   - id: cal.thread.somalia
     s: Somalia
     c: 'Somalia: its government, its claims on its neighbors, its arms, and its dealings abroad.'
@@ -32,9 +24,9 @@ entries:
     s: South Africa
     c: 'South Africa: the government, apartheid and its opponents, South West Africa, and their dealings abroad.'
     parent: africa
-  - id: cal.thread.tunisia
-    s: Tunisia
-    c: 'Tunisia: Bourguiba and his government, Bizerte and the frontier, and their dealings abroad.'
+  - id: cal.thread.sudan
+    s: Sudan
+    c: Sudan's government, economy and dealings abroad.
     parent: africa
   - id: cal.thread.africa-rhodesia
     s: Rhodesia
@@ -130,6 +122,10 @@ entries:
     s: Gabon
     c: Gabon's government, economy and dealings abroad.
     parent: africa
+  - id: cal.thread.ceylon
+    s: Ceylon
+    c: Ceylon's government, economy and dealings abroad.
+    parent: south-asia
   - id: cal.thread.canada
     s: Canada
     c: 'Canada: the federal government and the provinces.'
@@ -840,6 +836,10 @@ entries:
     s: Ghana
     c: 'Ghana: Nkrumah and the government, the Volta dam, and their dealings abroad.'
     parent: africa
+  - id: cal.thread.guinea
+    s: Guinea
+    c: 'Guinea: Sékou Touré and his government, and their dealings with France, the West and the Communist states.'
+    parent: africa
   - id: cal.thread.ivory-coast
     s: Ivory Coast
     c: 'Ivory Coast: Houphouët-Boigny and the government, and their dealings abroad.'
@@ -881,9 +881,17 @@ entries:
     s: Zambia
     c: 'Zambia: Kaunda and the government, and their dealings abroad.'
     parent: africa
-  - id: cal.thread.guinea
-    s: Guinea
-    c: 'Guinea: Sékou Touré and his government, and their dealings with France, the West and the Communist states.'
+  - id: cal.thread.libya
+    s: Libya
+    c: 'Libya: the monarchy, its defense and dealings abroad.'
+    parent: africa
+  - id: cal.thread.morocco
+    s: Morocco
+    c: 'Morocco: the King, his governments and their opponents, and their dealings abroad.'
+    parent: africa
+  - id: cal.thread.tunisia
+    s: Tunisia
+    c: 'Tunisia: Bourguiba and his government, Bizerte and the frontier, and their dealings abroad.'
     parent: africa
   - id: cal.thread.goldwater
     s: 'U.S.: Goldwater'
@@ -923,9 +931,6 @@ entries:
   - id: cal.thread.crime-and-hijacking-maheu
     s: Las Vegas wiretap
     parent: intelligence
-  - id: cal.thread.ireland
-    s: Ireland
-    c: Ireland's government, economy and dealings abroad.
   - id: cal.thread.italy
     s: Italy
     c: 'Italy: the governments and the parties.'
@@ -1028,6 +1033,20 @@ entries:
   - id: cal.thread.laos
     s: Laos
     c: The Laos crisis, from Kong Le's coup to the Geneva accords, and the war in Laos after.
+  - id: cal.thread.latin-america-paraguay
+    s: Paraguay
+    c: 'Paraguay: the government and its dealings abroad.'
+    parent: latin-america
+  - id: cal.thread.norway
+    s: Norway
+    c: Norway's government, economy and dealings abroad.
+  - id: cal.thread.ireland
+    s: Ireland
+    c: Ireland's government, economy and dealings abroad.
+  - id: cal.thread.lebanon
+    s: Lebanon
+    c: 'Lebanon: its government, its economy and its dealings abroad.'
+    parent: middle-east
   - id: cal.thread.narcotics
     s: Narcotics
     c: The international narcotics treaties, the Single Convention and the 1953 Protocol on opium, and the U.S. policy on them; the domestic control of narcotics.
@@ -1037,22 +1056,6 @@ entries:
   - id: cal.thread.latin-america-chile
     s: Chile
     c: 'Chile: the government, its development plans and its dealings with the United States.'
-    parent: latin-america
-  - id: cal.thread.latin-america-colombia
-    s: Colombia
-    c: 'Colombia: the government, the violence in the countryside, its quarrels with its neighbors and its dealings with the United States.'
-    parent: latin-america
-  - id: cal.thread.latin-america-ecuador
-    s: Ecuador
-    c: 'Ecuador: the government and its dealings with the United States and the inter-American system.'
-    parent: latin-america
-  - id: cal.thread.latin-america-bolivia
-    s: Bolivia
-    c: 'Bolivia: the government, its mines, railways and oil, and American aid.'
-    parent: latin-america
-  - id: cal.thread.latin-america-brazil
-    s: Brazil
-    c: 'Brazil: its governments, parties and armed forces, and their dealings abroad.'
     parent: latin-america
   - id: cal.thread.latin-america-costa-rica
     s: Costa Rica
@@ -1072,6 +1075,14 @@ entries:
   - id: cal.thread.latin-america-haiti
     s: Haiti
     c: 'Haiti under Duvalier: the government, the exiles and U.S. contingency plans.'
+    parent: latin-america
+  - id: cal.thread.latin-america-ecuador
+    s: Ecuador
+    c: 'Ecuador: the government and its dealings with the United States and the inter-American system.'
+    parent: latin-america
+  - id: cal.thread.latin-america-colombia
+    s: Colombia
+    c: 'Colombia: the government, the violence in the countryside, its quarrels with its neighbors and its dealings with the United States.'
     parent: latin-america
   - id: cal.thread.latin-america-trip
     s: Eisenhower in South America
@@ -1109,6 +1120,14 @@ entries:
   - id: cal.thread.latin-america-venezuela
     s: Venezuela
     c: 'Venezuela: its government, its oil and its dealings with the United States.'
+    parent: latin-america
+  - id: cal.thread.latin-america-bolivia
+    s: Bolivia
+    c: 'Bolivia: the government, its mines, railways and oil, and American aid.'
+    parent: latin-america
+  - id: cal.thread.latin-america-brazil
+    s: Brazil
+    c: 'Brazil: its governments, parties and armed forces, and their dealings abroad.'
     parent: latin-america
   - id: cal.thread.law-of-the-sea
     s: Law of the sea
@@ -1193,10 +1212,6 @@ entries:
   - id: cal.thread.jordan
     s: Jordan
     c: 'Jordan: King Hussein, his government and their dealings abroad.'
-    parent: middle-east
-  - id: cal.thread.lebanon
-    s: Lebanon
-    c: 'Lebanon: its government, its economy and its dealings abroad.'
     parent: middle-east
   - id: cal.thread.saudi-arabia
     s: Saudi Arabia
@@ -1289,6 +1304,10 @@ entries:
   - id: cal.thread.sit-ins
     s: 'U.S.: Sit-ins'
     c: The student sit-ins at lunch counters, from Greensboro. {{1961-03-27|The Jackson library.}}
+  - id: cal.thread.bhutan
+    s: Bhutan
+    c: Bhutan's government, economy and dealings abroad.
+    parent: south-asia
   - id: cal.thread.south-asia
     s: South Asia
     c: 'India and Pakistan: their wars, American arms and food aid. {{1961-05|Johnson at New Delhi and Karachi.}} {{1966-02-10..1966-02-17|Humphrey at Karachi and New Delhi.}} {{1966-06-09|India and the bomb.}}'
@@ -1296,10 +1315,6 @@ entries:
   - id: cal.thread.nepal
     s: Nepal
     c: 'Nepal: the King and his governments, and their dealings with India, China and others.'
-    parent: south-asia
-  - id: cal.thread.bhutan
-    s: Bhutan
-    c: Bhutan's government, economy and dealings abroad.
     parent: south-asia
   - id: cal.thread.india-and-china-food
     s: Food for India
@@ -1311,9 +1326,6 @@ entries:
     s: India
     c: 'India: its government, economy and arms, and its dealings abroad.'
     parent: south-asia
-  - id: cal.thread.norway
-    s: Norway
-    c: Norway's government, economy and dealings abroad.
   - id: cal.thread.pakistan
     s: Pakistan
     c: 'Pakistan: its government, economy and aid, its quarrel with India, its dealings abroad.'

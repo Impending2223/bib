@@ -1,0 +1,51 @@
+patch: 2026-12-23-ckxx-1960-03-13-settle
+by: 'Claude (merger), w.cankao-xiaoxi Mar. 15, 1960: the MEA report told once, 2026-12-24'
+ops:
+- add-words:
+    id: cal.1960-03-10.india-3
+    after: end
+    words: The report also sets out Zhou Enlai's claims in his letter of Sept. 8 and Nehru's answer in the Lok Sabha, and reviews ties with West Asia, Africa, Europe, the Commonwealth, the U.S., Canada, South America and Pakistan.
+    item: '[[w.cankao-xiaoxi]], [Mar. 15, 1960, 2](https://cn.govopendata.com/cankaoxiaoxi/1960/03/15/2/) (*India Information Service*, New Delhi, Mar. 12)'
+- names:
+    id: cal.1960-03-10.india-3
+    add:
+    - Zhou Enlai
+    - Nehru
+    tags:
+    - name:zhou-enlai
+    - name:nehru-jawaharlal
+- to-check:
+    id: cal.1960-03-10.india-3
+    add: India, Ministry of External Affairs, report for 1959-60.
+- edit:
+    id: cal.1960-03-12.india-2
+    base: 2c5c3399
+    kind: correct
+    set:
+      c: 'The External Affairs Ministry''s report on China: Zhou Enlai''s letter of Sept. 8 first claimed the North-East Frontier Agency, large tracts of Ladakh and other small areas deep inside the traditional boundary, surprising, since China had earlier explained away maps showing them as old reprints, and Zhou had in effect accepted the McMahon Line to Nehru. Nehru has told the Lok Sabha that India is ready for peaceful talks but will bear no challenge to its territory and will defend border and honor with all means.'
+      when: Mar. 10
+      date: '1960-03-10'
+      part_of: cal.1960-03-10.india-3
+      n: '"Yindu waijiaobu fabiao yinian gongzuo baogao" 印度外交部发表一年工作报告 ("India''s External Affairs Ministry Publishes Its Report on the Year''s Work"), [[w.cankao-xiaoxi]], [Mar. 15, 1960, 2](https://cn.govopendata.com/cankaoxiaoxi/1960/03/15/2/) (*India Information Service*, New Delhi, Mar. 12). To check: India, Ministry of External Affairs, report for 1959-60. See [[cal.1960-03-10.india-3]] (the report was published by Mar. 10). Names: Zhou Enlai, Nehru.'
+      tags:
+      - name:zhou-enlai
+      - name:nehru-jawaharlal
+- edit:
+    id: cal.1960-03-12.india-3
+    base: f9ae7749
+    kind: correct
+    set:
+      c: The External Affairs Ministry's report also says steps were taken to strengthen ties with West Asia, the premier's September visit to Iran helping much; relations with independent Africa stayed close, with bilateral cooperation; with all Europe warmed by cultural, trade and economic exchange, a trade delegation to Western Europe, trade agreements with Czechoslovakia, Poland and the Soviet Union, the last lending 1.5 billion rubles' worth of equipment and supplying drugs and surgical instruments; with the Commonwealth improved, cooperation with Britain close; with the U.S. economic cooperation was strengthened; delegations exchanged with Canada; understanding of India's foreign policy grew, relations with other South American states stayed cordial, the new Cuban government recognized and its anniversary attended; with Pakistan ministerial talks on the eastern and western boundaries succeeded and relations improved, progress made on canal waters, an agreement for Apr. 1, 1959 to Mar. 31, 1960 signed at Washington on Apr. 17, 1959, and on a treaty's basis, and talks on financial questions, chiefly partition debts, resumed after three years.
+      when: Mar. 10
+      date: '1960-03-10'
+      part_of: cal.1960-03-10.india-3
+      n: '"Yindu waijiaobu fabiao yinian gongzuo baogao" 印度外交部发表一年工作报告 ("India''s External Affairs Ministry Publishes Its Report on the Year''s Work"), [[w.cankao-xiaoxi]], [Mar. 15, 1960, 2](https://cn.govopendata.com/cankaoxiaoxi/1960/03/15/2/) (*India Information Service*, New Delhi, Mar. 12). To check: India, Ministry of External Affairs, report for 1959-60. See [[cal.1960-03-10.india-3]] (the report was published by Mar. 10). Names: Nehru.'
+      tags:
+      - name:nehru-jawaharlal
+- edit:
+    id: cal.1960-03-11.indonesia-6
+    base: ccc8e2e5
+    set:
+      perhaps:
+      - cal.1960-03-11.indonesia
+      n: '"Mei dashi tong Sujianuo huitan ''daikuan'' wenti" 美大使同苏加诺会谈‘贷款’问题 ("The American Ambassador Talks with Sukarno on ''Loans''"), [[w.cankao-xiaoxi]], [Mar. 15, 1960, 2](https://cn.govopendata.com/cankaoxiaoxi/1960/03/15/2/) (Xinhua, Jakarta, Mar. 12). Names: Jones, Allen, Djuanda, Subandrio, Sukarno.'

@@ -5117,6 +5117,174 @@ Undated in the book, for another source:
 ## FRUS, June 7-12, 1961 (patch `2026-12-22-frus-1961-06-3-sonnet`; merger's copy, Dec. 24, 2026)
 - The telegrams, letters and memoranda that the documents' footnotes name are witness rows, unread (`sources/witnesses/`, from `notes/frus-reading/1961-06-3.tsv`).
 - X, doc. 227: Appendix B of the Lemnitzer estimate, the list of second- and third-line Cuban leaders, is not printed (cal.1961-06-08.cuba-2).
+
+## *Cankao xiaoxi*, Feb. 23-24, 1960 (patch `2026-12-23-ckxx-1960-02-23-sonnet`; merger's copy, Dec. 24, 2026)
+
+- cal.1960-02-19.china-2 to china-5 (Parsons at Milwaukee): the address in full, to be read in the Department of State Bulletin; Cankao prints a digest.
+- cal.1960-02-22.india (Nehru in the Lok Sabha): the Lok Sabha Debates of Feb. 22, 1960.
+- cal.1960-02-19.taiwan (the joint warning): the United Commentary 联合评论 of Kowloon, Feb. 19, 1960, for the full text and all the signers.
+- cal.1960-02-08.defense-13 (Pearson on Allen Dulles's testimony): which committee and day; the witness rows x.1960-01-29 and x.1960-02-24 are of the Preparedness subcommittees, the column names Armed Services.
+- cal.1960-01-16.congress-3 and -4: the Harvard study "Ideology and Foreign Affairs" in the Senate Foreign Relations Committee's print.
+
+## FRUS, June 12-15, 1961 (patch `2026-12-22-frus-1961-06-4-sonnet`; merger's copy, Dec. 24, 2026)
+
+### Foreign
+
+- cal.1961-06-17.testing: the U.S. aide-mémoire delivered at Moscow June 17, text in *Documents on Disarmament, 1961*, 189-195 (not read).
+- cal.1961-05-27.vietnam: Kennedy's May 29 letter to ambassadors and covering memorandum, *American Foreign Policy: Current Documents, 1961*, 1345-1347 (not read).
+
+## *Cankao xiaoxi*, Feb. 25-26, 1960 (patch `2026-12-23-ckxx-1960-02-25-sonnet`; merger's copy, Dec. 24, 2026)
+
+- Koirala's visit (Feb. 25, p. 1): what came of it.
+- The names of the Somaliland premier and capital in the Yang Hsi-kun matter.
+- The Bolivia item (Feb. 25, p. 3) ends garbled in the copy; a page image would give the sentence.
+- Time and Tide's "Africa" is dated "Feb. 30" by the page.
+- Readings of several of the Taiwan motion's sponsors, of Kagawa, Anami and Hayashi, and of the Latin American visitors and the Libyan minister named in the Taipei dispatches.
+- The originals behind the paper's digests (*Canadian Tribune*, *Avenir*, *Dagong bao*, *Yomiuri*, *Nihon Keizai*, *Knjizevne novine*, *Borba*, *Politika*) were not read.
+
+## *Cankao xiaoxi*, Feb. 27-28, 1960 (patch `2026-12-23-ckxx-1960-02-27-sonnet`; merger's copy, Dec. 24, 2026)
+
+- Latin forms not confirmed, each with a Check or written as the page suggests: Akatsu, Ogihara Hisao, Goray, Teng Chuan-kai, Tang Tsung, Pelikán, Errázuriz, Galamno, Torres (given name), Beal and Butler (given names). Look in the national name authorities.
+- Feb. 27, 2: the Thai papers' names; the Sudanese premier 阿希德, tagged as Abboud with a Check.
+- Feb. 28, 4, item 1: the headline says the United States once allotted money for an armed conquest of Cuba; the body does not say so, and the entry leaves it out. UPI's English dispatch of Feb. 23 would settle it.
+- Feb. 28, 4, item 10: the headline says the Puerto Rico Communist Party; the dispatch is about the court at San Juan, Argentina, and the entry follows the dispatch.
+
+## FRUS, June 20-22, 1961 (patch `2026-12-22-frus-1961-06-6-sonnet`; merger's copy, Dec. 24, 2026)
+
+### The calendar
+
+- `cal.1961-06-20.transition-and-staff` cites FRUS 1961–63, XXII, doc. 330 (the June 20 White House meeting with Ikeda, with its note on China), but does not tell its substance; doc. 330 was not on the run's list. Read it and join it to the sitting.
+- `cal.1961-06-20.japan-4`: Kennedy's remarks to the Japanese Economic Mission, as recalled by Rusk (XXII, doc. 332); their date is wanted from the Public Papers or the Appointment Book.
+- `cal.1961-06-21.laos`: the date of Couve de Murville's "recent visit" to Geneva, as Harriman recalls it (XXIV, doc. 115).
+- `cal.1961-06-23.trade`: who "Jacques" is in the Feldman talk of June 23-24 (IX, doc. 219 n.2); the memorandum is in the IX supplement, not read.
+- VIII, doc. 31's planning schedule and Annex A are "not found attached": Kennedy Library, NSF, Meetings and Memoranda, NSC Organization and Administration.
+
+### Names
+
+- `sources/people.yaml` `liao-wenyi` (Thomas Liao) carries polity prc, though FRUS 1961–63, XXII, doc. 32 n.1 shows him an exile in Japan: check the row.
+
+## FRUS, June 22-26, 1961 (patch `2026-12-22-frus-1961-06-7-sonnet`; merger's copy, Dec. 24, 2026)
+
+### The calendar
+
+- `cal.1961-06-23.trade`: answers the June 20-22 lead: "Jacques" is S. B. Jacques (E/OR), by FRUS VII-IX microfiche supp., doc. 447. "Vincent" read as Carl Vinson and "Dorn" as W. J. Bryan Dorn: confirm.
+- The documents named in FRUS's notes and not held stand behind "To check:" on their entries and as witness rows (Confe 210 and 279 and 751J.00 telegrams; Stevenson's memorandum of June 27 and letter of July 3; Battle's June 30 and Rusk's July 9 memoranda; JCSM-431-61; telegram 557 from Conakry; Lleras's June 21 memorandum, Mudd Library).
+- `cal.1961-06-24.thailand-4`: the days of the evacuation of the Chinese Nationalist irregulars from Burma, Laos and Thailand (XXIII, doc. 5) are wanted from another source.
+- `cal.1961-06-24.testing`: the date of Galbraith's memorandum to the President on resuming tests (XXV, doc. 125 quotes it).
+- `cal.1961-06-30.cuba-2`: who "Joe" is, writer of the July 5 note to Hilsman (X-XII microfiche supp., doc. 266).
+- State circular 2042 (June 17), USUN 1275 (June 19) and 1304 (June 30) on the disarmament talks are in the VII-IX microfiche supplement: for that volume's reading.
+
+## FRUS, June 26-28, 1961 (patch `2026-12-22-frus-1961-06-8-sonnet`; merger's copy, Dec. 24, 2026)
+
+### Sources not reached
+
+- FRUS 1961–63, XII, doc. 14: Parts II (political appreciation), III (Castro influence) and V (collective action) of Stevenson's report are not printed (Department of State, Central Files, 033.1100-ST): `cal.1961-06-27.latin-america-2`.
+- XVII, doc. 68: the eight-page discussion of NIE 36-61 (FRUS supplement): `cal.1961-06-27.egypt`.
+- XXII, doc. 36: the appended analysis of a Chinese nuclear capability (FRUS supplement): `cal.1961-06-26.china`.
+- XVII, doc. 69: the appendix to the Joint Chiefs' memorandum on Iran: `cal.1961-06-28.iran`.
+- XXIII, doc. 414: the telegram to Bangkok as sent (another reading list's document): `cal.1961-06-26.thailand`.
+- IX, doc. 301: the Commerce press release of June 22 (not found by FRUS); Polto 1758 of June 26, content not given: `cal.1961-06-22.trade-3`, `cal.1961-06-28.trade`.
+- *Newsweek*, July 3, 1961: `cal.1961-06.press-and-broadcasting`, `cal.1961-06-27.berlin-and-vienna-13`.
+
+### To check
+
+- That Thomas Liao is Liao Wenyi 廖文毅 (tagged `name:liao-wenyi` on that understanding; Wikipedia and Wikidata refused the lookup, rate limit): `cal.1961-06-26.taiwan-3`.
+- XXIV, doc. 121: which Johnson (besides McConaughy) Cottrell's paper went to: `cal.1961-06-26.laos-4`.
+
+## FRUS, June 28-30, 1961 (patch `2026-12-22-frus-1961-06-9-sonnet`; merger's copy, Dec. 24, 2026)
+
+- Documents on Disarmament, 1961, 199-213: the text of the Soviet statement of June 27 (`cal.1961-06-27.testing`).
+- Department of State Bulletin, July 24, 1961, 139-44: Stevenson at the National Press Club, June 26 (`cal.1961-06-26.united-nations-2`).
+- Department of State Bulletin, Dec. 11, 1961, 993: the text of Kennedy's May 29 letter to chiefs of mission.
+- E/CN.7/SR.466: whether the American estimates of illicit opium were given on May 1 (`cal.1961-05-01.narcotics`).
+- XXV, doc. 172: the tabs, not printed there; Stevenson's June 26 notes are in XXII, doc. 34, which another run reads.
+- XXI, doc. 117: JCSM-409-61, June 15, and the text Nitze recommended on July 27.
+
+## *Cankao xiaoxi*, Mar. 1 and 2, 1960 (patch `2026-12-23-ckxx-1960-03-01-sonnet`; merger's copy, Dec. 24, 2026)
+
+### Sources not reached
+- The originals of the pieces the paper translates, for the primary cite: *Daily Mail* (Iddon), *Daily Telegraph*, *Daily Worker*, *Financial Times*, Feb. 24 to 26; *Wall Street Journal*, Feb. 15 and 16; Lippmann, *Washington Post*, Feb. 23; *Salzburger Volksblatt* (Schremke).
+- Nehru's statement of Feb. 29: Lok Sabha and Rajya Sabha Debates (`cal.1960-02-29.india-2`).
+- Khrushchev's Jakarta press conference of Feb. 29: the text, *Pravda* (`cal.1960-02-29.soviet-union`, `cal.1960-02-29.soviet-union-2`).
+
+### Names to settle
+- 沙佐诺 (Indonesian navy information chief), 小史密斯 (Inland Steel), 范海宁 (American Social Health Association), 宾逊 (*World-Telegram and Sun*), 韦佛 and 霍华德 (cancer research body), 泰罗 (London doctor), 根金斯, 董大成's own spelling: each entry carries a Check.
+
+## *Cankao xiaoxi*, Mar. 3-4, 1960 (patch `2026-12-23-ckxx-1960-03-03-sonnet`; merger's copy, Dec. 24, 2026)
+
+### Foreign
+- Santiago, Feb. 29-Mar. 1 (`cal.1960-02-29.latin-america-trip-8`, `cal.1960-02-29.latin-america-trip-7`, `cal.1960-03-01.latin-america-trip-7`): the reception, banquet and cultural institute remarks are known only from dispatches; look in the Public Papers, 1960-61.
+- Mar. 3, 1 (`cal.1960-02-29.india-12` and following): the originals of *Le Monde*, *L'Aurore*, the *Gazette de Lausanne*, the *Birmingham Post* and the Indian papers are not held.
+- Names the pages give only in Chinese, each with a Check on its entry: 团结报, 亨利·彭纳泽, 阿布吉达里, 布兰肯海麦尔, 汉弗莱斯, 科琴斯, 萨雷, 佐林, 戴维·威尔斯, 奥迪斯, 衣越艾卡.
+- Mar. 4, 4 (`cal.1960-03-04.taiwan`): the *Mainichi* correspondent's article is called only recent on the page; the Japanese original would give its day.
+## Cankao xiaoxi, Mar. 5 and 6, 1960 (cankao-xiaoxi-1960-03-05, Sonnet reader, merged Dec. 24, 2026)
+### Foreign
+- Mar. 6, 1: the Nepalese delegation's names are read from Chinese (`cal.1960-02-28.nepal`; Kathmandu, *Indian Express*, Feb. 28): look in the Gorkhapatra or the joint communiqué in March.
+- Mar. 5, 3: the Paris weekly 听众: its title and the article of Feb. 19.
+- Mar. 6, 2: the Indonesian papers 印度尼西亚火炬报, 独立报, 永恒日报 and 印度尼西亚群岛报, to be identified.
+- Mar. 5, 2: the Iraqi writer 艾明·阿瓦尔 in *al-Nida'* (`cal.1960-02-15.iraq-2`).
+### National
+- Mar. 5, 4: whether the Berkeley announcement of Jan. 2 (Reynolds, the Richardton meteorite) is of 1960 (`cal.1960-01-02.space`).
+
+## *Cankao xiaoxi*, Mar. 8, 1960 (patch `2026-12-23-ckxx-1960-03-07-sonnet`; merger's copy, Dec. 24, 2026)
+
+### Sources to read
+
+- The originals the paper digests, each a primary witness of its entry, none read: the Sunday Times, Mar. 6 (Fergusson's interview with Nehru); the Canadian Tribune, Mar. 7 (Gordon); the Daily Telegraph, Feb. 25; the New York Herald Tribune and the Scotsman, about Mar. 3 to 5 (Qassim); Newsweek, Feb. 15 (Montgomery); Al-Ahram, Jan. 30; Komunist, Feb. 25 and Mar. 3; Borba, Jan. 19; Politika, Feb. 5; Volksstimme, Jan. 26; Zhen Bao, Feb. 23; the Sunday Times, Feb. 21 (Hughes).
+- The People's Daily of about Mar. 4 (the article on United States China policy) and of Mar. 6 (the editorial on Khrushchev's tour).
+
+### Matters to check
+
+- The English titles of Boyd-Orr and Townsend's book, Montgomery's book and the Tibet Society booklets; the Spanish title of Magnien's book.
+
+## *Cankao xiaoxi*, Mar. 9-10, 1960 (patch `2026-12-23-ckxx-1960-03-09-sonnet`; merger's copy, Dec. 24, 2026)
+
+### Sources to read
+
+- The originals the paper digests, none held: the *Le Monde* series of Feb. 10-11 on Angola; the *New York Post*, "Behind the Shutters" (Feb. 5); Alphaeus Hunton in *New Age* (Jan. 28, Feb. 4) (Mar. 10, 4).
+
+### Matters to check
+
+- Mar. 9, 4: 晓波, head of the environmental cancer section of the U.S. National Cancer Institute, may be Wilhelm C. Hueper (from memory, not checked); the *Newsweek* interview of early January would settle it (`cal.1960-01-12.health-3`).
+- Mar. 10, 4: 威廉·薛曼 of the American Committee on Africa may be William Scheinman (from memory, not checked) (`cal.1960-03-07.angola`).
+
+## *Cankao xiaoxi*, Mar. 11-12, 1960 (patch `2026-12-23-ckxx-1960-03-11-sonnet`; merger's copy, Dec. 24, 2026)
+
+### Sources to read
+
+- India's third White Paper on the boundary, the primary record of Nehru's letter of Mar. 4; not held (`cal.1960-03-04.india-6`, `cal.1960-03-10.india-4`).
+- FRUS 1958-60 for the record and place of the chiefs of mission's conference of Mar. 14-17, which the page puts at Manila (`cal.1960-03-03.china-foreign`).
+
+### Matters to check
+
+- The UAR's "Foreign Minister Sabry": the page gives no given name; which Sabri led the Latin American mission is to be settled from a record (`cal.1960-03-07.egypt-4`).
+- Khrushchev's visit announced for Mar. 15-29: whether it was put off, from the public record of the visit (`cal.1960-03-10.france-4`).
+- Readings of the Japanese names (Iwanaga, Katayama, Yanase, Ikeda) want an authority (L5) (`cal.1960-03-08.china-bomb`, `cal.1960-01-06.japan-10`, `cal.1960-03-08.japan-2`).
+
+## *Cankao xiaoxi*, Mar. 13 and 15, 1960 (patch `2026-12-23-ckxx-1960-03-13-sonnet`; merger's copy, Dec. 24, 2026)
+
+### Matters to check
+- Names the pages give only in Chinese, written in characters with a Check: 阿里松 (Uruguay), 比洛里亚 (Venezuela), 胡·哈第曼 and 布鲁格曼 (on Strong's book), 巴斯卡劳 (All India Radio), 乌马尔·甘尼 (Indonesian air force), 乌维略斯 (Uruguay), 克菲, 布哈韦亚, and the Argentine paper 修养报. Look in the originals or other reports of the days.
+- He Jufan and Zheng Riying (Taiwan): the Latin forms are pinyin from the characters; the spellings they used are not found.
+- Mar. 13, 4: living costs in Uruguay "1950", probably 1959; the issue of *El País*.
+- Mar. 13, 3: Reuters' New Hampshire totals (42,969; 65,077): the certified canvass.
+
+## *Cankao xiaoxi*, Mar. 16 and 17, 1960 (patch `2026-12-23-ckxx-1960-03-16-sonnet`; merger's copy, Dec. 24, 2026)
+
+- Mar. 17, 4: the Algerian Provisional Government's statement of Mar. 14 at Tunis is known here only through reactions; its text is the primary witness.
+- Mar. 17, 1: Raghu Vira's Rajya Sabha speech on a coming Chinese bomb test in Xinjiang ("last week"): the Rajya Sabha debates.
+- Mar. 17, 2: *Yomiuri* and *Nihon Keizai* of Mar. 14 on the Yoshida-Sato-Ikeda meeting; FRUS 1958-60, XVIII, doc. 151.
+- Mar. 17, 4: Ibrahim's resignation was unconfirmed at Rabat; the date of its announcement is to be found.
+- Mar. 17, 1: Chen Cheng's report to the National Assembly: the Central Daily News text.
+
+## *Cankao xiaoxi*, Mar. 18 and 19, 1960 (patch `2026-12-23-ckxx-1960-03-18-sonnet`; merger's copy, Dec. 24, 2026)
+
+### Records
+- cal.1960-03-16.testing-8 (Eisenhower's news conference): read the Public Papers, 1960-61, 293 ff., for the wording on disarmament, China, Berlin and Nixon.
+- cal.1960-03-15.china (Chen Yi to Subandrio): the letter's text as published at Peking on Mar. 17 (*Renmin ribao*, Mar. 18).
+
+### Names not fully given
+- The Labour member Smith (Mar. 15), Lieutenant Eddy (Djakarta), Ponce and Videra (Cuban officers), the Burmese cabinet's names read from characters: Hansard, and the Cuban and Burmese press.
 ## Brezhnev, Rabochie i dnevnikovye zapisi, I, pp. 38-131 (brezh1a, a Sonnet reader, merged Dec. 23, 2026)
 - The calendar has no section for November 1971: the officers' service statute of Nov. 18, 1971 (w.brezhnev-rabochie-i-dnevnikovye, I, 122 n.65) is told in `cal.1967-10-12.defense-soviet-forces`; give it its own entry if a section is made.
 - No 1974 section: the Vilyui station's second stage, 1974-76 (I, n.121), told in `cal.1968-12.soviet-union-2`; give it its own entry if one is made.
@@ -5247,7 +5415,6 @@ Undated in the book, for another source:
 - FRUS 1964-68, XV, doc. 153: the day of McNamara's meeting with von Hassel (McNamara's May 1966 talks not searched): `cal.1966-06-14.west-germany`; the article in *Die Welt*, June 14, and the *New York Times* article of June 11, not read.
 - FRUS 1964-68, XXX, doc. 159: Sharp's temporary deployments of F-100s and F-4s to Taiwan; the loss of an APD under tow; the destroyer loan's authorization.
 - FRUS 1964-68, XXV, doc. 350: the $100 million commodity loan "announced by VP in Febr."; check against Humphrey's announcement, `cal.1966-02-10.south-asia-2` and after.
-### Names to settle
 - "Gardener" (FRUS 1964-68, IV, doc. 155, perhaps John W. Gardner, or a Gardiner); "Chadhury" (XXV, doc. 351, perhaps Chaudhuri); "Paliser" (XII, doc. 260, in no entry); Major General Johnson and Ambassador Chow (XXX, doc. 159); which General Harris (XXIX, pt. 2, doc. 70).
 ## FRUS June 23-27, 1966 (frus-1966-06-5, Sonnet and Haiku readers, merged Dec. 23, 2026)
 - Secto 35 from Canberra, June 29, the fuller account of Rusk's talk with Holt (cal.1966-06-27.australia-new-zealand). Central Files, POL AUSTL-US; cited by FRUS XXVII, doc. 14 n.1.
@@ -5570,24 +5737,18 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - The State officer who told Harman and Evron of the F-104 plans (XVIII, doc. 385; `cal.1967-01-26.jordan`).
 - The day in February 1967 of the arbitration agreement and the Congo's contract (XXIII, doc. 489 n.3; `cal.1967-02.congo`).
 - The day of Johnson's revision of Eugene Rostow's recommendations (XXV, doc. 418 nn.4-5; `cal.1967-01-27.india-and-china-food-2`).
-
 ## FRUS documents of Feb. 7-9, 1967 (frus-1967-02-2, Dec. 24, 2026)
-
 - Which Bundy sat with Wheeler on Feb. 9 (FRUS 1964-68, V, doc. 47 n.2; `cal.1967-02-09.vietnam-air-war-3`).
 - Who "Jack Fisher" is (XVII, doc. 126; `cal.1967-02-09.poland-4`).
 - Whether the advisers' Near East policy review of Feb. 10-11 met (XXI, doc. 18; `cal.1967-02-08.middle-east-2`).
 - Goldberg's Howard University speech, Feb. 10, 1967: text to be read, Department of State Bulletin, Feb. 27, 1967, 310-316 (XXXIII, docs. 408 n.2, 409 n.3; `cal.1967-02-10.vietnam`).
-
 ## FRUS documents of Feb. 13-14, 1967 (frus-1967-02-4, Dec. 24, 2026)
-
 - Telegrams 103125 and 110241 to Kinshasa (FRUS 1964-68, XXIII, doc. 490 n.2; see doc. 487); their dates are with doc. 487.
 - The day Feinberg asked for his appointment (XVIII, doc. 389 n.2): the President's Daily Diary.
 - The day of the Greek Crown Council that committed party leaders to the Toumbas-Caglayangil protocol (XVI, doc. 256).
 - The day Haile Selassie arrived in Washington (the Rusk and Rostow memoranda of Feb. 11 give Feb. 13).
 - The scientists' petition and letter on chemical and biological weapons (X, doc. 170 n.2): not found by the editors; The New York Times, Feb. 15, 1967, pp. 1, 16.
-
 ## FRUS documents of Feb. 10-12, 1967 (frus-1967-02-3, Dec. 24, 2026)
-
 - No notes of the meetings with Johnson of Feb. 10 and Feb. 11 (V, docs. 54 n.2, 57 n.5; `cal.1967-02-10.vietnam-sunflower-10`, `cal.1967-02-11.vietnam-sunflower-13`): the Johnson Library, Tom Johnson's and Jim Jones's notes.
 - No other record of Wheeler's talk with McNamara (V, doc. 62 n.2; `cal.1967-02-11.vietnam-air-war-6`).
 - The action program and the overt suggestions Talbot says follow: not declassified or not found (XVI, doc. 255; `cal.1967-02-11.greece`); Papakhelas, The Rape of Greek Democracy, pp. 276-281, not read.
@@ -5597,15 +5758,12 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - Brandt's documentation of Jan. 23 on the planned meeting with Khrushchev ([[w.dzd-iv-9]]).
 - Krone's diary of Jan. 1963, on the Chancellor and the meeting.
 ## Akten zur Auswärtigen Politik der Bundesrepublik Deutschland 1961, nos. 276-306 (order 1; aapd-1961-10, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/aapd-1961-10-sonnet.md)
-### Foreign
 - FRUS 1961-63, XIV, docs. 120-130 (doc. 129, the Aug. 26 meeting; doc. 130, Rusk and Grewe) and the Microfiche Supplement, doc. 146 (the instruction to Norstad, Aug. 28): not read.
 - DBPO III/VI, nos. 223, 296, 309 and 320: not read.
 - DDF 1961, II, the French record for Aug. 16-29: not read.
 - AAPD 1961, docs. 286, 289, 290 and 299 are outside this list.
 ## Documents diplomatiques français 1960, tome I, nos. 257-278 (order 1; ddf-1960-1k, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/ddf-1960-1k-sonnet.md)
-### National
 - Alphand, dispatch 1557/EU, June 16, 1960, on Kennedy (p. 839): `cal.1960-06-16.elections-1960-nomination-2`.
-### Foreign
 - L'Année politique 1960 for Fort-Lamy (p. 351), the independence talks (pp. 359-360), the Six and the Seven (pp. 500-504), the Soviet and Chinese polemic (pp. 510-511).
 - Records not reproduced: Rabat telegrams 2906-2910 and 3087-3089; Moscow telegrams 408-410, 756-763 and 2411-2414; Quai d'Orsay telegrams 3430-3431 and 3444-3449; the Europe direction's note of Nov. 23, 1959.
 - Bangkok dispatch 143/AS-O, June 28 (printed as no. 306, not this run's).
@@ -5623,3 +5781,155 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - cal.1962-09.soviet-union-leadership: Brezhnev's Yugoslav visit is Sept. 24-Oct. 4 (Qian); DDF, II, no. 118, 328 n.3 gives Sept. 29-Oct. 4.
 - DDF, II, no. 147, 404-05 dates the choice between Khrushchev's two letters Oct. 28.
 - DDF, II, no. 142, 378-79 has "the Spanish government" where the Moroccan seems meant.
+## FRUS documents of July 1-5, 1961 (`notes/frus-reading/1961-07-1.tsv`; frus-1961-07-1, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1961-07-1-sonnet.md)
+- cal.1960-04-13.vietnam-pacification: Thompson's report was not found by FRUS; Wood's summary (dated April 4, no year) is in the Viet-Nam Working Group files, Lot 66 D 193.
+- The talk of Rostow and Wood (I, 80) has no determined day.
+- Kissinger's talk with Adenauer of May 18: airgram G–1278, May 19, Central Files, 375/5–1961.
+- De Gaulle's reply of July 6 to Kennedy (XIII, 232 n.2): Mémoires d'espoir, Le Renouveau, p. 272.
+- Krulak's visit (III, 207): the days of the places visited are not given; the Military Assistance Command's answers were not found.
+
+## FRUS documents of July 5-10, 1961 (`notes/frus-reading/1961-07-2.tsv`; frus-1961-07-2, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1961-07-2-sonnet.md)
+
+- Foreign: FRUS 1961-63, XXII, doc. 39, and XXIII, doc. 414: telegrams 715 (to Taipei) and 5 (from Taipei) and Sarit's message of June 4 (not found) are unprinted there; the Supplement and NSF files (`cal.1961-06-30.taiwan`, `cal.1961-07-01.taiwan`, `cal.1961-06-04.thailand`).
+- Foreign: FRUS 1961-63, IX, doc. 46 n.3: no record found of Strauss's visit due July 14 (`cal.1961-07-09.west-germany`).
+- To settle: `cal.1961-07-05.west-germany-2`: Rusk writes of "our meeting yesterday" (July 8); doc. 46 n.0 dates the President's request July 5.
+- To settle: `cal.1961-05-19.latin-america-3`: Berle's July 7 report says the Defense draft went to the NSC; `cal.1961-06-28.latin-america` has memoranda indicating it did not.
+
+## FRUS documents of July 10-13, 1961 (`notes/frus-reading/1961-07-3.tsv`; frus-1961-07-3, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1961-07-3-sonnet.md)
+
+- `cal.1961-07-12.pakistan`, `cal.1961-07-13.pakistan`: the memoranda of the July 12 and 13 Kennedy-Ayub talks, and of Johnson's July 15 talk with Ayub (Kennedy Library, NSF, Countries Series, Pakistan).
+- `cal.1961-06-12.jordan`, `cal.1961-06-24.lebanon`: the replies, telegram 1154 from Amman and telegram 4 from Beirut (Central Files 611.80).
+- `cal.1961-07-20.testing-2`: McCloy's telegram 205 (Central Files 600.0012/7-2061).
+- `cal.1961-07-11.vietnam-3`: FRUS 1961-63, I, doc. 90.
+- `cal.1961-07-10.law-of-the-sea`: the closing day of the Canberra Meeting.
+- `cal.1960-03-29.defense-soviet-forces`: NIE 11-3-60 itself not read.
+
+## FRUS documents of July 13-17, 1961 (`notes/frus-reading/1961-07-4.tsv`; frus-1961-07-4, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1961-07-4-sonnet.md)
+
+### Sources not reached or unread
+- cal.1961-07-14.philippines-2: Dungan's note to Rostow and Edwards's letter to Dungan are not found (XXIII 355 n.1).
+- cal.1961-07-17.philippines: no account of the MacArthur lunch of July 20 found (XXIII 354 n.0).
+- cal.1961-07-14.latin-america-brazil: Quadros's letter not found (XII 211 n.3).
+- cal.1961-07-12.berlin-and-vienna-13 and cal.1961-07-17.berlin-and-vienna-4: Bowles's memorandum (762.0221/7-1261) and Rostow's (Kennedy Library; The Diffusion of Power, 230) unread.
+- cal.1961-07-14.congo-2: the Nyerere-Rusk memorandum (planned for FRUS 1961-63, XXI).
+- cal.1961-07-14.soviet-union-2: Rusk's statement to the Senate Foreign Relations Committee (FRUS XXV 124 n.4) not read here.
+
+### Figures and facts to check
+- cal.1961-07-14.berlin-and-vienna-12: the day of the Coordinating Group meeting (XIV 69 n.2) and which Johnson chaired.
+- cal.1961-08-06.soviet-union-2: the day of the Bureau of Economic Affairs memorandum (V 106).
+
+## FRUS documents of July 17-18, 1961 (`notes/frus-reading/1961-07-5.tsv`; frus-1961-07-5, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1961-07-5-sonnet.md)
+
+### Records to read
+
+- The ISA and Joint Chiefs drafts of the Basic National Security Policy, July 1961 (RG 330, FRC 65 A 3464; JCS 2101/436 and 2101/440): `cal.1961-07.defense`, `cal.1961-07-05.defense`.
+- JCSM-486-61 of July 18, the harassing actions left with the President: `cal.1961-07-18.berlin-and-vienna-5`.
+- FRUS 1961-63, XIV, 216-17, for Poole's account of the July 18 meeting: already a To check on `cal.1961-07-18.berlin-and-vienna-3`.
+
+### Days, places and names to find
+
+- The day of the fight in the Plaine des Joncs: `cal.1961-07-18.vietnam-operations`.
+- The day of the review's deferral: Kitchen on July 21 has McNamara's decision already taken, Poole dates it Aug. 7: `cal.1961-07-21.defense`, `cal.1961-08-07.defense`.
+- Who Morris is, to whom Phoumi spoke (XXIV 137): `cal.1961-07-18.laos-2`.
+- The person given Johnson's terms by telephone, not declassified (XXI 352 n.2): `cal.1961-07-18.angola`.
+
+## FRUS documents of July 19-22, 1961 (`notes/frus-reading/1961-07-6.tsv`; frus-1961-07-6, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1961-07-6-sonnet.md)
+
+### Sources not reached or unread
+
+- cal.1961-07-27.berlin-and-vienna-3: what Rusk said of Korea on July 27 (*American Foreign Policy: Current Documents*, 1961, 483; XXII 237 n.2).
+- cal.1961-07-21.laos-2: Rostow's tabs on Laos (XXIV, docs. 137-139); the date of the Staley report (*United States-Vietnam Relations*, book 11, 182-209).
+- cal.1961-07-19.berlin-and-vienna-10: Rusk's talking paper on the Berlin political scenario, "not further identified" (XIV 76 n.5).
+- The witness x.1961-07-19.bundy-to-kennedy-july-19-1961 (XIV, doc. 76) stands unread in sources/witnesses/1961.yaml, though the document is read.
+
+### Figures and facts to check
+
+- cal.1961-07-20.middle-east: which Morgan (Policy Planning) and which Jones (IO) (XVII, doc. 88).
+- cal.1961-07-20.transition-and-staff: which Roger Jones; the editors' list gives Thomas O. Jones (XXV, doc. 31).
+
+## FRUS documents of July 22-25, 1961 (`notes/frus-reading/1961-07-7.tsv`; frus-1961-07-7, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1961-07-7-sonnet.md)
+
+### Sources not reached or unread
+
+- FRUS 1961-63, XXIII, doc. 415 n.2: Steeves's final paper of July 28 (FRUS 1961-63, I, 250-51) is a source still to read; `cal.1961-07-28.laos`, and whether `cal.1961-07.vietnam` (Reeves, 220, month only) is the same paper.
+- FRUS 1961-63, XXI, doc. 169: Yost's statement and the Turkish draft of July 29, *American Foreign Policy: Current Documents, 1961*, 741-42; `cal.1961-07-29.tunisia-2`.
+- FRUS 1961-63, XXIII, doc. 416: the Bowen Mission's 180-page study, Kennedy Library, NSF, Countries, Thailand; `cal.1961-08-01.thailand`.
+- FRUS 1961-63, XXIV, doc. 142: two pages and a two-page attachment not declassified; Central Files, 751J.5/7-2261.
+- FRUS 1961-63, XXV, doc. 174: Tabs A-C not printed; Kennedy Library, NSF, Subjects, United Nations (General), Box 310.
+- The telegrams, memoranda and letters the footnotes cite and do not print are in each entry's "To check:" or in the witness file.
+
+### Figures and facts to check
+
+- cal.1961-08-01.thailand: FRUS prints "Howard E. Bowen of Grinnell"; whether this is Howard R. Bowen, the college's president (XXIII, doc. 416).
+
+## FRUS documents of July 26-28, 1961 (`notes/frus-reading/1961-07-8.tsv`; frus-1961-07-8, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1961-07-8-sonnet.md)
+
+### Sources not reached or unread
+
+- FRUS 1961-63, XIV, 231-34: McCloy and Khrushchev on Berlin, Germany and Laos (To check on `cal.1961-07-26.berlin-and-vienna`).
+- McCloy-Khrushchev memorandum of conversation, July 31, 25 pages, Kennedy Library, ACDA General 7/11/61-7/31/61: not printed.
+- *Documents on Disarmament, 1961*, 267-269: the Soviet draft statement of principles.
+- *Declassified Documents*, 1984, 2753 (part of XIV, doc. 82) and 1978, 68A (Taylor's airlift memorandum): not read.
+- The U/FW memorandum attached to Vallon's (X-XII, microfiche supp., doc. 183) is not printed with it.
+- FRUS 1961-63, VII, doc. 46 (Bundy, July 28) and XXV, doc. 35 (Bowles, July 28): on the list 1961-07-9; XXIV, doc. 145 (Rostow, July 25): on the list 1961-07-7.
+
+### Figures and facts to check
+
+- FRUS 1961-63, XXIV, doc. 147 dates the Steeves report June 28; doc. 108 of I has it July 28 (`cal.1961-07.vietnam`, the paper the lead under 1961-07-7 asks about).
+- FRUS 1961-63, VII, doc. 45 says Rusk chose the first course; the telegram (microfiche supp., doc. 21) chooses the second.
+- FRUS 1961-63, XIV, doc. 82's list of persons gives Allen Dulles for John Foster Dulles.
+
+## FRUS documents of July 28-31, 1961 (`notes/frus-reading/1961-07-9.tsv`; frus-1961-07-9-sonnet; notes/book-checks/frus-1961-07-9-sonnet.md)
+
+- cal.1961-07-31.united-nations-2: a memorandum on U.S.-Chinese cooperation in Southeast Asia from Chen Cheng's visit is not printed in the volume; FRUS 1961-63, XXII, doc. 45 n.0 says to see the microfiche supplement.
+- cal.1961-07-28.taiwan: the text of Chiang's letter of July 28; the same supplement.
+- cal.1961-03-28.vietnam-3: FRUS 1961-63, I, doc. 109 n.2, for the substance of Rusk's memorandum of Mar. 28.
+
+## FRUS documents of Aug. 1-3, 1961 (`notes/frus-reading/1961-08-1.tsv`; frus-1961-08-1-sonnet, merged Dec. 24, 2026; notes/book-checks/frus-1961-08-1-sonnet.md)
+
+### Sources not reached or unread
+
+- Records behind FRUS 1961-63 notes, registered as witnesses, not read: the memoranda of the Rusk-Chen Cheng breakfast and 4 p.m. talk (Central Files 611.93/8-161, 303/8-161; `cal.1961-08-01.taiwan`, `-2`); CW-1777, the Taiping proposal (`cal.1961-08-25.taiwan`); the Special Group minutes of Aug. 3 and Parrott's memorandum of Aug. 4 (`cal.1961-08-03.cuba`, `cal.1961-08-04.cuba`); the Working Group report (Conference Files, CF 1945); Kohler's telegrams (762.00/7-2861 to 8-461); Chayes's oral history (Kennedy Library); Djakarta telegrams 127, 234, 239 (`cal.1961-08-03.west-new-guinea`, `cal.1961-08-08.west-new-guinea`).
+- FRUS 1961-63, X-XII, microfiche supp.: the July 17 CIA paper on Cuba.
+- FRUS 1961-63, XIV, 309-316, 333-334, 347-349, 352-389: the records behind the editorial notes V, docs. 111 and 112.
+
+## FRUS documents of Aug. 3-7, 1961 (`notes/frus-reading/1961-08-2.tsv`; frus-1961-08-2-sonnet, merged Dec. 24, 2026; notes/book-checks/frus-1961-08-2-sonnet.md)
+
+### Foreign
+
+- cal.1961-08-06.vietnam: Kennedy's letter to Diệm, FRUS 1961-63, I, doc. 114, is in the same text file but on no list read here.
+- cal.1961-04-16.china-leadership-2: Bowles's "U Nu's April visit to Peking" (FRUS 1961-63, XXIII, doc. 48, n.1); the calendar has U Nu in Yunnan that April. Check the visit meant; no cite added.
+- cal.1961-07-26.berlin-and-vienna: Dean refers to a McCloy-Khrushchev conversation on testing (FRUS 1961-63, VII-IX, microfiche supp., doc. 24); McCloy's record of the Black Sea talks would show whether it is that one.
+
+### National
+
+- cal.1961-08-05.testing: the McCloy draft of July 28 on disarmament (FRUS 1961-63, XXV, doc. 177, n.4, "presumably"); FRUS 1961-63, VII, for the text.
+- cal.1961-08-05.berlin-and-vienna-11: the Acheson report on Berlin strategy, FRUS 1961-63, XIV, doc. 89 (XXV, doc. 177, n.8), and Secto 18 of Aug. 7, 762.00/8-761 (n.7), not read.
+
+## FRUS documents of Aug. 7-9, 1961 (`notes/frus-reading/1961-08-3.tsv`; frus-1961-08-3-sonnet, merged Dec. 24, 2026; notes/book-checks/frus-1961-08-3-sonnet.md)
+
+### Foreign
+- Telegram 117 from Montevideo, Aug. 9, 1961, the text of the Tragen-Cox memorandum on Venezuela (FRUS 1961-63, XII, doc. 21 n.2; cal.1961-06-12.latin-america-venezuela).
+- The memorandum of Kennedy and Balewa, July 25, 1961, printed in FRUS 1961-63, XXI (XX, doc. 94 n.2; cal.1961-07-25.nigeria).
+
+### National
+- Seaborg, *Kennedy, Khrushchev and the Test Ban*, 71-76, on test readiness after the Aug. 8 NSC meeting (VII, doc. 53 nn.0, 3; cal.1961-08-08.testing-10).
+
+## FRUS documents of Aug. 9-12, 1961 (`notes/frus-reading/1961-08-4.tsv`; frus-1961-08-4-sonnet, merged Dec. 24, 2026; notes/book-checks/frus-1961-08-4-sonnet.md)
+
+### Foreign
+- Behind "To check:" in the entries: Despatch 10 from Seoul (cal.1961-06-29.korea); the Iran Task Force's summary and NEA study of Aug. 10 (cal.1961-08-10.iran); Bonn telegram 286 (cal.1961-08-07.east-germany); Leopoldville telegram 277 (cal.1961-08-03.congo-7); the Tempelsman memoranda of July 26 and Aug. 9 (cal.1961-07-26.congo-7, cal.1961-08-09.congo).
+- The bracketed omissions of FRUS 1961-63, XIV, doc. 102 (trade promotion; national attitudes to Berlin), not printed (cal.1961-08-09.berlin-and-vienna-2).
+
+### National
+- Behind "To check:" in the entries: the Saudi status report, NSAM 73 and Battle's memoranda of Sept. 28 and Oct. 9 (cal.1961-08-18.saudi-arabia to cal.1961-10-09.saudi-arabia); McGhee's paper (cal.1961-08-14.transition-and-staff); Bell's draft of Aug. 9 (cal.1961-08-09.transition-and-staff); McNamara to Lemnitzer, Aug. 1 (cal.1961-08-01.laos-3); Rostow's patrol-force memorandum (cal.1961-08-09.laos-2).
+- "World Opinion of Southeast Asia", State's undated statement (FRUS 1961-63, XXIV, doc. 159 n.3), not printed (cal.1961-08-11.laos-4).
+
+## FRUS documents of Aug. 12-16, 1961 (`notes/frus-reading/1961-08-5.tsv`; frus-1961-08-5-sonnet, merged Dec. 2026; notes/book-checks/frus-1961-08-5-sonnet.md)
+
+### Foreign
+- Murrow's telegram of about Aug. 14 to the White House (cal.1961-08-14.berlin-and-vienna-25, "Check"): no copy found; Cates, *The Ides of August*, 348-49; Dulles, *The Wall*, 68.
+- Cates, *The Ides of August*, 366-69 and 376-77, gives other accounts of the Bonn meeting of Aug. 14 and the Washington meeting of Aug. 15 (XIV 106 n.2, 113 n.2); not read.
+- Beam's full report of the 106th Warsaw meeting, airgram A-116 of Aug. 18 (cal.1961-08-15.china): Department of State, Central Files, 611.93/8-1861.
+- The body of Bonsal's paper on Morocco (cal.1961-08-14.morocco) is not printed: Central Files, 611.71/8-1461.
+- NIE 14.3/53-61, Aug. 15 (cal.1961-08-16.vietnam): conclusions in *United States-Vietnam Relations*, Book 11, 245-46; not read.
