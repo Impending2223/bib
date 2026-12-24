@@ -49,3 +49,7 @@ Told now: Talbot's assessment of Feb. 11 (XVI 264, para 7; words on cal.1967-02-
 Split for length: vietnam-support-3, vietnam-pause-3, west-germany-4. Hamilton is Edward K. Hamilton (FRUS persons, XXIII 493). Morris: Brewster H. Morris, his tag kept (FRUS 1969-76, XL: Minister in Berlin). Polansky: not in XV's persons; Check in the entry.
 
 After the merge: take "To check: FRUS 1964-68, XXVII, doc. 342" out of cal.1967-03-22.thailand, now read.
+
+## Merged (Dec. 24)
+
+The 45 duplicate flags on the run's entries: each pair two units, kept. "To check: XXVII, doc. 342" taken out of cal.1967-03-22.thailand. People rows out: naji-talib, bibiano-f-osorio-tafall (jagjivan-ram was out already). Witnesses folded (60 rows). Leads copied to notes/leads.md; no press lines.

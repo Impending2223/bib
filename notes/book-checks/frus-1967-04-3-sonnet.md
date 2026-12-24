@@ -26,6 +26,13 @@ None of the 24 documents was cited in the calendar before this patch.
 | U Thant's earlier call for a cease-fire | V, doc. 133 n.2 | already in the tree (cal.1967-03-14.vietnam) |
 | Ojukwu's talk with Mathews; Lagos telegram 7981 | XXIV, docs. 379 (ref.), 380 n.2 | the 04-2 reader's document |
 
+## Merger's mends (before the merge)
+
+- cal.1967-04-13.middle-east and -2 held FitzGerald's guidelines (XXXIII, doc. 264) under NIE 30-67's cite; rewritten from XVIII, doc. 404. cal.1967-04-14.intelligence and -2 take the fuller lines.
+- Parent threads taken out of `also`; lines mended against the text (Greece, Yugoslavia, Nigeria, Chile, McGhee, Trueheart, Rielly, South West Africa, Bator, Dominican Republic); FRUS and tree keys for Đilas, Tomic, Frei.
+- cal.1967-04-19.vietnam-saigon (Apr. 19): V, doc. 133 n.3 gives Apr. 18; Check added, date kept.
+- cal.1967-04-17.vietnam (Apr. 17): V, doc. 134, of Apr. 15, reports Nixon's call as past; Check added.
+
 ## Leads
 
 - Current Documents 1967, 911-14, 924-25 (Canada's proposal, the truces); Current Documents 1966, 583-87 (South West Africa).

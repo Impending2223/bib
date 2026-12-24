@@ -281,6 +281,8 @@ ops:
       tags:
       - name:faisal-ibn-abd-al-aziz-al-saud
       - name:eilts-hermann-f
+      follows:
+      - cal.1967-04-07.middle-east-yemen
 - add:
     entry:
       id: cal.1967-04-07.middle-east-yemen-2
@@ -683,6 +685,8 @@ ops:
       - name:johnson-lyndon-b
       - name:rusk-dean
       - name:foster-william-c
+      follows:
+      - cal.1967-04-06.testing-npt
 - add:
     entry:
       id: cal.1967-04-08.testing-npt-2
@@ -969,6 +973,8 @@ ops:
       - name:johnson-lyndon-b
       - name:mcnamara-robert-s
       - ok:fields-place
+      follows:
+      - cal.1967-04-05.iraq
 - add:
     entry:
       id: cal.1967-04-06.iraq-3
@@ -1072,6 +1078,8 @@ ops:
       - name:mueenuddin
       - name:nehru-braj-kumar
       - name:gandhi-indira
+      follows:
+      - cal.1967-04-05.south-asia
 - add:
     entry:
       id: cal.1967-04-07.pakistan-2
@@ -1190,6 +1198,8 @@ ops:
       - name:pirzada-sharifuddin
       - name:pahlavi-mohammed-reza
       place: new-delhi
+      follows:
+      - cal.1967-04-05.south-asia
 - add:
     entry:
       id: cal.1967-04-10.india-3
@@ -2236,3 +2246,17 @@ ops:
       n: '[FRUS 1964–68, XIII, doc. 171](https://history.state.gov/historicaldocuments/frus1964-68v13/d171) (the April meeting, as Rusk and McNamara recount it, calling it the first real allied appreciation of the problems of using nuclear weapons). Made public: FRUS 1964–68, XIII (1995). See [[cal.1966-02-18.europe-and-the-alliance-2]]. FRUS 1964–68, XIII, doc. [246](https://history.state.gov/historicaldocuments/frus1964-68v13/d246) (para. 5) gives the London meeting of Apr. 28–29.'
     settles:
     - 'Check: the days and place of the meeting.'
+- edit:
+    id: cal.1967-04-05.iraq
+    base: 04c97190
+    set:
+      n: '[FRUS 1964–68, XXI, doc. 190](https://history.state.gov/historicaldocuments/frus1964-68v21/d190). Sent 12:32 p.m. Made public: FRUS 1964–68, XXI (2000). To check: Baghdad 1719, Apr. 5 (cited by FRUS 1964–68, XXI, doc. 190 n. 2). Names: Strong, Aref. The meeting took place (FRUS 1964–68, XXI, doc. [191](https://history.state.gov/historicaldocuments/frus1964-68v21/d191)).'
+    settles:
+    - 'Check: whether the Apr. 6 meeting took place.'
+- edit:
+    id: cal.1967-04-05.south-asia
+    base: 8ac33267
+    set:
+      n: '[FRUS 1964–68, XXV, doc. 433](https://history.state.gov/historicaldocuments/frus1964-68v25/d433) (drafted by Spain, Laingen and Heck; approved by Rusk). Sent 9:14 a.m. Made public: FRUS 1964–68, XXV (2000). Names: Locke, Ayub, Bowles. Locke saw Ayub Apr. 7 (FRUS 1964–68, XXV, doc. [435](https://history.state.gov/historicaldocuments/frus1964-68v25/d435)).'
+    settles:
+    - 'Check: that the Apr. 7 meeting took place.'

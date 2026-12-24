@@ -4697,3 +4697,18 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 
 - The Chung-Rusk and Kim-McNamara memoranda of Mar. 15 (XXIX, pt. 1, doc. 111, an editorial note; `cal.1967-03-15.korea`, `cal.1967-03-15.japan-and-korea-korean-troops-2`), not read.
 - The unprinted telegrams and memoranda behind "To check:" in the entries of the run, each in the witness registry; none read.
+
+## FRUS documents of Mar. 25-31, 1967 (frus-1967-03-5, Dec. 24, 2026)
+
+- The barrier's code names (Prairie Fire, Muscle Shoals, Dye Marker) and the first site in northeastern Quang Tri, as the volume quotes the Joint Chiefs' history (V, doc. 121): a later account to weigh as a gloss on `cal.1967-03-13.vietnam-barrier`.
+- Jidda telegrams 3391 (Feb. 20) and 3473 (Feb. 25), RG 59, POL 27 YEMEN (XXI, doc. 429 nn.3-4): their content is not given (`cal.1967-03-28.middle-east-yemen-2`).
+- Ten lines not declassified in McConaughy's account of the talk with Wei (XXX, doc. 346 para. 6; `cal.1967-03-29.mongolia-2`).
+- The unprinted records behind "To check:" in the entries of the run, each in the witness registry; none read.
+
+## FRUS documents of Mar. 18-24, 1967 (frus-1967-03-4, Dec. 24, 2026)
+
+- Helms's enclosed article by "Sherman", "written some time back" (X, doc. 175; not found by the editors; `cal.1967-03-18.testing-missile-talks`): no date even to the year. CIA, Studies in Intelligence.
+- The DOD paper "for use on the Hill" and the AID/W memorandum Martin answers (XXVII, doc. 343): not identified (`cal.1967-03-23.thailand`).
+- EKN 1398 (XVI, doc. 263): not found (`cal.1967-03-21.cyprus-3`).
+- Polansky of the Berlin mission (XV, doc. 204; `cal.1967-03-17.west-germany`): first name not given; perhaps Sol Polansky.
+- The unprinted telegrams and memoranda behind "To check:" in the entries of the run, each in the witness registry; none read.
