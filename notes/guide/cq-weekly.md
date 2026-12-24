@@ -36,6 +36,7 @@ note: 'CQ dates the veto of the pay raise June 29; the message is of June 30.'
 ## Entries
 
 - **Race previews and forecasts** (the candidates in each State, the ratings of each race): a parent entry for each State, and a subentry (`part_of:`) for each race in it, Senate, Governor, each House district. The parent states what is true of the State as a whole; the race's candidates, *CQ*'s account of them and its rating go in the subentry. Not a table. How parents and subentries are written: `entries.md`, "Standing conditions and subentries".
+- **Polls** (*CQ*'s own of editors, delegates and Members, and those it reports): in the line, never a table (the owner, Dec. 23, 2026). The figures are given whole: who was asked and when, how many answered, each figure as printed, with the earlier poll's and the regions' where the page sets them beside. A poll of many parts gets a subentry or a part for each.
 - **Tables whose matter has a home already** (roll calls, committees, appropriations, primaries, returns): `committees.md`, `rosters-elections.md`, `budgets-bills.md`, `primaries.md`, `elections.md`, `governors.md` say where it goes.
 - Any other long table: set it out in entries, and say in the report that it might make a table.
 
