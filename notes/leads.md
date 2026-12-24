@@ -4064,3 +4064,9 @@ Undated in the book, for another source:
 - Dilworth's "$4 million" more FHA authority (p. 947) may be billion: check against the hearing.
 - CQ dates Nixon's letters on mutual security May 22 (p. 943); the calendar has May 19, from FRUS 1958-60, IV, doc. 258, which says released May 23.
 - The day of General White's supersonic-transport testimony is not given (p. 945).
+
+## CQ Weekly Report, June 3, 1960 (Sonnet reader, merged Dec. 24, 2026)
+
+- The Alabama runoff's elector places (CQ p. 964; cal.1960-05-31.alabama-al): the State's returns.
+- The day of Bonsal's return (CQ p. 968 gives Mar. 21; cal.1960-03-20.cuba): the record.
+- CQ spells one Kansas City grain man both "Thies" and "Theis" (p. 980; cal.1960-05-26.farm-2): the hearing for the spelling.

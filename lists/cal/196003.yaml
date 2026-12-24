@@ -662,7 +662,7 @@ entries:
     date: '1960-03-01'
     thread: elections-1960-primaries
     c: Kennedy says he will not enter a delegate slate against Gov. Brown in California unless other slates are entered.{1} He says he will respect Brown's favorite-son status in the interests of party unity.{2}
-    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 347. [[w.cq-weekly-report]], May 27, 1960, 928. Check: CQ, May 27, 1960, 928, dates Kennedy''s statement Mar. 2. Names: Kennedy, Brown. Check: CQ, 363, says he announced it on Mar. 2.'
+    n: '[[w.cq-weekly-report]], Mar. 4, 1960, 347. [[w.cq-weekly-report]], May 27, 1960, 928. Names: Kennedy, Brown. Check: the day; CQ has Mar. 1 at 347, Mar. 2 at 363 and 928.'
     src:
       c: 5c4fe641
       rows:
@@ -6357,6 +6357,21 @@ entries:
     c: Gathings's House cotton subcommittee holds a day of hearings on the cotton export subsidy.
     n: '[[w.cq-weekly-report]], Apr. 22, 1960, 676. Names: Gathings.'
     tags: [name:gathings-ezekiel-c]
+  - id: cal.1960-03-08.economy-2
+    when: Mar. 8
+    date: '1960-03-08'
+    place: washington
+    thread: economy
+    c: House Ways and Means reports H.R. 10087 (H. Rept. 1358), letting firms with holdings in more than one foreign country take an over-all foreign tax credit limit in place of the per-country one.
+    n: '[[w.cq-weekly-report]], June 3, 1960, 957.'
+  - id: cal.1960-03-08.trade-2
+    when: Mar. 8
+    date: '1960-03-08'
+    place: washington
+    thread: trade
+    also: [congress]
+    c: Senate Foreign Relations reports the Beirut Agreement on the international circulation of educational, scientific and cultural visual and auditory materials (Executive V; Exec. Rept. 4).
+    n: '[[w.cq-weekly-report]], June 3, 1960, 959.'
   - id: cal.1960-03-09.sit-ins
     when: Mar. 9
     date: '1960-03-09'
@@ -13442,14 +13457,19 @@ entries:
     place: washington
     thread: cuba
     also: [farm, trade]
-    c: 'Bennett introduces the Administration''s sugar bill, S. 3210, extending the 1956 Act four years to Dec. 31, 1964: standby presidential power to cut any foreign quota but the Philippines''; 200,000 tons more to U.S. producers and less to foreign, 96 percent of them Cuba''s; Puerto Rican and Virgin Islands deficits 96 percent to Cuba; cuts for foreign countries unable to meet quotas, which the Administration says bars dumping; and new procedures among U.S. producers.{1} The bill goes to Finance.{2}'
-    n: '[[w.cq-weekly-report]], Mar. 18, 1960, 438–439 (the Act due to expire Dec. 31). [[w.cq-weekly-report]], Mar. 25, 1960, 493. Names: Wallace Bennett.'
+    c: 'Bennett introduces the Administration''s sugar bill, S. 3210, extending the 1956 Act four years to Dec. 31, 1964: standby presidential power to cut any foreign quota but the Philippines'';{3} 200,000 tons more to U.S. producers and less to foreign, 96 percent of them Cuba''s; Puerto Rican and Virgin Islands deficits 96 percent to Cuba; cuts for foreign countries unable to meet quotas, which the Administration says bars dumping; and new procedures among U.S. producers.{4} The bill goes to Finance.{2} Co-sponsors: Allott, Church, Fong, Young of North Dakota and Dworshak; its critics, CQ says, faulted the nearly all-Republican sponsorship and the President''s discretion over quotas.{5}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: '[[w.cq-weekly-report]], Mar. 18, 1960, 438–439 (the Act due to expire Dec. 31). [[w.cq-weekly-report]], Mar. 25, 1960, 493. [[w.cq-weekly-report]], June 3, 1960, 970; [[w.cq-weekly-report]], June 3, 1960, 970–971. Names: Wallace Bennett, Allott, Church, Fong, Young, Dworshak.'
     src:
-      c: d438b6a7
+      c: 1f0cc3e7
       rows:
         - 'w.cq-weekly-report Mar. 18, 1960, 438–439: ?'
         - 'w.cq-weekly-report Mar. 25, 1960, 493: 2'
-    tags: [name:bennett-wallace-f]
+        - 'w.cq-weekly-report June 3, 1960, 970: 3'
+        - 'w.cq-weekly-report June 3, 1960, 970–971: 5'
+    tags: [name:bennett-wallace-f, name:allott-gordon-l, name:church-frank, name:fong-hiram-l, name:young-milton-r, name:dworshak-henry-c]
   - id: cal.1960-03-16.cuba-12
     when: Mar. 16
     date: '1960-03-16'
@@ -13962,6 +13982,15 @@ entries:
     c: Frank Grumman, an RCA Communications radio operator and member of the American Communications Association, is convicted of contempt of Congress for refusing in 1957 to answer the House Un-American Activities Committee on alleged Communist activity.
     n: '[[w.cq-weekly-report]], Apr. 15, 1960, 632. Names: Grumman. Check: the court and place.'
     tags: [name:frank-grumman]
+  - id: cal.1960-03-16.cuba-14
+    when: Mar. 16
+    date: '1960-03-16'
+    place: washington
+    thread: cuba
+    also: [farm]
+    c: 'Agriculture reports that Cuba''s land reform and other acts of the Castro government discouraging foreign investment will ultimately hurt its position as the world''s leading sugar producer. CQ: its drive to industrialize may hurt it as a sugar producer too.'
+    n: '[[w.cq-weekly-report]], June 3, 1960, 971. Names: Castro.'
+    tags: [name:castro-fidel]
   - id: cal.1960-03-17.cuba
     when: Mar. 17
     date: '1960-03-17'
@@ -17307,8 +17336,13 @@ entries:
     date: '1960-03-20'
     place: havana
     thread: cuba
-    c: Bonsal returns to his post at Havana.
-    n: '[FRUS 1958–60, VI, doc. 490](https://history.state.gov/historicaldocuments/frus1958-60v06/d490) n.1 ("Bonsal returned to Havana on March 20"). See [[cal.1960-03-18.cuba-4]]. Names: Bonsal.'
+    c: 'Bonsal returns to his post at Havana.{1} CQ: the decision to let him return sets off a storm in Congress.{2}'
+    n: '[FRUS 1958–60, VI, doc. 490](https://history.state.gov/historicaldocuments/frus1958-60v06/d490) n.1 ("Bonsal returned to Havana on March 20"). [[w.cq-weekly-report]], June 3, 1960, 968. Check: CQ (June 3, 1960, 968) gives Mar. 21 for the return. See [[cal.1960-03-18.cuba-4]]. Names: Bonsal.'
+    src:
+      c: 0c0138ef
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d490: 1'
+        - 'w.cq-weekly-report June 3, 1960, 968: 1, 2'
     tags: [ok:fields-time, name:bonsal-philip-w, a:place:havana]
   - id: cal.1960-03-20.berlin-and-vienna
     when: Mar. 20
@@ -26212,13 +26246,17 @@ entries:
     place: washington
     thread: united-nations
     also: [congress, civil-rights-bill]
-    c: Senate Foreign Relations votes 9–8, on Hickenlooper's motion, to put off indefinitely S. Res. 94, repealing the Connally Amendment on the World Court's jurisdiction. Fulbright would not be surprised at another vote before adjournment; the civil-rights battle made members reluctant to take up "another highly emotional issue."
-    n: '[[w.cq-weekly-report]], Apr. 1, 1960, 592. [[w.cq-weekly-report]], Apr. 22, 1960, 662. Names: Fulbright, Hickenlooper.'
+    c: Senate Foreign Relations votes 9–8, on Hickenlooper's motion, to put off indefinitely S. Res. 94, repealing the Connally Amendment on the World Court's jurisdiction.{2} Fulbright would not be surprised at another vote before adjournment; the civil-rights battle made members reluctant to take up "another highly emotional issue."{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.cq-weekly-report]], Apr. 1, 1960, 592. [[w.cq-weekly-report]], Apr. 22, 1960, 662. [[w.cq-weekly-report]], June 3, 1960, 959 (the vote and the resolution, not the mover). Names: Fulbright, Hickenlooper.'
     src:
       c: 2dca3973
       rows:
-        - 'w.cq-weekly-report Apr. 1, 1960, 592: all'
+        - 'w.cq-weekly-report Apr. 1, 1960, 592: 2, 3'
         - 'w.cq-weekly-report Apr. 22, 1960, 662: date'
+        - 'w.cq-weekly-report June 3, 1960, 959: 2'
     gloss: 'The record. For putting it off: Hickenlooper, who moved it, Sparkman, Mansfield, Long, Lausche, Wiley, Capehart, Carlson and Williams of Delaware. Against: Fulbright, Aiken, Morse, Gore, Church, Green, Humphrey and John F. Kennedy ([[w.cq-weekly-report]], Apr. 1, 1960, 592).'
     tags: [name:fulbright-j-william, name:hickenlooper-bourke-b]
   - id: cal.1960-03-29.congress
@@ -29716,15 +29754,20 @@ entries:
     date: '1960-03-31'
     thread: philippines
     also: [trade]
-    c: 'Eisenhower replies to Garcia that an increase in the Philippine sugar quota is not possible at this time.{1} He has recommended Congress only minimum changes to the Sugar Act, chiefly authority to cut any foreign country''s quota but the Philippines'' and replace it from any source.{3} The White House makes the refusal public Apr. 4: the quotas are Congress''s, and the Administration proposes no change for the Philippines in its Sugar Act revision; the request was for 200,000 tons more. Agriculture Department sources: Manila argued from the 1955 trade agreement and Eisenhower''s statement of May 29, 1956, that more quota should be considered at the next amendment.{2}'
-    n: '[Exchange of Telegrams Between the President and President Garcia, 1960–61 Pub. Papers 331](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=383) (released Apr. 4, dated Mar. 30; 331–32). [FRUS 1958–60, XV, doc. 450](https://history.state.gov/historicaldocuments/frus1958-60v15/d450) (n.2). [[w.cq-weekly-report]], Apr. 8, 1960, 608. [[w.cq-weekly-report]], Apr. 15, 1960, 642. Check: Pub. Papers 331 dates the reply Mar. 30, released Apr. 4; FRUS, Mar. 31. To check: [[w.department-of-state-bulletin]], Apr. 25, 1960, 665 (the texts, cited at n.2). See [[cal.1960-03-17.philippines-2]]. Names: Eisenhower, Garcia.'
+    c: 'Eisenhower replies to Garcia that an increase in the Philippine sugar quota is not possible at this time.{1} He has recommended Congress only minimum changes to the Sugar Act, chiefly authority to cut any foreign country''s quota but the Philippines'' and replace it from any source.{3} The White House makes the refusal public Apr. 4: the quotas are Congress''s, and the Administration proposes no change for the Philippines in its Sugar Act revision;{4} the request was for 200,000 tons more.{5} Agriculture Department sources: Manila argued from the 1955 trade agreement and Eisenhower''s statement of May 29, 1956, that more quota should be considered at the next amendment.{6}'
+    cut_from:
+      '4': '2'
+      '5': '2'
+      '6': '2'
+    n: '[Exchange of Telegrams Between the President and President Garcia, 1960–61 Pub. Papers 331](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=383) (released Apr. 4, dated Mar. 30; 331–32). [FRUS 1958–60, XV, doc. 450](https://history.state.gov/historicaldocuments/frus1958-60v15/d450) (n.2). [[w.cq-weekly-report]], Apr. 8, 1960, 608. [[w.cq-weekly-report]], Apr. 15, 1960, 642. [[w.cq-weekly-report]], June 3, 1960, 972. Check: Pub. Papers 331 dates the reply Mar. 30, released Apr. 4; FRUS, Mar. 31. To check: [[w.department-of-state-bulletin]], Apr. 25, 1960, 665 (the texts, cited at n.2). See [[cal.1960-03-17.philippines-2]]. Names: Eisenhower, Garcia.'
     src:
       c: ed55f5f6
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v15/d450: 1'
         - 'w.cq-weekly-report Apr. 8, 1960, 608: date'
-        - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=383: 1, 2'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=383: 1, 4, 5, 6'
         - 'w.cq-weekly-report Apr. 15, 1960, 642: 3'
+        - 'w.cq-weekly-report June 3, 1960, 972: 5'
     tags: [name:eisenhower-dwight-d, name:garcia-carlos-p]
   - id: cal.1960-03.africa-2
     when: Mar., late
@@ -30733,3 +30776,11 @@ entries:
     c: At least 65 Southern cities are by now involved in the sit-ins and boycotts, the Southern Regional Council, a biracial group of Southerners interested in better race relations, estimates.
     n: '[[w.cq-weekly-report]], May 6, 1960, 761.'
     tags: [ok:fields-place]
+  - id: cal.1960-03-31.elections-1960-primaries-2
+    when: Mar. 31
+    date: '1960-03-31'
+    thread: elections-1960-primaries
+    also: [south-carolina]
+    c: R. Beverly Herbert Sr., an 80-year-old Columbia attorney opposing Thurmond in South Carolina's June 14 primary, charges that the presentation of Southern racial views in the Senate has been "weak, lame and inadequate."
+    n: '[[w.cq-weekly-report]], June 3, 1960, 963. Names: Herbert, Thurmond.'
+    tags: [name:r-beverly-herbert-sr, name:thurmond-strom, ok:fields-place]
