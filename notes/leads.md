@@ -4980,3 +4980,11 @@ Undated in the book, for another source:
 - `cal.1962-05-30.european-community-2` tells Adenauer "très fatigué" from AAPD no. 271; no. 222 has him "allmählich auch etwas müde". The reader of no. 271 to compare.
 - `cal.1962-05-26.european-community` (no. 222 n.5) has Cattani's wording handed to de Gaulle on May 26; n.4 has them meet on May 25 (`cal.1962-05-25.european-community`). DDF 1962, I, 551 f. should settle the day.
 - The 561 Walther pistols delivered to Portugal against end-use assurances (no. 219 n.17, pointing to no. 4 n.27, which has the date).
+
+## AAPD 1962, May 31 to June 16 (aapd-1962-r29, merged Dec. 24, 2026)
+
+### Foreign
+- FRUS 1961-63, Western Europe; Berlin, microfiche supplement, doc. 347 (the amended draft principles of May 29, 1962; cal.1962-05-29.berlin-and-vienna).
+- FRUS 1961-63, XV, pp. 161-172 (Rusk and Dobrynin, May 30); XIII, pp. 708-718, and DDF 1962, I, pp. 542-544 and 581-584 (Rusk and Alphand).
+- *Bulletin of the EEC* 8/1962, pp. 15-17 (the ministerial meetings on Denmark and Norway; cal.1962-06-19.european-community-3, cal.1962-07-04.european-community-3).
+- *Kabinettsprotokolle* 1962, pp. 277-278 (the Cabinet of May 30 on East Germany's credit wishes; cal.1962-05-30.east-germany-3).
