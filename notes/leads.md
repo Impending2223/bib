@@ -4577,3 +4577,11 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 
 ### Sources not reached
 - The unprinted records the footnotes name are in the witness file and the entries' "To check".
+
+## FRUS documents of Dec. 23-31, 1966 (frus-1966-12-6, Dec. 24, 2026)
+
+### Sources not reached
+- FRUS 1964-68, XI, doc. 173 (the Jan. 17, 1967 version of the Nike-X memorandum; cal.1966-12-22.defense-abm).
+- FRUS 1964-68, XXXIII, docs. 108, 109 (agencies' comments on the Overseas Internal Defense Policy draft) and 113 (Mosher's report).
+- Harriman's report of his Algeria talks, attached to Rusk's memorandum of Dec. 20 (XXIV, docs. 31-32; cal.1966-12-20.africa-algeria-morocco).
+- The CIA memorandum TCS-8524/66 on Soviet SAM deployment (X, doc. 161; cal.1966-12-22.defense-soviet-forces).

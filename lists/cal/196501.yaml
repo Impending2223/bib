@@ -2947,6 +2947,15 @@ entries:
     c: Ye Jianying 叶剑英, at the Academy of Military Science 军事科学院, on rectification in its scholarship 学术整风.
     n: '[[w.liu-jixian-ye-jianying-nianpu]], II, 928. Made public: 2007. Names: Ye Jianying.'
     tags: [polity:prc, ok:fields-place, name:ye-jianying, vis:only:prc]
+  - id: cal.1965-01-14.vietnam-congress
+    when: Jan. 14
+    date: '1965-01-14'
+    place: washington
+    thread: vietnam-congress
+    also: [seato]
+    c: 'Rusk, briefing House Foreign Affairs: no formal allied commitment to South Vietnam yet; "very privately," they are considering whether South Vietnam should ask SEATO members for help under the treaty.'
+    n: '[FRUS 1964–68, XXVII, doc. 86](https://history.state.gov/historicaldocuments/frus1964-68v27/d86) (discussion). Made public: FRUS 1964–68, XXVII (2000). Names: Rusk.'
+    tags: [name:rusk-dean]
   - id: cal.1965-01-15.opinion
     when: Jan. 15
     date: '1965-01-15'
@@ -9126,3 +9135,32 @@ entries:
     c: The customs exemption for returning travellers is reduced; by Eugene Rostow's later account it brought no important psychological gain.
     n: '[FRUS 1964–68, VIII, doc. 112](https://history.state.gov/historicaldocuments/frus1964-68v08/d112). Made public: FRUS 1964–68, VIII (1998). Names: Eugene Rostow. Check: the act and the day.'
     tags: [name:rostow-eugene, ok:fields-place]
+  - id: cal.1965.united-nations-7
+    when: '1965'
+    date: '1965'
+    place: nyc
+    thread: united-nations
+    also: [foreign-aid]
+    c: The General Assembly's 20th session establishes the U.N. Industrial Development Organization.
+    n: '[FRUS 1964–68, IX, doc. 133](https://history.state.gov/historicaldocuments/frus1964-68v09/d133) (Current Economic Developments no. 771, Jan. 17, pp. 24–26). See [[cal.1966-11-17.united-nations]].'
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1965.united-nations-5
+        from: frus-1967-01-3-sonnet
+  - id: cal.1965.seato
+    when: 1965, before May
+    date: '1965'
+    at: before 1965-05
+    thread: seato
+    also: [vietnam-commitments, australia-new-zealand, britain]
+    c: Before the tenth SEATO Council at London in May, the United States proposes to some allies that South Vietnam formally ask members to act under the treaty, and, on the Rusk-Thanat reading of Article IV(1), that those willing say so at the meeting. Britain and New Zealand oppose it, Australia is cool; it is not pressed.
+    n: '[FRUS 1964–68, XXVII, doc. 86](https://history.state.gov/historicaldocuments/frus1964-68v27/d86) (discussion). Made public: FRUS 1964–68, XXVII (2000). See [[cal.1965-05.europe-and-the-alliance]]. Check: the month of the approach.'
+    tags: [ok:fields-place]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1965.china-center-2
+          - cal.1965.vietnam
+          - cal.1965.tunisia
+        from: frus-1967-01-4-sonnet
