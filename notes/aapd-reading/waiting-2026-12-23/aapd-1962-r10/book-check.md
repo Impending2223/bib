@@ -16,7 +16,9 @@ No calendar entry cited these documents before the patch.
 
 ## Entered
 
-164 new entries. Cites, added words, to-check and names on entries already in the calendar. Five place keys (munstereifel, dortmund, muenster, helmstedt, poznan).
+165 new entries. Cites, added words, to-check and names on entries already in the calendar. Five place keys (munstereifel, dortmund, muenster, helmstedt, poznan).
+
+Reread whole on 2026-12-24 against the printed text of each document and its notes, entry by entry and addition by addition.
 
 People rows added to `sources/people.yaml`: abderrahmane-fares, adolf-werner, claude-dunbar, edouard-toulouse, erik-schram-nielsen, gerrit-von-haeften, gustav-von-schmoller, hans-joachim-kirchner, hans-joachim-von-hopffgarten, heinrich-albertz, hermine-werner, jean-marie-soutou, johannes-poeppel, karl-schirdewan, n-m-sokolov, otto-wolff-von-amerongen, paul-nevermann, peter-goring, peter-sonntag, robert-kleiman, rolf-steinhaus, thomas-schmitt, valentin-aleksandrovich-pripoltsev, walter-naumann, wilfried-tews, walther-funk, rudolf-hess, baldur-von-schirach.
 

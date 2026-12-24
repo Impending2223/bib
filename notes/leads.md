@@ -4825,3 +4825,17 @@ Undated in the book, for another source:
 ### Records not yet read
 - Tokyo telegrams 1465-1472 of Oct. 1, not printed: the date of Japan's liberalization of imports to 88 percent and what the figure measures (cal.1962-10-01.japan).
 - *L'Année politique* 1962, pp. 301, 326-328, 522, 526, 537-539, 543-544, 546-547, to which the volume's notes send.
+## Documents diplomatiques français 1962, tome II, docs. 93-116, part (ddf-1962-2-r05, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/ddf-1962-2-r05-sonnet.md)
+
+### Sources to read
+
+- Margerie's other dispatch of Oct. 2 with the chronology of de Gaulle's visit to Germany (II, 268): not printed; for the Sept. 4-9 days.
+- L'Année politique 1962 at the pages the notes give (the entries' "To check:" lines).
+- Vaïsse, ed., L'Europe et la crise de Cuba (1993), 94 n.31, for Kennedy's letter to de Gaulle of Oct. 22 (II, 315 n.3); FRUS 1961-63, XI, doc. 39, for the like letter to Macmillan.
+
+### Dates and names to settle
+
+- cal.1960-10-24.vietnam-3: Lalouette cites dispatch 1191 of Aug. 24, 1960; the editors read dispatch 119 of Oct. 24 (II, 282 n.2). The embassy's file.
+- cal.1962-10-14.africa-algeria-morocco: the editors give Saturday the 14th and Sunday the 15th; Oct. 14, 1962, was a Sunday (II, 305 n.2). The WOR-TV and ABC logs.
+- cal.1962-10-18.africa-algeria-morocco: the DDF dates de Gaulle's note Oct. 20, the Lettres, notes et carnets Oct. 18 (II, 307).
+- cal.1962-10-16.africa: the "(Check)" on Guantánamo in its line is answered by II, 305 n.3; an edit.

@@ -4,9 +4,9 @@
 
 **Pages read.** No. 149, 408-411; 150, 411-415; 151, 415-417; 152, 418-419; 153, 420; 155, 423-424; 156, 424-427; 161, 439-441; 162, 441-444; 163, 445-446; 164, 446-447; 165, 447-448; 166, 448-449; 167, 449-451; 168, 452-453; 169, 453-454; 170, 454-455; 171, 456-457; 172, 457-460; 173, 461; 174, 462-463. Each with its notes, and the page images.
 
-**Cites held up.** Every cite was checked against the printed page. In the last reread, document by document, five entries were corrected: the ministry's guarantees part (no. 150: for want of municipal elections), Couve's comment (no. 152: it is the China question that is far from solution), Du Gardier on the population (no. 156), Rostow on wheat (no. 171: the half is China's foreign trade with the West, not the wheat), and Jeanneney's letter of Sept. 19 (a Check added from 453 n.4). The editors' letter of Zhou to Nehru of Nov. 27 (453 n.1) is cited in, with a Check, on the Nov. 28 letter the calendar tells.
+**Cites held up.** Every cite was checked against the printed page. In the reread, document by document, seven lines were mended: the ministry's guarantees part (no. 150: the lack of municipal elections as the reason), Couve's comment (no. 152: it is the China question that is far from solution), Du Gardier on the population (no. 156), Rostow on wheat (no. 171: the half is China's foreign trade with the West, not the wheat), and Jeanneney's letter of Sept. 19 (a Check added from 453 n.4); and Couve on the Soviet demand since spring 1962 (no. 152) and Caccia on Macmillan's silence in the Commons (no. 162) were added to their entries. The editors' letter of Zhou to Nehru of Nov. 27 (453 n.1) is cited in, with a Check, on the Nov. 28 letter the calendar tells.
 
-**Entries.** Patch `inbox/2026-12-23-ddf-1962-2-r07-sonnet.yaml`: 126 new entries and additive ops on entries the calendar held. Ids claimed in the ledger; `./bib dupes` run on the new ids. `./bib patch-check`: 0 errors, 84 warnings (the one-event and duplicate-review kinds, fields-place and name notices).
+**Entries.** Patch `inbox/2026-12-23-ddf-1962-2-r07-sonnet.yaml`: 128 new entries and additive ops on entries the calendar held. Ids claimed in the ledger; `./bib dupes` run on the new ids. `./bib patch-check`: 0 errors, 87 warnings (the one-event and duplicate-review kinds, fields-place and name notices).
 
 **Witnesses.** `inbox/witnesses/2026-12-23-ddf-1962-2-r07-sonnet.yaml`: 48 rows for records the notes name, none read; edges of `w.ddf-1962` in the header.
 
@@ -14,7 +14,7 @@
 
 ## Passed over
 
-The list was made by going through each document and each of its notes. Cross-references to other documents of this volume or to *L'Annee politique*, and distribution lists of telegrams (408 n.1 and like notes), are covering matter, C10, and get no row.
+The list was made by going through each document and each of its notes. An act or statement the calendar already held takes this source's cite on its entry and so has no row here. Bare references to other documents of this volume or to *L'Annee politique*, and distribution lists of telegrams (408 n.1 and like notes), are covering matter, C10, and get no row.
 
 | page | date | unit | ground |
 |---|---|---|---|
