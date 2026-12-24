@@ -5739,3 +5739,12 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - CQ prints "Manatose" for Manatos (250), "Quinauelt" for Quinault (256), Louisville twice in the 25 areas (259); S 477 and H.R. 2894 are each printed for two bills (255-258).
 - Page iv counts 49 executives sentenced in the price-fixing, p. 259 counts 45 (cal.1961-02-06.court).
 - *New York Times*, not read: Rusk's statement of Feb. 6 on tyranny in Latin America (cal.1961-02-06.latin-america); the New Orleans family of late January (cal.1961-01-30.desegregation-schools); Goldberg's tour of Feb. 10-12 (cal.1961-02-10.jobs-and-wages-5).
+
+## CQ Weekly Report, Feb. 17, 1961 (cq-1961-02-17, two Sonnet readers, merged Dec. 24, 2026)
+- The judgeship letters and Justice's draft bill (CQ, 263): set Public Papers 1961 beside CQ (cal.1961-02-10.court; CQ, 263, dates the letters Feb. 10, its text, 296, Feb. 9).
+- The Senate Foreign Relations hearings on the OECD convention, Feb. 14-15: the printed record, for the days Hight and McCoy testified (cal.1961-02-15.trade, cal.1961-02-15.trade-3).
+- The House Elections Subcommittee's testimony of Feb. 21 on Indiana's 5th District (CQ, 278).
+- Arizona's 2d District: filing to Feb. 24, primary Mar. 7, election May 2 (CQ, 278).
+- Public Papers, Kennedy, 1961, not read: the Conference Board speech, the news conference of Feb. 15 and the "Other Statements" (CQ, 291-296).
+- Whether the "Dr. Fry" of CQ, 295, is Franklin Clark Fry: CQ does not say (cal.1961-02-01.foreign-aid-2).
+- The sources of the Louisiana house suggestion (CQ, 280) and of Roy Wilkins's Jan. 1 statement (CQ, 283): CQ does not name them.

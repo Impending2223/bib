@@ -1,0 +1,90 @@
+patch: cq-1961-02-17-d-order
+by: 'merger of cq-1961-02-17: the day''s order (C15)'
+ops:
+- follows:
+    id: cal.1961-02-15.soviet-union-4
+    add:
+    - cal.1961-02-15.congo-15
+    basis: '[[w.cq-weekly-report]], Feb. 17, 1961, 293–294 (the order of the conference''s transcript)'
+- follows:
+    id: cal.1961-02-15.soviet-union-3
+    add:
+    - cal.1961-02-15.congo-15
+    basis: '[[w.cq-weekly-report]], Feb. 17, 1961, 293–294 (the order of the conference''s transcript)'
+- follows:
+    id: cal.1961-02-15.economy
+    add:
+    - cal.1961-02-15.soviet-union-4
+    - cal.1961-02-15.soviet-union-3
+    basis: '[[w.cq-weekly-report]], Feb. 17, 1961, 294 (the order of the conference''s transcript)'
+- follows:
+    id: cal.1961-02-15.defense-2
+    add:
+    - cal.1961-02-15.economy
+    basis: '[[w.cq-weekly-report]], Feb. 17, 1961, 294 (the order of the conference''s transcript)'
+- follows:
+    id: cal.1961-02-15.cuba
+    add:
+    - cal.1961-02-15.defense-2
+    basis: '[[w.cq-weekly-report]], Feb. 17, 1961, 294 (the order of the conference''s transcript)'
+- follows:
+    id: cal.1961-02-15.space
+    add:
+    - cal.1961-02-15.cuba
+    basis: '[[w.cq-weekly-report]], Feb. 17, 1961, 294 (the order of the conference''s transcript)'
+- follows:
+    id: cal.1961-02-15.space-2
+    add:
+    - cal.1961-02-15.cuba
+    basis: '[[w.cq-weekly-report]], Feb. 17, 1961, 294 (the order of the conference''s transcript)'
+- follows:
+    id: cal.1961-02-15.economy-2
+    add:
+    - cal.1961-02-15.space
+    - cal.1961-02-15.space-2
+    basis: '[[w.cq-weekly-report]], Feb. 17, 1961, 294 (the order of the conference''s transcript)'
+- follows:
+    id: cal.1961-02-15.foreign-aid
+    add:
+    - cal.1961-02-15.economy-2
+    basis: '[[w.cq-weekly-report]], Feb. 17, 1961, 295 (the order of the conference''s transcript)'
+- follows:
+    id: cal.1961-02-15.cuba-2
+    add:
+    - cal.1961-02-15.foreign-aid
+    basis: '[[w.cq-weekly-report]], Feb. 17, 1961, 295 (the order of the conference''s transcript)'
+- follows:
+    id: cal.1961-02-15.jobs-and-wages-3
+    add:
+    - cal.1961-02-15.cuba-2
+    basis: '[[w.cq-weekly-report]], Feb. 17, 1961, 295 (the order of the conference''s transcript)'
+- follows:
+    id: cal.1961-02-15.congo-16
+    add:
+    - cal.1961-02-15.jobs-and-wages-3
+    basis: '[[w.cq-weekly-report]], Feb. 17, 1961, 295 (the order of the conference''s transcript)'
+- follows:
+    id: cal.1961-02-15.united-nations-4
+    add:
+    - cal.1961-02-15.congo-16
+    basis: '[[w.cq-weekly-report]], Feb. 17, 1961, 296 (the order of the conference''s transcript)'
+- follows:
+    id: cal.1961-02-13.congress
+    remove:
+    - cal.1961-02-06.congress-4
+    why: 'CQ, Feb. 17, 1961, shows no order between the two days'' acts: a See, not a place in a day'
+- follows:
+    id: cal.1961-02-17.specials-2
+    remove:
+    - cal.1961-01-26.specials
+    why: 'CQ, Feb. 17, 1961, shows no order between the two days'' acts: a See, not a place in a day'
+- follows:
+    id: cal.1961-02-03.legislatures
+    remove:
+    - cal.1961-01-10.legislatures
+    why: 'CQ, Feb. 17, 1961, shows no order between the two days'' acts: a See, not a place in a day'
+- follows:
+    id: cal.1961-02-15.legislatures
+    remove:
+    - cal.1961-01-10.legislatures
+    why: 'CQ, Feb. 17, 1961, shows no order between the two days'' acts: a See, not a place in a day'
