@@ -4597,3 +4597,16 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - George McGhee, At the Creation of a New Germany, pp. 204-205 (XV, doc. 195 n.1); no card yet.
 - Johnson Library, National Security File, Subject File, East-West Institute (XIV, doc. 191 n.3).
 - FRUS 1961-63, XVII, doc. 230 (Mason's report, March 1962).
+
+## FRUS documents of Jan. 19-23, 1967 (frus-1967-01-4, Dec. 24, 2026)
+
+- V, doc. 21, n.6: the editors give telegram 16456 from Saigon of Jan. 25 to Bunker, though Lodge is ambassador then (cal.1967-01-25.vietnam-saigon).
+- XXV, doc. 417: sent from Rome on Jan. 20, reporting a talk of "Thursday evening"; entered as New Delhi, Jan. 19. Check the party's movements.
+- XXIX pt. 1, doc. 107, n.5: "It is now beyond the realm of possibility" may be a misprint for "not".
+
+## FRUS documents of Feb. 1-6, 1967 (frus-1967-02-1, Dec. 24, 2026)
+
+### Sources not reached
+- Johnson's press conference remarks that he would stop the bombing "for almost any reciprocal action" (quoted by Wilson, FRUS 1964-68, V, doc. 39): the day is not given there; Public Papers, 1967, Book I, pp. 128-134 (V, doc. 39 n.4; cal.1967-02-06.vietnam-sunflower-8).
+- Johnson's letter to Wilson, Feb. 7, 1967: Herring, The Secret Diplomacy of the Vietnam War, pp. 29-31, not read (cal.1967-02-07.vietnam-sunflower).
+- NSC 1550, No. 65-1, the Presidential determination on the Iran agreement: not found by the volume (XXII, doc. 186 n.4).
