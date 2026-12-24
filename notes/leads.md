@@ -5849,3 +5849,8 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 ### The merger's
 
 - cal.1965-01-15.testing: that the Chagan shot is the test FRUS 1964-68, XI, doc. 62 reports as venting; the document names no site. AEC press release of Jan. 19; Seaborg, Journal, vol. 10, 73-75.
+
+### Foreign (frus-1965-01-5, Dec. 23, 2026)
+
+- cal.1965-01-12.testing: the place and terms of the Jan. 12 Kiwi test; look in the AEC's reports and the press of Jan. 13.
+- cal.1965-01-14.congo: Leopoldville telegram 2695 of Jan. 14 is not read; FRUS 1964-68, XXIII, doc. 387 n.2.
