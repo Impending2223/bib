@@ -1214,8 +1214,13 @@ entries:
     place: paris
     thread: berlin-and-vienna
     also: [soviet-union, east-germany]
-    c: Khrushchev, in a statement at Paris, repeats that a Soviet–East German treaty would void the Western rights in Berlin.
-    n: '[FRUS 1958–60, X, pt. 2, doc. 154](https://history.state.gov/historicaldocuments/frus1958-60v10p2/d154) (n.6). Names: Khrushchev.'
+    c: Khrushchev, in a statement at Paris, repeats that a Soviet–East German treaty would void the Western rights in Berlin.{1} By the editors of the Presidium's records, he returns to the idea of a peace treaty with whichever of the two German states will accept it, which the West takes as a renewed threat of a separate peace.{2}
+    n: '[FRUS 1958–60, X, pt. 2, doc. 154](https://history.state.gov/historicaldocuments/frus1958-60v10p2/d154) (n.6). [[w.prezidium-tsk-kpss-1954]], I, 1089 n.2 (the editors). Names: Khrushchev.'
+    src:
+      c: 416dd00b
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v10p2/d154: 1'
+        - 'w.prezidium-tsk-kpss-1954 I, 1089 n.2: 2'
     tags: [name:khrushchev-nikita-s, a:place:paris, a:place:berlin]
   - id: cal.1960-04-02.china-economy-3
     when: Apr. 2
@@ -1568,14 +1573,30 @@ entries:
     date: '1960-04-03'
     thread: france
     also: [soviet-union]
-    c: 'The joint Franco-Soviet communiqué closes Khrushchev''s visit. In its drafting, by Couve de Murville''s account, Gromyko added that disarmament is the world''s first problem, which the French gladly accepted, and references to the peace treaty and a European security system, which Couve liked less.{1} The text, dated Apr. 2: disarmament the most urgent problem, with hope of points of agreement at Geneva; Germany, a peace treaty and Berlin included, to be settled progressively by negotiated agreements; European security; trade to grow substantially, experts in 1960 planning exchanges to 1965; more science and atom exchanges; all disputes by peaceful means; de Gaulle accepts a visit to the Soviet Union.{2}'
-    n: '[FRUS 1958–60, IX, doc. 122](https://history.state.gov/historicaldocuments/frus1958-60v09/d122) (Couve to Herter, Apr. 12, the drafting; n.3: the communiqué, Apr. 3). [[w.ddf-1960]], I, no. 146, 396–98. Made public: FRUS 1958–60, IX (1993) (the drafting). Check: the day; the volume prints the communiqué dated Apr. 2. To check: *American Foreign Policy: Current Documents, 1960*, 396–98; Embree, *Soviet Union and the German Question*, 141–43 (both cited by doc. 122 n.3). See [[cal.1960-03-23.europe-and-the-alliance-france]]. Names: Couve de Murville, Gromyko, de Gaulle.'
+    c: The joint Franco-Soviet communiqué closes Khrushchev's visit.{3} In its drafting, by Couve de Murville's account, Gromyko added that disarmament is the world's first problem, which the French gladly accepted, and references to the peace treaty and a European security system, which Couve liked less.{4}
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: '[FRUS 1958–60, IX, doc. 122](https://history.state.gov/historicaldocuments/frus1958-60v09/d122) (Couve to Herter, Apr. 12, the drafting; n.3: the communiqué, Apr. 3). [[w.ddf-1960]], I, no. 146, 396–98. [[w.prezidium-tsk-kpss-1954]], I, 1073 n.2 (the editors). Made public: FRUS 1958–60, IX (1993) (the drafting). Check: the day; the volume prints the communiqué dated Apr. 2. To check: *American Foreign Policy: Current Documents, 1960*, 396–98; Embree, *Soviet Union and the German Question*, 141–43 (both cited by doc. 122 n.3). See [[cal.1960-03-23.europe-and-the-alliance-france]]. Names: Couve de Murville, Gromyko, de Gaulle.'
     src:
-      c: db675f6c
+      c: 8cedeb85
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d122: 1'
-        - 'w.ddf-1960 I, no. 146, 396–98: 2'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d122: 3, 4'
+        - 'w.prezidium-tsk-kpss-1954 I, 1073 n.2: 3'
     tags: [name:couve-de-murville-maurice, name:gromyko-andrei, name:khrushchev-nikita-s, name:de-gaulle-charles]
+  - id: cal.1960-04-03.france
+    when: Apr. 3
+    date: '1960-04-03'
+    thread: france
+    also: [soviet-union]
+    part_of: cal.1960-04-03.europe-and-the-alliance-france
+    c: 'The Franco-Soviet communiqué''s text, dated Apr. 2: disarmament the most urgent problem, with hope of points of agreement at Geneva; Germany, a peace treaty and Berlin included, to be settled progressively by negotiated agreements; European security; trade to grow substantially, experts in 1960 planning exchanges to 1965; more science and atom exchanges; all disputes by peaceful means; de Gaulle accepts a visit to the Soviet Union.{2}'
+    n: '[[w.ddf-1960]], I, no. 146, 396–98. See [[cal.1960-04-03.europe-and-the-alliance-france]]. Names: de Gaulle. Check: the day; the volume prints the communiqué dated Apr. 2.'
+    src:
+      c: 403e1f64
+      rows:
+        - 'w.ddf-1960 I, no. 146, 396–98: 2'
+    tags: [name:de-gaulle-charles]
   - id: cal.1960-04-03.vietnam-2
     when: Apr. 3–8
     date: '1960-04-03'
@@ -2093,12 +2114,13 @@ entries:
     thread: soviet-union
     also: [france]
     c: Khrushchev, at the Lenin Stadium, reports on his trip to France and his talks with de Gaulle; he calls the new French–Soviet atomic agreement the most comprehensive the Soviet Union has with any Western power.{1} By La Grandville the hour's speech is courteous to France but laboured and without brio, the audience very subdued. Khrushchev calls the talks sincere, frank and friendly; positions not wholly alike but better understood, notably on Germany, and on disarmament coinciding exactly, worth the journey for that alone; he dwells only on the French union leaders and ends by inviting de Gaulle to Moscow.{2}
-    n: '[FRUS 1958–60, VII, pt. 2, doc. 163](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d163) n.5 and the text (INR files; Couture''s explanation of the remark, Apr. 11). [[w.ddf-1960]], I, no. 148, 406–07. Made public: FRUS 1958–60, VII, pt. 2 (1993). To check: the speech. Names: Khrushchev, de Gaulle, La Grandville.'
+    n: '[FRUS 1958–60, VII, pt. 2, doc. 163](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d163) n.5 and the text (INR files; Couture''s explanation of the remark, Apr. 11). [[w.ddf-1960]], I, no. 148, 406–07. [[w.prezidium-tsk-kpss-1954]], I, 1073 n.2 (the editors). Made public: FRUS 1958–60, VII, pt. 2 (1993). To check: the speech. Names: Khrushchev, de Gaulle, La Grandville.'
     src:
       c: 1bc89845
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v07p2/d163: 1'
         - 'w.ddf-1960 I, no. 148, 406–07: 2'
+        - 'w.prezidium-tsk-kpss-1954 I, 1073 n.2: ?'
     tags: [name:khrushchev-nikita-s, name:de-gaulle-charles, a:polity:fr, a:polity:ussr, name:jean-de-la-chevardiere-de-la-grandville]
   - id: cal.1960-04-04.vietnam-9
     when: Apr. 4
@@ -4951,6 +4973,24 @@ entries:
     thread: foreign-aid
     c: House Foreign Affairs reports the Mutual Security authorization, H.R. 11510.
     n: '[[w.cq-weekly-report]], July 1, 1960, 1116.'
+  - id: cal.1960-04-07.soviet-union-leadership
+    when: Apr. 7
+    date: '1960-04-07'
+    place: moscow
+    thread: soviet-union-leadership
+    c: The Presidium adopts amendments to the drafts of the decree and law on abolishing taxes on wages and charges F. R. Kozlov with the final text.
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 1073 (the editors). Made public: 2003. Names: F. R. Kozlov. Check: the place.'
+    tags: [name:kozlov-frol-r, polity:ussr]
+  - id: cal.1960-04-07.soviet-union-leadership-2
+    when: Apr. 7
+    date: '1960-04-07'
+    place: moscow
+    thread: soviet-union-leadership
+    also: [france]
+    part_of: cal.1960-04-07.soviet-union
+    c: 'On Khrushchev''s report of the France trip: say not only the good but that no agreement was reached; give a Marxist assessment, of France and of the present and future; the draft unfit, too much "hurrah"; approve, and the Secretariat to draft a resolution on the trip''s results.'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 437 (Malin''s notes), 1073 n.2 (the visit Mar. 23–Apr. 3). Made public: 2003. Names: Khrushchev, Mikoyan. Check: the place.'
+    tags: [name:khrushchev-nikita-s, name:mikoyan-anastas, polity:ussr]
   - id: cal.1960-04-08.voting-rights
     when: Apr. 8
     date: '1960-04-08'
@@ -9810,6 +9850,45 @@ entries:
     n: '[[w.ddf-1960]], I, no. 174, 497–498 (secret record). Made public: [[w.ddf-1960]] (1995). See [[cal.1960-04-15.australia-new-zealand]]. Names: de Gaulle, Nash, Khrushchev. Check: the record makes China three times the area of the Soviet Union.'
     tags: [name:de-gaulle-charles, name:nash-walter, name:khrushchev-nikita-s]
     time_zone: Europe/Paris
+  - id: cal.1960-04-15.soviet-union-leadership
+    when: Apr. 15
+    date: '1960-04-15'
+    place: moscow
+    thread: soviet-union-leadership
+    part_of: cal.1960-04-15.soviet-union
+    c: 'Voroshilov: "I received that little fool; what was read is the vilest lie." Suslov: an anti-Soviet adventurer; stop him, revoke the decree, return him to prison; Voroshilov should not have dealt with him, as if supporting that filth. Ignatov: to prison; his degeneration led to treason; he went from Voroshilov to the Chinese embassy.'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 438 (Malin''s notes). Made public: 2003. Names: Voroshilov, Suslov, Ignatov, Vasily Stalin. Check: the place.'
+    tags: [name:voroshilov-kliment-e, name:suslov-mikhail-a, name:ignatov-nikolai-g, name:vasily-stalin, polity:ussr]
+  - id: cal.1960-04-15.soviet-union-leadership-2
+    when: Apr. 15
+    date: '1960-04-15'
+    place: moscow
+    thread: soviet-union-leadership
+    follows:
+      - cal.1960-04-15.soviet-union-leadership
+    part_of: cal.1960-04-15.soviet-union
+    c: 'Mukhitdinov: a base, dirty person; why receive him or let him talk of himself. Shvernik: Voroshilov heated, wrong to deal with him; isolate him. Furtseva: isolate him; he discredits the Presidium and went from Voroshilov to the Chinese embassy. Kuusinen: a double-dealer who set Voroshilov against the leadership; receiving him not as chairman is worse, and the talk''s support must be condemned.'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 438–39 (Malin''s notes). Made public: 2003. Names: Mukhitdinov, Shvernik, Furtseva, Kuusinen, Vasily Stalin, Voroshilov. Check: the place.'
+    tags: [name:mukhitdinov-nuritdin-a, name:shvernik-nikolai-m, name:furtseva-yekaterina-a, name:kuusinen-otto-v, name:vasily-stalin, name:voroshilov-kliment-e, polity:ussr]
+  - id: cal.1960-04-15.soviet-union-leadership-3
+    when: Apr. 15
+    date: '1960-04-15'
+    place: moscow
+    thread: soviet-union-leadership
+    follows:
+      - cal.1960-04-15.soviet-union-leadership-2
+    part_of: cal.1960-04-15.soviet-union
+    c: 'Kozlov: a traitor who ran to the Chinese embassy, belongs in prison; after Khrushchev''s talk he ran nowhere, after Voroshilov''s he did. Polyansky: why receive him, record it, say "I am old" and "while I live no one will touch you"; condemn. Kosygin: a state criminal; isolate him; Voroshilov calls comrades names. Voroshilov swears these are inventions, then admits the reception.'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 439 (Malin''s notes), 1074 nn.4–6. Made public: 2003. Names: F. R. Kozlov, Polyansky, Kosygin, Voroshilov, Vasily Stalin, Khrushchev. Check: the place.'
+    tags: [name:kozlov-frol-r, name:polyansky-dmitri-s, name:kosygin-aleksei, name:voroshilov-kliment-e, name:vasily-stalin, name:khrushchev-nikita-s, polity:ussr]
+  - id: cal.1960-04-15.soviet-union-leadership-4
+    when: Apr. 15
+    date: '1960-04-15'
+    place: moscow
+    thread: soviet-union-leadership
+    c: Vasily Stalin meant to ask China's embassy in Moscow to let him go to China for treatment and work.
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 1074 (the editors). Made public: 2003. Names: Vasily Stalin. Check: the place.'
+    tags: [name:vasily-stalin, polity:ussr]
   - id: cal.1960-04-16.soviet-union-u2
     when: Apr. 16
     date: '1960-04-16'
@@ -10415,6 +10494,15 @@ entries:
     c: '*Neibu cankao*, from the Health Ministry: poisoning by cocklebur seedlings in mid-April. At Lankao 蘭考, Henan, over 1,100 poisoned and 38 dead; at Guangshui 廣水, Hubei, over 1,200 and 58 dead; at Xushui 徐水, Hebei 河北, 244 and 5 dead.'
     n: '[[w.lin-yunhui-wutuobang-yundong]], 553 and 553 n.86 (Neibu cankao of Apr. 17, 1960, pp. 21–22). To check: *Neibu cankao*, Apr. 17, 1960, pp. 21–22 (cited by Lin Yunhui, 553 n.86). Check: Lin Yunhui, 553, gives the report as of Apr. 17; the Health Ministry report of Apr. 24 in [[cal.1960-04-24.china-leadership-10]] counts 134 deaths.'
     tags: [polity:prc, vis:only:prc, ok:fields-place, a:place:lankao, a:place:henan, a:place:hubei, a:place:xushui, a:place:hebei]
+  - id: cal.1960-04-17.testing
+    when: Apr. 17–25
+    date: '1960-04-17'
+    place: geneva
+    thread: testing
+    also: [soviet-union]
+    c: The Geneva conference of the USSR, the U.S. and Britain on ending nuclear tests recesses.
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 1077 (the editors). Made public: 2003.'
+    tags: [polity:ussr]
   - id: cal.1960-04-18.china-leadership
     when: Apr. 18
     date: '1960-04-18'
@@ -15440,8 +15528,13 @@ entries:
     place: baku
     thread: soviet-union
     also: [berlin-and-vienna]
-    c: Khrushchev, in a speech at Baku, reacts vigorously to the Western statements on Berlin before the summit.
-    n: '[FRUS 1958–60, IX, doc. 195](https://history.state.gov/historicaldocuments/frus1958-60v09/d195) and n.4. To check: *American Foreign Policy: Current Documents, 1960*, 404–406 (extracts, cited by FRUS 1958–60, IX, doc. 195 n.4). Names: Khrushchev.'
+    c: Khrushchev, in a speech at Baku, reacts vigorously to the Western statements on Berlin before the summit.{1} The occasion is the fortieth anniversary of Soviet power and the Communist Party in Azerbaijan; he takes up general disarmament, a peace treaty with Germany and the Committee of Ten.{2}
+    n: '[FRUS 1958–60, IX, doc. 195](https://history.state.gov/historicaldocuments/frus1958-60v09/d195) and n.4. [[w.prezidium-tsk-kpss-1954]], I, 1074–75 n.2 (the editors). To check: *American Foreign Policy: Current Documents, 1960*, 404–406 (extracts, cited by FRUS 1958–60, IX, doc. 195 n.4). Names: Khrushchev.'
+    src:
+      c: 9b9129e2
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d195: 1'
+        - 'w.prezidium-tsk-kpss-1954 I, 1074–75 n.2: 2'
     tags: [name:khrushchev-nikita-s, a:place:baku, a:place:berlin]
   - id: cal.1960-04-25.china-economy
     when: Apr. 25
@@ -18484,6 +18577,27 @@ entries:
     thread: cities-and-housing
     c: House passes the emergency housing bill, H.R. 10213.
     n: '[[w.cq-weekly-report]], July 1, 1960, 1116.'
+  - id: cal.1960-04-28.soviet-union-leadership
+    when: Apr. 28
+    date: '1960-04-28'
+    place: moscow
+    thread: soviet-union-leadership
+    also: [testing]
+    part_of: cal.1960-04-28.soviet-union
+    c: 'Out of the protocol, on the coming Supreme Soviet session: take up the international situation. Mikoyan: Khrushchev should speak only if there is something new beyond Baku, else the Foreign Minister; perhaps leave out a domestic assessment, the people support us. The others: Khrushchev to speak on both foreign and domestic policy. No decision.'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 440 (Malin''s notes). Made public: 2003. Names: Suslov, Mikoyan, Khrushchev, Gromyko. Check: the place.'
+    tags: [name:suslov-mikhail-a, name:mikoyan-anastas, name:khrushchev-nikita-s, name:gromyko-andrei, polity:ussr]
+  - id: cal.1960-04-28.soviet-union-leadership-2
+    when: Apr. 28
+    date: '1960-04-28'
+    place: moscow
+    thread: soviet-union-leadership
+    follows:
+      - cal.1960-04-28.soviet-union-leadership
+    part_of: cal.1960-04-28.soviet-union
+    c: 'On capital investment freed by ending local air-defense work: Kosygin''s amendment; Voroshilov asks whether cutting shelter funds is right; a reservation to say what the republics'' plans provide; adopted, Kozlov to edit. On scrap bonuses, Voroshilov: why pay for handing in scrap, rather than order it; Kozlov, Ignatov, Kosygin and Aristov to look again within five days.'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 440–41 (Malin''s notes), 1074–75 nn.1, 3. Made public: 2003. Names: Kosygin, Voroshilov, F. R. Kozlov, Ignatov, Aristov. Check: the editors date the resolution ending local air-defense spending Dec. 30, 1960, after this session. Check: the place.'
+    tags: [name:kosygin-aleksei, name:voroshilov-kliment-e, name:kozlov-frol-r, name:ignatov-nikolai-g, name:aristov-averky-b, polity:ussr]
   - id: cal.1960-04-29.china-leadership
     when: Apr. 29
     date: '1960-04-29'
@@ -20046,3 +20160,10 @@ entries:
     c: Quadros, a presidential candidate, visits Cuba, praises it and sees no Communist infiltration; later he voices displeasure that it has strayed from its first inspiration to the point of endangering hemispheric security.
     n: '[FRUS 1961–63, XII, doc. 208](https://history.state.gov/historicaldocuments/frus1961-63v12/d208) ("As a presidential candidate, Quadros visited Cuba in April 1960"). Names: Quadros. Check: the days of the visit and of the later displeasure.'
     tags: [name:quadros-janio]
+  - id: cal.1960-04.soviet-union-leadership
+    when: Apr.
+    date: 1960-04
+    thread: soviet-union-leadership
+    c: Lesechko, minister and first deputy chairman of Gosplan, is appointed chairman of the Council of Ministers Presidium's commission on foreign economic questions, which Mikoyan left in January.
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 1069 nn.18–19 (the editors). Made public: 2003. Names: Lesechko, Mikoyan.'
+    tags: [name:lesechko, name:mikoyan-anastas, polity:ussr]

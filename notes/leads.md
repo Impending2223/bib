@@ -4163,3 +4163,11 @@ Undated in the book, for another source:
 - The day the Supreme Court denied certiorari (part 14, p. 106 gives none).
 - The matter the California source speaks of (part 14, PDF p. 29) and the passages withheld on pp. 80 and 120.
 - Part III entry proposed for Gary Thomas Rowe Jr. (FBI informant, 1962-66); Gary May, The Informant (2005) treats him.
+
+## Presidium of the CPSU, vol. I, pp. 415-534 (prez-2a, Sonnet reader, merged Dec. 24, 2026)
+
+- The archival files the editors cite (f. 2 and f. 3): registered as witnesses, unread.
+- The article Khrushchev names on May 26, 1961 (I, 500): not identified by the page or the editors (1090 n.2).
+- "Rubakin" for "Rubakhin" (I, 527; 1092 n.15) is the editors' supposition.
+- I, 418: whom Mikoyan found not energetic, Puzikov or Yenyutin, the page does not say.
+- The editors' dates left as Checks: the Romanian congress June 18-25 (cal.1960-06-20.soviet-union); the UN closing the Congo airports Sept. 6 (cal.1960-09-05.congo: UN doc. S/4531); the Vlora withdrawal printed as May 1963 (cal.1961-05.soviet-union).

@@ -448,14 +448,18 @@ entries:
     place: algiers
     thread: africa-algeria-morocco
     also: [france]
-    c: By de Gaulle's account, the Algiers insurrection is over. Lagaillarde is arrested and sent to Paris for trial, as are Alain de Sérigny, Demarquet and a few other leaders. Ortiz escapes to Spain. Algiers grows calm and the army resumes its pacification.{1} Radio Algiers announces at 12:35 that the last insurgents in the redoubt have surrendered; Lagaillarde leaves it at noon with some 500 men in about 20 trucks, after they pull down the main barricade; the men are to be sent to the Constantine sector against the ALN.{2}
-    n: '[FRUS 1958–60, VII, pt. 2, doc. 157](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d157) (editorial note: the Algiers rebellion of Jan. 24, de Gaulle''s call of Jan. 29, the end of the uprising Feb. 1). [[w.gaulle-memoires-de-guerre-et]], *Mémoires d''espoir*, ch. 2 ("L''Outre-mer"; de Gaulle''s account; "le 1er février, tout est terminé"). [[w.cankao-xiaoxi]], [Feb. 3, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/02/03/3/) (Reuters, Paris, Feb. 1, and AFP, Algiers, Feb. 1). Check: the chronology of the Lettres ([[w.gaulle-lettres-notes-et-carnets]], 473) gives the surrender of the Algiers camp as Feb. 2. See [[cal.1960-01-30.africa-algeria-morocco]]. Names: de Gaulle, Lagaillarde. Check: the day; the editors'' headnote of Jan. 29, 1960 has the insurrection end two days after the 29th, and the chronology ends the week of the barricades on Feb. 2 ([[w.gaulle-memoires-de-guerre-et]], *Discours et messages*, Jan. 29, 1960; chronology).'
+    c: By de Gaulle's account, the Algiers insurrection is over.{3} Lagaillarde is arrested and sent to Paris for trial, as are Alain de Sérigny, Demarquet and a few other leaders. Ortiz escapes to Spain. Algiers grows calm and the army resumes its pacification.{4} Radio Algiers announces at 12:35 that the last insurgents in the redoubt have surrendered; Lagaillarde leaves it at noon with some 500 men in about 20 trucks, after they pull down the main barricade; the men are to be sent to the Constantine sector against the ALN.{2}
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: '[FRUS 1958–60, VII, pt. 2, doc. 157](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d157) (editorial note: the Algiers rebellion of Jan. 24, de Gaulle''s call of Jan. 29, the end of the uprising Feb. 1). [[w.gaulle-memoires-de-guerre-et]], *Mémoires d''espoir*, ch. 2 ("L''Outre-mer"; de Gaulle''s account; "le 1er février, tout est terminé"). [[w.cankao-xiaoxi]], [Feb. 3, 1960, 3](https://cn.govopendata.com/cankaoxiaoxi/1960/02/03/3/) (Reuters, Paris, Feb. 1, and AFP, Algiers, Feb. 1). [[w.prezidium-tsk-kpss-1954]], I, 1070 n.4 (the editors). Check: the chronology of the Lettres ([[w.gaulle-lettres-notes-et-carnets]], 473) gives the surrender of the Algiers camp as Feb. 2. See [[cal.1960-01-30.africa-algeria-morocco]]. Names: de Gaulle, Lagaillarde. Check: the day; the editors'' headnote of Jan. 29, 1960 has the insurrection end two days after the 29th, and the chronology ends the week of the barricades on Feb. 2 ([[w.gaulle-memoires-de-guerre-et]], *Discours et messages*, Jan. 29, 1960; chronology).'
     src:
       c: 32801d1e
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1958-60v07p2/d157: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v07p2/d157: 3, 4'
         - 'w.gaulle-memoires-de-guerre-et *Mémoires d''espoir*, ch. 2: ?'
         - 'https://cn.govopendata.com/cankaoxiaoxi/1960/02/03/3/ (Reuters, Paris, Feb. 1, and AFP, Algiers, Feb. 1): 2'
+        - 'w.prezidium-tsk-kpss-1954 I, 1070 n.4: 3'
     tags: [name:de-gaulle-charles, a:place:algiers, a:place:paris, a:polity:es, name:pierre-lagaillarde]
   - id: cal.1960-02-01.laos-2
     when: Feb. 1–3
@@ -1112,6 +1116,265 @@ entries:
     c: Adenauer, to the CDU Federal Committee, voices warm confidence that de Gaulle will quickly master the situation at Algiers. Algeria is not France's affair alone, the Communist threat making it that of the Mediterranean and Western Europe. He pays tribute to de Gaulle's two years' work, regrets that the United States and some South American states abstained on Algeria at the United Nations, calls de Gaulle a firm supporter of a strong Western alliance, and says de Gaulle would be important to the German cause at the summit. A Foreign Office spokesman recalls that Bonn has seen the Sept. 16 plan as a liberal solution since autumn 1959, unchanged by the riot.
     n: '[[w.ddf-1960]], I, no. 47, 121, 121 n.2 (telegram 426–431, Feb. 2: "already yesterday"; the Adenauer speech analyzed in Bonn telegram 414, dated in the note "19 février", not printed). Check: the telegram''s date in the note, which is after the Feb. 2 telegram. Check: the day of the spokesman''s words. Names: Adenauer, de Gaulle.'
     tags: [name:adenauer-konrad, name:de-gaulle-charles, ok:fields-place]
+  - id: cal.1960-02-01.soviet-union-leadership
+    when: Feb. 1
+    date: '1960-02-01'
+    place: moscow
+    thread: soviet-union-leadership
+    also: [testing]
+    part_of: cal.1960-02-01.soviet-union
+    c: 'Khrushchev: the French start disarmament with missiles and bomber aviation, our own position, put by us years ago; in 1955 we proposed destroying bombers, with inspectors at air bases and rail junctions, troops home, bases ended. De Gaulle chooses missiles and aircraft because he needs infantry for Algeria and has no missiles; we may side with him. We are now held a missile power with nuclear warheads; critics say we rearm rather than disarm, keeping the whole world under missiles.'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 423–24 (stenogram), 1071 n.1. Made public: 2003. Names: Khrushchev, de Gaulle. Check: the place.'
+    tags: [name:khrushchev-nikita-s, name:de-gaulle-charles, polity:ussr]
+  - id: cal.1960-02-01.soviet-union-leadership-2
+    when: Feb. 1
+    date: '1960-02-01'
+    place: moscow
+    thread: soviet-union-leadership
+    also: [testing]
+    follows:
+      - cal.1960-02-01.soviet-union-leadership
+    part_of: cal.1960-02-01.soviet-union
+    c: 'Khrushchev''s fallback: destroy missiles, nuclear weapons, bombers and bases abroad first, which would finish NATO, SEATO and CENTO; offer the main position first, then turn 180 degrees. Bombers to be destroyed by destroying their airfields; fighters too, convertible to short-range bombers; anti-aircraft, artillery and transport aviation kept at first. Mikoyan: keep control airfields; Khrushchev: not needed. Without bombers and missiles, thermonuclear charges are not acute.'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 424 (stenogram). Made public: 2003. Names: Khrushchev, Mikoyan. Check: the place.'
+    tags: [name:khrushchev-nikita-s, name:mikoyan-anastas, polity:ussr]
+  - id: cal.1960-02-01.soviet-union-leadership-3
+    when: Feb. 1
+    date: '1960-02-01'
+    place: moscow
+    thread: soviet-union-leadership
+    also: [testing]
+    follows:
+      - cal.1960-02-01.soviet-union-leadership-2
+    part_of: cal.1960-02-01.soviet-union
+    c: 'Khrushchev: the offer will find a response in the American man in the street, who trembles for the first time now that ballistic missiles can reach American cities; very tempting, especially for America; it excludes accidents, even a madman in power without a knife. Mikoyan: a bomb may fall on their heads; small nations too will be glad.'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 424–25 (stenogram). Made public: 2003. Names: Khrushchev, Mikoyan. Check: the place.'
+    tags: [name:khrushchev-nikita-s, name:mikoyan-anastas, polity:ussr]
+  - id: cal.1960-02-01.soviet-union-leadership-4
+    when: Feb. 1
+    date: '1960-02-01'
+    place: moscow
+    thread: soviet-union-leadership
+    also: [testing]
+    follows:
+      - cal.1960-02-01.soviet-union-leadership-3
+    part_of: cal.1960-02-01.soviet-union
+    c: 'Khrushchev: the Foreign Ministry memorandum, read yesterday, is lazy: says we cut forces unilaterally, not our position, tactics or control; give me Lodge''s proposals; I do not know Britain''s position, nor France''s. Gromyko: neither has formal proposals; they speak of starting with delivery vehicles, not excluding a ban on atomic weapons. Khrushchev: they have none; de Gaulle opposes force cuts. Mikoyan: our first battle was the UN scheme.'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 425 (stenogram), 1071 nn.2–5. Made public: 2003. Names: Khrushchev, Gromyko, Mikoyan, Lodge, de Gaulle. Check: the place.'
+    tags: [name:khrushchev-nikita-s, name:gromyko-andrei, name:mikoyan-anastas, name:lodge-henry-cabot, name:de-gaulle-charles, polity:ussr]
+  - id: cal.1960-02-01.soviet-union-leadership-5
+    when: Feb. 1
+    date: '1960-02-01'
+    place: moscow
+    thread: soviet-union-leadership
+    also: [testing]
+    follows:
+      - cal.1960-02-01.soviet-union-leadership-4
+    part_of: cal.1960-02-01.soviet-union
+    c: 'Mikoyan: unilateral cuts overfulfilled, the West''s old position 1.7 million; Khrushchev: we had 2.5 million, then 1.8. Mikoyan: the Committee of Ten meets Mar. 15, with Khrushchev in France; sound out de Gaulle; delivery vehicles to go first, atomic weapons left; even refused, we gain; infantry cuts answer charges of duplicity; America has no position and will stall. Khrushchev: they are bargaining, and we will upset the result; answer on submarines by offering to destroy submarine and surface fleets.'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 426 (stenogram), 1071 n.6. Made public: 2003. Names: Mikoyan, Khrushchev, de Gaulle. Check: the place.'
+    tags: [name:mikoyan-anastas, name:khrushchev-nikita-s, name:de-gaulle-charles, polity:ussr]
+  - id: cal.1960-02-01.soviet-union-leadership-6
+    when: Feb. 1
+    date: '1960-02-01'
+    place: moscow
+    thread: soviet-union-leadership
+    also: [testing, china]
+    follows:
+      - cal.1960-02-01.soviet-union-leadership-5
+    part_of: cal.1960-02-01.soviet-union
+    c: 'Mikoyan: a telegram from London today: the Chinese ambassador told ours the Westerners will stall because China''s question is unresolved; the fault is theirs for not inviting China. He backs the proposal: add new elements to the old scheme and a second position matched to the French one. Khrushchev: it strengthens us and we lose nothing.'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 426–27 (stenogram), 1071 n.7 (the telegram not found). Made public: 2003. Names: Mikoyan, Khrushchev. Check: the place.'
+    tags: [name:mikoyan-anastas, name:khrushchev-nikita-s, polity:ussr]
+  - id: cal.1960-02-01.soviet-union-leadership-7
+    when: Feb. 1
+    date: '1960-02-01'
+    place: moscow
+    thread: soviet-union-leadership
+    also: [testing]
+    follows:
+      - cal.1960-02-01.soviet-union-leadership-6
+    part_of: cal.1960-02-01.soviet-union
+    c: 'Aristov: the West counts this its strongest card; the American bases in Europe and the East must go, for a U-2 could deliver weapons from them. Khrushchev: then also from a maize or potato field; bombers and fighters destroyed, transport, artillery, anti-aircraft and rockets kept, bases ended, troops home. Mikoyan: need not demand infantry withdrawal at once. Khrushchev: demand it, then retreat; if refused, offer to end naval basins, airfields and submarine and surface fleets.'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 427 (stenogram), 1071 n.8. Made public: 2003. Names: Aristov, Khrushchev, Mikoyan. Check: the place.'
+    tags: [name:aristov-averky-b, name:khrushchev-nikita-s, name:mikoyan-anastas, polity:ussr]
+  - id: cal.1960-02-01.soviet-union-leadership-8
+    when: Feb. 1
+    date: '1960-02-01'
+    place: moscow
+    thread: soviet-union-leadership
+    also: [testing]
+    follows:
+      - cal.1960-02-01.soviet-union-leadership-7
+    part_of: cal.1960-02-01.soviet-union
+    c: 'Brezhnev backs the proposal: through the Committee of Ten it would lack the effect of the American trip; continue that in France, with a speech mid-visit, its substance kept secret until then. Khrushchev: possible at the end; he would publish it for world opinion while the delegate tables it. Ignatov: details in the Committee after. Mikoyan: the delegation might speak ten days earlier on the old scheme; Khrushchev: hard.'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 427–28 (stenogram), 1071 nn.9–10. Made public: 2003. Names: Brezhnev, Khrushchev, Ignatov, Mikoyan. Check: the place.'
+    tags: [name:brezhnev-leonid, name:khrushchev-nikita-s, name:ignatov-nikolai-g, name:mikoyan-anastas, polity:ussr]
+  - id: cal.1960-02-01.soviet-union-leadership-9
+    when: Feb. 1
+    date: '1960-02-01'
+    place: moscow
+    thread: soviet-union-leadership
+    also: [testing]
+    follows:
+      - cal.1960-02-01.soviet-union-leadership-8
+    part_of: cal.1960-02-01.soviet-union
+    c: 'Gromyko: if bombers and military aviation are destroyed there are no air bases, and stores go with them. Khrushchev: without rockets and planes, bombs do not matter; leave stores aside. Gromyko asks whether nuclear weapons stay; Khrushchev: destroy them, but do not break over it. Gromyko: the West refused both a nuclear-first and a conventional-first start; the navy is new. Khrushchev: then there were no missile submarines.'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 428 (stenogram). Made public: 2003. Names: Gromyko, Khrushchev, Aristov. Check: the place.'
+    tags: [name:gromyko-andrei, name:khrushchev-nikita-s, name:aristov-averky-b, polity:ussr]
+  - id: cal.1960-02-01.soviet-union-leadership-10
+    when: Feb. 1
+    date: '1960-02-01'
+    place: moscow
+    thread: soviet-union-leadership
+    also: [testing]
+    follows:
+      - cal.1960-02-01.soviet-union-leadership-9
+    part_of: cal.1960-02-01.soviet-union
+    c: 'Gromyko: they will reject the first variant, with nuclear weapons destroyed; the second strengthens us, American warheads in store useless without tanker aircraft. He backs it but would not table it at once in the Committee of Ten: hold it for months, to autumn or the summit, then announce it at the Supreme Soviet, since the summit lasts only a week; offer it as the alternative to complete disarmament. Mikoyan: perhaps keep it for the summit.'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 429 (stenogram). Made public: 2003. Names: Gromyko, Mikoyan, Khrushchev. Check: the place.'
+    tags: [name:gromyko-andrei, name:mikoyan-anastas, name:khrushchev-nikita-s, polity:ussr]
+  - id: cal.1960-02-01.soviet-union-leadership-11
+    when: Feb. 1
+    date: '1960-02-01'
+    place: moscow
+    thread: soviet-union-leadership
+    also: [testing]
+    follows:
+      - cal.1960-02-01.soviet-union-leadership-10
+    part_of: cal.1960-02-01.soviet-union
+    c: 'Kosygin: industrial potential matters; guarantee that the capacity to make missiles and aircraft is destroyed, with control, or one side could restore it. Khrushchev: they will raise that. Ignatov: they will not agree to complete disarmament and say our unilateral cuts keep our strength; a more terrible weapon is being readied, and Americans speak of our Pacific rocket tests; tell France we offer to start with carriers'' and submarines'' bases; nothing to say at the summit.'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 429–30 (stenogram). Made public: 2003. Names: Kosygin, Ignatov, Khrushchev. Check: the place.'
+    tags: [name:kosygin-aleksei, name:ignatov-nikolai-g, name:khrushchev-nikita-s, polity:ussr]
+  - id: cal.1960-02-01.soviet-union-leadership-12
+    when: Feb. 1
+    date: '1960-02-01'
+    place: moscow
+    thread: soviet-union-leadership
+    also: [testing]
+    follows:
+      - cal.1960-02-01.soviet-union-leadership-11
+    part_of: cal.1960-02-01.soviet-union
+    c: 'Ignatov: announce it in the last three days of a week in France. Khrushchev: maybe at a press conference. Mukhitdinov: announce it publicly, not at a session, so the whole world knows at once; rockets, delivery means and bases go together, the rocket our main trump; table it during the French visit.'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 430 (stenogram). Made public: 2003. Names: Ignatov, Khrushchev, Mukhitdinov. Check: the place.'
+    tags: [name:ignatov-nikolai-g, name:khrushchev-nikita-s, name:mukhitdinov-nuritdin-a, polity:ussr]
+  - id: cal.1960-02-01.soviet-union-leadership-13
+    when: Feb. 1
+    date: '1960-02-01'
+    place: moscow
+    thread: soviet-union-leadership
+    also: [testing]
+    follows:
+      - cal.1960-02-01.soviet-union-leadership-12
+    part_of: cal.1960-02-01.soviet-union
+    c: 'Khrushchev answers Gromyko and Mikoyan: the offer is old in form, new in quality: then we lacked missiles and Americans, strong in bombers, were unreachable, so giving up European air bases won us nothing; our intercontinental missile ended that; "from strength" and "brink of war" are dropped, their author dead; Americans tremble (Rockefeller''s civil-defense report); honest people now believe we want disarmament.'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 430–31 (stenogram), 1071 n.11, 1072 n.12. Made public: 2003. Names: Khrushchev, Gromyko, Mikoyan, Dulles, Rockefeller. Check: the place.'
+    tags: [name:khrushchev-nikita-s, name:gromyko-andrei, name:mikoyan-anastas, name:dulles-john-foster, name:rockefeller-nelson, polity:ussr]
+  - id: cal.1960-02-01.thailand
+    when: Feb. 1
+    date: '1960-02-01'
+    place: moscow
+    thread: thailand
+    also: [soviet-union]
+    c: 'Khrushchev receives Thailand''s ambassador, who thanks him for Soviet policy, wishes success and praises the work to relax tension and end the cold war; Khrushchev: Thailand, America''s ally, has no respect for us.'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 431 (stenogram: Khrushchev to the Presidium), 1072 n.13. Made public: 2003. Names: Khrushchev, Manu Amatayakul. Check: the place.'
+    tags: [name:khrushchev-nikita-s, name:manu-amatayakul, polity:ussr]
+  - id: cal.1960-02-01.soviet-union-leadership-14
+    when: Feb. 1
+    date: '1960-02-01'
+    place: moscow
+    thread: soviet-union-leadership
+    also: [testing]
+    follows:
+      - cal.1960-02-01.soviet-union-leadership-13
+    part_of: cal.1960-02-01.soviet-union
+    c: 'Brezhnev: announcing it in France would help serious talk among heads of government and need no long speech; waiting a year is wrong, as pressure and initiative work better; a battering ram, not a session question: ending nuclear tests and cutting the army we announced and did. Khrushchev: a session may answer that it has already empowered full disarmament.'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 431 (stenogram). Made public: 2003. Names: Brezhnev, Khrushchev, Gromyko. Check: the place.'
+    tags: [name:brezhnev-leonid, name:khrushchev-nikita-s, name:gromyko-andrei, polity:ussr]
+  - id: cal.1960-02-01.soviet-union-leadership-15
+    when: Feb. 1
+    date: '1960-02-01'
+    place: moscow
+    thread: soviet-union-leadership
+    also: [testing]
+    follows:
+      - cal.1960-02-01.soviet-union-leadership-14
+    part_of: cal.1960-02-01.soviet-union
+    c: 'Konev: the most powerful offensive yet, beyond the 1.2 million cut, which the West calls a ground-force trick; Gates''s explanation made things worse; the people will be won and capitalists shaken; best proclaimed from Russian soil, in the government''s and Central Committee''s name. Aristov: the French on our side are good too. Brezhnev: the UN speech made its impression; remember the hands reaching to Khrushchev.'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 431–32 (stenogram). Made public: 2003. Names: Konev, Gates, Aristov, Brezhnev, Khrushchev. Check: the place.'
+    tags: [name:konev-ivan-stepanovich, name:gates-thomas-s-jr, name:aristov-averky-b, name:brezhnev-leonid, name:khrushchev-nikita-s, polity:ussr]
+  - id: cal.1960-02-01.soviet-union-leadership-16
+    when: Feb. 1
+    date: '1960-02-01'
+    place: moscow
+    thread: soviet-union-leadership
+    also: [testing]
+    follows:
+      - cal.1960-02-01.soviet-union-leadership-15
+    part_of: cal.1960-02-01.soviet-union
+    c: 'Pospelov: stronger than the session offers, it takes the last argument from our enemies; not to wait a year; France, where de Gaulle will give a hook, or else a summit press conference. Khrushchev: the summit has only four people, its audience the heads'' wives. Aristov: put it to the Supreme Soviet after France; Khrushchev: no grounds, it already approved complete disarmament. Pospelov: before the American elections.'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 432 (stenogram). Made public: 2003. Names: Pospelov, Khrushchev, Aristov, de Gaulle. Check: the place.'
+    tags: [name:pospelov, name:khrushchev-nikita-s, name:aristov-averky-b, name:de-gaulle-charles, polity:ussr]
+  - id: cal.1960-02-01.soviet-union-leadership-17
+    when: Feb. 1
+    date: '1960-02-01'
+    place: moscow
+    thread: soviet-union-leadership
+    also: [testing]
+    follows:
+      - cal.1960-02-01.soviet-union-leadership-16
+    part_of: cal.1960-02-01.soviet-union
+    c: 'Gromyko: put it off some months, Eisenhower coming; hear their answer to complete disarmament. Mikoyan: things differ from five years ago; hold it to the end; give March to May, talk with Eisenhower, then declare at a press conference that summit and committees are stuck; use our plan 100 percent; the Supreme Soviet unsuitable. Khrushchev: that would turn the legislature into a propaganda organ. Mikoyan: wait two or three months; a new wave in the second half.'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 432–33 (stenogram). Made public: 2003. Names: Gromyko, Mikoyan, Khrushchev, Eisenhower. Check: the place.'
+    tags: [name:gromyko-andrei, name:mikoyan-anastas, name:khrushchev-nikita-s, name:eisenhower-dwight-d, polity:ussr]
+  - id: cal.1960-02-01.soviet-union-leadership-18
+    when: Feb. 1
+    date: '1960-02-01'
+    place: moscow
+    thread: soviet-union-leadership
+    also: [testing]
+    follows:
+      - cal.1960-02-01.soviet-union-leadership-17
+    part_of: cal.1960-02-01.soviet-union
+    c: 'Zorin: the offer is within general and complete disarmament, a question of where to start; it strengthens pressure for practical steps now; we are ready to begin with rockets. Khrushchev: regrouping before the offensive; they reproach us for refusing to destroy our strongest means. Mikoyan: so far only in the press; Gromyko: the idea has been supported. Zorin: their position will be clear in ten to twelve days.'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 433 (stenogram). Made public: 2003. Names: Zorin, Khrushchev, Mikoyan, Gromyko. Check: the place.'
+    tags: [name:zorin-valerian, name:khrushchev-nikita-s, name:mikoyan-anastas, name:gromyko-andrei, polity:ussr]
+  - id: cal.1960-02-01.soviet-union-leadership-19
+    when: Feb. 1
+    date: '1960-02-01'
+    place: moscow
+    thread: soviet-union-leadership
+    also: [testing, china, france]
+    follows:
+      - cal.1960-02-01.soviet-union-leadership-18
+    part_of: cal.1960-02-01.soviet-union
+    c: 'Khrushchev: in the revolution''s first days he agitated for communes, as the Chinese do now; a peasant asked for his hat, he asked for the mare; laughter. Aristov: draw France close for two UN votes. Khrushchev: impossible, de Gaulle is reactionary and hates communists; Mikoyan: he will maneuver, never join us. Khrushchev: we want to catch each other; never our ally. Aristov: we need a hook to make him speak.'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 434 (stenogram). Made public: 2003. Names: Khrushchev, Aristov, Mikoyan, de Gaulle. Check: the place.'
+    tags: [name:khrushchev-nikita-s, name:aristov-averky-b, name:mikoyan-anastas, name:de-gaulle-charles, polity:ussr]
+  - id: cal.1960-02-01.soviet-union-leadership-20
+    when: Feb. 1
+    date: '1960-02-01'
+    place: moscow
+    thread: soviet-union-leadership
+    also: [testing, france, africa-algeria-morocco]
+    follows:
+      - cal.1960-02-01.soviet-union-leadership-19
+    part_of: cal.1960-02-01.soviet-union
+    c: 'Khrushchev: what matters is America, not even Britain; de Gaulle has no missiles or bombs, only his trousers to destroy, and will not go against America lest bourgeois France turn on him; Algiers shouts "de Gaulle to the gallows". The second position is stronger as the first came under fire; now commit the main reserve. Old scheme primitive, lazy. Mikoyan: no creative aims set; a week for both positions, tactics and arguments; press conference or activ.'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 434 (stenogram). Made public: 2003. Names: Khrushchev, Mikoyan, de Gaulle. Check: the place.'
+    tags: [name:khrushchev-nikita-s, name:mikoyan-anastas, name:de-gaulle-charles, polity:ussr]
+  - id: cal.1960-02-01.soviet-union-leadership-21
+    when: Feb. 1
+    date: '1960-02-01'
+    place: moscow
+    thread: soviet-union-leadership
+    also: [testing]
+    follows:
+      - cal.1960-02-01.soviet-union-leadership-20
+    part_of: cal.1960-02-01.soviet-union
+    c: 'Khrushchev: Brezhnev is right; secret documents show the West''s positions, already in print. Molotov once urged recognizing the vote on German reunification for tactical reasons; we refused. The offer is honest; they now call us stronger. Kosygin: hard to object. Khrushchev: we frightened people with this weapon, now say destroy it; Konev raises atomic artillery, a delivery means too. About a week, present it Feb. 7–8: Foreign and Defense Ministries (Gromyko, Malinovsky) to rework.'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 435 (stenogram). Made public: 2003. Names: Khrushchev, Brezhnev, Molotov, Kosygin, Konev, Gromyko, Malinovsky. Check: the place.'
+    tags: [name:khrushchev-nikita-s, name:brezhnev-leonid, name:molotov-vyacheslav-mikhailovich, name:kosygin-aleksei, name:konev-ivan-stepanovich, name:gromyko-andrei, name:malinovsky-rodion-y, polity:ussr]
   - id: cal.1960-02-02.states-and-cities
     when: Feb. 2
     date: '1960-02-02'
@@ -5688,8 +5951,13 @@ entries:
     date: '1960-02-06'
     thread: italy
     also: [soviet-union]
-    c: Gronchi, President of Italy, visits the Soviet Union.
-    n: '[FRUS 1958–60, IX, doc. 68](https://history.state.gov/historicaldocuments/frus1958-60v09/d68) n.2. Names: Gronchi.'
+    c: Gronchi, President of Italy, visits the Soviet Union.{1} Voroshilov, Khrushchev and Gromyko hold talks with him and with Pella, Italy's Foreign Minister.{2}
+    n: '[FRUS 1958–60, IX, doc. 68](https://history.state.gov/historicaldocuments/frus1958-60v09/d68) n.2. [[w.prezidium-tsk-kpss-1954]], I, 1072 n.5 (the editors). Names: Gronchi.'
+    src:
+      c: 3290c445
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d68: 1'
+        - 'w.prezidium-tsk-kpss-1954 I, 1072 n.5: 2'
     tags: [name:gronchi-giovanni, a:polity:it, a:polity:ussr]
   - id: cal.1960-02-06.thailand
     when: Feb. 6–7
@@ -6296,6 +6564,14 @@ entries:
     c: 'Lippmann, ''American Policy in Algeria'', in the *New York Herald Tribune*, Feb. 6 and 7: the Algiers rebels'' surrender is only a beginning, strong economic, political and military groups behind the young zealots meaning to undo de Gaulle''s promise of self-determination. The United States should back the proposal, and erred in not backing France at the United Nations in November; Algeria is no simple colonial question to be settled by withdrawing troops and officials but a society of two peoples living apart and mixed, and de Gaulle''s experiment in a double society, in the interest of France, Algeria, Africa and world peace, must get every chance, failure leaving at best partition with the French on the coast, at worst tyranny or chaos. America should use its good offices in Tunisia, Morocco and elsewhere to persuade the Algerian nationalists that now or perhaps never is the time to work with de Gaulle, whose good faith the past ten days show; its support quiet but clear, replacing last autumn''s hesitation and abstention.'
     n: '"Lipuman wei Meiguo chashou A''erjiliya wenti xiance" 李普曼为美国插手阿尔及利亚问题献策 ("Lippmann Offers Advice on U.S. Intervention in Algeria"), [[w.cankao-xiaoxi]], [Feb. 11, 1960, 4](https://cn.govopendata.com/cankaoxiaoxi/1960/02/11/4/) (*New York Herald Tribune*). Names: Lippmann, de Gaulle.'
     tags: [name:lippmann-walter, name:de-gaulle-charles]
+  - id: cal.1960-02-06.south-asia-6
+    when: Feb. 6
+    date: '1960-02-06'
+    thread: south-asia
+    also: [soviet-union]
+    c: 'A joint Soviet–Indian communiqué closes Voroshilov''s goodwill visit of Jan. 20 to Feb. 6, made at President Prasad''s invitation: talks with Nehru took up the international situation and India''s development plans; Kuznetsov, Ambassador Benediktov and others attended.'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 1072 n.2 (the editors, citing *Pravda*, Jan. 21 and Feb. 6). Names: Benediktov, Prasad, Voroshilov, Nehru, Kuznetsov.'
+    tags: [name:benediktov-ivan-a, name:prasad-rajendra, name:voroshilov-kliment-e, name:nehru-jawaharlal, name:kuznetsov-vasily-v, polity:ussr]
   - id: cal.1960-02-07.program
     when: Feb. 7
     date: '1960-02-07'
@@ -6322,14 +6598,18 @@ entries:
     date: '1960-02-07'
     place: moscow
     thread: soviet-union
-    c: 'Moscow, the Bolshoi. Khrushchev keeps Lodge at his side, President Gronchi of Italy neglected.{1} Lodge: the Soviet Union ahead in rocketry; Khrushchev: "no we''re not; not really."{2}'
-    n: '[FRUS 1958–60, X, pt. 1, doc. 146](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d146) (Lodge to Herter, Feb. 9: the Bolshoi, Feb. 7; the Kremlin, Feb. 8, the President free to travel anywhere in the Soviet Union). [[w.fursenko-khrushchevs-cold-war]], 257–58 (Lodge in Moscow; the words). Made public: FRUS 1958–60, X, pt. 1 (1993). Names: Khrushchev, Lodge, Gronchi.'
+    c: 'Moscow, the Bolshoi.{3} Khrushchev keeps Lodge at his side, President Gronchi of Italy neglected.{4} Lodge: the Soviet Union ahead in rocketry; Khrushchev: "no we''re not; not really."{2} In the talks of Feb. 7 and 8, Khrushchev tells Lodge that he knows the people and government of the United States want peace.{5}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: '[FRUS 1958–60, X, pt. 1, doc. 146](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d146) (Lodge to Herter, Feb. 9: the Bolshoi, Feb. 7; the Kremlin, Feb. 8, the President free to travel anywhere in the Soviet Union). [[w.fursenko-khrushchevs-cold-war]], 257–58 (Lodge in Moscow; the words); [[w.prezidium-tsk-kpss-1954]], I, 1071 n.4 (the editors). Made public: FRUS 1958–60, X, pt. 1 (1993). Names: Khrushchev, Lodge, Gronchi.'
     src:
-      c: 678e8889
+      c: e2120edc
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1958-60v10p1/d146: 1, 2'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v10p1/d146: 3, 4, 2'
         - 'w.fursenko-khrushchevs-cold-war 257–58: 2'
         - 'via w.fursenko-khrushchevs-cold-war 258 n.52: 2'
+        - 'w.prezidium-tsk-kpss-1954 I, 1071 n.4: 4, 5'
     tags: [name:khrushchev-nikita-s, name:lodge-henry-cabot, name:gronchi-giovanni, a:place:moscow, a:polity:it, a:polity:ussr]
     time_range:
       - 1960-02-07T16:00Z
@@ -8409,6 +8689,28 @@ entries:
     c: 'Nehru, in a written answer to the Lok Sabha, gives what the states had spent on the Tibetan refugees to the end of 1959: West Bengal 645,241 rupees, the North-East Frontier Agency 339,600, Punjab 123,786 and Sikkim 106,700.'
     n: '"Nihelu shuo Yin ge bang yiwei Xizang '' nanmin '' zhifu 12 wan Lubi" 尼赫鲁说印各邦已为西藏''难民''支付１２万卢比 ("Nehru Says the Indian States Have Spent 120,000 Rupees on Tibetan ''Refugees''"), [[w.cankao-xiaoxi]], [Feb. 12, 1960, 4](https://cn.govopendata.com/cankaoxiaoxi/1960/02/12/4/) (New China News Agency, New Delhi, Feb. 9). Names: Nehru. Check: the headline''s 120,000 against the figures, which sum to over 1.2 million.'
     tags: [name:nehru-jawaharlal]
+  - id: cal.1960-02-09.soviet-union-leadership-2
+    when: Feb. 9
+    date: '1960-02-09'
+    place: moscow
+    thread: soviet-union-leadership
+    also: [italy, india]
+    part_of: cal.1960-02-09.soviet-union-leadership
+    c: 'Kuznetsov: Voroshilov complained that he be shown more, and called him a toady. Furtseva: a newsreel was released. Gromyko: before the trip Voroshilov twice said the Foreign Ministry was unfair to him; in the Italian talks he put coexistence as "we will not fight", Khrushchev tactfully correcting him, and on Soviet–Italian relations said "let us end this bazaar".'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 436 (Malin''s notes), 1072 nn.3–5. Made public: 2003. Names: Kuznetsov, Voroshilov, Furtseva, Gromyko, Khrushchev. Check: the place.'
+    tags: [name:kuznetsov-vasily-v, name:voroshilov-kliment-e, name:furtseva-yekaterina-a, name:gromyko-andrei, name:khrushchev-nikita-s, polity:ussr]
+  - id: cal.1960-02-09.soviet-union-leadership-3
+    when: Feb. 9
+    date: '1960-02-09'
+    place: moscow
+    thread: soviet-union-leadership
+    also: [italy, india, communist-parties-abroad]
+    follows:
+      - cal.1960-02-09.soviet-union-leadership-2
+    part_of: cal.1960-02-09.soviet-union-leadership
+    c: 'Khrushchev: approve the CPSU delegation at the Italian Communists'' congress; the India trip was useful; no aggressiveness, even from friends; think of some material concession; no treaties with India; on credits a sympathetic answer, no sum yet, to use in a rally speech. We do not attack Voroshilov, he attacked; vanity eats him; he should ask for a rest himself. The delegation''s work approved.'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 436 (Malin''s notes). Made public: 2003. Names: Khrushchev, Voroshilov. Check: the place.'
+    tags: [name:khrushchev-nikita-s, name:voroshilov-kliment-e, polity:ussr]
   - id: cal.1960-02-10.cuba
     when: Feb. 10
     date: '1960-02-10'
@@ -8942,6 +9244,14 @@ entries:
     also: [france]
     c: It is decided that the North Atlantic Council be kept regularly informed of summit preparations by reports from the participants' delegates and that a NATO observer attend the working groups for the Council.
     n: '[[w.ddf-1960]], I, no. 170, 473 n.4 (telegram REPAN 66, Feb. 10). Made public: [[w.ddf-1960]] (1995). See [[cal.1960-01-18.canada-2]]. Check: the day and place of the decision.'
+  - id: cal.1960-02-10.italy
+    when: Feb. 10
+    date: '1960-02-10'
+    thread: italy
+    also: [soviet-union]
+    c: '*Pravda* prints the Soviet–Italian communiqué on President Gronchi''s talks with Voroshilov, Khrushchev and Gromyko, with Foreign Minister Pella: the sides reviewed the international situation, dwelling on the chief problems, and compared their views.'
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 1072 n.5 (the editors, citing *Pravda*, Feb. 10). Names: Gronchi, Voroshilov, Khrushchev, Gromyko, Pella.'
+    tags: [name:gronchi-giovanni, name:voroshilov-kliment-e, name:khrushchev-nikita-s, name:gromyko-andrei, name:pella-giuseppe, polity:ussr]
   - id: cal.1960-02-11.testing
     when: Feb. 11
     date: '1960-02-11'
@@ -13621,6 +13931,14 @@ entries:
     c: The joint communiqué of Khrushchev's Burma visit states his support for Burmese neutrality and non-alignment.
     n: '[[w.ddf-1960]], I, no. 94, 226 n.2. Names: Khrushchev.'
     tags: [name:khrushchev-nikita-s, ok:fields-time]
+  - id: cal.1960-02-18.soviet-union-leadership
+    when: Feb. 18
+    date: '1960-02-18'
+    place: moscow
+    thread: soviet-union-leadership
+    c: A commission headed by F. R. Kozlov sends the Presidium a note on abolishing taxes on the population, with draft decrees.
+    n: '[[w.prezidium-tsk-kpss-1954]], I, 1073 (the editors). Made public: 2003. Names: F. R. Kozlov. Check: the place.'
+    tags: [name:kozlov-frol-r, polity:ussr]
   - id: cal.1960-02-19.crime-and-hijacking-ca
     when: Feb. 19
     date: '1960-02-19'
