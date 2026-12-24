@@ -17,15 +17,10 @@ ops:
     id: cal.1960-05-02.farm
     item: '[[w.cq-weekly-report]], May 13, 1960, ii'
     'on': date
-- add:
-    entry:
-      id: cal.1960-05-04.congress-2
-      when: May 4
-      date: '1960-05-04'
-      thread: congress
-      place: washington
-      c: The federal pay raise, H.R. 9883, is approved in House committee.
-      n: '[[w.cq-weekly-report]], May 13, 1960, ii.'
+- cite:
+    id: cal.1960-05-04.jobs-and-wages-6
+    item: '[[w.cq-weekly-report]], May 13, 1960, ii'
+    'on': date
 - cite:
     id: cal.1960-05-12.school-aid
     item: '[[w.cq-weekly-report]], May 13, 1960, ii'
@@ -37,8 +32,11 @@ ops:
       date: '1960-05-13'
       thread: congress
       place: washington
-      c: 'CQ''s status of major bills of the 86th Congress: Senate 65 Democrats, 35 Republicans; House 280, 153, four vacancies. Gone to the President: depressed areas (S. 722) and mutual security (H.R. 11510); law, civil rights (H.R. 8601). Passed by one house: school aid (S. 8), veterans'' benefits (S. 1138) and clean elections (S. 2436) in the Senate; rivers and harbors (H.R. 7634), housing (H.R. 10213) and passports (H.R. 9069) in the House. In debate, suspended: foreign investments (H.R. 5). Reported, approved or in hearings: school aid in the House, the student disclaimer affidavit, the International Development Association, Social Security, health insurance for the aged, minimum wage, common-site picketing, wheat, bond interest rates, postal rates, regulatory agency rules, federal pay and World Court powers. No action is shown on the Sugar Act extension, corporate and excise taxes or the gas tax.'
-      n: '[[w.cq-weekly-report]], May 13, 1960, ii. Check: the day; CQ''s table is as of the issue.'
+      c: 'CQ''s box score as of May 13: Senate 65 Democrats, 35 Republicans; House 280 Democrats, 153 Republicans, four vacancies. Of 25 major bills one is law, civil rights, signed May 6; none is vetoed. Since May 6: depressed areas and mutual security are listed as gone to the President; the student disclaimer affidavit was reported in the Senate May 12; the International Development Association approved in the Senate May 9; the federal pay raise, approved in House committee May 4, common-site picketing and rivers and harbors now listed.'
+      n: '[[w.cq-weekly-report]], May 13, 1960, ii. The line''s figures and changes are those of CQ''s box score of May 13, 1960, ii, whose rows are the table beneath. Check: the day.'
+      tags:
+      - ok:fields-place
+      - boxscore:1960-05-13
 - cite:
     id: cal.1960-03-15.cities-and-housing-2
     item: '[[w.cq-weekly-report]], May 13, 1960, ii'
@@ -99,11 +97,10 @@ ops:
       n: '[[w.cq-weekly-report]], May 13, 1960, 827. See [[cal.1960-05-12.middle-east]]. Names: Fulbright.'
       tags:
       - name:fulbright-j-william
-- add-words:
+- cite:
     id: cal.1960-05-02.foreign-aid-5
-    after: end
-    words: Its own version authorizes $1,405,500,000.
     item: '[[w.cq-weekly-report]], May 13, 1960, 827'
+    'on': date
 - cite:
     id: cal.1960-04-21.foreign-aid
     item: '[[w.cq-weekly-report]], May 13, 1960, 827'
@@ -211,7 +208,7 @@ ops:
       - congress
       place: washington
       c: House passes H.R. 11713, $256,476,000 for AEC construction and the civilian power program in fiscal 1961, 321–2, without amendment, after refusing 128–195 Gubser's motion to recommit it to add $107,200,000 for the Stanford linear accelerator, and Hosmer's like amendment, 53–86 on a standing vote.
-      n: '[[w.cq-weekly-report]], May 13, 1960, 830. Names: Gubser, Hosmer.'
+      n: '[[w.cq-weekly-report]], May 13, 1960, 830. See [[cal.1960-04-19.atomic-power-3]]. Names: Gubser, Hosmer.'
       tags:
       - name:gubser-charles-s
       - name:hosmer-craig
@@ -458,20 +455,17 @@ ops:
       n: '[[w.cq-weekly-report]], May 13, 1960, 833. H. Rept. 1558: $30,897,860 below the first House and $8,763,925 below the first Senate figure. Commerce $645,922,375 (maritime $295,165,000, public roads $160,000,000); Panama Canal $25,650,000, Small Business $55,597,000, Tariff Commission $2,455,000. See [[cal.1960-04-27.transportation]].'
       tags:
       - ok:fields-place
-- add:
-    entry:
-      id: cal.1960-05-04.transportation-2
-      when: May 4
-      date: '1960-05-04'
-      thread: transportation
-      also:
-      - congress
-      place: washington
-      c: 'Senate rejects, 38–46, Williams of Delaware''s motion to insist on the anti-junket ban on reduced-rate travel. Williams: if the Executive is censured for taking entertainment from companies it decides about, "how can we in Congress refuse to live by the same code?" Holland: the bill is held up "an unconscionable amount of time" and the Senate''s skirts are clean.'
-      n: '[[w.cq-weekly-report]], May 13, 1960, 833. See [[cal.1960-05-03.transportation]]. Names: Williams, Holland.'
-      tags:
-      - name:williams-john-j
-      - name:holland-spessard-l
+- add-words:
+    id: cal.1960-05-04.congress-3
+    after: end
+    words: 'Williams: if the Executive is censured for taking entertainment from companies it decides about, "how can we in Congress refuse to live by the same code?" Holland: the bill is held up "an unconscionable amount of time" and the Senate''s skirts are clean.'
+    item: '[[w.cq-weekly-report]], May 13, 1960, 833'
+- names:
+    id: cal.1960-05-04.congress-3
+    add:
+    - Holland
+    tags:
+    - name:holland-spessard-l
 - cite:
     id: cal.1960-04-25.trade-2
     item: '[[w.cq-weekly-report]], May 13, 1960, 833'
@@ -490,7 +484,7 @@ ops:
       - congress
       place: washington
       c: 'Senate passes H.R. 10550 by voice, sending the President a two-year extension of the Export Control Act, to June 30, 1962: the Commerce Secretary''s controls to keep strategic goods from the Sino-Soviet bloc and prevent shortages at home.'
-      n: '[[w.cq-weekly-report]], May 13, 1960, 833.'
+      n: '[[w.cq-weekly-report]], May 13, 1960, 833. See [[cal.1960-04-25.trade-2]].'
 - add:
     entry:
       id: cal.1960-05-04.economy
@@ -1255,21 +1249,95 @@ ops:
       date: '1960-05-13'
       thread: elections-1960
       place: oregon
-      c: 'Oregon''s Congressional primaries: Maurine Neuberger and former Governor Elmo Smith are expected to win the Senate nominations easily, for both the short term to Jan. 3, 1961, and the full term; all four Representatives are favored for renomination, and Steve Anderson in the 1st, Phair in the 2nd, Hill in the 3rd and Durno in the 4th to oppose them.'
-      n: '[[w.cq-weekly-report]], May 13, 1960, 841. Names: Neuberger, Smith, Anderson, Phair, Hill, Durno. Check: the day.'
+      c: 'Oregon''s May 20 Congressional primaries: the incumbents are favored for renomination in all four districts.'
+      n: '[[w.cq-weekly-report]], May 13, 1960, 841. Check: the day.'
       tags:
-      - name:neuberger-maurine-b
-      - name:elmo-smith
-      - name:steve-anderson
-      - name:ronald-e-phair
-      - name:richard-hill
-      - name:durno-edwin-r
       - name:norblad-albin-w-jr
       - name:ullman-albert-c
       - name:green-edith
       - name:porter-charles-o
       - state:or
       gloss: 'The candidates CQ lists (May 13, 1960, 841). 1st: Steve Anderson, Marv Owens (D); Walter Norblad (R). 2nd: Al Ullman (D); Ronald E. Phair (R). 3rd: Edith Green, Brooks Washburne (D); Richard (Dick) Hill, Wallace L. Lee, Orval Rasor (R). 4th: Charles O. Porter (D); Edwin R. Durno, Leslie P. Fleming (R).'
+- add:
+    entry:
+      id: cal.1960-05-13.elections-1960-4
+      when: By May 13
+      date: '1960-05-13'
+      thread: elections-1960
+      also:
+      - congress
+      place: oregon
+      part_of: cal.1960-05-13.elections-1960-3
+      c: 'Oregon, Senate: Maurine Neuberger, widow of the late Senator, and former Governor Elmo Smith are expected to win the Democratic and Republican nominations easily, for both the short term to Jan. 3, 1961, and the full term.'
+      n: '[[w.cq-weekly-report]], May 13, 1960, 841. Names: Neuberger, Smith. Check: the day.'
+      tags:
+      - name:neuberger-maurine-b
+      - name:elmo-smith
+      - state:or
+- add:
+    entry:
+      id: cal.1960-05-13.elections-1960-5
+      when: By May 13
+      date: '1960-05-13'
+      thread: elections-1960
+      also:
+      - congress
+      place: oregon
+      part_of: cal.1960-05-13.elections-1960-3
+      c: 'Oregon 1st District Democrats: Steve Anderson, a Salem attorney, is favored for the nomination to oppose Norblad.'
+      n: '[[w.cq-weekly-report]], May 13, 1960, 841. Names: Anderson, Norblad. Check: the day.'
+      tags:
+      - name:steve-anderson
+      - name:norblad-albin-w-jr
+      - state:or
+- add:
+    entry:
+      id: cal.1960-05-13.elections-1960-6
+      when: By May 13
+      date: '1960-05-13'
+      thread: elections-1960
+      also:
+      - congress
+      place: oregon
+      part_of: cal.1960-05-13.elections-1960-3
+      c: 'Oregon 2nd District Republicans: Ronald E. Phair, a Klamath Falls businessman, is favored for the nomination to oppose Ullman.'
+      n: '[[w.cq-weekly-report]], May 13, 1960, 841. Names: Phair, Ullman. Check: the day.'
+      tags:
+      - name:ronald-e-phair
+      - name:ullman-albert-c
+      - state:or
+- add:
+    entry:
+      id: cal.1960-05-13.elections-1960-7
+      when: By May 13
+      date: '1960-05-13'
+      thread: elections-1960
+      also:
+      - congress
+      place: oregon
+      part_of: cal.1960-05-13.elections-1960-3
+      c: 'Oregon 3rd District Republicans: Richard (Dick) Hill of Portland is favored for the nomination to oppose Edith Green.'
+      n: '[[w.cq-weekly-report]], May 13, 1960, 841. Names: Hill, Green. Check: the day.'
+      tags:
+      - name:richard-hill
+      - name:green-edith
+      - state:or
+- add:
+    entry:
+      id: cal.1960-05-13.elections-1960-8
+      when: By May 13
+      date: '1960-05-13'
+      thread: elections-1960
+      also:
+      - congress
+      place: oregon
+      part_of: cal.1960-05-13.elections-1960-3
+      c: 'Oregon 4th District Republicans: state Senator Edwin R. Durno, a retired physician, is favored for the nomination to oppose Porter.'
+      n: '[[w.cq-weekly-report]], May 13, 1960, 841. Names: Durno, Porter. Check: the day.'
+      tags:
+      - name:durno-edwin-r
+      - name:porter-charles-o
+      - state:or
 - add:
     entry:
       id: cal.1960-05-13.governors
@@ -1986,17 +2054,11 @@ ops:
       place: washington
       c: The Administration opposes S. 3275 at Senate veterans subcommittee hearings.
       n: '[[w.cq-weekly-report]], May 13, 1960, 853. See [[cal.1960-05-10.veterans]].'
-- add:
-    entry:
-      id: cal.1960-04-25.antisubversion
-      when: Apr. 25
-      date: '1960-04-25'
-      thread: antisubversion
-      c: Representative James Roosevelt proposes abolishing the House Un-American Activities Committee.
-      n: '[[w.cq-weekly-report]], May 13, 1960, 853. See [[cal.1960-05-05.antisubversion]]. Names: Roosevelt. Check: the place.'
-      tags:
-      - name:roosevelt-james
-      - ok:fields-place
+- add-words:
+    id: cal.1960-04-25.antisubversion-2
+    after: end
+    words: He proposes abolishing the committee.
+    item: '[[w.cq-weekly-report]], May 13, 1960, 853'
 - add:
     entry:
       id: cal.1960-05-05.antisubversion
@@ -2005,7 +2067,7 @@ ops:
       thread: antisubversion
       place: washington
       c: 'Scherer, of the Un-American Activities Committee, on the House floor: James Roosevelt''s remarks are a "shocking and unjustified attack" on its members; its work should be enlarged and improved, not curtailed.'
-      n: '[[w.cq-weekly-report]], May 13, 1960, 853. See [[cal.1960-04-25.antisubversion]]. Names: Scherer, Roosevelt.'
+      n: '[[w.cq-weekly-report]], May 13, 1960, 853. See [[cal.1960-04-25.antisubversion-2]]. Names: Scherer, Roosevelt.'
       tags:
       - name:scherer-gordon-h
       - name:roosevelt-james
@@ -2179,23 +2241,16 @@ ops:
       thread: transportation
       place: washington
       c: Before a Senate commerce subcommittee, Timothy Murphy, nominee to the Interstate Commerce Commission as a Democrat, says he is now inclined to vote for Nixon out of personal friendship; Ketchum of the Veterans of Foreign Wars calls him an ardent Democrat, McDonald of the Southeastern utility commissioners says he admitted being an "Eisenhower-voting and Nixon-supporting so-called Democrat".
-      n: '[[w.cq-weekly-report]], May 13, 1960, 855. See [[cal.1960-03-14.transportation-5]]. Names: Murphy, Nixon, Ketchum, McDonald. Check: the days of the two testimonies.'
+      n: '[[w.cq-weekly-report]], May 13, 1960, 855. See [[cal.1960-03-14.transportation-5]] and [[cal.1960-05-04.confirmations]]. Names: Murphy, Nixon, Ketchum, McDonald. Check: the days of the two testimonies.'
       tags:
       - name:timothy-j-murphy
       - name:nixon-richard-m
       - name:omar-b-ketchum
       - name:walter-r-mcdonald
-- add:
-    entry:
-      id: cal.1960-05-04.transportation-3
-      when: May 4
-      date: '1960-05-04'
-      thread: transportation
-      place: washington
-      c: Murphy testifies before the Senate Commerce Committee on his nomination to the Interstate Commerce Commission.
-      n: '[[w.cq-weekly-report]], May 13, 1960, 855. See [[cal.1960-05-09.transportation-2]]. Names: Murphy.'
-      tags:
-      - name:timothy-j-murphy
+- cite:
+    id: cal.1960-05-04.confirmations
+    item: '[[w.cq-weekly-report]], May 13, 1960, 855'
+    'on': date
 - cite:
     id: cal.1960-03-14.transportation-5
     item: '[[w.cq-weekly-report]], May 13, 1960, 855'
@@ -3440,19 +3495,13 @@ ops:
       also:
       - conservation
       place: washington
-      c: Fenton (H. Con. Res. 678), Morgan (679), Siler (680) and Natcher (681) introduce further copies of H. Con. Res. 661 on a national fuels policy. Clark, with McCarthy, McNamara, Randolph, Hartke and McGee, introduces S. 3471, standby authority to speed and widen federal programs against recessions under the Employment Act. Bosch, by request, introduces H.R. 12037, more privacy for census answers from 1970; Murray of Tennessee, H.R. 12042, evaluating federal employees' work, and H.R. 12043, amending census law; Reece, H.R. 12044, retirement credit for service in federal-State programs; Rees, copies of 12042 and 12043 (H.R. 12045, 12046); Santangelo, H.R. 12048, a copy of 12007. Kerr introduces S. 3474, a deduction for life insurers of 2 percent of individual accident and health premiums, and S. 3475, bank-like treatment of their losses on certain securities. Bosch introduces H.R. 12036, on foreign taxes paid by certain predecessor corporations; Robison, H.R. 12047, scheduled personal and corporate income tax cuts.
-      n: '[[w.cq-weekly-report]], May 13, 1960, 867–868. Names: Fenton, Morgan, Siler, Natcher, Clark, McCarthy, McNamara, Randolph, Hartke, McGee, Bosch, Murray, Reece, Rees, Santangelo, Kerr, Robison.'
+      c: Fenton (H. Con. Res. 678), Morgan (679), Siler (680) and Natcher (681) introduce further copies of H. Con. Res. 661 on a national fuels policy. Bosch, by request, introduces H.R. 12037, more privacy for census answers from 1970; Murray of Tennessee, H.R. 12042, evaluating federal employees' work, and H.R. 12043, amending census law; Reece, H.R. 12044, retirement credit for service in federal-State programs; Rees, copies of 12042 and 12043 (H.R. 12045, 12046); Santangelo, H.R. 12048, a copy of 12007. Kerr introduces S. 3474, a deduction for life insurers of 2 percent of individual accident and health premiums, and S. 3475, bank-like treatment of their losses on certain securities. Bosch introduces H.R. 12036, on foreign taxes paid by certain predecessor corporations; Robison, H.R. 12047, scheduled personal and corporate income tax cuts.
+      n: '[[w.cq-weekly-report]], May 13, 1960, 867–868. Names: Fenton, Morgan, Siler, Natcher, Bosch, Murray, Reece, Rees, Santangelo, Kerr, Robison.'
       tags:
       - name:fenton-ivor-d
       - name:morgan-thomas-e
       - name:siler-eugene
       - name:natcher-william-h
-      - name:clark-joseph-s
-      - name:mccarthy-eugene-j
-      - name:mcnamara-patrick-v
-      - name:randolph-jennings
-      - name:hartke-rupert-v
-      - name:mcgee-gale-w
       - name:albert-h-bosch
       - name:tom-murray
       - name:reece-brazilla-c
@@ -3867,3 +3916,8 @@ ops:
     kind: expand
     set:
       gloss: 'The roll, CQ House vote 40 ([[w.cq-weekly-report]], May 13, 1960, 870–871). Against: Democrats Andrews and Grant of Alabama; Alford, Gathings, Harris, Mills and Norrell of Arkansas; Bennett, Haley, Rogers and Sikes of Florida; Blitch, Brown, Davis, Flynt, Forrester, Landrum, Pilcher and Preston of Georgia; Pfost of Idaho; Gray, Mack and Shipley of Illinois; Barr, Denton, Harmon, Hogan, Roush and Wampler of Indiana; Hargis of Kansas; Brooks, McSween and Passman of Louisiana; Oliver of Maine; Abernethy, Colmer, Whitten and Winstead of Mississippi; Brown, Hull and Moulder of Missouri; Brock and McGinley of Nebraska; Dulski and Stratton of New York; Alexander, Fountain, Kitchin, Lennon and Whitener of North Carolina; Cook, Levering and Moeller of Ohio; Edmondson, Morris and Steed of Oklahoma; Dent of Pennsylvania; Ashmore, Dorn, Hemphill, Riley and Rivers of South Carolina; Bass, Everett and Murray of Tennessee; Burleson, Casey, Dowdy, Fisher, Kilgore, Patman, Poage, Rogers, Rutherford, Thomas and Wright of Texas; Meyer of Vermont; Abbitt, Harrison, Jennings, Smith and Tuck of Virginia; Bailey and Hechler of West Virginia. Republicans Rhodes of Arizona; Hiestand, Holt, Lipscomb, McDonough, Smith and Utt of California; Budge of Idaho; Allen, Church, Collier, Derwinski, Hoffman, Mason, Michel and Simpson of Illinois; Adair and Bray of Indiana; Gross and Jensen of Iowa; Rees of Kansas; Siler of Kentucky; McIntire of Maine; Bennett, Hoffman and Knox of Michigan; Andersen of Minnesota; Cunningham and Weaver of Nebraska; Becker, Bosch and Wharton of New York; Jonas of North Carolina; Short of North Dakota; Betts, Bow, Brown, Devine, Henderson, Latta, McCulloch and Minshall of Ohio; Belcher of Oklahoma; Gavin and Saylor of Pennsylvania; Berry of South Dakota; Reece of Tennessee; Alger of Texas; Poff of Virginia; Moore of West Virginia; Laird, O''Konski and Van Pelt of Wisconsin; Thomson of Wyoming. Paired for: Democrats Trimble of Arkansas; Miller and Shelley of California; Vinson of Georgia; Hébert of Louisiana; McCormack of Massachusetts; Sullivan of Missouri; Anfuso, Buckley, Celler and Kelly of New York; Walter of Pennsylvania; Fogarty of Rhode Island. Republicans Kilburn, Lindsay and Taylor of New York. Paired against: Democrats Morrison, Thompson and Willis of Louisiana; Williams of Mississippi; Baring of Nevada; Barden, Bonner and Scott of North Carolina; McMillan of South Carolina; Thompson and Young of Texas; Flynn of Wisconsin. Republicans Smith of Kansas; Johansen of Michigan; Scherer of Ohio; Withrow of Wisconsin. Every other Member voting was for.'
+- add-words:
+    id: cal.1960-05-03.economy-3
+    after: end
+    words: The standby authority to speed and widen federal programs against recessions is sought under the Employment Act.
+    item: '[[w.cq-weekly-report]], May 13, 1960, 868'

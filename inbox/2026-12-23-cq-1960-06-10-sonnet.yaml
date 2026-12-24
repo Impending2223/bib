@@ -7,16 +7,17 @@ ops:
       when: By June 10
       date: '1960-06-10'
       thread: congress
-      c: 'Status of major bills in the 86th Congress as of June 10: civil rights (P.L. 86-449) and mutual security
-        (P.L. 86-472) law; depressed areas vetoed May 13; school aid passed by both chambers; passed by one, IDA,
-        rivers and harbors, emergency housing, veterans'' benefits, wheat, corporate-excise taxes, clean elections,
-        foreign investments and passports; reported or approved, the student disclaimer affidavit, Social Security,
-        common-site picketing, sugar, bond interest rates and federal pay; in hearings or awaiting action, omnibus
-        housing, minimum wage, postal rates, agency rules and the International Court reservation; nothing on the
-        gas tax. Senate 65 Democrats, 35 Republicans; House 280 to 153, four vacancies.'
-      n: '[[w.cq-weekly-report]], June 10, 1960, ii. Check: the day.'
+      c: 'CQ''s box score as of June 10: Senate 65 Democrats, 35 Republicans; House 280 Democrats, 153 Republicans,
+        four vacancies. Of 25 major bills two are law (civil rights, May 6; mutual security, May 14) and one vetoed
+        (depressed areas, May 13). Since June 3: the Senate passed the wheat bill June 9; the House passed the corporate
+        and excise taxes June 8; House committees reported the International Development Association June 8 and
+        the Sugar Act extension June 6 and approved Social Security June 9; the Senate committee reported rivers
+        and harbors June 6. CQ now lists omnibus housing and no separate row for health care for the aged.'
+      n: '[[w.cq-weekly-report]], June 10, 1960, ii. The line''s figures and changes are those of CQ''s box score
+        of June 10, 1960, ii, whose rows are the table beneath. Check: the day.'
       tags:
       - ok:fields-place
+      - boxscore:1960-06-10
 - add:
     entry:
       id: cal.1960-06-02.foreign-aid-10
@@ -941,25 +942,105 @@ ops:
       when: By June 10
       date: '1960-06-10'
       thread: elections-1960
+      place: maine
       also:
       - congress
       - governors
-      c: 'Maine''s June 20 primary, by CQ: Senator Margaret Chase Smith unopposed for the Republican nomination
-        and Lucia Cormier, the House minority leader, for the Democratic; Governor John Reed unopposed on the Republican
-        side and Representative Frank Coffin, leaving the House for the governorship, on the Democratic. In the
-        2nd District John Donovan is favored over Roger Dube, and Stanley Tupper has the edge over Roy Sinclair,
-        whom most of the Republican organization backs.'
-      n: '[[w.cq-weekly-report]], June 10, 1960, 995. Names: Smith, Reed, Coffin, Cormier. Check: the day.'
+      c: Maine's primary for Senator, Governor and Congress is June 20; by CQ the only contests are in the 2nd District.
+      n: '[[w.cq-weekly-report]], June 10, 1960, 995. Check: the day.'
       tags:
-      - name:lucia-cormier
+      - state:me
+- add:
+    entry:
+      id: cal.1960-06-10.elections-1960-3
+      when: By June 10
+      date: '1960-06-10'
+      thread: elections-1960
+      place: maine
+      also:
+      - congress
+      c: 'Maine, Senate: Margaret Chase Smith is unopposed for the Republican nomination, and Lucia Cormier of Rumford,
+        minority leader of the State House of Representatives, for the Democratic.'
+      n: '[[w.cq-weekly-report]], June 10, 1960, 995. Names: Smith, Cormier. Check: the day.'
+      tags:
       - name:smith-margaret-chase
+      - name:lucia-cormier
+      - state:me
+      part_of: cal.1960-06-10.elections-1960-2
+- add:
+    entry:
+      id: cal.1960-06-10.elections-1960-4
+      when: By June 10
+      date: '1960-06-10'
+      thread: elections-1960
+      place: maine
+      also:
+      - governors
+      c: 'Maine, Governor: John Reed is unopposed in the Republican primary; Representative Frank Coffin, leaving
+        the House to run, has no Democratic opposition.'
+      n: '[[w.cq-weekly-report]], June 10, 1960, 995. Names: Reed, Coffin. Check: the day.'
+      tags:
       - name:reed-john-h
       - name:coffin-frank-m
       - state:me
-      - ok:fields-place
-      gloss: 'Maine''s candidates by district, Democrats and Republicans ([[w.cq-weekly-report]], June 10, 1960,
-        995; * incumbent): 1st, *James C. Oliver, Peter A. Garland; 2nd, John C. Donovan and Roger P. Dube, Stanley
-        R. Tupper and Roy U. Sinclair; 3rd, David G. Roberts, *Clifford G. McIntire.'
+      part_of: cal.1960-06-10.elections-1960-2
+- add:
+    entry:
+      id: cal.1960-06-10.elections-1960-5
+      when: By June 10
+      date: '1960-06-10'
+      thread: elections-1960
+      place: maine
+      also:
+      - congress
+      c: 'Maine, 1st District: the candidates are Representative James Oliver, Democrat, and Peter Garland, Republican,
+        neither opposed for nomination.'
+      n: '[[w.cq-weekly-report]], June 10, 1960, 995. Names: Oliver, Garland. Check: the day.'
+      tags:
+      - name:james-c-oliver
+      - ok:name-untagged
+      - state:me
+      part_of: cal.1960-06-10.elections-1960-2
+- add:
+    entry:
+      id: cal.1960-06-10.elections-1960-6
+      when: By June 10
+      date: '1960-06-10'
+      thread: elections-1960
+      place: maine
+      also:
+      - congress
+      c: 'Maine, 2nd District: John Donovan, a former Bates College professor, Edmund Muskie''s campaign manager
+        in 1958 and his administrative assistant, is favored for the Democratic nomination over Roger Dube, an Auburn
+        motel owner who has run without success for the Senate, the House and other offices. The edge in the Republican
+        primary goes to Stanley Tupper, a lawyer and former State representative waging a vigorous campaign, against
+        Roy Sinclair of Pittsfield, a former State senator backed by most of the Republican organization.'
+      n: '[[w.cq-weekly-report]], June 10, 1960, 995. Names: Donovan, Muskie, Dube, Tupper, Sinclair. Check: the
+        day.'
+      tags:
+      - name:john-c-donovan
+      - name:muskie-edmund-s
+      - name:tupper-stanley-r
+      - ok:name-untagged
+      - state:me
+      part_of: cal.1960-06-10.elections-1960-2
+- add:
+    entry:
+      id: cal.1960-06-10.elections-1960-7
+      when: By June 10
+      date: '1960-06-10'
+      thread: elections-1960
+      place: maine
+      also:
+      - congress
+      c: 'Maine, 3rd District: the candidates are David Roberts, Democrat, and Representative Clifford McIntire,
+        Republican, neither opposed for nomination.'
+      n: '[[w.cq-weekly-report]], June 10, 1960, 995. Names: Roberts, McIntire. Check: the day.'
+      tags:
+      - name:mcintire-clifford-g
+      - ok:name-untagged
+      - state:me
+      part_of: cal.1960-06-10.elections-1960-2
 - add:
     entry:
       id: cal.1960-06-05.republican-party
@@ -1323,17 +1404,6 @@ ops:
       n: '[[w.cq-weekly-report]], June 10, 1960, 998.'
       tags:
       - ok:fields-place
-- add:
-    entry:
-      id: cal.1960-04-28.elections-1960-los-angeles
-      when: Apr. 28
-      date: '1960-04-28'
-      thread: elections-1960-los-angeles
-      also:
-      - defense
-      place: philadelphia
-      c: The Democrats' advance platform hearing at Philadelphia, on foreign policy and defense.
-      n: '[[w.cq-weekly-report]], June 10, 1960, 998.'
 - add:
     entry:
       id: cal.1960-05-06.elections-1960-los-angeles
@@ -3140,17 +3210,6 @@ ops:
       n: '[[w.cq-weekly-report]], June 10, 1960, 1016.'
 - add:
     entry:
-      id: cal.1960-05-05.defense-7
-      when: May 5
-      date: '1960-05-05'
-      thread: defense
-      place: washington
-      c: House passes H.R. 11998, the Defense Department appropriation for fiscal 1961, with additions of $215 million
-        for F-106 fighters, $115 million for airborne alert, $121 million for anti-submarine warfare and $50 million
-        for airlift.
-      n: '[[w.cq-weekly-report]], June 10, 1960, 1025.'
-- add:
-    entry:
       id: cal.1960-05-18.consumers-2
       when: May 18
       date: '1960-05-18'
@@ -3365,8 +3424,8 @@ ops:
 - add-words:
     id: cal.1960-06-06.conservation
     after: end
-    words: 'Reported amended (S. Rept. 1524): $1,582,798,352 for navigation and flood control, $925,477,852 more
-      than the House voted on July 16, 1959.'
+    words: 'Reported amended (S. Rept. 1524): $1,582,798,352 for navigation and flood control, $925,487,852 more
+      than the $657,310,500 the House voted on July 16, 1959.'
     item: '[[w.cq-weekly-report]], June 10, 1960, 1026'
 - cite:
     id: cal.1960-05-17.soviet-union-u2-20
@@ -3411,7 +3470,8 @@ ops:
 - cite:
     id: cal.1960-04-25.congress
     item: '[[w.cq-weekly-report]], June 10, 1960, 991 (the franked-mail strike)'
-    'on': Struck by voice is the House's franked "Occupant" mail, designed, Williams said, to let Congressmen "flood their states with political propaganda."
+    'on': Struck by voice is the House's franked "Occupant" mail, designed, Williams said, to let Congressmen "flood
+      their states with political propaganda."
 - cite:
     id: cal.1960-06-06.governors-ia
     item: '[[w.cq-weekly-report]], June 10, 1960, 995'
@@ -3706,3 +3766,18 @@ ops:
 - check:
     id: cal.1960-05-28.king
     text: 'Check: CQ, June 10, 1960, 1007, calls the count income tax evasion; the line says perjury.'
+- add-words:
+    id: cal.1960-04-28.democratic-party
+    after: end
+    words: CQ in June gives the Philadelphia meeting's subject as foreign policy and defense.
+    item: '[[w.cq-weekly-report]], June 10, 1960, 998'
+- add-words:
+    id: cal.1960-05-05.defense-9
+    after: end
+    words: The House's additions include $215 million for F-106 fighters, $115 million for airborne alert and $121
+      million for anti-submarine warfare; CQ in June puts the airlift addition at $50 million.
+    item: '[[w.cq-weekly-report]], June 10, 1960, 1025'
+- check:
+    id: cal.1960-06-06.conservation
+    text: 'Check: CQ, June 10, 1960, 1026, prints the difference as $925,477,852; its own two figures give $925,487,852,
+      the line''s.'

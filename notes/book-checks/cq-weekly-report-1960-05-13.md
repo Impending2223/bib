@@ -1,15 +1,19 @@
-# CQ Weekly Report, May 13, 1960 (w.cq-weekly-report): reading of cq-1960-05-13 (Sonnet), Dec. 23, 2026
+# *Congressional Quarterly Weekly Report*, 1960-05-13: the readers' findings, by reader
+
+## Reader sonnet
+
+## CQ Weekly Report, May 13, 1960 (w.cq-weekly-report): reading of cq-1960-05-13 (Sonnet), Dec. 23, 2026
 
 Copy: the run's copy.pdf of the issue (its OCR text beside it), 49 PDF pages; printed page = PDF page + 824 (PDF 3 is p. 827, PDF 47 is p. 871; PDF 2 and 48 are ii and iv; PDF 1 is the cover and PDF 49 is blank).
 Pages read: all 49.
 Cites of this issue already in the tree: none (grep of HEAD's lists), so none to hold up (C29).
 Patch: inbox/2026-12-23-cq-1960-05-13-sonnet.yaml.
 
-## Left, not yet done
+### Left, not yet done
 
 - Nothing of the issue.
 
-## How the issue was told
+### How the issue was told
 
 - "See" links to entries of other waiting patches fail patch-check and were dropped; the merger can restore them: cal.1960-04-04.economy-4 to cal.1960-03-23.economy; cal.1960-04-04.trade-4 to cal.1960-03-23.trade; cal.1960-05-04.economy to cal.1960-03-29.economy-3; cal.1960-03-25.testing-8 to cal.1960-03-10.testing-5; cal.1960-05-10.economy-2 to cal.1960-03-11.economy; cal.1960-05-12.school-aid-3 to cal.1960-03-25.school-aid; cal.1960-05-12.press-and-broadcasting to cal.1960-03-24.press-and-broadcasting; cal.1960-05-10.veterans to cal.1960-03-24.welfare-2; cal.1960-05-09.transportation-2 to cal.1960-03-14.transportation-5.
 - Bills introduced (pp. 865-868): by day of introduction and subject, each with its sponsor, like bills together. The tally (p. 865) is an entry of May 6.
@@ -19,7 +23,7 @@ Patch: inbox/2026-12-23-cq-1960-05-13-sonnet.yaml.
 - Day order (C15): follows set where the page shows an order (Neuberger after Raver, Johnson after Morton, the cotton debate before the House vote, the May 11 news conference in its printed order).
 - Witnesses: none registered.
 
-## The issue's own slips
+### The issue's own slips
 
 - p. 827 words the Cuba clause two ways across pp. 827-828; p. 828 gives the 1959 Senate depressed areas bill as $389.9 million and $389.5 million, and names the Seafarers' president David Hall (Paul Hall).
 - p. 832 dates the House vote on Interior Feb. 29 and the Senate's Mar. 24 (the tree: Feb. 16, Mar. 29).
@@ -32,11 +36,11 @@ Patch: inbox/2026-12-23-cq-1960-05-13-sonnet.yaml.
 
 - Against Voteview's member codes (used only to check the transcription): CQ has Coffin Y and Oliver N on House vote 40 (Voteview the reverse); Senate vote 98 Cooper N and Cotton Y, and votes 99-100 Mansfield and Murray, also differ. The glosses follow CQ.
 
-## Register rows added to sources/people.yaml
+### Register rows added to sources/people.yaml
 
 Allan Nevins (allan-nevins); Antonio Fernos-Isern (antonio-fernos-isern); Arthur R. Schor (arthur-r-schor); Arthur S. Kline (arthur-s-kline); Bob Casey (bob-casey); Calvin Horn (calvin-horn); Charles J. Whiston (charles-j-whiston); Clair A. Callen (clair-a-callen); Clyde Pinson (clyde-pinson); Countess Marianne Thun-Hohenstein (countess-marianne-thun-hohenstein); Donald F. McGinley (donald-f-mcginley); Edward V. Balcomb (edward-v-balcomb); Franklyn D. Holzman (franklyn-d-holzman); Frederic W. Airy (frederic-w-airy); George W. Anderson (george-w-anderson); George W. King (george-w-king); Gerald T. Whelan (gerald-t-whelan); Gilbert S. White (gilbert-s-white); Girard Davidson (girard-davidson); Irving Lipkowitz (irving-lipkowitz); Isador Lubin (isador-lubin); Jack Gremillion (jack-gremillion); James B. Carey (james-b-carey); James L. Delk (james-l-delk); James M. Knowles Jr. (james-m-knowles-jr); James P. Speer II (james-p-speer-ii); Jean Kennedy Smith (jean-kennedy-smith); Jesse N.R. Cecil (jesse-n-r-cecil); John A. Hooper (john-a-hooper); John D. Robb (john-d-robb); John Young Brown (john-young-brown); Joseph F. Carlino (joseph-f-carlino); Joseph Rendon (joseph-rendon); Joseph S. Berliner (joseph-s-berliner); Joseph V. Benesch (joseph-v-benesch); Julia Agase (julia-agase); L. M. LaFollette (l-m-lafollette); Larry Brock (larry-brock); Lawrence Davern (lawrence-davern); Leland Olds (leland-olds); Mac J. Feldhake (mac-j-feldhake); Malcolm Wilson (malcolm-wilson); Martin Hearn (martin-hearn); Marvin E. Walsh (marvin-e-walsh); N. Tito Quintana (n-tito-quintana); O.R. Strackbein (o-r-strackbein); Omar B. Ketchum (omar-b-ketchum); Oskar Teuber (oskar-teuber); Patricia Kennedy Lawford (patricia-kennedy-lawford); Philip B. Taylor (philip-b-taylor); Philip LeBoutillier Jr. (philip-leboutillier-jr); Ralph E. Casey (ralph-e-casey); Richard Hill (richard-hill); Robert R. Neal (robert-r-neal); Ronald E. Phair (ronald-e-phair); Rose Kennedy (rose-kennedy); Russell R. Mueller (russell-r-mueller); Seymour E. Harris (seymour-e-harris); Simon H. Rifkind (simon-h-rifkind); Stanley R. Cox Jr. (stanley-r-cox-jr); Steve Anderson (steve-anderson); Steven D. Narick (steven-d-narick); Thomas W. Power (thomas-w-power); Thurman J. Hamlin (thurman-j-hamlin); Walter R. McDonald (walter-r-mcdonald); Willard W. Gatchell (willard-w-gatchell); William E. Mueller (william-e-mueller); William F. Cowles (william-f-cowles); William F. Schnitzler (william-f-schnitzler); Wilton B. Cupp (wilton-b-cupp).
 
-## Passed over
+### Passed over
 
 The list was made page by page against the images; each row is what a page dates before the span. Every row's ground is that it is outside the span; all units of 1960 or later are entered.
 
@@ -64,9 +68,9 @@ The list was made page by page against the images; each row is what a page dates
 | 862 | 1949 | the inaugural Eisenhower recalls | outside the span |
 | 865 | 1959 | the introductions, reports and passages of 1959 in the public-law histories of S. 1751 and H.R. 8601 | outside the span |
 
-## Leads
+### Leads
 
-### National
+#### National
 
 - Reports the pages name, not read: H. Rept. 1549, 1558, 1571, 1589, 1592 and 1593; S. Rept. 1270, 1275, 1279, 1287, 1289 and 1302; the Joint Atomic Energy Committee's May 8 summary analysis of its test-detection hearings; the Feb. 9 Defense report on the Military Air Transport Service; the Berkner Panel report.
 - Weekly Report's supplement to its May 6 issue, "Civil Rights Legislation" (p. 860).

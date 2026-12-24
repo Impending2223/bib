@@ -1380,9 +1380,9 @@ ops:
       - name:chotiner-murray-m
       - name:bell-alphonzo
       - name:nixon-richard-m
+      - name:jerry-pacht
       - state:ca
       - ok:fields-place
-      - ok:name-untagged
 - add:
     entry:
       id: cal.1960-05-27.elections-1960-primaries-23
@@ -3857,18 +3857,15 @@ ops:
       - name:william-j-cheyney
 - add:
     entry:
-      id: cal.1960-04-27.press-and-broadcasting-2
-      when: Apr. 27
-      date: '1960-04-27'
-      thread: press-and-broadcasting
-      also:
-      - alabama
-      c: Patterson says he will sue the New York *Times* over the advertisement of the committee to defend Martin Luther King.
-      n: '[[w.cq-weekly-report]], May 27, 1960, 934. Names: Patterson, King.'
+      id: cal.1960-05-27.congress-7
+      when: By May 27
+      date: '1960-05-27'
+      thread: congress
+      c: 'CQ''s box score as of May 27: Senate 65 Democrats, 35 Republicans; House 280 Democrats, 153 Republicans, four vacancies. Of 25 major bills two, civil rights and mutual security, are law and one, depressed areas, is vetoed. Since May 20: the federal pay raise reported in the House May 23; the corporate and excise tax bill approved in House committee May 25; federal education aid passed the House May 26; House hearings on the minimum wage completed.'
+      n: '[[w.cq-weekly-report]], May 27, 1960, ii; [[w.cq-weekly-report]], May 20, 1960, ii (the box score before). The line''s figures and changes are those of CQ''s box score of May 27, 1960, ii, whose rows are the table beneath. The Senate hearings on the postal rate, "scheduled" May 20, are not listed. Check: the day.'
       tags:
-      - name:patterson-john
-      - name:king-martin-luther-jr
       - ok:fields-place
+      - boxscore:1960-05-27
 - follows:
     id: cal.1960-05-26.school-aid
     add:
@@ -3900,10 +3897,6 @@ ops:
     words: It is the first time he acts under the 1960 Civil Rights Act.
     item: '[[w.cq-weekly-report]], May 27, 1960, 925'
 - cite:
-    id: cal.1960-05-09.voting-rights
-    item: '[[w.cq-weekly-report]], May 27, 1960, 925'
-    'on': Rogers announces he has requested the voting records of four counties
-- cite:
     id: cal.1960-05-13.labor
     item: '[[w.cq-weekly-report]], May 27, 1960, 940'
     'on': Dirksen introduces S. 3548
@@ -3931,3 +3924,13 @@ ops:
 - check:
     id: cal.1960-02-04.school-aid
     text: 'Check: CQ, May 27, 1960, 920, dates Senate passage of S. 8 Feb. 5.'
+- add-words:
+    id: cal.1960-04-27.alabama
+    after: end
+    words: His complaint against the *Times* is an advertisement of the Committee to Defend Martin Luther King.
+    item: '[[w.cq-weekly-report]], May 27, 1960, 934'
+- names:
+    id: cal.1960-04-27.alabama
+    add: King
+    tags:
+    - name:king-martin-luther-jr

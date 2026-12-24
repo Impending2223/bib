@@ -4045,3 +4045,7 @@ Undated in the book, for another source:
 ## CQ Weekly Report, Apr. 29, 1960 (Sonnet reader, merged Dec. 23, 2026)
 - State finance (CQ pp. 707-710): the fiscal 1959 tables by State, for the State finance blocks if the span is extended.
 - cal.1960-04-26.specials and cal.1960-04-26.specials-2: CQ's almost complete shares (p. 717) differ from the entries'.
+
+## CQ Weekly Report, May 13, 1960 (Sonnet reader, merged Dec. 24, 2026)
+- Reports the pages name, not read: H. Rept. 1549, 1558, 1571, 1589, 1592 and 1593; S. Rept. 1270, 1275, 1279, 1287, 1289 and 1302; the Joint Atomic Energy Committee's May 8 summary analysis of its test-detection hearings; the Feb. 9 Defense report on the Military Air Transport Service; the Berkner Panel report.
+- The May 10 Nebraska primary (CQ p. 840): its partial figures and its May 3 dates, against the canvass.

@@ -139,19 +139,6 @@ ops:
       - state:hi
 - add:
     entry:
-      id: cal.1960-05-02.states-and-cities
-      when: May 2
-      date: '1960-05-02'
-      thread: states-and-cities
-      place: washington
-      also:
-      - congress
-      c: House Interior reports H.R. 11602, the Hawaii omnibus bill (H. Rept. 1564), with a $6 million grant for agricultural education added.
-      n: '[[w.cq-weekly-report]], May 20, 1960, 875.'
-      tags:
-      - state:hi
-- add:
-    entry:
       id: cal.1960-05-16.states-and-cities
       when: May 16
       date: '1960-05-16'
@@ -985,13 +972,27 @@ ops:
     'on': House Judiciary begins to consider H.R. 73, Celler's anti-gerrymander bill, ahead of the redistricting of 1961.
 - add:
     entry:
+      id: cal.1960-05-20.elections-1960-primaries-2
+      when: By May 20
+      date: '1960-05-20'
+      thread: elections-1960-primaries
+      also:
+      - governors
+      - congress
+      c: CQ on North Carolina's May 28 primaries for governor, Senator and the House, with a June 25 runoff where no one has a majority and the runner-up demands one.
+      n: '[[w.cq-weekly-report]], May 20, 1960, 889. Check: that the primaries were held as set.'
+      gloss: 'Candidates, CQ''s list ([[w.cq-weekly-report]], May 20, 1960, 889; * incumbent). Democrats and Republicans by district: 1, *Bonner; Ratcliff. 2, *Fountain; Gooding. 3, Henderson, Stallings, Simpkins, Rose, Chalk; Brinson. 4, *Cooley; Temple. 5, *Scott, Ivie, Ealy; Biggam. 6, Murdock, Kornegay; Robb. 7, *Lennon; Clifton. 8, *Kitchin; Snipes. 9, *Alexander, Black, Folger; Bogle. 10, D. Clark, P. Alexander; *Jonas. 11, *Whitener; Dixon. 12, Taylor, Bryson, Horton; Rollman, Shuler.'
+      tags:
+      - state:nc
+- add:
+    entry:
       id: cal.1960-05-20.governors
       when: By May 20
       date: '1960-05-20'
       thread: governors
       also:
       - elections-1960-primaries
-      c: North Carolina votes May 28, with a June 25 runoff where needed. For governor, Luther Hodges barred, Terry Sanford, W. Kerr Scott's campaign manager, is thought to lead four Democrats, against Malcolm Seawell, John Larkins and I. Beverly Lake; a runoff is expected. Robert Gavin is unopposed for the Republican nomination.
+      c: 'North Carolina governor: Luther Hodges barred, Terry Sanford, W. Kerr Scott''s campaign manager, is thought to lead four Democrats, against Malcolm Seawell, John Larkins and I. Beverly Lake; a runoff is expected. Robert Gavin is unopposed for the Republican nomination.'
       n: '[[w.cq-weekly-report]], May 20, 1960, 889. Names: Hodges, Sanford, Scott, Seawell, Larkins, Lake, Gavin. Check: that the primary was held as set.'
       tags:
       - name:hodges-luther-h
@@ -1002,6 +1003,7 @@ ops:
       - name:lake-i-beverly
       - name:gavin-robert-l
       - state:nc
+      part_of: cal.1960-05-20.elections-1960-primaries-2
 - add:
     entry:
       id: cal.1960-05-20.elections-1960-primaries
@@ -1017,33 +1019,114 @@ ops:
       - name:robert-m-mcintosh
       - name:kyle-hayes
       - state:nc
+      part_of: cal.1960-05-20.elections-1960-primaries-2
 - add:
     entry:
-      id: cal.1960-05-20.elections-1960-primaries-2
+      id: cal.1960-05-20.elections-1960-primaries-6
       when: By May 20
       date: '1960-05-20'
       thread: elections-1960-primaries
-      c: 'North Carolina House races: Herbert Bonner is favored over Walter B. Jones (1st); David Henderson leads five for Graham Barden''s seat (3rd); Ralph J. Scott (5th) and Hugh Alexander (9th) are favored; William Murdock and Horace Kornegay are close for Carl Durham''s (6th); David Clark is favored to face Charles R. Jonas (10th); Roy Taylor for David Hall''s vacant seat (12th), Heinz Rollman for the Republicans.'
-      n: '[[w.cq-weekly-report]], May 20, 1960, 889. In the 12th, vacant since Hall died on Jan. 29, a special election for the rest of the term is held with the June 25 runoff if the primary needs none, else the seat stays empty to Jan. 3, 1961. Rollman, an Austrian, came after the war and owns shoe factories. Names: Bonner, Jones, Henderson, Barden, Ralph J. Scott, Alexander, Murdock, Kornegay, Durham, Clark, Jonas, Taylor, Hall, Rollman. Check: the day.'
+      also:
+      - congress
+      part_of: cal.1960-05-20.elections-1960-primaries-2
+      c: 'North Carolina 1st District: Herbert Bonner is favored over state Representative Walter B. Jones, who has campaigned actively.'
+      n: '[[w.cq-weekly-report]], May 20, 1960, 889. Names: Bonner, Jones. Check: the day.'
       tags:
-      - ok:name-untagged
-      - ok:fields-place
       - name:bonner-herbert-c
       - name:jones-walter-b-sr
-      - name:henderson-david-n
+      - state:nc
+- add:
+    entry:
+      id: cal.1960-05-20.elections-1960-primaries-7
+      when: By May 20
+      date: '1960-05-20'
+      thread: elections-1960-primaries
+      also:
+      - congress
+      part_of: cal.1960-05-20.elections-1960-primaries-2
+      c: 'North Carolina 3rd District: with Graham Barden retiring, David Henderson, a former assistant general counsel of the House Education and Labor Committee, is favored of five; Robert Stallings and James Simpkins press him, and a runoff may be needed.'
+      n: '[[w.cq-weekly-report]], May 20, 1960, 889. Henderson, of Wallace, was also county judge and solicitor; Stallings and Simpkins are of New Bern. Names: Barden, Henderson, Stallings, Simpkins. Check: the day.'
+      tags:
       - name:graham-a-barden
+      - name:henderson-david-n
+      - state:nc
+- add:
+    entry:
+      id: cal.1960-05-20.elections-1960-primaries-8
+      when: By May 20
+      date: '1960-05-20'
+      thread: elections-1960-primaries
+      also:
+      - congress
+      part_of: cal.1960-05-20.elections-1960-primaries-2
+      c: 'North Carolina 5th District: Ralph J. Scott is favored over two opponents.'
+      n: '[[w.cq-weekly-report]], May 20, 1960, 889. Names: Scott. Check: the day.'
+      tags:
       - name:scott-ralph-j
-      - name:alexander-hugh-q
+      - state:nc
+- add:
+    entry:
+      id: cal.1960-05-20.elections-1960-primaries-9
+      when: By May 20
+      date: '1960-05-20'
+      thread: elections-1960-primaries
+      also:
+      - congress
+      part_of: cal.1960-05-20.elections-1960-primaries-2
+      c: 'North Carolina 6th District: with Carl Durham retiring, William Murdock and Horace Kornegay, both superior court solicitors, are close for the Democratic nomination.'
+      n: '[[w.cq-weekly-report]], May 20, 1960, 889. Names: Durham, Murdock, Kornegay. Check: the day.'
+      tags:
+      - name:durham-carl-t
       - name:william-h-murdock
       - name:kornegay-horace-r
-      - name:durham-carl-t
+      - state:nc
+      - ok:fields-place
+- add:
+    entry:
+      id: cal.1960-05-20.elections-1960-primaries-10
+      when: By May 20
+      date: '1960-05-20'
+      thread: elections-1960-primaries
+      also:
+      - congress
+      part_of: cal.1960-05-20.elections-1960-primaries-2
+      c: 'North Carolina 9th District: Hugh Alexander is favored over two opponents.'
+      n: '[[w.cq-weekly-report]], May 20, 1960, 889. Names: Alexander. Check: the day.'
+      tags:
+      - name:alexander-hugh-q
+      - state:nc
+- add:
+    entry:
+      id: cal.1960-05-20.elections-1960-primaries-11
+      when: By May 20
+      date: '1960-05-20'
+      thread: elections-1960-primaries
+      also:
+      - congress
+      part_of: cal.1960-05-20.elections-1960-primaries-2
+      c: 'North Carolina 10th District: former state Representative David Clark is favored for the Democratic nomination against Charles R. Jonas, the State''s only Republican Representative.'
+      n: '[[w.cq-weekly-report]], May 20, 1960, 889. Names: Clark, Jonas. Check: the day.'
+      tags:
       - name:david-clark
       - name:jonas-charles-r
-      - name:taylor-roy-a
+      - state:nc
+- add:
+    entry:
+      id: cal.1960-05-20.elections-1960-primaries-12
+      when: By May 20
+      date: '1960-05-20'
+      thread: elections-1960-primaries
+      also:
+      - congress
+      part_of: cal.1960-05-20.elections-1960-primaries-2
+      c: 'North Carolina 12th District: vacant since David Hall''s death on Jan. 29, Roy Taylor is favored over two Democrats; Heinz Rollman is favored for the Republicans.'
+      n: '[[w.cq-weekly-report]], May 20, 1960, 889. A special election for the rest of the term is held with the June 25 runoff if the primary needs none, else the seat stays empty to Jan. 3, 1961. Rollman, an Austrian, came after the war and owns shoe factories all over the world. Names: Hall, Taylor, Rollman. Check: the day.'
+      tags:
       - name:david-m-hall
+      - name:taylor-roy-a
       - name:heinz-rollman
       - state:nc
-      gloss: 'Candidates, CQ''s list ([[w.cq-weekly-report]], May 20, 1960, 889; * incumbent). Democrats and Republicans by district: 1, *Bonner; Ratcliff. 2, *Fountain; Gooding. 3, Henderson, Stallings, Simpkins, Rose, Chalk; Brinson. 4, *Cooley; Temple. 5, *Scott, Ivie, Ealy; Biggam. 6, Murdock, Kornegay; Robb. 7, *Lennon; Clifton. 8, *Kitchin; Snipes. 9, *Alexander, Black, Folger; Bogle. 10, D. Clark, P. Alexander; *Jonas. 11, *Whitener; Dixon. 12, Taylor, Bryson, Horton; Rollman, Shuler.'
+      - ok:name-untagged
 - add:
     entry:
       id: cal.1960-05-13.elections-1960-nomination-2
@@ -2742,8 +2825,8 @@ ops:
       place: washington
       also:
       - electoral-college
-      c: House Judiciary approves S.J. Res. 39, an amendment giving the District of Columbia a vote for President for the first time since 1900, after cutting its electors to three, the least of any State, and dropping the Senate's delegates in the House.
-      n: '[[w.cq-weekly-report]], May 20, 1960, 911. The Senate''s text of Feb. 2 gave four electors and two delegates. The committee writes its own language and rejects a poll-tax ban and gubernatorial temporary appointments to the House in an emergency.'
+      c: House Judiciary approves S.J. Res. 39, an amendment giving the District of Columbia a vote for President for the first time since 1800, after cutting its electors to three, the least of any State, and dropping the Senate's delegates in the House.
+      n: '[[w.cq-weekly-report]], May 20, 1960, 911 (not the year, which it prints as 1900); [[w.cq-weekly-report]], June 3, 1960, 977 (the year 1800: the District voted in 1792, 1796 and 1800). The Senate''s text of Feb. 2 gave four electors and two delegates. The committee writes its own language and rejects a poll-tax ban and gubernatorial temporary appointments to the House in an emergency.'
 - add:
     entry:
       id: cal.1960-05-18.congress
@@ -3032,9 +3115,11 @@ ops:
       thread: defense
       place: washington
       c: Senate's national policy machinery subcommittee releases James A. Perkins's secret testimony of Apr. 25.
-      n: '[[w.cq-weekly-report]], May 20, 1960, 914. Perkins was deputy chairman of Defense''s research board and on the Gaither Committee. Names: Perkins.'
+      n: '[[w.cq-weekly-report]], May 20, 1960, 914. Perkins was deputy chairman of Defense''s research board and on the Gaither Committee. See [[cal.1960-04-25.defense-2]]. Names: Perkins.'
       tags:
       - name:perkins-james-a
+      follows:
+      - cal.1960-04-25.defense-2
 - add:
     entry:
       id: cal.1960-05-11.defense-3
@@ -3121,9 +3206,11 @@ ops:
       when: By May 20
       date: '1960-05-20'
       thread: congress
-      c: 'Status of major bills in the 86th Congress as of May 20: civil rights and mutual security are law; depressed areas is vetoed; school aid, clean elections, veterans and the federal pay raise have passed one house; social security and health insurance for the aged have only hearings. Party lineup: Senate 65 Democrats, 35 Republicans; House 280, 153, 4 vacancies.'
-      n: '[[w.cq-weekly-report]], May 20, 1960, ii. Check: CQ prints "House approved May 4" for the pay bill, on which the committee voted to report that day.'
-      gloss: 'CQ''s boxscore ([[w.cq-weekly-report]], May 20, 1960, ii). Aid for school construction, S. 8 and H.R. 10128: Senate reported Sept. 12, 1959, passed Feb. 4, House reported Mar. 28. Student loyalty oath, S. 2929: Senate reported May 12. Depressed areas, S. 722: vetoed May 13. Civil rights, H.R. 8601: Public Law 86-449, May 6. International Development Association, S. 3074 and H.R. 11001: Senate reported May 13, House hearings done. Rivers and harbors, H.R. 7634: House passed July 16, 1959, Senate hearings done. Housing, H.R. 10213: House passed Apr. 28, Senate hearings under way. Veterans, S. 1138 and H.R. 2258: Senate passed July 21, 1959, House hearings done. Social security: House hearings done. Health insurance for the aged: hearings done in both houses. Minimum wage: Senate hearings done, House under way. Common-site picketing: House reported Apr. 27. Wheat: House reported May 20, Senate May 2. Sugar Act extension, S. 3210, S. 3361 and H.R. 12311, corporate and excise taxes and a gas tax increase: no action. Mutual security: Public Law 86-472, May 14. Bond interest ceiling: House reported Feb. 29. Postal rates: House hearings under way, Senate''s scheduled. Regulatory agency rules: hearings under way in both. Clean elections, S. 2436: Senate passed Jan. 25. Federal pay raise, H.R. 9883: House approved May 4, Senate hearings done. Foreign investment, H.R. 5: House passed May 18. Passports, H.R. 9069: House passed Sept. 8, 1959, Senate hearings under way. International Court powers, S. Res. 94: Senate hearings done.'
+      c: 'CQ''s box score as of May 20: Senate 65 Democrats, 35 Republicans; House 280 Democrats, 153 Republicans, four vacancies. Of 25 major bills two, civil rights and mutual security, are law and one, depressed areas, is vetoed. Since May 13: depressed areas vetoed and the International Development Association reported in the Senate, May 13; mutual security law, May 14; foreign investments passed the House, May 18; the wheat bill reported in the House, May 20; House hearings on Social Security and on health insurance for the aged, and Senate hearings on the pay raise, completed.'
+      n: '[[w.cq-weekly-report]], May 20, 1960, ii; [[w.cq-weekly-report]], May 13, 1960, ii (the box score before). The line''s figures and changes are those of CQ''s box score of May 20, 1960, ii, whose rows are the table beneath. Check: the day.'
+      tags:
+      - ok:fields-place
+      - boxscore:1960-05-20
 - add:
     entry:
       id: cal.1960-05-09.congress-2
@@ -3260,15 +3347,6 @@ ops:
     id: cal.1960-04-13.defense-2
     item: '[[w.cq-weekly-report]], May 20, 1960, 875 (the report of H.R. 11318, H. Rept. 1513)'
     'on': date
-- cite:
-    id: cal.1960-05-04.congress-2
-    item: '[[w.cq-weekly-report]], May 20, 1960, 897'
-    'on': The federal pay raise, H.R. 9883, is approved in House committee.
-- add-words:
-    id: cal.1960-05-04.congress-2
-    after: end
-    words: 'The Post Office and Civil Service Committee votes 16–4 to report it: 9 percent for about 1.6 million of 2.5 million federal employees, and a temporary 2.5 percent postal increase of 1958 made permanent, at about $850 million a year.'
-    item: '[[w.cq-weekly-report]], May 20, 1960, 897'
 - add-words:
     id: cal.1960-04-25.defense-2
     after: end
@@ -3294,3 +3372,19 @@ ops:
     after: end
     words: De Gaulle invites Khrushchev to join them; Khrushchev refuses, holding that the conference has never begun and can begin only after the United States agrees "to condemn the treacherous incursion" of May 1 and "publicly express regrets".
     item: '[[w.cq-weekly-report]], May 20, 1960, 877'
+- cite:
+    id: cal.1960-05-04.jobs-and-wages-6
+    item: '[[w.cq-weekly-report]], May 20, 1960, 897 (the 16–4 vote, the 9 percent, the 1.6 million and the permanent 2.5 percent; not the other figures)'
+    'on': 'House Post Office and Civil Service rejects 7.5 percent 9-13, then orders reported H.R. 9883 amended, 16-4: 9 percent from July 1 for 1.6 million federal workers, at least $350 a year, about $810 million a year; the 1958 postal 2.5 percent, due to expire Jan. 29, 1961, is made permanent, there and in H.R. 9890.'
+- add-words:
+    id: cal.1960-05-04.jobs-and-wages-6
+    after: end
+    words: The 1.6 million are of 2.5 million federal employees.
+    item: '[[w.cq-weekly-report]], May 20, 1960, 897'
+- check:
+    id: cal.1960-05-04.jobs-and-wages-6
+    text: 'Check: [[w.cq-weekly-report]], May 20, 1960, 897, gives about $850 million a year.'
+- cite:
+    id: cal.1960-05-02.congress-5
+    item: '[[w.cq-weekly-report]], May 20, 1960, 875 (the report, H. Rept. 1564, and the $6 million)'
+    'on': 'House Interior reports H.R. 11602 (H. Rept. 1564), the Hawaii Omnibus Act, ordered reported April 4: equal terms in grant programs, public assistance by per capita income (about $215,000 a year more) and $6 million to the University of Hawaii as under the Morrill Act. The sugar law, expiring at year''s end, is left out.'
