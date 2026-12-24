@@ -5817,3 +5817,18 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 ### Figures and facts to check
 - cal.1961-07-14.berlin-and-vienna-12: the day of the Coordinating Group meeting (XIV 69 n.2) and which Johnson chaired.
 - cal.1961-08-06.soviet-union-2: the day of the Bureau of Economic Affairs memorandum (V 106).
+
+## FRUS documents of July 17-18, 1961 (`notes/frus-reading/1961-07-5.tsv`; frus-1961-07-5, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1961-07-5-sonnet.md)
+
+### Records to read
+
+- The ISA and Joint Chiefs drafts of the Basic National Security Policy, July 1961 (RG 330, FRC 65 A 3464; JCS 2101/436 and 2101/440): `cal.1961-07.defense`, `cal.1961-07-05.defense`.
+- JCSM-486-61 of July 18, the harassing actions left with the President: `cal.1961-07-18.berlin-and-vienna-5`.
+- FRUS 1961-63, XIV, 216-17, for Poole's account of the July 18 meeting: already a To check on `cal.1961-07-18.berlin-and-vienna-3`.
+
+### Days, places and names to find
+
+- The day of the fight in the Plaine des Joncs: `cal.1961-07-18.vietnam-operations`.
+- The day of the review's deferral: Kitchen on July 21 has McNamara's decision already taken, Poole dates it Aug. 7: `cal.1961-07-21.defense`, `cal.1961-08-07.defense`.
+- Who Morris is, to whom Phoumi spoke (XXIV 137): `cal.1961-07-18.laos-2`.
+- The person given Johnson's terms by telephone, not declassified (XXI 352 n.2): `cal.1961-07-18.angola`.
