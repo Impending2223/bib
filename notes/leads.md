@@ -4153,3 +4153,13 @@ Undated in the book, for another source:
 - The day of the National States Rights Party's move to Birmingham (cal.1960-06.right-and-the-military): The Thunderbolt, 1960. The day of Gamble's statement on the retrial (cal.1965-08.alabama): Oakland Tribune, Aug. 1965.
 - The result of Murphy's revived suit against Rowe (part 12, PDF p. 86) and of the settlement proposed by Rowe's lawyer (p. 82); the Fifth Circuit appeal (pp. 52-54; part 13).
 - The Un-American Activities Committee's interview of Rowe set for Jan. 10, 1966 (part 12, PDF pp. 88-89); Reader's Digest, Jan. 1966, on the FBI's civil rights work, and the Cumberland editorial it answered (p. 60); the Birmingham News of Jan. 15, 1966, car advertisement (p. 98).
+
+## FBI file 44-28601 (Liuzzo), parts 13 and 14 (liuzzoj, k, Sonnet readers, merged Dec. 24, 2026)
+
+- Part 1 of the file is not on the owner's Drive.
+- The trial record the appellants' brief cites as R. 1-942.
+- The first page of the memorandum on Rowe's "ultimate settlement" (part 13, PDF p. 10); the Attorney General's two enclosures of Dec. 27, 1965 (p. 6).
+- Human Events, Hoover's account of the director's duties (part 13, PDF p. 60).
+- The day the Supreme Court denied certiorari (part 14, p. 106 gives none).
+- The matter the California source speaks of (part 14, PDF p. 29) and the passages withheld on pp. 80 and 120.
+- Part III entry proposed for Gary Thomas Rowe Jr. (FBI informant, 1962-66); Gary May, The Informant (2005) treats him.
