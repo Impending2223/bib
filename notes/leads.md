@@ -3981,3 +3981,14 @@ Page cites are of w.civil-rights-commission-hearings-1963.
 ### Matters to check
 
 - The English titles of Boyd-Orr and Townsend's book, Montgomery's book and the Tibet Society booklets; the Spanish title of Magnien's book.
+
+## *Cankao xiaoxi*, Mar. 9-10, 1960 (patch `2026-12-23-ckxx-1960-03-09-sonnet`; merger's copy, Dec. 24, 2026)
+
+### Sources to read
+
+- The originals the paper digests, none held: the *Le Monde* series of Feb. 10-11 on Angola; the *New York Post*, "Behind the Shutters" (Feb. 5); Alphaeus Hunton in *New Age* (Jan. 28, Feb. 4) (Mar. 10, 4).
+
+### Matters to check
+
+- Mar. 9, 4: 晓波, head of the environmental cancer section of the U.S. National Cancer Institute, may be Wilhelm C. Hueper (from memory, not checked); the *Newsweek* interview of early January would settle it (`cal.1960-01-12.health-3`).
+- Mar. 10, 4: 威廉·薛曼 of the American Committee on Africa may be William Scheinman (from memory, not checked) (`cal.1960-03-07.angola`).
