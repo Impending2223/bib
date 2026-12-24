@@ -1,0 +1,137 @@
+patch: merge-frus-1961-05-5-divide
+by: 'Claude (merger of frus-1961-05-5), 2026-12-23: two entries divided'
+ops:
+- add:
+    entry:
+      id: cal.1961-05-16.transition-and-staff-nsc-2
+      when: May 16
+      date: '1961-05-16'
+      thread: transition-and-staff-nsc
+      place: washington
+      part_of: cal.1961-05-16.transition-and-staff-nsc
+      c: 'Bundy to Kennedy, on the White House after Cuba: stories of White House chaos, like one from Oslo, mostly
+        nonsense, and the critics of left and right would eat each other up if set on each other: since January
+        the White House has revived the Executive Branch, old-timers now fearing Cuba will turn it back to caution;
+        Kennedy explains Cuba privately with great effect.'
+      n: '[FRUS 1961–63, XXV, doc. 13](https://history.state.gov/historicaldocuments/frus1961-63v25/d13) (the memorandum).
+        Made public: FRUS 1961–63, XXV (2001). See [[cal.1961-05-16.transition-and-staff-nsc]]. Names: Bundy, Kennedy.
+        Check: the place.'
+      tags:
+      - name:bundy-mcgeorge
+      - name:kennedy-john-f
+- add:
+    entry:
+      id: cal.1961-05-16.transition-and-staff-nsc-3
+      when: May 16
+      date: '1961-05-16'
+      thread: transition-and-staff-nsc
+      place: washington
+      part_of: cal.1961-05-16.transition-and-staff-nsc
+      c: 'Bundy asks a set time each day for national security, as Truman and Eisenhower took first thing: Kennedy
+        asked two weeks ago for morning meetings, three held, 8 minutes in all, 6 on what Higgins, David Lawrence
+        and Reston had printed. Three NSC meetings in five days, or none for six weeks, is bad; trips and test resumption
+        need time ahead. Offers the new Situation Room in the West Wing basement, Amory for intelligence, Clifton
+        for the Chiefs; keep to schedule, close the office''s back door, which drives O''Donnell crazy; staff to
+        watch every security area, shield Kennedy from foreigners and help on appointments like Latin America''s.
+        A fair consensus of O''Donnell, Sorensen, Bell, Robert Kennedy, Rusk and Dungan; it would strengthen State,
+        Defense and CIA. Rostow to hand it over on the way back from Canada.'
+      n: '[FRUS 1961–63, XXV, doc. 13](https://history.state.gov/historicaldocuments/frus1961-63v25/d13) (the memorandum).
+        Made public: FRUS 1961–63, XXV (2001). See [[cal.1961-05-16.transition-and-staff-nsc]]. Names: Bundy, Truman,
+        Eisenhower, Kennedy, Higgins, David Lawrence, Reston, Amory, Clifton, O''Donnell, Sorensen, Bell, Robert
+        Kennedy, Rusk, Dungan, Rostow. Check: the place.'
+      tags:
+      - ok:fields-time
+      - name:bundy-mcgeorge
+      - name:truman-harry-s
+      - name:eisenhower-dwight-d
+      - name:kennedy-john-f
+      - name:higgins-marguerite
+      - name:lawrence-david
+      - name:reston-james
+      - name:amory-robert-jr
+      - name:clifton-chester-v-jr
+      - name:odonnell-kenneth-p
+      - name:sorensen-theodore-c
+      - name:bell-david-e
+      - name:kennedy-robert-f
+      - name:rusk-dean
+      - name:dungan-ralph-a
+      - name:rostow-walt-w
+- add:
+    entry:
+      id: cal.1961-05-19.testing-2
+      when: May 19
+      date: '1961-05-19'
+      thread: testing
+      place: washington
+      part_of: cal.1961-05-19.testing
+      c: 'At the meeting, by Seaborg''s journal. Told Kennedy: the Soviets need lighter, more maneuverable warheads,
+        not bigger; LeMay: a U.S. strike probably could not prevent retaliation, both sides likely to turn to smaller
+        missiles. Kennedy asks of Atlas and Polaris reliability; says embassies all expect a very adverse reaction
+        to resumption, so if the decision is close, wait, if clear, start on public steps. Bundy: better evidence
+        on Soviet testing matters; Dulles: at low yields a matter of luck. Before June 3, perhaps recall Dean from
+        Geneva by a statement over the weekend or Monday; McCloy and Murrow to think on a course; where to test,
+        and on what time scale announced.'
+      n: '[FRUS 1961–63, VII, doc. 24](https://history.state.gov/historicaldocuments/frus1961-63v07/d24) (editorial
+        note, quoting Seaborg, *Journal*, I, 275, 282, and NSC Action 2426). Made public: FRUS 1961–63, VII (1995).
+        See [[cal.1961-05-19.testing]]. Names: Kennedy, LeMay, Bundy, Dulles, Dean, McCloy, Murrow, Seaborg.'
+      tags:
+      - name:kennedy-john-f
+      - name:lemay-curtis-e
+      - name:bundy-mcgeorge
+      - name:dulles-allen-w
+      - name:dean-arthur-h
+      - name:mccloy-john-j
+      - name:murrow-edward-r
+      - name:seaborg-glenn-t
+      time: 1961-05-19T19:00Z
+      time_zone: America/New_York
+- edit:
+    id: cal.1961-05-16.transition-and-staff-nsc
+    base: d3017f25
+    kind: correct
+    set:
+      c: 'Bundy to Kennedy, a long memorandum on management: Cuba a bad mistake but no disgrace; the problem his
+        use of time; the NSC cannot work without schedules that hold; half the papers he asks for never shown him.{1}
+        Also on the White House''s standing after Cuba, and a set daily time for national security, with the new
+        Situation Room.{2}'
+      n: '[FRUS 1961–63, XXV, doc. 13](https://history.state.gov/historicaldocuments/frus1961-63v25/d13) (the memorandum).
+        [[w.reeves-president-kennedy]], 113–114. To check: Bundy to Kennedy, May 16, 1961, NSF Box 287–290, JFK
+        Library (cited by [[w.reeves-president-kennedy]], 113). The record, FRUS 1961–63, XXV, doc. 13, told further
+        in [[cal.1961-05-16.transition-and-staff-nsc-2]] and [[cal.1961-05-16.transition-and-staff-nsc-3]]. Names:
+        Bundy, Kennedy.'
+- tag:
+    id: cal.1961-05-16.transition-and-staff-nsc
+    remove:
+    - name:higgins-marguerite
+    - name:lawrence-david
+    - name:reston-james
+    - name:truman-harry-s
+    - name:eisenhower-dwight-d
+    - name:amory-robert-jr
+    - name:clifton-chester-v-jr
+    - name:odonnell-kenneth-p
+    - name:sorensen-theodore-c
+    - name:bell-david-e
+    - name:kennedy-robert-f
+    - name:rusk-dean
+    - name:dungan-ralph-a
+    - name:rostow-walt-w
+- edit:
+    id: cal.1961-05-19.testing
+    base: c947df3d
+    kind: correct
+    set:
+      c: 'Harold Brown briefs the NSC on resuming tests; under a voluntary moratorium the Soviets "almost certainly"
+        would cheat and pull ahead.{1} The 484th NSC meeting, 3 to 4 p.m., by Seaborg''s journal: at the table Kennedy,
+        Dulles, Wiesner, David Bell, Dillon, Bundy, Harold Brown, Gilpatric, Lemnitzer, McNamara, Bowles, McCloy
+        and Seaborg, at the side Fisher, Gullion and LeMay. NSC Action 2426, approved that day, notes and discusses
+        Brown''s presentation on the paper circulated May 15. Discussed: warheads, retaliation, reaction to a resumption,
+        Soviet testing and the course before June 3.{2}'
+      n: '[FRUS 1961–63, VII, doc. 24](https://history.state.gov/historicaldocuments/frus1961-63v07/d24) (editorial
+        note, quoting Seaborg, *Journal*, I, 275, 282, and NSC Action 2426). [[w.poole-joint-chiefs-of-staff]],
+        95. To check: Record of Actions by the National Security Council, 1961, S/S-NSC (Miscellaneous) Files, Lot
+        66 D 95 (cited by FRUS 1961–63, VII, doc. 24); Seaborg''s journal, volume 1, 275, 282 (cited by FRUS 1961–63,
+        VII, doc. 24). The record, FRUS 1961–63, VII, doc. 24, told further in [[cal.1961-05-19.testing-2]]. Names:
+        Harold Brown, Kennedy, Dulles, Wiesner, David Bell, Dillon, Bundy, Gilpatric, Lemnitzer, McNamara, Bowles,
+        McCloy, Seaborg, Fisher, Gullion, LeMay, Dean, Murrow.'

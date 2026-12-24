@@ -125,7 +125,7 @@ The list was made by reading each page for dated units and checking each against
 - 1206: nothing.
 - 1207: cal.1960.congress-3, corrected: the amendment provided referees or enrollment officers; added the school aid and area redevelopment sums. Added witnesses' criticisms to cal.1960-07-08.transition-and-staff-nsc.
 - 1208: nothing.
-- 1209: cal.1960-01.states-and-cities-6, corrected: Minnesota Medical Society; the testimony and the parity program were two things; added the fact book. Added to cal.1960-02-27.elections-1960 and cal.1960-02-19.labor-disputes (violence, Guard, court order).
+- 1209: cal.1960-01.states-and-cities-6, corrected: Minnesota Medical Society; the testimony and the parity program were two things; added the fact book. Added to cal.1960-02-27.elections-1960-2 and cal.1960-02-19.labor-disputes (violence, Guard, court order).
 - 1210-11: cal.1960-06-06.transition-and-staff-nsc, corrected: "probably" caught off guard. cal.1960-06-14, corrected: conflicts compromised in reports to Defense heads. Added to cal.1960-06-28.transition-and-staff-nsc-2, cal.1960-07-01.transition-and-staff-nsc and cal.1960-07-01.transition-and-staff, cal.1960-07-01.soviet-union-u2 (Wiley's defence).
 - 1211: cal.1960-06-30.antisubversion-2, corrected: registration reaches persons employed by U.S. groups, directed or controlled too; espionage and other acts; passports denied to those whose presence abroad would endanger security; added the House bills.
 - 1212: added to cal.1960-07-01.transportation (the differential), cal.1960-07-02.transportation-6, cal.1960-06-30.economy-4.

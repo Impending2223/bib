@@ -71,3 +71,39 @@ The readers' lists were made from the units told or cited, not by a sentence-by-
 - New York Times, Mar. 1968 (Rockefeller mocks the pledge; the Mar. 20 report) and Semple's reports; Washington Star (McGrory); Washington Post (Just, Broder); Los Angeles Times (Irwin); Miami Herald, July 29, 1968: named by Witcover, not read.
 - Townsend Hoopes, *The Limitations of Intervention* (1969); Johnson's television accounts of December 1969 and February 1970: not held.
 - P. 338 n., Clif White's later account: a gloss candidate.
+
+## Pp. 361–466
+
+August 1968, after the nomination, to January 1969, with the closing assessment. Read by two readers of batch 18 (b18-witcover-res-4, Sonnet and Haiku, Dec. 22-23, 2026) and merged Dec. 23, 2026.
+
+### The copy and its offset
+
+The owner's Drive scan (Drive id 1Ke3jfY1V0SsKTcOLgWH65h1-fQUK1r18), a scan with an OCR text layer. Printed page = PDF page less 4.
+
+### Pages read
+
+Printed 361-466, all, in the text layer by both readers. The merger checked on page images pp. 423, 433 and 447 (the poll and telethon figures), 453 and 454 (the notes).
+
+### Cites held up (C29)
+
+- No calendar entry cited these pages before this run.
+- Differences from entries already in are written as a "Check:": the plank's defeat (2-1), Humphrey's Boston date, the hour of Nixon's call to Humphrey after the election, the Texas swing and the Astrodome rally.
+- The two readers' dates differ for Saginaw and for Nixon on the Salt Lake City speech: a "Check:" on each.
+
+### Passed over (C31)
+
+The lists were made from the units told or cited, not by a sentence-by-sentence audit.
+
+| Page | Date | Unit | Ground |
+|---|---|---|---|
+| 364 | 1970 | Chotiner appointed special counsel to the President, ahead of the 1970 elections | outside the span (C3) |
+| 459-466 | 1970 (the book) | Witcover's closing assessment, apart from the 1960, 1968 and 1969 units told | outside the span (C3) |
+| 463 | 1970 | the Cambodia decision, as a lesson not learned | outside the span (C3) |
+
+### Witnesses (C30)
+
+P. 453 n.: White, *The Making of the President 1968*, a "Cf." note; edge added. P. 454 n. (Nichols and the poll watching) names no witness. Witnesses named in the text (the Ripon Forum, the Atlanta panel, the radio talk on the Presidency, the Ellsworth release, the polls, Clifford's figures, Face the Nation, Meet the Press, Eisenhower's statement) registered, not read.
+
+### Leads (C32)
+
+See `notes/leads.md`, "Witcover, pp. 361-466".

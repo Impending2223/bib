@@ -22,7 +22,7 @@ No calendar entry cited any of the 34 documents. Points met in entries built on:
 
 ## Threads
 
-None proposed. Morocco filed under `africa` (its thread is another session's: cal.1964-02-12.africa, cal.1964-02-14.africa-2, cal.1964-02-21.africa). Belgium in also: as europe-and-the-alliance (cal.1964-02-10.congo, cal.1964-02-15.congo).
+None proposed. Merger: Morocco's entries are filed under `morocco` (cal.1964-02-12.africa, cal.1964-02-14.africa-2, cal.1964-02-21.africa; ids unchanged); `belgium` is in also: for cal.1964-02-10.congo and cal.1964-02-15.congo.
 
 ## Fields left unset
 
@@ -50,4 +50,4 @@ None. Johnson's answer to Franco (XII, doc. 177 n.2, its day not given) is told 
 
 ## People rows added (`sources/people.yaml`)
 
-jackson-maxey, robert-e-greer, timothy-bligh, john-stephenson, r-c-forbes, charles-r-carlisle, witt, m-gordon-knox, tom-bridges, tuluy. Merger: Agha Shahi, Sir Richard Powell and Sir Eric Roll are persons of FRUS's names file (shahi-agha, powell-richard-r, roll-eric); R. M. Hadow is tagged m-hadow, the row another run added.
+jackson-maxey, robert-e-greer, timothy-bligh, john-stephenson, r-c-forbes, charles-r-carlisle, witt, m-gordon-knox, tom-bridges, tuluy. Merger: Agha Shahi, Sir Richard Powell and Sir Eric Roll are persons of FRUS's names file (shahi-agha, powell-richard-r, roll-eric); R. M. Hadow is tagged r-m-hadow.

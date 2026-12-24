@@ -816,6 +816,15 @@ entries:
     c: Ghana becomes a republic, Nkrumah its first President.
     n: '[[w.ddf-1960]], I, no. 49, 125 n.1. Names: Nkrumah.'
     tags: [name:nkrumah-kwame]
+  - id: cal.1960-07-01.ethiopia
+    when: By July 1
+    date: '1960-07-01'
+    place: addis-ababa
+    thread: ethiopia
+    also: [somalia]
+    c: Deressa indicates that a small power as trainer and channel of arms for the Somali army is not out of the question.
+    n: '[FRUS 1961–63, XXI, doc. 273](https://history.state.gov/historicaldocuments/frus1961-63v21/d273) (body and n.3: Addis telegram 10, July 1, 1960). Made public: FRUS 1961–63, XXI (1995). To check: Telegram 10 from Addis Ababa, July 1, 1960, 777.5/7–360 (cited by FRUS 1961–63, XXI, doc. 273 n.3). Names: Deressa. Check: the day.'
+    tags: [name:deressa-yilma]
   - id: cal.1960-07-01.democratic-party-2
     when: By July 1
     date: '1960-07-01'
@@ -889,9 +898,9 @@ entries:
     date: '1960-07-01'
     place: washington
     thread: congress
-    c: 'CQ''s Boxscore as of July 1: Senate 65 Democrats, 35 Republicans; House 280 and 152, five seats vacant. Hearings underway, House, on the student disclaimer affidavit (S. 2929); Senate, on regulatory agency rules (S. 2374) and foreign investments (S. 3251, S. 3252). Hearings completed, Senate, on emergency housing, Social Security, common-site picketing (S. 2643), Mutual Security funds and International Court powers (S. Res. 94); House, on veterans'' benefits and postal rates.'
+    c: 'CQ''s Boxscore as of July 1: Senate 65 Democrats, 35 Republicans; House 280 and 152, five seats vacant. Of 25 major bills, two are public law, two more signed, and two vetoed.'
     n: '[[w.cq-weekly-report]], July 1, 1960, ii.'
-    tags: [ok:fields-place]
+    tags: [ok:fields-place, boxscore:1960-07-01]
   - id: cal.1960-07-01.jobs-and-wages
     when: July 1
     date: '1960-07-01'
@@ -1419,14 +1428,15 @@ entries:
     place: tianjin
     thread: china-moscow-1960
     also: [soviet-union, china-mao-foreign]
-    c: Tianjin 天津, on the train, evening. Mao 毛泽东 hears Peng Zhen 彭真, Kang Sheng 康生 and others, come from Peking 北京, on the Bucharest meeting. Peng had led the delegation and was back at Peking June 28.
-    n: '[[w.mao-zedong-zhuan]], V, ch. 66. [[w.peng-zhen-nianpu-1902]], IV, 44 (July 2, 1960, evening; Peng Zhen, with Chen Yi, Chen Boda, Kang Sheng and others, to Tianjin, and reports to Mao on the special train on the Bucharest meeting). Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]]). To check: [[w.xianzhi-mao-zedong-zhuan-1949]], the first edition (2003), for the same passage. See [[cal.1960-06-29.china-leadership-6]]. Names: Mao Zedong, Peng Zhen, Kang Sheng.'
+    c: Tianjin 天津, on the train, evening. Mao 毛泽东 hears Peng Zhen 彭真, Kang Sheng 康生 and others, come from Peking 北京, on the Bucharest meeting. Peng had led the delegation and was back at Peking June 28.{1} Chen Yi 陈毅 and Chen Boda 陈伯达 come too.{2}
+    n: '[[w.mao-zedong-zhuan]], V, ch. 66. [[w.peng-zhen-nianpu-1902]], IV, 44 (July 2, 1960, evening; Peng Zhen, with Chen Yi, Chen Boda, Kang Sheng and others, to Tianjin, and reports to Mao on the special train on the Bucharest meeting); [[w.kang-sheng-nianpu]], 278. Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]]). To check: [[w.xianzhi-mao-zedong-zhuan-1949]], the first edition (2003), for the same passage; [[w.zedong-mao-zedong-nianpu]] (cited by [[w.kang-sheng-nianpu]], 278 n.1179). See [[cal.1960-06-29.china-leadership-6]]. Names: Mao Zedong, Peng Zhen, Kang Sheng, Chen Yi, Chen Boda.'
     src:
-      c: 0fa17789
+      c: d8fc04be
       rows:
-        - 'w.mao-zedong-zhuan V, ch. 66: all'
+        - 'w.mao-zedong-zhuan V, ch. 66: 1'
         - 'w.peng-zhen-nianpu-1902 IV, 44: ?'
-    tags: [polity:prc, name:mao-zedong, name:peng-zhen, name:kang-sheng, vis:only:prc, a:place:tianjin, a:place:peking, a:place:bucharest]
+        - 'w.kang-sheng-nianpu 278: 2'
+    tags: [polity:prc, name:mao-zedong, name:peng-zhen, name:kang-sheng, vis:only:prc, a:place:tianjin, a:place:peking, a:place:bucharest, name:chen-yi, name:chen-boda]
     time_range:
       - 1960-07-02T11:00Z
       - 1960-07-02T14:00Z
@@ -2388,8 +2398,13 @@ entries:
     date: '1960-07-02'
     place: washington
     thread: congress
-    c: Senate lays aside the bill for the self-employed's tax-deductible pension funds; Smathers, for it, says it cannot pass before the recess.
-    n: '"Pension Plan Delayed," [*New York Times*, July 3, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/03/issue.html). Names: Smathers.'
+    c: 'Senate lays aside the bill for the self-employed''s tax-deductible pension funds; Smathers, for it, says it cannot pass before the recess.{1} By *CQ Weekly*''s 1963 profile: Smathers is married, with two sons; on Finance and Foreign Relations.{2}'
+    n: '"Pension Plan Delayed," [*New York Times*, July 3, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/03/issue.html). [[w.cq-weekly-report]], Nov. 15, 1963, 1943. Names: Smathers.'
+    src:
+      c: 634614a9
+      rows:
+        - 'https://timesmachine.nytimes.com/timesmachine/1960/07/03/issue.html: 1'
+        - 'w.cq-weekly-report Nov. 15, 1963, 1943: 2'
     tags: [name:smathers-george-a]
   - id: cal.1960-07-02.desegregation-schools
     when: July 2
@@ -3397,8 +3412,13 @@ entries:
     place: washington
     thread: cuba
     also: [congress]
-    c: McCormack, coming from the Senate-House conference on the sugar bill soon after 5 a.m., confers about two minutes in the Speaker's lobby with John O'Donnell, who represents the Philippine processors and growers.
-    n: 'William M. Blair, "Stakes Were High for Sugar Lobby," [*New York Times*, July 4, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/04/issue.html), at 2. Names: McCormack.'
+    c: 'McCormack, coming from the Senate-House conference on the sugar bill soon after 5 a.m., confers about two minutes in the Speaker''s lobby with John O''Donnell, who represents the Philippine processors and growers.{1} By *CQ Weekly*''s 1963 profile: McCormack is married.{2}'
+    n: 'William M. Blair, "Stakes Were High for Sugar Lobby," [*New York Times*, July 4, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/04/issue.html), at 2. [[w.cq-weekly-report]], Nov. 15, 1963, 1942. Names: McCormack.'
+    src:
+      c: c33747cb
+      rows:
+        - 'https://timesmachine.nytimes.com/timesmachine/1960/07/04/issue.html: 1'
+        - 'w.cq-weekly-report Nov. 15, 1963, 1942: 2'
     tags: [name:mccormack-john-w]
     time_zone: America/New_York
   - id: cal.1960-07-03.cuba-4
@@ -3495,8 +3515,13 @@ entries:
     when: By July 3
     date: '1960-07-03'
     thread: elections-1960-nomination
-    c: Seven House members, Lee Metcalf their spokesman, write Kennedy, Johnson, Symington and Stevenson asking that Henry Jackson be considered for Vice President; with Ashley, Magnuson (Don), McGinley, George P. Miller, Rivers and Stratton.
-    n: '"Johnson Supports Truman in Criticizing Convention," [*New York Times*, July 4, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/04/issue.html), at 4. Check: the day. Names: Metcalf, George P. Miller, Stratton, Kennedy, Johnson, Symington, Stevenson, Jackson.'
+    c: 'Seven House members, Lee Metcalf their spokesman, write Kennedy, Johnson, Symington and Stevenson asking that Henry Jackson be considered for Vice President; with Ashley, Magnuson (Don), McGinley, George P. Miller, Rivers and Stratton.{1} By *CQ Weekly*''s 1963 profile: Stratton is married, with three sons and two daughters; on Armed Services.{2}'
+    n: '"Johnson Supports Truman in Criticizing Convention," [*New York Times*, July 4, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/04/issue.html), at 4. [[w.cq-weekly-report]], Nov. 15, 1963, 1944. Check: the day. Names: Metcalf, George P. Miller, Stratton, Kennedy, Johnson, Symington, Stevenson, Jackson.'
+    src:
+      c: 0919de83
+      rows:
+        - 'https://timesmachine.nytimes.com/timesmachine/1960/07/04/issue.html: 1'
+        - 'w.cq-weekly-report Nov. 15, 1963, 1944: 2'
     tags: [ok:fields-place, name:metcalf-lee-w, name:miller-george-p, name:kennedy-john-f, name:johnson-lyndon-b, name:symington-william-s, name:stevenson-adlai-e, name:jackson-henry-m, name:stratton-samuel-s]
   - id: cal.1960-07-03.elections-1960-nomination-6
     when: July 3
@@ -4076,11 +4101,12 @@ entries:
     place: tunis
     thread: france
     c: 'The Algerian Provisional Government, by communique, rejects the conditions France set at Melun for peace talks in Paris, "in effect a refusal to negotiate": its delegation, Abbas at its head, kept from all contact, even with Ben Bella and the other prisoners. Its acceptance of de Gaulle''s invitation stands; its envoys will return if the conditions are worked out by the two parties.{1} Paris is silent.{2}'
-    n: '[FRUS 1958–60, XIII, doc. 310](https://history.state.gov/historicaldocuments/frus1958-60v13/d310) n.4 (four days after July 1, the Provisional Government announced it could not accept the French conditions). Thomas F. Brady, "Algerians Balk at French Terms for Peace Talks," [*New York Times*, July 5, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/05/issue.html), at 1, 14, 15. Check: the day; FRUS 1958–60, XIII, doc. 310 n.4, puts the announcement four days after July 1, which is July 5. Names: Abbas, de Gaulle.'
+    n: '[FRUS 1958–60, XIII, doc. 310](https://history.state.gov/historicaldocuments/frus1958-60v13/d310) n.4 (four days after July 1, the Provisional Government announced it could not accept the French conditions). Thomas F. Brady, "Algerians Balk at French Terms for Peace Talks," [*New York Times*, July 5, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/05/issue.html), at 1, 14, 15. [[w.gaulle-discours-et-messages-3]], 246 n.1. Check: the day; FRUS 1958–60, XIII, doc. 310 n.4, puts the announcement four days after July 1, which is July 5. Names: Abbas, de Gaulle.'
     src:
       c: 6c250aa2
       rows:
         - 'https://timesmachine.nytimes.com/timesmachine/1960/07/05/issue.html: 1, 2'
+        - 'w.gaulle-discours-et-messages-3 246 n.1: 1, 2'
     tags: [name:abbas-ferhat, name:de-gaulle-charles, a:polity:fr, a:place:melun, a:place:paris]
   - id: cal.1960-07-04.congo
     when: July 4
@@ -4104,7 +4130,7 @@ entries:
       '3': '1'
       '4': '1'
       '5': '1'
-    n: '[FRUS 1958–60, IX, doc. 327](https://history.state.gov/historicaldocuments/frus1958-60v09/d327), §4 (Kohler, July 8: his words of July 4 on Austrias neutrality). A. M. Rosenthal, "Austrians Ignore Khrushchev Tour," [*New York Times*, July 5, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/05/issue.html), at 1, 9. Check: M. S. Handler, "Khrushchev Looks to Reds'' Triumph," [*New York Times*, July 6, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/06/issue.html), at 1, has Khrushchev at a party in the Residenz, Salzburg, the night of July 4. Names: Khrushchev.'
+    n: '[FRUS 1958–60, IX, doc. 327](https://history.state.gov/historicaldocuments/frus1958-60v09/d327), §4 (Kohler, July 8: his words of July 4 on Austria''s neutrality). A. M. Rosenthal, "Austrians Ignore Khrushchev Tour," [*New York Times*, July 5, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/05/issue.html), at 1, 9. Check: M. S. Handler, "Khrushchev Looks to Reds'' Triumph," [*New York Times*, July 6, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/06/issue.html), at 1, has Khrushchev at a party in the Residenz, Salzburg, the night of July 4. Names: Khrushchev.'
     src:
       c: 479cf76b
       rows:
@@ -5032,10 +5058,10 @@ entries:
     place: beidaihe
     thread: china-shanghai-1960
     also: [soviet-union, china-moscow-1960, china-mao-foreign]
-    c: 'Beidaihe.{1} The Central Work Conference opens (July 5–Aug. 10), on the world and on cutting back at home: the enlarged Politburo Standing Committee, Mao presiding, hears Peng Zhen on Bucharest and first secretaries on farms and factories.{2} Mao: agriculture truly the base, squeezed ten years;{3} rest and food for the people; the communes'' three levels of ownership; industry''s front shortened; 30 million tons of steel in 1962 with the full range of kinds, no 100 million by 1969.{4} Zhu De attends.{5} Chen Yi attends.{6}'
-    n: '[[w.zedong-mao-zedong-nianpu]], IV, July 5, 1960; [[w.zhou-enlai-nianpu-1949]], II, 329, July 6, 1960 (Zhou at Beidaihe); [[w.lengxi-shinian-lunzhan-1956-1966]], 308 (the conference July 5 to Aug. 10; its two matters, the economy''s adjustment and Sino-Soviet relations; attention went to the second; Wu the only one of the writers a member of the conference); [[w.macfarquhar-origins-of-the-cultural]], III, 11 (the conference; its directive on agriculture and grain); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 491 (July 5–Aug. 10, 1960; Liu attends the Central Work Conference at Beidaihe, chiefly on international questions and the adjustment of the domestic economy; it approves Li Fuchun''s and Bo Yibo''s report on the main measures for third-quarter industrial and transport output, issues instructions on the whole Party running agriculture and grain and on an increase-production and economy campaign centered on grain and steel, and decides to compress the capital construction line, safeguard steel and iron, clear up the labor force and strengthen agriculture); [[w.yang-shangkun-riji]], I, 524–525 (July 5, 1960; 5 to 9 p.m.; Mao with the members of the Politburo and some local comrades: three days for reading documents, then reports; the outcome of the dispute abroad turns on the work at home; industry and agriculture not yet through, the front to be shortened, three to five years to get through); [[w.yang-jisheng-mubei]], II, 1171 (the Beidaihe work conference, July 5–Aug. 10, studies the home economy with the Sino-Soviet question, adopts three directives, on saving grain and steel through output and thrift, on all the Party farming and growing grain, and on an urgent country-wide drive to buy for export, and proposes an adjustment of the economy); [[w.deng-xiaoping-nianpu-1904]], III, 1564 (July 5–Aug. 10, 1960; Deng attends; chiefly the world and the first readjustment of the economy; the Center''s directives on the whole Party taking up agriculture and grain and on an output-and-thrift campaign centered on grain and steel; capital construction cut, steel secured, labor cleared, the farm front strengthened; one account book from now on; a notice to cadres on Bucharest and Sino-Soviet relations. The afternoon of the 5th, Deng at Mao''s enlarged Standing Committee, which hears first secretaries on output and Peng Zhen on Bucharest); [[w.chen-yi-nianpu]], 824 (July 5–Aug. 10, 1960; Chen Yi attends the Center''s work conference at Beidaihe, on the world and on adjusting the economy; its documents include the directive on the whole Party''s going in for agriculture and grain 《关于全党动手，大办农业、大办粮食的指示》); [[w.peng-zhen-nianpu-1902]], IV, 44–45 (July 5–Aug. 10, 1960; Peng Zhen attends; the measures for industrial production in the third quarter, the Center''s directives on agriculture and grain and on economy centered on grain and steel adopted; capital construction cut; no more "two books" of the plan, nothing outside it; the notice on telling Party members of Bucharest; the regional bureaus; July 5, afternoon, at Mao''s enlarged Standing Committee, Peng reports on Bucharest; Mao: the quarrel abroad settled by the work at home; industry and agriculture not through the pass; shorten the front, a battle of annihilation, three to five years); [[w.zhu-de-nianpu-xinbian]], III, 1779 (July 5–Aug. 10, 1960; Zhu De 朱德 at the Central Work Conference 中共中央工作会议 at Beidaihe 北戴河, on readjusting the economy and on the world; its directives on the whole Party turning to agriculture and grain, and on the drive for output and economy centered on grain and steel); [[w.chen-yun-nianpu-xiuding]], III, 39 (Chen Yun at the Central Work Conference, July 5–Aug. 10; July 5, the enlarged Standing Committee, from the afternoon to 8:30 p.m.; the work conference sets "low standards" and "melons and vegetables in place of grain", one account only in the plans from now on, the production team the basic accounting unit for five years at least, private plots); [[w.zhu-de-nianpu-xinbian]], III, 1779; [[w.chen-yi-nianpu]], 824; [[w.lin-yunhui-wutuobang-yundong]], 584 (the Central Work Conference at Beidaihe, July 5 to Aug. 10: the international situation and Peng Zhen''s report on Bucharest; from July 18 the domestic economy). Made public: abroad, [[w.macfarquhar-origins-of-the-cultural]], II, 323 (1983), cited by [[w.macfarquhar-origins-of-the-cultural]], III, 11 n.3a for the passage on the conference; in China, [[w.chen-yi-nianpu]], 824 (1995; copyright page seen: no 内部 mark). Check: MacFarquhar dates the conference July 15–Aug. 10. To check: [[w.macfarquhar-origins-of-the-cultural]], II, 323 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 11 n.3a); [[w.history-of-the-chinese]], 286 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 11 n.3b, for the first use of the slogan on Sept. 30 only); [[w.zhu-de-nianpu]] (the 1986 edition). Names: Mao Zedong, Peng Zhen, Liu Shaoqi, Zhu De, Chen Yun, Deng Xiaoping, Dong Biwu, Li Fuchun, He Long, Li Xiannian, Ke Qingshi, Li Jingquan, Tan Zhenlin, Lu Dingyi, Chen Boda, Kang Sheng, Bo Yibo, Wang Jiaxiang, Chen Yi. Check: whether MacFarquhar, II, 323 names the conference; if not, the Chen Yi nianpu (1995) alone, the next abroad being later. Check: whether the 1986 edition of the Zhu De nianpu prints Zhu De''s part in this; if so, it is the earlier printing in China ([[w.zhu-de-nianpu]], 1986; marking not seen), by ruling 14(c).'
+    c: 'Beidaihe.{1} The Central Work Conference opens (July 5–Aug. 10), on the world and on cutting back at home: the enlarged Politburo Standing Committee, Mao presiding, hears Peng Zhen on Bucharest and first secretaries on farms and factories.{2} Mao: agriculture truly the base, squeezed ten years;{3} rest and food for the people; the communes'' three levels of ownership; industry''s front shortened; 30 million tons of steel in 1962 with the full range of kinds, no 100 million by 1969.{4} Zhu De attends.{5} Chen Yi attends.{6} Liu Shaoqi 刘少奇, Zhu De 朱德, Chen Yun 陈云, Deng Xiaoping 邓小平 and Kang Sheng 康生 attend. Mao says the split goes back to the Twentieth Congress and the fight will go on; Khrushchev dare not break with China, nor with America or Yugoslavia; the soil for revisionism is in the Chinese Party too, above all among intellectuals, a matter to be explained and discussed down to the county secretaries.{7}'
+    n: '[[w.zedong-mao-zedong-nianpu]], IV, July 5, 1960; [[w.zhou-enlai-nianpu-1949]], II, 329, July 6, 1960 (Zhou at Beidaihe); [[w.lengxi-shinian-lunzhan-1956-1966]], 308 (the conference July 5 to Aug. 10; its two matters, the economy''s adjustment and Sino-Soviet relations; attention went to the second; Wu the only one of the writers a member of the conference); [[w.macfarquhar-origins-of-the-cultural]], III, 11 (the conference; its directive on agriculture and grain); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 491 (July 5–Aug. 10, 1960; Liu attends the Central Work Conference at Beidaihe, chiefly on international questions and the adjustment of the domestic economy; it approves Li Fuchun''s and Bo Yibo''s report on the main measures for third-quarter industrial and transport output, issues instructions on the whole Party running agriculture and grain and on an increase-production and economy campaign centered on grain and steel, and decides to compress the capital construction line, safeguard steel and iron, clear up the labor force and strengthen agriculture); [[w.yang-shangkun-riji]], I, 524–525 (July 5, 1960; 5 to 9 p.m.; Mao with the members of the Politburo and some local comrades: three days for reading documents, then reports; the outcome of the dispute abroad turns on the work at home; industry and agriculture not yet through, the front to be shortened, three to five years to get through); [[w.yang-jisheng-mubei]], II, 1171 (the Beidaihe work conference, July 5–Aug. 10, studies the home economy with the Sino-Soviet question, adopts three directives, on saving grain and steel through output and thrift, on all the Party farming and growing grain, and on an urgent country-wide drive to buy for export, and proposes an adjustment of the economy); [[w.deng-xiaoping-nianpu-1904]], III, 1564 (July 5–Aug. 10, 1960; Deng attends; chiefly the world and the first readjustment of the economy; the Center''s directives on the whole Party taking up agriculture and grain and on an output-and-thrift campaign centered on grain and steel; capital construction cut, steel secured, labor cleared, the farm front strengthened; one account book from now on; a notice to cadres on Bucharest and Sino-Soviet relations. The afternoon of the 5th, Deng at Mao''s enlarged Standing Committee, which hears first secretaries on output and Peng Zhen on Bucharest); [[w.chen-yi-nianpu]], 824 (July 5–Aug. 10, 1960; Chen Yi attends the Center''s work conference at Beidaihe, on the world and on adjusting the economy; its documents include the directive on the whole Party''s going in for agriculture and grain 《关于全党动手，大办农业、大办粮食的指示》); [[w.peng-zhen-nianpu-1902]], IV, 44–45 (July 5–Aug. 10, 1960; Peng Zhen attends; the measures for industrial production in the third quarter, the Center''s directives on agriculture and grain and on economy centered on grain and steel adopted; capital construction cut; no more "two books" of the plan, nothing outside it; the notice on telling Party members of Bucharest; the regional bureaus; July 5, afternoon, at Mao''s enlarged Standing Committee, Peng reports on Bucharest; Mao: the quarrel abroad settled by the work at home; industry and agriculture not through the pass; shorten the front, a battle of annihilation, three to five years); [[w.zhu-de-nianpu-xinbian]], III, 1779 (July 5–Aug. 10, 1960; Zhu De 朱德 at the Central Work Conference 中共中央工作会议 at Beidaihe 北戴河, on readjusting the economy and on the world; its directives on the whole Party turning to agriculture and grain, and on the drive for output and economy centered on grain and steel); [[w.chen-yun-nianpu-xiuding]], III, 39 (Chen Yun at the Central Work Conference, July 5–Aug. 10; July 5, the enlarged Standing Committee, from the afternoon to 8:30 p.m.; the work conference sets "low standards" and "melons and vegetables in place of grain", one account only in the plans from now on, the production team the basic accounting unit for five years at least, private plots); [[w.zhu-de-nianpu-xinbian]], III, 1779; [[w.chen-yi-nianpu]], 824; [[w.lin-yunhui-wutuobang-yundong]], 584 (the Central Work Conference at Beidaihe, July 5 to Aug. 10: the international situation and Peng Zhen''s report on Bucharest; from July 18 the domestic economy); [[w.kang-sheng-nianpu]], 278. Made public: abroad, [[w.macfarquhar-origins-of-the-cultural]], II, 323 (1983), cited by [[w.macfarquhar-origins-of-the-cultural]], III, 11 n.3a for the passage on the conference; in China, [[w.chen-yi-nianpu]], 824 (1995; copyright page seen: no 内部 mark). Check: MacFarquhar dates the conference July 15–Aug. 10. To check: [[w.macfarquhar-origins-of-the-cultural]], II, 323 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 11 n.3a); [[w.history-of-the-chinese]], 286 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 11 n.3b, for the first use of the slogan on Sept. 30 only); [[w.zhu-de-nianpu]] (the 1986 edition). Names: Mao Zedong, Peng Zhen, Liu Shaoqi, Zhu De, Chen Yun, Deng Xiaoping, Dong Biwu, Li Fuchun, He Long, Li Xiannian, Ke Qingshi, Li Jingquan, Tan Zhenlin, Lu Dingyi, Chen Boda, Kang Sheng, Bo Yibo, Wang Jiaxiang, Chen Yi, Khrushchev. Check: whether MacFarquhar, II, 323 names the conference; if not, the Chen Yi nianpu (1995) alone, the next abroad being later. Check: whether the 1986 edition of the Zhu De nianpu prints Zhu De''s part in this; if so, it is the earlier printing in China ([[w.zhu-de-nianpu]], 1986; marking not seen), by ruling 14(c).'
     src:
-      c: 1050b543
+      c: 698dfe3b
       rows:
         - 'w.zedong-mao-zedong-nianpu IV, July 5, 1960: 1, 2, 3, 4'
         - 'w.zhou-enlai-nianpu-1949 II, 329, July 6, 1960: 1'
@@ -5052,7 +5078,8 @@ entries:
         - 'w.zhu-de-nianpu-xinbian III, 1779: 5'
         - 'w.chen-yi-nianpu 824: 6'
         - 'w.lin-yunhui-wutuobang-yundong 584: ?'
-    tags: [polity:prc, name:mao-zedong, name:peng-zhen, name:liu-shaoqi, name:zhu-de, name:chen-yun, name:deng-xiaoping, name:dong-biwu, name:li-fuchun, name:he-long, name:li-xiannian, name:ke-qingshi, name:li-jingquan, name:tan-zhenlin, name:lu-dingyi, name:chen-boda, name:kang-sheng, name:bo-yibo, vis:only:prc, name:wang-jiaxiang, name:chen-yi, a:place:beidaihe, a:place:bucharest]
+        - 'w.kang-sheng-nianpu 278: 7'
+    tags: [polity:prc, name:mao-zedong, name:peng-zhen, name:liu-shaoqi, name:zhu-de, name:chen-yun, name:deng-xiaoping, name:dong-biwu, name:li-fuchun, name:he-long, name:li-xiannian, name:ke-qingshi, name:li-jingquan, name:tan-zhenlin, name:lu-dingyi, name:chen-boda, name:kang-sheng, name:bo-yibo, vis:only:prc, name:wang-jiaxiang, name:chen-yi, a:place:beidaihe, a:place:bucharest, name:khrushchev-nikita-s]
     time_range:
       - 1960-07-05T04:00Z
       - 1960-07-05T10:00Z
@@ -5076,10 +5103,10 @@ entries:
     date: '1960-07-05'
     thread: china-shanghai-1960
     also: [china-mao-foreign, china-foreign]
-    c: 'Mao 毛泽东 to Yang Shangkun 杨尚昆: this batch of documents is of interest, sixteen of them; print them as one book at once and send to the comrades at the Central Work Conference at Beidaihe 北戴河. He titles them ''Sixteen reports on the present situation''. They are, in the Public Security Ministrys internal publication of July 1, a ministry paper and cables from the embassies in fifteen countries, among them the embassy in Denmark on Jespersen''s impressions of his visit, Wang Bingnan 王炳南 at Warsaw, and Ke Hua 柯华 on Nkrumah''s audience at Accra.'
+    c: 'Mao 毛泽东 to Yang Shangkun 杨尚昆: this batch of documents is of interest, sixteen of them; print them as one book at once and send to the comrades at the Central Work Conference at Beidaihe 北戴河. He titles them ''Sixteen reports on the present situation''. They are, in the Public Security Ministry''s internal publication of July 1, a ministry paper and cables from the embassies in fifteen countries, among them the embassy in Denmark on Jespersen''s impressions of his visit, Wang Bingnan 王炳南 at Warsaw, and Ke Hua 柯华 on Nkrumah''s audience at Accra.'
     n: '[[w.jianguo-yilai-mao-zedong]], XV, 264–265 (July 5, 1960; Mao''s note of July 5, written on the Ministry''s internal publication; printed from the manuscript). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]], vol. 9 (1996). To check: Ministry of Public Security, internal publication of July 1, 1960 (a paper of the ministry and cables from the embassies in fifteen countries) (cited by [[w.jianguo-yilai-mao-zedong]], XV, 264 n.1a); Chinese embassy in Denmark, cable of July 1, 1960 to the Central Committee''s International Liaison Department and the Foreign Ministry, on the Danish party chairman Jespersen''s impressions of his visit to China (cited by [[w.jianguo-yilai-mao-zedong]], XV, 264 n.1b); Wang Bingnan, Chinese ambassador in Poland, cable of June 30, 1960 to the Foreign Ministry and the International Liaison Department, on a talk with the deputy head of the Polish party''s propaganda department (cited by [[w.jianguo-yilai-mao-zedong]], XV, 264 n.1c); Chinese embassy in Hungary, cable of June 29, 1960 to the International Liaison Department and the Foreign Ministry, on the Hungarian internal bulletin''s report of Khrushchev''s speech at the Romanian Workers'' Party reception (cited by [[w.jianguo-yilai-mao-zedong]], XV, 264 n.1d); Chinese embassy in the Soviet Union, cable of July 1, 1960 to the Foreign Ministry, on the Soviet press and leaders'' continued propaganda for peaceful coexistence (cited by [[w.jianguo-yilai-mao-zedong]], XV, 264 n.1e); Chinese embassy in the Soviet Union, cable of June 29, 1960 to the Foreign Ministry, that the Soviet press said nothing of the *Renmin ribao* 人民日报 editorial of June 29 on the Bucharest meeting (cited by [[w.jianguo-yilai-mao-zedong]], XV, 265 n.1f); Ke Hua, Chinese ambassador in Guinea, at the Republic of Ghana''s founding ceremony, cable of July 2, 1960 to the Foreign Ministry, on President Nkrumah''s audience that day (cited by [[w.jianguo-yilai-mao-zedong]], XV, 265 n.1g). Names: Mao Zedong, Yang Shangkun, Jespersen, Wang Bingnan, Ke Hua, Nkrumah.'
     src:
-      c: e39215d0
+      c: afb72813
       rows:
         - 'w.jianguo-yilai-mao-zedong XV, 264–265: all'
         - 'via w.jianguo-yilai-mao-zedong XV, 264 n.1a: all'
@@ -5314,12 +5341,13 @@ entries:
     date: '1960-07-05'
     place: tunis
     thread: france
-    c: 'Abbas, by the Tunis and Moroccan radios, after the communique of July 4: "Sooner or later real negotiation will impose itself"; the war can still be long; the talks at Melun "positive."{1} The speech, in French, recorded in the study of his villa at Tunis.{2}'
-    n: 'Thomas F. Brady, "Algerian Deems Talks Inevitable," [*New York Times*, July 6, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/06/issue.html). Names: Abbas.'
+    c: 'Abbas, by the Tunis and Moroccan radios, after the communique of July 4: "Sooner or later real negotiation will impose itself"; the war can still be long; the talks at Melun "positive."{1} The speech, in French, recorded in the study of his villa at Tunis.{2} By the volume''s note he says the F.L.N. will step up its fight.{3}'
+    n: 'Thomas F. Brady, "Algerian Deems Talks Inevitable," [*New York Times*, July 6, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/06/issue.html). [[w.gaulle-discours-et-messages-3]], 246 n.1. Names: Abbas.'
     src:
-      c: 1f38b941
+      c: 1b3c2d83
       rows:
         - 'https://timesmachine.nytimes.com/timesmachine/1960/07/06/issue.html: 1, 2'
+        - 'w.gaulle-discours-et-messages-3 246 n.1: 3'
     tags: [name:abbas-ferhat, a:place:tunis, a:place:melun]
     time_range:
       - 1960-07-05T18:00Z
@@ -5874,13 +5902,14 @@ entries:
     place: nyc
     thread: labor
     also: [elections-1960-nomination]
-    c: Meany, back from a month of labor conferences in Europe, aboard the *United States*, declines to name a preference; the A.F.L.-C.I.O. general board to decide Aug. 17, at Chicago. He will leave Washington July 6 to appear before the Democratic Platform Committee; the Republicans' in two weeks. West Germany "booming."{1} CQ has Meany put the board's meeting on Aug. 15, to decide what political action to take, and say he does not know what it will do about endorsing an aspirant.{2}
-    n: '"Meany Declines to Pick Candidate," [*New York Times*, July 6, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/06/issue.html). [[w.cq-weekly-report]], July 8, 1960, 1202. Check: CQ gives Aug. 15 for the board; the line has Aug. 17. Names: Meany.'
+    c: 'Meany, back from a month of labor conferences in Europe, aboard the *United States*, declines to name a preference; the A.F.L.-C.I.O. general board to decide Aug. 17, at Chicago. He will leave Washington July 6 to appear before the Democratic Platform Committee; the Republicans'' in two weeks. West Germany "booming."{1} CQ has Meany put the board''s meeting on Aug. 15, to decide what political action to take, and say he does not know what it will do about endorsing an aspirant.{2} By *CQ Weekly*''s 1963 profile: Meany is married, with three daughters; president of the AFL-CIO since 1955.{3}'
+    n: '"Meany Declines to Pick Candidate," [*New York Times*, July 6, 1960](https://timesmachine.nytimes.com/timesmachine/1960/07/06/issue.html). [[w.cq-weekly-report]], July 8, 1960, 1202. Check: CQ gives Aug. 15 for the board; the line has Aug. 17. [[w.cq-weekly-report]], Nov. 15, 1963, 1942. Names: Meany.'
     src:
-      c: b0c6e1e2
       rows:
         - 'https://timesmachine.nytimes.com/timesmachine/1960/07/06/issue.html: 1'
         - 'w.cq-weekly-report July 8, 1960, 1202: 2'
+        - 'w.cq-weekly-report Nov. 15, 1963, 1942: 3'
+      c: 5f71d5da
     tags: [name:meany-george, state:ny, city:new-york, a:place:chicago, a:polity:de, a:place:washington]
   - id: cal.1960-07-05.labor-disputes-3
     when: July 5
@@ -6993,10 +7022,10 @@ entries:
     follows:
       - cal.1960-07-06.testing-2
     part_of: cal.1960-07-06.press-and-broadcasting-2
-    c: 'On Khrushchevs statements on the transition and the election: neither party should be concerned; "very crude attempts to involve himself and his influence, if any, in this country into our affairs."{1} He will gladly consult the winner, though the government''s documents would do a successor more good than too many talks.{2}'
+    c: 'On Khrushchev''s statements on the transition and the election: neither party should be concerned; "very crude attempts to involve himself and his influence, if any, in this country into our affairs."{1} He will gladly consult the winner, though the government''s documents would do a successor more good than too many talks.{2}'
     n: 'The President''s News Conference of July 6, 1960, [1960–61 Pub. Papers 552](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=604), at 555; [FRUS 1958–60, X, pt. 1, doc. 156](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d156) n.4. [[w.cq-weekly-report]], July 8, 1960, 1215; [[w.cq-weekly-report]], July 8, 1960, 1216–17. Names: Eisenhower, Khrushchev.'
     src:
-      c: fcacc3d8
+      c: aca82e91
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=604: 1'
         - 'https://history.state.gov/historicaldocuments/frus1958-60v10p1/d156: 1'
@@ -9603,6 +9632,19 @@ entries:
     c: 'Macmillan''s diary: his mind is turning more and more to the dangers of Britain remaining outside a community that controls a central position in what is left of free Europe, but how is it to be done? "Shall we be caught between a hostile (or at least less and less friendly) America and a boastful, powerful ''Empire of Charlemagne'' - now under French but later bound to come under German control. Is this the real reason for ''joining'' the Common Market (if we are acceptable) and for abandoning (a) the Seven (b) British agriculture (c) the Commonwealth? It''s a grim choice."'
     n: '[[w.macmillan-pointing-the-way-1959]], 316 (Macmillan''s account and his diary, the note: 9 July 1960). Made public: [[w.macmillan-pointing-the-way-1959]] (1972); where printed earlier, not known. Names: Macmillan. Check: that Macmillan prints the diary''s words as he wrote them; he calls them "somewhat exaggerated forms in which I recorded my passing thoughts."'
     tags: [name:macmillan-harold, a:polity:uk]
+  - id: cal.1960-07-09.china-leadership-7
+    when: July 9–12
+    date: '1960-07-09'
+    place: beidaihe
+    thread: china-leadership
+    c: Beidaihe, Building 1, July 9 to 12. Mao 毛泽东 calls Kang Sheng 康生, Chen Boda 陈伯达, Wang Jiaxiang 王稼祥, Wu Xiuquan 伍修权, Hu Sheng 胡绳, Qiao Guanhua 乔冠华, Yao Zhen 姚溱 and Tian Jiaying 田家英 to read with him the correspondence between the two Central Committees.
+    n: '[[w.kang-sheng-nianpu]], 278. Made public: [[w.kang-sheng-nianpu]], 278 (2023). The words: 上午 (278). The time is the first day''s. To check: [[w.zedong-mao-zedong-nianpu]] (cited by [[w.kang-sheng-nianpu]], 278 n.1182). Names: Mao Zedong, Kang Sheng, Chen Boda, Wang Jiaxiang, Wu Xiuquan, Hu Sheng, Qiao Guanhua, Yao Zhen, Tian Jiaying.'
+    tags: [name:mao-zedong, name:kang-sheng, name:chen-boda, name:wang-jiaxiang, name:wu-xiuquan, name:hu-sheng, name:qiao-guanhua, name:yao-zhen, name:tian-jiaying]
+    time_range:
+      - 1960-07-08T22:00Z
+      - 1960-07-09T04:00Z
+    time_band: morning
+    time_zone: Asia/Shanghai
   - id: cal.1960-07-09.soviet-union-u2
     when: July 9
     date: '1960-07-09'
@@ -10431,10 +10473,9 @@ entries:
     time: 1960-07-12T00:00Z
     place: los-angeles
     thread: elections-1960-los-angeles
-    c: 'Democratic National Convention opens, Los Angeles, at the Memorial Sports Arena. The party''s primaries: map and returns below.{1} Rayburn is applauded warmly as it opens.{2} Butler calls it to order at 5 p.m.; Cardinal McIntyre gives the invocation.{3} Kimball chairs the Host Committee; Reinsch manages the convention.{4} CQ times the call to order at 5:14 p.m.{5}'
-    n: 'CQ Guide 6th (2010) 404–405. [[w.white-making-of-the-president]], 155; [[w.committee-official-report-of-the]], 1; [[w.committee-1960-democratic-national-convention]], 48-B; [[w.cq-weekly-report]], Jan. 1, 1960, 1. [[w.cq-weekly-report]], July 15, 1960, 1231; [[w.cq-weekly-report]], July 15, 1960, 1230. Check: CQ gives 5:14 p.m. PDT for the call to order. See [[cal.1960-03-08.elections-1960]]. Names: Kimball, Reinsch.'
+    c: 'Democratic National Convention opens, Los Angeles, at the Memorial Sports Arena. The party''s primaries: map and returns below.{1} Rayburn is applauded warmly as it opens.{2} Butler calls it to order at 5 p.m.; Cardinal McIntyre gives the invocation.{3} Kimball chairs the Host Committee; Reinsch manages the convention.{4} CQ times the call to order at 5:14 p.m.{5} Officers: Collins permanent chairman, Rayburn honorary chairman, Church temporary chairman and keynoter; chairmen Bowles (resolutions), Loveless (rules), Gravel and Rawlings (credentials); Cannon parliamentarian, Mrs. Vredenburgh secretary, Monroe Goldwater sergeant-at-arms.{6}'
+    n: 'CQ Guide 6th (2010) 404–405. [[w.white-making-of-the-president]], 155; [[w.committee-official-report-of-the]], 1; [[w.committee-1960-democratic-national-convention]], 48-B; [[w.cq-weekly-report]], Jan. 1, 1960, 1. [[w.cq-weekly-report]], July 15, 1960, 1231; [[w.cq-weekly-report]], July 15, 1960, 1230. Check: CQ gives 5:14 p.m. PDT for the call to order. [[w.cq-weekly-report]], Nov. 15, 1963, 1951. See [[cal.1960-03-08.elections-1960]]. Names: Kimball, Reinsch. Names: Collins, Church, Bowles, Loveless, Gravel, Rawlings, Cannon, Vredenburgh, Goldwater, Reinsch.'
     src:
-      c: 5d16d566
       rows:
         - 'w.white-making-of-the-president 155: 2'
         - 'w.committee-official-report-of-the 1: 3'
@@ -10442,7 +10483,9 @@ entries:
         - 'w.cq-weekly-report Jan. 1, 1960, 1: date'
         - 'w.cq-weekly-report July 15, 1960, 1230: 4'
         - 'w.cq-weekly-report July 15, 1960, 1231: 3, 5'
-    tags: [primaries:1960-D, conventions:1960-D, a:place:los-angeles, name:kimball-dan-a, name:j-leonard-reinsch]
+        - 'w.cq-weekly-report Nov. 15, 1963, 1951: 6'
+      c: b7aa3dd2
+    tags: [primaries:1960-D, conventions:1960-D, a:place:los-angeles, name:kimball-dan-a, name:j-leonard-reinsch, name:collins-leroy, name:church-frank, name:bowles-chester, name:loveless-herschel-c, name:camille-f-gravel-jr, name:calvin-w-rawlings, name:cannon-clarence, name:dorothy-vredenburgh, name:monroe-goldwater]
     time_zone: America/Los_Angeles
   - id: cal.1960-07-11.latin-america
     when: July 11
@@ -10515,10 +10558,9 @@ entries:
     time: 1960-07-11T18:30Z
     place: pasadena
     thread: elections-1960-los-angeles
-    c: Pennsylvania's delegation caucuses and declares for Kennedy, sixty-eight votes on the first ballot.{1} CQ gives 64 of Pennsylvania's 81 votes to Kennedy, under Governor Lawrence's leadership.{2}
-    n: '[[w.kallina-kennedy-v-nixon]], 72; [[w.white-making-of-the-president]], 161 (11:30 a.m., Pasadena; Lawrence announces 64 for Kennedy, 8 for Stevenson); [[w.cq-weekly-report]], July 15, 1960, 1227. [[w.sorensen-kennedy]], 155. Check: the line has sixty-eight votes; CQ (1227) has Pennsylvania decide to cast 64 of its 81 for Kennedy. To check: David L. Lawrence OHI, June 26, 1966, JFK Library; Hugh Sidey OHI, Apr. 7, 1964, JFK Library (cited by [[w.kallina-kennedy-v-nixon]], 72 n.58). See [[cal.1960-07-08.elections-1960]]. Names: Kennedy, Lawrence.'
+    c: Pennsylvania's delegation caucuses and declares for Kennedy, sixty-eight votes on the first ballot.{1} CQ gives 64 of Pennsylvania's 81 votes to Kennedy, under Governor Lawrence's leadership.{2} Lawrence, personally for Stevenson, switched to Kennedy during the first day, bringing most of the delegation.{3}
+    n: '[[w.kallina-kennedy-v-nixon]], 72; [[w.white-making-of-the-president]], 161 (11:30 a.m., Pasadena; Lawrence announces 64 for Kennedy, 8 for Stevenson); [[w.cq-weekly-report]], July 15, 1960, 1227; [[w.cq-weekly-report]], Nov. 15, 1963, 1962. [[w.sorensen-kennedy]], 155. Check: the line has sixty-eight votes; CQ (1227) has Pennsylvania decide to cast 64 of its 81 for Kennedy. To check: David L. Lawrence OHI, June 26, 1966, JFK Library; Hugh Sidey OHI, Apr. 7, 1964, JFK Library (cited by [[w.kallina-kennedy-v-nixon]], 72 n.58). See [[cal.1960-07-08.elections-1960]]. Names: Kennedy, Lawrence, Lawrence, Stevenson.'
     src:
-      c: ad8d1073
       rows:
         - 'w.kallina-kennedy-v-nixon 72: 1'
         - 'via w.kallina-kennedy-v-nixon 72 n.58a: 1'
@@ -10526,7 +10568,9 @@ entries:
         - 'w.sorensen-kennedy 155: 1'
         - 'w.white-making-of-the-president 161: ?'
         - 'w.cq-weekly-report July 15, 1960, 1227: 1, 2'
-    tags: [name:kennedy-john-f, state:pa, a:place:pennsylvania, name:lawrence-david-l]
+        - 'w.cq-weekly-report Nov. 15, 1963, 1962: 3'
+      c: 5fc86a44
+    tags: [name:kennedy-john-f, state:pa, a:place:pennsylvania, name:lawrence-david-l, name:stevenson-adlai-e]
     time_zone: America/Los_Angeles
   - id: cal.1960-07-11.elections-1960-4
     when: July 11–14
@@ -11293,6 +11337,13 @@ entries:
     c: At the commanders' conference in Kiel, Heusinger, the Bundeswehr's inspector general, sets out the need for tactical atomic arms.
     n: '[[w.aapd-1961]], no. 108, 512 n.25. The memorandum of August followed on it. Names: Heusinger.'
     tags: [name:heusinger-adolf-e]
+  - id: cal.1960-07-11.africa-3
+    when: July 11
+    date: '1960-07-11'
+    thread: africa
+    also: [france, ivory-coast, dahomey, niger]
+    c: France concludes agreements with Ivory Coast, Niger, Upper Volta and Dahomey, ratified in the month, with no share in the Community; cooperation agreements are to follow.
+    n: '[[w.gaulle-discours-et-messages-3]], 276 n.1. See [[cal.1960-06-03.africa]].'
   - id: cal.1960-07-11.elections-1960-los-angeles-22
     when: July 11
     date: '1960-07-11'
@@ -13324,6 +13375,14 @@ entries:
     thread: congress
     c: The Federal Hazardous Substances Labeling Act becomes law, its violations open to restraint by injunction.
     n: '[[w.hr-rep-88-914]], 49. To check: Public Law 86-613, 74 Stat. 378 (cited by [[w.hr-rep-88-914]], 49).'
+  - id: cal.1960-07-12.africa-3
+    when: July 12
+    date: '1960-07-12'
+    thread: congo-brazzaville
+    also: [africa, france]
+    c: Youlou signs an accord transferring the Community's powers to Congo-Brazzaville, like that with the Entente states.
+    n: '[[w.ddf-1962]], I, no. 98, 316–17. Names: Youlou.'
+    tags: [name:youlou]
   - id: cal.1960-07-12.elections-1960-los-angeles-46
     when: July 12
     date: '1960-07-12'
@@ -13649,9 +13708,8 @@ entries:
       - cal.1960-07-13.elections-1960-los-angeles-4
       - cal.1960-07-13.elections-1960-los-angeles-94
     c: 'Kennedy nominated on the first ballot, Wyoming''s votes putting him over: Kennedy 806, Johnson 409, Symington 86, Stevenson 79½.{1} 761 needed.{2} The roll opens with Alabama: Johnson 20, Kennedy 3½, Stevenson ½, Symington 3½. At Washington''s call Kennedy stands at 710, West Virginia''s 15 and Wisconsin''s 23 to come; Wyoming''s national committeeman, Tracy S. McCraken, casts all fifteen for Kennedy, making 763.{3} All others together, 140½.{4} The roll call from about 9:15 p.m.{5} The tabulation, 1,521 votes: Kennedy 806, Johnson 409, Symington 86, Stevenson 79½, Meyner 43, Humphrey 41½, Smathers 30, Barnett 23; half a vote each for Faubus and Brown, 1½ for Loveless, ½ for Rosellini. Kansas passes when called and casts its 21 for Kennedy after all the other States and territories.{6} At 10:43, 13 delegations left, Kennedy stood at 680½, Johnson 267, Symington 80, Stevenson 70, with unexpected strength in the Mountain States.{7} CQ times Wyoming''s putting him over at 10:51 p.m. and gives him 765 with its 15. Votes go to Loveless, Brown, Faubus, Rosellini and Humphrey, none formally before the convention, as a rule of 1920 allows. Kansas passes when called and votes last.{8} Kennedy''s nomination does little to soothe Southerners; the Southern States give Johnson 80 percent of their convention vote.{9}'
-    n: '[[w.schlesinger-robert-kennedy-and-his]], 205–06 (Robert Kennedy''s count, Wednesday, 740: 21 short, by Schlesinger''s journal); [[w.white-making-of-the-president]], 165–70 (McCarthy''s speech for Stevenson; the count; Wyoming; the final tally, 169 n.9); [[w.guthman-we-band-of-brothers]], 74, 76–77 (761 needed; Wyoming''s 15 votes putting him over; not the totals); [[w.caro-passage-of-power]], 107 (the roll call from about 9:15: Kennedy 806, Johnson 409, the others together 306; Wyoming''s fifteen votes putting Kennedy over, at 763; not Symington''s and Stevenson''s totals, nor the 761); [[w.clifford-counsel-to-the-president-2]], 316 (the first-ballot victory on the evening of July 13: Kennedy 806, Johnson 409, Symington 86; not Wyoming, Stevenson''s total or the 761); [[w.ball-past-has-another-pattern]], 159 (McCarthy''s nominating speech for Stevenson, "inspired", and the protracted demonstration when Stevenson came to the convention floor; Ball gives no day; not the count); [[w.salinger-with-kennedy]], 35, 43 (761 needed, 35; the model home outside the Sports Arena with Robert Kennedy, O''Brien, O''Donnell and Smith; Wyoming''s fifteen votes put him over, 43; not the totals); [[w.obrien-no-final-victories]], 82–83 (the roll call, Wednesday night; O''Brien on the floor near the California delegation, which gives Kennedy 33½ of its 81; Wyoming puts Kennedy over, Edward Kennedy waving its standard; not the totals or the 761); [[w.white-making-of-the-president]], 169; [[w.white-making-of-the-president]], 169 n.9; [[w.caro-passage-of-power]], 107; [[w.committee-official-report-of-the]], 167–68; [[w.cq-weekly-report]], July 15, 1960, 1228; [[w.cq-weekly-report]], July 15, 1960, 1229; [[w.cq-weekly-report]], July 15, 1960, 1232; [[w.cq-weekly-report]], July 15, 1960, 1228, 1229, 1232; [[w.buchanan-greatest-comeback]], 7 (the first ballot); [[w.cq-weekly-report]], Sept. 2, 1960, 1522. [[w.kallina-kennedy-v-nixon]], 72–73 (Wyoming''s votes; 806; 761 needed). [[w.sorensen-kennedy]], 158–61. After [[cal.1960-07-13.elections-1960-5|Johnson''s plea of the morning]]. Check: by the tabulation (168) Kennedy stands at 765 with Wyoming''s fifteen, not 763: 806 less the District of Columbia''s 9, Puerto Rico''s 7, the Virgin Islands'' 4 and Kansas''s 21, cast after Wyoming, no vote being changed after the roll; and at 712, not 710, after Washington''s vote. Check: the Proceedings (167) have Wyoming''s fifteen announced by Roncalio, not McCraken. Check: the tabulation (168) prints Nevada''s Stevenson vote as 6½, Pennsylvania''s 1½ in Symington''s column, and 1½ for Meyner on Rhode Island''s line; the clerk''s announcements (163, 165) give Nevada''s Stevenson 2½ and Pennsylvania''s 1½ to Meyner, and with them the columns make the printed totals. The order: after [[cal.1960-07-13.elections-1960-los-angeles-94]], the Proceedings'' order of business ([[w.committee-official-report-of-the]], 159–60). Check: Caro, 108, has Mississippi switch its 23 votes to Barnett and Florida its 29 to Smathers at the last minute, in protest; each State had placed its man in nomination that afternoon ([[cal.1960-07-13.elections-1960-los-angeles-32]], [[cal.1960-07-13.elections-1960-los-angeles-53]]). Check: in the first ballot''s roll Florida''s chairman, Sikes, casts the State''s 29 for Smathers and Mississippi''s vice chairman, Colmer, its 23 for Barnett under the unit rule, and the clerk records each so ([[w.committee-official-report-of-the]], 161, 163); the tabulation marks no change in either vote (167–68). The Proceedings neither bear out nor contradict Caro''s last-minute switch (108). Check: the line has 763 after Wyoming''s votes; CQ (1232) gives 765. To check: Schlesinger, journal, July 14, 1960 (cited by [[w.schlesinger-robert-kennedy-and-his]], 206 n.64); Hugh Sidey OHI, Apr. 7, 1964, JFK Library; Joseph D. Tydings OHI, Sept. 30, 1965, JFK Library (cited by [[w.kallina-kennedy-v-nixon]], 73 n.59). See [[cal.1960-07-12.elections-1960]]. Names: Kennedy, Johnson, Symington, Stevenson, Humphrey, Smathers, Barnett, Loveless, Faubus, Brown, Rosellini.'
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 205–06 (Robert Kennedy''s count, Wednesday, 740: 21 short, by Schlesinger''s journal); [[w.white-making-of-the-president]], 165–70 (McCarthy''s speech for Stevenson; the count; Wyoming; the final tally, 169 n.9); [[w.guthman-we-band-of-brothers]], 74, 76–77 (761 needed; Wyoming''s 15 votes putting him over; not the totals); [[w.caro-passage-of-power]], 107 (the roll call from about 9:15: Kennedy 806, Johnson 409, the others together 306; Wyoming''s fifteen votes putting Kennedy over, at 763; not Symington''s and Stevenson''s totals, nor the 761); [[w.clifford-counsel-to-the-president-2]], 316 (the first-ballot victory on the evening of July 13: Kennedy 806, Johnson 409, Symington 86; not Wyoming, Stevenson''s total or the 761); [[w.ball-past-has-another-pattern]], 159 (McCarthy''s nominating speech for Stevenson, "inspired", and the protracted demonstration when Stevenson came to the convention floor; Ball gives no day; not the count); [[w.salinger-with-kennedy]], 35, 43 (761 needed, 35; the model home outside the Sports Arena with Robert Kennedy, O''Brien, O''Donnell and Smith; Wyoming''s fifteen votes put him over, 43; not the totals); [[w.obrien-no-final-victories]], 82–83 (the roll call, Wednesday night; O''Brien on the floor near the California delegation, which gives Kennedy 33½ of its 81; Wyoming puts Kennedy over, Edward Kennedy waving its standard; not the totals or the 761); [[w.white-making-of-the-president]], 169; [[w.white-making-of-the-president]], 169 n.9; [[w.caro-passage-of-power]], 107; [[w.committee-official-report-of-the]], 167–68; [[w.cq-weekly-report]], July 15, 1960, 1228; [[w.cq-weekly-report]], July 15, 1960, 1229; [[w.cq-weekly-report]], July 15, 1960, 1232; [[w.cq-weekly-report]], July 15, 1960, 1228, 1229, 1232; [[w.buchanan-greatest-comeback]], 7 (the first ballot); [[w.cq-weekly-report]], Nov. 15, 1963, 1923–30 (the fold-out chart, the roll call by State); [[w.cq-weekly-report]], Sept. 2, 1960, 1522. [[w.kallina-kennedy-v-nixon]], 72–73 (Wyoming''s votes; 806; 761 needed). [[w.sorensen-kennedy]], 158–61. After [[cal.1960-07-13.elections-1960-5|Johnson''s plea of the morning]]. Check: by the tabulation (168) Kennedy stands at 765 with Wyoming''s fifteen, not 763: 806 less the District of Columbia''s 9, Puerto Rico''s 7, the Virgin Islands'' 4 and Kansas''s 21, cast after Wyoming, no vote being changed after the roll; and at 712, not 710, after Washington''s vote. Check: the Proceedings (167) have Wyoming''s fifteen announced by Roncalio, not McCraken. Check: the tabulation (168) prints Nevada''s Stevenson vote as 6½, Pennsylvania''s 1½ in Symington''s column, and 1½ for Meyner on Rhode Island''s line; the clerk''s announcements (163, 165) give Nevada''s Stevenson 2½ and Pennsylvania''s 1½ to Meyner, and with them the columns make the printed totals. The order: after [[cal.1960-07-13.elections-1960-los-angeles-94]], the Proceedings'' order of business ([[w.committee-official-report-of-the]], 159–60). Check: Caro, 108, has Mississippi switch its 23 votes to Barnett and Florida its 29 to Smathers at the last minute, in protest; each State had placed its man in nomination that afternoon ([[cal.1960-07-13.elections-1960-los-angeles-32]], [[cal.1960-07-13.elections-1960-los-angeles-53]]). Check: in the first ballot''s roll Florida''s chairman, Sikes, casts the State''s 29 for Smathers and Mississippi''s vice chairman, Colmer, its 23 for Barnett under the unit rule, and the clerk records each so ([[w.committee-official-report-of-the]], 161, 163); the tabulation marks no change in either vote (167–68). The Proceedings neither bear out nor contradict Caro''s last-minute switch (108). Check: the line has 763 after Wyoming''s votes; CQ (1232) gives 765. To check: Schlesinger, journal, July 14, 1960 (cited by [[w.schlesinger-robert-kennedy-and-his]], 206 n.64); Hugh Sidey OHI, Apr. 7, 1964, JFK Library; Joseph D. Tydings OHI, Sept. 30, 1965, JFK Library (cited by [[w.kallina-kennedy-v-nixon]], 73 n.59). See [[cal.1960-07-12.elections-1960]]. Names: Kennedy, Johnson, Symington, Stevenson, Humphrey, Smathers, Barnett, Loveless, Faubus, Brown, Rosellini.'
     src:
-      c: 1d80f47c
       rows:
         - 'w.schlesinger-robert-kennedy-and-his 205–06: 2'
         - 'via w.schlesinger-robert-kennedy-and-his 206 n.64: 2'
@@ -13674,7 +13732,9 @@ entries:
         - 'w.cq-weekly-report July 15, 1960, 1232: 7'
         - 'w.cq-weekly-report July 15, 1960, 1228, 1229, 1232: 8'
         - 'w.buchanan-greatest-comeback 7: ?'
+        - 'w.cq-weekly-report Nov. 15, 1963, 1923–30: ?'
         - 'w.cq-weekly-report Sept. 2, 1960, 1522: 9'
+      c: 1d80f47c
     tags: [name:kennedy-john-f, name:johnson-lyndon-b, name:stevenson-adlai-e, name:symington-william-s, name:humphrey-hubert-h, name:smathers-george-a, name:barnett-ross-r, name:loveless-herschel-c, name:faubus-orval-e, name:brown-edmund-g, name:rosellini-albert-d, rollcall:1960-D-pres1, a:place:wyoming, a:place:alabama, a:place:west-virginia, a:place:wisconsin, a:place:kansas]
     time_zone: America/Los_Angeles
   - id: cal.1960-07-13.elections-1960-2
@@ -14013,7 +14073,7 @@ entries:
     date: '1960-07-13'
     place: peking
     thread: china-foreign
-    also: [africa]
+    also: [cameroon]
     c: 'The Foreign Ministry''s report on black Africa, from its West Asian and African department: the struggle "even more fierce and deep," calls for armed struggle increasing daily under the Algerian war''s influence; armed struggle in the former Belgian Congo and Cameroon, clashes in Angola, Mauretania, Chad and Kenya; "Marxism and the works of Mao Zedong 毛泽东" more widely publicized every day; contradictions within Africa''s ruling groups and between its states.'
     n: '[[w.friedman-shadow-cold-war]], 56. Made public: 2015. To check: MFA report on situation in black Africa, July 13, 1960, CFMA doc. 108-00025-02, 2 (cited by [[w.friedman-shadow-cold-war]], 56 n.121); MFA report on situation in black Africa, July 13, 1960, CFMA doc. 108-00025-02, 3 (cited by [[w.friedman-shadow-cold-war]], 56 n.122); MFA report on situation in black Africa, July 13, 1960, CFMA doc. 108-00025-02, 4 (cited by [[w.friedman-shadow-cold-war]], 56 n.123).'
     src:
@@ -16274,6 +16334,17 @@ entries:
       - 1960-07-13T19:00Z
     time_band: morning
     time_zone: America/Los_Angeles
+  - id: cal.1960-07-13.elections-1960-los-angeles-7
+    when: July 13
+    date: '1960-07-13'
+    thread: elections-1960-los-angeles
+    c: 'CQ: Oregon''s delegate bound to Kennedy, half a vote, cast for Stevenson; Kennedy had 11 of Nebraska''s 16, 15 of West Virginia''s 25, 16½ of Oregon''s 17. New Jersey voted for Meyner, South Dakota''s Humphrey slate split, California''s Brown slate split five ways, mostly Kennedy and Stevenson.{1}'
+    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1962–67. See [[cal.1960-07-13.elections-1960]]. Names: Kennedy, Humphrey, Brown, Stevenson, Meyner.'
+    src:
+      c: bea12a67
+      rows:
+        - 'w.cq-weekly-report Nov. 15, 1963, 1962–67: 1'
+    tags: [name:kennedy-john-f, name:stevenson-adlai-e, name:humphrey-hubert-h, ok:fields-place]
   - id: cal.1960-07-13.elections-1960-los-angeles-99
     when: July 13
     date: '1960-07-13'
@@ -16364,7 +16435,7 @@ entries:
     thread: elections-1960-los-angeles
     also: [robert-kennedy]
     c: 'Kennedy offers Johnson second place;{1} Kennedy to Johnson''s suite about 10:15 a.m.; the labor leaders and liberals protest in Kennedy''s.{5} Kennedy confers with Lawrence, DeSapio, Arvey, Vandiver, Hollings, Reuther and Goldberg; liberal groups and some labor leaders reported to object strongly, Southerners and large-state leaders (Pennsylvania, Illinois, California, New Jersey) to support; also considered for second place: Symington, Jackson, Freeman and Loveless.{6} Reports have Jackson seconding Johnson, with Representative Dawson, and becoming National Chairman.{7}'
-    n: '[[w.caro-passage-of-power]], 109–43 (the accounts of the day); [[w.schlesinger-robert-kennedy-and-his]], 206–11 (Robert Kennedy''s account, and Graham''s against it); [[w.mann-walls-of-jericho]], 276–78 (the offer, about 10 a.m.; Robert Kennedy''s call; the accounts); [[w.white-making-of-the-president]], 172–77 (Kennedy to Johnson''s suite at 10:15; the labor leaders against; Johnson accepts by telephone; the decision after three); [[w.guthman-we-band-of-brothers]], 77–80 (the choice of Johnson, by Jackson''s account; Robert Kennedy''s comments on Potter''s draft, 78–79); [[w.shesol-mutual-contempt]], 48–56 (the offer; Robert Kennedy''s visits to Johnson''s suite; the accounts: Robert Kennedy''s, Connally''s, Graham''s, Rowe''s); [[w.bernstein-guns-or-butter]], 5; [[w.thomas-robert-kennedy]], 97–98 (Robert Kennedy''s account; Kennedy on the telephone with Johnson half an hour before Robert Kennedy reached his suite; Conway to Robert Kennedy: "If you do this, you''re going to fuck everything up"); [[w.white-making-of-the-president-1965]], 411–15 (by Graham''s account: Robert Kennedy with Rayburn, about 1:30; Graham to Kennedy about 2:30, "in three minutes," then "It''s all set"; Robert Kennedy back, saying there is opposition; Kennedy to Graham: "Bobby''s been out of touch"; Johnson''s statement); [[w.wofford-of-kennedys-and-kings]], 53–57 (Shriver told about 2:30 a.m. Johnson would accept; Kennedy to Johnson at ten; the liberals'' and labor''s protests in the suite; Robert Kennedy to Johnson''s suite in the early afternoon; the offer confirmed about three); [[w.odonnell-johnny-we-hardly-knew]], 216, 220–23 (after Graham''s call, Robert Kennedy to Johnson''s suite, where Rayburn and Connally were: "Do you think he might be interested in being chairman of the national committee?" Rayburn: "Shit!"; Graham to Kennedy, "Bobby''s down here telling Rayburn and Lyndon that there''s opposition"; Johnson: "If the candidate will have me, I''ll join with him in making a fight for it"; the nomination by acclamation, McCormack''s motion, 223; not the hours or the galleries); [[w.schlesinger-journals]], 75–76 (Graham''s account to Schlesinger at dinner on July 15: Kennedy called Johnson early Thursday and called on him about 10:30 without raising the ticket; after 3 o''clock he telephoned him to ask him to go on it; Robert Kennedy came to Rayburn, then into Johnson''s suite, saying Johnson would face a floor fight and should withdraw; Graham got Kennedy on the telephone, who said it was too late, his statement already released; not the nomination by acclamation); [[w.obrien-no-final-victories]], 85–86 (the nomination: to avoid a roll call, with Reuther and Governor Williams of Michigan opposed, McCormack moves to suspend the rules and nominate by voice vote, Ribicoff, with O''Brien beside him, ready if anything fails; Collins rules two-thirds needed and, to a chorus of ayes and a scattering of no''s, declares Johnson nominated by acclamation; not the offer, Robert Kennedy''s visits or the galleries); [[w.odonnell-johnny-we-hardly-knew]], 221–22; [[w.white-making-of-the-president-1965]], 414; [[w.white-making-of-the-president]], 174 (Kennedy arrives at Johnson''s suite at 10:15); [[w.ambrose-nixon-1987]], 546; [[w.cq-weekly-report]], July 15, 1960, 1229; [[w.cq-weekly-report]], July 15, 1960, 1232. [[w.kallina-kennedy-v-nixon]], 74–79 (the offer; Robert Kennedy''s two calls on Johnson; the nomination). [[w.sorensen-kennedy]], 165–66. Split under R25b: Robert Kennedy''s visit to Johnson''s suite that afternoon, with the accounts, is [[cal.1960-07-14.elections-1960-los-angeles-24]]; the nomination by acclamation that evening is [[cal.1960-07-14.elections-1960-los-angeles-26]]. The Checks on Sorensen''s and Caro''s differences went with them. See [[cal.1960-07-12.elections-1960]]. Names: Kennedy, Johnson, Robert Kennedy, Rayburn, Connally, McCormack, Collins, Lawrence, DeSapio, Arvey, Vandiver, Hollings, Reuther, Goldberg, Symington, Jackson, Freeman, Loveless, Dawson.'
+    n: '[[w.caro-passage-of-power]], 109–43 (the accounts of the day); [[w.schlesinger-robert-kennedy-and-his]], 206–11 (Robert Kennedy''s account, and Graham''s against it); [[w.mann-walls-of-jericho]], 276–78 (the offer, about 10 a.m.; Robert Kennedy''s call; the accounts); [[w.white-making-of-the-president]], 172–77 (Kennedy to Johnson''s suite at 10:15; the labor leaders against; Johnson accepts by telephone; the decision after three); [[w.guthman-we-band-of-brothers]], 77–80 (the choice of Johnson, by Jackson''s account; Robert Kennedy''s comments on Potter''s draft, 78–79); [[w.shesol-mutual-contempt]], 48–56 (the offer; Robert Kennedy''s visits to Johnson''s suite; the accounts: Robert Kennedy''s, Connally''s, Graham''s, Rowe''s); [[w.bernstein-guns-or-butter]], 5; [[w.thomas-robert-kennedy]], 97–98 (Robert Kennedy''s account; Kennedy on the telephone with Johnson half an hour before Robert Kennedy reached his suite; Conway to Robert Kennedy: "If you do this, you''re going to fuck everything up"); [[w.white-making-of-the-president-1965]], 411–15 (by Graham''s account: Robert Kennedy with Rayburn, about 1:30; Graham to Kennedy about 2:30, "in three minutes," then "It''s all set"; Robert Kennedy back, saying there is opposition; Kennedy to Graham: "Bobby''s been out of touch"; Johnson''s statement); [[w.wofford-of-kennedys-and-kings]], 53–57 (Shriver told about 2:30 a.m. Johnson would accept; Kennedy to Johnson at ten; the liberals'' and labor''s protests in the suite; Robert Kennedy to Johnson''s suite in the early afternoon; the offer confirmed about three); [[w.odonnell-johnny-we-hardly-knew]], 216, 220–23 (after Graham''s call, Robert Kennedy to Johnson''s suite, where Rayburn and Connally were: "Do you think he might be interested in being chairman of the national committee?" Rayburn: "Shit!"; Graham to Kennedy, "Bobby''s down here telling Rayburn and Lyndon that there''s opposition"; Johnson: "If the candidate will have me, I''ll join with him in making a fight for it"; the nomination by acclamation, McCormack''s motion, 223; not the hours or the galleries); [[w.schlesinger-journals]], 75–76 (Graham''s account to Schlesinger at dinner on July 15: Kennedy called Johnson early Thursday and called on him about 10:30 without raising the ticket; after 3 o''clock he telephoned him to ask him to go on it; Robert Kennedy came to Rayburn, then into Johnson''s suite, saying Johnson would face a floor fight and should withdraw; Graham got Kennedy on the telephone, who said it was too late, his statement already released; not the nomination by acclamation); [[w.obrien-no-final-victories]], 85–86 (the nomination: to avoid a roll call, with Reuther and Governor Williams of Michigan opposed, McCormack moves to suspend the rules and nominate by voice vote, Ribicoff, with O''Brien beside him, ready if anything fails; Collins rules two-thirds needed and, to a chorus of ayes and a scattering of no''s, declares Johnson nominated by acclamation; not the offer, Robert Kennedy''s visits or the galleries); [[w.odonnell-johnny-we-hardly-knew]], 221–22; [[w.white-making-of-the-president-1965]], 414; [[w.white-making-of-the-president]], 174 (Kennedy arrives at Johnson''s suite at 10:15); [[w.ambrose-nixon-1987]], 546; [[w.cq-weekly-report]], July 15, 1960, 1229; [[w.cq-weekly-report]], July 15, 1960, 1232; [[w.aapd-1961]], no. 153, 680 n.5. [[w.kallina-kennedy-v-nixon]], 74–79 (the offer; Robert Kennedy''s two calls on Johnson; the nomination). [[w.sorensen-kennedy]], 165–66. Split under R25b: Robert Kennedy''s visit to Johnson''s suite that afternoon, with the accounts, is [[cal.1960-07-14.elections-1960-los-angeles-24]]; the nomination by acclamation that evening is [[cal.1960-07-14.elections-1960-los-angeles-26]]. The Checks on Sorensen''s and Caro''s differences went with them. See [[cal.1960-07-12.elections-1960]]. Names: Kennedy, Johnson, Robert Kennedy, Rayburn, Connally, McCormack, Collins, Lawrence, DeSapio, Arvey, Vandiver, Hollings, Reuther, Goldberg, Symington, Jackson, Freeman, Loveless, Dawson.'
     src:
       c: 9749905f
       rows:
@@ -16408,6 +16479,7 @@ entries:
         - 'w.ambrose-nixon-1987 546: 1, 5'
         - 'w.cq-weekly-report July 15, 1960, 1229: 6'
         - 'w.cq-weekly-report July 15, 1960, 1232: 7'
+        - 'w.aapd-1961 no. 153, 680 n.5: 1, 5'
     tags: [name:kennedy-john-f, name:johnson-lyndon-b, name:kennedy-robert-f, name:rayburn-sam, name:connally-john, name:mccormack-john-w, name:collins-leroy, ok:note-substance, name:lawrence-david-l, name:desapio-carmine, name:jacob-m-arvey, name:vandiver-s-ernest-jr, name:hollings-ernest-f, name:reuther-walter, name:goldberg-arthur-j, name:symington-william-s, name:jackson-henry-m, name:freeman-orville-l, name:loveless-herschel-c, name:dawson-william-l]
     time_zone: America/Los_Angeles
   - id: cal.1960-07-14.immigration
@@ -19978,7 +20050,7 @@ entries:
     thread: china-shanghai-1960
     also: [soviet-union]
     c: Khrushchev recalls all Soviet experts from China and sharply cuts Soviet material and military aid.{1} In Peking the Soviet chargé, Sudarikov, hands the note to Vice Foreign Minister Zhang Hanfu.{2} All experts to leave between July 28 and Sept. 1.{3} 1,390 experts to go and more than 900 not to be sent; 343 contracts for experts and 257 projects of scientific and technical cooperation ended.{4}
-    n: '[[w.jian-maos-china-and-the]], 82 (by the Chinese histories); [[w.zedong-mao-zedong-nianpu]], IV, July 16, 1960 (the Soviet note of July 16 recalling the experts); [[w.lengxi-shinian-lunzhan-1956-1966]], 335–336, 338 (the CPSU Central Committee''s note handed July 16, decided at its plenum of July 13–16: all experts out between July 28 and Sept. 1; 1,299 experts and over 1,700 dependents; 304 projects, 156 of Stalin''s time and 148 of Khrushchev''s, 109 done by 1959, 48 due in 1960, 147 left); [[w.macfarquhar-maos-last-revolution]], 7 (July; almost 1,400 Soviet specialists); [[w.yang-jisheng-mubei]], II, 1171 (July 16: the Soviet government tears up 600 contracts, 343 for experts and 257 for science and technology, and tells the Chinese government it will withdraw its 1,390 experts between July 28 and Sept. 1 and send no more of the 900-odd due); [[w.deng-xiaoping-nianpu-1904]], III, 1566 (July 16, 1960: the Soviet government''s note to the Chinese Foreign Ministry, recalling on its own decision the Soviet experts working in China); [[w.dikotter-maos-great-famine]], 105 n.5 (the letter of recall of July 16, 1960; Khrushchev pulls the Soviet advisers out of China); [[w.chen-yi-nianpu]], 825 (July 16, 1960; the Soviet Union decides on its own to recall its experts, notifying that all are to leave between July 28 and Sept. 1; Chen Yi, "赫公把文章做绝" (Khrushchev has written the piece to its end): it forces China to rely on itself, and China will not bow); [[w.jian-zhou-enlai]], 453 (July 16: Moscow recalls all its experts and cuts military and other support); [[w.jian-chinese-politics-and-the]], 275 (July 1960); [[w.zhang-sino-soviet-economic-cooperation]], 214 (July 16: Beijing told that all Soviet advisers and experts will soon be withdrawn); [[w.westad-introduction]], 25 (July 16: the Soviet government informs Liu Shaoqi that it has ordered all Soviet technicians in China home by the end of August); [[w.westad-sino-soviet-alliance-and]], 178 (most Soviet advisers withdrawn in July and early August); [[w.pleshakov-nikita-khrushchev-and-sino]], 239 (the advisors and technicians withdrawn in August); [[w.brothers-in-arms]], 362 (Chen Yi to Chervonenko, Aug. 4, 1960: the Chinese told July 16; some 1,400 to 1,500 specialists); [[w.brothers-in-arms]], 381 (Deng Xiaoping''s speech of July 8, 1963, in the Soviet record: on July 16 the Soviet side decided to withdraw over 1,300 specialists between July 28 and Sept. 1; over 900 recalled from business trips; contracts and agreements broken); [[w.peng-zhen-nianpu-1902]], IV, 46 (July 16, 1960; Sudarikov, the Soviet chargé d''affaires, hands Zhang Hanfu, Vice Foreign Minister, the Soviet government''s note recalling its experts and advisers, the military among them); [[w.peng-zhen-nianpu-1902]], IV, 46–47 (on July 25, 1960, without waiting for China''s answer, the Soviet side gives notice that all its experts will leave between July 28 and Sept. 1; the page''s note: from July 28 to Sept. 1, 1,390 experts recalled, over 900 not sent, 343 contracts and supplements torn up, 257 scientific and technical projects ended); [[w.friedman-shadow-cold-war]], 52 (Khrushchev suddenly decides to remove all Soviet specialists from the PRC; Peking notified "two days after the conclusion of the plenum"); [[w.guan-vietnamese-communists-relations-with]], 150 (the Chinese told July 16, the Central Committee in session July 5–Aug. 10: 1,390 experts recalled without consultation, 343 contracts and 257 projects of scientific and technical cooperation ended, the blueprints taken home); [[w.chang-friends-and-enemies]], 216 (in July Khrushchev orders all Soviet technicians and advisers withdrawn and ends hundreds of agreements and contracts; almost 1,400 specialists leave, taking blueprints and plans); [[w.chen-yun-nianpu-xiuding]], III, 40 (the nianpu''s note: the Soviet note of July 16 recalling the experts; from July 28 to Sept. 1 all 1,390 Soviet experts in China withdrawn, more than 900 not sent, 343 contracts and supplements and 257 projects of scientific and technical cooperation torn up); [[w.peng-zhen-nianpu-1902]], IV, 46; [[w.lengxi-shinian-lunzhan-1956-1966]], 335; [[w.yang-jisheng-mubei]], II, 1171; [[w.peng-zhen-nianpu-1902]], IV, 47 n.1; [[w.lin-yunhui-wutuobang-yundong]], 582 (the Soviet proposal of July 16 to withdraw the experts; the notice of July 25); [[w.qian-xiangli-lishi-de-bianju]], 245. Washington''s knowledge: [FRUS 1958–60, XIX, doc. 348](https://history.state.gov/historicaldocuments/frus1958-60v19/d348) (State''s Bureau of Intelligence and Research, Aug. 26: "an unusual exodus of Soviet technicians" reported from Peking since Aug. 12; 2,000 to 3,000 in China in all; "no firm evidence" yet that it is tied to the dispute). Check: the day: Wu (335, 338) has the note handed July 16, as the Mao nianpu. Check: [[w.westad-introduction]], 25, has the Soviet government inform Liu Shaoqi, not Zhang Hanfu; [[w.friedman-shadow-cold-war]], 52, has Peking notified "two days after the conclusion of the plenum.". To check: [[w.bianjibu-dangdai-zhongguo-waijiao]], 116–19 (cited by [[w.jian-maos-china-and-the]], 82 n.158a); [[w.jin-1949-1989-niande-zhongguo]], 364 (cited by [[w.jian-maos-china-and-the]], 82 n.158b); [[w.chen-crucial-step-toward-the]], 246, 249–50 (cited by [[w.jian-maos-china-and-the]], 82 n.158); [[w.sino-soviet-dispute]], 174–205 (cited by [[w.macfarquhar-maos-last-revolution]], 7 n.17a); [[w.macfarquhar-origins-of-the-cultural]], II, 264–292 (cited by [[w.macfarquhar-maos-last-revolution]], 7 n.17b); Letter of recall, in Russian and Chinese, Ministry of Foreign Affairs Archives, Peking, July 16, 1960, 109-924-1, pp. 4–8 (cited by [[w.dikotter-maos-great-famine]], 105 n.5); Soviet embassy''s note to the Chinese Foreign Ministry about recalling all Soviet experts in China, July 16, 1960 (cited by [[w.jian-zhou-enlai]], 453 n.43); Report of Frol Kozlov at CC CPSU plenum, July 7, 1960, RGANI f.2 o.1 d.458, 65 (cited by [[w.friedman-shadow-cold-war]], 52 n.106); [[w.zong-huaiwen-years-of-trial-turmoil]], 102 (cited by [[w.guan-vietnamese-communists-relations-with]], 150 n.74). Names: Khrushchev, Zhang Hanfu, Sudarikov. Check: the day of the recall.'
+    n: '[[w.jian-maos-china-and-the]], 82 (by the Chinese histories); [[w.zedong-mao-zedong-nianpu]], IV, July 16, 1960 (the Soviet note of July 16 recalling the experts); [[w.lengxi-shinian-lunzhan-1956-1966]], 335–336, 338 (the CPSU Central Committee''s note handed July 16, decided at its plenum of July 13–16: all experts out between July 28 and Sept. 1; 1,299 experts and over 1,700 dependents; 304 projects, 156 of Stalin''s time and 148 of Khrushchev''s, 109 done by 1959, 48 due in 1960, 147 left); [[w.macfarquhar-maos-last-revolution]], 7 (July; almost 1,400 Soviet specialists); [[w.yang-jisheng-mubei]], II, 1171 (July 16: the Soviet government tears up 600 contracts, 343 for experts and 257 for science and technology, and tells the Chinese government it will withdraw its 1,390 experts between July 28 and Sept. 1 and send no more of the 900-odd due); [[w.deng-xiaoping-nianpu-1904]], III, 1566 (July 16, 1960: the Soviet government''s note to the Chinese Foreign Ministry, recalling on its own decision the Soviet experts working in China); [[w.dikotter-maos-great-famine]], 105 n.5 (the letter of recall of July 16, 1960; Khrushchev pulls the Soviet advisers out of China); [[w.chen-yi-nianpu]], 825 (July 16, 1960; the Soviet Union decides on its own to recall its experts, notifying that all are to leave between July 28 and Sept. 1; Chen Yi, "赫公把文章做绝" (Khrushchev has written the piece to its end): it forces China to rely on itself, and China will not bow); [[w.jian-zhou-enlai]], 453 (July 16: Moscow recalls all its experts and cuts military and other support); [[w.jian-chinese-politics-and-the]], 275 (July 1960); [[w.zhang-sino-soviet-economic-cooperation]], 214 (July 16: Beijing told that all Soviet advisers and experts will soon be withdrawn); [[w.westad-introduction]], 25 (July 16: the Soviet government informs Liu Shaoqi that it has ordered all Soviet technicians in China home by the end of August); [[w.westad-sino-soviet-alliance-and]], 178 (most Soviet advisers withdrawn in July and early August); [[w.pleshakov-nikita-khrushchev-and-sino]], 239 (the advisors and technicians withdrawn in August); [[w.brothers-in-arms]], 362 (Chen Yi to Chervonenko, Aug. 4, 1960: the Chinese told July 16; some 1,400 to 1,500 specialists); [[w.brothers-in-arms]], 381 (Deng Xiaoping''s speech of July 8, 1963, in the Soviet record: on July 16 the Soviet side decided to withdraw over 1,300 specialists between July 28 and Sept. 1; over 900 recalled from business trips; contracts and agreements broken); [[w.peng-zhen-nianpu-1902]], IV, 46 (July 16, 1960; Sudarikov, the Soviet chargé d''affaires, hands Zhang Hanfu, Vice Foreign Minister, the Soviet government''s note recalling its experts and advisers, the military among them); [[w.peng-zhen-nianpu-1902]], IV, 46–47 (on July 25, 1960, without waiting for China''s answer, the Soviet side gives notice that all its experts will leave between July 28 and Sept. 1; the page''s note: from July 28 to Sept. 1, 1,390 experts recalled, over 900 not sent, 343 contracts and supplements torn up, 257 scientific and technical projects ended); [[w.friedman-shadow-cold-war]], 52 (Khrushchev suddenly decides to remove all Soviet specialists from the PRC; Peking notified "two days after the conclusion of the plenum"); [[w.guan-vietnamese-communists-relations-with]], 150 (the Chinese told July 16, the Central Committee in session July 5–Aug. 10: 1,390 experts recalled without consultation, 343 contracts and 257 projects of scientific and technical cooperation ended, the blueprints taken home); [[w.chang-friends-and-enemies]], 216 (in July Khrushchev orders all Soviet technicians and advisers withdrawn and ends hundreds of agreements and contracts; almost 1,400 specialists leave, taking blueprints and plans); [[w.chen-yun-nianpu-xiuding]], III, 40 (the nianpu''s note: the Soviet note of July 16 recalling the experts; from July 28 to Sept. 1 all 1,390 Soviet experts in China withdrawn, more than 900 not sent, 343 contracts and supplements and 257 projects of scientific and technical cooperation torn up); [[w.peng-zhen-nianpu-1902]], IV, 46; [[w.lengxi-shinian-lunzhan-1956-1966]], 335; [[w.yang-jisheng-mubei]], II, 1171; [[w.peng-zhen-nianpu-1902]], IV, 47 n.1; [[w.lin-yunhui-wutuobang-yundong]], 582 (the Soviet proposal of July 16 to withdraw the experts; the notice of July 25); [[w.qian-xiangli-lishi-de-bianju]], 245; [[w.kang-sheng-nianpu]], 279 (the note of July 16 and the withdrawals, n.1188). Washington''s knowledge: [FRUS 1958–60, XIX, doc. 348](https://history.state.gov/historicaldocuments/frus1958-60v19/d348) (State''s Bureau of Intelligence and Research, Aug. 26: "an unusual exodus of Soviet technicians" reported from Peking since Aug. 12; 2,000 to 3,000 in China in all; "no firm evidence" yet that it is tied to the dispute). Check: the day: Wu (335, 338) has the note handed July 16, as the Mao nianpu. Check: [[w.westad-introduction]], 25, has the Soviet government inform Liu Shaoqi, not Zhang Hanfu; [[w.friedman-shadow-cold-war]], 52, has Peking notified "two days after the conclusion of the plenum.". To check: [[w.bianjibu-dangdai-zhongguo-waijiao]], 116–19 (cited by [[w.jian-maos-china-and-the]], 82 n.158a); [[w.jin-1949-1989-niande-zhongguo]], 364 (cited by [[w.jian-maos-china-and-the]], 82 n.158b); [[w.chen-crucial-step-toward-the]], 246, 249–50 (cited by [[w.jian-maos-china-and-the]], 82 n.158); [[w.sino-soviet-dispute]], 174–205 (cited by [[w.macfarquhar-maos-last-revolution]], 7 n.17a); [[w.macfarquhar-origins-of-the-cultural]], II, 264–292 (cited by [[w.macfarquhar-maos-last-revolution]], 7 n.17b); Letter of recall, in Russian and Chinese, Ministry of Foreign Affairs Archives, Peking, July 16, 1960, 109-924-1, pp. 4–8 (cited by [[w.dikotter-maos-great-famine]], 105 n.5); Soviet embassy''s note to the Chinese Foreign Ministry about recalling all Soviet experts in China, July 16, 1960 (cited by [[w.jian-zhou-enlai]], 453 n.43); Report of Frol Kozlov at CC CPSU plenum, July 7, 1960, RGANI f.2 o.1 d.458, 65 (cited by [[w.friedman-shadow-cold-war]], 52 n.106); [[w.zong-huaiwen-years-of-trial-turmoil]], 102 (cited by [[w.guan-vietnamese-communists-relations-with]], 150 n.74). Names: Khrushchev, Zhang Hanfu, Sudarikov. Check: the day of the recall.'
     src:
       c: 00e3ed06
       rows:
@@ -20014,6 +20086,7 @@ entries:
         - 'w.peng-zhen-nianpu-1902 IV, 47 n.1: 4'
         - 'w.lin-yunhui-wutuobang-yundong 582: ?'
         - 'w.qian-xiangli-lishi-de-bianju 245: 1'
+        - 'w.kang-sheng-nianpu 279: ?'
     gloss:
       title: Commentary
       text:
@@ -20249,7 +20322,7 @@ entries:
       '2': '1'
       '3': '1'
       '4': '1'
-    n: '[[w.committee-official-report-of-the]], 809–11; [[w.cq-weekly-report]], July 22, 1960, 1306. The time is the session''s span: 10 a.m. to 1:30 p.m. ([[w.committee-official-report-of-the]], 779, 823). The order: after [[cal.1960-07-16.democratic-party-14]], the Proceedings'' order of business. See [[cal.1960-07-16.democratic-party-2]]. Names: Kennedy, Johnson, Robert Kennedy, Louchheim, Jackson, McCloskey, O''Brien.'
+    n: '[[w.committee-official-report-of-the]], 809–11; [[w.cq-weekly-report]], July 22, 1960, 1306; [[w.cq-weekly-report]], Nov. 15, 1963, 1943 (Mrs. Price vice chairman). The time is the session''s span: 10 a.m. to 1:30 p.m. ([[w.committee-official-report-of-the]], 779, 823). The order: after [[cal.1960-07-16.democratic-party-14]], the Proceedings'' order of business. See [[cal.1960-07-16.democratic-party-2]]. Names: Kennedy, Johnson, Robert Kennedy, Louchheim, Jackson, McCloskey, O''Brien.'
     src:
       c: 9651060b
       rows:
@@ -20268,7 +20341,7 @@ entries:
     follows:
       - cal.1960-07-16.democratic-party-15
     c: Los Angeles. Rawlings nominates Jackson as chairman of the National Committee; Potter moves that nominations close, Byron Skelton of Texas seconds; the Committee elects him by a standing vote, unanimous.{1} Jackson, considered for the Vice Presidency, succeeds Paul Butler and is the first Protestant permanent chairman since Clem Shaver (1924–28).{2} CQ calls him a longtime friend of Kennedy.{3}
-    n: '[[w.committee-official-report-of-the]], 811–12; [[w.cq-weekly-report]], July 22, 1960, 1306. Kennedy named Jackson at a press conference: [[cal.1960-07-16.democratic-party]]. The time is the session''s span: 10 a.m. to 1:30 p.m. ([[w.committee-official-report-of-the]], 779, 823). The order: after [[cal.1960-07-16.democratic-party-15]], the Proceedings'' order of business. See [[cal.1960-07-16.democratic-party-2]]. Names: Jackson, Butler, Shaver.'
+    n: '[[w.committee-official-report-of-the]], 811–12; [[w.cq-weekly-report]], July 22, 1960, 1306; [[w.cq-weekly-report]], Nov. 15, 1963, 1941 (Jackson chairman). Kennedy named Jackson at a press conference: [[cal.1960-07-16.democratic-party]]. The time is the session''s span: 10 a.m. to 1:30 p.m. ([[w.committee-official-report-of-the]], 779, 823). The order: after [[cal.1960-07-16.democratic-party-15]], the Proceedings'' order of business. See [[cal.1960-07-16.democratic-party-2]]. Names: Jackson, Butler, Shaver.'
     src:
       c: 8904ce9f
       rows:
@@ -20851,10 +20924,11 @@ entries:
     date: '1960-07-17'
     place: moscow
     thread: soviet-union-ideology
-    also: [soviet-union-culture]
-    c: Khrushchev speaks at a meeting with representatives of the Soviet intelligentsia, printed as 'Toward new successes of literature and art'.
-    n: '[[w.ideologicheskiye-komissii-tsk-kpss]], 378 n.8. Names: Khrushchev. Check: the place.'
+    also: [soviet-union-culture, soviet-union-leadership]
+    c: Party and government leaders meet Soviet cultural figures, the Semyonovskoye meeting Khrushchev later says he wished to repeat in summer. Khrushchev speaks at it, printed as 'Toward new successes of literature and art'. Pravda reports the meeting July 18 under "Unity, cordiality, creative inspiration."
+    n: '[[w.khrushchev-dva-tsveta-vremeni]], II, 771 n.67; 533 (Khrushchev, Dec. 17, 1962); [[w.ideologicheskiye-komissii-tsk-kpss]], 378 n.8 (Khrushchev''s speech and its printed title). Made public: *Pravda*, July 18, 1960. To check: *Pravda*, July 18, 1960 (cited by [[w.khrushchev-dva-tsveta-vremeni]], II, 771 n.67). Names: Khrushchev. Check: the place.'
     tags: [polity:ussr, name:khrushchev-nikita-s]
+    aliases: [cal.1960-07-17.soviet-union-culture]
   - id: cal.1960-07-18.republican-party
     when: July 18–20
     date: '1960-07-18'
@@ -22406,6 +22480,21 @@ entries:
     c: 'Eisenhower to Nixon, by telephone, asked to help persuade Rockefeller to take second place: "I don''t see very well how I can get down on my knees to him"; Rockefeller has a popular appeal "but he is no philosophical genius" and an overwhelming ambition, and would "tell it to the world." His one suggestion: Nixon promise to step down after four years if Rockefeller runs for Vice President, an idea with no appeal to Nixon. Nixon and Rockefeller are far closer on the issues than Kennedy and Johnson, yet the Democrats get together "like brothers."'
     n: '[[w.ambrose-nixon-1987]], 547. To check: telephone calls, July 19, 1960, Whitman Diary, Eisenhower Library (cited by [[w.ambrose-nixon-1987]], 547 n.50). Names: Eisenhower, Nixon, Rockefeller, Kennedy, Johnson.'
     tags: [name:eisenhower-dwight-d, name:nixon-richard-m, name:rockefeller-nelson, name:kennedy-john-f, name:johnson-lyndon-b]
+  - id: cal.1960-07-19.guinea
+    when: July 19
+    date: '1960-07-19'
+    place: paris
+    thread: guinea
+    also: [france]
+    c: Paris circulates to its posts a history of the Franco-Guinean financial negotiations.
+    n: '[[w.ddf-1960]], I, no. 231, 713 n.6. Made public: [[w.ddf-1960]] (1995). To check: Paris circular 73, July 19, not printed (cited by [[w.ddf-1960]], I, 713 n.6). Check: the place, taken from the government''s capital.'
+  - id: cal.1960-07-19.africa-algeria-morocco
+    when: July 19
+    date: '1960-07-19'
+    thread: africa-algeria-morocco
+    also: [france]
+    c: A decree creates commissions of elected representatives for Algeria, of deputies, senators, general council presidents and delegates, mayors and chambers of commerce and agriculture; the choice of the general councils' delegates is a defeat for the French Algeria tendency.
+    n: '[[w.gaulle-discours-et-messages-3]], 257 n.1. [[w.gaulle-discours-et-messages-3]], 257 (the commissions are to meet shortly, by de Gaulle).'
   - id: cal.1960-07-19.soviet-union-4
     when: July 19
     date: '1960-07-19'
@@ -23739,9 +23828,14 @@ entries:
     when: July 21
     date: '1960-07-21'
     thread: cuba-bay-of-pigs
-    c: 'Stanulis to Barnes, "Cuban Briefing Paper," for Dulles''s briefing of Kennedy on July 23: the exile organization, the propaganda plan, penetration of Cuba by people from Communist countries (the Soviet Union, China, Bulgaria, Czechoslovakia, East Germany), Castro''s play for pro-Communist sympathizers in Latin America, and the planned paramilitary training and operations under the CIA.'
-    n: '[[w.pfeiffer-official-history-of-the]], III, 102–03. Made public: [[w.pfeiffer-official-history-of-the]], III (released 1998, under the JFK Act). To check: Stanulis to Barnes, July 21, 1960, "Cuban Briefing Paper"; Dyer to Barnes, July 20, 1960, "Briefing Material" (cited by [[w.pfeiffer-official-history-of-the]], III, 103 n.85). See [[cal.1960-07-23.elections-1960]]. Names: Barnes, Dulles, Castro, Stanulis.'
-    tags: [name:e-a-stanulis, name:barnes-c-tracy, name:dulles-allen-w, name:castro-fidel, a:polity:cu, a:polity:ussr, a:polity:prc, a:polity:bg, a:polity:cs, a:polity:ddr]
+    c: 'Stanulis to Barnes, "Cuban Briefing Paper," for Dulles''s briefing of Kennedy on July 23: the exile organization, the propaganda plan, penetration of Cuba by people from Communist countries (the Soviet Union, China, Bulgaria, Czechoslovakia, East Germany), Castro''s play for pro-Communist sympathizers in Latin America, and the planned paramilitary training and operations under the CIA.{1} The survey: the WH/4 paper for the briefing reports the claims of Juan Rubio Padilla’s MAR, rich conservative landlords urged by William Pawley, to a widespread resistance organization needing only arms, ammunition and orders, a most encouraging development.{2}'
+    n: '[FRUS 1961–63, X–XII, microfiche supp., doc. 273a](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d273a) (sec. I, par. 27). [[w.pfeiffer-official-history-of-the]], III, 102–03. Made public: [[w.pfeiffer-official-history-of-the]], III (released 1998, under the JFK Act). To check: Stanulis to Barnes, July 21, 1960, "Cuban Briefing Paper"; Dyer to Barnes, July 20, 1960, "Briefing Material" (cited by [[w.pfeiffer-official-history-of-the]], III, 103 n.85). See [[cal.1960-07-23.elections-1960]]. Names: Barnes, Dulles, Castro, Stanulis, Rubio Padilla, Pawley.'
+    src:
+      c: dd597380
+      rows:
+        - 'w.pfeiffer-official-history-of-the III, 102–03: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d273a: 2'
+    tags: [name:e-a-stanulis, name:barnes-c-tracy, name:dulles-allen-w, name:castro-fidel, a:polity:cu, a:polity:ussr, a:polity:prc, a:polity:bg, a:polity:cs, a:polity:ddr, name:juan-rubio-padilla, name:pawley-william]
   - id: cal.1960-07-21.cuba-bay-of-pigs-2
     when: By July 21
     date: '1960-07-21'
@@ -23944,10 +24038,10 @@ entries:
     date: '1960-07-22'
     thread: china-zhou
     also: [china-liu]
-    c: Zhou Enlai, with Liu Shaoqi, Soong Ching-ling, Deng Xiaoping, Chen Yi and Lu Dingyi, attends the opening of the Third National Congress of Writers and Artists.{1} Liu Shaoqi, Zhou Enlai and Zhu De receive the presidium.{2} Peng Zhen attends.{3} Zhou Yang 周扬 gives the report of the opening day, "The road of our socialist literature and art" 我国社会主义文学艺术的道路.{4}
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 334 (July 22, 1960); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 491 (July 22, 1960; Liu, with Zhou Enlai and Zhu De, attends the opening and receives the presidium); [[w.yang-shangkun-riji]], I, 528 (July 22, 1960; 3 to 5:30 p.m.; Yang there); [[w.deng-xiaoping-nianpu-1904]], III, 1567 (July 22, 1960; afternoon; Deng, with Liu Shaoqi, Zhou Enlai, Zhu De, Soong Ching-ling and others, at the opening); [[w.chen-yi-nianpu]], 825 (July 22, 1960, afternoon; Chen Yi at the opening of the Third Congress of Writers and Artists); [[w.peng-zhen-nianpu-1902]], IV, 47 (July 22, 1960, afternoon; Peng Zhen, with Liu Shaoqi, Zhou Enlai, Zhu De, Song Qingling, Deng Xiaoping and others, at the opening; with them receives the presidium); [[w.zhu-de-nianpu-xinbian]], III, 1780 (July 22, 1960; Zhu De 朱德, with Liu Shaoqi, Zhou Enlai, Soong Ching Ling, Deng Xiaoping, Peng Zhen, Chen Yi, Lu Dingyi and others, at the opening of the Third Congress of Chinese Writers and Artists 中国文学艺术工作者第三次代表大会); [[w.jianguo-yilai-zhongyao-wenxian]], XIII, 438–493 (Zhou Yang''s 周扬 report to the congress on its opening day, "The road of our socialist literature and art" 我国社会主义文学艺术的道路, July 22, 1960, in full, printed from the *Renmin ribao* of Sept. 4, 1960); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 491; [[w.peng-zhen-nianpu-1902]], IV, 47; [[w.jianguo-yilai-zhongyao-wenxian]], XIII, 438. Names: Zhou Enlai, Liu Shaoqi, Deng Xiaoping, Chen Yi, Lu Dingyi, Song Qingling, Zhu De, Peng Zhen, Zhou Yang.'
+    c: Zhou Enlai, with Liu Shaoqi, Soong Ching-ling, Deng Xiaoping, Chen Yi and Lu Dingyi, attends the opening of the Third National Congress of Writers and Artists.{1} Liu Shaoqi, Zhou Enlai and Zhu De receive the presidium.{2} Peng Zhen attends.{3} Zhou Yang 周扬 gives the report of the opening day, "The road of our socialist literature and art" 我国社会主义文学艺术的道路.{4} Kang Sheng 康生 attends.{5}
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 334 (July 22, 1960); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 491 (July 22, 1960; Liu, with Zhou Enlai and Zhu De, attends the opening and receives the presidium); [[w.yang-shangkun-riji]], I, 528 (July 22, 1960; 3 to 5:30 p.m.; Yang there); [[w.deng-xiaoping-nianpu-1904]], III, 1567 (July 22, 1960; afternoon; Deng, with Liu Shaoqi, Zhou Enlai, Zhu De, Soong Ching-ling and others, at the opening); [[w.chen-yi-nianpu]], 825 (July 22, 1960, afternoon; Chen Yi at the opening of the Third Congress of Writers and Artists); [[w.peng-zhen-nianpu-1902]], IV, 47 (July 22, 1960, afternoon; Peng Zhen, with Liu Shaoqi, Zhou Enlai, Zhu De, Song Qingling, Deng Xiaoping and others, at the opening; with them receives the presidium); [[w.zhu-de-nianpu-xinbian]], III, 1780 (July 22, 1960; Zhu De 朱德, with Liu Shaoqi, Zhou Enlai, Soong Ching Ling, Deng Xiaoping, Peng Zhen, Chen Yi, Lu Dingyi and others, at the opening of the Third Congress of Chinese Writers and Artists 中国文学艺术工作者第三次代表大会); [[w.jianguo-yilai-zhongyao-wenxian]], XIII, 438–493 (Zhou Yang''s 周扬 report to the congress on its opening day, "The road of our socialist literature and art" 我国社会主义文学艺术的道路, July 22, 1960, in full, printed from the *Renmin ribao* of Sept. 4, 1960); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 491; [[w.peng-zhen-nianpu-1902]], IV, 47; [[w.jianguo-yilai-zhongyao-wenxian]], XIII, 438; [[w.kang-sheng-nianpu]], 278. To check: Xinhua report (新华社讯), no date or title given, as the Kang Sheng nianpu cites it at n.1184 (cited by [[w.kang-sheng-nianpu]], 278 n.1184). Names: Zhou Enlai, Liu Shaoqi, Deng Xiaoping, Chen Yi, Lu Dingyi, Song Qingling, Zhu De, Peng Zhen, Zhou Yang, Kang Sheng.'
     src:
-      c: e8285fe8
+      c: 05bd8bb0
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 334: ?'
         - 'w.yang-shangkun-riji I, 528: 1'
@@ -23958,7 +24052,9 @@ entries:
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 491: 1, 2'
         - 'w.peng-zhen-nianpu-1902 IV, 47: 3'
         - 'w.jianguo-yilai-zhongyao-wenxian XIII, 438: 4'
-    tags: [polity:prc, name:zhou-enlai, name:liu-shaoqi, name:deng-xiaoping, name:chen-yi, name:lu-dingyi, name:song-qingling, name:zhu-de, name:peng-zhen, name:zhou-yang]
+        - 'w.kang-sheng-nianpu 278: 5'
+        - 'via w.kang-sheng-nianpu 278 n.1184: 5'
+    tags: [polity:prc, name:zhou-enlai, name:liu-shaoqi, name:deng-xiaoping, name:chen-yi, name:lu-dingyi, name:song-qingling, name:zhu-de, name:peng-zhen, name:zhou-yang, name:kang-sheng]
     time_range:
       - 1960-07-22T04:00Z
       - 1960-07-22T10:00Z
@@ -24948,17 +25044,19 @@ entries:
     date: '1960-07-23'
     thread: china-liu
     also: [china-mao]
-    c: Liu Shaoqi, with Mao Zedong, Zhu De and Deng Xiaoping, receives all the delegates to the Third National Congress of Writers and Artists.{1}
-    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 491 (July 23, 1960); [[w.yang-shangkun-riji]], I, 529 (July 23, 1960; 6:30 p.m., Mao and the congress''s delegates photographed; Yang there); [[w.deng-xiaoping-nianpu-1904]], III, 1567 (July 23, 1960; afternoon; Deng, with Mao, Liu, Zhu De and others, receives all the delegates); [[w.peng-zhen-nianpu-1902]], IV, 47 (July 23, 1960, afternoon; Peng Zhen accompanies Mao, Liu Shaoqi, Zhu De, Deng Xiaoping and others in receiving all the delegates); [[w.zhu-de-nianpu-xinbian]], III, 1780 (July 23, 1960, afternoon; Zhu De 朱德, with Mao Zedong, Liu Shaoqi, Deng Xiaoping, Lu Dingyi, Shen Junru 沈钧儒, Guo Moruo 郭沫若 and others, receives all the congress''s delegates). Names: Liu Shaoqi, Mao Zedong, Zhu De, Deng Xiaoping.'
+    c: Liu Shaoqi, with Mao Zedong, Zhu De and Deng Xiaoping, receives all the delegates to the Third National Congress of Writers and Artists.{1} Kang Sheng 康生 is with them.{2}
+    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 491 (July 23, 1960); [[w.yang-shangkun-riji]], I, 529 (July 23, 1960; 6:30 p.m., Mao and the congress''s delegates photographed; Yang there); [[w.deng-xiaoping-nianpu-1904]], III, 1567 (July 23, 1960; afternoon; Deng, with Mao, Liu, Zhu De and others, receives all the delegates); [[w.peng-zhen-nianpu-1902]], IV, 47 (July 23, 1960, afternoon; Peng Zhen accompanies Mao, Liu Shaoqi, Zhu De, Deng Xiaoping and others in receiving all the delegates); [[w.zhu-de-nianpu-xinbian]], III, 1780 (July 23, 1960, afternoon; Zhu De 朱德, with Mao Zedong, Liu Shaoqi, Deng Xiaoping, Lu Dingyi, Shen Junru 沈钧儒, Guo Moruo 郭沫若 and others, receives all the congress''s delegates); [[w.kang-sheng-nianpu]], 278. To check: Xinhua report (新华社讯), no date or title given, as the Kang Sheng nianpu cites it at n.1185 (cited by [[w.kang-sheng-nianpu]], 278 n.1185). Names: Liu Shaoqi, Mao Zedong, Zhu De, Deng Xiaoping, Kang Sheng.'
     src:
-      c: 491eb9f7
+      c: 75a5bbfe
       rows:
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 491: ?'
         - 'w.yang-shangkun-riji I, 529: 1'
         - 'w.deng-xiaoping-nianpu-1904 III, 1567: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 47: ?'
         - 'w.zhu-de-nianpu-xinbian III, 1780: ?'
-    tags: [polity:prc, name:liu-shaoqi, name:mao-zedong, name:zhu-de, name:deng-xiaoping]
+        - 'w.kang-sheng-nianpu 278: 2'
+        - 'via w.kang-sheng-nianpu 278 n.1185: 2'
+    tags: [polity:prc, name:liu-shaoqi, name:mao-zedong, name:zhu-de, name:deng-xiaoping, name:kang-sheng]
     time_range:
       - 1960-07-23T04:00Z
       - 1960-07-23T10:00Z
@@ -26125,19 +26223,20 @@ entries:
     follows:
       - cal.1960-07-25.elections-1960-chicago-50
       - cal.1960-07-25.soviet-union
-    c: 'Republican National Convention opens, Chicago, at the International Amphitheatre.{2} Morton, the national chairman, calls it to order. The Call apportions 1,331 delegates: the delegations, table below.{4} The party''s primaries: map and returns below.{3} Delegates talk of a Gallup poll of July 23 putting Nixon first with 75 percent of Republican voters; most observers think him sure of the nomination. Talk on second place centers on Morton and Lodge; Rockefeller is thought unlikely, Nixon having accepted on July 23 Rockefeller''s statement that he did not want the place. The other subject is a possible floor fight over the civil rights and defense planks.{5}'
+    c: 'Republican National Convention opens, Chicago, at the International Amphitheatre.{2} Morton, the national chairman, calls it to order. The Call apportions 1,331 delegates: the delegations, table below.{4} The party''s primaries: map and returns below.{3} Delegates talk of a Gallup poll of July 23 putting Nixon first with 75 percent of Republican voters; most observers think him sure of the nomination. Talk on second place centers on Morton and Lodge; Rockefeller is thought unlikely, Nixon having accepted on July 23 Rockefeller''s statement that he did not want the place. The other subject is a possible floor fight over the civil rights and defense planks.{5} Officers: Halleck permanent chairman, Underwood temporary, Judd keynoter; Percy chairman of resolutions, Etzell of rules; Mrs. Heffelfinger secretary, Mrs. St. George parliamentarian, McGinnis sergeant-at-arms, Joseph Shell chief doorkeeper, Van Sickle chief page, Bartlett chief reading clerk, Mrs. Good executive director.{6}'
     cut_from:
       '2': '1'
       '3': '1'
-    n: 'CQ Guide 6th (2010) 404–405. [[w.committee-official-report-of-the-1960]], [9–29](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=15) (the call to order, 9; the total, 29). [[w.cq-weekly-report]], Jan. 1, 1960, 1. [[w.cq-weekly-report]], July 29, 1960, 1333; [[w.cq-weekly-report]], July 29, 1960, 1357; [[w.cq-weekly-report]], Aug. 12, 1960, supplement, 1396 (the opening, July 25, Chicago). CQ puts the call to order at 10:42 a.m., Central Daylight Time ([[w.cq-weekly-report]], July 29, 1960, 1357); the Call set 10 a.m. ([[w.committee-official-report-of-the-1960]], 20), and the Proceedings print no hour. The order: after [[cal.1960-07-25.soviet-union]], [[w.cq-weekly-report]], July 29, 1960, 1357 (television showed Lodge immediately before the opening). See [[cal.1960-03-08.elections-1960]]. Names: Nixon, Morton, Lodge, Rockefeller.'
+    n: 'CQ Guide 6th (2010) 404–405. [[w.committee-official-report-of-the-1960]], [9–29](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=15) (the call to order, 9; the total, 29). [[w.cq-weekly-report]], Jan. 1, 1960, 1. [[w.cq-weekly-report]], Nov. 15, 1963, 1950. [[w.cq-weekly-report]], July 29, 1960, 1333; [[w.cq-weekly-report]], July 29, 1960, 1357; [[w.cq-weekly-report]], Aug. 12, 1960, supplement, 1396 (the opening, July 25, Chicago). CQ puts the call to order at 10:42 a.m., Central Daylight Time ([[w.cq-weekly-report]], July 29, 1960, 1357); the Call set 10 a.m. ([[w.committee-official-report-of-the-1960]], 20), and the Proceedings print no hour. The order: after [[cal.1960-07-25.soviet-union]], [[w.cq-weekly-report]], July 29, 1960, 1357 (television showed Lodge immediately before the opening). See [[cal.1960-03-08.elections-1960]]. Names: Nixon, Morton, Lodge, Rockefeller. Names: Halleck, Underwood, Judd, Percy, Etzell, Heffelfinger, St. George, McGinnis, Shell, Van Sickle, Bartlett, Good.'
     src:
-      c: 0a63be80
       rows:
         - 'https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=15: 4'
         - 'w.cq-weekly-report Jan. 1, 1960, 1: 2'
         - 'w.cq-weekly-report July 29, 1960, 1333: date'
         - 'w.cq-weekly-report July 29, 1960, 1357: 5'
         - 'w.cq-weekly-report Aug. 12, 1960, supplement, 1396: 2'
+        - 'w.cq-weekly-report Nov. 15, 1963, 1950: 6'
+      c: 2754877a
     gloss:
       title: The Call
       text:
@@ -26145,7 +26244,7 @@ entries:
         - 'District delegates: "One District Delegate from each Congressional District casting two thousand (2,000) votes or more for the Republican nominee for President, or for any elector pledged to vote for the Republican nominee for President in the 1956 Presidential election, or for the Republican nominee for Congress in the last preceding Congressional election"; "One additional District Delegate for each Congressional District casting ten thousand (10,000) votes or more" ([22](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=28)). "One Alternate Delegate to each Delegate to the National Convention" ([22](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=28)).'
         - 'How chosen: "By primary election, in accordance with the laws of the State, Territorial Possession, or District of Columbia in which the election occurs, in such of these as require by law the election of Delegates to National Conventions of political parties by direct primary"; "By Congressional District or State Conventions, as the case may be, to be called by the Congressional District or State Committees, respectively"; "By the Republican State Committee or Governing Committee in any State in which the law of such State specifically authorizes the election of Delegates in such manner" ([22–23](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=28)). All "not later than thirty (30) days before the date of the meeting of said National Convention, unless otherwise provided by the laws of the State in which the election occurs" ([23](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=29)). "No Delegates shall be deemed eligible to participate in any convention to elect Delegates to the said National Convention, who were elected prior to the date of the issuance of this Call" ([24](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=30)).'
         - 'The apportionment, "in accordance with the rules adopted by the Republican National Convention at San Francisco, California, on August 21, 1956, and the resolution this day adopted by the Republican National Committee at Chicago, Illinois": 1,331 delegates ([26–29](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=32)). Two from each district in every State but Mississippi, one from each of the First, Second, Third and Fifth Districts and two from the Fourth and Sixth, and South Carolina, one from each of the Third, Fifth and Sixth and two from the First, Second and Fourth ([27](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=33), [28](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=34)). Four at large in Alabama, Arkansas, Georgia, Mississippi, Missouri, North Carolina and South Carolina; six in Alaska; ten in the other States with no Representative at large; twelve in Connecticut, Delaware, Hawaii, Nevada, Vermont and Wyoming; fourteen in New Mexico and North Dakota. The Secretary of the Senate''s compilation prints the same apportionment, "approved Dec. 12, 1959," and gives 666 as the majority ([[w.hupman-nomination-and-election-of]], 36, 46–47).'
-    tags: [primaries:1960-R, conventions:1960-R, a:place:chicago, name:nixon-richard-m, name:morton-thruston-b, name:lodge-henry-cabot, name:rockefeller-nelson]
+    tags: [primaries:1960-R, conventions:1960-R, a:place:chicago, name:nixon-richard-m, name:morton-thruston-b, name:lodge-henry-cabot, name:rockefeller-nelson, name:halleck-charles-a, name:underwood-cecil-h, name:judd-walter-h, name:percy-charles-h, name:george-f-etzell, name:elizabeth-e-heffelfinger, name:st-george-katharine-p, name:edward-f-mcginnis, name:shell-joseph-c, name:thomas-van-sickle, name:bartlett-joseph-w, name:josephine-good]
   - id: cal.1960-07-25.sit-ins
     when: July 25
     date: '1960-07-25'
@@ -26390,7 +26489,7 @@ entries:
     thread: china-foreign
     also: [soviet-union]
     c: The Soviet government tells the Chinese government that all its experts in China will be withdrawn from July 28, and the agreements on more than 200 projects of scientific and technical cooperation annulled.
-    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1566 (July 25, 1960); [[w.zhang-sino-soviet-economic-cooperation]], 214 (July 25: Moscow, not waiting for China''s reply, instructs all its advisers and experts to leave by Sept. 1 and holds back over 900 it had agreed to send; within a month 1,390 go home, 12 agreements on economic and technical aid are torn up and over 200 projects of scientific and technical cooperation annulled); [[w.peng-zhen-nianpu-1902]], IV, 46–47 (July 25, 1960; the notice given before China answers; all experts to leave between July 28 and Sept. 1); [[w.lin-yunhui-wutuobang-yundong]], 582 (the Soviet government''s notice of July 25: all experts withdrawn from July 28; 1,390 experts; more than 900 not to be sent; 343 contracts ended). To check: [[w.bianjibu-dangdai-zhongguo-waijiao]], 117–18 (cited by [[w.zhang-sino-soviet-economic-cooperation]], 214 n.93). See [[cal.1960-07.china]]. Check: the place.'
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1566 (July 25, 1960); [[w.zhang-sino-soviet-economic-cooperation]], 214 (July 25: Moscow, not waiting for China''s reply, instructs all its advisers and experts to leave by Sept. 1 and holds back over 900 it had agreed to send; within a month 1,390 go home, 12 agreements on economic and technical aid are torn up and over 200 projects of scientific and technical cooperation annulled); [[w.peng-zhen-nianpu-1902]], IV, 46–47 (July 25, 1960; the notice given before China answers; all experts to leave between July 28 and Sept. 1); [[w.lin-yunhui-wutuobang-yundong]], 582 (the Soviet government''s notice of July 25: all experts withdrawn from July 28; 1,390 experts; more than 900 not to be sent; 343 contracts ended); [[w.gaulle-discours-et-messages-vol]], 179 n.2. To check: [[w.bianjibu-dangdai-zhongguo-waijiao]], 117–18 (cited by [[w.zhang-sino-soviet-economic-cooperation]], 214 n.93). See [[cal.1960-07.china]]. Check: the place.'
     src:
       c: df40b1df
       rows:
@@ -26398,6 +26497,7 @@ entries:
         - 'w.zhang-sino-soviet-economic-cooperation 214: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 46–47: ?'
         - 'w.lin-yunhui-wutuobang-yundong 582: ?'
+        - 'w.gaulle-discours-et-messages-vol 179 n.2: all'
     tags: [polity:prc, vis:only:prc+ussr, a:polity:prc]
   - id: cal.1960-07-25.china-leadership-7
     when: July 25
@@ -27447,8 +27547,16 @@ entries:
     date: '1960-07-25'
     place: chicago
     thread: goldwater
-    c: 'Chicago. Goldwater, of a vice presidential nomination at the convention: only having "marijuana in my veins" would make him resist it.'
-    n: '[[w.young-two-suns-of-the]], 27 (at the convention, Goldwater "not averse" to the idea, "marijuana in my veins"). Check: the day; Young places it "at the convention" and gives no day. Names: Goldwater.'
+    c: 'Chicago.{2} Goldwater, of a vice presidential nomination at the convention: only having "marijuana in my veins" would make him resist it.{3} Many backers push him for Vice President; he draws scattered support for President.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.young-two-suns-of-the]], 27 (at the convention, Goldwater "not averse" to the idea, "marijuana in my veins"); [[w.cq-weekly-report]], Nov. 15, 1963, 1935. Check: the day; Young places it "at the convention" and gives no day. Names: Goldwater.'
+    src:
+      c: dfaf3e29
+      rows:
+        - 'w.young-two-suns-of-the 27: ?'
+        - 'w.cq-weekly-report Nov. 15, 1963, 1935: 3, 4'
     tags: [name:goldwater-barry-m, city:chicago, state:il, a:place:chicago]
   - id: cal.1960-07-25.transition-and-staff-nsc
     when: July 25
@@ -28008,6 +28116,13 @@ entries:
     c: Minnesota closes filing for the Congressional primary.
     n: '[[w.cq-weekly-report]], Jan. 8, 1960, 53. Check: that it took place as announced.'
     tags: [state:mn]
+  - id: cal.1960-07-25.france-2
+    when: July 25
+    date: '1960-07-25'
+    place: paris
+    thread: france
+    c: The National Assembly gives final passage to the farm orientation law.
+    n: '[[w.gaulle-discours-et-messages-3]], chronology, 1960; [[w.gaulle-discours-et-messages-3]], 244 n.1.'
   - id: cal.1960-07-25.republican-party-4
     when: July 25
     date: '1960-07-25'
@@ -28634,13 +28749,14 @@ entries:
     follows:
       - cal.1960-07-26.elections-1960-chicago-11
     c: 'Chicago. Representative William E. Miller of New York, chairman of the Republican Congressional Committee, addresses the convention: the House Republicans fought the Democrats "almost to a standstill"; the fiscal year just closed shows a $1 billion surplus; the party will regain the 44 seats lost in 1958 and 23 more.{1} Among the bills the House Republicans fought for, the Landrum-Griffin labor reform bill.{2} He pleads at 8:13 p.m. with the convention to "give us a Republican House of Representatives."{3}'
-    n: '[[w.committee-official-report-of-the-1960]], [188–191](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=194) (the address). [[w.committee-official-report-of-the-1960]], [188](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=194) (the bill). [[w.cq-weekly-report]], July 29, 1960, 1357. The order: after [[cal.1960-07-26.elections-1960-chicago-11]], the record of the sitting ([[w.committee-official-report-of-the-1960]], [188](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=194)). The hour: after Underwood took the chair at 7:16 p.m. and before the recess at 10:58 p.m. ([[w.committee-official-report-of-the-1960]], [90](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=96), [216](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=222)). See [[cal.1960-07-25.elections-1960]]. Names: Miller.'
+    n: '[[w.committee-official-report-of-the-1960]], [188–191](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=194) (the address). [[w.committee-official-report-of-the-1960]], [188](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=194) (the bill). [[w.cq-weekly-report]], July 29, 1960, 1357. [[w.cq-weekly-report]], Nov. 15, 1963, 1948 (Miller chairman of the Congressional Committee). The order: after [[cal.1960-07-26.elections-1960-chicago-11]], the record of the sitting ([[w.committee-official-report-of-the-1960]], [188](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=194)). The hour: after Underwood took the chair at 7:16 p.m. and before the recess at 10:58 p.m. ([[w.committee-official-report-of-the-1960]], [90](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=96), [216](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=222)). See [[cal.1960-07-25.elections-1960]]. Names: Miller.'
     src:
       c: 628a6edc
       rows:
         - 'https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=96: 1'
         - 'https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=194: 1, 2'
         - 'w.cq-weekly-report July 29, 1960, 1357: 3'
+        - 'w.cq-weekly-report Nov. 15, 1963, 1948: ?'
     tags: [name:miller-william-e, city:chicago, state:ny, state:il, a:place:chicago, a:place:new-york-city]
     time_range:
       - 1960-07-27T00:16Z
@@ -29086,11 +29202,33 @@ entries:
   - id: cal.1960-07-26.africa-2
     when: July 26–28
     date: '1960-07-26'
-    thread: africa
+    thread: cameroon
     also: [france]
     c: President Ahidjo of Cameroon pays an official visit to France.
-    n: '[[w.gaulle-lettres-notes-et-carnets]], 478. Made public: [[w.gaulle-lettres-notes-et-carnets]] (1985). Names: Ahidjo.'
+    n: '[[w.gaulle-lettres-notes-et-carnets]], 478; [[w.gaulle-discours-et-messages-3]], 249 (the editors'' headnote). Made public: [[w.gaulle-lettres-notes-et-carnets]] (1985). Names: Ahidjo.'
     tags: [name:ahmadou-ahidjo]
+  - id: cal.1960-07-26.africa-3
+    when: July 26
+    date: '1960-07-26'
+    place: orly
+    thread: cameroon
+    also: [france]
+    part_of: cal.1960-07-26.africa-2
+    c: 'De Gaulle welcomes President Ahmadou Ahidjo at Orly on his first official visit as President of Cameroon: Ahidjo symbolizes a country and state important for the new Africa, with which France means to keep close relations.'
+    n: 'Welcome at Orly, July 26, 1960, [[w.gaulle-discours-et-messages-3]], 249. Names: de Gaulle, Ahidjo.'
+    tags: [name:de-gaulle-charles, name:ahmadou-ahidjo]
+  - id: cal.1960-07-26.africa-4
+    when: July 26
+    date: '1960-07-26'
+    place: paris
+    thread: cameroon
+    also: [france]
+    follows:
+      - cal.1960-07-26.africa-3
+    part_of: cal.1960-07-26.africa-2
+    c: 'De Gaulle toasts Ahidjo at the Élysée: Cameroon''s independence came in full accord with France, a fact essential for Africa and the world; he recalls the help Cameroon gave a handful of Free French twenty years before, several of them present.'
+    n: 'Toast to Ahidjo, July 26, 1960, [[w.gaulle-discours-et-messages-3]], 250. Names: de Gaulle, Ahidjo.'
+    tags: [name:de-gaulle-charles, name:ahmadou-ahidjo]
   - id: cal.1960-07-26.elections-1960-chicago-23
     when: July 26
     date: '1960-07-26'
@@ -29384,6 +29522,52 @@ entries:
         - 'w.cq-weekly-report Aug. 12, 1960, supplement, 1396: 3'
         - 'w.cq-weekly-report Oct. 28, 1960, 1783: 6'
     tags: [name:nixon-richard-m, name:goldwater-barry-m, state:il, rollcall:1960-R-pres1, a:place:chicago, a:place:louisiana]
+    conflict:
+      - field: n
+        ours: '[[w.white-making-of-the-president]], 206 (Wednesday evening, July 27; 1,321 to 10, Louisiana offering Goldwater''s name; "at 11:13 in the evening"); [[w.novak-agony-of-the-g]], 23 (ten Louisiana delegates for Goldwater, the nomination otherwise unanimous); [[w.nixon-six-crises]], 317 (Nixon''s selection "by acclamation"); [[w.committee-official-report-of-the-1960]], [291–302](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=297) (the roll call, 291–300; Louisiana''s 16 and 10, 294; the final vote, 300; the tabulation, 301–302). The share is of the 1,331 votes White gives (206). [[w.hupman-nomination-and-election-of]], 36; [[w.cq-weekly-report]], July 29, 1960, 1333; [[w.cq-weekly-report]], July 29, 1960, 1358; [[w.cq-weekly-report]], Aug. 12, 1960, supplement, 1394. The motion for unanimity is not part of the nomination: it comes after the roll, and the Proceedings give it to a Louisiana delegate and to Kleindienst ([[w.committee-official-report-of-the-1960]], [300–301](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=306)). [[w.cq-weekly-report]], Aug. 12, 1960, supplement, 1396 (the vote). [[w.cq-weekly-report]], Oct. 28, 1960, 1783. The order: after [[cal.1960-07-27.elections-1960-chicago-2]]: "Nixon''s demonstration later in the evening" ([[w.perlstein-before-the-storm]], 93). The order: after [[cal.1960-07-27.elections-1960-chicago-5]], [[w.perlstein-before-the-storm]], 94 (Goldwater releases his delegation and suggests "they give these votes to Richard Nixon"). Check: the Proceedings print no hour for the roll call (291–303); the session recessed at 11:38 p.m. (303). Check: the hour; White, 206, puts 11:13 after the Arizona delegation''s motion to make the nomination unanimous, which the Proceedings print after the roll (300–301). See [[cal.1960-07-26.elections-1960]], which holds the convention''s bibliography. Names: Nixon, Goldwater. Check: Nixon has his selection "by acclamation" (317); White gives the roll call.'
+        theirs: '[[w.white-making-of-the-president]], 206 (Wednesday evening, July 27; 1,321 to 10, Louisiana offering Goldwater''s name; "at 11:13 in the evening"); [[w.novak-agony-of-the-g]], 23 (ten Louisiana delegates for Goldwater, the nomination otherwise unanimous); [[w.nixon-six-crises]], 317 (Nixon''s selection "by acclamation"); [[w.committee-official-report-of-the-1960]], [291–302](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=297) (the roll call, 291–300; Louisiana''s 16 and 10, 294; the final vote, 300; the tabulation, 301–302). The share is of the 1,331 votes White gives (206). [[w.hupman-nomination-and-election-of]], 36; [[w.cq-weekly-report]], July 29, 1960, 1333; [[w.cq-weekly-report]], July 29, 1960, 1358; [[w.cq-weekly-report]], Aug. 12, 1960, supplement, 1394; [[w.cq-weekly-report]], Nov. 15, 1963, 1923–30 (the fold-out chart, the vote by State). The motion for unanimity is not part of the nomination: it comes after the roll, and the Proceedings give it to a Louisiana delegate and to Kleindienst ([[w.committee-official-report-of-the-1960]], [300–301](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=306)). [[w.cq-weekly-report]], Aug. 12, 1960, supplement, 1396 (the vote). The order: after [[cal.1960-07-27.elections-1960-chicago-2]]: "Nixon''s demonstration later in the evening" ([[w.perlstein-before-the-storm]], 93). The order: after [[cal.1960-07-27.elections-1960-chicago-5]], [[w.perlstein-before-the-storm]], 94 (Goldwater releases his delegation and suggests "they give these votes to Richard Nixon"). Check: the Proceedings print no hour for the roll call (291–303); the session recessed at 11:38 p.m. (303). Check: the hour; White, 206, puts 11:13 after the Arizona delegation''s motion to make the nomination unanimous, which the Proceedings print after the roll (300–301). See [[cal.1960-07-26.elections-1960]], which holds the convention''s bibliography. Names: Nixon, Goldwater. Check: Nixon has his selection "by acclamation" (317); White gives the roll call.'
+        base: '[[w.white-making-of-the-president]], 206 (Wednesday evening, July 27; 1,321 to 10, Louisiana offering Goldwater''s name; "at 11:13 in the evening"); [[w.novak-agony-of-the-g]], 23 (ten Louisiana delegates for Goldwater, the nomination otherwise unanimous); [[w.nixon-six-crises]], 317 (Nixon''s selection "by acclamation"); [[w.committee-official-report-of-the-1960]], [291–302](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=297) (the roll call, 291–300; Louisiana''s 16 and 10, 294; the final vote, 300; the tabulation, 301–302). The share is of the 1,331 votes White gives (206). [[w.hupman-nomination-and-election-of]], 36; [[w.cq-weekly-report]], July 29, 1960, 1333; [[w.cq-weekly-report]], July 29, 1960, 1358; [[w.cq-weekly-report]], Aug. 12, 1960, supplement, 1394. The motion for unanimity is not part of the nomination: it comes after the roll, and the Proceedings give it to a Louisiana delegate and to Kleindienst ([[w.committee-official-report-of-the-1960]], [300–301](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=306)). [[w.cq-weekly-report]], Aug. 12, 1960, supplement, 1396 (the vote). The order: after [[cal.1960-07-27.elections-1960-chicago-2]]: "Nixon''s demonstration later in the evening" ([[w.perlstein-before-the-storm]], 93). The order: after [[cal.1960-07-27.elections-1960-chicago-5]], [[w.perlstein-before-the-storm]], 94 (Goldwater releases his delegation and suggests "they give these votes to Richard Nixon"). Check: the Proceedings print no hour for the roll call (291–303); the session recessed at 11:38 p.m. (303). Check: the hour; White, 206, puts 11:13 after the Arizona delegation''s motion to make the nomination unanimous, which the Proceedings print after the roll (300–301). See [[cal.1960-07-26.elections-1960]], which holds the convention''s bibliography. Names: Nixon, Goldwater. Check: Nixon has his selection "by acclamation" (317); White gives the roll call.'
+        from: git merge lists/cal/196007.yaml
+      - field: src
+        ours:
+          c: b63d56d4
+          rows:
+            - 'w.white-making-of-the-president 206: ?'
+            - 'w.novak-agony-of-the-g 23: ?'
+            - 'w.nixon-six-crises 317: ?'
+            - 'https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=297: 3'
+            - 'w.hupman-nomination-and-election-of 36: 5'
+            - 'w.cq-weekly-report July 29, 1960, 1333: 7'
+            - 'w.cq-weekly-report July 29, 1960, 1358: 8'
+            - 'w.cq-weekly-report Aug. 12, 1960, supplement, 1394: 10'
+            - 'w.cq-weekly-report Aug. 12, 1960, supplement, 1396: 3'
+            - 'w.cq-weekly-report Oct. 28, 1960, 1783: 6'
+        theirs:
+          c: b63d56d4
+          rows:
+            - 'w.white-making-of-the-president 206: ?'
+            - 'w.novak-agony-of-the-g 23: ?'
+            - 'w.nixon-six-crises 317: ?'
+            - 'https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=297: 3'
+            - 'w.hupman-nomination-and-election-of 36: 5'
+            - 'w.cq-weekly-report July 29, 1960, 1333: 7'
+            - 'w.cq-weekly-report July 29, 1960, 1358: 8'
+            - 'w.cq-weekly-report Aug. 12, 1960, supplement, 1394: 10'
+            - 'w.cq-weekly-report Aug. 12, 1960, supplement, 1396: 3'
+            - 'w.cq-weekly-report Nov. 15, 1963, 1923–30: ?'
+        base:
+          c: b63d56d4
+          rows:
+            - 'w.white-making-of-the-president 206: ?'
+            - 'w.novak-agony-of-the-g 23: ?'
+            - 'w.nixon-six-crises 317: ?'
+            - 'https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=297: 3'
+            - 'w.hupman-nomination-and-election-of 36: 5'
+            - 'w.cq-weekly-report July 29, 1960, 1333: 7'
+            - 'w.cq-weekly-report July 29, 1960, 1358: 8'
+            - 'w.cq-weekly-report Aug. 12, 1960, supplement, 1394: 10'
+            - 'w.cq-weekly-report Aug. 12, 1960, supplement, 1396: 3'
+        from: git merge lists/cal/196007.yaml
     time_zone: America/Chicago
   - id: cal.1960-07-27.goldwater-2
     when: July 27
@@ -29596,8 +29780,14 @@ entries:
     thread: elections-1960-chicago
     follows:
       - cal.1960-07-27.elections-1960-chicago
-    c: Chicago. Representative Jessica McCullough Weis of New York introduces Dewey, whose nomination for President she seconded in 1948.
-    n: '[[w.committee-official-report-of-the-1960]], [258–259](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=264) (the introduction). The order: after [[cal.1960-07-27.elections-1960-chicago]], the record of the sitting ([[w.committee-official-report-of-the-1960]], [258](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=264)). The hour: after Halleck took the chair at 7:14 p.m. and before the recess at 11:38 p.m. ([[w.committee-official-report-of-the-1960]], [217](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=223), [303](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=309)). See [[cal.1960-07-25.elections-1960]]. Names: Dewey, Weis.'
+    c: 'Chicago. Representative Jessica McCullough Weis of New York introduces Dewey, whose nomination for President she seconded in 1948.{1} By *CQ Weekly*''s 1963 profile: Dewey is married, with two children; a partner since 1955 in Dewey, Ballantine, Bushby, Palmer and Wood in New York.{2}'
+    n: '[[w.committee-official-report-of-the-1960]], [258–259](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=264) (the introduction). [[w.cq-weekly-report]], Nov. 15, 1963, 1945–46. The order: after [[cal.1960-07-27.elections-1960-chicago]], the record of the sitting ([[w.committee-official-report-of-the-1960]], [258](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=264)). The hour: after Halleck took the chair at 7:14 p.m. and before the recess at 11:38 p.m. ([[w.committee-official-report-of-the-1960]], [217](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=223), [303](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=309)). See [[cal.1960-07-25.elections-1960]]. Names: Dewey, Weis.'
+    src:
+      c: 95d2a7d4
+      rows:
+        - 'https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=264: 1'
+        - 'https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=223: 1'
+        - 'w.cq-weekly-report Nov. 15, 1963, 1945–46: 2'
     tags: [name:weis-jessica-m, name:dewey-thomas-e, city:chicago, state:ny, state:il, a:place:chicago, a:place:new-york-city]
     time_range:
       - 1960-07-28T00:14Z
@@ -30619,7 +30809,7 @@ entries:
       '10': '4'
       '15': '11'
       '16': '11'
-    n: '[Address Accepting the Presidential Nomination at the Republican National Convention in Chicago](https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-republican-national-convention-chicago). [[w.kallina-kennedy-v-nixon]], 94–95 (the acceptance); [[w.nixon-rn]], 216 (the pledge); [[w.white-making-of-the-president]], 207–08, 263 (the acceptance, quoted; "On Thursday evening, July 28th," the Stockyards Amphitheater); [[w.gifford-center-cannot-hold]], 160 (the fifty States); [[w.white-making-of-the-president]], 207; [[w.nixon-six-crises]], 318–19; [[w.committee-official-report-of-the-1960]], [345–356](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=371) (the introduction and a demonstration of about ten minutes, 345; the address; "carry this campaign into every one of the fifty states of this Nation," 348). [[w.nixon-six-crises]], 318–20 (the acceptance; the fifty States); [[w.committee-official-report-of-the-1960]], [347–348](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=373) ("we are not going to try to outpromise our opponents," 347; "millions of Democrats will join us ... because their party deserted them at Los Angeles," 348). [[w.committee-official-report-of-the-1960]], [343–345](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=369) (Rockefeller introduces him). [[w.committee-official-report-of-the-1960]], [347–353](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=373) (the symphony and the bill, 347; the grandchildren, 353). [[w.committee-official-report-of-the-1960]], [351–355](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=377) (the dam, 351; the agencies, 352; Lincoln, 355). [[w.ambrose-nixon-1987]], 554–55; [[w.cq-weekly-report]], July 29, 1960, 1338, 1359–1361; [[w.cq-weekly-report]], July 29, 1960, 1358; [[w.cq-weekly-report]], Aug. 12, 1960, supplement, 1427, 1428. [[w.cq-weekly-report]], Aug. 12, 1960, supplement, 1429. [[w.cq-weekly-report]], Sept. 2, 1960, 1525. Check: the striking force''s direction, "of the United States" in c; [[w.cq-weekly-report]], Aug. 12, 1960, supplement, 1429, prints "of the President of the United States.". To check: Arthur Burns to Nixon, July 29, 1960, Nixon Library (cited by [[w.kallina-kennedy-v-nixon]], 95 n.38); "The Honorable Richard M. Nixon Accepts the Nomination for President of the United States," Official Proceedings (1960), 348, Republican National Committee, printed (cited by [[w.gifford-center-cannot-hold]], 160 n.62); [[w.white-making-of-the-president]], 206 (cited by [[w.ambrose-nixon-1987]], 554 n.65). See [[cal.1960-07-22.elections-1960]]. Names: Nixon, Khrushchev, Rockefeller, Knowland.'
+    n: '[Address Accepting the Presidential Nomination at the Republican National Convention in Chicago](https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-republican-national-convention-chicago). [[w.kallina-kennedy-v-nixon]], 94–95 (the acceptance); [[w.nixon-rn]], 216 (the pledge); [[w.white-making-of-the-president]], 207–08, 263 (the acceptance, quoted; "On Thursday evening, July 28th," the Stockyards Amphitheater); [[w.gifford-center-cannot-hold]], 160 (the fifty States); [[w.white-making-of-the-president]], 207; [[w.nixon-six-crises]], 318–19; [[w.committee-official-report-of-the-1960]], [345–356](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=371) (the introduction and a demonstration of about ten minutes, 345; the address; "carry this campaign into every one of the fifty states of this Nation," 348). [[w.nixon-six-crises]], 318–20 (the acceptance; the fifty States); [[w.committee-official-report-of-the-1960]], [347–348](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=373) ("we are not going to try to outpromise our opponents," 347; "millions of Democrats will join us ... because their party deserted them at Los Angeles," 348). [[w.committee-official-report-of-the-1960]], [343–345](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=369) (Rockefeller introduces him). [[w.committee-official-report-of-the-1960]], [347–353](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=373) (the symphony and the bill, 347; the grandchildren, 353). [[w.committee-official-report-of-the-1960]], [351–355](https://babel.hathitrust.org/cgi/pt?id=mdp.39015063833241&seq=377) (the dam, 351; the agencies, 352; Lincoln, 355). [[w.buchanan-greatest-comeback]], 198 (the pledge); [[w.ambrose-nixon-1987]], 554–55; [[w.cq-weekly-report]], July 29, 1960, 1338, 1359–1361; [[w.cq-weekly-report]], July 29, 1960, 1358; [[w.cq-weekly-report]], Aug. 12, 1960, supplement, 1427, 1428. [[w.cq-weekly-report]], Aug. 12, 1960, supplement, 1429. [[w.cq-weekly-report]], Sept. 2, 1960, 1525. Check: the striking force''s direction, "of the United States" in c; [[w.cq-weekly-report]], Aug. 12, 1960, supplement, 1429, prints "of the President of the United States." To check: Arthur Burns to Nixon, July 29, 1960, Nixon Library (cited by [[w.kallina-kennedy-v-nixon]], 95 n.38); "The Honorable Richard M. Nixon Accepts the Nomination for President of the United States," Official Proceedings (1960), 348, Republican National Committee, printed (cited by [[w.gifford-center-cannot-hold]], 160 n.62); [[w.white-making-of-the-president]], 206 (cited by [[w.ambrose-nixon-1987]], 554 n.65). See [[cal.1960-07-22.elections-1960]]. Names: Nixon, Khrushchev, Rockefeller, Knowland.'
     src:
       c: 2f4d889b
       rows:
@@ -30643,6 +30833,7 @@ entries:
         - 'w.cq-weekly-report July 29, 1960, 1358: 14'
         - 'w.cq-weekly-report Aug. 12, 1960, supplement, 1427, 1428: 6, 8'
         - 'w.cq-weekly-report Aug. 12, 1960, supplement, 1429: 16'
+        - 'w.buchanan-greatest-comeback 198: ?'
         - 'w.cq-weekly-report Sept. 2, 1960, 1525: 17'
     tags: [name:nixon-richard-m, name:khrushchev-nikita-s, a:place:chicago, a:place:los-angeles, a:polity:us, a:polity:in, a:place:california, name:rockefeller-nelson, name:knowland-william-f]
     time_range:
@@ -30783,15 +30974,16 @@ entries:
     date: '1960-07-28'
     place: beidaihe
     thread: china-shanghai-1960
-    c: Beidaihe 北戴河.{1} The Secretariat 书记处 on several matters concerning foreign countries.{2}
-    n: '[[w.yang-shangkun-riji]], I, 530 (July 28, 1960); [[w.deng-xiaoping-nianpu-1904]], III, 1567 (July 28, 1960; morning; Deng presides; several urgent international questions); [[w.peng-zhen-nianpu-1902]], IV, 48 (July 28, 1960, morning; Peng Zhen at the Secretariat on several international questions awaiting settlement; Kang Sheng and Chen Boda there). The words: 上午 (I, 530). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]).'
+    c: Beidaihe 北戴河.{1} The Secretariat 书记处 on several matters concerning foreign countries.{2} Kang Sheng 康生 attends; the meeting takes up several urgent international questions, in the morning.{3}
+    n: '[[w.yang-shangkun-riji]], I, 530 (July 28, 1960); [[w.deng-xiaoping-nianpu-1904]], III, 1567 (July 28, 1960; morning; Deng presides; several urgent international questions); [[w.peng-zhen-nianpu-1902]], IV, 48 (July 28, 1960, morning; Peng Zhen at the Secretariat on several international questions awaiting settlement; Kang Sheng and Chen Boda there); [[w.kang-sheng-nianpu]], 278. The words: 上午 (I, 530). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Kang Sheng.'
     src:
-      c: 0bd20334
+      c: 3e2c6306
       rows:
         - 'w.yang-shangkun-riji I, 530: 1, 2'
         - 'w.deng-xiaoping-nianpu-1904 III, 1567: 2'
         - 'w.peng-zhen-nianpu-1902 IV, 48: ?'
-    tags: [polity:prc, vis:only:prc, a:place:beidaihe]
+        - 'w.kang-sheng-nianpu 278: 3'
+    tags: [polity:prc, vis:only:prc, a:place:beidaihe, name:kang-sheng]
     time_range:
       - 1960-07-27T22:00Z
       - 1960-07-28T04:00Z
@@ -30807,11 +30999,12 @@ entries:
       - cal.1960-07-28.china-leadership-4
       - cal.1960-07-28.china-leadership
     c: 'Beidaihe 北戴河. Deng Xiaoping 邓小平 revises Kang Sheng''s 康生 draft answer to Sudarikov 苏达利柯, counsellor of the Soviet Embassy, on *Youhao* 《友好》, the Sino-Soviet Friendship Association''s weekly: answer so; to Mao Zedong 毛泽东, Liu Shaoqi 刘少奇 and Zhou Enlai 周恩来 to read. The answer: the charge that *Youhao* printed articles the Soviet side disagrees with groundless; China against stopping both *Youhao* and *Sovetsko-kitaiskaya druzhba* 《苏中友好》; if the Soviets insist, both stopped together.'
-    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1568 (July 28, 1960). The chronology gives it under the 28th, a third item of the day. Made public: 2009 (the nianpu). The order: after [[cal.1960-07-28.china-leadership-4]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1567, 1568). The order: after [[cal.1960-07-28.china-leadership]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1568, its order on the page). Names: Deng Xiaoping, Kang Sheng, Mao Zedong, Liu Shaoqi, Zhou Enlai.'
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1568 (July 28, 1960); [[w.kang-sheng-nianpu]], 278–79 (Kang sends up the draft answer and Deng approves it). The chronology gives it under the 28th, a third item of the day. Made public: 2009 (the nianpu). The order: after [[cal.1960-07-28.china-leadership-4]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1567, 1568). The order: after [[cal.1960-07-28.china-leadership]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1568, its order on the page). Names: Deng Xiaoping, Kang Sheng, Mao Zedong, Liu Shaoqi, Zhou Enlai.'
     src:
       c: ec391f60
       rows:
         - 'w.deng-xiaoping-nianpu-1904 III, 1568: all'
+        - 'w.kang-sheng-nianpu 278–79: ?'
     tags: [polity:prc, name:deng-xiaoping, name:kang-sheng, name:mao-zedong, name:liu-shaoqi, name:zhou-enlai, vis:only:prc, a:place:beidaihe, a:polity:prc]
   - id: cal.1960-07-28.china-leadership-6
     when: July 28
@@ -31975,6 +32168,12 @@ entries:
     c: '*The New Republic* on Nixon''s acceptance: the speech "sent millions into raptures," "one of the most impressively effective fifty minutes we ever witnessed. He rang every bell."'
     n: '[[w.ambrose-nixon-1987]], 555. The order: after [[cal.1960-07-28.elections-1960]], [[w.ambrose-nixon-1987]], 555 (comment on the acceptance). To check: [[w.brodie-richard-nixon]], 423 (quoted there) (cited by [[w.ambrose-nixon-1987]], 555 n.69). Names: Nixon. Check: the issue''s day.'
     tags: [name:nixon-richard-m]
+  - id: cal.1960-07-28.france
+    when: July 28
+    date: '1960-07-28'
+    thread: france
+    c: Further decrees supplement those of Apr. 26 on the overseas departments.
+    n: '[[w.gaulle-discours-et-messages-3]], 225 n.1.'
   - id: cal.1960-07-28.elections-1960-chicago-33
     when: July 28
     date: '1960-07-28'
@@ -32251,13 +32450,15 @@ entries:
     thread: france
     also: [european-community]
     c: De Gaulle and Adenauer meet at Rambouillet on the future of the European Community. De Gaulle offers a plan for a council of the six heads of the EEC states with a permanent secretariat in Paris, four standing committees on political, economic, cultural and defense policy, and an assembly of deputies from the six parliaments; he puts it later to the Foreign Ministers and Prime Ministers of the Netherlands, Belgium, Luxembourg and Italy.{1} The talks are held at Chartres too.{2}
-    n: 'FRUS 1958–60, VII, pt. 1, docs. [120](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d120) (editorial note), [119](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d119) n.4 ("July 29–30"); [FRUS 1958–60, VII, pt. 2, doc. 192](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d192) n.4 ("July 29–30"). The editorial note''s "July 20–30" is a misprint: docs. 119 and 192 give July 29–30. [[w.gaulle-lettres-notes-et-carnets]], 478. To check: Department of State, Central File 375.800, the documentation on the proposal (cited by FRUS 1958–60, VII, pt. 1, doc. 120); Polto 239 from Paris, Aug. 5 (Wolf on the talks; cited by FRUS 1958–60, VII, pt. 2, doc. 192 n.4). Names: de Gaulle, Adenauer.'
+    n: 'FRUS 1958–60, VII, pt. 1, docs. [120](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d120) (editorial note), [119](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d119) n.4 ("July 29–30"); [FRUS 1958–60, VII, pt. 2, doc. 192](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d192) n.4 ("July 29–30"). The editorial note''s "July 20–30" is a misprint: docs. 119 and 192 give July 29–30. [[w.gaulle-lettres-notes-et-carnets]], 478; [[w.gaulle-discours-et-messages-3]], chronology, 1960; [[w.gaulle-discours-et-messages-3]], 261 n.2. Check: the day; the volume''s chronology dates the Rambouillet talk July 28, its note (261 n.2) July 29. To check: Department of State, Central File 375.800, the documentation on the proposal (cited by FRUS 1958–60, VII, pt. 1, doc. 120); Polto 239 from Paris, Aug. 5 (Wolf on the talks; cited by FRUS 1958–60, VII, pt. 2, doc. 192 n.4). Names: de Gaulle, Adenauer.'
     src:
       c: 947999e6
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v07p1/d120: 1'
         - 'https://history.state.gov/historicaldocuments/frus1958-60v07p2/d192: 1'
         - 'w.gaulle-lettres-notes-et-carnets 478: 2'
+        - 'w.gaulle-discours-et-messages-3 chronology, 1960: 1, 2'
+        - 'w.gaulle-discours-et-messages-3 261 n.2: 1, 2'
     tags: [name:de-gaulle-charles, name:adenauer-konrad, a:place:rambouillet, a:place:paris, a:polity:nl, a:polity:be, a:place:luxembourg, a:polity:it]
   - id: cal.1960-07-29.congo-3
     when: July 29
@@ -32844,7 +33045,7 @@ entries:
     follows:
       - cal.1960-07-30.china-leadership-2
     c: 'Beidaihe, Building 1, evening.{1} The enlarged Standing Committee, Mao presiding, on the draft reply to the Soviet note of July 16 recalling the experts: those of July 28 and He Long, Tan Zhenlin, Chen Boda, Kang Sheng, Wang Jiaxiang, Yang Shangkun.{2}'
-    n: '[[w.zedong-mao-zedong-nianpu]], IV, July 30, 1960; [[w.zhou-enlai-nianpu-1949]], II, 335, July 30, 1960 (Zhou present); [[w.yang-shangkun-riji]], I, 531 (July 30, 1960; the evening, at Mao''s, to 10:30; the answer to the Soviet note on the experts (the Foreign Ministry''s note to the Soviet Embassy of July 31, by the editors'' note)); [[w.deng-xiaoping-nianpu-1904]], III, 1568 (July 30, 1960; evening; Deng at Mao''s enlarged Standing Committee on the Foreign Ministry''s reply to the Soviet note recalling the experts); [[w.mao-zedong-zhuan]], V, ch. 66 (July 30: Mao calls the enlarged Standing Committee on the draft reply to the Soviet note of July 16 recalling the experts; the reply is handed to the Soviet embassy the next day and printed for the conference). [[w.peng-zhen-nianpu-1902]], IV, 48 (July 30, 1960, evening; Peng Zhen at Mao''s enlarged Standing Committee on the Foreign Ministry''s draft reply to the Soviet Embassy on the experts'' recall); [[w.zhu-de-nianpu-xinbian]], III, 1780 (July 30, 1960; Zhu De 朱德 at the Politburo Standing Committee 中共中央政治局常委 meeting on grain, the frontier sciences and the note on the experts'' recall); [[w.chen-yun-nianpu-xiuding]], III, 41 (evening: Chen Yun at the meeting Mao calls, with Liu Shaoqi, Zhou Enlai, Zhu De and Deng Xiaoping, on the draft note to the Soviet Embassy on the recall of all the experts). Made public: 1997. The order: after [[cal.1960-07-30.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 335, its order on the page). Names: Mao Zedong, He Long, Tan Zhenlin, Chen Boda, Kang Sheng, Wang Jiaxiang, Yang Shangkun.'
+    n: '[[w.zedong-mao-zedong-nianpu]], IV, July 30, 1960; [[w.zhou-enlai-nianpu-1949]], II, 335, July 30, 1960 (Zhou present); [[w.yang-shangkun-riji]], I, 531 (July 30, 1960; the evening, at Mao''s, to 10:30; the answer to the Soviet note on the experts (the Foreign Ministry''s note to the Soviet Embassy of July 31, by the editors'' note)); [[w.deng-xiaoping-nianpu-1904]], III, 1568 (July 30, 1960; evening; Deng at Mao''s enlarged Standing Committee on the Foreign Ministry''s reply to the Soviet note recalling the experts); [[w.mao-zedong-zhuan]], V, ch. 66 (July 30: Mao calls the enlarged Standing Committee on the draft reply to the Soviet note of July 16 recalling the experts; the reply is handed to the Soviet embassy the next day and printed for the conference). [[w.peng-zhen-nianpu-1902]], IV, 48 (July 30, 1960, evening; Peng Zhen at Mao''s enlarged Standing Committee on the Foreign Ministry''s draft reply to the Soviet Embassy on the experts'' recall); [[w.zhu-de-nianpu-xinbian]], III, 1780 (July 30, 1960; Zhu De 朱德 at the Politburo Standing Committee 中共中央政治局常委 meeting on grain, the frontier sciences and the note on the experts'' recall); [[w.chen-yun-nianpu-xiuding]], III, 41 (evening: Chen Yun at the meeting Mao calls, with Liu Shaoqi, Zhou Enlai, Zhu De and Deng Xiaoping, on the draft note to the Soviet Embassy on the recall of all the experts); [[w.kang-sheng-nianpu]], 279 (Kang at the enlarged Standing Committee on the reply). Made public: 1997. The order: after [[cal.1960-07-30.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 335, its order on the page). Names: Mao Zedong, He Long, Tan Zhenlin, Chen Boda, Kang Sheng, Wang Jiaxiang, Yang Shangkun.'
     src:
       c: 6942bb5b
       rows:
@@ -32856,6 +33057,7 @@ entries:
         - 'w.peng-zhen-nianpu-1902 IV, 48: ?'
         - 'w.zhu-de-nianpu-xinbian III, 1780: ?'
         - 'w.chen-yun-nianpu-xiuding III, 41: ?'
+        - 'w.kang-sheng-nianpu 279: ?'
     tags: [polity:prc, polity:ussr, name:mao-zedong, name:he-long, name:tan-zhenlin, name:chen-boda, name:kang-sheng, vis:only:prc, name:wang-jiaxiang, name:yang-shangkun, a:place:beidaihe]
     time_range:
       - 1960-07-30T11:00Z
@@ -33267,7 +33469,7 @@ entries:
     thread: china-foreign
     also: [soviet-union]
     c: 'The Foreign Ministry hands the Soviet Embassy the government''s reply to the note of July 16 recalling the experts: the recall against the treaty of alliance and the norms between socialist states;{1} China would keep every expert to the end of his term;{2} if the Soviets insist, "great regret."{3}'
-    n: '[[w.zedong-mao-zedong-nianpu]], IV, July 30, 1960; [[w.zhou-enlai-nianpu-1949]], II, 335–36, July 30, 1960 (the note''s draft discussed at the Standing Committee the evening before); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 154 (July 31, 1960; the Foreign Ministry''s note to the Soviet embassy in answer to its note of July 16: the Soviet note charges a hostile line toward the Soviet Union and decides on its own to recall all experts; China has always given its experts all materials, internal and public, and such mutual introduction among socialist states is normal; the unilateral withdrawal and breaking of agreements and contracts will damage China''s construction; China hopes the Soviet government will reconsider, and will keep all experts whose terms are unfinished); [[w.deng-xiaoping-nianpu-1904]], III, 1568–1569 (July 31, 1960; the reply delivered: the recall breaks the agreements and contracts, will cost China''s construction losses and difficulties, is rare even in ordinary international relations; China, reserving its view, respects the Soviet government''s wishes); [[w.zhang-sino-soviet-economic-cooperation]], 214 (Beijing''s first response, July 31: the Kremlin to reconsider, or at least let the experts stay until their contracts expire); [[w.peng-zhen-nianpu-1902]], IV, 48 (July 31, 1960; the reply: most contracts unexpired, the sudden recall "显然破坏了两国政府所签订的有关协定和合同", rare in international relations, indefensible in law, morals and politics; the Soviet government asked to reconsider; failing that, China respects its view, reserving its own); [[w.lin-yunhui-wutuobang-yundong]], 583 (the Foreign Ministry''s reply of July 31 to the Soviet Embassy on the recall of experts: a breach of the treaty of friendship; the USSR ignores it and speeds the recall). Made public: [[w.bianjibu-dangdai-zhongguo-waijiao]], 117–18 (1987; marking not seen), cited by [[w.zhang-sino-soviet-economic-cooperation]], 214 n.94, the one note for the reply of July 31 and Chen Yi''s talk of Aug. 4. To check: [[w.bianjibu-dangdai-zhongguo-waijiao]], 117–18 (cited by [[w.zhang-sino-soviet-economic-cooperation]], 214 n.94). See [[cal.1960-07.china]]. Check: whether pp. 117–18 print the reply; if not, Made public: [[w.zhou-enlai-nianpu-1949]], II, 335–36 (1997; marking not seen).'
+    n: '[[w.zedong-mao-zedong-nianpu]], IV, July 30, 1960; [[w.zhou-enlai-nianpu-1949]], II, 335–36, July 30, 1960 (the note''s draft discussed at the Standing Committee the evening before); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 154 (July 31, 1960; the Foreign Ministry''s note to the Soviet embassy in answer to its note of July 16: the Soviet note charges a hostile line toward the Soviet Union and decides on its own to recall all experts; China has always given its experts all materials, internal and public, and such mutual introduction among socialist states is normal; the unilateral withdrawal and breaking of agreements and contracts will damage China''s construction; China hopes the Soviet government will reconsider, and will keep all experts whose terms are unfinished); [[w.deng-xiaoping-nianpu-1904]], III, 1568–1569 (July 31, 1960; the reply delivered: the recall breaks the agreements and contracts, will cost China''s construction losses and difficulties, is rare even in ordinary international relations; China, reserving its view, respects the Soviet government''s wishes); [[w.zhang-sino-soviet-economic-cooperation]], 214 (Beijing''s first response, July 31: the Kremlin to reconsider, or at least let the experts stay until their contracts expire); [[w.peng-zhen-nianpu-1902]], IV, 48 (July 31, 1960; the reply: most contracts unexpired, the sudden recall "显然破坏了两国政府所签订的有关协定和合同", rare in international relations, indefensible in law, morals and politics; the Soviet government asked to reconsider; failing that, China respects its view, reserving its own); [[w.lin-yunhui-wutuobang-yundong]], 583 (the Foreign Ministry''s reply of July 31 to the Soviet Embassy on the recall of experts: a breach of the treaty of friendship; the USSR ignores it and speeds the recall); [[w.kang-sheng-nianpu]], 279 (the reply delivered by the Foreign Ministry). Made public: [[w.bianjibu-dangdai-zhongguo-waijiao]], 117–18 (1987; marking not seen), cited by [[w.zhang-sino-soviet-economic-cooperation]], 214 n.94, the one note for the reply of July 31 and Chen Yi''s talk of Aug. 4. To check: [[w.bianjibu-dangdai-zhongguo-waijiao]], 117–18 (cited by [[w.zhang-sino-soviet-economic-cooperation]], 214 n.94). See [[cal.1960-07.china]]. Check: whether pp. 117–18 print the reply; if not, Made public: [[w.zhou-enlai-nianpu-1949]], II, 335–36 (1997; marking not seen).'
     src:
       c: 0e417d58
       rows:
@@ -33278,6 +33480,7 @@ entries:
         - 'w.zhang-sino-soviet-economic-cooperation 214: 2'
         - 'w.peng-zhen-nianpu-1902 IV, 48: ?'
         - 'w.lin-yunhui-wutuobang-yundong 583: ?'
+        - 'w.kang-sheng-nianpu 279: ?'
     tags: [polity:prc, polity:ussr, vis:only:prc+ussr, a:polity:prc]
   - id: cal.1960-07.china-leadership
     when: July, after the 18th
@@ -33480,7 +33683,7 @@ entries:
     thread: china-mao-foreign
     also: [china-foreign, comecon, bulgaria]
     c: 'Mao 毛泽东, on the embassy in Bulgaria''s report of July 19 that Zhivkov 日夫科夫 is writing an article against Chinese ''dogmatism'' for *Problems of Peace and Socialism*: ''Print. The more "dogmatism", the easier things are. "Dogmatism" is Marxism.'''
-    n: '[[w.jianguo-yilai-mao-zedong]], XV, 298–299 (July 1960; Mao''s comment of July 1960; printed from the manuscript). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]], vol. 9 (1996). To check: Chinese embassy in Bulgaria, report of July 19, 1960 to the Foreign Ministry that Zhivkov is writing for *Problems of Peace and Socialism* an article sharply criticizing the Chinese Party on "dogmatism"; a Soviet graduate student at Sofia University quoted separately on Khrushchevs standing (cited by [[w.jianguo-yilai-mao-zedong]], XV, 298 n.1). Names: Mao Zedong, Zhivkov. Check: the day: ''July'' only; the report is dated July 19.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XV, 298–299 (July 1960; Mao''s comment of July 1960; printed from the manuscript). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]], vol. 9 (1996). To check: Chinese embassy in Bulgaria, report of July 19, 1960 to the Foreign Ministry that Zhivkov is writing for *Problems of Peace and Socialism* an article sharply criticizing the Chinese Party on "dogmatism"; a Soviet graduate student at Sofia University quoted separately on Khrushchev''s standing (cited by [[w.jianguo-yilai-mao-zedong]], XV, 298 n.1). Names: Mao Zedong, Zhivkov. Check: the day: ''July'' only; the report is dated July 19.'
     src:
       c: b7c4f111
       rows:
@@ -34283,3 +34486,32 @@ entries:
     thread: farm
     c: The Agricultural Marketing Service's "The Farm Income Situation" puts 1959 gross farm income at $37,985 million, expenses at $26,159 million and net at $11,826 million ($2,548 a farm, 4,641,000 farms); nonfarm earnings of farmers $6.8 billion.
     n: '[[w.cq-weekly-report]], Oct. 21, 1960, 1740. To check: Agricultural Marketing Service, *The Farm Income Situation*, July 1960 (cited by [[w.cq-weekly-report]], Oct. 21, 1960, 1740). Check: the day.'
+  - id: cal.1960-07.africa-3
+    when: July
+    date: 1960-07
+    thread: africa
+    also: [france]
+    c: The Conseil de l'Entente states leave the Community and renegotiate cooperation accords with France.
+    n: '[[w.ddf-1962]], I, no. 98, 316.'
+  - id: cal.1960-07.economy-2
+    when: July
+    date: 1960-07
+    thread: economy
+    c: The Federal Reserve Board lowers the margin requirement on stock purchases from 90 to 70 percent.
+    n: '[[w.cq-weekly-report]], Nov. 15, 1963, 1998.'
+  - id: cal.1960-07.congo-3
+    when: July
+    date: 1960-07
+    place: paris
+    thread: congo
+    also: [france, britain, belgium]
+    c: 'As de Gaulle tells Kennedy on May 31, 1961: when the Congo blew up he wrote Eisenhower that a U.N. approach should be avoided, and that the U.S., Britain and France should together press Belgians and Congolese to carry out their mutual assistance treaty, keeping Belgian aid and keeping out the East; Eisenhower was of another opinion, and Macmillan followed him in an appeal to the U.N.'
+    n: '[FRUS 1961–63, XXI, doc. 195](https://history.state.gov/historicaldocuments/frus1961-63v21/d195) (memorandum of conversation US/MC/2, May 31, 1961). Made public: FRUS 1961–63, XXI (1995). Names: de Gaulle, Kennedy, Eisenhower, Macmillan. Check: the day of the letter.'
+    tags: [name:de-gaulle-charles, name:kennedy-john-f, name:eisenhower-dwight-d, name:macmillan-harold]
+  - id: cal.1960-07.cuba-bay-of-pigs-5
+    when: July
+    date: 1960-07
+    thread: cuba-bay-of-pigs
+    also: [intelligence]
+    c: 'The air training program gets under way: Cuban pilot recruits are screened, 12 AD-5s negotiated with Defense and 75 instructors and maintenance men asked of the Navy.'
+    n: '[FRUS 1961–63, X–XII, microfiche supp., doc. 273a](https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d273a) (sec. B, par. 30). Made public: FRUS 1961–63, X–XII, microfiche supplement (1998).'

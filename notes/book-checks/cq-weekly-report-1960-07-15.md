@@ -226,7 +226,7 @@ george-a-kasem joseph-f-holt byron-l-johnson leonard-g-wolf earl-hogan fred-wamp
 | 1251 | cal.1960-07-12.soviet-union | added: the Security Council discussion is of a shooting down in international waters |
 | 1253 | cal.1960-07-07.elections-1960-chicago | added: theme; "science and technology", "administration" |
 | 1253 | cal.1960-07.elections-1960-2 | corrected: the differences are between Rockefeller and Nixon |
-| 1253 | cal.1960-07-15.elections-1960-14, -15; cal.1960-06-11.elections-1960-2 | added: Williams's posts, Millsap's business, Poe's and Williams's towns, Sibal's age |
+| 1253 | cal.1960-07-15.elections-1960-14, -15; cal.1960-06-11.elections-1960-2-2 | added: Williams's posts, Millsap's business, Poe's and Williams's towns, Sibal's age |
 | 1254 | cal.1960-06-30.congress-8 | corrected: violations of federal election statutes |
 | 1254 | cal.1960-07-08.states-and-cities | corrected: four counts in all, three of conflict of interest and one of conspiracy |
 | 1254 | cal.1960-07-07.elections-1960-religion | corrected: opposed to Kennedy for the presidential nomination |

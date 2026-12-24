@@ -72,13 +72,13 @@ def main(argv):
                 f.write(f"{i}\t{eid}\t{k}\t{' | '.join(t[max(0, m.start() - 30):m.end() + 25] for m in hits)}\n")
         print(f"{len(rows)} texts, {sum(len(h) for _, h in rows)} words")
         return
-    series, secs, n = store.Series(), {}, 0
+    series, secs, done, n = store.Series(), {}, {}, 0
     for line in open(argv[1], encoding="utf-8"):
         num, eid, k, text = line.rstrip("\n").split("\t")
         got = series.get(eid)
         if not got:
             sys.exit(f"{num}: no entry {eid}")
-        _, sec, e = got
+        sec, e = done.get(eid) or got[1:]          # a second field of one entry: the entry as the first left it
         if not only_apostrophes(e[k], text):
             print(f"refused {num} {eid} {k}: more than apostrophes changed")
             continue
@@ -89,7 +89,9 @@ def main(argv):
             new[k] = text
         if k == "c" and isinstance(e.get("src"), dict) and e["src"].get("c"):
             new["src"] = {**e["src"], "c": claims.chash(text)}
-        merge._replace(sec, e, store.normalize_entry(new))
+        new = store.normalize_entry(new)
+        merge._replace(sec, e, new)
+        done[eid] = (sec, new)
         secs[id(sec)] = sec
         n += 1
     for sec in secs.values():

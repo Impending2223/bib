@@ -73,6 +73,7 @@ The general rule for choosing an entry's threads is `rules/content.md`, C4. Thes
 - `tanzania`, `uganda` (under `africa`), of Dec. 23, 2026: country threads under C4. `tanzania` holds Tanganyika before the union of 1964, and Zanzibar before and after it.
 - `belgium` (top level), of Dec. 23, 2026: its government, its part in the alliance and in Europe. Brussels on the Congo stays in `congo`, with `belgium` in `also:`; Spaak as NATO's Secretary General stays in the alliance's thread.
 - `nepal` (under `south-asia`), `guinea` (under `africa`), `latin-america-argentina`, `latin-america-uruguay`, `latin-america-mexico`: country threads of Dec. 23, 2026, under C4. `guinea` is the republic of Sékou Touré at Conakry: New Guinea is `west-new-guinea`, and Portuguese Guinea stays under `africa` or `portugal`. The border and the relations of Nepal and China take both `nepal` and `china-foreign`.
+- `cameroon` (under `africa`): a country thread of Dec. 23, 2026, under C4: the republic, first the French trust territory, its rebellion, its Presidents' visits and its dealings abroad. The British Cameroons, a trust territory apart, stay under `africa` until they join it. An event of several African states at once stays under `africa`.
 - `morocco`, `libya`: under `africa`. The border war of 1963 stays in `africa-algeria-morocco`; the American base in Libya stays in `africa-wheelus`.
 - `india`, `pakistan`: under `south-asia`, each for its own government, economy, arms and dealings abroad. An entry as much the one's as the other's stays in `south-asia`. The food aid stays in `india-and-china-food`, the war of 1965 over Kashmir in `india-and-china-kashmir`, the border war of 1962 in `china-india-war`; where India's government acts in one of these, or in China's dealings with India, the entry takes `india` in `also:`. The older entries under `south-asia` are still to be sorted.
 - `hong-kong`: under `china`: the colony's government and public, Peking's pressure on it, and American use of it and its port.
@@ -122,3 +123,8 @@ The general rule for choosing an entry's threads is `rules/content.md`, C4. Thes
 - `jordan` (under `middle-east`), `latin-america-chile` and `latin-america-brazil`: country threads, made at the merge of frus-1964-01-1 under C4.
 - `latin-america-colombia`: a country thread, wanted by the entries of frus-1961-10-4 (Vichada, Lleras), under C4.
 - `seato`: top level: the Organization itself, its councils, its members' part in it and its economic work. The war stays in the `vietnam` threads, Laos in `laos`.
+- `vatican`: top level: the Pope and the Holy See as a government, its dealings abroad.
+- `sweden`: top level: Sweden's government and its dealings abroad; its mediation with Hanoi (Aspen) stays in `vietnam-diplomacy` with `also: sweden`.
+- `middle-east-gulf`: under `middle-east`: the lower Gulf (Bahrain, Qatar, the Trucial States, Muscat and Oman), their rulers and governments, and Britain's place there; Kuwait keeps `middle-east-kuwait`, Aden and South Arabia `middle-east-south-arabia`.
+- `latin-america-nicaragua`: under `latin-america`: Nicaragua: the Somozas, their opponents and elections, and the United States there.
+- `lebanon`: under `middle-east`: Lebanon's government, economy and dealings abroad.

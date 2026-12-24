@@ -1,0 +1,82 @@
+patch: 2026-12-23-cq-1963-11-d-merge
+by: 'cq-1963-11-d merger, Dec. 23, 2026. Repairs left from the merge of CQ Weekly, Nov. 15, 1963, part I, and the division of cal.1963-10-31.elections-1964 by subject.'
+ops:
+- add:
+    entry:
+      id: cal.1963-10-31.vietnam-force-levels
+      when: Oct. 31
+      date: '1963-10-31'
+      time: 1963-10-31T21:00Z
+      place: washington
+      thread: vietnam-force-levels
+      follows: [cal.1963-10-31.goldwater]
+      c: 'News conference. On Vietnam, a thousand men are expected out by the end of the year, the first contingent some 250 not in front-line operations; they go as the training intensifies, and moves beyond the thousand are to depend on the military balance.'
+      n: 'The President''s News Conference of October 31, 1963, [1963 Pub. Papers 826](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=884). [[w.selverstone-kennedy-withdrawal]], 197; [[w.cq-weekly-report]], Nov. 8, 1963, 1921, 1924. See [[cal.1963-10-31.elections-1964]]. Names: Kennedy.'
+      tags: ['name:kennedy-john-f']
+      src:
+        rows:
+        - 'https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=884: all'
+        - 'w.selverstone-kennedy-withdrawal 197: all'
+        - 'via w.selverstone-kennedy-withdrawal 197 n.84: all'
+        - 'w.cq-weekly-report Nov. 8, 1963, 1921, 1924: all'
+- add:
+    entry:
+      id: cal.1963-10-31.europe-and-the-alliance-3
+      when: Oct. 31
+      date: '1963-10-31'
+      time: 1963-10-31T21:00Z
+      place: washington
+      thread: europe-and-the-alliance
+      follows: [cal.1963-10-31.goldwater]
+      c: 'News conference. Kennedy: German purchases of arms are "an offset to our gold losses"; of some 240,000 or 250,000 troops in Europe there are to be movements in and out, and some allies have not yet met their NATO commitments; with equipment moved for two more divisions, the Big Lift puts seven in Germany; the Federal Republic''s views on the troops'' stay would have "very heavy weight" in NATO. A reversal of the Cabinet''s ruling of Oct. 24 on the roundout units.'
+      n: 'The President''s News Conference of October 31, 1963, [1963 Pub. Papers 826](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=884), at 827. [[w.gavin-gold-dollars-and-power]], 113; [[w.poole-joint-chiefs-of-staff]], 210 (the reversal); [[w.cq-weekly-report]], Nov. 8, 1963, 1921, 1924. See [[cal.1963-10-24.europe-and-the-alliance]]; [[cal.1963-10-31.europe-and-the-alliance-2]]. Names: Kennedy.'
+      tags: ['name:kennedy-john-f', 'a:polity:de']
+      src:
+        rows:
+        - 'https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=884: all'
+        - 'w.gavin-gold-dollars-and-power 113: all'
+        - 'via w.gavin-gold-dollars-and-power 113 n.107: all'
+        - 'w.poole-joint-chiefs-of-staff 210: all'
+        - 'w.cq-weekly-report Nov. 8, 1963, 1921, 1924: all'
+- add-words:
+    id: cal.1963-10-31.europe-and-the-alliance-2
+    after: end
+    words: 'The six divisions are kept "as long as they are required," those of 1961 "as long as there is a need for them"; "we intend to keep our combat forces in Germany as they are today—that is, more than 6 combat divisions."'
+    text: 'The President''s News Conference of October 31, 1963, [1963 Pub. Papers 826](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=884), at 827.'
+- add-words:
+    id: cal.1963-10-31.goldwater
+    after: end
+    words: 'No reply this week, Kennedy says, Goldwater having had "a busy week selling TVA," suggesting nuclear weapons for commanders overseas, attacking the President of Bolivia and involving himself in the Greek election.'
+    item: '[[w.goldberg-barry-goldwater]], 178'
+- cite: {id: cal.1963-10-31.goldwater, item: '[[w.schlesinger-thousand-days-1965]], 981', on: 'No reply this week, Kennedy says, Goldwater having had "a busy week selling TVA," suggesting nuclear weapons for commanders overseas, attacking the President of Bolivia and involving himself in the Greek election.'}
+- cite: {id: cal.1963-10-31.goldwater, item: '[[w.novak-agony-of-the-g]], 243 & n.4', on: 'No reply this week, Kennedy says, Goldwater having had "a busy week selling TVA," suggesting nuclear weapons for commanders overseas, attacking the President of Bolivia and involving himself in the Greek election.'}
+- edit:
+    id: cal.1963-10-31.elections-1964
+    base: 42333de6
+    kind: reword
+    set:
+      also: []
+      c: 'News conference.{1} Would he want Johnson on the ticket in 1964, and does he expect him to be?{12} "Yes, to both of those questions. That is correct."{13} So the talk that Johnson will be dropped is denied.{11}'
+      n: 'The President''s News Conference of October 31, 1963, [1963 Pub. Papers 826](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=884). [[w.johnson-vantage-point]], 2 (the ticket); [[w.cq-weekly-report]], Nov. 8, 1963, 1924; [[w.cq-weekly-report]], Nov. 15, 1963, 1934. See [[cal.1963-07-14.elections-1964]]. Names: Johnson, Kennedy.'
+      tags: ['name:kennedy-john-f', 'name:johnson-lyndon-b']
+      src:
+        rows:
+        - 'https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=884: all'
+        - 'w.johnson-vantage-point 2: all'
+        - 'w.cq-weekly-report Nov. 8, 1963, 1924: all'
+        - 'w.cq-weekly-report Nov. 15, 1963, 1934: all'
+- edit:
+    id: cal.1963-11-14.vietnam-force-levels
+    base: ad299874
+    set:
+      n: 'The President''s News Conference of November 14, 1963, [1963 Pub. Papers 845](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=903). [[w.selverstone-kennedy-withdrawal]], 197–98; [[w.mcnamara-in-retrospect]], ch. 3 at n.54. [[w.sorensen-kennedy]], 665 (the words); [[w.whalen-longest-debate]], 68 (the civil rights bill: "I am hopeful that the House will certainly act on that in the next month"); [[w.schlesinger-robert-kennedy-and-his]], 717 (Kennedy "somewhat confusedly told his press conference on November 14" that the Honolulu conference was to consider "how we can intensify the struggle, how we can bring Americans out of there. Now, that is our object, to bring Americans home"). [[w.sorensen-kennedy]], 746 (the strongly worded and successful protest over the detention of an American professor). See [[cal.1963-10-31.vietnam-force-levels]]. Names: Kennedy, Kohler.'
+- add-words:
+    id: cal.1963-07-14.elections-1964
+    after: end
+    words: 'CQ Weekly: the statement is generally taken as an attack on Goldwater''s backers.'
+    item: '[[w.cq-weekly-report]], Nov. 15, 1963, 1937'
+- add-words:
+    id: cal.1963-01.states-and-cities
+    after: end
+    words: 'CQ Weekly: his popularity at home waned in 1963 as he retreated from the pledge.'
+    item: '[[w.cq-weekly-report]], Nov. 15, 1963, 1937'
