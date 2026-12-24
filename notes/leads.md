@@ -5871,3 +5871,13 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - FRUS 1964–68, XV, doc. 68 (McGhee's telegram 870 against the helicopter flights, cited by doc. 92 n.3): its day; not in the calendar.
 - cal.1965-01-22.congo: whether it is the talk McCone recorded Jan. 23 (XXIII, doc. 390).
 - cal.1965-01-26.vietnam-saigon: whether the Huế evacuation took place.
+
+## FRUS 1964-68, reading list 1965-01-7 (frus-1965-01-7-sonnet, merged Dec. 24, 2026; notes/book-checks/frus-1965-01-7-sonnet.md)
+
+### National
+- cal.1965-01-30.indonesia: Johnson's letter to Wilson on a Sukarno visit (FRUS 1964-68, XXVI, doc. 102), not read.
+
+### Foreign
+- cal.1965-01-27.greece: FRUS 1964-68, XVI, doc. 173 n.2 has Tsirimokos at Interior from February 1964, at odds with the telegram of Jan. 21, 1965; a Greek record for the day.
+- cal.1965-01-28.morocco: which Benhima (the telegram has him leaving New York); the persons list of FRUS XXIV.
+- cal.1965-01-29.congo: the Burundi king and premiers Tshombe means are not named (FRUS 1964-68, XXIII, doc. 393).
