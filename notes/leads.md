@@ -5856,3 +5856,16 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - Who "Salim" is, whose hostility to the Criddle proposals State names (XVIII, doc. 46): cal.1964-04-22.jordan.
 - The Soviet note on Laos that Dobrynin dates Mar. 31, probably that of Mar. 25 (XXVIII, doc. 34).
 - The days of the TASS statement on the German initiative and of Bonn's reply (XV, doc. 28 n.4; told in cal.1964-04-21.berlin-and-vienna-3): Current Digest of the Soviet Press, 1964, XVI, no. 10; Europa Archiv, 1964, II, 251-258.
+
+## FRUS of Apr. 23-24, 1964 (frus-1964-04-8, Sonnet reader, merged Dec. 24, 2026; notes/book-checks/frus-1964-04-8-sonnet.md)
+
+#### National
+
+- The unprinted records cited by these documents stand under "To check:" and in the witness rows.
+- cal.1964-04-23.latin-america-haiti-2: the malaria program's "approximately $1.5 per year" (FRUS XXXII, doc. 329), presumably $1.5 million.
+- cal.1964-04-24.india-2: who "General Adams" is (FRUS XXV, doc. 38).
+- cal.1964-04-24.france-4: which "Mr. Adams" of ARA (FRUS XII, doc. 31), taken as Robert W. Adams.
+
+#### Foreign
+
+- cal.1964-04-24.vietnam-saigon-5: the full name of Huan, of the Council of Notables (FRUS I, doc. 125).
