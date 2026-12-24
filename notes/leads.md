@@ -4141,3 +4141,15 @@ Undated in the book, for another source:
 - The results of the Laboratory's cartridge-case comparison of Apr. 9 are not in part 8.
 - The Detroit News clipping of May 17 (part 8, l8b, p. 40), too faint to read.
 - The papers and days of the clippings at part 8, l8b, pp. 55-58 and 60 (Thigpen, the sign, Cherry, Mayes, the segregationist page).
+
+## FBI file 44-28601 (Liuzzo), parts 9-12 (liuzzog, h, i, Sonnet readers, merged Dec. 24, 2026)
+
+- Part 1 of the file is not on the owner's Drive.
+- Rosen to Belmont, Aug. 23, 1965 (part 9, PDF p. 101); Huie airtel of May 5, the Bureau airtel of May 12 and the Birmingham airtel of July 8: in later or missing parts.
+- The July 12 Birmingham memorandum (part 9, p. 72) and the Aug. 10 memorandum (p. 88): enclosures not in the part. The second page of the Director's airtel of May 13 (p. 43) and the rest of Rosen's memorandum of May 7 (p. 47) are missing.
+- The transcripts of the May 3 trial (parts 9 and 10) and the blacked-out pages of part 10 (PDF pp. 14, 27, 57, 67, 79) and part 11 (p. 11): a fuller release.
+- The Department memoranda of Nov. 13, 19 and 20, 1965 (part 11, PDF pp. 20-21, 33, 34).
+- The *Tampa Tribune*, *Tampa Times* and *St. Petersburg Times* of Aug. 18-19, 1965; the day the *Washington Evening Star* printed the letters stamped Oct. 20.
+- The day of the National States Rights Party's move to Birmingham (cal.1960-06.right-and-the-military): The Thunderbolt, 1960. The day of Gamble's statement on the retrial (cal.1965-08.alabama): Oakland Tribune, Aug. 1965.
+- The result of Murphy's revived suit against Rowe (part 12, PDF p. 86) and of the settlement proposed by Rowe's lawyer (p. 82); the Fifth Circuit appeal (pp. 52-54; part 13).
+- The Un-American Activities Committee's interview of Rowe set for Jan. 10, 1966 (part 12, PDF pp. 88-89); Reader's Digest, Jan. 1966, on the FBI's civil rights work, and the Cumberland editorial it answered (p. 60); the Birmingham News of Jan. 15, 1966, car advertisement (p. 98).
