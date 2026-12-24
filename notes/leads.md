@@ -5001,3 +5001,14 @@ Undated in the book, for another source:
 - Osterheld, *Kanzlerjahre*, pp. 138-139, on the cabinet committee on British entry that was not formed (no. 291, 1299 n.14; cal.1962-07-17.european-community-11).
 - *Ben Gurion und Adenauer*, pp. 330-344 (no. 268, 1185 n.9; cal.1960-03-14.israel).
 - Stiftung Bundeskanzler-Adenauer-Haus, III/61: Adenauer's talk with Modibo Keita, June 7, 1962 (no. 268, 1186 n.11; cal.1962-06-07.mali).
+
+## AAPD 1962, nos. 295-324 in part (aapd-1962-r31, merged Dec. 24, 2026; notes/book-checks/aapd-1962-r31-sonnet.md)
+
+### Records to fetch
+- The instruction itself on the Egyptian rockets, VS-Bd. 577: whether the line of doc. 316, 1395, is the telegram of July 27 (doc. 306) or an earlier circular (cal.1962-07.egypt).
+- FRUS 1961-63, XIII, 435-438 (Rusk, July 19) and XV, 262-266 (Rusk and Dobrynin, Aug. 8), cited by the footnotes: read them against the entries.
+
+### Points to verify
+- No. 304, 1359 n.19, dates the Swedish, Austrian and Swiss applications Dec. 12 and 15, 1962, a misprint for 1961; check against the Bulletin of the EEC (cal.1961-12-15.european-community-5, cal.1961-12-15.european-community-2).
+- The intelligence reports on Goercke, Pilz and Krug are undated (cal.1961-07-22.egypt); doc. 4, nn.74 and 76, may date them.
+- Norstad on the submarine limit, Sept. 10, 1962 (doc. 402; cal.1962-09-10.europe-and-the-alliance-2).
