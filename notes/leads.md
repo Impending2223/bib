@@ -4651,3 +4651,13 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - No notes of the meetings with Johnson of Feb. 10 and Feb. 11 (V, docs. 54 n.2, 57 n.5; `cal.1967-02-10.vietnam-sunflower-10`, `cal.1967-02-11.vietnam-sunflower-13`): the Johnson Library, Tom Johnson's and Jim Jones's notes.
 - No other record of Wheeler's talk with McNamara (V, doc. 62 n.2; `cal.1967-02-11.vietnam-air-war-6`).
 - The action program and the overt suggestions Talbot says follow: not declassified or not found (XVI, doc. 255; `cal.1967-02-11.greece`); Papakhelas, The Rape of Greek Democracy, pp. 276-281, not read.
+
+## FRUS documents of Feb. 15-17, 1967 (frus-1967-02-5, Dec. 24, 2026)
+
+- Who Meg is and which Congressmen's letter Johnson means (FRUS 1964-68, V, doc. 83; `cal.1967-02-15.intelligence`).
+- Who "Dick" is, who wrote to Johnson of the Frenchman (V, doc. 83; `cal.1967-02-15.robert-kennedy`).
+- The Washington Star editorial on Robert Kennedy (V, doc. 83; `cal.1967-02-15.robert-kennedy-4`): the Star, by Feb. 15.
+- The number and day of the special estimate State cites (XI, doc. 181 n.6; `cal.1967-02-14.testing-missile-talks`).
+- Whether Lê Trang is the transcript's "Le Chang" (V, doc. 83; `cal.1967-02-15.vietnam-sunflower-4`).
+- Who Ambassador Bell and Admiral Blackburn are (XXII, doc. 187; `cal.1967-02-15.middle-east-iran-arms`).
+- The Nationalist irregulars on the Thai-Lao-Burmese border (XXX, doc. 239; `cal.1967-02-17.taiwan`) may want a thread of their own.

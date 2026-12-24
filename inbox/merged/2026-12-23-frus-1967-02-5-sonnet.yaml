@@ -576,6 +576,8 @@ ops:
       thread: foreign-aid
       also:
       - congress
+      follows:
+      - cal.1967-02-08.foreign-aid
       c: 'Johnson to Fulbright: Presidential discretion should be rare and on the strongest facts, and here it was
         proper. The Administration opposed on principle the Senate''s limits on the number of aid countries, aid
         needing flexibility, and warned of abrupt, uneconomic endings; the House managers held them unwise, and
@@ -696,7 +698,7 @@ ops:
         such a freeze unaided.
       n: 'Department of State to the embassy in the Soviet Union, Feb. 15, 9:15 p.m., [FRUS 1964–68, XI, doc. 181](https://history.state.gov/historicaldocuments/frus1964-68v11/d181)
         (drafted by Garthoff; approved by Katzenbach), para. 4 (nn.5, 6: the estimate presumably SNIE 11-10-67,
-        Feb. 14). Made public: FRUS 1964–68, XI (1997). See [[cal.1967-02-14.defense-abm]].'
+        Feb. 14). Made public: FRUS 1964–68, XI (1997). See [[cal.1967-02-14.testing-missile-talks]].'
       part_of: cal.1967-02-15.defense-abm
 - add:
     entry:
@@ -737,22 +739,6 @@ ops:
       part_of: cal.1967-02-15.defense-abm
       tags:
       - name:kosygin-aleksei
-- add:
-    entry:
-      id: cal.1967-02-14.defense-abm
-      when: Feb. 14
-      date: '1967-02-14'
-      place: washington
-      thread: defense-abm
-      also:
-      - testing-missile-talks
-      - intelligence
-      c: A special national intelligence estimate on U.S. capacity to monitor limits on strategic weapons confirms
-        very substantial, though not unlimited, means of unilateral verification of a freeze on launchers.
-      n: 'SNIE 11-10-67, presumably, as State describes it, [FRUS 1964–68, XI, doc. 181](https://history.state.gov/historicaldocuments/frus1964-68v11/d181)
-        (paras. 4, n.6). Made public: FRUS 1964–68, XI (1997). To check: SNIE 11-10-67, "U.S. Capabilities To Monitor
-        Certain Limitations on Strategic Weapons Program", Feb. 14, 1967, Johnson Library. Check: the estimate''s
-        number and day.'
 - add:
     entry:
       id: cal.1967-02-15.middle-east-iran-arms
@@ -1707,20 +1693,6 @@ ops:
       - name:faisal-ibn-abd-al-aziz-al-saud
 - add:
     entry:
-      id: cal.1967-02-12.egypt-2
-      when: Feb. 12
-      date: '1967-02-12'
-      place: cairo
-      thread: egypt
-      also:
-      - jordan
-      c: Cairo. The U.A.R. Foreign Office tells the U.S. embassy that the government has canceled its permission
-        for American aircraft to overfly it carrying arms for Jordan.
-      n: 'Telegram 4542 from Cairo, as given in [FRUS 1964–68, XXI, doc. 427](https://history.state.gov/historicaldocuments/frus1964-68v21/d427)
-        (n.3). Made public: FRUS 1964–68, XXI (2000). To check: telegram 4542 from Cairo, Feb. 12, 1967, Central
-        Files, DEF 17-1 US.'
-- add:
-    entry:
       id: cal.1967-02-17.indonesia-3
       when: Feb. 17
       date: '1967-02-17'
@@ -1794,14 +1766,16 @@ ops:
         confrontation and returned Indonesia to the U.N. single-handed, but has no base of his own and, though on
         good terms with Suharto, fears soldiers, who take too many ambassadorships.'
       n: 'Memorandum of conversation, Feb. 17, 2 p.m., [FRUS 1964–68, XXVI, doc. 229](https://history.state.gov/historicaldocuments/frus1964-68v26/d229).
-        Made public: FRUS 1964–68, XXVI (2000). Names: Green, Suharto, Sukarno, Malik. Check: who the Sultan of
-        Djakarta is.'
+        Made public: FRUS 1964–68, XXVI (2000). Names: Green, Suharto, Sukarno,
+        Malik, Hamengku Buwono IX. Check: the record''s "Sultan of
+        Djakarta", taken as Hamengku Buwono IX, Sultan of Jogjakarta.'
       part_of: cal.1967-02-17.indonesia-3
       tags:
       - name:green-marshall
       - name:suharto
       - name:sukarno
       - name:malik-adam
+      - name:hamengkubuwono-ix
 - add:
     entry:
       id: cal.1967-02-17.indonesia-6
@@ -2302,3 +2276,14 @@ ops:
     id: cal.1965-10-01.india-and-china
     text: 'Check: Green, Feb. 17, 1967, says the movement aimed at seven generals and killed five, Nasution and
       Suharto escaping.'
+- primary:
+    id: cal.1967-02-12.egypt
+    text: '[FRUS 1964–68, XXI, doc. 427](https://history.state.gov/historicaldocuments/frus1964-68v21/d427) (n.3)'
+- add-words:
+    id: cal.1967-02-14.testing-missile-talks
+    after: end
+    words: 'State, Feb. 15, takes a new estimate, presumably this one, to confirm very substantial, though not unlimited, means of verifying a freeze on launchers unaided.'
+    text: '[FRUS 1964–68, XI, doc. 181](https://history.state.gov/historicaldocuments/frus1964-68v11/d181) (paras. 4, n.6)'
+- also:
+    id: cal.1967-02-14.testing-missile-talks
+    add: [defense-abm, intelligence]

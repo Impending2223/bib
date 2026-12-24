@@ -25,7 +25,7 @@ Made by setting each document and its footnotes beside the lines.
 | doc | date | unit | ground |
 |---|---|---|---|
 | all | Mar. 1967 | drafting, clearance, approval and transmission of the papers | C9, a document's transmission and clearance go in the cite or the note |
-| XXX 249 | Mar. 1, 1967 | Goldberg's talk with Chiang, named in Johnson's message (told there as reported to Johnson) | waits for a Sonnet reader: its own record is on list 1967-03-1 or 1967-03-2 |
+| XXX 249 | Mar. 1, 1967 | Goldberg's talk with Chiang, named in Johnson's message (told there as reported to Johnson) | joined (C7): told from XXX 245 in cal.1967-03-01.taiwan and -2 (list 1967-03-2); recalled and cited there from cal.1967-03-16.taiwan |
 | XVIII 396 | Dec. 10, 1966 | the Battle–Nasser talk Nasser recalled | already in the tree (cal.1966-12-10.egypt) |
 | XXI 88 | May 8, 1963 | Kennedy's words on force in the Near East | already in the tree (cal.1963-05-08.middle-east) |
 | XXX 247 and others | 1954, 1962 | the Geneva accords cited in the Thant papers | outside the span (1954); 1962 already in the tree (cal.1962-07-23.laos) |
