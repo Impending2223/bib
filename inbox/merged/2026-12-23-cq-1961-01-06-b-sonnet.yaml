@@ -1,0 +1,669 @@
+patch: cq-1961-01-06-b-sonnet
+by: cq-1961-01-06-b-sonnet (Sonnet reader; w.cq-weekly-report, Jan. 6, 1961, pp. 18-33 of the PDF), Dec. 23, 2026
+ops:
+- add:
+    entry:
+      id: cal.1960-12-29.lobbying
+      when: Dec. 29
+      date: '1960-12-29'
+      thread: lobbying
+      also:
+      - congress
+      - rules
+      c: 'Americans for Democratic Action releases its legislative priorities for 1961, first against recession: more housing through easier credit; higher, longer unemployment benefits with federal support; faster and larger public works; quicker placing and payment of authorized contracts. Also majority cloture in the Senate and curbing the House Rules Committee. Civil rights and foreign affairs apart.'
+      n: '[[w.cq-weekly-report]], Jan. 6, 1961, 19. ADA would amend Rule 22 to permit cloture by majority vote "after reasonable debate."'
+- add:
+    entry:
+      id: cal.1960-12-29.civil-rights-organizations
+      when: Dec. 29
+      date: '1960-12-29'
+      thread: civil-rights-organizations
+      also:
+      - desegregation-schools
+      - voting-rights
+      part_of: cal.1960-12-29.lobbying
+      c: 'ADA priorities, civil rights: segregated school districts to file desegregation plans at once, the Attorney General to enforce them by civil suit; a federal fair employment practices commission; an end to the poll tax and literacy tests as voting qualifications.'
+      n: '[[w.cq-weekly-report]], Jan. 6, 1961, 19.'
+- add:
+    entry:
+      id: cal.1960-12-29.foreign-aid
+      when: Dec. 29
+      date: '1960-12-29'
+      thread: foreign-aid
+      also:
+      - testing
+      - peace-corps
+      - farm
+      part_of: cal.1960-12-29.lobbying
+      c: 'ADA priorities, international: more technical and economic aid to underdeveloped countries; a national peace agency for disarmament talks; repeal of the Connally amendment on the World Court; a "Point Four" youth corps in U.S. aid programs; food for peace from farm surpluses.'
+      n: '[[w.cq-weekly-report]], Jan. 6, 1961, 19.'
+- add:
+    entry:
+      id: cal.1960-12-29.lobbying-2
+      when: Dec. 29
+      date: '1960-12-29'
+      thread: lobbying
+      also:
+      - democratic-party
+      - congress
+      c: 'ADA chairman Beer and vice chairman Rauh accuse Rayburn, Mansfield and Kerr of "sniping" at Kennedy''s program: Beer, distressed that Rayburn would not back federal money for teachers'' pay; Kerr, apparently against Kennedy''s medical care for the aged under Social Security; Mansfield, Rauh says, for reluctance to fight for a change in Senate rules.'
+      n: '[[w.cq-weekly-report]], Jan. 6, 1961, 19. Names: Beer, Rauh, Rayburn, Mansfield, Kerr, Kennedy.'
+      tags:
+      - name:samuel-h-beer
+      - name:rauh-joseph-l-jr
+      - name:rayburn-sam
+      - name:mansfield-mike
+      - name:kerr-robert-s
+      - name:kennedy-john-f
+- add-words:
+    id: cal.1960-12-28.rules
+    after: end
+    words: 'Representatives of 41 national social welfare organizations, ADA among them, confer in Washington on "Majority Rule in Congress": the House Rules Committee and the Senate filibuster. Wilkins of the NAACP faults an "atmosphere of super-caution" on civil rights in Kennedy''s conduct since November. Clark: Kennedy wants the Senate rules changed against civil-rights filibusters.'
+    item: '[[w.cq-weekly-report]], Jan. 6, 1961, 19'
+- names:
+    id: cal.1960-12-28.rules
+    add:
+    - Wilkins
+    tags:
+    - name:wilkins-roy
+- edit:
+    id: cal.1960-12-28.rules
+    base: 1bb6735d
+    set:
+      place: washington
+- add:
+    entry:
+      id: cal.1960-12-28.jobs-and-wages-farm-workers
+      when: Dec. 28
+      date: '1960-12-28'
+      thread: jobs-and-wages-farm-workers
+      also:
+      - immigration
+      - farm
+      - lobbying
+      place: washington
+      c: 'Msgr. Higgins, director of the National Catholic Welfare Conference''s Social Action Department, to the Catholic Economic Association: government at all levels has left farm labor out of most social and labor law of 30 years; extend the minimum wage and the child-labor provisions to agriculture, register crew leaders, repeal or amend the Mexican labor law (Pub. L. 82-78).'
+      n: '[[w.cq-weekly-report]], Jan. 6, 1961, 19. Higgins spoke of the migrant farm workers'' "miserable plight"; the Mexican farm labor law, passed in 1951, was extended in 1960 to Dec. 31, 1961. Names: Higgins. Check: the initial; CQ prints George C. Higgins.'
+      tags:
+      - name:george-c-higgins
+- add:
+    entry:
+      id: cal.1960-12-22.economy-gold
+      when: Dec. 22
+      date: '1960-12-22'
+      thread: economy-gold
+      also:
+      - transportation
+      - trade
+      - lobbying
+      c: 'Tipton, president of the Air Transport Association, proposes to Commerce Department officials, at the 35th of their meetings on export sales, a four-point plan to help the balance of payments: federal promotion of travel to the U.S.; visa waivers and simpler issue; help for air freight and export procedures; policies to strengthen U.S. carriers abroad.'
+      n: '[[w.cq-weekly-report]], Jan. 6, 1961, 19. The Commerce Department reported the proposal on Dec. 28. Names: Tipton.'
+      tags:
+      - name:tipton-stuart-g
+- add:
+    entry:
+      id: cal.1961-01-06.state-legislatures
+      when: By Jan. 6
+      date: '1961-01-06'
+      thread: state-legislatures
+      also:
+      - governors
+      - elections-1960
+      c: 'CQ''s line-up of legislatures and governors as 1961 opens: party control changed in the 1960 election in 13 governorships (Del., Ill., Ind., Neb., N.D., R.I., W.Va. to Democrats; Iowa, Kan., Mass., Minn., N.M., S.D. to Republicans), in six senates (Idaho, Ind., Ohio, Pa., S.D., Utah) and in nine lower houses (Conn., Idaho, Ill., Ind., Mich., Mont., Ohio, Wis., Wyo.).'
+      n: '[[w.cq-weekly-report]], Jan. 6, 1961, 20. CQ counts the legislative seats from preliminary returns and carry-overs, subject to recounts and challenges; Minnesota''s legislature is elected without party labels (Conservatives 45, Liberals 22 in the Senate; Liberals 72, Conservatives 59 in the House); Pennsylvania''s Senate is tied 25 to 25, the Democratic lieutenant governor voting on organization. Check: the day.'
+- add:
+    entry:
+      id: cal.1960-12-30.governors
+      when: Dec. 30
+      date: '1960-12-30'
+      thread: governors
+      place: delaware
+      c: Buckson (R) is inaugurated Governor of Delaware for the 18 days between Boggs's resignation, to enter the Senate, and Carvel's inauguration.
+      n: '[[w.cq-weekly-report]], Jan. 6, 1961, 20. Names: Buckson, Boggs, Carvel.'
+      tags:
+      - name:davis-p-buckson
+      - name:boggs-james-c
+      - name:carvel-elbert-n
+      - state:de
+- add:
+    entry:
+      id: cal.1961-01-02.governors
+      when: Jan. 2
+      date: '1961-01-02'
+      thread: governors
+      also:
+      - congress
+      - elections-1962
+      place: wyoming
+      c: Gov. Hickey (D Wyo.) resigns; Secretary of State Gage succeeds him, to complete the term, and at once appoints Hickey to the Senate seat left vacant by Sen.-elect Thomson's death. As governor Hickey had worked chiefly at reorganizing state government, writing two volumes on it. Hickey is Roman Catholic, married to Winifred Espy, with two sons.
+      n: '[[w.cq-weekly-report]], Jan. 6, 1961, 20, 22. Names: Hickey, Gage, Thomson.'
+      tags:
+      - name:hickey-john-j
+      - name:gage-jack-r
+      - name:thomson-keith
+      - state:wy
+- add:
+    entry:
+      id: cal.1961-01-17.governors
+      when: Jan. 17
+      date: '1961-01-17'
+      thread: governors
+      place: delaware
+      c: Gov.-elect Carvel (D Del.) is to be inaugurated, succeeding Buckson.
+      n: '[[w.cq-weekly-report]], Jan. 6, 1961, 20. Names: Carvel, Buckson. Check: that it took place as announced.'
+      tags:
+      - name:carvel-elbert-n
+      - name:davis-p-buckson
+      - state:de
+      - ok:fields-time
+- cite:
+    id: cal.1960-12-15.press-and-broadcasting
+    item: '[[w.cq-weekly-report]], Jan. 6, 1961, 21'
+    'on': The House Special Committee on Campaign Expenditures hears testimony on campaign spending, shorter presidential campaigns and the 1960 suspension of the equal-time rule of section 315 (S.J. Res. 207, PL 86-677).
+- add-words:
+    id: cal.1960-12-15.press-and-broadcasting
+    after: end
+    words: The committee expires with the 86th Congress.
+    item: '[[w.cq-weekly-report]], Jan. 6, 1961, 21'
+- add:
+    entry:
+      id: cal.1960-12-30.congress
+      when: Dec. 30
+      date: '1960-12-30'
+      thread: congress
+      also:
+      - press-and-broadcasting
+      - elections-1960
+      follows:
+      - cal.1960-12-15.press-and-broadcasting
+      c: 'The House campaign expenditures committee reports (H. Rept. 2236): existing election law "outmoded and sadly in need of repair"; recommends the parties cut the presidential campaign to six to eight weeks by holding conventions in September; study of tax-exempt groups in forbidden politics and of tax deductions or credits for gifts; consider ending section 315 equal time, warning that stations might abuse a repeal that reached local races too.'
+      n: '[[w.cq-weekly-report]], Jan. 6, 1961, 21. The report says Congress should "carefully, systematically and expeditiously explore the entire elections process" and that tax relief "might assist considerably in broadening the base of campaign contributors." To check: H. Rept. 86-2236.'
+- add:
+    entry:
+      id: cal.1960-12-30.elections-1960-4
+      when: Dec. 30
+      date: '1960-12-30'
+      thread: elections-1960
+      also:
+      - congress
+      part_of: cal.1960-12-30.congress
+      c: The same committee says it has referred to the Attorney General the literature complaints of the losers Budge (Idaho 2nd) and Patton (Pa. 22nd) against Harding and Saylor, and to House Administration, without recommendation, the vote-count complaints of Bartel (Mo. 11th) and O'Brien (Ill. 15th) against Moulder and Mason, too late to investigate before the 87th Congress opened.
+      n: '[[w.cq-weekly-report]], Jan. 6, 1961, 21. Names: Budge, Harding, Patton, Saylor, Bartel, Moulder, O''Brien, Mason.'
+      tags:
+      - name:budge-hamer-h
+      - name:harding-ralph-r
+      - name:william-d-patton
+      - name:saylor-john-p
+      - name:robert-a-bartel
+      - name:moulder-morgan-m
+      - name:dorothy-g-obrien
+      - name:mason-noah-m
+      - state:id
+      - state:pa
+      - state:mo
+      - state:il
+- add:
+    entry:
+      id: cal.1960-12-20.republican-party
+      when: Dec. 20
+      date: '1960-12-20'
+      thread: republican-party
+      also:
+      - elections-1962
+      c: Sen. Thruston Morton, Republican national chairman since Apr. 11, 1959, announces he will resign during 1961 to campaign for re-election in Kentucky in 1962.
+      n: '[[w.cq-weekly-report]], Jan. 6, 1961, 21. Names: Thruston Morton.'
+      tags:
+      - name:morton-thruston-b
+      - state:ky
+- add:
+    entry:
+      id: cal.1961-01-08.republican-party
+      when: Jan. 8–9
+      date: '1961-01-08'
+      thread: republican-party
+      place: washington
+      c: Thruston Morton is to confer with Republican National Committee members, at their Washington meeting, on when to resign as chairman.
+      n: '[[w.cq-weekly-report]], Jan. 6, 1961, 21. CQ gives the meeting as Jan. 8-9. Names: Thruston Morton. Check: that it took place as announced.'
+      tags:
+      - name:morton-thruston-b
+      - ok:fields-time
+- add:
+    entry:
+      id: cal.1961-01-06.elections-1960-count
+      when: By Jan. 6
+      date: '1961-01-06'
+      thread: elections-1960-count
+      also:
+      - elections-1960
+      c: A correction in Wyoming's official count cuts Nixon to 77,451 from 77,551; CQ's national totals become Kennedy 34,221,531, Nixon 34,108,374.
+      n: '[[w.cq-weekly-report]], Jan. 6, 1961, 21. Names: Nixon, Kennedy. Check: the day.'
+      tags:
+      - name:nixon-richard-m
+      - name:kennedy-john-f
+      - state:wy
+- add:
+    entry:
+      id: cal.1960-12-29.elections-1960-chicago
+      when: Dec. 29
+      date: '1960-12-29'
+      thread: elections-1960-chicago
+      also:
+      - elections-1960-count
+      - crime-and-hijacking
+      place: chicago
+      c: 'Attorney General Rogers says indictments returned in Chicago charge two Democratic precinct workers with buying votes on Nov. 8: offers of dinners or pairs of stockings, or dollar bills, for Democratic votes. Justice says a federal grand jury in Cook County will continue to investigate irregularities.'
+      n: '[[w.cq-weekly-report]], Jan. 6, 1961, 21. Names: Rogers.'
+      tags:
+      - name:rogers-william-p
+      - state:il
+- add:
+    entry:
+      id: cal.1960-12-30.elections-1962
+      when: Dec. 30
+      date: '1960-12-30'
+      thread: elections-1962
+      place: connecticut
+      c: Sen. Prescott Bush (R Conn.) announces he will run for re-election in 1962.
+      n: '[[w.cq-weekly-report]], Jan. 6, 1961, 21. Names: Bush.'
+      tags:
+      - name:bush-prescott-s
+      - state:ct
+- add:
+    entry:
+      id: cal.1960-12-20.republican-party-2
+      when: Dec. 20
+      date: '1960-12-20'
+      thread: republican-party
+      c: 'Alcorn, former Republican national chairman, announces he resigns Jan. 1 as Connecticut''s national committeeman and the Committee''s general counsel: "I am retiring from politics. I must devote my time completely to my law practice, which requires it."'
+      n: '[[w.cq-weekly-report]], Jan. 6, 1961, 21. Names: Alcorn.'
+      tags:
+      - name:alcorn-h-meade
+      - state:ct
+- add:
+    entry:
+      id: cal.1961-01-06.specials
+      when: By Jan. 6
+      date: '1961-01-06'
+      thread: specials
+      also:
+      - elections-1961
+      - congress
+      c: 'Texas''s special election for Johnson''s Senate seat: Blakley, its interim holder, Rep. Jim Wright, state Sen. Henry Gonzalez, Maury Maverick and John Tower, who lost to Johnson in 1960, have announced; Blakley, a Presbyterian, is a wealthy Dallas attorney and businessman with oil and real estate. Gov. Daniel must call it within 60 to 90 days, with a runoff 30 days later if no one has a majority.'
+      n: '[[w.cq-weekly-report]], Jan. 6, 1961, 21. Names: Johnson, Blakley, Wright, Gonzalez, Maverick, Tower, Daniel. Check: the day.'
+      tags:
+      - name:johnson-lyndon-b
+      - name:blakley-william-a
+      - name:wright-jim
+      - name:gonzalez-henry-b
+      - name:maury-maverick
+      - name:tower-john-g
+      - name:daniel-price
+      - state:tx
+      - ok:fields-place
+- cite:
+    id: cal.1960-12-15.elections-1960-count
+    item: '[[w.cq-weekly-report]], Jan. 6, 1961, 22 (the recount)'
+- add-words:
+    id: cal.1960-12-15.elections-1960-count
+    after: end
+    words: 'The recounted vote: 68,192 to 68,116. Wickersham is a Protestant, with four children and nine grandchildren, and still owns a farm at Mangum.'
+    item: '[[w.cq-weekly-report]], Jan. 6, 1961, 22'
+- add:
+    entry:
+      id: cal.1961-01-06.elections-1962
+      when: By Jan. 6
+      date: '1961-01-06'
+      thread: elections-1962
+      also:
+      - specials
+      c: Hickey has not announced whether he will run at the November 1962 special election for the rest of the term, which runs through 1962.
+      n: '[[w.cq-weekly-report]], Jan. 6, 1961, 22. Names: Hickey. Check: the day.'
+      tags:
+      - name:hickey-john-j
+      - state:wy
+- cite:
+    id: cal.1960-12-20.congress
+    item: '[[w.cq-weekly-report]], Jan. 6, 1961, 22'
+    'on': Smith will serve two years and not run in 1962, when a special election fills the term to 1965.
+- add:
+    entry:
+      id: cal.1960-12-31.program
+      when: Dec. 31
+      date: '1960-12-31'
+      thread: program
+      also:
+      - congress
+      - africa
+      - europe-and-the-alliance
+      - laos
+      - latin-america
+      c: Mansfield lists as Congress's major issues aid to depressed areas, medical care for the aged under Social Security, housing stimulants, a higher minimum wage and federal aid to education; in foreign affairs the Administration must reassess "to see what can be done to contain the situation in Africa, strengthen NATO, neutralize Laos" and reinforce the Latin American economic program authorized in 1960.
+      n: '[[w.cq-weekly-report]], Jan. 6, 1961, 23. Names: Mansfield.'
+      tags:
+      - name:mansfield-mike
+- add:
+    entry:
+      id: cal.1961-01-06.congress-2
+      when: By Jan. 6
+      date: '1961-01-06'
+      thread: congress
+      also:
+      - democratic-party
+      c: 'CQ on Mansfield, now majority leader: a quiet-spoken, moderate liberal; expected to push early for his five programs and, from all signs, to keep giving freshmen a major committee; a frequent speaker on foreign affairs, a strong supporter of foreign aid and the United Nations, favoring extension of reciprocal trade; vice chairman of the Democratic National Committee since 1956; on Foreign Relations, chairing its State Department organization subcommittee, and on Rules and Administration. Catholic; married, with one daughter; lives in Missoula.'
+      n: '[[w.cq-weekly-report]], Jan. 6, 1961, 23. Names: Mansfield. Check: the day.'
+      tags:
+      - name:mansfield-mike
+- add:
+    entry:
+      id: cal.1961-01-06.congress-3
+      when: By Jan. 6
+      date: '1961-01-06'
+      thread: congress
+      also:
+      - democratic-party
+      c: 'CQ''s voting studies for Mansfield and Johnson while both sat in the Senate: Mansfield tended to vote more often with the Democratic majority against the Republican, to back the President less and oppose him more, and to back the Republican-Southern Democratic coalition less; on a larger federal role in the 86th Congress they matched.'
+      n: '[[w.cq-weekly-report]], Jan. 6, 1961, 23, 24. CQ''s table gives both Senators'' participation, party, President, coalition and federal-role scores, 83rd to 86th Congresses (24). Names: Mansfield, Johnson. Check: the day.'
+      tags:
+      - name:mansfield-mike
+      - name:johnson-lyndon-b
+      - scores:1961-01-06
+- add:
+    entry:
+      id: cal.1960.lobbying
+      when: 1960, before the elections
+      date: '1960'
+      at: before 1960-11
+      thread: lobbying
+      also:
+      - congress
+      c: 'Interest groups rating Congress before the 1960 elections put Mansfield with them on selected votes (Johnson in parentheses): ADA 75 percent (67), AFL-CIO''s political committee 80 (78), Farmers Union 100 (90), Farm Bureau 8 (15), Civic Affairs Associates 0 (0), Americans for Constitutional Action 8 (10).'
+      n: '[[w.cq-weekly-report]], Jan. 6, 1961, 24. CQ calls Mansfield''s profile from them predominantly liberal. Names: Mansfield, Johnson.'
+      tags:
+      - name:mansfield-mike
+      - name:johnson-lyndon-b
+- add:
+    entry:
+      id: cal.1960.elections-1960-nomination-2
+      when: '1960'
+      date: '1960'
+      at: before 1960-07
+      thread: elections-1960-nomination
+      c: Mansfield backs Johnson for the Democratic presidential nomination.
+      n: '[[w.cq-weekly-report]], Jan. 6, 1961, 23. Names: Mansfield, Johnson.'
+      tags:
+      - name:mansfield-mike
+      - name:johnson-lyndon-b
+- cite:
+    id: cal.1960-04-20.foreign-aid-7
+    item: '[[w.cq-weekly-report]], Jan. 6, 1961, 24'
+- cite:
+    id: cal.1960-06-23.congress-3
+    item: '[[w.cq-weekly-report]], Jan. 6, 1961, 24'
+- cite:
+    id: cal.1960.congress-7
+    item: '[[w.cq-weekly-report]], Jan. 6, 1961, 24'
+- add-words:
+    id: cal.1960-12-20.transition-and-staff-2
+    after: end
+    words: 'Johnson, Rayburn and Mansfield are with him after two days of talks: general agreement; McCormack, kept away, to be told. Johnson is also to work with him on defense, security and foreign relations, Latin America especially. Kennedy recalls serving 14 years under Rayburn.'
+    item: '[[w.cq-weekly-report]], Jan. 6, 1961, 25'
+- names:
+    id: cal.1960-12-20.transition-and-staff-2
+    add:
+    - Rayburn
+    - Mansfield
+    - McCormack
+    tags:
+    - name:rayburn-sam
+    - name:mansfield-mike
+    - name:mccormack-john-w
+- edit:
+    id: cal.1960-12-20.transition-and-staff-2
+    base: bd646a96
+    set:
+      place: palm-beach
+- add:
+    entry:
+      id: cal.1960-12-20.rules
+      when: Dec. 20
+      date: '1960-12-20'
+      thread: rules
+      also:
+      - congress
+      place: palm-beach
+      part_of: cal.1960-12-20.transition-and-staff-2
+      c: 'At the Palm Beach conference: Rayburn says, as on Dec. 19, that Kennedy and Johnson have said nothing to him on the inside affairs of the House, the matter the House''s own; talk was casual. Mansfield favors a rules change at the right time, the program first, and expects an attempt on Rule XXII at the opening.'
+      n: '[[w.cq-weekly-report]], Jan. 6, 1961, 25, 26. Mansfield: "we have had hearings on all these measures"; if not Democrats, Republicans will move on Rule XXII; "We will face it and roll with the punches." He corrected that "we" meant the Senate. Names: Rayburn, Kennedy, Johnson, Mansfield.'
+      tags:
+      - name:rayburn-sam
+      - name:kennedy-john-f
+      - name:johnson-lyndon-b
+      - name:mansfield-mike
+      - ok:fields-time
+- add:
+    entry:
+      id: cal.1960-12-20.economy
+      when: Dec. 20
+      date: '1960-12-20'
+      thread: economy
+      place: palm-beach
+      part_of: cal.1960-12-20.transition-and-staff-2
+      follows:
+      - cal.1960-12-20.rules
+      c: 'Kennedy at Palm Beach: cannot say yet whether he can balance a budget, nor has he said he would submit an unbalanced one; the Eisenhower details and revenue estimates wait until January; concern at the economy''s lack of vigor; no defense estimate yet, not having talked to Bell; he meets Bell, Sorensen and Feldman Dec. 21.'
+      n: '[[w.cq-weekly-report]], Jan. 6, 1961, 25. Kennedy: "up to July of 1961 the previous budget runs... we may have... deficiencies." Unemployment figures better after Christmas, in January. Names: Kennedy, Eisenhower, Bell, Sorensen, Feldman. The order: the order of the printed transcript, from which the preceding part is taken.'
+      tags:
+      - name:kennedy-john-f
+      - name:eisenhower-dwight-d
+      - name:bell-david-e
+      - name:sorensen-theodore-c
+      - name:feldman-myer
+      - ok:fields-time
+- add:
+    entry:
+      id: cal.1960-12-20.program
+      when: Dec. 20
+      date: '1960-12-20'
+      thread: program
+      also:
+      - congress
+      - jobs-and-wages
+      - school-aid
+      - medicare
+      place: palm-beach
+      part_of: cal.1960-12-20.transition-and-staff-2
+      follows:
+      - cal.1960-12-20.economy
+      c: 'Kennedy, on the program at Palm Beach: a task force is still drafting anti-recession proposals. Rayburn: outlook very good, early action; school construction first, teachers'' pay perhaps later. Johnson praises the Cabinet and expects a successful session. Kennedy: New Frontier proposals to follow.'
+      n: '[[w.cq-weekly-report]], Jan. 6, 1961, 25, 26. Rayburn: the depressed areas bill was passed and vetoed, the school bill never reached conference. Johnson: the last Congress acted on all but medical aid, lost by a close Senate vote. Kennedy, asked of Sen. Byrd''s position: not considered. Names: Kennedy, Rayburn, Johnson, Byrd. The order: the order of the printed transcript, from which the preceding part is taken.'
+      tags:
+      - name:kennedy-john-f
+      - name:rayburn-sam
+      - name:johnson-lyndon-b
+      - name:byrd-harry-f
+      - ok:fields-time
+- add:
+    entry:
+      id: cal.1960-12-20.civil-rights-the-executive
+      when: Dec. 20
+      date: '1960-12-20'
+      thread: civil-rights-the-executive
+      place: palm-beach
+      part_of: cal.1960-12-20.transition-and-staff-2
+      follows:
+      - cal.1960-12-20.program
+      c: 'Asked whether civil rights will mean executive more than legislative action for a year, Kennedy says no: he and Johnson are committed to doing all possible to protect every citizen''s constitutional rights, the means clearer after Jan. 20.'
+      n: '[[w.cq-weekly-report]], Jan. 6, 1961, 25, 26. Names: Kennedy, Johnson. The order: the order of the printed transcript, from which the preceding part is taken.'
+      tags:
+      - name:kennedy-john-f
+      - name:johnson-lyndon-b
+      - ok:fields-time
+- add:
+    entry:
+      id: cal.1960-12-20.transition-and-staff-3
+      when: Dec. 20
+      date: '1960-12-20'
+      thread: transition-and-staff
+      also:
+      - elections-1960-count
+      - europe-and-the-alliance
+      - space
+      place: palm-beach
+      part_of: cal.1960-12-20.transition-and-staff-2
+      follows:
+      - cal.1960-12-20.civil-rights-the-executive
+      c: 'Also at Palm Beach: neither Kennedy nor Johnson has set a date to leave the Senate; Kennedy thinks Morton is coming to feel Kennedy won; he has not considered Adenauer''s reported canceled visit or a European trip; balance-of-payments measures wait; congressional leaders to meet at the White House every Tuesday; Johnson will consult on space before offering suggestions.'
+      n: '[[w.cq-weekly-report]], Jan. 6, 1961, 26. Kennedy on Morton: "He waged really in some ways a more vigorous fight between Nov. 8 and yesterday than he did before that." Asked of a European trip in three or four months, he said he had no such plan. Names: Kennedy, Johnson, Morton, Adenauer. The order: the order of the printed transcript, from which the preceding part is taken.'
+      tags:
+      - name:kennedy-john-f
+      - name:johnson-lyndon-b
+      - name:morton-thruston-b
+      - name:adenauer-konrad
+      - ok:fields-time
+- add:
+    entry:
+      id: cal.1960-12-23.economy
+      when: Dec. 23
+      date: '1960-12-23'
+      thread: economy
+      also:
+      - transition-and-staff-cabinet
+      c: 'Kennedy announces that Heller of the University of Minnesota will chair the Council of Economic Advisers: a return to the spirit and letter of the Employment Act of 1946, reports on goals for growth, the best staff advice on economic and social policy, close work with the Cabinet and Budget Director and with private research centers, the Council a key part of the Presidency.'
+      n: '[[w.cq-weekly-report]], Jan. 6, 1961, 26, 27. Names: Kennedy, Heller.'
+      tags:
+      - name:kennedy-john-f
+      - name:heller-walter-w
+- add:
+    entry:
+      id: cal.1960-12-23.economy-2
+      when: Dec. 23
+      date: '1960-12-23'
+      thread: economy
+      part_of: cal.1960-12-23.economy
+      c: Kennedy will take up unemployment after Jan. 20 and expects in early January a report from Samuelson's task force; the Council keeps two other members, but proposals for a consumers' counsel, a natural resources council and manpower work may be put through it.
+      n: '[[w.cq-weekly-report]], Jan. 6, 1961, 27. Names: Kennedy, Samuelson.'
+      tags:
+      - name:kennedy-john-f
+      - name:samuelson-paul-a
+- add:
+    entry:
+      id: cal.1960-12-23.transition-and-staff-cabinet
+      when: Dec. 23
+      date: '1960-12-23'
+      thread: transition-and-staff-cabinet
+      also:
+      - economy
+      part_of: cal.1960-12-23.economy
+      follows:
+      - cal.1960-12-23.economy-2
+      c: 'Asked of newspaper stories that Eisenhower urged Dillon to get written assurances (no political interference, a sound fiscal policy, the Democratic low-interest pledge not carried out), Kennedy says none was asked or given: several talks showed general agreement, as O''Donnell said Dec. 22; Dillon sought no reservation, told of no reluctance by Eisenhower or Nixon, and, to his knowledge, cleared the post with Eisenhower.'
+      n: '[[w.cq-weekly-report]], Jan. 6, 1961, 27. Kennedy: Dillon visited the President the morning he accepted. "I must say all these stories are not in accordance with the facts, at least as far as my experience goes." Names: Kennedy, Dillon, Eisenhower, Nixon, O''Donnell. The order: the order of the printed transcript, from which the preceding part is taken.'
+      tags:
+      - name:kennedy-john-f
+      - name:dillon-c-douglas
+      - name:eisenhower-dwight-d
+      - name:nixon-richard-m
+      - name:odonnell-kenneth-p
+- add:
+    entry:
+      id: cal.1960-12-23.economy-3
+      when: Dec. 23
+      date: '1960-12-23'
+      thread: economy
+      also:
+      - economy-gold
+      part_of: cal.1960-12-23.economy
+      follows:
+      - cal.1960-12-23.transition-and-staff-cabinet
+      c: 'Kennedy: interest rates are for discussion with the Federal Reserve, Treasury, Council and President, gold outflow among the considerations; he and Dillon agree, and he hopes Heller too, that the economy must grow faster than in the last five years, the techniques to be weighed after Jan. 20.'
+      n: '[[w.cq-weekly-report]], Jan. 6, 1961, 27. Names: Kennedy, Dillon, Heller. The order: the order of the printed transcript, from which the preceding part is taken.'
+      tags:
+      - name:kennedy-john-f
+      - name:dillon-c-douglas
+      - name:heller-walter-w
+- cite:
+    id: cal.1960-08-31.jobs-and-wages-farm-workers
+    item: '[[w.cq-weekly-report]], Jan. 6, 1961, 19 (the extension)'
+- cite:
+    id: cal.1960-12-28.elections-1960
+    item: '[[w.cq-weekly-report]], Jan. 6, 1961, 21 (the 115-vote margin, reversing Nixon''s certified 141)'
+    'on': 'Hawaii''s recount, ordered by Judge Jamieson, ends: Kennedy over Nixon, 92,410 to 92,295, 50.0 percent, a 115-vote margin, where the first count gave Nixon 141.'
+- check:
+    id: cal.1960-12-28.elections-1960
+    text: 'Check: CQ dates the completed recount Dec. 29, with Kennedy at 303 electoral votes, Nixon 219 and Byrd 15.'
+- add-words:
+    id: cal.1960-12-27.congress
+    after: end
+    words: Furcolo takes Kennedy's suggestion "in the interest of promoting unity in the Democratic party," and is informed that Smith will serve two years and not run in 1962. Smith is a Roman Catholic, of the American Legion and Veterans of Foreign Wars, married to Barbara Mechem, with four children.
+    item: '[[w.cq-weekly-report]], Jan. 6, 1961, 22'
+- cite:
+    id: cal.1960-07-13.elections-1960-los-angeles-23
+    item: '[[w.cq-weekly-report]], Jan. 6, 1961, 22 (the seconding)'
+    'on': Governor Joseph Hickey of Wyoming seconds Johnson's nomination, a one-minute speech from his delegation's position.
+- add-words:
+    id: cal.1960-07-05.elections-1960-3
+    after: end
+    words: Wickersham's margin over Morris is later given as 402 votes.
+    item: '[[w.cq-weekly-report]], Jan. 6, 1961, 22'
+- add-words:
+    id: cal.1961-01-03.cuba
+    after: 'Castro''s note of Jan. 2: each embassy cut to eleven persons, the Americans to leave in 48 hours.'
+    words: The note reaches the chargé in the small hours.
+    item: '[[w.cq-weekly-report]], Jan. 6, 1961, 27 (between 1 and 2 a.m.)'
+- add-words:
+    id: cal.1961-01-03.cuba
+    after: Eisenhower breaks diplomatic and consular relations with Cuba.
+    words: 'Eisenhower: the note''s only purpose is to make normal relations impossible; "a limit" to what the United States can endure has been reached; the latest of a long series of harassments and vilification; friendship for the Cuban people stands, sympathy with them "suffering under the yoke of a dictator," and hope of normal relations again.'
+    item: '[[w.cq-weekly-report]], Jan. 6, 1961, 27'
+- cite:
+    id: cal.1961-01-03.congress
+    item: '[[w.cq-weekly-report]], Jan. 6, 1961, 23'
+    'on': Mansfield, Johnson's choice to succeed him as majority leader, moves that Johnson preside over the caucus as Vice President.
+- cite:
+    id: cal.1961-01-03.congress-5
+    item: '[[w.cq-weekly-report]], Jan. 6, 1961, 28'
+    'on': The House elects Rayburn Speaker for a tenth time, 258 Democrats to 170 Republicans for Halleck, a party-line vote;
+- add-words:
+    id: cal.1961-01-03.congress-6
+    after: end
+    words: The previous question was carried by 252 Democrats to 166 Republicans, no member crossing.
+    item: '[[w.cq-weekly-report]], Jan. 6, 1961, 28, 29'
+- add-words:
+    id: cal.1961-01-03.congress-7
+    after: end
+    words: The challenge to Wickersham's election, by Republicans, was rejected.
+    item: '[[w.cq-weekly-report]], Jan. 6, 1961, 22'
+- add-words:
+    id: cal.1961-01-21.democratic-party-2
+    after: end
+    words: Sen. Jackson is due to resign as national chairman there, and the Committee is expected to elect John M. Bailey, Connecticut's State chairman.
+    item: '[[w.cq-weekly-report]], Jan. 6, 1961, 21'
+- names:
+    id: cal.1961-01-21.democratic-party-2
+    add:
+    - Jackson
+    - Bailey
+    tags:
+    - name:jackson-henry-m
+    - name:john-m-bailey
+- follows:
+    id: cal.1960-12-23.economy-4
+    add:
+    - cal.1960-12-23.economy
+    basis: Heller speaks on being named ([[w.cq-weekly-report]], Jan. 6, 1961, 26)
+- cite:
+    id: cal.1961-01-21.governors-ct
+    item: '[[w.cq-weekly-report]], Jan. 6, 1961, 20 (the resignation set for Jan. 21, Dempsey to complete the term)'
+    'on': Ribicoff resigns as governor to be Secretary of Health, Education, and Welfare;
+- perhaps:
+    id: cal.1961-01-08.republican-party
+    add:
+    - cal.1961-01-06.republican-party
+- add-words:
+    id: cal.1961-01-03.rules
+    after: House 263–174.
+    words: A Republican net gain of 21 House seats, with top Senate committee vacancies, forces a reshuffle of committee assignments that members, freshmen above all, watch closely.
+    item: '[[w.cq-weekly-report]], Jan. 6, 1961, iv'
+- check:
+    id: cal.1961-01-06.republican-party
+    text: 'Check: CQ (Jan. 6, 1961, 21) has the National Committee''s meeting in Washington Jan. 8-9.'

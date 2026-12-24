@@ -216,3 +216,10 @@ date | outlet | broadcast, front page or cover | the items, clipped | source, pa
 1967-06-04 | Viet-Nam Press | interview with Kỳ | censorship of election reporting | FRUS 1964-68, V, doc. 192, para. 18 (not read) | frus-1967-06-4
 1967-06-07 | *Washington Post* | news report | the U.S. Embassy in Cairo set on fire (denied in the President's Daily Brief) | FRUS 1964-68, XIX, doc. 186 (not read) | frus-1967-06-4
 1967-06-07 | (London press, papers not named) | reports | Nasser's position threatened | FRUS 1964-68, XIX, doc. 194, n.2 (not read) | frus-1967-06-4
+1960-10-07 | *Vision* | statement (Kennedy) | a consultative system among the Americas | [[w.cq-weekly-report]], Jan. 13, 1961, 35 (not read)
+1960-10-24 | *New York Times* | story (Kennedy quoted) | look beyond to abolishing the national origins quota system | [[w.cq-weekly-report]], Jan. 13, 1961, 33 (not read)
+1960-11 | *Washington Post* | editorials | "Operation Abolition" "a flagrant case of forgery by film" | [[w.cq-weekly-report]], Jan. 13, 1961, 49
+1960-11-24 | *The Reporter* | article (Paul Jacobs) | the film's editing and commentary distorted the San Francisco events | [[w.cq-weekly-report]], Jan. 13, 1961, 49
+1960-12 | *Washington Post* | letter (Walter) | the Committee did not distort the facts in the film | [[w.cq-weekly-report]], Jan. 13, 1961, 49–50
+1961-01-02 | a Washington newspaper (not named) | two-page advertisement | 346 petition the House to eliminate the Un-American Activities Committee | [[w.cq-weekly-report]], Jan. 13, 1961, 49
+1961-01-09 | *Wall Street Journal* | report | Surrey's tax task force proposals, its report not released | [[w.cq-weekly-report]], Jan. 13, 1961, 44

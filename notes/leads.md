@@ -6320,3 +6320,88 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - *Europa-Archiv*, 1967, vol. 2, pp. 327–330 and 473–477, the Stoph–Kiesinger letters (XV doc. 216 n.2).
 - The Sisco paper, the Control Group memoranda and the draft telegram to Eban (XIX doc. 269 nn.2–7).
 - Checks left open: when the revised Israeli note (XIX doc. 383) was delivered; who identified the ship as Egyptian (XIX docs. 284, 285); the days of McCloy's meetings in Germany (VIII doc. 128).
+## CQ Weekly Report, Nov. 4, 1960 (cq-1960-11-04, four Sonnet readers, merged Dec. 24, 2026)
+### Sources to fetch or find
+- CQ's Nov. 2 Fact Sheet on the Eastern States' outlook (cited p. 1816): for the elections-1960 entries.
+- CQ Weekly Report p. 1685 (Members absent for illness, 1960) and p. 1549 (Eisenhower boxscore): for CQ's study of 1960 support (cal.1960-11-04.congress).
+- The Executive order of Oct. 5 on the Alaska and Hawaii omnibus acts (p. 1837): number and text in the Federal Register (cal.1960-10-05.states-and-cities).
+- The reports the Public Papers items of Oct. 6 and Oct. 14 name (Mitchell's of Oct. 1; the Rural Development Fifth Annual Report).
+- The Wilmington *News* statewide poll (p. 1820, undated): the newspaper.
+- The Springfield taxpayers' march on city hall (p. 1822, "recently"): the Springfield press (told without a day).
+### Names and facts not settled
+- Rep. Russell V. Mack's death (p. 1832, "late"): the day not in these pages; CQ issues of spring 1960.
+- Rep. Bowles's withdrawal from the Connecticut 2nd District race (p. 1820, undated): the Connecticut convention or CQ issues of summer 1960.
+- The apostolic delegate (p. 1834, unnamed): cal.1960-10-27.elections-1960-religion.
+- Whether the Sept. 19 meeting Booras addressed is the Nationalities for Nixon-Lodge conference (cal.1960-09-19.elections-1960-9).
+- Whether Kennedy's Nov. 1 statement on Indians is the release of his Oct. 28 letter to La Farge (cal.1960-11-01.american-indians).
+## CQ Weekly Report, Sept. 23, 1960, pt. II (cq-1960-09-23-2, one Sonnet reader, merged Dec. 24, 2026)
+### Seen at the merge, not told
+- Units of pt. II that only patches not yet merged in this tree tell, so no cite or words went in: the House's passage of H.R. 10959, retired officers (p. 20); Lusk sworn (p. 22); Mueller's transport study (p. 15); Rayburn's putting off the bond-interest bill (p. 9); the cabaret tax cut (p. 10); the Nixon committee's report on price stability (p. 11). Russell V. Mack's death (p. iv): cal.1960.congress-5 has the cite and CQ's day, Mar. 28; combine it with cal.1960-03-28.congress when that lands.
+- The cite of p. 18 (the House's passage of the equal-time suspension) on cal.1960-08-24.press-and-broadcasting: its claim map is stale; map it again, then cite.
+- The cite of p. 18 on cal.1960-06-14.states-and-cities: a claim-map row names "w.cq-weekly-report Sept. 23, 1960, pt. II, 18: 3", which the note does not print; add the item to the note or mend the row.
+### Names and facts not settled
+- p. 27, footnote: CQ gives Edith Nourse Rogers as "R Pa."; she sat for Massachusetts (cal.1960-09-10.congress has it right).
+## CQ Weekly Report, Nov. 11, 1960 (cq-1960-11-11, two Sonnet readers, merged Dec. 24, 2026)
+- AFL-CIO COPE's voting study of the 86th Congress (p. 1856; the votes chosen, *Weekly Report* p. 1665) and the labor groups' spending reports filed with the Clerk (p. 1857): cal.1960-11-08.labor, cal.1960-11-11.labor; not read. CQ's studies at pp. 1625, 1665, 1761 of the *Weekly Report*.
+- Deaths of Hennings, Richard Neuberger and Earl Long: CQ's issue gives no day; the calendar's entries have them (Sept. 13, Mar. 9, Sept. 5).
+- Mansfield's 1960 votes (cal.1960.congress-7): the roll calls' days, in the Congressional Record.
+- Mrs. Neuberger's Aug. 8 remark (cal.1960-08-08.elections-1960): the year, not given (New York Times index or Oregon papers).
+- cal.1960-08-02.governors-mo tells Long's renomination twice in its line (parts 3 and 4): an earlier merge's repeat, for an audit.
+## CQ Weekly Report, Nov. 18, 1960 (cq-1960-11-18, two Sonnet readers, merged Dec. 24, 2026)
+### Sources to fetch or find
+- CQ's "additions" to the House returns (p. 1923) and correction on Maine (p. 1951), pencilled on the copy (pp. 1887, 1899): the later issues.
+- *New York Times*, Nov. 13, 1960, on Kennedy and Hodges (cal.1960-11-13.transition-and-staff-cabinet).
+- The Justice Department's statement of Nov. 11 and Green's letter of Nov. 12 (cal.1960-11-11.elections-1960-count-2, cal.1960-11-12.elections-1960-count); the Commerce report of Nov. 15 and the Agriculture report of Nov. 14 (cal.1960-11-15.economy-gold, cal.1960-11-14.farm); the U.S. Reports' order list for Borrow v. FCC (cal.1960-11-14.court-4); Executive Order 10894 at 25 F.R. 10913 (cal.1960-11-15.jobs-and-wages-farm-workers).
+- The *Time* item on Kennedy's turn to personalities late in the campaign (CQ, 1912): find the issue.
+### Dates and facts not settled
+- cal.1960-08.legislatures: the August preliminary report's 179,000,000 against CQ's June 16 preliminary total, about 1.5 million under 179,323,175 (CQ Weekly Report, p. 1437).
+### Names and facts not settled
+- The issue's masthead prints "Stephen Chatrnuck"; the row `stephen-chotrnuck` added to sources/people.yaml by this run is a misreading that no entry tags.
+## CQ Weekly Report, Nov. 25, 1960 (cq-1960-11-25, one Sonnet reader, merged Dec. 24, 2026)
+- Baker v. Carr and Pauling's appeal: CQ gives Nov. 22; the United States Reports would fix the day of the orders (cal.1960-11-22.court, cal.1960-11-22.court-2).
+- Oklahoma supreme court, Nov. 28 hearing on Wheeler: the outcome (cal.1960-11-18.elections-1960-3).
+- The events listed ahead on p. ii: whether each was held.
+- The Jackson subcommittee's staff report and the U.S. News interview of Rayburn (issue of Nov. 28): unread (cal.1960-11-22.transition-and-staff-nsc, cal.1960-11-25.congress-5).
+## CQ Weekly Report, Dec. 2, 1960 (cq-1960-12-02, one Sonnet reader, merged Dec. 24, 2026)
+- p. 1939 prints Circuit Judge "Reeves"; 188 F. Supp. 916 names Rives (Check added on cal.1960-11-30.desegregation-schools).
+- p. 1936 puts Henderson's primary in "Georgia's 3rd District", apparently North Carolina's; and puts Preston 501 votes ahead of Hagan, where p. 1934's figures give 421.
+- p. 1938 prints "June 31, 1960".
+- CQ lists the NATO Ministers' meeting for Dec. 15; cal.1960-12-16.europe-and-the-alliance (Check added).
+- CQ dates Morton's announcement Dec. 1; cal.1960-12.elections-1960 has it in early December in Chicago (Check added).
+## CQ Weekly Report, Dec. 9, 1960 (cq-1960-12-09, one Sonnet reader, merged Dec. 24, 2026)
+- Stafford's returns: CQ's 31,448 to 21,910 falls far short of Vermont's vote; the Vermont canvass (cal.1960.elections-1960-29).
+- The day of Addabbo's primary; the New York returns (cal.1960-06-07.elections-1960-2-2).
+- The boxing hearing's "Wallman" (p. 1955): the first name; the subcommittee's hearings (cal.1960-12-07.crime-and-hijacking).
+- *Wall Street Journal*, Aug. 24, 1960, on the Golden Ring Clubs' buses: unread (cal.1960-08-24.medicare).
+- elections/1960.yaml gives Maine's Senate vote as 256,890 to 159,809; CQ's corrected figures are 255,521 to 159,736 (p. 1951; cal.1960-11-08.elections-1960-24).
+## CQ Weekly Report, Dec. 16, 1960 (cq-1960-12-16, two Sonnet readers, merged Dec. 24, 2026)
+- The Goals report: the day it went to Eisenhower and the day of release (cal.1960-11-16.program); Public Papers 1960-61 and [[w.goals-goals-for-americans]]. p. 1960's total government expenses of 1970, $33 billion: check the report.
+- The final decree in United States v. Louisiana, Dec. 12, 1960: U.S. Reports, not read (cal.1960-12-12.court-2).
+- Indiana 5th: the House committee's inquiry and the seating, January 1961; CQ gives the margin as 10, 5 and 13 votes (cal.1960-11-08.elections-1960-32). "George A. Chambers" (cal.1960-11-29.elections-1960-count) and George O. Chambers have two rows in sources/people.yaml.
+- Whether the meetings listed ahead on p. ii were held.
+- The meeting chart (p. 1958) and the desegregation chart by State (p. 1963) might make tables.
+- p. 1976's corrections with no entry to carry them to: p. 822, Vote 30, Republican yeas 41, not 44 (the vote not identified); p. 965, a "retired" Marine Corps nominee of a minor party (the party and man not named).
+- S. 743 (coal mine safety, small mines): CQ's correction has it not passed by the House; check the Congressional Record, Aug. 31, 1960 (cal.1960-08-31.labor, cal.1960-09-30.labor-4).
+## CQ Weekly Report, Dec. 23, 1960 (cq-1960-12-23, one Sonnet reader, merged Dec. 24, 2026)
+- Eisenhower's statement on signing the San Luis bill: Public Papers, June 3, 1960 (cal.1960-06-03.conservation).
+- CQ prints ABC's president as "Leonard H. Goldstein" (p. 1987); perhaps Leonard H. Goldenson (from memory, not checked). Check the hearing record (cal.1960-12-15.press-and-broadcasting-2).
+- The day of Seaton's dedication of the Freeport plant (cal.1960.conservation-4).
+- CQ, Dec. 23, 1960, 1989, calls the disputed Indiana seat the 6th District; its earlier issues and the calendar have the 5th (cal.1960-11-16.elections-1960-count, cal.1960-12-23.congress).
+- Whether the meetings listed ahead on p. ii were held.
+## CQ Weekly Report, Jan. 6, 1961 (cq-1961-01-06, two Sonnet readers)
+- The Congressional Record, Jan. 3-4, 1961 (GPO-CRECB-1961-pt1), unread for the organizing entries (cal.1961-01-03.congress-11, -12, -5 to -8, cal.1961-01-03.rules-2 to -5, cal.1961-01-04.rules-3); on cal.1961-01-03.rules-3, check Russell's remark and the order of Nixon's rulings.
+- The Landis report itself (cal.1960-12-26.transition-and-staff).
+- H. Rept. 2236 (86th Cong.) and the Special Committee's Dec. 15 hearings: unread (cal.1960-12-30.congress, cal.1960-12-15.press-and-broadcasting).
+- The Dec. 23 Palm Beach conference on Heller: CQ prints part of the transcript and gives no place (cal.1960-12-23.economy).
+## CQ Weekly Report, Jan. 13, 1961 (cq-1961-01-13, two Sonnet readers, merged Dec. 24, 2026)
+- *Vision*, Oct. 7, 1960, quoted by CQ and not read (cal.1960-10-07.latin-america-6).
+- *New York Times*, Oct. 24, 1960, Kennedy on the national origins system, quoted by CQ and not read (cal.1960-10-23.immigration).
+- The Senate roll call of Jan. 11 on Mansfield's motion, Member by Member (CQ, 59): voteview's page is the link; no score table (cal.1961-01-11.rules).
+- The Mississippi Valley opinion (the reader gives 364 U.S. 520 from memory, not checked) and the NLRB v. Radio Engineers opinion: not read (cal.1961-01-09.court, cal.1961-01-09.court-2).
+- The Public Papers for the President's other statements of p. 58: not read; the entries cite CQ alone.
+- Fort Gordon, Ga., is not in the gazetteer: cal.1961-01-07.defense has no place.
+## CQ Weekly Report, Jan. 20, 1961 (cq-1961-01-20, merged Dec. 24, 2026)
+- Senate Post Office and Civil Service Committee, "United States Government Policy and Supporting Positions" (the 1960 list, 141 pages): CQ's chief source for the patronage article (p. 80); not read.
+- cal.1960-12-21.transition-and-staff-6 (Landis report): check the added words on the Oversight Office against the report itself or the 1960 Weekly Report, p. 2020.
+- cal.1961-01-17.farm and cal.1961-01-17.italy: texts in the Public Papers not checked.
+- Documents named but not read: H. Rept. 2238; *Pattern for Progress*; the task force reports; the Civil Rights Commission's higher education report.
