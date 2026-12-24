@@ -10,7 +10,7 @@ No calendar entry cited any of the 27 documents before this patch, so there was 
 
 ## Patch
 
-`inbox/2026-12-23-frus-1967-06-4-sonnet.yaml`: 110 new entries and additive ops, no new thread. Witnesses: `inbox/witnesses/2026-12-23-frus-1967-06-4-sonnet.yaml`. New people rows: david-brody, mathilde-krim, abdulaziz-al-futaih, nguyen-van-kieu, le-phuoc-sang.
+`inbox/2026-12-23-frus-1967-06-4-sonnet.yaml`: 111 new entries and additive ops, no new thread. Witnesses: `inbox/witnesses/2026-12-23-frus-1967-06-4-sonnet.yaml`. New people rows: david-brody, mathilde-krim, abdulaziz-al-futaih, nguyen-van-kieu, le-phuoc-sang.
 
 ## Told in another run's entries, not told again
 
@@ -28,7 +28,6 @@ The list was made by going through each document and its footnotes beside the li
 
 ### National
 
-- V, 192: Nguyen Van Kieu is given without marks, no register or Vietnamese source read having them ("Check:" in the entry); the people row prints them.
 - XXIX, pt. 1, 118: the day of Yu Chin-o's demands is not given; the Embassy's finding on the irregularities may or may not be Airgram A-33 of July 20 ("Check:").
 - XXXII, 203: the day of BRUC's boycott decision, after May 5, is not given.
 - XXV, 544, n.3: "See me" is the box checked on both loans; the day and terms of the approval, by June 22, are in telegram 214155 to Kabul.

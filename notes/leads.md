@@ -5774,3 +5774,9 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - `cal.1967-05-31.middle-east-six-day-war`: the day and hour of the *Intrepid*'s passage of Suez: the ship's log or the Sixth Fleet record.
 - `cal.1967-05-31.middle-east-six-day-war-17`: XIX doc. 113 prints S/7919 for both the U.S. and the UAR resolutions; the UAR resolution's number is in the U.N. documents.
 - `cal.1967-05-31.australia-new-zealand`: Rostow's memoranda to Johnson of May 31 (the equalization tax) and May 26 (Whitlam), LBJ Library (XXVII doc. 23 nn.4, 6).
+
+## FRUS of June 6, 1967 (frus-1967-06-3, merged Dec. 24, 2026)
+
+- cal.1967-06-06.middle-east-six-day-war-31: Thompson's later recollection; FRUS 1964-68, XIX, doc. 245.
+- cal.1967-06-06.middle-east: USUN's summary of the June 5-6 negotiations, telegram 5740, June 15 (XIX, doc. 183 n.2).
+- cal.1966-11-28.hungary: which legation was raised; the Department of State Bulletin or the Hungary chapter of XVII.

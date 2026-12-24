@@ -36,3 +36,7 @@ The list was made by going through each document and its footnotes beside the li
 - The President's Daily Diary, June 9: whether Johnson spoke to Robert Anderson (cal.1967-06-09.latin-america-panama-4).
 - The memoranda of Rey's talks with Bator, Leddy and Owen (cal.1967-06-09.trade-2).
 - kamuzu-banda and hastings-k-banda look like one man in sources/people.yaml.
+
+## Merger's preparation
+
+The June 7 order to CINCUSNAVEUR, its relay to the Sixth Fleet and the 0917Z direction to the *Liberty* (XIX, 234) are units that lists 1967-06-4 and 06-5 tell: the patch's two entries for them (cal.1967-06-07.middle-east-six-day-war-44, cal.1967-06-08.middle-east-six-day-war-59) are taken out, and XIX, 234 goes to those entries as cites and words once they are merged.
