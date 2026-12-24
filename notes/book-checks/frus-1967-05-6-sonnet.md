@@ -12,7 +12,7 @@ No calendar entry cited any of the 20 documents before this patch, so there was 
 
 `inbox/2026-12-23-frus-1967-05-6-sonnet.yaml`: new entries, no new thread. Words are added to cal.1967-05-19.vietnam-air-war-2 and cal.1967-05-19.middle-east-six-day-war, and order links to the latter and to cal.1967-05-19.vietnam-2.
 
-New people rows: woodward-romine, el-kony. Witnesses: `inbox/witnesses/2026-12-23-frus-1967-05-6-sonnet.yaml` (the 20 documents read; the records their footnotes name, unread).
+New people rows: woodward-romine (el-kony is kony-mohammed-awad-el in the FRUS names: the row comes out). Witnesses: `inbox/witnesses/2026-12-23-frus-1967-05-6-sonnet.yaml` (the 20 documents read; the records their footnotes name, unread).
 
 ## Told in another run's pending patch, not told again
 
@@ -39,6 +39,9 @@ The list was made by going through each document and its footnotes beside the li
 - V, 175: Tab C, Bundy's revision of the Rostow draft of the Kosygin letter, not found (n.6) (cal.1967-05-19.vietnam-diplomacy).
 - XIV, 215, n.5: Thompson's telegram 5125 of May 25 and Rusk's May 28 message to Gromyko are only named; XIX documents of those days (notes/frus-reading/1967-05-8.tsv and later) may tell them, and the thin entries here would then be folded in (cal.1967-05-25.soviet-union, cal.1967-05-28.soviet-union).
 - XIX, 25: Harman's May 18 conversations with Eugene Rostow and Battle are in XIX, 15 (frus-1967-05-5); XIX, 21 gives Harman and Battle on the visit and the aid package (cal.1967-05-18.israel), to be compared at the merge.
+
+- cal.1967-05-25.soviet-union and cal.1967-05-28.soviet-union are thin entries from footnotes: the mergers of frus-1967-05-8 to 05-11, which read XIX for those days, compare them.
+- cal.1967-05-19.soviet-union-3: V, 175, n.5 puts the lunch "the next day" after May 19; telegram 5016 of May 19 (XIX, 15, n.2) reports a lunch that day.
 
 ### Foreign
 

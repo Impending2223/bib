@@ -4783,3 +4783,19 @@ Registered in sources/witnesses/ (from frus-1966-09-5); each is named in the ent
 - XXIX, pt. 1, 116: date the Samsong (Samsung) saccharin scandal.
 - XXIX, pt. 1, 116: identify "George Paek" and "Madam Pak" (their rows in `sources/people.yaml` carry the letter's forms only); "KCP" may be Kim Jong-pil's initials (from memory, unchecked).
 - V, 158 and XXVII, 205: the parts FRUS does not print are in Pike, The Bunker Papers, 1–7 ([[w.bunker-papers]]), and in Central Files, POL 27 VIET S.
+
+## FRUS documents of May 9-11, 1967 (frus-1967-05-3, Dec. 24, 2026)
+
+- VIII, 352, n.4: Roth's personal note to Sir Richard Powell has not been found (cal.1967-05-11.trade-4).
+- VIII, 122, n.3: the communique of the EEC Finance Ministers at Munich has not been found (cal.1967-04-24.economy-2).
+- XXX, 259, n.2: the records of Yen Chia-kan's talks with Rusk and Humphrey on May 10 are unprinted (Visit Files, Lot 67 D 587, V-31; Johnson Library, NSF, Country File, China, Visit of C.K. Yen) (cal.1967-05-10.taiwan, cal.1967-05-10.taiwan-6).
+- Other unprinted records named by the volumes stand under "To check:" in the entries and in the witness registry.
+
+## FRUS documents of May 12-15, 1967 (frus-1967-05-4, Dec. 24, 2026)
+
+- XIX, 4, n.9: two Americans of the AID mission jailed at Taiz in April; cal.1967-04-26.middle-east-yemen-2 gives one Bureau of Public Roads official arrested. Settle from XXI and XVIII, doc. 417 (cal.1967-05-17.middle-east-yemen).
+- XXII, 195: the day of Fulbright's hearing remark on Iran (before May 12; Senate Foreign Relations), and of Rusk's visit to Tehran at which he warned the Shah (cal.1967-05-12.iran, cal.1967-05-12.iran-4).
+- XXXI, 331: the dead and wounded of the Duran strike, and its day (cal.1967-05-12.latin-america-ecuador-2).
+- XIV, 214, n.1: the day the Walker was scraped (early May); Navy records (cal.1967-05.soviet-union).
+- VIII, 354, n.5: the file of George Brown's May 13 message, given as "ibid." (cal.1967-05-13.trade-3).
+- Other unprinted records named by the volumes stand under "To check:" in the entries and in the witness registry.
