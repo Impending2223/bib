@@ -21,3 +21,7 @@ Each reader writes its findings into the work's book-check file (`notes/book-che
 ## Sükhbaatar Square
 
 The Mongolian names now take their marks, so the man is written Su̇khbaatar. One entry names the square in Ulan Bator called after him, "Sükhbaatar Square", which is the square's name in English. Should the square follow the man's spelling? Default meanwhile: the square keeps its English name. Applies to: one entry; `notes/names/russian-romanization.md`. Asked: 2026-12-22.
+
+## The German and French documents after 1961
+
+The fourth session reads the AAPD and the DDF of its years after 1961 as well: about 6,130 pages, about $800. All of it, in stages with a report of cost after each year, or only the documents marked most important? Default meanwhile: every document of both series, as you ruled of 1962 and the fourth session on Dec. 23. Applies to: the fourth session. Asked: 2026-12-23 (with the questions session, for the night).
