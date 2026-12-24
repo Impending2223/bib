@@ -5590,6 +5590,84 @@ entries:
         - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 4: 1'
         - 'w.cq-weekly-report June 10, 1960, 1025: 1, 2'
         - 'w.cq-weekly-report June 17, 1960, ii: date'
+    conflict:
+      - field: c
+        ours: 'House Agriculture reports H.R. 12311: the Sugar Act a year longer, the Secretary of Agriculture to cut and redistribute quotas, no authority to the President to cut in the "national interest." The committee (H. Rept. 1746): letting the Secretary cut in any year the quota of a country unable to fill it gives the executive the power asked without the arbitrariness of a "national interest" test.'
+        theirs: 'House Agriculture reports H.R. 12311: the Sugar Act a year longer, the Secretary of Agriculture to cut and redistribute quotas, no authority to the President to cut in the "national interest." Its report (H. Rept. 1746) argues that the world price is misleading, only 6 of 52 million tons of yearly consumption sold on a residual market; ending the quotas would shrink or wipe out the domestic industry and probably raise the price; consumers have had steady low prices, growers and labor gains, and the excise tax more than pays the growers'' payments. It reports growers'' share of the sales dollar up to 58 percent for beets and 63 for cane, mainland minimum farm wages up 277.5 percent from 1934 to 1958 against 151.7 for food and clothing, and wholesale sugar up 209 percent from 1940 to 1958 against 255 for all foods.'
+        base: 'House Agriculture reports H.R. 12311: the Sugar Act a year longer, the Secretary of Agriculture to cut and redistribute quotas, no authority to the President to cut in the "national interest."'
+        from: git merge lists/cal/196006.yaml
+      - field: cuts
+        ours:
+          -
+            - 192
+            - '1'
+          -
+            - 395
+            - '2'
+        theirs:
+          -
+            - 192
+            - '1'
+          -
+            - 552
+            - '2'
+          -
+            - 822
+            - '3'
+        base:
+          -
+            - 192
+            - '1'
+        from: git merge lists/cal/196006.yaml
+      - field: n
+        ours: '[[w.cq-weekly-report]], July 1, 1960, 1171; [[w.cq-weekly-report]], July 1, 1960, ii; [[w.cq-weekly-report]], July 8, 1960, 1182; [[w.cq-weekly-report]], Sept. 16, 1960, ii; [[w.cq-weekly-report]], June 10, 1960, 1025; [[w.cq-weekly-report]], June 17, 1960, ii. [[w.cq-weekly-report]], July 8, 1960, ii; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], July 22, 1960, ii; [[w.cq-weekly-report]], July 29, 1960, ii; [[w.cq-weekly-report]], Sept. 2, 1960, ii. [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 4.'
+        theirs: '[[w.cq-weekly-report]], July 1, 1960, 1171; [[w.cq-weekly-report]], July 1, 1960, ii; [[w.cq-weekly-report]], July 8, 1960, 1182; [[w.cq-weekly-report]], Sept. 16, 1960, ii. [[w.cq-weekly-report]], July 8, 1960, ii; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], July 22, 1960, ii; [[w.cq-weekly-report]], July 29, 1960, ii; [[w.cq-weekly-report]], Sept. 2, 1960, ii. [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 4. [[w.cq-weekly-report]], Jan. 27, 1961, 125.'
+        base: '[[w.cq-weekly-report]], July 1, 1960, 1171; [[w.cq-weekly-report]], July 1, 1960, ii; [[w.cq-weekly-report]], July 8, 1960, 1182; [[w.cq-weekly-report]], Sept. 16, 1960, ii. [[w.cq-weekly-report]], July 8, 1960, ii; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], July 22, 1960, ii; [[w.cq-weekly-report]], July 29, 1960, ii; [[w.cq-weekly-report]], Sept. 2, 1960, ii. [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 4.'
+        from: git merge lists/cal/196006.yaml
+      - field: src
+        ours:
+          c: 51e38e95
+          rows:
+            - 'w.cq-weekly-report July 1, 1960, 1171: 1, 2'
+            - 'w.cq-weekly-report July 1, 1960, ii: date'
+            - 'w.cq-weekly-report July 8, 1960, 1182: date'
+            - 'w.cq-weekly-report Sept. 16, 1960, ii: date'
+            - 'w.cq-weekly-report July 8, 1960, ii: 1'
+            - 'w.cq-weekly-report July 15, 1960, ii: 1'
+            - 'w.cq-weekly-report July 22, 1960, ii: 1'
+            - 'w.cq-weekly-report July 29, 1960, ii: 1'
+            - 'w.cq-weekly-report Sept. 2, 1960, ii: 1'
+            - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 4: 1'
+            - 'w.cq-weekly-report June 10, 1960, 1025: 1, 2'
+            - 'w.cq-weekly-report June 17, 1960, ii: date'
+        theirs:
+          c: 80fe802d
+          rows:
+            - 'w.cq-weekly-report July 1, 1960, 1171: 1'
+            - 'w.cq-weekly-report July 1, 1960, ii: date'
+            - 'w.cq-weekly-report July 8, 1960, 1182: date'
+            - 'w.cq-weekly-report Sept. 16, 1960, ii: date'
+            - 'w.cq-weekly-report July 8, 1960, ii: 1'
+            - 'w.cq-weekly-report July 15, 1960, ii: 1'
+            - 'w.cq-weekly-report July 22, 1960, ii: 1'
+            - 'w.cq-weekly-report July 29, 1960, ii: 1'
+            - 'w.cq-weekly-report Sept. 2, 1960, ii: 1'
+            - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 4: 1'
+            - 'w.cq-weekly-report Jan. 27, 1961, 125: 1, 2, 3'
+        base:
+          c: da358b60
+          rows:
+            - 'w.cq-weekly-report July 1, 1960, 1171: 1'
+            - 'w.cq-weekly-report July 1, 1960, ii: date'
+            - 'w.cq-weekly-report July 8, 1960, 1182: date'
+            - 'w.cq-weekly-report Sept. 16, 1960, ii: date'
+            - 'w.cq-weekly-report July 8, 1960, ii: 1'
+            - 'w.cq-weekly-report July 15, 1960, ii: 1'
+            - 'w.cq-weekly-report July 22, 1960, ii: 1'
+            - 'w.cq-weekly-report July 29, 1960, ii: 1'
+            - 'w.cq-weekly-report Sept. 2, 1960, ii: 1'
+            - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 4: 1'
+        from: git merge lists/cal/196006.yaml
   - id: cal.1960-06-06.congress
     when: June 6
     date: '1960-06-06'
@@ -6660,6 +6738,15 @@ entries:
     c: 'Senate agrees again, 59–26 (Democrats 45–8, Republicans 14–18), to the conference report on H.R. 5421, $2.5 million a year for three years to build fishing vessels for fisheries hurt by imports, New England''s and the tuna and shrimp fleets; the government pays no more than a third of the lowest domestic bid. Lausche: "a manifestation of how the plague of subsidies spreads"; Gordon Allott: tariffs and foreign ships put "special burdens" on the industry.'
     n: '[[w.cq-weekly-report]], June 10, 1960, 990-991, 1030. Names: Lausche, Allott.'
     tags: [name:lausche-frank-j, name:allott-gordon-l]
+  - id: cal.1960-06-07.trade-4
+    when: June 7, 1960
+    date: '1960-06-07'
+    place: washington
+    thread: trade
+    also: [congress]
+    c: The Senate passes S. 3102, Magnuson's bill for a U.S. office to encourage foreign travel; the House does not act.
+    n: '[[w.cq-weekly-report]], Feb. 10, 1961, 220. Names: Magnuson.'
+    tags: [name:magnuson-warren-g]
   - id: cal.1960-06-07.trade-2
     when: June 7
     date: '1960-06-07'
@@ -12745,6 +12832,93 @@ entries:
         - 'w.cq-weekly-report June 17, 1960, 1063: 1, 3'
         - 'w.cq-weekly-report June 24, 1960, 1074-75: 4, 5'
     tags: [name:boggs-hale, name:forand-aime-j, name:mason-noah-m, name:curtis-thomas-b, name:utt-james-b, name:alger-bruce-r, name:john-a-lafore-jr, name:king-cecil-r, name:obrien-thomas-j, name:keogh-eugene-j, name:karsten-frank-m, name:machrowicz-thaddeus-m, name:metcalf-lee-w, name:green-william-j-jr]
+    conflict:
+      - field: c
+        ours: 'House Ways and Means reports the Social Security amendments, H.R. 12580. CQ: a watered-down form of the Administration plan, federal grants of 50 to 65 percent to States choosing to pay stipulated medical benefits to needy people over 65, about $185 million a year. The report is H. Rept. 1799. The committee judges the old-age, survivors and disability changes to need no new payroll tax and the programs sound despite a deficit of 0.29 percent of payroll, against 0.05 now. Hale Boggs says medical care for the aged must ultimately go under Social Security; Aime Forand and seven other Democrats, that retired people cannot pay private premiums, which neither the committee''s nor the Administration''s plan meets; Noah Mason, Thomas Curtis, James Utt, Bruce Alger and John Lafore, that there is "neither panic nor crisis". The seven with Forand are King of California, O''Brien of Illinois, Keogh, Karsten, Machrowicz, Metcalf and Green of Pennsylvania. Of nearly 4 million aged outside a Social Security plan, they say, only 750,000 would lack other coverage.'
+        theirs: 'House Ways and Means reports the Social Security amendments, H.R. 12580. CQ: a watered-down form of the Administration plan, federal grants of 50 to 65 percent to States choosing to pay stipulated medical benefits to needy people over 65, about $185 million a year. The committee notes that interest on the trust funds'' Government securities helps bear the costs; old-age benefits would exceed contributions by about $450 million in 1962, reversing in 1963; the funds should reach $43 billion by 1970, $86 billion by 1980, $153 billion by 2000 and $315 billion by 2030.'
+        base: 'House Ways and Means reports the Social Security amendments, H.R. 12580. CQ: a watered-down form of the Administration plan, federal grants of 50 to 65 percent to States choosing to pay stipulated medical benefits to needy people over 65, about $185 million a year.'
+        from: git merge lists/cal/196006.yaml
+      - field: cuts
+        ours:
+          -
+            - 72
+            - '1'
+          -
+            - 265
+            - '2'
+          -
+            - 294
+            - '3'
+          -
+            - 823
+            - '4'
+          -
+            - 1060
+            - '5'
+        theirs:
+          -
+            - 72
+            - '1'
+          -
+            - 265
+            - '2'
+          -
+            - 569
+            - '3'
+        base:
+          -
+            - 72
+            - '1'
+          -
+            - 265
+            - '2'
+        from: git merge lists/cal/196006.yaml
+      - field: n
+        ours: '[[w.cq-weekly-report]], July 1, 1960, ii; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], Sept. 2, 1960, ii; [[w.cq-weekly-report]], June 17, 1960, 1063; [[w.cq-weekly-report]], June 24, 1960, 1074-75. [[w.cq-weekly-report]], Sept. 16, 1960, ii. [[w.cq-weekly-report]], Sept. 23, 1960, 1622. [[w.cq-weekly-report]], July 8, 1960, ii; [[w.cq-weekly-report]], July 22, 1960, ii; [[w.cq-weekly-report]], July 29, 1960, ii; [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 12. Names: Boggs, Forand, Mason, Curtis, Utt, Alger, Lafore, King, O''Brien, Keogh, Karsten, Machrowicz, Metcalf, Green.'
+        theirs: '[[w.cq-weekly-report]], July 1, 1960, ii; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], Sept. 2, 1960, ii. [[w.cq-weekly-report]], Sept. 16, 1960, ii. [[w.cq-weekly-report]], Sept. 23, 1960, 1622. [[w.cq-weekly-report]], July 8, 1960, ii; [[w.cq-weekly-report]], July 22, 1960, ii; [[w.cq-weekly-report]], July 29, 1960, ii; [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 12. [[w.cq-weekly-report]], Feb. 24, 1961, 317.'
+        base: '[[w.cq-weekly-report]], July 1, 1960, ii; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], Sept. 2, 1960, ii. [[w.cq-weekly-report]], Sept. 16, 1960, ii. [[w.cq-weekly-report]], Sept. 23, 1960, 1622. [[w.cq-weekly-report]], July 8, 1960, ii; [[w.cq-weekly-report]], July 22, 1960, ii; [[w.cq-weekly-report]], July 29, 1960, ii; [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 12.'
+        from: git merge lists/cal/196006.yaml
+      - field: src
+        ours:
+          c: 1b4b7782
+          rows:
+            - 'w.cq-weekly-report July 1, 1960, ii: 1, 3, 4, 5'
+            - 'w.cq-weekly-report July 15, 1960, ii: date'
+            - 'w.cq-weekly-report Sept. 2, 1960, ii: date'
+            - 'w.cq-weekly-report Sept. 16, 1960, ii: date'
+            - 'w.cq-weekly-report Sept. 23, 1960, 1622: 1'
+            - 'w.cq-weekly-report July 8, 1960, ii: 1'
+            - 'w.cq-weekly-report July 22, 1960, ii: 1'
+            - 'w.cq-weekly-report July 29, 1960, ii: 1'
+            - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 12: 1, 2'
+            - 'w.cq-weekly-report June 17, 1960, 1063: 1, 3'
+            - 'w.cq-weekly-report June 24, 1960, 1074-75: 4, 5'
+        theirs:
+          c: 8780f4b9
+          rows:
+            - 'w.cq-weekly-report July 1, 1960, ii: 1'
+            - 'w.cq-weekly-report July 15, 1960, ii: date'
+            - 'w.cq-weekly-report Sept. 2, 1960, ii: date'
+            - 'w.cq-weekly-report Sept. 16, 1960, ii: date'
+            - 'w.cq-weekly-report Sept. 23, 1960, 1622: 1'
+            - 'w.cq-weekly-report July 8, 1960, ii: 1'
+            - 'w.cq-weekly-report July 22, 1960, ii: 1'
+            - 'w.cq-weekly-report July 29, 1960, ii: 1'
+            - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 12: 1, 2'
+            - 'w.cq-weekly-report Feb. 24, 1961, 317: 3'
+        base:
+          c: 188d9208
+          rows:
+            - 'w.cq-weekly-report July 1, 1960, ii: 1'
+            - 'w.cq-weekly-report July 15, 1960, ii: date'
+            - 'w.cq-weekly-report Sept. 2, 1960, ii: date'
+            - 'w.cq-weekly-report Sept. 16, 1960, ii: date'
+            - 'w.cq-weekly-report Sept. 23, 1960, 1622: 1'
+            - 'w.cq-weekly-report July 8, 1960, ii: 1'
+            - 'w.cq-weekly-report July 22, 1960, ii: 1'
+            - 'w.cq-weekly-report July 29, 1960, ii: 1'
+            - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 12: 1, 2'
+        from: git merge lists/cal/196006.yaml
   - id: cal.1960-06-13.press-and-broadcasting
     when: June 13
     date: '1960-06-13'
@@ -20237,6 +20411,46 @@ entries:
         - 'w.cq-weekly-report Jan. 6, 1961, 6: date'
         - 'w.cq-weekly-report June 24, 1960, 1107: 3'
     tags: [name:smith-howard-w, name:madden-ray-j, name:delaney-james-j, name:thornberry-william-h, name:bolling-richard, name:oneill-thomas-p-jr, name:colmer-william-m, name:trimble-james-w, name:leo-e-allen, name:brown-clarence-j, name:budge-hamer-h, name:reece-brazilla-c, name:graham-a-barden, name:bailey-cleveland-m, name:thompson-frank-jr, name:kearns-carroll-d, name:frelinghuysen-peter-h-jr, name:hiestand-edgar-w, name:halleck-charles-a, name:nixon-richard-m]
+    conflict:
+      - field: n
+        ours: 'Daily Digest, [106 Cong. Rec. D385](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=383) (the rule refused, H.R. 10128; no count). [[w.sundquist-politics-and-policy]], 186 (the vote, 7–5, Reece and Trimble with the opponents); [[w.graham-uncertain-triumph]], 6 (the three Southern Democrats Smith, Colmer and Trimble); [[w.cq-weekly-report]], July 8, 1960, 1179; [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 13. [[w.cq-weekly-report]], Dec. 30, 1960, 1994 (the refusal, 5 to 7). [[w.cq-weekly-report]], Jan. 6, 1961, 6; [[w.cq-weekly-report]], June 24, 1960, 1107. See [[cal.1960-02-04.school-aid]]. Names: Smith, Madden, Delaney, Thornberry, Bolling, O''Neill, Colmer, Trimble, Allen, Brown, Budge, Reece, Barden, Bailey, Thompson, Kearns, Frelinghuysen, Hiestand, Halleck, Nixon.'
+        theirs: 'Daily Digest, [106 Cong. Rec. D385](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=383) (the rule refused, H.R. 10128; no count). [[w.sundquist-politics-and-policy]], 186 (the vote, 7–5, Reece and Trimble with the opponents); [[w.graham-uncertain-triumph]], 6 (the three Southern Democrats Smith, Colmer and Trimble); [[w.cq-weekly-report]], July 8, 1960, 1179; [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 13. [[w.cq-weekly-report]], Dec. 30, 1960, 1994 (the refusal, 5 to 7). [[w.cq-weekly-report]], Jan. 6, 1961, 6. [[w.cq-weekly-report]], Feb. 3, 1961, 171 (Trimble against). See [[cal.1960-02-04.school-aid]]. Names: Smith.'
+        base: 'Daily Digest, [106 Cong. Rec. D385](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=383) (the rule refused, H.R. 10128; no count). [[w.sundquist-politics-and-policy]], 186 (the vote, 7–5, Reece and Trimble with the opponents); [[w.graham-uncertain-triumph]], 6 (the three Southern Democrats Smith, Colmer and Trimble); [[w.cq-weekly-report]], July 8, 1960, 1179; [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 13. [[w.cq-weekly-report]], Dec. 30, 1960, 1994 (the refusal, 5 to 7). [[w.cq-weekly-report]], Jan. 6, 1961, 6. See [[cal.1960-02-04.school-aid]]. Names: Smith.'
+        from: git merge lists/cal/196006.yaml
+      - field: src
+        ours:
+          c: 3ce2c387
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=383: 1'
+            - 'w.sundquist-politics-and-policy 186: 1'
+            - 'w.graham-uncertain-triumph 6: 1, 2'
+            - 'w.cq-weekly-report July 8, 1960, 1179: date'
+            - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 13: 1'
+            - 'w.cq-weekly-report Dec. 30, 1960, 1994: date'
+            - 'w.cq-weekly-report Jan. 6, 1961, 6: date'
+            - 'w.cq-weekly-report June 24, 1960, 1107: 3'
+        theirs:
+          c: f607517f
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=383: 1'
+            - 'w.sundquist-politics-and-policy 186: 1'
+            - 'w.graham-uncertain-triumph 6: 1, 2'
+            - 'w.cq-weekly-report July 8, 1960, 1179: date'
+            - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 13: 1'
+            - 'w.cq-weekly-report Dec. 30, 1960, 1994: date'
+            - 'w.cq-weekly-report Jan. 6, 1961, 6: date'
+            - 'w.cq-weekly-report Feb. 3, 1961, 171: 1'
+        base:
+          c: f607517f
+          rows:
+            - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=383: 1'
+            - 'w.sundquist-politics-and-policy 186: 1'
+            - 'w.graham-uncertain-triumph 6: 1, 2'
+            - 'w.cq-weekly-report July 8, 1960, 1179: date'
+            - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 13: 1'
+            - 'w.cq-weekly-report Dec. 30, 1960, 1994: date'
+            - 'w.cq-weekly-report Jan. 6, 1961, 6: date'
+        from: git merge lists/cal/196006.yaml
     time_range:
       - 1960-06-22T13:00Z
       - 1960-06-22T21:00Z
@@ -20781,13 +20995,14 @@ entries:
     place: washington
     thread: cuba
     also: [congress]
-    c: Herter testifies before the House Committee on Agriculture in support of the Administration's version of the sugar legislation, which would let the President cut Cuba's sugar quota.{1} It is a question, he says, "whether Cuba will be a dependable (sugar) source in the future," and denying the President authority to act would be "a serious mistake."{2} The committee takes the sugar bill up again June 22 and 23.{3} Hoeven, the ranking Republican, had introduced bills on June 7 and 14, H.R. 12534 and 12624, to let the President cut Cuba's quota when Congress is not in session.{4}
-    n: '[FRUS 1958–60, VI, doc. 535](https://history.state.gov/historicaldocuments/frus1958-60v06/d535) (n.4: Herter''s testimony, June 22; *Extension of the Sugar Act of 1948 as Amended*, hearings before the House Committee on Agriculture, 86th Cong., 2d sess.). [[w.cq-weekly-report]], July 1, 1960, 1171. Made public: FRUS 1958–60, VI (1991). To check: the hearings. See [[cal.1960-06-08.cuba-8]]. Names: Herter, Hoeven.'
+    c: Herter testifies before the House Committee on Agriculture in support of the Administration's version of the sugar legislation, which would let the President cut Cuba's sugar quota.{1} It is a question, he says, "whether Cuba will be a dependable (sugar) source in the future," and denying the President authority to act would be "a serious mistake."{2} The committee takes the sugar bill up again June 22 and 23.{3} Hoeven, the ranking Republican, had introduced bills on June 7 and 14, H.R. 12534 and 12624, to let the President cut Cuba's quota when Congress is not in session.{4} He puts the likely drop in Cuba's capacity at about 1 million tons a year or more, after land reform, and asks the Act extended well past Dec. 31.{5} He says Cuban spokesmen have spoken of ending one-crop farming.{6}
+    n: '[FRUS 1958–60, VI, doc. 535](https://history.state.gov/historicaldocuments/frus1958-60v06/d535) (n.4: Herter''s testimony, June 22; *Extension of the Sugar Act of 1948 as Amended*, hearings before the House Committee on Agriculture, 86th Cong., 2d sess.). [[w.cq-weekly-report]], July 1, 1960, 1171; [[w.cq-weekly-report]], Jan. 27, 1961, 126. Made public: FRUS 1958–60, VI (1991). To check: the hearings. See [[cal.1960-06-08.cuba-8]]. Names: Herter, Hoeven.'
     src:
-      c: 9e4c3a39
+      c: 9ec675e5
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d535: 1'
         - 'w.cq-weekly-report July 1, 1960, 1171: 1, 2, 3, 4'
+        - 'w.cq-weekly-report Jan. 27, 1961, 126: 1, 5, 6'
     tags: [name:herter-christian-a, a:polity:cu, name:hoeven-charles-b]
   - id: cal.1960-06-22.united-nations
     when: June 22–25
@@ -28859,7 +29074,7 @@ entries:
     cut_from:
       '10': '9'
       '11': '9'
-    n: '[106 Cong. Rec. 15,226](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt11/pdf/GPO-CRECB-1960-pt11-7-2.pdf#page=65) (1960) (House, June 30, 1960; the roll call on passage, 341 to 72). The House sat from noon to 8:14 p.m.: [Daily Digest, D4](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=2), [D422](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=420). [[w.cq-weekly-report]], July 1, 1960, 1176; [[w.cq-weekly-report]], July 1, 1960, 1122; [[w.cq-weekly-report]], July 8, 1960, 1185; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], July 22, 1960, 1323; [[w.cq-weekly-report]], Sept. 2, 1960, 1505. [[w.cq-weekly-report]], Sept. 30, 1960, 1630. [[w.cq-weekly-report]], Oct. 7, 1960, 1665 (211–203). [[w.cq-weekly-report]], Oct. 28, 1960, 1764. [[w.cq-weekly-report]], July 8, 1960, ii; [[w.cq-weekly-report]], July 22, 1960, ii; [[w.cq-weekly-report]], July 29, 1960, ii; [[w.cq-weekly-report]], Sept. 2, 1960, ii. [[w.cq-weekly-report]], Sept. 16, 1960, ii. [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 21. [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 26. [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 15. The order: after [[cal.1960-06-30.congress]], 106 Cong. Rec. 15,187–88 (Smith on the rule), 15,226 (the passage). Check: CQ (Oct. 28, 1960, 1764) gives about 1.5 million more retail workers newly covered by the substitute. Names: Kitchin, Ayres, Mitchell, Frank E. Smith, Curtis.'
+    n: '[106 Cong. Rec. 15,226](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt11/pdf/GPO-CRECB-1960-pt11-7-2.pdf#page=65) (1960) (House, June 30, 1960; the roll call on passage, 341 to 72). The House sat from noon to 8:14 p.m.: [Daily Digest, D4](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=2), [D422](https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt16/pdf/GPO-CRECB-1960-pt16-1.pdf#page=420). [[w.cq-weekly-report]], July 1, 1960, 1176; [[w.cq-weekly-report]], July 1, 1960, 1122; [[w.cq-weekly-report]], July 8, 1960, 1185; [[w.cq-weekly-report]], July 15, 1960, ii; [[w.cq-weekly-report]], July 22, 1960, 1323; [[w.cq-weekly-report]], Sept. 2, 1960, 1505. [[w.cq-weekly-report]], Sept. 30, 1960, 1630. [[w.cq-weekly-report]], Oct. 7, 1960, 1665 (211–203). [[w.cq-weekly-report]], Oct. 28, 1960, 1764. [[w.cq-weekly-report]], July 8, 1960, ii; [[w.cq-weekly-report]], July 22, 1960, ii; [[w.cq-weekly-report]], July 29, 1960, ii; [[w.cq-weekly-report]], Sept. 2, 1960, ii. [[w.cq-weekly-report]], Sept. 16, 1960, ii. [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 21. [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 26. [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 15. [[w.cq-weekly-report]], Feb. 10, 1961, 223. The order: after [[cal.1960-06-30.congress]], 106 Cong. Rec. 15,187–88 (Smith on the rule), 15,226 (the passage). Check: CQ (Oct. 28, 1960, 1764) gives about 1.5 million more retail workers newly covered by the substitute. Names: Kitchin, Ayres, Mitchell, Frank E. Smith, Curtis.'
     src:
       c: '43355484'
       rows:
@@ -28883,6 +29098,7 @@ entries:
         - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 21: 1, 13'
         - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 26: 1'
         - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 15: 1'
+        - 'w.cq-weekly-report Feb. 10, 1961, 223: 1'
     tags: [name:kitchin-alvin-p, name:ayres-william-h, name:mitchell-james-p, name:smith-frank-e, name:curtis-thomas-b]
     time_range:
       - 1960-06-30T16:00Z
@@ -31862,6 +32078,27 @@ entries:
     thread: farm
     c: Farmers Home Administration loans outstanding stand at $939 million, with $161 million of private loans guaranteed; Rural Electrification Administration loans at $3.2 billion.
     n: '[[w.cq-weekly-report]], Oct. 21, 1960, 1741.'
+  - id: cal.1960-06-30.foreign-aid-8
+    when: June 30
+    date: '1960-06-30'
+    thread: foreign-aid
+    also: [farm]
+    c: 'To June 30, 1960, the United States has made 195 Title I agreements with 38 countries, $6.8 billion at CCC cost, $4.8 billion to the recipients: wheat $3.5 billion, cotton $991 million, fats and oils $604 million, rice $447 million, tobacco $204 million. India first with $1.2 billion, then Spain $456 million, Yugoslavia $408, Pakistan $386, Poland $235, Turkey $232; barter has moved $1.2 billion abroad since July 1, 1954.'
+    n: '[[w.cq-weekly-report]], Jan. 27, 1961, 116.'
+    tags: [polity:in]
+  - id: cal.1960-06-30.foreign-aid-9
+    when: June 30
+    date: '1960-06-30'
+    thread: foreign-aid
+    also: [farm]
+    c: 'Title I foreign currencies earmarked from July 1954, of $4,852,603,000: economic development loans 46.4 percent, U.S. obligations 12.4, grants 10.9, common defense 6.8, private enterprise loans 6.7, all other 16.8. CQ: the money is often not spent but lies on deposit. Title II donations from July 1954 to the end of fiscal 1962 estimated at $1,036,299,000, $275,185,000 in fiscal 1961.'
+    n: '[[w.cq-weekly-report]], Jan. 27, 1961, 117.'
+  - id: cal.1960-06-30.foreign-aid-10
+    when: June 30
+    date: '1960-06-30'
+    thread: foreign-aid
+    c: From July 1, 1954 to June 30, 1960, Section 416 donations of surplus food come to $502.5 million at home and $1,363,463,000 abroad, chiefly dairy products, flour, rice and cornmeal, most of the foreign donations in Europe and the Far East.
+    n: '[[w.cq-weekly-report]], Jan. 27, 1961, 118.'
   - id: cal.1960-06.elections-1960-nomination-5
     when: June, mid
     date: 1960-06

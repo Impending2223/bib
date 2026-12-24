@@ -129,7 +129,7 @@ Whole, by a Sonnet and three Haiku readers to Feb. 12, from Feb. 19 by one Sonne
 
 Whole, by two Sonnet and seven Haiku readers, each on a part, their findings in `cq-weekly-report-1960-07-01.md`: July 1, 1960. The session compared pp. 1124, 1132 and 1156 with the merged lines on the page images, and mended the June 23 and May 26 entries on the Treasury–Post Office bill from p. 1132.
 
-Whole, by one Sonnet reader a part, each part checked a second time with the pages printed again, their findings in `cq-weekly-report-<date>.md`: July 8 to 29, 1960; Aug. 12, 1960, supplement; Sept. 2, 9, 16, 23 (with pt. II), 30, 1960; Oct. 7, 14, 21, 28, 1960; Nov. 4, 11, 18, 25, 1960; Dec. 2, 9, 16, 23, 30, 1960; Jan. 6, 13, 20, 1961.
+Whole, by one Sonnet reader a part, each part checked a second time with the pages printed again, their findings in `cq-weekly-report-<date>.md`: July 8 to 29, 1960; Aug. 12, 1960, supplement; Sept. 2, 9, 16, 23 (with pt. II), 30, 1960; Oct. 7, 14, 21, 28, 1960; Nov. 4, 11, 18, 25, 1960; Dec. 2, 9, 16, 23, 30, 1960; Jan. 6, 13, 20, 27, Feb. 3, 10, 17, 24, Mar. 3, 10, 1961.
 
 Before that, by the run jan-1960-names: Jan. 15, p. 91; Jan. 29, p. 140. Left: every other page of both issues (contents and thumbnails seen only to find the pages; no unit taken from them). The Morton statement that begins at the foot of p. 140 runs onto p. 141 and is left with it.
 
@@ -159,3 +159,12 @@ page | date | unit | ground
 - Jan. 29, 141 on: Morton's statement of Jan. 21 on Eisenhower as campaign issue, and the pages after.
 - Jan. 15, 98: a delegation of the Leadership Conference on Civil Rights, Jan. 13-14 (seen only as a thumbnail; to read).
 - Jan. 15, 99: a history of the Senate caucus.
+
+## Where the reading of July 1, 1960, to June 30, 1961, stands (Dec. 24, 2026)
+
+- **Read and merged:** every issue the Drive has from July 1, 1960, to Mar. 10, 1961. Of August 1960 it has only the supplement of Aug. 12.
+- **Not begun:** Mar. 17 to June 30, 1961 (no. 11 on). The scans are on the Drive. The owner paused the reading on Dec. 23, 2026; it goes on at their word.
+- **Waiting:** 13 ops in `inbox/deferred.yaml`: 12 of *CQ*'s Dec. 2, 1960, issue (four cites, eight corrections) and a cite from Jan. 20, 1961, for entries of the March to May 1960 issues whose patches were not yet merged. They apply themselves when those entries land.
+- **Limits of the merges, Dec. 2, 1960, to Mar. 10, 1961:** pairs flagged as possible duplicates were judged mostly on their lines, not on the whole entries; the order of the day was set only for the busiest days. A script compared every new entry with those within two days of it.
+- **Left without their matter:** bills *CQ* lists only as "like H.R. n" where no list read so far gives that bill's subject.
+- **Tables told in part, or only named in the issue's findings, not copied:** Nov. 4, 1960, 1816–18 (the outlook race by race); Dec. 30, 1960, 1997–99, 2003, 2008, 2010–13, 2015, 2017–18; Jan. 6, 1961, 12–14, 16–18, 20; Jan. 20, 92–95 (patronage by agency); Jan. 27, ii, 111–13, 117, 122–24, 126–27, 129, 131 (sugar); Feb. 3, 182 (unemployment insurance by State), 187–88 (depressed areas); Feb. 10, 225–32 (appointees); Feb. 24, 309 (State grants and scholarships), 318 (Social Security costs and tax rates); Mar. 3, 356, 359, 362, 364, 380–81 (House roll calls by Member).

@@ -7025,3 +7025,54 @@ Each awaits a source that gives its time; the book gives none.
 - cal.1961-09-15.testing: its map should be checked, and CQ's account of the announcement (p. 1643, in cal.1961-09-15.testing-7) joined to it if one event.
 ## CQ Weekly Report, Sept. 29, 1961 (Sonnet reader, merged Dec. 24, 2026)
 - cal.1961-09-01.transportation-2: CQ gives both Sept. 1 (box score, p. ii) and Aug. 22 (p. 1679) for the Senate's passage of the airport bill, H.R. 8102; the Congressional Record would settle it.
+## CQ Weekly Report, Jan. 27, 1961 (cq-1961-01-27, three Sonnet readers, merged Dec. 24, 2026)
+- Congressional Record, Jan. 21 and 23, 1961: the confirmation debates (Allott, Cotton, Goldwater, Morse, Proxmire) (cal.1961-01-21.transition-and-staff-6, cal.1961-01-23.transition-and-staff-3).
+- H. Rept. 1 (H. Res. 127); H. Rept. 1746 (86th Cong.) on the Sugar Act: not read.
+- The Livernash, Sprague, Lincoln and Voorhees reports and the Executive Order of Jan. 10 on classification (EO 10901, CQ's day): the texts not read (cal.1961-01-18.steel, cal.1960-12-23.press-and-broadcasting, cal.1961-01-19.foreign-aid-4, cal.1961-01-18.cuba-3, cal.1961-01-09.defense-2).
+- The memorandum of Nov. 18, 1960, on domestic sugar to Koffsky (cal.1960-11-18.farm).
+- The Nov. 16, 1960 directive on military dependents abroad (CQ, 137, to the 1960 Weekly Report p. 1907).
+- The Talbot letter and the three lists of resignations: the Public Papers, 1960-61, not searched (cal.1961-01-20.trade-2).
+- The reporters "Mr. Lawrence" and "Mr. Morgan" at the Jan. 25 news conference (CQ, 133): surname only, not tagged.
+- cal.1961-01-23.defense (CQ, 107) is perhaps the White House meeting on Laos (cal.1961-01-23.laos).
+## CQ Weekly Report, Feb. 3, 1961 (cq-1961-02-03, two Sonnet readers, merged Dec. 24, 2026)
+- Editorial Research Reports, Dec. 23, 1960, "Aid to Depressed Areas" (CQ, 187): not reached (the entries on S. 1 and the depressed areas).
+- The four farm task force reports of Jan. 31, 1961, and the Treasury's depreciation survey of Jan. 5, 1961: CQ summarizes them; the texts not held.
+- The House Republican Policy Committee statement of Jan. 31 (CQ, ii): the full text not read (cal.1961-01-31.republican-party-congress).
+- The Public Papers texts of Jan. 30, Feb. 1 and Feb. 2 not read by this run; the parts cite CQ (cal.1961-01-30.program, cal.1961-02-01.economy-2, cal.1961-02-02.program).
+- The Senate subcommittee's printed hearings on Section 315 (Jan.-Feb. 1961): the days and Pastore's words (cal.1961-01-31.press-and-broadcasting).
+## CQ Weekly Report, Feb. 10, 1961 (cq-1961-02-10, two Sonnet readers, merged Dec. 24, 2026)
+- Rusk's "I depend on careful briefings. I don't play hunches" and "not a raft tossed by the winds": CQ, 233, dates neither even to the year (cal.1960-12-12.transition-and-staff-cabinet); look in Rusk's writing.
+- Rusk as chairman of the Scarsdale Democratic campaign committee: no year (CQ, 233).
+- "What's Ahead" (ii) gives S 204 for the Mar. 1-2 educational television hearing; S 204 is Magnuson's equal-time bill (219): Senate Commerce's calendar.
+- CQ prints "Manatose" for Manatos (250), "Quinauelt" for Quinault (256), Louisville twice in the 25 areas (259); S 477 and H.R. 2894 are each printed for two bills (255-258).
+- Page iv counts 49 executives sentenced in the price-fixing, p. 259 counts 45 (cal.1961-02-06.court).
+- *New York Times*, not read: Rusk's statement of Feb. 6 on tyranny in Latin America (cal.1961-02-06.latin-america); the New Orleans family of late January (cal.1961-01-30.desegregation-schools); Goldberg's tour of Feb. 10-12 (cal.1961-02-10.jobs-and-wages-5).
+## CQ Weekly Report, Feb. 17, 1961 (cq-1961-02-17, two Sonnet readers, merged Dec. 24, 2026)
+- The judgeship letters and Justice's draft bill (CQ, 263): set Public Papers 1961 beside CQ (cal.1961-02-10.court; CQ, 263, dates the letters Feb. 10, its text, 296, Feb. 9).
+- The Senate Foreign Relations hearings on the OECD convention, Feb. 14-15: the printed record, for the days Hight and McCoy testified (cal.1961-02-15.trade, cal.1961-02-15.trade-3).
+- The House Elections Subcommittee's testimony of Feb. 21 on Indiana's 5th District (CQ, 278).
+- Arizona's 2d District: filing to Feb. 24, primary Mar. 7, election May 2 (CQ, 278).
+- Public Papers, Kennedy, 1961, not read: the Conference Board speech, the news conference of Feb. 15 and the "Other Statements" (CQ, 291-296).
+- Whether the "Dr. Fry" of CQ, 295, is Franklin Clark Fry: CQ does not say (cal.1961-02-01.foreign-aid-2).
+- The sources of the Louisiana house suggestion (CQ, 280) and of Roy Wilkins's Jan. 1 statement (CQ, 283): CQ does not name them.
+## CQ Weekly Report, Feb. 24, 1961 (cq-1961-02-24, two Sonnet readers, merged Dec. 24, 2026)
+- S. Rept. 48 (Senate Commerce, Feb. 16, 1961; cal.1961-02-16.economy-gold-6) and H. Rept. 1799 (Ways and Means, June 13, 1960; cal.1960-06-13.medicare), quoted by CQ: not read.
+- The Social Security trustees' 21st annual report, Jan. 18, 1961 (cal.1961-01-18.social-security): not read.
+- The Federal Register, not read: the textile committee, the order for the labor-management committee and the Executive orders of Feb. 10 and 17 (cal.1961-02-16.trade, cal.1961-02-16.jobs-and-wages, cal.1961-02-10.transition-and-staff, cal.1961-02-17.jobs-and-wages-airlines).
+- CQ's printing in the bill lists: HR 4220 out of number order (328), HR 4462 dated 2/16/60 (331), HR 4277 dated Feb. 12, a Sunday (336), HR 4435 and HR 4430 with days their numbers do not fit (337, 343), HR 4473 listed twice (340).
+## CQ Weekly Report, Mar. 3, 1961 (cq-1961-03-03, two Sonnet readers, merged Dec. 24, 2026)
+- Records named and not read: S. Rept. 55, H. Repts. 27, 28 and 29, the opinions in *Wilkinson* and *Braden* (Feb. 27, 1961), the Public Papers texts of the Feb. 28 and Mar. 1 messages and news conference.
+- H. Doc. 49 (the Interstate estimate of Jan. 12, cal.1961-01-12.transportation) and H. Doc. 54 (cal.1961-01-13.transportation: whether it puts 8 percent of the program's benefits with non-users, CQ, 366): not read.
+- CQ Almanac 1960, 680, for the dates in 1960 of the lobby registrations (cal.1960.lobbying-5): not read.
+- CQ counts 21 lobby registrations made public Feb. 17-27; its pages name 20 (353-354).
+- The box score marks House judgeship hearings completed; page 345 has them begun Mar. 1 (congress/boxscores/1961-03-03.yaml).
+- The number of the administration school bill against Morse's S. 1021 of Feb. 20 (cal.1961-02-27.school-aid): the Congressional Record, Feb. 20 and 28.
+## CQ Weekly Report, Mar. 10, 1961 (cq-1961-03-10, two Sonnet readers, merged Dec. 24, 2026)
+### Sources to fetch or find
+- cal.1961-03-03.trade-2: the Senate Internal Security Subcommittee's print of Mar. 3 on the machine tool license.
+- cal.1961-03-06.economy: the Council of Economic Advisers' 56-page report, in the Joint Economic Committee hearings.
+- The entries from p. 401 on (Feb. 23 to Mar. 6): 1961 Pub. Papers for those days and the Feb. 24 letters; the Federal Register for Exec. Orders 10922 and 10923 and the proclamations of Feb. 26 and Mar. 6.
+- cal.1960-07-21.labor: the court of appeals ruling of July 21, 1960, on the Teamster monitors.
+### Dates and facts not settled
+- cal.1961-02-21.defense-9: the Permanent Investigations hearings on MSTS; officials still to be called.
+- cal.1961-03-02.confirmations: the date of Patterson's endorsement of Kennedy.
